@@ -55,8 +55,10 @@ def main():
     sql("UPDATE login SET user_pass='heavypw8' WHERE userid='user8'")
     for i in range(7):
         login_from("127.0.0.1", "user8", "wrongpw%d" % i)
-    time.sleep(1)
-    bans = sql("SELECT list FROM ipbanlist").splitlines()
+    for _ in range(20):  # [dbasync] the row comes from the writer thread (flushes every 2 s)
+        time.sleep(1)
+        bans = sql("SELECT list FROM ipbanlist").splitlines()
+        if bans: break
     check("the 7th wrong password bans exactly 127.0.0.1", bans == ["127.0.0.1"], bans)
     res1 = login_from("127.0.0.1", "user8", "heavypw8")
     check("127.0.0.1 is refused while banned", res1.startswith("refused"), res1)
