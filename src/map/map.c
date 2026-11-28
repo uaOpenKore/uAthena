@@ -40,7 +40,7 @@
 #include "charcommand.h"
 
 #include "log.h"
-#include "async_db.h"
+#include "../common/async_db.h"
 #include "livemob.h"	// [perf] flat-array live-mob index (replaces livemob_db DBMap)
 #include "mobgrid.h"	// [perf] per-map player-presence grid
 #if BLOCK_SIZE != MOBGRID_BLOCK

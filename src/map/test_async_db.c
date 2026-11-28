@@ -1,7 +1,7 @@
 // Standalone unit test for the async_db write engine.
 //
 // Not part of `make sql`. Build & run with:
-//   gcc -DASYNC_DB_TEST -I src/map -o /tmp/test_async_db src/map/async_db.c src/map/test_async_db.c -lpthread
+//   gcc -DASYNC_DB_TEST -I src/map -o /tmp/test_async_db src/common/async_db.c src/map/test_async_db.c -lpthread
 //   /tmp/test_async_db
 //
 // Drives the producer/consumer with a recording sink (no real MySQL), so the
@@ -9,7 +9,7 @@
 // requeue, drain-on-shutdown - is verified deterministically.
 
 // ASYNC_DB_TEST is provided on the compiler command line (-DASYNC_DB_TEST).
-#include "async_db.h"
+#include "../common/async_db.h"
 
 #include <stdio.h>
 #include <string.h>

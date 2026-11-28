@@ -11,7 +11,7 @@
 #include "../common/mapindex.h"
 #include "../common/db.h"
 
-#include "async_db.h" // AsyncDB
+#include "../common/async_db.h" // AsyncDB
 #include "../common/random.h" // rnd()
 
 #include "itemdb.h" // MAX_ITEMGROUP

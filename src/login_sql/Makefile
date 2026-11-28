@@ -19,12 +19,16 @@ LOGIN_ALL_H = $(wildcard *.h) $(wildcard ../common/*.h) $(wildcard ../../Makefil
 %.o: %.c $(LOGIN_ALL_H)
 	$(COMPILE.c) $(OUTPUT_OPTION) $<
 
-../../login-server_sql: login.o $(COMMON_OBJ)
+../../login-server_sql: login.o async_db.o $(COMMON_OBJ)
 	$(CC) -o $@ $^ $(LIB_S)
 
 clean:
 	rm -f *.o ../../login-server_sql GNUmakefile
 
 # DO NOT DELETE
+
+# [dbasync] the write engine from common/, built here with the SQL flags
+async_db.o: ../common/async_db.c ../common/async_db.h ../common/showmsg.h $(wildcard ../../Makefile.cache)
+	$(COMPILE.c) $(OUTPUT_OPTION) $<
 
 login.o: login.c login.h $(COMMON_H)

@@ -83,7 +83,9 @@ sqlobj/pet.o: pet.c pet.h map.h clif.h chrif.h intif.h pc.h itemdb.h battle.h mo
 sqlobj/mail.o: mail.c mail.h $(COMMON_H)
 sqlobj/log.o: log.c log.h map.h $(COMMON_H)
 sqlobj/log_async.o: log_async.c log.h map.h $(COMMON_H)
-sqlobj/async_db.o: async_db.c async_db.h ../common/showmsg.h
+# [asyncdb] the write engine lives in common/ (char and login use it too); built here with the SQL flags
+sqlobj/async_db.o: ../common/async_db.c ../common/async_db.h ../common/showmsg.h $(wildcard ../../Makefile.cache) | sqlobj
+	$(COMPILE.c) $(OUTPUT_OPTION) $<
 sqlobj/async_read.o: async_read.c async_read.h ../common/showmsg.h
 sqlobj/charcommand.o: charcommand.c charcommand.h itemdb.h pc.h map.h skill.h clif.h mob.h intif.h battle.h storage.h guild.h pet.h log.h $(COMMON_H)
 sqlobj/date.o: date.c date.h $(COMMON_H)
