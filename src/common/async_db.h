@@ -1,7 +1,7 @@
 // Copyright (c) Athena Dev Teams - Licensed under GNU GPL
 // For more information, see LICENCE in the main folder
 
-// Generic asynchronous SQL *write* engine for the map server.
+// Generic asynchronous SQL *write* engine (map, char and login servers).
 //
 // The single-threaded game loop must never block on a DB round-trip. With
 // this engine the game thread serialises a fully-formed SQL statement (an
@@ -18,8 +18,8 @@
 // This engine is for writes whose result the game does not need back (INSERT/
 // UPDATE/DELETE). Reads, which must return data, are handled separately.
 
-#ifndef _MAP_ASYNC_DB_H_
-#define _MAP_ASYNC_DB_H_
+#ifndef _COMMON_ASYNC_DB_H_
+#define _COMMON_ASYNC_DB_H_
 
 typedef struct AsyncDB AsyncDB;
 
@@ -56,4 +56,4 @@ void        async_db__drain_once(AsyncDB* h);      // one synchronous flush cycl
 void        async_db__start_worker(AsyncDB* h);    // spawn the real worker thread
 #endif
 
-#endif /* _MAP_ASYNC_DB_H_ */
+#endif /* _COMMON_ASYNC_DB_H_ */

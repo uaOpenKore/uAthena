@@ -17,6 +17,7 @@
 #include "../common/version.h"
 #include "../common/random.h"
 #include "../common/md5calc.h"
+#include "../common/async_db.h"
 #include "login.h"
 
 #include <stdio.h>
@@ -25,6 +26,9 @@
 #include <signal.h>
 #include <fcntl.h>
 #include <string.h>
+#include <pthread.h>
+#include <errno.h>
+#include <time.h>
 
 //add include for DBMS(mysql)
 #include <mysql.h>
@@ -174,6 +178,260 @@ void remove_online_user(int account_id)
 		return;
 	}
 	idb_remove(online_db,account_id);
+}
+
+//-----------------------------------------------------
+// [dbasync] The main loop must not wait on the DB (S. 2026-11-28). The logs (loginlog), lastlogin and the ban-list
+// writes go to a writer thread with its own connection (common/async_db.c); the ban list is read by a refresher
+// thread and checked in memory; the password-failure ban counts in memory instead of reading loginlog back.
+//-----------------------------------------------------
+#define LOGIN_ADB_FLUSH_SEC 2		// the writer flushes this often: logs reach the table within seconds
+#define IPBAN_REFRESH_SEC 60		// the refresher re-reads ipbanlist this often (rows the web site adds or removes)
+#define PASSFAIL_MAX 64				// failures kept per address (dynamic_pass_failure_ban_limit is capped by it)
+static AsyncDB* login_adb = NULL;
+
+// A write whose result the login-server does not need: queued, or run here if the writer could not start.
+static void login_write(const char* sql)
+{
+	if (login_adb && async_db_submit(login_adb, sql))
+		return;
+	if (mysql_query(&mysql_handle, sql)) {
+		ShowSQL("DB error - %s\n", mysql_error(&mysql_handle));
+		ShowDebug("at %s:%d - %s\n", __FILE__, __LINE__, sql);
+	}
+}
+
+struct ipban_entry { uint32 net, mask; time_t until; unsigned int seq; }; // until 0 = no end; seq: local adds only
+static pthread_mutex_t ipban_mutex = PTHREAD_MUTEX_INITIALIZER;
+static pthread_cond_t ipban_cond = PTHREAD_COND_INITIALIZER;
+static struct ipban_entry* ipban_db_list = NULL;	// the last read of ipbanlist (raw malloc: built by the thread)
+static int ipban_db_count = 0;
+static struct ipban_entry ipban_local[256];			// bans this server made, until the refresher has read their rows
+static int ipban_local_count = 0;
+static unsigned int ipban_local_seq = 0;		// numbers the local adds (a read drops those made before it)
+static pthread_t ipban_tid;
+static bool ipban_running = false, ipban_quit = false;
+
+// "a.b.c.d" with '*' for whole bytes, as the ban list stores it -> net/mask. false = not such a pattern.
+static bool ipban_parse(const char* s, uint32* net, uint32* mask)
+{
+	int i;
+	uint32 n = 0, m = 0;
+	for (i = 0; i < 4; i++) {
+		if (*s == '*') {
+			s++;
+			n <<= 8; m <<= 8;
+		} else {
+			char* e;
+			long v = strtol(s, &e, 10);
+			if (e == s || v < 0 || v > 255)
+				return false;
+			s = e;
+			n = (n << 8) | (uint32)v; m = (m << 8) | 0xFF;
+		}
+		if (i < 3 && *s++ != '.')
+			return false;
+	}
+	*net = n; *mask = m;
+	return true;
+}
+
+// Read the whole ban list over `h`; returns a malloc'd array (count in *n) or NULL on a DB error.
+static struct ipban_entry* ipban_read(MYSQL* h, int* n)
+{
+	MYSQL_RES* res;
+	MYSQL_ROW row;
+	struct ipban_entry* list;
+	int cap, k = 0;
+	if (mysql_query(h, "SELECT `list`, IFNULL(UNIX_TIMESTAMP(`rtime`), 0) FROM `ipbanlist`") || (res = mysql_store_result(h)) == NULL)
+		return NULL;
+	cap = (int)mysql_num_rows(res) + 1;
+	list = (struct ipban_entry*)malloc(sizeof(*list) * cap);
+	while (list && (row = mysql_fetch_row(res)) != NULL)
+		if (row[0] && ipban_parse(row[0], &list[k].net, &list[k].mask)) {
+			list[k].until = (time_t)strtoll(row[1] ? row[1] : "0", NULL, 10);
+			k++;
+		}
+	mysql_free_result(res);
+	*n = k;
+	return list;
+}
+
+// Install a fresh read; the local bans numbered up to `upto` were written to the table before it, the later ones stay.
+static void ipban_swap(struct ipban_entry* list, int n, unsigned int upto)
+{
+	struct ipban_entry* old;
+	int i, k = 0;
+	pthread_mutex_lock(&ipban_mutex);
+	old = ipban_db_list;
+	ipban_db_list = list;
+	ipban_db_count = n;
+	for (i = 0; i < ipban_local_count; i++)
+		if ((int)(ipban_local[i].seq - upto) > 0)
+			ipban_local[k++] = ipban_local[i];
+	ipban_local_count = k;
+	pthread_mutex_unlock(&ipban_mutex);
+	free(old);
+}
+
+static void* ipban_worker(void* arg)
+{
+	MYSQL h;
+	bool connected = false;
+	(void)arg;
+	mysql_thread_init();
+	for (;;) {
+		struct timespec dl;
+		struct ipban_entry* list;
+		int n = 0;
+		unsigned int upto;
+		clock_gettime(CLOCK_REALTIME, &dl);
+		dl.tv_sec += IPBAN_REFRESH_SEC;
+		pthread_mutex_lock(&ipban_mutex);
+		while (!ipban_quit && pthread_cond_timedwait(&ipban_cond, &ipban_mutex, &dl) != ETIMEDOUT)
+			;
+		if (ipban_quit) {
+			pthread_mutex_unlock(&ipban_mutex);
+			break;
+		}
+		upto = ipban_local_seq;
+		pthread_mutex_unlock(&ipban_mutex);
+		// the bans this server queued must be in the table before it is read, or the swap would drop them
+		if (login_adb && !async_db_sync(login_adb, 10))
+			continue;
+		if (!connected) {
+			mysql_init(&h);
+			connected = mysql_real_connect(&h, login_server_ip, login_server_id, login_server_pw, login_server_db, login_server_port, NULL, 0) != NULL;
+			if (!connected) {
+				ShowSQL("[dbasync] ban list refresh: connect failed - %s\n", mysql_error(&h));
+				mysql_close(&h);
+				continue;
+			}
+		}
+		if ((list = ipban_read(&h, &n)) != NULL)
+			ipban_swap(list, n, upto);
+		else {
+			ShowSQL("[dbasync] ban list refresh: DB error - %s (keeping the last list)\n", mysql_error(&h));
+			mysql_close(&h);
+			connected = false;
+		}
+	}
+	if (connected)
+		mysql_close(&h);
+	mysql_thread_end();
+	return NULL;
+}
+
+// A ban this server just made: in force at once, before the writer has put its row in the table.
+static void ipban_add_local(uint32 ip, uint32 mask, time_t until)
+{
+	pthread_mutex_lock(&ipban_mutex);
+	if (ipban_local_count < (int)ARRAYLENGTH(ipban_local)) {
+		ipban_local[ipban_local_count].net = ip & mask;
+		ipban_local[ipban_local_count].mask = mask;
+		ipban_local[ipban_local_count].until = until;
+		ipban_local[ipban_local_count].seq = ++ipban_local_seq;
+		ipban_local_count++;
+	}
+	pthread_mutex_unlock(&ipban_mutex);
+}
+
+static bool ipban_match(const struct ipban_entry* l, int n, uint32 ip, time_t now)
+{
+	int i;
+	for (i = 0; i < n; i++)
+		if ((ip & l[i].mask) == l[i].net && (l[i].until == 0 || l[i].until > now))
+			return true;
+	return false;
+}
+
+static bool ipban_banned(uint32 ip)
+{
+	bool hit;
+	time_t now = time(NULL);
+	pthread_mutex_lock(&ipban_mutex);
+	hit = ipban_match(ipban_db_list, ipban_db_count, ip, now) || ipban_match(ipban_local, ipban_local_count, ip, now);
+	pthread_mutex_unlock(&ipban_mutex);
+	return hit;
+}
+
+static void ipban_init(void)
+{
+	int n = 0;
+	struct ipban_entry* list = ipban_read(&mysql_handle, &n); // the first read here: the bans hold from the start
+	if (list)
+		ipban_swap(list, n, 0);
+	else
+		ShowSQL("[dbasync] ban list: DB error - %s\n", mysql_error(&mysql_handle));
+	ipban_running = pthread_create(&ipban_tid, NULL, ipban_worker, NULL) == 0;
+	if (!ipban_running)
+		ShowWarning("[dbasync] the ban list refresher did not start: ipbanlist is read once, at start.\n");
+}
+
+static void ipban_final(void)
+{
+	if (ipban_running) {
+		pthread_mutex_lock(&ipban_mutex);
+		ipban_quit = true;
+		pthread_cond_signal(&ipban_cond);
+		pthread_mutex_unlock(&ipban_mutex);
+		pthread_join(ipban_tid, NULL);
+		ipban_running = false;
+	}
+	free(ipban_db_list);
+	ipban_db_list = NULL;
+	ipban_db_count = 0;
+}
+
+// Password failures per address within dynamic_pass_failure_ban_interval minutes (was a count(*) over loginlog).
+struct passfail { time_t t[PASSFAIL_MAX]; int n, head; };
+static DB passfail_db = NULL;
+
+// Note one failure from `ip` now; returns the failures within the window, this one included.
+static unsigned int passfail_count(uint32 ip)
+{
+	struct passfail* f;
+	time_t now = time(NULL), from = now - 60 * (time_t)login_config.dynamic_pass_failure_ban_interval;
+	int i, k = 0;
+	if (passfail_db == NULL)
+		passfail_db = db_alloc(__FILE__, __LINE__, DB_UINT, DB_OPT_RELEASE_DATA, sizeof(int));
+	f = (struct passfail*)idb_get(passfail_db, (int)ip);
+	if (f == NULL) {
+		CREATE(f, struct passfail, 1);
+		idb_put(passfail_db, (int)ip, f);
+	}
+	f->t[f->head] = now;
+	f->head = (f->head + 1) % PASSFAIL_MAX;
+	if (f->n < PASSFAIL_MAX)
+		f->n++;
+	for (i = 0; i < f->n; i++)
+		if (f->t[i] > from)
+			k++;
+	return (unsigned int)k;
+}
+
+static void passfail_forget(uint32 ip)
+{
+	if (passfail_db)
+		idb_remove(passfail_db, (int)ip);
+}
+
+static int passfail_prune_sub(DBKey key, void* data, va_list ap)
+{
+	struct passfail* f = (struct passfail*)data;
+	time_t from = va_arg(ap, time_t);
+	int i;
+	for (i = 0; i < f->n; i++)
+		if (f->t[i] > from)
+			return 0;
+	idb_remove(passfail_db, key.i);
+	return 0;
+}
+
+static void passfail_prune(void)
+{
+	if (passfail_db)
+		passfail_db->foreach(passfail_db, passfail_prune_sub, time(NULL) - 60 * (time_t)login_config.dynamic_pass_failure_ban_interval);
 }
 
 //-----------------------------------------------------
@@ -474,15 +732,16 @@ int mmo_auth_sqldb_init(void)
 		}
 	}
 
+	login_adb = async_db_create("login", login_server_ip, login_server_id, login_server_pw, login_server_db,
+		login_server_port, default_codepage, LOGIN_ADB_FLUSH_SEC); // NULL: login_write runs the queries here
+	if (login_config.ipban)
+		ipban_init();
+
 	if (login_config.log_login)
 	{
 		sprintf(tmpsql, "INSERT INTO `%s`(`time`,`ip`,`user`,`rcode`,`log`) VALUES (NOW(), '0', 'lserver','100','login server started')", loginlog_db);
 
-		//query
-		if (mysql_query(&mysql_handle, tmpsql)) {
-			ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmpsql);
-		}
+		login_write(tmpsql);
 	}
 
 	sql_ping_init();
@@ -503,11 +762,7 @@ void mmo_db_close(void)
 	{
 		sprintf(tmpsql,"INSERT INTO `%s`(`time`,`ip`,`user`,`rcode`,`log`) VALUES (NOW(), '0', 'lserver','100', 'login server shutdown')", loginlog_db);
 
-		//query
-		if (mysql_query(&mysql_handle, tmpsql)) {
-			ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmpsql);
-		}
+		login_write(tmpsql);
 	}
 
 	for (i = 0; i < MAX_SERVERS; i++) {
@@ -522,6 +777,9 @@ void mmo_db_close(void)
 			do_close(fd);
 		}
 	}
+	ipban_final();
+	async_db_destroy(login_adb); // [dbasync] writes the queued logs and ban rows, joins the writer
+	login_adb = NULL;
 	mysql_close(&mysql_handle);
 	ShowStatus("close DB connect....\n");
 	if (login_fd > 0)
@@ -960,10 +1218,7 @@ retry_lookup:
 
 	sprintf(tmpsql, "UPDATE `%s` SET `lastlogin` = NOW(), `logincount`=`logincount` +1, `last_ip`='%s'  WHERE `%s` = '%d'",
 		login_db, ip, login_db_account_id, account->account_id);
-	if (mysql_query(&mysql_handle, tmpsql)) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmpsql);
-	}
+	login_write(tmpsql);
 	return -1;
 }
 
@@ -1028,10 +1283,7 @@ int parse_fromchar(int fd)
 			if (login_config.log_login)
 			{
 				sprintf(tmpsql,"INSERT INTO `%s`(`time`,`ip`,`user`,`log`) VALUES (NOW(), '%u', '%s', 'GM reload request')", loginlog_db, ipl, server[id].name);
-				if (mysql_query(&mysql_handle, tmpsql)) {
-					ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-					ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmpsql);
-				}
+				login_write(tmpsql);
 			}
 			read_gm_account();
 			// send GM accounts to all char-servers
@@ -1569,27 +1821,8 @@ int lan_subnetcheck(uint32 ip)
 
 int login_ip_ban_check(uint32 ip)
 {
-	uint8* p = (uint8*)&ip;
-	sprintf(tmpsql, "SELECT count(*) FROM `ipbanlist` WHERE `list` = '%d.*.*.*' OR `list` = '%d.%d.*.*' OR `list` = '%d.%d.%d.*' OR `list` = '%d.%d.%d.%d'",
-		p[3], p[3], p[2], p[3], p[2], p[1], p[3], p[2], p[1], p[0]);
-	if (mysql_query(&mysql_handle, tmpsql)) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmpsql);
-		// close connection because we can't verify their connectivity.
-		return 1;
-	}
-	sql_res = mysql_store_result(&mysql_handle) ;
-	sql_row = sql_res?mysql_fetch_row(sql_res):NULL;
-
-	if(!sql_row) { //Shouldn't happen, but just in case...
-		mysql_free_result(sql_res);
-		return 1;
-	}
-
-	if (atoi(sql_row[0]) == 0) { //No ban
-		mysql_free_result(sql_res);
+	if (!ipban_banned(ip)) // [dbasync] the list in memory (ipban_worker keeps it current)
 		return 0;
-	}
 
 	// ip ban ok.
 	ShowInfo("Packet from banned ip : %d.%d.%d.%d\n" RETCODE, CONVIP(ip));
@@ -1597,13 +1830,8 @@ int login_ip_ban_check(uint32 ip)
 	if (login_config.log_login)
 	{
 		sprintf(tmpsql,"INSERT INTO `%s`(`time`,`ip`,`user`,`rcode`,`log`) VALUES (NOW(), '%u', 'unknown','-3', 'ip banned')", loginlog_db, ip);
-		// query
-		if(mysql_query(&mysql_handle, tmpsql)) {
-			ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmpsql);
-		}
+		login_write(tmpsql);
 	}
-	mysql_free_result(sql_res);
 	return 1;
 }
 
@@ -1708,11 +1936,7 @@ int parse_login(int fd)
 				} else {
 					if (login_config.log_login) {
 						sprintf(tmpsql,"INSERT INTO `%s`(`time`,`ip`,`user`,`rcode`,`log`) VALUES (NOW(), '%u', '%s','100', 'login ok')", loginlog_db, ipl, t_uid);
-						//query
-						if(mysql_query(&mysql_handle, tmpsql)) {
-							ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-							ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmpsql);
-						}
+						login_write(tmpsql);
 					}
 					if (account.level)
 						ShowStatus("Connection of the GM (level:%d) account '%s' accepted.\n", account.level, account.userid);
@@ -1793,42 +2017,26 @@ int parse_login(int fd)
 
 					sprintf(tmpsql, "INSERT INTO `%s`(`time`,`ip`,`user`,`rcode`,`log`) VALUES (NOW(), '%u', '%s', '%d','login failed : %s')", loginlog_db, ipl, t_uid, result, error);
 
-					//query
-					if(mysql_query(&mysql_handle, tmpsql)) {
-						ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-						ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmpsql);
-					}
+					login_write(tmpsql);
 				}
 
 				if ((result == 1 || result == 0) && login_config.dynamic_pass_failure_ban && login_config.log_login) {	// failed password (or [authguard] an unknown name)
-					sprintf(tmpsql,"SELECT count(*) FROM `%s` WHERE `ip` = '%u' AND `rcode` IN ('0','1') AND `time` > NOW() - INTERVAL %d MINUTE",
-						loginlog_db, ipl, login_config.dynamic_pass_failure_ban_interval); //how many times filed account? in one ip.
-					if(mysql_query(&mysql_handle, tmpsql)) {
-						ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-						ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmpsql);
-					}
-					//check query result
-					sql_res = mysql_store_result(&mysql_handle) ;
-					sql_row = sql_res?mysql_fetch_row(sql_res):NULL;	//row fetching
-
-					if (sql_row && (unsigned int)atoi(sql_row[0]) >= login_config.dynamic_pass_failure_ban_limit ) {
+					// [dbasync] counted in memory: loginlog is written by the writer thread, a read-back would miss
+					// the latest failures (and block the loop on the DB)
+					if (passfail_count(ipl) >= login_config.dynamic_pass_failure_ban_limit) {
 						uint8* p = (uint8*)&ipl;
 						// Ban this one address, not its /24: behind a shared NAT the whole subnet is other players (S.).
+						ipban_add_local(ipl, 0xFFFFFFFF, time(NULL) + 60 * login_config.dynamic_pass_failure_ban_duration);
+						passfail_forget(ipl);
 						sprintf(tmpsql,"INSERT INTO `ipbanlist`(`list`,`btime`,`rtime`,`reason`) VALUES ('%d.%d.%d.%d', NOW() , NOW() +  INTERVAL %d MINUTE ,'Password error ban: %s')", (uint8)p[3], (uint8)p[2], (uint8)p[1], (uint8)p[0], login_config.dynamic_pass_failure_ban_duration, t_uid);
-						if(mysql_query(&mysql_handle, tmpsql)) {
-							ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-							ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmpsql);
-						}
+						login_write(tmpsql);
 					}
-					if(sql_res) mysql_free_result(sql_res);
 				}
 				else if (result == -2){	//dynamic banned - add ip to ban list.
 					uint8* p = (uint8*)&ipl;
+					ipban_add_local(ipl, 0xFFFFFFFF, time(NULL) + 31 * 86400); // [dbasync] in force before the row is written
 					sprintf(tmpsql,"INSERT INTO `ipbanlist`(`list`,`btime`,`rtime`,`reason`) VALUES ('%d.%d.%d.%d', NOW() , NOW() +  INTERVAL 1 MONTH ,'Dynamic banned user id : %s')", (uint8)p[3], (uint8)p[2], (uint8)p[1], (uint8)p[0], t_uid);
-					if(mysql_query(&mysql_handle, tmpsql)) {
-						ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-						ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmpsql);
-					}
+					login_write(tmpsql);
 					result = -3;
 				}else if(result == 6){ //not lastet version ..
 					//result = 5;
@@ -1920,11 +2128,7 @@ int parse_login(int fd)
 				sprintf(tmpsql,"INSERT INTO `%s`(`time`,`ip`,`user`,`rcode`,`log`) VALUES (NOW(), '%u', '%s@%s','100', 'charserver - %s@%u.%u.%u.%u:%d')",
 					loginlog_db, ipl, t_login, t_uid, t_uid, CONVIP(server_ip), server_port);
 
-				//query
-				if(mysql_query(&mysql_handle, tmpsql)) {
-					ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-					ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmpsql);
-				}
+				login_write(tmpsql);
 			}
 
 			// [s2s] A char-server gets every account's auth and can send players to any address: only from this
@@ -2120,10 +2324,8 @@ int login_lan_config_read(const char *lancfgName)
 //-----------------------------------------------------
 int ip_ban_flush(int tid, t_tick tick, intptr_t id, intptr_t data)
 {
-	if(mysql_query(&mysql_handle, "DELETE FROM `ipbanlist` WHERE `rtime` <= NOW()")) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - DELETE FROM `ipbanlist` WHERE `rtime` <= NOW()\n", __FILE__,__LINE__);
-	}
+	login_write("DELETE FROM `ipbanlist` WHERE `rtime` <= NOW()");
+	passfail_prune(); // [dbasync] drop the failure counters older than the window
 
 	return 0;
 }
@@ -2332,6 +2534,9 @@ void do_final(void)
 	if (authguard_db) // [authguard] the lock entries (RELEASE_DATA frees them)
 		authguard_db->destroy(authguard_db, NULL);
 	authguard_db = NULL;
+	if (passfail_db)
+		passfail_db->destroy(passfail_db, NULL);
+	passfail_db = NULL;
 	if (gm_account_db)
 		aFree(gm_account_db);
 }
