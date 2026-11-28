@@ -351,6 +351,7 @@ int main (int argc, char **argv)
 
 	db_init();
 	signals_init();
+	showmsg_async_start(); // [conasync] after signals_init: it hooks the crash signals to write the queue first
 
 	timer_init();
 	socket_init();
@@ -378,6 +379,7 @@ int main (int argc, char **argv)
 
 	plugin_event_trigger(EVENT_ATHENA_FINAL);
 	do_final();
+	showmsg_async_stop(); // [conasync] everything logged so far reaches the file
 
 	timer_final();
 	plugins_final();
