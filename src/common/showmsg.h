@@ -99,5 +99,10 @@ extern int ShowFatalError(const char *, ...) __attribute__((format(printf,1,2)))
 // map. The hook must be cheap, non-blocking and must NOT itself call Show*() (reentrancy is
 // guarded, but still). Pass NULL to unregister.
 extern void showmsg_set_error_hook(void (*hook)(const char* msg));
+// [conasync] console output through a writer thread (core.c starts it after signals_init); stop drains and joins,
+// flush waits until everything queued is in the files. Before start / after stop the messages are written directly.
+extern void showmsg_async_start(void);
+extern void showmsg_async_stop(void);
+extern void showmsg_async_flush(void);
 
 #endif /* _SHOWMSG_H_ */

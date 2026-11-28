@@ -12,6 +12,11 @@
 #include <stdlib.h> // atexit
 
 #include <unistd.h>
+#include <pthread.h>
+#include <signal.h>
+#include <errno.h>
+#include <fcntl.h>
+#include <poll.h>
 
 #ifdef DEBUGLOGMAP
 	#define DEBUGLOGPATH "log/map-server.log"
@@ -230,6 +235,234 @@ int	FPRINTF(FILE *file, const char *fmt, ...)
 
 
 
+
+
+///////////////////////////////////////////////////////////////////////////////
+/// [conasync] Console output off the main loop (S. 2026-11-28). The servers' stdout/stderr go to log files; a write()
+/// there blocks while the kernel throttles dirty pages (prod 28.11 11:18: the map-server stood 1.4 s in its parse
+/// phase, no DB involved). showmsg_async_start() puts a pipe under fd 1 and 2: everything printed (Show*, the old
+/// printf progress bars, libraries) lands in the pipe; a reader thread empties it into memory at once, a writer
+/// thread puts it in the real files. The main loop only ever writes to a pipe that is being emptied.
+/// A crash (SIGSEGV...) writes what is still queued or in the pipe before the core dump; exit() drains it (atexit).
+/// Raw malloc/free: these threads must not use the memory manager.
+
+#define CONASYNC_MAX_BYTES (64 * 1024 * 1024) // beyond this queued, new output is dropped (and counted)
+
+struct conasync_chunk {
+	struct conasync_chunk* next;
+	int fd;			// the real descriptor it goes to
+	size_t len;
+	char data[1];
+};
+
+static pthread_mutex_t conasync_mutex = PTHREAD_MUTEX_INITIALIZER;
+static pthread_cond_t conasync_cond = PTHREAD_COND_INITIALIZER;
+static struct conasync_chunk* conasync_head = NULL;
+static struct conasync_chunk* conasync_tail = NULL;
+static size_t conasync_bytes = 0;
+static unsigned long conasync_dropped = 0;
+static int conasync_running = 0, conasync_eof = 0;
+static int conasync_real[2] = { -1, -1 };	// the original stdout / stderr
+static int conasync_pipe[2] = { -1, -1 };	// read ends of the stdout / stderr pipes
+static pthread_t conasync_reader_tid, conasync_writer_tid;
+
+static void conasync_write(int fd, const char* p, size_t n)
+{
+	while (n > 0) {
+		ssize_t w = write(fd, p, n);
+		if (w < 0 && errno == EINTR)
+			continue;
+		if (w <= 0)
+			break;
+		p += w; n -= (size_t)w;
+	}
+}
+
+static void conasync_queue(int fd, const char* data, size_t len)
+{
+	struct conasync_chunk* c = (struct conasync_chunk*)malloc(sizeof(*c) + len);
+	pthread_mutex_lock(&conasync_mutex);
+	if (c == NULL || conasync_bytes + len > CONASYNC_MAX_BYTES) {
+		conasync_dropped++;
+		pthread_mutex_unlock(&conasync_mutex);
+		free(c);
+		return;
+	}
+	c->next = NULL; c->fd = fd; c->len = len;
+	memcpy(c->data, data, len);
+	if (conasync_tail) conasync_tail->next = c; else conasync_head = c;
+	conasync_tail = c;
+	conasync_bytes += len;
+	pthread_cond_signal(&conasync_cond);
+	pthread_mutex_unlock(&conasync_mutex);
+}
+
+// Empties both pipes as fast as they fill; ends when both are closed (showmsg_async_stop restores fd 1/2).
+static void* conasync_reader(void* arg)
+{
+	char buf[65536];
+	int open_n = 2;
+	(void)arg;
+	while (open_n > 0) {
+		struct pollfd pf[2];
+		int i, n = 0, idx[2];
+		for (i = 0; i < 2; i++)
+			if (conasync_pipe[i] >= 0) { pf[n].fd = conasync_pipe[i]; pf[n].events = POLLIN; idx[n++] = i; }
+		if (poll(pf, n, -1) < 0) {
+			if (errno == EINTR) continue;
+			break;
+		}
+		for (i = 0; i < n; i++) {
+			ssize_t r;
+			if (!(pf[i].revents & (POLLIN | POLLHUP | POLLERR)))
+				continue;
+			r = read(pf[i].fd, buf, sizeof(buf));
+			if (r > 0)
+				conasync_queue(conasync_real[idx[i]], buf, (size_t)r);
+			else if (r == 0 || (errno != EINTR && errno != EAGAIN)) {
+				close(conasync_pipe[idx[i]]);
+				conasync_pipe[idx[i]] = -1;
+				open_n--;
+			}
+		}
+	}
+	pthread_mutex_lock(&conasync_mutex);
+	conasync_eof = 1;
+	pthread_cond_signal(&conasync_cond);
+	pthread_mutex_unlock(&conasync_mutex);
+	return NULL;
+}
+
+static void* conasync_writer(void* arg)
+{
+	(void)arg;
+	for (;;) {
+		struct conasync_chunk* batch;
+		unsigned long dropped;
+		pthread_mutex_lock(&conasync_mutex);
+		while (conasync_head == NULL && !conasync_eof)
+			pthread_cond_wait(&conasync_cond, &conasync_mutex);
+		if (conasync_head == NULL) { // eof and nothing left
+			pthread_mutex_unlock(&conasync_mutex);
+			break;
+		}
+		batch = conasync_head;
+		conasync_head = conasync_tail = NULL;
+		conasync_bytes = 0;
+		dropped = conasync_dropped;
+		conasync_dropped = 0;
+		pthread_mutex_unlock(&conasync_mutex);
+		if (dropped) {
+			char m[112];
+			int n = snprintf(m, sizeof(m), "\n[Warning]: showmsg: the console queue was full, %lu pieces of output dropped.\n", dropped);
+			conasync_write(conasync_real[1], m, (size_t)n);
+		}
+		while (batch) {
+			struct conasync_chunk* next = batch->next;
+			conasync_write(batch->fd, batch->data, batch->len);
+			free(batch);
+			batch = next;
+		}
+	}
+	return NULL;
+}
+
+// Crash: what is queued, then what is still in the pipes, straight to the files (no locks: the crashing thread may
+// hold one); then the default action (core dump).
+static void conasync_crash(int sn)
+{
+	struct conasync_chunk* c;
+	int i;
+	fflush(stdout); fflush(stderr); // into the pipes (best effort)
+	for (c = conasync_head; c != NULL; c = c->next)
+		conasync_write(c->fd, c->data, c->len);
+	for (i = 0; i < 2; i++) {
+		char buf[4096];
+		ssize_t r;
+		if (conasync_pipe[i] < 0)
+			continue;
+		fcntl(conasync_pipe[i], F_SETFL, O_NONBLOCK);
+		while ((r = read(conasync_pipe[i], buf, sizeof(buf))) > 0)
+			conasync_write(conasync_real[i], buf, (size_t)r);
+	}
+	signal(sn, SIG_DFL);
+	raise(sn);
+}
+
+void showmsg_async_stop(void)
+{
+	if (!conasync_running)
+		return;
+	conasync_running = 0;
+	fflush(stdout);
+	fflush(stderr);
+	dup2(conasync_real[0], 1); // the pipes' write ends go: the reader sees their end
+	dup2(conasync_real[1], 2);
+	pthread_join(conasync_reader_tid, NULL);
+	pthread_join(conasync_writer_tid, NULL);
+	close(conasync_real[0]); close(conasync_real[1]);
+	conasync_real[0] = conasync_real[1] = -1;
+}
+
+void showmsg_async_start(void)
+{
+	static const int crash_signals[] = { SIGSEGV, SIGBUS, SIGFPE, SIGILL, SIGABRT };
+	int po[2], pe[2];
+	size_t i;
+	if (conasync_running)
+		return;
+	if (isatty(1) || isatty(2))
+		return; // an interactive console: nothing to gain, and the colours/cursor codes need the tty itself
+	fflush(stdout);
+	fflush(stderr);
+	if (pipe(po) != 0)
+		return;
+	if (pipe(pe) != 0) { close(po[0]); close(po[1]); return; }
+	conasync_real[0] = dup(1);
+	conasync_real[1] = dup(2);
+	conasync_pipe[0] = po[0];
+	conasync_pipe[1] = pe[0];
+	conasync_eof = 0;
+	fcntl(po[0], F_SETFD, FD_CLOEXEC); fcntl(pe[0], F_SETFD, FD_CLOEXEC);
+	fcntl(conasync_real[0], F_SETFD, FD_CLOEXEC); fcntl(conasync_real[1], F_SETFD, FD_CLOEXEC);
+	dup2(po[1], 1); dup2(pe[1], 2);
+	close(po[1]); close(pe[1]);
+	if (pthread_create(&conasync_writer_tid, NULL, conasync_writer, NULL) != 0 ||
+		pthread_create(&conasync_reader_tid, NULL, conasync_reader, NULL) != 0) {
+		// cannot run it: back to the files as before (a started writer ends on eof)
+		dup2(conasync_real[0], 1); dup2(conasync_real[1], 2);
+		pthread_mutex_lock(&conasync_mutex); conasync_eof = 1; pthread_cond_signal(&conasync_cond); pthread_mutex_unlock(&conasync_mutex);
+		return;
+	}
+	conasync_running = 1;
+	atexit(showmsg_async_stop);
+	for (i = 0; i < sizeof(crash_signals) / sizeof(crash_signals[0]); i++) {
+		struct sigaction sa;
+		memset(&sa, 0, sizeof(sa));
+		sa.sa_handler = conasync_crash;
+		sa.sa_flags = SA_RESETHAND;
+		sigaction(crash_signals[i], &sa, NULL);
+	}
+}
+
+// Wait until the writer has put everything printed so far in the files (best effort: what is still in the pipe
+// is read within milliseconds).
+void showmsg_async_flush(void)
+{
+	int k;
+	if (!conasync_running)
+		return;
+	fflush(stdout);
+	fflush(stderr);
+	for (k = 0; k < 200; k++) { // up to 2 s
+		int empty;
+		pthread_mutex_lock(&conasync_mutex);
+		empty = conasync_head == NULL;
+		pthread_mutex_unlock(&conasync_mutex);
+		if (empty) break;
+		usleep(10000);
+	}
+}
 
 char timestamp_format[20] = ""; //For displaying Timestamps
 
