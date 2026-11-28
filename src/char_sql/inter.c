@@ -9,6 +9,7 @@
 #include "../common/malloc.h"
 #include "../common/strlib.h"
 #include "../common/showmsg.h"
+#include "../common/async_db.h"
 #include "inter.h"
 #include "int_party.h"
 #include "int_guild.h"
@@ -454,6 +455,30 @@ int sql_ping_init(void)
 
 #endif //TXT_SQL_CONVERT
 
+#ifndef TXT_SQL_CONVERT
+// [dbasync] Writes the char-server does not need an answer to (charlog, the guild tables) go to a writer thread with its
+// own connection, so a slow DB does not stop the main loop (S. 2026-11-28). FIFO: they reach the DB in the order
+// queued. Code that reads or rewrites those tables directly calls inter_write_sync() first.
+#define INTER_ADB_FLUSH_SEC 2
+static AsyncDB* inter_adb = NULL;
+
+void inter_write(const char* sql)
+{
+	if (inter_adb && async_db_submit(inter_adb, sql))
+		return;
+	if (mysql_query(&mysql_handle, sql)) { // no writer (or its queue is full): here, as before
+		ShowSQL("DB error - %s\n", mysql_error(&mysql_handle));
+		ShowDebug("at %s:%d - %.1800s\n", __FILE__, __LINE__, sql);
+	}
+}
+
+void inter_write_sync(void)
+{
+	if (inter_adb && !async_db_sync(inter_adb, 30))
+		ShowWarning("[dbasync] the queued writes did not reach the DB within 30 s, going on without them.\n");
+}
+#endif
+
 // initialize
 int inter_init_sql(const char *file)
 {
@@ -505,6 +530,10 @@ int inter_init_sql(const char *file)
 			}
 #endif //TXT_SQL_CONVERT
 	}
+#ifndef TXT_SQL_CONVERT
+	inter_adb = async_db_create("char", char_server_ip, char_server_id, char_server_pw, char_server_db, char_server_port,
+		default_codepage, INTER_ADB_FLUSH_SEC); // NULL: inter_write runs the queries here
+#endif
 
 #ifndef TXT_SQL_CONVERT
 	wis_db = db_alloc(__FILE__,__LINE__,DB_INT,DB_OPT_RELEASE_DATA,sizeof(int));
@@ -575,6 +604,8 @@ void inter_final(void)
 	inter_pet_sql_final();
 	inter_homunculus_sql_final();	//[orn]
 	inter_mercenary_sql_final();	// [Backport] hired mercenary soldier
+	async_db_destroy(inter_adb); // [dbasync] after the last guild saves above: writes the queue, joins the writer
+	inter_adb = NULL;
 
 	if (accreg_pt) aFree(accreg_pt);
 	return;
