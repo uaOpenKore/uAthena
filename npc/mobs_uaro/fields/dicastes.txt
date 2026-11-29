@@ -1,0 +1,13 @@
+//===== uAthena: spawns ported for S. 2026-11-29 ===============
+//= Port of rAthena npc/re/mobs/fields/dicastes.txt (3c130bd): the maps had no monsters.
+//= Mob names are our mob_db names; boss_monster -> monster (no such keyword here).
+//============================================================
+dic_fild01,0,0,0,0	monster	Centipede	1987,60,5000,0,0
+dic_fild01,0,0,0,0	monster	Centipede Larva	1999,30,5000,0,0
+dic_fild01,0,0,0,0	monster	Tatacho	1986,25,5000,0,0
+dic_fild01,0,0,0,0	monster	Dolomedes	2092,20,5000,0,0
+dic_fild02,0,0,0,0	monster	Bradium Golem	2024,3,5000,0,0
+dic_fild02,0,0,0,0	monster	Centipede	1987,38,5000,0,0
+dic_fild02,0,0,0,0	monster	Centipede Larva	1999,10,5000,0,0
+dic_fild02,0,0,0,0	monster	Tatacho	1986,27,5000,0,0
+dic_fild02,0,0,0,0	monster	Dolomedes	2092,87,5000,0,0
