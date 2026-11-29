@@ -1055,6 +1055,7 @@ int intif_parse_LoadStorage(int fd)
 	sd->state.storage_flag = 1;
 	clif_storagelist(sd,stor);
 	clif_updatestorageamount(sd,stor);
+	storage_cmd_fee_take(sd, 0); // [storagefee]
 
 	return 0;
 }
@@ -1112,6 +1113,7 @@ int intif_parse_LoadGuildStorage(int fd)
 	sd->state.storage_flag = 2;
 	clif_guildstoragelist(sd,gstor);
 	clif_updateguildstorageamount(sd,gstor);
+	storage_cmd_fee_take(sd, 1); // [storagefee]
 	return 0;
 }
 int intif_parse_SaveGuildStorage(int fd)

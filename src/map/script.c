@@ -8187,7 +8187,10 @@ BUILDIN_FUNC(gettimestr)
  *------------------------------------------*/
 BUILDIN_FUNC(openstorage)
 {
-	storage_storageopen(script_rid2sd(st));
+	TBL_PC *sd = script_rid2sd(st);
+	if (sd)
+		sd->storage_fee = 0; // [storagefee] an NPC opens it on its own terms
+	storage_storageopen(sd);
 	return 0;
 }
 
@@ -8195,6 +8198,8 @@ BUILDIN_FUNC(guildopenstorage)
 {
 	TBL_PC *sd=script_rid2sd(st);
 	int ret;
+	if (sd)
+		sd->storage_fee = 0; // [storagefee]
 	ret = storage_guild_storageopen(sd);
 	script_pushint(st,ret);
 	return 0;

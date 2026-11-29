@@ -14,6 +14,8 @@ struct item;
 struct map_session_data;
 
 int storage_storageopen(struct map_session_data *sd);
+int storage_cmd_fee(struct map_session_data *sd, int guild);
+void storage_cmd_fee_take(struct map_session_data *sd, int guild);
 int storage_storageadd(struct map_session_data *sd,int index,int amount);
 int storage_storageget(struct map_session_data *sd,int index,int amount);
 int storage_storageaddfromcart(struct map_session_data *sd,int index,int amount);

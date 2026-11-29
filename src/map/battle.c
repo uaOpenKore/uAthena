@@ -3888,6 +3888,9 @@ static const struct battle_data_int {
 	{ "playtime_kick_block_minutes",       &battle_config.playtime_kick_block_minutes	}, // [playlimit] ...for this long
 	{ "autoloot_price_hour_bp",            &battle_config.autoloot_price_hour_bp	}, // [autoloot] paid @autoloot, the @autopay formula
 	{ "autoloot_free_gm_level",            &battle_config.autoloot_free_gm_level	}, // [autoloot] free from this GM level
+	{ "storage_cmd_price",                 &battle_config.storage_cmd_price	}, // [storagefee] paid @storage
+	{ "gstorage_cmd_price",                &battle_config.gstorage_cmd_price	}, // [storagefee] paid @gstorage
+	{ "storage_cmd_free_gm_level",         &battle_config.storage_cmd_free_gm_level	}, // [storagefee] free from this GM level
 	{ "socket_send_coalesce_ms",           &battle_config.socket_send_coalesce_ms	}, // [perf] map-only send-coalescing window ms (<=0 off)
 	{ "socket_sndbuf_size",                &battle_config.socket_sndbuf_size		}, // [perf] SO_SNDBUF bytes per socket (0 = kernel default)
 	{ "flooritem_lifetime",                &battle_config.flooritem_lifetime		},
@@ -4331,6 +4334,9 @@ void battle_set_defaults()
 	battle_config.playtime_kick_block_minutes = 60; // [playlimit]
 	battle_config.autoloot_price_hour_bp = 0; // [autoloot]
 	battle_config.autoloot_free_gm_level = 10; // [autoloot]
+	battle_config.storage_cmd_price = 0; // [storagefee]
+	battle_config.gstorage_cmd_price = 0; // [storagefee]
+	battle_config.storage_cmd_free_gm_level = 10; // [storagefee]
 	battle_config.playtime_price_hour_bp = 0; // [playlimit]
 	battle_config.socket_send_coalesce_ms = 0; // [perf] <=0 = off (default); >0 = send-coalescing window in ms (needs socket_async_send: 1)
 	battle_config.socket_sndbuf_size = 131072; // [perf] SO_SNDBUF bytes per socket (0 = kernel default); pairs with send coalescing

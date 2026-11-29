@@ -127,6 +127,43 @@ int storage_delete(int account_id)
  * 1 - fail
  * 2 - Storage requested from char-server (will open automatically later)
  *------------------------------------------*/
+/*==========================================
+ * [storagefee] @storage / @gstorage are paid (S. 2026-11-29). The command checks the zeny and leaves the fee
+ * in sd->storage_fee; it is taken where the storage really opens (here, or when the char-server sends it), so
+ * a storage that does not open costs nothing. Returns the fee for this character (0 = free).
+ *------------------------------------------*/
+int storage_cmd_fee(struct map_session_data *sd, int guild)
+{
+	if (pc_isGM(sd) >= battle_config.storage_cmd_free_gm_level)
+		return 0;
+	return guild ? battle_config.gstorage_cmd_price : battle_config.storage_cmd_price;
+}
+
+void storage_cmd_fee_take(struct map_session_data *sd, int guild)
+{
+	char msg[128];
+	int fee = sd->storage_fee;
+	if (fee <= 0 || sd->storage_fee_guild != guild)
+		return;
+	sd->storage_fee = 0;
+	if (DIFF_TICK(gettick(), sd->storage_fee_tick) > 30000)
+		return; // an old request that never opened; this opening is not the command's
+	if (sd->status.zeny < fee) { // spent while the char-server was sending the storage
+		snprintf(msg, sizeof(msg), "Not enough zeny: %s costs %d zeny.", guild ? "@gstorage" : "@storage", fee);
+		clif_displaymessage(sd->fd, msg);
+		if (guild)
+			storage_guild_storageclose(sd);
+		else
+			storage_storageclose(sd);
+		return;
+	}
+	pc_payzeny(sd, fee);
+	if (log_config.zeny > 0)
+		log_zeny(sd, "N", sd, -fee);
+	snprintf(msg, sizeof(msg), "%s: %d zeny paid.", guild ? "Guild storage" : "Storage", fee);
+	clif_displaymessage(sd->fd, msg);
+}
+
 int storage_storageopen(struct map_session_data *sd)
 {
 	struct storage *stor;
@@ -157,6 +194,7 @@ int storage_storageopen(struct map_session_data *sd)
 	sd->state.storage_flag = 1;
 	clif_storagelist(sd,stor);
 	clif_updatestorageamount(sd,stor);
+	storage_cmd_fee_take(sd, 0); // [storagefee]
 	return 0;
 }
 
@@ -538,6 +576,7 @@ int storage_guild_storageopen(struct map_session_data *sd)
 	sd->state.storage_flag = 2;
 	clif_guildstoragelist(sd,gstor);
 	clif_updateguildstorageamount(sd,gstor);
+	storage_cmd_fee_take(sd, 1); // [storagefee]
 	return 0;
 }
 
