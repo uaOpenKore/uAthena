@@ -680,6 +680,9 @@ struct map_session_data {
 	t_tick autopay_log_tick; // [playlimit] when that zenylog line was written
 	int autoloot_paid; // [autoloot] zeny paid @autoloot took since its last zenylog line
 	t_tick autoloot_log_tick; // [autoloot] when that zenylog line was written
+	int storage_fee; // [storagefee] what @storage/@gstorage takes when the storage really opens (0 = nothing)
+	int storage_fee_guild; // [storagefee] 1: the fee is for the guild storage
+	t_tick storage_fee_tick; // [storagefee] when the command asked for it
 	unsigned short bornrok_build; // [client] N of BornRok 0.0.N.0 (map login bytes 2-3); 0 = before 0.0.64 or not BornRok
 	t_tick play_login_tick; // [playlimit] minutes on the map-server count from here (status.play_minutes before it)
 	int play_warned;        // [playlimit] the 30/10/1-minute warnings given today (playlimit_warning)

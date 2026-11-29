@@ -2122,13 +2122,22 @@ int atcommand_charspeed(const int fd, struct map_session_data* sd, const char* c
  *------------------------------------------*/
 int atcommand_storage(const int fd, struct map_session_data* sd, const char* command, const char* message)
 {
+	int fee;
 	nullpo_retr(-1, sd);
 
 	if (sd->npc_id || sd->vender_id || sd->state.trading || sd->state.storage_flag)
 		return -1;
 
+	fee = storage_cmd_fee(sd, 0); // [storagefee] paid like the Kafra (S. 2026-11-29)
+	if (fee > 0 && sd->status.zeny < fee) {
+		sprintf(atcmd_output, "Not enough zeny: @storage costs %d zeny.", fee);
+		clif_displaymessage(fd, atcmd_output);
+		return 0; // the line above says it all, no '@storage failed.'
+	}
+	sd->storage_fee = fee; sd->storage_fee_guild = 0; sd->storage_fee_tick = gettick();
 	if (storage_storageopen(sd) == 1)
 	{	//Already open.
+		sd->storage_fee = 0;
 		clif_displaymessage(fd, msg_txt(250));
 		return -1;
 	}
@@ -2142,6 +2151,7 @@ int atcommand_storage(const int fd, struct map_session_data* sd, const char* com
 int atcommand_guildstorage(const int fd, struct map_session_data* sd, const char* command, const char* message)
 {
 	struct storage *stor; //changes from Freya/Yor
+	int fee;
 	nullpo_retr(-1, sd);
 
 	if (!sd->status.guild_id) {
@@ -2161,7 +2171,17 @@ int atcommand_guildstorage(const int fd, struct map_session_data* sd, const char
 		clif_displaymessage(fd, msg_txt(251));
 		return -1;
 	}
-	storage_guild_storageopen(sd);
+	fee = storage_cmd_fee(sd, 1); // [storagefee] twice the Kafra storage (S. 2026-11-29)
+	if (fee > 0 && sd->status.zeny < fee) {
+		sprintf(atcmd_output, "Not enough zeny: @gstorage costs %d zeny.", fee);
+		clif_displaymessage(fd, atcmd_output);
+		return 0; // the line above says it all, no '@gstorage failed.'
+	}
+	sd->storage_fee = fee; sd->storage_fee_guild = 1; sd->storage_fee_tick = gettick();
+	if (storage_guild_storageopen(sd) == 1) {
+		sd->storage_fee = 0;
+		return -1;
+	}
 	return 0;
 }
 
