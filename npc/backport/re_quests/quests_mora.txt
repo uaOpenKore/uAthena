@@ -360,77 +360,77 @@ OnTouch:
 	end;
 }
 
-//[BACKPORT-UNRESOLVED:charat] -	script	#mora_bush	-1,{
-//[BACKPORT-UNRESOLVED:charat] 	if (ep14_1_bs != 3 || rand(5)) {
-//[BACKPORT-UNRESOLVED:charat] 		mes "- It's just an ordinary bush. -";
-//[BACKPORT-UNRESOLVED:charat] 		close;
-//[BACKPORT-UNRESOLVED:charat] 	}
-	//[BACKPORT-GAP:charat] set .@i, atoi(charat(strnpcinfo(2),9));
-//[BACKPORT-UNRESOLVED:charat] 	set .@rand, rand(1,3);
-//[BACKPORT-UNRESOLVED:charat] 	mes "[Unarmed Laphine]";
-//[BACKPORT-UNRESOLVED:charat] 	mes "Aaaarrrrrggggghhhhh!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!";
-//[BACKPORT-UNRESOLVED:charat] 	donpcevent "Fairy#cmd"+.@i+.@rand+"::OnEnable";
-//[BACKPORT-UNRESOLVED:charat] 	set ep14_1_bs, .@i+3;
-//[BACKPORT-UNRESOLVED:charat] 	set ep14_1_bs2, .@rand;
-//[BACKPORT-UNRESOLVED:charat] 	changequest 11183,11184;
-//[BACKPORT-UNRESOLVED:charat] 	next;
-//[BACKPORT-UNRESOLVED:charat] 	mes "- You try to talk to the Laphine, -";
-//[BACKPORT-UNRESOLVED:charat] 	mes "- who is looking around the bushes, -";
-//[BACKPORT-UNRESOLVED:charat] 	mes "- but it flew away -";
-//[BACKPORT-UNRESOLVED:charat] 	mes "- while yelling fearfully. -";
-//[BACKPORT-UNRESOLVED:charat] 	next;
-//[BACKPORT-UNRESOLVED:charat] 	mes "- What was the fairy doing? -";
-//[BACKPORT-UNRESOLVED:charat] 	mes "- You decide to look around. -";
-//[BACKPORT-UNRESOLVED:charat] 	donpcevent "Bush"+.@i+"Timer::OnEnable";
-//[BACKPORT-UNRESOLVED:charat] 	close;
-//[BACKPORT-UNRESOLVED:charat] OnEnable:
-//[BACKPORT-UNRESOLVED:charat] 	enablenpc strnpcinfo(0);
-	//[BACKPORT-GAP:charat] donpcevent "Bush"+charat(strnpcinfo(2),9)+"Timer::OnDisable";
-//[BACKPORT-UNRESOLVED:charat] 	end;
-//[BACKPORT-UNRESOLVED:charat] OnDisable:
-//[BACKPORT-UNRESOLVED:charat] 	disablenpc strnpcinfo(0);
-//[BACKPORT-UNRESOLVED:charat] 	end;
-//[BACKPORT-UNRESOLVED:charat] }
+-	script	#mora_bush	-1,{
+	if (ep14_1_bs != 3 || rand(5)) {
+		mes "- It's just an ordinary bush. -";
+		close;
+	}
+	set .@i, atoi(charat(strnpcinfo(2),9));
+	set .@rand, rand(1,3);
+	mes "[Unarmed Laphine]";
+	mes "Aaaarrrrrggggghhhhh!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!";
+	donpcevent "Fairy#cmd"+.@i+.@rand+"::OnEnable";
+	set ep14_1_bs, .@i+3;
+	set ep14_1_bs2, .@rand;
+	changequest 11183,11184;
+	next;
+	mes "- You try to talk to the Laphine, -";
+	mes "- who is looking around the bushes, -";
+	mes "- but it flew away -";
+	mes "- while yelling fearfully. -";
+	next;
+	mes "- What was the fairy doing? -";
+	mes "- You decide to look around. -";
+	donpcevent "Bush"+.@i+"Timer::OnEnable";
+	close;
+OnEnable:
+	enablenpc strnpcinfo(0);
+	donpcevent "Bush"+charat(strnpcinfo(2),9)+"Timer::OnDisable";
+	end;
+OnDisable:
+	disablenpc strnpcinfo(0);
+	end;
+}
 
-//[BACKPORT-UNRESOLVED:charat] -	script	#mora_pouch	-1,{
-//[BACKPORT-UNRESOLVED:charat] 	end;
-//[BACKPORT-UNRESOLVED:charat] OnTouch:
-	//[BACKPORT-GAP:charat] set .@i, atoi(charat(strnpcinfo(2),9));
-//[BACKPORT-UNRESOLVED:charat] 	if (ep14_1_bs == .@i+3) {
-//[BACKPORT-UNRESOLVED:charat] 		if (countitem(6390) == 0) {
-//[BACKPORT-UNRESOLVED:charat] 			if (checkweight(1201,1) == 0) {
-//[BACKPORT-UNRESOLVED:charat] 				mes " - Hang on there !! -";
-//[BACKPORT-UNRESOLVED:charat] 				mes " - You are carrying too many kinds of items - ";
-//[BACKPORT-UNRESOLVED:charat] 		   		mes " - to receive any more items. - ";
-//[BACKPORT-UNRESOLVED:charat] 				mes " - Please lighten your load - ";
-//[BACKPORT-UNRESOLVED:charat] 		   		mes " - and try again. - ";
-//[BACKPORT-UNRESOLVED:charat] 				close;
-//[BACKPORT-UNRESOLVED:charat] 			}
-//[BACKPORT-UNRESOLVED:charat] 			if (MaxWeight - Weight < 1000) {
-//[BACKPORT-UNRESOLVED:charat] 				mes " - Hang on there !! -";
-//[BACKPORT-UNRESOLVED:charat] 			 	mes " - You are carrying too much weight - ";
-//[BACKPORT-UNRESOLVED:charat] 				mes " - Please lighten your load - ";
-//[BACKPORT-UNRESOLVED:charat] 		   		mes " - and try again. - ";
-//[BACKPORT-UNRESOLVED:charat] 				close;
-//[BACKPORT-UNRESOLVED:charat] 			}
-//[BACKPORT-UNRESOLVED:charat] 			mes "- Jumble Fumble -";
-//[BACKPORT-UNRESOLVED:charat] 			mes "- Rustle Bustle -";
-//[BACKPORT-UNRESOLVED:charat] 			next;
-//[BACKPORT-UNRESOLVED:charat] 			if (rand(1,5) == 4) {
-//[BACKPORT-UNRESOLVED:charat] 				mes "- You've found a Small pouch. -";
-//[BACKPORT-UNRESOLVED:charat] 				if (ep14_1_bs2 > 0 && ep14_1_bs2 < 4)
-//[BACKPORT-UNRESOLVED:charat] 					set ep14_1_bs2, ep14_1_bs2+3;
-//[BACKPORT-UNRESOLVED:charat] 				changequest 11184,11185;
-//[BACKPORT-UNRESOLVED:charat] 				getitem 6390,1; //Small_Pocket
-//[BACKPORT-UNRESOLVED:charat] 				close;
-//[BACKPORT-UNRESOLVED:charat] 			} else {
-//[BACKPORT-UNRESOLVED:charat] 				mes "- You didn't find anything. -";
-//[BACKPORT-UNRESOLVED:charat] 				close;
-//[BACKPORT-UNRESOLVED:charat] 			}
-//[BACKPORT-UNRESOLVED:charat] 		}
-//[BACKPORT-UNRESOLVED:charat] 	}
-//[BACKPORT-UNRESOLVED:charat] 	end;
-//[BACKPORT-UNRESOLVED:charat] }
+-	script	#mora_pouch	-1,{
+	end;
+OnTouch:
+	set .@i, atoi(charat(strnpcinfo(2),9));
+	if (ep14_1_bs == .@i+3) {
+		if (countitem(6390) == 0) {
+			if (checkweight(1201,1) == 0) {
+				mes " - Hang on there !! -";
+				mes " - You are carrying too many kinds of items - ";
+		   		mes " - to receive any more items. - ";
+				mes " - Please lighten your load - ";
+		   		mes " - and try again. - ";
+				close;
+			}
+			if (MaxWeight - Weight < 1000) {
+				mes " - Hang on there !! -";
+			 	mes " - You are carrying too much weight - ";
+				mes " - Please lighten your load - ";
+		   		mes " - and try again. - ";
+				close;
+			}
+			mes "- Jumble Fumble -";
+			mes "- Rustle Bustle -";
+			next;
+			if (rand(1,5) == 4) {
+				mes "- You've found a Small pouch. -";
+				if (ep14_1_bs2 > 0 && ep14_1_bs2 < 4)
+					set ep14_1_bs2, ep14_1_bs2+3;
+				changequest 11184,11185;
+				getitem 6390,1; //Small_Pocket
+				close;
+			} else {
+				mes "- You didn't find anything. -";
+				close;
+			}
+		}
+	}
+	end;
+}
 
 -	script	#mora_fairy	-1,{
 	end;
@@ -451,69 +451,69 @@ OnTimer5000:
 	end;
 }
 
-//[BACKPORT-ORPHAN:#mora_bush] spl_fild02,79,104,0	duplicate(#mora_bush)	Bush#ep14_1_bs1	111
-//[BACKPORT-ORPHAN:#mora_pouch] spl_fild02,79,104,0	duplicate(#mora_pouch)	#ep14_1_bs1	139,2,2
+spl_fild02,79,104,0	duplicate(#mora_bush)	Bush#ep14_1_bs1	111
+spl_fild02,79,104,0	duplicate(#mora_pouch)	#ep14_1_bs1	139,2,2
 spl_fild02,79,104,6	duplicate(#mora_fairy)	Fairy#cmd11	440
 spl_fild02,79,104,6	duplicate(#mora_fairy)	Fairy#cmd12	445
 spl_fild02,79,104,6	duplicate(#mora_fairy)	Fairy#cmd13	439
 
-//[BACKPORT-ORPHAN:#mora_bush] spl_fild02,103,344,0	duplicate(#mora_bush)	Bush#ep14_1_bs2	111
-//[BACKPORT-ORPHAN:#mora_pouch] spl_fild02,103,344,0	duplicate(#mora_pouch)	#ep14_1_bs2	139,2,2
+spl_fild02,103,344,0	duplicate(#mora_bush)	Bush#ep14_1_bs2	111
+spl_fild02,103,344,0	duplicate(#mora_pouch)	#ep14_1_bs2	139,2,2
 spl_fild02,103,344,6	duplicate(#mora_fairy)	Fairy#cmd21	440
 spl_fild02,103,344,6	duplicate(#mora_fairy)	Fairy#cmd22	445
 spl_fild02,103,344,6	duplicate(#mora_fairy)	Fairy#cmd23	439
 
-//[BACKPORT-ORPHAN:#mora_bush] spl_fild02,261,323,0	duplicate(#mora_bush)	Bush#ep14_1_bs3	111
-//[BACKPORT-ORPHAN:#mora_pouch] spl_fild02,261,323,0	duplicate(#mora_pouch)	#ep14_1_bs3	139,2,2
+spl_fild02,261,323,0	duplicate(#mora_bush)	Bush#ep14_1_bs3	111
+spl_fild02,261,323,0	duplicate(#mora_pouch)	#ep14_1_bs3	139,2,2
 spl_fild02,261,323,6	duplicate(#mora_fairy)	Fairy#cmd31	440
 spl_fild02,261,323,6	duplicate(#mora_fairy)	Fairy#cmd32	445
 spl_fild02,261,323,6	duplicate(#mora_fairy)	Fairy#cmd33	439
 
-//[BACKPORT-ORPHAN:#mora_bush] spl_fild02,137,305,0	duplicate(#mora_bush)	Bush#ep14_1_bs4	111
-//[BACKPORT-ORPHAN:#mora_pouch] spl_fild02,137,305,0	duplicate(#mora_pouch)	#ep14_1_bs4	139,2,2
+spl_fild02,137,305,0	duplicate(#mora_bush)	Bush#ep14_1_bs4	111
+spl_fild02,137,305,0	duplicate(#mora_pouch)	#ep14_1_bs4	139,2,2
 spl_fild02,137,305,6	duplicate(#mora_fairy)	Fairy#cmd41	440
 spl_fild02,137,305,6	duplicate(#mora_fairy)	Fairy#cmd42	445
 spl_fild02,137,305,6	duplicate(#mora_fairy)	Fairy#cmd43	439
 
-//[BACKPORT-ORPHAN:#mora_bush] spl_fild02,23,196,0	duplicate(#mora_bush)	Bush#ep14_1_bs5	111
-//[BACKPORT-ORPHAN:#mora_pouch] spl_fild02,23,196,0	duplicate(#mora_pouch)	#ep14_1_bs5	139,2,2
+spl_fild02,23,196,0	duplicate(#mora_bush)	Bush#ep14_1_bs5	111
+spl_fild02,23,196,0	duplicate(#mora_pouch)	#ep14_1_bs5	139,2,2
 spl_fild02,23,196,6	duplicate(#mora_fairy)	Fairy#cmd51	440
 spl_fild02,23,196,6	duplicate(#mora_fairy)	Fairy#cmd52	445
 spl_fild02,23,196,6	duplicate(#mora_fairy)	Fairy#cmd53	439
 
-//[BACKPORT-ORPHAN:#mora_bush] spl_fild02,186,260,0	duplicate(#mora_bush)	Bush#ep14_1_bs6	111
-//[BACKPORT-ORPHAN:#mora_pouch] spl_fild02,186,260,0	duplicate(#mora_pouch)	#ep14_1_bs6	139,2,2
+spl_fild02,186,260,0	duplicate(#mora_bush)	Bush#ep14_1_bs6	111
+spl_fild02,186,260,0	duplicate(#mora_pouch)	#ep14_1_bs6	139,2,2
 spl_fild02,186,260,6	duplicate(#mora_fairy)	Fairy#cmd61	440
 spl_fild02,186,260,6	duplicate(#mora_fairy)	Fairy#cmd62	445
 spl_fild02,186,260,6	duplicate(#mora_fairy)	Fairy#cmd63	439
 
-//[BACKPORT-UNRESOLVED:charat] -	script	#mora_bush_timer	-1,{
-//[BACKPORT-UNRESOLVED:charat] 	end;
-//[BACKPORT-UNRESOLVED:charat] OnInit:
-//[BACKPORT-UNRESOLVED:charat] 	disablenpc strnpcinfo(0);
-//[BACKPORT-UNRESOLVED:charat] 	end;
-//[BACKPORT-UNRESOLVED:charat] OnEnable:
-//[BACKPORT-UNRESOLVED:charat] 	enablenpc strnpcinfo(0);
-//[BACKPORT-UNRESOLVED:charat] 	initnpctimer;
-//[BACKPORT-UNRESOLVED:charat] 	end;
-//[BACKPORT-UNRESOLVED:charat] OnDisable:
-//[BACKPORT-UNRESOLVED:charat] 	stopnpctimer;
-//[BACKPORT-UNRESOLVED:charat] 	disablenpc strnpcinfo(0);
-//[BACKPORT-UNRESOLVED:charat] 	end;
-//[BACKPORT-UNRESOLVED:charat] OnTimer1000:
-	//[BACKPORT-GAP:charat] donpcevent "Bush#ep14_1_bs"+charat(strnpcinfo(0),4)+"::OnDisable";
-//[BACKPORT-UNRESOLVED:charat] 	end;
-//[BACKPORT-UNRESOLVED:charat] OnTimer600000:
-	//[BACKPORT-GAP:charat] donpcevent "Bush#ep14_1_bs"+charat(strnpcinfo(0),4)+"::OnEnable";
-//[BACKPORT-UNRESOLVED:charat] 	donpcevent strnpcinfo(0)+"::OnDisable";
-//[BACKPORT-UNRESOLVED:charat] 	end;
-//[BACKPORT-UNRESOLVED:charat] }
-//[BACKPORT-ORPHAN:#mora_bush_timer] spl_fild02,180,1,0	duplicate(#mora_bush_timer)	Bush1Timer	440
-//[BACKPORT-ORPHAN:#mora_bush_timer] spl_fild02,181,1,0	duplicate(#mora_bush_timer)	Bush2Timer	440
-//[BACKPORT-ORPHAN:#mora_bush_timer] spl_fild02,182,1,0	duplicate(#mora_bush_timer)	Bush3Timer	440
-//[BACKPORT-ORPHAN:#mora_bush_timer] spl_fild02,183,1,0	duplicate(#mora_bush_timer)	Bush4Timer	440
-//[BACKPORT-ORPHAN:#mora_bush_timer] spl_fild02,184,1,0	duplicate(#mora_bush_timer)	Bush5Timer	440
-//[BACKPORT-ORPHAN:#mora_bush_timer] spl_fild02,186,1,0	duplicate(#mora_bush_timer)	Bush6Timer	440
+-	script	#mora_bush_timer	-1,{
+	end;
+OnInit:
+	disablenpc strnpcinfo(0);
+	end;
+OnEnable:
+	enablenpc strnpcinfo(0);
+	initnpctimer;
+	end;
+OnDisable:
+	stopnpctimer;
+	disablenpc strnpcinfo(0);
+	end;
+OnTimer1000:
+	donpcevent "Bush#ep14_1_bs"+charat(strnpcinfo(0),4)+"::OnDisable";
+	end;
+OnTimer600000:
+	donpcevent "Bush#ep14_1_bs"+charat(strnpcinfo(0),4)+"::OnEnable";
+	donpcevent strnpcinfo(0)+"::OnDisable";
+	end;
+}
+spl_fild02,180,1,0	duplicate(#mora_bush_timer)	Bush1Timer	440
+spl_fild02,181,1,0	duplicate(#mora_bush_timer)	Bush2Timer	440
+spl_fild02,182,1,0	duplicate(#mora_bush_timer)	Bush3Timer	440
+spl_fild02,183,1,0	duplicate(#mora_bush_timer)	Bush4Timer	440
+spl_fild02,184,1,0	duplicate(#mora_bush_timer)	Bush5Timer	440
+spl_fild02,186,1,0	duplicate(#mora_bush_timer)	Bush6Timer	440
 
 spl_fild02,187,1,0	script	Field Bush Switch	440,{
 	callfunc "F_GM_NPC";
@@ -521,114 +521,110 @@ spl_fild02,187,1,0	script	Field Bush Switch	440,{
 	end;
 }
 
-//[BACKPORT-UNRESOLVED:round] splendide,183,117,4	script	Tired-looking Fairy	438,{
-//[BACKPORT-UNRESOLVED:round] 	if (!isequipped(2782)) {
-//[BACKPORT-UNRESOLVED:round] 		mes "[Tired-looking Fairy]";
-//[BACKPORT-UNRESOLVED:round] 		mes "VeOsaRiveh No ModAsh";
-//[BACKPORT-UNRESOLVED:round] 		next;
-//[BACKPORT-UNRESOLVED:round] 		mes "- You can't understand the fairy's words. -";
-//[BACKPORT-UNRESOLVED:round] 		mes "- You need something to help you interpret them. -";
-//[BACKPORT-UNRESOLVED:round] 		close;
-//[BACKPORT-UNRESOLVED:round] 	}
-//[BACKPORT-UNRESOLVED:round] 	if (ep14_1_bs < 4) {
-//[BACKPORT-UNRESOLVED:round] 		mes "[Tired-looking Fairy]";
-//[BACKPORT-UNRESOLVED:round] 		mes "I'm tired, don't talk to me.";
-//[BACKPORT-UNRESOLVED:round] 		close;
-//[BACKPORT-UNRESOLVED:round] 	} else if (ep14_1_bs < 10) {
-//[BACKPORT-UNRESOLVED:round] 		if (checkquest(11187) == -1) {
-//[BACKPORT-UNRESOLVED:round] 			if(!0) { // TODO: Confirm official dialog (is there one?)
-//[BACKPORT-UNRESOLVED:round] 				mes "[Tired-looking Fairy]";
-//[BACKPORT-UNRESOLVED:round] 				mes "I'm tired, don't talk to me.";
-//[BACKPORT-UNRESOLVED:round] 				close;
-//[BACKPORT-UNRESOLVED:round] 			}
-//[BACKPORT-UNRESOLVED:round] 			mes "[Tired-looking Fairy]";
-//[BACKPORT-UNRESOLVED:round] 			mes "I'm tired, don't talk to me.";
-//[BACKPORT-UNRESOLVED:round] 			next;
-//[BACKPORT-UNRESOLVED:round] 			select("Show the pouch.");
-//[BACKPORT-UNRESOLVED:round] 			mes "[Tired-looking Fairy]";
-//[BACKPORT-UNRESOLVED:round] 			mes "Huh?!";
-//[BACKPORT-UNRESOLVED:round] 			mes "Where did you get this from?!";
-//[BACKPORT-UNRESOLVED:round] 			next;
-//[BACKPORT-UNRESOLVED:round] 			select("I found it in the bushes.");
-//[BACKPORT-UNRESOLVED:round] 			mes "[Tired-looking Fairy]";
-//[BACKPORT-UNRESOLVED:round] 			mes "It may not look like much, but it is an important object for us. I suppose I should say thanks.";
-//[BACKPORT-UNRESOLVED:round] 			next;
-//[BACKPORT-UNRESOLVED:round] 			mes "[Tired-looking Fairy]";
-//[BACKPORT-UNRESOLVED:round] 			mes "But it won't be easy to find its owner with just the pouch...";
-//[BACKPORT-UNRESOLVED:round] 			changequest 11186,11187;
-//[BACKPORT-UNRESOLVED:round] 			next;
-//[BACKPORT-UNRESOLVED:round] 			if(select("I think I saw a fairy that might be the owner.:I'll think about it.") == 2) {
-//[BACKPORT-UNRESOLVED:round] 				mes "[Tired-looking Fairy]";
-//[BACKPORT-UNRESOLVED:round] 				mes "Then tell me if you remember anything.";
-//[BACKPORT-UNRESOLVED:round] 				close;
-//[BACKPORT-UNRESOLVED:round] 			}
-//[BACKPORT-UNRESOLVED:round] 		} else if (checkquest(11187) == 2) {
-//[BACKPORT-UNRESOLVED:round] 			mes "[Tired-looking Fairy]";
-//[BACKPORT-UNRESOLVED:round] 			mes "I hope you can find the owner.";
-//[BACKPORT-UNRESOLVED:round] 			close;
-//[BACKPORT-UNRESOLVED:round] 		}
-//[BACKPORT-UNRESOLVED:round] 		mes "[Tired-looking Fairy]";
-//[BACKPORT-UNRESOLVED:round] 		mes "Do you remember how the fairy looked?";
-//[BACKPORT-UNRESOLVED:round] 		next;
-//[BACKPORT-UNRESOLVED:round] 
-//[BACKPORT-UNRESOLVED:round] 		setarray .@Hair$[0],"blonde","grassy-green","woody-brown","sea-blue";
-//[BACKPORT-UNRESOLVED:round] 		setarray .@Skin$[0],"dark","light";
-//[BACKPORT-UNRESOLVED:round] 		setarray .@Clothing$[0],"snow-white","grape","sky-blue","grassy-green";
-//[BACKPORT-UNRESOLVED:round] 		setarray .@Wings$[0],"round","two pairs of","characteristic";
-//[BACKPORT-UNRESOLVED:round] 
-//[BACKPORT-UNRESOLVED:round] 		setarray .@i[1],
-//[BACKPORT-UNRESOLVED:round] 			select("Blonde hair:Grassy-green hair:Woody-brown hair:Sea-blue hair"),
-//[BACKPORT-UNRESOLVED:round] 			select("Dark-skinned:Light-skinned"),
-//[BACKPORT-UNRESOLVED:round] 			select("Snow-white clothing:Grape clothing:Sky-blue clothing:Grassy-green clothing"),
-//[BACKPORT-UNRESOLVED:round] 			select("Round wings:Two pairs of wings:Characteristic Wings");
-//[BACKPORT-UNRESOLVED:round] 
-//[BACKPORT-UNRESOLVED:round] 		set .@i[0], (1 << .@i[1]) | (1 << (.@i[2]+4)) | (1 << (.@i[3]+6)) | (1 << (.@i[4]+10));
-//[BACKPORT-UNRESOLVED:round] 
-//[BACKPORT-UNRESOLVED:round] 		mes "[Tired-looking Fairy]";
-//[BACKPORT-UNRESOLVED:round] 		mes "A "+.@Skin$[.@i[2]-1]+"-skinned fairy with "+.@Hair$[.@i[1]-1]+" hair and "+.@Wings$[.@i[4]-1]+" wings, dressed in "+.@Clothing$[.@i[3]-1]+" clothing.......";
-//[BACKPORT-UNRESOLVED:round] 		switch(.@i[0]) {
-//[BACKPORT-UNRESOLVED:round] 		case 4418: // Kusmi: blonde hair, light skin, grape clothing, two pairs of wings
-//[BACKPORT-UNRESOLVED:round] 			mes "Hmm...... That must be Kusmi.";
-//[BACKPORT-UNRESOLVED:round] 			next;
-//[BACKPORT-UNRESOLVED:round] 			mes "[Tired-looking Fairy]";
-//[BACKPORT-UNRESOLVED:round] 			mes "Kusmi must be roaming the area southeast of the village.";
-//[BACKPORT-UNRESOLVED:round] 			mes "Go see if she has lost her pouch.";
-//[BACKPORT-UNRESOLVED:round] 			if (ep14_1_bs2 == 7)
-//[BACKPORT-UNRESOLVED:round] 				set ep14_1_bs2,10;
-//[BACKPORT-UNRESOLVED:round] 			close;
-		//[BACKPORT-GAP:round] case 2212: // Theodore: grassy-green hair, dark skin, snow-white clothing, round wings
-//[BACKPORT-UNRESOLVED:round] 			mes "Hmm......That must be Theodore.";
-//[BACKPORT-UNRESOLVED:round] 			next;
-//[BACKPORT-UNRESOLVED:round] 			mes "[Tired-looking Fairy]";
-//[BACKPORT-UNRESOLVED:round] 			mes "Theodore must be roaming the area northeast of the village.";
-//[BACKPORT-UNRESOLVED:round] 			mes "Go see if he has lost his pouch.";
-//[BACKPORT-UNRESOLVED:round] 			if (ep14_1_bs2 == 8)
-//[BACKPORT-UNRESOLVED:round] 				set ep14_1_bs2,11;
-//[BACKPORT-UNRESOLVED:round] 			close;
-//[BACKPORT-UNRESOLVED:round] 		case 9264: // Pauchon: sea-blue hair, dark skin, grassy-green clothing, characteristic wings
-//[BACKPORT-UNRESOLVED:round] 			mes "Hmm......That must be Pauchon.";
-//[BACKPORT-UNRESOLVED:round] 			next;
-//[BACKPORT-UNRESOLVED:round] 			mes "[Tired-looking Fairy]";
-//[BACKPORT-UNRESOLVED:round] 			mes "Pauchon must be roaming the area north of the village.";
-//[BACKPORT-UNRESOLVED:round] 			mes "Go see if she has lost her pouch.";
-//[BACKPORT-UNRESOLVED:round] 			if (ep14_1_bs2 == 9)
-//[BACKPORT-UNRESOLVED:round] 				set ep14_1_bs2,12;
-//[BACKPORT-UNRESOLVED:round] 			close;
-//[BACKPORT-UNRESOLVED:round] 		default:
-//[BACKPORT-UNRESOLVED:round] 			next;
-//[BACKPORT-UNRESOLVED:round] 			mes "[Tired-looking Fairy]";
-//[BACKPORT-UNRESOLVED:round] 			mes "Hmm...";
-//[BACKPORT-UNRESOLVED:round] 			mes "I don't remember seeing such a fairy.";
-//[BACKPORT-UNRESOLVED:round] 			mes "Are you sure you're not mistaken?";
-//[BACKPORT-UNRESOLVED:round] 			mes "Try to remember it again.";
-//[BACKPORT-UNRESOLVED:round] 			close;
-//[BACKPORT-UNRESOLVED:round] 		}
-//[BACKPORT-UNRESOLVED:round] 	}
-//[BACKPORT-UNRESOLVED:round] 	mes "[Tired-looking Fairy]";
-//[BACKPORT-UNRESOLVED:round] 	mes "What's up?";
-//[BACKPORT-UNRESOLVED:round] 	mes "Did you find the owner of the pouch?";
-//[BACKPORT-UNRESOLVED:round] 	close;
-//[BACKPORT-UNRESOLVED:round] }
+splendide,183,117,4	script	Tired-looking Fairy	438,{
+	if (!isequipped(2782)) {
+		mes "[Tired-looking Fairy]";
+		mes "VeOsaRiveh No ModAsh";
+		next;
+		mes "- You can't understand the fairy's words. -";
+		mes "- You need something to help you interpret them. -";
+		close;
+	}
+	if (ep14_1_bs < 4) {
+		mes "[Tired-looking Fairy]";
+		mes "I'm tired, don't talk to me.";
+		close;
+	} else if (ep14_1_bs < 10) {
+		if (checkquest(11187) == -1) {
+			if(!isbegin_quest(11186)) { // TODO: Confirm official dialog (is there one?)
+				mes "[Tired-looking Fairy]";
+				mes "I'm tired, don't talk to me.";
+				close;
+			}
+			mes "[Tired-looking Fairy]";
+			mes "I'm tired, don't talk to me.";
+			next;
+			select("Show the pouch.");
+			mes "[Tired-looking Fairy]";
+			mes "Huh?!";
+			mes "Where did you get this from?!";
+			next;
+			select("I found it in the bushes.");
+			mes "[Tired-looking Fairy]";
+			mes "It may not look like much, but it is an important object for us. I suppose I should say thanks.";
+			next;
+			mes "[Tired-looking Fairy]";
+			mes "But it won't be easy to find its owner with just the pouch...";
+			changequest 11186,11187;
+			next;
+			if(select("I think I saw a fairy that might be the owner.:I'll think about it.") == 2) {
+				mes "[Tired-looking Fairy]";
+				mes "Then tell me if you remember anything.";
+				close;
+			}
+		} else if (checkquest(11187) == 2) {
+			mes "[Tired-looking Fairy]";
+			mes "I hope you can find the owner.";
+			close;
+		}
+		mes "[Tired-looking Fairy]";
+		mes "Do you remember how the fairy looked?";
+		next;
+
+		setarray .@Hair$[0],"blonde","grassy-green","woody-brown","sea-blue";
+		setarray .@Skin$[0],"dark","light";
+		setarray .@Clothing$[0],"snow-white","grape","sky-blue","grassy-green";
+		setarray .@Wings$[0],"round","two pairs of","characteristic";
+
+		setarray .@i[1], select("Blonde hair:Grassy-green hair:Woody-brown hair:Sea-blue hair"), select("Dark-skinned:Light-skinned"), select("Snow-white clothing:Grape clothing:Sky-blue clothing:Grassy-green clothing"), select("Round wings:Two pairs of wings:Characteristic Wings");
+
+		set .@i[0], (1 << .@i[1]) | (1 << (.@i[2]+4)) | (1 << (.@i[3]+6)) | (1 << (.@i[4]+10));
+
+		mes "[Tired-looking Fairy]";
+		mes "A "+.@Skin$[.@i[2]-1]+"-skinned fairy with "+.@Hair$[.@i[1]-1]+" hair and "+.@Wings$[.@i[4]-1]+" wings, dressed in "+.@Clothing$[.@i[3]-1]+" clothing.......";
+		switch(.@i[0]) {
+		case 4418: // Kusmi: blonde hair, light skin, grape clothing, two pairs of wings
+			mes "Hmm...... That must be Kusmi.";
+			next;
+			mes "[Tired-looking Fairy]";
+			mes "Kusmi must be roaming the area southeast of the village.";
+			mes "Go see if she has lost her pouch.";
+			if (ep14_1_bs2 == 7)
+				set ep14_1_bs2,10;
+			close;
+		case 2212: // Theodore: grassy-green hair, dark skin, snow-white clothing, round wings
+			mes "Hmm......That must be Theodore.";
+			next;
+			mes "[Tired-looking Fairy]";
+			mes "Theodore must be roaming the area northeast of the village.";
+			mes "Go see if he has lost his pouch.";
+			if (ep14_1_bs2 == 8)
+				set ep14_1_bs2,11;
+			close;
+		case 9264: // Pauchon: sea-blue hair, dark skin, grassy-green clothing, characteristic wings
+			mes "Hmm......That must be Pauchon.";
+			next;
+			mes "[Tired-looking Fairy]";
+			mes "Pauchon must be roaming the area north of the village.";
+			mes "Go see if she has lost her pouch.";
+			if (ep14_1_bs2 == 9)
+				set ep14_1_bs2,12;
+			close;
+		default:
+			next;
+			mes "[Tired-looking Fairy]";
+			mes "Hmm...";
+			mes "I don't remember seeing such a fairy.";
+			mes "Are you sure you're not mistaken?";
+			mes "Try to remember it again.";
+			close;
+		}
+	}
+	mes "[Tired-looking Fairy]";
+	mes "What's up?";
+	mes "Did you find the owner of the pouch?";
+	close;
+}
 
 splendide,119,138,4	script	Kusmi#ep14_1_bs	440,{
 	if (!isequipped(2782)) {
@@ -4227,144 +4223,144 @@ mora,113,84,0	duplicate(???#mora)	???#ep14_muk03	844,2,2
 mora,116,81,0	duplicate(???#mora)	???#ep14_muk04	844,2,2
 mora,118,86,0	duplicate(???#mora)	???#ep14_muk05	844,2,2
 
-//[BACKPORT-UNRESOLVED:charat] -	script	#mora_puddle	-1,{
-	//[BACKPORT-GAP:charat] set .@i, atoi(charat(strnpcinfo(2),9));
-//[BACKPORT-UNRESOLVED:charat] 
+-	script	#mora_puddle	-1,{
+	set .@i, atoi(charat(strnpcinfo(2),9));
+
 	// This script has a lot of checks,
 	// so arrays are only set when used.
-//[BACKPORT-UNRESOLVED:charat] 	setarray .@quest1[1],5024,5025,5026,5027;
-//[BACKPORT-UNRESOLVED:charat] 	setarray .@dir$[1],"east","west","south","north";
-//[BACKPORT-UNRESOLVED:charat] 
-//[BACKPORT-UNRESOLVED:charat] 	if (checkquest(.@quest1[.@i]) > -1) {
-//[BACKPORT-UNRESOLVED:charat] 		if (countitem(6389) == 0) {
-//[BACKPORT-UNRESOLVED:charat] 			mes "This appears to be the puddle to the "+.@dir$[.@i];
-//[BACKPORT-UNRESOLVED:charat] 			mes "that the researcher talked about.";
-//[BACKPORT-UNRESOLVED:charat] 			mes "Will you collect a sample?";
-//[BACKPORT-UNRESOLVED:charat] 			next;
-//[BACKPORT-UNRESOLVED:charat] 			if(select("Collect a sample.:Don't collect a sample.") == 2)
-//[BACKPORT-UNRESOLVED:charat] 				close;
-//[BACKPORT-UNRESOLVED:charat] 			if (countitem(1092) == 0) {
-//[BACKPORT-UNRESOLVED:charat] 				mes "You have no empty sample tubes.";
-//[BACKPORT-UNRESOLVED:charat] 				close;
-//[BACKPORT-UNRESOLVED:charat] 			}
-//[BACKPORT-UNRESOLVED:charat] 			progressbar "ffff00",5;
-//[BACKPORT-UNRESOLVED:charat] 			if (checkweight(6389,1) == 0) {
-//[BACKPORT-UNRESOLVED:charat] 				mes "You have so many items";
-//[BACKPORT-UNRESOLVED:charat] 				mes "that it is difficult to collect samples.";
-//[BACKPORT-UNRESOLVED:charat] 				mes "You will have to lighten your load and come back.";
-//[BACKPORT-UNRESOLVED:charat] 				close;
-//[BACKPORT-UNRESOLVED:charat] 			}
-//[BACKPORT-UNRESOLVED:charat] 			mes "You have collected a sample from the puddle to the "+.@dir$[.@i]+".";
-//[BACKPORT-UNRESOLVED:charat] 			delitem 1092,1; //Empty_Cylinder
-//[BACKPORT-UNRESOLVED:charat] 			getitem 6389,1; //Puddle_R_Sample
-//[BACKPORT-UNRESOLVED:charat] 			close;
-//[BACKPORT-UNRESOLVED:charat] 		} else {
-//[BACKPORT-UNRESOLVED:charat] 			mes "You already have a sample.";
-//[BACKPORT-UNRESOLVED:charat] 			close;
-//[BACKPORT-UNRESOLVED:charat] 		}
-//[BACKPORT-UNRESOLVED:charat] 	}
-//[BACKPORT-UNRESOLVED:charat] 
-//[BACKPORT-UNRESOLVED:charat] 	set .@quest1[0], .@quest1[.@i];
-//[BACKPORT-UNRESOLVED:charat] 	set .@dir$[0], .@dir$[.@i];
-//[BACKPORT-UNRESOLVED:charat] 	deletearray .@quest1[.@i],1;
-//[BACKPORT-UNRESOLVED:charat] 	deletearray .@dir$[.@i],1;
-//[BACKPORT-UNRESOLVED:charat] 
-//[BACKPORT-UNRESOLVED:charat] 	if (checkquest(.@quest1[1]) > -1 || checkquest(.@quest1[2]) > -1 || checkquest(.@quest1[3]) > -1) {
-//[BACKPORT-UNRESOLVED:charat] 		for(set .@j,1; .@j<=3; set .@j,.@j+1) {
-//[BACKPORT-UNRESOLVED:charat] 			if (checkquest(.@quest1[.@j]) > -1)
-//[BACKPORT-UNRESOLVED:charat] 				break;
-//[BACKPORT-UNRESOLVED:charat] 		}
-//[BACKPORT-UNRESOLVED:charat] 		mes "This is not the puddle to the "+.@dir$[.@j]+".";
-//[BACKPORT-UNRESOLVED:charat] 		close;
-//[BACKPORT-UNRESOLVED:charat] 	}
-//[BACKPORT-UNRESOLVED:charat] 
-//[BACKPORT-UNRESOLVED:charat] 	setarray .@quest2[1],5030,5031,5032,5033;
-//[BACKPORT-UNRESOLVED:charat] 	set .@quest2[0], .@quest2[.@i];
-//[BACKPORT-UNRESOLVED:charat] 	deletearray .@quest2[.@i],1;
-//[BACKPORT-UNRESOLVED:charat] 
-//[BACKPORT-UNRESOLVED:charat] 	if (ep14_1_goki == 30 && checkquest(.@quest2[0]) > -1) {
-//[BACKPORT-UNRESOLVED:charat] 		mes "You arrived at the puddle to the "+.@dir$[0]+".";
-//[BACKPORT-UNRESOLVED:charat] 		mes "You should look for the unidentified creature's family.";
-//[BACKPORT-UNRESOLVED:charat] 		next;
-//[BACKPORT-UNRESOLVED:charat] 		mes "["+strcharinfo(0)+"]";
-//[BACKPORT-UNRESOLVED:charat] 		mes "Fish~ Fish~";
-//[BACKPORT-UNRESOLVED:charat] 		next;
-//[BACKPORT-UNRESOLVED:charat] 		mes "When you called out, an answer came";
-//[BACKPORT-UNRESOLVED:charat] 		mes "from the puddle.";
-//[BACKPORT-UNRESOLVED:charat] 		next;
-//[BACKPORT-UNRESOLVED:charat] 		mes "[???]";
-//[BACKPORT-UNRESOLVED:charat] 		mes "Who? Fisher? Go!";
-//[BACKPORT-UNRESOLVED:charat] 		next;
-//[BACKPORT-UNRESOLVED:charat] 		select("I'm looking for a particular fish's family.");
-//[BACKPORT-UNRESOLVED:charat] 		mes "[???]";
-//[BACKPORT-UNRESOLVED:charat] 		mes "Family? What be that fish name?";
-//[BACKPORT-UNRESOLVED:charat] 		next;
-//[BACKPORT-UNRESOLVED:charat] 		mes "What was the name of the unidentified creature?";
-//[BACKPORT-UNRESOLVED:charat] 		next;
-//[BACKPORT-UNRESOLVED:charat] 		input .@inputstr$;
-//[BACKPORT-UNRESOLVED:charat] 		if (.@inputstr$ != "Fishee") {
-//[BACKPORT-UNRESOLVED:charat] 			mes "[???]";
-//[BACKPORT-UNRESOLVED:charat] 			mes "No Family. "+.@inputstr$+" No.";
-//[BACKPORT-UNRESOLVED:charat] 			mes "You go.";
-//[BACKPORT-UNRESOLVED:charat] 			next;
-//[BACKPORT-UNRESOLVED:charat] 			mes "It appears that the unidentified creature's family is not here.";
-//[BACKPORT-UNRESOLVED:charat] 			close;
-//[BACKPORT-UNRESOLVED:charat] 		}
-//[BACKPORT-UNRESOLVED:charat] 		mes "[???]";
-//[BACKPORT-UNRESOLVED:charat] 		mes .@inputstr$+"? Oh... How...";
-//[BACKPORT-UNRESOLVED:charat] 		mes "Husband here come. Your son.";
-//[BACKPORT-UNRESOLVED:charat] 		mes "News here.";
-//[BACKPORT-UNRESOLVED:charat] 		next;
-//[BACKPORT-UNRESOLVED:charat] 		mes "Another creature from the puddle spoke to you.";
-//[BACKPORT-UNRESOLVED:charat] 		next;
-//[BACKPORT-UNRESOLVED:charat] 		mes "[????]";
-//[BACKPORT-UNRESOLVED:charat] 		mes "What? Missing son news?";
-//[BACKPORT-UNRESOLVED:charat] 		next;
-//[BACKPORT-UNRESOLVED:charat] 		mes "The two fish were very excited,";
-//[BACKPORT-UNRESOLVED:charat] 		mes "and their conversation was hard to follow.";
-//[BACKPORT-UNRESOLVED:charat] 		mes "You waited for them to calm down";
-//[BACKPORT-UNRESOLVED:charat] 		mes "and told them the full story.";
-//[BACKPORT-UNRESOLVED:charat] 		next;
-//[BACKPORT-UNRESOLVED:charat] 		mes "[Fishee's Dad]";
-//[BACKPORT-UNRESOLVED:charat] 		mes "Yes... At night, son";
-//[BACKPORT-UNRESOLVED:charat] 		mes "gone... Night fishers.";
-//[BACKPORT-UNRESOLVED:charat] 		mes "Son stupid. Caught. Dead. OK.";
-//[BACKPORT-UNRESOLVED:charat] 		next;
-//[BACKPORT-UNRESOLVED:charat] 		mes "[Fishee's Mom]";
-//[BACKPORT-UNRESOLVED:charat] 		mes "Fishee alive. Great. Great.";
-//[BACKPORT-UNRESOLVED:charat] 		next;
-//[BACKPORT-UNRESOLVED:charat] 		mes "[Fishee's Dad]";
-//[BACKPORT-UNRESOLVED:charat] 		mes "Yes... Human give son news.";
-//[BACKPORT-UNRESOLVED:charat] 		mes "Thanks. Son,";
-//[BACKPORT-UNRESOLVED:charat] 		mes "We okay. Happy. Here. You tell son.";
-//[BACKPORT-UNRESOLVED:charat] 		changequest .@quest2[0],5034;
-//[BACKPORT-UNRESOLVED:charat] 		close;
-//[BACKPORT-UNRESOLVED:charat] 	} else if (checkquest(5034) > -1 && checkquest(5034) < 2) {
-//[BACKPORT-UNRESOLVED:charat] 		mes "[Fishee's Dad]";
-//[BACKPORT-UNRESOLVED:charat] 		mes "Yes... Human give son news.";
-//[BACKPORT-UNRESOLVED:charat] 		mes "Thanks. Son,";
-//[BACKPORT-UNRESOLVED:charat] 		mes "We okay. Happy. Here. You tell son.";
-//[BACKPORT-UNRESOLVED:charat] 		close;
-//[BACKPORT-UNRESOLVED:charat] 	} else if (checkquest(.@quest2[1]) > -1 || checkquest(.@quest2[2]) > -1 || checkquest(.@quest2[3]) > -1) {
-//[BACKPORT-UNRESOLVED:charat] 		mes "You arrived at the puddle to the "+.@dir$[0]+".";
-//[BACKPORT-UNRESOLVED:charat] 		mes "You should look for the unidentified creature's family.";
-//[BACKPORT-UNRESOLVED:charat] 		next;
-//[BACKPORT-UNRESOLVED:charat] 		mes "["+strcharinfo(0)+"]";
-//[BACKPORT-UNRESOLVED:charat] 		mes "Fish~ Fish~";
-//[BACKPORT-UNRESOLVED:charat] 		next;
-//[BACKPORT-UNRESOLVED:charat] 		mes "You yelled out loud for fish,";
-//[BACKPORT-UNRESOLVED:charat] 		mes "but there is no response.";
-//[BACKPORT-UNRESOLVED:charat] 		mes "I don't think anybody lives";
-//[BACKPORT-UNRESOLVED:charat] 		mes "in this puddle.";
-//[BACKPORT-UNRESOLVED:charat] 		close;
-//[BACKPORT-UNRESOLVED:charat] 	}
-//[BACKPORT-UNRESOLVED:charat] 	mes "You see a puddle with a calm surface.";
-//[BACKPORT-UNRESOLVED:charat] 	close;
-//[BACKPORT-UNRESOLVED:charat] }
-//[BACKPORT-ORPHAN:#mora_puddle] bif_fild02,315,285,0	duplicate(#mora_puddle)	Puddle#ep14_muk01	844
-//[BACKPORT-ORPHAN:#mora_puddle] bif_fild02,65,109,0	duplicate(#mora_puddle)	Puddle#ep14_muk02	844
-//[BACKPORT-ORPHAN:#mora_puddle] bif_fild02,223,71,0	duplicate(#mora_puddle)	Puddle#ep14_muk03	844
-//[BACKPORT-ORPHAN:#mora_puddle] bif_fild02,113,340,0	duplicate(#mora_puddle)	Puddle#ep14_muk04	844
+	setarray .@quest1[1],5024,5025,5026,5027;
+	setarray .@dir$[1],"east","west","south","north";
+
+	if (checkquest(.@quest1[.@i]) > -1) {
+		if (countitem(6389) == 0) {
+			mes "This appears to be the puddle to the "+.@dir$[.@i];
+			mes "that the researcher talked about.";
+			mes "Will you collect a sample?";
+			next;
+			if(select("Collect a sample.:Don't collect a sample.") == 2)
+				close;
+			if (countitem(1092) == 0) {
+				mes "You have no empty sample tubes.";
+				close;
+			}
+			progressbar "ffff00",5;
+			if (checkweight(6389,1) == 0) {
+				mes "You have so many items";
+				mes "that it is difficult to collect samples.";
+				mes "You will have to lighten your load and come back.";
+				close;
+			}
+			mes "You have collected a sample from the puddle to the "+.@dir$[.@i]+".";
+			delitem 1092,1; //Empty_Cylinder
+			getitem 6389,1; //Puddle_R_Sample
+			close;
+		} else {
+			mes "You already have a sample.";
+			close;
+		}
+	}
+
+	set .@quest1[0], .@quest1[.@i];
+	set .@dir$[0], .@dir$[.@i];
+	deletearray .@quest1[.@i],1;
+	deletearray .@dir$[.@i],1;
+
+	if (checkquest(.@quest1[1]) > -1 || checkquest(.@quest1[2]) > -1 || checkquest(.@quest1[3]) > -1) {
+		for(set .@j,1; .@j<=3; set .@j,.@j+1) {
+			if (checkquest(.@quest1[.@j]) > -1)
+				break;
+		}
+		mes "This is not the puddle to the "+.@dir$[.@j]+".";
+		close;
+	}
+
+	setarray .@quest2[1],5030,5031,5032,5033;
+	set .@quest2[0], .@quest2[.@i];
+	deletearray .@quest2[.@i],1;
+
+	if (ep14_1_goki == 30 && checkquest(.@quest2[0]) > -1) {
+		mes "You arrived at the puddle to the "+.@dir$[0]+".";
+		mes "You should look for the unidentified creature's family.";
+		next;
+		mes "["+strcharinfo(0)+"]";
+		mes "Fish~ Fish~";
+		next;
+		mes "When you called out, an answer came";
+		mes "from the puddle.";
+		next;
+		mes "[???]";
+		mes "Who? Fisher? Go!";
+		next;
+		select("I'm looking for a particular fish's family.");
+		mes "[???]";
+		mes "Family? What be that fish name?";
+		next;
+		mes "What was the name of the unidentified creature?";
+		next;
+		input .@inputstr$;
+		if (.@inputstr$ != "Fishee") {
+			mes "[???]";
+			mes "No Family. "+.@inputstr$+" No.";
+			mes "You go.";
+			next;
+			mes "It appears that the unidentified creature's family is not here.";
+			close;
+		}
+		mes "[???]";
+		mes .@inputstr$+"? Oh... How...";
+		mes "Husband here come. Your son.";
+		mes "News here.";
+		next;
+		mes "Another creature from the puddle spoke to you.";
+		next;
+		mes "[????]";
+		mes "What? Missing son news?";
+		next;
+		mes "The two fish were very excited,";
+		mes "and their conversation was hard to follow.";
+		mes "You waited for them to calm down";
+		mes "and told them the full story.";
+		next;
+		mes "[Fishee's Dad]";
+		mes "Yes... At night, son";
+		mes "gone... Night fishers.";
+		mes "Son stupid. Caught. Dead. OK.";
+		next;
+		mes "[Fishee's Mom]";
+		mes "Fishee alive. Great. Great.";
+		next;
+		mes "[Fishee's Dad]";
+		mes "Yes... Human give son news.";
+		mes "Thanks. Son,";
+		mes "We okay. Happy. Here. You tell son.";
+		changequest .@quest2[0],5034;
+		close;
+	} else if (checkquest(5034) > -1 && checkquest(5034) < 2) {
+		mes "[Fishee's Dad]";
+		mes "Yes... Human give son news.";
+		mes "Thanks. Son,";
+		mes "We okay. Happy. Here. You tell son.";
+		close;
+	} else if (checkquest(.@quest2[1]) > -1 || checkquest(.@quest2[2]) > -1 || checkquest(.@quest2[3]) > -1) {
+		mes "You arrived at the puddle to the "+.@dir$[0]+".";
+		mes "You should look for the unidentified creature's family.";
+		next;
+		mes "["+strcharinfo(0)+"]";
+		mes "Fish~ Fish~";
+		next;
+		mes "You yelled out loud for fish,";
+		mes "but there is no response.";
+		mes "I don't think anybody lives";
+		mes "in this puddle.";
+		close;
+	}
+	mes "You see a puddle with a calm surface.";
+	close;
+}
+bif_fild02,315,285,0	duplicate(#mora_puddle)	Puddle#ep14_muk01	844
+bif_fild02,65,109,0	duplicate(#mora_puddle)	Puddle#ep14_muk02	844
+bif_fild02,223,71,0	duplicate(#mora_puddle)	Puddle#ep14_muk03	844
+bif_fild02,113,340,0	duplicate(#mora_puddle)	Puddle#ep14_muk04	844
 
 // Mora Daily Quests :: ep14_1_dealer
 //============================================================
@@ -5088,25 +5084,25 @@ mora,104,172,7	script	Victim#pa0829	520,{
 	close;
 }
 
-//[BACKPORT-UNRESOLVED:freeloop] sec_in02,29,34,5	script	Initializing Mora Sanjo	453,{
-//[BACKPORT-UNRESOLVED:freeloop] 	callfunc "F_GM_NPC";
-//[BACKPORT-UNRESOLVED:freeloop] 	mes "Enter your password";
-//[BACKPORT-UNRESOLVED:freeloop] 	if (callfunc("F_GM_NPC","1854",1) == 0) {
-//[BACKPORT-UNRESOLVED:freeloop] 		mes "Hehe";
-//[BACKPORT-UNRESOLVED:freeloop] 		close;
-//[BACKPORT-UNRESOLVED:freeloop] 	} else {
-//[BACKPORT-UNRESOLVED:freeloop] 		mes "[Initialization]";
-//[BACKPORT-UNRESOLVED:freeloop] 		mes "14.1 Initializing all quest window include related daily quest and map and so on";
-		//[BACKPORT-GAP:freeloop] freeloop(1);
-//[BACKPORT-UNRESOLVED:freeloop] 		for(set .@i,12225; .@i<=12353; set .@i,.@i+1) {
-//[BACKPORT-UNRESOLVED:freeloop] 			if (checkquest(.@i) > -1)
-//[BACKPORT-UNRESOLVED:freeloop] 				erasequest .@i;
-//[BACKPORT-UNRESOLVED:freeloop] 		}
-		//[BACKPORT-GAP:freeloop] freeloop(0);
-//[BACKPORT-UNRESOLVED:freeloop] 		set ep14_1_mistwoods,10;
-//[BACKPORT-UNRESOLVED:freeloop] 		close;
-//[BACKPORT-UNRESOLVED:freeloop] 	}
-//[BACKPORT-UNRESOLVED:freeloop] }
+sec_in02,29,34,5	script	Initializing Mora Sanjo	453,{
+	callfunc "F_GM_NPC";
+	mes "Enter your password";
+	if (callfunc("F_GM_NPC","1854",1) == 0) {
+		mes "Hehe";
+		close;
+	} else {
+		mes "[Initialization]";
+		mes "14.1 Initializing all quest window include related daily quest and map and so on";
+		freeloop(1);
+		for(set .@i,12225; .@i<=12353; set .@i,.@i+1) {
+			if (checkquest(.@i) > -1)
+				erasequest .@i;
+		}
+		freeloop(0);
+		set ep14_1_mistwoods,10;
+		close;
+	}
+}
 
 // Mora Daily Quests - Souls :: md_cadaver_in
 //============================================================

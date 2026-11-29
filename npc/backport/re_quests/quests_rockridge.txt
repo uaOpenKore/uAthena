@@ -14,7 +14,7 @@
 //============================================================
 
 //[BACKPORT-UNRESOLVED:questinfo] alberta,240,103,5	script	Karam Pucci#alberta	4_M_SEAMAN,3,3,{
-//[BACKPORT-UNRESOLVED:questinfo] 	if (rock_main_quest == 0 && 0 == 0) {// first time
+//[BACKPORT-UNRESOLVED:questinfo] 	if (rock_main_quest == 0 && isbegin_quest(7790) == 0) {// first time
 //[BACKPORT-UNRESOLVED:questinfo] 		if (BaseLevel < 100) {
 //[BACKPORT-UNRESOLVED:questinfo] 			mes "[Karam Pucci]";
 //[BACKPORT-UNRESOLVED:questinfo] 			mes "Hello, up-and-coming adventurer!";
@@ -166,7 +166,7 @@
 //[BACKPORT-UNRESOLVED:questinfo] 	end;
 //[BACKPORT-UNRESOLVED:questinfo] 
 //[BACKPORT-UNRESOLVED:questinfo] OnTouch:
-//[BACKPORT-UNRESOLVED:questinfo] 	if (0 == 0) {
+//[BACKPORT-UNRESOLVED:questinfo] 	if (isbegin_quest(7790) == 0) {
 //[BACKPORT-UNRESOLVED:questinfo] 		if (BaseLevel < 100)
 //[BACKPORT-UNRESOLVED:questinfo] 		    npctalk "Hello, promising adventurer! How about I introduce you to a new place for you to explore?", "", bc_self;
 //[BACKPORT-UNRESOLVED:questinfo] 		else
@@ -672,7 +672,7 @@
 //[BACKPORT-BOUNDARY:har_in01] 		close;
 //[BACKPORT-BOUNDARY:har_in01] 	}
 //[BACKPORT-BOUNDARY:har_in01] 	if (rock_main_quest == 14) {
-//[BACKPORT-BOUNDARY:har_in01] 		if (0 == 0 && countitem(25247) > 0) {
+//[BACKPORT-BOUNDARY:har_in01] 		if (isbegin_quest(7809) == 0 && countitem(25247) > 0) {
 //[BACKPORT-BOUNDARY:har_in01] 			mes "[Wyatt Warp]";
 //[BACKPORT-BOUNDARY:har_in01] 			mes "Shawn was right.";
 //[BACKPORT-BOUNDARY:har_in01] 			mes "Give me the ore.";
@@ -699,7 +699,7 @@
 //[BACKPORT-BOUNDARY:har_in01] 		close;
 //[BACKPORT-BOUNDARY:har_in01] 	}
 //[BACKPORT-BOUNDARY:har_in01] 	if (rock_main_quest == 15) {
-//[BACKPORT-BOUNDARY:har_in01] 		if (0 == 0 && countitem(25247) > 0) {
+//[BACKPORT-BOUNDARY:har_in01] 		if (isbegin_quest(7809) == 0 && countitem(25247) > 0) {
 //[BACKPORT-BOUNDARY:har_in01] 			mes "[Wyatt Warp]";
 //[BACKPORT-BOUNDARY:har_in01] 			mes "Shawn was right.";
 //[BACKPORT-BOUNDARY:har_in01] 			mes "Give me the ore.";
@@ -828,8 +828,7 @@
 //[BACKPORT-BOUNDARY:har_in01] 	close;
 //[BACKPORT-BOUNDARY:har_in01] 
 //[BACKPORT-BOUNDARY:har_in01] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW,
-//[BACKPORT-BOUNDARY:har_in01] 		"rock_main_quest == 2 || rock_main_quest == 4 || rock_main_quest == 6 || rock_main_quest == 9 || rock_main_quest == 15 || rock_main_quest == 21" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "rock_main_quest == 2 || rock_main_quest == 4 || rock_main_quest == 6 || rock_main_quest == 9 || rock_main_quest == 15 || rock_main_quest == 21" );
 	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "rock_main_quest == 14 && isbegin_quest(7809) == 0 && countitem(25247) > 0" );
 //[BACKPORT-BOUNDARY:har_in01] 	end;
 //[BACKPORT-BOUNDARY:har_in01] }
@@ -996,7 +995,7 @@
 	//[BACKPORT-GAP:ET_ANGER] emotion ET_ANGER;
 //[BACKPORT-BOUNDARY:har_in01] 	npctalk "You didn't pay the restaurant bill on purpose, so you could go to jail, and then you've fattened yourself on prison food. That's messed up!", "", bc_self;
 //[BACKPORT-BOUNDARY:har_in01] 	sleep2 1000;
-	//[BACKPORT-GAP:getnpcid,ET_HNG] emotion ET_HNG, getnpcid(0, "Egring#srdg01");
+	//[BACKPORT-GAP:ET_HNG] emotion ET_HNG, getnpcid(0, "Egring#srdg01");
 //[BACKPORT-BOUNDARY:har_in01] 	npctalk "I can't help it when the food is so delicious.", "Egring#srdg01", bc_self;
 //[BACKPORT-BOUNDARY:har_in01] 	sleep2 1000;
 //[BACKPORT-BOUNDARY:har_in01] 	npctalk "Well, that I agree.", "", bc_self;
@@ -1243,7 +1242,7 @@
 //[BACKPORT-BOUNDARY:rockrdg1] 		sleep2 2000;
 		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Johnny James#revt04" );
 //[BACKPORT-BOUNDARY:rockrdg1] 		sleep2 1000;
-		//[BACKPORT-GAP:getnpcid,ET_QUESTION] emotion ET_QUESTION, getnpcid(0,"Johnny James#revt04");
+		//[BACKPORT-GAP:ET_QUESTION] emotion ET_QUESTION, getnpcid(0,"Johnny James#revt04");
 //[BACKPORT-BOUNDARY:rockrdg1] 		npctalk "Who's this? You're not the one I was expecting.", "Johnny James#revt04", bc_self;
 //[BACKPORT-BOUNDARY:rockrdg1] 		sleep2 1000;
 		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Albert Ford#revt08" );
@@ -1267,10 +1266,10 @@
 //[BACKPORT-BOUNDARY:rockrdg1] 		sleep2 2000;
 //[BACKPORT-BOUNDARY:rockrdg1] 		npctalk "Yes. You'll have to talk to him, not Costello.", "Wyatt Warp#revt03", bc_self;
 //[BACKPORT-BOUNDARY:rockrdg1] 		sleep2 2500;
-		//[BACKPORT-GAP:getnpcid,ET_AHA] emotion ET_AHA, getnpcid(0,"Johnny James#revt04");
+		//[BACKPORT-GAP:ET_AHA] emotion ET_AHA, getnpcid(0,"Johnny James#revt04");
 //[BACKPORT-BOUNDARY:rockrdg1] 		npctalk "So the rumor was right: Costello finally got the hell out of Dodge, huh? Mwa hah hah!", "Johnny James#revt04", bc_self;
 //[BACKPORT-BOUNDARY:rockrdg1] 		sleep2 3000;
-		//[BACKPORT-GAP:getnpcid,ET_THINK] emotion ET_THINK, getnpcid(0,"Albert Ford#revt08");
+		//[BACKPORT-GAP:ET_THINK] emotion ET_THINK, getnpcid(0,"Albert Ford#revt08");
 //[BACKPORT-BOUNDARY:rockrdg1] 		npctalk "These guys could be lying.", "Albert Ford#revt08", bc_self;
 //[BACKPORT-BOUNDARY:rockrdg1] 		sleep2 3000;
 //[BACKPORT-BOUNDARY:rockrdg1] 		npctalk "What good would lying do to us? We're the beggars here. Now tell us what you want.", "Wyatt Warp#revt03", bc_self;
@@ -2223,17 +2222,17 @@
 //[BACKPORT-BOUNDARY:rockrdg1] 		mes "...I'm joking. But you'd better lighten your bag. Unless you have family to feed, carrying so much is counterproductive.";
 //[BACKPORT-BOUNDARY:rockrdg1] 		close;
 //[BACKPORT-BOUNDARY:rockrdg1] 	}
-//[BACKPORT-BOUNDARY:rockrdg1] 	if (0 != 2) {// first time
+//[BACKPORT-BOUNDARY:rockrdg1] 	if (isbegin_quest(16078) != 2) {// first time
 //[BACKPORT-BOUNDARY:rockrdg1] 		set .@player_name$, strcharinfo(0);
 //[BACKPORT-BOUNDARY:rockrdg1] 		switch( checkquest(16078,HUNTING) ) {
 //[BACKPORT-BOUNDARY:rockrdg1] 		case -1:
 //[BACKPORT-BOUNDARY:rockrdg1] 			mes "[Little Lecter]";
 //[BACKPORT-BOUNDARY:rockrdg1] 			mes "Yay, Mom's home! Mom, did you buy the juice? My agave-flavored juice!";
-			//[BACKPORT-GAP:getnpcid,ET_DELIGHT] emotion ET_DELIGHT, getnpcid(0, "Little Lecter#rrrem02");
+			//[BACKPORT-GAP:ET_DELIGHT] emotion ET_DELIGHT, getnpcid(0, "Little Lecter#rrrem02");
 //[BACKPORT-BOUNDARY:rockrdg1] 			next;
 //[BACKPORT-BOUNDARY:rockrdg1] 			mes "[Little Lecter]";
 //[BACKPORT-BOUNDARY:rockrdg1] 			mes "Err? Mom, did you fall and hurt yourself? Why're your clothes so dirty?";
-			//[BACKPORT-GAP:getnpcid,ET_QUESTION] emotion ET_QUESTION, getnpcid(0, "Little Lecter#rrrem02");
+			//[BACKPORT-GAP:ET_QUESTION] emotion ET_QUESTION, getnpcid(0, "Little Lecter#rrrem02");
 //[BACKPORT-BOUNDARY:rockrdg1] 			next;
 //[BACKPORT-BOUNDARY:rockrdg1] 			mes "[Mrs. Cacturon]";
 //[BACKPORT-BOUNDARY:rockrdg1] 			mes "Yes, I'm home. Mm, Lecter, I have something to tell you.";
@@ -2272,7 +2271,7 @@
 //[BACKPORT-BOUNDARY:rockrdg1] 			next;
 //[BACKPORT-BOUNDARY:rockrdg1] 			mes "[Little Lecter]";
 //[BACKPORT-BOUNDARY:rockrdg1] 			mes "Wah! My agave-flavored juice! Wah!";
-			//[BACKPORT-GAP:getnpcid,ET_CRY] emotion ET_CRY, getnpcid(0, "Little Lecter#rrrem02");
+			//[BACKPORT-GAP:ET_CRY] emotion ET_CRY, getnpcid(0, "Little Lecter#rrrem02");
 //[BACKPORT-BOUNDARY:rockrdg1] 			next;
 //[BACKPORT-BOUNDARY:rockrdg1] 			mes "[Mrs. Cacturon]";
 //[BACKPORT-BOUNDARY:rockrdg1] 			mes "I was on my way back from the Rock Ridge Market today when I got attacked by some coyotes.";
@@ -2351,7 +2350,7 @@
 //[BACKPORT-BOUNDARY:rockrdg1] 			next;
 //[BACKPORT-BOUNDARY:rockrdg1] 			mes "[Little Lecter]";
 //[BACKPORT-BOUNDARY:rockrdg1] 			mes "Yes, I love it! A lot! Heh heh! Thank you!";
-			//[BACKPORT-GAP:getnpcid,ET_SMILE] emotion ET_SMILE, getnpcid(0, "Little Lecter#rrrem02");
+			//[BACKPORT-GAP:ET_SMILE] emotion ET_SMILE, getnpcid(0, "Little Lecter#rrrem02");
 //[BACKPORT-BOUNDARY:rockrdg1] 			next;
 //[BACKPORT-BOUNDARY:rockrdg1] 			mes "[Mrs. Cacturon]";
 //[BACKPORT-BOUNDARY:rockrdg1] 			mes "Sigh...";
@@ -2469,7 +2468,7 @@
 //[BACKPORT-BOUNDARY:rockrdg1] }
 
 //[BACKPORT-BOUNDARY:rockrdg1] rockrdg1,339,134,3	script	Little Lecter#rrrem02	4_M_CACTUSCHILD,{
-//[BACKPORT-BOUNDARY:rockrdg1] 	if (0 == 2) {
+//[BACKPORT-BOUNDARY:rockrdg1] 	if (isbegin_quest(16078) == 2) {
 //[BACKPORT-BOUNDARY:rockrdg1] 		mes "[Little Lecter]";
 //[BACKPORT-BOUNDARY:rockrdg1] 		mes "I love agave-flavored juice. I want to drink it every day.";
 //[BACKPORT-BOUNDARY:rockrdg1] 		next;
@@ -2487,7 +2486,7 @@
 //[BACKPORT-BOUNDARY:rockrdg1] 		mes "[Little Lecter]";
 //[BACKPORT-BOUNDARY:rockrdg1] 		mes "Wah! WAH! My agave-flavored juice!";
 //[BACKPORT-BOUNDARY:rockrdg1] 		mes "*Sniffle* How many days do I have to wait to get my agave-flavored juice? Lecter doesn't want to wa... wait... BOOHOO!";
-		//[BACKPORT-GAP:getnpcid] emotion 28, getnpcid(0,"Little Lecter#rrrem02");
+//[BACKPORT-BOUNDARY:rockrdg1] 		emotion 28, getnpcid(0,"Little Lecter#rrrem02");
 //[BACKPORT-BOUNDARY:rockrdg1] 		close;
 //[BACKPORT-BOUNDARY:rockrdg1] 	case 2:
 //[BACKPORT-BOUNDARY:rockrdg1] 		if (countitem(25246) < 5) {
@@ -2511,7 +2510,7 @@
 //[BACKPORT-BOUNDARY:rockrdg1] 		mes "- A tattered fabric pouch is half buried in the mound of sand, but I'm carrying too much to examine it. I'd better lighten my bag first. -";
 //[BACKPORT-BOUNDARY:rockrdg1] 		close;
 //[BACKPORT-BOUNDARY:rockrdg1] 	}
-//[BACKPORT-BOUNDARY:rockrdg1] 	if (checkquest(16078,HUNTING) != 0 && checkquest(16078,HUNTING) != 1 || countitem("Juice_Package") > 4 || 0 == 2) {
+//[BACKPORT-BOUNDARY:rockrdg1] 	if (checkquest(16078,HUNTING) != 0 && checkquest(16078,HUNTING) != 1 || countitem("Juice_Package") > 4 || isbegin_quest(16082) == 2) {
 //[BACKPORT-BOUNDARY:rockrdg1] 		mes "- A tattered fabric pouch is half buried in the mound of sand. I think it's just trash. -";
 //[BACKPORT-BOUNDARY:rockrdg1] 		close;
 //[BACKPORT-BOUNDARY:rockrdg1] 	}
@@ -2538,7 +2537,7 @@
 //[BACKPORT-BOUNDARY:rockrdg1] 	}
 //[BACKPORT-BOUNDARY:rockrdg1] 	close;
 //[BACKPORT-BOUNDARY:rockrdg1] OnTouch:
-//[BACKPORT-BOUNDARY:rockrdg1] 	if (checkquest(16078,HUNTING) != 0 && checkquest(16078,HUNTING) != 1 || countitem("Juice_Package") > 4 || 0 == 2)
+//[BACKPORT-BOUNDARY:rockrdg1] 	if (checkquest(16078,HUNTING) != 0 && checkquest(16078,HUNTING) != 1 || countitem("Juice_Package") > 4 || isbegin_quest(16082) == 2)
 		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Suspicious Sand Mound#rremef05" );
 //[BACKPORT-BOUNDARY:rockrdg1] 	else
 		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Suspicious Sand Mound#rremef05" );
@@ -2558,7 +2557,7 @@
 //[BACKPORT-BOUNDARY:rockrdg1] 	set .@quest_id, callsub( S_Quest );
 //[BACKPORT-BOUNDARY:rockrdg1] 	set .@npc_name$, callsub( S_Name );
 //[BACKPORT-BOUNDARY:rockrdg1] 
-//[BACKPORT-BOUNDARY:rockrdg1] 	if (checkquest(16078,HUNTING) != 0 && checkquest(16078,HUNTING) != 1 || countitem("Juice_Package") > 4 || 0 == 2) {
+//[BACKPORT-BOUNDARY:rockrdg1] 	if (checkquest(16078,HUNTING) != 0 && checkquest(16078,HUNTING) != 1 || countitem("Juice_Package") > 4 || isbegin_quest(.@quest_id) == 2) {
 //[BACKPORT-BOUNDARY:rockrdg1] 		mes "- Someone must have piled this mound of sand. -";
 //[BACKPORT-BOUNDARY:rockrdg1] 		close;
 //[BACKPORT-BOUNDARY:rockrdg1] 	}
@@ -2596,9 +2595,9 @@
 //[BACKPORT-BOUNDARY:rockrdg1] 
 //[BACKPORT-BOUNDARY:rockrdg1] S_Quest:
 //[BACKPORT-BOUNDARY:rockrdg1] 	if (compare(strnpcinfo(2), "rremef"))
-		//[BACKPORT-GAP:replacestr] .@id = atoi( replacestr( strnpcinfo(2), "rremef", "" ) );
+//[BACKPORT-BOUNDARY:rockrdg1] 		set .@id, atoi( replacestr( strnpcinfo(2), "rremef", "" ) );
 //[BACKPORT-BOUNDARY:rockrdg1] 	else {
-		//[BACKPORT-GAP:replacestr] .@id = atoi( replacestr( strnpcinfo(2), "rrem", "" ) );
+//[BACKPORT-BOUNDARY:rockrdg1] 		set .@id, atoi( replacestr( strnpcinfo(2), "rrem", "" ) );
 //[BACKPORT-BOUNDARY:rockrdg1] 		set .@id, .@id + 4;
 //[BACKPORT-BOUNDARY:rockrdg1] 	}
 //[BACKPORT-BOUNDARY:rockrdg1] 	return (16084 - 6 + .@id);
@@ -2606,7 +2605,7 @@
 //[BACKPORT-BOUNDARY:rockrdg1] S_Name:
 //[BACKPORT-BOUNDARY:rockrdg1] 	if (compare(strnpcinfo(2), "rremef"))
 //[BACKPORT-BOUNDARY:rockrdg1] 		return strnpcinfo(2);
-	//[BACKPORT-GAP:replacestr] .@id = atoi( replacestr( strnpcinfo(2), "rrem", "" ) );
+//[BACKPORT-BOUNDARY:rockrdg1] 	set .@id, atoi( replacestr( strnpcinfo(2), "rrem", "" ) );
 //[BACKPORT-BOUNDARY:rockrdg1] 	set .@id, .@id + 4;
 //[BACKPORT-BOUNDARY:rockrdg1] 	set .@string$, strnpcinfo(1) + "#rrem" + (.@id < 10 ? "0" : "") + .@id;	// example: rremef06 for rrem02
 //[BACKPORT-BOUNDARY:rockrdg1] 	return .@string$;
@@ -2614,7 +2613,7 @@
 //[BACKPORT-BOUNDARY:rockrdg1] OnTouch:
 //[BACKPORT-BOUNDARY:rockrdg1] 	set .@quest_id, callsub( S_Quest );
 //[BACKPORT-BOUNDARY:rockrdg1] 	set .@npc_name$, callsub( S_Name );
-//[BACKPORT-BOUNDARY:rockrdg1] 	if (checkquest(16078,HUNTING) != 0 && checkquest(16078,HUNTING) != 1 || countitem("Juice_Package") > 4 || 0 == 2)
+//[BACKPORT-BOUNDARY:rockrdg1] 	if (checkquest(16078,HUNTING) != 0 && checkquest(16078,HUNTING) != 1 || countitem("Juice_Package") > 4 || isbegin_quest(.@quest_id) == 2)
 		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( .@npc_name$ );
 //[BACKPORT-BOUNDARY:rockrdg1] 	else
 		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( .@npc_name$ );
@@ -2653,7 +2652,7 @@
 //[BACKPORT-BOUNDARY:rockrdg1] 		mes "- I'd better lighten my bag and talk to him again. -";
 //[BACKPORT-BOUNDARY:rockrdg1] 		close;
 //[BACKPORT-BOUNDARY:rockrdg1] 	}
-//[BACKPORT-BOUNDARY:rockrdg1] 	if (0 == 1 && 0 == 0 && countitem(25246) < 5) {
+//[BACKPORT-BOUNDARY:rockrdg1] 	if (isbegin_quest(16078) == 1 && isbegin_quest(16083) == 0 && countitem(25246) < 5) {
 //[BACKPORT-BOUNDARY:rockrdg1] 		set .@player_name$, strcharinfo(0);
 //[BACKPORT-BOUNDARY:rockrdg1] 		mes "[Wasteland Cactuten]";
 //[BACKPORT-BOUNDARY:rockrdg1] 		mes "Why, haven't you seen a Cactus in this wasteland before? I'm busy. Go on your way.";
@@ -2728,7 +2727,7 @@
 //[BACKPORT-BOUNDARY:rockrdg1] 	close;
 //[BACKPORT-BOUNDARY:rockrdg1] 
 //[BACKPORT-BOUNDARY:rockrdg1] OnTouch:
-//[BACKPORT-BOUNDARY:rockrdg1] 	if (0 != 1 || countitem("Juice_Package") > 4 || 0 > 1)
+//[BACKPORT-BOUNDARY:rockrdg1] 	if (isbegin_quest(16078) != 1 || countitem("Juice_Package") > 4 || isbegin_quest(16083) > 1)
 		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Wasteland Cactuten#rremef01" );
 //[BACKPORT-BOUNDARY:rockrdg1] 	else
 		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wasteland Cactuten#rremef01" );
@@ -2743,7 +2742,7 @@
 //[BACKPORT-BOUNDARY:rockrdg1] rockrdg1,195,183,3	script	Curious Coyote#rremef03	4_ENERGY_RED,15,15,{
 //[BACKPORT-BOUNDARY:rockrdg1] 	end;
 //[BACKPORT-BOUNDARY:rockrdg1] OnTouch:
-//[BACKPORT-BOUNDARY:rockrdg1] 	if (0 != 1 || countitem("Juice_Package") > 4 || 0 > 1)
+//[BACKPORT-BOUNDARY:rockrdg1] 	if (isbegin_quest(16078) != 1 || countitem("Juice_Package") > 4 || isbegin_quest(16085) > 1)
 		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Curious Coyote#rremef03" );
 //[BACKPORT-BOUNDARY:rockrdg1] 	else
 		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Curious Coyote#rremef03" );
@@ -2760,7 +2759,7 @@
 //[BACKPORT-BOUNDARY:rockrdg1] 		mes "- A coyote has something in its mouth and it's shaking its head, playing with the thing. But I'm carrying too much to check what it has in its mouth. I'd better lighten my bag first. -";
 //[BACKPORT-BOUNDARY:rockrdg1] 		close;
 //[BACKPORT-BOUNDARY:rockrdg1] 	}
-//[BACKPORT-BOUNDARY:rockrdg1] 	if (0 == 1 && 0 == 0 && countitem(25246) < 5) {
+//[BACKPORT-BOUNDARY:rockrdg1] 	if (isbegin_quest(16078) == 1 && isbegin_quest(16085) == 0 && countitem(25246) < 5) {
 //[BACKPORT-BOUNDARY:rockrdg1] 		set .@player_name$, strcharinfo(0);
 //[BACKPORT-BOUNDARY:rockrdg1] 		mes "- A coyote has something in its mouth and it's shaking its head, playing with the thing. It could be Mrs. Cacturon's juice mix package. -";
 //[BACKPORT-BOUNDARY:rockrdg1] 		next;
@@ -2804,7 +2803,7 @@
 //[BACKPORT-BOUNDARY:rockrdg1] 		mes "- I'd better lighten my bag and talk to him again. -";
 //[BACKPORT-BOUNDARY:rockrdg1] 		close;
 //[BACKPORT-BOUNDARY:rockrdg1] 	}
-//[BACKPORT-BOUNDARY:rockrdg1] 	if (0 == 1 && 0 == 0 && countitem(25246) < 5) {
+//[BACKPORT-BOUNDARY:rockrdg1] 	if (isbegin_quest(16078) == 1 && isbegin_quest(16087) == 0 && countitem(25246) < 5) {
 //[BACKPORT-BOUNDARY:rockrdg1] 		set .@player_name$, strcharinfo(0);
 //[BACKPORT-BOUNDARY:rockrdg1] 		mes "[Cactus Girl]";
 //[BACKPORT-BOUNDARY:rockrdg1] 		mes "Stranger...";
@@ -2871,7 +2870,7 @@
 //[BACKPORT-BOUNDARY:rockrdg1] 	close;
 //[BACKPORT-BOUNDARY:rockrdg1] 
 //[BACKPORT-BOUNDARY:rockrdg1] OnTouch:
-//[BACKPORT-BOUNDARY:rockrdg1] 	if (0 != 1 || countitem("Juice_Package") > 4 || 0 > 1)
+//[BACKPORT-BOUNDARY:rockrdg1] 	if (isbegin_quest(16078) != 1 || countitem("Juice_Package") > 4 || isbegin_quest(16087) > 1)
 		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Cactus Girl#rremef02" );
 //[BACKPORT-BOUNDARY:rockrdg1] 	else
 		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Cactus Girl#rremef02" );
@@ -2886,7 +2885,7 @@
 //[BACKPORT-BOUNDARY:rockrdg1] rockrdg1,266,219,3	script	Absorbed Coyote#rremef04	4_ENERGY_RED,15,15,{
 //[BACKPORT-BOUNDARY:rockrdg1] 	end;
 //[BACKPORT-BOUNDARY:rockrdg1] OnTouch:
-//[BACKPORT-BOUNDARY:rockrdg1] 	if (0 != 1 || countitem("Juice_Package") > 4 || 0 > 1)
+//[BACKPORT-BOUNDARY:rockrdg1] 	if (isbegin_quest(16078) != 1 || countitem("Juice_Package") > 4 || isbegin_quest(16088) > 1)
 		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Absorbed Coyote#rremef04" );
 //[BACKPORT-BOUNDARY:rockrdg1] 	else
 		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Absorbed Coyote#rremef04" );
@@ -2899,7 +2898,7 @@
 //[BACKPORT-BOUNDARY:rockrdg1] rockrdg1,266,219,3	script	Absorbed Coyote#rrem06	COYOTE,4,4,{
 //[BACKPORT-BOUNDARY:rockrdg1] 	end;
 //[BACKPORT-BOUNDARY:rockrdg1] OnTouch:
-//[BACKPORT-BOUNDARY:rockrdg1] 	if (0 == 1 && 0 == 0 && countitem(25246) < 5) {
+//[BACKPORT-BOUNDARY:rockrdg1] 	if (isbegin_quest(16078) == 1 && isbegin_quest(16088) == 0 && countitem(25246) < 5) {
 //[BACKPORT-BOUNDARY:rockrdg1] 		if (checkweight(1301,3) == 0) {
 //[BACKPORT-BOUNDARY:rockrdg1] 			mes "- A coyote has something in its mouth and it's shaking its head, playing with the thing. But I'm carrying too much to check what it has in its mouth. I'd better lighten my bag first. -";
 //[BACKPORT-BOUNDARY:rockrdg1] 			close;
@@ -2961,7 +2960,7 @@
 //[BACKPORT-BOUNDARY:rockrdg1] 	switch( checkquest(9461,PLAYTIME) ) {
 //[BACKPORT-BOUNDARY:rockrdg1] 	case -1:
 //[BACKPORT-BOUNDARY:rockrdg1] 		set .@player_name$, strcharinfo(0);
-//[BACKPORT-BOUNDARY:rockrdg1] 		if (0 == 0) {// first time
+//[BACKPORT-BOUNDARY:rockrdg1] 		if (isbegin_quest(9460) == 0) {// first time
 //[BACKPORT-BOUNDARY:rockrdg1] 			mes "You're one of those strangers from a far land.";
 //[BACKPORT-BOUNDARY:rockrdg1] 			mes "I'm Crouched Horse,";
 //[BACKPORT-BOUNDARY:rockrdg1] 			mes "a brave warrior of the Cacti.";
@@ -3157,7 +3156,7 @@
 //[BACKPORT-BOUNDARY:harboro1] 		erasequest 12411;// Come Back Tomorrow
 //[BACKPORT-BOUNDARY:harboro1] 		break;
 //[BACKPORT-BOUNDARY:harboro1] 	}
-//[BACKPORT-BOUNDARY:harboro1] 	if (0 == 0) {
+//[BACKPORT-BOUNDARY:harboro1] 	if (isbegin_quest(12410) == 0) {
 //[BACKPORT-BOUNDARY:harboro1] 		mes "[Exotic Merchant]";
 //[BACKPORT-BOUNDARY:harboro1] 		mes "Nice to meet you.";
 //[BACKPORT-BOUNDARY:harboro1] 		mes "I'm Abraham Iven Hudin. I'm originally from different country.";
@@ -3194,17 +3193,7 @@
 //[BACKPORT-BOUNDARY:harboro1] 	mes "[Exotic Merchant]";
 //[BACKPORT-BOUNDARY:harboro1] 	mes "What have you brought my today?";
 //[BACKPORT-BOUNDARY:harboro1] 	next;
-//[BACKPORT-BOUNDARY:harboro1] 	setarray .@item_id[0],
-//[BACKPORT-BOUNDARY:harboro1] 		25276,	// Clean Bones
-//[BACKPORT-BOUNDARY:harboro1] 		25277,	// Deadly Poison Powders
-//[BACKPORT-BOUNDARY:harboro1] 		25279,	// Crude Gunpowders
-//[BACKPORT-BOUNDARY:harboro1] 		25278,	// Bandit's Scarves
-//[BACKPORT-BOUNDARY:harboro1] 		25283,	// Brown Mufflers
-//[BACKPORT-BOUNDARY:harboro1] 		25280,	// Broken Shotguns
-//[BACKPORT-BOUNDARY:harboro1] 		25282,	// Worn Revolvers
-//[BACKPORT-BOUNDARY:harboro1] 		25281,	// Crude Scimitars
-//[BACKPORT-BOUNDARY:harboro1] 		25284,	// Swamp Bug Shells
-//[BACKPORT-BOUNDARY:harboro1] 		25285;	// Brown Rat Tails"
+//[BACKPORT-BOUNDARY:harboro1] 	setarray .@item_id[0], 25276, 25277, 25279, 25278, 25283, 25280, 25282, 25281, 25284, 25285;	// Brown Rat Tails"
 //[BACKPORT-BOUNDARY:harboro1] 	set .@size, getarraysize(.@item_id);
 //[BACKPORT-BOUNDARY:harboro1] 	for (set .@i,0; .@i < .@size; set .@i,.@i+1 ) {
 //[BACKPORT-BOUNDARY:harboro1] 		set .@item_name$, getitemname(.@item_id[.@i]);
@@ -3249,7 +3238,7 @@
 //[BACKPORT-BOUNDARY:harboro1] 		mes "What? I don't have enough food for you!";
 //[BACKPORT-BOUNDARY:harboro1] 		close;
 //[BACKPORT-BOUNDARY:harboro1] 	}
-//[BACKPORT-BOUNDARY:harboro1] 	if (0 == 0) {// first time
+//[BACKPORT-BOUNDARY:harboro1] 	if (isbegin_quest(12381) == 0) {// first time
 //[BACKPORT-BOUNDARY:harboro1] 		mes "[Food Distributer]";
 //[BACKPORT-BOUNDARY:harboro1] 		mes "Hey, don't you see the line over there? I don't care who you are? go stand in line if you want to eat.";
 //[BACKPORT-BOUNDARY:harboro1] 		next;
@@ -3325,7 +3314,7 @@
 //[BACKPORT-BOUNDARY:harboro1] 		erasequest 12382;
 //[BACKPORT-BOUNDARY:harboro1] 		break;
 //[BACKPORT-BOUNDARY:harboro1] 	}
-//[BACKPORT-BOUNDARY:harboro1] 	for (set .@quest_id,12383; .@quest_id <= 12388 && 0 == 0; set .@quest_id,.@quest_id+1 )
+//[BACKPORT-BOUNDARY:harboro1] 	for (set .@quest_id,12383; .@quest_id <= 12388 && isbegin_quest(.@quest_id) == 0; set .@quest_id,.@quest_id+1 )
 //[BACKPORT-BOUNDARY:harboro1] 		continue;
 //[BACKPORT-BOUNDARY:harboro1] 	switch(.@quest_id) {// S_Food : give infos / completed
 //[BACKPORT-BOUNDARY:harboro1] 	case 12383: callsub( S_Food, .@quest_id, 516,160 );	// Sweet Potatoes
@@ -3448,7 +3437,7 @@
 //[BACKPORT-BOUNDARY:harboro1] harboro1,352,154,0	script	#r_q1	HIDDEN_WARP_NPC,5,5,{
 //[BACKPORT-BOUNDARY:harboro1] 	end;
 //[BACKPORT-BOUNDARY:harboro1] OnTouch:
-//[BACKPORT-BOUNDARY:harboro1] 	if (0 == 2)
+//[BACKPORT-BOUNDARY:harboro1] 	if (isbegin_quest(12389) == 2)
 //[BACKPORT-BOUNDARY:harboro1] 		end;
 //[BACKPORT-BOUNDARY:harboro1] 	set .@r, rand(1,6);
 //[BACKPORT-BOUNDARY:harboro1] 	if (.@r == 1)
@@ -3493,7 +3482,7 @@
 //[BACKPORT-BOUNDARY:harboro1] 		mes "Sorry, but we need someone stronger than you.";
 //[BACKPORT-BOUNDARY:harboro1] 		close;
 //[BACKPORT-BOUNDARY:harboro1] 	}
-//[BACKPORT-BOUNDARY:harboro1] 	if (0 == 0) {// first time
+//[BACKPORT-BOUNDARY:harboro1] 	if (isbegin_quest(12389) == 0) {// first time
 //[BACKPORT-BOUNDARY:harboro1] 		mes "[Steel Vigilante]";
 //[BACKPORT-BOUNDARY:harboro1] 		mes "Hey, buddy. You look pretty strong. You're here to work, right?";
 //[BACKPORT-BOUNDARY:harboro1] 		next;
@@ -3549,7 +3538,7 @@
 //[BACKPORT-BOUNDARY:harboro1] 		erasequest 12390;
 //[BACKPORT-BOUNDARY:harboro1] 		break;
 //[BACKPORT-BOUNDARY:harboro1] 	}
-//[BACKPORT-BOUNDARY:harboro1] 	for (set .@quest_id,12391; .@quest_id <= 12396 && 0 == 0; set .@quest_id,.@quest_id+1 )
+//[BACKPORT-BOUNDARY:harboro1] 	for (set .@quest_id,12391; .@quest_id <= 12396 && isbegin_quest(.@quest_id) == 0; set .@quest_id,.@quest_id+1 )
 //[BACKPORT-BOUNDARY:harboro1] 		continue;
 //[BACKPORT-BOUNDARY:harboro1] 	if (.@quest_id > 12396) {
 //[BACKPORT-BOUNDARY:harboro1] 		set .@quest_id, rand(12391,12396);
@@ -3681,7 +3670,7 @@
 //[BACKPORT-BOUNDARY:harboro1] 		mes "^0000ffYou must be Level 140 or above to receive this quest.^000000";
 //[BACKPORT-BOUNDARY:harboro1] 		close;
 //[BACKPORT-BOUNDARY:harboro1] 	}
-//[BACKPORT-BOUNDARY:harboro1] 	if (0 != 2) {
+//[BACKPORT-BOUNDARY:harboro1] 	if (isbegin_quest(12389) != 2) {
 //[BACKPORT-BOUNDARY:harboro1] 		mes "[Steel Vigilante]";
 //[BACKPORT-BOUNDARY:harboro1] 		mes "Mm? You're not one of us. If you need a job, then you should look elsewhere.";
 //[BACKPORT-BOUNDARY:harboro1] 		close;
@@ -3698,7 +3687,7 @@
 //[BACKPORT-BOUNDARY:harboro1] 		erasequest 12398;
 //[BACKPORT-BOUNDARY:harboro1] 		break;
 //[BACKPORT-BOUNDARY:harboro1] 	}
-//[BACKPORT-BOUNDARY:harboro1] 	for (set .@quest_id,12399; .@quest_id <= 12402 && 0 == 0; set .@quest_id,.@quest_id+1 )
+//[BACKPORT-BOUNDARY:harboro1] 	for (set .@quest_id,12399; .@quest_id <= 12402 && isbegin_quest(.@quest_id) == 0; set .@quest_id,.@quest_id+1 )
 //[BACKPORT-BOUNDARY:harboro1] 		continue;
 //[BACKPORT-BOUNDARY:harboro1] 	if (.@quest_id > 12402) {
 //[BACKPORT-BOUNDARY:harboro1] 		mes "[Steel Vigilante]";
@@ -3817,7 +3806,7 @@
 //[BACKPORT-BOUNDARY:harboro1] harboro1,341,136,0	script	#r_q2	HIDDEN_WARP_NPC,5,5,{
 //[BACKPORT-BOUNDARY:harboro1] 	end;
 //[BACKPORT-BOUNDARY:harboro1] OnTouch:
-//[BACKPORT-BOUNDARY:harboro1] 	if (0 == 2)
+//[BACKPORT-BOUNDARY:harboro1] 	if (isbegin_quest(12389) == 2)
 //[BACKPORT-BOUNDARY:harboro1] 		end;
 //[BACKPORT-BOUNDARY:harboro1] 	set .@r, rand(1,6);
 //[BACKPORT-BOUNDARY:harboro1] 	if (.@r == 1)
@@ -3862,7 +3851,7 @@
 //[BACKPORT-BOUNDARY:harboro1] 		mes "What are you doing here? You're not good enough to earn your keep. Out!";
 //[BACKPORT-BOUNDARY:harboro1] 		close;
 //[BACKPORT-BOUNDARY:harboro1] 	}
-//[BACKPORT-BOUNDARY:harboro1] 	if (0 == 0) {// first time
+//[BACKPORT-BOUNDARY:harboro1] 	if (isbegin_quest(12403) == 0) {// first time
 //[BACKPORT-BOUNDARY:harboro1] 		mes "[Desalination Facility Manager]";
 //[BACKPORT-BOUNDARY:harboro1] 		mes "My office is filled with thieves. Everyone expects to be paid? Without doing their job!";
 //[BACKPORT-BOUNDARY:harboro1] 		next;
@@ -3970,7 +3959,7 @@
 //[BACKPORT-BOUNDARY:harboro1] 		erasequest 12404;
 //[BACKPORT-BOUNDARY:harboro1] 		break;
 //[BACKPORT-BOUNDARY:harboro1] 	}
-//[BACKPORT-BOUNDARY:harboro1] 	if (0 == 0) {
+//[BACKPORT-BOUNDARY:harboro1] 	if (isbegin_quest(12405) == 0) {
 //[BACKPORT-BOUNDARY:harboro1] 		mes "[Desalination Facility Manager]";
 //[BACKPORT-BOUNDARY:harboro1] 		mes "Does this mean you're willing to go downstairs?";
 //[BACKPORT-BOUNDARY:harboro1] 		next;
@@ -4002,7 +3991,7 @@
 //[BACKPORT-BOUNDARY:harboro1] 		setquest 12408;// Maintain the White Pipe
 //[BACKPORT-BOUNDARY:harboro1] 		close;
 //[BACKPORT-BOUNDARY:harboro1] 	}
-//[BACKPORT-BOUNDARY:harboro1] 	if (0 == 0) {
+//[BACKPORT-BOUNDARY:harboro1] 	if (isbegin_quest(12409) == 0) {
 //[BACKPORT-BOUNDARY:harboro1] 		mes "[Desalination Facility Manager]";
 //[BACKPORT-BOUNDARY:harboro1] 		mes "You haven't finished cleaning the pipes. We'll run out of water soon. Could you hurry up?";
 //[BACKPORT-BOUNDARY:harboro1] 		close;
@@ -4056,7 +4045,7 @@
 //[BACKPORT-BOUNDARY:harboro2] 	else if (.@npc_name$ == "Yellow Pipe")	.@quest_id = 12407;
 //[BACKPORT-BOUNDARY:harboro2] 	else if (.@npc_name$ == "White Pipe")	.@quest_id = 12408;
 //[BACKPORT-BOUNDARY:harboro2] 
-//[BACKPORT-BOUNDARY:harboro2] 	if (0 == 1) {
+//[BACKPORT-BOUNDARY:harboro2] 	if (isbegin_quest(.@quest_id) == 1) {
 //[BACKPORT-BOUNDARY:harboro2] 		specialeffect EF_REPAIRWEAPON;
 //[BACKPORT-BOUNDARY:harboro2] 		progressbar "ffff00",3;
 //[BACKPORT-BOUNDARY:harboro2] 		if (rand(100) < 50) {
@@ -4065,7 +4054,7 @@
 //[BACKPORT-BOUNDARY:harboro2] 		}
 //[BACKPORT-BOUNDARY:harboro2] 		specialeffect EF_STEAL;
 //[BACKPORT-BOUNDARY:harboro2] 		completequest .@quest_id;
-//[BACKPORT-BOUNDARY:harboro2] 		if (0 == 2 && 0 == 2 && 0 == 2 && 0 == 2)
+//[BACKPORT-BOUNDARY:harboro2] 		if (isbegin_quest(12405) == 2 && isbegin_quest(12406) == 2 && isbegin_quest(12407) == 2 && isbegin_quest(12408) == 2)
 //[BACKPORT-BOUNDARY:harboro2] 			setquest 12409;// Pipes Maintained
 //[BACKPORT-BOUNDARY:harboro2] 		disablenpc strnpcinfo(0);
 //[BACKPORT-BOUNDARY:harboro2] 		initnpctimer;
@@ -4278,7 +4267,7 @@
 //[BACKPORT-BOUNDARY:harboro2] 		mes "What are you looking at? Scram before I put holes in your face! Git!";
 //[BACKPORT-BOUNDARY:harboro2] 		close;
 //[BACKPORT-BOUNDARY:harboro2] 	}
-//[BACKPORT-BOUNDARY:harboro2] 	if (0 == 1 || 0 == 1) {// Demon quest started
+//[BACKPORT-BOUNDARY:harboro2] 	if (isbegin_quest(14672) == 1 || isbegin_quest(14673) == 1) {// Demon quest started
 //[BACKPORT-BOUNDARY:harboro2] 		mes "[Midnight]";
 //[BACKPORT-BOUNDARY:harboro2] 		mes "I should go. He's just being stubborn.";
 //[BACKPORT-BOUNDARY:harboro2] 		next;
@@ -4363,7 +4352,7 @@
 //[BACKPORT-BOUNDARY:harboro2] 		mes "[Demon]";
 //[BACKPORT-BOUNDARY:harboro2] 		mes "Alright, this should do. You know what I need, right? Are you sure you could sneak in? Maybe I should go.";
 //[BACKPORT-BOUNDARY:harboro2] 		next;
-		//[BACKPORT-GAP:getnpcid,ET_ANGER] emotion ET_ANGER, getnpcid(0, "Midnight#srdg01");
+		//[BACKPORT-GAP:ET_ANGER] emotion ET_ANGER, getnpcid(0, "Midnight#srdg01");
 //[BACKPORT-BOUNDARY:harboro2] 		mes "[Midnight]";
 //[BACKPORT-BOUNDARY:harboro2] 		mes "I'll go while everyone's in bed.";
 //[BACKPORT-BOUNDARY:harboro2] 		next;
@@ -4965,9 +4954,9 @@
 //[BACKPORT-BOUNDARY:harboro1] 		mes "Go outside the village and talk to my husband. He'll tell you where it might be.";
 //[BACKPORT-BOUNDARY:harboro1] 		erasequest 1329;// Spotty in the Dreamland
 //[BACKPORT-BOUNDARY:harboro1] 		setquest rand(1323,1327);// Spotty, No!
-//[BACKPORT-BOUNDARY:harboro1] 		if (0)	// debug
+//[BACKPORT-BOUNDARY:harboro1] 		if (isbegin_quest(1330))	// debug
 //[BACKPORT-BOUNDARY:harboro1] 			erasequest 1330;
-//[BACKPORT-BOUNDARY:harboro1] 		if (0 == 0) {	// debug
+//[BACKPORT-BOUNDARY:harboro1] 		if (isbegin_quest(1322) == 0) {	// debug
 //[BACKPORT-BOUNDARY:harboro1] 			setquest 1322;
 //[BACKPORT-BOUNDARY:harboro1] 			completequest 1322;
 //[BACKPORT-BOUNDARY:harboro1] 		}
@@ -4975,7 +4964,7 @@
 //[BACKPORT-BOUNDARY:harboro1] 		close;
 //[BACKPORT-BOUNDARY:harboro1] 	}
 //[BACKPORT-BOUNDARY:harboro1] 	for (set .@quest_id,1321; .@quest_id < 1329; set .@quest_id,.@quest_id+1 ) {
-//[BACKPORT-BOUNDARY:harboro1] 		if (0 == 1)
+//[BACKPORT-BOUNDARY:harboro1] 		if (isbegin_quest(.@quest_id) == 1)
 //[BACKPORT-BOUNDARY:harboro1] 			break;
 //[BACKPORT-BOUNDARY:harboro1] 	}
 //[BACKPORT-BOUNDARY:harboro1] 
@@ -4988,7 +4977,7 @@
 //[BACKPORT-BOUNDARY:harboro1] 	case 1327:
 //[BACKPORT-BOUNDARY:harboro1] 		mes "[Mrs. McPhy]";
 //[BACKPORT-BOUNDARY:harboro1] 		mes "Spotty would be a perfect dog if he doesn't take things out of the house. Sigh...";
-//[BACKPORT-BOUNDARY:harboro1] 		if (0 == 0)	// debug
+//[BACKPORT-BOUNDARY:harboro1] 		if (isbegin_quest(1330) == 0)	// debug
 //[BACKPORT-BOUNDARY:harboro1] 			setquest 1330;// Spotty's Holes
 //[BACKPORT-BOUNDARY:harboro1] 		close;
 //[BACKPORT-BOUNDARY:harboro1] 
@@ -5154,16 +5143,15 @@
 //[BACKPORT-BOUNDARY:harboro1] 	end;
 //[BACKPORT-BOUNDARY:harboro1] 
 //[BACKPORT-BOUNDARY:harboro1] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW,
-//[BACKPORT-BOUNDARY:harboro1] 		"BaseLevel > 99 && checkquest(1329,PLAYTIME) == -1 && !isbegin_quest(1321) && !isbegin_quest(1322) && !isbegin_quest(1323) && !isbegin_quest(1324) && !isbegin_quest(1325) && !isbegin_quest(1326) && !isbegin_quest(1327) && !isbegin_quest(1328)" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel > 99 && checkquest(1329,PLAYTIME) == -1 && !isbegin_quest(1321) && !isbegin_quest(1322) && !isbegin_quest(1323) && !isbegin_quest(1324) && !isbegin_quest(1325) && !isbegin_quest(1326) && !isbegin_quest(1327) && !isbegin_quest(1328)" );
 	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel > 99 && (isbegin_quest(1322) == 1 || isbegin_quest(1328) == 1)" );
 	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel > 99 && checkquest(1329,PLAYTIME) == 2" );
 //[BACKPORT-BOUNDARY:harboro1] 	end;
 //[BACKPORT-BOUNDARY:harboro1] }
 
 //[BACKPORT-BOUNDARY:rockrdg1] rockrdg1,36,250,5	script	Mr. McPhy#rkdlout	4W_M_02,{
-//[BACKPORT-BOUNDARY:rockrdg1] 	if (0 == 1) {
-//[BACKPORT-BOUNDARY:rockrdg1] 		if (0 == 1) {
+//[BACKPORT-BOUNDARY:rockrdg1] 	if (isbegin_quest(1330) == 1) {
+//[BACKPORT-BOUNDARY:rockrdg1] 		if (isbegin_quest(1321) == 1) {
 //[BACKPORT-BOUNDARY:rockrdg1] 			mes "[Mr. McPhy]";
 //[BACKPORT-BOUNDARY:rockrdg1] 			mes "My wife said Spotty went out the back door and ran straight past the barbed-wire fence.";
 //[BACKPORT-BOUNDARY:rockrdg1] 			next;
@@ -5175,7 +5163,7 @@
 			//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "#rkdqgd33" );
 //[BACKPORT-BOUNDARY:rockrdg1] 			close;
 //[BACKPORT-BOUNDARY:rockrdg1] 		}
-//[BACKPORT-BOUNDARY:rockrdg1] 		if (0 == 1 || 0 == 1) {
+//[BACKPORT-BOUNDARY:rockrdg1] 		if (isbegin_quest(1322) == 1 || isbegin_quest(1328) == 1) {
 //[BACKPORT-BOUNDARY:rockrdg1] 			mes "[Mr. McPhy]";
 //[BACKPORT-BOUNDARY:rockrdg1] 			mes "Did you find something? Then let's go back!";
 			//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Mr. McPhy#rkdlout" );
@@ -5200,7 +5188,7 @@
 //[BACKPORT-BOUNDARY:rockrdg1] 		mes "And he doesn't seem to venture out too far. It's probably because he's still young. I've marked three possible locations in the middle of your map. You don't have to look further than those locations.";
 //[BACKPORT-BOUNDARY:rockrdg1] 		close;
 //[BACKPORT-BOUNDARY:rockrdg1] 	}
-//[BACKPORT-BOUNDARY:rockrdg1] 	if (0 == 2) {
+//[BACKPORT-BOUNDARY:rockrdg1] 	if (isbegin_quest(1322) == 2) {
 //[BACKPORT-BOUNDARY:rockrdg1] 		mes "[Mr. McPhy]";
 //[BACKPORT-BOUNDARY:rockrdg1] 		mes "Ah, Adventurer. Shhh! Please keep your voice down: the Buffalo Bandits might hear us.";
 //[BACKPORT-BOUNDARY:rockrdg1] 		next;
@@ -5229,7 +5217,7 @@
 //[BACKPORT-BOUNDARY:rockrdg1] 	setarray .@list[0],1321,1323,1324,1325,1326,1327;
 //[BACKPORT-BOUNDARY:rockrdg1] 	set .@size, getarraysize(.@list);
 //[BACKPORT-BOUNDARY:rockrdg1] 	for (set .@i,0; .@i < .@size; set .@i,.@i+1 ) {
-//[BACKPORT-BOUNDARY:rockrdg1] 		if (0)
+//[BACKPORT-BOUNDARY:rockrdg1] 		if (isbegin_quest(.@list[.@i]))
 //[BACKPORT-BOUNDARY:rockrdg1] 			break;
 //[BACKPORT-BOUNDARY:rockrdg1] 	}
 //[BACKPORT-BOUNDARY:rockrdg1] 	if (.@list[.@i] == 0) {
@@ -5260,11 +5248,11 @@
 
 
 //[BACKPORT-BOUNDARY:rockrdg1] rockrdg1,43,145,3	script	Hole#rkq1321	4_CRACK,{
-	//[BACKPORT-GAP:replacestr] .@quest_id_npc = atoi( replacestr(strnpcinfo(2), "rkq", "") ) ;
+//[BACKPORT-BOUNDARY:rockrdg1] 	set .@quest_id_npc, atoi( replacestr(strnpcinfo(2), "rkq", "") ) ;
 //[BACKPORT-BOUNDARY:rockrdg1] 	setarray .@list[0],1321,1323,1324,1325,1326,1327;
 //[BACKPORT-BOUNDARY:rockrdg1] 	set .@size, getarraysize(.@list);
 //[BACKPORT-BOUNDARY:rockrdg1] 	for (set .@i,0; .@i < .@size; set .@i,.@i+1 ) {
-//[BACKPORT-BOUNDARY:rockrdg1] 		if (0)
+//[BACKPORT-BOUNDARY:rockrdg1] 		if (isbegin_quest(.@list[.@i]))
 //[BACKPORT-BOUNDARY:rockrdg1] 			break;
 //[BACKPORT-BOUNDARY:rockrdg1] 	}
 //[BACKPORT-BOUNDARY:rockrdg1] 
@@ -5340,7 +5328,7 @@
 
 // Mr. McPhy quests
 //[BACKPORT-BOUNDARY:harboro1] harboro1,345,61,3	script	Spotty#rockdaily	4_DOG01,{
-//[BACKPORT-BOUNDARY:harboro1] 	if (0 == 1) {
+//[BACKPORT-BOUNDARY:harboro1] 	if (isbegin_quest(1329) == 1) {
 //[BACKPORT-BOUNDARY:harboro1] 		mes "- He looks more like a coyote than a dog. -";
 //[BACKPORT-BOUNDARY:harboro1] 		next;
 //[BACKPORT-BOUNDARY:harboro1] 		mes "- He's asleep, covered in dirt as if he rolled around in it. I shouldn't wake him up. -";
@@ -5353,7 +5341,7 @@
 //[BACKPORT-BOUNDARY:harboro1] }
 
 //[BACKPORT-BOUNDARY:harboro1] harboro1,344,61,5	script	Mr. McPhy#rockdaily	4W_M_02,{
-//[BACKPORT-BOUNDARY:harboro1] 	switch( 0 ) {
+//[BACKPORT-BOUNDARY:harboro1] 	switch( isbegin_quest(1321) ) {
 //[BACKPORT-BOUNDARY:harboro1] 	case 0:
 //[BACKPORT-BOUNDARY:harboro1] 		mes "[Mr. McPhy]";
 //[BACKPORT-BOUNDARY:harboro1] 		mes "Spotty, do you want a treat? Hmm?";
@@ -5365,7 +5353,7 @@
 //[BACKPORT-BOUNDARY:harboro1] 	case 2:
 //[BACKPORT-BOUNDARY:harboro1] 		break;
 //[BACKPORT-BOUNDARY:harboro1] 	}
-//[BACKPORT-BOUNDARY:harboro1] 	if (0 == 2 && 0 == 0 && 0 == 0) {
+//[BACKPORT-BOUNDARY:harboro1] 	if (isbegin_quest(1322) == 2 && isbegin_quest(1331) == 0 && isbegin_quest(1332) == 0) {
 //[BACKPORT-BOUNDARY:harboro1] 		mes "[Mr. McPhy]";
 //[BACKPORT-BOUNDARY:harboro1] 		mes "Adventurer, thank you for checking that dangerous area for my wife's gold ring.";
 //[BACKPORT-BOUNDARY:harboro1] 		next;
@@ -5406,7 +5394,7 @@
 //[BACKPORT-BOUNDARY:harboro1] 		setquest 1331;
 //[BACKPORT-BOUNDARY:harboro1] 		close;
 //[BACKPORT-BOUNDARY:harboro1] 	}
-//[BACKPORT-BOUNDARY:harboro1] 	if (0 == 1) {
+//[BACKPORT-BOUNDARY:harboro1] 	if (isbegin_quest(1331) == 1) {
 //[BACKPORT-BOUNDARY:harboro1] 		switch( checkquest(1331,HUNTING) ) {
 //[BACKPORT-BOUNDARY:harboro1] 		case -1:
 //[BACKPORT-BOUNDARY:harboro1] 			mes "[Mr. McPhy]";
@@ -5444,7 +5432,7 @@
 //[BACKPORT-BOUNDARY:harboro1] 			close;
 //[BACKPORT-BOUNDARY:harboro1] 		}
 //[BACKPORT-BOUNDARY:harboro1] 	}
-//[BACKPORT-BOUNDARY:harboro1] 	if (0 == 1) {
+//[BACKPORT-BOUNDARY:harboro1] 	if (isbegin_quest(1332) == 1) {
 //[BACKPORT-BOUNDARY:harboro1] 		switch( checkquest(1332,PLAYTIME) ) {
 //[BACKPORT-BOUNDARY:harboro1] 		case -1:
 //[BACKPORT-BOUNDARY:harboro1] 			mes "[Mr. McPhy]";
@@ -5472,8 +5460,7 @@
 //[BACKPORT-BOUNDARY:harboro1] 	close;
 //[BACKPORT-BOUNDARY:harboro1] 
 //[BACKPORT-BOUNDARY:harboro1] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW,
-//[BACKPORT-BOUNDARY:harboro1] 		"isbegin_quest(1322) == 2 && (checkquest(1332,PLAYTIME) == 2 || checkquest(1332,PLAYTIME) == -1 && (checkquest(1331,HUNTING) == -1 || checkquest(1331,HUNTING) == 2))" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(1322) == 2 && (checkquest(1332,PLAYTIME) == 2 || checkquest(1332,PLAYTIME) == -1 && (checkquest(1331,HUNTING) == -1 || checkquest(1331,HUNTING) == 2))" );
 //[BACKPORT-BOUNDARY:harboro1] 	end;
 //[BACKPORT-BOUNDARY:harboro1] }
 
@@ -5885,7 +5872,7 @@
 //[BACKPORT-BOUNDARY:harboro1] 	mes "Most of the buildings were made of wood and prone to rotting. It took a lot of money and effort to fill them thoroughly, so our new ground level wouldn't sink in.";
 //[BACKPORT-BOUNDARY:harboro1] 	next;
 //[BACKPORT-BOUNDARY:harboro1] 	mes "[Rosemary Weber]";
-	//[BACKPORT-GAP:getnpcid] emotion 54, getnpcid(0,"Rosemary Weber#rockn03");
+//[BACKPORT-BOUNDARY:harboro1] 	emotion 54, getnpcid(0,"Rosemary Weber#rockn03");
 //[BACKPORT-BOUNDARY:harboro1] 	mes "And the filling work still hasn't been finished. Sigh, I don't know if that was even a good decision anymore.";
 //[BACKPORT-BOUNDARY:harboro1] 	close;
 //[BACKPORT-BOUNDARY:harboro1] }
@@ -5980,7 +5967,7 @@
 //[BACKPORT-BOUNDARY:harboro1] 	mes "There's a nice-looking rock! Alley-oop!";
 //[BACKPORT-BOUNDARY:harboro1] 	mes "Come out, gold, silver, diamonds! You can't hide from Delbert!";
 //[BACKPORT-BOUNDARY:harboro1] 	next;
-	//[BACKPORT-GAP:getnpcid,ET_FRET] emotion ET_FRET, getnpcid(0, "Constance#rockwn18");
+	//[BACKPORT-GAP:ET_FRET] emotion ET_FRET, getnpcid(0, "Constance#rockwn18");
 //[BACKPORT-BOUNDARY:harboro1] 	mes "[Constance]";
 //[BACKPORT-BOUNDARY:harboro1] 	mes "Hey, are you crazy?!";
 //[BACKPORT-BOUNDARY:harboro1] 	mes "That's not a mineral vein, it's a decorative rock! Get that pickax away from it, now!";
@@ -6028,7 +6015,7 @@
 //[BACKPORT-BOUNDARY:harboro1] 	mes "We don't need a chapel. Odin doesn't come to buildings, he comes to our hearts.";
 //[BACKPORT-BOUNDARY:harboro1] 	mes "Let's pray to him and show him our gratitude.";
 //[BACKPORT-BOUNDARY:harboro1] 	next;
-	//[BACKPORT-GAP:getnpcid,ET_KEK] emotion ET_KEK, getnpcid(0, "Dolores#rockwn09");
+	//[BACKPORT-GAP:ET_KEK] emotion ET_KEK, getnpcid(0, "Dolores#rockwn09");
 //[BACKPORT-BOUNDARY:harboro1] 	npctalk "I wish I could have a glass of cool lemonade somewhere under a nice shade.", "Dolores#rockwn09", bc_self;
 //[BACKPORT-BOUNDARY:harboro1] 	mes "[Dolores]";
 //[BACKPORT-BOUNDARY:harboro1] 	mes "Sister Loretta, my legs hurt. *Whine*";
@@ -6041,8 +6028,8 @@
 //[BACKPORT-BOUNDARY:harboro1] 	mes "...Sigh. When the last ship of the day enters the dock, I'll buy you lemonade, limeade, whatever you want.";
 //[BACKPORT-BOUNDARY:harboro1] 	mes "So for now, act like the god's servant that you are.";
 //[BACKPORT-BOUNDARY:harboro1] 	next;
-	//[BACKPORT-GAP:getnpcid,ET_BIGTHROB] emotion ET_BIGTHROB, getnpcid(0, "Dolores#rockwn09");
-	//[BACKPORT-GAP:getnpcid,ET_BIGTHROB] emotion ET_BIGTHROB, getnpcid(0, "Maurice#rockwn10");
+	//[BACKPORT-GAP:ET_BIGTHROB] emotion ET_BIGTHROB, getnpcid(0, "Dolores#rockwn09");
+	//[BACKPORT-GAP:ET_BIGTHROB] emotion ET_BIGTHROB, getnpcid(0, "Maurice#rockwn10");
 //[BACKPORT-BOUNDARY:harboro1] 	npctalk "We believe in him!", "Dolores#rockwn09", bc_self;
 //[BACKPORT-BOUNDARY:harboro1] 	npctalk "We believe in him!", "Maurice#rockwn10", bc_self;
 //[BACKPORT-BOUNDARY:harboro1] 	mes "[Maurice]";
@@ -6221,14 +6208,14 @@
 //[BACKPORT-BOUNDARY:harboro1] 	mes "[Customer]";
 //[BACKPORT-BOUNDARY:harboro1] 	mes "There aren't many people in this restaurant.";
 //[BACKPORT-BOUNDARY:harboro1] 	next;
-	//[BACKPORT-GAP:getnpcid,ET_FRET] emotion ET_FRET, getnpcid(0, "Customer#srdg02");
+	//[BACKPORT-GAP:ET_FRET] emotion ET_FRET, getnpcid(0, "Customer#srdg02");
 //[BACKPORT-BOUNDARY:harboro1] 	mes "[Customer]";
 //[BACKPORT-BOUNDARY:harboro1] 	mes "Who would want to eat such terrible food?";
 //[BACKPORT-BOUNDARY:harboro1] 	next;
 //[BACKPORT-BOUNDARY:harboro1] 	mes "[Customer]";
 //[BACKPORT-BOUNDARY:harboro1] 	mes "Oh, do you know where the best eatery in this place is?";
 //[BACKPORT-BOUNDARY:harboro1] 	next;
-	//[BACKPORT-GAP:getnpcid,ET_QUESTION] emotion ET_QUESTION, getnpcid(0, "Customer#srdg02");
+	//[BACKPORT-GAP:ET_QUESTION] emotion ET_QUESTION, getnpcid(0, "Customer#srdg02");
 //[BACKPORT-BOUNDARY:harboro1] 	mes "[Customer]";
 //[BACKPORT-BOUNDARY:harboro1] 	mes "Where?";
 //[BACKPORT-BOUNDARY:harboro1] 	next;
@@ -6247,8 +6234,8 @@
 //[BACKPORT-BOUNDARY:harboro1] 	mes "[Customer]";
 //[BACKPORT-BOUNDARY:harboro1] 	mes "They're begging.";
 //[BACKPORT-BOUNDARY:harboro1] 	next;
-	//[BACKPORT-GAP:getnpcid,ET_SPARK] emotion ET_SPARK, getnpcid(0, "Stray Dog#srdg01");
-	//[BACKPORT-GAP:getnpcid,ET_SPARK] emotion ET_SPARK, getnpcid(0, "Stray Dog#srdg02");
+	//[BACKPORT-GAP:ET_SPARK] emotion ET_SPARK, getnpcid(0, "Stray Dog#srdg01");
+	//[BACKPORT-GAP:ET_SPARK] emotion ET_SPARK, getnpcid(0, "Stray Dog#srdg02");
 //[BACKPORT-BOUNDARY:harboro1] 	mes "[Customer]";
 //[BACKPORT-BOUNDARY:harboro1] 	mes "Ugh, their staring eyes are making me feel too uncomfortable to eat.";
 //[BACKPORT-BOUNDARY:harboro1] 	close;
@@ -6453,7 +6440,7 @@
 //[BACKPORT-BOUNDARY:harboro1] 	mes "But we don't even know where we are.";
 //[BACKPORT-BOUNDARY:harboro1] 	mes "Let's look around for a little longer. Look, there are a lot of strangers over there!";
 //[BACKPORT-BOUNDARY:harboro1] 	next;
-	//[BACKPORT-GAP:getnpcid,ET_CRY] emotion ET_CRY, getnpcid(0, "Akuha#rockn19");
+	//[BACKPORT-GAP:ET_CRY] emotion ET_CRY, getnpcid(0, "Akuha#rockn19");
 //[BACKPORT-BOUNDARY:harboro1] 	mes "[Akuha]";
 //[BACKPORT-BOUNDARY:harboro1] 	mes "What if we can't go back home?";
 //[BACKPORT-BOUNDARY:harboro1] 	close;
@@ -6590,8 +6577,8 @@
 //[BACKPORT-BOUNDARY:harboro1] 	mes "[Alain Morlein]";
 //[BACKPORT-BOUNDARY:harboro1] 	mes "Hey, why can't you give me a loan?";
 //[BACKPORT-BOUNDARY:harboro1] 	next;
-	//[BACKPORT-GAP:getnpcid,ET_PROFUSELY_SWEAT] emotion ET_PROFUSELY_SWEAT, getnpcid(0, "Bank Clerk#dy");
-	//[BACKPORT-GAP:getnpcid,ET_SORRY] emotion ET_SORRY, getnpcid(0, "Bank Clerk#dy");
+	//[BACKPORT-GAP:ET_PROFUSELY_SWEAT] emotion ET_PROFUSELY_SWEAT, getnpcid(0, "Bank Clerk#dy");
+	//[BACKPORT-GAP:ET_SORRY] emotion ET_SORRY, getnpcid(0, "Bank Clerk#dy");
 //[BACKPORT-BOUNDARY:harboro1] 	mes "[Bank Clerk]";
 //[BACKPORT-BOUNDARY:harboro1] 	mes "We're sorry, but we do not offer services to individual customers.";
 //[BACKPORT-BOUNDARY:harboro1] 	next;
@@ -6608,7 +6595,7 @@
 //[BACKPORT-BOUNDARY:harboro1] 	mes "[Alain Morlein]";
 //[BACKPORT-BOUNDARY:harboro1] 	mes "*Snort*";
 //[BACKPORT-BOUNDARY:harboro1] 	next;
-	//[BACKPORT-GAP:getnpcid,ET_THANKS] emotion ET_THANKS, getnpcid(0, "Bank Clerk#dy");
+	//[BACKPORT-GAP:ET_THANKS] emotion ET_THANKS, getnpcid(0, "Bank Clerk#dy");
 //[BACKPORT-BOUNDARY:harboro1] 	mes "[Bank Clerk]";
 //[BACKPORT-BOUNDARY:harboro1] 	mes "Thank you for your understanding. Have a good day.";
 //[BACKPORT-BOUNDARY:harboro1] 	close;
@@ -6854,7 +6841,7 @@
 //[BACKPORT-BOUNDARY:harboro1] harboro1,352,199,5	script	Hungry Laborer#1	4W_M_03,5,5,{
 //[BACKPORT-BOUNDARY:harboro1] 	end;
 //[BACKPORT-BOUNDARY:harboro1] OnTouch:
-//[BACKPORT-BOUNDARY:harboro1] 	if (0 == 2)
+//[BACKPORT-BOUNDARY:harboro1] 	if (isbegin_quest(12381) == 2)
 //[BACKPORT-BOUNDARY:harboro1] 		end;
 //[BACKPORT-BOUNDARY:harboro1] 	set .@num, atoi(strnpcinfo(2));
 //[BACKPORT-BOUNDARY:harboro1] 	if (.@num == 1)
@@ -7068,38 +7055,10 @@
 //[BACKPORT-BOUNDARY:harboro1] 		close;
 //[BACKPORT-BOUNDARY:harboro1] 	}
 //[BACKPORT-BOUNDARY:harboro1] 	else if (.@i != 0) {
-//[BACKPORT-BOUNDARY:harboro1] 		setarray .@quest_id[0],
-//[BACKPORT-BOUNDARY:harboro1] 			12381,
-//[BACKPORT-BOUNDARY:harboro1] 			12389,
-//[BACKPORT-BOUNDARY:harboro1] 			12403,
-//[BACKPORT-BOUNDARY:harboro1] 			12382,
-//[BACKPORT-BOUNDARY:harboro1] 			12383,
-//[BACKPORT-BOUNDARY:harboro1] 			12384,
-//[BACKPORT-BOUNDARY:harboro1] 			12385,
-//[BACKPORT-BOUNDARY:harboro1] 			12386,
-//[BACKPORT-BOUNDARY:harboro1] 			12387,
-//[BACKPORT-BOUNDARY:harboro1] 			12388,
-//[BACKPORT-BOUNDARY:harboro1] 			12390,
-//[BACKPORT-BOUNDARY:harboro1] 			12391,
-//[BACKPORT-BOUNDARY:harboro1] 			12392,
-//[BACKPORT-BOUNDARY:harboro1] 			12393,
-//[BACKPORT-BOUNDARY:harboro1] 			12394,
-//[BACKPORT-BOUNDARY:harboro1] 			12395,
-//[BACKPORT-BOUNDARY:harboro1] 			12396,
-//[BACKPORT-BOUNDARY:harboro1] 			12398,
-//[BACKPORT-BOUNDARY:harboro1] 			12399,
-//[BACKPORT-BOUNDARY:harboro1] 			12400,
-//[BACKPORT-BOUNDARY:harboro1] 			12401,
-//[BACKPORT-BOUNDARY:harboro1] 			12402,
-//[BACKPORT-BOUNDARY:harboro1] 			12404,
-//[BACKPORT-BOUNDARY:harboro1] 			12405,
-//[BACKPORT-BOUNDARY:harboro1] 			12406,
-//[BACKPORT-BOUNDARY:harboro1] 			12407,
-//[BACKPORT-BOUNDARY:harboro1] 			12408,
-//[BACKPORT-BOUNDARY:harboro1] 			12409;
+//[BACKPORT-BOUNDARY:harboro1] 		setarray .@quest_id[0], 12381, 12389, 12403, 12382, 12383, 12384, 12385, 12386, 12387, 12388, 12390, 12391, 12392, 12393, 12394, 12395, 12396, 12398, 12399, 12400, 12401, 12402, 12404, 12405, 12406, 12407, 12408, 12409;
 //[BACKPORT-BOUNDARY:harboro1] 		set .@size, getarraysize(.@quest_id);
 //[BACKPORT-BOUNDARY:harboro1] 		for (set .@i,0; .@i < .@size; set .@i,.@i+1 ) {
-//[BACKPORT-BOUNDARY:harboro1] 			if (0 > 0)
+//[BACKPORT-BOUNDARY:harboro1] 			if (isbegin_quest(.@quest_id[.@i]) > 0)
 //[BACKPORT-BOUNDARY:harboro1] 				erasequest .@quest_id[.@i];
 //[BACKPORT-BOUNDARY:harboro1] 		}
 //[BACKPORT-BOUNDARY:harboro1] 		mes "Reset completed.";

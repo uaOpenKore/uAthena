@@ -60,6 +60,7 @@ struct script_state {
 	struct sleep_data {
 		int tick,timer,charid;
 	} sleep;
+	int freeloop; // [rcmds] freeloop(1): the infinite-loop guard allows 100x the commands and jumps
 };
 
 enum script_parse_options {

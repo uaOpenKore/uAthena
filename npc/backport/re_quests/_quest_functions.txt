@@ -1,0 +1,41 @@
+//===== uAthena: functions the Renewal quests call ===========
+//= rAthena's F_CanOpenStorage, F_InsertComma (npc/other/Global_Functions.txt) and F_GM_NPC
+//= (npc/other/gm_npcs.txt) in this engine's syntax (S. 2026-11-29: the regenerated quests call them;
+//= hand-written, not generated). No Summoner here, no insertchar, input is a command.
+//============================================================
+
+// 1 if the player may open the storage: no basic-skill check, or Basic Skill 6
+function	script	F_CanOpenStorage	{
+	return (!basicskillcheck() || getskilllv(1) >= 6);
+}
+
+// "1234567" -> "1,234,567"
+function	script	F_InsertComma	{
+	set .@str$, getarg(0);
+	set .@n, getstrlen(.@str$);
+	set .@out$, "";
+	for (set .@i, 0; .@i < .@n; set .@i, .@i + 1) {
+		if (.@i > 0 && (.@n - .@i) % 3 == 0)
+			set .@out$, .@out$ + ",";
+		set .@out$, .@out$ + charat(.@str$, .@i);
+	}
+	return .@out$;
+}
+
+// GM-only NPCs: ends the script for a player below GM level 99 (and logs it). With arguments it asks for
+// a password: (<password>, 0 = number | 1 = text) -> 1 right, 0 wrong, -1 zero/cancel.
+function	script	F_GM_NPC	{
+	if (getgmlevel() < 99) {
+		logmes strcharinfo(0) + " attempted to access GM NPC " + strnpcinfo(0) + ".";
+		end;
+	}
+	if (!getargcount()) return;
+	if (getarg(1) == 0) {
+		input .@input;
+		if (.@input == 0)
+			return -1;
+		return (.@input == getarg(0)) ? 1 : 0;
+	}
+	input .@inputstr$;
+	return (.@inputstr$ == getarg(0)) ? 1 : 0;
+}
