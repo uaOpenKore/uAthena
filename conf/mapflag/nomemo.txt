@@ -367,9 +367,15 @@ pvp_n_8-5	mapflag	nomemo
 pvp_2vs2	mapflag	nomemo
 // Moscovia (eAthena trunk, S. 2026-11-29)
 mosk_in	mapflag	nomemo
-mosk_ship	mapflag	nomemo
-mosk_fild01	mapflag	nomemo
-mosk_fild02	mapflag	nomemo
-mosk_dun01	mapflag	nomemo
-mosk_dun02	mapflag	nomemo
-mosk_dun03	mapflag	nomemo
+// eAthena/rAthena flags for the Moscovia..Eclage maps (S. 2026-11-29)
+man_in01	mapflag	nomemo
+spl_in01	mapflag	nomemo
+dic_in01	mapflag	nomemo
+dew_in01	mapflag	nomemo
+mal_in01	mapflag	nomemo
+mal_in02	mapflag	nomemo
+ma_in01	mapflag	nomemo
+ecl_in01	mapflag	nomemo
+ecl_in02	mapflag	nomemo
+ecl_in03	mapflag	nomemo
+ecl_in04	mapflag	nomemo

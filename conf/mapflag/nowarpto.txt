@@ -41,3 +41,15 @@ lhz_dun03	mapflag	nowarpto
 ama_test	mapflag	nowarpto
 gon_test	mapflag	nowarpto
 que_rachel	mapflag	nowarpto
+// eAthena/rAthena flags for the Moscovia..Eclage maps (S. 2026-11-29)
+mid_campin	mapflag	nowarpto
+man_fild01	mapflag	nowarpto
+man_fild03	mapflag	nowarpto
+spl_fild02	mapflag	nowarpto
+spl_fild03	mapflag	nowarpto
+manuk	mapflag	nowarpto
+man_fild02	mapflag	nowarpto
+man_in01	mapflag	nowarpto
+splendide	mapflag	nowarpto
+spl_fild01	mapflag	nowarpto
+spl_in01	mapflag	nowarpto

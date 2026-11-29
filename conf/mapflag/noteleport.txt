@@ -252,3 +252,27 @@ pvp_n_8-5	mapflag	noteleport
 pvp_2vs2	mapflag	noteleport
 // Moscovia (eAthena trunk, S. 2026-11-29)
 mosk_in	mapflag	noteleport
+// eAthena/rAthena flags for the Moscovia..Eclage maps (S. 2026-11-29)
+mid_campin	mapflag	noteleport
+man_in01	mapflag	noteleport
+spl_in01	mapflag	noteleport
+dic_in01	mapflag	noteleport
+dew_in01	mapflag	noteleport
+mal_in01	mapflag	noteleport
+mal_in02	mapflag	noteleport
+ma_scene01	mapflag	noteleport
+ma_in01	mapflag	noteleport
+ma_zif01	mapflag	noteleport
+ma_zif02	mapflag	noteleport
+ma_zif03	mapflag	noteleport
+ma_zif04	mapflag	noteleport
+ma_zif05	mapflag	noteleport
+ma_zif06	mapflag	noteleport
+ma_zif07	mapflag	noteleport
+ma_zif08	mapflag	noteleport
+ma_zif09	mapflag	noteleport
+ecl_in01	mapflag	noteleport
+ecl_in02	mapflag	noteleport
+ecl_in03	mapflag	noteleport
+ecl_in04	mapflag	noteleport
+ecl_hub01	mapflag	noteleport
