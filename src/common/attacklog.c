@@ -146,3 +146,28 @@ void attacklog_packet(int fd, const char* who, const char* fmt, ...)
 		snprintf(what + len, sizeof(what) - len, " head=%s(%u byte(s) waiting)", head, (unsigned int)RFIFOREST(fd));
 	attacklog_write(ip, who, what);
 }
+
+void attacklog_packet_head(int fd, const char* who, const unsigned char* head_bytes, unsigned int head_n, unsigned int waiting,
+	const char* fmt, ...)
+{
+	char what[512], head[3 * 16 + 1];
+	size_t i, len = 0;
+	uint32 ip;
+	va_list ap;
+	if (fd <= 0 || fd >= SOCKET_MAX || session[fd] == NULL)
+		return;
+	ip = session[fd]->client_addr;
+	if (!attacklog_allow(ip))
+		return;
+	va_start(ap, fmt);
+	len = vsnprintf(what, sizeof(what), fmt, ap);
+	va_end(ap);
+	if (head_n > 16)
+		head_n = 16;
+	head[0] = '\0';
+	for (i = 0; i < head_n; i++)
+		snprintf(head + 3 * i, sizeof(head) - 3 * i, "%02x ", head_bytes[i]);
+	if (head_n && len < sizeof(what))
+		snprintf(what + len, sizeof(what) - len, " head=%s(%u byte(s) waiting)", head, waiting);
+	attacklog_write(ip, who, what);
+}

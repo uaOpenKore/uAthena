@@ -3,6 +3,7 @@
 
 #include "../common/cbasetypes.h"
 #include "../common/socket.h"
+#include "../common/rxthread.h"
 #include "../common/attacklog.h"	// [attack] abnormal packets -> log/attack-mapN.log
 #include "../common/timer.h"
 #include "../common/malloc.h"
@@ -691,8 +692,8 @@ int clif_default_packet_ver(void) { return clif_config.packet_db_ver; }
  *------------------------------------------*/
 void clif_updatemaxid(int account_id, int char_id)
 {
-	max_account_id = account_id;
-	max_char_id = char_id;
+	__atomic_store_n(&max_account_id, account_id, __ATOMIC_RELAXED); // [rx] K6: the receive thread reads them (TSan 29.11)
+	__atomic_store_n(&max_char_id, char_id, __ATOMIC_RELAXED);
 }
 
 /*==========================================
@@ -8266,6 +8267,7 @@ static int clif_guess_PacketVer(int fd, int get_previous, int *error)
 	static int err = 1;
 	static int packet_ver = -1;
 	int cmd, packet_len, value; //Value is used to temporarily store account/char_id/sex
+	int partial; // [loginsplit] a version's login packet has this id but is not all here yet
 
 	if (get_previous)
 	{//For quick reruns, since the normal code flow is to fetch this once to identify the packet version, then again in the wanttoconnect function. [Skotlex]
@@ -8276,6 +8278,7 @@ static int clif_guess_PacketVer(int fd, int get_previous, int *error)
 
 	//By default, start searching on the default one.
 	err = 1;
+	partial = 0;
 	packet_ver = clif_config.packet_db_ver;
 	cmd = RFIFOW(fd,0);
 	packet_len = RFIFOREST(fd);
@@ -8286,8 +8289,10 @@ static int clif_guess_PacketVer(int fd, int get_previous, int *error)
 //define SET_ERROR
 
 #define CHECK_PACKET_VER() \
-	if( cmd != clif_config.connect_cmd[packet_ver] || packet_len < packet_db[packet_ver][cmd].len )\
-		;/* not wanttoconnection, or the connect packet isn't fully here yet */\
+	if( cmd != clif_config.connect_cmd[packet_ver] )\
+		;/* not wanttoconnection */\
+	else if( packet_len < packet_db[packet_ver][cmd].len )\
+		partial = 1;/* [loginsplit] this version's login packet, not all here yet: wait for the rest */\
 	/* NOTE: was `packet_len != len` (RFIFOREST must EXACTLY equal the connect-packet size). On a */\
 	/* cross-server transfer the client reconnects and may pipeline a follow-up packet (keepalive/  */\
 	/* ping) into the same TCP segment, so RFIFOREST > len -> version detection failed -> the player */\
@@ -8318,6 +8323,8 @@ static int clif_guess_PacketVer(int fd, int get_previous, int *error)
 	{	//Start guessing the version, giving priority to the newer ones. [Skotlex]
 		CHECK_PACKET_VER();
 	}
+	if( partial )
+		err = 7; // [loginsplit] not rejected: clif_parse waits for the rest of the login packet
 	if( error )
 		*error = err;
 	packet_ver = -1;
@@ -8387,6 +8394,7 @@ void clif_parse_WantToConnection(int fd, TBL_PC* sd)
 	CREATE(sd, TBL_PC, 1);
 	sd->fd = fd;
 	sd->packet_ver = packet_ver;
+	rx_set_packetver(fd, packet_ver); // [rx] S5: the thread cuts this session's packets by this version from now on
 	// [npcsprite] BornRok marks its 26-byte map login (0x9b) with "BRK" + a capability byte in padding bytes 13-16
 	// the server never reads (the original client sends 37 33 36 64 there). Bit 0: draws the renewal NPC sprites.
 	if (cmd == 0x9b && packet_db[packet_ver][cmd].len == 26 && RFIFOB(fd,13) == 'B' && RFIFOB(fd,14) == 'R' &&
@@ -12233,9 +12241,16 @@ int clif_parse(int fd)
 	// identify client's packet version
 	if (sd) {
 		packet_ver = sd->packet_ver;
+		if (battle_config.socket_async_recv_debug && rx_enabled()) { // [rx] D5 (only with a character: K7)
+			int rv = rx_get_packetver(fd);
+			if (rv >= 0 && rv != packet_ver)
+				ShowWarning("[RXMETRIC] D5 session #%d: the receive thread cuts by version %d, the character has %d\n", fd, rv, packet_ver);
+		}
 	} else {
 		// check authentification packet to know packet version
 		packet_ver = clif_guess_PacketVer(fd, 0, &err);
+		if( err == 7 )
+			return 0; // [loginsplit] the login packet came in pieces: wait for the rest (the idle timeout or the full buffer end a fake one)
 		if( err )
 		{// failed to identify packet version
 			// NOTE: this is the UNAUTHENTICATED handshake path -- we can't even identify the client's
@@ -12303,7 +12318,7 @@ int clif_parse(int fd)
 	// [flood] A client sends a few dozen packets a second (bots ~10). Nothing limited them: one client could make
 	// the server parse -- and broadcast to everyone around -- as many as its connection carries. Over
 	// packet_flood_limit packets in one second the session is closed.
-	if (battle_config.packet_flood_limit > 0 && packet_db[packet_ver][cmd].func != clif_parse_TickSend) { // [flood] ticks: see clif_parse_TickSend
+	if (!rx_enabled() && battle_config.packet_flood_limit > 0 && packet_db[packet_ver][cmd].func != clif_parse_TickSend) { // [flood] ticks: see clif_parse_TickSend; [rx] K3: with the receive thread it counts there
 		t_tick now = gettick();
 		struct socket_data* sk = session[fd];
 		int k;
@@ -12927,6 +12942,184 @@ void clif_quest_update_status(struct map_session_data * sd, int quest_id, bool a
 /*==========================================
  *
  *------------------------------------------*/
+
+/*==========================================
+ * [rx] Receive thread side (rxthread.c). clif_rx_frame runs ON THE RECEIVE THREAD: only its arguments,
+ * packet_db (loaded once at start, read-only) and battle_config ints - no session[], no sd, no RFIFO* (F1).
+ *------------------------------------------*/
+#define RXB16(b,p) ((uint16)((b)[p] | ((b)[(p)+1] << 8)))
+#define RXB32(b,p) ((uint32)((b)[p] | ((b)[(p)+1] << 8) | ((b)[(p)+2] << 16) | ((uint32)(b)[(p)+3] << 24)))
+
+/// clif_guess_PacketVer on a buffer, without its static state (K5); max_account_id/max_char_id are read atomically (K6).
+/// Returns the version, or -1 with *error = 1/2/3/6 as the original.
+static int clif_rx_guess(const unsigned char* buf, uint32 len, int* error)
+{
+	int err = 1, ver, cmd = RXB16(buf, 0);
+	int maxa = __atomic_load_n(&max_account_id, __ATOMIC_RELAXED), maxc = __atomic_load_n(&max_char_id, __ATOMIC_RELAXED);
+	int pass, partial = 0;
+	for (pass = 0; pass <= MAX_PACKET_VER; pass++) {
+		int value;
+		ver = (pass == 0) ? clif_config.packet_db_ver : MAX_PACKET_VER + 1 - pass; // the default first, then newest down
+		if (ver <= 0 || ver > MAX_PACKET_VER)
+			continue;
+		if (cmd != clif_config.connect_cmd[ver] || cmd > MAX_PACKET_DB)
+			continue;
+		if (len < (uint32)packet_db[ver][cmd].len) { partial = 1; continue; } // [loginsplit]
+		if ((value = (int)RXB32(buf, packet_db[ver][cmd].pos[0])) < START_ACCOUNT_NUM || value > maxa) { if (err == 1) err = 2; }
+		else if ((value = (int)RXB32(buf, packet_db[ver][cmd].pos[1])) <= 0 || value > maxc) { if (err == 1) err = 3; }
+		else if ((value = (int)buf[packet_db[ver][cmd].pos[4]]) != 0 && value != 1) { if (err == 1) err = 6; }
+		else { *error = 0; return ver; }
+	}
+	*error = partial ? 7 : err; // [loginsplit] 7: wait for the rest of the login packet
+	return -1;
+}
+
+static int clif_rx_frame(const unsigned char* buf, uint32 len, int* packet_ver, struct rx_flood* fl, t_tick now,
+	struct rx_event* ev)
+{
+	int cmd = RXB16(buf, 0), ver = *packet_ver, plen, limit;
+	if (ver < 0) { // not logged in: the version from the login packet, as clif_parse does
+		int err;
+		ver = clif_rx_guess(buf, len, &err);
+		if (ver < 0 && err == 7)
+			return 0; // [loginsplit] wait for the rest
+		if (ver < 0) {
+			ev->type = RXE_BAD_VERSION; ev->code = err; ev->cmd = (uint16)cmd;
+			return -1;
+		}
+		*packet_ver = ver;
+	}
+	if (cmd > MAX_PACKET_DB || packet_db[ver][cmd].len == 0) {
+		ev->type = RXE_UNKNOWN_PACKET; ev->cmd = (uint16)cmd; ev->packet_ver = ver;
+		return -1;
+	}
+	plen = packet_db[ver][cmd].len;
+	if (plen == -1) {
+		if (len < 4)
+			return 0;
+		plen = RXB16(buf, 2);
+		if (plen < 4 || plen > 32768) {
+			ev->type = RXE_BAD_LENGTH; ev->code = plen; ev->cmd = (uint16)cmd;
+			return -1;
+		}
+	}
+	if (len < (uint32)plen)
+		return 0;
+	limit = battle_config.packet_flood_limit; // K16: one int read
+	if (limit > 0 && packet_db[ver][cmd].func != clif_parse_TickSend) { // the [flood] block of clif_parse, on the rx clock
+		int k;
+		if (DIFF_TICK(now, fl->tick) >= 1000) {
+			fl->tick = now;
+			fl->count = 0;
+			memset(fl->n, 0, sizeof(fl->n));
+		}
+		for (k = 0; k < 8; k++) {
+			if (fl->n[k] == 0)
+				fl->id[k] = (uint16)cmd;
+			if (fl->id[k] == cmd) {
+				if (fl->n[k] < 0xffff)
+					fl->n[k]++;
+				break;
+			}
+		}
+		if (++fl->count > (uint32)limit) {
+			int n = 0, known = 0;
+			ev->ids[0] = '\0';
+			for (k = 0; k < 8 && fl->n[k]; k++) {
+				n += snprintf(ev->ids + n, sizeof(ev->ids) - n, " 0x%04x x%u", fl->id[k], fl->n[k]);
+				known += fl->n[k];
+			}
+			if ((unsigned int)known < fl->count)
+				snprintf(ev->ids + n, sizeof(ev->ids) - n, " other x%u", fl->count - known);
+			ev->type = RXE_FLOOD; ev->code = limit; ev->cmd = (uint16)cmd;
+			return -1;
+		}
+	}
+	return plen;
+}
+
+/// Main thread: an event of the receive thread - the same logs and actions as the old paths of clif_parse /
+/// do_parsepacket, with the bytes the thread saw for the attack log (K4).
+static void clif_rx_event(int fd, const struct rx_event* ev)
+{
+	TBL_PC* sd = session[fd] ? (TBL_PC*)session[fd]->session_data : NULL;
+	if (session[fd] == NULL)
+		return;
+	switch (ev->type) {
+	case RXE_EOF:
+		socket_set_disconnect_reason(fd, SDC_PEER_CLOSE);
+		set_eof(fd);
+		break;
+	case RXE_RECV_ERROR:
+		socket_set_disconnect_reason(fd, SDC_RECV_ERROR);
+		set_eof(fd);
+		break;
+	case RXE_NOMEM:
+		ShowError("clif_rx_event: no memory for the receive buffers of session #%d, disconnecting it.\n", fd);
+		socket_set_disconnect_reason(fd, SDC_RECV_ERROR);
+		set_eof(fd);
+		break;
+	case RXE_BAD_VERSION:
+		ShowInfo("clif_parse: Disconnecting session #%d (IP %s) with unknown packet version%s.\n", fd,
+			ip2str(session[fd]->client_addr, NULL), (
+			ev->code == 1 ? "" :
+			ev->code == 2 ? ", possibly for having an invalid account_id" :
+			ev->code == 3 ? ", possibly for having an invalid char_id." :
+			ev->code == 6 ? ", possibly for having an invalid sex." :
+			". ERROR invalid error code"));
+		attacklog_packet_head(fd, "-", ev->head, ev->head_n, ev->waiting,
+			"bad_login_packet: 0x%04x is no map login of a known client version (err %d), disconnected", ev->cmd, ev->code);
+		WFIFOHEAD(fd,packet_len(0x6a));
+		WFIFOW(fd,0) = 0x6a;
+		WFIFOB(fd,2) = 3; // Rejected from Server
+		WFIFOSET(fd,packet_len(0x6a));
+		socket_set_disconnect_reason(fd, SDC_REJECTED);
+		clif_setwaitclose(fd);
+		break;
+	case RXE_BAD_LENGTH:
+		ShowWarning("clif_parse: Received packet 0x%04x specifies invalid packet_len (%d), disconnecting session #%d.\n", ev->cmd, ev->code, fd);
+		attacklog_packet_head(fd, clif_attack_who(sd), ev->head, ev->head_n, ev->waiting, "bad_length: 0x%04x says %d bytes, disconnected", ev->cmd, ev->code);
+		socket_set_disconnect_reason(fd, SDC_INVALID_PACKET);
+		set_eof(fd);
+		break;
+	case RXE_FLOOD:
+		ShowWarning("clif_parse: session #%d (%s, %d.%d.%d.%d) sent over %d packets in a second, disconnecting (packets:%s).\n",
+			fd, sd ? sd->status.name : "not logged in", CONVIP(session[fd]->client_addr), ev->code, ev->ids);
+		attacklog_packet_head(fd, clif_attack_who(sd), ev->head, ev->head_n, ev->waiting,
+			"packet_flood: over %d packets in a second (%s), disconnected", ev->code, ev->ids[0] ? ev->ids + 1 : "");
+		socket_set_disconnect_reason(fd, SDC_PACKET_FLOOD);
+		set_eof(fd);
+		break;
+	case RXE_UNPARSEABLE:
+		socket_set_disconnect_reason(fd, SDC_INVALID_PACKET);
+		attacklog_packet_head(fd, "-", ev->head, ev->head_n, ev->waiting, "unparseable_data: %d bytes that form no packet, disconnected", ev->code);
+		set_eof(fd);
+		break;
+	case RXE_UNKNOWN_PACKET:
+		ShowWarning("clif_parse: Ignored unsupported packet (packet 0x%04x, %u bytes) from session #%d (kept connection).\n", ev->cmd, ev->waiting, fd);
+		attacklog_packet_head(fd, clif_attack_who(sd), ev->head, ev->head_n, ev->waiting, "unknown_packet: 0x%04x (client version %d), ignored", ev->cmd, ev->packet_ver);
+		break;
+	}
+}
+
+/// Main thread: a session's reading paused over its queue limit - [RXFLOOD], at most once in 10 s per connection.
+static void clif_rx_pause(int fd, uint32 queued)
+{
+	static uint32 last_serial[SOCKET_MAX];
+	static time_t last_at[SOCKET_MAX];
+	TBL_PC* sd;
+	time_t now = time(NULL);
+	if (session[fd] == NULL)
+		return;
+	if (last_serial[fd] == session[fd]->conn_serial && now - last_at[fd] < 10)
+		return;
+	last_serial[fd] = session[fd]->conn_serial;
+	last_at[fd] = now;
+	sd = (TBL_PC*)session[fd]->session_data;
+	ShowWarning("[RXFLOOD] session #%d (%s, aid %d, %d.%d.%d.%d): %u bytes of packets waiting, its reading paused\n",
+		fd, sd ? sd->status.name : "not logged in", sd ? sd->status.account_id : 0, CONVIP(session[fd]->client_addr), queued);
+}
+
 int do_init_clif(void)
 {
 	clif_config.packet_db_ver = -1; // the main packet version of the DB
@@ -12939,6 +13132,11 @@ int do_init_clif(void)
 	clif_read_subnet(); // LAN/WAN map ip translation for cross-mapserver warp handoff (behind NAT)
 
 	set_defaultparse(clif_parse);
+	if (battle_config.socket_async_recv) { // [rx] S14: after packet_db and battle_config, before the listen socket
+		if (rx_init((void*)clif_parse, clif_rx_frame, clif_rx_event, clif_rx_pause, battle_config.socket_async_recv_debug) == 0)
+			ShowStatus("[RXMETRIC] receive thread started: packet_db versions up to %d, flood limit %d counted in the thread.\n",
+				MAX_PACKET_VER, battle_config.packet_flood_limit);
+	}
 	if (!make_listen_bind(bind_ip,map_port)) {
 		ShowFatalError("can't bind game port\n");
 		exit(1);
