@@ -236,7 +236,8 @@ int party_recv_info(struct party *sp)
 		sd = map_id2sd(p->party.member[i].account_id);
 		if (sd && sd->status.party_id==p->party.party_id
 			&& sd->status.char_id == p->party.member[i].char_id
-			&& !sd->state.waitingdisconnect)
+			&& sd->state.auth // [partysd] not one still loading: freed through the !auth path of map_quit it
+			&& !sd->state.waitingdisconnect) // never reached party_send_logout and stayed here dangling
 			p->data[i].sd = sd;
 	}
 	party_check_state(p);
@@ -497,7 +498,7 @@ int party_recv_movemap(int party_id,int account_id,int char_id, unsigned short m
 			m->lv=lv;
 			//Check if they still exist on this map server
 			sd = map_id2sd(m->account_id);
-			p->data[i].sd = (sd!=NULL && sd->status.party_id==p->party.party_id && sd->status.char_id == m->char_id && !sd->state.waitingdisconnect)?sd:NULL;
+			p->data[i].sd = (sd!=NULL && sd->status.party_id==p->party.party_id && sd->status.char_id == m->char_id && sd->state.auth && !sd->state.waitingdisconnect)?sd:NULL; // [partysd]
 			break;
 		}
 	}
@@ -553,23 +554,33 @@ void party_send_levelup(struct map_session_data *sd)
 	intif_party_changemap(sd,1);
 }
 
+/*==========================================
+ * [partysd] The session leaves every party's online list (S. 2026-11-29: map1 SIGSEGV in
+ * party_send_xy_timer_sub, p->data[i].sd pointing at a freed session). party_send_logout only looked in
+ * the party sd->status.party_id names now, and a session freed before it was authed never got there.
+ *------------------------------------------*/
+static int party_forget_sd_sub(DBKey key, void *data, va_list ap)
+{
+	struct party_data *p = (struct party_data *)data;
+	struct map_session_data *sd = va_arg(ap, struct map_session_data *);
+	int i;
+	for (i = 0; i < MAX_PARTY; i++)
+		if (p->data[i].sd == sd)
+			memset(&p->data[i], 0, sizeof(p->data[0]));
+	return 0;
+}
+
+void party_forget_sd(struct map_session_data *sd)
+{
+	party_db->foreach(party_db, party_forget_sd_sub, sd);
+}
+
 int party_send_logout(struct map_session_data *sd)
 {
-	struct party_data *p;
-	int i;
-
-	if(!sd->status.party_id)
-		return 0;
-	
-	intif_party_changemap(sd,0);
-	p=party_search(sd->status.party_id);
-	if(!p) return 0;
-
-	for(i=0;i<MAX_PARTY && p->data[i].sd != sd;i++);
-	if (i < MAX_PARTY)
-		memset(&p->data[i], 0, sizeof(p->data[0]));
-	
-	return 1;
+	if(sd->status.party_id)
+		intif_party_changemap(sd,0);
+	party_forget_sd(sd); // [partysd] every party, not only the one it names now
+	return sd->status.party_id ? 1 : 0;
 }
 
 int party_send_message(struct map_session_data *sd,char *mes,int len)

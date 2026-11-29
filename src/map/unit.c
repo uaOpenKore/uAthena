@@ -1841,6 +1841,7 @@ int unit_free(struct block_list *bl, int clrtype)
 		clif_foreachclient(clif_friendslist_toggle_sub, sd->status.account_id, sd->status.char_id, 0);
 		party_send_logout(sd);
 		guild_send_memberinfoshort(sd,0);
+		guild_forget_sd(sd); // [partysd]
 		pc_cleareventtimer(sd);
 		pc_delspiritball(sd,sd->spiritball,1);
 		// Free the autobonus scripts (aStrdup'd in pc_addautobonus). These were only ever cleared
