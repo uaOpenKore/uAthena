@@ -1,0 +1,11 @@
+//===== uAthena: Moscovia spawns =============================
+//= Port of eAthena npc/mobs/fields/moscovia.txt (trunk 0cb0714) (S. 2026-11-29: Moscovia had
+//= no monsters). The mob names are our mob_db names (uaRO renamed Les/Mavka).
+//============================================================
+
+mosk_fild02,0,0,0,0	monster	Bigfoot	1060,40,0,0,0
+mosk_fild02,0,0,0,0	monster	Caramel	1103,20,0,0,0
+mosk_fild02,0,0,0,0	monster	Mantis	1139,30,0,0,0
+mosk_fild02,0,0,0,0	monster	Poring	1002,10,0,0,0
+mosk_fild02,0,0,0,0	monster	Yellow Plant	1081,5,0,0,0
+mosk_fild02,0,0,0,0	monster	White Plant	1082,5,10000,0,0

@@ -250,3 +250,5 @@ pvp_n_8-3	mapflag	noteleport
 pvp_n_8-4	mapflag	noteleport
 pvp_n_8-5	mapflag	noteleport
 pvp_2vs2	mapflag	noteleport
+// Moscovia (eAthena trunk, S. 2026-11-29)
+mosk_in	mapflag	noteleport

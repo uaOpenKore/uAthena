@@ -230,3 +230,11 @@ ve_fild04	mapflag	nightenabled
 ve_fild05	mapflag	nightenabled
 ve_fild06	mapflag	nightenabled
 ve_fild07	mapflag	nightenabled
+// Moscovia (eAthena trunk, S. 2026-11-29)
+moscovia	mapflag	nightenabled
+mosk_ship	mapflag	nightenabled
+mosk_fild01	mapflag	nightenabled
+mosk_fild02	mapflag	nightenabled
+mosk_dun01	mapflag	nightenabled
+mosk_dun02	mapflag	nightenabled
+mosk_dun03	mapflag	nightenabled
