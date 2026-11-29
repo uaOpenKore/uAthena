@@ -7,7 +7,7 @@
 //===== Compatible With: =====================================
 //= eAthena 0.1+;
 //===== Description: =========================================
-//= Healer NPC Which Heals For Free
+//= Healer NPC: a full heal of HP and SP for 50 zeny (S. 2026-11-29)
 //===== Additional Comments: =================================
 //= 3.0 By massdriller, Changed and edited the script
 //= added other warp points of maps.
@@ -18,20 +18,43 @@
 
 prontera.gat,150,184,5	script	Healer#h1-1::Healer	742,{
 
-	mes "[Healer]";
-	mes "I have amazing healing powers!!";
-	mes "You look like a person who needs them";
-	mes "Want some?";
-	next;
-	menu "Heal",-,"No thanks",CANCEL;
-		percentheal 100,100;
+	// a full heal of HP and SP costs 50 zeny (S. 2026-11-29)
+	if (#gl_lang == 1) {
+		mes "[Цілитель]";
+		mes "Я можу повністю відновити";
+		mes "твоє здоров'я та ману.";
+		mes "Це коштує 50 зені.";
+	} else {
 		mes "[Healer]";
-		mes "Wonderfull, You are now healed!.";
-		mes "Have fun adventuring!!";
+		mes "I can fully restore";
+		mes "your HP and SP.";
+		mes "It costs 50 zeny.";
+	}
+	next;
+	if (#gl_lang == 1) {
+		if (select("Вилікуватися (50 зені):Ні, дякую") == 2) close;
+	} else {
+		if (select("Heal (50 zeny):No thanks") == 2) close;
+	}
+	if (Zeny < 50) {
+		if (#gl_lang == 1) {
+			mes "[Цілитель]";
+			mes "У тебе недостатньо грошей.";
+		} else {
+			mes "[Healer]";
+			mes "You do not have enough money.";
+		}
 		close;
-	CANCEL:
-	mes "[Healer]";
-	mes "Allright, come back if you need a heal.";
+	}
+	set Zeny, Zeny - 50;
+	percentheal 100,100;
+	if (#gl_lang == 1) {
+		mes "[Цілитель]";
+		mes "Готово! Ти знову повний сил.";
+	} else {
+		mes "[Healer]";
+		mes "Done! You are fully healed.";
+	}
 	close;
 }
 
