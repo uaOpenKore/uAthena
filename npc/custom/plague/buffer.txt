@@ -11,12 +11,13 @@ prontera,190,181,5	script	Blessing Master#ua_en::BlessingMaster	862,{
 	}
 	next;
 
-	// the blessing costs 249 zeny (S. 2026-11-29)
-	if (#gl_lang == 1) {
-		if (select("Отримати благословення (249 зені):Піти") == 2) close;
-	} else {
-		if (select("Receive the blessing (249 zeny):Leave") == 2) close;
-	}
+	// the blessing costs 249 zeny, the spirit of the character's class 299 (S. 2026-11-29)
+	if (#gl_lang == 1)
+		set .@m, select("Отримати благословення (249 зені):Дух твоєї професії (299 зені):Піти");
+	else
+		set .@m, select("Receive the blessing (249 zeny):The spirit of your class (299 zeny):Leave");
+	if (.@m == 3) close;
+	if (.@m == 2) goto L_Spirit;
 	if (Zeny < 249) {
 		if (#gl_lang == 1) {
 			mes "[Майстер Благословень]";
@@ -64,6 +65,67 @@ prontera,190,181,5	script	Blessing Master#ua_en::BlessingMaster	862,{
 	} else {
 		mes "[Blessing Master]";
 		mes "Done! Good luck on your journey!";
+	}
+	close;
+
+L_Spirit:
+	// the Soul Linker's spirit of the character's class, 10 minutes; the class -> spirit table follows
+	// the rAthena/Hercules community linker scripts and skill.c (SL_* and SL_HIGH)
+	set .@sp, 0;
+	switch (BaseJob) {
+	case Job_Alchemist:      set .@sp, 445; break; // SL_ALCHEMIST
+	case Job_Monk:           set .@sp, 447; break; // SL_MONK
+	case Job_Star_Gladiator:
+	case Job_Star_Gladiator2: set .@sp, 448; break; // SL_STAR
+	case Job_Sage:           set .@sp, 449; break; // SL_SAGE
+	case Job_Crusader:       set .@sp, 450; break; // SL_CRUSADER
+	case Job_SuperNovice:    set .@sp, 451; break; // SL_SUPERNOVICE
+	case Job_Knight:         set .@sp, 452; break; // SL_KNIGHT
+	case Job_Wizard:         set .@sp, 453; break; // SL_WIZARD
+	case Job_Priest:         set .@sp, 454; break; // SL_PRIEST
+	case Job_Bard:
+	case Job_Dancer:         set .@sp, 455; break; // SL_BARDDANCER
+	case Job_Rogue:          set .@sp, 456; break; // SL_ROGUE
+	case Job_Assassin:       set .@sp, 457; break; // SL_ASSASIN
+	case Job_Blacksmith:     set .@sp, 458; break; // SL_BLACKSMITH
+	case Job_Hunter:         set .@sp, 460; break; // SL_HUNTER
+	case Job_Soul_Linker:    set .@sp, 461; break; // SL_SOULLINKER
+	}
+	// SL_HIGH: a reborn first class (and High Novice) below base level 70, like the skill
+	if (.@sp == 0 && Class >= Job_Novice_High && Class <= Job_Thief_High && BaseLevel < 70)
+		set .@sp, 494;
+
+	if (.@sp == 0) {
+		if (#gl_lang == 1) {
+			mes "[Майстер Благословень]";
+			mes "Для твого класу духа немає.";
+		} else {
+			mes "[Blessing Master]";
+			mes "There is no spirit for your class.";
+		}
+		close;
+	}
+	if (Zeny < 299) {
+		if (#gl_lang == 1) {
+			mes "[Майстер Благословень]";
+			mes "Дух коштує 299 зені.";
+			mes "У тебе недостатньо грошей.";
+		} else {
+			mes "[Blessing Master]";
+			mes "The spirit costs 299 zeny.";
+			mes "You do not have enough money.";
+		}
+		close;
+	}
+	set Zeny, Zeny - 299;
+	skilleffect .@sp, 5;
+	sc_start4 SC_SPIRIT, 600000, 5, .@sp, 0, 0;
+	if (#gl_lang == 1) {
+		mes "[Майстер Благословень]";
+		mes "Готово! Дух з тобою.";
+	} else {
+		mes "[Blessing Master]";
+		mes "Done! The spirit is with you.";
 	}
 	close;
 }
