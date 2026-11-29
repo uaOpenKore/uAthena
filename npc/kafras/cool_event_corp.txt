@@ -190,3 +190,100 @@ rachel,109,138,5	script	Cool Event Corp. Staff#rachel	874,{
 		close;
 	}
 }
+
+// Veins: the Rachel staff above with the Veins save point (eAthena's veins,208,128 staff, S. 2026-11-29)
+veins,208,128,5	script	Cool Event Corp. Staff#veins	874,{
+
+	mes "[Cool Event Corp. Staff]";
+	if(#gl_lang == 1) {
+		mes "Ласкаво просимо до Cool Event Corp.";
+		mes "Наш персонал завжди працює над тим, щоб перевершити ваші очікування. Чим я можу допомогти сьогодні?";
+	} else {
+		mes "Welcome to Cool Event Corp.";
+		mes "Our staff is always working to surpass your expactations. How may I assist you today?";
+	}
+	next;
+
+	switch(select("Save:Use Storage:Rent a Pushcart:Cancel")){
+	case 1:
+		mes "[Cool Event Corp. Staff]";
+		if(#gl_lang == 1) {
+			mes "Вашу точку повернення було збережено тут, у Вейнсі.";
+			mes "Дякуємо, що скористалися нашими послугами~";
+		} else {
+			mes "Your Respawn Point has been saved here in Veins.";
+			mes "Thank you for using our service~";
+		}
+		emotion e_thx;
+		savepoint "veins",204,103;
+		close;
+	case 2:
+		mes "[Cool Event Corp. Staff]";
+		if(basicskillcheck() && getskilllv(1) < 6){
+			if(#gl_lang == 1) mes "Потрібен 6 рівень навичок Новачка.";
+			else mes "You need the Novice's Basic Skill Level 6.";
+			emotion e_sry;
+			close;
+		}
+		if(Zeny < 40){
+			if(#gl_lang == 1) mes "У вас недостатньо Зені (потрібно 40).";
+			else mes "You don't have enough Zeny (40 needed).";
+			emotion e_cash;
+			close;
+		}
+		set Zeny, Zeny - 40;
+		set RESRVPTS, RESRVPTS + 4;
+		if(#gl_lang == 1) mes "Відкриваю ваше сховище. Гарного дня!";
+		else mes "Let me open your personal storage. Have a good day!";
+		close2;
+		openstorage;
+		end;
+	case 3:
+		mes "[Cool Event Corp. Staff]";
+		if(BaseClass != Job_Merchant){
+			if(#gl_lang == 1) mes "Тільки для Торговців та споріднених класів.";
+			else mes "Only for Merchants and related classes.";
+			emotion e_sry;
+			close;
+		}
+		if(getskilllv(39) == 0){
+			if(#gl_lang == 1) mes "Вивчіть навичку оренди візка.";
+			else mes "You need the Pushcart Skill.";
+			close;
+		}
+		if(checkcart() == 1){
+			if(#gl_lang == 1) mes "У вас вже є візок.";
+			else mes "You already have a Pushcart.";
+			close;
+		}
+		if(countitem(7061)){
+			delitem 7061,1;
+			setcart;
+			close;
+		}
+		if(#gl_lang == 1) mes "Вартість оренди 800 Зені. Згодні?";
+		else mes "Rental fee is 800 Zeny. OK?";
+		next;
+		if(select("Rent a Pushcart:Cancel") == 1){
+			if(Zeny < 800){
+				mes "[Cool Event Corp. Staff]";
+				if(#gl_lang == 1) mes "У вас недостатньо Зені.";
+				else mes "You don't have enough Zeny.";
+				emotion e_cash;
+				close;
+			} else {
+				set Zeny, Zeny - 800;
+				set RESRVPTS, RESRVPTS + 80;
+				setcart;
+				close;
+			}
+		}
+		close;
+	case 4:
+	default:
+		mes "[Cool Event Corp. Staff]";
+		if(#gl_lang == 1) mes "Дякуємо, що завітали. Будь ласка, звертайтеся знову.";
+		else mes "Thank you for stopping by. Please visit us again.";
+		close;
+	}
+}
