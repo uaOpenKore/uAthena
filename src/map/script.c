@@ -3030,6 +3030,7 @@ void run_script_main(struct script_state *st)
 	int c;
 	int cmdcount=script_config.check_cmdcount;
 	int gotocount=script_config.check_gotocount;
+	int freeloop_left=99; // [rcmds] freeloop: the guard's counters are refilled 99 times (100x in all)
 	TBL_PC *sd;
 	//For backing up purposes
 	struct script_state *bk_st = NULL;
@@ -3089,7 +3090,7 @@ void run_script_main(struct script_state *st)
 			run_func(st);
 			if(st->state==GOTO){
 				st->state = RUN;
-				if( gotocount>0 && (--gotocount)<=0 ){
+				if( gotocount>0 && (--gotocount)<=0 && !(st->freeloop && freeloop_left-- > 0 && (gotocount = script_config.check_gotocount, 1)) ){
 					ShowError("run_script: infinity loop !\n");
 					script_reportsrc(st);
 					st->state=END;
@@ -3138,7 +3139,7 @@ void run_script_main(struct script_state *st)
 			st->state=END;
 			break;
 		}
-		if( cmdcount>0 && (--cmdcount)<=0 ){
+		if( cmdcount>0 && (--cmdcount)<=0 && !(st->freeloop && freeloop_left-- > 0 && (cmdcount = script_config.check_cmdcount, 1)) ){
 			ShowError("run_script: infinity loop !\n");
 			script_reportsrc(st);
 			st->state=END;
@@ -3934,6 +3935,21 @@ BUILDIN_FUNC(completequest);
 BUILDIN_FUNC(changequest);
 BUILDIN_FUNC(checkquest);
 
+// [rcmds] rAthena commands the Renewal quest ports use (S. 2026-11-29: Eclage, Dicastes, Malaya, Malangdo)
+BUILDIN_FUNC(charat);
+BUILDIN_FUNC(substr);
+BUILDIN_FUNC(replacestr);
+BUILDIN_FUNC(getnpcid);
+BUILDIN_FUNC(isbegin_quest);
+BUILDIN_FUNC(vip_status);
+BUILDIN_FUNC(freeloop);
+BUILDIN_FUNC(close3);
+BUILDIN_FUNC(showscript);
+BUILDIN_FUNC(delequip);
+BUILDIN_FUNC(npcskill);
+BUILDIN_FUNC(getargcount);
+BUILDIN_FUNC(round);
+
 struct script_function buildin_func[] = {
 	// NPC interaction
 	BUILDIN_DEF(mes,"s"),
@@ -4276,6 +4292,22 @@ struct script_function buildin_func[] = {
 	BUILDIN_DEF(completequest,"i"),
 	BUILDIN_DEF(changequest,"ii"),
 	BUILDIN_DEF(checkquest,"i?"),
+	// [rcmds] rAthena commands for the Renewal quest ports (S. 2026-11-29)
+	BUILDIN_DEF(charat,"si"),
+	BUILDIN_DEF(substr,"sii"),
+	BUILDIN_DEF(replacestr,"sss??"),
+	BUILDIN_DEF2(round,"round","ii"),
+	BUILDIN_DEF2(round,"ceil","ii"),
+	BUILDIN_DEF2(round,"floor","ii"),
+	BUILDIN_DEF(getnpcid,"i?"),
+	BUILDIN_DEF(isbegin_quest,"i?"),
+	BUILDIN_DEF(vip_status,"i?"),
+	BUILDIN_DEF(freeloop,"?"),
+	BUILDIN_DEF(close3,""),
+	BUILDIN_DEF(showscript,"s??"),
+	BUILDIN_DEF(delequip,"i?"),
+	BUILDIN_DEF(npcskill,"viii"),
+	BUILDIN_DEF(getargcount,""),
 	{NULL,NULL,NULL},
 };
 
@@ -13499,5 +13531,234 @@ BUILDIN_FUNC(warpportal)
 	group->val2 = (tpx<<16) | tpy;
 	group->val3 = mapindex;
 
+	return 0;
+}
+
+
+/////////////////////////////////////////////////////////////////////
+// [rcmds] rAthena script commands the Renewal quest ports need (S. 2026-11-29: Eclage had 28 of
+// its 181 quest NPCs, Dicastes 77/154, Malaya 91/122, Malangdo 92/122: the generator comments out every NPC
+// that calls a command this engine lacks). Same arguments and results as rAthena's.
+//
+
+/// charat("<string>",<index>) -> the character at index (0-based), "" out of range
+BUILDIN_FUNC(charat)
+{
+	const char *str = script_getstr(st,2);
+	int pos = script_getnum(st,3);
+	if( pos >= 0 && (size_t)pos < strlen(str) ) {
+		char out[2];
+		out[0] = str[pos]; out[1] = '\0';
+		script_pushstr(st, aStrdup(out));
+	} else
+		script_pushconststr(st, "");
+	return 0;
+}
+
+/// substr("<string>",<start>,<end>) -> characters start..end (both included), "" if out of range
+BUILDIN_FUNC(substr)
+{
+	const char *str = script_getstr(st,2);
+	int start = script_getnum(st,3), end = script_getnum(st,4), len = 0;
+	char *out;
+	if( start >= 0 && end >= 0 && (size_t)end < strlen(str) && start <= end ) {
+		len = end - start + 1;
+		out = (char*)aMalloc(len + 1);
+		memcpy(out, str + start, len);
+	} else
+		out = (char*)aMalloc(1);
+	out[len] = '\0';
+	script_pushstr(st, out);
+	return 0;
+}
+
+/// replacestr("<input>","<find>","<replace>"{,<case sensitive>{,<count>}}) -> input with the matches replaced
+BUILDIN_FUNC(replacestr)
+{
+	const char *in = script_getstr(st,2), *find = script_getstr(st,3), *rep = script_getstr(st,4);
+	size_t inlen = strlen(in), findlen = strlen(find), replen = strlen(rep), i = 0, o = 0, cap;
+	int usecase = 1, count = 0, found = 0;
+	char *out;
+	if( findlen == 0 ) {
+		ShowError("script:replacestr: Invalid search length.\n");
+		script_pushconststr(st, "");
+		return 1;
+	}
+	if( script_hasdata(st,5) ) usecase = script_getnum(st,5) != 0;
+	if( script_hasdata(st,6) ) count = script_getnum(st,6);
+	cap = inlen + 1 + (replen > findlen ? (inlen / findlen + 1) * (replen - findlen) : 0);
+	out = (char*)aMalloc(cap);
+	while( i < inlen ) {
+		bool match = (!count || found < count) && i + findlen <= inlen
+			&& (usecase ? strncmp(in + i, find, findlen) == 0 : strncmpi(in + i, find, findlen) == 0);
+		if( match ) {
+			memcpy(out + o, rep, replen); o += replen; i += findlen; found++;
+		} else
+			out[o++] = in[i++];
+	}
+	out[o] = '\0';
+	script_pushstr(st, out);
+	return 0;
+}
+
+/// round(<number>,<precision>) / ceil(...) / floor(...) -> the number to a multiple of precision
+BUILDIN_FUNC(round)
+{
+	int num = script_getnum(st,2), prec = script_getnum(st,3);
+	const char *name = str_buf + str_data[script_getdata(st,0)->u.num].str; // round / ceil / floor
+	if( prec <= 0 ) {
+		ShowError("buildin_round: Attempted to use zero or negative number as arbitrary precision.\n");
+		script_pushint(st, num);
+		return 1;
+	}
+	if( strcmpi(name, "floor") == 0 )
+		script_pushint(st, num - (num % prec));
+	else if( strcmpi(name, "ceil") == 0 )
+		script_pushint(st, num % prec ? num + prec - (num % prec) : num);
+	else
+		script_pushint(st, (int)floor(num / (double)prec + 0.5) * prec);
+	return 0;
+}
+
+/// getnpcid(0{,"<npc name>"}) -> the game id of the NPC (the running one by default), 0 if none
+BUILDIN_FUNC(getnpcid)
+{
+	struct npc_data *nd = NULL;
+	if( script_hasdata(st,3) && (nd = npc_name2id(script_getstr(st,3))) == NULL ) {
+		script_pushint(st, 0);
+		return 0;
+	}
+	if( script_getnum(st,2) != 0 ) {
+		ShowError("buildin_getnpcid: invalid parameter (%d).\n", script_getnum(st,2));
+		script_pushint(st, 0);
+		return 1;
+	}
+	script_pushint(st, nd ? nd->bl.id : st->oid);
+	return 0;
+}
+
+/// isbegin_quest(<quest id>{,<char id>}) -> 0 not taken, 1 in progress, 2 done
+BUILDIN_FUNC(isbegin_quest)
+{
+	TBL_PC *sd = script_hasdata(st,3) ? map_charid2sd(script_getnum(st,3)) : script_rid2sd(st);
+	int i;
+	if( sd == NULL ) {
+		script_pushint(st, 0);
+		return 0;
+	}
+	i = quest_check(sd, script_getnum(st,2), HAVEQUEST);
+	script_pushint(st, i + (i < 1));
+	return 0;
+}
+
+/// vip_status(<type>{,"<name>"}) -> 0: this server has no VIP accounts
+BUILDIN_FUNC(vip_status)
+{
+	script_pushint(st, 0);
+	return 0;
+}
+
+/// freeloop({<on>}) -> the flag: on lets this script run 100x longer before the infinite-loop guard stops it
+BUILDIN_FUNC(freeloop)
+{
+	if( script_hasdata(st,2) )
+		st->freeloop = script_getnum(st,2) ? 1 : 0;
+	script_pushint(st, st->freeloop);
+	return 0;
+}
+
+/// close3; -> close, and the cutin goes too
+BUILDIN_FUNC(close3)
+{
+	TBL_PC* sd = script_rid2sd(st);
+	if( sd == NULL )
+		return 1;
+	st->state = END;
+	clif_cutin(sd, "", 255);
+	clif_scriptclose(sd, st->oid);
+	return 0;
+}
+
+/// showscript "<message>"{,<game id>{,<target>}}; -> the line over the unit (the player, else the NPC). Old
+/// clients have no "script message" packet: it shows as a chat line over the unit, to the area.
+BUILDIN_FUNC(showscript)
+{
+	struct block_list *bl;
+	if( script_hasdata(st,3) )
+		bl = map_id2bl(script_getnum(st,3));
+	else
+		bl = st->rid ? map_id2bl(st->rid) : map_id2bl(st->oid);
+	if( bl == NULL ) {
+		script_pushint(st, 0);
+		return 0;
+	}
+	if( bl->type == BL_PC )
+		clif_disp_overhead((TBL_PC*)bl, script_getstr(st,2)); // the player sees it too
+	else
+		clif_message(bl, script_getstr(st,2));
+	script_pushint(st, 1);
+	return 0;
+}
+
+/// delequip <equip slot>{,<char id>}; -> deletes the item worn there (slots as getequipid: 1 top .. 10 low)
+BUILDIN_FUNC(delequip)
+{
+	TBL_PC *sd = script_hasdata(st,3) ? map_charid2sd(script_getnum(st,3)) : script_rid2sd(st);
+	int pos = script_getnum(st,2), i = -1;
+	if( sd == NULL ) {
+		script_pushint(st, 0);
+		return 1;
+	}
+	if( pos >= 1 && pos <= 10 )
+		i = pc_checkequip(sd, equip[pos-1]);
+	if( i < 0 ) {
+		ShowError("buildin_delequip: No item equipped at pos %d (CID=%d/AID=%d).\n", pos, sd->status.char_id, sd->status.account_id);
+		script_pushint(st, 0);
+		st->state = END;
+		return 1;
+	}
+	pc_unequipitem(sd, i, 3);
+	script_pushint(st, pc_delitem(sd, i, 1, 0) == 0);
+	return 0;
+}
+
+/// npcskill <skill id|"<skill name>">,<level>,<stat>,<npc level>; -> the NPC casts a support skill on the player.
+/// NPCs have no stats here: Heal uses the given level and stat in its formula, the buffs (Blessing,
+/// Increase AGI, ...) go through the skill's own no-damage effect with the NPC as the caster.
+BUILDIN_FUNC(npcskill)
+{
+	TBL_PC *sd = script_rid2sd(st);
+	struct npc_data *nd;
+	struct script_data *d = script_getdata(st,2);
+	int skill_id, lv = script_getnum(st,3), stat = script_getnum(st,4), nlv = script_getnum(st,5);
+	if( sd == NULL || (nd = (struct npc_data *)map_id2bl(sd->npc_id ? sd->npc_id : st->oid)) == NULL )
+		return 0;
+	get_val(st, d);
+	skill_id = data_isstring(d) ? skill_name2id(conv_str(st, d)) : conv_num(st, d);
+	if( skill_id <= 0 || skill_get_max(skill_id) <= 0 ) {
+		ShowError("buildin_npcskill: Invalid skill %d.\n", skill_id);
+		return 1;
+	}
+	if( lv < 1 ) lv = 1;
+	if( skill_id == AL_HEAL ) {
+		int heal = (nlv + stat) / 8 * (4 + 8 * lv);
+		clif_skill_nodamage(&nd->bl, &sd->bl, AL_HEAL, heal, 1);
+		status_heal(&sd->bl, heal, 0, 0);
+		return 0;
+	}
+	if( skill_get_nk(skill_id) & NK_NO_DAMAGE )
+		skill_castend_nodamage_id(&nd->bl, &sd->bl, skill_id, lv, gettick(), 0);
+	return 0;
+}
+
+/// getargcount() -> the number of arguments the running callfunc / callsub got
+BUILDIN_FUNC(getargcount)
+{
+	if( st->stack->defsp < 5 || st->stack->stack_data[st->stack->defsp - 1].type != C_RETINFO ) {
+		ShowError("script:getargcount: no callfunc or callsub!\n");
+		st->state = END;
+		return 1;
+	}
+	script_pushint(st, conv_num(st, &(st->stack->stack_data[st->stack->defsp - 5])));
 	return 0;
 }

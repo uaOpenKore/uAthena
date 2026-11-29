@@ -102,10 +102,49 @@ def code_only(line):
     args: a gap WORD inside mes "...cooking..." is prose, not the cooking buildin."""
     return re.sub(r'"[^"]*"', ' ', line)
 
+def _user_functions():
+    """Names of every 'function<TAB>script<TAB>Name' in rAthena's npc tree and ours: rAthena calls them bare
+    (Name; / Name(args);), this parser only through callfunc."""
+    names = set()
+    for root in (os.path.join(RA_ROOT, "npc"), os.path.join(UA_ROOT, "npc")):
+        for dp, _, fs in os.walk(root):
+            for f in fs:
+                if f.endswith(".txt"):
+                    for ln in read(os.path.join(dp, f)).splitlines():
+                        m = re.match(r'^function\t+script\t+(\w+)', ln)
+                        if m: names.add(m.group(1))
+    return names
+USER_FUNCS = None
+
+def _join_comma_lines(text):
+    """[rcmds] A command whose argument list goes on over the next line(s) after a trailing comma
+    (setarray .@a$[1],\n "x",\n "y";) does not parse here: such lines are joined (S. 2026-11-29)."""
+    def cut_comment(ln):   # the line without a trailing // comment (one outside string literals)
+        q = False
+        for i, ch in enumerate(ln):
+            if ch == '"' and (i == 0 or ln[i - 1] != "\\"):
+                q = not q
+            elif not q and ln.startswith("//", i):
+                return ln[:i]
+        return ln
+    out = []
+    for ln in text.splitlines():
+        if out and not out[-1].lstrip().startswith("//"):
+            code = cut_comment(out[-1]).rstrip()
+            if code.endswith(","):
+                out[-1] = code + " " + ln.strip()
+                continue
+        out.append(ln)
+    return "\n".join(out) + ("\n" if text.endswith("\n") else "")
+
 def adapt_text(text):
     """Return (new_text, events). events = list of (kind, token, line) for the gap log."""
+    global USER_FUNCS
+    if USER_FUNCS is None:
+        USER_FUNCS = _user_functions()
     events = []
     out = []
+    text = _join_comma_lines(text)
     for raw in text.splitlines():
         line = raw
         stripped = line.strip()
@@ -154,8 +193,31 @@ def adapt_text(text):
         line = re.sub(r'(\.@\w+)--(?=[;\s)]|$)', r'set \1,\1-1', line)
         line = re.sub(r'(?<=[(;\s])\+\+(\.@\w+)', r'set \1,\1+1', line)
         line = re.sub(r'(?<=[(;\s])--(\.@\w+)', r'set \1,\1-1', line)
+        # [rcmds] a statement-level ++/-- on any variable (char/account/NPC vars too): set var,var±1
+        line = re.sub(r'^(\s*)([.$\'#]?@?[A-Za-z_]\w*\$?(?:\[[^\]]*\])?)(\+\+|--)\s*;',
+                      lambda m: f'{m.group(1)}set {m.group(2)},{m.group(2)}{m.group(3)[0]}1;', line)
         if line != before_d:
             events.append(("ADAPT", "for/incr->set", before_d.strip()))
+        # [rcmds] an assignment inside a while condition: while( (var = expr) OP value ) { ->
+        # while(1) { set var, expr; if (!(var OP value)) break;
+        mw = re.match(r'^(\s*)while\s*\(\s*\(\s*([.$\'#]?@?\w+\$?)\s*=\s*(.+)\)\s*(==|!=|<=|>=|<|>)\s*([^()]+?)\s*\)\s*\{\s*$', line)
+        if mw:
+            line = (f'{mw.group(1)}while(1) {{ set {mw.group(2)}, {mw.group(3)}; '
+                    f'if (!({mw.group(2)} {mw.group(4)} {mw.group(5)})) break;')
+            events.append(("ADAPT", "while-assign", stripped))
+        # [rcmds] a bare call of a script function (Name; / Name(args);) -> callfunc "Name"{,args};
+        mf = re.match(r'^(\s*)(\w+)\s*(?:\((.*)\))?\s*;(\s*//.*)?$', line)
+        if mf and mf.group(2) in USER_FUNCS:
+            args = mf.group(3)
+            line = f'{mf.group(1)}callfunc "{mf.group(2)}"' + (f', {args}' if args and args.strip() else '') + f';{mf.group(4) or ""}'
+            events.append(("ADAPT", "bare-call->callfunc", stripped))
+        # [rcmds] rAthena sc_start <type>,<tick>,<val1>,<rate>,<flag>: here the 4th argument is a target id ->
+        # if (rand(10000) < rate) sc_start <type>,<tick>,<val1>;
+        msc = re.match(r'^(\s*)sc_start\s+([^,;]+),([^,;]+),([^,;]+),([^,;]+),([^,;]+);(\s*//.*)?$', line)
+        if msc:
+            line = (f'{msc.group(1)}if (rand(10000) < {msc.group(5).strip()}) sc_start {msc.group(2).strip()},'
+                    f'{msc.group(3).strip()},{msc.group(4).strip()};{msc.group(7) or ""}')
+            events.append(("ADAPT", "sc_start-rate", stripped))
         # VAR = a script variable: optional sigil (. $ ' #), optional @, name, optional $,
         # optional [index]. Covers .@x, $global, 'npc, #account, bare Zeny, .@a$[.@i].
         VAR = r"[.$'#]?@?\w+\$?(?:\[[^\]]*\])?"
@@ -199,7 +261,7 @@ def adapt_text(text):
         # (the condition becomes constant); logged. Balanced-paren match handles 1 nesting
         # level (e.g. inarray(.@x, getarg(0))). Only outside string literals.
         for fn_name, val in (("inarray", "-1"), ("countinarray", "0"),
-                             ("isbegin_quest", "0"), ("jobcanentermap", "1"),
+                             ("jobcanentermap", "1"),  # isbegin_quest: a real command now [rcmds]
                              ("getequiprandomoption", "0"), ("checkmadogear", "0"),
                              ("checkdragon", "0"), ("checkwug", "0"), ("ismounting", "0"),
                              ("is_party_leader", "0"), ("guild_has_permission", "0"),
@@ -628,8 +690,9 @@ def block_filter(text):
                 # duplicate() instances orphan cleanly via the orphan pass.
                 for pat, label in ((r'\[[^\]]*(?:\+\+|--)', "incr-in-index"),
                                    (r'for\s*\([^;]*,\s*(?:set\s|[\w.@#$]+\s*[-+*/]?=)', "malformed-for"),
-                                   (r'[A-Za-z_]\w*\(\s*$', "multiline-call"),
-                                   (r'\b\w+\([^()]*,\s*$', "multiline-args")):
+                                   # multiline-call / multiline-args were false positives: the parser takes a
+                                   # call whose arguments run over several lines (S. 2026-11-29, ml_test).
+                                   ):
                     if re.search(pat, code, re.M):
                         reason = ("UNRESOLVED", label); break
         if reason:
