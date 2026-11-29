@@ -76,3 +76,5 @@ einbech	mapflag	pvp	off
 einbroch	mapflag	pvp	off
 ein_in01	mapflag	pvp	off
 ayothaya	mapflag	pvp	off
+// Moscovia (eAthena trunk, S. 2026-11-29)
+mosk_in	mapflag	pvp	off

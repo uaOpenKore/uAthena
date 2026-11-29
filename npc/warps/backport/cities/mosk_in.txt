@@ -1,0 +1,12 @@
+//===== uAthena: Moscovia inner warps ========================
+//= mosk_in room-to-room warps from eAthena npc/warps/cities/moscovia.txt (trunk 0cb0714) that
+//= backport-warps.py left out (its scope named the moscovia map only) (S. 2026-11-29).
+//============================================================
+mosk_in,99,126,0	warp	moskwarp1003	1,1,mosk_in,21,116
+mosk_in,21,113,0	warp	moskwarp1004	1,1,mosk_in,99,123
+mosk_in,150,192,0	warp	moskwarp1013	1,1,mosk_in,204,188
+mosk_in,202,188,0	warp	moskwarp1014	1,1,mosk_in,148,192
+mosk_in,222,128,0	warp	moskwarp1017	1,1,mosk_in,288,118
+mosk_in,288,116,0	warp	moskwarp1018	1,1,mosk_in,222,126
+mosk_in,220,273,0	warp	moskwarp1023	1,1,mosk_in,152,275
+mosk_in,152,272,0	warp	moskwarp1024	1,1,mosk_in,220,270

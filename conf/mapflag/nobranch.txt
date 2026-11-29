@@ -287,3 +287,6 @@ xmas	mapflag	nobranch
 yuno	mapflag	nobranch
 rachel	mapflag	nobranch
 veins	mapflag	nobranch
+// Moscovia (eAthena trunk, S. 2026-11-29)
+moscovia	mapflag	nobranch
+mosk_in	mapflag	nobranch
