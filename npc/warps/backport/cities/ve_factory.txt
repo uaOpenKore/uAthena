@@ -1,0 +1,8 @@
+//===== uAthena: Veins factory portal =========================
+//= Our Veins warps (moeng 2025) send the door at veins 267,230 into a weapon shop, so the factory (ve_in02,
+//= Factory Manager of quests_veins) had no way in. S. 2026-11-29: "для фабрики сделай портал рядом" ->
+//= a portal in the same yard, 4 cells from that door; the factory's exit (eAthena/rAthena 13,19) brings
+//= the player back next to it.
+//============================================================
+veins,271,227,0	warp	ve_factory_ua1	1,1,ve_in02,17,19
+ve_in02,13,19,0	warp	ve_factory_ua2	1,1,veins,271,223
