@@ -8,6 +8,7 @@
 #include "../common/showmsg.h"
 #include "../common/strlib.h"
 #include "socket.h"
+#include "rxthread.h"
 #include "send_worker.h"
 #ifndef MINICORE
 #include "attacklog.h"
@@ -79,6 +80,8 @@ static time_t socket_clock(void)
 	}
 	return ts.tv_sec + offset;
 }
+/// [rx] socket_clock() for the receive thread: the same scale as rdata_tick (K12).
+time_t socket_now(void) { return socket_clock(); }
 int socket_log_disconnects = 0; // [dc-log] 1 = log unexpected client DROPS in set_eof (map-server sets this on)
 
 uint32 addr_[16];   // ip addresses of local host (host byte order)
@@ -134,6 +137,13 @@ static void parse_shortlist_add_fd(int fd)
 		return; // dedup
 	session[fd]->in_parselist = 1;
 	parse_shortlist_array[parse_shortlist_count++] = fd;
+}
+
+/// [rx] Mark fd for parsing this round (the receive thread's packets were put in its rdata).
+void socket_parse_mark(int fd)
+{
+	if( recv_parse_shortlist )
+		parse_shortlist_add_fd(fd);
 }
 // dedup is tracked per-session via session[fd]->in_shortlist (an fd_set would
 // have re-imposed the FD_SETSIZE ceiling we are removing).
@@ -543,13 +553,16 @@ static int connect_client_one(int listen_fd)
 	}
 
 	if( fd_max <= fd ) fd_max = fd + 1;
-	epoll_add(fd);
+	if( !rx_takes((void*)default_func_parse) ) // [rx] the receive thread's sessions are only in its epoll (K10)
+		epoll_add(fd);
 
 	create_session(fd, recv_to_fifo, send_from_fifo, default_func_parse);
 	session[fd]->client_addr = ntohl(client_address.sin_addr.s_addr);
 	if( ipcount_counted(session[fd]->client_addr) )
 		ipcount_add(session[fd]->client_addr, 1);
 	session[fd]->rdata_tick = last_tick;
+	if( rx_takes((void*)default_func_parse) )
+		rx_attach(fd, session[fd]->conn_serial); // [rx] S1: after create_session + client_addr
 
 	return fd;
 }
@@ -744,6 +757,10 @@ int delete_session(int fd)
 {
 	if (fd <= 0 || fd >= SOCKET_MAX)
 		return -1;
+	if( rx_attached(fd) ) { // [rx] K9: a session must leave the receive thread through do_close
+		ShowError("delete_session: fd %d is still attached to the receive thread, detaching it\n", fd);
+		rx_detach(fd);
+	}
 	epoll_del(fd);
 	if (session[fd]) {
 		if( ipcount_counted(session[fd]->client_addr) )
@@ -951,6 +968,8 @@ int do_sendrecv(int next)
 int do_parsepacket(void)
 {
 	int i;
+
+	rx_drain(); // [rx] the receive thread's whole packets into the sessions' rdata, its events applied
 
 	if( !recv_parse_shortlist )
 	{	// [perf] fallback / A/B: original brute-scan of every session each tick
@@ -1417,6 +1436,7 @@ void socket_final(void)
 /// Closes a socket.
 void do_close(int fd)
 {
+	rx_detach(fd); // [rx] S6/K8: before the linger recv below and before close(); no-op without a slot
 	flush_fifo(fd); // Try to send what's left (hands off to the worker when async)
 	// [perf] async send: make the worker let go of this fd (drop+best-effort flush
 	// its queue, wait out any in-flight send) BEFORE we close/reuse it, so a send

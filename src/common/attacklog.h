@@ -18,5 +18,8 @@ void attacklog(uint32 ip, const char* who, const char* fmt, ...);
 
 // The same for a packet of session fd: its address, and the first bytes of what it sent (head=..).
 void attacklog_packet(int fd, const char* who, const char* fmt, ...);
+// [rx] The same with the bytes given (the receive thread saw them, they are not in the session's buffer, K4).
+void attacklog_packet_head(int fd, const char* who, const unsigned char* head, unsigned int head_n, unsigned int waiting,
+	const char* fmt, ...);
 
 #endif /* _ATTACKLOG_H_ */

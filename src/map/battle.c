@@ -3812,6 +3812,8 @@ static const struct battle_data_short {
 	{ "mob_active_range",                  &battle_config.mob_active_range},
 	{ "socket_async_send",                 &battle_config.socket_async_send},
 	{ "socket_send_pool",                  &battle_config.socket_send_pool},	// [perf 5a]
+	{ "socket_async_recv",                 &battle_config.socket_async_recv},	// [rx]
+	{ "socket_async_recv_debug",           &battle_config.socket_async_recv_debug},	// [rx]
 	{ "recv_parse_shortlist",              &battle_config.recv_parse_shortlist},	// [perf]
 	{ "hom_setting",                        &battle_config.hom_setting},
 	{ "dynamic_mobs",                      &battle_config.dynamic_mobs},
@@ -4301,6 +4303,8 @@ void battle_set_defaults()
 	battle_config.mob_active_range = 0; // 0 = legacy activation radius (AREA_SIZE*2 around a PC / range2 for the 0x20 gate)
 	battle_config.socket_async_send = 0; // [perf] default off = inline send on the game loop
 	battle_config.socket_send_pool = 1; // [perf 5a] default on = recycle send-worker buffers
+	battle_config.socket_async_recv = 0; // [rx] default off = recv and cutting on the game loop
+	battle_config.socket_async_recv_debug = 0; // [rx] 0 off, 1 anomalies, 2 per-fd trace
 	// [refine99] over-refine (+11..+99) defaults. refine_player_max=99 turns it on for players via
 	// the refiner NPC; set 10 to restore vanilla. Bonus above +10 is curbed to 50% of the per-level
 	// canon, success decays 20% -> 5%, and a high-level fail drops one level instead of destroying.

@@ -400,6 +400,8 @@ extern struct Battle_Config {
 	unsigned short mob_active_range; // radius (cells) at which a mob switches to active (hard) AI = "comes alive"/walks. 0=legacy (AREA_SIZE*2 around a PC / range2 for the 0x20 gate). Does NOT change aggro/view range.
 	unsigned short socket_async_send; // [perf] 1 = run client send() on a dedicated worker thread (off the game loop). 0=off(default)
 	unsigned short socket_send_pool;  // [perf 5a] 1 = recycle send-worker buffers (default); 0 = plain malloc/free per send
+	unsigned short socket_async_recv; // [rx] 1 = client recv + packet cutting on a receive thread (map-rx). 0=off(default)
+	unsigned short socket_async_recv_debug; // [rx] 0 off, 1 anomalies (D-marks), 2 per-fd trace
 	unsigned short recv_parse_shortlist; // [perf] 1 = parse only fds that received data this tick (default); 0 = scan all
 	int packet_flood_limit; // [flood] packets a client may send per second (0 = no limit)
 	int daily_play_limit; // [playlimit] hours a character may stay on the map-server per day (0 = no limit)

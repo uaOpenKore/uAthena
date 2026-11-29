@@ -8,6 +8,7 @@
 #include "../common/malloc.h"
 #include "../common/socket.h" // WFIFO*()
 #include "../common/send_worker.h" // [perf] off-thread client sends
+#include "../common/rxthread.h" // [rx] receive thread
 #include "../common/showmsg.h"
 #include "../common/version.h"
 #include "../common/nullpo.h"
@@ -3716,6 +3717,7 @@ void do_final(void)
 
     map_sql_close();
 #endif // !TXT_ONLY -- no SQL handles were opened in the TXT build
+	rx_final(); // [rx] S10: the sessions are closed; before socket_final (K9)
 	ShowStatus("Successfully terminated.\n");
 }
 

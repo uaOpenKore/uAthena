@@ -176,6 +176,9 @@ void do_close(int fd);
 
 // [wakeup] Wake the main loop when a worker's eventfd becomes readable and run on_ready(fd) in do_parsepacket.
 int socket_watch_fd(int fd, ParseFunc on_ready);
+time_t socket_now(void);			// [rx] socket_clock(): the scale of rdata_tick
+void socket_parse_mark(int fd);	// [rx] parse fd this round
+extern size_t rfifo_size;
 void socket_unwatch_fd(int fd);
 void socket_init(void);
 void socket_final(void);
