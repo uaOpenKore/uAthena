@@ -1267,7 +1267,12 @@ int npc_scriptcont(struct map_session_data* sd, int id)
 
 	if(id != fake_nd->bl.id) { // Not item script
 		if ((npc_checknear(sd,map_id2bl(id))) == NULL){
-			ShowWarning("npc_scriptcont: failed npc_checknear test.\n");
+			// [scriptcont] who and where (prod 29.11: one bot gave ~6 a session after the receive-thread deploy)
+			struct block_list* nbl = map_id2bl(id);
+			ShowWarning("npc_scriptcont: failed npc_checknear test: '%s' (aid %d) on %s %d,%d, npc '%s' on %s %d,%d (online %ds).\n",
+				sd->status.name, sd->status.account_id, mapindex_id2name(sd->mapindex), sd->bl.x, sd->bl.y,
+				nbl && nbl->type == BL_NPC ? ((TBL_NPC*)nbl)->exname : "?", nbl ? map[nbl->m].name : "?",
+				nbl ? nbl->x : 0, nbl ? nbl->y : 0, (int)DIFF_TICK(gettick(), sd->auth_tick) / 1000);
 			return 1;
 		}
 	}
