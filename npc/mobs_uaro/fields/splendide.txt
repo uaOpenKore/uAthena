@@ -1,0 +1,13 @@
+//===== uAthena: spawns ported for S. 2026-11-29 ===============
+//= Port of eAthena npc/mobs/fields/splendide.txt (trunk 0cb0714): the maps had no monsters.
+//= Mob names are our mob_db names; boss_monster -> monster (no such keyword here).
+//============================================================
+spl_fild01,0,0,0,0	monster	Pinguicula	1995,50,0,0,0
+spl_fild01,0,0,0,0	monster	Naga	1993,35,0,0,0
+spl_fild01,0,0,0,0	monster	Cornus	1992,25,0,0,0
+spl_fild02,0,0,0,0	monster	Pinguicula	1995,95,0,0,0
+spl_fild02,0,0,0,0	monster	Luciola Vespa	1994,15,0,0,0
+spl_fild03,0,0,0,0	monster	Luciola Vespa	1994,35,0,0,0
+spl_fild03,0,0,0,0	monster	Cornus	1992,25,0,0,0
+spl_fild03,0,0,0,0	monster	Naga	1993,20,0,0,0
+spl_fild03,0,0,0,0	monster	Tendrillion	1991,1,3600000,0,0

@@ -1,0 +1,6 @@
+//===== uAthena: spawns ported for S. 2026-11-29 ===============
+//= Port of rAthena npc/re/mobs/fields/eclage.txt (3c130bd): the maps had no monsters.
+//= Mob names are our mob_db names; boss_monster -> monster (no such keyword here).
+//============================================================
+ecl_fild01,0,0,0,0	monster	Menblatt	2363,73,5000,0,0
+ecl_fild01,0,0,0,0	monster	Petal	2364,73,5000,0,0

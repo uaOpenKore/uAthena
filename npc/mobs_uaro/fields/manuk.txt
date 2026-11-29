@@ -1,0 +1,15 @@
+//===== uAthena: spawns ported for S. 2026-11-29 ===============
+//= Port of eAthena npc/mobs/fields/manuk.txt (trunk 0cb0714): the maps had no monsters.
+//= Mob names are our mob_db names; boss_monster -> monster (no such keyword here).
+//============================================================
+man_fild01,0,0,0,0	monster	Nepenthes	1988,105,0,0,0
+man_fild01,0,0,0,0	monster	Hillslion	1989,10,0,0,0
+man_fild01,0,0,0,0	monster	Centipede Larva	1999,30,0,0,0
+man_fild01,0,0,0,0	monster	Centipede	1987,2,0,0,0
+man_fild02,0,0,0,0	monster	Bradium Golem	2024,50,0,0,0
+man_fild02,0,0,0,0	monster	Centipede	1987,35,0,0,0
+man_fild02,0,0,0,0	monster	Tatacho	1986,25,0,0,0
+man_fild03,0,0,0,0	monster	Hillslion	1989,25,0,0,0
+man_fild03,0,0,0,0	monster	Tatacho	1986,25,0,0,0
+man_fild03,0,0,0,0	monster	Centipede	1987,25,0,0,0
+man_fild03,0,0,0,0	monster	Hardrock Mammoth	1990,1,14400000,0,0

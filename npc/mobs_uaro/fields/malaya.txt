@@ -1,0 +1,12 @@
+//===== uAthena: spawns ported for S. 2026-11-29 ===============
+//= Port of rAthena npc/re/mobs/fields/malaya.txt (3c130bd): the maps had no monsters.
+//= Mob names are our mob_db names; boss_monster -> monster (no such keyword here).
+//============================================================
+ma_fild01,0,0,0,0	monster	Tikbalang	2313,67,5000,0,0
+ma_fild01,0,0,0,0	monster	Tiyanak	2314,67,5000,0,0
+ma_fild01,0,0,0,0	monster	Jejeling	2316,40,5000,0,0
+ma_fild02,0,0,0,0	monster	Bungisngis	2309,54,5000,0,0
+ma_fild02,0,0,0,0	monster	Engkanto	2310,34,5000,0,0
+ma_fild02,0,0,0,0	monster	Mangkukulam	2312,41,5000,0,0
+ma_fild02,0,0,0,0	monster	Jejeling	2316,27,5000,0,0
+ma_fild02,0,0,0,0	monster	Wakwak	2315,34,5000,0,0
