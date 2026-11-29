@@ -1,4 +1,4 @@
-prontera,190,181,5	script	Blessing Master#ua_en	862,{
+prontera,190,181,5	script	Blessing Master#ua_en::BlessingMaster	862,{
 
 	if (#gl_lang == 1) {
 		mes "[Майстер Благословень]";
@@ -10,6 +10,26 @@ prontera,190,181,5	script	Blessing Master#ua_en	862,{
 		mes "Just trust me.";
 	}
 	next;
+
+	// the blessing costs 249 zeny (S. 2026-11-29)
+	if (#gl_lang == 1) {
+		if (select("Отримати благословення (249 зені):Піти") == 2) close;
+	} else {
+		if (select("Receive the blessing (249 zeny):Leave") == 2) close;
+	}
+	if (Zeny < 249) {
+		if (#gl_lang == 1) {
+			mes "[Майстер Благословень]";
+			mes "Благословення коштує 249 зені.";
+			mes "У тебе недостатньо грошей.";
+		} else {
+			mes "[Blessing Master]";
+			mes "The blessing costs 249 zeny.";
+			mes "You do not have enough money.";
+		}
+		close;
+	}
+	set Zeny, Zeny - 249;
 
 	// Ефекти та накладання бафів (однаково для обох мов)
 	specialeffect2 514;
@@ -47,3 +67,20 @@ prontera,190,181,5	script	Blessing Master#ua_en	862,{
 	}
 	close;
 }
+
+// clones next to the healers of npc/custom/healers (10-15 cells, S. 2026-11-29)
+morocc,171,93,5	duplicate(BlessingMaster)	Blessing Master#bm2	862
+ayothaya,156,99,5	duplicate(BlessingMaster)	Blessing Master#bm3	862
+geffen,114,73,5	duplicate(BlessingMaster)	Blessing Master#bm4	862
+umbala,82,167,5	duplicate(BlessingMaster)	Blessing Master#bm5	862
+payon,168,105,5	duplicate(BlessingMaster)	Blessing Master#bm6	862
+alberta,178,132,5	duplicate(BlessingMaster)	Blessing Master#bm7	862
+aldebaran,122,125,5	duplicate(BlessingMaster)	Blessing Master#bm8	862
+izlude,113,113,5	duplicate(BlessingMaster)	Blessing Master#bm9	862
+xmas,161,136,5	duplicate(BlessingMaster)	Blessing Master#bm10	862
+comodo,176,161,5	duplicate(BlessingMaster)	Blessing Master#bm11	862
+amatsu,188,89,5	duplicate(BlessingMaster)	Blessing Master#bm12	862
+gonryun,176,130,5	duplicate(BlessingMaster)	Blessing Master#bm13	862
+yuno,164,179,5	duplicate(BlessingMaster)	Blessing Master#bm14	862
+niflheim,176,181,5	duplicate(BlessingMaster)	Blessing Master#bm15	862
+louyang,237,103,5	duplicate(BlessingMaster)	Blessing Master#bm16	862
