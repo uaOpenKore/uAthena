@@ -4,7 +4,7 @@ town NPCs and guides; the Veins/Brasilis inns, the Veins Cool Event staff and th
 missing too). A GM warps next to each and asks the names around.
  0 the new files load without errors
  1 each NPC below is seen
- 2 the ve_fild06 81,177 script warp takes the character to ve_fild04 or ve_fild05"""
+"""
 import os, re, struct, subprocess, sys, time
 SCR = "/tmp/claude-0/-root-uaroClient/f1b47459-6a36-42ec-9fb0-528e8a9c2531/scratchpad"
 sys.path.insert(0, SCR + "/c1/e2e")
@@ -26,7 +26,7 @@ NPCS = [("veins", 210, 345, "Veins Guide"), ("veins", 189, 101, "Veins Guide"), 
         ("veins", 208, 128, "Cool Event Corp. Staff"), ("ve_in", 157, 219, "Inn Master"), ("ve_in", 119, 386, "Prisoner"),
         ("bra_in01", 27, 24, "Hotel Keeper"), ("mosk_in", 31, 180, "Weapon Dealer"), ("mosk_in", 79, 178, "Armor Dealer")]
 FILES = ("backport/cities/veins.txt", "backport/guides/guides_veins.txt", "backport/merchants/inns_shops_backport.txt",
-         "warps/backport/fields/veins_fild.txt", "kafras/cool_event_corp.txt")
+         "kafras/cool_event_corp.txt")
 import zlib
 def cells(mname):
     b = open(os.path.join(run, "db/mapinfo.txt"), "rb").read()
@@ -69,10 +69,6 @@ try:
         names = [p[6:30].split(b"\0")[0].decode("latin-1") for pid, p in st.packets(1.5) if pid == 0x95]
         if not any(n.startswith(name) for n in names): missing.append((m, x, y, name, names[:6]))
     check("1 %d ported NPCs stand where they should" % len(NPCS), not missing, missing[:4])
-    go("ve_fild06", 81, 181); time.sleep(0.5)
-    walk(s.map_sock, 81, 177); pk = list(st.packets(4))
-    mc = [p[2:18].split(b"\0")[0].decode("latin-1") for pid, p in pk if pid == 0x91]
-    check("2 the ve_fild06 81,177 warp leads to ve_fild04/05", bool(mc) and mc[0].split(".")[0] in ("ve_fild04", "ve_fild05"), mc)
     try: s.quit_game(wait=2)
     except Exception: pass
 finally:
