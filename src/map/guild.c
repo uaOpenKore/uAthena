@@ -575,6 +575,7 @@ int guild_recv_info(struct guild *sg)
 			struct map_session_data *sd = map_id2sd(g->member[i].account_id);
 			if (sd && sd->status.char_id == g->member[i].char_id &&
 				sd->status.guild_id == g->guild_id &&
+				sd->state.auth && // [partysd] see party_recv_info
 				!sd->state.waitingdisconnect) {
 				g->member[i].sd = sd;
 				clif_charnameupdate(sd); // [LuzZza]
@@ -878,6 +879,26 @@ int guild_member_leaved(int guild_id, int account_id, int char_id, int flag, con
 	return 0;
 }
 
+/*==========================================
+ * [partysd] The session leaves every guild's member list (as party_forget_sd): one freed before it was
+ * authed never reached guild_send_memberinfoshort(sd,0).
+ *------------------------------------------*/
+static int guild_forget_sd_sub(DBKey key, void *data, va_list ap)
+{
+	struct guild *g = (struct guild *)data;
+	struct map_session_data *sd = va_arg(ap, struct map_session_data *);
+	int i;
+	for (i = 0; i < g->max_member && i < MAX_GUILD; i++)
+		if (g->member[i].sd == sd)
+			g->member[i].sd = NULL;
+	return 0;
+}
+
+void guild_forget_sd(struct map_session_data *sd)
+{
+	guild_db->foreach(guild_db, guild_forget_sd_sub, sd);
+}
+
 int guild_send_memberinfoshort(struct map_session_data *sd,int online)
 { // cleaned up [LuzZza]
 	struct guild *g;
@@ -961,7 +982,7 @@ int guild_recv_memberinfoshort(int guild_id,int account_id,int char_id,int onlin
 	for(i=0;i<g->max_member;i++) {
 		struct map_session_data *sd= map_id2sd(g->member[i].account_id);
 		g->member[i].sd = (sd && sd->status.char_id == g->member[i].char_id &&
-			sd->status.guild_id == g->guild_id && !sd->state.waitingdisconnect) ? sd : NULL;
+			sd->status.guild_id == g->guild_id && sd->state.auth && !sd->state.waitingdisconnect) ? sd : NULL; // [partysd]
 	}
 	
 	if(oldonline!=online) 
