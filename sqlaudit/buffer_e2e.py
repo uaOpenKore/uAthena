@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""buffer_e2e.py <run dir>: Blessing Master clones next to the healers, the blessing costs 249 zeny (S. 2026-11-29).
+"""buffer_e2e.py <run dir>: Blessing Master clones next to the healers, the blessing costs 249 zeny; the healers heal HP and SP for 50 (S. 2026-11-29).
  0 the map-server loads npc/custom/plague/buffer.txt without warnings, a Blessing Master stands in morocc next to
    the character (one of the 15 clones)
  1 the menu, receive -> 249 zeny less, Blessing and Increase AGI icons come
  2 with 248 zeny: not enough money, zeny stays 248
- 3 'leave' in the menu costs nothing"""
+ 3 'leave' in the menu costs nothing
+ 4 the morocc healer: 50 zeny, HP and SP back to full"""
 import os, struct, subprocess, sys, time
 SCR = "/tmp/claude-0/-root-uaroClient/f1b47459-6a36-42ec-9fb0-528e8a9c2531/scratchpad"
 sys.path.insert(0, SCR + "/c1/e2e")
@@ -38,6 +39,7 @@ def talk(s, st, npc, choice, z):
     s.map_sock.sendall(struct.pack("<HI", 0x146, npc)); pk += list(st.packets(1))
     icons = set(struct.unpack_from("<H", p, 2)[0] for pid, p in pk if pid == 0x196 and p[8] == 1)
     texts = [p[8:].split(b"\0")[0].decode("cp1251", "replace") for pid, p in pk if pid == 0xb4]
+    talk.pk = pk
     return zeny_of(pk, z), icons, texts
 
 try:
@@ -48,7 +50,7 @@ try:
         sql(q)
     aid = int(sql("SELECT account_id FROM login WHERE userid='%s'" % U))
     sql("INSERT INTO `char` (account_id,char_num,name,class,base_level,job_level,zeny,hp,max_hp,sp,max_sp,last_map,last_x,last_y,save_map,save_x,save_y) "
-        "VALUES (%d,0,'%s',0,10,9,600,100,100,10,10,'morocc',170,95,'morocc',170,95)" % (aid, N))
+        "VALUES (%d,0,'%s',0,10,9,600,10,100,1,10,'morocc',170,95,'morocc',170,95)" % (aid, N))
     def enter():
         s = rostub.Session(U, PW, log=lambda *a: None); s.login(); s.char_enter(); s.select_char(0)
         assert s.map_enter()[0] == "ok"
@@ -60,6 +62,7 @@ try:
             s.map_sock.sendall(struct.pack("<H5sI", 0x8c, bytes(5), i))
         for pid, p in st.packets(2):
             if pid == 0x95: names[struct.unpack_from("<I", p, 2)[0]] = p[6:30].split(b"\0")[0].decode("latin-1")
+        enter.healer = [i for i, n in names.items() if n.startswith("Healer")]
         return s, st, z, [i for i, n in names.items() if n.startswith("Blessing Master")], names
     srv("start"); time.sleep(6)
     warn = [l for l in mapout().splitlines() if "buffer.txt" in l]
@@ -70,6 +73,14 @@ try:
           (z, icons, texts[-3:]))
     z, icons, texts = talk(s, st, bm[0], 2, z)
     check("3 'leave' costs nothing", z == z0 - 249 and not icons, (z, icons))
+    # the healer: 50 zeny, HP and SP full (the character came in with HP 10, SP 1)
+    z1 = z
+    z, icons, texts = talk(s, st, enter.healer[0] if enter.healer else 0, 1, z)
+    par = {}
+    for pid, p in talk.pk:
+        if pid == 0xb0: par[struct.unpack_from("<H", p, 2)[0]] = struct.unpack_from("<i", p, 4)[0]
+    check("4 the healer: 50 zeny, HP and SP restored", bool(enter.healer) and z == z1 - 50 and 5 in par and 7 in par and par[5] > 10 and par[7] > 1,
+          (enter.healer, z1, z, par, texts[-2:]))
     try: s.quit_game(wait=2)
     except Exception: pass
     srv("stop")
