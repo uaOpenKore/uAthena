@@ -12,28 +12,30 @@
 //= 1.0 First version. [Capuche]
 //============================================================
 
--	shop	market_soda	-1
+// uAthena 2026-11-29: the soda (1000374) is not in our item_db, so market_soda is empty and dropped at load;
+// the 8 vending machines showed a dialog and then 'buildin_callshop: Shop [market_soda] not found'. Off.
+//[UA-EMPTYSHOP:market_soda] -	shop	market_soda	-1
 
-rachel,142,155,3	script	Carbonated Water Vending Machine#ra::CarbonatedVending	4_VENDING_MACHINE2,{
-	set .@item_name$, getitemname(1000374);
+//[UA-EMPTYSHOP:market_soda] rachel,142,155,3	script	Carbonated Water Vending Machine#ra::CarbonatedVending	4_VENDING_MACHINE2,{
+//[UA-EMPTYSHOP:market_soda] 	set .@item_name$, getitemname(1000374);
 
-	mes "[Carbonated Water Vending Machine]";
-	mes "<font color = 2ECCFA>Clean</font> through your <font color = DF0101>cramped</font> stomach with a glass of <i>refreshing</i> <b>" + .@item_name$ + "</b>!";
-	mes "It has an <b>excellent effect</b> on urgency, overeating and indigestion.";
-	next;
-	mes "[Carbonated Water Vending Machine]";
-	mes "<font size = 10, color = DF0101>Caution: There is a report that excessive consumption of the product in a state of accumulated fatigue due to its strong carbonation effect may cause temporary memory loss.</font>";
-	next;
-	callshop "market_soda",1;
-	end;
-}
-prontera,170,125,3	duplicate(CarbonatedVending)	Carbonated Water Vending Machine#prt	4_VENDING_MACHINE2
-alberta,127,59,3	duplicate(CarbonatedVending)	Carbonated Water Vending Machine#alb	4_VENDING_MACHINE2
-einbroch,249,186,3	duplicate(CarbonatedVending)	Carbonated Water Vending Machine#ein	4_VENDING_MACHINE2
-geffen,153,70,3	duplicate(CarbonatedVending)	Carbonated Water Vending Machine#gef	4_VENDING_MACHINE2
-yuno,177,182,3	duplicate(CarbonatedVending)	Carbonated Water Vending Machine#yu	4_VENDING_MACHINE2
-veins,218,122,3	duplicate(CarbonatedVending)	Carbonated Water Vending Machine#ve	4_VENDING_MACHINE2
-lighthalzen,173,108,3	duplicate(CarbonatedVending)	Carbonated Water Vending Machine#lig	4_VENDING_MACHINE2
+//[UA-EMPTYSHOP:market_soda] 	mes "[Carbonated Water Vending Machine]";
+//[UA-EMPTYSHOP:market_soda] 	mes "<font color = 2ECCFA>Clean</font> through your <font color = DF0101>cramped</font> stomach with a glass of <i>refreshing</i> <b>" + .@item_name$ + "</b>!";
+//[UA-EMPTYSHOP:market_soda] 	mes "It has an <b>excellent effect</b> on urgency, overeating and indigestion.";
+//[UA-EMPTYSHOP:market_soda] 	next;
+//[UA-EMPTYSHOP:market_soda] 	mes "[Carbonated Water Vending Machine]";
+//[UA-EMPTYSHOP:market_soda] 	mes "<font size = 10, color = DF0101>Caution: There is a report that excessive consumption of the product in a state of accumulated fatigue due to its strong carbonation effect may cause temporary memory loss.</font>";
+//[UA-EMPTYSHOP:market_soda] 	next;
+//[UA-EMPTYSHOP:market_soda] 	callshop "market_soda",1;
+//[UA-EMPTYSHOP:market_soda] 	end;
+//[UA-EMPTYSHOP:market_soda] }
+//[UA-EMPTYSHOP:market_soda] prontera,170,125,3	duplicate(CarbonatedVending)	Carbonated Water Vending Machine#prt	4_VENDING_MACHINE2
+//[UA-EMPTYSHOP:market_soda] alberta,127,59,3	duplicate(CarbonatedVending)	Carbonated Water Vending Machine#alb	4_VENDING_MACHINE2
+//[UA-EMPTYSHOP:market_soda] einbroch,249,186,3	duplicate(CarbonatedVending)	Carbonated Water Vending Machine#ein	4_VENDING_MACHINE2
+//[UA-EMPTYSHOP:market_soda] geffen,153,70,3	duplicate(CarbonatedVending)	Carbonated Water Vending Machine#gef	4_VENDING_MACHINE2
+//[UA-EMPTYSHOP:market_soda] yuno,177,182,3	duplicate(CarbonatedVending)	Carbonated Water Vending Machine#yu	4_VENDING_MACHINE2
+//[UA-EMPTYSHOP:market_soda] veins,218,122,3	duplicate(CarbonatedVending)	Carbonated Water Vending Machine#ve	4_VENDING_MACHINE2
+//[UA-EMPTYSHOP:market_soda] lighthalzen,173,108,3	duplicate(CarbonatedVending)	Carbonated Water Vending Machine#lig	4_VENDING_MACHINE2
 
 
 //[BACKPORT-UNRESOLVED:getargcount] function	script	F_Brilliant_Soda	{
