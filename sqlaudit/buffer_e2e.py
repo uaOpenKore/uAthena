@@ -5,7 +5,9 @@
  1 the menu, receive -> 249 zeny less, Blessing and Increase AGI icons come
  2 with 248 zeny: not enough money, zeny stays 248
  3 'leave' in the menu costs nothing
- 4 the morocc healer: 50 zeny, HP and SP back to full"""
+ 4 the morocc healer: 50 zeny, HP and SP back to full
+ 5 the Blessing Master's second entry: a Knight gets the Knight Spirit for 299
+ 6 a Novice: no spirit for the class, nothing taken"""
 import os, struct, subprocess, sys, time
 SCR = "/tmp/claude-0/-root-uaroClient/f1b47459-6a36-42ec-9fb0-528e8a9c2531/scratchpad"
 sys.path.insert(0, SCR + "/c1/e2e")
@@ -50,7 +52,7 @@ try:
         sql(q)
     aid = int(sql("SELECT account_id FROM login WHERE userid='%s'" % U))
     sql("INSERT INTO `char` (account_id,char_num,name,class,base_level,job_level,zeny,hp,max_hp,sp,max_sp,last_map,last_x,last_y,save_map,save_x,save_y) "
-        "VALUES (%d,0,'%s',0,10,9,600,10,100,1,10,'morocc',170,95,'morocc',170,95)" % (aid, N))
+        "VALUES (%d,0,'%s',7,50,30,600,10,100,1,10,'morocc',170,95,'morocc',170,95)" % (aid, N))
     def enter():
         s = rostub.Session(U, PW, log=lambda *a: None); s.login(); s.char_enter(); s.select_char(0)
         assert s.map_enter()[0] == "ok"
@@ -71,7 +73,7 @@ try:
     z, icons, texts = talk(s, st, bm[0], 1, z0)
     check("1 %s zeny: the blessing is bought for 249, Blessing and Increase AGI on" % z0, z == z0 - 249 and {SC_ICON_BLESSING, SC_ICON_INCAGI} <= icons,
           (z, icons, texts[-3:]))
-    z, icons, texts = talk(s, st, bm[0], 2, z)
+    z, icons, texts = talk(s, st, bm[0], 3, z)
     check("3 'leave' costs nothing", z == z0 - 249 and not icons, (z, icons))
     # the healer: 50 zeny, HP and SP full (the character came in with HP 10, SP 1)
     z1 = z
@@ -81,13 +83,22 @@ try:
         if pid == 0xb0: par[struct.unpack_from("<H", p, 2)[0]] = struct.unpack_from("<i", p, 4)[0]
     check("4 the healer: 50 zeny, HP and SP restored", bool(enter.healer) and z == z1 - 50 and 5 in par and 7 in par and par[5] > 10 and par[7] > 1,
           (enter.healer, z1, z, par, texts[-2:]))
+    # the spirit of the class: a Knight gets the Knight Spirit for 299
+    z1 = z
+    z, icons, texts = talk(s, st, bm[0], 2, z)
+    check("5 the spirit of the class: a Knight pays 299 and gets it (SI_SPIRIT)", z == z1 - 299 and 149 in icons,
+          (z1, z, icons, texts[-2:]))
     try: s.quit_game(wait=2)
     except Exception: pass
     srv("stop")
+    sql("UPDATE `char` c JOIN login l USING(account_id) SET c.class=0, c.base_level=10, c.job_level=9 WHERE l.userid='%s'" % U)
     sql("UPDATE `char` c JOIN login l USING(account_id) SET c.zeny=248 WHERE l.userid='%s'" % U)
     srv("start"); time.sleep(6)
     s, st, z, bm, names = enter()
     z, icons, texts = talk(s, st, bm[0], 1, z)
+    zl, licons, ltexts = talk(s, st, bm[0], 2, z)
+    check("6 the spirit of the class: a Novice is told there is no spirit for the class, nothing taken", not licons
+          and any("no spirit" in t for t in ltexts), (zl, licons, ltexts[-2:]))
     try: s.quit_game(wait=2)
     except Exception: pass
     srv("stop")
