@@ -651,7 +651,7 @@ int guild_invite(struct map_session_data *sd,struct map_session_data *tsd)
 	}
 	if(tsd->status.guild_id>0 ||
 		tsd->guild_invite>0 ||
-		(agit_flag && map[tsd->bl.m].flag.gvg_castle))
+		((agit_flag || agit2_flag) && map[tsd->bl.m].flag.gvg_castle))
 	{	//Can't invite people inside castles. [Skotlex]
 		clif_guild_inviteack(sd,0);
 		return 0;
@@ -786,7 +786,7 @@ int guild_leave(struct map_session_data* sd, int guild_id, int account_id, int c
 
 	if(sd->status.account_id!=account_id ||
 		sd->status.char_id!=char_id || sd->status.guild_id!=guild_id ||
-		(agit_flag && map[sd->bl.m].flag.gvg_castle))
+		((agit_flag || agit2_flag) && map[sd->bl.m].flag.gvg_castle))
 		return 0;
 
 	intif_guild_leave(sd->status.guild_id, sd->status.account_id, sd->status.char_id,0,mes);
@@ -816,7 +816,7 @@ int guild_expulsion(struct map_session_data* sd, int guild_id, int account_id, i
 	//Can't leave inside guild castles.
 	if ((tsd = map_id2sd(account_id)) &&
 		tsd->status.char_id == char_id &&
-		(agit_flag && map[tsd->bl.m].flag.gvg_castle))
+		((agit_flag || agit2_flag) && map[tsd->bl.m].flag.gvg_castle))
 		return 0;
 
 	for(i=0;i<g->max_member;i++){	//
@@ -1017,7 +1017,7 @@ int guild_send_message(struct map_session_data *sd,char *mes,int len)
 	guild_recv_message(sd->status.guild_id,sd->status.account_id,mes,len);
 
 	// Chat logging type 'G' / Guild Chat
-	if( log_config.chat&8 && !(agit_flag && log_config.chat&32) )
+	if( log_config.chat&8 && !((agit_flag || agit2_flag) && log_config.chat&32) )
 		log_chat("G", sd->status.guild_id, sd->status.char_id, sd->status.account_id, mapindex_id2name(sd->mapindex), sd->bl.x, sd->bl.y, NULL, mes);
 
 	return 0;
@@ -1292,7 +1292,7 @@ int guild_reqalliance(struct map_session_data *sd,struct map_session_data *tsd)
 	struct guild *g[2];
 	int i;
 
-	if(agit_flag)	{	// Disable alliance creation during woe [Valaris]
+	if(agit_flag || agit2_flag)	{	// Disable alliance creation during woe [Valaris]
 		clif_displaymessage(sd->fd,"Alliances cannot be made during Guild Wars!");
 		return 0;
 	}	// end addition [Valaris]
@@ -1404,7 +1404,7 @@ int guild_delalliance(struct map_session_data *sd,int guild_id,int flag)
 {
 	nullpo_retr(0, sd);
 
-	if(agit_flag)	{	// Disable alliance breaking during woe [Valaris]
+	if(agit_flag || agit2_flag)	{	// Disable alliance breaking during woe [Valaris]
 		clif_displaymessage(sd->fd,"Alliances cannot be broken during Guild Wars!");
 		return 0;
 	}	// end addition [Valaris]
@@ -1871,6 +1871,21 @@ int guild_castlealldataload(int len,struct guild_castle *gc)
 	}
 	if (ev == -1) //No castles owned, invoke OnAgitInit as it is.
 		npc_event_doall("OnAgitInit");
+	npc_event_doall("OnAgitInit2"); // [agit2] the WoE SE controller checks the schedule here
+	return 0;
+}
+
+int guild_agit2_start(void)
+{	// [agit2] Run All NPC_Event[OnAgitStart2]
+	int c = npc_event_doall("OnAgitStart2");
+	ShowStatus("NPC_Event:[OnAgitStart2] Run (%d) Events by @AgitStart2.\n",c);
+	return 0;
+}
+
+int guild_agit2_end(void)
+{	// [agit2] Run All NPC_Event[OnAgitEnd2]
+	int c = npc_event_doall("OnAgitEnd2");
+	ShowStatus("NPC_Event:[OnAgitEnd2] Run (%d) Events by @AgitEnd2.\n",c);
 	return 0;
 }
 
@@ -1900,7 +1915,7 @@ int guild_gvg_eliminate_timer(int tid, t_tick tick,intptr_t id,intptr_t data)
 	// if this happens, it's ruined anyway
 	int c=0;
 
-	if(agit_flag && len >= 5)	// Agit not already End (and evname must end in "Break")
+	if((agit_flag || agit2_flag) && len >= 5)	// Agit not already End (and evname must end in "Break")
 	{
 		char *evname=(char*)aMalloc( (len + 10) * sizeof(char));
 		memcpy(evname,name,len - 5);
@@ -1942,7 +1957,7 @@ int guild_agit_break(struct mob_data *md)
 {	// Run One NPC_Event[OnAgitBreak]
 	char *evname;
 
-	if(!agit_flag) return 0;	// Agit already End
+	if(!agit_flag && !agit2_flag) return 0;	// Agit already End
 	evname=(char *)aMallocA((strlen(md->npc_event) + 1)*sizeof(char));
 
 	strcpy(evname,md->npc_event);

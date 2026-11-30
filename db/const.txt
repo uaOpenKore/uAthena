@@ -176,6 +176,7 @@ bc_pc	0
 bc_npc	8
 bc_yellow	0
 bc_blue	16
+bc_woe	32
 
 mf_nomemo	0
 mf_noteleport	1
@@ -1941,3 +1942,6 @@ WEDNESDAY	3
 THURSDAY	4
 FRIDAY		5
 SATURDAY	6
+// [agit2] setcell types (only cell_walkable has an effect here)
+cell_walkable	0
+cell_shootable	1

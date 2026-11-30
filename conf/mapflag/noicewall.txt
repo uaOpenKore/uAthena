@@ -125,3 +125,10 @@ schg_cas04	mapflag	noicewall
 schg_cas05	mapflag	noicewall
 arug_cas04	mapflag	noicewall
 arug_cas05	mapflag	noicewall
+// WoE SE castles and guild dungeons: eAthena/rAthena flags (S. 2026-11-30)
+schg_cas01	mapflag	noicewall
+schg_cas02	mapflag	noicewall
+schg_cas03	mapflag	noicewall
+arug_cas01	mapflag	noicewall
+arug_cas02	mapflag	noicewall
+arug_cas03	mapflag	noicewall

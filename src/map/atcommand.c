@@ -133,6 +133,8 @@ ACMD_FUNC(spiritball);
 ACMD_FUNC(party);
 ACMD_FUNC(guild);
 ACMD_FUNC(agitstart);
+ACMD_FUNC(agitstart2);
+ACMD_FUNC(agitend2);
 ACMD_FUNC(agitend);
 ACMD_FUNC(reloaditemdb);
 ACMD_FUNC(reloadmobdb);
@@ -440,6 +442,8 @@ static AtCommandInfo atcommand_info[] = {
 	{ AtCommand_Guild,              "@guild",           50, atcommand_guild },
 	{ AtCommand_AgitStart,          "@agitstart",       60, atcommand_agitstart },
 	{ AtCommand_AgitEnd,            "@agitend",         60, atcommand_agitend },
+	{ AtCommand_AgitStart2,         "@agitstart2",      60, atcommand_agitstart2 }, // [agit2]
+	{ AtCommand_AgitEnd2,           "@agitend2",        60, atcommand_agitend2 },
 	{ AtCommand_MapExit,            "@mapexit",         99, atcommand_mapexit },
 	{ AtCommand_IDSearch,           "@idsearch",        60, atcommand_idsearch },
 	{ AtCommand_Broadcast,          "@broadcast",       40, atcommand_broadcast }, // /b and /nb command
@@ -4901,6 +4905,33 @@ int atcommand_agitstart(const int fd, struct map_session_data* sd, const char* c
 	guild_agit_start();
 	clif_displaymessage(fd, msg_txt(72)); // Guild siege warfare start!
 
+	return 0;
+}
+
+/*==========================================
+ * [agit2] @agitstart2 / @agitend2: WoE SE
+ *------------------------------------------*/
+int atcommand_agitstart2(const int fd, struct map_session_data* sd, const char* command, const char* message)
+{
+	if (agit2_flag == 1) {
+		clif_displaymessage(fd, "War of Emperium SE is currently in progress.");
+		return -1;
+	}
+	agit2_flag = 1;
+	guild_agit2_start();
+	clif_displaymessage(fd, "War of Emperium SE has been initiated.");
+	return 0;
+}
+
+int atcommand_agitend2(const int fd, struct map_session_data* sd, const char* command, const char* message)
+{
+	if (agit2_flag == 0) {
+		clif_displaymessage(fd, "War of Emperium SE is currently not in progress.");
+		return -1;
+	}
+	agit2_flag = 0;
+	guild_agit2_end();
+	clif_displaymessage(fd, "War of Emperium SE has been ended.");
 	return 0;
 }
 
@@ -10653,7 +10684,7 @@ int atcommand_main(const int fd, struct map_session_data* sd, const char* comman
 			intif_announce(atcmd_output, strlen(atcmd_output) + 1, 0xFE000000, 0);
 
 			// Chat logging type 'M' / Main Chat
-			if( log_config.chat&16 && !(agit_flag && log_config.chat&32) )
+			if( log_config.chat&16 && !((agit_flag || agit2_flag) && log_config.chat&32) )
 				log_chat("M", 0, sd->status.char_id, sd->status.account_id, mapindex_id2name(sd->mapindex), sd->bl.x, sd->bl.y, NULL, message);
 		}
 

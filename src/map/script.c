@@ -3949,6 +3949,13 @@ BUILDIN_FUNC(delequip);
 BUILDIN_FUNC(npcskill);
 BUILDIN_FUNC(getargcount);
 BUILDIN_FUNC(round);
+// [agit2] WoE SE
+BUILDIN_FUNC(agitstart2);
+BUILDIN_FUNC(agitend2);
+BUILDIN_FUNC(agitcheck2);
+BUILDIN_FUNC(setcell);
+BUILDIN_FUNC(setwall);
+BUILDIN_FUNC(delwall);
 // [rcmds2] the second batch (S. 2026-11-30, "do everything": the other backport files)
 BUILDIN_FUNC(questinfo);
 BUILDIN_FUNC(setunittitle);
@@ -4322,6 +4329,13 @@ struct script_function buildin_func[] = {
 	BUILDIN_DEF(delequip,"i?"),
 	BUILDIN_DEF(npcskill,"viii"),
 	BUILDIN_DEF(getargcount,""),
+	// [agit2] WoE SE (S. 2026-11-30)
+	BUILDIN_DEF(agitstart2,""),
+	BUILDIN_DEF(agitend2,""),
+	BUILDIN_DEF(agitcheck2,""),
+	BUILDIN_DEF(setcell,"siiiiii"),
+	BUILDIN_DEF(setwall,"siiiiis"),
+	BUILDIN_DEF(delwall,"s"),
 	// [rcmds2] the second batch (S. 2026-11-30)
 	BUILDIN_DEF(questinfo,"*"),
 	BUILDIN_DEF(setunittitle,"*"),
@@ -10681,7 +10695,7 @@ BUILDIN_FUNC(strmobinfo)
  *------------------------------------------*/
 BUILDIN_FUNC(guardian)
 {
-	int class_=0,x=0,y=0,guardian=0;
+	int class_=0,x=0,y=0,guardian=-1; // [agit2] -1 = a temporary guardian (no castle slot), eAthena's has_index=false
 	const char *str,*map,*evt="";
 	struct script_data *data;
 
@@ -13962,5 +13976,92 @@ BUILDIN_FUNC(rentalcountitem)
 BUILDIN_FUNC(is_function)
 {
 	script_pushint(st, strdb_get(userfunc_db, (unsigned char*)script_getstr(st,2)) != NULL);
+	return 0;
+}
+
+
+/////////////////////////////////////////////////////////////////////
+// [agit2] War of Emperium SE (S. 2026-11-30: "WoE 2 must be ported"): eAthena trunk's agit2 flag and events, and
+// the cell changes its castles make. A script cell change here blocks walking only (cell_walkable); shooting
+// over a barricade stays possible (cell_shootable is accepted and ignored: the line-of-sight cache is static).
+//
+BUILDIN_FUNC(agitstart2)
+{
+	if( agit2_flag == 1 ) return 0;
+	agit2_flag = 1;
+	guild_agit2_start();
+	return 0;
+}
+
+BUILDIN_FUNC(agitend2)
+{
+	if( agit2_flag == 0 ) return 0;
+	agit2_flag = 0;
+	guild_agit2_end();
+	return 0;
+}
+
+BUILDIN_FUNC(agitcheck2)
+{
+	script_pushint(st, agit2_flag);
+	return 0;
+}
+
+static void script_cells(int m, int x1, int y1, int x2, int y2, int type, int flag)
+{
+	int x, y;
+	if( type != 0 ) // only cell_walkable (0) has an effect here
+		return;
+	if( x1 > x2 ) { x = x1; x1 = x2; x2 = x; }
+	if( y1 > y2 ) { y = y1; y1 = y2; y2 = y; }
+	for( y = y1; y <= y2; y++ )
+		for( x = x1; x <= x2; x++ )
+			map_setcell(m, x, y, flag ? CELL_CLRNOWALK : CELL_SETNOWALK);
+}
+
+/// setcell "<map>",<x1>,<y1>,<x2>,<y2>,<type>,<flag>; -> flag 0 blocks the cells (cell_walkable), 1 frees them
+BUILDIN_FUNC(setcell)
+{
+	int m = map_mapname2mapid(script_getstr(st,2));
+	if( m < 0 ) return 0;
+	script_cells(m, script_getnum(st,3), script_getnum(st,4), script_getnum(st,5), script_getnum(st,6),
+	             script_getnum(st,7), script_getnum(st,8));
+	return 0;
+}
+
+// a named line of blocked cells (setwall) to free again (delwall)
+struct script_wall { int m, x, y, size, dir; };
+static struct dbt* wall_db = NULL;
+
+/// setwall "<map>",<x>,<y>,<size>,<dir>,<shootable>,"<name>"; -> blocks <size> cells from x,y towards <dir>
+BUILDIN_FUNC(setwall)
+{
+	static const int dx[8] = { 0,-1,-1,-1, 0, 1, 1, 1 }, dy[8] = { 1, 1, 0,-1,-1,-1, 0, 1 };
+	int m = map_mapname2mapid(script_getstr(st,2)), x = script_getnum(st,3), y = script_getnum(st,4);
+	int size = script_getnum(st,5), dir = script_getnum(st,6) & 7, i;
+	const char *name = script_getstr(st,8);
+	struct script_wall *w;
+	if( m < 0 || size <= 0 ) return 0;
+	if( wall_db == NULL ) wall_db = db_alloc(__FILE__,__LINE__,DB_STRING,DB_OPT_DUP_KEY|DB_OPT_RELEASE_DATA,50);
+	if( strdb_get(wall_db, (unsigned char*)name) != NULL ) return 0;
+	w = (struct script_wall*)aCalloc(1, sizeof(struct script_wall));
+	w->m = m; w->x = x; w->y = y; w->size = size; w->dir = dir;
+	strdb_put(wall_db, (unsigned char*)name, w);
+	for( i = 0; i < size; i++ )
+		map_setcell(m, x + dx[dir] * i, y + dy[dir] * i, CELL_SETNOWALK);
+	return 0;
+}
+
+/// delwall "<name>"; -> frees the cells of that wall
+BUILDIN_FUNC(delwall)
+{
+	static const int dx[8] = { 0,-1,-1,-1, 0, 1, 1, 1 }, dy[8] = { 1, 1, 0,-1,-1,-1, 0, 1 };
+	struct script_wall *w;
+	int i;
+	if( wall_db == NULL || (w = (struct script_wall*)strdb_get(wall_db, (unsigned char*)script_getstr(st,2))) == NULL )
+		return 0;
+	for( i = 0; i < w->size; i++ )
+		map_setcell(w->m, w->x + dx[w->dir] * i, w->y + dy[w->dir] * i, CELL_CLRNOWALK);
+	strdb_remove(wall_db, (unsigned char*)script_getstr(st,2));
 	return 0;
 }

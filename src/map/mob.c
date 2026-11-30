@@ -458,8 +458,8 @@ static int mob_spawn_guardian_sub(int tid, t_tick tick,intptr_t id,intptr_t data
 				guild_castledatasave(md->guardian_data->castle->castle_id, 1, 0);
 			}
 		} else {
-			if (md->guardian_data->castle->guardian[md->guardian_data->number].visible)
-			{	//Safe removal of guardian.
+			if (md->guardian_data->number < MAX_GUARDIANS && md->guardian_data->castle->guardian[md->guardian_data->number].visible)
+			{	//Safe removal of guardian. [agit2] a temporary one has no slot
 				md->guardian_data->castle->guardian[md->guardian_data->number].visible = 0;
 				guild_castledatasave(md->guardian_data->castle->castle_id, 10+md->guardian_data->number,0);
 				guild_castledatasave(md->guardian_data->castle->castle_id, 18+md->guardian_data->number,0);
@@ -505,7 +505,7 @@ int mob_spawn_guardian(const char* mapname, short x, short y, const char* mobnam
 
 	data.class_ = class_;
 
-	if(guardian < 0 || guardian >= MAX_GUARDIANS)
+	if(guardian != -1 && (guardian < 0 || guardian >= MAX_GUARDIANS))
 	{
 		ShowError("mob_spawn_guardian: Invalid guardian index %d for guardian %d (castle map %s)\n", guardian, class_, map[m].name);
 		return 0;
@@ -534,7 +534,7 @@ int mob_spawn_guardian(const char* mapname, short x, short y, const char* mobnam
 	else
 		g = guild_search(gc->guild_id);
 
-	if (gc->guardian[guardian].id)
+	if (guardian != -1 && gc->guardian[guardian].id)
 	{	//Check if guardian already exists, refuse to spawn if so.
 		struct mob_data *md2 = (TBL_MOB*)map_id2bl(gc->guardian[guardian].id);
 		if (md2 && md2->bl.type == BL_MOB &&
@@ -547,10 +547,13 @@ int mob_spawn_guardian(const char* mapname, short x, short y, const char* mobnam
 
 	md= mob_spawn_dataset(&data);
 	md->guardian_data = aCalloc(1, sizeof(struct guardian_data));
-	md->guardian_data->number = guardian;
+	// [agit2] a temporary guardian (WoE SE barricades / guardian stones) takes no castle slot: number MAX_GUARDIANS,
+	// as the Emperium's, which every slot access checks
+	md->guardian_data->number = guardian == -1 ? MAX_GUARDIANS : guardian;
 	md->guardian_data->guild_id = gc->guild_id;
 	md->guardian_data->castle = gc;
-	gc->guardian[guardian].id = md->bl.id;
+	if (guardian != -1)
+		gc->guardian[guardian].id = md->bl.id;
 	if (g)
 	{
 		md->guardian_data->emblem_id = g->emblem_id;
@@ -2318,7 +2321,7 @@ int mob_dead(struct mob_data *md, struct block_list *src, int type)
 	// <Agit> NPC Event [OnAgitBreak]
 	if(md->npc_event[0] && strcmp(((md->npc_event)+strlen(md->npc_event)-13),"::OnAgitBreak") == 0) {
 		ShowNotice("MOB.C: Run NPC_Event[OnAgitBreak].\n");
-		if (agit_flag == 1) //Call to Run NPC_Event[OnAgitBreak]
+		if (agit_flag == 1 || agit2_flag == 1) //Call to Run NPC_Event[OnAgitBreak]
 			guild_agit_break(md);
 	}
 
@@ -2409,8 +2412,8 @@ int mob_guardian_guildchange(struct block_list *bl,va_list ap)
 			md->guardian_data->emblem_id = 0;
 			md->guardian_data->guild_name[0] = '\0';
 		} else {
-			if (md->guardian_data->castle->guardian[md->guardian_data->number].visible)
-			{	//Safe removal of guardian.
+			if (md->guardian_data->number < MAX_GUARDIANS && md->guardian_data->castle->guardian[md->guardian_data->number].visible)
+			{	//Safe removal of guardian. [agit2] a temporary one has no slot
 				md->guardian_data->castle->guardian[md->guardian_data->number].visible = 0;
 				guild_castledatasave(md->guardian_data->castle->castle_id, 10+md->guardian_data->number,0);
 				guild_castledatasave(md->guardian_data->castle->castle_id, 18+md->guardian_data->number,0);
@@ -2424,9 +2427,11 @@ int mob_guardian_guildchange(struct block_list *bl,va_list ap)
 	if (g == NULL)
 	{	//Properly remove guardian info from Castle data.
 		ShowError("mob_guardian_guildchange: New Guild (id %d) does not exists!\n", md->guardian_data->guild_id);
+		if (md->guardian_data->number < MAX_GUARDIANS) { // [agit2] a temporary guardian has no slot
 		md->guardian_data->castle->guardian[md->guardian_data->number].visible = 0;
 		guild_castledatasave(md->guardian_data->castle->castle_id, 10+md->guardian_data->number,0);
 		guild_castledatasave(md->guardian_data->castle->castle_id, 18+md->guardian_data->number,0);
+		}
 		unit_free(&md->bl,0);
 		return 0;
 	}

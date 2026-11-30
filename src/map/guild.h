@@ -89,6 +89,8 @@ int guild_castledatasaveack(int castle_id,int index,int value);
 int guild_castlealldataload(int len,struct guild_castle *gc);
 
 int guild_agit_start(void);
+int guild_agit2_start(void);
+int guild_agit2_end(void);
 int guild_agit_end(void);
 int guild_agit_break(struct mob_data *md);
 

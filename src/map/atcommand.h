@@ -110,6 +110,8 @@ enum AtCommandType {
 	AtCommand_Party,
 	AtCommand_Guild,
 	AtCommand_AgitStart,
+	AtCommand_AgitStart2, // [agit2]
+	AtCommand_AgitEnd2,
 	AtCommand_AgitEnd,
 	AtCommand_MapExit,
 	AtCommand_IDSearch,
