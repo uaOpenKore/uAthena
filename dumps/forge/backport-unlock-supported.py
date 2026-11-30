@@ -10,7 +10,9 @@ GAP = gq.GAP_BUILTINS
 def supported(tok):
     t = tok.strip()
     return t in OK_LABELS or (t.upper() not in GAP and not t.startswith("ET_") and re.match(r"^[a-z_0-9]+$", t) is not None)
-TAG = re.compile(r"^//\[BACKPORT-UNRESOLVED:([^\]]*)\] ?")
+TAG = re.compile(r"^//\[BACKPORT-(?:UNRESOLVED|BOUNDARY):([^\]]*)\] ?")
+INDEX = set(l.split()[0] for l in open("db/map_index.txt", encoding="latin-1") if l.strip() and not l.startswith("//"))
+ACTIVE_MAPS = set(l.split()[1] for l in open("conf/maps_athena.conf") if l.startswith("map: "))
 GAPTAG = re.compile(r"^(\s*)//\[BACKPORT-GAP:([^\]]*)\] ?")
 files = [f for f in glob.glob("npc/backport/**/*.txt", recursive=True) if "/re_quests/" not in f]
 stats = {}
@@ -23,10 +25,12 @@ for f in files:
         if not m:
             out.append(L[i]); i += 1; continue
         toks = m.group(1)
+        kind = "BOUNDARY" if L[i].startswith("//[BACKPORT-BOUNDARY:") else "UNRESOLVED"
         j = i
-        while j < len(L) and L[j].startswith("//[BACKPORT-UNRESOLVED:%s]" % toks): j += 1
+        while j < len(L) and L[j].startswith("//[BACKPORT-%s:%s]" % (kind, toks)): j += 1
         blk = L[i:j]
-        if all(supported(t) for t in toks.split(",")):
+        ok_ = False if kind == "BOUNDARY" else all(supported(t) for t in toks.split(","))  # BOUNDARY: regenerate instead
+        if ok_:
             body = []
             for b in blk:
                 b = TAG.sub("", b, count=1)

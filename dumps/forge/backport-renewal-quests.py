@@ -216,6 +216,10 @@ def adapt_text(text):
                       lambda m: f'{m.group(1)}set {m.group(2)}, {m.group(3)};{m.group(4) or ""}', line)
         line = re.sub(r'(\)\s*)(' + VAR + r')\s*([+\-*/])=\s*([^;]+);(\s*//.*)?$',
                       lambda m: f'{m.group(1)}set {m.group(2)}, {m.group(2)} {m.group(3)} {m.group(4)};{m.group(5) or ""}', line)
+        # [rcmds] savepoint "<map>",x,y,<spread x>,<spread y>; -> no spread here
+        line = re.sub(r'^(\s*savepoint\s+"[^"]+"\s*,\s*[^,;]+,\s*[^,;]+)\s*,[^;]+;', r'\1;', line)
+        # [rcmds] getexp <base>,<a monster/sprite constant>; (a typo of rAthena's) -> getexp <base>,0;
+        line = re.sub(r'^(\s*getexp\s+\d+\s*,\s*)\d*_?[A-Z][A-Z0-9_]*\s*;', r'\g<1>0;', line)
         # [rcmds] rAthena's extra arguments: dispbottom "<text>",<color>; unittalk <gid>,"<text>",<flag>;
         def _args(body):   # top-level comma split, outside strings and parentheses
             out, d, q, cur = [], 0, False, ""

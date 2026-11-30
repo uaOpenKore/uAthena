@@ -17128,9 +17128,9 @@ OnInit:
 	end;
 }
 
-//[BACKPORT-BOUNDARY:que_avan01] que_avan01,29,40,0	duplicate(Avant's Summon#tlact01)	Avant's Summon#tlact02	1198
-//[BACKPORT-BOUNDARY:que_avan01] que_avan01,29,36,0	duplicate(Avant's Summon#tlact01)	Avant's Summon#tlact03	1198
-//[BACKPORT-BOUNDARY:que_avan01] que_avan01,29,32,0	duplicate(Avant's Summon#tlact01)	Avant's Summon#tlact04	1198
+que_avan01,29,40,0	duplicate(Avant's Summon#tlact01)	Avant's Summon#tlact02	1198
+que_avan01,29,36,0	duplicate(Avant's Summon#tlact01)	Avant's Summon#tlact03	1198
+que_avan01,29,32,0	duplicate(Avant's Summon#tlact01)	Avant's Summon#tlact04	1198
 
 que_avan01,23,34,2	script	Hisie#tlspt	4_M_FARIY_HISIE,4,4,{
 	cutin "hisie01",0;
