@@ -78,60 +78,60 @@ function	script	F_Pieces_Of_Sentiment	{	// 22687
 	return;
 }
 
-//[BACKPORT-UNRESOLVED:showscript] function	script	F_Cursed_Fragment	{	// 23016
-//[BACKPORT-UNRESOLVED:showscript] 	set .@r, rand(1,12);
-//[BACKPORT-UNRESOLVED:showscript] 	if (.@r == 1) {
-		//[BACKPORT-GAP:showscript] showscript "I will never forgive you...!";
-//[BACKPORT-UNRESOLVED:showscript] 		sc_start SC_ATKPOTION,600000,50;
-//[BACKPORT-UNRESOLVED:showscript] 		sc_start SC_MATKPOTION,600000,50;
-//[BACKPORT-UNRESOLVED:showscript] 	}
-//[BACKPORT-UNRESOLVED:showscript] 	else if (.@r == 2) {
-		//[BACKPORT-GAP:showscript] showscript "Somebody please help me...";
-//[BACKPORT-UNRESOLVED:showscript] 		sc_start SC_CURSE,10000,0;
-//[BACKPORT-UNRESOLVED:showscript] 	}
-//[BACKPORT-UNRESOLVED:showscript] 	else if (.@r == 3) {
-		//[BACKPORT-GAP:showscript] showscript "Stop it... It hurts...";
-//[BACKPORT-UNRESOLVED:showscript] 		sc_start SC_BLEEDING,5000,0;
-//[BACKPORT-UNRESOLVED:showscript] 	}
-//[BACKPORT-UNRESOLVED:showscript] 	else if (.@r == 4) {
-		//[BACKPORT-GAP:showscript] showscript "It's so cold in here...";
-//[BACKPORT-UNRESOLVED:showscript] 		sc_start SC_FREEZE,5000,0;
-//[BACKPORT-UNRESOLVED:showscript] 	}
-//[BACKPORT-UNRESOLVED:showscript] 	else if (.@r == 5) {
-		//[BACKPORT-GAP:showscript] showscript "Please... Stay with me...";
-//[BACKPORT-UNRESOLVED:showscript] 		itemskill "AL_TELEPORT",1;
-//[BACKPORT-UNRESOLVED:showscript] 	}
-//[BACKPORT-UNRESOLVED:showscript] 	else if (.@r == 6) {
-		//[BACKPORT-GAP:showscript] showscript "Stay... here with me...";
-//[BACKPORT-UNRESOLVED:showscript] 		itemskill "AL_TELEPORT",1;
-//[BACKPORT-UNRESOLVED:showscript] 	}
-//[BACKPORT-UNRESOLVED:showscript] 	else if (.@r == 7) {
-		//[BACKPORT-GAP:showscript] showscript "You shouldn't have come here...";
-//[BACKPORT-UNRESOLVED:showscript] 		sc_start SC_STUN,5000,0;
-//[BACKPORT-UNRESOLVED:showscript] 	}
-//[BACKPORT-UNRESOLVED:showscript] 	else if (.@r == 8) {
-		//[BACKPORT-GAP:showscript] showscript "Hello... Is anyone there...?";
-//[BACKPORT-UNRESOLVED:showscript] 		sc_start SC_BLIND,5000,0;
-//[BACKPORT-UNRESOLVED:showscript] 	}
-//[BACKPORT-UNRESOLVED:showscript] 	else if (.@r == 9) {
-		//[BACKPORT-GAP:showscript] showscript "I am so scared....scared....";
-//[BACKPORT-UNRESOLVED:showscript] 		sc_start SC_CONFUSION,10000,0;
-//[BACKPORT-UNRESOLVED:showscript] 	}
-//[BACKPORT-UNRESOLVED:showscript] 	else if (.@r == 10) {
-		//[BACKPORT-GAP:showscript] showscript "Dear Odin...";
-//[BACKPORT-UNRESOLVED:showscript] 		sc_start SC_ASSUMPTIO,100000,5;
-//[BACKPORT-UNRESOLVED:showscript] 		specialeffect2 EF_ASSUMPTIO;
-//[BACKPORT-UNRESOLVED:showscript] 	}
-//[BACKPORT-UNRESOLVED:showscript] 	else if (.@r == 11) {
-		//[BACKPORT-GAP:showscript] showscript "Wake up!";
-//[BACKPORT-UNRESOLVED:showscript] 		percentheal 0,20;
-//[BACKPORT-UNRESOLVED:showscript] 	}
-//[BACKPORT-UNRESOLVED:showscript] 	else {
-		//[BACKPORT-GAP:showscript] showscript "I am sorry... I will leave now... thank you...";
-//[BACKPORT-UNRESOLVED:showscript] 		getitem 6820,1;// Energy_Fragment
-//[BACKPORT-UNRESOLVED:showscript] 	}
-//[BACKPORT-UNRESOLVED:showscript] 	return;
-//[BACKPORT-UNRESOLVED:showscript] }
+function	script	F_Cursed_Fragment	{	// 23016
+	set .@r, rand(1,12);
+	if (.@r == 1) {
+		showscript "I will never forgive you...!";
+		sc_start SC_ATKPOTION,600000,50;
+		sc_start SC_MATKPOTION,600000,50;
+	}
+	else if (.@r == 2) {
+		showscript "Somebody please help me...";
+		sc_start SC_CURSE,10000,0;
+	}
+	else if (.@r == 3) {
+		showscript "Stop it... It hurts...";
+		sc_start SC_BLEEDING,5000,0;
+	}
+	else if (.@r == 4) {
+		showscript "It's so cold in here...";
+		sc_start SC_FREEZE,5000,0;
+	}
+	else if (.@r == 5) {
+		showscript "Please... Stay with me...";
+		itemskill "AL_TELEPORT",1;
+	}
+	else if (.@r == 6) {
+		showscript "Stay... here with me...";
+		itemskill "AL_TELEPORT",1;
+	}
+	else if (.@r == 7) {
+		showscript "You shouldn't have come here...";
+		sc_start SC_STUN,5000,0;
+	}
+	else if (.@r == 8) {
+		showscript "Hello... Is anyone there...?";
+		sc_start SC_BLIND,5000,0;
+	}
+	else if (.@r == 9) {
+		showscript "I am so scared....scared....";
+		sc_start SC_CONFUSION,10000,0;
+	}
+	else if (.@r == 10) {
+		showscript "Dear Odin...";
+		sc_start SC_ASSUMPTIO,100000,5;
+		specialeffect2 EF_ASSUMPTIO;
+	}
+	else if (.@r == 11) {
+		showscript "Wake up!";
+		percentheal 0,20;
+	}
+	else {
+		showscript "I am sorry... I will leave now... thank you...";
+		getitem 6820,1;// Energy_Fragment
+	}
+	return;
+}
 
 
 // Nightmare Biolab Entrances
@@ -502,73 +502,57 @@ OnTouch:
 	end;
 }
 
-//[BACKPORT-UNRESOLVED:multiline-call] lighthalzen,312,296,4	script	Bully#JCv2	4_M_LGTPOOR,{
-//[BACKPORT-UNRESOLVED:multiline-call] 	disable_items;
-//[BACKPORT-UNRESOLVED:multiline-call] 	mes "[Bully]";
-//[BACKPORT-UNRESOLVED:multiline-call] 	mes "Hey, buddy. Do you have some remaining Energy pieces? I'll exchange them with something appropriate if you want.";
-//[BACKPORT-UNRESOLVED:multiline-call] 	next;
-//[BACKPORT-UNRESOLVED:multiline-call] 	.@s = select(
-//[BACKPORT-UNRESOLVED:multiline-call] 		"Listen to the story.",
-//[BACKPORT-UNRESOLVED:multiline-call] 		( countitem(25127) < 2000 ? "^777777" : "^000000" ) + "1 Energy Fragment (2000 Silent E Particles)",
-//[BACKPORT-UNRESOLVED:multiline-call] 		( countitem(25128) < 1000 ? "^777777" : "^000000" ) + "1 Energy Fragment (1000 Weak E Particles)",
-//[BACKPORT-UNRESOLVED:multiline-call] 		( countitem(25129) < 500 ? "^777777" : "^000000" ) + "1 Energy Fragment (500 Unstable E Particles)",
-//[BACKPORT-UNRESOLVED:multiline-call] 		( countitem(25130) < 500 ? "^777777" : "^000000" ) + "1 Energy Fragment (500 Sinister E Particles)",
-//[BACKPORT-UNRESOLVED:multiline-call] 		( countitem(25131) < 50 ? "^777777" : "^000000" ) + "1 Energy Fragment (50 Fallen E Particles)",
-//[BACKPORT-UNRESOLVED:multiline-call] 		( countitem(6820) < 50 ? "^777777" : "^000000" ) + "1 Sentimental Fragment (50 Energy Fragments)",
-//[BACKPORT-UNRESOLVED:multiline-call] 		( countitem(6820) < 666 ? "^777777" : "^000000" ) + "1 Cursed Fragment (666 Energy Fragments)"
-//[BACKPORT-UNRESOLVED:multiline-call] 	) - 2;
-//[BACKPORT-UNRESOLVED:multiline-call] 	if (.@s == -1) {
+lighthalzen,312,296,4	script	Bully#JCv2	4_M_LGTPOOR,{
+	disable_items;
+	mes "[Bully]";
+	mes "Hey, buddy. Do you have some remaining Energy pieces? I'll exchange them with something appropriate if you want.";
+	next;
+	set .@s, select( "Listen to the story.", ( countitem(25127) < 2000 ? "^777777" : "^000000" ) + "1 Energy Fragment (2000 Silent E Particles)", ( countitem(25128) < 1000 ? "^777777" : "^000000" ) + "1 Energy Fragment (1000 Weak E Particles)", ( countitem(25129) < 500 ? "^777777" : "^000000" ) + "1 Energy Fragment (500 Unstable E Particles)", ( countitem(25130) < 500 ? "^777777" : "^000000" ) + "1 Energy Fragment (500 Sinister E Particles)", ( countitem(25131) < 50 ? "^777777" : "^000000" ) + "1 Energy Fragment (50 Fallen E Particles)", ( countitem(6820) < 50 ? "^777777" : "^000000" ) + "1 Sentimental Fragment (50 Energy Fragments)", ( countitem(6820) < 666 ? "^777777" : "^000000" ) + "1 Cursed Fragment (666 Energy Fragments)" ) - 2;
+	if (.@s == -1) {
 		//[BACKPORT-GAP:ET_THINK] emotion ET_THINK;
-//[BACKPORT-UNRESOLVED:multiline-call] 		mes "[Bully]";
-//[BACKPORT-UNRESOLVED:multiline-call] 		mes ". . . . . . .";
-//[BACKPORT-UNRESOLVED:multiline-call] 		next;
-//[BACKPORT-UNRESOLVED:multiline-call] 		mes "[Bully]";
-//[BACKPORT-UNRESOLVED:multiline-call] 		mes "Hmm... this is quite unexpected.";
-//[BACKPORT-UNRESOLVED:multiline-call] 		mes "Normally he ignores me and goes on to do his work.";
-//[BACKPORT-UNRESOLVED:multiline-call] 		next;
-//[BACKPORT-UNRESOLVED:multiline-call] 		mes "[Bully]";
-//[BACKPORT-UNRESOLVED:multiline-call] 		mes "I'm sorry, but I've got nothing to say. I'm just doing this because I can earn lots of money.";
-//[BACKPORT-UNRESOLVED:multiline-call] 		close;
-//[BACKPORT-UNRESOLVED:multiline-call] 	}
-//[BACKPORT-UNRESOLVED:multiline-call] 	setarray .@exchange[0],
-//[BACKPORT-UNRESOLVED:multiline-call] 		6820, 25127,2000,	// Silent Energy Particle -> Energy Fragment
-//[BACKPORT-UNRESOLVED:multiline-call] 		6820, 25128,1000,	// Weak Energy Particles -> Energy Fragment
-//[BACKPORT-UNRESOLVED:multiline-call] 		6820, 25129,500,	// Unstable Energy Particle -> Energy Fragment
-//[BACKPORT-UNRESOLVED:multiline-call] 		6820, 25130,500,	// Sinister Energy Particle -> Energy Fragment
-//[BACKPORT-UNRESOLVED:multiline-call] 		6820, 25131,50,		// Fallen Energy Particle -> Energy Fragment
-//[BACKPORT-UNRESOLVED:multiline-call] 		22687, 6820,50,		// Energy Fragment -> Sentimental Fragment
-//[BACKPORT-UNRESOLVED:multiline-call] 		23016, 6820,666;	// Energy Fragment -> Cursed Fragment
-//[BACKPORT-UNRESOLVED:multiline-call] 	set .@index, .@s * 3;
-//[BACKPORT-UNRESOLVED:multiline-call] 	mes "[Bully]";
-//[BACKPORT-UNRESOLVED:multiline-call] 	mes "Are you sure you want to exchange ^330066" + .@exchange[.@index+2] + " " + getitemname(.@exchange[.@index+1]) + "^000000 with ^CC33331 " + getitemname(.@exchange[.@index]) + "^000000?";
-//[BACKPORT-UNRESOLVED:multiline-call] 	next;
-//[BACKPORT-UNRESOLVED:multiline-call] 	if (select( "Exchange.", "Do not exchange." ) == 2) {
+		mes "[Bully]";
+		mes ". . . . . . .";
+		next;
+		mes "[Bully]";
+		mes "Hmm... this is quite unexpected.";
+		mes "Normally he ignores me and goes on to do his work.";
+		next;
+		mes "[Bully]";
+		mes "I'm sorry, but I've got nothing to say. I'm just doing this because I can earn lots of money.";
+		close;
+	}
+	setarray .@exchange[0], 6820, 25127,2000, 6820, 25128,1000, 6820, 25129,500, 6820, 25130,500, 6820, 25131,50, 22687, 6820,50, 23016, 6820,666;	// Energy Fragment -> Cursed Fragment
+	set .@index, .@s * 3;
+	mes "[Bully]";
+	mes "Are you sure you want to exchange ^330066" + .@exchange[.@index+2] + " " + getitemname(.@exchange[.@index+1]) + "^000000 with ^CC33331 " + getitemname(.@exchange[.@index]) + "^000000?";
+	next;
+	if (select( "Exchange.", "Do not exchange." ) == 2) {
 		//[BACKPORT-GAP:ET_HNG] emotion ET_HNG;
-//[BACKPORT-UNRESOLVED:multiline-call] 		mes "[Bully]";
-//[BACKPORT-UNRESOLVED:multiline-call] 		mes "Well... if you don't like it, never mind.";
-//[BACKPORT-UNRESOLVED:multiline-call] 		close;
-//[BACKPORT-UNRESOLVED:multiline-call] 	}
-//[BACKPORT-UNRESOLVED:multiline-call] 	while(true) {
-//[BACKPORT-UNRESOLVED:multiline-call] 		if (countitem(.@exchange[.@index+1]) < .@exchange[.@index+2]) {
+		mes "[Bully]";
+		mes "Well... if you don't like it, never mind.";
+		close;
+	}
+	while(true) {
+		if (countitem(.@exchange[.@index+1]) < .@exchange[.@index+2]) {
 			//[BACKPORT-GAP:ET_SCRATCH] emotion ET_SCRATCH;
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "[Bully]";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "No... No... you shouldn't do this.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "You told me you would exchange it with " + .@exchange[.@index+2] + " (item)s.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			close;
-//[BACKPORT-UNRESOLVED:multiline-call] 		}
-//[BACKPORT-UNRESOLVED:multiline-call] 		delitem .@exchange[.@index+1], .@exchange[.@index+2];
-//[BACKPORT-UNRESOLVED:multiline-call] 		getitem .@exchange[.@index], 1;
+			mes "[Bully]";
+			mes "No... No... you shouldn't do this.";
+			mes "You told me you would exchange it with " + .@exchange[.@index+2] + " (item)s.";
+			close;
+		}
+		delitem .@exchange[.@index+1], .@exchange[.@index+2];
+		getitem .@exchange[.@index], 1;
 		//[BACKPORT-GAP:ET_SEXY] emotion ET_SEXY;
-//[BACKPORT-UNRESOLVED:multiline-call] 		mes "[Bully]";
-//[BACKPORT-UNRESOLVED:multiline-call] 		mes "Oh thank you. Is there something else you want to exchange?";
-//[BACKPORT-UNRESOLVED:multiline-call] 		next;
-//[BACKPORT-UNRESOLVED:multiline-call] 		if (select( "Continue with the exchange.", "Stop the exchange." ) == 2) {
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "[Bully]";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "When you have some energy piece left, come to me again.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			close;
-//[BACKPORT-UNRESOLVED:multiline-call] 		}
-//[BACKPORT-UNRESOLVED:multiline-call] 	}
-//[BACKPORT-UNRESOLVED:multiline-call] }
+		mes "[Bully]";
+		mes "Oh thank you. Is there something else you want to exchange?";
+		next;
+		if (select( "Continue with the exchange.", "Stop the exchange." ) == 2) {
+			mes "[Bully]";
+			mes "When you have some energy piece left, come to me again.";
+			close;
+		}
+	}
+}
 
 // Enchants NPCs
 //[BACKPORT-BOUNDARY:lhz_dun_n] lhz_dun_n,145,265,4	script	Silent Mind#JCv2	4_CENERE,{
@@ -928,7 +912,7 @@ OnTouch:
 //[BACKPORT-BOUNDARY:lhz_dun_n] 			mes "Something bad happened.";
 //[BACKPORT-BOUNDARY:lhz_dun_n] 			close;
 //[BACKPORT-BOUNDARY:lhz_dun_n] 		}
-		//[BACKPORT-GAP:delequip] delequip EQI_HEAD_TOP;
+		delequip EQI_HEAD_TOP;
 //[BACKPORT-BOUNDARY:lhz_dun_n] 		getitem2 .@equip_id,1,1,.@refine,0,.@card[0],.@card[1],.@card[2],.@card[3];
 //[BACKPORT-BOUNDARY:lhz_dun_n] 		if (.@level_dt == -1) {// can only happens during enchant leveling
 //[BACKPORT-BOUNDARY:lhz_dun_n] 			specialeffect2 EF_SUI_EXPLOSION;
@@ -1007,7 +991,7 @@ OnTouch:
 //[BACKPORT-BOUNDARY:lhz_dun_n] 		if (callfunc("F_IsEquipIDHack", EQI_HEAD_TOP, .@equip_id) || callfunc("F_IsEquipCardHack", EQI_HEAD_TOP, .@card[0], .@card[1], .@card[2], .@card[3]) || callfunc("F_IsEquipRefineHack", EQI_HEAD_TOP, .@refine))
 //[BACKPORT-BOUNDARY:lhz_dun_n] 			close;
 //[BACKPORT-BOUNDARY:lhz_dun_n] 
-		//[BACKPORT-GAP:delequip] delequip EQI_HEAD_TOP;
+		delequip EQI_HEAD_TOP;
 //[BACKPORT-BOUNDARY:lhz_dun_n] 		getitem2 .@equip_id,1,1,.@refine,0,.@card[0],0,0,0;
 //[BACKPORT-BOUNDARY:lhz_dun_n] 		mes "[Wandering Mind]";
 //[BACKPORT-BOUNDARY:lhz_dun_n] 		mes "K..kk... The power... of a strong grudge... has been... absorbed... Things I've lost... K.. aargh...";
@@ -1177,7 +1161,7 @@ OnTouch:
 //[BACKPORT-BOUNDARY:lhz_dun_n] 	end;
 //[BACKPORT-BOUNDARY:lhz_dun_n] 
 //[BACKPORT-BOUNDARY:lhz_dun_n] S_Exchange:
-	//[BACKPORT-GAP:getargcount] .@size = getargcount();
+	set .@size, getargcount();
 //[BACKPORT-BOUNDARY:lhz_dun_n] 	set .@menu$, "Go back to previous menu.:";
 //[BACKPORT-BOUNDARY:lhz_dun_n] 	for (set .@i,0; .@i < .@size; set .@i,.@i+1 ) {
 //[BACKPORT-BOUNDARY:lhz_dun_n] 		if (countitem(getarg(.@i)) < 1)
@@ -1229,7 +1213,7 @@ OnTouch:
 //[BACKPORT-BOUNDARY:lhz_dun_n] 	return;
 //[BACKPORT-BOUNDARY:lhz_dun_n] 
 //[BACKPORT-BOUNDARY:lhz_dun_n] OnBar:
-	//[BACKPORT-GAP:progressbar_npc] progressbar_npc "000000",5;
+	progressbar_npc "000000",5;
 //[BACKPORT-BOUNDARY:lhz_dun_n] 	end;
 //[BACKPORT-BOUNDARY:lhz_dun_n] }
 
@@ -1711,7 +1695,7 @@ OnTouch:
 //[BACKPORT-BOUNDARY:lhz_dun_n] 	end;
 //[BACKPORT-BOUNDARY:lhz_dun_n] 
 //[BACKPORT-BOUNDARY:lhz_dun_n] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(14683) == 1" );
+	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(14683) == 1" );
 //[BACKPORT-BOUNDARY:lhz_dun_n] 	end;
 //[BACKPORT-BOUNDARY:lhz_dun_n] }
 
@@ -2080,7 +2064,7 @@ OnTouch:
 //[BACKPORT-BOUNDARY:lhz_dun_n] 
 //[BACKPORT-BOUNDARY:lhz_dun_n] OnInit:
 //[BACKPORT-BOUNDARY:lhz_dun_n] 	set .@condition$, "!isbegin_quest(" + strnpcinfo(2) + ")";
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, .@condition$ );
+	questinfo( QTYPE_QUEST, QMARK_YELLOW, .@condition$ );
 //[BACKPORT-BOUNDARY:lhz_dun_n] 	end;
 //[BACKPORT-BOUNDARY:lhz_dun_n] }
 

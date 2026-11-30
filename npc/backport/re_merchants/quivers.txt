@@ -53,7 +53,7 @@ mora,106,117,3	script	Quiver Maker#mora	4_M_RAFLE_GR,{
 			mes "[Quiver Maker]";
 			mes "Finally, someone has appeared who knows the true value of a quiver. I will do it for those who know its worth.";
 			close2;
-			callshop "Quiver_Archer", 1;
+			//[BACKPORT-GAP:barter-shop] callshop "Quiver_Archer", 1;
 			end;
 		}
 		mes "[Quiver Maker]";

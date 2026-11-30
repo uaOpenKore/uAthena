@@ -228,7 +228,7 @@
 //[BACKPORT-BOUNDARY:moro_cav] 		specialeffect2 EF_ANGEL2;
 //[BACKPORT-BOUNDARY:moro_cav] 		mes "[Byrnes]";
 //[BACKPORT-BOUNDARY:moro_cav] 		mes "Enchantment completed!";
-		//[BACKPORT-GAP:delequip] delequip .@eqi_slot[.@s];
+		delequip .@eqi_slot[.@s];
 //[BACKPORT-BOUNDARY:moro_cav] 		getitem2 2981,1,1,0,0,.@card[0],.@card[1],.@card[2],.@card[3];
 //[BACKPORT-BOUNDARY:moro_cav] 		close;
 //[BACKPORT-BOUNDARY:moro_cav] 	case 2:
@@ -283,7 +283,7 @@
 //[BACKPORT-BOUNDARY:moro_cav] 		mes "[Byrnes]";
 //[BACKPORT-BOUNDARY:moro_cav] 		mes "Initialization completed.";
 //[BACKPORT-BOUNDARY:moro_cav] 		delitem 6684,3;
-		//[BACKPORT-GAP:delequip] delequip .@eqi_slot[.@s];
+		delequip .@eqi_slot[.@s];
 //[BACKPORT-BOUNDARY:moro_cav] 		getitem 2981,1;
 //[BACKPORT-BOUNDARY:moro_cav] 		close;
 //[BACKPORT-BOUNDARY:moro_cav] 	case 3:

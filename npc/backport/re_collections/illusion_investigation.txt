@@ -12,128 +12,128 @@
 //= 1.0 First version. [Capuche]
 //============================================================
 
-//[BACKPORT-UNRESOLVED:questinfo] prt_in,136,34,3	script	Commander Joel#joel	1_M_ORIENT01,{
-//[BACKPORT-UNRESOLVED:questinfo] 	if (BaseLevel < 100) {
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Hello, what business are you here for?";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "If you wish to join the Illusion Investigation Corps, you're lacking in skills yet.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Please visit again when you have reached a certain level.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "^4d4dff== You must be level 100 or higher to join. ==^000000";
-//[BACKPORT-UNRESOLVED:questinfo] 		close;
-//[BACKPORT-UNRESOLVED:questinfo] 	}
-//[BACKPORT-UNRESOLVED:questinfo] 	if (0 == 0) {
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Hello, I'm Joel, the Commander of the Illusion Investigation Corps.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Have you ever heard of or experienced illusions?";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Until now, illusions have been discovered all over the world and are somewhat known to the public.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "It is also used as a hunting ground for many adventurers because it is easy to obtain rare materials.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Also, the monsters in Illusion are new monsters that have never been discovered before, and the monsters in Illusion are multiplying abnormally.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Despite many adventurers hunting the monsters that exist in Illusion to obtain materials, the reason for the very rapid recovery of the population has not been identified.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Our Illusion Investigation Team was organized to uncover the mystery of the Illusion, and first we decided to figure out the ecology of the monsters inside the Illusion.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "What we found was that all illusions are affected by dimensional rifts.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "I've been speculating that it might be related to the dimensional rift for a long time, but with the results of this investigation, it's clear.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "There are still many adventurers visiting Illusion with a purpose, so the monster population is fortunately maintained.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "If no one sets foot there, it's very dangerous because the monsters can go beyond saturation and invade other areas.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "For that reason, the number of individuals is still being investigated, and one investigator is currently assigned to each illusion.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "And we're recruiting members with the ability to control the number of monsters inside Illusion.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "And if you're an adventurer, you seem to be strong enough for that role...";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Would you like to join the Illusion Investigation Team and join us in investigating illusions?";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		if (select( "I'm joining", "I'll think about it" ) == 2) {
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "It's very meaningful.";
-//[BACKPORT-UNRESOLVED:questinfo] 			next;
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Please think about it before you tell me.";
-//[BACKPORT-UNRESOLVED:questinfo] 			close;
-//[BACKPORT-UNRESOLVED:questinfo] 		}
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Okay, you're welcome!!";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "The procedure is simple, please fill out the pledge here...";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Here... please sign this.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes ".";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "..";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "...";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Yes, with this you have become a member of the Illusionary Survey Corps, welcome again!";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "If you have time during your adventure, I would like you to stop by the Illusions located in various places and help me with the investigation.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "A dispatched investigator will guide you.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Then I hope you have a nice day";
-//[BACKPORT-UNRESOLVED:questinfo] 		close2;
-//[BACKPORT-UNRESOLVED:questinfo] 		setquest 3470;
-//[BACKPORT-UNRESOLVED:questinfo] 		completequest 3470;
-//[BACKPORT-UNRESOLVED:questinfo] 		end;
-//[BACKPORT-UNRESOLVED:questinfo] 	}
-//[BACKPORT-UNRESOLVED:questinfo] 	mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 	mes "I think the investigation will be much easier thanks to you, adventurer.";
-//[BACKPORT-UNRESOLVED:questinfo] 	next;
-//[BACKPORT-UNRESOLVED:questinfo] 	mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 	mes "New illusions will appear again.";
-//[BACKPORT-UNRESOLVED:questinfo] 	next;
-//[BACKPORT-UNRESOLVED:questinfo] 	mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 	mes "Every new discovery takes a lot of time for us to adapt to it";
-//[BACKPORT-UNRESOLVED:questinfo] 	next;
-//[BACKPORT-UNRESOLVED:questinfo] 	mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 	mes "This investigation will at least help reduce that time.";
-//[BACKPORT-UNRESOLVED:questinfo] 	next;
-//[BACKPORT-UNRESOLVED:questinfo] 	mes "[Commander Joel]";
-//[BACKPORT-UNRESOLVED:questinfo] 	mes "Thank you and look forward to many more activities in the future.";
-//[BACKPORT-UNRESOLVED:questinfo] 	close;
-//[BACKPORT-UNRESOLVED:questinfo] 
-//[BACKPORT-UNRESOLVED:questinfo] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(3470) == 0" );
-//[BACKPORT-UNRESOLVED:questinfo] 	end;
-//[BACKPORT-UNRESOLVED:questinfo] }
+prt_in,136,34,3	script	Commander Joel#joel	1_M_ORIENT01,{
+	if (BaseLevel < 100) {
+		mes "[Commander Joel]";
+		mes "Hello, what business are you here for?";
+		next;
+		mes "[Commander Joel]";
+		mes "If you wish to join the Illusion Investigation Corps, you're lacking in skills yet.";
+		next;
+		mes "[Commander Joel]";
+		mes "Please visit again when you have reached a certain level.";
+		next;
+		mes "^4d4dff== You must be level 100 or higher to join. ==^000000";
+		close;
+	}
+	if (0 == 0) {
+		mes "[Commander Joel]";
+		mes "Hello, I'm Joel, the Commander of the Illusion Investigation Corps.";
+		next;
+		mes "[Commander Joel]";
+		mes "Have you ever heard of or experienced illusions?";
+		next;
+		mes "[Commander Joel]";
+		mes "Until now, illusions have been discovered all over the world and are somewhat known to the public.";
+		next;
+		mes "[Commander Joel]";
+		mes "It is also used as a hunting ground for many adventurers because it is easy to obtain rare materials.";
+		next;
+		mes "[Commander Joel]";
+		mes "Also, the monsters in Illusion are new monsters that have never been discovered before, and the monsters in Illusion are multiplying abnormally.";
+		next;
+		mes "[Commander Joel]";
+		mes "Despite many adventurers hunting the monsters that exist in Illusion to obtain materials, the reason for the very rapid recovery of the population has not been identified.";
+		next;
+		mes "[Commander Joel]";
+		mes "Our Illusion Investigation Team was organized to uncover the mystery of the Illusion, and first we decided to figure out the ecology of the monsters inside the Illusion.";
+		next;
+		mes "[Commander Joel]";
+		mes "What we found was that all illusions are affected by dimensional rifts.";
+		next;
+		mes "[Commander Joel]";
+		mes "I've been speculating that it might be related to the dimensional rift for a long time, but with the results of this investigation, it's clear.";
+		next;
+		mes "[Commander Joel]";
+		mes "There are still many adventurers visiting Illusion with a purpose, so the monster population is fortunately maintained.";
+		next;
+		mes "[Commander Joel]";
+		mes "If no one sets foot there, it's very dangerous because the monsters can go beyond saturation and invade other areas.";
+		next;
+		mes "[Commander Joel]";
+		mes "For that reason, the number of individuals is still being investigated, and one investigator is currently assigned to each illusion.";
+		next;
+		mes "[Commander Joel]";
+		mes "And we're recruiting members with the ability to control the number of monsters inside Illusion.";
+		next;
+		mes "[Commander Joel]";
+		mes "And if you're an adventurer, you seem to be strong enough for that role...";
+		next;
+		mes "[Commander Joel]";
+		mes "Would you like to join the Illusion Investigation Team and join us in investigating illusions?";
+		next;
+		if (select( "I'm joining", "I'll think about it" ) == 2) {
+			mes "[Commander Joel]";
+			mes "It's very meaningful.";
+			next;
+			mes "[Commander Joel]";
+			mes "Please think about it before you tell me.";
+			close;
+		}
+		mes "[Commander Joel]";
+		mes "Okay, you're welcome!!";
+		next;
+		mes "[Commander Joel]";
+		mes "The procedure is simple, please fill out the pledge here...";
+		next;
+		mes "[Commander Joel]";
+		mes "Here... please sign this.";
+		next;
+		mes "[Commander Joel]";
+		mes ".";
+		next;
+		mes "[Commander Joel]";
+		mes "..";
+		next;
+		mes "[Commander Joel]";
+		mes "...";
+		next;
+		mes "[Commander Joel]";
+		mes "Yes, with this you have become a member of the Illusionary Survey Corps, welcome again!";
+		next;
+		mes "[Commander Joel]";
+		mes "If you have time during your adventure, I would like you to stop by the Illusions located in various places and help me with the investigation.";
+		next;
+		mes "[Commander Joel]";
+		mes "A dispatched investigator will guide you.";
+		next;
+		mes "[Commander Joel]";
+		mes "Then I hope you have a nice day";
+		close2;
+		setquest 3470;
+		completequest 3470;
+		end;
+	}
+	mes "[Commander Joel]";
+	mes "I think the investigation will be much easier thanks to you, adventurer.";
+	next;
+	mes "[Commander Joel]";
+	mes "New illusions will appear again.";
+	next;
+	mes "[Commander Joel]";
+	mes "Every new discovery takes a lot of time for us to adapt to it";
+	next;
+	mes "[Commander Joel]";
+	mes "This investigation will at least help reduce that time.";
+	next;
+	mes "[Commander Joel]";
+	mes "Thank you and look forward to many more activities in the future.";
+	close;
+
+OnInit:
+	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(3470) == 0" );
+	end;
+}
 
 prt_in,136,29,3	script	Member Zenhi#zenhi	4_F_KHELLY,{
 	mes "[Member Zenhi]";
@@ -309,173 +309,173 @@ prt_in,124,21,1	script	 Member link#yeonsu	4_M_DEWWOMAN,{
 //[BACKPORT-BOUNDARY:pay_d03_i] 	end;
 //[BACKPORT-BOUNDARY:pay_d03_i] 
 //[BACKPORT-BOUNDARY:pay_d03_i] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 100 && isbegin_quest(3470) == 2 && isbegin_quest(3446) == 0" );
+	questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 100 && isbegin_quest(3470) == 2 && isbegin_quest(3446) == 0" );
 //[BACKPORT-BOUNDARY:pay_d03_i] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3447,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3446) == 2 && checkquest(3448,PLAYTIME) == -1 && checkquest(3447,HUNTING) == -1" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3448,PLAYTIME) == 2" );
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3447,HUNTING) == 2" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3446) == 2 && checkquest(3448,PLAYTIME) == -1 && checkquest(3447,HUNTING) == -1" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3448,PLAYTIME) == 2" );
 //[BACKPORT-BOUNDARY:pay_d03_i] 	end;
 //[BACKPORT-BOUNDARY:pay_d03_i] }
 
-//[BACKPORT-UNRESOLVED:questinfo] ice_dun02,142,18,5	script	Elysia#elisia	4_F_OPERATION,{
-//[BACKPORT-UNRESOLVED:questinfo] 	if (BaseLevel < 120) {
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Oh, must you have a hard time enduring the cold here?";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Come back when you're a little hotter.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "^4d4dff== This is a level 120 or higher quest. ==^000000";
-//[BACKPORT-UNRESOLVED:questinfo] 		close;
-//[BACKPORT-UNRESOLVED:questinfo] 	}
-//[BACKPORT-UNRESOLVED:questinfo] 	if (0 == 0) {
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Hello~";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "I'm Elysia from the Illusion Investigation Team~";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "It's really cold here...";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "I'd like to ask the adventurer for help...";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "You haven't joined the investigation team yet.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "If you don't mind, why don't you join the Illusionary Survey Corps? Then you can help me!!!";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Please apply for membership to <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, the Commander in Prontera, and come!!";
-//[BACKPORT-UNRESOLVED:questinfo] 		close;
-//[BACKPORT-UNRESOLVED:questinfo] 	}
-//[BACKPORT-UNRESOLVED:questinfo] 	if (0 == 0) {
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Hello~";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "I'm Elysia from the Illusion Investigation Team~";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "It's really cold here...";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "I never thought I would be sent to such a dangerous place alone... I wanted to come with Jirocker...";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Well, even if there was a Jirocker, he's a coward, so I'd be in a position to protect him...";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "You pretended to be brave... but I already noticed";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Is Jirocker doing his investigation safely in the abandoned village? I'm worried.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Hmm... Actually, now is not the time to worry about Jirocker, Adventurer. Can you help me?";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Did you hear that this is an investigation into how the monster population is maintained? Many adventurers come here to hunt, but it's a bit lacking.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "It's easy to figure out the number of monsters when you deal with them hotly. How about you? Would you like to participate in the investigation of this place?";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		if (select( "Participate", "Do not participate" ) == 2) {
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Yeah, that's right...";
-//[BACKPORT-UNRESOLVED:questinfo] 			next;
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Then I'll be shivering a little longer...";
-//[BACKPORT-UNRESOLVED:questinfo] 			close;
-//[BACKPORT-UNRESOLVED:questinfo] 		}
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Oh yes!! Thanks!!";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "After entering, kill 100 monsters of any type.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "I look forward to your hot hunting skills~~!!";
-//[BACKPORT-UNRESOLVED:questinfo] 		close2;
-//[BACKPORT-UNRESOLVED:questinfo] 		setquest 3449;
-//[BACKPORT-UNRESOLVED:questinfo] 		completequest 3449;
-//[BACKPORT-UNRESOLVED:questinfo] 		setquest 3450;
-//[BACKPORT-UNRESOLVED:questinfo] 		end;
-//[BACKPORT-UNRESOLVED:questinfo] 	}
-//[BACKPORT-UNRESOLVED:questinfo] 	switch( checkquest(3451,PLAYTIME) ) {
-//[BACKPORT-UNRESOLVED:questinfo] 	case -1:
-//[BACKPORT-UNRESOLVED:questinfo] 		break;
-//[BACKPORT-UNRESOLVED:questinfo] 	case 0:
-//[BACKPORT-UNRESOLVED:questinfo] 	case 1:
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Ah, I think this should be enough for today!!";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "If you come after tomorrow, you'll have something else to do~";
-//[BACKPORT-UNRESOLVED:questinfo] 		close;
-//[BACKPORT-UNRESOLVED:questinfo] 	case 2:
-//[BACKPORT-UNRESOLVED:questinfo] 		erasequest 3451;
-//[BACKPORT-UNRESOLVED:questinfo] 		break;
-//[BACKPORT-UNRESOLVED:questinfo] 	}
-//[BACKPORT-UNRESOLVED:questinfo] 	switch( checkquest(3450,HUNTING) ) {
-//[BACKPORT-UNRESOLVED:questinfo] 	case -1:
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Ah, nice to meet you!! Are you here today to help with the investigation??";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Your help is the same as last time~";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "If you kill 100 monsters of any type, would you like to participate?";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		if (select( "Participate", "Do not participate" ) == 2) {
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Okay... I'll keep shivering in the cold...";
-//[BACKPORT-UNRESOLVED:questinfo] 			close;
-//[BACKPORT-UNRESOLVED:questinfo] 		}
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Thank you";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "After entering, kill 100 monsters of any type.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Then be careful!";
-//[BACKPORT-UNRESOLVED:questinfo] 		close2;
-//[BACKPORT-UNRESOLVED:questinfo] 		setquest 3450;
-//[BACKPORT-UNRESOLVED:questinfo] 		end;
-//[BACKPORT-UNRESOLVED:questinfo] 	case 0:
-//[BACKPORT-UNRESOLVED:questinfo] 	case 1:
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Kill 100 monsters regardless of type.";
-//[BACKPORT-UNRESOLVED:questinfo] 		close;
-//[BACKPORT-UNRESOLVED:questinfo] 	case 2:
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Have you finished already? You've done it hotly as expected~";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Then I'll do the rest of the research for you~";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Elysia]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Thank you for your hard work. I hope we can meet again!!";
-//[BACKPORT-UNRESOLVED:questinfo] 		close2;
-//[BACKPORT-UNRESOLVED:questinfo] 		erasequest 3450;
-//[BACKPORT-UNRESOLVED:questinfo] 		setquest 3451;
-//[BACKPORT-UNRESOLVED:questinfo] 		getexp 6000000,6000000;
-//[BACKPORT-UNRESOLVED:questinfo] 		end;
-//[BACKPORT-UNRESOLVED:questinfo] 	}
-//[BACKPORT-UNRESOLVED:questinfo] 	end;
-//[BACKPORT-UNRESOLVED:questinfo] 
-//[BACKPORT-UNRESOLVED:questinfo] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 120 && isbegin_quest(3470) == 2 && isbegin_quest(3449) == 0" );
-//[BACKPORT-UNRESOLVED:questinfo] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3450,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3449) == 2 && checkquest(3451,PLAYTIME) == -1 && checkquest(3450,HUNTING) == -1" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3451,PLAYTIME) == 2" );
-//[BACKPORT-UNRESOLVED:questinfo] 	end;
-//[BACKPORT-UNRESOLVED:questinfo] }
+ice_dun02,142,18,5	script	Elysia#elisia	4_F_OPERATION,{
+	if (BaseLevel < 120) {
+		mes "[Elysia]";
+		mes "Oh, must you have a hard time enduring the cold here?";
+		next;
+		mes "[Elysia]";
+		mes "Come back when you're a little hotter.";
+		next;
+		mes "^4d4dff== This is a level 120 or higher quest. ==^000000";
+		close;
+	}
+	if (0 == 0) {
+		mes "[Elysia]";
+		mes "Hello~";
+		next;
+		mes "[Elysia]";
+		mes "I'm Elysia from the Illusion Investigation Team~";
+		next;
+		mes "[Elysia]";
+		mes "It's really cold here...";
+		next;
+		mes "[Elysia]";
+		mes "I'd like to ask the adventurer for help...";
+		next;
+		mes "[Elysia]";
+		mes "You haven't joined the investigation team yet.";
+		next;
+		mes "[Elysia]";
+		mes "If you don't mind, why don't you join the Illusionary Survey Corps? Then you can help me!!!";
+		next;
+		mes "[Elysia]";
+		mes "Please apply for membership to <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, the Commander in Prontera, and come!!";
+		close;
+	}
+	if (0 == 0) {
+		mes "[Elysia]";
+		mes "Hello~";
+		next;
+		mes "[Elysia]";
+		mes "I'm Elysia from the Illusion Investigation Team~";
+		next;
+		mes "[Elysia]";
+		mes "It's really cold here...";
+		next;
+		mes "[Elysia]";
+		mes "I never thought I would be sent to such a dangerous place alone... I wanted to come with Jirocker...";
+		next;
+		mes "[Elysia]";
+		mes "Well, even if there was a Jirocker, he's a coward, so I'd be in a position to protect him...";
+		next;
+		mes "[Elysia]";
+		mes "You pretended to be brave... but I already noticed";
+		next;
+		mes "[Elysia]";
+		mes "Is Jirocker doing his investigation safely in the abandoned village? I'm worried.";
+		next;
+		mes "[Elysia]";
+		mes "Hmm... Actually, now is not the time to worry about Jirocker, Adventurer. Can you help me?";
+		next;
+		mes "[Elysia]";
+		mes "Did you hear that this is an investigation into how the monster population is maintained? Many adventurers come here to hunt, but it's a bit lacking.";
+		next;
+		mes "[Elysia]";
+		mes "It's easy to figure out the number of monsters when you deal with them hotly. How about you? Would you like to participate in the investigation of this place?";
+		next;
+		if (select( "Participate", "Do not participate" ) == 2) {
+			mes "[Elysia]";
+			mes "Yeah, that's right...";
+			next;
+			mes "[Elysia]";
+			mes "Then I'll be shivering a little longer...";
+			close;
+		}
+		mes "[Elysia]";
+		mes "Oh yes!! Thanks!!";
+		next;
+		mes "[Elysia]";
+		mes "After entering, kill 100 monsters of any type.";
+		next;
+		mes "[Elysia]";
+		mes "I look forward to your hot hunting skills~~!!";
+		close2;
+		setquest 3449;
+		completequest 3449;
+		setquest 3450;
+		end;
+	}
+	switch( checkquest(3451,PLAYTIME) ) {
+	case -1:
+		break;
+	case 0:
+	case 1:
+		mes "[Elysia]";
+		mes "Ah, I think this should be enough for today!!";
+		next;
+		mes "[Elysia]";
+		mes "If you come after tomorrow, you'll have something else to do~";
+		close;
+	case 2:
+		erasequest 3451;
+		break;
+	}
+	switch( checkquest(3450,HUNTING) ) {
+	case -1:
+		mes "[Elysia]";
+		mes "Ah, nice to meet you!! Are you here today to help with the investigation??";
+		next;
+		mes "[Elysia]";
+		mes "Your help is the same as last time~";
+		next;
+		mes "[Elysia]";
+		mes "If you kill 100 monsters of any type, would you like to participate?";
+		next;
+		if (select( "Participate", "Do not participate" ) == 2) {
+			mes "[Elysia]";
+			mes "Okay... I'll keep shivering in the cold...";
+			close;
+		}
+		mes "[Elysia]";
+		mes "Thank you";
+		next;
+		mes "[Elysia]";
+		mes "After entering, kill 100 monsters of any type.";
+		next;
+		mes "[Elysia]";
+		mes "Then be careful!";
+		close2;
+		setquest 3450;
+		end;
+	case 0:
+	case 1:
+		mes "[Elysia]";
+		mes "Kill 100 monsters regardless of type.";
+		close;
+	case 2:
+		mes "[Elysia]";
+		mes "Have you finished already? You've done it hotly as expected~";
+		next;
+		mes "[Elysia]";
+		mes "Then I'll do the rest of the research for you~";
+		next;
+		mes "[Elysia]";
+		mes "Thank you for your hard work. I hope we can meet again!!";
+		close2;
+		erasequest 3450;
+		setquest 3451;
+		getexp 6000000,6000000;
+		end;
+	}
+	end;
+
+OnInit:
+	questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 120 && isbegin_quest(3470) == 2 && isbegin_quest(3449) == 0" );
+
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3450,HUNTING) == 2" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3449) == 2 && checkquest(3451,PLAYTIME) == -1 && checkquest(3450,HUNTING) == -1" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3451,PLAYTIME) == 2" );
+	end;
+}
 
 //[BACKPORT-BOUNDARY:gef_d01_i] gef_d01_i,122,237,3	script	Radimir#ridimir	8_F,{
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (BaseLevel < 130)
@@ -615,11 +615,11 @@ prt_in,124,21,1	script	 Member link#yeonsu	4_M_DEWWOMAN,{
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 130 && isbegin_quest(3470) == 2 && isbegin_quest(3452) == 0" );
+	questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 130 && isbegin_quest(3470) == 2 && isbegin_quest(3452) == 0" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3453,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3452) == 2 && checkquest(3454,PLAYTIME) == -1 && checkquest(3453,HUNTING) == -1" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3454,PLAYTIME) == 2" );
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3453,HUNTING) == 2" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3452) == 2 && checkquest(3454,PLAYTIME) == -1 && checkquest(3453,HUNTING) == -1" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3454,PLAYTIME) == 2" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 
@@ -764,11 +764,11 @@ prt_in,124,21,1	script	 Member link#yeonsu	4_M_DEWWOMAN,{
 //[BACKPORT-BOUNDARY:ein_d02_i] 	end;
 //[BACKPORT-BOUNDARY:ein_d02_i] 
 //[BACKPORT-BOUNDARY:ein_d02_i] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 150 && isbegin_quest(3470) == 2 && isbegin_quest(3455) == 0" );
+	questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 150 && isbegin_quest(3470) == 2 && isbegin_quest(3455) == 0" );
 //[BACKPORT-BOUNDARY:ein_d02_i] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3456,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3455) == 2 && checkquest(3457,PLAYTIME) == -1 && checkquest(3456,HUNTING) == -1" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3457,PLAYTIME) == 2" );
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3456,HUNTING) == 2" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3455) == 2 && checkquest(3457,PLAYTIME) == -1 && checkquest(3456,HUNTING) == -1" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3457,PLAYTIME) == 2" );
 //[BACKPORT-BOUNDARY:ein_d02_i] 	end;
 //[BACKPORT-BOUNDARY:ein_d02_i] }
 
@@ -913,11 +913,11 @@ prt_in,124,21,1	script	 Member link#yeonsu	4_M_DEWWOMAN,{
 //[BACKPORT-BOUNDARY:tur_d03_i] 	end;
 //[BACKPORT-BOUNDARY:tur_d03_i] 
 //[BACKPORT-BOUNDARY:tur_d03_i] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 150 && isbegin_quest(3470) == 2 && isbegin_quest(3458) == 0" );
+	questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 150 && isbegin_quest(3470) == 2 && isbegin_quest(3458) == 0" );
 //[BACKPORT-BOUNDARY:tur_d03_i] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3459,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3458) == 2 && checkquest(3460,PLAYTIME) == -1 && checkquest(3459,HUNTING) == -1" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3460,PLAYTIME) == 2" );
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3459,HUNTING) == 2" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3458) == 2 && checkquest(3460,PLAYTIME) == -1 && checkquest(3459,HUNTING) == -1" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3460,PLAYTIME) == 2" );
 //[BACKPORT-BOUNDARY:tur_d03_i] 	end;
 //[BACKPORT-BOUNDARY:tur_d03_i] }
 
@@ -1077,11 +1077,11 @@ prt_in,124,21,1	script	 Member link#yeonsu	4_M_DEWWOMAN,{
 //[BACKPORT-BOUNDARY:ant_d02_i] 	end;
 //[BACKPORT-BOUNDARY:ant_d02_i] 
 //[BACKPORT-BOUNDARY:ant_d02_i] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 160 && isbegin_quest(3470) == 2 && isbegin_quest(3507) == 0" );
+	questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 160 && isbegin_quest(3470) == 2 && isbegin_quest(3507) == 0" );
 //[BACKPORT-BOUNDARY:ant_d02_i] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3508,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3507) == 2 && checkquest(3509,PLAYTIME) == -1 && checkquest(3508,HUNTING) == -1" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3509,PLAYTIME) == 2" );
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3508,HUNTING) == 2" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3507) == 2 && checkquest(3509,PLAYTIME) == -1 && checkquest(3508,HUNTING) == -1" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3509,PLAYTIME) == 2" );
 //[BACKPORT-BOUNDARY:ant_d02_i] 	end;
 //[BACKPORT-BOUNDARY:ant_d02_i] }
 
@@ -1223,180 +1223,180 @@ prt_in,124,21,1	script	 Member link#yeonsu	4_M_DEWWOMAN,{
 //[BACKPORT-BOUNDARY:com_d02_i] 	end;
 //[BACKPORT-BOUNDARY:com_d02_i] 
 //[BACKPORT-BOUNDARY:com_d02_i] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 160 && isbegin_quest(3470) == 2 && isbegin_quest(3461) == 0" );
+	questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 160 && isbegin_quest(3470) == 2 && isbegin_quest(3461) == 0" );
 //[BACKPORT-BOUNDARY:com_d02_i] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3462,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3461) == 2 && checkquest(3463,PLAYTIME) == -1 && checkquest(3462,HUNTING) == -1" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3463,PLAYTIME) == 2" );
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3462,HUNTING) == 2" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3461) == 2 && checkquest(3463,PLAYTIME) == -1 && checkquest(3462,HUNTING) == -1" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3463,PLAYTIME) == 2" );
 //[BACKPORT-BOUNDARY:com_d02_i] 	end;
 //[BACKPORT-BOUNDARY:com_d02_i] }
 
 /*
-//[BACKPORT-UNRESOLVED:questinfo] prt_fild01,131,364,5	script	Terrian#terian	4W_M_02,{
-//[BACKPORT-UNRESOLVED:questinfo] 	if (BaseLevel < 170) {
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "It's nice weather.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "The weather is nice, but your level is low.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "^4d4dff== This is a level 170 or higher quest. ==^000000";
-//[BACKPORT-UNRESOLVED:questinfo] 		close;
-//[BACKPORT-UNRESOLVED:questinfo] 	}
-//[BACKPORT-UNRESOLVED:questinfo] 	if (0 == 0) {
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "The weather is nice";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "I'm a Terrian from the Illusion Investigation Corps.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "What do you think about the theory of reincarnation, adventurer?";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "It seems that a phenomenon very close to the theory of reincarnation I believe is appearing in illusions.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "To investigate it, I became a member of the Illusion Investigation Team.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Would you like to join me too, adventurer? Uh... but you're not yet a member of the Illusion Investigation Corps.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "If you don't mind, please apply for membership with the Commander <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI> in Prontera.";
-//[BACKPORT-UNRESOLVED:questinfo] 		close;
-//[BACKPORT-UNRESOLVED:questinfo] 	}
-//[BACKPORT-UNRESOLVED:questinfo] 	if (0 == 0) {
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "The weather is nice";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "I'm a Terrian from the Illusion Investigation Corps.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "What do you think about the theory of reincarnation, adventurer?";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "It seems that a phenomenon very close to the theory of reincarnation I believe is appearing in illusions.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "To investigate it, I became a member of the Illusion Investigation Team.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "After the flowers wither in winter, they will bloom again in spring. They always bloom in the place where the flowers withered and fell off.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "It's the same with animals, the appearance of each of which varies innumerable, but for hundreds of years it has been discovered that there has always been a completely identical appearance";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "This is the core of the theory of reincarnation, and it takes a very long time to observe and investigate it.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "But in places like Illusion, monsters are multiplying at an abnormal rate.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "No, to be precise, when the number of monsters in Illusion decreases, the number of monsters recovers very quickly.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Because the speed at which monster objects recover is very fast, it is a good opportunity for me to check the 'object persistence' required by the Illusion Investigation Team and whether or not they are reincarnated.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Would you like to join us in this meaningful investigation?";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		if (select( "Participate", "Do not participate" ) == 2) {
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "We'll just have to wait for the other investigators to come...";
-//[BACKPORT-UNRESOLVED:questinfo] 			close;
-//[BACKPORT-UNRESOLVED:questinfo] 		}
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Thank you";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "In order to determine the individual recovery rate, we need to reduce the number of monsters as quickly as possible.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Please return after defeating 100 monsters of any type in the Twisted Labyrinth Forest Dungeon accessible through the entrance in front of here.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Then I'll be waiting for you.";
-//[BACKPORT-UNRESOLVED:questinfo] 		close2;
-//[BACKPORT-UNRESOLVED:questinfo] 		setquest 3464;
-//[BACKPORT-UNRESOLVED:questinfo] 		completequest 3464;
-//[BACKPORT-UNRESOLVED:questinfo] 		setquest 3465;
-//[BACKPORT-UNRESOLVED:questinfo] 		end;
-//[BACKPORT-UNRESOLVED:questinfo] 	}
-//[BACKPORT-UNRESOLVED:questinfo] 	switch( checkquest(3466,PLAYTIME) ) {
-//[BACKPORT-UNRESOLVED:questinfo] 	case -1:
-//[BACKPORT-UNRESOLVED:questinfo] 		break;
-//[BACKPORT-UNRESOLVED:questinfo] 	case 0:
-//[BACKPORT-UNRESOLVED:questinfo] 	case 1:
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "This is enough for today's investigation.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "The population will be fully recovered tomorrow, so if you can afford it, I'd appreciate it if you could come and help me with the investigation.";
-//[BACKPORT-UNRESOLVED:questinfo] 		close;
-//[BACKPORT-UNRESOLVED:questinfo] 	case 2:
-//[BACKPORT-UNRESOLVED:questinfo] 		erasequest 3466;
-//[BACKPORT-UNRESOLVED:questinfo] 		break;
-//[BACKPORT-UNRESOLVED:questinfo] 	}
-//[BACKPORT-UNRESOLVED:questinfo] 	switch( checkquest(3465,HUNTING) ) {
-//[BACKPORT-UNRESOLVED:questinfo] 	case -1:
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Hello, are you here today to help with your investigation?";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "The contents to be executed are the same as last time.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "If you kill 100 monsters of any type, would you like to participate?";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		if (select( "Participate", "Do not participate" ) == 2) {
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Sorry, maybe I should ask someone else for help...";
-//[BACKPORT-UNRESOLVED:questinfo] 			close;
-//[BACKPORT-UNRESOLVED:questinfo] 		}
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Thank you";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "In order to determine the individual recovery rate, we need to reduce the number of monsters as quickly as possible.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Please return after defeating 100 monsters of any type in the Twisted Labyrinth Forest Dungeon accessible through the entrance in front of here.";
-//[BACKPORT-UNRESOLVED:questinfo] 		close2;
-//[BACKPORT-UNRESOLVED:questinfo] 		setquest 3465;
-//[BACKPORT-UNRESOLVED:questinfo] 		end;
-//[BACKPORT-UNRESOLVED:questinfo] 	case 0:
-//[BACKPORT-UNRESOLVED:questinfo] 	case 1:
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Kill 100 monsters of any type.";
-//[BACKPORT-UNRESOLVED:questinfo] 		close;
-//[BACKPORT-UNRESOLVED:questinfo] 	case 2:
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Thank you for coming back so quickly.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Thanks to your work, data collection has never been easier.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Terrian]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "I'll send the results to the investigation team soon, thank you!!";
-//[BACKPORT-UNRESOLVED:questinfo] 		close2;
-//[BACKPORT-UNRESOLVED:questinfo] 		erasequest 3465;
-//[BACKPORT-UNRESOLVED:questinfo] 		setquest 3466;
-//[BACKPORT-UNRESOLVED:questinfo] 		getexp 35000000,22750000;
-//[BACKPORT-UNRESOLVED:questinfo] 		end;
-//[BACKPORT-UNRESOLVED:questinfo] 	}
-//[BACKPORT-UNRESOLVED:questinfo] 	end;
-//[BACKPORT-UNRESOLVED:questinfo] 
-//[BACKPORT-UNRESOLVED:questinfo] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 170 && isbegin_quest(3470) == 2 && isbegin_quest(3464) == 0" );
-//[BACKPORT-UNRESOLVED:questinfo] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3465,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3464) == 2 && checkquest(3466,PLAYTIME) == -1 && checkquest(3465,HUNTING) == -1" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3466,PLAYTIME) == 2" );
-//[BACKPORT-UNRESOLVED:questinfo] 	end;
-//[BACKPORT-UNRESOLVED:questinfo] }
+prt_fild01,131,364,5	script	Terrian#terian	4W_M_02,{
+	if (BaseLevel < 170) {
+		mes "[Terrian]";
+		mes "It's nice weather.";
+		next;
+		mes "[Terrian]";
+		mes "The weather is nice, but your level is low.";
+		next;
+		mes "^4d4dff== This is a level 170 or higher quest. ==^000000";
+		close;
+	}
+	if (0 == 0) {
+		mes "[Terrian]";
+		mes "The weather is nice";
+		next;
+		mes "[Terrian]";
+		mes "I'm a Terrian from the Illusion Investigation Corps.";
+		next;
+		mes "[Terrian]";
+		mes "What do you think about the theory of reincarnation, adventurer?";
+		next;
+		mes "[Terrian]";
+		mes "It seems that a phenomenon very close to the theory of reincarnation I believe is appearing in illusions.";
+		next;
+		mes "[Terrian]";
+		mes "To investigate it, I became a member of the Illusion Investigation Team.";
+		next;
+		mes "[Terrian]";
+		mes "Would you like to join me too, adventurer? Uh... but you're not yet a member of the Illusion Investigation Corps.";
+		next;
+		mes "[Terrian]";
+		mes "If you don't mind, please apply for membership with the Commander <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI> in Prontera.";
+		close;
+	}
+	if (0 == 0) {
+		mes "[Terrian]";
+		mes "The weather is nice";
+		next;
+		mes "[Terrian]";
+		mes "I'm a Terrian from the Illusion Investigation Corps.";
+		next;
+		mes "[Terrian]";
+		mes "What do you think about the theory of reincarnation, adventurer?";
+		next;
+		mes "[Terrian]";
+		mes "It seems that a phenomenon very close to the theory of reincarnation I believe is appearing in illusions.";
+		next;
+		mes "[Terrian]";
+		mes "To investigate it, I became a member of the Illusion Investigation Team.";
+		next;
+		mes "[Terrian]";
+		mes "After the flowers wither in winter, they will bloom again in spring. They always bloom in the place where the flowers withered and fell off.";
+		next;
+		mes "[Terrian]";
+		mes "It's the same with animals, the appearance of each of which varies innumerable, but for hundreds of years it has been discovered that there has always been a completely identical appearance";
+		next;
+		mes "[Terrian]";
+		mes "This is the core of the theory of reincarnation, and it takes a very long time to observe and investigate it.";
+		next;
+		mes "[Terrian]";
+		mes "But in places like Illusion, monsters are multiplying at an abnormal rate.";
+		next;
+		mes "[Terrian]";
+		mes "No, to be precise, when the number of monsters in Illusion decreases, the number of monsters recovers very quickly.";
+		next;
+		mes "[Terrian]";
+		mes "Because the speed at which monster objects recover is very fast, it is a good opportunity for me to check the 'object persistence' required by the Illusion Investigation Team and whether or not they are reincarnated.";
+		next;
+		mes "[Terrian]";
+		mes "Would you like to join us in this meaningful investigation?";
+		next;
+		if (select( "Participate", "Do not participate" ) == 2) {
+			mes "[Terrian]";
+			mes "We'll just have to wait for the other investigators to come...";
+			close;
+		}
+		mes "[Terrian]";
+		mes "Thank you";
+		next;
+		mes "[Terrian]";
+		mes "In order to determine the individual recovery rate, we need to reduce the number of monsters as quickly as possible.";
+		next;
+		mes "[Terrian]";
+		mes "Please return after defeating 100 monsters of any type in the Twisted Labyrinth Forest Dungeon accessible through the entrance in front of here.";
+		next;
+		mes "[Terrian]";
+		mes "Then I'll be waiting for you.";
+		close2;
+		setquest 3464;
+		completequest 3464;
+		setquest 3465;
+		end;
+	}
+	switch( checkquest(3466,PLAYTIME) ) {
+	case -1:
+		break;
+	case 0:
+	case 1:
+		mes "[Terrian]";
+		mes "This is enough for today's investigation.";
+		next;
+		mes "[Terrian]";
+		mes "The population will be fully recovered tomorrow, so if you can afford it, I'd appreciate it if you could come and help me with the investigation.";
+		close;
+	case 2:
+		erasequest 3466;
+		break;
+	}
+	switch( checkquest(3465,HUNTING) ) {
+	case -1:
+		mes "[Terrian]";
+		mes "Hello, are you here today to help with your investigation?";
+		next;
+		mes "[Terrian]";
+		mes "The contents to be executed are the same as last time.";
+		next;
+		mes "[Terrian]";
+		mes "If you kill 100 monsters of any type, would you like to participate?";
+		next;
+		if (select( "Participate", "Do not participate" ) == 2) {
+			mes "[Terrian]";
+			mes "Sorry, maybe I should ask someone else for help...";
+			close;
+		}
+		mes "[Terrian]";
+		mes "Thank you";
+		next;
+		mes "[Terrian]";
+		mes "In order to determine the individual recovery rate, we need to reduce the number of monsters as quickly as possible.";
+		next;
+		mes "[Terrian]";
+		mes "Please return after defeating 100 monsters of any type in the Twisted Labyrinth Forest Dungeon accessible through the entrance in front of here.";
+		close2;
+		setquest 3465;
+		end;
+	case 0:
+	case 1:
+		mes "[Terrian]";
+		mes "Kill 100 monsters of any type.";
+		close;
+	case 2:
+		mes "[Terrian]";
+		mes "Thank you for coming back so quickly.";
+		next;
+		mes "[Terrian]";
+		mes "Thanks to your work, data collection has never been easier.";
+		next;
+		mes "[Terrian]";
+		mes "I'll send the results to the investigation team soon, thank you!!";
+		close2;
+		erasequest 3465;
+		setquest 3466;
+		getexp 35000000,22750000;
+		end;
+	}
+	end;
+
+OnInit:
+	questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 170 && isbegin_quest(3470) == 2 && isbegin_quest(3464) == 0" );
+
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3465,HUNTING) == 2" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3464) == 2 && checkquest(3466,PLAYTIME) == -1 && checkquest(3465,HUNTING) == -1" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3466,PLAYTIME) == 2" );
+	end;
+}
 */
 
 //[BACKPORT-BOUNDARY:iz_d04_i] iz_d04_i,127,224,5	script	Lister#ristar	4_F_01,{
@@ -1551,10 +1551,10 @@ prt_in,124,21,1	script	 Member link#yeonsu	4_M_DEWWOMAN,{
 //[BACKPORT-BOUNDARY:iz_d04_i] 	end;
 //[BACKPORT-BOUNDARY:iz_d04_i] 
 //[BACKPORT-BOUNDARY:iz_d04_i] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 180 && isbegin_quest(3470) == 2 && isbegin_quest(3467) == 0" );
+	questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 180 && isbegin_quest(3470) == 2 && isbegin_quest(3467) == 0" );
 //[BACKPORT-BOUNDARY:iz_d04_i] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3468,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3467) == 2 && checkquest(3469,PLAYTIME) == -1 && checkquest(3468,HUNTING) == -1" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3469,PLAYTIME) == 2" );
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3468,HUNTING) == 2" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3467) == 2 && checkquest(3469,PLAYTIME) == -1 && checkquest(3468,HUNTING) == -1" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3469,PLAYTIME) == 2" );
 //[BACKPORT-BOUNDARY:iz_d04_i] 	end;
 //[BACKPORT-BOUNDARY:iz_d04_i] }

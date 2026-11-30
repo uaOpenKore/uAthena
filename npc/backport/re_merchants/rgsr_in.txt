@@ -59,7 +59,7 @@ lighthalzen,99,156,3	duplicate(Equipment Reform PR Agent#it01)	Equipment Reform 
 //[BACKPORT-BOUNDARY:rgsr_in] 	end;
 //[BACKPORT-BOUNDARY:rgsr_in] 
 //[BACKPORT-BOUNDARY:rgsr_in] OnInit:
-	//[BACKPORT-GAP:getnpcid,setunittitle] setunittitle( getnpcid(0), "Team Atnad" );
+	setunittitle( getnpcid(0), "Team Atnad" );
 //[BACKPORT-BOUNDARY:rgsr_in] 	end;
 //[BACKPORT-BOUNDARY:rgsr_in] }
 
@@ -126,7 +126,7 @@ lighthalzen,99,156,3	duplicate(Equipment Reform PR Agent#it01)	Equipment Reform 
 //[BACKPORT-BOUNDARY:rgsr_in] 	end;
 //[BACKPORT-BOUNDARY:rgsr_in] 
 //[BACKPORT-BOUNDARY:rgsr_in] OnInit:
-	//[BACKPORT-GAP:getnpcid,setunittitle] setunittitle( getnpcid(0), "Team Atnad");
+	setunittitle( getnpcid(0), "Team Atnad");
 //[BACKPORT-BOUNDARY:rgsr_in] 	end;
 //[BACKPORT-BOUNDARY:rgsr_in] }
 
@@ -139,7 +139,7 @@ lighthalzen,99,156,3	duplicate(Equipment Reform PR Agent#it01)	Equipment Reform 
 //[BACKPORT-BOUNDARY:rgsr_in] 	close;
 //[BACKPORT-BOUNDARY:rgsr_in] 
 //[BACKPORT-BOUNDARY:rgsr_in] OnInit:
-	//[BACKPORT-GAP:getnpcid,setunittitle] setunittitle( getnpcid(0), "Team Fresa" );
+	setunittitle( getnpcid(0), "Team Fresa" );
 //[BACKPORT-BOUNDARY:rgsr_in] 	end;
 //[BACKPORT-BOUNDARY:rgsr_in] }
 
@@ -170,7 +170,7 @@ lighthalzen,99,156,3	duplicate(Equipment Reform PR Agent#it01)	Equipment Reform 
 //[BACKPORT-BOUNDARY:rgsr_in] 	end;
 //[BACKPORT-BOUNDARY:rgsr_in] 
 //[BACKPORT-BOUNDARY:rgsr_in] OnInit:
-	//[BACKPORT-GAP:getnpcid,setunittitle] setunittitle( getnpcid(0), "Team Licht");
+	setunittitle( getnpcid(0), "Team Licht");
 //[BACKPORT-BOUNDARY:rgsr_in] 	end;
 //[BACKPORT-BOUNDARY:rgsr_in] }
 
@@ -179,7 +179,7 @@ lighthalzen,99,156,3	duplicate(Equipment Reform PR Agent#it01)	Equipment Reform 
 //[BACKPORT-BOUNDARY:rgsr_in] 	end;
 //[BACKPORT-BOUNDARY:rgsr_in] 
 //[BACKPORT-BOUNDARY:rgsr_in] OnInit:
-	//[BACKPORT-GAP:getnpcid,setunittitle] setunittitle( getnpcid(0), "Team Licht");
+	setunittitle( getnpcid(0), "Team Licht");
 //[BACKPORT-BOUNDARY:rgsr_in] 	end;
 //[BACKPORT-BOUNDARY:rgsr_in] }
 
@@ -188,7 +188,7 @@ lighthalzen,99,156,3	duplicate(Equipment Reform PR Agent#it01)	Equipment Reform 
 //[BACKPORT-BOUNDARY:rgsr_in] 	end;
 //[BACKPORT-BOUNDARY:rgsr_in] 
 //[BACKPORT-BOUNDARY:rgsr_in] OnInit:
-	//[BACKPORT-GAP:getnpcid,setunittitle] setunittitle( getnpcid(0), "Team Licht");
+	setunittitle( getnpcid(0), "Team Licht");
 //[BACKPORT-BOUNDARY:rgsr_in] 	end;
 //[BACKPORT-BOUNDARY:rgsr_in] }
 
@@ -199,7 +199,7 @@ lighthalzen,99,156,3	duplicate(Equipment Reform PR Agent#it01)	Equipment Reform 
 //[BACKPORT-BOUNDARY:rgsr_in] 	end;
 //[BACKPORT-BOUNDARY:rgsr_in] 
 //[BACKPORT-BOUNDARY:rgsr_in] OnInit:
-	//[BACKPORT-GAP:getnpcid,setunittitle] setunittitle( getnpcid(0), "Team Atnad" );
+	setunittitle( getnpcid(0), "Team Atnad" );
 //[BACKPORT-BOUNDARY:rgsr_in] 	end;
 //[BACKPORT-BOUNDARY:rgsr_in] }
 
@@ -210,7 +210,7 @@ lighthalzen,99,156,3	duplicate(Equipment Reform PR Agent#it01)	Equipment Reform 
 //[BACKPORT-BOUNDARY:rgsr_in] 	end;
 //[BACKPORT-BOUNDARY:rgsr_in] 
 //[BACKPORT-BOUNDARY:rgsr_in] OnInit:
-	//[BACKPORT-GAP:getnpcid,setunittitle] setunittitle( getnpcid(0), "Team Atnad" );
+	setunittitle( getnpcid(0), "Team Atnad" );
 //[BACKPORT-BOUNDARY:rgsr_in] 	end;
 //[BACKPORT-BOUNDARY:rgsr_in] }
 
@@ -219,7 +219,7 @@ lighthalzen,99,156,3	duplicate(Equipment Reform PR Agent#it01)	Equipment Reform 
 //[BACKPORT-BOUNDARY:rgsr_in] 	end;
 //[BACKPORT-BOUNDARY:rgsr_in] 
 //[BACKPORT-BOUNDARY:rgsr_in] OnInit:
-	//[BACKPORT-GAP:getnpcid,setunittitle] setunittitle( getnpcid(0), "Team Atnad" );
+	setunittitle( getnpcid(0), "Team Atnad" );
 //[BACKPORT-BOUNDARY:rgsr_in] 	end;
 //[BACKPORT-BOUNDARY:rgsr_in] }
 
@@ -230,7 +230,7 @@ lighthalzen,99,156,3	duplicate(Equipment Reform PR Agent#it01)	Equipment Reform 
 //[BACKPORT-BOUNDARY:rgsr_in] 	end;
 //[BACKPORT-BOUNDARY:rgsr_in] 
 //[BACKPORT-BOUNDARY:rgsr_in] OnInit:
-	//[BACKPORT-GAP:getnpcid,setunittitle] setunittitle( getnpcid(0), "Team Atnad" );
+	setunittitle( getnpcid(0), "Team Atnad" );
 //[BACKPORT-BOUNDARY:rgsr_in] 	end;
 //[BACKPORT-BOUNDARY:rgsr_in] }
 
@@ -302,7 +302,7 @@ lighthalzen,99,156,3	duplicate(Equipment Reform PR Agent#it01)	Equipment Reform 
 //[BACKPORT-BOUNDARY:rgsr_in] 	close;
 //[BACKPORT-BOUNDARY:rgsr_in] 
 //[BACKPORT-BOUNDARY:rgsr_in] OnInit:
-	//[BACKPORT-GAP:getnpcid,setunittitle] setunittitle( getnpcid(0), "Team Zerter");
+	setunittitle( getnpcid(0), "Team Zerter");
 //[BACKPORT-BOUNDARY:rgsr_in] 	end;
 //[BACKPORT-BOUNDARY:rgsr_in] }
 
@@ -396,7 +396,7 @@ lighthalzen,99,156,3	duplicate(Equipment Reform PR Agent#it01)	Equipment Reform 
 //[BACKPORT-BOUNDARY:rgsr_in] 	end;
 //[BACKPORT-BOUNDARY:rgsr_in] 
 //[BACKPORT-BOUNDARY:rgsr_in] OnInit:
-	//[BACKPORT-GAP:getnpcid,setunittitle] setunittitle( getnpcid(0), "Team Licht");
+	setunittitle( getnpcid(0), "Team Licht");
 //[BACKPORT-BOUNDARY:rgsr_in] 	end;
 //[BACKPORT-BOUNDARY:rgsr_in] }
 

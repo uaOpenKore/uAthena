@@ -127,11 +127,16 @@ def _join_comma_lines(text):
             elif not q and ln.startswith("//", i):
                 return ln[:i]
         return ln
+    def depth(ln):         # open parentheses left on the line (outside string literals)
+        d = 0
+        for ch in code_only(cut_comment(ln)):
+            d += (ch == "(") - (ch == ")")
+        return d
     out = []
     for ln in text.splitlines():
-        if out and not out[-1].lstrip().startswith("//"):
+        if out and not out[-1].lstrip().startswith("//") and len(out[-1]) < 6000:
             code = cut_comment(out[-1]).rstrip()
-            if code.endswith(","):
+            if code.endswith(",") or (depth(out[-1]) > 0 and not code.endswith("{")):
                 out[-1] = code + " " + ln.strip()
                 continue
         out.append(ln)
@@ -205,6 +210,41 @@ def adapt_text(text):
             line = (f'{mw.group(1)}while(1) {{ set {mw.group(2)}, {mw.group(3)}; '
                     f'if (!({mw.group(2)} {mw.group(4)} {mw.group(5)})) break;')
             events.append(("ADAPT", "while-assign", stripped))
+        # [rcmds] 'else var = v;' / '... ) var OP= v;' (a loop/if body on the same line) -> set
+        VAR = r"[.$'#]?@?\w+\$?(?:\[[^\]]*\])?"
+        line = re.sub(r'^(\s*(?:\}\s*)?else\s+)(' + VAR + r')\s*=\s*([^=].*?);(\s*//.*)?$',
+                      lambda m: f'{m.group(1)}set {m.group(2)}, {m.group(3)};{m.group(4) or ""}', line)
+        line = re.sub(r'(\)\s*)(' + VAR + r')\s*([+\-*/])=\s*([^;]+);(\s*//.*)?$',
+                      lambda m: f'{m.group(1)}set {m.group(2)}, {m.group(2)} {m.group(3)} {m.group(4)};{m.group(5) or ""}', line)
+        # [rcmds] rAthena's extra arguments: dispbottom "<text>",<color>; unittalk <gid>,"<text>",<flag>;
+        def _args(body):   # top-level comma split, outside strings and parentheses
+            out, d, q, cur = [], 0, False, ""
+            for k, ch in enumerate(body):
+                if ch == '"' and (k == 0 or body[k - 1] != "\\"): q = not q
+                if not q:
+                    if ch == "(": d += 1
+                    elif ch == ")": d -= 1
+                    elif ch == "," and d == 0: out.append(cur); cur = ""; continue
+                cur += ch
+            out.append(cur)
+            return out
+        mdb = re.match(r'^(\s*)(dispbottom|unittalk)\s+(.*);(\s*//.*)?$', line)
+        if mdb:
+            a = _args(mdb.group(3)); keep = 1 if mdb.group(2) == "dispbottom" else 2
+            if len(a) > keep:
+                line = f'{mdb.group(1)}{mdb.group(2)} {",".join(x.strip() for x in a[:keep])};{mdb.group(4) or ""}'
+                events.append(("ADAPT", mdb.group(2) + "-extra-args", stripped))
+        # [rcmds] a script function called inside an expression: Name(args) -> callfunc("Name",args)
+        if USER_FUNCS and "(" in line and not line.lstrip().startswith("function"):
+            parts = re.split(r'("(?:[^"\\]|\\.)*")', line)
+            for k in range(0, len(parts), 2):
+                parts[k] = re.sub(r'(?<![\w"$.@])(' + "|".join(map(re.escape, sorted(USER_FUNCS, key=len, reverse=True))) + r')\s*\(\s*(\))?',
+                                  lambda m: ('callfunc("%s")' % m.group(1)) if m.group(2) else ('callfunc("%s",' % m.group(1)),
+                                  parts[k])
+            nl = "".join(parts)
+            if nl != line:
+                line = nl
+                events.append(("ADAPT", "call->callfunc()", stripped))
         # [rcmds] a bare call of a script function (Name; / Name(args);) -> callfunc "Name"{,args};
         mf = re.match(r'^(\s*)(\w+)\s*(?:\((.*)\))?\s*;(\s*//.*)?$', line)
         if mf and mf.group(2) in USER_FUNCS:
@@ -245,7 +285,7 @@ def adapt_text(text):
             line = m_mv
             events.append(("ADAPT", "movenpc-dropdir", stripped))
         # inline-if assignment: 'if (cond) var = val;' -> 'if (cond) set var, val;'
-        mif = re.match(r'^(\s*if\s*\(.*?\)\s*)(' + VAR + r')\s*=\s*([^=].*?);(\s*//.*)?$', line)
+        mif = re.match(r'^(\s*(?:\}\s*)?(?:else\s+)?if\s*\(.*?\)\s*)(' + VAR + r')\s*=\s*([^=].*?);(\s*//.*)?$', line)
         if mif:
             line = f'{mif.group(1)}set {mif.group(2)}, {mif.group(3)};{mif.group(4) or ""}'
             events.append(("ADAPT", "if-=->set", stripped))

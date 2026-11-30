@@ -30,7 +30,7 @@
 			mes "[Pet Groomer]";
 			mes "Okay, let's barter.";
 			close2;
-			callshop "barter_Pet_Groomer",1;
+			//[BACKPORT-GAP:barter-shop] callshop "barter_Pet_Groomer",1;
 			end;
 		case 3:
 			mes "[Pet Groomer]";

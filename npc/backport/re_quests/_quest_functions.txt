@@ -1,5 +1,5 @@
 //===== uAthena: functions the Renewal quests call ===========
-//= rAthena's F_CanOpenStorage, F_InsertComma (npc/other/Global_Functions.txt) and F_GM_NPC
+//= rAthena's F_CanOpenStorage, F_InsertComma (npc/other/Global_Functions.txt), F_GM_NPC
 //= (npc/other/gm_npcs.txt) in this engine's syntax (S. 2026-11-29: the regenerated quests call them;
 //= hand-written, not generated). No Summoner here, no insertchar, input is a command.
 //============================================================
@@ -38,4 +38,38 @@ function	script	F_GM_NPC	{
 	}
 	input .@inputstr$;
 	return (.@inputstr$ == getarg(0)) ? 1 : 0;
+}
+
+// rAthena npc/other/pvp.txt: the PvP Fight Square reception of npc/backport/re_other/pvp.txt (it called it, never there)
+function	script	F_PVP_FSRS	{
+	if (getargcount()) {
+		setarray .@lvl[0], getarg(0), getarg(1);
+		if (BaseLevel < .@lvl[0] || BaseLevel > .@lvl[1]) {
+			mes "[PVP Fight Square Reception Staff]";
+			mes "Sorry, but you base level has to be between LV "+ .@lvl[0] +" and LV "+ .@lvl[1] +".";
+			close;
+		}
+	}
+	if (strnpcinfo(4) == "pvp_y_room") {
+		set .@base$, "pvp_y_"+strnpcinfo(2);
+		setarray .@Maps$[0],	.@base$+"-1",	.@base$+"-2",	.@base$+"-3",	.@base$+"-4",	.@base$+"-5";
+		setarray .@Name$[0],	"Prontera",		"Izlude",		"Payon",		"Alberta",		"Morocc";
+		setarray .@Limit[0],	128,			128,			128,			128,			128;
+	} else {
+		setarray .@Maps$[0],	"pvp_n_8-1",	"pvp_n_8-2",	"pvp_n_8-3",	"pvp_n_8-4",	"pvp_n_8-5";
+		setarray .@Name$[0],	"Sandwich",		"Lock on",		"Four Room",	"Under cross",	"Compass Room";
+		setarray .@Limit[0],	64,				32,				32,				32,				32;
+	}
+	for(set .@i,0; .@i<5; set .@i,.@i+1)
+		set .@menu$, .@menu$+.@Name$[.@i]+" ["+getmapusers(.@Maps$[.@i])+" / "+.@Limit[.@i]+"]:";
+	set .@menu$, .@menu$+"Cancel.";
+	set .@i, select(.@menu$)-1;
+	if (.@i == 5) close;
+	if (getmapusers(.@Maps$[.@i]) >= .@Limit[.@i]) {
+		mes "[PVP Fight Square Reception Staff]";
+		mes "This map is currently full.";
+		close;
+	}
+	warp .@Maps$[.@i],0,0;
+	end;
 }

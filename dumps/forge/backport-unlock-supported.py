@@ -1,0 +1,90 @@
+"""backport-unlock-supported.py (run from the uAthena root, RA_ROOT set): switch on, in place, the NPC blocks of npc/backport
+(re_quests excepted - its generator is current) that the generators commented out for buildins this engine has
+now, or for the multiline false positives; their lines go through the quests generator's adapt_text (the
+current syntax rules). ORPHAN duplicates of a name that is active again come back too."""
+import importlib.util, os, re, sys, glob
+spec = importlib.util.spec_from_file_location("gq", "dumps/forge/backport-renewal-quests.py")
+gq = importlib.util.module_from_spec(spec); spec.loader.exec_module(gq)
+OK_LABELS = {"multiline-call", "multiline-args", "consumeitem"}  # consumeitem: adapt_text makes it delitem
+GAP = gq.GAP_BUILTINS
+def supported(tok):
+    t = tok.strip()
+    return t in OK_LABELS or (t.upper() not in GAP and not t.startswith("ET_") and re.match(r"^[a-z_0-9]+$", t) is not None)
+TAG = re.compile(r"^//\[BACKPORT-UNRESOLVED:([^\]]*)\] ?")
+GAPTAG = re.compile(r"^(\s*)//\[BACKPORT-GAP:([^\]]*)\] ?")
+files = [f for f in glob.glob("npc/backport/**/*.txt", recursive=True) if "/re_quests/" not in f]
+stats = {}
+for f in files:
+    raw = open(f, encoding="latin-1").read()
+    L = raw.split("\n")
+    # a line the generator commented for a buildin this engine has now comes back (adapted) - also in active blocks
+    for k, ln in enumerate(L):
+        g = GAPTAG.match(ln)
+        if g and all(supported(t) for t in g.group(2).split(",")):
+            L[k] = gq.adapt_text(g.group(1) + ln[g.end():])[0]
+    out, i, n_on = [], 0, 0
+    while i < len(L):
+        m = TAG.match(L[i])
+        if not m:
+            out.append(L[i]); i += 1; continue
+        toks = m.group(1)
+        j = i
+        while j < len(L) and L[j].startswith("//[BACKPORT-UNRESOLVED:%s]" % toks): j += 1
+        blk = L[i:j]
+        if all(supported(t) for t in toks.split(",")):
+            body = []
+            for b in blk:
+                b = TAG.sub("", b, count=1)
+                g = GAPTAG.match(b)
+                if g and all(supported(t) for t in g.group(2).split(",")):
+                    b = g.group(1) + b[g.end():]
+                body.append(b)
+            text, _ = gq.adapt_text("\n".join(body))
+            out += text.split("\n"); n_on += 1
+        else:
+            out += blk
+        i = j
+    new = "\n".join(out)
+    if new != raw:
+        open(f, "w", encoding="latin-1").write(new)
+        stats[f] = n_on
+# orphans: a duplicate whose source NPC is active again
+active = set()
+rx = re.compile(r"^[a-z0-9_]+(?:\.gat)?,\d+,\d+,\d+\t+script\t+([^\t]+)\t|^-\t+script\t+([^\t]+)\t")
+for f in glob.glob("npc/**/*.txt", recursive=True):
+    for l in open(f, encoding="latin-1"):
+        m = rx.match(l)
+        if m:
+            nm = (m.group(1) or m.group(2)).strip()
+            active.add(nm); active.update(x for x in nm.split("::") if x)
+orph = 0
+for f in files:
+    raw = open(f, encoding="latin-1").read()
+    new = re.sub(r"(?m)^//\[BACKPORT-ORPHAN:([^\]]+)\] (.*)$", lambda m: (m.group(2) if m.group(1) in active else m.group(0)), raw)
+    if new != raw:
+        orph += raw.count("//[BACKPORT-ORPHAN:") - new.count("//[BACKPORT-ORPHAN:")
+        open(f, "w", encoding="latin-1").write(new)
+print("blocks on:", sum(stats.values()), "in", len(stats), "files; orphans back:", orph)
+for f, n in sorted(stats.items(), key=lambda x: -x[1])[:25]: print("  %3d %s" % (n, f))
+# callshop of a shop this server does not have (rAthena barter shops, db/barters.yml): commented, like
+# the generators do (buildin_callshop errors at run time otherwise)
+shops = set()
+srx = re.compile(r"^(?:[a-z0-9_]+(?:\.gat)?,\d+,\d+,\d+|-)\t+(?:shop|cashshop|itemshop|pointshop)\t+([^\t]+)\t")
+for f in glob.glob("npc/**/*.txt", recursive=True):
+    for l in open(f, encoding="latin-1"):
+        m = srx.match(l)
+        if m:
+            shops.update(x.strip() for x in m.group(1).split("::") if x.strip())
+nshop = 0
+for f in files + glob.glob("npc/backport/re_quests/*.txt"):
+    raw = open(f, encoding="latin-1").read()
+    def fix(m):
+        global nshop
+        if m.group(3) in shops:
+            return m.group(0)
+        nshop += 1
+        return "%s//[BACKPORT-GAP:barter-shop] %s" % (m.group(1), m.group(2))
+    new = re.sub(r'(?m)^(\s*)((?:callshop)\s*\(?\s*"([^"]+)".*)$', fix, raw)
+    if new != raw:
+        open(f, "w", encoding="latin-1").write(new)
+print("callshop of missing shops commented:", nshop)

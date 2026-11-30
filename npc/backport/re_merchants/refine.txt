@@ -679,7 +679,7 @@ morocc_in,60,38,5	duplicate(Austri#ref)	Austri#moc	826
 //[BACKPORT-DEDUP:Dietrich#ns_prt] 	end;
 //[BACKPORT-DEDUP:Dietrich#ns_prt] 
 //[BACKPORT-DEDUP:Dietrich#ns_prt] OnInit:
-	//[BACKPORT-GAP:getnpcid,setunittitle] setunittitle getnpcid(0), "<Responsible for smelting products>";
+	setunittitle getnpcid(0), "<Responsible for smelting products>";
 //[BACKPORT-DEDUP:Dietrich#ns_prt] 	end;
 //[BACKPORT-DEDUP:Dietrich#ns_prt] }
 //[BACKPORT-DEDUP:Hakhim#2] payon,137,178,5	duplicate(Dietrich#ns_prt)	Hakhim#2	4_M_ORIENT01
@@ -690,17 +690,17 @@ morocc_in,60,38,5	duplicate(Austri#ref)	Austri#moc	826
 //[BACKPORT-DEDUP:Fruel#2] lhz_in02,281,24,5	duplicate(Dietrich#ns_prt)	Fruel#2	4_M_02
 
 // Shadowdecon/Zelunium exchange npcs
-//[BACKPORT-UNRESOLVED:mesitemlink] prt_in,64,57,3	script	Pauline	4_M_02,{
-//[BACKPORT-UNRESOLVED:mesitemlink] 	mes "[" + strnpcinfo(1) + "]";
-	//[BACKPORT-GAP:mesitemlink] mes "Do you have " + mesitemlink( 25728 ) + " or " + mesitemlink( 25730 ) + "?";
-//[BACKPORT-UNRESOLVED:mesitemlink] 	mes "We will exchange them for refined products for use as smelting goods.";
-//[BACKPORT-UNRESOLVED:mesitemlink] 	close2;
-//[BACKPORT-UNRESOLVED:mesitemlink] 	callshop "barter_refine_3",1;
-//[BACKPORT-UNRESOLVED:mesitemlink] 	end;
-//[BACKPORT-UNRESOLVED:mesitemlink] }
-//[BACKPORT-ORPHAN:Pauline] payon,142,179,3	duplicate(Pauline)	Jihu	4_M_ORIENT01
-//[BACKPORT-ORPHAN:Pauline] morocc_in,64,37,3	duplicate(Pauline)	Marik	4W_M_03
-//[BACKPORT-ORPHAN:Pauline] alberta_in,24,63,5	duplicate(Pauline)	Satana	4_M_02
-//[BACKPORT-ORPHAN:Pauline] yuno_in01,164,31,6	duplicate(Pauline)	Dimir	4_M_ORIENT01
-//[BACKPORT-ORPHAN:Pauline] lhz_in02,275,23,5	duplicate(Pauline)	Nemil	4_M_02
-//[BACKPORT-ORPHAN:Pauline] ein_in01,30,88,5	duplicate(Pauline)	Galan	4_M_02
+prt_in,64,57,3	script	Pauline	4_M_02,{
+	mes "[" + strnpcinfo(1) + "]";
+	mes "Do you have " + mesitemlink( 25728 ) + " or " + mesitemlink( 25730 ) + "?";
+	mes "We will exchange them for refined products for use as smelting goods.";
+	close2;
+	//[BACKPORT-GAP:barter-shop] callshop "barter_refine_3",1;
+	end;
+}
+payon,142,179,3	duplicate(Pauline)	Jihu	4_M_ORIENT01
+morocc_in,64,37,3	duplicate(Pauline)	Marik	4W_M_03
+alberta_in,24,63,5	duplicate(Pauline)	Satana	4_M_02
+yuno_in01,164,31,6	duplicate(Pauline)	Dimir	4_M_ORIENT01
+lhz_in02,275,23,5	duplicate(Pauline)	Nemil	4_M_02
+ein_in01,30,88,5	duplicate(Pauline)	Galan	4_M_02

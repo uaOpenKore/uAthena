@@ -3949,6 +3949,20 @@ BUILDIN_FUNC(delequip);
 BUILDIN_FUNC(npcskill);
 BUILDIN_FUNC(getargcount);
 BUILDIN_FUNC(round);
+// [rcmds2] the second batch (S. 2026-11-30, "do everything": the other backport files)
+BUILDIN_FUNC(questinfo);
+BUILDIN_FUNC(setunittitle);
+BUILDIN_FUNC(mesitemlink);
+BUILDIN_FUNC(sprintf);
+BUILDIN_FUNC(cloaknpc);
+BUILDIN_FUNC(setpcblock);
+BUILDIN_FUNC(getpcblock);
+BUILDIN_FUNC(explode);
+BUILDIN_FUNC(implode);
+BUILDIN_FUNC(clear);
+BUILDIN_FUNC(rentalcountitem);
+BUILDIN_FUNC(is_function);
+
 
 struct script_function buildin_func[] = {
 	// NPC interaction
@@ -4308,6 +4322,23 @@ struct script_function buildin_func[] = {
 	BUILDIN_DEF(delequip,"i?"),
 	BUILDIN_DEF(npcskill,"viii"),
 	BUILDIN_DEF(getargcount,""),
+	// [rcmds2] the second batch (S. 2026-11-30)
+	BUILDIN_DEF(questinfo,"*"),
+	BUILDIN_DEF(setunittitle,"*"),
+	BUILDIN_DEF(mesitemlink,"i??"),
+	BUILDIN_DEF(sprintf,"s*"),
+	BUILDIN_DEF2(cloaknpc,"cloakonnpc","*"),
+	BUILDIN_DEF2(cloaknpc,"cloakoffnpc","*"),
+	BUILDIN_DEF2(cloaknpc,"cloakonnpcself","*"),
+	BUILDIN_DEF2(cloaknpc,"cloakoffnpcself","*"),
+	BUILDIN_DEF(setpcblock,"*"),
+	BUILDIN_DEF(getpcblock,"*"),
+	BUILDIN_DEF(explode,"rss"),
+	BUILDIN_DEF(implode,"r?"),
+	BUILDIN_DEF(clear,""),
+	BUILDIN_DEF(rentalcountitem,"v?"),
+	BUILDIN_DEF(is_function,"s"),
+	BUILDIN_DEF2(progressbar,"progressbar_npc","*"),	// no cast-bar packet here either
 	{NULL,NULL,NULL},
 };
 
@@ -13760,5 +13791,159 @@ BUILDIN_FUNC(getargcount)
 		return 1;
 	}
 	script_pushint(st, conv_num(st, &(st->stack->stack_data[st->stack->defsp - 5])));
+	return 0;
+}
+
+
+/////////////////////////////////////////////////////////////////////
+// [rcmds2] The second batch of rAthena commands for the backport files (S. 2026-11-30, "do everything").
+// questinfo / setunittitle / cloak*npc* / setpcblock / clear draw or block things through packets the old
+// client lacks: here they do nothing (an NPC stays visible, a quest icon is not drawn).
+//
+BUILDIN_FUNC(questinfo) { return 0; }
+BUILDIN_FUNC(setunittitle) { return 0; }
+BUILDIN_FUNC(cloaknpc) { return 0; }
+BUILDIN_FUNC(setpcblock) { return 0; }
+BUILDIN_FUNC(getpcblock) { script_pushint(st, 0); return 0; }
+BUILDIN_FUNC(clear) { return 0; }
+
+/// mesitemlink(<item id>{,<brackets>{,"<name>"}}) -> "[Item Name]" (the old client has no item-link tag)
+BUILDIN_FUNC(mesitemlink)
+{
+	struct item_data *id = itemdb_exists(script_getnum(st,2));
+	int brackets = script_hasdata(st,3) ? script_getnum(st,3) : 1;
+	const char *name = script_hasdata(st,4) ? script_getstr(st,4) : (id ? id->jname : "Unknown Item");
+	char buf[ITEM_NAME_LENGTH + 64];
+	snprintf(buf, sizeof(buf), brackets ? "[%s]" : "%s", name);
+	script_pushstr(st, aStrdup(buf));
+	return 0;
+}
+
+/// sprintf("<format>",...) -> the format with %d %i %u %x %X %o %c %s %f %e %g %% filled in, C style
+BUILDIN_FUNC(sprintf)
+{
+	const char *fmt = script_getstr(st,2);
+	int arg = 3, cap = 256, len = 0;
+	char *out = (char*)aMalloc(cap);
+	while( *fmt ) {
+		char spec[32], piece[512];
+		int n = 0, w;
+		if( *fmt != '%' ) {
+			piece[0] = *fmt++; piece[1] = '\0';
+		} else if( fmt[1] == '%' ) {
+			strcpy(piece, "%"); fmt += 2;
+		} else {
+			spec[n++] = *fmt++;
+			while( *fmt && strchr("-+ #0123456789.", *fmt) && n < 28 )
+				spec[n++] = *fmt++;
+			if( !*fmt ) break;
+			spec[n++] = *fmt; spec[n] = '\0';
+			if( !script_hasdata(st,arg) )
+				piece[0] = '\0';
+			else if( strchr("dioxXuc", *fmt) )
+				snprintf(piece, sizeof(piece), spec, (int)script_getnum(st,arg));
+			else if( strchr("feEgG", *fmt) )
+				snprintf(piece, sizeof(piece), spec, (double)script_getnum(st,arg));
+			else if( *fmt == 's' )
+				snprintf(piece, sizeof(piece), spec, script_getstr(st,arg));
+			else
+				snprintf(piece, sizeof(piece), "%s", spec);
+			arg++; fmt++;
+		}
+		w = (int)strlen(piece);
+		if( len + w + 1 > cap ) {
+			while( len + w + 1 > cap ) cap *= 2;
+			out = (char*)aRealloc(out, cap);
+		}
+		memcpy(out + len, piece, w); len += w;
+	}
+	out[len] = '\0';
+	script_pushstr(st, out);
+	return 0;
+}
+
+/// explode(<array variable>,"<string>","<delimiter char>") -> the pieces into the array (from its index)
+BUILDIN_FUNC(explode)
+{
+	struct script_data *data = script_getdata(st,2);
+	const char *str = script_getstr(st,3), *delim = script_getstr(st,4);
+	char *name; int32 id, idx; TBL_PC *sd = NULL;
+	char piece[1024]; int n = 0;
+	if( !data_isreference(data) || !is_string_variable(reference_getname(data)) ) {
+		ShowError("script:explode: not a string array variable\n");
+		st->state = END;
+		return 1;
+	}
+	id = reference_getid(data); idx = reference_getindex(data); name = reference_getname(data);
+	if( not_server_variable(*name) && (sd = script_rid2sd(st)) == NULL )
+		return 1;
+	for( ;; str++ ) {
+		if( *str == '\0' || (*delim && *str == *delim) ) {
+			piece[n] = '\0';
+			if( idx < 128 ) set_reg(st, sd, reference_uid(id, idx), name, (void*)piece, reference_getref(data));
+			idx++; n = 0;
+			if( *str == '\0' ) break;
+		} else if( n < (int)sizeof(piece) - 1 )
+			piece[n++] = *str;
+	}
+	return 0;
+}
+
+/// implode(<string array>{,"<glue>"}) -> the elements joined
+BUILDIN_FUNC(implode)
+{
+	struct script_data *data = script_getdata(st,2);
+	const char *glue = script_hasdata(st,3) ? script_getstr(st,3) : "";
+	int32 id, start, end, i; int cap = 256, len = 0;
+	char *out;
+	if( !data_isreference(data) || !is_string_variable(reference_getname(data)) ) {
+		ShowError("script:implode: not a string array variable\n");
+		script_pushconststr(st, "");
+		return 1;
+	}
+	if( not_server_variable(*reference_getname(data)) && script_rid2sd(st) == NULL ) {
+		script_pushconststr(st, "");
+		return 1;
+	}
+	id = reference_getid(data); start = reference_getindex(data);
+	end = getarraysize(st, id, start, 1, reference_getref(data));
+	out = (char*)aMalloc(cap); out[0] = '\0';
+	for( i = start; i < end; i++ ) {
+		const char *v = (const char*)get_val2(st, reference_uid(id, i), reference_getref(data));
+		int a = (int)strlen(v ? v : ""), g = i > start ? (int)strlen(glue) : 0;
+		if( len + a + g + 1 > cap ) {
+			while( len + a + g + 1 > cap ) cap *= 2;
+			out = (char*)aRealloc(out, cap);
+		}
+		memcpy(out + len, glue, g); len += g;
+		memcpy(out + len, v ? v : "", a); len += a;
+		out[len] = '\0';
+	}
+	script_pushstr(st, out);
+	return 0;
+}
+
+/// rentalcountitem(<item id|"<name>">{,<account id>}) -> how many rental (timed) pieces of the item the player has
+BUILDIN_FUNC(rentalcountitem)
+{
+	TBL_PC *sd = script_rid2sd(st);
+	struct script_data *d = script_getdata(st,2);
+	struct item_data *id;
+	int i, count = 0;
+	if( sd == NULL ) { script_pushint(st, 0); return 0; }
+	get_val(st, d);
+	id = data_isstring(d) ? itemdb_searchname(conv_str(st, d)) : itemdb_exists(conv_num(st, d));
+	if( id != NULL )
+		for( i = 0; i < MAX_INVENTORY; i++ )
+			if( sd->status.inventory[i].nameid == id->nameid && sd->status.inventory[i].expire_time > 0 )
+				count += sd->status.inventory[i].amount;
+	script_pushint(st, count);
+	return 0;
+}
+
+/// is_function("<name>") -> 1 if a script function of that name exists
+BUILDIN_FUNC(is_function)
+{
+	script_pushint(st, strdb_get(userfunc_db, (unsigned char*)script_getstr(st,2)) != NULL);
 	return 0;
 }

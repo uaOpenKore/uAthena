@@ -116,227 +116,221 @@ cmd_fild07,57,275,5	script	Artifact Appraiser#pa0829_01	1_F_02,{
 }
 
 // Equipment Enchanter
-//[BACKPORT-UNRESOLVED:delequip,explode] cmd_fild07,60,275,3	script	Artifact Enhancer#pa0829_01	4_F_JOB_BLACKSMITH,{
-//[BACKPORT-UNRESOLVED:delequip,explode] 	if (!checkweight(1201,1) || (MaxWeight - Weight) < 1000) {
-//[BACKPORT-UNRESOLVED:delequip,explode] 		mes "You can't proceed with the conversation because you have a large quantity of items.";
-//[BACKPORT-UNRESOLVED:delequip,explode] 		mes "Please organize your items and try again.";
-//[BACKPORT-UNRESOLVED:delequip,explode] 		close;
-//[BACKPORT-UNRESOLVED:delequip,explode] 	}
-//[BACKPORT-UNRESOLVED:delequip,explode] 	disable_items;
-//[BACKPORT-UNRESOLVED:delequip,explode] 	set .@stone_id, 6905;
-//[BACKPORT-UNRESOLVED:delequip,explode] 	function equip_check;
-//[BACKPORT-UNRESOLVED:delequip,explode] 	mes "[ Artifact Enhancer ]";
-//[BACKPORT-UNRESOLVED:delequip,explode] 	mes "If you're looking to strengthen the equipment that you've obtained in the Infinite Space, you have come to the right place.";
-//[BACKPORT-UNRESOLVED:delequip,explode] 	mes "Do you have any " + getitemname(.@stone_id) + "?";
-//[BACKPORT-UNRESOLVED:delequip,explode] 	next;
-//[BACKPORT-UNRESOLVED:delequip,explode] 	switch (select("How do I enchant my equipment?:Enchant equipment.:Initialize equipment's enchant.")) {
-//[BACKPORT-UNRESOLVED:delequip,explode] 		case 1:
-//[BACKPORT-UNRESOLVED:delequip,explode] 			mes "[ Artifact Enhancer ]";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			mes "You'll be able to obtain " + getitemname(.@stone_id) + ", if you explore the space under the Paros Lighthouse.";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			next;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			mes "[ Artifact Enhancer ]";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			mes "For that material, I can reinforce the equipment that you got from the Infinite Space.";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			next;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			mes "[ Artifact Enhancer ]";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			mes "I can only enchant the 3rd and the 4th slot.";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			next;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			mes "[ Artifact Enhancer ]";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			mes "There is no chance of the equipment being destroyed during the enchanting process, but there's a high probability that it will be destroyed when initializing the enchants.";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			next;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			mes "[ Artifact Enhancer ]";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			mes "Then come visit me when you want to enchant the equipment.";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			break;
-//[BACKPORT-UNRESOLVED:delequip,explode] 
-//[BACKPORT-UNRESOLVED:delequip,explode] 		case 2:
-//[BACKPORT-UNRESOLVED:delequip,explode] 			set .@stone_id, 6905;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			set .@fee, 20;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			mes "[ Artifact Enhancer ]";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			mes "Please select the equipment that you want to enchant.";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			next;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			switch (select("Cancel:Weapon:Armor:Shoes:Garment:Helm")) {
-//[BACKPORT-UNRESOLVED:delequip,explode] 				case 1:
-//[BACKPORT-UNRESOLVED:delequip,explode] 					mes "[ Artifact Enhancer ]";
-//[BACKPORT-UNRESOLVED:delequip,explode] 					mes "Then come visit me when you want to enchant the equipment.";
-//[BACKPORT-UNRESOLVED:delequip,explode] 					close;
-//[BACKPORT-UNRESOLVED:delequip,explode] 
-//[BACKPORT-UNRESOLVED:delequip,explode] 				case 2:
-//[BACKPORT-UNRESOLVED:delequip,explode] 					set .@part, EQI_HAND_R;
-//[BACKPORT-UNRESOLVED:delequip,explode] 					break;
-//[BACKPORT-UNRESOLVED:delequip,explode] 
-//[BACKPORT-UNRESOLVED:delequip,explode] 				case 3:
-//[BACKPORT-UNRESOLVED:delequip,explode] 					set .@part, EQI_ARMOR;
-//[BACKPORT-UNRESOLVED:delequip,explode] 					break;
-//[BACKPORT-UNRESOLVED:delequip,explode] 
-//[BACKPORT-UNRESOLVED:delequip,explode] 				case 4:
-//[BACKPORT-UNRESOLVED:delequip,explode] 					set .@part, EQI_SHOES;
-//[BACKPORT-UNRESOLVED:delequip,explode] 					break;
-//[BACKPORT-UNRESOLVED:delequip,explode] 
-//[BACKPORT-UNRESOLVED:delequip,explode] 				case 5:
-//[BACKPORT-UNRESOLVED:delequip,explode] 					set .@part, EQI_GARMENT;
-//[BACKPORT-UNRESOLVED:delequip,explode] 					break;
-//[BACKPORT-UNRESOLVED:delequip,explode] 
-//[BACKPORT-UNRESOLVED:delequip,explode] 				case 6:
-//[BACKPORT-UNRESOLVED:delequip,explode] 					set .@part, EQI_HEAD_TOP;
-//[BACKPORT-UNRESOLVED:delequip,explode] 					break;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			}
-//[BACKPORT-UNRESOLVED:delequip,explode] 			set .@equip_id, getequipid(.@part);
-//[BACKPORT-UNRESOLVED:delequip,explode] 			set .@refine, getequiprefinerycnt(.@part);
-//[BACKPORT-UNRESOLVED:delequip,explode] 			equip_check(.@equip_id);
-//[BACKPORT-UNRESOLVED:delequip,explode] 			for (set .@i,0;.@i < 4;set .@i,.@i+1) {
-//[BACKPORT-UNRESOLVED:delequip,explode] 				set .@card[.@i], getequipcardid(.@part,.@i);
-//[BACKPORT-UNRESOLVED:delequip,explode] 				set .@check[.@i], getequipcardid(.@part,.@i);
-//[BACKPORT-UNRESOLVED:delequip,explode] 			}
-//[BACKPORT-UNRESOLVED:delequip,explode] 			if (.@card[2] > 0) {
-//[BACKPORT-UNRESOLVED:delequip,explode] 				mes "[ Artifact Enhancer ]";
-//[BACKPORT-UNRESOLVED:delequip,explode] 				mes "I can only enchant up to the third slot. Your equipment can't be further enchanted.";
-//[BACKPORT-UNRESOLVED:delequip,explode] 				close;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			}
-//[BACKPORT-UNRESOLVED:delequip,explode] 			switch (.@part) {
-//[BACKPORT-UNRESOLVED:delequip,explode] 				case EQI_HAND_R:
-//[BACKPORT-UNRESOLVED:delequip,explode] 					setarray .@enchant$,
-//[BACKPORT-UNRESOLVED:delequip,explode] 					"4700,4701:4710,4711:4720,4721",
-//[BACKPORT-UNRESOLVED:delequip,explode] 					"4811,4810,4809,4808,4820,4821,4822,4823:4815,4814,4813,4812,4826,4827,4828,4829:4832,4833,4834,4835,4836,4837,4838,4839";
-//[BACKPORT-UNRESOLVED:delequip,explode] 					break;
-//[BACKPORT-UNRESOLVED:delequip,explode] 
-//[BACKPORT-UNRESOLVED:delequip,explode] 				case EQI_ARMOR:
-//[BACKPORT-UNRESOLVED:delequip,explode] 				case EQI_SHOES:
-//[BACKPORT-UNRESOLVED:delequip,explode] 					setarray .@enchant$,
-//[BACKPORT-UNRESOLVED:delequip,explode] 					"4700,4701,4702,4703:4710,4711,4712,4713:4720,4721,4722,4723",
-//[BACKPORT-UNRESOLVED:delequip,explode] 					"4795,4796,4797:4870,4871,4800:4870,4871,4800";
-//[BACKPORT-UNRESOLVED:delequip,explode] 					break;
-//[BACKPORT-UNRESOLVED:delequip,explode] 
-//[BACKPORT-UNRESOLVED:delequip,explode] 				case EQI_GARMENT:
-//[BACKPORT-UNRESOLVED:delequip,explode] 				case EQI_HEAD_TOP:
-//[BACKPORT-UNRESOLVED:delequip,explode] 					setarray .@enchant$,
-//[BACKPORT-UNRESOLVED:delequip,explode] 					"4700,4701,4702,4703:4710,4711,4712,4713:4720,4721,4722,4723",
-//[BACKPORT-UNRESOLVED:delequip,explode] 					"4861,4862,4867,4868,4900:4861,4862,4867,4868,4900:4861,4862,4867,4868,4900";
-//[BACKPORT-UNRESOLVED:delequip,explode] 					break;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			}
-//[BACKPORT-UNRESOLVED:delequip,explode] 			set .@slot, (.@card[3] > 0 ? 2 : 3);
-//[BACKPORT-UNRESOLVED:delequip,explode] 			set .@index, (.@slot == 3 ? 0 : 1);
-//[BACKPORT-UNRESOLVED:delequip,explode] 			mes "[ Artifact Enhancer ]";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			mes "You can choose 3 types of enchant, and the enchant fee is " + .@fee + " " + getitemname(.@stone_id) + ".";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			mes "I'll make sure it gets enchanted without a problem.";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			next;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			set .@type, select("Quit:Physical:Magical:Range") - 2;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			mes "[ Artifact Enhancer ]";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			if (.@slot == 3)
-//[BACKPORT-UNRESOLVED:delequip,explode] 				mes "Okay, let's begin the first enchantment.";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			else
-//[BACKPORT-UNRESOLVED:delequip,explode] 				mes "Okay, let's proceed with the second enchantment.";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			next;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			if (select("I'll return later.:Please proceed.") == 1) {
-//[BACKPORT-UNRESOLVED:delequip,explode] 				mes "[ Artifact Enhancer ]";
-//[BACKPORT-UNRESOLVED:delequip,explode] 				mes "If you change your mind, just return to me.";
-//[BACKPORT-UNRESOLVED:delequip,explode] 				close;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			}
-//[BACKPORT-UNRESOLVED:delequip,explode] 			if (countitem(.@stone_id) < .@fee) {
-//[BACKPORT-UNRESOLVED:delequip,explode] 				mes "[ Artifact Enhancer ]";
-//[BACKPORT-UNRESOLVED:delequip,explode] 				mes "Hm. By the way, I don't think you were listening, you don't have enough " + getitemname(.@stone_id) + ".";
-//[BACKPORT-UNRESOLVED:delequip,explode] 				close;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			}
-			//[BACKPORT-GAP:explode] explode(.@T$,.@enchant$[.@index],":");
-			//[BACKPORT-GAP:explode] explode(.@TT$,.@T$[.@type],",");
-//[BACKPORT-UNRESOLVED:delequip,explode] 			set .@enchant, atoi(.@TT$[rand(getarraysize(.@TT$))]);
-//[BACKPORT-UNRESOLVED:delequip,explode] 			set .@card[.@slot], .@enchant;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			delitem .@stone_id,.@fee;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			if (callfunc("F_IsEquipIDHack", .@part, .@equip_id) || callfunc("F_IsEquipRefineHack", .@part, .@refine) || callfunc("F_IsEquipCardHack", .@part, .@check[0], .@check[1], .@check[2], .@check[3]))
-//[BACKPORT-UNRESOLVED:delequip,explode] 				close;
-			//[BACKPORT-GAP:delequip] delequip .@part;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			getitem2 .@equip_id,1,1,.@refine,0,.@card[0],.@card[1],.@card[2],.@card[3];
-//[BACKPORT-UNRESOLVED:delequip,explode] 			specialeffect2 EF_REPAIRWEAPON;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			mes "[ Artifact Enhancer ]";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			mes "Hm. It was well done. Check your equipment at once.";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			break;
-//[BACKPORT-UNRESOLVED:delequip,explode] 		
-//[BACKPORT-UNRESOLVED:delequip,explode] 		case 3:
-//[BACKPORT-UNRESOLVED:delequip,explode] 			set .@stone_id, 6905;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			set .@fee, 30;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			set .@break_chance, 30;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			mes "[ Artifact Enhancer ]";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			mes "Please select the equipment that you want to enchant.";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			next;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			switch (select("Cancel:Weapon:Armor:Shoes:Garment:Helm")) {
-//[BACKPORT-UNRESOLVED:delequip,explode] 				case 1:
-//[BACKPORT-UNRESOLVED:delequip,explode] 					mes "[ Artifact Enhancer ]";
-//[BACKPORT-UNRESOLVED:delequip,explode] 					mes "Then come visit me when you want to enchant the equipment.";
-//[BACKPORT-UNRESOLVED:delequip,explode] 					close;
-//[BACKPORT-UNRESOLVED:delequip,explode] 
-//[BACKPORT-UNRESOLVED:delequip,explode] 				case 2:
-//[BACKPORT-UNRESOLVED:delequip,explode] 					set .@part, EQI_HAND_R;
-//[BACKPORT-UNRESOLVED:delequip,explode] 					break;
-//[BACKPORT-UNRESOLVED:delequip,explode] 
-//[BACKPORT-UNRESOLVED:delequip,explode] 				case 3:
-//[BACKPORT-UNRESOLVED:delequip,explode] 					set .@part, EQI_ARMOR;
-//[BACKPORT-UNRESOLVED:delequip,explode] 					break;
-//[BACKPORT-UNRESOLVED:delequip,explode] 
-//[BACKPORT-UNRESOLVED:delequip,explode] 				case 4:
-//[BACKPORT-UNRESOLVED:delequip,explode] 					set .@part, EQI_SHOES;
-//[BACKPORT-UNRESOLVED:delequip,explode] 					break;
-//[BACKPORT-UNRESOLVED:delequip,explode] 
-//[BACKPORT-UNRESOLVED:delequip,explode] 				case 5:
-//[BACKPORT-UNRESOLVED:delequip,explode] 					set .@part, EQI_GARMENT;
-//[BACKPORT-UNRESOLVED:delequip,explode] 					break;
-//[BACKPORT-UNRESOLVED:delequip,explode] 
-//[BACKPORT-UNRESOLVED:delequip,explode] 				case 6:
-//[BACKPORT-UNRESOLVED:delequip,explode] 					set .@part, EQI_HEAD_TOP;
-//[BACKPORT-UNRESOLVED:delequip,explode] 					break;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			}
-//[BACKPORT-UNRESOLVED:delequip,explode] 			set .@equip_id, getequipid(.@part);
-//[BACKPORT-UNRESOLVED:delequip,explode] 			set .@refine, getequiprefinerycnt(.@part);
-//[BACKPORT-UNRESOLVED:delequip,explode] 			equip_check(.@equip_id);
-//[BACKPORT-UNRESOLVED:delequip,explode] 			for (set .@i,0; .@i < 4; set .@i,.@i+1) {
-//[BACKPORT-UNRESOLVED:delequip,explode] 				set .@card[.@i], getequipcardid(.@part,.@i);
-//[BACKPORT-UNRESOLVED:delequip,explode] 				set .@check[.@i], .@card[.@i];
-//[BACKPORT-UNRESOLVED:delequip,explode] 			}
-//[BACKPORT-UNRESOLVED:delequip,explode] 			if (.@card[3] == 0) {
-//[BACKPORT-UNRESOLVED:delequip,explode] 				mes "[ Artifact Enhancer ]";
-//[BACKPORT-UNRESOLVED:delequip,explode] 				mes "Your equipment doesn't have any enchant on it.";
-//[BACKPORT-UNRESOLVED:delequip,explode] 				close;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			}
-//[BACKPORT-UNRESOLVED:delequip,explode] 			mes "[ Artifact Enhancer ]";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			mes "There is a chance that your infinite space equipment will be destroyed on the initializion process. Are you still willing to proceed?";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			next;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			if (select("Quit:Proceed") == 1) {
-//[BACKPORT-UNRESOLVED:delequip,explode] 				mes "[ Artifact Enhancer ]";
-//[BACKPORT-UNRESOLVED:delequip,explode] 				mes "If you change your mind, just return to me.";
-//[BACKPORT-UNRESOLVED:delequip,explode] 				close;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			}
-//[BACKPORT-UNRESOLVED:delequip,explode] 			if (countitem(.@stone_id) < .@fee) {
-//[BACKPORT-UNRESOLVED:delequip,explode] 				mes "[ Artifact Enhancer ]";
-//[BACKPORT-UNRESOLVED:delequip,explode] 				mes "Hm. By the way, I don't think you were listening, you don't have enough " + getitemname(.@stone_id) + ".";
-//[BACKPORT-UNRESOLVED:delequip,explode] 				close;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			}
-//[BACKPORT-UNRESOLVED:delequip,explode] 			delitem .@stone_id,.@fee;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			if (callfunc("F_IsEquipIDHack", .@part, .@equip_id) || callfunc("F_IsEquipRefineHack", .@part, .@refine) || callfunc("F_IsEquipCardHack", .@part, .@check[0], .@check[1], .@check[2], .@check[3]))
-//[BACKPORT-UNRESOLVED:delequip,explode] 				close;
-			//[BACKPORT-GAP:delequip] delequip .@part;
-//[BACKPORT-UNRESOLVED:delequip,explode] 			if (rand(1,100) > .@chance) {
-//[BACKPORT-UNRESOLVED:delequip,explode] 				getitem2 .@equip_id,1,1,.@refine,0,.@card[0],.@card[1],0,0;
-//[BACKPORT-UNRESOLVED:delequip,explode] 				specialeffect2 EF_REPAIRWEAPON;
-//[BACKPORT-UNRESOLVED:delequip,explode] 				mes "[ Artifact Enhancer ]";
-//[BACKPORT-UNRESOLVED:delequip,explode] 				mes "Hm. It was well done. Check your equipment at once.";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			} else {
-//[BACKPORT-UNRESOLVED:delequip,explode] 				specialeffect2 EF_REFINEFAIL;
-//[BACKPORT-UNRESOLVED:delequip,explode] 				mes "[ Artifact Enhancer ]";
-//[BACKPORT-UNRESOLVED:delequip,explode] 				mes "Well, I did warn you. You aren't lucky, eh?";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			}
-//[BACKPORT-UNRESOLVED:delequip,explode] 			break;
-//[BACKPORT-UNRESOLVED:delequip,explode] 	}
-//[BACKPORT-UNRESOLVED:delequip,explode] 	close;
-//[BACKPORT-UNRESOLVED:delequip,explode] 
-//[BACKPORT-UNRESOLVED:delequip,explode] 	function	equip_check	{
-//[BACKPORT-UNRESOLVED:delequip,explode] 		setarray .@equip_id,1994,1938,13323,13126,28703,2024,16038,21014,28105,18128,15141,22075,20779,19033;
-//[BACKPORT-UNRESOLVED:delequip,explode] 		if (!getarg(0)) {
-//[BACKPORT-UNRESOLVED:delequip,explode] 			mes "[ Artifact Enhancer ]";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			mes "Did you take off your equipment?";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			close;
-//[BACKPORT-UNRESOLVED:delequip,explode] 		}
-//[BACKPORT-UNRESOLVED:delequip,explode] 		if (-1 == -1) {
-//[BACKPORT-UNRESOLVED:delequip,explode] 			mes "[ Artifact Enhancer ]";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			mes "This equipment is not suitable for enchanting. Don't forget that only the infinite equipment series can be enchanted.";
-//[BACKPORT-UNRESOLVED:delequip,explode] 			close;
-//[BACKPORT-UNRESOLVED:delequip,explode] 		}
-//[BACKPORT-UNRESOLVED:delequip,explode] 		return;
-//[BACKPORT-UNRESOLVED:delequip,explode] 	}
-//[BACKPORT-UNRESOLVED:delequip,explode] }
+cmd_fild07,60,275,3	script	Artifact Enhancer#pa0829_01	4_F_JOB_BLACKSMITH,{
+	if (!checkweight(1201,1) || (MaxWeight - Weight) < 1000) {
+		mes "You can't proceed with the conversation because you have a large quantity of items.";
+		mes "Please organize your items and try again.";
+		close;
+	}
+	disable_items;
+	set .@stone_id, 6905;
+	function equip_check;
+	mes "[ Artifact Enhancer ]";
+	mes "If you're looking to strengthen the equipment that you've obtained in the Infinite Space, you have come to the right place.";
+	mes "Do you have any " + getitemname(.@stone_id) + "?";
+	next;
+	switch (select("How do I enchant my equipment?:Enchant equipment.:Initialize equipment's enchant.")) {
+		case 1:
+			mes "[ Artifact Enhancer ]";
+			mes "You'll be able to obtain " + getitemname(.@stone_id) + ", if you explore the space under the Paros Lighthouse.";
+			next;
+			mes "[ Artifact Enhancer ]";
+			mes "For that material, I can reinforce the equipment that you got from the Infinite Space.";
+			next;
+			mes "[ Artifact Enhancer ]";
+			mes "I can only enchant the 3rd and the 4th slot.";
+			next;
+			mes "[ Artifact Enhancer ]";
+			mes "There is no chance of the equipment being destroyed during the enchanting process, but there's a high probability that it will be destroyed when initializing the enchants.";
+			next;
+			mes "[ Artifact Enhancer ]";
+			mes "Then come visit me when you want to enchant the equipment.";
+			break;
+
+		case 2:
+			set .@stone_id, 6905;
+			set .@fee, 20;
+			mes "[ Artifact Enhancer ]";
+			mes "Please select the equipment that you want to enchant.";
+			next;
+			switch (select("Cancel:Weapon:Armor:Shoes:Garment:Helm")) {
+				case 1:
+					mes "[ Artifact Enhancer ]";
+					mes "Then come visit me when you want to enchant the equipment.";
+					close;
+
+				case 2:
+					set .@part, EQI_HAND_R;
+					break;
+
+				case 3:
+					set .@part, EQI_ARMOR;
+					break;
+
+				case 4:
+					set .@part, EQI_SHOES;
+					break;
+
+				case 5:
+					set .@part, EQI_GARMENT;
+					break;
+
+				case 6:
+					set .@part, EQI_HEAD_TOP;
+					break;
+			}
+			set .@equip_id, getequipid(.@part);
+			set .@refine, getequiprefinerycnt(.@part);
+			equip_check(.@equip_id);
+			for (set .@i,0;.@i < 4;set .@i,.@i+1) {
+				set .@card[.@i], getequipcardid(.@part,.@i);
+				set .@check[.@i], getequipcardid(.@part,.@i);
+			}
+			if (.@card[2] > 0) {
+				mes "[ Artifact Enhancer ]";
+				mes "I can only enchant up to the third slot. Your equipment can't be further enchanted.";
+				close;
+			}
+			switch (.@part) {
+				case EQI_HAND_R:
+					setarray .@enchant$, "4700,4701:4710,4711:4720,4721", "4811,4810,4809,4808,4820,4821,4822,4823:4815,4814,4813,4812,4826,4827,4828,4829:4832,4833,4834,4835,4836,4837,4838,4839";
+					break;
+
+				case EQI_ARMOR:
+				case EQI_SHOES:
+					setarray .@enchant$, "4700,4701,4702,4703:4710,4711,4712,4713:4720,4721,4722,4723", "4795,4796,4797:4870,4871,4800:4870,4871,4800";
+					break;
+
+				case EQI_GARMENT:
+				case EQI_HEAD_TOP:
+					setarray .@enchant$, "4700,4701,4702,4703:4710,4711,4712,4713:4720,4721,4722,4723", "4861,4862,4867,4868,4900:4861,4862,4867,4868,4900:4861,4862,4867,4868,4900";
+					break;
+			}
+			set .@slot, (.@card[3] > 0 ? 2 : 3);
+			set .@index, (.@slot == 3 ? 0 : 1);
+			mes "[ Artifact Enhancer ]";
+			mes "You can choose 3 types of enchant, and the enchant fee is " + .@fee + " " + getitemname(.@stone_id) + ".";
+			mes "I'll make sure it gets enchanted without a problem.";
+			next;
+			set .@type, select("Quit:Physical:Magical:Range") - 2;
+			mes "[ Artifact Enhancer ]";
+			if (.@slot == 3)
+				mes "Okay, let's begin the first enchantment.";
+			else
+				mes "Okay, let's proceed with the second enchantment.";
+			next;
+			if (select("I'll return later.:Please proceed.") == 1) {
+				mes "[ Artifact Enhancer ]";
+				mes "If you change your mind, just return to me.";
+				close;
+			}
+			if (countitem(.@stone_id) < .@fee) {
+				mes "[ Artifact Enhancer ]";
+				mes "Hm. By the way, I don't think you were listening, you don't have enough " + getitemname(.@stone_id) + ".";
+				close;
+			}
+			explode(.@T$,.@enchant$[.@index],":");
+			explode(.@TT$,.@T$[.@type],",");
+			set .@enchant, atoi(.@TT$[rand(getarraysize(.@TT$))]);
+			set .@card[.@slot], .@enchant;
+			delitem .@stone_id,.@fee;
+			if (callfunc("F_IsEquipIDHack", .@part, .@equip_id) || callfunc("F_IsEquipRefineHack", .@part, .@refine) || callfunc("F_IsEquipCardHack", .@part, .@check[0], .@check[1], .@check[2], .@check[3]))
+				close;
+			delequip .@part;
+			getitem2 .@equip_id,1,1,.@refine,0,.@card[0],.@card[1],.@card[2],.@card[3];
+			specialeffect2 EF_REPAIRWEAPON;
+			mes "[ Artifact Enhancer ]";
+			mes "Hm. It was well done. Check your equipment at once.";
+			break;
+		
+		case 3:
+			set .@stone_id, 6905;
+			set .@fee, 30;
+			set .@break_chance, 30;
+			mes "[ Artifact Enhancer ]";
+			mes "Please select the equipment that you want to enchant.";
+			next;
+			switch (select("Cancel:Weapon:Armor:Shoes:Garment:Helm")) {
+				case 1:
+					mes "[ Artifact Enhancer ]";
+					mes "Then come visit me when you want to enchant the equipment.";
+					close;
+
+				case 2:
+					set .@part, EQI_HAND_R;
+					break;
+
+				case 3:
+					set .@part, EQI_ARMOR;
+					break;
+
+				case 4:
+					set .@part, EQI_SHOES;
+					break;
+
+				case 5:
+					set .@part, EQI_GARMENT;
+					break;
+
+				case 6:
+					set .@part, EQI_HEAD_TOP;
+					break;
+			}
+			set .@equip_id, getequipid(.@part);
+			set .@refine, getequiprefinerycnt(.@part);
+			equip_check(.@equip_id);
+			for (set .@i,0; .@i < 4; set .@i,.@i+1) {
+				set .@card[.@i], getequipcardid(.@part,.@i);
+				set .@check[.@i], .@card[.@i];
+			}
+			if (.@card[3] == 0) {
+				mes "[ Artifact Enhancer ]";
+				mes "Your equipment doesn't have any enchant on it.";
+				close;
+			}
+			mes "[ Artifact Enhancer ]";
+			mes "There is a chance that your infinite space equipment will be destroyed on the initializion process. Are you still willing to proceed?";
+			next;
+			if (select("Quit:Proceed") == 1) {
+				mes "[ Artifact Enhancer ]";
+				mes "If you change your mind, just return to me.";
+				close;
+			}
+			if (countitem(.@stone_id) < .@fee) {
+				mes "[ Artifact Enhancer ]";
+				mes "Hm. By the way, I don't think you were listening, you don't have enough " + getitemname(.@stone_id) + ".";
+				close;
+			}
+			delitem .@stone_id,.@fee;
+			if (callfunc("F_IsEquipIDHack", .@part, .@equip_id) || callfunc("F_IsEquipRefineHack", .@part, .@refine) || callfunc("F_IsEquipCardHack", .@part, .@check[0], .@check[1], .@check[2], .@check[3]))
+				close;
+			delequip .@part;
+			if (rand(1,100) > .@chance) {
+				getitem2 .@equip_id,1,1,.@refine,0,.@card[0],.@card[1],0,0;
+				specialeffect2 EF_REPAIRWEAPON;
+				mes "[ Artifact Enhancer ]";
+				mes "Hm. It was well done. Check your equipment at once.";
+			} else {
+				specialeffect2 EF_REFINEFAIL;
+				mes "[ Artifact Enhancer ]";
+				mes "Well, I did warn you. You aren't lucky, eh?";
+			}
+			break;
+	}
+	close;
+
+	function	equip_check	{
+		setarray .@equip_id,1994,1938,13323,13126,28703,2024,16038,21014,28105,18128,15141,22075,20779,19033;
+		if (!getarg(0)) {
+			mes "[ Artifact Enhancer ]";
+			mes "Did you take off your equipment?";
+			close;
+		}
+		if (-1 == -1) {
+			mes "[ Artifact Enhancer ]";
+			mes "This equipment is not suitable for enchanting. Don't forget that only the infinite equipment series can be enchanted.";
+			close;
+		}
+		return;
+	}
+}

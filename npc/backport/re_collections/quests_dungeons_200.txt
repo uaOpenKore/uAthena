@@ -351,17 +351,17 @@
 //[BACKPORT-BOUNDARY:pub_cat] 	end;
 //[BACKPORT-BOUNDARY:pub_cat] 
 //[BACKPORT-BOUNDARY:pub_cat] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(16524,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(16526,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(16528) == 2" );
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(16524,HUNTING) == 2" );
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(16526,HUNTING) == 2" );
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(16528) == 2" );
 //[BACKPORT-BOUNDARY:pub_cat] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16523,PLAYTIME) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16525,PLAYTIME) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16527,PLAYTIME) == 2" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16523,PLAYTIME) == 2" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16525,PLAYTIME) == 2" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16527,PLAYTIME) == 2" );
 //[BACKPORT-BOUNDARY:pub_cat] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 200 && (checkquest(16524,HUNTING) == -1 && checkquest(16523,PLAYTIME) == -1)" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 200 && (checkquest(16526,HUNTING) == -1 && checkquest(16525,PLAYTIME) == -1)" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 200 && (isbegin_quest(16528) == 0 && checkquest(16527,PLAYTIME) == -1)" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 200 && (checkquest(16524,HUNTING) == -1 && checkquest(16523,PLAYTIME) == -1)" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 200 && (checkquest(16526,HUNTING) == -1 && checkquest(16525,PLAYTIME) == -1)" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 200 && (isbegin_quest(16528) == 0 && checkquest(16527,PLAYTIME) == -1)" );
 //[BACKPORT-BOUNDARY:pub_cat] 	end;
 //[BACKPORT-BOUNDARY:pub_cat] }
 
@@ -441,7 +441,7 @@
 //[BACKPORT-BOUNDARY:sp_rudus3] 	end;
 //[BACKPORT-BOUNDARY:sp_rudus3] 
 //[BACKPORT-BOUNDARY:sp_rudus3] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(16521) == 1" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(16521) == 1" );
 //[BACKPORT-BOUNDARY:sp_rudus3] 	end;
 //[BACKPORT-BOUNDARY:sp_rudus3] }
 
@@ -482,714 +482,714 @@
 //[BACKPORT-BOUNDARY:sp_rudus4] 	close;
 //[BACKPORT-BOUNDARY:sp_rudus4] 
 //[BACKPORT-BOUNDARY:sp_rudus4] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(16528) == 1" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(16528) == 1" );
 //[BACKPORT-BOUNDARY:sp_rudus4] 	end;
 //[BACKPORT-BOUNDARY:sp_rudus4] }
 
 
 // nif_dun
-//[BACKPORT-UNRESOLVED:questinfo] moc_para01,14,19,7	script	Old scholar#lv200	2_M_SAGE_OLD,{
-//[BACKPORT-UNRESOLVED:questinfo] 	if (BaseLevel < 200) {
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Old scholar]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "I would like to do more research, but if my life is really in danger...";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Old scholar]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "I have no choice but to hire a strong and sincere adventurer. Hmm...";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Old scholar]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "I think level 200 would be enough... It's easy to say, but that is not the type of person who can be easily found.";
-//[BACKPORT-UNRESOLVED:questinfo] 		close;
-//[BACKPORT-UNRESOLVED:questinfo] 	}
-//[BACKPORT-UNRESOLVED:questinfo] 	switch( 0 ) {
-//[BACKPORT-UNRESOLVED:questinfo] 	case 0:
-//[BACKPORT-UNRESOLVED:questinfo] 		if (0 == 0) {
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Old scholar]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Oh, oh my, my gosh. The strong and sincere adventurer I've been looking for has appeared here.";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Would you like to help me with my research?";
-//[BACKPORT-UNRESOLVED:questinfo] 			next;
-//[BACKPORT-UNRESOLVED:questinfo] 			set .@s, select( "Listen to the request", "Suspicious..." );
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Old scholar]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Even if I look at you with my eyes I recognize your skills at a glance, please do something...!";
-//[BACKPORT-UNRESOLVED:questinfo] 			if (.@s == 2)
-//[BACKPORT-UNRESOLVED:questinfo] 				close;
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "...?";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "What? Will you help me?";
-//[BACKPORT-UNRESOLVED:questinfo] 			next;
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Old scholar]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "No, that's it... Everyone refused, so the hanging words got stuck in my mouth.";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Thank you for your cooperation.";
-//[BACKPORT-UNRESOLVED:questinfo] 			next;
-//[BACKPORT-UNRESOLVED:questinfo] 			select( "You're still cooperating..." );
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Old scholar]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Come on, that's it. Of course someone as talented as you can go to Niflheim.";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Of course I don't have many days left and it's not the right time for me to go and I can't come back in time.";
-//[BACKPORT-UNRESOLVED:questinfo] 			next;
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Old scholar]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "According to recent sources... Deep in the darkness of Niflheim, the dead hold a banquet,";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "in a form we cannot imagine.";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "But there is nowhere to hear more about it.";
-//[BACKPORT-UNRESOLVED:questinfo] 			next;
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Old scholar]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "You'll find out soon anyway, but I'm curious now.";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Can you take a look? I'll give you plenty of examples.";
-//[BACKPORT-UNRESOLVED:questinfo] 			next;
-//[BACKPORT-UNRESOLVED:questinfo] 			if (select( "That's enough. Can I come back?", "What if I can't come back?" ) == 2) {
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Old scholar]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "You wouldn't even think that you wouldn't be able to come back at your level...";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "If you're still that careful, okay. Come back when you're ready.";
-//[BACKPORT-UNRESOLVED:questinfo] 				close;
-//[BACKPORT-UNRESOLVED:questinfo] 			}
-//[BACKPORT-UNRESOLVED:questinfo] 			setquest 8639;
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Garim Springfield]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Thank you. Turns out I forgot to introduce myself.";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "My name is Garim Springfield.";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "I worked at Sage Castle for a long time... Now that I'm retired, I want to spend some leisure time here and also put in requests...";
-//[BACKPORT-UNRESOLVED:questinfo] 			next;
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[" + strcharinfo(0) + "]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Relax...";
-//[BACKPORT-UNRESOLVED:questinfo] 			next;
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Garim Springfield]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Okay. It's worth it.";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Grant an idle old man a wish.";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Then I'll wait for the good news.";
-//[BACKPORT-UNRESOLVED:questinfo] 			close;
-//[BACKPORT-UNRESOLVED:questinfo] 		}
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Garim Springfield]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "What are you doing? Go fast.";
-//[BACKPORT-UNRESOLVED:questinfo] 		close;
-//[BACKPORT-UNRESOLVED:questinfo] 	case 1:
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Garim Springfield]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Huh? Did you really visit the banquet hall deep in Niflheim?";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "You came back alive?";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Okay then, tell me your story.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Garim Springfield]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Hmm hmm... I see!";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "I am prepared like this, so I won't be afraid if I go later!";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Garim Springfield]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "The research will last forever...!";
-//[BACKPORT-UNRESOLVED:questinfo] 		completequest 8640;
-//[BACKPORT-UNRESOLVED:questinfo] 		close;
-//[BACKPORT-UNRESOLVED:questinfo] 	case 2:
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Garim Springfield]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "I felt like I could do research even after dying, so I felt better.";
-//[BACKPORT-UNRESOLVED:questinfo] 		close;
-//[BACKPORT-UNRESOLVED:questinfo] 	}
-//[BACKPORT-UNRESOLVED:questinfo] 	end;
-//[BACKPORT-UNRESOLVED:questinfo] 
-//[BACKPORT-UNRESOLVED:questinfo] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "BaseLevel >= 200 && isbegin_quest(8639) == 0 && isbegin_quest(8640) == 0" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(8640) == 1" );
-//[BACKPORT-UNRESOLVED:questinfo] 	end;
-//[BACKPORT-UNRESOLVED:questinfo] }
+moc_para01,14,19,7	script	Old scholar#lv200	2_M_SAGE_OLD,{
+	if (BaseLevel < 200) {
+		mes "[Old scholar]";
+		mes "I would like to do more research, but if my life is really in danger...";
+		next;
+		mes "[Old scholar]";
+		mes "I have no choice but to hire a strong and sincere adventurer. Hmm...";
+		next;
+		mes "[Old scholar]";
+		mes "I think level 200 would be enough... It's easy to say, but that is not the type of person who can be easily found.";
+		close;
+	}
+	switch( 0 ) {
+	case 0:
+		if (0 == 0) {
+			mes "[Old scholar]";
+			mes "Oh, oh my, my gosh. The strong and sincere adventurer I've been looking for has appeared here.";
+			mes "Would you like to help me with my research?";
+			next;
+			set .@s, select( "Listen to the request", "Suspicious..." );
+			mes "[Old scholar]";
+			mes "Even if I look at you with my eyes I recognize your skills at a glance, please do something...!";
+			if (.@s == 2)
+				close;
+			mes "...?";
+			mes "What? Will you help me?";
+			next;
+			mes "[Old scholar]";
+			mes "No, that's it... Everyone refused, so the hanging words got stuck in my mouth.";
+			mes "Thank you for your cooperation.";
+			next;
+			select( "You're still cooperating..." );
+			mes "[Old scholar]";
+			mes "Come on, that's it. Of course someone as talented as you can go to Niflheim.";
+			mes "Of course I don't have many days left and it's not the right time for me to go and I can't come back in time.";
+			next;
+			mes "[Old scholar]";
+			mes "According to recent sources... Deep in the darkness of Niflheim, the dead hold a banquet,";
+			mes "in a form we cannot imagine.";
+			mes "But there is nowhere to hear more about it.";
+			next;
+			mes "[Old scholar]";
+			mes "You'll find out soon anyway, but I'm curious now.";
+			mes "Can you take a look? I'll give you plenty of examples.";
+			next;
+			if (select( "That's enough. Can I come back?", "What if I can't come back?" ) == 2) {
+				mes "[Old scholar]";
+				mes "You wouldn't even think that you wouldn't be able to come back at your level...";
+				mes "If you're still that careful, okay. Come back when you're ready.";
+				close;
+			}
+			setquest 8639;
+			mes "[Garim Springfield]";
+			mes "Thank you. Turns out I forgot to introduce myself.";
+			mes "My name is Garim Springfield.";
+			mes "I worked at Sage Castle for a long time... Now that I'm retired, I want to spend some leisure time here and also put in requests...";
+			next;
+			mes "[" + strcharinfo(0) + "]";
+			mes "Relax...";
+			next;
+			mes "[Garim Springfield]";
+			mes "Okay. It's worth it.";
+			mes "Grant an idle old man a wish.";
+			mes "Then I'll wait for the good news.";
+			close;
+		}
+		mes "[Garim Springfield]";
+		mes "What are you doing? Go fast.";
+		close;
+	case 1:
+		mes "[Garim Springfield]";
+		mes "Huh? Did you really visit the banquet hall deep in Niflheim?";
+		mes "You came back alive?";
+		mes "Okay then, tell me your story.";
+		next;
+		mes "[Garim Springfield]";
+		mes "Hmm hmm... I see!";
+		mes "I am prepared like this, so I won't be afraid if I go later!";
+		next;
+		mes "[Garim Springfield]";
+		mes "The research will last forever...!";
+		completequest 8640;
+		close;
+	case 2:
+		mes "[Garim Springfield]";
+		mes "I felt like I could do research even after dying, so I felt better.";
+		close;
+	}
+	end;
 
-//[BACKPORT-UNRESOLVED:questinfo] niflheim,164,102,3	script	Tired looking dead#lv20	4_F_NFDEADMGCIAN,{
-//[BACKPORT-UNRESOLVED:questinfo] 	switch( 0 ) {
-//[BACKPORT-UNRESOLVED:questinfo] 	case 0:
-//[BACKPORT-UNRESOLVED:questinfo] 		switch( 0 ) {
-//[BACKPORT-UNRESOLVED:questinfo] 		case 0:
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Tired looking dead]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Ha-am...";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "I can't sleep";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "What's the fuss that you can't sleep even after you're dead?";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Let's get some sleep...";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "I'm going to die because of the noise.";
-//[BACKPORT-UNRESOLVED:questinfo] 			close;
-//[BACKPORT-UNRESOLVED:questinfo] 		case 1:
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Tired looking dead]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Ha-am...";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Huh? What? I don't deal with peddlers.";
-//[BACKPORT-UNRESOLVED:questinfo] 			next;
-//[BACKPORT-UNRESOLVED:questinfo] 			if (select( "You have a bad complexion", "Go back quietly" ) == 2) {
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Tired looking dead]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "Oh, I did mean to ask you if you had sleeping pills... But I'm dead... You won't hear me... Hmm.";
-//[BACKPORT-UNRESOLVED:questinfo] 				close;
-//[BACKPORT-UNRESOLVED:questinfo] 			}
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Tired looking dead]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Uh, how did you know?";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "My complexion must look real bad...";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Do you have a sleeping pill?";
-//[BACKPORT-UNRESOLVED:questinfo] 			next;
-//[BACKPORT-UNRESOLVED:questinfo] 			select("I'm not a junkie" );
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Tired looking dead]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Ah... I'm sorry. I misunderstood. All the people who have come this far were weird kids or people who sold drugs, so I kicked them out.";
-//[BACKPORT-UNRESOLVED:questinfo] 			next;
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Tired looking dead]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "By the way... how did you know that I am tired? Does my complexion look that bad?";
-//[BACKPORT-UNRESOLVED:questinfo] 			next;
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Tired looking dead]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Actually, I've been dead for a while, but I've only recently come to Niflheim. So I decided to sleep here in this house...";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "I can't sleep at night because it's so noisy next door.";
-//[BACKPORT-UNRESOLVED:questinfo] 			next;
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Tired looking dead]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "No, it's the pain of not being able to sleep because the next door is noisy even though I'm already dead..";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Oh, not next door. They all ran away.";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "There's a reason why it is so cheap...";
-//[BACKPORT-UNRESOLVED:questinfo] 			next;
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Tired looking dead]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Yes, <NAVI>[there]<INFO>niflheim,148,124,0,101,0</INFO></NAVI>";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "The crazy villagers over there... they have a banquet every day.";
-//[BACKPORT-UNRESOLVED:questinfo] 			next;
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Tired looking dead]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "I'm in there every day, every day!!";
-//[BACKPORT-UNRESOLVED:questinfo] 			next;
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Tired looking dead]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Ha... I know, even if it's every day, there's a set time.";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "By the way... If you were a drinker, who would have gone home on time, while you were alive, would you do that even in death?";
-//[BACKPORT-UNRESOLVED:questinfo] 			next;
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Tired looking dead]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "I'm... dead, so I just want to sleep peacefully...";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "I hope they return to their senses after the banquet is over.";
-//[BACKPORT-UNRESOLVED:questinfo] 			next;
-//[BACKPORT-UNRESOLVED:questinfo] 			select( "Banquet is..." );
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Tired looking dead]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Yeah... you look pretty strong and there's alcohol... they are dead, so it's magic.";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "If you can silence those who are drunk with magical powers all night long, I will reward you.";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Yes, of course every day.";
-//[BACKPORT-UNRESOLVED:questinfo] 			next;
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "I am Milla. I am now a resident of Niflheim.";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Please help me sleep, my dear.";
-//[BACKPORT-UNRESOLVED:questinfo] 			erasequest 8639;
-//[BACKPORT-UNRESOLVED:questinfo] 			setquest 8640;
-//[BACKPORT-UNRESOLVED:questinfo] 			close;
-//[BACKPORT-UNRESOLVED:questinfo] 		case 2:
-//[BACKPORT-UNRESOLVED:questinfo] 			end;
-//[BACKPORT-UNRESOLVED:questinfo] 		}
-//[BACKPORT-UNRESOLVED:questinfo] 		end;
-//[BACKPORT-UNRESOLVED:questinfo] 	case 1:
-//[BACKPORT-UNRESOLVED:questinfo] 	case 2:
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Yes, thank you for coming back.";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Ha-am...";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "For me and my neighbors... for a good night's sleep.";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		if (select( "Listen to the request.", "Reject." ) == 2) {
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "You can't do this if you're busy...";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Ah, after all, the living do not hear that sound. This is my agony only known to the dead...";
-//[BACKPORT-UNRESOLVED:questinfo] 			npctalk "Another Dead: Noisy! Get some sleep!", "#lv200althema", bc_self;
-//[BACKPORT-UNRESOLVED:questinfo] 			npctalk "Another Dead: He really can't sleep!", "#lv200althema2", bc_self;
-//[BACKPORT-UNRESOLVED:questinfo] 			close;
-//[BACKPORT-UNRESOLVED:questinfo] 		}
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "Beloved living, thank you for your mercy.";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "It's a luxurious facility with a banquet hall and an Opera House, but each one is a little different.";
-//[BACKPORT-UNRESOLVED:questinfo] 		mes "I'll ask for that kind of skill based on your kindness...";
-//[BACKPORT-UNRESOLVED:questinfo] 		next;
-//[BACKPORT-UNRESOLVED:questinfo] 		switch( select( "He looks cute", "That's not an instrument", "Playing the piano", "Guys with messy hair", "The ones with dolls", "Wake them up", "Stop" ) ) {
-//[BACKPORT-UNRESOLVED:questinfo] 		case 1:
-//[BACKPORT-UNRESOLVED:questinfo] 			switch( checkquest(8642,PLAYTIME) ) {
-//[BACKPORT-UNRESOLVED:questinfo] 			case -1:
-//[BACKPORT-UNRESOLVED:questinfo] 				break;
-//[BACKPORT-UNRESOLVED:questinfo] 			case 0:
-//[BACKPORT-UNRESOLVED:questinfo] 			case 1:
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "I think they've had enough today.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "I hope you can help me tomorrow if you have time.";
-//[BACKPORT-UNRESOLVED:questinfo] 				close;
-//[BACKPORT-UNRESOLVED:questinfo] 			case 2:
-//[BACKPORT-UNRESOLVED:questinfo] 				erasequest 8642;
-//[BACKPORT-UNRESOLVED:questinfo] 				break;
-//[BACKPORT-UNRESOLVED:questinfo] 			}
-//[BACKPORT-UNRESOLVED:questinfo] 			switch( checkquest(8641,HUNTING) ) {
-//[BACKPORT-UNRESOLVED:questinfo] 			case -1:
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "They look cute... but they're terribly noisy.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "^0000FF" + getmonsterinfo("GHOST_CUBE", MOB_NAME) + "^000000,";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "^0000FF" + getmonsterinfo("LUDE_GAL", MOB_NAME) + "^000000";
-//[BACKPORT-UNRESOLVED:questinfo] 				next;
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "I wish you could beat 15 " + getmonsterinfo("GHOST_CUBE", MOB_NAME) + "";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "and 15 of their mate " + getmonsterinfo("LUDE_GAL", MOB_NAME) + ", who haunted the banquet hall of the dead,";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "and make them holy for a day.";
-//[BACKPORT-UNRESOLVED:questinfo] 				next;
-//[BACKPORT-UNRESOLVED:questinfo] 				if (select( "I accept", "I'm busy today" ) == 2) {
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "Ummm...";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "Yeah... Well, I won't die just because I can't sleep...";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "I'm already dead";
-//[BACKPORT-UNRESOLVED:questinfo] 					close;
-//[BACKPORT-UNRESOLVED:questinfo] 				}
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "Thank you for your kind heart.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "Blessed be the mercy of the living!";
-//[BACKPORT-UNRESOLVED:questinfo] 				setquest 8641;
-//[BACKPORT-UNRESOLVED:questinfo] 				close;
-//[BACKPORT-UNRESOLVED:questinfo] 			case 0:
-//[BACKPORT-UNRESOLVED:questinfo] 			case 1:
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "I wish you could beat 15 " + getmonsterinfo("GHOST_CUBE", MOB_NAME) + "";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "and 15 of their mate " + getmonsterinfo("LUDE_GAL", MOB_NAME) + ", who haunted the banquet hall of the dead,";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "and make them holy for a day.";
-//[BACKPORT-UNRESOLVED:questinfo] 				close;
-//[BACKPORT-UNRESOLVED:questinfo] 			case 2:
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "Kya, did you hear them scream all the way here?";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "I think I can sleep a little deeper today thanks to you...";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "I have to make it through this commotion again tomorrow.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "Thank you.";
-//[BACKPORT-UNRESOLVED:questinfo] 				erasequest 8641;
-//[BACKPORT-UNRESOLVED:questinfo] 				setquest 8642;
+OnInit:
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "BaseLevel >= 200 && isbegin_quest(8639) == 0 && isbegin_quest(8640) == 0" );
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(8640) == 1" );
+	end;
+}
+
+niflheim,164,102,3	script	Tired looking dead#lv20	4_F_NFDEADMGCIAN,{
+	switch( 0 ) {
+	case 0:
+		switch( 0 ) {
+		case 0:
+			mes "[Tired looking dead]";
+			mes "Ha-am...";
+			mes "I can't sleep";
+			mes "What's the fuss that you can't sleep even after you're dead?";
+			mes "Let's get some sleep...";
+			mes "I'm going to die because of the noise.";
+			close;
+		case 1:
+			mes "[Tired looking dead]";
+			mes "Ha-am...";
+			mes "Huh? What? I don't deal with peddlers.";
+			next;
+			if (select( "You have a bad complexion", "Go back quietly" ) == 2) {
+				mes "[Tired looking dead]";
+				mes "Oh, I did mean to ask you if you had sleeping pills... But I'm dead... You won't hear me... Hmm.";
+				close;
+			}
+			mes "[Tired looking dead]";
+			mes "Uh, how did you know?";
+			mes "My complexion must look real bad...";
+			mes "Do you have a sleeping pill?";
+			next;
+			select("I'm not a junkie" );
+			mes "[Tired looking dead]";
+			mes "Ah... I'm sorry. I misunderstood. All the people who have come this far were weird kids or people who sold drugs, so I kicked them out.";
+			next;
+			mes "[Tired looking dead]";
+			mes "By the way... how did you know that I am tired? Does my complexion look that bad?";
+			next;
+			mes "[Tired looking dead]";
+			mes "Actually, I've been dead for a while, but I've only recently come to Niflheim. So I decided to sleep here in this house...";
+			mes "I can't sleep at night because it's so noisy next door.";
+			next;
+			mes "[Tired looking dead]";
+			mes "No, it's the pain of not being able to sleep because the next door is noisy even though I'm already dead..";
+			mes "Oh, not next door. They all ran away.";
+			mes "There's a reason why it is so cheap...";
+			next;
+			mes "[Tired looking dead]";
+			mes "Yes, <NAVI>[there]<INFO>niflheim,148,124,0,101,0</INFO></NAVI>";
+			mes "The crazy villagers over there... they have a banquet every day.";
+			next;
+			mes "[Tired looking dead]";
+			mes "I'm in there every day, every day!!";
+			next;
+			mes "[Tired looking dead]";
+			mes "Ha... I know, even if it's every day, there's a set time.";
+			mes "By the way... If you were a drinker, who would have gone home on time, while you were alive, would you do that even in death?";
+			next;
+			mes "[Tired looking dead]";
+			mes "I'm... dead, so I just want to sleep peacefully...";
+			mes "I hope they return to their senses after the banquet is over.";
+			next;
+			select( "Banquet is..." );
+			mes "[Tired looking dead]";
+			mes "Yeah... you look pretty strong and there's alcohol... they are dead, so it's magic.";
+			mes "If you can silence those who are drunk with magical powers all night long, I will reward you.";
+			mes "Yes, of course every day.";
+			next;
+			mes "[Milla]";
+			mes "I am Milla. I am now a resident of Niflheim.";
+			mes "Please help me sleep, my dear.";
+			erasequest 8639;
+			setquest 8640;
+			close;
+		case 2:
+			end;
+		}
+		end;
+	case 1:
+	case 2:
+		mes "[Milla]";
+		mes "Yes, thank you for coming back.";
+		mes "Ha-am...";
+		mes "For me and my neighbors... for a good night's sleep.";
+		next;
+		if (select( "Listen to the request.", "Reject." ) == 2) {
+			mes "[Milla]";
+			mes "You can't do this if you're busy...";
+			mes "Ah, after all, the living do not hear that sound. This is my agony only known to the dead...";
+			npctalk "Another Dead: Noisy! Get some sleep!", "#lv200althema", bc_self;
+			npctalk "Another Dead: He really can't sleep!", "#lv200althema2", bc_self;
+			close;
+		}
+		mes "[Milla]";
+		mes "Beloved living, thank you for your mercy.";
+		mes "It's a luxurious facility with a banquet hall and an Opera House, but each one is a little different.";
+		mes "I'll ask for that kind of skill based on your kindness...";
+		next;
+		switch( select( "He looks cute", "That's not an instrument", "Playing the piano", "Guys with messy hair", "The ones with dolls", "Wake them up", "Stop" ) ) {
+		case 1:
+			switch( checkquest(8642,PLAYTIME) ) {
+			case -1:
+				break;
+			case 0:
+			case 1:
+				mes "[Milla]";
+				mes "I think they've had enough today.";
+				mes "I hope you can help me tomorrow if you have time.";
+				close;
+			case 2:
+				erasequest 8642;
+				break;
+			}
+			switch( checkquest(8641,HUNTING) ) {
+			case -1:
+				mes "[Milla]";
+				mes "They look cute... but they're terribly noisy.";
+				mes "^0000FF" + getmonsterinfo("GHOST_CUBE", MOB_NAME) + "^000000,";
+				mes "^0000FF" + getmonsterinfo("LUDE_GAL", MOB_NAME) + "^000000";
+				next;
+				mes "[Milla]";
+				mes "I wish you could beat 15 " + getmonsterinfo("GHOST_CUBE", MOB_NAME) + "";
+				mes "and 15 of their mate " + getmonsterinfo("LUDE_GAL", MOB_NAME) + ", who haunted the banquet hall of the dead,";
+				mes "and make them holy for a day.";
+				next;
+				if (select( "I accept", "I'm busy today" ) == 2) {
+					mes "[Milla]";
+					mes "Ummm...";
+					mes "Yeah... Well, I won't die just because I can't sleep...";
+					mes "I'm already dead";
+					close;
+				}
+				mes "[Milla]";
+				mes "Thank you for your kind heart.";
+				mes "Blessed be the mercy of the living!";
+				setquest 8641;
+				close;
+			case 0:
+			case 1:
+				mes "[Milla]";
+				mes "I wish you could beat 15 " + getmonsterinfo("GHOST_CUBE", MOB_NAME) + "";
+				mes "and 15 of their mate " + getmonsterinfo("LUDE_GAL", MOB_NAME) + ", who haunted the banquet hall of the dead,";
+				mes "and make them holy for a day.";
+				close;
+			case 2:
+				mes "[Milla]";
+				mes "Kya, did you hear them scream all the way here?";
+				mes "I think I can sleep a little deeper today thanks to you...";
+				mes "I have to make it through this commotion again tomorrow.";
+				mes "Thank you.";
+				erasequest 8641;
+				setquest 8642;
 				// getexp 15642570,10949790;	// pre-rebalance
-//[BACKPORT-UNRESOLVED:questinfo] 				getexp 20300909,14210636;	// rebalance (unknown jexp, 70% of baseexp)
-//[BACKPORT-UNRESOLVED:questinfo] 				close;
-//[BACKPORT-UNRESOLVED:questinfo] 			}
-//[BACKPORT-UNRESOLVED:questinfo] 			end;
-//[BACKPORT-UNRESOLVED:questinfo] 		case 2:
-//[BACKPORT-UNRESOLVED:questinfo] 			switch( checkquest(8645,PLAYTIME) ) {
-//[BACKPORT-UNRESOLVED:questinfo] 			case -1:
-//[BACKPORT-UNRESOLVED:questinfo] 				break;
-//[BACKPORT-UNRESOLVED:questinfo] 			case 0:
-//[BACKPORT-UNRESOLVED:questinfo] 			case 1:
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "I think they've had enough today.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "I hope you can help me tomorrow if you have time.";
-//[BACKPORT-UNRESOLVED:questinfo] 				close;
-//[BACKPORT-UNRESOLVED:questinfo] 			case 2:
-//[BACKPORT-UNRESOLVED:questinfo] 				erasequest 8645;
-//[BACKPORT-UNRESOLVED:questinfo] 				break;
-//[BACKPORT-UNRESOLVED:questinfo] 			}
-//[BACKPORT-UNRESOLVED:questinfo] 			switch( checkquest(8644,HUNTING) ) {
-//[BACKPORT-UNRESOLVED:questinfo] 			case -1:
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "It's called ^0000FF" + getmonsterinfo("BRUTAL_MURDERER", MOB_NAME) + "^000000.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "They have knives in their hands... ";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "It's too loud to knock anywhere!";
-//[BACKPORT-UNRESOLVED:questinfo] 				next;
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "I wish you could beat 10 " + getmonsterinfo("BRUTAL_MURDERER", MOB_NAME) + "";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "and 10 of their mate " + getmonsterinfo("GAN_CEANN", MOB_NAME) + ", who haunted the banquet hall of the dead,";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "and make them holy for a day.";
-//[BACKPORT-UNRESOLVED:questinfo] 				next;
-//[BACKPORT-UNRESOLVED:questinfo] 				if (select( "I accept", "I'm busy today" ) == 2) {
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "Ummm...";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "Yeah... Well, I won't die just because I can't sleep...";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "I'm already dead.";
-//[BACKPORT-UNRESOLVED:questinfo] 					close;
-//[BACKPORT-UNRESOLVED:questinfo] 				}
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "Thank you for your kind heart.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "Blessed be the mercy of the living!";
-//[BACKPORT-UNRESOLVED:questinfo] 				setquest 8644;
-//[BACKPORT-UNRESOLVED:questinfo] 				close;
-//[BACKPORT-UNRESOLVED:questinfo] 			case 0:
-//[BACKPORT-UNRESOLVED:questinfo] 			case 1:
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "I wish you could beat 10 " + getmonsterinfo("BRUTAL_MURDERER", MOB_NAME) + "";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "and 10 of their mate " + getmonsterinfo("GAN_CEANN", MOB_NAME) + ", who haunted the banquet hall of the dead,";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "and make them holy for a day.";
-//[BACKPORT-UNRESOLVED:questinfo] 				close;
-//[BACKPORT-UNRESOLVED:questinfo] 			case 2:
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "Kya, did you hear the sound of their cleavers and their helmets flying all the way up to here?";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "I think I can sleep a little deeper today thanks to you...";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "Thank you.";
-//[BACKPORT-UNRESOLVED:questinfo] 				erasequest 8644;
-//[BACKPORT-UNRESOLVED:questinfo] 				setquest 8645;
+				getexp 20300909,14210636;	// rebalance (unknown jexp, 70% of baseexp)
+				close;
+			}
+			end;
+		case 2:
+			switch( checkquest(8645,PLAYTIME) ) {
+			case -1:
+				break;
+			case 0:
+			case 1:
+				mes "[Milla]";
+				mes "I think they've had enough today.";
+				mes "I hope you can help me tomorrow if you have time.";
+				close;
+			case 2:
+				erasequest 8645;
+				break;
+			}
+			switch( checkquest(8644,HUNTING) ) {
+			case -1:
+				mes "[Milla]";
+				mes "It's called ^0000FF" + getmonsterinfo("BRUTAL_MURDERER", MOB_NAME) + "^000000.";
+				mes "They have knives in their hands... ";
+				mes "It's too loud to knock anywhere!";
+				next;
+				mes "[Milla]";
+				mes "I wish you could beat 10 " + getmonsterinfo("BRUTAL_MURDERER", MOB_NAME) + "";
+				mes "and 10 of their mate " + getmonsterinfo("GAN_CEANN", MOB_NAME) + ", who haunted the banquet hall of the dead,";
+				mes "and make them holy for a day.";
+				next;
+				if (select( "I accept", "I'm busy today" ) == 2) {
+					mes "[Milla]";
+					mes "Ummm...";
+					mes "Yeah... Well, I won't die just because I can't sleep...";
+					mes "I'm already dead.";
+					close;
+				}
+				mes "[Milla]";
+				mes "Thank you for your kind heart.";
+				mes "Blessed be the mercy of the living!";
+				setquest 8644;
+				close;
+			case 0:
+			case 1:
+				mes "[Milla]";
+				mes "I wish you could beat 10 " + getmonsterinfo("BRUTAL_MURDERER", MOB_NAME) + "";
+				mes "and 10 of their mate " + getmonsterinfo("GAN_CEANN", MOB_NAME) + ", who haunted the banquet hall of the dead,";
+				mes "and make them holy for a day.";
+				close;
+			case 2:
+				mes "[Milla]";
+				mes "Kya, did you hear the sound of their cleavers and their helmets flying all the way up to here?";
+				mes "I think I can sleep a little deeper today thanks to you...";
+				mes "Thank you.";
+				erasequest 8644;
+				setquest 8645;
 				// getexp 10756120,7541880;	// pre-rebalance
-//[BACKPORT-UNRESOLVED:questinfo] 				getexp 14106860,9874802;	// rebalance (unknown jexp, 70% of baseexp)
-//[BACKPORT-UNRESOLVED:questinfo] 				close;
-//[BACKPORT-UNRESOLVED:questinfo] 			}
-//[BACKPORT-UNRESOLVED:questinfo] 			end;
-//[BACKPORT-UNRESOLVED:questinfo] 		case 3:
-//[BACKPORT-UNRESOLVED:questinfo] 			switch( checkquest(8648,PLAYTIME) ) {
-//[BACKPORT-UNRESOLVED:questinfo] 			case -1:
-//[BACKPORT-UNRESOLVED:questinfo] 				break;
-//[BACKPORT-UNRESOLVED:questinfo] 			case 0:
-//[BACKPORT-UNRESOLVED:questinfo] 			case 1:
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "I think they've had enough today.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "I hope you can help me tomorrow if you have time.";
-//[BACKPORT-UNRESOLVED:questinfo] 				close;
-//[BACKPORT-UNRESOLVED:questinfo] 			case 2:
-//[BACKPORT-UNRESOLVED:questinfo] 				erasequest 8648;
-//[BACKPORT-UNRESOLVED:questinfo] 				break;
-//[BACKPORT-UNRESOLVED:questinfo] 			}
-//[BACKPORT-UNRESOLVED:questinfo] 			switch( 0 ) {
-//[BACKPORT-UNRESOLVED:questinfo] 			case 0:
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "If you go into the banquet hall of the dead there, there will be a piano.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "It actually screams when a living person knocks on it.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "Would it be fun?";
-//[BACKPORT-UNRESOLVED:questinfo] 				next;
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "Play the <NAVI>[piano]<INFO>nif_dun01,140,202,0,101,0</INFO></NAVI>";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "of the banquet hall of the dead.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "There is no such thing as a song request.";
-//[BACKPORT-UNRESOLVED:questinfo] 				next;
-//[BACKPORT-UNRESOLVED:questinfo] 				if (select( "I accept", "I'm busy today" ) == 2) {
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "Ummm...";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "Yeah... Well, I won't die just because I can't sleep...";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "I'm already dead";
-//[BACKPORT-UNRESOLVED:questinfo] 					close;
-//[BACKPORT-UNRESOLVED:questinfo] 				}
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "Thank you for your kind heart.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "Blessed be the mercy of the living!";
-//[BACKPORT-UNRESOLVED:questinfo] 				setquest 8647;
-//[BACKPORT-UNRESOLVED:questinfo] 				close;
-//[BACKPORT-UNRESOLVED:questinfo] 			case 1:
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "Play the <NAVI>[piano]<INFO>nif_dun01,140,202,0,101,0</INFO></NAVI>";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "of the banquet hall of the dead.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "There is no such thing as a song request.";
-//[BACKPORT-UNRESOLVED:questinfo] 				close;
-//[BACKPORT-UNRESOLVED:questinfo] 			case 2:
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "Hahaha, did you hear that? It's like alcohol... No, it's like that if you drink magic and act like a hawk.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "I think I can sleep a little deeper today thanks to you...";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "Thank you.";
-//[BACKPORT-UNRESOLVED:questinfo] 				erasequest 8647;
-//[BACKPORT-UNRESOLVED:questinfo] 				erasequest 8649;
-//[BACKPORT-UNRESOLVED:questinfo] 				setquest 8648;
-//[BACKPORT-UNRESOLVED:questinfo] 				getexp 10000000,7500000;
-//[BACKPORT-UNRESOLVED:questinfo] 				close;
-//[BACKPORT-UNRESOLVED:questinfo] 			}
-//[BACKPORT-UNRESOLVED:questinfo] 			end;
-//[BACKPORT-UNRESOLVED:questinfo] 		case 4:
-//[BACKPORT-UNRESOLVED:questinfo] 			if (BaseLevel < 240) {
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "Hmm... no.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "It's still too early to leave it to you...";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "I'll wait until you reach level 240.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "I have time.";
-//[BACKPORT-UNRESOLVED:questinfo] 				close;
-//[BACKPORT-UNRESOLVED:questinfo] 			}
-//[BACKPORT-UNRESOLVED:questinfo] 			switch( checkquest(8651,PLAYTIME) ) {
-//[BACKPORT-UNRESOLVED:questinfo] 			case -1:
-//[BACKPORT-UNRESOLVED:questinfo] 				break;
-//[BACKPORT-UNRESOLVED:questinfo] 			case 0:
-//[BACKPORT-UNRESOLVED:questinfo] 			case 1:
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "I think they've had enough today.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "I hope you can help me tomorrow if you have time.";
-//[BACKPORT-UNRESOLVED:questinfo] 				close;
-//[BACKPORT-UNRESOLVED:questinfo] 			case 2:
-//[BACKPORT-UNRESOLVED:questinfo] 				erasequest 8651;
-//[BACKPORT-UNRESOLVED:questinfo] 				break;
-//[BACKPORT-UNRESOLVED:questinfo] 			}
-//[BACKPORT-UNRESOLVED:questinfo] 			switch( 0 ) {
-//[BACKPORT-UNRESOLVED:questinfo] 			case 0:
-//[BACKPORT-UNRESOLVED:questinfo] 			case 1:
-//[BACKPORT-UNRESOLVED:questinfo] 				switch( checkquest(8650,HUNTING) ) {
-//[BACKPORT-UNRESOLVED:questinfo] 				case -1:
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "I mean, there are kids called ^0000FF" + getmonsterinfo("DISGUISER", MOB_NAME) + "^000000. ";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "They've got their hair as if a bomb hit, and they look so excited.";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "^0000FF" + getmonsterinfo("BLUEMOON_LOLI_RURI", MOB_NAME) + "^000000, it can't be that loud when you get together with guys with broom hair.";
-//[BACKPORT-UNRESOLVED:questinfo] 					next;
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "I hope you show the hot taste to";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "the 15 ^0000FF" + getmonsterinfo("DISGUISER", MOB_NAME) + "^000000 and the 15 ^0000FF" + getmonsterinfo("BLUEMOON_LOLI_RURI", MOB_NAME) + "^000000";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "that haunt the collapsed Opera House.";
-//[BACKPORT-UNRESOLVED:questinfo] 					next;
-//[BACKPORT-UNRESOLVED:questinfo] 					if (select( "I accept", "I'm busy today" ) == 2) {
-//[BACKPORT-UNRESOLVED:questinfo] 						mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 						mes "Ummm...";
-//[BACKPORT-UNRESOLVED:questinfo] 						mes "Yeah... Well, I won't die just because I can't sleep...";
-//[BACKPORT-UNRESOLVED:questinfo] 						mes "I'm already dead";
-//[BACKPORT-UNRESOLVED:questinfo] 						close;
-//[BACKPORT-UNRESOLVED:questinfo] 					}
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "Thank you for your kind heart.";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "Blessed be the mercy of the living!";
-//[BACKPORT-UNRESOLVED:questinfo] 					setquest 8650;
-//[BACKPORT-UNRESOLVED:questinfo] 					close;
-//[BACKPORT-UNRESOLVED:questinfo] 				case 0:
-//[BACKPORT-UNRESOLVED:questinfo] 				case 1:
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "I hope you show the hot taste to";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "the 15 ^0000FF" + getmonsterinfo("DISGUISER", MOB_NAME) + "^000000 and the 15 ^0000FF" + getmonsterinfo("BLUEMOON_LOLI_RURI", MOB_NAME) + "^000000";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "that haunt the collapsed Opera House.";
-//[BACKPORT-UNRESOLVED:questinfo] 					close;
-//[BACKPORT-UNRESOLVED:questinfo] 				case 2:
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "Huh, huh, I can hear the bomb head dusting all the way up to here.";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "Thanks to you, I will sleep well today.";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "Thank you. See you again tomorrow.";
-//[BACKPORT-UNRESOLVED:questinfo] 					completequest 8650;
-//[BACKPORT-UNRESOLVED:questinfo] 					setquest 8651;
-//[BACKPORT-UNRESOLVED:questinfo] 					getexp 44984725,31489308;	// rebalance (unknown jexp, 70% of baseexp)
-//[BACKPORT-UNRESOLVED:questinfo] 					close;
-//[BACKPORT-UNRESOLVED:questinfo] 				}
-//[BACKPORT-UNRESOLVED:questinfo] 				end;
-//[BACKPORT-UNRESOLVED:questinfo] 			case 2:
-//[BACKPORT-UNRESOLVED:questinfo] 				switch( checkquest(8652,HUNTING) ) {
-//[BACKPORT-UNRESOLVED:questinfo] 				case -1:
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "I hope you show the hot taste to";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "the 15 ^0000FF" + getmonsterinfo("DISGUISER", MOB_NAME) + "^000000 and the 15 ^0000FF" + getmonsterinfo("BLUEMOON_LOLI_RURI", MOB_NAME) + "^000000";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "that haunt the collapsed Opera House.";
-//[BACKPORT-UNRESOLVED:questinfo] 					next;
-//[BACKPORT-UNRESOLVED:questinfo] 					if (select( "I accept", "I'm busy today" ) == 2) {
-//[BACKPORT-UNRESOLVED:questinfo] 						mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 						mes "Ummm...";
-//[BACKPORT-UNRESOLVED:questinfo] 						mes "Yeah... Well, I won't die just because I can't sleep...";
-//[BACKPORT-UNRESOLVED:questinfo] 						mes "I'm already dead";
-//[BACKPORT-UNRESOLVED:questinfo] 						close;
-//[BACKPORT-UNRESOLVED:questinfo] 					}
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "Thank you for your kind heart.";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "Blessed be the mercy of the living!";
-//[BACKPORT-UNRESOLVED:questinfo] 					setquest 8652;
-//[BACKPORT-UNRESOLVED:questinfo] 					close;
-//[BACKPORT-UNRESOLVED:questinfo] 				case 0:
-//[BACKPORT-UNRESOLVED:questinfo] 				case 1:
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "I hope you show the hot taste to";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "the 15 ^0000FF" + getmonsterinfo("DISGUISER", MOB_NAME) + "^000000 and the 15 ^0000FF" + getmonsterinfo("BLUEMOON_LOLI_RURI", MOB_NAME) + "^000000";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "that haunt the collapsed Opera House.";
-//[BACKPORT-UNRESOLVED:questinfo] 					close;
-//[BACKPORT-UNRESOLVED:questinfo] 				case 2:
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "Huh, huh, I can hear the bomb head dusting all the way up to here.";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "Thanks to you, I will sleep well today.";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "Thank you. See you again tomorrow.";
-//[BACKPORT-UNRESOLVED:questinfo] 					erasequest 8652;
-//[BACKPORT-UNRESOLVED:questinfo] 					setquest 8651;
-//[BACKPORT-UNRESOLVED:questinfo] 					getexp 44984725,31489308;	// rebalance (unknown jexp, 70% of baseexp)
-//[BACKPORT-UNRESOLVED:questinfo] 					close;
-//[BACKPORT-UNRESOLVED:questinfo] 				}
-//[BACKPORT-UNRESOLVED:questinfo] 				end;
-//[BACKPORT-UNRESOLVED:questinfo] 			}
-//[BACKPORT-UNRESOLVED:questinfo] 			end;
-//[BACKPORT-UNRESOLVED:questinfo] 		case 5:
-//[BACKPORT-UNRESOLVED:questinfo] 			if (BaseLevel < 240) {
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "Hmm... no.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "It's still too early to leave it to you...";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "I'll wait until you reach level 240.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "I have time.";
-//[BACKPORT-UNRESOLVED:questinfo] 				close;
-//[BACKPORT-UNRESOLVED:questinfo] 			}
-//[BACKPORT-UNRESOLVED:questinfo] 			switch( checkquest(8654,PLAYTIME) ) {
-//[BACKPORT-UNRESOLVED:questinfo] 			case -1:
-//[BACKPORT-UNRESOLVED:questinfo] 				break;
-//[BACKPORT-UNRESOLVED:questinfo] 			case 0:
-//[BACKPORT-UNRESOLVED:questinfo] 			case 1:
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "I think they've had enough today.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "I hope you can help me tomorrow if you have time.";
-//[BACKPORT-UNRESOLVED:questinfo] 				close;
-//[BACKPORT-UNRESOLVED:questinfo] 			case 2:
-//[BACKPORT-UNRESOLVED:questinfo] 				erasequest 8654;
-//[BACKPORT-UNRESOLVED:questinfo] 				break;
-//[BACKPORT-UNRESOLVED:questinfo] 			}
-//[BACKPORT-UNRESOLVED:questinfo] 			switch( 0 ) {
-//[BACKPORT-UNRESOLVED:questinfo] 			case 0:
-//[BACKPORT-UNRESOLVED:questinfo] 			case 1:
-//[BACKPORT-UNRESOLVED:questinfo] 				switch( checkquest(8653,HUNTING) ) {
-//[BACKPORT-UNRESOLVED:questinfo] 				case -1:
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "If you look at the collapsed Opera House there,";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "you'll see the ones with dolls. There's " + getmonsterinfo("GROTE", MOB_NAME) + " and " + getmonsterinfo("PIERROTZOIST", MOB_NAME) + "^000000...";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "All the ones with dolls are so noisy.";
-//[BACKPORT-UNRESOLVED:questinfo] 					next;
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "I hope you show the hot taste to";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "the 10 ^0000FF" + getmonsterinfo("GROTE", MOB_NAME) + "^000000 and the 10 ^0000FF" + getmonsterinfo("PIERROTZOIST", MOB_NAME) + "^000000";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "that haunt the collapsed Opera House.";
-//[BACKPORT-UNRESOLVED:questinfo] 					next;
-//[BACKPORT-UNRESOLVED:questinfo] 					if (select( "I accept", "I'm busy today" ) == 2) {
-//[BACKPORT-UNRESOLVED:questinfo] 						mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 						mes "Ummm...";
-//[BACKPORT-UNRESOLVED:questinfo] 						mes "Yeah... Well, I won't die just because I can't sleep...";
-//[BACKPORT-UNRESOLVED:questinfo] 						mes "I'm already dead";
-//[BACKPORT-UNRESOLVED:questinfo] 						close;
-//[BACKPORT-UNRESOLVED:questinfo] 					}
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "Thank you for your kind heart.";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "Blessed be the mercy of the living!";
-//[BACKPORT-UNRESOLVED:questinfo] 					setquest 8653;
-//[BACKPORT-UNRESOLVED:questinfo] 					close;
-//[BACKPORT-UNRESOLVED:questinfo] 				case 0:
-//[BACKPORT-UNRESOLVED:questinfo] 				case 1:
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "I hope you show the hot taste to";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "the 10 ^0000FF" + getmonsterinfo("GROTE", MOB_NAME) + "^000000 and the 10 ^0000FF" + getmonsterinfo("PIERROTZOIST", MOB_NAME) + "^000000";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "that haunt the collapsed Opera House.";
-//[BACKPORT-UNRESOLVED:questinfo] 					close;
-//[BACKPORT-UNRESOLVED:questinfo] 				case 2:
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "Kyak-kyak-kyak-kyak-kyak-kyak-kyak, what did you really do?";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "A while ago, " + getmonsterinfo("GROTE", MOB_NAME) + " and " + getmonsterinfo("PIERROTZOIST", MOB_NAME) + " went home saying they wouldn't make a noise again.";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "Of course not. They will come again tomorrow.";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "Thank you. See you tomorrow.";
-//[BACKPORT-UNRESOLVED:questinfo] 					completequest 8653;
-//[BACKPORT-UNRESOLVED:questinfo] 					setquest 8654;
-//[BACKPORT-UNRESOLVED:questinfo] 					getexp 29944101,20960871;	// rebalance (unknown jexp, 70% of baseexp)
-//[BACKPORT-UNRESOLVED:questinfo] 					close;
-//[BACKPORT-UNRESOLVED:questinfo] 				}
-//[BACKPORT-UNRESOLVED:questinfo] 				end;
-//[BACKPORT-UNRESOLVED:questinfo] 			case 2:
-//[BACKPORT-UNRESOLVED:questinfo] 				switch( checkquest(8655,HUNTING) ) {
-//[BACKPORT-UNRESOLVED:questinfo] 				case -1:
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "I hope you show the hot taste to";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "the 10 ^0000FF" + getmonsterinfo("GROTE", MOB_NAME) + "^000000 and the 10 ^0000FF" + getmonsterinfo("PIERROTZOIST", MOB_NAME) + "^000000";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "that haunt the collapsed Opera House.";
-//[BACKPORT-UNRESOLVED:questinfo] 					next;
-//[BACKPORT-UNRESOLVED:questinfo] 					if (select( "I accept", "I'm busy today" ) == 2) {
-//[BACKPORT-UNRESOLVED:questinfo] 						mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 						mes "Ummm...";
-//[BACKPORT-UNRESOLVED:questinfo] 						mes "Yeah... Well, I won't die just because I can't sleep...";
-//[BACKPORT-UNRESOLVED:questinfo] 						mes "I'm already dead";
-//[BACKPORT-UNRESOLVED:questinfo] 						close;
-//[BACKPORT-UNRESOLVED:questinfo] 					}
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "Thank you for your kind heart.";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "Blessed be the mercy of the living!";
-//[BACKPORT-UNRESOLVED:questinfo] 					setquest 8655;
-//[BACKPORT-UNRESOLVED:questinfo] 					close;
-//[BACKPORT-UNRESOLVED:questinfo] 				case 0:
-//[BACKPORT-UNRESOLVED:questinfo] 				case 1:
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "I hope you show the hot taste to";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "the 10 ^0000FF" + getmonsterinfo("GROTE", MOB_NAME) + "^000000 and the 10 ^0000FF" + getmonsterinfo("PIERROTZOIST", MOB_NAME) + "^000000";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "that haunt the collapsed Opera House.";
-//[BACKPORT-UNRESOLVED:questinfo] 					close;
-//[BACKPORT-UNRESOLVED:questinfo] 				case 2:
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "Kyak-kyak-kyak-kyak-kyak-kyak-kyak, what did you really do?";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "A while ago, " + getmonsterinfo("GROTE", MOB_NAME) + " and " + getmonsterinfo("PIERROTZOIST", MOB_NAME) + " went home saying they wouldn't make a noise again.";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "Of course not. They will come again tomorrow.";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "Thank you. See you tomorrow.";
-//[BACKPORT-UNRESOLVED:questinfo] 					erasequest 8655;
-//[BACKPORT-UNRESOLVED:questinfo] 					setquest 8654;
-//[BACKPORT-UNRESOLVED:questinfo] 					getexp 29944101,20960871;	// rebalance (unknown jexp, 70% of baseexp)
-//[BACKPORT-UNRESOLVED:questinfo] 					close;
-//[BACKPORT-UNRESOLVED:questinfo] 				}
-//[BACKPORT-UNRESOLVED:questinfo] 				end;
-//[BACKPORT-UNRESOLVED:questinfo] 			}
-//[BACKPORT-UNRESOLVED:questinfo] 			end;
-//[BACKPORT-UNRESOLVED:questinfo] 		case 6:
-//[BACKPORT-UNRESOLVED:questinfo] 			if (BaseLevel < 240) {
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "Hmm... no.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "It's still too early to leave it to you...";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "I'll wait until you reach level 240.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "I have time.";
-//[BACKPORT-UNRESOLVED:questinfo] 				close;
-//[BACKPORT-UNRESOLVED:questinfo] 			}
-//[BACKPORT-UNRESOLVED:questinfo] 			switch( checkquest(8657,PLAYTIME) ) {
-//[BACKPORT-UNRESOLVED:questinfo] 			case -1:
-//[BACKPORT-UNRESOLVED:questinfo] 				break;
-//[BACKPORT-UNRESOLVED:questinfo] 			case 0:
-//[BACKPORT-UNRESOLVED:questinfo] 			case 1:
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "I think they've had enough today.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "I hope you can help me tomorrow if you have time.";
-//[BACKPORT-UNRESOLVED:questinfo] 				close;
-//[BACKPORT-UNRESOLVED:questinfo] 			case 2:
-//[BACKPORT-UNRESOLVED:questinfo] 				erasequest 8657;
-//[BACKPORT-UNRESOLVED:questinfo] 				break;
-//[BACKPORT-UNRESOLVED:questinfo] 			}
-//[BACKPORT-UNRESOLVED:questinfo] 			switch( 0 ) {
-//[BACKPORT-UNRESOLVED:questinfo] 			case 0:
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "The smashed... no, don't say that.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "If you go to the collapsed Opera House, you will find ghosts in the frames.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "But they don't even have a body...";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "Snoring, my dear.";
-//[BACKPORT-UNRESOLVED:questinfo] 				next;
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "A <NAVI>[ghost talking]<INFO>nif_dun02,37,221,0,101,0</INFO></NAVI>";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "and <NAVI>[snoring]<INFO>nif_dun02,249,221,0,101,0</INFO></NAVI>";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "inside the banquet hall of the dead, twist your nose.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "You need to calm them down.";
-//[BACKPORT-UNRESOLVED:questinfo] 				next;
-//[BACKPORT-UNRESOLVED:questinfo] 				if (select( "I accept", "I'm busy today" ) == 2) {
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "Ummm...";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "Yeah... Well, I won't die just because I can't sleep...";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "I'm already dead";
-//[BACKPORT-UNRESOLVED:questinfo] 					close;
-//[BACKPORT-UNRESOLVED:questinfo] 				}
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "Thank you for your kind heart.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "Blessed be the mercy of the living!";
-//[BACKPORT-UNRESOLVED:questinfo] 				setquest 8656;
-//[BACKPORT-UNRESOLVED:questinfo] 				close;
-//[BACKPORT-UNRESOLVED:questinfo] 			case 1:
-//[BACKPORT-UNRESOLVED:questinfo] 				if (0 == 0 || 0 == 0) {
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "A <NAVI>[ghost talking]<INFO>nif_dun02,37,221,0,101,0</INFO></NAVI>";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "and <NAVI>[snoring]<INFO>nif_dun02,249,221,0,101,0</INFO></NAVI>";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "inside the banquet hall of the dead, twist your nose.";
-//[BACKPORT-UNRESOLVED:questinfo] 					mes "You need to calm them down.";
-//[BACKPORT-UNRESOLVED:questinfo] 					close;
-//[BACKPORT-UNRESOLVED:questinfo] 				}
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "...I can't eat any more...";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "...hick.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "Oh, have you been there? I fell asleep without realizing it.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "It's really annoying to hear that snoring all the way...";
-//[BACKPORT-UNRESOLVED:questinfo] 				next;
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "It seems that the living do not hear well.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "Anyway, thank you for today.";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "Sleep is precious...";
-//[BACKPORT-UNRESOLVED:questinfo] 				mes "Sleep enough while you're alive.";
-//[BACKPORT-UNRESOLVED:questinfo] 				erasequest 8656;
-//[BACKPORT-UNRESOLVED:questinfo] 				erasequest 8658;
-//[BACKPORT-UNRESOLVED:questinfo] 				erasequest 8659;
-//[BACKPORT-UNRESOLVED:questinfo] 				setquest 8657;
-//[BACKPORT-UNRESOLVED:questinfo] 				getexp 13000000,9100000;	// rebalance (unknown jexp, 70% of baseexp)
-//[BACKPORT-UNRESOLVED:questinfo] 				close;
-//[BACKPORT-UNRESOLVED:questinfo] 			case 2:
-//[BACKPORT-UNRESOLVED:questinfo] 				end;
-//[BACKPORT-UNRESOLVED:questinfo] 			}
-//[BACKPORT-UNRESOLVED:questinfo] 			end;
-//[BACKPORT-UNRESOLVED:questinfo] 		case 7:
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "[Milla]";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "You can't do this if you're busy...";
-//[BACKPORT-UNRESOLVED:questinfo] 			mes "Ah, after all, the living do not hear that sound. This is my agony only known to the dead...";
-//[BACKPORT-UNRESOLVED:questinfo] 			npctalk "Another Dead: Noisy! Get some sleep!", "#lv200althema", bc_self;
-//[BACKPORT-UNRESOLVED:questinfo] 			npctalk "Another Dead: He really can't sleep!", "#lv200althema2", bc_self;
-//[BACKPORT-UNRESOLVED:questinfo] 			close;
-//[BACKPORT-UNRESOLVED:questinfo] 		}
-//[BACKPORT-UNRESOLVED:questinfo] 		end;
-//[BACKPORT-UNRESOLVED:questinfo] 	}
-//[BACKPORT-UNRESOLVED:questinfo] 	end;
-//[BACKPORT-UNRESOLVED:questinfo] 
-//[BACKPORT-UNRESOLVED:questinfo] OnInit:
-	// prerequisite
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(8639) == 1" );
-//[BACKPORT-UNRESOLVED:questinfo] 
-	// daily
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(8641,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(8644,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(8647) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(8650,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(8652,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(8653,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(8655,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(8656) == 1 && isbegin_quest(8658) == 1 && isbegin_quest(8659) == 1" );
-//[BACKPORT-UNRESOLVED:questinfo] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(8642,PLAYTIME) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(8645,PLAYTIME) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(8648,PLAYTIME) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(8651,PLAYTIME) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(8654,PLAYTIME) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(8657,PLAYTIME) == 2" );
-//[BACKPORT-UNRESOLVED:questinfo] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 200 && (checkquest(8641,HUNTING) == -1 && checkquest(8642,PLAYTIME) == -1)" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 200 && (checkquest(8644,HUNTING) == -1 && checkquest(8645,PLAYTIME) == -1)" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 200 && (isbegin_quest(8647) == 0 && checkquest(8648,PLAYTIME) == -1)" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 240 && (checkquest(8650,HUNTING) == -1 && checkquest(8651,PLAYTIME) == -1)" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 240 && isbegin_quest(8650) == 2 && checkquest(8652,HUNTING) == -1 && checkquest(8651,PLAYTIME) == -1" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 240 && (checkquest(8653,HUNTING) == -1 && checkquest(8654,PLAYTIME) == -1)" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 240 && isbegin_quest(8653) == 2 && checkquest(8655,HUNTING) == -1 && checkquest(8654,PLAYTIME) == -1" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 240 && (isbegin_quest(8656) == 0 && checkquest(8657,PLAYTIME) == -1)" );
-//[BACKPORT-UNRESOLVED:questinfo] 	end;
-//[BACKPORT-UNRESOLVED:questinfo] }
+				getexp 14106860,9874802;	// rebalance (unknown jexp, 70% of baseexp)
+				close;
+			}
+			end;
+		case 3:
+			switch( checkquest(8648,PLAYTIME) ) {
+			case -1:
+				break;
+			case 0:
+			case 1:
+				mes "[Milla]";
+				mes "I think they've had enough today.";
+				mes "I hope you can help me tomorrow if you have time.";
+				close;
+			case 2:
+				erasequest 8648;
+				break;
+			}
+			switch( 0 ) {
+			case 0:
+				mes "[Milla]";
+				mes "If you go into the banquet hall of the dead there, there will be a piano.";
+				mes "It actually screams when a living person knocks on it.";
+				mes "Would it be fun?";
+				next;
+				mes "[Milla]";
+				mes "Play the <NAVI>[piano]<INFO>nif_dun01,140,202,0,101,0</INFO></NAVI>";
+				mes "of the banquet hall of the dead.";
+				mes "There is no such thing as a song request.";
+				next;
+				if (select( "I accept", "I'm busy today" ) == 2) {
+					mes "[Milla]";
+					mes "Ummm...";
+					mes "Yeah... Well, I won't die just because I can't sleep...";
+					mes "I'm already dead";
+					close;
+				}
+				mes "[Milla]";
+				mes "Thank you for your kind heart.";
+				mes "Blessed be the mercy of the living!";
+				setquest 8647;
+				close;
+			case 1:
+				mes "[Milla]";
+				mes "Play the <NAVI>[piano]<INFO>nif_dun01,140,202,0,101,0</INFO></NAVI>";
+				mes "of the banquet hall of the dead.";
+				mes "There is no such thing as a song request.";
+				close;
+			case 2:
+				mes "[Milla]";
+				mes "Hahaha, did you hear that? It's like alcohol... No, it's like that if you drink magic and act like a hawk.";
+				mes "I think I can sleep a little deeper today thanks to you...";
+				mes "Thank you.";
+				erasequest 8647;
+				erasequest 8649;
+				setquest 8648;
+				getexp 10000000,7500000;
+				close;
+			}
+			end;
+		case 4:
+			if (BaseLevel < 240) {
+				mes "[Milla]";
+				mes "Hmm... no.";
+				mes "It's still too early to leave it to you...";
+				mes "I'll wait until you reach level 240.";
+				mes "I have time.";
+				close;
+			}
+			switch( checkquest(8651,PLAYTIME) ) {
+			case -1:
+				break;
+			case 0:
+			case 1:
+				mes "[Milla]";
+				mes "I think they've had enough today.";
+				mes "I hope you can help me tomorrow if you have time.";
+				close;
+			case 2:
+				erasequest 8651;
+				break;
+			}
+			switch( 0 ) {
+			case 0:
+			case 1:
+				switch( checkquest(8650,HUNTING) ) {
+				case -1:
+					mes "[Milla]";
+					mes "I mean, there are kids called ^0000FF" + getmonsterinfo("DISGUISER", MOB_NAME) + "^000000. ";
+					mes "They've got their hair as if a bomb hit, and they look so excited.";
+					mes "^0000FF" + getmonsterinfo("BLUEMOON_LOLI_RURI", MOB_NAME) + "^000000, it can't be that loud when you get together with guys with broom hair.";
+					next;
+					mes "[Milla]";
+					mes "I hope you show the hot taste to";
+					mes "the 15 ^0000FF" + getmonsterinfo("DISGUISER", MOB_NAME) + "^000000 and the 15 ^0000FF" + getmonsterinfo("BLUEMOON_LOLI_RURI", MOB_NAME) + "^000000";
+					mes "that haunt the collapsed Opera House.";
+					next;
+					if (select( "I accept", "I'm busy today" ) == 2) {
+						mes "[Milla]";
+						mes "Ummm...";
+						mes "Yeah... Well, I won't die just because I can't sleep...";
+						mes "I'm already dead";
+						close;
+					}
+					mes "[Milla]";
+					mes "Thank you for your kind heart.";
+					mes "Blessed be the mercy of the living!";
+					setquest 8650;
+					close;
+				case 0:
+				case 1:
+					mes "[Milla]";
+					mes "I hope you show the hot taste to";
+					mes "the 15 ^0000FF" + getmonsterinfo("DISGUISER", MOB_NAME) + "^000000 and the 15 ^0000FF" + getmonsterinfo("BLUEMOON_LOLI_RURI", MOB_NAME) + "^000000";
+					mes "that haunt the collapsed Opera House.";
+					close;
+				case 2:
+					mes "[Milla]";
+					mes "Huh, huh, I can hear the bomb head dusting all the way up to here.";
+					mes "Thanks to you, I will sleep well today.";
+					mes "Thank you. See you again tomorrow.";
+					completequest 8650;
+					setquest 8651;
+					getexp 44984725,31489308;	// rebalance (unknown jexp, 70% of baseexp)
+					close;
+				}
+				end;
+			case 2:
+				switch( checkquest(8652,HUNTING) ) {
+				case -1:
+					mes "[Milla]";
+					mes "I hope you show the hot taste to";
+					mes "the 15 ^0000FF" + getmonsterinfo("DISGUISER", MOB_NAME) + "^000000 and the 15 ^0000FF" + getmonsterinfo("BLUEMOON_LOLI_RURI", MOB_NAME) + "^000000";
+					mes "that haunt the collapsed Opera House.";
+					next;
+					if (select( "I accept", "I'm busy today" ) == 2) {
+						mes "[Milla]";
+						mes "Ummm...";
+						mes "Yeah... Well, I won't die just because I can't sleep...";
+						mes "I'm already dead";
+						close;
+					}
+					mes "[Milla]";
+					mes "Thank you for your kind heart.";
+					mes "Blessed be the mercy of the living!";
+					setquest 8652;
+					close;
+				case 0:
+				case 1:
+					mes "[Milla]";
+					mes "I hope you show the hot taste to";
+					mes "the 15 ^0000FF" + getmonsterinfo("DISGUISER", MOB_NAME) + "^000000 and the 15 ^0000FF" + getmonsterinfo("BLUEMOON_LOLI_RURI", MOB_NAME) + "^000000";
+					mes "that haunt the collapsed Opera House.";
+					close;
+				case 2:
+					mes "[Milla]";
+					mes "Huh, huh, I can hear the bomb head dusting all the way up to here.";
+					mes "Thanks to you, I will sleep well today.";
+					mes "Thank you. See you again tomorrow.";
+					erasequest 8652;
+					setquest 8651;
+					getexp 44984725,31489308;	// rebalance (unknown jexp, 70% of baseexp)
+					close;
+				}
+				end;
+			}
+			end;
+		case 5:
+			if (BaseLevel < 240) {
+				mes "[Milla]";
+				mes "Hmm... no.";
+				mes "It's still too early to leave it to you...";
+				mes "I'll wait until you reach level 240.";
+				mes "I have time.";
+				close;
+			}
+			switch( checkquest(8654,PLAYTIME) ) {
+			case -1:
+				break;
+			case 0:
+			case 1:
+				mes "[Milla]";
+				mes "I think they've had enough today.";
+				mes "I hope you can help me tomorrow if you have time.";
+				close;
+			case 2:
+				erasequest 8654;
+				break;
+			}
+			switch( 0 ) {
+			case 0:
+			case 1:
+				switch( checkquest(8653,HUNTING) ) {
+				case -1:
+					mes "[Milla]";
+					mes "If you look at the collapsed Opera House there,";
+					mes "you'll see the ones with dolls. There's " + getmonsterinfo("GROTE", MOB_NAME) + " and " + getmonsterinfo("PIERROTZOIST", MOB_NAME) + "^000000...";
+					mes "All the ones with dolls are so noisy.";
+					next;
+					mes "[Milla]";
+					mes "I hope you show the hot taste to";
+					mes "the 10 ^0000FF" + getmonsterinfo("GROTE", MOB_NAME) + "^000000 and the 10 ^0000FF" + getmonsterinfo("PIERROTZOIST", MOB_NAME) + "^000000";
+					mes "that haunt the collapsed Opera House.";
+					next;
+					if (select( "I accept", "I'm busy today" ) == 2) {
+						mes "[Milla]";
+						mes "Ummm...";
+						mes "Yeah... Well, I won't die just because I can't sleep...";
+						mes "I'm already dead";
+						close;
+					}
+					mes "[Milla]";
+					mes "Thank you for your kind heart.";
+					mes "Blessed be the mercy of the living!";
+					setquest 8653;
+					close;
+				case 0:
+				case 1:
+					mes "[Milla]";
+					mes "I hope you show the hot taste to";
+					mes "the 10 ^0000FF" + getmonsterinfo("GROTE", MOB_NAME) + "^000000 and the 10 ^0000FF" + getmonsterinfo("PIERROTZOIST", MOB_NAME) + "^000000";
+					mes "that haunt the collapsed Opera House.";
+					close;
+				case 2:
+					mes "[Milla]";
+					mes "Kyak-kyak-kyak-kyak-kyak-kyak-kyak, what did you really do?";
+					mes "A while ago, " + getmonsterinfo("GROTE", MOB_NAME) + " and " + getmonsterinfo("PIERROTZOIST", MOB_NAME) + " went home saying they wouldn't make a noise again.";
+					mes "Of course not. They will come again tomorrow.";
+					mes "Thank you. See you tomorrow.";
+					completequest 8653;
+					setquest 8654;
+					getexp 29944101,20960871;	// rebalance (unknown jexp, 70% of baseexp)
+					close;
+				}
+				end;
+			case 2:
+				switch( checkquest(8655,HUNTING) ) {
+				case -1:
+					mes "[Milla]";
+					mes "I hope you show the hot taste to";
+					mes "the 10 ^0000FF" + getmonsterinfo("GROTE", MOB_NAME) + "^000000 and the 10 ^0000FF" + getmonsterinfo("PIERROTZOIST", MOB_NAME) + "^000000";
+					mes "that haunt the collapsed Opera House.";
+					next;
+					if (select( "I accept", "I'm busy today" ) == 2) {
+						mes "[Milla]";
+						mes "Ummm...";
+						mes "Yeah... Well, I won't die just because I can't sleep...";
+						mes "I'm already dead";
+						close;
+					}
+					mes "[Milla]";
+					mes "Thank you for your kind heart.";
+					mes "Blessed be the mercy of the living!";
+					setquest 8655;
+					close;
+				case 0:
+				case 1:
+					mes "[Milla]";
+					mes "I hope you show the hot taste to";
+					mes "the 10 ^0000FF" + getmonsterinfo("GROTE", MOB_NAME) + "^000000 and the 10 ^0000FF" + getmonsterinfo("PIERROTZOIST", MOB_NAME) + "^000000";
+					mes "that haunt the collapsed Opera House.";
+					close;
+				case 2:
+					mes "[Milla]";
+					mes "Kyak-kyak-kyak-kyak-kyak-kyak-kyak, what did you really do?";
+					mes "A while ago, " + getmonsterinfo("GROTE", MOB_NAME) + " and " + getmonsterinfo("PIERROTZOIST", MOB_NAME) + " went home saying they wouldn't make a noise again.";
+					mes "Of course not. They will come again tomorrow.";
+					mes "Thank you. See you tomorrow.";
+					erasequest 8655;
+					setquest 8654;
+					getexp 29944101,20960871;	// rebalance (unknown jexp, 70% of baseexp)
+					close;
+				}
+				end;
+			}
+			end;
+		case 6:
+			if (BaseLevel < 240) {
+				mes "[Milla]";
+				mes "Hmm... no.";
+				mes "It's still too early to leave it to you...";
+				mes "I'll wait until you reach level 240.";
+				mes "I have time.";
+				close;
+			}
+			switch( checkquest(8657,PLAYTIME) ) {
+			case -1:
+				break;
+			case 0:
+			case 1:
+				mes "[Milla]";
+				mes "I think they've had enough today.";
+				mes "I hope you can help me tomorrow if you have time.";
+				close;
+			case 2:
+				erasequest 8657;
+				break;
+			}
+			switch( 0 ) {
+			case 0:
+				mes "[Milla]";
+				mes "The smashed... no, don't say that.";
+				mes "If you go to the collapsed Opera House, you will find ghosts in the frames.";
+				mes "But they don't even have a body...";
+				mes "Snoring, my dear.";
+				next;
+				mes "[Milla]";
+				mes "A <NAVI>[ghost talking]<INFO>nif_dun02,37,221,0,101,0</INFO></NAVI>";
+				mes "and <NAVI>[snoring]<INFO>nif_dun02,249,221,0,101,0</INFO></NAVI>";
+				mes "inside the banquet hall of the dead, twist your nose.";
+				mes "You need to calm them down.";
+				next;
+				if (select( "I accept", "I'm busy today" ) == 2) {
+					mes "[Milla]";
+					mes "Ummm...";
+					mes "Yeah... Well, I won't die just because I can't sleep...";
+					mes "I'm already dead";
+					close;
+				}
+				mes "[Milla]";
+				mes "Thank you for your kind heart.";
+				mes "Blessed be the mercy of the living!";
+				setquest 8656;
+				close;
+			case 1:
+				if (0 == 0 || 0 == 0) {
+					mes "[Milla]";
+					mes "A <NAVI>[ghost talking]<INFO>nif_dun02,37,221,0,101,0</INFO></NAVI>";
+					mes "and <NAVI>[snoring]<INFO>nif_dun02,249,221,0,101,0</INFO></NAVI>";
+					mes "inside the banquet hall of the dead, twist your nose.";
+					mes "You need to calm them down.";
+					close;
+				}
+				mes "[Milla]";
+				mes "...I can't eat any more...";
+				mes "...hick.";
+				mes "Oh, have you been there? I fell asleep without realizing it.";
+				mes "It's really annoying to hear that snoring all the way...";
+				next;
+				mes "[Milla]";
+				mes "It seems that the living do not hear well.";
+				mes "Anyway, thank you for today.";
+				mes "Sleep is precious...";
+				mes "Sleep enough while you're alive.";
+				erasequest 8656;
+				erasequest 8658;
+				erasequest 8659;
+				setquest 8657;
+				getexp 13000000,9100000;	// rebalance (unknown jexp, 70% of baseexp)
+				close;
+			case 2:
+				end;
+			}
+			end;
+		case 7:
+			mes "[Milla]";
+			mes "You can't do this if you're busy...";
+			mes "Ah, after all, the living do not hear that sound. This is my agony only known to the dead...";
+			npctalk "Another Dead: Noisy! Get some sleep!", "#lv200althema", bc_self;
+			npctalk "Another Dead: He really can't sleep!", "#lv200althema2", bc_self;
+			close;
+		}
+		end;
+	}
+	end;
 
-//[BACKPORT-ORPHAN:dummy_npc] niflheim,160,106,3	duplicate(dummy_npc)	#lv200althema	CLEAR_NPC
-//[BACKPORT-ORPHAN:dummy_npc] niflheim,165,105,3	duplicate(dummy_npc)	#lv200althema2	CLEAR_NPC
+OnInit:
+	// prerequisite
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(8639) == 1" );
+
+	// daily
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(8641,HUNTING) == 2" );
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(8644,HUNTING) == 2" );
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(8647) == 2" );
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(8650,HUNTING) == 2" );
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(8652,HUNTING) == 2" );
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(8653,HUNTING) == 2" );
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(8655,HUNTING) == 2" );
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(8656) == 1 && isbegin_quest(8658) == 1 && isbegin_quest(8659) == 1" );
+
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(8642,PLAYTIME) == 2" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(8645,PLAYTIME) == 2" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(8648,PLAYTIME) == 2" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(8651,PLAYTIME) == 2" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(8654,PLAYTIME) == 2" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(8657,PLAYTIME) == 2" );
+
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 200 && (checkquest(8641,HUNTING) == -1 && checkquest(8642,PLAYTIME) == -1)" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 200 && (checkquest(8644,HUNTING) == -1 && checkquest(8645,PLAYTIME) == -1)" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 200 && (isbegin_quest(8647) == 0 && checkquest(8648,PLAYTIME) == -1)" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 240 && (checkquest(8650,HUNTING) == -1 && checkquest(8651,PLAYTIME) == -1)" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 240 && isbegin_quest(8650) == 2 && checkquest(8652,HUNTING) == -1 && checkquest(8651,PLAYTIME) == -1" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 240 && (checkquest(8653,HUNTING) == -1 && checkquest(8654,PLAYTIME) == -1)" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 240 && isbegin_quest(8653) == 2 && checkquest(8655,HUNTING) == -1 && checkquest(8654,PLAYTIME) == -1" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 240 && (isbegin_quest(8656) == 0 && checkquest(8657,PLAYTIME) == -1)" );
+	end;
+}
+
+niflheim,160,106,3	duplicate(dummy_npc)	#lv200althema	CLEAR_NPC
+niflheim,165,105,3	duplicate(dummy_npc)	#lv200althema2	CLEAR_NPC
 
 
 niflheim,143,125,6	script	Funny Gatekeeper's Friend#lv20	LUDE_GAL,{
@@ -1223,7 +1223,7 @@ niflheim,145,126,6	script	Angry Gatekeeper#lv200	GHOST_CUBE,{
 //[BACKPORT-BOUNDARY:nif_dun01] 	end;
 //[BACKPORT-BOUNDARY:nif_dun01] 
 //[BACKPORT-BOUNDARY:nif_dun01] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(8647) == 1" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(8647) == 1" );
 //[BACKPORT-BOUNDARY:nif_dun01] 	end;
 //[BACKPORT-BOUNDARY:nif_dun01] }
 //[BACKPORT-BOUNDARY:nif_dun01] nif_dun01,133,198,3	duplicate(dummy_npc)	Exciting Cello#lv200	CLEAR_NPC
@@ -1278,7 +1278,7 @@ niflheim,145,126,6	script	Angry Gatekeeper#lv200	GHOST_CUBE,{
 //[BACKPORT-BOUNDARY:nif_dun02] 	end;
 //[BACKPORT-BOUNDARY:nif_dun02] 
 //[BACKPORT-BOUNDARY:nif_dun02] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(8656) == 1 && isbegin_quest(8659) == 0" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(8656) == 1 && isbegin_quest(8659) == 0" );
 //[BACKPORT-BOUNDARY:nif_dun02] 	end;
 //[BACKPORT-BOUNDARY:nif_dun02] }
 
@@ -1308,7 +1308,7 @@ niflheim,145,126,6	script	Angry Gatekeeper#lv200	GHOST_CUBE,{
 //[BACKPORT-BOUNDARY:nif_dun02] 	end;
 //[BACKPORT-BOUNDARY:nif_dun02] 
 //[BACKPORT-BOUNDARY:nif_dun02] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(8656) == 1 && isbegin_quest(8658) == 0" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(8656) == 1 && isbegin_quest(8658) == 0" );
 //[BACKPORT-BOUNDARY:nif_dun02] 	end;
 //[BACKPORT-BOUNDARY:nif_dun02] }
 
@@ -1692,17 +1692,17 @@ ein_fild08,158,96,3	script	Lana#ami	4_M_ILYA,{
 //[BACKPORT-BOUNDARY:pub_cat] 	close;
 //[BACKPORT-BOUNDARY:pub_cat] 
 //[BACKPORT-BOUNDARY:pub_cat] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(16531,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(16533,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(16535) == 2" );
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(16531,HUNTING) == 2" );
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(16533,HUNTING) == 2" );
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(16535) == 2" );
 //[BACKPORT-BOUNDARY:pub_cat] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16530,PLAYTIME) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16532,PLAYTIME) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16534,PLAYTIME) == 2" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16530,PLAYTIME) == 2" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16532,PLAYTIME) == 2" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16534,PLAYTIME) == 2" );
 //[BACKPORT-BOUNDARY:pub_cat] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 215 && (checkquest(16531,HUNTING) == -1 && checkquest(16530,PLAYTIME) == -1)" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 215 && (checkquest(16533,HUNTING) == -1 && checkquest(16532,PLAYTIME) == -1)" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 215 && (isbegin_quest(16535) == 0 && checkquest(16534,PLAYTIME) == -1)" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 215 && (checkquest(16531,HUNTING) == -1 && checkquest(16530,PLAYTIME) == -1)" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 215 && (checkquest(16533,HUNTING) == -1 && checkquest(16532,PLAYTIME) == -1)" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 215 && (isbegin_quest(16535) == 0 && checkquest(16534,PLAYTIME) == -1)" );
 //[BACKPORT-BOUNDARY:pub_cat] 	end;
 //[BACKPORT-BOUNDARY:pub_cat] }
 
@@ -1924,13 +1924,13 @@ ein_fild08,158,96,3	script	Lana#ami	4_M_ILYA,{
 //[BACKPORT-BOUNDARY:pub_cat] 	end;
 //[BACKPORT-BOUNDARY:pub_cat] 
 //[BACKPORT-BOUNDARY:pub_cat] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(16537,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(16539,HUNTING) == 2" );
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(16537,HUNTING) == 2" );
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(16539,HUNTING) == 2" );
 //[BACKPORT-BOUNDARY:pub_cat] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16536,PLAYTIME) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16538,PLAYTIME) == 2" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16536,PLAYTIME) == 2" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16538,PLAYTIME) == 2" );
 //[BACKPORT-BOUNDARY:pub_cat] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 230 && (checkquest(16537,HUNTING) == -1 && checkquest(16536,PLAYTIME) == -1)" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 230 && (checkquest(16539,HUNTING) == -1 && checkquest(16538,PLAYTIME) == -1)" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 230 && (checkquest(16537,HUNTING) == -1 && checkquest(16536,PLAYTIME) == -1)" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 230 && (checkquest(16539,HUNTING) == -1 && checkquest(16538,PLAYTIME) == -1)" );
 //[BACKPORT-BOUNDARY:pub_cat] 	end;
 //[BACKPORT-BOUNDARY:pub_cat] }
