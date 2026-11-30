@@ -28,6 +28,7 @@ map: gef_fild01
 map: gef_fild03
 map: gef_fild05
 map: gef_fild09
+map: harboro1
 map: iz_dun01
 map: iz_dun02
 map: iz_dun03
@@ -75,6 +76,7 @@ map: prt_fild06
 map: prt_fild07
 map: prt_fild08
 map: prt_fild09
+map: que_avan01
 map: sec_in02
 map: spl_fild02
 map: splendide

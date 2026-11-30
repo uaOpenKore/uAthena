@@ -841,3 +841,21 @@ nyd_dun01
 nyd_dun02
 que_dan01
 que_dan02
+// 30.11: in maps_athena.conf and uGATs but never indexed, so the map-server dropped them (S.: the missing maps)
+amicitia1
+grademk
+lhz_d_n2
+lhz_dun_n
+ordeal_a00
+ordeal_a02
+rgsr_in
+rwc01
+rwc02
+rwc03
+verus04
+que_avan01
+gef_d01_i
+pay_d03_i
+harboro1
+t_garden
+paramk

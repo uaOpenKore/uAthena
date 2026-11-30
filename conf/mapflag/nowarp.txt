@@ -40,3 +40,24 @@ schg_cas04	mapflag	nowarp
 schg_cas05	mapflag	nowarp
 arug_cas04	mapflag	nowarp
 arug_cas05	mapflag	nowarp
+// as in rAthena and Hercules (S. 2026-11-30: "bring back noteleport, nowarp, nomemo"; undoes bdd6cb61 for nomemo)
+arug_cas01	mapflag	nowarp
+arug_cas02	mapflag	nowarp
+arug_cas03	mapflag	nowarp
+lhz_d_n2	mapflag	nowarp
+lhz_dun_n	mapflag	nowarp
+p_track01	mapflag	nowarp
+p_track02	mapflag	nowarp
+poring_w01	mapflag	nowarp
+poring_w02	mapflag	nowarp
+que_ba	mapflag	nowarp
+schg_cas01	mapflag	nowarp
+schg_cas02	mapflag	nowarp
+schg_cas03	mapflag	nowarp
+turbo_e_16	mapflag	nowarp
+turbo_e_4	mapflag	nowarp
+turbo_e_8	mapflag	nowarp
+turbo_n_1	mapflag	nowarp
+turbo_n_16	mapflag	nowarp
+turbo_n_4	mapflag	nowarp
+turbo_n_8	mapflag	nowarp
