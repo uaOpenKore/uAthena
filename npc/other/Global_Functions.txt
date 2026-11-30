@@ -324,3 +324,26 @@ function	script	F_MvpAnnounce	{
 		announce "[MVP] " + getarg(0) + " was defeated on " + getarg(1) + ". Back in " + .@t$ + ".",0;
 	return;
 }
+
+//////////////////////////////////////////////////////////////////////////////////
+// [eden] rAthena's F_InsertPlural / F_GetPlural, simplified (S. 2026-12-01: the Eden NPCs use them).
+// -- callfunc("F_InsertPlural",<amount>,"<noun>") -> "1 Apple", "5 Apples", "2 Boxes", "3 Cherries"
+// -- callfunc("F_GetPlural","<noun>") -> the noun in the plural
+//////////////////////////////////////////////////////////////////////////////////
+function	script	F_GetPlural	{
+	set .@w$, getarg(0);
+	set .@n, getstrlen(.@w$);
+	if (.@n < 2) return .@w$ + "s";
+	set .@a$, charat(.@w$, .@n - 1);
+	set .@b$, charat(.@w$, .@n - 2);
+	if (.@a$ == "s" || .@a$ == "x" || .@a$ == "z" || (.@a$ == "h" && (.@b$ == "s" || .@b$ == "c")))
+		return .@w$ + "es";
+	if (.@a$ == "y" && .@b$ != "a" && .@b$ != "e" && .@b$ != "o" && .@b$ != "u")
+		return substr(.@w$, 0, .@n - 2) + "ies";
+	return .@w$ + "s";
+}
+
+function	script	F_InsertPlural	{
+	if (getarg(0) == 1) return getarg(0) + " " + getarg(1);
+	return getarg(0) + " " + callfunc("F_GetPlural", getarg(1));
+}
