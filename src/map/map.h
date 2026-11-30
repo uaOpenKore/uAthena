@@ -1248,6 +1248,7 @@ struct chat_data {
 	struct map_session_data* usersd[20];
 	struct block_list* owner;
 	char npc_event[50];
+	int zeny, minLvl, maxLvl;        // [chatreq] an NPC room's fee and level range (eAthena's waitingroom 6-8)
 };
 
 enum _sp {

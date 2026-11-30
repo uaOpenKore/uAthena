@@ -4221,7 +4221,7 @@ struct script_function buildin_func[] = {
 	BUILDIN_DEF(skillpointcount,""),
 	BUILDIN_DEF(changebase,"i"),
 	BUILDIN_DEF(changesex,""),
-	BUILDIN_DEF(waitingroom,"si??"),
+	BUILDIN_DEF(waitingroom,"si?????"),
 	BUILDIN_DEF(delwaitingroom,"?"),
 	BUILDIN_DEF2(waitingroomkickall,"kickwaitingroomall","?"),
 	BUILDIN_DEF(enablewaitingroomevent,"?"),
@@ -9523,8 +9523,16 @@ BUILDIN_FUNC(waitingroom)
 		ev = script_getstr(st, 4);
 		trigger = limit;
 	}
-	if( (nd=(struct npc_data *)map_id2bl(st->oid)) != NULL )
+	if( (nd=(struct npc_data *)map_id2bl(st->oid)) != NULL ) {
+		struct chat_data* cd;
 		chat_createnpcchat(nd, title, limit, pub, trigger, ev);
+		// [chatreq] eAthena's ,<zeny>,<min level>,<max level> after the trigger (the arena rooms)
+		if( script_hasdata(st,6) && (cd = (struct chat_data*)map_id2bl(nd->chat_id)) != NULL ) {
+			cd->zeny = script_getnum(st,6);
+			if( script_hasdata(st,7) ) cd->minLvl = script_getnum(st,7);
+			if( script_hasdata(st,8) ) cd->maxLvl = script_getnum(st,8);
+		}
+	}
 	return 0;
 }
 
@@ -9692,6 +9700,15 @@ BUILDIN_FUNC(warpwaitingpc)
 			ShowDebug("script:warpwaitingpc: no user in chat room position 0 (cd->users=%d,%d/%d)\n", cd->users, i, n);
 			mapreg_setreg(add_str("$@warpwaitingpc")+(i<<24), 0);
 			continue;// Broken npc chat room?
+		}
+
+		if( cd->zeny > 0 ) {// [chatreq] the room's fee: who cannot pay stays
+			if( sd->status.zeny < cd->zeny ) {
+				chat_leavechat(sd);
+				continue;
+			}
+			pc_payzeny(sd, cd->zeny);
+			log_zeny(sd, "N", sd, -cd->zeny);
 		}
 
 		mapreg_setreg(add_str("$@warpwaitingpc")+(i<<24), sd->bl.id);

@@ -103,6 +103,17 @@ int chat_joinchat(struct map_session_data* sd, int chatid, const char* pass)
 		clif_joinchatfail(sd,1);
 		return 0;
 	}
+	// [chatreq] an NPC room with a level range / a fee (eAthena: the arena waiting rooms, S. 2026-11-30)
+	if (cd->owner && cd->owner->type == BL_NPC) {
+		if (sd->status.base_level < cd->minLvl || sd->status.base_level > cd->maxLvl) {
+			clif_joinchatfail(sd, sd->status.base_level < cd->minLvl ? 5 : 6);
+			return 0;
+		}
+		if (cd->zeny > 0 && sd->status.zeny < cd->zeny) {
+			clif_joinchatfail(sd,4);
+			return 0;
+		}
+	}
 
 	pc_stop_walking(sd,1);
 	cd->usersd[cd->users] = sd;
@@ -287,6 +298,7 @@ int chat_createnpcchat(struct npc_data* nd, const char* title, int limit, bool p
 	cd = chat_createchat(&nd->bl, title, "", limit, pub, trigger, ev);
 	if (cd)
 	{
+		cd->zeny = 0; cd->minLvl = 1; cd->maxLvl = MAX_LEVEL; // [chatreq] set by waitingroom when it has them
 		nd->chat_id = cd->bl.id;
 		clif_dispchat(cd,0);
 	}
