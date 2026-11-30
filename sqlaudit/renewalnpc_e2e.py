@@ -11,6 +11,7 @@ import rostub  # noqa: E402
 from e2elib import Stream, load_lengths, enter_map, chat  # noqa: E402
 SP = os.path.dirname(os.path.abspath(__file__))
 run = sys.argv[1]; PER = int(sys.argv[2]) if len(sys.argv) > 2 else 40
+DIRS = sys.argv[3:] or ["re_quests"]  # dirs under npc/backport
 MYSQL = ["mysql", "--no-defaults", "-h127.0.0.1", "-P13306", "-uroot", "ragnarok", "-N", "-B", "-e"]
 def sql(q): return subprocess.run(MYSQL + [q], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True).stdout.strip()
 def srv(a): subprocess.run([os.path.join(SP, "srv.sh"), a, run], stdout=subprocess.DEVNULL)
@@ -34,12 +35,13 @@ def cells(m):
             return _cache[m]
     _cache[m] = None
     return None
-QD = os.path.join(run, "npc/backport/re_quests")
+LOADED = set(l.split("npc:", 1)[1].strip() for c in ("npc/scripts_athena.conf",) for l in open(os.path.join(run, c)) if l.startswith("npc:"))
 rx = re.compile(r"^([a-z0-9_]+),(\d+),(\d+),\d+\t(?:script|duplicate\([^)]*\))\t([^\t]+)\t([^,\t{]+)")
 targets = []
-for f in sorted(os.listdir(QD)):
+for f in sorted(os.path.join(d, x) for d in DIRS for x in os.listdir(os.path.join(run, "npc/backport", d))):
+    if "npc/backport/" + f not in LOADED: continue
     n = 0
-    for l in open(os.path.join(QD, f), encoding="latin-1"):
+    for l in open(os.path.join(run, "npc/backport", f), encoding="latin-1"):
         m = rx.match(l)
         if not m or m.group(5).strip() in ("-1", "HIDDEN_NPC", "HIDDEN_WARP_NPC", "WARPNPC", "111", "139", "844", "45"): continue
         if not cells(m.group(1)): continue
