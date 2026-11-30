@@ -1,11 +1,32 @@
 //Reset NPC for Athena by Script&DB Team 
+// [resetlimit] S. 2026-11-30: the Reset Girl gives 10 skill resets and 10 stat resets per job, counted in
+// the permanent char variables RESET_SKILL_USED / RESET_STAT_USED (no DB column); a job change starts a
+// fresh 10 + 10 (RESET_JOB remembers the job they count for). The NPC shows what is left before and
+// after; at 0 it refuses. The novice Hypnotists and the Neuralizer do not count.
+function	script	F_ResetLeft	{
+	// getarg(0): 0 = skill resets, 1 = stat resets -> resets this character has left
+	if (RESET_JOB != Class + 1) {  // +1: an unset variable reads 0, which is the Novice's Class
+		set RESET_JOB, Class + 1;
+		set RESET_SKILL_USED, 0;
+		set RESET_STAT_USED, 0;
+	}
+	set .@limit, 10;
+	if (getarg(0) == 0) set .@left, .@limit - RESET_SKILL_USED;
+	else set .@left, .@limit - RESET_STAT_USED;
+	if (.@left < 0) set .@left, 0;
+	return .@left;
+}
+
 prontera.gat,150,193,4	script	Reset Girl	124,{
+	set .@sk, callfunc("F_ResetLeft",0);
+	set .@st, callfunc("F_ResetLeft",1);
 	if (#gl_lang == 1) {
 		mes "[Дівчина Скидання]";
 		mes "Я допоможу тобі скинути параметри.";
 		mes "Скинути Навички: 5,000z";
 		mes "Скинути Стати: 5,000z";
 		mes "Скинути Все: 9,000z";
+		mes "Залишилось скидань: навички ^0000FF" + .@sk + "^000000 з 10, стати ^0000FF" + .@st + "^000000 з 10.";
 		mes "Будь ласка, обери послугу:";
 	}
 	if (#gl_lang < 1) {
@@ -14,6 +35,7 @@ prontera.gat,150,193,4	script	Reset Girl	124,{
 		mes "Reset Stats: 5,000z";
 		mes "Reset Skills: 5,000z";
 		mes "Reset Both: 9,000z";
+		mes "Resets left: skills ^0000FF" + .@sk + "^000000 of 10, stats ^0000FF" + .@st + "^000000 of 10.";
 		mes "Please select the service you want:";
 	}
 	next;
@@ -22,43 +44,51 @@ prontera.gat,150,193,4	script	Reset Girl	124,{
 	if (#gl_lang < 1) menu "^FF3355Reset Skills",L0,"Reset Stats",L1,"Reset Both^000000",L2,"Quit",LEnd;
 
 L0:
-	if (#gl_lang == 1) mes "[Дівчина Скидання]";
-	if (#gl_lang < 1) mes "[Reset Girl]";
-	
-	if (Zeny < 5000) goto NeedZenys;
-	
-	if (#gl_lang == 1) mes "Гаразд, починаємо... Пам'ятай, зміни набудуть чинності лише після того, як ти перезайдеш у гру!";
-	if (#gl_lang < 1) mes "Alright, here we go now.. Remember, changes won't take effect until you log back on!";
-	
-	set Zeny,Zeny-5000;
-	ResetSkill;
-	close;
-
+	set .@cost, 5000; set .@dsk, 1; set .@dst, 0;
+	goto L_Do;
 L1:
-	if (#gl_lang == 1) mes "[Дівчина Скидання]";
-	if (#gl_lang < 1) mes "[Reset Girl]";
-	
-	if (Zeny < 5000) goto NeedZenys;
-	
-	if (#gl_lang == 1) mes "Гаразд, починаємо... Пам'ятай, зміни набудуть чинності лише після того, як ти перезайдеш у гру!";
-	if (#gl_lang < 1) mes "Alright, here we go now.. Remember, changes won't take effect until you log back on!";
-	
-	set Zeny,Zeny-5000;
-	ResetStatus;
-	close;
-
+	set .@cost, 5000; set .@dsk, 0; set .@dst, 1;
+	goto L_Do;
 L2:
+	set .@cost, 9000; set .@dsk, 1; set .@dst, 1;
+	goto L_Do;
+
+L_Do:
 	if (#gl_lang == 1) mes "[Дівчина Скидання]";
 	if (#gl_lang < 1) mes "[Reset Girl]";
-	
-	if (Zeny < 9000) goto NeedZenys;
-	
+	if ((.@dsk && .@sk < 1) || (.@dst && .@st < 1)) {
+		if (#gl_lang == 1) mes "На жаль, у цього персонажа не залишилось " + ((.@dsk && .@sk < 1) ? "скидань навичок" : "скидань статів") + ".";
+		if (#gl_lang < 1) mes "Sorry, this character has no " + ((.@dsk && .@sk < 1) ? "skill" : "stat") + " resets left.";
+		close;
+	}
+	if (Zeny < .@cost) goto NeedZenys;
+	if (#gl_lang == 1) {
+		mes "Після цього залишиться: навички " + (.@sk - .@dsk) + " з 10, стати " + (.@st - .@dst) + " з 10.";
+		mes "Продовжити?";
+	}
+	if (#gl_lang < 1) {
+		mes "After this you will have left: skills " + (.@sk - .@dsk) + " of 10, stats " + (.@st - .@dst) + " of 10.";
+		mes "Continue?";
+	}
+	next;
+	if (#gl_lang == 1) { if (select("Так:Ні") != 1) close; }
+	if (#gl_lang < 1) { if (select("Yes:No") != 1) close; }
+	if (#gl_lang == 1) mes "[Дівчина Скидання]";
+	if (#gl_lang < 1) mes "[Reset Girl]";
+	if (Zeny < .@cost) goto NeedZenys;  // checked again: the zeny can change during the dialog
+
 	if (#gl_lang == 1) mes "Гаразд, починаємо... Пам'ятай, зміни набудуть чинності лише після того, як ти перезайдеш у гру!";
 	if (#gl_lang < 1) mes "Alright, here we go now.. Remember, changes won't take effect until you log back on!";
-	
-	set Zeny,Zeny-9000;
-	ResetSkill;
-	ResetStatus;
+
+	set Zeny,Zeny-.@cost;
+	if (.@dsk) {
+		set RESET_SKILL_USED, RESET_SKILL_USED + 1;
+		ResetSkill;
+	}
+	if (.@dst) {
+		set RESET_STAT_USED, RESET_STAT_USED + 1;
+		ResetStatus;
+	}
 	close;
 
 NeedZenys:
