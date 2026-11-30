@@ -2397,6 +2397,8 @@ int status_calc_pc(struct map_session_data* sd,int first)
 	// Weight
 	if((skill=pc_checkskill(sd,MC_INCCARRY))>0)
 		sd->max_weight += 2000*skill;
+	if((skill=pc_checkskill(sd,681))>0) // [eden] ALL_INCCARRY, the Gym Pass: +200 weight per level
+		sd->max_weight += 2000*skill;
 	if(pc_isriding(sd) && pc_checkskill(sd,KN_RIDING)>0)
 		sd->max_weight += 10000;
 	if(sd->sc.data[SC_KNOWLEDGE].timer != -1)

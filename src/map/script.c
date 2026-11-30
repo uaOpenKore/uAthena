@@ -3834,7 +3834,9 @@ BUILDIN_FUNC(getsavepoint);	//Lorky [Lupus]
 BUILDIN_FUNC(npcspeed); // [Valaris]
 BUILDIN_FUNC(npcwalkto); // [Valaris]
 BUILDIN_FUNC(npcstop); // [Valaris]
-BUILDIN_FUNC(getmapxy);  //get map position for player/npc/pet/mob by Lorky [Lupus]
+BUILDIN_FUNC(getmapxy);
+BUILDIN_FUNC(sscanf); // [eden]
+BUILDIN_FUNC(consumeitem);  //get map position for player/npc/pet/mob by Lorky [Lupus]
 BUILDIN_FUNC(checkoption1); // [celest]
 BUILDIN_FUNC(checkoption2); // [celest]
 BUILDIN_FUNC(guildgetexp); // [celest]
@@ -4227,6 +4229,8 @@ struct script_function buildin_func[] = {
 	BUILDIN_DEF(npcspeed,"i"), // [Valaris]
 	BUILDIN_DEF(npcwalkto,"ii"), // [Valaris]
 	BUILDIN_DEF(npcstop,""), // [Valaris]
+	BUILDIN_DEF(sscanf,"ss*"), // [eden]
+	BUILDIN_DEF(consumeitem,"v"),
 	BUILDIN_DEF(getmapxy,"siii*"),	//by Lorky [Lupus]
 	BUILDIN_DEF(checkoption1,"i"),
 	BUILDIN_DEF(checkoption2,"i"),
@@ -11893,6 +11897,69 @@ BUILDIN_FUNC(getsavepoint)
   *                     0        - success
   *                     -1       - some error, MapName$,MapX,MapY contains unknown value.
   *------------------------------------------*/
+/// [eden] sscanf(<str>,<format>{,<var>...}): rAthena's subset -- %s reads a word, %d a number, whitespace in the
+/// format skips any whitespace, other characters must match. Returns how many variables were set.
+BUILDIN_FUNC(sscanf)
+{
+	const char* s = script_getstr(st,2);
+	const char* f = script_getstr(st,3);
+	int argi = 4, count = 0;
+	while (*f) {
+		if (ISSPACE(*f)) { while (ISSPACE(*f)) f++; while (ISSPACE(*s)) s++; continue; }
+		if (*f == '%' && (f[1] == 's' || f[1] == 'd')) {
+			char buf[256];
+			int n = 0, num;
+			char* name;
+			struct map_session_data* tsd = NULL;
+			if (!script_hasdata(st,argi) || !data_isreference(script_getdata(st,argi)))
+				break;
+			while (ISSPACE(*s)) s++;
+			if (f[1] == 's') {
+				while (*s && !ISSPACE(*s) && n < (int)sizeof(buf) - 1) buf[n++] = *s++;
+			} else {
+				if (*s == '-' || *s == '+') buf[n++] = *s++;
+				while (ISDIGIT(*s) && n < (int)sizeof(buf) - 1) buf[n++] = *s++;
+				if (n == 0 || (n == 1 && !ISDIGIT(buf[0]))) break;
+			}
+			if (n == 0) break;
+			buf[n] = '\0';
+			num = st->stack->stack_data[st->start+argi].u.num;
+			name = (char *)(str_buf+str_data[num&0x00ffffff].str);
+			if (not_server_variable(*name) && (tsd = script_rid2sd(st)) == NULL)
+				break;
+			if (name[strlen(name)-1] == '$')
+				set_reg(st, tsd, num, name, (void*)buf, script_getref(st,argi));
+			else
+				set_reg(st, tsd, num, name, (void*)(intptr_t)atoi(buf), script_getref(st,argi));
+			argi++; count++; f += 2;
+			continue;
+		}
+		if (*s != *f) break;
+		s++; f++;
+	}
+	script_pushint(st, count);
+	return 0;
+}
+
+/// [eden] consumeitem <item id>|"<item name>": runs the item's use script for the attached player, no item needed.
+BUILDIN_FUNC(consumeitem)
+{
+	struct map_session_data* sd = script_rid2sd(st);
+	struct item_data* id;
+	struct script_data* data = script_getdata(st,2);
+	if (sd == NULL)
+		return 0;
+	get_val(st, data);
+	id = data_isstring(data) ? itemdb_searchname(conv_str(st, data)) : itemdb_exists(conv_num(st, data));
+	if (id == NULL) {
+		ShowWarning("buildin_consumeitem: no such item.\n");
+		return 0;
+	}
+	if (id->script)
+		run_script(id->script, 0, sd->bl.id, fake_nd->bl.id);
+	return 0;
+}
+
 BUILDIN_FUNC(getmapxy)
 {
 	struct block_list *bl = NULL;

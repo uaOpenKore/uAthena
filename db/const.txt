@@ -1945,3 +1945,6 @@ SATURDAY	6
 // [agit2] setcell types (only cell_walkable has an effect here)
 cell_walkable	0
 cell_shootable	1
+VIP_STATUS_ACTIVE	1
+VIP_STATUS_EXPIRE	2
+VIP_STATUS_REMAINING	3

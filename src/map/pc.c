@@ -1577,7 +1577,7 @@ int pc_calc_skilltree(struct map_session_data *sd)
 	}
 	
 	for(i=0;i<MAX_SKILL;i++){ 
-		if (sd->status.skill[i].flag != 13) //Don't touch plagiarized skills
+		if (sd->status.skill[i].flag != 13 && !(i == 681 && sd->status.skill[i].lv > 0)) //Don't touch plagiarized skills; [eden] nor the Gym Pass (ALL_INCCARRY), in no tree
 			sd->status.skill[i].id=0; //First clear skills.
 	}
 
@@ -5686,6 +5686,8 @@ int pc_resetskill(struct map_session_data* sd, int flag)
 
 		inf2 = skill_get_inf2(i);
 
+		if(i == 681) // [eden] the Gym Pass (ALL_INCCARRY) is bought, not learned: a skill reset keeps it
+			continue;
 		if(inf2&(INF2_WEDDING_SKILL|INF2_SPIRIT_SKILL)) //Avoid reseting wedding/linker skills.
 			continue;
 
