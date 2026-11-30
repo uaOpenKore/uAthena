@@ -306,3 +306,21 @@ function	script	F_Load2Skills	{
 	set ADV_QSK2,0; //Clear var
 	return;
 }
+
+//== F_MvpAnnounce: the MVP respawn announce for script-summoned MVPs =======
+// [mvpannounce] S. 2026-11-30: the map-server announces a SPAWNED MVP's death with its respawn time
+// (mob_setdelayspawn); MVPs that a script summons (quest bosses, invasions) never went through it, so
+// BornRok's MVP timer stayed off. Same text, same switch (battle flag mvp_respawn_announce); the killer is
+// the attached player, if any. Keep the format, BornRok parses it:
+// "[MVP] <name> was defeated [by <player> ]on <map>. Back in H:MM:SS."
+// getarg(0) = mob name, getarg(1) = map, getarg(2) = seconds until it can be back
+function	script	F_MvpAnnounce	{
+	if (!getbattleflag("mvp_respawn_announce")) return;
+	set .@s, getarg(2);
+	set .@t$, (.@s / 3600) + ":" + ((.@s / 60 % 60) < 10 ? "0" : "") + (.@s / 60 % 60) + ":" + ((.@s % 60) < 10 ? "0" : "") + (.@s % 60);
+	if (playerattached())
+		announce "[MVP] " + getarg(0) + " was defeated by " + strcharinfo(0) + " on " + getarg(1) + ". Back in " + .@t$ + ".",0;
+	else
+		announce "[MVP] " + getarg(0) + " was defeated on " + getarg(1) + ". Back in " + .@t$ + ".",0;
+	return;
+}

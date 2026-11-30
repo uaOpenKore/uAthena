@@ -37,6 +37,9 @@ while(1)
 		if($@metaspawn == 6)areamonster "lhz_dun03.gat",1,1,300,300,"High Wizard Katrinn",1651,1,"Lhzdun03monster::OnMonsterDead";
 		end;
 OnMonsterDead:
+	// [mvpannounce] the next of the six comes 2 h after this death (OnTimer7200000 loops back to the spawn)
+	setarray .@mvp$[1],"Lord Knight Seyren","Assassin Cross Eremes","Whitesmith Harword","High Priest Magaleta","Sniper Shecil","High Wizard Katrinn";
+	callfunc "F_MvpAnnounce",.@mvp$[$@metaspawn],"lhz_dun03",7200;
 	initnpctimer;
 	setnpctimer 0;
 	end;
