@@ -467,7 +467,8 @@ CREATE TABLE `loginlog` (
   `rcode` tinyint(4) NOT NULL default '0',
   `log` varchar(255) NOT NULL default '',
   INDEX (`ip`),
-  INDEX `user_time` (`user`, `time`)
+  INDEX `user_time` (`user`, `time`),
+  INDEX `time` (`time`)
 ) TYPE=MyISAM;
 
 --

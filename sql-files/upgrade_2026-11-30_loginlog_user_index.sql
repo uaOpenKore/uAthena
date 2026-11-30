@@ -6,3 +6,7 @@
 --   mysql ragnarok < sql-files/upgrade_2026-11-30_loginlog_user_index.sql
 -- "Duplicate key name" = the index is there already -- harmless.
 ALTER TABLE `loginlog` ADD INDEX `user_time` (`user`, `time`);
+-- For the newest logins of MANY accounts at once (the site passes ~200 farm logins): with an index on `time` alone
+-- the site's query can walk back from the newest rows -- select ... from `loginlog` FORCE INDEX (`time`) where
+-- `user` in (...) order by `time` desc limit 5 -- instead of reading every row of every listed account and sorting.
+ALTER TABLE `loginlog` ADD INDEX `time` (`time`);
