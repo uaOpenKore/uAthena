@@ -163,6 +163,7 @@ int autosave_interval = DEFAULT_AUTOSAVE_INTERVAL;
 int minsave_interval = 100;
 int save_settings = 0xFFFF;
 int agit_flag = 0;
+int agit2_flag = 0; // [agit2] WoE SE (Arunafeltz / Schwaltzvalt castles), S. 2026-11-30
 int night_flag = 0; // 0=day, 1=night [Yor]
 
 struct charid2nick {
@@ -2394,13 +2395,13 @@ int map_getcellp(struct map_data* m,int x,int y,cell_t cellchk)
 			if (type3 >= battle_config.cell_stack_limit) return 0;
 #endif
 		case CELL_CHKREACH:
-			return (type!=1 && type!=5 && !(type2&CELL_ICEWALL));
+			return (type!=1 && type!=5 && !(type2&(CELL_ICEWALL|CELL_NOWALK)));
 		case CELL_CHKNOPASS:
 #ifdef CELL_NOSTACK
 			if (type3 >= battle_config.cell_stack_limit) return 1;
 #endif
 		case CELL_CHKNOREACH:
-			return (type==1 || type==5 || type2&CELL_ICEWALL);
+			return (type==1 || type==5 || type2&(CELL_ICEWALL|CELL_NOWALK));
 		case CELL_CHKSTACK:
 #ifdef CELL_NOSTACK
 			return (type3 >= battle_config.cell_stack_limit);
@@ -2455,6 +2456,12 @@ void map_setcell(int m,int x,int y,int cell)
 			break;
 		case CELL_SETICEWALL:
 			map[m].cell[j] |= CELL_ICEWALL;
+			break;
+		case CELL_SETNOWALK: // [agit2]
+			map[m].cell[j] |= CELL_NOWALK;
+			break;
+		case CELL_CLRNOWALK:
+			map[m].cell[j] &= ~CELL_NOWALK;
 			break;
 		case CELL_CLRICEWALL:
 			map[m].cell[j] &= ~CELL_ICEWALL;

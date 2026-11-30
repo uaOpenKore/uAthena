@@ -335,3 +335,10 @@ schg_cas05	mapflag	nobranch
 arug_cas04	mapflag	nobranch
 arug_cas05	mapflag	nobranch
 itemmall	mapflag	nobranch
+// WoE SE castles and guild dungeons: eAthena/rAthena flags (S. 2026-11-30)
+schg_cas01	mapflag	nobranch
+schg_cas02	mapflag	nobranch
+schg_cas03	mapflag	nobranch
+arug_cas01	mapflag	nobranch
+arug_cas02	mapflag	nobranch
+arug_cas03	mapflag	nobranch

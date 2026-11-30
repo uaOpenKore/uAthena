@@ -1,0 +1,27 @@
+//===== uAthena: War of Emperium SE schedule ==================
+//= eAthena npc/guild2/agit_start_se.txt with our times (S. 2026-11-30). WoE 1 here is Saturday 21:00-23:00
+//= (npc/guild/ev_agit_event.txt); WoE SE runs on Sunday 21:00-23:00 so that one guild can fight both.
+//= gettime(4): 0 = Sunday ... 6 = Saturday. @agitstart2 / @agitend2 start and stop it by hand.
+//============================================================
+-	script	Agit2_Event	-1,{
+	end;
+
+OnClock2100:	//start time for Sun(0)
+OnClock2300:	//end time for Sun(0)
+OnAgitInit2:
+	// starting time checks
+	if ((gettime(4)==0) && (gettime(3)>=21 && gettime(3)<23)) {
+		if (!agitcheck2()) {
+			AgitStart2;
+		}
+		end;
+	}
+	// end time checks
+	if ((gettime(4)==0) && (gettime(3)==23)) {
+		if (agitcheck2()) {
+			AgitEnd2;
+		}
+		end;
+	}
+	end;
+}

@@ -61,3 +61,12 @@ arug_cas05	mapflag	nowarpto
 que_san04	mapflag	nowarpto
 force_4-1	mapflag	nowarpto
 force_5-1	mapflag	nowarpto
+// WoE SE castles and guild dungeons: eAthena/rAthena flags (S. 2026-11-30)
+schg_cas01	mapflag	nowarpto
+schg_cas02	mapflag	nowarpto
+schg_cas03	mapflag	nowarpto
+arug_cas01	mapflag	nowarpto
+arug_cas02	mapflag	nowarpto
+arug_cas03	mapflag	nowarpto
+schg_dun01	mapflag	nowarpto
+arug_dun01	mapflag	nowarpto
