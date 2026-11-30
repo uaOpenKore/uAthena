@@ -4167,6 +4167,7 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 			if (sd->mission_mobid && mob_is_spawned(sd->mission_mobid) &&
 				(sd->mission_count || rnd()%100)) { //Cannot change target when already have one
 				clif_mission_info(sd, sd->mission_mobid, sd->mission_count);
+				mob_mission_hint(sd, sd->mission_mobid); // [tkhint]
 				clif_skill_fail(sd,skillid,0,0);
 				break;
 			}
@@ -4179,6 +4180,7 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 			sd->mission_count = 0;
 			pc_setglobalreg(sd,"TK_MISSION_ID", id);
 			clif_mission_info(sd, id, 0);
+			mob_mission_hint(sd, id); // [tkhint]
 			clif_skill_nodamage(src,bl,skillid,skilllv,1);
 		}
 		break;
