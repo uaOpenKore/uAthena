@@ -18,7 +18,8 @@ RA_ROOT = os.environ.get("RA_ROOT", "/tmp/rathena-ref")
 # Renewal zones already registered in uAthena db/map_index.txt (design §3).
 SCOPE_PREFIXES = ("dewata", "dew_", "dicastes", "dic_", "eclage", "ecl_",
                   "malangdo", "mal_", "malaya", "ma_fild", "ma_in", "ma_dun",
-                  "ma_scene", "ma_zif", "mora", "bif_fild")
+                  "ma_scene", "ma_zif", "mora", "bif_fild",
+                  "moc_para")  # Eden Group HQ rooms (S. 2026-12-01: "в эдене нету телепортов")
 
 def in_scope(m):
     return m.startswith(SCOPE_PREFIXES)
