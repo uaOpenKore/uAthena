@@ -153,6 +153,8 @@ OnTimer7980000:
 OnInvasionMonsters:
 	end;
 OnLoDDead:
+	// [mvpannounce] the next invasion: the loop restarts the 7980000 ms timer right after this
+	callfunc "F_MvpAnnounce","Lord Of Death","niflheim",7980;
 	killmonster "niflheim","NifInvasion::OnInvasionMonsters";
 	}
 }

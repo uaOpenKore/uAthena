@@ -3806,6 +3806,8 @@ OnStopTimer:
 	end;
 
 OnMyMobDead:
+	// [mvpannounce] the quest summons Ktullanux; it can be summoned again when OnTimer7200000 resets the floor
+	callfunc "F_MvpAnnounce","Ktullanux","ice_dun03",7200;
 	mapannounce "ice_dun03","Oh, Odin! Please protect this place from Thor's fierce fire!",bc_map,0xFF6633;
 	mapannounce "ice_dun03","Pzzzzz...Pzzzz...",bc_map,0x33FFFF;
 	donpcevent "ice_boss#on::OnStartTimer";
