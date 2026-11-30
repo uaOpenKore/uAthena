@@ -1,0 +1,23 @@
+// cloak_e2e only: cloaked NPCs (rAthena script(CLOAKED) / cloak*npc*, S. 2026-11-30).
+prt_fild08,170,370,4	script(CLOAKED)	CloakA#ct	4_F_BOMI,{
+	mes "I am CloakA";
+	close;
+}
+prt_fild08,172,370,4	script	CloakSelf#ct	1_M_01,{
+	mes "before " + isnpccloaked("CloakA#ct");
+	cloakoffnpcself "CloakA#ct";
+	mes "after " + isnpccloaked("CloakA#ct");
+	close;
+}
+prt_fild08,174,370,4	duplicate(dummy_cloaked_npc)	CloakDup#ct	4_F_BOMI
+prt_fild08,176,370,4	script	CloakAll#ct	1_M_01,{
+	cloakoffnpc "CloakB#ct";
+	mes "shown to all";
+	close;
+}
+prt_fild08,178,370,4	script(CLOAKED)	CloakB#ct	4_F_BOMI,{
+	end;
+}
+prt_fild08,180,370,4	script(DISABLED)	CloakOff#ct	1_M_01,{
+	end;
+}
