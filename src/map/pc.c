@@ -963,7 +963,7 @@ int pc_isequip(struct map_session_data *sd,int n)
 
 	if(item == NULL)
 		return 0;
-	if(item->elv && sd->status.base_level < (unsigned int)item->elv)
+	if(item->elv && !pc_reqlevel_ok(sd, item->elv)) // [lvl9970]
 		return 0;
 	if(item->sex != 2 && sd->status.sex != item->sex)
 		return 0;
@@ -3891,7 +3891,7 @@ int pc_isUseitem(struct map_session_data *sd,int n)
 	if(item->sex != 2 && sd->status.sex != item->sex)
 		return 0;
 	//Required level check
-	if(item->elv && sd->status.base_level < (unsigned int)item->elv)
+	if(item->elv && !pc_reqlevel_ok(sd, item->elv)) // [lvl9970]
 		return 0;
 
 	//Not equipable by class. [Skotlex]
@@ -5197,6 +5197,15 @@ int pc_gainexp(struct map_session_data *sd, struct block_list *src, unsigned int
 /*==========================================
  * Returns max level for this character.
  *------------------------------------------*/
+/// [lvl9970] A required base level: 100+ (Renewal items / content) means base 99 and job 70 here -- the server's
+/// max base level is 99 (S. 2026-11-30).
+bool pc_reqlevel_ok(struct map_session_data *sd, int lv)
+{
+	if (lv > 99)
+		return sd->status.base_level >= 99 && sd->status.job_level >= 70;
+	return sd->status.base_level >= (unsigned int)lv;
+}
+
 unsigned int pc_maxbaselv(struct map_session_data *sd)
 {
 	return max_level[sd->status.class_][0];

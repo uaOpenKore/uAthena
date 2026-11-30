@@ -2814,7 +2814,7 @@ S_Quest7990:
 	return;
 
 S_Quest89100:
-	if (BaseLevel < 100) {
+	if ((BaseLevel < 99 || JobLevel < 70)) {
 		mes "Uh-huh....";
 		mes "Hmm...";
 		mes "You seem like a cool-headed person. What do you think about the ice caves?";

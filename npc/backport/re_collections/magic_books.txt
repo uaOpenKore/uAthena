@@ -215,7 +215,7 @@ geffen_in,176,105,4	script	Master Velofos	1_M_WIZARD,{
 		mes "Don't try it out just to see what happens for yourself! Falling asleep while casting a spell? There's nothing more humiliating than that to magic practitioners like us.";
 		close;
 	case 6:
-		if ((BaseLevel > 139) && (getskilllv(2217) > 0 || getskilllv(2213) > 0)) {
+		if (((BaseLevel >= 99 && JobLevel >= 70)) && (getskilllv(2217) > 0 || getskilllv(2213) > 0)) {
 			if (mac_book < 1) {
 				mes "[Master Velofos]";
 				mes "I'm sorry, but could you ask someone else? I'm kind of busy right now.";
@@ -362,7 +362,7 @@ geffen_in,175,112,4	script	Lea	2_F_MAGICMASTER,{
 			mes "The ^4d4dffloan deposit is 500,000z^000000. The deposit has adjusted as the Magic Book has changed.";
 			close;
 		case 4:
-			if ((BaseLevel > 139) && (mac_book < 1) && ((getskilllv(2217) > 0) || (getskilllv(2213) > 0))) {
+			if (((BaseLevel >= 99 && JobLevel >= 70)) && (mac_book < 1) && ((getskilllv(2217) > 0) || (getskilllv(2213) > 0))) {
 				mes "[Lea]";
 				mes "Did... Did you just say the Ultimate Magic Book?";
 				next;
@@ -382,7 +382,7 @@ geffen_in,175,112,4	script	Lea	2_F_MAGICMASTER,{
 				set mac_book,1;
 				close;
 			}
-			if ((BaseLevel > 139) && (mac_book > 0) && ((getskilllv(2217) > 0) || (getskilllv(2213) > 0))) {
+			if (((BaseLevel >= 99 && JobLevel >= 70)) && (mac_book > 0) && ((getskilllv(2217) > 0) || (getskilllv(2213) > 0))) {
 				mes "[Lea]";
 				mes "You should ask Master Velofos for some information about that book.";
 				close;
@@ -428,7 +428,7 @@ mid_camp,255,244,4	script	Galfos	4_M_JOB_WIZARD,{
 		mes "Ah, I'll get myself in trouble if I stay here any longer. Maybe I'm already in...";
 		close;
 	}
-	if (BaseLevel < 140 || (getskilllv(2217) < 1 && getskilllv(2213) < 1)) {
+	if ((BaseLevel < 99 || JobLevel < 70) || (getskilllv(2217) < 1 && getskilllv(2213) < 1)) {
 		mes "[Galfos]";
 		mes "I'm sorry, but I don't talk to people that aren't even ready for this.";
 		close;
@@ -584,7 +584,7 @@ dic_in01,25,190,0	script	Mysterious Documents	CLEAR_NPC,{
 		erasequest 12165;
 		close;
 	}
-	if ((BaseLevel < 140) || (getskilllv(2217) < 1) && (getskilllv(2213) < 1)) {
+	if (((BaseLevel < 99 || JobLevel < 70)) || (getskilllv(2217) < 1) && (getskilllv(2213) < 1)) {
 		mes "The documents in this container aren't legible. It's no use trying to read them.";
 		close;
 	}

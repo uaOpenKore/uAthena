@@ -13,7 +13,7 @@
 //============================================================
 
 prt_in,136,34,3	script	Commander Joel#joel	1_M_ORIENT01,{
-	if (BaseLevel < 100) {
+	if ((BaseLevel < 99 || JobLevel < 70)) {
 		mes "[Commander Joel]";
 		mes "Hello, what business are you here for?";
 		next;
@@ -178,7 +178,7 @@ prt_in,124,21,1	script	 Member link#yeonsu	4_M_DEWWOMAN,{
 }
 
 pay_d03_i,149,34,5	script	Girocker#ziroker	4_M_ORIENT02,{
-	if (BaseLevel < 100)
+	if ((BaseLevel < 99 || JobLevel < 70))
 		end;
 	if (0 == 0) {
 		mes "[Girocker]";
@@ -309,7 +309,7 @@ pay_d03_i,149,34,5	script	Girocker#ziroker	4_M_ORIENT02,{
 	end;
 
 OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 100 && isbegin_quest(3470) == 2 && isbegin_quest(3446) == 0" );
+	questinfo( QTYPE_QUEST, QMARK_YELLOW, "(BaseLevel >= 99 && JobLevel >= 70) && isbegin_quest(3470) == 2 && isbegin_quest(3446) == 0" );
 
 	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3447,HUNTING) == 2" );
 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3446) == 2 && checkquest(3448,PLAYTIME) == -1 && checkquest(3447,HUNTING) == -1" );
@@ -318,14 +318,14 @@ OnInit:
 }
 
 ice_dun02,142,18,5	script	Elysia#elisia	4_F_OPERATION,{
-	if (BaseLevel < 120) {
+	if ((BaseLevel < 99 || JobLevel < 70)) {
 		mes "[Elysia]";
 		mes "Oh, must you have a hard time enduring the cold here?";
 		next;
 		mes "[Elysia]";
 		mes "Come back when you're a little hotter.";
 		next;
-		mes "^4d4dff== This is a level 120 or higher quest. ==^000000";
+		mes "^4d4dff== This is a level 99 (job 70) or higher quest. ==^000000";
 		close;
 	}
 	if (0 == 0) {
@@ -469,7 +469,7 @@ ice_dun02,142,18,5	script	Elysia#elisia	4_F_OPERATION,{
 	end;
 
 OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 120 && isbegin_quest(3470) == 2 && isbegin_quest(3449) == 0" );
+	questinfo( QTYPE_QUEST, QMARK_YELLOW, "(BaseLevel >= 99 && JobLevel >= 70) && isbegin_quest(3470) == 2 && isbegin_quest(3449) == 0" );
 
 	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3450,HUNTING) == 2" );
 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3449) == 2 && checkquest(3451,PLAYTIME) == -1 && checkquest(3450,HUNTING) == -1" );
@@ -478,7 +478,7 @@ OnInit:
 }
 
 gef_d01_i,122,237,3	script	Radimir#ridimir	8_F,{
-	if (BaseLevel < 130)
+	if ((BaseLevel < 99 || JobLevel < 70))
 		end;
 	if (0 == 0) {
 		mes "[Radimir]";
@@ -615,7 +615,7 @@ gef_d01_i,122,237,3	script	Radimir#ridimir	8_F,{
 	end;
 
 OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 130 && isbegin_quest(3470) == 2 && isbegin_quest(3452) == 0" );
+	questinfo( QTYPE_QUEST, QMARK_YELLOW, "(BaseLevel >= 99 && JobLevel >= 70) && isbegin_quest(3470) == 2 && isbegin_quest(3452) == 0" );
 
 	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3453,HUNTING) == 2" );
 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3452) == 2 && checkquest(3454,PLAYTIME) == -1 && checkquest(3453,HUNTING) == -1" );
@@ -1233,14 +1233,14 @@ OnInit:
 
 /*
 prt_fild01,131,364,5	script	Terrian#terian	4W_M_02,{
-	if (BaseLevel < 170) {
+	if ((BaseLevel < 99 || JobLevel < 70)) {
 		mes "[Terrian]";
 		mes "It's nice weather.";
 		next;
 		mes "[Terrian]";
 		mes "The weather is nice, but your level is low.";
 		next;
-		mes "^4d4dff== This is a level 170 or higher quest. ==^000000";
+		mes "^4d4dff== This is a level 99 (job 70) or higher quest. ==^000000";
 		close;
 	}
 	if (0 == 0) {
@@ -1390,7 +1390,7 @@ prt_fild01,131,364,5	script	Terrian#terian	4W_M_02,{
 	end;
 
 OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 170 && isbegin_quest(3470) == 2 && isbegin_quest(3464) == 0" );
+	questinfo( QTYPE_QUEST, QMARK_YELLOW, "(BaseLevel >= 99 && JobLevel >= 70) && isbegin_quest(3470) == 2 && isbegin_quest(3464) == 0" );
 
 	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3465,HUNTING) == 2" );
 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3464) == 2 && checkquest(3466,PLAYTIME) == -1 && checkquest(3465,HUNTING) == -1" );

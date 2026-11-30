@@ -38,13 +38,13 @@ moc_para01,37,95,5	script	Gelkah#1	4_F_GELKA,{
 		mes "Show me proof that you're part of the Eden Group or I have no business with you.";
 		mes "I'm giving requests to base level ^FF0000100 - 110^000000 adventurers.";
 	}
-	else if (BaseLevel < 100) {
-		mes "You're not a mature enough adventurer. You should be at least base level 100. So basically at least a third class.";
+	else if ((BaseLevel < 99 || JobLevel < 70)) {
+		mes "You're not a mature enough adventurer. You should be at least base level 99 (job 70). So basically at least a third class.";
 		next;
 		mes "[Gelkah]";
 		mes "The request is from ^FF0000somewhere else^000000 other than Midgard.";
 	}
-	else if (BaseLevel < 111) {
+	else if (BaseLevel < 256) {
 		if (para_100lv01 == 0) {
 			mes "Adventurers!";
 			//[BACKPORT-GAP:ET_SMILE] emotion ET_SMILE;
@@ -72,7 +72,7 @@ moc_para01,37,95,5	script	Gelkah#1	4_F_GELKA,{
 			else {
 				cutin "gelca03",2;
 				mes "[Gelkah]";
-				if (BaseLevel < 110)
+				if ((BaseLevel < 99 || JobLevel < 70))
 					mes "You think you're a veteran just because you've become a third class...";
 				else
 					mes "I know you're not exactly a novice but my Master thinks you're no different from one. In my opinion, You are a great adventurer!";
@@ -1020,10 +1020,10 @@ moc_para01,41,95,5	script	Rohtert#12	4_M_ROTERT,{
 		mes "......";
 		next;
 		mes "[Rohtert]";
-		if (BaseLevel < 100)
+		if ((BaseLevel < 99 || JobLevel < 70))
 			mes "Such a novice... go and train yourself more. What? Don't like the way I talk? Then get stronger.";
-		else if (BaseLevel > 110) {
-			mes "You are a little bit too mature of an adventurer. You have no business with me. Just leave. My business is with new third class adventurers up to level 110.";
+		else if (BaseLevel > 255) {
+			mes "You are a little bit too mature of an adventurer. You have no business with me. Just leave. My business is with new third class adventurers up to level 99 (job 70).";
 			if (checkquest(13047,PLAYTIME) == 2)
 				erasequest 13047;
 			if (checkquest(13049,PLAYTIME) == 2)
