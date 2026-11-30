@@ -1,0 +1,13 @@
+// eden_e2e only: sscanf and consumeitem ([eden] buildins, S. 2026-12-01).
+payon,170,138,4	script	EdenSscanf	1_M_01,{
+	set .@n, sscanf("Black Kitty Band", "%s Kitty Band", .@w$);
+	mes "word=" + .@w$ + " n=" + .@n;
+	set .@n, sscanf("12-34", "%d-%d", .@a, .@b);
+	mes "a=" + .@a + " b=" + .@b + " n=" + .@n;
+	close;
+}
+payon,176,138,4	script	EdenConsume	1_M_01,{
+	consumeitem 501;
+	mes "done";
+	close;
+}
