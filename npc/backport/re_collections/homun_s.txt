@@ -646,7 +646,7 @@
 //[BACKPORT-BOUNDARY:que_house_s] 		mes "why don't you take a look at that board?";
 //[BACKPORT-BOUNDARY:que_house_s] 		mes "The ^006400Homunculus Mutation System^000000 has ^0000FF5 different types^000000 of new mutations.";
 //[BACKPORT-BOUNDARY:que_house_s] 		next;
-		//[BACKPORT-GAP:getnpcid,ET_SURPRISE] emotion ET_SURPRISE, getnpcid(0, "Magic Board#homun_s");
+		//[BACKPORT-GAP:ET_SURPRISE] emotion ET_SURPRISE, getnpcid(0, "Magic Board#homun_s");
 //[BACKPORT-BOUNDARY:que_house_s] 		mes "[Jeyna]";
 //[BACKPORT-BOUNDARY:que_house_s] 		mes "Your ^FF4800Homunculus^000000 can mutate into any of the 5 different forms.";
 //[BACKPORT-BOUNDARY:que_house_s] 		next;
@@ -662,7 +662,7 @@
 //[BACKPORT-BOUNDARY:que_house_s] 		mes "skills such as Caprice will be";
 //[BACKPORT-BOUNDARY:que_house_s] 		mes "^006400retained and usable even after Mutation^000000.";
 //[BACKPORT-BOUNDARY:que_house_s] 		next;
-		//[BACKPORT-GAP:getnpcid,ET_SURPRISE] emotion ET_SURPRISE, getnpcid(0, "Magic Board#homun_s");
+		//[BACKPORT-GAP:ET_SURPRISE] emotion ET_SURPRISE, getnpcid(0, "Magic Board#homun_s");
 //[BACKPORT-BOUNDARY:que_house_s] 		mes "[Jeyna]";
 //[BACKPORT-BOUNDARY:que_house_s] 		mes "Take a look at the Magic Board behind me and decide for yourself.";
 //[BACKPORT-BOUNDARY:que_house_s] 		close2;
@@ -674,7 +674,7 @@
 //[BACKPORT-BOUNDARY:que_house_s] 		mes "[Jeyna]";
 //[BACKPORT-BOUNDARY:que_house_s] 		mes "Take a look at the board behind me, on the right.";
 //[BACKPORT-BOUNDARY:que_house_s] 		close2;
-		//[BACKPORT-GAP:getnpcid,ET_SURPRISE] emotion ET_SURPRISE, getnpcid(0, "Magic Board#homun_s");
+		//[BACKPORT-GAP:ET_SURPRISE] emotion ET_SURPRISE, getnpcid(0, "Magic Board#homun_s");
 //[BACKPORT-BOUNDARY:que_house_s] 		end;
 //[BACKPORT-BOUNDARY:que_house_s] 	} else if (checkquest(4158) > -1) {
 		//[BACKPORT-GAP:playbgm] playbgm "28.mp3"; // You're in Ruins
@@ -1324,7 +1324,7 @@ function	script	F_HomMutateInfo	{
 	//[BACKPORT-GAP:ET_SURPRISE] emotion ET_SURPRISE;
 //[BACKPORT-BOUNDARY:que_house_s] 	end;
 //[BACKPORT-BOUNDARY:que_house_s] OnTimer7000:
-	//[BACKPORT-GAP:getnpcid,ET_SURPRISE] emotion ET_SURPRISE, getnpcid(0, "#04homun_s");
+	//[BACKPORT-GAP:ET_SURPRISE] emotion ET_SURPRISE, getnpcid(0, "#04homun_s");
 //[BACKPORT-BOUNDARY:que_house_s] 	stopnpctimer;
 //[BACKPORT-BOUNDARY:que_house_s] 	initnpctimer;
 //[BACKPORT-BOUNDARY:que_house_s] 	end;
@@ -1341,7 +1341,7 @@ function	script	F_HomMutateInfo	{
 //[BACKPORT-BOUNDARY:que_house_s] }
 
 //[BACKPORT-BOUNDARY:que_house_s] que_house_s,23,46,3	script	#05homun_s	111,{
-	//[BACKPORT-GAP:getnpcid,ET_STARE_ABOUT] emotion ET_STARE_ABOUT, getnpcid(0, "Jonathan#homun_s");
+	//[BACKPORT-GAP:ET_STARE_ABOUT] emotion ET_STARE_ABOUT, getnpcid(0, "Jonathan#homun_s");
 //[BACKPORT-BOUNDARY:que_house_s] 	if (gethominfo(1) < 6048 || gethominfo(1) > 6052) { // Not mutated Homunculus-S
 //[BACKPORT-BOUNDARY:que_house_s] 		mes "[Jonathan]";
 //[BACKPORT-BOUNDARY:que_house_s] 		mes "Hwang~ Hwang!";
@@ -1356,7 +1356,7 @@ function	script	F_HomMutateInfo	{
 //[BACKPORT-BOUNDARY:que_house_s] 		mes "[Jonathan]";
 //[BACKPORT-BOUNDARY:que_house_s] 		mes "Hwang~?!";
 //[BACKPORT-BOUNDARY:que_house_s] 		next;
-		//[BACKPORT-GAP:getnpcid,ET_PROFUSELY_SWEAT] emotion ET_PROFUSELY_SWEAT, getnpcid(0, "Jonathan#homun_s");
+		//[BACKPORT-GAP:ET_PROFUSELY_SWEAT] emotion ET_PROFUSELY_SWEAT, getnpcid(0, "Jonathan#homun_s");
 //[BACKPORT-BOUNDARY:que_house_s] 		mes "[Jonathan]";
 //[BACKPORT-BOUNDARY:que_house_s] 		mes "*Sniff* ...";
 //[BACKPORT-BOUNDARY:que_house_s] 		next;

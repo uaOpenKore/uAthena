@@ -17,14 +17,14 @@
 	end;
 }
 
--	script	dummy_cloaked_npc	-1,{
+-	script(CLOAKED)	dummy_cloaked_npc	-1,{
 	end;
 }
 
--	script	dummy_disabled_npc	-1,{
+-	script(DISABLED)	dummy_disabled_npc	-1,{
 	end;
 }
 
--	script	dummy_hidden_npc	-1,{
+-	script(HIDDEN)	dummy_hidden_npc	-1,{
 	end;
 }

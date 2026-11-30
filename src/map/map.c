@@ -1848,6 +1848,11 @@ int map_quit(struct map_session_data *sd)
 		sd->reg = NULL;
 		sd->reg_num = 0;
 	}
+	if (sd->cloak_npc) { // [cloak]
+		aFree(sd->cloak_npc);
+		sd->cloak_npc = NULL;
+		sd->cloak_npc_num = sd->cloak_npc_max = 0;
+	}
 	if(sd->regstr)
 	{
 		aFree(sd->regstr);

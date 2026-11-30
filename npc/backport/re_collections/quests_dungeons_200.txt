@@ -351,17 +351,17 @@
 //[BACKPORT-BOUNDARY:pub_cat] 	end;
 //[BACKPORT-BOUNDARY:pub_cat] 
 //[BACKPORT-BOUNDARY:pub_cat] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(16524,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(16526,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(16528) == 2" );
+//[BACKPORT-BOUNDARY:pub_cat] 	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(16524,HUNTING) == 2" );
+//[BACKPORT-BOUNDARY:pub_cat] 	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(16526,HUNTING) == 2" );
+//[BACKPORT-BOUNDARY:pub_cat] 	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(16528) == 2" );
 //[BACKPORT-BOUNDARY:pub_cat] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16523,PLAYTIME) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16525,PLAYTIME) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16527,PLAYTIME) == 2" );
+//[BACKPORT-BOUNDARY:pub_cat] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16523,PLAYTIME) == 2" );
+//[BACKPORT-BOUNDARY:pub_cat] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16525,PLAYTIME) == 2" );
+//[BACKPORT-BOUNDARY:pub_cat] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16527,PLAYTIME) == 2" );
 //[BACKPORT-BOUNDARY:pub_cat] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 200 && (checkquest(16524,HUNTING) == -1 && checkquest(16523,PLAYTIME) == -1)" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 200 && (checkquest(16526,HUNTING) == -1 && checkquest(16525,PLAYTIME) == -1)" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 200 && (isbegin_quest(16528) == 0 && checkquest(16527,PLAYTIME) == -1)" );
+//[BACKPORT-BOUNDARY:pub_cat] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 200 && (checkquest(16524,HUNTING) == -1 && checkquest(16523,PLAYTIME) == -1)" );
+//[BACKPORT-BOUNDARY:pub_cat] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 200 && (checkquest(16526,HUNTING) == -1 && checkquest(16525,PLAYTIME) == -1)" );
+//[BACKPORT-BOUNDARY:pub_cat] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 200 && (isbegin_quest(16528) == 0 && checkquest(16527,PLAYTIME) == -1)" );
 //[BACKPORT-BOUNDARY:pub_cat] 	end;
 //[BACKPORT-BOUNDARY:pub_cat] }
 
@@ -441,7 +441,7 @@
 //[BACKPORT-BOUNDARY:sp_rudus3] 	end;
 //[BACKPORT-BOUNDARY:sp_rudus3] 
 //[BACKPORT-BOUNDARY:sp_rudus3] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(16521) == 1" );
+//[BACKPORT-BOUNDARY:sp_rudus3] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(16521) == 1" );
 //[BACKPORT-BOUNDARY:sp_rudus3] 	end;
 //[BACKPORT-BOUNDARY:sp_rudus3] }
 
@@ -482,7 +482,7 @@
 //[BACKPORT-BOUNDARY:sp_rudus4] 	close;
 //[BACKPORT-BOUNDARY:sp_rudus4] 
 //[BACKPORT-BOUNDARY:sp_rudus4] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(16528) == 1" );
+//[BACKPORT-BOUNDARY:sp_rudus4] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(16528) == 1" );
 //[BACKPORT-BOUNDARY:sp_rudus4] 	end;
 //[BACKPORT-BOUNDARY:sp_rudus4] }
 
@@ -1188,8 +1188,8 @@ OnInit:
 	end;
 }
 
-niflheim,160,106,3	duplicate(dummy_npc)	#lv200althema	CLEAR_NPC
-niflheim,165,105,3	duplicate(dummy_npc)	#lv200althema2	CLEAR_NPC
+//[BACKPORT-ORPHAN:dummy_npc] niflheim,160,106,3	duplicate(dummy_npc)	#lv200althema	CLEAR_NPC
+//[BACKPORT-ORPHAN:dummy_npc] niflheim,165,105,3	duplicate(dummy_npc)	#lv200althema2	CLEAR_NPC
 
 
 niflheim,143,125,6	script	Funny Gatekeeper's Friend#lv20	LUDE_GAL,{
@@ -1223,7 +1223,7 @@ niflheim,145,126,6	script	Angry Gatekeeper#lv200	GHOST_CUBE,{
 //[BACKPORT-BOUNDARY:nif_dun01] 	end;
 //[BACKPORT-BOUNDARY:nif_dun01] 
 //[BACKPORT-BOUNDARY:nif_dun01] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(8647) == 1" );
+//[BACKPORT-BOUNDARY:nif_dun01] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(8647) == 1" );
 //[BACKPORT-BOUNDARY:nif_dun01] 	end;
 //[BACKPORT-BOUNDARY:nif_dun01] }
 //[BACKPORT-BOUNDARY:nif_dun01] nif_dun01,133,198,3	duplicate(dummy_npc)	Exciting Cello#lv200	CLEAR_NPC
@@ -1278,7 +1278,7 @@ niflheim,145,126,6	script	Angry Gatekeeper#lv200	GHOST_CUBE,{
 //[BACKPORT-BOUNDARY:nif_dun02] 	end;
 //[BACKPORT-BOUNDARY:nif_dun02] 
 //[BACKPORT-BOUNDARY:nif_dun02] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(8656) == 1 && isbegin_quest(8659) == 0" );
+//[BACKPORT-BOUNDARY:nif_dun02] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(8656) == 1 && isbegin_quest(8659) == 0" );
 //[BACKPORT-BOUNDARY:nif_dun02] 	end;
 //[BACKPORT-BOUNDARY:nif_dun02] }
 
@@ -1308,7 +1308,7 @@ niflheim,145,126,6	script	Angry Gatekeeper#lv200	GHOST_CUBE,{
 //[BACKPORT-BOUNDARY:nif_dun02] 	end;
 //[BACKPORT-BOUNDARY:nif_dun02] 
 //[BACKPORT-BOUNDARY:nif_dun02] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(8656) == 1 && isbegin_quest(8658) == 0" );
+//[BACKPORT-BOUNDARY:nif_dun02] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(8656) == 1 && isbegin_quest(8658) == 0" );
 //[BACKPORT-BOUNDARY:nif_dun02] 	end;
 //[BACKPORT-BOUNDARY:nif_dun02] }
 
@@ -1366,7 +1366,7 @@ ein_fild08,158,96,3	script	Lana#ami	4_M_ILYA,{
 //[BACKPORT-BOUNDARY:pub_cat] 		mes "You buy it with your money.";
 //[BACKPORT-BOUNDARY:pub_cat] 		mes "By the way Gerbena, how is the Amicitia team?";
 //[BACKPORT-BOUNDARY:pub_cat] 		next;
-		//[BACKPORT-GAP:getnpcid,ET_PROFUSELY_SWAT] emotion ET_PROFUSELY_SWAT, getnpcid(0,"Gerbena#ami");
+		//[BACKPORT-GAP:ET_PROFUSELY_SWAT] emotion ET_PROFUSELY_SWAT, getnpcid(0,"Gerbena#ami");
 //[BACKPORT-BOUNDARY:pub_cat] 		mes "[Gerbena]";
 //[BACKPORT-BOUNDARY:pub_cat] 		mes "Well, that's... I've finished organizing for now.";
 //[BACKPORT-BOUNDARY:pub_cat] 		mes "However, it is true that the number of rebellions to be deployed is a bit short since the total number of members is small.";
@@ -1374,14 +1374,14 @@ ein_fild08,158,96,3	script	Lana#ami	4_M_ILYA,{
 //[BACKPORT-BOUNDARY:pub_cat] 		mes "[Ansuriya]";
 //[BACKPORT-BOUNDARY:pub_cat] 		mes "Hmm, what should I do? Gerbena. Do you want to go?";
 //[BACKPORT-BOUNDARY:pub_cat] 		next;
-		//[BACKPORT-GAP:getnpcid,ET_SWEAT] emotion ET_SWEAT, getnpcid(0,"Gerbena#ami");
+		//[BACKPORT-GAP:ET_SWEAT] emotion ET_SWEAT, getnpcid(0,"Gerbena#ami");
 //[BACKPORT-BOUNDARY:pub_cat] 		mes "[Gerbena]";
 //[BACKPORT-BOUNDARY:pub_cat] 		mes "Ah, take a look. My head is falling out just with all the staff.";
 //[BACKPORT-BOUNDARY:pub_cat] 		next;
 //[BACKPORT-BOUNDARY:pub_cat] 		mes "[Ansuriya]";
 //[BACKPORT-BOUNDARY:pub_cat] 		mes "What should I do? We need two teams per floor...";
 //[BACKPORT-BOUNDARY:pub_cat] 		next;
-		//[BACKPORT-GAP:getnpcid,ET_AHA] emotion ET_AHA, getnpcid(0,"Gerbena#ami");
+		//[BACKPORT-GAP:ET_AHA] emotion ET_AHA, getnpcid(0,"Gerbena#ami");
 //[BACKPORT-BOUNDARY:pub_cat] 		mes "[Gerbena]";
 //[BACKPORT-BOUNDARY:pub_cat] 		mes "You're a hero.";
 //[BACKPORT-BOUNDARY:pub_cat] 		mes "Can you help us?";
@@ -1692,51 +1692,51 @@ ein_fild08,158,96,3	script	Lana#ami	4_M_ILYA,{
 //[BACKPORT-BOUNDARY:pub_cat] 	close;
 //[BACKPORT-BOUNDARY:pub_cat] 
 //[BACKPORT-BOUNDARY:pub_cat] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(16531,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(16533,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(16535) == 2" );
+//[BACKPORT-BOUNDARY:pub_cat] 	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(16531,HUNTING) == 2" );
+//[BACKPORT-BOUNDARY:pub_cat] 	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(16533,HUNTING) == 2" );
+//[BACKPORT-BOUNDARY:pub_cat] 	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(16535) == 2" );
 //[BACKPORT-BOUNDARY:pub_cat] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16530,PLAYTIME) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16532,PLAYTIME) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16534,PLAYTIME) == 2" );
+//[BACKPORT-BOUNDARY:pub_cat] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16530,PLAYTIME) == 2" );
+//[BACKPORT-BOUNDARY:pub_cat] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16532,PLAYTIME) == 2" );
+//[BACKPORT-BOUNDARY:pub_cat] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16534,PLAYTIME) == 2" );
 //[BACKPORT-BOUNDARY:pub_cat] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 215 && (checkquest(16531,HUNTING) == -1 && checkquest(16530,PLAYTIME) == -1)" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 215 && (checkquest(16533,HUNTING) == -1 && checkquest(16532,PLAYTIME) == -1)" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 215 && (isbegin_quest(16535) == 0 && checkquest(16534,PLAYTIME) == -1)" );
+//[BACKPORT-BOUNDARY:pub_cat] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 215 && (checkquest(16531,HUNTING) == -1 && checkquest(16530,PLAYTIME) == -1)" );
+//[BACKPORT-BOUNDARY:pub_cat] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 215 && (checkquest(16533,HUNTING) == -1 && checkquest(16532,PLAYTIME) == -1)" );
+//[BACKPORT-BOUNDARY:pub_cat] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 215 && (isbegin_quest(16535) == 0 && checkquest(16534,PLAYTIME) == -1)" );
 //[BACKPORT-BOUNDARY:pub_cat] 	end;
 //[BACKPORT-BOUNDARY:pub_cat] }
 
-//[BACKPORT-BOUNDARY:amicitia1] amicitia1,57,242,3	script	Something#ami1	4_GC109,{
-//[BACKPORT-BOUNDARY:amicitia1] 	if (0 == 1) {
-//[BACKPORT-BOUNDARY:amicitia1] 		mes "[Something]";
-//[BACKPORT-BOUNDARY:amicitia1] 		mes "There is something on the floor. Shall we take a closer look?";
-//[BACKPORT-BOUNDARY:amicitia1] 		next;
-//[BACKPORT-BOUNDARY:amicitia1] 		mes "[Something]";
-//[BACKPORT-BOUNDARY:amicitia1] 		mes "Research memo in neat handwriting. Werner's handwriting is exactly like this.";
-//[BACKPORT-BOUNDARY:amicitia1] 		next;
-//[BACKPORT-BOUNDARY:amicitia1] 		mes "[Something]";
-//[BACKPORT-BOUNDARY:amicitia1] 		mes "Let's take it and check it out.";
-//[BACKPORT-BOUNDARY:amicitia1] 		setquest 16545;
-//[BACKPORT-BOUNDARY:amicitia1] 		completequest 16535;
-//[BACKPORT-BOUNDARY:amicitia1] 		close2;
-//[BACKPORT-BOUNDARY:amicitia1] 		initnpctimer;
-//[BACKPORT-BOUNDARY:amicitia1] 		disablenpc strnpcinfo(0);
-//[BACKPORT-BOUNDARY:amicitia1] 		end;
-//[BACKPORT-BOUNDARY:amicitia1] 	}
-//[BACKPORT-BOUNDARY:amicitia1] 	mes "[Something]";
-//[BACKPORT-BOUNDARY:amicitia1] 	mes "Something is off the floor.";
-//[BACKPORT-BOUNDARY:amicitia1] 	mes "It looks like it's just garbage.";
-//[BACKPORT-BOUNDARY:amicitia1] 	close;
-//[BACKPORT-BOUNDARY:amicitia1] 
-//[BACKPORT-BOUNDARY:amicitia1] OnTimer300000:	// unknown timer
-//[BACKPORT-BOUNDARY:amicitia1] 	stopnpctimer;
-//[BACKPORT-BOUNDARY:amicitia1] 	enablenpc strnpcinfo(0);
-//[BACKPORT-BOUNDARY:amicitia1] 	end;
-//[BACKPORT-BOUNDARY:amicitia1] }
-//[BACKPORT-BOUNDARY:amicitia1] amicitia1,152,159,3	duplicate(Something#ami1)	Something#ami2	4_GC109
-//[BACKPORT-BOUNDARY:amicitia1] amicitia1,262,139,3	duplicate(Something#ami1)	Something#ami3	4_GC109
-//[BACKPORT-BOUNDARY:amicitia1] amicitia1,36,106,3	duplicate(Something#ami1)	Something#ami4	4_GC109
-//[BACKPORT-BOUNDARY:amicitia1] amicitia1,244,49,3	duplicate(Something#ami1)	Something#ami5	4_GC109
+amicitia1,57,242,3	script	Something#ami1	4_GC109,{
+	if (0 == 1) {
+		mes "[Something]";
+		mes "There is something on the floor. Shall we take a closer look?";
+		next;
+		mes "[Something]";
+		mes "Research memo in neat handwriting. Werner's handwriting is exactly like this.";
+		next;
+		mes "[Something]";
+		mes "Let's take it and check it out.";
+		setquest 16545;
+		completequest 16535;
+		close2;
+		initnpctimer;
+		disablenpc strnpcinfo(0);
+		end;
+	}
+	mes "[Something]";
+	mes "Something is off the floor.";
+	mes "It looks like it's just garbage.";
+	close;
+
+OnTimer300000:	// unknown timer
+	stopnpctimer;
+	enablenpc strnpcinfo(0);
+	end;
+}
+amicitia1,152,159,3	duplicate(Something#ami1)	Something#ami2	4_GC109
+amicitia1,262,139,3	duplicate(Something#ami1)	Something#ami3	4_GC109
+amicitia1,36,106,3	duplicate(Something#ami1)	Something#ami4	4_GC109
+amicitia1,244,49,3	duplicate(Something#ami1)	Something#ami5	4_GC109
 
 
 // amicitia2
@@ -1924,13 +1924,13 @@ ein_fild08,158,96,3	script	Lana#ami	4_M_ILYA,{
 //[BACKPORT-BOUNDARY:pub_cat] 	end;
 //[BACKPORT-BOUNDARY:pub_cat] 
 //[BACKPORT-BOUNDARY:pub_cat] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(16537,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(16539,HUNTING) == 2" );
+//[BACKPORT-BOUNDARY:pub_cat] 	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(16537,HUNTING) == 2" );
+//[BACKPORT-BOUNDARY:pub_cat] 	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(16539,HUNTING) == 2" );
 //[BACKPORT-BOUNDARY:pub_cat] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16536,PLAYTIME) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16538,PLAYTIME) == 2" );
+//[BACKPORT-BOUNDARY:pub_cat] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16536,PLAYTIME) == 2" );
+//[BACKPORT-BOUNDARY:pub_cat] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(16538,PLAYTIME) == 2" );
 //[BACKPORT-BOUNDARY:pub_cat] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 230 && (checkquest(16537,HUNTING) == -1 && checkquest(16536,PLAYTIME) == -1)" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 230 && (checkquest(16539,HUNTING) == -1 && checkquest(16538,PLAYTIME) == -1)" );
+//[BACKPORT-BOUNDARY:pub_cat] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 230 && (checkquest(16537,HUNTING) == -1 && checkquest(16536,PLAYTIME) == -1)" );
+//[BACKPORT-BOUNDARY:pub_cat] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 230 && (checkquest(16539,HUNTING) == -1 && checkquest(16538,PLAYTIME) == -1)" );
 //[BACKPORT-BOUNDARY:pub_cat] 	end;
 //[BACKPORT-BOUNDARY:pub_cat] }

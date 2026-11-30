@@ -177,145 +177,145 @@ prt_in,124,21,1	script	 Member link#yeonsu	4_M_DEWWOMAN,{
 	close;
 }
 
-//[BACKPORT-BOUNDARY:pay_d03_i] pay_d03_i,149,34,5	script	Girocker#ziroker	4_M_ORIENT02,{
-//[BACKPORT-BOUNDARY:pay_d03_i] 	if (BaseLevel < 100)
-//[BACKPORT-BOUNDARY:pay_d03_i] 		end;
-//[BACKPORT-BOUNDARY:pay_d03_i] 	if (0 == 0) {
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "Hello!!";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		next;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "I am J-Girocker from the Illusion Investigation Corps.";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		next;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "Ugh... to really come to a place like this... I wish adventurers would help me too...";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		next;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "You haven't joined the investigation team yet.";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		next;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "Would you like to investigate the monsters here with me? It will definitely be meaningful!!";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		next;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "Please apply for membership to <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, the investigator in Prontera, and come!!";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		close;
-//[BACKPORT-BOUNDARY:pay_d03_i] 	}
-//[BACKPORT-BOUNDARY:pay_d03_i] 	if (0 == 0) {
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "Hello!!";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		next;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "I am J-Girocker from the Illusion Investigation Corps.";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		next;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "Ugh... To come to a place like this...";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		next;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "I usually pretended to be brave, but I think I was conscious of Elysia, the member I have a crush on.";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		next;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "Actually, I'm the one who's more timid than anyone else... heck";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		next;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "Anyway... I'm in charge of investigating this place.";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		next;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "Have you heard about the investigation from Captain Joel? Adventurer, you have to completely hunt 100 monsters by yourself.";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		next;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "Would you like to participate in the investigation of this place?";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		next;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		if (select( "Participate", "Do not participate" ) == 2) {
-//[BACKPORT-BOUNDARY:pay_d03_i] 			mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 			mes "Then should I ask another adventurer...";
-//[BACKPORT-BOUNDARY:pay_d03_i] 			close;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		}
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "I like it!!";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		next;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "Just kill 100 monsters of any type here.";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		next;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "Then be careful!";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		close2;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		setquest 3446;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		completequest 3446;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		setquest 3447;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		end;
-//[BACKPORT-BOUNDARY:pay_d03_i] 	}
-//[BACKPORT-BOUNDARY:pay_d03_i] 	switch( checkquest(3448,PLAYTIME) ) {
-//[BACKPORT-BOUNDARY:pay_d03_i] 	case -1:
-//[BACKPORT-BOUNDARY:pay_d03_i] 		break;
-//[BACKPORT-BOUNDARY:pay_d03_i] 	case 0:
-//[BACKPORT-BOUNDARY:pay_d03_i] 	case 1:
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "Ah, that's enough for today's investigation.";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		next;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "It will be restored tomorrow, so if you can afford it, I would appreciate it if you could come and help me with the investigation!!";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		close;
-//[BACKPORT-BOUNDARY:pay_d03_i] 	case 2:
-//[BACKPORT-BOUNDARY:pay_d03_i] 		erasequest 3448;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		break;
-//[BACKPORT-BOUNDARY:pay_d03_i] 	}
-//[BACKPORT-BOUNDARY:pay_d03_i] 	switch( checkquest(3447,HUNTING) ) {
-//[BACKPORT-BOUNDARY:pay_d03_i] 	case -1:
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "Hello, are you here today to help with the investigation?";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		next;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "The content is the same as last time.";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		next;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "If you kill 100 monsters of any type, would you like to participate?";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		next;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		if (select( "Participate", "Do not participate" ) == 2) {
-//[BACKPORT-BOUNDARY:pay_d03_i] 			mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 			mes "It would be nice if you could help me today...";
-//[BACKPORT-BOUNDARY:pay_d03_i] 			close;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		}
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "I like it!!";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		next;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "Just kill 100 monsters of any type here.";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		next;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "Then be careful!";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		close2;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		setquest 3447;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		end;
-//[BACKPORT-BOUNDARY:pay_d03_i] 	case 0:
-//[BACKPORT-BOUNDARY:pay_d03_i] 	case 1:
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "Kill 100 monsters of any type.";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		close;
-//[BACKPORT-BOUNDARY:pay_d03_i] 	case 2:
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "You're back safely!";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		next;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "Okay... Then hmm... I'll have to wait and see how much monsters spawn for a while.";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		next;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "[Girocker]";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		mes "Leave the rest to me!! Thanks!!";
-//[BACKPORT-BOUNDARY:pay_d03_i] 		close2;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		erasequest 3447;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		setquest 3448;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		getexp 2500000,2500000;
-//[BACKPORT-BOUNDARY:pay_d03_i] 		end;
-//[BACKPORT-BOUNDARY:pay_d03_i] 	}
-//[BACKPORT-BOUNDARY:pay_d03_i] 	end;
-//[BACKPORT-BOUNDARY:pay_d03_i] 
-//[BACKPORT-BOUNDARY:pay_d03_i] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 100 && isbegin_quest(3470) == 2 && isbegin_quest(3446) == 0" );
-//[BACKPORT-BOUNDARY:pay_d03_i] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3447,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3446) == 2 && checkquest(3448,PLAYTIME) == -1 && checkquest(3447,HUNTING) == -1" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3448,PLAYTIME) == 2" );
-//[BACKPORT-BOUNDARY:pay_d03_i] 	end;
-//[BACKPORT-BOUNDARY:pay_d03_i] }
+pay_d03_i,149,34,5	script	Girocker#ziroker	4_M_ORIENT02,{
+	if (BaseLevel < 100)
+		end;
+	if (0 == 0) {
+		mes "[Girocker]";
+		mes "Hello!!";
+		next;
+		mes "[Girocker]";
+		mes "I am J-Girocker from the Illusion Investigation Corps.";
+		next;
+		mes "[Girocker]";
+		mes "Ugh... to really come to a place like this... I wish adventurers would help me too...";
+		next;
+		mes "[Girocker]";
+		mes "You haven't joined the investigation team yet.";
+		next;
+		mes "[Girocker]";
+		mes "Would you like to investigate the monsters here with me? It will definitely be meaningful!!";
+		next;
+		mes "[Girocker]";
+		mes "Please apply for membership to <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, the investigator in Prontera, and come!!";
+		close;
+	}
+	if (0 == 0) {
+		mes "[Girocker]";
+		mes "Hello!!";
+		next;
+		mes "[Girocker]";
+		mes "I am J-Girocker from the Illusion Investigation Corps.";
+		next;
+		mes "[Girocker]";
+		mes "Ugh... To come to a place like this...";
+		next;
+		mes "[Girocker]";
+		mes "I usually pretended to be brave, but I think I was conscious of Elysia, the member I have a crush on.";
+		next;
+		mes "[Girocker]";
+		mes "Actually, I'm the one who's more timid than anyone else... heck";
+		next;
+		mes "[Girocker]";
+		mes "Anyway... I'm in charge of investigating this place.";
+		next;
+		mes "[Girocker]";
+		mes "Have you heard about the investigation from Captain Joel? Adventurer, you have to completely hunt 100 monsters by yourself.";
+		next;
+		mes "[Girocker]";
+		mes "Would you like to participate in the investigation of this place?";
+		next;
+		if (select( "Participate", "Do not participate" ) == 2) {
+			mes "[Girocker]";
+			mes "Then should I ask another adventurer...";
+			close;
+		}
+		mes "[Girocker]";
+		mes "I like it!!";
+		next;
+		mes "[Girocker]";
+		mes "Just kill 100 monsters of any type here.";
+		next;
+		mes "[Girocker]";
+		mes "Then be careful!";
+		close2;
+		setquest 3446;
+		completequest 3446;
+		setquest 3447;
+		end;
+	}
+	switch( checkquest(3448,PLAYTIME) ) {
+	case -1:
+		break;
+	case 0:
+	case 1:
+		mes "[Girocker]";
+		mes "Ah, that's enough for today's investigation.";
+		next;
+		mes "[Girocker]";
+		mes "It will be restored tomorrow, so if you can afford it, I would appreciate it if you could come and help me with the investigation!!";
+		close;
+	case 2:
+		erasequest 3448;
+		break;
+	}
+	switch( checkquest(3447,HUNTING) ) {
+	case -1:
+		mes "[Girocker]";
+		mes "Hello, are you here today to help with the investigation?";
+		next;
+		mes "[Girocker]";
+		mes "The content is the same as last time.";
+		next;
+		mes "[Girocker]";
+		mes "If you kill 100 monsters of any type, would you like to participate?";
+		next;
+		if (select( "Participate", "Do not participate" ) == 2) {
+			mes "[Girocker]";
+			mes "It would be nice if you could help me today...";
+			close;
+		}
+		mes "[Girocker]";
+		mes "I like it!!";
+		next;
+		mes "[Girocker]";
+		mes "Just kill 100 monsters of any type here.";
+		next;
+		mes "[Girocker]";
+		mes "Then be careful!";
+		close2;
+		setquest 3447;
+		end;
+	case 0:
+	case 1:
+		mes "[Girocker]";
+		mes "Kill 100 monsters of any type.";
+		close;
+	case 2:
+		mes "[Girocker]";
+		mes "You're back safely!";
+		next;
+		mes "[Girocker]";
+		mes "Okay... Then hmm... I'll have to wait and see how much monsters spawn for a while.";
+		next;
+		mes "[Girocker]";
+		mes "Leave the rest to me!! Thanks!!";
+		close2;
+		erasequest 3447;
+		setquest 3448;
+		getexp 2500000,2500000;
+		end;
+	}
+	end;
+
+OnInit:
+	questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 100 && isbegin_quest(3470) == 2 && isbegin_quest(3446) == 0" );
+
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3447,HUNTING) == 2" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3446) == 2 && checkquest(3448,PLAYTIME) == -1 && checkquest(3447,HUNTING) == -1" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3448,PLAYTIME) == 2" );
+	end;
+}
 
 ice_dun02,142,18,5	script	Elysia#elisia	4_F_OPERATION,{
 	if (BaseLevel < 120) {
@@ -477,151 +477,151 @@ OnInit:
 	end;
 }
 
-//[BACKPORT-BOUNDARY:gef_d01_i] gef_d01_i,122,237,3	script	Radimir#ridimir	8_F,{
-//[BACKPORT-BOUNDARY:gef_d01_i] 	if (BaseLevel < 130)
-//[BACKPORT-BOUNDARY:gef_d01_i] 		end;
-//[BACKPORT-BOUNDARY:gef_d01_i] 	if (0 == 0) {
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Hello, Adventurer";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "I am Radimir from the Illusion Investigation.";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "I'm sent to such a dreary place, and honestly, I'm very afraid";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "I'd like you to conduct the investigation together, but... you haven't joined the investigation team yet.";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Would you like to do something meaningful with me?";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "If you are interested, please meet <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, the Commander in Prontera, and join the Investigation Team and come back.";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		close;
-//[BACKPORT-BOUNDARY:gef_d01_i] 	}
-//[BACKPORT-BOUNDARY:gef_d01_i] 	if (0 == 0) {
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Hello, Adventurer";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "I am Radimir from the Illusion Investigation.";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "I'm sent to such a dreary place, and honestly, I'm very afraid";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "But I've always been interested in the phenomenon of illusion, and when the investigation team was founded, I actively applied for membership.";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Because nobody has figured it out yet";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "It's just the beginning of the current investigation, but it's sure to be a great first step";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Therefore, fear can be overcome by will.";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Investigation preparations are complete, now I'm waiting for someone who can adjust the monsters' levels.";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "How about you, why don't you participate in the investigation? You joined the investigation team for that, right?";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		if (select( "Participate", "Do not participate" ) == 2) {
-//[BACKPORT-BOUNDARY:gef_d01_i] 			mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 			mes "I'll stay here";
-//[BACKPORT-BOUNDARY:gef_d01_i] 			close;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		}
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Good.";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Just kill 100 monsters of any type here.";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "The sooner the better.";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Then I'll be waiting for you.";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		close2;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		setquest 3452;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		completequest 3452;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		setquest 3453;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		end;
-//[BACKPORT-BOUNDARY:gef_d01_i] 	}
-//[BACKPORT-BOUNDARY:gef_d01_i] 	switch( checkquest(3454,PLAYTIME) ) {
-//[BACKPORT-BOUNDARY:gef_d01_i] 	case -1:
-//[BACKPORT-BOUNDARY:gef_d01_i] 		break;
-//[BACKPORT-BOUNDARY:gef_d01_i] 	case 0:
-//[BACKPORT-BOUNDARY:gef_d01_i] 	case 1:
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "That's it for today.";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "If the current trend, I think we can resume the investigation in a day or so. Please come then.";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		close;
-//[BACKPORT-BOUNDARY:gef_d01_i] 	case 2:
-//[BACKPORT-BOUNDARY:gef_d01_i] 		erasequest 3454;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		break;
-//[BACKPORT-BOUNDARY:gef_d01_i] 	}
-//[BACKPORT-BOUNDARY:gef_d01_i] 	switch( checkquest(3453,HUNTING) ) {
-//[BACKPORT-BOUNDARY:gef_d01_i] 	case -1:
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Hello, are you here today to help with the investigation?";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Please execute the operation as it was then.";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Would you like to participate in the task of killing 100 monsters of any type?";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		if (select( "Participate", "Do not participate" ) == 2) {
-//[BACKPORT-BOUNDARY:gef_d01_i] 			mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 			mes "You acted meaninglessly, I'm disappointed.";
-//[BACKPORT-BOUNDARY:gef_d01_i] 			close;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		}
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Thank you";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Kill 100 monsters of any type.";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Then I'll be waiting for you.";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		close2;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		setquest 3453;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		end;
-//[BACKPORT-BOUNDARY:gef_d01_i] 	case 0:
-//[BACKPORT-BOUNDARY:gef_d01_i] 	case 1:
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Kill 100 monsters of any type.";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		close;
-//[BACKPORT-BOUNDARY:gef_d01_i] 	case 2:
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "You came through quickly, thank you.";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "That makes it easier to work out the numbers.";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Radimir]";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		mes "I will finish the rest of the work soon and report it to the investigation team. Thank you for your hard work.";
-//[BACKPORT-BOUNDARY:gef_d01_i] 		close2;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		erasequest 3453;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		setquest 3454;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		getexp 10000000,10000000;
-//[BACKPORT-BOUNDARY:gef_d01_i] 		end;
-//[BACKPORT-BOUNDARY:gef_d01_i] 	}
-//[BACKPORT-BOUNDARY:gef_d01_i] 	end;
-//[BACKPORT-BOUNDARY:gef_d01_i] 
-//[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 130 && isbegin_quest(3470) == 2 && isbegin_quest(3452) == 0" );
-//[BACKPORT-BOUNDARY:gef_d01_i] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3453,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3452) == 2 && checkquest(3454,PLAYTIME) == -1 && checkquest(3453,HUNTING) == -1" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3454,PLAYTIME) == 2" );
-//[BACKPORT-BOUNDARY:gef_d01_i] 	end;
-//[BACKPORT-BOUNDARY:gef_d01_i] }
+gef_d01_i,122,237,3	script	Radimir#ridimir	8_F,{
+	if (BaseLevel < 130)
+		end;
+	if (0 == 0) {
+		mes "[Radimir]";
+		mes "Hello, Adventurer";
+		next;
+		mes "[Radimir]";
+		mes "I am Radimir from the Illusion Investigation.";
+		next;
+		mes "[Radimir]";
+		mes "I'm sent to such a dreary place, and honestly, I'm very afraid";
+		next;
+		mes "[Radimir]";
+		mes "I'd like you to conduct the investigation together, but... you haven't joined the investigation team yet.";
+		next;
+		mes "[Radimir]";
+		mes "Would you like to do something meaningful with me?";
+		next;
+		mes "[Radimir]";
+		mes "If you are interested, please meet <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, the Commander in Prontera, and join the Investigation Team and come back.";
+		close;
+	}
+	if (0 == 0) {
+		mes "[Radimir]";
+		mes "Hello, Adventurer";
+		next;
+		mes "[Radimir]";
+		mes "I am Radimir from the Illusion Investigation.";
+		next;
+		mes "[Radimir]";
+		mes "I'm sent to such a dreary place, and honestly, I'm very afraid";
+		next;
+		mes "[Radimir]";
+		mes "But I've always been interested in the phenomenon of illusion, and when the investigation team was founded, I actively applied for membership.";
+		next;
+		mes "[Radimir]";
+		mes "Because nobody has figured it out yet";
+		next;
+		mes "[Radimir]";
+		mes "It's just the beginning of the current investigation, but it's sure to be a great first step";
+		next;
+		mes "[Radimir]";
+		mes "Therefore, fear can be overcome by will.";
+		next;
+		mes "[Radimir]";
+		mes "Investigation preparations are complete, now I'm waiting for someone who can adjust the monsters' levels.";
+		next;
+		mes "[Radimir]";
+		mes "How about you, why don't you participate in the investigation? You joined the investigation team for that, right?";
+		next;
+		if (select( "Participate", "Do not participate" ) == 2) {
+			mes "[Radimir]";
+			mes "I'll stay here";
+			close;
+		}
+		mes "[Radimir]";
+		mes "Good.";
+		next;
+		mes "[Radimir]";
+		mes "Just kill 100 monsters of any type here.";
+		next;
+		mes "[Radimir]";
+		mes "The sooner the better.";
+		next;
+		mes "[Radimir]";
+		mes "Then I'll be waiting for you.";
+		close2;
+		setquest 3452;
+		completequest 3452;
+		setquest 3453;
+		end;
+	}
+	switch( checkquest(3454,PLAYTIME) ) {
+	case -1:
+		break;
+	case 0:
+	case 1:
+		mes "[Radimir]";
+		mes "That's it for today.";
+		next;
+		mes "[Radimir]";
+		mes "If the current trend, I think we can resume the investigation in a day or so. Please come then.";
+		close;
+	case 2:
+		erasequest 3454;
+		break;
+	}
+	switch( checkquest(3453,HUNTING) ) {
+	case -1:
+		mes "[Radimir]";
+		mes "Hello, are you here today to help with the investigation?";
+		next;
+		mes "[Radimir]";
+		mes "Please execute the operation as it was then.";
+		next;
+		mes "[Radimir]";
+		mes "Would you like to participate in the task of killing 100 monsters of any type?";
+		next;
+		if (select( "Participate", "Do not participate" ) == 2) {
+			mes "[Radimir]";
+			mes "You acted meaninglessly, I'm disappointed.";
+			close;
+		}
+		mes "[Radimir]";
+		mes "Thank you";
+		next;
+		mes "[Radimir]";
+		mes "Kill 100 monsters of any type.";
+		next;
+		mes "[Radimir]";
+		mes "Then I'll be waiting for you.";
+		close2;
+		setquest 3453;
+		end;
+	case 0:
+	case 1:
+		mes "[Radimir]";
+		mes "Kill 100 monsters of any type.";
+		close;
+	case 2:
+		mes "[Radimir]";
+		mes "You came through quickly, thank you.";
+		next;
+		mes "[Radimir]";
+		mes "That makes it easier to work out the numbers.";
+		next;
+		mes "[Radimir]";
+		mes "I will finish the rest of the work soon and report it to the investigation team. Thank you for your hard work.";
+		close2;
+		erasequest 3453;
+		setquest 3454;
+		getexp 10000000,10000000;
+		end;
+	}
+	end;
+
+OnInit:
+	questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 130 && isbegin_quest(3470) == 2 && isbegin_quest(3452) == 0" );
+
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3453,HUNTING) == 2" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3452) == 2 && checkquest(3454,PLAYTIME) == -1 && checkquest(3453,HUNTING) == -1" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3454,PLAYTIME) == 2" );
+	end;
+}
 
 //[BACKPORT-BOUNDARY:ein_d02_i] ein_d02_i,161,180,5	script	Machoko#machoco	8_F_GIRL,{
 //[BACKPORT-BOUNDARY:ein_d02_i] 	if (BaseLevel < 150)
@@ -764,11 +764,11 @@ OnInit:
 //[BACKPORT-BOUNDARY:ein_d02_i] 	end;
 //[BACKPORT-BOUNDARY:ein_d02_i] 
 //[BACKPORT-BOUNDARY:ein_d02_i] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 150 && isbegin_quest(3470) == 2 && isbegin_quest(3455) == 0" );
+//[BACKPORT-BOUNDARY:ein_d02_i] 	questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 150 && isbegin_quest(3470) == 2 && isbegin_quest(3455) == 0" );
 //[BACKPORT-BOUNDARY:ein_d02_i] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3456,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3455) == 2 && checkquest(3457,PLAYTIME) == -1 && checkquest(3456,HUNTING) == -1" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3457,PLAYTIME) == 2" );
+//[BACKPORT-BOUNDARY:ein_d02_i] 	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3456,HUNTING) == 2" );
+//[BACKPORT-BOUNDARY:ein_d02_i] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3455) == 2 && checkquest(3457,PLAYTIME) == -1 && checkquest(3456,HUNTING) == -1" );
+//[BACKPORT-BOUNDARY:ein_d02_i] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3457,PLAYTIME) == 2" );
 //[BACKPORT-BOUNDARY:ein_d02_i] 	end;
 //[BACKPORT-BOUNDARY:ein_d02_i] }
 
@@ -913,11 +913,11 @@ OnInit:
 //[BACKPORT-BOUNDARY:tur_d03_i] 	end;
 //[BACKPORT-BOUNDARY:tur_d03_i] 
 //[BACKPORT-BOUNDARY:tur_d03_i] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 150 && isbegin_quest(3470) == 2 && isbegin_quest(3458) == 0" );
+//[BACKPORT-BOUNDARY:tur_d03_i] 	questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 150 && isbegin_quest(3470) == 2 && isbegin_quest(3458) == 0" );
 //[BACKPORT-BOUNDARY:tur_d03_i] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3459,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3458) == 2 && checkquest(3460,PLAYTIME) == -1 && checkquest(3459,HUNTING) == -1" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3460,PLAYTIME) == 2" );
+//[BACKPORT-BOUNDARY:tur_d03_i] 	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3459,HUNTING) == 2" );
+//[BACKPORT-BOUNDARY:tur_d03_i] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3458) == 2 && checkquest(3460,PLAYTIME) == -1 && checkquest(3459,HUNTING) == -1" );
+//[BACKPORT-BOUNDARY:tur_d03_i] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3460,PLAYTIME) == 2" );
 //[BACKPORT-BOUNDARY:tur_d03_i] 	end;
 //[BACKPORT-BOUNDARY:tur_d03_i] }
 
@@ -1077,11 +1077,11 @@ OnInit:
 //[BACKPORT-BOUNDARY:ant_d02_i] 	end;
 //[BACKPORT-BOUNDARY:ant_d02_i] 
 //[BACKPORT-BOUNDARY:ant_d02_i] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 160 && isbegin_quest(3470) == 2 && isbegin_quest(3507) == 0" );
+//[BACKPORT-BOUNDARY:ant_d02_i] 	questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 160 && isbegin_quest(3470) == 2 && isbegin_quest(3507) == 0" );
 //[BACKPORT-BOUNDARY:ant_d02_i] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3508,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3507) == 2 && checkquest(3509,PLAYTIME) == -1 && checkquest(3508,HUNTING) == -1" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3509,PLAYTIME) == 2" );
+//[BACKPORT-BOUNDARY:ant_d02_i] 	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3508,HUNTING) == 2" );
+//[BACKPORT-BOUNDARY:ant_d02_i] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3507) == 2 && checkquest(3509,PLAYTIME) == -1 && checkquest(3508,HUNTING) == -1" );
+//[BACKPORT-BOUNDARY:ant_d02_i] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3509,PLAYTIME) == 2" );
 //[BACKPORT-BOUNDARY:ant_d02_i] 	end;
 //[BACKPORT-BOUNDARY:ant_d02_i] }
 
@@ -1223,11 +1223,11 @@ OnInit:
 //[BACKPORT-BOUNDARY:com_d02_i] 	end;
 //[BACKPORT-BOUNDARY:com_d02_i] 
 //[BACKPORT-BOUNDARY:com_d02_i] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 160 && isbegin_quest(3470) == 2 && isbegin_quest(3461) == 0" );
+//[BACKPORT-BOUNDARY:com_d02_i] 	questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 160 && isbegin_quest(3470) == 2 && isbegin_quest(3461) == 0" );
 //[BACKPORT-BOUNDARY:com_d02_i] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3462,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3461) == 2 && checkquest(3463,PLAYTIME) == -1 && checkquest(3462,HUNTING) == -1" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3463,PLAYTIME) == 2" );
+//[BACKPORT-BOUNDARY:com_d02_i] 	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3462,HUNTING) == 2" );
+//[BACKPORT-BOUNDARY:com_d02_i] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3461) == 2 && checkquest(3463,PLAYTIME) == -1 && checkquest(3462,HUNTING) == -1" );
+//[BACKPORT-BOUNDARY:com_d02_i] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3463,PLAYTIME) == 2" );
 //[BACKPORT-BOUNDARY:com_d02_i] 	end;
 //[BACKPORT-BOUNDARY:com_d02_i] }
 
@@ -1551,10 +1551,10 @@ OnInit:
 //[BACKPORT-BOUNDARY:iz_d04_i] 	end;
 //[BACKPORT-BOUNDARY:iz_d04_i] 
 //[BACKPORT-BOUNDARY:iz_d04_i] OnInit:
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 180 && isbegin_quest(3470) == 2 && isbegin_quest(3467) == 0" );
+//[BACKPORT-BOUNDARY:iz_d04_i] 	questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 180 && isbegin_quest(3470) == 2 && isbegin_quest(3467) == 0" );
 //[BACKPORT-BOUNDARY:iz_d04_i] 
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3468,HUNTING) == 2" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3467) == 2 && checkquest(3469,PLAYTIME) == -1 && checkquest(3468,HUNTING) == -1" );
-	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3469,PLAYTIME) == 2" );
+//[BACKPORT-BOUNDARY:iz_d04_i] 	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(3468,HUNTING) == 2" );
+//[BACKPORT-BOUNDARY:iz_d04_i] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3467) == 2 && checkquest(3469,PLAYTIME) == -1 && checkquest(3468,HUNTING) == -1" );
+//[BACKPORT-BOUNDARY:iz_d04_i] 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3469,PLAYTIME) == 2" );
 //[BACKPORT-BOUNDARY:iz_d04_i] 	end;
 //[BACKPORT-BOUNDARY:iz_d04_i] }
