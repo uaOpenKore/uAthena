@@ -1,6 +1,24 @@
-// thana_e2e only: a clickable stand-in for the boss's death -- runs #Death::OnThanaDead with the clicking
-// player attached, as mob_dead does for the player who killed the summoned Thanatos.
-thana_boss,141,129,4	script	ThanaE2E	111,{
+// mvpannounce_e2e only: clickable stand-ins for script-summoned MVP deaths -- each runs the death event with
+// the clicking player attached, as mob_dead does for the player who killed the summoned MVP. A player-attached
+// event only runs on the event NPC's own map (npc_event), so each stand-in stands on that map. doevent queues
+// the event while this dialog runs; it fires when the client closes the dialog.
+thana_boss,141,129,4	script	MvpThana	111,{
 	doevent "#Death::OnThanaDead";
-	end;
+	mes "ok";
+	close;
+}
+ice_dun03,150,163,4	script	MvpKtull	111,{
+	doevent "ice_boss#on::OnMyMobDead";
+	mes "ok";
+	close;
+}
+lhz_dun03,134,148,4	script	MvpBio	111,{
+	doevent "Lhzdun03monster::OnMonsterDead";
+	mes "ok";
+	close;
+}
+niflheim,201,149,4	script	MvpNif	111,{
+	doevent "NifInvasion::OnLoDDead";
+	mes "ok";
+	close;
 }
