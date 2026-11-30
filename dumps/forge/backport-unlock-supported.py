@@ -17,11 +17,6 @@ stats = {}
 for f in files:
     raw = open(f, encoding="latin-1").read()
     L = raw.split("\n")
-    # a line the generator commented for a buildin this engine has now comes back (adapted) - also in active blocks
-    for k, ln in enumerate(L):
-        g = GAPTAG.match(ln)
-        if g and all(supported(t) for t in g.group(2).split(",")):
-            L[k] = gq.adapt_text(g.group(1) + ln[g.end():])[0]
     out, i, n_on = [], 0, 0
     while i < len(L):
         m = TAG.match(L[i])
@@ -44,6 +39,19 @@ for f in files:
         else:
             out += blk
         i = j
+    # a line the generator commented for a buildin this engine has now comes back (adapted) - also in active blocks
+    def in_commented_block(k):   # the nearest real lines around it are block-commented (BOUNDARY/DEDUP/...)
+        def near(rng):
+            for q in rng:
+                t = out[q].strip()
+                if t and not GAPTAG.match(out[q]):
+                    return out[q].startswith("//[BACKPORT-") and not out[q].startswith("//[BACKPORT-GAP")
+            return False
+        return near(range(k - 1, -1, -1)) or near(range(k + 1, len(out)))
+    for k, ln in enumerate(out):
+        g = GAPTAG.match(ln)
+        if g and all(supported(t) for t in g.group(2).split(",")) and not in_commented_block(k):
+            out[k] = gq.adapt_text(g.group(1) + ln[g.end():])[0]
     new = "\n".join(out)
     if new != raw:
         open(f, "w", encoding="latin-1").write(new)

@@ -80,3 +80,8 @@ gld_dun01	mapflag	gvg_dungeon
 gld_dun02	mapflag	gvg_dungeon
 gld_dun03	mapflag	gvg_dungeon
 gld_dun04	mapflag	gvg_dungeon
+// eAthena/rAthena flags for the maps back 30.11 (S.)
+schg_cas04	mapflag	gvg_castle
+schg_cas05	mapflag	gvg_castle
+arug_cas04	mapflag	gvg_castle
+arug_cas05	mapflag	gvg_castle

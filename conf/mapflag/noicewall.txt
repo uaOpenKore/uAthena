@@ -120,3 +120,8 @@ nguild_alde	mapflag	noicewall
 nguild_gef	mapflag	noicewall
 nguild_pay	mapflag	noicewall
 nguild_prt	mapflag	noicewall
+// eAthena/rAthena flags for the maps back 30.11 (S.)
+schg_cas04	mapflag	noicewall
+schg_cas05	mapflag	noicewall
+arug_cas04	mapflag	noicewall
+arug_cas05	mapflag	noicewall

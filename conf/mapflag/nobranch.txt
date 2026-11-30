@@ -328,3 +328,10 @@ ecl_in02	mapflag	nobranch
 ecl_in03	mapflag	nobranch
 ecl_in04	mapflag	nobranch
 ecl_hub01	mapflag	nobranch
+// eAthena/rAthena flags for the maps back 30.11 (S.)
+que_san04	mapflag	nobranch
+schg_cas04	mapflag	nobranch
+schg_cas05	mapflag	nobranch
+arug_cas04	mapflag	nobranch
+arug_cas05	mapflag	nobranch
+itemmall	mapflag	nobranch

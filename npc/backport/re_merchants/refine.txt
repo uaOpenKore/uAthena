@@ -679,7 +679,7 @@ morocc_in,60,38,5	duplicate(Austri#ref)	Austri#moc	826
 //[BACKPORT-DEDUP:Dietrich#ns_prt] 	end;
 //[BACKPORT-DEDUP:Dietrich#ns_prt] 
 //[BACKPORT-DEDUP:Dietrich#ns_prt] OnInit:
-	setunittitle getnpcid(0), "<Responsible for smelting products>";
+	//[BACKPORT-GAP:getnpcid,setunittitle] setunittitle getnpcid(0), "<Responsible for smelting products>";
 //[BACKPORT-DEDUP:Dietrich#ns_prt] 	end;
 //[BACKPORT-DEDUP:Dietrich#ns_prt] }
 //[BACKPORT-DEDUP:Hakhim#2] payon,137,178,5	duplicate(Dietrich#ns_prt)	Hakhim#2	4_M_ORIENT01

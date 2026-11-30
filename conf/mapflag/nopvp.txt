@@ -118,3 +118,5 @@ ecl_in02	mapflag	pvp	off
 ecl_in03	mapflag	pvp	off
 ecl_in04	mapflag	pvp	off
 ecl_hub01	mapflag	pvp	off
+// eAthena/rAthena flags for the maps back 30.11 (S.)
+itemmall	mapflag	pvp	off
