@@ -578,7 +578,7 @@ dic_in01,51,266,6	script	Hunting Dept. 2 Manager	449,{
 		mes "Sapha keeps a distance from you even when you try to talk. Looks like he called on Guard Galten. Time to go.";
 		close;
 	}
-	if (BaseLevel < 100) {
+	if ((BaseLevel < 99 || JobLevel < 70)) {
 		mes "[Hunting Dept. 2 Manager]";
 		mes "Ha ha, you will need to train a little more to work with me.";
 		close;
@@ -2737,7 +2737,7 @@ dicastes01,175,217,5	script	Kalipo#pa0829	453,{
 		mes "Sapha keeps a distance from you even when you try to talk. Looks like he called on Guard Galten. Time to go.";
 		close;
 	}
-	if (BaseLevel < 100) {
+	if ((BaseLevel < 99 || JobLevel < 70)) {
 		mes "[Kalipo]";
 		mes "Ha ha ha, many other adventurers are giving a helping hand. I'll see you next time.";
 		close;

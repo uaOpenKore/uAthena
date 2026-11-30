@@ -24,7 +24,7 @@ OnTouch:
 	end;
 
 OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 250 && isbegin_quest(12592) == 0" );
+	questinfo( QTYPE_QUEST, QMARK_YELLOW, "(BaseLevel >= 99 && JobLevel >= 70) && isbegin_quest(12592) == 0" );
 	end;
 }
 
@@ -43,7 +43,7 @@ OnTouch:
 	setpcblock PCBLOCK_NPC, true;
 	sleep2 500;
 	setpcblock PCBLOCK_NPC, false;
-	if (BaseLevel < 250)
+	if ((BaseLevel < 99 || JobLevel < 70))
 		warp "xmas_fild01",150,240;
 	else
 		warp "t_garden",118,79;
@@ -58,7 +58,7 @@ OnTouch:
 	setpcblock PCBLOCK_NPC, true;
 	sleep2 500;
 	setpcblock PCBLOCK_NPC, false;
-	if (BaseLevel < 250)
+	if ((BaseLevel < 99 || JobLevel < 70))
 		warp "xmas_fild01",150,240;
 	else
 		warp "t_garden",118,61;
@@ -94,7 +94,7 @@ t_garden,118,49,3	script(CLOAKED)	Rigel#life	4_CS_RIGEL,{
 }
 
 t_garden,119,46,2	script(CLOAKED)	Oscar#life	4_ED_OSCAR,{
-	if (BaseLevel < 250)
+	if ((BaseLevel < 99 || JobLevel < 70))
 		end;
 	if (0 == 0) {
 		//[BACKPORT-GAP:ET_THROB] emotion ET_THROB;
@@ -215,7 +215,7 @@ t_garden,119,46,2	script(CLOAKED)	Oscar#life	4_ED_OSCAR,{
 	end;
 
 OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 250 && isbegin_quest(12592) == 0" );
+	questinfo( QTYPE_QUEST, QMARK_YELLOW, "(BaseLevel >= 99 && JobLevel >= 70) && isbegin_quest(12592) == 0" );
 	end;
 }
 

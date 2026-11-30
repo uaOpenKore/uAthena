@@ -26,12 +26,12 @@
 //= Illusion of Moonlight
 //============================================================
 payon,164,229,5	script	Elder Sanyul#illusion_moonlight	1_F_ORIENT_04,{
-	if (BaseLevel < 100) {
+	if ((BaseLevel < 99 || JobLevel < 70)) {
 		mes "[ Sanyul ]";
 		mes "Mm, I have a feeling something suspicious is about to happen.";
 		mes "I wish you were stronger. Then, I would've been able to tell you about it.";
 		next;
-		mes "^4D4DFFYou must be Level 100 or above to perform this quest.^000000";
+		mes "^4D4DFFYou must be Level 99 (job 70) or above to perform this quest.^000000";
 		close;
 	}
 	if (illusion_moonlight == 0) {
@@ -114,18 +114,18 @@ payon,164,229,5	script	Elder Sanyul#illusion_moonlight	1_F_ORIENT_04,{
 	close;
 
 OnInit:
-	questinfo QTYPE_QUEST,QMARK_YELLOW,"BaseLevel >= 100 && illusion_moonlight < 1";
+	questinfo QTYPE_QUEST,QMARK_YELLOW,"(BaseLevel >= 99 && JobLevel >= 70) && illusion_moonlight < 1";
 	end;
 }
 
 payon,167,229,3	script	Elder Jagyeom#illusion_moonlight	4_M_HUOLDARMY,{
-	if (BaseLevel < 100) {
+	if ((BaseLevel < 99 || JobLevel < 70)) {
 		mes "[ Jagyeom ]";
 		mes "I hope everything will be okay.";
 		mes "Seeing that you're an adventurer, I assume you're familiar with the ^0000FFPayon Cave^000000.";
 		mes "Be careful, something bad is happening inside.";
 		next;
-		mes "^0000FFYou must be Level 100 or above to perform this quest.";
+		mes "^0000FFYou must be Level 99 (job 70) or above to perform this quest.";
 		close;
 	}
 	if (illusion_moonlight == 0) {
@@ -1389,7 +1389,7 @@ gef_dun01,132,223,5	script	Grimm#ilgf	4_M_MINISTER,{
 		mes "Are you sure you can carry all that stuff? Why don't you lighten your bag?";
 		close;
 	}
-	if (BaseLevel < 130) {
+	if ((BaseLevel < 99 || JobLevel < 70)) {
 		mes "[Grimm]";
 		mes "This place is too dangerous for you. Pleae come back when you're stronger.";
 		close;
@@ -1858,7 +1858,7 @@ gef_dun01,132,223,5	script	Grimm#ilgf	4_M_MINISTER,{
 	end;
 
 OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_vampire == 0 && BaseLevel >= 130" );
+	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_vampire == 0 && (BaseLevel >= 99 && JobLevel >= 70)" );
 	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(14666) == 1" );
 	end;
 }

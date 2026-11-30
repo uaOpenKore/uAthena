@@ -67,7 +67,7 @@ malaya,266,76,3	script	Rodel the Guard#malaya	570,4,4,{
 		viewpoint 1, 185, 358, 0, 0x0A82FF;
 		close;
 	} else if (malaya_hi >= 20) {
-		if (BaseLevel < 100) {
+		if ((BaseLevel < 99 || JobLevel < 70)) {
 			mes "[Rodel the Guard]";
 			mes "How is the life here?";
 			mes "People aren't so bad are they?";
@@ -565,7 +565,7 @@ malaya,169,350,5	script	Imelda#malaya	475,{
 		next;
 		switch (select("Is that so?:Good luck on your own!")) {
 		case 1:
-			if (BaseLevel < 100) {
+			if ((BaseLevel < 99 || JobLevel < 70)) {
 				mes "[Imelda]";
 				mes "Of course.";
 				mes "And to get help from someone as... weak as you is not such a good idea.";
@@ -1077,7 +1077,7 @@ malaya,181,353,5	script	Old Man Nardo#malaya	574,{
 			}
 			break;
 		case 3:
-			if (BaseLevel < 100) {
+			if ((BaseLevel < 99 || JobLevel < 70)) {
 				mes "[Old Man Nardo]";
 				mes "Hmm... You don't look strong enough to travel to Baryo.";
 				mes "I'm sorry but I can't let you carry the precious Cast Iron Cauldron.";
@@ -1680,7 +1680,7 @@ malaya,295,171,3	script	Collection Dealer Woeon	582,{
 				close;
 			}
 		} else {
-			if (BaseLevel < 100) {
+			if ((BaseLevel < 99 || JobLevel < 70)) {
 				mes "[Woeon]";
 				mes "Yes, I collect various by-products from monsters.";
 				mes "In fact, I'm collecting Jejellopys here...";
@@ -1929,7 +1929,7 @@ malaya,119,217,3	script	Blacksmith Pandoi	538,{
 			}
 			close;
 		case 2:
-			if (BaseLevel < 100) {
+			if ((BaseLevel < 99 || JobLevel < 70)) {
 				mes "[Pandoi]";
 				mes "Hmm... To make a Silver Blade, you need silver.";
 				mes "I could melt Silver Bracelets to get silver.";
@@ -2271,7 +2271,7 @@ malaya,326,68,2	script	Pedro the Sailor	100,{
 			}
 			close;
 		}
-		if (BaseLevel < 100) {
+		if ((BaseLevel < 99 || JobLevel < 70)) {
 			mes "[Pedro the Sailor]";
 			mes "Hmm... Don't you remember me talking about ghosts?";
 			mes "The Ferry is full of ghosts.";
@@ -2855,7 +2855,7 @@ ma_fild01,239,253,3	script	Dhong the Guard	570,{
 		mes "Travelers are the ones who go through more hardship.";
 		close;
 	}
-	if (BaseLevel < 100) {
+	if ((BaseLevel < 99 || JobLevel < 70)) {
 		mes "[Dhong the Guard]";
 		mes "Vantai is a nice dog.";
 		mes "He's probably stronger than you.";
@@ -2992,7 +2992,7 @@ ma_fild01,200,190,3	script	Maries#malaya	579,{
 		mes "- Cannot proceed with the quest. You are carrying too many items. -";
 		close;
 	}
-	if (BaseLevel < 100) {
+	if ((BaseLevel < 99 || JobLevel < 70)) {
 		mes "[Maries]";
 		mes "Umm... Hey...";
 		mes "Oh, no, sorry. You don't look so strong or bold.";
@@ -3215,7 +3215,7 @@ ma_fild02,241,39,5	script	Good Capre Budidai	572,{
 		mes "You're a buddy too.";
 		close;
 	case 2:
-		if (BaseLevel < 100) {
+		if ((BaseLevel < 99 || JobLevel < 70)) {
 			mes "[Budidai]";
 			mes "You interested in that fiend, my friend?";
 			mes "It's just a bully of the forest!";
@@ -3865,7 +3865,7 @@ malaya,305,281,3	script	Guard#buwaya	570,7,7,{
 		mes "[Guard]";
 		mes "There are more people leaving the village secretly these days. Are you also heading for the woods to look for the mysterious treasure?";
 		next;
-		if (BaseLevel < 100) {
+		if ((BaseLevel < 99 || JobLevel < 70)) {
 			mes "[Guard]";
 			mes "I take that back. On second thought, I don't think a weakling like you would even dare to go there.";
 			next;
@@ -4674,11 +4674,11 @@ malaya,290,340,3	script	Guard Leader#buwaya	571,{
 				mes "There is no shame in rejecting this request.";
 				close;
 			}
-			if (BaseLevel < 130) {
+			if ((BaseLevel < 99 || JobLevel < 70)) {
 				mes "[Guard Leader]";
 				mes "This mission will be a dangerous one.";
 				mes "If you want to help get rid of Buwaya, you must be prepared.";
-				mes "Come back once you reach LV 130.";
+				mes "Come back once you reach LV 99 (job 70).";
 				close;
 			}
 			mes "[Guard Leader]";
@@ -5028,7 +5028,7 @@ malaya,285,332,4	script	Old Legend Teller#bako1	574,{
 		mes "You cannot start the conversation. You are carrying too many items. -";
 		close;
 	}
-	if (BaseLevel < 120) {
+	if ((BaseLevel < 99 || JobLevel < 70)) {
 		mes "[Old Legend Teller]";
 		mes "There is something that needs to be done";
 		mes "but you look too fragile";
@@ -5643,7 +5643,7 @@ malaya,283,265,4	script	Village Chief#bako2	580,{
 		mes "You cannot start the conversation. You are carrying too many items. -";
 		close;
 	}
-	if (BaseLevel < 120) {
+	if ((BaseLevel < 99 || JobLevel < 70)) {
 		mes "[Village Chief]";
 		mes "I'm desperate for a helping hand";
 		mes "but you look";
@@ -6856,7 +6856,7 @@ malaya,55,72,4	script	Nurse#ma_n1	569,{
 		cutin "",255;
 		end;
 	}
-	if (BaseLevel < 100) {
+	if ((BaseLevel < 99 || JobLevel < 70)) {
 		mes "There's a nurse outside the hospital holding a large bag.";
 		mes "I don't think I can help her.";
 		close;

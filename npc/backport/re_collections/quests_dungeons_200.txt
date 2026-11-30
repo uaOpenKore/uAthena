@@ -489,7 +489,7 @@
 
 // nif_dun
 moc_para01,14,19,7	script	Old scholar#lv200	2_M_SAGE_OLD,{
-	if (BaseLevel < 200) {
+	if ((BaseLevel < 99 || JobLevel < 70)) {
 		mes "[Old scholar]";
 		mes "I would like to do more research, but if my life is really in danger...";
 		next;
@@ -579,7 +579,7 @@ moc_para01,14,19,7	script	Old scholar#lv200	2_M_SAGE_OLD,{
 	end;
 
 OnInit:
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "BaseLevel >= 200 && isbegin_quest(8639) == 0 && isbegin_quest(8640) == 0" );
+	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "(BaseLevel >= 99 && JobLevel >= 70) && isbegin_quest(8639) == 0 && isbegin_quest(8640) == 0" );
 	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(8640) == 1" );
 	end;
 }
@@ -851,11 +851,11 @@ niflheim,164,102,3	script	Tired looking dead#lv20	4_F_NFDEADMGCIAN,{
 			}
 			end;
 		case 4:
-			if (BaseLevel < 240) {
+			if ((BaseLevel < 99 || JobLevel < 70)) {
 				mes "[Milla]";
 				mes "Hmm... no.";
 				mes "It's still too early to leave it to you...";
-				mes "I'll wait until you reach level 240.";
+				mes "I'll wait until you reach level 99 (job 70).";
 				mes "I have time.";
 				close;
 			}
@@ -958,11 +958,11 @@ niflheim,164,102,3	script	Tired looking dead#lv20	4_F_NFDEADMGCIAN,{
 			}
 			end;
 		case 5:
-			if (BaseLevel < 240) {
+			if ((BaseLevel < 99 || JobLevel < 70)) {
 				mes "[Milla]";
 				mes "Hmm... no.";
 				mes "It's still too early to leave it to you...";
-				mes "I'll wait until you reach level 240.";
+				mes "I'll wait until you reach level 99 (job 70).";
 				mes "I have time.";
 				close;
 			}
@@ -1067,11 +1067,11 @@ niflheim,164,102,3	script	Tired looking dead#lv20	4_F_NFDEADMGCIAN,{
 			}
 			end;
 		case 6:
-			if (BaseLevel < 240) {
+			if ((BaseLevel < 99 || JobLevel < 70)) {
 				mes "[Milla]";
 				mes "Hmm... no.";
 				mes "It's still too early to leave it to you...";
-				mes "I'll wait until you reach level 240.";
+				mes "I'll wait until you reach level 99 (job 70).";
 				mes "I have time.";
 				close;
 			}
@@ -1177,14 +1177,14 @@ OnInit:
 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(8654,PLAYTIME) == 2" );
 	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(8657,PLAYTIME) == 2" );
 
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 200 && (checkquest(8641,HUNTING) == -1 && checkquest(8642,PLAYTIME) == -1)" );
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 200 && (checkquest(8644,HUNTING) == -1 && checkquest(8645,PLAYTIME) == -1)" );
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 200 && (isbegin_quest(8647) == 0 && checkquest(8648,PLAYTIME) == -1)" );
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 240 && (checkquest(8650,HUNTING) == -1 && checkquest(8651,PLAYTIME) == -1)" );
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 240 && isbegin_quest(8650) == 2 && checkquest(8652,HUNTING) == -1 && checkquest(8651,PLAYTIME) == -1" );
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 240 && (checkquest(8653,HUNTING) == -1 && checkquest(8654,PLAYTIME) == -1)" );
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 240 && isbegin_quest(8653) == 2 && checkquest(8655,HUNTING) == -1 && checkquest(8654,PLAYTIME) == -1" );
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "BaseLevel >= 240 && (isbegin_quest(8656) == 0 && checkquest(8657,PLAYTIME) == -1)" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "(BaseLevel >= 99 && JobLevel >= 70) && (checkquest(8641,HUNTING) == -1 && checkquest(8642,PLAYTIME) == -1)" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "(BaseLevel >= 99 && JobLevel >= 70) && (checkquest(8644,HUNTING) == -1 && checkquest(8645,PLAYTIME) == -1)" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "(BaseLevel >= 99 && JobLevel >= 70) && (isbegin_quest(8647) == 0 && checkquest(8648,PLAYTIME) == -1)" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "(BaseLevel >= 99 && JobLevel >= 70) && (checkquest(8650,HUNTING) == -1 && checkquest(8651,PLAYTIME) == -1)" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "(BaseLevel >= 99 && JobLevel >= 70) && isbegin_quest(8650) == 2 && checkquest(8652,HUNTING) == -1 && checkquest(8651,PLAYTIME) == -1" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "(BaseLevel >= 99 && JobLevel >= 70) && (checkquest(8653,HUNTING) == -1 && checkquest(8654,PLAYTIME) == -1)" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "(BaseLevel >= 99 && JobLevel >= 70) && isbegin_quest(8653) == 2 && checkquest(8655,HUNTING) == -1 && checkquest(8654,PLAYTIME) == -1" );
+	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "(BaseLevel >= 99 && JobLevel >= 70) && (isbegin_quest(8656) == 0 && checkquest(8657,PLAYTIME) == -1)" );
 	end;
 }
 
@@ -1315,11 +1315,11 @@ niflheim,145,126,6	script	Angry Gatekeeper#lv200	GHOST_CUBE,{
 
 // amicitia1
 ein_fild08,158,96,3	script	Lana#ami	4_M_ILYA,{
-	if (BaseLevel < 215) {
+	if ((BaseLevel < 99 || JobLevel < 70)) {
 		mes "[Lana]";
 		mes "Beyond this it is dangerous, so access is restricted except for adventurers above a certain level.";
 		next;
-		mes " - This area can be accessed from level 215 or higher -";
+		mes " - This area can be accessed from level 99 (job 70) or higher -";
 		close;
 	}
 	mes "[Lana]";

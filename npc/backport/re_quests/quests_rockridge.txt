@@ -15,7 +15,7 @@
 
 alberta,240,103,5	script	Karam Pucci#alberta	4_M_SEAMAN,3,3,{
 	if (rock_main_quest == 0 && isbegin_quest(7790) == 0) {// first time
-		if (BaseLevel < 100) {
+		if ((BaseLevel < 99 || JobLevel < 70)) {
 			mes "[Karam Pucci]";
 			mes "Hello, up-and-coming adventurer!";
 			mes "May I talk to you for a second?";
@@ -124,7 +124,7 @@ alberta,240,103,5	script	Karam Pucci#alberta	4_M_SEAMAN,3,3,{
 		mes "Alright, but come back if you change your mind.";
 		close;
 	}
-	if (BaseLevel >= 100 && rock_main_quest == 0) {
+	if ((BaseLevel >= 99 && JobLevel >= 70) && rock_main_quest == 0) {
 		mes "[Karam Pucci]";
 		mes "By the way, you've grown pretty strong.";
 		mes "You look like a capable adventurer.";
@@ -167,7 +167,7 @@ alberta,240,103,5	script	Karam Pucci#alberta	4_M_SEAMAN,3,3,{
 
 OnTouch:
 	if (isbegin_quest(7790) == 0) {
-		if (BaseLevel < 100)
+		if ((BaseLevel < 99 || JobLevel < 70))
 		    npctalk "Hello, promising adventurer! How about I introduce you to a new place for you to explore?", "", bc_self;
 		else
 			npctalk "Hey, may I talk to you for a second?", "", bc_self;
@@ -175,7 +175,7 @@ OnTouch:
 	end;
 
 OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 100 && !isbegin_quest(7790)" );
+	questinfo( QTYPE_QUEST, QMARK_YELLOW, "(BaseLevel >= 99 && JobLevel >= 70) && !isbegin_quest(7790)" );
 	end;
 }
 
@@ -3233,7 +3233,7 @@ harboro1,357,163,3	script	Food Distributer	4_COOK,{
 		mes "I'm overweight. I'd better lighten my bag first.";
 		close;
 	}
-	if (BaseLevel < 100) {
+	if ((BaseLevel < 99 || JobLevel < 70)) {
 		mes "[Food Distributer]";
 		mes "What? I don't have enough food for you!";
 		close;
@@ -3477,7 +3477,7 @@ harboro1,357,155,3	script	Steel Vigilante#1	4_M_MASKMAN,{
 		mes "I'm overweight. I'd better lighten my bag first.";
 		close;
 	}
-	if (BaseLevel < 100) {
+	if ((BaseLevel < 99 || JobLevel < 70)) {
 		mes "[Steel Vigilante]";
 		mes "Sorry, but we need someone stronger than you.";
 		close;
@@ -3663,11 +3663,11 @@ harboro1,357,152,3	script	Steel Vigilante#2	4_M_ACROSS,{
 		mes "I'm overweight. I'd better lighten my bag first.";
 		close;
 	}
-	if (BaseLevel < 140) {
+	if ((BaseLevel < 99 || JobLevel < 70)) {
 		mes "[Steel Vigilante]";
 		mes "Hah hah, thank you for your interest, but we're not desperate enough to need help from little kids like you.";
 		next;
-		mes "^0000ffYou must be Level 140 or above to receive this quest.^000000";
+		mes "^0000ffYou must be Level 99 (job 70) or above to receive this quest.^000000";
 		close;
 	}
 	if (isbegin_quest(12389) != 2) {
@@ -3846,7 +3846,7 @@ harboro1,334,135,6	script	Desalination Facility Manager	4_M_YURI,{
 		mes "I'm overweight. I'd better lighten my bag first.";
 		close;
 	}
-	if (BaseLevel < 100) {
+	if ((BaseLevel < 99 || JobLevel < 70)) {
 		mes "[Desalination Facility Manager]";
 		mes "What are you doing here? You're not good enough to earn your keep. Out!";
 		close;
@@ -4013,7 +4013,7 @@ harboro1,333,138,6	script	Jamie	4_F_KAFRA9,{
 }
 
 harboro1,332,144,6	script	Underground Passage#1	PORTAL,{
-	if (BaseLevel < 100) {
+	if ((BaseLevel < 99 || JobLevel < 70)) {
 		mes "^0000ffWarning: This place is not for the weak or faint-hearted.^000000";
 		close;
 	}
@@ -4896,9 +4896,9 @@ harboro1,138,157,5	script	Donovan	4_M_EINMAN2,{
 
 // Mrs. McPhy
 harboro1,347,65,3	script	Mrs. McPhy#rockdaily	1_F_MERCHANT_02,{
-	if (BaseLevel < 100) {
+	if ((BaseLevel < 99 || JobLevel < 70)) {
 		mes "[Mrs. McPhy]";
-		mes "Hello. Are you new to this place? You should be ^FF0000at least Level 100^000000 to stay here comfortably?";
+		mes "Hello. Are you new to this place? You should be ^FF0000at least Level 99 (job 70)^000000 to stay here comfortably?";
 		next;
 		mes "[Mrs. McPhy]";
 		mes "Wait, what is my husband feeding that dog? Honey! That was our dinner!";
@@ -5143,9 +5143,9 @@ harboro1,347,65,3	script	Mrs. McPhy#rockdaily	1_F_MERCHANT_02,{
 	end;
 
 OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel > 99 && checkquest(1329,PLAYTIME) == -1 && !isbegin_quest(1321) && !isbegin_quest(1322) && !isbegin_quest(1323) && !isbegin_quest(1324) && !isbegin_quest(1325) && !isbegin_quest(1326) && !isbegin_quest(1327) && !isbegin_quest(1328)" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel > 99 && (isbegin_quest(1322) == 1 || isbegin_quest(1328) == 1)" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel > 99 && checkquest(1329,PLAYTIME) == 2" );
+	questinfo( QTYPE_QUEST, QMARK_YELLOW, "(BaseLevel >= 99 && JobLevel >= 70) && checkquest(1329,PLAYTIME) == -1 && !isbegin_quest(1321) && !isbegin_quest(1322) && !isbegin_quest(1323) && !isbegin_quest(1324) && !isbegin_quest(1325) && !isbegin_quest(1326) && !isbegin_quest(1327) && !isbegin_quest(1328)" );
+	questinfo( QTYPE_QUEST, QMARK_YELLOW, "(BaseLevel >= 99 && JobLevel >= 70) && (isbegin_quest(1322) == 1 || isbegin_quest(1328) == 1)" );
+	questinfo( QTYPE_QUEST, QMARK_YELLOW, "(BaseLevel >= 99 && JobLevel >= 70) && checkquest(1329,PLAYTIME) == 2" );
 	end;
 }
 
@@ -6809,7 +6809,7 @@ harboro1,311,53,5	script	Joyce Leslie#rockn06	4_F_01,{
 }
 
 harboro1,324,124,7	script	Joe	4_MAL_CAPTAIN,{
-	if (BaseLevel < 100) {
+	if ((BaseLevel < 99 || JobLevel < 70)) {
 		mes "[Joe]";
 		mes "...";
 		next;

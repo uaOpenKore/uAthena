@@ -26,7 +26,7 @@
 // Theore's Request :: ep14_1_bs
 //============================================================
 mid_camp,148,222,4	script	Theore#ep14_1_bs	982,3,3,{
-	if (BaseLevel < 100) {
+	if ((BaseLevel < 99 || JobLevel < 70)) {
 		mes "- A person with a white gown -";
 		mes "- is pulling at his hair. -";
 		close;
@@ -343,7 +343,7 @@ mid_camp,148,222,4	script	Theore#ep14_1_bs	982,3,3,{
 	}
 	end;
 OnTouch:
-	if (BaseLevel > 99) {
+	if ((BaseLevel >= 99 && JobLevel >= 70)) {
 		if (ep14_1_bs == 0) {
 			mes "[Theore]";
 			mes "Aaaarrrggghh!!!";
@@ -1961,7 +1961,7 @@ OnTimer600000:
 // Helping Lope and Euridi :: ep14_1_rofe
 //============================================================
 mora,117,66,3	script	Euridi#pa	521,{
-	if (BaseLevel < 100) {
+	if ((BaseLevel < 99 || JobLevel < 70)) {
 		mes "[Euridi]";
 		mes "You are very delicate.";
 		mes "It's true that I need help,";
@@ -2579,7 +2579,7 @@ mora,31,138,6	script	Raffle Researcher#ep14	522,{
 			//[BACKPORT-GAP:ET_THROB] emotion ET_THROB;
 			close;
 		}
-		if (BaseLevel < 100) {
+		if ((BaseLevel < 99 || JobLevel < 70)) {
 			mes "[Raffle Researcher]";
 			mes "What... I thought a human who made it up from the Crevice";
 			mes "would be extraordinary,";
@@ -3462,7 +3462,7 @@ mora,114,79,0	script	Black Shadow#ep14_muk	844,{
 		mes "- and try again. -^000000";
 		close;
 	}
-	if (BaseLevel < 100) {
+	if ((BaseLevel < 99 || JobLevel < 70)) {
 		mes "Something looks at you from head to toe, and disappears, mocking you.";
 		close2;
 		donpcevent "Black Shadow#ep14_muk::OnDisable";
@@ -4378,7 +4378,7 @@ mora,133,80,6	script	Elephantine#pa0829	509,{
 		mes "Hmm, you don't look reliable enough to perform tasks for me.";
 		close;
 	}
-	if (BaseLevel < 135) {
+	if ((BaseLevel < 99 || JobLevel < 70)) {
 		mes "[Elephantine]";
 		mes "Why don't you come back when you've grown stronger? I can't give you tasks when you're in your current state.";
 		close;
@@ -4733,7 +4733,7 @@ L_CheckQuest:
 		delitem getarg(1),getarg(2);
 		erasequest getarg(0);
 		specialeffect2 EF_STEAL;
-		if (BaseLevel > 99)
+		if ((BaseLevel >= 99 && JobLevel >= 70))
 			getexp 0, ((JobLevel < 50)?JobLevel * JobLevel * (110/100) * 50:0);
 		else
 			getexp 0, ((JobLevel < 70)?JobLevel * JobLevel * (110/100) * 10:0);
