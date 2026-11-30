@@ -21,6 +21,7 @@
 #include "itemdb.h"
 #include "pc.h"
 #include "status.h"
+#include "../common/random.h"
 #include "storage.h"
 #include "mob.h"
 #include "npc.h"
@@ -4062,6 +4063,12 @@ BUILDIN_FUNC(implode);
 BUILDIN_FUNC(clear);
 BUILDIN_FUNC(rentalcountitem);
 BUILDIN_FUNC(is_function);
+// [refine2] the new refine system (S. 2026-11-30)
+BUILDIN_FUNC(refine2_ok);
+BUILDIN_FUNC(refine2_chance);
+BUILDIN_FUNC(refine2_breakchance);
+BUILDIN_FUNC(refine2_protchance);
+BUILDIN_FUNC(refine2_do);
 
 
 struct script_function buildin_func[] = {
@@ -4445,6 +4452,12 @@ struct script_function buildin_func[] = {
 	BUILDIN_DEF(clear,""),
 	BUILDIN_DEF(rentalcountitem,"v?"),
 	BUILDIN_DEF(is_function,"s"),
+	// [refine2] the new refine system (S. 2026-11-30)
+	BUILDIN_DEF(refine2_ok,"i"),
+	BUILDIN_DEF(refine2_chance,"iii"),
+	BUILDIN_DEF(refine2_breakchance,"i"),
+	BUILDIN_DEF(refine2_protchance,""),
+	BUILDIN_DEF(refine2_do,"iiiii"),
 	BUILDIN_DEF2(progressbar,"progressbar_npc","*"),	// no cast-bar packet here either
 	{NULL,NULL,NULL},
 };
@@ -11104,6 +11117,7 @@ BUILDIN_FUNC(getinventorylist)
 				break;
 			}
 			pc_setreg(sd,add_str("@inventorylist_id")+(j<<24),sd->status.inventory[i].nameid);
+			pc_setreg(sd,add_str("@inventorylist_idx")+(j<<24),i);	// [refine2] the inventory index (refine2_* commands)
 			pc_setreg(sd,add_str("@inventorylist_amount")+(j<<24),sd->status.inventory[i].amount);
 			pc_setreg(sd,add_str("@inventorylist_equip")+(j<<24),sd->status.inventory[i].equip);
 			pc_setreg(sd,add_str("@inventorylist_refine")+(j<<24),sd->status.inventory[i].refine);
@@ -14075,6 +14089,173 @@ BUILDIN_FUNC(rentalcountitem)
 BUILDIN_FUNC(is_function)
 {
 	script_pushint(st, strdb_get(userfunc_db, (unsigned char*)script_getstr(st,2)) != NULL);
+	return 0;
+}
+
+
+/////////////////////////////////////////////////////////////////////
+// [refine2] The new refine system (S. 2026-11-30). The refiner NPC script takes the materials and the fee;
+// these commands do the rest on an item by its INVENTORY index (getinventorylist's @inventorylist_idx), so
+// an item can be refined worn or from the bag. Chances are in hundredths of a percent (0..10000). With N =
+// the level aimed at (current refine + 1):
+//   base       = 100 - N %; up to +10 only the base counts
+//   above +10  = (base [x2 with HD Oridecon/Elunium] + DEX/14 [+1 with HD Bradium/Carnium]) x (1 + INT/120),
+//                at most 90% with any HD material, else at most the stat cap 80% (+10) .. 50% (+99);
+//                never below the base
+//   random break, checked first on every attempt: 1% (0.5% with Refined Bradium) - 0.03% per STR, >= 0.1%
+//   failure: Bradium/Carnium protects with 34% + LUK/18 % (nothing lost); else up to +20 the item breaks,
+//            above that it drops 1 (+21..+40), 3 (..+60), 5 (..+80) or 10 levels
+// Stats are the full ones (gear and buffs), smooth per point.
+//
+static int refine2_index(struct map_session_data* sd, int idx)
+{
+	if (!sd || idx < 0 || idx >= MAX_INVENTORY) return -1;
+	if (sd->status.inventory[idx].nameid <= 0 || sd->status.inventory[idx].amount <= 0 || !sd->inventory_data[idx]) return -1;
+	return idx;
+}
+
+// 1 if the item at that index can take another refine here
+static int refine2_isok(struct map_session_data* sd, int idx)
+{
+	struct item_data* id;
+	if (refine2_index(sd, idx) < 0) return 0;
+	id = sd->inventory_data[idx];
+	if (id->type != IT_WEAPON && id->type != IT_ARMOR) return 0;
+	if (id->flag.no_refine) return 0;
+	if (!sd->status.inventory[idx].identify || sd->status.inventory[idx].attribute) return 0;  // unidentified / broken
+	if (sd->status.inventory[idx].refine >= battle_config.refine_player_max || sd->status.inventory[idx].refine >= MAX_REFINE_GM) return 0;
+	return 1;
+}
+
+static int refine2_calc_chance(struct map_session_data* sd, int n, int hd, int hdb)
+{
+	int base = (100 - n) * 100, cap, chance;
+	double s;
+	if (base < 0) base = 0;
+	if (n <= 10) return base;
+	s = (double)(hd ? base * 2 : base) + sd->battle_status.dex * 100.0 / 14.0 + (hdb ? 100 : 0);
+	s *= (120.0 + sd->battle_status.int_) / 120.0;
+	cap = (hd || hdb) ? 9000 : 8000 - (n - 10) * 3000 / 89;
+	chance = s > cap ? cap : (int)s;
+	if (chance < base) chance = base;
+	if (chance > 10000) chance = 10000;
+	return chance;
+}
+
+static int refine2_calc_break(struct map_session_data* sd, int rb)
+{
+	int b = (rb ? 50 : 100) - sd->battle_status.str * 3;
+	return b < 10 ? 10 : b;
+}
+
+static int refine2_calc_prot(struct map_session_data* sd)
+{
+	return 3400 + sd->battle_status.luk * 100 / 18;
+}
+
+/// refine2_ok(<inventory index>) -> 1 if that item can be refined further
+BUILDIN_FUNC(refine2_ok)
+{
+	TBL_PC* sd = script_rid2sd(st);
+	script_pushint(st, sd ? refine2_isok(sd, script_getnum(st,2)) : 0);
+	return 0;
+}
+
+/// refine2_chance(<inventory index>, <HD main 0/1>, <HD protection 0/1>) -> success chance x100 for its next level
+BUILDIN_FUNC(refine2_chance)
+{
+	TBL_PC* sd = script_rid2sd(st);
+	int idx = script_getnum(st,2);
+	if (!sd || refine2_index(sd, idx) < 0) { script_pushint(st, 0); return 0; }
+	script_pushint(st, refine2_calc_chance(sd, sd->status.inventory[idx].refine + 1, script_getnum(st,3), script_getnum(st,4)));
+	return 0;
+}
+
+/// refine2_breakchance(<Refined Bradium 0/1>) -> random break chance x100
+BUILDIN_FUNC(refine2_breakchance)
+{
+	TBL_PC* sd = script_rid2sd(st);
+	script_pushint(st, sd ? refine2_calc_break(sd, script_getnum(st,2)) : 0);
+	return 0;
+}
+
+/// refine2_protchance() -> Bradium/Carnium protection chance x100
+BUILDIN_FUNC(refine2_protchance)
+{
+	TBL_PC* sd = script_rid2sd(st);
+	script_pushint(st, sd ? refine2_calc_prot(sd) : 0);
+	return 0;
+}
+
+// The item at i got a new refine level (success or a rollback): resend it and re-equip it if it was worn.
+static void refine2_update(struct map_session_data* sd, int i, int newref, int failed)
+{
+	int ep = sd->status.inventory[i].equip;
+	if (log_config.enable_logs&0x40)
+		log_pick_pc(sd, "N", sd->status.inventory[i].nameid, -1, &sd->status.inventory[i]);
+	sd->status.inventory[i].refine = newref;
+	if (ep) pc_unequipitem(sd, i, 2);
+	clif_refine(sd->fd, failed ? 1 : 0, i, sd->status.inventory[i].refine);
+	clif_delitem(sd, i, 1);
+	if (log_config.enable_logs&0x40)
+		log_pick_pc(sd, "N", sd->status.inventory[i].nameid, 1, &sd->status.inventory[i]);
+	clif_additem(sd, i, 1, 0);
+	if (ep) pc_equipitem(sd, i, ep);
+	clif_misceffect(&sd->bl, failed ? 2 : 3);
+}
+
+static void refine2_destroy(struct map_session_data* sd, int i)
+{
+	if (log_config.enable_logs&0x40)
+		log_pick_pc(sd, "N", sd->status.inventory[i].nameid, -1, &sd->status.inventory[i]);
+	sd->status.inventory[i].refine = 0;
+	if (sd->status.inventory[i].equip) pc_unequipitem(sd, i, 3);
+	clif_refine(sd->fd, 1, i, 0);
+	pc_delitem(sd, i, 1, 0);
+	clif_misceffect(&sd->bl, 2);
+}
+
+/// refine2_do(<inventory index>, <HD main>, <HD protection>, <protection>, <Refined Bradium>) -> result:
+///   0 success (+1), 1 random break (item gone), 2 failed but protected (nothing lost),
+///   3 failed, levels lost (the new level is in @refine2_level), 4 failed, item broken (up to +20),
+///  -1 the item can't be refined. The script has already taken the materials and the fee.
+BUILDIN_FUNC(refine2_do)
+{
+	TBL_PC* sd = script_rid2sd(st);
+	int idx = script_getnum(st,2), hd = script_getnum(st,3), hdb = script_getnum(st,4);
+	int prot = script_getnum(st,5), rb = script_getnum(st,6);
+	int cur, n, loss;
+	if (!sd || !refine2_isok(sd, idx)) { script_pushint(st, -1); return 0; }
+	cur = sd->status.inventory[idx].refine;
+	n = cur + 1;
+	if (rnd_value(0, 9999) < refine2_calc_break(sd, rb)) {
+		refine2_destroy(sd, idx);
+		script_pushint(st, 1);
+		return 0;
+	}
+	if (rnd_value(0, 9999) < refine2_calc_chance(sd, n, hd, hdb)) {
+		refine2_update(sd, idx, n, 0);
+		pc_setreg(sd, add_str("@refine2_level"), n);
+		script_pushint(st, 0);
+		return 0;
+	}
+	if (prot && rnd_value(0, 9999) < refine2_calc_prot(sd)) {
+		clif_refine(sd->fd, 1, idx, cur);
+		clif_misceffect(&sd->bl, 2);
+		pc_setreg(sd, add_str("@refine2_level"), cur);
+		script_pushint(st, 2);
+		return 0;
+	}
+	if (n <= 20) {
+		refine2_destroy(sd, idx);
+		script_pushint(st, 4);
+		return 0;
+	}
+	loss = n <= 40 ? 1 : n <= 60 ? 3 : n <= 80 ? 5 : 10;
+	cur = cur > loss ? cur - loss : 0;
+	refine2_update(sd, idx, cur, 1);
+	pc_setreg(sd, add_str("@refine2_level"), cur);
+	script_pushint(st, 3);
 	return 0;
 }
 
