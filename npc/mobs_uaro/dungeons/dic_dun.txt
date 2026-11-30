@@ -2,7 +2,7 @@
 //= Port of rAthena npc/re/mobs/dungeons/dic_dun.txt (3c130bd): the maps had no monsters.
 //= Mob names are our mob_db names; boss_monster -> monster (no such keyword here).
 //= dic_dun03 (Scaraba Hole 3): spawned only once its .gat is in the GRF (S. 2026-11-29).
-//= Left out, not in our mob_db: 2166 Gold One-Horn Scaraba Egg, 2167 Gold Two-Horn Scaraba Egg, 2168 Gold Antler Scaraba Egg, 2169 Gold Rake Scaraba Egg, 2161 Gold One-Horn Scaraba, 2162 Gold Two-Horn Scaraba, 2163 Gold Antler Scaraba, 2164 Gold Rake Scaraba, 2165 Gold Queen Scaraba.
+//= Its mobs (2161-2169, Gold Scarabas) are in db/mob_db2.txt.
 //============================================================
 dic_dun01,0,0,0,0	monster	One-Horned Scaraba	2083,50,5000,0,0
 dic_dun01,0,0,0,0	monster	Two-Horned Scaraba	2084,45,5000,0,0
@@ -13,4 +13,12 @@ dic_dun02,0,0,0,0	monster	Rake Scaraba	2086,45,5000,0,0
 dic_dun02,0,0,0,0	monster	Antler Scaraba Egg	2090,15,5000,0,0
 dic_dun02,0,0,0,0	monster	Rake Scaraba Egg	2091,15,5000,0,0
 dic_dun02,0,0,0,0	monster	Scaraba Queen	2087,1,7200000,0,1
-
+dic_dun03,0,0,0,0	monster	Gold One-Horn Scaraba E	2166,10,5000,0,0
+dic_dun03,0,0,0,0	monster	Gold Two-Horn Scaraba Eg	2167,10,5000,0,0
+dic_dun03,0,0,0,0	monster	Gold Antler Scaraba Egg	2168,10,5000,0,0
+dic_dun03,0,0,0,0	monster	Gold Rake Scaraba Egg	2169,10,5000,0,0
+dic_dun03,0,0,0,0	monster	Gold One-Horn Scaraba	2161,30,5000,0,0
+dic_dun03,0,0,0,0	monster	Gold Two-Horn Scaraba	2162,30,5000,0,0
+dic_dun03,0,0,0,0	monster	Gold Antler Scaraba	2163,40,5000,0,0
+dic_dun03,0,0,0,0	monster	Gold Rake Scaraba	2164,40,5000,0,0
+dic_dun03,0,0,0,0	monster	Gold Queen Scaraba	2165,1,7200000,0,1
