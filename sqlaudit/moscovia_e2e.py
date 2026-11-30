@@ -5,7 +5,7 @@ warps past the town).
  1 every spawn line of npc/mobs_uaro/{fields/moscovia,dungeons/mosk_dun}.txt has its monsters on the map (@mobsearch)
  2 walking onto the mosk_fild02 cave entrance (190,257) takes the character to mosk_dun01
  3 a mosk_in room warp (99,126) moves the character inside mosk_in to 21,116
- 4 the mapflags: @mapinfo on mosk_dun01 lists Night, not NoMemo (S. removed nomemo outdoors, bdd6cb61)"""
+ 4 the mapflags: @mapinfo on mosk_dun01 lists Night and NoMemo (as rAthena/Hercules, S. 30.11)"""
 import os, re, struct, subprocess, sys, time
 SCR = "/tmp/claude-0/-root-uaroClient/f1b47459-6a36-42ec-9fb0-528e8a9c2531/scratchpad"
 sys.path.insert(0, SCR + "/c1/e2e")
@@ -77,7 +77,7 @@ try:
     go("mosk_dun01", 189, 50)
     chat(s.map_sock, N, "@mapinfo 0 mosk_dun01"); ln = lines(st.packets(2))
     flags = " ".join(ln)
-    check("4 @mapinfo mosk_dun01: Night on, NoMemo off", "NoMemo" not in flags and "Night" in flags, ln)
+    check("4 @mapinfo mosk_dun01: Night and NoMemo on", "NoMemo" in flags and "Night" in flags, ln)
     try: s.quit_game(wait=2)
     except Exception: pass
 finally:
