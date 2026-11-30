@@ -35,3 +35,8 @@ nguild_alde	mapflag	nowarp
 nguild_gef	mapflag	nowarp
 nguild_pay	mapflag	nowarp
 nguild_prt	mapflag	nowarp
+// eAthena/rAthena flags for the maps back 30.11 (S.)
+schg_cas04	mapflag	nowarp
+schg_cas05	mapflag	nowarp
+arug_cas04	mapflag	nowarp
+arug_cas05	mapflag	nowarp

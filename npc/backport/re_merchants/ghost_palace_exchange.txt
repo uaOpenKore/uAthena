@@ -18,7 +18,7 @@
 //[BACKPORT-BOUNDARY:dali02] 	}
 //[BACKPORT-BOUNDARY:dali02] 	set .@item_name_req$, getitemname(6672);// Gray_Shard
 //[BACKPORT-BOUNDARY:dali02] 	mes "[Dimension Traveler]";
-	mes "Adventurer friend, " + mesitemlink( 6672 ) + " is what I need. How about exchanging it with something I have?";
+	//[BACKPORT-GAP:mesitemlink] mes "Adventurer friend, " + mesitemlink( 6672 ) + " is what I need. How about exchanging it with something I have?";
 //[BACKPORT-BOUNDARY:dali02] 	next;
 //[BACKPORT-BOUNDARY:dali02] 	set .@type, select( "Show me your weapon.", "Show me your armor.", "Anything special?", "I do not need." ) - 1;
 //[BACKPORT-BOUNDARY:dali02] 	mes "[Dimension Traveler]";
@@ -38,7 +38,7 @@
 //[BACKPORT-BOUNDARY:dali02] 	}
 //[BACKPORT-BOUNDARY:dali02] 	next;
 //[BACKPORT-BOUNDARY:dali02] 	mes "[Dimension Traveler]";
-	mes "Ah! The number that is written beside " + mesitemlink( 6672 ) + " will be needed.";
+	//[BACKPORT-GAP:mesitemlink] mes "Ah! The number that is written beside " + mesitemlink( 6672 ) + " will be needed.";
 //[BACKPORT-BOUNDARY:dali02] 	mes "Please keep that in mind.";
 //[BACKPORT-BOUNDARY:dali02] 
 //[BACKPORT-BOUNDARY:dali02] 	switch(.@type) {
@@ -85,7 +85,7 @@
 //[BACKPORT-BOUNDARY:dali02] 		set .@s, (select(.@menu$) - 1) * 2;
 //[BACKPORT-BOUNDARY:dali02] 		mes "[Dimension Traveler]";
 //[BACKPORT-BOUNDARY:dali02] 		if (.@type != 1)	// armor type doesn't display item info
-			mes "Do you mean " + mesitemlink( .@items[.@s] ) + "?";
+			//[BACKPORT-GAP:mesitemlink] mes "Do you mean " + mesitemlink( .@items[.@s] ) + "?";
 //[BACKPORT-BOUNDARY:dali02] 		mes "" + .@items[.@s+1] + " ^006400" + .@item_name_req$ + "^000000 are required in exchange.";
 //[BACKPORT-BOUNDARY:dali02] 		next;
 //[BACKPORT-BOUNDARY:dali02] 		switch( select( "Let's exchange.", "Let me see other stuff.", "I will come back later." ) ) {

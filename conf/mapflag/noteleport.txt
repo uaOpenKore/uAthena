@@ -276,3 +276,12 @@ ecl_in02	mapflag	noteleport
 ecl_in03	mapflag	noteleport
 ecl_in04	mapflag	noteleport
 ecl_hub01	mapflag	noteleport
+// eAthena/rAthena flags for the maps back 30.11 (S.)
+schg_cas04	mapflag	noteleport
+schg_cas05	mapflag	noteleport
+arug_cas04	mapflag	noteleport
+arug_cas05	mapflag	noteleport
+force_4-1	mapflag	noteleport
+force_5-1	mapflag	noteleport
+itemmall	mapflag	noteleport
+itemmall	mapflag	monster_noteleport

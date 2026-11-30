@@ -603,7 +603,7 @@ L_Exchange:
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 			"5 EMB for 20 Blue Herbs",
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 			"Token of Siegfried",
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 			"Nothing Now";
-		set .@menu$, implode( .@menu_list$, ":" );
+		//[BACKPORT-GAP:implode] .@menu$ = implode( .@menu_list$, ":" );
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 		while(1) {
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 			mes "[Merry Badger]";
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 			mes "Sure thing, I have several options currently for your Badges!";
@@ -861,7 +861,7 @@ L_Exchange:
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 			close;
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 		}
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 		delitem 6495,25;
-		if (vip_status(VIP_STATUS_ACTIVE))
+		//[BACKPORT-GAP:vip_status] if (vip_status(VIP_STATUS_ACTIVE))
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 			getitem 17570,1;// Sky Fortress Ticket 3 Hour Box
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 		else
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 			getitem 17569,1;// Sky Fortress Ticket 1 Hour Box
@@ -922,7 +922,7 @@ L_Exchange:
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 		return;
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 	}
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 	mes "[Merry Badger]";
-	mes sprintf("Ok, I can give you ^ff0000%s^000000 for ^0066CC%d of your Eden Merit Badge(s)^000000.",
+	//[BACKPORT-GAP:sprintf] mes sprintf("Ok, I can give you ^ff0000%s^000000 for ^0066CC%d of your Eden Merit Badge(s)^000000.",
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 				callfunc("F_InsertPlural",getarg(2),getitemname(getarg(1))), getarg(0));
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 	mes "Do you want to?";
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 	next;
@@ -1297,7 +1297,7 @@ L_Exchange:
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 		specialeffect2 EF_REPAIRWEAPON;
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 		mes "[Dark Luhir]";
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 		mes "Giving ability to item's ^990000" + .@slot + " socket^000000.";
-		delequip EQI_GARMENT;
+		//[BACKPORT-GAP:delequip] delequip EQI_GARMENT;
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 		getitem2 2589,1,1, .@refine,0, .@card[0], .@card[1], .@card[2], .@card[3];
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 		close;
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 	case 3:
@@ -1319,7 +1319,7 @@ L_Exchange:
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 			mes "[Dark Luhir]";
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 			specialeffect2 EF_REPAIRWEAPON;
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 			mes "Reseting item stats.";
-			delequip EQI_GARMENT;
+			//[BACKPORT-GAP:delequip] delequip EQI_GARMENT;
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 			set Zeny, Zeny - 1000000;
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 			getitem2 2589,1,1, .@refine,0, .@card[0],0,0,0;// Fallen_Angel_Wing
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 		}

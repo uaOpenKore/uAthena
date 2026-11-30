@@ -40,9 +40,9 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] OnTouch:
 //[BACKPORT-BOUNDARY:t_garden] 	specialeffect2 EF_FLOWERCAST;
-	setpcblock PCBLOCK_NPC, true;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, true;
 //[BACKPORT-BOUNDARY:t_garden] 	sleep2 500;
-	setpcblock PCBLOCK_NPC, false;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, false;
 //[BACKPORT-BOUNDARY:t_garden] 	if (BaseLevel < 250)
 //[BACKPORT-BOUNDARY:t_garden] 		warp "xmas_fild01",150,240;
 //[BACKPORT-BOUNDARY:t_garden] 	else
@@ -55,9 +55,9 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] OnTouch:
 //[BACKPORT-BOUNDARY:t_garden] 	specialeffect2 EF_FLOWERCAST;
-	setpcblock PCBLOCK_NPC, true;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, true;
 //[BACKPORT-BOUNDARY:t_garden] 	sleep2 500;
-	setpcblock PCBLOCK_NPC, false;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, false;
 //[BACKPORT-BOUNDARY:t_garden] 	if (BaseLevel < 250)
 //[BACKPORT-BOUNDARY:t_garden] 		warp "xmas_fild01",150,240;
 //[BACKPORT-BOUNDARY:t_garden] 	else
@@ -74,9 +74,9 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 		end;
 //[BACKPORT-BOUNDARY:t_garden] 	if (0 == 0) {
 		//[BACKPORT-GAP:removespecialeffect] removespecialeffect 1145, AREA, "Oscar#life";
-		cloakoffnpcself( "Oscar#life" );
-		cloakoffnpcself( "Leticia#life" );
-		cloakoffnpcself( "Rigel#life" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Oscar#life" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Leticia#life" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Rigel#life" );
 //[BACKPORT-BOUNDARY:t_garden] 		specialeffect 1145, AREA, "Oscar#life";
 //[BACKPORT-BOUNDARY:t_garden] 		end;
 //[BACKPORT-BOUNDARY:t_garden] 	}
@@ -207,15 +207,15 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 		setquest 12618;
 //[BACKPORT-BOUNDARY:t_garden] 		close2;
 //[BACKPORT-BOUNDARY:t_garden] 		cutin "",255;
-		cloakonnpcself( "Oscar#life" );
-		cloakonnpcself( "Leticia#life" );
-		cloakonnpcself( "Rigel#life" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Oscar#life" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Leticia#life" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Rigel#life" );
 //[BACKPORT-BOUNDARY:t_garden] 		end;
 //[BACKPORT-BOUNDARY:t_garden] 	}
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] 
 //[BACKPORT-BOUNDARY:t_garden] OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 250 && isbegin_quest(12592) == 0" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 250 && isbegin_quest(12592) == 0" );
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] }
 
@@ -226,7 +226,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] OnTouch:
 //[BACKPORT-BOUNDARY:t_garden] 	if (0 == 2) {
-		cloakoffnpcself( "Leticia#life2" );	// note: always uncloaked at this point
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Leticia#life2" );	// note: always uncloaked at this point
 //[BACKPORT-BOUNDARY:t_garden] 		end;
 //[BACKPORT-BOUNDARY:t_garden] 	}
 //[BACKPORT-BOUNDARY:t_garden] 	end;
@@ -260,19 +260,19 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 		completequest 12593;
 //[BACKPORT-BOUNDARY:t_garden] 		setquest 12595;
 //[BACKPORT-BOUNDARY:t_garden] 		setquest 12596;
-		close3;
+		//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:t_garden] 	}
 //[BACKPORT-BOUNDARY:t_garden] 	if (0 == 1 || 0 == 1) {
 //[BACKPORT-BOUNDARY:t_garden] 		cutin "4job_leticia_01.png",2;
 //[BACKPORT-BOUNDARY:t_garden] 		mes "[Leticia]";
 //[BACKPORT-BOUNDARY:t_garden] 		mes "Not all exits are activated. Activate both the east and west exits and then come find me.";
-		close3;
+		//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:t_garden] 	}
 //[BACKPORT-BOUNDARY:t_garden] 	if (0 == 0) {
 //[BACKPORT-BOUNDARY:t_garden] 		cutin "4job_leticia_01.png",2;
-		setpcblock PCBLOCK_NPC, true;
+		//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, true;
 //[BACKPORT-BOUNDARY:t_garden] 		sleep2 500;
-		setpcblock PCBLOCK_NPC, false;
+		//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, false;
 //[BACKPORT-BOUNDARY:t_garden] 		cutin "4job_leticia_05.png",2;
 //[BACKPORT-BOUNDARY:t_garden] 		mes "[Leticia]";
 //[BACKPORT-BOUNDARY:t_garden] 		mes "We gathered all the spirits that were asking for help around here and concentrated them in the northwest of the central square. They are really noisy.";
@@ -281,16 +281,16 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 		mes "[Leticia]";
 //[BACKPORT-BOUNDARY:t_garden] 		mes "They're probably just waiting for you to arrive. It's up to you whether you help them or not, but it wouldn't be a loss to help the spirits. I recommend going at least once.";
 //[BACKPORT-BOUNDARY:t_garden] 		setquest 12620;
-		close3;
+		//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:t_garden] 	}
 //[BACKPORT-BOUNDARY:t_garden] 	cutin "4job_leticia_01.png",2;
 //[BACKPORT-BOUNDARY:t_garden] 	mes "[Leticia]";
 //[BACKPORT-BOUNDARY:t_garden] 	mes "Have you tried talking to the spirits? There won't be any harm in becoming friends with them.";
-	close3;
+	//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:t_garden] 
 //[BACKPORT-BOUNDARY:t_garden] OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(12593) == 1" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(12620) == 0 && isbegin_quest(12595) == 2 && isbegin_quest(12596) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(12593) == 1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(12620) == 0 && isbegin_quest(12595) == 2 && isbegin_quest(12596) == 2" );
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] }
 
@@ -311,7 +311,7 @@ OnInit:
 		// close2;
 //[BACKPORT-BOUNDARY:t_garden] 		next;
 //[BACKPORT-BOUNDARY:t_garden] 		select( "Reach out hand and watch the seal" );
-		setpcblock PCBLOCK_NPC, true;
+		//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, true;
 //[BACKPORT-BOUNDARY:t_garden] 		cutin "",255;
 //[BACKPORT-BOUNDARY:t_garden] 		specialeffect2 EF_BEGINSPELL_N3;
 //[BACKPORT-BOUNDARY:t_garden] 		sleep2 2500;
@@ -320,15 +320,15 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 		specialeffect EF_BAKU, AREA, "Passage of Time#1";
 //[BACKPORT-BOUNDARY:t_garden] 		sleep2 1000;
 //[BACKPORT-BOUNDARY:t_garden] 		specialeffect EF_THUNDERSTORM2, AREA, "Passage of Time#1";
-		cloakoffnpcself( "Passage of Time#1" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Passage of Time#1" );
 //[BACKPORT-BOUNDARY:t_garden] 		sleep2 1000;
-		setpcblock PCBLOCK_NPC, false;
+		//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, false;
 //[BACKPORT-BOUNDARY:t_garden] 		if (0 == 1) {
 //[BACKPORT-BOUNDARY:t_garden] 			cutin "4job_leticia_04.png",2;
 //[BACKPORT-BOUNDARY:t_garden] 			mes "[Leticia]";
 //[BACKPORT-BOUNDARY:t_garden] 			mes "Now then, let's open the other one as well. Move to the site opposite this gate.";
 //[BACKPORT-BOUNDARY:t_garden] 			completequest 12595;
-			close3;
+			//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:t_garden] 		}
 //[BACKPORT-BOUNDARY:t_garden] 		cutin "4job_leticia_04.png",2;
 //[BACKPORT-BOUNDARY:t_garden] 		mes "[Leticia]";
@@ -348,15 +348,15 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 		mes "[Leticia]";
 //[BACKPORT-BOUNDARY:t_garden] 		mes "I think it's finished. Let's come to the central square for a moment and talk about the next thing.";
 //[BACKPORT-BOUNDARY:t_garden] 		completequest 12595;
-		close3;
+		//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:t_garden] 	case 2:
-		cloakoffnpcself( "Passage of Time#1" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Passage of Time#1" );
 //[BACKPORT-BOUNDARY:t_garden] 		end;
 //[BACKPORT-BOUNDARY:t_garden] 	}
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] 
 //[BACKPORT-BOUNDARY:t_garden] OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(12595) == 1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(12595) == 1" );
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] }
 
@@ -368,7 +368,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 		cutin "4job_leticia_01.png",2;
 //[BACKPORT-BOUNDARY:t_garden] 		mes "[Leticia]";
 //[BACKPORT-BOUNDARY:t_garden] 		mes "Not all exits are activated. Activate both the east and west exits and then come find me.";
-		close3;
+		//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:t_garden] 	}
 //[BACKPORT-BOUNDARY:t_garden] 	switch( select( "Forgotten memories, Zone 1, 6 o'clock", "Forgotten memories, Zone 1, Center", "Forgotten memories, Zone 1, 10 o'clock" ) ) {
 //[BACKPORT-BOUNDARY:t_garden] 	case 1:
@@ -401,7 +401,7 @@ OnInit:
 		// close2;
 //[BACKPORT-BOUNDARY:t_garden] 		next;
 //[BACKPORT-BOUNDARY:t_garden] 		select( "Reach out hand and watch the seal" );
-		setpcblock PCBLOCK_NPC, true;
+		//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, true;
 //[BACKPORT-BOUNDARY:t_garden] 		cutin "",255;
 //[BACKPORT-BOUNDARY:t_garden] 		specialeffect2 EF_BEGINSPELL_N3;
 //[BACKPORT-BOUNDARY:t_garden] 		sleep2 2000;
@@ -410,15 +410,15 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 		specialeffect EF_BAKU, AREA, "Passage of Time#2";
 //[BACKPORT-BOUNDARY:t_garden] 		sleep2 1000;
 //[BACKPORT-BOUNDARY:t_garden] 		specialeffect EF_THUNDERSTORM2, AREA, "Passage of Time#2";
-		cloakoffnpcself( "Passage of Time#2" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Passage of Time#2" );
 //[BACKPORT-BOUNDARY:t_garden] 		sleep2 1000;
-		setpcblock PCBLOCK_NPC, false;
+		//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, false;
 //[BACKPORT-BOUNDARY:t_garden] 		if (0 == 1) {
 //[BACKPORT-BOUNDARY:t_garden] 			cutin "4job_leticia_04.png",2;
 //[BACKPORT-BOUNDARY:t_garden] 			mes "[Leticia]";
 //[BACKPORT-BOUNDARY:t_garden] 			mes "Now then, let's open the other one as well. Move to the site opposite this gate.";
 //[BACKPORT-BOUNDARY:t_garden] 			completequest 12596;
-			close3;
+			//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:t_garden] 		}
 //[BACKPORT-BOUNDARY:t_garden] 		cutin "4job_leticia_04.png",2;
 //[BACKPORT-BOUNDARY:t_garden] 		mes "[Leticia]";
@@ -438,15 +438,15 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 		mes "[Leticia]";
 //[BACKPORT-BOUNDARY:t_garden] 		mes "I think it's finished. Let's come to the central square for a moment and talk about the next thing.";
 //[BACKPORT-BOUNDARY:t_garden] 		completequest 12596;
-		close3;
+		//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:t_garden] 	case 2:
-		cloakoffnpcself( "Passage of Time#2" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Passage of Time#2" );
 //[BACKPORT-BOUNDARY:t_garden] 		end;
 //[BACKPORT-BOUNDARY:t_garden] 	}
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] 
 //[BACKPORT-BOUNDARY:t_garden] OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(12596) == 1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(12596) == 1" );
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] }
 
@@ -458,7 +458,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 		cutin "4job_leticia_01.png",2;
 //[BACKPORT-BOUNDARY:t_garden] 		mes "[Leticia]";
 //[BACKPORT-BOUNDARY:t_garden] 		mes "Not all exits are activated. Activate both the east and west exits and then come find me.";
-		close3;
+		//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:t_garden] 	}
 //[BACKPORT-BOUNDARY:t_garden] 	switch( select( "Forgotten Memories, Zone 2, 7 o'clock", "Forgotten Memories, Zone 2, 1 o'clock", "Forgotten Memories, Zone 2, 5 o'clock" ) ) {
 //[BACKPORT-BOUNDARY:t_garden] 	case 1:
@@ -484,7 +484,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:for_dun01] 	end;
 //[BACKPORT-BOUNDARY:for_dun01] 
 //[BACKPORT-BOUNDARY:for_dun01] OnInit:
-	questinfo( QTYPE_CLICKME, QMARK_YELLOW, "isbegin_quest(12595) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_CLICKME, QMARK_YELLOW, "isbegin_quest(12595) == 2" );
 //[BACKPORT-BOUNDARY:for_dun01] 	end;
 //[BACKPORT-BOUNDARY:for_dun01] }
 //[BACKPORT-BOUNDARY:for_dun01] for_dun01,128,282,2	duplicate(Spatial coordinate probe#1)	Spatial coordinate probe#2	4_SYSTEM_BOX
@@ -508,7 +508,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:for_dun02] 	end;
 //[BACKPORT-BOUNDARY:for_dun02] 
 //[BACKPORT-BOUNDARY:for_dun02] OnInit:
-	questinfo( QTYPE_CLICKME, QMARK_YELLOW, "isbegin_quest(12596) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_CLICKME, QMARK_YELLOW, "isbegin_quest(12596) == 2" );
 //[BACKPORT-BOUNDARY:for_dun02] 	end;
 //[BACKPORT-BOUNDARY:for_dun02] }
 //[BACKPORT-BOUNDARY:for_dun02] for_dun02,143,149,2	duplicate(Spatial coordinate probe#12)	Spatial coordinate probe#13	4_SYSTEM_BOX
@@ -528,7 +528,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] OnTouch:
 //[BACKPORT-BOUNDARY:t_garden] 	if (0 == 1) {
-		cloakoffnpcself( "Oscar#life2" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Oscar#life2" );
 //[BACKPORT-BOUNDARY:t_garden] 		end;
 //[BACKPORT-BOUNDARY:t_garden] 	}
 //[BACKPORT-BOUNDARY:t_garden] 	end;
@@ -568,7 +568,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 		mes "[Oscar]";
 //[BACKPORT-BOUNDARY:t_garden] 		mes "There is a high probability that quite a long time will pass by the time the interior of the mansion is cleaned up. It must end quickly...";
 //[BACKPORT-BOUNDARY:t_garden] 		next;
-		cloakoffnpcself( "Leticia#life3" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Leticia#life3" );
 //[BACKPORT-BOUNDARY:t_garden] 		cutin "4job_leticia_01.png",2;
 //[BACKPORT-BOUNDARY:t_garden] 		mes "[Leticia]";
 //[BACKPORT-BOUNDARY:t_garden] 		mes "Oh, are you going in now?";
@@ -595,23 +595,23 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 		close2;
 //[BACKPORT-BOUNDARY:t_garden] 		cutin "",255;
 //[BACKPORT-BOUNDARY:t_garden] 		specialeffect EF_BEGINSPELL_N4;
-		setpcblock PCBLOCK_NPC, true;
+		//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, true;
 //[BACKPORT-BOUNDARY:t_garden] 		sleep2 2000;
-		cloakonnpcself( "Oscar#life2" );
-		setpcblock PCBLOCK_NPC, false;
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Oscar#life2" );
+		//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, false;
 //[BACKPORT-BOUNDARY:t_garden] 		cutin "4job_leticia_02.png",2;
 //[BACKPORT-BOUNDARY:t_garden] 		mes "[Leticia]";
 //[BACKPORT-BOUNDARY:t_garden] 		mes "Well, I'm sure Oscar will take care of it... Don't just stand there and help out with Rigel and my work.";
 //[BACKPORT-BOUNDARY:t_garden] 		close2;
 //[BACKPORT-BOUNDARY:t_garden] 		cutin "",255;
-		cloakonnpcself( "Leticia#life3" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Leticia#life3" );
 //[BACKPORT-BOUNDARY:t_garden] 		completequest 12618;
 //[BACKPORT-BOUNDARY:t_garden] 		end;
 //[BACKPORT-BOUNDARY:t_garden] 	}
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] 
 //[BACKPORT-BOUNDARY:t_garden] OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(12618) == 1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(12618) == 1" );
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] }
 
@@ -624,7 +624,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] OnTouch:
 //[BACKPORT-BOUNDARY:t_garden] 	if (0 == 1) {
-		cloakoffnpcself( "Rigel#life2" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Rigel#life2" );
 //[BACKPORT-BOUNDARY:t_garden] 		end;
 //[BACKPORT-BOUNDARY:t_garden] 	}
 //[BACKPORT-BOUNDARY:t_garden] 	end;
@@ -658,10 +658,10 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 	cutin "rigel01.png",2;
 //[BACKPORT-BOUNDARY:t_garden] 	mes "[Rigel]";
 //[BACKPORT-BOUNDARY:t_garden] 	mes "Let's start by looking for the sealing spirit stone I installed a little further north.";
-	close3;
+	//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:t_garden] 
 //[BACKPORT-BOUNDARY:t_garden] OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(12594) == 1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(12594) == 1" );
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] }
 
@@ -687,12 +687,12 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 	case 0:
 //[BACKPORT-BOUNDARY:t_garden] 		end;
 //[BACKPORT-BOUNDARY:t_garden] 	case 1:
-		cloakoffnpcself( "Sealing Spirit Stone#life2" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Sealing Spirit Stone#life2" );
 //[BACKPORT-BOUNDARY:t_garden] 		end;
 //[BACKPORT-BOUNDARY:t_garden] 	case 2:
-		cloakoffnpcself( "Sealing Spirit Stone#life2" );
-		cloakoffnpcself( "Dimensional Prison#1" );
-		cloakoffnpcself( "Dimensional Prison#2" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Sealing Spirit Stone#life2" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Dimensional Prison#1" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Dimensional Prison#2" );
 //[BACKPORT-BOUNDARY:t_garden] 		end;
 //[BACKPORT-BOUNDARY:t_garden] 	}
 //[BACKPORT-BOUNDARY:t_garden] 	end;
@@ -712,7 +712,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 		mes "Focus your mind by placing your thumb on the bottom right of the unfolded spirit stone and the rest of your fingers on top. ";
 //[BACKPORT-BOUNDARY:t_garden] 		next;
 //[BACKPORT-BOUNDARY:t_garden] 		select( "Put your hand on the guide." );
-		setpcblock PCBLOCK_NPC, true;
+		//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, true;
 //[BACKPORT-BOUNDARY:t_garden] 		cutin "",255;
 //[BACKPORT-BOUNDARY:t_garden] 		specialeffect2 EF_BEGINSPELL_N5;
 //[BACKPORT-BOUNDARY:t_garden] 		sleep2 2000;
@@ -726,10 +726,10 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 		sleep2 500;
 //[BACKPORT-BOUNDARY:t_garden] 		specialeffect EF_THUNDERSTORM2, AREA, "Dimension Prison#1";
 //[BACKPORT-BOUNDARY:t_garden] 		sleep2 500;
-		setpcblock PCBLOCK_NPC, false;
+		//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, false;
 //[BACKPORT-BOUNDARY:t_garden] 		specialeffect EF_THUNDERSTORM2, AREA, "Dimension Prison#2";
-		cloakoffnpcself( "Dimension Prison#1" );
-		cloakoffnpcself( "Dimension Prison#2" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Dimension Prison#1" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Dimension Prison#2" );
 //[BACKPORT-BOUNDARY:t_garden] 		sleep2 1500;
 //[BACKPORT-BOUNDARY:t_garden] 		cutin "rigel_halfeyes01.png",2;
 //[BACKPORT-BOUNDARY:t_garden] 		mes "[Rigel]";
@@ -798,7 +798,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 		close2;
 //[BACKPORT-BOUNDARY:t_garden] 		cutin "",255;
 //[BACKPORT-BOUNDARY:t_garden] 		completequest 12597;
-		cloakonnpcself( "Rigel#life2" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Rigel#life2" );
 //[BACKPORT-BOUNDARY:t_garden] 		end;
 //[BACKPORT-BOUNDARY:t_garden] 	case 2:
 //[BACKPORT-BOUNDARY:t_garden] 		break;
@@ -870,7 +870,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 			next;
 //[BACKPORT-BOUNDARY:t_garden] 			mes "[Access information information]";
 //[BACKPORT-BOUNDARY:t_garden] 			mes "The Hall of Life where dimensional criminals are imprisoned";
-			mes "Only accessible while holding " + mesitemlink(1001415) + ".";
+			//[BACKPORT-GAP:mesitemlink] mes "Only accessible while holding " + mesitemlink(1001415) + ".";
 //[BACKPORT-BOUNDARY:t_garden] 			mes " ";
 //[BACKPORT-BOUNDARY:t_garden] 			mes "Remember that, with the exception of the one-hour dungeon time limit, you can enter as many times as you want as long as you have the key.";
 //[BACKPORT-BOUNDARY:t_garden] 			next;
@@ -978,7 +978,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] 
 //[BACKPORT-BOUNDARY:t_garden] OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(12597) == 1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(12597) == 1" );
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] }
 
@@ -1021,11 +1021,11 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 	set .@state, 0;
 //[BACKPORT-BOUNDARY:t_garden] 	if (.@state == 0)
 //[BACKPORT-BOUNDARY:t_garden] 		end;
-	cloakoffnpcself( "Ardor#life2" );
-	cloakoffnpcself( "Diluvio#life2" );
-	cloakoffnpcself( "Procella#life2" );
-	cloakoffnpcself( "Terremotus#life2" );
-	cloakoffnpcself( "Serpens#life2" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Ardor#life2" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Diluvio#life2" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Procella#life2" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Terremotus#life2" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Serpens#life2" );
 //[BACKPORT-BOUNDARY:t_garden] 
 //[BACKPORT-BOUNDARY:t_garden] 	if (.@state == 1) {
 //[BACKPORT-BOUNDARY:t_garden] 		mes "[Terremotus]";
@@ -1112,7 +1112,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] 
 //[BACKPORT-BOUNDARY:t_garden] OnInit:
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(12620) == 2 && (checkquest(12598,PLAYTIME) == -1 || checkquest(12598,PLAYTIME) == 2) && F_queststatus( HAVEQUEST,12633,12634,12635,12636 ) == 0" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(12620) == 2 && (checkquest(12598,PLAYTIME) == -1 || checkquest(12598,PLAYTIME) == 2) && F_queststatus( HAVEQUEST,12633,12634,12635,12636 ) == 0" );
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] }
 
@@ -1155,7 +1155,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] 
 //[BACKPORT-BOUNDARY:t_garden] OnInit:
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(12620) == 2 && (checkquest(12599,PLAYTIME) == -1 || checkquest(12599,PLAYTIME) == 2) && F_queststatus( HAVEQUEST,12621,12622,12623,12624 ) == 0" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(12620) == 2 && (checkquest(12599,PLAYTIME) == -1 || checkquest(12599,PLAYTIME) == 2) && F_queststatus( HAVEQUEST,12621,12622,12623,12624 ) == 0" );
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] }
 
@@ -1198,7 +1198,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] 
 //[BACKPORT-BOUNDARY:t_garden] OnInit:
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(12620) == 2 && (checkquest(12600,PLAYTIME) == -1 || checkquest(12600,PLAYTIME) == 2) && F_queststatus( HAVEQUEST,12637,12638,12639,12640,12641,12642,12643 ) == 0" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(12620) == 2 && (checkquest(12600,PLAYTIME) == -1 || checkquest(12600,PLAYTIME) == 2) && F_queststatus( HAVEQUEST,12637,12638,12639,12640,12641,12642,12643 ) == 0" );
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] }
 
@@ -1241,7 +1241,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] 
 //[BACKPORT-BOUNDARY:t_garden] OnInit:
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(12620) == 2 && (checkquest(12601,PLAYTIME) == -1 || checkquest(12601,PLAYTIME) == 2) && F_queststatus( HAVEQUEST,12629,12630,12631,12632 ) == 0" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(12620) == 2 && (checkquest(12601,PLAYTIME) == -1 || checkquest(12601,PLAYTIME) == 2) && F_queststatus( HAVEQUEST,12629,12630,12631,12632 ) == 0" );
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] }
 
@@ -1284,7 +1284,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] 
 //[BACKPORT-BOUNDARY:t_garden] OnInit:
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(12620) == 2 && (checkquest(12602,PLAYTIME) == -1 || checkquest(12602,PLAYTIME) == 2) && F_queststatus( HAVEQUEST,12625,12626,12627,12628 ) == 0" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(12620) == 2 && (checkquest(12602,PLAYTIME) == -1 || checkquest(12602,PLAYTIME) == 2) && F_queststatus( HAVEQUEST,12625,12626,12627,12628 ) == 0" );
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] }
 
@@ -1295,10 +1295,10 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] OnTouch:
 //[BACKPORT-BOUNDARY:t_garden] 	if (0 != 2)
 //[BACKPORT-BOUNDARY:t_garden] 		end;
-	cloakoffnpcself( "Subspace vending machine#1" );
-	cloakoffnpcself( "Subspace vending machine#2" );
-	cloakoffnpcself( "Subspace vending machine#3" );
-	cloakoffnpcself( "Spirit Complaint Terminal#1" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Subspace vending machine#1" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Subspace vending machine#2" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Subspace vending machine#3" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Spirit Complaint Terminal#1" );
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] }
 //[BACKPORT-BOUNDARY:t_garden] t_garden,130,119,0	duplicate(#v_wp01)	#v_wp02	HIDDEN_WARP_NPC,3,3
@@ -1401,32 +1401,32 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 	return 0;
 //[BACKPORT-BOUNDARY:t_garden] 
 //[BACKPORT-BOUNDARY:t_garden] OnInit:
-	setunittitle( getnpcid(0), "<Elemental Latest Model>" );
+	//[BACKPORT-GAP:getnpcid,setunittitle] setunittitle( getnpcid(0), "<Elemental Latest Model>" );
 //[BACKPORT-BOUNDARY:t_garden] 
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12621,HUNTING) == 2" );
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12622,HUNTING) == 2" );
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12623,HUNTING) == 2" );
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12624,HUNTING) == 2" );
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12625,HUNTING) == 2" );
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12626,HUNTING) == 2" );
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12627,HUNTING) == 2" );
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12628,HUNTING) == 2" );
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12629,HUNTING) == 2" );
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12630,HUNTING) == 2" );
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12631,HUNTING) == 2" );
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12632,HUNTING) == 2" );
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12633,HUNTING) == 2" );
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12634,HUNTING) == 2" );
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12635,HUNTING) == 2" );
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12636,HUNTING) == 2" );
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12637,HUNTING) == 2" );
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12638,HUNTING) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12621,HUNTING) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12622,HUNTING) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12623,HUNTING) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12624,HUNTING) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12625,HUNTING) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12626,HUNTING) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12627,HUNTING) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12628,HUNTING) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12629,HUNTING) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12630,HUNTING) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12631,HUNTING) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12632,HUNTING) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12633,HUNTING) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12634,HUNTING) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12635,HUNTING) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12636,HUNTING) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12637,HUNTING) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "checkquest(12638,HUNTING) == 2" );
 //[BACKPORT-BOUNDARY:t_garden] 
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(12639) == 1 && countitem(1001433) >= 10" );
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(12640) == 1 && countitem(1001434) >= 10" );
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(12641) == 1 && countitem(1001435) >= 10" );
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(12642) == 1 && countitem(1001436) >= 10" );
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(12643) == 1 && countitem(1001432) >= 20" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(12639) == 1 && countitem(1001433) >= 10" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(12640) == 1 && countitem(1001434) >= 10" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(12641) == 1 && countitem(1001435) >= 10" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(12642) == 1 && countitem(1001436) >= 10" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(12643) == 1 && countitem(1001432) >= 20" );
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] }
 
@@ -1456,7 +1456,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] 
 //[BACKPORT-BOUNDARY:t_garden] OnInit:
-	setunittitle( getnpcid(0), "<Welcome to various goods trading>" );
+	//[BACKPORT-GAP:getnpcid,setunittitle] setunittitle( getnpcid(0), "<Welcome to various goods trading>" );
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] }
 
@@ -1484,7 +1484,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] 
 //[BACKPORT-BOUNDARY:t_garden] OnInit:
-	setunittitle( getnpcid(0), "<Clothing Upgrade Specialist>" );
+	//[BACKPORT-GAP:getnpcid,setunittitle] setunittitle( getnpcid(0), "<Clothing Upgrade Specialist>" );
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] }
 
@@ -1513,7 +1513,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] 
 //[BACKPORT-BOUNDARY:t_garden] OnInit:
-	setunittitle( getnpcid(0), "<Divine Cloak Enchantment>" );
+	//[BACKPORT-GAP:getnpcid,setunittitle] setunittitle( getnpcid(0), "<Divine Cloak Enchantment>" );
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] }
 
@@ -1545,7 +1545,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] 
 //[BACKPORT-BOUNDARY:t_garden] OnInit:
-	setunittitle( getnpcid(0), "<Circle of Life Ingent>" );
+	//[BACKPORT-GAP:getnpcid,setunittitle] setunittitle( getnpcid(0), "<Circle of Life Ingent>" );
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] }
 
@@ -1592,7 +1592,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] 
 //[BACKPORT-BOUNDARY:t_garden] OnInit:
-	questinfo( QTYPE_CLICKME, QMARK_YELLOW, "isbegin_quest(12592) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_CLICKME, QMARK_YELLOW, "isbegin_quest(12592) == 2" );
 //[BACKPORT-BOUNDARY:t_garden] 	end;
 //[BACKPORT-BOUNDARY:t_garden] }
 //[BACKPORT-BOUNDARY:t_garden] t_garden,97,138,6	duplicate(Functional Vending Machine#1)	Functional Vending Machine#2	4_VENDING_MACHINE2

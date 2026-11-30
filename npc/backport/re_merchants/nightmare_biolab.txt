@@ -912,7 +912,7 @@ lighthalzen,312,296,4	script	Bully#JCv2	4_M_LGTPOOR,{
 //[BACKPORT-BOUNDARY:lhz_dun_n] 			mes "Something bad happened.";
 //[BACKPORT-BOUNDARY:lhz_dun_n] 			close;
 //[BACKPORT-BOUNDARY:lhz_dun_n] 		}
-		delequip EQI_HEAD_TOP;
+		//[BACKPORT-GAP:delequip] delequip EQI_HEAD_TOP;
 //[BACKPORT-BOUNDARY:lhz_dun_n] 		getitem2 .@equip_id,1,1,.@refine,0,.@card[0],.@card[1],.@card[2],.@card[3];
 //[BACKPORT-BOUNDARY:lhz_dun_n] 		if (.@level_dt == -1) {// can only happens during enchant leveling
 //[BACKPORT-BOUNDARY:lhz_dun_n] 			specialeffect2 EF_SUI_EXPLOSION;
@@ -991,7 +991,7 @@ lighthalzen,312,296,4	script	Bully#JCv2	4_M_LGTPOOR,{
 //[BACKPORT-BOUNDARY:lhz_dun_n] 		if (callfunc("F_IsEquipIDHack", EQI_HEAD_TOP, .@equip_id) || callfunc("F_IsEquipCardHack", EQI_HEAD_TOP, .@card[0], .@card[1], .@card[2], .@card[3]) || callfunc("F_IsEquipRefineHack", EQI_HEAD_TOP, .@refine))
 //[BACKPORT-BOUNDARY:lhz_dun_n] 			close;
 //[BACKPORT-BOUNDARY:lhz_dun_n] 
-		delequip EQI_HEAD_TOP;
+		//[BACKPORT-GAP:delequip] delequip EQI_HEAD_TOP;
 //[BACKPORT-BOUNDARY:lhz_dun_n] 		getitem2 .@equip_id,1,1,.@refine,0,.@card[0],0,0,0;
 //[BACKPORT-BOUNDARY:lhz_dun_n] 		mes "[Wandering Mind]";
 //[BACKPORT-BOUNDARY:lhz_dun_n] 		mes "K..kk... The power... of a strong grudge... has been... absorbed... Things I've lost... K.. aargh...";
@@ -1161,7 +1161,7 @@ lighthalzen,312,296,4	script	Bully#JCv2	4_M_LGTPOOR,{
 //[BACKPORT-BOUNDARY:lhz_dun_n] 	end;
 //[BACKPORT-BOUNDARY:lhz_dun_n] 
 //[BACKPORT-BOUNDARY:lhz_dun_n] S_Exchange:
-	set .@size, getargcount();
+	//[BACKPORT-GAP:getargcount] .@size = getargcount();
 //[BACKPORT-BOUNDARY:lhz_dun_n] 	set .@menu$, "Go back to previous menu.:";
 //[BACKPORT-BOUNDARY:lhz_dun_n] 	for (set .@i,0; .@i < .@size; set .@i,.@i+1 ) {
 //[BACKPORT-BOUNDARY:lhz_dun_n] 		if (countitem(getarg(.@i)) < 1)
@@ -1213,7 +1213,7 @@ lighthalzen,312,296,4	script	Bully#JCv2	4_M_LGTPOOR,{
 //[BACKPORT-BOUNDARY:lhz_dun_n] 	return;
 //[BACKPORT-BOUNDARY:lhz_dun_n] 
 //[BACKPORT-BOUNDARY:lhz_dun_n] OnBar:
-	progressbar_npc "000000",5;
+	//[BACKPORT-GAP:progressbar_npc] progressbar_npc "000000",5;
 //[BACKPORT-BOUNDARY:lhz_dun_n] 	end;
 //[BACKPORT-BOUNDARY:lhz_dun_n] }
 
@@ -1695,7 +1695,7 @@ lighthalzen,312,296,4	script	Bully#JCv2	4_M_LGTPOOR,{
 //[BACKPORT-BOUNDARY:lhz_dun_n] 	end;
 //[BACKPORT-BOUNDARY:lhz_dun_n] 
 //[BACKPORT-BOUNDARY:lhz_dun_n] OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(14683) == 1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(14683) == 1" );
 //[BACKPORT-BOUNDARY:lhz_dun_n] 	end;
 //[BACKPORT-BOUNDARY:lhz_dun_n] }
 
@@ -2064,7 +2064,7 @@ lighthalzen,312,296,4	script	Bully#JCv2	4_M_LGTPOOR,{
 //[BACKPORT-BOUNDARY:lhz_dun_n] 
 //[BACKPORT-BOUNDARY:lhz_dun_n] OnInit:
 //[BACKPORT-BOUNDARY:lhz_dun_n] 	set .@condition$, "!isbegin_quest(" + strnpcinfo(2) + ")";
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, .@condition$ );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, .@condition$ );
 //[BACKPORT-BOUNDARY:lhz_dun_n] 	end;
 //[BACKPORT-BOUNDARY:lhz_dun_n] }
 

@@ -1276,7 +1276,7 @@ pay_arche,41,136,3	script	Eden Member Karl#para05	904,{
 //[BACKPORT-DEDUP:Eden Member Cloud#para06] 		mes "What do you think of Ant Hell?";
 //[BACKPORT-DEDUP:Eden Member Cloud#para06] 		mes "Can you stay longer?";
 //[BACKPORT-DEDUP:Eden Member Cloud#para06] 		mes "Ok, I will recover your strengh so, keep going.";
-		npcskill "AL_HEAL",11,99,60;
+		//[BACKPORT-GAP:npcskill] npcskill "AL_HEAL",11,99,60;
 //[BACKPORT-DEDUP:Eden Member Cloud#para06] 		percentheal 100,100;
 //[BACKPORT-DEDUP:Eden Member Cloud#para06] 		close;
 //[BACKPORT-DEDUP:Eden Member Cloud#para06] 	}
@@ -1315,7 +1315,7 @@ pay_arche,41,136,3	script	Eden Member Karl#para05	904,{
 //[BACKPORT-DEDUP:Eden Member Cloud#para06] 		mes "[Cloud]";
 //[BACKPORT-DEDUP:Eden Member Cloud#para06] 		mes "See, to cheer you up I will heal you until you finish the training.";
 //[BACKPORT-DEDUP:Eden Member Cloud#para06] 		mes "Chin up and cheer up.";
-		npcskill "AL_HEAL",11,99,60;
+		//[BACKPORT-GAP:npcskill] npcskill "AL_HEAL",11,99,60;
 //[BACKPORT-DEDUP:Eden Member Cloud#para06] 		percentheal 100,100;
 //[BACKPORT-DEDUP:Eden Member Cloud#para06] 		close;
 //[BACKPORT-DEDUP:Eden Member Cloud#para06] 	}
@@ -1343,7 +1343,7 @@ pay_arche,41,136,3	script	Eden Member Karl#para05	904,{
 //[BACKPORT-DEDUP:Eden Member Cloud#para06] 		mes "[Cloud]";
 //[BACKPORT-DEDUP:Eden Member Cloud#para06] 		mes "Just Vitata, isn't that an easy opponent?";
 //[BACKPORT-DEDUP:Eden Member Cloud#para06] 		mes "If you see Maya just run away.";
-		npcskill "AL_HEAL",11,99,60;
+		//[BACKPORT-GAP:npcskill] npcskill "AL_HEAL",11,99,60;
 //[BACKPORT-DEDUP:Eden Member Cloud#para06] 		percentheal 100,100;
 //[BACKPORT-DEDUP:Eden Member Cloud#para06] 		close;
 //[BACKPORT-DEDUP:Eden Member Cloud#para06] 	}

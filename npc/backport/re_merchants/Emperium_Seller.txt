@@ -33,7 +33,7 @@
 //[BACKPORT-UNRESOLVED:mesitemlink,npcshopupdate] 	next;
 //[BACKPORT-UNRESOLVED:mesitemlink,npcshopupdate] 	mes "[Guild Clerk]";
 //[BACKPORT-UNRESOLVED:mesitemlink,npcshopupdate] 	mes "As part of that,";
-	mes "we are selling a limited quantity of 100 " + mesitemlink( 714, false ) + " every day";
+	//[BACKPORT-GAP:mesitemlink] mes "we are selling a limited quantity of 100 " + mesitemlink( 714, false ) + " every day";
 //[BACKPORT-UNRESOLVED:mesitemlink,npcshopupdate] 	mes "from ^0000ff18:00 to 23:59^000000 from ^0000ffMonday to Saturday^000000.";
 //[BACKPORT-UNRESOLVED:mesitemlink,npcshopupdate] 	next;
 //[BACKPORT-UNRESOLVED:mesitemlink,npcshopupdate] 	mes "[Guild Clerk]";

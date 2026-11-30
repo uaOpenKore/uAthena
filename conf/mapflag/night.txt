@@ -265,3 +265,5 @@ ma_scene01	mapflag	nightenabled
 eclage	mapflag	nightenabled
 ecl_fild01	mapflag	nightenabled
 ecl_hub01	mapflag	nightenabled
+// eAthena/rAthena flags for the maps back 30.11 (S.)
+que_temsky	mapflag	nightenabled

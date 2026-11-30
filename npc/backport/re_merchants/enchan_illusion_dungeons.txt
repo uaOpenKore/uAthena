@@ -698,7 +698,7 @@ alberta,226,28,3	script	Equipment Researcher	4_TOWER_15,{
 //[BACKPORT-BOUNDARY:ant_d02_i] 	end;
 //[BACKPORT-BOUNDARY:ant_d02_i] 
 //[BACKPORT-BOUNDARY:ant_d02_i] OnInit:
-	set .@npc_id, getnpcid(0);
+	//[BACKPORT-GAP:getnpcid] .@npc_id = getnpcid(0);
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_CLASS, 4058;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_SEX, SEX_MALE;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_CLOTHCOLOR, 1;
@@ -730,7 +730,7 @@ alberta,226,28,3	script	Equipment Researcher	4_TOWER_15,{
 //[BACKPORT-UNRESOLVED:getnpcid,npcshopupdate,setunitdata] 			end;
 //[BACKPORT-UNRESOLVED:getnpcid,npcshopupdate,setunitdata] 	}
 //[BACKPORT-UNRESOLVED:getnpcid,npcshopupdate,setunitdata] OnInit:
-	set .@npc_id, getnpcid(0);
+	//[BACKPORT-GAP:getnpcid] .@npc_id = getnpcid(0);
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id,UNPC_CLASS, JOB_MAGE_HIGH;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id,UNPC_SEX,SEX_FEMALE;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id,UNPC_HEADTOP,142;

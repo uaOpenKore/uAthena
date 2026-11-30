@@ -856,12 +856,12 @@ pay_dun03,138,43,7	duplicate(dummy_cloaked_npc)	Young Scholar#ill_moon_pdun	4_F_
 //[BACKPORT-BOUNDARY:pay_d03_i] 	end;
 //[BACKPORT-BOUNDARY:pay_d03_i] 
 //[BACKPORT-BOUNDARY:pay_d03_i] OnInit:
-	questinfo QTYPE_QUEST,QMARK_YELLOW,"illusion_moonlight == 6";
-	questinfo QTYPE_QUEST,QMARK_YELLOW,"illusion_moonlight == 7 && checkquest(7782,HUNTING) == -1";
-	questinfo QTYPE_QUEST,QMARK_YELLOW,"illusion_moonlight == 7 && checkquest(7782,HUNTING) == 2";
-	questinfo QTYPE_DAILYQUEST,QMARK_YELLOW,"iillusion_moonlight > 7 && checkquest(7783,PLAYTIME) == 2";
-	questinfo QTYPE_DAILYQUEST,QMARK_YELLOW,"iillusion_moonlight > 7 && checkquest(7782,HUNTING) == 2";
-	questinfo QTYPE_DAILYQUEST,QMARK_YELLOW,"iillusion_moonlight > 7 && checkquest(7783,PLAYTIME) == -1 && checkquest(7782,HUNTING) == -1";
+	//[BACKPORT-GAP:questinfo] questinfo QTYPE_QUEST,QMARK_YELLOW,"illusion_moonlight == 6";
+	//[BACKPORT-GAP:questinfo] questinfo QTYPE_QUEST,QMARK_YELLOW,"illusion_moonlight == 7 && checkquest(7782,HUNTING) == -1";
+	//[BACKPORT-GAP:questinfo] questinfo QTYPE_QUEST,QMARK_YELLOW,"illusion_moonlight == 7 && checkquest(7782,HUNTING) == 2";
+	//[BACKPORT-GAP:questinfo] questinfo QTYPE_DAILYQUEST,QMARK_YELLOW,"iillusion_moonlight > 7 && checkquest(7783,PLAYTIME) == 2";
+	//[BACKPORT-GAP:questinfo] questinfo QTYPE_DAILYQUEST,QMARK_YELLOW,"iillusion_moonlight > 7 && checkquest(7782,HUNTING) == 2";
+	//[BACKPORT-GAP:questinfo] questinfo QTYPE_DAILYQUEST,QMARK_YELLOW,"iillusion_moonlight > 7 && checkquest(7783,PLAYTIME) == -1 && checkquest(7782,HUNTING) == -1";
 //[BACKPORT-BOUNDARY:pay_d03_i] 	end;
 //[BACKPORT-BOUNDARY:pay_d03_i] }
 
@@ -1005,12 +1005,12 @@ pay_dun03,138,43,7	duplicate(dummy_cloaked_npc)	Young Scholar#ill_moon_pdun	4_F_
 //[BACKPORT-BOUNDARY:pay_d03_i] 	end;
 //[BACKPORT-BOUNDARY:pay_d03_i] 
 //[BACKPORT-BOUNDARY:pay_d03_i] OnInit:
-	questinfo QTYPE_DAILYQUEST,QMARK_YELLOW,"illusion_moonlight > 6 && checkquest(7785,PLAYTIME) == -1 && checkquest(7784,HUNTING) == -1";
-	questinfo QTYPE_DAILYQUEST,QMARK_YELLOW,"illusion_moonlight > 6 && checkquest(7787,PLAYTIME) == -1 && checkquest(7786,HUNTING) == -1";
-	questinfo QTYPE_DAILYQUEST,QMARK_YELLOW,"illusion_moonlight > 6 && checkquest(7785,PLAYTIME) == 2";
-	questinfo QTYPE_DAILYQUEST,QMARK_YELLOW,"illusion_moonlight > 6 && checkquest(7787,PLAYTIME) == 2";
-	questinfo QTYPE_DAILYQUEST,QMARK_YELLOW,"illusion_moonlight > 6 && checkquest(7784,HUNTING) == 2";
-	questinfo QTYPE_DAILYQUEST,QMARK_YELLOW,"illusion_moonlight > 6 && checkquest(7786,HUNTING) == 2";
+	//[BACKPORT-GAP:questinfo] questinfo QTYPE_DAILYQUEST,QMARK_YELLOW,"illusion_moonlight > 6 && checkquest(7785,PLAYTIME) == -1 && checkquest(7784,HUNTING) == -1";
+	//[BACKPORT-GAP:questinfo] questinfo QTYPE_DAILYQUEST,QMARK_YELLOW,"illusion_moonlight > 6 && checkquest(7787,PLAYTIME) == -1 && checkquest(7786,HUNTING) == -1";
+	//[BACKPORT-GAP:questinfo] questinfo QTYPE_DAILYQUEST,QMARK_YELLOW,"illusion_moonlight > 6 && checkquest(7785,PLAYTIME) == 2";
+	//[BACKPORT-GAP:questinfo] questinfo QTYPE_DAILYQUEST,QMARK_YELLOW,"illusion_moonlight > 6 && checkquest(7787,PLAYTIME) == 2";
+	//[BACKPORT-GAP:questinfo] questinfo QTYPE_DAILYQUEST,QMARK_YELLOW,"illusion_moonlight > 6 && checkquest(7784,HUNTING) == 2";
+	//[BACKPORT-GAP:questinfo] questinfo QTYPE_DAILYQUEST,QMARK_YELLOW,"illusion_moonlight > 6 && checkquest(7786,HUNTING) == 2";
 //[BACKPORT-BOUNDARY:pay_d03_i] 	end;
 //[BACKPORT-BOUNDARY:pay_d03_i] }
 
@@ -1872,81 +1872,81 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	else if (ill_vampire == 6) {
 //[BACKPORT-BOUNDARY:gef_d01_i] 		set .@char_id, getcharid(0);
-		cloakoffnpcself( "Priest#ilgf01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Priest#ilgf01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		for (set .@i,3; .@i < 10; set .@i,.@i+1 )
-			cloakoffnpcself( "Marina#ilgf0" + .@i );
+			//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Marina#ilgf0" + .@i );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	else if (ill_vampire == 7) {
 //[BACKPORT-BOUNDARY:gef_d01_i] 		set .@char_id, getcharid(0);
-		cloakoffnpcself( "Undead#ilgf06" );
-		cloakoffnpcself( "Wizard#ilgf06" );
-		cloakoffnpcself( "Wizard#ilgf07" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Undead#ilgf06" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf06" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf07" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-		cloakoffnpcself( "Wizard#ilgf08" );
-		cloakoffnpcself( "Nameless Catacomb#ilgf01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf08" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Nameless Catacomb#ilgf01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-		cloakoffnpcself( "Wizard#ilgf09" );
-		cloakoffnpcself( "Wizard#ilgf10" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf09" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf10" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-		cloakoffnpcself( "Wizard#ilgf11" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf11" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-		cloakoffnpcself( "Wizard#ilgf12" );
-		cloakoffnpcself( "Wizard#ilgf13" );
-		cloakoffnpcself( "Nameless Catacomb#ilgf02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf12" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf13" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Nameless Catacomb#ilgf02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-		cloakoffnpcself( "Wizard#ilgf14" );
-		cloakoffnpcself( "Wizard#ilgf15" );
-		cloakoffnpcself( "Nameless Catacomb#ilgf03" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf14" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf15" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Nameless Catacomb#ilgf03" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-		cloakoffnpcself( "Wizard#ilgf16" );
-		cloakoffnpcself( "Wizard#ilgf17" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf16" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf17" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-		cloakoffnpcself( "Wizard#ilgf18" );
-		cloakoffnpcself( "Someone's Dream#ilgf18" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf18" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Someone's Dream#ilgf18" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-		cloakoffnpcself( "Wizard#ilgf19" );
-		cloakoffnpcself( "Wizard#ilgf20" );
-		cloakoffnpcself( "Undead#ilgf05" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf19" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf20" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Undead#ilgf05" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-		cloakoffnpcself( "Undead#ilgf02" );
-		cloakoffnpcself( "Undead#ilgf03" );
-		cloakoffnpcself( "Undead#ilgf04" );
-		cloakoffnpcself( "Wizard#ilgf21" );
-		cloakoffnpcself( "Wizard#ilgf22" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Undead#ilgf02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Undead#ilgf03" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Undead#ilgf04" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf21" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf22" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-		cloakoffnpcself( "Wizard#ilgf23" );
-		cloakoffnpcself( "Fast Undead#ilgf01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf23" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Fast Undead#ilgf01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-		cloakoffnpcself( "Wizard#ilgf24" );
-		cloakoffnpcself( "Shining Mushroom#ilgf01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf24" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Shining Mushroom#ilgf01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-		cloakoffnpcself( "Wizard#ilgf25" );
-		cloakoffnpcself( "Wizard#ilgf26" );
-		cloakoffnpcself( "Undead#ilgf01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf25" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf26" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Undead#ilgf01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-		cloakoffnpcself( "Wizard#ilgf27" );
-		cloakoffnpcself( "Wizard#ilgf28" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf27" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf28" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	else if (ill_vampire == 10) {
-		cloakoffnpcself( "Dracula#ilgf02" );
-		cloakoffnpcself( "King#ilgf01" );
-		cloakoffnpcself( "Wizard#ilgf02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Dracula#ilgf02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "King#ilgf01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	else if (ill_vampire == 12 || ill_vampire == 13) {
 //[BACKPORT-BOUNDARY:gef_d01_i] 		set .@char_id, getcharid(0);
-		cloakoffnpcself( "Gem#ilgf02" );
-		cloakoffnpcself( "Marina#ilgf02" );
-		cloakoffnpcself( "Antoine#ilgf02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Gem#ilgf02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Marina#ilgf02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Antoine#ilgf02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		if (ill_vampire == 13) {
-			cloakoffnpcself( "Dracula#ilgf03" );
-			cloakoffnpcself( "King#ilgf02" );
-			cloakoffnpcself( "Jojo#ilgf01" );
+			//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Dracula#ilgf03" );
+			//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "King#ilgf02" );
+			//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Jojo#ilgf01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_vampire > 13) {
-		cloakoffnpcself( "King#ilgf01" );
-		cloakoffnpcself( "Wizard#ilgf02" );
-		cloakoffnpcself( "Dracula#ilgf02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "King#ilgf01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Dracula#ilgf02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
@@ -2130,9 +2130,9 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	set .@main_completed$, "isbegin_quest(14666) == 2";
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && checkquest(14670,PLAYTIME) == -1 && checkquest(14669,HUNTING) == -1") );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && checkquest(14669,HUNTING) == 2 && countitem(25270) > 19") );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && checkquest(14670,PLAYTIME) == 2") );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && checkquest(14670,PLAYTIME) == -1 && checkquest(14669,HUNTING) == -1") );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && checkquest(14669,HUNTING) == 2 && countitem(25270) > 19") );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && checkquest(14670,PLAYTIME) == 2") );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 
@@ -2213,20 +2213,20 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		erasequest 14656;// Finding Father Grimm's Colleagues
 //[BACKPORT-BOUNDARY:gef_d01_i] 		setquest 14657;// Jojo Is the Mage's Name
 //[BACKPORT-BOUNDARY:gef_d01_i] 		setquest 14658;// Jubilee Is the Priest's Name
-		npcskill "AL_INCAGI",10,0,0;
-		npcskill "AL_BLESSING",10,0,0;
+		//[BACKPORT-GAP:npcskill] npcskill "AL_INCAGI",10,0,0;
+		//[BACKPORT-GAP:npcskill] npcskill "AL_BLESSING",10,0,0;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		set ill_vampire, 6;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		set .@char_id, getcharid(0);
-		cloakoffnpcself( "Priest#ilgf01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Priest#ilgf01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		for (set .@i,3; .@i < 10; set .@i,.@i+1 )
-			cloakoffnpcself( "Marina#ilgf0" + .@i );
+			//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Marina#ilgf0" + .@i );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_vampire == 6) {
 //[BACKPORT-BOUNDARY:gef_d01_i] 		set .@char_id, getcharid(0);
-		cloakoffnpcself( "Priest#ilgf01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Priest#ilgf01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		for (set .@i,3; .@i < 10; set .@i,.@i+1 )
-			cloakoffnpcself( "Marina#ilgf0" + .@i );
+			//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Marina#ilgf0" + .@i );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Gem]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "I hope Brother Jubilee and Brother Jojo are safe.";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
@@ -2400,11 +2400,11 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	set .@main_completed$, "isbegin_quest(14666) == 2";
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(14656) == 1" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(14665) == 1" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && checkquest(14668,PLAYTIME) == -1 && checkquest(14667,HUNTING) == -1") );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && checkquest(14667,HUNTING) == 2") );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && checkquest(14668,PLAYTIME) == 2") );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(14656) == 1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(14665) == 1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && checkquest(14668,PLAYTIME) == -1 && checkquest(14667,HUNTING) == -1") );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && checkquest(14667,HUNTING) == 2") );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && checkquest(14668,PLAYTIME) == 2") );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 
@@ -2413,8 +2413,8 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] OnTouch:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_vampire == 6) {
-		setpcblock PCBLOCK_NPC, true;
-		set .@num, atoi( replacestr( strnpcinfo(2), "ilgf0", "" ) );
+		//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, true;
+		//[BACKPORT-GAP:replacestr] .@num = atoi( replacestr( strnpcinfo(2), "ilgf0", "" ) );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		if (.@num == 3)
 //[BACKPORT-BOUNDARY:gef_d01_i] 			npctalk "I'm sensing some faint energy in the east. Let's go.", "", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		else if (.@num == 4)
@@ -2431,8 +2431,8 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 			npctalk "Let's go south!", "", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 1500;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_TELEPORTATION2;
-		cloakonnpcself();
-		setpcblock PCBLOCK_NPC, false;
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself();
+		//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, false;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
@@ -2449,7 +2449,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] OnTouch:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_vampire == 6)
-		cloakoffnpcself( "Priest#ilgf01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Priest#ilgf01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 
@@ -2468,8 +2468,8 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	mes "[Priest]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 	mes "*Gasp* Am I going to die? Am I? I can't believe I'm going to die in a place like this!";
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 500;
-	cloakoffnpcself( "Undead#ilgf08" );
-	cloakoffnpcself( "Undead#ilgf09" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Undead#ilgf08" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Undead#ilgf09" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	npctalk "Grr...", "Undead#ilgf08", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	npctalk "Grrgghh...", "Undead#ilgf09", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	next;
@@ -2481,7 +2481,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	mes "Could he be Father Jubilee?";
 //[BACKPORT-BOUNDARY:gef_d01_i] 	mes "Marina, I think we've found him!";
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 500;
-	cloakoffnpcself( "Marina#ilgf10" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Marina#ilgf10" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_TELEPORTATION2, AREA, "Marina#ilgf10";
 //[BACKPORT-BOUNDARY:gef_d01_i] 	npctalk "What are you doing here?", "Marina#ilgf10", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	next;
@@ -2509,8 +2509,8 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1000;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_DEVIL, AREA, "Undead#ilgf08";
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_DEVIL, AREA, "Undead#ilgf09";
-	cloakonnpcself( "Undead#ilgf08" );
-	cloakonnpcself( "Undead#ilgf09" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Undead#ilgf08" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Undead#ilgf09" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	next;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	npctalk "Brother, are you all right?", "Marina#ilgf10", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1000;
@@ -2570,62 +2570,62 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	unittalk getcharid(3), "" + strcharinfo(0) + " : I'd better look for Jojo.", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_TELEPORTATION2, AREA, "Marina#ilgf10";
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_TELEPORTATION2;
-	cloakonnpcself( "Marina#ilgf10" );
-	cloakonnpcself( "Priest#ilgf01" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Marina#ilgf10" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Priest#ilgf01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	erasequest 14658;// Jubilee Is the Priest's Name
 //[BACKPORT-BOUNDARY:gef_d01_i] 	set ill_vampire, 7;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] 	for (set .@i,3; .@i < 10; set .@i,.@i+1 )
-		cloakonnpcself( "Marina#ilgf0" + .@i );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Marina#ilgf0" + .@i );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-	cloakoffnpcself( "Undead#ilgf06" );
-	cloakoffnpcself( "Wizard#ilgf06" );
-	cloakoffnpcself( "Wizard#ilgf07" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Undead#ilgf06" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf06" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf07" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-	cloakoffnpcself( "Wizard#ilgf08" );
-	cloakoffnpcself( "Nameless Catacomb#ilgf01" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf08" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Nameless Catacomb#ilgf01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-	cloakoffnpcself( "Wizard#ilgf09" );
-	cloakoffnpcself( "Wizard#ilgf10" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf09" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf10" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-	cloakoffnpcself( "Wizard#ilgf11" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf11" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-	cloakoffnpcself( "Wizard#ilgf12" );
-	cloakoffnpcself( "Wizard#ilgf13" );
-	cloakoffnpcself( "Nameless Catacomb#ilgf02" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf12" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf13" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Nameless Catacomb#ilgf02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-	cloakoffnpcself( "Wizard#ilgf14" );
-	cloakoffnpcself( "Wizard#ilgf15" );
-	cloakoffnpcself( "Nameless Catacomb#ilgf03" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf14" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf15" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Nameless Catacomb#ilgf03" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-	cloakoffnpcself( "Wizard#ilgf16" );
-	cloakoffnpcself( "Wizard#ilgf17" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf16" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf17" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-	cloakoffnpcself( "Wizard#ilgf18" );
-	cloakoffnpcself( "Someone's Dream#ilgf18" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf18" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Someone's Dream#ilgf18" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-	cloakoffnpcself( "Wizard#ilgf19" );
-	cloakoffnpcself( "Wizard#ilgf20" );
-	cloakoffnpcself( "Undead#ilgf05" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf19" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf20" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Undead#ilgf05" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-	cloakoffnpcself( "Undead#ilgf02" );
-	cloakoffnpcself( "Undead#ilgf03" );
-	cloakoffnpcself( "Undead#ilgf04" );
-	cloakoffnpcself( "Wizard#ilgf21" );
-	cloakoffnpcself( "Wizard#ilgf22" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Undead#ilgf02" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Undead#ilgf03" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Undead#ilgf04" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf21" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf22" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-	cloakoffnpcself( "Wizard#ilgf23" );
-	cloakoffnpcself( "Fast Undead#ilgf01" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf23" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Fast Undead#ilgf01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-	cloakoffnpcself( "Wizard#ilgf24" );
-	cloakoffnpcself( "Shining Mushroom#ilgf01" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf24" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Shining Mushroom#ilgf01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-	cloakoffnpcself( "Wizard#ilgf25" );
-	cloakoffnpcself( "Wizard#ilgf26" );
-	cloakoffnpcself( "Undead#ilgf01" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf25" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf26" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Undead#ilgf01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-	cloakoffnpcself( "Wizard#ilgf27" );
-	cloakoffnpcself( "Wizard#ilgf28" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf27" );
+	//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf28" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnTouch:
@@ -2645,9 +2645,9 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] gef_d01_i,49,113,3	script(CLOAKED)	Wizard#ilgf06	4_GEFFEN_01,5,5,{
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] OnTouch:
-	setpcblock PCBLOCK_NPC, true;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, true;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect 1033, AREA, "Undead#ilgf06";
-	cloakonnpcself( "Undead#ilgf06" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Undead#ilgf06" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1000;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	npctalk "Ah, it died!", "", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1500;
@@ -2659,12 +2659,12 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1500;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	unittalk getcharid(3), "" + strcharinfo(0) + " : This... It must be an old memory of the notebook's owner.", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 2500;
-	setpcblock PCBLOCK_NPC, false;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, false;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2, AREA, "Wizard#ilgf07";
 	// specialeffect EF_GUARD2, AREA, "Undead#ilgf06";	// already hidden
-	cloakonnpcself( "Wizard#ilgf06" );
-	cloakonnpcself( "Wizard#ilgf07" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Wizard#ilgf06" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Wizard#ilgf07" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] gef_d01_i,46,112,5	duplicate(dummy_cloaked_npc)	Wizard#ilgf07	4_M_ARUNA_NFM1
@@ -2674,18 +2674,18 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] gef_d01_i,137,60,3	script(CLOAKED)	Wizard#ilgf08	1_M_WIZARD,5,5,{
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] OnTouch:
-	setpcblock PCBLOCK_NPC, true;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, true;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_TEMP_FAIL, AREA, "Nameless Catacomb#ilgf01";
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1500;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	npctalk "Um, even this can't raise the dead. Then what brought those creatures back from the dead?", "", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1500;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	unittalk getcharid(3), "" + strcharinfo(0) + " : This... It must be an old memory of the notebook's owner.", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 2500;
-	setpcblock PCBLOCK_NPC, false;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, false;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2, AREA, "Wizard#ilgf08";
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2, AREA, "Nameless Catacomb#ilgf01";
-	cloakonnpcself( "Wizard#ilgf08" );
-	cloakonnpcself( "Nameless Catacomb#ilgf01" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Wizard#ilgf08" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Nameless Catacomb#ilgf01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] gef_d01_i,136,58,5	duplicate(dummy_cloaked_npc)	Nameless Catacomb#ilgf01	4_SOIL
@@ -2694,7 +2694,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] gef_d01_i,67,85,5	script(CLOAKED)	Wizard#ilgf09	4_M_JOB_WIZARD,5,5,{
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] OnTouch:
-	setpcblock PCBLOCK_NPC, true;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, true;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	npctalk "Maybe I should crush and mix these gemstones together, and see if I can use the mixture to separate the souls of the undead from their bodies.", "", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1500;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	npctalk "I don't think those zombies have souls.", "Wizard#ilgf10", bc_self;
@@ -2711,11 +2711,11 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1500;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	unittalk getcharid(3), "" + strcharinfo(0) + " : This... It must be an old memory of the notebook's owner.", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 2500;
-	setpcblock PCBLOCK_NPC, false;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, false;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2, AREA, "Wizard#ilgf10";
-	cloakonnpcself( "Wizard#ilgf09" );
-	cloakonnpcself( "Wizard#ilgf10" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Wizard#ilgf09" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Wizard#ilgf10" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] gef_d01_i,67,83,1	duplicate(dummy_cloaked_npc)	Wizard#ilgf10	4_GEFFEN_05
@@ -2724,7 +2724,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] gef_d01_i,156,234,3	script(CLOAKED)	Wizard#ilgf11	4_M_SIT_NOVICE,5,5,{
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] OnTouch:
-	setpcblock PCBLOCK_NPC, true;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, true;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	npctalk "Hello. Are you an adventurer? How old are you? Is this your first time in this place?", "", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1500;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	unittalk getcharid(3), "" + strcharinfo(0) + " : This place is too dangerous for Novices like you. You'd better leave as soon as possible.", bc_self;
@@ -2733,9 +2733,9 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1500;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	unittalk getcharid(3), "" + strcharinfo(0) + " : What's this?", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 2500;
-	setpcblock PCBLOCK_NPC, false;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, false;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2;
-	cloakonnpcself( "Wizard#ilgf11" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Wizard#ilgf11" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 
@@ -2743,7 +2743,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] gef_d01_i,48,255,5	script(CLOAKED)	Wizard#ilgf12	1_M_WIZARD,5,5,{
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] OnTouch:
-	setpcblock PCBLOCK_NPC, true;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, true;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	npctalk "This is the forty-eighth attempt. Now, let me sprinkle holy water.", "", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1500;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_BASH3D5, AREA, "Nameless Catacomb#ilgf02";
@@ -2757,13 +2757,13 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1500;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	unittalk getcharid(3), "" + strcharinfo(0) + " : This... It must be an old memory of the notebook's owner.", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 2500;
-	setpcblock PCBLOCK_NPC, false;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, false;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2, AREA, "Wizard#ilgf13";
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2, AREA, "Nameless Catacomb#ilgf02";
-	cloakonnpcself();
-	cloakonnpcself( "Wizard#ilgf13" );
-	cloakonnpcself( "Nameless Catacomb#ilgf02" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself();
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Wizard#ilgf13" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Nameless Catacomb#ilgf02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] gef_d01_i,50,257,5	duplicate(dummy_cloaked_npc)	Wizard#ilgf13	2_F_MAGICMASTER
@@ -2773,7 +2773,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] gef_d01_i,112,267,3	script(CLOAKED)	Wizard#ilgf14	4_M_JOB_WIZARD,5,5,{
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] OnTouch:
-	setpcblock PCBLOCK_NPC, true;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, true;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	npctalk "Rise!", "", bc_self;
 	// specialeffect , AREA, "Nameless Catacomb#ilgf03";	// todo?
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1500;
@@ -2787,13 +2787,13 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1500;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	unittalk getcharid(3), "" + strcharinfo(0) + " : This... It must be an old memory of the notebook's owner.", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 2500;
-	setpcblock PCBLOCK_NPC, false;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, false;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2, AREA, "Wizard#ilgf15";
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2, AREA, "Nameless Catacomb#ilgf03";
-	cloakonnpcself( "Wizard#ilgf14" );
-	cloakonnpcself( "Wizard#ilgf15" );
-	cloakonnpcself( "Nameless Catacomb#ilgf03" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Wizard#ilgf14" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Wizard#ilgf15" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Nameless Catacomb#ilgf03" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] gef_d01_i,110,266,5	duplicate(dummy_cloaked_npc)	Wizard#ilgf15	4_M_ARUNA_NFM1
@@ -2803,18 +2803,18 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] gef_d01_i,55,167,3	script(CLOAKED)	Wizard#ilgf16	4_M_ARUNA_NFM1,5,5,{
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] OnTouch:
-	setpcblock PCBLOCK_NPC, true;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, true;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	npctalk "I miss my Happy. When we finally make this work, I want to bring back Happy first.", "", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1500;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	npctalk "Don't. Look at them. They're not normal. Happy will probably chew on you instead of his chew toy.", "Wizard#ilgf17", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1500;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	unittalk getcharid(3), "" + strcharinfo(0) + " : This... It must be an old memory of the notebook's owner.", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 2500;
-	setpcblock PCBLOCK_NPC, false;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, false;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2, AREA, "Wizard#ilgf16";
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2, AREA, "Wizard#ilgf16";
-	cloakonnpcself( "Wizard#ilgf16" );
-	cloakonnpcself( "Wizard#ilgf17" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Wizard#ilgf16" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Wizard#ilgf17" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] gef_d01_i,53,166,7	duplicate(dummy_cloaked_npc)	Wizard#ilgf17	2_F_MAGICMASTER
@@ -2823,18 +2823,18 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] gef_d01_i,236,235,1	script(CLOAKED)	Wizard#ilgf18	1_M_WIZARD,5,5,{
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] OnTouch:
-	setpcblock PCBLOCK_NPC, true;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, true;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	npctalk "*Whine*", "Someone's Dream#ilgf18", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1500;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	npctalk "Ah, I'm sorry! Aww, this is just too creepy. Just kill me already. I can't watch the dreams you show me anymore.", "", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1500;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	unittalk getcharid(3), "" + strcharinfo(0) + " : This... It must be an old memory of the notebook's owner.", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 2500;
-	setpcblock PCBLOCK_NPC, false;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, false;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2, AREA, "Wizard#ilgf18";
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2, AREA, "Someone's Dream#ilgf18";
-	cloakonnpcself( "Wizard#ilgf18" );
-	cloakonnpcself( "Someone's Dream#ilgf18" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Wizard#ilgf18" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Someone's Dream#ilgf18" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] gef_d01_i,233,237,5	duplicate(dummy_cloaked_npc)	Someone's Dream#ilgf18	NIGHTMARE
@@ -2843,7 +2843,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] gef_d01_i,255,201,5	script(CLOAKED)	Wizard#ilgf19	4_GEFFEN_05,5,5,{
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] OnTouch:
-	setpcblock PCBLOCK_NPC, true;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, true;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GLASSWALL2;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GLASSWALL2, AREA, "Wizard#ilgf20";
 //[BACKPORT-BOUNDARY:gef_d01_i] 	npctalk "Ah, what do we do? They're stronger than I thought.", "", bc_self;
@@ -2854,13 +2854,13 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1500;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	unittalk getcharid(3), "" + strcharinfo(0) + " : This... It must be an old memory of the notebook's owner.", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 2500;
-	setpcblock PCBLOCK_NPC, false;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, false;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2, AREA, "Wizard#ilgf20";
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2, AREA, "Undead#ilgf05";
-	cloakonnpcself( "Wizard#ilgf19" );
-	cloakonnpcself( "Wizard#ilgf20" );
-	cloakonnpcself( "Undead#ilgf05" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Wizard#ilgf19" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Wizard#ilgf20" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Undead#ilgf05" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] gef_d01_i,254,200,5	duplicate(dummy_cloaked_npc)	Wizard#ilgf20	2_F_MAGICMASTER
@@ -2870,7 +2870,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] gef_d01_i,204,146,1	script(CLOAKED)	Wizard#ilgf21	4_GEFFEN_05,5,5,{
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] OnTouch:
-	setpcblock PCBLOCK_NPC, true;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, true;
 	//[BACKPORT-GAP:ET_HUK] emotion ET_HUK;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	npctalk "Hey, there are too many of them! I told you to lure just one, not this many!", "", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1500;
@@ -2883,18 +2883,18 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_FIREPILLARBOMB, AREA, "Undead#ilgf03";
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_FIREPILLARBOMB, AREA, "Undead#ilgf04";
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1500;
-	cloakonnpcself( "Undead#ilgf02" );
-	cloakonnpcself( "Undead#ilgf03" );
-	cloakonnpcself( "Undead#ilgf04" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Undead#ilgf02" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Undead#ilgf03" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Undead#ilgf04" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	npctalk "Whew, thanks!", "Wizard#ilgf22", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1500;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	unittalk getcharid(3), "" + strcharinfo(0) + " : This... It must be an old memory of the notebook's owner.", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 2500;
-	setpcblock PCBLOCK_NPC, false;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, false;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2, AREA, "Wizard#ilgf22";
-	cloakonnpcself( "Wizard#ilgf21" );
-	cloakonnpcself( "Wizard#ilgf22" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Wizard#ilgf21" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Wizard#ilgf22" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] gef_d01_i,202,149,5	duplicate(dummy_cloaked_npc)	Wizard#ilgf22	4_M_ARUNA_NFM1
@@ -2906,7 +2906,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] gef_d01_i,257,110,1	script(CLOAKED)	Wizard#ilgf23	4_F_BOMI,5,5,{
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] OnTouch:
-	setpcblock PCBLOCK_NPC, true;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, true;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	npctalk "Why is that one so fast? I might die before I have a chance to take a look at it.", "", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1500;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_QUAGMIRE, AREA, "Fast Undead#ilgf01";
@@ -2915,11 +2915,11 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1500;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	unittalk getcharid(3), "" + strcharinfo(0) + " : This... It must be an old memory of the notebook's owner.", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 2500;
-	setpcblock PCBLOCK_NPC, false;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, false;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2, AREA, "Fast Undead#ilgf01";
-	cloakonnpcself( "Wizard#ilgf23" );
-	cloakonnpcself( "Fast Undead#ilgf01" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Wizard#ilgf23" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Fast Undead#ilgf01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] gef_d01_i,253,112,5	duplicate(dummy_cloaked_npc)	Fast Undead#ilgf01	GHOUL
@@ -2928,7 +2928,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] gef_d01_i,230,76,3	script(CLOAKED)	Wizard#ilgf24	4_M_BIBI,5,5,{
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] OnTouch:
-	setpcblock PCBLOCK_NPC, true;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, true;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	npctalk "I'd better be careful. I don't want to die because I was gathering some mushroom spores.", "", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1500;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_HATED, AREA, "Shining Mushroom#ilgf01";
@@ -2937,11 +2937,11 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1500;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	unittalk getcharid(3), "" + strcharinfo(0) + " : This... It must be an old memory of the notebook's owner.", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 2500;
-	setpcblock PCBLOCK_NPC, false;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, false;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2, AREA, "Shining Mushroom#ilgf01";
-	cloakonnpcself( "Wizard#ilgf24" );
-	cloakonnpcself( "Shining Mushroom#ilgf01" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Wizard#ilgf24" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Shining Mushroom#ilgf01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] gef_d01_i,228,75,3	duplicate(dummy_cloaked_npc)	Shining Mushroom#ilgf01	ILL_BLACK_MUSHROOM
@@ -2950,7 +2950,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] gef_d01_i,93,34,1	script(CLOAKED)	Wizard#ilgf25	4_F_BOMI,5,5,{
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] OnTouch:
-	setpcblock PCBLOCK_NPC, true;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, true;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	npctalk "Let's use a scroll and a Yggdrasil leaf at the same time this time. I'll activate the scroll from here. You use the leaf from there.", "", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1500;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	npctalk "Okay.", "Wizard#ilgf26", bc_self;
@@ -2965,13 +2965,13 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1500;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	unittalk getcharid(3), "" + strcharinfo(0) + " : This... It must be an old memory of the notebook's owner.", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 2500;
-	setpcblock PCBLOCK_NPC, false;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, false;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2, AREA, "Wizard#ilgf26";
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2, AREA, "Undead#ilgf01";
-	cloakonnpcself( "Wizard#ilgf25" );
-	cloakonnpcself( "Wizard#ilgf26" );
-	cloakonnpcself( "Undead#ilgf01" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Wizard#ilgf25" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Wizard#ilgf26" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Undead#ilgf01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] gef_d01_i,94,37,3	duplicate(dummy_cloaked_npc)	Wizard#ilgf26	1_M_WIZARD
@@ -2982,7 +2982,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] gef_d01_i,99,122,7	script(CLOAKED)	Wizard#ilgf28	4_F_BOMI,5,5,{
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] OnTouch:
-	setpcblock PCBLOCK_NPC, true;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, true;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	npctalk "We can't experiment in a place like this. Why don't we capture one and bring it to our lab?", "Wizard#ilgf27", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1500;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	npctalk "Don't you feel the energy in the air?", "Wizard#ilgf28", bc_self;
@@ -2995,12 +2995,12 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 1500;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	unittalk getcharid(3), "" + strcharinfo(0) + " : This... It must be an old memory of the notebook's owner.", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	sleep2 2500;
-	setpcblock PCBLOCK_NPC, false;
+	//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, false;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2, AREA, "Wizard#ilgf27";
 //[BACKPORT-BOUNDARY:gef_d01_i] 	specialeffect EF_GUARD2, AREA, "Wizard#ilgf28";
-	cloakonnpcself( "Wizard#ilgf27" );
-	cloakonnpcself( "Wizard#ilgf28" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Wizard#ilgf27" );
+	//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Wizard#ilgf28" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 // End of the "Wizard illusions"
@@ -3121,7 +3121,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_vampire == 8) {
-		setpcblock PCBLOCK_NPC, true;
+		//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, true;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Do you know what I found here?", "", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 1000;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		unittalk getcharid(3), "" + .@player_name$ + " : Nightmares, mushrooms, zombies...", bc_self;
@@ -3136,7 +3136,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 2000;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Later, I met him again and we got close. He was my first real friend.", "", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 1500;
-		cloakoffnpcself( "Dracula#ilgf01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Dracula#ilgf01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_GUARD2, AREA, "Dracula#ilgf01";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_BLUELIGHTBODY, AREA, "Dracula#ilgf01";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Why did you save me?", "Dracula#ilgf01", bc_self;
@@ -3169,7 +3169,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 2000;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "It pains me to see you wither away, day by day.", "Dracula#ilgf01", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 2000;
-		setpcblock PCBLOCK_NPC, false;
+		//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, false;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "I can't say I understand your logic, but I'll respect your wishes.", "Dracula#ilgf01", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Bomi]";
@@ -3183,7 +3183,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "I'm sorry.", "Dracula#ilgf01", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 1500;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_GUARD2, AREA, "Dracula#ilgf01";
-		cloakonnpcself( "Dracula#ilgf01" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Dracula#ilgf01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Bomi]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "I couldn't believe he turned me into a monster. I trusted him!";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
@@ -3296,9 +3296,9 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Bomi]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "You'd better hurry.";
-		cloakoffnpcself( "Dracula#ilgf02" );
-		cloakoffnpcself( "King#ilgf01" );
-		cloakoffnpcself( "Wizard#ilgf02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Dracula#ilgf02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "King#ilgf01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		delitem 25268,10;// Sticky_Blood
 //[BACKPORT-BOUNDARY:gef_d01_i] 		delitem 25269,10;// Mushroom_Sap
 //[BACKPORT-BOUNDARY:gef_d01_i] 		erasequest 14660;// Ingredients for Fake Blood
@@ -3307,18 +3307,18 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_vampire < 12) {
-		cloakoffnpcself( "Dracula#ilgf02" );
-		cloakoffnpcself( "King#ilgf01" );
-		cloakoffnpcself( "Wizard#ilgf02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Dracula#ilgf02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "King#ilgf01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Bomi]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "I hope you'll find your friend soon. Why don't you check the catacombs in the south? He might be there.";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_vampire == 12) {
 //[BACKPORT-BOUNDARY:gef_d01_i] 		viewpoint 2,85,131,1,0x00FF00;
-		cloakoffnpcself( "Gem#ilgf02" );
-		cloakoffnpcself( "Marina#ilgf02" );
-		cloakoffnpcself( "Antoine#ilgf02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Gem#ilgf02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Marina#ilgf02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Antoine#ilgf02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Bomi]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Stay away from me, and I won't hurt you.";
@@ -3352,7 +3352,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Sigh, Sister Marina is right.", "Antoine#ilgf02", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Guillotine Fist!", "Marina#ilgf02", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 1000;
-		cloakoffnpcself( "Dracula#ilgf03" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Dracula#ilgf03" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_M01, AREA, "Dracula#ilgf03";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_BOTTOM_MAG, AREA, "Dracula#ilgf03";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_BEGINASURA, AREA, "Dracula#ilgf03";
@@ -3363,7 +3363,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_TEIHIT1X, AREA, "Dracula#ilgf03";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Ugh!", "Dracula#ilgf03", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-		cloakoffnpcself( "King#ilgf02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "King#ilgf02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_M01, AREA, "King#ilgf02";
 		//[BACKPORT-GAP:getnpcid,ET_ANGER] emotion ET_ANGER, getnpcid(0, "King#ilgf02");
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[King]";
@@ -3400,7 +3400,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Marina]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Grr, let me go! Enough is enough!";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-		cloakoffnpcself( "Jojo#ilgf01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Jojo#ilgf01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_TELEPORTATION2, AREA, "Jojo#ilgf01";
 		//[BACKPORT-GAP:getnpcid,ET_CONFUSE] emotion ET_CONFUSE, getnpcid(0, "Jojo#ilgf01");
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Jojo]";
@@ -3621,7 +3621,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[King]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "So you can keep an eye on us. Drac, I can't take this anymore!";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_PORTAL4, AREA, "King#ilgf02";
-		cloakoffnpcself( "King#ilgf02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "King#ilgf02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_M01, AREA, "King#ilgf02";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 1000;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "I'm going to kill them all!", "King#ilgf02", bc_self;
@@ -3638,7 +3638,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
 		//[BACKPORT-GAP:getnpcid,ET_ANGER] emotion ET_ANGER, getnpcid(0, "King#ilgf02");
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_PORTAL4, AREA, "King#ilgf02";
-		cloakoffnpcself( "King#ilgf02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "King#ilgf02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_M01, AREA, "King#ilgf02";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[King]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "I'm not happy with this arrangement, Drac. I'm going back to our castle once you get better, got it?";
@@ -3647,26 +3647,26 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "So we've come to an agreement. We'll leave now.";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_TELEPORTATION2, AREA, "Gem#ilgf02";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 500;
-		cloakonnpcself( "Gem#ilgf02" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Gem#ilgf02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Marina]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "You! I'm watching you! Better keep your coffin lid shut tight while you sleep!";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_TELEPORTATION2, AREA, "Marina#ilgf02";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 500;
-		cloakonnpcself( "Marina#ilgf02" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Marina#ilgf02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "What? Hey, you stop right there!", "King#ilgf02", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Antoine]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "I should leave too. Excuse me.";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_TELEPORTATION2, AREA, "Antoine#ilgf02";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 500;
-		cloakonnpcself( "Antoine#ilgf02" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Antoine#ilgf02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[King]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Argh! I don't ever want to see them again! Let's go!";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_M01, AREA, "King#ilgf02";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 500;
-		cloakonnpcself( "King#ilgf02" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "King#ilgf02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Jojo]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Let's go.";
@@ -3679,8 +3679,8 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_TELEPORTATION2, AREA, "Jojo#ilgf01";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_M01, AREA, "Dracula#ilgf03";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 500;
-		cloakonnpcself( "Jojo#ilgf01" );
-		cloakonnpcself( "Dracula#ilgf03" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Jojo#ilgf01" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Dracula#ilgf03" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		select("Finally, they all left. That was close.");
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Bomi]";
@@ -3886,20 +3886,20 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnTouch:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_vampire == 7) {
-		setpcblock PCBLOCK_NPC, true;
+		//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, true;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "This one has a different color from Neon Mushrooms. Is it a new kind? I'd better pick it carefully...", "", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 1000;
-		setpcblock PCBLOCK_NPC, false;
+		//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, false;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		unittalk getcharid(3), "" + strcharinfo(0) + " : Typical wizard... Wait, could that be Jojo??", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	else if (ill_vampire == 12 || ill_vampire == 13) {
-		cloakoffnpcself( "Gem#ilgf02" );
-		cloakoffnpcself( "Marina#ilgf02" );
-		cloakoffnpcself( "Antoine#ilgf02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Gem#ilgf02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Marina#ilgf02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Antoine#ilgf02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		if (ill_vampire == 13) {
-			cloakoffnpcself( "Dracula#ilgf03" );
-			cloakoffnpcself( "King#ilgf02" );
-			cloakoffnpcself( "Jojo#ilgf01" );
+			//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Dracula#ilgf03" );
+			//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "King#ilgf02" );
+			//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Jojo#ilgf01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
@@ -3908,9 +3908,9 @@ OnInit:
 	// todo: missing questinfo ?
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] 	set .@main_completed$, "isbegin_quest(14666) == 2";
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && checkquest(14674,PLAYTIME) == -1 && checkquest(14671,HUNTING) == -1") );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && checkquest(14671,HUNTING) == 2 && countitem(25268) > 9 && countitem(25269) > 9") );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && checkquest(14674,PLAYTIME) == 2") );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && checkquest(14674,PLAYTIME) == -1 && checkquest(14671,HUNTING) == -1") );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && checkquest(14671,HUNTING) == 2 && countitem(25268) > 9 && countitem(25269) > 9") );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && checkquest(14674,PLAYTIME) == 2") );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (strnpcinfo(0) == "Wizard#ilgf001")
 //[BACKPORT-BOUNDARY:gef_d01_i] 		disablenpc strnpcinfo(0);
@@ -4277,12 +4277,12 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	cloakonnpc();
+	//[BACKPORT-GAP:cloakonnpc] cloakonnpc();
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] 	set .@main_completed$, "isbegin_quest(14666) == 2";
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && checkquest(14676,PLAYTIME) == -1 && checkquest(14675,HUNTING) == -1") );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && checkquest(14675,HUNTING) == 2 && countitem(25263) > 19") );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && checkquest(14676,PLAYTIME) == 2") );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && checkquest(14676,PLAYTIME) == -1 && checkquest(14675,HUNTING) == -1") );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && checkquest(14675,HUNTING) == 2 && countitem(25263) > 19") );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && checkquest(14676,PLAYTIME) == 2") );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -4546,19 +4546,19 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_vampire == 16 && 0 == 0)
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Ah, Adventurer! Wait!", "Wizard#ilgf02", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_vampire > 13) {
-		cloakoffnpcself( "King#ilgf01" );
-		cloakoffnpcself( "Wizard#ilgf02" );
-		cloakoffnpcself( "Dracula#ilgf02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "King#ilgf01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Wizard#ilgf02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Dracula#ilgf02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	cloakonnpc();
+	//[BACKPORT-GAP:cloakonnpc] cloakonnpc();
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] 	set .@main_completed$, "isbegin_quest(14666) == 2";
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && checkquest(14678,PLAYTIME) == -1 && isbegin_quest(14677) == 0") );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && isbegin_quest(14677) == 1 && countitem(25264) > 9 && countitem(25265) > 9") );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && checkquest(14678,PLAYTIME) == 2") );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && checkquest(14678,PLAYTIME) == -1 && isbegin_quest(14677) == 0") );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && isbegin_quest(14677) == 1 && countitem(25264) > 9 && countitem(25265) > 9") );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, (.@main_completed$ + " && checkquest(14678,PLAYTIME) == 2") );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -4569,7 +4569,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_vampire == 10) {
-		setpcblock PCBLOCK_NPC, true;
+		//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, true;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Let's drink from this one.", "King#ilgf01", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 1500;
 		//[BACKPORT-GAP:getnpcid,ET_SWEAT] emotion ET_SWEAT, getnpcid(0, "Wizard#ilgf02");
@@ -4590,7 +4590,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Then what are you?", "Wizard#ilgf02", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_PORTAL4, AREA, "King#ilgf01";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_M01, AREA, "King#ilgf01";
-		cloakoffnpcself( "King#ilgf01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "King#ilgf01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 1500;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Now, what do I look like?", "King#ilgf01", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 1500;
@@ -4600,7 +4600,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Why, is this too scary? Then how about this?", "King#ilgf01", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_PORTAL4, AREA, "King#ilgf01";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_M01, AREA, "King#ilgf01";
-		cloakoffnpcself( "King#ilgf01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "King#ilgf01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 1500;
 		//[BACKPORT-GAP:getnpcid,ET_CRY] emotion ET_CRY, getnpcid(0, "Wizard#ilgf02");
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Y-y-you're me? D-d-d-doppelganger! A-am I going to die?!", "Wizard#ilgf02", bc_self;
@@ -4617,7 +4617,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Tsk, tsk. You're too softhearted when it comes to humans.", "King#ilgf01", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_PORTAL4, AREA, "King#ilgf01";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_M01, AREA, "King#ilgf01";
-		cloakoffnpcself( "King#ilgf01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "King#ilgf01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 1000;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Um... I can move fine now. Can I go?", "Wizard#ilgf02", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 500;
@@ -4634,7 +4634,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 2000;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "I agree that he might bring his friends, but not all humans are untrustworthy.", "", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Whose side are you on? Me or him?", "King#ilgf01", bc_self;
-		setpcblock PCBLOCK_NPC, false;
+		//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, false;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[" + strcharinfo(0) + "]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Typical wizard... Wait, could that be Jojo??";
@@ -4836,7 +4836,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "This orb needs more time to gather enough energy before it'll work.";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
-	set .@i, atoi( charat(strnpcinfo(2), 6) );
+	//[BACKPORT-GAP:charat] .@i = atoi( charat(strnpcinfo(2), 6) );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	set .timer[.@i], 30;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	initnpctimer;	// the effect continue after boss spawn
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (.timer[1] > 0 && .timer[2] > 0 && .timer[3] > 0 && .timer[4] > 0) {
@@ -4845,7 +4845,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] OnTimer1000:
-	set .@i, atoi( charat(strnpcinfo(2), 6) );
+	//[BACKPORT-GAP:charat] .@i = atoi( charat(strnpcinfo(2), 6) );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	.timer[.@i]--;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (.timer[.@i] < 1)
 //[BACKPORT-BOUNDARY:gef_d01_i] 		stopnpctimer;
@@ -4918,20 +4918,20 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	set .@char_id, getcharid(0);
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (illusion_frozen < 3) {
-		cloakoffnpcself( "Zeith#frozen01" );
-		cloakoffnpcself( "Vrid#frozen01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Zeith#frozen01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Vrid#frozen01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (illusion_frozen == 3) {
-		cloakoffnpcself( "Vrid#frozen01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Vrid#frozen01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		if (checkquest(15112,HUNTING) == 2)
-			cloakoffnpcself( "Zeith#frozen02" );
+			//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Zeith#frozen02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (illusion_frozen == 4) {
-		cloakoffnpcself( "Zeith#frozen02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Zeith#frozen02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		if (checkquest(15113,HUNTING) == 2)
-			cloakoffnpcself( "Vrid#frozen02" );
+			//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Vrid#frozen02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
@@ -5275,7 +5275,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		erasequest .@quest_id;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		setquest 15112;	// Direct Approach
 //[BACKPORT-BOUNDARY:gef_d01_i] 		set illusion_frozen, 3;
-		cloakonnpcself( "Zeith#frozen01" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Zeith#frozen01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		if (mobcount("ice_d03_i", "Zeith#frozen02::OnZeithDead") < 1)
 //[BACKPORT-BOUNDARY:gef_d01_i] 			monster "ice_d03_i",155,42,"Zeith",3798,1, "Zeith#frozen02::OnZeithDead";	// ILL_FROZEN_GC
 //[BACKPORT-BOUNDARY:gef_d01_i] 		close;
@@ -5308,7 +5308,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 			erasequest 15112;	// Direct Approach
 //[BACKPORT-BOUNDARY:gef_d01_i] 			setquest 15113;		// Direct Approach
 //[BACKPORT-BOUNDARY:gef_d01_i] 			set illusion_frozen, 4;
-			cloakonnpcself( "Vrid#frozen01" );
+			//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Vrid#frozen01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 			if (mobcount("ice_d03_i", "Vrid#frozen02::OnVridDead") < 1)
 //[BACKPORT-BOUNDARY:gef_d01_i] 				monster "ice_d03_i",150,42,"Vrid",3797,1, "Vrid#frozen02::OnVridDead";	// ILL_FROZEN_KN
 //[BACKPORT-BOUNDARY:gef_d01_i] 			close;
@@ -5323,7 +5323,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 				monster "ice_d03_i",150,42,"Vrid",3797,1, "Vrid#frozen02::OnVridDead";	// ILL_FROZEN_KN
 //[BACKPORT-BOUNDARY:gef_d01_i] 			close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		}
-		cloakoffnpcself( "Vrid#frozen02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Vrid#frozen02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[^ff0000Vrid^000000]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Whew, thanks!";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "You're pretty good.";
@@ -5397,7 +5397,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		if (0 == 0) {
 //[BACKPORT-BOUNDARY:gef_d01_i] 			mes "^ff0000They started to fade away as they bid me goodbye. Soon there was nothing left of them, as if they never existed at all. Was this all just a dream or something?^000000";
-			setquest 15116;// Clear the Illusion of the Frozen
+			//[BACKPORT-GAP:clear] setquest 15116;// Clear the Illusion of the Frozen
 //[BACKPORT-BOUNDARY:gef_d01_i] 			completequest 15116;
 //[BACKPORT-BOUNDARY:gef_d01_i] 			set illusion_frozen, 5;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		}
@@ -5410,15 +5410,15 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		setquest 15115;// Vrid and Zeith
 //[BACKPORT-BOUNDARY:gef_d01_i] 		getexp 1200000,1200000;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		getitem 25271,3;	// IllusionStone
-		cloakonnpcself( "Vrid#frozen02" );
-		cloakonnpcself( "Zeith#frozen02" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Vrid#frozen02" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Zeith#frozen02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnZeithDead:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (illusion_frozen == 3) {
-		cloakonnpcself();
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself();
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_ICECRASH;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
@@ -5427,7 +5427,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] ice_d03_i,150,43,5	script(CLOAKED)	Vrid#frozen01	4_M_FROZEN_KN,{
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (illusion_frozen == 3) {
 //[BACKPORT-BOUNDARY:gef_d01_i] 		if (checkquest(15112,HUNTING) == 2) {
-			cloakoffnpcself( "Zeith#frozen02" );
+			//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Zeith#frozen02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 			mes "[^ff0000Vrid^000000]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 			mes "It really worked! Hey, Zeith! Are you alright?";
 //[BACKPORT-BOUNDARY:gef_d01_i] 			close;
@@ -5445,7 +5445,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] OnVridDead:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (illusion_frozen == 4) {
-		cloakonnpcself();
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself();
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_ICECRASH;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
@@ -5716,8 +5716,8 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle == 0 && BaseLevel > 149" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle == 11" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle == 0 && BaseLevel > 149" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle == 11" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -5894,7 +5894,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 500;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		unittalk .@account_id, "" + .@player_name$ + " : It's ok, Professor.", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 2000;
-		cloakoffnpcself( "Archeologist Leiphen#illtur01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Archeologist Leiphen#illtur01" );
 		//[BACKPORT-GAP:getnpcid,ET_SWEAT] emotion ET_SWEAT, getnpcid(0,"Archeologist Leiphen#illtur01");
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Archeologist Leiphen : ......Oh, I thought I was going to die.", "Archeologist Leiphen#illtur01", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
@@ -5958,7 +5958,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Archeologist Leiphen : Then let me look around here for a while.", "Archeologist Leiphen#illtur01", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 1000;
-		cloakonnpcself( "Archeologist Leiphen#illtur01" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Archeologist Leiphen#illtur01" );
 		//[BACKPORT-GAP:ET_OHNO] emotion ET_OHNO, .@account_id;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		unittalk .@account_id, "" + .@player_name$ + " : Even though it's so dangerous, you can't resist curiosity... Be careful anyway.", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Girl]";
@@ -5969,10 +5969,10 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_turtle == 9) {
-		setpcblock PCBLOCK_NPC, true;
-		cloakoffnpcself( "Archeologist Leiphen#illtur01" );
+		//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, true;
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Archeologist Leiphen#illtur01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 500;
-		setpcblock PCBLOCK_NPC, false;
+		//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, false;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Archeologist Leiphen : Ugh, monster!", "Archeologist Leiphen#illtur01", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		unittalk .@account_id, "" + .@player_name$ + " : Ugh! You are not a kid. It's dangerous here. Stop wandering around!", bc_self;
@@ -6026,14 +6026,14 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		erasequest 16116;	// Continuous story
 //[BACKPORT-BOUNDARY:gef_d01_i] 		setquest 16117;	// Continuous story 2
 //[BACKPORT-BOUNDARY:gef_d01_i] 		close2;
-		cloakonnpcself( "Archeologist Leiphen#illtur01" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Archeologist Leiphen#illtur01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_turtle == 10) {
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Narin]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Thank you for waiting. I'm good now. Let me finish.";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-		cloakoffnpcself( "Archeologist Leiphen#illtur01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Archeologist Leiphen#illtur01" );
 		//[BACKPORT-GAP:getnpcid,ET_DELIGHT] emotion ET_DELIGHT, getnpcid(0,"Archeologist Leiphen#illtur01");
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Archeologist Leiphen : I'm ready. There are a lot of interesting things around here.", "Archeologist Leiphen#illtur01", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Narin]";
@@ -6190,7 +6190,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		getexp 2880000,1920000;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		close2;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Archeologist Leiphen : Okay, see you again!", "Archeologist Leiphen#illtur01", bc_self;
-		cloakonnpcself( "Archeologist Leiphen#illtur01" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Archeologist Leiphen#illtur01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	switch( checkquest(16105,PLAYTIME) ) {
@@ -6256,7 +6256,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "The professor will just come back. Let's find him.^000000 -";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	case 2:
-		cloakoffnpcself( "Archeologist Leiphen#illtur01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Archeologist Leiphen#illtur01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Archeologist Leiphen]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "I came here again. Well, everyday.";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 500;
@@ -6303,22 +6303,22 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		getitem 25271,1;	// IllusionStone
 //[BACKPORT-BOUNDARY:gef_d01_i] 		getexp 1200000,1000000;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		close2;
-		cloakonnpcself( "Archeologist Leiphen#illtur01" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Archeologist Leiphen#illtur01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle == 1" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle == 8" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle == 9" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle == 10" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle == 1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle == 8" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle == 9" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle == 10" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 	// daily
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle > 10 && checkquest(16105,PLAYTIME) == 2" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle > 10 && checkquest(16108,PLAYTIME) == 2" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle > 10 && isbegin_quest(16106) == 2" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle > 10 && isbegin_quest(16106) == 0 && checkquest(16105,PLAYTIME) == -1 && checkquest(16108,PLAYTIME) == -1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle > 10 && checkquest(16105,PLAYTIME) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle > 10 && checkquest(16108,PLAYTIME) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle > 10 && isbegin_quest(16106) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle > 10 && isbegin_quest(16106) == 0 && checkquest(16105,PLAYTIME) == -1 && checkquest(16108,PLAYTIME) == -1" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -6396,7 +6396,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle == 2" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -6618,13 +6618,13 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle == 3" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle == 3" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 	// daily
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle > 10 && checkquest(16105,PLAYTIME) == 2" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle > 10 && checkquest(16110,PLAYTIME) == 2" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle > 10 && checkquest(16105,PLAYTIME) == -1 && checkquest(16110,PLAYTIME) == -1 && checkquest(16109,HUNTING) == -1" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle > 10 && checkquest(16109,HUNTING) == 2 && countitem(25316) > 4" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle > 10 && checkquest(16105,PLAYTIME) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle > 10 && checkquest(16110,PLAYTIME) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle > 10 && checkquest(16105,PLAYTIME) == -1 && checkquest(16110,PLAYTIME) == -1 && checkquest(16109,HUNTING) == -1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle > 10 && checkquest(16109,HUNTING) == 2 && countitem(25316) > 4" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -6670,11 +6670,11 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_turtle == 7) {
-		setpcblock PCBLOCK_NPC, true;
-		cloakoffnpcself( "Archeologist Leiphen#illtur03" );
+		//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, true;
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Archeologist Leiphen#illtur03" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Archeologist Leiphen : Is this the place? I've been here a few times...", "Archeologist Leiphen#illtur03", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 1000;
-		setpcblock PCBLOCK_NPC, false;
+		//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, false;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		unittalk .@account_id, "" + .@player_name$ + " : Yes. Just right here. Hello, are you ok?", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Fragile Woman]";
@@ -6698,43 +6698,43 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		unittalk .@account_id, "" + .@player_name$ + " : ......", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Ah-ha, I found.", "", bc_self;
-		cloakonnpcself( "Fragile Woman#illtur" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Fragile Woman#illtur" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_SCREEN_QUAKE, AREA, "Rancorous Ghost#illtur01";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_DANCE1, AREA, "Rancorous Ghost#illtur01";
-		cloakoffnpcself( "Rancorous Ghost#illtur01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Rancorous Ghost#illtur01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Archeologist Leiphen]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "What... is... that... sound...";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_SCREEN_QUAKE, AREA, "Rancorous Ghost#illtur02";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_DANCE1, AREA, "Rancorous Ghost#illtur02";
-		cloakoffnpcself( "Rancorous Ghost#illtur02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Rancorous Ghost#illtur02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 800;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "I found.", "Rancorous Ghost#illtur03", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_DANCE1, AREA, "Rancorous Ghost#illtur03";
-		cloakoffnpcself( "Rancorous Ghost#illtur03" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Rancorous Ghost#illtur03" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 800;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Breathing!", "Rancorous Ghost#illtur04", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_SCREEN_QUAKE, AREA, "Rancorous Ghost#illtur04";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_DANCE1, AREA, "Rancorous Ghost#illtur04";
-		cloakoffnpcself( "Rancorous Ghost#illtur04" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Rancorous Ghost#illtur04" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 800;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Found alive.", "Rancorous Ghost#illtur05", bc_self;
-		cloakoffnpcself( "Rancorous Ghost#illtur05" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Rancorous Ghost#illtur05" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 800;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Catch!", "Rancorous Ghost#illtur06", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_DANCE1, AREA, "Rancorous Ghost#illtur06";
-		cloakoffnpcself( "Rancorous Ghost#illtur06" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Rancorous Ghost#illtur06" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 800;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Kill!", "Rancorous Ghost#illtur07", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_SCREEN_QUAKE, AREA, "Rancorous Ghost#illtur07";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_DANCE1, AREA, "Rancorous Ghost#illtur07";
-		cloakoffnpcself( "Rancorous Ghost#illtur07" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Rancorous Ghost#illtur07" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 800;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Make into pieces!", "Rancorous Ghost#illtur01", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Archeologist Leiphen]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Aargh! What is this!";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-		cloakoffnpcself( "Girl#illtur02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Girl#illtur02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		unittalk .@account_id, "" + .@player_name$ + " : Look out, it's dangerous!", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Girl]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Put this in your mouth. Shh, quietly!";
@@ -6779,34 +6779,34 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Gone. The living people.", "Rancorous Ghost#illtur05", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 1000;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_DANCE1, AREA, "Rancorous Ghost#illtur03";
-		cloakonnpcself( "Rancorous Ghost#illtur03" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Rancorous Ghost#illtur03" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "No, my baby...", "Rancorous Ghost#illtur03", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 1000;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_DANCE1, AREA, "Rancorous Ghost#illtur07";
-		cloakonnpcself( "Rancorous Ghost#illtur07" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Rancorous Ghost#illtur07" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "All here are dead.", "Rancorous Ghost#illtur07", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 1000;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_DANCE1, AREA, "Rancorous Ghost#illtur04";
-		cloakonnpcself( "Rancorous Ghost#illtur04" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Rancorous Ghost#illtur04" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "My treasure...", "Rancorous Ghost#illtur04", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 1000;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_DANCE1, AREA, "Rancorous Ghost#illtur05";
-		cloakonnpcself( "Rancorous Ghost#illtur05" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Rancorous Ghost#illtur05" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Let's go back.", "Girl#illtur02", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 1000;
-		cloakonnpcself( "Girl#illtur02" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Girl#illtur02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "I'm hungry... Hungry.", "Rancorous Ghost#illtur02", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 1000;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_DANCE1, AREA, "Rancorous Ghost#illtur02";
-		cloakonnpcself( "Rancorous Ghost#illtur02" );
-		cloakoffnpcself( "Fragile Woman#illtur" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Rancorous Ghost#illtur02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Fragile Woman#illtur" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "As always.", "Rancorous Ghost#illtur01", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 1000;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_DANCE1, AREA, "Rancorous Ghost#illtur01";
-		cloakonnpcself( "Rancorous Ghost#illtur01" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Rancorous Ghost#illtur01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "It's all dead...", "Rancorous Ghost#illtur06", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 1000;
-		cloakonnpcself( "Rancorous Ghost#illtur06" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Rancorous Ghost#illtur06" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 3000;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		unittalk .@account_id, "" + .@player_name$ + " : We don't have a choice, just believe her. Let's go upward!", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Archeologist Leiphen]";
@@ -6817,7 +6817,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		erasequest 16103;	// The Secret of Strangers
 //[BACKPORT-BOUNDARY:gef_d01_i] 		setquest 16104;	// A long-forgotten story
 //[BACKPORT-BOUNDARY:gef_d01_i] 		close2;
-		cloakonnpcself( "Archeologist Leiphen#illtur03" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Archeologist Leiphen#illtur03" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_turtle > 10) {
@@ -6883,10 +6883,10 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 				mes "What are you doing with such a heavy bag? Clear it out some.";
 //[BACKPORT-BOUNDARY:gef_d01_i] 				close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 			}
-			setpcblock PCBLOCK_NPC, true;
+			//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, true;
 //[BACKPORT-BOUNDARY:gef_d01_i] 			npctalk "I'm hungry. Please help me. I'm hungry.", "", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 			sleep2 500;
-			setpcblock PCBLOCK_NPC, false;
+			//[BACKPORT-GAP:setpcblock] setpcblock PCBLOCK_NPC, false;
 //[BACKPORT-BOUNDARY:gef_d01_i] 			unittalk .@account_id, "" + .@player_name$ + " : I came back. I finished the hunting.", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] 			mes "[Fragile Woman]";
@@ -6980,14 +6980,14 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
 	// cloakonnpc();
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle == 4" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle == 7" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle == 4" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle == 7" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 	// daily
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle > 10 && checkquest(16111,HUNTING) == 2 && checkquest(16112,HUNTING) == 2 && countitem(7564) > 9" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle > 10 && checkquest(16105,PLAYTIME) == 2" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle > 10 && checkquest(16113,PLAYTIME) == 2" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle > 10 && checkquest(16105,PLAYTIME) == -1 && checkquest(16113,PLAYTIME) == -1 && isbegin_quest(16111) == 0" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle > 10 && checkquest(16111,HUNTING) == 2 && checkquest(16112,HUNTING) == 2 && countitem(7564) > 9" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle > 10 && checkquest(16105,PLAYTIME) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle > 10 && checkquest(16113,PLAYTIME) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle > 10 && checkquest(16105,PLAYTIME) == -1 && checkquest(16113,PLAYTIME) == -1 && isbegin_quest(16111) == 0" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -7006,7 +7006,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] OnTouch:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_turtle == 5 || ill_turtle == 6 || ill_turtle > 10)
-		cloakoffnpcself( "Archeologist Leiphen#illtur02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Archeologist Leiphen#illtur02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -7212,13 +7212,13 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	cloakonnpc();
+	//[BACKPORT-GAP:cloakonnpc] cloakonnpc();
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle == 5" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle == 6 && checkquest(16101,HUNTING) == 2 && checkquest(16102,HUNTING) == 2 && countitem(7564) > 9" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle == 5" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_turtle == 6 && checkquest(16101,HUNTING) == 2 && checkquest(16102,HUNTING) == 2 && countitem(7564) > 9" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 	// daily
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(16106) == 1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(16106) == 1" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -7231,7 +7231,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] tur_d03_i,137,170,0	script	#illturgg11	HIDDEN_WARP_NPC,5,5,{
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] OnTouch:
-	set .@num, atoi( replacestr( strnpcinfo(2), "illturgg", "" ) );
+	//[BACKPORT-GAP:replacestr] .@num = atoi( replacestr( strnpcinfo(2), "illturgg", "" ) );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (.talk[.@num])
 //[BACKPORT-BOUNDARY:gef_d01_i] 		end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	set .talk[.@num], 1;
@@ -7804,7 +7804,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(5847) == 1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(5847) == 1" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -7846,20 +7846,20 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_luanda == 3) {
-		cloakoffnpcself( "First Young#LuE01" );
-		cloakoffnpcself( "Second Young#LuE01" );
-		cloakoffnpcself( "Third Young#LuE01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "First Young#LuE01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Second Young#LuE01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Third Young#LuE01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_luanda == 4) {
-		cloakoffnpcself( "Second Young#LuE01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Second Young#LuE01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_luanda == 14) {
-		cloakoffnpcself( "Chief#LuE06" );
-		cloakoffnpcself( "Villager#LuE061" );
-		cloakoffnpcself( "Villager#LuE062" );
-		cloakoffnpcself( "Villager#LuE063" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Chief#LuE06" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Villager#LuE061" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Villager#LuE062" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Villager#LuE063" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
@@ -7907,9 +7907,9 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[First Young]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Take care. Don't be late...";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-		cloakonnpcself( "First Young#LuE01" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "First Young#LuE01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 500;
-		cloakonnpcself( "Third Young#LuE01" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Third Young#LuE01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Yes bro.", "", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Second Young]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Yes, bro.";
@@ -7938,7 +7938,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Second Young]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "A lot of monsters will come to this town soon. Don't die in vain and leave this place.";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-		cloakonnpcself();
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself();
 //[BACKPORT-BOUNDARY:gef_d01_i] 		set ill_luanda, 5;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		setquest 5847;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "The young man finished what he was saying and disappeared. He must have followed his brothers who went before him. What the hell is he doing?";
@@ -7967,13 +7967,13 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_luanda == 6) {
-		cloakoffnpcself( "Karu#LuE02" );
-		cloakoffnpcself( "Asudem#LuE02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Karu#LuE02" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Asudem#LuE02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_luanda == 18) {
-		cloakoffnpcself( "Karu#LuE08" );
-		cloakoffnpcself( "Asudem#LuE08" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Karu#LuE08" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Asudem#LuE08" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
@@ -8013,8 +8013,8 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Karu]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Honey, let's go, I think today's date is over. Hey, let's go do some errands~ We'll get out of here...";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-		cloakonnpcself();
-		cloakonnpcself( "Asudem#LuE02" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself();
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Asudem#LuE02" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		set ill_luanda, 7;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		setquest 5847;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "It looks like I interrupted the couple's date. I need to tell Luanda what happened.";
@@ -8040,7 +8040,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_luanda == 8) {
-		cloakoffnpcself( "Young#LuE03" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Young#LuE03" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
@@ -8069,7 +8069,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Young Man]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Ah! You? The stranger I saw last time!! Are you still here? I'm sure I'll...";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-		cloakonnpcself();
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself();
 //[BACKPORT-BOUNDARY:gef_d01_i] 		set ill_luanda, 9;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		setquest 5847;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "The young man has disappeared. Didn't you say that this young man was Mr. Luanda? I should tell Luanda what I've been through.";
@@ -8093,7 +8093,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_luanda == 10) {
-		cloakoffnpcself( "Young#LuE04" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Young#LuE04" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
@@ -8142,7 +8142,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Young Man]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "I'm still practicing.. in vain?! You can't believe someone else's...";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-		cloakonnpcself();
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself();
 //[BACKPORT-BOUNDARY:gef_d01_i] 		set ill_luanda, 11;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		setquest 5847;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Karu has disappeared. I need to tell Luanda about what happened.";
@@ -8165,7 +8165,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_luanda == 12) {
-		cloakoffnpcself( "Young#LuE05" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Young#LuE05" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
@@ -8189,7 +8189,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Young Man]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Just disappeared... the words...";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-		cloakonnpcself();
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself();
 //[BACKPORT-BOUNDARY:gef_d01_i] 		set ill_luanda, 13;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		setquest 5847;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "The young man has disappeared again. I need to tell Mr. Luanda.";
@@ -8238,10 +8238,10 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Chief]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "We're in no position to take care of anyone right now, so take care of yourself..";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-		cloakonnpcself();
-		cloakonnpcself( "Villager#LuE061" );
-		cloakonnpcself( "Villager#LuE062" );
-		cloakonnpcself( "Villager#LuE063" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself();
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Villager#LuE061" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Villager#LuE062" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Villager#LuE063" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		set ill_luanda, 15;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		setquest 5847;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "The Chief who is worried about me has disappeared. I have to tell Mr. Luanda what I've been through.";
@@ -8269,9 +8269,9 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_luanda == 16) {
-		cloakoffnpcself( "First Young#LuE07" );
-		cloakoffnpcself( "Second Young#LuE07" );
-		cloakoffnpcself( "Third Young#LuE07" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "First Young#LuE07" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Second Young#LuE07" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Third Young#LuE07" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
@@ -8311,9 +8311,9 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[First Young]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "What? Smell of blood? Smell of blood from the village side? No way? It's not time to pay attention to strangers. Let's go quickly.";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-		cloakonnpcself( "First Young#LuE07" );
-		cloakonnpcself( "Second Young#LuE07" );
-		cloakonnpcself();
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "First Young#LuE07" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Second Young#LuE07" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself();
 //[BACKPORT-BOUNDARY:gef_d01_i] 		set ill_luanda, 17;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		setquest 5847;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "The brothers disappeared quickly. I have to tell Luanda what happened.";
@@ -8368,16 +8368,16 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_MENTALBREAK, AREA, "Asudem#LuE08";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 1000;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_POISONSMOKE2, AREA, "Asudem#LuE08";
-		cloakonnpcself( "Asudem#LuE08" );
-		cloakoffnpcself( "Medusa#LuE08" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Asudem#LuE08" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Medusa#LuE08" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		sleep2 1000;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_TELEPORTATION, AREA, "Medusa#LuE08";
-		cloakonnpcself( "Medusa#LuE08" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Medusa#LuE08" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Asudem!!!!!!!!!!!!!!!", "", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[karoo]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Asudem!!!!!!!!!!!!!!!";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-		cloakonnpcself();
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself();
 //[BACKPORT-BOUNDARY:gef_d01_i] 		set ill_luanda, 19;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		setquest 5847;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "I witnessed a sad event. I must tell Luanda about my experience.";
@@ -8404,8 +8404,8 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_luanda == 20) {
-		cloakoffnpcself( "Silhouette#LuE091" );
-		cloakoffnpcself( "Silhouette#LuE092" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Silhouette#LuE091" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Silhouette#LuE092" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
@@ -8437,8 +8437,8 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[???]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Hehehe I hope that day will come soon..";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
-		cloakonnpcself();
-		cloakonnpcself( "Silhouette#LuE092" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself();
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Silhouette#LuE092" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		set ill_luanda, 21;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		setquest 5847;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "What about the beings I just talked to? I need to tell Luanda about my experience.";
@@ -8951,7 +8951,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
 	// note: no questinfo for 3407
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(3408) == 1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(3408) == 1" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -8960,9 +8960,9 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] OnTouch:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_underwater > 3)
-		cloakoffnpcself( "Jerrymon#jerry2" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Jerrymon#jerry2" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_underwater > 6)
-		cloakoffnpcself( "Sirood#SRD2" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Sirood#SRD2" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] izlude,132,54,0	duplicate(Sirood#SRD1)	Jerrymon#jerry1	HIDDEN_WARP_NPC,4,4
@@ -9287,8 +9287,8 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_underwater == 0" );
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "ill_underwater == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_underwater == 0" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "ill_underwater == 2" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -9367,7 +9367,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(3409) == 1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(3409) == 1" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -9713,18 +9713,18 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_underwater == 5 && checkquest(3411,HUNTING) == -1" );
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "ill_underwater == 5 && checkquest(3411,HUNTING) == 2" );
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(3412) == 1 && countitem(25899) >= 10" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_underwater == 5 && checkquest(3411,HUNTING) == -1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "ill_underwater == 5 && checkquest(3411,HUNTING) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(3412) == 1 && countitem(25899) >= 10" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 	// daily
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "ill_underwater == 7 && checkquest(3414,PLAYTIME) == -1 && isbegin_quest(3413) == 0" );
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3413) == 1 && countitem(25899) >= 10" );
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3414,PLAYTIME) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "ill_underwater == 7 && checkquest(3414,PLAYTIME) == -1 && isbegin_quest(3413) == 0" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(3413) == 1 && countitem(25899) >= 10" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3414,PLAYTIME) == 2" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "ill_underwater == 7 && checkquest(3416,PLAYTIME) == -1 && checkquest(3415,HUNTING) == -1" );
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3415,HUNTING) == 2" );
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3416,PLAYTIME) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "ill_underwater == 7 && checkquest(3416,PLAYTIME) == -1 && checkquest(3415,HUNTING) == -1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3415,HUNTING) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3416,PLAYTIME) == 2" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -9790,7 +9790,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] OnTouch:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_underwater < 7 && 0 == 0)
-		cloakoffnpcself( "Sirood#SRD4" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Sirood#SRD4" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -10080,13 +10080,13 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	return .@string$;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3418,PLAYTIME) == -1 && checkquest(3417,HUNTING) == -1" );
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3417,HUNTING) == 2" );
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3418,PLAYTIME) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3418,PLAYTIME) == -1 && checkquest(3417,HUNTING) == -1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3417,HUNTING) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3418,PLAYTIME) == 2" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3420,PLAYTIME) == -1 && checkquest(3419,HUNTING) == -1" );
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3419,HUNTING) == 2" );
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3420,PLAYTIME) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3420,PLAYTIME) == -1 && checkquest(3419,HUNTING) == -1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3419,HUNTING) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "checkquest(3420,PLAYTIME) == 2" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -10311,12 +10311,12 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	set .@npc_id, getnpcid(0);
+	//[BACKPORT-GAP:getnpcid] .@npc_id = getnpcid(0);
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_CLASS, 12;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_HAIRSTYLE, 9;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_HEADTOP, 1501;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_anthell == 0" );	// note: some dialogs are similiar to the sage npc but only this questinfo is displayed for this npc
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_anthell == 0" );	// note: some dialogs are similiar to the sage npc but only this questinfo is displayed for this npc
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -10988,27 +10988,27 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
 	// main quest
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_anthell == 0" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(8719) == 1" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(8720) == 1" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(8722) == 1" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(8728) == 1" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(8730) == 1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_anthell == 0" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(8719) == 1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(8720) == 1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(8722) == 1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(8728) == 1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(8730) == 1" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 	// daily
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(8730) == 2 && isbegin_quest(8731) == 1 && countitem(1000504) >= 20" );
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(8730) == 2 && isbegin_quest(8733) == 1 && countitem(1000505) >= 20" );
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(8730) == 2 && isbegin_quest(8737) == 1 && countitem(1000506) >= 20" );
-	questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(8730) == 2 && checkquest(8735,HUNTING) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(8730) == 2 && isbegin_quest(8731) == 1 && countitem(1000504) >= 20" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(8730) == 2 && isbegin_quest(8733) == 1 && countitem(1000505) >= 20" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(8730) == 2 && isbegin_quest(8737) == 1 && countitem(1000506) >= 20" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST2, QMARK_YELLOW, "isbegin_quest(8730) == 2 && checkquest(8735,HUNTING) == 2" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(8730) == 2 && checkquest(8732,PLAYTIME) == -1 && isbegin_quest(8731) == 0" );
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(8730) == 2 && checkquest(8732,PLAYTIME) == 2" );
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(8730) == 2 && checkquest(8734,PLAYTIME) == -1 && isbegin_quest(8733) == 0" );
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(8730) == 2 && checkquest(8734,PLAYTIME) == 2" );
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(8730) == 2 && checkquest(8736,PLAYTIME) == -1 && checkquest(8735,HUNTING) == -1" );
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(8730) == 2 && checkquest(8736,PLAYTIME) == 2" );
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(8730) == 2 && checkquest(8738,PLAYTIME) == -1 && isbegin_quest(8737) == 0" );
-	questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(8730) == 2 && checkquest(8738,PLAYTIME) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(8730) == 2 && checkquest(8732,PLAYTIME) == -1 && isbegin_quest(8731) == 0" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(8730) == 2 && checkquest(8732,PLAYTIME) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(8730) == 2 && checkquest(8734,PLAYTIME) == -1 && isbegin_quest(8733) == 0" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(8730) == 2 && checkquest(8734,PLAYTIME) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(8730) == 2 && checkquest(8736,PLAYTIME) == -1 && checkquest(8735,HUNTING) == -1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(8730) == 2 && checkquest(8736,PLAYTIME) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(8730) == 2 && checkquest(8738,PLAYTIME) == -1 && isbegin_quest(8737) == 0" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_DAILYQUEST, QMARK_YELLOW, "isbegin_quest(8730) == 2 && checkquest(8738,PLAYTIME) == 2" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -11016,11 +11016,11 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] OnTouch:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_anthell >= 5)
-		cloakoffnpcself( "Gona#ant2" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Gona#ant2" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_anthell >= 8)
-		cloakoffnpcself( "Julio#ant2" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Julio#ant2" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_anthell >= 9)
-		cloakoffnpcself( "Briashen#ant2" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Briashen#ant2" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] anthell02,168,171,0	duplicate(#il_ant002)	#il_ant003	HIDDEN_WARP_NPC,3,3
@@ -11062,7 +11062,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	set .@npc_id, getnpcid(0);
+	//[BACKPORT-GAP:getnpcid] .@npc_id = getnpcid(0);
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_CLASS, 4068;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_SEX, SEX_MALE;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_HAIRSTYLE, 13;
@@ -11079,7 +11079,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	set .@npc_id, getnpcid(0);
+	//[BACKPORT-GAP:getnpcid] .@npc_id = getnpcid(0);
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_CLASS, 4070;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_SEX, SEX_MALE;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_HAIRSTYLE, 12;
@@ -11096,7 +11096,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	set .@npc_id, getnpcid(0);
+	//[BACKPORT-GAP:getnpcid] .@npc_id = getnpcid(0);
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_CLASS, 4056;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_CLOTHCOLOR, 1;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_HAIRSTYLE, 13;
@@ -11121,7 +11121,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	set .@npc_id, getnpcid(0);
+	//[BACKPORT-GAP:getnpcid] .@npc_id = getnpcid(0);
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_CLASS, 4068;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_SEX, SEX_MALE;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_HAIRSTYLE, 13;
@@ -11152,7 +11152,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	set .@npc_id, getnpcid(0);
+	//[BACKPORT-GAP:getnpcid] .@npc_id = getnpcid(0);
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_CLASS, 4055;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_HAIRSTYLE, 28;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_HAIRCOLOR, 2;
@@ -11167,10 +11167,10 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] OnTouch:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_anthell == 3 || ill_anthell == 5 || ill_anthell == 6)
-		cloakoffnpcself( "Briashen#part1" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Briashen#part1" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_anthell == 6) {
-		cloakoffnpcself( "Rwella#part2" );
-		cloakoffnpcself( "Khahris#part3" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Rwella#part2" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Khahris#part3" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
@@ -11227,11 +11227,11 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		erasequest 8721;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		setquest 8722;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		close2;
-		cloakonnpcself();
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself();
 //[BACKPORT-BOUNDARY:gef_d01_i] 		end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_anthell == 4) {
-		cloakonnpcself();
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself();
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Briashen]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Have you gone yet?";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "It's dangerous here. I'll find Khahris and go back soon.";
@@ -11324,9 +11324,9 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		set ill_anthell, 6;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		erasequest 8723;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		setquest 8724;
-		cloakoffnpcself( "Rwella#part2" );
-		cloakoffnpcself( "Khahris#part3" );
-		cloakoffnpcself( "Khahris#part4" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Rwella#part2" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Khahris#part3" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Khahris#part4" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "== Briashen, who was searching for memories, was confused. ==";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "== I need to explore the dungeon first. ==";
@@ -11341,7 +11341,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	set .@npc_id, getnpcid(0);
+	//[BACKPORT-GAP:getnpcid] .@npc_id = getnpcid(0);
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_CLASS, 4056;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_CLOTHCOLOR, 1;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_HAIRSTYLE, 13;
@@ -11349,8 +11349,8 @@ OnInit:
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_HEADTOP, 1523;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 	// The parameters are gender, hair color, hair style, accessory 1-3 and robe
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(8721) == 1" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(8723) == 1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(8721) == 1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(8723) == 1" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -11359,7 +11359,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] OnTouch:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_anthell == 6 && 0 == 0)
-		cloakoffnpcself( "Rwella#part2" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Rwella#part2" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -11414,7 +11414,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		setquest 8725;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		if (0 != 1 || 0 != 1 || 0 != 1) {
 //[BACKPORT-BOUNDARY:gef_d01_i] 			specialeffect EF_DEFENDER;
-			cloakonnpcself();
+			//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself();
 //[BACKPORT-BOUNDARY:gef_d01_i] 		}
 //[BACKPORT-BOUNDARY:gef_d01_i] 		else {
 //[BACKPORT-BOUNDARY:gef_d01_i] 			set ill_anthell, 7;
@@ -11423,8 +11423,8 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 			erasequest 8726;
 //[BACKPORT-BOUNDARY:gef_d01_i] 			erasequest 8727;
 //[BACKPORT-BOUNDARY:gef_d01_i] 			setquest 8728;
-			cloakonnpcself();
-			cloakoffnpcself( "Rwella#part5" );
+			//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself();
+			//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Rwella#part5" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 			specialeffect EF_DEFENDER, AREA, "Rwella#part5";
 //[BACKPORT-BOUNDARY:gef_d01_i] 			mes "...I... I...!";
 //[BACKPORT-BOUNDARY:gef_d01_i] 			mes "I...";
@@ -11444,14 +11444,14 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	set .@npc_id, getnpcid(0);
+	//[BACKPORT-GAP:getnpcid] .@npc_id = getnpcid(0);
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_CLASS, 4056;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_CLOTHCOLOR, 1;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_HAIRSTYLE, 13;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_HAIRCOLOR, 7;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_HEADTOP, 1523;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(8724) == 1 && isbegin_quest(8725) == 0" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(8724) == 1 && isbegin_quest(8725) == 0" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -11461,7 +11461,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] OnTouch:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_anthell == 6 && 0 == 0)
-		cloakoffnpcself( "Khahris#part3" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Khahris#part3" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -11528,7 +11528,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		setquest 8726;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		if (0 != 1 || 0 != 1 || 0 != 1) {
 //[BACKPORT-BOUNDARY:gef_d01_i] 			specialeffect EF_DEFENDER;
-			cloakonnpcself();
+			//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself();
 //[BACKPORT-BOUNDARY:gef_d01_i] 		}
 //[BACKPORT-BOUNDARY:gef_d01_i] 		else {
 //[BACKPORT-BOUNDARY:gef_d01_i] 			set ill_anthell, 7;
@@ -11537,8 +11537,8 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 			erasequest 8726;
 //[BACKPORT-BOUNDARY:gef_d01_i] 			erasequest 8727;
 //[BACKPORT-BOUNDARY:gef_d01_i] 			setquest 8728;
-			cloakonnpcself();
-			cloakoffnpcself( "Khahris#part6" );
+			//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself();
+			//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Khahris#part6" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 			specialeffect EF_DEFENDER, AREA, "Khahris#part6";
 //[BACKPORT-BOUNDARY:gef_d01_i] 			mes "...I... I...!";
 //[BACKPORT-BOUNDARY:gef_d01_i] 			mes "I...";
@@ -11558,14 +11558,14 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	set .@npc_id, getnpcid(0);
+	//[BACKPORT-GAP:getnpcid] .@npc_id = getnpcid(0);
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_CLASS, 4056;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_CLOTHCOLOR, 1;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_HAIRSTYLE, 13;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_HAIRCOLOR, 7;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_HEADTOP, 1523;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(8724) == 1 && isbegin_quest(8726) == 0" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(8724) == 1 && isbegin_quest(8726) == 0" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:ant_d02_i] ant_d02_i,258,42,2	duplicate(dummy_cloaked_npc)	Khahris#part6	ILL_VITATA
@@ -11575,7 +11575,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] OnTouch:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_anthell == 6 && 0 == 0)
-		cloakoffnpcself( "Khahris#part4" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Khahris#part4" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -11647,7 +11647,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		setquest 8727;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		if (0 != 1 || 0 != 1 || 0 != 1) {
 //[BACKPORT-BOUNDARY:gef_d01_i] 			specialeffect EF_DEFENDER;
-			cloakonnpcself();
+			//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself();
 //[BACKPORT-BOUNDARY:gef_d01_i] 		}
 //[BACKPORT-BOUNDARY:gef_d01_i] 		else {
 //[BACKPORT-BOUNDARY:gef_d01_i] 			set ill_anthell, 7;
@@ -11656,8 +11656,8 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 			erasequest 8726;
 //[BACKPORT-BOUNDARY:gef_d01_i] 			erasequest 8727;
 //[BACKPORT-BOUNDARY:gef_d01_i] 			setquest 8728;
-			cloakonnpcself();
-			cloakoffnpcself( "Khahris#part7" );
+			//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself();
+			//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Khahris#part7" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 			specialeffect EF_DEFENDER, AREA, "Khahris#part7";
 //[BACKPORT-BOUNDARY:gef_d01_i] 			mes "...I... I...!";
 //[BACKPORT-BOUNDARY:gef_d01_i] 			mes "I...";
@@ -11677,14 +11677,14 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	set .@npc_id, getnpcid(0);
+	//[BACKPORT-GAP:getnpcid] .@npc_id = getnpcid(0);
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_CLASS, 24;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_CLOTHCOLOR, 3;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_HAIRSTYLE, 13;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_HAIRCOLOR, 7;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_HEADTOP, 1523;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(8724) == 1 && isbegin_quest(8727) == 0" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(8724) == 1 && isbegin_quest(8727) == 0" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:ant_d02_i] ant_d02_i,259,147,7	duplicate(dummy_cloaked_npc)	Khahris#part7	ILL_VITATA
@@ -11695,8 +11695,8 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] OnTouch:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_anthell == 8) {
-		cloakoffnpcself( "Briashen#part8" );
-		cloakoffnpcself( "Vitata#part9" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Briashen#part8" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Vitata#part9" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
@@ -11739,9 +11739,9 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Briashen]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Ugh!";
-		cloakonnpcself( "Vitata#part9" );
-		cloakoffnpcself( "Quiet Maya#part10" );
-		cloakoffnpcself( "Vitata#part11" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Vitata#part9" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Quiet Maya#part10" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Vitata#part11" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_FREEZE, AREA, "Quiet Maya#part10";
 		// specialeffect 1314, AREA, "Vitata#part11";	// unsupported effect id?
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
@@ -11786,8 +11786,8 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Khahris!";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		specialeffect EF_CLOUD4, AREA, "Vitata#part11";
-		cloakonnpcself( "Vitata#part11" );
-		cloakonnpcself( "Quiet Maya#part10" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Vitata#part11" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Quiet Maya#part10" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "== Maya and Khahris melted into darkness and disappeared. ==";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		set ill_anthell, 9;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		erasequest 8729;
@@ -11799,14 +11799,14 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	set .@npc_id, getnpcid(0);
+	//[BACKPORT-GAP:getnpcid] .@npc_id = getnpcid(0);
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_CLASS, 4056;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_CLOTHCOLOR, 1;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_HAIRSTYLE, 13;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_HAIRCOLOR, 7;
 	//[BACKPORT-GAP:setunitdata] setunitdata .@npc_id, UNPC_HEADTOP, 1523;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(8729) == 1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(8729) == 1" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -11965,8 +11965,8 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 150 && ill_teddy == 0" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(11560) == 1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "BaseLevel >= 150 && ill_teddy == 0" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(11560) == 1" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -12010,7 +12010,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(11556) == 1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(11556) == 1" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -12091,7 +12091,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	close;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(11557) == 1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(11557) == 1" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -12122,8 +12122,8 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Let me go!";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "This sucks!!!!";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Steven: Can't you let me go?!", "", bc_self;
-		cloakoffnpcself( "White Teddy Bear#IBT" );
-		cloakoffnpcself( "Teddy Bear#IBT" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "White Teddy Bear#IBT" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Teddy Bear#IBT" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Teddy Bear]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Oops!";
@@ -12135,8 +12135,8 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		erasequest 11558;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		setquest 11559;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		close2;
-		cloakonnpcself( "White Teddy Bear#IBT" );
-		cloakonnpcself( "Teddy Bear#IBT" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "White Teddy Bear#IBT" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Teddy Bear#IBT" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_teddy == 4) {
@@ -12213,7 +12213,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Acid]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Steven!";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Why make people so worried...";
-		cloakoffnpcself( "Acid#IBT_inN01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Acid#IBT_inN01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Steven]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "No... why are you here?";
@@ -12232,7 +12232,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		erasequest 11561;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		setquest 11562;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		close2;
-		cloakonnpcself( "Acid#IBT_inN01" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Acid#IBT_inN01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	if (ill_teddy == 7) {
@@ -12259,7 +12259,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Acid]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Aren't those just Teddy Bears?";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Invading... they called themselves Nazarians, right?";
-		cloakoffnpcself( "Acid#IBT_inN01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Acid#IBT_inN01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Steven]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "What the hell is going on...";
@@ -12313,7 +12313,7 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		getitem 25271,5; // IllusionStone
 //[BACKPORT-BOUNDARY:gef_d01_i] 		getexp 3500000,2500000;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		close2;
-		cloakonnpcself( "Acid#IBT_inN01" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Acid#IBT_inN01" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -12381,8 +12381,8 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Let me go!";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "This sucks!!!!";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "Steven: Can't you let me go?!", "", bc_self;
-		cloakoffnpcself( "White Teddy Bear#IBT" );
-		cloakoffnpcself( "Teddy Bear#IBT" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "White Teddy Bear#IBT" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Teddy Bear#IBT" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Teddy Bear]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Oops!";
@@ -12394,23 +12394,23 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		erasequest 11558;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		setquest 11559;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		close2;
-		cloakonnpcself( "White Teddy Bear#IBT" );
-		cloakonnpcself( "Teddy Bear#IBT" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "White Teddy Bear#IBT" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Teddy Bear#IBT" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
 	// main quest
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(11558) == 1" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(11559) == 1" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(11561) == 1" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "checkquest(11563,HUNTING) == 2 && checkquest(11564,HUNTING) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(11558) == 1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(11559) == 1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(11561) == 1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "checkquest(11563,HUNTING) == 2 && checkquest(11564,HUNTING) == 2" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 	// daily
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_teddy == 9 && checkquest(11565,HUNTING) == -1 && checkquest(11566,PLAYTIME) == -1" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "checkquest(11565,HUNTING) == 2" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "checkquest(11566,PLAYTIME) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_teddy == 9 && checkquest(11565,HUNTING) == -1 && checkquest(11566,PLAYTIME) == -1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "checkquest(11565,HUNTING) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "checkquest(11566,PLAYTIME) == 2" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -12427,27 +12427,27 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Um hahahahahahahahaha!!!!";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Listen, people!";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Finally the day has come when we will rise again!";
-		cloakoffnpcself( "??????#IBT_inB01" );
-		cloakoffnpcself( "??????#IBT_inB02_1" );
-		cloakoffnpcself( "??????#IBT_inB03" );
-		cloakoffnpcself( "??????#IBT_inB04" );
-		cloakoffnpcself( "??????#IBT_inB05" );
-		cloakoffnpcself( "??????#IBT_inB06" );
-		cloakoffnpcself( "??????#IBT_inB07" );
-		cloakoffnpcself( "??????#IBT_inB08" );
-		cloakoffnpcself( "??????#IBT_inB09" );
-		cloakoffnpcself( "??????#IBT_inB10" );
-		cloakoffnpcself( "??????#IBT_inB11" );
-		cloakoffnpcself( "??????#IBT_inB12" );
-		cloakoffnpcself( "??????#IBT_inB13" );
-		cloakoffnpcself( "??????#IBT_inB15" );
-		cloakoffnpcself( "??????#IBT_inB16" );
-		cloakoffnpcself( "??????#IBT_inB17" );
-		cloakoffnpcself( "??????#IBT_inB18" );
-		cloakoffnpcself( "??????#IBT_inB19" );
-		cloakoffnpcself( "??????#IBT_inB20" );
-		cloakoffnpcself( "??????#IBT_inB21" );
-		cloakoffnpcself( "??????#IBT_inB22" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "??????#IBT_inB01" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "??????#IBT_inB02_1" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "??????#IBT_inB03" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "??????#IBT_inB04" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "??????#IBT_inB05" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "??????#IBT_inB06" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "??????#IBT_inB07" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "??????#IBT_inB08" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "??????#IBT_inB09" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "??????#IBT_inB10" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "??????#IBT_inB11" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "??????#IBT_inB12" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "??????#IBT_inB13" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "??????#IBT_inB15" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "??????#IBT_inB16" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "??????#IBT_inB17" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "??????#IBT_inB18" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "??????#IBT_inB19" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "??????#IBT_inB20" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "??????#IBT_inB21" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "??????#IBT_inB22" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "?????? : Mmmhahahahahahahahahaha!!!!", "??????#IBT_inB01", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[??????]";
@@ -12485,8 +12485,8 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "People!!!";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Welcome!";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Brave newly born soldiers!!!!";
-		cloakonnpcself( "??????#IBT_inB02_1" );
-		cloakoffnpcself( "??????#IBT_inB02_2" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "??????#IBT_inB02_1" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "??????#IBT_inB02_2" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		npctalk "?????? : ...oh...ahah...", "??????#IBT_inB01", bc_self;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Nazarians]";
@@ -12507,8 +12507,8 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Waaaaaaaa!!!!";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Long live the Emperor!!!!";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Hooray!!! Hooray!!!";
-		cloakoffnpcself( "Steven#IBT_inN" );
-		cloakoffnpcself( "Acid#IBT_inN" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Steven#IBT_inN" );
+		//[BACKPORT-GAP:cloakoffnpcself] cloakoffnpcself( "Acid#IBT_inN" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		next;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "[Steven]";
 //[BACKPORT-BOUNDARY:gef_d01_i] 		mes "Wait what's that?";
@@ -12566,35 +12566,35 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 		setquest 11563;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		setquest 11564;
 //[BACKPORT-BOUNDARY:gef_d01_i] 		close2;
-		cloakonnpcself( "Steven#IBT_inN" );
-		cloakonnpcself( "Acid#IBT_inN" );
-		cloakonnpcself( "??????#IBT_inB01" );
-		cloakonnpcself( "??????#IBT_inB02_2" );
-		cloakonnpcself( "??????#IBT_inB03" );
-		cloakonnpcself( "??????#IBT_inB04" );
-		cloakonnpcself( "??????#IBT_inB05" );
-		cloakonnpcself( "??????#IBT_inB06" );
-		cloakonnpcself( "??????#IBT_inB07" );
-		cloakonnpcself( "??????#IBT_inB08" );
-		cloakonnpcself( "??????#IBT_inB09" );
-		cloakonnpcself( "??????#IBT_inB10" );
-		cloakonnpcself( "??????#IBT_inB11" );
-		cloakonnpcself( "??????#IBT_inB12" );
-		cloakonnpcself( "??????#IBT_inB13" );
-		cloakonnpcself( "??????#IBT_inB15" );
-		cloakonnpcself( "??????#IBT_inB16" );
-		cloakonnpcself( "??????#IBT_inB17" );
-		cloakonnpcself( "??????#IBT_inB18" );
-		cloakonnpcself( "??????#IBT_inB19" );
-		cloakonnpcself( "??????#IBT_inB20" );
-		cloakonnpcself( "??????#IBT_inB21" );
-		cloakonnpcself( "??????#IBT_inB22" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Steven#IBT_inN" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "Acid#IBT_inN" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "??????#IBT_inB01" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "??????#IBT_inB02_2" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "??????#IBT_inB03" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "??????#IBT_inB04" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "??????#IBT_inB05" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "??????#IBT_inB06" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "??????#IBT_inB07" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "??????#IBT_inB08" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "??????#IBT_inB09" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "??????#IBT_inB10" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "??????#IBT_inB11" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "??????#IBT_inB12" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "??????#IBT_inB13" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "??????#IBT_inB15" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "??????#IBT_inB16" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "??????#IBT_inB17" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "??????#IBT_inB18" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "??????#IBT_inB19" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "??????#IBT_inB20" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "??????#IBT_inB21" );
+		//[BACKPORT-GAP:cloakonnpcself] cloakonnpcself( "??????#IBT_inB22" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 		end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 	}
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(11562) == 1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "isbegin_quest(11562) == 1" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -12716,9 +12716,9 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_teddy == 9 && checkquest(11569,PLAYTIME) == -1 && checkquest(11567,HUNTING) == -1 && checkquest(11568,HUNTING) == -1" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "checkquest(11569,PLAYTIME) == 2" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "checkquest(11567,HUNTING) == 2 && checkquest(11568,HUNTING) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_teddy == 9 && checkquest(11569,PLAYTIME) == -1 && checkquest(11567,HUNTING) == -1 && checkquest(11568,HUNTING) == -1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "checkquest(11569,PLAYTIME) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "checkquest(11567,HUNTING) == 2 && checkquest(11568,HUNTING) == 2" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 
@@ -12793,9 +12793,9 @@ OnInit:
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] 
 //[BACKPORT-BOUNDARY:gef_d01_i] OnInit:
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_teddy == 9 && checkquest(11571,PLAYTIME) == -1 && checkquest(11570,HUNTING) == -1" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "checkquest(11571,PLAYTIME) == 2" );
-	questinfo( QTYPE_QUEST, QMARK_YELLOW, "checkquest(11570,HUNTING) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "ill_teddy == 9 && checkquest(11571,PLAYTIME) == -1 && checkquest(11570,HUNTING) == -1" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "checkquest(11571,PLAYTIME) == 2" );
+	//[BACKPORT-GAP:questinfo] questinfo( QTYPE_QUEST, QMARK_YELLOW, "checkquest(11570,HUNTING) == 2" );
 //[BACKPORT-BOUNDARY:gef_d01_i] 	end;
 //[BACKPORT-BOUNDARY:gef_d01_i] }
 //[BACKPORT-BOUNDARY:gef_d01_i] 

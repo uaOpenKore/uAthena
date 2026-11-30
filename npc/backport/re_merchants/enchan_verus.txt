@@ -27,7 +27,7 @@
 //[BACKPORT-BOUNDARY:verus04] 			next;
 //[BACKPORT-BOUNDARY:verus04] 			mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 			mes "but if you have 10 or more, then I can exchange them with factory products.";
-			close3;
+			//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 		}
 //[BACKPORT-BOUNDARY:verus04] 		mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 		mes "A series of trials and errors was made before the mass version of Charleston was developed.";
@@ -40,7 +40,7 @@
 //[BACKPORT-BOUNDARY:verus04] 		next;
 //[BACKPORT-BOUNDARY:verus04] 		mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 		mes "If you have 10 or more Charleston Components, then I can exchange them with factory products.";
-		close3;
+		//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 	}
 //[BACKPORT-BOUNDARY:verus04] 	mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 	mes "You got some nice parts on you! Would you like to exchange it with the goods produced in the factory?";
@@ -52,7 +52,7 @@
 //[BACKPORT-BOUNDARY:verus04] 	if (.@s == -1) {
 //[BACKPORT-BOUNDARY:verus04] 		mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 		mes "I'll see you next time!";
-		close3;
+		//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 	}
 //[BACKPORT-BOUNDARY:verus04] 	setarray .@job_aft$[0], "Reinforced parts", "Supplementary device";
 //[BACKPORT-BOUNDARY:verus04] 	mes "[Mass Charleston]";
@@ -81,18 +81,18 @@
 //[BACKPORT-BOUNDARY:verus04] 	if (.@index == -1) {
 //[BACKPORT-BOUNDARY:verus04] 		mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 		mes "I'll see you next time!";
-		close3;
+		//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 	}
 //[BACKPORT-BOUNDARY:verus04] 	if (countitem(6752) < 10) {
 //[BACKPORT-BOUNDARY:verus04] 		mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 		mes "If you find enough Charleston parts, can you come to me again?";
-		close3;
+		//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 	}
 //[BACKPORT-BOUNDARY:verus04] 	delitem 6752,10;	// Charleston_Parts
 //[BACKPORT-BOUNDARY:verus04] 	getitem .@item[.@index],1;
 //[BACKPORT-BOUNDARY:verus04] 	mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 	mes "Exchanged 10 " + getitemname(6752) + " for " + .@job_aft$[.@s] + ". If you find more part, come to me again!";
-	close3;
+	//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] }
 
 //[BACKPORT-BOUNDARY:verus04] verus04,71,106,5	script	Mass Charleston#2	4_F_CHARLESTON01,{
@@ -119,7 +119,7 @@
 //[BACKPORT-BOUNDARY:verus04] 		next;
 //[BACKPORT-BOUNDARY:verus04] 		mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 		mes "Rest assured, my Upgrade technology does not involve accidental damage on the item's Upgrade level or equipped cards.";
-		close3;
+		//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 	case 2:
 //[BACKPORT-BOUNDARY:verus04] 		set .@type_action, 1;
 //[BACKPORT-BOUNDARY:verus04] 		set .@string$, "Upgrading";
@@ -132,7 +132,7 @@
 //[BACKPORT-BOUNDARY:verus04] 	if (Zeny < 100000 || countitem(6752) < 1) {
 //[BACKPORT-BOUNDARY:verus04] 		mes "[Mass Charleston]";
 		//[BACKPORT-GAP:strtolower] mes "" + .@string$ + " a Charleston product costs 1 Charleston Component and 100,000 zeny. Please know that all the expenses go into " + strtolower(.@string$) + " your product.";
-		close3;
+		//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 	}
 //[BACKPORT-BOUNDARY:verus04] 	mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 	mes "Please make sure you're equipped with the Equipment you want to upgrade.";
@@ -141,12 +141,12 @@
 //[BACKPORT-BOUNDARY:verus04] 	if (.@s == -1) {
 //[BACKPORT-BOUNDARY:verus04] 		mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 		mes "Sure, please come back after you do.";
-		close3;
+		//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 	}
 //[BACKPORT-BOUNDARY:verus04] 	if (Zeny < 100000 || countitem(6752) < 1) {
 //[BACKPORT-BOUNDARY:verus04] 		mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 		mes "Things needed for commodity upgrades seem inadequate!";
-		close3;
+		//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 	}
 //[BACKPORT-BOUNDARY:verus04] 	setarray .@eq_num[0], EQI_SHOES, EQI_GARMENT, EQI_ARMOR, EQI_ACC_R;
 //[BACKPORT-BOUNDARY:verus04] 
@@ -160,7 +160,7 @@
 //[BACKPORT-BOUNDARY:verus04] 	case -1:
 //[BACKPORT-BOUNDARY:verus04] 		mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 		mes "Because it is a customized upgrade be sure to wear equipment.";
-		close3;
+		//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 	case 15111:	// Upgrade_Part_Plate
 //[BACKPORT-BOUNDARY:verus04] 		set .@en_type, 3;
 //[BACKPORT-BOUNDARY:verus04] 		set .@en_type_9, 1;
@@ -205,7 +205,7 @@
 //[BACKPORT-BOUNDARY:verus04] 		mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 		mes "^990099" + getequipname(.@part) + "^000000??";
 //[BACKPORT-BOUNDARY:verus04] 		mes "I'm not interested in this Equipment.";
-		close3;
+		//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 	}
 //[BACKPORT-BOUNDARY:verus04] 
 //[BACKPORT-BOUNDARY:verus04] 	switch(.@type_action) {
@@ -223,7 +223,7 @@
 //[BACKPORT-BOUNDARY:verus04] 			if (.@menu_en_type$[.@en_type] == "" || .@menu_en_type$[.@en_type_9] == "") {
 //[BACKPORT-BOUNDARY:verus04] 				mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 				mes "Something's not right!";
-				close3;
+				//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 			}
 //[BACKPORT-BOUNDARY:verus04] 			mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 			mes "This is a considerable level of enhanced equipment, this type can give enhanced expansion performance, choose from the following series of desirable to strengthen it!";
@@ -239,7 +239,7 @@
 //[BACKPORT-BOUNDARY:verus04] 			if (select( "I'll come back later.", "Continue." ) == 1) {
 //[BACKPORT-BOUNDARY:verus04] 				mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 				mes "No problem. Come back if you change your mind.";
-				close3;
+				//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 			}
 //[BACKPORT-BOUNDARY:verus04] 		}
 //[BACKPORT-BOUNDARY:verus04] 		else if (.@card[2] < 1 && .@max_slot < 3) {
@@ -253,7 +253,7 @@
 //[BACKPORT-BOUNDARY:verus04] 			if (select( "I'll come back later.", "Continue." ) == 1) {
 //[BACKPORT-BOUNDARY:verus04] 				mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 				mes "No problem. Come back if you change your mind.";
-				close3;
+				//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 			}
 //[BACKPORT-BOUNDARY:verus04] 		}
 //[BACKPORT-BOUNDARY:verus04] 		else if (.@card[1] < 1 && .@max_slot < 2) {
@@ -264,7 +264,7 @@
 //[BACKPORT-BOUNDARY:verus04] 			if (select( "I'll come back later.", "Continue." ) == 1) {
 //[BACKPORT-BOUNDARY:verus04] 				mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 				mes "No problem. Come back if you change your mind.";
-				close3;
+				//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 			}
 //[BACKPORT-BOUNDARY:verus04] 		}
 //[BACKPORT-BOUNDARY:verus04] 		else if (.@card[0] < 1 && .@max_slot < 1)
@@ -273,7 +273,7 @@
 //[BACKPORT-BOUNDARY:verus04] 			cutin "dalle02.bmp",2;
 //[BACKPORT-BOUNDARY:verus04] 			mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 			mes "This Equipment is Upgraded to the maximum level. Please bring something else.";
-			close3;
+			//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 		}
 //[BACKPORT-BOUNDARY:verus04] 		switch(.@en_type) {
 //[BACKPORT-BOUNDARY:verus04] 		case 1:
@@ -292,7 +292,7 @@
 //[BACKPORT-BOUNDARY:verus04] 			else {
 //[BACKPORT-BOUNDARY:verus04] 				mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 				mes "An unknown error has occurred.";
-				close3;
+				//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 			}
 //[BACKPORT-BOUNDARY:verus04] 			set .@r, rand( .@en_brk1, .@en_brk2 );
 //[BACKPORT-BOUNDARY:verus04] 			if (.@r < 11) set .@en_name, 4700;	// Strength1
@@ -348,7 +348,7 @@
 //[BACKPORT-BOUNDARY:verus04] 			else {
 //[BACKPORT-BOUNDARY:verus04] 				mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 				mes "An unknown error has occurred.";
-				close3;
+				//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 			}
 //[BACKPORT-BOUNDARY:verus04] 			set .@r, rand( .@en_brk1, .@en_brk2 );
 //[BACKPORT-BOUNDARY:verus04] 			if (.@r < 11) set .@en_name, 4740;	// Vitality1
@@ -404,7 +404,7 @@
 //[BACKPORT-BOUNDARY:verus04] 			else {
 //[BACKPORT-BOUNDARY:verus04] 				mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 				mes "An unknown error has occurred.";
-				close3;
+				//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 			}
 //[BACKPORT-BOUNDARY:verus04] 			set .@r, rand( .@en_brk1, .@en_brk2 );
 //[BACKPORT-BOUNDARY:verus04] 			if (.@r < 11) set .@en_name, 4860;	// Evasion3
@@ -458,7 +458,7 @@
 //[BACKPORT-BOUNDARY:verus04] 			else {
 //[BACKPORT-BOUNDARY:verus04] 				mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 				mes "An unknown error has occurred.";
-				close3;
+				//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 			}
 //[BACKPORT-BOUNDARY:verus04] 			set .@r, rand( .@en_brk1, .@en_brk2 );
 //[BACKPORT-BOUNDARY:verus04] 			if (.@r < 8) set .@en_name, 4700;	// Strength1
@@ -521,7 +521,7 @@
 //[BACKPORT-BOUNDARY:verus04] 			else {
 //[BACKPORT-BOUNDARY:verus04] 				mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 				mes "An unknown error has occurred.";
-				close3;
+				//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 			}
 //[BACKPORT-BOUNDARY:verus04] 			set .@r, rand( .@en_brk1, .@en_brk2 );
 //[BACKPORT-BOUNDARY:verus04] 			if (.@r < 9) set .@en_name, 4701;	// Strength2
@@ -587,7 +587,7 @@
 //[BACKPORT-BOUNDARY:verus04] 			else {
 //[BACKPORT-BOUNDARY:verus04] 				mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 				mes "An unknown error has occurred.";
-				close3;
+				//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 			}
 //[BACKPORT-BOUNDARY:verus04] 			set .@r, rand( .@en_brk1, .@en_brk2 );
 //[BACKPORT-BOUNDARY:verus04] 			if (.@r < 11) set .@en_name, 4700;	// Strength1
@@ -641,7 +641,7 @@
 //[BACKPORT-BOUNDARY:verus04] 			else {
 //[BACKPORT-BOUNDARY:verus04] 				mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 				mes "An unknown error has occurred.";
-				close3;
+				//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 			}
 //[BACKPORT-BOUNDARY:verus04] 			set .@r, rand( .@en_brk1, .@en_brk2 );
 //[BACKPORT-BOUNDARY:verus04] 			if (.@r < 11) set .@en_name, 4702;	// Strength3
@@ -701,7 +701,7 @@
 //[BACKPORT-BOUNDARY:verus04] 			else {
 //[BACKPORT-BOUNDARY:verus04] 				mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 				mes "An unknown error has occurred.";
-				close3;
+				//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 			}
 //[BACKPORT-BOUNDARY:verus04] 			set .@r, rand( .@en_brk1, .@en_brk2 );
 //[BACKPORT-BOUNDARY:verus04] 			if (.@r < 11) set .@en_name, 4700;	// Strength1
@@ -721,12 +721,12 @@
 //[BACKPORT-BOUNDARY:verus04] 		default:
 //[BACKPORT-BOUNDARY:verus04] 			mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 			mes "An unknown error has occurred.";
-			close3;
+			//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 		}
 //[BACKPORT-BOUNDARY:verus04] 		if (Zeny < 100000 || countitem(6752) < 1) {
 //[BACKPORT-BOUNDARY:verus04] 			mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 			mes "Things needed for commodity upgrades seem inadequate!";
-			close3;
+			//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 		}
 //[BACKPORT-BOUNDARY:verus04] 
 		// anti-hack
@@ -735,13 +735,13 @@
 //[BACKPORT-BOUNDARY:verus04] 				callfunc("F_IsEquipRefineHack", .@part, .@refine)) {
 //[BACKPORT-BOUNDARY:verus04] 			mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 			mes "An unknown error has occurred.";
-			close3;
+			//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 		}
 //[BACKPORT-BOUNDARY:verus04] 
 //[BACKPORT-BOUNDARY:verus04] 		set .@card[.@slot-1], .@en_name;
 //[BACKPORT-BOUNDARY:verus04] 		delitem 6752,1;	// Charleston_Parts
 //[BACKPORT-BOUNDARY:verus04] 		set Zeny, Zeny - 100000;
-		delequip .@part;
+		//[BACKPORT-GAP:delequip] delequip .@part;
 //[BACKPORT-BOUNDARY:verus04] 
 //[BACKPORT-BOUNDARY:verus04] 		switch(.@en_name) {
 //[BACKPORT-BOUNDARY:verus04] 		case 0:
@@ -750,20 +750,20 @@
 //[BACKPORT-BOUNDARY:verus04] 			mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 			mes "Since the balance of power does not match, the given existing ability has been destroyed. It is unfortunate but please try again next time.";// unknown text
 //[BACKPORT-BOUNDARY:verus04] 			getitem2 .@item_id,1,1,.@refine,0, .@card[0], .@card[1], .@card[2], .@card[3];
-			close3;
+			//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 		case 9:
 //[BACKPORT-BOUNDARY:verus04] 			cutin "dalle04.bmp",2;
 //[BACKPORT-BOUNDARY:verus04] 			specialeffect2 EF_SUI_EXPLOSION;
 //[BACKPORT-BOUNDARY:verus04] 			mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 			mes "This!";
 //[BACKPORT-BOUNDARY:verus04] 			mes "I'm sorry but the equipment has been destroyed.";// unknown text
-			close3;
+			//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 		default:
 //[BACKPORT-BOUNDARY:verus04] 			specialeffect2 EF_REPAIRWEAPON;
 //[BACKPORT-BOUNDARY:verus04] 			mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 			mes "^990000Socket" + .@slot + "^000000 will be Upgrade.";
 //[BACKPORT-BOUNDARY:verus04] 			getitem2 .@item_id,1,1,.@refine,0, .@card[0], .@card[1], .@card[2], .@card[3];
-			close3;
+			//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 		}
 //[BACKPORT-BOUNDARY:verus04] 	case 2:	// Reset
 		// Note: the NPC doesn't check if the equipment is already enhanced
@@ -776,13 +776,13 @@
 //[BACKPORT-BOUNDARY:verus04] 		mes "Reset the product's abilities.";
 //[BACKPORT-BOUNDARY:verus04] 		delitem 6752,1;	// Charleston_Parts
 //[BACKPORT-BOUNDARY:verus04] 		set Zeny, Zeny - 100000;
-		delequip .@part;
+		//[BACKPORT-GAP:delequip] delequip .@part;
 //[BACKPORT-BOUNDARY:verus04] 		getitem2 .@item_id,1,1,.@refine,0, .@card[0], .@card[1], .@card[2], .@card[3];
-		close3;
+		//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 	dfault:
 //[BACKPORT-BOUNDARY:verus04] 		mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 		mes "An unknown error has occurred.";
-		close3;
+		//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 	}
 //[BACKPORT-BOUNDARY:verus04] 	end;
 //[BACKPORT-BOUNDARY:verus04] }
@@ -814,7 +814,7 @@
 //[BACKPORT-BOUNDARY:verus04] 			next;
 //[BACKPORT-BOUNDARY:verus04] 			mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 			mes "Oh, haven't you heard the news? Oops, my bad. Please forget I said that.";
-			close3;
+			//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 		}
 //[BACKPORT-BOUNDARY:verus04] 		cutin "dalle03.bmp",2;
 //[BACKPORT-BOUNDARY:verus04] 		mes "[Mass Charleston]";
@@ -879,7 +879,7 @@
 //[BACKPORT-BOUNDARY:verus04] 		next;
 //[BACKPORT-BOUNDARY:verus04] 		mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 		mes "I feel so congested in the OS that I ranted. Perhaps I need to defragment my memory.";
-		close3;
+		//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 	case 2:
 //[BACKPORT-BOUNDARY:verus04] 		mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 		mes "Upgrade Part Plate";
@@ -975,11 +975,11 @@
 //[BACKPORT-BOUNDARY:verus04] 		delitem 6750,15;	// Wrong_Engine
 //[BACKPORT-BOUNDARY:verus04] 		delitem 1549,1;		// Pilebuncker
 //[BACKPORT-BOUNDARY:verus04] 		getitem .@item_id,1;
-		close3;
+		//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 	}
 //[BACKPORT-BOUNDARY:verus04] 	mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 	mes "Not enough materials for the Upgrade.";
-	close3;
+	//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 
 //[BACKPORT-BOUNDARY:verus04] S_Buy:
 //[BACKPORT-BOUNDARY:verus04] 	set .@item_id, getarg(0);
@@ -992,7 +992,7 @@
 //[BACKPORT-BOUNDARY:verus04] 	if (select( "I suggest you reconsider.", "Buy." ) == 1) {
 //[BACKPORT-BOUNDARY:verus04] 		mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 		mes "It's a good buy, but you still need to make your decision carefully.";
-		close3;
+		//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 	}
 	//if (Zeny >= 3999998) {// typo?
 //[BACKPORT-BOUNDARY:verus04] 	if (Zeny >= 3999999) {
@@ -1000,11 +1000,11 @@
 //[BACKPORT-BOUNDARY:verus04] 		mes "You won't regret it! She's a Charleston factory!";
 //[BACKPORT-BOUNDARY:verus04] 		set Zeny, Zeny - 3999999;
 //[BACKPORT-BOUNDARY:verus04] 		getitem .@item_id,1;
-		close3;
+		//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] 	}
 //[BACKPORT-BOUNDARY:verus04] 	mes "[Mass Charleston]";
 //[BACKPORT-BOUNDARY:verus04] 	mes "Good commodity value is not uncommon, please confirm your pocket depth!";
-	close3;
+	//[BACKPORT-GAP:close3] close3;
 //[BACKPORT-BOUNDARY:verus04] }
 //[BACKPORT-BOUNDARY:verus04] 
 //[BACKPORT-BOUNDARY:verus04] 
@@ -1287,9 +1287,9 @@
 //[BACKPORT-BOUNDARY:verus04] 
 //[BACKPORT-BOUNDARY:verus04] 	for (set .@i,0; .@i < .@size; set .@i,.@i + 5 ) {
 //[BACKPORT-BOUNDARY:verus04] 		if (countitem(.@list[.@i]) < 1)
-			set .@menu$, .@menu$ + sprintf( "^aaaaaa%s (Missing)^000000:", getitemname(.@list[.@i]) );
+			//[BACKPORT-GAP:sprintf] .@menu$ += sprintf( "^aaaaaa%s (Missing)^000000:", getitemname(.@list[.@i]) );
 //[BACKPORT-BOUNDARY:verus04] 		else
-			set .@menu$, .@menu$ + sprintf( "%s:", getitemname(.@list[.@i]) );
+			//[BACKPORT-GAP:sprintf] .@menu$ += sprintf( "%s:", getitemname(.@list[.@i]) );
 //[BACKPORT-BOUNDARY:verus04] 	}
 //[BACKPORT-BOUNDARY:verus04] 	mes "[MARS_01]";
 //[BACKPORT-BOUNDARY:verus04] 	mes "" + strcharinfo(0) + ",";
@@ -1414,7 +1414,7 @@
 //[BACKPORT-BOUNDARY:verus04] 		mes "For additional performance equipment^990000 ^000000 upgrade.";	// never displayed
 //[BACKPORT-BOUNDARY:verus04] 
 //[BACKPORT-BOUNDARY:verus04] 	delitem .@item_req, 1;
-	delequip .@part;
+	//[BACKPORT-GAP:delequip] delequip .@part;
 //[BACKPORT-BOUNDARY:verus04] 	getitem2 .@equip_id,1,1,.@equip_refine,0,.@card[0],.@card[1],.@card[2],.@card[3];
 //[BACKPORT-BOUNDARY:verus04] 	close;
 //[BACKPORT-BOUNDARY:verus04] }

@@ -68,7 +68,7 @@
 //[BACKPORT-BOUNDARY:grademk] 	}
 //[BACKPORT-BOUNDARY:grademk] 
 //[BACKPORT-BOUNDARY:grademk] OnInit:
-	setunittitle(getnpcid(0), "<Grade Enhancer>");
+	//[BACKPORT-GAP:getnpcid,setunittitle] setunittitle(getnpcid(0), "<Grade Enhancer>");
 //[BACKPORT-BOUNDARY:grademk] 	end;
 //[BACKPORT-BOUNDARY:grademk] }
 
@@ -124,7 +124,7 @@
 //[BACKPORT-BOUNDARY:paramk] 	}
 //[BACKPORT-BOUNDARY:paramk] 
 //[BACKPORT-BOUNDARY:paramk] OnInit:
-	setunittitle(getnpcid(0), "<Grade Enhancer>");
+	//[BACKPORT-GAP:getnpcid,setunittitle] setunittitle(getnpcid(0), "<Grade Enhancer>");
 //[BACKPORT-BOUNDARY:paramk] 	end;
 //[BACKPORT-BOUNDARY:paramk] }
 

@@ -20,7 +20,7 @@
 //[BACKPORT-UNRESOLVED:mesitemlink,npcshopupdate] prt_in,211,173,3	script	Slot Move Card Sales#slo	4_F_01,{
 //[BACKPORT-UNRESOLVED:mesitemlink,npcshopupdate] 	mes "[Salesman]";
 //[BACKPORT-UNRESOLVED:mesitemlink,npcshopupdate] 	mes "Howdy.";
-	mes "I'm selling " + mesitemlink( 12786 ) + ".";
+	//[BACKPORT-GAP:mesitemlink] mes "I'm selling " + mesitemlink( 12786 ) + ".";
 //[BACKPORT-UNRESOLVED:mesitemlink,npcshopupdate] 	mes "You can ^4d4dffchange the slot position of a character using the card^000000.";
 //[BACKPORT-UNRESOLVED:mesitemlink,npcshopupdate] 	next;
 //[BACKPORT-UNRESOLVED:mesitemlink,npcshopupdate] 	mes "[Salesman]";

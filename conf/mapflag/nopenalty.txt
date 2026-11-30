@@ -251,3 +251,5 @@ ecl_in02	mapflag	nopenalty
 ecl_in03	mapflag	nopenalty
 ecl_in04	mapflag	nopenalty
 ecl_hub01	mapflag	nopenalty
+// eAthena/rAthena flags for the maps back 30.11 (S.)
+itemmall	mapflag	nopenalty

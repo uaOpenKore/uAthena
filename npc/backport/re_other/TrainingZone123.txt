@@ -113,7 +113,7 @@
 // Cleaner
 //[BACKPORT-BOUNDARY:tra_fild01] tra_fild01,142,113,6	script	Cleaning Robot#fild01	EP17_2_OMEGA_CLEANER,{
 //[BACKPORT-BOUNDARY:tra_fild01] OnStart:
-	set .@num, atoi( charat(strnpcinfo(2), 5) );
+	//[BACKPORT-GAP:charat] .@num = atoi( charat(strnpcinfo(2), 5) );
 //[BACKPORT-BOUNDARY:tra_fild01] 
 //[BACKPORT-BOUNDARY:tra_fild01] 	if (.is_moving[.@num])
 //[BACKPORT-BOUNDARY:tra_fild01] 		end;
@@ -152,10 +152,10 @@
 //[BACKPORT-BOUNDARY:tra_fild01] 		set .@y, .@y + 8 * .sens[.@num];
 //[BACKPORT-BOUNDARY:tra_fild01] 		break;
 //[BACKPORT-BOUNDARY:tra_fild01] 	}
-	unitwalk getnpcid(0),.@x,.@y, strnpcinfo(0) + "::OnMoveEnd";
+	//[BACKPORT-GAP:getnpcid] unitwalk getnpcid(0),.@x,.@y, strnpcinfo(0) + "::OnMoveEnd";
 //[BACKPORT-BOUNDARY:tra_fild01] 	end;
 //[BACKPORT-BOUNDARY:tra_fild01] OnMoveEnd:
-	set .@num, atoi( charat(strnpcinfo(2), 5) );
+	//[BACKPORT-GAP:charat] .@num = atoi( charat(strnpcinfo(2), 5) );
 //[BACKPORT-BOUNDARY:tra_fild01] 	set .is_moving[.@num], false;
 //[BACKPORT-BOUNDARY:tra_fild01] 	initnpctimer;
 //[BACKPORT-BOUNDARY:tra_fild01] 	end;
@@ -164,7 +164,7 @@
 //[BACKPORT-BOUNDARY:tra_fild01] 	end;
 //[BACKPORT-BOUNDARY:tra_fild01] 
 //[BACKPORT-BOUNDARY:tra_fild01] OnInit:
-	set .@num, atoi( charat(strnpcinfo(2), 5) );
+	//[BACKPORT-GAP:charat] .@num = atoi( charat(strnpcinfo(2), 5) );
 //[BACKPORT-BOUNDARY:tra_fild01] 	set .sens[.@num], 1;
 //[BACKPORT-BOUNDARY:tra_fild01] 	initnpctimer;
 //[BACKPORT-BOUNDARY:tra_fild01] 	end;
