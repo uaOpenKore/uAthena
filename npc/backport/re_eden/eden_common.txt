@@ -394,49 +394,49 @@ moc_para01,172,28,5	script	Eden's Intern#eden	883,{
 	close;
 }
 
-//[BACKPORT-UNRESOLVED:getnpcid] moc_para01,20,35,5	script	Office Assistant Neede	814,{
-//[BACKPORT-UNRESOLVED:getnpcid] 	mes "[Neede]";
-//[BACKPORT-UNRESOLVED:getnpcid] 	mes "I became a Eden's member several years ago, but it feels like it was yesterday.";
-//[BACKPORT-UNRESOLVED:getnpcid] 	mes "I have been doing lots of work, so I didn't even notice how many years I spent here.";
-//[BACKPORT-UNRESOLVED:getnpcid] 	next;
-//[BACKPORT-UNRESOLVED:getnpcid] 	mes "[Neede]";
-//[BACKPORT-UNRESOLVED:getnpcid] 	mes "It reminds me that it was like a war everyday.";
-//[BACKPORT-UNRESOLVED:getnpcid] 	next;
-//[BACKPORT-UNRESOLVED:getnpcid] 	mes "[Neede]";
-//[BACKPORT-UNRESOLVED:getnpcid] 	mes "The chief of ^3131FFthe restaurant on the right side^000000";
-//[BACKPORT-UNRESOLVED:getnpcid] 	mes "uses too much seasoning every time he cooks, the smell is all over the lobby. We have to open the window regularly because we can't stand the smell!";
-//[BACKPORT-UNRESOLVED:getnpcid] 	next;
-//[BACKPORT-UNRESOLVED:getnpcid] 	mes "[Neede]";
-//[BACKPORT-UNRESOLVED:getnpcid] 	mes "And, do you see the ^3131FFgymnasium^000000 on the cross of ^3131FFthe north side of the lobby^000000? They always shout when they exercise, I can even hear them from here!";
-//[BACKPORT-UNRESOLVED:getnpcid] 	next;
+moc_para01,20,35,5	script	Office Assistant Neede	814,{
+	mes "[Neede]";
+	mes "I became a Eden's member several years ago, but it feels like it was yesterday.";
+	mes "I have been doing lots of work, so I didn't even notice how many years I spent here.";
+	next;
+	mes "[Neede]";
+	mes "It reminds me that it was like a war everyday.";
+	next;
+	mes "[Neede]";
+	mes "The chief of ^3131FFthe restaurant on the right side^000000";
+	mes "uses too much seasoning every time he cooks, the smell is all over the lobby. We have to open the window regularly because we can't stand the smell!";
+	next;
+	mes "[Neede]";
+	mes "And, do you see the ^3131FFgymnasium^000000 on the cross of ^3131FFthe north side of the lobby^000000? They always shout when they exercise, I can even hear them from here!";
+	next;
 	//[BACKPORT-GAP:ET_ANGER] emotion ET_ANGER;
-//[BACKPORT-UNRESOLVED:getnpcid] 	mes "[Neede]";
-//[BACKPORT-UNRESOLVED:getnpcid] 	mes "Besides, the weird girl from ^3131FFthe second floor^000000 is crying all the time. Her cries drive me crazy.";
-//[BACKPORT-UNRESOLVED:getnpcid] 	next;
-//[BACKPORT-UNRESOLVED:getnpcid] 	mes "[Neede]";
-//[BACKPORT-UNRESOLVED:getnpcid] 	mes "Ah, that weird girl is actually our boss...";
-//[BACKPORT-UNRESOLVED:getnpcid] 	next;
-//[BACKPORT-UNRESOLVED:getnpcid] 	mes "[Neede]";
-//[BACKPORT-UNRESOLVED:getnpcid] 	mes "I don't know what she has been up to. But she cries and shouts all the time. Oh, sometimes I hear 'Bang!', loud booming sounds... I don't know where it came from.";
-//[BACKPORT-UNRESOLVED:getnpcid] 	next;
+	mes "[Neede]";
+	mes "Besides, the weird girl from ^3131FFthe second floor^000000 is crying all the time. Her cries drive me crazy.";
+	next;
+	mes "[Neede]";
+	mes "Ah, that weird girl is actually our boss...";
+	next;
+	mes "[Neede]";
+	mes "I don't know what she has been up to. But she cries and shouts all the time. Oh, sometimes I hear 'Bang!', loud booming sounds... I don't know where it came from.";
+	next;
 	//[BACKPORT-GAP:ET_HUK] emotion ET_HUK;
-//[BACKPORT-UNRESOLVED:getnpcid] 	mes "[Neede]";
-//[BACKPORT-UNRESOLVED:getnpcid] 	mes "Wait!";
-//[BACKPORT-UNRESOLVED:getnpcid] 	mes "Shh! It is a secret, you can't tell anybody!";
-//[BACKPORT-UNRESOLVED:getnpcid] 	next;
-//[BACKPORT-UNRESOLVED:getnpcid] 	mes "[Neede]";
+	mes "[Neede]";
+	mes "Wait!";
+	mes "Shh! It is a secret, you can't tell anybody!";
+	next;
+	mes "[Neede]";
 	//[BACKPORT-GAP:ET_OHNO] emotion ET_OHNO;
-//[BACKPORT-UNRESOLVED:getnpcid] 	mes "I don't trust Evenor. She never shows her feelings... she's going to snitch on me to my boss.";
-//[BACKPORT-UNRESOLVED:getnpcid] 	next;
+	mes "I don't trust Evenor. She never shows her feelings... she's going to snitch on me to my boss.";
+	next;
 	//[BACKPORT-GAP:getnpcid,ET_HNG] emotion ET_HNG, getnpcid(0, "Secretary Lime Evenor");
-//[BACKPORT-UNRESOLVED:getnpcid] 	mes "[Lime Evenor]";
-//[BACKPORT-UNRESOLVED:getnpcid] 	mes "I am not that kind of girl.";
-//[BACKPORT-UNRESOLVED:getnpcid] 	next;
+	mes "[Lime Evenor]";
+	mes "I am not that kind of girl.";
+	next;
 	//[BACKPORT-GAP:ET_KEK] emotion ET_KEK;
-//[BACKPORT-UNRESOLVED:getnpcid] 	mes "[Neede]";
-//[BACKPORT-UNRESOLVED:getnpcid] 	mes "Huh? Did you hear that? Gosh~!";
-//[BACKPORT-UNRESOLVED:getnpcid] 	close;
-//[BACKPORT-UNRESOLVED:getnpcid] }
+	mes "[Neede]";
+	mes "Huh? Did you hear that? Gosh~!";
+	close;
+}
 
 function	script	F_HasEdenGroupMark	{
 	return (countitem(6219) > 0 || countitem(22508) > 0);

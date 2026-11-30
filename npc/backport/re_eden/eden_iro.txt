@@ -24,214 +24,214 @@
 
 // Acolyte Warper (part of other/acolyte_warp.txt)
 //============================================================
-//[BACKPORT-UNRESOLVED:is_function] moc_para01,14,32,5	script	Aperture#acolytewarp	90,{
-//[BACKPORT-UNRESOLVED:is_function] 	mes "[Aperture]";
-//[BACKPORT-UNRESOLVED:is_function] 	mes "Hello there, adventurer.";
-//[BACKPORT-UNRESOLVED:is_function] 	mes "I've been studying magic from all over Midgard to upgrade what I believe to be one of the greatest skills available to the acolyte class.";
-//[BACKPORT-UNRESOLVED:is_function] 	next;
-//[BACKPORT-UNRESOLVED:is_function] 
-	//[BACKPORT-GAP:is_function] if (is_function("VIP_iRO_Acolyte"))
-//[BACKPORT-UNRESOLVED:is_function] 		callfunc "VIP_iRO_Acolyte","[Aperture]","Prontera";
-//[BACKPORT-UNRESOLVED:is_function] 
-//[BACKPORT-UNRESOLVED:is_function] 	mes "[Aperture]";
-//[BACKPORT-UNRESOLVED:is_function] 	mes "I am the one and only Acolyte that has attained the Level 10 Warp Portal skill!";
-	//[BACKPORT-GAP:ET_THINK] emotion ET_THINK, playerattached();
-//[BACKPORT-UNRESOLVED:is_function] 	next;
-//[BACKPORT-UNRESOLVED:is_function] 	mes "[Aperture]";
-//[BACKPORT-UNRESOLVED:is_function] 	mes "That's right! And...";
-//[BACKPORT-UNRESOLVED:is_function] 	mes "I promise you that I don't forget locations that I have already memorized.";
-//[BACKPORT-UNRESOLVED:is_function] 	mes "One day I will level up my skills to warp to wherever I please~";
-//[BACKPORT-UNRESOLVED:is_function] 	next;
-//[BACKPORT-UNRESOLVED:is_function] 	mes "[Aperture]";
-//[BACKPORT-UNRESOLVED:is_function] 	mes "I am willing to warp you to the many locations that I have memorized for a small fee.";
-//[BACKPORT-UNRESOLVED:is_function] 	mes "Would you like to use this service?";
-//[BACKPORT-UNRESOLVED:is_function] 	next;
-//[BACKPORT-UNRESOLVED:is_function] 	switch(select("Yes:No")) {
-//[BACKPORT-UNRESOLVED:is_function] 	case 1:
-//[BACKPORT-UNRESOLVED:is_function] 		mes "[Aperture]";
-//[BACKPORT-UNRESOLVED:is_function] 		mes "Where would you like to go to?";
-//[BACKPORT-UNRESOLVED:is_function] 		mes "I wish you goodluck on your journey.";
-//[BACKPORT-UNRESOLVED:is_function] 		next;
-//[BACKPORT-UNRESOLVED:is_function] 
-//[BACKPORT-UNRESOLVED:is_function] 		setarray .@towns$[0], "Prontera", "Izlude", "Geffen", "Payon", "Morocc", "Alberta", "Al De Baran", "Comodo", "Umbala", "Juno", "Einbroch", "Lighthalzen", "Hugel", "Rachel";
-//[BACKPORT-UNRESOLVED:is_function] 		setarray .@cost[0],          600,      600,     1200,    1200,     1200,      1800,          2200,     2200,     2200,   1800,       2200,          2200,    2200,     2200;
-//[BACKPORT-UNRESOLVED:is_function] 
-//[BACKPORT-UNRESOLVED:is_function] 		set .@size, getarraysize(.@towns$);
-//[BACKPORT-UNRESOLVED:is_function] 		for(set .@i,0; .@i<.@size; set .@i,.@i+1)
-//[BACKPORT-UNRESOLVED:is_function] 			set .@menu$, .@menu$+.@towns$[.@i]+" -> "+.@cost[.@i]+"z:";
-//[BACKPORT-UNRESOLVED:is_function] 		set .@i, select(.@menu$+"Cancel")-1;
-//[BACKPORT-UNRESOLVED:is_function] 		if (.@i == .@size) {
-//[BACKPORT-UNRESOLVED:is_function] 			mes "[Aperture]";
-//[BACKPORT-UNRESOLVED:is_function] 			mes "Come back when you need a warp.";
-//[BACKPORT-UNRESOLVED:is_function] 			close;
-//[BACKPORT-UNRESOLVED:is_function] 		}
-//[BACKPORT-UNRESOLVED:is_function] 		if (Zeny < .@cost[.@i]) {
-//[BACKPORT-UNRESOLVED:is_function] 			mes "[Aperture]";
-//[BACKPORT-UNRESOLVED:is_function] 			mes "I'm sorry, but you don't have";
-//[BACKPORT-UNRESOLVED:is_function] 			mes "enough zeny for the Teleport";
-//[BACKPORT-UNRESOLVED:is_function] 			mes "Service. The fee to teleport";
-//[BACKPORT-UNRESOLVED:is_function] 			mes "to "+.@towns$[.@i]+" is "+.@cost[.@i]+" zeny.";
-//[BACKPORT-UNRESOLVED:is_function] 			close;
-//[BACKPORT-UNRESOLVED:is_function] 		}
-//[BACKPORT-UNRESOLVED:is_function] 		specialeffect2 EF_READYPORTAL;
-//[BACKPORT-UNRESOLVED:is_function] 		specialeffect2 EF_TELEPORTATION;
-//[BACKPORT-UNRESOLVED:is_function] 		specialeffect2 EF_PORTAL;
-//[BACKPORT-UNRESOLVED:is_function] 		next;
-//[BACKPORT-UNRESOLVED:is_function] 		set Zeny, Zeny - .@cost[.@i];
-//[BACKPORT-UNRESOLVED:is_function] 		switch(.@i) {
-//[BACKPORT-UNRESOLVED:is_function] 			case 0: warp "prontera",116,72; break;
-//[BACKPORT-UNRESOLVED:is_function] 			case 1: warp "izlude",128,98; break;
-//[BACKPORT-UNRESOLVED:is_function] 			case 2: warp "geffen",120,39; break;
-//[BACKPORT-UNRESOLVED:is_function] 			case 3: warp "payon",161,58; break;
-//[BACKPORT-UNRESOLVED:is_function] 			case 4: warp "morocc",156,46; break;
-//[BACKPORT-UNRESOLVED:is_function] 			case 5: warp "alberta",117,56; break;
-//[BACKPORT-UNRESOLVED:is_function] 			case 6: warp "aldebaran",168,112; break;
-//[BACKPORT-UNRESOLVED:is_function] 			case 7: warp "comodo",209,143; break;
-//[BACKPORT-UNRESOLVED:is_function] 			case 8: warp "umbala",100,154; break;
-//[BACKPORT-UNRESOLVED:is_function] 			case 9: warp "yuno",158,125; break;
-//[BACKPORT-UNRESOLVED:is_function] 			case 10: warp "einbroch",67,195; break;
-//[BACKPORT-UNRESOLVED:is_function] 			case 11: warp "lighthalzen",159,90; break;
-//[BACKPORT-UNRESOLVED:is_function] 			case 12: warp "hugel",98,150; break;
-//[BACKPORT-UNRESOLVED:is_function] 			case 13: warp "rachel",119,135; break;
-//[BACKPORT-UNRESOLVED:is_function] 		}
-//[BACKPORT-UNRESOLVED:is_function] 		close;
-//[BACKPORT-UNRESOLVED:is_function] 	case 2:
-//[BACKPORT-UNRESOLVED:is_function] 		mes "[Aperture]";
-//[BACKPORT-UNRESOLVED:is_function] 		mes "Come back when you need a warp.";
-//[BACKPORT-UNRESOLVED:is_function] 		close;
-//[BACKPORT-UNRESOLVED:is_function] 	}
-//[BACKPORT-UNRESOLVED:is_function] }
+moc_para01,14,32,5	script	Aperture#acolytewarp	90,{
+	mes "[Aperture]";
+	mes "Hello there, adventurer.";
+	mes "I've been studying magic from all over Midgard to upgrade what I believe to be one of the greatest skills available to the acolyte class.";
+	next;
 
-//[BACKPORT-UNRESOLVED:vip_status] function	script	VIP_iRO_Acolyte	{
-//[BACKPORT-UNRESOLVED:vip_status] 	if (!vip_status(VIP_STATUS_ACTIVE)) {
-//[BACKPORT-UNRESOLVED:vip_status] 		mes getarg(0);
-//[BACKPORT-UNRESOLVED:vip_status] 		mes "But, my full powers are only available to those who have are VIPs.";
-//[BACKPORT-UNRESOLVED:vip_status] 		mes "I can still offer you a warp to "+getarg(1)+" though.";
-//[BACKPORT-UNRESOLVED:vip_status] 		next;
-//[BACKPORT-UNRESOLVED:vip_status] 		switch(select(getarg(0)+" -> 1800z:Cancel")) {
-//[BACKPORT-UNRESOLVED:vip_status] 		case 1:
-//[BACKPORT-UNRESOLVED:vip_status] 			if (Zeny < 1800) {
-//[BACKPORT-UNRESOLVED:vip_status] 				mes getarg(0);
-//[BACKPORT-UNRESOLVED:vip_status] 				mes "I'm sorry, but you don't have";
-//[BACKPORT-UNRESOLVED:vip_status] 				mes "enough zeny for the Teleport";
-//[BACKPORT-UNRESOLVED:vip_status] 				mes "Service. The fee to teleport";
-//[BACKPORT-UNRESOLVED:vip_status] 				mes "to "+getarg(1)+" is 1,800 zeny.";
-//[BACKPORT-UNRESOLVED:vip_status] 				close;
-//[BACKPORT-UNRESOLVED:vip_status] 			}
-//[BACKPORT-UNRESOLVED:vip_status] 			specialeffect2 EF_READYPORTAL;
-//[BACKPORT-UNRESOLVED:vip_status] 			specialeffect2 EF_TELEPORTATION;
-//[BACKPORT-UNRESOLVED:vip_status] 			specialeffect2 EF_PORTAL;
-//[BACKPORT-UNRESOLVED:vip_status] 			next;
-//[BACKPORT-UNRESOLVED:vip_status] 			set Zeny, Zeny - 1800;
-//[BACKPORT-UNRESOLVED:vip_status] 			if (getarg(1) == "Juno")
-//[BACKPORT-UNRESOLVED:vip_status] 				warp "yuno",158,125;
-//[BACKPORT-UNRESOLVED:vip_status] 			else
-//[BACKPORT-UNRESOLVED:vip_status] 				warp "prontera",116,72;
-//[BACKPORT-UNRESOLVED:vip_status] 			close;
-//[BACKPORT-UNRESOLVED:vip_status] 		case 2:
-//[BACKPORT-UNRESOLVED:vip_status] 			close;
-//[BACKPORT-UNRESOLVED:vip_status] 		}
-//[BACKPORT-UNRESOLVED:vip_status] 	}
-//[BACKPORT-UNRESOLVED:vip_status] 	return;
-//[BACKPORT-UNRESOLVED:vip_status] }
+	if (is_function("VIP_iRO_Acolyte"))
+		callfunc "VIP_iRO_Acolyte","[Aperture]","Prontera";
+
+	mes "[Aperture]";
+	mes "I am the one and only Acolyte that has attained the Level 10 Warp Portal skill!";
+	//[BACKPORT-GAP:ET_THINK] emotion ET_THINK, playerattached();
+	next;
+	mes "[Aperture]";
+	mes "That's right! And...";
+	mes "I promise you that I don't forget locations that I have already memorized.";
+	mes "One day I will level up my skills to warp to wherever I please~";
+	next;
+	mes "[Aperture]";
+	mes "I am willing to warp you to the many locations that I have memorized for a small fee.";
+	mes "Would you like to use this service?";
+	next;
+	switch(select("Yes:No")) {
+	case 1:
+		mes "[Aperture]";
+		mes "Where would you like to go to?";
+		mes "I wish you goodluck on your journey.";
+		next;
+
+		setarray .@towns$[0], "Prontera", "Izlude", "Geffen", "Payon", "Morocc", "Alberta", "Al De Baran", "Comodo", "Umbala", "Juno", "Einbroch", "Lighthalzen", "Hugel", "Rachel";
+		setarray .@cost[0],          600,      600,     1200,    1200,     1200,      1800,          2200,     2200,     2200,   1800,       2200,          2200,    2200,     2200;
+
+		set .@size, getarraysize(.@towns$);
+		for(set .@i,0; .@i<.@size; set .@i,.@i+1)
+			set .@menu$, .@menu$+.@towns$[.@i]+" -> "+.@cost[.@i]+"z:";
+		set .@i, select(.@menu$+"Cancel")-1;
+		if (.@i == .@size) {
+			mes "[Aperture]";
+			mes "Come back when you need a warp.";
+			close;
+		}
+		if (Zeny < .@cost[.@i]) {
+			mes "[Aperture]";
+			mes "I'm sorry, but you don't have";
+			mes "enough zeny for the Teleport";
+			mes "Service. The fee to teleport";
+			mes "to "+.@towns$[.@i]+" is "+.@cost[.@i]+" zeny.";
+			close;
+		}
+		specialeffect2 EF_READYPORTAL;
+		specialeffect2 EF_TELEPORTATION;
+		specialeffect2 EF_PORTAL;
+		next;
+		set Zeny, Zeny - .@cost[.@i];
+		switch(.@i) {
+			case 0: warp "prontera",116,72; break;
+			case 1: warp "izlude",128,98; break;
+			case 2: warp "geffen",120,39; break;
+			case 3: warp "payon",161,58; break;
+			case 4: warp "morocc",156,46; break;
+			case 5: warp "alberta",117,56; break;
+			case 6: warp "aldebaran",168,112; break;
+			case 7: warp "comodo",209,143; break;
+			case 8: warp "umbala",100,154; break;
+			case 9: warp "yuno",158,125; break;
+			case 10: warp "einbroch",67,195; break;
+			case 11: warp "lighthalzen",159,90; break;
+			case 12: warp "hugel",98,150; break;
+			case 13: warp "rachel",119,135; break;
+		}
+		close;
+	case 2:
+		mes "[Aperture]";
+		mes "Come back when you need a warp.";
+		close;
+	}
+}
+
+function	script	VIP_iRO_Acolyte	{
+	if (!vip_status(VIP_STATUS_ACTIVE)) {
+		mes getarg(0);
+		mes "But, my full powers are only available to those who have are VIPs.";
+		mes "I can still offer you a warp to "+getarg(1)+" though.";
+		next;
+		switch(select(getarg(0)+" -> 1800z:Cancel")) {
+		case 1:
+			if (Zeny < 1800) {
+				mes getarg(0);
+				mes "I'm sorry, but you don't have";
+				mes "enough zeny for the Teleport";
+				mes "Service. The fee to teleport";
+				mes "to "+getarg(1)+" is 1,800 zeny.";
+				close;
+			}
+			specialeffect2 EF_READYPORTAL;
+			specialeffect2 EF_TELEPORTATION;
+			specialeffect2 EF_PORTAL;
+			next;
+			set Zeny, Zeny - 1800;
+			if (getarg(1) == "Juno")
+				warp "yuno",158,125;
+			else
+				warp "prontera",116,72;
+			close;
+		case 2:
+			close;
+		}
+	}
+	return;
+}
 
 
 // Primo d'Buffer, VIP stat bonuses
 //============================================================
-//[BACKPORT-UNRESOLVED:vip_status] moc_para01,26,15,3	script	Primo d'Buffer	790,{
-//[BACKPORT-UNRESOLVED:vip_status] 	mes "[Primo d'Buffer]";
-//[BACKPORT-UNRESOLVED:vip_status] 	mes "Hello adventurer, you look like you are itching to get out there and save the world!";
-//[BACKPORT-UNRESOLVED:vip_status] 	if (!vip_status(VIP_STATUS_ACTIVE)) {
-//[BACKPORT-UNRESOLVED:vip_status] 		mes "I can also tell that you haven't been blessed with '^6666ffVIP Status^000000'.";
-//[BACKPORT-UNRESOLVED:vip_status] 		next;
-//[BACKPORT-UNRESOLVED:vip_status] 		mes "[Primo d'Buffer]";
-//[BACKPORT-UNRESOLVED:vip_status] 		mes "My orders are to help out any Adventurer marked as VIP with special Buffs!";
-//[BACKPORT-UNRESOLVED:vip_status] 		mes "Currently I will give you ^ff0000+7 to all of your Stats for 30 minutes^000000 if you are VIP.";
-//[BACKPORT-UNRESOLVED:vip_status] 		next;
-//[BACKPORT-UNRESOLVED:vip_status] 		mes "[Primo d'Buffer]";
-//[BACKPORT-UNRESOLVED:vip_status] 		mes "If you would like to be VIP, you can use WarpPortal to ^FF8C42Power-UP^000000 your game account with VIP Status. Of course there are many other advantages to being VIP, like higher EXP and Drop Rates, more Storage, and special buff NPCs like me!";
-//[BACKPORT-UNRESOLVED:vip_status] 		mes "Happy Journeys!";
-//[BACKPORT-UNRESOLVED:vip_status] 		close;
-//[BACKPORT-UNRESOLVED:vip_status] 	}
-//[BACKPORT-UNRESOLVED:vip_status] 	mes "I can also tell that you have been blessed with '^007FFFVIP Status^000000'.";
-//[BACKPORT-UNRESOLVED:vip_status] 	next;
-//[BACKPORT-UNRESOLVED:vip_status] 	mes "[Primo d'Buffer]";
-//[BACKPORT-UNRESOLVED:vip_status] 	mes "That is awesome!";
-//[BACKPORT-UNRESOLVED:vip_status] 	mes "Here is +7 to all your stats for 30 minutes to help you on your journey. Just come back when you need to refill your stats!";
-//[BACKPORT-UNRESOLVED:vip_status] 	close2;
-//[BACKPORT-UNRESOLVED:vip_status] 	sc_start SC_FOOD_STR_CASH,1200000,7;
-//[BACKPORT-UNRESOLVED:vip_status] 	sc_start SC_FOOD_AGI_CASH,1200000,7;
-//[BACKPORT-UNRESOLVED:vip_status] 	sc_start SC_FOOD_VIT_CASH,1200000,7;
-//[BACKPORT-UNRESOLVED:vip_status] 	sc_start SC_FOOD_DEX_CASH,1200000,7;
-//[BACKPORT-UNRESOLVED:vip_status] 	sc_start SC_FOOD_INT_CASH,1200000,7;
-//[BACKPORT-UNRESOLVED:vip_status] 	sc_start SC_FOOD_LUK_CASH,1200000,7;
-//[BACKPORT-UNRESOLVED:vip_status] 	end;
-//[BACKPORT-UNRESOLVED:vip_status] }
+moc_para01,26,15,3	script	Primo d'Buffer	790,{
+	mes "[Primo d'Buffer]";
+	mes "Hello adventurer, you look like you are itching to get out there and save the world!";
+	if (!vip_status(VIP_STATUS_ACTIVE)) {
+		mes "I can also tell that you haven't been blessed with '^6666ffVIP Status^000000'.";
+		next;
+		mes "[Primo d'Buffer]";
+		mes "My orders are to help out any Adventurer marked as VIP with special Buffs!";
+		mes "Currently I will give you ^ff0000+7 to all of your Stats for 30 minutes^000000 if you are VIP.";
+		next;
+		mes "[Primo d'Buffer]";
+		mes "If you would like to be VIP, you can use WarpPortal to ^FF8C42Power-UP^000000 your game account with VIP Status. Of course there are many other advantages to being VIP, like higher EXP and Drop Rates, more Storage, and special buff NPCs like me!";
+		mes "Happy Journeys!";
+		close;
+	}
+	mes "I can also tell that you have been blessed with '^007FFFVIP Status^000000'.";
+	next;
+	mes "[Primo d'Buffer]";
+	mes "That is awesome!";
+	mes "Here is +7 to all your stats for 30 minutes to help you on your journey. Just come back when you need to refill your stats!";
+	close2;
+	sc_start SC_FOOD_STR_CASH,1200000,7;
+	sc_start SC_FOOD_AGI_CASH,1200000,7;
+	sc_start SC_FOOD_VIT_CASH,1200000,7;
+	sc_start SC_FOOD_DEX_CASH,1200000,7;
+	sc_start SC_FOOD_INT_CASH,1200000,7;
+	sc_start SC_FOOD_LUK_CASH,1200000,7;
+	end;
+}
 
 // Clearchus, VIP mercenary rentals
 //============================================================
-//[BACKPORT-UNRESOLVED:vip_status] moc_para01,53,30,3	script	Clearchus	470,{
-//[BACKPORT-UNRESOLVED:vip_status] 	if (checkquest(62238,PLAYTIME) > -1 && checkquest(62238,PLAYTIME) < 2) {
-//[BACKPORT-UNRESOLVED:vip_status] 		mes "You must wait for the timer to finish before you can hire a new mercenary.";
-//[BACKPORT-UNRESOLVED:vip_status] 		close;	
-//[BACKPORT-UNRESOLVED:vip_status] 	}
-//[BACKPORT-UNRESOLVED:vip_status] 	mes "[Clearchus]";
-//[BACKPORT-UNRESOLVED:vip_status] 	mes "Greetings young adventurer! I represent the Midgardian Mercenary Mission.";
-//[BACKPORT-UNRESOLVED:vip_status] 	next;
-//[BACKPORT-UNRESOLVED:vip_status] 	mes "[Clearchus]";
-//[BACKPORT-UNRESOLVED:vip_status] 	mes "We provide training to aspiring mercenaries by pairing them with adventurers such as yourself.";
-//[BACKPORT-UNRESOLVED:vip_status] 	next;
-//[BACKPORT-UNRESOLVED:vip_status] 	mes "[Clearchus]";
-//[BACKPORT-UNRESOLVED:vip_status] 	mes "Our organization is 10,000 strong! Now let me see if you are registered for this service.";
-//[BACKPORT-UNRESOLVED:vip_status] 	next;
-//[BACKPORT-UNRESOLVED:vip_status] 	if (!vip_status(VIP_STATUS_ACTIVE)) {
-//[BACKPORT-UNRESOLVED:vip_status] 		mes "[Clearchus]";
-//[BACKPORT-UNRESOLVED:vip_status] 		mes "Unfortunately it appears that you are not VIP, please get VIP so that you can use this service. You can get a temporary VIP access by talking to Gramps at the Eden Group Headquarters.";
-//[BACKPORT-UNRESOLVED:vip_status] 		next;
-//[BACKPORT-UNRESOLVED:vip_status] 		mes "[Clearchus]";
-//[BACKPORT-UNRESOLVED:vip_status] 		mes "Vip is a very useful tool for adventurers to have, giving access to extra Kafra Services, discounted warps, exclusive content, and use of Primo d'Buffer. If an adventurer has full vip they even get an Exp, Drops, and storage boost!";
-//[BACKPORT-UNRESOLVED:vip_status] 		close;
-//[BACKPORT-UNRESOLVED:vip_status] 	}
-//[BACKPORT-UNRESOLVED:vip_status] 	mes "[Clearchus]";
-//[BACKPORT-UNRESOLVED:vip_status] 	mes "Your name is on the list.";
-//[BACKPORT-UNRESOLVED:vip_status] 	next;
-//[BACKPORT-UNRESOLVED:vip_status] 	mes "[Clearchus]";
-//[BACKPORT-UNRESOLVED:vip_status] 	mes "What kind of skill set are you looking for in a mercenary?";
-//[BACKPORT-UNRESOLVED:vip_status] 	next;
-//[BACKPORT-UNRESOLVED:vip_status] 
-//[BACKPORT-UNRESOLVED:vip_status] 	switch(select("Swordsman:Archer:Lancer")) {
-//[BACKPORT-UNRESOLVED:vip_status] 	case 1:
-//[BACKPORT-UNRESOLVED:vip_status] 		set .@base_id,12163; //SwordMercenary_Scroll
-//[BACKPORT-UNRESOLVED:vip_status] 		break;
-//[BACKPORT-UNRESOLVED:vip_status] 	case 2:
-//[BACKPORT-UNRESOLVED:vip_status] 		set .@base_id,12153; //Bow_Mercenary_Scroll
-//[BACKPORT-UNRESOLVED:vip_status] 		break;
-//[BACKPORT-UNRESOLVED:vip_status] 	case 3:
-//[BACKPORT-UNRESOLVED:vip_status] 		set .@base_id,12173; //SpearMercenary_Scroll
-//[BACKPORT-UNRESOLVED:vip_status] 		break;
-//[BACKPORT-UNRESOLVED:vip_status] 	}
-//[BACKPORT-UNRESOLVED:vip_status] 	     if (BaseLevel < 11) set .@i,0;
-//[BACKPORT-UNRESOLVED:vip_status] 	else if (BaseLevel < 21) set .@i,1;
-//[BACKPORT-UNRESOLVED:vip_status] 	else if (BaseLevel < 31) set .@i,2;
-//[BACKPORT-UNRESOLVED:vip_status] 	else if (BaseLevel < 41) set .@i,3;
-//[BACKPORT-UNRESOLVED:vip_status] 	else if (BaseLevel < 51) set .@i,4;
-//[BACKPORT-UNRESOLVED:vip_status] 	else if (BaseLevel < 61) set .@i,5;
-//[BACKPORT-UNRESOLVED:vip_status] 	else if (BaseLevel < 71) set .@i,6;
-//[BACKPORT-UNRESOLVED:vip_status] 	else if (BaseLevel < 81) set .@i,7;
-//[BACKPORT-UNRESOLVED:vip_status] 	else if (BaseLevel < 91) set .@i,8;
-//[BACKPORT-UNRESOLVED:vip_status] 	else set .@i,9;
-//[BACKPORT-UNRESOLVED:vip_status] 
-//[BACKPORT-UNRESOLVED:vip_status] 	mes "[Clearchus]";
-//[BACKPORT-UNRESOLVED:vip_status] 	mes "I have just the mercenary in mind!";
-//[BACKPORT-UNRESOLVED:vip_status] 	next;
-//[BACKPORT-UNRESOLVED:vip_status] 	mes "[Clearchus]";
-//[BACKPORT-UNRESOLVED:vip_status] 	mes "Have fun now, ya hear?";
-//[BACKPORT-UNRESOLVED:vip_status] 	getitem .@base_id + .@i,1;
-//[BACKPORT-UNRESOLVED:vip_status] 	if (0 > 0)
-//[BACKPORT-UNRESOLVED:vip_status] 		erasequest 62238;
-//[BACKPORT-UNRESOLVED:vip_status] 	setquest 62238;
-//[BACKPORT-UNRESOLVED:vip_status] 	close;
-//[BACKPORT-UNRESOLVED:vip_status] }
+moc_para01,53,30,3	script	Clearchus	470,{
+	if (checkquest(62238,PLAYTIME) > -1 && checkquest(62238,PLAYTIME) < 2) {
+		mes "You must wait for the timer to finish before you can hire a new mercenary.";
+		close;	
+	}
+	mes "[Clearchus]";
+	mes "Greetings young adventurer! I represent the Midgardian Mercenary Mission.";
+	next;
+	mes "[Clearchus]";
+	mes "We provide training to aspiring mercenaries by pairing them with adventurers such as yourself.";
+	next;
+	mes "[Clearchus]";
+	mes "Our organization is 10,000 strong! Now let me see if you are registered for this service.";
+	next;
+	if (!vip_status(VIP_STATUS_ACTIVE)) {
+		mes "[Clearchus]";
+		mes "Unfortunately it appears that you are not VIP, please get VIP so that you can use this service. You can get a temporary VIP access by talking to Gramps at the Eden Group Headquarters.";
+		next;
+		mes "[Clearchus]";
+		mes "Vip is a very useful tool for adventurers to have, giving access to extra Kafra Services, discounted warps, exclusive content, and use of Primo d'Buffer. If an adventurer has full vip they even get an Exp, Drops, and storage boost!";
+		close;
+	}
+	mes "[Clearchus]";
+	mes "Your name is on the list.";
+	next;
+	mes "[Clearchus]";
+	mes "What kind of skill set are you looking for in a mercenary?";
+	next;
+
+	switch(select("Swordsman:Archer:Lancer")) {
+	case 1:
+		set .@base_id,12163; //SwordMercenary_Scroll
+		break;
+	case 2:
+		set .@base_id,12153; //Bow_Mercenary_Scroll
+		break;
+	case 3:
+		set .@base_id,12173; //SpearMercenary_Scroll
+		break;
+	}
+	     if (BaseLevel < 11) set .@i,0;
+	else if (BaseLevel < 21) set .@i,1;
+	else if (BaseLevel < 31) set .@i,2;
+	else if (BaseLevel < 41) set .@i,3;
+	else if (BaseLevel < 51) set .@i,4;
+	else if (BaseLevel < 61) set .@i,5;
+	else if (BaseLevel < 71) set .@i,6;
+	else if (BaseLevel < 81) set .@i,7;
+	else if (BaseLevel < 91) set .@i,8;
+	else set .@i,9;
+
+	mes "[Clearchus]";
+	mes "I have just the mercenary in mind!";
+	next;
+	mes "[Clearchus]";
+	mes "Have fun now, ya hear?";
+	getitem .@base_id + .@i,1;
+	if (0 > 0)
+		erasequest 62238;
+	setquest 62238;
+	close;
+}
 
 // Carrot & Red Potion Traders
 //============================================================
@@ -603,7 +603,7 @@ L_Exchange:
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 			"5 EMB for 20 Blue Herbs",
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 			"Token of Siegfried",
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 			"Nothing Now";
-		//[BACKPORT-GAP:implode] .@menu$ = implode( .@menu_list$, ":" );
+		set .@menu$, implode( .@menu_list$, ":" );
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 		while(1) {
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 			mes "[Merry Badger]";
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 			mes "Sure thing, I have several options currently for your Badges!";
@@ -861,7 +861,7 @@ L_Exchange:
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 			close;
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 		}
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 		delitem 6495,25;
-		//[BACKPORT-GAP:vip_status] if (vip_status(VIP_STATUS_ACTIVE))
+		if (vip_status(VIP_STATUS_ACTIVE))
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 			getitem 17570,1;// Sky Fortress Ticket 3 Hour Box
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 		else
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 			getitem 17569,1;// Sky Fortress Ticket 1 Hour Box
@@ -922,7 +922,7 @@ L_Exchange:
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 		return;
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 	}
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 	mes "[Merry Badger]";
-	//[BACKPORT-GAP:sprintf] mes sprintf("Ok, I can give you ^ff0000%s^000000 for ^0066CC%d of your Eden Merit Badge(s)^000000.",
+	mes sprintf("Ok, I can give you ^ff0000%s^000000 for ^0066CC%d of your Eden Merit Badge(s)^000000.",
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 				callfunc("F_InsertPlural",getarg(2),getitemname(getarg(1))), getarg(0));
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 	mes "Do you want to?";
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 	next;
@@ -1297,7 +1297,7 @@ L_Exchange:
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 		specialeffect2 EF_REPAIRWEAPON;
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 		mes "[Dark Luhir]";
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 		mes "Giving ability to item's ^990000" + .@slot + " socket^000000.";
-		//[BACKPORT-GAP:delequip] delequip EQI_GARMENT;
+		delequip EQI_GARMENT;
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 		getitem2 2589,1,1, .@refine,0, .@card[0], .@card[1], .@card[2], .@card[3];
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 		close;
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 	case 3:
@@ -1319,7 +1319,7 @@ L_Exchange:
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 			mes "[Dark Luhir]";
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 			specialeffect2 EF_REPAIRWEAPON;
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 			mes "Reseting item stats.";
-			//[BACKPORT-GAP:delequip] delequip EQI_GARMENT;
+			delequip EQI_GARMENT;
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 			set Zeny, Zeny - 1000000;
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 			getitem2 2589,1,1, .@refine,0, .@card[0],0,0,0;// Fallen_Angel_Wing
 //[BACKPORT-UNRESOLVED:consumeitem,delequip,implode,mail,openmail,sprintf,vip_status] 		}

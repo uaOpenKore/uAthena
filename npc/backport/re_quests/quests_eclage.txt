@@ -5997,7 +5997,7 @@ ecl_in04,80,112,3	script	Messy Bookshelves#eclage	HIDDEN_NPC,{
 
 ecl_in04,78,111,3	script	Damaged book#eclage	HIDDEN_NPC,{
 	if (ep14_2_detect != 4) end;
-	callfunc "CheckBurglary", 9252,9253;
+	callfunc("CheckBurglary",9252,9253);
 	if (checkquest(9254) == -1) {
 		mes "["+ strcharinfo(0) +"]";
 		mes "The book is substantially damaged.";
@@ -6065,7 +6065,7 @@ ecl_in04,78,111,3	script	Damaged book#eclage	HIDDEN_NPC,{
 
 ecl_in04,83,111,3	script	Soda can container#ecl	HIDDEN_NPC,{
 	if (ep14_2_detect != 4) end;
-	callfunc "CheckBurglary", 9252,9254;
+	callfunc("CheckBurglary",9252,9254);
 	mes "["+ strcharinfo(0) +"]";
 	if (checkquest(9255) == -1) {
 		mes "This container for soda";
@@ -6146,7 +6146,7 @@ ecl_in04,83,111,3	script	Soda can container#ecl	HIDDEN_NPC,{
 
 ecl_in04,76,107,3	script	A messed up table#eclage	HIDDEN_NPC,{
 	if (ep14_2_detect != 4) end;
-	callfunc "CheckBurglary", 9252,9255;
+	callfunc("CheckBurglary",9252,9255);
 	if (checkquest(9256) == -1) {
 		mes "["+ strcharinfo(0) +"]";
 		mes "This table is";
@@ -6223,7 +6223,7 @@ ecl_in04,76,107,3	script	A messed up table#eclage	HIDDEN_NPC,{
 
 ecl_in04,80,105,3	script	A foreign substance#ecl	4_SOIL,{
 	if (ep14_2_detect != 4) end;
-	callfunc "CheckBurglary", 9252,9256;
+	callfunc("CheckBurglary",9252,9256);
 	if (checkquest(9257) == -1) {
 		mes "["+ strcharinfo(0) +"]";
 		mes "Why is this foreign object";
@@ -12515,14 +12515,14 @@ OnTouch:
 	if (checkquest(1218) == -1 && ep14_2_profe == 4) {
 		mes "The wall is filled with Professor Worm's notes. ";
 		mes "It seems like some of it can be read.";
-		callfunc "Wallnotes", 1;
+		callfunc("Wallnotes",1);
 		setquest 1218;
 		completequest 1218;
 		close;
 	}
 	else if (checkquest(1218) == 2 && (ep14_2_profe == 4 || ep14_2_profe == 5)) {
 		mes "Professor Worm's notes on this wall have already been read.";
-		callfunc "Wallnotes", 1,1;
+		callfunc("Wallnotes",1,1);
 		close;
 	}
 }
@@ -12534,14 +12534,14 @@ OnTouch:
 		mes "The wall is filled with ";
 		mes "Professor Worm's notes. ";
 		mes "It seems like some of it can be read.";
-		callfunc "Wallnotes", 2;
+		callfunc("Wallnotes",2);
 		setquest 1219;
 		completequest 1219;
 		close;
 	}
 	else if (checkquest(1219) == 2 && (ep14_2_profe == 4 || ep14_2_profe == 5)) {
 		mes "Professor Worm's notes on this wall have already been read.";
-		callfunc "Wallnotes", 2,1;
+		callfunc("Wallnotes",2,1);
 		close;
 	}
 }
@@ -12552,14 +12552,14 @@ OnTouch:
 	if (checkquest(1220) == -1 && ep14_2_profe == 4) {
 		mes "The wall is filled with Professor Worm's notes. ";
 		mes "It seems like some of it can be read.";
-		callfunc "Wallnotes", 3;
+		callfunc("Wallnotes",3);
 		setquest 1220;
 		completequest 1220;
 		close;
 	}
 	else if (checkquest(1220) == 2 && (ep14_2_profe == 4 || ep14_2_profe == 5)) {
 		mes "Professor Worm's notes on this wall have already been read.";
-		callfunc "Wallnotes", 3,1;
+		callfunc("Wallnotes",3,1);
 		close;
 	}
 }
@@ -12570,14 +12570,14 @@ OnTouch:
 	if (checkquest(1221) == -1 && ep14_2_profe == 4) {
 		mes "The wall is filled with Professor Worm's notes. ";
 		mes "It seems like some of it can be read.";
-		callfunc "Wallnotes", 4;
+		callfunc("Wallnotes",4);
 		setquest 1221;
 		completequest 1221;
 		close;
 	}
 	else if (checkquest(1221) == 2 && (ep14_2_profe == 4 || ep14_2_profe == 5)) {
 		mes "Professor Worm's notes on this wall have already been read.";
-		callfunc "Wallnotes", 4,1;
+		callfunc("Wallnotes",4,1);
 		close;
 	}
 }
@@ -12588,14 +12588,14 @@ OnTouch:
 	if (checkquest(1222) == -1 && ep14_2_profe == 4) {
 		mes "The wall is filled with Professor Worm's notes. ";
 		mes "It seems like some of it can be read.";
-		callfunc "Wallnotes", 5;
+		callfunc("Wallnotes",5);
 		setquest 1222;
 		completequest 1222;
 		close;
 	}
 	else if (checkquest(1222) == 2 && (ep14_2_profe == 4 || ep14_2_profe == 5)) {
 		mes "Professor Worm's notes on this wall have already been read.";
-		callfunc "Wallnotes", 5,1;
+		callfunc("Wallnotes",5,1);
 		close;	
 	}
 }

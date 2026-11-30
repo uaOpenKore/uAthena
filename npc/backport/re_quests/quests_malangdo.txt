@@ -3897,8 +3897,7 @@ mal_in02,76,63,7	script	Cleanyang	544,{
 			mes "Are you sick?";
 			close;
 		}
-		if (checkquest(7261) != -1 && checkquest(7262) != -1 && checkquest(7263) != -1 && checkquest(7269) != -1 && checkquest(7270) != -1 &&
-		    checkquest(7271) != -1 && checkquest(7272) != -1 && checkquest(7273) != -1 && checkquest(7274) != -1 && checkquest(7275) != -1) {
+		if (checkquest(7261) != -1 && checkquest(7262) != -1 && checkquest(7263) != -1 && checkquest(7269) != -1 && checkquest(7270) != -1 && checkquest(7271) != -1 && checkquest(7272) != -1 && checkquest(7273) != -1 && checkquest(7274) != -1 && checkquest(7275) != -1) {
 			mes "[Cleanyang]";
 			mes "Um, the rising cat's ship biscuit spot!";
 			mes "Did you collect all fully?";
@@ -6340,9 +6339,7 @@ function	script	F_Mal_Picture	{
 }
 
 mal_in02,187,45,0	script	Box#nya01	844,{
-	switch(callfunc(
-		"F_Mal_Picture", 7251,1, "There is an uncommon box in the corner of the cabin.", "It seems to tell me that it has a teasure inside.", "I can see a piece of paper sticking out."
-	)) {
+	switch(callfunc( "F_Mal_Picture", 7251,1, "There is an uncommon box in the corner of the cabin.", "It seems to tell me that it has a teasure inside.", "I can see a piece of paper sticking out." )) {
 	case 1:
 		mes "[Neat Crew]";
 		mes "What are you doing here?!";
@@ -6362,9 +6359,7 @@ mal_in02,187,45,0	script	Box#nya01	844,{
 }
 
 mal_in02,170,75,0	script	Book#nya02	844,{
-	switch(callfunc(
-		"F_Mal_Picture", 7252,1, "The books are organized according to order on the bookshelf.", "I try to take 1 book off carefully.", "I can see something sticking out among the books."
-	)) {
+	switch(callfunc( "F_Mal_Picture", 7252,1, "The books are organized according to order on the bookshelf.", "I try to take 1 book off carefully.", "I can see something sticking out among the books." )) {
 	case 1:
 		mes "[Neat Crew]";
 		mes "Ah, do not touch it!";
@@ -6383,9 +6378,7 @@ mal_in02,170,75,0	script	Book#nya02	844,{
 }
 
 mal_in02,133,98,0	script	Dirty Bed#nya03	844,{
-	switch(callfunc(
-		"F_Mal_Picture", 7253,1, "This is a normal cabin for the crew.", "My eyes kept straying over to old bed in corner of the room.", "Something is hanging with furs below the bed."
-	)) {
+	switch(callfunc( "F_Mal_Picture", 7253,1, "This is a normal cabin for the crew.", "My eyes kept straying over to old bed in corner of the room.", "Something is hanging with furs below the bed." )) {
 	case 1:
 		mes "[Scary Crew]";
 		mes "What are you doing here?";
@@ -6406,9 +6399,7 @@ mal_in02,133,98,0	script	Dirty Bed#nya03	844,{
 }
 
 mal_in02,31,57,0	script	Seashell#nya04	844,{
-	switch(callfunc(
-		"F_Mal_Picture", 7254,0, "This cabin is large and clean, and it seems to for the captain.", "My eyes kept straying over to the seashell and conch for decoration in the corner of the room.", "There is a rolled up paper in the conch."
-	)) {
+	switch(callfunc( "F_Mal_Picture", 7254,0, "This cabin is large and clean, and it seems to for the captain.", "My eyes kept straying over to the seashell and conch for decoration in the corner of the room.", "There is a rolled up paper in the conch." )) {
 	case 2:
 		mes "There is a seashell decoration on a clean display cupboard.";
 		close;
@@ -6419,9 +6410,7 @@ mal_in02,31,57,0	script	Seashell#nya04	844,{
 }
 
 mal_in02,114,56,0	script	Ship Pillar#nya05	844,{
-	switch(callfunc(
-		"F_Mal_Picture", 7255,1, "This is one of pillars to bear out the ship.", "It has many nail marks as it has been through many cats.", "There is a folded piece of paper in the crack of the wooden wall."
-	)) {
+	switch(callfunc( "F_Mal_Picture", 7255,1, "This is one of pillars to bear out the ship.", "It has many nail marks as it has been through many cats.", "There is a folded piece of paper in the crack of the wooden wall." )) {
 	case 1:
 		mes "[Picky Crew]";
 		mes "Is that you who scratched all the pillars in here?!";
@@ -6441,9 +6430,7 @@ mal_in02,114,56,0	script	Ship Pillar#nya05	844,{
 }
 
 mal_in02,139,30,0	script	Ventilation Window#nya06	844,{
-	switch(callfunc(
-		"F_Mal_Picture", 7256,0, "This cabin is for the normal crew.", "There are many ventilation windows on the floor in this room.", "One of the windows opens with a clink, revealing a piece of paper."
-	)) {
+	switch(callfunc( "F_Mal_Picture", 7256,0, "This cabin is for the normal crew.", "There are many ventilation windows on the floor in this room.", "One of the windows opens with a clink, revealing a piece of paper." )) {
 	case 2:
 		mes "There are windows for ventilation on the floor.";
 		mes "A cold wind comes from these windows.";

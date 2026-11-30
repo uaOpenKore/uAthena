@@ -1969,8 +1969,8 @@ static void npc_parse_script_line(char* p, int* curly_count, int line)
 		}
 	}
 	if(string_flag) {
-		printf("Missing '\"' at file %s line %d\n", current_file, line);
-		exit(1);
+		// [npcline] was exit(1): one bad line of one NPC file stopped the whole map-server at start
+		ShowError("Missing '\"' at file %s line %d (the script will not parse)\n", current_file, line);
 	}
 }
 
@@ -1980,7 +1980,7 @@ static int npc_skip_script(char* w1, char* w2, char* w3, char* w4, char* first_l
 	char *srcbuf = NULL;
 	int srcsize = 65536;
 	int startline = 0;
-	char line[1024];
+	char line[8192]; // [npcline] long joined/ported script lines (S. 2026-11-30): 1024 split a string in two
 	int curly_count = 0;
 
 	srcbuf = (char *)aMallocA(srcsize*sizeof(char));
@@ -2023,7 +2023,7 @@ static int npc_parse_script(char* w1, char* w2, char* w3, char* w4, char* first_
 	struct script_code *script;
 	int srcsize = 65536;
 	int startline = 0;
-	char line[1024];
+	char line[8192]; // [npcline] long joined/ported script lines (S. 2026-11-30): 1024 split a string in two
 	int i;
 	struct npc_data *nd, *dnd;
 	DB label_db;
@@ -2381,7 +2381,7 @@ static int npc_parse_function(char* w1, char* w2, char* w3, char* w4, char* firs
 	struct script_code *script;
 	int srcsize = 65536;
 	int startline = 0;
-	char line[1024];
+	char line[8192]; // [npcline] long joined/ported script lines (S. 2026-11-30): 1024 split a string in two
 	int curly_count = 0;
 	struct dbt *user_db;
 
@@ -2924,7 +2924,7 @@ void npc_parsesrcfile(const char* name)
 {
 	int m, lines = 0;
 	int in_comment = 0; // [Backport] inside a C-style /* */ block comment
-	char line[2048];
+	char line[8192]; // [npcline]
 
 	FILE *fp = fopen (name,"r");
 	if (fp == NULL) {

@@ -104,8 +104,8 @@
 //[BACKPORT-BOUNDARY:ba_in01] 			set .@menu$, .@menu$ + "^808080(Module Amount 0)^000000" + ":";
 //[BACKPORT-BOUNDARY:ba_in01] 		else {
 //[BACKPORT-BOUNDARY:ba_in01] 			set .@item_name$, getitemname(.@module_etc[.@i]);
-			//[BACKPORT-GAP:replacestr] .@item_name$ = replacestr(.@item_name$, "Automatic Modification Module(", "");
-			//[BACKPORT-GAP:replacestr] .@item_name$ = replacestr(.@item_name$, ")", "");
+			set .@item_name$, replacestr(.@item_name$, "Automatic Modification Module(", "");
+			set .@item_name$, replacestr(.@item_name$, ")", "");
 //[BACKPORT-BOUNDARY:ba_in01] 			set .@menu$, .@menu$ + .@item_name$ + ":";
 //[BACKPORT-BOUNDARY:ba_in01] 		}
 //[BACKPORT-BOUNDARY:ba_in01] 	}
@@ -217,7 +217,7 @@
 //[BACKPORT-BOUNDARY:ba_in01] 			break;
 //[BACKPORT-BOUNDARY:ba_in01] 		}
 //[BACKPORT-BOUNDARY:ba_in01] 	}
-	//[BACKPORT-GAP:delequip] delequip .@part;
+	delequip .@part;
 //[BACKPORT-BOUNDARY:ba_in01] 	getitem2 .@equip_id,1,1,.@refine,0,.@card[0],.@card[1],.@card[2],.@card[3];
 //[BACKPORT-BOUNDARY:ba_in01] 	mes "[Lisa]";
 //[BACKPORT-BOUNDARY:ba_in01] 	mes "Woaaaah~ I can feel the power of your automatic equipment already~!";
@@ -294,7 +294,7 @@
 //[BACKPORT-BOUNDARY:ba_in01] 		cutin "ep172_omega.bmp",2;
 //[BACKPORT-BOUNDARY:ba_in01] 		mes "[Yeoncheong]";
 //[BACKPORT-BOUNDARY:ba_in01] 		mes "The bag is full. Please check the weight and number of items in your possession before talking again.";
-		//[BACKPORT-GAP:close3] close3;
+		close3;
 //[BACKPORT-BOUNDARY:ba_in01] 	}
 //[BACKPORT-BOUNDARY:ba_in01] 	disable_items;
 //[BACKPORT-BOUNDARY:ba_in01] 	cutin "ep172_omega",2;
@@ -313,7 +313,7 @@
 //[BACKPORT-BOUNDARY:ba_in01] 		mes "[Yeoncheong]";
 //[BACKPORT-BOUNDARY:ba_in01] 		mes "The equipment you want to exchange must be in your inventory and talk to me.";
 //[BACKPORT-BOUNDARY:ba_in01] 		mes "^FF0000Bring only one equipment that you want to exchange and proceed.^000000";
-		//[BACKPORT-GAP:close3] close3;
+		close3;
 //[BACKPORT-BOUNDARY:ba_in01] 	case 2:
 //[BACKPORT-BOUNDARY:ba_in01] 		set .@shop$, "barter_auto_equip_1";
 //[BACKPORT-BOUNDARY:ba_in01] 		break;
@@ -323,7 +323,7 @@
 //[BACKPORT-BOUNDARY:ba_in01] 	case 4:
 //[BACKPORT-BOUNDARY:ba_in01] 		mes "[Yeoncheong]";
 //[BACKPORT-BOUNDARY:ba_in01] 		mes "Have a nice day, dear guest~";
-		//[BACKPORT-GAP:close3] close3;
+		close3;
 //[BACKPORT-BOUNDARY:ba_in01] 	}
 //[BACKPORT-BOUNDARY:ba_in01] 	mes "[Yeoncheong]";
 //[BACKPORT-BOUNDARY:ba_in01] 	mes "^FF0000Bring only one equipment that you want to exchange and proceed.^000000";
@@ -340,7 +340,7 @@
 //[BACKPORT-BOUNDARY:ba_in01] 		cutin "ep172_omega",2;
 //[BACKPORT-BOUNDARY:ba_in01] 		mes "[Yecheon]";
 //[BACKPORT-BOUNDARY:ba_in01] 		mes "The bag is full. Please check the weight and number of items in your possession before talking again.";
-		//[BACKPORT-GAP:close3] close3;
+		close3;
 //[BACKPORT-BOUNDARY:ba_in01] 	}
 //[BACKPORT-BOUNDARY:ba_in01] 	disable_items;
 //[BACKPORT-BOUNDARY:ba_in01] 	cutin "ep172_omega",2;
@@ -359,36 +359,36 @@
 //[BACKPORT-BOUNDARY:ba_in01] 		next;
 //[BACKPORT-BOUNDARY:ba_in01] 		mes "[Yecheon]";
 //[BACKPORT-BOUNDARY:ba_in01] 		mes "Then, combat-specialized guest, do safely improve your abilities.";
-		//[BACKPORT-GAP:close3] close3;
+		close3;
 //[BACKPORT-BOUNDARY:ba_in01] 	case 2:
 //[BACKPORT-BOUNDARY:ba_in01] 		set .@price, 90;
 //[BACKPORT-BOUNDARY:ba_in01] 		cutin "ep172_omega",2;
 //[BACKPORT-BOUNDARY:ba_in01] 		mes "[Yecheon]";
-		//[BACKPORT-GAP:mesitemlink] mes "I will exchange 1 random Automatic Module excluding the epic grade modules for " + .@price + " " + mesitemlink(1000103) + ".";
+		mes "I will exchange 1 random Automatic Module excluding the epic grade modules for " + .@price + " " + mesitemlink(1000103) + ".";
 //[BACKPORT-BOUNDARY:ba_in01] 		next;
 //[BACKPORT-BOUNDARY:ba_in01] 		cutin "",255;
 //[BACKPORT-BOUNDARY:ba_in01] 		if (select( "Exchange Barmeal Ticket.", "Do not exchange" ) == 2) {
 //[BACKPORT-BOUNDARY:ba_in01] 			mes "[Yecheon]";
 //[BACKPORT-BOUNDARY:ba_in01] 			mes "Transaction ended.";
-			//[BACKPORT-GAP:close3] close3;
+			close3;
 //[BACKPORT-BOUNDARY:ba_in01] 		}
 //[BACKPORT-BOUNDARY:ba_in01] 		cutin "ep172_omega",2;
 //[BACKPORT-BOUNDARY:ba_in01] 		if (countitem(1000103) < .@price) {
 //[BACKPORT-BOUNDARY:ba_in01] 			mes "[Yecheon]";
 //[BACKPORT-BOUNDARY:ba_in01] 			mes "You don't have enough Barmeal tickets for the exchange.";
-			//[BACKPORT-GAP:close3] close3;
+			close3;
 //[BACKPORT-BOUNDARY:ba_in01] 		}
 //[BACKPORT-BOUNDARY:ba_in01] 		mes "[Yecheon]";
 //[BACKPORT-BOUNDARY:ba_in01] 		mes "I exchanged it for one random Automatic Module.";
 //[BACKPORT-BOUNDARY:ba_in01] 		delitem 1000103,.@price;
 //[BACKPORT-BOUNDARY:ba_in01] 		getitem rand(1000105,1000149),1;
-		//[BACKPORT-GAP:close3] close3;
+		close3;
 //[BACKPORT-BOUNDARY:ba_in01] 	case 3:
 //[BACKPORT-BOUNDARY:ba_in01] 		set .@price, 45;
 //[BACKPORT-BOUNDARY:ba_in01] 		set .@zeny, 1500000;
 //[BACKPORT-BOUNDARY:ba_in01] 		cutin "ep172_omega",2;
 //[BACKPORT-BOUNDARY:ba_in01] 		mes "[Yecheon]";
-		//[BACKPORT-GAP:mesitemlink] mes "I will exchange ^FF00001 Physical Automatic Improvement Device^000000 for " + .@price + " " + mesitemlink(1000103) + " or " + .@zeny + " Zeny.";
+		mes "I will exchange ^FF00001 Physical Automatic Improvement Device^000000 for " + .@price + " " + mesitemlink(1000103) + " or " + .@zeny + " Zeny.";
 //[BACKPORT-BOUNDARY:ba_in01] 		next;
 //[BACKPORT-BOUNDARY:ba_in01] 		cutin "",255;
 //[BACKPORT-BOUNDARY:ba_in01] 		switch( select( "Exchange for Barmeal Ticket.", "Exchange for 1500000 Zeny.", "Do not exchange." ) ) {
@@ -397,7 +397,7 @@
 //[BACKPORT-BOUNDARY:ba_in01] 			if (countitem(1000103) < .@price) {
 //[BACKPORT-BOUNDARY:ba_in01] 				mes "[Yecheon]";
 //[BACKPORT-BOUNDARY:ba_in01] 				mes "You don't have enough Barmeal tickets for the exchange.";
-				//[BACKPORT-GAP:close3] close3;
+				close3;
 //[BACKPORT-BOUNDARY:ba_in01] 			}
 //[BACKPORT-BOUNDARY:ba_in01] 			delitem 1000103,.@price;
 //[BACKPORT-BOUNDARY:ba_in01] 			break;
@@ -406,14 +406,14 @@
 //[BACKPORT-BOUNDARY:ba_in01] 			if (Zeny < .@zeny) {
 //[BACKPORT-BOUNDARY:ba_in01] 				mes "[Yecheon]";
 //[BACKPORT-BOUNDARY:ba_in01] 				mes "You don't have enough Zeny for the exchange.";
-				//[BACKPORT-GAP:close3] close3;
+				close3;
 //[BACKPORT-BOUNDARY:ba_in01] 			}
 //[BACKPORT-BOUNDARY:ba_in01] 			set Zeny, Zeny - .@zeny;
 //[BACKPORT-BOUNDARY:ba_in01] 			break;
 //[BACKPORT-BOUNDARY:ba_in01] 		case 3:
 //[BACKPORT-BOUNDARY:ba_in01] 			mes "[Yecheon]";
 //[BACKPORT-BOUNDARY:ba_in01] 			mes "Transaction ended.";
-			//[BACKPORT-GAP:close3] close3;
+			close3;
 //[BACKPORT-BOUNDARY:ba_in01] 		}
 //[BACKPORT-BOUNDARY:ba_in01] 		mes "[Yecheon]";
 //[BACKPORT-BOUNDARY:ba_in01] 		mes "I exchanged it for one random Physical Automatic Improvement Device.";
@@ -424,13 +424,13 @@
 //[BACKPORT-BOUNDARY:ba_in01] 			getitem 100165,1;
 //[BACKPORT-BOUNDARY:ba_in01] 		else
 //[BACKPORT-BOUNDARY:ba_in01] 			getitem 100166,1;
-		//[BACKPORT-GAP:close3] close3;
+		close3;
 //[BACKPORT-BOUNDARY:ba_in01] 	case 4:
 //[BACKPORT-BOUNDARY:ba_in01] 		set .@price, 45;
 //[BACKPORT-BOUNDARY:ba_in01] 		set .@zeny, 1500000;
 //[BACKPORT-BOUNDARY:ba_in01] 		cutin "ep172_omega",2;
 //[BACKPORT-BOUNDARY:ba_in01] 		mes "[Yecheon]";
-		//[BACKPORT-GAP:mesitemlink] mes "I will exchange ^FF00001 Magical Automatic Improvement Device^000000 for " + .@price + " " + mesitemlink(1000103) + " or " + .@zeny + " Zeny.";
+		mes "I will exchange ^FF00001 Magical Automatic Improvement Device^000000 for " + .@price + " " + mesitemlink(1000103) + " or " + .@zeny + " Zeny.";
 //[BACKPORT-BOUNDARY:ba_in01] 		next;
 //[BACKPORT-BOUNDARY:ba_in01] 		cutin "",255;
 //[BACKPORT-BOUNDARY:ba_in01] 		switch( select( "Exchange for Barmeal Ticket.", "Exchange for 1500000 Zeny.", "Do not exchange." ) ) {
@@ -439,7 +439,7 @@
 //[BACKPORT-BOUNDARY:ba_in01] 			if (countitem(1000103) < .@price) {
 //[BACKPORT-BOUNDARY:ba_in01] 				mes "[Yecheon]";
 //[BACKPORT-BOUNDARY:ba_in01] 				mes "You don't have enough Barmeal tickets for the exchange.";
-				//[BACKPORT-GAP:close3] close3;
+				close3;
 //[BACKPORT-BOUNDARY:ba_in01] 			}
 //[BACKPORT-BOUNDARY:ba_in01] 			delitem 1000103,.@price;
 //[BACKPORT-BOUNDARY:ba_in01] 			break;
@@ -448,14 +448,14 @@
 //[BACKPORT-BOUNDARY:ba_in01] 			if (Zeny < .@zeny) {
 //[BACKPORT-BOUNDARY:ba_in01] 				mes "[Yecheon]";
 //[BACKPORT-BOUNDARY:ba_in01] 				mes "You don't have enough Zeny for the exchange.";
-				//[BACKPORT-GAP:close3] close3;
+				close3;
 //[BACKPORT-BOUNDARY:ba_in01] 			}
 //[BACKPORT-BOUNDARY:ba_in01] 			set Zeny, Zeny - .@zeny;
 //[BACKPORT-BOUNDARY:ba_in01] 			break;
 //[BACKPORT-BOUNDARY:ba_in01] 		case 3:
 //[BACKPORT-BOUNDARY:ba_in01] 			mes "[Yecheon]";
 //[BACKPORT-BOUNDARY:ba_in01] 			mes "Transaction ended.";
-			//[BACKPORT-GAP:close3] close3;
+			close3;
 //[BACKPORT-BOUNDARY:ba_in01] 		}
 //[BACKPORT-BOUNDARY:ba_in01] 		mes "[Yecheon]";
 //[BACKPORT-BOUNDARY:ba_in01] 		mes "I exchanged it for one random Magical Automatic Improvement Device.";
@@ -466,11 +466,11 @@
 //[BACKPORT-BOUNDARY:ba_in01] 			getitem 100168,1;
 //[BACKPORT-BOUNDARY:ba_in01] 		else
 //[BACKPORT-BOUNDARY:ba_in01] 			getitem 100169,1;
-		//[BACKPORT-GAP:close3] close3;
+		close3;
 //[BACKPORT-BOUNDARY:ba_in01] 	case 5:
 //[BACKPORT-BOUNDARY:ba_in01] 		mes "[Yecheon]";
 //[BACKPORT-BOUNDARY:ba_in01] 		mes "Transaction ended.";
-		//[BACKPORT-GAP:close3] close3;
+		close3;
 //[BACKPORT-BOUNDARY:ba_in01] 	}
 //[BACKPORT-BOUNDARY:ba_in01] 	end;
 //[BACKPORT-BOUNDARY:ba_in01] }

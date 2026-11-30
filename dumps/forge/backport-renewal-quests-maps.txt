@@ -1,3 +1,4 @@
+map: alberta
 map: bif_fild01
 map: bif_fild02
 map: c_tower2

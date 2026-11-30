@@ -114,75 +114,66 @@ malangdo,220,167,5	script	Coin Exchanger CX-1	564,{
 	close;
 }
 
-//[BACKPORT-UNRESOLVED:getargcount] malangdo,218,165,5	script	Special Vending Machine	562,{
-//[BACKPORT-UNRESOLVED:getargcount] 	if (checkweight(1201,1) == 0) {
-//[BACKPORT-UNRESOLVED:getargcount] 		mes "You have too many kinds of objects. Let's try to continue after reducing those objects.";
-//[BACKPORT-UNRESOLVED:getargcount] 		close;
-//[BACKPORT-UNRESOLVED:getargcount] 	}
-//[BACKPORT-UNRESOLVED:getargcount] 	if (MaxWeight - Weight < 10000) {
-//[BACKPORT-UNRESOLVED:getargcount] 		mes "Can't continue because you have too many heavy objects. Let's try to continue after reducing the weight.";
-//[BACKPORT-UNRESOLVED:getargcount] 		close;
-//[BACKPORT-UNRESOLVED:getargcount] 	}
-//[BACKPORT-UNRESOLVED:getargcount] 	mes "[Special Vending Machine]";
-//[BACKPORT-UNRESOLVED:getargcount] 	mes "Welcome to CX-82. You have a Silvervine Fruit, so you can purchase the Malangdo Specialty that has special ability.";
-//[BACKPORT-UNRESOLVED:getargcount] 	next;
-//[BACKPORT-UNRESOLVED:getargcount] 	callsub L_AddItem, //DisplayName,ItemID,Cost
-//[BACKPORT-UNRESOLVED:getargcount] 		"Seagod's Protection [23 hours]",16740,4,
-//[BACKPORT-UNRESOLVED:getargcount] 		"Seagod's Protection [7 days]",16763,12,
-//[BACKPORT-UNRESOLVED:getargcount] 		"Seagod's Protection [15 days]",16764,24,
-//[BACKPORT-UNRESOLVED:getargcount] 		"Octopus Hunting Stick [23 hours]",16765,2,
-//[BACKPORT-UNRESOLVED:getargcount] 		"Octopus Hunting Stick [3 days]",16766,5,
-//[BACKPORT-UNRESOLVED:getargcount] 		"Octopus Hunting Stick [7 days]",16767,10,
-//[BACKPORT-UNRESOLVED:getargcount] 		"Premium Lubricant",6441,56,
-//[BACKPORT-UNRESOLVED:getargcount] 		"Ordinary Lubricant",6440,36,
-//[BACKPORT-UNRESOLVED:getargcount] 		"Sillit Pong",6443,192;
-//[BACKPORT-UNRESOLVED:getargcount] L_AddItem:
-//[BACKPORT-UNRESOLVED:getargcount] 	set .@menu$, "Explanation:";
-	//[BACKPORT-GAP:getargcount] for(.@i = 0; .@i<getargcount(); .@i += 3)
-//[BACKPORT-UNRESOLVED:getargcount] 		set .@menu$, .@menu$ + getarg(.@i)+":";
-//[BACKPORT-UNRESOLVED:getargcount] 	set .@i, select(.@menu$)-2;
-//[BACKPORT-UNRESOLVED:getargcount] 	if (.@i == -1) {
-//[BACKPORT-UNRESOLVED:getargcount] 		mes "[Special Vending Machine]";
-//[BACKPORT-UNRESOLVED:getargcount] 		mes "Seagod's Protection is an item used for entering the Culvert memorial dungeon during a certain period.";
-//[BACKPORT-UNRESOLVED:getargcount] 		next;
-//[BACKPORT-UNRESOLVED:getargcount] 		mes "[Special Vending Machine]";
-//[BACKPORT-UNRESOLVED:getargcount] 		mes "Octopus Hunting Stick is an item used for entering the Culvert memorial dungeon during a certain period.";
-//[BACKPORT-UNRESOLVED:getargcount] 		next;
-//[BACKPORT-UNRESOLVED:getargcount] 		mes "[Special Vending Machine]";
-//[BACKPORT-UNRESOLVED:getargcount] 		mes "Premium and Ordinary Lubricant are items used for separation of equipment and cards. If you visit the specialist Jeremy with either item, he will explain more details of the effects.";
-//[BACKPORT-UNRESOLVED:getargcount] 		next;
-//[BACKPORT-UNRESOLVED:getargcount] 		mes "[Special Vending Machine]";
-//[BACKPORT-UNRESOLVED:getargcount] 		mes "Sillit Pong is special item that separates sockets with MVP cards. Unable to separate MVP card by Premium and Ordinary Lubricant.";
-//[BACKPORT-UNRESOLVED:getargcount] 		close;
-//[BACKPORT-UNRESOLVED:getargcount] 	}
-//[BACKPORT-UNRESOLVED:getargcount] 	set .@cost, getarg(.@i*3+2);
-//[BACKPORT-UNRESOLVED:getargcount] 	mes "[Special Vending Machine]";
-//[BACKPORT-UNRESOLVED:getargcount] 	mes "You choose ^005500"+getarg(.@i*3)+"^000000. For purchasing, you need ^005500"+.@cost+"^000000 unit(s) of Silvervine Fruit.";
-//[BACKPORT-UNRESOLVED:getargcount] 	next;
-//[BACKPORT-UNRESOLVED:getargcount] 	if (countitem(6417) < .@cost)
-//[BACKPORT-UNRESOLVED:getargcount] 		set .@ven_menu$, "^999999Silvervine Fruit (missing "+(.@cost - countitem(6417))+")^000000";
-//[BACKPORT-UNRESOLVED:getargcount] 	else
-//[BACKPORT-UNRESOLVED:getargcount] 		set .@ven_menu$, "Purchase - Silvervine Fruit (have "+countitem(6417)+")";
-//[BACKPORT-UNRESOLVED:getargcount] 	switch(select("Stop:"+.@ven_menu$)) {
-//[BACKPORT-UNRESOLVED:getargcount] 	case 1:
-//[BACKPORT-UNRESOLVED:getargcount] 		mes "[Special Vending Machine]";
-//[BACKPORT-UNRESOLVED:getargcount] 		mes "Thank you for coming.";
-//[BACKPORT-UNRESOLVED:getargcount] 		close;
-//[BACKPORT-UNRESOLVED:getargcount] 	case 2:
-//[BACKPORT-UNRESOLVED:getargcount] 		if (countitem(6417) < .@cost) {
-//[BACKPORT-UNRESOLVED:getargcount] 			mes "[Special Vending Machine]";
-//[BACKPORT-UNRESOLVED:getargcount] 			mes "Not enough Silvervine Fruit.";
-//[BACKPORT-UNRESOLVED:getargcount] 			mes "Closing the transaction.";
-//[BACKPORT-UNRESOLVED:getargcount] 			mes "Thank you for coming.";
-//[BACKPORT-UNRESOLVED:getargcount] 			close;
-//[BACKPORT-UNRESOLVED:getargcount] 		}
-//[BACKPORT-UNRESOLVED:getargcount] 		mes "[Special Vending Machine]";
-//[BACKPORT-UNRESOLVED:getargcount] 		mes "The transaction is completed. Thank you for coming.";
-//[BACKPORT-UNRESOLVED:getargcount] 		delitem 6417,.@cost; //Silvervine
-//[BACKPORT-UNRESOLVED:getargcount] 		getitem getarg(.@i*3+1),1;
-//[BACKPORT-UNRESOLVED:getargcount] 		close;
-//[BACKPORT-UNRESOLVED:getargcount] 	}
-//[BACKPORT-UNRESOLVED:getargcount] }
+malangdo,218,165,5	script	Special Vending Machine	562,{
+	if (checkweight(1201,1) == 0) {
+		mes "You have too many kinds of objects. Let's try to continue after reducing those objects.";
+		close;
+	}
+	if (MaxWeight - Weight < 10000) {
+		mes "Can't continue because you have too many heavy objects. Let's try to continue after reducing the weight.";
+		close;
+	}
+	mes "[Special Vending Machine]";
+	mes "Welcome to CX-82. You have a Silvervine Fruit, so you can purchase the Malangdo Specialty that has special ability.";
+	next;
+	callsub L_AddItem, "Seagod's Protection [23 hours]",16740,4, "Seagod's Protection [7 days]",16763,12, "Seagod's Protection [15 days]",16764,24, "Octopus Hunting Stick [23 hours]",16765,2, "Octopus Hunting Stick [3 days]",16766,5, "Octopus Hunting Stick [7 days]",16767,10, "Premium Lubricant",6441,56, "Ordinary Lubricant",6440,36, "Sillit Pong",6443,192;
+L_AddItem:
+	set .@menu$, "Explanation:";
+	for (set .@i,0; .@i<getargcount(); set .@i,.@i + 3)
+		set .@menu$, .@menu$ + getarg(.@i)+":";
+	set .@i, select(.@menu$)-2;
+	if (.@i == -1) {
+		mes "[Special Vending Machine]";
+		mes "Seagod's Protection is an item used for entering the Culvert memorial dungeon during a certain period.";
+		next;
+		mes "[Special Vending Machine]";
+		mes "Octopus Hunting Stick is an item used for entering the Culvert memorial dungeon during a certain period.";
+		next;
+		mes "[Special Vending Machine]";
+		mes "Premium and Ordinary Lubricant are items used for separation of equipment and cards. If you visit the specialist Jeremy with either item, he will explain more details of the effects.";
+		next;
+		mes "[Special Vending Machine]";
+		mes "Sillit Pong is special item that separates sockets with MVP cards. Unable to separate MVP card by Premium and Ordinary Lubricant.";
+		close;
+	}
+	set .@cost, getarg(.@i*3+2);
+	mes "[Special Vending Machine]";
+	mes "You choose ^005500"+getarg(.@i*3)+"^000000. For purchasing, you need ^005500"+.@cost+"^000000 unit(s) of Silvervine Fruit.";
+	next;
+	if (countitem(6417) < .@cost)
+		set .@ven_menu$, "^999999Silvervine Fruit (missing "+(.@cost - countitem(6417))+")^000000";
+	else
+		set .@ven_menu$, "Purchase - Silvervine Fruit (have "+countitem(6417)+")";
+	switch(select("Stop:"+.@ven_menu$)) {
+	case 1:
+		mes "[Special Vending Machine]";
+		mes "Thank you for coming.";
+		close;
+	case 2:
+		if (countitem(6417) < .@cost) {
+			mes "[Special Vending Machine]";
+			mes "Not enough Silvervine Fruit.";
+			mes "Closing the transaction.";
+			mes "Thank you for coming.";
+			close;
+		}
+		mes "[Special Vending Machine]";
+		mes "The transaction is completed. Thank you for coming.";
+		delitem 6417,.@cost; //Silvervine
+		getitem getarg(.@i*3+1),1;
+		close;
+	}
+}
 
 malangdo,236,179,5	script	Dark Merchant K	554,{
 	if (checkweight(1201,1) == 0) {
@@ -576,263 +567,235 @@ function	script	F_mal_coin	{
 		}
 	}
 }
-//[BACKPORT-UNRESOLVED:multiline-call] malangdo,162,146,5	script	Wandering Merchant#mal	495,{
-//[BACKPORT-UNRESOLVED:multiline-call] 	callfunc "F_mal_coin",0,"[Wandering Merchant]",1;
-//[BACKPORT-UNRESOLVED:multiline-call] 	setarray .@items[1],
-//[BACKPORT-UNRESOLVED:multiline-call] 		16743,16747,16741,16745,16749,16751, // 1 hour items.
-//[BACKPORT-UNRESOLVED:multiline-call] 		16742,16744,16746,16748,16752,16750; // 7 day items.
-//[BACKPORT-UNRESOLVED:multiline-call] 	setarray .@names$[1],
-//[BACKPORT-UNRESOLVED:multiline-call] 		"Spearfish","Tuna","Hairtail","Saurel","Malang Snow Crab","Brindle Eel",
-//[BACKPORT-UNRESOLVED:multiline-call] 		"Hairtail (7Days)","Spearfish (7Days)","Saurel (7Days)","Tuna (7Days)","Brindle Eel (7Days)","Malang Snow Crab (7Days)";
-//[BACKPORT-UNRESOLVED:multiline-call] 	while(1) {
-//[BACKPORT-UNRESOLVED:multiline-call] 		.@i = select(
-//[BACKPORT-UNRESOLVED:multiline-call] 			"[Spearfish(1hr)] 8 E-Coins/50 Cans",
-//[BACKPORT-UNRESOLVED:multiline-call] 			"[Tuna(1hr)] 8 E-Coins/50 Cans",
-//[BACKPORT-UNRESOLVED:multiline-call] 			"[Hairtail(1hr)] 8 E-Coins/50 Cans",
-//[BACKPORT-UNRESOLVED:multiline-call] 			"[Saurel(1hr)] 8 E-Coins/50 Can",
-//[BACKPORT-UNRESOLVED:multiline-call] 			"[Malang Snow Crab(1hr)] 8 E-Coins/50 Can",
-//[BACKPORT-UNRESOLVED:multiline-call] 			"[Brindle Eel(1hr)] 8 E-Coins/50 Can",
-//[BACKPORT-UNRESOLVED:multiline-call] 			"[Hairtail(7Days)] 10 Silvervine Fruit",
-//[BACKPORT-UNRESOLVED:multiline-call] 			"[Spearfish(7Days)] 10 Silvervine Fruit",
-//[BACKPORT-UNRESOLVED:multiline-call] 			"[Saurel(7Days)] 10 Silvervine Fruit",
-//[BACKPORT-UNRESOLVED:multiline-call] 			"[Tuna(7Days)] 10 Silvervine Fruit",
-//[BACKPORT-UNRESOLVED:multiline-call] 			"[Brindle Eel(7Days)] 10 Silvervine Fruit",
-//[BACKPORT-UNRESOLVED:multiline-call] 			"[Malang Snow Crab(7Days)] 10 Silvervine Fruit",
-//[BACKPORT-UNRESOLVED:multiline-call] 			"End purchasing."
-//[BACKPORT-UNRESOLVED:multiline-call] 		);
-//[BACKPORT-UNRESOLVED:multiline-call] 		if (.@i == 13) {
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "[Wandering Merchant]";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "Well, then. I'll see you next time.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "Goodbye.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			close;
-//[BACKPORT-UNRESOLVED:multiline-call] 		}
-//[BACKPORT-UNRESOLVED:multiline-call] 		mes "[Wandering Merchant]";
-//[BACKPORT-UNRESOLVED:multiline-call] 		mes "Are you interested in ^0000FF["+.@names$[.@i]+"]^000000?";
-//[BACKPORT-UNRESOLVED:multiline-call] 		switch(.@i) {
-//[BACKPORT-UNRESOLVED:multiline-call] 		case 1: //Spearfish_Box1
-//[BACKPORT-UNRESOLVED:multiline-call] 		case 8: //Spearfish_Box2
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "This is... a fish that moves according to the season, very tasty!";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "But this is only a food that I'm talking about, yummy~";
-//[BACKPORT-UNRESOLVED:multiline-call] 			next;
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "[Wandering Merchant]";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "Of course, this is ^DC143CTwo-Handed Spear^000000.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "It gives a high chance of";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "causing the Bleeding status";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "when you're using Pierce or Clashing Spiral~";
-//[BACKPORT-UNRESOLVED:multiline-call] 			next;
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "[Wandering Merchant]";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "More details are...";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "Increase 100% of Clashing Spiral ATK and 50% of Inspiration ATK,";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "additional ATK + 30 when Base Lv. is over 100.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "Base ATK is 220.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			next;
-//[BACKPORT-UNRESOLVED:multiline-call] 			break;
-//[BACKPORT-UNRESOLVED:multiline-call] 		case 2: //Tuna_Box1
-//[BACKPORT-UNRESOLVED:multiline-call] 		case 10: //Tuna_Box2
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "This is a very popular fish";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "which is used in various dishes.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "Swordman, Merchant, and Acolyte classes can use it";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "as a ^DC143CMace^000000.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			next;
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "[Wandering Merchant]";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "It gives a high chance of executing the Stun or Auto-Spell Bash";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "when using close-range physical attacks.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "Base ATK is 180.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			next;
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "[Wandering Merchant]";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "More details are...";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "additional ATK + 20 when Base Lv. is over 100,";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "freeze self with low rate.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			next;
-//[BACKPORT-UNRESOLVED:multiline-call] 			break;
-//[BACKPORT-UNRESOLVED:multiline-call] 		case 3: //Hairtail_Box1
-//[BACKPORT-UNRESOLVED:multiline-call] 		case 7: //Hairtail_Box2
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "This fish looks like a long belt.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			next;
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "[Wandering Merchant]";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "This is a ^DC143CTwo-Handed Sword^000000";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "which most swordmen can use.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "It increases 50% of critical damage when attacking and CRI + 20.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "Base ATK is 220.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			next;
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "[Wandering Merchant]";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "More details are...";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "additional ATK + 50 when Base Lv. is over 100.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			next;
-//[BACKPORT-UNRESOLVED:multiline-call] 			break;
-//[BACKPORT-UNRESOLVED:multiline-call] 		case 4: //Saurel_Box1
-//[BACKPORT-UNRESOLVED:multiline-call] 		case 9: //Saurel_Box2
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "This is a ^DC143CDagger^000000 which gives MATK + 100";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "and ATK + 30 for 7sec at a certain rate with physical attacks.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			next;
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "[Wandering Merchant]";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "More details are...";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "gives MATK + 20 for 7sec at a certain rate with magical attacks";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "and additional MATK + 10, ATK + 10 when Base Lv. is over 100.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "Base ATK is 160.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			next;
-//[BACKPORT-UNRESOLVED:multiline-call] 			break;
-//[BACKPORT-UNRESOLVED:multiline-call] 		case 5: //Malang_Crab_Box1
-//[BACKPORT-UNRESOLVED:multiline-call] 		case 12: //Malang_Crab_Box2
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "This is a ^DC143CBow^000000 which increases LUK + 3 and 50% of critical damage,";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "and increases 20% of long rage physical ATK when Base Lv. is over 100.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "Base ATK is 120.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			next;
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "[Wandering Merchant]";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "More details are...";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "can be used by Archer, Thief, and Rogue classes.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			next;
-//[BACKPORT-UNRESOLVED:multiline-call] 			break;
-//[BACKPORT-UNRESOLVED:multiline-call] 		case 6: //Brindle_Eel_Box1
-//[BACKPORT-UNRESOLVED:multiline-call] 		case 11: //Brindle_Eel_Box2
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "This is a ^DC143CBow^000000.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "Because it has elastic force,";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "we started to use it as a Bow.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "Base ATK is 180.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			next;
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "[Wandering Merchant]";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "More details are...";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "AGI + 3, and ASPD + 2 for 5sec at a certain rate with long range physical attacks.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "Also gives additional 20% of long range physical ATK when Base Lv. is over 100.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "Hunter, Bard, and Dancer classes can use it.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			next;
-//[BACKPORT-UNRESOLVED:multiline-call] 			break;
-//[BACKPORT-UNRESOLVED:multiline-call] 		}
-//[BACKPORT-UNRESOLVED:multiline-call] 		if (.@i < 7)
-//[BACKPORT-UNRESOLVED:multiline-call] 			setarray .@price[0],8,50,0; // 1 hour items cost 8 Egrade_Coin or 50 Malang_Sp_Can.
-//[BACKPORT-UNRESOLVED:multiline-call] 		else
-//[BACKPORT-UNRESOLVED:multiline-call] 			setarray .@price[0],0,0,10; // 7 day items cost 10 Silvervine.
-//[BACKPORT-UNRESOLVED:multiline-call] 		callfunc "F_mal_coin",1,"[Wandering Merchant]",.@names$[.@i],.@items[.@i],.@price[0],.@price[1],.@price[2];
-//[BACKPORT-UNRESOLVED:multiline-call] 		next;
-//[BACKPORT-UNRESOLVED:multiline-call] 	}
-//[BACKPORT-UNRESOLVED:multiline-call] }
+malangdo,162,146,5	script	Wandering Merchant#mal	495,{
+	callfunc "F_mal_coin",0,"[Wandering Merchant]",1;
+	setarray .@items[1], 16743,16747,16741,16745,16749,16751, 16742,16744,16746,16748,16752,16750; // 7 day items.
+	setarray .@names$[1], "Spearfish","Tuna","Hairtail","Saurel","Malang Snow Crab","Brindle Eel", "Hairtail (7Days)","Spearfish (7Days)","Saurel (7Days)","Tuna (7Days)","Brindle Eel (7Days)","Malang Snow Crab (7Days)";
+	while(1) {
+		set .@i, select( "[Spearfish(1hr)] 8 E-Coins/50 Cans", "[Tuna(1hr)] 8 E-Coins/50 Cans", "[Hairtail(1hr)] 8 E-Coins/50 Cans", "[Saurel(1hr)] 8 E-Coins/50 Can", "[Malang Snow Crab(1hr)] 8 E-Coins/50 Can", "[Brindle Eel(1hr)] 8 E-Coins/50 Can", "[Hairtail(7Days)] 10 Silvervine Fruit", "[Spearfish(7Days)] 10 Silvervine Fruit", "[Saurel(7Days)] 10 Silvervine Fruit", "[Tuna(7Days)] 10 Silvervine Fruit", "[Brindle Eel(7Days)] 10 Silvervine Fruit", "[Malang Snow Crab(7Days)] 10 Silvervine Fruit", "End purchasing." );
+		if (.@i == 13) {
+			mes "[Wandering Merchant]";
+			mes "Well, then. I'll see you next time.";
+			mes "Goodbye.";
+			close;
+		}
+		mes "[Wandering Merchant]";
+		mes "Are you interested in ^0000FF["+.@names$[.@i]+"]^000000?";
+		switch(.@i) {
+		case 1: //Spearfish_Box1
+		case 8: //Spearfish_Box2
+			mes "This is... a fish that moves according to the season, very tasty!";
+			mes "But this is only a food that I'm talking about, yummy~";
+			next;
+			mes "[Wandering Merchant]";
+			mes "Of course, this is ^DC143CTwo-Handed Spear^000000.";
+			mes "It gives a high chance of";
+			mes "causing the Bleeding status";
+			mes "when you're using Pierce or Clashing Spiral~";
+			next;
+			mes "[Wandering Merchant]";
+			mes "More details are...";
+			mes "Increase 100% of Clashing Spiral ATK and 50% of Inspiration ATK,";
+			mes "additional ATK + 30 when Base Lv. is over 100.";
+			mes "Base ATK is 220.";
+			next;
+			break;
+		case 2: //Tuna_Box1
+		case 10: //Tuna_Box2
+			mes "This is a very popular fish";
+			mes "which is used in various dishes.";
+			mes "Swordman, Merchant, and Acolyte classes can use it";
+			mes "as a ^DC143CMace^000000.";
+			next;
+			mes "[Wandering Merchant]";
+			mes "It gives a high chance of executing the Stun or Auto-Spell Bash";
+			mes "when using close-range physical attacks.";
+			mes "Base ATK is 180.";
+			next;
+			mes "[Wandering Merchant]";
+			mes "More details are...";
+			mes "additional ATK + 20 when Base Lv. is over 100,";
+			mes "freeze self with low rate.";
+			next;
+			break;
+		case 3: //Hairtail_Box1
+		case 7: //Hairtail_Box2
+			mes "This fish looks like a long belt.";
+			next;
+			mes "[Wandering Merchant]";
+			mes "This is a ^DC143CTwo-Handed Sword^000000";
+			mes "which most swordmen can use.";
+			mes "It increases 50% of critical damage when attacking and CRI + 20.";
+			mes "Base ATK is 220.";
+			next;
+			mes "[Wandering Merchant]";
+			mes "More details are...";
+			mes "additional ATK + 50 when Base Lv. is over 100.";
+			next;
+			break;
+		case 4: //Saurel_Box1
+		case 9: //Saurel_Box2
+			mes "This is a ^DC143CDagger^000000 which gives MATK + 100";
+			mes "and ATK + 30 for 7sec at a certain rate with physical attacks.";
+			next;
+			mes "[Wandering Merchant]";
+			mes "More details are...";
+			mes "gives MATK + 20 for 7sec at a certain rate with magical attacks";
+			mes "and additional MATK + 10, ATK + 10 when Base Lv. is over 100.";
+			mes "Base ATK is 160.";
+			next;
+			break;
+		case 5: //Malang_Crab_Box1
+		case 12: //Malang_Crab_Box2
+			mes "This is a ^DC143CBow^000000 which increases LUK + 3 and 50% of critical damage,";
+			mes "and increases 20% of long rage physical ATK when Base Lv. is over 100.";
+			mes "Base ATK is 120.";
+			next;
+			mes "[Wandering Merchant]";
+			mes "More details are...";
+			mes "can be used by Archer, Thief, and Rogue classes.";
+			next;
+			break;
+		case 6: //Brindle_Eel_Box1
+		case 11: //Brindle_Eel_Box2
+			mes "This is a ^DC143CBow^000000.";
+			mes "Because it has elastic force,";
+			mes "we started to use it as a Bow.";
+			mes "Base ATK is 180.";
+			next;
+			mes "[Wandering Merchant]";
+			mes "More details are...";
+			mes "AGI + 3, and ASPD + 2 for 5sec at a certain rate with long range physical attacks.";
+			mes "Also gives additional 20% of long range physical ATK when Base Lv. is over 100.";
+			mes "Hunter, Bard, and Dancer classes can use it.";
+			next;
+			break;
+		}
+		if (.@i < 7)
+			setarray .@price[0],8,50,0; // 1 hour items cost 8 Egrade_Coin or 50 Malang_Sp_Can.
+		else
+			setarray .@price[0],0,0,10; // 7 day items cost 10 Silvervine.
+		callfunc "F_mal_coin",1,"[Wandering Merchant]",.@names$[.@i],.@items[.@i],.@price[0],.@price[1],.@price[2];
+		next;
+	}
+}
 
-//[BACKPORT-UNRESOLVED:multiline-call] malangdo,173,145,4	script	Stinky Merchant	496,{
-//[BACKPORT-UNRESOLVED:multiline-call] 	callfunc "F_mal_coin",0,"[Stinky Merchant]",2;
-//[BACKPORT-UNRESOLVED:multiline-call] 	setarray .@items[1],2873,16015;
-//[BACKPORT-UNRESOLVED:multiline-call] 	setarray .@names$[1],"Cat Paw Glove","Cat Club";
-//[BACKPORT-UNRESOLVED:multiline-call] 	while(1) {
-//[BACKPORT-UNRESOLVED:multiline-call] 		.@i = select(
-//[BACKPORT-UNRESOLVED:multiline-call] 			"[Cat Paw Glove] 32 E-Coins/200 Cans",
-//[BACKPORT-UNRESOLVED:multiline-call] 			"[Cat Club] 32 E-Coins/200 Cans",
-//[BACKPORT-UNRESOLVED:multiline-call] 			"End purchasing."
-//[BACKPORT-UNRESOLVED:multiline-call] 		);
-//[BACKPORT-UNRESOLVED:multiline-call] 		if (.@i == 3) {
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "[Stinky Merchant]";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "Well, then. I'll see you next time.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "Goodbye.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			close;
-//[BACKPORT-UNRESOLVED:multiline-call] 		}
-//[BACKPORT-UNRESOLVED:multiline-call] 		mes "[Stinky Merchant]";
-//[BACKPORT-UNRESOLVED:multiline-call] 		mes "Are you interested in ^0000FF["+.@names$[.@i]+"]^000000?";
-//[BACKPORT-UNRESOLVED:multiline-call] 		switch(.@i) {
-//[BACKPORT-UNRESOLVED:multiline-call] 		case 1: //Cat_Hand_Glove
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "This is a glove which can give happiness";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "just by wearing it.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			next;
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "[Stinky Merchant]";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "This is an ^DC143CAccessory^000000";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "and its defense is 5.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "It also gives";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "VIT + 1, AGI + 1, DEX + 1, LUK + 1.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			next;
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "[Stinky Merchant]";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "More details are...";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "SLOT : 1 / Refine : Unable / Destruction : Unable";
-//[BACKPORT-UNRESOLVED:multiline-call] 			next;
-//[BACKPORT-UNRESOLVED:multiline-call] 			break;
-//[BACKPORT-UNRESOLVED:multiline-call] 		case 2: //Cat_Club
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "It looks like it wouldn't hurt, don't you think so?";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "But I'm telling you, it can hurt someone.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			next;
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "[Stinky Merchant]";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "This is a ^DC143CMace^000000 that increases 15% of damage to the animal type of monster.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "Base ATK is 88.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "The other details are";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "Weapon Lv : 1 / SLOT : 3 / Refine : Able / Destruction : Unable";
-//[BACKPORT-UNRESOLVED:multiline-call] 			next;
-//[BACKPORT-UNRESOLVED:multiline-call] 			break;
-//[BACKPORT-UNRESOLVED:multiline-call] 		}
-//[BACKPORT-UNRESOLVED:multiline-call] 		callfunc "F_mal_coin",1,"[Stinky Merchant]",.@names$[.@i],.@items[.@i],32,200,0;
-//[BACKPORT-UNRESOLVED:multiline-call] 		next;
-//[BACKPORT-UNRESOLVED:multiline-call] 	}
-//[BACKPORT-UNRESOLVED:multiline-call] }
+malangdo,173,145,4	script	Stinky Merchant	496,{
+	callfunc "F_mal_coin",0,"[Stinky Merchant]",2;
+	setarray .@items[1],2873,16015;
+	setarray .@names$[1],"Cat Paw Glove","Cat Club";
+	while(1) {
+		set .@i, select( "[Cat Paw Glove] 32 E-Coins/200 Cans", "[Cat Club] 32 E-Coins/200 Cans", "End purchasing." );
+		if (.@i == 3) {
+			mes "[Stinky Merchant]";
+			mes "Well, then. I'll see you next time.";
+			mes "Goodbye.";
+			close;
+		}
+		mes "[Stinky Merchant]";
+		mes "Are you interested in ^0000FF["+.@names$[.@i]+"]^000000?";
+		switch(.@i) {
+		case 1: //Cat_Hand_Glove
+			mes "This is a glove which can give happiness";
+			mes "just by wearing it.";
+			next;
+			mes "[Stinky Merchant]";
+			mes "This is an ^DC143CAccessory^000000";
+			mes "and its defense is 5.";
+			mes "It also gives";
+			mes "VIT + 1, AGI + 1, DEX + 1, LUK + 1.";
+			next;
+			mes "[Stinky Merchant]";
+			mes "More details are...";
+			mes "SLOT : 1 / Refine : Unable / Destruction : Unable";
+			next;
+			break;
+		case 2: //Cat_Club
+			mes "It looks like it wouldn't hurt, don't you think so?";
+			mes "But I'm telling you, it can hurt someone.";
+			next;
+			mes "[Stinky Merchant]";
+			mes "This is a ^DC143CMace^000000 that increases 15% of damage to the animal type of monster.";
+			mes "Base ATK is 88.";
+			mes "The other details are";
+			mes "Weapon Lv : 1 / SLOT : 3 / Refine : Able / Destruction : Unable";
+			next;
+			break;
+		}
+		callfunc "F_mal_coin",1,"[Stinky Merchant]",.@names$[.@i],.@items[.@i],32,200,0;
+		next;
+	}
+}
 
-//[BACKPORT-UNRESOLVED:multiline-call] malangdo,150,135,5	script	Roving Merchant	495,{
-//[BACKPORT-UNRESOLVED:multiline-call] 	callfunc "F_mal_coin",0,"[Roving Merchant]",3;
-//[BACKPORT-UNRESOLVED:multiline-call] 	setarray .@items[1],12639,12637,12638,12640;
-//[BACKPORT-UNRESOLVED:multiline-call] 	setarray .@names$[1],"Flying Fish","Sow Bug","Dried Squid","Starfish";
-//[BACKPORT-UNRESOLVED:multiline-call] 	while(1) {
-//[BACKPORT-UNRESOLVED:multiline-call] 		.@i = select(
-//[BACKPORT-UNRESOLVED:multiline-call] 			"[Flying Fish] 200 Cans",
-//[BACKPORT-UNRESOLVED:multiline-call] 			"[Sow Bug] 200 Cans",
-//[BACKPORT-UNRESOLVED:multiline-call] 			"[Dried Squid] 200 Cans",
-//[BACKPORT-UNRESOLVED:multiline-call] 			"[Starfish] 200 Cans",
-//[BACKPORT-UNRESOLVED:multiline-call] 			"End purchasing."
-//[BACKPORT-UNRESOLVED:multiline-call] 		);
-//[BACKPORT-UNRESOLVED:multiline-call] 		if (.@i == 5) {
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "[Roving Merchant]";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "Well, then. I'll see you next time.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "Goodbye.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			close;
-//[BACKPORT-UNRESOLVED:multiline-call] 		}
-//[BACKPORT-UNRESOLVED:multiline-call] 		mes "[Roving Merchant]";
-//[BACKPORT-UNRESOLVED:multiline-call] 		mes "Are you interested in ^0000FF["+.@names$[.@i]+"]^000000?";
-//[BACKPORT-UNRESOLVED:multiline-call] 		switch(.@i) {
-//[BACKPORT-UNRESOLVED:multiline-call] 		case 1: //Flying_Fish_Box
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "This is the one that flies";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "with a big pectoral.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			next;
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "[Roving Merchant]";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "This is a ^DC143CThrowing Weapon^000000.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "Of course, it can give fatal wounds to the enemy";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "at a certain rate when attacking.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			next;
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "[Roving Merchant]";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "Its property is neutral and ATK is 50.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			next;
-//[BACKPORT-UNRESOLVED:multiline-call] 			break;
-//[BACKPORT-UNRESOLVED:multiline-call] 		case 2: //Gong_Bug_Pocket
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "In that case, I'll explain for you.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "This is a ^DC143CBullet^000000 which stuns the enemy at a certain rate when attacking.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			next;
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "[Roving Merchant]";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "I feel somthing bad";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "is moving in my pocket but...";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "it is neutral property and its ATK is 50.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			next;
-//[BACKPORT-UNRESOLVED:multiline-call] 			break;
-//[BACKPORT-UNRESOLVED:multiline-call] 		case 3: //Dried_Squid_Box
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "I'll explain about this item.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "This is a ^DC143CThrowing Weapon^000000 which causes darkness at a certain rate.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "It's neutral property and its ATK is 50.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			next;
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "[Roving Merchant]";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "It is compressed";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "and put into a very small box,";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "so be careful when you open it.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			next;
-//[BACKPORT-UNRESOLVED:multiline-call] 			break;
-//[BACKPORT-UNRESOLVED:multiline-call] 		case 4: //Starfish_Box
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "I'll explain about this item.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "This is a ^DC143CThrowing Weapon^000000 which stuns the enemy at a certain rate.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			next;
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "[Roving Merchant]";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "It is perfectly organized and packed";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "so you can't even see inside.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			mes "It is neutral property and its ATK is 110.";
-//[BACKPORT-UNRESOLVED:multiline-call] 			next;
-//[BACKPORT-UNRESOLVED:multiline-call] 			break;
-//[BACKPORT-UNRESOLVED:multiline-call] 		}
-//[BACKPORT-UNRESOLVED:multiline-call] 		mes "[Roving Merchant]";
-//[BACKPORT-UNRESOLVED:multiline-call] 		mes "For your information,";
-//[BACKPORT-UNRESOLVED:multiline-call] 		mes "one box contains";
-//[BACKPORT-UNRESOLVED:multiline-call] 		mes "200 units.";
-//[BACKPORT-UNRESOLVED:multiline-call] 		next;
-//[BACKPORT-UNRESOLVED:multiline-call] 		callfunc "F_mal_coin",1,"[Roving Merchant]",.@names$[.@i],.@items[.@i],0,200,0;
-//[BACKPORT-UNRESOLVED:multiline-call] 		next;
-//[BACKPORT-UNRESOLVED:multiline-call] 	}
-//[BACKPORT-UNRESOLVED:multiline-call] }
+malangdo,150,135,5	script	Roving Merchant	495,{
+	callfunc "F_mal_coin",0,"[Roving Merchant]",3;
+	setarray .@items[1],12639,12637,12638,12640;
+	setarray .@names$[1],"Flying Fish","Sow Bug","Dried Squid","Starfish";
+	while(1) {
+		set .@i, select( "[Flying Fish] 200 Cans", "[Sow Bug] 200 Cans", "[Dried Squid] 200 Cans", "[Starfish] 200 Cans", "End purchasing." );
+		if (.@i == 5) {
+			mes "[Roving Merchant]";
+			mes "Well, then. I'll see you next time.";
+			mes "Goodbye.";
+			close;
+		}
+		mes "[Roving Merchant]";
+		mes "Are you interested in ^0000FF["+.@names$[.@i]+"]^000000?";
+		switch(.@i) {
+		case 1: //Flying_Fish_Box
+			mes "This is the one that flies";
+			mes "with a big pectoral.";
+			next;
+			mes "[Roving Merchant]";
+			mes "This is a ^DC143CThrowing Weapon^000000.";
+			mes "Of course, it can give fatal wounds to the enemy";
+			mes "at a certain rate when attacking.";
+			next;
+			mes "[Roving Merchant]";
+			mes "Its property is neutral and ATK is 50.";
+			next;
+			break;
+		case 2: //Gong_Bug_Pocket
+			mes "In that case, I'll explain for you.";
+			mes "This is a ^DC143CBullet^000000 which stuns the enemy at a certain rate when attacking.";
+			next;
+			mes "[Roving Merchant]";
+			mes "I feel somthing bad";
+			mes "is moving in my pocket but...";
+			mes "it is neutral property and its ATK is 50.";
+			next;
+			break;
+		case 3: //Dried_Squid_Box
+			mes "I'll explain about this item.";
+			mes "This is a ^DC143CThrowing Weapon^000000 which causes darkness at a certain rate.";
+			mes "It's neutral property and its ATK is 50.";
+			next;
+			mes "[Roving Merchant]";
+			mes "It is compressed";
+			mes "and put into a very small box,";
+			mes "so be careful when you open it.";
+			next;
+			break;
+		case 4: //Starfish_Box
+			mes "I'll explain about this item.";
+			mes "This is a ^DC143CThrowing Weapon^000000 which stuns the enemy at a certain rate.";
+			next;
+			mes "[Roving Merchant]";
+			mes "It is perfectly organized and packed";
+			mes "so you can't even see inside.";
+			mes "It is neutral property and its ATK is 110.";
+			next;
+			break;
+		}
+		mes "[Roving Merchant]";
+		mes "For your information,";
+		mes "one box contains";
+		mes "200 units.";
+		next;
+		callfunc "F_mal_coin",1,"[Roving Merchant]",.@names$[.@i],.@items[.@i],0,200,0;
+		next;
+	}
+}
 
 // Eclage
 //============================================================
