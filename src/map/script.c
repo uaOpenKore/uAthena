@@ -3928,6 +3928,7 @@ BUILDIN_FUNC(npcspeed); // [Valaris]
 BUILDIN_FUNC(npcwalkto); // [Valaris]
 BUILDIN_FUNC(npcstop); // [Valaris]
 BUILDIN_FUNC(getmapxy);
+BUILDIN_FUNC(insertchar); // [merc]
 BUILDIN_FUNC(sscanf); // [eden]
 BUILDIN_FUNC(consumeitem);  //get map position for player/npc/pet/mob by Lorky [Lupus]
 BUILDIN_FUNC(checkoption1); // [celest]
@@ -4324,6 +4325,7 @@ struct script_function buildin_func[] = {
 	BUILDIN_DEF(npcstop,""), // [Valaris]
 	BUILDIN_DEF(sscanf,"ss*"), // [eden]
 	BUILDIN_DEF(consumeitem,"v"),
+	BUILDIN_DEF(insertchar,"ssi"), // [merc]
 	BUILDIN_DEF(getmapxy,"siii*"),	//by Lorky [Lupus]
 	BUILDIN_DEF(checkoption1,"i"),
 	BUILDIN_DEF(checkoption2,"i"),
@@ -12050,6 +12052,25 @@ BUILDIN_FUNC(consumeitem)
 	}
 	if (id->script)
 		run_script(id->script, 0, sd->bl.id, fake_nd->bl.id);
+	return 0;
+}
+
+/// [merc] insertchar("<string>","<char>",<index>): the string with the first char of <char> put in at <index>
+/// (clamped to the string).
+BUILDIN_FUNC(insertchar)
+{
+	const char* str = script_getstr(st,2);
+	const char* c = script_getstr(st,3);
+	int index = script_getnum(st,4);
+	int len = (int)strlen(str);
+	char* out;
+	if (index < 0) index = 0;
+	if (index > len) index = len;
+	out = (char*)aMallocA(len + 2);
+	memcpy(out, str, index);
+	out[index] = c[0] ? c[0] : ' ';
+	memcpy(out + index + 1, str + index, len - index + 1);
+	script_pushstr(st, out);
 	return 0;
 }
 
