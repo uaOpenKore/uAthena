@@ -2583,8 +2583,10 @@ int npc_parse_mob(char* w1, char* w2, char* w3, char* w4)
 		return 1;
 	}
 	// [tkmission] this monster lives in the world, even when another map-server instance hosts the map
-	if (num > 0 && mobdb_checkid(class_))
+	if (num > 0 && mobdb_checkid(class_)) {
 		mob_set_spawned(class_);
+		mob_set_spawned_at(class_, mapindex_name2id(mapname), num); // [tkhint]
+	}
 	mode =  map_mapname2mapid(mapname);
 	if (mode < 0) //Not loaded on this map-server instance.
 		return 1;

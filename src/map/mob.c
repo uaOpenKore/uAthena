@@ -267,6 +267,64 @@ int mob_is_spawned(int class_)
 	return class_ > 0 && class_ < MAX_MOB_DB && mob_spawned[class_];
 }
 
+// [tkhint] Where each monster spawns, one entry per spawn line, for the Taekwon Mission hint (S. 2026-11-30).
+struct mob_where { short class_; unsigned short mapindex; int num; };
+static struct mob_where* mob_where_list = NULL;
+static int mob_where_num = 0, mob_where_max = 0;
+
+void mob_set_spawned_at(int class_, unsigned short mapindex, int num)
+{
+	if (!mapindex || num <= 0)
+		return;
+	if (mob_where_num == mob_where_max) {
+		mob_where_max += 1024;
+		RECREATE(mob_where_list, struct mob_where, mob_where_max);
+	}
+	mob_where_list[mob_where_num].class_ = (short)class_;
+	mob_where_list[mob_where_num].mapindex = mapindex;
+	mob_where_list[mob_where_num].num = num;
+	mob_where_num++;
+}
+
+/// 'Taekwon Mission: <name> -- found on <map> (<n>), ...' to sd: up to 4 maps with the most of class_.
+void mob_mission_hint(struct map_session_data* sd, int class_)
+{
+	unsigned short maps[64];
+	int counts[64], n = 0, i, j, k;
+	char buf[256];
+	size_t len;
+	if (!sd || !mobdb_checkid(class_))
+		return;
+	for (i = 0; i < mob_where_num; i++) {
+		if (mob_where_list[i].class_ != class_)
+			continue;
+		ARR_FIND(0, n, j, maps[j] == mob_where_list[i].mapindex);
+		if (j < n)
+			counts[j] += mob_where_list[i].num;
+		else if (n < ARRAYLENGTH(maps)) {
+			maps[n] = mob_where_list[i].mapindex;
+			counts[n++] = mob_where_list[i].num;
+		}
+	}
+	len = snprintf(buf, sizeof(buf), "Taekwon Mission: %s", mob_db(class_)->jname);
+	for (k = 0; k < 4 && k < n; k++) {
+		int best = k;
+		for (j = k + 1; j < n; j++)
+			if (counts[j] > counts[best]) best = j;
+		if (best != k) {
+			unsigned short tm = maps[k]; int tc = counts[k];
+			maps[k] = maps[best]; counts[k] = counts[best];
+			maps[best] = tm; counts[best] = tc;
+		}
+		if (len < sizeof(buf))
+			len += snprintf(buf + len, sizeof(buf) - len, "%s%s (%d)", k ? ", " : " -- found on ",
+				mapindex_id2name(maps[k]), counts[k]);
+	}
+	if (n > 4 && len < sizeof(buf))
+		snprintf(buf + len, sizeof(buf) - len, " and %d more maps", n - 4);
+	clif_displaymessage(sd->fd, buf);
+}
+
 int mob_get_random_id(int type, int flag, int lv)
 {
 	struct mob_db *mob;
@@ -1946,6 +2004,7 @@ int mob_dead(struct mob_data *md, struct block_list *src, int type)
 				pc_setglobalreg(sd,"TK_MISSION_ID", temp);
 				sd->mission_count = 0;
 				clif_mission_info(sd, temp, 0);
+				mob_mission_hint(sd, temp); // [tkhint]
 			}
 			pc_setglobalreg(sd,"TK_MISSION_COUNT", sd->mission_count);
 		}
