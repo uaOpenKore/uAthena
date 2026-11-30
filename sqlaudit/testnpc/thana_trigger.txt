@@ -1,0 +1,6 @@
+// thana_e2e only: a clickable stand-in for the boss's death -- runs #Death::OnThanaDead with the clicking
+// player attached, as mob_dead does for the player who killed the summoned Thanatos.
+thana_boss,141,129,4	script	ThanaE2E	111,{
+	doevent "#Death::OnThanaDead";
+	end;
+}
