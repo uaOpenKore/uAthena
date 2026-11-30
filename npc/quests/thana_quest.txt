@@ -2583,6 +2583,16 @@ OnWave:
 	end;
 
 OnThanaDead:
+	// [mvpannounce] the tower's Thanatos is summoned by the quest, not spawned, so the map-server's respawn
+	// announce never saw it and BornRok's MVP timer did not start (S. 2026-11-30). The tower opens for a new
+	// summon when #thanatimer resets it 2 h after this death: announce that, in mob_setdelayspawn's format
+	// (BornRok parses "[MVP] <name> was defeated [by <player> ]on <map>. Back in H:MM:SS.").
+	if (getbattleflag("mvp_respawn_announce")) {
+		if (playerattached())
+			announce "[MVP] Thanatos Phantom was defeated by " + strcharinfo(0) + " on thana_boss. Back in 2:00:00.",0;
+		else
+			announce "[MVP] Thanatos Phantom was defeated on thana_boss. Back in 2:00:00.",0;
+	}
 	donpcevent "#thanatimer::OnActive";
 	set $@thana_summon,6;
 	end;
