@@ -86,7 +86,7 @@ static struct tm ev_tm_b;	// vCxgp
 static struct eri *timer_event_ers; //For the npc timer data. [Skotlex]
 
 //For holding the view data of npc classes. [Skotlex]
-static struct view_data npc_viewdb[MAX_NPC_CLASS + 1]; // npcdb_checkid accepts MAX_NPC_CLASS itself
+static struct view_data npc_viewdb[NPC_CLASS_SLOTS]; // npcdb_checkid accepts MAX_NPC_CLASS itself; [npc3] by npc_class_slot
 
 static struct script_event_s
 {	//Holds pointers to the commonly executed scripts for speedup. [Skotlex]
@@ -101,7 +101,7 @@ struct view_data* npc_get_viewdata(int class_)
 	if (class_ == INVISIBLE_CLASS)
 		return &npc_viewdb[0];
 	if (npcdb_checkid(class_) || class_ == WARP_CLASS)
-		return &npc_viewdb[class_];
+		return &npc_viewdb[npc_class_slot(class_)];
 	return NULL;
 }
 /*==========================================
@@ -134,6 +134,80 @@ int npc_enable_sub(struct block_list *bl, va_list ap)
 	//aFree(name);
 	return 0;
 }
+/// [cloak] rAthena's cloaked NPCs (S. 2026-11-30): true when nd is hidden from sd -- its own state, flipped for
+/// the players in whose sd->cloak_npc it is. A hidden NPC is not sent to that player at all, nor clickable or
+/// touchable by them.
+bool npc_is_cloaked(struct npc_data* nd, struct map_session_data* sd)
+{
+	int i;
+	if (!nd || !nd->cloakuse || !sd)
+		return false;
+	for (i = 0; i < sd->cloak_npc_num; i++)
+		if (sd->cloak_npc[i] == nd->bl.id)
+			return !nd->cloak;
+	return nd->cloak ? true : false;
+}
+
+/// Shows or hides nd on sd's screen after its cloak state for sd changed; shown on top of its touch area fires
+/// OnTouch, as enablenpc does.
+static void npc_cloak_refresh(struct npc_data* nd, struct map_session_data* sd)
+{
+	if (!sd->fd || nd->bl.m < 0 || sd->bl.m != nd->bl.m ||
+		abs(sd->bl.x - nd->bl.x) > AREA_SIZE || abs(sd->bl.y - nd->bl.y) > AREA_SIZE)
+		return;
+	if (npc_is_cloaked(nd, sd)) {
+		clif_clearunit_single(nd->bl.id, 0, sd->fd);
+		return;
+	}
+	clif_getareachar_unit(sd, &nd->bl);
+	if (nd->bl.subtype == SCRIPT && (nd->u.scr.xs > 0 || nd->u.scr.ys > 0) &&
+		!(nd->sc.option & OPTION_INVISIBLE) && sd->areanpc_id != nd->bl.id &&
+		abs(sd->bl.x - nd->bl.x) <= nd->u.scr.xs && abs(sd->bl.y - nd->bl.y) <= nd->u.scr.ys) {
+		char name[50];
+		sd->areanpc_id = nd->bl.id;
+		snprintf(name, sizeof(name), "%s::OnTouch", nd->exname);
+		npc_event(sd, name, 0);
+	}
+}
+
+/// cloakonnpc / cloakoffnpc for one player: nd is hidden (cloak) or shown to sd only.
+void npc_cloak_target(struct npc_data* nd, struct map_session_data* sd, bool cloak)
+{
+	int i;
+	nd->cloakuse = 1;
+	ARR_FIND(0, sd->cloak_npc_num, i, sd->cloak_npc[i] == nd->bl.id);
+	if (cloak == (nd->cloak != 0)) { // the same as for everyone: no exception
+		if (i < sd->cloak_npc_num)
+			sd->cloak_npc[i] = sd->cloak_npc[--sd->cloak_npc_num];
+	} else if (i == sd->cloak_npc_num) {
+		if (sd->cloak_npc_num == sd->cloak_npc_max) {
+			sd->cloak_npc_max += 16;
+			RECREATE(sd->cloak_npc, int, sd->cloak_npc_max);
+		}
+		sd->cloak_npc[sd->cloak_npc_num++] = nd->bl.id;
+	}
+	npc_cloak_refresh(nd, sd);
+}
+
+static int npc_cloak_all_sub(struct map_session_data* sd, va_list ap)
+{
+	struct npc_data* nd = va_arg(ap, struct npc_data*);
+	int i;
+	ARR_FIND(0, sd->cloak_npc_num, i, sd->cloak_npc[i] == nd->bl.id);
+	if (i < sd->cloak_npc_num)
+		sd->cloak_npc[i] = sd->cloak_npc[--sd->cloak_npc_num];
+	npc_cloak_refresh(nd, sd);
+	return 0;
+}
+
+/// cloakonnpc / cloakoffnpc for everyone: the per-player exceptions for nd are dropped, as in rAthena.
+void npc_cloak_all(struct npc_data* nd, bool cloak)
+{
+	nd->cloakuse = 1;
+	nd->cloak = cloak ? 1 : 0;
+	clif_foreachclient(npc_cloak_all_sub, nd);
+}
+
 int npc_enable(const char* name, int flag)
 {
 	struct npc_data* nd = strdb_get(npcname_db, name);
@@ -169,6 +243,12 @@ int npc_enable(const char* name, int flag)
  *------------------------------------------*/
 struct npc_data* npc_name2id(const char* name)
 {
+	char key[NAME_LENGTH+1];
+	if (strlen(name) > NAME_LENGTH) { // [cloak] an NPC keeps the first 24 chars of its name (rAthena: 50)
+		memcpy(key, name, NAME_LENGTH);
+		key[NAME_LENGTH] = '\0';
+		name = key;
+	}
 	return (struct npc_data *) strdb_get(npcname_db, name);
 }
 
@@ -1004,7 +1084,7 @@ int npc_touch_areanpc(struct map_session_data* sd, int m, int x, int y)
 			f=0;
 			continue;
 		}
-		if (map[m].npc[i]->renewal && !sd->state.renewal_npc) { // [rnpc] hidden from this client: no touch either
+		if ((map[m].npc[i]->renewal && !sd->state.renewal_npc) || npc_is_cloaked(map[m].npc[i], sd)) { // [rnpc] [cloak] hidden from this client: no touch either
 			f=0; // nothing found here is expected, not "some bug" (prod 26.11: 2056 of them)
 			continue;
 		}
@@ -1234,7 +1314,7 @@ int npc_click(struct map_session_data* sd, struct npc_data* nd)
 	if ((nd = npc_checknear(sd,&nd->bl)) == NULL)
 		return 1;
 	//Hidden/Disabled npc.
-	if (nd->class_ < 0 || nd->sc.option&(OPTION_INVISIBLE|OPTION_HIDE))
+	if (nd->class_ < 0 || nd->sc.option&(OPTION_INVISIBLE|OPTION_HIDE) || npc_is_cloaked(nd, sd)) // [cloak]
 		return 1;
 
 	switch(nd->bl.subtype) {
@@ -2015,6 +2095,20 @@ static int npc_skip_script(char* w1, char* w2, char* w3, char* w4, char* first_l
 	return 0;
 }
 
+static int npc_parse_state = 0; // [cloak] 1 CLOAKED, 2 HIDDEN, 3 DISABLED: the rAthena 'script(<state>)' header
+
+/// [cloak] The starting state of a new script NPC: its header's, else its duplicate() source's (as in rAthena).
+static void npc_apply_state(struct npc_data* nd, int src_id)
+{
+	int state = npc_parse_state;
+	struct npc_data* snd = src_id ? (struct npc_data*)map_id2bl(src_id) : NULL;
+	if (!state && snd && snd->bl.type == BL_NPC)
+		state = snd->cloak ? 1 : (snd->sc.option & OPTION_INVISIBLE) ? 3 : (snd->sc.option & OPTION_HIDE) ? 2 : 0;
+	if (state == 1) { nd->cloak = 1; nd->cloakuse = 1; }
+	else if (state == 2) nd->sc.option |= OPTION_HIDE;
+	else if (state == 3) nd->sc.option |= OPTION_INVISIBLE;
+}
+
 static int npc_parse_script(char* w1, char* w2, char* w3, char* w4, char* first_line, FILE* fp, int* lines, const char* file)
 {
 	int x, y, dir = 0, m, xs = 0, ys = 0, class_ = 0;	// [Valaris] thanks to fov
@@ -2167,6 +2261,7 @@ static int npc_parse_script(char* w1, char* w2, char* w3, char* w4, char* first_
 		nd->n = map_addnpc(m, nd);
 		nd->renewal = npc_renewal_only(nd->class_); // [rnpc]
 		status_change_init(&nd->bl);
+		npc_apply_state(nd, src_id); // [cloak]
 		unit_dataset(&nd->bl);
 		nd->ud.dir = dir;
 		npc_setcells(nd);
@@ -2187,6 +2282,7 @@ static int npc_parse_script(char* w1, char* w2, char* w3, char* w4, char* first_
 	} else {
 		// we skip map_addnpc, but still add it to the list of ID's
 		map_addiddb(&nd->bl);
+		npc_apply_state(nd, src_id); // [cloak] a floating source keeps it for its duplicate()s
 	}
 	strdb_put(npcname_db, nd->exname, nd);
 
@@ -2861,7 +2957,7 @@ static int npc_parse_mapcell(char* w1, char* w2, char* w3, char* w4)
 // look-alike sprite sent to a client without the renewal NPC sprites (the original uaRO.exe knows 46-125 and
 // 700-957 only; an unknown id must never reach it).
 static struct dbt* npc_sprite_name_db = NULL; // NAME (upper case) -> id
-static short npc_sprite_oldclient[MAX_NPC_CLASS + 1]; // id -> the id an old client gets (0 = itself)
+static short npc_sprite_oldclient[NPC_CLASS_SLOTS]; // id slot -> the id an old client gets (0 = itself)
 
 static void npc_read_sprite_db(void)
 {
@@ -2878,13 +2974,13 @@ static void npc_read_sprite_db(void)
 	}
 	while (fgets(line, sizeof(line), fp)) {
 		char* p;
-		if (line[0] == '/' || sscanf(line, "%d,%63[^,],%d", &id, name, &standin) != 3 || id < -1 || id > MAX_NPC_CLASS)
+		if (line[0] == '/' || sscanf(line, "%d,%63[^,],%d", &id, name, &standin) != 3 || id < -1 || (id >= 0 && npc_class_slot(id) < 0))
 			continue;
 		for (p = name; *p; p++) *p = TOUPPER(*p);
 		if (strdb_get(npc_sprite_name_db, name) == NULL)
 			strdb_put(npc_sprite_name_db, name, (void*)(intptr_t)(id + 2)); // +2: FAKE_NPC is -1, NULL means absent
 		if (id >= 0)
-			npc_sprite_oldclient[id] = (short)(standin == id ? 0 : standin);
+			npc_sprite_oldclient[npc_class_slot(id)] = (short)(standin == id ? 0 : standin);
 		n++;
 	}
 	fclose(fp);
@@ -2894,8 +2990,9 @@ static void npc_read_sprite_db(void)
 /// The sprite id an old client (no renewal NPC sprites) is sent for class_.
 int npc_sprite_for_oldclient(int class_)
 {
-	if (class_ >= 0 && class_ <= MAX_NPC_CLASS && npc_sprite_oldclient[class_])
-		return npc_sprite_oldclient[class_];
+	int s = npc_class_slot(class_); // [npc3]
+	if (s >= 0 && npc_sprite_oldclient[s])
+		return npc_sprite_oldclient[s];
 	return class_;
 }
 
@@ -2987,6 +3084,16 @@ void npc_parsesrcfile(const char* name)
 				ShowError("Could not parse file '%s', line '%i'.\n * %s %s %s %s\n",current_file,lines,w1,w2,w3,w4);
 				continue;
 			}
+		}
+
+		// [cloak] rAthena 'script(CLOAKED|HIDDEN|DISABLED)': a plain script with that starting state
+		npc_parse_state = 0;
+		if (count > 3 && strncmpi(w2, "script(", 7) == 0 && w2[strlen(w2)-1] == ')') {
+			if (strcmpi(w2+7, "CLOAKED)") == 0) npc_parse_state = 1;
+			else if (strcmpi(w2+7, "HIDDEN)") == 0) npc_parse_state = 2;
+			else if (strcmpi(w2+7, "DISABLED)") == 0) npc_parse_state = 3;
+			else ShowWarning("npc: unknown NPC state '%s' in file '%s', line '%d': loaded visible.\n", w2, current_file, lines);
+			w2[6] = '\0';
 		}
 
 		// }bvmF
@@ -3380,6 +3487,8 @@ int do_init_npc(void)
 	npc_viewdb[0].class_ = INVISIBLE_CLASS; //Invisible class is stored here.
 	for( i = 1; i <= MAX_NPC_CLASS; i++ )
 		npc_viewdb[i].class_ = i;
+	for( i = NPC_CLASS3_START + 1; i <= NPC_CLASS3_END; i++ ) // [npc3]
+		npc_viewdb[npc_class_slot(i)].class_ = i;
 
 	// comparing only the first 24 chars of labels that are 50 chars long isn't that nice
 	// will cause "duplicated" labels where actually no dup is...

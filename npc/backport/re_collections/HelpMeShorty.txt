@@ -99,7 +99,7 @@ OnInit:
 }
 
 //izlude,173,210,3	script	Mysterious Creature#fgtg01	4_GALAPAGO,5,5,{	// unknown OnTouch effect
-izlude,173,210,3	duplicate(dummy_cloaked_npc)	Mysterious Creature#fgtg01	4_GALAPAGO
+//[BACKPORT-ORPHAN:dummy_cloaked_npc] izlude,173,210,3	duplicate(dummy_cloaked_npc)	Mysterious Creature#fgtg01	4_GALAPAGO
 
 izlude,161,199,0	script	#fgtg01	HIDDEN_WARP_NPC,3,5,{
 	end;
@@ -173,7 +173,7 @@ payon_in01,193,23,3	script	Chanmo#fgtg01	1_F_ORIENT_01,{
 	close;
 }
 
-payon_in01,190,24,5	duplicate(dummy_cloaked_npc)	Shorty#fgtg004	4_GALAPAGO
+//[BACKPORT-ORPHAN:dummy_cloaked_npc] payon_in01,190,24,5	duplicate(dummy_cloaked_npc)	Shorty#fgtg004	4_GALAPAGO
 
 
 // Exchange npc. Step 2 of 2
@@ -277,7 +277,7 @@ OnInit:
 	end;
 }
 
-prt_fild10,315,189,7	duplicate(dummy_cloaked_npc)	Shorty#fgtg005	4_GALAPAGO
+//[BACKPORT-ORPHAN:dummy_cloaked_npc] prt_fild10,315,189,7	duplicate(dummy_cloaked_npc)	Shorty#fgtg005	4_GALAPAGO
 
 
 // Base for the dynamic npc

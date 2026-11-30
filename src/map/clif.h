@@ -189,6 +189,7 @@ void clif_guildstoragelist(struct map_session_data *sd,struct guild_storage *sto
 int clif_updateguildstorageamount(struct map_session_data *sd,struct guild_storage *stor);
 int clif_guildstorageitemadded(struct map_session_data *sd,struct guild_storage *stor,int index,int amount);
 
+void clif_getareachar_unit(struct map_session_data* sd, struct block_list *bl); // [cloak]
 int clif_insight(struct block_list *,va_list);	// map_forallinmovearea callback
 int clif_outsight(struct block_list *,va_list);	// map_forallinmovearea callback
 

@@ -22,7 +22,14 @@ struct view_data;
 //Since new npcs are added all the time, the max valid value is the one before the first mob (Scorpion = 1001)
 // [npcsprite] 400-699 are the renewal NPC sprites: shown as they are to BornRok, as a look-alike classic one to
 // the original client (npc_sprite_for_oldclient), which knows only 46-125 and 700-957.
-#define npcdb_checkid(id) ((id >=  46 && id <= 125) || id == 139 || (id >= 400 && id <= MAX_NPC_CLASS) || id == INVISIBLE_CLASS)
+#define NPC_CLASS3_START 10000 // [npc3] rAthena's NPC_RANGE3 (Renewal sprites), as far as the tables go
+#define NPC_CLASS3_END 10999
+#define npcdb_checkid(id) ((id >=  46 && id <= 125) || id == 139 || (id >= 400 && id <= MAX_NPC_CLASS) || id == INVISIBLE_CLASS || \
+	(id > NPC_CLASS3_START && id <= NPC_CLASS3_END))
+/// [npc3] Slot of an NPC class in the per-class tables: 0..MAX_NPC_CLASS, then the 10001-10999 range; -1 outside.
+#define npc_class_slot(c) ((c) >= 0 && (c) <= MAX_NPC_CLASS ? (c) : \
+	((c) > NPC_CLASS3_START && (c) <= NPC_CLASS3_END ? MAX_NPC_CLASS + (c) - NPC_CLASS3_START : -1))
+#define NPC_CLASS_SLOTS (MAX_NPC_CLASS + 1 + NPC_CLASS3_END - NPC_CLASS3_START)
 
 #ifdef PCRE_SUPPORT
 void npc_chat_finalize(struct npc_data* nd);
@@ -52,6 +59,9 @@ int npc_touch_areanpc(struct map_session_data* sd, int m, int x, int y);
 int npc_touch_areanpc2(struct block_list* bl); // [Skotlex]
 int npc_check_areanpc(int flag, int m, int x, int y, int range);
 int npc_click(struct map_session_data* sd, struct npc_data* nd);
+bool npc_is_cloaked(struct npc_data* nd, struct map_session_data* sd); // [cloak]
+void npc_cloak_target(struct npc_data* nd, struct map_session_data* sd, bool cloak);
+void npc_cloak_all(struct npc_data* nd, bool cloak);
 int npc_scriptcont(struct map_session_data* sd, int id);
 struct npc_data* npc_checknear(struct map_session_data* sd, struct block_list* bl);
 int npc_checknear2(struct map_session_data* sd, struct block_list* bl);

@@ -3962,7 +3962,11 @@ BUILDIN_FUNC(questinfo);
 BUILDIN_FUNC(setunittitle);
 BUILDIN_FUNC(mesitemlink);
 BUILDIN_FUNC(sprintf);
-BUILDIN_FUNC(cloaknpc);
+BUILDIN_FUNC(cloakonnpc);
+BUILDIN_FUNC(cloakoffnpc);
+BUILDIN_FUNC(cloakonnpcself);
+BUILDIN_FUNC(cloakoffnpcself);
+BUILDIN_FUNC(isnpccloaked);
 BUILDIN_FUNC(setpcblock);
 BUILDIN_FUNC(getpcblock);
 BUILDIN_FUNC(explode);
@@ -4299,7 +4303,7 @@ struct script_function buildin_func[] = {
 	BUILDIN_DEF(unitwarp,"isii"),
 	BUILDIN_DEF(unitattack,"iv?"),
 	BUILDIN_DEF(unitstop,"i"),
-	BUILDIN_DEF(unittalk,"is"),
+	BUILDIN_DEF(unittalk,"is?"),
 	BUILDIN_DEF(unitemote,"ii"),
 	BUILDIN_DEF(unitskilluseid,"iii?"), // originally by Qamera [Celest]
 	BUILDIN_DEF(unitskillusepos,"iiiii"), // [Celest]
@@ -4348,10 +4352,11 @@ struct script_function buildin_func[] = {
 	BUILDIN_DEF(setunittitle,"*"),
 	BUILDIN_DEF(mesitemlink,"i??"),
 	BUILDIN_DEF(sprintf,"s*"),
-	BUILDIN_DEF2(cloaknpc,"cloakonnpc","*"),
-	BUILDIN_DEF2(cloaknpc,"cloakoffnpc","*"),
-	BUILDIN_DEF2(cloaknpc,"cloakonnpcself","*"),
-	BUILDIN_DEF2(cloaknpc,"cloakoffnpcself","*"),
+	BUILDIN_DEF(cloakonnpc,"*"),
+	BUILDIN_DEF(cloakoffnpc,"*"),
+	BUILDIN_DEF(cloakonnpcself,"*"),
+	BUILDIN_DEF(cloakoffnpcself,"*"),
+	BUILDIN_DEF(isnpccloaked,"*"),
 	BUILDIN_DEF(setpcblock,"*"),
 	BUILDIN_DEF(getpcblock,"*"),
 	BUILDIN_DEF(explode,"rss"),
@@ -13345,6 +13350,11 @@ BUILDIN_FUNC(unittalk)
 		struct StringBuf sbuf;
 		StringBuf_Init(&sbuf);
 		StringBuf_Printf(&sbuf, "%s : %s", status_get_name(bl), message);
+		if (script_hasdata(st,4) && script_getnum(st,4) == 3) { // [cloak] bc_self: the attached player only
+			struct map_session_data* tsd = map_id2sd(st->rid);
+			if (tsd && bl->type != BL_PC)
+				clif_displaymessage(tsd->fd, StringBuf_Value(&sbuf));
+		} else
 		clif_message(bl, StringBuf_Value(&sbuf));
 		if( bl->type == BL_PC )
 			clif_displaymessage(((TBL_PC*)bl)->fd, StringBuf_Value(&sbuf));
@@ -13842,12 +13852,62 @@ BUILDIN_FUNC(getargcount)
 
 /////////////////////////////////////////////////////////////////////
 // [rcmds2] The second batch of rAthena commands for the backport files (S. 2026-11-30, "do everything").
-// questinfo / setunittitle / cloak*npc* / setpcblock / clear draw or block things through packets the old
+// questinfo / setunittitle / setpcblock / clear draw or block things through packets the old
 // client lacks: here they do nothing (an NPC stays visible, a quest icon is not drawn).
 //
 BUILDIN_FUNC(questinfo) { return 0; }
 BUILDIN_FUNC(setunittitle) { return 0; }
-BUILDIN_FUNC(cloaknpc) { return 0; }
+/// [cloak] cloakonnpc / cloakoffnpc {"<npc name>"{,<char id>}}: hide / show an NPC for everyone, or for one
+/// player; cloakonnpcself / cloakoffnpcself {"<npc name>"}: for the attached player. No name = this NPC.
+static int buildin_cloak_common(struct script_state* st, bool cloak, bool self)
+{
+	struct npc_data* nd;
+	struct map_session_data* sd = NULL;
+	if (script_hasdata(st,2))
+		nd = npc_name2id(script_getstr(st,2));
+	else
+		nd = (struct npc_data*)map_id2bl(st->oid);
+	if (!nd || nd->bl.type != BL_NPC) {
+		ShowError("buildin_cloak: no such NPC '%s'.\n", script_hasdata(st,2) ? script_getstr(st,2) : "(this)");
+		return 0;
+	}
+	if (script_hasdata(st,3)) {
+		if ((sd = map_charid2sd(script_getnum(st,3))) == NULL) {
+			ShowError("buildin_cloak: NPC '%s' on a character %d that is not online.\n", nd->exname, script_getnum(st,3));
+			return 0;
+		}
+	} else if (self) {
+		if ((sd = script_rid2sd(st)) == NULL)
+			return 0;
+	}
+	if (sd)
+		npc_cloak_target(nd, sd, cloak);
+	else
+		npc_cloak_all(nd, cloak);
+	return 0;
+}
+BUILDIN_FUNC(cloakonnpc) { return buildin_cloak_common(st, true, false); }
+BUILDIN_FUNC(cloakoffnpc) { return buildin_cloak_common(st, false, false); }
+BUILDIN_FUNC(cloakonnpcself) { return buildin_cloak_common(st, true, true); }
+BUILDIN_FUNC(cloakoffnpcself) { return buildin_cloak_common(st, false, true); }
+
+/// isnpccloaked {"<npc name>"{,<char id>}}: 1 when the NPC is hidden from that player (or the attached one).
+BUILDIN_FUNC(isnpccloaked)
+{
+	struct npc_data* nd;
+	struct map_session_data* sd;
+	if (script_hasdata(st,2))
+		nd = npc_name2id(script_getstr(st,2));
+	else
+		nd = (struct npc_data*)map_id2bl(st->oid);
+	if (!nd || nd->bl.type != BL_NPC) {
+		script_pushint(st, 0);
+		return 0;
+	}
+	sd = script_hasdata(st,3) ? map_charid2sd(script_getnum(st,3)) : map_id2sd(st->rid);
+	script_pushint(st, sd ? npc_is_cloaked(nd, sd) : nd->cloak);
+	return 0;
+}
 BUILDIN_FUNC(setpcblock) { return 0; }
 BUILDIN_FUNC(getpcblock) { script_pushint(st, 0); return 0; }
 BUILDIN_FUNC(clear) { return 0; }

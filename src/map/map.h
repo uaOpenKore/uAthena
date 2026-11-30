@@ -647,6 +647,8 @@ struct map_session_data {
 	unsigned char head_dir; //0: Look forward. 1: Look right, 2: Look left.
 	unsigned int client_tick;
 	int npc_id,areanpc_id,npc_shopid;
+	int* cloak_npc; // [cloak] NPC ids whose cloak state is the opposite of their own for this player
+	int cloak_npc_num, cloak_npc_max;
 	int npc_item_flag; //Marks the npc_id with which you can use items during interactions with said npc (see script command enable_itemuse)
 	int npc_menu;
 	int npc_amount;
@@ -936,7 +938,9 @@ struct npc_data {
 	short class_;
 	short speed;
 	char name[NAME_LENGTH];
-	char exname[NAME_LENGTH];
+	char exname[NAME_LENGTH+1]; // [cloak] +1: a 24-char name stays terminated (npc_name2id cuts longer ones)
+	unsigned char cloak;    // [cloak] hidden from everyone (script(CLOAKED) / cloakonnpc) but sd->cloak_npc exceptions
+	unsigned char cloakuse; // [cloak] any cloak state was ever set: its look goes out per viewer
 	unsigned char renewal; // [rnpc] loaded from npc/backport (a Renewal NPC): a client without the renewal NPCs never sees it
 	int chat_id;
 	t_tick next_walktime;

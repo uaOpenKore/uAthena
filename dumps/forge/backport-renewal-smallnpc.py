@@ -186,7 +186,8 @@ def adapt_text(text):
         # display state to the definition. uAthena's parser has no such state -> drop the
         # '(STATE)' so the NPC (and its duplicates) load as a normal NPC. Renewal-only
         # cosmetic; the dummy templates use sprite -1 (already invisible) anyway.
-        m_ss = re.sub(r'(\t)script\(\w+\)(\t)', r'\1script\2', line)
+        # [cloak] 2026-11-30: the engine has the states now -> kept (was: dropped).
+        m_ss = line
         if m_ss != line:
             line = m_ss
             events.append(("ADAPT", "script-dropstate", stripped))

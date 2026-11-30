@@ -756,6 +756,8 @@ def gen():
             body = re.sub(r'(?<![."\w])' + re.escape(fn) + r'\s*\(', f'callfunc("{fn}",', body)
         bodies[nm] = body
     live = set(EXIST_NAMES)
+    # the rAthena global templates (dummy_cloaked_npc ...) load before every backport file (npc/backport/re_other)
+    live |= set(npc_names(read(os.path.join(UA_ROOT, "npc", "backport", "re_other", "global_npcs.txt"))))
     for body in bodies.values():
         live |= defined_in(body)
     live.discard("")
