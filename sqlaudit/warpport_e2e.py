@@ -29,11 +29,17 @@ def cells(m):
             g = zlib.decompress(b[pos:pos + clen]) if comp else b[pos:pos + xs * ys]
             _cache[m] = lambda x, y: 0 <= x < xs and 0 <= y < ys and g[x + y * xs] not in (1, 5)
             return _cache[m]
+    gp = "/GRF/data/%s.gat" % m  # not in the cache yet: the .gat itself
+    if os.path.exists(gp):
+        g = open(gp, "rb").read(); xs, ys = struct.unpack_from("<II", g, 6)
+        t = [struct.unpack_from("<I", g, 14 + 20 * i + 16)[0] for i in range(xs * ys)]
+        _cache[m] = lambda x, y: 0 <= x < xs and 0 <= y < ys and t[x + y * xs] not in (1, 5)
+        return _cache[m]
 def walk(sock, x, y):
     sock.sendall(struct.pack("<H", 0xA7) + bytes(3) + bytes([(x >> 2) & 0xFF, ((x << 6) | ((y >> 4) & 0x3F)) & 0xFF, (y << 4) & 0xFF]))
 warps = []
 for f in FILES:
-    for l in open(os.path.join(run, "npc", f)):
+    for l in open(os.path.join(run, "npc", f) if os.path.exists(os.path.join(run, "npc", f)) else os.path.join(run, "npc/warps", f)):
         c = l.rstrip("\n").split("\t")
         if len(c) >= 4 and c[1] == "warp":
             s = c[0].split(","); d = c[3].split(",")
