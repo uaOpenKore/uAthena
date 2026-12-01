@@ -14282,7 +14282,14 @@ static int refine2_isok(struct map_session_data* sd, int idx)
 static int refine2_classic_chance(struct map_session_data* sd, int idx)
 {
 	int wlv = sd->inventory_data[idx]->type == IT_WEAPON ? sd->inventory_data[idx]->wlv : 0;
-	return status_refine20_chance(wlv, sd->status.inventory[idx].refine);
+	int c = status_refine20_chance(wlv, sd->status.inventory[idx].refine);
+	// [refine20] stats help above the safe levels (S. 2026-12-01, no cap): +1% per 13 DEX (130 = +10%), +1% per 14 LUK
+	// (140 = +10%), smooth, the full stats (gear and buffs)
+	if (c > 0 && c < 10000) {
+		c += sd->battle_status.dex * 100 / 13 + sd->battle_status.luk * 100 / 14;
+		if (c > 10000) c = 10000;
+	}
+	return c;
 }
 
 // [refine2armor] Armor is refined the original way (S. 2026-12-01, after +99 armor made a char immune to
@@ -14399,6 +14406,11 @@ BUILDIN_FUNC(refine2_do)
 			refine2_update(sd, idx, n, 0);
 			pc_setreg(sd, add_str("@refine2_level"), n);
 			script_pushint(st, 0);
+		} else if (rnd_value(0, 99) < 1) { // [refine20] 1% of the failures only drop 1 level (S. 2026-12-01)
+			cur = cur > 1 ? cur - 1 : 0;
+			refine2_update(sd, idx, cur, 1);
+			pc_setreg(sd, add_str("@refine2_level"), cur);
+			script_pushint(st, 3);
 		} else if (prot) {
 			cur = cur > 3 ? cur - 3 : 0;
 			refine2_update(sd, idx, cur, 1);

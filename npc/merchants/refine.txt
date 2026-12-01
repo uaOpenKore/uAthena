@@ -522,18 +522,22 @@ function	script	F_RefineGuide	{
 				mes "Я точу зброю й обладунки до ^0000FF+20^000000.";
 				mes "Перші рівні безпечні, як і раніше (обладунки до +4, зброя 1 рівня до +7, 2 — до +6, 3 — до +5, 4 — до +4).";
 				mes "Далі шанс рівно спадає аж до +20: з 60% до 10% для обладунків і зброї 4 рівня, з 60% до 20% для зброї 1-3 рівня.";
+				mes "Твої ^0000FFDEX^000000 і ^0000FFLUK^000000 (з речами й бафами) додають до шансу: +1% за кожні 13 DEX і +1% за кожні 14 LUK.";
 				next;
 				mes "[" + @name$ + "]";
 				mes "Якщо не вийде, річ ^CC0000ламається^000000. Шанс я завжди скажу перед спробою.";
+				mes "Іноді (1 раз зі 100 невдач) річ лише втрачає 1 рівень.";
 				mes "Але з HD-захистом (^0000FFHD Oridecon^000000 + ^0000FFHD Bradium^000000, для обладунків ^0000FFHD Elunium^000000 + ^0000FFHD Carnium^000000 замість звичайних) річ не ламається, а втрачає 3 рівні.";
 				mes "Можу точити і вдягнене, і те, що лежить у сумці.";
 			} else {
 				mes "I refine weapons and armor up to ^0000FF+20^000000.";
 				mes "The first levels are safe as before (armor to +4, weapon level 1 to +7, 2 to +6, 3 to +5, 4 to +4).";
 				mes "Then the chance falls in even steps all the way to +20: from 60% to 10% for armor and level 4 weapons, to 20% for level 1-3 weapons.";
+				mes "Your ^0000FFDEX^000000 and ^0000FFLUK^000000 (with gear and buffs) add to it: +1% per 13 DEX and +1% per 14 LUK.";
 				next;
 				mes "[" + @name$ + "]";
 				mes "If it fails, the item ^CC0000breaks^000000. I always tell you the chance before you try.";
+				mes "Sometimes (1 failure in 100) the item only loses 1 level.";
 				mes "With HD protection (^0000FFHD Oridecon^000000 + ^0000FFHD Bradium^000000, for armor ^0000FFHD Elunium^000000 + ^0000FFHD Carnium^000000, in place of the plain ones) it does not break but loses 3 levels.";
 				mes "I can refine what you wear and what you carry in your bag.";
 			}
