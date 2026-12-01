@@ -261,10 +261,10 @@ function	script	F_Ref2Pct	{
 function	script	refinemain	{
 	mes "[" + @name$ + "]";
 	if (#gl_lang == 1) {
-		mes "Я зброяр... Я можу покращити будь-яку зброю або обладунок — аж до ^0000FF+99^000000.";
+		mes "Я зброяр... Зброю я покращую аж до ^0000FF+99^000000, обладунки — до ^0000FF+10^000000.";
 		mes "Вдягнене чи з сумки — неважливо.";
 	} else {
-		mes "I am the Armsmith... I can refine any weapon or piece of armor, all the way up to ^0000FF+99^000000.";
+		mes "I am the Armsmith... I refine weapons all the way up to ^0000FF+99^000000, armor up to ^0000FF+10^000000.";
 		mes "Worn or in your bag, it doesn't matter.";
 	}
 	next;
@@ -341,10 +341,12 @@ L_Item:
 		set .@hdmain, 6241; // HD Elunium
 		set .@protid, 6223; // Carnium
 		set .@hdprot, 6225; // HD Carnium
-		setarray .@ex[0], 919, 10, 998, 5, 0, 0;  // Animal Skin 10, Iron 5
+		setarray .@ex[0], 0, 0, 0, 0, 0, 0;  // [refine2armor] armor the original way: 1 Elunium + 2000 zeny
 		set .@fee, 2000;
 	}
 	set .@protn, .@lv <= 40 ? 1 : .@lv <= 60 ? 3 : .@lv <= 80 ? 5 : 10;
+	set .@nmain, .@weapon ? .@lv : 1;  // Oridecon x the level for weapons; armor takes 1 Elunium
+	if (!.@weapon) goto L_ArmorOpts;
 
 L_Opts:
 	set .@ch, refine2_chance(.@idx, .@hd, .@hdb);
@@ -395,9 +397,33 @@ L_Opts:
 	case 7: close;
 	}
 
+	goto L_Check;
+
+L_ArmorOpts:
+	// [refine2armor] armor the original way (S. 2026-12-01): up to +10, the original chances, a failure breaks it
+	set .@ch, refine2_chance(.@idx, 0, 0);
+	mes "[" + @name$ + "]";
+	mes "^0000FF" + getitemname(.@iid) + "^000000  +" + .@ref + " -> +" + .@lv;
+	if (#gl_lang == 1) {
+		mes "Шанс: ^008800" + callfunc("F_Ref2Pct", .@ch) + "^000000";
+		if (.@ch < 10000) mes "Якщо не вийде, річ ^CC0000зламається^000000.";
+		mes "Потрібно: 1 " + getitemname(.@main) + " (є " + countitem(.@main) + ")";
+	} else {
+		mes "Chance: ^008800" + callfunc("F_Ref2Pct", .@ch) + "^000000";
+		if (.@ch < 10000) mes "On failure the item ^CC0000breaks^000000.";
+		mes "Needs: 1 " + getitemname(.@main) + " (have " + countitem(.@main) + ")";
+	}
+	mes "       " + .@fee + " Zeny";
+	next;
+	if (#gl_lang == 1) set .@m, select("^008800Точити!^000000:Інша річ:Скасувати");
+	else set .@m, select("^008800Refine!^000000:Another item:Cancel");
+	if (.@m == 2) goto L_Pick;
+	if (.@m != 1) close;
+
+L_Check:
 	// Refine!: everything on hand?
 	set .@miss$, "";
-	if (countitem(.@main) < .@lv) set .@miss$, .@miss$ + " " + getitemname(.@main);
+	if (countitem(.@main) < .@nmain) set .@miss$, .@miss$ + " " + getitemname(.@main);
 	for (set .@e, 0; .@e < 6; set .@e, .@e + 2)
 		if (.@ex[.@e] && countitem(.@ex[.@e]) < .@ex[.@e + 1]) set .@miss$, .@miss$ + " " + getitemname(.@ex[.@e]);
 	if (.@hd && countitem(.@hdmain) < .@lv) set .@miss$, .@miss$ + " " + getitemname(.@hdmain);
@@ -410,9 +436,10 @@ L_Opts:
 		if (#gl_lang == 1) mes "Не вистачає:^CC0000" + .@miss$ + "^000000.";
 		else mes "You are short of:^CC0000" + .@miss$ + "^000000.";
 		next;
+		if (!.@weapon) goto L_ArmorOpts;
 		goto L_Opts;
 	}
-	delitem .@main, .@lv;
+	delitem .@main, .@nmain;
 	for (set .@e, 0; .@e < 6; set .@e, .@e + 2)
 		if (.@ex[.@e]) delitem .@ex[.@e], .@ex[.@e + 1];
 	if (.@hd) delitem .@hdmain, .@lv;
@@ -477,7 +504,7 @@ function	script	F_RefineGuide	{
 		switch (.@s) {
 		case 1:
 			if (#gl_lang == 1) {
-				mes "Я точу зброю й обладунки аж до ^0000FF+99^000000.";
+				mes "Зброю я точу аж до ^0000FF+99^000000. Обладунки — по-старому, до ^0000FF+10^000000 (про них нижче).";
 				mes "Шанс на кожен наступний рівень на 1% менший: +1 — 99%, +50 — 50%, +99 — лише 1%.";
 				next;
 				mes "[" + @name$ + "]";
@@ -485,9 +512,10 @@ function	script	F_RefineGuide	{
 				mes "Від +21 до +40 мінус 1 рівень, до +60 мінус 3, до +80 мінус 5, вище — мінус 10.";
 				next;
 				mes "[" + @name$ + "]";
+				mes "Обладунки: до +4 без ризику, далі шанс 60%, 40%, 40%, 20%, 20%, 10% (+10), а невдача ламає річ.";
 				mes "Можу точити і вдягнене, і те, що лежить у сумці.";
 			} else {
-				mes "I refine weapons and armor all the way up to ^0000FF+99^000000.";
+				mes "I refine weapons all the way up to ^0000FF+99^000000. Armor the old way, up to ^0000FF+10^000000 (see below).";
 				mes "Each next level is 1% harder: +1 is 99%, +50 is 50%, +99 only 1%.";
 				next;
 				mes "[" + @name$ + "]";
@@ -495,6 +523,7 @@ function	script	F_RefineGuide	{
 				mes "From +21 to +40 it drops 1 level, up to +60 three, up to +80 five, above that ten.";
 				next;
 				mes "[" + @name$ + "]";
+				mes "Armor: safe up to +4, then 60%, 40%, 40%, 20%, 20%, 10% (+10), and a failure breaks it.";
 				mes "I can refine what you wear and what you carry in your bag.";
 			}
 			break;
@@ -504,8 +533,7 @@ function	script	F_RefineGuide	{
 				mes "а ще 3 Steel, 1 Star Crumb, 2 Star Dust і плата.";
 				next;
 				mes "[" + @name$ + "]";
-				mes "Для обладунків: стільки ^0000FFElunium^000000, який рівень точиш,";
-				mes "а ще 10 Animal Skin, 5 Iron і плата.";
+				mes "Для обладунків: 1 ^0000FFElunium^000000 і 2 000 зені за спробу, як раніше.";
 				next;
 				mes "[" + @name$ + "]";
 				mes "Матеріали й плата йдуть за кожну спробу — і вдалу, і ні.";
@@ -514,8 +542,7 @@ function	script	F_RefineGuide	{
 				mes "plus 3 Steel, 1 Star Crumb, 2 Star Dust and my fee.";
 				next;
 				mes "[" + @name$ + "]";
-				mes "For armor: as many ^0000FFElunium^000000 as the level you go for,";
-				mes "plus 10 Animal Skin, 5 Iron and my fee.";
+				mes "For armor: 1 ^0000FFElunium^000000 and 2,000 zeny per attempt, as before.";
 				next;
 				mes "[" + @name$ + "]";
 				mes "Materials and the fee go on every attempt, whether it works or not.";
@@ -523,41 +550,41 @@ function	script	F_RefineGuide	{
 			break;
 		case 3:
 			if (#gl_lang == 1) {
-				mes "Після +10 тобі допомагають характеристики (з речами й бафами):";
+				mes "Зброї після +10 допомагають характеристики (з речами й бафами):";
 				mes "^0000FFDEX^000000 трохи піднімає шанс, ^0000FFINT^000000 множить його,";
 				mes "^0000FFLUK^000000 посилює захист, а ^0000FFSTR^000000 зменшує випадкову поломку.";
 				next;
 				mes "[" + @name$ + "]";
 				mes "Але характеристики не піднімуть шанс вище межі: 80% на +10, далі вона плавно падає до 50% на +99.";
-				mes "З ^0000FFHD Oridecon^000000 або ^0000FFHD Elunium^000000 шанс подвоюється, і межа тоді 90%.";
-				mes "HD Bradium чи HD Carnium додають ще 1%.";
+				mes "З ^0000FFHD Oridecon^000000 шанс подвоюється, і межа тоді 90%.";
+				mes "HD Bradium додає ще 1%.";
 			} else {
-				mes "Above +10 your stats help (with gear and buffs):";
+				mes "For weapons above +10 your stats help (with gear and buffs):";
 				mes "^0000FFDEX^000000 raises the chance a little, ^0000FFINT^000000 multiplies it,";
 				mes "^0000FFLUK^000000 strengthens the protection, and ^0000FFSTR^000000 lowers the random break.";
 				next;
 				mes "[" + @name$ + "]";
 				mes "But stats can't lift the chance above a cap: 80% at +10, falling smoothly to 50% at +99.";
-				mes "With ^0000FFHD Oridecon^000000 or ^0000FFHD Elunium^000000 the chance doubles, and the cap is 90%.";
-				mes "HD Bradium or HD Carnium add another 1%.";
+				mes "With ^0000FFHD Oridecon^000000 the chance doubles, and the cap is 90%.";
+				mes "HD Bradium adds another 1%.";
 			}
 			break;
 		case 4:
 			if (#gl_lang == 1) {
-				mes "Візьми ^0000FFBradium^000000 для зброї чи ^0000FFCarnium^000000 для обладунків:";
+				mes "Візьми ^0000FFBradium^000000 для зброї:";
 				mes "тоді при невдачі є шанс (34% і більше з LUK), що річ нічого не втратить.";
 				mes "На високих рівнях їх треба більше: 1, 3, 5 або 10 штук.";
 				next;
 				mes "[" + @name$ + "]";
-				mes "Будь-яка спроба може випадково зламати річ — навіть вдала. Це 1%, і захист тут не допоможе.";
+				mes "Будь-яка спроба заточити зброю може випадково зламати її — навіть вдала. Це 1%, і захист тут не допоможе.";
 				mes "Сильні руки (STR) зменшують цей ризик, а ^0000FFRefined Bradium^000000 — удвічі.";
 			} else {
-				mes "Bring ^0000FFBradium^000000 for a weapon or ^0000FFCarnium^000000 for armor:";
+				mes "Bring ^0000FFBradium^000000 for a weapon:";
 				mes "then a failure has a chance (34% and more with LUK) to cost the item nothing.";
 				mes "Higher levels need more of them: 1, 3, 5 or 10.";
 				next;
 				mes "[" + @name$ + "]";
-				mes "Any attempt can break the item by bad luck, even a good one. That's 1%, and no protection helps.";
+				mes "Any weapon attempt can break it by bad luck, even a good one. That's 1%, and no protection helps.";
 				mes "Strong arms (STR) lower that risk, and ^0000FFRefined Bradium^000000 halves it.";
 			}
 			break;
