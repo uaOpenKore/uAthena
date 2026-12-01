@@ -9,6 +9,7 @@ A blacksmith (Hollengrhen, prt_in), a Knife (1201, weapon lv 1) at +9 and at +12
  4 with it: one attempt takes exactly 1 Oridecon + 1 Bradium + 50 zeny; the Knife ends +13 (success) or is gone (1% of failures: +11)
  5 a WORN Guard +0: 100.00%, 1 Elunium; refined it stays worn at +1
  6 a +20 item is not offered (the end)
+ 8 no script errors in the map-server output during the dialogs (eAthena's && does not short-circuit: countitem(0))
  7 HD protection (HD Oridecon + HD Bradium instead of the plain ones): the Knife ends +13 or +9 (-3; 1% of failures +11), never gone"""
 import os, re, struct, subprocess, sys, time
 SCR = "/tmp/claude-0/-root-uaroClient/f1b47459-6a36-42ec-9fb0-528e8a9c2531/scratchpad"
@@ -167,6 +168,9 @@ try:
     ref = sql("SELECT refine FROM inventory WHERE char_id=%s AND nameid=1201" % cid)
     check("7 HD protection: HD Oridecon + HD Bradium taken, the Knife ends +13 or +9, never gone",
           "loses 3 levels" in t and inv(cid, 6240) == "0" and inv(cid, 6226) == "0" and ref in ("13", "11", "9"), (ref, t[-250:]))
+    out = open(os.path.join(run, "map.out"), errors="replace").read()[m0:]
+    bad = [l for l in out.splitlines() if "wrong item ID" in l or "script error" in l.lower()]
+    check("8 no script errors in the map-server output", not bad, bad[:3])
 finally:
     srv("stop")
     sql("DELETE i FROM inventory i JOIN `char` c USING(char_id) WHERE c.name='%s'" % N)
