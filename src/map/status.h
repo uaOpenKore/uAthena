@@ -24,6 +24,7 @@ struct status_change;
 #define MAX_REFINE_GM 99
 // success % to refine wlv (0=armor) from `refine` to refine+1 (canon table 0..9, formula above)
 int status_refine_chance(int wlv, int refine);
+int status_refine20_chance(int wlv, int refine); // [refine20] x100, up to +20
 
 extern unsigned long StatusChangeFlagTable[];
 

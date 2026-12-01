@@ -14143,6 +14143,7 @@ BUILDIN_FUNC(is_function)
 
 
 /////////////////////////////////////////////////////////////////////
+#define REFINE2_MAX 20 // [refine20] the blacksmith refines up to +20 (S. 2026-12-01)
 // [refine2] The new refine system (S. 2026-11-30). The refiner NPC script takes the materials and the fee;
 // these commands do the rest on an item by its INVENTORY index (getinventorylist's @inventorylist_idx), so
 // an item can be refined worn or from the bag. Chances are in hundredths of a percent (0..10000). With N =
@@ -14173,8 +14174,16 @@ static int refine2_isok(struct map_session_data* sd, int idx)
 	if (id->flag.no_refine) return 0;
 	if (!sd->status.inventory[idx].identify || sd->status.inventory[idx].attribute) return 0;  // unidentified / broken
 	if (sd->status.inventory[idx].refine >= battle_config.refine_player_max || sd->status.inventory[idx].refine >= MAX_REFINE_GM) return 0;
-	if (id->type == IT_ARMOR && sd->status.inventory[idx].refine >= MAX_REFINE) return 0; // [refine2armor] +10 at most
+	if (sd->status.inventory[idx].refine >= REFINE2_MAX) return 0; // [refine20] +20 at most
 	return 1;
+}
+
+// [refine20] The original refine stretched to +20 (S. 2026-12-01: the +99 system went down badly with the players):
+// status_refine20_chance -- the safe levels stay, the original fall from 60% to the +10 chance is spread to +20.
+static int refine2_classic_chance(struct map_session_data* sd, int idx)
+{
+	int wlv = sd->inventory_data[idx]->type == IT_WEAPON ? sd->inventory_data[idx]->wlv : 0;
+	return status_refine20_chance(wlv, sd->status.inventory[idx].refine);
 }
 
 // [refine2armor] Armor is refined the original way (S. 2026-12-01, after +99 armor made a char immune to
@@ -14224,11 +14233,7 @@ BUILDIN_FUNC(refine2_chance)
 	TBL_PC* sd = script_rid2sd(st);
 	int idx = script_getnum(st,2);
 	if (!sd || refine2_index(sd, idx) < 0) { script_pushint(st, 0); return 0; }
-	if (refine2_armor(sd, idx)) { // [refine2armor] the original table
-		script_pushint(st, status_refine_chance(0, sd->status.inventory[idx].refine) * 100);
-		return 0;
-	}
-	script_pushint(st, refine2_calc_chance(sd, sd->status.inventory[idx].refine + 1, script_getnum(st,3), script_getnum(st,4)));
+	script_pushint(st, refine2_classic_chance(sd, idx)); // [refine20]
 	return 0;
 }
 
@@ -14289,11 +14294,17 @@ BUILDIN_FUNC(refine2_do)
 	if (!sd || !refine2_isok(sd, idx)) { script_pushint(st, -1); return 0; }
 	cur = sd->status.inventory[idx].refine;
 	n = cur + 1;
-	if (refine2_armor(sd, idx)) { // [refine2armor] the original way: success +1, failure breaks it
-		if (rnd_value(0, 99) < status_refine_chance(0, cur)) {
+	{ // [refine20] success +1; a failure breaks the item -- or, with the HD pair (HD Oridecon + HD Bradium /
+	  // HD Elunium + HD Carnium, <protection> = 1), it drops 3 levels instead (S. 2026-12-01)
+		if (rnd_value(0, 9999) < refine2_classic_chance(sd, idx)) {
 			refine2_update(sd, idx, n, 0);
 			pc_setreg(sd, add_str("@refine2_level"), n);
 			script_pushint(st, 0);
+		} else if (prot) {
+			cur = cur > 3 ? cur - 3 : 0;
+			refine2_update(sd, idx, cur, 1);
+			pc_setreg(sd, add_str("@refine2_level"), cur);
+			script_pushint(st, 3);
 		} else {
 			refine2_destroy(sd, idx);
 			script_pushint(st, 4);

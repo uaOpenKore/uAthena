@@ -1680,6 +1680,24 @@ static int status_refine_bonus(int per_level, int refine)
 // Success chance (%) to refine an item of weapon level wlv (0 = armor) FROM its current `refine`
 // to refine+1. 0..MAX_REFINE-1 use the authored percentrefinery table (canon, unchanged); the
 // over-levels use a compact decaying formula (config); the ceiling returns 0. [refine99]
+/// [refine20] Chance x100 to refine an item of weapon level wlv (0 = armor) FROM refine to refine+1, the original
+/// refine stretched to +20 (S. 2026-12-01): safe levels as in db/refine_db.txt; from the first unsafe level the chance
+/// falls in even steps from the table's first unsafe chance (60%) to its +10 chance (armor / lv 4: 10%, lv 1-3: 20%),
+/// reached now at +20.
+int status_refine20_chance(int wlv, int refine)
+{
+	int safe, n = refine + 1, first, last;
+	if (wlv < 0) wlv = 0;
+	if (wlv >= 5) wlv = 4;
+	if (refine < 0 || n > 20) return 0;
+	safe = refinebonus[wlv][2];
+	if (n <= safe) return 10000;
+	first = percentrefinery[wlv][safe] * 100;     // the chance at safe+1
+	last = percentrefinery[wlv][MAX_REFINE - 1] * 100; // the original +10 chance, now at +20
+	if (safe + 1 >= 20) return first;
+	return first - (first - last) * (n - (safe + 1)) / (20 - (safe + 1));
+}
+
 int status_refine_chance(int wlv, int refine)
 {
 	if (wlv < 0) wlv = 0;
