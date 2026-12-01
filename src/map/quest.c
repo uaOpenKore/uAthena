@@ -202,13 +202,28 @@ int quest_update_objective_sub(struct block_list *bl, va_list ap)
 	if( sd->status.party_id != party )
 		return 0;
 
-	quest_update_objective(sd, mob);
+	quest_update_objective(sd, mob, -1);
 
 	return 1;
 }
 
+/// [questtarget] Does a kill of monster <mob> on map <m> (-1 = unknown) count for objective j of quest_db[idx]?
+static bool quest_objective_matches(int idx, int j, int mob, int m)
+{
+	struct s_quest_db *q = &quest_db[idx];
+	int k;
 
-void quest_update_objective(TBL_PC * sd, int mob)
+	if( !q->cond[j] )
+		return q->mob[j] == mob;
+	if( q->tmap[j] && (m < 0 || map[m].index != q->tmap[j]) )
+		return false;
+	if( q->tmobs[j] == 0 )
+		return true;
+	ARR_FIND(0, q->tmobs[j], k, q->tmob[j][k] == mob);
+	return k < q->tmobs[j];
+}
+
+void quest_update_objective(TBL_PC * sd, int mob, int m)
 {
 	int i,j;
 
@@ -218,7 +233,8 @@ void quest_update_objective(TBL_PC * sd, int mob)
 			continue;
 
 		for( j = 0; j < MAX_QUEST_OBJECTIVES; j++ )
-			if( quest_db[sd->quest_index[i]].mob[j] == mob && sd->quest_log[i].count[j] < quest_db[sd->quest_index[i]].count[j] ) 
+			if( j < quest_db[sd->quest_index[i]].num_objectives && quest_objective_matches(sd->quest_index[i], j, mob, m)
+				&& sd->quest_log[i].count[j] < quest_db[sd->quest_index[i]].count[j] )
 			{
 				sd->quest_log[i].count[j]++;
 				sd->save_quest = true;
@@ -334,6 +350,8 @@ int quest_check(TBL_PC * sd, int quest_id, quest_check_type type)
 	return -1;
 }
 
+static void quest_read_targets(void);
+
 int quest_read_db(void)
 {
 	FILE *fp;
@@ -409,7 +427,78 @@ int quest_read_db(void)
 	}
 	fclose(fp);
 	ShowStatus("Done reading '"CL_WHITE"%d"CL_RESET"' entries in '"CL_WHITE"%s"CL_RESET"'.\n", k, "quest_db.txt");
+	quest_read_targets();
 	return 0;
+}
+
+/// [questtarget] db/quest_db_targets.txt: <quest id>,<objective 1-3>,<count>,<map or ->,<mob id:mob id:... or ->,<label>
+/// An objective there counts kills on that map (any map with "-") of the listed monsters (any monster with "-").
+static void quest_read_targets(void)
+{
+	char line[1024], path[256];
+	FILE *fp;
+	int n = 0, ln = 0;
+
+	sprintf(path, "%s/quest_db_targets.txt", db_path);
+	if( (fp = fopen(path, "r")) == NULL )
+		return;
+	while( fgets(line, sizeof(line), fp) )
+	{
+		char *f[6], *p = line, *tok, *save;
+		int i, idx, slot, count;
+		struct s_quest_db *q;
+
+		ln++;
+		if( (line[0] == '/' && line[1] == '/') || line[0] == '\n' || line[0] == '\r' )
+			continue;
+		for( i = 0; i < 6; i++ )
+		{
+			f[i] = p;
+			if( i < 5 )
+			{
+				if( (p = strchr(p, ',')) == NULL )
+					break;
+				*p++ = '\0';
+			}
+		}
+		if( i < 6 )
+		{
+			ShowError("quest_read_targets: line %d: 6 columns expected\n", ln);
+			continue;
+		}
+		f[5][strcspn(f[5], "\r\n")] = '\0';
+		if( (idx = quest_search_db(atoi(f[0]))) < 0 )
+		{
+			ShowError("quest_read_targets: line %d: quest %d not in quest_db.txt\n", ln, atoi(f[0]));
+			continue;
+		}
+		slot = atoi(f[1]) - 1;
+		count = atoi(f[2]);
+		if( slot < 0 || slot >= MAX_QUEST_OBJECTIVES || count <= 0 )
+		{
+			ShowError("quest_read_targets: line %d: bad objective / count\n", ln);
+			continue;
+		}
+		q = &quest_db[idx];
+		q->cond[slot] = true;
+		q->count[slot] = count;
+		q->mob[slot] = 0;
+		q->tmap[slot] = 0;
+		q->tmobs[slot] = 0;
+		if( strcmp(f[3], "-") != 0 && (q->tmap[slot] = mapindex_name2id(f[3])) == 0 )
+			ShowWarning("quest_read_targets: line %d: unknown map '%s' (counts on any map)\n", ln, f[3]);
+		if( strcmp(f[4], "-") != 0 )
+			for( tok = strtok_r(f[4], ":", &save); tok && q->tmobs[slot] < QUEST_TARGET_MOBS; tok = strtok_r(NULL, ":", &save) )
+				q->tmob[slot][q->tmobs[slot]++] = atoi(tok);
+		if( q->tmobs[slot] )
+			q->mob[slot] = q->tmob[slot][0];	// the quest window's monster
+		safestrncpy(q->tlabel[slot], f[5], NAME_LENGTH);
+		if( q->num_objectives < slot + 1 )
+			q->num_objectives = slot + 1;
+		n++;
+	}
+	fclose(fp);
+	ShowStatus("Done reading '"CL_WHITE"%d"CL_RESET"' entries in '"CL_WHITE"%s"CL_RESET"'.\n", n, "quest_db_targets.txt");
 }
 
 void do_init_quest(void)
