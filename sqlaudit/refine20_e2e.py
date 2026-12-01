@@ -2,13 +2,14 @@
 """refine20_e2e.py <run dir>: the original refine stretched to +20 (S. 2026-12-01: the +99 system is gone).
 A blacksmith (Hollengrhen, prt_in), a Knife (1201, weapon lv 1) at +9 and at +12, a Guard (2101, armor) at +0 and +20.
  0 refine.txt loads without script errors
- 1 Knife +9 -> +10: safe to +7, then 60% falling evenly to 20% at +20 -> 53.34%; 1 Oridecon, 50 zeny, no Bradium
- 2 Knife +12 -> +13: 43.34%; also 1 Bradium
+ 1 Knife +9 -> +10: safe to +7, then 60% falling evenly to 20% at +20 -> 53.34%, + DEX 13 (1 + job 12) = +1%, LUK 14
+   (12 + job 2) = +1% -> 55.34%; 1 Oridecon, 50 zeny, no Bradium
+ 2 Knife +12 -> +13: 43.34% + 2% = 45.34%; also 1 Bradium
  3 without the Bradium: "You are short of" Bradium, nothing taken
- 4 with it: one attempt takes exactly 1 Oridecon + 1 Bradium + 50 zeny; the Knife ends +13 (success) or is gone
+ 4 with it: one attempt takes exactly 1 Oridecon + 1 Bradium + 50 zeny; the Knife ends +13 (success) or is gone (1% of failures: +11)
  5 a WORN Guard +0: 100.00%, 1 Elunium; refined it stays worn at +1
  6 a +20 item is not offered (the end)
- 7 HD protection (HD Oridecon + HD Bradium instead of the plain ones): the Knife ends +13 or +9 (-3), never gone"""
+ 7 HD protection (HD Oridecon + HD Bradium instead of the plain ones): the Knife ends +13 or +9 (-3; 1% of failures +11), never gone"""
 import os, re, struct, subprocess, sys, time
 SCR = "/tmp/claude-0/-root-uaroClient/f1b47459-6a36-42ec-9fb0-528e8a9c2531/scratchpad"
 sys.path.insert(0, SCR + "/c1/e2e")
@@ -74,7 +75,7 @@ try:
     sql("INSERT INTO login (userid, user_pass, sex, email) VALUES ('%s', '%s', 'M', 'a@a.com')" % (U, PW))
     aid = int(sql("SELECT account_id FROM login WHERE userid='%s'" % U))
     sql("INSERT INTO `char` (account_id,char_num,name,class,base_level,job_level,zeny,str,agi,vit,`int`,dex,luk,hp,max_hp,sp,max_sp,last_map,last_x,last_y,save_map,save_x,save_y) "
-        "VALUES (%d,0,'%s',10,99,50,100000,1,1,1,1,1,1,5000,5000,500,500,'prt_in',63,57,'prontera',150,150)" % (aid, N))
+        "VALUES (%d,0,'%s',10,99,50,100000,1,1,1,1,1,12,5000,5000,500,500,'prt_in',63,57,'prontera',150,150)" % (aid, N))
     cid = sql("SELECT char_id FROM `char` WHERE name='%s'" % N)
     sql("INSERT INTO inventory (char_id,nameid,amount,identify,refine,equip) VALUES (%s,1201,1,1,9,0),(%s,1201,1,1,12,0),(%s,2101,1,1,0,32),(%s,2101,1,1,20,0),(%s,984,5,1,0,0),(%s,985,5,1,0,0)" % ((cid,) * 6))
     m0 = os.path.getsize(os.path.join(run, "map.out"))
@@ -96,10 +97,10 @@ try:
         time.sleep(2)
         return " | ".join(t), m
     t, m = look("+9 Knife")
-    check("1 Knife +9: 53.34%, 1 Oridecon, 50 zeny, no Bradium", "+9 -> +10" in t and "53.34%" in t and "Needs: 1 Oridecon" in t
+    check("1 Knife +9: 55.34%, 1 Oridecon, 50 zeny, no Bradium", "+9 -> +10" in t and "55.34%" in t and "Needs: 1 Oridecon" in t
           and "50 Zeny" in t and "Bradium" not in t, t[-300:])
     t, m = look("+12 Knife")
-    check("2 Knife +12: 43.34%, also 1 Bradium", "+12 -> +13" in t and "43.34%" in t and "Bradium" in t, t[-300:])
+    check("2 Knife +12: 45.34%, also 1 Bradium", "+12 -> +13" in t and "45.34%" in t and "Bradium" in t, t[-300:])
     check("6 a +20 Guard is not offered", not any("+20 Guard" in x for x in m), m[:2])
 
     def go(item):
@@ -131,7 +132,9 @@ try:
     z1 = int(sql("SELECT zeny FROM `char` WHERE char_id=%s" % cid))
     k13 = sql("SELECT COUNT(*) FROM inventory WHERE char_id=%s AND nameid=1201 AND refine=13" % cid)
     k12 = sql("SELECT COUNT(*) FROM inventory WHERE char_id=%s AND nameid=1201 AND refine=12" % cid)
-    ended = ("Success" in t and k13 == "1") or ("broke" in t and k13 == "0" and k12 == "0")
+    k11 = sql("SELECT COUNT(*) FROM inventory WHERE char_id=%s AND nameid=1201 AND refine=11" % cid)
+    # 1% of the failures only drop 1 level
+    ended = ("Success" in t and k13 == "1") or ("broke" in t and k13 == "0" and k12 == "0") or k11 == "1"
     check("4 one attempt: 1 Oridecon + 1 Bradium + 50 zeny; +13 or gone as said", inv(cid, 984) == "4" and inv(cid, 6224) == "0"
           and z0 - z1 == 50 and ended, (inv(cid, 984), inv(cid, 6224), z0, z1, k13, k12, t[-150:]))
     srv("start"); time.sleep(8)
@@ -163,7 +166,7 @@ try:
     srv("stop")
     ref = sql("SELECT refine FROM inventory WHERE char_id=%s AND nameid=1201" % cid)
     check("7 HD protection: HD Oridecon + HD Bradium taken, the Knife ends +13 or +9, never gone",
-          "loses 3 levels" in t and inv(cid, 6240) == "0" and inv(cid, 6226) == "0" and ref in ("13", "9"), (ref, t[-250:]))
+          "loses 3 levels" in t and inv(cid, 6240) == "0" and inv(cid, 6226) == "0" and ref in ("13", "11", "9"), (ref, t[-250:]))
 finally:
     srv("stop")
     sql("DELETE i FROM inventory i JOIN `char` c USING(char_id) WHERE c.name='%s'" % N)
