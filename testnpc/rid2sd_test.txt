@@ -1,0 +1,7 @@
+prontera,150,150,4	script	RidTest	124,{
+	end;
+OnInit:
+	if (#gl_lang == 1) end;
+	set .@x, Zeny;
+	end;
+}
