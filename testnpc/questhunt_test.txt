@@ -1,0 +1,9 @@
+-	script	QHDone	-1,{
+OnWhisperGlobal:
+	if (@whispervar0$ == "set") {
+		setquest 60116;
+		end;
+	}
+	completequest 60115;
+	end;
+}
