@@ -1709,6 +1709,7 @@ int status_calc_pc(struct map_session_data* sd,int first)
 	int b_weight,b_max_weight;
 	int i,index;
 	int skill,refinedef=0;
+	int eqdef = 0, def_over = 0; // [defcap] armor def summed in int: status->def is a signed char (max 127)
 
 	if(!sd->state.auth && !(first&1)) //Shouldn't invoke yet until player is done loading.
 		return -1;
@@ -1934,7 +1935,7 @@ int status_calc_pc(struct map_session_data* sd,int first)
 		if(!sd->inventory_data[index])
 			continue;
 
-		status->def += sd->inventory_data[index]->def;
+		eqdef += sd->inventory_data[index]->def; // [defcap] added with the refine bonus below, without wrapping
 
 		if(first&1 && sd->inventory_data[index]->equip_script)
 	  	{	//Execute equip-script on login
@@ -2017,7 +2018,12 @@ int status_calc_pc(struct map_session_data* sd,int first)
 	memcpy(sd->param_equip,sd->param_bonus,sizeof(sd->param_equip));
 	memset(sd->param_bonus, 0, sizeof(sd->param_bonus));
 
-	status->def += (refinedef+50)/100;
+	// [defcap] (S. 2026-12-01) The armor's def + the refine bonus can pass 127 with +99 refines (5 pieces at +99 =
+	// ~190): added to the signed char it wrapped negative, and a negative def makes a hit do MORE damage. Summed in
+	// an int and capped at 127; what is above 127 still turns into soft def below, like the part above max_def.
+	i = status->def + eqdef + (refinedef+50)/100;
+	if (i > CHAR_MAX) { def_over = i - CHAR_MAX; i = CHAR_MAX; }
+	status->def = cap_value(i, CHAR_MIN, CHAR_MAX);
 
 	//Parse Cards
 	for(i=0;i<EQI_MAX-1;i++) {
@@ -2324,9 +2330,9 @@ int status_calc_pc(struct map_session_data* sd,int first)
 		status->def = cap_value(i, CHAR_MIN, CHAR_MAX);
 	}
 
-	if (!battle_config.weapon_defense_type && status->def > battle_config.max_def)
+	if (!battle_config.weapon_defense_type && status->def + def_over > battle_config.max_def)
 	{
-		status->def2 += battle_config.over_def_bonus*(status->def -battle_config.max_def);
+		status->def2 += battle_config.over_def_bonus*(status->def + def_over -battle_config.max_def); // [defcap]
 		status->def = (unsigned char)battle_config.max_def;
 	}
 
