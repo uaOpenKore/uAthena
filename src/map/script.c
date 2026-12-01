@@ -14272,7 +14272,15 @@ static int refine2_isok(struct map_session_data* sd, int idx)
 	if (id->flag.no_refine) return 0;
 	if (!sd->status.inventory[idx].identify || sd->status.inventory[idx].attribute) return 0;  // unidentified / broken
 	if (sd->status.inventory[idx].refine >= battle_config.refine_player_max || sd->status.inventory[idx].refine >= MAX_REFINE_GM) return 0;
+	if (id->type == IT_ARMOR && sd->status.inventory[idx].refine >= MAX_REFINE) return 0; // [refine2armor] +10 at most
 	return 1;
+}
+
+// [refine2armor] Armor is refined the original way (S. 2026-12-01, after +99 armor made a char immune to
+// physical hits): up to +10, the original chance table, no random break, no protection, a failure breaks it.
+static int refine2_armor(struct map_session_data* sd, int idx)
+{
+	return refine2_index(sd, idx) >= 0 && sd->inventory_data[idx]->type == IT_ARMOR;
 }
 
 static int refine2_calc_chance(struct map_session_data* sd, int n, int hd, int hdb)
@@ -14315,6 +14323,10 @@ BUILDIN_FUNC(refine2_chance)
 	TBL_PC* sd = script_rid2sd(st);
 	int idx = script_getnum(st,2);
 	if (!sd || refine2_index(sd, idx) < 0) { script_pushint(st, 0); return 0; }
+	if (refine2_armor(sd, idx)) { // [refine2armor] the original table
+		script_pushint(st, status_refine_chance(0, sd->status.inventory[idx].refine) * 100);
+		return 0;
+	}
 	script_pushint(st, refine2_calc_chance(sd, sd->status.inventory[idx].refine + 1, script_getnum(st,3), script_getnum(st,4)));
 	return 0;
 }
@@ -14376,6 +14388,17 @@ BUILDIN_FUNC(refine2_do)
 	if (!sd || !refine2_isok(sd, idx)) { script_pushint(st, -1); return 0; }
 	cur = sd->status.inventory[idx].refine;
 	n = cur + 1;
+	if (refine2_armor(sd, idx)) { // [refine2armor] the original way: success +1, failure breaks it
+		if (rnd_value(0, 99) < status_refine_chance(0, cur)) {
+			refine2_update(sd, idx, n, 0);
+			pc_setreg(sd, add_str("@refine2_level"), n);
+			script_pushint(st, 0);
+		} else {
+			refine2_destroy(sd, idx);
+			script_pushint(st, 4);
+		}
+		return 0;
+	}
 	if (rnd_value(0, 9999) < refine2_calc_break(sd, rb)) {
 		refine2_destroy(sd, idx);
 		script_pushint(st, 1);
