@@ -105,7 +105,7 @@ systemctl enable uAlogin.service uAchar.service uAmap.service uAthena.target
 cd ./dumps
 ./dumps.sh update
 cd ..
-#./update_logs.sh
+# (update_logs.sh removed 2026-12-01: it stopped the server and deleted /opt/uathena/bin/log)
 make install; installed=$?
 make update; updated=$?
 if [ -e "$MAPCACHE" ] && grf_maps_changed; then
