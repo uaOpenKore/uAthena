@@ -12141,6 +12141,11 @@ void clif_parse_HomMoveToMaster(int fd, struct map_session_data *sd)
 {	//[orn]
 	nullpo_retv(sd);
 
+	// [mercmove] the same command for the mercenary: the packet carries its id (official client; BornRok too)
+	if( sd->md && RFIFOL(fd,2) == sd->md->bl.id ) {
+		mercenary_cmd_return(sd->md);
+		return;
+	}
 	if(!merc_is_hom_active(sd->hd))
 		return;
 
@@ -12152,10 +12157,18 @@ void clif_parse_HomMoveTo(int fd,struct map_session_data *sd)
 	int x,y,cmd;
 	nullpo_retv(sd);
 
+	cmd = RFIFOW(fd,0);
+	if( sd->md && RFIFOL(fd,2) == sd->md->bl.id ) { // [mercmove]
+		x = RFIFOB(fd,packet_db[sd->packet_ver][cmd].pos[0]) * 4 +
+			(RFIFOB(fd,packet_db[sd->packet_ver][cmd].pos[0] + 1) >> 6);
+		y = ((RFIFOB(fd,packet_db[sd->packet_ver][cmd].pos[0]+1) & 0x3f) << 4) +
+			(RFIFOB(fd,packet_db[sd->packet_ver][cmd].pos[0] + 2) >> 4);
+		mercenary_cmd_move(sd->md, x, y);
+		return;
+	}
 	if(!merc_is_hom_active(sd->hd))
 		return;
 
-	cmd = RFIFOW(fd,0);
 	x = RFIFOB(fd,packet_db[sd->packet_ver][cmd].pos[0]) * 4 +
 		(RFIFOB(fd,packet_db[sd->packet_ver][cmd].pos[0] + 1) >> 6);
 	y = ((RFIFOB(fd,packet_db[sd->packet_ver][cmd].pos[0]+1) & 0x3f) << 4) +
@@ -12166,6 +12179,10 @@ void clif_parse_HomMoveTo(int fd,struct map_session_data *sd)
 
 void clif_parse_HomAttack(int fd,struct map_session_data *sd)
 {	//[orn]
+	if( sd->md && RFIFOL(fd,2) == sd->md->bl.id ) { // [mercmove]
+		mercenary_cmd_attack(sd->md, RFIFOL(fd,6));
+		return;
+	}
 	if(!merc_is_hom_active(sd->hd))
 		return;
 
