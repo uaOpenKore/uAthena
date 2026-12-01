@@ -888,3 +888,4 @@
 1,10018,3	//Monkey Circlet
 1,10019,3	//Red Scarf
 1,10020,3	//Grave Keeper's Sword
+1,7020,12	//Mother's Nightmare (S. 2026-12-01: the Kaho Horn quest needs one; Maya drops it at 0.1%)
