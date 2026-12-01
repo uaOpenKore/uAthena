@@ -410,7 +410,12 @@ static const char* script_srcname(struct script_state *st, char *buf, size_t len
 {
 	struct block_list* bl = st && st->oid ? map_id2bl(st->oid) : NULL;
 	if( bl == NULL || bl->type != BL_NPC )
-		return "";
+	{	// an item / pet / equip script (oid 0) or a vanished NPC: at least the ids and the script position
+		if( st == NULL )
+			return "";
+		snprintf(buf, len, " (no NPC: oid %d, rid %d, pos %d)", st->oid, st->rid, st->pos);
+		return buf;
+	}
 	if( bl->m >= 0 )
 		snprintf(buf, len, " (NPC '%s' at %s %d,%d)", ((struct npc_data *)bl)->name, map[bl->m].name, bl->x, bl->y);
 	else
