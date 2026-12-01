@@ -434,15 +434,16 @@ L_ArmorOpts:
 
 L_Check:
 	// Refine!: everything on hand?
+	// (eAthena's && does not short-circuit: countitem(0) would log an error, hence the nested ifs)
 	set .@miss$, "";
 	if (countitem(.@m1) < 1) set .@miss$, .@miss$ + " " + getitemname(.@m1);
 	for (set .@e, 0; .@e < 6; set .@e, .@e + 2)
-		if (.@ex[.@e] && countitem(.@ex[.@e]) < .@ex[.@e + 1]) set .@miss$, .@miss$ + " " + getitemname(.@ex[.@e]);
-	if (.@hd && countitem(.@hdmain) < .@lv) set .@miss$, .@miss$ + " " + getitemname(.@hdmain);
-	if (.@hdb && countitem(.@hdprot) < 1) set .@miss$, .@miss$ + " " + getitemname(.@hdprot);
-	if (.@prot && countitem(.@protid) < .@protn) set .@miss$, .@miss$ + " " + getitemname(.@protid);
-	if (.@p1 && countitem(.@p1) < 1) set .@miss$, .@miss$ + " " + getitemname(.@p1);
-	if (.@rb && countitem(6090) < 1) set .@miss$, .@miss$ + " " + getitemname(6090);
+		if (.@ex[.@e]) if (countitem(.@ex[.@e]) < .@ex[.@e + 1]) set .@miss$, .@miss$ + " " + getitemname(.@ex[.@e]);
+	if (.@hd) if (countitem(.@hdmain) < .@lv) set .@miss$, .@miss$ + " " + getitemname(.@hdmain);
+	if (.@hdb) if (countitem(.@hdprot) < 1) set .@miss$, .@miss$ + " " + getitemname(.@hdprot);
+	if (.@prot) if (countitem(.@protid) < .@protn) set .@miss$, .@miss$ + " " + getitemname(.@protid);
+	if (.@p1) if (countitem(.@p1) < 1) set .@miss$, .@miss$ + " " + getitemname(.@p1);
+	if (.@rb) if (countitem(6090) < 1) set .@miss$, .@miss$ + " " + getitemname(6090);
 	if (Zeny < .@fee) set .@miss$, .@miss$ + " Zeny";
 	if (.@miss$ != "") {
 		mes "[" + @name$ + "]";
