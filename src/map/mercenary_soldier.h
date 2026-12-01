@@ -44,6 +44,7 @@ struct mercenary_data {
 	struct map_session_data *master;
 	int contract_timer;
 	t_tick last_thinktime;	// [Backport] custom merc AI tick gate
+	t_tick manual_until;	// [mercmove] the master ordered a move: the AI keeps off until this tick
 
 	unsigned devotion_flag : 1;
 };
@@ -73,6 +74,11 @@ int mercenary_kills(struct mercenary_data *md, int mob_lv, int boss);
 int mercenary_checkskill(struct mercenary_data *md, int skill_id);
 
 void mercenary_chat_status(struct map_session_data *sd);	// [Backport] @merc chat UI
+
+// [mercmove] the master's commands (0x232 / 0x233 / 0x234 with the mercenary's id), as for a homunculus
+void mercenary_cmd_move(struct mercenary_data *md, int x, int y);
+void mercenary_cmd_attack(struct mercenary_data *md, int target_id);
+void mercenary_cmd_return(struct mercenary_data *md);
 
 int do_init_mercenary(void);
 int do_final_mercenary(void);

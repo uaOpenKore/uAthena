@@ -639,6 +639,7 @@ void mercenary_chat_status(struct map_session_data *sd)
 #define MIN_MERCTHINKTIME 100
 #define MERC_MAX_DISTANCE 13	// master leash: farther than this -> run back
 #define MERC_FOLLOW_DISTANCE 3	// idle: stay within this of the master
+#define MERC_MANUAL_HOLD 3000	// [mercmove] ms the merc stays where the master sent it
 
 // Find the closest valid enemy in sight (mirrors mob_ai_sub_hard_activesearch).
 static int merc_ai_sub_hard_activesearch(struct block_list *bl, va_list ap)
@@ -791,6 +792,19 @@ static int merc_ai_sub_hard(struct mercenary_data *md, struct map_session_data *
 	if( md->ud.walktimer != -1 && md->ud.walkpath.path_pos <= 2 )
 		return 0; // just started walking
 
+	// [mercmove] sent somewhere by the master: let it walk there and stay ~3 s (the leash below still holds)
+	if( md->manual_until && check_distance_bl(&sd->bl, &md->bl, MERC_MAX_DISTANCE) )
+	{
+		if( md->ud.walktimer != -1 )
+		{
+			md->manual_until = tick + MERC_MANUAL_HOLD;
+			return 0;
+		}
+		if( DIFF_TICK(tick, md->manual_until) < 0 )
+			return 0;
+	}
+	md->manual_until = 0;
+
 	// Master too far -> run back to him (drop any target)
 	if( !check_distance_bl(&sd->bl, &md->bl, MERC_MAX_DISTANCE) )
 	{
@@ -850,6 +864,45 @@ static int merc_ai_sub_hard(struct mercenary_data *md, struct map_session_data *
 		return 0; // skill/trap cast initiated
 	unit_attack(&md->bl, target->id, 1); // continuous melee
 	return 0;
+}
+
+/*==========================================
+ * [mercmove] The master's commands: Ctrl+RMB on the ground / on a monster, recall
+ * (S. 2026-12-01: must work as for the homunculus)
+ *------------------------------------------*/
+void mercenary_cmd_move(struct mercenary_data *md, int x, int y)
+{
+	nullpo_retv(md);
+	if( md->bl.prev == NULL || status_isdead(&md->bl) )
+		return;
+	unit_stop_attack(&md->bl);
+	md->ud.target = 0;
+	if( unit_walktoxy(&md->bl, x, y, 4) )
+		md->manual_until = gettick() + MERC_MANUAL_HOLD;
+}
+
+void mercenary_cmd_attack(struct mercenary_data *md, int target_id)
+{
+	struct block_list *target;
+	nullpo_retv(md);
+	if( md->bl.prev == NULL || status_isdead(&md->bl) )
+		return;
+	target = map_id2bl(target_id);
+	if( target == NULL || target->m != md->bl.m || battle_check_target(&md->bl, target, BCT_ENEMY) <= 0 )
+		return;
+	md->manual_until = 0;
+	unit_attack(&md->bl, target_id, 1);
+}
+
+void mercenary_cmd_return(struct mercenary_data *md)
+{
+	nullpo_retv(md);
+	if( md->bl.prev == NULL || status_isdead(&md->bl) || md->master == NULL )
+		return;
+	unit_stop_attack(&md->bl);
+	md->ud.target = 0;
+	md->manual_until = 0;
+	unit_walktobl(&md->bl, &md->master->bl, MERC_FOLLOW_DISTANCE, 0);
 }
 
 static int merc_ai_sub_foreachclient(struct map_session_data *sd, va_list ap)
