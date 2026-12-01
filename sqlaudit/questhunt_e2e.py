@@ -6,7 +6,8 @@ counter only looks at that front part.
    still counts for the active 60116 "Hunting Caramels"
  2 completing a quest in play (60115 Hunting Cocos, completequest) swaps it to the back; the quest that takes its
    place must keep its own monsters: after that two Caramel kills count for 60116
-4 a hunting quest without objectives (map-wide rAthena targets) does not report done at once
+4 a hunting quest without objectives (map-wide rAthena targets) does not report done at once 6 a map-wide objective (db/quest_db_targets.txt: 3471, any monster on ein_fild03) counts kills there
+ 7 ... and not on another map
 Test NPC testnpc/questhunt_test.txt (whisper "QHDone" -> completequest 60115), added to the run dir's map conf."""
 import os, struct, subprocess, sys, time
 SCR = "/tmp/claude-0/-root-uaroClient/f1b47459-6a36-42ec-9fb0-528e8a9c2531/scratchpad"
@@ -123,6 +124,24 @@ try:
     check("4 a hunting quest without objectives is not done at once (checkquest HUNTING = 0)", v == "10", v)
     v2 = sql("SELECT value FROM global_reg_value WHERE char_id=%s AND str='QH_CHK2'" % cid)
     check("5 60116 with 50 of 50 Caramels: checkquest(60116,HUNTING) = 2 (HUNTING is a real constant)", v2 == "12", v2)
+    # 6: a map-wide objective (3471 Subjugation-Einbroch Field-2: 80 of any monster on ein_fild03, quest_db_targets.txt)
+    sql("DELETE FROM quest WHERE char_id=%s" % cid)
+    sql("INSERT INTO quest (char_id, quest_id, state) VALUES (%s, 3471, '1')" % cid)
+    sql("UPDATE `char` SET last_map='ein_fild03', last_x=200, last_y=200 WHERE char_id=%s" % cid)
+    srv("start"); time.sleep(8)
+    s, me = session()
+    d1 = kill(me, 1002); d2 = kill(me, 1113)  # a Poring and a Drops: neither lives there, any monster counts
+    s.quit_game(wait=2); srv("stop")
+    c6 = sql("SELECT count1 FROM quest WHERE char_id=%s AND quest_id=3471" % cid)
+    check("6 map-wide objective: two kills of any monster on ein_fild03 count for 3471", d1 and d2 and c6 == "2", (d1, d2, c6))
+    # 7: the same kills on another map do not count
+    sql("UPDATE `char` SET last_map='prt_fild08', last_x=170, last_y=370 WHERE char_id=%s" % cid)
+    srv("start"); time.sleep(8)
+    s, me = session()
+    d1 = kill(me, 1002)
+    s.quit_game(wait=2); srv("stop")
+    c7 = sql("SELECT count1 FROM quest WHERE char_id=%s AND quest_id=3471" % cid)
+    check("7 a kill on another map does not count for it", d1 and c7 == "2", (d1, c7))
 finally:
     srv("stop"); open(CONF, "w").write(orig)
     clean()
