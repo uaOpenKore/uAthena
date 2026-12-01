@@ -4,6 +4,11 @@ OnWhisperGlobal:
 		setquest 60116;
 		end;
 	}
+	if (@whispervar0$ == "chk") {
+		set QH_CHK, checkquest(3465,HUNTING) + 10;  // +10: a stored 0 would read as "unset"
+		set QH_CHK2, checkquest(60116,HUNTING) + 10;
+		end;
+	}
 	completequest 60115;
 	end;
 }

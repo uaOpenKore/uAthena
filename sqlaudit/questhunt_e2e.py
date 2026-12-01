@@ -6,6 +6,7 @@ counter only looks at that front part.
    still counts for the active 60116 "Hunting Caramels"
  2 completing a quest in play (60115 Hunting Cocos, completequest) swaps it to the back; the quest that takes its
    place must keep its own monsters: after that two Caramel kills count for 60116
+4 a hunting quest without objectives (map-wide rAthena targets) does not report done at once
 Test NPC testnpc/questhunt_test.txt (whisper "QHDone" -> completequest 60115), added to the run dir's map conf."""
 import os, struct, subprocess, sys, time
 SCR = "/tmp/claude-0/-root-uaroClient/f1b47459-6a36-42ec-9fb0-528e8a9c2531/scratchpad"
@@ -109,6 +110,19 @@ try:
     s.quit_game(wait=2); srv("stop")
     c = counts(cid)
     check("3 60116 taken in play (setquest): a Caramel kill counts", d1 and c.get(60116, ("", 0))[1] == 1, (d1, c))
+    # 4: a hunting quest with no objectives (3465 Illusion of Labyrinth 100 Kills) is not done right away
+    sql("DELETE FROM quest WHERE char_id=%s" % cid)
+    sql("INSERT INTO quest (char_id, quest_id, state, count1) VALUES (%s, 3465, '1', 0), (%s, 60116, '1', 50)" % (cid, cid))
+    sql("DELETE FROM global_reg_value WHERE char_id=%s AND str IN ('QH_CHK','QH_CHK2')" % cid)
+    srv("start"); time.sleep(8)
+    s, me = session()
+    msg = b"chk\0"
+    s.map_sock.sendall(struct.pack("<HH", 0x96, 28 + len(msg)) + rostub._fixed("NPC:QHDone", 24) + msg); me.drain(1.5)
+    s.quit_game(wait=2); srv("stop")
+    v = sql("SELECT value FROM global_reg_value WHERE char_id=%s AND str='QH_CHK'" % cid)
+    check("4 a hunting quest without objectives is not done at once (checkquest HUNTING = 0)", v == "10", v)
+    v2 = sql("SELECT value FROM global_reg_value WHERE char_id=%s AND str='QH_CHK2'" % cid)
+    check("5 60116 with 50 of 50 Caramels: checkquest(60116,HUNTING) = 2 (HUNTING is a real constant)", v2 == "12", v2)
 finally:
     srv("stop"); open(CONF, "w").write(orig)
     clean()
