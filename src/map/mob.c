@@ -2066,7 +2066,7 @@ int mob_dead(struct mob_data *md, struct block_list *src, int type)
 
 		// Questlog: credit hunt objectives to each damage-dealer [Kevin] [Inkfish]
 		if (tmpsd[i]->avail_quests)
-			quest_update_objective(tmpsd[i], md->class_);
+			quest_update_objective(tmpsd[i], md->class_, md->bl.m);
 		achievement_progress(tmpsd[i], AG_KILL, md->class_, 1);
 
 		if (!battle_config.exp_calc_type && md->tdmg)

@@ -12878,7 +12878,10 @@ void clif_quest_send_mission(struct map_session_data * sd)
 			WFIFOL(fd, i*104+22+j*30) = quest_db[sd->quest_index[i]].mob[j];
 			WFIFOW(fd, i*104+26+j*30) = sd->quest_log[i].count[j];
 			mob = mob_db(quest_db[sd->quest_index[i]].mob[j]);
-			memcpy(WFIFOP(fd, i*104+28+j*30), mob?mob->jname:"NULL", NAME_LENGTH);
+			if( quest_db[sd->quest_index[i]].cond[j] )	// [questtarget] a map-wide objective shows its label
+				memcpy(WFIFOP(fd, i*104+28+j*30), quest_db[sd->quest_index[i]].tlabel[j], NAME_LENGTH);
+			else
+				memcpy(WFIFOP(fd, i*104+28+j*30), mob?mob->jname:"NULL", NAME_LENGTH);
 		}
 	}
 
@@ -12906,7 +12909,10 @@ void clif_quest_add(struct map_session_data * sd, struct quest * qd, int index)
 		WFIFOL(fd, i*30+17) = quest_db[index].mob[i];
 		WFIFOW(fd, i*30+21) = qd->count[i];
 		mob = mob_db(quest_db[index].mob[i]);
-		memcpy(WFIFOP(fd, i*30+23), mob?mob->jname:"NULL", NAME_LENGTH);
+		if( quest_db[index].cond[i] )	// [questtarget]
+			memcpy(WFIFOP(fd, i*30+23), quest_db[index].tlabel[i], NAME_LENGTH);
+		else
+			memcpy(WFIFOP(fd, i*30+23), mob?mob->jname:"NULL", NAME_LENGTH);
 	}
 
 	WFIFOSET(fd, packet_len(0x2b3));
