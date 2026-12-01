@@ -1833,9 +1833,9 @@ void mob_log_damage(struct mob_data *md, struct block_list *src, int damage)
 			char_id = mer->master->status.char_id;
 		if (damage)
 			md->attacked_id = src->id;
-		// Count the kill toward the mercenary's loyalty when the mob is challenging enough
-		if (mer->master && md->level > mer->master->status.base_level/2)
-			mercenary_kills(mer);
+		// Every kill counts; how much loyalty it is worth follows the level gap ([mercfaith], mercfaith.h)
+		if (mer->master)
+			mercenary_kills(mer, md->level, (md->status.mode&MD_BOSS) ? 1 : 0);
 		break;
 	}
 	case BL_PET:

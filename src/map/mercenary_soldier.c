@@ -27,6 +27,7 @@
 #include "skill.h"
 #include "mob.h"
 #include "pet.h"
+#include "mercfaith.h"
 #include "battle.h"
 #include "party.h"
 #include "guild.h"
@@ -382,15 +383,31 @@ int mercenary_killbonus(struct mercenary_data *md)
 	return 0;
 }
 
-int mercenary_kills(struct mercenary_data *md)
+int mercenary_kills(struct mercenary_data *md, int mob_lv, int boss)
 {
 	md->mercenary.kill_count++;
 	md->mercenary.kill_count = cap_value(md->mercenary.kill_count, 0, INT_MAX);
 
 	if( (md->mercenary.kill_count % 50) == 0 )
-	{
-		mercenary_set_faith(md, 1);
-		mercenary_killbonus(md);
+		mercenary_killbonus(md); // the buff stays per 50 kills; loyalty comes from the kill's worth below
+
+	// [mercfaith] Loyalty by the monster's strength against the mercenary's level (S. 2026-12-01, mercfaith.h):
+	// the points pile up per guild in the owner's MERC_PTS_ARCH / _SPEAR / _SWORD and never expire.
+	if( md->master && md->db ) {
+		const char* reg = NULL;
+		int class_ = md->db->class_, lv = md->db->lv, pts, need;
+		if( class_ >= 6017 && class_ <= 6026 ) reg = "MERC_PTS_ARCH";
+		else if( class_ >= 6027 && class_ <= 6036 ) reg = "MERC_PTS_SPEAR";
+		else if( class_ >= 6037 && class_ <= 6046 ) reg = "MERC_PTS_SWORD";
+		if( reg && (pts = mercfaith_points(lv, mob_lv, boss)) > 0 ) {
+			need = mercfaith_threshold(lv);
+			pts += pc_readglobalreg(md->master, reg);
+			if( pts >= need ) {
+				mercenary_set_faith(md, pts / need);
+				pts %= need;
+			}
+			pc_setglobalreg(md->master, reg, pts);
+		}
 	}
 
 	if( md->master )
