@@ -404,6 +404,20 @@ const char* script_op2name(int op)
 #undef RETURN_OP_NAME
 }
 
+/// [rid2sd] "NPC 'name' at map (x,y)" for an error line: the Discord relay forwards [Error] lines only, the
+/// [Debug] Source line that follows them never reached it, so an error could not be traced to its NPC.
+static const char* script_srcname(struct script_state *st, char *buf, size_t len)
+{
+	struct block_list* bl = st && st->oid ? map_id2bl(st->oid) : NULL;
+	if( bl == NULL || bl->type != BL_NPC )
+		return "";
+	if( bl->m >= 0 )
+		snprintf(buf, len, " (NPC '%s' at %s %d,%d)", ((struct npc_data *)bl)->name, map[bl->m].name, bl->x, bl->y);
+	else
+		snprintf(buf, len, " (NPC '%s')", ((struct npc_data *)bl)->name);
+	return buf;
+}
+
 /// Reports on the console the src of a script error.
 static void script_reportsrc(struct script_state *st)
 {
@@ -2075,7 +2089,8 @@ TBL_PC *script_rid2sd(struct script_state *st)
 {
 	TBL_PC *sd=map_id2sd(st->rid);
 	if(!sd){
-		ShowError("script_rid2sd: fatal error ! player not attached!\n");
+		char src[128];
+		ShowError("script_rid2sd: fatal error ! player not attached!%s\n", script_srcname(st, src, sizeof(src)));
 		st->state = END;
 	}
 	return sd;
@@ -2104,13 +2119,13 @@ int get_val(struct script_state* st, struct script_data* data)
 		{// needs player attached
 			if( postfix == '$' )
 			{// string variable
-				ShowError("script:get_val: cannot access player variable '%s', defaulting to \"\"\n", name);
+				{ char src[128]; ShowError("script:get_val: cannot access player variable '%s', defaulting to \"\"%s\n", name, script_srcname(st, src, sizeof(src))); }
 				data->type = C_CONSTSTR;
 				data->u.str = "";
 			}
 			else
 			{// integer variable
-				ShowError("script:get_val: cannot access player variable '%s', defaulting to 0\n", name);
+				{ char src[128]; ShowError("script:get_val: cannot access player variable '%s', defaulting to 0%s\n", name, script_srcname(st, src, sizeof(src))); }
 				data->type = C_INT;
 				data->u.num = 0;
 			}
