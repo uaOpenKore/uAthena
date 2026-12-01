@@ -1,8 +1,9 @@
 //Reset NPC for Athena by Script&DB Team 
-// [resetlimit] S. 2026-11-30: the Reset Girl gives 10 skill resets and 10 stat resets per job, counted in
-// the permanent char variables RESET_SKILL_USED / RESET_STAT_USED (no DB column); a job change starts a
-// fresh 10 + 10 (RESET_JOB remembers the job they count for). The NPC shows what is left before and
-// after; at 0 it refuses. The novice Hypnotists and the Neuralizer do not count.
+// [resetlimit] S. 2026-11-30: the Reset Girl gives 10 skill resets and 10 stat resets per job at the normal
+// price, counted in the permanent char variables RESET_SKILL_USED / RESET_STAT_USED (no DB column); a job
+// change starts a fresh 10 + 10 (RESET_JOB remembers the job they count for). S. 2026-12-01: after those
+// 10 every further reset of that kind costs 100,000 zeny (no refusal any more). The novice Hypnotists and
+// the Neuralizer do not count.
 function	script	F_ResetLeft	{
 	// getarg(0): 0 = skill resets, 1 = stat resets -> resets this character has left
 	if (RESET_JOB != Class + 1) {  // +1: an unset variable reads 0, which is the Novice's Class
@@ -23,19 +24,21 @@ prontera.gat,150,193,4	script	Reset Girl	124,{
 	if (#gl_lang == 1) {
 		mes "[Дівчина Скидання]";
 		mes "Я допоможу тобі скинути параметри.";
-		mes "Скинути Навички: 5,000z";
-		mes "Скинути Стати: 5,000z";
-		mes "Скинути Все: 9,000z";
-		mes "Залишилось скидань: навички ^0000FF" + .@sk + "^000000 з 10, стати ^0000FF" + .@st + "^000000 з 10.";
+		mes "Скинути Навички: " + (.@sk ? "5,000z" : "100,000z");
+		mes "Скинути Стати: " + (.@st ? "5,000z" : "100,000z");
+		mes "Скинути Все: " + ((.@sk && .@st) ? "9,000z" : (.@sk || .@st) ? "105,000z" : "200,000z");
+		mes "Залишилось скидань за звичайною ціною: навички ^0000FF" + .@sk + "^000000 з 10, стати ^0000FF" + .@st + "^000000 з 10.";
+		mes "Після них кожне скидання коштує ^FF0000100,000z^000000.";
 		mes "Будь ласка, обери послугу:";
 	}
 	if (#gl_lang < 1) {
 		mes "[Reset Girl]";
 		mes "I am a Reset Girl.";
-		mes "Reset Stats: 5,000z";
-		mes "Reset Skills: 5,000z";
-		mes "Reset Both: 9,000z";
-		mes "Resets left: skills ^0000FF" + .@sk + "^000000 of 10, stats ^0000FF" + .@st + "^000000 of 10.";
+		mes "Reset Stats: " + (.@st ? "5,000z" : "100,000z");
+		mes "Reset Skills: " + (.@sk ? "5,000z" : "100,000z");
+		mes "Reset Both: " + ((.@sk && .@st) ? "9,000z" : (.@sk || .@st) ? "105,000z" : "200,000z");
+		mes "Resets left at the normal price: skills ^0000FF" + .@sk + "^000000 of 10, stats ^0000FF" + .@st + "^000000 of 10.";
+		mes "After them every reset costs ^FF0000100,000z^000000.";
 		mes "Please select the service you want:";
 	}
 	next;
@@ -44,30 +47,33 @@ prontera.gat,150,193,4	script	Reset Girl	124,{
 	if (#gl_lang < 1) menu "^FF3355Reset Skills",L0,"Reset Stats",L1,"Reset Both^000000",L2,"Quit",LEnd;
 
 L0:
-	set .@cost, 5000; set .@dsk, 1; set .@dst, 0;
+	set .@dsk, 1; set .@dst, 0;
+	set .@cost, .@sk ? 5000 : 100000;
 	goto L_Do;
 L1:
-	set .@cost, 5000; set .@dsk, 0; set .@dst, 1;
+	set .@dsk, 0; set .@dst, 1;
+	set .@cost, .@st ? 5000 : 100000;
 	goto L_Do;
 L2:
-	set .@cost, 9000; set .@dsk, 1; set .@dst, 1;
+	set .@dsk, 1; set .@dst, 1;
+	set .@cost, (.@sk ? 5000 : 100000) + (.@st ? 5000 : 100000);
+	if (.@sk && .@st) set .@cost, 9000;
 	goto L_Do;
 
 L_Do:
 	if (#gl_lang == 1) mes "[Дівчина Скидання]";
 	if (#gl_lang < 1) mes "[Reset Girl]";
-	if ((.@dsk && .@sk < 1) || (.@dst && .@st < 1)) {
-		if (#gl_lang == 1) mes "На жаль, у цього персонажа не залишилось " + ((.@dsk && .@sk < 1) ? "скидань навичок" : "скидань статів") + ".";
-		if (#gl_lang < 1) mes "Sorry, this character has no " + ((.@dsk && .@sk < 1) ? "skill" : "stat") + " resets left.";
-		close;
-	}
 	if (Zeny < .@cost) goto NeedZenys;
+	set .@sk2, .@sk - .@dsk; if (.@sk2 < 0) set .@sk2, 0;
+	set .@st2, .@st - .@dst; if (.@st2 < 0) set .@st2, 0;
 	if (#gl_lang == 1) {
-		mes "Після цього залишиться: навички " + (.@sk - .@dsk) + " з 10, стати " + (.@st - .@dst) + " з 10.";
+		mes "Ціна: ^FF0000" + .@cost + "z^000000.";
+		mes "Після цього залишиться за звичайною ціною: навички " + .@sk2 + " з 10, стати " + .@st2 + " з 10.";
 		mes "Продовжити?";
 	}
 	if (#gl_lang < 1) {
-		mes "After this you will have left: skills " + (.@sk - .@dsk) + " of 10, stats " + (.@st - .@dst) + " of 10.";
+		mes "Price: ^FF0000" + .@cost + "z^000000.";
+		mes "After this you will have left at the normal price: skills " + .@sk2 + " of 10, stats " + .@st2 + " of 10.";
 		mes "Continue?";
 	}
 	next;
