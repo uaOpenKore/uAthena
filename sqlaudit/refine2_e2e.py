@@ -8,8 +8,9 @@ A Knife (1201, weapon lv 1) +49 in the bag, STR/DEX/INT/LUK 99, Hollengrhen in p
  3 without the materials: "You are short of" Oridecon ..., nothing taken
  4 with them: the attempt takes exactly 50 Oridecon + 3 Steel + 1 Star Crumb + 2 Star Dust + 3 Bradium (+41..+60) and 50 zeny,
    and the item ends as the message says: +50 (success), +49 (protected), +46 (failure: -3) or gone (random break)
- 5 a +0 armor (Guard 2101, in the bag) shows 99.00% (only the base counts up to +10)
- 6 a WORN +0 Guard (listed with [E]) refined to +1: it stays worn (+1), or it broke (the 1% / 0.1% risks)"""
+ 5 armor the original way (S. 2026-12-01): a +0 Guard (2101, in the bag) shows 100.00%, 1 Elunium, no random break
+ 6 a WORN +0 Guard (listed with [E]) refined to +1: it stays worn (+1), took 1 Elunium + 2000 zeny and nothing else
+ 7 a +10 Guard is not offered any more (armor stops at +10)"""
 import os, re, struct, subprocess, sys, time
 SCR = "/tmp/claude-0/-root-uaroClient/f1b47459-6a36-42ec-9fb0-528e8a9c2531/scratchpad"
 sys.path.insert(0, SCR + "/c1/e2e")
@@ -157,7 +158,8 @@ try:
         return 255
     texts, menus = dialog(s, st, smith, pick_guard)
     allt = " | ".join(texts)
-    check("5 a +0 Guard: 99.00% (up to +10 only the base)", "+0 -> +1" in allt and "99.00%" in allt, texts[-8:])
+    check("5 a +0 Guard: 100.00%, 1 Elunium, no random break", "+0 -> +1" in allt and "100.00%" in allt and
+          "Needs: 1 Elunium" in allt and "random break" not in allt, texts[-8:])
     try: s.quit_game(wait=2)
     except Exception: pass
     srv("stop")
@@ -171,8 +173,7 @@ try:
         if "[E] +0 Guard" in menu: return entry(menu, "[E] +0 Guard")
         if "Refine!" in menu:
             pick_worn.n += 1
-            if pick_worn.n == 1: return entry(menu, "protection")
-            if pick_worn.n == 2: return entry(menu, "Refine!")
+            if pick_worn.n == 1: return entry(menu, "Refine!")
             return entry(menu, "Cancel")
         if "Again" in menu: return entry(menu, "Enough")
         return 255
@@ -183,9 +184,18 @@ try:
     except Exception: pass
     srv("stop")
     row = sql("SELECT refine, equip FROM inventory WHERE char_id=%s AND nameid=2101" % cid).split()
-    check("6 a worn +0 Guard ([E]) refined: +1 and still worn, or broken as the message says",
-          any("[E] +0 Guard" in m for m in menus) and
-          (("Success" in allt and row == ["1", "32"]) or ("broke" in allt and not row)), (row, texts[-2:]))
+    left = (inv(cid, 985), inv(cid, 919), inv(cid, 998), inv(cid, 6223))
+    check("6 a worn +0 Guard ([E]) refined: +1 and still worn; 1 Elunium taken, Animal Skin / Iron / Carnium not",
+          any("[E] +0 Guard" in m for m in menus) and "Success" in allt and row == ["1", "32"] and
+          left == ("0", "10", "5", "1"), (row, left, texts[-2:]))
+    sql("UPDATE inventory SET refine=10 WHERE char_id=%s AND nameid=2101" % cid)
+    srv("start"); time.sleep(8)
+    s, st, smith, names = enter()
+    texts, menus = dialog(s, st, smith, pick_guard)
+    try: s.quit_game(wait=2)
+    except Exception: pass
+    srv("stop")
+    check("7 a +10 Guard is not offered any more", not any("Guard" in m for m in menus), menus[:3])
 finally:
     srv("stop")
     sql("DELETE i FROM inventory i JOIN `char` c USING(char_id) WHERE c.name='%s'" % N)
