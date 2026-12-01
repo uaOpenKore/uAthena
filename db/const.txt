@@ -1948,3 +1948,9 @@ cell_shootable	1
 VIP_STATUS_ACTIVE	1
 VIP_STATUS_EXPIRE	2
 VIP_STATUS_REMAINING	3
+// checkquest(<id>, <type>) types (quest_check_type in src/map/quest.h). They were missing: the 941 uses of
+// checkquest(...,HUNTING) / (...,PLAYTIME) read an unset char variable (0 = HAVEQUEST) and got the quest state
+// back, so no hunting quest ever reported done and no cooldown ever ran out (S. 2026-12-01).
+HAVEQUEST	0
+PLAYTIME	1
+HUNTING	2

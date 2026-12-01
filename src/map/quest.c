@@ -315,6 +315,10 @@ int quest_check(TBL_PC * sd, int quest_id, quest_check_type type)
 	case HUNTING:
 		{
 			int j;
+			// [questhunt] a quest without objectives (rAthena map / level / race targets this file can't hold) is never
+			// "hunted": it used to report done at once, so its reward came for nothing (S. 2026-12-01)
+			if( quest_db[sd->quest_index[i]].num_objectives == 0 )
+				return 0;
 			ARR_FIND(0, MAX_QUEST_OBJECTIVES, j, sd->quest_log[i].count[j] < quest_db[sd->quest_index[i]].count[j]);
 			if( j == MAX_QUEST_OBJECTIVES )
 				return 2;
