@@ -1493,7 +1493,7 @@
 12621,Egrade_Pocket,E Grade Coin Bag,2,20,,10,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
 12633,Malang_Cat_Can,Malangdo Cat Can,2,20,,50,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
 12636,Malang_Sp_Can,Malangdo Canned Specialties,2,20,,0,,,,,0xFFFFFFFF,,,,,,,,{ warp "malangdo",140,114; },{},{}
-12699,Tikbalang_Belt,Tikbalang Harness,2,20,,50,,,,,0xFFFFFFFF,,,,,,,,{ pet; },{},{}
+12699,Tikbalang_Belt,Tikbalang Harness,2,20,,50,,,,,0xFFFFFFFF,,,,,,,,{ pet 2313; },{},{}
 12700,Insideout_Shirt,Inside-out Shirt,2,20,,10,,,,,0xFFFFFFFF,,,,,,,,{ warp "malaya",242,211; },{},{}
 12775,Ancient_Spirit_Agimat,Greater Agimat of Ancient Spirit,2,20,,600,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
 12848,Falcon_Pipe,Falcon Flute,11,0,,10,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
