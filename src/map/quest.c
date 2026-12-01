@@ -278,11 +278,15 @@ int quest_update_status(TBL_PC * sd, int quest_id, quest_state status)
 	}
 
 	if( i != (--sd->avail_quests) )
-	{
+	{	// move the completed quest behind the active ones; its quest_db index goes with it (it used to stay, so
+		// the active quest swapped into slot i counted the completed quest's monsters, not its own) [questhunt]
 		struct quest tmp_quest;
+		int tmp_index = sd->quest_index[i];
 		memcpy(&tmp_quest, &sd->quest_log[i],sizeof(struct quest));
 		memcpy(&sd->quest_log[i], &sd->quest_log[sd->avail_quests],sizeof(struct quest));
 		memcpy(&sd->quest_log[sd->avail_quests], &tmp_quest,sizeof(struct quest));
+		sd->quest_index[i] = sd->quest_index[sd->avail_quests];
+		sd->quest_index[sd->avail_quests] = tmp_index;
 	}
 
 	clif_quest_delete(sd, quest_id);
