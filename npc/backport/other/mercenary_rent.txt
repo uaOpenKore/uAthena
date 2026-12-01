@@ -51,7 +51,7 @@
 				set .@menu$, .@menu$ + callfunc("F_GetNumSuffix",.@i) + " Grade " + .@name$[.@type] + " Mercenary:";
 			set .@Grade, select(.@menu$);
 			set .@BaseLevel, 5 + (.@Grade * 10);
-			set .@BaseLevel, (.@val > 90)? 90 : .@BaseLevel;
+			set .@BaseLevel, (.@BaseLevel > 90)? 90 : .@BaseLevel; // [merc] the cap read .@val (always 0) in rAthena and Hercules: grade 9 asked for 95 (S. 2026-12-01: 90)
 			set .@ZenyCost, 7 * .@Grade;
 			setarray .@FaithCost[7], 50,100,300;
 			set .@FaithCost, .@FaithCost[.@Grade];
@@ -171,7 +171,7 @@
 			next;
 			mes "[Mercenary Manager]";
 			mes "You must also be at";
-			mes "Base Level 90 or higher to";
+			mes "Base Level 95 or higher to";
 			mes "hire a 10th Grade Mercenary.";
 			mes "Are you still interested in";
 			mes "forming this contract?";
@@ -194,10 +194,10 @@
 				mes "500 or more Loyalty to";
 				mes "form a contract with one.";
 			}
-			else if (BaseLevel < 90) {
+			else if (BaseLevel < 95) { // [merc] grade 10 above grade 9 (S. 2026-12-01: 95)
 				mes "[Mercenary Manager]";
 				mes "I'm sorry, but you must";
-				mes "be at Base Level 90 or";
+				mes "be at Base Level 95 or";
 				mes "higher to form a contract";
 				mes "with a 10th Grade Mercenary.";
 			}
