@@ -8209,3 +8209,1802 @@ amount of chance.	замерзають.
 When the enemy is frozen it will change to	Замерзлий ворог набуває
 have the '^0000FFwater^000000' property.	стихії «^0000FFвода^000000».
 The amount of damage and chance to be	Кількість шкоди й шанс
+frozen increases the more you train.	заморожування зростають, що більше тренуєшся.
+'Thunderstorm' is a '^93DB70wind^000000' property	«Thunderstorm» — навичка стихії «^93DB70вітер^000000»,
+skill and can be learned after training 'Lightning Bolt'.	її можна вивчити після тренування «Lightning Bolt».
+While 'Lightning Bolt' attacks one particular	Якщо «Lightning Bolt» атакує одного
+enemy, 'Thunderstorm' attacks all enemies	ворога, то «Thunderstorm» атакує всіх ворогів
+within a certain range. It is somewhat similar	у певному радіусі. Це трохи схоже
+to how 'Fire Ball' works.	на те, як діє «Fire Ball».
+'Fire Wall' is a '^ff0000fire^000000' property	«Fire Wall» — навичка стихії «^ff0000вогонь^000000»,
+skill that can be learned after training 'Fire Ball'	її можна вивчити після тренування «Fire Ball»
+and 'Sight'.	і «Sight».
+'Fire Wall' works differently from the	«Fire Wall» діє інакше, ніж
+the other skills. While other skills attack	інші навички. Інші навички атакують
+one particular opponent, 'Fire Wall'	одного конкретного супротивника, а «Fire Wall»
+targets an area.	цілиться в ділянку.
+So it is like....	Тобто це ніби....
+     opponent	     супротивник
+          me	          я
+The target is not the enemy but rather the	Ціль — не ворог, а
+space between yourself and the enemy.	простір між тобою й ворогом.
+or the floor. You can use it to make a 	чи підлога. Можна поставити
+'Fire Wall' between yourself and the enemy	«Fire Wall» між собою й ворогом
+and block its path.	і перекрити йому шлях.
+During that time, you can go ahead and use	Тим часом можна спокійно застосувати
+a skill that will cause more damage safely.	навичку, що завдасть більше шкоди.
+Depending on how you use 'Fire Wall'	Залежно від того, як використовувати «Fire Wall»,
+it can be very powerful.	вона може бути дуже потужною.
+'Energy Coat' is mmm.....	«Energy Coat» — це м-м.....
+a unique skill and cannot be learned	особлива навичка, її не можна вивчити
+in a normal way. You can only learn	звичайним способом. Її можна вивчити лише
+the skill from 'Blizardis' who is at	в «Блізардіс», що в
+the Mage Job Change Place.	бюро зміни професії мага.
+'Blizardis' will tell you the details.	Подробиці розповість «Блізардіс».
+Did you understand the explanation?	Ти зрозумів пояснення?
+Mmm....I wanted to give you something more	М-м.... Я хотіла дати тобі щось
+like a mission, but we need more information	на кшталт завдання, але нам потрібно більше відомостей,
+before we do anything else.	перш ніж щось робити.
+I'll let you know when we are done.	Я дам знати, коли все буде готово.
+Oh and this is a present.	О, і ось подарунок.
+Become a great Wizard~	Стань великим Wizard~
+Oh good, you came.	О, добре, що ти прийшов.
+There are a lot of strange things going	Останнім часом коїться багато дивного,
+on these days and we've been short on	а рук нам бракує.
+hands. Recently something happened in Morroc.	Нещодавно дещо сталося в Morroc.
+So we received a couple requests from the Thief Guild.	Тож ми отримали кілька прохань від Гільдії злодіїв.
+But everyone is out doing work so we're having trouble.	Але всі на завданнях, тож у нас труднощі.
+If possible, do you think you can go?	Якщо можеш, підеш?
+Of course you will be compensated when you	Звісно, коли повернешся, тобі заплатять,
+return and we will give you some things to support you.	а ми дамо дещо на підтримку.
+What would you like to do?	Що бажаєш зробити?
+Do it.	Зробити.
+Don't do it.	Не робити.
+Hoho..of course...	Хо-хо.. звісно...
+I shall send you to Morroc.	Відправлю тебе в Morroc.
+Go meet 'Eirhan' in front of the Morroc Pyramid.	Іди зустрінься з «Ейрханом» перед пірамідою Morroc.
+Oh and when you're done, make sure you  come back.	О, і коли закінчиш, неодмінно повертайся.
+Oh well. If you want to help later	Ну що ж. Якщо згодом захочеш допомогти,
+feel free to come back. We're very	приходь. Рук нам зараз
+short on hands these days.	дуже бракує.
+I'm not sure what it may be.	Не знаю, що це може бути.
+But keep up the good work.	Але так тримати.
+I was told ahead of time that you	Мені заздалегідь повідомили, що ти
+accomplished your mission very	дуже добре виконав
+well.. hoho.	завдання.. хо-хо.
+It seems like a problemthe two	Схоже, це проблема, яку могли спричинити
+organizations that are secretly active 	дві організації, що діють
+may have caused.. 	таємно..
+I thought they were separate....	Я думала, вони окремі....
+But it seems the two may have a deeper	Але, схоже, у них глибші
+relationship than I had thought.	зв'язки, ніж я думала.
+Any more is out of your range..	Далі — вже не твого рівня справа..
+so leave the rest to the guild.	тож решту залиш гільдії.
+Thank you very much.	Щиро дякую.
+Oh, and this is in appreciation	О, а це на знак вдячності
+for helping the guild.	за допомогу гільдії.
+Hmm....	Гм....
+I see....	Зрозуміло....
+There is something going on in the Rune	У королівстві Rune Midgard точно
+Midgard kingdom for sure. That is why our	щось відбувається. Тому й наша
+guild is busy as well.	гільдія така зайнята.
+Keep up with the good work please.	Будь ласка, так тримати.
+Ah..and 'Eirhan' is doing well also, right?	А.. і з «Ейрханом» усе гаразд, так?
+Hoho...	Хо-хо...
+You seemed to have trained very well.	Схоже, ти дуже добре натренувався.
+There is nothing much I can teach you.	Мені нема чого тебе особливо вчити.
+You must seek your own ways of training now.	Тепер ти мусиш шукати власні шляхи тренування.
+[Guarnien]	[Ґуарньєн]
+Hello stranger.	Привіт, незнайомцю.
+I wish I could	Хотів би я
+offer you help	допомогти тобі
+on your adventures...	в пригодах...
+However, what I have to teach would only benefit Merchants. Trading and monkey making are my areas of expertise. If you have any Merchant friends, send them to me.	Але те, чого я навчаю, корисне лише торговцям. Торгівля й заробляння грошей — моя спеціальність. Якщо маєш друзів-торговців, присилай їх до мене.
+Technically, yes, you're a Merchant, but I know an expert when I see one. You've been through the Merchant life before, I can tell!	Формально так, ти торговець, але я бачу знавця одразу. Ти вже пройшов життя торговця, я бачу!
+We can't even begin	Ми навіть не уявляємо,
+to fathom the number	скільки
+of markets and people	ринків і людей
+out there in this wide,	у цьому широкому,
+wide world of ours.	широкому світі.
+All of them are possible customers and business partners. Of course, it'll be up to you to meet them.	Усі вони — можливі клієнти й ділові партнери. Звісно, зустрінеш їх ти сам.
+If you can be sincerely kind to everyone that you meet, you'll	Якщо будеш щиро добрим до всіх, кого зустрінеш,
+have no problem.	проблем не буде.
+How much have	Наскільки ти
+you learned	опанував
+about Vending?	Vending?
+You've taught yourself well. Here, you've earned this little reward~	Ти добре навчився сам. Ось, ти заслужив цю невеличку нагороду~
+Oh, I see that you're very serious about being a Merchant. I'm proud that you've managed to master this skill! Here, you deserve this reward!	О, бачу, ти дуже серйозно ставишся до професії торговця. Пишаюся, що ти опанував цю навичку! Ось, ти заслужив нагороду!
+Haven't learned Level 4 Vending yet, huh? Just keep in mind that being able to vend things is one	Ще не вивчив Vending 4 рівня, га? Просто пам'ятай, що вміння торгувати — одна
+of the defining characteristics of being a Merchant!	з визначальних рис торговця!
+Ah, now you have mastered the fundamentals of the Merchant class. Just keep practicing the basic principles, like researching the market for item prices, and you should be fine.	А, тепер ти опанував основи професії торговця. Просто й далі дотримуйся базових принципів, як-от вивчення ринкових цін, і все буде гаразд.
+Although everything we do is for money, never forget customer needs and always sell your products at a suitably fair price. Otherwise, no one may buy your goods!	Хоч усе, що ми робимо, — заради грошей, ніколи не забувай про потреби клієнтів і завжди продавай товар за чесною ціною. Інакше в тебе ніхто нічого не купить!
+Well, there's nothing more I can teach you for now. Go out into the world and make your mark as a Merchant.	Що ж, поки що мені більше нічого тебе вчити. Іди у світ і залиш свій слід як торговець.
+And feel free to	І заходь до мене
+visit me whenever	будь-коли,
+the mood strikes you.	як буде настрій.
+Good luck to you~	Удачі тобі~
+I believe it's time	Гадаю, настав час
+for my final lecture.	моєї останньої лекції.
+I'll discuss the definitive	Я розповім про визначальну
+skill of the Merchant: ^871F78Vending^000000. Please listen carefully.	навичку торговця: ^871F78Vending^000000. Слухай уважно.
+The Vending skill is an active skill which allows you to open your own shop where you stand. Vending allows you to do real business with other people.	Vending — активна навичка, що дає змогу відкрити власну крамницю там, де стоїш. Vending дає змогу вести справжню торгівлю з іншими людьми.
+However, you can only vend items that are stored in your PushCart, so you'll need one of those. The maximum price you can set for	Але продавати можна лише речі з візка, тож він тобі знадобиться. Максимальна ціна, яку можна встановити
+each item is 10 million Zeny.	за одну річ, — 10 мільйонів Zeny.
+Basically, you've got to learn the Push Cart skill first before you can learn the Vending skill.	По суті, спершу треба вивчити Push Cart, а вже тоді можна вивчити Vending.
+The higher the level of the Vending skill, the more items you can vend at one time. Vending is mastered at Skill Level 10.	Що вищий рівень Vending, то більше речей можна продавати одночасно. Vending опановується на 10 рівні навички.
+Level 1 Vending allows you	Vending 1 рівня дає змогу
+to vend a total of 3 items at one time. Each time you level up the Vending skill, the total number of items you can vend will	продавати разом 3 речі одночасно. З кожним рівнем Vending кількість речей, які можна продавати,
+increase by one.	зростає на одну.
+But I see that you must already know that, huh? Well, seeing as you're so clever, I think you've earned this little prize~	Але бачу, ти це вже знаєш, га? Що ж, раз ти такий кмітливий, гадаю, ти заслужив цей невеличкий приз~
+But it looks like I just put my foot in my mouth. I'm sorry, I didn't notice that you already mastered the Vending skill...	Але, схоже, я сів у калюжу. Вибач, я не помітив, що ти вже опанував Vending...
+You're such an	Ти такий
+excellent student!	чудовий учень!
+Please, take this	Будь ласка, візьми цю
+little reward for	невеличку нагороду за
+all your efforts~	всі твої старання~
+For your final assignment, I will ask you to learn the Vending skill up to Skill Level 4. Of course, once you do, I'll give you a little reward. I'll be waiting, so do your best~	Останнє завдання: вивчи Vending до 4 рівня. Звісно, коли вивчиш, дам невеличку нагороду. Чекатиму, тож старайся~
+So, have you	То ти
+learned Push Cart up	вивчив Push Cart до
+to Level 4 like I asked?	4 рівня, як я просив?
+Well done~	Молодець~
+You've been a very	Ти дуже
+cooperative student.	старанний учень.
+You deserve a little	Ти заслужив невеличку
+reward for your effort~	нагороду за старання~
+Next time, I'll talk about the skill that sets Merchants apart from all the other classes: ^871F78Vending^000000. So don't miss it!	Наступного разу розповім про навичку, що вирізняє торговців з-поміж усіх інших професій: ^871F78Vending^000000. Тож не пропусти!
+You've actually went above and beyond mastered the Push Cart skill. Great work!	Ти навіть перевиконав і опанував Push Cart. Чудова робота!
+Still not there, huh?	Ще не дійшов, га?
+Well, remember that you need	Що ж, пам'ятай, що треба
+Level 5 Increase Weight Limit before you can learn the Push	Increase Weight Limit 5 рівня, щоб вивчити Push
+Cart skill. I hope that helps.	Cart. Сподіваюся, це допоможе.
+Now to talk about	Тепер поговорімо про
+^871F78Push Cart^000000. First off, you need to know Level 5 Increase Weight Limit before you can even learn the Push Cart skill.	^871F78Push Cart^000000. По-перше, щоб узагалі вивчити Push Cart, треба знати Increase Weight Limit 5 рівня.
+Push Cart can be mastered at	Push Cart опановується на
+Skill Level 10. This skill allows you to carry a Push Cart with you. You can carry a maximum of 100 different kinds of items that weigh less than 8,000.	10 рівні навички. Ця навичка дає змогу возити із собою візок. Можна возити до 100 різних видів речей загальною вагою менше 8 000.
+As you can see, this skill is an advanced form of the Increase Weight Limit skill. You can procure a PushCart from most Kafra Ladies for a certain fee.	Як бачиш, ця навичка — розвинена форма Increase Weight Limit. Візок можна взяти в більшості працівниць Kafra за певну плату.
+Once you have rented a Cart, you can hold on to it so long as you don't take it off. The disadvantage to using a PushCart is that your movement speed is reduced to	Орендований візок лишається з тобою, поки ти його не знімеш. Вада візка в тому, що швидкість руху знижується
+almost half! Horrible, isn't it?	майже вдвічі! Жахливо, правда?
+Fortunately, when you increase	На щастя, підвищуючи
+the level of the Push Cart skill, your movement speed will slowly be restored. With Push Cart Level 10, a PushCart won't slow you	рівень Push Cart, ти поступово повертаєш швидкість. На Push Cart 10 рівня візок тебе зовсім
+down at all!	не сповільнює!
+Ah, and I see that you've been focusing on learning Push Cart. Although you might still have a problem with your movement	А, бачу, ти зосередився на вивченні Push Cart. Хоча з швидкістю руху ще можуть бути проблеми,
+speed, it shouldn't be a big deal.	це не страшно.
+Wonderful! You've already	Чудово! Ти вже
+mastered the Push Cart skill.	опанував Push Cart.
+You truly deserve a little bit of a reward~	Ти справді заслужив невеличку нагороду~
+For now, why don't	Поки що, може,
+you learn the Push Cart	вивчиш Push Cart
+skill up to Level 4? Once	до 4 рівня? Коли
+you do that, I can go on to	вивчиш, я перейду до
+my next lecture.	наступної лекції.
+How is it going	Як просувається
+with learning that	вивчення навички
+^871F78Over Charge^000000 skill?	^871F78Over Charge^000000?
+Nice work!	Гарна робота!
+I can tell that	Бачу, ти зробив
+you've done just	саме так,
+as I asked. Please,	як я просив. Будь ласка,
+take this little reward~	візьми цю невеличку нагороду~
+Next time, I'll discuss the Push Cart skill. Be ready for this lecture, as Push Cart is one of the more important skills for a Merchant.	Наступного разу розповім про Push Cart. Будь готовий до цієї лекції, бо Push Cart — одна з найважливіших навичок торговця.
+You actually	Ти справді
+mastered Over Charge?	опанував Over Charge?
+Most impressive! You deserve a small reward for your work!	Дуже вражає! Ти заслужив невеличку нагороду за свою працю!
+Mm? You haven't	М-м? Ти ще не
+learned Over Charge	вивчив Over Charge
+up to Skill Level 4 yet?	до 4 рівня?
+There's no rush, but I won't be able to lecture on anything until you finish this little task.	Поспішати нема куди, але я не зможу читати лекції, поки ти не виконаєш це невелике завдання.
+Ah, ready to	А, вже готовий
+learn already,	учитися,
+are you? Alright,	так? Гаразд,
+let me tell you	розповім тобі
+about ^871F78Over Charge^000000.	про ^871F78Over Charge^000000.
+Like Discount, Over Charge is a Passive skill that can be mastered at Skill Level 10. Therefore, it doesn't require SP to use it.	Як і Discount, Over Charge — пасивна навичка, що опановується на 10 рівні. Тож SP для неї не потрібне.
+Over Charge allows you to sell items to NPC shops for more Zeny. The higher your Over Charge Skill Level, the more Zeny you'll receive for items sold to NPCs.	Over Charge дає змогу продавати речі в крамниці NPC дорожче. Що вищий рівень Over Charge, то більше Zeny ти отримаєш за речі, продані NPC.
+Ah, you've already learned Level 4 Over Charge. Perfect! Let me give you a little reward~	А, ти вже вивчив Over Charge 4 рівня. Чудово! Дам тобі невеличку нагороду~
+Next time, I'll discuss the	Наступного разу розповім про
+Push Cart skill. Be ready for this lecture, as Push Cart is one of the more important skills for a Merchant.	Push Cart. Будь готовий до цієї лекції, бо Push Cart — одна з найважливіших навичок торговця.
+Amazing! You've already mastered the Over Charge skill! You must have wanted this reward badly~	Неймовірно! Ти вже опанував Over Charge! Мабуть, дуже хотів цю нагороду~
+Personally, I think you should learn this skill for sure! For your next assignment, learn Over Charge up to Level 4. It shouldn't be too difficult to do.	Як на мене, цю навичку треба вивчити неодмінно! Наступне завдання: вивчи Over Charge до 4 рівня. Це не має бути надто важко.
+Once you do that,	Коли зробиш це,
+we can talk about	поговоримо про
+more advanced stuff.	складніші речі.
+Do your best~	Старайся~
+Let me see those	Покажи-но ці
+Red Potions. Now,	Red Potion. Отже,
+how much did you	скільки ти
+pay for these...?	за них заплатив...?
+It looks like...	Схоже...
+You were scammed!	Тебе ошукали!
+D-don't worry, though,	Н-не хвилюйся,
+I won't tell anybody.	я нікому не скажу.
+Oh well, it happens even to the best of us. Just think of this as an invaluable learning experience.	Що ж, буває навіть із найкращими. Вважай це безцінним досвідом.
+Now, why don't you go to Prontera and try to buy 10 Red Potions from an NPC for the cheapest price again?	А тепер іди в Prontera й спробуй знову купити 10 Red Potion у NPC за найнижчою ціною.
+Red Potions. Ah, it seems you researched the market and bought the cheapest ones! Great work!	Red Potion. А, схоже, ти вивчив ринок і купив найдешевші! Чудова робота!
+Alright, next time, we'll talk about the skill that you can learn after knowing how to Discount:	Гаразд, наступного разу поговоримо про навичку, яку можна вивчити після Discount:
+^871F78Over Charge^000000.	^871F78Over Charge^000000.
+You'll find some NPCs	У Prontera є NPC,
+selling 10 Red Potions	що продають 10 Red Potion.
+in Prontera. Your task	Твоє завдання —
+is to buy the potions	купити зілля
+for the cheapest price.	за найнижчою ціною.
+First, you'll probably want to research the market price for Red Potions. And always, be careful of scammers and cheats!	Спершу, мабуть, захочеш дізнатися ринкову ціну Red Potion. І завжди остерігайся шахраїв і ошуканців!
+I've given it some thought and I've come up with a little challenge for you. Bring me... 10 Red Potions!	Я подумав і вигадав для тебе невелике випробування. Принеси мені... 10 Red Potion!
+It's not too hard, but the stipulation I'm adding is that you've got to find the merchant selling Red Potions for the cheapest price.	Це не дуже важко, але є умова: треба знайти торговця, що продає Red Potion найдешевше.
+So first, you'll need to research the market price for Red Potions. Also, be careful of scammers! If the price is too good to be true, it usually is.	Тож спершу треба дізнатися ринкову ціну Red Potion. І остерігайся шахраїв! Якщо ціна надто гарна, щоб бути правдою, зазвичай так і є.
+Ha ha ha, let me make your goal a bit less confusing.  You will need to buy 10 Red Potions from an NPC in Prontera.	Ха-ха-ха, зроблю мету трохи зрозумілішою. Треба купити 10 Red Potion у NPC в Prontera.
+Prontera's a bit far from here, isn't it? I'll just use this Kafra Warp-- Mahnsoo has a bunch for	Prontera звідси далеченько, правда? Скористаюся цим телепортом Kafra — у Мансу їх чомусь купа —
+some reason --to send you there right now. Get ready...!	щоб відправити тебе туди просто зараз. Приготуйся...!
+So, how is it going with learning the Discount skill? Like I always say, if you can't make a bargain, you can't be a Merchant!	То як із вивченням Discount? Як я завжди кажу, не вмієш торгуватися — не будеш торговцем!
+Ah, you've learned	А, ти досить добре
+how to use the Discount skill	навчився користуватися Discount.
+well enough. Good, here's a little reward for your hard work~	Добре, ось невеличка нагорода за старання~
+Alright, my next lesson will hopefully offer you a bit more of a challenge. Come back when you think you're ready, alright?	Гаразд, сподіваюся, наступний урок буде для тебе трохи складнішим. Повертайся, коли будеш готовий, гаразд?
+Incredible!	Неймовірно!
+You've actually mastered the Discount skill! You're such a great student. You deserve a bit of a reward!	Ти справді опанував Discount! Ти такий чудовий учень. Ти заслужив нагороду!
+Not yet, huh?	Ще ні, га?
+Well, you should be able to reach that goal soon. After all, it's one of the basics of being a Merchant!	Що ж, скоро досягнеш цієї мети. Зрештою, це одна з основ професії торговця!
+Ah, you're back!	А, ти повернувся!
+Now, I was going	Отже, я збирався
+to tell you about	розповісти тобі
+the Discount skill, right?	про навичку Discount, так?
+The ^871F78Discount^000000 skill allows you to buy items at lower prices from NPC shops. It is a ^871F78Passive Skill^000000 which is always in effect and does not consume SP.	Навичка ^871F78Discount^000000 дає змогу купувати речі в крамницях NPC дешевше. Це ^871F78пасивна навичка^000000, яка діє завжди й не витрачає SP.
+The Discount skill is	Discount опановується
+mastered at ^871F78Level 10^000000. The higher the skill level, the less you have to pay for items at NPC shops.	на ^871F7810 рівні^000000. Що вищий рівень навички, то менше платиш за речі в крамницях NPC.
+Oooh, good work.	О-о, гарна робота.
+raised your Discount	ти вже підняв Discount
+to Level 4 already.	до 4 рівня.
+Here, take this	Ось, візьми цю
+small reward~	невеличку нагороду~
+Alright, my next lesson will hopefully offer you a bit more of a challenge. Come back when you	Гаразд, сподіваюся, наступний урок буде для тебе трохи складнішим. Повертайся, коли
+think you're ready, alright?	будеш готовий, гаразд?
+Alright! Now, in order to become closer towards becoming a true Merchant, I want you to learn the Discount skill up to Level 4.	Гаразд! Щоб наблизитися до звання справжнього торговця, вивчи Discount до 4 рівня.
+It'd be nicer if you could	Було б краще, якби ти
+master it, but you might be more interested in devoting your time to other skills.	опанував її повністю, але, можливо, ти волієш витрачати час на інші навички.
+Still, you can't ignore the fact that bargaining is an essential skill for a Merchant! Come back to me when you're ready~	Та все ж не можна ігнорувати те, що вміння торгуватися — необхідна навичка торговця! Повертайся, коли будеш готовий~
+Ah, you've come back to learn more. Let's see, what was I going to tell you about... Right, Mammonite!	А, ти повернувся вчитися далі. Так, про що я збирався розповісти... Точно, Mammonite!
+^871F78Mammonite^000000 is a skill that lets you greatly damage targets with Zeny. Money really is power!	^871F78Mammonite^000000 — навичка, що дає змогу завдавати цілям великої шкоди за допомогою Zeny. Гроші — справді сила!
+The upside is that it inflicts great damage and only uses a little SP. However, the downside is that it will also consume your Zeny!	Плюс у тому, що вона завдає великої шкоди й витрачає мало SP. Але мінус — вона також витрачає твої Zeny!
+So if you use this skill too often, you might end up bankrupt! So be really careful. Also, as the Skill Level for Mammonite increases, so does the attack strength and Zeny consumption.	Тож якщо застосовувати її надто часто, можна збанкрутувати! Тож будь дуже обережний. До того ж із рівнем Mammonite зростають і сила атаки, і витрата Zeny.
+Ah, I see that you've already tried this skill. How much money have you wasted using Mammonite? Not too much, I hope.	А, бачу, ти вже спробував цю навичку. Скільки грошей ти змарнував на Mammonite? Сподіваюся, не надто багато.
+Well, since you're still green, I feel awfully sorry if you've wasted Zeny. Why don't you take this as compensation?	Що ж, ти ще зелений, тож мені дуже шкода, якщо ти змарнував Zeny. Візьми це як компенсацію.
+Okay. Now I think we're ready for me to discuss the ^871F78Discount^000000 skill. Come back when you'd like me to tell you more about it, okay?	Гаразд. Тепер, гадаю, можна поговорити про навичку ^871F78Discount^000000. Повертайся, коли захочеш, щоб я розповів більше, гаразд?
+Did you learn the	Ти вивчив
+Increase Weight Limit	навичку Increase Weight Limit
+skill up to Level 4	до 4 рівня,
+like I asked?	як я просив?
+Ah. I can tell that you have. Not bad! By now you should be able to learn the ^871F78Discount^000000 skill, but I'll teach you about that later.	А. Бачу, що так. Непогано! Тепер ти маєш змогу вивчити навичку ^871F78Discount^000000, але про неї я розповім пізніше.
+There are a few other basic skills which you can learn right away that I'll talk about first. Let's not rush~	Є ще кілька базових навичок, які можна вивчити одразу, про них спершу. Не поспішаймо~
+First, there's the ^871F78Item Appraisal^000000 skill. This ability, once you've learned it, allows you to ^871F78identify unknown items^000000.	По-перше, навичка ^871F78Item Appraisal^000000. Вивчивши її, ти зможеш ^871F78розпізнавати невідомі речі^000000.
+This skill works exactly like a ^871F78Magnifier^000000, so you won't have to spend any Zeny on them. Also, this skill is mastered at ^871F78Level 1^000000.	Ця навичка діє точнісінько як ^871F78Magnifier^000000, тож не доведеться витрачати на них Zeny. А ще вона опановується на ^871F781 рівні^000000.
+I see in your eyes that you've already learned to appraise items. Haha, although having that knowledge is reward in itself, let me give you something extra!	Бачу з очей, що ти вже навчився оцінювати речі. Ха-ха, хоч саме знання — вже нагорода, дам тобі щось додатково!
+Alright, next time	Гаразд, наступного разу
+I'll talk about the Mammonite skill. For now, let me take a little bit of a break from all of this arduous lecture. ^666666*Whew!*^000000	розповім про Mammonite. А поки дозволь мені трохи відпочити від цієї виснажливої лекції. ^666666*Фух!*^000000
+No? That's fine.	Ні? Нічого страшного.
+But I can't teach you	Але я не зможу навчити тебе
+much more if you can't grasp these simple basics, so hurry and learn those skills, okay?	нічого більшого, якщо ти не засвоїш цих простих основ, тож швидше вчи ці навички, гаразд?
+You've just started out as a Merchant, haven't you? How would you like to learn the fundamentals of business from an experienced colleague?	Ти ж щойно став торговцем, правда? Хочеш вивчити основи бізнесу від досвідченого колеги?
+I'll make it on my own!	Я впораюся сам!
+Atta boy~!	Молодець, хлопче~!
+Atta girl~!	Молодець, дівчино~!
+But first things first!	Але спершу головне!
+You better learn the	Краще вивчи
+^871F78Increase Weight Limit^000000 skill!	навичку ^871F78Increase Weight Limit^000000!
+You can't really be a Merchant if you can't even carry around goods to sell. As you increase the level of this skill, you can carry around more items.	Ти не можеш бути справжнім торговцем, якщо не можеш навіть носити товари на продаж. Що вищий рівень цієї навички, то більше речей можна носити.
+Why don't you upgrade your	Може, піднімеш
+Increase Weight Limit skill up to Level 4? After that, we can talk more about becoming a true Merchant.	Increase Weight Limit до 4 рівня? Після цього поговоримо більше про те, як стати справжнім торговцем.
+Ah, and I see that you've learned the ^871F78Increase Weight Limit^000000 skill to at least Level 4. You're a real go-getter, aren't you?	А, бачу, ти вивчив ^871F78Increase Weight Limit^000000 щонайменше до 4 рівня. Ти справжній пробивний, так?
+Since your Increase Weight	Оскільки рівень Increase Weight
+Limit skill level is high enough, you must be able to see a new skill in your Skill Window: ^871F78Discount^000000!	Limit достатньо високий, у вікні навичок ти маєш бачити нову навичку: ^871F78Discount^000000!
+But we'll discuss the Discount skill later. There are a few other basic skills which you can learn right away that I'll talk about first. Let's not rush~	Але про Discount поговоримо пізніше. Є ще кілька базових навичок, які можна вивчити одразу, про них спершу. Не поспішаймо~
+I'll talk about the Mammonite skill. For now, let me take a little bit of a break from all of this arduous study.	Я розповім про Mammonite. А поки дозволь мені трохи відпочити від цього виснажливого навчання.
+And I'll tell you	А про Discount
+more about the Discount	розповім тобі
+skill later. I always manage	пізніше. Вічно я
+to forget about that!	про неї забуваю!
+On your own?	Сам?
+Hahaha, that's the spirit!	Ха-ха-ха, оце дух!
+But still, the advice I'm giving is free. It couldn't hurt to give what I say a little bit of thought.	Та все ж поради я даю безкоштовно. Не завадить трохи над ними подумати.
+Well, if you ever change your mind, stop by and talk to me anytime. And as a Merchant, you should know that free advice is the best!	Що ж, якщо колись передумаєш, заходь поговорити будь-коли. І як торговець ти маєш знати, що безкоштовна порада — найкраща!
+[Sagle]	[Саґл]
+Hello, hello~	Привіт-привіт~
+Why don't you buy	Може, купиш
+some Red Potions?	Red Potion?
+They're essential for travel, and these Red Potions are the best for newer adventurers~	Вони необхідні в дорозі, а ці Red Potion — найкращі для новачків~
+I will sell you 10 Red Potions for ^871F78420 zeny^000000. You'd better get them now while they're still here!	Продам тобі 10 Red Potion за ^871F78420 zeny^000000. Бери, поки є!
+You certainly have an eye for bargains. Here you go, 10 Red Potions fresh from the... Potioner...	Ти точно знаєшся на вигідних покупках. Тримай, 10 Red Potion, свіженькі від... зіллєвара...
+Whoa, hold on!	Ого, стривай!
+You can't afford	Тобі не вистачає
+these potions...	на ці зілля...
+Please come back	Повертайся,
+when you have enough	коли матимеш досить
+Zeny, alright?	Zeny, гаразд?
+There's no way you carry all of this! Why don't you put some of your stuff in Kafra Storage before coming back?	Ти ніяк не понесеш усе це! Може, покладеш частину речей у сховище Kafra й повернешся?
+But don't	Але потім не
+complain if	скаржся, якщо
+these potions	ці зілля
+are sold out!	розкуплять!
+I will sell you 10 Red Potions for ^871F78410 zeny^000000. You'd better get them now while they're still here!	Продам тобі 10 Red Potion за ^871F78410 zeny^000000. Бери, поки є!
+I will sell you 10 Red Potions for ^871F78390 zeny^000000. You'd better get them now while they're still here!	Продам тобі 10 Red Potion за ^871F78390 zeny^000000. Бери, поки є!
+It's on the tip	Крутиться на
+of my tongue, but	язиці, але
+I can't quite remember...	не можу згадати...
+You know, the name of the company that has all those beautiful ladies working for it. Ka... Ka-something. Anyway, I hear they're concerned about their growing competition. 	Ну, назва компанії, де працюють усі ті красуні. Ка... Ка-щось там. Хай там як, кажуть, їх турбує зростання конкуренції.
+It's none of my business, but it's good to know what's going on in	Не моя справа, але добре знати, що коїться
+the world, particularly if it'll affect the markets.	у світі, особливо якщо це вплине на ринки.
+[Kellion]	[Келліон]
+I'm selling sets of	Продаю набори
+10 Red Potions for 340 Zeny.	по 10 Red Potion за 340 Zeny.
+Would you like some?	Бажаєте?
+Good choice~	Гарний вибір~
+using my shop.	що скористалися моєю крамницею.
+Ooops!	Ой!
+I'm sorry, but you don't have enough Zeny. I've got to stay in business somehow, you know?	Вибачте, але у вас не вистачає Zeny. Мені ж треба якось триматися на плаву, розумієте?
+...Huh?	...Га?
+You better put some of your stuff in Kafra Storage, you can't carry much else!	Краще покладіть частину речей у сховище Kafra, бо більше ви не понесете!
+Well, I'm sorry	Що ж, шкода
+to hear that. But	це чути. Але,
+I guess I'll see	мабуть, ще
+you later.	побачимося.
+10 Red Potions for 390 Zeny.	10 Red Potion за 390 Zeny.
+10 Red Potions for 400 Zeny.	10 Red Potion за 400 Zeny.
+Recently, I hear that something	Кажуть, нещодавно щось
+has happened to the royal family.	сталося з королівською родиною.
+It's probably not even a reliable rumor, but I've heard that members of the royal family have been dying from some unknown cause.	Може, це й недостовірна чутка, але я чув, що члени королівської родини помирають від невідомої причини.
+Now that's some morbid news!	Оце так моторошна новина!
+Well, hopefully, there's no truth to it whatsoever. None at all...	Що ж, сподіваюся, у цьому немає ані крихти правди. Анітрохи...
+[Aigie]	[Айґі]
+Welcome to my shop.	Ласкаво прошу до моєї крамниці.
+I'm just a young girl who's a victim of circumstance, forced to sell potions on the street for dirt cheap prices.	Я лише юна дівчина, жертва обставин, змушена продавати зілля на вулиці за безцінь.
+to buy 10 Red Potions	купити 10 Red Potion
+for 390 Zeny, kind adventurer?	за 390 Zeny, добрий мандрівнику?
+Now I can finally	Тепер я нарешті
+afford food again...	зможу купити їжу...
+Wait, wait!	Стривайте, стривайте!
+I am sorry, but you don't have enough money. Would you please get some more Zeny before coming back?	Вибачте, але у вас не вистачає грошей. Може, роздобудете ще Zeny й повернетеся?
+You can't possibly carry any more items. Why don't you put your things in Kafra Storage first?	Ви вже ніяк не понесете більше речей. Може, спершу покладете речі у сховище Kafra?
+But I hope you	Але сподіваюся, ви
+see that I'm offering	бачите, що я пропоную
+you a really good price.	вам дуже вигідну ціну.
+^666666*Sniff Sniff*^000000	^666666*Шморг-шморг*^000000
+for 420 Zeny, kind adventurer?	за 420 Zeny, добрий мандрівнику?
+for 340 Zeny, kind adventurer?	за 340 Zeny, добрий мандрівнику?
+It's true that money isn't everything. I'm sure other things are important to have in order to be happy.	Правда, гроші — не все. Певна, для щастя важливі й інші речі.
+However, money can be much more dependable than some people I know. You can rely on money more than anything else in this world.	Але гроші можуть бути набагато надійнішими за декого з моїх знайомих. На гроші в цьому світі можна покластися більше, ніж на будь-що.
+[Jayon]	[Джайон]
+If you've checked out the market for Red Potions, you know that my price is the best. I'm offering 10 Red Potions for only 410 Zeny!	Якщо ви вивчили ринок Red Potion, то знаєте, що моя ціна найкраща. Пропоную 10 Red Potion лише за 410 Zeny!
+Heh heh...!	Хе-хе...!
+It looks like	Схоже,
+you know your	ви тямите
+stuff. You're a	в ділі. Ви ж
+Merchant yourself,	самі торговець,
+aren't you?	так?
+But sorry buddy.	Але вибач, друже.
+Rules are rules.	Правила є правила.
+You gotta meet my price	Хочеш ці зілля —
+if you want these potions.	плати мою ціну.
+But sorry buddy. I can't let you carry more than you can handle.	Але вибач, друже. Я не можу дати тобі понести більше, ніж ти здужаєш.
+You ought to free up some of your inventory space when you get the chance.	Звільни трохи місця в інвентарі, коли буде нагода.
+Just looking	Просто
+around, eh?	роздивляєшся, га?
+But you better take	Але краще хапай
+advantage of a real	справжню вигоду,
+deal when you see one!	коли її бачиш!
+If you've checked out the market for Red Potions, you know that my price is the best. I'm offering 10 Red Potions for only 400 Zeny!	Якщо ви вивчили ринок Red Potion, то знаєте, що моя ціна найкраща. Пропоную 10 Red Potion лише за 400 Zeny!
+The Schwarzwald Republic...	Республіка Schwarzwald...
+It's a really interesting country. There's Juno and a few other places worth looking around. 	Дуже цікава країна. Там є Juno й ще кілька місць, які варто подивитися.
+They may not be the best places	Може, це й не найкращі місця
+for sight seeing, but I'm sure they'll offer something of interest to you adventurers.	для огляду пам'яток, але певен, щось цікаве для вас, мандрівників, там знайдеться.
+[Maos]	[Маос]
+Don't say anything.	Нічого не кажи.
+I know what you want.	Я знаю, чого ти хочеш.
+10 Red Potions, right?	10 Red Potion, так?
+I'll sell them to you	Продам їх тобі
+for the low price of 420 Zeny~	за низьку ціну — 420 Zeny~
+Good products at affordable prices! That's my ethic as a merchant.	Гарний товар за доступною ціною! Це моя етика як торговця.
+Ooh, but you don't even have enough Zeny to purchase these potions. I'm sorry, but I can't sell these just to lose money, you know?	О-о, але в тебе навіть не вистачає Zeny на ці зілля. Вибач, але я не можу продавати собі в збиток, розумієш?
+Ooh, but it doesn't look like you've got enough inventory space to carry any more items.	О-о, але, схоже, у тебе не вистачає місця в інвентарі, щоб нести ще речі.
+Well, I can't force you to buy these, but I'm telling you that you're passing up a real bargain!	Що ж, змусити тебе купити я не можу, але кажу тобі: ти пропускаєш справжню вигоду!
+for the low price of 340 Zeny~	за низьку ціну — 340 Zeny~
+for the low price of 400 Zeny~	за низьку ціну — 400 Zeny~
+I see too many people struggling to scrape every penny and put it all into their savings...	Я бачу забагато людей, що вишкрябують кожну копійку й кладуть усе в заощадження...
+Now, don't get me wrong. It's a good idea to invest in the future. But money exists to be spent! Enjoy every moment, that's what I say~	Не зрозумій мене неправильно. Вкладатися в майбутнє — добра ідея. Але гроші існують, щоб їх витрачати! Насолоджуйся кожною миттю, ось що я кажу~
+Besides...	До того ж...
+You can't take	Гроші з собою
+your money with you	не забереш,
+when your time's up,	коли прийде твій час,
+[Shurank]	[Шуранк]
+Still wondering	Усе ще думаєш,
+what to do with	що робити зі
+your future, eh?	своїм майбутнім, га?
+If I may be so bold,	Якщо дозволиш сміливість,
+I suggest that you follow	раджу тобі йти
+the path of strength.	шляхом сили.
+Become... A Swordman.	Стань... мечником.
+If you wish to stake your life on the way of the sword, speak to the Swordman Association representative to the left.	Якщо хочеш поставити життя на шлях меча, поговори з представником Асоціації мечників ліворуч.
+Whatever you do,	Хоч би що ти робив,
+I hope that you live out your life without any regrets. And if you do happen to become a Swordman,	сподіваюся, ти проживеш життя без жалю. А якщо станеш мечником,
+come back to me...	повертайся до мене...
+From your raiment,	З твого вбрання
+I see that you are	бачу, що ти —
+a man of the sword.	людина меча.
+a woman of the sword.	жінка меча.
+Your eyes tell me that	Твої очі кажуть, що
+you've seen many a battle.	ти бачив чимало битв.
+There's nothing that I can actually offer to teach you. But if you know any new Swordmen that show potential, please direct them to me.	Мені нічого тебе навчити. Але якщо знаєш нових мечників, які подають надії, будь ласка, направ їх до мене.
+Greetings adventurer.	Вітаю, мандрівнику.
+If you happen to know	Якщо раптом знаєш
+any new Swordmen,	нових мечників,
+please direct them to me.	направ їх до мене.
+My specialty happens to be teaching the fundamentals of the Swordman job to green recruits that have just made the job change.	Я спеціалізуюся на тому, що навчаю основ професії мечника зелених новобранців, які щойно змінили професію.
+Although it would be great if everyone can wield a sword,	Хоч було б чудово, якби кожен умів володіти мечем,
+I'm afraid there's nothing I can effectively teach to you. The methods of your job are...	боюся, нічого корисного я тебе не навчу. Методи твоєї професії...
+Foreign to me.	мені чужі.
+Greetings, my friend.	Вітаю, друже.
+There is nothing more	Мені більше
+that I can teach you...	нічого тебе навчити...
+To improve your skills,	Щоб покращувати навички,
+you must explore this vast world and experience all sorts of battle situations. And always commit yourself to your training.	ти маєш досліджувати цей неосяжний світ і пізнати всілякі бойові ситуації. І завжди віддавайся тренуванням.
+This will be my	Це буде моя
+final lecture to you.	остання лекція тобі.
+Please listen carefully	Слухай уважно,
+as I tell you all about	я розповім усе
+Magnum Break.	про Magnum Break.
+Magnum Break, mastered at Skill Level 10, requires ^5D478BLevel 5 Bash^000000. When used, this skill inflicts splash damage to enemies surrounding the caster.	Magnum Break опановується на 10 рівні й вимагає ^5D478BBash 5 рівня^000000. Ця навичка завдає шкоди по площі ворогам навколо того, хто її застосовує.
+Enemies struck by Magnum Break	Вороги, уражені Magnum Break,
+will be pushed back by a Fire property attack. Afterwards, your weapon will temporarily inflict 20% more damage with Fire property attacks.	відкидаються атакою стихії Вогню. Після цього твоя зброя тимчасово завдає на 20% більше шкоди атаками стихії Вогню.
+Magnum Break is ideal for use	Magnum Break ідеальна, коли
+when surrounded by foes, but also keep in mind that it also inflicts a little damage on its caster.	тебе оточили вороги, але пам'ятай, що вона завдає трохи шкоди й тобі самому.
+I see that you've been training in the use of Magnum Break. Although it is an awesome skill, it's not for every Swordman. Still, there's no harm in learning it.	Бачу, ти тренувався в Magnum Break. Хоч це чудова навичка, вона не для кожного мечника. Та вивчити її не завадить.
+Here is a humble reward for	Ось скромна нагорода за
+your great efforts. But do not let your talents allow you to grow arrogant!	твої великі старання. Але не дай таланту зробити тебе зарозумілим!
+That is all I have to teach you about Swordman skills. Hopefully, I've been able to clear up anything you haven't understood about your job and skills.	Ось і все, чого я можу навчити про навички мечника. Сподіваюся, я прояснив усе, чого ти не розумів про свою професію й навички.
+As for the matter concerning	Що ж до справи
+that murderer, it's no longer in our hands. At this time, there's nothing that we can effectively	того вбивці, вона вже не в наших руках. Наразі ми нічого не можемо
+do about it.	з цим вдіяти.
+However, I'd like	Однак я хотів би
+to ask that you keep the	попросити тебе тримати
+information you've learned	все, що ти дізнався,
+to yourself. This matter is considered highly classified...	при собі. Ця справа вважається суворо таємною...
+In any case, there's no need to worry about it anymore. But if we ever need assistance, I'll remember to ask you for your help.	Хай там як, хвилюватися про це вже нема чого. Але якщо нам знадобиться допомога, я не забуду звернутися до тебе.
+You've done very well. Continue training and if you reach ^5D478BJob Level 40^000000, you can be promoted to a Knight or a Crusader.	Ти дуже добре впорався. Тренуйся далі, і коли досягнеш ^5D478B40 рівня професії^000000, зможеш стати лицарем або хрестоносцем.
+We Swordmen typically aren't prone to being sentimental, but I'm glad to have met you. Do your best and become a splendid Swordman.	Ми, мечники, зазвичай не сентиментальні, але я радий, що зустрів тебе. Старайся й стань чудовим мечником.
+that murderer, it's no longer in our hands. At this time, there's nothing that we can effectively do about it.	того вбивці, вона вже не в наших руках. Наразі ми нічого не можемо з цим вдіяти.
+Before you go, please take this.	Перш ніж іти, візьми це.
+I hope that you make good use of it as you train to become stronger and stronger. Good luck out there.	Сподіваюся, ти добре цим скористаєшся, тренуючись, щоб ставати дедалі сильнішим. Удачі.
+Ah, you've returned. I've just received a communique from	А, ти повернувся. Я щойно отримав звістку від
+Dequ'ee. It seems you've been working very hard and that you've made the most of this experience.	Декі. Схоже, ти дуже старанно працював і взяв із цього досвіду максимум.
+For now, I believe you'll benefit from learning some more about Swordman skills. First, let me tell you more about the Sword Masteries.	Поки що, гадаю, тобі буде корисно дізнатися більше про навички мечника. Спершу розповім більше про майстерність меча.
+There are two different kinds:	Є два різновиди:
+^5D478BOne Handed Sword Mastery^000000 and	^5D478BOne Handed Sword Mastery^000000 і
+^5D478BTwo Handed Sword Mastery^000000. Both	^5D478BTwo Handed Sword Mastery^000000. Обидві
+are Passive Skills that increase your Attack Power as these skills are leveled up.	— пасивні навички, що збільшують силу атаки з ростом їхнього рівня.
+One Handed Sword Mastery	One Handed Sword Mastery
+increases the damage of Daggers and One Handed Swords while Two Handed Sword Mastery increases the damage of Two Handed Swords.	збільшує шкоду кинджалів і одноручних мечів, а Two Handed Sword Mastery — шкоду дворучних мечів.
+Ah, from the way you handle your Sword, I see that you have mastered a Sword Mastery. I'm thoroughly impressed.	А, з того, як ти тримаєш меч, бачу, що ти опанував майстерність меча. Я під глибоким враженням.
+Let me give you	Дозволь дати тобі
+this small reward	цю невеличку нагороду
+in recognition of	на знак визнання
+your accomplishment.	твого досягнення.
+Next time, I will tell you more about the Magnum Break skill.	Наступного разу розповім більше про навичку Magnum Break.
+I'll be here when you're ready to learn more.	Я буду тут, коли будеш готовий учитися далі.
+You should leave as soon as possible to meet Dequ'ee in Geffen. You do remember where to find him, don't you?	Тобі варто якнайшвидше вирушити до Декі в Geffen. Ти ж пам'ятаєш, де його знайти?
+So how has your	То як твоє
+training for the Endure	тренування навички
+skill coming along?	Endure?
+From that gleen of toughness upon your skin, I see now that I was foolish to ask. Well done~	З того блиску загартованості на твоїй шкірі бачу, що питати було безглуздо. Молодець~
+Ah, once again, I have	А, у мене знову
+another task for you to perform. Please visit Dequ'ee in Geffen since it seems he has something	для тебе завдання. Будь ласка, зайди до Декі в Geffen, бо, схоже, він має до тебе
+to ask of you.	прохання.
+Hurry and meet with Dequ'ee and return to me when you complete whatever it is that he wishes for you to do.	Швидше зустрінься з Декі й повертайся до мене, коли виконаєш те, що він попросить.
+You're not quite	Ти ще не зовсім
+there yet. In the	досяг цього. А
+meantime, I encourage	тим часом закликаю тебе
+you to double your efforts!	подвоїти зусилля!
+So have you	То ти
+learned how to use	вже навчився користуватися
+the Endure skill yet?	навичкою Endure?
+I see that you	Бачу, ти
+know how to use the	вмієш користуватися
+Endure skill. Still, it wouldn't hurt if I review the basic details regarding its use...	Endure. Та не завадить повторити основні подробиці її застосування...
+As you've noticed, receiving any damage causes you to reel in pain, stunning you for an instant. Thus, rapidly attacking enemies are dangerous since it's difficult to counter or escape them.	Як ти помітив, будь-яка отримана шкода змушує тебе здригатися від болю, на мить приголомшуючи. Тож вороги, що швидко атакують, небезпечні, бо від них важко відбитися чи втекти.
+[Shunrank]	[Шуранк]
+Activating Endure enables you to shrug off attacks. You'll receive damage, but enemy attacks will not impede you as much. This means you can counter enemy attacks or escape if you need to.	Активувавши Endure, ти зможеш не зважати на атаки. Шкоду ти отримуватимеш, але атаки ворогів не так заважатимуть. Тобто можна контратакувати чи втекти, якщо треба.
+Of course, you can't use Endure forever. However, the more you increase the level of the Endure	Звісно, Endure не діє вічно. Але що вищий рівень Endure,
+skill, the longer Endure's effect will last. Also, remember that Endure also has a skill delay.	то довше діє її ефект. І пам'ятай, що в Endure є затримка навички.
+Since you've learned the Endure skill already, I don't think I need to explain it any further. You've done well.	Оскільки ти вже вивчив Endure, гадаю, пояснювати далі нема потреби. Ти молодець.
+No...?	Ні...?
+I recommend that you learn it as soon as you can. Endure is an invaluable skill for any Swordman to have!	Раджу вивчити її якнайшвидше. Endure — безцінна навичка для будь-якого мечника!
+The time has come	Настав час
+for me to tell you	розповісти тобі
+all I know about	все, що я знаю
+the Endure skill.	про навичку Endure.
+Alright. Now I want you to train in the use of the Endure skill. You can become a great Swordman	Гаразд. Тепер я хочу, щоб ти потренувався в Endure. Ти можеш стати великим мечником,
+if you can endure attacks	якщо витримуватимеш атаки
+from your enemies!	ворогів!
+Hm. But judging from the gleen of toughness on your skin, I suppose teaching you about Endure would be a waste of your time. Well done!	Гм. Але судячи з блиску загартованості на твоїй шкірі, навчати тебе Endure було б марнуванням часу. Молодець!
+So have you been	То ти
+learning more about	вивчав далі
+the use of the Provoke skill?	навичку Provoke?
+Ah, I see that you have a fairly good understanding of the Provoke skill. Let me reward you in this small way for your efforts.	А, бачу, ти досить добре розумієш Provoke. Дозволь отак скромно нагородити тебе за старання.
+Next time we speak, I will tell you what I know about the ^5D478BEndure^000000 skill. When you're ready to learn, come back to me.	Наступного разу розповім, що знаю про навичку ^5D478BEndure^000000. Коли будеш готовий учитися, повертайся до мене.
+Y-you've mastered	Т-ти опанував
+Provoke? Impressive!	Provoke? Вражає!
+I see that you've made	Бачу, ти твердо
+up your mind to become	вирішив стати
+an outstanding Swordman.	видатним мечником.
+Here is a small reward...	Ось невеличка нагорода...
+Hmm, I acknowledge	Гм, я визнаю
+your progress, but you're not quite there yet. You've got to become more skilled in Provoke before	твій поступ, але ти ще не дійшов. Тобі треба вправніше володіти Provoke, перш ніж
+I can continue my lectures.	я продовжу лекції.
+Ah, you've returned.	А, ти повернувся.
+So how has your training	То як просувається
+in the use of the Provoke	твоє тренування
+skill been progressing?	навички Provoke?
+Ah, now I can see that you	А, тепер бачу, що ти
+know how to use it. That's a vast improvement over not being able to use it at all. Let me refesh you on Provoke's details.	вмієш нею користуватися. Це величезний крок порівняно з тим, щоб не вміти зовсім. Дозволь освіжити подробиці Provoke.
+In order to effectively use Provoke, you must understand	Щоб ефективно використовувати Provoke, треба розуміти,
+how it works: Provoke infuriates your opponents, making them	як вона діє: Provoke розлючує супротивників, змушуючи їх
+want to attack you.	хотіти атакувати тебе.
+When provoked, an enemy will have greater attack strength, making it more dangerous, but will also have reduced defense, making your enemy easier to defeat.	Розлючений ворог має більшу силу атаки, тож він небезпечніший, але й нижчий захист, тож його легше перемогти.
+Ideally, you may wish to use Provoke on enemies when they are weakened enough so that you can finish them off more quickly. But that's up to you.	В ідеалі Provoke варто застосовувати на достатньо ослаблених ворогах, щоб швидше їх добити. Але це вирішувати тобі.
+Also, the higher the level of Provoke that is used, the higher the attack increase and defense decrease of your target.	До того ж що вищий рівень Provoke, то більше зростає атака й знижується захист цілі.
+As an Active Skill, Provoke will consume a small amount of SP, just like Bash. So be careful not to run out of SP when using this skill.	Як активна навичка, Provoke витрачає трохи SP, як і Bash. Тож стеж, щоб SP не скінчилося під час її застосування.
+Alright, come back to me when you become sufficiently skilled in the use of Provoke. In the meantime, keep training.	Гаразд, повертайся до мене, коли достатньо вправно володітимеш Provoke. А поки тренуйся.
+Still haven't learned Provoke, eh? As a Swordman, I believe that it's important that you at least be able to use Provoke!	Досі не вивчив Provoke, га? Як на мене, мечникові важливо принаймні вміти користуватися Provoke!
+Ah, you've returned. For a new Swordman, you are doing quite	А, ти повернувся. Як для нового мечника, ти справляєшся
+well. So what is the message	досить добре. То що
+from Dequ'ee?	передав Декі?
+Well, now that we taken care	Що ж, тепер, коли з цим
+of that, let me continue your instruction on Swordman skills. This time, we'll cover Provoke.	розібралися, продовжу навчати тебе навичок мечника. Цього разу — Provoke.
+You haven't	Ти ще не
+learned Provoke yet?	вивчив Provoke?
+Hm. All the more reason why	Гм. Тим паче варто
+I should explain it to you then.	тобі її пояснити.
+Now I ask that you train yourself in the use of Provoke. Come back	Тепер прошу тебе потренуватися в Provoke. Повертайся
+to me when you have a sufficient understanding of the use of the Provoke skill.	до мене, коли достатньо розумітимеш, як користуватися Provoke.
+Hm. You seem to have a basic understanding of Provoke, but let me give you a few details so that you can better understand the use of that skill.	Гм. Схоже, ти маєш базове розуміння Provoke, але розповім кілька подробиць, щоб ти краще зрозумів цю навичку.
+I wish for you to find a Knight named ^5D478BDequ'ee^000000 in ^5D478BGeffen^000000. Listen carefully, this is the message	Я хочу, щоб ти знайшов лицаря на ім'я ^5D478BДекі^000000 у ^5D478BGeffen^000000. Слухай уважно, ось послання,
+I want you to give him.	яке ти маєш йому передати.
+^0000FFWhat happened	^0000FFЩо сталося
+to the murderer?^000000	з убивцею?^000000
+^0000FFDid you find out who he is? If you did, what are we supposed to do now?^000000	^0000FFВи з'ясували, хто він? Якщо так, що нам тепер робити?^000000
+If you use those exact words, Dequ'ee will understand what	Якщо скажеш саме ці слова, Декі зрозуміє, про що
+you're talking about. Remember his response and let me know his answer.	ти. Запам'ятай його відповідь і перекажи мені.
+It shouldn't be too hard fighting the monsters on the way to Geffen, but if you encounter any that are too strong, there's no shame in running away.	Битися з монстрами дорогою в Geffen не має бути надто важко, але якщо натрапиш на надто сильних, тікати не соромно.
+But now that I think about it, it may take you a while to travel to Geffen. I shall send you there myself! Good luck!	Хоча, якщо подумати, дорога в Geffen може забрати в тебе чимало часу. Я сам тебе туди відправлю! Удачі!
+Ah, you've returned. I know I said that I would teach you what I know about the Provoke skill, but...	А, ти повернувся. Знаю, я казав, що навчу тебе того, що знаю про Provoke, але...
+I actually have an important task that I'd like for you to perform. It's not very difficult: All you must do is deliver a message.	Насправді в мене є важливе завдання для тебе. Воно не дуже складне: треба лише передати послання.
+Although there's a Warp service,	Хоч і є телепорт,
+I recommend traveling by foot. You cannot grow strong without testing your strength and practicing your skills!	раджу йти пішки. Не можна стати сильним, не випробовуючи сили й не практикуючи навичок!
+Since you've mastered Bash,	Оскільки ти опанував Bash,
+I feel that you're ready to learn more about Swordman skills.	гадаю, ти готовий дізнатися більше про навички мечника.
+Now, you must be familiar with the ^5D478BIncrease HP Recovery Skill^000000. When	Тепер ти маєш знати навичку ^5D478BIncrease HP Recovery^000000. Коли
+it comes to damage, you must be	йдеться про шкоду, треба вміти
+able to both take it and dish it out.	і витримувати її, і завдавати.
+But judging from that	Але судячи з твоєї
+scrawny frame of yours,	кволої статури,
+its looks like you haven't learned the Increase HP Recovery Skill at all...!	схоже, ти зовсім не вивчив Increase HP Recovery...!
+The Increase HP Recovery Skill	Increase HP Recovery —
+is a passive skill that is always in effect and does not consume	пасивна навичка, яка діє завжди й не витрачає
+any of your SP.	SP.
+It enables you to regenerate your health twice as fast. This might not seem like a big deal, but it will reduce the time you need to rest from battles.	Вона дає змогу відновлювати здоров'я вдвічі швидше. Здається, дрібниця, але вона скоротить час, потрібний на відпочинок після боїв.
+I strongly suggest that you	Наполегливо раджу
+learn this skill! Of course, there are other Swordman skills that are just as important, though...	вивчити цю навичку! Хоча, звісно, є й інші навички мечника, не менш важливі...
+Ah! That healthy glow!	А! Який здоровий рум'янець!
+I see that you've mastered this skill already. Let me give you a little reward for your hard training!	Бачу, ти вже опанував цю навичку. Дам тобі невеличку нагороду за старанне тренування!
+Ah, and I see that you've already learned a little bit about it. But let me briefly tell you more about Increase HP Recovery.	А, бачу, ти вже трохи про неї дізнався. Але дозволь коротко розповісти більше про Increase HP Recovery.
+Increase HP Recovery is a fairly important skill, but whether or not you want to master that is really up to you.	Increase HP Recovery — досить важлива навичка, але опановувати її чи ні — вирішувати тобі.
+By now, I believe that you know enough about the Increase HP Recovery skill. Next time, I shall teach you what I know about the Provoke skill.	Гадаю, ти вже достатньо знаєш про Increase HP Recovery. Наступного разу навчу тебе того, що знаю про Provoke.
+If you want to be	Якщо хочеш
+able to use the full	користуватися повною
+power of the Bash skill,	силою навички Bash,
+you better have mastered it	краще опануй її,
+if you want me to acknowledge	якщо хочеш, щоб я визнав
+you as a fellow Swordman.	тебе за мечника.
+Those calluses...!	Ці мозолі...!
+Only a master of the Bash skill has those kinds of hands. Great work, Swordman. I'm very impressed.	Такі руки бувають лише в майстра Bash. Чудова робота, мечнику. Я дуже вражений.
+Here's a small prize in recognition of your efforts thus far. But don't relax yet! You still have a long way to go before grasping	Ось невеличкий приз на знак визнання твоїх досі зусиль. Але не розслабляйся! Тобі ще довго йти, поки засвоїш
+all of the basics.	усі основи.
+Hmm, you might be able to	Гм, можливо, ти досить
+use Bash quite well, but you are not a master of it yet. I encourage you to master Bash in order to unleash its true potential!	добре користуєшся Bash, але ще не опанував її. Закликаю тебе опанувати Bash, щоб розкрити її справжню силу!
+I hope you've been	Сподіваюся, ти
+training yourself in using	тренувався в користуванні
+Bash. If you want to grow as a Swordman, you will have great	Bash. Якщо хочеш зростати як мечник, тобі дуже
+need to master this skill.	знадобиться опанувати цю навичку.
+Hm. It doesn't look like you've gained mastery of Bash, but it seems like you're trying hard.	Гм. Не схоже, що ти опанував Bash, але, здається, ти стараєшся.
+Let me review the use of the Bash skill to you. If you've heard this before, it'll be a good refresher.	Дозволь повторити, як користуватися Bash. Якщо вже чув це — буде гарне повторення.
+Bash is an active skill, mastered at Level 10, which allows you to smash your target. In essense,	Bash — активна навичка, що опановується на 10 рівні й дає змогу розтрощити ціль. По суті,
+it's a highly damaging attack!	це атака з великою шкодою!
+Since it's an active skill, Bash consumes SP each time it is	Оскільки це активна навичка, Bash витрачає SP при кожному
+used. If you're not careful, you'll be out of SP in no time...!	застосуванні. Якщо не стежити, SP скінчиться миттю...!
+Here's a little reward for all of your hard work. I hope you realize the importance of using Bash as	Ось невеличка нагорода за всі твої старання. Сподіваюся, ти усвідомиш важливість Bash,
+you grow stronger.	стаючи сильнішим.
+Have you been learning	Ти вчився
+the art of using Bash? I fervently believe that the Bash skill is the essense of Swordmanship!	мистецтва Bash? Я палко вірю, що Bash — суть мистецтва мечника!
+I see that you understand	Бачу, ти трохи розумієш
+a little bit about the Bash skill. But still, it's not enough. Let me explain in detail...	навичку Bash. Але цього все одно мало. Поясню докладно...
+Well, that's all I can tell you about Bash for now. As for its subtle nuances, you'll have to experience them for yourself	Що ж, це все, що я поки можу розповісти про Bash. Тонкощі тобі доведеться пізнати самому
+in battle.	в бою.
+Still, for your training efforts, let me give you a humble reward. But remember, we still have more	Та за старанні тренування дозволь дати скромну нагороду. Але пам'ятай, нам ще треба пройти чимало
+of the fundamentals to cover!	основ!
+Still haven't mastered Bash, eh? Well, in any case, I think you've made some progress.	Досі не опанував Bash, га? Що ж, у будь-якому разі, гадаю, ти зробив поступ.
+Let me explain the use of the Bash skill to you. If you've heard this before, it'll be a good refresher.	Дозволь пояснити, як користуватися Bash. Якщо вже чув це — буде гарне повторення.
+For your efforts and patience, I offer you this small reward. Please take it and grow even stronger...	За твої старання й терпіння пропоную цю невеличку нагороду. Будь ласка, візьми її й ставай ще сильнішим...
+I believe that every true Swordman should master the Bash skill. If you ever do master the skill as a Swordman, come back to me.	Я вірю, що кожен справжній мечник має опанувати Bash. Якщо колись опануєш цю навичку як мечник, повертайся до мене.
+You still can't even use Bash...? What's the use of a sword if not to smash things?! Come back to me	Ти досі навіть не вмієш користуватися Bash...? Навіщо ж меч, як не трощити ним?! Повертайся до мене,
+once you've learned how to use	коли навчишся користуватися
+that skill!	цією навичкою!
+Ah, a comrade in arms.	А, бойовий товариш.
+Allow me to introduce myself. I am Shurank Chainlier, a Knight in the service of the Prontera Chivalry.	Дозволь відрекомендуватися. Я Шуранк Шенльє, лицар на службі лицарства Prontera.
+It concerns me deeply that the Swordmen of today may not truly understand the way of the sword. And to think that they may become Knights later...	Мене глибоко турбує, що нинішні мечники, можливо, не розуміють шляху меча по-справжньому. А подумати лишень, що згодом вони можуть стати лицарями...
+Have you been training	Ти тренувався,
+to be an expert Swordman?	щоб стати вправним мечником?
+If so, you must learn the	Якщо так, ти маєш вивчити
+fundamentals, the first of	основи, і перша
+which is the ^5D478BBash^000000 skill.	з них — навичка ^5D478BBash^000000.
+^333333*Gasp*^000000	^333333*Ахає*^000000
+Those soft, delicate hands! You've never learned how to use Bash, haven't you?! How do you expect to lead battles without knowing Bash?	Ці ніжні, тендітні руки! Ти ж ніколи не вчився користуватися Bash, так?! Як ти збираєшся вести бої, не знаючи Bash?
+Now, if you wish to become a true Swordman, you must learn the Bash skill. There's no question about it: You've got to know these basics! Take this, and learn to Bash!	Якщо хочеш стати справжнім мечником, мусиш вивчити Bash. Без сумніву: ці основи треба знати! Візьми це й вчися Bash!
+I see that you've gained some proficiency with the Bash skill. But still, it's not enough. Let me explain...	Бачу, ти дещо навчився Bash. Але цього все одно мало. Поясню...
+But if you wish to become an expert Swordman in my eyes, you must master Bash!	Але якщо хочеш стати в моїх очах вправним мечником, мусиш опанувати Bash!
+[Dequ'ee]	[Декі]
+Hey there.	Привіт.
+Frustrated with	Набридло
+being a Novice?	бути новачком?
+I know, I know,	Знаю, знаю,
+we've all been	усі ми колись
+there once.	через це пройшли.
+If you want to become stronger,	Якщо хочеш стати сильнішим,
+why don't you consider becoming a Swordman? It'll require discipline on your part, but that job will shape you into a tough warrior.	чому б не подумати про професію мечника? Знадобиться дисципліна, але ця професія зробить із тебе загартованого воїна.
+It's ultimately your decision.	Зрештою, вирішувати тобі.
+I don't know how you want to live your life, but you should give the Swordman job some serious thought...	Не знаю, як ти хочеш прожити життя, але над професією мечника варто серйозно подумати...
+A fellow sword wielder!	Ще один володар меча!
+How have you been doing?	Як ти?
+There must be many who must	Мабуть, багато хто
+depend on the strength of your blade. It's an awesome responsibility, but we can never let our allies down in battle...	покладається на силу твого клинка. Це величезна відповідальність, але ми ніколи не можемо підвести союзників у бою...
+Not a fan of swords, are you?	Не любиш мечі, так?
+Well, if you were, we'd have	Ну, якби любив, нам було б
+something to talk about.	про що поговорити.
+Not much	Не надто
+conversation	ця розмова
+happening here.	клеїться.
+Pretty boring...	Нудно якось...
+I hope you continue	Сподіваюся, ти й далі
+to train yourself in	тренуватимешся
+the ways of the sword.	на шляху меча.
+There's an art to	Володіти клинком —
+wielding a blade...	це мистецтво...
+to keep an eye on Bankley?	наглядати за Bankley?
+Suicide...?	Самогубство...?
+Are you serious?!	Ти серйозно?!
+But there's no need to kill	Але навіщо вбивати себе,
+himself if he suspected that he's been caught. Something shady's going on here!	якщо лише підозрював, що його викрили? Тут щось нечисто!
+Well, you've done a good job.	Що ж, ти добре впорався.
+As for the other three suspects, I'll make sure that they're monitored by members of the Swordman Association.	Щодо трьох інших підозрюваних, я подбаю, щоб за ними наглядали члени Асоціації мечників.
+Still, I don't think we'll learn anything new from those three.	Та все ж не думаю, що ми дізнаємося від цих трьох щось нове.
+It looks like this case is closed for now. Once again, thanks for your help.	Схоже, поки що справу закрито. Ще раз дякую за допомогу.
+Why don't you report back to Shurank now? I guess he still	Може, тепер доповіси Шуранку? Мабуть, він ще
+wants to show you the ropes of Swordmanship.	хоче навчити тебе премудростей мечника.
+What are still doing here?	Що ти досі тут робиш?
+Hurry and check on Bankley!	Швидше перевір Bankley!
+There's no telling what	Невідомо, що
+he might be up to!	він може втнути!
+TheisWesomeof	TheisWesomeof
+ConBanfoevidehi	ConBanfoevidehi
+victkleyundncem	victkleyundncem
+hekdlfiDrindkelsd	hekdlfiDrindkelsd
+I get it now!	Тепер я зрозумів!
+This is a complex transposition cipher in which we remove one person's code from the rest of them. So who do you think is	Це складний перестановчий шифр, у якому код однієї людини вилучають з-поміж решти. То хто, на твою думку,
+the murderer?	вбивця?
+Hans	Hans
+Bankley	Bankley
+Geil	Geil
+Muetro	Muetro
+Hans...?	Hans...?
+That can't be right.	Не може бути.
+It doesn't match with	Це не збігається з
+this algorithm I just	алгоритмом, який я щойно
+made up. You've got	вигадав. Треба
+to try it again!	спробувати ще раз!
+Bankley...?	Bankley...?
+Hey, you might be	Гей, а ти, може,
+right. Let me check...	правий. Зараз перевірю...
+Yeah, when you take out Bankley's password from the rest of them and read it all in the right order...	Так, якщо вилучити пароль Bankley з-поміж решти й прочитати все в правильному порядку...
+Alright! It looks like Bankley is the murderer! Although we can't trust this 100%, this evidence is pretty conclusive.	Отже! Схоже, вбивця — Bankley! Хоч на всі 100% покладатися не можна, доказ досить переконливий.
+Hurry over to Morroc and monitor Bankley in case he does anything desperate. If something happens, report to me right away!	Швидше в Morroc і наглядай за Bankley, раптом він утне щось відчайдушне. Якщо щось станеться, негайно доповідай мені!
+Geil...?	Geil...?
+Muetro...?	Muetro...?
+I guess these codes need to be arranged in a certain order before we can figure out its secrets.	Мабуть, ці коди треба розставити в певному порядку, перш ніж розгадати їхню таємницю.
+Hm, you guess the order and I'll try to formulate a cryptanalysis based on your guess.	Гм, ти вгадуй порядок, а я спробую скласти криптоаналіз на основі твого здогаду.
+Okay, Muetro's	Гаразд, код Muetro
+code is what we'll	візьмемо першим.
+use first. Now, whose	А чий код, на твою думку,
+code do you think	має йти
+should go second?	другим?
+Alright, then	Гаразд, тоді
+the person with	людина з
+the third code	третім кодом —
+would be...?	це...?
+Muetro, Hans,	Muetro, Hans,
+Geil and Bankley.	Geil і Bankley.
+So then the full	Тож повний
+code would be...	код буде...
+There's no way	Ніяк не можу
+I can decode it the	розшифрувати його
+way it is now. Let's	в такому вигляді. Спробуймо
+try another combination.	іншу комбінацію.
+Geil's...?	Geil...?
+Muetro, Geil,	Muetro, Geil,
+Hans and Bankley.	Hans і Bankley.
+Bankley and Hans.	Bankley і Hans.
+Bankley's...?	Bankley...?
+Muetro, Bankley,	Muetro, Bankley,
+Hans and Geil.	Hans і Geil.
+Geil and Hans.	Geil і Hans.
+Okay, Hans's	Гаразд, код Hans
+Muestro's...?	Muetro...?
+Hans, Muetro,	Hans, Muetro,
+Bankley and Geil.	Bankley і Geil.
+Hans, Geil,	Hans, Geil,
+Muetro and Bankley.	Muetro і Bankley.
+Bankley and Muetro.	Bankley і Muetro.
+Hans, Bankley,	Hans, Bankley,
+Muetro and Geil.	Muetro і Geil.
+Geil and Muetro.	Geil і Muetro.
+Okay, Geil's	Гаразд, код Geil
+Geil, Muetro,	Geil, Muetro,
+try... Wait!	спробуймо... Стоп!
+I think that we	Здається, ми
+can make sense of this	можемо в цьому розібратися!
+thing! Give me a while	Дай мені трохи часу
+to formulate an algorithm!	скласти алгоритм!
+Han's...?	Hans...?
+Geil, Hans,	Geil, Hans,
+Geil, Bankley,	Geil, Bankley,
+Muetro and Hans.	Muetro і Hans.
+Hans and Muetro.	Hans і Muetro.
+Okay, Bankley's	Гаразд, код Bankley
+Bankley, Muetro,	Bankley, Muetro,
+Hans's...?	Hans...?
+Bankley, Hans,	Bankley, Hans,
+Bankley, Geil,	Bankley, Geil,
+Muetro, and Hans.	Muetro і Hans.
+Hans, Muetro.	Hans, Muetro.
+I've just got a new	У мене щойно з'явилася
+lead on the possible	нова зачіпка щодо
+identity of the killer.	особи вбивці.
+I've just heard that all our suspects have pieces of some	Я щойно почув, що в усіх наших підозрюваних є частини якогось
+sort of code. If we can put the code together and decipher it, we can figure out who the murderer might be.	коду. Якщо зібрати код докупи й розшифрувати, можна з'ясувати, хто може бути вбивцею.
+Did you get all the codes	Ти дістав коди
+from all the suspects? First,	від усіх підозрюваних? Спершу
+tell me the code that Hans had.	скажи мені код, що був у Hans.
+victkleyundncem?	victkleyundncem?
+That's certainly	Звучить
+strange sounding.	справді дивно.
+Now, tell me Bankley's.	Тепер скажи код Bankley.
+hekdlfiDrindkelsd..	hekdlfiDrindkelsd..
+What the hell is that...?	Що це за чортівня...?
+It's certainly cryptic.	Справжня загадка.
+What about Muetro's?	А що в Muetro?
+ConBanfoevidehi.	ConBanfoevidehi.
+This is going to	Це буде
+be tough to figure	важко розгадати.
+out. Alright, now	Гаразд, тепер
+tell me Geil's.	скажи код Geil.
+TheisWesomeof...	TheisWesomeof...
+Alright, great.	Гаразд, чудово.
+Now all we have to	Тепер лишилося
+do is figure out what	з'ясувати, що
+all of this means.	все це означає.
+be really difficult.	буде справді важко.
+Do you have any ideas?	Є якісь ідеї?
+We have to figure this	Ми мусимо це
+out, it's the only clue	розгадати, це єдина зачіпка,
+that we have...	що в нас є...
+...Are you sure that you heard	...Ти певен, що правильно його
+him right? Why don't you go check it out again?	почув? Може, сходиш перевіриш ще раз?
+Are you sure that's right?	Ти певен, що це правильно?
+No, no, I don't think it is.	Ні, ні, не думаю.
+Would you check that code and interrogate the suspects again	Перевір, будь ласка, цей код і, якщо треба, ще раз допитай
+if you need to?	підозрюваних.
+Didn't I ask you	Хіба я не просив
+to interrogate the	тебе допитати
+suspects over in Morroc?	підозрюваних у Morroc?
+We need to finish this	Нам треба закінчити
+investigation as soon	це розслідування
+as possible!	якнайшвидше!
+Ah, you're here!	А, ти тут!
+Shurank must have	Мабуть, Шуранк
+asked you to help me.	попросив тебе мені допомогти.
+I really appreciate that.	Я дуже це ціную.
+As you've probably figured out, I'm currently investigating a murder. Basically, I want you to help me figure out who the killer is.	Як ти, мабуть, здогадався, я зараз розслідую вбивство. По суті, я хочу, щоб ти допоміг мені з'ясувати, хто вбивця.
+As for the victim, well, that's classified information. You understand, don't you?	Щодо жертви — це таємна інформація. Ти ж розумієш, так?
+Now, I want you to go to Morroc and interrogate four suspects. Their names are ^5D478BMuetro^000000, ^5D478BGeil^000000, ^5D478BHans^000000	Тож я хочу, щоб ти пішов у Morroc і допитав чотирьох підозрюваних. Їх звуть ^5D478BMuetro^000000, ^5D478BGeil^000000, ^5D478BHans^000000
+and ^5D478BBankley^000000. It shouldn't be too difficult.	і ^5D478BBankley^000000. Це не має бути надто важко.
+After you speak to all of them, come back and report to me. And it's especially important that you remember or write down any important clues you might get	Поговоривши з усіма, повертайся й доповідай мені. І особливо важливо запам'ятати чи записати будь-які важливі зачіпки, які отримаєш
+from our suspects.	від підозрюваних.
+Also, keep in mind that this is a special mission for the Swordman Association. So keep everything you learn a secret. Understood?	І пам'ятай, що це особливе завдання Асоціації мечників. Тож тримай усе, що дізнаєшся, у таємниці. Зрозумів?
+Now go and see if you can learn anything from Muetro, Geil, Hans and Bankley. We've got to figure out the killer's identity as soon as we can!	А тепер іди й спробуй щось дізнатися від Muetro, Geil, Hans і Bankley. Нам треба якнайшвидше з'ясувати особу вбивці!
+Morroc is a little far. Alright, I'll drop you off somewhere	Morroc трохи далеченько. Гаразд, висаджу тебе десь
+near that city.	біля того міста.
+Still receiving	Досі проходиш
+special training	спеціальне тренування
+from Shurank?	в Шуранка?
+Swordmen nowadays are getting sloppier and sloppier. Someone has to keep the new guys in line and on their toes!	Нинішні мечники стають дедалі недбалішими. Хтось має тримати новачків у дисципліні й напоготові!
+still doing here?	досі тут робиш?
+Go and deliver my	Іди передай моє
+message to Shurank.	послання Шуранку.
+Let him now that we aren't	Скажи йому, що ми не
+sure of the killer's identity,	певні, хто вбивця,
+but we have a list of suspects.	але в нас є список підозрюваних.
+Sooner or later, we'll figure	Рано чи пізно ми з'ясуємо,
+out who he is.	хто він.
+Are you the Swordman	Ти мечник,
+sent by Shurank? Good,	якого прислав Шуранк? Добре,
+I've been waiting...	я чекав...
+Now tell me...	А тепер скажи...
+What message does	Яке послання
+Shurank have for me?	має для мене Шуранк?
+Killer...	Убивця...
+Murderer...	Душогуб...
+What happened	Що сталося
+to the killer?	з убивцею?
+Who he is...	Хто він...
+Who is behind...	Хто стоїть за...
+Did you find	Ви з'ясували,
+out who he is?	хто він?
+If you did...	Якщо так...
+Why are we...	Чому ми...
+What are we...	Що нам...
+Why are sitting	Чому ми сидимо
+around, doing nothing?!	склавши руки?!
+So Shurank is asking,	Отже, Шуранк питає:
+'What happened to the killer?	«Що сталося з убивцею?
+Did you find out who he is? If you did, why are we sitting around, doing nothing?'	Ви з'ясували, хто він? Якщо так, чому ми сидимо склавши руки?»
+That doesn't seem to	Не схоже на
+be the message I'm supposed to receive from Shurack. I need his exact message or I can't send	послання, яке я маю отримати від Шуранка. Мені потрібні його точні слова, інакше я не можу надіслати
+a response...	відповідь...
+What are we	Що нам
+supposed to do now?	тепер робити?
+Did you find out who he is? If you did, what are we supposed to do now?'	Ви з'ясували, хто він? Якщо так, що нам тепер робити?»
+Did you figure out	Ви з'ясували,
+who's behind all this?	хто за цим стоїть?
+Did you figure out who's behind all this? If you did, why are we sitting around, doing nothing?'	Ви з'ясували, хто за цим стоїть? Якщо так, чому ми сидимо склавши руки?»
+Did you figure out who's behind all this? If you did, what are we supposed to do now?'	Ви з'ясували, хто за цим стоїть? Якщо так, що нам тепер робити?»
+to the murderer?	з душогубом?
+'What happened to the	«Що сталося з
+murderer? Did you find	душогубом? Ви з'ясували,
+out who he is? If you did,	хто він? Якщо так,
+why are we sitting around,	чому ми сидимо
+doing nothing?'	склавши руки?»
+what are we supposed to do now?'	що нам тепер робити?»
+I understand	Я розумію
+his concerns.	його тривогу.
+Alright, now please	Гаразд, будь ласка,
+give him this answer.	передай йому таку відповідь.
+We haven't found	Ми ще точно не
+out who the murderer	з'ясували, хто
+is for sure. However,	вбивця. Однак
+we have a list of suspects	в нас є список підозрюваних,
+and we'll figure it out soon.	і скоро ми з'ясуємо.
+Thank you for taking the trouble to come this far. Let me reward you with some experience points.	Дякую, що не полінувався прийти так далеко. Дозволь нагородити тебе досвідом.
+Take care	Бережи
+of yourself,	себе,
+brave Swordman.	хоробрий мечнику.
+murderer? Did you figure	душогубом? Ви з'ясували,
+out who's behind all this?	хто за цим стоїть?
+If you did, why are we sitting around, doing nothing?'	Якщо так, чому ми сидимо склавши руки?»
+If you did, what are we	Якщо так, що нам
+Do you have any	У тебе якась
+business with me?	справа до мене?
+[Geil]	[Geil]
+Were you sent by the authorities? Quit giving me such a hard time! I'm not the murderer! I don't even know who was killed. I'm not the one you're looking for!	Тебе прислала влада? Годі мене цькувати! Я не вбивця! Я навіть не знаю, кого вбили. Я не той, кого ви шукаєте!
+Sure, some weird	Так, якийсь дивний
+guy told me some	тип сказав мені
+kind of code related to all this, but that's it! That's all I know! I'm not the killer, I'm not an accessory, nothing!	якийсь код, пов'язаний із цим, але й усе! Більше я нічого не знаю! Я не вбивця, не спільник, ніхто!
+^5D478BTheisWesomeof^000000	^5D478BTheisWesomeof^000000
+That's the code. I can't believe that I'm unable to forget this.	Ось код. Не віриться, що я не можу його забути.
+I mean, I think I was drunk	Тобто, здається, я був п'яний,
+when that guy told me.	коли той тип мені його сказав.
+What's so important about this code, and why do you guys keep hounding me about the murder?!	Що такого важливого в цьому коді й чого ви весь час чіпляєтеся до мене через це вбивство?!
+We should all	Ми всі маємо
+strive to live in	прагнути жити в
+peace and harmony	мирі й злагоді
+with our fellow man.	з ближніми.
+But fear, distrust and panic always seem to get in the way and mess up world events. We've got to find it within ourselves to get along with others. Don't you agree?	Але страх, недовіра й паніка завжди заважають і псують усе у світі. Ми маємо знайти в собі сили ладнати з іншими. Хіба ні?
+[Muetro]	[Muetro]
+You're just	Ти такий самий,
+like all the others.	як і всі інші.
+You want the code	Хочеш код,
+I know, right?	який я знаю, так?
+^5D478BConBanfoevidehi^000000	^5D478BConBanfoevidehi^000000
+Happy now? Now	Задоволений? А тепер
+leave me alone and	дай мені спокій і
+catch the murderer.	лови вбивцю.
+I try and I try, but sometimes ridiculous things happen and	Я стараюся й стараюся, але часом стаються безглузді речі, і
+I can't do anything about them.	я нічого не можу з ними вдіяти.
+I suppose it's fate. There's no escaping what I can't possibly	Мабуть, це доля. Не втечеш від того, що не можеш
+hope to control or understand.	ні контролювати, ні зрозуміти.
+[Hans]	[Hans]
+Help me!	Допоможіть!
+Please help me!	Будь ласка, допоможіть!
+I'm no murderer!	Я не вбивця!
+I'm practically	Я практично
+harmless!	нешкідливий!
+^5D478Bvictkleyundncem^000000	^5D478Bvictkleyundncem^000000
+This is code I know.	Ось код, який я знаю.
+Some strange person	Якийсь дивний тип
+told it to me earlier and said	сказав мені його раніше й заявив,
+that I'd need to know it soon!	що скоро мені треба буде його знати!
+He said that this code	Він сказав, що цей код
+would save my life. First,	врятує мені життя. Спершу
+I thought he was crazy, but for	я думав, що він божевільний, але
+some reason I can't forget it.	чомусь не можу його забути.
+It's like he used magic or something to make it stick out in my brain. Please leave me alone, this is all I know!	Ніби він якоюсь магією вкарбував його мені в мозок. Будь ласка, дайте мені спокій, це все, що я знаю!
+I'm sorry...	Вибач...
+But I don't think I can be of any help to you. Right now, it seems that I've got problems of my own...	Але не думаю, що можу тобі допомогти. Зараз, схоже, у мене свої проблеми...
+^3355FFBankley had a pitiable	^3355FFНа обличчі Bankley
+expression on his face.^000000	застиг жалюгідний вираз.^000000
+^3355FFHis body is completely lifeless. There's a long, deep wound in his chest, and a blood drenched knife is clenched in his right hand.^000000	^3355FFЙого тіло зовсім бездиханне. У грудях довга глибока рана, а в правій руці затиснуто закривавлений ніж.^000000
+^3355FFHe's dead!^000000	^3355FFВін мертвий!^000000
+^3355FFBankley had a sad, pitiable expression on his face. Since the color is still fresh in his cheeks, he died only a little while ago.	^3355FFНа обличчі Bankley сумний, жалюгідний вираз. Щоки ще не втратили кольору — він помер зовсім недавно.
+^3355FFThere is a long, deep wound in his chest, and a blood drenched knife is clenched in his right hand.^000000	^3355FFУ грудях довга глибока рана, а в правій руці затиснуто закривавлений ніж.^000000
+[Bankley]	[Bankley]
+I didn't kill anybody...!	Я нікого не вбивав...!
+I'm innocent and don't	Я невинний, і мені
+have anything to hide!	нема чого приховувати!
+But look...	Але слухай...
+If it helps, let me give you this weird code that some strange guy gave me. I guess it's supposed to be some kind of clue.	Якщо це допоможе, ось дивний код, який дав мені якийсь дивний тип. Мабуть, це якась зачіпка.
+^5D478BhekdlfiDrindkelsd^000000	^5D478BhekdlfiDrindkelsd^000000
+Do you understand what	Розумієш, що це
+it means? I have no idea, but	означає? Я гадки не маю, але
+I told you everything I know!	я сказав усе, що знаю!
+I feel so violated!	Мене так принизили!
+Once you prove I'm innocent, are you going to compensate me for	Коли доведете мою невинуватість, ви компенсуєте мені
+my mental suffering!?	мої душевні страждання!?
+Stop bothering me	Годі мене турбувати
+and wasting your time.	й марнувати час.
+You're better off hunting	Краще шукай
+for the real culprit!	справжнього винуватця!
+Even though I can't afford it now, my dream is to travel around the world and visit all of its great cities!	Хоч зараз я не можу собі цього дозволити, моя мрія — мандрувати світом і побачити всі його великі міста!
+Someday, I'm sure I'll get the chance to make my dreams	Певен, колись мені випаде нагода здійснити свої
+come true. But for now, I'll have to live as best as I can.	мрії. Але поки що доведеться жити як умію.
+[Yierhan]	[Єрхан]
+A Novice?	Новачок?
+Still thinking	Досі думаєш,
+what job you're	яку професію
+gonna choose...	обрати...
+Am I right?	Правда ж?
+Listen, if you ever decide to become a Thief--a smart choice	Слухай, якщо колись вирішиш стати злодієм — розумний вибір,
+I might add--come and talk to me. I'll show you the ropes!	скажу я тобі, — приходь поговорити зі мною. Я навчу тебе премудростей!
+Whaaaat are you	Шо-о-о ти
+doin' here? There's	тут робиш? Мені
+nothing I can teach you!	нічого тебе навчити!
+You're waaay beyond me!	Ти на-а-абагато крутіший за мене!
+In fact, I think	Взагалі, гадаю,
+you're qualified	ти можеш
+to teach me some stuff!	сам мене дечого навчити!
+Come on! I need new moves!	Ну ж бо! Мені потрібні нові прийоми!
+Heya pal.	Здоров, друже.
+I'm Yierhan.	Я Єрхан.
+I happen to be	Я якраз той,
+the guy in charge	хто відповідає
+of training new Thieves.	за навчання нових злодіїв.
+Training?	Навчання?
+Training? Right now?	Навчання? Просто зараз?
+Yeah, training. I mean, this kind of stuff is second nature to some people, but other guys need a little more help. So this is one of those 'just in case' things.	Так, навчання. Тобто для декого це друга натура, а іншим потрібна трохи допомога. Тож це така штука «про всяк випадок».
+Right now?	Просто зараз?
+Yeah, right now!	Так, просто зараз!
+But if you're not ready for some reason, I guess I can wait.	Але якщо ти чомусь не готовий, мабуть, я можу зачекати.
+Alright, first of all, Thieves use melee attacks. Well, most of us do. There are a few who like using long range Bows. But all of us are good at bein' fast!	Отже, по-перше, злодії б'ються зблизька. Ну, більшість із нас. Є кілька, хто любить далекобійні луки. Але всі ми вміємо бути швидкими!
+So for melee attacks, which stat increases your damage? Come on	Отже, яка характеристика збільшує шкоду в ближньому бою? Ну ж бо,
+now, you should know this if you didn't skip the Novice Training Grounds.	ти маєш це знати, якщо не прогуляв учбовий полігон новачків.
+^6B8E23INT^000000	^6B8E23INT^000000
+^2F4F2FSTR^000000	^2F4F2FSTR^000000
+^23238EDEX^000000	^23238EDEX^000000
+Say whaaat? ^6B8E23INT^000000 affects magic damage, magic defense and some skills. Thieves don't even work with magic!	Шо-о? ^6B8E23INT^000000 впливає на магічну шкоду, магічний захист і деякі навички. Злодії з магією взагалі не працюють!
+You musta skipped the Novice Training Grounds altogether! Not that I blame you though. Anyway, it's ^2F4F2FSTR^000000 that increases your attack damage, got it?	Ти, мабуть, повністю прогуляв учбовий полігон новачків! Не те щоб я тебе звинувачував. Хай там як, шкоду атаки збільшує ^2F4F2FSTR^000000, ясно?
+So if you're feeling like the damage you're making is pretty weak, you might want more stat points in ^2F4F2FSTR^000000. How high your raise your own STR is really up to you.	Тож якщо відчуваєш, що шкода в тебе досить слабка, можливо, варто вкласти більше очок у ^2F4F2FSTR^000000. Наскільки піднімати STR — вирішувати тобі.
+Yeah, that's right! If you wanna increase your damage, you need	Так, правильно! Якщо хочеш збільшити шкоду, треба
+to put some stat points into ^2F4F2FSTR^000000. Increasing STR also increases	вкладати очки характеристик у ^2F4F2FSTR^000000. Підвищення STR також збільшує
+your Max Weight Limit too.	максимальну вантажність.
+Sure, ^23238EDEX^000000 and LUK can	Звісно, ^23238EDEX^000000 і LUK теж
+also increase your attack damage, but they're insignificant compared to STR. I repeat: ^660000insignificant^000000.	можуть збільшувати шкоду, але порівняно з STR це дрібниці. Повторюю: ^660000дрібниці^000000.
+Say whaaat? ^23238EDEX^000000 affects	Шо-о? ^23238EDEX^000000 впливає
+your attack accuracy, not your damage! Well, unless you're using	на влучність, а не на шкоду! Ну, хіба що ти користуєшся
+a Bow. Otherwise, it increases your damage only by a tiny bit.	луком. Інакше вона збільшує шкоду зовсім трохи.
+Alright, enough about stats.	Гаразд, досить про характеристики.
+You know what? I think I'll just talk to you about the skills that we Thieves use.	Знаєш що? Мабуть, просто розповім тобі про навички, якими користуються злодії.
+So level up your skills, learn a few new ones if you want, and	Тож прокачай навички, вивчи кілька нових, якщо хочеш, і
+then come back over here.	тоді повертайся сюди.
+Okay, let me see your skills. You know you gotta change your battle strategy depending on what skills you have, right? Skills are just as important as stats!	Гаразд, покажи-но свої навички. Ти ж знаєш, що бойову тактику треба змінювати залежно від навичок, так? Навички не менш важливі, ніж характеристики!
+You haven't learned any skills yet? Come on, it's your skills that'll set you apart from Novices and everyone else!	Ти ще не вивчив жодної навички? Ну ж бо, саме навички відрізнятимуть тебе від новачків і всіх інших!
+Nice! This skill gives you the chance to attack twice in one	Круто! Ця навичка дає шанс ударити двічі за одну
+attack. Wicked!	атаку. Офігенно!
+It's a Passive skill, so it's always in effect and won't have to use any SP to use it. The higher your Double Attack skill level, the more double attacks you'll do.	Це пасивна навичка, тож вона діє завжди й не витрачає SP. Що вищий рівень Double Attack, то частіше будуть подвійні атаки.
+That increases your Flee Rate, meaning you've got a better chance of dodging attacks from your enemies.	Вона підвищує ухилення, тобто ти частіше ухилятимешся від атак ворогів.
+Just like the Double Attack skill, Increase Dodge is a Passive skill. It won't use SP and it's always in	Як і Double Attack, Increase Dodge — пасивна навичка. Вона не витрачає SP і діє
+effect. If you don't like to bruise, this is your skill.	завжди. Якщо не любиш синців — це твоя навичка.
+Whoa, so you've	Ого, то ти
+Now that's the skill which gives our job its name! You can't use	Оце навичка, що дала назву нашій професії! Щоправда, застосовувати її
+it against people, though...	на людях не можна...
+You've learned	Ти вивчив
+Let's see, you can only learn	Так, її можна вивчити лише
+that after learning the Steal skill up to a certain level.	після того, як вивчиш Steal до певного рівня.
+Of course, you use 	Звісно, навичкою
+the Hiding skill to hide underground in an emergency, like when you're surrounded by tough enemies. Be careful though...	Hiding можна сховатися під землю в скрутну хвилину, наприклад коли тебе оточили сильні вороги. Але обережно...
+Certain monsters will still be able to find you, no matter how well you hide. There are even a few monsters that can flush you out of hiding!	Деякі монстри все одно знайдуть тебе, хоч як добре ти сховаєшся. Є навіть кілька монстрів, які можуть витягнути тебе зі схованки!
+You like being dangerous,	Любиш бути небезпечним,
+don't you?	так?
+This attack skill has the chance	Ця атакувальна навичка має шанс
+to poison your enemy for a set amount of time. While poisoned, an enemy will constantly lose its HP and will have decreased defense.	отруїти ворога на певний час. Отруєний ворог постійно втрачає HP і має знижений захист.
+Eh, but remember.	Е, але пам'ятай.
+If the monster's too strong for you, you might not be able to poison it. So don't go crazy.	Якщо монстр для тебе надто сильний, отруїти його може не вийти. Тож не шаленій.
+If you took the trouble to learn that, you must be the cautious	Якщо ти не полінувався це вивчити, ти, мабуть, обережний
+type or something.	тип абощо.
+You can only learn Detoxify	Detoxify можна вивчити
+after you learn the Envenom skill. Detoxify allows you to counteract the effects of poison on a target.	лише після Envenom. Detoxify дає змогу нейтралізувати дію отрути на цілі.
+Alright, I guess	Гаразд, мабуть,
+if you want to know	якщо хочеш дізнатися
+about any other skills,	про інші навички,
+I can explain real quick.	можу швиденько пояснити.
+skills you want	навички тобі
+explained or is this	пояснити, чи це
+pretty much stuff you	ти вже й так
+already know?	знаєш?
+Double Attack	Double Attack
+Increase Dodge	Increase Dodge
+Steal	Steal
+Hiding	Hiding
+Envenom	Envenom
+Detoxify	Detoxify
+Just like its name,	Як і випливає з назви,
+Double Attack gives your attacks the chance to be a double attack, two strikes in one blow.	Double Attack дає твоїм атакам шанс стати подвійними — два удари за один.
+gives a nice boost	дає непогану прибавку
+to your Flee Rate that	до ухилення, якої
+the other jobs don't offer.	інші професії не мають.
+Why take your lumps when you	Навіщо отримувати стусани, коли
+can avoid them altogether?	можна взагалі їх уникати?
+Steal is an Active Skill that has the chance of nabbing you some	Steal — активна навичка, що має шанс задарма добути тобі
+free items! You can't use it against other people, though.	речі! Щоправда, на людях її застосовувати не можна.
+But you can use Steal to take items from monsters! If you're lucky, you can get some good items that way. Oh, and Steal doesn't affect monster drop rates.	Але Steal можна застосовувати, щоб забирати речі в монстрів! Якщо пощастить, так можна добути гарні речі. О, і Steal не впливає на шанс випадіння з монстрів.
+Hiding is an active skill where you submerge yourself underground. You can only stay hidden so long, and you can't move, but sometimes it's better than being found!	Hiding — активна навичка, якою ти ховаєшся під землю. Ховатися можна лише певний час, і рухатися не можна, але часом це краще, ніж бути знайденим!
+Envenom is an offensive Active Skill that every Thief should know. But that's just what I think.	Envenom — атакувальна активна навичка, яку має знати кожен злодій. Але це лише моя думка.
+Remember that.	Пам'ятай це.
+Since Thieves deal	Оскільки злодії
+quite a bit with poison,	частенько мають справу з отрутою,
+we've got to have a way	нам треба мати спосіб,
+to, well, have a taste	ну, коли нас частують
+of our own medicine.	нашими ж ліками.
+You can learn Detoxify	Detoxify можна вивчити
+I'm tired of explaining these skills anyway. Let's move on to	Хай там як, я втомився пояснювати ці навички. Переходьмо до
+the next part of Thief training...	наступної частини навчання злодія...
+Now that you're such an expert on skills, I want you to level up your skills and come back, got it?	Тепер, коли ти такий знавець навичок, хочу, щоб ти прокачав їх і повернувся, ясно?
+Alright, we studied the skills and you've been practicing a little, right? You better have...	Гаразд, ми вивчили навички, і ти трохи потренувався, так? Краще б так...
+Alright, now I got some actual fight training I want you to do. Here's a chance for you to figure what skills are best for which situations.	Гаразд, тепер у мене є для тебе справжнє бойове тренування. Ось нагода з'ясувати, які навички найкращі для яких ситуацій.
+Go and get me	Іди й принеси мені
+10 ^ff0000Feather of Birds^000000.	10 ^ff0000Feather of Birds^000000.
+You can go ahead and kill Pickies to get those. It really shouldn't be that hard. Oh, and use this Wing thingee to come back.	Можеш убивати Picky, щоб їх добути. Це не має бути надто важко. О, і повертайся за допомогою цієї крилатої штуки.
+'Ey, you don't	Гей, у тебе
+have the 10 ^ff0000Feather of Birds^000000 I asked you for 	немає 10 ^ff0000Feather of Birds^000000, які я просив
+Remember, experience is more important	Пам'ятай, досвід важливіший
+that knowledge.	за знання.
+Ah~ there you go.	А~ ось і вони.
+Well done, my friend.	Молодець, друже.
+These feathers are the token of your self-improvement.	Ці пера — символ твого самовдосконалення.
+I hope you will continue to do your best.	Сподіваюся, ти й далі старатимешся.
+Do you have any question?	Є питання?
+Regarding the Traces.	Щодо слідів.
+You found the traces, huh?	Ти знайшов сліди, га?
+I really didn't want to tell you this	Мені дуже не хотілося тобі це казати,
+as you just have become a thief...but...	бо ти щойно став злодієм... але...
+There was a fight happened at the south of town.	На півдні міста сталася бійка.
+It was midnight when it was happened	Це було опівночі,
+so only few people know about this.	тож про це знають лише кілька людей.
+I stayed up late for a guild meeting	Я засидівся допізна на збори гільдії
+I accidentally witnessed the fight.	і випадково став свідком бійки.
+Later I went there where the fight was occurred.	Потім я пішов туди, де вона була.
+All I found was the traces of fight were headed south.	Знайшов лише сліди бійки, що вели на південь.
+It seems the trace has something to do with Assassins...	Схоже, ці сліди якось пов'язані з убивцями-асасинами...
+since the traces are poisons scattered around the place.	бо сліди — це розкидана довкола отрута.
+But that is just my assumption.	Але це лише мій здогад.
+If you are interested in, go follow the traces.	Якщо цікаво, йди слідами.
+But don't get so near the traces.	Але не підходь до слідів надто близько.
+They are still poisonous.	Вони досі отруйні.
+Oh, okay then.	О, ну гаразд.
+I expect to see you become stronger next time.	Сподіваюся наступного разу побачити тебе сильнішим.
+And please take this.	І візьми, будь ласка, це.
+It was nice to meet you.	Радий був познайомитися.
+Hahaha...nice to meet you, too.	Ха-ха-ха... і я радий знайомству.
+I hope you will do your best to practice hard.	Сподіваюся, ти старанно тренуватимешся.
+If you do, you will become one of the greatest thieves.	Якщо так, станеш одним із найвеличніших злодіїв.
+For your information, Green Herb and Green Potion	До твого відома, Green Herb і Green Potion
+counteracts poison. And if someone	нейтралізують отруту. А якщо хтось
+takes out a Red Gemstone in front of you, beware.	дістає перед тобою Red Gemstone — стережися.
+He might try to use poison with the Gemstone.	Він може спробувати застосувати отруту разом із самоцвітом.
+So, how are you lately?	То як ти останнім часом?
+Fighting against an unknown enemy always	Бій із невідомим ворогом завжди
+have a big danger within.	таїть велику небезпеку.
+It seems outsiders have been wielding their power,	Схоже, чужинці показують свою силу,
+so be careful.	тож будь обережний.
+When you are on adventure, you should be careful	У пригодах треба бути обережним
+for everything. Not only monsters are your enemies but	з усім. Твої вороги — не лише монстри, а й
+people, even your comrades.	люди, навіть твої товариші.
+I heard that an assassin who	Я чув, що асасин, який
+was on a misson has never come back.	був на завданні, так і не повернувся.
+Although the assassin guild was reported his mission was complete,	Хоча гільдія асасинів доповіла, що його завдання виконано,
+he has not come back to them yet.	він досі до них не повернувся.
+He was a very competent man...as I remember.	Наскільки пам'ятаю, він був дуже вправним.
+Anyways, take care of yourself well.	Хай там як, бережи себе.
+So, did you complete your mission?	То ти виконав завдання?
+I know it is a pretty difficult one though.	Знаю, воно досить складне.
+I am still ivestigating.	Я ще розслідую.
+Not yet.	Ще ні.
+Yes, I did.	Так, виконав.
+I see. Well, I understand that it is difficult.	Зрозуміло. Що ж, розумію, що це важко.
+Oh, you did!	О, виконав!
+Okay, I am ready to listen.	Гаразд, я готовий слухати.
+I was anticipating to see this time come.	Я чекав цієї миті.
+- You reported him with the result of investigation -	- Ви доповіли йому результати розслідування -
+- and a scrap of cloth which you obtained during the mission. -	- і показали клапоть тканини, знайдений під час завдання. -
+Hmm...I see.	Гм... ясно.
+Let me see the cloth.	Покажи-но тканину.
+- You gave him the scrap of cloth. -	- Ви віддали йому клапоть тканини. -
+Umm...isn't this...?	Гм... хіба це не...?
+You did a great job.	Ти чудово впорався.
+You brought me really important information.	Ти приніс мені дуже важливі відомості.
+As you see, the pattern on this cloth	Як бачиш, візерунок на цій тканині —
+is one of the Assassin's peculiar codes.	один з особливих шифрів асасинів.
+Especially this pattern looks like	Особливо цей візерунок схожий на ті,
+ones used by high assassins.	якими користуються вищі асасини.
+Well, with this, I can figure out	Що ж, із цим я зможу з'ясувати,
+what happened on that night.	що сталося тієї ночі.
+let's ask other higher guild members to take care	Попросімо вищих членів гільдії зайнятися
+of the result of investigation.	результатами розслідування.
+You did your job perfect and now I want	Ти виконав свою роботу бездоганно, і тепер я хочу,
+you to focus on your skill trainings.	щоб ти зосередився на тренуванні навичок.
+Please take this.	Візьми, будь ласка, це.
+This is a reward for your great job.	Це нагорода за чудову роботу.
+Take care now.	Бережи себе.
+Always cherish your dream.	Завжди плекай свою мрію.
+Life without a dream cannot become a perfect one.	Життя без мрії не може бути досконалим.
+I am a thief trainer.	Я наставник злодіїв.
+And I can tell you are not a thief.	І бачу, що ти не злодій.
+You should become a thief if you wanted to	Тобі треба було стати злодієм, якщо хотів,
+be taught by me...hahaha.	щоб я тебе навчав... ха-ха-ха.
+That's weird, usually only Thieves hang around this joint. What's someone like you doing here? Unless...	Дивно, зазвичай тут тиняються лише злодії. Що такий, як ти, тут робить? Хіба що...
+I'm here on behalf of 'Mana.'	Я тут від імені «Мани».
+Ah, I've been expecting you. Good good, I asked Mana for help with something.	А, я на тебе чекав. Добре, добре, я просив Ману дещо допомогти.
+You came at just the right time. You see, there have been something strange has been found in South Morroc.	Ти прийшов саме вчасно. Розумієш, у Південному Morroc знайшли дещо дивне.
+Basically, we found traces of poison there were used in a fight. We were going to investigate it, but we've been distracted by other pressing matters.	По суті, ми знайшли там сліди отрути, застосованої в бою. Ми збиралися розслідувати, але нас відволікли інші нагальні справи.
+That's why we've been asking support from the Mage Guild. Fortunately, I'm well acquainted with Mana, so...	Тому ми й просили підтримки в Гільдії магів. На щастя, я добре знайомий із Маною, тож...
+Anyway, please head to South Morroc since it seems to be the best place to begin your investigation. You'll see what we've found right outside the South Morroc gate.	Хай там як, будь ласка, іди в Південний Morroc, звідти найкраще почати розслідування. Те, що ми знайшли, побачиш просто за південними воротами Morroc.
+There's stories of some highly skilled Assassin that has never returned from a mission...	Ходять чутки про якогось дуже вправного асасина, що так і не повернувся з завдання...
+What's strange about it is that the Assassin Guild has reported that the mission was actually completed.	Дивно те, що гільдія асасинів доповіла, що завдання насправді виконано.
+Be careful, my friend. It seems your mission might be related to that mysterious Assassin...	Будь обережний, друже. Схоже, твоє завдання може бути пов'язане з тим загадковим асасином...
+Hmm.....	Гм.....
+So how is it going lately?	То як справи останнім часом?
+I have had so many other works recently	Останнім часом у мене було стільки іншої роботи,
+to focus on the investigation.	що на розслідування не вистачало часу.
+I finished to investigate.	Я закінчив розслідування.
+Ah, please take my token of gratitute.	А, будь ласка, прийми мою подяку.
+I will send a message to 'Mana' regarding your help.	Я надішлю «Мані» звістку про твою допомогу.
+As I assumed, it was not done by only a group.	Як я й припускав, це зробила не одна група.
+There are at least two or three groups involved with this.	Тут замішані щонайменше дві-три групи.
+Hmm...I am concerned that something bad might happen soon.	Гм... боюся, незабаром може статися щось погане.
+The most romantic 	Найромантичніше
+thing in the desert is	в пустелі —
+of course the sand storm. Hahaha.	звісно, піщана буря. Ха-ха-ха.
+[Ferocious-looking guy]	[Хлопець грізного вигляду]
+Hm? You....?	Гм? Ти....?
+I sense that you're different than most people...	Я відчуваю, що ти не такий, як більшість людей...
+I've never met anyone as intimidating as you! For some reason, I don't like you. I think you should leave!	Я ще не зустрічав нікого настільки грізного, як ти! Чомусь ти мені не подобаєшся. Гадаю, тобі краще піти!
+You can't change your job if you have any unused skill points from the 1st job. You better go and use those up first.	Не можна змінити професію, якщо лишилися невикористані очки навичок першої професії. Краще спершу їх витрать.
+Oh, stop making that face. Can you really be in that much pain?	Ой, годі кривитися. Невже тобі справді так боляче?
+Wah wah wah, you're hurting, I can see that. Look, I'll restore HP and SP. Happy?	Ой-ой-ой, тобі боляче, я бачу. Слухай, я відновлю тобі HP і SP. Задоволений?
+Is it that hard to stay alive?	Невже так важко лишатися живим?
+Why don't you try harder next time? You can't force yourself too hard to become an Assassin...	Може, наступного разу постараєшся більше? Не можна надто силувати себе, щоб стати Assassin...
+I will become an Assassin no matter what!	Я стану Assassin будь-що!
+Oh man, I gotta take a break.	Ох, мені треба перепочити.
+go for it!	вперед!
+Take a break? Oh alright, have it your way. When you feel like you're ready to become an Assassin, come back.	Перепочити? Ну гаразд, як знаєш. Коли відчуєш, що готовий стати Assassin, повертайся.
+But you can use Steal to take items from monsters. If you're lucky, you can get some good items that way. Oh, and Steal doesn't affect monster drop rates.	Але Steal можна застосовувати, щоб забирати речі в монстрів. Якщо пощастить, так можна добути гарні речі. О, і Steal не впливає на шанс випадіння з монстрів.
+You'll have to walk if you want to get back to town. Oh, and don't forget to save your spawn point, alright?	Щоб повернутися в місто, доведеться йти пішки. О, і не забудь зберегти точку відродження, гаразд?
+[Assassin Expert 'Huey']	[Знавець асасинів «Г'юї»]
+Hey, what happened...? How come you didn't bring the ^006699Necklace of Oblivion^000000? You're supposed to carry that with you, so where is it?	Гей, що сталося...? Чому ти не приніс ^006699Necklace of Oblivion^000000? Ти мав носити його із собою, то де він?
+You get better get that ^006699Necklace of Oblivion^000000 again before the guildmaster finds out! Hurry, and do your best to get it!	Краще знову добудь той ^006699Necklace of Oblivion^000000, поки гільдмайстер не дізнався! Швидше, і постарайся його здобути!
+When you finally succeed in getting it, bring it to me! ^666666*Sigh...*^000000	Коли нарешті здобудеш, принеси мені! ^666666*Зітхає...*^000000
+Well well well, you got it. Congratulations! But since it's been clearly scratched, I can't accept it. You'll never become an Assassin!	Так-так-так, здобув. Вітаю! Але він явно подряпаний, тож прийняти його я не можу. Ніколи ти не станеш Assassin!
+Hahahah~! I'm just joking, don't take it seriously. But I do need to check this necklace with the guildmaster first.	Ха-ха-ха~! Жартую, не сприймай серйозно. Але спершу мені треба перевірити це намисто в гільдмайстра.
+You've been approved!	Тебе схвалено!
+Now! Do your best to be a great Assassin! Travel with faith and kill with dignity. Come by anytime and pay us a visit. Once again, congratulations.	А тепер! Старайся бути великим Assassin! Мандруй із вірою й убивай гідно. Заходь до нас будь-коли. Ще раз вітаю.
+I see you're carrying a ^006699Necklace of Oblivion^000000... You want to become an Assassin, don't you? Let me check it...	Бачу, у тебе ^006699Necklace of Oblivion^000000... Хочеш стати Assassin, так? Дай-но перевірю...
+Why you no good BASTARD! THIS IS A FAKE!	Ах ти ж негіднику! ЦЕ ПІДРОБКА!
+How dare you think of trying to trick me with a fake! Are you stupid or what!? I should kill you...	Як ти посмів обдурити мене підробкою! Ти що, дурний!? Убити б тебе...
+I don't think I like the way you're looking at me... Punk.	Мені не подобається, як ти на мене дивишся... Шмаркачу.
+Hey Newbie. You should really get out of here as soon as you can. I can't guarantee your safety.	Гей, новачку. Тобі справді варто якнайшвидше звідси забратися. Твоєї безпеки я не гарантую.
+What brings a man of the sword to this place? Why don't you try smashing stuff somewhere else, ya lunkhead.	Що привело людину меча в таке місце? Іди трощити щось деінде, бовдуре.
+Now what would a magic user be doing here?	А що тут робить чаклун?
+There's a library in Prontera and Juno where you're welcome, so why don't you make like a magic trick and disappear?	У Prontera й Juno є бібліотеки, де тобі раді, тож чому б тобі не зникнути, як у фокусі?
+Well well well.	Так-так-так.
+Look at that purdy bow.	Глянь-но, який гарненький лук.
+There aren't many Bowmen with the gall to even come close to this place. Well, what do you think you're doin' here?!	Не так багато лучників мають нахабство навіть підійти до цього місця. Ну, і що ти тут робиш?!
+I thought something smelled funny. What's a servant of God doing in this place? You don't belong here.	То-то я відчув якийсь дивний запах. Що слуга Божий робить у такому місці? Тобі тут не місце.
+We don't like greedy people around these parts. You better sell your stuff somewhere else, Moneybags.	Ми тут не любимо жадібних. Краще продавай свої речі деінде, грошовий мішку.
+You look like you don't have a care in the world. Well, I hope you enjoy your rest while you stay here. It's okay, since the Rogue and Assassin Guilds have always gotten along pretty well.	Схоже, тобі все байдуже. Що ж, сподіваюся, тобі тут добре відпочиватиметься. Нічого, гільдії Rogue й Assassin завжди непогано ладнали.
+Have you ever seen	Ти колись бачив
+a girl named Markie?	дівчину на ім'я Маркі?
+Markie...	Маркі...
+We promised that we'd be together forever. ^666666*Sigh...*^000000 I don't even think she remembers that promise anymore. Then again, we were pretty young back then...	Ми обіцяли, що будемо разом назавжди. ^666666*Зітхає...*^000000 Мабуть, вона вже навіть не пам'ятає тієї обіцянки. Утім, ми тоді були зовсім юні...
+Hey, I remember you~	Гей, я тебе пам'ятаю~
+Wasn't your name, umm, I remember 'cause it sounded funny to me...	Тебе ж звали, е-е, я запам'ятав, бо мені це смішно звучало...
+Unfortunately, I don't have any requests for you at this time from the guild. Just keep focusing on your training. Till then, see ya.	На жаль, зараз у мене немає для тебе доручень від гільдії. Просто зосередься на тренуваннях. Бувай.
+You can't change your job if you still have unused skill points from First Job. You better use up those skill points first.	Не можна змінити професію, якщо лишилися невикористані очки навичок першої професії. Краще спершу їх витрать.
+A Thief...?	Злодій...?
+And a well-experienced Thief since I can't seem to find my wallet. We do need people like you, you know.	І досвідчений, бо я ніяк не знайду свого гаманця. Нам потрібні такі люди, знаєш.
+So how about taking the next step and becoming an Assassin?	То як щодо наступного кроку — стати Assassin?
+Yes. I've picked my last pocket.	Так. Я обчистив свою останню кишеню.
+What's the requirements?	Які вимоги?
+Maybe later, I need to steal some things first.	Може, пізніше, мені ще треба дещо вкрасти.
+It's been a while since I've received a guest. I'm sending	Давно в мене не було гостей. Відправляю
+you to the office.	тебе в контору.
+Requirements? Well, first you need to be a Thief. Second, you need to be at least Thief job level 40.	Вимоги? Ну, по-перше, треба бути злодієм. По-друге, мати щонайменше 40 рівень професії злодія.
+And third, you need to pass a test to become an Assassin. You got	І по-третє, треба скласти тест, щоб стати Assassin. Ти все
+all that? If you're sure of your ability as a Thief, you won't have to worry.	зрозумів? Якщо впевнений у своїх злодійських здібностях, хвилюватися нема чого.
+But come back when	Але повертайся, коли
+you think you're ready.	думатимеш, що готовий.
+Huh. You're not qualified to become an Assassin yet. There are requirements you need to meet first, you know.	Ага. Ти ще не можеш стати Assassin. Спершу треба виконати вимоги, знаєш.
+Well, keep training. You need to be at least job level 40, got it? But if you're above job level 40, that will probably be even better.	Що ж, тренуйся. Треба щонайменше 40 рівень професії, ясно? Але якщо вище 40 — певно, буде ще краще.
+[Assassin 'Khai']	[Асасин «Кай»]
+Umm?!	Гм?!
+Come closer. I prefer to talk to people face to face. It really irritates me if I have to raise my voice, just so you can hear me.	Підійди ближче. Я волію говорити віч-на-віч. Мене дуже дратує, коли доводиться підвищувати голос, щоб ти почув.
+I feel irritated when somebody talks to me behind my back.	Мене дратує, коли хтось говорить у мене за спиною.
+Ehhh?	Е-е?
+pass me a minute ago?	пройшов повз мене хвилину тому?
+Eh...?!	Е...?!
+You failed?	Ти провалився?
+Even on the	Навіть на
+writing test?	письмовому тесті?
+Bwahahahahaha!	Бва-ха-ха-ха-ха-ха!
+I've met such a big failure.	Оце так невдаха мені трапився.
+HAH!	ХА!
+Hahahahah~!	Ха-ха-ха-ха~!
+Oh, you're killing me....	Ой, ти мене вбиваєш....
+Sorry for laughing, but this is hilarious! Hahaha~ So do you want me to give you some hints?	Вибач, що сміюся, але це уморно! Ха-ха-ха~ То хочеш, дам тобі кілька підказок?
+I beg you, give me hints.	Благаю, дай підказки.
+Don't laugh at me! Now, give me hints!	Не смійся з мене! А тепер давай підказки!
+...Shut up, I don't need your help!	...Замовкни, мені не потрібна твоя допомога!
+Haaahahahaha!!!	Ха-а-ха-ха-ха-ха!!!
+Well well, aren't we honest. You're not even an Assassin yet, but you're killing me, I tell you, killing me!	Так-так, які ми чесні. Ти ще навіть не Assassin, а вже мене вбиваєш, кажу тобі, вбиваєш!
+[The Anonymous One]	[Безіменний]
+Did you hear that Anonymous one?! 'I beg you, give me hints.' Hahahah!	Чув, Безіменний?! «Благаю, дай підказки». Ха-ха-ха!
+This one is quite hilarious	Цей досить кумедний,
+in a pathetic sort of way.	у жалюгідний спосіб.
+Soooooo, you wanted	Та-а-ак, ти хотів
+some hints, right?	кілька підказок, так?
+I changed my mind!	Я передумав!
+I'm not gonna give you any hints after all. Hee hee hee~	Зрештою, підказок я тобі не дам. Хі-хі-хі~
+Huh. You must have a lot of self confidence to be a Thief nowadays.	Ага. Мабуть, щоб бути злодієм у наш час, треба мати купу самовпевненості.
+Yeah yeah, I understand. Everyone messes up from time to time. Sorry for laughing at your mistakes.	Так-так, розумію. Кожен часом помиляється. Вибач, що сміявся з твоїх помилок.
+Hmm. I like your attitude. You should keep your pride as a Thief. Sorry for laughing at your mistakes. I think you'll do better next time.	Гм. Мені подобається твоє ставлення. Бережи свою гордість злодія. Вибач, що сміявся з твоїх помилок. Гадаю, наступного разу вийде краще.
+I'm not allowed to give you hints, I can tell you more about being an Assassin...	Давати підказки мені не можна, але можу розповісти більше про те, що таке бути Assassin...
+Above all else, we value our dignity. We're Assassins, after all and people will need us.	Понад усе ми цінуємо гідність. Зрештою, ми Assassin, і ми людям потрібні.
+If people are close to you in some way, they might not understand what I'm saying. We're born to be loners due to our nature.	Ті, хто тобі близький, можуть не зрозуміти, про що я. Ми від природи народжені самітниками.
+Imagine if a lover or a friend saw the blood on your hands. There's a chance that they might not stay with you.	Уяви, якби кохана людина чи друг побачили кров на твоїх руках. Є шанс, що вони не лишаться з тобою.
+Sometimes it gets lonely but it's not that bad. At least I can do what I want to do, you know, and do things my way.	Часом буває самотньо, але не так уже й погано. Принаймні я можу робити те, що хочу, і по-своєму.
+Well, that's all I can tell you for now. Does being an Assassin	Що ж, поки що це все, що я можу розповісти. Бути Assassin
+seem depressing to you?	здається тобі гнітючим?
+...Hm.	...Гм.
+Right, that's the spirit. Don't ever let anyone else look down	Так, оце дух. Ніколи не дозволяй нікому дивитися на тебе
+on you. We're Assassins...	зверхньо. Ми — Assassin...
+I apologize for laughing at you earlier. I want you to remember to keep that sense of pride and dignity as an Assassin.	Вибач, що сміявся з тебе. Хочу, щоб ти пам'ятав і беріг почуття гордості й гідності Assassin.
+Along with keeping your pride,	Разом із гордістю
+I want that you respect the blood that may stain your Katar or Dagger.	я хочу, щоб ти шанував кров, що може заплямувати твій катар чи кинджал.
+...Got you.	...Зрозумів.
+...I'm confused.	...Я заплутався.
+Yeah, I can trust you now. Let me give you some important tips.	Так, тепер я можу тобі довіряти. Дам кілька важливих порад.
+First of all, Grimtooth is ...A skill specifically for the Katar. Therefore, it doesn't require any skills related to Dagger weapons.	По-перше, Grimtooth — ...навичка саме для катара. Тож навички, пов'язані з кинджалами, для неї не потрібні.
+Double attack ...Haven't you tried it? It allows you to attack an enemy twice at a time.	Double attack ...Ти не пробував? Вона дає змогу вдарити ворога двічі за раз.
+Red Blood is an elemental stone, Blue Gemstone doesn't have to do the Assassin job at all!	Red Blood — стихійний камінь, а Blue Gemstone до професії Assassin не має жодного стосунку!
+Have you ever seen Mages hunt Elder willow using the Cold Bolt skill? Water overpowers Fire. Water puts Fire under control, and Wind puts water under control.	Бачив, як маги полюють на Elder Willow навичкою Cold Bolt? Вода сильніша за Вогонь. Вода тримає Вогонь під контролем, а Вітер — воду.
+As long as you stick close to the shadows, by walls and things like that, Cloaking will hide you from sight perfectly! Unless some bastard uses a certain detecting skill, you know.	Поки тримаєшся тіні — біля стін і такого іншого, — Cloaking ідеально ховає тебе з очей! Хіба що якийсь гад скористається навичкою виявлення, знаєш.
+'Sharpened Legbone of Ghoul' possesses the Undead property.	«Sharpened Legbone of Ghoul» має стихію Undead.
+What kind of weapon have you used so far? Damascus? Gladius? Stiletto? Or Main Gauche? What is that you're carrying now?	Якою зброєю ти досі користувався? Damascus? Gladius? Stiletto? Чи Main Gauche? Що в тебе зараз?
+It's possible to get a slotted Katar from Desert Wolf. Well, just keep that in mind. You will need this information someday.	Катар зі слотом можна добути з Desert Wolf. Просто пам'ятай це. Колись тобі ця інформація знадобиться.
+You can gain a slotted Jur from a buddy living in a dark and damp place under the ground. Well, I have no idea why that dude has that weapon... Maybe he needs it to dig a hole?	Jur зі слотом можна добути в одного приятеля, що живе в темному вогкому місці під землею. Гадки не маю, навіщо тому типу ця зброя... Може, нори копати?
+I've always wanted a frog as a pet. But it's impossible!	Я завжди хотів жабу як улюбленця. Але це неможливо!
+As far as I know, a Goblin carrying a hammer possesses the Earth property. Keep in mind that Fire overcomes the Earth property.	Наскільки я знаю, Goblin із молотом має стихію Землі. Пам'ятай, що Вогонь сильніший за Землю.
+You know elemental weapons? The names of Blacksmiths are engraved on them usually...	Знаєш стихійну зброю? На ній зазвичай вигравіювано імена ковалів...
+Sell an Elder Willow Card to a Mage as soon as you can. They are mad about the card for some reason. Doesn't it increase the INT of a character? Hmmm...	Продай Elder Willow Card магові якнайшвидше. Вони чомусь шаленіють від цієї карти. Вона ж підвищує INT персонажа, так? Гм...
+For us, Dodge and Attack is more important than defense. Don't ever think about wearing a helm. It's heavy, uncomfortable and will even block your sight.	Для нас ухилення й атака важливіші за захист. І не думай носити шолом. Він важкий, незручний і навіть закриває огляд.
+'Increase Dodge' allows you to have +3% flee rate per skill lvl.	«Increase Dodge» дає +3% ухилення за кожен рівень навички.
+As I have told you repeatedly: Katar class weapons (Jamadhar/Jur/Katar etc) are two-handed!	Як я вже не раз казав: зброя класу катар (Jamadhar/Jur/Katar тощо) — дворучна!
+City of desert... I miss my hometown, Morroc. I haven't been there for a long time. I feel like I became a Thief a few days ago. Time flies so fast...	Місто пустелі... Я сумую за рідним Morroc. Давно там не бував. Таке відчуття, ніби я став злодієм кілька днів тому. Як швидко летить час...
+Heh. I remember my Thief quest. I was so damn nervous when I broke into the farm to get Mushrooms...	Хе. Пам'ятаю свій квест злодія. Я так страшенно нервував, коли пробирався на ферму по гриби...
+Insects detect hiding/cloaking skills. Their feelers never fail to find targets.	Комахи виявляють навички Hiding/Cloaking. Їхні вусики ніколи не схиблять у пошуку цілі.
+I've heard that the Baphomet Jr. Card adds +3 points to Agility and +1 point on Critical Attack...	Я чув, що Baphomet Jr. Card дає +3 до спритності й +1 до критичної атаки...
+Yeah, we Assassins specialize in training Agility. We can gain a bonus of 10 Agility points even before mastering job level. The problem is it won't go up anymore after that, you know.	Так, ми, Assassin, спеціалізуємося на тренуванні спритності. Ми можемо отримати бонус 10 очок спритності ще до максимального рівня професії. Біда в тому, що далі він уже не зростає, знаєш.
+^666666*Phew*^000000 That's all I can tell you, though that's a lot of hints. I don't doubt that I told you almost everything.	^666666*Фух*^000000 Це все, що я можу сказати, хоча підказок вийшло чимало. Не сумніваюся, що розповів тобі майже все.
+Well then, go ask to take the test again with 'The Anonymous.'	Що ж, іди знову попроси «Безіменного» про тест.
+How can you not understand the concept of dignity? You just showed some to me just now!	Як ти можеш не розуміти, що таке гідність? Ти ж щойно мені її показав!
+Oh, I get it. It wasn't pride you were showing, you were just being a jerk!	О, зрозумів. Це була не гордість, ти просто хамив!
+Grrrrr...	Гр-р-р-р...
+WARP PORTAL!	WARP PORTAL!
+Oh, you must be an Assassin trainee. You are here to become	О, ти, мабуть, учень асасина. Ти тут, щоб стати
+an Assassin, aren't you?	Assassin, так?
+Yes, I am. 	Так.
+...No, I'm not.	...Ні.
+Okay, good. Let's fill out the application form. Please sign your name and include your job level.	Гаразд, добре. Заповнімо заяву. Будь ласка, підпишися й вкажи рівень професії.
+Did you finish the form? Alright, go ahead and give it to me. Give me a second and I'll transport you to the Test Hall.	Заповнив? Гаразд, давай її сюди. Секунду, і я перенесу тебе в екзаменаційну залу.
+best of luck to you!	удачі тобі!
+Well, you passed	Що ж, вимоги
+the requirements.	ти виконав.
+Not bad at all.	Зовсім непогано.
+Go ahead and give	Давай мені
+me the form when you're	заяву, коли
+done filling it out.	заповниш.
+Alright, thanks.	Гаразд, дякую.
+I'll transport you	Перенесу тебе
+to the Test Hall.	в екзаменаційну залу.
+Best of luck~	Удачі~
+Who the	Ти хто
+hell are you?	такий?
+...Guards!	...Варта!
+What, are you trying to trick me or something? Don't you wanna be an Assassin?	Що, хочеш мене обдурити абощо? Хіба ти не хочеш стати Assassin?
+Yes, I want to be an Assassin.	Так, я хочу стати Assassin.
+Eh, get outta here.	Е, забирайся звідси.
+Stop wastin' my time...	Годі марнувати мій час...
+Fill out the application form with your name and job level.	Заповни заяву: ім'я й рівень професії.
+It sounds funny.	Смішно звучить.
+Are you done filling out the form? Alright, give it to me so I can send you to the Test Hall. Good luck~	Заповнив? Гаразд, давай сюди, і я відправлю тебе в екзаменаційну залу. Удачі~
+Not bad. You fulfilled our requirements. Not bad at all. Now are you done filling out the form?	Непогано. Ти виконав наші вимоги. Зовсім непогано. Ну що, заповнив заяву?
+Then give me the form so that I can send you to the Test Hall, alright?	Тоді давай заяву, щоб я відправив тебе в екзаменаційну залу, гаразд?
+How the hell did	Як ти, в біса,
+you get in here?	сюди потрапив?
+Welcome, guest.	Ласкаво просимо, гостю.
+Mwahaha, it's useless	Му-ха-ха, марно
+to try to find or see me...	намагатися мене знайти чи побачити...
+I am perfectly hidden!	Я ідеально прихований!
+To become undetectable can only be done by the greatest Assassins!	Ставати непомітними вміють лише найвеличніші Assassin!
+Aren't you scared that you can't see me? I could kill you at any time and it would be so easy...	Тобі не страшно, що ти мене не бачиш? Я можу вбити тебе будь-коли, і це буде так легко...
+I think I crapped my pants!	Здається, я наклав у штани!
+You're all talk. I challenge you!	Ти лише базікаєш. Кидаю тобі виклик!
+Now I see that	Тепер я бачу,
+you're nothing	що ти лише
+but a wimp.	слабак.
+Stop cowering in fear!	Годі тремтіти від страху!
+It's making me laugh!	Мене це смішить!
+You wish for	Ти бажаєш
+a challenge?	виклику?
+From me?!	Від мене?!
+A river of blood follows my every footstep. I am nameless, for the sting of my blades is all anyone needs to know.	За кожним моїм кроком тече ріка крові. Я безіменний, бо все, що треба знати, — жало моїх клинків.
+I am here to test your knowledge, as well as your capacity for heartlessness. Those are both necessary to become an Assassin.	Я тут, щоб перевірити твої знання й твою безсердечність. Обидва потрібні, щоб стати Assassin.
+For your challenge, you must	Щоб пройти випробування, ти маєш
+answer my questions correctly. Very difficult questions that only an Assassin can answer.	правильно відповісти на мої питання. Дуже складні питання, на які може відповісти лише Assassin.
+Although I am heartless,	Хоч я й безсердечний,
+I am not necessarily cruel. Before we proceed, is there anything you wish to know?	я не обов'язково жорстокий. Перш ніж почнемо, чи хочеш щось дізнатися?
+...Skills?	...Навички?
+...Stats?	...Характеристики?
+Hmpf, I know it all.	Гм, я все знаю.
+Skills...?	Навички...?
+Although skills can have circumstantial applications, I will tell you about the basic concepts.	Хоч навички можуть мати застосування залежно від обставин, розповім про основні поняття.
+First, ^3355FFKatar Mastery^000000. This skill increases the damage of Katar class weapons. The higher the skill level, the more damage is increased.	По-перше, ^3355FFKatar Mastery^000000. Ця навичка збільшує шкоду зброї класу катар. Що вищий рівень навички, то більше шкоди.
+^3355FFLeft Hand Mastery^000000 and ^3355FFRight Hand Mastery^000000. Assassins can equip different weapons in each hand when using Dagger class weapons.	^3355FFLeft Hand Mastery^000000 і ^3355FFRight Hand Mastery^000000. Assassin може тримати різну зброю в кожній руці, якщо це кинджали.
+But it is obviously more difficult to handle 2 weapons at a time than using just one. The Left and Right Hand Mastery skills increase the damage when using two Daggers.	Але очевидно, що з двома видами зброї важче впоратися, ніж з одним. Left і Right Hand Mastery збільшують шкоду, коли використовуєш два кинджали.
+However, if you don't want to use two Daggers, you won't need this skill. You will see how 'Left Hand Mastery' works as soon as you reach 'Right Hand Mastery' Level 2.	Однак якщо не хочеш користуватися двома кинджалами, ця навичка тобі не потрібна. Як діє «Left Hand Mastery», побачиш, щойно досягнеш «Right Hand Mastery» 2 рівня.
+^3355FFSonic Blow^000000 allows you to strike an enemy 8 times at once. This skill only works with Katar weapons because of the speed it requires.	^3355FFSonic Blow^000000 дає змогу вдарити ворога 8 разів одразу. Ця навичка працює лише з катарами, бо потребує такої швидкості.
+Of course, the damage is affected by STR and weapon damage. You'll understand how this skill works when you reach Level 4 Katar Mastery.	Звісно, на шкоду впливають STR і шкода зброї. Як діє ця навичка, зрозумієш, коли досягнеш Katar Mastery 4 рівня.
+^3355FFGrimtooth^000000 allows you to attack enemies while hiding under the ground. As you master it, you'll be able to attack foes from a distance.	^3355FFGrimtooth^000000 дає змогу атакувати ворогів, ховаючись під землею. Опанувавши її, зможеш атакувати ворогів на відстані.
+Since it's a ranged attack, it can be very useful when you're surrounded by enemies.	Оскільки це атака на відстані, вона дуже корисна, коли тебе оточили вороги.
+Because you're required to perfectly hide yourself to use this skill, you must first learn Level 2 Cloaking before you can learn Grimtooth.	Оскільки для цієї навички треба ідеально сховатися, спершу вивчи Cloaking 2 рівня, а тоді вже Grimtooth.
+To learn ^3355FFCloaking^000000, you must learn Level 2 Hiding. Then you will be able to move while hiding if you are close to a wall.	Щоб вивчити ^3355FFCloaking^000000, треба вивчити Hiding 2 рівня. Тоді зможеш рухатися прихованим, якщо ти біля стіни.
+The ^3355FFEnchant Poison^000000 skill allows you to enchant poison on the weapon you're using. This will temporarily give the weapon the Poison property.	Навичка ^3355FFEnchant Poison^000000 дає змогу накласти отруту на зброю. Це тимчасово надає зброї стихію Отрути.
+This will also make your attacks poison the enemy by chance. You can also use this skill to enchant the weapons of your party members...	Тоді твої атаки з певним шансом отруюють ворога. Цю навичку можна застосовувати й до зброї членів групи...
+^3355FFPoison React^000000 shields the user from attacks with the Poison property, and can be used on other people as well. However, you must learn Level 3 Enchant Poison first.	^3355FFPoison React^000000 захищає від атак стихії Отрути, і її можна застосовувати на інших людях. Але спершу треба вивчити Enchant Poison 3 рівня.
+^3355FFVenom Dust^000000 consumes a Red Gemstone to contaminate an area with poison. The duration of contamination increases with the level of this skill.	^3355FFVenom Dust^000000 витрачає Red Gemstone, щоб отруїти ділянку. Тривалість зараження зростає з рівнем навички.
+You can learn the Venom Dust skill after you learn Level 5 Enchant Poison.	Venom Dust можна вивчити після Enchant Poison 5 рівня.
+^3355FFVenom Splasher^000000 is a skill that, after it is used on a target, will cause it to explode when its HP is less than a certain amount after three seconds.	^3355FFVenom Splasher^000000 — навичка, після застосування якої ціль за три секунди вибухає, якщо її HP нижче певного рівня.
+When the target explodes, the enemies in the vicinity are also damaged. This is an essential skill for Assassins. It requires Level 5 Poison React and Level 5 Venom Dust.	Коли ціль вибухає, вороги поруч теж отримують шкоду. Це необхідна навичка для Assassin. Вона вимагає Poison React 5 рівня й Venom Dust 5 рівня.
+That's all I have to tell you	Ось і все, що я можу розповісти
+about Assassin skills.	про навички Assassin.
+Hmm, Stats...	Гм, характеристики...
+For Assassins, Agility, or AGI, is the most important stat.	Для Assassin найважливіша характеристика — спритність, тобто AGI.
+For the sake of assassination, STR is probably the second most important stat. But that is only my recommendation.	Для вбивств STR, мабуть, друга за важливістю. Але це лише моя порада.
+I cannot give you better advice than that in regards to Stats. You should research and see which stats suit you, and decide what kind of Assassin you want to be.	Кращої поради щодо характеристик я дати не можу. Тобі варто дослідити, які характеристики тобі пасують, і вирішити, яким Assassin ти хочеш бути.
+Know everything do you?!	Усе знаєш, кажеш?!
+I'll be the judge of that!	Це вирішувати мені!
+Hmpf. It is now time to test your knowledge. You are not allowed to miss more than one question.	Гм. Час перевірити твої знання. Помилитися можна не більше ніж в одному питанні.
+In other words, if you want to pass this test, you must give me 9 correct answers out of 10 questions. I won't let you know which answer you got wrong...	Тобто, щоб скласти тест, треба дати 9 правильних відповідей на 10 питань. Яку відповідь ти дав неправильно, я не скажу...
+Prepare yourself!	Приготуйся!
+1. Choose skill that is not required to learn Grimtooth.	1. Оберіть навичку, яка не потрібна для вивчення Grimtooth.
+Cloaking level 2	Cloaking 2 рівня
+Sonic Blow level 5	Sonic Blow 5 рівня
+Katar Mastery level 4	Katar Mastery 4 рівня
+Right hand Mastery level 2	Right hand Mastery 2 рівня
+2. What property does Enchant Poison possess?	2. Яку стихію має Enchant Poison?
+3. How does Level 4 Right Hand Mastery work?	3. Як діє Right Hand Mastery 4 рівня?
+Recover 80% of damage decrease	Відновлює 80% зменшення шкоди
+Recover 90% of damage decrease	Відновлює 90% зменшення шкоди
+Increase 90% of damage	Збільшує шкоду до 90%
+Increase 108% of damage	Збільшує шкоду до 108%
+4. What is the item required for using Venom Dust?	4. Який предмет потрібен для Venom Dust?
+5. Which skill can you learn when you reach Level 5 Enchant Poison?	5. Яку навичку можна вивчити, досягнувши Enchant Poison 5 рівня?
+Sonic Blow	Sonic Blow
+Venom Splasher	Venom Splasher
+Venom Dust	Venom Dust
+6. Among the following skills, which allows you to walk while invisible?	6. Яка з цих навичок дає змогу ходити невидимим?
+Back Slide	Back Slide
+Cloaking	Cloaking
+Sand Attack	Sand Attack
+7. Choose the condition that is unrelated to Venom Splasher.	7. Оберіть умову, не пов'язану з Venom Splasher.
+Poisoned target.	Отруєна ціль.
+Remaing HP of Target.	Залишок HP цілі.
+8. Which monster is weak to a weapon with Vadon card (adds 20% damage on Fire property monster)?	8. Який монстр слабкий проти зброї з Vadon card (+20% шкоди монстрам стихії Вогню)?
+9. How much SP does	9. Скільки SP
+Double Attack need?	потребує Double Attack?
+It's a passive skill, so SP use is 0.	Це пасивна навичка, тож SP — 0.
+It's passive skill, so SP use is 10.	Це пасивна навичка, тож SP — 10.
+10. What is the best elemental Main Gauche weapon for hunting in Izlude dungeon?	10. Який стихійний Main Gauche найкращий для полювання в підземеллі Izlude?
+Wind Main Gauche	Wind Main Gauche
+Ice Main Gauche	Ice Main Gauche
+Earth Main Gauche	Earth Main Gauche
+Fire Main Gauche	Fire Main Gauche
+1. Which monster	1. Який монстр
+drops a slotted Katar?	дропає катар зі слотом?
+Hammer Cobolt	Hammer Cobolt
+2. Which monster	2. Який монстр
+drops a slotted Jur?	дропає Jur зі слотом?
+3. Which class is allowed to craft elemental weapons?	3. Яка професія може кувати стихійну зброю?
+Blacksmith	Blacksmith
+Priest	Priest
+4. Choose the weapon which is not in the Katar class.	4. Оберіть зброю, що не належить до класу катар.
+5. What property do Izlude dungeon monsters posses?	5. Яку стихію мають монстри підземелля Izlude?
+6. Which monster	6. Який монстр
+cannot be a Cute Pet?	не може бути Cute Pet?
+7. Choose a monster that Fire property Daggers work the best on.	7. Оберіть монстра, проти якого найкраще діють кинджали стихії Вогню.
+Morning Star Goblin	Morning Star Goblin
+8. Choose the non-elemental Katar from the following:	8. Оберіть катар без стихії з наведених:
+Katar of Dusty Thornbush	Katar of Dusty Thornbush
+9. Which is the uncommon monster?	9. Який монстр незвичайний?
+10. Choose the monster	10. Оберіть монстра,
+that is not Undead.	що не є нежиттю.
+1. Choose the correct amount of the maximum dodge rate increase from the 'Increase Dodge' skill when at level 10.	1. Оберіть правильне максимальне збільшення ухилення від навички «Increase Dodge» 10 рівня.
+2. Choose a monster which detects hiding/cloaking Thieves and Assassins.	2. Оберіть монстра, що виявляє злодіїв і асасинів під Hiding/Cloaking.
+Worm Tail	Worm Tail
+3. Choose a group of weapons that cannot be used by an Assassin at once.	3. Оберіть набір зброї, який Assassin не може використовувати одночасно.
+Main Gaughe + Gladius	Main Gaughe + Gladius
+Stiletto + Main Gauche	Stiletto + Main Gauche
+Katar + Maingauche	Katar + Maingauche
+Hammer + Stiletto	Hammer + Stiletto
+4. Choose the town where Thieves can change their jobs.	4. Оберіть місто, де злодії можуть змінити професію.
+Lutie	Lutie
+5. Choose a card that does not affect the AGI stat.	5. Оберіть карту, що не впливає на AGI.
+Baphomet Jr. card	Baphomet Jr. card
+Female Thiefbug card	Female Thiefbug card
+Male Thiefbug card	Male Thiefbug card
+6. Choose the correct specialty of the Assassin class.	6. Оберіть правильну спеціалізацію професії Assassin.
+Excellent singing talent	Чудовий талант до співу
+Excellent reading talent	Чудовий талант до читання
+Excellent dancing talent	Чудовий талант до танцю
+Excellent dodge ability	Чудова здатність ухилятися
+7. Choose the maximum AGI bonus an Assassin can get at job level 50.	7. Оберіть максимальний бонус AGI, який Assassin може мати на 50 рівні професії.
+8. Choose the item that an Assassin cannot equip.	8. Оберіть предмет, який Assassin не може вдягнути.
+9. Choose the job change item for Thief.	9. Оберіть предмет для зміни професії злодія.
+Red Gooey Mushroom	Red Gooey Mushroom
+Orange Hair Mushroom	Orange Hair Mushroom
+10. Choose a card that would typically benefit an Assassin the least.	10. Оберіть карту, яка зазвичай найменше корисна для Assassin.
+Whisper card	Whisper card
+Elder Willow card	Elder Willow card
+Soldier Skeleton card	Soldier Skeleton card
+Cobold card	Cobold card
+Somehow, you	Так чи інакше, ти
+have shown me	показав мені
+great effort.	великі старання.
+You scored	Твій результат
+You pass.	Ти склав.
+However, another test awaits you. When you go inside the next area, you will receive your instructions...	Однак на тебе чекає ще один тест. Коли зайдеш у наступну зону, отримаєш вказівки...
+That means you fail!	Тобто ти провалився!
+How could you expect to be an Assassin with this score? Keep training and come back when you're ready.	Як ти збирався стати Assassin із таким результатом? Тренуйся й повертайся, коли будеш готовий.
+I would ask 'Khai,' the one who processed your application, for advice.	Я б попросив поради в «Кая», того, хто обробив твою заяву.
+You may also use this code: ^880000iro.ragnarokonline.com^000000. Somehow, those words are linked to a vast body of otherworldly knowledge...	Можеш також скористатися цим кодом: ^880000iro.ragnarokonline.com^000000. Якимось чином ці слова пов'язані з величезним масивом потойбічних знань...
+You showed	Ти показав
+great effort...	великі старання...
+You didn't fail this time! But you're not done just yet. You have another test ahead of you. Once you proceed, you will be informed about your next trial.	Цього разу ти не провалився! Але це ще не кінець. На тебе чекає ще один тест. Коли підеш далі, тобі повідомлять про наступне випробування.
+You failed!	Ти провалився!
+You're too underqualified. How can you even think about becoming an Assassin?!	Ти зовсім не підготовлений. Як ти взагалі можеш думати про те, щоб стати Assassin?!
+I'm surprised that you were even able to become a Thief. Go away, and come back only when you know what the hell you're doing.	Дивно, що ти взагалі зміг стати злодієм. Іди геть і повертайся, лише коли знатимеш, що в біса робиш.
+Hmpf, if you really don't have a clue, I will give you a little advice.	Гм, якщо ти справді не маєш поняття, дам невелику пораду.
+Go ask 'Khai,' the guy who takes care of your test application, maybe he will help you.	Спитай «Кая», того, хто займається твоєю заявою на тест, може, він допоможе.
+You may also wish to take advantage of the ancient code, ^3355FFiro.ragnarokonline.com^000000. Supposedly, those words are linked to a vast body of otherworldly knowledge...	Можеш також скористатися давнім кодом ^3355FFiro.ragnarokonline.com^000000. Кажуть, ці слова пов'язані з величезним масивом потойбічних знань...
+Having problems	Не можеш скласти
+passing a simple test?	простий тест?
+known better.	знати краще.
+Help me, how do I pass?	Допоможи, як скласти?
+I challenge you again!	Я знову кидаю тобі виклик!
+Well, that's a damn good question. But you're banished from the Assassin Guild, so it's no concern of mine...	Що ж, чортовськи гарне питання. Але тебе вигнано з Гільдії асасинів, тож це мене не обходить...
+So I see...	Ось як...
+Now go, but do not fear. I will be by your side as you learn the outcome of your choice...	Тепер іди, але не бійся. Я буду поруч, коли ти дізнаєшся наслідки свого вибору...
+Now, we shall test you once more! Keep in mind, you must answer 9 questions out of 10 correctly. Remember I am doing you a favor...	Тепер ми знову тебе перевіримо! Пам'ятай, треба правильно відповісти на 9 питань із 10. Пам'ятай, що я роблю тобі послугу...
+You must answer 9 questions out of 10 correctly. If you miss more then one question, you can never become an Assassin.	Треба правильно відповісти на 9 питань із 10. Якщо помилишся більше ніж в одному, ніколи не станеш Assassin.
+are you ready?	ти готовий?
+...I will keep watching you.	...Я стежитиму за тобою.
+[Barcardi]	[Баркарді]
+You can't take the next trial without passing the written test first. You better speak to the Anonymous One...	Не можна йти на наступне випробування, не склавши письмового тесту. Краще поговори з Безіменним...
+You passed the test..?	Ти склав тест..?
+To be honest, I want to grant you the job change without any other condition. Too many pathetic people don't even have the basic knowledge to be Assassins...	Чесно кажучи, я хочу змінити тобі професію без жодних інших умов. Забагато жалюгідних людей не мають навіть базових знань, щоб бути Assassin...
+We must keep our dignity as Assassins and be truly great! Regrettably, there are too many idiots that don't have any pride.	Ми маємо берегти гідність Assassin і бути справді великими! На жаль, забагато ідіотів не мають жодної гордості.
+All Assassins must respect the enemies they slay, the blood that they spill, and above all, maintain their sense of dignity!	Кожен Assassin має шанувати ворогів, яких убиває, кров, яку проливає, і понад усе — берегти почуття гідності!
+Alright. This next trial will test your ability to quickly find your target.	Гаразд. Наступне випробування перевірить, як швидко ти знаходиш ціль.
+If you're going to be an Assassin, we need to determine whether or not you can distinguish friend from foe in an instant.	Якщо ти станеш Assassin, нам треба знати, чи вмієш ти миттєво відрізнити друга від ворога.
+The main goal of this test is to find and kill as many monsters named ^008800Job change target^000000 as possible.	Головна мета тесту — знайти й убити якомога більше монстрів на ім'я ^008800Job change target^000000.
+You must kill at least	Треба вбити щонайменше
+6 ^008800Job change target^000000 monsters. They're intermingled among similar looking monsters, so you need to be careful...	6 монстрів ^008800Job change target^000000. Вони перемішані зі схожими на вигляд монстрами, тож будь уважний...
+If you fail, you'll have to restart this test. Go to the room above	Якщо провалишся, доведеться почати тест заново. Іди в кімнату наді
+me to be transported to the Test Hall.	мною, щоб потрапити в екзаменаційну залу.
+Only one person is allowed to take the test at a time, so if anyone is taking the test, you'll have to wait until that person finishes.	Тест проходить лише одна людина за раз, тож якщо хтось його проходить, доведеться чекати, поки закінчить.
+Hey, don't be too hard	Гей, не будь до себе
+on yourself. Cheer up!	надто суворим. Не сумуй!
+Hmm, if you're exhausted, I'm willing to bring you back. Of course, if you leave, you'll have to take the job test over again. So what do you want to do?	Гм, якщо ти виснажений, я можу тебе повернути. Звісно, якщо підеш, доведеться проходити тест знову. То що робимо?
+Continue!	Продовжити!
+Quit the job change test for now.	Поки що вийти з тесту на зміну професії.
+must find and kill	маєш знайти й убити
+6 ^008800Job change target^000000 monsters!	6 монстрів ^008800Job change target^000000!
+could use a break...	не завадить перепочити...
+[Thomas]	[Томас]
+Damn...! You look like you're in a lot of pain. ^666666*Sigh*^000000 Give me a second, let me try to restore your HP and SP...	Чорт...! Тобі, схоже, дуже боляче. ^666666*Зітхає*^000000 Секунду, спробую відновити тобі HP і SP...
+It looks like you're having a tough time. You're either trying too hard, or not trying hard	Схоже, тобі важко. Ти або надто стараєшся, або стараєшся
+enough, kid.	замало, малий.
+I'm gonna try it again!	Спробую ще раз!
+I... I quit!	Я... я здаюся!
+Hmm. Well, okay.	Гм. Ну, гаразд.
+Good luck out there.	Удачі.
+Quit the test, eh? Well, I guess you don't wanna waste any more of our time.	Виходиш із тесту, га? Що ж, мабуть, не хочеш більше марнувати наш час.
+Oh hey, don't forget to save your respawn point in town.	О, і не забудь зберегти точку відродження в місті.
+Hey, I'm Thomas. I'm in charge of testing your use of the hiding skill. Think you're up to it?	Привіт, я Томас. Я перевіряю, як ти користуєшся навичкою Hiding. Думаєш, упораєшся?
+Listen. In this test, you can't kill any monsters. Your goal is to reach 'Barcardi' at the opposite side of this room.	Слухай. У цьому тесті не можна вбивати монстрів. Твоя мета — дістатися «Баркарді» на протилежному боці кімнати.
+So basically, get to the other side of this room and meet 'Barcardi' without killing a single monster. Understand?	Тобто просто перейди на інший бік кімнати й зустрінься з «Баркарді», не вбивши жодного монстра. Зрозумів?
+If you run away, get a nose bleed and pass out or something like that, I'll fail ya'. Enough talk. Let's see what you got.	Якщо втечеш, у тебе піде кров носом і ти знепритомнієш абощо — завалю. Досить балачок. Покажи, на що здатен.
+Oh! Congratulations!	О! Вітаю!
+You may now proceed to our Guildmaster's room. Good luck!!	Тепер можеш пройти до кімнати нашого гільдмайстра. Удачі!!
+[Guildmaster]	[Гільдмайстер]
+Welcome. 	Ласкаво просимо.
+This place is called the 'Guildmaster's room,' the deepest place in the Assassin guild.	Це місце зветься «Кімната гільдмайстра», найглибше місце гільдії асасинів.
+I'm going to give you a simple test. Please find your way through this maze and come to me. It is this maze that protects our guild from intruders.	Я дам тобі простий тест. Будь ласка, пройди цей лабіринт і прийди до мене. Саме цей лабіринт захищає нашу гільдію від непроханих гостей.
+I look forward	Чекаю на
+to meeting you	зустріч із тобою
+at the end of maze.	в кінці лабіринту.
+making you go	що змусив тебе
+through the maze.	пройти лабіринт.
+I saw your resume just now. You're well known as a Thief with guts. Rarely do we receive potential Assassins of your stature.	Я щойно бачив твоє резюме. Ти відомий як злодій із відвагою. Рідко до нас приходять кандидати у асасини твого рівня.
+May I ask you some questions if you don't mind? You don't have to be nervous. Just remember: if you lie, I will kill you.	Можна поставити тобі кілька питань, якщо не заперечуєш? Нервувати не треба. Просто пам'ятай: якщо збрешеш — я тебе вб'ю.
+First off, what do you think is the priority of an Assassin?	По-перше, що, на твою думку, головне для Assassin?
+More power.	Більше сили.
+An Assassin's pride.	Гордість Assassin.
+Endless practice.	Нескінченні тренування.
+More power...	Більше сили...
+Yes, you may think	Так, ти можеш вважати,
+of Assassins as much	що Assassin набагато
+stronger than Thieves.	сильніші за злодіїв.
+However, for what reason do you wish for more power? To show off? Personal revenge? For what purpose will you use this power?	Але навіщо тобі більше сили? Щоб похизуватися? Для особистої помсти? На що ти використаєш цю силу?
+to be stronger	стати сильнішим,
+than you are now?	ніж ти зараз?
+Revenge...!	Помста...!
+Money~	Гроші~
+I want to travel.	Я хочу подорожувати.
+Revenge...?	Помста...?
+Yes, I understand. All of us hold grudges against someone else eventually.	Так, розумію. Зрештою кожен із нас має на когось образу.
+However, keep in mind that we are not allowed to be emotionally attached. Carry out your duties without question. That is our way.	Але пам'ятай, що нам не дозволено емоційно прив'язуватися. Виконуй обов'язки без питань. Такий наш шлях.
+Being an Assassin means	Бути Assassin означає
+to abandon the ego.	відмовитися від его.
+Financial reasons...? I won't deny that we all need money to live. But being Assassin means living for a higher purpose.	Фінансові причини...? Не заперечуватиму, що всім нам потрібні гроші, щоб жити. Але бути Assassin означає жити заради вищої мети.
+to abandon such worldly	відмовитися від таких мирських
+attachments...	прив'язаностей...
+Good idea. Traveling around the world will allow you to broaden your experiences.	Гарна ідея. Подорожі світом дадуть тобі змогу розширити досвід.
+Most of us tend to avoid gathering into groups though, but I'm sure you already caught that, yes?	Щоправда, більшість із нас уникає збиратися в групи, але ти, певно, вже це помітив, так?
+In a way, being an Assassin is to live life in loneliness...	У певному сенсі бути Assassin — це жити в самотності...
+An Assassin's pride...	Гордість Assassin...
+Did other Assassins tell you that...?	Це тобі сказали інші Assassin...?
+Pride is certainly important, but pride is worth nothing if you do not have any ability.	Гордість, звісно, важлива, але без уміння вона нічого не варта.
+Most of the Assassins you've met before me are brethren that have shared many difficult times together.	Більшість Assassin, яких ти зустрів до мене, — побратими, що разом пережили чимало важких часів.
+I can understand why their pride and dignity would be so important to them. Now, for what reason do you wish to become an Assassin?	Я розумію, чому гордість і гідність для них такі важливі. А навіщо ти хочеш стати Assassin?
+I like the solitude.	Мені подобається самотність.
+Making money being an Assassin.	Заробляти гроші як Assassin.
+They just look interesting.	Вони просто цікаво виглядають.
+You got the point...	Ти вхопив суть...
+We are lonely. We will always be alone, even amongst each other...	Ми самотні. Ми завжди будемо самі, навіть серед своїх...
+In a way, being	У певному сенсі
+an Assassin equals	бути Assassin —
+nothing, I would say.	це ніщо, я б сказав.
+But, as I told you before, we have comrades. I recommend having at least one comrade to back up you when you're on a mission.	Але, як я вже казав, у нас є товариші. Раджу мати принаймні одного товариша, який прикриє тебе на завданні.
+Well, I can't deny it, we do need money to make a living. But don't you think we should pursue something even more important than money?	Що ж, не заперечую, гроші нам потрібні, щоб жити. Але хіба не варто прагнути чогось важливішого за гроші?
+Style and appearance is only superficial. It is sad that many people think this way...	Стиль і зовнішність — лише поверховість. Сумно, що багато людей так думає...
+Such disgraceful Assassins that have lost their true focus are dealt with in our own manner...	З такими ганебними Assassin, що втратили справжню мету, ми розбираємося по-своєму...
+Assassins don't toy around. We are not into a style or trend, and we never will be.	Assassin не граються. Ми не женемося за стилем чи модою і ніколи не будемо.
+Endless Practice...	Нескінченні тренування...
+I think you have what it takes. Is there a reason you want to be an Assassin?	Гадаю, ти маєш те, що потрібно. Чому ти хочеш стати Assassin?
+Unlike the Thief class, the Assassin job doesn't allow self-indulgence. Tell me the	На відміну від злодіїв, професія Assassin не дозволяє потурати собі. Скажи
+reason you train endlessly.	мені, чому ти без кінця тренуєшся.
+To broaden my skills.	Щоб розширити навички.
+It's a goal of mine.	Це моя мета.
+For spiritual improvement.	Для духовного вдосконалення.
+Learning skills comes naturally with the Assassin job. But don't think of skills as the best value of your training.	Навички з професією Assassin приходять самі собою. Але не вважай навички найбільшою цінністю тренувань.
+You won't be satisfied in becoming an Assassin if you think this...	Якщо думатимеш так, ставши Assassin, не будеш задоволений...
+It's a goal of yours, eh? Well, I guess you've got to have goals...	Твоя мета, га? Що ж, мабуть, мати цілі треба...
+I once knew a person who had goals. Long ago, I met someone on assignment who wanted to keep from getting killed before becoming a level 54 knight.	Я колись знав людину, що мала цілі. Давно, на завданні, я зустрів когось, хто хотів не загинути, поки не стане лицарем 54 рівня.
+It's to bad I had to kill him before he was level 52... ^666666*Sigh*^000000 Oh well.	Шкода, що довелося вбити його, коли він був 52 рівня... ^666666*Зітхає*^000000 Ну, буває.
+I'm a bit worried about you. I hope you realize that once you become an Assassin, there's no turning back...	Я трохи за тебе хвилююся. Сподіваюся, ти розумієш, що ставши Assassin, назад дороги немає...
+Good idea...	Гарна ідея...
+That is a good way to improve yourself. I've seen many people who know how to be strong physically but not in their mental state.	Це добрий спосіб удосконалюватися. Я бачив багато людей, які вміють бути сильними фізично, але не духом.
+I hope you're not a hypocrite. Spiritual discipline is the best way for you to survive.	Сподіваюся, ти не лицемір. Духовна дисципліна — найкращий спосіб вижити.
+Sadly, there are some nit-wits who are eager to be Assassins even though they don't know anything...	На жаль, є бовдури, які прагнуть стати Assassin, нічого не знаючи...
+They cause problems and bring us disgrace. Their activities often result in horrible situations.	Вони створюють проблеми й ганьблять нас. Їхні дії часто призводять до жахливих ситуацій.
+Be careful lest you become one of them once you become an Assassin. The responsibility rests solely on your shoulders...	Стережися, щоб не стати одним із них, коли станеш Assassin. Відповідальність лежить лише на твоїх плечах...
+So if you could become an Assassin right now, what is the first thing you would do?	Тож якби ти міг стати Assassin просто зараз, що б ти зробив насамперед?
+I would go hunt right away.	Одразу пішов би полювати.
+There are people waiting for me.	Мене чекають люди.
+Check how I can help as an Assassin.	Подивився б, чим можу допомогти як Assassin.
+Hunt...	Полювати...
+Is that all...?	І це все...?
+I would level up fast.	Швидко підвищив би рівень.
+I want to explore my Assassin skills.	Хочу дослідити навички Assassin.
+I will go where I couldn't go as a Thief.	Піду туди, куди не міг піти злодієм.
+Don't act recklessly...	Не дій безрозсудно...
+Being an Assassin never makes you a different person. And don't rely on chance.	Ставши Assassin, ти не станеш іншою людиною. І не покладайся на випадок.
+It is good for one to examine oneself. I can understand that you will be excited by the great change in your ability.	Добре придивлятися до себе. Я розумію, що тебе захоплюватиме велика зміна твоїх здібностей.
+In the meantime, I hope you won't forget the Assassin mentality.	А тим часом, сподіваюся, ти не забудеш мислення Assassin.
+Very well...	Добре...
+Exploring places you've never seen before. But know that being an Assassin never makes you a different person.	Досліджувати місця, яких ти ще не бачив. Але знай, що ставши Assassin, ти не станеш іншою людиною.
+Don't force yourself too much.	Не силуй себе надто.
+Take your time and travel wisely.	Не поспішай і подорожуй розважливо.
+Who is waiting	А хто на тебе
+for you, might I ask?	чекає, можна спитати?
+My Guildsmen.	Члени моєї гільдії.
+My lover.	Кохана людина.
+Appreciate them for caring about you, even when you're alone.	Цінуй їх за те, що вони дбають про тебе, навіть коли ти сам.
+Great...	Чудово...
+Comrades for whom you would die for...	Товариші, за яких ти готовий померти...
+As an Assassin, find a job that you can do for them without them knowing..	Як Assassin, знайди справу, яку зможеш робити для них, щоб вони не знали..
+Haha, the needs of the body are sometimes hard to ignore. It's best to accept that part of human nature.	Ха-ха, потреби тіла часом важко ігнорувати. Краще прийняти цю частину людської природи.
+But you must never reveal to her the Assassin side of your life. No matter what it takes.	Але ти ніколи не маєш відкривати їй свій бік Assassin. Хоч чого б це коштувало.
+But you must never reveal to him the Assassin side of your life, no matter what it takes.	Але ти ніколи не маєш відкривати йому свій бік Assassin, хоч чого б це коштувало.
+Love your beloved forever, even if you can't openly express it. Sometimes, life doesn't allow you to find true love more than once.	Кохай свою кохану людину вічно, навіть якщо не можеш відкрито це показати. Часом життя не дає знайти справжнє кохання більше одного разу.
+That's most admirable. Is there anything that you would like to ask me about?	Це гідно найбільшого захоплення. Хочеш щось у мене спитати?
+Places where Assassins can level up...	Місця, де Assassin можуть качатися...
+Main goals as an Assassin.	Головні цілі Assassin.
+Financial consulting.	Фінансові консультації.
+It all depends on your mind. Any place could be the best to level up according to your mind state.	Усе залежить від твого розуму. Будь-яке місце може бути найкращим для прокачки залежно від стану твого розуму.
+You must know how to	Ти маєш уміти
+survive in any situation.	виживати в будь-якій ситуації.
+There are many Assassins out there. Look to them as your trainers, and ask for their opinions.	Assassin є багато. Дивися на них як на наставників і питай їхньої думки.
+I hope you will become an excellent Assassin. And when you reach a certain level, you must guide newbies as your trainers have.	Сподіваюся, ти станеш чудовим Assassin. А коли досягнеш певного рівня, мусиш вести новачків, як вели тебе твої наставники.
+Oh my lord...	О Господи...
+Are you planning to become an Assassin in order to make money?	Ти збираєшся стати Assassin, щоб заробляти гроші?
+People of that nature are unwelcome. If such is your goal, you may wish to reconsider your job...	Таким людям тут не раді. Якщо твоя мета така, можливо, тобі варто переглянути вибір професії...
+It was nice to meet you. You reminded me of the good ol' days.	Радий був зустрітися. Ти нагадав мені старі добрі часи.
+one second...	секунду...
+They will	Вони скоро
+be here soon.	будуть тут.
+I am here.	Я тут.
+Ah yeah...	А, так...
+is decent.	— пристойний.
+The Anonymous One	Безіменний
+supports you. How	підтримує тебе. А
+about you, Huey?	ти, Г'юї?
+A rarity.	Рідкість.
+You can tell	Це видно
+by the job level.	з рівня професії.
+I agree with	Я згоден із
+the Anonymous One.	Безіменним.
+If it's alright with you, I'd like to get back to my job.	Якщо можна, я повернуся до роботи.
+That is all, Huey.	Це все, Г'юї.
+'Beholder,' what	«Споглядачу», яка
+is your opinion?	твоя думка?
+[Beholder]	[Споглядач]
+Well, I don't like the course score. But, somehow the whole test was passed. I'm okay with this person.	Що ж, мені не подобається бал за курс. Але так чи інакше тест загалом пройдено. Я не проти цієї людини.
+Even though you're driven by personal revenge, I hope it will go away as you train...	Хоч тобою й рухає особиста помста, сподіваюся, з тренуваннями вона мине...
+Even though your main concern for now is being a rich, I'm sure you'll pursue something even greater...	Хоч зараз тебе найбільше турбує багатство, певен, ти прагнутимеш чогось більшого...
+Eager to travel all around the world, I hope your real identity is found in your journeys...	Прагнучи об'їхати весь світ, сподіваюся, ти знайдеш себе справжнього в мандрах...
+You seem to know a lot about Assassins. I don't think frustration from being alone will be difficult for you...	Схоже, ти багато знаєш про Assassin. Не думаю, що самотність тебе гнітитиме...
+You have an idiocy about money, but I believe that you should be able to overcome it.	У тебе дурість щодо грошей, але вірю, що ти зможеш її подолати.
+Although I do not trust you for now, I will give you a chance...	Хоч поки що я тобі не довіряю, я дам тобі шанс...
+Even though you're enamored with Assassins superficially, I believe you will realize the real value of the Assassin job sooner or later.	Хоч ти й захоплений Assassin поверхово, вірю, рано чи пізно ти зрозумієш справжню цінність цієї професії.
+One of the rare people who seeks better skills, I hope you will realize the importance of spiritual discipline sooner or later.	Ти один із небагатьох, хто прагне кращих навичок; сподіваюся, рано чи пізно ти усвідомиш важливість духовної дисципліни.
+Sooner or later, you will find a new goal to which you can devote yourself...	Рано чи пізно ти знайдеш нову мету, якій зможеш себе присвятити...
+I know some people care only about their physical training, but	Я знаю, деяких людей цікавить лише фізичне тренування, але
+I believe you stand out amongst them...	вірю, що ти серед них виділяєшся...
+Well, I've said too much. Please choose a weapon as a present.	Що ж, я забагато сказав. Будь ласка, обери зброю в подарунок.
+You can choose a Jur, Katar, Main Gauche, or a Gladius. As a master, I love them all.	Можна обрати Jur, Katar, Main Gauche або Gladius. Як майстер, я люблю їх усі.
+A Jur...	Jur...
+Good choice. There you are. I hope it will serve you well.	Гарний вибір. Ось. Сподіваюся, він тобі добре служитиме.
+A Katar...	Katar...
+Although it's used,	Хоч він і вживаний,
+I know it will	я знаю, він тобі
+serve you well.	добре служитиме.
+I see. You want to use both hands. Here, take your Main Gauche.	Ясно. Хочеш орудувати обома руками. Ось, бери свій Main Gauche.
+A Gladius...	Gladius...
+It used to rule over the Assassin weapon market. Please take care of my gladius.	Колись він панував на ринку зброї асасинів. Будь ласка, бережи мій гладіус.
+Well, I talked too much.	Що ж, я забагато наговорив.
+Please take this first.	Будь ласка, спершу візьми це.
+Well, I am giving you a token. Please return to the Assassin expert, the Ferocious-Looking Huey, at the entrance.	Що ж, даю тобі знак. Будь ласка, повертайся до знавця асасинів, Г'юї Грізного вигляду, біля входу.
+Upon receiving this token, Huey will promote you to an Assassin.	Отримавши цей знак, Г'юї зробить тебе Assassin.
+Okay, all of you may go back to your positions. I will send you to the entrance as well. Let's move...	Гаразд, усі можете повертатися на свої місця. Я теж відправлю тебе до входу. Рушаймо...
+How come you're in here...?	Як ти сюди потрапив...?
+You already finished your test. Why don't you go try to get the ^006699Necklace of Oblivion^000000 so you can change your job?	Ти вже закінчив тест. Може, спробуєш здобути ^006699Necklace of Oblivion^000000, щоб змінити професію?
+What the hell? You pressed 'Cancel' during the process. Do you want to change your job or what?	Якого біса? Ти натиснув «Скасувати» посеред процесу. Ти хочеш змінити професію чи ні?
+Ok, let's start again. If you don't listen this time, you won't leave this room alive. You got me?	Гаразд, почнімо знову. Якщо цього разу не слухатимеш, живим із цієї кімнати не вийдеш. Зрозумів?
+Umm? How come your in here?	Гм? Як ти сюди потрапив?
+You already finished your test, go give your ^006699Necklace of Oblivion^000000 to the Ferocious-looking guy so you can change your job!	Ти вже закінчив тест, іди віддай ^006699Necklace of Oblivion^000000 хлопцеві грізного вигляду, щоб змінити професію!
+[Assistent Gayle Maroubitz]	[Помічник Ґейл Марубіц]
+Sorry, but I'm not in charge of job changes. Go to the Guildmaster, as he has told you.	Вибач, але я не займаюся зміною професій. Іди до гільдмайстра, як він тобі й казав.
+Now, that place is blocked. You might want to check the other side.	Там прохід закрито. Може, перевір інший бік.
+You're getting warmer. You're almost there. Just, turn around a little bit.	Теплішає. Ти майже на місці. Просто трохи розвернися.
+Now, that place	Там прохід
+is blocked.	закрито.
+You're heading for my assistant. Do you still need to talk to him?	Ти йдеш до мого помічника. Тобі ще треба з ним поговорити?
+Well done...	Молодець...
+I can feel your steps near me.	Я відчуваю твої кроки поруч.
+Hm? Not bad. You're almost here.	Гм? Непогано. Ти майже тут.
+I don't think you're going the right way.	Не думаю, що ти йдеш правильно.
+No sense of direction, eh?	Не орієнтуєшся, га?
+[Altiregen]	[Альтіреген]
+Hey hey. I don't have time for chit-chat, I'm a pretty busy guy. There's all these Merchants working hard to become Blacksmiths.	Гей-гей. Мені ніколи балакати, я досить зайнятий. Тут стільки торговців старанно працюють, щоб стати Blacksmith.
+Wait a minute, I think I've met you before.	Хвилинку, здається, я тебе вже десь бачив.
+Ummm.....	Е-е-е.....
+Are you the one who broke my weapon and ran away? Or are you the one who tortured me so that I'd forge a weapon for you? Why can't I remember?	Ти той, хто зламав мою зброю й утік? Чи той, хто катував мене, щоб я викував тобі зброю? Чому я не можу згадати?
+I can't remember who you are for the life of me. Is this deja vu?	Хоч убий, не пам'ятаю, хто ти. Це дежавю?
+Argh!! This is really bugging me! But still, I can sense that there's something special about you. Oh well, whatever. Have a good day~	А-а!! Це страшенно муляє! Та все ж я відчуваю, що в тобі є щось особливе. Ну, байдуже. Гарного дня~
+We are Workers of Steel,	Ми — Робітники Сталі,
+the Blacksmith Guild.	Гільдія ковалів.
+We pour the fervor	Ми вкладаємо запал
+and passion of our souls into	і пристрасть душі в
+our craft. Our skills of melting metal into new weapons	наше ремесло. Наше вміння переплавляти метал на нову зброю
+and tools is truly a form of art!	й знаряддя — справжнє мистецтво!
+what a very	яка ж
+pretty lady!	гарна пані!
+Are you interested in	Цікавишся тим, щоб
+becoming a Blacksmith?	стати Blacksmith?
+First, you must become a Merchant before you can become a Blacksmith. Go to the city of Alberta to learn the Merchant trade.	Спершу треба стати торговцем, а вже тоді Blacksmith. Іди в місто Alberta, щоб навчитися торгівлі.
+Oh, are you interested in having a weapon forged? I'm sorry to disappoint you, but I actually have a lot of business to attend to.	О, хочеш викувати зброю? Шкода тебе розчаровувати, але в мене багато справ.
+There's not much we can offer you here. And you can't really help out around here unless you know how to make stuff...	Нам тут небагато чого тобі запропонувати. Та й допомогти тут не зможеш, якщо не вмієш нічого робити...
+Oh? What's a magic user doing here? I'm surprised. Usually this kind of rough work is beneath you intellectual types.	О? Що тут робить маг? Дивно. Зазвичай така груба робота — нижче гідності вас, інтелектуалів.
+Oh! Am I correct in assuming you're a member of the Clergy? Would you please bless me before you leave!	О! Я правильно розумію, що ви священнослужитель? Благословіть мене, будь ласка, перш ніж підете!
+But there really isn't anything for you to steal here. Well, there are the Daggers we keep in the back, but...	Але красти тут, правду кажучи, нічого. Ну, є кинджали, які ми тримаємо в задній кімнаті, але...
+So how's the pharmacy business going on recently?	То як останнім часом аптекарська справа?
+Well, my forging business does not seem to grow any longer.	Що ж, моя кувальна справа, схоже, більше не зростає.
+Oh! Long time no see.	О! Давно не бачилися.
+Have you come to purchase supplies from Christopher? These days I'm stuck behind this desk. My body's itching to strike the ol' anvil.	Прийшов купити припасів у Крістофера? Останнім часом я застряг за цим столом. Руки так і сверблять ударити по старому ковадлу.
+You can't change to the Blacksmith Job Class without first using all your skill points. Please come back after wisely using your skill points.	Не можна стати Blacksmith, не витративши всіх очок навичок. Повертайся, коли розумно їх витратиш.
+Why don't you stop struggling	Чому б тобі не перестати мучитися,
+to make zeny as a Merchant and	заробляючи zeny як торговець, і
+join the elite Blacksmith class?	не приєднатися до елітних Blacksmith?
+If you're interested, fill out this application with your name	Якщо цікаво, заповни цю заяву: ім'я
+and Job Level.	й рівень професії.
+Fill out Application.	Заповнити заяву.
+What are the requirements?	Які вимоги?
+Um, I need to think about it.	Е-е, мені треба подумати.
+Looks like you	Схоже, ти
+meet the Job Level	відповідаєш вимозі
+Requirement.	до рівня професії.
+You see, we don't accept just anybody into our guild. First, we only accept experienced Merchants with a true desire to become great Blacksmiths. Let's see...	Розумієш, ми не беремо до гільдії будь-кого. По-перше, ми приймаємо лише досвідчених торговців зі щирим бажанням стати великими Blacksmith. Подивімося...
+^3355FF*Shuffling of papers*^000000	^3355FF*Шелест паперів*^000000
+One of our Blacksmiths in Einbech, ^8E6B23Geschupenschte^000000 has sent us word that he's short on help. Your first test of character will be to help him out.	Один із наших ковалів в Einbech, ^8E6B23Ґешупеншт^000000, повідомив, що йому бракує рук. Твоє перше випробування характеру — допомогти йому.
+Be careful	Будь обережний
+and good luck!	і удачі!
+Hmmm, it seems that you lack experience as a Merchant. We require that you are at least Job Level 40, you see.	Гм, схоже, тобі бракує досвіду торговця. Ми вимагаємо щонайменше 40 рівня професії, розумієш.
+I feel bad turning you away after you've come so far, but rules are rules. Sorry to disappoint you, but we'll welcome you back once you're ready.	Мені шкода відсилати тебе після такої дороги, але правила є правила. Вибач, що розчарував, але ми радо приймемо тебе, коли будеш готовий.
+You want to know our requirements? First, you need to have Job Level 40 or higher as a Merchant. Second, you need to pass a test that will be given by the Blacksmith Guild.	Хочеш знати наші вимоги? По-перше, треба мати 40 рівень професії торговця або вище. По-друге, треба скласти тест, який дасть Гільдія ковалів.
+The test may consist of difficult tasks, but it's definitely not impossible. You will need to deliver certain items to different areas around the world	Тест може складатися зі складних завдань, але він точно здійсненний. Треба буде доставити певні предмети в різні куточки світу,
+to complete the test.	щоб скласти тест.
+to see you again.	побачити тебе знову.
+You haven't left yet?	Ти ще не пішов?
+Go to Alberta and find ^8E6B23Geschupenschte^000000. Finish helping him out, and when you're done, come back to me.	Іди в Alberta й знайди ^8E6B23Ґешупеншта^000000. Допоможи йому, а коли закінчиш, повертайся до мене.
+Was the work you did for ^8E6B23Geschupenschte^000000 to your liking? He's known for being pretty exacting...	Сподобалася робота для ^8E6B23Ґешупеншта^000000? Він відомий своєю вимогливістю...
+Great job!!	Чудова робота!!
+You have passed	Ти склав
+the first test...	перший тест...
+Hm? You look surprised.	Гм? Ти здивований.
+I guess you didn't know that there's more than one test. 	Мабуть, ти не знав, що тестів більше ніж один.
+Haha, but don't worry, you are not going to travel that far.	Ха-ха, але не хвилюйся, далеко мандрувати не доведеться.
+Please go talk to the guildsman inside the building for more details about your next test.	Будь ласка, поговори з членом гільдії в будівлі, щоб дізнатися подробиці наступного тесту.
+I want to change my job quickly! But...oh well.	Я хочу швидше змінити професію! Але... ну що ж.
+Grrr! Enough is enough!	Гр-р! Досить!
