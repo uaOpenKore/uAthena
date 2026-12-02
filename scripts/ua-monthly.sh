@@ -15,38 +15,27 @@ systemctl stop uAthena.target
 for i in $(seq 1 90); do systemctl is-active --quiet $GAME || break; sleep 2; done
 if systemctl is-active --quiet $GAME; then echo "uAthena did not stop - aborting"; exit 1; fi
 
-# 2. The databases are wherever the game's conf says (on prod another server, 51.77.43.93): a plain "mysql" here
-#    talks to the local socket, found nothing and the backup "failed" - the 2026-12-01 run stopped there and
-#    restarted the game without a reboot. Host / port / user / password come from conf/inter_athena.conf and
-#    conf/import/inter_conf.txt (the import wins), main DB from char_server_*, log DB from log_db_*.
-UA="${UA_DIR:-$(cd "$(dirname "$0")/.." && pwd)}"   # the game dir (scripts/..); UA_DIR=... to override
-[ -f "$UA/conf/inter_athena.conf" ] || UA=/opt/uathena/bin
-conf_val() {  # conf_val <key> -> last value of "<key>: value" in the inter conf + its import
-	local v=""
-	for f in "$UA/conf/inter_athena.conf" "$UA/conf/import/inter_conf.txt"; do
-		[ -f "$f" ] || continue
-		grep -q "^[[:space:]]*$1:" "$f" || continue   # a key present in the import wins, even when empty
-		v=$(sed -n "s/^[[:space:]]*$1:[[:space:]]*//p" "$f" | sed 's/[[:space:]]*$//' | tail -n 1)
-	done
-	printf '%s' "$v"
-}
-make_cnf() {  # make_cnf <file> <host> <port> <user> <password>: client options, readable by root only
-	umask 077
-	printf '[client]\nhost=%s\nport=%s\nuser=%s\n' "$2" "$3" "$4" > "$1"
-	[ -n "$5" ] && printf 'password="%s"\n' "$5" >> "$1"
-	return 0
-}
-CNF_MAIN=$(mktemp); CNF_LOG=$(mktemp)
-trap 'rm -f "$CNF_MAIN" "$CNF_LOG"' EXIT
-DB_MAIN=$(conf_val char_server_db); DB_LOG=$(conf_val log_db)
-make_cnf "$CNF_MAIN" "$(conf_val char_server_ip)" "$(conf_val char_server_port)" "$(conf_val char_server_id)" "$(conf_val char_server_pw)"
-make_cnf "$CNF_LOG" "$(conf_val log_db_ip)" "$(conf_val log_db_port)" "$(conf_val log_db_id)" "$(conf_val log_db_pw)"
-echo "databases: $DB_MAIN on $(conf_val char_server_ip), $DB_LOG on $(conf_val log_db_ip)"
+# 2. The databases. Prod's MariaDB is another server: a plain "mysql" here talked to the local socket / root and
+#    failed ("Access denied for user 'root'@'51.77.43.93'"), so the 2026-12-01 and 12-02 runs gave up before the
+#    reboot. Edit these to the game's DB account (S. 2026-12-02); DB_LOG is skipped when it doesn't exist.
+DB_HOST=51.77.43.93
+DB_PORT=13306
+DB_USER=ragnarok
+DB_PASS=ragnarok
+DB_MAIN=ragnarok
+DB_LOG=log
+CNF=$(mktemp)   # the client options in a root-only file: no password on the command line
+trap 'rm -f "$CNF"' EXIT
+chmod 600 "$CNF"
+printf '[client]\nhost=%s\nport=%s\nuser=%s\n' "$DB_HOST" "$DB_PORT" "$DB_USER" > "$CNF"
+[ -n "$DB_PASS" ] && printf 'password="%s"\n' "$DB_PASS" >> "$CNF"
+CNF_MAIN=$CNF; CNF_LOG=$CNF
+if ! mysql --defaults-file="$CNF" -N -e "SHOW DATABASES" | grep -qx "$DB_LOG"; then DB_LOG=""; fi
+echo "databases: $DB_MAIN${DB_LOG:+ and $DB_LOG} on $DB_HOST:$DB_PORT"
 
 #    Backup of both databases, checked before anything is deleted: mysqldump writes "-- Dump completed" as its
-#    last line only when the whole dump went through. Kept in /root/backup, the last 6.
-BK=/root/backup
-mkdir -p "$BK"
+#    last line only when the whole dump went through. Kept in /root, the last 6.
+BK=/root
 dump() {  # dump <cnf> <db> <file>
 	mysqldump --defaults-file="$1" --single-transaction --routines --triggers --databases "$2" | gzip > "$3" \
 		&& zcat "$3" | tail -n 1 | grep -q '^-- Dump completed'
