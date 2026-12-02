@@ -1,0 +1,8 @@
+prontera,152,150,4	script	LangTest	124,{
+	mes "[LangTest]";
+	mes "Hello, traveller.";
+	mes "Not in the dictionary.";
+	next;
+	select("Yes, please.:No thanks.");
+	close;
+}
