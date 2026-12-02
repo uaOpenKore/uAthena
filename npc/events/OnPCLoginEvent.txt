@@ -7,6 +7,7 @@ OnPCLoginEvent:
 	atcommand "@showzeny";
 	atcommand "/noctrl";
 	charcommand "/nc";
+	callfunc "F_PlatRestore"; // platinum (quest) skills lost by a skill reset come back (npc/custom/platinum_keep.txt)
 	doevent "LangFirstLogin::OnLangFirst"; // [lang] the first-login language question (npc/custom/plague/sorceress.txt)
 
 	goto L_FixAppearance;
