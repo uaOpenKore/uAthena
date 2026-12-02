@@ -1,0 +1,7 @@
+//===== uAthena: the way out of t_garden (Garden of Time is off, see npc/scripts_athena.conf) =====
+t_garden,111,36,2	script	Dimensional Barrier#got2	GATE_SKYBLUE,2,2,{
+	// Fallthrough
+OnTouch:
+	warp "xmas_fild01",150,240;
+	end;
+}
