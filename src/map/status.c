@@ -2062,7 +2062,9 @@ int status_calc_pc(struct map_session_data* sd,int first)
 			//Card script execution.
 			if(itemdb_isspecial(sd->status.inventory[index].card[0]))
 				continue;
-			for(j=0;j<sd->inventory_data[index]->slot;j++){	
+			// All MAX_SLOTS, not just the item's own slots: enchant NPCs put stones into the card slots
+			// above them (as rAthena does); forged/created items and pet eggs were skipped above.
+			for(j=0;j<MAX_SLOTS;j++){
 				current_equip_card_id= c= sd->status.inventory[index].card[j];
 				if(!c)
 					continue;

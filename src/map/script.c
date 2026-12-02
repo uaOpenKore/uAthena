@@ -10734,13 +10734,16 @@ BUILDIN_FUNC(getequipcardcnt)
 		script_pushint(st,0);
 		return 0;
 	}
-	do{
+	// Real cards sit in the item's own slots; an enchant stone above them is not a card here.
+	if(sd->inventory_data[i] && sd->inventory_data[i]->slot < c)
+		c = sd->inventory_data[i]->slot;
+	for( ; c > 0; c--){
 		if(sd->status.inventory[i].card[c-1] &&
 			itemdb_type(sd->status.inventory[i].card[c-1]) == IT_CARD){	// [Celest]
 			script_pushint(st,(c));
 			return 0;
 		}
-	}while(c--);
+	}
 	script_pushint(st,0);
 	return 0;
 }
@@ -10765,8 +10768,11 @@ BUILDIN_FUNC(successremovecards)
 	i=pc_checkequip(sd,equip[num-1]);
 	if(itemdb_isspecial(sd->status.inventory[i].card[0]))
 		return 0;
+	// Only the item's own slots hold removable cards: enchant stones above them stay on the item.
+	if(sd->inventory_data[i] && sd->inventory_data[i]->slot < c)
+		c = sd->inventory_data[i]->slot;
 
-	do{
+	for( ; c > 0; c--){
 		if(sd->status.inventory[i].card[c-1] &&
 			itemdb_type(sd->status.inventory[i].card[c-1]) == IT_CARD){	// [Celest]
 
@@ -10786,7 +10792,7 @@ BUILDIN_FUNC(successremovecards)
 				map_addflooritem(&item_tmp,1,sd->bl.m,sd->bl.x,sd->bl.y,NULL,NULL,NULL,0);
 			}
 		}
-	}while(c--);
+	}
 
 	if(cardflag == 1){	// J[hACe
 		flag=0;
@@ -10798,8 +10804,8 @@ BUILDIN_FUNC(successremovecards)
 		if(log_config.enable_logs&0x40)
 			log_pick_pc(sd, "N", sd->status.inventory[i].nameid, -1, &sd->status.inventory[i]);
 
-		for (j = 0; j < MAX_SLOTS; j++)
-			item_tmp.card[j]=0;
+		for (j = 0; j < MAX_SLOTS; j++)	// keep the enchant stones above the item's own slots
+			item_tmp.card[j] = (sd->inventory_data[i] && j >= sd->inventory_data[i]->slot) ? sd->status.inventory[i].card[j] : 0;
 		pc_delitem(sd,i,1,0);
 
 		//Logs items, got from (N)PC scripts [Lupus]
@@ -10837,8 +10843,11 @@ BUILDIN_FUNC(failedremovecards)
 	i=pc_checkequip(sd,equip[num-1]);
 	if(itemdb_isspecial(sd->status.inventory[i].card[0]))
 		return 0;
+	// Only the item's own slots hold removable cards: enchant stones above them stay on the item.
+	if(sd->inventory_data[i] && sd->inventory_data[i]->slot < c)
+		c = sd->inventory_data[i]->slot;
 
-	do{
+	for( ; c > 0; c--){
 		if(sd->status.inventory[i].card[c-1] &&
 			itemdb_type(sd->status.inventory[i].card[c-1]) == IT_CARD){	// [Celest]
 
@@ -10861,7 +10870,7 @@ BUILDIN_FUNC(failedremovecards)
 				}
 			}
 		}
-	}while(c--);
+	}
 
 	if(cardflag == 1){
 
@@ -10884,8 +10893,8 @@ BUILDIN_FUNC(failedremovecards)
 			if(log_config.enable_logs&0x40)
 				log_pick_pc(sd, "N", sd->status.inventory[i].nameid, -1, &sd->status.inventory[i]);
 
-			for (j = 0; j < MAX_SLOTS; j++)
-				item_tmp.card[j]=0;
+			for (j = 0; j < MAX_SLOTS; j++)	// keep the enchant stones above the item's own slots
+				item_tmp.card[j] = (sd->inventory_data[i] && j >= sd->inventory_data[i]->slot) ? sd->status.inventory[i].card[j] : 0;
 			pc_delitem(sd,i,1,0);
 
 			//Logs items, got from (N)PC scripts [Lupus]
