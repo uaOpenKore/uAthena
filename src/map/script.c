@@ -3668,6 +3668,146 @@ static const struct { const char* code; bool cp1251; } lang_info[] = {
 #define LANG_RU 3
 static struct dbt* lang_db[LANG_COUNT];	// [l] the dictionary of language l (none for English)
 static int lang_entries[LANG_COUNT];
+// [lang] The server's own chat lines are often printf output ("Base Level: 5 ..."): a dictionary entry whose English
+// text has printf specifiers is also a template, matched against such a line, its values put into the translation
+// in the same order. The pointers are the dictionary's own strings.
+struct lang_tmpl { const char* en; const char* tr; };
+static struct lang_tmpl* lang_tmpl[LANG_COUNT];
+static int lang_ntmpl[LANG_COUNT], lang_maxtmpl[LANG_COUNT];
+#define LANG_TMPL_ARGS 16
+
+/// Parses the printf specifier at f ('%' not followed by '%'): returns its conversion character and sets *end past
+/// it, or returns 0 if it is not one.
+static char lang_spec(const char* f, const char** end)
+{
+	f++;
+	while( *f && strchr("-+ #0", *f) ) f++;
+	while( ISDIGIT(*f) ) f++;
+	if( *f == '.' ) { f++; while( ISDIGIT(*f) ) f++; }
+	while( *f && strchr("hlLqjzt", *f) ) f++;
+	if( *f == '\0' || !strchr("diuoxXcsfFeEgGp", *f) )
+		return 0;
+	*end = f + 1;
+	return *f;
+}
+
+/// Is en a template: only valid specifiers, at least one, and at least 3 letters of its own?
+static bool lang_is_template(const char* en)
+{
+	int specs = 0, letters = 0;
+	const char *f = en, *e;
+	while( *f )
+	{
+		if( *f == '%' )
+		{
+			if( f[1] == '%' ) { f += 2; continue; }
+			if( !lang_spec(f, &e) )
+				return false;
+			specs++;
+			f = e;
+			continue;
+		}
+		if( ISALPHA(*f) || (unsigned char)*f >= 0x80 ) letters++;
+		f++;
+	}
+	return specs > 0 && letters >= 3;
+}
+
+/// Matches text t against the template f from argument n on; records each argument's start and length.
+static bool lang_match(const char* f, const char* t, const char** as, int* al, int n, int* nargs)
+{
+	while( *f )
+	{
+		const char *e, *s = t;
+		char c;
+		if( *f != '%' )
+		{
+			if( *f != *t ) return false;
+			f++; t++;
+			continue;
+		}
+		if( f[1] == '%' )
+		{
+			if( *t != '%' ) return false;
+			f += 2; t++;
+			continue;
+		}
+		if( n >= LANG_TMPL_ARGS || (c = lang_spec(f, &e)) == 0 )
+			return false;
+		if( c == 's' )
+		{	// any text: the shortest that lets the rest match
+			size_t len, max = strlen(t);
+			for( len = 0; len <= max; len++ )
+			{
+				as[n] = t; al[n] = (int)len;
+				if( lang_match(e, t + len, as, al, n + 1, nargs) )
+					return true;
+			}
+			return false;
+		}
+		while( *t == ' ' ) t++;	// width padding
+		if( c == 'c' )
+		{
+			if( *t == '\0' ) return false;
+			t++;
+		}
+		else if( c == 'x' || c == 'X' || c == 'p' )
+		{
+			if( t[0] == '0' && (t[1] == 'x' || t[1] == 'X') ) t += 2;
+			if( !ISXDIGIT(*t) ) return false;
+			while( ISXDIGIT(*t) ) t++;
+		}
+		else
+		{	// a number: d i u o and the floating point ones
+			if( *t == '-' || *t == '+' ) t++;
+			if( !ISDIGIT(*t) ) return false;
+			while( ISDIGIT(*t) ) t++;
+			if( strchr("fFeEgG", c) )
+			{
+				if( *t == '.' ) { t++; while( ISDIGIT(*t) ) t++; }
+				if( (*t == 'e' || *t == 'E') && (ISDIGIT(t[1]) || ((t[1] == '+' || t[1] == '-') && ISDIGIT(t[2]))) )
+				{ t += 2; while( ISDIGIT(*t) ) t++; }
+			}
+		}
+		as[n] = s; al[n] = (int)(t - s);
+		n++;
+		f = e;
+	}
+	if( *t != '\0' )
+		return false;
+	*nargs = n;
+	return true;
+}
+
+/// Writes the translation template tr with the matched arguments into out (size outlen); false if it does not fit.
+static bool lang_fill(const char* tr, const char** as, const int* al, int nargs, char* out, size_t outlen)
+{
+	size_t w = 0;
+	int k = 0;
+	const char* e;
+	while( *tr )
+	{
+		const char* piece = tr;
+		size_t len = 1;
+		if( *tr == '%' && tr[1] == '%' )
+			tr += 2;
+		else if( *tr == '%' && lang_spec(tr, &e) )
+		{
+			piece = k < nargs ? as[k] : "";
+			len = k < nargs ? (size_t)al[k] : 0;
+			k++;
+			tr = e;
+		}
+		else
+			tr++;
+		if( w + len + 1 > outlen )
+			return false;
+		memcpy(out + w, piece, len);
+		w += len;
+	}
+	out[w] = '\0';
+	return true;
+}
 
 static void lang_unescape(char* s)
 {
@@ -3705,6 +3845,7 @@ void script_lang_load(void)
 		else
 			lang_db[l]->clear(lang_db[l], lang_db_final);
 		lang_entries[l] = 0;
+		lang_ntmpl[l] = 0;	// its pointers were into the dictionary just cleared
 		snprintf(file, sizeof(file), "db/lang_%s.txt", l == LANG_UK ? "ua" : lang_info[l].code);
 		if( (fp = fopen(file, "r")) == NULL )
 			continue;
@@ -3719,7 +3860,21 @@ void script_lang_load(void)
 			lang_unescape(tab + 1);
 			if( line[0] == '\0' || tab[1] == '\0' || strdb_get(lang_db[l], line) )
 				continue;	// the first entry for a text wins
-			strdb_put(lang_db[l], aStrdup(line), aStrdup(tab + 1));
+			{
+				char *en = aStrdup(line), *tr = aStrdup(tab + 1);
+				strdb_put(lang_db[l], en, tr);
+				if( lang_is_template(en) )
+				{
+					if( lang_ntmpl[l] == lang_maxtmpl[l] )
+					{
+						lang_maxtmpl[l] = lang_maxtmpl[l] ? lang_maxtmpl[l] * 2 : 64;
+						RECREATE(lang_tmpl[l], struct lang_tmpl, lang_maxtmpl[l]);
+					}
+					lang_tmpl[l][lang_ntmpl[l]].en = en;
+					lang_tmpl[l][lang_ntmpl[l]].tr = tr;
+					lang_ntmpl[l]++;
+				}
+			}
 			n++;
 		}
 		fclose(fp);
@@ -3769,6 +3924,29 @@ const char* script_lang_text(struct map_session_data* sd, const char* text)
 		return text;
 	t = (const char*)strdb_get(lang_db[l], text);
 	return t ? t : text;
+}
+
+/// A line the server writes in the player's chat (an @command reply, help, dispbottom) in the player's language: its
+/// dictionary entry, or a template entry it matches with the values put in (into out, size outlen), or itself.
+const char* script_lang_chat(struct map_session_data* sd, const char* text, char* out, size_t outlen)
+{
+	int l = script_lang_of(sd), i;
+	const char* t;
+	if( l == LANG_EN || lang_db[l] == NULL || text == NULL || text[0] == '\0' )
+		return text;
+	if( (t = (const char*)strdb_get(lang_db[l], text)) != NULL )
+		return t;
+	for( i = 0; i < lang_ntmpl[l]; i++ )
+	{
+		const struct lang_tmpl* m = &lang_tmpl[l][i];
+		const char* as[LANG_TMPL_ARGS];
+		int al[LANG_TMPL_ARGS], nargs = 0;
+		if( m->en[0] != '%' && m->en[0] != text[0] )
+			continue;	// cheap first-character filter
+		if( lang_match(m->en, text, as, al, 0, &nargs) && lang_fill(m->tr, as, al, nargs, out, outlen) )
+			return out;
+	}
+	return text;
 }
 
 /// A select / menu option list ("a:b:c") in the player's language, option by option, into out (size outlen).

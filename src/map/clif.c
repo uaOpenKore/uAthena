@@ -5308,7 +5308,12 @@ int clif_displaymessage(const int fd, const char* mes)
 	if (fd == 0)
 		return 0;
 	else {
-		int len_mes = strlen(mes);
+		int len_mes;
+		char tr[2048];
+		// [lang] the player's language (a player's client session only)
+		if (session_isValid(fd) && session[fd]->func_parse == clif_parse && session[fd]->session_data)
+			mes = script_lang_chat((struct map_session_data*)session[fd]->session_data, mes, tr, sizeof(tr));
+		len_mes = strlen(mes);
 
 		if (len_mes > 0) { // don't send a void message (it's not displaying on the client chat). @help can send void line.
 			WFIFOHEAD(fd, 5 + len_mes);
@@ -7685,9 +7690,19 @@ void clif_parse_ReqMarriage(int fd, struct map_session_data *sd)
 int clif_disp_onlyself(struct map_session_data *sd, const char *mes, int len)
 {
 	int fd;
+	char line[2048], tr[2048];
 	nullpo_retr(0, sd);
 	fd = sd->fd;
 	if (!fd || !len) return 0; //Disconnected player.
+	if (len < (int)sizeof(line)) { // [lang] the player's language
+		const char* t;
+		memcpy(line, mes, len);
+		line[len] = '\0';
+		if ((t = script_lang_chat(sd, line, tr, sizeof(tr))) != line) {
+			mes = t;
+			len = (int)strlen(t);
+		}
+	}
 	if (len > 0xFFFF - 5) // the packet length is 16-bit
 		len = 0xFFFF - 5;
 	WFIFOHEAD(fd, len+5);

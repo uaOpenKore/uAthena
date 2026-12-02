@@ -94,6 +94,7 @@ int do_init_script(void);
 void script_lang_load(void);
 const char* script_lang_text(struct map_session_data* sd, const char* text);
 const char* script_lang_menu(struct map_session_data* sd, const char* menu, char* out, size_t outlen);
+const char* script_lang_chat(struct map_session_data* sd, const char* text, char* out, size_t outlen);
 int do_final_script(void);
 int add_str(const char *p);
 int script_reload(void);
