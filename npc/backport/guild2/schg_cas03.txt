@@ -135,11 +135,19 @@ OnClock0001:
 		setcastledata "schg_cas03",5,0;
 	}
 
-	set .@Treasure,GetCastleData("schg_cas03",2)/5+4;
+	// [treasure] the count is kept in $treasure_schg_cas03 (minus the opened ones), so a restart after 00:01 brings back the
+	// unopened chests (S. 2026-12-02: no chests after the 02:00 / 03:00 restarts)
+	set $treasure_schg_cas03,GetCastleData("schg_cas03",2)/5+4;
+L_TreasSpawn:
+	set .@Treasure,$treasure_schg_cas03;
 	if (.@Treasure) {
+		if (.@Treasure < 1) end;
 		monster "schg_cas03",189,21,"Treasure Chest",1940,1,"Manager#sch03_02::OnTreasureDied";
+		if (.@Treasure < 2) end;
 		monster "schg_cas03",190,21,"Treasure Chest",1324,1,"Manager#sch03_02::OnTreasureDied";
+		if (.@Treasure < 3) end;
 		monster "schg_cas03",191,21,"Treasure Chest",1940,1,"Manager#sch03_02::OnTreasureDied";
+		if (.@Treasure < 4) end;
 		monster "schg_cas03",192,21,"Treasure Chest",1324,1,"Manager#sch03_02::OnTreasureDied";
 		if (.@Treasure < 5) end;
 		monster "schg_cas03",193,21,"Treasure Chest",1940,1,"Manager#sch03_02::OnTreasureDied";
@@ -185,7 +193,15 @@ OnClock0001:
 	end;
 
 OnTreasureDied:
+	if ($treasure_schg_cas03 > 0) set $treasure_schg_cas03,$treasure_schg_cas03 - 1;
 	end;
+
+OnAgitInit2:	// the castle data is loaded (OnInit is too early for GetCastleData)
+	if (!GetCastleData("schg_cas03",1) || $treasure_schg_cas03 <= 0) end;
+	set .@n,$treasure_schg_cas03;
+	killmonster "schg_cas03","Manager#sch03_02::OnTreasureDied";	// no doubles if this runs again
+	set $treasure_schg_cas03,.@n;
+	goto L_TreasSpawn;
 }
 
 schg_cas03,287,226,5	script	Elzee#sch03_01	868,{
