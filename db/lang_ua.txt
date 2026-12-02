@@ -4010,3 +4010,2103 @@ lazy people too.	для ледачих.
 Type the command ^E79E29/ns^000000 in your Chat	Введіть у вікні чату команду ^E79E29/ns^000000
 This will allow you to attack	Так можна атакувати
 monsters by using the heal skill	монстрів навичкою Heal
+without holding the shift key.	без утримання shift.
+Handy, huh?	Зручно, правда?
+There are many aggressive monsters.	Є багато агресивних монстрів.
+They will attack you, before you're	Вони атакують вас, ще до того, як ви
+even close to them.	до них наблизитеся.
+Also there are few monsters	А є кілька монстрів,
+that are very cooperative with their	що дуже згуртовані зі своїм
+tribe. If you attack one of them,	родом. Якщо атакуєте одного,
+others will come after you for	інші кинуться на вас, щоб
+revenge.	помститися.
+Every monster are specified with	Кожен монстр має свій
+their types, sizes and properties.	тип, розмір і властивість.
+For instance, monster types are 	Наприклад, типи монстрів:
+include: demi-human, brute, immortal	демі-люди, звірі, нежить
+or devil	чи демони
+Once you acknowledge which type a	Знаючи, до якого типу належить
+monster is, you will be able to 	монстр, ви зможете
+lead an easy battle.	легше вести бій.
+Also, if you can have some cards	А ще, якщо маєте карти
+for your weapons which increases	для зброї, які збільшують
+the damage upon certain monster	шкоду певним типам
+types,	монстрів,
+or cards for your armours which	або карти для обладунків, що
+reduces the damage taken, it will	зменшують отриману шкоду, вам
+be much easier for you to battle	буде набагато легше битися
+against monsters.	з монстрами.
+Monsters are seperated by their	Монстри поділяються за
+sizes such as small, medium and	розміром на малих, середніх і
+large.	великих.
+There are a few cards that allows	Є кілька карт, які дозволяють
+you	вам
+to do more damage followed by the	завдавати більше шкоди залежно від
+monster size.	розміру монстра.
+Also every weapon have their	Також кожна зброя має свої
+strengths and weaknesses. Size of the	сильні й слабкі сторони. Розмір
+weapon affects on the damage of the 	впливає на шкоду, яку
+weapon dealth with monsters.	зброя завдає монстрам.
+For instance, dagger class weapons	Наприклад, кинджали
+do 100% damage on the small sized	завдають 100% шкоди малим
+mosnters but they only do 50% on	монстрам, але лише 50%
+the large monsters.	великим.
+For the monster property, there are	Властивості монстрів бувають:
+water, wind, earth, fire, shadow	вода, вітер, земля, вогонь, темрява,
+ghost and holy.	привид і святість.
+If you attack a monster with the	Якщо атакуєте монстра протилежною
+opposite property of it, you can do	властивістю, завдасте
+more damages than the damage you	більше шкоди, ніж
+normally do.	зазвичай.
+Also, if you attack a monster with	А якщо атакуєте монстра
+the same property of the monster,	тією самою властивістю,
+the damage will be significantly	шкода сильно
+reduced or you will do no damage at	зменшиться або її не буде зовсім,
+all, also there is a possibility 	а можливо, ви навіть
+that you will heal the monster.	вилікуєте монстра.
+For instance, in case of a ghost	Наприклад, монстру з властивістю
+property monster, normal weapons	привида звичайна зброя
+cannot do any damage on the	не завдає жодної шкоди,
+monster, but weapons with property	а зброя з властивістю —
+can.	завдає.
+Basically, a character who deals	Загалом персонаж, що завдав
+the most damage on a monster	монстрові найбільше шкоди,
+receives the most experience points	отримує найбільше досвіду
+from the monster.	з нього.
+Therefore you receive a certain %	Тобто ви отримуєте певний %
+of experience points in proportion	досвіду пропорційно
+to the damage you've done on the HP	шкоді, завданій від усього HP
+amount of a monster.	монстра.
+Let's say, there is a character	Скажімо, є персонаж
+name 'Z'. Z does 65 damage on a 	на ім'я «Z». Z завдає 65 шкоди
+monster that possess 100 HP and	монстрові, який має 100 HP і
+gives 1000 experience points when	дає 1000 досвіду, коли
+it's dead. Then, the expereicen	гине. Тоді досвід,
+points Z receives from the monster	який Z отримає з монстра,
+will be '650'.	буде «650».
+This is how you gain the experience	Ось так ви отримуєте
+points.	досвід.
+However, this rule applies	Однак це правило діє
+differently following certain	інакше в певних
+situations.	ситуаціях.
+If there are two people who did the 	Якщо двоє завдали
+same 65 damage on one monster, the	монстрові по 65 шкоди,
+experience points that each one of	досвід, який кожен із
+them receives from the monster	них отримає з монстра,
+beco\tmes different, affected by	стане
+remaining HP amount of the	залишком HP
+monster.	монстра.
+For instance, somebody 	Наприклад, хтось
+does damage on a monster while	б'є монстра, поки
+you're hitting it and he did the	ви його атакуєте, і завдав
+same amount of damage you did.	стільки ж шкоди, як ви.
+Then, you will receive 2/3 of the	Тоді ви отримаєте 2/3
+whole experience points that	усього досвіду, який
+monster can give you, the other one	може дати монстр, а інший
+will receive 1/3.	— 1/3.
+However, attacking a monster that	Однак атакувати монстра,
+somebody already started to hit is	якого вже хтось почав бити,
+not suggested in Ragnarok Online.	у Ragnarok Online не прийнято.
+That action is regarded as an 	Це вважається
+ill-mannered behaviour. For party	поганими манерами. У групі
+play, the master can set up	лідер може налаштувати
+the experience distribution to the	розподіл досвіду
+equally share option.	порівну.
+With this method, party members can 	Так члени групи можуть
+share their experience followed by 	ділити досвід залежно від
+their character level and numbers	рівня персонажа й кількості
+of the party.	учасників групи.
+Also there is an experience	А ще в групі є бонус
+benefit for party play which allows	до досвіду, який дає
+you to gain more experience points	більше досвіду, ніж
+than playing solo,	гра наодинці,
+you can take advantage of the	тож можна скористатися цим,
+system for faster leveling.	щоб швидше підвищувати рівень.
+When you kill monsters, you can	Коли вбиваєте монстрів, можна
+obtain items by chance. Besides,	випадково отримати речі. Крім того,
+certain characters can use the	деякі персонажі можуть використовувати
+'Steal' skill in order to steal	навичку «Steal», щоб красти
+items from monsters.	речі в монстрів.
+Don't you worry about the steal	Не хвилюйтеся, що через навичку
+skill causing you to not find any	крадіжки з убитих
+items after you kill them. The	нічого не випаде.
+steal skill works on the item drop	Навичка крадіжки впливає на шанс
+rate independently from the normal	незалежно від звичайного
+rate.	шансу випадіння.
+In case you kill a mosnter with 	Якщо вбиваєте монстра разом
+other people, a person who did the	з іншими, той, хто завдав
+most damage has a prior rights to	найбільше шкоди, має першочергове право
+obtain items.	забрати речі.
+Please take care of the equipment	Бережіть спорядження,
+you've received through the	отримане на
+training courses. Once you lose the	навчальних курсах. Якщо втратите
+equipment, you can never get them	його, ніколи не отримаєте
+back.	знову.
+[Hoffman]	[Гофман]
+Hey there~	Привіт~
+I'm here to provide	Я тут, щоб дати
+you with a little instruction	вам невеличке напуття
+These monsters are all weak	Ці монстри всі слабкі
+and easy to kill. But be careful,	й легко вбиваються. Але обережно,
+a lot of them are aggressive	багато з них агресивні
+and out for blood!	й жадають крові!
+But don't worry so much,	Але не хвилюйтеся надто,
+They're not impossible for	вони не непереможні для
+Novices. So would you	новачків. Тож чи не бажаєте
+[Keyman]	[Ключник]
+You have practised a lot, would you like to go on with further training?	Ви багато тренувалися, бажаєте перейти до подальшого навчання?
+Don't forget about everything you've learnt here. Have a nice trip.	Не забувайте все, чого тут навчилися. Щасливої дороги.
+So you want to stay here longer? Continue training, and train hard!	Тож хочете ще затриматися? Продовжуйте тренуватися, і старанно!
+[Bruce]	[Брюс]
+You have come from far away.	Ви прийшли здалеку.
+Thank you for coming here	Дякую, що прийшли сюди
+It's nice to meet you.	Радий знайомству.
+My name is Bruce, and I come	Мене звуть Брюс, і я
+My work is to help Novices	Моя робота — допомагати новачкам
+to choose their jobs.	обирати професію.
+So, I will briefly explain each	Тож коротко поясню кожну
+job.	професію.
+I will explain the following jobs:	Я поясню такі професії:
+^0000FFSwordsman, Mage, Archer, Merchant, Thief and Acolyte.^000000	^0000FFмечник, маг, лучник, торговець, злодій і служитель.^000000
+Which job do you want to hear about?	Про яку професію хочете почути?
+Swordman	Мечник
+Mage	Маг
+Merchant	Торговець
+Thief	Злодій
+Literally, Swordsman means one who	Мечник, як випливає з назви, — той, хто
+specialises in wielding swords.	досконало володіє мечем.
+Swordsman can also choose to use	Мечник може обрати й
+spears, but I must say, it is a rare	списи, але, мушу сказати, таке буває
+occurance.	рідко.
+Swordsman posses strong physical	Мечники мають велику фізичну
+strength.	силу.
+This is so they can equip heavy armours	Тож можуть носити важкі обладунки
+and weapons.	й зброю.
+Most weapon classes, except for	Майже всю зброю, крім
+bows and rods, are equipable by the	луків і жезлів, мечник
+Swordsman class.	може вдягнути.
+The only weakness of the Swordman	Єдина слабкість
+class is that they cannot use	мечника — він не вміє
+magic spells.	чаклувати.
+However, it is compensated for	Але це компенсується
+by using elemental weapons.	зброєю зі стихіями.
+The benefits of being a Swordsman	Перевага мечника —
+is the enormous amount of HP.	величезний запас HP.
+You can bear the damage from your	Ви легко витримаєте шкоду від
+enemy with ease.	ворога.
+Furthermore, once you learn your	До того ж, коли вивчите
+strong attack skills, there is no	сильні атакувальні навички, ніхто
+one that can beat the Swordsman	не переможе мечника
+class in a melee fight.	у ближньому бою.
+In Ragnarok Online,	У Ragnarok Online
+Swordsman takes the position of	мечник — це «танк», що захищає
+tanker, to protect weaker classes	слабші професії від
+from being attacked or hurt.	атак і поранень.
+Swordsman is the ideal character for	Мечник — ідеальний персонаж для
+the party leader position	ролі лідера групи
+Swordsman can advance into the	Мечник може стати
+^FF0000Knight, or Crusader^000000 classes	^FF0000Knight або Crusader^000000
+for their 2nd class profession.	як друга професія.
+The mage class specialises in	Маг спеціалізується на
+manipulating: fire, water, earth	керуванні вогнем, водою, землею
+and lightening, to damage their	й блискавкою, щоб шкодити
+However, due to their physical	Але через фізичну
+weakness, they are only allowed	слабкість йому дозволено
+to equip rods and knives as	носити лише жезли й ножі як
+weapons, and light armours for	зброю та легкі обладунки для
+defense	захисту
+Despite their physical weakness,	Попри фізичну слабкість,
+they are able to do massive damage	маги завдають величезної шкоди
+with their powerful spells.	своїми потужними чарами.
+This fact alone attracts many	Саме це приваблює до цієї професії
+people to this class	багатьох людей
+the Mage is considered as the	мага вважають основним
+damage dealer of the party	шкододавцем групи
+Mage can advance into a	Маг може стати
+^FF0000Wizard^000000 or ^FF0000Sage^000000	^FF0000Wizard^000000 або ^FF0000Sage^000000
+as their 2nd class profession.	як друга професія.
+Archer class specialises in	Лучник спеціалізується на
+using bows. In a party, archers are	луках. У групі лучники
+in charge of long range attacks.	відповідають за атаки здалеку.
+This allows them to attack,	Це дозволяє їм атакувати
+and kill monsters from a safe distance	й убивати монстрів із безпечної відстані
+Archers are physically weak,	Лучники фізично слабкі,
+however, they possess a high	але мають високу
+level of accuracy with powerful	влучність і потужні
+long range bows.	далекобійні луки.
+Every Archer may advance into	Кожен лучник може стати
+the ^FF0000Hunter^000000 class.	^FF0000Hunter^000000.
+Alternatively, male archers may	Крім того, лучники-чоловіки можуть
+advance into the ^FF0000Bard^000000,	стати ^FF0000Bard^000000,
+and female Archers may become a	а лучниці —
+^FF0000Dancer^000000, as their 2nd class profession	^FF0000Dancer^000000, як друга професія
+The Merchant class specialises in	Торговець спеціалізується на
+commerce. Due to their strong and	комерції. Завдяки сильній і
+influential guild, Merchants can	впливовій гільдії торговці можуть
+buy and sell to NPCs for a better	купувати й продавати NPC за кращою
+price than other classes.	ціною, ніж інші професії.
+In Ragnarok Online, the Merchant	У Ragnarok Online торговець
+class possess various economically	має різні економічно
+beneficial skills.	вигідні навички.
+They may buy items at a discount	Він купує в NPC зі знижкою
+from NPCs, and sell items to NPCs	й продає NPC
+at a higher price than normal.	дорожче, ніж зазвичай.
+In addition Merchants may rent a	Крім того, торговці можуть орендувати
+cart that greatly expands their	візок, що дуже збільшує
+carrying capacity, and allows	вантажність і дозволяє
+them to open shops with their	відкривати крамниці зі своїми
+own items and prices.	речами й цінами.
+Merchant can advance into a	Торговець може стати
+^FF0000Blacksmith^000000 or ^FF0000Alchemist^000000	^FF0000Blacksmith^000000 або ^FF0000Alchemist^000000
+The Thief class are experts at using	Злодій — майстер
+dagger class weapons as their main	кинджалів як основної
+weapon. They attack fast, and they	зброї. Він атакує швидко й
+can dodge attacks from enemies with ease.	легко ухиляється від атак ворогів.
+The Thief is also an expert at	Злодій також майстерно
+hiding and stealing from their	ховається й краде у
+enemies. Furthermore, their use	ворогів. А ще отрута,
+of poison to weaken their foes	якою він послаблює ворогів,
+is a feared trait of this class.	— грізна риса цієї професії.
+When you are in a dangerous	Коли ви в небезпечній
+situation, or you want to hide	ситуації чи хочете сховатися,
+your body, you can use a skill	можна скористатися навичкою,
+to dig into the ground.	щоб зарити себе в землю.
+Thief can advance into either	Злодій може стати
+^FF0000Assassin^000000, or ^FF0000Rogue^000000	^FF0000Assassin^000000 або ^FF0000Rogue^000000
+as the 2nd class profession.	як друга професія.
+The Acolyte is God's messenger to	Служитель — посланець Бога в
+Rune-Midgard. Acolytes have	Rune-Midgard. Служителі мають
+skills that makes all classes	навички, що роблять усі професії
+more potent in battle, as well as	сильнішими в бою, а також
+the life saving heal ability.	рятівне лікування.
+The Acolyte's support abilities	Підтримка служителя
+make them a welcome addition to	робить його бажаним у
+any party. The acolyte is what	будь-якій групі. Служитель — той, хто
+makes parties survive in	допомагає групі вижити в
+difficult situations, allowing	скрутних ситуаціях, даючи
+other classes to focus	іншим професіям зосередитися
+themselves on defeating the enemy.	на перемозі над ворогом.
+'Acolyte' is one of the jobs, who	«Служитель» — одна з професій,
+are really needed when users want	дуже потрібних, коли гравці хочуть
+to play in a party.	грати в групі.
+Acolyte may become a ^FF0000Priest^000000, or	Служитель може стати ^FF0000Priest^000000 або
+^FF0000Monk^000000 as their 2nd class profession.	^FF0000Monk^000000 як друга професія.
+For more information, please visit	Докладніше дивіться
+our official website at	на нашому офіційному сайті
+'http://ragnarok.co.kr'	«http://ragnarok.co.kr»
+Hanson is waitinging for you now,	Гансон уже на вас чекає,
+good luck out there.	хай щастить.
+[Hanson]	[Гансон]
+My name is 'Hanson'	Мене звуть «Гансон»
+I am in charge of the third course,	Я відповідаю за третій курс,
+which is the 'Personality Test'.	тобто «Тест особистості».
+Before you take this test,	Перш ніж проходити тест,
+go to meet 'Bruce' right next to	підійдіть до «Брюса» поруч
+me and listen about Jobs.	зі мною й послухайте про професії.
+then, come back to me.	потім повертайтеся до мене.
+I will now move you directly into the world of Ragnarok Online.	Зараз я перенесу вас прямо у світ Ragnarok Online.
+For more information 	Докладніше
+please visit the official	дивіться на офіційному
+Ragnarok Online website.	сайті Ragnarok Online.
+I hope that you can become a good player.	Сподіваюся, ви станете гарним гравцем.
+Good luck, and have a safe journey.	Хай щастить і безпечної дороги.
+You have made an effort to come	Ви доклали зусиль, щоб прийти
+here. You have just finished	сюди. Ви щойно закінчили
+learning about job classes.	вивчати професії.
+This will be your 3rd test, the	Це буде ваш третій тест —
+personality test, but it's not	тест особистості, але він
+a mandatory course.	не обов'язковий.
+That is, if you do not wish to take	Тобто, якщо не хочете проходити
+this course, you can decide to pass	цей курс, можете вирішити пропустити його
+without taking it. However, if you	. Однак якщо
+take this course, there will be	пройдете його, матимете
+some benefits.	певні переваги.
+Firstly, you will receive many	По-перше, під час курсу ви отримаєте
+health items during the course.	багато лікувальних предметів.
+They will be very helpful when	Вони дуже допоможуть, коли
+you join the Ragnarok Online	приєднаєтеся до спільноти
+community.	Ragnarok Online.
+Secondly, after you finish the	По-друге, після закінчення
+course, we suggest a job class	курсу ми порадимо професію,
+best suited to your personality,	що найкраще пасує вашій особистості,
+and teleport you to a town where	і телепортуємо вас у місто, де
+you can change into the job we	можна отримати цю професію. А є ще багато
+suggested. And there are many	чого
+other supplies for you besides	для вас, окрім
+these two benefits.	цих двох переваг.
+Now! What would you like to do?	Отже! Що бажаєте зробити?
+Do you wish to start Ragnarok	Хочете одразу почати Ragnarok
+Online immediately, or to take	Online чи пройти
+this personality test?	цей тест особистості?
+I'll take the test.	Пройду тест.
+Let me start Ragnarok Online Please.	Дайте мені почати Ragnarok Online, будь ласка.
+Excellent choice! You're	Чудовий вибір! Ви
+You're supposed to take every	маєте пройти всі
+training course if you really	навчальні курси, якщо справді
+want to be a well-prepared	хочете бути добре підготовленим
+player! Honestly, if you	гравцем! Чесно кажучи, якби ви
+didn't take this course,	не пройшли цей курс,
+I would be disappointed in you.	я б у вас розчарувався.
+Alright, let me start the 1st	Гаразд, почнімо перший
+personality test.	тест особистості.
+Please releax and take it easy,	Розслабтеся й не поспішайте,
+choose the most familiar answer	обирайте найближчу вам відповідь
+among the next examples.	з наступних варіантів.
+Remember, this test is only to	Пам'ятайте, цей тест лише
+check your personality, there	перевіряє вашу особистість, тут
+is no set standard for right	немає правильних
+or wrong. Now! Let's start	чи неправильних відповідей. Отже! Почнімо
+the test!	тест!
+Please choose the most familiar	Оберіть найближче вам
+word to you, from these examples.	слово з цих варіантів.
+Study	Навчання
+Exercise	Вправи
+Public service	Служіння людям
+Violence	Насильство
+Change	Зміни
+Conserve	Збереження
+Consumer	Споживач
+Seller	Продавець
+Producer	Виробник
+Celebrity	Знаменитість
+Prudence	Обачність
+Theory	Теорія
+Experience	Досвід
+The past	Минуле
+The reality	Сьогодення
+The future	Майбутнє
+Please answer with 'yes' or 'no' to	Відповідайте «так» або «ні» на
+the next questions.	наступні питання.
+To die with honor is better than to live with disgrace.	Краще померти з честю, ніж жити в ганьбі.
+You are often upset to see someone	Вас часто засмучує, коли бачите когось,
+who is better than you	хто кращий за вас
+You don't mind exploring dangerous	Ви не проти досліджувати небезпечні
+places.	місця.
+You are a leader-type person.	Ви за вдачею лідер.
+While exploring a dungeon, you	Досліджуючи підземелля, ви
+encountered a no-way out.	натрапили на глухий кут.
+As you examined a wall beside you,	Оглядаючи стіну поряд,
+there was a button-looking stone	ви помітили камінь, схожий на кнопку,
+with a 'do not push' sign.	з табличкою «не натискати».
+You see the 'do not push' sign	Ви бачите табличку «не натискати»
+and have an urge to push the	й відчуваєте бажання натиснути
+button. Do you push it?	кнопку. Натиснете?
+You often see things that don't	Ви часто бачите речі, яких
+exist	немає
+You feel you can fly	Вам здається, що ви можете полетіти,
+when falling from a cliff.	падаючи зі скелі.
+Money talks. I can buy even human being if I want.	Гроші вирішують усе. Якщо захочу, можу купити навіть людину.
+Now, let me give you some different	А тепер поставлю вам інші
+questions.	питання.
+Please relax and take it easy,	Розслабтеся й не поспішайте,
+from the next examples	з наступних варіантів
+As you check your tight	Переглядаючи свій щільний
+schedule....	розклад....
+You feel like a robot.	Почуваюся роботом.
+You are proud and satisfied.	Пишаюся й задоволений.
+Schedule... what schedule?	Розклад... який розклад?
+During window shopping, you found a	Розглядаючи вітрини, ви побачили
+really interesting item in a store	дуже цікаву річ у крамниці
+and you're debating whether to buy	й вагаєтеся, купувати
+it or not.	її чи ні.
+Before you purchase an item,	Перш ніж купити річ,
+first thing you do is...	ви насамперед...
+Think about if you need it.	Думаю, чи вона мені потрібна.
+Check the price.	Дивлюся на ціну.
+Buy it without thinking twice...!	Купую, не думаючи...!
+You (____Fill in blank___) to compete	Вам (____заповніть пропуск___) змагатися
+with other people.......	з іншими людьми.......
+Don't mind...	Не проти...
+Don't like...	Не подобається...
+Don't care...	Байдуже...
+You're responsible for a task that	Ви відповідаєте за завдання, яке
+requires you to cooperate with many	вимагає співпраці з багатьма
+If you handle it by yourself, it	Якщо робити самому, це
+takes a long time with a lot of	займе багато часу й
+effort.	зусиль.
+But if you cooperate with others,	А якщо співпрацювати з іншими,
+it will be simple and an enjoyable	завдання стане простим і приємним.
+task. You would...	Ви б...
+Handle it by myself even if it's hard.	Впорався сам, навіть якщо важко.
+Ask friends to help.	Попросив друзів допомогти.
+You happened to find a girl who	Ви випадково побачили дівчину, яка
+fainted on the street.	знепритомніла на вулиці.
+What would you do?	Що ви зробите?
+Carry her to a hospital.	Віднесу її до лікарні.
+Considder my priority before taking an action.	Зважу свої пріоритети, перш ніж діяти.
+Just ignore it.	Просто пройду повз.
+You happened to pick up	Ви випадково підібрали
+some 'clothing'	якийсь «одяг»
+Check the brand.	Подивлюся бренд.
+Wonder who lost it.	Цікаво, хто його загубив.
+Find the owner.	Знайду власника.
+Leave it where it was.	Залишу там, де лежав.
+You happened to slip your tongue in	Ви обмовилися посеред
+the middle of a conversation.	розмови.
+What would be your reaction?	Як ви відреагуєте?
+Pretend it's a joke.	Зроблю вигляд, що це жарт.
+Change the subject.	Зміню тему.
+Analyse it.	Проаналізую.
+Apologise honestly.	Чесно перепрошу.
+You're on a trip with your beloved	Ви подорожуєте з коханою
+one. She asks you to buy a	людиною. Вона просить вас купити
+souvenir that's not particularly	сувенір, який не дуже
+needed.	потрібен.
+one. He asks you to buy a	людиною. Він просить вас купити
+Buy the item for her/him.	Куплю для неї/нього.
+Say 'no'.	Скажу «ні».
+Promise to buy it next time.	Пообіцяю купити наступного разу.
+Ok!! That's all for the test.	Гаразд!! На цьому тест закінчено.
+You have finished all training	Ви пройшли всі курси
+grounds courses. Congratulations!	навчального полігону. Вітаю!
+I am so proud of you.	Я вами так пишаюся.
+I prepared some items for you since	Я підготував для вас кілька речей,
+you passed the personality test.	бо ви пройшли тест особистості.
+Please take these.	Будь ласка, візьміть.
+I will recommend to you a	Я порекомендую вам
+suitable job, after I finish	відповідну професію, щойно
+analysing the results of your	проаналізую результати
+It's almost over . .	Майже все . .
+Here's the final result of your	Ось остаточний результат
+Although you are direct and	Хоча ви прямолінійні й
+'to the point', you are also	говорите по суті, ви також
+thoughtful and simple.	вдумливі й прості.
+You clearly wish that you can	Ви явно хочете
+become an important person in	стати важливою людиною в
+this world. In addition to	цьому світі. До того ж
+this, you always try to help	ви завжди намагаєтеся допомогти
+the weak.	слабким.
+The most suitable profession for you is,	Найкраща професія для вас —
+^696969Swordsman^000000.	^696969мечник^000000.
+You always tried to understand	Ви завжди намагалися зрозуміти
+the feelings of a fallen person	почуття людини в біді,
+despite not knowing them.	навіть не знаючи її.
+YOu also wanted the other	А ще ви хотіли, щоб інша
+person to understand your feelings	людина розуміла ваші почуття
+^696969Archer^000000.	^696969лучник^000000.
+You are curious, and want to	Ви допитливі й хочете
+explore all around the world.	обійти весь світ.
+You also want satisfaction.	А ще ви прагнете задоволення.
+^696969Thief^000000.	^696969злодій^000000.
+You didn't want to be seen as	Ви не хотіли здаватися
+stupid, and you really enjoyed the	дурнем, і вам дуже сподобалися
+tests. You also want to be independant.	тести. А ще ви прагнете незалежності.
+^696969Mage^000000.	^696969маг^000000.
+You are a person whom is really	Ви людина дуже
+understanding and kind,	розуміюча й добра,
+and would suffer for the sake	і готові страждати заради
+of another person.	іншої людини.
+^696969Acolyte^000000s.	^696969служитель^000000.
+You are keen to analyse the market,	Ви вмієте аналізувати ринок,
+you are very neat and want to be	дуже охайні й хочете бути
+strong. You are also a determined	сильними. А ще ви рішучі
+and are responsible for all your	й відповідаєте за всі свої
+actions.	вчинки.
+^696969Merchant^000000.	^696969торговець^000000.
+So, would you like to accept our	Тож приймете нашу
+recommendation, or would you like	рекомендацію чи
+to choose a job on your own?	оберете професію самі?
+Great! I guarantee that it is	Чудово! Гарантую, що це
+a good decision!	правильне рішення!
+After you receive all the	Коли отримаєте все
+supplies, I will send you to	спорядження, я відправлю вас
+the associated town.	до відповідного міста.
+^882420Item Offer List^000099	^882420Список речей^000099
+1 Falchion	1 Falchion
+1 Composite Bow	1 Composite Bow
+1 Main Gauche	1 Main Gauche
+1 Rod	1 Rod
+1 Cutter	1 Cutter
+1 Mace	1 Mace
+1 Battle Axe	1 Battle Axe
+^0000304 Free Tickets for Kafra Storage	^0000304 безкоштовні квитки на сховище Kafra
+4 Free Tickets for Kafra Transportation	4 безкоштовні квитки на телепорт Kafra
+4 Free Tickets for the Cart Service	4 безкоштовні квитки на візок
+^0000305 Free Tickets for Kafra Storage	^0000305 безкоштовних квитків на сховище Kafra
+5 Free Tickets for Kafra Transportation	5 безкоштовних квитків на телепорт Kafra
+^0000997 Phracons	^0000997 Phracon
+10 Novices Red Potions^000000	10 Novice Red Potion^000000
+^000030100 Zeny^000000	^000030100 Zeny^000000
+All the supplies have been given to	Усі речі вам видано.
+you. Please, check it again.	Перевірте ще раз, будь ласка.
+I will give a brief explanation	Коротко поясню
+about these items.	про ці речі.
+After you change your job,	Змінивши професію,
+you can use the 'Falchion'	ви зможете користуватися «Falchion»
+you can use the 'Composite Bow'	ви зможете користуватися «Composite Bow»
+you can use the 'Main Gauche'	ви зможете користуватися «Main Gauche»
+you can use the 'Rod'	ви зможете користуватися «Rod»
+you can use the 'Mace'	ви зможете користуватися «Mace»
+you can use the 'Battle Axe'	ви зможете користуватися «Battle Axe»
+instead of the Novice Knife	замість ножа новачка,
+which I offered you before.	який я дав вам раніше.
+'Phracon' will be spent when	«Phracon» витрачається, коли
+you refine Lv 1 weapons.	точите зброю 1 рівня.
+Some of the famous refiners	Деякі відомі майстри заточки
+work only intowns.	працюють лише в містах.
+Visit one of them with Phracon.	Завітайте до когось із них із Phracon.
+Yes, yes...	Так-так...
+So this is your choice?	Тож це ваш вибір?
+Did you not care about	Наша рекомендація вас не
+our recommendation?	цікавила?
+Please choose the profession	Оберіть професію,
+that you want.	яку хочете.
+^882420Item Offer List	^882420Список речей
+^0000301 Adventurer's Suit	^0000301 Adventurer's Suit
+^00009910 Novices Red Potions	^00009910 Novice Red Potion
+^0000995 Free Tickets for Kafra Transportation	^0000995 безкоштовних квитків на телепорт Kafra
+'Zeny' is the current currency	«Zeny» — це валюта
+within Ragnarok Online.	Ragnarok Online.
+Later, you can use the	Згодом ви зможете носити
+'Adventurer's Suit'	«Adventurer's Suit»
+instead of the Novice Plate	замість обладунків новачка
+and farewell.	і прощавайте.
+The town you will be sent to	Місто, куди вас відправлять, —
+is 'Izlude'. The Swordsman	«Izlude». Асоціація
+association is located in the	мечників розташована в
+west side of the city.	західній частині міста.
+Please remember this.	Запам'ятайте це, будь ласка.
+is named 'Payon'.	називається «Payon».
+The Archer association can be	Асоціацію лучників можна
+found in the small village	знайти в маленькому селищі
+to the north-east.	на північному сході.
+is called 'Morroc'.	називається «Morroc».
+The thief guild is in the	Гільдія злодіїв — на
+underground 1st floor of the	першому підземному поверсі
+pyramid, which is North-west	піраміди на північному заході
+of 'Morroc'.	від «Morroc».
+is called 'Geffen'.	називається «Geffen».
+The Mage association is located	Асоціація магів розташована
+to the north-west of the city.	на північному заході міста.
+is called 'Prontera'.	називається «Prontera».
+The good father can be found	Доброго отця можна знайти
+in the church located in the	в церкві в
+north-east corner of 'Prontera'.	північно-східному куті «Prontera».
+is called 'Alberta'.	називається «Alberta».
+The Merchant association is	Асоціація торговців
+located in the south-western	розташована в південно-західній
+section of the city.	частині міста.
+You'll now be teleported.	Зараз вас телепортують.
+[Tozel]	[Тозель]
+Hello, Novice!	Привіт, новачку!
+Are you enjoying yourself as a novice, the preferred class of the common man?	Тобі подобається бути новачком — улюбленою професією простих людей?
+Would you like to join the Novice Guild and add your common character	Хочеш вступити до Гільдії новачків і додати свій простий характер
+to the common pool of talent so that we can perform common services?	до спільного фонду талантів, щоб ми могли робити спільні справи?
+If you join us, I'll change your class from Novice to the highly skilled Super Novice!	Якщо приєднаєшся, я зміню твою професію з новачка на вправного Super Novice!
+I'm sold!	Я згоден!
+Super Novice is Super Stupid	Super Novice — це супердурість
+Well, to make an informed choice...	Ну, щоб вибір був обдуманим...
+You're on the road to becoming an uncommonly common individual.	Ти на шляху до того, щоб стати незвичайно звичайною особистістю.
+Common is a great word, isn't it?	«Звичайний» — чудове слово, правда?
+Just because you've applied to become a member of the Novice Guild doesn't mean automatic admission.	Те, що ти подав заявку до Гільдії новачків, ще не означає, що тебе приймуть.
+There are requirements you must meet.	Є вимоги, які треба виконати.
+Being a guild of common men, it's only fitting that you bring me a common item as an entry requirement.	Ми гільдія простих людей, тож логічно, що вступний внесок — проста річ.
+So, go and find thirty each of: 	Тож іди й знайди по тридцять:
+   ^FF0000Sticky Mucus^000000 and	   ^FF0000Sticky Mucus^000000 і
+   ^FF0000Resin^000000.	   ^FF0000Resin^000000.
+Once you collect this common number of common items, head on back to this common guild of common men.	Коли збереш цю звичайну кількість звичайних речей, повертайся до цієї звичайної гільдії звичайних людей.
+Hm...That's an attitude shared by a lot of common criminals and other commonly marginalized types.	Гм... Таке ставлення поширене серед звичайних злочинців та інших звичайних відщепенців.
+...They don't understand the fulfillment gained by a common pool of friends.	...Вони не розуміють радості спільного кола друзів.
+Of course, it's common to change one's mind as well.	Звісно, змінювати думку — теж звична річ.
+If you do, please drop by again.	Якщо передумаєш, заходь знову.
+Oh, you want to know a bit more about this guild, eh?	О, хочеш дізнатися трохи більше про цю гільдію, га?
+I'll be happy to explain!	Із радістю поясню!
+Let me tell you about Kima, the guild founder.	Розповім тобі про Кіму, засновника гільдії.
+Kima founded this guild because those of common ancestry and common our status had no place	Кіма заснував цю гільдію, бо людям простого походження й простого становища не було де
+to assemble and enjoy each other's company.	збиратися й радіти товариству одне одного.
+- Tozel talks for ten minutes. - 	- Тозель говорить хвилин десять. -
+- His tone is so common that it bores you to tears. -	- Його тон такий звичайний, що ти ледь не плачеш від нудьги. -
+...Anyway, the Novice guild has propsered greatly since its founding.	...Хай там як, відтоді Гільдія новачків дуже розквітла.
+We pride ourselves on our slogan 'Common Man, Common Goals, Common Dreams'!	Ми пишаємося своїм гаслом «Прості люди, прості цілі, прості мрії»!
+Well, your performance seems to be uh...common, but that's good enough for us!	Що ж, твої успіхи, схоже, е-е... звичайні, але нам цього досить!
+Welcome to the Novice Guild!	Ласкаво просимо до Гільдії новачків!
+According to my promise, I'll make you a Super Novice.	Як і обіцяв, я зроблю тебе Super Novice.
+Maybe?!	Може бути?!
+- Tozel's uncommon demeanor catches you off guard, -	- Незвичайна поведінка Тозеля застає тебе зненацька, -
+- leaving you speechless! -	- і ти не знаходиш слів! -
+Hahahah!  Were you surprised?!	Ха-ха-ха! Здивувався?!
+Just because we're common people doesn't mean we can't be misfits sometimes!	Те, що ми прості люди, не означає, що ми не можемо часом бути дивакуватими!
+So, now your new life as a Super Novice begins!	Отже, починається твоє нове життя як Super Novice!
+Now you're a part of Kima's legacy!	Тепер ти частина спадщини Кіми!
+Please continue his good (but common) name.	Будь ласка, продовжуй його добре (хоч і звичайне) ім'я.
+Well...it seems your level is a little too common at the moment.	Ну... схоже, твій рівень поки що трохи надто звичайний.
+You need to have a class level of ^0000FFat least 9^000000 in order to join us.	Щоб вступити до нас, потрібен рівень професії ^0000FFщонайменше 9^000000.
+You need to have a primary level of ^0000FFat least 45^000000 in order to join us.	Щоб вступити до нас, потрібен базовий рівень ^0000FFщонайменше 45^000000.
+Well...it seems you still have some skill points.	Ну... схоже, у тебе ще лишилися очки навичок.
+You need to have ^0000FFNO^000000 skill points left in order to join our guild.	Щоб вступити до нашої гільдії, очок навичок має ^0000FFНЕ^000000 лишитися.
+Did you forget what you were supposed to find?	Забув, що мав знайти?
+I'll tell you again.	Скажу ще раз.
+You need to find thirty each of	Тобі треба знайти по тридцять
+^FF0000  Sticky Muscus^000000 and	^FF0000  Sticky Mucus^000000 і
+^FF0000  Resin^000000.	^FF0000  Resin^000000.
+You're a member of the Novice Guild now.	Тепер ти член Гільдії новачків.
+There's no need to have exceptional talents here.	Тут не потрібні надзвичайні таланти.
+Your common vigilance is all we require.	Нам потрібна лише твоя звичайна пильність.
+Go, then, and live a common and unexceptional life, in order to bring respect to our guild.	Тож іди й живи звичайним, непримітним життям, щоб приносити повагу нашій гільдії.
+Hey!  You're not a man of common heritage!	Гей! Ти не простого роду!
+I'm Tozel, the master of the Novice Guild.	Я Тозель, майстер Гільдії новачків.
+This place is for people who who have common goals,	Це місце для людей зі спільними цілями,
+common beliefs, common lives.	спільними переконаннями, простим життям.
+For you, an uncommon person, this place is anathema.	Для тебе, непростої людини, це місце — табу.
+Such people don't have a place in our common society.  I'm sorry.	Таким людям немає місця в нашому простому суспільстві. Вибач.
+[Serei]	[Серей]
+You're pretty common.	Ти досить звичайний.
+A common man should live a happy life.	Звичайна людина має жити щасливо.
+You should consider joining the Novice Guild.	Тобі варто подумати про вступ до Гільдії новачків.
+GO NOVICE CLASS!	ВПЕРЕД, НОВАЧКИ!
+Hahahahahahahaha!	Ха-ха-ха-ха-ха-ха-ха!
+Yaaaaaaaaaaaaaaaaaaaaaaaay!	Ура-а-а-а-а-а-а!
+You're a member of the Novice Guild!  Sweet!	Ти член Гільдії новачків! Клас!
+Are you trying to extend the Guild's legacy of uneventfulness?	Хочеш продовжити традицію спокійного життя гільдії?
+I'm Guildmaster Tozel's number one man!	Я права рука майстра гільдії Тозеля!
+You're one of those people who rejected the common way of life!	Ти один із тих, хто відкинув простий спосіб життя!
+You might be dangerous to those who walk the common path!	Ти можеш бути небезпечним для тих, хто йде простим шляхом!
+Oh, a Super Novice!	О, Super Novice!
+You're annoyed that the other Kafras won't lend you a cart?	Тебе дратує, що інші працівниці Kafra не дають тобі візок?
+No problem!	Без проблем!
+I can lend you a cart, but try to keep a low profile,	Я можу дати тобі візок, але не привертай уваги,
+because we are under orders from Kafra management not to lend carts to any Novice.	бо керівництво Kafra наказало не давати візки жодному новачку.
+There will be a fee of ^FF00001900zeny^000000 to use the cart.	За візок треба заплатити ^FF00001900zeny^000000.
+You need to have the Push Cart skill in order to use a cart.	Щоб користуватися візком, потрібна навичка Push Cart.
+If you don't have this skill,	Якщо цієї навички немає,
+you won't be able to use the cart and You'll lose your money.	ти не зможеш користуватися візком і втратиш гроші.
+Do you want me to lend you a cart?	Дати тобі візок?
+Lend me a cart	Дайте візок
+Not Necessary	Не треба
+Since I'm secretly lending you a cart,	Оскільки я даю тобі візок таємно,
+I can't ensure you have the Push Cart skill.	я не можу перевірити, чи є в тебе навичка Push Cart.
+If you don't, you won't be able to use the cart and You'll lose your money.	Якщо немає — не зможеш користуватися візком і втратиш гроші.
+Are you sure you want the cart?	Точно хочеш візок?
+I heard you the first time!	Я ж із першого разу почула!
+Uhhh...wait a minute...	Е-е... хвилинку...
+Thanks for using the Kafra service, even if it is under the table.	Дякую, що скористався послугами Kafra, хай навіть з-під поли.
+Hehehehehe...	Хе-хе-хе-хе...
+Hmmm.  It seems you're short of funds.	Гм. Схоже, тобі бракує грошей.
+HI There, Dear Super Novice.	Привіт, любий Super Novice.
+I'm sorry but I can't help you, you already have an cart!	Вибач, але я не можу допомогти, у тебе вже є візок!
+I'm sorry, but I'm not taking customers right now.	Вибачте, але зараз я не приймаю клієнтів.
+Please try asking the other Kafra staff for assistance.	Зверніться до інших працівниць Kafra.
+[Father Mareusis]	[Отець Мареусіс]
+Ah, I sense you have endured	А, я відчуваю, що ти пережив
+a past life experience. You must have learned many things before entering Valhalla.	минуле життя. Ти, мабуть, багато чого навчився, перш ніж увійти до Valhalla.
+Unfortunately, I don't think you're ready to become an Acolyte yet. Please finish learning all of the Basic Skills first.	На жаль, гадаю, ти ще не готовий стати служителем. Спершу вивчи всі базові навички.
+In the meantime,	А тим часом
+I will wait until	я чекатиму, поки
+you are ready.	ти будеш готовий.
+May God be	Хай Бог
+with you.	буде з тобою.
+Well, I welcome you	Що ж, вітаю тебе
+back from Valhalla and	з поверненням із Valhalla й
+wish you luck on your	бажаю удачі в
+new life's journey.	новому житті.
+Now, venture forth and seek those who need your help. May God light your path.	А тепер іди й шукай тих, хто потребує твоєї допомоги. Хай Бог освітить твій шлях.
+Now, venture forth to seek people who need your help. May God enlighten your way.	А тепер іди й шукай людей, яким потрібна твоя допомога. Хай Бог просвітить твій шлях.
+I sense that you have endured a past life experience. You must have learned many things before entering Valhalla.	Я відчуваю, що ти пережив минуле життя. Ти, мабуть, багато чого навчився, перш ніж увійти до Valhalla.
+However, I can tell that you are not suited to be an Acolyte. Please remember who you were in your past life and find your path.	Але я бачу, що ти не створений бути служителем. Згадай, ким ти був у минулому житті, й знайди свій шлях.
+What is it that you seek?	Чого ти шукаєш?
+Father, I want to be a Acolyte.	Отче, я хочу стати служителем.
+Acolyte Requirements.	Вимоги до служителя.
+Just looking around.	Просто роздивляюся.
+Are you feeling okay today? I can tell by your attire that you are already an Acolyte. You're not joking around, are you?	Тобі сьогодні добре? З одягу я бачу, що ти вже служитель. Ти ж не жартуєш?
+I'm sorry, but we can only accept Novices as applicants for the job change to Acolyte.	Вибач, але на зміну професії на служителя ми приймаємо лише новачків.
+Do you truly	Чи справді ти
+wish to become	бажаєш стати
+a servant of God?	слугою Божим?
+Yes Father, I do.	Так, отче, бажаю.
+Nope, I lied.	Ні, я збрехав.
+Well, I will	Що ж, я дам
+give you a mission...	тобі завдання...
+Please visit ^000077Father Rubalkabara^000000, a member of the Prontera Parish, and return here. He has been practicing asceticism in the ^000077Relics NorthEast of Prontera City^000000.	Відвідай ^000077отця Рубалкабару^000000 з парафії Prontera й повертайся. Він подвизається на ^000077руїнах на північному сході від Prontera^000000.
+Please visit ^000077Mother Mathilda^000000 and then return to me. She has been practicing asceticism near ^000077Morroc Town, SouthWest of Prontera City^000000.	Відвідай ^000077матір Матильду^000000 й повертайся до мене. Вона подвизається біля ^000077Morroc, на південному заході від Prontera^000000.
+Please visit ^000077Father Yosuke^000000 and return here. He has been practicing asceticism around ^000077a bridge somewhere NorthWest of Prontera^000000.	Відвідай ^000077отця Йосуке^000000 й повертайся. Він подвизається біля ^000077мосту десь на північному заході від Prontera^000000.
+May the grace of God light your path and guide you during your journey of penance.	Хай благодать Божа освітлює твій шлях і веде тебе в мандрівці покаяння.
+You lied?	Ти збрехав?
+It is good that you	Добре, що ти
+have confessed your	зізнався у своєму
+wrongdoing. Go in	гріху. Іди з
+peace, my son.	миром, сину.
+Oh, you've come back. Let me check and see if you are ready to serve God. Let's see...	О, ти повернувся. Перевірю, чи готовий ти служити Богові. Подивімося...
+Good Lord! Haven't you accomplished the Basic Training yet?! It's important that you finish that!	Господи! Ти ще не завершив базове навчання?! Важливо його закінчити!
+You should have trained more! Go back and make sure you reach Novice Job Level 9 and learn all of the Basic Skills!	Треба було більше тренуватися! Повертайся й досягни 9 рівня професії новачка та вивчи всі базові навички!
+Oh? I can't find your name on the Registration List.	О? Не бачу твого імені в реєстраційному списку.
+Please visit ^000077Father Rubalkabara^000000, a member of the Prontera Parish, and return here.	Відвідай ^000077отця Рубалкабару^000000 з парафії Prontera й повертайся.
+He has been practicing asceticism in the ^000077Relics at the NorthEast of Prontera City^000000.	Він подвизається на ^000077руїнах на північному сході від Prontera^000000.
+Please Visit ^000077Mother Mathilda^000000 and return here to me.	Відвідай ^000077матір Матильду^000000 й повертайся до мене.
+She has been practicing asceticism near ^000077Morroc Town, located SouthWest of Prontera City^000000.	Вона подвизається біля ^000077Morroc, що на південному заході від Prontera^000000.
+Please visit ^000077 Father Yosuke ^000000 and return here to me.	Відвідай ^000077 отця Йосуке ^000000 й повертайся до мене.
+He has been practicing asceticism near a ^000077bridge somewhere to the NorthWest of Prontera^000000.	Він подвизається біля ^000077мосту десь на північному заході від Prontera^000000.
+May the grace of God brighten your path and guide you on your journey of penance.	Хай благодать Божа осяює твій шлях і веде тебе в мандрівці покаяння.
+Your name is on the list and you've proven your qualification.	Твоє ім'я в списку, і ти довів, що гідний.
+I am proud to say that you are now ready to become an Acolyte!	З гордістю кажу, що тепер ти готовий стати служителем!
+Always remember to be thankful to God, who is taking care of us all the time.	Завжди пам'ятай дякувати Богові, який весь час піклується про нас.
+Always use your gifts to serve Him by helping others. In chaos and times of difficulty, face your hardships with unwavering faith.	Завжди використовуй свої дари, щоб служити Йому, допомагаючи іншим. У хаосі й скруті зустрічай труднощі з непохитною вірою.
+Lastly, I want to sincerely congratulate you on persevering through your trial of penance.	І наостанок щиро вітаю тебе з тим, що ти витримав випробування покаянням.
+Do you wish to become an Acolyte? You must fulfill two requirements.	Хочеш стати служителем? Треба виконати дві вимоги.
+First, you have to reach at least Novice Job Level 9 and learn all of the Basic Skills. Second, you will be given a trial of penance to overcome.	По-перше, досягти щонайменше 9 рівня професії новачка й вивчити всі базові навички. По-друге, тобі дадуть випробування покаянням.
+For your trial, please visit ^000077Father Rubalkabara ^000000 and then return here to me.	Для випробування відвідай ^000077отця Рубалкабару ^000000 й повертайся до мене.
+He is practicing asceticism in the ^000077Relics at the NorthEast of Prontera City^000000.	Він подвизається на ^000077руїнах на північному сході від Prontera^000000.
+For your trial, please visit ^000077Mother Mathilda^000000 and return here to me.	Для випробування відвідай ^000077матір Матильду^000000 й повертайся до мене.
+She has been practicing asceticism near ^000077Morroc, located to the SouthWest of Prontera City^000000.	Вона подвизається біля ^000077Morroc, що на південному заході від Prontera^000000.
+For your trial, please visit ^000077Father Yosuke^000000 and return here to me.	Для випробування відвідай ^000077отця Йосуке^000000 й повертайся до мене.
+He has been practicing asceticism around a bridge somewhere ^000077NorthWest of Prontera^000000.	Він подвизається біля мосту десь ^000077на північному заході від Prontera^000000.
+May the grace of God light your path and guide you on your journey of penance.	Хай благодать Божа освітлює твій шлях і веде тебе в мандрівці покаяння.
+The destination for this trial will be decided once you fill the application form.	Куди йти на випробування, визначиться, щойно заповниш заяву.
+Please come back after fulfilling the two requirements I've asked of you. As long as your desire to serve God and others is sincere, you will be able to make it.	Повертайся, коли виконаєш обидві вимоги. Якщо твоє бажання служити Богові й людям щире, у тебе вийде.
+[Father Rubalkabara]	[Отець Рубалкабара]
+Please take care. They should know that you've met me by the time you arrive at the Prontera Sanctuary.	Бережи себе. Коли прийдеш до святилища Prontera, там уже знатимуть, що ти зустрівся зі мною.
+I've sent a carrier pigeon with a message. I hope it will arrive there safely...	Я відправив поштового голуба з листом. Сподіваюся, він долетить благополучно...
+Oh...? You must be the one who aspires to become an Acolyte. I've already received news from the Sanctuary that you might be coming.	О...? Ти, мабуть, той, хто хоче стати служителем. Я вже отримав зі святилища звістку, що ти можеш прийти.
+I believe you've been told much about Acolytes from Friar Mareusis. Plus, there's plenty of helpful people in the Prontera Sanctuary.	Гадаю, брат Мареусіс багато розповів тобі про служителів. До того ж у святилищі Prontera чимало людей, готових допомогти.
+I guess there's really no need for me to teach you much. Besides, I'm sure your someone from your generation may have trouble listening to an old man like me. Hahaha~	Мабуть, мені й нема чого тебе особливо вчити. Та й вашому поколінню, певно, важко слухати такого старого, як я. Ха-ха-ха~
+Still, lessons may come from the places you'd least expect. God loves to teach his children in strange ways. You'll see.	Та все ж уроки можуть прийти звідки не чекаєш. Бог любить навчати своїх дітей дивними шляхами. Побачиш.
+Well, I'll send the message telling them that you've come to visit me. So, you may now return to the Prontera Sanctuary.	Що ж, я відправлю звістку, що ти мене відвідав. Тож тепер можеш повертатися до святилища Prontera.
+Are you one of the	Ти один із
+Acolyte applicants...?	кандидатів у служителі...?
+I don't think your name	Здається, твого імені
+is on my list. Hmmm...	немає в моєму списку. Гм...
+Why don't you go back to the Prontera Sanctuary and check again?	Може, повернешся до святилища Prontera й перевіриш ще раз?
+Huh? What brings you here? This is a very dangerous place for a Novice like yourself!	Га? Що тебе сюди привело? Це дуже небезпечне місце для такого новачка, як ти!
+Welcome to the Deep. Feel free to sit and contemplate God's message with me. This place is beautiful, even if danger accompanies its sense of serenity...	Ласкаво просимо в Глибину. Сідай і роздумуй над посланням Божим разом зі мною. Це місце прекрасне, хоч і спокій його поруч із небезпекою...
+Oh ho...	Ого...
+Have you come into the Deep here for training? Or are you just a Wanderer?	Ти прийшов сюди в Глибину тренуватися? Чи ти просто мандрівник?
+Whoever you are, please take care of yourself. The monsters in here are shockingly strong, contrary to their cute appearance.	Хоч би хто ти був, бережи себе. Тутешні монстри напрочуд сильні, попри милий вигляд.
+[Mother Mathilda]	[Мати Матильда]
+I will send a carrier pigeon to the Prontera Sanctuary. When you return, the Priest there should already have received my message.	Я надішлю поштового голуба до святилища Prontera. Коли повернешся, священник там уже отримає мого листа.
+I will pray to God, and hope that you become an Acolyte soon.	Молитимуся Богові, щоб ти скоро став служителем.
+Ah, you must be one of the Acolyte applicants. I sincerely welcome you.	А, ти, мабуть, один із кандидатів у служителі. Щиро вітаю тебе.
+Please return to the Prontera Sanctuary and speak to the Priest in charge.	Повертайся до святилища Prontera й поговори з відповідальним священником.
+You must be one	Ти, мабуть, один
+of the Acolyte applicants.	із кандидатів у служителі.
+I sincerely welcome you.	Щиро вітаю тебе.
+Now, what is your name?	Як тебе звати?
+It seems your name	Здається, твого імені
+is not on my list...	немає в моєму списку...
+Perhaps you should return to the Prontera Sanctuary and check the destination for your penance trial once again.	Мабуть, тобі варто повернутися до святилища Prontera й ще раз перевірити, куди йти на випробування.
+How is your practice coming along? I certainly hope you're enjoying living in the grace of God.	Як твоє подвижництво? Сподіваюся, тобі радісно жити в благодаті Божій.
+be with you...	буде з тобою...
+[Father Yosuke]	[Отець Йосуке]
+Have you any more business with me?! You don't! Go back to the Sanctuary now!	У тебе ще є до мене справи?! Немає! Повертайся до святилища негайно!
+Whatever you are,	Хоч би хто ти був,
+you look like an	ти схожий на
+Acolyte applicant.	кандидата в служителі.
+Not bad, not bad. You withstood the penance trial pretty well.	Непогано, непогано. Ти досить добре витримав випробування покаянням.
+So what's your name?	То як тебе звати?
+Now go back to the Santuary and finish becoming an Acolyte, kid.	А тепер повертайся до святилища й ставай служителем, малий.
+You look like an Acolyte Applicant. Am I right?	Ти схожий на кандидата в служителі. Я правий?
+Not bad at all, you've made it all the way here from Prontera. So what's your name, kid?	Зовсім непогано, ти дійшов аж сюди з Prontera. То як тебе звати, малий?
+You probably made a mistake. Go back to the Santuary, and check with the Bishop.	Мабуть, ти помилився. Повертайся до святилища й уточни в єпископа.
+Novice.	Новачку.
+There something	Хочеш щось
+you wanna tell me?	мені сказати?
+If you like, come sit here with me and meditate the great truths. God's majesty is truly inspiring...	Якщо хочеш, сідай поруч і розмірковуй про великі істини. Велич Божа справді надихає...
+Do you have anything to say? Because unfortunately for you,	Хочеш щось сказати? Бо, на жаль для тебя,
+I don't any replies.	я не відповідаю.
+[Archer Guildsman]	[Член гільдії лучників]
+Hey, I know you.	Гей, я тебе знаю.
+You took this test	Ти вже проходив цей тест
+before, didn't you?	раніше, так?
+Ah, you must have been	А, ти, мабуть, побував
+to Valhalla and been reborn.	у Valhalla й переродився.
+Wow, that's so impressive!	Ого, як вражає!
+You'd better learn all the Basic Skills first before you can become an Archer.	Спершу вивчи всі базові навички, тоді зможеш стати лучником.
+Alright, see you later.	Гаразд, до зустрічі.
+Well then. I don't	Що ж. Мені більше
+need to say anything else.	нічого казати.
+I know you'll make a great Archer...	Знаю, з тебе вийде чудовий лучник...
+Although there's no special	Хоча цього разу особливої
+reward for you this time, I hope you understand. Take care of yourself.	нагороди немає, сподіваюся, ти зрозумієш. Бережи себе.
+Hey, what are	Гей, що ти тут
+you doing here...?	робиш...?
+I can tell that you're not cut out to be an Archer. It sort of feels like you're meant to do	Бачу, ти не створений бути лучником. Таке відчуття, що тобі судилося
+something else...	щось інше...
+Good day. How may I help you?	Доброго дня. Чим можу допомогти?
+I want to be an Archer.	Я хочу стати лучником.
+I need the requirements, please.	Скажіть вимоги, будь ласка.
+Nothing, thanks.	Нічого, дякую.
+You've already become an Archer...	Ти вже лучник...
+You don't look much like a Novice at all...	Ти зовсім не схожий на новачка...
+Anyway, whatever you are, you can't choose a job as an Archer because you have a job already.	Хай там як, хоч би ким ти був, лучником стати не можеш, бо в тебе вже є професія.
+Do you want to be an Archer?	Хочеш стати лучником?
+If so, you need to fill out this application form.	Якщо так, заповни цю заяву.
+Apply.	Подати заяву.
+Okay, sign here. Alright, um, I'll promote you once you meet the requirements.	Гаразд, підпиши тут. Отже, е-е, я підвищу тебе, щойно виконаєш вимоги.
+If you think you've met them already, we can check that now.	Якщо думаєш, що вже виконав, можемо перевірити зараз.
+Alright, let me check.	Гаразд, перевірю.
+I understand. Be my guest if you want to look at the requirements.	Розумію. Подивися на вимоги, якщо хочеш.
+Well, you're not at the right job level. Please check the requirements again.	У тебе не той рівень професії. Перевір вимоги ще раз.
+Your job level must be at least 10, and don't forget you should learn all of the Basic Skills. Once you've done that, come back.	Рівень професії має бути щонайменше 10, і не забудь вивчити всі базові навички. Тоді повертайся.
+Now then,	Отже,
+let's see...	подивімося...
+I will appraise the value of the various types of Trunks, needed to produce a Bow, that you've brought.	Я оціню різні види Trunk для виготовлення лука, які ти приніс.
+Unfortunately you didn't bring any of the required items. There's nothing for me to appraise.	На жаль, ти не приніс жодного з потрібних предметів. Нічого оцінювати.
+Less than 25!? You have to get a grade of at least 25! Come on, try harder!	Менше 25!? Треба набрати щонайменше 25! Ну ж бо, старайся!
+Wow! More than 40!	Ого! Понад 40!
+Excellent! Congratulations!	Чудово! Вітаю!
+More than 30! Nice job!	Понад 30! Гарна робота!
+*Sigh* Well, you just barely passed... Anyway, well done.	*Зітхає* Ну, ледь-ледь пройшов... Та все одно молодець.
+I'll transfer these Trunks to our Bow Production Department. Now that you've met the requirements, let me promote you right away!	Я передам ці Trunk у наш відділ виготовлення луків. Раз ти виконав вимоги, одразу тебе підвищу!
+You are now an Archer!	Тепер ти лучник!
+Of course, we expect that you will help contribute towards the future of the Archer Guild with your efforts.	Звісно, ми чекаємо, що ти своїми зусиллями зробиш внесок у майбутнє Гільдії лучників.
+Ah, your bow has arrived from the Bow Production Department. Here, take it! It's yours~	А, твій лук прибув із відділу виготовлення луків. Ось, тримай! Він твій~
+Now, off you go. Hunt with pride, knowing you were trained by one of the best!	А тепер вперед. Полюй із гордістю, знаючи, що тебе навчав один із найкращих!
+I will explain the requirements for being an Archer.	Поясню вимоги, щоб стати лучником.
+You're already an Archer. You should know these already...	Ти вже лучник. Мав би вже знати...
+Wait a second. You've chosen a different job already. You don't need to know this~	Хвилинку. Ти вже обрав іншу професію. Тобі це знати ні до чого~
+So...Yeah...no real reason to tell you the requirements...	Тож... так... немає сенсу розповідати тобі вимоги...
+First of all, you have to the Job Level 9 as a Novice, and know all of the Basic Skills.	По-перше, треба досягти 9 рівня професії новачка й знати всі базові навички.
+An Archer needs extremely high concentration and reflexes, so we do not accept those who have little patience.	Лучнику потрібні надзвичайна зосередженість і реакція, тож нетерплячих ми не беремо.
+You also have to gather ^FF0000Trunks^000000. There are 4 different types of Trunks, each of differing quality. You'll be given different grades for your Trunks, depending on their quality.	А ще треба зібрати ^FF0000Trunk^000000. Є 4 види Trunk різної якості. Залежно від якості тобі поставлять різну оцінку.
+In order to become an Archer, you must receive a grade of at least ^0000FF25^000000 points out of 40. You can get Trunks from 'Willow,' the tree. Be careful, though. They can be tough monsters.	Щоб стати лучником, треба отримати щонайменше ^0000FF25^000000 балів із 40. Trunk можна отримати з дерева «Willow». Але обережно, це досить міцні монстри.
+[Mage Guildsman]	[Член гільдії магів]
+Whoa, long time no see! But weren't you supposed to be dead?	Ого, скільки літ, скільки зим! Але ж ти мав бути мертвий?
+Ah, you must have been reborn. Well, I'm glad to have you back.	А, ти, мабуть, переродився. Що ж, радий, що ти повернувся.
+I'm sorry, but I don't think you're ready to learn magic yet. Why don't you go finish learning the Basic Skills first?	Вибач, але, гадаю, ти ще не готовий вивчати магію. Може, спершу довчиш базові навички?
+Take your time. The more you learn, the more ready you'll be to learn magic again.	Не поспішай. Що більше навчишся, то краще будеш готовий знову вивчати магію.
+Well, since you have passed the Mage test once, I will not question your qualification. You want to have your magic skills back immediately, don't you?	Що ж, раз ти вже раз склав тест мага, я не сумніваюся у твоїй придатності. Хочеш одразу повернути магічні навички, так?
+Wow, for some reason, you look way better than you did before. Anyway, I believe you will do a better job being a Mage as well.	Ого, чомусь ти виглядаєш значно краще, ніж раніше. Хай там як, вірю, що й магом ти будеш кращим.
+Is there anything more I can help you with? If not, why don't you go test your skills? The world is waiting for you~!	Чим ще можу допомогти? Якщо нічим, чому б не випробувати свої вміння? Світ чекає на тебе~!
+What, are you interested in the Mage guild? I didn't want to tell you this, but you don't belong here.	Що, цікавишся гільдією магів? Не хотів казати, але тобі тут не місце.
+I am not sure why you're still standing in front of me, but I can tell that you're not meant to be a Mage.	Не знаю, чого ти досі стоїш переді мною, але бачу, що магом тобі не бути.
+Yo. What's up?	Йо. Як справи?
+I want to be a Mage.	Я хочу стати магом.
+Tell me the Requirements.	Скажіть вимоги.
+Pretty much nothing.	Та нічого.
+Hey, haven't you realized? You're aleady a Mage, silly!	Гей, ти що, не помітив? Ти ж уже маг, дурнику!
+One of these days you'll realize the power inside of you when you can make Fire with your mind!	Колись ти відчуєш силу всередині себе, коли зможеш створювати вогонь думкою!
+Hey~ C'mon. Quit playing games. You can't be a Mage because you already have another Job.	Гей~ Ну годі. Не грайся. Ти не можеш стати магом, бо в тебе вже є інша професія.
+Wanna be a Mage, eh...?	Хочеш стати магом, га...?
+Hey, look at you! You're kinda cute~! Not my type though...	Гей, глянь на себе! Ти досить милий~! Хоча не мій тип...
+Oooh, you're such a hot babe~!	О-о, яка ти гаряча штучка~!
+I like girls like you~	Мені подобаються такі дівчата, як ти~
+Right, you said that you wanna be a Mage? Alright then, please sign the Mage Application.	Точно, ти ж сказав, що хочеш стати магом? Тоді підпиши заяву мага.
+Sign Up.	Підписати.
+Now it's time for	Тепер час
+me to give you the test.	дати тобі тест.
+Make me a ^3355FFMixed Solution No. 1^000000	Зроби мені ^3355FFMixed Solution No. 1^000000
+Make me a ^3355FFMixed Solution No. 2^000000	Зроби мені ^3355FFMixed Solution No. 2^000000
+Make me a ^3355FFMixed Solution No. 3^000000	Зроби мені ^3355FFMixed Solution No. 3^000000
+Make me a ^3355FFMixed Solution No. 4^000000	Зроби мені ^3355FFMixed Solution No. 4^000000
+You can find the neccessary ingredients inside the Guide Book in this Guild. So you better look up what you need before you go.	Потрібні інгредієнти є в посібнику в цій гільдії. Тож краще подивися, що тобі треба, перш ніж іти.
+Once you collect all the ingredients you, use the machine in the center of the room to mix the solution. Good luck!	Коли збереш усі інгредієнти, змішай розчин на машині посеред кімнати. Удачі!
+Whaaaaat~?! Right after you tell me that you wanna become a Mage, you change your mind?! Be a bit more decisive!	Шо-о-о~?! Щойно сказав, що хочеш стати магом, і вже передумав?! Будь рішучішим!
+Yeah? Ready...?	Так? Готовий...?
+Oh, what a bummer. You haven't met the requirements yet.	Ох, яка шкода. Ти ще не виконав вимог.
+[Mage Guildman]	[Член гільдії магів]
+Go back and reach Novice Job level 9 first. Don't forget that you also have to learn all of the Basic Skills before you come back.	Повертайся, коли досягнеш 9 рівня професії новачка. І не забудь вивчити всі базові навички, перш ніж повертатися.
+Making Mixed Solution No. 1.	Роблю Mixed Solution No. 1.
+Making Mixed Solution No. 2.	Роблю Mixed Solution No. 2.
+Making Mixed Solution No. 3.	Роблю Mixed Solution No. 3.
+Making Mixed Solution No. 4.	Роблю Mixed Solution No. 4.
+Okay, let me	Гаразд, перевірю,
+check if you made your	чи правильно ти зробив
+solution accurately...	розчин...
+Hey, where's the Solution	Гей, а де розчин,
+I asked for...? I can't check it if you don't show it to me, right?	який я просив...? Я не можу перевірити, якщо ти його не покажеш, правда?
+This isn't the	Це не той
+Solution I asked for!	розчин, що я просив!
+You're supposed to make Mixed Solution No. 1 and bring it back to me. Now go and try it again.	Ти мав зробити Mixed Solution No. 1 і принести мені. Іди й спробуй ще раз.
+You're supposed to make Mixed Solution No. 2 and bring it back to me. Now go and try it again.	Ти мав зробити Mixed Solution No. 2 і принести мені. Іди й спробуй ще раз.
+You're supposed to make Mixed Solution No. 3 and bring it back to me. Now go and try it again.	Ти мав зробити Mixed Solution No. 3 і принести мені. Іди й спробуй ще раз.
+You're supposed to make Mixed Solution No. 4 and bring it back to me. Now go and try it again.	Ти мав зробити Mixed Solution No. 4 і принести мені. Іди й спробуй ще раз.
+Hmm. I can see that you tried really hard. For a beginner's attempt, this is really good.	Гм. Бачу, ти дуже старався. Як для першої спроби новачка — дуже добре.
+Great work!	Чудова робота!
+Alright! I'm pleased to say that you've passed the Mage Test. I will transform you right away!	Отже! Радий повідомити, що ти склав тест мага. Зараз же тебе перетворю!
+You are now a Mage!	Тепер ти маг!
+'Welcome to My World~'	«Ласкаво просимо в мій світ~»
+Heh heh, I just wanted to say that. You know, it's a quote from a well-known movie~	Хе-хе, просто хотів це сказати. Знаєш, це цитата з відомого фільму~
+Now that you're a Mage just like us, let's be friends, okay?	Тепер ти маг, як і ми, тож давай дружити, гаразд?
+Wanna be a Mage, eh?	Хочеш стати магом, га?
+For a cutie like you, I'd be happy to explain the requirements!	Такому милашці я з радістю поясню вимоги!
+I'd be happy to explain the requirements for a pretty girl like you!	Такій гарній дівчині я з радістю поясню вимоги!
+First of all, you have to reach Novice Job Level 10 and learn all of the Basic Skills. Then, you'll have to pass the Mage Test.	По-перше, треба досягти 10 рівня професії новачка й вивчити всі базові навички. Потім треба скласти тест мага.
+Your test is to	Твій тест —
+make me a	зробити мені
+^3355FFMixed Solution No. 1^000000	^3355FFMixed Solution No. 1^000000
+^3355FFMixed Solution No. 2^000000	^3355FFMixed Solution No. 2^000000
+^3355FFMixed Solution No. 3^000000	^3355FFMixed Solution No. 3^000000
+^3355FFMixed Solution No. 4^000000	^3355FFMixed Solution No. 4^000000
+You can look up the ingredients you'll need to make the Solution inside the Guide Book in this Guild.	Інгредієнти для розчину можна подивитися в посібнику в цій гільдії.
+You will be informed as to which Mixed Solution you will need to create after signing the application form.	Який саме розчин треба зробити, тобі скажуть після підписання заяви.
+Let me know when you are ready to become a Mage, alright?	Скажи мені, коли будеш готовий стати магом, гаразд?
+[Mixing Machine]	[Змішувальна машина]
+This machine is the property of the Geffen Mage Guild and is used only for mixing solutions for magic purposes.	Ця машина — власність Гільдії магів Geffen і використовується лише для змішування розчинів для магічних цілей.
+Use Machine.	Скористатися машиною.
+Choose the	Оберіть
+Solvent for	розчинник для
+the Solution.	розчину.
+Payon Solution.	Payon Solution.
+Morroc Solution.	Morroc Solution.
+No Solvent.	Без розчинника.
+Cannot find the item.	Предмет не знайдено.
+Process Halting.	Процес зупинено.
+Solvent: None.	Розчинник: немає.
+Solvent: Payon Solution.	Розчинник: Payon Solution.
+Solvent: Morroc Solution.	Розчинник: Morroc Solution.
+Please choose if you wish to begin mixing, or to re-enter the number of items to be mixed.	Оберіть: почати змішування чи заново ввести кількість предметів.
+Begin Mixing.	Почати змішування.
+Re-Enter Number of Items.	Заново ввести кількість.
+Reset.	Скинути.
+Please place the items into the Mixing Receptacle. Make sure the item amounts are correct.	Покладіть предмети в змішувальну ємність. Переконайтеся, що кількість правильна.
+You cannot adjust or restore items once they are placed into the Mixing Receptacle.	Покладені в змішувальну ємність предмети не можна змінити чи повернути.
+If everything is correct, press the 'Mix' button when you are ready. Otherwise, press the 'Cancel' button.	Якщо все правильно, натисніть кнопку «Змішати», коли будете готові. Інакше натисніть «Скасувати».
+Press 'Mix' Button.	Натиснути «Змішати».
+Press 'Cancel' Button.	Натиснути «Скасувати».
+Place items into the Mixing Receptacle now. Please wait.	Кладу предмети в змішувальну ємність. Зачекайте.
+Insufficient Jellopy.	Недостатньо Jellopy.
+Please Check again.	Перевірте ще раз.
+Process Halted.	Процес зупинено.
+Insufficient Fluff.	Недостатньо Fluff.
+Insufficient Milk.	Недостатньо Milk.
+Solution not found.	Розчин не знайдено.
+Items are Ready.	Предмети готові.
+Close the Lid.	Закрити кришку.
+Reset Complete.	Скидання завершено.
+Initiate again?	Почати знову?
+Nothing found.	Нічого не знайдено.
+Select items to mix.	Оберіть предмети для змішування.
+Jellopy.	Jellopy.
+Fluff.	Fluff.
+Milk.	Milk.
+Ready to Mix.	Готово до змішування.
+Error: Item limit exceeded. Please enter values less than 10,000 try again.	Помилка: перевищено ліміт предметів. Введіть значення менше 10 000 і спробуйте знову.
+Please enter the 	Введіть
+Serial Number of	серійний номер
+the Magic Powder.	магічного порошку.
+Do you want to skip this Menu?	Пропустити це меню?
+Invalid Serial Number.	Неправильний серійний номер.
+Confirm.	Підтвердити.
+Choose a	Оберіть
+Catalyst Stone.	камінь-каталізатор.
+Yellow Gemstone.	Yellow Gemstone.
+Red Gemstone.	Red Gemstone.
+Blue Gemstone.	Blue Gemstone.
+1carat Diamond.	1carat Diamond.
+Skip.	Пропустити.
+All Set.	Усе готово.
+Initiating	Запуск
+Mixing process.	процесу змішування.
+Please Wait.	Зачекайте.
+- Proverb of the Day -	- Прислів'я дня -
+An Eye for an Eye: When you take from a person, you must replace or repay in some way.	Око за око: якщо щось береш у людини, мусиш замінити чи якось відплатити.
+Credibility is a Man's Currency: There's a value in genuine trust that cannot be measured.	Довіра — валюта людини: справжня довіра має цінність, яку не виміряти.
+What Goes Around Comes Around: Ultimately, you will be treated in the way you treat others.	Що посієш, те й пожнеш: зрештою з тобою поводитимуться так, як ти з іншими.
+It means 'When you harm Another you will be harmed by him in an unavoidable situation'.	Це означає: «Коли шкодиш іншому, він неминуче зашкодить тобі».
+A good neighbor is better than a distant brother: When you need help, you can count on those close to you.	Добрий сусід кращий за далекого брата: коли потрібна допомога, можна покластися на близьких.
+Birds of a Feather Flock Together: You can look at a person's friends as an indicator of their character.	Скажи мені, хто твій друг: за друзями людини можна судити про її характер.
+Mage Test Solution No. 1.	Розчин тесту мага № 1.
+Mage Test Solution No. 2.	Розчин тесту мага № 2.
+Mage Test Solution No. 3.	Розчин тесту мага № 3.
+Mage Test Solution No. 4.	Розчин тесту мага № 4.
+Unexpected	Сталася
+Error Occurred.	неочікувана помилка.
+Mixing Complete.	Змішування завершено.
+You want a Solution? Hmm, give me 50 Zeny and at least 1 Empty Test Tube.	Хочеш розчин? Гм, дай мені 50 Zeny і принаймні 1 Empty Test Tube.
+Alright, Deal.	Гаразд, домовилися.
+Hey! You don't have enough money to cover my 50 Zeny charge.	Гей! У тебе не вистачає грошей на мої 50 Zeny.
+You can't carry solutions without a bottle! Bring me an Empty Test Tube.	Розчин без пляшечки не понесеш! Принеси мені Empty Test Tube.
+Would you like a Solution? Then please give me 50 Zeny and at least 1 Empty Testtube.	Бажаєте розчин? Тоді дайте мені 50 Zeny і принаймні 1 Empty Test Tube.
+I'm sorry, but you don't have enough money to cover the 50 Zeny fee.	Вибачте, але у вас не вистачає грошей на плату в 50 Zeny.
+You can't carry liquids without using a bottle. Bring an Empty Test Tube the next time you see me.	Рідину без пляшечки не понесете. Наступного разу принесіть Empty Test Tube.
+[Guide Book]	[Посібник]
+This Guide Book is the property of the Geffen Mage Association. Please handle with care.	Цей посібник — власність Асоціації магів Geffen. Поводьтеся з ним обережно.
+Solution No. 1.	Розчин № 1.
+Solution No. 2.	Розчин № 2.
+Solution No. 3.	Розчин № 3.
+Solution No. 4.	Розчин № 4.
+Close.	Закрити.
+[Mage Test Solution No. 1]	[Розчин тесту мага № 1]
+* Ingredients List *	* Список інгредієнтів *
+2 Jellopy	2 Jellopy
+3 Fluff	3 Fluff
+* Solvent Agent *	* Розчинник *
+Where to Find:	Де знайти:
+A small spring in Payon, the Archer Village.	Маленьке джерело в Payon, селищі лучників.
+* Magic Power Serial Code *	* Серійний код магічної сили *
+* Catalyst *	* Каталізатор *
+(Provided by	(Надає
+Mixing Machine)	змішувальна машина)
+[Mage Test Solution No. 2]	[Розчин тесту мага № 2]
+3 Jellopy	3 Jellopy
+1 Fluff	1 Fluff
+None	Немає
+[Mage Test Solution No. 3]	[Розчин тесту мага № 3]
+6 Jellopy	6 Jellopy
+[Mage Test Solution No. 4]	[Розчин тесту мага № 4]
+Morroc Solution	Morroc Solution
+A small spring near entrance of pyramid in Morroc.	Маленьке джерело біля входу в піраміду в Morroc.
+1 carat Diamond	1 carat Diamond
+[Chief Mahnsoo]	[Голова Мансу]
+Long time no see!	Скільки літ, скільки зим!
+Hey, you didn't quit	Гей, ти ж не покинув
+your business, did you?	свою справу?
+You've actually been to Valhalla?! Wow, you've come a long way...	Ти справді побував у Valhalla?! Ого, далеко ж ти зайшов...
+It seems that you're not ready to become a Merchant again. Go finish learning the Basic Novice Skills first.	Схоже, ти ще не готовий знову стати торговцем. Спершу довчи базові навички новачка.
+Don't worry, we'll always have a Merchant position open for you. Just come back when you're ready, okay?	Не хвилюйся, місце торговця для тебе завжди знайдеться. Просто повертайся, коли будеш готовий, гаразд?
+I guess it's destiny that we meet like this once more. Alright. Once again, let me change you into a Merchant!	Мабуть, це доля, що ми знову так зустрілися. Гаразд. Знову зроблю тебе торговцем!
+Ah~ How nostalgic. Just like old times! Alright, do your best!	Ах~ Яка ностальгія. Як за старих часів! Гаразд, старайся!
+I'm so bored...	Мені так нудно...
+When will I hear from my lovely Blossom?	Коли ж я отримаю звістку від моєї любої Блоссом?
+How do you like	Як тобі
+being a Merchant?	бути торговцем?
+Having a way with	Уміння
+money certainly	поводитися з грошима
+has its perks,	має свої переваги,
+does it not?	чи не так?
+We Merchants hate people who are two faced. It's bad for business.	Ми, торговці, не терпимо дворушників. Це шкодить справі.
+People who always try to take advantage of other people by selling things at a ridiculous price just so they can make money that they'll waste are the worst.	Найгірші — ті, хто завжди наживається на інших, продаючи речі за безглуздими цінами, аби потім розтринькати гроші.
+Well, in any case, we only accept Novices for job changes to the Merchant class. But I appreciate your interest in what we do.	Хай там як, на зміну професії на торговця ми приймаємо лише новачків. Але дякую за інтерес до нашої справи.
+Hello there,	Привіт,
+Unfortunately, you failed to earn your Merchant License this time.	На жаль, цього разу ти не здобув ліцензію торговця.
+I'll erase your records, so come back anytime when you want to reapply.	Я зітру твої записи, тож повертайся будь-коли, якщо захочеш подати заяву знову.
+I'm pleased to tell you	Радий повідомити,
+that I have good news!	що в мене гарні новини!
+The Merchant Guild accepted your application. You've proven that you are fully qualified to become a Merchant.	Гільдія торговців прийняла твою заяву. Ти довів, що цілком гідний стати торговцем.
+The only thing to take care of is your Membership Fee.	Лишилося тільки сплатити членський внесок.
+Pay the rest of the 500 Zeny	Сплати решту — 500 Zeny
+I suppose you currently don't have enough zeny to pay the rest of your Membership fee right now.	Схоже, зараз у тебе не вистачає zeny, щоб сплатити решту членського внеску.
+Please return when you have earned the 500 zeny that you need to become a Merchant.	Повертайся, коли заробиш 500 zeny, потрібних, щоб стати торговцем.
+Ah yes...!	А, так...!
+Now your	Тепер твій
+membership	членський внесок
+is paid in full.	сплачено повністю.
+I suppose you need some time to gather some zeny to pay your membership fee. Please come	Мабуть, тобі треба час, щоб назбирати zeny на членський внесок. Будь ласка,
+back as soon as you're ready.	повертайся, щойно будеш готовий.
+I'm very pleased that you are joining the Merchant Guild and hope that you will play an active part in Rune-Midgarts' economy.	Я дуже радий, що ти вступаєш до Гільдії торговців, і сподіваюся, що ти активно братимеш участь в економіці Rune-Midgarts.
+*Ahem* Aaaaand let me give you a little bit of money for delivering that message to Blossom for me.	*Кхм* І-і-і дам тобі трохи грошей за те, що передав моє послання Блоссом.
+I hope you'll help me again next time~	Сподіваюся, наступного разу ти знову мені допоможеш~
+The message you were supposed to deliver as per my request? You've forgotten about that? Oh well. Good work!	Послання, яке ти мав передати на моє прохання? Ти про нього забув? Ну що ж. Гарна робота!
+Our goal is to control 20 % of the world's income! We're going to need young, eager people like you!	Наша мета — контролювати 20 % доходів світу! Нам потрібні молоді завзяті люди, як ти!
+But overall, we'll also be happy just to make loads of money.	Але загалом ми будемо раді й просто заробити купу грошей.
+But we all know that~	Але це всі й так знають~
+First, get the delivery package from the storehouse, and then take it to the former Swordman's Association in Prontera.	Спершу забери посилку на складі, а потім віднеси її до колишньої Асоціації мечників у Prontera.
+When you get there, give the package to the Kafra Employee stationed near there. Her name is Blossom. Did you get all that?	Там віддай посилку працівниці Kafra, що стоїть поруч. Її звуть Блоссом. Усе зрозумів?
+Remember, the Serial Number of the package is ^3355FF2485741^000000.	Пам'ятай, серійний номер посилки — ^3355FF2485741^000000.
+Remember, the Serial Number of the package is ^3355FF2328137^000000.	Пам'ятай, серійний номер посилки — ^3355FF2328137^000000.
+First, get the delivery package from the storehouse, and then take it to the Mage Guild in Geffen.	Спершу забери посилку на складі, а потім віднеси її до Гільдії магів у Geffen.
+When you get there, give the package to the Mage Guildsman in charge. Remember, the packages Serial Number is ^3355FF2989396^000000.	Там віддай посилку відповідальному члену гільдії магів. Пам'ятай, серійний номер посилки — ^3355FF2989396^000000.
+When you get there, give the package to the Mage Guildsman in charge. Remember, the packages Serial Number is ^3355FF2191737^000000.	Там віддай посилку відповідальному члену гільдії магів. Пам'ятай, серійний номер посилки — ^3355FF2191737^000000.
+First, get the delivery package from the storehouse, and then take it to Morroc.	Спершу забери посилку на складі, а потім віднеси її в Morroc.
+You'll have to find Java Dullihan, the Dyemaker, so that you can deliver the product he ordered.	Тобі треба знайти фарбаря Джаву Дуллігана, щоб доставити замовлений ним товар.
+But he's a little forgetful, so give it to one of his students. Remember, the package's Serial Number is ^3355FF3012685^000000.	Але він трохи забудькуватий, тож віддай посилку комусь із його учнів. Пам'ятай, серійний номер посилки — ^3355FF3012685^000000.
+But he's a little forgetful, give it to one of his students. Remember, the package's Serial Number is ^3355FF3487372^000000.	Але він трохи забудькуватий, віддай посилку комусь із його учнів. Пам'ятай, серійний номер посилки — ^3355FF3487372^000000.
+First, get the package from the storehouse, and then give it to the Kafra Employee stationed on Byalan Island. Her name is Blossom.	Спершу забери посилку на складі, а потім віддай її працівниці Kafra на острові Byalan. Її звуть Блоссом.
+Remember, the package's Serial Number is ^3355FF3318702^000000.	Пам'ятай, серійний номер посилки — ^3355FF3318702^000000.
+Remember, the package's Serial Number is ^3355FF3543625^000000.	Пам'ятай, серійний номер посилки — ^3355FF3543625^000000.
+Aaaannnnd...	І-і-і ще...
+Don't forget to deliver that message for me~	Не забудь передати моє послання~
+Don't forget your destination and the package's Serial Number.	Не забудь пункт призначення й серійний номер посилки.
+You'll need to tell them	Їх треба буде назвати
+to the storekeeper.	комірникові.
+The storehouse is in the room	Склад — у кімнаті
+to my right. There, you can talk	праворуч від мене. Там поговори
+to the storekeeper, and he'll	з комірником, і він
+help you out.	тобі допоможе.
+After you make the delivery, return to the storehouse and give the receipt to the storekeeper.	Після доставки повертайся на склад і віддай квитанцію комірникові.
+Then, come back	Потім приходь
+and see me.	до мене.
+Alright, that's	Отак, оце
+the spirit.	правильний настрій.
+So, what brings you to	То що привело тебе
+the Merchant Association?	до Асоціації торговців?
+I want to be a Merchant.	Я хочу стати торговцем.
+Tell me about Merchants.	Розкажіть про торговців.
+Tell me the requirements.	Скажіть вимоги.
+Do you want to	Хочеш
+be a Merchant?	стати торговцем?
+First, you have to be a Novice with Job Level 10. Once you do that, make sure you learn all of the Basic Skills.	По-перше, ти маєш бути новачком із 10 рівнем професії. Після цього вивчи всі базові навички.
+We're not just	Ми не просто
+simple money makers!	добувачі грошей!
+We pride ourselves on having standards and only accepting qualified applicants!	Ми пишаємося своїми стандартами й беремо лише гідних кандидатів!
+Alright, you'll need to fill out this application and prepare 1,000 Zeny for your Membership Fee.	Гаразд, заповни цю заяву й підготуй 1 000 Zeny членського внеску.
+If you don't have all the money,	Якщо всієї суми немає,
+I can just take 500 Zeny now.	можу взяти зараз 500 Zeny.
+You can pay the rest after you	Решту сплатиш, коли
+pass the test and earn your	складеш тест і отримаєш
+Merchant Guild License.	ліцензію Гільдії торговців.
+Are you ready to join now?	Готовий вступити зараз?
+Ummm, maybe later...	Е-е, може, пізніше...
+Let me check if you	Перевірю, чи ти
+filled out everything	усе заповнив
+on your application form...	у заяві...
+Hmm... 	Гм...
+That's a nice name.	Гарне ім'я.
+This application will	Заяву буде
+only be registered once	зареєстровано лише після
+the Membership Fee is paid.	сплати членського внеску.
+How do you wish to	Як бажаєш
+handle the fee?	сплатити внесок?
+Pay all 1,000 Zeny now!	Сплатити всі 1 000 Zeny зараз!
+Two payments of 500 Zeny.	Двома платежами по 500 Zeny.
+That's 1,000 zeny.	Це 1 000 zeny.
+Excellent, excellent.	Чудово, чудово.
+It seems don't have enough zeny to pay all of the fee right now. Why don't you just pay 500 zeny now? Think about it.	Схоже, зараз у тебе не вистачає zeny на весь внесок. Може, сплатиш поки 500 zeny? Подумай.
+That's 500 Zeny. Although I don't think splitting payment is a good idea for any Merchant, it's alright since you're still learning.	Це 500 Zeny. Хоча, як на мене, ділити платіж — погана ідея для торговця, але ти ще вчишся, тож нічого.
+It seems you don't have the funds to pay half of the membership fee. Please come back once you collect the zeny that you need.	Схоже, у тебе немає грошей навіть на половину внеску. Повертайся, коли збереш потрібні zeny.
+Feel free to return anytime	Повертайся будь-коли,
+when you are ready, alright?	коли будеш готовий, гаразд?
+You don't have enough zeny now? That's no problem. Take your time and come back when you're	Зараз не вистачає zeny? Нічого страшного. Не поспішай і повертайся, коли будеш
+ready, okay?	готовий, гаразд?
+Alright, you're now on the list of applicants. Ah, before I get started let me say just one thing.	Гаразд, тепер ти в списку кандидатів. А, перш ніж почати, скажу одне.
+There are some dumb and greedy people out there who do not know what it means to be a Merchant.	Є дурні й жадібні люди, які не розуміють, що означає бути торговцем.
+I hope you won't turn out to be like them, will you?	Сподіваюся, ти таким не станеш, правда?
+explain what you	поясню, що тобі
+need to do for the	треба зробити для
+Merchant License Test.	тесту на ліцензію торговця.
+First, get the delivery package from the storehouse, then go to the former Swordman's Association in Prontera.	Спершу забери посилку на складі, потім іди до колишньої Асоціації мечників у Prontera.
+When you get there, visit the Kafra Employee stationed there. Her name is Blossom. Did you get	Там зайди до працівниці Kafra, що стоїть поруч. Її звуть Блоссом. Ти все
+all of that?	зрозумів?
+First, get the delivery package from the storehouse, and then go to the Mage Guild in Geffen. When you get there, visit the Mage Guildsman in charge.	Спершу забери посилку на складі, потім іди до Гільдії магів у Geffen. Там зайди до відповідального члена гільдії магів.
+First, get the delivery package from the storehouse, and then go to Morroc. There you must find Java Dullihan, the dyemaker.	Спершу забери посилку на складі, потім іди в Morroc. Там треба знайти фарбаря Джаву Дуллігана.
+He's a bit forgetful, so you should probably give the package to one of his students.	Він трохи забудькуватий, тож краще віддай посилку комусь із його учнів.
+First, get the delivery package from the storehouse, and then give it to the Kafra Employee stationed on Byalan Island.	Спершу забери посилку на складі, потім віддай її працівниці Kafra на острові Byalan.
+Ummmm...	Е-е-е...
+And I also have	І ще в мене
+a bit of a personal	до тебе невелике
+request for you.	особисте прохання.
+Would you please give her this message when you deliver the package? Please~	Передай їй, будь ласка, це послання разом із посилкою? Ну будь ласка~
+Don't forget your destination and the package's Serial Number. You will need to tell those to the storekeeper in the storehouse to the right of me.	Не забудь пункт призначення й серійний номер посилки. Їх треба назвати комірникові на складі праворуч від мене.
+After the delivery, give the receipt to the storekeeper, and then come back and see me.	Після доставки віддай квитанцію комірникові, а потім повертайся до мене.
+Merchant?	Торговець?
+Well, we basically sell goods to make money. That is the way	Ну, ми по суті продаємо товари, щоб заробляти. Такий
+of the Merchant.	шлях торговця.
+I guess we may not be the best at fighting, and we don't have many special attacks. We've got no healing skills...	Мабуть, ми не найкращі бійці, і особливих атак у нас небагато. Лікувальних навичок немає...
+But we can buy goods at lower prices from NPC shops and sell them at a higher price to other people~	Зате ми купуємо товари в NPC дешевше й продаємо іншим людям дорожче~
+Our ultimate attack skill is 'Mammonite.' The strength of Mammonite comes from the anger	Наша найкраща атака — «Mammonite». Сила Mammonite — у гніві,
+when we're forced to throw away perfectly good zeny.	коли доводиться викидати цілком добрі zeny.
+Throwing away zeny like that	Таке викидання zeny
+causes a deadly rage to well up in the heart of any Merchant!	пробуджує смертельну лють у серці будь-якого торговця!
+Just thinking about it	Від самої думки про це
+makes my blood boil!	кров закипає!
+Anyway, we can use most	Хай там як, ми можемо користуватися майже
+weapons except Bows, Rods, and Two-Handed Swords. But we can always sell those.	всією зброєю, крім луків, жезлів і дворучних мечів. Зате їх завжди можна продати.
+We Merchants generally	У нас, торговців, зазвичай
+have money on our minds...	гроші на думці...
+There are three conditions that must be fulfilled before you can become a Merchant.	Щоб стати торговцем, треба виконати три умови.
+First, You have to be a Novice with Job Level 10, and have learned all of the Basic Skills.	По-перше, ти маєш бути новачком із 10 рівнем професії й вивчити всі базові навички.
+Second, You have to pay a 1,000 Zeny Membership Fee. I believe any Merchant candidate should be able to earn 1,000 Zeny with ease.	По-друге, треба сплатити 1 000 Zeny членського внеску. Гадаю, будь-який кандидат у торговці легко заробить 1 000 Zeny.
+Third, there is a License Test to test your physical strength and sense of direction. You will deliver a package to a specific person in a specific location.	По-третє, є тест на ліцензію, що перевіряє фізичну силу й орієнтування. Ти доставиш посилку певній людині в певне місце.
+The package's	Серійний номер
+Serial Number is	посилки —
+[Union Staff Kay]	[Працівник спілки Кей]
+How ya doin'?	Як ся маєш?
+Hey you. We don't have any open positions for part time work. If you wanna earn some zeny, you'll hafta look elsewhere.	Гей, ти. Підробітку в нас немає. Хочеш заробити zeny — шукай деінде.
+Hey you. Yeah, you.	Гей, ти. Так, ти.
+If you wanna restart the test, go visit Mahnsoo in the other room. Then we can talk.	Якщо хочеш почати тест заново, зайди до Мансу в іншій кімнаті. Тоді й поговоримо.
+Alright! Everything looks perfect! I'll report your success to the guildmaster. Now go talk to Chief Mahnsoo, yeah?	Отже! Усе ідеально! Я доповім гільдмайстрові про твій успіх. А тепер поговори з головою Мансу, ага?
+ [Union Staff Kay] 	 [Працівник спілки Кей] 
+Wow! You met the Kafra babe in Prontera?! Lucky you~ ...Receipt?	Ого! Ти бачив красуню з Kafra в Prontera?! Пощастило~ ...Квитанція?
+Geffen Magic Academy. Okay, receipt?	Магічна академія Geffen. Добре, квитанція?
+The dyemaker in Morroc. Not bad. Receipt?	Фарбар у Morroc. Непогано. Квитанція?
+Oh hohohoho~! The Kafra Babe on Byalan Island?! Awesome! Anyway, did you bring the receipt?	О-хо-хо-хо~! Красуня з Kafra на острові Byalan?! Круто! Хай там як, квитанцію приніс?
+Wait a sec.	Секунду.
+Where's the receipt?	Де квитанція?
+If you don't have the receipt, you fail the test! You better talk to Mahnsoo if you wanna retake it, alright? Pay attention next time!	Без квитанції ти провалив тест! Якщо хочеш перездати, поговори з Мансу, гаразд? Наступного разу будь уважнішим!
+...Great! Everything's perfect! I'll report your success to the Guildmaster. You should talk to Chief Mahnsoo now, alright?	...Чудово! Усе ідеально! Я доповім гільдмайстрові про твій успіх. Тепер поговори з головою Мансу, гаразд?
+You're back?	Повернувся?
+So how did	То як
+the delivery go?	пройшла доставка?
+*Sob* I lost the package.	*Схлипує* Я загубив посилку.
+Are you kidding me? You'll fail the test if you lose the package!	Ти жартуєш? Якщо загубиш посилку, провалиш тест!
+Awwww man. Well, if you wanna restart the test, talk to Mahnsoo, okay? You're lucky you're getting another chance!	Ох, чоловіче. Ну, якщо хочеш почати тест заново, поговори з Мансу, гаразд? Тобі пощастило, що дають ще шанс!
+Hey, what are you still doing here? Shouldn't you be on your way already?	Гей, що ти тут досі робиш? Хіба ти не мав уже бути в дорозі?
+I need a new package.	Мені потрібна нова посилка.
+Oh, yeah. You're right!	А, так. Твоя правда!
+So where did	То куди
+the package go?	поділася посилка?
+*Sob* I lost it!	*Схлипує* Я її загубив!
+I have it right here.	Вона в мене тут.
+Lost it?!	Загубив?!
+You failed the test!	Ти провалив тест!
+*Sigh* If you want to restart the test, go visit Mahnsoo in the other room, alright?	*Зітхає* Якщо хочеш почати тест заново, зайди до Мансу в іншій кімнаті, гаразд?
+I thought	Я думав,
+you lost it.	ти її загубив.
+need a new one.	потрібна нова.
+*Sigh* Man, you're starting to become a pain in the ass. Hold on, lemme cancel your record...	*Зітхає* Слухай, ти починаєш мене діставати. Зачекай, скасую твій запис...
+I need some time to get everything in order, so come back later.	Мені треба час, щоб усе впорядкувати, тож приходь пізніше.
+What a bummer...	От халепа...
+what brings	що привело
+My Merchant License test.	Мій тест на ліцензію торговця.
+I'm looking for part time work.	Шукаю підробіток.
+So what's	То як
+your name?	тебе звати?
+Huh. Your name's not on my list. Did you apply for the job change quest or what?	Гм. Твого імені немає в моєму списку. Ти взагалі подавав заяву на зміну професії?
+You gotta apply first by talking to Chief Mahnsoo in the center	Спершу треба подати заяву, поговоривши з головою Мансу в центрі
+of this building, okay?	цієї будівлі, гаразд?
+Alright, there you go. Lemme give you the package. Now, choose the destination of the delivery.	Гаразд, тримай. Дам тобі посилку. А тепер обери пункт призначення доставки.
+Prontera.	Prontera.
+Geffen.	Geffen.
+Morocc.	Morocc.
+Byalan Island.	Острів Byalan.
+Okay, now you need to give me the package's Serial Number. If you wanna cancel, just enter '0', alright?	Гаразд, тепер назви мені серійний номер посилки. Якщо хочеш скасувати, просто введи «0», гаразд?
+Are you sure that you wanna cancel?	Точно хочеш скасувати?
+Let me try again.	Спробую ще раз.
+Alright, we'll cancel for now.	Гаразд, поки що скасуємо.
+Hey hey. That number's not valid! Enter a value from 1000000 to 5000000. got it?	Гей-гей. Такий номер недійсний! Введи число від 1000000 до 5000000, зрозумів?
+Positive.	Точно.
+Whoops! Wrong number!	Ой! Неправильний номер!
+Alright. Take this package and guard it with your life until it's safely delivered to the customer. Don't lose this thing, got it?	Гаразд. Бери цю посилку й бережи її як зіницю ока, поки не доставиш клієнтові. Не загуби, зрозумів?
+Well then, I wish you luck. Remember, you gotta bring me	Що ж, бажаю удачі. Пам'ятай, ти маєш принести мені
+a receipt once you finish the delivery, okay?	квитанцію після доставки, гаразд?
+Part time job? Sorry pal, no jobs yet. The Paymaster's department can never balance our budget...	Підробіток? Вибач, друже, роботи поки немає. Бухгалтерія ніяк не зведе наш бюджет...
+Nothing, eh?	Нічого, га?
+I guess you enjoy	Мабуть, тобі подобається
+bothering people for	турбувати людей
+no reason then, yeah?	без причини, так?
+[Dyer's Student]	[Учень фарбаря]
+You're from	Ви з
+the Merchant Guild?	Гільдії торговців?
+Yes! You've come to	Так! Ви прийшли
+the right place.	куди треба.
+Please set the	Будь ласка, поставте
+package down	посилку
+over there.	ось там.
+Where's the	Де ж
+package I ordered?	посилка, яку я замовляв?
+Let me check the Serial Number of the package so I can give you the receipt, okay?	Перевірю серійний номер посилки, щоб видати вам квитанцію, гаразд?
+receipt.	квитанція.
+I don't think this is the package we ordered. The Serial Number should be 3012685. See?	Здається, це не та посилка, яку ми замовляли. Серійний номер має бути 3012685. Бачите?
+I don't think this is the package we ordered. The Serial Number should be 3487372. See?	Здається, це не та посилка, яку ми замовляли. Серійний номер має бути 3487372. Бачите?
+I don't think this is the package we ordered. The Serial Number should be 3012685 or 3487372. Well, one of those two...	Здається, це не та посилка, яку ми замовляли. Серійний номер має бути 3012685 або 3487372. Ну, один із цих двох...
+See you again	Ще побачимося
+sometime!	колись!
+You're gonna	Ви вже
+go back? Okay	повертаєтеся? Ну
+then, take care!	тоді бережіть себе!
+Mr. Java Dullihan is the one and only, the best dye maker on the Rune-Midgard continent.	Пан Джава Дуллігань — єдиний і неповторний, найкращий фарбар на континенті Rune-Midgard.
+Aaaand I'm proud to say that I'm his student! Someday, I'll be able to make really beautiful dyes too!	І-і-і я з гордістю кажу, що я його учень! Колись і я робитиму дуже гарні фарби!
+Of course, I'm still learning the basics right now, but someday...	Звісно, поки що я вчу лише основи, але колись...
+[Guild Staff]	[Працівник гільдії]
+Ah, you must be with the Merchant Guild. Finally, my package has arrived! Alright...!	А, ви, мабуть, із Гільдії торговців. Нарешті моя посилка прибула! Отже...!
+You must be very tired	Ви, мабуть, дуже втомилися
+from having to travel	з дороги
+in this kind	в таку
+of weather...	погоду...
+package?	посилка?
+Alright, let me	Гаразд,
+check the Serial Number...	перевірю серійний номер...
+2989396. Yes, this is what we ordered. Here is your receipt.	2989396. Так, це те, що ми замовляли. Ось ваша квитанція.
+2191737. Yes, this is what we ordered. Here is your receipt.	2191737. Так, це те, що ми замовляли. Ось ваша квитанція.
+Uh oh, this is the wrong number. This isn't what we ordered...	Ой-ой, це неправильний номер. Ми замовляли не це...
+The Serial Number	Серійний номер
+should be 2989396.	має бути 2989396.
+should be 2191737.	має бути 2191737.
+should be 2989396	має бути 2989396
+or 2191737, one of	або 2191737, один із
+those two.	цих двох.
+Look here!	Погляньте!
+Don't you see	Хіба не бачите,
+something	що щось
+is wrong?	не так?
+Merchant Guildsman~	Працівнику Гільдії торговців~
+I give you my thanks.	Дякую вам.
+My package should have arrived by now. Huh. I guess the Merchant Guild might be running a little late...	Моя посилка вже мала прибути. Гм. Мабуть, Гільдія торговців трохи запізнюється...
+Oh! Thank you for	О! Дякую, що
+traveling such a long	подолали такий довгий
+way to come over here~	шлях сюди~
+A delivery from	Доставка від
+Oh, yes, please set	О, так, поставте її,
+it down right over there...	будь ласка, ось там...
+You must be really tired	Ви, мабуть, дуже втомилися,
+after carrying it for so long!	так довго її несучи!
+W-wait. Didn't you bring it?	З-зачекайте. Ви її не принесли?
+Where's the package?	Де посилка?
+Now, let me check	Тепер перевірю
+the serial number...	серійний номер...
+2485741. Right, this is	2485741. Так, це
+the one we ordered. Oh,	те, що ми замовляли. О,
+and don't forget this receipt!	і не забудьте квитанцію!
+2328137. Right, this is	2328137. Так, це
+Mmmm? Hold on. This is	М-м? Зачекайте. Це
+the wrong package. What we	не та посилка. Те, що ми
+ordered had the serial number 2485741. I'm sure it's not this.	замовляли, мало серійний номер 2485741. Я певна, що це не воно.
+ordered had the serial number 2328137. I'm sure it's not this.	замовляли, мало серійний номер 2328137. Я певна, що це не воно.
+ordered had the serial number 2328137 or 2328137.	замовляли, мало серійний номер 2328137 або 2328137.
+I'm afraid there	Боюся, тут
+must be some kind	якась
+of mistake. Perhaps	помилка. Може,
+you should go back to	вам варто повернутися до
+the Merchant Guild to	Гільдії торговців і
+clear up this situation?	з'ясувати ситуацію?
+for going through	за всі ці
+all of that trouble~	клопоти~
+Kafra Corportation,	Корпорація Kafra,
+where the service is	де сервіс
+always on your side~	завжди на вашому боці~
+As you can see, the	Як бачите,
+Swordman Assocation	Асоціація мечників
+has moved to Izlude, a	переїхала в Izlude,
+satellite city of Prontera.	місто-супутник Prontera.
+Currently, we offer a Teleport	Зараз ми пропонуємо телепорт
+Service to Izlude for 600 zeny.	до Izlude за 600 zeny.
+Use	Скористайтеся
+for this Teleport Service.	цим телепортом.
+Um, is there	Е-е, у вас є
+some special reason	якась особлива причина
+as to why you're here?	бути тут?
+3318702. Right, this is	3318702. Так, це
+3543625. Right, this is	3543625. Так, це
+ordered had the serial number 3318702. I'm sure it's not this.	замовляли, мало серійний номер 3318702. Я певна, що це не воно.
+ordered had the serial number 3543625. I'm sure it's not this.	замовляли, мало серійний номер 3543625. Я певна, що це не воно.
+ordered had the serial number 3318702 or 3543625.	замовляли, мало серійний номер 3318702 або 3543625.
+This is from Chief Mahnsoo of the Merchant Guild...	Це від голови Гільдії торговців Мансу...
+Oh~! A letter from	О~! Лист від
+Mahnsoo! Thank you	Мансу! Дуже вам
+so much, I've been dying	дякую, я так чекала
+to hear from him. How is	від нього звісточки. Як
+he doing, is he alright?	він там, усе гаразд?
+I can't wait to read it...	Не можу дочекатися, щоб прочитати...
+Oh, thank you for	О, дякую, що
+going through all the	взяли на себе клопіт
+trouble of delivering all	усе це доставити. Це нічого
+of this. This isn't anything	особливого, але
+special, but please take it.	візьміть, будь ласка.
+Well, see you again~	Що ж, до зустрічі~
+[Swordman]	[Мечник]
+It...	Це...
+Can't be...	Не може бути...
+You've been reborn, haven't you?	Ти переродився, так?
+I see you're retreading the path of the Swordman! Once you've gotten used to brandishing a sword, you can never go back!!	Бачу, ти знову йдеш шляхом мечника! Хто раз звик розмахувати мечем, той уже не повернеться назад!!
+Hmm? Ah, you must first master the Basic Skills before you are ready to become a Swordman.	Гм? А, спершу треба опанувати базові навички, тоді будеш готовий стати мечником.
+Come back to me when you have finished learning the Basic Novice Skills.	Повертайся, коли довчиш базові навички новачка.
+Excellent! Let me promote you to a Swordman right away!	Чудово! Зараз же зроблю тебе мечником!
+Hmm... You look like a well-experienced Swordman. Still, I'm sure that you must train to improve your skills and gain strength!	Гм... Ти схожий на досвідченого мечника. Та все одно, певен, тобі треба тренуватися, щоб покращувати навички й набиратися сили!
+You're a reborn	Ти ж перероджений
+warrior, aren't you?	воїн, так?
+It seems that being	Схоже, бути
+a Swordman is not part	мечником тобі не
+of your destiny. I'm sorry,	судилося. Вибач,
+but it seems there is nothing	але, схоже, я нічим
+I can do for you.	не можу тобі допомогти.
+Swordman Association!	Асоціація мечників!
+brings you to us?	привело тебе до нас?
+Job Change	Зміна професії
+About Swordman.	Про мечника.
+About the Job requirements.	Про вимоги до професії.
+Job change? Muhahaha! But you're already a Swordman! Be proud and be strong!	Зміна професії? Му-ха-ха! Та ти ж уже мечник! Пишайся й будь сильним!
+Haha! Oh boy. I'm flattered, but you already have another job! Still, I can't blame you...	Ха-ха! Ох. Мені лестить, але в тебе вже є інша професія! Хоча я тебе не звинувачую...
+So you wish to become a proud Swordman? By all means, please sign up!	Отже, хочеш стати гордим мечником? Звісно, записуйся!
+Sign up.	Записатися.
+Ah, yes. Your application will be reviewed as soon as possible.	А, так. Твою заяву розглянуть якнайшвидше.
+If you have already met the requirements, you can take an interview right now. Would you like to?	Якщо вже виконав вимоги, можеш пройти співбесіду просто зараз. Бажаєш?
+Alright then. Feel free to come back whenever you are ready. All you ahve to do now is meet our requirements. Good luck to you.	Що ж. Повертайся, коли будеш готовий. Тепер тобі лише треба виконати наші вимоги. Удачі.
+Hm? Alright, come back whenever you change your mind. The world can always use another Swordman!	Гм? Гаразд, повертайся, коли передумаєш. Світу завжди потрібен ще один мечник!
+Hm, you still haven't learned all of the Basic Skills. You need to do that before you can become a Swordman.	Гм, ти ще не вивчив усі базові навички. Це треба зробити, перш ніж стати мечником.
+Check the requirements for job change again, and come back when you are ready.	Перевір ще раз вимоги до зміни професії й повертайся, коли будеш готовий.
+Hm, you've learned all of the Basic Skills but didn't take the test yet. You must first pass the exam before you can change your job to Swordman.	Гм, ти вивчив усі базові навички, але ще не склав тест. Спершу треба скласти іспит, тоді можна стати мечником.
+Enter the room to my right so that you can take the test. You'll need to speak to my right so you can enter the examination area.	Зайди в кімнату праворуч від мене, щоб пройти тест. Поговори з тим, хто праворуч, щоб потрапити до екзаменаційної зони.
+Hahaha! Congratulations! Now you are fully qualified to be a real Swordman! I will transform you right away!	Ха-ха-ха! Вітаю! Тепер ти цілком гідний стати справжнім мечником! Зараз же тебе перетворю!
+Once again, congratulations. I expect that you will be a good representative of the Swordman Association.	Ще раз вітаю. Сподіваюся, ти будеш гідним представником Асоціації мечників.
+So you wish to know more about the mighty Swordman job? Well, then...	Отже, хочеш дізнатися більше про могутню професію мечника? Що ж...
+Amongst the First Class jobs, the Swordman is the best melee fighter for three reasons.	Серед перших професій мечник — найкращий боєць ближнього бою з трьох причин.
+There are 3 reasons why Swordy is the best to approch a fight!	Є 3 причини, чому мечник найкраще підходить для бою!
+First, Swordman has the benefit of additional HP. Second, Swordman generally have access to a wider selection fo weapons than the other First Class jobs.	По-перше, мечник має додаткове HP. По-друге, мечникам зазвичай доступний ширший вибір зброї, ніж іншим першим професіям.
+And third, most of the Swordman skills are crushing physical attacks! In my opinion, being a Swordman is the best job ever!	І по-третє, більшість навичок мечника — нищівні фізичні атаки! Як на мене, мечник — найкраща професія у світі!
+But there's no need to tell you the requirements. You've met them and already became a Swordman! Well, anyway...	Але вимоги тобі розповідати нема потреби. Ти їх виконав і вже став мечником! Ну, хай там як...
+It's too late for you to become a Swordman. You already have another job. Still, there's no harm in telling you...	Тобі вже пізно ставати мечником. У тебе вже є інша професія. Та розповісти не завадить...
+First, you must learn all 9 of the Basic Skills. If you can't complete this requirement, you won't be able to change to any job.	По-перше, треба вивчити всі 9 базових навичок. Без цього не зможеш змінити професію на жодну.
+Second, you must pass the Swordman Test. Inquire the Test Manager located in the waiting room of the Swordman Test.	По-друге, треба скласти тест мечника. Звернися до керівника тесту в залі очікування тесту мечника.
+If you can complete these 2 requirements, you can change to a Swordman anytime you want.	Якщо виконаєш ці 2 вимоги, зможеш стати мечником будь-коли.
+Ah, youth!	Ах, молодість!
+Sorry guy, but I can only allow Novices to enter the Test Hall.	Вибач, друже, але до екзаменаційної зали я пускаю лише новачків.
+Who the hell are you?! Nobody, other than Novices, is permitted to come in here!	Ти хто такий?! Сюди можна лише новачкам!
+Stop! I can't let you in until you learn all of the Basic Skills. The Test Hall isn't for goofing off!	Стій! Я не пущу тебе, поки не вивчиш усі базові навички. Екзаменаційна зала — не місце для пустощів!
+Hey. You need to talk to the Swordman in the center of the room, not me.	Гей. Тобі треба поговорити з мечником посеред кімнати, а не зі мною.
+Stop! If you want to take the Swordman Test, you'll need to fill out an application first.	Стій! Якщо хочеш скласти тест мечника, спершу заповни заяву.
+The Swordman in the center of the room can help you with that, got it?	Тобі з цим допоможе мечник посеред кімнати, зрозумів?
+I will tell you about the Test! Listen carefully, I won't repeat myself.	Розповім про тест! Слухай уважно, повторювати не буду.
+The purpose of this test is to confirm whether or not you are qualified to be a Swordman. As you know, a Swordman needs physical strength and spirit!	Мета тесту — перевірити, чи гідний ти бути мечником. Як відомо, мечникові потрібні фізична сила й дух!
+Without those, you won't be able to become a Swordman. Now, the conditions for completing this test are very simple.	Без них мечником не стати. Умови проходження тесту дуже прості.
+You will travel through three courses and must reach the final checkpoint within ^FF000010 minutes^000000.	Ти пройдеш три траси й маєш дістатися фінальної контрольної точки за ^FF000010 хвилин^000000.
+If you choose to 'Surrender,' or if you run out of time, you will not pass the test.	Якщо обереш «Здатися» або не встигнеш за час, тест не складеш.
+If you find that you are not strong enough to pass the test, head to the entrance of the course and talk to the checkpoint manager.	Якщо зрозумієш, що тобі не вистачає сили скласти тест, іди до входу на трасу й поговори з керівником контрольної точки.
+As you travel through the three courses, you may fall to a random, underground area. The course is designed so that you can still find your way back.	Проходячи три траси, ти можеш провалитися у випадкову підземну зону. Траса влаштована так, що звідти можна знайти дорогу назад.
+However, be careful, as this will waste your time! Godspeed to you.	Але обережно, це забере час! Щасти тобі.
+[Test Hall Staff]	[Працівник екзаменаційної зали]
+Hm? How did you get inside? You're not supposed to be in here, so please leave now.	Гм? Як ти сюди потрапив? Тобі тут не можна, тож вийди, будь ласка.
+Who are you?! This place is for the Swordman Test! You're not allowed to be in here! Leave now!	Ти хто?! Тут проходять тест мечника! Тобі тут не можна! Виходь негайно!
+So are you the one who wants to be a Swordman? Alright! You look reliable!	То це ти хочеш стати мечником? Гаразд! Виглядаєш надійно!
+Try to relax and do your best. This course isn't so difficult.	Розслабся й старайся. Ця траса не така вже й складна.
+Retesting? Try not to worry about it. It's good that you don't back down from a challenge! Here, take these and cheer up!	Перездача? Не переймайся. Добре, що ти не відступаєш перед викликом! Ось, тримай і не сумуй!
+Don't ever give up! Now retesting!	Ніколи не здавайся! Перездача!
+[Mae]	[Мей]
+I sencerely congratulate you for passing the test!	Щиро вітаю тебе зі складанням тесту!
+I already sent your test result to the Job Department.Please inquire at the Officer in Centre.Thank you.	Я вже надіслала результат твого тесту у відділ професій. Звернися до офіцера в центрі. Дякую.
+[Medic]	[Медик]
+Do you surrender?	Здаєшся?
+Bravo! Go for it again!	Браво! Спробуй ще раз!
+[Thief Guide]	[Провідник злодіїв]
+Huh? Do I know you? It's creepy that you seem so familiar. You don't have a twin, do you?	Га? Ми знайомі? Аж моторошно, що ти здаєшся таким знайомим. У тебе ж немає близнюка?
+What, do you want to be a Thief? I'm sorry, but you look like you need more training.	Що, хочеш стати злодієм? Вибач, але, схоже, тобі треба ще потренуватися.
+Take your time and learn all the Basic Skills, will you? Well then, see you later~!	Не поспішай і вивчи всі базові навички, гаразд? Ну, до зустрічі~!
+Well, I got this feeling like you've been through a lifetime of fighting, so I'm promoting you to a Thief right this minute. I better give you tough guys what you want...	Ну, в мене таке відчуття, що ти пройшов ціле життя боїв, тож роблю тебе злодієм просто зараз. Краще дати вам, крутим, те, чого хочете...
+Since you've become a Thief, live as a Thief. Now, go for it! Next~	Раз уже став злодієм, живи як злодій. А тепер уперед! Наступний~
+Hey, dude.	Здоров, чувак.
+Hey, baby~	Привіт, крихітко~
+Hey, baby.	Привіт, крихітко.
+...Hey! You look too goody-goody to want to be a Thief!! Now scram, I'm busy. Next!	...Гей! Ти надто правильний, щоб хотіти стати злодієм!! Вали, я зайнятий. Наступний!
+If you have a problem, feel free to speak to me anytime, alright?	Якщо будуть проблеми, звертайся будь-коли, гаразд?
+What the heck...?	Якого біса...?
+Now, that's	Оце так
+a big sword.	великий меч.
+Trying to make	Щось
+up for something	компенсуєш
+...Buddy?	...друже?
+What's a Mage doin' here? Shouldn't you be doing card tricks elsewhere? Oh well, it's a free country...	Що тут робить маг? Хіба ти не маєш показувати фокуси з картами деінде? Ну, у нас вільна країна...
+Oh wait,	Ой, зачекай,
+it's not...	ні, не вільна...
+Get outta here!	Забирайся звідси!
+Man, shouldn't you	Слухай, хіба ви,
+Archers be playing	лучники, не маєте гратися
+in the forest	в лісі
+or something?	абощо?
+You know we all steal for a living, right? What are you doing in this kinda place, Acolyte?	Ти ж знаєш, що ми всі живемо крадіжками, так? Що ти робиш у такому місці, служителю?
+You're a Merchant,	Ти ж торговець,
+right? Why are you	так? Навіщо ти
+walking into a den	заходиш у кубло
+of Thieves?!	злодіїв?!
+It's like you're begging	Ти ніби благаєш,
+us to steal from you!	щоб ми тебе обікрали!
+Come on, hurry and	Ну ж бо, швиденько
+get outta here~	забирайся звідси~
+Am I dying?	Я що, помираю?
+Why else would a Priest come here? I guess I better start confessing all of my misdeeds.	Інакше навіщо сюди прийшов би священник? Мабуть, час почати сповідатися в усіх своїх гріхах.
+Didn't you use to be one of us?! Man, you changed. You seem real dangerous now...	Хіба ти колись не був одним із нас?! Ого, як ти змінився. Тепер ти здаєшся дуже небезпечним...
+Man, you got real cool all of a sudden! You must have some skills I can only dream of!	Ого, ти раптом став таким крутим! Мабуть, маєш навички, про які я можу лише мріяти!
+*Sigh* Look, there's really no need for you to be in this kind of place. You oughta go where you ought to go.	*Зітхає* Слухай, тобі справді нема чого робити в такому місці. Іди туди, куди тобі треба.
+You gathered Mushrooms for	Ти зібрав гриби для
+the Thief test, right?	тесту злодія, так?
+Here, talk to the other guy right next to me. He's the one in charge of checking your Mushrooms.	Ось, поговори з хлопцем поруч зі мною. Він перевіряє твої гриби.
+So how was the	То як тобі
+Mushroom Farm?	грибна ферма?
+Have any fun?	Було весело?
+Yeah, kinda Cool.	Так, досить круто.
+It was horrible.	Це був жах.
+Heh heh! That's a good attitude. In our line of work, you gotta enjoy getting your hands dirty, one way or another.	Хе-хе! Гарний настрій. У нашій справі треба так чи інакше любити бруднити руки.
+Yeah? I've been there too, so I can see why that place isn't everyone's cup of tea. Still, being a Thief isn't all glamour and trendy night life.	Так? Я там теж бував, тож розумію, чому те місце не всім до смаку. Та все ж бути злодієм — це не лише блиск і модне нічне життя.
+Hey, whaddya doin' here? Aren't you supposed to be gathering Mushrooms? Or did you need it explained to you again?	Гей, що ти тут робиш? Хіба ти не маєш збирати гриби? Чи тобі треба ще раз пояснити?
+No, that's okay.	Ні, не треба.
+*Sigh* Well, there's always one in the bunch. Alright, listen carefully.	*Зітхає* Ну, в кожній групі знайдеться такий. Гаразд, слухай уважно.
+Alright, for your test, you gotta steal Mushrooms from a farm. Don't worry, the guy who owns the farm deserves to be robbed.	Отже, для тесту ти маєш вкрасти гриби з ферми. Не хвилюйся, власник ферми заслуговує, щоб його обікрали.
+Anyway, you gotta gather two kinds of Mushrooms: ^0000FFOrange Net Mushrooms^000000 and ^0000FFOrange Gooey Mushrooms^000000.	Хай там як, треба зібрати два види грибів: ^0000FFOrange Net Mushroom^000000 і ^0000FFOrange Gooey Mushroom^000000.
+Be careful, since there are monsters are the farm that are there to protect the Mushrooms. So this will be no walk in the park.	Обережно, на фермі є монстри, які охороняють гриби. Тож це буде не прогулянка парком.
+When you come back here after gathering Mushrooms, you'll be graded on the Mushrooms you've collected.	Коли повернешся з грибами, тобі поставлять оцінку за зібрані гриби.
+Each Orange Net Mushroom gets you 3 points, and you get 1 point for each Orange Gooey Mushroom. You need a total of 25 points to pass the test.	Кожен Orange Net Mushroom дає 3 бали, а кожен Orange Gooey Mushroom — 1 бал. Щоб скласти тест, потрібно разом 25 балів.
+Go outside and keep going ahead toward the Eastern Field of the Pyramids. Then you will see one of our comrades between two columns.	Вийди назовні й іди прямо до східного поля пірамід. Там побачиш одного з наших товаришів між двома колонами.
+Speak to that guy, and he'll take you to the farm through the backdoor.	Поговори з ним, і він проведе тебе на ферму чорним ходом.
+On that field, I think his coordinates are '^FF0000141, 125^000000.' Just type ^3355FF/where^000000 in the right side of your chat box to check your present coordinates.	На тому полі його координати, здається, «^FF0000141, 125^000000». Просто введи ^3355FF/where^000000 у вікні чату, щоб дізнатися свої поточні координати.
+Huh. For a second there, I thought you had something really important to tell me.	Гм. На секунду я подумав, що ти хочеш сказати мені щось дуже важливе.
+What brings you down	Що привело тебе
+here to this rathole?	в цю нору?
+Are you sure you're	Точно готовий
+ready to try again?	спробувати ще раз?
+Hey, I came here to be a Thief!	Гей, я прийшов стати злодієм!
+Nah, I'm just looking around.	Ні, просто роздивляюся.
+Heh, I like your confidence. Still, you know being a Thief isn't all what it's cracked up to be.	Хе, мені подобається твоя впевненість. Та все ж знай, бути злодієм — не так солодко, як кажуть.
+want to be	хочеш стати
+a Thief?	злодієм?
+No, just wasting your time.	Ні, просто марную твій час.
+Why did you become a Thief?	Чому ви стали злодієм?
+Really...	Справді...
+I can see that.	Це видно.
+Me...?	Я...?
+I had no choice at the time. It was either steal or starve. But it's not like I need to give you my life story.	Тоді в мене не було вибору. Або красти, або голодувати. Але я ж не мушу розповідати тобі історію свого життя.
+So do you want to	То ти хочеш
+apply to become	подати заяву на
+a Thief or not?	злодія чи ні?
+I'm too scared to be a Thief!	Мені надто страшно бути злодієм!
+Alright, tell	Гаразд, скажи
+me your name.	мені своє ім'я.
+Alright, your registration has been processed. Okay, you can begin your test if you're ready.	Гаразд, твою реєстрацію оброблено. Можеш починати тест, якщо готовий.
+Yeah, I'm ready.	Так, я готовий.
+No, I'm not ready yet.	Ні, я ще не готовий.
+Not ready?	Не готовий?
+How can you	Як це ти можеш
+not be ready?!	бути не готовий?!
+Too scared?!?	Надто страшно?!?
+Hahahahahahah!	Ха-ха-ха-ха-ха-ха!
+Oh, please...!	Ой, та годі...!
+That's hilarious!	Це ж уморно!
+Give me	Дай мені
+one second.	секунду.
+Isn't that cute? I can see you're ambitious, but you gotta learn all of the Basic Skills before you can become a Thief.	Як мило! Бачу, ти амбітний, але треба вивчити всі базові навички, перш ніж ставати злодієм.
+Alright. I looked at your Felony Record, and you seem to have a very interesting history. You might have what it takes to be a Thief.	Гаразд. Я подивився твою кримінальну історію, і вона в тебе дуже цікава. Можливо, ти маєш усе, щоб стати злодієм.
+Because I feel like it, I now decree that you have passed this interview. Good work!	Бо мені так хочеться, оголошую, що ти пройшов цю співбесіду. Гарна робота!
+Now, your actual abilities will need to be tested. Do you know anything about the test?	Тепер треба перевірити твої справжні здібності. Знаєш щось про тест?
+Oh yeah? Well, this makes things a lot easier.	Он як? Що ж, так набагато простіше.
+Alright, let me inform you then. Listen carefully. This test decides if you are worthy of becoming a Thief.	Гаразд, тоді поясню. Слухай уважно. Цей тест вирішує, чи гідний ти стати злодієм.
+You will be sneaking to Shibu's Farm. He is the worst Merchant, in terms of character, in Morroc.	Ти прокрадешся на ферму Шибу. Він найгірший за вдачею торговець у Morroc.
+Alright, for your test, you gotta steal Mushrooms from his farm. Don't worry, that guy deserves to be robbed.	Отже, для тесту ти маєш вкрасти гриби з його ферми. Не хвилюйся, той тип заслуговує, щоб його обікрали.
+Don't forget to make plans and prepare yourself before you go inside the Mushroom Farm. Move as quickly as you can and try not to get killed, alright?	Не забудь усе спланувати й підготуватися, перш ніж заходити на грибну ферму. Рухайся якнайшвидше й намагайся не загинути, гаразд?
+[Brad]	[Бред]
+We don't have any special events yet. Come some other time when there's news, alright?	Особливих подій у нас поки немає. Приходь іншим разом, коли будуть новини, гаразд?
+[Comrade]	[Товариш]
+You don't look	Ти не схожий
+like a Thief.	на злодія.
+What the heck are	Що ти взагалі
+you doing here anyway?	тут робиш?
+What's the matter? If you want to be a Thief, speak to the girl beside me.	У чому річ? Якщо хочеш стати злодієм, поговори з дівчиною поруч зі мною.
+Did you pass the interview?	Ти пройшов співбесіду?
+Ah, the guide told me about you. So, let me check your mushrooms...	А, провідник розповів мені про тебе. Отже, перевірю твої гриби...
+What the hell...	Якого біса...
+You don't have any Mushrooms at all! Go back and get them. Otherwise, you won't pass the test and become a Thief!	У тебе взагалі немає грибів! Повертайся й добудь їх. Інакше не складеш тест і не станеш злодієм!
+First, let me check the Orange Net Mushrooms you got.	Спершу перевірю твої Orange Net Mushroom.
+So that would	Тож разом
+bring your total to...	у тебе виходить...
+You got more	У тебе понад
+than 25 points!	25 балів!
+Exactly 25 points!	Рівно 25 балів!
+You did it! Badass!	Ти зміг! Крутяк!
+Definitely less than the 25 points you need to pass. Go out there and get me more Mushrooms!	Явно менше потрібних для складання 25 балів. Іди й добудь мені ще грибів!
+You have passed the official Thief Test. You are now one of us.	Ти склав офіційний тест злодія. Тепер ти один із нас.
+Congratulations on becoming a Thief! From now, be an honorable representative of the Thief's Guild.	Вітаю зі вступом до злодіїв! Віднині будь гідним представником Гільдії злодіїв.
+If you bring disgrace to our guild, you will be killed. I expect you to bring our comrades pride.	Якщо зганьбиш нашу гільдію, тебе вб'ють. Чекаю, що ти принесеш товаришам гордість.
+*Ahem* Welcome to the Guild, comrade! I'm Brad, and I'm in charge of human resources here.	*Кхм* Ласкаво просимо до гільдії, товаришу! Я Бред, відповідаю тут за кадри.
+Here is a small subsidy for a Newbie like you. Spend it whereever you want. Alright then, I'll see you around~	Ось невелика допомога для такого новачка, як ти. Витрачай як хочеш. Ну, ще побачимося~
+[Mr. Irrelevant]	[Пан Недоречний]
+Ah, I see that you are now a Thief. I always knew you'd join us.	А, бачу, тепер ти злодій. Я завжди знав, що ти до нас приєднаєшся.
+Stealing from a Mushroom farm is too easy for you now. You should build up your skills and master our craft.	Красти з грибної ферми тепер для тебе надто просто. Тобі варто розвивати навички й опанувати наше ремесло.
+I could use a good, hard drink.	Я б зараз випив чогось міцного.
+Gimme your money.	Давай свої гроші.
+Kidding, I'm off the clock.	Жартую, я не на зміні.
+WHO YOU CALLING A PSYCHO?!?!	КОГО ТИ НАЗИВАЄШ ПСИХОМ?!?!
+I've got nothing to say to you. Would you mind leaving me alone?	Мені нема чого тобі сказати. Може, даси мені спокій?
+Today looks like a good day to go to the pyramids and hunt with some of my friends.	Схоже, сьогодні гарний день, щоб піти з друзями в піраміди полювати.
+Hahahahaha~!	Ха-ха-ха-ха-ха~!
+passed the test yet?	вже склав тест?
+Alright, I'll let you in...	Гаразд, пропущу тебе...
+You've come to take the test, right? I can see in your eyes that you know something.	Ти ж прийшов скласти тест, так? По очах бачу, що ти дещо знаєш.
+There is this strange smell coming from... You. Now why would that be?	Звідкись іде дивний запах... Від тебе. І чого б це?
+Hey Novice! Why don't you join the ranks of the Thief Guild? You newbies are always welcome to join us and our selfish cause.	Гей, новачку! Чому б тобі не вступити до лав Гільдії злодіїв? Новачкам ми завжди раді в нашій егоїстичній справі.
+You can get more information in the Underground Room in the Pyramid 1 BF.	Більше дізнатися можна в підземній кімнаті на 1-му підземному поверсі піраміди.
+[Master Miller]	[Майстер Міллер]
+I'm a Security Chief and also	Я начальник охорони, а також
+a Gunslinger Instructor, you may call me	інструктор Gunslinger, можеш звати мене
+Master Miller.	майстер Міллер.
+I can't be distracted from my duty	Зараз я не можу відволікатися
+at this moment.	від обов'язків.
+I want to become a Gunslinger.	Я хочу стати Gunslinger.
+Wasting my time is like,	Марнувати мій час — це як
+wasting gold.	марнувати золото.
+Get out of my sight immediatly.	Негайно зникни з моїх очей.
+You still look young	Ти ще молодий на вигляд,
+but the look in your eyes...	але погляд твоїх очей...
+I can sense a powerful force.	Я відчуваю могутню силу.
+Hmm...Okay.	Гм... Гаразд.
+First, if you have the will to become a Gunslinger	По-перше, якщо маєш волю стати Gunslinger,
+you will need to go through some tests	тобі доведеться пройти кілька тестів,
+and also interview and Training Sessions.	а також співбесіду й тренування.
+No, I need time to think.	Ні, мені треба подумати.
+Hmm..Is that so.	Гм... Он як.
+Well, it is important...	Що ж, це важливо...
+Think carefully and if you have the spirit,	Добре подумай, і якщо маєш дух,
+please, come back later.	будь ласка, повертайся пізніше.
+Hmm. Okay.	Гм. Гаразд.
+deliver this letter I am giving to you	віднеси цього листа, якого я тобі даю,
+to Payon's Alchemist,	алхіміку в Payon,
+'The Wise Bull Horn'	«Мудрому Бичачому Рогу»,
+and hand the letter to him.	і віддай листа йому.
+He will judge you and	Він тебе оцінить і
+will report back to us if 	повідомить нам, чи
+you are up to our standards.	ти відповідаєш нашим стандартам.
+Allright, I'll do that.	Гаразд, зроблю.
+Hurry up and get moving.	Поспішай і рушай.
+'The Wise Bull Horn' is	«Мудрий Бичачий Ріг»
+currently in Payon.	зараз у Payon.
+I guess he gave you	Мабуть, він дав тобі
+some errands to run.	кілька доручень.
+I think he saw potential in you.	Гадаю, він побачив у тобі потенціал.
+That's a lot of errands	Це багато доручень
+I already told you, the	Я ж казав,
+old man is pretty serious.	старий досить суворий.
+Perform your task well.	Добре виконай завдання.
+Mm~ I'll be waiting for your news.	М-м~ Чекатиму на твої новини.
+I hope you'll become one of us.	Сподіваюся, ти станеш одним із нас.
+We'll be practically family..	Ми будемо майже сім'єю..
+Learn all your Basic Skills first!!	Спершу вивчи всі базові навички!!
+Ohh, I see you got something from the old man	О, бачу, ти щось отримав від старого
+This is rare.	Це рідкість.
+Under normal circumstances...	За звичайних обставин...
+this would not be allowed...	такого б не дозволили...
+Nice, nice.	Добре, добре.
+Mm..Okay.	М-м.. Гаразд.
+The old man gave his	Старий дав своє
+blessings, so I do not have any	благословення, тож у мене немає
+reason to reject your application.	причин відхиляти твою заяву.
+Okay, from now on you'll be a Gunslinger.	Гаразд, віднині ти Gunslinger.
+From now on, you are a gunslinger.	Віднині ти стрілець.
+After this, for every moment that you live,	Відтепер кожну мить свого життя
+remember can never leave your side	пам'ятай: те, що ніколи не покине тебе, —
+is your gun. We must remember the gun	це твоя зброя. Треба пам'ятати, що зброя
+and even every one of its bullets	і навіть кожна її куля
+has its own product number,	має власний серійний номер,
+and can be checked up by us.	і ми можемо її відстежити.
+For purchasing guns and ammo	Купувати зброю й набої
+the only place you can buy them	можна лише
+is from our special gunslinger	в спеціальних крамницях гільдії
+guild stores in various places.	стрільців у різних місцях.
+Of course, this is tedious.	Звісно, це морока.
+But this is all to...	Але все це для того...
+not let these guns	щоб ця зброя не
+fall in the wrong hands, so	потрапила в погані руки, тож
+please forgive us for any inconvenience.	вибач за незручності.
+There are also	Є й
+other reasons.	інші причини.
+You'll no doubt find some of them	Деякі з них ти, певно, ще дізнаєшся
+These are all the instructions	Усе це — вказівки
+from Lady Celena, our	леді Селени, нашої
+guild leader.	голови гільдії.
+After a bit of time	Трохи згодом
+we will give you missions.	ми дамо тобі завдання.
+You will understand more	Тоді ти зрозумієш більше
+I'm sure we'll see each other again.	Певен, ми ще побачимося.
+So here's to a nice time	Тож за гарну
+working together.	спільну роботу.
+Hmm, I think you	Гм, гадаю, у тебе
+have the potential	є потенціал,
+but you're not yet strong enough.	але ти ще недостатньо сильний.
+Keep getting stronger and	Ставай сильнішим і
+come back later.	повертайся пізніше.
+Oh~ It's been a long time~	О~ Давненько не бачилися~
+So, how have your travels been?	То як твої мандри?
+Remember, always take care	Пам'ятай, завжди доглядай
+of your gun.	за своєю зброєю.
+Ouch~	Ой~
+How did a baby come here~	Звідки тут узялося маля~
+Peekaboo~	Ку-ку~
+Where's your mommy~	Де твоя мама~
+It's a dangerous place here.	Тут небезпечно.
+Go play somewhere else.	Іди грайся деінде.
+Don't get distracted with me.	Не відволікайся на мене.
+Get on with your traveling.	Продовжуй свою подорож.
+[The Wise Bull Horn]	[Мудрий Бичачий Ріг]
+Zzz...Zzz	Хр-р...Хр-р
+...Hmm... Young one	...Гм... Юначе
+What is it that you want.	Чого ти хочеш.
+Mr. Miller sent me here.	Мене прислав пан Міллер.
+Miller...	Міллер...
+Mm...Hmm. So Dark Fox	М-м... Гм. Отже, Темний Лис
+sent you here...	прислав тебе сюди...
+He is wise and cunning...	Він мудрий і хитрий...
+that is willing to sacrifice himself for his teammates.	готовий пожертвувати собою заради товаришів.
+mm...If he sent you..	м-м... Якщо він тебе прислав..
+Then you should be rather capable...	То ти маєш бути досить здібним...
+Wait...come closer...	Зачекай... підійди ближче...
+mmm...	м-м-м...
+mmmmm....	м-м-м-м-м....
+mmm...Bright eyes and...	м-м-м... Ясні очі й...
+a serious face...also...	серйозне обличчя... а також...
+a very good attitude...a good sense of...	дуже гарне ставлення... добре почуття...
+responsibility...	відповідальності...
+But still not enough.	Але все ж замало.
+Lack of experience...	Бракує досвіду...
+And you still don't have the blessing of the land...	І благословення землі в тебе ще немає...
+You'll get injured at this rate...	Так ти поранишся...
+Very well, I shall craft you a gift...	Добре, я зроблю тобі подарунок...
+If you wish to follow this path...	Якщо хочеш іти цим шляхом...
+Gather 3 Rainbow Shells,	Збери 3 Rainbow Shell,
+10 Shells, 3 Feathers,	10 Shell, 3 Feather,
+1 Trunk, 3 Zargons, and 3 Green Herbs,	1 Trunk, 3 Zargon і 3 Green Herb,
+then bring them to me.	і принеси їх мені.
+If you show the gift that you just received	Якщо покажеш подарунок, який щойно отримав,
+to Dark Fox. Then he will definitely...	Темному Лису, він неодмінно...
+accept you.	прийме тебе.
+-I'll need-	-Мені потрібно-
+-3 Rainbow Shells-	-3 Rainbow Shell-
+-10 Shells, 3 Feathers-	-10 Shell, 3 Feather-
+-1 Trunk, 3 Zargons,-	-1 Trunk, 3 Zargon,-
+-and 3 Green Herbs.-	-і 3 Green Herb.-
+Oh...give them to me.	О... дай їх мені.
+There is time to be consumed to	Щоб зробити подарунок, потрібен
+make the gift, wait for a while.	час, зачекай трохи.
+Mm...You came right on time.	М-м... Ти прийшов саме вчасно.
+The preparation finished just now.	Підготовка щойно закінчилася.
+It is a rather simple gift.	Це досить простий подарунок.
+But that's because I haven't worked in so long.	Але це тому, що я давно не працював.
+Ahh...I feel tired now...	Ах... Тепер я втомився...
+The last time I crafted this...	Востаннє я робив таке...
+Was well over ten years ago.	понад десять років тому.
+I also followed this path once...	Я теж колись ішов цим шляхом...
+and I once battled...	і колись бився...
+with such an item.	з такою річчю.
+Meeting Celena's father	Зустріч із батьком Селени
+feels just like yesterday,	ніби вчора була,
+time really flies.	час справді летить.
+Like the smooth western wind.	Як лагідний західний вітер.
+Though there would always be painful	Хоч завжди лишаються болісні
+memories...but my followers...	спогади... але мої послідовники...
+especially people like...	особливо такі, як...
+Celena and Dark Fox.	Селена й Темний Лис.
+Ahh, young people, and my followers...	Ах, молоді люди, мої послідовники...
+I thank you...	дякую вам...
+Though now, I am already old...	Хоча тепер я вже старий...
+In a short while...	Незабаром...
+I will return...to the land	я повернуся... до землі
+I feel so tired...	Я так утомився...
+I'm so sorry...but if you could...	Мені дуже прикро... але якби ти міг...
+Promise me something...	Пообіцяй мені дещо...
+Promise to do...something for me.	Пообіцяй зробити... дещо для мене.
+I suddenly feel like...	Мені раптом захотілося...
+drinking a glass of milk.	випити склянку молока.
+Take it as a request...from an old man.	Сприйми це як прохання... від старого.
+-Let's get a glass of Milk-	-Добудьмо склянку Milk-
+For 'The Wise Bull Horn'.-	для «Мудрого Бичачого Рогу».-
+-for 'The Wise Bull Horn'.-	-для «Мудрого Бичачого Рогу».-
+You are truly a kind young man.	Ти справді добрий юнак.
+Now get on the road.	А тепер рушай у дорогу.
+Take this Gift made bye me	Візьми цей подарунок, зроблений мною,
+and show it to Dark Fox.	і покажи його Темному Лису.
+You have my blessings	Маєш моє благословення
+to become a Gunslinger.	стати Gunslinger.
+Ee~~Ye~Ee~~ Hooma~ Raa~~Nae~Eee~~	І-і~~Є~І-і~~ Хума~ Ра-а~~Не~І-і~~
+-Singing a weird-	-Співає якусь дивну-
+-song-	-пісню-
+-'The Wise Bull Horn'. I feel strange.-	-«Мудрий Бичачий Ріг». Мені якось дивно.-
+-Let's take the Gift-	-Віднесімо подарунок-
+-to Mr.Miller now.-	-пану Міллеру.-
+-'The Wise Bull Horn'.-	-«Мудрий Бичачий Ріг».-
+-I feel strange.-	-Мені якось дивно.-
+Mm...It's been a while.	М-м... Давненько.
+Hopefully you'll become a strong Gunslinger.	Сподіваюся, ти станеш сильним Gunslinger.
+[Akagi]	[Акаґі]
+Some force must have lead your feet to this dark alley because you are needed here.	Якась сила привела тебе в цей темний провулок, бо ти тут потрібен.
+Would you like to walk the path of Patience?	Бажаєш пройти шляхом Терпіння?
+No, I don't want to go.	Ні, не хочу.
+Yep, I'll walk the path.	Так, я пройду цим шляхом.
+Then farewell.	Тоді прощавай.
+Very well, I'll send you over right away.	Добре, зараз же тебе відправлю.
+This isn't where you should be.	Тобі тут не місце.
+Come back after you've become stronger.	Повертайся, коли станеш сильнішим.
+Go back to where you came from.	Повертайся туди, звідки прийшов.
+[Cougar Gai]	[Кугуар Ґай]
+What the~!!	Що за~!!
+You can see me!	Ти мене бачиш!
+Toriyaaa~!	Торія-а-а~!
+-He throws a bundle of wooden chopsticks at you-	-Він кидає у вас жмут дерев'яних паличок для їжі-
+-Dart dart dart!-	-Дзинь-дзинь-дзинь!-
+Oww~!	Ой~!
+Jeez~! What do you think you're doing!	Та що ж це~! Що ти собі думаєш!
+I see you're not a hitman sent to kill me.	Бачу, ти не найманий убивця, посланий мене вбити.
+Oh jeez... What did I get myself into.	Ох... І у що я вплутався.
+This guy is nuts.	Цей тип ненормальний.
+Hasn't even seen me and is throwing stuff around...	Навіть не подивився на мене, а вже кидається речами...
+Urrgh~! Anger, anger~~	Гр-р~! Лють, лють~~
+My forever rival and enemy...	Мій вічний суперник і ворог...
+Field Cat Joe!	Польовий Кіт Джо!
+Gahhhhh~~~!!!	А-а-а-а~~~!!!
+Urrgh~Urrgh~	Гр-р~Гр-р~
+Pft! Pft! Pft~	Пф! Пф! Пф~
+-What the.. He's not listening to me at all-	-Що за.. Він мене зовсім не слухає-
+What the! Who are you?!	Що за! Ти хто такий?!
+And how did you get so close to me out of nowhere?	І як ти так підкрався до мене нізвідки?
+Take this!	Тримай!
+Agh~	А-а~
+Ugh, please, can you quit that?	Ох, будь ласка, можеш припинити?
+What you've done so far, anyway...	Те, що ти досі зробив, хай там як...
+Oho	Ого
+What incredible skill~	Яка неймовірна майстерність~
+You've evaded all my techniques.	Ти ухилився від усіх моїх прийомів.
+- What techniques is he talking about? -	- Про які прийоми він говорить? -
+- And he's still not listening to me... -	- І він досі мене не слухає... -
+Hmm~ Yes~	Гм~ Так~
+Do you have some business with me?	У тебе до мене якась справа?
+Ah...umm...	А... е-е...
+I came to see you because I want to be a Ninja.	Я прийшов до вас, бо хочу стати ніндзя.
+Oho~ You've come to the right person.	Ого~ Ти прийшов до потрібної людини.
+But!	Але!
+It might be a little tough.	Це може бути трохи важко.
+Huh~ Why~	Га~ Чому~
+First off, I don't know if I can really trust you, and in my opinion..	По-перше, не знаю, чи можу тобі справді довіряти, а як на мене..
+It seems you don't have enough experience.	Схоже, тобі бракує досвіду.
+So that's why i'm going to say..	Тож ось що я скажу..
+Go!!! Get Lost~!	Геть!!! Забирайся~!
+Hmm yes...	Гм, так...
+That's my final word.	Це моє останнє слово.
+Well, get going if you understood.	Що ж, якщо зрозумів — рушай.
+As you can see, I'm a very busy person...	Як бачиш, я дуже зайнята людина...
+I have a lot of enemies around me, so I can't let my guard down for a single moment.	Довкола мене багато ворогів, тож я не можу втратити пильність ані на мить.
+I'm better leave to train for my next duel.	Краще піду тренуватися до наступного поєдинку.
+Yioooop~!	Йо-о-оп~!
+Next time I will win for sure!	Наступного разу я точно переможу!
+Just you wait!	Ось побачиш!
+Field Cat Joe ?	Польовий Кіт Джо?
+Why are you fighting with a cat?	Чому ви б'єтеся з котом?
+Huh? Oh oops! Hahaha~ Hehe~	Га? Ой! Ха-ха-ха~ Хе-хе~
+Field Cat is that guy nickname.	Польовий Кіт — це прізвисько того типа.
+He's a very mischievous fellow.	Він дуже пустотливий.
+Ther's not a method he won't use to win.	Немає такого способу, яким він не скористався б, щоб перемогти.
+And not only that -- The skills he uses are very brilliant and very strong.	І не лише це — прийоми, якими він користується, блискучі й дуже сильні.
+It just so happens him and I have run out of Shuriken and Scrolls, so we're in a truce. Haha.	Так склалося, що в нас обох скінчилися сюрикени й сувої, тож у нас перемир'я. Ха-ха.
+Well, if you really want to become a Ninja, how about you do me a favor?	Що ж, якщо справді хочеш стати ніндзя, може, зробиш мені послугу?
+If you fulfill this favor well, then although I can't make you a ninja, I can teach you a few techniques. You never know!	Якщо добре виконаєш прохання, то хоч ніндзя я тебе й не зроблю, але кілька прийомів навчу. Хтозна!
+Accept to do the favor	Погодитися виконати прохання
+Refuse to do the favor	Відмовитися
+Hmm... Ok.	Гм... Гаразд.
+Ok.. Very well.	Гаразд.. Добре.
+Then deliver this letter to Field Cat Joe.	Тоді віднеси цього листа Польовому Коту Джо.
+It just says in there that until we're prepared, we should consider a truce.	Там лише сказано, що поки ми не підготуємося, варто подумати про перемир'я.
+Absolutely make sure to bring back his reply.	Обов'язково принеси назад його відповідь.
+By the way, my sources told me Field Cat Joe has gone to Einbroch.	До речі, мої джерела кажуть, що Польовий Кіт Джо подався в Einbroch.
+Not sure why he went there though...	Не знаю, чого він туди пішов...
+He's pretty good in changing his appearance,	Він добре вміє змінювати зовнішність,
+so it might be very difficult to find him.	тож знайти його може бути дуже важко.
+You'll have to look with your eyes peeled and search. He likes high places.	Доведеться пильно шукати. Він любить високі місця.
+Look around well.	Добре роздивляйся.
+Ok~	Гаразд~
+I don't wish to simply learn a few techniques.	Я не хочу просто вивчити кілька прийомів.
+I'll go find someone else.	Піду пошукаю когось іншого.
+Find somebody else.	Шукай когось іншого.
+I guess I wasted my breath.	Мабуть, я даремно витрачав слова.
+Well, off with you now.	Що ж, іди собі.
+Hmm... It's nothing I need immediately, but do hurry.	Гм... Мені це не терміново, але поквапся.
+Field Cat Joe is at Einbroch.	Польовий Кіт Джо в Einbroch.
+Don't forget to bring me back his reply.	Не забудь принести мені його відповідь.
+I have to make sure he doesn't claim otherwise later.	Мушу переконатися, що потім він не скаже інакше.
+Did you bring me back his reply?	Ти приніс мені його відповідь?
+Ohh. I see you've met him and brought me his reply.	О. Бачу, ти його зустрів і приніс відповідь.
+Well... Let's See.	Що ж... Подивімося.
+- Rip rip... -	- Шурх-шурх... -
+- He carefully reads the letter you brought to him -	- Він уважно читає листа, якого ви принесли -
+Ugh~!!! How can this be!	А-а~!!! Як таке можливо!
+He refused my request for a short truce!!!	Він відхилив моє прохання про коротке перемир'я!!!
+Did he remake his Kunai?	Він що, переробив свої кунаї?
+What now...	Що ж тепер...
+I'm sorry, but I'd appreciate it if you can do me a favor.	Вибач, але я був би вдячний, якби ти зробив мені послугу.
+I need to create weapons to fight against that Bastard Joe but I don't have enough ingredients.	Мені треба зробити зброю для бою з цим негідником Джо, але бракує інгредієнтів.
+If you can get me these ingredients, then i'll acknowledge your abilities and make you a ninja.	Якщо добудеш мені ці інгредієнти, я визнаю твої здібності й зроблю тебе ніндзя.
+What I need is...	Мені потрібно...
+1 Phracon and 5 Cyfar.	1 Phracon і 5 Cyfar.
+Time is of the essence, so please hurry.	Час не чекає, тож поспішай.
+Wait!!	Зачекайте!!
+Those are...	Це ж...
+What's the matter? Is there a problem?	У чому річ? Якась проблема?
+I just got these ingredients for Joe...	Я щойно добув ці інгредієнти для Джо...
+Uggghhhh...	А-а-а-а...
+What did you say?!!!	Що ти сказав?!!!
+Then by sending you to him, I've ended up helping him...!	Тобто, відправивши тебе до нього, я йому ж і допоміг...!
+Aaahhh...	А-а-а...
+Why, why~ What a fool I am! An Idiot! A moron!!	Чому, чому~ Який я дурень! Ідіот! Бовдур!!
+Ah.. Ah.. I'll calm down.	А.. А.. Заспокоюся.
+Hugh.. Hugh..	Ху.. Ху..
+You must help me, for now.	Поки що ти мусиш мені допомогти.
+Since things have become like this, there's no time to explain now.	Раз уже так вийшло, пояснювати нема часу.
+Hurry and get me what I need.	Швидше добудь мені те, що треба.
+Uhh...Sure..	Е-е... Звісно..
+Hurrrry~~!!	Швидше~~!!
+- Let's bring Mr. Gai 1 Phracon -	- Принесімо пану Ґаю 1 Phracon -
+- And 5 Cyfars -	- І 5 Cyfar -
+Get me 1 Phracon and 5 Cyfars.	Добудь мені 1 Phracon і 5 Cyfar.
+What you have isn't what I said I need before.	Те, що в тебе є, — не те, що я казав.
+It's urgent, so please hurry.	Це терміново, тож поспішай.
+Please come back after you've learned all the basic skills.	Повертайся, коли вивчиш усі базові навички.
+Oh, Did you bring me the things I need?	О, ти приніс мені потрібне?
+Hmm~ I see you've brought me what I need.	Гм~ Бачу, ти приніс те, що мені треба.
+Whew~ You've made it in time.	Фух~ Ти встиг вчасно.
+You work better than I thought.	Ти працюєш краще, ніж я думав.
+As promised, I'll officially turn you into a Ninja.	Як і обіцяв, офіційно зроблю тебе ніндзя.
+Let me properly introduce myself.	Дозволь як слід відрекомендуватися.
+I am an Upper Rank Ninja from the Doga Ninja Clan of the East.	Я ніндзя вищого рангу зі Східного клану ніндзя Дога.
+I'm operating as a Search Captain to find Kazuma-san, the leader of the village I'm from.	Я дію як капітан пошуку, щоб знайти Кадзуму-сана, голову мого рідного села.
+Tell you the truth, there's a lot of complication going on internally in the Ninja Clan lately, which was why I was hesitant to allow you to become a Ninja.	Правду кажучи, останнім часом у клані ніндзя багато внутрішніх негараздів, тому я вагався, чи дозволити тобі стати ніндзя.
+But seeing how Joe has complimented you highly and have completed my request well, I've changed my mind.	Але бачачи, як високо оцінив тебе Джо й як добре ти виконав моє прохання, я передумав.
+Being a Ninja is a lonely job.	Бути ніндзя — самотня робота.
+You must value your jobs but also never forget your humanity.	Ти маєш цінувати свою справу, але й ніколи не забувати про людяність.
+You're in for a lot of struggle from here on.	Відтепер на тебе чекає багато боротьби.
+Although we keep our identity secret, we operate in every single town.	Хоч ми й приховуємо, хто ми, ми діємо в кожному місті.
+The creation and usage of the basic equiptment of Ninjas is kept secret.	Виготовлення й використання базового спорядження ніндзя тримають у таємниці.
+The purchase and sale of Ninja gear is strictly regulated, so try to be careful.	Купівля й продаж спорядження ніндзя суворо регулюються, тож будь обережним.
+Well, I hereby recognize you as a member of the Doga Ninja Clan.	Що ж, цим я визнаю тебе членом клану ніндзя Дога.
+Be quick as a Hawk from the Wind of the East.	Будь швидким, як яструб зі східного вітру.
+And light as a Leaf wavering in the Wind of the West!!	І легким, як листок, що тремтить на західному вітрі!!
+Haaa!!!!	Ха-а!!!!
+It looks like you need to train more.	Схоже, тобі треба ще потренуватися.
+Come back after you gained more muscle.	Повертайся, коли наростиш більше м'язів.
+Hmm, how have you been?	Гм, як ти?
+You don't know when and where you may be asked to go on a mission, so don't put off your training for a single day.	Невідомо, коли й куди тебе можуть послати на завдання, тож не відкладай тренування ані на день.
+What the...! A super baby!	Що за...! Супер-малюк!
+Has this location been so exposed that even babies know where it is?	Невже про це місце вже знають навіть немовлята?
+Oh no~ Ah no~	Ой ні~ А ні~
+What the.. What's that stench?!	Що за.. Що це за сморід?!
+I was wondering what was causing that stench -- it was you.	Я думав, звідки той сморід, — а це ти.
+Why, you're so young, there's still a milk mustache on your lips from drinking from your mother's bosoms.	Та ти ж такий малий, у тебе ще молочні вуса на губах від маминих грудей.
+Get lost, squirt.	Геть, малявко.
+[Crimson Panther Joe]	[Багряна Пантера Джо]
+Oh, I see you've become a Ninja	О, бачу, ти став ніндзя
+There will be many hardships in the future, so don't slack off in training.	Попереду буде багато труднощів, тож не лінуйся тренуватися.
+Hyaa~ This sure is a high spot.	Хія~ Оце так високе місце.
+I've been to many different lands, but this is the highest place I've found so far.	Я бував у багатьох краях, але вищого місця досі не знаходив.
+My only regret is that I can't spend more time looking around this spectacular view...	Шкода лише, що не можу довше милуватися цим чудовим краєвидом...
+Hiyaa~ This sure is a high place, right?	Хія~ Оце так високе місце, правда?
+I've traveled to many countries, but this is the first time I've seen such a tall building.	Я подорожував багатьма країнами, але такої високої будівлі бачу вперше.
+The air is clean, the town is quiet, and all the houses are short and cozy where I come from.	Там, звідки я, повітря чисте, місто тихе, а всі будинки низенькі й затишні.
+Ah! No way!	А! Не може бути!
+Amatsu?!!!	Amatsu?!!!
+Not Amatsu...	Не Amatsu...
+Then are you from Izlude?	То ви з Izlude?
+Yes, that's correct.	Так, правильно.
+I'm from Izlude.	Я з Izlude.
+Due to personal reasons, I'm temporarily visiting this resource-rich country.	З особистих причин я тимчасово відвідую цю багату на ресурси країну.
+Oh, do you happen to know a person named Field Cat Joe?	О, ви часом не знаєте людину на ім'я Польовий Кіт Джо?
+He's a Ninja from Amatsu	Він ніндзя з Amatsu
+I need to find him.	Мені треба його знайти.
+I don't know. I've never heard of such a name.	Не знаю. Ніколи не чув такого імені.
+I guess you must have some important reason why you must meet that person.	Мабуть, у вас є важлива причина зустрітися з тією людиною.
+Yes. I have to deliver this letter to him so that I may become a Ninja too.	Так. Я маю віддати йому цього листа, щоб і собі стати ніндзя.
+Hmm... Judging by your clothes, I see you're a traveler too.	Гм... Судячи з одягу, ви теж мандрівник.
+Come to think of it, you may be able to find the person you are looking for.	Якщо подумати, ви, можливо, знайдете людину, яку шукаєте.
+I think I may have met him once in this village.	Здається, я якось зустрічав його в цьому селі.
+I'd like to help you find him together, but I still have some things to do first...	Я б охоче допоміг вам шукати разом, але спершу маю дещо зробити...
+If you help me out with what I'm doing, then I will search for Crimson Panther Joe with you.	Якщо допоможете мені з моєю справою, я пошукаю Багряну Пантеру Джо разом із вами.
+I'll just search for him alone.	Я пошукаю його сам.
+Ok, I'll help you.	Гаразд, я допоможу.
+Ah, I understand.	А, розумію.
+Good luck looking for him. If you need help later, come and talk to me before I leave...	Удачі в пошуках. Якщо згодом знадобиться допомога, поговоріть зі мною, поки я не поїхав...
+Hmm.. Let's see.	Гм.. Подивімося.
+I've come here to gather some raw materials so that I may create something I need.	Я приїхав сюди назбирати сировини, щоб зробити дещо потрібне.
+I will be seeking the materials I need too, but I'm always running short in raw materials.	Я й сам шукатиму потрібні матеріали, але сировини мені завжди бракує.
+I'd be grateful if you could find me 1 Phracon and 5 Cyfar.	Я був би вдячний, якби ви знайшли мені 1 Phracon і 5 Cyfar.
+- Let's go find 1 Phracon and 5 Cyfar.-	- Знайдімо 1 Phracon і 5 Cyfar.-
+I asked for 1 Phracon and 5 Cyfar.	Я просив 1 Phracon і 5 Cyfar.
+It looks like you didn't gather the amount I've requested.	Схоже, ви зібрали не стільки, скільки я просив.
+I don't need it immediately, but I'd appreciate it if you could get those items for me.	Мені це не терміново, але буду вдячний, якщо дістанете ці предмети.
+I see you've accurately brought back what I need.	Бачу, ви точно принесли те, що мені треба.
+Hmm... Very well.	Гм... Добре.
+You've brought me the things I need, so I will not help you. Hmm...	Ви принесли мені потрібне, тож допомагати вам я не буду. Гм...
+Let's see that letter.	Подивімося на того листа.
+Hmm? Are you perhaps here because Gai sent you here?	Гм? Ви часом не тут, бо вас прислав Ґай?
+Gasp... Then you're Field Cat...	Ах... То ви Польовий Кіт...
+I'm not Field Cat Joe, but Crimson Panther Joe.	Я не Польовий Кіт Джо, а Багряна Пантера Джо.
+The only person who teases me as 'Field Cat' is Gai. Haha.	Єдиний, хто дражнить мене «Польовим Котом», — це Ґай. Ха-ха.
+Sigh... Is that how it is?	Ох... Ось воно як?
+If you want to become a Ninja, you can't just trust your eyes.	Якщо хочете стати ніндзя, не можна вірити лише очам.
+Very few Ninjas, if any, where the stereotypical outfits depicted in picture books. And even if they did, you'd be lucky to spot one.	Мало хто з ніндзя, якщо взагалі хтось, носить типовий одяг із книжок із картинками. А навіть якби й носили, вам пощастило б такого помітити.
+Don't forget that as soon as you reveal your identity as a Ninja, your life is at stake.	Не забувайте: щойно ви розкриєте, що ви ніндзя, ваше життя під загрозою.
+Even who I've said I am or anything I've said so far could be false.	Навіть те, ким я назвався, і все, що я досі сказав, може бути неправдою.
+Ok...	Гаразд...
+Well, Let's see it -- that letter.	Що ж, покажіть — того листа.
+Ah, Yes.	А, так.
+Here.	Ось.
+-Rustle, rustle -	-Шурх, шурх -
+Hmm~~ Let's see...	Гм~~ Подивімося...
+I was thinking it might be another one of Gai's childish challenge letters, but I see it's a letter requesting truce.	Я думав, це черговий дитячий виклик від Ґая, але бачу, що це лист із проханням про перемир'я.
+But there's no need for a truce for me...	Але мені перемир'я ні до чого...
+Thanks to you, I've already acquired all the raw materials needed to create a Kunai. Haha~	Завдяки вам я вже маю всю сировину для кунаїв. Ха-ха~
+I'll write you a reply, regardless. Seeing how you've acquired my raw materials so quickly, with a bit of a sharper eye, I believe you could become an excellent Ninja.	Та відповідь я вам усе одно напишу. Раз ви так швидко дістали мені сировину, гадаю, з трохи пильнішим оком ви станете чудовим ніндзя.
+I'll write you a response to Gai's letter right now.	Зараз же напишу вам відповідь на лист Ґая.
+Hmm Hmm...	Гм-гм...
+...Scribble... Scribble...	...Шкряб... Шкряб...
+Here. Here it is.	Ось. Ось воно.
+You'll know what's written inside as soon as you show *him* the letter.	Що там написано, дізнаєтеся, щойно покажете *йому* листа.
+- You recieve the letter that Joe-	- Ви отримуєте листа, якого Джо -
+- has just now scribbled down -	- щойно нашкрябав -
+- on paper.-	- на папері.-
+Well, you better get a move on.	Що ж, краще поспішайте.
+If you want to become a Ninja.	Якщо хочете стати ніндзя.
+And if you do become a Ninja, we may end up meet each other frequently.	А якщо станете ніндзя, ми, можливо, часто бачитимемося.
+I'll be looking forward to it.	Чекатиму на це.
+Yes... Well, I better get going...	Так... Що ж, мені час іти...
+Ah, It would probably take you a considerably long time to reach Amatsu.	А, до Amatsu вам, мабуть, добиратися досить довго.
+We'll meet again..	Ми ще зустрінемося..
+Hmm, I don't know what happened, but it seems you've returned to me without reaching Gai first.	Гм, не знаю, що сталося, але, схоже, ви повернулися до мене, так і не дійшовши до Ґая.
+If you would like, I can send you to amatsu again.	Якщо хочете, можу знову відправити вас в Amatsu.
+I'll take you back to Amatsu.	Я перенесу вас назад в Amatsu.
+Yes, please send me to Amatsu.	Так, відправте мене в Amatsu.
+Decisions are best when decided yourself.	Найкращі рішення — ті, що ухвалюєш сам.
+I will now send you to Amatsu.	Зараз відправлю вас в Amatsu.
+Is Gai bothering you with a lot of bothersome tasks?	Ґай досаджає вам купою набридливих доручень?
+Don't give up -- it'll all come in handy during your training.	Не здавайтеся — усе це знадобиться у вашому тренуванні.
+[Phoenix]	[Фенікс]
+This land. Our once	Ця земля. Наш колись
+beautiful world as been	прекрасний світ
+stained by evil: there are	заплямоване злом: забагато
+too many men corrupted by	людей зіпсовано
+darkness, too many monsters	темрявою, забагато монстрів
+threatening the innocent...	загрожує безневинним...
+The havoc that reigns in this	Хаос, що панує в цьому
+world is too much for normal	світі, — непосильний для звичайних
+humans, which cannot stand	людей, які не можуть
+up for themselves against such	захиститися від такої
+overwhelming odds. Still, one	нищівної переваги. Та все ж
+must aspire to overcome them.	треба прагнути її здолати.
+And so, I've dedicated	Тож я присвятив
+myself to becoming stronger.	себе тому, щоб ставати сильнішим.
+I have been training to achieve	Я тренуюся, щоб досягти
+enlightenment, developing an art	просвітлення, розвиваючи мистецтво,
+to hone the mind and body that	що гартує розум і тіло, яким
+I wish to share with the world.	я хочу поділитися зі світом.
+I may not be able to change	Можливо, сам я не зміню
+the world on my own, but I'll	світ, але я ніколи
+never stop training myself	не перестану тренуватися
+spiritually and physically.	духовно й фізично.
+I know that the answer	Знаю, що відповідь
+will come in time...	прийде з часом...
+If you have not decided on	Якщо ти ще не обрав
+the path you wish to take in	шлях, яким хочеш іти в
+life, I'd like you to consider	житті, подумай про те, щоб
+becoming a practitioner of my	стати прибічником мого
+art. It won't be easy, but it will	мистецтва. Це буде нелегко, але
+lead you to great strength...	приведе тебе до великої сили...
+Okay, I will join you.	Гаразд, я приєднаюся.
+Very well... I accept you	Добре... Я приймаю тебе
+as my student. In beginning	в учні. На початку
+training, your physical body	тренувань твоє тіло
+must first be conditioned in	треба спершу підготувати,
+order to perform the skills	щоб виконувати навички,
+that you will be learning.	яких ти навчишся.
+The mind is not necessarily	Розум не обов'язково
+bound to the limits of the body,	обмежений межами тіла,
+but you will never fulfill your	але ти ніколи не розкриєш
+true potential without integrating	свого справжнього потенціалу, не поєднавши
+mind and body. Go, gain ^ff00001 more	розум і тіло. Іди, здобудь ^ff0000ще 1
+Base Level^000000, and then return.	базовий рівень^000000, а тоді повертайся.
+I understand this is not an	Розумію, для новачків це
+easy task for Novices, but you	нелегке завдання, але ти
+must ready yourself for the	мусиш підготуватися до
+hardship for this job. I shall	труднощів цієї професії. Я
+expect you to be stronger	чекатиму, що ти будеш сильнішим,
+the next time we meet.	коли ми зустрінемося знову.
+I understand. One's life can	Розумію. Життя може
+take many paths, but you can	мати багато шляхів, але
+only choose to travel on one	йти можна лише одним
+at a time. I hope that you work	за раз. Сподіваюся, ти йтимеш
+towards enlightenment in your	до просвітлення
+very own way, adventurer.	своїм власним шляхом, мандрівнику.
+How unfortunate!	Як шкода!
+You're not yet ready to	Ти ще не готовий
+begin training under my	почати тренуватися під моїм
+tutelege with your current	керівництвом із нинішнім
+Job Level. Please return when you	рівнем професії. Повертайся, коли
+reach Job Level 9 or higher.	досягнеш 9 рівня професії або вище.
+It seems that you have already	Схоже, ти вже
+chosen a path of life..	обрав свій шлях у житті..
+You must gain ^ff00001 more	Ти маєш здобути ^ff0000ще 1
+Base Level^000000 to prove that	базовий рівень^000000, щоб довести, що
+you can endure the hardship	витримаєш труднощі,
+that entails this job. Never	які несе ця професія. Ніколи
+neglect your training.	не занедбуй тренування.
+Good I sense that you	Добре, я відчуваю, що ти
+are more in tune with your	краще відчуваєш свою
+inner strength. That is the	внутрішню силу. Це
+natural result of leveling up.	природний наслідок підвищення рівня.
+We're ready to proceed with	Ми готові перейти до
+the next portion of training.	наступної частини тренування.
+For your spiritual training,	Для духовного тренування
+I will ask you a series of	я поставлю тобі кілька
+questions to test your spirit.	питань, щоб випробувати твій дух.
+Relax. Answer as honestly	Розслабся. Відповідай якомога
+as you can. Your will and	чесніше. Твою волю й
+convictions will be tested.	переконання буде випробувано.
+As a practitioner of my	Прибічникові мого
+art, the ability to quickly	мистецтва в бою
+make the best decision will	знадобиться вміння швидко
+be necessary in battle. Now,	ухвалювати найкраще рішення. Отже,
+we will begin te questioning.	почнімо опитування.
+When you encounter	Коли стикаєшся з
+great difficulty, how do	великими труднощами, як
+you generally respond?	ти зазвичай реагуєш?
+I face it head on.	Зустрічаю їх лицем до лиця.
+Avoid it somehow.	Якось уникаю.
+Regroup and analyze the problem.	Збираюся з думками й аналізую проблему.
+Yes, that is the answer	Так, це та відповідь,
+I wanted. Even if you cannot	яку я хотів. Навіть якщо спершу
+handle a problem at first, we	не впораєшся з проблемою, ми
+can only benefit from such	лише виграємо від такого
