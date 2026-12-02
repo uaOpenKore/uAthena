@@ -25851,3 +25851,1501 @@ Umumbababaumbafuma.	Umumbababaumbafuma.
 [Tsunitan]	[Цунітан]
 Awesome!  I haven't seen an outsider in some time.	Чудово! Давно не бачив чужинця.
 You're just in time to watch as	Ти саме вчасно, щоб подивитися, як
+youth from all over the village bungy	молодь з усього села стрибає банджі,
+jump to prove their courage!	щоб довести свою відвагу!
+After you jump, you can use the	Після стрибка можна видертися
+cord to climb.  Also, if you search	по мотузці. А якщо пошукати
+underwater, you might be able to find	під водою, можна знайти
+a submerged cave.  Of course, there have	затоплену печеру. Звісно, були
+been unlucky souls who have died...	й невдахи, що загинули...
+You may also feel sick	Тобі може стати зле,
+as the bottom draws near, because	коли наближатиметься дно, бо
+the ominous shapes of aquatic monsters	під поверхнею повільно пропливають
+drift slowly under the surface.	зловісні обриси водяних монстрів.
+If you linger underwater, you might die...	Якщо затримаєшся під водою, можеш загинути...
+Umbaumba!	Umbaumba!
+Umbaumbabababaumumba.	Umbaumbabababaumumba.
+Babaum Utan Umbaumbaba	Babaum Utan Umbaumbaba
+Umbababafumu.	Umbababafumu.
+Umfumubabaumbaumbaumbaba.	Umfumubabaumbaumbaumbaba.
+Umbafumumababaumba.	Umbafumumababaumba.
+Umbabatanumbaumba.	Umbabatanumbaumba.
+Umumu.  Umbaumbaumbaum.	Umumu.  Umbaumbaumbaum.
+Umbabaumbaumbaumubaamum.	Umbabaumbaumbaumubaamum.
+Umbaumbaumbafumu.	Umbaumbaumbafumu.
+[Mutakutan]	[Мутакутан]
+Umbala has enough interesting trees	В Umbala стільки цікавих дерев,
+that studying them never gets old!	що вивчати їх ніколи не набридає!
+My favourite tree near Umbala is huge!	Моє улюблене дерево біля Umbala величезне!
+It stretches into the sky as far	Воно тягнеться в небо, скільки
+as the eye can see!	сягає око!
+It's supposed to be the tallest tree in the world!	Кажуть, це найвище дерево у світі!
+It's so old and large that	Воно таке старе й велике, що
+the top can't even be seen!	верхівки навіть не видно!
+Even after climbing the tree	Навіть видершись на дерево
+to quite a height, the top was not	досить високо, верхівки я так і не
+in sight.  I consider myself	побачив. Я вважаю себе
+a tree-climbing expert, so this	знавцем лазіння по деревах, тож це
+was quite distressing.	мене дуже засмутило.
+That said, the fruit I was able	Утім, плоди, які я зміг
+to pick off of some of the higher	зірвати з вищих
+branches is yummy!	гілок, — смакота!
+It has a slightly sour taste.  Eating	Вони трохи кислуваті. Коли їх
+it makes me feel all tingly inside!!	їм, усередині все поколює!!
+At the same time, a terrible illness	Водночас село Umbala спустошувала
+was ravaging Umbala village.	страшна хвороба.
+The elder's health was declining	Здоров'я старійшини погіршувалося,
+and he was in danger of dying, but	і він міг померти, але
+when I gave him a piece of that	коли я дав йому шматочок того
+fruit, his health improved	плоду, його здоров'я
+dramatically in a short time.  Surely	різко покращилося за короткий час. Певно,
+this fruit was a gift from the forest!	цей плід був даром лісу!
+The tree is north of the village.  Why	Дерево на північ від села. Чому
+not visit it if you're over that way?	б не відвідати його, якщо будеш у тих краях?
+Umbaumbaumbabaumba!	Umbaumbaumbabaumba!
+Umbaumbaumbababaumba	Umbaumbaumbababaumba
+Umbabaumbaumbaba.	Umbabaumbaumbaba.
+[Freidrich]	[Фрідріх]
+^3355FFJuno^000000 is kept aloft in the air by an ancient and mysterious force.	^3355FFJuno^000000 тримається в повітрі завдяки давній таємничій силі.
+This power is said to come from a relic from an ancient civilization called ^3355FFJupheros^000000 which existed here long before Juno.	Кажуть, ця сила походить від реліквії давньої цивілізації ^3355FFJupheros^000000, що існувала тут задовго до Juno.
+Research revealed that Juno's power source based on ^3355FFPieces of Ymir's Heart^000000. I hear that this power source is found where Jupheros used to exist.	Дослідження показали, що джерело сили Juno — ^3355FFPieces of Ymir's Heart^000000. Кажуть, це джерело сили знаходять там, де колись був Jupheros.
+Since many scholars have been coming to Juno to study and research this power source, our city is basically a well known mecca for scholars.	Оскільки багато вчених приїжджає до Juno вивчати й досліджувати це джерело сили, наше місто, по суті, відома мекка вчених.
+The city of Sages,	Місто мудреців,
+^3355FFJuno,^000000 is made of	^3355FFJuno,^000000 складається з
+three islands.	трьох островів.
+These are Solomon, the island of honor, Mineta, the island of prosperity, and Snotora, the island of knowledge.	Це Solomon, острів честі, Mineta, острів процвітання, і Snotora, острів знань.
+The location of each island is	Розташування островів:
+North-west : Solomon	Північний захід : Solomon
+North-east : Snotora	Північний схід : Snotora
+South : Mineta.	Південь : Mineta.
+[Granny]	[Бабуся]
+So, do you enjoy candy?	То ти любиш цукерки?
+^3355FFGranny hands you some candy^000000.	^3355FFБабуся дає тобі цукерки^000000.
+You've already chosen. It doesn't matter whether or not you get this candy. That doesn't matter at all. You have to understand why it's happened.	Ти вже зробив вибір. Не має значення, отримаєш ти цю цукерку чи ні. Це зовсім не важливо. Ти маєш зрозуміти, чому так сталося.
+Here's ^3355FF1,000 zeny^000000.	Ось ^3355FF1,000 zeny^000000.
+Do you accept this?	Приймаєш?
+Accept	Прийняти
+Do not accept	Не приймати
+*Giggle*	*Хихикає*
+Well then...	Що ж...
+See you ~	До зустрічі ~
+Yes, that's right. Now you must ask yourself why you didn't accept the candy I offered.	Так, саме так. Тепер ти мусиш спитати себе, чому не прийняв цукерку, яку я пропонувала.
+*Giggle giggle*	*Хи-хи*
+The time has come.	Час настав.
+I am an old Sage granny who foresees everything...	Я стара бабуся-мудрець, що все передбачає...
+Have you heard of a boss monster that has been around Juno for a long time? It's known only as the ^FF3355Lord of the Dead^000000.	Ти чув про боса, що давно блукає довкола Juno? Його знають лише як ^FF3355Lord of the Dead^000000.
+It is rumored to be from the realm of the dead. It brings many undead monsters with it, intending to lead living creatures to its cold and icy realm.	Кажуть, він із царства мертвих. Він приводить багато нежиті, щоб повести живих істот у своє холодне крижане царство.
+You have already chosen whether or not you will challenge the Lord of the Dead. All you need to do right now is understand why you made the decision.	Ти вже вирішив, чи кинеш виклик Lord of the Dead. Тобі лише треба зрозуміти, чому ти так вирішив.
+[Sergiof]	[Сергіоф]
+My name is Sergiof,	Мене звуть Сергіоф,
+the fighter who	я боєць, що
+serves Granny.	служить бабусі.
+I will tell you about ^3355FFGrand Peco^000000 which is a high level Peco Peco. Grand Peco is faster than Peco Peco and is quite aggressive.	Розповім тобі про ^3355FFGrand Peco^000000, Peco Peco високого рівня. Grand Peco швидший за Peco Peco й досить агресивний.
+It attacks using its strong bill and many Peco Pecos follow it. There's quite a difference in power between Peco Peco and the Grand Peco.	Він атакує міцним дзьобом, і за ним ходить багато Peco Peco. Різниця в силі між Peco Peco і Grand Peco чимала.
+[Ninno]	[Нінно]
+You are very lucky to have me tell you this story. This only happens by ^FF33551 out of a 1,000 chance^000000.	Тобі дуже пощастило, що я розповідаю цю історію. Таке буває лише з ^FF3355шансом 1 на 1,000^000000.
+This world you are experiencing is actually fabricated! It's time for you to see reality for what it is!	Світ, у якому ти живеш, насправді вигаданий! Час побачити реальність такою, як вона є!
+Open your eyes! Stop being manipulated by virtual reality!	Розплющ очі! Годі бути маріонеткою віртуальної реальності!
+Have you ever heard of an Egyptian king who was once believed to be a son of a god? His name is ^3355FFPharoah^000000.	Ти чув про єгипетського царя, якого колись вважали сином бога? Його звуть ^3355FFPharaoh^000000.
+He was rumored to be a high sorcerer that used his power to curse innocents. It is said that he is still around, placing his curses on people.	Кажуть, він був верховним чаклуном, що своєю силою проклинав невинних. Кажуть, він досі десь тут і насилає прокляття на людей.
+As an adventurer, it's possible that you may see him in your travels. Be careful...	Як шукач пригод, ти можеш побачити його в мандрах. Будь обережний...
+[Le Morpheus]	[Ле Морфеус]
+Look in my hand. I am holding two different kinds of herbs.	Подивися на мою руку. Я тримаю два різні види трав.
+One is a ^3355FFBlue Herb^000000 which will make you forget about reality and keep you in this virtual reality^000000.	Одна — ^3355FFBlue Herb^000000, що змусить тебе забути про реальність і лишитися в цій віртуальній реальності^000000.
+The other is a ^FF3355Red Herb^000000 which will reveal to you what is true and real.	Друга — ^FF3355Red Herb^000000, що відкриє тобі, що є правдою й реальністю.
+Whichever one you choose, you must spend ^3355FF5,000 zeny^000000. Now, please select one.	Хоч що вибереш, мусиш витратити ^3355FF5,000 zeny^000000. А тепер вибирай.
+Choose ^FF3355Red Herb^000000	Вибрати ^FF3355Red Herb^000000
+Choose ^3355FFBlue Herb^000000.	Вибрати ^3355FFBlue Herb^000000.
+As you have chosen, you will forget everything, and remain in this virtual reality.	Як ти й вибрав, ти забудеш усе й лишишся в цій віртуальній реальності.
+You will see the truth.	Ти побачиш правду.
+Hmm. I'm sorry to say you just missed a fortunate chance. However, I can tell you don't have enough wealth to bring this fortune to fruition.	Гм. Шкода, але ти щойно проґавив щасливу нагоду. Утім, бачу, тобі бракує статків, щоб ця удача справдилася.
+^3355FFApocalypse^000000...	^3355FFApocalypse^000000...
+It is the name of an android that used to guard Juno long ago.	Це ім'я андроїда, що колись давно охороняв Juno.
+Because its artificial intelligence has corrupted over the years, it can no longer distinguish comrades from enemies. Sadly, that android is nothing but a mindless monster now.	Оскільки його штучний інтелект з роками зіпсувався, він більше не відрізняє своїх від ворогів. На жаль, цей андроїд тепер лише бездумний монстр.
+[Artisan]	[Ремісник]
+*Mumble mumble...*	*Бурмоче...*
+Oh, hello there. Let me introduce myself. I am an artisan who tries to succeed the rights and duties of item makers in Juno.	О, привіт. Дозволь відрекомендуватися. Я ремісник, що намагається перейняти права й обов'язки майстрів предметів у Juno.
+About Powerful Equipment	Про потужне спорядження
+About Unique Items	Про унікальні предмети
+About Authentic Food	Про справжню їжу
+Let me suggest the ^3355FFHoly Guard^000000 and ^3355FFHoly Avenger^000000 which are special items for Crusaders.	Раджу ^3355FFHoly Guard^000000 і ^3355FFHoly Avenger^000000 — особливі предмети для хрестоносців.
+These pieces of equipment are very light and have sufficient abilities. They also happen to possess holy power.	Це спорядження дуже легке й має достатні властивості. До того ж воно має святу силу.
+Therefore, this equipment is more powerful over some kinds of monsters such as Ghosts or the Undead.	Тому це спорядження сильніше проти деяких монстрів, як-от привидів чи нежиті.
+However it is rumored that only a few chosen Crusaders are able to obtain those items due of their rarity.	Однак кажуть, що через рідкісність лише кілька обраних хрестоносців можуть здобути ці предмети.
+It looks like a simple scroll marked with concentric circles and a star. Although the ^FF3355Worn-Out Magic Scroll^000000 is very old, it's wanted by many Sages for research purposes.	Він схожий на простий сувій із концентричними колами й зіркою. Хоч ^FF3355Worn-Out Magic Scroll^000000 дуже старий, багато мудреців хочуть його для досліджень.
+It seems you can use that item when you chant a high-level magic spell.	Схоже, цей предмет можна використати, читаючи закляття високого рівня.
+^3355FFRice Cake^000000! Yes, it's a traditional food that's favored by a lot of people. There's a lot of nostalgic memories of old fashioned markets that are connected to the Rice Cake.	^3355FFRice Cake^000000! Так, це традиційна страва, яку люблять багато людей. З Rice Cake пов'язано багато ностальгійних спогадів про старі ринки.
+Ahhh~	А-а-ах~
+I wish I could eat a bit of Rice Cake right now.	Зараз би трохи Rice Cake.
+Although Juno is known as a city of Sages, I hope you understand that ordinary people live and propser here as well. Please enjoy the unique atmosphere that Juno has to offer.	Хоч Juno й відоме як місто мудреців, сподіваюся, ти розумієш, що тут живуть і процвітають і звичайні люди. Будь ласка, насолоджуйся неповторною атмосферою Juno.
+[Juno Soldier]	[Солдат Juno]
+Welcome to Juno, the city of noble-mindedness.	Ласкаво просимо до Juno, міста шляхетного духу.
+There is a monster near here known as Lava Golem. This golem is made from a stone heart whose power happened to be amplified with magic power when it was swept away by molten rock.	Поблизу є монстр на ім'я Lava Golem. Цей голем зроблений із кам'яного серця, сила якого посилилася магією, коли його понесла розплавлена порода.
+The lava dripping from its body is so hot that it can melt down armor and weapons made out of high quality steel.	Лава, що стікає з його тіла, така гаряча, що може розплавити броню й зброю з якісної сталі.
+You'd better be careful when you encounter this monster. It will damage armor and weapons in the twinkling of an eye.	Будь обережний, коли зустрінеш цього монстра. Він миттю пошкодить броню й зброю.
+Geographer...	Geographer...
+That monster looks like a flower blooming from the ground.	Цей монстр схожий на квітку, що розквітає із землі.
+Strangely, it can extend its body a long distance. Even if you're far away from it, it can still pose a threat.	Дивно, але він може витягати своє тіло на велику відстань. Навіть якщо ти далеко від нього, він однаково становить загрозу.
+The name of this monster originated from a story about a poor geographer who, unfortunately, was eaten by this monster while he was immersed in his studies.	Назва цього монстра походить з історії про бідолашного географа, якого, на жаль, з'їв цей монстр, поки той був поглинутий дослідженнями.
+Near Juno, there exists a fallen angel named 'False Angel.' It feigns innocence, pretending to bless adventurers and then stabbing them in the back without any warning.	Біля Juno є занепалий ангел на ім'я «False Angel». Він удає невинність, ніби благословляє шукачів пригод, а тоді без попередження б'є в спину.
+Don't be fooled by its appearance, or you'll find yourself in trouble.	Не дай себе обдурити його виглядом, бо матимеш клопіт.
+'Goat' is a monster that was an antelope living in the high mountains that was somehow turned into a monster.	«Goat» — монстр, що був антилопою у високих горах і якось перетворився на монстра.
+Even if you manage to dodge to its horns, you still need to be wary of its powerful legs.	Навіть якщо ухилишся від його рогів, однаково остерігайся його потужних ніг.
+Goat's legs are so strong because it's always climbing cliffs when it's not busy slaughtering the innocent.	Ноги Goat такі сильні, бо він постійно дереться по скелях, коли не зайнятий убивством невинних.
+Have you ever	Ти колись
+seen a Large Jellopy?	бачив Large Jellopy?
+Those things are huuuge!	Вони величе-е-езні!
+It's hard to believe	Важко повірити,
+that such a large and	що такий великий і
+shining jellopy even exists!	блискучий jellopy взагалі існує!
+Among the Sage's weapons, there is a 'Dagger of Counter.'	Серед зброї мудреців є «Dagger of Counter».
+Its use is limited to the Sage class, and it increases the chance of inflicting critical attacks. So, for Sages, that dagger can be very useful, as well as make them look stylish in battle.	Ним можуть користуватися лише мудреці, і він підвищує шанс критичних атак. Тож для мудреців цей кинджал може бути дуже корисним, а ще надає їм стильного вигляду в бою.
+There is a holy shield named 'Sacred Mission' which can only be used by Crusaders.	Є святий щит «Sacred Mission», яким можуть користуватися лише хрестоносці.
+It's a long and narrow shield with an angel wing engraved in the center of the front side. Against Devil and Undead monsters, it is especially powerful.	Це довгий вузький щит із вигравіюваним ангельським крилом посередині лицьового боку. Проти демонів і нежиті він особливо потужний.
+[Airship Representative]	[Представник дирижабля]
+Good day, I am here to inform you	Добридень, я тут, щоб розповісти вам
+about the Juno Airship which	про дирижабль Juno, який
+we plan to operate in the near future.	ми плануємо запустити найближчим часом.
+[Air ship Representative]	[Представник дирижабля]
+Unfortunately, it is still in	На жаль, він ще в
+development, and we've yet	розробці, і ми ще
+to complete testing. However,	не завершили випробування. Однак
+we feel the need to let our	ми вважаємо за потрібне повідомити
+eager customers know of our	нашим нетерплячим клієнтам про наш
+progress.	поступ.
+The Airship we're developing will provide you with convenient travel to any town. You can also enjoy the sights while aloft in the sky. Unique products from various areas will also be provided.	Дирижабль, який ми розробляємо, забезпечить зручні подорожі до будь-якого міста. Ви також зможете милуватися краєвидами з неба. Також будуть унікальні товари з різних країв.
+We promise our customers an	Ми обіцяємо нашим клієнтам
+amazing travel experience	дивовижні подорожі,
+once the Airship is in	коли дирижабль
+operation. In the meantime,	запрацює. А поки що
+we are providing a special	ми пропонуємо особливу
+teleport service.	послугу телепорту.
+The teleport fee is 1,800 zeny, regardless of where you want to go. Please let me know your desired destination.	Плата за телепорт — 1,800 zeny, хоч куди ви хочете. Будь ласка, скажіть, куди бажаєте.
+Prontera	Prontera
+Izlude	Izlude
+Geffen	Geffen
+Morroc	Morroc
+Payon	Payon
+Alberta	Alberta
+I regret to say that you do not have enough zeny with you.	На жаль, у вас бракує zeny.
+Please check the amount of zeny that you have.	Будь ласка, перевірте, скільки у вас zeny.
+[Woe Setter]	[Налаштування WoE]
+Welcome, I can set WoE times for you	Вітаю, я можу встановити для вас час WoE
+Simply follow the intruction given in each section after this, and it should be set and ready to use	Просто дотримуйтеся вказівок у кожному наступному розділі, і все буде налаштовано й готове до роботи
+Now the fun starts	Тепер починається найцікавіше
+Please select what you want to do	Будь ласка, виберіть, що хочете зробити
+Add a WoE time	Додати час WoE
+Reset All WoE times	Скинути весь час WoE
+View Current WoE times	Переглянути поточний час WoE
+Ok currently you have WoE times set for:-	Отже, зараз у вас встановлено час WoE:-
+What day do you want the WoE to start ^FF0000start^000000 in?	У який день WoE має ^FF0000початися^000000?
+Sunday	Неділя
+Monday	Понеділок
+Tuesday	Вівторок
+Wednesday	Середа
+Thursday	Четвер
+Friday	П'ятниця
+Saturday	Субота
+Ok, now please enter the hour you wish the WoE to ^FF0000start^000000 at	Тепер введіть годину, о якій WoE має ^FF0000початися^000000
+This is using a 24 hour clock	Час у 24-годинному форматі
+What day do you want the WoE to start ^FF0000finish^000000 in?	У який день WoE має ^FF0000завершитися^000000?
+Same as start	Той самий, що й початок
+Ok, now please enter the hour you wish the WoE to ^FF0000finish^000000 at	Тепер введіть годину, о якій WoE має ^FF0000завершитися^000000
+You WoE time has now been set	Час WoE встановлено
+To confirm this, ask me to show you the ^FF0000'View Current WoE times'^000000	Щоб перевірити, попросіть мене показати ^FF0000«Переглянути поточний час WoE»^000000
+You are about to reset all the set WoE times you have created	Ви збираєтеся скинути весь створений вами час WoE
+No, what was I thinking	Ні, про що я думав
+Yes I really want to do it	Так, я справді хочу це зробити
+They are all gone now, please remember to set new ones	Усе видалено, не забудьте встановити новий час
+Sorry since there is a WoE in progress you cannot reset the WoE times	На жаль, зараз триває WoE, тож скинути час WoE не можна
+Oh, good, come back whenever	О, добре, приходьте будь-коли
+The current WoE times are :-	Поточний час WoE :-
+Sorry that was an invalid number, please try again	На жаль, число неправильне, спробуйте ще раз
+[GM Menu]	[Меню GM]
+Would you like to reset curent adoption?	Бажаєте скинути поточне усиновлення?
+Would you like to adopt someone?	Бажаєте когось усиновити?
+I am sorry to hear that, please come back when you believe you are ready.	Шкода це чути, будь ласка, приходьте, коли вважатимете, що готові.
+There is currentlly an adoption in progress, come back when it is finished.	Зараз триває інше усиновлення, приходьте, коли воно завершиться.
+Good to hear it!	Радий це чути!
+But do you meet the requirements for adoption?	Але чи відповідаєте ви вимогам для усиновлення?
+We can't just give out babies at the drop of a hat.	Ми не можемо роздавати дітей ні з того ні з сього.
+Before we can let you leave with a baby we have to know you are strong enough to take care of it.	Перш ніж відпустити вас із дитиною, ми маємо знати, що ви досить сильні, щоб дбати про неї.
+We also need to know you have a partner you are married to.	Також нам треба знати, що ви у шлюбі.
+We won't give a baby to an un-married couple.	Ми не дамо дитину неодруженій парі.
+Do you think you meet these criteria?	Як гадаєте, ви відповідаєте цим вимогам?
+Yes, I would love to adopt?	Так, я дуже хочу усиновити!
+No, I don't think I can	Ні, не думаю, що зможу
+Well you seem set on this.	Що ж, ви, схоже, налаштовані серйозно.
+I will refer you to my coleage over there.	Я направлю вас до моєї колеги он там.
+You have just adopted a baby. I'll teach you a useful skill CALL BABY !	Ви щойно усиновили дитину. Навчу вас корисного вміння CALL BABY !
+Done! Tell your partner to call me, too.	Готово! Скажіть своєму партнерові теж підійти до мене.
+Our children are our future!	Наші діти — наше майбутнє!
+How is your baby today?	Як ваша дитина сьогодні?
+Say HI to your parents! Be cool!	Привітайся з батьками! Будь молодцем!
+By the way, our Teacher's wanting to see you.	До речі, наш учитель хоче вас бачити.
+[Inanna]	[Інанна]
+So you think you meet our strict requirements?	То ви вважаєте, що відповідаєте нашим суворим вимогам?
+Let's see here, are you over level 70?	Подивімося, ви вище 70 рівня?
+Yes, I am over level 70	Так, я вище 70 рівня
+No, sorry to bother you	Ні, вибачте за турботу
+Oh, I am sorry to hear that, please return when you meet this requirement.	О, шкода це чути, будь ласка, повертайтеся, коли відповідатимете цій вимозі.
+Seems you haven't talked to my friend here.	Схоже, ви не говорили з моїм другом тут.
+He will refer you to me, when he thinks you are ready.	Він направить вас до мене, коли вважатиме, що ви готові.
+Not only should I fail you on being a low level, but you also lied to me.	Мало того, що мушу відмовити вам через низький рівень, ви ще й збрехали мені.
+I can't give a baby to you	Я не можу дати вам дитину
+WOW, you have passed the test of strength.	ОГО, ви пройшли випробування силою.
+But lets see if you are happily married.	Але подивімося, чи щасливі ви в шлюбі.
+For this I will need to see your wedding ring.	Для цього мені треба побачити вашу обручку.
+Do you have you wedding ring on you now?	Обручка зараз при вас?
+Yes, here you go	Так, ось вона
+No, Sorry I don't	Ні, на жаль, немає
+I am not married	Я не в шлюбі
+Well, as my fried said here, we will not give a baby to a family that is not married	Що ж, як сказав мій друг, ми не дамо дитину неодруженій родині
+I can't believe you are in a loving marriage when you don't have your ring on you at all times!!!	Не можу повірити, що ви в люблячому шлюбі, якщо не носите обручку завжди!!!
+I don't believe you deserve a baby.	Не думаю, що ви заслуговуєте на дитину.
+Awwwww, such a lovely ring, you must love your partner.	О-о-о, яка гарна обручка, ви, мабуть, кохаєте свого партнера.
+I need to see them, please tell me their name.	Мені треба його побачити, будь ласка, скажіть ім'я.
+Your partner now has 5 min to talk to me before the adoption is canceled.	Тепер у вашого партнера є 5 хв, щоб поговорити зі мною, інакше усиновлення скасують.
+Can you now please wait for me to call you again, thank you.	Тепер, будь ласка, зачекайте, доки я покличу вас знову, дякую.
+Now lets look at the inscription on your ring, oh it seems you already have a baby.	Тепер подивімося на напис на вашій обручці, о, схоже, у вас уже є дитина.
+I am sorry, you can only ever adopt once.	На жаль, усиновити можна лише раз.
+Please take care of you baby.	Будь ласка, дбайте про свою дитину.
+Yes, I agree with them	Так, я з ними згоден
+No, I don't want to adopt	Ні, я не хочу усиновлювати
+This is bad news, I am very sorry to hear this.	Це погана новина, мені дуже шкода це чути.
+Now I will put you through the same test as your partner.	Тепер я перевірю вас так само, як вашого партнера.
+Sorry you are not over level 70.	На жаль, ви не вище 70 рівня.
+Sorry you don't have a wedding ring on you as proof of marriage.	На жаль, у вас немає обручки як доказу шлюбу.
+You have checked out, and have passed all the requirements.	Вас перевірено, і ви відповідаєте всім вимогам.
+All you need is a novice to adopt.	Вам лишається тільки новачок, якого можна усиновити.
+Do you have a novice to adopt?	У вас є новачок для усиновлення?
+Yes, right here	Так, ось він
+No, I'm sorry	Ні, на жаль
+I suggest you find one, remember to get your parent to talk to my friend first when you return.	Раджу знайти, і не забудьте, щоб ваш партнер спершу поговорив із моїм другом, коли повернетеся.
+Can I please know thier name?	Можна дізнатися його ім'я?
+The novice now has 5min to come and talk to me, or the adopt will be canceled.	Тепер у новачка є 5 хв, щоб підійти й поговорити зі мною, інакше усиновлення скасують.
+Thank you, can you please wait with your partner, and wait to be called back.	Дякую, будь ласка, зачекайте з партнером, доки вас покличуть.
+Yes, me would luv too	Так, моя дуже хоче
+NOOOOO!!!	НІ-І-І-І!!!
+Please calm down.	Будь ласка, заспокойтеся.
+I will try and find better parents for you next time.	Наступного разу спробую знайти вам кращих батьків.
+Awwww, so cute, good to hear it.	О-о-о, яке миле, радий це чути.
+Now lets see here.	Тепер подивімося.
+I need to do a check on your level to prove you are a novice, stand still.	Мені треба перевірити ваш рівень, щоб довести, що ви новачок, стійте спокійно.
+Sorry but you are higher than level one, and cause of this you are a true novice.	На жаль, ваш рівень вищий за перший, тож ви не справжній новачок.
+You are just as sweet an inocent as the day our lord made you.	Ви такі ж милі й невинні, як того дня, коли Господь вас створив.
+I have no objections to you being adopted.	Я не заперечую проти вашого усиновлення.
+Before you can be adopted I will need to see your parents, and you, one last time.	Перш ніж вас усиновлять, мені треба востаннє побачити ваших батьків і вас.
+Oh you are already adopted, so you can't be adopted again.	О, вас уже усиновили, тож вдруге усиновити не можна.
+Sorry, but your job does not allow adoption.	На жаль, ваша професія не дозволяє усиновлення.
+This is you last chance to back out	Це ваш останній шанс відмовитися
+Are you sure you want to proceed	Ви певні, що хочете продовжити
+I cannot believe you would come this far to say no!	Не можу повірити, що ви зайшли так далеко, щоб сказати «ні»!
+Are you sure you want to stop now?	Ви певні, що хочете зупинитися зараз?
+Yes, I don't want to adopt	Так, я не хочу усиновлювати
+No, I made a mistake	Ні, я помилився
+Well if you are sure	Що ж, якщо ви певні
+OK everything is ready to start this adoption	Гаразд, усе готово, щоб почати це усиновлення
+I will announce to everyone when it is complete	Я повідомлю всім, коли воно завершиться
+Please wait for the others to talk to me	Будь ласка, зачекайте, доки інші поговорять зі мною
+Sorry, it seems you have registered as both parents, this isn't allowed	На жаль, схоже, ви зареєструвалися як обоє батьків, так не можна
+You can't see your baby often?.. I'll try to teach you one skil... Where's my skills manual?	Ви рідко бачите свою дитину?.. Спробую навчити вас одного вміння... Де мій посібник з умінь?
+Hey, Inanna! This is my job. Pass them to me!	Гей, Інанно! Це моя робота. Передай їх мені!
+How is your baby now?	Як ваша дитина зараз?
+Tell your father he's a good father!	Скажи своєму татові, що він добрий тато!
+You should talk to our Teacher.	Вам варто поговорити з нашим учителем.
+[Mario]	[Маріо]
+Hello, baby! How are you?	Привіт, малюку! Як справи?
+So-so...	Так собі...
+Shoot me, please.	Пристреліть мене, будь ласка.
+So nice!	Чудово!
+Ta-da! Now you know 2 quite useful skills!	Та-дам! Тепер ти знаєш 2 дуже корисні вміння!
+1. Call your Parents (when you're in a danger).	1. Покликати батьків (коли ти в небезпеці).
+2. Protect your parents' EXP with yor love!	2. Захистити EXP батьків своєю любов'ю!
+On seeing a baby tell them to visit me.	Побачивши дитину, скажіть їй прийти до мене.
+[Banker]	[Банкір]
+Welcome to the First Bank of Prontera. How can I help you today?	Ласкаво просимо до Першого банку Prontera. Чим можу допомогти сьогодні?
+I'd like to make a deposit.	Я хочу покласти гроші.
+I'd like to make a withdrawl.	Я хочу зняти гроші.
+What's my current balance?	Який у мене залишок?
+Very well... How much would you like to deposit? The maximum you can deposit at once is 999,999 Zeny.	Чудово... Скільки бажаєте покласти? За раз можна покласти щонайбільше 999,999 Zeny.
+Thank you very much... Your zeny is in good hands.	Щиро дякую... Ваші zeny в надійних руках.
+Very well... How much would you like to withdraw? The maximum you can withdraw at one time is 999,999 Zeny	Чудово... Скільки бажаєте зняти? За раз можна зняти щонайбільше 999,999 Zeny
+You don't have the Zeny for the transaction fee right now. Would you like me to take the fee directly from your withdrawl?	Зараз у вас немає Zeny на комісію. Взяти комісію просто з суми, яку ви знімаєте?
+There's your Zeny. Have a good day.	Ось ваші Zeny. Гарного дня.
+Hmmmm lemme check the paper work.	Гм, дайте-но перевірю документи.
+*Rustle, Rustle*	*Шурх, шурх*
+Don't play jokes with me please. Next time ask for a real amount.	Не жартуйте зі мною, будь ласка. Наступного разу називайте справжню суму.
+You don't have enough Zeny to make that deposit.	У вас бракує Zeny, щоб покласти таку суму.
+You don't have enough Zeny to cover the transaction fee.	У вас бракує Zeny на комісію.
+You don't have enough Zeny in your account.	На вашому рахунку бракує Zeny.
+Very well... come again soon.	Чудово... приходьте ще.
+[Wise Old Woman]	[Мудра стара]
+Good day, young one. I have the power to remove cards that you have compounded onto your equipment. Does this idea please you?	Добридень, дитино. Я можу вийняти карти, вставлені у твоє спорядження. Тобі до вподоби ця думка?
+Yes, it does.	Так.
+What do you charge?	Скільки ти береш?
+I charge a flat fee of 200000 zeny, plus 25000 zeny for each card I remove from the item. In addition, I need a star crumb and a yellow gemstone to work my magic.	Я беру фіксовану плату 200000 zeny, плюс 25000 zeny за кожну вийняту з предмета карту. Крім того, для мого чаклунства потрібні star crumb і yellow gemstone.
+Very well. Let's do it.	Гаразд. Зробімо це.
+Very well. Which item shall I examine for you?	Гаразд. Який предмет мені оглянути?
+Very well. Do it.	Гаразд. Роби.
+Before I begin, I must warn you--I may fail. If I do, I may destroy the cards, the item, or both. I do not give refunds. That being said, which is more important to you: The cards, or the item?	Перш ніж почати, мушу попередити — я можу схибити. Тоді я можу знищити карти, предмет або все разом. Гроші я не повертаю. Тож що для тебе важливіше: карти чи предмет?
+I changed my mind about this.	Я передумав.
+The item.	Предмет.
+The cards.	Карти.
+Very well. I shall begin.	Гаразд. Починаю.
+The process was a success. Here are your cards and your item. Farewell.	Усе вдалося. Ось твої карти й предмет. Прощавай.
+The process was a total failure. I am afraid the item and the cards were destroyed.	Повна невдача. Боюся, предмет і карти знищено.
+While I have managed to remove the cards from the item, they were destroyed in the process. The item, however, is okay.	Мені вдалося вийняти карти з предмета, але вони знищилися. Предмет, однак, цілий.
+Most unfortunate. I succeeded at removing the cards, but the item itself was destroyed in the process.	Яка прикрість. Карти я вийняла, але сам предмет знищився.
+I have failed to remove the cards. Luckily, however, both the item and the cards are still okay.	Мені не вдалося вийняти карти. На щастя, і предмет, і карти цілі.
+Young one... There are no cards compounded on this item. I can do nothing with it, I'm afraid.	Дитино... У цьому предметі немає карт. Боюся, я нічого не можу з ним зробити.
+You do not have all the items I require to work my magic, child. Come again when you do.	У тебе немає всього потрібного для мого чаклунства, дитино. Приходь, коли буде.
+Very well. Return at once if you seek my services.	Гаразд. Повертайся, щойно знадобляться мої послуги.
+[^FF8000Stylist^000000]	[^FF8000Стиліст^000000]
+I'm the greatest stylist in all of Rune-Midgard~~!	Я найкращий стиліст у всьому Rune-Midgard~~!
+I can change your hair style or color!	Я можу змінити твою зачіску чи колір волосся!
+What do you wish to change?	Що хочеш змінити?
+Hair style	Зачіску
+Hair color	Колір волосся
+Cloth Color	Колір одягу
+Do you want to browse through the choices, or do you know what you want?	Хочеш переглянути варіанти чи знаєш, чого хочеш?
+Browse	Переглянути
+I know what I want	Я знаю, чого хочу
+Great!  Now just pick a style and I'll get started!	Чудово! Просто вибери стиль, і я почну!
+Please pick a style number ^0000FFbetween 0 and 23^000000.	Будь ласка, вибери номер стилю ^0000FFвід 0 до 23^000000.
+Number 0, by the way, is the default style for your character.	До речі, номер 0 — стандартний стиль твого персонажа.
+Is this good, or do you want a different style?	Так добре чи хочеш інший стиль?
+This is good	Так добре
+Different style, please	Інший стиль, будь ласка
+You look great~!  Come back again, okay?	Ти чудово виглядаєш~! Приходь ще, добре?
+Okay, here we go~!  Just stop me when you see something you like, okay?	Гаразд, почнімо~! Просто зупини мене, коли побачиш те, що подобається, добре?
+Back To The Begin	Назад до початку
+I like this one	Мені подобається цей
+Keep going	Далі
+Just pick a color and we can get started.	Просто вибери колір, і почнемо.
+Please pick a style number ^0000FFbetween 0 and 20^000000.	Будь ласка, вибери номер ^0000FFвід 0 до 20^000000.
+0 is default...	0 — стандартний...
+1 is blonde...	1 — білявий...
+2 is lavender...	2 — лавандовий...
+3 is brown...	3 — каштановий...
+4 is green...	4 — зелений...
+5 is blue...	5 — синій...
+6 is white...	6 — білий...
+7 is black...	7 — чорний...
+8 is red...	8 — рудий...
+and 9-20 are new colors.	а 9-20 — нові кольори.
+Is this good, or do you want a different color?	Так добре чи хочеш інший колір?
+Different color, please	Інший колір, будь ласка
+You look great~!  I love it~! ^_^	Ти чудово виглядаєш~! Мені подобається~! ^_^
+Well come again.	Що ж, приходь ще.
+Great!  Now just pick a pallete and I'll get started!	Чудово! Просто вибери палітру, і я почну!
+Please pick a style number ^0000FFbetween 0 and 77^000000.	Будь ласка, вибери номер ^0000FFвід 0 до 77^000000.
+Is this good, or do you want a different pallet	Так добре чи хочеш іншу палітру
+Different pallet, please	Іншу палітру, будь ласка
+[Geovani]	[Джовані]
+Hi there my friend,	Привіт, друже,
+A while ago a very wise man taught me something.	Нещодавно один дуже мудрий чоловік дечого мене навчив.
+He taught me how to warp people	Він навчив мене переносити людей
+And yesterday i finally mastered it!!	А вчора я нарешті це опанував!!
+Want me to show you?	Хочеш, покажу?
+I can warp you to Gefenia, the old ruins of the rebuild city, Geffen	Я можу перенести тебе в Gefenia, стародавні руїни відбудованого міста Geffen
+Sure, Warp Me ;)	Звісно, переноси мене ;)
+Nah, Don't Try It On me	Ні, не пробуй на мені
+[Healer]	[Цілитель]
+I can fully restore	Я можу повністю відновити
+your HP and SP.	твої HP і SP.
+It costs 50 zeny.	Це коштує 50 zeny.
+Heal (50 zeny)	Вилікувати (50 zeny)
+You do not have enough money.	У тебе бракує грошей.
+Done! You are fully healed.	Готово! Ти повністю здоровий.
+^ff0000[Fate Master]^000000	^ff0000[Майстер долі]^000000
+I'm sorry, please use up all your skill points before changing jobs	Вибач, будь ласка, витрать усі очки вмінь перед зміною професії
+Please come again soon!	Приходь ще!
+Welcome, please select the job you wish to change into	Ласкаво просимо, вибери професію, на яку хочеш змінити
+Do you want to reborn?	Хочеш переродитися?
+Looks like something has gone wrong. Please report to the eAthena Development Team about this error.	Схоже, щось пішло не так. Будь ласка, повідом про цю помилку команді розробників eAthena.
+I'm sorry, you do not meet the requirements to change	Вибач, ти не відповідаєш вимогам для зміни
+I'm sorry, you do not seem to have enough Job Levels	Вибач, схоже, тобі бракує рівнів професії
+I'm sorry, you do not seem to have enough Base Levels	Вибач, схоже, тобі бракує базових рівнів
+Please remove your cart,falcon or peco	Будь ласка, зніми візок, сокола чи пеко
+[ Guide of Fate ]	[ Провідник долі ]
+I will lead you to your destiny.	Я поведу тебе до твоєї долі.
+I'm ready, lead me!	Я готовий, веди мене!
+No, I'll walk.	Ні, я піду пішки.
+Have a nice trip!	Гарної подорожі!
+[Reset Girl]	[Дівчина скидання]
+I am a Reset Girl.	Я дівчина скидання.
+After them every reset costs ^FF0000100,000z^000000.	Після них кожне скидання коштує ^FF0000100,000z^000000.
+Please select the service you want:	Будь ласка, вибери послугу:
+^FF3355Reset Skills	^FF3355Скинути вміння
+Reset Stats	Скинути характеристики
+Reset Both^000000	Скинути все^000000
+Alright, here we go now.. Remember, changes won't take effect until you log back on!	Гаразд, починаємо.. Пам'ятай, зміни набудуть чинності лише після повторного входу!
+Sorry, you don't have enough Zeny.	Вибач, у тебе бракує Zeny.
+[Saddeus]	[Саддеус]
+what's the noise over there?	що там за шум?
+Let me free, I'll pay!	Відпустіть мене, я заплачу!
+Let me to work off my freedom!	Дайте мені відпрацювати свободу!
+I can't remember you. Is it your 1st time?	Не пам'ятаю тебе. Ти тут уперше?
+You again? Sombody hasn't grown wiser from the very first visit...	Знову ти? Хтось так і не порозумнішав після першого візиту...
+I pay cash!	Плачу готівкою!
+Do you accept cheques?	Ви приймаєте чеки?
+You've got some time to think about...	У тебе є час подумати...
+OK, sing here and there.	Гаразд, підпиши тут і тут.
+What's this? It's not enough!	Що це? Цього замало!
+OK, sign your cheque. And put down your name in my book.	Гаразд, підпиши чек. І впиши своє ім'я в мою книгу.
+Your case says nothing about your bank accounts.	У твоїй справі нічого не сказано про твої банківські рахунки.
+Stop your silly games now!	Годі вже дурних ігор!
+You are free now!	Ти вільний!
+Our stocks are short of toadstools.  Remember your morning's skilly?  What about some work at our sponsored mushroom farm?	У нас закінчуються гриби. Пам'ятаєш свою ранкову баланду? Як щодо роботи на нашій підшефній грибній фермі?
+OK, I'll work off!	Гаразд, відпрацюю!
+I love this prison!	Я обожнюю цю в'язницю!
+I'm sorry, you should release your Cart, PecoPeco or Falcon!	Вибач, тобі треба позбутися візка, PecoPeco чи сокола!
+Talk to our overseer, Oliver.	Поговори з нашим наглядачем Олівером.
+Is today X-Mas time, huh?	Що, сьогодні Різдво, га?
+Now shut up and back off!	А тепер замовкни й відійди!
+OK... hand me all the shrooms...	Гаразд... віддай мені всі гриби...
+Thank you. You are free!	Дякую. Ти вільний!
+Hmm... You've been here already... Well-well...	Гм... Ти вже тут бував... Ну-ну...
+Drop these mushrooms!! They are poisonous!	Викинь ці гриби!! Вони отруйні!
+You're a fast fella! You'll have to get more shrooms, then.	Ти моторний! Тоді доведеться зібрати більше грибів.
+And you may eat the deadly ones for breakfast.	А смертельні можеш з'їсти на сніданок.
+[Platinum Skill NPC]	[NPC платинових умінь]
+I can give you the special skills available to your job. Would you like these skills now?	Я можу дати тобі особливі вміння твоєї професії. Хочеш отримати їх зараз?
+I see that you are a Novice Class. I will now add the special skills available to these jobs.	Бачу, ти з класу новачків. Зараз я додам особливі вміння цих професій.
+You now have all the special skills available to the these jobs.	Тепер у тебе є всі особливі вміння цих професій.
+I see that you are a Swordman Class. I will now add the special skills available to these jobs.	Бачу, ти з класу мечників. Зараз я додам особливі вміння цих професій.
+I see that you are a Mage Class. I will now add the special skills available to these jobs.	Бачу, ти з класу магів. Зараз я додам особливі вміння цих професій.
+I see that you are an Archer Class. I will now add the special skills available to these jobs.	Бачу, ти з класу лучників. Зараз я додам особливі вміння цих професій.
+I see that you are an Acolyte Class. I will now add the special skills available to these jobs.	Бачу, ти з класу служок. Зараз я додам особливі вміння цих професій.
+I see that you are a Merchant Class.I will now add the special skills available to these jobs.	Бачу, ти з класу торговців. Зараз я додам особливі вміння цих професій.
+I see that you are a Thief Class. I will now add the special skills available to these jobs.	Бачу, ти з класу злодіїв. Зараз я додам особливі вміння цих професій.
+Aww, how come you don't want my special skills?	О-о, чому ти не хочеш моїх особливих умінь?
+*sob* FINE!	*схлип* НУ Й ДОБРЕ!
+Have a nice day... >.>	Гарного дня... >.>
+[Louise Gluck]	[Луїза Глюк]
+What is the next line? 	Який наступний рядок? 
+[Juliet]	[Джульєтта]
+[Perchik]	[Перчик]
+Sorry, I don't help newbies. Go kill more Porings.	Вибач, я не допомагаю новачкам. Іди вбий ще Poring.
+Hi, I can ^000090sign your name^000000 on almost any rare item you can hold.	Привіт, я можу ^000090підписати твоїм ім'ям^000000 майже будь-який рідкісний предмет, який можна тримати.
+Sign my items, please	Підпиши мої предмети, будь ласка
+I can put your name on any slotless equipment or weapon.	Я можу нанести твоє ім'я на будь-яке спорядження чи зброю без слотів.
+A week ago, my BOSS told me to send away newbies. I dunno why.	Тиждень тому мій БОС сказав мені виганяти новачків. Не знаю чому.
+For my work I accept ^0000803 Gift Box^000000es (gray one)	За роботу я беру ^0000803 Gift Box^000000 (сірі)
+plus ^FF00005000z^000000 per each refine of your item.	плюс ^FF00005000z^000000 за кожну заточку предмета.
+Alas, I have 12 hungry children	На жаль, у мене 12 голодних дітей
+and a very angry wife.	і дуже сердита дружина.
+Or it was... 12 angry children	Чи то було... 12 сердитих дітей
+and a very hungry wife...	і дуже голодна дружина...
+Show me your items to sign...	Покажи предмети для підпису...
+A bald head under a cheap wig... There's nothing worthy to sign.	Лиса голова під дешевою перукою... Нічого вартого підпису.
+Glasses... I can't see any glasses...	Окуляри... Не бачу жодних окулярів...
+I don't see any mask here.	Не бачу тут маски.
+Your belly...? Yes, it's rather fat.	Твій живіт...? Так, досить товстий.
+Sign your left hand? I'm not a celebrity, you know...	Підписати твою ліву руку? Я ж не знаменитість...
+It isn't an armor... It's a mud!!! Wash your hands more often.	Це не броня... Це бруд!!! Мий руки частіше.
+Look... It's empty...	Дивись... Тут порожньо...
+Aw!! I don't like stinky feet.	Фу!! Не люблю смердючих ніг.
+Yep... a pocket with a huge hole...	Ага... кишеня з величезною дірою...
+I see your fat belly...	Бачу твій товстий живіт...
+How could you equip such unknown item?	Як ти міг надягти такий невідомий предмет?
+But you're a Novice. My BOSS told me to send such weaklings away.	Але ти новачок. Мій БОС сказав мені виганяти таких слабаків.
+Alas, this item's already signed.	На жаль, цей предмет уже підписано.
+I would never touch masters work.	Я ніколи не торкнуся роботи майстра.
+A card? Here?!	Карта? Тут?!
+As I said before, I don't sign items with cards.	Як я вже казав, предмети з картами я не підписую.
+Sorry. I don't sign slotted items.	Вибач. Предмети зі слотами я не підписую.
+Give me ^0000803 gray Gift Boxes^000000	Дай мені ^0000803 сірі Gift Box^000000
+Ok!	Гаразд!
+I don't work for 'thanks'.	Я не працюю за «дякую».
+Done!	Готово!
+See you...	До зустрічі...
+Only Acolyte class are applicable to join this mode.	У цьому режимі можуть брати участь лише класи служок.
+You might have failed	Може, ти й програв
+the Time Attack battle,	бій на час,
+but you still earned a	але все ж заробив
+small Arena Point reward~	невелику нагороду в очках арени~
+Wait, I'm sorry, but you	Стривай, вибач, але в тебе
+have too many Arena Points.	забагато очок арени.
+Since you've reached the point	Оскільки ти досяг ліміту
+limitation, I can't give you any point rewards until you spend	очок, я не можу дати тобі нагороду, доки ти не витратиш
+some of your Arena Points.	частину очок арени.
+Well, let me guide	Що ж, дозволь вивести
+you back outside.	тебе назовні.
+your battle in the area~	твій бій на арені~
+How did you...?	Як ти...?
+According to these re-	Згідно з цими за-
+Uh oh. These records	Ой-ой. Ці записи
+got messed up somehow.	якось зіпсувалися.
+Th-This isn't good at all!	Ц-це зовсім погано!
+Now what am I gonna do?	І що мені тепер робити?
+Well, I'll give you the	Що ж, повірю тобі
+benefit of the doubt and	на слово й
+assume you completed the	вважатиму, що ти пройшов
+arena battle under the time	бій на арені в межах
+limit. So, let me give you the	часу. Тож дам тобі
+standard Arena Point reward.	стандартну нагороду в очках арени.
+I'm really sorry about	Мені дуже прикро через
+this, especially if you	це, особливо якщо ти
+broke some record, but	побив якийсь рекорд, але
+all I can do is restore your	все, що я можу, — відновити
+your time in the Arena~	твій час на арені~
+Hey, you did great! You	Гей, ти молодець! Ти
+completed this Arena Battle	пройшов цей бій на арені
+is the top player, with a record	— найкращий гравець, із рекордом
+Your time is better	Твій час кращий
+than that. Well now.	за цей. Ну що ж.
+It's time I made a little	Час трохи
+correction to the records.	виправити записи.
+Wow! A new record!	Ого! Новий рекорд!
+^333333*Ahem*^000000 Oh wow!	^333333*Кхм*^000000 Оце так!
+A new record! Your	Новий рекорд! Твоє
+name will now be listed	ім'я тепер буде в списку
+under the Time Force Battle	рекордів арени Time Force
+Arena - Acolyte Class Record!	Battle — клас служок!
+Alright, let me reward you	Гаразд, дозволь нагородити
+with some Arena Poi--Wait.	тебе очками арени-- Стривай.
+I can't. Your Arena Points are	Не можу. Твої очки арени
+already maxed out. I'm sorry,	вже на максимумі. Вибач,
+but you'll have to spend some before you can receive more points.	але треба трохи витратити, перш ніж отримаєш нові.
+Anyway, you can check	Хай там як, перевірити
+your current Arena Point	свої очки арени можна
+total in the Arena Lobby	в лобі арени
+with Vendigos. Well, I hope	у Вендігоса. Що ж, сподіваюся,
+you enjoyed your battle. Now, let me guide you back outside...	тобі сподобався бій. А тепер дозволь вивести тебе назовні...
+Let me reward you with some	Дозволь нагородити тебе
+Arena Points. This time, you'll	очками арени. Цього разу
+be getting more points since	ти отримаєш більше очок, бо
+you set a new record. Please	встановив новий рекорд. Будь ласка,
+talk with ^3131FFVendigos^000000 in the lobby	поговори з ^3131FFВендігосом^000000 у лобі,
+to check your new point total.	щоб перевірити нову суму очок.
+Well, I hope you	Що ж, сподіваюся, тобі
+enjoyed your battle.	сподобався бій.
+Now let me guide you	Тепер дозволь вивести тебе
+back to the Arena Lobby...	назад до лобі арени...
+You didn't break the	Цього разу ти не побив
+current record this time,	поточного рекорду,
+but you still gave an awesome	але все одно чудово
+performance. Excellent work!	виступив. Чудова робота!
+Let me reward you	Дозволь нагородити тебе
+with some Arena Points.	очками арени.
+Please check your new	Будь ласка, перевір нову
+Arena Point total in the	суму очок арени в
+Arena Lobby by speaking	лобі арени, поговоривши
+to the friendly ^3131FFVendigos.^000000	з привітним ^3131FFВендігосом.^000000
+This is awsome!	Це неймовірно!
+Oooh... A brand new	О-о-о... Зовсім нове
+name will now be listed in	ім'я тепер буде в списку
+the Time Force Battle Arena	рекордів арени Time Force Battle
+Acolyte Class Records.	— клас служок.
+Congratulations~	Вітаю~
+[Mathea]	[Матея]
+Hello, I'm in charge of	Привіт, я відповідаю за
+the Acolyte Class Records	рекорди класу служок
+in the Arena. If you'd like to	на арені. Якщо хочеш
+view the other records, please	переглянути інші рекорди, будь ласка,
+talk to the Arena Record Staff,	поговори з працівником рекордів арени
+Owen Kheuv, and he'll help you.	Оуеном Кеувом, він допоможе.
+see who are the top	подивитися, хто найкращі
+players in the Acolyte	гравці в змаганнях арени
+Class Arena Challenges?	класу служок?
+Please choose from the menu.	Будь ласка, вибери з меню.
+Acolyte Mode	Режим служки
+Priest - Level 70 or lower	Священник — рівень 70 або нижче
+Priest - Level 80 or lower	Священник — рівень 80 або нижче
+Priest - Level 90 or lower	Священник — рівень 90 або нижче
+Priest - Level 91 ~ 99	Священник — рівень 91 ~ 99
+is the top player of the	— найкращий гравець
+Acolyte Mode, finishing	режиму служки, пройшов
+for participating in the Arena.	за участь в арені.
+is the top player of this	— найкращий гравець цього
+Priest Mode, finishing 	режиму священника, пройшов 
+[Alias]	[Аліас]
+Hello there, I'm here	Привіт, я тут,
+to inform you about	щоб розповісти тобі про
+the Izlude Arena's	режим класу служок
+Acolyte Class Mode.	арени Izlude.
+My name is Alias,	Мене звуть Аліас,
+your Arena Guide.	я твій гід арени.
+Now, there are two modes	Отже, режим класу служок
+under Acolyte Class Mode.	має два режими.
+These are ^3131FFAcolyte Mode^000000 and	Це ^3131FFрежим служки^000000 і
+^3131FFPriest Mode^000000. For both modes,	^3131FFрежим священника^000000. Для обох режимів
+you will need to wait inside the ^3131FFAcolyte Class Waiting Room^000000.	треба чекати в ^3131FFкімнаті очікування класу служок^000000.
+Once it's your turn,	Коли настане твоя черга,
+you'll be sent out of the	тебе виведуть із
+waiting room and guided to	кімнати очікування й проведуть
+the arena grounds. Oh, and	на арену. О, і
+the entrance fee is 1,000 zeny.	плата за вхід — 1,000 zeny.
+It'll be handy to know	Корисно знати,
+that the Red Plants and	що Red Plant і
+Permeters in the Acolyte	Permeter у режимі класу
+Class Mode will drop items	служок дають предмети
+and give experience. Other	й досвід. Інші
+monsters, however, won't.	монстри — ні.
+Once you've been guided	Коли тебе проведуть
+to the actual arena grounds,	на саму арену,
+listen to ^3131FFTrocco^000000 for the mission objectives that you will have to	послухай ^3131FFTrocco^000000 про завдання, які треба
+complete within the time limit	виконати за відведений час
+of ^3131FF8 minutes^000000. Don't forget~	— ^3131FF8 хвилин^000000. Не забудь~
+Upon completing the	Пройшовши
+entire stage, you will be	весь етап, ти
+warped to the ^3131DDFinale Waiting	перенесешся до ^3131DDфінальної кімнати
+Room^000000 where you'll be rewarded	очікування^000000, де отримаєш
+with Arena Points. But you must^FFFFFFaaaa^000000 get your points within 1 minute.	очки арени. Але ти маєш^FFFFFFaaaa^000000 забрати очки протягом 1 хвилини.
+Once you're automatically	Коли тебе автоматично
+sent outside of the Finale	виведуть із фінальної
+Waiting Room, you won't have	кімнати очікування, ти вже не
+the chance to get your Arena	зможеш отримати очки арени,
+Points if you didn't get them	якщо не забрав їх
+there, so be careful~	там, тож будь уважний~
+Well, I hope you enjoy	Що ж, сподіваюся, тобі сподобається
+the Acolyte Mode Arena!	арена режиму служки!
+Good luck and good fighting!	Удачі й гарного бою!
+^3355FFIncorrect Password.^000000	^3355FFНеправильний пароль.^000000
+[!!CAUTION!!]	[!!УВАГА!!]
+^3355FFThe following menu	^3355FFНаступне меню
+the record for that	рекорд для цього
+particular mode in the	режиму в
+Arena Acolyte Class Mode.^000000	режимі класу служок арени.^000000
+~level 70	~рівень 70
+~level 80	~рівень 80
+~level 90	~рівень 90
+~level 99	~рівень 99
+^3355FFCommand has	^3355FFКоманду
+been canceled.^000000	скасовано.^000000
+Command has	Команду
+been canceled.	скасовано.
+This NPC opens and	Цей NPC відкриває й
+closes the Warp Portal	закриває портал
+to the Arena's Acolyte	до режиму класу служок
+Class Mode. Choose	арени. Виберіть
+an option from the menu.	дію з меню.
+Warp ON	Портал УВІМК
+Warp OFF	Портал ВИМК
+The Warp Portal	Портал
+will be opened shortly.	незабаром відкриється.
+will be closed shortly.	незабаром закриється.
+You did a good job.	Ти добре впорався.
+Even if you have failed to clear a time attack battle, I will reward you with a small amount of arena points.	Навіть якщо ти не пройшов бій на час, я нагороджу тебе невеликою кількістю очок арени.
+Uh huh!	Ага!
+You already have enough arena points.	У тебе вже досить очок арени.
+Please spend some arena points later. When I see you next time, I will make sure to give you some reward.	Будь ласка, згодом витрать частину очок арени. Наступного разу я неодмінно дам тобі нагороду.
+Let me guide you outside. I hope you had a good time.	Дозволь вивести тебе назовні. Сподіваюся, тобі сподобалося.
+Wow, you did a good job~ 	Ого, ти молодець~ 
+Although you failed to make a new record, I hope you will succeed next time.	Хоч ти й не встановив нового рекорду, сподіваюся, наступного разу вийде.
+Then let me reward you with some arena points....eh?	Тоді дозволь нагородити тебе очками арени....е?
+Your arena points have exceeded the maximum amount. I cannot give you more points until you spend some points.	Твої очки арени перевищили максимум. Я не можу дати більше очок, доки ти не витратиш частину.
+You can check the amount of arena points you have in the arena waiting room.	Перевірити кількість очок арени можна в кімнаті очікування арени.
+I hope you had a good time and let me guide you to the entrance of arena.	Сподіваюся, тобі сподобалося, дозволь провести тебе до входу на арену.
+Let me reward you some arena points.	Дозволь нагородити тебе очками арени.
+If you wish to check the amount of arena points you have, please go talk to ^3131FFVendigos^000000 at the arena entrance.	Якщо хочеш перевірити кількість очок арени, поговори з ^3131FFВендігосом^000000 біля входу на арену.
+Let me guide you to the entrance of arena.	Дозволь провести тебе до входу на арену.
+Wow! You have renewed the record!	Ого! Ти оновив рекорд!
+What a great job!	Чудова робота!
+Let me reward you with some arena points.	Дозволь нагородити тебе очками арени.
+At the same time, since you have renewed the record you will receive an extra amount of the points this time.	А оскільки ти оновив рекорд, цього разу отримаєш додаткові очки.
+[Helper Iriff]	[Помічник Ірифф]
+Good day, challengers!	Добридень, претенденти!
+You are in the party arena waiting room.	Ви в кімнаті очікування групової арени.
+Only one person at a time is allowed to stay in this waiting room.	У цій кімнаті очікування водночас може бути лише одна людина.
+Would you like to start a battle now?	Бажаєте почати бій зараз?
+However, please remember you have only a limited amount of time.	Однак пам'ятайте, що час обмежений.
+Thank you, let me start a battle.	Дякую, дозвольте почати бій.
+A warp portal leading to the arena room will be open.	Відкриється портал до кімнати арени.
+I hope you will survive until the end of the battle and engrave your name on the list of honor...	Сподіваюся, ви виживете до кінця бою й впишете своє ім'я до списку пошани...
+You can record you and your party members on ^FF0000the hall of Arena Time Force Battle party ^000000.	Ви можете записати себе й членів групи до ^FF0000зали групових боїв Arena Time Force ^000000.
+When you enter a name, the name will be remained on the top unless someone make a new record.	Введене ім'я лишатиметься на вершині, доки хтось не встановить новий рекорд.
+Please enter a name within 10 letters which can represent you and your party members.	Будь ласка, введіть назву до 10 символів, що представлятиме вас і членів групи.
+Your record has been entered.	Ваш рекорд записано.
+Please take your time and think up a nice name.	Будь ласка, не поспішайте й придумайте гарну назву.
+[Arena Point Manager]	[Менеджер очок арени]
+I hope you're having a good	Сподіваюся, вам подобається
+time in the Arena. If you've	на арені. Якщо ви
+earned Turbo Track Points at	заробили очки Turbo Track на
+Al De Baran's Turbo Track, I can,	Turbo Track в Al De Baran, я можу
+convert them into Arena Points.	обміняти їх на очки арени.
+Point Check	Перевірити очки
+Convert Points	Обміняти очки
+^660000Conversion Info^000000	^660000Про обмін^000000
+you currently have	у вас зараз є
+Please choose from among	Будь ласка, виберіть
+the Track Point to Arena Point	обмін очок треку на очки арени.
+conversions. Keep in mind that	Пам'ятайте, що
+when you convert more than 10	обмінюючи понад 10
+Track Points at one time, you can only convert in ^4D4DFFmultiples of 10^000000.	очок треку за раз, обмінювати можна лише ^4D4DFFкратно 10^000000.
+2 TP -> 1 AP	2 TP -> 1 AP
+4 TP -> 2 AP	4 TP -> 2 AP
+6 TP -> 3 AP	6 TP -> 3 AP
+8 TP -> 4 AP	8 TP -> 4 AP
+10 TP and more	10 TP і більше
+Please enter the number	Будь ласка, введіть, скільки
+of times you wish to convert	разів ви хочете обміняти
+10 Turbo Track Points into	10 очок Turbo Track на
+Arena Points. The largest	очки арени. Найбільше
+value you may enter is 20.	значення — 20.
+To cancel, enter ''^3355FF0^000000.''	Щоб скасувати, введіть «^3355FF0^000000».
+canceled	скасували
+this service.	цю послугу.
+Your request exceeds	Ваш запит перевищує
+the maximum limit. Please	максимум. Будь ласка,
+enter a value no greater than 20.	введіть значення не більше 20.
+You will exceed the	Ви перевищите
+maximum amount of	максимум очок
+Arena Points if we proceed	арени, якщо ми обміняємо
+with this conversion of your	ваші очки
+Turbo Track Points. You cannot	Turbo Track. Не можна
+have more than 29,000 Arena Points.	мати понад 29,000 очок арени.
+Please spend some of	Будь ласка, витратьте частину
+your Arena Points before	очок арени, перш ніж
+using this service again.	знову користуватися цією послугою.
+Turbo Track Points to	очок Turbo Track, щоб
+perform this Arena	виконати цей обмін
+Point conversion.	на очки арени.
+You have converted	Ви обміняли
+10 Turbo Track Points	10 очок Turbo Track
+you now have	тепер у вас
+I'm sorry, but you don't have	Вибачте, у вас бракує
+enough Turbo Track Points.	очок Turbo Track.
+You need at least 2 Turbo Track Points for this conversion service.	Для цього обміну потрібно щонайменше 2 очки Turbo Track.
+[Vendigos]	[Вендігос]
+Welcome to the world of Arena, the battle against a time limit.	Ласкаво просимо у світ арени — битви з часом.
+My name is Vendigos, I am here to help you.	Мене звуть Вендігос, я тут, щоб допомогти вам.
+If you have any questions, feel free to ask me.	Якщо маєте запитання, питайте.
+How to challenge	Як узяти участь
+About Arena Points	Про очки арени
+My Current Arena Points	Мої поточні очки арени
+There are two different kinds of arena mode such as ^3131FFPlayer Mode^000000 and ^3131FFParty Mode^000000.	Є два режими арени: ^3131FFодиночний^000000 і ^3131FFгруповий^000000.
+^3131FFPlayer Mode^000000 consists of 4 different stages based on character level from 50~80.	^3131FFОдиночний режим^000000 має 4 етапи залежно від рівня персонажа, від 50 до 80.
+For a party with 5 members, they can participate in ^3131FFParty Mode^000000.	Група з 5 учасників може взяти участь у ^3131FFгруповому режимі^000000.
+For ^3131FFeach Player Mode Stage^000000, characters who are 20 levels higher than the level requirement on each stage cannot enter. This is to prevent high level characters preoccupying a low level stage.	На ^3131FFкожен етап одиночного режиму^000000 не можуть увійти персонажі, що на 20 рівнів вищі за вимогу етапу. Це щоб персонажі високого рівня не займали етапи низького рівня.
+There are the NPCs for Player Mode Stages from 12 o'clock direction to the reversed clock direction.	NPC етапів одиночного режиму стоять від напрямку на 12 годин проти годинникової стрілки.
+While you're waiting in a chat room, you will be automatically guided to an arena room by the waiting order.	Поки ви чекаєте в чаті, вас автоматично проведуть до кімнати арени в порядку черги.
+Let me explain about the ^3131FFArena Point^000000.	Дозвольте пояснити про ^3131FFочки арени^000000.
+It is a reward point for players who ^3131FFsuccessfully cleared a arena stage^000000, a player can possess the maximum 30,000 points.	Це очки-нагорода для гравців, що ^3131FFуспішно пройшли етап арени^000000, гравець може мати щонайбільше 30,000 очок.
+Even if you did not clear a stage due to time-over or other errors, you will be given a very small amount of arena points.	Навіть якщо ви не пройшли етап через брак часу чи інші помилки, ви отримаєте дуже невелику кількість очок арени.
+Regarding the use of Arena Points,	Щодо використання очок арени,
+we are providing various services such as souvenir photograph services through an NPC named Givu.	ми пропонуємо різні послуги, як-от пам'ятні фото, через NPC на ім'я Гіву.
+If you wish to know how to use arena points, please refer to the 2nd menu ^3131FF'About Arena Points'^000000.	Якщо хочете знати, як використовувати очки арени, перегляньте 2-ге меню ^3131FF«Про очки арени»^000000.
+Okay, please have a good time.	Гаразд, приємного часу.
+Is there anything I can help you more?	Чим ще можу допомогти?
+[Owen Kheuv]	[Оуен Кеув]
+Hello, my name is Own Kheuv	Привіт, мене звуть Оуен Кеув,
+in charge of every arena stage record of players.	я відповідаю за всі рекорди гравців на етапах арени.
+Would you like to check the top record players in each stage?	Бажаєте переглянути найкращих гравців кожного етапу?
+If so, please choose a menu below.	Якщо так, виберіть пункт меню нижче.
+lvl 50 Stage	Етап рівня 50
+lvl 60 Stage	Етап рівня 60
+lvl 70 Stage	Етап рівня 70
+lvl 80 Stage	Етап рівня 80
+Party Stage	Груповий етап
+[Pat]	[Пат]
+Welcome, welcome.	Ласкаво просимо, ласкаво просимо.
+I am a helper of the lvl 50 arena stage.	Я помічник етапу арени рівня 50.
+This ^3131FFlvl 50 arena stage^000000	Цей ^3131FFетап арени рівня 50^000000
+is accessable to characters from ^FF0000level 50^000000 to ^FF0000level 69^000000.	доступний для персонажів від ^FF0000рівня 50^000000 до ^FF0000рівня 69^000000.
+This level limitation is to prevent high level characters abusing low level arena stages. I hope you will understand.	Це обмеження рівня, щоб персонажі високого рівня не зловживали етапами низького рівня. Сподіваюся, ви зрозумієте.
+Also we accept an entrance fee, 1,000 zeny.	Також ми беремо плату за вхід — 1,000 zeny.
+Let me introduce you about the play rules of arena.	Дозвольте розповісти про правила арени.
+^3131FFWait in a chat room for your turn coming.^000000	^3131FFЧекайте своєї черги в чаті.^000000
+When it's your turn, you will be automatically warped to an arena map.	Коли настане ваша черга, вас автоматично перенесе на карту арени.
+As immediately as you enter, a timer to check your play time will be activated.	Щойно ви ввійдете, запуститься таймер вашого часу гри.
+Please follow what ^3131FFHeel and Toe^000000 guides you. 	Будь ласка, дотримуйтеся вказівок ^3131FFHeel and Toe^000000. 
+You have a ^3131FF5 minutes^000000 battle time.	У вас ^3131FF5 хвилин^000000 на бій.
+After you clear every room including a boss room, you will be warped again to an ^3131FFending waiting room^000000.	Пройшовши всі кімнати, зокрема кімнату боса, ви знову перенесетеся до ^3131FFфінальної кімнати очікування^000000.
+You can only allow to stay in the waiting room for ^3131FF1 minute^000000, please hurry up to receive the arena points and leave.	У кімнаті очікування можна бути лише ^3131FF1 хвилину^000000, тож поспішіть забрати очки арени й вийти.
+If you stay over 1 minute inside the ending waiting room, you will be forced outside and will not receive any arena points. Please remember that.	Якщо пробудете у фінальній кімнаті очікування понад 1 хвилину, вас виведуть назовні, і ви не отримаєте очок арени. Пам'ятайте про це.
+[Ben]	[Бен]
+I am a helper of the lvl 60 arena stage.	Я помічник етапу арени рівня 60.
+This ^3131FFlvl 60 arena stage^000000	Цей ^3131FFетап арени рівня 60^000000
+is accessable to characters from ^FF0000level 60^000000 to ^FF0000level 79^000000.	доступний для персонажів від ^FF0000рівня 60^000000 до ^FF0000рівня 79^000000.
+Please follow what ^3131FFMinilover^000000 guides you. 	Будь ласка, дотримуйтеся вказівок ^3131FFMinilover^000000. 
+You have a ^3131FF6 minutes^000000 battle time.	У вас ^3131FF6 хвилин^000000 на бій.
+[Vicious]	[Вішес]
+My name is Vicious, I am a helper of lvl 70 arena stage.	Мене звуть Вішес, я помічник етапу арени рівня 70.
+(...I have no clue how the hell I put myself into this crappy work...mumble mumble...grumble grumble..)	(...Гадки не маю, як я вліз у цю кляту роботу...бурмоче-бурмоче...бурчить-бурчить..)
+This ^3131FFlvl 70 arena stage^000000	Цей ^3131FFетап арени рівня 70^000000
+is accessable to characters from ^FF0000level 70^000000 to ^FF0000level 89^000000.	доступний для персонажів від ^FF0000рівня 70^000000 до ^FF0000рівня 89^000000.
+Please follow what ^3131FFCadilac^000000 guides you. 	Будь ласка, дотримуйтеся вказівок ^3131FFCadilac^000000. 
+You have a ^3131FF7 minutes^000000 battle time.	У вас ^3131FF7 хвилин^000000 на бій.
+If you stay over 1 minute inside the ending waiting room, you will be forced outside and will not receive any arena points. Remember that.	Якщо пробудете у фінальній кімнаті очікування понад 1 хвилину, вас виведуть назовні, і ви не отримаєте очок арени. Пам'ятайте.
+Okay, take care now.	Гаразд, бувайте.
+[Epin]	[Епін]
+Good day,	Добридень,
+I am a helper of lvl 80 arena stage and my name is Epin.	я помічник етапу арени рівня 80, мене звуть Епін.
+I like reading and I am 19 years old...huh...? Don't you want to hear about me...?	Я люблю читати, і мені 19 років...га...? Ви не хочете слухати про мене...?
+This ^3131FFlvl 80 arena stage^000000	Цей ^3131FFетап арени рівня 80^000000
+is accessable to characters from ^FF0000level 80^000000 to ^FF0000level 99^000000.	доступний для персонажів від ^FF0000рівня 80^000000 до ^FF0000рівня 99^000000.
+Please follow what ^3131FFActus^000000 guides you. 	Будь ласка, дотримуйтеся вказівок ^3131FFActus^000000. 
+You have a ^3131FF8 minutes^000000 battle time.	У вас ^3131FF8 хвилин^000000 на бій.
+[Lunic]	[Лунік]
+Welcome to party arena stage.	Ласкаво просимо на груповий етап арени.
+I hope you will listen carefully to my introduction	Сподіваюся, ви уважно вислухаєте мої пояснення,
+since this party arena stage is a little bit different from player mode stages.	бо груповий етап арени трохи відрізняється від одиночних.
+^3131FFParty Arena Stage^000000	^3131FFГруповий етап арени^000000
+is accessible to players from ^FF0000level 10^000000 to ^FF0000level 99^000000.	доступний для гравців від ^FF0000рівня 10^000000 до ^FF0000рівня 99^000000.
+Also, arena will be not be started until all of 5 party members enter the room. We accept an entrance fee 1,000 zeny.	Також арена не почнеться, доки всі 5 членів групи не ввійдуть до кімнати. Ми беремо плату за вхід 1,000 zeny.
+^3131FFGroup a party with your friends and wait in a chat room^000000.	^3131FFЗберіть групу з друзів і чекайте в чаті^000000.
+You must form a party beforehand. If you didn't do, you could still play but you would have a lot of inconvenience.	Групу треба створити заздалегідь. Якщо ні, грати все одно можна, але буде дуже незручно.
+Also please remember 5 players automatically warped to the arena room will be in order of ^FF0000entering a chat room^000000 not in order of ^FF0000party^000000. Please remember that.	Також пам'ятайте, що 5 гравців, яких автоматично перенесе до кімнати арени, вибираються в порядку ^FF0000входу в чат^000000, а не ^FF0000за групою^000000. Пам'ятайте про це.
+And please form a party with ^3131FF5 players^000000 before you enter a chat room.	І, будь ласка, створіть групу з ^3131FF5 гравців^000000, перш ніж увійти в чат.
+When it becomes your turn, you will be warped into a small map where a warp and a help NPC are located.	Коли настане ваша черга, вас перенесе на маленьку карту, де є портал і NPC-помічник.
+In case you enter with members of a different party, use the warp to escape the map. Then you will return to the waiting room.	Якщо ви потрапили туди з членами іншої групи, скористайтеся порталом, щоб покинути карту. Тоді ви повернетеся до кімнати очікування.
+In case you enter with your party members, please proceed speaking with the help NPC in the small map.	Якщо ви потрапили туди зі своєю групою, поговоріть із NPC-помічником на маленькій карті.
+The help NPC is only accessible to talk ^FF0000 1 player ^000000at a time.	З NPC-помічником водночас може говорити лише ^FF0000 1 гравець^000000.
+The NPC will guide you and your party members to the actual arena room.	NPC проведе вас і членів групи до самої кімнати арени.
+However, if anyone in the party ^3131FFdoes not have enough money to pay the entrance fee, he will be warped outside^000000.	Однак якщо комусь у групі ^3131FFбракує грошей на плату за вхід, його перенесе назовні^000000.
+Also be aware that you can only stay inside the map for ^FF0000 1 minute^000000.	Також зважайте, що на карті можна бути лише ^FF0000 1 хвилину^000000.
+As immediately as you enter the arena map, a timer which calculates your battle time will be activated.	Щойно ви ввійдете на карту арени, запуститься таймер, що рахує час бою.
+Please follow what ^3131FFSlipslowrun^000000 guides you. 	Будь ласка, дотримуйтеся вказівок ^3131FFSlipslowrun^000000. 
+You will have ^3131FF10 minutes^000000 to clear the stage however it is not that easy to do. And you're advised to use the time wisely.	У вас буде ^3131FF10 хвилин^000000 на проходження етапу, але це не так просто. Радимо використати час розумно.
+Besides, if a party make a new record on time to clear the map,	Крім того, якщо група встановить новий рекорд часу проходження карти,
+^3131FFthe party master^000000 can record ^3131FFthe party name^000000.	^3131FFлідер групи^000000 може записати ^3131FFназву групи^000000.
+In this case, if a party has more than one master or none, it is impossible to write ^FF0000the top party record^000000.	У такому разі, якщо в групі більше одного лідера або жодного, записати ^FF0000рекорд найкращої групи^000000 неможливо.
+Therefore, it is strongly suggested to form one party before entering the arena map.	Тому наполегливо радимо створити одну групу перед входом на карту арени.
+Thank you for listening and	Дякую, що вислухали, і
+[Lonik]	[Лонік]
+Tah dah! Here I am!	Та-дам! Ось і я!
+You are curious if there is anyone inside or not, aren't you?	Вам цікаво, чи є хтось усередині, правда?
+My answer is...	Моя відповідь...
+There is someone inside.	Усередині хтось є.
+You'd better wait a little bit longer!	Краще трохи зачекайте!
+Go for it, good luck!	Уперед, удачі!
+[Arena Manager]	[Менеджер арени]
+Command has been canceled.	Команду скасовано.
+Select an option.	Виберіть дію.
+Restart arena	Перезапустити арену
+Rearrange the Ranking Time	Переупорядкувати час рейтингу
+lvl 50	рів. 50
+lvl 60	рів. 60
+lvl 70	рів. 70
+lvl 80	рів. 80
+Party Mode	Груповий режим
+== Caution ==	== Увага ==
+You have chosen to restart party arena stage.	Ви вибрали перезапуск групового етапу арени.
+Do you wish to proceed?	Бажаєте продовжити?
+The arena stage has been successfuly reactivated.	Етап арени успішно перезапущено.
+^CE0000You have chosen to rearrange the ranking time. Make sure this is not a good decision unless if something serious was happened!^000000	^CE0000Ви вибрали переупорядкування часу рейтингу. Це погане рішення, якщо не сталося щось серйозне!^000000
+Are you sure you want to rearrange the ranking time?	Ви певні, що хочете переупорядкувати час рейтингу?
+Phew~ :)	Фух~ :)
+Please enter 0 to cancel.	Будь ласка, введіть 0, щоб скасувати.
+If not, please write within 400 letters.	Інакше введіть до 400 символів.
+Password is incorrect.	Неправильний пароль.
+[Reward Manager]	[Менеджер нагород]
+You have chosen to hide the teleporter NPC.	Ви вибрали приховати NPC-телепортера.
+Turn on	Увімкнути
+You have canceled the command.	Ви скасували команду.
+NPC has been hidden	NPC приховано
+NPC has been enabled.	NPC увімкнено.
+[Teleporter]	[Телепортер]
+I can move you to the reward arena!	Я можу перенести вас на арену нагород!
+Would you like to go there?	Бажаєте туди?
+Let me guide you.	Дозвольте провести вас.
+No problem, feel free to come back any time.	Без проблем, приходьте будь-коли.
+[Givu]	[Гіву]
+Hello, there. Welcome to the world of Arena.	Привіт. Ласкаво просимо у світ арени.
+My name is Givu, I am in charge of arena point exchange program.	Мене звуть Гіву, я відповідаю за програму обміну очок арени.
+You can exchange your arena points with various stuffs.	Ви можете обміняти очки арени на різні речі.
+Please choose a menu below.	Будь ласка, виберіть пункт меню нижче.
+Exchange with Consumable items	Обміняти на витратні предмети
+Exchange with EXP points	Обміняти на очки досвіду
+Take a Souvenir Picture	Зробити пам'ятне фото
+Check Current Arena Points	Перевірити поточні очки арени
+What consumable item do you wish to exchange?	Який витратний предмет бажаєте отримати в обмін?
+Yggdrasilberry	Yggdrasilberry
+Would you like to exchange your arena points with experience points?	Бажаєте обміняти очки арени на очки досвіду?
+It requires 40 arena points.	Потрібно 40 очок арени.
+You have canceled your request.	Ви скасували запит.
+You do not have enough arena points.	У вас бракує очок арени.
+Please check the total amount of arena points you have.	Будь ласка, перевірте, скільки у вас очок арени.
+You have gained experience points. Thank you.	Ви отримали очки досвіду. Дякуємо.
+You have chosen a souvenir picture services.	Ви вибрали послугу пам'ятного фото.
+About souvenir Picture Services	Про послугу пам'ятного фото
+Take a picture	Сфотографуватися
+Do you see stairs at the right side of me?	Бачите сходи праворуч від мене?
+At the stairs, you can take a screenshot with an NPC or a monster.	На сходах можна зробити скріншот з NPC чи монстром.
+When you choose an NPC or a monster, it will show some emotion icons ^FF0000for 1 minute^000000.	Коли виберете NPC чи монстра, він показуватиме емоції ^FF0000протягом 1 хвилини^000000.
+Don't miss the chance to take a picture with your favorite NPC!	Не проґавте нагоду сфотографуватися з улюбленим NPC!
+A souvenir picture services is on progress. Please wait.	Послуга пам'ятного фото вже триває. Будь ласка, зачекайте.
+Please choose an NPC at below.	Будь ласка, виберіть NPC нижче.
+The NPC will appear for 1 minute and this service requires 10 arena points.	NPC з'явиться на 1 хвилину, послуга коштує 10 очок арени.
+Samurai	Самурай
+Girl	Дівчина
+Would you like to take a picture with pretty girls?	Бажаєте сфотографуватися з гарненькими дівчатами?
+Would you like to take a picture with a Valkyrie?	Бажаєте сфотографуватися з валькірією?
+Would you like to consider a little longer?	Хочете подумати ще трохи?
+[Picture Manager]	[Менеджер фото]
+Would you like to reset Picture Reward variable to 0?	Скинути змінну нагороди за фото до 0?
+Picture rewarding reseted.	Нагороду за фото скинуто.
+[Live Broadcast]	[Пряма трансляція]
+If you wish to cancel, please enter 0. If you don't, please enter how many ^3131FFtimes^000000 of arena points you wish to spend.	Щоб скасувати, введіть 0. Інакше введіть, скільки ^3131FFразів^000000 витратити очки арени.
+You have exceeded the maximum capacity.	Ви перевищили максимальну місткість.
+[Helper Pat]	[Помічник Пат]
+I'm sorry but that place is	Вибачте, але це місце
+only available to people from	доступне лише для персонажів
+level ^FF000050^000000 to ^FF000069^000000. I'm afraid you	від рівня ^FF000050^000000 до ^FF000069^000000. Боюся, вам
+have to leave immediately.	доведеться негайно піти.
+Please proceed to your proper	Будь ласка, йдіть на арену
+arenas. Have fun !	свого рівня. Приємної гри !
+Oh! That's too bad!	О! Яка прикрість!
+You have the required level	У вас потрібний рівень
+to attempt this arena but	для цієї арени, але
+it costs 1000 zeny to enter.	вхід коштує 1000 zeny.
+Please come back when you'll	Будь ласка, приходьте, коли
+have them!	вони у вас будуть!
+[Helper Ben]	[Помічник Бен]
+level ^FF000060^000000 to ^FF000079^000000. I'm afraid you	від рівня ^FF000060^000000 до ^FF000079^000000. Боюся, вам
+[Helper Vicious]	[Помічник Вішес]
+level ^FF000070^000000 to ^FF000089^000000. I'm afraid you	від рівня ^FF000070^000000 до ^FF000089^000000. Боюся, вам
+[Helper Epin]	[Помічник Епін]
+level ^FF000080^000000 to ^FF000099^000000. I'm afraid you	від рівня ^FF000080^000000 до ^FF000099^000000. Боюся, вам
+[Ripped]	[Качок]
+Hey, there. People aren't	Гей, привіт. Люди вже не такі
+as physically active as they	фізично активні, як
+used to be. Even if you fight	раніше. Навіть якщо ти б'єшся
+for a living, your body might	заради прожитку, твоє тіло може
+be weak and flabby in some	бути слабким і млявим у деяких
+areas. Know what I mean?	місцях. Розумієш, про що я?
+Hey, train with me, and I can	Гей, тренуйся зі мною, і я
+guarantee that you'll be able	гарантую, що ти зможеш
+to lift and carry more of your	піднімати й носити більше
+stuff. Just gimme your	речей. Просто давай мені свій
+^FF0000Gym Pass^000000 each time,	^FF0000Gym Pass^000000 щоразу,
+and we'll be good to go.	і все буде гаразд.
+But don't get too excited:	Але не захоплюйся:
+no matter how much training	скільки б я тебе не
+I take you through, you can	тренував, можна
+overdo it. You ever hear of	перестаратися. Чув колись про
+anyone that got too buff?	когось надто накачаного?
+That's cuz they're dead. See?	Бо вони мертві. Розумієш?
+I'd say that it'd be safe	Скажу так: безпечно
+for you to seriously train	серйозно тренуватися
+with me and increase your	зі мною й збільшити
+item carrying capacity ^FF000010 times^000000.	вантажопідйомність ^FF000010 разів^000000.
+So... Are you ready to sweat?	То що... Готовий попітніти?
+Um, my workouts wore off.	Е-е, мої тренування минули.
+Oh, awesome, I see you	О, чудово, бачу, ти
+brought your Gym Pass.	приніс Gym Pass.
+Alright, just do what I do,	Гаразд, просто роби як я
+and try to feel the burn.	й відчуй, як пече.
+Ready? Let's do this.	Готовий? Почнімо.
+There, you should be able	Ну от, тепер ти зможеш
+to carry more stuff with you.	носити із собою більше речей.
+Let's see, we can increase	Подивімося, ми можемо збільшити
+your item carrying capacity	твою вантажопідйомність,
+training together like this.	тренуючись разом отак.
+Dude, what'd I tell you?	Друже, що я тобі казав?
+You gotta bring me your	Ти маєш приносити мені
+^FF0000Gym Pass^000000 if you wanna	^FF0000Gym Pass^000000, якщо хочеш
+work out, and build up your	тренуватися й нарощувати
+item carrying muscles.	м'язи для носіння речей.
+Dude, I don't think we can	Друже, не думаю, що ми можемо
+build up your item carrying	ще більше наростити твої
+muscles anymore than that.	м'язи для носіння речей.
+It's too dangerous for your	Це надто небезпечно для
+body if we even tried! C'mon,	твого тіла, навіть пробувати! Та годі,
+I told you about the limits.	я ж казав тобі про межі.
+Aw, that's too bad.	О, шкода.
+Well, come back if you	Що ж, приходь, якщо
+change your mind. Tell	передумаєш. Розкажи
+your friends about me:	про мене друзям:
+if they're flabby, I'll help	якщо вони мляві, я допоможу
+get them in shape.	їм прийти у форму.
+You let your item carrying	Ти дав своїм м'язам для носіння
+muscles just atrophy? Lucky	речей атрофуватися? На щастя
+for you, there's such a thing	для тебе, є така штука,
+as muscle memory. It's won't take	як м'язова пам'ять. Відновити їх
+as long to build 'em back up...	буде не так довго...
+Your item carrying	Твої м'язи для носіння
+muscles grew back,	речей відросли,
+just like that! Try not to	ось так! Намагайся більше
+wimp out again, okay?	не розкисати, гаразд?
+We didn't work out	Ми раніше не тренувалися
+together before.	разом.
+I'm sure about that.	Я в цьому певен.
+[Mercenary Manager]	[Менеджер найманців]
+Hire Mercenary	Найняти найманця
+Mercenary Info	Про найманців
+10th Grade Mercenaries	Найманці 10-го рангу
+You want to hire a	Ти хочеш найняти
+Which Grade were you	Найманця якого рангу
+interested in hiring?	ти хотів би найняти?
+You need to have attained	Тобі треба досягти
+Oh, really? Well, now	О, справді? Що ж, зараз,
+might not be a good time	може, не найкращий час
+for you to consider hiring	наймати
+a Mercenary, but please feel	найманця, але приходь,
+free to come back if your	якщо твої потреби
+needs change. Thank you~	зміняться. Дякую~
+Oh... Your Loyalty rating	О... Твій рейтинг лояльності
+Guild isn't high enough to	гільдії недостатньо високий, щоб
+hire this Mercenary. Please	найняти цього найманця. Будь ласка,
+come back after you earn	приходь, коли заробиш
+I'm sorry, but your Base	Вибач, але твій базовий
+Level isn't high enough	рівень недостатньо високий,
+to hire this Mercenary.	щоб найняти цього найманця.
+Please come back to me	Будь ласка, повертайся
+don't have enough zeny	бракує zeny
+Great! Our Mercenaries	Чудово! Наші найманці
+are sincere and devoted	щирі й віддані
+to protecting their clients.	захисту своїх клієнтів.
+Summoned Mercenaries will	Викликані найманці
+offer their support to you for	підтримуватимуть тебе
+30 minutes. Take care now.	30 хвилин. Бережи себе.
+Mercenaries are soldiers	Найманці — це солдати,
+that will fight at your side	що б'ються пліч-о-пліч із тобою
+on the battlefield, but there	на полі бою, але є
+are a few terms and conditions	кілька умов,
+you must fulfill to hire them.	які треба виконати, щоб їх найняти.
+You must fulfill a level	Треба відповідати вимозі
+requirement and pay a zeny	рівня й заплатити zeny,
+fee to hire a Mercenary.	щоб найняти найманця.
+Higher grade Mercenaries	Для найманців вищого рангу
+will also require that you	також треба заробити
+build a Loyalty rating with us.	у нас рейтинг лояльності.
+Mercenary contracts can't be	Контракти з найманцями не можна
+transferred to other people,	передавати іншим,
+and we only allow a 5 Base Level difference between the Mercenary	і ми допускаємо різницю базового рівня лише 5 між найманцем
+and client so you can't hire one much stronger than you.	й клієнтом, тож не можна найняти набагато сильнішого за себе.
+Well, you can figure out the	Що ж, подробиці з'ясуєш,
+details when you actually form	коли справді укладеш
+a contract with one of our	контракт з одним із наших
+Mercenaries, and receive	найманців і отримаєш
+the Summon Scroll that will	сувій виклику, що
+call a Mercenary to your side.	покличе найманця до тебе.
+You can't give this scroll	Цей сувій не можна
+to anyone else, and the	віддати іншим, і
+Mercenary will only remain	найманець буде лише
+with you for 30 minutes after	з тобою 30 хвилин після
+you summon him. Don't forget	виклику. Не забувай
+about the time limit, okay?	про обмеження часу, гаразд?
+No? You didn't need any	Ні? Тобі не потрібна
+help? Well, feel free to	допомога? Що ж,
+ask me if you have any	питай мене, якщо маєш
+questions about Mercenaries.	запитання про найманців.
+10th Grade Mercenaries are	Найманці 10-го рангу —
+the best we have to offer,	найкращі, що ми пропонуємо,
+and we use different criteria	і для їхнього найму в нас
+for our clients to hire them.	інші вимоги до клієнтів.
+There's no zeny fee, but you	Плати в zeny немає, але
+must have 500 Loyalty.	треба мати 500 лояльності.
+Once you make a contract	Уклавши контракт
+with a 10th Grade Mercenary,	із найманцем 10-го рангу,
+your Loyalty rating will be	твій рейтинг лояльності
+decreased by 400. In other	зменшиться на 400. Тобто
+words, you pay 400 Loyalty	ти платиш 400 лояльності,
+to hire a 10th Grade Mercenary.	щоб найняти найманця 10-го рангу.
+You must also be at	Також треба мати
+Base Level 95 or higher to	базовий рівень 95 або вище, щоб
+hire a 10th Grade Mercenary.	найняти найманця 10-го рангу.
+Are you still interested in	Ти досі хочеш
+forming this contract?	укласти цей контракт?
+I understand... It takes	Розумію... Потрібні
+hard work and sacrifice to	важка праця й жертви, щоб
+even reach the point where	лише дійти до того,
+you can hire a 10th Grade	щоб найняти найманця 10-го
+Mercenary. Have you considered	рангу. Ти не думав
+hiring a lower grade Mercenary?	найняти найманця нижчого рангу?
+Loyalty rating is too	рейтинг лояльності надто
+low to hire a 10th Grade	низький, щоб найняти найманця 10-го
+Mercenary. You must have	рангу. Треба мати
+500 or more Loyalty to	500 лояльності або більше, щоб
+form a contract with one.	укласти з ним контракт.
+I'm sorry, but you must	Вибач, але треба мати
+be at Base Level 95 or	базовий рівень 95 або
+higher to form a contract	вище, щоб укласти контракт
+with a 10th Grade Mercenary.	із найманцем 10-го рангу.
+Congratulations! It looks	Вітаю! Схоже,
+like you're planning in taking	ти збираєшся взятися
+on some very dangerous work	за дуже небезпечну справу,
+since you're hiring a 10th	раз наймаєш найманця 10-го
+Grade Mercenary. I wish you	рангу. Бажаю тобі
+the best of luck with him.	удачі з ним.
+[Mercenary Goods Merchant]	[Торговець товарами для найманців]
+Hello, I sell goods	Привіт, я продаю товари,
+that Mercenaries can	якими можуть користуватися
+use. Is there anything	найманці. Шукаєш щось
+in particular that	конкретне?
+Alright, feel free to come	Гаразд, приходь до мене
+back to me whenever you want	будь-коли, коли захочеш
+to buy any Mercenary Potions.	купити зілля для найманців.
+can only buy up to	можна купити щонайбільше
+10,000 of these potions	10,000 цих зілля
+at a time. Please enter	за раз. Будь ласка, введи
+a number from 1 to 10,000.	число від 1 до 10,000.
+have enough zeny for this	бракує zeny на стільки
+many potions. Well, I'll be	зілля. Що ж, я буду
+be here when you're ready	тут, коли будеш готовий
+to purchase something	купити щось
+for your Mercenaries.	для своїх найманців.
+If I gave you that many	Якби я дав тобі стільки
+potions, you wouldn't be	зілля, ти б не
+able to carry them with you.	зміг їх нести.
+you free up some space	звільни трохи місця
+in your Inventory.	в інвентарі.
+Here you are, this is exactly	Ось, будь ласка, рівно
+Thank you, and please come	Дякую, приходь
+again when you need more	ще, коли знадобиться більше
+potions for your Mercenaries.	зілля для найманців.
+[Checker]	[Перевіряльник]
+Please input a password.	Будь ласка, введіть пароль.
+Error.	Помилка.
+Wrong number	Неправильне число
+Please select.	Будь ласка, виберіть.
+Turn off Mercenary NPC	Вимкнути NPC найманців
+Turn on Mercenary NPC	Увімкнути NPC найманців
+NPCs are turned off.	NPC вимкнено.
+NPCs are turned on.	NPC увімкнено.
+The kind of items you have is too various. Retry after reducing the sort of items.	У вас забагато різних видів предметів. Спробуйте ще раз, зменшивши кількість видів.
+You are overburdened, so you cannot proceed it anymore. Please try again after reduce the weight.	Ви перевантажені, тож не можете продовжити. Спробуйте ще раз, зменшивши вагу.
+[Billy The Golden Hands]	[Біллі Золоті Руки]
+Huhu. Did you bring some coins? I would sell anything but my soul if you have coins.	Хе-хе. Приніс монети? За монети я продам що завгодно, крім душі.
+Closed Mind Box (100 Coins)	Closed Mind Box (100 монет)
+Lush Rose (500 Coins)	Lush Rose (500 монет)
+C Lush Rose (1000 Coins)	C Lush Rose (1000 монет)
+C Santa Hairband (500 Coins)	C Santa Hairband (500 монет)
+C Red Bonnet (500 Coins)	C Red Bonnet (500 монет)
+Old Parasol (1000 Coins)	Old Parasol (1000 монет)
+Hot Tea (7 Coins)	Hot Tea (7 монет)
+Sweet Canape (5 Coins)	Sweet Canape (5 монет)
+Holy Water (1 Coin)	Holy Water (1 монета)
+Water Of Darkness (1 Coin)	Water Of Darkness (1 монета)
+Khaha, do you feel any scruples or something? Alright, then. Come again at anytime when you change your mind.	Кха-ха, мучать докори сумління чи що? Гаразд. Приходь будь-коли, як передумаєш.
+Khaha, what a fickle friend you are. If you really decide to buy it, come again.	Кха-ха, який ти непостійний. Якщо справді вирішиш купити, приходь знову.
+You have paid for it. I look forward to seeing you again.!	Ти заплатив. Чекатиму на тебе знову.!
+[Vagrant Cain]	[Бродяга Каїн]
+Oh, I'm sure that you came here because you don't like ordinaries. Just talk to me. I will make anything if you have prepared the reasonable charge and the proper materials.	О, певен, ти прийшов, бо не любиш звичайного. Просто поговори зі мною. Я зроблю що завгодно, якщо підготуєш розумну плату й потрібні матеріали.
+Nothing that I want.	Нічого не хочу.
+I want Celine's Ribbon.	Я хочу Celine's Ribbon.
+I'm seeking Noble Cross.	Я шукаю Noble Cross.
+I'd like to get Evilspirit Gloves.	Я хотів би отримати Evilspirit Gloves.
+Yes, yes. Everyone says like you at first. See you later.	Так, так. Спершу всі так кажуть. До зустрічі.
+I don't have them now	Зараз їх у мене немає
+I will trade it right away	Я обміняю негайно
+Come back when you are ready. Let me remind you of the materials.	Приходь, коли будеш готовий. Нагадаю тобі про матеріали.
+I will try it next time	Спробую наступного разу
+Exchange them right away	Обміняти негайно
+Okay, you are determined. Hope we can see each other next time, huhu.	Гаразд, ти налаштований рішуче. Сподіваюся, ще побачимося, хе-хе.
+The hat you wear is not Lush Rose. Bring me the right material that I told you, kukuku.	Твій капелюх — не Lush Rose. Принеси мені той матеріал, що я казав, ку-ку-ку.
+The hat you wear is not refined to +9 or greater. You cannot trade with that.	Твій капелюх не заточений до +9 або вище. З таким обміну не буде.
+Well, you are short of Bloody Coins. You need to gather exactly 1000 of them. Less than that.. It can't be helped.	Що ж, тобі бракує Bloody Coin. Треба зібрати рівно 1000. Менше.. Нічого не поробиш.
+The deal has completed. Take a look at it.	Угоду завершено. Поглянь.
+The thing on your right hand is not Grand Cross (slot). Bring me the right thing I told you, kuku.	Те, що в тебе в правій руці, — не Grand Cross (зі слотом). Принеси мені те, що я казав, ку-ку.
+Well, you are short of Bloody Coins. You need to gather exactly 2000 of them. Less than that.. It can't be helped.	Що ж, тобі бракує Bloody Coin. Треба зібрати рівно 2000. Менше.. Нічого не поробиш.
+You don't have enough materials.	У тебе бракує матеріалів.
+You should prepare ^0000ff1000 ^000000Bloody Coins, one ^0000ffHurt Mind, Kind Heart, and Red Lantern ^000000each for ^0000ffEvilspirit Gloves^000000.	Для ^0000ffEvilspirit Gloves^000000 підготуй ^0000ff1000 ^000000Bloody Coin і по одному ^0000ffHurt Mind, Kind Heart і Red Lantern ^000000.
+[Black Beard Joe]	[Чорна Борода Джо]
+Huhu, humanbeing's greed is naturally wantless. What do you want me to do?	Хе-хе, людська жадібність природно ненаситна. Що ти хочеш, щоб я зробив?
+What can you do for me?	Що ти можеш для мене зробити?
+Enchant accessory of Toy Factory	Зачарувати аксесуар Toy Factory
+Enchant weapon of Toy Factory	Зачарувати зброю Toy Factory
+Enchant headgear of Toy Factory	Зачарувати головний убір Toy Factory
+Enchant footwear of Toy Factory	Зачарувати взуття Toy Factory
+What do I do? That's really simple. You just bring me Bloody Coins and I will get them and enchant your accessory.	Що я роблю? Дуже просто. Ти приносиш мені Bloody Coin, я їх беру й зачаровую твій аксесуар.
+I will take 15 Bloody Coins for each try. I will enchant one slot amount for every 15 Coins. Of course, 3 is the maximum.	За кожну спробу я беру 15 Bloody Coin. За кожні 15 монет я зачаровую один слот. Звісно, щонайбільше 3.
+Well, it is so natural that the destruction rate will get higher as the upgrade level increases. I would recommend you to stop first or second try, tee-hee.	Що ж, цілком природно, що шанс знищення зростає з рівнем покращення. Раджу зупинитися на першій чи другій спробі, хі-хі.
+Oh, you are equipped with ^0000ffNoble Cross^000000! This thing need to find someone else to enchant it.	О, на тобі ^0000ffNoble Cross^000000! Для зачарування цієї речі треба шукати когось іншого.
+I've tried several times, but have no luck.	Я пробував кілька разів, але не пощастило.
+If you want to enchant this weapon, find ^0000ffMayomayo^000000 in Malangdo island! He should be able to do it.	Якщо хочеш зачарувати цю зброю, знайди ^0000ffМайомайо^000000 на острові Malangdo! Він має впоратися.
+You can choose one of 2 types and the fee for each try is 15 Bloody Coins.. I will get them right before enchanting it.	Можна вибрати один із 2 типів, плата за кожну спробу — 15 Bloody Coin.. Я заберу їх просто перед зачаруванням.
+A random stat one among STR/AGI/DEX	Випадкова характеристика з STR/AGI/DEX
+you're looking for?	?
+A random stat among INT/VIT/DEX	Випадкова характеристика з INT/VIT/DEX
+Okay, come again when you are willing to, kuku.	Гаразд, приходь, коли захочеш, ку-ку.
+This equipment is not from Toy Factory. I can handle the items from Toy Factory only.	Це спорядження не з Toy Factory. Я працюю лише з предметами з Toy Factory.
+Okay, let's try the first enchantment. Usually, they are not broken. About 95% success rate?	Гаразд, спробуймо перше зачарування. Зазвичай вони не ламаються. Шанс успіху десь 95%?
+Ho~ Second enchantment. Now it became dangerous. The success rate is about 70%. Do you want continue? The whole accessory will be blown if fail.	Хо~ Друге зачарування. Тепер стало небезпечно. Шанс успіху десь 70%. Продовжити? У разі невдачі аксесуар зникне повністю.
+This is the last enchantment. Will you keep going? At this time, ^ff0000the success rate is below 50%^000000. Of course, it would be great if it is successfull... Hmm, I will follow your descision, but keep that in mind.	Це останнє зачарування. Продовжуєш? Цього разу ^ff0000шанс успіху нижче 50%^000000. Звісно, було б чудово, якби вдалося... Гм, я виконаю твоє рішення, але пам'ятай про це.
+Ho~ This has already reached the peak. It is impossible to higher enchant, so be content and use it well.	Хо~ Це вже досягло вершини. Зачарувати вище неможливо, тож будь задоволений і користуйся на здоров'я.
+I enchant weapons only once. There's no failure, so you can just think of it as the bonus effect, tee-hee.	Зброю я зачаровую лише раз. Невдач не буває, тож вважай це бонусним ефектом, хі-хі.
+Good. Let's start the first enchantment. I will add one of the special battle effects. Of course, you don't have to be afraid because there's no failure, kuku.	Добре. Почнімо перше зачарування. Я додам один з особливих бойових ефектів. Звісно, боятися нема чого, бо невдач не буває, ку-ку.
+The second enchantment. I will buff one of the previous states. There also is no failure, so don't worry, kukuku	Друге зачарування. Я посилю один із попередніх ефектів. Невдач теж не буває, тож не хвилюйся, ку-ку-ку
+I don't enchant this!	Я не зачаровуватиму це!
+I will com back later	Я прийду пізніше
+Please do it	Будь ласка, зроби це
+There is a problem, please come back again!	Виникла проблема, будь ласка, приходь ще раз!
+I don't know what this is, but I think this isn't thing I could handle.	Не знаю, що це, але, здається, з таким я не впораюся.
+Ouch! Poor you, the enchantment has failed and your gear is broken, Geez!	Ой! Бідолаха, зачарування не вдалося, і твоє спорядження зламалося, оце так!
+Hmm.. It was successful. Take a look at it.	Гм.. Вдалося. Поглянь.
+Hmm.. By the way, you need to fill up Bloody Coins. You cannot even pay for the fee.	Гм.. До речі, тобі треба поповнити Bloody Coin. Тобі навіть плату нічим заплатити.
+[Emergency Food Merchant]	[Торговець провізією]
+I have a lot of stuff over here, of course, not for free.	У мене тут багато всього, звісно, не задарма.
+[Ruins Black Trader]	[Чорний торговець руїн]
+Hey, isn't it hard to walk in and out of here every time? For just ^0000ff20,000^000000 Zeny, you can have a scroll that will take you directly to the entrance of the ruins, what do you think?	Гей, хіба не важко щоразу ходити сюди й назад? Лише за ^0000ff20,000^000000 Zeny можеш отримати сувій, що перенесе тебе просто до входу в руїни, що скажеш?
+Give me one	Дай один
+I don't think so	Мабуть, ні
+You can't proceed with the conversation because you have a large quantity of items.	Ти не можеш продовжити розмову, бо маєш забагато предметів.
+Please organize your items and try again.	Будь ласка, впорядкуй предмети й спробуй ще раз.
+You don't seem to have any more money. A scroll costs 20,000 Zeny.	Схоже, у тебе більше немає грошей. Сувій коштує 20,000 Zeny.
+It was a good deal. Need more?	Гарна угода. Ще треба?
+Come back anytime	Приходь будь-коли
+[ Artifact Appraiser ]	[ Оцінювач артефактів ]
+Weapons	Зброя
+Armors	Броня
+Please come back whenever you want~	Будь ласка, приходьте будь-коли~
+Thank you for your trust. Please come back again next time.	Дякую за довіру. Будь ласка, приходьте наступного разу.
+[ Artifact Enhancer ]	[ Підсилювач артефактів ]
+If you're looking to strengthen the equipment that you've obtained in the Infinite Space, you have come to the right place.	Якщо хочеш посилити спорядження, здобуте в Infinite Space, ти прийшов куди треба.
+How do I enchant my equipment?	Як зачарувати спорядження?
+Enchant equipment.	Зачарувати спорядження.
+Initialize equipment's enchant.	Скинути зачарування спорядження.
+For that material, I can reinforce the equipment that you got from the Infinite Space.	За цей матеріал я можу посилити спорядження, яке ти здобув в Infinite Space.
+I can only enchant the 3rd and the 4th slot.	Я можу зачаровувати лише 3-й і 4-й слоти.
+There is no chance of the equipment being destroyed during the enchanting process, but there's a high probability that it will be destroyed when initializing the enchants.	Під час зачарування спорядження не знищиться, але під час скидання зачарувань велика ймовірність, що воно знищиться.
+Then come visit me when you want to enchant the equipment.	Тоді приходь, коли захочеш зачарувати спорядження.
+Please select the equipment that you want to enchant.	Будь ласка, вибери спорядження, яке хочеш зачарувати.
+I can only enchant up to the third slot. Your equipment can't be further enchanted.	Я можу зачаровувати лише до третього слота. Твоє спорядження більше не можна зачарувати.
+I'll make sure it gets enchanted without a problem.	Я подбаю, щоб зачарування пройшло без проблем.
+Physical	Фізичне
+Magical	Магічне
+Range	Дальнє
+Okay, let's begin the first enchantment.	Гаразд, почнімо перше зачарування.
+Okay, let's proceed with the second enchantment.	Гаразд, переходимо до другого зачарування.
+I'll return later.	Я повернуся пізніше.
+Please proceed.	Будь ласка, продовжуй.
+If you change your mind, just return to me.	Якщо передумаєш, просто повертайся до мене.
+Hm. It was well done. Check your equipment at once.	Гм. Добре вийшло. Перевір своє спорядження.
+Your equipment doesn't have any enchant on it.	На твоєму спорядженні немає зачарувань.
+There is a chance that your infinite space equipment will be destroyed on the initializion process. Are you still willing to proceed?	Під час скидання твоє спорядження Infinite Space може знищитися. Все одно продовжити?
+Proceed	Продовжити
+Well, I did warn you. You aren't lucky, eh?	Що ж, я попереджав. Не щастить тобі, га?
+Did you take off your equipment?	Ти зняв спорядження?
+This equipment is not suitable for enchanting. Don't forget that only the infinite equipment series can be enchanted.	Це спорядження не підходить для зачарування. Не забувай, що зачаровувати можна лише спорядження серії Infinite.
+Your bag is too heavy. Reduce some weight and come back.	Твоя сумка надто важка. Зменш вагу й приходь.
+[Hugin's Butler]	[Дворецький Hugin]
+Bring Temporal Crystal items for various Temporal boots items. Pick something you want.	Приносьте Temporal Crystal за різні Temporal boots. Виберіть, що бажаєте.
+Buy Temporal Boots (Need 1 Temporal Crystal)	Купити Temporal Boots (потрібен 1 Temporal Crystal)
+Upgrade Temporal Boots (Need 5 Temporal Crystals)	Покращити Temporal Boots (потрібно 5 Temporal Crystal)
+Upgrade Modified Boots (Need 5 Temporal Crystals)	Покращити Modified Boots (потрібно 5 Temporal Crystal)
+Come back whenever you want.	Приходьте будь-коли.
+Take these Temporal Boots. We can upgrade your Temporal Boots with 5 Temporal Crystals.	Візьміть ці Temporal Boots. Ми можемо покращити ваші Temporal Boots за 5 Temporal Crystal.
+You need more Temporal Crystals. Come back when you get some more Temporal Crystals during your travel through Old Glast Heim.	Вам потрібно більше Temporal Crystal. Приходьте, коли здобудете більше Temporal Crystal у мандрах Old Glast Heim.
+Only the item you are wearing can be upgraded.	Покращити можна лише предмет, що на вас надітий.
+Wear the ^0000FFTemporal Boots^000000 you want to upgrade, and then talk to me once again.	Надіньте ^0000FFTemporal Boots^000000, які хочете покращити, і поговоріть зі мною ще раз.
+You are not wearing the Temporal Boots. Talk to me once you're wearing them.	На вас немає Temporal Boots. Поговоріть зі мною, коли надінете їх.
+Not enough Temporal Crystals. You need 5 Temporal Crystals to upgrade your item.	Бракує Temporal Crystal. Для покращення потрібно 5 Temporal Crystal.
+You can trade ^0000FF1 Temporal Boots and 5 Temporal Crystals^000000 for 1 of the following items. ^FF0000Previous refine rate will not be retained with these new ones^000000.	Ви можете обміняти ^0000FF1 Temporal Boots і 5 Temporal Crystal^000000 на 1 з таких предметів. ^FF0000Попередня заточка в нових не збережеться^000000.
+Str Boots	Str Boots
+Int Boots	Int Boots
+Agi Boots	Agi Boots
+Vit Boots	Vit Boots
+Dex Boots	Dex Boots
+Luk Boots	Luk Boots
+Come back anytime you want.	Приходьте будь-коли.
+Think again	Подумати ще
+Ok, come back again when you are sure.	Гаразд, приходьте, коли будете певні.
+The boots have been upgraded as you want.	Чоботи покращено, як ви хотіли.
+[Hugin's Magician]	[Маг Hugin]
+So you came to enchant the Temporal Boots. Be aware that Boots with sockets cannot be enchanted, and this upgrade is only possible for the boots you are wearing.	То ви прийшли зачарувати Temporal Boots. Зважайте, що чоботи зі слотами зачарувати не можна, і покращення можливе лише для надітих чобіт.
+How does the enchanting work?	Як працює зачарування?
+Give effect to my Temporal Boots	Дати ефект моїм Temporal Boots
+You can keep obtain ^0000FFCoagulated Spell^000000 through your travel times.	Під час мандрів у часі ви можете й далі здобувати ^0000FFCoagulated Spell^000000.
+I can enchant your Temporal Boots items depands on the amount of that item. ^0000FFNot normal type boots^000000. Only possible for those 6 expanded version boots.	Я можу зачаровувати ваші Temporal Boots залежно від кількості цього предмета. ^0000FFНе звичайні чоботи^000000. Лише ці 6 розширених версій.
+But, once you put a socket into the item, you cannot enchant it. Make sure to remember that.	Але щойно ви вставите в предмет слот, зачарувати його буде не можна. Обов'язково запам'ятайте це.
+I don't give out effect randomly. You can pick which effect you want for the item.	Ефект я даю не випадково. Ви можете вибрати, який ефект хочете для предмета.
+Of course it is for 4th slot only. You can have small effect at the start, and then the effect gets stronger.	Звісно, лише для 4-го слота. Спершу ефект невеликий, а потім посилюється.
+To get to the final option upgrade, it will require way more Coagulated Spell items. Don't forget that.	Щоб дійти до фінального покращення, знадобиться значно більше Coagulated Spell. Не забувайте.
+Once the 4th slot completes the best option, you get to have a random bonus effect to the 3rd slot. With.. certain payment~	Коли 4-й слот отримає найкращий ефект, 3-й слот отримає випадковий бонусний ефект. За.. певну плату~
+Also, you don't lose the item even if the enchant fails, we also guarantee keeping card and refine rate. But we can't initialize enchanting.	Також ви не втратите предмет, навіть якщо зачарування не вдасться, ми гарантуємо збереження карт і заточки. Але скинути зачарування ми не можемо.
+Anyways, that's all for basic enchant information. Now you should see for yourself.	Хай там як, це вся основна інформація про зачарування. Тепер побачите самі.
+Are you wearing the item?	Предмет на вас?
+These boots have already passed the enchanting limit. We can't enchant them any more.	Ці чоботи вже досягли межі зачарування. Більше зачарувати їх не можна.
+Fighting Spirit	Бойовий дух
+Archery	Стрільба з лука
+Spell	Закляття
+Vitality	Життєва сила
+Attack Speed	Швидкість атаки
+Lucky	Удача
+Ok, come back when you are ready.	Гаразд, приходьте, коли будете готові.
+Something wrong happened.	Щось пішло не так.
+Effect Upgrade!	Ефект покращено!
+This is not the right item for this enchant.	Це не той предмет для цього зачарування.
+Remember, only those 6 types of Temporal Boots are available for enchanting.	Пам'ятайте, зачаровувати можна лише ці 6 видів Temporal Boots.
+[Hugin's Craftsman]	[Майстер Hugin]
+That Magician always says that enchanting Temporal Boots is the best. But, I think quite different.	Той маг завжди каже, що зачарувати Temporal Boots — найкраще. Але я думаю зовсім інакше.
+I think putting a slot into the item would be the best. Even with some risk of failing.	Я думаю, найкраще — вставити в предмет слот. Навіть із певним ризиком невдачі.
+Bring me ^0000FF5 Temporal Crystals^000000, and I will try to put a slot into your advanced Temporal Boots. But, it's possible to ^FF0000fail and break the item^000000. Is that ok?	Принесіть мені ^0000FF5 Temporal Crystal^000000, і я спробую додати слот у ваші покращені Temporal Boots. Але можлива ^FF0000невдача й поломка предмета^000000. Згодні?
+Take the risk and try to add a slot	Ризикнути й спробувати додати слот
+Ok, come back anytime you want.	Гаразд, приходьте будь-коли.
+Are you sure you are wearing the item?	Ви певні, що предмет на вас?
+This is not it! We need ^0000FFAdvanced Temporal Boots^000000 items! The item ^0000FFwith a stat effect and without a slot^000000!	Не те! Нам потрібні ^0000FFAdvanced Temporal Boots^000000! Предмет ^0000FFз ефектом характеристики й без слота^000000!
+And ^FF0000all enchant or refine rates will be lost if you fail this.^000000	І ^FF0000у разі невдачі всі зачарування й заточка втратяться.^000000
+Still want to risk it?	Все одно хочете ризикнути?
+I am ok with it!	Я згоден!
+Once again, ^FF0000That Magician won't enchant any item with a slot.^000000	Ще раз: ^FF0000той маг не зачаровує предмети зі слотом.^000000
+Still want to proceed?	Все одно продовжити?
+I understand. Try to slot it.	Розумію. Спробуйте додати слот.
+You must bring ^0000FF5 Temporal Crystal items^000000. Nothing is free you know...	Треба принести ^0000FF5 Temporal Crystal^000000. Нічого не буває задарма, знаєте...
+Arrggg, we failed. Better luck next time.	А-р-р-гх, не вдалося. Пощастить наступного разу.
+Successful! Here you go.	Вдалося! Ось, будь ласка.
+You seem to be carrying too many items. Put some items in storage and come back again.	Схоже, ви несете забагато предметів. Покладіть щось у сховище й приходьте знову.
+[Dark magic master]	[Майстер темної магії]
+I deal with the Temporal Boots with socket only.	Я працюю лише з Temporal Boots зі слотом.
+You should ask Hugin's magic master all the basic things. I want deeper conversation about enchating work.	Усе основне питайте в майстра магії Hugin. Я хочу глибшої розмови про зачарування.
+It's my small hobby.. To enchant Socketed Temporal Boots using polluted and coagulated spell.	Це моє маленьке хобі.. Зачаровувати Temporal Boots зі слотом забрудненим і згуслим закляттям.
+Of course, you must cope with bigger risk of destruction whenever you'd like to enchant again and again.	Звісно, щоразу, коли зачаровуватимете знову й знову, ризик знищення буде більшим.
+The enchant order is same as Hugin's magic master's enchantment. Please refer to his explanation.	Порядок зачарування такий самий, як у майстра магії Hugin. Зверніться до його пояснень.
+This is not the right item for this enchant. Remember, only those 6 types of Temporal Boots with socket are available for hidden enchanting..	Це не той предмет для цього зачарування. Пам'ятайте, для прихованого зачарування доступні лише ці 6 видів Temporal Boots зі слотом..
+It has some risk of failing..	Є певний ризик невдачі..
+[Portrait collector]	[Колекціонер портретів]
+I have been collecting portraits for an year already. Now it's time to show people my collection.	Я вже рік збираю портрети. Час показати людям мою колекцію.
+Well, OK. Come back when you are ready.	Що ж, гаразд. Приходьте, коли будете готові.
+Hmm, you don't have enough Spell now. Go get more.	Гм, у вас зараз бракує Spell. Здобудьте ще.
+Are you sure that you won't regret it?	Ви певні, що не пошкодуєте?
+Cool, let's make a deal.	Чудово, укладімо угоду.
+[Craft Book Merchant]	[Торговець книгами ремесла]
+I'm here to sell	Я тут, щоб продавати
+^0000FFspecial craft books^000000 for Geneticists.	^0000FFособливі книги ремесла^000000 для генетиків.
+Geneticists have some skills	У генетиків є вміння,
+that require craft books to activate.	для яких потрібні книги ремесла.
+The more craft books you have,	Що більше книг ремесла маєте,
+the more skills you can use.	то більше вмінь можете використовувати.
+I specialize in the sale of these special books and	Я спеціалізуюся на продажу цих особливих книг і
+I ^FF0000don't sell other items^000000.	^FF0000інших предметів не продаю^000000.
+Would you like to take a look at my craft books?	Бажаєте подивитися мої книги ремесла?
+Thank you for visiting my shop.	Дякую, що завітали до моєї крамниці.
+Please be safe on your travels.	Бережіть себе в мандрах.
+I'm sorry, but your inventory is almost full.	Вибачте, але ваш інвентар майже повний.
+Please empty your inventory first.	Будь ласка, спершу звільніть інвентар.
+Okay then, here's the list of available craft books.	Гаразд, ось список доступних книг ремесла.
+[Apple Bomb Craft Book] 100,000 zeny	[Apple Bomb Craft Book] 100,000 zeny
+[Pineapple Bomb Craft Book] 100,000 zeny	[Pineapple Bomb Craft Book] 100,000 zeny
+[Coconut Bomb Craft Book] 100,000 zeny	[Coconut Bomb Craft Book] 100,000 zeny
+[Melon Bomb Craft Book] 100,000 zeny	[Melon Bomb Craft Book] 100,000 zeny
+[Banana Bomb Craft Book] 100,000 zeny	[Banana Bomb Craft Book] 100,000 zeny
+[Plant Gene Cultivation Method] 100,000 zeny	[Plant Gene Cultivation Method] 100,000 zeny
+[Superior Potion Craft Manual] 100,000 zeny	[Superior Potion Craft Manual] 100,000 zeny
+[Mix Cooking Book] 100,000 zeny	[Mix Cooking Book] 100,000 zeny
+[Health Improvement Research Book] 100,000 zeny	[Health Improvement Research Book] 100,000 zeny
+[Vigor Drink Recipe] 100,000 zeny	[Vigor Drink Recipe] 100,000 zeny
+Close	Закрити
+Thank you for your patronage.	Дякую за покупку.
+100,000 zeny.	100,000 zeny.
+How many would you like to purchase?	Скільки бажаєте купити?
+Would you like to see some different books?	Бажаєте подивитися інші книги?
+You cannot purchase more than 100 at a time.	За раз можна купити не більше 100.
+I'm sorry, but you don't have enough money.	Вибачте, але у вас бракує грошей.
+It doesn't seem like you can carry everything.	Схоже, ви не зможете все нести.
+Please check the space in your inventory.	Будь ласка, перевірте місце в інвентарі
+before you make your decision.	перш ніж вирішувати.
+^FF0000 Check up your inventory. You got too many items to carry out the quest. ^000000	^FF0000 Перевірте інвентар. У вас забагато предметів, щоб виконати завдання. ^000000
+[Weird old man]	[Дивний старий]
+Phew, those young people nowadays, are so rude and have no manners.	Ох, ця нинішня молодь така груба й невихована.
+Talk with him	Поговорити з ним
+You, very bad young man!	Ти, дуже поганий юначе!
+Sir, are you alright??	Пане, з вами все гаразд??
+....?? You are not like other young people. You have good manners! You know what happened to me..?	....?? Ти не такий, як інша молодь. Ти чемний! Знаєш, що зі мною сталося..?
+I was on the way to visit my son who lives in Rune-Midgarts. It's really far away, so I took the airplane, and..	Я їхав провідати сина, що живе в Rune-Midgarts. Це дуже далеко, тож я сів на літак, і..
+those young people...so noisy.... I was standing but none of them offered me a seat..and they were just talking loudly which bothered everyone.	та молодь...така галаслива.... Я стояв, але ніхто не поступився мені місцем..і вони голосно балакали, заважаючи всім.
+I could lecture them if I were 10 years younger..	Був би я на 10 років молодшим, прочитав би їм нотацію..
+Pffff.. Never liked the passing of time....	Пфф.. Ніколи не любив, як минає час....
+So, you... what would you do??	Тож ти... що б ти зробив??
+In an open, public place, you are supposed to stay quiet to the destination and offer your seat to the elderly and the infirm.	У відкритому, громадському місці годиться мовчати до місця призначення й поступатися місцем старим і немічним.
+In an open, public place, you are supposed to stay quiet to the destination and offer your seat to the elderly and the infirm. Right?	У відкритому, громадському місці годиться мовчати до місця призначення й поступатися місцем старим і немічним. Так?
+Isn't that right?!	Хіба не так?!
+Oh, and then you know what...?	О, а потім, знаєш що...?
+Once I was walking in the town and some boys were spitting on the street and were bothering girls who were passing by...tut tut!	Якось я йшов містом, а якісь хлопці плювали на вулицю й чіплялися до дівчат, що проходили повз...ай-ай-ай!
+The world is going to the dogs.. How will it be?? It was even day time when they were doing it..tut tut.	Світ котиться до біса.. Що ж буде?? Це ж було навіть серед білого дня..ай-ай-ай.
+Lately young people are not so patient!!!!	Нині молодь така нетерпляча!!!!
+So often they say they will quit.. they say they can't do more. How will they live life with that kind of mentality..tut tut.	Так часто кажуть, що кинуть.. кажуть, що більше не можуть. Як вони житимуть із таким настроєм..ай-ай-ай.
+It's not easy to find a job. It is very difficult to be hired but then they even cannot stand a week there and leave the work place.	Знайти роботу нелегко. Влаштуватися дуже важко, а вони навіть тижня не витримують і кидають роботу.
+How impatient and irresponsible!!	Які нетерплячі й безвідповідальні!!
+^E7A43DThe old man talked over and over again.^000000	^E7A43DСтарий говорив і говорив.^000000
+Hm......You are not like common young people, you seem pretty patient too. I like that!!!	Гм......Ти не такий, як звичайна молодь, ти, схоже, ще й терплячий. Мені це подобається!!!
+Now I am just an weak old man but when I was young I was a famous merchant in the town.	Тепер я лише немічний старий, але замолоду був відомим торговцем у місті.
+It's been a while since I stopped the business,	Давно я покинув справи,
+but a former client of mine contacted me and asked me	але колишній клієнт зв'язався зі мною й попросив,
+If I could get him some unknown objects named 'Will of Warrior', 'Thirst for Blood', and 'Chill of the Dead'.	чи не дістану я йому якісь невідомі речі: «Will of Warrior», «Thirst for Blood» і «Chill of the Dead».
+I like your politeness which most young people don't have, so if you get me those, I will give you some stuff that I consider as my treasure.	Мені подобається твоя чемність, якої бракує більшості молоді, тож якщо дістанеш їх, я дам тобі дещо зі своїх скарбів.
+When I gather them, I will come back	Коли зберу їх, повернуся
+Show me the armors	Покажи броню
+Show me the weapons	Покажи зброю
+OK, young man. See you later.	Гаразд, юначе. До зустрічі.
+So, you are interested in armors.	То тебе цікавить броня.
+These are the armors I have.	Ось броня, яка в мене є.
+Have a look.	Подивись.
+<<Giant Shield[1]>>	<<Giant Shield[1]>>
+Decrease 5% of Damage from Large Monsters, if Refine Lv is 9, decrease 5% more of the Damage.	Зменшує шкоду від великих монстрів на 5%, при заточці 9 — ще на 5%.
+Shield / Def 130 / Weight 280 / Required Lv 100 / Socket 1 / for 3rd Swordman Classes	Щит / Def 130 / Вага 280 / Потрібен рів. 100 / Слот 1 / для 3-х професій мечника
+<<Ancient Book of Geffenia-Water[1]>>	<<Ancient Book of Geffenia-Water[1]>>
+INT + 1, MDEF + 2. If Original INT point is 120, MATK + 10, MHP + 800.	INT + 1, MDEF + 2. Якщо базовий INT 120, MATK + 10, MHP + 800.
+When equipping with Lacryma Stick, the casting % from Storm Gust, Frost Misty and Jack frost will discount equivalent to 4 times Refine Lv.	У парі з Lacryma Stick час чарування Storm Gust, Frost Misty і Jack frost зменшується на 4% за кожен рівень заточки.
+Shield / Def 30 / Weight 100 / Required Lv 100 / Socket 1 / for Warlock	Щит / Def 30 / Вага 100 / Потрібен рів. 100 / Слот 1 / для Warlock
+<<Bible of Promise(2nd Vol.)[1]>>	<<Bible of Promise(2nd Vol.)[1]>>
+MDEF + 5, Allow to use 'Odin's Power'(Lv 2). Increase 5% more for Heal skill.	MDEF + 5, дає змогу використовувати «Odin's Power» (рів. 2). Heal сильніший на 5%.
+Shield / Def 20 / Weight 50 / Required Lv 140 / Socket 1 / for Archbishop	Щит / Def 20 / Вага 50 / Потрібен рів. 140 / Слот 1 / для Archbishop
+<<Salvage Cape[0]>>	<<Salvage Cape[0]>>
+Allow to use 'Cicada Skin Shed'(Lv 1). Cool down time for this skill will be 30 seconds. When equipping it, SP consumption for using any skill will be doubled, When taking it off, SP - 1200.	Дає змогу використовувати «Cicada Skin Shed» (рів. 1). Перезарядка цього вміння 30 секунд. Поки надіто, витрата SP на будь-яке вміння подвоюється, при знятті SP - 1200.
+Garment / Def 1 / Weight 40 / Required Lv 130 / Socket 0 / for Archbishop	Плащ / Def 1 / Вага 40 / Потрібен рів. 130 / Слот 0 / для Archbishop
+<<Assassin's Handcuffs[1]>>	<<Assassin's Handcuffs[1]>>
+MSP + 20, CRI + 3. When equipping with Krishna, ATK + 50, ATK power from 'Sonic Blow' 50% increased, FLEE - 30. When equipping with Cakram CRI + 4, Critical ATK power 40% increased, MHP - 10%.	MSP + 20, CRI + 3. У парі з Krishna ATK + 50, сила «Sonic Blow» +50%, FLEE - 30. У парі з Cakram CRI + 4, сила критичних атак +40%, MHP - 10%.
+Accessory / Def 3 / Weight 40 / Required Lv 100 / Socket 1 / for Guillotine Cross	Аксесуар / Def 3 / Вага 40 / Потрібен рів. 100 / Слот 1 / для Guillotine Cross
+<<Green Operating Gown[1]>>	<<Green Operating Gown[1]>>
+DEX + 1, MSP + 30. Equipping with Scalpel will let to drop 'Immortal Heart', 'Alcohol' with a certain chance when hunting Human, Animal type monsters. Refine Lv affects the drop rate.	DEX + 1, MSP + 30. У парі зі Scalpel під час полювання на монстрів типу людина й тварина з певним шансом випадають «Immortal Heart» і «Alcohol». Заточка впливає на шанс.
+Armor / Def 66 / Weight 66 / Required Lv 100 / Socket 1 / for Generic	Броня / Def 66 / Вага 66 / Потрібен рів. 100 / Слот 1 / для генетика
+<<Ancient Gold Decoration[1]>>	<<Ancient Gold Decoration[1]>>
+If the base lv is 150, All State + 2. for Swordman, Merchant, Thief Classes ATK + 8%, for Magician, Acolyte classes MATK + 8%, Heal Power + 7%, for Archer classes DEX + 3, Long Distance ATK power + 10%.	Якщо базовий рівень 150, усі характеристики + 2. Для класів мечника, торговця, злодія ATK + 8%, для класів мага, служки MATK + 8%, сила Heal + 7%, для класів лучника DEX + 3, сила дальніх атак + 10%.
+Helm / Def 7 / Location - Upper / Weight 40 / Required Lv 100 / Socket 1 / for 3rd Job Classes	Шолом / Def 7 / Місце — верх / Вага 40 / Потрібен рів. 100 / Слот 1 / для 3-х професій
+So, you are interested in weapons.	То тебе цікавить зброя.
+These are the weapons I've got.	Ось зброя, яка в мене є.
+<<Agent Katar[1]>>	<<Agent Katar[1]>>
+Every 2 Original LUK points gets additional 1 HIT point	Кожні 2 очки базового LUK дають ще 1 очко HIT
+Katar / ATK 170 / Weight 120 / Weapon Lv 3 / Required Lv 100 / Socket 1 / for Guillotine Cross	Катар / ATK 170 / Вага 120 / Рів. зброї 3 / Потрібен рів. 100 / Слот 1 / для Guillotine Cross
+<<Guillotine Katar[1]>>	<<Guillotine Katar[1]>>
+DEX + 2. FLEE - 30. 50% more damage to Human monsters. Add 30% more damage for Cross Impact skill.	DEX + 2. FLEE - 30. На 50% більше шкоди монстрам-людям. На 30% більше шкоди вмінням Cross Impact.
+Katar / ATK 200 / Weight 150 / Weapon Lv 4 / Required Lv 140 / Socket 1 / for Guillotine Cross	Катар / ATK 200 / Вага 150 / Рів. зброї 4 / Потрібен рів. 140 / Слот 1 / для Guillotine Cross
+<<Ygnus Stale[1]>>	<<Ygnus Stale[1]>>
+When doing short distance attack, cast Burn status to the player and to the enemy with a certain chance.	Під час ближньої атаки з певним шансом накладає стан Burn на гравця й на ворога.
+Two-Handed Axe / ATK 250 / Weight 190 / Fire Property / Weapon Lv 4 / Required Lv 95 / Socket 1 / for High Swordman/Merchant Classes	Дворучна сокира / ATK 250 / Вага 190 / Властивість вогню / Рів. зброї 4 / Потрібен рів. 95 / Слот 1 / для вищих класів мечника/торговця
+<<End Sektura[1]>>	<<End Sektura[1]>>
+When doing short distance attack, cast Freezing to the player and to the enemy with a certain chance.	Під час ближньої атаки з певним шансом накладає Freezing на гравця й на ворога.
+Two-Handed Axe / ATK 250 / Weight 190 / Water Property / Weapon Lv 4 / Required Lv 95 / Socket 1 / for High Swordman/Merchant Classes	Дворучна сокира / ATK 250 / Вага 190 / Властивість води / Рів. зброї 4 / Потрібен рів. 95 / Слот 1 / для вищих класів мечника/торговця
+<<Cannon Spear[1]>>	<<Cannon Spear[1]>>
+One-Handed Spear / ATK 180 / Weight 160 / Weapon Lv 4 / Required Lv 100 / Socket 1 / for Royal Guard	Одноручний спис / ATK 180 / Вага 160 / Рів. зброї 4 / Потрібен рів. 100 / Слот 1 / для Royal Guard
+<<Giant Lance[0]>>	<<Giant Lance[0]>>
+ASPD - 10, When it's taken off, the character gets SP - 600. 20 more seconds of Delay time exists before using back the Clashing Spiral. If the original STR points are 120, + ATK 300.	ASPD - 10, при знятті персонаж отримує SP - 600. Перед повторним Clashing Spiral є ще 20 секунд затримки. Якщо базовий STR 120, + ATK 300.
+Two-Handed Lance / ATK 20 / Weight 2000 / Weapon Lv 4 / Required Lv 140 / Socket 0 / for Rune Knight	Дворучна піка / ATK 20 / Вага 2000 / Рів. зброї 4 / Потрібен рів. 140 / Слот 0 / для Rune Knight
+<<Chilly Spell Book[2]>>	<<Chilly Spell Book[2]>>
+MATK + 160, DEX + 1. Increases ATK % of Cold Bolt, Diamond Dust equivalent to 3 times Refine Lv, also SP consumption from those skills increased equivalent to 5 times Refine Lv. Undestroyable.	MATK + 160, DEX + 1. Сила Cold Bolt, Diamond Dust зростає на 3% за рівень заточки, а витрата SP на ці вміння — на 5% за рівень заточки. Не руйнується.
+Book / ATK 100 / Weight 100 / Water Property / Weapon Lv 4 / Required Lv 100 / Socket 2 / for Sorcerer	Книга / ATK 100 / Вага 100 / Властивість води / Рів. зброї 4 / Потрібен рів. 100 / Слот 2 / для Sorcerer
+<<Recovery Light[1]>>	<<Recovery Light[1]>>
+MATK + 160. Depending on its Refine Lv, Heal Ability and SP consumption for the skill increased. Indestructible.	MATK + 160. Залежно від заточки зростають сила Heal і витрата SP на це вміння. Не руйнується.
+One-Handed Staff / ATK 30 / Weight 40 / Saint Property / Weapon Lv 4 / Required Lv 110 / Socket 1 / for Archbishop.	Одноручний посох / ATK 30 / Вага 40 / Свята властивість / Рів. зброї 4 / Потрібен рів. 110 / Слот 1 / для Archbishop.
+<<Aztoe Nail[0]>>	<<Aztoe Nail[0]>>
+MATK + 80. For Physical Melee Attack, cast Freezing to the target with a certain chance. The chance is affected by Refine Lv.	MATK + 80. Під час фізичної ближньої атаки з певним шансом накладає Freezing на ціль. Шанс залежить від заточки.
+Dagger / ATK 160 / Weight 50 / Wind Property / Weapon Lv 4 / Required Lv 110 / Socket 0 / for High Swordman/Merchant/Thief Classes	Кинджал / ATK 160 / Вага 50 / Властивість вітру / Рів. зброї 4 / Потрібен рів. 110 / Слот 0 / для вищих класів мечника/торговця/злодія
+<<Scarletto Nail[0]>>	<<Scarletto Nail[0]>>
+MATK + 80. For Physical Melee Attack, cast Stone curse to the target with a certain chance. The chance is affected by Refine Lv.	MATK + 80. Під час фізичної ближньої атаки з певним шансом накладає Stone curse на ціль. Шанс залежить від заточки.
+Dagger / ATK 160 / Weight 50 / Fire Property / Weapon Lv 4 / Required Lv 110 / Socket 0 / for High Swordman/Merchant/Thief Classes	Кинджал / ATK 160 / Вага 50 / Властивість вогню / Рів. зброї 4 / Потрібен рів. 110 / Слот 0 / для вищих класів мечника/торговця/злодія
+<<Bloody Cross[0]>>	<<Bloody Cross[0]>>
+For Physical Melee Attack, autocast 'Hell Inferno'(Lv 1) with a certain chance. The chance is affected by Refine Lv.	Під час фізичної ближньої атаки з певним шансом автоматично чарує «Hell Inferno» (рів. 1). Шанс залежить від заточки.
+Mace / ATK 170 / Weight 150 / Darkness Property / Weapon Lv 4 / Required Lv 100 / Socket 0 / for High Acolyte Classes	Булава / ATK 170 / Вага 150 / Властивість темряви / Рів. зброї 4 / Потрібен рів. 100 / Слот 0 / для вищих класів служки
+<<Catapult[2]>>	<<Catapult[2]>>
+Increases ATK % of 'Triangle Shot' equivalent to 2 times Refine Lv, Also SP consumption from the skill increased.	Сила «Triangle Shot» зростає на 2% за рівень заточки, також зростає витрата SP на це вміння.
+Bow / ATK 150 / Weight 110 / Weapon Lv 4 / Required Lv 100 / Socket 2 / for Shadow Chaser	Лук / ATK 150 / Вага 110 / Рів. зброї 4 / Потрібен рів. 100 / Слот 2 / для Shadow Chaser
+<<Big CrossBow[2]>>	<<Big CrossBow[2]>>
+Increases ATK % of 'Arrow Storm' equivalent to 5 times Refine Lv. Also SP consumption from the skill increased, If the Original AGI points are 120, ASPD + 1.	Сила «Arrow Storm» зростає на 5% за рівень заточки. Також зростає витрата SP на це вміння. Якщо базовий AGI 120, ASPD + 1.
+Bow / ATK 160 / Weight 90 / Weapon Lv 4 / Required Lv 110 / Socket 2 / for Ranger	Лук / ATK 160 / Вага 90 / Рів. зброї 4 / Потрібен рів. 110 / Слот 2 / для Ranger
+<<Creeper Bow[2]>>	<<Creeper Bow[2]>>
+DEX + 1, For Physical Attack, auto-cast 'Fiber Lock'(Lv 1) with a certain chance.	DEX + 1. Під час фізичної атаки з певним шансом автоматично чарує «Fiber Lock» (рів. 1).
+Bow / ATK 150 / Weight 150 / Weapon Lv 3 / Required Lv 120 / Socket 2 / for 3rd Archer Classes	Лук / ATK 150 / Вага 150 / Рів. зброї 3 / Потрібен рів. 120 / Слот 2 / для 3-х професій лучника
+Don't exchange	Не обмінювати
+Okay..	Гаразд..
+There you go. Visit me sometimes and we could talk.	Ось, будь ласка. Заходь часом, побалакаємо.
+[Pudding]	[Пудинг]
+Umba umba humbaa	Умба умба хумба-а
+Which are the equipments found so far?	Яке спорядження вже знайдено?
+Here you are, sir.	Прошу, пане.
+Hey, excuse me, but I'm not from Umbala! You are so rude.	Гей, вибачте, але я не з Umbala! Ви такий грубий.
+As you can see I'm a training Sorcerer, and my name is Pudding.	Як бачите, я чарівниця-учениця, і мене звуть Пудинг.
+... What's that face? I'm starting to feel unpleasant..	... Що це за вираз обличчя? Мені вже стає неприємно..
+A couple of days ago while I was undergoing discipline, I felt a strange, bizarre tinge. So I followed that and it brought me here.	Кілька днів тому під час тренування я відчула дивний, химерний відтінок. Я пішла за ним, і він привів мене сюди.
+OK, let me continue. I become bothered if you disturb me while I'm talking.	Гаразд, продовжу. Мене дратує, коли перебивають, поки я говорю.
+And I entered to the laboratory here in order to investigate and oh gosh! I found those monsters which were like doppelgangers from 'Geffen Dungeon'. It was full of them.	І я ввійшла до лабораторії тут, щоб розслідувати, і о боже! Я знайшла монстрів, схожих на двійників із «Geffen Dungeon». Тут їх було повно.
+From those monsters, I could find rare items like '^F2766EWill of Warrior^000000', '^952420Thirst for Blood^000000', and '^88C6F7Chill of the Dead^000000' which you cannot find in any other place.	З тих монстрів я змогла здобути рідкісні предмети, як-от «^F2766EWill of Warrior^000000», «^952420Thirst for Blood^000000» і «^88C6F7Chill of the Dead^000000», яких більше ніде не знайти.
+And after many hours of research on my own, I finally figured out a way to use those items. Do you wanna know?	І після багатьох годин власних досліджень я нарешті з'ясувала, як ці предмети використовувати. Хочете знати?
+Oh....pardon?!	О....перепрошую?!
+Of course, I really wanna know.	Звісно, дуже хочу знати.
+Oh my! You fell asleep after you asked me something? Well, anyway I feel lazy to explain again so I will just continue.	Ой! Ви заснули, щойно щось у мене спитавши? Що ж, мені лінь пояснювати знову, тож просто продовжу.
+Good, I am content that you are listening to my story carefully. Then I will keep explaining.	Добре, я задоволена, що ви уважно слухаєте мою історію. Тоді пояснюватиму далі.
