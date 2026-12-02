@@ -41522,3 +41522,1153 @@ slot, and successfully	щель и успешно
 unlock and open the door.^000000	отпираешь и открываешь дверь.^000000
 but there is a small	но у ручки есть
 keyhole next to the knob.^000000	маленькая замочная скважина.^000000
+^3355FFYou insert the key into	^3355FFТы вставляешь ключ
+the keyhole, and the door	в скважину, и дверь
+unlocks with a click as	со щелчком отпирается,
+you turn the key.^000000	когда ты поворачиваешь ключ.^000000
+^3355FFAs soon as you	^3355FFКак только ты
+touch the test tube,	касаешься пробирки,
+a bunch of robots	вдруг появляется
+suddenly appeared.^000000.	куча роботов.^000000.
+^3355FFThis large door..	^3355FFЭта большая дверь..
+is closed shut.	плотно закрыта.
+If you listen carefully,	Если прислушаться,
+you can hear the door	слышно, как слегка
+hinges slightly squeak.^000000	скрипят петли.^000000
+Push Door	Толкнуть дверь
+Kick Door	Пнуть дверь
+Shake Door	Потрясти дверь
+Pull Door	Потянуть дверь
+Lift Door	Поднять дверь
+^3355FFA group of monsters	^3355FFКак только ты надавил
+suddenly appeared as	на дверь, вдруг
+soon as you applied	появилась стая
+pressure to the door.	монстров.
+This must be some	Это, наверное, какое-то
+kind of security device.^000000	защитное устройство.^000000
+^3355FFYou apply some	^3355FFТы давишь
+pressure to the door,	на дверь и видишь,
+and find that you can	что можешь чуть
+budge it slightly, but	сдвинуть её, но
+you can't fully open it.^000000	полностью открыть не можешь.^000000
+^3355FFIf you wedged something	^3355FFЕсли вклинить что-то
+into the gap between the	в щель между
+door and its frame, and	дверью и косяком и
+fully leveraged it, then you	как следует надавить, то
+should be able to open it.^000000	должно получиться открыть.^000000
+Rusty Iron Piece	Rusty Iron Piece
+Iron Piece	Iron Piece
+Screw	Screw
+^3355FFYou insert one end of	^3355FFТы вставляешь край
+a Solid Iron Piece into the	Solid Iron Piece в
+door's gap in a strenuous	щель двери, изо всех сил
+effort to pry the door open	пытаясь её отжать
+The gap widens a little bit,	Щель немного расширяется,
+but you break one of your	но один из твоих
+Solid Iron Pieces.^000000	Solid Iron Piece ломается.^000000
+^3355FFWith a mighty heave,	^3355FFМощным рывком
+you pry a Solid Iron	ты вклиниваешь Solid Iron
+Piece into the door jamb,	Piece в косяк
+and fling the door wide open	и распахиваешь дверь настежь
+Unable the withstand the	Не выдержав
+awesome force, this Solid	чудовищной силы, этот Solid
+Iron Piece shatters into dust.^000000	Iron Piece рассыпается в пыль.^000000
+^3355FFIf only you had a Solid	^3355FFВот если бы у тебя был Solid
+Iron Piece you could use to	Iron Piece, чтобы
+pry open this door.^000000	отжать эту дверь.^000000
+^3355FFLet's look for something	^3355FFПоищем что-нибудь
+heavy we can use to pry	тяжёлое, чтобы отжать
+open this door.^000000	эту дверь.^000000
+to weak for what you're using it for	слишком слаб для того, для чего ты его используешь,
+and breaks.^000000	и ломается.^000000
+^3355FFThe large door	^3355FFБольшая дверь
+is wide open, and.	распахнута настежь, и.
+you may now enter.^000000	теперь можно войти.^000000
+^3355FFWho knows what is on the	^3355FFКто знает, что там по
+other side of this door. Let's	ту сторону двери. Подумаем
+think about it before barging in..^000000	сначала, прежде чем врываться..^000000
+[Kiehl]	[Kiehl]
+I'm surprised you made	Удивительно, что ты дошёл
+it this far, adventurer~	аж сюда, искатель приключений~
+I bid you welcome to my	Приветствую тебя в моей
+humble room. I assume that	скромной комнате. Полагаю,
+you've come for the Condensed	ты пришёл за Condensed
+Memory Scroll... my mind.	Memory Scroll... мой разум.
+You can understand	Ты ведь понимаешь,
+why I can't let you have it,	почему я не могу его отдать,
+so if you really want the	так что если правда хочешь
+Condensed Memory Scroll,	Condensed Memory Scroll,
+then show me what you've got!	то покажи, на что способен!
+Hmpf! You're pretty good.	Хм! А ты неплох.
+Father must have spent	Отец, наверное, потратил
+a lot of money to hire	кучу денег, чтобы нанять
+you. So has he sent	тебя. Так он послал
+you to kill me?	тебя убить меня?
+Kiel Hyre sent me to ask	Kiel Hyre послал меня попросить
+you to stop turning all of	тебя перестать превращать всех
+into killing machines! How	в машины для убийства! Как
+can do something like that	можно делать такое
+to other robots like you?	с другими роботами, как ты?
+Why not? It's said that man	А почему бы и нет? Говорят, человек
+was made in the image of God.	создан по образу Божьему.
+Well, robots were made in the	А роботы созданы по образу
+image of man. You humans kill	человека. Вы, люди, убиваете
+each other as much as you	друг друга сколько
+like, as far as I can tell.	вздумается, насколько я вижу.
+It might not be ethical	Может, это и не очень этично —
+for me to provide weapons	поставлять оружие
+to humans that need them...	людям, которым оно нужно...
+But that's what they are.	Но такими они и являются.
+Weapons. It's more humane	Оружием. Гуманнее,
+for robots to fight than humans.	чтобы сражались роботы, а не люди.
+Robots don't naturally	Роботы от природы
+feel pain or emotions.	не чувствуют боли или эмоций.
+Not unless they're specially	Разве что их специально
+programmed. Sorry, but I don't	запрограммируют. Извини, но я не
+plans to stop what I'm doing.	собираюсь прекращать то, что делаю.
+Humankind may not be	Человечество, может, и не
+perfect, but think about	совершенно, но подумай,
+who you're working with!	с кем ты работаешь!
+Rekenber is the epitome of	Rekenber — воплощение
+human evil! How can you	человеческого зла! Как ты можешь
+support them like this?	вот так их поддерживать?
+I've had a long relationship	У меня давние отношения
+with Rekenber. I'm fully aware	с Rekenber. Я прекрасно знаю,
+of their capabilities. Do you	на что они способны. Ты
+remember the first room you	помнишь первую комнату, которую
+passed on your way here, the	ты прошёл по пути сюда,
+one with all the toys?	ту, со всеми игрушками?
+I bet you didn't know that there	Уверен, ты не знал, что
+were 5 Second Generation	было 5 роботов второго
+robots. Me, and my four other	поколения. Я и ещё четверо
+brothers and sisters. Father	моих братьев и сестёр. Отец
+built that room so that all	построил ту комнату, чтобы все
+five of us could live together.	пятеро мы жили вместе.
+I was the only one to	Выжил только
+survive. I returned to	я. Я вернулся к
+Father and even got a	Отцу и даже получил
+name. But yes, I know	имя. Но да, я знаю,
+how bad Rekenber really is.	насколько плоха Rekenber на самом деле.
+I don't... I don't want	Я не... я не хочу
+to talk about this any more	больше об этом говорить
+You've made me... Just leave.	Ты заставил меня... Просто уходи.
+I think I will let you live.	Пожалуй, я оставлю тебя в живых.
+Freeze!	Стоять!
+Kiehl Hyre, you're	Kiehl Hyre, вы
+under arrest for creating	арестованы за создание
+and trading illegal weapons!	и торговлю незаконным оружием!
+Ah, Schwaltzvalt Republic	А, агенты Республики
+agents. Heh. I haven't had	Schwaltzvalt. Хе. У меня ещё
+this many guests before.	никогда не было столько гостей.
+Well, I guess this means	Что ж, значит, нам
+we'll have to fight after	всё-таки придётся сражаться,
+all, you and I. *Sigh* Pity...	тебе и мне. *Вздыхает* Жаль...
+First, in all fairness,	Сначала, ради честности,
+let me take care of these	дай я разберусь с этими
+nuisances. They're just	надоедами. Они лишь
+mindlessly doing their	бездумно выполняют свою
+jobs--sort of like robots-- but	работу — как роботы, — но
+don't worry, they won't be hurt.	не волнуйся, они не пострадают.
+Nooooo!	Не-е-е-ет!
+And now, you and I can	А теперь мы с тобой можем
+have a proper duel, human	устроить настоящую дуэль, человек
+I'm interested in seeing just	Мне интересно увидеть, насколько
+how strong you really are~	ты на самом деле силён~
+D-damn...!	Ч-чёрт...!
+Well played, adventurer	Хорошо сыграно, искатель приключений
+Well played. I should have	Хорошо сыграно. Мне следовало
+known that Father would send	знать, что Отец пошлёт
+the very best after me. Still,	лучшего за мной. Однако
+you've failed to truly defeat me.	по-настоящему победить меня тебе не удалось.
+I still have a few	У меня ещё осталось
+trump cards left	несколько козырей
+I think... I'll take you	Думаю... я заберу тебя
+to hell with me... Well	с собой в ад... Ну,
+if robots can go there~	если роботы туда попадают~
+No...! We're locked	Нет...! Нас заперли
+in the room! We're	в комнате! Мы...
+We're trapped in here!	Мы в ловушке!
+Yay~ Let's burn	Ура~ Сожжём
+everything down~	всё дотла~
+use Kiel Hyre's power	воспользуйся устройством
+device, the one that's	Kiel Hyre, тем, что
+supposed to mess with	должно сбить
+Kiehl's power supply!	питание Kiehl!
+Hurry, use it right now!	Быстрее, используй его сейчас!
+Wh-what? I c-can't	Ч-что? Я н-не могу
+move! This day is just	пошевелиться! Этот день просто
+full of surprises. Oh, well.	полон сюрпризов. Ну что ж.
+I guess it's time for me to	Пожалуй, пора мне
+use my other trump card.	воспользоваться другим козырем.
+How many trump	Сколько у тебя
+cards do you have?	козырей?
+I'm so disappointed...	Я так разочарован...
+I can't believe none	Не могу поверить, что никто
+of you thought of this...	из вас об этом не подумал...
+Who are you...?	Кто ты...?
+Show yourself!	Покажись!
+Please.	Прошу.
+Don't insult me.	Не оскорбляй меня.
+You know this voice.	Ты знаешь этот голос.
+It's been talking to	Он говорил с
+you this entire time~	тобой всё это время~
+Impossible!	Невозможно!
+How can there	Как вас может
+be two of you...?!	быть двое...?!
+I'm a robot!	Я робот!
+I can make extra	Я могу делать запасные
+bodies, switch brains	тела и переключать мозги
+with them. It's awfully	между ними. Ужасно
+convenient, let me tell you.	удобно, скажу я тебе.
+Anyway, I don't mean to show	Как бы там ни было, не хочу
+off, but I suppose I better	хвастаться, но, пожалуй, лучше
+reveal to you my final trump	раскрыть тебе мой последний
+card. First of all, I know all	козырь. Во-первых, я знаю всё
+about you, Ms. Mitchell Layla~	о вас, госпожа Митчелл Лейла~
+What? How do you	Что? Откуда ты
+know my name?	знаешь моё имя?
+Well, I have a few	Ну, у меня есть несколько
+spies of my own...	собственных шпионов...
+I'll allow him to explain.	Пусть он сам объяснит.
+[Masked Man]	[Человек в маске]
+Mitchell...	Митчелл...
+I'm sorry that	Мне жаль, что
+you had to get	тебе пришлось
+involved in all this.	во всё это ввязаться.
+Wolkeus? Wolkeus Kaiser?!	Волкеус? Волкеус Kaiser?!
+You're the spy?! But you risked	Шпион — это ты?! Но ты же рисковал
+your life to save our president!	жизнью, чтобы спасти нашего президента!
+No! Oh, God! How can this be	Нет! О боже! Как такое
+happening?! Everything's just...	может случиться?! Всё просто...
+This is all crazy! All of it!	Это всё безумие! Всё!
+[Wolkeus]	[Волкеус]
+This is just the result	Это лишь результат
+of elaborate plans that	тщательных планов, которые
+were made years ago. I didn't	составили много лет назад. Я не
+expect you to be this surprised,	думал, что ты так удивишься,
+Mitchell. It's the way the game	Митчелл. Такова уж эта игра.
+is played. You know that.	Ты же знаешь.
+Mister President...	Господин президент...
+I failed you... I'm sorry...	Я вас подвела... Простите...
+Well, Kaiser, she took	Что ж, Kaiser, она восприняла
+it pretty badly, but at least	это довольно тяжело, но по крайней мере
+you're being gentlemanly	ты ведёшь себя
+about it. Well, I'd like for	как джентльмен. Что ж, я хотел бы,
+all of us to get better	чтобы мы все познакомились
+acquainted, but...	поближе, но...
+We'd better say our	Лучше попрощаемся
+farewells here. This	здесь. Через пять минут
+place will be gone in	этого места
+five minutes. Ah, and	не станет. А, и
+Ms. Layla, you're coming	госпожа Лейла, вы пойдёте
+with us. We have questions~	с нами. У нас есть вопросы~
+I'm curious as to what	Мне интересно, какие
+the president's plans are	планы у президента
+Mister Kaiser, if you'll	Господин Kaiser, будьте добры,
+escort Ms. Layla, please.	сопроводите госпожу Лейлу.
+[Wolkeus Kaiser]	[Волкеус Kaiser]
+Sorry, Mitchell.	Прости, Митчелл.
+I gotta do it...	Я должен это сделать...
+No, get away! Let me go!	Нет, прочь! Пусти меня!
+Let go of me, Wolkeus!	Пусти, Волкеус!
+Great, we're done with	Отлично, с этим
+that ugly business. Now,	неприятным делом покончено. Итак,
+where was I? Ah, right.	на чём я остановился? А, точно.
+Yes. I'm sorry. We don't	Да. Прости. У нас
+have any more time to play.	больше нет времени на игры.
+Here, adventurer.	Вот, искатель приключений.
+I'm aware that my father	Я знаю, что отец
+sent you here to get this.	послал тебя сюда за этим.
+Consider it my final gift	Считай это моим последним подарком
+to him. I'm surprised he left	ему. Хотя удивительно, что он
+this ring inside me, though.	оставил это кольцо во мне.
+I imagine that it must	Полагаю, оно, наверное,
+be precious to him. But	ему дорого. Но
+I wonder why he placed	интересно, зачем он
+it inside me? Well, anyway,	вложил его в меня? Ну, как бы там ни было,
+I have a message I'd like	у меня есть послание, которое
+for you to deliver to him.	я хотел бы, чтобы ты ему передал.
+First... I guess we	Сначала... пожалуй,
+should get rid of this	избавимся от этой
+old thing. It was a good	старой вещи. Это было хорошее
+body, and it's served me	тело, и оно верно служило мне
+well for 23 years. I'll miss	23 года. Я буду скучать
+it. Rest well, old Kiehl.	по нему. Покойся, старый Kiehl.
+Now, this was the body	Итак, это тело
+that my father made.	сделал мой отец.
+Please tell him that	Пожалуйста, скажи ему, что
+this means that we're	это значит, что нас
+no longer related to	больше ничего не
+each other at all.	связывает.
+The body I'm using right now?	Тело, которым я пользуюсь сейчас?
+I made it myself with the most	Я сделал его сам по самым передовым
+advanced technology. Consider	технологиям. Считай
+it... a Fourth Generation robot	его... телом робота четвёртого
+body if you will. Father will	поколения, если хочешь. Отец
+understand what I mean.	поймёт, что я имею в виду.
+Anyway, please tell him	Как бы там ни было, пожалуйста, передай ему
+that, and get his old ring	это, достань его старое кольцо
+out of my old robot body,	из моего старого тела робота
+and then give it to him. For	и отдай ему. А
+now, let's get out of here: we	теперь уходим отсюда: у нас
+just have 3 minutes to evacuate.	лишь 3 минуты на эвакуацию.
+You're a worthy opponent,	Ты достойный противник
+and a human I respect.	и человек, которого я уважаю.
+I don't know if we'll meet	Не знаю, встретимся ли мы
+again, but who knows?	снова, но кто знает?
+Anyway, I'll open up the	Как бы там ни было, я открою
+exit for you. Farewell~	тебе выход. Прощай~
+^3355FFYou retrieve the	^3355FFТы достаёшь
+ring from the heart of	кольцо из сердца
+Kiehl's old robotic body.^000000	старого тела робота Kiehl.^000000
+- Wait a minute! -	- Стой! -
+- Currently you are overweight. -	- Сейчас у тебя перегруз. -
+- Please lighten your weight -	- Пожалуйста, уменьши вес -
+- and try again. -	- и попробуй снова. -
+[Bazo]	[Базо]
+Hello, you are from outside, huh?	Привет, ты не местный, да?
+I can tell by your appearance.	Видно по твоему виду.
+Pleased to meet you. My name is Bazo Heburiech.	Рад знакомству. Меня зовут Базо Хебурих.
+I am also from outside.	Я тоже не местный.
+We must have been meant to meet each other.	Нам, наверное, суждено было встретиться.
+If you don't mind, let me explain about this place for a while.	Если не возражаешь, немного расскажу об этом месте.
+Umbala is adjacent to Nifflheim, the city of the dead.	Umbala граничит с Niflheim, городом мёртвых.
+Even at a first sight, I knew that	Даже с первого взгляда я понял,
+there is something about this village.	что в этой деревне что-то есть.
+Due to that geographical trait,	Из-за такого расположения
+this village was filled with evil power	деревня наполнена злой силой,
+that was influenced by the city of the dead.	на которую влияет город мёртвых.
+The local people have learned	Местные научились
+to manipulate the evil power for	управлять злой силой, чтобы
+producing specialties.	изготавливать особые изделия.
+While staying here, I also have learned	Живя здесь, я тоже выучил
+some recipes. If you bring me materials,	несколько рецептов. Если принесёшь материалы,
+I am willing to show you my skills.	я охотно покажу своё мастерство.
+How does that sound?	Как тебе?
+Sounds good.	Звучит неплохо.
+Err...I don't think that you are powerful	Э-э... не думаю, что ты достаточно силён,
+enough to handle my products.	чтобы справиться с моими изделиями.
+They are charged with evil power.	Они заряжены злой силой.
+That means if their owners are not powerful	То есть если их владелец недостаточно силён
+and not experienced enough,	и опытен,
+they will drive the owners insane.	они сведут его с ума.
+And I cannot do that to my friend.	А я не могу так поступить с другом.
+Therefore, I want you to go back and level up first.	Поэтому я хочу, чтобы ты сначала пошёл и повысил уровень.
+I will gladly expect you to come back when you are ready.	Охотно буду ждать тебя, когда будешь готов.
+Excellent! Let me tell you	Отлично! Скажу, какие
+the materials I need. I hope you will write them down.	материалы мне нужны. Надеюсь, ты запишешь.
+There is not that many though.	Их, впрочем, не так уж и много.
+I need 10 Gold, 50 Steel and 10 Emperium	Мне нужно 10 Gold, 50 Steel и 10 Emperium
+as basic materials...	как основные материалы...
+and you can enchant the product with a certain trait.	а ещё можно придать изделию определённое свойство.
+For that, I need some rare ores...	Для этого мне нужны редкие руды...
+Please bring me 30 of either Citrine, Turquoise or Agate.	Пожалуйста, принеси 30 штук Citrine, Turquoise или Agate.
+Each one of them possess their own attribute	У каждой из них своя стихия,
+and following by the ore you have brought,	и в зависимости от принесённой руды
+my product will possess a special trait.	моё изделие получит особое свойство.
+I wish you good luck...	Желаю удачи...
+I will wait for you!	Я буду тебя ждать!
+Oh, okay. That is fine with me.	А, ладно. Меня это устраивает.
+By the way, don't you want to know how evil the city of the dead will be?	Кстати, не хочешь узнать, насколько зловещим станет город мёртвых?
+I do since that city influences so much of this village	Я хочу, потому что этот город очень влияет на эту деревню
+with it's mysterious power, you know.	своей таинственной силой, знаешь.
+Oh...you have brought all the basic materials.	О... ты принёс все основные материалы.
+Now let me check what kind of rare ores	А теперь посмотрим, какие редкие руды
+you have brought...	ты принёс...
+Hahaha, I asked you to bring one kind not all of them.	Ха-ха-ха, я просил принести один вид, а не все.
+You can only use one kind of ore.	Можно использовать только один вид руды.
+Which one would you like to use?	Какой хочешь использовать?
+Citrine	Citrine
+Citrine...okay. Before we start,	Citrine... хорошо. Прежде чем начнём,
+Turquoise...okay. Before we start,	Turquoise... хорошо. Прежде чем начнём,
+Agate....okay. Before we start,	Agate.... хорошо. Прежде чем начнём,
+Hahaha, I asked you to bring one kind not two.	Ха-ха-ха, я просил принести один вид, а не два.
+we must do one thing first.	нужно сначала сделать одну вещь.
+That is, testing your luck.	А именно — проверить твою удачу.
+As you already know,	Как ты уже знаешь,
+I cannot guarantee you that we will succeed	я не могу гарантировать, что у нас
+to make one right away.	получится с первого раза.
+If we can raise your luck before we start,	Если повысим твою удачу перед началом,
+we will be able to succeed.	то сможем добиться успеха.
+Now you must be wondering what we	Ты, наверное, думаешь, что мы
+will do in order to increase your luck.	будем делать, чтобы повысить твою удачу.
+It is simple, we will play a mind-reading game.	Всё просто, сыграем в чтение мыслей.
+I am going to think of one monster among 4 of my favorite ones,	Я загадаю одного монстра из 4 моих любимых,
+you will guess what the monster is.	а ты угадаешь, какого именно.
+You must answer correctly at least	Тебе нужно угадать правильно хотя бы
+1 out of 5 times. It shouldn't be that difficult.	1 раз из 5. Это не должно быть слишком трудно.
+And if you fail to answer, we must do something else	А если не угадаешь, придётся сделать ещё кое-что,
+to drive away your bad luck.	чтобы прогнать твою неудачу.
+I will take 10 of the special ore you chose.	Я заберу 10 штук выбранной тобой руды.
+Well, I understand that it does not sound tempting	Что ж, понимаю, звучит не слишком заманчиво,
+but let's think of it this way.	но посмотрим на это так.
+It is much better than wasting 30 ore	Это гораздо лучше, чем потерять 30 руды,
+by failing to create the item, isn't it?	не сумев создать предмет, правда ведь?
+Okay, now I need some time to prepare...	Хорошо, теперь мне нужно немного времени на подготовку...
+Talk to you later!	Поговорим позже!
+I seem to recall that I asked you to bring	Кажется, я просил тебя принести
+30 of a special ore, Citrine, Turquoise, or Agate...	30 штук особой руды: Citrine, Turquoise или Agate...
+And I don't see any of them.	А я не вижу ни одной.
+You must have forgot them. Please go get them too.	Ты, наверное, забыл их. Пожалуйста, принеси и их.
+Please bring me 10 Gold, 50 Steel and 10 Emperium	Пожалуйста, принеси мне 10 Gold, 50 Steel и 10 Emperium
+and using the ore you have brought,	и, используя принесённую тобой руду,
+Ok, you seem to be ready.	Хорошо, похоже, ты готов.
+Let's get started.	Начнём.
+My favorite monsters are Poring,	Мои любимые монстры — Poring,
+Hode, Obeaune, and Minorous.	Hode, Obeaune и Minorous.
+Here's the 1st question. Guess what monster	Первый вопрос. Угадай, какого монстра
+Alright. Now guess what monster	Хорошо. Теперь угадай, какого монстра
+I have in my mind at this moment.	я сейчас загадал.
+Okay, let me give you answers for the questions.	Хорошо, дам тебе ответы на вопросы.
+I was thinking of the monsters in the order of	Я загадывал монстров в таком порядке:
+I must say you're amazing!	Должен сказать, ты удивителен!
+As I promised, I will make an Umbala specialty for you.	Как и обещал, я сделаю для тебя особое изделие Umbala.
+Please give me some time to prepare.	Дай мне немного времени на подготовку.
+Talk to you later.	Поговорим позже.
+Errr... I don't think you are good at reading	Э-э... кажется, ты не очень хорошо читаешь
+other people's minds. Or you had bad luck, I guess.	чужие мысли. Или тебе не повезло.
+We cannot do that again unless	Мы не можем повторить, пока
+we drive away the bad luck.	не прогоним неудачу.
+Well...if you want to do this mind-reading game again,	Что ж... если хочешь сыграть в чтение мыслей ещё раз,
+please come back with the materials.	возвращайся с материалами.
+I will wait here for you.	Я буду ждать тебя здесь.
+Errr...something doesn't feel right. We lack something...	Э-э... что-то не так. Чего-то не хватает...
+Will you check the materials that you have brought?	Проверишь материалы, которые принёс?
+Great... now, let's do it!	Отлично... а теперь за дело!
+Wish me luck...ah, I forgot to tell you this.	Пожелай мне удачи... а, забыл тебе сказать.
+I cannot tell you what kind of product it will be. It is so random.	Я не могу сказать, какое выйдет изделие. Это очень случайно.
+Let's wish that a good thing will come out, okay?	Пожелаем, чтобы вышло что-то хорошее, ладно?
+- You feel unknown power start gathering in -	- Ты чувствуешь, как неведомая сила начинает собираться в -
+- the materials. It seems the materials are -	- материалах. Похоже, материалы -
+- absorbing all the evil power in the air. -	- впитывают всю злую силу в воздухе. -
+- Then, the materials start merging into one -	- Затем материалы начинают сливаться в одно целое, -
+- even though Bazo didn't touch them at all. -	- хотя Базо их даже не касался. -
+Can you feel that? The materials are gathering	Чувствуешь? Материалы сами
+power at their own will.	собирают силу.
+They are out of my hand now. Let's wait and hope.	Теперь это уже не в моих руках. Подождём и понадеемся.
+- After a while, the air becomes calm -	- Через какое-то время воздух успокаивается, -
+- and you check the result. -	- и ты проверяешь результат. -
+Ooooooh! It is done!	О-о-о-о! Готово!
+We have succeeded! Ah, it's amazing!	У нас получилось! Ах, это удивительно!
+Did I tell you that it is really rare to succeed right away?	Я ведь говорил, что успех с первого раза бывает очень редко?
+Yes, God must have listened to our prayers.	Да, Бог, наверное, услышал наши молитвы.
+Oh, it is a weapon! It will be very useful to you.	О, это оружие! Оно тебе очень пригодится.
+Let's take a closer look...	Посмотрим поближе...
+Immaterial Sword!	Immaterial Sword!
+it is Slash!	это Slash!
+it is Quadrille!	это Quadrille!
+This sword was born to be yours!	Этот меч родился, чтобы быть твоим!
+Congratulations and hopefully it will have a good use for you.	Поздравляю, и надеюсь, он тебе хорошо послужит.
+I feel so gratified. If you wish to have	Я так доволен. Если захочешь
+another one, please feel free to visit me anytime.	ещё один, заходи в любое время.
+Have a good travel!	Счастливого пути!
+Hmm...I feel something strange from you.	Хм... я чувствую от тебя что-то странное.
+I regret to say that there is nothing I can do for you.	К сожалению, я ничем не могу тебе помочь.
+I hope you have a safe travel.	Желаю безопасной дороги.
+Hmm. There seems to be a bit of problem.	Хм. Похоже, есть небольшая проблема.
+[Hibilaithan]	[Хибилайтан]
+Umba! Umbaba...umum! Baumba!	Umba! Umbaba...umum! Baumba!
+Umumumbababaumumbabaumba!	Umumumbababaumumbabaumba!
+Umbaumbaumbaumbaumhah!	Umbaumbaumbaumbaumhah!
+Umumumumumbababababab!	Umumumumumbababababab!
+Haha, yeah, I knew this day would come.	Ха-ха, да, я знал, что этот день настанет.
+Finally people recognize my value	Наконец люди признали мою ценность
+as the best artisan in Umbala!	как лучшего мастера Umbala!
+Okay, let's talk straight.	Хорошо, поговорим прямо.
+I, Hibilaithan shall craft something nice	Я, Хибилайтан, сделаю что-нибудь хорошее,
+if you bring me materials!	если принесёшь мне материалы!
+Hahahahahaha!	Ха-ха-ха-ха-ха!
+Eh? What? You didn't come to see me?	А? Что? Ты пришёл не ко мне?
+Stop joking around...Don't play me for a fool!	Хватит шутить... Не делай из меня дурака!
+People are too shy to tell the truth nowadays!	Люди сейчас слишком стесняются говорить правду!
+Let's be honest and tell me if you want it or not.	Давай честно, скажи, хочешь ты или нет.
+...okay.	...ладно.
+...sorry, I don't need it!	...извини, мне не нужно!
+...what a shame! I regret to tell you this,	...какая жалость! С сожалением должен сказать,
+but your spirit is too weak	но твой дух слишком слаб,
+to handle the power of my stuff!	чтобы справиться с силой моих вещей!
+This is not good, not good at all!	Это нехорошо, совсем нехорошо!
+Go and train yourself first.	Иди сначала потренируйся.
+When you become strong, you may come back!	Когда станешь сильным, можешь вернуться!
+Great! I like your attitute! Great, great!	Отлично! Мне нравится твой настрой! Отлично, отлично!
+I am going to tell you what I need.	Сейчас скажу, что мне нужно.
+It is not much, so do not forget.	Это немного, так что не забудь.
+Bring me 10 Gold, 50 Steel and 10 Emperium	Принеси мне 10 Gold, 50 Steel и 10 Emperium
+... as basic materials.	... как основные материалы.
+And I need some rare ores to endow power...	А ещё мне нужны редкие руды, чтобы придать силу...
+Bring me 30 of one ore among Muscovite, Biotite or Pyroxene.	Принеси 30 штук одной руды: Muscovite, Biotite или Pyroxene.
+Remember you are going to bring 30 of one ore.	Помни, ты должен принести 30 штук одной руды.
+I cannot pick one among those because I am	Я не могу выбрать одну из них сам, потому что
+not sure what will come out. Heh.	не знаю, что выйдет. Хе.
+Okay, wish you good luck!	Хорошо, желаю удачи!
+Meanwhile I am going to chill here.	А я пока здесь отдохну.
+Bah~ what are you afraid of?	Тьфу~ чего ты боишься?
+I am just trying to do you a favor, you know?	Я же просто хочу оказать тебе услугу, знаешь?
+Alright, it is your call.	Ладно, тебе решать.
+But if you change your mind,	Но если передумаешь,
+feel free to come back.	смело возвращайся.
+Gosh, did you brought all three kinds?	Ого, ты принёс все три вида?
+Hahaha, it's fine.	Ха-ха-ха, ничего страшного.
+But we cannot use all of them this time.	Но в этот раз все использовать нельзя.
+Pick one that you want to use.	Выбери ту, которую хочешь использовать.
+Muscovite...okay. Before we start,	Muscovite... хорошо. Прежде чем начнём,
+Biotite...okay. Before we start,	Biotite... хорошо. Прежде чем начнём,
+Pyroxene....okay. Before we start,	Pyroxene.... хорошо. Прежде чем начнём,
+That is, to test your luck.	А именно — проверить твою удачу.
+I am going to think of one monster among 4 of my favorites,	Я загадаю одного монстра из 4 моих любимых,
+you will guess what that monster is.	а ты угадаешь, какого именно.
+1 out of 5 times. It should not be that difficult.	1 раз из 5. Это не должно быть слишком трудно.
+I will take 10 of the special ore you have chose.	Я заберу 10 штук выбранной тобой руды.
+30 of a special ore among Muscovite, Biotite or Pyroxene...	30 штук особой руды: Muscovite, Biotite или Pyroxene...
+You must have forgot that. Please go get them too.	Ты, наверное, забыл её. Пожалуйста, принеси и её.
+Please bring me 30 of an ore among Citrine, Biotite or Pyroxene.	Пожалуйста, принеси мне 30 штук одной руды: Citrine, Biotite или Pyroxene.
+Each one of them possess their own attributes	У каждой из них свои свойства,
+and by using the ore you have brought,	и, используя принесённую тобой руду,
+Okay, let's get started!	Хорошо, начнём!
+It is simple. There are	Всё просто. Есть
+4 monsters that I like. I am going to think	4 монстра, которые мне нравятся. Я загадаю
+of a monster among the 4, you will guess what it is.	одного из этих 4, а ты угадаешь, какого.
+We will play this game 5 times and you must	Сыграем 5 раз, и тебе нужно
+answer correctly at least 1 out of 5 times. Doesn't that sound easy?	угадать хотя бы 1 раз из 5. Легко ведь, правда?
+This is a very good game for	Это очень хорошая игра, чтобы
+increasing your luck!	повысить удачу!
+Okay, you better be ready now.	Хорошо, лучше приготовься.
+I like Zealotus, Alice,	Из всех монстров мне нравятся Zealotus, Alice,
+Munak, and Isis among all monsters.	Munak и Isis.
+Now, guess which one	А теперь угадай, какого
+I am thinking of at this moment.	я сейчас загадал.
+Zhertilsh	Zhertilsh
+Okay, that's all! Now let me	Хорошо, это всё! Теперь дай
+check the answers. I was thinking	проверю ответы. Я загадывал
+monsters in the order of...	монстров в таком порядке...
+Wow, are you a mind reader or what?	Ого, ты что, читаешь мысли?
+I guess you are already a lucky one,	Похоже, тебе уже везёт,
+therefore we don't have any reason	так что нет причин
+to prolong the work now!	откладывать работу!
+I need some time to prepare, talk to you later!	Мне нужно немного времени на подготовку, поговорим позже!
+You didn't even have a correct answer.	Ты не угадал ни разу.
+We cannot start the work with this kind of result.	С таким результатом начинать работу нельзя.
+Okay...we must drive away your bad luck first.	Хорошо... сначала нужно прогнать твою неудачу.
+Now, we need to play the game again.	А теперь нужно сыграть ещё раз.
+If you don't anymore ore, go get some.	Если руды больше нет, пойди достань.
+I am not going anywhere	Я никуда не денусь,
+so you don't need to be in hurry.	так что спешить не нужно.
+Take your time!	Не торопись!
+Hum. You might lack of	Хм. Может, тебе не хватает
+materials? Check them again.	материалов? Проверь ещё раз.
+See. I knew it.	Вот видишь. Я так и знал.
+Ah, I can tell you are ready. Alright...	А, вижу, ты готов. Хорошо...
+I will try to make an awsome item for you.	Попробую сделать для тебя отличный предмет.
+...and you are not going to look over my shoulder!	...и не заглядывай мне через плечо!
+I don't want to share my secret recipe with anyone!	Я не хочу ни с кем делиться своим тайным рецептом!
+- Hibilaithan picks up all the materials -	- Хибилайтан берёт все материалы -
+- and turns his back at you. -	- и поворачивается к тебе спиной. -
+- You see him busying himself with something. -	- Ты видишь, как он чем-то увлечённо занимается. -
+- Although the way he is doing it -	- Хотя то, как он это делает, -
+- looks very primitive and crude, -	- выглядит очень примитивно и грубо, -
+- you feel that some strange energy has gathered around him. -	- ты чувствуешь, как вокруг него собралась странная энергия. -
+Umm~ umm~ umm~	Мм~ мм~ мм~
+Aww~aww~ aww~	А-а~ а-а~ а-а~
+Phew~ phew~ phew~	Фух~ фух~ фух~
+Woo~ woo~ woo~	У-у~ у-у~ у-у~
+Ho~ ho~ ho~	Хо~ хо~ хо~
+Haha, there it is! Phew, that was really hard...	Ха-ха, вот оно! Фух, это было правда трудно...
+You're anxious, aren't you? Ok, let's see...	Волнуешься, да? Ладно, посмотрим...
+It's a big success! Hahaha, sure, I made it...	Большой успех! Ха-ха-ха, конечно, я это сделал...
+Therefore, it should be a big success.	Так что это должен быть большой успех.
+Oh, you got a weapon here...let's see,	О, тут у тебя оружие... посмотрим,
+it is a Mailbreaker!	это Mailbreaker!
+it is a Swordbreaker!	это Swordbreaker!
+it is a Slaughter!	это Slaughter!
+This was made competely because I am that skillful,	Это вышло целиком благодаря моему мастерству,
+you got to be thankful for that!	так что будь за это благодарен!
+Whenever you want to have a nice thing,	Когда захочешь иметь хорошую вещь,
+come back to me anytime!	возвращайся ко мне в любое время!
+I am a very generous genius, you know?	Я очень щедрый гений, знаешь?
+Always be thankful for the weapon that I made for you, okay?	Всегда будь благодарен за оружие, которое я для тебя сделал, хорошо?
+See you!	Пока!
+- You are currently overweight. -	- У тебя сейчас перегруз. -
+- Please lose some weight -	- Пожалуйста, уменьши вес -
+[Tabezthan]	[Табезтан]
+Hmm...I feel something different about you...	Хм... я чувствую в тебе что-то иное...
+You are a stranger...aren't you?	Ты чужак... так?
+Let me introduce myself.	Позволь представиться.
+I am Tabezthan,	Я Табезтан,
+the storage of the knowledge and the genius of Umbala...	хранилище знаний и гений Umbala...
+Hahahaha.	Ха-ха-ха-ха.
+I have two diciples. One is Hibilaithan the fool	У меня двое учеников. Один — дурак Хибилайтан,
+and the other one is Bazo who is intelligent	а другой — Базо, умный,
+and is from outside the same as you.	и он не местный, как и ты.
+Of course both of them are talented and skillful	Конечно, оба талантливы и умелы,
+but I am worried about Hibilaithan, for he	но я волнуюсь за Хибилайтана, потому что он
+makes many stupid mistakes and is shameless	делает много глупых ошибок и не стыдится
+for what he has done.	того, что натворил.
+I have tought them how to manipulate	Я научил их управлять
+the mysterious energy existing in Umbala	таинственной энергией, которая есть в Umbala,
+for creating things with it..	чтобы создавать с её помощью вещи..
+I heard that there is a similar skill called Alchemy	Я слышал, что во внешнем мире есть похожее умение — алхимия.
+in the outside world. Although I am not sure if I remember it correctly.	Хотя не уверен, что правильно помню.
+Anyways, would you like to see my skill?	Как бы там ни было, хочешь увидеть моё мастерство?
+If so, bring me materials I need,	Если так, принеси мне нужные материалы,
+I am more than willing to present my skill for you.	и я с радостью покажу тебе своё умение.
+Yes, please.	Да, пожалуйста.
+No, thank you.	Нет, спасибо.
+Sebelumnya saya harus menekankan ini	Сначала я должен подчеркнуть вот что:
+Barang spesial ini akan menjadi berbahaya jika kamu sendiri masih lemah	этот особый предмет станет опасным, если ты ещё слаб.
+Kamu harus lebih berpengalaman lagi anak muda	Тебе нужно набраться опыта, юноша.
+Naikan level kamu terlebih dahulu	Сначала повысь свой уровень.
+jika kamu sudah merasa kuat kembalilah kesini kembali	А когда почувствуешь, что стал сильным, возвращайся сюда.
+Sampai jumpa ~~	До встречи ~~
+One with curiousity...he is called the young adventurer...	Любопытный... такого зовут юным искателем приключений...
+Fine. Then let me inform you of	Хорошо. Тогда скажу тебе,
+the matetrials I need. Please memorize them	какие материалы мне нужны. Запомни их
+or write them down.	или запиши.
+It is not much however.	Их, впрочем, немного.
+Please bring me 30 of an ore among Phlogopite, Peridot or Rose Quartz.	Пожалуйста, принеси 30 штук одной руды: Phlogopite, Peridot или Rose Quartz.
+However, please be aware that	Однако учти, что
+I cannot guarantee what will come out as a result.	я не могу гарантировать, что выйдет.
+There are too many factors in the world of alchemy	В мире алхимии слишком много факторов,
+where my knowledge is limited.	а мои знания ограничены.
+So you must be willing to accept the result as it is	Так что ты должен быть готов принять результат как есть,
+even if it does not satisfy your expectations.	даже если он не оправдает твоих ожиданий.
+That means that you should place trust in luck.	То есть тебе придётся положиться на удачу.
+Let's talk about it later...please go prepare the materials first.	Поговорим позже... сначала подготовь материалы.
+Come back when you are ready.	Возвращайся, когда будешь готов.
+I will wait here.	Я буду ждать здесь.
+Oh...I see. I was not forcing you anyhow.	О... понятно. Я тебя вовсе не заставлял.
+However, it is a little bit dissappointing to hear that.	Однако немного досадно это слышать.
+I was going to display my ability at full length.	Я собирался показать свои способности в полную силу.
+When you change your mind, please come back.	Если передумаешь, возвращайся.
+Ah~ you came back ealier than I thought.	А~ ты вернулся раньше, чем я думал.
+Let's see...you have all the basic materials...and	Посмотрим... у тебя все основные материалы... а
+we need one more thing, remember?	нам нужна ещё одна вещь, помнишь?
+Did you bring it as well?	Ты её тоже принёс?
+You made a great effort to bring all of them.	Ты приложил много усилий, чтобы принести их все.
+However, you can only use one kind at a time.	Однако за раз можно использовать только один вид.
+Please choose what you want to use this time.	Пожалуйста, выбери, что хочешь использовать в этот раз.
+Phlogopite...okay. Before we start,	Phlogopite... хорошо. Прежде чем начнём,
+Peridot...okay. Before we start,	Peridot... хорошо. Прежде чем начнём,
+Rose Quartz....okay. Before we start,	Rose Quartz.... хорошо. Прежде чем начнём,
+in makeing one right away.	сделать его с первого раза.
+And if you fail to answer correctly, we must do something else	А если не угадаешь, придётся сделать ещё кое-что,
+Hmmm...I cannot find any rare ores in	Хм... я не вижу редких руд среди
+the materials that you have brought...	принесённых тобой материалов...
+Please bring me 30 of an ore among Phlogopite, Peridot	Пожалуйста, принеси мне 30 штук одной руды: Phlogopite, Peridot
+or Rose Quartz.	или Rose Quartz.
+answer correctly at least 1 out of 5 times. Doesn't it sound easy?	угадать хотя бы 1 раз из 5. Легко ведь, правда?
+Okay, better be ready now.	Хорошо, лучше приготовься.
+I like Baphomet, Dark Lord,	Из всех монстров мне нравятся Baphomet, Dark Lord,
+Bloody Knight, and Stormy Knight among all monsters.	Bloody Knight и Stormy Knight.
+I am thinking at this moment.	я сейчас загадал.
+Okay, that's all! Now let me check	Хорошо, это всё! Теперь дай
+the answers. I was thinking	проверю ответы. Я загадывал
+of the monsters in the order of...	монстров в таком порядке...
+It seems that your luck is at its highest.	Похоже, твоя удача на высшем уровне.
+I need some time to prepare, talk to you later.	Мне нужно немного времени на подготовку, поговорим позже.
+Unfortunately you have failed...	К сожалению, тебе не удалось...
+When you have bad luck, you'd better	Когда не везёт, лучше
+not expect a good result.	не ждать хорошего результата.
+Okay, we must drive away your bad luck.	Хорошо, нужно прогнать твою неудачу.
+Do not be so dissappointed.	Не расстраивайся так.
+It is still better than wasting 30 of them	Это всё равно лучше, чем потерять 30 штук,
+for trying to make a thing when you know	пытаясь сделать вещь, зная,
+you would not make it. 	что не выйдет. 
+If you need something to prepare,	Если нужно что-то подготовить,
+please do. I will wait for you here.	пожалуйста. Я буду ждать здесь.
+Please count them and	Пожалуйста, пересчитай их и,
+if you don't have enough,	если не хватает,
+you can go gather more first.	сначала собери ещё.
+Great, I am also ready.	Отлично, я тоже готов.
+Shall we start now? Give me a minute.	Начнём? Дай мне минутку.
+I need to arrange these materials in a magic circle.	Мне нужно разложить эти материалы в магический круг.
+- He arranges materials in a strange circle -	- Он раскладывает материалы в странный круг -
+- and starts chanting in a strange language. -	- и начинает напевать на странном языке. -
+- As he does that, suddenly the air surrounding him -	- Тем временем воздух вокруг него вдруг -
+- seems to change and you feel something powerful-	- будто меняется, и ты чувствуешь, как что-то могучее-
+- gathering around him and the materials. -	- собирается вокруг него и материалов. -
+Please understand that the power is not from me.	Пойми, эта сила не от меня.
+I just used my ability to gather the power into these materials.	Я лишь своим умением собрал силу в эти материалы.
+The power has come from the city of the dead.	Сила пришла из города мёртвых.
+The result is in God's hands.	Результат в руках Божьих.
+Let's pray for a good result together.	Помолимся вместе о хорошем результате.
+Hmmmmm!	Хм-м-м-м-м!
+- After a while...you find the materials -	- Через какое-то время... ты видишь, что материалы -
+- are gathering and combining into one new thing. -	- собираются и сливаются в одну новую вещь. -
+- Does that mean that you have succeeded or failed?! -	- Значит ли это успех или неудачу?! -
+?!...God must bless you!	?!...Бог, наверное, тебя благословляет!
+I cannot believe that I created such a rare weapon!	Не могу поверить, что я создал такое редкое оружие!
+Yes, my late father told me the name of this weapon.	Да, мой покойный отец говорил мне название этого оружия.
+That is Caesar's Sword.	Это Caesar's Sword.
+That is Talefing.	Это Talefing.
+That is Sabbath.	Это Sabbath.
+Now, since I made this with materials	Что ж, поскольку я сделал его из материалов,
+that you have brought, this is yours now.	которые принёс ты, теперь оно твоё.
+I only helped you to make it,	Я лишь помог тебе его сделать
+and I am glad to give this to you.	и рад отдать его тебе.
+Well, feel free to come back	Что ж, смело возвращайся,
+if you want to make a thing again...hahaha.	если захочешь сделать что-то ещё... ха-ха-ха.
+The weapon was made to be yours.	Это оружие создано для тебя.
+Umm...you don't have a business with me, do you?	Хм... у тебя ведь нет ко мне дела, так?
+Please do not think of me as an old fool.	Пожалуйста, не считай меня старым дураком.
+When a man gets older, he can see through other people's minds.	Когда человек стареет, он видит других насквозь.
+Go ahead and do what you have been doing.	Иди и делай то, что делал.
+Do not let me intrrupt you any longer.	Не позволю себе больше тебя отвлекать.
+[Bill Thayer]	[Билл Тейер]
+...I cannot do anything now.	...Сейчас я ничего не могу.
+In the past, I used to be a well-known weaponsmith	Когда-то я был известным оружейником,
+but now I am just a lonely old man who lost all of his sons.	а теперь я лишь одинокий старик, потерявший всех сыновей.
+Please leave me alone.	Пожалуйста, оставь меня в покое.
+Hmm...it seems that you need 30 of	Хм... похоже, тебе нужно 30
+I am sure that those are the materials...	Я уверен, что это те материалы...
+but I cannot guarantee anything about the result...	но не могу ничего гарантировать насчёт результата...
+My sons passed away before we finished this research...	Мои сыновья погибли, прежде чем мы завершили это исследование...
+Hahaha...let's not talk about it.	Ха-ха-ха... не будем об этом.
+I told you what you need anyway.	Я всё равно сказал, что тебе нужно.
+What, Kayron's research?	Что, исследование Кайрона?
+What, Reyghema's research?	Что, исследование Рейгемы?
+What? Hein's research?	Что? Исследование Хейна?
+What? Waltboughst's research?	Что? Исследование Вальтбоугста?
+How do you know him?	Откуда ты его знаешь?
+Were you a friend of him when he was still alive?	Ты был его другом, когда он ещё был жив?
+Ah....there must an act of providence.	Ах... это, наверное, промысел судьбы.
+Oh well, I told you already	Ну что ж, я уже говорил,
+that there is nothing I can do for you...	что ничем не могу тебе помочь...
+since my sons are all gone...why are	ведь всех моих сыновей не стало... зачем
+you wasting my breath? ^4D4DFFYou are helpless.^000000	ты заставляешь меня тратить слова? ^4D4DFFYou are helpless.^000000
+...you just made me	...ты снова заставил меня
+miss my sons again...	скучать по сыновьям...
+All of my sons broke my heart by dying young...	Все мои сыновья разбили мне сердце, умерев молодыми...
+...youth...what is youth?	...молодость... что такое молодость?
+^4D4DFFThat means that you never regret anything!^000000	^4D4DFFThat means that you never regret anything!^000000
+That was what I used to tell to my sons.	Это я когда-то говорил своим сыновьям.
+Please remember that,	Пожалуйста, помни:
+never regret anything that you have done.	никогда не жалей ни о чём, что сделал.
+However, in order to do that, you must	Однако для этого ты должен
+do everything right...that's all I can tell you for now.	делать всё правильно... это всё, что могу сказать сейчас.
+...no matter how much you are willing to pay me,	...сколько бы ты ни готов был заплатить,
+I am not going to forge any weapons.	я не буду ковать никакого оружия.
+Even when I was actively forging weapons,	Даже когда я активно ковал оружие,
+I didn't accept money from my clients.	я не брал денег с заказчиков.
+You know why?	Знаешь почему?
+It brings me bad luck ^4D4DFFto^000000	Брать деньги — плохая примета, чтобы ^4D4DFFto^000000
+^4D4DFFforge a good weapon.^000000	^4D4DFFforge a good weapon.^000000
+Therefore I didn't receive money from them.	Поэтому я не брал с них денег.
+Well, I am not going to do so	Что ж, я не буду этого делать,
+even if you offer me something else other than money	даже если предложишь что-то другое, кроме денег,
+...unless all of my sons come back	...разве что все мои сыновья вернутся
+alive....	живыми....
+...do you not have anything to do?	...тебе нечем заняться?
+I hope you stop bothering me	Надеюсь, ты перестанешь мне надоедать
+and trying your best for your work.	и будешь стараться в своей работе.
+Ah...trying best does not always	Ах... старание не всегда
+result in a success though.	приводит к успеху.
+However, ^4D4DFFall the successful men^000000	Однако ^4D4DFFall the successful men^000000
+^4D4DFFin the history tried their best!^000000	^4D4DFFin the history tried their best!^000000
+I hope you will remember that.	Надеюсь, ты это запомнишь.
+I used to tell this to my sons when they were alive.	Я говорил это своим сыновьям, когда они были живы.
+Hahaha...	Ха-ха-ха...
+[Kayron]	[Кайрон]
+Bah, I cannot believe	Тьфу, не могу поверить,
+that such a weak man like you even came here.	что такой слабак, как ты, вообще сюда пришёл.
+You have an invisible sign on your forehead	У тебя на лбу невидимый знак,
+that indicates you are a weakling. Be strong first.	что ты слабак. Сначала стань сильным.
+I used to be called Kayron when I was alive.	При жизни меня звали Кайрон.
+But now I am nothing but	Но теперь я лишь
+a ghost wandering this place.	призрак, блуждающий по этому месту.
+I am worthless...I cannot do anything	Я никчёмный... я ничего не могу
+without a body...	без тела... (ответ по-английски)
+Ah...I cannot remember what I was going to say...	Ах... не помню, что хотел сказать...
+Waaahhh.....I cannot remember....	Уа-а-а... не помню....
+My memory is gone...!	Моя память исчезла...!
+Show interest.	Проявить интерес.
+- Because you decided to ignore him, -	- Поскольку ты решил его игнорировать, -
+- you are no longer able to hear him. -	- ты больше не слышишь его. -
+I feel something different about you.	Я чувствую в тебе что-то иное.
+Did you come here with a purpose?	Ты пришёл сюда с какой-то целью?
+I am envious of you...	Я тебе завидую...
+...? What did you just say?	...? Что ты только что сказал?
+I am sorry but I don't think I understood you.	Извини, но, кажется, я тебя не понял.
+Yes, You are helpless...?! Eh?	Да, You are helpless...?! А?
+That was my father's favorite saying!	Это была любимая поговорка моего отца!
+Whoa?! Ah...	Ого?! А...
+Yes...I forgot that I am dead already.	Да... я и забыл, что уже мёртв.
+Why did you make me recall something from my past?	Зачем ты заставил меня вспомнить что-то из прошлого?
+It is no use now...	Теперь это уже ни к чему...
+But I want to do something in return...	Но я хочу что-то сделать взамен...
+since you made me find a piece of my mind.	ведь ты помог мне найти частичку памяти.
+I used to be a weaponsmith in the past,	Когда-то я был оружейником,
+therefore I am going to forge a nice weapon for you.	так что выкую для тебя хорошее оружие.
+But you have to gather the materials for me.	Но ты должен собрать для меня материалы.
+As you see, I do not have a body	Как видишь, у меня нет тела,
+that would allow me to touch other objects...	чтобы касаться вещей...
+So you got to help me with that.	Так что тебе придётся мне помочь.
+Luckily this place is filled with mysterious energy,	К счастью, это место наполнено таинственной энергией,
+that makes my work easier!	которая облегчает мою работу!
+Heh, even if I fail to forge one,	Хе, даже если не получится выковать,
+I don't have to worry about dying.	мне нечего бояться смерти.
+Because I am dead already! Muhahahaha!	Потому что я уже мёртв! Му-ха-ха-ха-ха!
+I will talk to you in a while.	Поговорим чуть позже.
+I am trying to think of the receipe...	Я пытаюсь вспомнить рецепт...
+Oh...you brought everything I need!	О... ты принёс всё, что мне нужно!
+You are a reliable person unlike your appearance.	С виду и не скажешь, а ты надёжный человек.
+But here is the thing...	Но вот в чём дело...
+There are some more materials I need...	Мне нужны ещё некоторые материалы...
+But I cannot think of any of them...my memory	Но я не могу вспомнить ни одного... память
+is unclear...arrrrph...	затуманена... а-р-р-гх...
+I need to think about that a little longer.	Мне нужно ещё немного подумать.
+I know that I really need those materials...awwww....	Я знаю, что эти материалы правда нужны... у-у-у....
+Do you have any idea to bring my memory back?	Не знаешь, как вернуть мне память?
+At the same time, rest assured that the materials	В то же время не волнуйся: материалы,
+you brought will be used for my creation. So let me keep them for you.	которые ты принёс, пойдут на моё изделие. Так что дай я сохраню их для тебя.
+Oh, you came back at a right time.	О, ты как раз вовремя.
+I just finished my thoughts. Let me tell you one thing.	Я только что всё обдумал. Скажу тебе одно.
+I cannot guarantee you which weapon will come out of this.	Я не могу гарантировать, какое оружие выйдет.
+Also you must be willing to take a risk as well...	А ещё тебе придётся рискнуть...
+I guess that the result will be affected by the power	Думаю, на результат повлияет сила
+of Nifflheim at the time I make.	Niflheim в тот момент, когда я буду ковать.
+Let me give you the list of materials	Дам тебе список материалов,
+I need. They are quite a lot,	которые мне нужны. Их довольно много,
+so write them down if you need.	так что запиши, если нужно.
+I will tell you the list of materials I need again.	Ещё раз перечислю нужные материалы.
+I think I need a lot of materials...so	Кажется, мне нужно много материалов... так что
+write them down if you need.	запиши, если нужно.
+I need 2 Hammer of Blacksmith,	Мне нужно 2 Hammer of Blacksmith,
+1 Emperium Anvil, 1 Illusion Flower and 20 Gold...	1 Emperium Anvil, 1 Illusion Flower и 20 Gold...
+Bring these to me first. I am kind of worried	Сначала принеси мне это. Немного волнуюсь,
+that I forgot something...but I will try to remember	что что-то забыл... но попробую вспомнить,
+while waiting for you to bring these items.	пока ты носишь эти предметы.
+Have a safe travel.	Безопасной дороги.
+...Um? The items that you brought to me seem	...Хм? Предметы, которые ты принёс, кажутся
+to be good materials for my creation...	хорошими материалами для моего изделия...
+Give them to me, I shall try first!	Давай их сюда, я попробую первым!
+Oh...I was right! How did you	О... я был прав! Откуда ты
+know these are materials I need?	знал, что мне нужны именно эти материалы?
+Great, give me a moment!	Отлично, дай мне минутку!
+...wait, I must test your luck first.	...постой, сначала нужно проверить твою удачу.
+Since I am not sure about the result,	Поскольку я не уверен в результате,
+we should place trust in luck for the result of my creation.	нужно положиться на удачу.
+You must have good luck...	Тебе должно везти...
+We are going to play 'Rock, Paper, Scissors'.	Сыграем в «Камень, ножницы, бумага».
+You must win at least 2 out of 3 times.	Тебе нужно выиграть хотя бы 2 раза из 3.
+If you fail, you must throw away a large amount	Если проиграешь, придётся выбросить много
+of one of the 3 kinds of ore that you have brought.	одного из 3 видов руды, которые ты принёс.
+It is for driving away your bad luck.	Это чтобы прогнать неудачу.
+I will give you a piece of paper.	Я дам тебе лист бумаги.
+You will write down one among 'Rock, Paper, or Scissors'.	Ты напишешь одно из: «Камень», «Бумага» или «Ножницы».
+I will do the same at the same time.	Я сделаю то же самое одновременно.
+We will compare each other's paper after.	Потом сравним наши листы.
+Let's play the second one!	Вторая игра!
+This will be the last one!	Это последняя!
+Let's compare after this.	Сравним после неё.
+Okay...I played in the order of...	Итак... я играл в таком порядке...
+You did in the order of...	А ты — в таком...
+Well well well...you lost the game.	Так-так-так... ты проиграл.
+Ah~ you were close though...	А~ хотя было близко...
+We must drive away bad luck.	Нужно прогнать неудачу.
+Okay, I will wait here,	Хорошо, я буду ждать здесь,
+go bring me the materials again...	иди снова принеси материалы...
+Ah~ you must be really good at game!	А~ ты, наверное, очень хорошо играешь!
+Yes, your luck is at its highest!	Да, твоя удача на высшем уровне!
+I am going to keep my promise.	Я сдержу обещание.
+But I need some time to prepare.	Но мне нужно немного времени на подготовку.
+Give me the materials now and I will talk to you later.	Отдай мне материалы сейчас, а поговорим позже.
+Arph...it has not gotten into my memory yet.	А-р-ф... ещё не вспомнилось.
+Awww....this is a problem.	У-у-у.... это проблема.
+I used to often discuss the materials	Я часто обсуждал материалы
+with my family...now I cannot remember what they are...	с семьёй... а теперь не могу вспомнить, какие они...
+Hahaha...you came back at the right time.	Ха-ха-ха... ты как раз вовремя.
+The result? Do you want to know about the result?...	Результат? Хочешь знать результат?...
+Haha...okay...let's see...	Ха-ха... ладно... посмотрим...
+...YES! It's a success!	...ДА! Успех!
+I created the weapon that got me killed last time!	Я создал оружие, из-за которого погиб в прошлый раз!
+Look at this...haha! I died while making this!	Посмотри на это... ха-ха! Я умер, делая его!
+... The name of the weapon is...	... Это оружие называется...
+Great Axe! Weee~ I made it!	Great Axe! Ура~ У меня получилось!
+Longinus's Spear! Weee~ I made it!	Longinus's Spear! Ура~ У меня получилось!
+Guillotine! Weee~ I made it!	Guillotine! Ура~ У меня получилось!
+Brionac! Weee~ I made it!	Brionac! Ура~ У меня получилось!
+I finally succeeded in the research...	Наконец я завершил исследование...
+I want to show this result to my father...	Хочу показать этот результат отцу...
+He will be really happy for this.	Он очень обрадуется.
+Ah~ I feel my memories are fading again...	А~ чувствую, как воспоминания снова угасают...
+If you see me next time...	Если увидишь меня в следующий раз...
+please let me remember the memories again...	пожалуйста, верни мне воспоминания снова...
+[Reyghema]	[Рейгема]
+Um? Do you have any business with me?	Хм? У тебя ко мне дело?
+Sorry but I don't. I'm also not	Извини, а у меня к тебе нет. И я не
+speaking to a weak person like you.	разговариваю с такими слабаками, как ты.
+Have a safe travel~	Безопасной дороги~
+Darn it...I didn't want to die!	Чёрт... я не хотел умирать!
+Well...there is no living thing that wants to die but...	Ну... ни одно живое существо не хочет умирать, но...
+Especially me, I was too young to die!	Особенно я, я был слишком молод, чтобы умереть!
+Youth! ...Ah...I just remember the word.	Молодость! ...А... я только что вспомнил это слово.
+Speaking of which...I think I usually said something related to that...	Кстати... кажется, я часто говорил что-то об этом... (ответ по-английски)
+Igonore him.	Игнорировать его.
+I used to be called Reyghema when I was alive.	При жизни меня звали Рейгема.
+What? Do you want to play a game with me or what?	Что? Хочешь со мной поиграть или что?
+Unfortunately I have something to do...	К сожалению, у меня есть дела...
+wait...what was I going to do?	постой... что я собирался делать?
+That's right! I am Bill Thayer the Weaponsmith's	Точно! Я второй сын оружейника
+second son! And I must forge a weapon	Билла Тейера! И я должен выковать оружие,
+in order to not regret my youth!	чтобы не жалеть о своей молодости!
+Even if I am dead, I cannot give it up!	Хоть я и мёртв, я не могу от этого отказаться!
+Hey you, thank you for letting me have my memory back!	Эй, ты, спасибо, что вернул мне память!
+You need to do me another favor!	Окажи мне ещё одну услугу!
+Bring me some items, I need to forge a weapon.	Принеси мне несколько предметов, мне нужно выковать оружие.
+Once I make one, I will give it to you in return for your favor.	Как только сделаю, отдам его тебе в благодарность.
+Reyghema, breathe deeply first...phew~.	Рейгема, сначала глубоко вдохни... фух~.
+Give me a second!	Дай мне секунду!
+You are a reliable person unlike you appear.	С виду и не скажешь, а ты надёжный человек.
+Okay. You don't need any other explaination, do you?	Хорошо. Объяснения тебе не нужны, да?
+I will tell you what I need	Скажу, что мне нужно,
+so please do not forget those materials.	так что не забудь эти материалы.
+...wait...are they all...or do I need more?!	...постой... это всё... или нужно ещё?!
+Ah...I think need something more...it's very important...	А... кажется, нужно ещё что-то... очень важное...
+But I cannot remember what more I need....!	Но я не могу вспомнить, что ещё нужно....!
+Bah...this is so frustrating.	Тьфу... как это раздражает.
+If you fail, you must leave a large amount	Если проиграешь, придётся оставить много
+of one material you have brought.	одного из принесённых материалов.
+We will then compare each other's paper.	Потом сравним наши листы.
+Not yet! I have not remembered it yet! Awwww...	Ещё нет! Я ещё не вспомнил! У-у-у...
+This is killing me...	Это меня убивает...
+Oh, wait...I died already...	О, постой... я же уже мёртв...
+God damn it!	Чёрт побери!
+Berserk! Weee~ Weee~ I made it!	Berserk! Ура~ Ура~ У меня получилось!
+Tjungkuletti! Weee~ I made it!	Tjungkuletti! Ура~ У меня получилось!
+Rudra's Bow! Weee~ I made it!	Rudra's Bow! Ура~ У меня получилось!
+Brocca!	Brocca!
+...*sigh*.	...*вздыхает*.
+Happiness lasts too short...	Счастье длится слишком недолго...
+As I am a dead man, I think I am not allowed	Я мёртв, так что, наверное, мне не позволено
+to keep the memory of past....	хранить воспоминания о прошлом....
+My memory is fading again...	Моя память снова угасает...
+But thank you for letting me achieve	Но спасибо, что помог мне осуществить
+my long-cherished desire.	давнюю мечту.
+If we meet again, please let me	Если мы снова встретимся, пожалуйста, помоги
+retrieve my memory of past again.	мне снова вернуть воспоминания.
+So I can try forging another weapon.	Тогда я попробую выковать ещё одно оружие.
+Farewell, adventurer.	Прощай, искатель приключений.
+[Hein]	[Хейн]
+You should care about other people	Нужно заботиться о других людях
+more than yourself...	больше, чем о себе...
+You are quite weak for an adventurer.	Для искателя приключений ты довольно слаб.
+Ah...are you going to ask me something?	А... ты хочешь меня о чём-то спросить?
+However, I am not accepting money	Однако я не беру денег
+from my client. Because.	с заказчиков. Потому что.
+It brings me bad luck to...	Это плохая примета, чтобы... (закончи по-английски)
+...whaat? What did I just say?	...что-о? Что я только что сказал?
+Awww....I am confused.	У-у-у.... я запутался.
+Why did I speak of money?	Почему я заговорил о деньгах?
+I am a dead man and dead people	Я мёртв, а мёртвым
+do not need money...arf!	деньги не нужны... арф!
+My head is hurting...I guess that	Голова болит... похоже,
+a dead man can have a headache!	у мёртвого тоже может болеть голова!
+I feel something different from you.	Я чувствую в тебе что-то иное.
+...? What are you talking about?	...? О чём ты?
+What was I going to say?	Что я собирался сказать?
+Arf....my head is hurting...!	А-р-ф.... голова болит...!
+That's right! It's bad luck!	Точно! Это плохая примета!
+Creating weapons is betting! And I am...I am?	Ковка оружия — это ставка! А я... я?
+Oh right...I forgot that. Yes, I am dead.	А, точно... я и забыл. Да, я мёртв.
+Ahahahahaha.	А-ха-ха-ха-ха-ха.
+Well, I must be a lucky dead man	Что ж, наверное, я счастливый мертвец
+for remembering my past!	раз вспомнил своё прошлое!
+Hahahahaha!	Ха-ха-ха-ха-ха!
+Perhaps God wants me to	Может, Бог хочет, чтобы я
+continue my research...?	продолжил исследование...?
+wait, let me ask you a favor.	постой, позволь попросить тебя об услуге.
+Can you bring me some materials	Принесёшь мне материалы,
+that I need for my research?	нужные для моего исследования?
+If I succeed in the research,	Если исследование удастся,
+I will give you the result in return.	я отдам тебе его результат.
+You can take your time to think of my offer.	Можешь не спешить и обдумать предложение.
+Please talk to me later.	Поговори со мной позже.
+Oh, you have brought the materials I asked.	О, ты принёс материалы, которые я просил.
+Here's the thing. I cannot remember what I need other than those...	Вот в чём дело. Я не могу вспомнить, что ещё нужно, кроме них...
+Aww....I need some more time to think of them...	У-у-у.... мне нужно ещё немного времени, чтобы вспомнить...
+Please try to search what I need...if you can.	Попробуй выяснить, что мне нужно... если сможешь.
+Of course, it will not be an easy job for you	Конечно, тебе будет непросто
+to do so...but I know you have a body to move with your will...	это сделать... но у тебя есть тело, послушное твоей воле...
+It is still better than being a ghost like me...	Это всё равно лучше, чем быть призраком, как я...
+Please give me all the materials you have brought.	Пожалуйста, отдай мне все принесённые материалы.
+I will keep them for you.	Я сохраню их для тебя.
+I will take you speaking to me again	Если ты снова со мной заговоришь, я буду считать это
+as the approval of my request.	согласием на мою просьбу.
+Most likely they are the ones I need.	Скорее всего, это те, что мне нужны.
+And I do need 3 more things...	И мне нужны ещё 3 вещи...
+but I have a hard time remembering what they are.	но мне трудно вспомнить, какие именно.
+That means that my memory of the past is not	Значит, память о прошлом ещё не
+absolutely back.	полностью вернулась.
+*sigh*...I am so sorry to ask of you this...	*вздыхает*... мне так неловко тебя об этом просить...
+but please search for what those 3 things are.	но, пожалуйста, выясни, что это за 3 вещи.
+In the meantime, I will try to remember them.	А я тем временем попробую их вспомнить.
+...Wait, I must test your luck first.	...Постой, сначала нужно проверить твою удачу.
+we should trust to luck for the result of my creation.	нужно положиться на удачу.
+We will then compare each other's paper at the end.	В конце сравним наши листы.
+I am sorry but please give me more time to remember the materials...	Прости, но дай мне ещё времени вспомнить материалы...
+I had really good memory when I was alive...	При жизни у меня была отличная память...
+So I could even recite them right after I woke up...	Я мог перечислить их сразу, едва проснувшись...
+Oh, yes. I just finished the work.	О, да. Я только что закончил работу.
+Do you want to know the result? Okay...	Хочешь знать результат? Хорошо...
+Breathe deeply...before we check.	Глубоко вдохни... прежде чем мы посмотрим.
+The result is...	Результат...
+a Big Success! This is great!	Большой успех! Отлично!
+I have not labored in vain!	Я трудился не зря!
+Let's see the weapon...it is...	Посмотрим на оружие... это...
+Edge.	Edge.
+Dragon Slayer.	Dragon Slayer.
+Excalibur.	Excalibur.
+Schweizersabel.	Schweizersabel.
+Well...this is it.	Что ж... вот и всё.
+I feel my memory is fading again...	Чувствую, как память снова угасает...
+Hahaha...being dead is not good.	Ха-ха-ха... быть мёртвым плохо.
+Thank you for your help. And if you have	Спасибо за помощь. И если будет
+a chance to visit Nifflheim again,	возможность снова посетить Niflheim,
+please come back and retrieve my memory once more...	возвращайся и верни мне память ещё раз...
+Aaahhhh! I don't think I will	А-а-а-ах! Не думаю, что в следующий раз
+remember you next time...	тебя вспомню...
+Take care, adventurer...father, I made it...	Береги себя, искатель приключений... отец, у меня получилось...
+[Waltboughst]	[Вальтбоугст]
+...Hah!	...Ха!
+Ah~ it is so frustrating to be a dead man.	А~ как досадно быть мёртвым.
+Because I cannot do anything without a body.	Потому что без тела ничего не могу сделать.
+You know what my father used to say?	Знаешь, что говорил мой отец?
+Trying best does not always	Старание не всегда
+result in a success.	приводит к успеху.
+However...errr?	Однако... э-э?
+...What was my father's	...Как там говорил
+quote? Why am I stuck in	отец? Почему я застрял
+here after death? Hey, you	здесь после смерти? Эй, ты
+Do you know anything about	Ты что-нибудь знаешь о
+Waltboughst when he was	Вальтбоугсте, когда он был
+alive?	жив?
+...what did he say afterwards?	...что он говорил дальше?
+Speaking of which, why am I	Кстати, почему мне так
+so anxious to do something?	не терпится что-то сделать?
+I am a dead man, and a dead man is not supposed to do anything!	Я мёртв, а мёртвым ничего не нужно делать!
+Hey, do you know anything about me when I was alive?	Эй, ты что-нибудь знаешь обо мне при жизни?
+However...	Однако... (закончи по-английски)
+...What? What did you just say?	...Что? Что ты только что сказал?
+Hmmm.	Хм-м.
+Yes! That was it!	Да! Именно так!
+Since I am dead, I cannot even try!	Я мёртв, так что даже попытаться не могу!
+Eh...?! Ah!	Э...?! А!
+I see, I see now.	Понятно, теперь понятно.
+I must have been killed by some kind of accident!	Наверное, я погиб из-за какого-то несчастного случая!
+Okay, I am not going to end this way.	Ладно, я так этого не оставлю.
+Hey, you were meant to meet me!	Эй, нам суждено было встретиться!
+You got to do me a favor, now!	Ты должен оказать мне услугу, и немедленно!
+I will give you the result of my research	Я отдам тебе результат своего исследования
+in return! All I want is to compete my research,	взамен! Я хочу лишь завершить исследование,
+not the result.	а не результат.
+Well, give me some time to remember	Что ж, дай мне немного времени вспомнить,
+what I need for my research.	что нужно для моего исследования.
+I will talk to you later.	Поговорим позже.
+You were quick this time...I am still having	В этот раз ты быстро... мне всё ещё
+a hard time remembering what I need other than those.	трудно вспомнить, что ещё нужно, кроме этого.
+This is not good, this is not good at all.	Это нехорошо, совсем нехорошо.
+Anyways, I will keep those materials for you.	Как бы там ни было, я сохраню эти материалы для тебя.
+And give me some more times to	И дай мне ещё немного времени
+remember what I need...arph!	вспомнить, что нужно... а-р-ф!
+Umm, you came back so early.	Хм, ты так рано вернулся.
+I just remembered the materials.	Я только что вспомнил материалы.
+I do need some other items...but I need some time	Мне нужны и другие предметы... но нужно немного времени,
+to remember those. Oh well,	чтобы их вспомнить. Ну что ж,
+we have enough time, so let me think of them.	времени у нас достаточно, так что дай подумаю.
+Most likey they will be the ones I need...	Скорее всего, это будут те, что мне нужны...
+Arph...I haven't remembered them yet.	А-р-ф... я ещё их не вспомнил.
+I must think of them as soon as possible...	Должен вспомнить как можно скорее...
+Hehe, I made something with the materials	Хе-хе, я кое-что сделал из материалов
+in this short time! Wanna see?	за это короткое время! Хочешь взглянуть?
+Aren't you wondering about the result?	Тебе ведь интересно, что вышло?
+Hmmm....let's see...	Хм-м.... посмотрим...
+Waltboughst never fails!	Вальтбоугст никогда не ошибается!
+Besides you had good luck,	К тому же тебе повезло,
+so it resulted in a perfect success!	так что вышел идеальный успех!
+You got a nice weapon here, it is...	У тебя здесь отличное оружие, это...
+Byeollungum!	Byeollungum!
+Exorciser!	Exorciser!
+Combat Knife!	Combat Knife!
+Grand Cross!!	Grand Cross!!
+I am genius! Hahahaha!	Я гений! Ха-ха-ха!
+I made it when my brothers could not!	Мне удалось то, что не удалось братьям!
+Muhahahahahaha!	Му-ха-ха-ха-ха-ха!
+Eh...err? Arrr...phhh?	Э... э-э? А-р-р... ф?
+Damn...I must try too hard.	Чёрт... наверное, я перестарался.
+Oh well, somehow I proved	Ну что ж, я всё-таки доказал,
+that I am a genius even after I died.	что я гений, даже после смерти.
+If you want me to display my genius again,	Если хочешь, чтобы я снова показал свою гениальность,
+come retrieve my memory again.	приди и верни мне память снова.
+And thank you!	И спасибо!
+Ah...my memory's dying again...	А... память снова угасает...
+Farewell~ I don't think I will remember you	Прощай~ Не думаю, что вспомню тебя,
+but I hope you will remember me as Waltboughst	но надеюсь, ты запомнишь меня как Вальтбоугста,
+the genius in the age!	гения своего времени!
+[Kafra Corp. Rep.]	[Представитель Kafra Corp.]
+^529DFFSpecial Event, ^FF0000Bunny Band ^529DFFQuest!!^000000	^529DFFОсобое событие: задание ^FF0000Bunny Band ^529DFF!!^000000
+Join	Принять участие
+To thank our customers for using the Kafra Corp. services, we have prepapred a small event for them...	Чтобы поблагодарить клиентов за пользование услугами Kafra Corp., мы подготовили для них небольшое событие...
+The ^FF0000Bunny Band ^529DFFquest!!!^000000. (Sponsered by: The Alberta Merchant Association.)	Задание ^FF0000Bunny Band ^529DFF!!!^000000. (Спонсор: Ассоциация торговцев Alberta.)
+This quest allows players to obtain the ultra-rare ^FF0000Bunny Band^000000!	Это задание позволяет получить ультраредкий ^FF0000Bunny Band^000000!
+All you have to do is collect a number of items and bring them to a Kafra Corp. representative such as myself.	Нужно лишь собрать несколько предметов и принести их представителю Kafra Corp., такому как я.
+We will then carefully handmake a Bunny Band for you on the spot!	Тогда мы собственноручно бережно сделаем для вас Bunny Band на месте!
+Here are the items that you will need for the Bunny Band.	Вот предметы, нужные для Bunny Band.
+^5555FF100 Feather^000000,	^5555FF100 Feather^000000,
+^5555FF1 Four Leaf Clover^000000,	^5555FF1 Four Leaf Clover^000000,
+^5555FF1 Pearl^000000,	^5555FF1 Pearl^000000,
+^5555FF1 Kitty Band^000000.	^5555FF1 Kitty Band^000000.
+When you've collected all of the items, just speak with any Kafra Corp. representative like myself.	Когда соберёте все предметы, просто поговорите с любым представителем Kafra Corp., как я.
+We can be found in every town across Rune Midgard.	Нас можно найти в каждом городе Rune Midgard.
+Thank you for participating in the event. Please come back when you have gathered all of the items.	Спасибо за участие в событии. Возвращайтесь, когда соберёте все предметы.
+Have a nice day.	Хорошего дня.
+Wow! Well-done, well-done! You've got every single item! I will make the Bunny Band for you right away...	Ого! Молодцы, молодцы! У вас все предметы до единого! Сейчас же сделаю вам Bunny Band...
+Tah dah!!! Here is your ^FF0000Bunny Band^000000... Please take it!	Та-дам!!! Вот ваш ^FF0000Bunny Band^000000... Держите!
+We appreciate your participation in this special event. Thank you and enjoy your Bunny Band!	Благодарим за участие в особом событии. Спасибо, и наслаждайтесь своим Bunny Band!
+[Charles Orleans]	[Шарль Орлеан]
+Just one second.	Минуточку.
+right now, so you better	сейчас, так что лучше
+place some of your things	положите часть вещей
+into Kafra Storage, yes?	на склад Kafra, да?
+Excuse me, monsieur?	Прошу прощения, мсье?
+Yes, you. If you're not	Да, вы. Если вы не
+here as hired help for the	нанятый помощник для
+kitchen, then I'd like to	кухни, то прошу
+ask you to leave now.	вас уйти.
+Please don't be	Не обижайтесь,
+offended, but I can't	но я не могу
+concentrate on my 	сосредоточиться на готовке, 
+cooking when Novices	когда здесь бегают
+like yourself are running	новички вроде вас,
+around here like children.	как дети.
+Mademoiselle, what	Мадемуазель, что
+are you doing in this	вы делаете в этой
+area of the castle?	части замка?
+Oh, you must be lost~	О, вы, наверное, заблудились~
+Please, use the stairs	Пожалуйста, воспользуйтесь лестницей
+to the right to exit into the	справа, чтобы выйти в
+main structure. My dear,	главное здание. Дорогая,
+be careful and watch your	будьте осторожны и смотрите под ноги,
+step when you climb up	когда будете подниматься
+the stairs for me, alright?	по лестнице, хорошо?
+Monsieur, why you look	Мсье, почему вы так
+at me so? Is it the Morroc	на меня смотрите? Из-за рубашки
+silk shirt I am wearing, my	из морокского шёлка,
+hair styled by Madam Veronica,	причёски от мадам Вероники
+or my brand name muffler	или фирменного шарфа,
+refined by Monsieur Antonio?	заточенного мсье Антонио?
+Perhaps you are in awe	А может, вас поразили
+of the latest, fashionable	новейшие модные
+spectacles that was designed	очки от художников
+by the artists from the Rekenber Corporation? Please, do tell~	корпорации Rekenber? Ну же, скажите~
+Wait, wait just a	Постойте, минутку.
+moment. Do you know	Вы хоть что-то
+anything about the latest	знаете о последних
+trends? You don't seem	трендах? Вы не похожи
+to be very fashionable...	на модника...
+Ugh, if I can avoid it,	Фу, если можно избежать,
+I usually prefer not to	я обычно предпочитаю не
+associate with ruffians.	водиться с грубиянами.
+But I do find that you	Но должен признать, что
+adventurers do have	у вас, искателей приключений, есть
+your strong points...	свои сильные стороны...
+Oh! Pardon the squalor	О! Простите за беспорядок
