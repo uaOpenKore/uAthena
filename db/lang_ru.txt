@@ -33054,3 +33054,1861 @@ forty percent tongue.	на сорок процентов состоит из языка.
 ^FF0000[Geffen Dungeon 1F Monsters]^000000	^FF0000[Монстры Geffen Dungeon 1F]^000000
 This flying monster has a high	Этот летающий монстр часто
 ^FF0000[Geffen Dungeon 2F Monsters]^000000	^FF0000[Монстры Geffen Dungeon 2F]^000000
+6. Jakk	6. Jakk
+2. Whisper	2. Whisper
+3. Jakk	3. Jakk
+4. Myst	4. Myst
+5. Marionette	5. Marionette
+^0099FFItem Drops^000000: With Starsand	^0099FFДобыча^000000: With Starsand
+7. Nightmare	7. Nightmare
+1. Myst	1. Myst
+2. Deviruchi	2. Deviruchi
+3. Raydric	3. Raydric
+4. Joker	4. Joker
+5. Doppelganger	5. Doppelganger
+^0099FFItem Drops^000000: Spiky Band, Blue	^0099FFДобыча^000000: Spiky Band, Blue
+Potion, Cursed Ruby, Ruby	Potion, Cursed Ruby, Ruby
+^0099FFItem Drops^000000: Tooth of Bat, Fly	^0099FFДобыча^000000: Tooth of Bat, Fly
+Wing, Grape, Red Herb	Wing, Grape, Red Herb
+2. Snake	2. Snake
+3. Zerom	3. Zerom
+4. Matyr	4. Matyr
+5. Requieum	5. Requieum
+2. Matyr	2. Matyr
+3. Requiem	3. Requiem
+4. Whisper	4. Whisper
+1. Matyr	1. Matyr
+3. Marduk	3. Marduk
+3. Medusa	3. Medusa
+^0099FFItem Drops^000000: Dead Medusa, Horrendous	^0099FFДобыча^000000: Dead Medusa, Horrendous
+Snake, White Herb	Snake, White Herb
+4. Orc Skeleton	4. Orc Skeleton
+3. Orc Skeleton	3. Orc Skeleton
+^0099FFItem Drops^000000: Single Cell, Garlet	^0099FFДобыча^000000: Single Cell, Garlet
+Vegetable Monsters that live near	Vegetable Monsters that live near
+6. Thara Frog	6. Thara Frog
+1. Hydra	1. Hydra
+2. Thara Frog	2. Thara Frog
+3. Cornutus	3. Cornutus
+4. Marse	4. Marse
+5. Obeaune	5. Obeaune
+2. Marse	2. Marse
+3. Obeaune	3. Obeaune
+4. Marine Sphere	4. Marine Sphere
+5. Phen	5. Phen
+6. Sword Fish	6. Sword Fish
+1. Marine Sphere	1. Marine Sphere
+3. Marse	3. Marse
+4. Obeaune	4. Obeaune
+5. Marc	5. Marc
+6. Strouf	6. Strouf
+^0099FFItem Drops^000000: Fin, Feather, Gill	^0099FFДобыча^000000: Fin, Feather, Gill
+2. Thief Bug Baby	2. Thief Bug Baby
+^0099FFItem Drops^000000: Worm Peeling, Red	^0099FFДобыча^000000: Worm Peeling, Red
+Herb, Jellopy	Herb, Jellopy
+3. Familiar	3. Familiar
+4. Spore	4. Spore
+5. Tarou	5. Tarou
+6. Plankton	6. Plankton
+7. Hydra	7. Hydra
+8. Female Thief Bug	8. Female Thief Bug
+3. Female Thief Bug	3. Female Thief Bug
+4. Tarou	4. Tarou
+5. Familiar	5. Familiar
+6. Poporing	6. Poporing
+1. Theif Bug Egg	1. Theif Bug Egg
+4. Male Thief Bug	4. Male Thief Bug
+5. Golden Thief Bug	5. Golden Thief Bug
+^0099FFItem Drops^000000: Blue Herb, Gold, Ora	^0099FFДобыча^000000: Blue Herb, Gold, Ora
+Ora, Insect Feeler	Ora, Insect Feeler
+Payon Cave	Payon Cave
+Pyramid	Pyramid
+^0099FFItem Drops^000000: Tooth of Bat, Fly Wing	^0099FFДобыча^000000: Tooth of Bat, Fly Wing
+2. Tarou	2. Tarou
+1. Martin	1. Martin
+2. Drainliar	2. Drainliar
+3. Skel Wroker	3. Skel Wroker
+1. Skel Worker	1. Skel Worker
+2. Myst	2. Myst
+3. Evil Druid	3. Evil Druid
+^0099FFItem Drops^000000: Tooth of Batt, Fly Wing,	^0099FFДобыча^000000: Tooth of Batt, Fly Wing,
+2. Spore	2. Spore
+3. Zombie	3. Zombie
+2. Eggyra	2. Eggyra
+3. Magnolia	3. Magnolia
+4. Soldier Skeleton	4. Soldier Skeleton
+2. Soldier Skeleton	2. Soldier Skeleton
+3. Munak	3. Munak
+4. Archer Skeleton	4. Archer Skeleton
+^0099FFItem Drops^000000: Skel-Bone, Fire Arrow	^0099FFДобыча^000000: Skel-Bone, Fire Arrow
+1. Soldier Skeleton	1. Soldier Skeleton
+2. Archer Skeleton	2. Archer Skeleton
+3. Sohee	3. Sohee
+4. Horong	4. Horong
+5. Moonlight Flower	5. Moonlight Flower
+^0099FFItem Drops^000000: 9 Tails, White Herb	^0099FFДобыча^000000: 9 Tails, White Herb
+Topaz, Elunium	Topaz, Elunium
+3. Poporing	3. Poporing
+^0099FFItem Drops^000000: Sticky Mucus,	^0099FFДобыча^000000: Sticky Mucus,
+Garlet, Green Herb	Garlet, Green Herb
+3. Soldier Skeleton	3. Soldier Skeleton
+1. Drainliar	1. Drainliar
+3. Archer Skeleton	3. Archer Skeleton
+4. Mummy	4. Mummy
+5. Verit	5. Verit
+^0099FFItem Drops^000000: Immortal Herat, Zargon	^0099FFДобыча^000000: Immortal Herat, Zargon
+1. Mummy	1. Mummy
+2. Verit	2. Verit
+^0099FFItem Drops^000000: Immortal Heart, Zargon,	^0099FFДобыча^000000: Immortal Heart, Zargon,
+3. Ghoul	3. Ghoul
+4. Isis	4. Isis
+2. Ghoul	2. Ghoul
+3. Isis	3. Isis
+5. Osiris	5. Osiris
+^0099FFItem Drops^000000: Memento, Rotten	^0099FFДобыча^000000: Memento, Rotten
+Bandage, Hand of God, Elunium	Bandage, Hand of God, Elunium
+Sunken Ship near Alberta	Sunken Ship near Alberta
+Prontera Maze	Prontera Maze
+^0099FFItem Drops^000000: Tentacles, Sticky Mucus	^0099FFДобыча^000000: Tentacles, Sticky Mucus
+4. Poporing	4. Poporing
+5. Poison Spore	5. Poison Spore
+6. Pirate Skel	6. Pirate Skel
+1. Kukre	1. Kukre
+2. Hydra	2. Hydra
+4. Thara Frog	4. Thara Frog
+6. Megalodon	6. Megalodon
+^0099FFItem Drops^000000: Stinky Scale, Skel-Bone	^0099FFДобыча^000000: Stinky Scale, Skel-Bone
+7. Pirate Skel	7. Pirate Skel
+8. Marionette	8. Marionette
+9. Drake	9. Drake
+^0099FFItem Drops^000000: Skel-Bone, White	^0099FFДобыча^000000: Skel-Bone, White
+Herb, Elunium	Herb, Elunium
+2. Lunatic	2. Lunatic
+^0099FFItem Drops^000000:	^0099FFДобыча^000000:
+Clover, Feather, Carrot, Red Herb	Clover, Feather, Carrot, Red Herb
+3. Fabre	3. Fabre
+^0099FFItem Drops^000000: Fluff, Feather, Green	^0099FFДобыча^000000: Fluff, Feather, Green
+4. Creamy	4. Creamy
+^0099FFItem Drops^000000: Powder of Butterfly	^0099FFДобыча^000000: Powder of Butterfly
+5. Pupa	5. Pupa
+7. Rocker	7. Rocker
+8. Bigfoot	8. Bigfoot
+9. Smokie	9. Smokie
+10. Snake	10. Snake
+11. Wolf	11. Wolf
+12. Agriope	12. Agriope
+13. Agros	13. Agros
+14. Chonchon	14. Chonchon
+15. Horn	15. Horn
+16. Hunter Fly	16. Hunter Fly
+17. Mantis	17. Mantis
+^0099FFItem Drops^000000: Mantis Scythe, Scell,	^0099FFДобыча^000000: Mantis Scythe, Scell,
+18. Stainer	18. Stainer
+^0099FFItem Drops^000000: Rainbow Shell, Garlet,	^0099FFДобыча^000000: Rainbow Shell, Garlet,
+19. Side Winder	19. Side Winder
+20. Yoyo	20. Yoyo
+^0099FFItem Drops^000000: Yoyo Tail, Banana, Yellow	^0099FFДобыча^000000: Yoyo Tail, Banana, Yellow
+Herb, Animal Skin	Herb, Animal Skin
+21. Caramel	21. Caramel
+22. Steel Chonchon	22. Steel Chonchon
+23. Coco	23. Coco
+24. Dustiness	24. Dustiness
+25. Martin	25. Martin
+26. Savage	26. Savage
+11. Wolf.	11. Wolf.
+14. Horn	14. Horn
+15. Hunter Fly	15. Hunter Fly
+16. Mantis	16. Mantis
+17. Stainer	17. Stainer
+18. Side Winder	18. Side Winder
+19. Yoyo	19. Yoyo
+20. Caramel	20. Caramel
+21. Steel Chonchon	21. Steel Chonchon
+22. Coco	22. Coco
+23. Dustiness	23. Dustiness
+24. Martin	24. Martin
+25. Savage	25. Savage
+26. Savage Bebe	26. Savage Bebe
+27. Mastering	27. Mastering
+^0099FFItem Drops^000000: Apple, Apple Juice	^0099FFДобыча^000000: Apple, Apple Juice
+28. Eclipse	28. Eclipse
+5F	5F
+Orc Dungeon	Orc Dungeon
+Byalan Cave near Izlude	Byalan Cave near Izlude
+Prontera Culvert	Prontera Culvert
+1F.	1F.
+2F.	2F.
+3F.	3F.
+4F.	4F.
+6F	6F
+^FF0000[Geffen Dungeon 3F Monsters]^000000	^FF0000[Монстры Geffen Dungeon 3F]^000000
+^FF0000[Geffen Dungeon 4F Monsters]^000000	^FF0000[Монстры Geffen Dungeon 4F]^000000
+^FF0000[Sphinx 1F Monsters]^000000	^FF0000[Монстры Sphinx 1F]^000000
+^FF0000[Sphinx 2F Monsters]^000000	^FF0000[Монстры Sphinx 2F]^000000
+^FF0000[Sphinx 3F Monsters]^000000	^FF0000[Монстры Sphinx 3F]^000000
+^FF0000[Sphinx 4F Monsters]^000000	^FF0000[Монстры Sphinx 4F]^000000
+^FF0000[Sphinx 5F Monsters]^000000	^FF0000[Монстры Sphinx 5F]^000000
+^FF0000[Orc Dungeon 1F Monsters]^000000	^FF0000[Монстры Orc Dungeon 1F]^000000
+^FF0000[Orc Dungeon 2F Monsters]^000000	^FF0000[Монстры Orc Dungeon 2F]^000000
+^FF0000[Byalan Cave 1F Monsters]^000000	^FF0000[Монстры Byalan Cave 1F]^000000
+^FF0000[Byalan Cave 2F Monsters]^000000	^FF0000[Монстры Byalan Cave 2F]^000000
+^FF0000[Byalan Cave 3F Monsters]^000000	^FF0000[Монстры Byalan Cave 3F]^000000
+^FF0000[Byalan Cave 4F Monsters]^000000	^FF0000[Монстры Byalan Cave 4F]^000000
+^FF0000[Byalan Cave 5F Monsters]^000000	^FF0000[Монстры Byalan Cave 5F]^000000
+^FF0000[Prontera Culvert 1F Monsters]^000000	^FF0000[Монстры Prontera Culvert 1F]^000000
+^FF0000[Prontera Culvert 2F Monsters]^000000	^FF0000[Монстры Prontera Culvert 2F]^000000
+^FF0000[Prontera Culvert 3F Monsters]^000000	^FF0000[Монстры Prontera Culvert 3F]^000000
+^FF0000[Prontera Culvert 4F Monsters]^000000	^FF0000[Монстры Prontera Culvert 4F]^000000
+^FF0000[Dead Pit 1F Monsters]^000000	^FF0000[Монстры Dead Pit 1F]^000000
+^FF0000[Dead Pit 2F Monsters]^000000	^FF0000[Монстры Dead Pit 2F]^000000
+^FF0000[Dead Pit 3F Monsters]^000000	^FF0000[Монстры Dead Pit 3F]^000000
+^FF0000[Payon Cave 1F Monsters]^000000	^FF0000[Монстры Payon Cave 1F]^000000
+^FF0000[Payon Cave 2F Monsters]^000000	^FF0000[Монстры Payon Cave 2F]^000000
+^FF0000[Payon Cave 3F Monsters]^000000	^FF0000[Монстры Payon Cave 3F]^000000
+^FF0000[Payon Cave 4F Monsters]^000000	^FF0000[Монстры Payon Cave 4F]^000000
+^FF0000[Payon Cave 5F Monsters]^000000	^FF0000[Монстры Payon Cave 5F]^000000
+^FF0000[Pyramid 1F Monsters]^000000	^FF0000[Монстры Pyramid 1F]^000000
+^FF0000[Pyramid 2F Monsters]^000000	^FF0000[Монстры Pyramid 2F]^000000
+^FF0000[Pyramid 3F Monsters]^000000	^FF0000[Монстры Pyramid 3F]^000000
+^FF0000[Pyramid 4F Monsters]^000000	^FF0000[Монстры Pyramid 4F]^000000
+^FF0000[Pyramid 5F Monsters]^000000	^FF0000[Монстры Pyramid 5F]^000000
+^FF0000[Pyramid 6F Monsters]^000000	^FF0000[Монстры Pyramid 6F]^000000
+^FF0000[Sunken Ship 1F Monsters]^000000	^FF0000[Монстры Sunken Ship 1F]^000000
+^FF0000[Sunken Ship 2F Monsters]^000000	^FF0000[Монстры Sunken Ship 2F]^000000
+^FF0000[Prontera Maze 1F Monsters]^000000	^FF0000[Монстры Prontera Maze 1F]^000000
+^FF0000[Prontera Maze 3F Monsters]^000000	^FF0000[Монстры Prontera Maze 3F]^000000
+Prontera on St. Hallow's Even in the	Prontera накануне Дня всех святых в
+prettier than her. In other words,	красивее её. Иначе говоря,
+A minature demon that repeatedly	Миниатюрный демон, который раз за разом
+stabs humans with its pitchfork.	колет людей своими вилами.
+A ghostly double of a Swordman.	Призрачный двойник мечника.
+Perhaps the coolest and baddest	Наверное, самый крутой и злой
+monster in all of Rune-Midgard.	монстр во всём Rune-Midgard.
+abusive hours of labour Zerom	изнурительных часов труда, которые Zerom
+suffers for his Pharaoh.	терпит ради своего фараона.
+collapses, hoping the coffin will	падает, надеясь, что гроб
+hit its mark, when attacking.	попадёт в цель, когда атакует.
+Monsters living in Dungeons.	монстров, живущих в подземельях.
+dead. The honorable fighting spirit	мёртвых. Благородный боевой дух
+pursues passerbys.	преследует прохожих.
+A dishonorable Orc whose body has	Бесчестный орк, чьё тело
+water or in the deep sea. Attack	воды или в глубоком море. Атакуют
+using tentacles. As a group,	щупальцами. Толпой
+Frogs of red colour, surely stronger	Красные лягушки, безусловно сильнее
+than Roda Frogs. However there is	Roda Frog. Однако у них
+obviously one thing in common about	явно есть одна общая черта —
+them, an annoying croaking noise.	надоедливое кваканье.
+A lordly fish monster that looks	Величественная рыба-монстр, похожая
+like the God of the Seas. Carries a	на бога морей. Носит
+lightning trident to fight the	трезубец-молнию, чтобы сражаться с
+surface people.	жителями суши.
+A filthy egg form a filthy Thief	Грязное яйцо грязного Thief
+The undeveloped version of the	Неразвитая форма
+Thief Bug. Even as babies, they're	Thief Bug. Даже маленькими они
+pretty disgusting.	довольно мерзкие.
+Mushroom-like monsters that usually	Похожие на грибы монстры, которые обычно
+live in forests or dungeons. The	живут в лесах или подземельях.
+strange, chocolate chip like nubs	Странные бугорки, похожие на шоколадную крошку,
+on its cap are actually something	на шляпке — на самом деле что-то
+A large, blue insect, the Male	Большое синее насекомое, самец
+A Thief Bug with a shell that	Thief Bug с панцирем, который
+shimmers in a brilliant, golden	мерцает блестящим золотым
+light. Beautiful, but still a nasty	светом. Красивый, но всё равно мерзкий
+bug through and through.	жук до мозга костей.
+that has died, but come back to	который умер, но вернулся,
+abuse its health insurance policy.	чтобы злоупотреблять медицинской страховкой.
+that has died, but returned to join	который умер, но вернулся, чтобы присоединиться
+his brothers in the Miner's Union	к братьям на забастовке профсоюза
+Strike.	шахтёров.
+misery to adventurers.	искателям приключений страдания.
+Mushroom-like monsters that attack	Похожие на грибы монстры, которые атакуют
+with mushy headbutts. Usually live	мягкими ударами головы. Обычно живут
+Bad Case of the Dead which has been	Тяжёлый случай мертвеца,
+reborn as a Walking Corpse by Black	возрождённого чёрной магией как ходячий труп.
+magic. Let's lead it to Nirvana.	Проводим его в нирвану.
+knows what these things are made	знает, из чего эти штуки
+out of.	сделаны.
+egg. Ironically, they're not	яйцо. Иронично, но они не
+morning monsters.	утренние монстры.
+swords at once. In life, they	мечами одновременно. При жизни над ним
+laughed at him for being obese, but	смеялись из-за полноты, а
+now he will have his revenge.	теперь он отомстит.
+A double sword wielding skeleton.	Скелет с двумя мечами.
+Like all good soldiers, this	Как у всех хороших солдат, у этого
+skeleton has a nice, manly cleft in	скелета красивая мужественная ямочка на
+its chin.	подбородке.
+An excellent, Undead bowman.	Отличный лучник-нежить.
+A skeleton wielding two swords at	Скелет, который сражается двумя мечами
+the same time> Wear shorts and	одновременно. Носит шорты и
+booties, but not socks and	сапожки, но ни носков, ни
+underwear. A very risque monster.	белья. Очень дерзкий монстр.
+swords at once. He might have	мечами одновременно. Когда-то он, может,
+fought for justice at one time, but	сражался за справедливость, но
+now he's one of the undead!	теперь он нежить!
+Despite not having actualy eyes,	Хоть у них и нет глаз,
+A wild Girl that command the 9 Tail	Дикая девушка, которая командует девятихвостыми
+Foxes. She carries around a staff	лисицами. Носит посох
+topped with a Bell.	с колокольчиком на верхушке.
+Giant sized mushroom-like monsters	Гигантские похожие на грибы монстры,
+that might taste good on giant	которые, наверное, вкусны на гигантской
+sized pizza. Usually live in	пицце. Обычно живут
+forests or dungeons.	в лесах или подземельях.
+swords at once. Doesn't have much	мечами одновременно. Ничего особенного
+to do, other than attack passerby.	не делает, кроме нападений на прохожих.
+swords at once. Surprisingly quick	мечами одновременно. На удивление быстрый
+for an Undead monster.	для нежити.
+The indisputable King of Mummies.	Бесспорный король мумий.
+He wears a crown and rotting	Носит корону и гнилые
+bandages that are decidedly royal	бинты несомненно королевского
+purple colour.	пурпурного цвета.
+Skeleton Fish having spooky empty	Рыба-скелет со страшными пустыми
+eye-holes.	глазницами.
+A peg-legged, ghostly pirate	Призрачный капитан-пират на деревянной
+captain that takes its leisurely	ноге, который не спешит
+time to attack the living.	нападать на живых.
+Plump and shaggy monster shaped in	Пухлый лохматый монстр в форме
+a Rabbit. However it won't give you a	кролика. Однако «Bunny Band»
+'Bunny Band'.	он тебе не даст.
+teleporting if it thinks that it's	телепортируясь, если считает, что ему
+Posion property. It's much stronger	свойством яда. Гораздо сильнее
+Althought its name may be	Хоть имя может
+large bear. It walks like it owns	большой медведь. Он ходит, будто лесом владеет
+It's rumoured to use a magic leaf to	Говорят, он становится невидимым
+Green Coloured Snake living in the	Зелёная змея, которая живёт в
+Forest or Desert. Not poisonous but	лесу или пустыне. Не ядовита, но
+be careful.	будь осторожен.
+Winged insects covered in the blood	Крылатые насекомые, покрытые кровью
+Tiny little insect with a splendid,	Крошечное насекомое с великолепным,
+Pink coloured Monkey. Not only do	Розовая обезьяна. Мало того,
+they pick up everything dropped on the	что они нагло подбирают всё, что
+ground, outrageously, but they are	упало на землю, они ещё и
+nimble and cooperative, you must be	ловкие и действуют сообща, так что берегись,
+cautious of being attacked by a	чтобы на тебя не напали
+group.	толпой.
+A small Squirrel with dark,	Маленькая белка с тёмными,
+grunting restlessly. It's rough	беспокойно хрюкая. Его грубые
+A giant Poring rarely seen in the	Гигантский Poring, который редко встречается в
+Morroc Desert, Mt. Mjolnir or the	пустыне Morroc, на горе Mjolnir или в
+Prontera Maze. It may be the Master	Prontera Maze. Может, он и повелитель
+of Porings, but... it's still a	Poring, но... он всё равно
+Lord and Master of all Lunatics.	Владыка и повелитель всех Lunatic.
+Its attacks may be weak, but it	Его атаки, может, и слабые, но он
+^0099FFItem Drops^000000: Carrot, Glass Bead,	^0099FFДобыча^000000: Carrot, Glass Bead,
+Milk, Carrot Juice	Milk, Carrot Juice
+29. Baphomet	29. Baphomet
+^0099FFItem Drops^000000: Evil Horn,	^0099FFДобыча^000000: Evil Horn,
+Yggdrasilberry, Animal Skin,	Yggdrasilberry, Animal Skin,
+has considerable defense.	обладает немалой защитой.
+A horned goat-like beast that	Рогатый козлоподобный зверь, который
+wields an intimidating scythe with	с невероятной силой орудует грозной
+incredible might. Sired countless	косой. Отец бесчисленных
+Baphomet Jrs.	Baphomet Jr.
+^FF0000[Vending Guide for Dummies]^000000	^FF0000[Торговля для чайников]^000000
+So you want to open your own shop	Так ты хочешь открыть собственную лавку,
+so that you can sell items to other	чтобы продавать предметы другим
+players and make zeny?	игрокам и зарабатывать zeny?
+Yes, I do!	Да, хочу!
+Close the book.	Закрыть книгу.
+First, only certain job classes can	Во-первых, лавки могут открывать
+open vending shops. As a Merchant,	только определённые профессии. Торговцем,
+Blacksmith or Alchemist, you must	кузнецом или алхимиком нужно
+first learn ^009933Level 5 Enlarge Weight^000000	сначала выучить ^009933Enlarge Weight^000000
+^009933Limit^000000, and then learn the ^009933Pushcart^000000	^009933Limit 5 уровня^000000, а потом ^009933Pushcart^000000
+When you have learned the Pushcart	Выучив умение Pushcart,
+skill, you can go ahead and rent a	можно арендовать тележку у
+Cart form a Kafra Employee. Once	сотрудницы Kafra. Надетая
+this cart is equipped, it won't	тележка не пропадёт, пока
+disappear as long as you don't take	ты её не
+However, equipping a Cart reduces	Однако тележка снижает
+your movement speed. You can	скорость передвижения. Её можно
+recover this movement speed by	вернуть, продолжая вкладывать
+continuing to add skill points to	очки умений в
+the ^009933Pushcart^000000 skill.	умение ^009933Pushcart^000000.
+Now, this next part is very	А теперь очень важная
+important. If you want to be able	часть. Чтобы иметь возможность
+to sell what is inside your cart,	продавать содержимое тележки,
+you must learn ^009933Level 3 Pushcart^000000 so	нужно выучить ^009933Pushcart 3 уровня^000000, чтобы
+that youc an learn ^009933Vending^000000,	выучить ^009933Vending^000000,
+allowing you to sell items inside	которое позволяет продавать предметы из
+your cart.	тележки.
+Remember, only items inside your	Помни: умением Vending можно продавать
+Cart can be sold with the Vending	только предметы из
+skill. Press the '^009933Alt^000000' and ^009933W^000000' keys	тележки. Нажми клавиши «^009933Alt^000000» и «^009933W^000000»,
+to open the Cart Window labeled	чтобы открыть окно тележки
+'Rent a Cart Item.'	«Предметы в тележке».
+You can drag and drop items from	Предметы можно перетаскивать из
+your Inventory Window into this	окна инвентаря в это
+Cart Window. You can also click the	окно тележки. Также можно нажать
+'^009933items^000000' button int he Equipment	кнопку «^009933items^000000» в окне
+Window (^009933Alt^000000 + ^009933Q^000000) to open the Cart	снаряжения (^009933Alt^000000 + ^009933Q^000000), чтобы открыть окно
+Window.	тележки.
+Now use the Vending skill. Two	Теперь используй умение Vending. Появятся
+windows will pop up. ^009933Available^000000	два окна: ^009933Предметы^000000
+^009933 items for Vending^000000 and ^009933 Vend a Shop^000000.	^009933 для продажи^000000 и ^009933 Открыть лавку^000000.
+Drag and drop items from the	Перетащи предметы из
+^009933Available items for Vending^000000	окна ^009933Предметы для продажи^000000
+Window into the ^009933Vend a Shop^000000 Window.	в окно ^009933Открыть лавку^000000.
+Then, in the ^009933Vend a Shop^000000 window,	Потом в окне ^009933Открыть лавку^000000
+you may set prices and name your	можно установить цены и назвать
+shop.	лавку.
+After confirming the items and	Проверив предметы и
+prices, click the 'OK' button. The	цены, нажми «OK». Появится
+^009933My Shop^000000 window will appear.	окно ^009933Моя лавка^000000.
+Congratulations, you are now	Поздравляю, ты теперь
+vending your items!	торгуешь своими предметами!
+When you close the ^009933My Shop^000000 window,	Когда закроешь окно ^009933Моя лавка^000000,
+your shop will be closed. You can	лавка закроется. Цены
+check the prices of your items in	предметов можно проверить
+the ^009933My Shop^000000 window, and your sales	в окне ^009933Моя лавка^000000, а продажи
+will be recorded in the chat	будут записываться в чат
+When everything's sold out, the	Когда всё распродано,
+shop will automatically close.	лавка закроется сама.
+SuperNovices can learn all the	Супер-новички могут выучить все
+skills needed to open vending	умения, нужные для открытия
+shops, but none of the Kafra	лавки, но ни одна сотрудница Kafra
+Employees will rent Carts to them.	не даст им тележку.
+If only they could find somewhere	Если бы они нашли, где
+to rent a cart...	арендовать тележку...
+^FF0000[Blacksmith Guide for Dummies]^000000	^FF0000[Кузнечное дело для чайников]^000000
+This is a useful guide detailing	Полезное руководство, подробно описывающее
+the process of Ore Refining and	очистку руды и
+Weapon Crafting for Blacksmith job	изготовление оружия для
+class characters.	персонажей-кузнецов.
+Ore Refining.	Очистка руды.
+Weapon Craft	Изготовление оружия
+^FF0000[Ore Refining for Dummies]^000000	^FF0000[Очистка руды для чайников]^000000
+Rough ores, like Iron Ore, and	Сырую руду, вроде Iron Ore, и
+rough enchanted stones can be	сырые зачарованные камни можно
+refined to create a higher quality	очистить, чтобы получить более качественный
+metal or stone. Refining rough	металл или камень. Для очистки сырья
+materials requires a ^0099FFMini Furnace^000000.	нужна ^0099FFMini Furnace^000000.
+Several rough ores are also needed	Чтобы получить одну единицу высшего качества,
+to create just one of a higher	нужно несколько кусков
+quality. When you think you have	сырой руды. Когда сочтёшь, что у тебя
+enough rough ores or stones of the	достаточно сырой руды или камней
+same kind, double-click the Mini	одного вида, дважды щёлкни Mini
+Furnace item in the Inventory	Furnace в окне
+If you have the available materials	Если есть нужные материалы
+and creation skills, a list of	и умения, появится список
+enchanted stones or metals that you	зачарованных камней или металлов, которые
+can create will appear in a new	можно создать, в новом
+window labeled ^0099FFItem List you can^000000	окне ^0099FFСписок предметов, которые можно^000000
+^0099FFcraft^000000.	^0099FFсоздать^000000.
+However, if you don't have the	Однако если не хватает
+necessary skills or materials, you	нужных умений или материалов, ты
+will receive a message stating '^0099FFYou^000000	получишь сообщение «^0099FFТы^000000
+^0099FFcan't Create Items yet^000000'.	^0099FFещё не можешь создавать предметы^000000».
+Remember that there is a	Помни, что
+possibility that the refining	очистка может
+process may fail. Also, be aware	не удаться. А ещё учти,
+that a Mini Furnace will be used	что Mini Furnace тратится
+each time you double-click it,	каждый раз, как ты дважды щёлкаешь её,
+regardless of the end result.	независимо от результата.
+^FF0000[Weapon Craft for Dummies]^000000	^FF0000[Изготовление оружия для чайников]^000000
+To create weapons, you must first	Чтобы создавать оружие, нужно сначала
+learn the appropriate smithing	выучить соответствующие кузнечные
+skills, depending on the weapon you	умения в зависимости от оружия, которое
+wish to create. The following is a	хочешь создать. Вот
+list of Blacksmith weapon creation	список умений кузнеца для создания
+skills.	оружия.
+^0099FFSmith Dagger^000000	^0099FFSmith Dagger^000000
+^0099FFSmith Sword^000000	^0099FFSmith Sword^000000
+^0099FFSmith Two-handed Sword^000000	^0099FFSmith Two-handed Sword^000000
+^0099FFSmith Axe^000000	^0099FFSmith Axe^000000
+^0099FFSmith Mace^000000	^0099FFSmith Mace^000000
+^0099FFSmith Spear^000000	^0099FFSmith Spear^000000
+^0099FFSmith Knucklebrace^000000	^0099FFSmith Knucklebrace^000000
+Every Weapon requires ^0099FFSteel^000000 and the	Для каждого оружия нужны ^0099FFSteel^000000 и
+consumption of one ^0099FFHammer^000000.	один ^0099FFHammer^000000.
+When you double-click on a Hammer	Когда дважды щёлкнешь Hammer
+item in the Inventory Window, a new	в окне инвентаря, появится новое
+^0099FFcraft^000000 will appear.	окно ^0099FFсоздания^000000.
+A list of weapons that you are	Появится список оружия, которое
+currently able to craft will	ты сейчас можешь создать.
+appear. Clicking a Weapon in that	Щёлкнув оружие в этом
+list will show the items required	списке, увидишь предметы, нужные
+for creation.	для создания.
+In that list window, there are 3	В окне списка есть 3
+sockets into which you can insert	слота, в которые можно вставить
+additional items, such as Enchanted	дополнительные предметы, вроде зачарованных
+Stones or Star Crumbs, which enable	камней или Star Crumb, чтобы
+you to enhance the smithed weapon.	усилить выкованное оружие.
+Afterwards, cick the 'OK' button	Потом нажми «OK»,
+to confirm that you want to create	чтобы подтвердить создание
+the selected item. The materials	выбранного предмета. Материалы,
+required to create the weapon will	нужные для оружия, автоматически
+be automatically consumed from your	заберутся из твоего
+inventory.	инвентаря.
+The chance of smithing success will	Шанс успешной ковки
+depend on your character stats and	зависит от характеристик, умений
+skills, and other factors. If the	и других факторов. Если
+smithing fails, any items used to	ковка не удастся, все предметы,
+create the new weapon will still be	использованные для нового оружия, всё равно
+consumed. Good luck!	потратятся. Удачи!
+[Alberta: The Port City]	[Alberta: портовый город]
+Welcome to Alberta, the Port City.	Добро пожаловать в Alberta, портовый город.
+In Alberta, you can find the Merchant guild where adventurers can change their job to merchant	В Alberta есть гильдия торговцев, где искатели приключений могут стать торговцами
+As a city that provides dependable sea travel, Alberta has provided the means for the foreign commerce that has brought prosperity to the Rune-Midgarts Kingdom.	Как город надёжных морских перевозок, Alberta обеспечила внешнюю торговлю, которая принесла процветание королевству Rune-Midgarts.
+On the docks, you may find representatives from foreign lands that will guide tourists to their countries.	В доках можно найти представителей далёких стран, которые проводят туристов в свои земли.
+Among seafarers, there is a rumor of a place known as ^338C60Turtle Island^000000. Intrepid adventurers may seek to investigate this rumor and learn the truth for themselves	Среди мореплавателей ходят слухи о месте под названием ^338C60Turtle Island^000000. Смелые искатели приключений могут проверить эти слухи и узнать правду сами
+There is also a sunken ship that has been discovered near Alberta, and it has become a popular area for adventurers to explore	Возле Alberta нашли и затонувший корабль, и он стал популярным местом для исследований
+From Alberta, ^1F3A11Payon^000000 is located to the Northwest. You can board passenger ships at the dock to travel to ^5E5C69Izlude^000000.	От Alberta ^1F3A11Payon^000000 на северо-западе. В доках можно сесть на пассажирский корабль до ^5E5C69Izlude^000000.
+Enjoy your travels.	Приятных путешествий.
+[Geffen: The City of Magic]	[Geffen: город магии]
+Welcome to Geffen, the City of Magic. Geffen is well known for its various legends related to magic.	Добро пожаловать в Geffen, город магии. Geffen славится многочисленными легендами, связанными с магией.
+Points of interest in the city include the Forge, where people can change their jobs to Blacksmith, the Magic Academy for aspiring mages, and the Geffen Tower for the Wizard job change.	Среди интересных мест — кузница, где можно стать кузнецом, магическая академия для будущих магов и башня Geffen для смены профессии на волшебника.
+Underneath the Geffen Tower lies a dungeon in which dreadful monsters are rumored to appear.	Под башней Geffen — подземелье, где, говорят, появляются ужасные монстры.
+It is said that the lost city of Gefenia, a place of elven lore and legend, is hidden within the depths of this dungeon.	Говорят, что в глубинах этого подземелья спрятана потерянная эльфийская Gefenia — город преданий и легенд.
+From Geffen, the ^828E28Orc Village^000000 is located to the South, ^4C6055Glast Heim^000000 to the West, ^6D6FE0Prontera^000000 to the far East, and ^744B2DMt. Mjolnir^000000 to the North. Enjoy your stay here in Geffen.	От Geffen ^828E28Orc Village^000000 на юге, ^4C6055Glast Heim^000000 на западе, ^6D6FE0Prontera^000000 далеко на востоке, а ^744B2DMt. Mjolnir^000000 на севере. Приятного пребывания в Geffen.
+[Orc Dungeon]	[Подземелье орков]
+^6B1312Caution!^000000	^6B1312Внимание!^000000
+The Orc Dungeon is comprised of 2 levels. Although not very strong individually, the monsters here attack in groups. Be careful.	Подземелье орков имеет 2 уровня. Хоть поодиночке монстры здесь не очень сильные, они нападают толпой. Будьте осторожны.
+Only in this dungeon will you be able to encounter Orc Skeletons, Zenorcs and Orc Zombies.	Только в этом подземелье можно встретить Orc Skeleton, Zenorc и Orc Zombie.
+Holy attribute weapons will greatly aid you in this place, since most of the monsters in this dungeon are Undead.	Оружие святого свойства здесь очень поможет, ведь большинство монстров этого подземелья — нежить.
+If you don't have a Holy Weapon and you're teamed with a Priest, the Priest's Aspersio spell would be of tremendous help.	Если у вас нет святого оружия, но вы в группе со священником, заклинание Aspersio очень поможет.
+[Byalan Island]	[Остров Byalan]
+The Izlude dungeon is comprised of 5 levels. The first few levels are suited for newer adventurers.	Подземелье Izlude имеет 5 уровней. Первые уровни подходят новичкам.
+As you venture deeper into the Byalan dungeon, you will encounter stronger, more powerful monsters.	Чем глубже в подземелье Byalan, тем сильнее и могущественнее встречаются монстры.
+With a few exceptions, most of the monsters in this dungeon are of the Water attribute. Therefore, a Wind attribute weapon will help you greatly	За несколькими исключениями, большинство монстров здесь водного свойства. Так что оружие свойства ветра очень поможет
+[Izlude: The Satellite City]	[Izlude: город-спутник]
+Welcome to Izlude, the satellite of Prontera. Izlude was built to support Prontera's defense and to accommodate its burgeoning population	Добро пожаловать в Izlude, спутник Prontera. Izlude построили для поддержки обороны Prontera и размещения её растущего населения
+Points of interest include the Swordsman Association building which allows adventurers to change their job to Swordsman, and the Battle Area that is North of Izlude.	Среди интересных мест — здание Ассоциации мечников, где можно стать мечником, и боевая арена к северу от Izlude.
+At the docks, you may take a ship and travel to ^123972Alberta^000000 or ^2F0400Byalan Island^000000.	В доках можно сесть на корабль до ^123972Alberta^000000 или ^2F0400острова Byalan^000000.
+From Izlude, ^6D6FE0Prontera^000000 is located to the Northwest, and ^1F3A11Payon^000000 is located to the South.	От Izlude ^6D6FE0Prontera^000000 на северо-западе, а ^1F3A11Payon^000000 на юге.
+Enjoy your travels in the Rune-Midgarts Kingdom.	Приятных путешествий по королевству Rune-Midgarts.
+[Payon: The Mountain City]	[Payon: горный город]
+Welcome to Payon, the mountain city. Payon has recently been renovated, so we hope you enjoy the clean, nice streets and buildings.	Добро пожаловать в Payon, горный город. Payon недавно обновили, так что надеемся, вам понравятся чистые, красивые улицы и здания.
+Payon is famous for being a city of archery. For a long time, its citizens have made their living by hunting with bows and arrows. Bow crafting and training have also been developed here in Payon	Payon славится как город лучников. Издавна его жители жили охотой с луком. Здесь развились и изготовление луков, и тренировки
+Payon has various armor and weapons, especially for the Archer class. If you wish to become an Archer, it would be best to become familiar with this city.	В Payon разная броня и оружие, особенно для класса лучника. Если хотите стать лучником, стоит хорошо познакомиться с этим городом.
+Payon Palace is located in the center of the city. The Archer Village is located in the Northern part of Payon. There, people can change their jobs to Archer.	Дворец Payon в центре города. Деревня лучников в северной части Payon. Там можно стать лучником.
+Near the Archer Village, you can find the ^2F0400Payon Cave^000000 where Undead monsters reside.	Возле деревни лучников есть ^2F0400пещера Payon^000000, где живёт нежить.
+From Payon, ^123972Alberta^000000 is located to the Southeast, and ^866C4BMorroc^000000 is to the West. ^5E5C69Izlude^000000 and ^6D6FE0Prontera^000000 are North of Payon.	От Payon ^123972Alberta^000000 на юго-востоке, а ^866C4BMorroc^000000 на западе. ^5E5C69Izlude^000000 и ^6D6FE0Prontera^000000 к северу от Payon.
+[Archer Village]	[Деревня лучников]
+Welcome to the Payon Archer Village where Novices can change their jobs to Archer.	Добро пожаловать в деревню лучников Payon, где новички могут стать лучниками.
+The Archer Village provides Bows and Tights that are available for purchase. These are necessities for new Archers and Hunters.	В деревне лучников продают луки и трико. Они необходимы новым лучникам и охотникам.
+If you wish to become an Archer, it is suggested to become familiar with this village. For aspiring Hunters, the Hunter Guild is located in a field that is East of Payon.	Если хотите стать лучником, стоит хорошо познакомиться с этой деревней. Для будущих охотников гильдия охотников в поле к востоку от Payon.
+[Payon Cave]	[Пещера Payon]
+Payon Cave consists of 5 levels full of Undead and Demon monsters. Beware of swarms of Hydra in the third and fourth levels.	Пещера Payon имеет 5 уровней, полных нежити и демонов. Остерегайтесь стай Hydra на третьем и четвёртом уровнях.
+In the fifth level, there is a pretty, yet dreadful boss monster known as ^6B1312Moonlight^000000 that spawns at certain times. Approach with extreme caution.	На пятом уровне в определённое время появляется красивая, но ужасная босс ^6B1312Moonlight^000000. Приближайтесь крайне осторожно.
+[Prontera: Capital of the]	[Prontera: столица]
+[Rune-Midgards Kingdom]	[королевства Rune-Midgards]
+Welcome to Prontera, the capital city of Rune-Midgard.	Добро пожаловать в Prontera, столицу Rune-Midgard.
+Prontera is located in the center of the Rune-Midgard continent and is very well-known as a city of flourishing commerce.	Prontera расположена в центре континента Rune-Midgard и хорошо известна как город процветающей торговли.
+In this city, you can fint the Sanctuary, where people can change their jobs to Acolyte and Priest.	В этом городе есть Святилище, где можно стать послушником или священником.
+You can also find the Castle, where people can change their jobs to Crusader.	Также есть замок, где можно стать крестоносцем.
+Please feel free to explore the streets of Prontera, as there are various tourist attractions within the city.	Не стесняйтесь исследовать улицы Prontera, ведь в городе много туристических достопримечательностей.
+When you need to upgrade your weapons and armors, please visit the building in the 5 o'clock direction from the fountain in the center of Prontera.	Когда нужно улучшить оружие и броню, загляните в здание в направлении 5 часов от фонтана в центре Prontera.
+From Prontera, ^5E5C69Izlude^000000 is located to the Southeast, ^1F3A11Payon^000000 to the far South, ^683C1FGeffen^000000 to the far West and ^2D3832Al De Baran^000000 to the far North.	От Prontera ^5E5C69Izlude^000000 на юго-востоке, ^1F3A11Payon^000000 далеко на юге, ^683C1FGeffen^000000 далеко на западе, а ^2D3832Al De Baran^000000 далеко на севере.
+Enjoy Your time in Prontera.	Приятного времени в Prontera.
+[Coal Mine]	[Угольная шахта]
+The Coal Mine consists of a total of 3 levels. This dungeon is suited to both new and experienced adventurers, depending on the dungeon level.	Угольная шахта имеет 3 уровня. В зависимости от уровня, подземелье подходит и новичкам, и опытным искателям приключений.
+In the third level, monsters tend to attack adventurers in swarms, so avoid being surrounded. Since this area is a mine, many Ores can be found within the depths of this dungeon.	На третьем уровне монстры обычно нападают стаями, так что не дайте себя окружить. Так как это шахта, в её глубинах можно найти много руды.
+[Morroc: The Frontier Town]	[Morroc: пограничный город]
+Welcome to Morroc, the City of the	Добро пожаловать в Morroc, город
+Desert. Morroc was built on an	пустыни. Morroc построен
+on an oasis, so this town can accommodate	на оазисе, так что город может принять
+its many visitors and travelers.	множество гостей и путешественников.
+Morroc Castle lies in the center of	Замок Morroc в центре
+this city. Please feel free to	города. Не стесняйтесь
+explore this town, and enjoy its	исследовать город и наслаждаться
+unique atmosphere. However, watch	его неповторимой атмосферой. Однако
+your pockets and beware of Rogues	следите за карманами и остерегайтесь разбойников
+and Thieves.	и воров.
+From Morroc, the ^6B1312Pyramid Dungeon^000000	От Morroc ^6B1312Pyramid Dungeon^000000
+can be found to the Northwest, and	на северо-западе, а
+the ^6B1312Sphinx Dungeon^000000 can be found to	^6B1312Sphinx Dungeon^000000 — на
+the West. To the southeast, you may	западе. На юго-востоке можно
+find ^6B1312Ant Hell.	найти ^6B1312Ant Hell.
+The Assassin Guild is rumored to be	Говорят, гильдия ассасинов
+located to the Southeast. When you	на юго-востоке. Если
+head East from Morroc, and then	пойти от Morroc на восток, а потом
+North, you will arrive at	на север, дойдёте до
+^6D6FE0Prontera^000000.	^6D6FE0Prontera^000000.
+[Comodo: The Beach City]	[Comodo: пляжный город]
+Welcome! This town of Comodo is	Добро пожаловать! Город Comodo
+surrounded by many ancient relics	окружён многими древними реликвиями
+from a forgotten era.	забытой эпохи.
+Only in Comodo can you find the	Только в Comodo есть
+Dancer Guild and Bard Guild which	гильдии танцовщиц и бардов,
+provide the opportunity for	которые дают возможность
+adventurers to change their jobs to	искателям приключений стать
+Dancers and Bards.	танцовщицами и бардами.
+You can also visit the Casino,	Также можно заглянуть в казино,
+which is a popular as a tourist	популярную туристическую
+attraction and place to lounge	достопримечательность и место отдыха
+You can buy Berserk Potions, a	У местных торговцев припасами можно купить Berserk Potion,
+special product of Comodo, from the	особый продукт
+Tool Dealers in the area.	Comodo.
+There are 3 caves around Comodo	Вокруг Comodo 3 пещеры,
+that are inhabited by many	где живёт много
+different monsters. If you enter	разных монстров. Если
+these areas, please be extremely	войдёте туда, будьте крайне
+careful.	осторожны.
+From Comodo, you can travel to	От Comodo можно добраться до
+^866C4BMorroc^000000 through the East Cave	^866C4BMorroc^000000 через Восточную пещеру
+and to ^7D2272Umbala^000000 through the North	и до ^7D2272Umbala^000000 через Северную
+Cave.	пещеру.
+To the East, you can find ^BF2B0DParos	На востоке можно найти ^BF2B0DParos
+^BF2B0DLighthouse^000000, where the Rogue Guild	^BF2B0DLighthouse^000000, где находится гильдия
+is located. Enjoy the Comodo night	разбойников. Наслаждайтесь ночной жизнью
+life~	Comodo~
+[Umbala: The Utan Village]	[Umbala: деревня утанов]
+Welcome to Umbala,	Добро пожаловать в Umbala,
+the village of the Utan tribe.	деревню племени Утан.
+Umbala, as well as the Utan tribe	Umbala, а также племя Утан,
+which speak their own unique	которое говорит на собственном неповторимом
+language, was recently discovered	языке, недавно открыли
+by a few intrepid adventurers.	несколько смелых искателей приключений.
+Scholars believe that Umbala may be	Учёные считают, что Umbala может быть
+the border between our world	границей между нашим миром
+and another realm. They believe the	и другим миром. Они считают, что
+junction between the worlds might	местом соединения миров может
+be the Yggdrasil tree to the North.	быть дерево Yggdrasil на севере.
+Points of interest include the	Среди интересных мест —
+Chief's House, the Shaman's House,	дом вождя, дом шамана
+and the Bungee Jump Area. Thousands	и место для банджи-джампинга. Тысячи
+of tourists visit the Bungee Jump	туристов приходят к месту для банджи-джампинга,
+Area to test their courage.	чтобы проверить свою отвагу.
+From Umbala, head South to go to	От Umbala идите на юг в
+^D91B73Comodo^000000. Please enjoy your	^D91B73Comodo^000000. Приятного
+stay here in Umbala.	пребывания в Umbala.
+[Orc Village]	[Деревня орков]
+Beyond this point	За этим местом
+lies the Orc Village.	лежит деревня орков.
+Be aware that this village is	Учтите, что в деревне
+teeming with dangerous Orcs, namely	полно опасных орков, а именно
+Orc Warriors, Orc Ladies and High	Orc Warrior, Orc Lady и High
+Orcs. Two boss monsters, ^6B1312Orc Hero^000000	Orc. Два босса, ^6B1312Orc Hero^000000
+and ^6B1312Orc Lord^000000 will also appear at certain times.	и ^6B1312Orc Lord^000000, тоже появляются в определённое время.
+[Kobold Village]	[Деревня кобольдов]
+You're heading to the Kobold Village.	Вы направляетесь в деревню кобольдов.
+Please be aware this village is filled with many kobolds.	Учтите, что в этой деревне полно кобольдов.
+[Goblin Village]	[Деревня гоблинов]
+You're heading to the Goblin Village.	Вы направляетесь в деревню гоблинов.
+Please be aware this village is filled with many goblins.	Учтите, что в этой деревне полно гоблинов.
+[Culvert]	[Culvert]
+Culvert is comprised of a total of	Culvert имеет всего
+4 levels, and is a good training	4 уровня и хорошо подходит для тренировки
+ground for new adventurers.	новых искателей приключений.
+In order to access the Culver, you	Чтобы попасть в Culvert,
+must volunteer as a monster	нужно вызваться истребителем
+exterminator at the Prontera	монстров в рыцарском ордене
+Chivalry. Remember that the	Prontera. Помните, что
+monsters here may attack in	монстры здесь могут нападать
+swarms.	стаями.
+In the fourth level of the Prontera	На четвёртом уровне Prontera
+Culvert, you may encounter the boss	Culvert можно встретить босса
+monster known as the ^6B1312Golden Thief	по имени ^6B1312Golden Thief
+^6B1312Bug^000000. New adventurers should	^6B1312Bug^000000. Новым искателям приключений
+exercise caution.	стоит быть осторожными.
+[Juno: Capital of]	[Juno: столица]
+[The Schwarzwald Republic]	[Республики Schwarzwald]
+Welcome to Juno, the City of Sages.	Добро пожаловать в Juno, город мудрецов.
+Juno is kept aloft in the air by	Juno держится в воздухе
+the power of the Ymir Heart	благодаря силе осколков
+Pieces	Сердца Ymir
+Those interested in becoming Sages	Тем, кто хочет стать мудрецом,
+should visit the Sage Castle for	стоит заглянуть в замок мудрецов
+more information on the Sage job	за сведениями о профессии мудреца
+skill.	(умение).
+it off.	снимешь.
+and its requirements.	и требованиях к ней.
+Other notable places include the	Среди других примечательных мест —
+Monster Museum, Magic Academy	музей монстров, магическая академия
+and the Juno Library.	и библиотека Juno.
+Somewhere around Juno, there is	Где-то возле Juno есть
+information regarding secret access	сведения о тайном пути
+to the world where adventurers may	в мир, где искатели приключений могут
+be reborn with newfound strength.	переродиться с новой силой.
+To the Southeast of Juno lies ^6B1312Nogg	К юго-востоку от Juno лежит ^6B1312Nogg
+^6B1312Road^000000, the Magma Dungeon. Nogg Road	^6B1312Road^000000, магмовое подземелье. Nogg Road
+is infamous for its aggressive	печально известна своими агрессивными
+creatures, so be careful	существами, так что будьте осторожны
+From Juno, ^2D3832Al De Baran^000000, a city of	От Juno ^2D3832Al De Baran^000000, город
+the Rune-Midgarts Kingdom, is	королевства Rune-Midgarts,
+located to the South.	расположен на юге.
+[Al De Baran: The Border City]	[Al De Baran: пограничный город]
+Welcome to Al De Baran, the border	Добро пожаловать в Al De Baran, пограничный
+city of the Rune-Midgarts Kingdom.	город королевства Rune-Midgarts.
+Al De Baran's beautiful canals and	Прекрасные каналы и
+majestic Clock Tower are a source	величественная часовая башня Al De Baran —
+of pride for its citizens.	гордость его жителей.
+Adventurers can explore the Clock	Искатели приключений могут исследовать
+Tower located in the city's center.	часовую башню в центре города.
+Other notable places are the Kafra	Другие примечательные места — штаб-квартира
+Corporation Headquarters, and the	корпорации Kafra и
+Alchemist Guild which provides the	гильдия алхимиков, где можно
+Alchemist job change.	стать алхимиком.
+There is a fully trained Santa	Где-то в Al De Baran есть полностью
+Claus somewhere in Al De Baran who	обученный Санта Клаус, который
+can send you to the magical town of	может отправить вас в волшебный город
+^1D2585Lutie^000000. If you're interested in	^1D2585Lutie^000000. Если хотите
+seeing it for yourself, you must	увидеть его своими глазами, ищите
+seek Santa Claus.	Санта Клауса.
+From this city, ^60D5FDJuno^000000 is located to	От этого города ^60D5FDJuno^000000
+the North, and ^6D6FE0Prontera^000000 is located	на севере, а ^6D6FE0Prontera^000000
+to the South.	на юге.
+[Clock Tower]	[Часовая башня]
+Only well-experienced adventurers	Только опытным искателям приключений
+should consider entering the Clock	стоит входить в часовую
+Tower. There are a total of 8	башню. Всего в ней 8
+levels: 4 beneath the ground and 4 above the earth.	уровней: 4 под землёй и 4 над землёй.
+The main monsters of the Clock	Главные монстры часовой
+Tower are Clocks, Alarms and	башни — Clock, Alarm и
+Bathories. Beware of the Clock	Bathory. Остерегайтесь Clock
+Tower Keepers on patrol.	Tower Keeper, которые патрулируют.
+The paths in the Clock Tower are	Тропы в часовой башне
+winding and complicated, so please	извилистые и запутанные, так что, пожалуйста,
+be careful and avoid getting	будьте осторожны, чтобы не
+lost.	заблудиться.
+[Sphinx]	[Сфинкс]
+The Sphinx consists of 5 levels.	Сфинкс имеет 5 уровней.
+This dungeon is suited for training	Это подземелье подходит для тренировки
+well-experienced adventurers.	опытных искателей приключений.
+There are many aggressive monsters	В Сфинксе живёт много
+residing in the Sphinx, and it is	агрессивных монстров, и если
+advised to run away if you happen	они вас окружат, лучше
+to be surrounded by them.	бежать.
+In the fifth level, the boss	На пятом уровне в определённое время
+monster ^6B1312Pharaoh^000000 will appear at	появляется босс ^6B1312Pharaoh^000000.
+certain times. Exorcise with	Изгоняйте его
+extreme prejudice.	без всякой жалости.
+[Geffen Dungeon]	[Подземелье Geffen]
+Geffen dungeon is consisted of 3 levels	Подземелье Geffen имеет 3 уровня
+is too difficult for new adventurers to venture.	и слишком сложное для новичков.
+As main monsters constantly appear,	Среди главных монстров, которые постоянно появляются, —
+there are ^6B1312Hunter Flies^000000, ^6B1312Nightmares^000000 and ^6B1312Jakks^000000.	^6B1312Hunter Fly^000000, ^6B1312Nightmare^000000 и ^6B1312Jakk^000000.
+Nightmares and Jakks only appear in this dungeon.	Nightmare и Jakk встречаются только в этом подземелье.
+On the 2nd level of this dungeon,	На 2-м уровне этого подземелья
+^6B1312Ogretooth^000000, the creature of a doomed sword and ^6B1312Dracula^000000,	^6B1312Ogretooth^000000, создание проклятого меча, и ^6B1312Dracula^000000,
+the boss monster appear without warning.	босс, появляются без предупреждения.
+On the 3rd level, ^6B1312Doppelganger^000000 one of the strongest boss monster appears at certain time.	На 3-м уровне в определённое время появляется ^6B1312Doppelganger^000000, один из сильнейших боссов.
+[Winter Town, Lutie]	[Зимний город Lutie]
+Welcome to Lutie, the town of snowfall.	Добро пожаловать в Lutie, город снегопадов.
+Manufacturing toys in the toy factory is the main	Изготовление игрушек на фабрике — главное
+business of this town.	дело этого города.
+You can access to the toy factory dungeon	Попасть в подземелье фабрики игрушек
+at the north of Lutie.	можно на севере Lutie.
+Please remember to visit Lutie in Christmas season.	Не забудьте заглянуть в Lutie на Рождество.
+There are various event held with joy.	Тогда здесь радостно проводят разные праздники.
+Please beware of ^6B1312Stormy Knight^000000 and ^6B1312Hatii^000000 the boss monsters of the toy factory dungeon.	Остерегайтесь ^6B1312Stormy Knight^000000 и ^6B1312Hatii^000000, боссов подземелья фабрики игрушек.
+[Toy Factory]	[Фабрика игрушек]
+Toy Factory is consisting of 2 levels.	Фабрика игрушек имеет 2 уровня.
+This dungeon is not that difficult to venture for new adventurers,	Это подземелье не слишком сложное для новичков,
+but there are 3 dangerous boss monsters spawn at certain time.	но в определённое время здесь появляются 3 опасных босса.
+In 1st level, you will encounter a boss monster, ^6B1312Angeling^000000.	На 1-м уровне вас ждёт босс ^6B1312Angeling^000000.
+In 2nd level, you will encounter 2 dangrous boss monsters which are	На 2-м уровне — 2 опасных босса:
+^6B1312Stormy Knight^000000 and ^6B1312Hatii^000000. It is advised to be attentive while venturing.	^6B1312Stormy Knight^000000 и ^6B1312Hatii^000000. Советуем быть внимательными.
+For your reference, ^6B1312Myst Cases^000000, ^6B1312Cruisers^000000 and ^6B1312Cookies^000000 only appear in this dungeon.	К сведению: ^6B1312Myst Case^000000, ^6B1312Cruiser^000000 и ^6B1312Cookie^000000 встречаются только в этом подземелье.
+[The Magma Dungeon, Nogg Road]	[Магмовое подземелье Nogg Road]
+Nogg Road is filled with very dangerous creatures.	Nogg Road полна очень опасных существ.
+It is limited to enter only to well-experienced adventurers.	Входить сюда могут только опытные искатели приключений.
+Main Monsters of this dungeon is	Главные монстры этого подземелья —
+^6B1312Kahos^000000 and ^6B1312Nightmare Terrors^000000.	^6B1312Kaho^000000 и ^6B1312Nightmare Terror^000000.
+Please be attentive.	Будьте внимательны.
+[City of the Dead, Nifflheim]	[Город мёртвых Niflheim]
+Welcome to Nifflheim, the City of the Dead.	Добро пожаловать в Niflheim, город мёртвых.
+Nifflheim was known as the other world where	Niflheim знали как иной мир, куда
+you come after the death.	попадаешь после смерти.
+However, recently people found out a secret path behind of a mysterious tree.	Однако недавно люди нашли тайный путь за таинственным деревом.
+So, you will find many other people travelling around this area.	Так что здесь можно встретить много путешественников.
+As a tourist attraction, The Witch's castle is suggested.	В качестве достопримечательности советуем замок ведьмы.
+Unlike normal towns, it is prohibited to save respawn point or	В отличие от обычных городов, в Niflheim запрещено сохранять точку возрождения или
+warp point inside Nifflheim. Also monsters spawn within the town as well.	точку телепорта. Также монстры появляются и в самом городе.
+Especially, please be attentive with a boss monster	Особенно остерегайтесь босса
+called ^6B1312Lord of the Death^000000.	по имени ^6B1312Lord of the Death^000000.
+When you go ahead west, you will arrive at ^6B1312Valley of Gyoll^000000	Если пойти на запад, дойдёте до ^6B1312Valley of Gyoll^000000,
+where all the powerful and fearful monsters dwell upon.	где обитают все могущественные и страшные монстры.
+It is suggested to leave the area immediately in case of a new solo adventurer.	Новичкам-одиночкам советуем немедленно покинуть эту местность.
+[Ant Hell]	[Ant Hell]
+Ant Hell is consisting of 2 levels.	Ant Hell имеет 2 уровня.
+As the name shows, this dungeon is filled with various ants	Как видно из названия, подземелье полно разных муравьёв
+and good as the training grounds for new adventurers.	и хорошо подходит для тренировки новичков.
+However, please be aware that ^6B1312Maya Purple^000000 appears in the 1st level	Однако учтите, что ^6B1312Maya Purple^000000 появляется на 1-м уровне,
+and ^6B1312Maya^000000 does in the 2nd level. They are the queens of ants.	а ^6B1312Maya^000000 — на 2-м. Это королевы муравьёв.
+Also, in the field where you're standing	Также в поле, где вы стоите,
+a boss monster called ^6B1312Phreeoni^000000 will appear at certain time.	в определённое время появляется босс ^6B1312Phreeoni^000000.
+[Pyramids]	[Пирамиды]
+Pyramids is consisting of total 7 levels as 4 levels on the earth and the rest under the ground.	Пирамиды имеют всего 7 уровней: 4 над землёй, остальные под землёй.
+First few levels are suited for new adventurers to venture, but as deeper you go down, you will encounter stronger monsters.	Первые уровни подходят новичкам, но чем глубже спускаетесь, тем сильнее монстры встречаются.
+In first level, there is the thief guild where people can change their jobs into Thief.	На первом уровне есть гильдия воров, где можно стать вором.
+In the 4:th level, a boss monster called ^6B1312Osiris^000000 appears at certain time.	На 4-м уровне в определённое время появляется босс ^6B1312Osiris^000000.
+In the 3:d basement, ^6B1312Amon Ra^000000 appears at certain time.	На 3-м подземном уровне в определённое время появляется ^6B1312Amon Ra^000000.
+^6B1312Owl Baron^000000, ^6B1312Owl Duke^000000, ^6B1312Dark Illusion^000000,	^6B1312Owl Baron^000000, ^6B1312Owl Duke^000000, ^6B1312Dark Illusion^000000,
+^6B1312Bloody Knight^000000, ^6B1312Abysmal Knight^000000, ^6B1312Chimera^000000	^6B1312Bloody Knight^000000, ^6B1312Abysmal Knight^000000, ^6B1312Chimera^000000
+[Glast Heim]	[Glast Heim]
+Glast Heim is an enormous dungeon with countless levels.	Glast Heim — огромное подземелье с множеством уровней.
+This dungeon is definately not for new or experienced adventurers	Это подземелье точно не для новичков и даже не для опытных искателей приключений,
+but for dungeon experts.	а для знатоков подземелий.
+There are many fearsome monsters such as ^6B1312Dark Lord^000000,	Здесь много страшных монстров, вроде ^6B1312Dark Lord^000000,
+^6B1312Owl Baron^000000, ^6B1312Owl Duke^000000, ^6B1312Dark Illusion^000000, ^6B1312Bloody Knight^000000, ^6B1312Abysmal Knight^000000, ^6B1312Chimera^000000 and various types of doomed swords.	^6B1312Owl Baron^000000, ^6B1312Owl Duke^000000, ^6B1312Dark Illusion^000000, ^6B1312Bloody Knight^000000, ^6B1312Abysmal Knight^000000, ^6B1312Chimera^000000 и разные проклятые мечи.
+However, more difficult the expedition is, greater the reward is.	Однако чем сложнее экспедиция, тем больше награда.
+Therefore, this dungeon is pretty popular among dungeon experts.	Так что это подземелье довольно популярно среди знатоков.
+Enjoy your dungeon expedition.	Приятной экспедиции по подземелью.
+[Kachua]	[Качуа]
+Diamonds...!	Бриллианты...!
+I simply can't get my mind off	Я просто не могу перестать
+them! Ever since that man	о них думать! С тех пор как тот мужчина
+showed me that diamond,	показал мне тот бриллиант,
+it's been all I think about!	я только о нём и думаю!
+Would you like to have mine?	Хотите получить мой?
+Ah, what a shame...	Ах, какая жалость...
+Yes, I know...	Да, я знаю...
+Even among everything	Даже среди всего
+in my collections, nothing	в моих коллекциях ничто
+compares to diamonds...	не сравнится с бриллиантами...
+*piff*	*пф*
+You don't have any diamonds!	У вас нет бриллиантов!
+Don't even try to fool me!	Даже не пытайтесь меня обмануть!
+Are you sure you don't mind	Вы уверены, что не жалко
+giving this to me? Thank you	отдать его мне? Огромное
+so much! I don't have much in	спасибо! Денег у меня немного,
+the way of money, but i can give	но я могу дать
+you something from one of my	вам что-нибудь из одной из своих
+collections~	коллекций~
+You brought too many things.	Вы принесли слишком много вещей.
+You can't receive this item now.	Сейчас вы не можете получить этот предмет.
+You better reorganize your inventory and try again.	Лучше разберите инвентарь и попробуйте ещё раз.
+So what would	Так что бы
+you like to have?	вы хотели получить?
+Weapon	Оружие
+Armor	Броню
+Garment	Плащ
+Helmet	Шлем
+Ah~ that Diamond is so beautiful.	Ах~ какой прекрасный этот бриллиант.
+I wish I could repay you better.	Хотела бы я отблагодарить вас лучше.
+[Dwayne]	[Двейн]
+I've dug up a fortune!	Я выкопал целое состояние!
+Diamonds! Hundreds and	Бриллианты! Сотни и
+thousands of Diamonds,	тысячи бриллиантов,
+all of them mine!	и все мои!
+I'm rich!	Я богат!
+I want to buy some.	Я хочу купить немного.
+Congratulations.	Поздравляю.
+Haha, thank you~	Ха-ха, спасибо~
+If by any chance	Если вдруг
+you need a diamond,	вам понадобится бриллиант,
+please drop by.	заходите.
+I'll sell them to	Продам их
+you at a cheap price.	вам дёшево.
+Ah, you have an	А, вы разбираетесь
+eye for valuables!	в ценностях!
+Sure, sure why not!	Конечно, конечно, почему бы нет!
+I'll give you a discount, too!	Ещё и скидку дам!
+55,000 Zeny for a diamond,	55,000 Zeny за бриллиант,
+how does that sound?	как вам?
+How many	Сколько
+diamonds do you need?	бриллиантов вам нужно?
+If you change your mind	Если передумаете,
+please enter '0' to cancel	введите «0», чтобы отменить
+Alright, you've	Хорошо, вы
+canceled the trade.	отменили сделку.
+The maximum number you can enter is 500.	Больше всего можно ввести 500.
+Please enter no more than 500.	Пожалуйста, введите не больше 500.
+You can't fool me!	Меня не обманешь!
+Zeny for that many!	Zeny за столько!
+Errr... You brought too many things.	Э-э... Вы принесли слишком много вещей.
+You can't receive this item at this time.	Сейчас вы не можете получить этот предмет.
+You better reorganise your inventory and try again.	Лучше разберите инвентарь и попробуйте ещё раз.
+buying my diamonds!	что купили мои бриллианты!
+You're welcome to	Приходите
+come back anytime.	в любое время.
+[Devellin]	[Девеллин]
+It seems some traveller showed	Кажется, какой-то путешественник показал
+a huge diamond to Kachua a while	Качуа огромный бриллиант
+ago. Ever since then, all she's	некоторое время назад. С тех пор она
+been talking about is diamonds and	только и говорит о бриллиантах и
+how much she wants them.	о том, как их хочет.
+She's been getting pretty obsessive	Она уже совсем одержима
+about it, which scares me. It seems	ими, и это меня пугает. Похоже,
+she's more than willing to	она готова
+sacrifice anything she owns for a	отдать что угодно за
+diamond.	бриллиант.
+She's the type of person who'll do	Она из тех, кто пойдёт
+anything to get what she wants. I'm	на всё ради своего. Я
+worried that she might give away	боюсь, что она может отдать
+something far more valuable than a	что-то гораздо ценнее
+diamond in exchange...	бриллианта в обмен...
+[Cain]	[Каин]
+Heeeey...	Эй-эй-эй...
+It seems we share the same line of	Похоже, мы с тобой
+work, you and me, Heh heh, lemme	одной профессии, хе-хе, дай-ка
+give  you a hot tip.	дам тебе горячий совет.
+I've been charging other people for	Я брал с других деньги
+this information, but since, shall	за эти сведения, но раз
+we say, we work in the same	мы, скажем так, работаем в одной
+professional field, I don't have	профессиональной сфере, сердце не
+the heart to take your zeny.	позволяет брать твои zeny.
+You see that lady over there?	Видишь вон ту даму?
+She's just totally in love with	Она просто влюблена в
+diamonds. And from what my sources	бриллианты. И, как говорят мои источники,
+tell me, she's loaded. Tons and	она при деньгах. Куча
+tons of valuables.	ценностей.
+I'm talking' rare items.	Я о редких предметах.
+I took the liberty of sneaking a	Я позволил себе тайком
+peek at what she owns, and saw	взглянуть, что у неё есть, и увидел,
+she's got a helmet with goat horns	что у неё шлем с козьими рогами
+and even a crown! She's so rich	и даже корона! Она так богата,
+it's ridiculous!	что аж смешно!
+The buzz that's been going around	Ходят слухи,
+is that she's got a cache of rare	что у неё ещё и тайник редкого
+equipment and weapons too! So	снаряжения и оружия! Ну
+whaddya say? Wanna be partners in	что скажешь? Будешь моим
+crime and rob her house?	сообщником и ограбим её дом?
+Sweet, I'm in.	Класс, я в деле.
+Wha... ?	Что... ?
+C'mon I thought pilfering was	Да ладно, я думал, кражи —
+something you do! Aw well, I'm	это твоё! Ну и ладно, я
+gonna do it, but stay hushed on	всё равно это сделаю, но молчи
+this, got it?	об этом, понял?
+Ha ha ha!	Ха-ха-ха!
+... Dork!	... Балбес!
+I'm just jivin'	Я просто шучу,
+so fuggedabout it!	так что забудь!
+Ah right. Supposedly, there's a	А, точно. Говорят, есть
+mountain where tons of diamonds are	гора, где закопано куча
+burried. A pal o'mine says there's	бриллиантов. Мой приятель говорит, что
+a mine near the mountain too, so I	возле горы есть и шахта, так что
+guess if you went to the mine,	если пойти в шахту,
+you'd find Diamonds.	найдёшь бриллианты.
+I guess it can't hurt to gather	Наверное, не помешает собрать
+some Diamonds there and try to	там немного бриллиантов и попробовать
+exchange them for whatever the old	обменять их на то, что есть у старой
+lady's got. Take care, pal~	дамы. Береги себя, приятель~
+I got a hot tip for you.	У меня для тебя горячий совет.
+It'll cost you 500 zeny	Он будет стоить тебе 500 zeny,
+and trust me, it's worth it.	и, поверь, он того стоит.
+So whaddya say... ?	Ну что скажешь... ?
+Hey hey!	Эй-эй!
+What are you, a cheapskate? You	Ты что, скряга? Ты же
+understand that everything has its	понимаешь, что у всего есть своя
+price and this information is so	цена, а эта информация того
+worth it. C'mon, you can't pass	стоит. Да ладно, ты же не можешь
+this up, can you?	от такого отказаться, правда?
+What the hell?!	Что за чёрт?!
+Don't you even have any money? Didn't I	У тебя даже денег нет? Разве я не
+say 500 zeny? Hey man, Info like	сказал 500 zeny? Эй, приятель, такие
+this doesn't come cheap!	сведения дёшево не стоят!
+There's a chance that rare	Есть шанс, что редкое
+equipment and weapons might be	снаряжение и оружие могут
+yours! She'll give anything for a	стать твоими! Она отдаст что угодно за
+3carat diamond. So if you have any	бриллиант в 3 карата. Так что если такие у тебя есть,
+of those, you might as well see	то стоит к ней
+her.	сходить.
+mountain where tons of diamonds	гора, где закопано куча
+are burried. A pal o'mine says	бриллиантов. Мой приятель говорит,
+there's a mine near the mountain	что возле горы есть и шахта,
+too, so I guess if you went to the	так что если пойти в
+mine, you'd find Diamonds.	шахту, найдёшь бриллианты.
+[Deviruchi]	[Деви]
+Bwah hah hah~!	Бва-ха-ха~!
+That look in your eyes~!	Этот взгляд~!
+Those are definitely the eyes	Это определённо глаза
+of a lonely male bachelor.	одинокого холостяка.
+I'm almost 100 percent sure	Я почти на 100 процентов уверен,
+you got ditched at the altar.	что тебя бросили у алтаря.
+They're just filled with the	Они прямо полны
+pain of an old maid--!	боли старой девы--!
+Couldn't rope some poor guy	Не удалось затащить какого-нибудь бедолагу
+into marriage, huh?	под венец, а?
+HHAHAHAHA~!	ХА-ХА-ХА-ХА-ХА~!
+Oooooh...Hee hee~	О-о-о-о...Хи-хи~
+I'd be more sympathetic if,	Я бы сочувствовал больше, если бы,
+you know, I weren't a creature	знаешь, не был созданием
+of darkness.	тьмы.
+You look awfully depressed...	Ты такой подавленный...
+Lucky for you, I could care	На твоё счастье, мне плевать
+less about happy people...	на счастливых людей...
+It's the humans in despair	Меня интересуют люди
+that I take an interest in.	в отчаянии.
+Hahahahahahah~!	Ха-ха-ха-ха-ха-ха~!
+I sense that you carry a	Чувствую, ты несёшь
+tiresome burden...	утомительное бремя...
+If I'm not wrong, you're	Если не ошибаюсь, ты
+a married man, aren't you?	женат, правда?
+a married woman, aren't you?	замужем, правда?
+Let me ask you one thing.	Позволь спросить одно.
+Are you happy to be married?	Ты счастлив в браке?
+Forget about responsibilities,	Забудь пока об обязанностях,
+romance and all that other junk	романтике и прочем хламе.
+I mean, can just one single	То есть может ли один-единственный
+person really bring you all that	человек правда дать тебе столько
+happiness? I know all about how	счастья? Я всё знаю о том,
+special weddings and the magic	какие особенные свадьбы и волшебное
+of love is supposed to be, but...	любовь, но...
+At the end of the day, you and	В конце концов ты и
+your partner fight, and you feel	твой партнёр ссоритесь, и тебе
+totally totally miserable.	совсем-совсем паршиво.
+...all because of HER.	...и всё из-за НЕЁ.
+...all because of HIM.	...и всё из-за НЕГО.
+Yes, it's your destiny to find me	Да, твоя судьба — найти меня
+here. We all make mistakes...	здесь. Все мы ошибаемся...
+Even if you promised everlasting	Даже если ты обещал вечную
+love, even if you made a vow...	любовь, даже если дал клятву...
+I can free you from that prison	Я могу освободить тебя из этой тюрьмы
+of matrimony.	брака.
+It's simple if you look at	Всё просто, если смотреть на
+marriage as a contract...a	брак как на договор...
+contract that ends with 'till	договор, который заканчивается словами «пока
+death do we part.' Here in	смерть не разлучит нас». Здесь, в
+Nifleheim, it's easy to use	Niflheim, легко воспользоваться
+that little loophole...	этой маленькой лазейкой...
+*whispers*	*шепчет*
+^555555It's not like you're breaking^000000	^555555Ты же не нарушаешь^000000
+^555555any promises, and it's not	^555555никаких обещаний, и
+like your wife will care if she	жене будет всё равно, если
+doesn't know... Don't you	она не узнает... Разве ты не
+want to be freed from her?^000000	хочешь от неё освободиться?^000000
+^555555any promises. Hell, your husband	^555555никаких обещаний. Чёрт, твоему мужу
+doesn't even have to know	даже не нужно
+about it... you deserve	об этом знать... ты заслуживаешь
+real happiness, right?^000000	настоящего счастья, так?^000000
+You can have a brand new love	Ты можешь обрести совсем новую любовь
+with a better person...	с лучшим человеком...
+Wouldn't that be great...?	Разве это не чудесно...?
+I can help you if you want...	Я могу помочь, если хочешь...
+I can make all of this happen!	Я могу всё это устроить!
+No thanks, I am happy.	Нет, спасибо, я счастлив.
+Yes, please do.	Да, пожалуйста.
+Hmpf~! You must still be	Хм-пф~! Ты, наверное, всё ещё
+fascinated with the silly	очарован глупой
+notion of eternal love. Well,	идеей вечной любви. Что ж,
+if you think you're happy,	если считаешь, что счастлив,
+then I'll have nothing	то мне с тобой нечего
+to do with you--!	делать--!
+Good, good...	Хорошо, хорошо...
+Now all you have to do is give	Теперь тебе лишь нужно дать
+me what I want in exchange...	мне то, чего я хочу, взамен...
+Just 2,500,000 zeny and...*cough!*	Всего 2,500,000 zeny и...*кхе!*
+^666666An eensy piece of your soul.^000000	^666666Крошечный кусочек твоей души.^000000
+After that, it's the carefree	После этого — беззаботная
+single's life. All you have to	жизнь одиночки. Тебе лишь
+do is say the word...	нужно сказать слово...
+...Give me some time to think.	...Дай мне время подумать.
+Any price will do, give me a divorce right now!	Любая цена, разведи меня немедленно!
+I understand. But if you think	Понимаю. Но если уж о чём-то
+about anything, think about	думать, то думай о
+your wife's nagging, and	ворчании жены и о том,
+how great it would be to	как здорово было бы
+finally free yourself of the	наконец сбросить эти
+old ball and chain~	старые кандалы~
+how horrible your husband is,	какой ужасный твой муж,
+and what a relief it would	и какое облегчение будет
+be to be rid of that crumbum~	избавиться от этого ничтожества~
+Excellent choice~	Отличный выбор~
+Let's get started right	Начнём
+away! This may take some	немедленно! Это может занять
+time, but it's better than	какое-то время, но это лучше, чем
+being hopelessly married	безнадёжно быть в браке
+^FF0000for the rest of your life.^000000	^FF0000до конца жизни.^000000
+Bwahhahahaha~!	Бва-ха-ха-ха-ха~!
+Now you're free~!	Теперь ты свободен~!
+Don't you feel so much	Разве не гораздо
+better now as a single?	лучше быть одиноким?
+Ah, bachelorhood...	Ах, холостяцкая жизнь...
+Hmmm...I did tell you to bring	Хм...Я же говорил принести
+2,500,000 zeny, right?	2,500,000 zeny, правда?
+No one else in this world can	Никто другой в мире не
+offer this kind of freedom...	предложит такой свободы...
+You can't put a price on	Душевному спокойствию цены не
+peace of mind, can you?	сложить, правда?
+Hmmm...your spouse isn't online...	Хм...твоего супруга нет в сети...
+[Lhimetorra]	[Лиметорра]
+I would like a tarot card reading.	Я хочу гадание на таро.
+What's a tarot card reading?	Что такое гадание на таро?
+Is that so...?	Вот как...?
+Well, if you want a monster card reading, you must first show me your faith. Otherwise, the monster spirits will grow angry and place a curse on you.	Что ж, если хочешь гадание на картах монстров, сначала покажи мне свою веру. Иначе духи монстров разгневаются и проклянут тебя.
+So, would you like a monster card reading? 	Так хочешь гадание на картах монстров? 
+I would like to think it over once more.	Я хотел бы ещё раз подумать.
+Then...	Тогда...
+Please pay your fee with all of your sincerity.	Пожалуйста, заплати от всего сердца.
+Ah...?!	А...?!
+You have angered the monster spirits!	Ты разгневал духов монстров!
+There's no need to overdo it. Just give with all your heart... *Tsk tsk*	Не нужно перестараться. Просто дай от всего сердца... *Тц-тц*
+I accept your heart and your devotion with my gratitude. Thoughts are more important than the amount when paying a fortune teller.	С благодарностью принимаю твоё сердце и преданность. Когда платишь гадалке, мысли важнее суммы.
+Then, I will begin to tell the fortune of your wish. Concentrate on yourself...	Тогда начну гадать на твоё желание. Сосредоточься на себе...
+Clear your mind... 	Очисти разум... 
+Once you have emptied your mind, think of the thing you most wish to know.	Очистив разум, подумай о том, что больше всего хочешь знать.
+ (I would like to know my love fortune.) 	 (Я хочу знать свою судьбу в любви.) 
+ (How rich will I be?) 	 (Насколько я буду богат?) 
+ (I need advice about my future.) 	 (Мне нужен совет насчёт будущего.) 
+ (Can I get a warning of any dangers awaiting?) 	 (Можно ли предупредить меня об ожидающих опасностях?) 
+ I see it... I see a sign of love... 	 Я вижу... Вижу знак любви... 
+ You are afraid to show yourself working, to your loved one.. 	 Ты боишься показать любимому человеку, как работаешь.. 
+ But that is not love. Do not be afraid to show different sides of yourself to your loved one.. 	 Но это не любовь. Не бойся показывать любимому человеку разные свои стороны.. 
+ So do not worry and move on. 	 Так что не волнуйся и двигайся дальше. 
+ Maybe you are using love as an excuse to work? The card is saying to try observing love from a different perspective. 	 Может, ты используешь любовь как оправдание, чтобы работать? Карта говорит попробовать взглянуть на любовь с другой стороны. 
+ Shoveling requires skills as well. 	 Копать лопатой тоже надо уметь. 
+ How about taking a break from love and giving yourself time to relax.. I agree with what the card is saying. 	 Как насчёт перерыва в любви и времени, чтобы расслабиться.. Я согласна с картой. 
+ Love is not meant to be so hard. 	 Любовь не должна быть такой тяжёлой. 
+ A shovel..? 	 Лопата..? 
+ Strange that this would come up about love.. bizarre.. You aren't using this shovel to take revenge on someone, are you?? 	 Странно, что это выпало на любовь.. причудливо.. Ты ведь не собираешься этой лопатой кому-то мстить?? 
+ Don't get malicious thoughts. Keep a kind heart. 	 Не держи злых мыслей. Сохраняй доброе сердце. 
+ How about taking a break from love and giving yourself time to relax.. I agree with this card. 	 Как насчёт перерыва в любви и времени, чтобы расслабиться.. Я согласна с этой картой. 
+ Its pure eyes look at a loved one but cannot recognize them, the wings flutter towards the loved one, but it helplessly stays in one place, 	 Его чистые глаза смотрят на любимого, но не узнают его, крылья трепещут к любимому, но оно беспомощно остаётся на месте, 
+ it calls its loved one, but they cannot hear.. 	 оно зовёт любимого, но тот не слышит.. 
+ What a sad fortune.. 	 Какая грустная судьба.. 
+ Indeed, it is sad love... it might be hard to overcome. 	 Правда, грустная любовь... её, может, трудно преодолеть. 
+ The passion of love like a raging wave... You can't even hide it. 	 Страсть любви, как бешеная волна... Ты даже не можешь её скрыть. 
+ With such passionate love, isn't there only one way..? 	 С такой страстной любовью разве есть лишь один путь..? 
+ Passionate love is nearby. It is a good sign. 	 Страстная любовь рядом. Это хороший знак. 
+ The teeth of dustiness are very strong. This means.. use your teeth for victory?! 	 Зубы Dustiness очень крепкие. Это значит.. используй зубы для победы?! 
+ The card is telling me, 'Fly to your loved one as if you were a butterfly and shoot at it as if you were a star.' 	 Карта говорит мне: «Порхай к любимому человеку, как бабочка, и жаль, как пчела». 
+..even though it doesn't sound like something a moth would say. 	..хоть это и не похоже на то, что сказала бы моль. 
+ The passion of love like a raging wave.. You can't even hide it. 	 Страсть любви, как бешеная волна.. Ты даже не можешь её скрыть. 
+ Perhaps the person you believe to be a butterfly is actually a moth. This fortune is awaiting a prudent judgement. 	 Может, тот, кого ты считаешь бабочкой, на самом деле моль. Эта судьба ждёт благоразумного решения. 
+ Love is indeed a subject to be dealt with prudence. Keep that in mind young one. 	 Любовь правда требует благоразумия. Помни это, юноша. 
+ The one you love will give you a kiss of death. 	 Тот, кого ты любишь, подарит тебе поцелуй смерти. 
+ The irresistable kiss.. It is up to you to decide whether to avoid it or not. 	 Неотразимый поцелуй.. Тебе решать, избегать его или нет. 
+ Charisma... is the sweetest poison. 	 Харизма... — сладчайший яд. 
+ You are looking at a wonderful person, but their eyes are fixed in darkness. 	 Ты смотришь на чудесного человека, но его глаза прикованы к тьме. 
+ How about trying to grab their attention? 	 Как насчёт того, чтобы привлечь его внимание? 
+ If so, you need to try something other than charisma. 	 Если так, нужно попробовать что-то, кроме харизмы. 
+ Your love needs fresh blood. Healthy exercises and eating habits are necessary! 	 Твоей любви нужна свежая кровь. Нужны полезные упражнения и питание! 
+ You must change your living pattern first. 	 Сначала нужно изменить образ жизни. 
+ Health is the best. 	 Здоровье превыше всего. 
+ Don't you think you are infatuated by outer appearance and gambling with love? You might have to be more careful about it this time. 	 Тебе не кажется, что ты увлечён внешностью и играешь в любовь, как в азартную игру? В этот раз, может, стоит быть осторожнее. 
+ Beauty is only skin deep. 	 Красота лишь на поверхности. 
+ Become a pirate of love! It is a simple, yet strong fortune! 	 Стань пиратом любви! Простая, но сильная судьба! 
+ No matter how romantic and beautiful love is, if it is not rightful, it is undesirable.. 	 Какой бы романтичной и прекрасной ни была любовь, если она неправедна, она нежеланна.. 
+ is what this card means. 	 вот что значит эта карта. 
+ I hope you are not disappointed by the moral of this fortune. 	 Надеюсь, тебя не разочаровала мораль этого гадания. 
+ In the rough sea called the world, only pirates, the outlaws of love, are the law. 	 В бурном море, которое зовётся миром, закон — лишь пираты, изгои любви. 
+ This card supports strong love. 	 Эта карта поддерживает сильную любовь. 
+ You must overcome it - no matter how strong the wave is. 	 Ты должен её одолеть — какой бы сильной ни была волна. 
+ It is a warning not to get involved in false love like pirated editions! 	 Это предостережение не ввязываться в фальшивую любовь, вроде пиратских копий! 
+ You may have to reconsider your love right now. 	 Тебе, может, стоит пересмотреть свою любовь прямо сейчас. 
+ Illegal copying is not love! 	 Незаконное копирование — не любовь! 
+ This is praising the type of love that is always there, yet barely has a form as if it does not exist. 	 Это хвала любви, которая всегда рядом, но почти не имеет формы, будто её и нет. 
+ Are you involved this type of love? 	 Ты в такой любви? 
+ Love's form is obscure. 	 Форма любви неясна. 
+ You must be careful. Love is quietly approaching and spreading poison. Be careful of the poison of love. 	 Будь осторожен. Любовь тихо приближается и распространяет яд. Берегись яда любви. 
+ There is no cure for this poison! 	 От этого яда нет лекарства! 
+ Aren't you already caught in love that you cannot run away from? Look around you. 	 Разве ты уже не попал в любовь, от которой не убежишь? Оглянись. 
+ You might be captured inside invisible walls. 	 Может, ты пленён невидимыми стенами. 
+ You have been blinded by love and became a prisoner! Shouldn't you escape? 	 Любовь ослепила тебя, и ты стал пленником! Разве не пора бежать? 
+ This fortune is saying that love is.. approaching wobbly and softly~ and then bam~ embracing it. 	 Эта судьба говорит, что любовь.. приближается шатко и нежно~ а потом бац~ обнимает. 
+ Very romantic. Hehe. 	 Очень романтично. Хи-хи. 
+ Romance is the best part of love~ 	 Романтика — лучшее в любви~ 
+ This card is warning you to not treat your loved one like a puppet. 	 Эта карта предостерегает не обращаться с любимым человеком, как с марионеткой. 
+ You're not doing this, are you? 	 Ты ведь так не делаешь, правда? 
+ Love is not supposed to be about controlling and restraining~ mm~ 	 Любовь не должна быть о контроле и ограничениях~ м-м~ 
+ Dolls understand a human's heart more than a human. Try treating your loved one as if they were a doll. 	 Куклы понимают человеческое сердце лучше людей. Попробуй обращаться с любимым человеком, как с куклой. 
+ Your loved one can't be worse than a doll, can they? 	 Любимый человек ведь не может быть хуже куклы, правда? 
+ If you are afraid to look into a doll's eyes, that is because there is a dark shadow covering your love. 	 Если ты боишься смотреть кукле в глаза, то потому, что твою любовь покрывает тёмная тень. 
+ Rid yourselves of that shadow. Then the doll will smile as well. 	 Избавьтесь от этой тени. Тогда и кукла улыбнётся. 
+ That is what love is. 	 Вот что такое любовь. 
+ Dolls become accustomed to the owner the more they are handled. Give your doll more attention. 	 Куклы привыкают к владельцу, чем больше с ними играют. Удели своей кукле больше внимания. 
+ The doll is craving attention. A lot of attention. 	 Кукла жаждет внимания. Много внимания. 
+ Delicate treatment and attention is the best in love. 	 Деликатность и внимание — лучшее в любви. 
+ Do you fear the snake hair of a Medusa? However, love cannot be achieved with fear. 	 Ты боишься змеиных волос Medusa? Однако страхом любви не добьёшься. 
+ You must move forward! 	 Ты должен двигаться вперёд! 
+ Love must be pushed forward! 	 Любовь нужно толкать вперёд! 
+ Warriors that hastily attacked the Medusa all failed, but the one hero that used a mirror succeeded. 	 Воины, которые поспешно атаковали Medusa, все потерпели поражение, но один герой, воспользовавшийся зеркалом, победил. 
+ You cannot succeed in love with brute force. You must use wisdom. 	 Грубой силой в любви не добьёшься успеха. Нужна мудрость. 
+ Do you understand what I mean young one? 	 Понимаешь, о чём я, юноша? 
+ Must you love the one that has hair of snakes? Reconsider this love and think about it earnestly. 	 Неужели ты должен любить ту, у которой змеиные волосы? Пересмотри эту любовь и серьёзно подумай. 
+ What do you think? Isn't this a great opportunity to ponder about the relationship. 	 Что скажешь? Разве не отличный повод поразмыслить об отношениях. 
+ It is a hint saying that a strong hairstyle is the key to turning over the situation. Change your hairstyle! 	 Это подсказка, что сильная причёска — ключ к перелому ситуации. Смени причёску! 
+ Fashion is in the hands of those who are ahead! 	 Мода в руках тех, кто впереди! 
+ Love must have two things: great strength and the will to live. Have you thought about whether or not you can overcome this with your current self? 	 В любви должны быть две вещи: великая сила и воля к жизни. Ты думал, сможешь ли преодолеть это таким, какой ты сейчас? 
+ Know love and know thyself! 	 Познай любовь и познай себя! 
+ A scythe may seem burdensome but a strong Baphomet can freely use it. 	 Коса может казаться обременительной, но сильный Baphomet свободно ею орудует. 
+ It is the same concept. If you are ready, any type of love is possible. There is no such thing as impossible. 	 Здесь то же самое. Если ты готов, возможна любая любовь. Невозможного не бывает. 
+ Love requires preparation as well! 	 Любовь тоже требует подготовки! 
+ There are those who are born, destined to run into this wall, an obstacle. Your love seems to have reached that wall.. It must be hard. 	 Есть те, кому суждено наткнуться на эту стену, препятствие. Твоя любовь, похоже, дошла до той стены.. Наверное, тяжело. 
+ What a pity. 	 Какая жалость. 
+ This Baphomet looks as if it is having a hard time. The person must be exhausted even if it may not seem so. 	 Этот Baphomet будто переживает тяжёлые времена. Человек, наверное, измотан, хоть так и не кажется. 
+ Approach then with affection. 	 Тогда подходи с нежностью. 
+ Can't you hear the cry of the card? It is suffering. Love is like that.. 	 Разве ты не слышишь плача карты? Она страдает. Любовь такая.. 
+ So don't be upset about it! 	 Так что не расстраивайся из-за этого! 
+ Your love right now is so bored that it is yawning. How about trying something fresh and new? 	 Твоей любви сейчас так скучно, что она зевает. Как насчёт чего-то свежего и нового? 
+ Try changing your dating style. 	 Попробуй сменить стиль свиданий. 
+ Deep sleep brings happiness and dreams. I think what you need right now is sleep. 	 Глубокий сон приносит счастье и мечты. Думаю, тебе сейчас нужен сон. 
+ Get some sleep. 	 Поспи. 
+ I feel some sort of emptiness.. Maybe there is a gap in your love? 	 Я чувствую какую-то пустоту.. Может, в твоей любви есть пробел? 
+ Take a close look. 	 Присмотрись внимательно. 
+ Even a traditional beauty can seem cold to others. Try looking at your loved one from a different point of view. 	 Даже традиционная красавица может казаться другим холодной. Попробуй взглянуть на любимого человека с другой стороны. 
+ Look at love from a different perspective. You never know when you'll be able to discover something. 	 Взгляни на любовь с другой стороны. Никогда не знаешь, когда что-то откроешь. 
+ They may seem dreary and ominous but their attire is spotless. They show devotion to the other. 	 Они могут казаться мрачными и зловещими, но их одеяние безупречно. Они преданы другим. 
+ Even though you are not satisfied with your love right now, take a look at their attire. 	 Даже если сейчас ты недоволен своей любовью, взгляни на их одеяние. 
+ If it is carefully worn, their heart for you can be seen in it as well.. 	 Если его носят бережно, в нём видно и сердце к тебе.. 
+ There is a person you must not deal with thoughtlessly nearby. Don't say or do anything carelessly. You must be careful when dealing with this person. 	 Рядом есть человек, с которым нельзя обращаться бездумно. Не говори и не делай ничего опрометчиво. С этим человеком нужно быть осторожным. 
+ Bear that in mind. 	 Помни об этом. 
+ Even if the wind blows and the trail of her clothes flutter, her posture never changes. Loving a person with that type of heart will bring goodwill and happiness. 	 Даже когда дует ветер и полы её одеяния трепещут, её осанка никогда не меняется. Любить человека с таким сердцем — принесёт добро и счастье. 
+ Keep a righteous heart and mind. 	 Сохраняй праведные сердце и разум. 
+ That lightens and attacks with a pickaxe! You must aggressively move forward. What do you think? Your fortune is a good one. 	 Тот, что светит и атакует киркой! Нужно решительно двигаться вперёд. Что скажешь? Твоя судьба хорошая. 
+ Is your heart ready young one? 	 Твоё сердце готово, юноша? 
+ The card only shows gaunt bones, but notice how it has all the necessary tools?	На карте лишь тощие кости, но заметил, что у него есть все нужные орудия?
+ Even though your love right now may seem as if there is nothing to it, it has everything you need. 	 Хоть твоя любовь сейчас кажется пустой, в ней есть всё, что нужно. 
+ Don't get too greedy about things. 	 Не будь слишком жадным. 
+ It has a lantern on its back and even in its hand.. it believes one light is insufficient. 	 У него фонарь на спине и даже в руке.. он считает, что одного света мало. 
+ If you are only shining one type of light to your loved one, shining another might help. 	 Если ты светишь любимому человеку лишь одним светом, может помочь и другой. 
+ They might be feeling that one is not enough. 	 Может, ему кажется, что одного мало. 
+ You know the smile of Mona Lisa.. Perhaps the person you are looking at has the same expression? 	 Ты знаешь улыбку Моны Лизы.. Может, у человека, на которого ты смотришь, такое же выражение? 
+ Don't try to gaze straight them. Make an effort to approach them. 	 Не пытайся смотреть ему прямо в глаза. Постарайся приблизиться. 
+ A knight on a horse is a fantasy in every person's heart. Make it so that this fantasy becomes real. 	 Рыцарь на коне — мечта каждого сердца. Сделай так, чтобы эта мечта стала реальностью. 
+ Then there will surely be progress. 	 Тогда непременно будет прогресс. 
+ Is that soldier waiting to attack? I can feel great tension between the horse and knight. 	 Тот солдат ждёт, чтобы напасть? Я чувствую большое напряжение между конём и рыцарем. 
+ Don't run forward carelessly. Raise your sword and wait for your chance. 	 Не беги вперёд опрометчиво. Подними меч и жди шанса. 
+ This means now is a time to wait. How about it, would you like to wait a while? 	 Это значит, что сейчас время ждать. Как насчёт того, чтобы немного подождать? 
+ He is falling asleep awaiting a battle. Is it because he is laid back, or simply pathetic? Depends on the situation I suppose. 	 Он засыпает в ожидании битвы. Потому что он невозмутим или просто жалок? Наверное, зависит от ситуации. 
+ But youve got to give him credit for his boldness. 	 Но отдай ему должное за смелость. 
+ How about becoming a brave warrior in the battle of love? 	 Как насчёт того, чтобы стать отважным воином в битве любви? 
+ Very favorable. It's to a point that I can feel strong energy from the card. I will give some of this energy to you. 	 Очень благоприятно. Аж чувствую сильную энергию от карты. Дам тебе немного этой энергии. 
+ Devote that energy to love..! 	 Отдай эту энергию любви..! 
+ What does the god of death have to say about love? It is something ominous for sure. 	 Что бог смерти может сказать о любви? Что-то зловещее, наверняка. 
+ I think it is trying to give a warning. Be careful. 	 Думаю, он пытается предостеречь. Будь осторожен. 
+ Hmm. How about giving a cute puppy as a gift? One with a round nose. Then they will surely be happy. 	 Хм. Как насчёт того, чтобы подарить милого щеночка? С круглым носиком. Тогда он непременно обрадуется. 
+ But can't help it if they don't like puppies. 	 Но ничего не поделаешь, если он не любит щенков. 
+ I can tell what it was doing from the way it is crying while holding an axe with blood. It is deeply wounded by love. 	 По тому, как оно плачет, держа окровавленный топор, видно, что оно делало. Оно глубоко ранено любовью. 
+ If that wound isn't cured soon, it will become as Anubis wanted. 	 Если эта рана скоро не заживёт, всё будет так, как хотел Anubis. 
+ The pattern of the clothes symbolizes a warning. It is saying to be careful of love. 	 Узор одежды символизирует предостережение. Он говорит быть осторожным с любовью. 
+Be cautious. 	Будь осмотрителен. 
+ He is a warning you not to drool over someone else. 	 Он предостерегает не пускать слюни на кого-то другого. 
+ Thats bad! You will be punished! 	 Это плохо! Тебя накажут! 
+ Who is he so fiercly gazing at with those grand muscles? He is looking at someone else for sure. 	 На кого он так свирепо смотрит со своими огромными мышцами? Определённо, на кого-то другого. 
+ Don't get sidetracked and look elsewhere! You will be cursed! 	 Не отвлекайся и не смотри в сторону! Тебя проклянут! 
+ Strengthen your body and observe the target. That is the step to success. 	 Укрепи тело и наблюдай за целью. Это шаг к успеху. 
+ If you want love as well, why don't you take the card's advice and prepare yourself first? 	 Если тоже хочешь любви, почему бы не послушать совета карты и сначала не подготовиться? 
+ His navel is very pretty. You have to meet someone with that type of navel to be happy. 	 У него очень красивый пупок. Чтобы быть счастливым, тебе нужно встретить кого-то с таким пупком. 
+ Ok? Keep that in mind~ 	 Хорошо? Помни это~ 
+ You'll get hurt if you mess around. This card is giving you a piece of advice. 	 Если будешь баловаться, пострадаешь. Эта карта даёт тебе совет. 
+ You did something wrong to your loved one, didn't you? Make an effort to make up for it~! 	 Ты провинился перед любимым человеком, да? Постарайся загладить вину~! 
+ From the way he is massaging its back because of a shoulder cramp, maybe your love is seeking someone to massage them. Love starts from little thoughts.	 По тому, как он разминает спину из-за судороги в плече, может, твоя любовь ищет, кто бы ей сделал массаж. Любовь начинается с маленьких мыслей.
+ Next time you meet them, give them a massage. Start with the little things. 	 В следующий раз, когда встретитесь, сделай массаж. Начни с мелочей. 
+ His expression is in awe. When encountering an absurd incident, his face and expression becomes peculiarly distorted. 	 Его выражение — благоговейное. Когда случается что-то нелепое, его лицо странно перекашивается. 
+ I think the one you are looking towards has that type of expression. 	 Думаю, у того, на кого ты смотришь, такое же выражение. 
+ Did you do something absurd to that person? Are you sure? Think about it~ 	 Ты сделал тому человеку что-то нелепое? Уверен? Подумай~ 
+ If the lover does something wrong he pokes them with a needle. How scary.. 	 Если любимый человек провинится, он колет его иглой. Как страшно.. 
+ A person's heart is like this card. If you flip it over nobody can tell what is behind it. Try turning the person's card over. 	 Сердце человека — как эта карта. Если её перевернуть, никто не знает, что на обороте. Попробуй перевернуть карту этого человека. 
+ You must approach their true heart. Understand? 	 Ты должен добраться до его настоящего сердца. Понимаешь? 
+ Jokers are sly, but that is just because it is their habit. 	 Joker хитрые, но это просто их привычка. 
+ The reason the person may seem capricious or cunning is partially because they are born like that. 	 Человек может казаться капризным или хитрым отчасти потому, что таким родился. 
+ Will you be able to approach them regardless? To do so, you must prepare you heart.. mm.. 	 Сможешь ли ты всё равно к нему приблизиться? Для этого нужно подготовить сердце.. м-м.. 
+ The joker can't use any of his strength because he is tied to a card. Perhaps the person is caught in something and can't show their true merit? 	 Joker не может использовать никакой силы, потому что привязан к карте. Может, человек в чём-то запутался и не может показать свою истинную ценность? 
+ If you love them, free them from the chains tying them down.. That is consideration.. and love 	 Если любишь, освободи его от цепей, которые держат.. Это забота.. и любовь 
+ Dont get fooled by tricks. They are a person, too. They know how to lie once in a while. Search for the trick calmly and carefully. 	 Не дай обмануть себя трюками. Он тоже человек. Иногда умеет солгать. Ищи трюк спокойно и внимательно. 
+ And then search for a different route. That is the wise decision. 	 А потом ищи другой путь. Это мудрое решение. 
+ It is saying that daring action is necessary, such as that of the Hode that strikes up from the sand. 	 Она говорит, что нужно смелое действие, как у Hode, выпрыгивающего из песка. 
+ Maybe you are discouraged a little too much right now. Be brave and daring young one. 	 Может, ты сейчас слишком упал духом. Будь храбрым и смелым, юноша. 
+ Seeing that the Hode spits out sand to those who bother them, you must have done something to bother the person somehow. 	 Раз Hode плюётся песком в тех, кто ему мешает, ты, наверное, как-то потревожил этого человека. 
+ Maybe you are being troublesome? Make an effort to relax a little more. 	 Может, ты надоедаешь? Постарайся немного расслабиться. 
+ The Hode has a very strong will to live. It is to survive in the forest. It is suggesting dating with that kind of will.	 У Hode очень сильная воля к жизни. Чтобы выжить в лесу. Карта советует встречаться с такой волей.
+ Hmm, try love with more spirit. You will get good results. 	 Хм, попробуй любить с большим пылом. Будут хорошие результаты. 
+ Ah.. there is a noble person up north. North it is. This direction will never change. 	 А.. на севере есть благородный человек. На севере. Это направление никогда не изменится. 
+ Trust me and go for it. 	 Доверься мне и действуй. 
+ A walking bull is rare. The person you are looking towards is that rare. Don't let go of them. You may never see them again.. 	 Бык, который ходит, — редкость. Человек, на которого ты смотришь, так же редок. Не отпускай его. Может, больше никогда не увидишь.. 
+ The card is saying this. 	 Вот что говорит карта. 
+ Can you see the strong muscles that even arrows cannot pierce? The person is like that, too. 	 Видишь крепкие мышцы, которые не пробьют даже стрелы? Человек такой же. 
+ To attack with love.. you will need a stronger attack.. Mmm.. 	 Чтобы атаковать любовью.. нужна более сильная атака.. М-м.. 
+ The scariest thing is not the hammer nor horn. It is the massive legs that support its heavy weight. Nobody can survive a hit by those legs. The person is also probably hiding the most dangerous part. 	 Самое страшное — не молот и не рог. Это массивные ноги, держащие его тяжёлый вес. Удара тех ног никто не переживёт. Человек тоже, наверное, скрывает самое опасное. 
+ You must love but be careful at the same time. You never know when you will be hit by the hind legs. 	 Ты должен любить, но одновременно быть осторожным. Никогда не знаешь, когда тебя ударят задние ноги. 
+ No matter how fearful the bull may be, if it has a nose ring, it has already been tamed by humans. No matter how astonishing that person may be, taming is your responsibility. 	 Каким бы страшным ни был бык, если у него кольцо в носу, его уже приручили люди. Каким бы поразительным ни был тот человек, приручение — твоя ответственность. 
+ Approach them with more sincerity and consideration. 	 Подходи к нему с большей искренностью и заботой. 
+ You seeked advice about love. 	 Ты искал совета насчёт любви. 
+ Even if you may not pleased with it, consider it calmly and make an effort to find true happiness. 	 Даже если он тебе не по душе, обдумай его спокойно и постарайся найти настоящее счастье. 
+ Then... 	 Тогда... 
+ Ooh... something about your fortune is starting to show... 	 О-о... что-то в твоей судьбе начинает проявляться... 
+ You must work hard to become wealthy. Don't think of other things.. Focus on and put effort into achieving your goals. 	 Чтобы разбогатеть, нужно усердно работать. Не думай о другом.. Сосредоточься и прилагай усилия к своим целям.
+for now.	на какое-то время.
+ Then good luck and try your best. 	 Тогда удачи и старайся. 
+ Something very rare may come your way. A gold mine has been the dream of many since ancient times. You have a gold mine right in front of you. 	 К тебе может прийти что-то очень редкое. Золотая жила — мечта многих с древних времён. Золотая жила прямо перед тобой. 
+ All in all, a big fortune is right in front of your eyes. Ill be looking forward to it. 	 В общем, большое состояние прямо перед твоими глазами. Буду ждать этого. 
+ In the stomach pocket, there must be a secret treasure. There may be something in your pocket as well. 	 В кармане на животе, наверное, тайное сокровище. Может, и в твоём кармане что-то есть. 
+ Are you hiding things from other people? You should get rid of them. They may bring bad luck. 	 Ты что-то скрываешь от других? Лучше от этого избавиться. Оно может принести несчастье. 
+ The card says that you should not be too greedy, for that may cause you to dig your own grave. 	 Карта говорит не быть слишком жадным, ведь так можно вырыть себе могилу. 
+ You may not feel good about it, but you should accept the cards advice..! 	 Может, тебе это и не по душе, но прими совет карты..! 
+ Did you know that a moth's wings has infinite amounts of powder on it? A moth symbolizes wealth in the sense that it can gather wealth just as the powder on its wings. 	 Ты знал, что на крыльях моли бесконечно много пыльцы? Моль символизирует богатство в том смысле, что может собирать состояние, как пыльцу на крыльях. 
+ Young one, you will gather much wealth. 	 Юноша, ты соберёшь много богатства. 
+ You must work hard to become wealthy. Don't think of other things. Simply focusing on your goals putting effort into it will help. 	 Чтобы разбогатеть, нужно усердно работать. Не думай о другом. Просто сосредоточься на целях и прилагай усилия. 
+ Good luck and try your best. 	 Удачи и старайся. 
+ There is a common saying that when a moth flaps its wings, wealth will fly away as well. It's not a very good sign. 	 Есть поговорка, что когда моль машет крыльями, богатство тоже улетает. Не очень хороший знак. 
+ Be careful not to lose your assets. Take good care of your wallet. 	 Остерегайся потерять состояние. Береги кошелёк. 
+ Dustiness teeth are very strong. This means.. 	 Зубы Dustiness очень крепкие. Это значит.. 
+ Your tooth will become a gold tooth?! 	 Твой зуб станет золотым?! 
+ When a dustiness flies around, a big expense comes up. You may need to spend some money soon. 	 Когда летает Dustiness, появляются большие расходы. Тебе, может, скоро придётся потратиться. 
+ You might want to set up a budget to prepare for this expense. 	 Может, стоит составить бюджет, чтобы подготовиться к этим расходам. 
+ Dracula brings in money. Maybe it is the moral influence from when it was a count. It is expensive to be a vampire, but I've never seen a poor one before. 	 Dracula приносит деньги. Может, это влияние тех времён, когда он был графом. Быть вампиром дорого, но бедного вампира я ещё не видела. 
+ You don't need to worry about money. 	 Тебе не нужно волноваться о деньгах. 
+ To Dracula, money is not important. Blood is more valuable. To you, money must not be that important. You don't need to be concerned about money. 	 Для Dracula деньги не важны. Кровь ценнее. Для тебя деньги тоже не должны быть так важны. Не нужно о них беспокоиться. 
+ How about it? Try being a little more casual about money. 	 Ну как? Попробуй относиться к деньгам немного проще. 
+ Dracula mocks human's money. To him it is worthless. 	 Dracula насмехается над человеческими деньгами. Для него они ничего не стоят. 
+ You should not be so concerned about money and assets, too. 	 Тебе тоже не стоит так беспокоиться о деньгах и состоянии. 
+ No matter what, stealing is wrong! Even if a Drake blesses you in the name of pirates! Stealing is forbidden! 	 Как бы то ни было, воровать плохо! Даже если Drake благословит тебя во имя пиратов! Воровать запрещено! 
+ Noooooooo stealing! 	 Ни-и-и-и-и-какого воровства! 
+ You will gather good fortune in a secretive and peculiar way.. Although, there seems to be shadows over some parts of your life. 	 Ты обретёшь удачу тайным и странным путём.. Хотя над некоторыми сторонами твоей жизни, похоже, тени. 
+ It's an uneasy fortune. Are you ready? 	 Тревожная судьба. Ты готов? 
+ The reason pirates indulge in others assets in the vast rough ocean, is because it is the only way to let the people of the land know of their existence. 	 Пираты присваивают чужое в бескрайнем бурном океане, потому что лишь так могут дать людям суши знать о своём существовании. 
+ But those who live on land do not need to do so. Don't look over other people's belongings. It is the advice of a pirate. 	 Но тем, кто живёт на суше, это не нужно. Не засматривайся на чужое добро. Это совет пирата. 
+ Marina prefers clean funds. It hates suspicious money. Your possessions should be clean as well. 	 Marina любит чистые деньги. Она ненавидит подозрительные деньги. Твоё имущество тоже должно быть чистым. 
+ Why? The Marina might get rid of it all. 	 Почему? Marina может всё это уничтожить. 
+ The Marina gathers money quietly, little by little, and freely roaming at the same time. That's the real way to make money. The Marina is suggesting this method to you. 	 Marina собирает деньги тихо, понемногу, и при этом свободно бродит. Это настоящий способ зарабатывать. Marina советует тебе этот способ. 
+ You should take a shot at it. You've got nothing to lose. 	 Попробуй. Ты ничего не теряешь. 
+ The Marina is not interested in money. The card suggests that you will resemble these traits as well. You will enjoy life apart from money. 	 Marina не интересуется деньгами. Карта говорит, что и ты будешь таким. Ты будешь радоваться жизни, отдельно от денег. 
+ That's the fortune from a Marina card. 	 Вот судьба с карты Marina. 
+ You will gather money swiftly and quietly, then boom~ blow it all at once. 	 Ты быстро и тихо соберёшь деньги, а потом бах~ растратишь всё разом. 
+ Very witty, hoho. 	 Очень остроумно, хо-хо. 
+ The Marionette treasures art over wealth. Bear that in mind. Honor over assets. 	 Marionette ценит искусство выше богатства. Помни. Честь выше состояния. 
+ What an important lesson.. Mmm... 	 Какой важный урок.. М-м-м... 
+ The Marionette likes shiny money. Not dull money, but the shiny kind. 	 Marionette любит блестящие деньги. Не тусклые, а блестящие. 
+ Anyways, search for that type of money. 	 Как бы то ни было, ищи именно такие деньги. 
+ The Marionette requires lots of money. Its expenditures are enormous. You must have many expenditures ahead of you. 	 Marionette требует много денег. Её расходы огромны. Тебя, наверное, ждёт много расходов. 
+ A gloomy fortune. How about being cautious? 	 Мрачная судьба. Как насчёт осторожности? 
+ The Marionette uses a lot of money. There is someone around you that is like that, too. 	 Marionette тратит много денег. Рядом с тобой тоже есть такой. 
+ There is a person like that for sure. You should watch out. 	 Такой есть наверняка. Остерегайся. 
+ The hair of the Medusa symbolizes the amount of wealth. Seems as if something good will happen to you, young one. 	 Волосы Medusa символизируют количество богатства. Похоже, с тобой случится что-то хорошее, юноша. 
+ You can look forward to it. 	 Можешь этого ждать. 
+ The hair of the Medusa are all snakes. Snakes symbolize greed and slyness. When gathering things, it seems as if a cunning force will join you. It's not exactly a bright sign.. 	 Волосы Medusa — одни змеи. Змеи символизируют жадность и хитрость. Похоже, когда будешь что-то собирать, к тебе присоединится хитрая сила. Не очень светлый знак.. 
+ But you surely will get money. Hmm.. 	 Но деньги ты точно получишь. Хм.. 
+ The Medusa is strongly recommending saving. This card is telling you to save. It says to put many savings accounts in your hair and make yourself resemble its head shape. 	 Medusa настойчиво советует копить. Карта говорит тебе копить. Она говорит завести много сберегательных счетов в волосах и стать похожим формой головы на неё. 
+ That is what it believes to be wealth. Oooh! 	 Вот что она считает богатством. О-о-о! 
+ The Medusa does not enjoy playing with money. If you are attempting to use money other than the way it should be used, you should stop. Why? 	 Medusa не любит играть с деньгами. Если пытаешься использовать деньги не так, как следует, остановись. Почему? 
+ Because there can be a curse of the Medusa. 	 Потому что может пасть проклятие Medusa. 
+ The great strength of the Baphomet brings in fortune. It seems as if you will be able to gather much wealth with the aid of the Baphomet's force! 	 Великая сила Baphomet приносит богатство. Похоже, с помощью силы Baphomet ты сможешь собрать много богатства! 
+ It's a good sign! Congratulations! 	 Хороший знак! Поздравляю! 
+ The scythe of the Baphomet means a strong tool to gather wealth. If you have a strong tool like his, it should be easy to gather wealth. 	 Коса Baphomet означает сильное орудие для сбора богатства. Если у тебя есть такое сильное орудие, как у него, собирать богатство легко. 
+ What the Baphomet is trying to say is, find a mean that can help you like his tool. 	 Baphomet хочет сказать: найди средство, которое поможет тебе, как его орудие. 
+ How about getting involved in raising cattle? It seems like you can gather much wealth through it. 	 Как насчёт скотоводства? Похоже, ты сможешь собрать на нём много богатства. 
+ The Baphomet would like a tribute. He is saying that if you do, he will return great benefits. 	 Baphomet хочет дани. Он говорит, что если дашь её, он щедро отблагодарит. 
+ So try offering a part of your assets to the Baphomet. 	 Так что попробуй пожертвовать часть богатства Baphomet. 
+ The Sandman cries with sadness when money comes up. It is sad because money does not possess love or affection. 	 Sandman плачет от грусти, когда речь заходит о деньгах. Ему грустно, потому что в деньгах нет любви и привязанности. 
+ I wonder if the meaning of money will slowly disappear from your life as well. 	 Интересно, исчезнет ли постепенно смысл денег и из твоей жизни. 
+ The Sandman is screaming because it saw too much money. It saw the money in the hands of your future. I wonder what all that money is? 	 Sandman кричит, потому что увидел слишком много денег. Он увидел деньги в руках твоего будущего. Интересно, что это за деньги? 
+ I wonder.. Aren't you curious? 	 Интересно.. Тебе не интересно? 
+ The Sandman's body is empty inside. Your wallet seems to be emtpy, too. You should save up some money. 	 Тело Sandman пустое внутри. Твой кошелёк, похоже, тоже пуст. Стоит накопить немного денег. 
+ The Sandman likes to save, too. Even a monster likes to save, but when a human doesn't... 	 Sandman тоже любит копить. Даже монстр любит копить, а когда человек нет... 
+ Money is like sand. Even if you save it, once the wind blows, it disappears. This card shows the emptiness of money. 	 Деньги — как песок. Даже если накопишь, как только подует ветер — исчезнут. Эта карта показывает тщетность денег. 
+ Indeed, money is futile. 	 Правда, деньги тщетны. 
+ Sohee is wearing a fine article. To wear something like that, you would need plenty of money. Do you know what the secret is? Sohee saved very much when she was once alive. 	 Sohee одета в изысканный наряд. Чтобы такое носить, нужно много денег. Знаешь секрет? Sohee много копила, когда ещё была жива. 
+ So you should start saving, too. 	 Так что и ты начинай копить. 
+ Sohee hates misers. She believes she has become like that because of a miser. Don't be stingy in front of Sohee! 	 Sohee ненавидит скряг. Она считает, что стала такой из-за скряги. Не скупись перед Sohee! 
+ That type of stinginess will spite other people. Use money when it is necessary. 	 Такая скупость раздражает других. Трать деньги, когда нужно. 
+ Sohee dislikes the wealthy. They try to gather money, but never use it for others. If you don't want to be cursed by Sohee, you need to learn how to be generous with money. 	 Sohee не любит богачей. Они пытаются собирать деньги, но никогда не тратят на других. Если не хочешь, чтобы Sohee тебя прокляла, научись быть щедрым. 
+ So if you have malicious desires, forget them. An ill heart easily gathers misfortune. 	 Так что если у тебя есть злые желания, забудь их. Злое сердце легко собирает несчастья. 
+ Sohee likes foreign money. They are cute and pretty. If you have foreign currency, Sohee will love you. 	 Sohee любит иностранные деньги. Они милые и красивые. Если у тебя есть иностранная валюта, Sohee тебя полюбит. 
+ Keep an eye out for foreign currency. It will bring you luck. 	 Ищи иностранную валюту. Она принесёт тебе удачу. 
+ Those who work hard will gather great fortune. The Skeleton says diligent work will help greatly in gathering wealth. 	 Кто усердно работает, тот соберёт большое богатство. Skeleton говорит, что усердный труд очень поможет собирать богатство. 
+ Hmm~ a ghost is saying strange things. 	 Хм~ призрак говорит странные вещи. 
+ Its youth is gone after a lifetime of chasing after gold. It became a monster with only bones left. No matter how much you like money and your work, look after your life as well. 	 Его молодость прошла в погоне за золотом. Он стал монстром, от которого остались одни кости. Как бы ты ни любил деньги и работу, заботься и о жизни. 
+ There is much more to life than wealth. 	 В жизни есть гораздо больше, чем богатство. 
+ To become rich, you must work hard as if you became a skeleton. The Skeleton is saying to work hard until you become a skeleton. 	 Чтобы разбогатеть, нужно работать так, будто стал скелетом. Skeleton говорит работать, пока не станешь скелетом. 
+ Then not only the Skeleton, but many people will repay you greatly. 	 Тогда не только Skeleton, но и многие люди щедро тебя отблагодарят. 
+ The Skeleton says that you can make money by going north. Go north. 	 Skeleton говорит, что заработать можно, пойдя на север. Иди на север. 
+ There must be great fortune in that direction. 	 В том направлении, наверное, большая удача. 
+ A knight is a job that requires a lot of money. A hint of a big expense. You might want to tighten your belt. 	 Рыцарь — профессия, которая требует много денег. Намёк на большие расходы. Может, стоит затянуть пояс. 
+ That is, if you don't want go to bankrupt. 	 То есть если не хочешь обанкротиться. 
+ Knights do not fight for money. If they did, they would be a mercenary. A knight reaches for something higher. What the knight wants to tell you is the way to live. 	 Рыцари не сражаются за деньги. Иначе они были бы наёмниками. Рыцарь стремится к чему-то высшему. Рыцарь хочет рассказать тебе, как жить. 
+ Set a goal higher than money and wealth. Do you understand, young one? 	 Поставь цель выше денег и богатства. Понимаешь, юноша? 
+ A knight values honor more than fortune. They consider discussing wealth itself dirty not worthy. How would you be able to ask such a knight a fortune about wealth? 	 Рыцарь ценит честь выше богатства. Они считают сам разговор о богатстве грязным и недостойным. Как можно спрашивать у такого рыцаря судьбу о богатстве? 
+ The knight says that a new road of life will open once you look away from fortune. 	 Рыцарь говорит, что новая дорога жизни откроется, как только ты отвернёшься от богатства. 
+ You need to think of an ideal more noble than money. The fortune the knight suggests is this: Knights never speak of ways to make money. 	 Тебе нужно думать об идеале благороднее денег. Судьба, которую советует рыцарь: рыцари никогда не говорят о том, как заработать. 
+ Compared to life, they believe money is foolish. The knight would like to understand these ideas of life. 	 По сравнению с жизнью деньги для них — глупость. Рыцарь хотел бы, чтобы ты понял эти мысли о жизни. 
+ Working hard is the only way to gather wealth; don't get sidetracked and put effort into working will help your fortune. 	 Усердный труд — единственный способ собрать богатство; не отвлекайся, и усилия в работе помогут твоей судьбе. 
+ So do your best. 	 Так что старайся. 
+ What does the god of death have to say about wealth? It is surely a bad omen. It is trying to warn something. 	 Что бог смерти может сказать о богатстве? Наверняка дурной знак. Он пытается о чём-то предостеречь. 
+ Be careful. It is the word of the god of death. 	 Будь осторожен. Это слово бога смерти. 
+ The Anubis is very interested in the sacrifices offered. The offerings he likes are youth and effort. 	 Anubis очень интересуется жертвами. Он любит такие дары, как молодость и усилия. 
+ If you offer these two things, the Anubis says he will bring you wealth. 	 Anubis говорит, что если пожертвуешь эти две вещи, он принесёт тебе богатство. 
+ The Anubis is giving a warning of the west. There is a being there that can break away your wealth. 	 Anubis предостерегает насчёт запада. Там есть существо, которое может разрушить твоё богатство. 
+ If you want to protect your assets, beware of the west. 	 Если хочешь сберечь богатство, остерегайся запада. 
+ The Anubis hates those who try to gather money for his death. He believes it's a waste of money. Don't make the mistake of gathering money for death. 	 Anubis ненавидит тех, кто собирает деньги на собственную смерть. Он считает это расточительством. Не ошибайся, собирая деньги на смерть. 
+ This is the true advice of a Anubis. 	 Это искренний совет Anubis. 
+ The Orc Lord possesses much wealth. Its because of greed. Greed is essential in collecting money. The desire and greediness to make money is not something to be ashamed about. Be diligent and go make money. 	 Orc Lord обладает большим богатством. Всё из-за жадности. Жадность необходима, чтобы собирать деньги. Стремление и жажда заработать — не то, чего нужно стыдиться. Будь усерден и зарабатывай. 
+ But, too much greed is forbidden. 	 Но чрезмерная жадность запрещена. 
+ The Orc Lord starts drooling about anything involving money. He targets anybody with money. 	 Orc Lord пускает слюни на всё, что касается денег. Он охотится на любого с деньгами. 
+ Therefore, don't speak of money to the Orc Lord. 	 Так что не говори с Orc Lord о деньгах. 
+ Same goes for humans. Be wary of those who are avaricious like the Orc Lord. 	 С людьми то же самое. Остерегайся тех, кто жаден, как Orc Lord. 
+ There should be great wealth awaiting in the direction the Orc Lord's horn is pointing. The card is directing towards.. 	 В направлении, куда указывает рог Orc Lord, наверное, ждёт большое богатство. Карта указывает на.. 
+ The northwest? Would you like to try your luck in that direction? 	 Северо-запад? Хочешь попытать счастья в том направлении? 
+ The Orc Lord likes gold. Of all the treasures, gold is the best. Closely watch gold. 	 Orc Lord любит золото. Из всех сокровищ золото — лучшее. Внимательно следи за золотом. 
+ Gold is rather peculiar compared to other assets. 	 Золото довольно особенное по сравнению с другим богатством. 
+ Jack makes money through jokes. Others' happiness is the key to his wealth. 	 Jack зарабатывает шутками. Счастье других — ключ к его богатству. 
+ Why dont you learn how to make others happy? It should be of great help. 	 Почему бы тебе не научиться делать других счастливыми? Это очень поможет. 
+ Jack likes fun money. He detests sad and burdensome money. 	 Jack любит весёлые деньги. Он терпеть не может грустных и обременительных денег. 
+ He always says this. Light-hearted and easy money isn't dangerous even if it piles up. 	 Он всегда говорит: лёгкие и весёлые деньги не опасны, даже если их наберётся куча. 
+ As Jack's advice says, stay closer to light money. It is safer and better. 	 Как советует Jack, держись ближе к лёгким деньгам. Так безопаснее и лучше. 
+ Jack thinks of money as a foolish item. But somehow he makes that kind of money. 	 Jack считает деньги глупостью. Но почему-то зарабатывает именно такие деньги. 
+ That's why those who are controlled by fools consider the other a fool, too. 	 Поэтому те, кем управляют глупости, тоже считают других дураками. 
+ If you don't want to be considered a fool by Jack, don't be controlled by money. 	 Если не хочешь, чтобы Jack считал тебя дураком, не дай деньгам управлять тобой. 
+ Or else, Jack will attack. 	 Иначе Jack нападёт. 
+ Jack is asking for money. Don't be stingy about paying those who bring entertainment and fun. 	 Jack просит денег. Не скупись платить тем, кто приносит развлечения и веселье. 
+ Then, Jack will reward you in return. 	 Тогда Jack отблагодарит тебя. 
+ Do you know what a joker's specialty is? It is tricking others and making money. Be wary of the joker. 	 Знаешь, в чём специальность Joker? Обманывать других и зарабатывать. Остерегайся Joker. 
+ Jokers do not exist in one form. They will aim for your money in several different ways. 	 Joker не имеют одного облика. Они будут охотиться на твои деньги разными способами. 
+ The Joker says if you let him borrow money, he will repay you with more. You're going to refuse, right? But the Joker's temptation does not end after one try. 	 Joker говорит, что если одолжишь ему денег, он вернёт больше. Ты ведь откажешься, правда? Но искушение Joker не заканчивается одной попыткой. 
+ He will linger around you as a neighbor, or a rare item and ask for money. 	 Он будет крутиться вокруг тебя как сосед или как редкий предмет и просить денег. 
+ Act wisely! You'll be in trouble if you are tricked easily! 	 Веди себя мудро! Если тебя легко обмануть, будут проблемы! 
+ Even if a joker asks for change, never give any to him. He will ask for change, then end up ask for a big sum of money. 	 Даже если Joker попросит мелочи, никогда не давай. Он попросит мелочи, а закончит большой суммой. 
+ Jokers are like that. They have the ability to turn a small mistake into a big calamity. 	 Такие они, Joker. Они умеют превратить мелкую ошибку в большое бедствие. 
+ That's why you should be more careful about it. 	 Поэтому с ними нужно быть осторожнее. 
+ There is only one reason a Joker requests money.. to take yours. 	 Joker просит денег лишь по одной причине.. чтобы забрать твои. 
+ His goal is not to become rich. A real foul playful one. 	 Его цель — не разбогатеть. Настоящий проказник. 
+ But losing money isn't a joke now, is it? You should be careful. 	 Но терять деньги — не шутка, правда? Будь осторожен. 
+ Hodes do not know about money. They just gobble everything up. But that might be the shortcut to gaining great wealth. 	 Hode не знают о деньгах. Они просто всё глотают. Но, может, это кратчайший путь к большому богатству. 
+ Don't focus too much on money. Just work at it. It's saying that it is the best method. 	 Не сосредотачивайся слишком на деньгах. Просто работай. Карта говорит, что это лучший способ. 
+ Hodes do not know anything about money. But they do not forgive those who have an eye on their things. 	 Hode ничего не знают о деньгах. Но не прощают тех, кто посягает на их добро. 
+ Not being greedy and taking care of your share is the wisest way to manage your wealth. 	 Не быть жадным и беречь своё — мудрейший способ управлять богатством. 
+ Indeed, the Hode is right. Do you understand as well? 	 Правда, Hode прав. Ты тоже понимаешь? 
+ The Hode knows nothing about money. But a very rare item drops from a Hode's body. 	 Hode ничего не знает о деньгах. Но с тела Hode выпадает очень редкий предмет. 
+ It has a treasure in it without knowing. 	 В нём сокровище, а он и не знает. 
+ Take a careful look around you. Treasures are hidden all over. 	 Внимательно оглянись. Сокровища спрятаны повсюду. 
+ Hodes are strong even though they live in the desert. Just because the environment is poor, doesn't mean that you can't gather wealth. 	 Hode сильные, хоть и живут в пустыне. То, что окружение бедное, не значит, что нельзя собрать богатство. 
+ Don't blame the environment. That excuse is only for whiners. 	 Не вини окружение. Такое оправдание — для нытиков. 
+ Do you know the saying that says those who work like bulls become rich? Working hard is the best way. 	 Знаешь поговорку, что кто работает как вол, тот богатеет? Усердный труд — лучший способ. 
+ Just like a bull. 	 Точь-в-точь как вол. 
+ Bulls only know how to work, but the bull itself has a lot to offer. Meat, leather, horn.. 	 Волы умеют только работать, но сам вол даёт многое. Мясо, кожа, рог.. 
+ You, too, should look after yourself and not just work. You have many hidden values. 	 Ты тоже заботься о себе, а не только работай. У тебя много скрытой ценности. 
+ Bulls continue to work even on gloomy days. Then they can gather a lot of things. 	 Волы работают даже в пасмурные дни. Тогда они могут собрать много всего. 
+ Don't be picky about the days you work. You will be able to make more money. 	 Не выбирай дни для работы. Так заработаешь больше. 
+ Bulls do not like working for money. They are disgruntled when others consider labor as money. 	 Волы не любят работать за деньги. Они недовольны, когда другие считают труд деньгами. 
+ Shouldn't you reconsider working against your will just for money? 	 Может, стоит пересмотреть, стоит ли работать против воли лишь ради денег? 
+ It is a serious problem. It is your life, so ponder about it young one. 	 Это серьёзный вопрос. Это твоя жизнь, так что поразмысли, юноша. 
+ Most people are curious about money. 	 Большинство людей интересуются деньгами. 
+ It is a very humanly and common curiosity. Cards are very stingy about fortunes regarding wealth. 	 Это очень человеческое и обычное любопытство. Карты очень скупы на судьбу насчёт богатства. 
+ Therefore, getting a fortune like this is considered being lucky. Use this fortune to prosper. 	 Так что получить такое гадание считается удачей. Используй эту судьбу, чтобы процветать. 
+ Future... the card that sees the future is beginning to speak...... Prepare yourself... 	 Будущее... карта, которая видит будущее, начинает говорить...... Приготовься... 
+ Youth is not eternal. At one point when you wake up, you realize you are already a middle-aged worker. 	 Молодость не вечна. Однажды, проснувшись, осознаешь, что ты уже рабочий средних лет. 
+ Even reminiscing about the past over a cup of coffee can't bring back time. 	 Даже воспоминания о прошлом за чашкой кофе не вернут время. 
+ Treasure the present.. is what the card is saying. 	 Цени настоящее.. вот что говорит карта. 
+ This fortune is foreshadowing that you will become a strong and healthy worker in the future. 	 Эта судьба предвещает, что в будущем ты станешь сильным и здоровым рабочим. 
+ Not a normal worker, but one that has great strength and might.. 	 Не обычным рабочим, а таким, у которого великая сила и мощь.. 
+ You should prepare for your future. 	 Тебе стоит подготовиться к будущему. 
+ Smoking in a mine is an imprudent, life-threatening thing to do. You are wasting your precious life with that kind of behavior. 	 Курить в шахте — неосмотрительно и опасно для жизни. Таким поведением ты тратишь свою драгоценную жизнь. 
+ Act with a little more wisdom for your future. 	 Веди себя немного мудрее ради своего будущего. 
+ You may be shoveling in the future. In a dark dark place, shoveling that requires great strength. You must be careful young one. 	 В будущем ты, может, будешь копать лопатой. В тёмном-тёмном месте, будешь копать, и это потребует большой силы. Будь осторожен, юноша. 
+ This type of fortune is never wrong. 	 Такое гадание никогда не ошибается. 
+ The moth is used when it is a caterpillar and ignored after it becomes a moth, by humans. 	 Люди используют моль, пока она гусеница, и пренебрегают ею, когда она становится молью. 
+ Which is better? 	 Что лучше? 
+ Check to see if there is an aspect of your life that is like the moth. 	 Проверь, нет ли в твоей жизни чего-то похожего на моль. 
+ The moth flies around without worrying about the future. It is telling you to fly freely rather than getting anxious about the future.. 	 Моль летает, не беспокоясь о будущем. Она говорит тебе летать свободно, а не тревожиться о будущем.. 
+ This is the fortune from this card. 	 Вот судьба с этой карты. 
+ Dustiness' teeth are very strong. This means... 	 Зубы Dustiness очень крепкие. Это значит... 
+ To live the future with strong teeth?! 	 Жить в будущем с крепкими зубами?! 
+ The moth says that this is not a time to think about wealth and prosperity. It says that someone important has appeared near you. 	 Моль говорит, что сейчас не время думать о богатстве и процветании. Говорит, что рядом с тобой появился кто-то важный. 
+ Any ideas who that may be? 	 Есть мысли, кто бы это мог быть? 
+ Dustiness symbolizes a hazy future. It is similar to your mind right now. It says it is obvious. 	 Dustiness символизирует туманное будущее. Оно похоже на твоё состояние ума сейчас. Карта говорит, что это очевидно. 
+ It says that there is no set path in the future. Isn't a relief in a way? 	 Она говорит, что в будущем нет определённого пути. Разве это в каком-то смысле не облегчение? 
+ It is not good nor bad, so there is always room for new possibilities. 	 Ни хорошо, ни плохо, так что всегда есть место для новых возможностей. 
+ Sometime in your future, a future like Dracula awaits you. 	 Когда-нибудь в будущем тебя ждёт будущее, как у Dracula. 
+ If you hope for that type of future, it is no problem, but you should be careful nonetheless. 	 Если надеешься на такое будущее, без проблем, но всё равно будь осторожен. 
+ If the condition is just right, vampires can live forever. But, when that perfect condition is disrupted, they meet a tragic end. 	 При идеальных условиях вампиры могут жить вечно. Но когда эти идеальные условия нарушаются, их ждёт трагический конец. 
+ This means that if you go after fame and eternal life, tragedy awaits you in the end. They are not the important things in life. 	 Это значит, что если гонишься за славой и вечной жизнью, в конце тебя ждёт трагедия. Это не главное в жизни. 
+ The Dracula says to be true to the present. Indeed, thinking and being true to the present is much more important than trying to figure out your future. 	 Dracula говорит быть верным настоящему. Правда, думать о настоящем и быть ему верным гораздо важнее, чем пытаться разгадать будущее. 
+ Unfortunately, I agree with it young one. 	 К сожалению, я с ним согласна, юноша. 
+ Pirates do not have a future. That doesn't mean you do not have one. But.. you simply need to make more prudent decisions. 	 У пиратов нет будущего. Это не значит, что у тебя его нет. Но.. тебе просто нужно принимать более благоразумные решения. 
+ How about changing your lifestyle? That's what this means. 	 Как насчёт того, чтобы изменить образ жизни? Вот что это значит. 
+ In this world, being a pirate out in the rough seas is very dangerous. But, they do not regret their decisions. 	 В этом мире быть пиратом в бурном море очень опасно. Но они не жалеют о своём выборе. 
+ Because they find their meaning of life in the process. Young one, how about searching for the meaning of your life? 	 Потому что в этом они находят смысл жизни. Юноша, как насчёт того, чтобы поискать смысл своей жизни? 
+ Pirates are remembered as pirates even after they pass away. A person's name is beyond the matter of life and death. 	 Пиратов помнят как пиратов даже после смерти. Имя человека выше жизни и смерти. 
+ You should live with that aspect in mind.	 Живи, помня об этом.
+ The Marina does not think of its future.. But I can tell you one thing. Survival. The Marina only thinks about survival and life. 	 Marina не думает о будущем.. Но одно могу сказать. Выживание. Marina думает только о выживании и жизни. 
+ You.. no, all of us should learn and do the same. 	 Тебе.. нет, всем нам стоит научиться и делать так же. 
+ The Marina doesn't think of its future.. but I can tell you one thing. Freedom. The Marina swims freely. 	 Marina не думает о будущем.. но одно могу сказать. Свобода. Marina плавает свободно. 
+ How about living like that, too? 	 Как насчёт того, чтобы и тебе так жить? 
+ Leave your future to the Marina. The Marina treasures its precious ocean. The sea will be of great significance in your future, too. 	 Оставь будущее Marina. Marina бережёт свой драгоценный океан. Море будет иметь большое значение и в твоём будущем. 
+ A fisherman? Oceanographer? Pirate? Although I do not know which job it is... 	 Рыбак? Океанолог? Пират? Хоть я и не знаю, какая это профессия... 
+ A Marionette is a Marionette forever. Its past and future never changes. Its present is its future. Don't you think it is rather sad? 	 Marionette — навсегда Marionette. Её прошлое и будущее никогда не меняются. Её настоящее — её будущее. Разве не грустно? 
+ But that could also be a good thing. This is the meaning of a Marionette. 	 Но это может быть и хорошо. Вот значение Marionette. 
+ A Marionette is restrained but it has hope that it will be freed one day. 	 Marionette скована, но надеется, что когда-нибудь её освободят. 
+ Very nice. This fortune signifies 'hope'. 	 Очень хорошо. Эта судьба означает «надежду». 
+ The eyes of a Marionette symbolize 'challenge.' Challenge will mean a lot in your future. 	 Глаза Marionette символизируют «вызов». Вызов будет много значить в твоём будущем. 
+ ...to the point where that challenge will change your life. 	 ...вплоть до того, что этот вызов изменит твою жизнь. 
+ The Marionette believes the present is more important than the future. Basically, asking about the future is pointless. 	 Marionette считает настоящее важнее будущего. То есть спрашивать о будущем бессмысленно. 
+ The Marionette devotes everything into the present. It suggests that type of attitude to you, too. 	 Marionette отдаёт всё настоящему. Она советует и тебе такое отношение. 
+ The Medusa symbolizes the absolute one who accepts everyone's challenge. Your future will be in a position that is challenged by many. 	 Medusa символизирует абсолютную, которая принимает вызов каждого. В будущем ты будешь в положении, которому будут бросать вызов многие. 
+ It could be good and bad. It is also a very tiring position. 	 Это может быть и хорошо, и плохо. А ещё это очень утомительное положение. 
+ The Medusa symbolizes the absolute one who accepts everyone's challenge. Your future must be filled with challenges! 	 Medusa символизирует абсолютную, которая принимает вызов каждого. Твоё будущее, наверное, полно вызовов! 
+ Always challenge others! It is alright to fail, since challenge itself will become life. 	 Всегда бросай вызов другим! Проигрывать не страшно, ведь сам вызов станет жизнью. 
+ The Medusa says that there will be great chaos in the future. Chaos... I'm not sure what type of chaos it means, but it is definitely something that has never happened before. 	 Medusa говорит, что в будущем будет великий хаос. Хаос... Не знаю, какой именно, но это определённо что-то небывалое. 
+ There is something that you must fight.. and win, in your future. 	 В твоём будущем есть что-то, с чем ты должен сражаться.. и победить. 
+ The hair of the Medusa are sticking up. It is nervous about the big change that is going to happen. A change that even makes the scary Medusa worried. 	 Волосы Medusa стоят дыбом. Она нервничает из-за большой перемены, которая случится. Перемены, которая беспокоит даже страшную Medusa. 
+ How about preparing yourself as well? 	 Как насчёт того, чтобы и тебе подготовиться? 
+ The Baphomet doesn't care about a human's future. They simply observe quietly. Hmm... It seems like it has nothing to say about your future as well... 	 Baphomet всё равно на человеческое будущее. Он просто тихо наблюдает. Хм... Похоже, о твоём будущем ему тоже нечего сказать... 
+ It has an unconcerned expression. 	 У него безразличное выражение. 
+ The scythe the Baphomet is holding signifies the strong will to conquer the future. 	 Коса в руках Baphomet означает сильную волю покорить будущее. 
+ What you need is not someone else's help or wisdom, but strong willpower. 	 Тебе нужна не чужая помощь или мудрость, а сильная воля. 
+ Once you have that type of willpower, the road to the future will be very broad and promising. 	 Как только у тебя будет такая воля, дорога в будущее будет очень широкой и многообещающей. 
+ The Baphomet says that humans have no future. It says that their greed and selfishness shows no hope. 	 Baphomet говорит, что у людей нет будущего. Говорит, что их жадность и эгоизм не дают надежды. 
+ The future will only open to those that go beyond human's greed. 	 Будущее откроется лишь тем, кто выйдет за пределы человеческой жадности. 
+ The card expects something like that from you. 	 Карта ждёт от тебя чего-то такого. 
+ The Baphomet is facing the future. No matter how much effort you put in, without an eye that looks towards the future, it is pointless. 	 Baphomet смотрит в будущее. Сколько бы усилий ты ни приложил, без взгляда в будущее это бесполезно. 
+ The Baphomet is telling you to look towards the future. 	 Baphomet говорит тебе смотреть в будущее. 
+ To know your position right now and where to aim in the future. 	 Знать своё положение сейчас и куда целиться в будущем. 
+ A sand's future is simply sand. Not a rock, nor mud. Some things just dont change young one. 	 Будущее песка — просто песок. Не камень и не грязь. Некоторые вещи просто не меняются, юноша. 
+ What the Sandman card is trying to say is to treasure your present self. 	 Карта Sandman хочет сказать: цени себя настоящего. 
+ A sand dune changes its shape even after a day. The Sandman card is speaking of a future with many changes. 	 Песчаная дюна меняет форму даже за день. Карта Sandman говорит о будущем с многими переменами. 
+ It says not to be too caught up with the present, because the future is always changing. 	 Она говорит не цепляться слишком за настоящее, потому что будущее всегда меняется. 
+ You will have a son in the future. Hmm? What'd you say? No plans for a baby? 	 В будущем у тебя будет сын. Хм? Что ты сказал? Не планируешь ребёнка? 
+ That's why it is the future. Unexpected things happen every once in a while in the future. Lala~ 	 Поэтому это и будущее. В будущем иногда случается неожиданное. Ла-ла~ 
+ There are rare and precious treasures in the sand. The Sandman says that in the vast sand of the world, a treasure, will be discovered. That treasure is you young one.	 В песке есть редкие и ценные сокровища. Sandman говорит, что в бескрайнем песке мира найдут сокровище. Это сокровище — ты, юноша.
+ Hmm... Expecting a lot. Hehe~ 	 Хм... Многого ждёт. Хи-хи~ 
+ Do you know what a Sohee thinks the most pitiful thing is? The future. It is because she was not able to live her future. 	 Знаешь, что Sohee считает самым жалким? Будущее. Потому что она не смогла прожить своё будущее. 
+ That is why you cannot bring up the subject of future in front of Sohee. I'm very sorry I cannot help. 	 Поэтому при Sohee нельзя заводить речь о будущем. Мне очень жаль, что не могу помочь. 
+ But isn't it better than a curse. Just think of it as that and forget about it. 	 Но разве это не лучше проклятия. Просто считай так и забудь. 
+ Even in darkness you will shine for your goal. 	 Даже во тьме ты будешь сиять ради своей цели. 
+ The Skeleton is encouraging you to not lose your light even in a life in dark and damp places. 	 Skeleton подбадривает тебя не терять света даже в жизни в тёмных и сырых местах. 
+ You must feel good, getting a word of encouragement from the Skeleton. Lala~ 	 Наверное, приятно получить слово поддержки от Skeleton. Ла-ла~ 
+ The story I heard from the skeleton goes like this. I am the king of the future. What in the world is that supposed to mean? 	 История, которую я услышала от скелета, такая. Я король будущего. Что это вообще должно значить? 
+ I don't know. Maybe it is saying that a scrawny person will do something great in the future? 	 Не знаю. Может, говорит, что худощавый человек в будущем сделает что-то великое? 
+ If you want to do something great in the future, you must express your thankfulness to the Skeleton. 	 Если хочешь в будущем сделать что-то великое, должен выразить благодарность Skeleton. 
+ Then the Skeleton will help you. How do you express your thankfulness? 	 Тогда Skeleton тебе поможет. Как выразить благодарность? 
+ If you see someone that resembles the Skeleton, help them. 	 Если увидишь кого-то похожего на Skeleton, помоги ему. 
+ Then the Skeleton will think that you helped itself and be happy. What a silly monster. Haha. 	 Тогда Skeleton подумает, что ты помог ему самому, и обрадуется. Какой забавный монстр. Ха-ха. 
+ The Skeleton has the ability to dig where it feels the future, rather than looking into it. 	 Skeleton умеет копать там, где чувствует будущее, а не заглядывать в него. 
+ It is digging in the east right now. How about it, won't you try going there? 	 Сейчас он копает на востоке. Ну как, не хочешь пойти туда? 
+ Who knows, the key to the future may be lying in the east. 	 Кто знает, может, ключ к будущему лежит на востоке. 
+ A knight's future leads to death. An honorable death on the battlefield. 	 Будущее рыцаря ведёт к смерти. Почётной смерти на поле боя. 
+ One cannot live as a knight without being proud of that type of future. 	 Нельзя жить рыцарем, не гордясь таким будущим. 
+ The knight wants you to be proud of yourself. 	 Рыцарь хочет, чтобы ты гордился собой. 
+ It says what you need is pride. Not honor, wealth, or love.. but pride. 	 Он говорит, что тебе нужна гордость. Не честь, не богатство, не любовь.. а гордость. 
+ A knight commenting about a person's future is very rare. 	 Рыцарь, который комментирует чьё-то будущее, — большая редкость. 
+ It says nothing for you in particular. Nothing ominous. 	 Для тебя он ничего особенного не говорит. Ничего зловещего. 
+ It is a very good thing. Means a bright and clear future. Hohoho~ 	 Это очень хорошо. Означает светлое и ясное будущее. Хо-хо-хо~ 
+ It says it will say one thing for you. Dark clouds can be seen beyond the clear skies. 	 Он говорит, что скажет тебе одно. За ясным небом видны тёмные тучи. 
+ You must find out for yourself what those clouds mean. Anyways, you must be careful. 	 Что значат эти тучи, ты должен выяснить сам. Как бы то ни было, будь осторожен. 
+ It is necessary to reflect upon the past and present in order to look into the future. This card says to look carefully into your past. 	 Чтобы заглянуть в будущее, нужно обдумать прошлое и настоящее. Эта карта говорит внимательно взглянуть на своё прошлое. 
+ ..with the attitude of reflecting upon yourself. What do you think? Don't you think you lived too much looking into the future? 	 ..с намерением поразмыслить о себе. Что скажешь? Разве ты не жил, слишком заглядывая в будущее? 
+ What does the god of death want to say about the future? It is definitely an ominous sign. 	 Что бог смерти хочет сказать о будущем? Определённо, зловещий знак. 
+ It is trying to warn something about the future. Be careful. 	 Он пытается о чём-то предостеречь насчёт будущего. Будь осторожен. 
+ The Anubis likes comedy despite people's expectations. It looks forward to comedy. Comedy must be important in the future. 	 Anubis, вопреки ожиданиям, любит комедию. Он ждёт комедии. Комедия, наверное, важна в будущем. 
+ In your case, it would be wise to grow your sense of humor. 	 В твоём случае мудро было бы развивать чувство юмора. 
+ The Anubis is the god of death, but it expresses more interest in the future than death. 	 Anubis — бог смерти, но проявляет больше интереса к будущему, чем к смерти. 
+ Even the Anubis doesn't think about death, so why should you be thinking about it? Expect a good future young one. 	 Даже Anubis не думает о смерти, так зачем думать тебе? Жди хорошего будущего, юноша. 
+ The Anubis says it has no interest in you. It is a good sign. 	 Anubis говорит, что ты ему не интересен. Это хороший знак. 
+ What can be better than being ignored by the god of death? 	 Что может быть лучше, чем когда бог смерти тебя игнорирует? 
+ The Orc Lord says that dairy farming will develop in the future. Why don't you invest in it as well? 	 Orc Lord говорит, что в будущем будет развиваться молочное скотоводство. Почему бы и тебе не вложиться в него? 
+ A business looking into the future? 	 Дело с прицелом на будущее? 
+ The Orc Lord says you need great strength in the future. Strength that is three, four times greater than now. 	 Orc Lord говорит, что в будущем тебе понадобится великая сила. Сила втрое-вчетверо больше, чем сейчас. 
+ Make yourself stronger in any form. In the future, you will need it. 	 Стань сильнее в любой форме. В будущем это понадобится. 
+ The Orc Lord says that love for your companions will become great strength in the future. 	 Orc Lord говорит, что любовь к товарищам в будущем станет великой силой. 
+ Your strength is not enough. 	 Твоей силы недостаточно. 
+ To become a Lord, you will need colleagues. You should take the Orc Lord's advice! 	 Чтобы стать владыкой, нужны соратники. Прислушайся к совету Orc Lord! 
+ The Orc Lord is expressing opposition in being too curious about the future. 	 Orc Lord против чрезмерного интереса к будущему. 
+ Pay a little more attention to the present. 	 Удели немного больше внимания настоящему. 
+ Respect his opinion young one. You have nothing to lose. 	 Уважай его мнение, юноша. Ты ничего не теряешь. 
+ Jack says something interesting will happen in the future. According to him, the future will be more fun than the present. 	 Jack говорит, что в будущем случится что-то интересное. По его словам, будущее будет веселее настоящего. 
+ Are you looking forward to it? 	 Ждёшь этого? 
+ Jack says, in order to prepare for the future, a delightful preparation is necessary. 	 Jack говорит, что для подготовки к будущему нужна весёлая подготовка. 
+ Delightful preparation? I don't understand.. I suppose I am too old. Maybe young ones get it.. 	 Весёлая подготовка? Не понимаю.. Наверное, я слишком стара. Может, молодёжь понимает.. 
+ What do you think? Any assumptions? 	 Как думаешь? Есть предположения? 
+ Jack is jealous because a splendid person is headed your way in the future. 	 Jack завидует, потому что в будущем к тебе направляется чудесный человек. 
+ I wonder what type of person it is to make that Jack jealous! 	 Интересно, что это за человек, который заставил завидовать самого Jack! 
+ One thing for sure is that you will be very happy! Congratulations young one! 	 Одно точно — ты будешь очень счастлив! Поздравляю, юноша! 
+ Jack says you may be frustrated in the future. 	 Jack говорит, что в будущем ты можешь разочароваться. 
+ He says to overcome the frustration, it is necessary to think of happy thoughts. 	 Он говорит, что чтобы преодолеть разочарование, нужно думать о счастливом. 
+ Meaning your future will become a battle between happiness and frustration.. 	 То есть твоё будущее станет битвой между счастьем и разочарованием.. 
+ The Joker is trying to trick you. This card has all different types of ominous fortunes. 	 Joker пытается тебя обмануть. В этой карте всевозможные зловещие судьбы. 
+ He wants to enjoy watching you tremble with anxiety. 	 Он хочет наслаждаться тем, как ты дрожишь от тревоги. 
+ Sadness, failure, darkness, loneliness.. you may feel all of these emotions, but they are not fatal. Don't worry. 	 Грусть, неудача, тьма, одиночество.. ты можешь почувствовать всё это, но это не смертельно. Не волнуйся. 
+ Jokers don't just appear and go away. They come back in the future. 	 Joker не просто появляются и исчезают. Они возвращаются в будущем. 
+ They will seduce you numerous times. 	 Они будут искушать тебя снова и снова. 
+ So train yourself not to be tempted. 	 Так что научись не поддаваться искушению. 
+ Or else you will face frustration or commit a blunder. 	 Иначе столкнёшься с разочарованием или наделаешь глупостей. 
+ Do you see the thing that looks like a leaf flying around the Joker? That is the spade mark. 	 Видишь, как вокруг Joker летает что-то похожее на листок? Это знак пик. 
+ Spades means death. Jokers leave those kinds of marks on purpose. 	 Пики означают смерть. Joker нарочно оставляют такие знаки. 
+ Don't get disturbed by the mark of death. It's merely a Joker's joke. 	 Не смущайся из-за знака смерти. Это всего лишь шутка Joker. 
+ Joker offers a nice insurance and says to prepare for the future, but most of it is a waste of time. 	 Joker предлагает хорошую страховку и говорит готовиться к будущему, но в основном это пустая трата времени. 
+ Don't prepare for the future carelessly. A loose measure is worse than a prepared adventure. 	 Не готовься к будущему кое-как. Небрежная подготовка хуже подготовленного приключения. 
+ Hodes do not know about tomorrow. But though they are quiet, they endanger other living things. 	 Hode не знают о завтрашнем дне. Но хоть они и тихие, они угрожают другим живым существам. 
+ Effort into oneself puts great power into the mere existence of one. 	 Усилия, вложенные в себя, наполняют само существование человека великой силой.
+ Don't forget that you must think about yorsrelf the most. 	 Не забывай, что думать нужно прежде всего о себе. 
+ Hodes do not know about tomorrow, but they still know about death. 	 Hode не знают о завтрашнем дне, но о смерти знают. 
+ Even though you may be honest and simple, in a time of a crisis, you must be alert. 	 Хоть ты, может, и честный и простой, во время кризиса нужно быть начеку. 
+ Or else you will really be a simple and honest fool. That may be troublesome. 	 Иначе правда станешь простым и честным дураком. Это может быть хлопотно. 
+ Hodes do not ponder about life, but their will to live is very strong.	 Hode не размышляют о жизни, но их воля к жизни очень сильна.
+ You can gain a lot simply through the will to hold on to life. 	 Одной волей держаться за жизнь можно многого добиться. 
+ Be thankful that you are alive. Thankfullness itself should help greatly. 	 Будь благодарен, что жив. Сама благодарность очень поможет. 
+ Hodes are afraid of crises. You should try not to be afraid of crises either. 	 Hode боятся кризисов. Старайся и ты не бояться кризисов. 
+ Don't think of them too much. A crisis is simply a crisis. 	 Не думай о них слишком много. Кризис — это просто кризис. 
+ Before, bulls used to be thought of as foolishly honest workers, but these days bulls are great strong fighters. 	 Когда-то волов считали наивно честными трудягами, а сейчас волы — великие сильные бойцы. 
+ Finding different sides of oneself is the way to improve. Study about yourself. 	 Открывать разные свои стороны — путь к совершенствованию. Изучай себя. 
+ Do bulls leave leather when they pass away? Or was it the tiger? 	 Волы оставляют после смерти шкуру? Или это был тигр? 
+ Anyways, he is jealous of the humans that leave their name in history. 	 Как бы то ни было, он завидует людям, которые оставляют своё имя в истории. 
+ If you don't leave your name, he may bear hatred against you for wasting your life. 	 Если не оставишь своего имени, он может возненавидеть тебя за растраченную жизнь. 
+ So, to not be cursed, make an effort to leave your name in history. 	 Так что, чтобы тебя не прокляли, постарайся оставить своё имя в истории. 
+ It might seem funny that a bull will look into the future, but the bull is looking into your future right now. 	 Может показаться смешным, что вол заглядывает в будущее, но вол прямо сейчас смотрит в твоё будущее. 
+ He says your future is mixed with storms and fall weather. 	 Он говорит, что твоё будущее смешано с бурями и осенней погодой. 
+ It may be difficult if you are caught up with one situation. In good times, prepare for the bad, and in bad times look forward to good luck. 	 Может быть трудно, если зациклишься на одной ситуации. В хорошие времена готовься к плохим, а в плохие жди удачи. 
+ The bull thinks of the happiness awaiting in the future, but it doesn't like reduced efficiency because of that happiness. 	 Вол думает о счастье, которое ждёт в будущем, но ему не нравится, когда из-за этого счастья падает продуктивность. 
+ Even though happiness may be on its way, don't let it affect your work right now. 	 Хоть счастье, может, и уже в пути, не дай ему повлиять на твою работу сейчас. 
+ This is the bull's thought and your fortune. 	 Это мысль вола и твоя судьба. 
+ Speaking of the future is as dangerous act. 	 Говорить о будущем — опасное дело. 
+ Humans may face disaster if speaking of the future carelessly. That's why we ask cards about the future. 	 Люди могут накликать беду, неосторожно говоря о будущем. Поэтому мы спрашиваем о будущем карты. 
+ Your fortune is a rather good one. There are some in this world who get more horrible fortunes. 	 Твоя судьба довольно хорошая. В мире есть те, кому выпадает гораздо хуже. 
+ Use this fortune as a support in your life. Ok? 	 Пусть эта судьба будет тебе опорой в жизни. Хорошо? 
+ Someone that knows of the dangers you do not, will warn you in the form of cards... so listen carefully-! 	 Кто-то, кто знает об опасностях, которых не знаешь ты, предостережёт тебя в виде карт... так что слушай внимательно-! 
+ Do you see the forbidden mark on its shoulder? It is telling you to not do something. 	 Видишь знак запрета на его плече? Он говорит тебе чего-то не делать. 
+ If you are thinking of something right now, stop your movement. Or else disaster may be headed your way. 	 Если ты сейчас что-то задумал, остановись. Иначе тебя может ждать беда. 
+ Someone is after you. The person is very strong like the picture. They might be holding grudges against you. 	 Кто-то за тобой охотится. Этот человек очень сильный, как на картинке. Может, он держит на тебя зло. 
+ Look around you. Of course, look for anyone you might have spited.. 	 Оглянись. Конечно, поищи тех, кому ты мог насолить.. 
+ It is saying to be careful not to burn your mustache with a cigarette. When you do something, something is always at risk.. It is probably warning about that. 	 Карта говорит остерегаться, чтобы не опалить усы сигаретой. Когда что-то делаешь, всегда что-то под угрозой.. Наверное, это предостережение об этом. 
+ 'Be careful of shoveling'.. You might get hit by a shovel. Should you be careful around a construction site? 	 «Берегись лопаты».. Тебя может ударить лопата. Может, стоит остерегаться строек? 
+ The sound of a moth's wings fluttering means chaos. A chaotic event may occur around you. 	 Шорох крыльев моли означает хаос. Вокруг тебя может случиться хаотичное событие. 
+ The moth is warning you of this. You should be careful. 	 Моль предостерегает тебя об этом. Будь осторожен. 
+ Be aware of the wings. Wings symbolize flight, adventure, and fickleness of a player. 	 Обрати внимание на крылья. Крылья символизируют полёт, приключения и непостоянство игрока. 
+ If a word strikes you, be wary of that. Maybe.. a player? 	 Если какое-то слово тебя задело, остерегайся этого. Может.. игрока? 
+ The teeth of Dustiness are very strong. This means.. Someone may attempt to bite you with their teeth?! 	 Зубы Dustiness очень крепкие. Это значит.. Кто-то может попробовать тебя укусить?! 
+ The moth's warning: 'Dangerous!'. A very simple, yet obvious warning. 	 Предостережение моли: «Опасно!». Очень простое, но очевидное предостережение. 
+ Dracula says, 'Be careful in the streets at night.' 	 Dracula говорит: «Будь осторожен на улицах ночью». 
+ Dracula says, 'Don't be too picky.' 	 Dracula говорит: «Не будь слишком разборчивым». 
+ Dracula says, 'Brush your teeth 3 times a day.' Make sure you brush your teeth! 	 Dracula говорит: «Чисти зубы 3 раза в день». Обязательно чисти зубы! 
+ Dracula says, 'Study the important points first.' Cramming will not work! 	 Dracula говорит: «Сначала изучай главное». Зубрёжка не поможет! 
+ If you see the flag of a pirate, either run or do as they say. Pirates do not give more than one warning. 	 Если увидишь пиратский флаг, либо беги, либо делай, что говорят. Пираты не предупреждают дважды. 
+ It is the same in life. 	 В жизни то же самое. 
+ Pirates give warnings about many things. But right now, this card is speaking of betrayal. 	 Пираты предостерегают о многом. Но сейчас эта карта говорит о предательстве. 
+ To pirates, betrayal means tragic death. Be careful of betrayals. 	 Для пиратов предательство означает трагическую смерть. Берегись предательства. 
+ The pirate is warning you of your beauty. Don't show off your beauty too much. Pirates are very jealous of appearance, as well. 	 Пират предостерегает тебя насчёт твоей красоты. Не красуйся слишком. Пираты тоже очень завидуют внешности. 
+ The Marina is warning of a hot stinging poison. Be cautious of poison. 	 Marina предостерегает о жгучем жалящем яде. Берегись яда. 
+ The Marina is warning about a lazy lifestyle. It says such a lifestyle will lead to something like itself. 	 Marina предостерегает о ленивом образе жизни. Говорит, что такой образ жизни сделает тебя похожим на неё. 
+ The Marina doesn't really think about anything else.. But it will say one thing. Food. The Marina loves food. 	 Marina ни о чём другом особо не думает.. Но одно скажет. Еда. Marina любит еду. 
+ Eating is happiness. Same goes for humans as well. Value food and enjoy eating. 	 Есть — это счастье. И для людей тоже. Цени еду и наслаждайся ею. 
+ The Marina is warning about a big belly. It's not happy because it resembles itself.. How about losing some weight? 	 Marina предостерегает о большом животе. Ей неприятно, потому что он похож на неё саму.. Может, похудеть? 
+ The Marionette says that you must not rely on violence and to use a different method. 	 Marionette говорит не полагаться на насилие и искать другой способ. 
+ I'm not quite sure, but it may become an important word of advice to you..? 	 Не совсем уверена, но это может стать для тебя важным советом..? 
+ The Marionette is warning about ominous activities. If you did something recently, you should settle it soon. 	 Marionette предостерегает о зловещих делах. Если ты что-то недавно натворил, скорее уладь это. 
+ A bad result may come your way. 	 Иначе тебя может ждать плохой результат. 
+ The Marionette's eyes are warning about your falsehood. Lies, deceit, fake calculations and actions.. The Marionette is warning about all of them. 	 Глаза Marionette предостерегают о твоей фальши. Ложь, обман, нечестные расчёты и поступки.. Marionette предостерегает обо всём этом. 
+ This is all for you young one. Therefore, follow this fortune and rid yourself of falsehood. 	 Всё это для тебя, юноша. Так что прислушайся к этой судьбе и избавься от фальши. 
+ The Marionette is emphasizing a proper diet. Don't rely too much on meat. 	 Marionette делает упор на правильное питание. Не налегай слишком на мясо. 
+ Take the Marionette's advice. She never says anything wrong. Hoho... 	 Прислушайся к совету Marionette. Она никогда не говорит глупостей. Хо-хо... 
+ The Medusa punishes those who challenge it without warning. Unexpected punishment. 	 Medusa наказывает тех, кто бросает ей вызов, без предупреждения. Неожиданная кара. 
+ That is a Medusa. You should be careful. The warning ended a long time ago. 	 Такая она, Medusa. Будь осторожен. Предупреждение закончилось давно. 
+ The Medusa is warning you to be nice to others, or else it will turn you into stone.	 Medusa предостерегает тебя быть добрым к другим, иначе она обратит тебя в камень.
+ What a rightful Medusa. Hmm... 	 Какая справедливая Medusa. Хм... 
+ The Medusa is warning you to return anything you borrow on time. 	 Medusa предостерегает вовремя возвращать всё взятое взаймы. 
+ Saying it will not forgive those who use other's things like a black hole.. borrowing and never returning 	 Говорит, что не простит тем, кто пользуется чужим, как чёрная дыра.. берёт и никогда не возвращает 
+ Are you sure you returned everything you have borrowed? Better take care of everything before you get punished. 	 Ты уверен, что вернул всё взятое? Лучше уладь всё, пока тебя не наказали. 
+ The Medusa is warning about a person near you. Of their existence.. and the relationship, 	 Medusa предостерегает о человеке рядом с тобой. О его существовании.. и отношениях, 
+ The Medusa's warning is very stern. Take a close look around you. 	 Предостережение Medusa очень суровое. Внимательно оглянись. 
+ The Baphomet says to beware when intervening with others' issues. 	 Baphomet говорит остерегаться, вмешиваясь в чужие дела. 
+ He is very angry about intruding in others' spaces. Accept the Baphomet's warning. 	 Он очень сердится, когда вторгаются в чужое пространство. Прими предостережение Baphomet. 
+ The Baphomet is warning about arrogance. Even a strong and wise warrior must show respect to a Baphomet, 	 Baphomet предостерегает о высокомерии. Даже сильный и мудрый воин должен уважать Baphomet, 
+ Arrogance takes away that respect. The Baphomet hates that type of arrogance. 	 Высокомерие отнимает это уважение. Baphomet ненавидит такое высокомерие. 
+ Maybe it means he sees that type of arrogance in you? Since the Baphomet is warning you.. 	 Может, это значит, что он видит такое высокомерие в тебе? Раз Baphomet тебя предостерегает.. 
+ The Baphomet is warning about the laziness that stops one from sharpening the scythe. 	 Baphomet предостерегает о лени, которая мешает точить косу. 
+ That laziness will cause you to lose your life in an instant. 	 Эта лень заставит тебя потерять жизнь в одно мгновение. 
+ Laziness is more dangerous than the monster in front of you. Don't forget about this warning. 	 Лень опаснее монстра перед тобой. Не забывай этого предостережения. 
+ The Baphomet says it has nothing to say. I wonder why? Isn't it a very good sign?!! 	 Baphomet говорит, что ему нечего сказать. Интересно почему? Разве это не очень хороший знак?!! 
+ Sand is an instant cure of athlete's foot. He says to beware of athlete's foot and that he hates those rubbing their infected feet into his body. 	 Песок — быстрое лекарство от грибка стоп. Он говорит остерегаться грибка и что ненавидит тех, кто трётся о его тело больными ногами. 
+ A Sandman's warning is very stern. Wash your feet regularly, young one. 	 Предостережение Sandman очень суровое. Регулярно мой ноги, юноша. 
+ A chicken puts sand in its mouth to aid its insufficient digestion system. 	 Курица кладёт песок в клюв, чтобы помочь слабому пищеварению. 
+ The Sandman says to watch out before you become like a chicken. 	 Sandman говорит остерегаться, чтобы не стать похожим на курицу. 
+ And don't eat too much spicy and salty food, alcohol, etc. What a thoughtful Sandman. 	 И не есть слишком много острого, солёного, алкоголя и прочего. Какой заботливый Sandman. 
+ The Sandman says over-sleepers will be punished by society! 	 Sandman говорит, что любителей поспать общество накажет! 
+ Oooh, a stern warning about the future! Young one, bear this in mind. 	 О-о-о, суровое предостережение о будущем! Юноша, помни это. 
+ One warning from the Sandman, respect your parents. 	 Одно предостережение от Sandman: уважай родителей. 
+ If you don't, you will end up like him. Listen to the Sandman. 	 Иначе станешь таким, как он. Слушай Sandman. 
+ Sohee dislikes stinky feet. Don't forget to wash your feet. 	 Sohee не любит вонючих ног. Не забывай мыть ноги. 
+ Bah, don't laugh about it! This is a solemn warning. 	 Ба, не смейся! Это торжественное предостережение. 
+ Sohee stands on the tip of her toes. It is because her toes are very strong. 	 Sohee стоит на цыпочках. Потому что у неё очень сильные пальцы ног. 
+ No matter what a person does, physical strength is the most important. Exercise and get stronger. 	 Что бы человек ни делал, физическая сила важнее всего. Тренируйся и становись сильнее. 
+ If you sit around all day, even the things that were going to work won't. Got it? Exercise, exercise! 	 Если весь день будешь сидеть, даже то, что должно было получиться, не получится. Понял? Тренируйся, тренируйся! 
+ Look at Sohee's hairstyle. Isn't it splendid. 	 Взгляни на причёску Sohee. Разве не великолепна. 
+ Sohee likes to take care of her appearance. If you don't, Sohee will get mad at you. 	 Sohee любит заботиться о внешности. Если ты не заботишься, Sohee на тебя рассердится. 
+ Making yourself look presentable is just as important as keeping a good heart. 	 Выглядеть опрятно так же важно, как иметь доброе сердце. 
+ Take care of your appearance. And get that pepper out from between your teeth! 	 Следи за внешностью. И вытащи тот перец из зубов! 
+ Once, Sohee didn't get her change back when she asked a baby ghost to run an errand. 	 Однажды Sohee не получила сдачи, когда попросила маленького призрака сбегать по делам. 
+ No can do! Always return the change. 	 Так нельзя! Всегда возвращай сдачу. 
+ No matter how little the amount, you must not just keep it. Sohee greatly dislikes it. 	 Какой бы маленькой ни была сумма, нельзя просто её оставлять. Sohee этого очень не любит. 
+ Even though it is a skeleton with only bones, it has all the safety gear needed. 	 Хоть это скелет из одних костей, у него есть всё нужное защитное снаряжение. 
+ What the skeleton wants to say is, be aware of 'safety'. Being ignorant about safety is dangerous. 	 Скелет хочет сказать: заботься о «безопасности». Пренебрегать безопасностью опасно. 
+ The skeleton card has a gray tone. If you read the grey, you can see the darkness. 	 Карта скелета серых тонов. Если прочитать серый, увидишь тьму. 
+ It seems like darkness is on its way. Be careful, this darkness isn't ordinary. 	 Похоже, приближается тьма. Будь осторожен, эта тьма необычная. 
+ Hmm.. would you like an amulet? 	 Хм.. хочешь оберег? 
+ The skeleton is warning you about an irregular eating pattern. 	 Скелет предостерегает о нерегулярном питании. 
+ It says it became like that because of a bad eating habit. 	 Говорит, что стал таким из-за плохих пищевых привычек. 
+ Eat the right food at the right time. That's the only way your body will survive. You can't afford to become like a skeleton. 	 Ешь правильную еду в правильное время. Только так твоё тело выживет. Тебе нельзя стать похожим на скелет. 
+ The skeleton's pickaxe is very strong. Even though its body seems weak, with the right tools, it can do great things. 	 Кирка скелета очень крепкая. Хоть тело и кажется слабым, с правильными орудиями оно может делать великие дела. 
+ So don't blame your body right now and go search for the right tools. Then you will have a good result. 	 Так что не вини сейчас своё тело и ищи правильные орудия. Тогда будет хороший результат. 
+ The knight is warning you of reckless driving. Do you ride a Pecopeco by any chance? 	 Рыцарь предостерегает тебя от неосторожной езды. Ты случайно не ездишь на Pecopeco? 
+ Anyhow, you should avoid reckless driving.. If a knight is saying that, it is a big problem. 	 Как бы то ни было, избегай неосторожной езды.. Если так говорит рыцарь, это большая проблема. 
+ The knight is warning you of cruelty. It could be yours or that of someone around you. 	 Рыцарь предостерегает тебя о жестокости. Твоей или кого-то рядом. 
+ Anyhow, cruelty will harm you for sure. Be cautious of it. 	 Как бы то ни было, жестокость тебе точно навредит. Остерегайся её. 
+ The misfortune shown in the knight card is hastiness. That is also what takes away a knight's life, too. 	 Несчастье, которое показывает карта рыцаря, — спешка. Именно она отнимает и жизнь рыцаря. 
+ This knight is warning you from the bottom of his heart, 	 Этот рыцарь предостерегает тебя от всего сердца, 
+ so that you don't repeat his mistake. Be ware of hastiness. 	 чтобы ты не повторил его ошибку. Берегись спешки. 
+ This knight is warning you of loneliness. He doesn't have a person to help his horse, 	 Этот рыцарь предостерегает тебя от одиночества. У него нет никого, кто бы ухаживал за конём, 
+ nor a lover awaiting him, so loneliness hits him in the heart. 	 ни любимой, которая ждала бы его, так что одиночество бьёт его в сердце. 
+ Loneliness is not simply sadness. It is a formless devil eating your life. Stay away from loneliness. 	 Одиночество — не просто грусть. Это бесформенный демон, пожирающий твою жизнь. Держись от одиночества подальше. 
+ The warning of the god of death is death itself. 	 Предостережение бога смерти — сама смерть. 
+ Be cautious of death.. death that can be your turn, or maybe someone else. 	 Остерегайся смерти.. смерти, которая может прийти за тобой или кем-то другим. 
+ The Anubis says to be careful of darkness. In darkness, death lingers in the dark. 	 Anubis говорит остерегаться тьмы. Во тьме подстерегает смерть. 
+ Take the Anubis's advice and avoid the dark. That is the wisest choice. 	 Прислушайся к совету Anubis и избегай тьмы. Это мудрейший выбор. 
+ The Anubis doesn't like foul language. You don't have a foul mouth, do you? 	 Anubis не любит брани. Ты ведь не сквернослов, правда? 
+ Watch your mouth. The Anubis is after those that say foul language.	 Следи за языком. Anubis охотится на тех, кто ругается.
+ Humans have a problem with their mouths. Mmm~ Agh. Me, too?! 	 У людей проблемы с языком. М-м~ Ах. И у меня тоже?! 
+ The Anubis is warning you of hatred. Hatred only brings upon death. 	 Anubis предостерегает тебя от ненависти. Ненависть приносит лишь смерть. 
+ The Anubis must not like being busy these days. 	 Anubis, наверное, не любит быть занятым в последнее время. 
+ Seeing that he is warning about hatred. Don't you think it's a good idea to avoid his eyes at a time like this? 	 Раз он предостерегает о ненависти. Разве не лучше избегать его взгляда в такое время? 
+ The Orc Lord is warning you of self-righteousness. It is the most dangerous noxious bug that will feed on you. 	 Orc Lord предостерегает тебя от самоуверенности. Это опаснейший вредитель, который питается тобой. 
+ Learn how to accept others' opinions. How about starting from accepting the Orc Lord's? 	 Научись принимать чужие мнения. Как насчёт того, чтобы начать с мнения Orc Lord? 
+ The Orc Lord is warning you about freedom. Isn't freedom a good thing? 	 Orc Lord предостерегает тебя насчёт свободы. Разве свобода — не хорошо? 
+ Not always! Too much freedom can lead to self-indulgence! 	 Не всегда! Избыток свободы может привести к распущенности! 
+ He knows about the danger of freedom as a lord. 	 Как владыка, он знает об опасности свободы. 
+ The Orc Lord warning you of the opposite sex. Yes. They are poisonous. Keep your distance. 	 Orc Lord предостерегает тебя насчёт противоположного пола. Да. Они ядовиты. Держи дистанцию. 
+ Especially a young one like you... You are too close to one. Cough. 	 Особенно такой юноша, как ты... Ты слишком близко к одному из них. Кхм. 
+ The Orc Lord is warning about destruction. He knows destruction very well because he is a master of destruction. 	 Orc Lord предостерегает о разрушении. Он хорошо знает разрушение, потому что он мастер разрушений. 
+ That's why he knows about the danger and misfortune destruction brings. Don't destroy thoughtlessly. You will end up destroying yourself as well. 	 Поэтому он знает об опасности и несчастье, которые несёт разрушение. Не разрушай бездумно. В итоге разрушишь и себя. 
+ Jack is warning you of lame jokes. When he finds one saying them, he tends to hit them with his stick. 	 Jack предостерегает тебя от несмешных шуток. Когда кого-то на этом ловит, обычно бьёт палкой. 
+ If you don't want to be hit, stop your lame jokes! 	 Если не хочешь, чтобы тебя ударили, хватит несмешных шуток! 
+ Jack is warning you about others' anger and that anger takes away happiness and kills a joke. 	 Jack предостерегает о чужом гневе: гнев отнимает счастье и убивает шутку. 
+ Anger only exhausts you. Keep your distance from anger and befriend jokes. Jack's word. 	 Гнев лишь изматывает. Держись от гнева подальше и дружи с шутками. Слово Jack. 
+ It seems like Jack is worried about excessive jokes. 	 Похоже, Jack беспокоится об избытке шуток. 
+ Jokes are fun, but too much will turn you into a ghost like him. 	 Шутки — это весело, но избыток превратит тебя в призрака, как он. 
+ Be careful. When Jack speaks like this, he playfulness is gone. 	 Будь осторожен. Когда Jack так говорит, от его игривости ничего не остаётся. 
+ Jokers enjoy giving opposite warnings. He says to enjoy sleeping in.	 Joker любят давать предостережения наоборот. Он говорит наслаждаться тем, что долго спишь.
+ I think you should wake up early. 	 Думаю, тебе стоит вставать рано. 
+ Jokers enjoy giving opposite warnings. He says to enjoy a midnight snack. 	 Joker любят давать предостережения наоборот. Он говорит наслаждаться ночными перекусами. 
+ Don't eat anything at night. Your stomach will hurt. 	 Ничего не ешь ночью. Будет болеть желудок. 
+ Jokers enjoy giving opposite warnings. 	 Joker любят давать предостережения наоборот. 
+ He says if someone has something you want, make it yours. 	 Он говорит: если у кого-то есть то, чего ты хочешь, забери себе. 
+ Need I say more? That's a dangerous thought!! 	 Нужно ещё что-то говорить? Это опасная мысль!! 
+ Joker enjoys giving opposite warnings. 	 Joker любит давать предостережения наоборот. 
+ What he is telling you is to not fear death. 	 Он говорит тебе не бояться смерти. 
+ If a Joker is saying this, be careful. There is no cure for thoughtless fools. 	 Если такое говорит Joker, будь осторожен. От бездумных дураков лекарства нет. 
+ The Hode can forgive others, but not those who hurt it. 	 Hode может простить другим, но не тем, кто ему навредил. 
+ You should also only not forgive those who hurt you. 	 Ты тоже не прощай только тех, кто тебе навредил. 
+ A small territory will ensure great happiness. 	 Небольшая территория обеспечит большое счастье. 
+ The Hode is warning you of voracious eating that made it sluggish. 	 Hode предостерегает от прожорливости, которая сделала его вялым. 
+ Eating is good, but the wild is a dangerous place. Leave your stomach partially empty. 	 Есть хорошо, но дикая природа — опасное место. Оставляй желудок немного пустым. 
+ So you can quickly respond to crises. 	 Чтобы быстро реагировать на кризисы. 
+ Eating is good, but the wild is a dangerous place. Leave your stomach partially empty.	 Есть хорошо, но дикая природа — опасное место. Оставляй желудок немного пустым.
+ If you are to the point of being warned by a Hode.. you must be one considerable person. 	 Если уж тебя предостерегает Hode.. ты, наверное, незаурядный человек. 
+ It says to do better.. I have no idea what it means. 	 Он говорит стараться лучше.. Понятия не имею, что это значит. 
+ The Bull warns of corruption. A lazy hedonist that is not diligent. 	 Вол предостерегает от распущенности. Ленивый гедонист, который не старается. 
+ He believes that is like a cancer cell that can't be removed. 	 Он считает это раковой клеткой, которую не удалить. 
+ Be careful to not have that kind of cell stuck on you. 	 Берегись, чтобы на тебе не завелась такая клетка. 
+ The bull is warning about ignorance about a crisis. 	 Вол предостерегает от пренебрежения кризисом. 
+ Not knowing that a crisis is a crisis is the most dangerous of all. 	 Не знать, что кризис — это кризис, опаснее всего. 
+ You will need to learn how to read danger. Accept the bull's advice. 	 Тебе нужно научиться распознавать опасность. Прими совет вола. 
+ The bull is warning of something that will make life sad. 	 Вол предостерегает о том, что сделает жизнь грустной. 
+ Sadness is a natural feeling, but don't let that put you down. 	 Грусть — естественное чувство, но не дай ей тебя подавить. 
+ A bull is an honest worker that cries even while it works. It knows that it must not be lazy about what it needs to do, even when expressing sadness. 	 Вол — честный трудяга, который плачет даже во время работы. Он знает, что нельзя лениться с тем, что нужно сделать, даже когда грустно. 
+ It seems like he wants to tell you this. 	 Похоже, он хочет сказать тебе именно это. 
+ The bull is warning about meat from watered cows. 	 Вол предостерегает о мясе накачанных водой коров. 
+ Saying that, that type of behavior will surely bring upon monsters' curses. 	 Говоря, что такое поведение непременно навлечёт проклятие монстров. 
+ I don't know why he would warn you about it.. Do you raise cattle by any chance? 	 Не знаю, почему он тебя об этом предостерегает.. Ты случайно не держишь скот? 
+ A warning is always a useful fortune. You can never lose anything. 	 Предостережение — всегда полезная судьба. Ничего не потеряешь. 
+ I hope you will be able to avoid misfortune with this warning. Then... 	 Надеюсь, с этим предостережением ты сможешь избежать несчастья. Тогда... 
+ Ok then. Young adventurer, may luck be with you... 	 Что ж. Юный искатель приключений, пусть удача будет с тобой... 
+ Monster card reading uses the cards of familiar monsters around us to get advice about our future, love, and many other things. 	 Гадание на картах монстров использует карты знакомых монстров вокруг нас, чтобы получить совет насчёт будущего, любви и многого другого. 
+ A fortuneteller like me takes a question from a person and asks the card. The card answers and I tell the person. 	 Гадалка, как я, берёт вопрос человека и спрашивает карту. Карта отвечает, а я передаю человеку. 
+ You should not get more than one card reading a day, and don't get one often since the card can get angry or confused. 	 Не стоит гадать больше одного раза в день и не стоит делать это часто, потому что карта может разгневаться или запутаться. 
+ Also, it can have a bad influence on your life, too! 	 А ещё это может плохо повлиять на твою жизнь! 
+ And... one more thing. 	 И... ещё одно. 
+ A card reading is only a reading... No matter how extraordinary the result may be, don't get too caught up with it. Bear that in mind. 	 Гадание — лишь гадание... Каким бы необычным ни был результат, не увлекайся слишком. Помни. 
+[Chocarle]	[Шокарле]
+ What brings you here today!? 	 Что привело тебя сюда сегодня!? 
+ I would like a Poring card reading. 	 Я хочу гадание на картах Poring. 
+ What is a Poring card reading? 	 Что такое гадание на картах Poring? 
+ Ah~ is that so! 	 А~ вот как! 
+ Solving the wonders of the future with these cute and adorable Poring cards! 	 Разгадываем чудеса будущего с этими милыми и очаровательными картами Poring! 
+ It is 1000z for each fortune! Shall we begin? 	 Каждое гадание — 1000z! Начнём? 
+ Yes. 	 Да. 
+ I would like to think about it once more. 	 Я хотел бы ещё раз подумать. 
+You don't even have 1000 zeny!	У тебя даже 1000 zeny нет!
+Nope, I can read cards for you!	Нет, я могу тебе погадать!
+Nope!	Нет!
+ Thank you~! Then we shall look into your fortune! 	 Спасибо~! Тогда посмотрим на твою судьбу! 
+ First, clear your mind! Just like washing when you wash dishes! 	 Сначала очисти разум! Как моешь посуду! 
+ Then~ gently think of your wish! 	 А потом~ нежно подумай о своём желании! 
+ (I'm curious about love!) 	 (Мне интересно о любви!) 
+ (I would like to do well in school!) 	 (Я хочу хорошо учиться!) 
+ (Will my friendship be intact?) 	 (Сохранится ли моя дружба?) 
+ (I want to know about my future self!) 	 (Хочу знать о себе в будущем!) 
+ (Will I make a lot of money?) 	 (Заработаю ли я много денег?) 
+ Ohh! Cute love fortune! Heh! Lets look at the cards! 	 О-о! Милая судьба в любви! Хе! Посмотрим на карты! 
+ Oh! Your lover is about to leave your side! Hold on tight! 	 О! Любимый человек вот-вот уйдёт от тебя! Держись крепко! 
+ Agh! You're about to give your soul to your loved one! Take it down a notch! 	 Ах! Ты вот-вот отдашь душу любимому человеку! Немного придержи! 
+ No! Your heart is about to leave your love! Catch it! 	 Нет! Твоё сердце вот-вот покинет любовь! Поймай его! 
+ Love is like juice in the forest! It is refreshing! Take care of your loved one! 	 Любовь — как сок в лесу! Она освежает! Береги любимого человека! 
+ Uh! You didn't share your juice with your loved one! What a shame! Take care of your loved one! 	 Ой! Ты не поделился соком с любимым человеком! Как жаль! Береги любимого человека! 
+ Why not share with your loved one? Don't be too greedy and try to keep it all! 	 Почему бы не поделиться с любимым человеком? Не будь жадным и не держи всё себе! 
+ Your love is going to have a crisis! Protect your love! 	 Твою любовь ждёт кризис! Защити свою любовь! 
+ Hee! Go after your love like a mole! Puhahaha! 	 Хи! Гоняйся за любовью, как крот! Пу-ха-ха-ха! 
+ Oh no! Your love is in danger! Run away from the menace! 	 О нет! Твоя любовь в опасности! Беги от угрозы! 
+ Oh no! You lost your loved one. And, nobody similar around you. Cheer up! 	 О нет! Ты потерял любимого человека. И рядом никого похожего. Не грусти! 
+ Ah! A sexy rival has appeared! Don't get sidetracked! 	 А! Появился соблазнительный соперник! Не отвлекайся! 
+ You are desperately searching for love! If you go beyond this desert, you can find love! 	 Ты отчаянно ищешь любовь! Если пройдёшь эту пустыню, найдёшь любовь! 
+ Prepare an event of love! They will be flying with happiness! 	 Устрой романтическое событие! Он(а) прямо будет летать от счастья! 
+ Love is sweet! Be careful not to get cavities! 	 Любовь сладкая! Берегись кариеса! 
+ Prepare a present for your love! They might get a heart attack because they will be overwhelmed with happiness! 	 Приготовь подарок для любимого человека! От счастья может случиться сердечный приступ! 
+ Don't be shy in front of your loved one! Love transcends everything! 	 Не стесняйся перед любимым человеком! Любовь превыше всего! 
+ Embrace every aspect of your loved one! That is true love! 	 Принимай любимого человека целиком! Это настоящая любовь! 
+ Love will blossom with a totally different person! Wow, so cool! 	 Любовь расцветёт с совсем другим человеком! Ого, как круто! 
+ No matter what other people say, run towards your loved one! One-track love! 	 Что бы ни говорили другие, беги к любимому человеку! Любовь в одну сторону! 
+ Go to your loved one with a present! They will be very happy! 	 Иди к любимому человеку с подарком! Он(а) очень обрадуется! 
+ Love requires health and strength! Exercise to become stronger! Power and love! 	 Любви нужны здоровье и сила! Тренируйся, чтобы стать сильнее! Сила и любовь! 
+ Even if you wish to approach your loved one, your body is discomforted! Take a break and rest! 	 Хоть ты и хочешь приблизиться к любимому человеку, тело не слушается! Отдохни! 
+ Love is bending yourself for someone! Service! Sacrifice! 	 Любовь — это уступать ради кого-то! Служение! Жертва! 
+ You will be meeting your lover's parents! Prepare well! 	 Ты встретишься с родителями любимого человека! Хорошо подготовься! 
+ Your relationship must be very happy as it seems you two are flying amongst the clouds! Very jealous! 	 Ваши отношения, наверное, очень счастливые, вы будто летаете в облаках! Очень завидую! 
+ Make an opportunity to be alone with each other! It will bring much happiness! 	 Найдите повод побыть наедине! Это принесёт много счастья! 
+ Uh oh! Someone is peeping at your love! Go scold them! 	 Ой-ой! Кто-то подглядывает за вашей любовью! Иди отругай их! 
+ Love blossoms from the foundation! Be true to the basics! 	 Любовь расцветает с основ! Будь верен основам! 
+ When your loved one is hurt, be by them! They will be very happy! 	 Когда любимый человек ранен, будь рядом! Он(а) очень обрадуется! 
+ One day, when you wake up, your loved one will leave a present! Be happy! 	 Однажды, проснувшись, увидишь подарок от любимого человека! Радуйся! 
+ Give lots~~ of presents to your loved one! Then you will experience many~ many good things! 	 Дари любимому человеку мно~ого подарков! Тогда тебя будет ждать мно~ого хорошего! 
+ Lean against a wall and await your love! *Boom* Love will appear! 	 Прислонись к стене и жди любовь! *Бум* Появится любовь! 
+ You must be lonely! It's ok, cheer up! 	 Тебе, наверное, одиноко! Ничего, не грусти! 
+ A fortune of love was told! What do you think! Do you like it? 	 Судьба в любви рассказана! Что скажешь! Понравилось? 
+ Even if you did not get the fortune you wished for, don't be do upset and simply go for your love! 	 Даже если судьба не та, на которую ты надеялся, не расстраивайся и просто иди к своей любви! 
+ Then, see you next time~~~~~ 	 Тогда до следующего раза~~~~~ 
+ Issues about studying is a serious matter! Lets take a look! Yap! 	 Учёба — серьёзное дело! Посмотрим! Ап! 
+ Agh! Don't die from studying! Take breaks while you're at it! You need some rest! 	 Ах! Не умри от учёбы! Делай перерывы! Тебе нужно отдохнуть! 
+ Oh, no! You're missing the main points! Figure out the essentials! 	 О нет! Ты упускаешь главное! Разберись в сути! 
+ Mmph! You're dying not to study! At times like this, a break is the best! 	 М-м! Ты прямо умираешь, так не хочешь учиться! В такое время перерыв — лучшее! 
+ Studying is just like hunting a monster in the desert. Resting for a little is the best. Understand? 	 Учёба — как охота на монстра в пустыне. Немного отдохнуть — лучшее. Понял? 
+ A nice cup of cold juice under the hot sun! Studying should be done like that, too! 	 Стакан холодного сока под жарким солнцем! Учиться нужно так же! 
+ Even though it is the desert, you seem to have a relaxed smile! Maybe you need to relax like this when studying as well! 	 Хоть и пустыня, а у тебя расслабленная улыбка! Может, и во время учёбы нужно так расслабляться! 
+ Your grades are in danger! You must study harder! 	 Твои оценки под угрозой! Нужно учиться усерднее! 
+ There may be a big crisis! Don't get too stressed just because you can't study! 	 Может быть большой кризис! Не напрягайся слишком лишь из-за того, что не можешь учиться! 
+ It is saying studying in the dark night can be dangerous! Careful when studying at night! 	 Карта говорит, что учиться тёмной ночью может быть опасно! Осторожно с учёбой ночью! 
+ Studying came to a strange place! It needs to find its original path! You can do it! 	 Учёба завела в странное место! Нужно найти свой путь! Ты сможешь! 
+ You're gazing at a smart friend with the eyes of a Poring! Heehee! Doing good! 	 Ты смотришь на умного друга глазами Poring! Хи-хи! Молодец! 
+ Eh? You're too smart! You're at a much higher level than your friends! Take a break! 	 Э? Ты слишком умный! Ты гораздо выше друзей! Отдохни! 
+ You will be rewarded for your accomplishments! It was worth the effort! 	 Тебя наградят за достижения! Усилия того стоили! 
+ Forget about studying for a moment and enjoy the party! It should be refreshing~! 	 Забудь на минутку об учёбе и наслаждайся вечеринкой! Освежит~! 
+ Study something that will make people happy! Future set! 	 Изучай то, что будет делать людей счастливыми! Будущее определено! 
+ If you're not sure of something, ask a friend! It's not something to be ashamed about! You can do it! 	 Если в чём-то не уверен, спроси друга! Нечего стесняться! Ты сможешь! 
+ Don't think that your head is empty! Because, you are smart! You can do it! 	 Не думай, что в голове пусто! Ведь ты умный! Ты сможешь! 
+ There's a phenomenon you don't understand! Do a little more research! You'll be able to figure it out soon! 	 Есть явление, которого ты не понимаешь! Исследуй немного больше! Скоро поймёшь! 
+ Don't get lazy about studying wherever you go! Seek the road of truth and go down it to find the answer! 	 Куда бы ни шёл, не ленись учиться! Ищи дорогу истины и иди по ней, чтобы найти ответ! 
+ You need strength to study! Get stronger! Running is a start! 	 Чтобы учиться, нужна сила! Стань сильнее! Начни с бега! 
+ You will become an admirable person because of all the effort put into studying! You must feel very worth while! 	 Ты станешь достойным человеком благодаря всем усилиям в учёбе! Наверное, чувствуешь, что это того стоит! 
+ Try studying the history of our country! From when the tiger started smoking! 	 Попробуй изучить историю нашей страны! С тех времён, когда тигр начал курить! 
+ You must be having a hard time studying because of all the pressure! Go out and get some fresh air! 	 Тебе, наверное, тяжело учиться из-за давления! Выйди подышать свежим воздухом! 
+ Your head seems to be heavy because of studying! You need a diversion! Put studying aside for a moment! 	 Голова, похоже, тяжёлая от учёбы! Тебе нужно отвлечься! Отложи учёбу на минутку! 
+ Try studying aerospace or meteorology! Don't you think it would be fun? 	 Попробуй изучать аэрокосмос или метеорологию! Разве не интересно? 
+ How about studying theology? You even get to study about angels! 	 Как насчёт богословия? Даже об ангелах будешь изучать! 
+ Study little by little and make yourself feel lighter! You can't study if you're overloaded with words! 	 Учись понемногу и облегчи себе! Нельзя учиться, когда перегружен словами! 
+ When studying, you should have a snack! It may seem trivial, but it is rather important! 	 Во время учёбы нужно перекусить! Может показаться мелочью, но это довольно важно! 
+ Even when you are sick, don't forget about studying! Where there is effort, there is bound to be good results! 	 Даже когда болеешь, не забывай об учёбе! Где усилия, там непременно хорошие результаты! 
+ Newton discovered gravity through a falling apple! Be wary of even the little things in your surroundings! 	 Ньютон открыл гравитацию благодаря упавшему яблоку! Обращай внимание даже на мелочи вокруг! 
+ Green is good for studying! Color your walls green or get a green drink! The lucky color! Green! 	 Зелёный хорош для учёбы! Покрась стены в зелёный или возьми зелёный напиток! Счастливый цвет! Зелёный! 
+ There is a jewel in your mind! You need to bring all the wisdom to life! Don't study bad things! 	 В твоём уме есть драгоценность! Нужно оживить всю мудрость! Не изучай плохого! 
+ You will receive good results from studying! You can focus on your current studies! 	 Учёба даст тебе хорошие результаты! Можешь сосредоточиться на текущей учёбе! 
+ Youve been told your study fortune! Was it a good one? 	 Тебе рассказали судьбу в учёбе! Хорошая была? 
+ But in studying, effort is more important than any type of fortune! 	 Но в учёбе усилия важнее любой судьбы! 
+ Try your best. Then, see you again! Byyyyyyyyyyyyyyyyeeeee~~byyyyeeee~ 	 Старайся. Тогда до встречи! Пока-а-а-а-а-а-а-а~~пока-а~ 
+ Relationships among friends is more difficult than people think! Lets use the cards to try and solve this complicated puzzle of friendship! 	 Отношения между друзьями сложнее, чем кажется! Разгадаем эту запутанную головоломку дружбы картами! 
+ Ah! Your friend has gone crazy! They need the heal of friendship! 	 А! Твой друг сошёл с ума! Ему нужно исцеление дружбой! 
+ Mmm! You both have gone crazy. You must overcome it through conversations! 	 М-м! Вы оба сошли с ума. Нужно преодолеть это разговорами! 
+ Agh! You are suffering because of your friend! Try opening your heart and be more lenient! 	 Ах! Ты страдаешь из-за друга! Попробуй открыть сердце и быть снисходительнее! 
+ You even split a pea between friends! Don't be so cruel. Reflect upon yourself and apologize! 	 Ты даже горошину делишь между друзьями! Не будь таким жестоким. Поразмысли над собой и извинись! 
+ Oh no! Your friend is ignoring you! Offer a bottle of juice to your friend! Your friendship may come back? 	 О нет! Друг тебя игнорирует! Предложи другу бутылку сока! Может, дружба вернётся? 
+ Eh!? What kind of friendship is this?! Hurry up and make up! 	 Э!? Что это за дружба?! Скорее миритесь! 
+Oh no?! This person is not your friend, but an enemy! You must be careful! 	О нет?! Это не друг, а враг! Будь осторожен!
+ Your friend is in danger! You must help your friend! 	 Твой друг в опасности! Ты должен помочь другу! 
+ Your friendship is on the verge of falling apart! Cast a shield around your friendship! 	 Ваша дружба на грани распада! Окружи дружбу щитом! 
+ One person is left out amongst your friends! Be more friendly! 	 Одного из друзей оставили в стороне! Будь приветливее! 
+ Your friend hit you! Don't cry even if it may hurt! Hurry and make up! 	 Друг тебя ударил! Не плачь, хоть и больно! Скорее миритесь! 
+ You must be alone! It must be hard to make friends! Try putting on a brighter face! 	 Ты, наверное, одинок! Наверное, трудно заводить друзей! Попробуй сделать лицо светлее! 
+ Give your friends a present! Your friendship will become deeper! 	 Подари друзьям подарок! Ваша дружба углубится! 
+ Prepare a hat to cover your friend's large head! They will be moved by your care! 	 Приготовь шляпу, чтобы прикрыть большую голову друга! Он будет тронут твоей заботой! 
+ A friend is waiting for you! Be nice to your friend! 	 Друг тебя ждёт! Будь добр к другу! 
+ Being close friends despite differences is true friendship! Shelter each other's differences! 	 Быть близкими друзьями несмотря на различия — настоящая дружба! Берегите различия друг друга! 
+ Your misunderstandings will be removed if you take the time to talk! Go have a conversation with your friend! 	 Недоразумения исчезнут, если найдёте время поговорить! Иди поговори с другом! 
+ When a friend is sick, visit them! They will be happy! For sure! 	 Когда друг болен, навести его! Он обрадуется! Точно! 
+ Go out and have some fun with your friend! Your friendship will surely get stronger! 	 Выйди развлечься с другом! Ваша дружба непременно окрепнет!
