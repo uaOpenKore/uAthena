@@ -17208,3 +17208,903 @@ Long Live Alchemists!	Хай живуть алхіміки!
 [Bebe]	[Бебе]
 again!	заради забави!
 else.	ще щось.
+A while ago I went out for a walk toward Mt. Mjolnir with my pet Savage Bebe. His name is NukNuk!	Нещодавно я гуляла в бік Mt. Mjolnir зі своїм улюбленцем Savage Bebe. Його звуть НукНук!
+We got attacked, but luckily we weren't hurt.	На нас напали, але, на щастя, ми не постраждали.
+Attacked?	Напали?
+About Mt.Mjolnir	Про Mt.Mjolnir
+I was walking up a narrow path, and out of the blue, a giant and ugly plant started to attack me and NukNuk!	Я йшла вузькою стежкою, і раптом велетенська потворна рослина почала атакувати мене й НукНука!
+I was so surprised, so me and NukNuk had to run away. I threw rocks at it, but I don't think I hurt it. It must have been really strong!	Я так здивувалася, що ми з НукНуком мусили тікати. Я кидала в неї камінням, але, здається, не поранила. Вона, мабуть, була дуже сильна!
+What really surprised me was the plant that attacked me was a huge flower with the face of a person! So, look out for those. They're dangerous!	Найбільше мене здивувало, що рослина, яка напала, була величезною квіткою з людським обличчям! Тож стережися їх. Вони небезпечні!
+Even though people are fascinated by the scenic beauty of Mt. Mjolnir, it's full of dangerous monsters!	Хоча люди захоплюються мальовничою красою Mt. Mjolnir, там повно небезпечних монстрів!
+There are Flowers, Insects, Bees, Butterflies and Moths that are big enough to kill you if you're not careful!	Там є квіти, комахи, бджоли, метелики й нічні метелики, досить великі, щоб тебе вбити, якщо не будеш обережний!
+Then again, most of these monsters won't hurt you if you don't attack first. But some of them will attack you once they see you!	Утім, більшість цих монстрів не чіпатиме тебе, якщо не нападеш першим. Але деякі нападуть, щойно побачать!
+By the way, where is my NukNuk...?	До речі, де мій НукНук...?
+NukNuk! Come out!	НукНуку! Виходь!
+[Stromme]	[Строммі]
+Even to a strong Swordman, the Insects or Mt. Mjolnir pose a considerable threat. You've got to know your enemy before engaging it in battle!	Навіть для сильного мечника комахи Mt. Mjolnir становлять чималу загрозу. Треба знати ворога, перш ніж вступати з ним у бій!
+About Insects	Про комах
+Honey Bees, Butterflies and Moths seem like simple creatures, but that doesn't mean you should underestimate them.	Медоносні бджоли, метелики й нічні метелики здаються простими створіннями, але це не означає, що їх слід недооцінювати.
+These Insects have evolved over time, and can counter attacks from threats like you adventurers!	Ці комахи з часом еволюціонували й можуть відбивати атаки таких загроз, як ви, шукачі пригод!
+There are also carnivorous Insects, such as praying Spiders, praying Mantises, and the millipede like Argiopes.	Є й хижі комахи, як-от павуки, богомоли й схожі на багатоніжок Argiope.
+These monsters have mutated and are too strong for a person at certain levels. You should especially watch out for Argiopes.	Ці монстри мутували й надто сильні для людини певних рівнів. Особливо стережися Argiope.
+Luckily, their eyesight is pretty bad, so it won't notice you if you walk a safe distance away from it.	На щастя, зір у них досить поганий, тож він тебе не помітить, якщо пройдеш на безпечній відстані.
+No matter how harmless and pretty insects are,	Хоч би якими безневинними й гарними були комахи,
+take heed to not touch them.	стережися їх чіпати.
+They are extremely strong unlike their innocent looking.	Вони надзвичайно сильні, на відміну від їхнього невинного вигляду.
+Don't belittle the livings in the Mt. Mjolnir.	Не недооцінюй мешканців Mt. Mjolnir.
+[Sylvia]	[Сильвія]
+I came all the way here from Prontera because I heard the Kafra Main Office was somewhere here in Al De Baran.	Я приїхала аж із Prontera, бо чула, що головний офіс Kafra десь тут, в Al De Baran.
+It shouldn't be that hard to find, but I'm awful at following directions. I always get lost, no matter how hard I try!	Його не має бути важко знайти, але я жахливо орієнтуюся. Завжди блукаю, хоч би як старалася!
+If that wasn't bad enough, I left my Magnifiers back in Prontera, so now I have to find someone to help me with these weapons I've got to appraise!	Мало того, я забула свої Magnifier у Prontera, тож тепер мушу шукати когось, хто допоможе оцінити цю зброю!
+Appraise?	Оцінити?
+That's very nice.	Дуже мило.
+Equipment that is dropped by monsters can't be equipped right away.	Спорядження, що дропають монстри, не можна вдягнути одразу.
+If you right-click the equippable item in the Item Inventory, you'll see that it is Unidentified and that Appraisal is needed. What to do?	Якщо клацнеш правою кнопкою на предмет спорядження в інвентарі, побачиш, що він Unidentified і потребує оцінки. Що робити?
+Well, in that case, you've gotta use ^3355FF Magnifier^000000!	Що ж, у такому разі використай ^3355FF Magnifier^000000!
+Even without a Blacksmith, Alchemist or Merchant in your party, you can appraise your equipment! Of course, a Magnifier is consumed each time you use one...	Навіть без коваля, алхіміка чи торговця в групі ти можеш оцінити спорядження! Звісно, Magnifier витрачається щоразу...
+Hey...	Гей...
+Was that a hint of sarcasm in your voice when you said that?	Мені почувся сарказм у твоєму голосі?
+[Issei]	[Іссей]
+Al De Baran is such a wonderful place with its romantic canals and classic architecture. I love nothing more than to stroll through this city with my beautiful girlfriend.	Al De Baran — чудове місце з романтичними каналами й класичною архітектурою. Найбільше люблю гуляти цим містом зі своєю красунею-дівчиною.
+You have a girlfriend?	У тебе є дівчина?
+End Conversation.	Завершити розмову.
+Is that so hard to believe?! Yeah, ask anyone! She really exists! Although, sometimes, just sometimes mind you, she gets too excited about weapons and armor.	Невже в це так важко повірити?! Так, спитай будь-кого! Вона справді існує! Хоча інколи, лише інколи, зауваж, вона надто захоплюється зброєю й бронею.
+I mean, instead of enjoying a romantic dinner, she'll just go on about how equipment dropped from monsters is higher quality than those sold in shops...	Тобто замість насолоджуватися романтичною вечерею, вона торочить, що спорядження з монстрів якісніше за крамничне...
+I mean, why should I care if equipment dropped by monsters tend to have more Slots?! I can't even kill a Poring!	Ну чого мене має хвилювати, що спорядження з монстрів зазвичай має більше слотів?! Я навіть Poring убити не можу!
+As you can see,	Як бачиш,
+I'm a lover,	я коханець,
+ not a fighter.	 а не боєць.
+So, you don't think of me stupid, do you?	То ти ж не вважаєш мене дурнем, правда?
+[Joo Jahk]	[Чу Джак]
+I'm a tourist	Я турист
+from Payon,	із Payon,
+the City of Forests.	Міста лісів.
+The tempature here in Al De Baran is very cool, probably because of the waterways. Do you think the water in the canals is drinkable?	Тут, в Al De Baran, дуже прохолодно, мабуть, через водні шляхи. Як гадаєш, воду з каналів можна пити?
+Well, it's too late for me, since I already drank some. Still, I'm a little worried...	Що ж, мені вже пізно, я трохи випив. Та все одно трохи хвилююся...
+Continue.	Далі.
+End conversation.	Завершити розмову.
+On one of my travels around Rune-Midgard, I've heard from a really high level Mage that physical attacks, or magic with Neutral Property, won't damage Spiritual Property monsters.	В одній зі своїх подорожей Rune-Midgard я чув від дуже високорівневого мага, що фізичні атаки чи магія Нейтральної стихії не шкодять монстрам стихії Привида.
+Maybe that advice will come in handy, now that you know that. Always remember the importance of the Properties of your skills and weapons when battling monsters.	Може, ця порада стане в пригоді, тепер, коли ти її знаєш. Завжди пам'ятай про важливість стихій твоїх навичок і зброї в боях із монстрами.
+On the other hand, the water I drank did taste pretty good. Hopefully it didn't have anything too weird in it...	З іншого боку, вода, яку я випив, була досить смачна. Сподіваюся, у ній не було нічого надто дивного...
+[Gavin]	[Гевін]
+Welcome!	Ласкаво просимо!
+The town of	Місто
+Al De Baran	Al De Baran
+welcomes you!	вітає тебе!
+Well, that might be an exaggeration. After all, it's just me that's welcoming you.	Ну, може, це перебільшення. Зрештою, вітаю тебе лише я.
+Hey there!	Привіт!
+Now, tell me about monsters.	А тепер розкажи про монстрів.
+Monsters...?	Монстрів...?
+Aren't we straying off topic a little bit? Ah, you must be one of those adventurers!	Чи не відхиляємося ми трохи від теми? А, ти, мабуть, із тих шукачів пригод!
+Can't get your mind off the job, eh? Alright, now there was some monster that I saw just recently...	Не можеш відволіктися від роботи, га? Гаразд, нещодавно я бачив одного монстра...
+Ah, now I remember! Just a few days ago, I saw a really interesting looking monster! It was a Poring with Angel's wings!	А, згадав! Кілька днів тому я бачив дуже цікавого на вигляд монстра! Це був Poring з ангельськими крилами!
+I swear! He was jumping around somewhere near Mt. Mjolnir with some ordinary Porings. I think he was, like, their leader.	Клянуся! Він стрибав десь біля Mt. Mjolnir зі звичайними Poring. Здається, він був їхнім ватажком.
+Awww...	Ох...
+Don't be too disappointed that there's only one person in your welcome wagon!	Не засмучуйся, що тебе вітає лише одна людина!
+[Nastasia]	[Настасія]
+Somewhere in the world there is an ^3355FFAssassin Guild^000000, where they teach people the subtle art of assassination.	Десь у світі є ^3355FFГільдія асасинів^000000, де навчають тонкого мистецтва вбивства.
+But isn't killing illegal? And do they even collect educational tutition?	Але хіба вбивати не протизаконно? І чи беруть вони взагалі плату за навчання?
+Continue conversation.	Продовжити розмову.
+Although Assassins benefit from being very quick and having lots of AGI, they should still have some DEX.	Хоча асасинам вигідно бути дуже швидкими й мати багато AGI, їм усе ж потрібно трохи DEX.
+DEX is especially important if you want to hit monsters with wings. Those monsters are quick moving and fast in attacking.	DEX особливо важливий, якщо хочеш влучати в крилатих монстрів. Ці монстри швидко рухаються й швидко атакують.
+In general, if you want to hit monsters that are as fast, or even faster, than you are, you're going to need some DEX.	Загалом, якщо хочеш влучати в монстрів, таких самих швидких, як ти, чи навіть швидших, тобі знадобиться DEX.
+It's usually said that in this world, nothing is free. Still, if you don't have to pay money to learn to be an Assassin...	Зазвичай кажуть, що в цьому світі нічого не буває задарма. Та все ж якщо за навчання на асасина не треба платити...
+[Bell Keeper]	[Хоронитель дзвону]
+I have been charged by the Committee of 'Heaven on Earth' to guard this entrance of the Clock Tower.	Комітет «Рай на землі» доручив мені охороняти цей вхід до Годинникової вежі.
+About Clock Tower.	Про Годинникову вежу.
+Quit.	Вийти.
+Every floor of this tower is connected to each other by a certain device we like to call 'Warp Gear.'	Усі поверхи цієї вежі з'єднані між собою пристроєм, який ми звемо «Warp Gear».
+Even though there are interconnecting warps everywhere in the Clock Tower, beware the 'Random Warp.'	Хоча в Годинниковій вежі всюди сполучні портали, стережися «Випадкового порталу».
+The 'Random Warp' will transport you to an unknown spot. Be advised if you don't want to suddenly be separated from your party...	«Випадковий портал» перенесе тебе в невідоме місце. Май на увазі, якщо не хочеш раптом відірватися від групи...
+Remember, Random Warps are shown in green on the mini-map. So keep your eyes peeled for that, as well as for those dangerous Clocks.	Пам'ятай: випадкові портали на мінікарті зелені. Тож пильнуй їх, а також небезпечні годинники.
+Please take heed that this Clock Tower is filled with extremely dangerous monsters.	Будь ласка, зважай, що ця Годинникова вежа повна надзвичайно небезпечних монстрів.
+[RS125]	[RS125]
+I may sound unhuman rather robotic	Може, я звучу не по-людськи, а радше як робот,
+however, I hope you will not be afraid of me. I am as humane as you are.	але сподіваюся, ти мене не боятимешся. Я такий самий людяний, як ти.
+I may have a machine heart and I may disturb you with loud noises from the heart,	Може, в мене механічне серце, і воно, може, турбує тебе гучним шумом,
+that will never stop me from running for future of Al De Baran.	але це ніколи не завадить мені бігти заради майбутнього Al De Baran.
+Listen to his story.	Вислухати його історію.
+It's been 3 years already.	Минуло вже 3 роки.
+My brother 996 used to be a short track athlete in the Al De Baran city field team.	Мій брат 996 був бігуном шорт-треку в міській збірній Al De Baran.
+Back then, people gave him a nickname, 'Al De Baran's Pco Peco',	Тоді люди прозвали його «Peco Peco з Al De Baran»
+for his amazingly fast legs...	за його неймовірно швидкі ноги...
+He became so popular for his exciting play,	Він став таким популярним завдяки захопливій грі,
+so everytime when the 'Al De Baran Turbo Track' was held once every 4 years,	що щоразу, як раз на 4 роки проводили «Al De Baran Turbo Track»,
+many people from all over the continent came to this city only to see my brother.	безліч людей з усього континенту приїздили сюди лише заради мого брата.
+I was his manager at the time and I was so stressed out because of his fans.	Тоді я був його менеджером і дуже потерпав від стресу через його фанатів.
+However, there is nothing last forever...	Однак ніщо не вічне...
+One day, a girl from Payon beat my brother from a game.	Одного дня дівчина з Payon перемогла мого брата у змаганні.
+My brother couldn't accept the fact that he lost the game	Мій брат не міг змиритися з поразкою,
+so he did too much of practice and had a serious heart attack.	тож надто багато тренувався й отримав тяжкий серцевий напад.
+He is still in bed.	Він досі прикутий до ліжка.
+I am my brother's only hope and the future of Al De Baran!	Я — єдина надія брата й майбутнє Al De Baran!
+Please wish me luck, I will beat her, 'Breezy Havana' from Payon!	Будь ласка, побажай мені удачі, я переможу її, «Breezy Havana» з Payon!
+I want to travel around the world one of thesedays.	Колись я хочу помандрувати світом.
+If I can see the ocean from the port of Alberta, it must be so wonderful.	Якби я міг побачити океан із порту Alberta, це було б так чудово.
+After the next year's athletic competition, I will go on a round-the-world tour with my brother.	Після наступних змагань я вирушу з братом у навколосвітню подорож.
+[Threatening-Looking Man]	[Грізний на вигляд чоловік]
+Hey, you don't come inside someone else's house without permission.	Гей, до чужої хати без дозволу не заходять.
+This is ridiculous!	Це просто смішно!
+How dare you to come inside of my house and talk to me as if that is a normal thing to do?	Як ти смієш заходити до моєї хати й говорити зі мною так, ніби це нормально?
+Hahahaha...chill out, I was just joking.	Ха-ха-ха... розслабся, я жартував.
+Continue	Далі
+You may know this already, but	Може, ти вже знаєш, але
+we have a system called, the mercenary system in this world.	в цьому світі є так звана система найманців.
+Yes, I am a mercenary soldier.	Так, я найманець.
+It is simple. You just pay for someone to aid you in fight.	Усе просто. Платиш комусь, щоб допомагав тобі в бою.
+Better mercenary soldier you want, more money you have to pay, you know?	Що кращого найманця хочеш, то більше доведеться платити, розумієш?
+Let's stop talking about boring stuffs.	Годі про нудне.
+I will tell you how you can find a good mercenary soldier.	Розповім, як знайти доброго найманця.
+Check its nose if it is clean and wet.	Перевір, чи чистий і вологий у нього ніс.
+A good mercenary soldier must have the wet nose	У доброго найманця ніс має бути вологий,
+because it shows that the soldier is at his best in health condition.	бо це показує, що найманець у чудовій формі.
+If the nose is dry, that means that he caught a cold.	Якщо ніс сухий, значить, він застудився.
+And don't forget to check the soldier's ankle.	І не забудь перевірити щиколотки найманця.
+The best mercenary soldier has thin ankles and a white neck!	У найкращого найманця тонкі щиколотки й біла шия!
+If he has long hair, it's better! If the hair is permed and wavy, that's perfect!	Якщо в нього довге волосся — ще краще! Якщо воно з хімічною завивкою й хвилясте — ідеально!
+Lastly, you have to check whether he is ready to serve you with quality service!	І наостанок перевір, чи готовий він служити тобі якісно!
+That means, he must do his best in aiding you in fight!	Тобто він має з усіх сил допомагати тобі в бою!
+Get out, now!	Геть звідси, негайно!
+If you a cop, show me a warrent,	Якщо ти коп — покажи ордер,
+if you are a member of my family, prove it with your birth mark!	якщо ти з моєї родини — доведи родимкою!
+[Friendly-Looking Man]	[Привітний на вигляд чоловік]
+You don't have to listen to a guy right next to my room.	Не слухай хлопця з сусідньої кімнати.
+Two years ago, he was in a mercenary training center and fell off from a tree	Два роки тому він був у навчальному центрі найманців і впав з дерева,
+while trying to gather a nut from it.	коли намагався зірвати з нього горіх.
+He keeps talking to himself loud and it gives me a headache...	Він постійно голосно говорить сам із собою, і в мене від цього болить голова...
+Gosh!	Боже!
+[Fussy Man]	[Метушливий чоловік]
+Aaaaarrrggghhh...I AM IN TROUBLE!	А-а-а-а-а... У МЕНЕ БІДА!
+My little chicken has left me!	Моє курчатко мене покинуло!
+Oh, my god! Oh, my god!	Боже мій! Боже мій!
+What do you call the chicken?	Як ви звете курчатко?
+I used to call it 'Amazing Picky'...	Я звав його «Дивовижний Піккі»...
+*Sob* What should I do! How could this happen!	*Схлип* Що мені робити! Як таке могло статися!
+Please, please help me to find my sweet little chicken!	Будь ласка, будь ласка, допоможіть знайти моє миле курчатко!
+What? That is such a boring name!	Що? Яке нудне ім'я!
+Don't be so ridiculous!	Не кажіть дурниць!
+'Amazing Picky' is the most wonderful and the most unique name	«Дивовижний Піккі» — найчудовіше й найунікальніше ім'я
+in this world, and my chicken deserves the name!	у світі, і моє курчатко його заслуговує!
+You don't care, do you?	Вам байдуже, так?
+I am only child in my family, so I have been thinking of my little chicken as my brother!	Я єдина дитина в родині, тож вважав своє курчатко братом!
+I want my chicken back...*Sob*	Хочу назад своє курчатко... *Схлип*
+[Master]	[Майстер]
+The Kafra Corporation Headquarters is located here in Al De Baran.	Штаб-квартира Kafra Corporation розташована тут, в Al De Baran.
+Do you know	Знаєш,
+what that means?	що це означає?
+That means those cute Kafra Employees come here for their lunch breaks! Isn't that great?!	Це означає, що милі працівниці Kafra приходять сюди на обідню перерву! Хіба не чудово?!
+Alright, then!	Гаразд, тоді!
+Pop Quiz Time!	Раптова вікторина!
+Who's your	Яка твоя
+favorite Kafra girl?	улюблена дівчина Kafra?
+Oh, and don't worry. I know that girls have some kind of opinion about how pretty other girls are.	О, і не хвилюйся. Я знаю, що дівчата теж мають думку про те, наскільки гарні інші дівчата.
+Awesome!	Чудово!
+No way, I ain't a perv.	Ні, я не збоченець.
+Alright, here we go!	Гаразд, починаймо!
+Choose your favorite Kafra Lady!	Обери улюблену працівницю Kafra!
+The original Kafra Mascot, the classic blue haired lady! Candidate Number One: ^3355FFPavianne^000000!	Оригінальний талісман Kafra, класична синьоволоса пані! Кандидатка номер один: ^3355FFPavianne^000000!
+Her graceful ponytail takes mens' breath away! The fan favorite amongst teen males! Candidate Number Two: ^5533FFBlossom^000000!	Її граційний хвостик перехоплює чоловікам подих! Улюблениця юнаків! Кандидатка номер два: ^5533FFBlossom^000000!
+Her long, straight hair, like silk from the East, is her charm point. Direct from Payon, it's Candidate Number Three: ^555555Jasmine^000000!	Її довге пряме волосся, наче шовк зі Сходу, — її родзинка. Прямо з Payon, кандидатка номер три: ^555555Jasmine^000000!
+A tomboy with bright orange, shortly cut hair. Candidate Number Four: ^1133DDRoxie^000000!	Шибайголова з яскраво-помаранчевим коротким волоссям. Кандидатка номер чотири: ^1133DDRoxie^000000!
+Intelligent, sophisticated and never seen without her luxurious glasses. It's Candidate Number Five: ^33FF55Leilah^000000!	Розумна, витончена й ніколи без розкішних окулярів. Кандидатка номер п'ять: ^33FF55Leilah^000000!
+Pretty, cute and fresh faced. Although She looks young and immature,She's the best staff!	Гарненька, мила й свіжа. Хоч вона й виглядає юною й незрілою, вона найкраща працівниця!
+Candidate Number (6) ^AAAA00Curly Sue^000000 !!	Кандидатка номер (6) ^AAAA00Curly Sue^000000 !!
+(1) Pavianne	(1) Pavianne
+(2) Blossom	(2) Blossom
+(3) Jasmine	(3) Jasmine
+(4) Roxie	(4) Roxie
+(5) Leilah	(5) Leilah
+(6) Curly Sue	(6) Curly Sue
+Oh~	О~
+So you're a lover of classics. I respect that very much.	То ти поціновувач класики. Дуже це поважаю.
+I'll also guess that you tend to enjoy the original movie more than sequels, and dislike bad imitations. Am I right?	Ще здогадаюся, що оригінальний фільм тобі подобається більше за сиквели, а погані наслідування ти не любиш. Я правий?
+Hmmm...	Гм-м...
+Blossom strikes me as the girl-next-door type. So I guess that's the type of girl you're attracted to, eh?	Blossom здається мені дівчиною із сусіднього двору. Мабуть, саме такі тебе й приваблюють, га?
+So...	Отже...
+Long, luxurious hair is important to you, hmm? I suppose it such hair makes a woman look quite elegant.	Довге розкішне волосся для тебе важливе, га? Мабуть, таке волосся робить жінку досить елегантною.
+Ah, so you tend to like active, spontaneous types. I can understand that...	А, то тобі подобаються активні, безпосередні. Я це розумію...
+Since Roxie isn't exactly the demure housewife type, you probably have an open mind when it comes to defining femininity, right?	Оскільки Roxie не зовсім скромна домогосподарка, ти, мабуть, широко дивишся на те, що таке жіночність, так?
+Ah, so you like the intellectual type. That's good, that's good.	А, то тобі подобаються інтелектуалки. Це добре, це добре.
+Still, that Leilah can be cold as stone sometimes. I've seen her shrug off many young men and crush even more hearts!	Та все ж Leilah часом буває холодна як камінь. Я бачив, як вона відшила багатьох юнаків і розбила ще більше сердець!
+Say whaaat?!	Що-о-о?!
+She's too young!	Вона надто юна!
+But I worked so hard on this delightful survey! Come now, be a sport! Admiring a pretty woman is like appreciating fine art.	Але я так старався над цим чудовим опитуванням! Ну ж бо, не будь занудою! Милуватися гарною жінкою — як милуватися витонченим мистецтвом.
+[Kafra Pavianne]	[Kafra Pavianne]
+Welcome! I'm Pavianne,	Ласкаво просимо! Я Pavianne,
+one of the senior Kafra Employees. The Kafra Corporation Service is always trying to satisfy 100 % of our customers' expectations.	одна зі старших працівниць Kafra. Служба Kafra Corporation завжди прагне на 100 % виправдати очікування клієнтів.
+Due to a change in customer support policy, we no longer accept Kafra Passes. However, we are offering refunds for our customers who still possess these passes.	Через зміну політики обслуговування ми більше не приймаємо Kafra Pass. Однак ми повертаємо кошти клієнтам, у яких ці перепустки ще є.
+Sell Kafra Pass	Продати Kafra Pass
+Alright, bye~	Гаразд, бувай~
+I'm sorry,	Вибачте,
+but you don't	але у вас немає
+have any Kafra Passes.	жодного Kafra Pass.
+Let's see...	Подивімося...
+You have 1 Kafra Pass.	У вас 1 Kafra Pass.
+You can sell that pass to us for 2000 zeny. Would you like to sell this Kafra Pass back to the Kafra Corporation?	Ви можете продати нам цю перепустку за 2000 zeny. Бажаєте продати цей Kafra Pass назад Kafra Corporation?
+I'm sorry, but you don't have any Kafra Passes.	Вибачте, але у вас немає жодного Kafra Pass.
+Thank you.	Дякуємо.
+Thank you,	Дякуємо,
+have a good day.	гарного дня.
+[Kafra Blossom]	[Kafra Blossom]
+Welcome to the	Ласкаво просимо до
+Kafra Corporation.	Kafra Corporation.
+The Kafra Employees are	Працівниці Kafra
+always here to serve you.	завжди до ваших послуг.
+We appreciate your continued use of the Kafra Service. Please feel free to ask me if you have any questions.	Дякуємо, що й далі користуєтеся службою Kafra. Якщо маєте питання, сміливо питайте.
+How does Kafra Storage work?	Як працює сховище Kafra?
+How do you teleport people?	Як ви телепортуєте людей?
+Well, adventurers like yourself can place items into Kafra Storage, so that you don't have to carry all of your stuff around.	Що ж, такі шукачі пригод, як ви, можуть класти предмети до сховища Kafra, щоб не носити всі речі із собою.
+Now, the Kafra Storage Window is separated into three tabs into which items are automatically sorted.	Вікно сховища Kafra поділене на три вкладки, між якими предмети розподіляються автоматично.
+The ^3355FFItem^000000, ^3355FFEquip^000000, and ^3355FFEtc^000000 tabs work just like the tabs in your character Item Inventory.	Вкладки ^3355FFItem^000000, ^3355FFEquip^000000 і ^3355FFEtc^000000 працюють так само, як вкладки в інвентарі персонажа.
+Multiple items of the same type will only take up one Slot in the Item and Etc. tabs. For example, 324 Jellopies would take up only one Slot, and 22 Red Potions would take another Slot.	Кілька однакових предметів займають лише один слот у вкладках Item і Etc. Наприклад, 324 Jellopy займуть лише один слот, а 22 Red Potion — ще один.
+However, in the Equip tab, each and every single item takes up its own Slot. I guess that's because each and every single equipment can be uniquely upgraded by forging or through Cards.	Однак у вкладці Equip кожен предмет займає власний слот. Мабуть, тому, що кожне спорядження можна унікально покращити куванням чи картами.
+There's a total of 300 Slots for all three item categories in the Kafra Storage, so it might be helpful to remember that.	У сховищі Kafra загалом 300 слотів на всі три категорії, тож варто це пам'ятати.
+Oh, I get that question all the time. '^CC0066Oh Blossom, how do you do it?^000000' Well...	О, мене весь час про це питають. «^CC0066Ох, Blossom, як ви це робите?^000000» Ну...
+Well, I couldn't really go too much into detail, of course. That's confidential information. But I can tell you our teleportation works through a mix of magic and technology.	Звісно, я не можу вдаватися в подробиці. Це конфіденційна інформація. Але можу сказати, що наш телепорт працює завдяки поєднанню магії й технологій.
+Also, the Kafra girls alone can't teleport our customers. We just receive and process your teleportation request.	А ще самі дівчата Kafra не можуть телепортувати клієнтів. Ми лише приймаємо й обробляємо ваш запит на телепорт.
+Behind the scenes, skilled professionals and technicians are working 24 hours a day to ensure that you teleport quickly and safely to your destination.	За лаштунками вправні фахівці й техніки працюють цілодобово, щоб ви швидко й безпечно телепортувалися до місця призначення.
+Anyway, I hope you enjoy your visit here in the Kafra Corporation Headquarters.	Хай там як, сподіваюся, вам сподобається візит до штаб-квартири Kafra Corporation.
+Oh Mansoo...	Ох, Мансу...
+[Kafra Jasmine]	[Kafra Jasmine]
+The Kafra service is	Служба Kafra
+always on your side.	завжди на вашому боці.
+Thank you for coming all the way to visit us at the Kafra Corporation Headquarters here in Al De Baran!	Дякуємо, що завітали до нас у штаб-квартиру Kafra Corporation тут, в Al De Baran!
+The Kafra Service is always behind our customers with a dependable reputation that has been established over five thousand, eight hundred years...	Служба Kafra завжди підтримує клієнтів із надійною репутацією, що складалася протягом п'яти тисяч восьмисот років...
+What?! I can't believe that!	Що?! Не може бути!
+Ahh~ Shut Up!	Ах~ Замовкни!
+Your service is great!	Ваше обслуговування чудове!
+What?!	Що?!
+I can't	Не може
+believe that!	бути!
+FIVE THOUSAND AND EIGHT HUNDRED YEARS?! THAT'S INSANE!	П'ЯТЬ ТИСЯЧ ВОСЬМИСОТ РОКІВ?! ЦЕ БОЖЕВІЛЛЯ!
+Arrrrghh! Shut up and listen! It took me a week to memorize all this! My memory isn't as good as the other Kafra Employees...!	А-а-аргх! Замовкни й слухай! Я тиждень це все завчала! У мене пам'ять гірша, ніж в інших працівниць Kafra...!
+Now, um...	Отже, е-е...
+As I was saying, the Kafra Corporation was founded eight thousand, five hundred years ago by, um, Emilio Alexander Kafra... Inventor of the word 'Kafra?'	Як я казала, Kafra Corporation заснував вісім тисяч п'ятсот років тому, е-е, Еміліо Александр Kafra... винахідник слова «Kafra»?
+He...	Він...
+He was a great man. He... Argh! I can't remember!	Він був великою людиною. Він... Аргх! Не пам'ятаю!
+Oh no...!	О ні...!
+This can't be the right story! Five million, eight hundred years?! It's impossible!	Не може ця історія бути правильною! П'ять мільйонів восьмисот років?! Неможливо!
+Listen...	Слухай...
+Punk.	Шмаркачу.
+I was a member of the Kafra Garrison before joining the Kafra Service Team. My specialty was ^990000Magnum Break^000000, so if you know what's good for you, don't mess with me.	До служби Kafra я була в гарнізоні Kafra. Моя спеціалізація — ^990000Magnum Break^000000, тож якщо тобі дороге здоров'я, не зв'язуйся зі мною.
+I'm trying my best to live as quietly and as femininely as I can, so don't make me break your knuckles! You got it?!	Я з усіх сил намагаюся жити тихо й жіночно, тож не змушуй мене ламати тобі кісточки! Ясно?!
+Hooray!	Ура!
+That's great news to hear. We're always working hard to make sure that our customers are satisfied with the services that we provide.	Як приємно це чути. Ми завжди старанно працюємо, щоб клієнти були задоволені нашими послугами.
+[Kafra Roxie]	[Kafra Roxie]
+Welcome~!	Ласкаво просимо~!
+The Kafra Corporation will always support Rune-Midgard's adventurers with our excellent services.	Kafra Corporation завжди підтримуватиме шукачів пригод Rune-Midgard своїми чудовими послугами.
+My name is Roxie!	Мене звуть Roxie!
+I hope you enjoy	Сподіваюся, вам
+your visit here in	сподобається візит до
+Kafra Corporation's	штаб-квартири
+Headquarters.	Kafra Corporation.
+I'm here to answer any of your questions regarding Kafra Corporations policies, as well as take note of any of your feedback.	Я тут, щоб відповісти на будь-які питання про правила Kafra Corporation і вислухати ваші відгуки.
+Kafra Policies	Правила Kafra
+I love Kafra!	Я люблю Kafra!
+So, you'd like more details on our policies and eligibility for our services? What would you like me to explain?	То ви хочете дізнатися більше про наші правила й умови користування послугами? Що вам пояснити?
+Kafra Storage	Сховище Kafra
+Cart Rental	Оренда візка
+Actually, never mind.	Власне, не треба.
+As you probably already know, our customers must have at least Basic Skill level 6 in order to use the Kafra Storage.	Як ви, мабуть, знаєте, щоб користуватися сховищем Kafra, клієнти мають мати щонайменше 6 рівень Basic Skill.
+As for the reason for this certain policy, we've had problems with young, fresh faced Novices that would put everything into their Storage.	Щодо причини цього правила: у нас були проблеми з юними зеленими новачками, які клали до сховища все.
+Now you remember your days as a Novice. Everything was new and exciting, but zeny was scarce. Well, a lot of Novices would even put their weapons and armor in Kafra Storage.	Згадайте свої дні новачка. Усе було нове й захопливе, але zeny бракувало. Так от, багато новачків клали до сховища Kafra навіть зброю й броню.
+However, by this time, they've already spent what little zeny they had to open their Storage. But they don't have enough to access their Storage again!	Однак на той час вони вже витратили ті крихти zeny, що мали, щоб відкрити сховище. І на повторний доступ до сховища їм не вистачало!
+So, these weaponless, armorless Novices must fight monsters with their bare hands until they gather the zeny to open their Kafra Storage again!	Тож ці новачки без зброї й броні мусили битися з монстрами голими руками, поки не назбирають zeny, щоб знову відкрити сховище Kafra!
+It's a silly mistake, to be sure, but we here at Kafra Corporation value human life, and decided on the Basic Skill Level 6 Requirement to prevent this kind of mishap.	Безглузда помилка, звісно, але ми в Kafra Corporation цінуємо людське життя й запровадили вимогу 6 рівня Basic Skill, щоб запобігти таким прикрощам.
+As you may know, the Kafra Corporation has a special relationship with the Merchant Guild, as well as the Blacksmith and Alchemist guilds in Rune-Midgard.	Як ви, можливо, знаєте, Kafra Corporation має особливі стосунки з Гільдією торговців, а також із гільдіями ковалів і алхіміків Rune-Midgard.
+The Kafra Corporation only rents Carts to Merchants, Blacksmiths and Alchemists since these job associations have a special contract with us.	Kafra Corporation здає візки лише торговцям, ковалям і алхімікам, бо ці професійні об'єднання мають із нами особливий договір.
+Also, it'd be really impractical to rent carts out to people who couldn't create or sell goods.	До того ж здавати візки людям, які не можуть створювати чи продавати товари, було б дуже непрактично.
+As for Super Novices, well, we're really not supposed to rent carts to them since the Super Novice Society in Al De Baran doesn't have a contract with us.	Щодо Super Novice — нам, власне, не належить здавати їм візки, бо Товариство Super Novice в Al De Baran не має з нами договору.
+If a Kafra Employee rented a Cart to a Super Novice, she'd probably get in big trouble with Leilah...	Якби працівниця Kafra здала візок Super Novice, їй, мабуть, добряче влетіло б від Leilah...
+Oh, alright~!	О, гаразд~!
+If you have any questions,	Якщо маєте питання,
+please let me know!	будь ласка, звертайтеся!
+Thank you!	Дякую!
+It's great to know that we're appreciated by our customers! All of us are working hard to make sure that our service meets your standards of excellence~	Так приємно знати, що клієнти нас цінують! Ми всі старанно працюємо, щоб наша служба відповідала вашим високим стандартам~
+[Kafra Curly Sue]	[Kafra Curly Sue]
+Hello, hello!!	Привіт, привіт!!
+I'm Curly Sue,	Я Curly Sue,
+the newest member	найновіша працівниця
+of the Kafra Staff!	Kafra!
+I may still need to learn more about serving our customers, but I'm always doing my best!	Мені ще треба вчитися обслуговувати клієнтів, але я завжди стараюся!
+Where's your mommy, kid?	Де твоя мама, малеча?
+Waaaaaaah~!	Ва-а-а-а-а~!
+I'm not a kid!	Я не дитина!
+Here at Kafra Corporation, we are all doing our very best to give you the excellent service that you expect from us.	Ми в Kafra Corporation з усіх сил стараємося надавати вам чудове обслуговування, на яке ви від нас чекаєте.
+[Kafra]	[Kafra]
+Each Kafra will allow you to trade in reserve points of varying amounts.  I can trade in reserve points starting from ^2222FF100 pts up to 3000 pts^000000.	Кожна Kafra дозволяє обміняти різну кількість накопичених балів. Я обмінюю накопичені бали від ^2222FF100 до 3000^000000.
+Here you are.	Ось, будь ласка.
+^0000FF1st Lottery Opportunity!!^000000	^0000FFПерша лотерейна нагода!!^000000
+I'm sorry but you do not have enough reserve points for that selection.	Вибачте, але для цього варіанта у вас бракує накопичених балів.
+^0000FF2nd Lottery Opportunity!!^000000	^0000FFДруга лотерейна нагода!!^000000
+Please come back anytime when you have more reserve points.	Будь ласка, повертайтеся будь-коли, як матимете більше накопичених балів.
+You can get free gifts by using your ^FF5533special reserve points^000000 in the ^3355FFSpecial Kafra Gift Event^000000!!	Ви можете отримати безкоштовні подарунки за ^FF5533особливі накопичені бали^000000 в ^3355FFОсобливій подарунковій акції Kafra^000000!!
+Would you like to use your points?	Бажаєте використати бали?
+Yes I would.	Так, бажаю.
+Maybe next time.	Може, наступного разу.
+Make a choice and test your luck!	Обирайте й випробуйте удачу!
+5000pts = 1st Lottery Chance!	5000 балів = перша лотерейна нагода!
+7000pts = 2nd Lottery Chance!	7000 балів = друга лотерейна нагода!
+10000pts = 3rd Lottery Chance!	10000 балів = третя лотерейна нагода!
+Cancel	Скасувати
+I'm sorry dear but you do not have enough points for this selection.	Вибачте, любчику, але для цього варіанта у вас бракує балів.
+No problem.  Collect more and more special reserve points by using the Kafra Services found throughout Rune Midgard.	Без проблем. Збирайте ще більше особливих накопичених балів, користуючись послугами Kafra по всьому Rune Midgard.
+Thank you for using Kafra Corp. services.	Дякуємо, що користуєтеся послугами Kafra Corp.
+You have the unique opportunity to win a prize sent down from the heavens themselves!!	У вас унікальна нагода виграти приз, посланий самими небесами!!
+Don't miss this one and only chance! Now dear, are you ready?	Не пропустіть цю єдину нагоду! Ну що, любчику, готові?
+How many times do you want the Lottery Machine to spin? You can choose up to 5 times.	Скільки разів крутнути лотерейну машину? Можна обрати до 5 разів.
+Ok~ Let me check the results~ guess what it is?	Гаразд~ Перевірмо результати~ вгадаєте, що там?
+^FF0000Lets see.... This is...!!^000000	^FF0000Подивімося.... Це...!!^000000
+WOW!!!!..... You win!!! 1st Prize~! Congratulations~~ You got the 1st prize~~	ОГО!!!!..... Ви виграли!!! Перший приз~! Вітаю~~ Ви отримали перший приз~~
+Oh! WOW! You've won the 2nd prize! Congratulations!!	О! ОГО! Ви виграли другий приз! Вітаю!!
+Congratulations! You've won the 3rd prize.	Вітаю! Ви виграли третій приз.
+You've won the 4th prize.	Ви виграли четвертий приз.
+You've won the 5th prize.	Ви виграли п'ятий приз.
+[Lottery Machine]	[Лотерейна машина]
+(rumble~rumble~rumble~)...	(дрр~дрр~дрр~)...
+[Gatekeeper Boy]	[Хлопчик-воротар]
+Welcome to	Ласкаво просимо до
+Kinase - Blue Gallino	Kinase - Blue Gallino
+The one of Local Speciality in Aldebaran.	Одна з місцевих принад Aldebaran.
+Please go back.	Будь ласка, поверніться.
+Homeland of Alchemy,Aldebaran!	Батьківщина алхімії — Aldebaran!
+Long Time ago, there were	Давним-давно жили
+3 Legendary Alchemists...They are	3 легендарні алхіміки... Це
+Bruke Seimer	Брюк Сеймер,
+Philip Warisez	Філіп Варізез
+And ..	І ..
+Romero Specialre!	Ромеро Спешалре!
+This venerable architecture is	Ця шановна споруда —
+their masterpiece.	їхній шедевр.
+I assume you would feel something unusual	Гадаю, ти відчув щось незвичайне
+While on the way to this floor,	дорогою на цей поверх,
+Every feature of This Clocktower 	Кожна деталь цієї Годинникової вежі
+Consists of Mysterious Ancient Magics.	складається з таємничої давньої магії.
+If you just wander around here,	Якщо просто никатимеш тут
+ without any intention	 без жодної мети,
+By any means,	то неодмінно
+You will meet with a mishap	спіткає лихо
+by Gatekeeper Creatures.	від створінь-вартових.
+Please be careful ..	Будь ласка, обережно ..
+Ancient Alchemists	Давні алхіміки
+Sealed the Gate of 4th Floor using an Alchemistic Device 	запечатали ворота 4-го поверху алхімічним пристроєм,
+To keep something	щоб уберегти дещо
+From Evil Creatures and Human Enemies.	від злих створінь і людей-ворогів.
+To go through this door	Щоб пройти крізь ці двері,
+It needs a Key.	потрібен ключ.
+That Key has rumored to be possessed by Gatekeeper Creatures	Кажуть, той ключ мають створіння-вартові,
+Prowling around here.	що блукають тут.
+The Key is the Intensiveness of Ancient Alchemy,	Ключ — це зосередження давньої алхімії;
+By hearsay When used once,	кажуть, використаний раз,
+It will be released from being spelled	він звільниться від чар
+And be disapeared.	й зникне.
+If that key	Якщо той ключ
+Comes into your porssession,	потрапить до тебе,
+Please show me.	будь ласка, покажи мені.
+The one who possesses the Key	Той, хто має ключ,
+Will have access to go through	зможе з власної волі
+This Gate with his own will!	пройти крізь ці ворота!
+I will give you a chance.	Я дам тобі нагоду.
+Hmm! I already felt that you are not an Ordinary person,	Гм! Я одразу відчув, що ти не звичайна людина,
+Now it seems to be successful in Speculation.	і, схоже, здогад справдився.
+Please,You may enter.	Будь ласка, можеш увійти.
+May God bless you ..	Хай Бог благословить тебе ..
+Unfortunately you don't have a privilege	На жаль, у тебе немає права
+To enter this Gate ..	входити в ці ворота ..
+You won't be able to go through	Ти не зможеш пройти,
+As long as Ancient Alchemists	поки давні алхіміки
+ Don't grant you.	 тобі не дозволять.
+This Clock Tower	Ця Годинникова вежа —
+Is the place where the 3 Ancient Legendary Alchemists	місце, де 3 давні легендарні алхіміки
+Has left their Spirits and Skills.	залишили свій дух і вміння.
+Please Do not Scribble or Damage on the Interior.	Будь ласка, не пишіть на стінах і не псуйте інтер'єр.
+[Walter Moers]	[Волтер Моерс]
+Hey, there.	Гей, привіт.
+Have you ever heard that there	Ти колись чув, що є
+are totally different countries	зовсім інші країни,
+than the Rune-Midgard Kingdom?	ніж королівство Rune-Midgard?
+About Amatsu...	Про Amatsu...
+Go to Amatsu	Вирушити до Amatsu
+If you are tired of your daily	Якщо тобі набридло повсякденне
+life, take a trip to a distant	життя, вирушай у подорож до далекої
+country across the ocean.	країни за океаном.
+Someplace like, oh I don't know,	Кудись на кшталт, ну не знаю,
+Amatsu~	Amatsu~
+I heard that a drifting ship	Я чув, що її випадково відкрив
+accidently discovered it...	корабель, який збився з курсу...
+The ship was totally destroyed	Корабель геть розтрощила
+by a raging storm in heavy fog.	лютий шторм у густому тумані.
+Anyway, the ship was wrecked	Хай там як, корабель викинуло
+on the beach. It was there	на берег. Саме там
+he arrived at a town called	він дістався міста під назвою
+Amatsu.	Amatsu.
+The towners took pity on him	Місцеві зжалилися над ним
+and took care of this wounds.	й вилікували його рани.
+He lived there until he finished	Він жив там, доки не закінчив
+making a map.	складати мапу.
+He passed away when he returned	Він помер, коли повернувся
+to Rune-Midgard. Fortunately,	до Rune-Midgard. На щастя,
+the map was given to our king,	мапу передали нашому королю,
+King Tristan III announced	Король Трістан III оголосив,
+that he would reward any	що винагородить кожного,
+person brave enough to venture to	хто наважиться вирушити до
+Amatsu, and spread copies of this	Amatsu, і розповсюдив копії цієї
+map.	мапи.
+Many Brave and adventurous	Багато хоробрих і завзятих
+sea captains took the	капітанів прийняли
+challenge. Great fortune could	виклик. На торгівлі з Amatsu
+be made in trade with Amatsu, as	можна було заробити статки,
+well as the rewards from King	а ще й нагороди від короля
+However, they all failed!	Однак усі вони зазнали невдачі!
+To overcome various currents	Щоб подолати різні течії
+and bad weather, lots of	й негоду, потрібно багато
+experience is required. But they	досвіду. Але їх усіх
+were all blinded by their greed...	засліпила жадібність...
+Finally, a great man discovered	Зрештою одна велика людина відкрила
+the perfect sealane to Amatsu...	ідеальний морський шлях до Amatsu...
+Right! That is me. Sir Walter	Так! Це я. Сер Волтер
+Moers. I started the trade with	Моерс. Я започаткував торгівлю з
+Amatsu! Hahaha! Well, that's all	Amatsu! Ха-ха-ха! Ну, от і все
+about Amatsu.	про Amatsu.
+I made good money from trades	Я роками добре заробляв на торгівлі,
+for years, and now I'm interested	а тепер мене цікавить
+in tourism. If you want to go to	туризм. Якщо хочеш до
+Amatsu, let me know~!	Amatsu, дай знати~!
+Oh yeah? It's a long way to	О, так? До Amatsu
+Amatsu. That's why we are	далека дорога. Тому ми
+charging a fare. You don't think	беремо плату. Ти ж не думаєш,
+that crossing oceans and currents	що перетинати океани й течії
+is easy, do you?	легко, правда?
+10,000 zeny for a round-trip! I've	10 000 zeny туди й назад! У мене
+got a stately room in a sturdy and	для тебе розкішна каюта на міцному й
+safe trade ship for you. It is a	безпечному торговому кораблі. Це
+reasonable fare when you consider	розумна ціна, якщо зважити,
+that this isn't a one way trip.	що це не подорож в один бік.
+Shall we go now? You didn't forget	Вирушаємо? Ти ж не забув
+the fare, right? Let's go.	плату, правда? Рушаймо.
+If you are an adventurer,	Якщо ти шукач пригод,
+this is a great chance	це чудова нагода
+to experience a different	пізнати іншу
+culture...Well, it is up to you.	культуру... Що ж, вирішувати тобі.
+Did you forget what I said?	Забув, що я казав?
+10,000 zeny. If you can't come up with enough zeny,	10 000 zeny. Якщо не можеш назбирати zeny,
+hunt around the Sunken Ship,	пополюй довкола Sunken Ship
+and hope for some luck hunting treasure...	й сподівайся на удачу в пошуках скарбів...
+and get enough zeny	і назбирай досить zeny
+Alright, I will start the engine!	Гаразд, запускаю двигун!
+You came... Did you enjoy	Ти прийшов... Сподобалася
+your trip to Amatsu...?	подорож до Amatsu...?
+Alright, I will take you	Гаразд, відвезу тебе
+back to Alberta.	назад до Alberta.
+Back to Alberta	Назад до Alberta
+Well, take your time.	Що ж, не поспішай.
+The ship to Alberta is	Корабель до Alberta
+always ready to depart...	завжди готовий до відплиття...
+Let's go then. You must have	Тоді рушаймо. Тобі, мабуть,
+so many things to talk about,	є про що розповісти,
+right? All aboard now.	правда? Усі на борт.
+[John]	[Джон]
+Hey.	Гей.
+You seem like me,	Ти, схоже, як і я,
+not a native of Amatsu	не з Amatsu
+I have been here	Я тут
+doing business for almost 5 years	веду справи вже майже 5 років
+Even during the first time 	Ще з тих часів, коли
+the kingdom of Rune-Midgard	королівство Rune-Midgard
+traded with Amatsu.	уперше почало торгувати з Amatsu.
+I thought of the 'Lucky Bum'!	Я вигадав «Щасливого волоцюгу»!
+I want to start something	Хочу почати щось
+unique that the others won't do.	унікальне, чого інші не робитимуть.
+So I decided	Тож я вирішив
+to come to Amatsu	приїхати до Amatsu,
+and learn how to make the food here,	навчитися готувати тутешню їжу,
+then return home	а тоді повернутися додому,
+so everyone can enjoy the exotic food.	щоб усі могли скуштувати екзотичні страви.
+But in the end	Але зрештою
+I became attached to this place.	я прикипів до цього місця.
+Even after 5 years	Навіть через 5 років
+I am still here	я досі тут
+Anyhow, from then on I just stayed here.	Хай там як, відтоді я просто залишився тут.
+Just chat and gossip with the villagers,	Просто балакаю й пліткую з селянами
+and relax	й відпочиваю
+Some time ago a famous sushi chef	Нещодавно навпроти оселився
+lived across the street, and ever since	відомий кухар суші, і відтоді
+I have only seen flies around my place.	біля мого закладу я бачу лише мух.
+In this life, my happiness in life	У цьому житті моє щастя
+has been found here already.	я вже знайшов тут.
+Now it seems like it is about to end as well.	А тепер, схоже, і воно скоро скінчиться.
+[Ralph]	[Ральф]
+Cough. I'm old and useless.	Кхе. Я старий і нікчемний.
+Only brute strength. Cough.	Лише груба сила. Кхе.
+This time I really cough won't go back home. Cough.	Цього разу я справді кхе не піду додому. Кхе.
+Please stop drinking and go home.	Будь ласка, годі пити, ідіть додому.
+Let's get wasted!	Нап'ємося!
+Hahaha! A good young man.	Ха-ха-ха! Добрий юнак.
+Cough, but but, cough	Кхе, але, але, кхе,
+I can't give you my drink, cough.	свою випивку я тобі не дам, кхе.
+If you want to buy me a drink, I'll think about it.	Якщо хочеш пригостити мене, я подумаю.
+Haha! Cough.	Ха-ха! Кхе.
+You want me to be like my wife, to be beaten by iron fists?	Хочеш, щоб я, як від дружини, дістав залізним кулаком?
+Cough. You won't know it until you see it	Кхе. Поки не побачиш, не зрозумієш
+When she was young,	Замолоду
+she wrestled and caught tigers.	вона боролася й ловила тигрів.
+I was in Co..Comudo whatever town it was.	Я був у Ко.. Comudo, чи як там те місто.
+I just lost a little, and he	Я лише трохи програв, а він
+beat me up like that. Cough.	отак мене побив. Кхе.
+Lacking life.	Життя не те.
+What the hell are zeny??	Що в біса таке zeny??
+Cough.. Cough..	Кхе.. Кхе..
+........Cough..............	........Кхе..............
+[Hashey]	[Хаші]
+My husband is so into gambling, it worries me to death.	Мій чоловік так захоплюється азартними іграми, що я до смерті хвилююся.
+Went to that town that's really far away, lost a lot of zeny again.	Поїхав у те дуже далеке місто й знову програв купу zeny.
+Come back..	Повернися..
+[Hahsey]	[Хаші]
+Because I was angry, I got irrational again.	Я розлютилася й знову втратила розум.
+Don't know if he's drinking at home again.	Не знаю, чи він знову п'є вдома.
+What a miser.. sobs.	Який скнара.. схлип.
+[Mimi]	[Мімі]
+Phew..	Фух..
+Did you see the Ms. Amatsu besides the dock?	Ти бачив Міс Amatsu біля пристані?
+Very pretty, no?	Дуже гарна, правда?
+When I grow up I also want to enter the competition.	Коли виросту, теж хочу взяти участь у конкурсі.
+Although I look like this, I am still the most beautiful woman in town..	Хоч я й маю такий вигляд, я все одно найвродливіша жінка в місті..
+Women always need to watch their appearance, whoohoohoohooo.	Жінкам завжди треба стежити за зовнішністю, у-ху-ху-ху.
+[Yoruko]	[Йоруко]
+Although I come to the well for water everyday,	Хоч я щодня ходжу до криниці по воду,
+if it's misty or rainy,	коли туман чи дощ,
+I will not come out here.	я сюди не виходжу.
+Seems like deep within the well,	Здається, глибоко в криниці
+someone is trying to	хтось намагається
+climb up on the wall of the well.	видертися по стіні.
+It gives me goosebumps.	Аж мороз поза шкірою.
+[Guard Soldier]	[Вартовий]
+Are you from Rune-Midgard?	Ти з Rune-Midgard?
+Welcome to the town of Amatsu.	Ласкаво просимо до міста Amatsu.
+After entering the city,	Увійшовши до міста,
+please pay a visit to the Master of Amatsu	будь ласка, завітай до володаря Amatsu,
+before leaving!	перш ніж поїдеш!
+He is a really great guy.	Він справді чудовий чоловік.
+He did a lot of investments for the town	Він залучив багато інвестицій у місто
+from all over the other continents.	з усіх інших континентів.
+He handles all sorts of things.	Він займається всім на світі.
+This is the best castle in Amatsu,	Це найкращий замок в Amatsu,
+called the East Lake Castle.	що зветься замок Східного озера.
+Normally people are not permitted	Зазвичай людям не дозволено
+to come in and out.	заходити й виходити.
+From your clothes, it looks like you are from another continent.	З твого одягу видно, що ти з іншого континенту.
+In the past, the Master specifically	Колись володар окремо
+permitted the travelers to come in and out.	дозволив мандрівникам заходити й виходити.
+Now you may go in.	Тепер можеш заходити.
+Welcome,	Ласкаво просимо,
+The Master specifically allowed	Володар окремо дозволив
+the guests from the continent to enter and leave.	гостям із континенту заходити й виходити.
+When you are have visited everywhere, please rest here	Коли все оглянеш, будь ласка, відпочинь тут,
+before leaving.	перш ніж поїдеш.
+The master is really a great guy.	Володар справді чудовий чоловік.
+Who would have thought that anyone could	Хто б подумав, що хтось зможе
+turn this small town into what it is today?	перетворити це містечко на те, чим воно є сьогодні?
+He even accepted worthless trash like me.	Він навіть прийняв такого нікчему, як я.
+I am really grateful.	Я справді вдячний.
+But I don't know what has happened recently.	Але не знаю, що сталося останнім часом.
+His expressions	Вираз його обличчя
+look different from before.	здається не таким, як раніше.
+[Ichiro]	[Ічіро]
+Welcome, our master	Ласкаво просимо, наш володар
+has already prepared a place	уже приготував місце,
+for the guests to retire in.	де гості можуть відпочити.
+If you have any needs,	Якщо щось потрібно,
+please contact us, and 	будь ласка, звертайтеся до нас, а
+just thank our master later.	подякуєте володарю пізніше.
+All of these preparations	Усі ці приготування
+were ordered by the Master.	наказав зробити володар.
+[Sbarro]	[Сбарро]
+This is our soldier's	Це наш
+training ground.	тренувальний майданчик воїнів.
+Feel free to take a look around...	Можеш роздивитися...
+But recently there's a strange atmosphere.	Але останнім часом тут дивна атмосфера.
+The solders aren't as lively as before.	Воїни вже не такі жваві, як раніше.
+How to describe it? Also seem depressed.	Як би це описати? Ніби пригнічені.
+And some soldiers have gone missing...	А деякі воїни зникли...
+Maybe they moved to other continents.	Може, переїхали на інші континенти.
+And I also frequently see strange people.	І я часто бачу дивних людей.
+I've heard that the customers upstairs are	Я чув, що гості нагорі
+from far away, but because of their	прибули здалеку, але через їхню
+auspicious behaviors.  I already command the soldiers	підозрілу поведінку я вже наказав воїнам
+to monitor their movements...	стежити за кожним їхнім кроком...
+Of course, the master must have his own thoughts	Звісно, володар має власні міркування
+and base his decisions on those.	й ухвалює рішення на їхній основі.
+Haha, it seems like I'm speaking too much.	Ха-ха, здається, я забалакався.
+See you later...	Побачимося...
+[Shiro]	[Широ]
+Cough cough, cough cough, what... leave me alone	Кхе-кхе, кхе-кхе, що... дай мені спокій
+Go visit another place...	Іди деінде...
+Cough cough, cough cough... ouch, my throat	Кхе-кхе, кхе-кхе... ой, горло
+That fraud doctor's medicine	Ліки того лікаря-шахрая
+did not work at all!	геть не допомогли!
+Shouldn't trust those people from the continent...	Не варто довіряти людям із континенту...
+Cough cough, cough cough...	Кхе-кхе, кхе-кхе...
+What the hell?!? My body is getting weaker and weaker...	Якого біса?!? Моє тіло слабшає й слабшає...
+No energy at all... Is	Зовсім немає сил... Невже
+a flu really this bad?	грип такий тяжкий?
+Cough cough... cough cough...	Кхе-кхе... кхе-кхе...
+[Kuro]	[Куро]
+Shh... customer, please be quiet.	Ш-ш... гостю, будь ласка, тихіше.
+I will tell you a story	Я розповім тобі історію
+In Amatsu there is this rumor.	В Amatsu ходить така чутка.
+The truth is the current master	Насправді нинішній володар
+is not the real master of the town... shh, quiet!	не справжній володар міста... ш-ш, тихо!
+Don't panic, please continue to listen.	Не панікуй, будь ласка, слухай далі.
+Behind this benign Master,	За цим добрим володарем
+there is a real master,	стоїть справжній володар,
+scheming all kinds of plots,	що плете всілякі змови,
+using the current master as a puppet,	використовуючи нинішнього володаря як маріонетку,
+hidden in some corner	ховається в якомусь кутку
+controlling everything that happens in the town.	й керує всім, що відбувається в місті.
+[KurO]	[Куро]
+Doubt me?,	Сумніваєшся?,
+It's real! I saw it,	Це правда! Я бачив
+the other master's face	обличчя того іншого володаря,
+watching the town across	що дивився на місто за
+the river with an evil smile!!	річкою зі злою усмішкою!!
+But what I have said today	Але те, що я сказав сьогодні,
+is a secret, ok?	— таємниця, гаразд?
+[Kukuro]	[Кукуро]
+That guy is always rambling	Той хлопець вічно меле
+some gibberish, saying that our master	якусь нісенітницю, ніби наш володар
+might be a farce.	може бути фарсом.
+Not funny at all	Зовсім не смішно
+Although, it is true	Хоча це правда,
+that some strange	що останнім часом
+events happened recently,	сталися дивні речі,
+right now the interior of	зараз внутрішні покої
+the castle is still off limits...	замку досі закриті...
+Occasionally you can also hear	Інколи чути
+a really scary sound. I don't know	дуже моторошний звук. Не знаю,
+what's wrong with his mother,	що з його матір'ю,
+and many doctors have already visited.	до неї вже приходило багато лікарів.
+Doesn't seem to be much hope...	Надії, схоже, мало...
+[Hakiro]	[Хакіро]
+Rest for a while before leaving,	Відпочинь трохи перед дорогою,
+master has already prepared	володар уже приготував
+a few empty room for the visitors.	кілька вільних кімнат для гостей.
+If there are any questions,	Якщо будуть питання,
+come to me at any time.	звертайся до мене будь-коли.
+And, please do not disturb	І, будь ласка, не турбуй
+the other visitors...	інших гостей...
+Then, good day to you	Що ж, гарного дня
+Master is in there.	Володар там.
+If you want to go greet him,	Якщо хочеш його привітати,
+silently walk in and talk to him	тихо заходь і говори з ним
+Master is not in a good mood right now.	Володар зараз не в гуморі.
+Don't do or say anything insulting.	Не роби й не кажи нічого образливого.
+Normally, he will happily see visitors.	Зазвичай він радо приймає гостей.
+Don't know what happened today.....	Не знаю, що сталося сьогодні.....
+Damn, maybe the master	Чорт, може, володарю
+is having a hard time right now.	зараз важко.
+Usually he's a very nice guy...	Зазвичай він дуже приємний чоловік...
+There are strange rumors going around,	Ходять дивні чутки,
+but I still trust my master,	але я досі довіряю володарю,
+because he was the one who	бо саме він
+transformed our town. So I became	змінив наше місто. Тож я став
+a soldier to serve him	воїном, щоб служити йому
+[Tokari]	[Токарі]
+I'm not a real shrine maiden.	Я не справжня жриця храму.
+my friend, Takikuwi told me to try on	мій друг Такікуві сказав мені приміряти
+this cloth... and he brought me	це вбрання... і привів мене
+to this shrine	до цього храму
+Although he asks for weird shit sometimes	Хоч інколи він просить дивні речі,
+he is still a funny friend!	він усе одно кумедний друг!
+Sometimes I don't know what he's thinking	Інколи не знаю, що в нього на думці,
+but He is still a good friend	але він усе одно добрий друг
+If you have any questions	Якщо маєш питання,
+go ask Takihuwi first	спершу спитай Такіхуві
+even stuff that now one knows	навіть те, чого ніхто не знає,
+no matter how weird or strange	хоч би яке дивне
+He knows... He always does!	Він знає... Він завжди знає!
+[Hutari Sioko]	[Хутарі Сіоко]
+Nice to meet you	Рада знайомству,
+my name is Hutari Sioko,	мене звуть Хутарі Сіоко,
+my hobby is listening to music,	моє хобі — слухати музику,
+and I usually listen to classical music	зазвичай я слухаю класику
+There is a legend	Є легенда
+about the large hill in our town	про великий пагорб у нашому місті,
+do you know anything about it?	ти щось про неї знаєш?
+According to the legend, if you propose	За легендою, якщо освідчишся
+to your lover under that tree	коханій під тим деревом,
+the couple will live happily ever forever	пара житиме щасливо довіку
+But the proposal cannot be done on any time	Але освідчуватися можна не будь-коли,
+it has to be on the Saturday Night.	а лише в суботу ввечері.
+or else it won't hold true	інакше не збудеться
+Furthermore, the proposal has to be answered	До того ж на освідчення треба відповісти
+prior to Sunday night after	до наступного недільного вечора
+If you have a secret admirer...	Якщо в тебе є таємний обранець...
+why not meet under that tree	чому б не зустрітися під тим деревом
+and propose?	й не освідчитися?
+I bet something good will happen	Певна, станеться щось добре
+[Jyaburo]	[Джябуро]
+This is a special place	Це особливе місце
+for my wife and me	для мене й моєї дружини
+..When I was here proposing	..Коли я тут освідчувався
+to her here under the tree..	їй під деревом..
+I didn't know that she	Я й не знав, що вона
+liked me as well	теж кохала мене
+After that, we talked a lot here under this tree,	Потім ми багато розмовляли тут, під цим деревом,
+this is the ideal location	це ідеальне місце
+because of its tranquility and harmony,	завдяки його спокою й гармонії,
+an everlasting moment of happiness	вічна мить щастя
+Even now, when I close my eye, I can clearly remember	Навіть зараз, заплющивши очі, я чітко пам'ятаю
+the sweet memories of the past	солодкі спогади минулого,
+as if it happened yesterday...	наче це сталося вчора...
+Even though she passed away some times ago	Хоч вона й померла деякий час тому,
+ I always come here alone now,	 тепер я завжди приходжу сюди сам,
+Every time I come here it is as if my wife is just besides me,	Щоразу, як приходжу сюди, наче дружина поруч,
+And my depressed and broken heart is gone	і моє пригнічене й розбите серце зцілюється
+After hearing my rambling,	Вислухавши мої балачки,
+Can you think of anyone?	чи думаєш ти про когось?
+If you can, stop the hesitation and the delay,	Якщо так, годі вагатися й зволікати,
+And love her with all your heart	й кохай її всім серцем
+[Jyakuro]	[Джякуро]
+What does it mean to be human?	Що означає бути людиною?
+Smile, and live your life to the fullest	Усміхайся й живи на повну
+Even though life might be sure,	Хоч життя й може бути коротким,
+Forget the worries and pains	забудь тривоги й болі
+Always try to live a happy life	Завжди намагайся жити щасливо
+[Sakura Seiichi]	[Сакура Сеїчі]
+Oww... I'm not a suspicious guy,	Ой... Я не підозрілий тип,
+please don't be surprised, I am just	будь ласка, не дивуйся, я просто
+A regular vet,	звичайний ветеринар,
+making a living but	заробляю на життя,
+curing sick animals	лікуючи хворих тварин
+But... Did you know?	Але... Ти знав?
+about the sakura tree on the hill	про сакуру на пагорбі
+and its story... Maybe this is the	і її історію... Може, ти
+first time you've heard?!	чуєш її вперше?!
+The reason that tree can maintain	Причина, чому те дерево зберігає
+its everlasting  youth and beauty	вічну молодість і красу,
+lies within its secret...	криється в його таємниці...
+that is... Because below the tree	а саме... Під деревом
+dead people are buried...	поховані мертві...
+Can buried people feel the pain?	Чи відчувають біль поховані?
+Speaking of bullshit...	Якщо вже про маячню...
+... Maybe...	... Може...
+Anyway, do you believe me or not	Хай там як, віриш ти мені чи ні,
+want to make a bet...?	хочеш побитися об заклад...?
+What if I...	А якщо я...
+^6633FFHer laugh gradually fades^000000	^6633FFЇї сміх поступово стихає^000000
+^6633FFAway in the wind,^000000	^6633FFу вітрі,^000000
+^6633FFUntil nothing can be heard any more,^000000	^6633FFпоки нічого вже не чути,^000000
+^6633FFCannot even remember what^000000	^6633FFНавіть не пам'ятаю, що^000000
+^6633FFHe was about to say...^000000	^6633FFвін збирався сказати...^000000
+So entranced, I suppose you are all right...	Так зачарований, гадаю, з тобою все гаразд...
+be careful, one day that kind of things	обережно, колись таке
+Will happen to you as well..	станеться й з тобою..
+Hahaha... Hahahaha.....	Ха-ха-ха... Ха-ха-ха-ха.....
+^6633FFI don't understand why she told^000000	^6633FFНе розумію, навіщо вона^000000
+^6633FFMe that...^000000	^6633FFмені це сказала...^000000
+[Pokepoke]	[Покепоке]
+The tree on this hill	Дерево на цьому пагорбі
+has existed for a long time, a deep-rooted	існує дуже давно, глибоко вкорінений
+and ever-blooming Sakura Tree King	і вічноквітучий Король сакур
+And I am very thankful of this tree,	І я дуже вдячна цьому дереву,
+whenever I feel any sorrow or sadness	щоразу, як мені сумно чи тяжко,
+I always go sit under that tree	я сідаю під те дерево
+That way no matter what happened	Так, хоч би що сталося,
+I can forget it all....	я можу все забути....
+this tree will sooth us	це дерево заспокоює нас
+and make us forget sad things	й допомагає забути сумне,
+a magic tree	чарівне дерево
+If you feel any sadness or sorrow	Якщо тобі сумно чи тяжко,
+you can try to sit under this tree	спробуй посидіти під цим деревом
+a really magical and thankful tree...	справді чарівне й благословенне дерево...
+^0000FFJust as she said	^0000FFЯк вона й казала,
+this tree is famous because	це дерево відоме тим, що
+many couples confessed their love here	тут освідчувалося багато пар
+Sometimes you can still see a few people	Інколи ще можна побачити, як хтось
+Drawing a heart with the lover's	малює серце з ім'ям
+Name within it.^000000	коханої людини всередині.^000000
+^0000FFThey are not only here for lover's confessions,	^0000FFСюди приходять не лише освідчуватися,
+sometimes they will meet here too	інколи тут і зустрічаються,
+talk about some important matters,	щоб обговорити важливі справи,
+in such a beautiful place	і в такому гарному місці,
+no matter what they are discussing	хоч би що обговорювали,
+they always reach an agreement^000000	завжди доходять згоди^000000
+[Laspuchin Gregory]	[Ласпучін Григорій]
+KeekeekeeKeheheh.	Кі-кі-кі-ке-хе-хе.
+This is amazing!	Дивовижно!
+The results are extraordinary!!	Результати надзвичайні!!
+Using my skills in this distant	Не чекав, що застосую свої вміння
+land was unexpected...	в цьому далекому краю...
+Keheheh... The lord of this	Ке-хе-хе... Володар цього
+palace was quite accomodating.	палацу досить гостинний.
+Ooops, I better be careful...	Ой, треба бути обережним...
+If the guild finds out my	Якщо гільдія дізнається, де я,
+location, stupid Myster will	дурний Містер
+get mad at me. Kehehehkeh...	розлютиться на мене. Ке-хе-хе-хе-ке...
+What? Wanna say something?	Що? Хочеш щось сказати?
+If you are here for tourism,	Якщо ти тут як турист,
+enjoy your day off, then go back to	насолоджуйся вихідним і повертайся
+your hometown. Keekeekee...	додому. Кі-кі-кі...
+Or else, I will let you taste my	Інакше дам тобі скуштувати мою
+bottle...!	пляшку...!
+Please, excuse me	Вибачте, перепрошую
+Do you need help?	Потрібна допомога?
+Keheheh... Did you hear	Ке-хе-хе... Ти чув,
+what I said? It would be	що я сказав? Краще
+better to forget...	забудь...
+Keekeekeekeekee...	Кі-кі-кі-кі-кі...
+Help, eh?...	Допомога, кажеш?...
+Now that I think about it..	Як подумати..
+I need some items right now...	мені зараз потрібні деякі предмети...
+Keeheeheekeehee...	Кі-хі-хі-кі-хі...
+Sir Laspuchin needs some	Пану Ласпучіну потрібні
+enchant stones for an experiment.	зачаровані камені для досліду.
+I will use it efficiently...	Я використаю їх з користю...
+Do you have them now?	Вони в тебе є?
+Nope	Ні
+I got some	Є трохи
+Then, find 8 stones of one kind.	Тоді знайди 8 каменів одного виду.
+If you bring 8 of one kind of	Якщо принесеш 8 зачарованих каменів
+enchant stones, I will change it	одного виду, я обміняю їх
+to a better one...	на кращий...
+not the round gemstones but	не круглі самоцвіти, а
+the enchant stones. If you bring	зачаровані камені. Якщо принесеш
+the wrong stones, I will throw	не ті камені, я кину в тебе
+a flame bottle at you!	пляшку з вогнем!
+Bring me stones, slave~!!	Неси мені камені, рабе~!!
+And keep your promise!	І дотримуйся обіцянки!
+Kehehehkehkeh...	Ке-хе-хе-хе-ке-ке...
+Uh-uh, what did you bring?	Е-е, що ти приніс?
+Keheheh~ Check your pockets	Ке-хе-хе~ Перевір кишені,
+before you tell me	перш ніж показувати мені,
+how foolish you are.....	який ти дурний.....
+Bring me stones! You said you	Неси мені камені! Ти ж казав,
+were going to help me!	що допоможеш мені!
+Keep your promises!	Дотримуйся обіцянок!
+Kehekeh. I see you brought	Ке-хе-ке. Бачу, ти приніс
+enough stones! What kind of	досить каменів! На який
+stone do you want me to change	камінь хочеш, щоб я їх
+them into? Kehehehe.	обміняв? Ке-хе-хе-хе.
+Then I will now change	Тоді зараз я обміняю на
+a Great Nature... Kehehe~	Great Nature... Ке-хе-хе~
+Any objections?	Заперечення є?
+Kehehe... It was a success!	Ке-хе-хе... Вдалося!
+Come back anytime if you	Повертайся будь-коли, якщо
+want me to change your	захочеш, щоб я обміняв твої
+enchanted stones into	зачаровані камені на
+another kind.. Keheh~	інший вид.. Ке-хе~
+a Flame Heart... Kehehe~	Flame Heart... Ке-хе-хе~
+a Rough Wind... Kehehe~	Rough Wind... Ке-хе-хе~
+a Mystic Frozen... Kehehe~	Mystic Frozen... Ке-хе-хе~
+Keheh~ You make me want	Ке-хе~ Через тебе мені хочеться
+to throw flame bottles	кидати в тебе пляшки
+at you. Kehehehehe...	з вогнем. Ке-хе-хе-хе-хе...
+KEHEHEHEHEHEHE!	КЕ-ХЕ-ХЕ-ХЕ-ХЕ-ХЕ!
+[Aibakthing]	[Айбактінг]
+Hoo! Hah! Hmm! Hah!	Ху! Ха! Гм! Ха!
+So, how did you like Ayothaya? Did you get a chance to try Tom Yum Goong? When you're ready, I shall take you back home.	Ну, як тобі Ayothaya? Скуштував Том Ям Кунг? Коли будеш готовий, я відвезу тебе додому.
+Go back to Alberta.	Повернутися до Alberta.
+Cancel.	Скасувати.
+You will be welcome to come back whenever you please. I hope that we weill see each other again sometime soon. Thank you~	Тобі завжди раді, повертайся, коли забажаєш. Сподіваюся, ми скоро знову побачимося. Дякую~
+Ah yes. I unsderstand that it is difficult to take leave of such a beautiful place. Do not worry and take your time.	А, так. Розумію, як важко покидати таке гарне місце. Не хвилюйся й не поспішай.
+Hoo! Hah! Hoo! Hah!	Ху! Ха! Ху! Ха!
+Let me take you away to a distant spiritual place, a land of exotic mystery, my hometown Ayothaya.	Дозволь відвезти тебе в далекий духовний край, землю екзотичних таємниць, моє рідне місто Ayothaya.
+About Ayothaya	Про Ayothaya
+Go to Ayothaya	Вирушити до Ayothaya
+We Ayothayans are a pious people who value peace and sincerity. We endeavor to lead simple, yet noble, lives in harmony with nature.	Ми, аютаяни, побожний народ, що цінує мир і щирість. Ми прагнемо жити простим, але шляхетним життям у гармонії з природою.
+Our traditional cuisine is world famous. It's no surprise when we serve dishes like Tom Yum Goong, made of Shrimp, Lemonade and Chillis, which has a tantalizing aroma and flavor beyond imagining.	Наша традиційна кухня відома на весь світ. Не дивно, коли ми подаємо страви на кшталт Том Ям Кунг із креветок, лимонаду й чилі, що має неймовірно спокусливий аромат і смак.
+For those who crave adventure, there is an age old story about the Sa-mhing Tiger, an evil creature that haunts our temple ruins.	Для тих, хто прагне пригод, є давня історія про тигра Sa-mhing, злу істоту, що блукає руїнами нашого храму.
+Hoo! Hahh! Hoo! Hahh!	Ху! Хаа! Ху! Хаа!
+No man alive can resist the call of this beautiful land. Rune-Midgardians are always welcome!	Жодна жива людина не встоїть перед покликом цієї прекрасної землі. Мешканцям Rune-Midgard тут завжди раді!
+Have you ever dreamed of a beautiful place filled with spiritual serenity? You must have been dreaming of Ayothaya, my friend.	Ти колись мріяв про прекрасне місце, сповнене духовного спокою? Мабуть, тобі снилася Ayothaya, друже.
+Ah, you must pay 10,000 Zeny	А, треба заплатити 10 000 Zeny,
+if you wish to visit Ayothaya.	якщо хочеш відвідати Ayothaya.
+If you're read, we can leave right now~	Якщо готовий, можемо вирушати просто зараз~
+I'm ready, let's go!	Я готовий, рушаймо!
+No.	Ні.
+Let us be off! Back to my beautiful Ayothaya!	Вирушаймо! Назад до моєї прекрасної Ayothaya!
+I am sorry, but you do not have the 10,000 Zeny to travel to Ayothaya. Such a price is nothing compared to the experience that await you!	Вибач, але в тебе немає 10 000 Zeny на подорож до Ayothaya. Така ціна — ніщо порівняно з враженнями, що на тебе чекають!
+[Villager]	[Селянин]
+Ummm.	Гм.
+Hmmmmm...	Гм-м-м-м...
+Ummmmm...?	Гм-м-м-м...?
