@@ -19252,3 +19252,1503 @@ STR: %d | AGI: %d | VIT: %d | INT: %d | DEX: %d | LUK: %d | Zeny: %d %s	STR: %d 
 %d %s %+d (%s %+d, id: %d) %s	%d %s %+d (%s %+d, id: %d) %s
 %d %s (%s, id: %d) %s	%d %s (%s, id: %d) %s
 ------ Storage items list of '%s' ------	------ Предмети у сховищі '%s' ------
+You must be an outsider.	Ти, мабуть, нетутешній.
+Yes. Yes, indeed.	Так. Так, саме так.
+Did you just ask where am I going? Why, to the Fishing Spot just ahead. That's what we old men do: fish.	Ти спитав, куди я йду? До рибного місця он там. Ось що ми, старі, робимо: рибалимо.
+Would you like to hear something interesting? I've heard that someone found a ring inside a fish he caught in the Fishing Spot.	Хочеш почути щось цікаве? Кажуть, хтось знайшов перстень у рибі, яку впіймав на рибному місці.
+Supposedly there are lots of stories about people finding valuable inside of the fish they've been catching there.	Кажуть, є багато історій про людей, що знаходили цінності в рибі, яку там ловили.
+If you're lucky enough, you might even become a millionaire.	Якщо дуже пощастить, можеш навіть стати мільйонером.
+Heh heh heh~	Хе-хе-хе~
+Ah, I came into the fish market!	А, я прийшов на рибний ринок!
+^6A6A6A*Sigh*^000000 It seems I went the wrong way. The Fishing Spot is on the opposite side of this village.	^6A6A6A*Зітхає*^000000 Схоже, я пішов не туди. Рибне місце на протилежному боці села.
+Since I'm here, it wouldn't be a bad idea to look around. All of the seafood in this market in this market is fresh and tasty. You'll regret if you don't try some of this seafood at least once.	Раз уже я тут, варто роззирнутися. Усі морепродукти на цьому ринку свіжі й смачні. Пошкодуєш, якщо бодай раз їх не скуштуєш.
+[Aik]	[Аїк]
+So, How was your expedition? I hope that the evil spirits will not follow you outside the ruins, and haunt your dreams.	Ну, як твоя експедиція? Сподіваюся, злі духи не підуть за тобою з руїн і не переслідуватимуть у снах.
+When you go back,	Коли повертатимешся,
+remember to ward off	не забудь вигнати
+the evil from your mind.	зло зі свого розуму.
+Otherwise you will encounter	Інакше потім
+trouble later...	матимеш клопіт...
+So, would you	То що,
+like to go back?	хочеш повернутися?
+Yes.	Так.
+No, I need to look around more...	Ні, мені треба ще роззирнутися...
+I see.	Ясно.
+Alright then...	Що ж, тоді...
+Here we go...	Поїхали...
+^3C2EE6He suddenly grabbed you and hurled you up into the air!	^3C2EE6Він раптом схопив тебе й підкинув у повітря!
+[Lalitha]	[Лаліта]
+When you go East from this village, you will arrive at the ruins of an old shrine. It is now a nest full of fearsome monsters.	Якщо піти з цього села на схід, дійдеш до руїн старого храму. Тепер це кубло страшних монстрів.
+If you plan to venture through these ruins, you better prepare as much as you can!	Якщо збираєшся вирушити в ці руїни, краще підготуйся якнайкраще!
+Ah...	Ах...
+I wonder where my Black Knight is~	Цікаво, де мій Чорний лицар~
+Don't you mean...	Ти, певно, хотіла сказати...
+Knight in shining armor riding a white horse?	Лицар у сяйливих обладунках на білому коні?
+Hmm...?	Гм...?
+Oh, well...	Ну що ж...
+I'll take them both!	Беру обох!
+Hee hee~!	Хі-хі~!
+[Kwan]	[Кван]
+Phew, isn't it	Фух, хіба сьогодні не
+soooo hot today?	та-а-ак спекотно?
+You must be	Ти, мабуть,
+from Rune-Midgard, huh?	з Rune-Midgard, га?
+I've seen a lot of tourists	Останнім часом я бачу багато туристів
+coming from there recently.	звідти.
+You'de better be really careful if	Будь дуже обережний, якщо
+you travel outside of the village.	виходиш за межі села.
+Whatever you do, don't go into the ruins of and old shrine in the forest.	Хай там що, не заходь у руїни старого храму в лісі.
+That place is far too dangerous to visit. Still, I head that if you had some kind of amulet, you could go there with a little less worry...	Те місце надто небезпечне. Хоча я чув, що з якимсь амулетом туди можна піти трохи спокійніше...
+Well, anyway, it's still a really good idea to stay away from that place. I hope you enjoy visiting Ayothaya, and that keep safe~	Так чи інакше, краще триматися від того місця подалі. Сподіваюся, тобі сподобається в Ayothaya, і бережи себе~
+[Eik]	[Еїк]
+You look pretty strong	Ти, схоже, досить сильний
+You wanna challenge	Хочеш викликати
+me to a match?	мене на двобій?
+Sure!	Звісно!
+Nah~	Не-а~
+Real power is developed after having thousands of matches with other people. So, don't be afraid of fighting, okay?	Справжня сила розвивається після тисяч двобоїв з іншими. Тож не бійся битися, гаразд?
+Ow ow ow!	Ой-ой-ой!
+I was just	Я просто
+kidding, man!	жартував, друже!
+I'm not so rude as to pick fights	Я не такий грубий, щоб задиратися
+with strangers for no reason!	до незнайомців без причини!
+[Detzi]	[Детзі]
+In Ayothaya, we have our own traditional martial arts. We, the young men of the village, practice our traditional martial arts in order to become strong.	В Ayothaya є власні традиційні бойові мистецтва. Ми, молоді чоловіки села, займаємося ними, щоб стати сильними.
+Why don't you learn our martial arts? I guarantee that it will help you greatly in you travels.	Чому б тобі не вивчити наші бойові мистецтва? Гарантую, вони дуже допоможуть у твоїх мандрах.
+[Martine]	[Мартіна]
+Gambling...? The games	Азартні ігри...? Ігри
+provided here in the Comodo	в казино Comodo —
+Casino are a higher form of	вища форма розваги,
+entertainment than gambling.	ніж азарт.
+Do you know what I mean?	Розумієш, про що я?
+Granted, I did lose	Так, я програла
+all of my zeny playing	всі свої zeny в
+in this Casino, but I have	цьому казино, але
+no regrets. I'll simply earn	не шкодую. Просто зароблю
+more money, then blow it all	ще й знову все спущу.
+again. Or I just might win big!	Або ж зірву куш!
+Bwahahahaahah~!	Бва-ха-ха-ха-ха~!
+Yes, I can only lose so	Так, я можу програти
+many times until I hit the	лише стільки разів, поки не зірву
+jackpot! You see, you see?	джекпот! Бачиш, бачиш?
+I'm playing the freakin' odds.	Я граю на кляту ймовірність.
+[Scoursege]	[Скурседж]
+Damn it! Where did that	Чорт! Куди подівся той
+guy go? He promised me that	тип? Він обіцяв, що
+he'd easily double my money!	легко подвоїть мої гроші!
+Wait. Oh, wait. Oh... Oh no...	Стривай. О, стривай. О... О ні...
+Don't tell me that I just got	Тільки не кажіть, що мене щойно
+conned out of my money!	обдурили й забрали гроші!
+Oh no! Still, I better report	О ні! Та все ж краще повідомлю
+this to the proper authorities,	про це владі,
+no matter how ashamed I feel...	хоч як мені соромно...
+[Roberto]	[Роберто]
+Heh heh heh...	Хе-хе-хе...
+Whaaaat a gullible	Ну й довірливий
+guy. I took his money	тип. Я так легко забрав
+so easily! I mean, I didn't	його гроші! Я навіть не
+even come up with that great	вигадав якоїсь особливої
+of a lie, and he gave it to me!	брехні, а він їх віддав!
+[Deniroz]	[Деніроз]
+All I need is for this	Треба лише, щоб ця
+little steel bead to fall	сталева кулька впала
+into the right hole. Then,	в потрібну лунку. Тоді
+I'll win the jackpot. Alright.	я зірву джекпот. Гаразд.
+Here goes. One last time...	Поїхали. Останній раз...
+No! No, I was so close!	Ні! Ні, я був так близько!
+Alright, next time I should	Гаразд, наступного разу я буду
+be even closer, right? Yeah.	ще ближче, правда? Так.
+Okay, this time will be the	Гаразд, цей раз буде
+last time. Not again! Alright,	останнім. Знову ні! Гаразд,
+j-just one more t-time...	щ-ще лише о-один раз...
+[Shalone]	[Шалона]
+Oh, I'm sorry, sir,	Ой, вибачте, пане,
+but it looks like you	але, схоже, ви
+lost again. Maybe you	знову програли. Може,
+should quit for now...	поки що досить...
+You've been having quite	Вам ціла смуга
+a run of really bad luck...	дуже поганої удачі...
+[Stonae]	[Стоне]
+N-no...	Н-ні...
+I lost again?!	Я знову програв?!
+But I can't quit like	Але я не можу отак
+this! I'm gonna keep	кинути! Я гратиму
+going, and I'm gonna	далі й піду
+leave this place a winner!	звідси переможцем!
+[G . J]	[Ґ . Дж]
+The more I think about it,	Що більше я думаю,
+it seems easier to become	то легше, здається, розбагатіти
+rich by working, saving, and	працею, заощадженнями й
+making wise investments than	мудрими вкладеннями, ніж,
+to, you know... Rely on some	знаєш... покладатися на якийсь
+kind of huge jackpot prize.	величезний джекпот.
+Gambling seems fun, but	Азарт здається веселим, але
+it seems smarter to make	розумніше заробляти
+money in other ways. Sure,	інакше. Звісно,
+working hard is no fun, but	тяжко працювати невесело, але
+there are ways to use your^FFFFFF ^000000 money to make more of it, right?	є способи використати свої^FFFFFF ^000000 гроші, щоб примножити їх, правда?
+There's also the matter of	А ще треба
+being smart and responsible	розумно й відповідально
+about your money--I mean, you're more likely to blow all your cash	ставитися до грошей — адже виграні гроші найлегше пустити за вітром,
+if you win it, right? Yeah, you	правда? Так,
+gotta be wise about it all...	треба з усім цим бути мудрим...
+[Loyar]	[Лояр]
+Comodo Casino's interior	Інтер'єр казино Comodo
+design is so pleasing to the	такий приємний для
+eyes, so clean and simple.	очей, чистий і простий.
+The atmosphere here is perfect,	Атмосфера тут ідеальна,
+and it makes me want to play 	і хочеться грати ще.
+some more. Alright, let's go!	Гаразд, поїхали!
+Hmm... Maybe I better	Гм... Мабуть, краще
+go home soon. I didn't	скоро йти додому. Я ще
+spend all the money that	не витратив усіх грошей,
+I set aside for gambling	відкладених на азарт,
+quite yet, but it's not a good	але не варто
+idea to stay out too long.	засиджуватися надовго.
+I have to admit, the	Мушу визнати,
+atmosphere of this place	атмосфера цього місця
+is exciting and addictive.	захоплює й затягує.
+Even when you're tired, the	Навіть коли втомився,
+energy of this place just	енергія цього місця просто
+gets into you, you know?	проймає тебе, розумієш?
+Although this kind of place	Хоча таке місце
+may encourage people with	може заохочувати людей із
+serious gambling problems,	серйозною ігроманією,
+it's much nicer to gamble	грати тут набагато приємніше,
+here than in a place that's	ніж у місцях
+dirtier and more questionable.	брудніших і сумнівніших.
+Whoa whoa whoa...	Ого-го-го...
+Why did that guy make	Навіщо той тип зробив
+that bet? What an amateur...	таку ставку? Ну й аматор...
+Er, I guess you don't know	Е, мабуть, ти не надто
+too much about this game.	знаєшся на цій грі.
+As for me, I'm just a fan~	А я просто вболівальник~
+I'm a big fan of a lot	Я великий шанувальник багатьох
+of these games, but I'll	цих ігор, але мушу
+admit that I'm an even bigger	визнати, що ще більший
+fan of winning! Still, I have	шанувальник перемог! Та все ж мені
+enough sense to stay out of	вистачає розуму не лізти в
+those high stakes games.	ігри з високими ставками.
+[Moo]	[Му]
+Those cheating punks!	Ті шахраї-покидьки!
+They'll never show their	Вони більше не покажуть
+faces here again: otherwise	тут своїх облич: інакше
+they're gonna hafta get new	доведеться їм шукати
+ones! Oh--Sorry, I didn't	нові! О — вибачте, я вас
+see you there~ Hahahaha~	не помітив~ Ха-ха-ха-ха~
+Greetings, I am Moo,	Вітаю, я Му,
+manager of the Comodo	управитель казино
+Casino. We pride ourselves in	Comodo. Ми пишаємося тим,
+serving all of our customers'	що задовольняємо всі потреби
+needs, doing all we can so that^FFFFFF ^000000 your visit here is unforgettable.	клієнтів і робимо все, щоб^FFFFFF ^000000 ваш візит був незабутнім.
+All of our guests can enjoy	Усі наші гості можуть розважатися
+our general gaming area, and	в загальній ігровій зоні, а ще
+we also provide a VIP area	ми маємо VIP-зону,
+where high rollers can play	де заможні гравці можуть грати
+exciting high stakes games.	в захопливі ігри з високими ставками.
+We always welcome all of	Ми завжди раді всім
+your suggestions, and are	вашим пропозиціям і
+always seeking to improve	завжди прагнемо зробити
+your experience here in	ваше перебування в
+the Comodo Casino.	казино Comodo кращим.
+[Zyosegirl]	[Дзьосегерл]
+People call me the	Люди звуть мене
+Sea Lady because I'm	Морською пані, бо я
+always here working,	завжди тут працюю,
+gathering clams and other	збираю молюсків та інших
+sea creatures to sell. It's	морських істот на продаж.
+a pretty good living, actually.	Як на мене, досить непоганий заробіток.
+It's nice to be able to work	Приємно працювати
+outdoors, but someday, I want	просто неба, але колись я хочу
+to save enough money and move	назбирати досить грошей і переїхати
+to the city. I'm still young, you^FFFFFF ^000000 know, and I've got dreams	до міста. Я ще молода, знаєш,^FFFFFF ^000000 і маю мрії,
+that I want to fulfill~	які хочу здійснити~
+[Ziyaol]	[Зіяол]
+Ahhh, it's nice being	А-ах, добре бути
+a fisherman. You just	рибалкою. Просто
+relax and let the fish	відпочиваєш, а риба
+come to you. Well, it takes	сама йде до тебе. Ну, треба
+some skill to catch as much	певне вміння, щоб ловити стільки
+fish as I do with no effort~	риби, як я, без зусиль~
+I like the leisure involved	Мені подобається спокій
+in my job, but if it's not one	моєї роботи, але не одне,
+thing, it's another. Yeah, that	то інше. Так, ота
+daughter of mine over there	моя донька
+won't stop harping about 	не перестає торочити про
+moving to the biiig city.	переїзд до вели-и-икого міста.
+Why does she want to leave	Чого вона так хоче
+me so badly?! But if I don't	мене покинути?! Але якщо не
+let her go, she'll run away.	відпущу, вона втече.
+What am I going to do with	Що мені робити з
+that girl? Well, I can't really	цією дівчиною? Ну, я ж не можу
+stop her from dreaming...	заборонити їй мріяти...
+[Daeguro]	[Даеґуро]
+I love playing in	Я люблю гратися в
+the sand-- it's so soft	піску — він такий м'який,
+and clean and pretty!	чистий і гарний!
+But when I grow up,	Але коли виросту,
+I wanna go to Alberta	хочу поїхати в Alberta
+and see everything I can!	і побачити все, що зможу!
+[Rahasu]	[Рахасу]
+Hey, I'm Rahasu.	Привіт, я Рахасу.
+If you want to learn	Якщо хочеш дізнатися
+a little more about	трохи більше про
+Paros Lighthouse, I'll	маяк Paros, я
+be happy to tell you.	охоче розповім.
+Paros Lighthouse?	Маяк Paros?
+For many years, this	Багато років цей
+lighthouse guided many	маяк вів багато
+ships to shore. That was	кораблів до берега. Це було
+a long time ago: now this	давно: тепер цей
+lighthouse sits quietly,	маяк стоїть тихо,
+unused, but never unloved.	без діла, але його досі люблять.
+Although this place	Хоча це місце
+isn't the center of	вже не той центр
+trade and commerce that	торгівлі й комерції,
+it used to be, plenty of	яким було, багато
+people still wander to this	людей досі сюди заходить.
+area. I wonder why, exactly...	Цікаво, чому саме...
+Hey, before you leave,	Гей, перш ніж підеш,
+you really ought to check	неодмінно подивися
+the view from the lighthouse.	на краєвид із маяка.
+It's... It's breathtaking...	Він... він захоплює дух...
+[Hallosu]	[Халлосу]
+Hello, this is one of the	Привіт, це один із
+lighthouses that make up	маяків, що утворюють
+Paros Lighthouse. However,	маяк Paros. Однак
+right now it's undergoing	зараз його ремонтують,
+renovation, so it's not	тож він закритий
+open to the public.	для відвідувачів.
+[Zain]	[Заїн]
+Would you like to	Бажаєте сісти
+board a ship on the	на корабель
+Reudelus route? You	маршруту Reudelus?
+can travel on Reudelus	Reudelus доставить
+to Alberta or Izlude.	до Alberta чи Izlude.
+Alberta - 600 Zeny	Alberta - 600 Zeny
+Izlude - 800 Zeny	Izlude - 800 Zeny
+I'm sorry, but you	Вибачте, але вам
+don't have enough	бракує zeny
+zeny for the boarding fare.	на проїзд.
+Travel by ship is	Подорож кораблем
+still one of the safest and	досі один із найбезпечніших і
+dependable methods of	найнадійніших способів
+transportation. I invite you	пересування. Запрошую
+to try Reudelus travel soon~	скоро скористатися Reudelus~
+[Sarumane]	[Саруман]
+[Serutero]	[Серутеро]
+Hello, I'm Serutero,	Привіт, я Серутеро,
+guardian of the roads that	вартовий доріг, що
+lead to Sandaruman Fortress.	ведуть до фортеці Sandaruman.
+If you really want to go there,	Якщо справді хочеш туди,
+I'll permit you to continue, but^FFFFFF ^000000 you must beware of its dangers...	я дозволю пройти, але^FFFFFF ^000000 стережися небезпек...
+I'm going there!	Я йду туди!
+Sandaruman Fortress?	Фортеця Sandaruman?
+So you're really going	То ти справді йдеш
+to go to Sandaruman	до фортеці
+Fortress. Alright then,	Sandaruman. Що ж,
+good luck, and be careful!	удачі й будь обережний!
+Although Sandaruman	Хоча фортеця Sandaruman
+Fortress is infested with	тепер кишить
+monsters now, it used to be	монстрами, колись це була
+a province where people lived.	провінція, де жили люди.
+However, they were always	Однак на неї постійно
+invaded and pillaged...	нападали й грабували...
+Sandaruman's inhabitants	Мешканці Sandaruman
+eventually adapted to the	зрештою пристосувалися до
+invasions, developing smoke	навал, придумавши димові
+signals and fortifications to	сигнали й укріплення, щоб
+withstand the ravages of war.	витримувати лихоліття війни.
+Then, Comodo was built...	Потім збудували Comodo...
+Comodo grew in power and	Comodo набирав сили й
+influence and eventually annexed Sandaruman. More and more people	впливу й зрештою приєднав Sandaruman. Дедалі більше людей
+moved from the fortress to Comodo until Sandaruman Fotress was	переїжджали з фортеці до Comodo, доки фортеця Sandaruman
+essentially abandoned.	не спорожніла.
+There were a few people	У Sandaruman лишилося
+remaining in Sandaruman,	кілька людей,
+but they revolted and some	але вони збунтувалися, і там
+fledging government came into	прийшов до влади якийсь
+power there. The monsters took	недолугий уряд. Монстри
+the chance to take over...	скористалися нагодою й захопили її...
+There's nothing around	Довкола Sandaruman тепер
+Sandaruman now. Well, nothing	нічого немає. Ну, нічого,
+except maybe Paros Lighthouse,	хіба що маяк Paros,
+which is southwest of here. That place might be of interest to	на південний захід звідси. Кажуть, те місце може зацікавити
+aspiring Rogues, I hear...	майбутніх Rogue...
+You know, if you're	Знаєш, якщо ти
+tired of traveling, you	втомився мандрувати,
+can rest in ^3355FFComodo^000000. That	можна відпочити в ^3355FFComodo^000000. Це
+place is a pretty popular	досить популярне
+tourist attraction, especially	туристичне місце, особливо
+for you adventurer types.	для таких шукачів пригод, як ти.
+[Tool Shop Entrance]	[Вхід до крамниці знарядь]
+[Shena]	[Шена]
+I think it's weird!	Як на мене, це дивно!
+How do you youngsters	Як ви, молодь,
+not learn all of this?	цього всього не знаєте?
+[Luda]	[Люда]
+Well, I'm sure the	Ну, певна, що
+generation gap has	тут не без розриву
+something to do with it,	поколінь,
+but I'm surprised that elder	але дивно, що люди старшого віку
+people would know so much~	стільки знають~
+What are you guys talking about?	Про що ви говорите?
+Pass on by	Пройти повз
+Luda...	Людо...
+You don't live	Не доживеш до
+to be as old as	мого віку,
+I am and not learn	не дізнавшись
+a little something	дещо про
+about this world of ours~	наш світ~
+Oh? Well, well	О? Ну-ну,
+Aren't you the most	хіба ти не
+adorable little girl?	наймиліша дівчинка?
+Hello, dearie~	Привіт, люба~
+Excuse me, but I'm actually a guy.	Перепрошую, але я взагалі-то хлопець.
+Oh, oh are you now?	О, о, справді?
+Perhaps my eyes are	Мабуть, на старість
+getting bad in my old	зір підводить.
+age. Getting harder to	Нині все важче
+tell the difference nowadays...	розрізнити...
+Anyway, me and Luda	Хай там як, ми з Людою
+were just having a little	якраз балакали
+chat about all the monsters	про монстрів
+near Einbroch. Appearantly,	біля Einbroch. Схоже,
+you youngsters don't know as	ви, молодь, знаєте про них
+much about them as you should.	менше, ніж слід.
+If adventuring is your	Якщо пригоди — твоя
+business, you should	справа, ти маєш
+know what you're up against.	знати, з чим маєш справу.
+Did you have any questions	Є питання
+about the monsters arround	про тутешніх монстрів,
+here, young lady?	панночко?
+I told you, I'm a dude...!	Я ж кажу, я хлопець...!
+Hmm. 'Dude.' I think	Гм. «Хлопець». Здається,
+I've heard that before.	я це вже чула.
+Ho ho~ You'll have to	Хо-хо~ Тобі доведеться
+forgive this old biddy	пробачити цій старій,
+I don't quite have a grasp	я не дуже розумію
+on all the words you kids use.	всі ваші молодіжні слова.
+So dearie,	Тож, люба,
+wich monster	про якого монстра
+would you like	ти хотіла б
+to hear about?	почути?
+Alright then.	Що ж, гаразд.
+Have a good	Гарного
+day, young lady.	дня, панночко.
+I'm sorry about my	Вибач за мою
+mother! She can be	маму! Вона буває,
+overly friendly, I suppose.	мабуть, надто привітна.
+But if you're bored, please	Але якщо тобі нудно, будь ласка,
+feel free to visit. Be safe	заходь. Бережи себе
+on your travels, adventurer~	в мандрах, шукачу пригод~
+Well, the Metalings	Що ж, Metaling
+were created during	з'явилися в ті
+the time when the gods	часи, коли боги
+ruled over this world.	правили цим світом.
+I'm not sure if you knew	Не знаю, чи ти знав,
+this or not, but according	але, за міфом,
+to the myth, Porings and Drops	Poring і Drops
+were created from Odin's	створено зі слини
+saliva. You migh not want	Одіна. Про Poporing
+to know about Poporing...	тобі, може, краще не знати...
+metalings, on the	а Metaling,
+other hand were made	навпаки, створено
+from the blood of living	з крові живих
+machines that I belive	машин, що, здається,
+were called 'Gigantes.'	звалися «Гіганти».
+Metaling is still like	Metaling досі схожі на
+those other hopping	інші стрибучі
+blobbs of gelatine in that	грудки желе тим,
+they'll swallow whatever	що ковтають усе,
+might be lying on the ground.	що лежить на землі.
+If you defeat a Metaling,	Якщо здолаєш Metaling,
+it could drop Large Jellopy,	він може впустити Large Jellopy,
+Iron Ore or even Iron. That	Iron Ore чи навіть Iron. Це
+might be good to know, right?	корисно знати, правда?
+Is there	Ще щось
+anything else	хочеш
+you'd like to	спитати,
+ask, dearie?	люба?
+Did you know that	Ти знав, що
+stalactites and cave	сталактити й печерні
+crystals grow for thousands	кристали ростуть тисячі
+and thousand of years?	й тисячі років?
+Now, if something's been	Отже, якщо щось
+growing for thousands of	росте тисячі років,
+years, it would make sense	логічно, що воно
+if it actually was alive. Now,	насправді живе. Так от,
+Mineral monsters are actually	монстри Mineral — це справжні
+living stalactites	живі сталактити
+It's rumored that they	Кажуть, вони
+are grown in a dark cave	ростуть у темній печері,
+in wich something inside	де щось усередині
+has some sort of malicious	має на них якийсь
+influence over them.	злий вплив.
+Minerals can defend themselves,	Mineral уміють захищатися,
+but they might drop Crystal Fragment,	але можуть впустити Crystal Fragment,
+Topaz or Emveretarcon if you defeat	Topaz чи Emveretarcon, якщо здолаєш
+one. There's also a chance	одного. А ще є шанс,
+that they may drop a rare jewel,	що вони впустять рідкісний самоцвіт,
+but I'm not quite sure.	але я не зовсім певна.
+Are there any	Чи є
+other mosnters	інші монстри
+arround here that	поблизу, про яких
+you'd want to learn	ти хотіла б дізнатися
+more about?	більше?
+Pitmen are the ghosts	Pitman — це привиди
+of dead miners that haunt	загиблих шахтарів, що блукають
+old and rusted mine cars.	у старих іржавих вагонетках.
+For some reason, they can't	Чомусь вони не можуть
+leave this world so they just	покинути цей світ, тож просто
+wander arround the mines.	блукають шахтами.
+If you can defeat	Якщо здолаєш
+them, they'll drop	їх, вони впустять
+Old Pick, Lantern, Iron,	Old Pick, Lantern, Iron,
+Steel, Coal, Flashlight	Steel, Coal, Flashlight
+and Rusty Iron Plate.	і Rusty Iron Plate.
+Did you want	Хотіла б
+to asl me about	спитати мене
+any other of the	про інших
+local monsters?	тутешніх монстрів?
+It's just an evil,	Це просто зла
+man-eating stove.	піч-людожерка.
+...That's it?	...І все?
+H-horrifying!	Ж-жахливо!
+Yes. God's creation,	Так. Боже створіння,
+that creature is cruel	та істота жорстока
+and merciless, perhaps	й безжальна, мабуть,
+a symbol of pure evil	символ чистого зла,
+if I ever saw one.	якщо я такий колись бачила.
+Unlike newe appliances,	На відміну від нових приладів,
+Waste Stoves were hand made by	Waste Stove робили вручну
+master craftsmen that, I guess,	майстри, і, мабуть, у них
+developed their own souls. They	з'явилися власні душі. Колись
+used to be benovalant machines,	це були добрі машини,
+contend to provide loving warmth.	що радо дарували любе тепло.
+For years they would serve	Роками вони вірно
+their owners with loyalty. But	служили господарям. Але
+as technology advanced and	коли техніка пішла вперед і
+they became obsolete, they were	вони застаріли, їх
+discarded like pieces of trash.	викинули, як сміття.
+This twisted their harts to ^FF0000evil^000000.	Це спотворило їхні серця на ^FF0000зло^000000.
+Waste Stoves will usually	Waste Stove зазвичай
+drop Battered Pot, Burnt Tree,	дропають Battered Pot, Burnt Tree,
+Iron, Iron Ore and Rusty Iron Plate.	Iron, Iron Ore і Rusty Iron Plate.
+But once in a while they might drop	Але часом можуть впустити
+interesting items like Rusty Iron	цікаві предмети, як-от Rusty Iron
+or even Dead Branch.	чи навіть Dead Branch.
+So, is there	То чи є
+you'd like me to	щось, чим мені
+share with you?	з тобою поділитися?
+Now, you know the importance	Ти ж знаєш, як важливо
+of recycling and preserving our	переробляти й берегти
+natural resources, right? Now,	природні ресурси, правда? Так от,
+it would do my heart good if you	моє серце зрадіє, якщо ти
+were to recycle the scrap iron	віддаси на переробку металобрухт
+from those Waste Stove monsters.	з тих монстрів Waste Stove.
+[Raust]	[Раусте]
+I don't get it!	Не розумію!
+Einbroch gets bigger	Einbroch стає більшим
+and fancier and our	й розкішнішим, а наше
+town gets dirtier and	місто — бруднішим і
+nastier. What the hell?!	гидкішим. Якого біса?!
+Not only do the people	Мало того що люди
+look more ragged, we're	виглядають обшарпаними, ми ще
+more tired and older looking	й втомленіші й старіші на вигляд!
+as well! It's dirty, it's crowded,	Брудно, тісно,
+everything in this city is a total	усе в цьому місті — суцільний
+mess! What, you want a list?!	безлад! Що, хочеш перелік?!
+The food, literally, is	Їжа — буквально
+garbage! The jobs here have	сміття! Тутешня робота мусить
+to be a violation of human rights.	порушувати права людини.
+There's barely any women here and	Жінок тут майже немає, а
+the ones we do have all stink	ті, що є, усе одно
+anyway! Are you convinced yet?!	смердять! Ну, переконав?!
+Why is everything	Чому все
+that's good over	хороше
+in Einbroch?! I hate this!	в Einbroch?! Ненавиджу!
+*Grumble*	*Бурчить*
+[Gushenmu]	[Ґушенму]
+I've lived here a long time	Я давно тут живу,
+and, believe it or not, things	і, хочеш вір, хочеш ні,
+weren't as though in the past	раніше все не було
+as they are right now.	так тяжко, як зараз.
+For lots of different reasons,	З багатьох причин
+the work is more dangerous	робота стала небезпечнішою,
+and we're running real low on	а робочих рук нам
+manpower. And the factories in	дуже бракує. А фабрики
+Einbroch make so much smog,	Einbroch дають стільки смогу,
+we can't even see sunlight here.	що ми тут навіть сонця не бачимо.
+The sad reality of mining	Сумна правда нинішнього
+life right now is that we	шахтарського життя: ми
+wake up, go to work, and at	прокидаємося, йдемо на роботу, а
+the end of the day some of us	наприкінці дня дехто з нас
+are injured while a few others	поранений, а дехто
+never come to work the next day.	наступного дня вже не приходить.
+And as Einbech and Einbroch	А відколи Einbech і Einbroch
+have grown, I hear more and	розрослися, я чую дедалі
+more rumors that unfammiliar	більше чуток, що за містом
+monsters are beginning to	починають роїтися
+swarm outside of town.	незнайомі монстри.
+This is really Einbech's worst time...	Це справді найгірші часи Einbech...
+[Staff]	[Працівник]
+the Train Station.	вокзал.
+The fare to take the	Проїзд потягом
+train to Einbroch is	до Einbroch коштує
+200 zeny. Would	200 zeny. Бажаєте
+you like to ride?	поїхати?
+Please enjoy	Приємного
+your stay here	перебування
+in Einbech.	в Einbech.
+Thank you and	Дякуємо,
+we hope you enjoy	приємної
+the ride. All aboard!	поїздки. Усі в потяг!
+have enough zeny	бракує zeny,
+to pay the train fare.	щоб оплатити проїзд.
+[Train Station Manager]	[Начальник вокзалу]
+This train station	Цей вокзал
+is strictly for trains	лише для потягів
+running from Einbech	з Einbech
+to Einbroch. Please speak	до Einbroch. Якщо хочете сісти,
+to the staff in the 11 o' clock	зверніться до працівника
+direction if you'd like to board.	на 11 годин.
+[Hander]	[Гандер]
+Those Einbroch bastards!	Ті покидьки з Einbroch!
+Living off the resources we	Живуть за рахунок ресурсів, що ми
+dig up while we keep working	видобуваємо, а ми працюємо на них,
+for them like suckers! Damn!	як дурні! Чорт!
+Everyday, we risk our	Щодня ми ризикуємо
+freakin' lives just so we	своїм клятим життям, лише щоб
+can make a living! Why don't	заробити на прожиття! Чому
+the elders do something about	старійшини нічого з цим не
+this, like raise our ore prices?	роблять, наприклад, не піднімуть ціни на руду?
+The work schedule's	Графік роботи
+unreasonable, Cavitar's	нелюдський, на дружину
+wife was attacked by a mine	Кавітара напала шахтна
+creature, the hospital's too	істота, лікарня надто
+far away and we don't have	далеко, і в нас немає
+any food to eat! Why...?!	чого їсти! Чому...?!
+[Mogan]	[Моґан]
+Recently, there were a few	Нещодавно сталося кілька
+cave-ins where many miners	обвалів, і багато шахтарів
+were injured. It was discussed	поранилися. Це обговорювали
+in the Town Council and in my	в міській раді, і, як на мене,
+opinion, I think the miners dug	шахтарі копали
+too deep and disturbed... ^FF0000it^000000.	надто глибоко й потривожили... ^FF0000його^000000.
+Yes, they awoke Ungoliant,	Так, вони збудили Унголіант,
+the master of the caves that	володарку печер, що
+has existed since ancient time.	існує з давніх-давен.
+I don't know how many more will	Не знаю, скільки ще людей
+be victimised by Ungolian in the	стане жертвами Унголіант у
+future. There's no telling...	майбутньому. Ніхто не скаже...
+Adventurer, be careful	Шукачу пригод, будь обережний,
+if you travel inside the	якщо мандруватимеш
+mines, lest your footsteps	шахтами, щоб твої кроки
+distrub Ungoliant's slumber.	не порушили сон Унголіант.
+[Ekuri]	[Екурі]
+Yo-heave-ho!	Раз-два, взяли!
+Yo-heave-ho~!	Раз-два, взяли~!
+What am I doing here?	Що я тут роблю?
+heck, I'm scared to death	Чорт, я до смерті боюся
+of entering the mine! But	заходити в шахту! Але
+I can make a living here at	тут, біля входу, я можу заробити,
+the entrance by gathering	збираючи металобрухт!
+scrap metal! Smart, huh?	Розумно, га?
+Sometimes, I get lucky	Інколи мені щастить,
+and score an entire ore!	і я знаходжу цілу руду!
+Sure, I'm a coward, but	Так, я боягуз, але
+at least I'm alive. Well,	принаймні живий. Ну,
+for the time being.	поки що.
+Now you know what	Тепер ти знаєш, що
+I'm doing here. So why	я тут роблю. Тож чому б
+don't you leave me to	тобі не дати мені
+my work? Heave-ho!	працювати? Раз-два!
+Ores, come to me!	Руди, йдіть до мене!
+[Jung]	[Юнґ]
+I'm one of the few	Я один із небагатьох,
+people who's lived	хто довго жив
+in both Einbech and	і в Einbech, і
+Einbroch for a long time,	в Einbroch,
+So I guess I'm one of the	тож, мабуть, я один із
+best guides of this area.	найкращих провідників тут.
+Say, if you're thinking of	Слухай, якщо думаєш
+entering the Mine Dungeon,	піти в Mine Dungeon,
+I can tell you all I know about	я розповім усе, що знаю
+the monsters in that place so	про тамтешніх монстрів, щоб
+that you'll be better prepared.	ти краще підготувався.
+Sure, why not?	Звісно, чом би й ні?
+No, thanks.	Ні, дякую.
+I understand if you're	Розумію, якщо ти
+kind of in a hurry. Still,	поспішаєш. Та все ж,
+if you're pretty new around	якщо ти тут новенький,
+here, you should learn as	варто дізнатися якомога
+much as you can before	більше, перш ніж
+entering any dungeons.	лізти в підземелля.
+Alright then,	Що ж, тоді
+be safe on your	бережи себе в
+adventures, alright?	пригодах, гаразд?
+Let's see. Ah, the monsters that	Подивімося. А, монстри, що
+are unique to the Mine Dungeon	водяться лише в Mine Dungeon, —
+are Noxious, Venomous, Porcellio	це Noxious, Venomous, Porcellio
+and Obsidian. Wich one do you	й Obsidian. Про якого
+want to know more about?	хочеш знати більше?
+Noxious and Venomous	Noxious і Venomous
+You know, no one seems	Знаєш, ніхто, схоже,
+to know where Noxious and	не знає, звідки взялися
+Venomous have come form.	Noxious і Venomous.
+It's like they appeared out of	Ніби з'явилися нізвідки,
+nowhere when Einbroch	коли Einbroch
+started to industrialise.	почав індустріалізуватися.
+Now that I think about it,	Як подумати,
+I don't think they're naturally	навряд чи це природні
+created monsters. They have	монстри. У них
+this fixed look of despair and	застиглий вираз відчаю й
+suffering and tend to act like they	страждання, і вони поводяться так,
+want their enemies to kill them.	ніби хочуть, щоб вороги їх убили.
+Still, you'd better be careful!	Та все ж краще будь обережний!
+Careful! Nocious and Venomous	Обережно! Noxious і Venomous —
+are stealthy monsters that can	підступні монстри, що можуть
+glide quietly through the air	тихо ширяти в повітрі
+and attack you before	й напасти на тебе, перш ніж
+you even notice...	ти помітиш...
+You should know that	Знай, що
+Noxious is Ghost property	Noxious має стихію Привида,
+and Venomous is Poison.	а Venomous — Отрути.
+Both are medium sized,	Обидва середнього розміру,
+formless monsters.	безформні монстри.
+Both of them drop Apple,	Обидва дропають Apple,
+Dust Pollutant, Toxic Gas,	Dust Pollutant, Toxic Gas,
+Poisonous Powder, Bacillus,	Poisonous Powder, Bacillus,
+Mold Powder and Anodyne.	Mold Powder і Anodyne.
+That's all for now.	Поки що все.
+Feel free to ask me	Питай, будь ласка,
+if you have any questions	якщо маєш питання
+about monsters in the Mine	про монстрів Mine
+Dungeon. Be safe, adventurer.	Dungeon. Бережи себе, шукачу пригод.
+Porcellio is an insect that	Porcellio — комаха, що
+lives in caves and drinks water	живе в печерах і п'є воду,
+dripped from stalactites. It's	що капає зі сталактитів. Вона
+different from Ungoliant since	відрізняється від Ungoliant, бо
+it likes to be near different	любить бути біля різних
+kinds of minerals and ores.	мінералів і руд.
+Porcellio drops Jubilee,	Porcellio дропає Jubilee,
+Insect Leg, Single Cell,	Insect Leg, Single Cell,
+Moss of Morning Dew, Neon	Moss of Morning Dew, Neon
+Liquid and a few other things	Liquid і ще дещо,
+I can't quite remember.	чого не пригадаю.
+Lastly, Porcellio is an	І наостанок, Porcellio —
+Earth property monster.	монстр стихії Землі.
+That's all I know about it.	Це все, що я про нього знаю.
+But if you want to know more	Але якщо хочеш знати більше
+about some monster in the	про якогось монстра
+Mine Dungeon, feel free to ask.	Mine Dungeon, питай.
+Do you know about the	Ти знаєш про
+belief that underground	повір'я, що підземні
+minerlas that contain huge	мінерали з величезною
+amounts of energy actually	енергією насправді
+have souls? Obsidian is	мають душі? Obsidian —
+one of these living rocks.	один із таких живих каменів.
+Supposedly, just a piece of an	Кажуть, навіть шматочок
+Obsidian in a Jung Processor has	Obsidian у Jung Processor має
+enough energy to light up the night	досить енергії, щоб освітити нічне
+sky. Unfortunately, it's impossible	небо. На жаль, упіймати його
+to capture one alive and hunting	живим неможливо, а полювати
+them isn't so easy.	на них непросто.
+Obsidian is a small,	Obsidian — маленький,
+shapeless monster that	безформний монстр, що
+drops Clear Jewel, Piece of	дропає Clear Jewel, Piece of
+Black Crystal, Coal, Elunium,	Black Crystal, Coal, Elunium,
+Iron and Steel.	Iron і Steel.
+That's all for Obsidian.	Це все про Obsidian.
+about other monsters living	про інших монстрів
+in the Mine Dungeon, feel	Mine Dungeon —
+free to ask me.	питай мене.
+[Franz]	[Франц]
+So bored...	Так нудно...
+Starving for...	Жадаю...
+Conversation.	розмови.
+S-somebody...	Х-хоч хтось...
+Hey, a traveller!	Гей, мандрівник!
+Are you planning to explore	Збираєшся досліджувати
+the Mine Dungeon or the fields	Mine Dungeon чи поля
+around here? Let's chat for a bit	довкола? Побалакаймо трохи,
+and maybe you'll learn something.	може, щось дізнаєшся.
+Okay, fine.	Гаразд, добре.
+Oh, okay.	О, ну гаразд.
+You're busy and have	Ти зайнятий і маєш
+things to do, I understand.	справи, я розумію.
+You probably have to head	Тобі, мабуть, треба
+off somewhere right away.	кудись просто зараз.
+Right. Got it.	Так. Зрозуміло.
+I...	Я...
+I've got stuff	У мене теж є
+I should be working	справи, над якими
+on. Yes. So very busy.	треба працювати. Так. Дуже зайнятий.
+Ooh, have you heard	О, ти чув
+about the creature in the	про істоту в
+Mine Dungeon or what's	Mine Dungeon чи про те, що
+happened in town recently?	нещодавно сталося в місті?
+Which would you like to	Про що хочеш
+know more about?	знати більше?
+Creature of Mine Dungeon	Істота Mine Dungeon
+Town Incident	Пригода в місті
+In Einbroch, there was	В Einbroch була
+a short lived teddy bear	недовга мода на
+fad. However, a series of	плюшевих ведмедиків. Але сталася й низка
+mysterious accidents and	загадкових нещасних випадків і
+murders where entire families	вбивств, у яких гинули
+were killed also occured.	цілі родини.
+It turns out that every family	Виявилося, що кожна вбита
+that had been murdered had	родина
+bought one of these teddy bears.	купила такого ведмедика.
+There were even rumors that these	Ходили навіть чутки, що ці
+teddy bears were comming to life.	ведмедики оживали.
+After an investigation, the	Після розслідування
+authorities learned that all the	влада з'ясувала, що всі
+merchants who sold these bears	торговці, які продавали цих ведмедиків,
+had purchased them from the	купили їх в одного
+same wholesaler, an outsider	й того самого оптовика, чужинця,
+noone knew anything about.	про якого ніхто нічого не знав.
+Since the teddy bears were	Оскільки ведмедиків явно
+clearly not made to be mere,	зробили не як прості,
+harmless toys, troops were	безневинні іграшки, вислали
+sent to secure all the teddy	загони, щоб зібрати всіх
+bears and dispose of them	ведмедиків і знищити їх
+outside of town.	за містом.
+But as soon as the teddy	Але щойно ведмедиків
+bears were set outside of	винесли за
+town, they sprang to life and	місто, вони ожили й
+started rioting! This is clear	почали бешкетувати! Це явний
+proof that these bears are	доказ, що цими ведмедиками
+controlled by some evil force.	керує якась зла сила.
+Now those aggressive teddy	Тепер ці агресивні
+bears are scattered all over	ведмедики розкидані всюди,
+the place and the government	а уряд
+has classified them as monsters.	визнав їх монстрами.
+Kill with extreme prejudice!	Убивати без жалю!
+According to adventurers	За словами шукачів пригод,
+who have caught these bears,	що ловили цих ведмедиків,
+they're small, neutral monsters	це маленькі нейтральні монстри,
+which drop Honey, Screw, Well-baked	що дропають Honey, Screw, Well-baked
+Cookie and Oridecon Hammer.	Cookie й Oridecon Hammer.
+That's all I know	Це все, що я знаю
+about it. Watch out	про це. Стережися
+for those bears if you	тих ведмедиків, якщо
+go exploring, okay? They	підеш досліджувати, гаразд? Вони
+may be cute, but they're	можуть бути милими, але
+known to be extremely vicious!	відомі надзвичайною лютістю!
+The creature I'm talking about is	Істота, про яку я кажу, —
+Ungoliant, which also called the	Ungoliant, яку тут ще звуть
+Master of the Caves around here.	Володаркою печер.
+It's said to live deep in the caves	Кажуть, вона живе глибоко в печерах,
+where it giards peculiar ores and	де стереже дивні руди й
+minerals with strange powers.	мінерали з дивною силою.
+At first I thought it was	Спершу я думав, що це
+just an old fairy tale, but it	просто стара казка, але
+actually started appearing	вона справді знову почала
+again about ten years ago	з'являтися років десять тому,
+when the tunnel cave-ins	коли почалися обвали
+started to happen.	в тунелях.
+As sightings of Ungoliant	Що частіше бачили Ungoliant,
+increased, more and more	то більше ставалося
+tunnel cave-ins occured.	обвалів у тунелях.
+I guess the miners have	Мабуть, шахтарі
+inadvertently intruded	ненавмисно вдерлися
+into it's territory.	на її територію.
+According to legend,	За легендою,
+ancient giants snuck into	давні велетні прокралися в
+a mine to steal coal from	шахту, щоб украсти вугілля в
+humans. But they made too	людей. Але вони надто
+much noise while they were	шуміли, поки
+digging and awoke Ungoliant.	копали, і збудили Ungoliant.
+When the miners went to work	Коли шахтарі прийшли на роботу
+the next morning, they found the	наступного ранку, вони знайшли
+bloodied bodies of those giants.	закривавлені тіла тих велетнів.
+After that, people have feared	Відтоді люди бояться
+the threat that Ungoliant poses	загрози, яку Ungoliant становить
+to anyone entering the mines.	для кожного, хто заходить у шахти.
+Now, an adventurer that	Шукач пригод, якому
+managed to kill an Ungoliant	вдалося вбити Ungoliant,
+has told me that it drops Ant's	розповів, що вона дропає Ant's
+Jaw, Colorful Shell, Very Hard	Jaw, Colorful Shell, Very Hard
+Shell, Long Leg, Neon Liquid	Shell, Long Leg, Neon Liquid
+and Zircon.	і Zircon.
+[Tollaf]	[Толлаф]
+Ah...!	А...!
+This is killing me!	Це мене вбиває!
+I don't have the money	У мене немає грошей,
+to move, but I don't wanna	щоб переїхати, але я не хочу
+live in this town anymore!	більше жити в цьому місті!
+People everywhere else	Скрізь люди
+live so much better than we	живуть набагато краще за
+do, especially those snobs in	нас, особливо ті сноби в
+Einbroch! Einbech must be the	Einbroch! Einbech, мабуть,
+worst town of Schwarzwald Republic.	найгірше місто Республіки Schwarzwald.
+No, it's the worst in the world!	Ні, найгірше у світі!
+[Mjunia]	[Мюнія]
+It's hard being a woman	Важко бути жінкою
+in this town, By being born	в цьому місті. Народившись
+here, it's like fate just decided	тут, ніби доля вирішила
+to be especially cruel to me.	бути до мене особливо жорстокою.
+My skin and hands are	Шкіра й руки в мене
+rough from all the work	грубі від усієї роботи,
+I have to do. But worst of	яку доводиться робити. Але найгірше
+all... I... I... I've developed	те... що... що... в мене
+bigger muscles than most	м'язи більші, ніж у більшості
+guys! Waaaaaah~!	хлопців! Ва-а-а-а~!
+I wish I could find	Хотіла б я знайти
+a nice guy from Einbroch	гарного хлопця з Einbroch,
+and get married so I can	вийти заміж і
+get away from this town.	поїхати з цього міста.
+But it doesn't look like	Але, схоже,
+that wil happen...	цьому не бувати...
+And I'd never marry	І я ніколи не вийду
+anyone from Einbech!	за когось з Einbech!
+I'd rather die cold and	Краще померти в холоді
+alone than cold and married	самотньою, ніж у холоді й заміжньою
+to some Einbech hooligan.	за якимось хуліганом з Einbech.
+Look at these	Поглянь на ці
+muscles. What do	м'язи. Що скажеш?
+you think? Am I pretty?	Я гарна?
+*Sniff* I gave up trying	*Шмиг* Я давно кинула
+to be feminine years ago.	спроби бути жіночною.
+I have to work so hard...	Мені доводиться так тяжко працювати...
+[Ellhenje]	[Елльгенье]
+Things might be	Хай у цьому місті
+bad in this town	і кепсько
+with the pollution	із забрудненням
+and the bullying	і цькуванням
+from Einbroch...	від Einbroch...
+But somehow, people	Та люди якось
+are able to get by. That's	дають собі раду. Бо
+because there's a guy	тут є хлопець,
+that everyone here likes...	якого всі люблять...
+I'm talking about Clitzer!	Я про Кліцера!
+He's almost too honest and	Він майже надто чесний і
+almost too diligent. But most	майже надто старанний. А понад
+of all, he's the nicest guy~	усе — найприємніший хлопець~
+Clitzer was born in one of	Кліцер народився в одній із
+Einbech's poorest families,	найбідніших родин Einbech,
+but he's usually happy and always	але зазвичай щасливий і завжди
+thinks about others. I guess that's	думає про інших. Мабуть, тому
+why people like to think of him	люди й вважають, що він
+as representing all of Einbech.	уособлює весь Einbech.
+Recently, something's	Останнім часом його щось
+been bothering him. I'm	турбує. Я
+not sure, but I think only	не певна, але, гадаю, лише
+woman troubles could make	жіночі справи можуть зробити
+a guy feel so glum. I hope he	хлопця таким похмурим. Сподіваюся,
+feels better soon...	йому скоро покращає...
+[Nemuk]	[Немук]
+You seem to be an	Ти, схоже,
+outsider, so let me	нетутешній, тож дозволь
+ask you something.	дещо спитати.
+What do you think	Що ти думаєш
+of Einbech?	про Einbech?
+It's fine.	Нормально.
+It looks tough to live here.	Схоже, жити тут важко.
+I thought so.	Я так і думав.
+Well, I appologize if	Що ж, вибач, якщо
+I put you on the spot.	поставив тебе в незручне становище.
+Everyone here has been	Усі тут були
+having a tough time just	ледве зводять кінці з кінцями,
+living day to day for as long	відколи я себе
+as I can remember. It's like	пам'ятаю. Ніби
+things never seem to get any	нічого не стає
+better, no matter what we do.	краще, хоч би що ми робили.
+I really want to leave,	Я справді хочу поїхати,
+but it's just an empty	але це лише марне
+wish. My body is trapped	бажання. Тіло тут
+here while my heart longs	у пастці, а серце прагне
+for a much better life. *Sigh*	значно кращого життя. *Зітхає*
+Is it hopeless? What can I do?	Невже безнадійно? Що мені робити?
+Huh...?	Га...?
+I'm not sure what	Не знаю, що
+you've seen, but I'm	ти бачив, але я
+surprised to hear you	здивований, що ти
+say something like that.	таке кажеш.
+It's been ten years since	Уже десять років,
+I've started to think about	як я почав думати
+moving out. However, I'm still	про переїзд. Але досі
+debating it. Now, if I were rich,	вагаюся. Ось якби я був багатий,
+I'd leave in no time, but it's hard	поїхав би вмить, але важко
+getting the money to move out.	знайти гроші на переїзд.
+*Sigh...*	*Зітхає...*
+Maybe if I had been	Може, якби я
+and adventurer when I was	замолоду став
+younger, I wouldn't have	шукачем пригод, не мав би
+these problems today...	цих проблем сьогодні...
+[Drunken Man]	[П'яниця]
+...*Hiccup*...	...*Гик*...
+*Hiccup*...	*Гик*...
+*Yawn*.....	*Позіхає*.....
+..*Hiccup*.....	..*Гик*.....
+*Hiccup*..	*Гик*..
+[R.D. kim]	[R.D. Кім]
+Oooh...	О-о-о...
+Momma.	Красуне.
+You are so...	Ти така...
+^FF0000Hot^000000!	^FF0000Гаряча^000000!
+Why don't you take off	Чому б тобі не скинути
+those heavy, uncomfortable	цей важкий, незручний
+clothes? I'll buy you whatever	одяг? Куплю тобі все, що
+you want, it's on me! C'mon~	захочеш, я плачу! Ну ж бо~
+N-no...!	Н-ні...!
+I-I-I-I...	Я-я-я-я...
+(this is the	(це найпідозріліший
+shadiest guy	тип, якого я
+I've ever seen!)	колись бачила!)
+Hm? No...?	Гм? Ні...?
+Absolutely no?	Зовсім ні?
+Are you sure?	Певна?
+Alright, alright.	Гаразд, гаразд.
+I'm sorry, I apologize.	Вибач, перепрошую.
+I was totally out of line.	Я геть перегнув палицю.
+Or am I?	Чи ні?
+Bwahahahaha!	Бва-ха-ха-ха-ха!
+(Th-this guy	(Ц-цей тип
+must be drunk, out	мабуть п'яний, геть
+of his freakin' mind)	з глузду з'їхав)
+[Tavern Lady]	[Шинкарка]
+most Einbech men are	більшість чоловіків Einbech —
+crude and primitive male	грубі й примітивні
+chauvinists! They disgust me!	шовіністи! Мені від них гидко!
+I mean, there's nothing	Тобто в них немає нічого
+good about them! They're	доброго! Вони
+wild, violent, simple minded	дикі, жорстокі, недалекі
+and ignorant. They settle all	й неосвічені. Усі суперечки
+their arguments with brawn	вирішують силою
+and they're so... close minded!	і такі... обмежені!
+How can they not know	Як вони можуть не знати,
+that women want gentle,	що жінки хочуть ніжних,
+sensitive men with whom	чуйних чоловіків, з якими
+they can share their feelings	можна поділитися почуттями
+and drink chamille tea over	й пити ромашковий чай над
+freshly knit doillies?	щойно сплетеними серветками?
+[Heinz]	[Гайнц]
+Wow...	Ого...
+And adventurer from	Шукач пригод із
+Rune-Midgard, eh?	Rune-Midgard, га?
+What brings you here?	Що тебе привело сюди?
+Einbech doesn't offer much	У Einbech не надто є
+in terms of sight-seeing, but	що подивитися, але
+have you come to see the mine?	ти прийшов подивитися на шахту?
+Right now, it's swarming with	Зараз вона кишить
+monsters and we can't dig any	монстрами, і ми не можемо
+ores because it's so dangerous.	добувати руду, бо там надто небезпечно.
+Now, if some adventurers were	От якби якісь шукачі пригод були
+generous enough to hunt down	такі щедрі, щоб полювати
+those evil creatures, we'd be able	на тих злих створінь, ми змогли б
+to mine again and they could earn	знову копати, а вони — заробити
+some extra zeny. It's like killing	трохи zeny. Ніби вбити
+two birds with one stone. Hahaha!	двох зайців одним пострілом. Ха-ха-ха!
+Oh wait... I'm sorry.	О, стривай... Вибач.
+I don't know what's wrong	Не знаю, що на мене найшло,
+with me, asking complete	прошу зовсім незнайомих
+strangers to do favors for	людей про послугу.
+me. It's completely rude!	Це зовсім неввічливо!
+I mean, who would do that?	Тобто хто б таке зробив?
+But... I'm beyond caring	Але... мені вже не до
+about my pride. For the sake	гордості. Заради
+of all that is good and holy, I'm	всього доброго й святого
+begging you, please kill thise foul	благаю тебе, будь ласка, убий цих мерзенних
+and evil creatures. Please!!	і злих створінь. Будь ласка!!
+[Supineque]	[Супінек]
+Ugh...	Ух...
+I'm starving!	Я вмираю з голоду!
+I haven't had food for so	Я так довго нічого не їв,
+long that my stomach is	що мій шлунок
+beginning to digest itself!	почав перетравлювати сам себе!
+This is horrible...	Це жахливо...
+I mean, I have	Тобто в мене є
+food that I can	їжа, яку я можу
+eat today. But if	з'їсти сьогодні. Але якщо
+I finish it, what am	я її доїм, що ж я
+I gonna eat tomorrow?	їстиму завтра?
+[Decii]	[Деці]
+This is so	Це так
+frustating!	дратує!
+I'm surrounded	Мене оточують
+by all these ^FF0000people^000000!	всі ці ^FF0000люди^000000!
+There's absolutely	У такому людному місті
+no privacy in a town	зовсім немає
+this crowded! I guess	усамітнення! Мабуть,
+I should try to move	треба якнайшвидше
+out as soon as I can.	переїхати.
+[Catzllanpu]	[Катцлланпу]
+*Sigh...* 	*Зітхає...* 
+Simple pleasures.	Прості радощі.
+They're what makes	Саме вони роблять
+life worth living,	життя вартим того,
+you know?	розумієш?
+It's enough for me just to	Мені досить просто
+live a normal and happy life,	жити звичайним щасливим життям,
+but everyone around me wants	але всі довкола хочуть
+to work harder and harder. If	працювати дедалі більше. Якщо
+you never take a rest, you're	ніколи не відпочиваєш, ти
+killing yourself pretty slowly.	повільно себе вбиваєш.
+I guess you can tell that	Мабуть, видно, що
+I don't have the worries	в мене немає тих клопотів
+other people have about	про гроші, що в інших.
+money. It's great, but it's	Це чудово, але не варто
+not worth sacrificing the	жертвувати заради них
+quality of your life, right?	якістю життя, правда?
+[Weapon Shop Entrance]	[Вхід до збройової крамниці]
+East - Weapon Shop, Hotel	Схід - збройова крамниця, готель
+South - Factory	Південь - фабрика
+Southwest - Airship Repair Shop,	Південний захід - ремонт дирижаблів,
+Laboratory	лабораторія
+Northwest - Airport	Північний захід - аеропорт
+ Train Station	 Вокзал
+ Airship Airport	 Аеропорт дирижаблів
+East - Train Station	Схід - вокзал
+Southeast - Hotel	Південний схід - готель
+South - Weapon Shop, Factory	Південь - збройова крамниця, фабрика
+Southwest - Airport, Airship Repair	Південний захід - аеропорт, ремонт
+Shop, Laboratory	дирижаблів, лабораторія
+Southwest- Airship Repair Shop,	Південний захід - ремонт дирижаблів,
+Northwest- Airport	Північний захід - аеропорт
+Northwest- Weapon Shop, Hotel, Train	Північний захід - збройова крамниця, готель,
+Station	вокзал
+guide to exploring	провідник оглядин
+the Einbroch Tower.	вежі Einbroch.
+Einbroch Tower offers	З вежі Einbroch
+the best view of our city	найкращий вид на наше місто,
+and it's a great place to	і це чудове місце, щоб
+meet with friends or take	зустрітися з друзями чи прийти
+a date. The Einbroch Tower	на побачення. Вхід до вежі
+admission fee is 10 zeny.	Einbroch коштує 10 zeny.
+Right now, we're offering	Зараз у нас
+a special promotion called	спеціальна акція —
+the Apple Combo Set for only	комбо-набір з яблуком лише за
+20 zeny. This set includes	20 zeny. Набір містить
+Einbroch Tower admission	вхід до вежі Einbroch
+and an Apple to snack on.	й яблуко на перекус.
+Tower Admission Only	Лише вхід до вежі
+Apple Combo Set	Комбо-набір з яблуком
+Feel free to	Приходьте
+come back any	будь-коли.
+time. Thank you.	Дякуємо.
+Thank you for	Дякуємо, що
+using our services.	скористалися нашими послугами.
+Let me guide you to	Дозвольте провести вас
+the tower right away.	до вежі просто зараз.
+Before I guide you to	Перш ніж провести вас
+the tower, let me check	до вежі, дозвольте перевірити
+your status to insure	ваш стан для вашої
+your safety before I give	безпеки, перш ніж дати
+you the Apple Combo Set.	вам комбо-набір з яблуком.
+I'm sorry but you don't	Вибачте, але вам
+have enough zeny for the	бракує zeny на
+requested service.	цю послугу.
+[Morei]	[Морей]
+Greetings,	Вітаю,
+I am Morei,	я Морей,
+Assistant Guide	помічник провідника
+of Einbroch Tower.	вежі Einbroch.
+If you wish to return	Якщо бажаєте повернутися
+to the ground floor,	на перший поверх,
+please let me know.	скажіть мені.
+Would you like to go	Бажаєте повернутися
+back to ground level?	вниз?
+I hope you	Сподіваюся, вам
+enjoy your time	сподобається час
+in Einbroch Tower.	у вежі Einbroch.
+Let me lead you	Дозвольте провести вас
+to the ground floor.	на перший поверх.
+Thank you for using	Дякуємо, що скористалися
+our services.	нашими послугами.
+[Khowropher]	[Ховрофер]
+^6A6A6A*Cough cough*^000000	^6A6A6A*Кахи-кахи*^000000
+Jiminy! The air here	Матінко! Повітря тут
+is so thick and grimy!	таке густе й брудне!
+And it's worse for us old	А нам, старим із
+people with breathing	проблемами дихання, ще
+problems! ^111111*Haaack*^000000	гірше! ^111111*Кха-а-а*^000000
+I don't care if they keep	Мені байдуже, що вони
+building more and more	будують дедалі більше
+factories and homes in this	фабрик і будинків у цьому
+town. Still, I'd like to spend	місті. Та все ж я хотів би
+the rest of my life somewhere	прожити решту життя десь
+quiet and with clean air...	у тиші й із чистим повітрям...
+Then again, Einbroch is my	З іншого боку, Einbroch — моє
+hometown and I can't just up	рідне місто, і я не можу просто
+and leave. I suppose it's my	взяти й поїхати. Мабуть, така моя
+fate to suffer from this fould air	доля — дихати цим смердючим повітрям
+until the day I die.^6A6A6A*Sigh...*	до самої смерті.^6A6A6A*Зітхає...*
+[Leslie]	[Леслі]
+Laaaand sakes!	Ли-и-ишенько!
+An old woman like me	Старій жінці, як я,
+can't breathe this air! How	цим повітрям не дихнути! Як
+do people even live in all this	люди взагалі живуть у цьому
+smog? Sure, the air in Einbech	смогу? Звісно, повітря в Einbech
+isn't pristine, but the air here in	не кришталеве, але тут, в
+Einbroch is much worse! ^111111*Cough~!*^000000	Einbroch, набагато гірше! ^111111*Кахи~!*^000000
+I hate coming here	Інколи я ненавиджу
+sometimes! The air is	сюди приїжджати! Повітря
+totally polluted and this	геть забруднене, а це
+city is full of stuck up	місто повне зарозумілих
+pricks! But they sell stuff	покидьків! Але тут продають те,
+here I can't buy back home...	чого вдома не купиш...
+Trains to Einbech	Потяги до Einbech
+are always running	ходять постійно,
+so if you miss one,	тож якщо запізнишся,
+it's no problem.	нічого страшного.
+The fare to board the	Проїзд потягом
+train that runs the Einbroch	лінією Einbroch —
+to Einbech line is 200 zeny.	Einbech коштує 200 zeny.
+Would you like to buy a ticket?	Бажаєте купити квиток?
+About the Enviroment...	Про довкілля...
+Very well, then.	Що ж, гаразд.
+Please enjoy your	Приємного
+stay in Einbroch.	перебування в Einbroch.
+I'm sorry but you	Вибачте, але вам
+do not have enough	бракує
+money to pay the fee.	грошей на проїзд.
+Thank you	Щиро
+very much.	дякуємо.
+Have a safe trip.	Щасливої дороги.
+^111111*Ahem*^000000 All aboard!	^111111*Кхм*^000000 Усі в потяг!
+Einbroch is infamous for	Einbroch сумнозвісний
+its air pollution, no doubt	забрудненням повітря, яке, безсумнівно,
+caused by the industrial	спричиняють розташовані тут
+facilities located here.	промислові об'єкти.
+it's really horrible...	це справді жахливо...
+Sometimes the air pollution	Часом забруднення повітря
+gets so bad that it becomes	таке сильне, що стає
+hard to breathe. If you hear	важко дихати. Якщо почуєш
+the Einbroch Smog Alert, you	тривогу про смог в Einbroch,
+should find shelter immediately!	негайно шукай укриття!
+[Little Toby]	[Малий Тобі]
+Excuse me...	Вибачте...
+But I'm lost!	Але я загубився!
+I can't find my	Не можу знайти
+mom or dad!	маму чи тата!
+A-am I at the airport?!	Я-я в аеропорту?!
+My parents are suposed	Батьки мали
+to come get me, but I still	прийти по мене, але я досі
+haven't found them! We just	їх не знайшов! Ми щойно
+moved here, so i don't know	переїхали сюди, тож я не знаю,
+where anything is!	де що!
+W-wait!	З-зачекайте!
+Where are you	Куди ви
+going?! Don't leave	йдете?! Не кидайте
+me, I'm all alone...!	мене, я зовсім сам...!
+[Sleik]	[Слейк]
+Surprisingly, we have	Як не дивно, у нас є
+a Train Station that everyone	вокзал, який усі
+has been calling a victory for	називають перемогою
+science. I mean, shouldn't we	науки. Хіба нас не має
+be more amazed by the airship	більше дивувати дирижабль
+Now, if you want to know	А якщо хочеш знати,
+where the train actually goes	куди насправді їде потяг,
+I wouldn't be able to tell you.	я не скажу.
+After all, I never rode it. But	Зрештою, я ним ніколи не їздив. Але
+still, I guess having our own	все ж, мабуть, мати власний
+Train Station is a good thing	вокзал — це добре
+[Tan]	[Тан]
+All the factories	Усі фабрики
+here in Einbroch are	тут, в Einbroch,
+causing a serious air	спричиняють серйозне
+pollution problem.	забруднення повітря.
+I'm an Airship engineer and	Я інженер дирижаблів, і
+everyday, all day long, I deal	щодня, цілий день маю справу
+with oil stains and all sorts	з мастильними плямами й усілякими
+of pollutants. i'm supprised	забрудненнями. Дивно, що
+I havn't gotten sick yet...	я ще не захворів...
+Still, I try to be careful	Та все ж я стараюся бути обережним,
+when I can. Whenever I go	коли можу. Щоразу, як
+out into the city's red fog,	виходжу в червоний туман міста,
+I always wear my Flu Mask.	завжди вдягаю Flu Mask.
+If you'll be here a while,	Якщо ти тут надовго,
+you should carry one with you.	носи її з собою.
+[Cendadt]	[Сендадт]
+This factory has a lot	На цій фабриці багато
+of things that need fixing,	чого треба лагодити,
+pronto! I'm amazed that	і негайно! Дивно, що
+the place is still operating!	тут досі щось працює!
+Lucky for us, I head that	На щастя, я чув, що
+some altruistic adventurers	якісь безкорисливі шукачі пригод
+have been donating materials	жертвують матеріали,
+to help keep this factory from	щоб ця фабрика не
+falling apart... Or worse.	розвалилася... чи гірше.
+But that's just a rumor.	Але це лише чутки.
+^6A6A6A*Sigh*^000000	^6A6A6A*Зітхає*^000000
+Even if it is true,	Навіть якщо це правда,
+there's nothing no one	ніхто тут нічого не
+here can do. Nobody has	вдіє. Ні в кого немає
+the courage to challenge	сміливості кинути виклик
+the system, you know?	системі, розумієш?
+I better get	Краще повернуся
+back to work	до роботи,
+before I get	поки не вскочив
+in trouble...	у халепу...
+[Rombell]	[Ромбелл]
+It's great that the	Чудово, що
+factory is making good	фабрика добре
+business and drawing	працює й приносить
+in a lot of profit, but I still	чималий прибуток, але мене
+have one major convern.	дуже турбує одне.
+The ammount of pollution	Обсяг забруднення,
+that this place is causing	яке спричиняє це місце,
+is horrific! We've got these	жахливий! Ці машини
+machines blowing out toxic	цілий день викидають отруйний
+gas all day long! The air	газ! Повітря не може
+can't be safe for very long...	довго лишатися безпечним...
+I mean, the air we're	Тобто повітря, яким ми
+breathing right now is	зараз дихаємо,
+pretty foul and things	досить гидке, і далі
+are only going to get	буде лише
+worse. How can we	гірше. Як нам
+solve this problem?	розв'язати цю проблему?
+[Dorf]	[Дорф]
+machines are sooo	машини та-а-ак
+convenient. Just look	зручні. Глянь лише,
+at this contraption easily	як ця штуковина легко
+do tasks that'd be tough	робить те, що мені
+for me to finish alone	самому було б важко
+Now this is what	Ось що я
+I call technology!	називаю технологіями!
+Sure, it takes effort and	Звісно, на таку
+money to make one of	треба зусиль і грошей,
+these, but what do I care?	але мені що з того?
+I've got no problems,	У мене немає проблем,
+so long as this freaking	поки ця клята
+thing keeps working the	штука працює
+way I want it to!	так, як я хочу!
+[Lowe]	[Лове]
+Hey. Why are you	Гей. Чого ти
+looking at me like	так на мене
+that? There's no idle	дивишся? Теревенити
+chatting allowed at work.	на роботі заборонено.
+If Canphotii catches	Якщо Канфотії тебе
+you, you'll be punished	спіймає, тебе покарають
+Oh wait...	О, стривай...
+You don't work here.	Ти ж тут не працюєш.
+I appologize, that kind	Вибач, така
+of reaction's an old	реакція — моя стара
+habit for me, adventurer.	звичка, шукачу пригод.
+[Canphotii]	[Канфотії]
+Hustle, hustle!	Жвавіше, жвавіше!
+Pick up the pace!	Додайте темпу!
+Anyone working too	Хто працює надто
+slowly will be punished!	повільно, буде покараний!
+Can't you understand	Невже не
+that?! Now go to your	ясно?! А тепер на своє
+station and get back to	місце й до
+work! Wait, are you even	роботи! Стривай, ти взагалі
+an employee? If not, then	працівник? Якщо ні, то
+stop wandering around!	годі тут вештатися!
+You're not supposed	Тобі не належить
+to be able to get in here!	сюди заходити!
+I can't believe they let you	Не віриться, що тебе
+in! This requires extreme	впустили! Це вимагає
+disciplinary action!	найсуворішого покарання!
+[Khashurantze]	[Хашуранце]
+I'm sorry, but you need	Вибачте, але щоб увійти,
+special authority in order	потрібні особливі
+to enter this place. I'll have	повноваження. Мушу
+to ask you to leave right now.	попросити вас негайно піти.
+Oh? Mr. Zelmeto asked you to help out?	О? Пан Зелметто попросив вас допомогти?
+In that case excuse me.	У такому разі перепрошую.
+[Treinz]	[Трейнц]
+If you just pay me money,	Якщо просто заплатиш мені,
+I'll be your slave! There's	я буду твоїм рабом! Немає
+nothing I won't do! Anything	нічого, чого я не зроблю! Будь-що
+is fair game. Hell, I'll get buck	підійде. Чорт, я навіть роздягнуся
+naked if you pay me enough.	догола, якщо заплатиш досить.
+If you pay me what I'm	Якщо заплатиш, скільки я
+worth, I'll work hard at	вартий, я старанно працюватиму
+any task you set me to.	над будь-яким завданням.
+Sure, mining's rough, but	Звісно, у шахті важко, але
+as long as the zeny's coming	поки zeny
+in, I'm happy. Heh heh heh~	йдуть, я щасливий. Хе-хе-хе~
+[Tsuen]	[Цуен]
+There was a time	Колись
+when I dreamed of	я мріяв
+being an adventurer,	стати шукачем пригод,
+just like you. But that	як ти. Але це
+was a long time ago...	було давно...
+Now, I'm nothing but	Тепер я лише
+a factory manager. Still,	управитель фабрики. Та все ж,
+even if my job's not that	хоча робота в мене не така вже
+great, I'm pretty satisifed.	чудова, я досить задоволений.
+I'm sure people enjoy the	Певен, людям подобається
+products I oversee and all...	продукція, за якою я наглядаю...
+Maybe my life was meant	Може, моє життя мало
+to be this way, even if it's	бути саме таким, хоч
+not how I planned it. But the	я планував інакше. Але
+time will come when I up and	настане час, коли я візьму
+leave and travel the world	й вирушу мандрувати світом,
+once I get my chance!	щойно випаде нагода!
+I hope the day will	Сподіваюся, настане день,
+come when I can meet	коли я зустріну
+you out in that big wide	тебе в тому широкому
+world and greet you as	світі й привітаю тебе як
+a fellow adventurer.	колегу-шукача пригод.
+[Zherin]	[Жерін]
+I'm in charge of this	Я відповідаю за цю
+blast furnace which	доменну піч, у якій
+contains all of this	вся ця
+boiling magma.	кипляча магма.
+Even though it doesn't	Хоч тут і не треба
+require actual labor, this	фізичної праці, ця
+job is pretty tiring. I've got	робота досить виснажлива. Треба
+to pay careful attention all	весь час уважно стежити.
+the time. It's pretty stressful.	Це неабиякий стрес.
+Still, I'm proud of my job	Та все ж я пишаюся роботою,
+since I have the responsibility	бо відповідаю
+of ensuring employee safety.	за безпеку працівників.
+Anyway, don't get too close	Хай там як, не підходь надто близько
+to the furnace. It won't do if	до печі. Не годиться, щоб
+you get burned on accident!	ти випадково обпікся!
+[Vonstein]	[Фонштайн]
+Staring at this	Коли дивлюся на цей
+bubbling hot liquid	киплячий гарячий
+metal gives me a good	рідкий метал, мені
+feeling inside. It's like	так добре на душі. Ніби
+that stuff can melt anything!	ця штука може розплавити будь-що!
+Imagine covering an	Уяви, як заливаєш
+entire street of people	цілу вулицю людей
+with that stuff! Bwahah--	цією штукою! Бва-ха--
+Oh, I'm sorry if I'm talking	О, вибач, якщо я
+crazy talk! I'm just kidding~	несу маячню! Я жартую~
+[Pevtatin]	[Певтатін]
+Good god!	Боже мій!
+I'm so stressed!	У мене такий стрес!
+It's been nonstop	Без упину,
+since I moved here!	відколи я сюди переїхав!
+The work is tough and	Робота важка, а
+already the boss hates	бос мене вже
+me! I didn't move here	ненавидить! Я не для цього
+for this! Still, the pay is	переїжджав! Та все ж платять
+decent so I guess I should	непогано, тож, мабуть, варто
+endure just a little longer.	потерпіти ще трохи.
+Here goes...!	Поїхали...!
+[Dinje]	[Дінье]
+Do you know why a woman	Знаєш, чому жінці, як я,
+like me has to work in this	доводиться працювати на цій
+factory? I'll tell you why...	фабриці? Я скажу тобі...
+My lazy husband, Gesin,	Мій лінивий чоловік Ґесін
+is just lying there on the	просто лежить он там
+ground! So I have to work	на землі! Тож я мушу працювати,
+in order to support us!	щоб нас утримувати!
+We can't rest for even	Ми не можемо відпочити
+a second if we want to save	ані секунди, якщо хочемо назбирати
+enough money to become	досить грошей, щоб колись
+wealthy and powerful some	стати багатими й впливовими.
+day. Don't you understand?	Хіба не розумієш?
+Well, my husband obviously	Ну, мій чоловік явно
+doesn't! How can he not know	не розуміє! Як він може не знати,
+how the real world works?!	як влаштований справжній світ?!
+Hey, kick his ass for me if	Гей, дай йому копняка за мене, якщо
+he doesn't wake up soon!	він скоро не прокинеться!
+[Gesin]	[Ґесін]
+Arrgh!	А-а-аргх!
+Why should I be rich?!	Навіщо мені бути багатим?!
+What's wrong with living	Що поганого в тому, щоб жити
+within our means?	за своїми статками?
+I've got no problem	Мене цілком влаштовує
+with my current way	мій нинішній спосіб
+of life, but the old ball	життя, але моя
+and chain disagrees.	благовірна не згодна.
+Why is she so obsessed	Чому вона так одержима
+with riches and power?	багатством і владою?
+Well, in any case, I'd	Так чи інакше, я
+like to help her, but I can't	хотів би їй допомогти, але не можу
+get up! I'm exhausted and	встати! Я виснажений, і
+my body is just overtaxed.	моє тіло просто перевантажене.
+I have no strength at all.	У мене зовсім немає сил.
+This is horrible~	Це жахливо~
+I should be resting	Мені б відпочивати,
+instead of worrying	а не перейматися,
+about making money...	як заробити грошей...
+[Hotel Employee]	[Працівник готелю]
+Good day, welcome to the	Добрий день, ласкаво просимо до
+Einbroch Hotel. The staff is	готелю Einbroch. Персонал
+always striving to accomodate	завжди прагне приймати
+our guests with the highest	гостей за найвищими
+standards in cleanliness,	стандартами чистоти,
+service and convenience~	сервісу й зручності~
+Are you looking	Ви шукаєте
+for Mr. Defru Ark?	пана Дефру Арка?
+Let me see...	Подивімося...
+Here we are...	Ось...
+He's staying	Він мешкає
+in Room 201.	в номері 201.
+Save	Зберегтися
+Take Rest- 5,000 zeny	Відпочити - 5,000 zeny
+please come again~	приходьте ще~
+Your Respawn Point	Вашу точку відродження
+has been saved here	збережено тут,
+in the Einbroch Hotel.	у готелі Einbroch.
+Thank you, and please	Дякуємо, приходьте
+come again.	ще.
+Have a good day.	Гарного дня.
+I'm sorry but	Вибачте, але
+you don't seem	у вас, схоже,
+to have enough zeny.	бракує zeny.
+your rest~	вашого відпочинку~
+[Meera]	[Міра]
+Welcome to Geffen,	Ласкаво просимо до Geffen,
+the City of Magic!	Міста магії!
+I don't know much about magic, but do you know what tastes magical? ^CC6600Honey^000000!	Я не дуже знаюся на магії, але знаєш, що на смак чарівне? ^CC6600Мед^000000!
+It's soooo sweet and delicious. I'm not sure if it's an aphrodisiac, but I know for a fact that it will relieve you of fatigue and help you recover from wounds!	Він та-а-ак солодкий і смачний. Не знаю, чи це афродизіак, але точно знаю, що він знімає втому й допомагає загоювати рани!
+Hornets living in the grasslands spend their lives gathering nectar at the Queen Bee's command. Honey is made from the nectar they gather.	Шершні з луків усе життя збирають нектар за наказом Queen Bee. З нектару, який вони збирають, і роблять мед.
+But that's not all. There's a special kind of honey that's made for only Queen Bees to eat:	Але це ще не все. Є особливий мед, який роблять лише для Queen Bee:
+^CC6600Royal Jelly^000000!	^CC6600Royal Jelly^000000!
+Nothing can compare to the luscious flavor of Royal Jelly. And I think it's even better for you than ordinary Honey!	Ніщо не зрівняється з чудовим смаком Royal Jelly. І, гадаю, він навіть корисніший за звичайний мед!
+[Orwalk]	[Орволк]
+...Interesting.	...Цікаво.
+Most intriguing.	Надзвичайно цікаво.
+Oh! Let me tell you	О! Дозволь розповісти
+this marvelous story~	тобі дивовижну історію~
+While I was researching magic, I discovered this mysterious scroll. It describes this tree named Yggdrasil.	Досліджуючи магію, я знайшов цей таємничий сувій. У ньому описано дерево на ім'я Yggdrasil.
+The leaves, seeds and fruit of Yggdrasil link every living thing in this world. According to this scroll, Yggdrasil is also involved in the creation of the world.	Листя, насіння й плоди Yggdrasil пов'язують усе живе в цьому світі. За цим сувоєм, Yggdrasil причетний і до створення світу.
+Speaking of which, I've also heard of a rumor about a miraculous tree in some land near Comodo. They must be connected, I'm sure of it!	До речі, я чув чутку про чудодійне дерево десь біля Comodo. Вони, мабуть, пов'язані, я певен!
+[Stanza]	[Станца]
+I sense the presence of a mighty spirit. Can it be you...?	Я відчуваю присутність могутнього духу. Невже це ти...?
+It seems that you are trained in the mystic arts. Magic... Its power is governed by the law of cause and effect.	Схоже, ти навчений таємних мистецтв. Магія... Її силою керує закон причини й наслідку.
+I see that you wield holy power in one way or another. I suppose Holy power may be considered one form of mystical energy.	Бачу, ти так чи інакше володієш святою силою. Гадаю, святу силу можна вважати однією з форм містичної енергії.
+Although you may not be able to use magic or any other kind of powerful skills for now, this knowledge may be helpful in the future, young Novice...	Хоч ти поки й не вмієш користуватися магією чи іншими могутніми навичками, ці знання можуть знадобитися в майбутньому, юний новачку...
+Although you are not formally trained in the use of magic, you use skills which draw upon otherworldly energies, whether you know it or not...	Хоч ти й не вчився магії, ти використовуєш навички, що черпають потойбічну енергію, знаєш ти про це чи ні...
+If you use mystic energy for the purpose of harming others, or to defy the rules set by Mother Nature, that power will naturally be turned against you. Remember, you reap what you sow.	Якщо використовуєш містичну енергію, щоб шкодити іншим чи порушувати закони, встановлені Матір'ю-природою, ця сила природно обернеться проти тебе. Пам'ятай: що посієш, те й пожнеш.
+But there is an item that can protect the caster from ill consequence, allowing the safe use of certain magics. These are the shining, mystical stones known as Gemstones.	Але є предмет, що захищає заклинача від лихих наслідків і дозволяє безпечно користуватися певною магією. Це сяйливі містичні камені, відомі як самоцвіти.
+Gemstone...	Самоцвіт...
+If you wish to use your powers to the fullest, remember this item.	Якщо хочеш використовувати свої сили на повну, пам'ятай про цей предмет.
+[Ralphie]	[Ральфі]
+Somewhere in this world, there is a rare Staff which can transform psychic energy into physical force, endowing its owner with ^990000destructive power^000000...	Десь у світі є рідкісний посох, що перетворює психічну енергію на фізичну силу й дає власникові ^990000руйнівну міць^000000...
+With that, anyone could be as strong as Hercules... Even a weakling like me! Hahahahahah,	З ним будь-хто може бути сильним, як Геракл... Навіть такий слабак, як я! Ха-ха-ха-ха-ха,
+I must have it!	Я мушу його здобути!
+...Good Heavens!	...Боже милий!
+Since when were	Відколи ти
+you listening?	слухаєш?
+Did you happen	Ти часом нічого
+to hear any of that?	з цього не чув?
+Muhwaha... ha. Ha.	Му-ха-ха... ха. Ха.
+Well...	Ну...
+I didn't say anything. But if	Я нічого не казав. А якщо
+I did, forget all about it,	й казав, забудь усе,
+whatever it was~	хоч що б то було~
+...Boy, this is awkward.	...Ох, як незручно.
+[Stacey]	[Стейсі]
+Is that an Orc Helm you're wearing?! That's so cool! Wow...	Це на тобі Orc Helm?! Це так круто! Ого...
+You look so...	Ти виглядаєш таким...
+Rugged and manly~	Суворим і мужнім~
+Oooh~!	О-о-о~!
+I'm so jealous!	Я так заздрю!
+Oh...	О...
+That's...	Це...
+That's a Helmet	Це ж Helmet
+of Orc Hero!	of Orc Hero!
+It's...	Це...
+It's like you're surrounded by this incredibly masculine aura! Oooh~! You must be irresistable to all the girls!	Тебе ніби оточує неймовірно мужня аура! О-о-о~! Ти, мабуть, неперевершений для всіх дівчат!
+And I'm no exception.	І я не виняток.
+Goodness, you must be so strong!	Божечки, ти, мабуть, такий сильний!
+But I thought only members of the Orc Tribe could wear those?	Але я думала, такі можуть носити лише орки з Племені?
+Hello~!	Привіт~!
+Oh, aren't you	О, ти ж
+an adventurer?	шукач пригод?
+Have you ever seen any Orcs from the Demi-Human tribe? If you go down southward from here, I think you can find Orcs in the deep forest.	Ти колись бачив орків із племені напівлюдей? Якщо піти звідси на південь, мабуть, знайдеш орків у глибокому лісі.
+I hear that Orcs have their own culture and language, supposedly just like us humans. Does that mean Orcs go on dates...?	Кажуть, у орків своя культура й мова, ніби як у нас, людей. Чи означає це, що орки ходять на побачення...?

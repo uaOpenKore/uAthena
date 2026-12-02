@@ -19252,3 +19252,1503 @@ STR: %d | AGI: %d | VIT: %d | INT: %d | DEX: %d | LUK: %d | Zeny: %d %s	STR: %d 
 %d %s %+d (%s %+d, id: %d) %s	%d %s %+d (%s %+d, id: %d) %s
 %d %s (%s, id: %d) %s	%d %s (%s, id: %d) %s
 ------ Storage items list of '%s' ------	------ Предметы в хранилище '%s' ------
+You must be an outsider.	Ты, наверное, нездешний.
+Yes. Yes, indeed.	Да. Да, именно так.
+Did you just ask where am I going? Why, to the Fishing Spot just ahead. That's what we old men do: fish.	Ты спросил, куда я иду? К рыбному месту вон там. Вот чем мы, старики, занимаемся: рыбачим.
+Would you like to hear something interesting? I've heard that someone found a ring inside a fish he caught in the Fishing Spot.	Хочешь услышать что-то интересное? Говорят, кто-то нашёл кольцо в рыбе, которую поймал на рыбном месте.
+Supposedly there are lots of stories about people finding valuable inside of the fish they've been catching there.	Говорят, есть много историй о людях, которые находили ценности в рыбе, пойманной там.
+If you're lucky enough, you might even become a millionaire.	Если очень повезёт, можешь даже стать миллионером.
+Heh heh heh~	Хе-хе-хе~
+Ah, I came into the fish market!	А, я пришёл на рыбный рынок!
+^6A6A6A*Sigh*^000000 It seems I went the wrong way. The Fishing Spot is on the opposite side of this village.	^6A6A6A*Вздыхает*^000000 Похоже, я пошёл не туда. Рыбное место на противоположной стороне деревни.
+Since I'm here, it wouldn't be a bad idea to look around. All of the seafood in this market in this market is fresh and tasty. You'll regret if you don't try some of this seafood at least once.	Раз уж я здесь, стоит осмотреться. Все морепродукты на этом рынке свежие и вкусные. Пожалеешь, если хоть раз их не попробуешь.
+[Aik]	[Аик]
+So, How was your expedition? I hope that the evil spirits will not follow you outside the ruins, and haunt your dreams.	Ну, как твоя экспедиция? Надеюсь, злые духи не пойдут за тобой из руин и не будут преследовать во снах.
+When you go back,	Когда будешь возвращаться,
+remember to ward off	не забудь изгнать
+the evil from your mind.	зло из своего разума.
+Otherwise you will encounter	Иначе потом
+trouble later...	будут неприятности...
+So, would you	Ну что,
+like to go back?	хочешь вернуться?
+Yes.	Да.
+No, I need to look around more...	Нет, мне нужно ещё осмотреться...
+I see.	Ясно.
+Alright then...	Что ж, тогда...
+Here we go...	Поехали...
+^3C2EE6He suddenly grabbed you and hurled you up into the air!	^3C2EE6Он вдруг схватил тебя и подбросил в воздух!
+[Lalitha]	[Лалита]
+When you go East from this village, you will arrive at the ruins of an old shrine. It is now a nest full of fearsome monsters.	Если пойти из этой деревни на восток, дойдёшь до руин старого храма. Теперь это логово страшных монстров.
+If you plan to venture through these ruins, you better prepare as much as you can!	Если собираешься отправиться в эти руины, лучше подготовься как можно лучше!
+Ah...	Ах...
+I wonder where my Black Knight is~	Интересно, где мой Чёрный рыцарь~
+Don't you mean...	Ты, наверное, хотела сказать...
+Knight in shining armor riding a white horse?	Рыцарь в сияющих доспехах на белом коне?
+Hmm...?	Хм...?
+Oh, well...	Ну что ж...
+I'll take them both!	Беру обоих!
+Hee hee~!	Хи-хи~!
+[Kwan]	[Кван]
+Phew, isn't it	Фух, разве сегодня не
+soooo hot today?	та-а-ак жарко?
+You must be	Ты, наверное,
+from Rune-Midgard, huh?	из Rune-Midgard, а?
+I've seen a lot of tourists	В последнее время я вижу много туристов
+coming from there recently.	оттуда.
+You'de better be really careful if	Будь очень осторожен, если
+you travel outside of the village.	выходишь за пределы деревни.
+Whatever you do, don't go into the ruins of and old shrine in the forest.	Что бы ни было, не заходи в руины старого храма в лесу.
+That place is far too dangerous to visit. Still, I head that if you had some kind of amulet, you could go there with a little less worry...	То место слишком опасно. Хотя я слышал, что с каким-то амулетом туда можно пойти немного спокойнее...
+Well, anyway, it's still a really good idea to stay away from that place. I hope you enjoy visiting Ayothaya, and that keep safe~	Так или иначе, лучше держаться от того места подальше. Надеюсь, тебе понравится в Ayothaya, и береги себя~
+[Eik]	[Эик]
+You look pretty strong	Ты, похоже, довольно сильный
+You wanna challenge	Хочешь вызвать
+me to a match?	меня на поединок?
+Sure!	Конечно!
+Nah~	Не-а~
+Real power is developed after having thousands of matches with other people. So, don't be afraid of fighting, okay?	Настоящая сила развивается после тысяч поединков с другими. Так что не бойся сражаться, хорошо?
+Ow ow ow!	Ой-ой-ой!
+I was just	Я просто
+kidding, man!	пошутил, друг!
+I'm not so rude as to pick fights	Я не такой грубый, чтобы задираться
+with strangers for no reason!	к незнакомцам без причины!
+[Detzi]	[Детзи]
+In Ayothaya, we have our own traditional martial arts. We, the young men of the village, practice our traditional martial arts in order to become strong.	В Ayothaya есть собственные традиционные боевые искусства. Мы, молодые мужчины деревни, занимаемся ими, чтобы стать сильными.
+Why don't you learn our martial arts? I guarantee that it will help you greatly in you travels.	Почему бы тебе не изучить наши боевые искусства? Гарантирую, они очень помогут в твоих странствиях.
+[Martine]	[Мартина]
+Gambling...? The games	Азартные игры...? Игры
+provided here in the Comodo	в казино Comodo —
+Casino are a higher form of	высшая форма развлечения,
+entertainment than gambling.	чем азарт.
+Do you know what I mean?	Понимаешь, о чём я?
+Granted, I did lose	Да, я проиграла
+all of my zeny playing	все свои zeny в
+in this Casino, but I have	этом казино, но
+no regrets. I'll simply earn	не жалею. Просто заработаю
+more money, then blow it all	ещё и снова всё спущу.
+again. Or I just might win big!	Или же сорву куш!
+Bwahahahaahah~!	Бва-ха-ха-ха-ха~!
+Yes, I can only lose so	Да, я могу проиграть
+many times until I hit the	только столько раз, пока не сорву
+jackpot! You see, you see?	джекпот! Видишь, видишь?
+I'm playing the freakin' odds.	Я играю на чёртову вероятность.
+[Scoursege]	[Скурседж]
+Damn it! Where did that	Чёрт! Куда делся тот
+guy go? He promised me that	тип? Он обещал, что
+he'd easily double my money!	легко удвоит мои деньги!
+Wait. Oh, wait. Oh... Oh no...	Постой. О, постой. О... О нет...
+Don't tell me that I just got	Только не говорите, что меня только что
+conned out of my money!	обманули и забрали деньги!
+Oh no! Still, I better report	О нет! И всё же лучше сообщу
+this to the proper authorities,	об этом властям,
+no matter how ashamed I feel...	как бы мне ни было стыдно...
+[Roberto]	[Роберто]
+Heh heh heh...	Хе-хе-хе...
+Whaaaat a gullible	Ну и доверчивый
+guy. I took his money	тип. Я так легко забрал
+so easily! I mean, I didn't	его деньги! Я даже не
+even come up with that great	придумал какой-то особой
+of a lie, and he gave it to me!	лжи, а он их отдал!
+[Deniroz]	[Дениероз]
+All I need is for this	Нужно лишь, чтобы этот
+little steel bead to fall	стальной шарик упал
+into the right hole. Then,	в нужную лунку. Тогда
+I'll win the jackpot. Alright.	я сорву джекпот. Ладно.
+Here goes. One last time...	Поехали. Последний раз...
+No! No, I was so close!	Нет! Нет, я был так близко!
+Alright, next time I should	Ладно, в следующий раз я буду
+be even closer, right? Yeah.	ещё ближе, правда? Да.
+Okay, this time will be the	Ладно, этот раз будет
+last time. Not again! Alright,	последним. Опять нет! Ладно,
+j-just one more t-time...	е-ещё только о-один раз...
+[Shalone]	[Шалона]
+Oh, I'm sorry, sir,	Ой, извините, господин,
+but it looks like you	но, похоже, вы
+lost again. Maybe you	снова проиграли. Может,
+should quit for now...	пока хватит...
+You've been having quite	Вас преследует целая полоса
+a run of really bad luck...	очень плохой удачи...
+[Stonae]	[Стоне]
+N-no...	Н-нет...
+I lost again?!	Я снова проиграл?!
+But I can't quit like	Но я не могу вот так
+this! I'm gonna keep	бросить! Я буду играть
+going, and I'm gonna	дальше и уйду
+leave this place a winner!	отсюда победителем!
+[G . J]	[Г . Дж]
+The more I think about it,	Чем больше я думаю,
+it seems easier to become	тем легче, кажется, разбогатеть
+rich by working, saving, and	трудом, сбережениями и
+making wise investments than	мудрыми вложениями, чем,
+to, you know... Rely on some	знаешь... полагаться на какой-то
+kind of huge jackpot prize.	огромный джекпот.
+Gambling seems fun, but	Азарт кажется весёлым, но
+it seems smarter to make	разумнее зарабатывать
+money in other ways. Sure,	иначе. Конечно,
+working hard is no fun, but	тяжело работать невесело, но
+there are ways to use your^FFFFFF ^000000 money to make more of it, right?	есть способы использовать свои^FFFFFF ^000000 деньги, чтобы приумножить их, правда?
+There's also the matter of	А ещё нужно
+being smart and responsible	разумно и ответственно
+about your money--I mean, you're more likely to blow all your cash	относиться к деньгам — ведь выигранные деньги легче всего пустить на ветер,
+if you win it, right? Yeah, you	правда? Да,
+gotta be wise about it all...	нужно со всем этим быть мудрым...
+[Loyar]	[Лояр]
+Comodo Casino's interior	Интерьер казино Comodo
+design is so pleasing to the	такой приятный для
+eyes, so clean and simple.	глаз, чистый и простой.
+The atmosphere here is perfect,	Атмосфера здесь идеальная,
+and it makes me want to play 	и хочется играть ещё.
+some more. Alright, let's go!	Ладно, поехали!
+Hmm... Maybe I better	Хм... Наверное, лучше
+go home soon. I didn't	скоро идти домой. Я ещё
+spend all the money that	не потратил все деньги,
+I set aside for gambling	отложенные на азарт,
+quite yet, but it's not a good	но не стоит
+idea to stay out too long.	засиживаться надолго.
+I have to admit, the	Должен признать,
+atmosphere of this place	атмосфера этого места
+is exciting and addictive.	захватывает и затягивает.
+Even when you're tired, the	Даже когда устал,
+energy of this place just	энергия этого места просто
+gets into you, you know?	пронимает тебя, понимаешь?
+Although this kind of place	Хотя такое место
+may encourage people with	может поощрять людей с
+serious gambling problems,	серьёзной игроманией,
+it's much nicer to gamble	играть здесь гораздо приятнее,
+here than in a place that's	чем в местах
+dirtier and more questionable.	грязнее и сомнительнее.
+Whoa whoa whoa...	Ого-го-го...
+Why did that guy make	Зачем тот тип сделал
+that bet? What an amateur...	такую ставку? Ну и любитель...
+Er, I guess you don't know	Э, наверное, ты не слишком
+too much about this game.	разбираешься в этой игре.
+As for me, I'm just a fan~	А я просто болельщик~
+I'm a big fan of a lot	Я большой поклонник многих
+of these games, but I'll	этих игр, но должен
+admit that I'm an even bigger	признать, что ещё больший
+fan of winning! Still, I have	поклонник побед! И всё же мне
+enough sense to stay out of	хватает ума не лезть в
+those high stakes games.	игры с высокими ставками.
+[Moo]	[Му]
+Those cheating punks!	Эти жулики-подонки!
+They'll never show their	Они больше не покажут
+faces here again: otherwise	здесь своих лиц: иначе
+they're gonna hafta get new	придётся им искать
+ones! Oh--Sorry, I didn't	новые! О — извините, я вас
+see you there~ Hahahaha~	не заметил~ Ха-ха-ха-ха~
+Greetings, I am Moo,	Приветствую, я Му,
+manager of the Comodo	управляющий казино
+Casino. We pride ourselves in	Comodo. Мы гордимся тем,
+serving all of our customers'	что удовлетворяем все потребности
+needs, doing all we can so that^FFFFFF ^000000 your visit here is unforgettable.	клиентов и делаем всё, чтобы^FFFFFF ^000000 ваш визит был незабываемым.
+All of our guests can enjoy	Все наши гости могут развлекаться
+our general gaming area, and	в общей игровой зоне, а ещё
+we also provide a VIP area	у нас есть VIP-зона,
+where high rollers can play	где состоятельные игроки могут играть
+exciting high stakes games.	в захватывающие игры с высокими ставками.
+We always welcome all of	Мы всегда рады всем
+your suggestions, and are	вашим предложениям и
+always seeking to improve	всегда стремимся сделать
+your experience here in	ваше пребывание в
+the Comodo Casino.	казино Comodo лучше.
+[Zyosegirl]	[Дзёсегерл]
+People call me the	Люди зовут меня
+Sea Lady because I'm	Морской дамой, потому что я
+always here working,	всегда здесь работаю,
+gathering clams and other	собираю моллюсков и других
+sea creatures to sell. It's	морских существ на продажу.
+a pretty good living, actually.	Как по мне, довольно неплохой заработок.
+It's nice to be able to work	Приятно работать
+outdoors, but someday, I want	под открытым небом, но когда-нибудь я хочу
+to save enough money and move	накопить достаточно денег и переехать
+to the city. I'm still young, you^FFFFFF ^000000 know, and I've got dreams	в город. Я ещё молода, знаешь,^FFFFFF ^000000 и у меня есть мечты,
+that I want to fulfill~	которые хочу осуществить~
+[Ziyaol]	[Зияол]
+Ahhh, it's nice being	А-ах, хорошо быть
+a fisherman. You just	рыбаком. Просто
+relax and let the fish	отдыхаешь, а рыба
+come to you. Well, it takes	сама идёт к тебе. Ну, нужно
+some skill to catch as much	определённое умение, чтобы ловить столько
+fish as I do with no effort~	рыбы, как я, без усилий~
+I like the leisure involved	Мне нравится спокойствие
+in my job, but if it's not one	моей работы, но не одно,
+thing, it's another. Yeah, that	так другое. Да, вон та
+daughter of mine over there	моя дочка
+won't stop harping about 	не перестаёт твердить о
+moving to the biiig city.	переезде в боль-ш-шой город.
+Why does she want to leave	Почему она так хочет
+me so badly?! But if I don't	меня бросить?! Но если не
+let her go, she'll run away.	отпущу, она сбежит.
+What am I going to do with	Что мне делать с
+that girl? Well, I can't really	этой девчонкой? Ну, я ведь не могу
+stop her from dreaming...	запретить ей мечтать...
+[Daeguro]	[Даегуро]
+I love playing in	Я люблю играть в
+the sand-- it's so soft	песке — он такой мягкий,
+and clean and pretty!	чистый и красивый!
+But when I grow up,	Но когда вырасту,
+I wanna go to Alberta	хочу поехать в Alberta
+and see everything I can!	и увидеть всё, что смогу!
+[Rahasu]	[Рахасу]
+Hey, I'm Rahasu.	Привет, я Рахасу.
+If you want to learn	Если хочешь узнать
+a little more about	немного больше о
+Paros Lighthouse, I'll	маяке Paros, я
+be happy to tell you.	охотно расскажу.
+Paros Lighthouse?	Маяк Paros?
+For many years, this	Много лет этот
+lighthouse guided many	маяк вёл много
+ships to shore. That was	кораблей к берегу. Это было
+a long time ago: now this	давно: теперь этот
+lighthouse sits quietly,	маяк стоит тихо,
+unused, but never unloved.	без дела, но его до сих пор любят.
+Although this place	Хотя это место
+isn't the center of	уже не тот центр
+trade and commerce that	торговли и коммерции,
+it used to be, plenty of	каким было, много
+people still wander to this	людей до сих пор сюда заходит.
+area. I wonder why, exactly...	Интересно, почему именно...
+Hey, before you leave,	Эй, прежде чем уйдёшь,
+you really ought to check	обязательно посмотри
+the view from the lighthouse.	на вид с маяка.
+It's... It's breathtaking...	Он... он захватывает дух...
+[Hallosu]	[Халлосу]
+Hello, this is one of the	Привет, это один из
+lighthouses that make up	маяков, которые образуют
+Paros Lighthouse. However,	маяк Paros. Однако
+right now it's undergoing	сейчас его ремонтируют,
+renovation, so it's not	так что он закрыт
+open to the public.	для посетителей.
+[Zain]	[Заин]
+Would you like to	Желаете сесть
+board a ship on the	на корабль
+Reudelus route? You	маршрута Reudelus?
+can travel on Reudelus	Reudelus доставит
+to Alberta or Izlude.	в Alberta или Izlude.
+Alberta - 600 Zeny	Alberta - 600 Zeny
+Izlude - 800 Zeny	Izlude - 800 Zeny
+I'm sorry, but you	Извините, но вам
+don't have enough	не хватает zeny
+zeny for the boarding fare.	на проезд.
+Travel by ship is	Путешествие на корабле
+still one of the safest and	до сих пор один из самых безопасных и
+dependable methods of	надёжных способов
+transportation. I invite you	передвижения. Приглашаю
+to try Reudelus travel soon~	скоро воспользоваться Reudelus~
+[Sarumane]	[Саруман]
+[Serutero]	[Серутеро]
+Hello, I'm Serutero,	Привет, я Серутеро,
+guardian of the roads that	страж дорог, которые
+lead to Sandaruman Fortress.	ведут к крепости Sandaruman.
+If you really want to go there,	Если правда хочешь туда,
+I'll permit you to continue, but^FFFFFF ^000000 you must beware of its dangers...	я позволю пройти, но^FFFFFF ^000000 берегись опасностей...
+I'm going there!	Я иду туда!
+Sandaruman Fortress?	Крепость Sandaruman?
+So you're really going	Так ты правда идёшь
+to go to Sandaruman	в крепость
+Fortress. Alright then,	Sandaruman. Что ж,
+good luck, and be careful!	удачи и будь осторожен!
+Although Sandaruman	Хотя крепость Sandaruman
+Fortress is infested with	теперь кишит
+monsters now, it used to be	монстрами, когда-то это была
+a province where people lived.	провинция, где жили люди.
+However, they were always	Однако на неё постоянно
+invaded and pillaged...	нападали и грабили...
+Sandaruman's inhabitants	Жители Sandaruman
+eventually adapted to the	в итоге приспособились к
+invasions, developing smoke	набегам, придумав дымовые
+signals and fortifications to	сигналы и укрепления, чтобы
+withstand the ravages of war.	выдерживать тяготы войны.
+Then, Comodo was built...	Потом построили Comodo...
+Comodo grew in power and	Comodo набирал силу и
+influence and eventually annexed Sandaruman. More and more people	влияние и в итоге присоединил Sandaruman. Всё больше людей
+moved from the fortress to Comodo until Sandaruman Fotress was	переезжали из крепости в Comodo, пока крепость Sandaruman
+essentially abandoned.	не опустела.
+There were a few people	В Sandaruman осталось
+remaining in Sandaruman,	несколько человек,
+but they revolted and some	но они взбунтовались, и там
+fledging government came into	пришло к власти какое-то
+power there. The monsters took	неумелое правительство. Монстры
+the chance to take over...	воспользовались случаем и захватили её...
+There's nothing around	Вокруг Sandaruman теперь
+Sandaruman now. Well, nothing	ничего нет. Ну, ничего,
+except maybe Paros Lighthouse,	разве что маяк Paros,
+which is southwest of here. That place might be of interest to	к юго-западу отсюда. Говорят, то место может заинтересовать
+aspiring Rogues, I hear...	будущих Rogue...
+You know, if you're	Знаешь, если ты
+tired of traveling, you	устал путешествовать,
+can rest in ^3355FFComodo^000000. That	можно отдохнуть в ^3355FFComodo^000000. Это
+place is a pretty popular	довольно популярное
+tourist attraction, especially	туристическое место, особенно
+for you adventurer types.	для таких искателей приключений, как ты.
+[Tool Shop Entrance]	[Вход в лавку инструментов]
+[Shena]	[Шена]
+I think it's weird!	По-моему, это странно!
+How do you youngsters	Как вы, молодёжь,
+not learn all of this?	всего этого не знаете?
+[Luda]	[Люда]
+Well, I'm sure the	Ну, уверена, что
+generation gap has	здесь не без разрыва
+something to do with it,	поколений,
+but I'm surprised that elder	но удивительно, что люди постарше
+people would know so much~	столько знают~
+What are you guys talking about?	О чём вы говорите?
+Pass on by	Пройти мимо
+Luda...	Люда...
+You don't live	Не доживёшь до
+to be as old as	моих лет,
+I am and not learn	не узнав
+a little something	кое-что о
+about this world of ours~	нашем мире~
+Oh? Well, well	О? Ну-ну,
+Aren't you the most	разве ты не
+adorable little girl?	самая милая девочка?
+Hello, dearie~	Привет, милая~
+Excuse me, but I'm actually a guy.	Прошу прощения, но я вообще-то парень.
+Oh, oh are you now?	О, о, правда?
+Perhaps my eyes are	Наверное, на старости лет
+getting bad in my old	зрение подводит.
+age. Getting harder to	Сейчас всё труднее
+tell the difference nowadays...	различить...
+Anyway, me and Luda	Как бы то ни было, мы с Людой
+were just having a little	как раз болтали
+chat about all the monsters	о монстрах
+near Einbroch. Appearantly,	у Einbroch. Похоже,
+you youngsters don't know as	вы, молодёжь, знаете о них
+much about them as you should.	меньше, чем следует.
+If adventuring is your	Если приключения — твоё
+business, you should	дело, ты должен
+know what you're up against.	знать, с чем имеешь дело.
+Did you have any questions	Есть вопросы
+about the monsters arround	о здешних монстрах,
+here, young lady?	барышня?
+I told you, I'm a dude...!	Я же говорю, я парень...!
+Hmm. 'Dude.' I think	Хм. «Парень». Кажется,
+I've heard that before.	я это уже слышала.
+Ho ho~ You'll have to	Хо-хо~ Тебе придётся
+forgive this old biddy	простить эту старуху,
+I don't quite have a grasp	я не очень понимаю
+on all the words you kids use.	все ваши молодёжные слова.
+So dearie,	Так, милая,
+wich monster	о каком монстре
+would you like	ты хотела бы
+to hear about?	услышать?
+Alright then.	Что ж, хорошо.
+Have a good	Хорошего
+day, young lady.	дня, барышня.
+I'm sorry about my	Извини за мою
+mother! She can be	маму! Она бывает,
+overly friendly, I suppose.	наверное, слишком приветлива.
+But if you're bored, please	Но если тебе скучно, пожалуйста,
+feel free to visit. Be safe	заходи. Береги себя
+on your travels, adventurer~	в странствиях, искатель приключений~
+Well, the Metalings	Что ж, Metaling
+were created during	появились в те
+the time when the gods	времена, когда боги
+ruled over this world.	правили этим миром.
+I'm not sure if you knew	Не знаю, знал ли ты,
+this or not, but according	но, по мифу,
+to the myth, Porings and Drops	Poring и Drops
+were created from Odin's	созданы из слюны
+saliva. You migh not want	Одина. О Poporing
+to know about Poporing...	тебе, может, лучше не знать...
+metalings, on the	а Metaling,
+other hand were made	наоборот, созданы
+from the blood of living	из крови живых
+machines that I belive	машин, которые, кажется,
+were called 'Gigantes.'	назывались «Гиганты».
+Metaling is still like	Metaling до сих пор похожи на
+those other hopping	другие прыгающие
+blobbs of gelatine in that	комки желе тем,
+they'll swallow whatever	что глотают всё,
+might be lying on the ground.	что лежит на земле.
+If you defeat a Metaling,	Если одолеешь Metaling,
+it could drop Large Jellopy,	он может уронить Large Jellopy,
+Iron Ore or even Iron. That	Iron Ore или даже Iron. Это
+might be good to know, right?	полезно знать, правда?
+Is there	Что-то ещё
+anything else	хочешь
+you'd like to	спросить,
+ask, dearie?	милая?
+Did you know that	Ты знал, что
+stalactites and cave	сталактиты и пещерные
+crystals grow for thousands	кристаллы растут тысячи
+and thousand of years?	и тысячи лет?
+Now, if something's been	Так вот, если что-то
+growing for thousands of	растёт тысячи лет,
+years, it would make sense	логично, что оно
+if it actually was alive. Now,	на самом деле живое. Так вот,
+Mineral monsters are actually	монстры Mineral — это настоящие
+living stalactites	живые сталактиты
+It's rumored that they	Говорят, они
+are grown in a dark cave	растут в тёмной пещере,
+in wich something inside	где что-то внутри
+has some sort of malicious	оказывает на них какое-то
+influence over them.	злое влияние.
+Minerals can defend themselves,	Mineral умеют защищаться,
+but they might drop Crystal Fragment,	но могут уронить Crystal Fragment,
+Topaz or Emveretarcon if you defeat	Topaz или Emveretarcon, если одолеешь
+one. There's also a chance	одного. А ещё есть шанс,
+that they may drop a rare jewel,	что они уронят редкий самоцвет,
+but I'm not quite sure.	но я не совсем уверена.
+Are there any	Есть ли
+other mosnters	другие монстры
+arround here that	поблизости, о которых
+you'd want to learn	ты хотела бы узнать
+more about?	больше?
+Pitmen are the ghosts	Pitman — это призраки
+of dead miners that haunt	погибших шахтёров, что бродят
+old and rusted mine cars.	в старых ржавых вагонетках.
+For some reason, they can't	Почему-то они не могут
+leave this world so they just	покинуть этот мир, так что просто
+wander arround the mines.	бродят по шахтам.
+If you can defeat	Если одолеешь
+them, they'll drop	их, они уронят
+Old Pick, Lantern, Iron,	Old Pick, Lantern, Iron,
+Steel, Coal, Flashlight	Steel, Coal, Flashlight
+and Rusty Iron Plate.	и Rusty Iron Plate.
+Did you want	Хотела бы
+to asl me about	спросить меня
+any other of the	о других
+local monsters?	здешних монстрах?
+It's just an evil,	Это просто злая
+man-eating stove.	печь-людоедка.
+...That's it?	...И всё?
+H-horrifying!	У-ужасно!
+Yes. God's creation,	Да. Божье создание,
+that creature is cruel	то существо жестоко
+and merciless, perhaps	и беспощадно, наверное,
+a symbol of pure evil	символ чистого зла,
+if I ever saw one.	если я такой когда-то видела.
+Unlike newe appliances,	В отличие от новых приборов,
+Waste Stoves were hand made by	Waste Stove делали вручную
+master craftsmen that, I guess,	мастера, и, наверное, у них
+developed their own souls. They	появились собственные души. Когда-то
+used to be benovalant machines,	это были добрые машины,
+contend to provide loving warmth.	что охотно дарили любящее тепло.
+For years they would serve	Годами они верно
+their owners with loyalty. But	служили хозяевам. Но
+as technology advanced and	когда техника шагнула вперёд и
+they became obsolete, they were	они устарели, их
+discarded like pieces of trash.	выбросили, как мусор.
+This twisted their harts to ^FF0000evil^000000.	Это исказило их сердца ко ^FF0000злу^000000.
+Waste Stoves will usually	Waste Stove обычно
+drop Battered Pot, Burnt Tree,	дропают Battered Pot, Burnt Tree,
+Iron, Iron Ore and Rusty Iron Plate.	Iron, Iron Ore и Rusty Iron Plate.
+But once in a while they might drop	Но иногда могут уронить
+interesting items like Rusty Iron	интересные предметы, например Rusty Iron
+or even Dead Branch.	или даже Dead Branch.
+So, is there	Так есть ли
+you'd like me to	что-то, чем мне
+share with you?	с тобой поделиться?
+Now, you know the importance	Ты ведь знаешь, как важно
+of recycling and preserving our	перерабатывать и беречь
+natural resources, right? Now,	природные ресурсы, правда? Так вот,
+it would do my heart good if you	моё сердце обрадуется, если ты
+were to recycle the scrap iron	сдашь на переработку металлолом
+from those Waste Stove monsters.	с тех монстров Waste Stove.
+[Raust]	[Рауст]
+I don't get it!	Не понимаю!
+Einbroch gets bigger	Einbroch становится больше
+and fancier and our	и роскошнее, а наш
+town gets dirtier and	город — грязнее и
+nastier. What the hell?!	мерзче. Какого чёрта?!
+Not only do the people	Мало того что люди
+look more ragged, we're	выглядят потрёпанными, мы ещё
+more tired and older looking	и устало, и старше выглядим!
+as well! It's dirty, it's crowded,	Грязно, тесно,
+everything in this city is a total	всё в этом городе — сплошной
+mess! What, you want a list?!	бардак! Что, хочешь список?!
+The food, literally, is	Еда — буквально
+garbage! The jobs here have	мусор! Здешняя работа должна
+to be a violation of human rights.	нарушать права человека.
+There's barely any women here and	Женщин здесь почти нет, а
+the ones we do have all stink	те, что есть, всё равно
+anyway! Are you convinced yet?!	воняют! Ну, убедил?!
+Why is everything	Почему всё
+that's good over	хорошее
+in Einbroch?! I hate this!	в Einbroch?! Ненавижу!
+*Grumble*	*Ворчит*
+[Gushenmu]	[Гушенму]
+I've lived here a long time	Я давно здесь живу,
+and, believe it or not, things	и, хочешь верь, хочешь нет,
+weren't as though in the past	раньше всё не было
+as they are right now.	так тяжело, как сейчас.
+For lots of different reasons,	По многим причинам
+the work is more dangerous	работа стала опаснее,
+and we're running real low on	а рабочих рук нам
+manpower. And the factories in	очень не хватает. А фабрики
+Einbroch make so much smog,	Einbroch дают столько смога,
+we can't even see sunlight here.	что мы здесь даже солнца не видим.
+The sad reality of mining	Грустная правда нынешней
+life right now is that we	шахтёрской жизни: мы
+wake up, go to work, and at	просыпаемся, идём на работу, а
+the end of the day some of us	в конце дня некоторые из нас
+are injured while a few others	ранены, а некоторые
+never come to work the next day.	на следующий день уже не приходят.
+And as Einbech and Einbroch	А с тех пор как Einbech и Einbroch
+have grown, I hear more and	разрослись, я слышу всё
+more rumors that unfammiliar	больше слухов, что за городом
+monsters are beginning to	начинают роиться
+swarm outside of town.	незнакомые монстры.
+This is really Einbech's worst time...	Это правда худшие времена Einbech...
+[Staff]	[Работник]
+the Train Station.	вокзал.
+The fare to take the	Проезд на поезде
+train to Einbroch is	до Einbroch стоит
+200 zeny. Would	200 zeny. Желаете
+you like to ride?	поехать?
+Please enjoy	Приятного
+your stay here	пребывания
+in Einbech.	в Einbech.
+Thank you and	Спасибо,
+we hope you enjoy	приятной
+the ride. All aboard!	поездки. Все в поезд!
+have enough zeny	не хватает zeny,
+to pay the train fare.	чтобы оплатить проезд.
+[Train Station Manager]	[Начальник вокзала]
+This train station	Этот вокзал
+is strictly for trains	только для поездов
+running from Einbech	из Einbech
+to Einbroch. Please speak	в Einbroch. Если хотите сесть,
+to the staff in the 11 o' clock	обратитесь к работнику
+direction if you'd like to board.	на 11 часов.
+[Hander]	[Хандер]
+Those Einbroch bastards!	Эти гады из Einbroch!
+Living off the resources we	Живут за счёт ресурсов, что мы
+dig up while we keep working	добываем, а мы работаем на них,
+for them like suckers! Damn!	как дураки! Чёрт!
+Everyday, we risk our	Каждый день мы рискуем
+freakin' lives just so we	своей чёртовой жизнью, лишь чтобы
+can make a living! Why don't	заработать на жизнь! Почему
+the elders do something about	старейшины ничего с этим не
+this, like raise our ore prices?	делают, например, не поднимут цены на руду?
+The work schedule's	График работы
+unreasonable, Cavitar's	бесчеловечный, на жену
+wife was attacked by a mine	Кавитара напало шахтное
+creature, the hospital's too	существо, больница слишком
+far away and we don't have	далеко, и у нас нет
+any food to eat! Why...?!	еды! Почему...?!
+[Mogan]	[Моган]
+Recently, there were a few	Недавно случилось несколько
+cave-ins where many miners	обвалов, и много шахтёров
+were injured. It was discussed	пострадало. Это обсуждали
+in the Town Council and in my	в городском совете, и, по-моему,
+opinion, I think the miners dug	шахтёры копали
+too deep and disturbed... ^FF0000it^000000.	слишком глубоко и потревожили... ^FF0000его^000000.
+Yes, they awoke Ungoliant,	Да, они разбудили Унголиант,
+the master of the caves that	владычицу пещер, что
+has existed since ancient time.	существует с древних времён.
+I don't know how many more will	Не знаю, сколько ещё людей
+be victimised by Ungolian in the	станет жертвами Унголиант в
+future. There's no telling...	будущем. Никто не скажет...
+Adventurer, be careful	Искатель приключений, будь осторожен,
+if you travel inside the	если будешь путешествовать
+mines, lest your footsteps	по шахтам, чтобы твои шаги
+distrub Ungoliant's slumber.	не нарушили сон Унголиант.
+[Ekuri]	[Экури]
+Yo-heave-ho!	Раз-два, взяли!
+Yo-heave-ho~!	Раз-два, взяли~!
+What am I doing here?	Что я тут делаю?
+heck, I'm scared to death	Чёрт, я до смерти боюсь
+of entering the mine! But	заходить в шахту! Но
+I can make a living here at	здесь, у входа, я могу заработать,
+the entrance by gathering	собирая металлолом!
+scrap metal! Smart, huh?	Умно, а?
+Sometimes, I get lucky	Иногда мне везёт,
+and score an entire ore!	и я нахожу целую руду!
+Sure, I'm a coward, but	Да, я трус, но
+at least I'm alive. Well,	по крайней мере живой. Ну,
+for the time being.	пока что.
+Now you know what	Теперь ты знаешь, что
+I'm doing here. So why	я здесь делаю. Так почему бы
+don't you leave me to	тебе не дать мне
+my work? Heave-ho!	работать? Раз-два!
+Ores, come to me!	Руды, идите ко мне!
+[Jung]	[Юнг]
+I'm one of the few	Я один из немногих,
+people who's lived	кто долго жил
+in both Einbech and	и в Einbech, и
+Einbroch for a long time,	в Einbroch,
+So I guess I'm one of the	так что, наверное, я один из
+best guides of this area.	лучших проводников здесь.
+Say, if you're thinking of	Слушай, если думаешь
+entering the Mine Dungeon,	пойти в Mine Dungeon,
+I can tell you all I know about	я расскажу всё, что знаю
+the monsters in that place so	о тамошних монстрах, чтобы
+that you'll be better prepared.	ты лучше подготовился.
+Sure, why not?	Конечно, почему бы и нет?
+No, thanks.	Нет, спасибо.
+I understand if you're	Понимаю, если ты
+kind of in a hurry. Still,	торопишься. И всё же,
+if you're pretty new around	если ты здесь новенький,
+here, you should learn as	стоит узнать как можно
+much as you can before	больше, прежде чем
+entering any dungeons.	лезть в подземелья.
+Alright then,	Что ж, тогда
+be safe on your	береги себя в
+adventures, alright?	приключениях, хорошо?
+Let's see. Ah, the monsters that	Посмотрим. А, монстры, которые
+are unique to the Mine Dungeon	водятся только в Mine Dungeon, —
+are Noxious, Venomous, Porcellio	это Noxious, Venomous, Porcellio
+and Obsidian. Wich one do you	и Obsidian. О каком
+want to know more about?	хочешь знать больше?
+Noxious and Venomous	Noxious и Venomous
+You know, no one seems	Знаешь, никто, похоже,
+to know where Noxious and	не знает, откуда взялись
+Venomous have come form.	Noxious и Venomous.
+It's like they appeared out of	Будто появились из ниоткуда,
+nowhere when Einbroch	когда Einbroch
+started to industrialise.	начал индустриализироваться.
+Now that I think about it,	Если подумать,
+I don't think they're naturally	вряд ли это природные
+created monsters. They have	монстры. У них
+this fixed look of despair and	застывшее выражение отчаяния и
+suffering and tend to act like they	страдания, и они ведут себя так,
+want their enemies to kill them.	будто хотят, чтобы враги их убили.
+Still, you'd better be careful!	И всё же лучше будь осторожен!
+Careful! Nocious and Venomous	Осторожно! Noxious и Venomous —
+are stealthy monsters that can	коварные монстры, которые могут
+glide quietly through the air	тихо парить в воздухе
+and attack you before	и напасть на тебя, прежде чем
+you even notice...	ты заметишь...
+You should know that	Знай, что
+Noxious is Ghost property	у Noxious стихия Призрака,
+and Venomous is Poison.	а у Venomous — Яда.
+Both are medium sized,	Оба среднего размера,
+formless monsters.	бесформенные монстры.
+Both of them drop Apple,	Оба дропают Apple,
+Dust Pollutant, Toxic Gas,	Dust Pollutant, Toxic Gas,
+Poisonous Powder, Bacillus,	Poisonous Powder, Bacillus,
+Mold Powder and Anodyne.	Mold Powder и Anodyne.
+That's all for now.	Пока что всё.
+Feel free to ask me	Спрашивай, пожалуйста,
+if you have any questions	если есть вопросы
+about monsters in the Mine	о монстрах Mine
+Dungeon. Be safe, adventurer.	Dungeon. Береги себя, искатель приключений.
+Porcellio is an insect that	Porcellio — насекомое, которое
+lives in caves and drinks water	живёт в пещерах и пьёт воду,
+dripped from stalactites. It's	капающую со сталактитов. Оно
+different from Ungoliant since	отличается от Ungoliant, потому что
+it likes to be near different	любит быть рядом с разными
+kinds of minerals and ores.	минералами и рудами.
+Porcellio drops Jubilee,	Porcellio дропает Jubilee,
+Insect Leg, Single Cell,	Insect Leg, Single Cell,
+Moss of Morning Dew, Neon	Moss of Morning Dew, Neon
+Liquid and a few other things	Liquid и ещё кое-что,
+I can't quite remember.	чего не припомню.
+Lastly, Porcellio is an	И напоследок, Porcellio —
+Earth property monster.	монстр стихии Земли.
+That's all I know about it.	Это всё, что я о нём знаю.
+But if you want to know more	Но если хочешь знать больше
+about some monster in the	о каком-то монстре
+Mine Dungeon, feel free to ask.	Mine Dungeon, спрашивай.
+Do you know about the	Ты знаешь о
+belief that underground	поверье, что подземные
+minerlas that contain huge	минералы с огромным
+amounts of energy actually	запасом энергии на самом деле
+have souls? Obsidian is	имеют души? Obsidian —
+one of these living rocks.	один из таких живых камней.
+Supposedly, just a piece of an	Говорят, даже кусочек
+Obsidian in a Jung Processor has	Obsidian в Jung Processor содержит
+enough energy to light up the night	достаточно энергии, чтобы осветить ночное
+sky. Unfortunately, it's impossible	небо. К сожалению, поймать его
+to capture one alive and hunting	живым невозможно, а охотиться
+them isn't so easy.	на них непросто.
+Obsidian is a small,	Obsidian — маленький,
+shapeless monster that	бесформенный монстр, который
+drops Clear Jewel, Piece of	дропает Clear Jewel, Piece of
+Black Crystal, Coal, Elunium,	Black Crystal, Coal, Elunium,
+Iron and Steel.	Iron и Steel.
+That's all for Obsidian.	Это всё об Obsidian.
+about other monsters living	о других монстрах
+in the Mine Dungeon, feel	Mine Dungeon —
+free to ask me.	спрашивай меня.
+[Franz]	[Франц]
+So bored...	Так скучно...
+Starving for...	Жажду...
+Conversation.	разговора.
+S-somebody...	Х-хоть кто-нибудь...
+Hey, a traveller!	Эй, путешественник!
+Are you planning to explore	Собираешься исследовать
+the Mine Dungeon or the fields	Mine Dungeon или поля
+around here? Let's chat for a bit	вокруг? Поболтаем немного,
+and maybe you'll learn something.	может, что-то узнаешь.
+Okay, fine.	Ладно, хорошо.
+Oh, okay.	О, ну ладно.
+You're busy and have	Ты занят и у тебя
+things to do, I understand.	дела, я понимаю.
+You probably have to head	Тебе, наверное, нужно
+off somewhere right away.	куда-то прямо сейчас.
+Right. Got it.	Да. Понятно.
+I...	Я...
+I've got stuff	У меня тоже есть
+I should be working	дела, над которыми
+on. Yes. So very busy.	нужно работать. Да. Очень занят.
+Ooh, have you heard	О, ты слышал
+about the creature in the	о существе в
+Mine Dungeon or what's	Mine Dungeon или о том, что
+happened in town recently?	недавно случилось в городе?
+Which would you like to	О чём хочешь
+know more about?	знать больше?
+Creature of Mine Dungeon	Существо Mine Dungeon
+Town Incident	Происшествие в городе
+In Einbroch, there was	В Einbroch была
+a short lived teddy bear	недолгая мода на
+fad. However, a series of	плюшевых мишек. Но случилась и череда
+mysterious accidents and	загадочных несчастных случаев и
+murders where entire families	убийств, в которых погибали
+were killed also occured.	целые семьи.
+It turns out that every family	Оказалось, что каждая убитая
+that had been murdered had	семья
+bought one of these teddy bears.	купила такого мишку.
+There were even rumors that these	Ходили даже слухи, что эти
+teddy bears were comming to life.	мишки оживали.
+After an investigation, the	После расследования
+authorities learned that all the	власти выяснили, что все
+merchants who sold these bears	торговцы, которые продавали этих мишек,
+had purchased them from the	купили их у одного
+same wholesaler, an outsider	и того же оптовика, чужака,
+noone knew anything about.	о котором никто ничего не знал.
+Since the teddy bears were	Поскольку мишек явно
+clearly not made to be mere,	сделали не как простые,
+harmless toys, troops were	безобидные игрушки, отправили
+sent to secure all the teddy	отряды, чтобы собрать всех
+bears and dispose of them	мишек и уничтожить их
+outside of town.	за городом.
+But as soon as the teddy	Но как только мишек
+bears were set outside of	вынесли за
+town, they sprang to life and	город, они ожили и
+started rioting! This is clear	начали бесчинствовать! Это явное
+proof that these bears are	доказательство, что этими мишками
+controlled by some evil force.	управляет какая-то злая сила.
+Now those aggressive teddy	Теперь эти агрессивные
+bears are scattered all over	мишки разбросаны повсюду,
+the place and the government	а правительство
+has classified them as monsters.	признало их монстрами.
+Kill with extreme prejudice!	Убивать без жалости!
+According to adventurers	По словам искателей приключений,
+who have caught these bears,	что ловили этих мишек,
+they're small, neutral monsters	это маленькие нейтральные монстры,
+which drop Honey, Screw, Well-baked	которые дропают Honey, Screw, Well-baked
+Cookie and Oridecon Hammer.	Cookie и Oridecon Hammer.
+That's all I know	Это всё, что я знаю
+about it. Watch out	об этом. Берегись
+for those bears if you	тех мишек, если
+go exploring, okay? They	пойдёшь исследовать, хорошо? Они
+may be cute, but they're	могут быть милыми, но
+known to be extremely vicious!	известны чрезвычайной свирепостью!
+The creature I'm talking about is	Существо, о котором я говорю, —
+Ungoliant, which also called the	Ungoliant, которую здесь ещё зовут
+Master of the Caves around here.	Владычицей пещер.
+It's said to live deep in the caves	Говорят, она живёт глубоко в пещерах,
+where it giards peculiar ores and	где стережёт странные руды и
+minerals with strange powers.	минералы с необычной силой.
+At first I thought it was	Сначала я думал, что это
+just an old fairy tale, but it	просто старая сказка, но
+actually started appearing	она правда снова начала
+again about ten years ago	появляться лет десять назад,
+when the tunnel cave-ins	когда начались обвалы
+started to happen.	в туннелях.
+As sightings of Ungoliant	Чем чаще видели Ungoliant,
+increased, more and more	тем больше случалось
+tunnel cave-ins occured.	обвалов в туннелях.
+I guess the miners have	Наверное, шахтёры
+inadvertently intruded	ненароком вторглись
+into it's territory.	на её территорию.
+According to legend,	По легенде,
+ancient giants snuck into	древние великаны прокрались в
+a mine to steal coal from	шахту, чтобы украсть уголь у
+humans. But they made too	людей. Но они слишком
+much noise while they were	шумели, пока
+digging and awoke Ungoliant.	копали, и разбудили Ungoliant.
+When the miners went to work	Когда шахтёры пришли на работу
+the next morning, they found the	на следующее утро, они нашли
+bloodied bodies of those giants.	окровавленные тела тех великанов.
+After that, people have feared	С тех пор люди боятся
+the threat that Ungoliant poses	угрозы, которую Ungoliant представляет
+to anyone entering the mines.	для каждого, кто входит в шахты.
+Now, an adventurer that	Искатель приключений, которому
+managed to kill an Ungoliant	удалось убить Ungoliant,
+has told me that it drops Ant's	рассказал, что она дропает Ant's
+Jaw, Colorful Shell, Very Hard	Jaw, Colorful Shell, Very Hard
+Shell, Long Leg, Neon Liquid	Shell, Long Leg, Neon Liquid
+and Zircon.	и Zircon.
+[Tollaf]	[Толлаф]
+Ah...!	А...!
+This is killing me!	Это меня убивает!
+I don't have the money	У меня нет денег,
+to move, but I don't wanna	чтобы переехать, но я не хочу
+live in this town anymore!	больше жить в этом городе!
+People everywhere else	Везде люди
+live so much better than we	живут намного лучше
+do, especially those snobs in	нас, особенно те снобы в
+Einbroch! Einbech must be the	Einbroch! Einbech, наверное,
+worst town of Schwarzwald Republic.	худший город Республики Schwarzwald.
+No, it's the worst in the world!	Нет, худший в мире!
+[Mjunia]	[Мюния]
+It's hard being a woman	Трудно быть женщиной
+in this town, By being born	в этом городе. Родившись
+here, it's like fate just decided	здесь, будто судьба решила
+to be especially cruel to me.	быть ко мне особенно жестокой.
+My skin and hands are	Кожа и руки у меня
+rough from all the work	грубые от всей работы,
+I have to do. But worst of	которую приходится делать. Но хуже всего
+all... I... I... I've developed	то... что... что... у меня
+bigger muscles than most	мышцы больше, чем у большинства
+guys! Waaaaaah~!	парней! Ва-а-а-а~!
+I wish I could find	Хотела бы я найти
+a nice guy from Einbroch	хорошего парня из Einbroch,
+and get married so I can	выйти замуж и
+get away from this town.	уехать из этого города.
+But it doesn't look like	Но, похоже,
+that wil happen...	этому не бывать...
+And I'd never marry	И я никогда не выйду
+anyone from Einbech!	за кого-то из Einbech!
+I'd rather die cold and	Лучше умереть в холоде
+alone than cold and married	одинокой, чем в холоде и замужем
+to some Einbech hooligan.	за каким-то хулиганом из Einbech.
+Look at these	Посмотри на эти
+muscles. What do	мышцы. Что скажешь?
+you think? Am I pretty?	Я красивая?
+*Sniff* I gave up trying	*Шмыг* Я давно бросила
+to be feminine years ago.	попытки быть женственной.
+I have to work so hard...	Мне приходится так тяжело работать...
+[Ellhenje]	[Элльхенье]
+Things might be	Пусть в этом городе
+bad in this town	и плохо
+with the pollution	с загрязнением
+and the bullying	и травлей
+from Einbroch...	со стороны Einbroch...
+But somehow, people	Но люди как-то
+are able to get by. That's	справляются. Потому что
+because there's a guy	здесь есть парень,
+that everyone here likes...	которого все любят...
+I'm talking about Clitzer!	Я о Клитцере!
+He's almost too honest and	Он почти слишком честный и
+almost too diligent. But most	почти слишком старательный. А больше
+of all, he's the nicest guy~	всего — самый приятный парень~
+Clitzer was born in one of	Клитцер родился в одной из
+Einbech's poorest families,	беднейших семей Einbech,
+but he's usually happy and always	но обычно счастлив и всегда
+thinks about others. I guess that's	думает о других. Наверное, поэтому
+why people like to think of him	люди и считают, что он
+as representing all of Einbech.	олицетворяет весь Einbech.
+Recently, something's	В последнее время его что-то
+been bothering him. I'm	беспокоит. Я
+not sure, but I think only	не уверена, но, думаю, только
+woman troubles could make	женские дела могут сделать
+a guy feel so glum. I hope he	парня таким мрачным. Надеюсь,
+feels better soon...	ему скоро станет лучше...
+[Nemuk]	[Немук]
+You seem to be an	Ты, похоже,
+outsider, so let me	нездешний, так что позволь
+ask you something.	кое-что спросить.
+What do you think	Что ты думаешь
+of Einbech?	об Einbech?
+It's fine.	Нормально.
+It looks tough to live here.	Похоже, жить здесь тяжело.
+I thought so.	Я так и думал.
+Well, I appologize if	Что ж, извини, если
+I put you on the spot.	поставил тебя в неловкое положение.
+Everyone here has been	Все здесь были
+having a tough time just	еле сводят концы с концами,
+living day to day for as long	сколько я себя
+as I can remember. It's like	помню. Будто
+things never seem to get any	ничего не становится
+better, no matter what we do.	лучше, что бы мы ни делали.
+I really want to leave,	Я правда хочу уехать,
+but it's just an empty	но это лишь пустое
+wish. My body is trapped	желание. Тело здесь
+here while my heart longs	в ловушке, а сердце стремится
+for a much better life. *Sigh*	к гораздо лучшей жизни. *Вздыхает*
+Is it hopeless? What can I do?	Неужели безнадёжно? Что мне делать?
+Huh...?	А...?
+I'm not sure what	Не знаю, что
+you've seen, but I'm	ты видел, но я
+surprised to hear you	удивлён, что ты
+say something like that.	такое говоришь.
+It's been ten years since	Уже десять лет,
+I've started to think about	как я начал думать
+moving out. However, I'm still	о переезде. Но до сих пор
+debating it. Now, if I were rich,	колеблюсь. Вот если бы я был богат,
+I'd leave in no time, but it's hard	уехал бы мигом, но трудно
+getting the money to move out.	найти деньги на переезд.
+*Sigh...*	*Вздыхает...*
+Maybe if I had been	Может, если бы я
+and adventurer when I was	в молодости стал
+younger, I wouldn't have	искателем приключений, не было бы
+these problems today...	этих проблем сегодня...
+[Drunken Man]	[Пьяница]
+...*Hiccup*...	...*Ик*...
+*Hiccup*...	*Ик*...
+*Yawn*.....	*Зевает*.....
+..*Hiccup*.....	..*Ик*.....
+*Hiccup*..	*Ик*..
+[R.D. kim]	[R.D. Ким]
+Oooh...	О-о-о...
+Momma.	Красотка.
+You are so...	Ты такая...
+^FF0000Hot^000000!	^FF0000Горячая^000000!
+Why don't you take off	Почему бы тебе не снять
+those heavy, uncomfortable	эту тяжёлую, неудобную
+clothes? I'll buy you whatever	одежду? Куплю тебе всё, что
+you want, it's on me! C'mon~	захочешь, я плачу! Ну же~
+N-no...!	Н-нет...!
+I-I-I-I...	Я-я-я-я...
+(this is the	(это самый подозрительный
+shadiest guy	тип, какого я
+I've ever seen!)	когда-либо видела!)
+Hm? No...?	Хм? Нет...?
+Absolutely no?	Совсем нет?
+Are you sure?	Уверена?
+Alright, alright.	Ладно, ладно.
+I'm sorry, I apologize.	Извини, прошу прощения.
+I was totally out of line.	Я совсем перегнул палку.
+Or am I?	Или нет?
+Bwahahahaha!	Бва-ха-ха-ха-ха!
+(Th-this guy	(Э-этот тип
+must be drunk, out	наверное пьян, совсем
+of his freakin' mind)	с ума сошёл)
+[Tavern Lady]	[Трактирщица]
+most Einbech men are	большинство мужчин Einbech —
+crude and primitive male	грубые и примитивные
+chauvinists! They disgust me!	шовинисты! Мне от них противно!
+I mean, there's nothing	То есть в них нет ничего
+good about them! They're	хорошего! Они
+wild, violent, simple minded	дикие, жестокие, недалёкие
+and ignorant. They settle all	и невежественные. Все споры
+their arguments with brawn	решают силой
+and they're so... close minded!	и такие... ограниченные!
+How can they not know	Как они могут не знать,
+that women want gentle,	что женщины хотят нежных,
+sensitive men with whom	чутких мужчин, с которыми
+they can share their feelings	можно поделиться чувствами
+and drink chamille tea over	и пить ромашковый чай над
+freshly knit doillies?	только что связанными салфетками?
+[Heinz]	[Хайнц]
+Wow...	Ого...
+And adventurer from	Искатель приключений из
+Rune-Midgard, eh?	Rune-Midgard, а?
+What brings you here?	Что тебя привело сюда?
+Einbech doesn't offer much	В Einbech не особо есть
+in terms of sight-seeing, but	что посмотреть, но
+have you come to see the mine?	ты пришёл посмотреть на шахту?
+Right now, it's swarming with	Сейчас она кишит
+monsters and we can't dig any	монстрами, и мы не можем
+ores because it's so dangerous.	добывать руду, потому что там слишком опасно.
+Now, if some adventurers were	Вот если бы какие-то искатели приключений были
+generous enough to hunt down	так щедры, чтобы поохотиться
+those evil creatures, we'd be able	на тех злых созданий, мы смогли бы
+to mine again and they could earn	снова копать, а они — заработать
+some extra zeny. It's like killing	немного zeny. Будто убить
+two birds with one stone. Hahaha!	двух зайцев одним выстрелом. Ха-ха-ха!
+Oh wait... I'm sorry.	О, постой... Извини.
+I don't know what's wrong	Не знаю, что на меня нашло,
+with me, asking complete	прошу совсем незнакомых
+strangers to do favors for	людей об услуге.
+me. It's completely rude!	Это совсем невежливо!
+I mean, who would do that?	То есть кто бы такое сделал?
+But... I'm beyond caring	Но... мне уже не до
+about my pride. For the sake	гордости. Ради
+of all that is good and holy, I'm	всего доброго и святого
+begging you, please kill thise foul	умоляю тебя, пожалуйста, убей этих мерзких
+and evil creatures. Please!!	и злых созданий. Пожалуйста!!
+[Supineque]	[Супинек]
+Ugh...	Ух...
+I'm starving!	Я умираю с голоду!
+I haven't had food for so	Я так долго ничего не ел,
+long that my stomach is	что мой желудок
+beginning to digest itself!	начал переваривать сам себя!
+This is horrible...	Это ужасно...
+I mean, I have	То есть у меня есть
+food that I can	еда, которую я могу
+eat today. But if	съесть сегодня. Но если
+I finish it, what am	я её доем, что же я
+I gonna eat tomorrow?	буду есть завтра?
+[Decii]	[Деци]
+This is so	Это так
+frustating!	бесит!
+I'm surrounded	Меня окружают
+by all these ^FF0000people^000000!	все эти ^FF0000люди^000000!
+There's absolutely	В таком людном городе
+no privacy in a town	совсем нет
+this crowded! I guess	уединения! Наверное,
+I should try to move	нужно как можно скорее
+out as soon as I can.	переехать.
+[Catzllanpu]	[Катцлланпу]
+*Sigh...* 	*Вздыхает...* 
+Simple pleasures.	Простые радости.
+They're what makes	Именно они делают
+life worth living,	жизнь стоящей,
+you know?	понимаешь?
+It's enough for me just to	Мне достаточно просто
+live a normal and happy life,	жить обычной счастливой жизнью,
+but everyone around me wants	но все вокруг хотят
+to work harder and harder. If	работать всё больше. Если
+you never take a rest, you're	никогда не отдыхаешь, ты
+killing yourself pretty slowly.	медленно себя убиваешь.
+I guess you can tell that	Наверное, видно, что
+I don't have the worries	у меня нет тех забот
+other people have about	о деньгах, что у других.
+money. It's great, but it's	Это здорово, но не стоит
+not worth sacrificing the	жертвовать ради них
+quality of your life, right?	качеством жизни, правда?
+[Weapon Shop Entrance]	[Вход в оружейную лавку]
+East - Weapon Shop, Hotel	Восток - оружейная лавка, гостиница
+South - Factory	Юг - фабрика
+Southwest - Airship Repair Shop,	Юго-запад - ремонт дирижаблей,
+Laboratory	лаборатория
+Northwest - Airport	Северо-запад - аэропорт
+ Train Station	 Вокзал
+ Airship Airport	 Аэропорт дирижаблей
+East - Train Station	Восток - вокзал
+Southeast - Hotel	Юго-восток - гостиница
+South - Weapon Shop, Factory	Юг - оружейная лавка, фабрика
+Southwest - Airport, Airship Repair	Юго-запад - аэропорт, ремонт
+Shop, Laboratory	дирижаблей, лаборатория
+Southwest- Airship Repair Shop,	Юго-запад - ремонт дирижаблей,
+Northwest- Airport	Северо-запад - аэропорт
+Northwest- Weapon Shop, Hotel, Train	Северо-запад - оружейная лавка, гостиница,
+Station	вокзал
+guide to exploring	гид по осмотру
+the Einbroch Tower.	башни Einbroch.
+Einbroch Tower offers	С башни Einbroch
+the best view of our city	лучший вид на наш город,
+and it's a great place to	и это отличное место, чтобы
+meet with friends or take	встретиться с друзьями или прийти
+a date. The Einbroch Tower	на свидание. Вход в башню
+admission fee is 10 zeny.	Einbroch стоит 10 zeny.
+Right now, we're offering	Сейчас у нас
+a special promotion called	специальная акция —
+the Apple Combo Set for only	комбо-набор с яблоком всего за
+20 zeny. This set includes	20 zeny. Набор включает
+Einbroch Tower admission	вход в башню Einbroch
+and an Apple to snack on.	и яблоко на перекус.
+Tower Admission Only	Только вход в башню
+Apple Combo Set	Комбо-набор с яблоком
+Feel free to	Приходите
+come back any	в любое время.
+time. Thank you.	Спасибо.
+Thank you for	Спасибо, что
+using our services.	воспользовались нашими услугами.
+Let me guide you to	Позвольте проводить вас
+the tower right away.	к башне прямо сейчас.
+Before I guide you to	Прежде чем проводить вас
+the tower, let me check	к башне, позвольте проверить
+your status to insure	ваше состояние для вашей
+your safety before I give	безопасности, прежде чем дать
+you the Apple Combo Set.	вам комбо-набор с яблоком.
+I'm sorry but you don't	Извините, но вам
+have enough zeny for the	не хватает zeny на
+requested service.	эту услугу.
+[Morei]	[Морей]
+Greetings,	Приветствую,
+I am Morei,	я Морей,
+Assistant Guide	помощник гида
+of Einbroch Tower.	башни Einbroch.
+If you wish to return	Если желаете вернуться
+to the ground floor,	на первый этаж,
+please let me know.	скажите мне.
+Would you like to go	Желаете вернуться
+back to ground level?	вниз?
+I hope you	Надеюсь, вам
+enjoy your time	понравится время
+in Einbroch Tower.	в башне Einbroch.
+Let me lead you	Позвольте проводить вас
+to the ground floor.	на первый этаж.
+Thank you for using	Спасибо, что воспользовались
+our services.	нашими услугами.
+[Khowropher]	[Ховрофер]
+^6A6A6A*Cough cough*^000000	^6A6A6A*Кхе-кхе*^000000
+Jiminy! The air here	Батюшки! Воздух здесь
+is so thick and grimy!	такой густой и грязный!
+And it's worse for us old	А нам, старикам с
+people with breathing	проблемами дыхания, ещё
+problems! ^111111*Haaack*^000000	хуже! ^111111*Кха-а-а*^000000
+I don't care if they keep	Мне всё равно, что они
+building more and more	строят всё больше
+factories and homes in this	фабрик и домов в этом
+town. Still, I'd like to spend	городе. И всё же я хотел бы
+the rest of my life somewhere	прожить остаток жизни где-то
+quiet and with clean air...	в тишине и с чистым воздухом...
+Then again, Einbroch is my	С другой стороны, Einbroch — мой
+hometown and I can't just up	родной город, и я не могу просто
+and leave. I suppose it's my	взять и уехать. Наверное, такая моя
+fate to suffer from this fould air	судьба — дышать этим зловонным воздухом
+until the day I die.^6A6A6A*Sigh...*	до самой смерти.^6A6A6A*Вздыхает...*
+[Leslie]	[Лесли]
+Laaaand sakes!	Ба-а-атюшки!
+An old woman like me	Старухе вроде меня
+can't breathe this air! How	этим воздухом не дышать! Как
+do people even live in all this	люди вообще живут в этом
+smog? Sure, the air in Einbech	смоге? Конечно, воздух в Einbech
+isn't pristine, but the air here in	не кристальный, но здесь, в
+Einbroch is much worse! ^111111*Cough~!*^000000	Einbroch, гораздо хуже! ^111111*Кхе~!*^000000
+I hate coming here	Иногда я ненавижу
+sometimes! The air is	сюда приезжать! Воздух
+totally polluted and this	совсем загрязнён, а этот
+city is full of stuck up	город полон заносчивых
+pricks! But they sell stuff	гадов! Но здесь продают то,
+here I can't buy back home...	чего дома не купишь...
+Trains to Einbech	Поезда в Einbech
+are always running	ходят постоянно,
+so if you miss one,	так что если опоздаешь,
+it's no problem.	ничего страшного.
+The fare to board the	Проезд на поезде
+train that runs the Einbroch	по линии Einbroch —
+to Einbech line is 200 zeny.	Einbech стоит 200 zeny.
+Would you like to buy a ticket?	Желаете купить билет?
+About the Enviroment...	Об окружающей среде...
+Very well, then.	Что ж, хорошо.
+Please enjoy your	Приятного
+stay in Einbroch.	пребывания в Einbroch.
+I'm sorry but you	Извините, но вам
+do not have enough	не хватает
+money to pay the fee.	денег на проезд.
+Thank you	Большое
+very much.	спасибо.
+Have a safe trip.	Счастливого пути.
+^111111*Ahem*^000000 All aboard!	^111111*Кхм*^000000 Все в поезд!
+Einbroch is infamous for	Einbroch печально известен
+its air pollution, no doubt	загрязнением воздуха, которое, несомненно,
+caused by the industrial	вызывают расположенные здесь
+facilities located here.	промышленные объекты.
+it's really horrible...	это правда ужасно...
+Sometimes the air pollution	Порой загрязнение воздуха
+gets so bad that it becomes	такое сильное, что становится
+hard to breathe. If you hear	трудно дышать. Если услышишь
+the Einbroch Smog Alert, you	тревогу о смоге в Einbroch,
+should find shelter immediately!	немедленно ищи укрытие!
+[Little Toby]	[Малыш Тоби]
+Excuse me...	Извините...
+But I'm lost!	Но я потерялся!
+I can't find my	Не могу найти
+mom or dad!	маму или папу!
+A-am I at the airport?!	Я-я в аэропорту?!
+My parents are suposed	Родители должны были
+to come get me, but I still	прийти за мной, но я до сих пор
+haven't found them! We just	их не нашёл! Мы только что
+moved here, so i don't know	переехали сюда, так что я не знаю,
+where anything is!	где что!
+W-wait!	П-подождите!
+Where are you	Куда вы
+going?! Don't leave	идёте?! Не бросайте
+me, I'm all alone...!	меня, я совсем один...!
+[Sleik]	[Слейк]
+Surprisingly, we have	Как ни странно, у нас есть
+a Train Station that everyone	вокзал, который все
+has been calling a victory for	называют победой
+science. I mean, shouldn't we	науки. Разве нас не должен
+be more amazed by the airship	больше удивлять дирижабль
+Now, if you want to know	А если хочешь знать,
+where the train actually goes	куда на самом деле едет поезд,
+I wouldn't be able to tell you.	я не скажу.
+After all, I never rode it. But	В конце концов, я на нём никогда не ездил. Но
+still, I guess having our own	всё же, наверное, иметь собственный
+Train Station is a good thing	вокзал — это хорошо
+[Tan]	[Тан]
+All the factories	Все фабрики
+here in Einbroch are	здесь, в Einbroch,
+causing a serious air	вызывают серьёзное
+pollution problem.	загрязнение воздуха.
+I'm an Airship engineer and	Я инженер дирижаблей, и
+everyday, all day long, I deal	каждый день, целый день имею дело
+with oil stains and all sorts	с масляными пятнами и всякими
+of pollutants. i'm supprised	загрязнениями. Удивительно, что
+I havn't gotten sick yet...	я ещё не заболел...
+Still, I try to be careful	И всё же я стараюсь быть осторожным,
+when I can. Whenever I go	когда могу. Каждый раз, когда
+out into the city's red fog,	выхожу в красный туман города,
+I always wear my Flu Mask.	всегда надеваю Flu Mask.
+If you'll be here a while,	Если ты здесь надолго,
+you should carry one with you.	носи её с собой.
+[Cendadt]	[Сендадт]
+This factory has a lot	На этой фабрике много
+of things that need fixing,	чего нужно чинить,
+pronto! I'm amazed that	и немедленно! Удивительно, что
+the place is still operating!	здесь ещё что-то работает!
+Lucky for us, I head that	К счастью, я слышал, что
+some altruistic adventurers	какие-то бескорыстные искатели приключений
+have been donating materials	жертвуют материалы,
+to help keep this factory from	чтобы эта фабрика не
+falling apart... Or worse.	развалилась... или хуже.
+But that's just a rumor.	Но это лишь слухи.
+^6A6A6A*Sigh*^000000	^6A6A6A*Вздыхает*^000000
+Even if it is true,	Даже если это правда,
+there's nothing no one	никто здесь ничего не
+here can do. Nobody has	сделает. Ни у кого нет
+the courage to challenge	смелости бросить вызов
+the system, you know?	системе, понимаешь?
+I better get	Лучше вернусь
+back to work	к работе,
+before I get	пока не влип
+in trouble...	в неприятности...
+[Rombell]	[Ромбелл]
+It's great that the	Здорово, что
+factory is making good	фабрика хорошо
+business and drawing	работает и приносит
+in a lot of profit, but I still	немалую прибыль, но меня
+have one major convern.	очень беспокоит одно.
+The ammount of pollution	Объём загрязнения,
+that this place is causing	которое вызывает это место,
+is horrific! We've got these	ужасен! Эти машины
+machines blowing out toxic	целый день выбрасывают ядовитый
+gas all day long! The air	газ! Воздух не может
+can't be safe for very long...	долго оставаться безопасным...
+I mean, the air we're	То есть воздух, которым мы
+breathing right now is	сейчас дышим,
+pretty foul and things	довольно мерзкий, и дальше
+are only going to get	будет только
+worse. How can we	хуже. Как нам
+solve this problem?	решить эту проблему?
+[Dorf]	[Дорф]
+machines are sooo	машины та-а-ак
+convenient. Just look	удобны. Посмотри только,
+at this contraption easily	как эта штуковина легко
+do tasks that'd be tough	делает то, что мне
+for me to finish alone	одному было бы трудно
+Now this is what	Вот что я
+I call technology!	называю технологиями!
+Sure, it takes effort and	Конечно, на такую
+money to make one of	нужно усилий и денег,
+these, but what do I care?	но мне-то что?
+I've got no problems,	У меня нет проблем,
+so long as this freaking	пока эта чёртова
+thing keeps working the	штука работает
+way I want it to!	так, как я хочу!
+[Lowe]	[Лове]
+Hey. Why are you	Эй. Чего ты
+looking at me like	так на меня
+that? There's no idle	смотришь? Болтать
+chatting allowed at work.	на работе запрещено.
+If Canphotii catches	Если Канфотии тебя
+you, you'll be punished	поймает, тебя накажут
+Oh wait...	О, постой...
+You don't work here.	Ты ведь здесь не работаешь.
+I appologize, that kind	Извини, такая
+of reaction's an old	реакция — моя старая
+habit for me, adventurer.	привычка, искатель приключений.
+[Canphotii]	[Канфотии]
+Hustle, hustle!	Живее, живее!
+Pick up the pace!	Прибавьте темп!
+Anyone working too	Кто работает слишком
+slowly will be punished!	медленно, будет наказан!
+Can't you understand	Неужели не
+that?! Now go to your	ясно?! А теперь на своё
+station and get back to	место и за
+work! Wait, are you even	работу! Постой, ты вообще
+an employee? If not, then	работник? Если нет, то
+stop wandering around!	хватит здесь шататься!
+You're not supposed	Тебе не положено
+to be able to get in here!	сюда заходить!
+I can't believe they let you	Не верится, что тебя
+in! This requires extreme	впустили! Это требует
+disciplinary action!	строжайшего наказания!
+[Khashurantze]	[Хашуранце]
+I'm sorry, but you need	Извините, но чтобы войти,
+special authority in order	нужны особые
+to enter this place. I'll have	полномочия. Вынужден
+to ask you to leave right now.	попросить вас немедленно уйти.
+Oh? Mr. Zelmeto asked you to help out?	О? Господин Зелметто попросил вас помочь?
+In that case excuse me.	В таком случае прошу прощения.
+[Treinz]	[Трейнц]
+If you just pay me money,	Если просто заплатишь мне,
+I'll be your slave! There's	я буду твоим рабом! Нет
+nothing I won't do! Anything	ничего, чего я не сделаю! Что угодно
+is fair game. Hell, I'll get buck	сгодится. Чёрт, я даже разденусь
+naked if you pay me enough.	догола, если заплатишь достаточно.
+If you pay me what I'm	Если заплатишь, сколько я
+worth, I'll work hard at	стою, я буду усердно работать
+any task you set me to.	над любым заданием.
+Sure, mining's rough, but	Конечно, в шахте тяжело, но
+as long as the zeny's coming	пока zeny
+in, I'm happy. Heh heh heh~	идут, я счастлив. Хе-хе-хе~
+[Tsuen]	[Цуэн]
+There was a time	Когда-то
+when I dreamed of	я мечтал
+being an adventurer,	стать искателем приключений,
+just like you. But that	как ты. Но это
+was a long time ago...	было давно...
+Now, I'm nothing but	Теперь я всего лишь
+a factory manager. Still,	управляющий фабрикой. И всё же,
+even if my job's not that	хотя работа у меня не такая уж
+great, I'm pretty satisifed.	замечательная, я вполне доволен.
+I'm sure people enjoy the	Уверен, людям нравится
+products I oversee and all...	продукция, за которой я присматриваю...
+Maybe my life was meant	Может, моя жизнь должна была
+to be this way, even if it's	быть именно такой, хоть
+not how I planned it. But the	я планировал иначе. Но
+time will come when I up and	настанет время, когда я возьму
+leave and travel the world	и отправлюсь путешествовать по миру,
+once I get my chance!	как только выпадет шанс!
+I hope the day will	Надеюсь, настанет день,
+come when I can meet	когда я встречу
+you out in that big wide	тебя в том огромном
+world and greet you as	мире и поприветствую тебя как
+a fellow adventurer.	коллегу-искателя приключений.
+[Zherin]	[Жерин]
+I'm in charge of this	Я отвечаю за эту
+blast furnace which	доменную печь, в которой
+contains all of this	вся эта
+boiling magma.	кипящая магма.
+Even though it doesn't	Хоть здесь и не нужен
+require actual labor, this	физический труд, эта
+job is pretty tiring. I've got	работа довольно утомительная. Нужно
+to pay careful attention all	всё время внимательно следить.
+the time. It's pretty stressful.	Это немалый стресс.
+Still, I'm proud of my job	И всё же я горжусь работой,
+since I have the responsibility	потому что отвечаю
+of ensuring employee safety.	за безопасность работников.
+Anyway, don't get too close	Как бы то ни было, не подходи слишком близко
+to the furnace. It won't do if	к печи. Не годится, чтобы
+you get burned on accident!	ты случайно обжёгся!
+[Vonstein]	[Фонштайн]
+Staring at this	Когда смотрю на этот
+bubbling hot liquid	кипящий горячий
+metal gives me a good	жидкий металл, мне
+feeling inside. It's like	так хорошо на душе. Будто
+that stuff can melt anything!	эта штука может расплавить что угодно!
+Imagine covering an	Представь, как заливаешь
+entire street of people	целую улицу людей
+with that stuff! Bwahah--	этой штукой! Бва-ха--
+Oh, I'm sorry if I'm talking	О, извини, если я
+crazy talk! I'm just kidding~	несу чушь! Я шучу~
+[Pevtatin]	[Певтатин]
+Good god!	Боже мой!
+I'm so stressed!	У меня такой стресс!
+It's been nonstop	Без передышки,
+since I moved here!	с тех пор как я сюда переехал!
+The work is tough and	Работа тяжёлая, а
+already the boss hates	босс меня уже
+me! I didn't move here	ненавидит! Я не для этого
+for this! Still, the pay is	переезжал! И всё же платят
+decent so I guess I should	неплохо, так что, наверное, стоит
+endure just a little longer.	потерпеть ещё немного.
+Here goes...!	Поехали...!
+[Dinje]	[Динье]
+Do you know why a woman	Знаешь, почему женщине вроде меня
+like me has to work in this	приходится работать на этой
+factory? I'll tell you why...	фабрике? Я скажу тебе...
+My lazy husband, Gesin,	Мой ленивый муж Гесин
+is just lying there on the	просто лежит вон там
+ground! So I have to work	на земле! Так что я должна работать,
+in order to support us!	чтобы нас содержать!
+We can't rest for even	Мы не можем отдохнуть
+a second if we want to save	ни секунды, если хотим накопить
+enough money to become	достаточно денег, чтобы когда-нибудь
+wealthy and powerful some	стать богатыми и влиятельными.
+day. Don't you understand?	Разве не понимаешь?
+Well, my husband obviously	Ну, мой муж явно
+doesn't! How can he not know	не понимает! Как он может не знать,
+how the real world works?!	как устроен настоящий мир?!
+Hey, kick his ass for me if	Эй, дай ему пинка за меня, если
+he doesn't wake up soon!	он скоро не проснётся!
+[Gesin]	[Гесин]
+Arrgh!	А-а-аргх!
+Why should I be rich?!	Зачем мне быть богатым?!
+What's wrong with living	Что плохого в том, чтобы жить
+within our means?	по средствам?
+I've got no problem	Меня вполне устраивает
+with my current way	мой нынешний образ
+of life, but the old ball	жизни, но моя
+and chain disagrees.	благоверная не согласна.
+Why is she so obsessed	Почему она так одержима
+with riches and power?	богатством и властью?
+Well, in any case, I'd	Так или иначе, я
+like to help her, but I can't	хотел бы ей помочь, но не могу
+get up! I'm exhausted and	встать! Я измотан, и
+my body is just overtaxed.	моё тело просто перегружено.
+I have no strength at all.	У меня совсем нет сил.
+This is horrible~	Это ужасно~
+I should be resting	Мне бы отдыхать,
+instead of worrying	а не беспокоиться,
+about making money...	как заработать денег...
+[Hotel Employee]	[Работник гостиницы]
+Good day, welcome to the	Добрый день, добро пожаловать в
+Einbroch Hotel. The staff is	гостиницу Einbroch. Персонал
+always striving to accomodate	всегда стремится принимать
+our guests with the highest	гостей по высшим
+standards in cleanliness,	стандартам чистоты,
+service and convenience~	сервиса и удобства~
+Are you looking	Вы ищете
+for Mr. Defru Ark?	господина Дефру Арка?
+Let me see...	Посмотрим...
+Here we are...	Вот...
+He's staying	Он живёт
+in Room 201.	в номере 201.
+Save	Сохраниться
+Take Rest- 5,000 zeny	Отдохнуть - 5,000 zeny
+please come again~	приходите ещё~
+Your Respawn Point	Ваша точка возрождения
+has been saved here	сохранена здесь,
+in the Einbroch Hotel.	в гостинице Einbroch.
+Thank you, and please	Спасибо, приходите
+come again.	ещё.
+Have a good day.	Хорошего дня.
+I'm sorry but	Извините, но
+you don't seem	у вас, похоже,
+to have enough zeny.	не хватает zeny.
+your rest~	вашего отдыха~
+[Meera]	[Мира]
+Welcome to Geffen,	Добро пожаловать в Geffen,
+the City of Magic!	Город магии!
+I don't know much about magic, but do you know what tastes magical? ^CC6600Honey^000000!	Я не очень разбираюсь в магии, но знаешь, что на вкус волшебное? ^CC6600Мёд^000000!
+It's soooo sweet and delicious. I'm not sure if it's an aphrodisiac, but I know for a fact that it will relieve you of fatigue and help you recover from wounds!	Он та-а-ак сладкий и вкусный. Не знаю, афродизиак ли это, но точно знаю, что он снимает усталость и помогает заживлять раны!
+Hornets living in the grasslands spend their lives gathering nectar at the Queen Bee's command. Honey is made from the nectar they gather.	Шершни с лугов всю жизнь собирают нектар по приказу Queen Bee. Из нектара, который они собирают, и делают мёд.
+But that's not all. There's a special kind of honey that's made for only Queen Bees to eat:	Но это ещё не всё. Есть особый мёд, который делают только для Queen Bee:
+^CC6600Royal Jelly^000000!	^CC6600Royal Jelly^000000!
+Nothing can compare to the luscious flavor of Royal Jelly. And I think it's even better for you than ordinary Honey!	Ничто не сравнится с восхитительным вкусом Royal Jelly. И, думаю, оно даже полезнее обычного мёда!
+[Orwalk]	[Орволк]
+...Interesting.	...Интересно.
+Most intriguing.	Чрезвычайно интересно.
+Oh! Let me tell you	О! Позволь рассказать
+this marvelous story~	тебе удивительную историю~
+While I was researching magic, I discovered this mysterious scroll. It describes this tree named Yggdrasil.	Исследуя магию, я нашёл этот таинственный свиток. В нём описано дерево по имени Yggdrasil.
+The leaves, seeds and fruit of Yggdrasil link every living thing in this world. According to this scroll, Yggdrasil is also involved in the creation of the world.	Листья, семена и плоды Yggdrasil связывают всё живое в этом мире. По этому свитку, Yggdrasil причастен и к созданию мира.
+Speaking of which, I've also heard of a rumor about a miraculous tree in some land near Comodo. They must be connected, I'm sure of it!	Кстати, я слышал слух о чудодейственном дереве где-то у Comodo. Они, наверное, связаны, я уверен!
+[Stanza]	[Станца]
+I sense the presence of a mighty spirit. Can it be you...?	Я чувствую присутствие могучего духа. Неужели это ты...?
+It seems that you are trained in the mystic arts. Magic... Its power is governed by the law of cause and effect.	Похоже, ты обучен тайным искусствам. Магия... Её силой управляет закон причины и следствия.
+I see that you wield holy power in one way or another. I suppose Holy power may be considered one form of mystical energy.	Вижу, ты так или иначе владеешь святой силой. Думаю, святую силу можно считать одной из форм мистической энергии.
+Although you may not be able to use magic or any other kind of powerful skills for now, this knowledge may be helpful in the future, young Novice...	Хоть ты пока и не умеешь пользоваться магией или другими могучими навыками, эти знания могут пригодиться в будущем, юный новичок...
+Although you are not formally trained in the use of magic, you use skills which draw upon otherworldly energies, whether you know it or not...	Хоть ты и не учился магии, ты используешь навыки, которые черпают потустороннюю энергию, знаешь ты об этом или нет...
+If you use mystic energy for the purpose of harming others, or to defy the rules set by Mother Nature, that power will naturally be turned against you. Remember, you reap what you sow.	Если используешь мистическую энергию, чтобы вредить другим или нарушать законы, установленные Матерью-природой, эта сила естественно обернётся против тебя. Помни: что посеешь, то и пожнёшь.
+But there is an item that can protect the caster from ill consequence, allowing the safe use of certain magics. These are the shining, mystical stones known as Gemstones.	Но есть предмет, который защищает заклинателя от дурных последствий и позволяет безопасно пользоваться определённой магией. Это сияющие мистические камни, известные как самоцветы.
+Gemstone...	Самоцвет...
+If you wish to use your powers to the fullest, remember this item.	Если хочешь использовать свои силы в полную меру, помни об этом предмете.
+[Ralphie]	[Ральфи]
+Somewhere in this world, there is a rare Staff which can transform psychic energy into physical force, endowing its owner with ^990000destructive power^000000...	Где-то в мире есть редкий посох, который превращает психическую энергию в физическую силу и даёт владельцу ^990000разрушительную мощь^000000...
+With that, anyone could be as strong as Hercules... Even a weakling like me! Hahahahahah,	С ним кто угодно может быть сильным, как Геракл... Даже такой слабак, как я! Ха-ха-ха-ха-ха,
+I must have it!	Я должен его заполучить!
+...Good Heavens!	...Боже милостивый!
+Since when were	С каких пор ты
+you listening?	слушаешь?
+Did you happen	Ты случайно ничего
+to hear any of that?	из этого не слышал?
+Muhwaha... ha. Ha.	Му-ха-ха... ха. Ха.
+Well...	Ну...
+I didn't say anything. But if	Я ничего не говорил. А если
+I did, forget all about it,	и говорил, забудь всё,
+whatever it was~	что бы это ни было~
+...Boy, this is awkward.	...Ох, как неловко.
+[Stacey]	[Стейси]
+Is that an Orc Helm you're wearing?! That's so cool! Wow...	Это на тебе Orc Helm?! Это так круто! Ого...
+You look so...	Ты выглядишь таким...
+Rugged and manly~	Суровым и мужественным~
+Oooh~!	О-о-о~!
+I'm so jealous!	Я так завидую!
+Oh...	О...
+That's...	Это...
+That's a Helmet	Это же Helmet
+of Orc Hero!	of Orc Hero!
+It's...	Это...
+It's like you're surrounded by this incredibly masculine aura! Oooh~! You must be irresistable to all the girls!	Тебя будто окружает невероятно мужественная аура! О-о-о~! Ты, наверное, неотразим для всех девушек!
+And I'm no exception.	И я не исключение.
+Goodness, you must be so strong!	Боже мой, ты, наверное, такой сильный!
+But I thought only members of the Orc Tribe could wear those?	Но я думала, такие могут носить только орки из Племени?
+Hello~!	Привет~!
+Oh, aren't you	О, ты ведь
+an adventurer?	искатель приключений?
+Have you ever seen any Orcs from the Demi-Human tribe? If you go down southward from here, I think you can find Orcs in the deep forest.	Ты когда-нибудь видел орков из племени полулюдей? Если пойти отсюда на юг, наверное, найдёшь орков в глубоком лесу.
+I hear that Orcs have their own culture and language, supposedly just like us humans. Does that mean Orcs go on dates...?	Говорят, у орков своя культура и язык, вроде как у нас, людей. Значит ли это, что орки ходят на свидания...?
