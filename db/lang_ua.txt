@@ -36172,3 +36172,1353 @@ Boy, Taekwon Girl, Gunslinger and Ninja^000000.	Boy, Taekwon Girl, Gunslinger і 
 Thank you, and good	Дякую й удачі
 luck on your adventures.	у пригодах.
 Please travel in safety~	Подорожуйте безпечно~
+[Bearded Man]	[Бородань]
+Beards! Get your wonderful beards!	Бороди! Купуйте чудові бороди!
+Would you like a beard?	Хочете бороду?
+Yes, I'd like some facial hair!	Так, хочу трохи зарослості на обличчі!
+No thanks, thats gross!	Ні, дякую, це гидко!
+HoHo~ So you want some whiskers.	Хо-хо~ То ви хочете вуса.
+Well I would give you my beards but there not cheap.	Що ж, я б дав вам свою бороду, але вона недешева.
+Matter of fact I have only one left...	Власне, в мене лишилася лише одна...
+but I'm not selling it.	але я її не продаю.
+But don't get mad! I can make you one.	Але не сердьтеся! Я можу зробити вам бороду.
+I would need some ^8080FFThread^000000 for the Beard.	Для бороди мені потрібна ^8080FFThread^000000.
+Talk to my friend in Izlude for some ^8080FFThread^000000.	Поговоріть із моїм другом в Izlude про ^8080FFThread^000000.
+Also I would need you to get me some things for the beard.	А ще треба, щоб ви принесли деякі речі для бороди.
+They are:	Ось вони:
+^8080FFElastic Band^000000	^8080FFElastic Band^000000
+^8080FF5 Animal Skins^000000	^8080FF5 Animal Skin^000000
+^8080FFBlack Dye Stuff^000000	^8080FFBlack Dye Stuff^000000
+^8080FFGranpa Beard^000000	^8080FFGranpa Beard^000000
+^8080FF100 Sticky Mucus^000000	^8080FF100 Sticky Mucus^000000
+^8080FFCounteragent^000000	^8080FFCounteragent^000000
+Fine, be that way!	Ну й добре!
+Sorry, I can only make one per person.	Вибачте, я можу зробити лише одну на людину.
+We don't want too many beards now. Right?	Нам не потрібно забагато бород. Правда?
+Let's make you your beard!	Зробімо вам бороду!
+^8080FF~You see him cutting and sewing the beard together~^000000	^8080FF~Ви бачите, як він вирізає й зшиває бороду~^000000
+^8080FF~He hands you the finished beard~^000000	^8080FF~Він дає вам готову бороду~^000000
+Have a nice day!	Гарного дня!
+What the hell! I can't make a beard without the items!	Що за чорт! Я не можу зробити бороду без предметів!
+Here is the list again:	Ось список ще раз:
+Good evening! I am the Master Tailor!	Добрий вечір! Я майстер-кравець!
+What? A Bearded Man sent you...	Що? Вас прислав бородань...
+Well I'm sorry to say that I am out of ^8080FFThread^000000.	Що ж, на жаль, у мене скінчилася ^8080FFThread^000000.
+But I have the address to where I get the shipments.	Але в мене є адреса, звідки мені приходять поставки.
+It is in Al de Baran Karfa Inc. warehouse area.	Це склад Kafra Inc. в Al de Baran.
+The address is: Al de Baran 59, 221	Адреса: Al de Baran 59, 221
+[Karfa Clerk]	[Клерк Kafra]
+What's in the boxes?	Що в коробках?
+They're empty.	Вони порожні.
+Sorry but we have not received any ^8080FFThread^000000.	Вибачте, але ^8080FFThread^000000 ми не отримували.
+Our shipments have been put off until its safe.	Поставки відклали, доки не стане безпечно.
+You see we get our ^8080FFThread^000000 from Alberta and a monsters keeps attacking our merchants.	Розумієте, ^8080FFThread^000000 ми отримуємо з Alberta, а монстр постійно нападає на наших торговців.
+Now this monsters has not been doing this before.	Раніше цей монстр такого не робив.
+It may have to do with the warmer months.	Може, це через теплі місяці.
+Please help us out!	Будь ласка, допоможіть нам!
+Oh by the way, that Thread Merchant is somewhere around Alberta 60 and 100...	О, до речі, той торговець нитками десь біля Alberta 60 і 100...
+Thank You!	Дякую!
+[Thread Merchant]	[Торговець нитками]
+ARGGG!! I can never get my stuff to Al de Baran!	А-Р-Р-ГХ!! Я ніяк не можу доставити товар до Al de Baran!
+I keep getting mobbed by some bugs.	На мене постійно нападають якісь жуки.
+They steal all my supplies and ^8080FFThread^000000.	Вони крадуть усі мої припаси й ^8080FFThread^000000.
+What am I to do?	Що ж мені робити?
+Kill! Kill them already!!!	Убийте! Убийте їх уже!!!
+Are you here to help me?	Ви прийшли мені допомогти?
+Oh thank the Gods!	О, дякувати богам!
+If you can only just kill the bugs I would be able to make my delivery.	Якби ви лише вбили жуків, я зміг би доставити товар.
+Oh NO! Here they come!!	О НІ! Ось вони!!
+Thank you for killing the Thief Bugs.	Дякую, що вбили Thief Bug.
+As a token of my gratitude here is a box full of ^8080FFThread^000000.	На знак вдячності ось вам коробка, повна ^8080FFThread^000000.
+Thank you again!	Ще раз дякую!
+What to do...	Що ж робити...
+[Old Woman]	[Стара жінка]
+^0080FF25^000000 Emperiums	^0080FF25^000000 Emperium
+^0080FF100^000000 Witched Starsands	^0080FF100^000000 Witched Starsand
+^0080FF200^000000 Needles of Alarm	^0080FF200^000000 Needle of Alarm
+^0080FF10^000000 Worn Out Scrolls	^0080FF10^000000 Worn Out Scroll
+^0080FF2^000000 Biblies	^0080FF2^000000 Bible
+^0080FF1^000000 Wand of the Occult	^0080FF1^000000 Wand of the Occult
+^0080FF20^000000 Opals	^0080FF20^000000 Opal
+Greeting lad. I found a really nifty item while I was picking mushrooms near Glast Heim.	Вітаю, юначе. Я знайшла чудову річ, коли збирала гриби біля Glast Heim.
+Keep talking	Говоріть далі
+I have never seen an item like this before.  I am told it can be placed inside am accessory that has a slot avaiable in it.	Я ніколи раніше такої не бачила. Кажуть, її можна вставити в аксесуар із вільним слотом.
+If you're interested in this item, tell me and I'll tell you what you need for me to make you one of your own.  I can only give one of these to each player, so once you finish this quest once, you may not do it again.	Якщо вас цікавить ця річ, скажіть, і я розповім, що мені потрібно, щоб зробити вам таку. Я можу дати лише одну на гравця, тож, виконавши завдання раз, повторити його не зможете.
+Tell me more about it	Розкажіть більше
+Nah, I don't care about it	Ні, мені байдуже
+I believe the item is called a ^FF0000Berzebub Card^000000.  It can make any spell caster cast spells really fast!	Здається, ця річ зветься ^FF0000Berzebub Card^000000. Вона змушує будь-якого заклинателя чарувати дуже швидко!
+I need all of the following items:	Мені потрібні всі ці предмети:
+I have all that!	У мене все є!
+I'll get those ASAP	Дістану якнайшвидше
+Anyone can say they have the items, but do they really have them?  Let's take a look here...	Будь-хто може сказати, що має предмети, але чи справді має? Подивімося...
+Well congratulations!  You have all the items.  Here is your ^FF0000Berzebub Card^000000, just as I promised.	Що ж, вітаю! У вас усі предмети. Ось ваша ^FF0000Berzebub Card^000000, як я й обіцяла.
+Such a great item I have right here...	Яка чудова річ у мене...
+I knew you were lying!  Get out of here and get those items you sorry excuse for a rock star.	Я знала, що ви брешете! Ідіть геть і принесіть ті предмети, жалюгідна подоба рок-зірки.
+Hey I remember you!  I already told you that you may only complete this quest once.	Гей, я вас пам'ятаю! Я ж казала, що це завдання можна виконати лише раз.
+[Mister Mobry]	[Пан Мобрі]
+Trees possess spirits you know...	У деревах живуть духи, знаєте...
+In fact I know a secret about these spirits that can in some way... perhaps aid you...	Власне, я знаю таємницю цих духів, що якось... може, допоможе вам...
+I can create a spirited branch... That is, if you can provide me with the correct materials...	Я можу створити одухотворену гілку... Тобто якщо дасте мені потрібні матеріали...
+What Do I Need?	Що мені потрібно?
+Where Can I find this Crap?	Де знайти цей мотлох?
+Make me a Dead Branch!	Зроби мені Dead Branch!
+Mwehehe... I see you want to control tree spirits am I right? Ok... I need:	Мве-хе-хе... Бачу, ви хочете керувати духами дерев, так? Гаразд... Мені потрібно:
+^1354453 Logs^000000	^1354453 Log^000000
+^1354451 Wooden Heart^000000	^1354451 Wooden Heart^000000
+^1354455 Trunk^000000	^1354455 Trunk^000000
+^1354451 Wooden Gnarl^000000	^1354451 Wooden Gnarl^000000
+You can find the following items from certain monsters heheh...	Ці предмети можна здобути з певних монстрів, хе-хе...
+^135445Logs can be found off of Tree Golems.^000000	^135445Log випадає з Tree Golem.^000000
+^135445Wooden Hearts the essence of Tree Golems.^000000	^135445Wooden Heart — суть Tree Golem.^000000
+^135445Trunks? Seriously, think wood...^000000	^135445Trunk? Серйозно, думайте про деревину...^000000
+^135445Wooden Gnarl... Gibbet...^000000	^135445Wooden Gnarl... Gibbet...^000000
+^135445Logs^000000 are the body... I need more of them.	^135445Log^000000 — це тіло... Мені треба більше.
+Get me three logs and I'll make you the spirit...	Принесіть три Log, і я створю духа...
+The ^135445Wooden Heart^000000 is the essence of the spirit.	^135445Wooden Heart^000000 — суть духа.
+Get me one wooden heart and I'll make you the spirit...	Принесіть один Wooden Heart, і я створю духа...
+What? You couldn't even find ^1354455 Trunks^000000?	Що? Ви навіть ^1354455 Trunk^000000 не змогли знайти?
+Kill Elder Willows or something... Geez... no trunks heh... pathetic.	Убийте Elder Willow чи когось там... Ох... жодного Trunk, хе... жалюгідно.
+How can I make one without a ^135445Wooden Gnarl^000000?	Як мені зробити його без ^135445Wooden Gnarl^000000?
+I said Gibbet... they are all around this place...	Я ж казав Gibbet... вони тут усюди...
+Well...let us see what you brought me...	Що ж... подивімося, що ви принесли...
+Heh... Hope you have fun with the tree spirits... Careful now...	Хе... Сподіваюся, вам буде весело з духами дерев... Обережно...
+Heh... careful now? What do I care if you di..... Never mind.	Хе... обережно? Яке мені діло, якщо ви пом..... Байдуже.
+No spirit for you... then go!	Жодного духа для вас... тож ідіть!
+[Elven Ears Quest]	[Завдання Elven Ears]
+Ah, the ^61B031Elven Ears ^000000Quest!	А, завдання ^61B031Elven Ears ^000000!
+[Elven Ears quest]	[Завдання Elven Ears]
+Ok all you have to do is collect:	Гаразд, вам треба лише зібрати:
+^362ED61 Kitty Band^000000	^362ED61 Kitty Band^000000
+^362ED620 Elder Pixie Mustaches^000000	^362ED620 Elder Pixie Mustache^000000
+and ^362ED620 Animal Skin^000000	і ^362ED620 Animal Skin^000000
+When you are done, bring the items to me.  Ok good luck finding those items.	Коли закінчите, принесіть предмети мені. Гаразд, удачі в пошуках.
+Oh well maybe you will participate in tommorow's quest.	Що ж, може, візьмете участь у завтрашньому завданні.
+[Zac]	[Зак]
+I am the oldest and strongest of the 4 brothers that makes all the newer hats. You will need to bring me the correct items for each hat, so I can make them.	Я найстарший і найсильніший із 4 братів, що роблять усі нові капелюхи. Вам треба принести мені потрібні предмети для кожного капелюха, щоб я їх зробив.
+I provide 1 hat and my brothers provides the other 5.	Я роблю 1 капелюх, а брати — решту 5.
+What hat do you want me to make?	Який капелюх вам зробити?
+Let me check the items you have brought here.	Перевірю предмети, які ви принесли.
+Wow!! Well done! Finally you have gathered all items needed! We will make the Bongun Hat for you right away. Please Wait a Moment.	Ого!! Молодець! Нарешті ви зібрали всі потрібні предмети! Зараз зробимо вам Bongun Hat. Хвилинку.
+Tah Dah! ^FF0000Bongun Hat^000000...! Please Take it!	Та-дам! ^FF0000Bongun Hat^000000...! Беріть!
+I liked that, I look forward to making more. Thank you.	Мені сподобалося, чекаю, щоб зробити ще. Дякую.
+Oh, dear. You need 10 Amulets...	Ой лишенько. Вам потрібно 10 Amulet...
+Oh, dear. You need 1 Cobaltblue Dyestuff...	Ой лишенько. Вам потрібен 1 Cobaltblue Dyestuff...
+Oh, dear. You need 1 Munak Hat...	Ой лишенько. Вам потрібен 1 Munak Hat...
+Which hat materials do you wish to know?	Матеріали для якого капелюха хочете дізнатися?
+You need 10 Amulets, 1 Cobaltblue Dyestuff and 1 Munak Hat for Bongun Hat.	Для Bongun Hat потрібно 10 Amulet, 1 Cobaltblue Dyestuff і 1 Munak Hat.
+Stop by some other time with the right materials, so I can make the hats for you.	Заходьте іншим разом із потрібними матеріалами, і я зроблю вам капелюхи.
+[Blac]	[Блек]
+I am the youngest and sexiest of the 4 brothers that makes all the newer hats. You will need to bring me the correct items for each hat, so I can make them.	Я наймолодший і найсексуальніший із 4 братів, що роблять усі нові капелюхи. Вам треба принести мені потрібні предмети для кожного капелюха, щоб я їх зробив.
+Crescent Hairpin	Crescent Hairpin
+Wow!! Well done! Finally you have gathered all items needed! We will make the Crescent Hairpin for you right away. Please Wait a Moment.	Ого!! Молодець! Нарешті ви зібрали всі потрібні предмети! Зараз зробимо вам Crescent Hairpin. Хвилинку.
+Tah Dah! ^FF0000Crescent Hairpin^000000...! Please Take it!	Та-дам! ^FF0000Crescent Hairpin^000000...! Беріть!
+Oh, dear. You need 1 Heart Hairpin...	Ой лишенько. Вам потрібен 1 Heart Hairpin...
+Oh, dear. You need 10 Steels...	Ой лишенько. Вам потрібно 10 Steel...
+You need 1 Heart Hairpin and 10 Steels for Crescent Hairpin.	Для Crescent Hairpin потрібні 1 Heart Hairpin і 10 Steel.
+[Jac]	[Джек]
+I am the 2nd oldest and calmest of the 4 brothers that makes all the newer hats. You will need to bring me the correct items for each hat, so I can make them.	Я другий за віком і найспокійніший із 4 братів, що роблять усі нові капелюхи. Вам треба принести мені потрібні предмети для кожного капелюха, щоб я їх зробив.
+I provide 2 hats and my brothers provides the other 4.	Я роблю 2 капелюхи, а брати — решту 4.
+Wow!! Well done! Finally you have gathered all items needed! We will make the Kafra Band for you right away. Please Wait a Moment.	Ого!! Молодець! Нарешті ви зібрали всі потрібні предмети! Зараз зробимо вам Kafra Band. Хвилинку.
+Tah Dah! ^FF0000Kafra Band^000000...! Please Take it!	Та-дам! ^FF0000Kafra Band^000000...! Беріть!
+Oh, dear. You need 1 Silk Ribbon...	Ой лишенько. Вам потрібна 1 Silk Ribbon...
+Oh, dear. You need 1 Wild Flower...	Ой лишенько. Вам потрібна 1 Wild Flower...
+Wow!! Well done! Finally you have gathered all items needed! We will make the Panda Hat for you right away. Please Wait a Moment.	Ого!! Молодець! Нарешті ви зібрали всі потрібні предмети! Зараз зробимо вам Panda Hat. Хвилинку.
+Tah Dah! ^FF0000Panda Hat^000000...! Please Take it!	Та-дам! ^FF0000Panda Hat^000000...! Беріть!
+Oh, dear. You need 200 Bear Footskins...	Ой лишенько. Вам потрібно 200 Bear Footskin...
+You need 1 Silk Ribbon and 1 Wild Flower for Kafra Band.	Для Kafra Band потрібні 1 Silk Ribbon і 1 Wild Flower.
+You need 10 Steels and 200 Bear Footskins for Panda Hat.	Для Panda Hat потрібні 10 Steel і 200 Bear Footskin.
+[Pac]	[Пек]
+I am 3rd oldest and wisest of the 4 brothers that makes all the newer hats. You will need to bring me the correct items for each hat so I can make them.	Я третій за віком і наймудріший із 4 братів, що роблять усі нові капелюхи. Вам треба принести мені потрібні предмети для кожного капелюха, щоб я їх зробив.
+Wow!! Well done! Finally you have gathered all items needed! We will make the Poring Hat for you right away. Please Wait a Moment.	Ого!! Молодець! Нарешті ви зібрали всі потрібні предмети! Зараз зробимо вам Poring Hat. Хвилинку.
+Tah Dah! ^FF0000Poring Hat^000000...! Please Take it!	Та-дам! ^FF0000Poring Hat^000000...! Беріть!
+Oh, dear. You need 1 Poring Doll...	Ой лишенько. Вам потрібна 1 Poring Doll...
+Oh, dear. You need 300 Jellopys...	Ой лишенько. Вам потрібно 300 Jellopy...
+Wow!! Well done! Finally you have gathered all items needed! We will make the Sphinx Hat for you right away. Please Wait a Moment.	Ого!! Молодець! Нарешті ви зібрали всі потрібні предмети! Зараз зробимо вам Sphinx Hat. Хвилинку.
+Tah Dah! ^FF0000Sphinx Hat^000000...! Please Take it!	Та-дам! ^FF0000Sphinx Hat^000000...! Беріть!
+Oh, dear. You need 25 Steels...	Ой лишенько. Вам потрібно 25 Steel...
+Oh, dear. You need 1 DarkGreen Dyestuff...	Ой лишенько. Вам потрібен 1 DarkGreen Dyestuff...
+Oh, dear. You need 1 Lemon Dyestuff...	Ой лишенько. Вам потрібен 1 Lemon Dyestuff...
+Oh, dear. You need 150 Fabric...	Ой лишенько. Вам потрібно 150 Fabric...
+Oh, dear. You need 2 Gold Bar's...	Ой лишенько. Вам потрібно 2 Gold Bar...
+You need 1 Poring Doll and 300 Jellopys for Poring Hat.	Для Poring Hat потрібні 1 Poring Doll і 300 Jellopy.
+You need 25 Steels, 1 DarkGreen Dyestuff, 1 Lemon Dyestuff, 150 Fabric and 2 Gold Bar's for Sphinx Hat.	Для Sphinx Hat потрібні 25 Steel, 1 DarkGreen Dyestuff, 1 Lemon Dyestuff, 150 Fabric і 2 Gold Bar.
+[Fashionable Glasses Quest]	[Завдання Fashionable Glasses]
+Hi, today's quest is....	Привіт, сьогоднішнє завдання — ....
+Ah, the ^CC6633Fashionable Glasses^000000 Quest!	А, завдання ^CC6633Fashionable Glasses^000000!
+Requirements	Вимоги
+Make Item	Виготовити предмет
+Good good, let me just check	Добре, добре, дайте-но перевірю
+Give me a second.....	Секундочку.....
+Ok done!	Гаразд, готово!
+You don't have the requirements.	Ви не відповідаєте вимогам.
+Please come back another time...	Будь ласка, приходьте іншим разом...
+Ok all you have to do is collect	Гаразд, вам треба лише зібрати
+^CC66331 Jack'a Dandy^000000	^CC66331 Jack'a Dandy^000000
+and ^CC66331 Scalet Dyestuff^000000.	і ^CC66331 Scarlet Dyestuff^000000.
+When you are done, bring the items to me,	Коли закінчите, принесіть предмети мені,
+Ok good luck finding those items.	Гаразд, удачі в пошуках.
+Maybe another time?	Може, іншим разом?
+Aw, what a shame	Ох, яка шкода
+Giving up already?	Уже здаєтеся?
+Oh well maybe you will	Що ж, може, ви
+participate in tommorow's	візьмете участь у завтрашньому
+quest.	завданні.
+[Iron Cain Quest]	[Завдання Iron Cain]
+Here's what you need	Ось що вам потрібно
+The requirements, should you be brave enough to collect them, are:	Вимоги, якщо вам вистачить сміливості їх зібрати:
+- 200 Orcish vouchers	- 200 Orcish Voucher
+- 1 Heroic Emblem	- 1 Heroic Emblem
+Are you ready for me to make this special item?	Готові, щоб я зробив цей особливий предмет?
+The requirements are unfathomable!	Вимоги неймовірні!
+Enjoy!	Насолоджуйтеся!
+. . .I'm sorry. You don't have enough money and items.	. . .Вибачте. У вас бракує грошей і предметів.
+I can't afford to make this if you don't bring all materials needed.	Я не можу дозволити собі зробити це, якщо ви не принесете всіх матеріалів.
+Please understand this is to benefit heroes such as yourself!	Будь ласка, зрозумійте, це на благо таких героїв, як ви!
+[Lord Kaho's Servant]	[Слуга лорда Kaho]
+I worked myself to death trying to fulfill Lord Kaho's ridiculous expectations for a headgear!	Я заробився до смерті, намагаючись виправдати безглузді сподівання лорда Kaho щодо головного убору!
+Now that I've finally found the formula for the perfect headgear, I'm willing to share my time and talents	Тепер, коли я нарешті знайшов формулу ідеального головного убору, я готовий поділитися часом і талантом
+You need the following to get the Kaho horns!	Щоб отримати роги Kaho, вам потрібно таке!
+3 emperiums	3 Emperium
+Oh yea... i also forgot to mention these X_X	А, так... я ще забув згадати оце X_X
+1 Skull - From Dark Lord	1 Skull — з Dark Lord
+1 Heroic Emblem - From Orc Hero	1 Heroic Emblem — з Orc Hero
+1 Evil Horn - From Baphomet	1 Evil Horn — з Baphomet
+1 Red Frame - From Doppelganger	1 Red Frame — з Doppelganger
+1 Smoking Pipe - From Eddga	1 Smoking Pipe — з Eddga
+1 Fang of Garm - From Garm	1 Fang of Garm — з Garm
+1 Mother's Nightmare - From Maya	1 Mother's Nightmare — з Maya
+1 Sphynx Hat - from Osiris	1 Sphinx Hat — з Osiris
+1 Diamond Ring - from Mistress	1 Diamond Ring — з Mistress
+Were' not done yet sweety...	Ми ще не закінчили, любчику...
+Im a big fan of dolls, so you need to bring me these cuties	Я великий шанувальник ляльок, тож принесіть мені цих милашок
+1 Poring Doll - a Poring drop	1 Poring Doll — випадає з Poring
+1 Chonchon Doll - a Chonchon Drop	1 Chonchon Doll — випадає з Chonchon
+1 Baphomet Doll - a Baphomet drop	1 Baphomet Doll — випадає з Baphomet
+1 Osiris Doll - an Osiris drop	1 Osiris Doll — випадає з Osiris
+1 Rocker Doll - a Rocker drop	1 Rocker Doll — випадає з Rocker
+1 Apez Fanitem Doll - a Yoyo drop	1 Apez Fanitem Doll — випадає з Yoyo
+1 Racoon Doll - a Smokie drop	1 Racoon Doll — випадає з Smokie
+1 Spore Doll - a Spore drop	1 Spore Doll — випадає з Spore
+Finally, i worked hard to make these horns for my master with all the mentioned items above...	Нарешті, я тяжко працював, щоб зробити ці роги для свого господаря з усіх названих вище предметів...
+Please include 5 million zeny for my efforts.	Будь ласка, додайте 5 мільйонів zeny за мої старання.
+Enjoy being God of Rune Midgard!	Насолоджуйтеся, будучи богом Rune Midgard!
+[Kiel Capry]	[Кіль Капрі]
+Thank you for helping my father! I can offer to warp you to the dungeon entrance.	Дякую, що допомогли моєму батькові! Я можу перенести вас до входу в підземелля.
+Help us! Everybody's evacuated! There's been an accident in my father's University...	Допоможіть! Усіх евакуювали! В університеті мого батька сталася аварія...
+My father, ^FF0000Kiel Carlo^000000 is waiting for help in the broken elevator.	Мій батько, ^FF0000Kiel Carlo^000000, чекає на допомогу в зламаному ліфті.
+What? Our home is located in the middle of ^FF0000Yuno field 08^000000...	Що? Наш дім посеред ^FF0000Yuno field 08^000000...
+[Kiel Carlo]	[Кіль Карло]
+I see you have already been to the dungeon. I can help you get to its entrance via a short cut.	Бачу, ви вже бували в підземеллі. Я можу допомогти вам дістатися входу коротким шляхом.
+We have evacuated all the students!	Ми евакуювали всіх студентів!
+What? Are you going to jump in the lift tunnel, right into the hands of those gone bad robots?	Що? Ви збираєтеся стрибнути в шахту ліфта, просто в руки тих зіпсованих роботів?
+Well... we need money. Will you pay 10.000z?	Що ж... нам потрібні гроші. Заплатите 10.000z?
+Yep.	Ага.
+I refuse to let you enter if you don't meet these conditions:	Я не пущу вас, якщо ви не відповідаєте цим умовам:
+1. You have to be 70 Base Level or higher.	1. Базовий рівень 70 або вище.
+2. You have to donate 10.000 zeny.	2. Пожертва 10.000 zeny.
+Alas... I can't let you in.	На жаль... я не можу вас пустити.
+[La Fenn]	[Ла Фенн]
+You... You got younger!!! But you are defenitely YOU!	Ви... Ви помолодшали!!! Але це безперечно ВИ!
+I couldn't think you were able to meet my condition...	Я й не думала, що ви зможете виконати мою умову...
+Here is your prize. It's yours for good.	Ось ваша нагорода. Вона ваша назавжди.
+I've got a riddle for a strong man of 2nd Class and 99 Base Level.	У мене є загадка для сильного персонажа 2-го класу й 99 базового рівня.
+*Yawn* If you meet some, please tell them about my riddle.	*Позіхає* Якщо зустрінете таких, будь ласка, розкажіть їм про мою загадку.
+Now go forth and get younger!	А тепер ідіть і молодшайте!
+If you solve my riddle, then I'll give you a magical Jewel Case with a rare accessory.	Якщо розгадаєте мою загадку, я дам вам чарівну Jewel Case з рідкісним аксесуаром.
+Now you're strong.	Тепер ви сильні.
+But... not quite strong for my riddle.	Але... недостатньо сильні для моєї загадки.
+Now you're REALLY strong.	Тепер ви СПРАВДІ сильні.
+And if you get younger than now I'll give you my treasure.	А якщо станете молодшими, ніж зараз, я дам вам свій скарб.
+[Wizard Hat Dude]	[Тип у капелюсі чарівника]
+Huh! What do you want?	Га! Чого вам?
+Ohh, I see, you want me to make you something.	О, зрозуміло, ви хочете, щоб я вам щось зробив.
+Well if you want this Wizard Hat here is a list of the items I need you to go out and get them for me:	Що ж, якщо хочете цей Wizard Hat, ось список предметів, які треба принести:
+1 Magican Hat	1 Magician Hat
+1 Bathory Card	1 Bathory Card
+and 200,000z for my efforts	і 200,000z за мої старання
+Are you ready for me to make this magical item?	Готові, щоб я зробив цей чарівний предмет?
+Sure am!	Звісно!
+These requirements are unfathomable!	Ці вимоги неймовірні!
+Wow!  You are brave indeed!	Ого! Ви справді відважні!
+Enjoy your Wizard Hat!	Насолоджуйтеся своїм Wizard Hat!
+. . .I'm sorry .. You don't have enough money and items ..	. . .Вибачте .. У вас бракує грошей і предметів ..
+I can't afford to make this if you don't bring all materials needed.  Please understand this is to benefit heroes such as yourself!	Я не можу дозволити собі зробити це, якщо ви не принесете всіх матеріалів. Будь ласка, зрозумійте, це на благо таких героїв, як ви!
+What I had to go through was more unfathomable..	Те, через що пройшов я, було ще неймовірніше..
+If you succeed in getting these items, you will have incredible strength!	Якщо вам вдасться здобути ці предмети, ви матимете неймовірну силу!
+[Yakima]	[Якіма]
+I can make some items for you.	Я можу зробити вам деякі предмети.
+They are quite rare novadays...	Нині вони досить рідкісні...
+Oh.. it's an excellent item for any beast hunter.	О.. чудовий предмет для будь-якого мисливця на звірів.
+For the hat I'll need:	Для капелюха мені потрібні:
+1 Sombrero,	1 Sombrero,
+920 Feathers of Birds and	920 Feather of Birds і
+310 Bills of Birds.	310 Bill of Birds.
+Do you have all the items?	У вас є всі предмети?
+Nay.	Ні.
+Thank you very very much!	Щиро-щиро дякую!
+Bingo! Many people are afraid of lions... to the muteness...	Влучно! Багато хто боїться левів... аж до заціпеніння...
+1 Tiger Mask,	1 Tiger Mask,
+10 Tiger's Footskins,	10 Tiger's Footskin,
+30 Tiger Skins and	30 Tiger Skin і
+300 Tiger Panties.	300 Tiger Panties.
+I wish I sold this filthy manteau faster...	Хотів би я швидше продати цей брудний плащ...
+Guess it isn't so plain as it looks... Hmm.	Мабуть, він не такий простий, як здається... Гм.
+I'm giving it almost for free:	Віддаю майже задарма:
+10 Old Manteaus,	10 Old Manteau,
+3 Skull Rings,	3 Skull Ring,
+2 Manteau[1] and	2 Manteau[1] і
+1 Ragamuffin Manteau.	1 Ragamuffin Manteau.
+It's a fresh style! Ancessory and a bag all in one! You'd get +2 STR... It's different from that sabby nest!	Це свіжий стиль! Аксесуар і сумка в одному! Ви отримаєте +2 STR... Це вам не те старе гніздо!
+It fits to Merchant classonly.	Підходить лише класу торговця.
+Now my stock is full of those bags... So I'll make it from 3 flower things and a rough piece of clothes:	Тепер у мене повно цих сумок... Тож зроблю її з 3 квіткових штук і грубого шматка тканини:
+3 Romantic Flowers,	3 Romantic Flower,
+3 Fancy Flowers,	3 Fancy Flower,
+2 Flower Rings and	2 Flower Ring і
+3 Pirate Bandanas.	3 Pirate Bandana.
+Well, well, well... this sign fits any class from a certain level!	Ну-ну-ну... цей знак пасує будь-якому класу з певного рівня!
+Your foes'd be dazzled!	Ваші вороги будуть засліплені!
+Well... we construct it from some common items:	Що ж... ми робимо його зі звичайних предметів:
+1 Scarlet Dyestuff,	1 Scarlet Dyestuff,
+1 Orange Dyestuff,	1 Orange Dyestuff,
+2 Stop Posts,	2 Stop Post,
+3 Clown Noses,	3 Clown Nose,
+180 Fig Leaves and	180 Fig Leaf і
+20 Solid Peaches.	20 Solid Peach.
+You are lack of items. Please, get all the items.	Вам бракує предметів. Будь ласка, зберіть усі предмети.
+[Dont Push me alcoholic !!!]	[Не штовхай мене, алкоголіку !!!]
+[Thernopol Drunk Boy]	[П'яний хлопець із Тернополя]
+Ohhh Maaan, I feel like shit	О-о-ох, чуваче, мені погано
+Do you have anything drink?	У тебе є щось випити?
+I got drunk yesterday...	Я вчора напився...
+I feel very sick today :(	Мені сьогодні дуже погано :(
+Ohhhh... damn, I peed my pants..	О-о-ох... чорт, я обпісявся..
+Maybe you have 100 UAH,	Може, у тебе є 100 гривень,
+because I dan't have enough for a quater of vodka?	бо мені бракує на чвертку горілки?
+If you give me money for a drink, and bring my cat some food and a toy. I'll do something interesting for you	Якщо даси мені грошей на випивку й принесеш моєму котові їжі та іграшку, я зроблю для тебе дещо цікаве
+The thing is, when I`m realy drunk, I can turn 100 Death Branches into one Bloody Branch  with one breath	Річ у тім, що коли я добряче п'яний, можу одним подихом перетворити 100 Dead Branch на одну Bloody Branch
+100 Death Brunch	100 Dead Branch
+Sumptuous Feats	Sumptuous Feast
+1 Black Cat Doll	1 Black Cat Doll
+If you realy need them, bring me:	Якщо справді треба, принеси мені:
+And don't forget:	І не забудь:
+100 UAH (zeny)	100 гривень (zeny)
+ Oh bro, and one alcohol	 О, брате, і одну пляшку алкоголю
+I have everything you need!	У мене є все, що треба!
+Go back to where you drank!	Іди туди, де пив!
+Ohhh.... Yes!	О-о-ох.... Так!
+ May God grant you good health...	 Дай тобі Боже здоров'я...
+Now, wait, I need to adjust my breathing.	Стривай, мені треба налаштувати дихання.
+All ready Bro!	Усе готово, брате!
+. . .No, my friend, we didnt't get alone like that...	. . .Ні, друже, ми так не домовлялися...
+Where are the things I asked for?!	Де речі, які я просив?!
+Mee e e ... ..ee . .. ...	Ме-е-е ... ..е . .. ...
+Fuuuuu ccc c kkkk....	Ч-ч-ч-орт ...
+[Master Rodrigo]	[Майстер Родріго]
+Your dance is free. You are a true master.	Твій танець вільний. Ти справжній майстер.
+You have overcome your fear. Now you are free.	Ти подолав свій страх. Тепер ти вільний.
+Accept this weapon as a symbol of your liberation.	Прийми цю зброю як символ свого визволення.
+Have you heard of ^FF0000Capoeira^000000? It is the dance of freedom.	Ти чув про ^FF0000Capoeira^000000? Це танець свободи.
+Find three elders in Umbala. They will tell you about our roots.	Знайди трьох старійшин в Umbala. Вони розкажуть про наше коріння.
+Now find three masters in ^0000FFComodo^000000, they will teach you the moves.	Тепер знайди трьох майстрів у ^0000FFComodo^000000, вони навчать рухів.
+Go to the shores of Comodo (79, 344) and defeat the invader spirit — ^FF0000Wander Man^000000!	Іди на узбережжя Comodo (79, 344) і переможи духа-загарбника — ^FF0000Wander Man^000000!
+[Amaru]	[Амару]
+We were in chains and had no weapons. So our hands and feet became our weapons.	Ми були в кайданах і не мали зброї. Тож наші руки й ноги стали зброєю.
+[Kaua]	[Кауа]
+We hid our martial art in dance. No one suspected what we were actually doing.	Ми сховали своє бойове мистецтво в танці. Ніхто не здогадувався, що ми насправді робимо.
+[Tiago]	[Тіаго]
+We escaped and became free thanks to Capoeira.	Ми втекли й стали вільними завдяки Capoeira.
+Move it!	Рухайся!
+[Master of Movement]	[Майстер руху]
+Learn the ^FF0000Ginga^000000 step. One more step, step, step. That's it, my friend, you got it!	Вивчи крок ^FF0000Ginga^000000. Ще крок, крок, крок. Отак, друже, у тебе вийшло!
+[Master of Music]	[Майстер музики]
+Music is your rhythm in battle.	Музика — твій ритм у бою.
+Paranaue - paranaue - parana....	Паранауе - паранауе - парана....
+Dance.	Танцюй.
+[Master of Evasion]	[Майстер ухилення]
+Evade the enemy's strikes.	Ухиляйся від ударів ворога.
+And land your own blows.	І завдавай власних.
+[Entity Stylist]	[Стиліст сутностей]
+Get out of here, you pathetic insect! I only speak with those who have undergone full baptism by blood or light.	Геть звідси, жалюгідна комахо! Я говорю лише з тими, хто пройшов повне хрещення кров'ю чи світлом.
+Your essence is empty. Go to hell and stop wasting my time!	Твоя сутність порожня. Іди до біса й не марнуй мій час!
+^00FF00- Familiar Power	^00FF00- Сила фамільяра
+- Lycan Fury	- Лють лікана
+- Holy Order Relic^000000	- Реліквія Святого ордену^000000
+I can feel your dark or light power, but your artifact is not equipped.	Я відчуваю твою темну чи світлу силу, але твій артефакт не надіто.
+Please equip one of the three items to change its appearance:	Будь ласка, надінь один із трьох предметів, щоб змінити його вигляд:
+What exactly do you wish to wear in your mouth?	Що саме бажаєш носити в роті?
+Restore default look	Повернути стандартний вигляд
+>>> Next Page	>>> Наступна сторінка
+<<< Previous Page	<<< Попередня сторінка
+^FF0000Changes will take effect automatically upon relogging.^000000	^FF0000Зміни набудуть чинності автоматично після повторного входу.^000000
+[Old Thorvald]	[Старий Торвальд]
+Oho-ho... My eyes are old, but my heart can feel. I see you have found what you were looking for, son. You radiate the incredible power of one of the ancient entities of Midgard.	О-хо-хо... Очі мої старі, але серце відчуває. Бачу, ти знайшов те, що шукав, сину. Ти випромінюєш неймовірну силу однієї з давніх сутностей Midgard.
+Yes, Thorvald. I have traveled a long road, learned the whole truth about this war, and made my final choice.	Так, Торвальде. Я пройшов довгий шлях, дізнався всю правду про цю війну й зробив остаточний вибір.
+The truth is a heavy burden, child. Tell me honestly... do you regret your choice? Does the chosen path weigh heavily on your soul?	Правда — важкий тягар, дитино. Скажи чесно... ти шкодуєш про свій вибір? Чи тяжить обраний шлях на душі?
+You know, if you ever feel that you made a mistake, or if the weight of the past becomes too heavy... I can help you.	Знаєш, якщо колись відчуєш, що помилився, чи тягар минулого стане надто важким... я можу допомогти.
+Help me? But how can an old hermit change what has already happened?	Допомогти? Але як старий відлюдник може змінити те, що вже сталося?
+Ancient mind magic, son. For **10,000,000 Zeny**, I can completely erase your memory of this path. I will clear your head of doubts, and you can start anew, as if nothing ever happened.	Давня магія розуму, сину. За **10,000,000 Zeny** я можу повністю стерти твою пам'ять про цей шлях. Я очищу твою голову від сумнівів, і ти почнеш спочатку, ніби нічого й не було.
+So, what do you say? Do you wish to forget everything and reclaim your peace?	То що скажеш? Хочеш усе забути й повернути спокій?
+I have already told you everything I knew, son.	Я вже розповів тобі все, що знав, сину.
+Maybe you will find something in the old manuscripts of Prontera...	Може, щось знайдеш у старих рукописах Prontera...
+The darkness is gathering, take care of yourself and prepare for what is coming...	Темрява згущується, бережи себе й готуйся до того, що наближається...
+Strange... I've never noticed it before, but it feels like it has gotten darker in Prontera. The sun doesn't shine the same way anymore, and the shadows around have become longer and colder...	Дивно... Я раніше не помічав, але здається, у Prontera потемніло. Сонце вже не так світить, а тіні довкола стали довшими й холоднішими...
+Heh-heh... Your eyes do not deceive you, child. This is the night returning to Midgard. A true, primeval night.	Хе-хе... Очі тебе не обманюють, дитино. Це в Midgard повертається ніч. Справжня, первісна ніч.
+The sun hides its face, and this can only mean one thing — an ancient evil, which slept in the darkest corners of the world, is awakening again...	Сонце ховає обличчя, і це може означати лише одне — давнє зло, що спало в найтемніших куточках світу, знову прокидається...
+An ancient evil... What are you talking about?	Давнє зло... Про що ти?
+In times when Midgard did not yet know the grandeur of white walls, this land was torn between two eternal horrors.	У часи, коли Midgard ще не знав величі білих стін, цю землю роздирали два вічні жахи.
+From the east ruled the lycans — fierce servants of primal werewolves, who burned down settlements during the full moon.	Зі сходу правили лікани — люті слуги первісних перевертнів, що спалювали поселення в повний місяць.
+The west was held in fear by familiars — elegant but ruthless servants of vampire lords, who drank the very life out of the kingdom like wine.	Захід тримали в страху фамільяри — елегантні, але безжальні слуги лордів-вампірів, що пили саме життя королівства, мов вино.
+A spark of hope ignited where no one expected it — in the heart of a young warrior named Brynhild...	Іскра надії спалахнула там, де ніхто не чекав, — у серці юної воїтельки на ім'я Брюнгільда...
+Brynhild? This is incredible... Thorvald, what happened next? What else do you remember about those times?	Брюнгільда? Це неймовірно... Торвальде, що було далі? Що ти ще пам'ятаєш про ті часи?
+Nothing more, son... Nothing.	Нічого більше, сину... Нічого.
+My memory is not what it used to be, and this story is just an echo of the past. This is what my grandfather told me, and his grandfather told his grandfather, and that grandfather was told by yet another grandfather.	Пам'ять у мене вже не та, а ця історія — лише відлуння минулого. Так розповідав мені дід, а йому його дід, а тому — ще інший дід.
+Is it true or a legend? Who knows... But the darkness is already here. Take care of yourself.	Правда це чи легенда? Хто знає... Але темрява вже тут. Бережи себе.
+Well, that is your choice and your destiny. Wear your title with dignity. But if you ever get tired of it all — come back, my offer will stand.	Що ж, це твій вибір і твоя доля. Носи свій титул гідно. Але якщо колись утомишся від усього — повертайся, моя пропозиція в силі.
+Heh-heh, son... Ancient mind magic requires colossal energy and very rare ingredients. You do not have **50,000,000 Zeny**.	Хе-хе, сину... Давня магія розуму потребує колосальної енергії й дуже рідкісних інгредієнтів. У тебе немає **50,000,000 Zeny**.
+Return when you have the required amount.	Повертайся, коли матимеш потрібну суму.
+Strange... I feel your power, but I don't see your faction token in your inventory.	Дивно... Я відчуваю твою силу, але не бачу в інвентарі знака твоєї фракції.
+If you are currently wearing it, please **unequip the item and leave it in your inventory**. Only then can I perform the ritual and break this bond.	Якщо зараз носиш його, будь ласка, **зніми предмет і залиш в інвентарі**. Лише тоді я зможу провести ритуал і розірвати цей зв'язок.
+*The old man places his palms on your temples, whispering ancient incantations. A white light blinds your eyes, and memories of wolf packs, vampires, and holy orders dissolve into thin air...*	*Старий кладе долоні тобі на скроні, шепочучи давні закляття. Біле світло засліплює очі, а спогади про вовчі зграї, вампірів і святі ордени розчиняються в повітрі...*
+Thank you for walking this path and learning the whole truth... But now, it is time to forget it. Your mind is clear.	Дякую, що пройшов цей шлях і дізнався всю правду... Але тепер час її забути. Твій розум чистий.
+Go in peace, child. Your story begins anew.	Іди з миром, дитино. Твоя історія починається знову.
+[Old Shelves]	[Старі полиці]
+Ordinary dusty bookshelves. There is nothing of interest to you here.	Звичайні запилені книжкові полиці. Тут нічого цікавого.
+You have already searched these shelves and found everything you could. You need to find out more about the former Commander-in-Chief...	Ти вже обшукав ці полиці й знайшов усе, що міг. Треба дізнатися більше про колишнього головнокомандувача...
+You flip through old books... Nothing found.	Ти гортаєш старі книжки... Нічого.
+A pile of dust and old tax reports. Nothing here either.	Купа пилу й старих податкових звітів. Тут теж нічого.
+You check the next shelf... Only empty scrolls.	Ти перевіряєш наступну полицю... Лише порожні сувої.
+Your fingers are already black with dirt, but no result yet.	Пальці вже чорні від бруду, але результату досі немає.
+[Search]	[Пошук]
+Suddenly, at the very end of the shelf, behind dusty, half-rotten scrolls, your fingers feel a very strange document...	Раптом у самому кінці полиці, за запиленими напівзогнилими сувоями, твої пальці намацують дуже дивний документ...
+Read the document	Прочитати документ
+Refuse and leave	Відмовитися й піти
+[Old Manuscript]	[Старий рукопис]
+...re..bel..lion... bl..oody order... #$&@!	...по..ста..ння... кр..вавий наказ... #$&@!
+...war... light fades... @#! primal..	...війна... світло згасає... @#! первісн..
+...great evil... cu..rse... lyc..ans and fam..iliars...	...велике зло... про..кля..ття... лік..ани й фам..ільяри...
+...Prontera castle will fall if... %^*$#...	...замок Prontera впаде, якщо... %^*$#...
+The text is severely damaged by time and moisture, but at the very end of the document, a signature is barely visible:	Текст сильно пошкоджений часом і вологою, але в самому кінці документа ледь видно підпис:
+..ommander-in-Chief of Prontera Castle, General Waldemar	..оловнокомандувач замку Prontera, генерал Вальдемар
+General Waldemar? Hm... I need to find someone who knows the history of this Commander-in-Chief or remembers those times.	Генерал Вальдемар? Гм... Треба знайти когось, хто знає історію цього головнокомандувача чи пам'ятає ті часи.
+Now is not the time to read old rags. I will come back to this later.	Зараз не час читати старе дрантя. Повернуся до цього пізніше.
+[Gilbert]	[Гілберт]
+Hello. I am busy with my duty right now, go away.	Привіт. Я зараз на службі, іди геть.
+You should check Aldebaran, as you were told. Goodbye.	Тобі варто перевірити Aldebaran, як тобі сказали. Бувай.
+I already told you, I know nothing about Waldemar. Ask someone else.	Я ж казав, я нічого не знаю про Вальдемара. Питай когось іншого.
+Greetings. Have you heard anything about General Waldemar, who led the warriors after the foundation of the order?	Вітаю. Ти чув щось про генерала Вальдемара, що вів воїнів після заснування ордену?
+Waldemar? Hm... I know many officers of Prontera, but this is the first time I hear this name. It's unlikely such a general served in our time. Ask someone else.	Вальдемар? Гм... Я знаю багатьох офіцерів Prontera, але це ім'я чую вперше. Навряд чи такий генерал служив у наш час. Питай когось іншого.
+General Waldemar?! Wait... The old legends of Prontera... I remember!	Генерал Вальдемар?! Стривай... Старі легенди Prontera... Я пам'ятаю!
+A long time ago, my mentor told me about a great leader of warriors named Waldemar.	Давно мій наставник розповідав мені про великого провідника воїнів на ім'я Вальдемар.
+My mentor left Prontera long ago. Now you should look for him somewhere near the grand castles of Aldebaran. Go there if you want to find out the truth.	Мій наставник давно покинув Prontera. Тепер шукай його десь біля величних замків Aldebaran. Іди туди, якщо хочеш дізнатися правду.
+[Raymond]	[Реймонд]
+I am on guard, do not disturb me. Go away.	Я на варті, не заважай мені. Іди геть.
+You have already been given a clue about Aldebaran. Don't waste time here.	Тобі вже дали підказку про Aldebaran. Не марнуй тут час.
+I already answered that I heard nothing about Waldemar. Keep looking.	Я вже відповів, що нічого не чув про Вальдемара. Шукай далі.
+Waldemar? No, there is no commander by that name in our military archives. Perhaps he served even before these walls were built. You should question others.	Вальдемар? Ні, у наших військових архівах немає командира з таким ім'ям. Може, він служив ще до того, як збудували ці стіни. Розпитай інших.
+General Waldemar?! Wait, that name sounds like it's from ancient legends...	Генерал Вальдемар?! Стривай, це ім'я ніби з давніх легенд...
+I remember! Many years ago, my old mentor told me about a legendary tactician named Waldemar.	Пам'ятаю! Багато років тому мій старий наставник розповідав мені про легендарного тактика на ім'я Вальдемар.
+My mentor has long retired and left the capital. You should look for him near the grand castles of Aldebaran if you truly want to unravel this mystery.	Мій наставник давно вийшов у відставку й покинув столицю. Шукай його біля величних замків Aldebaran, якщо справді хочеш розгадати цю таємницю.
+[Brandon]	[Брендон]
+Why the hell are you loitering here? This is a matter of state importance, get out of here, go away!	Якого біса ти тут вештаєшся? Це справа державної ваги, забирайся звідси, геть!
+I told you to get lost to Aldebaran! Get out of my sight!	Я ж сказав тобі забиратися до Aldebaran! Геть з очей!
+Are you stupid?! I already told you I don't know any Waldemar! Shut your mouth and get lost before I throw you in the dungeon!	Ти дурний?! Я ж казав, що не знаю жодного Вальдемара! Закрий рота й забирайся, поки я не кинув тебе в підземелля!
+Excuse me. I am looking for information about Commander Waldemar. He led the knights right after the order was formed. Do you know anything?	Перепрошую. Я шукаю відомості про командира Вальдемара. Він очолював лицарів одразу після створення ордену. Ти щось знаєш?
+What Waldemar?! What nonsense! I know every commander in this castle by name, and there is no Waldemar anywhere near them!	Який Вальдемар?! Що за нісенітниця! Я знаю кожного командира цього замку на ім'я, і жодного Вальдемара серед них немає!
+I am up to my neck in real work, and you come here with your stupid fairy tales! Get out of here and bother someone else, you're annoying me!	Я по вуха в справжній роботі, а ти приходиш зі своїми дурними казками! Забирайся й чіпляйся до когось іншого, ти мене дратуєш!
+Waldemar?! Grrr... What the hell, where did you dig up that name?!	Вальдемар?! Гр-р-р... Якого біса, де ти відкопав це ім'я?!
+You made my brains boil... But damn it, my old mentor once mentioned Waldemar when he was torturing me with training!	Ти мені аж мізки закип'ятив... Але, чорт забирай, мій старий наставник якось згадував Вальдемара, коли мучив мене тренуваннями!
+He said that name was erased from Prontera's history! My mentor left this place for retirement long ago. Look for that old bastard near the castles of Aldebaran! Now disappear from my sight!	Він казав, що це ім'я стерли з історії Prontera! Мій наставник давно пішов звідси на спочинок. Шукай того старого покидька біля замків Aldebaran! А тепер зникни з очей!
+[Baldwin]	[Болдвін]
+Greetings, traveler. The peace of these castles must not be disturbed. If you have no important business with me, then go away.	Вітаю, мандрівнику. Спокій цих замків не можна порушувати. Якщо не маєш до мене важливої справи, іди геть.
+I have already told you everything I knew, son. Your path lies to the great library of Yuno. Look for archivist Eugene there.	Я вже розповів тобі все, що знав, сину. Твій шлях лежить до великої бібліотеки Yuno. Шукай там архіваріуса Євгена.
+Greetings, master. I was sent to you by the officers from Prontera. I am looking for the truth about General Waldemar and the times when night ruled over Midgard...	Вітаю, майстре. Мене прислали до тебе офіцери з Prontera. Я шукаю правду про генерала Вальдемара й часи, коли над Midgard панувала ніч...
+Waldemar... So, someone finally dug up that name in the capital. Even after all these years, the darkness finds a way to remind us of itself.	Вальдемар... Отже, хтось у столиці нарешті відкопав це ім'я. Навіть через стільки років темрява знаходить спосіб нагадати про себе.
+Yes, son, I remember him. But the story you are looking for is much bigger than the life of a single general.	Так, сину, я його пам'ятаю. Але історія, яку ти шукаєш, набагато більша за життя одного генерала.
+Long ago, as a young knight, I guarded the sages and had access to forbidden halls. There, I read ancient manuscripts from the library of Yuno.	Давно, ще юним лицарем, я охороняв мудреців і мав доступ до заборонених зал. Там я читав давні рукописи з бібліотеки Yuno.
+It was from them that I learned the true history of the Holy Order, about the fierce lycans from the east and the ruthless familiars from the west, and about their bloody war that almost burned this world.	Саме з них я дізнався справжню історію Святого ордену, про лютих ліканів зі сходу й безжальних фамільярів із заходу, і про їхню криваву війну, що мало не спалила цей світ.
+My memory is weak now, and I cannot recount every word to you. If you truly want to know the truth and understand why the sun over Prontera is fading — you must study those archives yourself.	Пам'ять у мене тепер слабка, і я не можу переказати тобі кожне слово. Якщо справді хочеш знати правду й зрозуміти, чому сонце над Prontera згасає, — мусиш сам вивчити ті архіви.
+Head to the sky city of Yuno. In the great library, find a man named Eugene. He is an archivist and knows every corner of the vault. Eugene will tell you exactly where to look for those old scrolls.	Вирушай до небесного міста Yuno. У великій бібліотеці знайди чоловіка на ім'я Євген. Він архіваріус і знає кожен куточок сховища. Євген точно скаже, де шукати ті старі сувої.
+Yuno Library... Archivist Eugene. Thank you, Master Baldwin, I will find him.	Бібліотека Yuno... Архіваріус Євген. Дякую, майстре Болдвіне, я його знайду.
+[Eugene]	[Євген]
+Quieter, traveler. This is an abode of knowledge, no place for empty wandering. If you are not looking for books — go away.	Тихіше, мандрівнику. Це обитель знань, а не місце для бездіяльного блукання. Якщо не шукаєш книжок — іди геть.
+[Archivist Eugene]	[Архіваріус Євген]
+Waiting for me? But how could you know that I would come?	Чекав на мене? Але звідки ти міг знати, що я прийду?
+I knew you would come... Well, perhaps not you specifically, but in general. Ever since the sky over Midgard turned black, I have been waiting for you or someone like you. Someone who wants to unravel all this.	Я знав, що ти прийдеш... Ну, може, не саме ти, а взагалі. Відколи небо над Midgard почорніло, я чекав на тебе чи когось такого, як ти. Когось, хто захоче все це розплутати.
+Master Baldwin from Aldebaran told me that ancient scrolls about the Holy Order, lycans, and familiars are hidden in the archives of this sky library. I need to study them.	Майстер Болдвін з Aldebaran сказав мені, що в архівах цієї небесної бібліотеки сховані давні сувої про Святий орден, ліканів і фамільярів. Мені треба їх вивчити.
+Baldwin... That old wolf still remembers the path to the truth. Well, the scrolls are indeed here, but time and chaos have scattered their fragments across different halls of our great library.	Болдвін... Той старий вовк досі пам'ятає шлях до правди. Що ж, сувої справді тут, але час і хаос розкидали їхні уламки різними залами нашої великої бібліотеки.
+Look for them among the old shelves and hidden caches within these walls. You need to gather 5 fragments of ancient chronicles. Return when you find them all.	Шукай їх серед старих полиць і схованок у цих стінах. Тобі треба зібрати 5 уламків давніх хронік. Повертайся, коли знайдеш усі.
+You haven't found all the pieces yet. There must be 5 fragments of ancient chronicles in total. Search more thoroughly among the bookshelves in the library halls.	Ти ще не знайшов усіх частин. Усього має бути 5 уламків давніх хронік. Шукай ретельніше серед книжкових полиць у залах бібліотеки.
+I see you succeeded... Amazing. These fragments are together again. The chronicles of the primeval night, the war of entities, and the great sacrifice of the Order...	Бачу, тобі вдалося... Дивовижно. Ці уламки знову разом. Хроніки первісної ночі, війни сутностей і великої жертви ордену...
+Ah... How I wish I could be one of them...	Ах... Як би я хотів бути одним із них...
+One of them? Who do you mean, Eugene? The warriors of the Order, or someone else?	Одним із них? Кого ти маєш на увазі, Євгене? Воїнів ордену чи когось іншого?
+Ah? What? Just an old man's rambling, pay no attention... The book dust has completely muddled my brain, forget my words, it's just reflections on the grandeur of the past!	Га? Що? Просто старече бурмотіння, не зважай... Книжковий пил геть затуманив мені мізки, забудь мої слова, це лише роздуми про велич минулого!
+But listen to me carefully, son. If the primeval night is returning to Midgard, it can only mean one thing — the dark forces of the past have completely awakened, and along with them, their main figures are returning. The Lycan Lords and Vampire Lords...	Але слухай мене уважно, сину. Якщо в Midgard повертається первісна ніч, це може означати лише одне — темні сили минулого повністю прокинулися, а з ними повертаються й їхні головні постаті. Лорди ліканів і лорди вампірів...
+I heard a rumor that somewhere in the deep shadows of Midgard, a new squad of the Holy Order is already forming to oppose this horror. You should be prepared.	Я чув чутку, що десь у глибоких тінях Midgard уже формується новий загін Святого ордену, щоб протистояти цьому жаху. Тобі варто бути готовим.
+Eugene, listen... I can't shake the thought of what you said back then. That you wished you could be 'one of them'.	Євгене, слухай... Я не можу позбутися думки про те, що ти тоді сказав. Що хотів би бути «одним із них».
+Who exactly did you mean? You are clearly hiding something. This is not about old age, tell me the truth.	Кого саме ти мав на увазі? Ти явно щось приховуєш. Справа не в старості, скажи правду.
+(. Eugene flinches, looks around, and sighs heavily, rubbing his temples .)	(. Євген здригається, роззирається й важко зітхає, потираючи скроні .)
+An inquisitive mind... I knew you would return with this question. Alright, you are right. Too long have I hidden the truth on these shelves.	Допитливий розум... Я знав, що ти повернешся з цим запитанням. Гаразд, ти маєш рацію. Надто довго я ховав правду на цих полицях.
+The thing is, the Holy Order is just one side of the barricades. While they prepare for war, other entities are also looking for their leaders.	Річ у тім, що Святий орден — лише один бік барикад. Поки вони готуються до війни, інші сутності теж шукають своїх провідників.
+My own brother... He chose a completely different path. He knows far more about the nature of Lycans and ancient vampire Familiars than all the books in this hall combined.	Мій рідний брат... Він обрав зовсім інший шлях. Він знає про природу ліканів і давніх вампірів-фамільярів набагато більше, ніж усі книжки цієї зали разом.
+He is currently hiding from the world. You should find him if your spirit is ready to embrace the true darkness.	Зараз він ховається від світу. Тобі варто його знайти, якщо твій дух готовий прийняти справжню темряву.
+He traveled to the far east. Find him in Gonryun. He is standing somewhere on the rocky islands, admiring the sunset and seeking peace... His name is... Well, you will understand everything yourself.	Він вирушив на далекий схід. Шукай його в Gonryun. Він стоїть десь на скелястих островах, милуючись заходом сонця й шукаючи спокою... Його звуть... Що ж, ти все зрозумієш сам.
+The darkness is close. Be careful and look for those who are gathering forces for the New Order. The light of Midgard is now in your hands.	Темрява близько. Будь обережний і шукай тих, хто збирає сили для Нового ордену. Світло Midgard тепер у твоїх руках.
+[Bookshelf]	[Книжкова полиця]
+Old philosophy tomes. You don't need them right now.	Старі томи з філософії. Зараз вони тобі не потрібні.
+[Chronicles of the Order]	[Хроніки ордену]
+You have already studied this fragment about the foundation of the Holy Order of Lightkeepers.	Ти вже вивчив цей уламок про заснування Святого ордену Хранителів Світла.
+[Volume I: The Birth of Light]	[Том I: Народження Світла]
+...In times when the primeval darkness strangled Midgard and the first humans hid in caves from the horrors of the night, thirteen righteous mages and warriors gathered beneath the millennial ash tree.	...У часи, коли первісна темрява душила Midgard, а перші люди ховалися в печерах від жахів ночі, тринадцять праведних магів і воїнів зібралися під тисячолітнім ясенем.
+They swore an oath on blood and iron to become a shield for the defenseless. Thus, the Holy Order — the Keepers of Light — was born.	Вони присягнули на крові й залізі стати щитом для беззахисних. Так народився Святий орден — Хранителі Світла.
+They built the first white walls that no dark magic could pierce, and blessed their blades with celestial fire.	Вони збудували перші білі стіни, яких не пробивала жодна темна магія, і благословили свої клинки небесним вогнем.
+The Order became a symbol of hope, burning out the plague across the continent and granting humanity its first centuries of safe sun and prosperity...	Орден став символом надії, випалюючи чуму по всьому континенту й даруючи людству перші століття безпечного сонця й процвітання...
+(. You have successfully read and summarized the first part of the chronicles .)	(. Ти успішно прочитав і підсумував першу частину хронік .)
+Only books about the anatomy of Midgard's animals here.	Тут лише книжки з анатомії тварин Midgard.
+You have already read this scroll about the primal curse of the Lycans.	Ти вже прочитав цей сувій про первісне прокляття ліканів.
+[Volume II: Blood of the Wolf]	[Том II: Кров вовка]
+...But in the east, where mountains touch the clouds, human pride gave birth to a new horror. Desiring to gain superhuman strength and nature's fury, the chiefs of wild tribes made a pact with beast spirits.	...Але на сході, де гори торкаються хмар, людська гордість породила новий жах. Прагнучи надлюдської сили й люті природи, вожді диких племен уклали угоду з духами звірів.
+Their leader, Lucian, was the first to drink the blood of the Primal Wolf under a blood moon.	Їхній ватажок Люціан першим випив кров Первісного Вовка під кривавим місяцем.
+His flesh tore apart, his bones reshaped, and he transformed into the first Lycan — a ruthless monster combining human intellect and bestial cruelty.	Його плоть розірвалася, кістки змінили форму, і він перетворився на першого лікана — безжального монстра, що поєднав людський розум і звірячу жорстокість.
+Lucian's curse spread like a plague through bites, birthing an entire army of werewolves. It is said that after the defeat, Lucian fled to the far north, where eternal blizzards rage and impenetrable ice rules...	Прокляття Люціана поширювалося, як чума, через укуси, породивши цілу армію перевертнів. Кажуть, після поразки Люціан утік на далеку північ, де лютують вічні хуртовини й панує непроникна крига...
+(. You have successfully read and summarized the second part of the chronicles .)	(. Ти успішно прочитав і підсумував другу частину хронік .)
+The shelves are covered in protective magic. The books won't budge.	Полиці вкриті захисною магією. Книжки не зрушують з місця.
+You have already studied the dark history of the origin of Vampires and their Familiars.	Ти вже вивчив темну історію походження вампірів і їхніх фамільярів.
+[Volume III: Crimson Wine]	[Том III: Багряне вино]
+...While the east burned in wolf fire, the west sank into refined sin. In dark dungeons, aristocrats sought immortality through forbidden necromancy. Lord Dracula was the first to renounce his soul.	...Поки схід горів у вовчому вогні, захід поринав у вишуканий гріх. У темних підземеллях аристократи шукали безсмертя через заборонену некромантію. Лорд Дракула першим зрікся своєї душі.
+He made a pact with the abyss, trading his heartbeat for eternal youth and an unquenchable thirst for human blood.	Він уклав угоду з безоднею, обмінявши биття серця на вічну молодість і невгамовну спрагу людської крові.
+Thus, vampires emerged. And to keep mortals in submission, they created Familiars — seductive yet ruthless creatures who became their eyes, ears, and executioners.	Так з'явилися вампіри. А щоб тримати смертних у покорі, вони створили фамільярів — спокусливих, але безжальних істот, що стали їхніми очима, вухами й катами.
+These elegant servants drank the life out of entire kingdoms. Rumor has it that after the fall of his castle, the wounded Lord Dracula vanished into the darkest, abandoned catacombs beneath the old cities of Midgard, where sunlight never reaches...	Ці елегантні слуги випивали життя з цілих королівств. Ходять чутки, що після падіння замку поранений лорд Дракула зник у найтемніших покинутих катакомбах під старими містами Midgard, куди ніколи не сягає сонячне світло...
+(. You have successfully read and summarized the third part of the chronicles .)	(. Ти успішно прочитав і підсумував третю частину хронік .)
+Old battle maps and tactical summaries. Nothing interesting.	Старі бойові карти й тактичні зведення. Нічого цікавого.
+You have already read about the bloody war and the times when the Order almost perished.	Ти вже прочитав про криваву війну й часи, коли орден мало не загинув.
+[Volume IV: Ashes and Shadows]	[Том IV: Попіл і тіні]
+...When the two armies of horror clashed on the lands of Midgard, the Holy Order stood between them. It was a war of annihilation. But Lucian and Dracula concluded a temporary Crimson Pact, uniting fangs and claws against the common enemy — the Light.	...Коли дві армії жаху зійшлися на землях Midgard, Святий орден став між ними. Це була війна на знищення. Але Люціан і Дракула уклали тимчасовий Багряний пакт, об'єднавши ікла й кігті проти спільного ворога — Світла.
+This alliance of Lycans and Vampires was an apocalypse. The onslaught of night creatures burned down cities one by one.	Цей союз ліканів і вампірів був апокаліпсисом. Натиск нічних створінь спалював міста одне за одним.
+White walls crumbled under the pressure of thousands of werewolves, while elegant familiars infiltrated the very heart of the command, poisoning the Order's leaders. The Warriors of Light were losing battle after battle.	Білі стіни падали під натиском тисяч перевертнів, а елегантні фамільяри проникали в саме серце командування, отруюючи провідників ордену. Воїни Світла програвали битву за битвою.
+The Order was drained of blood, cornered, and a step away from complete destruction. It seemed Midgard would plunge into eternal night forever...	Орден знекровили, загнали в кут, і він був за крок від повного знищення. Здавалося, Midgard назавжди порине у вічну ніч...
+(. You have successfully read and summarized the fourth part of the chronicles .)	(. Ти успішно прочитав і підсумував четверту частину хронік .)
+The names of great heroes of the past are carved here. The text has faded.	Тут вирізьблено імена великих героїв минулого. Текст вицвів.
+You already know the finale of the great war and the price of victory over darkness.	Ти вже знаєш фінал великої війни й ціну перемоги над темрявою.
+[Volume V: The Last Dawn]	[Том V: Останній світанок]
+...When hope had almost faded, a young warrior named Brynhild raised the burning Sword of Dawn above her head. She led the remnants of the knights in a suicidal charge directly into the enemy's citadel. It was the final, bloodiest battle.	...Коли надія майже згасла, юна воїтелька на ім'я Брюнгільда підняла над головою палаючий Меч Світанку. Вона повела рештки лицарів у самовбивчу атаку просто на ворожу цитадель. Це була остання, найкривавіша битва.
+At the cost of her own life, Brynhild sealed the primeval darkness, severing the connection of Lucian and Dracula from their sources of power.	Ціною власного життя Брюнгільда запечатала первісну темряву, розірвавши зв'язок Люціана й Дракули з їхніми джерелами сили.
+Seeing their gods weaken, the Order launched a counter-offensive. The Lycans were crushed and driven back into the forests, while the familiars turned to ash under the first rays of the new sun.	Побачивши, що їхні боги слабнуть, орден перейшов у контрнаступ. Ліканів розгромили й відкинули в ліси, а фамільяри обернулися на попіл під першими променями нового сонця.
+The Light won, but the price was terrible — the Order lost nearly all its fighters and faded into the shadows, erasing mentions of itself from history to protect descendants from fear. But if the night returns... Dracula and Lucian are searching for a way to reclaim their grandeur once more...	Світло перемогло, але ціна була жахлива — орден утратив майже всіх бійців і зник у тінях, стерши згадки про себе з історії, щоб уберегти нащадків від страху. Але якщо ніч повернеться... Дракула й Люціан шукають спосіб знову повернути свою велич...
+(. You have successfully read and summarized the final part of the chronicles .)	(. Ти успішно прочитав і підсумував останню частину хронік .)
+[Hermit Ryan]	[Відлюдник Райан]
+Go your way, stranger. The sound of waves and the rays of the sun are the only companions I need here.	Іди своєю дорогою, чужинцю. Шум хвиль і промені сонця — єдині супутники, які мені тут потрібні.
+I told you, I don't receive guests. Clear out.	Я ж казав, гостей не приймаю. Забирайся.
+Kid, you're blocking my sun. Do me a favor and disappear.	Малий, ти закриваєш мені сонце. Зроби ласку, зникни.
+Don't you have anything better to do in Prontera? Why waste my time?	Тобі нема чим зайнятися в Prontera? Навіщо марнувати мій час?
+I care nothing for your affairs, whoever you are. Leave me be.	Мені байдуже до твоїх справ, хоч би хто ти був. Дай мені спокій.
+You are incredibly persistent... I have nothing to say to you.	Ти неймовірно наполегливий... Мені нема чого тобі сказати.
+Wait... Hold on. You reek of the archival dust of Yuno... and that insufferable, yet painfully familiar sage tea.	Стривай... Почекай. Від тебе тхне архівним пилом Yuno... і тим нестерпним, але болісно знайомим шавлієвим чаєм.
+Eugene. It was my old bore of a brother who sent you, wasn't it? Only he could spot something special in your eyes.	Євген. Тебе прислав мій старий зануда-брат, так? Лише він міг помітити щось особливе в твоїх очах.
+He thinks books know everything. But books are written by victors, while the true history bleeds out in the deep thickets.	Він думає, що книжки знають усе. Але книжки пишуть переможці, а справжня історія стікає кров'ю в глибоких хащах.
+You came to learn about the werewolves? About the Lycans, whom your 'Holy Order' brands as merciless monsters?	Ти прийшов дізнатися про перевертнів? Про ліканів, яких твій «Святий орден» таврує безжальними монстрами?
+Listen closely... Many centuries ago, long before humans built their stone cities, the Lycan tribes lived in complete harmony with Midgard's nature. They were not monsters.	Слухай уважно... Багато століть тому, задовго до того, як люди збудували кам'яні міста, племена ліканів жили в повній гармонії з природою Midgard. Вони не були монстрами.
+They were the Wardens of the Forests. True children of the wild who revered the balance, protected weak beasts, and never killed for sport or greed. Their power came from the earth itself.	Вони були Охоронцями Лісів. Справжніми дітьми дикої природи, що шанували рівновагу, захищали слабких звірів і ніколи не вбивали заради розваги чи жадібності. Їхня сила йшла від самої землі.
+Everything changed when other creatures crawled out from the deep dungeons — the Familiars. Ancient vampire clans, starved and ruthless. They craved blood. But instead of hunting humans and causing panic, they chose easier prey — they began wiping out the forest animals under Lycan protection.	Усе змінилося, коли з глибоких підземель виповзли інші створіння — фамільяри. Давні клани вампірів, голодні й безжальні. Вони жадали крові. Але замість полювати на людей і сіяти паніку, вони обрали легшу здобич — почали винищувати лісових тварин під захистом ліканів.
+The Familiars declared a secret hunt on the wolf tribes, catching them one by one to drink their hot, rage-filled blood, which granted the vampires incredible regeneration and strength.	Фамільяри оголосили таємне полювання на вовчі племена, ловлячи їх одного за одним, щоб пити їхню гарячу, сповнену люті кров, що давала вампірам неймовірну регенерацію й силу.
+The Lycans endured for a long time, but when the ancient woods turned into graveyards, their patience snapped. A bloody war erupted.	Лікани довго терпіли, але коли давні ліси обернулися на цвинтарі, їхнє терпіння урвалося. Спалахнула кривава війна.
+So remember: the Lycans bared their fangs and claws not out of a thirst for slaughter, but to defend their home and families from absolute extinction. Their fury is merely a cry of despair.	Тож пам'ятай: лікани вишкірили ікла й кігті не зі спраги різанини, а щоб захистити дім і родини від повного винищення. Їхня лють — лише крик відчаю.
+Back again? Well, I see your mind isn't completely blinded by Conrad's righteous slogans. Do you want to hear the other side of the coin? About the vampire Familiars?	Знову ти? Що ж, бачу, твій розум не цілком засліплений праведними гаслами Конрада. Хочеш почути інший бік медалі? Про вампірів-фамільярів?
+The Order calls them hellspawns. But let's look at the unvarnished truth. Who are the Familiars? They are the primeval creatures of the night, cursed to carry eternal hunger. They did not choose their fate.	Орден зве їх пекельним поріддям. Але погляньмо на неприкрашену правду. Хто такі фамільяри? Це первісні створіння ночі, приречені нести вічний голод. Вони не обирали своєї долі.
+When their clans founded their first subterranean kingdoms, they faced a choice: feed on the human race, erasing entire settlements, or find another way. And you know what? The ancient Vampire Lords showed mercy.	Коли їхні клани заснували перші підземні королівства, вони постали перед вибором: живитися людьми, стираючи цілі поселення, чи знайти інший шлях. І знаєш що? Давні лорди вампірів виявили милосердя.
+They established a code — do not touch humans, do not shatter their lives, but instead go into the forests and feed on wild beasts to sate their cursed hunger.	Вони встановили кодекс — не чіпати людей, не руйнувати їхні життя, а йти в ліси й живитися дикими звірами, щоб угамувати проклятий голод.
+They were simply trying to survive without harming humanity! But the Lycans suddenly and brutally intervened to protect the beasts. The wild werewolves refused to share their hunting grounds with anyone.	Вони просто намагалися вижити, не шкодячи людству! Але лікани раптом і жорстоко втрутилися, захищаючи звірів. Дикі перевертні не захотіли ні з ким ділити свої мисливські угіддя.
+They unleashed a literal genocide against the Familiars. They tore vampires to shreds, burned their nests, and ruthlessly slaughtered even their innocent guide-bats.	Вони розв'язали справжній геноцид проти фамільярів. Вони рвали вампірів на шматки, палили їхні гнізда й безжально вбивали навіть невинних кажанів-провідників.
+It became a war of survival, where each side defended its right to exist under this sky. The Familiars are not absolute evil. They are tragic prisoners of their own nature, defending themselves against the wild, untamed fury of the wolves.	Це стало війною за виживання, де кожна сторона захищала своє право існувати під цим небом. Фамільяри — не абсолютне зло. Вони трагічні в'язні власної природи, що захищаються від дикої, неприборканої люті вовків.
+Ryan... I have heard both stories. They completely contradict what they say in Prontera. What do you think about all this? Whose side are you on?	Райане... Я чув обидві історії. Вони цілком суперечать тому, що кажуть у Prontera. Що ти про все це думаєш? На чиєму ти боці?
+(. Ryan chuckles softly, looking at the distant horizon where the sun touches the sea .)	(. Райан тихо всміхається, дивлячись на далекий обрій, де сонце торкається моря .)
+What do I think? I think that everything in this universe must exist in strict balance. Light cannot exist without shadow, and the fury of a wolf cannot exist without the cold blood of a vampire.	Що я думаю? Я думаю, що все у всесвіті має існувати в суворій рівновазі. Світло не може існувати без тіні, а лють вовка — без холодної крові вампіра.
+I favor neither of them. They all have a right to live, and they have all drenched this earth with their blood.	Я не підтримую жодного з них. Усі вони мають право жити, і всі вони залили цю землю своєю кров'ю.
+Now that you know the truth, it is entirely up to you to decide what to do next. Which side to take, whose truth to defend — or whether to reject them all. Your fate belongs to you alone.	Тепер, коли ти знаєш правду, лише тобі вирішувати, що робити далі. Який бік обрати, чию правду захищати — чи відкинути їх усіх. Твоя доля належить лише тобі.
+But if you seek them... I have heard the winds bringing strange rumors from different corners of the world.	Але якщо ти їх шукаєш... Я чув, як вітри приносять дивні чутки з різних куточків світу.
+The ancient vampire clans of the Familiars are gathering their forces and a secret army somewhere in the misty, dead lands of **Niflheim**.	Давні клани вампірів-фамільярів збирають сили й таємну армію десь у туманних мертвих землях **Niflheim**.
+Meanwhile, the scattered packs of Lycans are summoning their wolf prides in the deep, impenetrable forests of **Umbala**.	А розпорошені зграї ліканів скликають свої вовчі прайди в глибоких непрохідних лісах **Umbala**.
+Go there. If you search well and stay vigilant — you will surely find those looking for new leaders in this upcoming war. Now leave. It is time for me to watch the sunset.	Іди туди. Якщо добре шукатимеш і будеш пильним — неодмінно знайдеш тих, хто шукає нових провідників у прийдешній війні. А тепер іди. Мені час дивитися на захід сонця.
+[Helge]	[Гельге]
+I feel the mark of another choice upon your soul. You have already sworn allegiance to another essence, and your path is set.	Я відчуваю на твоїй душі знак іншого вибору. Ти вже присягнув іншій сутності, і твій шлях визначено.
+There is no place for you among us. Return to those to whom you gave your heart, and disturb the peace of this place no more.	Тобі немає місця серед нас. Повертайся до тих, кому віддав серце, і більше не порушуй спокою цього місця.
+Your soul is too empty and bland, living one. I have nothing to say to you. Get out.	Твоя душа надто порожня й прісна, живий. Мені нема чого тобі сказати. Геть.
+Go to the mansion already, I've told you everything. I have nothing more to add.	Іди вже до маєтку, я тобі все сказав. Більше мені нема чого додати.
+Listen, living one, are you deaf? I already told you — I don't know any order!	Слухай, живий, ти глухий? Я ж казав — не знаю жодного ордену!
+And my friends in this town told you the same! Stop walking in circles and pestering us!	І мої друзі в цьому місті сказали тобі те саме! Годі ходити колами й чіплятися до нас!
+Familiars? An Order? Have you lost your mind, living one? Look around, this is the city of the dead!	Фамільяри? Орден? Ти з глузду з'їхав, живий? Роззирнися, це місто мертвих!
+Every second soul here wants to drain your blood, and you're looking for secret alliances. Get out before I summon the banshees, or go ask old Einar by the fountain, he likes listening to fairy tales.	Кожна друга душа тут хоче випити твою кров, а ти шукаєш таємні союзи. Забирайся, поки я не покликав банші, або піди спитай старого Ейнара біля фонтана, він любить слухати казки.
+Enough! Enough of you wandering these streets and constantly asking me and my friends the same thing! We are sick of telling you we know nothing!	Досить! Досить тобі блукати цими вулицями й постійно питати мене й моїх друзів одне й те саме! Нам набридло казати, що ми нічого не знаємо!
+If you are so persistent and so eager to meet your doom — listen closely.	Якщо ти такий наполегливий і так прагнеш зустріти свою загибель — слухай уважно.
+Up there on the hill stands a grim, ancient mansion. Go there and speak to the Butler. But bring some **Cursed Water** with you to appease him.	Там, на пагорбі, стоїть похмурий давній маєток. Іди туди й поговори з Дворецьким. Але принеси трохи **Cursed Water**, щоб його задобрити.
+If he's in a good mood, maybe he'll tell you something. Now vanish from my sight!	Якщо він у доброму гуморі, може, щось розповість. А тепер зникни з очей!
+[Einar]	[Ейнар]
+I feel the trace of another alliance upon you. Your fate is bound to other patrons.	Я відчуваю на тобі слід іншого союзу. Твоя доля пов'язана з іншими покровителями.
+The dead have no business with those who made their choice elsewhere. Move along your path.	Мертвим немає діла до тих, хто зробив вибір деінде. Іди своїм шляхом.
+The chill of death wraps around this place... You are not welcome here, mortal. Move along.	Холод смерті огортає це місце... Тобі тут не раді, смертний. Іди далі.
+I've said all I know. Do not disturb the dead, look for the mansion.	Я сказав усе, що знаю. Не турбуй мертвих, шукай маєток.
+You again? I told you I know nothing! And the others told you the same! Why are you still walking around repeating your stupid questions?	Знову ти? Я ж казав, що нічого не знаю! І інші казали тобі те саме! Чого ти досі ходиш і повторюєш свої дурні запитання?
+An Order? Heh-heh-heh... What grand words for someone whose heart still beats. I know of no orders except the order of undertakers.	Орден? Хе-хе-хе... Які гучні слова для того, чиє серце ще б'ється. Я не знаю жодних орденів, крім ордену гробарів.
+What are you doing in the world of the dead anyway, kid? Your flesh is too fresh for this place. Go wander near the tombs, or ask the witch Griselda, if you're not afraid of being turned into a toad.	Та й що ти взагалі робиш у світі мертвих, малий? Твоя плоть надто свіжа для цього місця. Іди поблукай біля гробниць або спитай відьму Грізельду, якщо не боїшся, що вона оберне тебе на жабу.
+Enough! We are all tired of repeating that we know nothing! You have driven me and my friends mad with your questions about Familiars!	Досить! Нам усім набридло повторювати, що ми нічого не знаємо! Ти довів мене й моїх друзів до сказу своїми запитаннями про фамільярів!
+If you're so desperate to look into the eyes of the abyss — go up to the grand mansion on the hill.	Якщо так прагнеш зазирнути в очі безодні — іди до великого маєтку на пагорбі.
+An old Butler runs the place. Take some **Cursed Water** with you as an offering to appease him. If you're lucky, he might speak. Now go away!	Там господарює старий Дворецький. Візьми трохи **Cursed Water** як дар, щоб його задобрити. Якщо пощастить, він, може, заговорить. А тепер іди геть!
+[Griselda]	[Грізельда]
+My potions are sensitive to foreign energies, and your soul is already colored by another. You made your choice.	Мої зілля чутливі до чужої енергії, а твоя душа вже забарвлена іншою. Ти зробив вибір.
+Do not waste my time and vanish before your bones become an ingredient for my next brew.	Не марнуй мій час і зникни, поки твої кістки не стали інгредієнтом мого наступного вариша.
+Vanish, pale imitation of a living being. My potions are not for your eyes.	Зникни, бліда подоба живої істоти. Мої зілля не для твоїх очей.
+You've been given an answer, mortal. Leave for the mansion and do not distract me.	Тобі вже відповіли, смертний. Іди до маєтку й не відволікай мене.
+I swear I'll turn you into a toad if you ask about that order again! Everyone in this town already told you, including me — we DO NOT know!	Присягаюся, оберну тебе на жабу, якщо ще раз спитаєш про той орден! Усі в цьому місті вже сказали тобі, і я теж — ми НЕ знаємо!
+Some hidden vampires? Shadows that drink blood? Nonsense! My potions are made of bones and tears, not children's tales about familiars.	Якісь сховані вампіри? Тіні, що п'ють кров? Нісенітниця! Мої зілля з кісток і сліз, а не з дитячих казок про фамільярів.
+The living are not welcome here. You walk around like a living target. Get lost, or try to pry something out of Gunther on the next street, he loved sticking his nose into other people's secrets during life too.	Живим тут не раді. Ти ходиш, як жива мішень. Забирайся або спробуй щось витягти з Гюнтера на сусідній вулиці, він і за життя любив пхати носа в чужі таємниці.
+Shut up already! Stop walking around here and pestering me and my neighbors about your cursed order! We are sick of saying we know nothing!	Та замовкни вже! Годі ходити тут і чіплятися до мене й моїх сусідів через свій проклятий орден! Нам набридло казати, що ми нічого не знаємо!
+If you're so stubborn and desperate — go to the mansion on the top of the cliff.	Якщо ти такий упертий і такий відчайдушний — іди до маєтку на вершині скелі.
+Find the Butler there. But don't you dare go there empty-handed — bring him some **Cursed Water** to appease him. If he shows mercy, he will shed some light on your questions. Vanish!	Знайди там Дворецького. Але не смій іти туди з порожніми руками — принеси йому трохи **Cursed Water**, щоб задобрити. Якщо він змилостивиться, то проллє світло на твої запитання. Зникни!
+[Gunther]	[Гюнтер]
+I smell your oath to other forces. Your loyalty has already been sold.	Я чую твою присягу іншим силам. Твою вірність уже продано.
+Do not irritate me with your presence and move along, I despise foreigners who serve other masters.	Не дратуй мене своєю присутністю й іди далі, я зневажаю чужинців, що служать іншим господарям.
+What are you staring at? Move along before I remember how a fresh heart tastes.	Чого витріщився? Іди далі, поки я не згадав, який на смак свіже серце.
+I've said all I know. Get out to the mansion and do not disturb the dead.	Я сказав усе, що знаю. Забирайся до маєтку й не турбуй мертвих.
+You back again? Isn't it enough that the other townsfolk turned you away? I KNOW NOTHING! We are all tired of listening to your chatter, beat it!	Знову ти? Мало того, що інші городяни тебе прогнали? Я НІЧОГО НЕ ЗНАЮ! Нам усім набридла твоя балаканина, геть!
+Looking for those who command bat swarms? Ha! Even if I knew, I wouldn't tell a pathetic wretch like you.	Шукаєш тих, хто керує зграями кажанів? Ха! Навіть якби знав, не сказав би такому жалюгідному нікчемі, як ти.
+You mortals come here thinking everyone owes you something. Go to hell, dude. Go cry to Kristian near the tavern, maybe he'll take pity on your foolish head.	Ви, смертні, приходите сюди й думаєте, що всі вам щось винні. Іди до біса, чуваче. Іди поплач Крістіанові біля таверни, може, він пожаліє твою дурну голову.
+Enough! My friends and I are sick of constantly hearing your questions about Familiars! We are tired of repeating that we know nothing!	Досить! Мені й моїм друзям набридло постійно чути твої запитання про фамільярів! Ми втомилися повторювати, що нічого не знаємо!
+Want to know the truth? Then get moving and head to the mansion on the hill.	Хочеш знати правду? Тоді рушай до маєтку на пагорбі.
+A grim Butler stands there. Try bringing him some **Cursed Water** to appease his old soul. If you're lucky, he might listen to your chatter. Now get lost!	Там стоїть похмурий Дворецький. Спробуй принести йому трохи **Cursed Water**, щоб задобрити його стару душу. Якщо пощастить, він вислухає твою балаканину. А тепер геть!
+[Kristian]	[Крістіан]
+Oho-ho... Your aura carries echoes of a completely different fate. You chose your path elsewhere, living one.	О-хо-хо... Твоя аура несе відлуння зовсім іншої долі. Ти обрав свій шлях деінде, живий.
+These streets will yield nothing to someone who has already bound themselves to an oath. Farewell.	Ці вулиці нічого не дадуть тому, хто вже зв'язав себе присягою. Прощавай.
+There is nothing for the living here. Go back to Prontera.	Тут нічого немає для живих. Повертайся до Prontera.
+Go in peace, living one. I've already sent you to the mansion.	Іди з миром, живий. Я вже відправив тебе до маєтку.
+Oho-ho... You came back to ask the same thing? We are all tired of repeating that we know nothing. Leave us in peace.	О-хо-хо... Ти повернувся спитати те саме? Ми всі втомилися повторювати, що нічого не знаємо. Дай нам спокій.
+Oho-ho... Some secret alliance of shadows? Kid, the only things gathering here are zombie armies when the moon turns red.	О-хо-хо... Якийсь таємний союз тіней? Малий, тут збираються хіба що армії зомбі, коли місяць червоніє.
+Do not look for salvation or knowledge here. The world of the dead devours the curious. Leave this place, or try asking Helge at the town entrance, he's closer to the living world, maybe he heard something.	Не шукай тут порятунку чи знань. Світ мертвих пожирає цікавих. Покинь це місце або спитай Гельге біля входу в місто, він ближчий до світу живих, може, щось чув.
+Enough, enough! Stop walking around here and pestering me and others about those Familiars! We are all sick of telling players we know nothing!	Досить, досить! Годі ходити тут і чіплятися до мене й інших через тих фамільярів! Нам усім набридло казати гравцям, що ми нічого не знаємо!
+If you are truly so persistent and want to know their secrets so badly — your path leads to the mansion on the hill.	Якщо ти справді такий наполегливий і так хочеш знати їхні таємниці — твій шлях веде до маєтку на пагорбі.
+The Butler stands in the halls there. Find him and bring him some **Cursed Water** to appease him. Then maybe he will open the veil of secrecy for you. Farewell!	Там у залах стоїть Дворецький. Знайди його й принеси трохи **Cursed Water**, щоб задобрити. Тоді, може, він відкриє тобі завісу таємниці. Прощавай!
+[Butler]	[Дворецький]
+Oho-ho... What an interesting thing just walked in.	О-хо-хо... Що за цікава річ щойно зайшла.
+Did the weather bring you here, mortal, or am I seeing things under this ancient roof?	Тебе занесла сюди погода, смертний, чи мені ввижається під цим давнім дахом?
+Now shoo, get out of here before your bones become part of my decor!	А тепер киш, забирайся звідси, поки твої кістки не стали частиною мого інтер'єру!
+How dare you come here empty-handed without a gift?!	Як ти смієш приходити сюди з порожніми руками без дарунка?!
+Did you think you could just cross the threshold of my mansion with nothing?! You shall pay for this insolence with your life!	Думав, що можна просто переступити поріг мого маєтку ні з чим?! Ти заплатиш за це зухвальство життям!
+Hmm... So the wind has changed, bringing us a fresh victim. Welcome to the mansion, living one.	Гм... Отже, вітер змінився й приніс нам свіжу жертву. Ласкаво просимо до маєтку, живий.
+I am no victim! I am just looking for the truth.	Я не жертва! Я просто шукаю правду.
+I was brought here by stories I heard. Deep down, I didn't believe the Familiars are as evil as they say. I decided to find them and see for myself.	Мене привели сюди історії, які я чув. У глибині душі я не вірив, що фамільяри такі злі, як кажуть. Я вирішив їх знайти й переконатися сам.
+Oho? Bold words! Didn't believe, you say... Well, let's assume so. But what next?	О? Сміливі слова! Не вірив, кажеш... Що ж, припустімо. А далі що?
+What is going to happen next when you actually find them?	Що буде далі, коли ти їх справді знайдеш?
+I don't know yet... But regardless, I must find their leader and speak with him face-to-face.	Я ще не знаю... Але хай там як, я мушу знайти їхнього провідника й поговорити з ним віч-на-віч.
+Audacious. But talking dries out my dead throat. That water you brought earlier wasn't enough.	Зухвало. Але від розмов сохне моє мертве горло. Тієї води, що ти приніс раніше, було мало.
+Bring me **5 more bottles of Cursed Water**. Then, perhaps, I will remember something and show you the way.	Принеси мені **ще 5 пляшок Cursed Water**. Тоді, може, я щось пригадаю й покажу тобі шлях.
+My throat is still burning. Where are my **5 bottles of Cursed Water**?	Горло досі пече. Де мої **5 пляшок Cursed Water**?
+Come back when you have them all. Reminding you, I'm in no rush, I'm already dead.	Повертайся, коли матимеш усі. Нагадую, я не поспішаю, я вже мертвий.
+*Gulps the water* ...Ah, wonderful. It's like I can feel the chill of life again. Well then, mortal, listen closely.	*Жадібно п'є воду* ...Ах, чудово. Ніби знову відчуваю холод життя. Що ж, смертний, слухай уважно.
+I heard whispers that the forces of the Familiars are gathering nearby. I will tell you where to look, but it comes with a price.	Я чув шепіт, що сили фамільярів збираються неподалік. Я скажу, де шукати, але це має свою ціну.
+I am stuck here, in the world of the dead, from which there is no escape. But I have three brothers left in the living world. You must help them with their requests.	Я застряг тут, у світі мертвих, звідки немає виходу. Але в мене лишилося троє братів у світі живих. Ти маєш допомогти їм з їхніми проханнями.
+Here is where to find them:	Ось де їх знайти:
+1. **Derek** — located in the sunny town of **Comodo**.	1. **Дерек** — у сонячному містечку **Comodo**.
+2. **Menhel** — look for him in **Payon**, inside the Archer Guild.	2. **Менгель** — шукай його в **Payon**, у гільдії лучників.
+3. **Faust** — he lives in **Morroc**, in the shadows near the hotel in the north-east.	3. **Фауст** — живе в **Morroc**, у тіні біля готелю на північному сході.
+Help all three of them, and then I will open the way to the leader of the Familiars. Now go!	Допоможи всім трьом, і тоді я відкрию шлях до провідника фамільярів. А тепер іди!
+Why are you still here? Your feet should be carrying you through the living world.	Чого ти ще тут? Твої ноги мали б нести тебе світом живих.
+Reminding you: Derek in Comodo, Menhel in Payon archer guild, and Faust near the hotel in Morroc.	Нагадую: Дерек у Comodo, Менгель у гільдії лучників Payon і Фауст біля готелю в Morroc.
+Come back only when you have helped all three of them!	Повертайся, лише коли допоможеш усім трьом!
+Oho... You actually did it? My brothers sent me a sign through the echoes of the dead. You helped them, which means I keep my word.	О-хо... Тобі справді вдалося? Брати надіслали мені знак через відлуння мертвих. Ти їм допоміг, отже, я дотримаю слова.
+Our leader, the great lord **Dracula**, is waiting for you on the **second floor** of this mansion. I am opening the passage for you.	Наш провідник, великий лорд **Дракула**, чекає на тебе на **другому поверсі** цього маєтку. Я відкриваю тобі прохід.
+Go upstairs, and watch your words when you stand before him. Now, move along.	Підіймайся нагору й стеж за словами, коли станеш перед ним. А тепер іди.
+You are already annoying me with your endless wandering! I told you exactly where to go and who to see.	Ти вже дратуєш мене своїм нескінченним блуканням! Я точно сказав тобі, куди йти й до кого.
+Your path leads to the second floor, to Lord Dracula. Do not test my patience again, I have plenty of dust to clean on this ancient furniture!	Твій шлях веде на другий поверх, до лорда Дракули. Не випробовуй більше мого терпіння, мені ще багато пилу витирати з цих давніх меблів!
+[Faust]	[Фауст]
+What are you staring at, piece of flesh? Did the sun melt your brains?	Чого витріщився, шматку м'яса? Сонце мізки розплавило?
+Go deep into hell and get out of my light. I have absolutely nothing to say to you!	Іди в саме пекло й не застуй мені світла. Мені тобі геть нічого сказати!
+Thanks again for the coat, dude. Take care and send my regards to my brother in Niflheim if you visit him again.	Ще раз дякую за пальто, чуваче. Бережи себе й передавай вітання братові в Niflheim, якщо знову його відвідаєш.
+Hm? What is that otherworldly stench coming from you? Wait... That's the energy of my brother from the city of the dead!	Га? Що це за потойбічний сморід від тебе? Стривай... Це ж енергія мого брата з міста мертвих!
+I am so glad to know that the spirit of my old brother lives on in that grim world... Well, as much as possible for a dead man. How is he?	Як я радий знати, що дух мого старого брата живе в тому похмурому світі... Наскільки це можливо для мерця. Як він?
+He's fine, if you can say so. Actually, I am here on business. Your brother is helping me with a search, but in return, he asked me to help his three brothers in the living world so he could guide me further.	Добре, якщо можна так сказати. Власне, я тут у справі. Твій брат допомагає мені з пошуками, але натомість попросив допомогти трьом його братам у світі живих, щоб повести мене далі.
+Oho, the old rogue still manages to run businesses through the living even in the afterlife! Well, since you came from him, I won't mind your help.	О-хо, старий пройдисвіт і на тому світі примудряється вести справи через живих! Що ж, раз ти від нього, я не проти твоєї допомоги.
+I need something. Bring me a **Coat**, the one made from sea otter fur.	Мені дещо потрібно. Принеси мені **Coat**, те, що з хутра морської видри.
+A coat? Here, in the middle of the burning Morroc desert? What do you need it for?	Пальто? Тут, посеред палючої пустелі Morroc? Навіщо воно тобі?
+Uh, kid, times are uncertain now, and anything can happen. See how the sun shines differently than usual? A sudden cold wave might hit, and who knows what will happen next in this cursed world.	Ех, малий, часи зараз непевні, і всяке може статися. Бачиш, як сонце світить не так, як завжди? Може раптом ударити холод, і хтозна, що буде далі в цьому проклятому світі.
+Anyway, I need a **Coat**. Bring it to me, and I'll thank you and send a sign to my brother that you're one of us. See ya!	Хай там як, мені потрібен **Coat**. Принеси його, і я віддячу й пошлю братові знак, що ти свій. Бувай!
+I am still waiting for my coat. Remember, I need a **Coat** (made from sea otter fur).	Я досі чекаю на своє пальто. Пам'ятай, мені потрібен **Coat** (з хутра морської видри).
+Don't be slow before the desert gets covered in snow, heh-heh.	Не барися, поки пустелю не замело снігом, хе-хе.
+*Examines the coat* ...Oh yes, wonderful quality! The fur is soft, I definitely won't freeze in this, no matter what happens.	*Роздивляється пальто* ...О так, чудова якість! Хутро м'яке, в такому я точно не змерзну, хоч би що сталося.
+Thank you, kind traveler! I will immediately send a mental sign to my brother in the mansion that you've fulfilled my request.	Дякую, добрий мандрівнику! Я негайно пошлю подумки знак братові в маєток, що ти виконав моє прохання.
+Good luck with your search for the truth!	Удачі в пошуках правди!
+[Derek]	[Дерек]
+*Hic*... And who the hell are you?! Where did you... *hic*... drop from?	*Ік*... А ти хто такий, чорт забирай?! Звідки ти... *ік*... звалився?
+Go away, don't interrupt my card shuffling! Get out of here before I call the casino security on you, loser!	Іди геть, не заважай мені тасувати карти! Забирайся, поки я не покликав на тебе охорону казино, невдахо!
+*Hic*... Ooo, my best friend! Thanks for the coins, today fortune is definitely... *hic*... on my side!	*Ік*... О-о-о, мій найкращий друже! Дякую за монети, сьогодні фортуна точно... *ік*... на моєму боці!
+I already sent word to my bro in Niflheim, fly away!	Я вже передав звістку братанові в Niflheim, лети!
+Opa... *hic*... What a smell! Wait, that... smells like a graveyard and my boring butler brother! Heh-heh!	Опа... *ік*... Оце запах! Стривай, це... пахне цвинтарем і моїм нудним братом-дворецьким! Хе-хе!
+Wow! So my old man is alive... well, dead, but busy! Glad to hear he hasn't completely rotted away.	Ого! То мій старий живий... ну, мертвий, але при ділі! Радий чути, що він ще не зовсім згнив.
+Yes, he's alive, if you can call it that. Actually, he is helping me find some answers, but he asked me to visit you first. I just need you to send him a sign that I helped you out in a pinch.	Так, живий, якщо це можна так назвати. Власне, він допомагає мені знайти деякі відповіді, але спершу попросив відвідати тебе. Мені просто треба, щоб ти послав йому знак, що я виручив тебе в скруті.
+Send a sign? *Hic*... Well, that's possible! But you see, what a mess... My card games are going badly, my throat is dry, and I have absolutely nothing to eat.	Послати знак? *Ік*... Ну, це можна! Але бачиш, яка халепа... Карти йдуть погано, в горлі пересохло, а їсти геть нічого.
+Do a good deed, bring me a whole bag of premium alcohol and a bunch of tasty snacks from the bar, or I'm gonna dry up here!	Зроби добру справу, принеси мені цілу торбу добрячого алкоголю й купу смачних закусок з бару, бо я тут засохну!
+Listen, how about... I just give you some money, and you buy whatever your heart desires yourself?	Слухай, а може... я просто дам тобі грошей, а ти сам купиш, що душа забажає?
+What?! MONEY?! *Hic*... Now that's a brilliant idea! Of course, give me the cash, I'll be absolutely thrilled! Why bother with cold drinks when I can jump straight into high-stakes gambling!	Що?! ГРОШІ?! *Ік*... Оце геніальна ідея! Звісно, давай готівку, я буду просто в захваті! Навіщо мені холодні напої, коли можна одразу кинутися в гру на великі ставки!
+Give me **100,000 Zeny**, and I'll instantly whisper to my bro that you're a great person!	Дай мені **100,000 Zeny**, і я миттю шепну братанові, що ти чудова людина!
+*Hic*... The rustle of coins is the best music. But your pockets are way too quiet.	*Ік*... Шелест монет — найкраща музика. Але твої кишені аж надто тихі.
+Where is my **100,000 Zeny**? Come back when you get some gold, and I'll shuffle the cards in the meantime...	Де мої **100,000 Zeny**? Повертайся, коли роздобудеш золота, а я поки потасую карти...
+*Greedily counts zeny* ...Oooo yes! Brand new, shiny! Well, traveler, now I'm definitely going to win it all back! *hic*	*Жадібно рахує zeny* ...О-о-о так! Новенькі, блискучі! Ну, мандрівнику, тепер я точно все відіграю! *ік*
+Thanks! I'm already sending my butler brother a drunk but very convincing mental hello about how cool you are.	Дякую! Уже шлю братові-дворецькому п'яне, але дуже переконливе подумки вітання про те, який ти крутий.
+Good luck with your business, bye! Security, more whiskey to this table!	Удачі у справах, бувай! Охороно, ще віскі до цього столу!
+[Menhel]	[Менгель]
+Greetings, honorable traveler. I apologize, but I am currently very busy training the young archers of the guild.	Вітаю, шановний мандрівнику. Перепрошую, але я зараз дуже зайнятий навчанням юних лучників гільдії.
+If you do not have urgent official business with me, I must kindly ask you not to distract me. Have a wonderful day.	Якщо не маєте до мене термінової офіційної справи, мушу ввічливо попросити не відволікати мене. Чудового вам дня.
+Thank you again for the wonderful hat. It has already proven useful during my meditations in the forests of Payon.	Ще раз дякую за чудовий капелюх. Він уже став у пригоді під час моїх медитацій у лісах Payon.
+I have sent my sincere gratitude to my brother through the spiritual channels. May the wind always blow at the back of your arrows.	Я передав братові щиру вдячність духовними каналами. Хай вітер завжди дме в спину твоїм стрілам.
+Oh, what strange energy currents I feel from your attire... They carry the scent of the dampness and mists of Niflheim. Moreover, I feel the familiar warmth of my elder brother, who became a butler in the afterlife.	О, які дивні потоки енергії я відчуваю від вашого вбрання... Вони несуть запах вогкості й туманів Niflheim. Ба більше, я відчуваю знайоме тепло старшого брата, що став дворецьким на тому світі.
+Have you truly seen him? Please, tell me what brought you to me and how he is doing?	Ви справді бачили його? Будь ласка, розкажіть, що привело вас до мене і як він?
+Yes, I met him in the ancient mansion. He is helping me find answers to questions that are important to me. However, before showing me the way further, he asked me to visit his three brothers in the living world and help them. That's why I am here, asking for your help.	Так, я зустрів його в давньому маєтку. Він допомагає мені знайти відповіді на важливі для мене запитання. Але перш ніж показати шлях далі, він попросив мене відвідати трьох його братів у світі живих і допомогти їм. Тому я тут і прошу вашої допомоги.
+What an amazing twist of fate. Even after becoming a shadow of the past, my brother cares for us and seeks ways to help through living travelers. Well, I will gladly support you, but I truly need help with one item.	Який дивовижний поворот долі. Навіть ставши тінню минулого, мій брат дбає про нас і шукає способів допомогти через живих мандрівників. Що ж, я охоче підтримаю вас, але мені справді потрібна допомога з однією річчю.
+Please, find and bring me a traditional straw hat — a **Sakkat**.	Будь ласка, знайдіть і принесіть мені традиційний солом'яний капелюх — **Sakkat**.
+A Sakkat? Forgive my curiosity, but why does a master archer need this hat?	Sakkat? Пробачте мою цікавість, але навіщо майстрові-лучнику цей капелюх?
+You see... The path of a true archer is not only about accuracy, but also about absolute union with nature and silence. Lately, the sun in the forests of Payon has become too blinding, and the rains unpredictable. The wide brim of this hat perfectly protects the eyes from glare, allowing one to see the trajectory of the wind.	Розумієте... Шлях справжнього лучника — це не лише влучність, а й повна єдність із природою та тишею. Останнім часом сонце в лісах Payon стало надто сліпучим, а дощі непередбачуваними. Широкі криси цього капелюха чудово захищають очі від відблисків, дозволяючи бачити траєкторію вітру.
+In addition, when I meditate among the trees, the Sakkat completely hides my face and gaze from wild beasts and enemies, making me an invisible part of the forest. This is the art of camouflage.	До того ж, коли я медитую серед дерев, Sakkat повністю ховає моє обличчя й погляд від диких звірів і ворогів, роблячи мене невидимою частиною лісу. Це мистецтво маскування.
+Bring me this hat, and I will immediately send a spiritual message to my brother about your kindness.	Принесіть мені цей капелюх, і я негайно пошлю братові духовне послання про вашу доброту.
+I am still hoping for your help, my friend. I need a **Sakkat** hat for my forest training.	Я досі сподіваюся на вашу допомогу, друже. Мені потрібен капелюх **Sakkat** для лісових тренувань.
+Come back as soon as you find it. May the blessing of Payon be with you.	Повертайтеся, щойно знайдете його. Хай благословення Payon буде з вами.
+*Gently takes the hat and tries it on* ...Amazing. The craftsman's work is flawless, the straw is woven perfectly. Now the sun and downpours will not stop my arrow from finding its target.	*Обережно бере капелюх і приміряє* ...Дивовижно. Робота майстра бездоганна, солома сплетена ідеально. Тепер ні сонце, ні зливи не завадять моїй стрілі знайти ціль.
+I am deeply grateful to you for this gift. I have just sent a mental thanks to my brother the butler, expressing my respect to him for sending such a reliable person to me.	Я глибоко вдячний вам за цей дарунок. Я щойно подумки подякував братові-дворецькому й висловив йому повагу за те, що прислав до мене таку надійну людину.
+Good luck in your future travels and search for the truth!	Удачі в подальших мандрах і пошуках правди!
+[Lord Dracula]	[Лорд Дракула]
+Greetings, my loyal assistant. I am truly glad that you are now in our ranks.	Вітаю, мій вірний помічнику. Я щиро радий, що ти тепер у наших лавах.
+Every step you take echoes in my heart, and I feel the truth beginning to break through the darkness of human ignorance and the dogmas of the Holy Order.	Кожен твій крок відлунює в моєму серці, і я відчуваю, як правда починає пробиватися крізь темряву людського невігластва й догми Святого ордену.
+Thank you for your dedicated and faithful service to our shared cause. Continue your path in the living world, gather your strength, and remember that the shadows of this ancient mansion will always protect your back.	Дякую за віддане й вірне служіння нашій спільній справі. Продовжуй свій шлях у світі живих, збирай сили й пам'ятай, що тіні цього давнього маєтку завжди прикриють твою спину.
+I am glad to see you again, traveler. Your reflections and long journeys brought you back to my citadel after all...	Радий знову тебе бачити, мандрівнику. Роздуми й довгі мандри все ж привели тебе назад до моєї цитаделі...
+Tell me openly, have you changed your mind? Are you ready now to become my loyal assistant, accept the essence of a Familiar, and open the world's eyes?	Скажи відверто, ти передумав? Чи готовий тепер стати моїм вірним помічником, прийняти сутність фамільяра й відкрити світові очі?
+Yes, I have thought it over and I am ready to join.	Так, я все обміркував і готовий приєднатися.
+No, I still believe I must follow my own path.	Ні, я досі вважаю, що маю йти своїм шляхом.
+Who dares to disturb the eternal peace of my citadel and step onto these cursed lands?..	Хто сміє порушувати вічний спокій моєї цитаделі й ступати на ці прокляті землі?..
+A mortal? My Butler let you into the inner chambers... Speak, human, why have you traveled this bloody path through the mists of the afterlife?	Смертний? Мій Дворецький пустив тебе у внутрішні покої... Говори, людино, навіщо ти пройшов цей кривавий шлях крізь тумани потойбіччя?
+Human books paint you and your essence as absolute evil, but I refused to believe the blind dogmas of the Holy Order. It saddens me that humans, Lycans, and Familiars cannot coexist without this eternal enmity. I came to hear the truth from you.	Людські книжки малюють тебе й твою сутність абсолютним злом, але я не захотів вірити сліпим догмам Святого ордену. Мене засмучує, що люди, лікани й фамільяри не можуть співіснувати без цієї вічної ворожнечі. Я прийшов почути правду від тебе.
+I created the Familiars to be my loyal companions. But the weakness and foolishness of some of my servants led them to commit atrocities in the living world. Because of their stupidity, the Holy Order declared a holy war.	Я створив фамільярів, щоб вони були моїми вірними супутниками. Але слабкість і дурість деяких моїх слуг штовхнули їх на звірства у світі живих. Через їхню дурість Святий орден оголосив священну війну.
+I see the fire of justice in your eyes. Are you ready to become a Familiar?	Я бачу вогонь справедливості в твоїх очах. Чи готовий ти стати фамільяром?
+Yes, I agree to become your assistant and spread the truth.	Так, я згоден стати твоїм помічником і нести правду.
+No, I must refuse. My path lies elsewhere.	Ні, мушу відмовитися. Мій шлях лежить деінде.
+A magnificent and brave choice. From this day forth, you are part of my family, my voice in the living world. Take this token of our bond. Stand tall, and let your service begin.	Чудовий і хоробрий вибір. Відтепер ти частина моєї родини, мій голос у світі живих. Прийми цей знак нашого зв'язку. Тримайся гідно, і хай почнеться твоя служба.
+A pity... Your incredible mind could have changed history, but you choose to stay aside. Go in peace, traveler. I respect your honesty. But remember, my doors will not remain open forever.	Шкода... Твій неймовірний розум міг би змінити історію, але ти обираєш стояти осторонь. Іди з миром, мандрівнику. Я поважаю твою чесність. Але пам'ятай, мої двері не будуть відчинені вічно.
+[Sherlock]	[Шерлок]
+Woof, woof, woof!	Гав, гав, гав!
+What do you want? Why are you hanging around here? What are you looking for?	Чого тобі? Чого ти тут вештаєшся? Що шукаєш?
+Well, I've already found it.	Ну, я вже знайшов.
+Hmmmm, interesting little human, interesting... Woof-woof.	Гм-м-м, цікава людинка, цікава... Гав-гав.
+Leave me alone, can't you see I'm here for a reason?	Дай мені спокій, не бачиш, я тут не просто так?
+And what is that reason?	І чого ж?
+Looking for fools just like you!	Шукаю дурнів, таких як ти!
+Hey! People were right when they said Lycans are a bit underdeveloped...	Гей! Люди правду казали, що лікани трохи недорозвинені...
+You are underdeveloped yourself! If you want something, go to the pack leader in mjolnir_09.	Ти сам недорозвинений! Якщо щось треба, йди до ватажка зграї в mjolnir_09.
+His pack is there near the water, they will tell you everything... if they don't eat you first! Woof-woof-woof!	Його зграя там біля води, вони тобі все розкажуть... якщо раніше не з'їдять! Гав-гав-гав!
+Are you still here? I told you, your path leads to the water in mjolnir_09. Run along before I bite you myself! Woof!	Ти ще тут? Я ж казав, твій шлях веде до води в mjolnir_09. Біжи, поки я сам тебе не вкусив! Гав!
+[Leader Lucian]	[Ватажок Люціан]
+*Bows his head in deep respect, his voice sounding proud*	*Схиляє голову з глибокою повагою, його голос звучить гордо*
+Greetings, my General! Thank you for your good and faithful service to our pack.	Вітаю, мій генерале! Дякую за добру й вірну службу нашій зграї.
+I did not doubt you for a single moment when I entrusted you with this mission. Our forces are stronger than ever, all thanks to your courage!	Я ні на мить не сумнівався в тобі, коли доручав цю місію. Наші сили сильніші, ніж будь-коли, і все завдяки твоїй мужності!
+*Raises his head happily upon seeing you again*	*Радісно підводить голову, побачивши тебе знову*
+Oh, I am glad to see you again, traveler! Your steps are a welcome sound.	О, радий знову тебе бачити, мандрівнику! Твої кроки — бажаний звук.
+Tell me, have you changed your mind about joining our pack and becoming one of my Generals? My offer stands, and we await your strength and wisdom!	Скажи, ти не передумав приєднатися до нашої зграї й стати одним із моїх генералів? Моя пропозиція в силі, і ми чекаємо на твою силу й мудрість!
+*His powerful figure tenses as he sees you approaching*	*Його могутня постать напружується, коли він бачить, що ти наближаєшся*
+You have returned, traveler! I feel the breath of the wind that brought the scent of distant roads. Tell me, did you find my generals? What news from the corners of Midgard?	Ти повернувся, мандрівнику! Я відчуваю подих вітру, що приніс запах далеких доріг. Скажи, ти знайшов моїх генералів? Які новини з куточків Midgard?
+I have returned with news, Leader Lucian. I had to travel far and help your legions.	Я повернувся з новинами, ватажку Люціане. Мені довелося мандрувати далеко й допомагати твоїм легіонам.
+General Balto was trapped in a treacherous human labyrinth, but I managed to map out a safe route with markers for his pack, and they have already escaped to the surface.	Генерал Бальто опинився в пастці підступного людського лабіринту, але мені вдалося прокласти безпечний маршрут із мітками для його зграї, і вони вже вибралися на поверхню.
+General Bjorn in Ayothaya didn't even let me finish! As soon as he heard your name, he ordered the third legion to pack up. They gladly left the hot tropics and are already marching to your call.	Генерал Б'єрн в Ayothaya навіть не дав мені договорити! Щойно почув твоє ім'я, наказав третьому легіону збиратися. Вони радо покинули спекотні тропіки й уже йдуть на твій поклик.
+But... I also have sad news. One of your generals, stationed near the toy factory, is no longer among the living. He and his wife heroically perished in the snowy lands, holding back the fury of the monster Garm...	Але... є й сумна звістка. Одного з твоїх генералів, що стояв біля фабрики іграшок, більше немає серед живих. Він і його дружина героїчно загинули в сніжних краях, стримуючи лють монстра Garm...
+*His tail drops, and a heavy sigh full of pain escapes his chest*	*Його хвіст опускається, а з грудей виривається важке зітхання, сповнене болю*
+Oh, ancient spirits... A great warrior has fallen. My heart burns for my brother who gave his life for the safety of these lands. Did anyone of our blood remain there?	О, давні духи... Упав великий воїн. Моє серце горить за брата, що віддав життя за безпеку цих земель. Чи лишився там хтось нашої крові?
+Yes. His young son, Ragna, remains there with his brothers. Despite his youth, he declared himself the new leader and helps humans guard the factory. The pup deeply wants to serve you just like his father did, and is waiting for your word.	Так. Там лишився його юний син Рагна з братами. Попри молодість, він оголосив себе новим ватажком і допомагає людям охороняти фабрику. Щеня дуже хоче служити тобі, як і його батько, і чекає на твоє слово.
+*A spark of pride lights up in his eyes*	*У його очах спалахує іскра гордості*
+Ragna... The blood of a hero runs in his veins! I would gladly take the boy into service right now, but he is still too young for harsh campaigns. Let him grow stronger and guard the factory, his time will come.	Рагна... У його жилах тече кров героя! Я б охоче взяв хлопця на службу просто зараз, але він ще замолодий для суворих походів. Хай росте сильнішим і стереже фабрику, його час прийде.
+As for you, human... You have done the impossible. You reunited my scattered army.	А щодо тебе, людино... Ти зробив неможливе. Ти знову зібрав моє розпорошене військо.
+You showed such dedication and courage that I have rarely seen even among my own wolves. I want to reward you fully. I offer you an official place in our pack...	Ти виявив таку відданість і мужність, яку я рідко бачив навіть серед власних вовків. Я хочу щедро тебе винагородити. Пропоную тобі офіційне місце в нашій зграї...
+Become my right hand. I am ready to make you my new Great General of the Lycan Army! Do you accept my offer?	Стань моєю правою рукою. Я готовий зробити тебе новим Великим генералом армії ліканів! Приймаєш мою пропозицію?
+*Grrr... Rrrr... Woof!*	*Гр-р-р... Р-р-р... Гав!*
+Get lost, biped, before my fangs close around your throat!	Забирайся, двоногий, поки мої ікла не зімкнулися на твоєму горлі!
+Hey! Stop barking at me!	Гей! Годі на мене гавкати!
+What?! Have you lost your mind, mortal?! You stand before the leader of the ancient pack, not some street dog!	Що?! Ти з глузду з'їхав, смертний?! Ти стоїш перед ватажком давньої зграї, а не перед вуличним псом!
+Tell me why you are here, or you will regret the day you were born!	Кажи, навіщо ти тут, або пошкодуєш, що народився!
+Calm down, great wolf, I came in peace... *smiles gently*	Заспокойся, великий вовче, я прийшов з миром... *лагідно всміхається*
+I read the ancient manuscripts about the war between Lycans, Familiars, and the Holy Order. But I refused to believe the dogmas of humans. I love nature and animals, and I believe every creature has its purpose in Midgard.	Я читав давні рукописи про війну ліканів, фамільярів і Святого ордену. Але я не захотів вірити людським догмам. Я люблю природу й тварин і вірю, що кожна істота має своє призначення в Midgard.
+Listen to our truth then. We only protected our lands from Familiars. But then the Holy Order came. In their holy cruises, they burned our forests and slaughtered animals for food and sport. We had to become ruthless to survive.	Тоді слухай нашу правду. Ми лише захищали свої землі від фамільярів. Але потім прийшов Святий орден. У своїх святих походах вони палили наші ліси й убивали тварин заради їжі й розваги. Щоб вижити, нам довелося стати безжальними.
+I am truly sorry... You didn't deserve this fate.	Мені щиро шкода... Ви не заслуговували на таку долю.
+Your sympathy is rare, human. But dark times are coming. The Order and Familiars are gathering strength, and I cannot fight them alone. I need my five generals, my old friends who hid across Midgard.	Твоє співчуття рідкісне, людино. Але настають темні часи. Орден і фамільяри збирають сили, і сам я з ними не впораюся. Мені потрібні п'ятеро моїх генералів, мої старі друзі, що сховалися по всьому Midgard.
+Find them and tell them that the Pack Leader calls them back to service!	Знайди їх і скажи, що Ватажок зграї кличе їх назад на службу!
+Here is where they were last seen:	Ось де їх бачили востаннє:
+1st — befriended the bears in Payon forests.	1-й — заприятелював із ведмедями в лісах Payon.
+2nd — went to the sands of Morroc to form his own pack.	2-й — пішов у піски Morroc, щоб зібрати власну зграю.
+3rd — was spotted in the lands of eternal ice and storms.	3-го бачили в краях вічної криги й бур.
+4th — got stuck in a labyrinth, looking for an exit.	4-й — застряг у лабіринті й шукає вихід.
+5th — wanted warmth and peace, hated sand. Check the fields of Rachel or Ayothaya.	5-й — хотів тепла й спокою, ненавидів пісок. Перевір поля Rachel або Ayothaya.
+Bring them back to earn our ultimate respect!	Поверни їх, і заслужиш нашу найвищу повагу!
+Well, traveler? Did you find my generals?	Ну що, мандрівнику? Ти знайшов моїх генералів?
+Remember the locations: Payon bears, Morroc sands, icy storms, the labyrinth, and warm lands (Rachel or Ayothaya).	Пам'ятай місця: ведмеді Payon, піски Morroc, крижані бурі, лабіринт і теплі краї (Rachel або Ayothaya).
+Time is short. Find them all and return!	Часу обмаль. Знайди їх усіх і повертайся!
+*Places his massive paw on your shoulder*	*Кладе масивну лапу тобі на плече*
+From this day until the end of time — you are our brother in blood and arms! May your blade be sharp and your spirit unbreakable.	Від цього дня й до кінця часів — ти наш брат по крові й зброї! Хай твій клинок буде гострим, а дух незламним.
+Accept this token of our highest authority and respect. Wear it with pride, General!	Прийми цей знак нашої найвищої влади й поваги. Носи його з гордістю, генерале!
+[Lycan Quest]	[Завдання ліканів]
+You have received the Lycan General Token!	Ви отримали Lycan General Token!
+*His gaze turns sad, he slowly nods*	*Його погляд сумнішає, він повільно киває*
+Your words pierce my heart, traveler... I am truly sorry that such a grand warrior chooses a lonely path.	Твої слова ранять моє серце, мандрівнику... Мені щиро шкода, що такий славний воїн обирає самотній шлях.
+But know this: my offer will stand forever. Our doors remain open, and I truly hope that in time you will change your mind and return to us.	Але знай: моя пропозиція в силі назавжди. Наші двері відчинені, і я щиро сподіваюся, що з часом ти передумаєш і повернешся до нас.
+[Fenrir]	[Фенрір]
+*Rrrrr... Who are you?*	*Р-р-р-р... Хто ти?*
+Get lost, you smell of human fear. I have no business with mortals.	Забирайся, від тебе тхне людським страхом. Я не маю справ зі смертними.
+Thank you again, traveler, for warning us about the upcoming onslaught of the Familiars and the Order!	Ще раз дякую, мандрівнику, що попередив нас про прийдешній натиск фамільярів і ордену!
+My wolf squads are fed, full of strength, and ready to march out to protect our Leader Lucian. We are heading out!	Мої вовчі загони ситі, сповнені сил і готові вирушити на захист ватажка Люціана. Ми виступаємо!
+Greetings, mighty general! I come from the leader of your people, Lucian.	Вітаю, могутній генерале! Я прийшов від провідника твого народу, Люціана.
+The situation is dire... The Holy Order and the Familiars of Lord Dracula are gathering their armies. A full-scale war against Lycans is brewing! Leader Lucian calls you and your pack back to service.	Становище скрутне... Святий орден і фамільяри лорда Дракули збирають армії. Насувається повномасштабна війна проти ліканів! Ватажок Люціан кличе тебе й твою зграю назад на службу.
+*Pure horror flashes in his eyes, his fur stands on end*	*В його очах спалахує щирий жах, шерсть стає дибки*
+What are you saying?! I suspected that darkness was closing in on us again, but I never expected it to happen so fast!	Що ти кажеш?! Я підозрював, що темрява знову насувається на нас, але не чекав, що так швидко!
+My pack is ready to fight for Leader Lucian, but the journey is long and exhausting. My wolves are starving.	Моя зграя готова битися за ватажка Люціана, але шлях довгий і виснажливий. Мої вовки голодують.
+I need you to bring **500 pieces of Meat** to feed my loyal warriors. Bring them in any batches you can carry, and I will keep count.	Принеси **500 шматків Meat**, щоб нагодувати моїх вірних воїнів. Неси будь-якими партіями, скільки здужаєш, а я рахуватиму.
+You're back. We still need meat for the pack.	Ти повернувся. Зграї ще потрібне м'ясо.
+You don't have any meat with you! Hurry up, the wolves are hungry.	У тебе немає з собою м'яса! Поспішай, вовки голодні.
+Incredible! My army is fully fed, filled with rage, and ready to march!	Неймовірно! Моє військо сите, сповнене люті й готове до походу!
+Thank you for your invaluable help, human. You have proven worthy of our respect. We are moving out immediately at Lucian's call!	Дякую за неоціненну допомогу, людино. Ти довів, що гідний нашої поваги. Ми негайно виступаємо на поклик Люціана!
+[Romulus]	[Ромул]
+*Rrrrr... Grrr...*	*Р-р-р-р... Гр-р-р...*
+Get lost, bipedal worm! The sands of Morroc will become your grave if you don't vanish from my sight!	Забирайся, двоногий хробаку! Піски Morroc стануть твоєю могилою, якщо не зникнеш з моїх очей!
+My pack is leaving any minute now! We will cross any storm to reach Lucian.	Моя зграя вирушає будь-якої хвилини! Ми перетнемо будь-яку бурю, щоб дістатися Люціана.
+Don't waste time, traveler, look for the rest of our brothers!	Не гай часу, мандрівнику, шукай решту наших братів!
+Has the sun burned your brains, human?! Get out of my lands before I skin you alive!	Сонце мізки спалило, людино?! Забирайся з моїх земель, поки я не здер з тебе шкуру живцем!
+*Bares his massive fangs*	*Вишкірює величезні ікла*
+Are you deaf?! I said vanish! I don't care what you want. One more step, and you're lunch for my wolves!	Ти глухий?! Я сказав, зникни! Мені байдуже, чого ти хочеш. Ще крок — і ти обід для моїх вовків!
+My patience is about to snap! Last warning, mortal: speak your mind, or these will be your final words!	Моє терпіння ось-ось урветься! Останнє попередження, смертний: кажи, що маєш, або це будуть твої останні слова!
+I am deeply sorry, mighty Romulus... Please, listen to me. I bring a message from the leader of your people, Lucian!	Мені щиро шкода, могутній Ромуле... Будь ласка, вислухай мене. Я приніс послання від провідника твого народу, Люціана!
+*The growling stops instantly, his gaze becomes sharp*	*Гарчання миттю стихає, погляд стає гострим*
+From Lucian?! What happened? Speak now!	Від Люціана?! Що сталося? Кажи негайно!
+The Holy Order and the Familiars are gathering their forces for a full-scale war to destroy the Lycans. Leader Lucian calls all ancient generals back to service to stand together!	Святий орден і фамільяри збирають сили для повномасштабної війни, щоб знищити ліканів. Ватажок Люціан кличе всіх давніх генералів назад на службу, щоб стати пліч-о-пліч!
+Curse them... Thank you for the warning, traveler. Lucian calls, and my desert pack will answer!	Прокляття на них... Дякую за попередження, мандрівнику. Люціан кличе, і моя пустельна зграя відгукнеться!
+But my wolves are exhausted by the heat. To cross these burning sands, bring me **10 bottles of Holy Water**. It will protect us from the desert madness.	Але мої вовки знесилені спекою. Щоб перетнути ці палючі піски, принеси мені **10 пляшок Holy Water**. Вона захистить нас від пустельного божевілля.
+Hurry, I will be waiting.	Поспішай, я чекатиму.
+You're back. Did you bring **10 bottles of Holy Water**?	Ти повернувся. Приніс **10 пляшок Holy Water**?
+Excellent! This water is a true blessing. The heat has no power over us anymore.	Чудово! Ця вода — справжнє благословення. Спека більше не має над нами влади.
+Thank you, human. My pack is leaving any minute now to protect Leader Lucian. May the ancient spirits guard your path!	Дякую, людино. Моя зграя будь-якої хвилини вирушає захищати ватажка Люціана. Хай давні духи бережуть твій шлях!
+[Balto]	[Бальто]
+*Grrr... Mortal...*	*Гр-р-р... Смертний...*
+Do not come close. The walls of this labyrinth crush my mind, and I cannot control my rage.	Не підходь близько. Стіни цього лабіринту тиснуть на мій розум, і я не можу стримати люті.
+My pack has already caught the scent of your markers and is moving to the exit. Thank you, traveler!	Моя зграя вже вловила запах твоїх міток і рухається до виходу. Дякую, мандрівнику!
+General Balto! I have successfully mapped out a safe route and left scent markers all the way to the labyrinth exit.	Генерале Бальто! Я успішно проклав безпечний маршрут і залишив запахові мітки аж до виходу з лабіринту.
+*His eyes light up with joy, he lets out a loud wolf howl*	*Його очі спалахують радістю, він гучно виє по-вовчому*
+Incredible! My wolves on the lower level have already caught the scent! Now we know the way.	Неймовірно! Мої вовки на нижньому рівні вже вловили запах! Тепер ми знаємо шлях.
+You have done a great deed, human. I am gathering our forces immediately to join Lucian. Farewell, and thank you!	Ти зробив велику справу, людино. Я негайно збираю наші сили, щоб приєднатися до Люціана. Прощавай і дякую!
+You haven't finished yet. I need a clear route to the surface exit.	Ти ще не закінчив. Мені потрібен чіткий маршрут до виходу на поверхню.
+Leave my special scent markers on the walls in the correct order so my pack stuck below can find their way!	Залиш мої особливі запахові мітки на стінах у правильному порядку, щоб моя зграя, що застрягла внизу, знайшла дорогу!
+*Bares his fangs, but stops as he notices your calm step*	*Вишкірює ікла, але зупиняється, помітивши твій спокійний крок*
+Stop, mortal. Why aren't you running away in panic? Who are you?	Стій, смертний. Чому ти не тікаєш у паніці? Хто ти?
+I come in peace from the leader of your people, Lucian!	Я прийшов з миром від провідника твого народу, Люціана!
+From Lucian?! My Leader calls for me?! Oh ancient spirits, I would have returned long ago! My army is waiting on the level below...	Від Люціана?! Мій ватажок кличе мене?! О давні духи, я б давно повернувся! Моє військо чекає на рівні нижче...
+But this cursed labyrinth... I've been wandering in circles for weeks and cannot find the way out!	Але цей проклятий лабіринт... Я тижнями ходжу колами й не можу знайти виходу!
+Do not worry, great wolf. I know this place and I can help you escape.	Не хвилюйся, великий вовче. Я знаю це місце й можу допомогти тобі вибратися.
+If you do this, the pack will never forget it! Go ahead towards the exit.	Якщо зробиш це, зграя ніколи цього не забуде! Іди вперед до виходу.
+Map out the trail and mark the key points through the corridors all the way to the outside world, then return to me!	Проклади слід і познач ключові точки в коридорах аж до зовнішнього світу, а потім повертайся до мене!
+[Placing Marker]	[Встановлення мітки]
+Marker 1 has been successfully activated!	Мітку 1 успішно активовано!
+Look for the next marker.	Шукай наступну мітку.
+Marker 2 has been successfully activated!	Мітку 2 успішно активовано!
+Marker 3 has been successfully activated!	Мітку 3 успішно активовано!
+Look for the last marker.	Шукай останню мітку.
+Excellent! All 4 markers have been placed in the correct order.	Чудово! Усі 4 мітки встановлено в правильному порядку.
+The route is mapped, return to General Balto.	Маршрут прокладено, повертайся до генерала Бальто.
+[Little Ragna]	[Малий Рагна]
+*Yaps, trying to look fierce*	*Тявкає, намагаючись здаватися грізним*
+Go away, stranger! I don't know you! Don't even think about coming near our factory, I know how to bite!	Іди геть, чужинцю! Я тебе не знаю! Навіть не думай підходити до нашої фабрики, я вмію кусатися!
+*Looks at you with big, hopeful eyes, wagging his tail*	*Дивиться на тебе великими сповненими надії очима, виляючи хвостом*
+Oh, it's you again! Well, have you seen the Great Leader Lucian yet? Did you tell him about us?	О, знову ти! Ну що, ти вже бачив Великого ватажка Люціана? Розповів йому про нас?
+Will he... will he accept me and my brothers into his service? We train every day, honestly!	Чи він... чи прийме він мене й моїх братів на службу? Ми тренуємося щодня, чесно!
+All in good time, little one. First, I must finish all my tasks and return to Lucian with a full report. Wait here and keep guarding the factory.	Усьому свій час, малий. Спершу я маю завершити всі завдання й повернутися до Люціана з повним звітом. Чекай тут і далі стережи фабрику.
+*A small wolf pup sits near the entrance, wrapped in a leather military cloak that is way too big for him*	*Біля входу сидить маленьке вовченя, закутане в шкіряний військовий плащ, що йому завеликий*
+Who are you, traveler? Why have you come here to these snowy lands?	Хто ти, мандрівнику? Навіщо прийшов у ці сніжні краї?
+Hello, little one. I come on behalf of Great Leader Lucian. I am looking for the local Lycan Army General. Where can I find your father?	Привіт, малий. Я прийшов від імені Великого ватажка Люціана. Шукаю місцевого генерала армії ліканів. Де мені знайти твого батька?
+*The pup's ears immediately drop, and tears well up in his eyes*	*Вушка вовченяти одразу опускаються, а в очах набігають сльози*
+Father?.. He... he is no longer with us. Neither is mother. It happened a long time ago...	Тато?.. Він... його більше немає з нами. І мами теж. Це сталося давно...
+Now I am in charge here! I am the leader of our small pack. Even though I am still little, I keep everyone in line! Even the local humans like us...	Тепер тут головний я! Я ватажок нашої маленької зграї. Хоч я ще малий, у мене всі слухаються! Навіть місцеві люди нас люблять...
+We behave well, we don't trouble anyone without reason, and we help them guard the entrance to this Toy Factory from evil monsters.	Ми поводимося добре, нікого не чіпаємо без причини й допомагаємо їм охороняти вхід до цієї фабрики іграшок від злих монстрів.
+*Kneels down on one knee next to him*	*Стає поруч із ним на одне коліно*
+Oh, ancient spirits... I am so sorry, little one. What exactly happened to them? Where are they?	О, давні духи... Мені так шкода, малий. Що саме з ними сталося? Де вони?
+*Starts sniffing, wiping away tears with the wide sleeve of his cloak*	*Починає шморгати носом, витираючи сльози широким рукавом плаща*
+It happened during that terrible winter... My dad was a glorious General in Lucian's army. He was so strong, his hide was tougher than steel!	Це сталося тієї страшної зими... Мій тато був славним генералом в армії Люціана. Він був такий сильний, його шкура була міцніша за сталь!
+One day, a terrifying monster rose from the deep ice caves — the ferocious Garm... He led hundreds of vicious beasts to destroy everything in these lands.	Одного дня з глибоких крижаних печер піднявся жахливий монстр — лютий Garm... Він привів сотні злісних звірів, щоб знищити все в цих краях.
+Dad gathered our entire guard and went into the grand battle, right into the heart of the blizzard. Mom begged him to stay, but he said that duty to Lucian and the pack comes before everything.	Тато зібрав усю нашу варту й пішов у велику битву, просто в серце хуртовини. Мама благала його лишитися, але він сказав, що обов'язок перед Люціаном і зграєю понад усе.
+The battle lasted for three days and three nights... The wind howled so loudly, it felt like the world itself was crying. On the third day, mom couldn't take it anymore. She grabbed her blades and rushed into the storm to help him, because she felt his heart was freezing...	Битва тривала три дні й три ночі... Вітер вив так гучно, ніби плакав сам світ. На третій день мама не витримала. Вона схопила клинки й кинулася в бурю йому на допомогу, бо відчула, що його серце замерзає...
+They... they both died there. The old wolves told me later that dad covered mom with his own body when Garm dealt the final, fatal blow with his icy breath. They froze together, holding each other's paws...	Вони... вони обоє там загинули. Старі вовки потім розповіли мені, що тато закрив маму власним тілом, коли Garm завдав останнього смертельного удару крижаним подихом. Вони замерзли разом, тримаючись за лапи...
+*The pup cries softly, but suddenly clenches his small fists and raises his head*	*Вовченя тихо плаче, але раптом стискає маленькі кулачки й підводить голову*
+But it's okay! I am not crying! Lycans don't cry! Me and my brothers — we are strong! We will grow up, build a great army, and one day we will definitely take revenge on Garm for mom and dad!	Але нічого! Я не плачу! Лікани не плачуть! Я й мої брати — ми сильні! Ми виростемо, зберемо велике військо й одного дня неодмінно помстимося Garm за маму й тата!
+We are ready to go and help Lucian right now! We will serve him faithfully, just like our father did. Just... just call for us!	Ми готові піти й допомогти Люціанові просто зараз! Ми служитимемо йому вірно, як і наш батько. Просто... просто поклич нас!
+*Touches the pup's shoulder*	*Торкається плеча вовченяти*
+You are very brave, Ragna. Your father would be proud of you. I will definitely return to Leader Lucian and tell him the whole story of your family.	Ти дуже хоробрий, Рагно. Батько пишався б тобою. Я неодмінно повернуся до ватажка Люціана й розповім йому всю історію твоєї родини.
+If he allows it, I will personally come back here and take you and your brothers into official service. Wait for me.	Якщо він дозволить, я особисто повернуся сюди й візьму тебе з братами на офіційну службу. Чекай на мене.
+*Quickly wipes his tears and yaps happily*	*Швидко витирає сльози й радісно тявкає*
+Thank you, kind traveler! I will wait! We will all be waiting!	Дякую, добрий мандрівнику! Я чекатиму! Ми всі чекатимемо!
+[General Bjorn]	[Генерал Б'єрн]
+*Basks in the sun, lazily opening one eye*	*Гріється на сонці, ліниво розплющуючи одне око*
+Go your way, mortal. Not only is the heat unbearable, but you are also wandering under my feet.	Іди своєю дорогою, смертний. Мало того, що спека нестерпна, так ти ще й під ногами плутаєшся.
+*The massive wolf abruptly stands up, his battle-hardened armor clanking loudly*	*Величезний вовк різко підводиться, його бувалі в боях обладунки гучно брязкають*
+Stranger! Don't even start that speech. Hold your tongue, I know perfectly well who sent you and what you are looking for in these tropics!	Чужинцю! Навіть не починай цієї промови. Притримай язика, я чудово знаю, хто тебе прислав і що ти шукаєш у цих тропіках!
+My army is already prepared for the march. We are sick and tired of warming our old bones under this cursed sun! It's time to remember the taste of real battle and show everyone who the true master of Midgard's forests is!	Моє військо вже готове до походу. Нам до смерті набридло гріти старі кістки під цим проклятим сонцем! Час згадати смак справжньої битви й показати всім, хто справжній господар лісів Midgard!
+Lucian calls — and we answer. Now step aside, do not block our path!	Люціан кличе — і ми відповідаємо. А тепер відійди, не заступай нам дороги!
+But this is my path, General! I am here to help you. I want to prove to humans that Lycans are not just wild beasts or monsters, but a proud nation to be reckoned with!	Але це мій шлях, генерале! Я тут, щоб допомогти тобі. Я хочу довести людям, що лікани — не просто дикі звірі чи монстри, а гордий народ, з яким треба рахуватися!
+*Stares deeply into your eyes, then lets out an appreciative, booming laugh*	*Пильно дивиться тобі в очі, а тоді гучно й схвально регоче*
+Ha-ha-ha! What insolence! You know, human... I am impressed by your words and your courage. Not every mortal would dare to say that straight to my face.	Ха-ха-ха! Яке зухвальство! Знаєш, людино... мене вразили твої слова й твоя мужність. Не кожен смертний наважиться сказати таке мені просто в очі.
+Well then, if you ever need help — my strong paw and sharp fangs are always at your service. Our pack is moving out immediately! Return to Lucian and tell him that the third legion is already on its way.	Що ж, якщо колись знадобиться допомога — моя сильна лапа й гострі ікла завжди до твоїх послуг. Наша зграя негайно виступає! Повертайся до Люціана й скажи йому, що третій легіон уже в дорозі.
+Greetings, warrior! Thank you for your faithful service to our Holy Order. The Light is proud of people like you.	Вітаю, воїне! Дякую за вірну службу нашому Святому ордену. Світло пишається такими, як ти.
+Ah, you again? You still haven't visited our head recruiter?!	А, знову ти? Ти досі не відвідав нашого головного вербувальника?!
+Hurry up, kid, while the recruitment lasts. Every minute counts!	Поспішай, малий, поки триває набір. Кожна хвилина на рахунку!
+In case you forgot: our head recruiter is located in Prontera, inside the building right next to the training dummies. Move it!	Якщо забув: наш головний вербувальник у Prontera, у будівлі поруч із тренувальними манекенами. Ворушися!
+Go away and do not disturb me! I am busy with important matters of the Order, and you have no business here yet.	Іди геть і не заважай мені! Я зайнятий важливими справами ордену, а тобі тут поки нема чого робити.
+Listen carefully. An ancient evil has awakened in the darkest corners of Midgard, and the darkness is rising once again.	Слухай уважно. У найтемніших куточках Midgard прокинулося давнє зло, і темрява знову здіймається.
+I am gathering brave recruits for our Holy Order to fight back against this defilement. We need loyal swords and pure hearts.	Я збираю хоробрих новобранців до нашого Святого ордену, щоб дати відсіч цій скверні. Нам потрібні вірні мечі й чисті серця.
+You look like someone ready to stand in defense of the light. Are you ready to join us and face the trial?	Ти схожий на того, хто готовий стати на захист світла. Чи готовий ти приєднатися до нас і пройти випробування?
+Yes, I am ready!	Так, я готовий!
+No, it's too dangerous.	Ні, це надто небезпечно.
+A pity. Come back if true courage awakens within you.	Шкода. Повертайся, якщо в тобі прокинеться справжня мужність.
+Excellent choice! We will need your strength. I am sending you to our head recruiter.	Чудовий вибір! Нам знадобиться твоя сила. Я посилаю тебе до нашого головного вербувальника.
+He will conduct the initial selection and test your skills. Find him and tell him I sent you.	Він проведе первинний відбір і перевірить твої навички. Знайди його й скажи, що тебе прислав я.
+He is waiting for you in Prontera. Look for the big building right next to the training dummies. Don't waste time!	Він чекає на тебе в Prontera. Шукай велику будівлю поруч із тренувальними манекенами. Не гай часу!
+(. The guard instantly straightens up and salutes you by placing his hand over his heart .)	(. Вартовий миттю виструнчується й салютує тобі, приклавши руку до серця .)
+Glad to see you in good health, Brother! The Light shines brightly over our stronghold today as such warriors return home.	Радий бачити тебе в доброму здоров'ї, брате! Світло сьогодні яскраво сяє над нашою твердинею, коли такі воїни повертаються додому.
+Step inside, your weapon and bravery are the pride of our Order. The gates are always open for you.	Заходь, твоя зброя й відвага — гордість нашого ордену. Ворота для тебе завжди відчинені.
+(. The guard respectfully opens the heavy oak doors for you .)	(. Вартовий шанобливо відчиняє перед тобою важкі дубові двері .)
+Greetings, welcome to the stronghold of the Holy Order! The Captain warned us about your arrival.	Вітаю, ласкаво просимо до твердині Святого ордену! Капітан попередив нас про твій прихід.
+Step inside, the head recruiter is waiting for you.	Заходь, головний вербувальник чекає на тебе.
+(. The guard opens the heavy doors and lets you inside .)	(. Вартовий відчиняє важкі двері й пропускає тебе всередину .)
+This is private property. Access beyond this point is restricted for regular civilians. Move along.	Це приватна власність. Звичайним цивільним далі вхід заборонено. Іди далі.
+[Noel]	[Ноель]
+Greetings. I handle the archives of the New Order. It seems you are not ready to hear the ancient chronicles yet. Speak to the Recruiter first.	Вітаю. Я веду архіви Нового ордену. Схоже, ти ще не готовий слухати давні хроніки. Спершу поговори з вербувальником.
+[Historian Noel]	[Історик Ноель]
+I have already told you everything about the Great Battle, my friend. May this knowledge guide you in your hunt.	Я вже розповів тобі все про Велику битву, друже. Хай ці знання ведуть тебе на полюванні.
+Listen carefully, son. The Great War raged as a matter of life and death. When Lord Dracula and Chieftain Lucian made their cursed alliance, Midgard trembled.	Слухай уважно, сину. Велика війна точилася не на життя, а на смерть. Коли лорд Дракула й вождь Люціан уклали свій проклятий союз, Midgard затремтів.
+Dracula's familiars acted insidiously: they clouded the minds of kings, sowed treason in the rear, and poisoned wells. They were an invisible front that drained humanity from within.	Фамільяри Дракули діяли підступно: затьмарювали розум королів, сіяли зраду в тилу й труїли криниці. Вони були невидимим фронтом, що висмоктував людство зсередини.
+And then came the Lycans. Lucian's army moved like a living avalanche of fangs and fur. They knew no mercy, fear, or fatigue. They tore Prontera's best squads to pieces.	А потім прийшли лікани. Армія Люціана рухалася, мов жива лавина іклів і хутра. Вони не знали ні жалю, ні страху, ні втоми. Вони рвали на шматки найкращі загони Prontera.
+In the decisive battle on the Fields of Geffen, the Order was caught in a vice. Werewolves attacked from the forests, while vampire broods struck from the skies and shadows. The Light was fading.	У вирішальній битві на полях Geffen орден потрапив у лещата. Перевертні атакували з лісів, а вампірські виводки били з неба й тіней. Світло згасало.
+Then Brynhild did the impossible. She gathered the last hundred knights, broke through the wall of monsters, and plunged the Sword of Dawn into the heart of the dark altar. An explosion of pure holy energy blinded the vampires and made the lycans howl in agony.	Тоді Брюнгільда зробила неможливе. Вона зібрала останню сотню лицарів, прорвала стіну монстрів і встромила Меч Світанку в серце темного вівтаря. Вибух чистої святої енергії засліпив вампірів, а ліканів змусив вити від болю.
+This sacrifice allowed the knights to drive the enemy back. But remember: their bodies were never found. They are still out there, waiting in the deep shadows of Midgard...	Ця жертва дала лицарям змогу відкинути ворога. Але пам'ятай: їхніх тіл так і не знайшли. Вони досі десь там, чекають у глибоких тінях Midgard...
+Now you know the full depth of our tragedy. Go back to the Recruiter, you are ready.	Тепер ти знаєш усю глибину нашої трагедії. Повертайся до вербувальника, ти готовий.
+[Recruiter Conrad]	[Вербувальник Конрад]
+Greetings, brother! The Light is proud of you. Prepare for the battles to come.	Вітаю, брате! Світло пишається тобою. Готуйся до прийдешніх битв.
+[Conrad]	[Конрад]
+Hello. Our order only accepts those who have proven their dedication and know what they are fighting for. Go away.	Привіт. Наш орден приймає лише тих, хто довів свою відданість і знає, за що бореться. Іди геть.
+Oh, you're the one the Captain told me about! Hm-m-m... Alright, you look tough enough.	О, то це про тебе казав Капітан! Гм-м-м... Гаразд, на вигляд ти досить міцний.
+Before we begin, you must sign this official Agreement of Non-Disclosure and Loyalty to the Holy Order. Put your signature right here.	Перш ніж почнемо, ти маєш підписати офіційну Угоду про нерозголошення й вірність Святому ордену. Постав підпис ось тут.
+(. You take the quill and sign the ancient document .)	(. Ти береш перо й підписуєш давній документ .)
+Excellent. But bravery alone is not enough. You must clearly understand what we are up against. Next to me stands our Historian Noel.	Чудово. Але самої відваги замало. Ти маєш чітко розуміти, з чим ми маємо справу. Поруч зі мною стоїть наш історик Ноель.
+Go and listen to the full, detailed history of our war against the lycans and familiars from him. Without this, I won't give you weapons.	Іди й вислухай від нього повну, докладну історію нашої війни з ліканами й фамільярами. Без цього я не дам тобі зброї.
+I told you: speak to Noel first and learn the details of the battle against lycans and familiars!	Я ж казав: спершу поговори з Ноелем і дізнайся подробиці битви з ліканами й фамільярами!
+I see Noel has brought you up to speed. Now you understand the threat looming over the world. It is time to test your blades in action.	Бачу, Ноель увів тебе в курс справ. Тепер ти розумієш загрозу, що нависла над світом. Час випробувати твої клинки в ділі.
+To prove you are capable of exterminating the werewolf breed and necromantic broods, your order is:	Щоб довести, що ти здатен винищувати поріддя перевертнів і некромантські виводки, ось мій наказ:
+Bring me **1500 Wolf Claws** and **1500 Bones**.	Принеси мені **1500 Wolf Claw** і **1500 Bone**.
+You can bring them in batches if they don't fit into your backpack.	Можеш носити партіями, якщо все не влазить у рюкзак.
+Excellent, I am moving this batch of trophies to our warehouse. Here is your current progress:	Чудово, переношу цю партію трофеїв на наш склад. Ось твій поточний прогрес:
+Your gathering is not finished yet! Continue cleansing Midgard.	Твій збір ще не завершено! Продовжуй очищати Midgard.
+Incredible! You have brought all the necessary trophies. Our warehouses are filled with proofs of your exploits, and the Order is proud of you.	Неймовірно! Ти приніс усі потрібні трофеї. Наші склади сповнені доказів твоїх подвигів, і орден пишається тобою.
+But one final, spiritual step remains. You must seal your initiation with the oath of our faith.	Але лишився останній, духовний крок. Ти маєш скріпити своє посвячення присягою нашої віри.
+In different corners of Midgard stand 5 of our secret chaplains and elders. You must find them all and swear the Oath of Loyalty to each.	У різних куточках Midgard стоять 5 наших таємних капеланів і старійшин. Ти маєш знайти їх усіх і принести кожному Присягу вірності.
+Look for them in cities and settlements. Return to me only when you have gathered all 5 oath confirmations.	Шукай їх у містах і поселеннях. Повертайся до мене, лише коли збереш усі 5 підтверджень присяги.
+You haven't visited all 5 elders yet. Your soul is not yet fully bound to the Order. Continue searching for them in Midgard.	Ти ще не відвідав усіх 5 старійшин. Твоя душа ще не повністю пов'язана з орденом. Продовжуй шукати їх у Midgard.
+Hear ye all! The testimony is brought, the oaths are sealed in heaven and on earth! From this moment on, you are not just a recruit...	Слухайте всі! Свідчення принесено, присяги скріплено на небі й на землі! Відтепер ти не просто новобранець...
+You are a full Brother of our Holy Order of Lightkeepers! Your name is written in golden letters in the chronicle of victors.	Ти — повноправний Брат нашого Святого ордену Хранителів Світла! Твоє ім'я вписано золотими літерами в хроніку переможців.
+Accept this token of our highest trust and battle glory. The Light shall overcome the Darkness!	Прийми цей знак нашої найвищої довіри й бойової слави. Світло здолає Темряву!
+The sky is gathering clouds, son. Pray that the Light does not fade. Go away.	На небі збираються хмари, сину. Молися, щоб Світло не згасло. Іди.
+[Chaplain Lucius]	[Капелан Луцій]
+You have already taken the Oath of Honor by the white walls of the capital. Your spirit is strong.	Ти вже склав Присягу честі біля білих стін столиці. Твій дух міцний.
+Greetings, recruit. Conrad sent me your file. You have spilled much monster blood, but are you ready to bind your soul to the walls of Prontera?	Вітаю, новобранцю. Конрад надіслав мені твою справу. Ти пролив багато крові монстрів, але чи готовий прив'язати свою душу до стін Prontera?
+Place your hand upon this golden cross and repeat after me:	Поклади руку на цей золотий хрест і повторюй за мною:
+'I swear by my honor and blade that no werewolf or vampire shall cross the threshold of a human home while my heart beats! I am the shield of Prontera!'	«Присягаюся честю й клинком, що жоден перевертень чи вампір не переступить порогу людської оселі, поки б'ється моє серце! Я — щит Prontera!»
+(. Chaplain Lucius blesses your weapon and marks your name in the scroll .)	(. Капелан Луцій благословляє твою зброю й вписує твоє ім'я в сувій .)
+[Alva]	[Альва]
+The magic currents of the tower are unstable due to the darkness in the east. Leave this place.	Магічні потоки вежі нестабільні через темряву на сході. Покинь це місце.
+[Magister Alva]	[Магістр Альва]
+The Oath of Mind is sealed within the magic circles of the Tower. Go in peace.	Присягу розуму скріплено в магічних колах Вежі. Іди з миром.
+I sense your aura... You have come a long way. Vampire familiars love to play with knights' minds, turning them into slaves. Your will must be like steel.	Я відчуваю твою ауру... Ти пройшов довгий шлях. Вампіри-фамільяри люблять гратися з розумом лицарів, перетворюючи їх на рабів. Твоя воля має бути мов сталь.
+Look directly into this burning magical flame and speak:	Подивися просто в це палаюче магічне полум'я й промов:
+'I swear to keep my mind pure and my will unbroken! No charms of night creatures shall cloud my sight! My Light shall burn through their illusions!'	«Присягаюся зберігати розум чистим, а волю незламною! Жодні чари нічних створінь не затьмарять мого зору! Моє Світло пропалить їхні ілюзії!»
+(. Alva's eyes flash with pure purple light for a moment, sealing the oath .)	(. Очі Альви на мить спалахують чистим фіолетовим світлом, скріплюючи присягу .)
+[Elders Thorvald]	[Старійшина Торвальд]
+The clock is ticking, counting down the last days of a peaceful Midgard... What do you need, traveler?	Годинник цокає, відлічуючи останні дні мирного Midgard... Що тобі треба, мандрівнику?
+Your Oath of Time is already recorded. The Clock Tower remembers your words.	Твою Присягу часу вже записано. Годинникова вежа пам'ятає твої слова.
+Ah, a new brother of the Order! Time flows fast, and darkness is hot on our heels. Here, near the great northern castles, we hold the defense against cold winds carrying the scent of Lucian's wolf pack.	А, новий брат ордену! Час пливе швидко, а темрява наступає на п'яти. Тут, біля великих північних замків, ми тримаємо оборону від холодних вітрів, що несуть запах вовчої зграї Люціана.
+Turn your face toward the Great Clock and speak the oath:	Повернися обличчям до Великого годинника й промов присягу:
+'As long as the cogs of time turn, and while the sun rises over Aldebaran, I swear to hunt lycans wherever night finds me! My time belongs to the Order!'	«Поки обертаються шестерні часу й поки сонце сходить над Aldebaran, присягаюся полювати на ліканів, де б не застала мене ніч! Мій час належить ордену!»
+(. Old Thorvald strikes his staff against the ground, confirming the oath .)	(. Старий Торвальд ударяє посохом об землю, підтверджуючи присягу .)
+[Gideon]	[Гедеон]
+The sky city of Yuno keeps the secrets of millennia. Mortals without a purpose have nothing to do here.	Небесне місто Yuno береже таємниці тисячоліть. Смертним без мети тут нема чого робити.
+[Archivist Gideon]	[Архіваріус Гедеон]
+The Oath of Wisdom is recorded in the celestial chronicles. Fly, son.	Присягу мудрості записано в небесних хроніках. Лети, сину.
+Eugene sent me a message via carrier bird. You dug up Brynhild's chronicles in our library. Knowledge is a great power, but power without an oath is chaos.	Євген надіслав мені звістку поштовим птахом. Ти відкопав хроніки Брюнгільди в нашій бібліотеці. Знання — велика сила, але сила без присяги — це хаос.
+Raise your eyes to the sky, where Yuno floats, and speak:	Здійми очі до неба, де пливе Yuno, і промов:
+'I swear to preserve the ancient wisdom of the Order and to punish those who break the balance of the world! Celestial Light is my witness, I shall burn out the roots of evil!'	«Присягаюся берегти давню мудрість ордену й карати тих, хто порушує рівновагу світу! Небесне Світло мені свідок, я випалю коріння зла!»
+(. Gideon places a magical seal of light onto your agreement .)	(. Гедеон накладає на твою угоду магічну печатку світла .)
+[Morte]	[Морте]
+It smells of death and decay here. You'd better return to Prontera, living soul.	Тут пахне смертю й тлінням. Краще повертайся до Prontera, жива душе.
+[Inquisitor Morte]	[Інквізитор Морте]
+You have taken the hardest oath among the bones and ashes of Glastheim. Your soul is now hardened.	Ти склав найважчу присягу серед кісток і попелу Glastheim. Твоя душа тепер загартована.
+He-he-he... You came to the very heart of the curse to find me? Brave. Glastheim has seen grandeur and fall. It was here that Dracula's vampire lords gathered their undead armies. To take an oath here means to look into the eyes of death itself.	Хе-хе-хе... Ти прийшов у саме серце прокляття, щоб знайти мене? Сміливо. Glastheim бачив і велич, і падіння. Саме тут вампірські лорди Дракули збирали свої армії нежиті. Скласти присягу тут — означає зазирнути в очі самій смерті.
+Plunge your sword into this desecrated ground and speak:	Встроми меч у цю осквернену землю й промов:
+'Even in the valley of the shadow of death, among bones and accursed ash, I swear to know no fear! My heart is a torch, my fury is holy water! I shall tear the darkness to pieces!'	«Навіть у долині смертної тіні, серед кісток і проклятого попелу, присягаюся не знати страху! Моє серце — смолоскип, моя лють — свята вода! Я розірву темряву на шматки!»
+(. Grim Morte drops a bead of holy water onto your blade, which hisses, cleansing it of defilement .)	(. Похмурий Морте крапає краплю святої води на твій клинок, і та сичить, очищаючи його від скверни .)
+[Old dreamer]	[Старий мрійник]
+You haven't learned the full story yet. Come back when you've unraveled the mystery of these wings.	Ти ще не дізнався всієї історії. Повертайся, коли розгадаєш таємницю цих крил.
+Have you ever seen wings that flutter in the wind even when there's no breeze?	Ти колись бачив крила, що тріпочуть на вітрі навіть тоді, коли вітру немає?
+Long ago I knew a story about Angelic Wings that had a soul. But it was so long ago... I've forgotten almost everything.	Колись я знав історію про Angelic Wings, що мали душу. Але це було так давно... Я забув майже все.
+Find the Old Storyteller in Aldebaran. He knows every legend in this kingdom. Perhaps he remembers what I've lost in my memory.	Знайди Старого оповідача в Aldebaran. Він знає кожну легенду цього королівства. Може, він пам'ятає те, що втратила моя пам'ять.
+- 3 Angel Wing	- 3 Angel Wing
+- 10 Gold	- 10 Gold
+- 1 Mistress Crown	- 1 Mistress Crown
+- 10 Holy Water	- 10 Holy Water
+Incredible! You met the spirit of the great smith himself?	Неймовірно! Ти зустрів духа самого великого коваля?
+If he trusted you with the secret, I will help you craft these wings. But I need the materials.	Якщо він довірив тобі таємницю, я допоможу виготовити ці крила. Але мені потрібні матеріали.
+Something is missing here. Check your inventory again.	Тут чогось бракує. Перевір інвентар ще раз.
+Look at them... they're like they're alive! Wear these wings with pride; they belong to a true hero.	Поглянь на них... вони наче живі! Носи ці крила з гордістю, вони належать справжньому героєві.
+[Old Storyteller]	[Старий оповідач]
+Ah, the Master... He was always looking for the intangible. You mean the Angeling Wings?	А, Майстер... Він завжди шукав невловиме. Ти про Angeling Wings?
+They say long ago the first Angeling, seeing an infant's sorrow, gave its feathers to keep it warm. These wings are the embodiment of pure kindness.	Кажуть, колись перший Angeling, побачивши горе немовляти, віддав своє пір'я, щоб зігріти його. Ці крила — втілення чистої доброти.
+But that's only part of the truth. A Monk in Payon told another version... a more heroic one. You should ask him.	Але це лише частина правди. Монах у Payon розповідав іншу версію... героїчнішу. Спитай його.
+The Old Storyteller loves nursery tales, but the truth is far more grand.	Старий оповідач любить дитячі казки, але правда набагато величніша.
+It wasn't just pity. When Prontera stood on the brink of destruction, thousands of Angelings rose into the sky. Their light blinded the enemies, and feathers, swirled by a magic vortex, created wings for the city's defender.	Це був не просто жаль. Коли Prontera стояла на межі загибелі, тисячі Angeling злетіли в небо. Їхнє світло засліпило ворогів, а пір'я, закручене магічним вихором, утворило крила для захисника міста.
+That hero could fly over the battlefield, carrying hope. How to make them? Only the Smith's Son in Geffen knows the secrets of metal and feather.	Той герой міг літати над полем бою, несучи надію. Як їх зробити? Лише Син коваля в Geffen знає таємниці металу й пір'я.
+[Smith's Son]	[Син коваля]
+My father indeed knew that secret. He was a legendary master. But he took the secret with him to the grave.	Мій батько справді знав цю таємницю. Він був легендарним майстром. Але забрав таємницю з собою в могилу.
+People say they've seen his spirit in Niflheim... He cannot forget his greatest work. Try to find him there, if you don't fear death.	Кажуть, бачили його дух у Niflheim... Він не може забути свою найвеличнішу роботу. Спробуй знайти його там, якщо не боїшся смерті.
+[Smith's Ghost]	[Привид коваля]
+...what do you want from the dead?.. leave me...	...чого ти хочеш від мертвих?.. залиш мене...
+How stubborn you are! Even death doesn't grant me peace from the likes of you.	Який же ти впертий! Навіть смерть не дає мені спокою від таких, як ти.
+Fine! I'll tell you. I made those wings for a hero whose courage was higher than the mountains. To make them fly again, you need a base of rare things.	Гаразд! Я скажу. Я зробив ці крила для героя, чия відвага була вища за гори. Щоб вони знову полетіли, потрібна основа з рідкісних речей.
+Listen and remember: 3 pairs of Angel Wings, 10 Gold bars, a Mistress Crown, and Holy Water.	Слухай і запам'ятовуй: 3 пари Angel Wing, 10 злитків Gold, Mistress Crown і Holy Water.
+Go to my old friend in Prontera. He will understand.	Іди до мого старого друга в Prontera. Він зрозуміє.
+Thank you, noble warrior. My family's honor has been restored.	Дякую, шляхетний воїне. Честь моєї родини відновлено.
+Please hurry, before the memory of my husband fades away forever.	Будь ласка, поспішай, поки пам'ять про мого чоловіка не згасла назавжди.
+Oh dear... My husband was falsely accused of theft! He died of shame...	Ой лишенько... Мого чоловіка несправедливо звинуватили в крадіжці! Він помер від сорому...
+Only the ancient ^FF0000Magistrate Hat^000000 can reveal the truth, but it was stolen by demons long ago.	Лише давній ^FF0000Magistrate Hat^000000 може відкрити правду, але його давно викрали демони.
+I beg you, speak to the Archivist in the palace, he knows where the relic disappeared!	Благаю, поговори з Архіваріусом у палаці, він знає, де зникла реліквія!
+I am very busy registering the scrolls.	Я дуже зайнятий реєстрацією сувоїв.
+Yes, I've read about this. The hat wasn't stolen by a mortal. It was taken by spirits because people became deceitful.	Так, я читав про це. Капелюх викрав не смертний. Його забрали духи, бо люди стали брехливими.
+Find the Blind Monk in the fields of Louyang. He can feel the vibrations of the spirit world.	Знайди Сліпого ченця в полях Louyang. Він відчуває коливання світу духів.
+Look for the Monk, he is somewhere near the water on the outskirts of the city.	Шукай ченця, він десь біля води на околиці міста.
+I hear only the whisper of the wind...	Я чую лише шепіт вітру...
+Mmm... I feel the energy of the Hat. It has been torn to pieces by Hyegun demons.	Ммм... Я відчуваю енергію Капелюха. Його розірвали на шматки демони Hyegun.
+To sew them together, a celestial thread is needed. Go to ^0000FFGonryun^000000 to the Lake Spirit.	Щоб зшити їх, потрібна небесна нитка. Іди до ^0000FFGonryun^000000 до Духа озера.
+The path to truth lies through the celestial mountains of Gonryun.	Шлях до правди лежить через небесні гори Gonryun.
+The water is calm today...	Вода сьогодні спокійна...
+Are you seeking the celestial thread for earthly justice? Fine.	Шукаєш небесну нитку заради земної справедливості? Гаразд.
+I will give it to you, but the hat needs a form. Find Master Ten in the Louyang dungeon, he knows how to forge the spirit.	Я дам її тобі, але капелюхові потрібна форма. Знайди майстра Тена в підземеллі Louyang, він знає, як кувати дух.
+Take the thread to Master Ten.	Віднеси нитку майстрові Тену.
+Go away, it's dangerous here!	Іди геть, тут небезпечно!
+I will sew this hat, but I need materials that carry the power of Chinese spirits.	Я зшию цей капелюх, але мені потрібні матеріали, що несуть силу китайських духів.
+- ^FF0000500 Fabric^000000	- ^FF0000500 Fabric^000000
+- ^FF0000100 Little Evil Horn^000000	- ^FF0000100 Little Evil Horn^000000
+- ^FF000025 Log^000000	- ^FF000025 Log^000000
+You are carrying too much. Make some room in your inventory!	У тебе забагато речей. Звільни трохи місця в інвентарі!
+Excellent! You have proven your devotion to justice. Wait a moment...	Чудово! Ти довів свою відданість справедливості. Зачекай хвилинку...
+Here. This is the Magistrate Hat. Let it judge fairly.	Ось. Це Magistrate Hat. Хай він судить справедливо.
+You don't have enough materials. Come back when you have everything.	Тобі бракує матеріалів. Повертайся, коли матимеш усе.
+Wear this hat with honor.	Носи цей капелюх з честю.
+[Grandpa Panas]	[Дід Панас]
+Thank you, you have done everything you could for me.	Дякую, ти зробив для мене все, що міг.
+May the gods protect you on the roads of Ragnarok world!	Хай боги бережуть тебе на дорогах світу Ragnarok!
+Oh, son! I see in your eyes — you've come a long way.	Ох, синку! Бачу з очей — ти пройшов довгий шлях.
+Tell Grandpa Panas about his sons	Розповісти дідові Панасу про його синів
+So Ivan died a hero... And Danylo and Mykola found their calling?	То Іван загинув героєм... А Данило й Микола знайшли своє покликання?
+My heart is finally at peace. Now I can live out my days knowing their fate.	Моє серце нарешті спокійне. Тепер я можу доживати віку, знаючи їхню долю.
+You've done more for me than anyone. My brother is a trader, I'll put in a word for you.	Ти зробив для мене більше, ніж будь-хто. Мій брат — торговець, я замовлю за тебе слово.
+Oh, it's you! Have you learned anything about my children?	О, це ти! Ти щось дізнався про моїх дітей?
+Listen to the story again	Послухати історію ще раз
+I'm still looking for your children	Я ще шукаю ваших дітей
+Ohh, how hard it is to be old.	Ох, як тяжко бути старим.
+Grandpa, how can I help you?	Діду, чим я можу допомогти?
+Walk past.	Пройти повз.
+I don't know son, it's all tangled....	Не знаю, синку, все так заплуталося....
+Once I had 3 sons. The eldest (Ivan) disappeared near Geffen castles.	Колись у мене було 3 сини. Старший (Іван) зник біля замків Geffen.
+The middle (Danylo) and youngest (Mykola) went to Rachel.	Середній (Данило) й молодший (Микола) подалися до Rachel.
+I'm so sorry old man that your life turned out this way	Мені дуже шкода, діду, що твоє життя так склалося
+Sorry, I don't have time.	Вибач, у мене немає часу.
+Thank you! I will be waiting for any news.	Дякую! Я чекатиму будь-яких новин.
+Thank you son for helping me.	Дякую, синку, що допоміг мені.
+No one cares about the problems of old people.	Нікому немає діла до проблем старих людей.
+[Little Taras]	[Малий Тарас]
+Hi! The weather is nice today, isn't it?	Привіт! Сьогодні гарна погода, правда?
+Thanks again for the candy! I hope you found that uncle Danylo.	Ще раз дякую за цукерку! Сподіваюся, ти знайшов того дядька Данила.
+Oh, mister... or miss... you look like you're searching for someone.	О, пане... чи пані... ви схожі на того, хто когось шукає.
+I know every dog and every foreigner here! But I'm so hungry... I really want something sweet.	Я тут знаю кожного пса й кожного чужоземця! Але я такий голодний... Дуже хочеться чогось солоденького.
+Will you bring me one ^FF0000Candy^000000? Then I'll tell you what I saw.	Принесете мені одну ^FF0000Candy^000000? Тоді розповім, що бачив.
+Here, take a candy.	На, тримай цукерку.
+I don't have any candy.	У мене немає цукерок.
+Om-nom-nom! Thank you! Delicious!	Ням-ням-ням! Дякую! Смачно!
+Listen. Are you looking for someone from Panas's family? I heard a man mention that name.	Слухай. Ти шукаєш когось із родини Панаса? Я чув, як один чоловік називав це ім'я.
+That's uncle **Danylo**. He came from far away and managed to get into service at the palace.	Це дядько **Данило**. Він прийшов здалеку й зумів влаштуватися на службу в палаці.
+They say he's now an assistant to the Pope! Look for him in the main Temple, he's usually there with the papers.	Кажуть, тепер він помічник Папи! Шукай його в головному Храмі, він зазвичай там із паперами.
+Well, then I don't remember anything... Come back when you find a candy!	Ну, тоді я нічого не пам'ятаю... Повертайся, коли знайдеш цукерку!
+An old abandoned grave...	Стара занедбана могила...
+[Ivan]	[Іван]
+Here lies the glorious warrior Ivan,	Тут спочиває славний воїн Іван,
+son of Panas, who died in battle with the Orc Lord.	син Панаса, що загинув у бою з Orc Lord.
+[Soldier Stepan]	[Солдат Степан]
+Thank you for finding Ivan's grave. Tell everyone about him as the hero he was.	Дякую, що знайшов могилу Івана. Розповідай усім про нього як про героя, яким він був.
+Ivan once told me about his brothers who went to seek a better life in the sunny city of Rachel.	Іван колись розповідав мені про своїх братів, що подалися шукати кращого життя в сонячне місто Rachel.
+Ask the locals about them. Someone must know them...	Розпитай про них місцевих. Хтось мусить їх знати...
+Have you found Ivan's resting place yet? Look in **Orc Dungeon**.	Ти вже знайшов місце спочинку Івана? Шукай в **Orc Dungeon**.
+It's dangerous here, get out.	Тут небезпечно, забирайся.
+Are you looking for something? Or someone?	Ти щось шукаєш? Чи когось?
+I am looking for Panas's son, Ivan.	Я шукаю сина Панаса, Івана.
+No, just passing by.	Ні, просто проходжу повз.
+Oh... Ivan. He was my best brother-in-arms.	Ох... Іван. Він був моїм найкращим побратимом.
+We buried him with honors deep in the dungeon.	Ми поховали його з почестями глибоко в підземеллі.
+His grave is in **Orc Dungeon**. Look in the South part.	Його могила в **Orc Dungeon**. Шукай у південній частині.
+[Soldier Stepan] Watch out!	[Солдат Степан] Обережно!
+[Danilo]	[Данило]
+Greetings. I am very busy with the Temple affairs.	Вітаю. Я дуже зайнятий справами Храму.
+Oh, this news about Ivan... It breaks my heart. Thank you for telling me.	Ох, ця звістка про Івана... Вона розбиває мені серце. Дякую, що розповів.
+Are you asking about Mykola? He didn't want to stay here. He said his destiny is to help others find their path.	Ти питаєш про Миколу? Він не захотів тут лишатися. Казав, що його доля — допомагати іншим знайти свій шлях.
+He returned to **Prontera**. Now he is known as the **Pathfinder of Fate**.	Він повернувся до **Prontera**. Тепер його знають як **Провідника долі**.
+It is he who opens the way to the true calling for heroes.	Саме він відкриває героям шлях до справжнього покликання.
+Please, tell our father about us, let him know what became of his children.	Будь ласка, розкажи нашому батькові про нас, хай знає, що сталося з його дітьми.
+- ^0000FF1 Angelic Halo^000000 	- ^0000FF1 Angelic Halo^000000
+- ^0000FF1 Gold^000000 	- ^0000FF1 Gold^000000 
+[Peco Master]	[Майстер Peco]
+Excellent! We're done with the feathers, I've already prepared the base.	Чудово! З пір'ям покінчено, основу я вже підготував.
+Now bring me the rest of the ingredients:	Тепер принеси мені решту інгредієнтів:
+And don't forget to show the ^FF0000Grand Peco Card^000000 as a reference.	І не забудь показати ^FF0000Grand Peco Card^000000 як зразок.
+Oh, it's you again! Did you bring more feathers?	О, знову ти! Приніс ще пір'я?
+- ^0000FF10,000 Peco Peco Feather^000000 	- ^0000FF10,000 Peco Peco Feather^000000 
+Greetings! Have you seen how beautiful and majestic the Peco Pecos near Aldebaran are?	Вітаю! Бачив, які гарні й величні Peco Peco біля Aldebaran?
+Their feathers shine in the sun. If you can collect enough, I will make something special for you.	Їхнє пір'я сяє на сонці. Якщо зможеш зібрати досить, я зроблю для тебе щось особливе.
+I will craft wings for you, shaped like an angel's but with the color of the majestic Peco!	Я виготовлю тобі крила, схожі на ангельські, але кольору величного Peco!
+For this, I need:	Для цього мені потрібно:
+- ^0000FF10,0000 Peco Peco Feather^000000 	- ^0000FF10,0000 Peco Peco Feather^000000 
+Also, show me a ^FF0000Grand Peco Card^000000 . I won't take it.	А ще покажи мені ^FF0000Grand Peco Card^000000 . Я її не заберу.
+You don't have any Peco Peco Feathers with you.	У тебе немає з собою Peco Peco Feather.
+Without the Grand Peco Card, I can't recreate this look. Show it to me!	Без Grand Peco Card я не зможу відтворити цей вигляд. Покажи її мені!
+You are still missing Gold or the Halo.	Тобі ще бракує Gold або Halo.
+Done! These wings now belong to you. Look, even your name is engraved on them!	Готово! Ці крила тепер твої. Глянь, на них навіть вигравіювано твоє ім'я!
+[Turban Thief]	[Злодій у тюрбані]
+E'llo mah frien, would I interesst tu with this rare mask?  Its value I assure you is real mah frien.  Tis manific!	Прівєт, мій друх, мошна зацікавіть тебе цією рідкісною маскою? Її цінність справжня, запевняю, мій друх. Вона чудесна!
+Wah? O ho ho ho, so you know thaz I steal dis from those savages no?  Well I won'tz give it back.  But I will for a pricez... wat you say?	Шо? О-хо-хо-хо, то ти знаєш, шо я вкрав це в тих дикунів, так? Ну, назад не віддам. Але віддам за ціну... шо скажеш?
+Pay 1,000,000z	Заплатити 1,000,000z
+No deal	Не домовимося
+O ho ho, its a deal then!	О-хо-хо, тоді по руках!
+Ahh a business man are you no?  Fine, how about...	А-а, то ти ділова людина, так? Гаразд, як щодо...
+Pay 750,000	Заплатити 750,000
+Nope lower	Ні, нижче
+It is a done deal, no refunds!	Угоду укладено, гроші не повертаємо!
+Hmmm... you drive a hard bargain, ok... my final offer...	Гм-м... ти вмієш торгуватися, гаразд... моя остання ціна...
+Pay 500,000	Заплатити 500,000
+It can go lower than that.	Можна й нижче.
+Alright, here you go then...	Гаразд, ось, тримай...
+Ack!  Forgez it!  I can do bettaz en elsez where!	Тьху! Забудь! Я знайду кращу угоду деінде!
+You have no more business with me, go away!	Нам більше нема про що говорити, іди геть!
+What do you wan te withz me?  Be gone!	Чого тобі від мене треба? Геть!
+Are youz playin wit me?  You don't have ze money!	Ти шо, граєшся зі мною? У тебе нема грошей!
+[Sunglasses Trader]	[Торговець окулярами]
+Hello. What can I do for you?	Привіт. Чим можу допомогти?
+I heard that you can make ^0000FFSlotted Sunglasses^000000.	Я чув, що ви вмієте робити ^0000FFSlotted Sunglasses^000000.
+Nothing, sorry to bother you.	Нічим, вибачте, що потурбував.
+I do not make them, but I can tell you where to find the person who does. For a small fee...	Я їх не роблю, але можу сказати, де знайти ту, хто робить. За невелику плату...
+How much?	Скільки?
+No way, I will find her, myself!	Ну вже ні, я знайду її сам!
+Suit yourself, the Maker will not make you ^0000FFSlotted Sunglasses^000000 unless she knows that you are coming.	Як знаєш, Майстриня не зробить тобі ^0000FFSlotted Sunglasses^000000, якщо не знатиме, що ти прийдеш.
+Only I can tell her you are coming.	Лише я можу сказати їй, що ти прийдеш.
+Come back to me, when you have given up. Hahaha.	Повертайся до мене, коли здасишся. Ха-ха-ха.
+In order for me to tell you information on ^0000FFSlotted Sunglasses^000000 you need to get me: 	Щоб я розповів про ^0000FFSlotted Sunglasses^000000, принеси мені: 
+^0000881 Carat Diamond^000000, 	^0000881 Carat Diamond^000000, 
+^00008850 Feathers^000000, 	^00008850 Feather^000000, 
+and ^000088100000z^000000.	і ^000088100000z^000000.
+Alright, here.	Гаразд, ось.
+That's too much!	Це забагато!
+Suit Yourself.	Як знаєш.
+Great. Now, listen carefully.	Чудово. Тепер слухай уважно.
+Look for someone name Maseph somewhere in the east of Morroc.	Шукай когось на ім'я Мазеф десь на сході Morroc.
+I will send her a message to let her know that you are coming.	Я надішлю їй звістку, що ти прийдеш.
+You do not have the ^0000881 Carat Diamond^000000. Come back to me when you do.	У тебе немає ^0000881 Carat Diamond^000000. Повертайся, коли буде.
+You do not have ^00008850 Feathers^000000. Come back to me when you do.	У тебе немає ^00008850 Feather^000000. Повертайся, коли будуть.
+You do not have ^000088100000z^000000. Come back to me when you do.	У тебе немає ^000088100000z^000000. Повертайся, коли будуть.
+There is nothing more I can tell you.	Більше мені нічого тобі сказати.
+Go see Maseph. She is somewhere east of Morroc.	Іди до Мазеф. Вона десь на сході Morroc.
+Come back to me than you are ready.	Повертайся до мене, коли будеш готовий.
+[Maseph]	[Мазеф]
+Lovely Day, isn't it ?	Чудовий день, правда?
+You came for the ^000088Slotted Sunglasses^000000, right?	Ти прийшов по ^000088Slotted Sunglasses^000000, так?
+No, sorry to bother you.	Ні, вибачте, що потурбував.
+Off you go, then.	Тоді йди собі.
+To make one, I will need one pair of ^000088Sunglasses^000000 and 400000z.	Щоб зробити їх, мені потрібна одна пара ^000088Sunglasses^000000 і 400000z.
+Thank you. I will get on it right away.	Дякую. Негайно візьмуся до роботи.
+Here you go my friend.	Ось, тримай, друже.
+Enjoy your ^000088Slotted Sunglasses^000000.	Насолоджуйся своїми ^000088Slotted Sunglasses^000000.
+I need one pair of ^000088Sunglasses^000000. Come back to me when you have one.	Мені потрібна одна пара ^000088Sunglasses^000000. Повертайся, коли матимеш.
+You do not have enough money. Please come back to me when you do.	У тебе бракує грошей. Будь ласка, повертайся, коли матимеш.
+You can read on the back of the statue:	На звороті статуї можна прочитати:
+'By the spirit of olds, the walls are closed	«Духом давніх стіни зачинено,
+Upper floors or foreign taboo	Верхні поверхи — чуже табу.
+By the order of the Statues you will find the way	Порядком статуй ти знайдеш шлях,
+Which perhaps a day will bring you to me.	Що, може, колись приведе тебе до мене.
+.....Thanatos '	.....Thanatos »
+[Thalos]	[Талос]
+You must find the 2nd Statue now.	Тепер ти маєш знайти 2-гу статую.
+Go search the 2nd Statue!	Шукай 2-гу статую!
+[Mediane]	[Медіана]
+Okay, i am warping you to the next floor now.	Гаразд, переношу тебе на наступний поверх.
+You must talk with the Spirit in the 1st Statue.	Ти маєш поговорити з Духом у 1-й статуї.
+[Melkor]	[Мелькор]
+You must find the other Spirits now.	Тепер ти маєш знайти інших Духів.
+We are 3.	Нас 3.
+Go Search, They are in this floor.	Шукай, вони на цьому поверсі.
+[Zebrus]	[Зебрус]
+Keep on this way, There is one Spirit left	Так тримати, лишився один Дух
+You seems to be lost, Go back and talk to Melkor.	Здається, ти заблукав. Повернися й поговори з Мелькором.
+[Veriaelle]	[Веріаель]
+Okay, i am warping you to the next floor.	Гаразд, переношу тебе на наступний поверх.
+[Throtre]	[Тротре]
+You got my authorization for the next floor	Ти маєш мій дозвіл на наступний поверх
+However, you must show how strong you are to the other Spirits	Проте ти маєш показати свою силу іншим Духам
+Go search, They Can't leave this floor.	Шукай, вони не можуть покинути цей поверх.
+[Klermaz]	[Клермаз]
+Hmm it seems that Throtre allowed you to pass.	Гм, схоже, Тротре тебе пропустив.
+Well then you have my blessing, 2 Spirits remaining.	Що ж, маєш і моє благословення, лишилося 2 Духи.
+You seems to be lost, Go back and talk to Throtre.	Здається, ти заблукав. Повернися й поговори з Тротре.
+[Mihane]	[Міхане]
+Keep on this way, Only 1 Left.	Так тримати, лишився лише 1.
+Sorry, You must start over from the begining.	Вибач, ти маєш почати все спочатку.
+[Seranes]	[Серанес]
+Perfect, it seems that the other spirits grants you the access.	Чудово, схоже, інші духи дали тобі доступ.
+I am warping you to the next floor.	Переношу тебе на наступний поверх.
+You did not follow the good order, starts again from the begining.	Ти не дотримався правильного порядку, почни спочатку.
+[Nox]	[Нокс]
+Fine, 4 Spirits left.	Добре, лишилося 4 Духи.
+Go search, They can't leave this floor.	Шукай, вони не можуть покинути цей поверх.
+[Vox]	[Вокс]
+Keep on this way, 3 Spirits remaining !	Так тримати, лишилося 3 Духи!
+Sorry, Go back and talk to Nox.	Вибач, повернися й поговори з Ноксом.
+[Hox]	[Хокс]
+You are on the good way, 2 Spirits remaining !	Ти на правильному шляху, лишилося 2 Духи!
+Sorry, Go back and talk to Vox.	Вибач, повернися й поговори з Воксом.
+[Dox]	[Докс]
+Perfect, 1 Spirit left.	Чудово, лишився 1 Дух.
+Sorry, Go back and talk to Hox.	Вибач, повернися й поговори з Хоксом.
+[Sox]	[Сокс]
+You have just passed the test successfully.	Ти щойно успішно пройшов випробування.
+You have to give me Red Magic Stone, Yellow Magic Stone, Blue Magic Stone & Green Magic Stone.	Ти маєш віддати мені Red Magic Stone, Yellow Magic Stone, Blue Magic Stone і Green Magic Stone.
+I will now warp you to steps of Fate.	Тепер я перенесу тебе на Сходи Долі.
+Good-bye.	Прощавай.
+Oh well, seems you don't have enough stones.	Ой, схоже, тобі бракує каменів.
+Sorry, Go back and talk to Dox.	Вибач, повернися й поговори з Доксом.
+^FF0000[ Treasure Hunter Guild House ]^000000	^FF0000[ Дім гільдії шукачів скарбів ]^000000
+Welcome to the Treasure Hunter's Guild House.	Ласкаво просимо до Дому гільдії шукачів скарбів.
+Feel free to drop in and look around	Заходьте й роззирайтеся
+and feel free to become a memeber if you wish.	і ставайте членом, якщо бажаєте.
+For membership applications please talk to Keegan	Щоб подати заявку на членство, поговоріть з Кіганом
+up the stairs and down the hall.	нагорі сходами й далі коридором.
+[Ahlma]	[Альма]
+Welcome to The Treasure Hunter Guild.	Ласкаво просимо до гільдії шукачів скарбів.
+Ok, saved. Thank you ~ See you soon~	Гаразд, збережено. Дякую ~ До зустрічі~
+Well if you think you are safe, good on you.	Що ж, якщо думаєте, що ви в безпеці, — молодці.
+Sorry, members only.	Вибачте, лише для членів.
+[Smile Gal]	[Дівчина з усмішкою]
+Oh man...I am so sick of	О боже... Мені так набридло
+trading Mr. Smile masks for crap.	міняти маски Mr. Smile на всякий мотлох.
+You ask me for one and you'll find yourself 10 pounds lighter!	Попросиш у мене одну — схуднеш на 5 кіло!
+[Sharlet]	[Шарлет]
+Umm sorry I'm not gona waste my time talking to you if you arn't even a member!	Ем, вибач, я не марнуватиму час на розмову з тобою, якщо ти навіть не член!
+How are you reading this???	Як ти це читаєш???
+Well unless you are reading the code :)	Хіба що ти читаєш код :)
+Did you hear about that brave man that went into Glast Heim alone?! He must be crazy.	Чув про того сміливця, що пішов у Glast Heim сам?! Він, мабуть, божевільний.
+[Sasha]	[Саша]
+Did you hear about that goat man running around in the trees?	Чув про того козлолюда, що бігає між деревами?
+Aperently his name is Baphomet and he has been runing around the Forest Maze out side of prontera for quite some time now.	Кажуть, його звуть Baphomet, і він уже давненько бігає по Forest Maze за Prontera.
+[Keegan]	[Кіган]
+What brings you here? Have something to say?	Що привело тебе сюди? Маєш що сказати?
+I want to be a Treasure Hunter	Я хочу стати шукачем скарбів
+Take a New Quest.	Взяти нове завдання.
+Take me to the Official Shop.	Відведи мене до офіційної крамниці.
+^FF00001.^000000 You well be changed ^FF000025,000z^000000 for basic training and your proof of being a member.	^FF00001.^000000 З тебе візьмуть ^FF000025,000z^000000 за базове навчання й підтвердження членства.
+Umm... Well that is all you need to do. Hahaha.	Ем... Ну, це все, що треба зробити. Ха-ха-ха.
+Pay ^FF000025,000z^000000.	Заплатити ^FF000025,000z^000000.
+Thats way to high!!	Це надто дорого!!
+Welcome to the Guild of Treasure Hunters.	Ласкаво просимо до гільдії шукачів скарбів.
+You may now take a Treasure Hunting Quest as you see fit.	Тепер можеш брати завдання з пошуку скарбів, як вважаєш за потрібне.
+Well if you can't afford a small ^FF000025,000z^000000 you shouldent be a Treasure Hunter yet.	Якщо не можеш дозволити собі якісь ^FF000025,000z^000000, тобі ще рано бути шукачем скарбів.
+Ha ha ha...you are already a member.	Ха-ха-ха... ти вже член гільдії.
+Sorry you must be a member of the Treasure Hunter Guild if you wish to take a quest.	Вибач, щоб узяти завдання, треба бути членом гільдії шукачів скарбів.
+Also now that you are a member feel free to use our shops anytime you wish.They are all located on this floor.	А ще тепер, коли ти член гільдії, можеш будь-коли користуватися нашими крамницями. Усі вони на цьому поверсі.
+We also have another shop for members only,in which we use little metal diamonds called Treasure Hunter Tokens to exchange for rare goods.	У нас є ще одна крамниця лише для членів, де маленькі металеві діаманти — Treasure Hunter Token — міняють на рідкісні товари.
+You will even have access to our exclusive personal Dungeon.	Ти навіть матимеш доступ до нашого ексклюзивного особистого підземелля.
+Im sorry only members may visit our private shop.	Вибач, лише члени можуть відвідувати нашу приватну крамницю.
+Alright come back when you have the free time to spare.	Гаразд, повертайся, коли матимеш вільний час.
+[Guy]	[Гай]
+Giving up will cost you ^FF00002500z^000000.	Відмова від завдання коштуватиме тобі ^FF00002500z^000000.
+No, never would I leave a quest!	Ні, я ніколи не кину завдання!
+Yah I'm pathetic... Pay 2500z	Так, я жалюгідний... Заплатити 2500z
+Good well get back out there.	Добре, тоді повертайся до справи.
+Its sad to see someone give a quest up...	Сумно бачити, як хтось кидає завдання...
+Shame on you.	Ганьба тобі.
+Thats sad you don't even have ^FF00002500z^000000.	Сумно, що в тебе немає навіть ^FF00002500z^000000.
+Ahh welcome fellow Treasure Hunter.	А, вітаю, колего шукачу скарбів.
+Would you like me to asign you a Quest?	Хочеш, щоб я дав тобі завдання?
+Yes I would like a Quest Please.	Так, дайте мені завдання, будь ласка.
+Sorry Guy no time today.	Вибач, Гаю, сьогодні ніколи.
+Ok lets see what quest we can give you today.	Гаразд, подивімося, яке завдання тобі сьогодні дати.
+The quest names in ^FF0000This Colour^000000 mean that they are more challanging then the rest, but have better rewards.	Завдання, назви яких ^FF0000цим кольором^000000, складніші за решту, але й нагороди кращі.
+I'm afraid you must sign up for the guild before you can go on a quest!	Боюся, спершу тобі треба вступити до гільдії, а вже потім брати завдання!
+I'm afraid there aren't any Quests for you yet.	Боюся, для тебе ще немає завдань.
+Ok you have a couple quests that can be done here.	Гаразд, для тебе є кілька завдань.
+Lost Old Man.	Загублений дідусь.
+Master needs his Bow.	Майстрові потрібен лук.
+The Hit List.	Список цілей.
+^FF0000The Sad Widow.^000000	^FF0000Сумна вдова.^000000
+^FF0000Lost Old Man^000000	^FF0000Загублений дідусь^000000
+^FF0000------------^000000	^FF0000------------^000000
+This is an easy and low payed quest.	Це легке й погано оплачуване завдання.
+A wife came in asking us to find his husband, she seems to come in alot asking us to find him over and over again.	Прийшла дружина й попросила знайти чоловіка; вона, здається, часто приходить і просить шукати його знову й знову.
+But he always seems to be around the same place so there isn't much looking involved,check the mountains 1 west and 1 north of prontera.	Але він завжди десь у тому самому місці, тож шукати майже не треба: перевір гори на 1 захід і 1 північ від prontera.
+^FF0000Master needs his Bow^000000	^FF0000Майстрові потрібен лук^000000
+^FF0000--------------------^000000	^FF0000--------------------^000000
+This is just a package delivery run, no big deal or anything.	Це просто доставка посилки, нічого особливого.
+Take this to an archer in the Archer Village outside of Payon.	Віднеси це лучникові в Селі лучників за Payon.
+^FF0000The Hit List^000000	^FF0000Список цілей^000000
+In this quest you get to see some action.	У цьому завданні буде трохи дії.
+There has been a farmer that keeps having all his crops eaten by ^FF0000Thief Bugs, Porings, and Lunitics^000000 here is a lost of what I need you to do. He is nexting East of Prontera.	Є фермер, у якого ^FF0000Thief Bug, Poring і Lunatic^000000 постійно поїдають увесь урожай; ось список того, що треба зробити. Він на схід від Prontera.
+Ok go to the east and bash those little bastards like there is no tommorow. When you are done with that list you have just discard it, but you will NOT get another one!.	Гаразд, іди на схід і лупцюй тих маленьких негідників, наче завтра не настане. Коли виконаєш список, можеш його викинути, але іншого НЕ отримаєш!
+^FF0000The Sad Widow^000000	^FF0000Сумна вдова^000000
+^FF0000*************^000000	^FF0000*************^000000
+This is just another quest with possable well pay.	Це ще одне завдання з, можливо, доброю оплатою.
+There is an old Widow in pontera, she recently lost her husband due to a monster attack.She has requested a Guild member to come talk to her at the Pontera Graveyard.	У pontera є стара вдова, вона нещодавно втратила чоловіка через напад монстра. Вона просить, щоб член гільдії прийшов поговорити з нею на цвинтарі Pontera.
+The Strange Letter	Дивний лист
+Jur for Jeramiah	Джур для Джереміі
+Bee Keepers Hunny	Мед бджоляра
+^FF0000The Wander Man^000000	^FF0000Мандрівник^000000
+^FF0000The Strange Letter^000000	^FF0000Дивний лист^000000
+^FF0000------------------^000000	^FF0000------------------^000000
+I do not know much about this quest.	Я небагато знаю про це завдання.
+A strange man came in here yesterday and asked me to deliver this ^FF0000Strange Letter^000000 to some woman in Morroc. Knowing us we do not ask questions so you must take care of this delivery.	Учора сюди зайшов дивний чоловік і попросив доставити цей ^FF0000Дивний лист^000000 якійсь жінці в Morroc. Ти ж знаєш, ми питань не ставимо, тож подбай про цю доставку.
+The Woman is in located in Morroc and her name is Erika.	Жінка в Morroc, її звуть Еріка.
+^FF0000Jur for Jeramiah^000000	^FF0000Джур для Джереміі^000000
+^FF0000----------------^000000	^FF0000----------------^000000
+Standard delivery quest.	Звичайне завдання з доставки.
+Jeramiah ordered a Special Jur from our weapon shop.Your Job is to deliver it to him in the Assasin Temple.	Джереміа замовив особливий Jur у нашій зброярні. Твоє завдання — доставити його йому в Храм асасинів.
+^FF0000Bee Keepers Hunny^000000	^FF0000Мед бджоляра^000000
+^FF0000-----------------^000000	^FF0000-----------------^000000
+Strange man in the marsh need your help.	Дивному чоловікові на болоті потрібна твоя допомога.
+There is a strange man in the forest in ^FF00001 south and 1 west^000000 of Prontera, he need your help with something.	У лісі на ^FF00001 південь і 1 захід^000000 від Prontera є дивний чоловік, йому потрібна твоя допомога.
+^FF0000**************^000000	^FF0000**************^000000
+There is a woman in Payon that is in desperate for aid.	У Payon є жінка, якій відчайдушно потрібна допомога.
+There is a woman in Payon named Molly please get to her as soon as possable the letter she sent here sounded like someone was killing her.	У Payon живе жінка на ім'я Моллі; будь ласка, дістанься до неї якнайшвидше, з листа, який вона надіслала, здається, що її хтось убиває.
+Damn Pixies!	Кляті піксі!
+Package Delivery	Доставка посилки
+^FF0000Trouble at the Coal Mine^000000	^FF0000Біда на вугільній шахті^000000
+^FF0000Damn Pixies!^000000	^FF0000Кляті піксі!^000000
+Have you ever been to Hell?	Ти колись був у пеклі?
+A man outside of ^FF0000Ant Hell^000000 has requested your audiance, I suggest you hurry.	Чоловік біля ^FF0000Ant Hell^000000 просить про зустріч, раджу поспішити.
+^FF0000Package Delivery^000000	^FF0000Доставка посилки^000000
+Standard drop off quest.	Звичайне завдання з доставки.
+In this quest you need to deliver a mystery box to someone names ^FF0000Flank at the bridge between Aldebaran and Juno^000000.	У цьому завданні треба доставити таємничу скриньку комусь на ім'я ^FF0000Фланк на мосту між Aldebaran і Juno^000000.
+^FF0000Prontera Culvert^000000	^FF0000Prontera Culvert^000000
+The bugs,They are everywere!.	Жуки, вони всюди!
+The ^FF0000Prontera Culvert^000000 is out of control!Sign up as a volenteer to clean out some of the culvert.	^FF0000Prontera Culvert^000000 вийшли з-під контролю! Запишіться добровольцем, щоб очистити частину стоків.
+I know it seems like there is no stoping them but however many you kill does makes a differance. After you have signed up, inside the Culvert there will be a Knight that will give you a quest.	Знаю, здається, що їх не зупинити, але скільки б ти не вбив, це має значення. Коли запишешся, у стоках буде лицар, який дасть тобі завдання.
+^FF0000************************^000000	^FF0000************************^000000
+The fun...err...trouble never stops in Rune Midgar.	Розваги... тобто біди в Rune Midgar ніколи не скінчаться.
+Recently there was an acident at the coal mines. There was a huge chasm that released some undead Evil Druids.	Нещодавно на вугільних шахтах стався нещасний випадок. Відкрилася величезна прірва, з якої вирвалися нежиті Evil Druid.
+The Evil Druids started to turn all the workers into the undead. We do not know why, but we do not want to find out, contact a man named Rudolfo outside the Coal Mines.	Evil Druid почали перетворювати всіх робітників на нежить. Ми не знаємо чому, і не хочемо дізнаватися; зв'яжіться з чоловіком на ім'я Рудольфо біля вугільних шахт.
+Zombie Attack	Напад зомбі
+Mystic Wizard	Містичний чарівник
+Aww shoot!	От халепа!
+^FF0000Emperium^000000	^FF0000Emperium^000000
+^FF0000Zombie Attack^000000	^FF0000Напад зомбі^000000
+^FF0000-------------^000000	^FF0000-------------^000000
