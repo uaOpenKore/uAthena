@@ -6,7 +6,8 @@ classic-sprite NPCs, which every client must see.
  1 prt_in: the old client sees the Tool Dealer (npc/merchants) and the Trap Specialist (npc/backport, sprite 66)
  2 BornRok sees both
  3 umbala: the old client sees #Skulldoor (npc/backport/quests, sprite 111) at 221,193
- 4 nameless_in: the old client does not see Creature#Aru (sprite 1864, no stand-in) at 13,53, BornRok does"""
+ 4 nameless_in: the old client does not see Creature#Aru (sprite 1864, no stand-in) at 13,53, BornRok does
+ 5 uOK210 (S. 2026-12-02: it draws nothing, it can work with them): "UOK" + bit 0 sees Creature#Aru too"""
 import os, struct, subprocess, sys, time, socket
 SCR = "/tmp/claude-0/-root-uaroClient/f1b47459-6a36-42ec-9fb0-528e8a9c2531/scratchpad"
 sys.path.insert(0, SCR + "/c1/e2e")
@@ -23,21 +24,11 @@ def check(n, c, d=""):
 def srv(a): subprocess.run([os.path.join(SP, "srv.sh"), a, run], stdout=subprocess.DEVNULL)
 L = load_lengths()
 UNIT = (0x78, 0x7c, 0x22a, 0x22b, 0x22c, 0x1d7, 0x1d8, 0x1d9, 0x1da, 0x2ee, 0x2ef)
-def enter(user, name, brk):
+def enter(user, name, brk=None):
     s = rostub.Session(user, "rnpcpw1", log=lambda *a: None); s.login(); s.char_enter()
     s.select_char(0)
-    orig = s.map_enter
-    if brk:  # BornRok: "BRK" + bit 0 in the map login's padding bytes 13-16
-        def map_enter(cid=None, lid1=None, timeout=15):
-            sock = socket.create_connection((rostub.HOST, rostub.MAP_PORT), timeout=timeout); s.map_sock = sock
-            pkt = (struct.pack("<H", 0x9b) + b"\x39\x33" + struct.pack("<I", s.aid) + b"\x65" + struct.pack("<I", s.cid)
-                   + b"BRK\x01" + struct.pack("<I", s.lid1) + struct.pack("<I", int(time.time() * 1000) & 0xFFFFFFFF) + bytes([s.sex or 0]))
-            sock.sendall(pkt); dl = time.time() + timeout
-            rostub._recv_exact(sock, 4, dl); cmd = struct.unpack("<H", rostub._recv_exact(sock, 2, dl))[0]
-            assert cmd == 0x73, hex(cmd); rostub._recv_exact(sock, 9, dl); sock.sendall(struct.pack("<H", 0x7d))
-            return ("ok", None)
-        s.map_enter = map_enter
-    assert s.map_enter()[0] == "ok"
+    # BornRok: "BRK" + bit 0 in the map login's padding bytes 13-16; uOK210: "UOK" + bit 0
+    assert s.map_enter(pad13=brk or b"\x37\x33\x36\x64")[0] == "ok"
     st = Stream(s.map_sock, L); gids = set()
     seen = {}
     for pid, p in st.packets(4):
@@ -46,7 +37,7 @@ def enter(user, name, brk):
             b = p[46:49]; x = (b[0] << 2) | (b[1] >> 6); y = ((b[1] & 0x3f) << 4) | (b[2] >> 4)
             gids.add((struct.unpack_from("<H", p, 14)[0], x, y))
     return s, {(x, y) for c, x, y in gids}
-USERS = [("rnpcold", "RnpcOld"), ("rnpcbrk", "RnpcBrk")]
+USERS = [("rnpcold", "RnpcOld"), ("rnpcbrk", "RnpcBrk"), ("rnpcuok", "RnpcUok")]
 try:
     srv("stop"); srv("start"); time.sleep(5)
     for u, n in USERS:
@@ -63,9 +54,11 @@ try:
         for u, n in USERS:
             sql("UPDATE `char` SET last_map='%s', last_x=%d, last_y=%d WHERE name='%s'" % (m, x, y, n))
         srv("start"); time.sleep(5)
-        so, old = enter("rnpcold", "RnpcOld", False)
-        sb, brk = enter("rnpcbrk", "RnpcBrk", True)
-        for s in (so, sb):
+        so, old = enter("rnpcold", "RnpcOld")
+        sb, brk = enter("rnpcbrk", "RnpcBrk", b"BRK\x01")
+        su, uok = enter("rnpcuok", "RnpcUok", b"UOK\x01")
+        place.uok = uok
+        for s in (so, sb, su):
             try: s.quit_game(wait=1)
             except Exception: pass
         time.sleep(2)
@@ -79,6 +72,7 @@ try:
     old, brk = place("nameless_in", 12, 53)
     check("4 Creature#Aru (sprite 1864): hidden from the old client, BornRok sees it", (13, 53) not in old and (13, 53) in brk,
           (sorted(old), sorted(brk)))
+    check("5 uOK210 with its mark's bit 0 sees it too", (13, 53) in place.uok, sorted(place.uok))
 finally:
     srv("stop")
 print("ALL PASSED" if ok else "FAILED")
