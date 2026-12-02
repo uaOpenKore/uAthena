@@ -30049,3 +30049,1503 @@ Have you been to Prontera yet? I think I've seen him somewhere..	Ти вже бував у 
 This temple behind me is called Borobudur.	Храм позаду мене зветься Borobudur.
 Borobudur temple was built in the 9th century	Храм Borobudur збудували в 9 столітті,
 to venerate the Great Buddha, an ancient religious figure.	щоб шанувати Великого Будду, давню релігійну постать.
+This temple is made with 6 square platforms and 3 round platforms, and 2672 hand carved relief panels as well as 504 statue of various Buddhas.	Цей храм складається з 6 квадратних і 3 круглих платформ, 2672 вирізьблених уручну рельєфних панелей і 504 статуй різних будд.
+The central stupa, or shrine is located at the center of high platform, which is surrounded by 72 more statues.	Центральна ступа, тобто святилище, стоїть посеред високої платформи, оточена ще 72 статуями.
+Even in modern times Borobudur temple is a pilgrimage site for many monks worshiping the Buddha. It's also a major tourist attraction, as you can imagine.	Навіть нині храм Borobudur — місце паломництва багатьох ченців, що шанують Будду. А ще, як можна уявити, це велика туристична пам'ятка.
+That is all I have on Borobudur temple, are there any questions?	Це все, що я маю розповісти про храм Borobudur, є запитання?
+If not, we can move to the next spot.	Якщо ні, можемо йти до наступного місця.
+Oh, dag-nabbit... I've gone and	Ох, бодай йому... Я вибрав
+picked the wrong tour guide...	не того гіда...
+This hombre is a real snooze...	З цим типом аж засинаєш...
+Why make it longer..	Навіщо так розтягувати..
+I need to change my travel agent...	Треба змінити турагента...
+Hey, let's go there! Hurry up,	Гей, ходімо туди! Швидше,
+while the tour guide is explaining~	поки гід пояснює~
+Come on... It doesn't sound like	Та годі... Не схоже,
+he's going to stop talking anytime soon.	що він скоро замовкне.
+Aren't we going to get lost without the guide?	А ми не заблукаємо без гіда?
+We got lost already last time...	Минулого разу ми вже заблукали...
+Oh~ This is very interesting. A	О~ Це дуже цікаво.
+temple that worships the Buddha...	Храм, що шанує Будду...
+But I don't really get all the	Але я не дуже розумію
+symbology here.	всю цю символіку.
+So beautiful... I wonder who built	Так гарно... Цікаво, хто збудував
+this place?	це місце?
+[Monk]	[Чернець]
+I am a monk, content to spend my days in religious study.	Я чернець, і мені досить проводити дні в релігійних студіях.
+I've just returned from a pilgrimage to Borobudur temple with my fellow monks...	Я щойно повернувся з паломництва до храму Borobudur з братами-ченцями...
+Borobudur temple has many pilgrims visiting, since it is one of few temples left for worshipping the Great Buddha.	До храму Borobudur приходить багато паломників, бо це один із небагатьох храмів, що лишилися для шанування Великого Будди.
+Borobudur temple is one of few temples left for worshiping the Great Buddha.	Храм Borobudur — один із небагатьох храмів, що лишилися для шанування Великого Будди.
+I don't understand why there are only few temples left that follow our ways...	Не розумію, чому лишилося так мало храмів, що йдуть нашим шляхом...
+Are you a Tourist? You can make an offering and a wish to one of the shrines.	Ти турист? Можеш зробити пожертву й загадати бажання біля одного зі святилищ.
+Our great Buddha may grant your wish..	Наш великий Будда, може, здійснить твоє бажання..
+Our great Buddha is the king of souls and the leader of all good Gods.	Наш великий Будда — цар душ і провідник усіх добрих богів.
+The Dewata tribes believes in Buddha, the strange thing is they all describe Buddha as different creatures.	Племена Dewata вірять у Будду, дивно лише те, що всі вони описують Будду як різних істот.
+I'm not really sure about the reason for that. Maybe because there are many different tribes in Dewata with different characteristics.	Я не зовсім певен, чому так. Може, тому, що на Dewata багато різних племен із різними рисами.
+There is a small shrine here. There are many people making wishes.	Тут невелике святилище. Багато людей загадують бажання.
+Make a donation.	Зробити пожертву.
+Make a wish.	Загадати бажання.
+Walk away.	Піти.
+Donation case says:	На скриньці для пожертв написано:
+^FF00001,000 ~ 100,000 Zeny^000000	^FF00001,000 ~ 100,000 Zeny^000000
+How much do you want to donate?	Скільки бажаєш пожертвувати?
+- Cancelled. -	- Скасовано. -
+- Not enough Zeny. -	- Бракує Zeny. -
+What is your wish?	Яке твоє бажання?
+- A celestial entity gives you a blessing. -	- Небесна сутність благословляє тебе. -
+- The shrine envelops you in a loving aura. -	- Святилище огортає тебе люблячою аурою. -
+It feels like this wish could come true.	Здається, це бажання може здійснитися.
+Mysterious energy comes out from the shrine.	Зі святилища лине таємнича енергія.
+You have received the shrine's blessing.	Ти отримав благословення святилища.
+You are a stranger here. What brings here to this quiet place?	Ти тут чужинець. Що привело тебе в це тихе місце?
+I'm sightseeing.	Я оглядаю пам'ятки.
+No reason.	Без причини.
+Oh, you are a tourist. This is the '^0000FFPagoda^000000' worshiping the great Buddha. Please be respectful of the monks praying here.	О, ти турист. Це «^0000FFпагода^000000», де шанують великого Будду. Будь ласка, поважай ченців, що тут моляться.
+Good day to you...	Гарного тобі дня...
+We have a pagoda for the worship of Buddhas. Each temple has one of these towers, though not many people come here besides other monks.	У нас є пагода для шанування будд. У кожного храму є така вежа, хоч сюди мало хто приходить, крім інших ченців.
+Explain about Buddhas	Розкажи про будд
+Ah, okay.	А, зрозуміло.
+You must feel the compassion of our Buddha!	Ти мусиш відчути співчуття нашого Будди!
+Buddha is our God from Dewata myth, he is the king of souls and also the leader of good Gods.	Будда — наш бог із міфів Dewata, він цар душ, а також провідник добрих богів.
+Buddha is the guardian of souls whom often described in traditional dance as fighting against the magician Rangda.	Будда — охоронець душ, якого в традиційних танцях часто зображують у битві з чаклункою Рангдою.
+In Dewata we belive there are many deities protecting each island and tribal locale,	На Dewata ми віримо, що багато божеств охороняють кожен острів і край племені,
+so we do have different manifestations of the Buddha, usually described as a bear, tiger, dragon, snake, or lion	тож у нас різні втілення Будди, зазвичай у вигляді ведмедя, тигра, дракона, змії чи лева
+Great Lion is one of famous Buddhas worshipped in Dewata.	Великий Лев — один із відомих будд, яких шанують на Dewata.
+Hope this was good explanation for you. Let me know if you have anything else you want to know.	Сподіваюся, це було добре пояснення. Скажи, якщо хочеш знати ще щось.
+This tower is built on the edge of coastal cliff. You can pray with a cool ocean breeze in your hair.	Ця вежа збудована на краю прибережної скелі. Можна молитися, коли прохолодний морський бриз куйовдить волосся.
+Come, you should feel the compassion of our Buddha in this pleasant weather.	Ходи, відчуй співчуття нашого Будди в цю приємну погоду.
+[Lodge Owner]	[Власник гостьового дому]
+These days, we have many honeymooners visiting here.	Нині до нас приїжджає багато молодят.
+It must be the beautiful scenery, right?	Мабуть, через прекрасні краєвиди, правда?
+I'm happy with my business. Hope all we have a lot more visitors like that.	Я задоволений справами. Сподіваюся, таких гостей буде ще більше.
+Ah! You should bring your lover to Dewata on your honeymoon.	А! Привозь свою кохану людину на Dewata на медовий місяць.
+I'll give you a good price-	Дам тобі гарну ціну-
+[Lodge employee]	[Працівник гостьового дому]
+Argg~ This is really ticking me off!	А-р-ргх~ Це мене страшенно дратує!
+How come more and more couples come here?	Чому сюди приїжджає дедалі більше пар?
+And why do they have act so lovey-dovey? What's up with that?	І чому вони так милуються? Що це взагалі таке?
+C'mon, show some respect to the people who work here...	Ну годі, майте повагу до людей, що тут працюють...
+[Sweet Husband]	[Ніжний чоловік]
+You are the most beautiful thing in the world baby~	Ти найпрекрасніше створіння у світі, люба~
+[Sweet Wife]	[Ніжна дружина]
+Really? I'm that beautiful? I love you, honey~	Справді? Я така гарна? Я кохаю тебе, любий~
+[Sweet Married Couple]	[Ніжне подружжя]
+Hahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahaha	Ха-ха-ха-ха-ха-ха-ха-ха-ха-ха-ха-ха-ха-ха-ха-ха-ха-ха-ха-ха-ха-ха-ха-ха-ха-ха-ха-ха-ха-ха-ха-ха-ха-ха-ха
+Hohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohoho	Хо-хо-хо-хо-хо-хо-хо-хо-хо-хо-хо-хо-хо-хо-хо-хо-хо-хо-хо-хо-хо-хо-хо-хо-хо-хо-хо-хо-хо-хо-хо-хо-хо-хо-хо
+Come on now, I'm growing tired of this. Let's go.	Ну годі, мені це вже набридло. Ходімо.
+Baby~ You know what flower that is~?	Люба~ Знаєш, що це за квітка~?
+Hmm? I don't know. But it's really pretty.	Гм? Не знаю. Але дуже гарна.
+Baby~ Who's prettier, me or the flower?	Любий~ Хто гарніший, я чи квітка?
+No matter how pretty the flower is, you are always more beautiful~	Хоч якою гарною буде квітка, ти завжди прекрасніша~
+Really? I'm that pretty? I love you, sweetie~	Справді? Я така гарна? Я кохаю тебе, любий~
+Come on now, this bores me. Let's move on.	Ну годі, мені нудно. Ходімо далі.
+[Reclining Tourist]	[Турист, що лежить]
+Wow~ This is really comfy~	Ого~ Як зручно~
+I'm having a great time just relaxing.	Я чудово проводжу час, просто відпочиваючи.
+You should lie down here too.	Ляж і ти тут.
+Once you do, you'll never want to get up.	Щойно ляжеш, більше не захочеш вставати.
+That's why I haven't moved in a whole week! Hahahaha~	Тому я й не рухався цілий тиждень! Ха-ха-ха-ха~
+He's been lying there for a week doin' nothin'...	Він лежить там цілий тиждень і нічого не робить...
+Who IS that man?	Хто ВІН такий?
+I don't want to be a lazybones like him when I grow up.	Не хочу, коли виросту, бути таким ледацюгою, як він.
+[Sarr]	[Сарр]
+They're hiding so I should seek.	Вони ховаються, тож я шукаю.
+I'll find them for sure!-	Я їх неодмінно знайду!-
+One~	Раз~
+Two~ Three~	Два~ Три~
+Four~ Five~ Six~	Чотири~ П'ять~ Шість~
+Ninty nine~ One hundred!!! Now I'm coming~	Дев'яносто дев'ять~ Сто!!! Я йду шукати~
+[Siyak]	[Сіяк]
+Hey come on, move over~ He's gonna find me~~	Гей, ну посунься~ Він мене знайде~~
+I found Siyak!! Come out, come out!!	Знайшов Сіяка!! Виходь, виходь!!
+Arrgg!! This is all your fault~!!	А-р-ргх!! Це все через тебе~!!
+[Sipo]	[Сіпо]
+Sarr won't find me here, right?	Сарр мене тут не знайде, правда?
+I found Siyak!! Come out come out!!	Знайшов Сіяка!! Виходь, виходь!!
+Hehe~ Now Siyak is IT~ I'll just keep hiding in here.	Хе-хе~ Тепер водить Сіяк~ А я посиджу тут.
+[Majya]	[Майя]
+I was playing hide-and-seek with my friends...	Я грався з друзями в хованки...
+I've been just standing here, and they haven't found me for 3 hours...	Я просто стою тут, а мене вже 3 години не знаходять...
+What should I do? Come out? I don't want to be IT...	Що робити? Вийти? Не хочу водити...
+[Ukki]	[Уккі]
+WaaWaaWaaWaaWaaWaaWaaWaaWaaWaaWaaWaaWaaWaaWaaWaaWaaWaa~	Уа-уа-уа-уа-уа-уа-уа-уа-уа-уа-уа-уа-уа-уа-уа-уа-уа-уа~
+Hey, kid...	Гей, мала...
+Mama~ Papa~ Where are youuu~ Waa~	Мамо~ Тату~ Де ви-и-и~ Уа~
+[Mum]	[Мама]
+Ukki~ Ukki~ Where did she go?	Уккі~ Уккі~ Куди вона поділася?
+I can't take my eyes of her for a second...	Не можна й на секунду очей з неї спустити...
+Ukki~	Уккі~
+[Poppa]	[Тато]
+Honey, is Ukki lost again?	Люба, Уккі знову загубилася?
+Arrgg... I can't go anywhere with her... How many times already?	А-р-ргх... З нею нікуди не поїдеш... Скільки вже разів?
+[Daddy]	[Татко]
+She's gotten lost in Luoyang, Amatsu, Moscovia, Brasilis, Kunlun,	Вона губилася в Luoyang, Amatsu, Moscovia, Brasilis, Kunlun
+and in Ayothaya...	і в Ayothaya...
+What!! It's already been 7 times including this time in Dewata... 7 times!!!!!!	Що!! Разом із цим на Dewata вже 7 разів... 7 разів!!!!!!
+[Happily Married Grandpa]	[Щасливо одружений дідусь]
+Today, I should ask my lady to	Сьогодні попрошу свою пані
+cook me some ^006400fried rice^000000.	приготувати мені ^006400смажений рис^000000.
+My wife's ^006400fried rice^000000 is	^006400Смажений рис^000000 моєї дружини
+always very special!	завжди особливий!
+It makes me love her even more.	Через нього я кохаю її ще більше.
+You can't imagine the wonderful flavor!	Ти не уявляєш, який чудовий смак!
+[Happily Married Grandma]	[Щасливо заміжня бабуся]
+In my younger days,	Замолоду
+there were many gentleman callers	було багато кавалерів,
+who wanted to court me.	що хотіли до мене залицятися.
+Yet, I met just the right guy,	Але я зустріла саме того,
+and got married.	і ми побралися.
+I asked what he likes best	Я спитала, що йому
+about me, he said it was	найбільше в мені подобається, він сказав —
+my homemade ^006400fried rice^000000	мій домашній ^006400смажений рис^000000
+And since then, he only asks me	І відтоді він просить мене
+to make ^006400fried rice^000000 for dinner.	готувати на вечерю лише ^006400смажений рис^000000.
+Over 40 years of marriage	Понад 40 років шлюбу,
+and he still doesn't get tired ot it.	а йому досі не набридло.
+I always think it was lucky	Я завжди думаю, що мені пощастило
+to be growing old with a guy	старіти з чоловіком,
+who loves what I cook.	що любить мою стряпню.
+[Adventurer Semangat]	[Шукач пригод Семангат]
+I also traveled around the World	Я теж мандрував світом,
+When I was young like you.	коли був молодим, як ти.
+^FF0000Monkey, Cuttlefish^000000	^FF0000Мавпа, каракатиця^000000,
+^FF0000Eagle, and Snake^000000,	^FF0000орел і змія^000000 —
+all were good friends I met	усі вони були добрими друзями, яких я зустрів
+during my travels.	у мандрах.
+I still have passion for adventure and traveling.	Я досі прагну пригод і мандрів.
+But, I can't just leave	Але не можу просто покинути
+my beloved wife and	кохану дружину й
+grandchildren behind...	онуків...
+You will also have something	І в тебе колись буде щось
+or someone that is as precious	чи хтось такий же дорогий
+in your heart someday.	серцю.
+[Semangat's Wife]	[Дружина Семангата]
+Where's that old man	Куди знову подівся
+gone off to again?	той старий?
+Have you seen my husband around?	Ти не бачив мого чоловіка?
+I think I saw him there..	Здається, я бачив його там..
+No I haven't..	Ні, не бачив..
+He ran away when	Він утік, коли
+I was looking for him.	я його шукала.
+Should be somewhere, telling tall tales	Мабуть, десь, як завжди, розповідає байки
+to some travelers, like always.	якимсь мандрівникам.
+on behalf of my husband.	від імені мого чоловіка.
+Please don't believe his foolish stories	Будь ласка, не вір його дурним історіям
+saying he met with ^FF0000Monkeys and Snakes^000000, or	про те, що він зустрічав ^FF0000мавп і змій^000000 чи
+that he fought alongside a ^FF0000Cuttlefish^000000.	що бився пліч-о-пліч із ^FF0000каракатицею^000000.
+He has been living here	Він прожив тут
+for entire life.	усе життя.
+Yet, always find some travelers,	Та все одно знаходить мандрівників,
+and who will listen to his made-up tales.	які слухатимуть його вигадані байки.
+Oh. Please let me know	О. Будь ласка, скажи мені,
+if you ever see him around.	якщо його побачиш.
+Isn't ^8B4513Dewata^000000 beach	Хіба пляж ^8B4513Dewata^000000
+really beautiful?	не прекрасний?
+The children always play	Діти завжди граються
+at this beach. It really	на цьому пляжі. Це справді
+reminds me of my youth.	нагадує мені юність.
+At the evening, you can see	Увечері з пляжу
+fireworks from the beach.	видно феєрверки.
+With ocean breeze, the crashing waves,	Морський бриз, шум хвиль
+and fireworks lighting the sky,	і феєрверки, що освітлюють небо, —
+the nighttime is a time of beauty here!	ніч тут — час краси!
+[Young Lady]	[Молода пані]
+When you are outside of the town,	Коли будеш за містом
+and meet ^FF0000Tiger, Monkey, or pig^000000,	й зустрінеш ^FF0000тигра, мавпу чи свиню^000000,
+make sure to avoid them.	обов'язково уникай їх.
+I haven't seen yet,	Я ще не бачила,
+but legend says there's a	але легенда каже, що є
+cruel monster named ^FF0000Leak^000000	жорстокий монстр на ім'я ^FF0000Leak^000000,
+which can transform into an animal	що може перетворюватися на тварину
+and hypnotize people into killing.	й гіпнотизувати людей, щоб убивали.
+You know the dangers of this world.	Ти ж знаєш, який небезпечний цей світ.
+It's never hurts to be careful	Обережність ніколи не завадить,
+even if it's just an urban legend.	навіть якщо це лише міська легенда.
+[Settler]	[Поселенець]
+I'm not really from ^8B4513Dewata^000000.	Я насправді не з ^8B4513Dewata^000000.
+But while traveling,	Але, мандруючи,
+I found this place...	я знайшов це місце...
+And made my decision	І вирішив
+to live in this beautiful town.	жити в цьому прекрасному місті.
+I've been happy to live here	Я щасливий жити тут,
+and to find and experience	знаходити й бачити
+all these beautiful sights.	всі ці прекрасні краєвиди.
+It's a dream come true.	Це здійснена мрія.
+Would you ever think of	А ти колись думав
+settling here too?	теж оселитися тут?
+[Dieting Lady]	[Пані на дієті]
+Ah~ I'm starving!!	Ах~ Я вмираю з голоду!!
+I should be on a diet now.	Мені зараз треба на дієту.
+Why am I still hungry?	Чому я досі голодна?
+Don't talk to me too much!!	Не говори зі мною забагато!!
+I want to try that grilled ^006400Satay^000000	Я так хочу скуштувати той ^006400Satay^000000
+so much~!!!!!	на грилі~!!!!
+Is that mouth-watering	Цей апетитний
+^006400Satay^000000 for me?	^006400Satay^000000 для мене?
+Yes, want a taste?	Так, хочеш скуштувати?
+No, it's for me!	Ні, це для мене!
+I've been so hungry~!!	Я так зголодніла~!!
+This smell of this ^006400Satay^000000	Запах цього ^006400Satay^000000
+is so good~!	такий чудовий~!
+Ah... gotta come back to my senses,	Ах... треба опам'ятатися,
+too much of a good thing is bad...	забагато доброго — теж погано...
+I should stick with my diet.	Треба дотримуватися дієти.
+Sorry, I'll give it back to you.	Вибач, віддаю тобі назад.
+Arrgg.. You are so greedy!	А-р-ргх.. Ти такий жадібний!
+Since you don't want to share.	Раз ти не хочеш ділитися.
+Anyway, I shouldn't cheat on my diet	Хай там як, не варто порушувати дієту
+even for something that looks and smells so good...	навіть заради чогось, що так гарно виглядає й пахне...
+[Dreaming Kid]	[Дитина-мрійник]
+My granny says	Моя бабуся каже,
+There was once a bird named ^FF0000Garuda^000000	що колись був птах на ім'я ^FF0000Garuda^000000,
+who flew above this town.	що літав над цим містом.
+Afterwards we had some great harvests	Після того в нас були чудові врожаї,
+and were able to live happily.	і ми жили щасливо.
+I want to see that bird	Я хочу знову побачити того птаха,
+flying above our town again!	що летить над нашим містом!
+Then my mom, dad	Тоді мама, тато,
+granny, and grandpa	бабуся й дідусь
+can be happy like the old times.	будуть щасливі, як колись.
+[Energetic Kid]	[Енергійна дитина]
+My parents used to tell me...	Батьки казали мені...
+- ^006400Son,^000000 -	- ^006400Сину,^000000 -
+- ^006400You should study hard.^000000 -	- ^006400старанно вчись.^000000 -
+- ^006400Be happy.^000000 -	- ^006400Будь щасливим.^000000 -
+- ^006400Live a slow^000000 -	- ^006400Живи неквапливим^000000 -
+- ^006400and safe life.^000000 -	- ^006400і безпечним життям.^000000 -
+- ^006400The mountain over yonder^000000 -	- ^006400Та гора вдалині^000000 -
+- ^006400will always be there for you.^000000 -	- ^006400завжди буде поруч із тобою.^000000 -
+Isn't it a great philosophy?	Хіба не чудова філософія?
+I want to live that way	Я хочу жити так,
+and become a great person,	стати великою людиною
+and help all of the people in our town	й допомогти всім людям нашого міста
+live happily ever after!	жити щасливо довіку!
+[Kid wishing to be an adult]	[Дитина, що хоче стати дорослою]
+My family has been brewing	Моя родина віддавна варить
+traditional Dewata wine for ages.	традиційне вино Dewata.
+I want to drink it myself,	Я теж хочу його скуштувати,
+but my dad says I'm too young.	але тато каже, що я замалий.
+He said I can drink it	Він сказав, що я зможу його пити,
+only after I sleep for over ^FF0000100 days^000000.	лише коли просплю понад ^FF0000100 днів^000000.
+All grown-ups love to drink	Усі дорослі люблять пити
+my dad's wine.	татове вино.
+I want to try some so bad.	Я так хочу скуштувати.
+But, what should I do...?	Але що ж мені робити...?
+I've forgotten how many ^FF0000nights^000000	Я забув, скільки ^FF0000ночей^000000
+I've already slept... boo hoo!	вже проспав... у-у-у!
+[Jaty Tribe Gatekeeper]	[Вартовий брами племені Jaty]
+Welcome to ^FF0000Jaty^000000 town.	Ласкаво просимо до міста ^FF0000Jaty^000000.
+Our tribe reveres strength and bravery.	Наше плем'я шанує силу й відвагу.
+We wish you a safe and restful time here.	Бажаємо вам безпечного й спокійного перебування тут.
+[Reserved Jaty Warrior]	[Стриманий воїн Jaty]
+I want to be the very best	Я хочу бути найкращим,
+like no one ever was.	яким ніхто ніколи не був.
+I'm learning hunting skills	Нині я вчуся
+these days. And I'm getting	мисливським умінням. І стаю
+better and better	дедалі кращим
+every day!	з кожним днем!
+I won't stop until	Я не зупинюся, доки
+I become a true warrior!	не стану справжнім воїном!
+[Excited Galten]	[Схвильований Галтен]
+I can't get beautiful	Не можу викинути з голови
+Ahat's image out of my head.	образ прекрасної Агат.
+As long as we have him,	Доки він у нас є,
+it will only be a matter of time before Sapha	це лише питання часу, коли сафи
+will rule this land.	правитимуть цією землею.
+[Sentinel]	[Вартовий]
+El Dicastes, the	El Dicastes,
+capital city of Sapha.	столиця сафів.
+The land is pretty	Місцевість досить
+rough so many outsiders can't get in. Ha ha	сувора, тож мало хто з чужинців може сюди дістатися. Ха-ха
+Hey, you are an outsider!	Гей, ти чужинець!
+I permit your entry.	Дозволяю тобі ввійти.
+But if you dare to cause trouble	Але якщо посмієш накоїти лиха,
+you won't know what hit you. Beware!	сам не зрозумієш, що тебе вдарило. Стережися!
+[Training Galten]	[Галтен на тренуванні]
+I'll be ready for anything	Я буду готовий до всього,
+if I keep up with my training every day.	якщо тренуватимуся щодня.
+Don't know what it means.	Не знаю, що це означає.
+I wonder if Ahat knows how	Цікаво, чи знає Агат, як
+hard I am training.	старанно я тренуюся.
+I am a Sapha warrior.	Я воїн сафів.
+I am never lazy with my training.	Я ніколи не лінуюся тренуватися.
+I heard this isn't training	Я чув, що це не тренажер,
+equipment but a massager	а масажер
+for trainees like me.	для учнів, як я.
+I will get great results	Я досягну чудових результатів,
+if I do my best, right?	якщо старатимуся, правда?
+[Waiting Galten]	[Галтен в очікуванні]
+Here is the Battle Station.	Це бойовий пост.
+We are all tensed up to be ready for action.	Ми всі напружені й готові до дії.
+Boring.	Нудно.
+El Dicastes is the most peaceful place in this world as long as I am here.	El Dicastes — наймирніше місце у світі, доки я тут.
+[Resting Galten]	[Галтен на відпочинку]
+Resting is always so sweet.	Відпочинок завжди такий солодкий.
+Galten can also rest while standing up like this.	Галтени можуть відпочивати й стоячи, отак.
+You say I don't look like I'm resting? But I'm already used to this.	Кажеш, я не схожий на того, хто відпочиває? Але я вже звик.
+[Resting Piom]	[Піом на відпочинку]
+Why is it so noisy when I'm trying to get rest?	Чому так галасливо, коли я намагаюся відпочити?
+[Suspicious Piom]	[Підозріливий піом]
+rumor about Ahat?	чутка про Агата?
+You first.	Ти перший.
+Oh, you do seem to know?	О, ти, схоже, знаєш?
+I need to collect information.	Мені треба зібрати відомості.
+You heard of the rumor, right?	Ти ж чув чутку, так?
+Something is fishy?	Щось тут нечисто?
+If you're not going to spill it, me neither!	Якщо ти не розкажеш, то й я ні!
+I'm only a very curious	Я лише дуже допитливий
+ordinary Piom.	звичайний піом.
+I am not going to say anything, either!	Я теж нічого не скажу!
+Can't tell what it means	Не зрозумію, що це означає
+Is it a curse??	Це прокляття??
+Too bad.	Шкода.
+Be on your	Іди своєю
+way, shoo	дорогою, киш
+[Tired Piom]	[Втомлений піом]
+If you need any	Якщо тобі потрібна
+information, you'd have better	інформація, краще звернися
+luck with the Cat Merchant than wandering around here.	до кота-торговця, ніж блукати тут.
+But of course you'll have to pay the price.	Але, звісно, доведеться заплатити.
+I feel so stiff...	Я такий задубілий...
+I will need another dose of Bradium.	Мені потрібна ще доза Bradium.
+I think the effects are weaker than before,	Здається, дія слабша, ніж раніше,
+or is it just me?	чи це лише мені так здається?
+I think I look better in	Думаю, мені краще личить
+robes than in leather.	мантія, ніж шкіра.
+I may have to change to knitting.	Може, доведеться перейти в кніти.
+But mining does seem to suit me.	Але гірництво мені, схоже, пасує.
+I'll be rejected again, right?	Мені знову відмовлять, правда?
+[Eating Adventurer]	[Шукач пригод за їжею]
+Hey, do you have any emergency rations on you from Midgard?	Гей, у тебе немає з собою недоторканного запасу з Midgard?
+I came all the way here with a hungry stomach because I heard there was a Midgard pub but I've never tasted this food anywhere in Midgard.	Я прийшов аж сюди з порожнім шлунком, бо чув, що тут шинок Midgard, але такої їжі я ніде в Midgard не куштував.
+No, I'm sure nobody in Midgard would want to try this.	Ні, певен, ніхто в Midgard не захотів би це куштувати.
+I really would like a nice hot meal.	Так хочеться гарячої страви.
+I go to this great little restaurant in Geffen often and I really miss that place now.	Я часто ходжу в чудовий ресторанчик у Geffen і зараз дуже за ним сумую.
+[Venknick]	[Венкнік]
+Oh feels so refreshed.	О, як освіжає.
+The refined Bradium was the best ever. Do you want to try some?	Очищений Bradium був найкращим за всі часи. Хочеш скуштувати?
+[Thrilled Piom]	[Захоплений піом]
+Ahat is the one	Агат — єдина
+and only Sapha pride.	гордість сафів.
+We have plenty of Bradium	У нас удосталь Bradium
+because of him!	завдяки йому!
+You don't feel his	Ти не відчуваєш його
+blessing?	благословення?
+[Serious Venknick]	[Серйозний венкнік]
+A sudden increase in Bradium production.	Раптове зростання видобутку Bradium.
+Why?	Чому?
+I will have to get more factory lines running.	Доведеться запустити більше виробничих ліній.
+I'm Dior, your kind guide for El Dicastes.	Я Діор, ваш привітний гід El Dicastes.
+You may submit your civil complaints here.	Тут можна подати громадянські скарги.
+Civil services and El Dicastes zones are managed in the Situation Room upstairs.	Громадянськими службами й зонами El Dicastes керують із ситуаційної кімнати нагорі.
+The Administrative Office is located on the top floor and handles very important matters.	Адміністративний офіс на верхньому поверсі, там вирішують дуже важливі справи.
+The Archive Room is in the lower level where you can obtain a vast amount of information.	Архів на нижньому рівні, там можна отримати безліч відомостей.
+By the way, you may use the elevator in the back to go to the other floors.	До речі, на інші поверхи можна піднятися ліфтом позаду.
+Oh, you didn't ask?	О, ви не питали?
+But since I'm Dior, the kind guide. He he.	Але ж я Діор, привітний гід. Хе-хе.
+- The guide looks at you with an alert expression. -	- Гід насторожено дивиться на тебе. -
+[Talkative Piom]	[Балакучий піом]
+At my factory	На моїй фабриці
+we not only refine Bradium,	ми не лише очищаємо Bradium,
+but we also produce various	а й виробляємо різні
+tools for daily use.	побутові речі.
+We manufacture war supplies	Тут ми також виробляємо
+here too.	військове спорядження.
+You! We met in Manuk, didn't we?	Ти! Ми бачилися в Manuk, правда?
+I've come to pick up the weapon I ordered.	Я прийшов забрати замовлену зброю.
+[Free Knit]	[Вільний кніт]
+As long as we have a steady	Доки в нас є стабільне
+supply of Bradium	постачання Bradium,
+Saphas can live forever.	сафи можуть жити вічно.
+Our childhood lasts 10 years,	Наше дитинство триває 10 років,
+which is short.	а це мало.
+[Free Venknick]	[Вільний венкнік]
+At least we have plenty of Bradium.	Принаймні Bradium у нас удосталь.
+Look,	Дивись,
+You can see Bradium	Bradium видно
+everywhere you go.	скрізь, куди не піди.
+The thing rolling around is a gem,	Те, що там котиться, — коштовний камінь,
+but why are you interested in it?	але чому він тебе цікавить?
+[Excited Piom]	[Схвильований піом]
+Have you seen Ahat?	Ти бачив Агата?
+His popularity here in El Discastes is phenomenal!	Тут, в El Dicastes, він неймовірно популярний!
+[Favorable Knit]	[Прихильний кніт]
+Unlike the Laphine, we Saphas	На відміну від лафінів, ми, сафи,
+are a very close community.	дуже згуртована громада.
+We start by living together in common facilities after we are born.	Народившись, ми починаємо жити разом у спільних приміщеннях.
+That is why all Saphas are like family.	Тому всі сафи — як родина.
+We never have any quarrels between classes.	У нас ніколи немає сварок між класами.
+[Limpy Piom]	[Кульгавий піом]
+They say there is a	Кажуть, у Manuk
+war going on with the Splendide in Manuk.	війна зі Splendide.
+I hope everything goes well.	Сподіваюся, все буде гаразд.
+I hope it doesn't come all	Сподіваюся, вона не дійде
+the way to the capital city here.	аж до столиці.
+[Complaining Galten]	[Галтен, що скаржиться]
+That crazy Vanknick always	Той божевільний Венкнік завжди
+talks about the legend of that statue.	говорить про легенду тієї статуї.
+Have you ever talked	Ти колись
+to him?	з ним говорив?
+Then you don't know about the legend behind the statue?	То ти не знаєш легенди тієї статуї?
+Then, I don't know what to talk about with you.	Тоді не знаю, про що з тобою говорити.
+You also fell for that crazy man.	Ти теж повівся на того божевільного.
+Just forget about it quickly for your own good.	Для власного ж добра швидше про це забудь.
+[Crazy Venknick]	[Божевільний венкнік]
+At only 5000 Zeny	Лише за 5000 Zeny
+I will tell you the sad legend behind that statue.	я розповім сумну легенду тієї статуї.
+Give 5000 Zeny.	Дати 5000 Zeny.
+Don't give 5000 Zeny.	Не давати 5000 Zeny.
+Don't come back with regrets.	Не повертайся з жалем.
+no legend to share with	жодної легенди для
+the poor.	бідних.
+What is the sad legend?	Яка сумна легенда?
+I asked what the sad legend is about!	Я питав, про що сумна легенда!
+I don't believe in legends.	Я не вірю в легенди.
+Was I tricked?	Мене обдурили?
+You feel outraged at being tricked.	Ти обурений тим, що тебе обдурили.
+[Worried Piom]	[Стурбований піом]
+I haven't seen my friends for the last few hours.	Я не бачив друзів уже кілька годин.
+It's about time for them to have	Їм уже час отримати
+their Bradium. Hmm..	свій Bradium. Гм..
+[Lost Galten]	[Загублений галтен]
+I've been living as a Piom for too long	Я надто довго жив піомом,
+now it's like a bad habit.	тепер це як шкідлива звичка,
+and I find myself here all the time.	і я весь час опиняюся тут.
+Administrative Office	Адміністративний офіс
+[North] Prison	[Північ] В'язниця
+[West] Clinic	[Захід] Клініка
+[Eclage Guard]	[Вартовий Eclage]
+This path will take you to the lower parts of Eclage. You'll find a prison and a clinic there.	Ця дорога веде до нижніх частин Eclage. Там в'язниця й клініка.
+[Receptionist]	[Реєстраторка]
+Welcome to Eclage Clinic.	Ласкаво просимо до клініки Eclage.
+Save Location	Зберегти місце
+Rest	Відпочити
+Finish the conversation	Завершити розмову
+Clinic has been set as your save point. Be careful though~	Клініку встановлено як точку збереження. Але будьте обережні~
+Restore your mind and body at our clinic. It's filled with Eclage's clean energy.	Відновіть розум і тіло в нашій клініці. Вона сповнена чистої енергії Eclage.
+We charge 1 Splendide Coin normally, but we offer a special discount for travelers. Your total is 5,000 zeny. 	Зазвичай ми беремо 1 Splendide Coin, але для мандрівників особлива знижка. Разом 5,000 zeny. 
+Pay with Splendide Coin	Заплатити Splendide Coin
+Pay with Zeny	Заплатити Zeny
+Forget it	Не треба
+It seems like you don't have enough coins. Would you check your account again, please?	Схоже, у вас бракує монет. Перевірте, будь ласка, ще раз.
+Make yourself at home~	Почувайтеся як удома~
+Looks like you don't have enough resources to proceed. Do you mind checking your account again?	Схоже, у вас бракує коштів, щоб продовжити. Перевірте, будь ласка, ще раз.
+[Injured Laphine]	[Поранений лафін]
+Ooww...	Ой-ой...
+Where...am...I?	Де...я?
+[Doctor]	[Лікар]
+You're at a clinic. Don't worry.	Ти в клініці. Не хвилюйся.
+We stopped the bleeding and cast emergency spells.	Ми зупинили кровотечу й наклали невідкладні закляття.
+You were bleeding a lot. That was close, you know.	Ти втратив багато крові. Було на волосині, знаєш.
+What, no, I...I don't feel anything...what's going on?	Що, ні, я...я нічого не відчуваю...що відбувається?
+Umm...the arrow damaged your wing pretty badly...	Е-е...стріла сильно пошкодила твоє крило...
+...what do you mean?	...що ви маєте на увазі?
+Well...I was going to tell you after you recover, but you should know. You can't decorate the Yai anymore. 	Що ж...я збирався сказати після одужання, але тобі варто знати. Ти більше не зможеш прикрашати Yai. 
+In other words, you injured your wing. The arrow went through the most critical part in the wing.	Інакше кажучи, ти пошкодив крило. Стріла пройшла крізь найважливішу частину крила.
+What? No way...please...doctor!! No!!	Що? Не може бути...будь ласка...лікарю!! Ні!!
+[Dolangmal]	[Долангмал]
+Hey~! Hi human~ This is Mr. Dolangmal. kakaka~	Гей~! Привіт, людино~ Це пан Долангмал. Ка-ка-ка~
+We are sent to here to take you to the heaven of cats, ^A2314BMalangdo^000000.	Нас прислали, щоб відвезти тебе до котячого раю, ^A2314BMalangdo^000000.
+How is that? The crowded city of Prontera is good, but why don't you go our heaven of the cats, ^A2314BMalangdo^000000?	Ну як? Людне місто Prontera непогане, але чому б тобі не поїхати до нашого котячого раю, ^A2314BMalangdo^000000?
+Why don't you go to ^A2314BMalangdo^000000? That place is better than Geffen, where there are only crowds of simple honest wizards.	Чому б не поїхати до ^A2314BMalangdo^000000? Там краще, ніж у Geffen, де самі натовпи простих чесних чарівників.
+The fresh air of Payon is not bad, but why don't you go better place like the heaven of the cats, ^A2314BMalangdo^000000?	Свіже повітря Payon непогане, але чому б не поїхати в краще місце, як-от котячий рай, ^A2314BMalangdo^000000?
+^A2314BMalangdo^000000~ Go~ Go~	^A2314BMalangdo^000000~ Уперед~ Уперед~
+What!? You don't want to go ^A2314BMalangdo^000000? Chet!	Що!? Не хочеш до ^A2314BMalangdo^000000? Тьху!
+You're such an annoying guy. If you don't go, why did you talk to me... but...	Ти такий набридливий. Якщо не поїдеш, навіщо було зі мною говорити... але...
+^9E1837Admiral Tomas^000000 said to kidnap humans... No... Bring them politely?	^9E1837Адмірал Томас^000000 сказав викрадати людей... Ні... Ввічливо привозити?
+Anyway, I got you. Whenever you want to go, just tell me.	Хай там як, я тебе зрозумів. Коли захочеш поїхати, просто скажи.
+Ok! I like your attitude. Full of passion.	Гаразд! Мені подобається твій настрій. Сповнений пристрасті.
+Now, before you go ^A2314BMalangdo^000000, let me give you some warnings.	Тепер, перш ніж поїдеш до ^A2314BMalangdo^000000, дам тобі кілька попереджень.
+First!! It is natural that when you arrive on ^A2314BMalangdo^000000, you should notify ^9E1837Admiral Tomas^000000 that you are here.	По-перше!! Цілком природно, що, прибувши на ^A2314BMalangdo^000000, ти маєш повідомити ^9E1837адмірала Томаса^000000 про свій приїзд.
+If you don't do that, you might be attacked by scary and wild cats when you walk through dark streets.	Якщо цього не зробиш, на тебе можуть напасти страшні дикі коти, коли йтимеш темними вулицями.
+Secondly!! This ^A2314BMalangdo^000000 is absolutely our island of cats, even though we open to humans.	По-друге!! Цей ^A2314BMalangdo^000000 — безперечно наш котячий острів, хоч ми й відкриті для людей.
+We have a personality... no... no... respect us like one catality because we are cats.	У нас є особистість... ні... ні... поважай нас як котячість, бо ми коти.
+And the next one is...	А наступне...
+Dolangmal proceeds and gives hundreds of warnings.	Долангмал продовжує й дає сотні попереджень.
+Ok! Those are all the warnings!! They're easy and simple... right? Can you remember them?	Гаразд! Це всі попередження!! Вони легкі й прості... правда? Запам'ятаєш?
+Remember his warnings	Запам'ятати його попередження
+Can't remember	Не можу запам'ятати
+Ok! Do not bite two mice with one mouth. ^9E1837Admiral Tomas^000000 is located at the ^A2314Bcenter of the ship in Malangdo^000000.	Гаразд! Не кусай двох мишей одним ротом. ^9E1837Адмірал Томас^000000 — ^A2314Bпосеред корабля на Malangdo^000000.
+Don't forget to give him notice of your arrival.	Не забудь повідомити його про свій приїзд.
+Alright. Let's go to the heaven of the cats, ^A2314BMalangdo^000000~	Гаразд. Вирушаймо до котячого раю, ^A2314BMalangdo^000000~
+What!? Can't you keep these easy rules? Chet!	Що!? Не можеш дотримуватися цих легких правил? Тьху!
+You're such an annoying guy. If you can't keep these, why didn't you tell me during our conversation? I told you everything... but..	Ти такий набридливий. Якщо не можеш їх дотримуватися, чому не сказав під час розмови? Я ж усе розповів... але..
+Anyway, I got you. Just tell me whenever you want to go.	Хай там як, я тебе зрозумів. Просто скажи, коли захочеш поїхати.
+Uh? You must be the one from last time...? Alright. Did you visit ^A2314BMalangdo^000000?	Е? Ти, мабуть, той, що минулого разу...? Гаразд. Ти відвідав ^A2314BMalangdo^000000?
+Take me to ^A2314BMalangdo^000000 again	Відвези мене до ^A2314BMalangdo^000000 знову
+I have visited	Я відвідав
+I really want to send you there, but I can't because of the policy. It is difficult to send people who have visited ^A2314BMalangdo^000000 already.	Я дуже хочу тебе туди відправити, але не можу через правила. Тих, хто вже відвідав ^A2314BMalangdo^000000, відправляти складно.
+And that was roughly it... It's supposed to be rule 53...	І це приблизно все... Це має бути правило 53...
+Actually, let me tell you rule 53. I am an indulgent cat.	Взагалі-то, розповім тобі правило 53. Я поблажливий кіт.
+If you want to go back to ^A2314BMalangdo^000000, take the ship at Izlude or Alberta.	Якщо хочеш повернутися на ^A2314BMalangdo^000000, сідай на корабель в Izlude або Alberta.
+If you enjoy that pleasant sea trip, you will arrive at the heaven of cats, ^A2314BMalangdo^000000.	Насолодившись приємною морською подорожжю, прибудеш до котячого раю, ^A2314BMalangdo^000000.
+So easy! Isn't it? Well, good bye~	Так просто! Правда? Що ж, бувай~
+How was it? You liked it? I knew it. Kakaka~	Ну як? Сподобалося? Я так і знав. Ка-ка-ка~
+Ah! I just want to make sure...	А! Хочу лише переконатися...
+Again, if you want to go back to ^A2314BMalangdo^000000, do you know where to take a ship at Izlude or Alberta?	Ще раз: якщо хочеш повернутися на ^A2314BMalangdo^000000, ти знаєш, де сісти на корабель в Izlude чи Alberta?
+Hm~ You might know because you're a smart person. Well, see you again~	Гм~ Мабуть, знаєш, ти ж розумна людина. Що ж, до зустрічі~
+Let him sleep	Хай спить
+[Odgnalam]	[Одгналам]
+Meow? Huh?	Мяу? Га?
+You are a hero of cat's fleet. Your activity is the legend between us.	Ти герой котячого флоту. Твої діяння — легенда серед нас.
+As you are a hero of the cat fleet let me send you to ^A2314BMalangdo^000000 for free.	Оскільки ти герой котячого флоту, я безкоштовно відправлю тебе на ^A2314BMalangdo^000000.
+Send me to Malangdo!	Відправ мене на Malangdo!
+Have a comfortable trip... Alright let's go~	Приємної подорожі... Гаразд, вирушаймо~
+Money? Where is the money? You can't go anywhere without the money. Shame on you.	Гроші? Де гроші? Без грошей нікуди не поїдеш. Сором тобі.
+Let me send you right away. Let's go~	Зараз відправлю. Вирушаймо~
+[Kong]	[Конг]
+Did you have fun in Malangdo?	Тобі сподобалося на Malangdo?
+The fleet has a service to Izlude and Alberta.	Флот ходить до Izlude й Alberta.
+The fee of ship is only 1000 zeny, where do you want to go?	Плата за корабель лише 1000 zeny, куди хочеш?
+You have a connection with our fleet. Apply special price 999 zeny. Where do you want to go?	У тебе зв'язки з нашим флотом. Особлива ціна 999 zeny. Куди хочеш?
+Wow~ You contributed to our fleet a lot. Alright!! Special discount price 500 zeny. Where do you want to go?	Ого~ Ти багато зробив для нашого флоту. Гаразд!! Особлива знижка — 500 zeny. Куди хочеш?
+Ah... You are the legendary hero of our cat's fleet.	А... Ти легендарний герой нашого котячого флоту.
+We can't charge the hero of our fleet. What is your destination?	Ми не можемо брати плату з героя нашого флоту. Куди прямуєш?
+Have a comfortable trip.	Приємної подорожі.
+You see a lazy cat standing on a chair.	Ти бачиш ледачого кота, що стоїть на стільці.
+You guess that this is the Innkeeper.	Здогадуєшся, що це господар заїжджого двору.
+Umm... Can I rest here?	Е-е... Можна тут відпочити?
+Psst... Can I save here?	Пс-с... Можна тут зберегтися?
+[Innkeeper]	[Господар заїжджого двору]
+Uh, sure you can use this hammock if you give me ^FF00005 Malangdo Cans^000000.	Е, звісно, можеш скористатися цим гамаком, якщо даси ^FF00005 Malangdo Can^000000.
+Now relax.	А тепер розслабся.
+This ain't no charity.	Тут тобі не благодійність.
+Let me know if you want to relax.	Скажи, якщо захочеш розслабитися.
+Location saved. We should keep company, haha~	Місце збережено. Тримаймося разом, ха-ха~
+Sometimes you just have to relax.	Інколи треба просто розслабитися.
+- Wow, this is the laziest cat ever. -	- Ого, це найледачіший кіт у світі. -
+[Minstrel]	[Менестрель]
+Boy, that lazy cat makes me want to just nap all day long.	Ох, від цього ледачого кота хочеться просто дрімати цілий день.
+He makes life look so simple.	З ним життя здається таким простим.
+[Wanderer]	[Мандрівник]
+The cats living in here are so energetic.	Коти тут такі енергійні.
+Is it weird that they make me want to dance all day?	Хіба дивно, що від них хочеться танцювати цілий день?
+La di dah di dah~!	Ла-ді-да-ді-да~!
+[Cat Trainer]	[Дресирувальниця котів]
+Ooo~ their soft puffy tails and soft fur~	О-о-о~ їхні м'які пухнасті хвости й м'яке хутро~
+I can't stand it, this is heaven~~!!	Не можу встояти, це рай~~!!
+My hidden card, ^FF0000Silvervine Fruit^000000, can make all cats in Malangdo my slaves~ haha!	Мій козир, ^FF0000Silvervine Fruit^000000, може зробити всіх котів Malangdo моїми рабами~ ха-ха!
+^FF0000Silvervine Fruit^000000?	^FF0000Silvervine Fruit^000000?
+It is such a rare item!	Це такий рідкісний предмет!
+I can barely get it.	Я ледве можу його дістати.
+But these cudly cats can't resist it~	Але ці милі коти не можуть йому опиратися~
+Where can I get ^FF0000Silvervine Fruit^000000?	Де дістати ^FF0000Silvervine Fruit^000000?
+Why would I tell you when I can barely get it?	Навіщо мені тобі казати, коли я сама ледве його дістаю?
+I wouldn't even tell you for all the zeny in the world~!	Не скажу навіть за всі zeny світу~!
+All the Malangdo cats are mine~!	Усі коти Malangdo мої~!
+Muahahahaha~	Му-ха-ха-ха-ха~
+With enough ^FF0000Silvervine Fruit^000000 I can be a queen in Malangdo~ ohhhh!!!	Маючи досить ^FF0000Silvervine Fruit^000000, я можу стати королевою Malangdo~ о-о-о!!!
+This is my little secret called	Це моя маленька таємниця на ім'я
+^FF0000Silvervine Fruit^000000. I can use	^FF0000Silvervine Fruit^000000. Нею я можу
+it to make the Malangdo cats my	зробити котів Malangdo своїми
+slaves~ muahahahaha~!	рабами~ му-ха-ха-ха-ха~!
+Hmm, I guess it's no wonder you don't know.	Гм, мабуть, не дивно, що ти не знаєш.
+These Malangdo cats can't resist it.	Ці коти Malangdo не можуть йому опиратися.
+But it's too rare of an item to get so you shouldn't bother trying to find it.	Але цей предмет надто рідкісний, тож не варто й намагатися його шукати.
+Actually, it's simple. You just...	Насправді все просто. Ти просто...
+Hey, you almost made me tell my secret.	Гей, ти мало не змусив мене розкрити таємницю.
+One day these cats will be mine.	Колись ці коти будуть мої.
+I can be a king in Malangdo~ ohhh~!	Я можу стати королем Malangdo~ о-о-о~!
+[Optamara Crew]	[Матрос Optamara]
+Hey, there!	Гей, привіт!
+It's 10,000 Zeny to go to Port Malaya. Interested?	До Port Malaya — 10,000 Zeny. Цікавить?
+About Port Malaya.	Про Port Malaya.
+Go to Port Malaya.	Вирушити до Port Malaya.
+Port Malaya is a small village you could reach by sailing southwest from Alberta.	Port Malaya — маленьке селище, до якого можна доплисти на південний захід від Alberta.
+I couldn't visit the village because they had some issues there but now it seems all is clear!	Я не міг відвідати селище, бо там були якісь проблеми, але тепер, схоже, усе гаразд!
+I don't know for sure but it was a village that's like a comfortable and cozy park.	Точно не знаю, але це було селище, схоже на зручний і затишний парк.
+I was this close to not coming back to cozy Alberta again.	Я мало не лишився там і не повернувся до затишної Alberta.
+I'm sure you'll feel the same once you reach Port Malaya.	Певен, ти відчуєш те саме, коли дістанешся Port Malaya.
+Oh God!!	О Боже!!
+You don't know how far it is from here. Of course it's not free. Please come back with 10,000 Zeny. Sorry!	Ти не уявляєш, як це далеко. Звісно, не безкоштовно. Приходь із 10,000 Zeny. Вибач!
+Heading for Port Malaya!!	Курс на Port Malaya!!
+Adventurers these days act like they are busy. Come back when you have the time and we could go visit Port Malaya together.	Нинішні шукачі пригод поводяться так, ніби страшенно зайняті. Приходь, коли матимеш час, і ми разом відвідаємо Port Malaya.
+I think the village is still busy. Done with your visit? There is always a ship heading for Alberta.	Здається, у селищі досі неспокійно. Уже все оглянув? До Alberta завжди ходить корабель.
+I think a nameless adventurer helped take a load off the villagers' minds. Yahoo! Would you like to go back to Alberta?	Здається, якийсь безіменний шукач пригод зняв тягар із душ селян. Ура! Хочеш повернутися до Alberta?
+Would you like to go back to Alberta with me?	Хочеш повернутися зі мною до Alberta?
+Return.	Повернутися.
+Do not return.	Не повертатися.
+Great! Let's leave now for Alberta!!	Чудово! Вирушаймо до Alberta!!
+That's okay. Come here if you ever want to go back to Alberta.	Нічого. Приходь сюди, якщо захочеш повернутися до Alberta.
+[Inn Keeper]	[Господар заїжджого двору]
+Oh my! Visiting?	Ой! У гості?
+What bad timing. The village is a bit unorganized at the moment so I'm actually closed. Sorry.	Невдалий час. У селищі зараз трохи безладно, тож я, власне, зачинений. Вибачте.
+So you are the adventurer villagers are talking about? I reopened my inn thanks to you. Thank you.	То ви той шукач пригод, про якого говорять селяни? Завдяки вам я знову відкрив заїжджий двір. Дякую.
+This is Port Malaya's best inn, 'Cabin in the City'.	Це найкращий заїжджий двір Port Malaya, «Хатинка в місті».
+Come for a rest? Lodging will be 5,000 Zeny.	Прийшли відпочити? Ночівля коштує 5,000 Zeny.
+Store.	Зберегтися.
+Lodge. - 5,000z	Переночувати. - 5,000z
+Successfully stored. See you next time.	Успішно збережено. До наступного разу.
+Sorry. I think you are a bit short.	Вибачте. Здається, вам трохи бракує.
+Hope you enjoy your stay.	Сподіваюся, вам сподобається тут.
+The unidentified creature gets a glimpse of you, blushes and then disappears.	Невідома істота кидає на тебе погляд, червоніє й зникає.
+The unidentified creature gets a glimpse of you and disappears.	Невідома істота кидає на тебе погляд і зникає.
+The unidentified creature looks at you and runs away.	Невідома істота дивиться на тебе й тікає.
+You're not from around here? Take care of yourself.	Ти не тутешній? Бережи себе.
+I'm worried because my daughter-in-law is pregnant. I hope nothing goes wrong.	Я хвилююся, бо моя невістка вагітна. Сподіваюся, нічого не станеться.
+I heard there is an outsider that is helping the village.	Я чула, що є чужинець, який допомагає селищу.
+Then my daughter-in-law will be safe.	Тоді моя невістка буде в безпеці.
+I will cheer for their forbidden love.	Я вболіватиму за їхнє заборонене кохання.
+I'm worried about my pregnant daughter-in-law. Hope Meoneonuncle won't bother her.	Я хвилююся за вагітну невістку. Сподіваюся, Meoneonuncle її не потурбує.
+Meoneonuncle?	Meoneonuncle?
+Not from around here? Let me tell you why even a foreigner like you should be careful.	Ти не тутешній? Розповім, чому навіть такому чужинцеві, як ти, варто бути обережним.
+Meoneonuncle was a woman who lived in Port Malaya long ago. She married a decent man and also had a baby.	Meoneonuncle була жінкою, що давно жила в Port Malaya. Вона вийшла заміж за порядного чоловіка й мала дитину.
+But happiness never lasts forever, right? The baby was miscarried from an accident...	Але щастя не триває вічно, правда? Через нещасний випадок вона втратила дитину...
+She eventually passed away after grieving over her lost baby for days.	Зрештою вона померла, днями оплакуючи втрачену дитину.
+That is a sad story.	Сумна історія.
+Meoneonuncle then started to appear in spirit and take away babies from pregnant women in the village.	Відтоді Meoneonuncle почала з'являтися як дух і забирати дітей у вагітних жінок селища.
+If you ever walk around Port Malaya at night...	Якщо колись гулятимеш Port Malaya вночі...
+And hear either tik-tik or wak-wak, be cautious because that is the sound of Meoneonuncle's wings flapping.	І почуєш «тік-тік» чи «вак-вак», стережися, бо це звук крил Meoneonuncle.
+[Drumming Young Man]	[Юнак із барабаном]
+Ugh... it's just like that time before...	Ох... усе як того разу...
+When the moon was swallowed. Argh!	Коли проковтнули місяць. А-а-ах!
+I think the village was saved by a nameless adventurer.	Здається, селище врятував безіменний шукач пригод.
+Phew... I thought Bakonawa appeared again.	Фух... Я думав, знову з'явився Bakonawa.
+Bakonawa is also known as the 'monster that swallows the moon' in Port Malaya.	У Port Malaya Bakonawa також відомий як «монстр, що ковтає місяць».
+But I know that Bakonawa could also 'swallow people', too.	Але я знаю, що Bakonawa може «ковтати й людей».
+Huk! Then isn't it dangerous?	Ох! То це ж небезпечно?
+Ha ha ha. There is a way to stop Bakonawa from swallowing a person.	Ха-ха-ха. Є спосіб завадити Bakonawa проковтнути людину.
+Yes, there is a weakness to even the worst monster that swallowed 6 moons already.	Так, навіть у найгіршого монстра, що вже проковтнув 6 місяців, є слабке місце.
+Wow. What is it?	Ого. Яке?
+He is sensitive to noise so when he's about to swallow the moon!!	Він чутливий до шуму, тож коли він збирається проковтнути місяць!!
+That's your chance!! It doesn't matter what kind of noise!! Whether it's a caldron, symbol, drum, pot or fry pan, just keep on making noise.	Це твій шанс!! Неважливо, який шум!! Казан, тарілки, барабан, горщик чи сковорідка — просто шуми й шуми.
+Then Bakonawa will get surprised, spit out the moon and run away!	Тоді Bakonawa злякається, виплюне місяць і втече!
+Carry a drum around with you. You'll find it handy.	Носи з собою барабан. Знадобиться.
+[Port Guard]	[Портовий вартовий]
+The village is chaotic these days. Is it okay for me to be off like this?	У селищі нині безлад. Чи можна мені отак відпочивати?
+The village is somewhat stable now but you should still be careful walking around at night.	У селищі вже відносно спокійно, але вночі все ж варто гуляти обережно.
+What!! Port all clear!!	Що!! У порту все чисто!!
+Huh? You're not the captain? You scared me. Shoot! Ah, right! I received an official document for travelers.	Га? Ви не капітан? Ви мене налякали. Чорт! А, так! Я отримав офіційний документ для мандрівників.
+What document?	Який документ?
+It says that travelers should be careful of monsters when walking in the village at night.	Там сказано, що мандрівникам варто стерегтися монстрів, гуляючи селищем уночі.
+Buwaya don't come to the village often but there are cases when they snatch people in the boxes they carry at night.	Buwaya нечасто приходять у селище, але бувають випадки, коли вони вночі хапають людей у скрині, які носять.
+Huh?! And it says here that a monster named Wokwok especially visits the village often at night and should be avoided.	Га?! А ще тут сказано, що монстр на ім'я Wokwok особливо часто навідується в селище вночі, і його слід уникати.
+Is there any way to prevent them from coming?	Чи є спосіб завадити їм приходити?
+Be careful at night!	Будьте обережні вночі!
+They say you can attack Buwaya's weak point inside the box they carry if you ever get caught in one.	Кажуть, якщо потрапиш у скриню Buwaya, можна вдарити по його слабкому місцю всередині.
+And you should run into the nearest building when you hear Wokwoks wings fluttering from afar.	А коли почуєш здалеку тріпотіння крил Wokwok, біжи до найближчої будівлі.
+But if the fluttering sound is small or if you don't hear anything, let's just say you should prepare for attack and wish for luck.	Але якщо тріпотіння тихе чи ти нічого не чуєш, скажімо так: готуйся до нападу й сподівайся на удачу.
+[Little Girl]	[Дівчинка]
+I'm scared but I have to visit the fairy in the forest.	Мені страшно, але я мушу відвідати фею в лісі.
+He he. Father said I can visit the fairy in the forest when the village calms down.	Хі-хі. Тато сказав, що я зможу відвідати фею в лісі, коли в селищі стане спокійно.
+'I planted a pair of pear trees in the yard.'	«На подвір'ї — дві груші, дві груші для Петрусі.»
+Father said I won't catch skin diseases once I'm friends with the fairy from the forest.	Тато сказав, що я не захворію на шкірні хвороби, коли подружуся з феєю з лісу.
+What is this fairy?	Що це за фея?
+Encan'to! Encan'to fairies live in big trees or rocks in the forest. There are boy fairies and girl fairies...	Encan'to! Феї Encan'to живуть у великих деревах чи каменях у лісі. Є феї-хлопчики й феї-дівчатка...
+But boy fairies are prettier. Why is that?	Але феї-хлопчики гарніші. Чому так?
+[Little Kid]	[Малюк]
+My mom told me not to play outside because its dangerous. Why?	Мама сказала не гратися надворі, бо небезпечно. Чому?
+My mom told me I can play but only in Port Malaya.	Мама сказала, що гратися можна, але тільки в Port Malaya.
+He he. But I never thought of going outside of Port Malaya.	Хі-хі. Але я ніколи й не думав виходити з Port Malaya.
+I heard someone took Jejelings hat in Baryo Mahiwaga.	Я чув, що хтось забрав капелюх Джеджелінга в Baryo Mahiwaga.
+Oh wait! This was suppose to be a secret. Shsh! Please pretend you didn't hear me.	Ой, стривай! Це ж мала бути таємниця. Тс-с! Будь ласка, вдай, що ти нічого не чув.
+I think someone is stealing all the hats in the village.	Здається, хтось краде всі капелюхи в селищі.
+The hat my mom washed yesterday disappeared. Our neighbor's hat also disappeared a few days ago.	Капелюх, що мама вчора випрала, зник. Капелюх нашого сусіда теж зник кілька днів тому.
+Hmm... do you think Jejeling took it?	Гм... як гадаєш, це Джеджелінг узяв?
+I visited a friend in Baryo Mahiwaga and he said he saw Jejeling wearing the missing hat...	Я відвідав друга в Baryo Mahiwaga, і він сказав, що бачив Джеджелінга в тому зниклому капелюсі...
+[Local]	[Місцевий]
+Hmm... is it time to be careful of the witches' curse?	Гм... чи не час стерегтися прокляття відьом?
+Beware of Mongkukurums needle, foreigner.	Стережися голки Mongkukurum, чужинцю.
+Welcome to Port Malaya, foreigner..	Ласкаво просимо до Port Malaya, чужинцю..
+The village is chaotic these days. If you see someone with red eyes, try not to stare at their eyes.	У селищі нині безлад. Якщо побачиш когось із червоними очима, намагайся не дивитися йому в очі.
+The village is chaotic these days. Looks like Mongkukurum is back in the village.	У селищі нині безлад. Схоже, Mongkukurum повернулася в селище.
+Mongkukurum?	Mongkukurum?
+A monster that is also called witch. Looks like a person and also wears clothes.	Монстр, якого ще звуть відьмою. Схожа на людину й навіть носить одяг.
+Mongkukurum makes a doll out of the people it sees and curses it with needles.	Mongkukurum робить ляльку з людини, яку побачить, і проклинає її голками.
+Is there a way to recognize this monster?	Як розпізнати цього монстра?
+There is one way. All Mongkukurum have red eyes.	Є один спосіб. У всіх Mongkukurum червоні очі.
+You can recognize them by their eyes but! You must remember one thing.	Їх можна розпізнати за очима, але! Ти мусиш пам'ятати одне.
+You will be captivated by Mongkukurum if you stare at their eyes too long.	Якщо надто довго дивитися їм в очі, Mongkukurum тебе зачарує.
+Never ever stare into their eyes for too long.	Ніколи-ніколи не дивися їм в очі надто довго.
+Foreigners are not welcomed that much when our village is chaotic like these days.	Коли в селищі безлад, як нині, чужинцям тут не дуже раді.
+You are out of luck visiting the village at a time like this and not being welcomed.	Тобі не пощастило прийти в селище саме тоді, коли тобі не раді.
+Tsk, tsk... Must be a person that isn't worthy of a Jellopy.	Тц-тц... Мабуть, людина, що не варта й Jellopy.
+You must also look out to see if Bangungot lives in a tree you are about to cut down.	А ще стеж, чи не живе Bangungot у дереві, яке збираєшся зрубати.
+Because strange things happen if logs from trees that Bangungot lived in are used as building pillars.	Бо коли колоди з дерев, де жив Bangungot, ідуть на опори будинків, коїться дивне.
+What happens?	Що коїться?
+Well, for a Bangungot, it means losing its home so they get vengeful.	Ну, для Bangungot це означає втратити дім, тож він стає мстивим.
+When you try to sleep near the pillar, it will keep awake by playing pranks at first.	Коли спробуєш заснути біля опори, він спершу не даватиме спати, бешкетуючи.
+But as time goes by and their vengeance grows, they sit on top of you until you suffocate.	Але з часом, коли його помста росте, він сідає на тебе, доки не задихнешся.
+Oh, gosh...	Ох, боже...
+Ha ha ha. There are no Bangungots in normal pillars, so don't lose sleep over it.	Ха-ха-ха. У звичайних опорах Bangungot немає, тож не втрачай через це сон.
+I don't have anything to share with you.	Мені нема чим із тобою поділитися.
+Im worried about the children. I hope they aren't terrified from whats going on in the village.	Я хвилююся за дітей. Сподіваюся, їх не налякало те, що відбувається в селищі.
+'My aunt stepped on an ant.'	«Тітка тупцяла й на мураху ступила.»
+'You eat chili on a chilly day.'	«У холодний день їдять гострий перець, щоб стало спекотно.»
+'Why are you putting flour on that flower?'	«Навіщо ти сиплеш борошно на ту квітку?»
+At the Tool Store, 'Ill buy the needle and thread! You buy the hay to lose the needle in.'	У крамниці припасів: «Я куплю голку й нитку! А ти купи сіно, щоб у ньому загубити голку.»
+A Kafra Employee I'm friends with told me a story about a customer.	Знайома працівниця Kafra розповіла мені історію про клієнта.
+'Kafra, the wise never marry and when they marry, they become otherwise.'	«Kafra, мудрі ніколи не одружуються, а як одружаться — то вже не мудрі.»
+He he... I do like funny stories but a bit difficult for my taste.	Хе-хе... Я люблю смішні історії, але ця для мене трохи складна.
+It needs darkness to develop.	Щоб проявитися, їй потрібна темрява.
+He he. Isn't it fun?	Хе-хе. Хіба не весело?
+If you hear a baby crying from the forest outside of the village, never go near it.	Якщо почуєш плач немовляти з лісу за селищем, ніколи до нього не підходь.
+There is a monster named Tiucknuc that roams around outside of the village and cries after transforming himself into a baby.	За селищем блукає монстр на ім'я Tiucknuc, що, обернувшись на немовля, плаче.
+But when kind travelers pick up the baby, it turns back into its original form and attacks.	Але коли добрі мандрівники беруть немовля на руки, воно повертає свою справжню подобу й нападає.
+Sounds like a sneaky monster.	Підступний монстр.
+Yes, this monster is bad to trick the kindness of travelers but...	Так, погано, що цей монстр обманює доброту мандрівників, але...
+There is rumor that the monster came from the soul of a baby that never been born. So sad.	Ходять чутки, що монстр походить із душі ненародженої дитини. Так сумно.
+[Jeepney Driver]	[Водій джипні]
+I'm afraid the Jeepney is full.	Боюся, джипні заповнений.
+I'm sorry but how about some other Jeepney?	Вибачте, а як щодо іншого джипні?
+Oh! Other Jeepneys are in operation, of course.	О! Інші джипні, звісно, працюють.
+In Port Malaya there are 12, 30 and 60 passenger Jeepneys with 3 each operating.	У Port Malaya курсують джипні на 12, 30 і 60 пасажирів, по 3 кожного.
+Would you like to know the location of other cars?	Хочете знати, де інші машини?
+I'd like to know where the 12 passenger car is.	Хочу знати, де машина на 12 пасажирів.
+I'd like to know where the 30 passenger car is.	Хочу знати, де машина на 30 пасажирів.
+I'd like to know where the 60 passenger car is.	Хочу знати, де машина на 60 пасажирів.
+Have a nice trip.	Гарної подорожі.
+Door is closed. It seems to be keeping its eyes on you.	Двері зачинені. Здається, вони за тобою стежать.
+[Mungmung]	[Мунгмунг]
+I'm not the innkeeper!	Я не господар заїжджого двору!
+Why do people want to pay me when they see me?	Чому люди, побачивши мене, хочуть мені заплатити?
+[Nemnem]	[Немнем]
+My pain is getting worse and worse	Мій біль дедалі сильнішає,
+since the crevice appeared in Bifrost.	відколи в Bifrost з'явилася щілина.
+Are you responsible for it, young one?	Це ти винен, юначе?
+Of course I am!	Звісно, я!
+That's an unfair accusation!	Це несправедливе звинувачення!
+Bra~vo!	Бра~во!
+If not, never mind!	Якщо ні, то й байдуже!
+[Boaster]	[Хвалько]
+So the situation	Тож становище
+was at its worst.	було найгіршим.
+[Raffles]	[Раффлз]
+Bored to death, I started to cry.	Знудившись до смерті, я почав плакати.
+Then I fell asleep, tired from all the crying.	А тоді заснув, утомившись від плачу.
+And when I woke up,	А коли прокинувся,
+I was even more bored	мені було ще нудніше,
+than before!	ніж раніше!
+Oh, oh!	Ох, ох!
+That's terrible, so terrible.	Це жахливо, так жахливо.
+How could that happen?!	Як таке могло статися?!
+So the situation got	Тож становище ставало
+more and more serious...	дедалі серйознішим...
+Now give me some more coins.	А тепер дай мені ще монет.
+[Rangrang]	[Рангранг]
+I've never heard such a boring and sad story.	Ніколи не чув такої нудної й сумної історії.
+I feel like crying!	Мені аж плакати хочеться!
+[Gurgur]	[Гургур]
+He's been crying, falling asleep,	Він плакав, засинав
+and then waking up for 210 times now.	й прокидався вже 210 разів.
+Isn't it just so original?	Хіба не оригінально?
+I wonder how the story will end.	Цікаво, чим закінчиться історія.
+[A Decoy]	[Підставний]
+That's just so	Це просто
+unbelievable!	неймовірно!
+I'm so curious, let's give him some coins!	Мені так цікаво, дамо йому монет!
+[Moved Raffle]	[Зворушений раффл]
+This is sad, too sad!	Це сумно, надто сумно!
+I'm not sure why,	Не знаю чому,
+but it must be sad	але, мабуть, сумно,
+because everybody else says so.	бо всі так кажуть.
+[Relieved Raffle]	[Раффл, що відчув полегшення]
+Wow~!	Ого~!
+This is exciting.	Як захопливо.
+He woke up safe and sound again!	Він знову прокинувся живий і здоровий!
+Well, I'm sure he will next time!	Що ж, певен, наступного разу теж!
+[Excited Raffle]	[Схвильований раффл]
+Wow~	Ого~
+The story is no fun at all.	Історія зовсім не цікава.
+But it's as if we were singing in chorus -	Але ми ніби співаємо хором —
+it's really fun.	це справді весело.
+[Impressed Raffle]	[Вражений раффл]
+Wow! Wow!	Ого! Ого!
+[Visitor to Mora]	[Гість Mora]
+I'm stuck here because of the crevice, which appeared out of nowhere.	Я застряг тут через щілину, що з'явилася нізвідки.
+Ha......	Ха......
+Isn't this one cheerful village?	Хіба не веселе селище?
+With Bifrost blocked like that, I'm thinking of settling here permanently.	Раз Bifrost так перекрито, думаю оселитися тут назавжди.
+I heard that somebody made it out of the Labyrinth Forest alive.	Я чув, що хтось вибрався з Labyrinth Forest живим.
+Whoever it is, I want to meet this person myself.	Хоч би хто це був, я хочу сам із ним зустрітися.
+[Novice Worker]	[Робітник-новачок]
+I'll come out of the Labyrinth Forest and become a hero!	Я виберуся з Labyrinth Forest і стану героєм!
+[Indifferent Worker]	[Байдужий робітник]
+I hear somebody already did that.	Чув, хтось уже це зробив.
+What if I say I'm that somebody?	А якщо я скажу, що це я?
+Forget it. It's more believable	Забудь. Більш правдоподібно
+to say I did it.	сказати, що це зробив я.
+Well, that's true.	Що ж, це правда.
+Stay clear of the Labyrinth Forest.	Тримайся подалі від Labyrinth Forest.
+Don't ever dream of peeking in out of curiosity.	Навіть не мрій зазирнути туди з цікавості.
+Lots of travelers have gone missing after going there.	Багато мандрівників зникли, пішовши туди.
+[Relaxing Rafflesia]	[Раффлезія на відпочинку]
+The public bath in the center of the village is a symbol of Mora Village.	Громадська купальня посеред селища — символ села Mora.
+It's not just a simple puddle.	Це не просто калюжа.
+It has tremendous power	Вона має величезну силу
+to heal wounds.	загоювати рани.
+Try walking in the bath	Спробуй походити в купальні,
+if you want to see for yourself.	якщо хочеш переконатися сам.
+It will slowly but surely heal your wounds.	Вона повільно, але неухильно загоїть твої рани.
+[Shortffle]	[Коротун-раффл]
+I want to climb the ladder,	Я хочу видертися драбиною,
+but my legs are too short to do that.	але ноги закороткі.
+I wonder who brought it here.	Цікаво, хто її сюди приніс.
+You see a Rafflesia	Ти бачиш раффлезію,
+lost in reading.	поглинуту читанням.
+See what he's reading.	Подивитися, що вона читає.
+Curious about what he's reading,	Цікаво, що вона читає,
+you quietly approach him from behind.	і ти тихо підходиш ззаду.
+The Rafflesia is reading in a low voice.	Раффлезія читає впівголоса.
+[Reading Rafflesia]	[Раффлезія, що читає]
+Seiren was going to Eremes's.	Seiren ішов до Eremes.
+He was going there to borrow	Він ішов позичити
+Eremes's reference books,	довідники Eremes,
+but he also hoped to see	але також сподівався побачити
+his beautiful sister, Seiren.	його прекрасну сестру Seiren.
+Seiren knocked on Eremes's door	Seiren постукав у двері Eremes
+with his heart pounding.	з калатанням серця.
+Knock! Knock! Knock!	Тук! Тук! Тук!
+Excuse me. Is anybody there?	Перепрошую. Є хтось удома?
+He doesn't hear anything.	Він нічого не чує.
+Is there nobody home?	Нікого немає вдома?
+He knocked again,	Він постукав знову,
+afraid that he might have	боячись, що прийшов
+made the trip for nothing.	даремно.
+No answer again. Is there nobody home?	Знову не відповідають. Нікого немає вдома?
+He knew it was rude to do that,	Він знав, що це нечемно,
+but he decided to enter anyway	але вирішив усе ж увійти
+and wait for Eremes to come back home.	й зачекати, доки Eremes повернеться.
+Seiren opened the front door	Seiren відчинив вхідні двері
+with his heart throbbing.	з шаленим серцебиттям.
+*squeak*	*рип*
+The door wasn't locked.	Двері не були замкнені.
+Eremes seems to be away for a while.	Eremes, схоже, ненадовго вийшов.
+Seiren entered the house hesitantly.	Seiren нерішуче ввійшов у дім.
+The moment he stepped into the house,	Щойно він ступив у дім,
+he heard a sound of water running.	почув звук води, що лилася.
+Seiren suddenly came to his senses,	Seiren раптом схаменувся
+and turned back to go out.	й обернувся, щоб вийти.
+But right at the moment!!	Але саме тієї миті!!
+*thud*	*грюк*
+The bathroom door opened,	Двері ванної відчинилися,
+and with white steam pouring out came a foot.	і разом із білою парою показалася нога.
+Seiren's heart almost stopped	Серце Seiren мало не зупинилося
+at the sight of it. And a moment later,	від цього видовища. А за мить
+somebody came out from the bathroom,	хтось вийшов із ванної,
+with just a towel around her body.	обгорнута лише рушником.
+With her body still wet	Ще мокра
+from the shower...	після душу...
+*gasp* Who are you? How long	*ахає* Хто ти? Скільки ти
+were you standing there? How rude.	тут стояв? Яка нечемність.
+The Rafflesia closed the book hastily.	Раффлезія поспіхом закрила книжку.
+You're curious what will happen next,	Тобі цікаво, що буде далі,
+but you've been rude enough,	але ти вже й так був нечемним,
+so you just give up.	тож просто здаєшся.
+You leave the place quietly	Ти тихо йдеш,
+in order not to disturb	щоб не заважати
+the Rafflesia, who was lost in reading.	раффлезії, поглинутій читанням.
+[Banana Rafflesia]	[Бананова раффлезія]
+You want a banana?	Хочеш банан?
+Take it if you can.	Бери, якщо зможеш.
+If you are successful, you can have it for free.	Якщо вдасться, отримаєш його задарма.
+Well, I was going to give it for free,	Що ж, я збиралася дати задарма,
+but if you don't want it, it's fine with me.	але якщо не хочеш — мені байдуже.
+[Traveler]	[Мандрівник]
+The Mora Inn is famous	Заїжджий двір Mora славиться
+for its unusual pieces of furniture.	незвичайними меблями.
+Mushroom closets and apple dressers...	Грибні шафи й яблучні комоди...
+Aren't they so innovative?	Хіба не новаторськи?
+Sorry... maybe it's just me...	Вибач... мабуть, це лише мені...
+The Rafflesia in Mora Village all look alike, so it's so confusing.	Раффлезії в селі Mora всі однакові, тож так легко заплутатися.
+It's like looking at centuplets...	Ніби дивишся на сотню близнюків...
+However! If you look closely,	Однак! Якщо придивитися,
+you'll find each of them has a personality.	у кожної з них свій характер.
+To find it is one of the fun things	Відшукати його — одна з розваг,
+you can do in the village.	які є в селищі.
+[Wounded Raffle]	[Поранений раффл]
+Ugghh... What was it	У-у-ух... Що ж це було
+that was in the bath... Arrrghh...	в купальні... А-а-аргх...
+To attack suddenly like that... Be careful...	Отак раптово напасти... Обережно...
+Whatever it is in there, it's very aggressive.	Хоч що б там було, воно дуже агресивне.
+[Lively]	[Жвавий]
+The inn over there~	Той заїжджий двір~
+It should've been mine~	Мав би бути моїм~
+The store over there~	Та крамниця~
+It should've been mine as well~	Теж мала б бути моєю~
+The warehouse here~	Цей склад~
+and all the things in it~	і все, що в ньому~
+All of those should've been mine~	Усе це мало б бути моїм~
+Ahhh... I'd like to make money...	А-а-ах... Хочу заробляти гроші...
+[Kuorita]	[Куоріта]
+Oh... this duck...	О... ця качечка...
+Its slender red beak...	Її тонкий червоний дзьобик...
+and the blush on its cheeks...	і рум'янець на щічках...
+and its wings, ready to take off	і крильця, готові злетіти
+any moment...	будь-якої миті...
+I want to have it badly...	Я так її хочу...
+What would happen if I stole it?	Що буде, якщо я її вкраду?
+[Raffle Philosopher]	[Раффл-філософ]
+With a little token of appreciation, I will tell you a quote that will help you in your life.	За невеликий знак вдячності я скажу тобі цитату, що допоможе в житті.
+Give him a token of appreciation.	Дати йому знак вдячності.
+Can't you just tell me?	А просто так не скажеш?
+You don't get something for nothing.	Задарма нічого не буває.
+How much are you willing to give me?	Скільки ти готовий мені дати?
+You can pay me in the currencies listed below.	Можеш заплатити у валютах, наведених нижче.
+Enter the sum you're willing to pay. Enter 0 if you don't want to pay anything.	Введи суму, яку готовий заплатити. Введи 0, якщо не хочеш нічого платити.
+So you don't want to hear a quote, eh?	То ти не хочеш почути цитату, га?
+You can pay between ^FF0000100 and 1000000^000000.	Можна заплатити від ^FF0000100 до 1000000^000000.
+So you think this is what my time is worth?	То ти думаєш, мій час стільки коштує?
+The quote I'm going to tell you is...	Цитата, яку я тобі скажу...
+Let's see... Wait a second.	Подивімося... Хвилинку.
+Okay! I think this is the one for you.	Гаразд! Здається, ця для тебе.
+Nothing is more difficult,	Немає нічого важчого,
+and therefore more precious,	а отже, ціннішого,
+than to be able to decide.	ніж уміння вирішувати.
+- Napoleon Bonaparte -	- Наполеон Бонапарт -
+Sometimes we stare so long at a door that is closing,	Часом ми так довго дивимося на двері, що зачиняються,
+that we see too late the one that is open.	що надто пізно помічаємо ті, що відчинені.
+- Alexander Graham Bell -	- Александер Грем Белл -
+If it's that painful, why do you keep doing it?	Якщо це так боляче, чому ти й далі це робиш?
+The answer's simple.	Відповідь проста.
+Because it makes my heart beat,	Бо від цього б'ється серце,
+because it excites me.	бо це мене захоплює.
+My body might suffer, but I'm a lot happier	Тіло, може, й страждає, але я набагато щасливіший,
+doing what I have always wanted to do.	роблячи те, чого завжди хотів.
+- Biya Han -	- Бія Хан -
+You cannot persuade anybody	Не можна нікого переконати,
+before you change yourself.	не змінивши спершу себе.
+- Cheoljong Ko -	- Чхольчон Ко -
+Never regret what you have chosen.	Ніколи не шкодуй про свій вибір.
+- Miyoung Ko -	- Міьон Ко -
+A man is not finished when he is defeated.	Людина не переможена, коли зазнала поразки.
+He is finished when he quits.	Вона переможена, коли здалася.
+- Richard Nixon -	- Річард Ніксон -
+Failure is instructive.	Невдача повчальна.
+The person who really thinks	Людина, що справді мислить,
+learns quite as much from his failures	вчиться на невдачах стільки ж,
+as from his successes.	скільки на успіхах.
+- John Dewey -	- Джон Дьюї -
+We sow our thoughts, and we reap our actions;	Посієш думку — пожнеш вчинок;
+we sow our actions, and we reap our habits;	посієш вчинок — пожнеш звичку;
+we sow our habits, and we reap our characters;	посієш звичку — пожнеш характер;
+we sow our characters, and we reap our destiny.	посієш характер — пожнеш долю.
+- Erasmus -	- Еразм -
+There is no greater folly	Немає більшого безглуздя
+in the world	у світі,
+than for a man to despair.	ніж людині впадати у відчай.
+- Miguel de Cervantes -	- Мігель де Сервантес -
+Humility is the most difficult	Смирення — найважча
+of all virtues to achieve,	з усіх чеснот,
+nothing dies harder than the desire	ніщо не вмирає так тяжко, як бажання
+to think well of oneself.	думати про себе добре.
+- T. S. Eliot -	- Т. С. Еліот -
+You have to assess your talent...	Треба оцінити свій талант...
+and ask yourself if this is going to be	і спитати себе, чи буде це
+an avocation or a job.	захопленням чи роботою.
+- Norma Clayton -	- Норма Клейтон -
+An eye for an eye	Око за око —
+only ends up	і зрештою
+making the whole world blind.	весь світ осліпне.
+- Gandhi-	- Ганді-
+A man of no talent	Бездарна людина
+craves long life,	жадає довгого життя,
+yet a fool, if offered eternity,	та дурень, якби йому запропонували вічність,
+would not know what to do with it.	не знав би, що з нею робити.
+- Solzhenitsyn -	- Солженіцин -
+It is not because the truth is too difficult to see that we make mistakes...	Ми помиляємося не тому, що правду надто важко побачити...
+we make mistakes because the easiest and most comfortable course for us	ми помиляємося, бо найлегший і найзручніший для нас шлях —
+is to seek insight where it accords with our emotions - especially selfish ones.	шукати розуміння там, де воно збігається з нашими почуттями, особливо егоїстичними.
+Beware of a man	Стережися людини
+of one book.	однієї книжки.
+- English Proverb -	- Англійське прислів'я -
+Bees drink water to make honey,	Бджоли п'ють воду, щоб зробити мед,
+and snakes drink water to make poison.	а змії п'ють воду, щоб зробити отруту.
+Despair is an illness leading to death.	Відчай — хвороба, що веде до смерті.
+- Kierkegaard -	- К'єркегор -
+To eat bread without hope is	Їсти хліб без надії —
+still slowly to starve to death.	усе одно що повільно вмирати з голоду.
+- Pearl Buck -	- Перл Бак -
+Optimism is the faith that leads to achievement.	Оптимізм — це віра, що веде до звершень.
+Nothing can be done	Нічого не можна зробити
+without hope and confidence.	без надії й упевненості.
+- Helen Keller -	- Гелен Келлер -
+Look deep into nature,	Вдивися глибоко в природу,
+and then you will understand	і тоді ти краще зрозумієш
+everything better.	усе.
+- Albert Einstein -	- Альберт Ейнштейн -
+Many of life's failures are	Багато життєвих невдах —
+people who did not realize	це люди, що не усвідомили,
+how close they were	як близько вони були
+to success	до успіху,
+when they gave up.	коли здалися.
+- Thomas Edison -	- Томас Едісон -
+I have more fun and enjoy more financial success	Мені веселіше й фінансово успішніше,
+when I stop trying	коли я перестаю намагатися
+to get what I want	отримати те, що хочу,
+and start helping other people 	і починаю допомагати іншим людям 
+get what they want.	отримати те, чого хочуть вони.
+- Spencer Johnson, Larry Wilson -	- Спенсер Джонсон, Ларрі Вілсон -
+Age is like love, it cannot be hid.	Вік, як і кохання, не сховаєш.
+- Thomas Dekker -	- Томас Деккер -
+We can't become	Ми не можемо стати
+what we need to be	тими, ким маємо бути,
+by remaining what we are.	лишаючись тими, ким є.
+- Oprah Winfrey -	- Опра Вінфрі -
+Turn your wounds.	Перетвори свої рани
+into wisdom.	на мудрість.
+Pain is the great teacher of mankind.	Біль — великий учитель людства.
+- Marie E. Eschenbach -	- Марі Е. Ешенбах -
+The superior man thinks always	Шляхетна людина завжди думає
+of virtue; the common man	про чесноту; звичайна людина
+thinks of comfort.	думає про вигоду.
+- Confucius -	- Конфуцій -
+Pleasure is often spoiled by describing it.	Насолоду часто псує опис.
+- Stendhal -	- Стендаль -
+The end comes when we	Кінець настає, коли ми
+no longer talk with ourselves.	більше не говоримо з собою.
+It is the end of genuine thinking	Це кінець справжнього мислення
+and the beginning of the final loneliness.	й початок останньої самотності.
+- Edward Gibbon -	- Едвард Ґіббон -
+They who have conquered doubt and fear	Ті, хто подолав сумнів і страх,
+have conquered failure.	подолали невдачу.
+- James Allen -	- Джеймс Аллен -
+Our greatest pride was	Наша найбільша гордість не в тому,
+not that we never fail, but rather	що ми ніколи не падаємо, а в тому,
+that we always stand up when we fall.	що ми завжди встаємо, коли впадемо.
+When you love a person	Коли кохаєш людину,
+all fear disappears.	увесь страх зникає.
+And when you are afraid all love disappears.	А коли боїшся — зникає все кохання.
+- Osho Rajneesh -	- Ошо Раджніш -
+The power of our unconscious mind is enormous;	Сила нашої підсвідомості величезна;
+what we cannot do in our conscious state	те, чого не можемо у свідомому стані,
+we can do with the help	ми можемо з допомогою
+of the unconscious mind	підсвідомості,
+more sensible than the conscious.	розсудливішої за свідомість.
+Truth is simple. Very simple-	Істина проста. Дуже проста —
+so simple that a child can understand it.	така проста, що її зрозуміє дитина.
+In fact, so simple that only a child can understand it.	Власне, така проста, що зрозуміти її може лише дитина.
+Unless you become a child again	Якщо не станеш знову дитиною,
+you will not be able to understand it.	не зможеш її зрозуміти.
+It is an experience, not speculation.	Це досвід, а не роздуми.
+The best and most beautiful things in the world	Найкраще й найпрекрасніше у світі
+cannot be seen or even touched -	не можна побачити чи навіть торкнутися —
+they must be felt with the heart.	його треба відчути серцем.
+Never bend your head. Always hold it high.	Ніколи не схиляй голови. Завжди тримай її високо.
+Look the world straight in the eye.	Дивися світові просто в очі.
+Alone we can do so little;	Поодинці ми можемо так мало;
+together we can do so much.	разом — так багато.
+The highest result of education is tolerance.	Найвищий результат освіти — терпимість.
+We are, each of us	Кожен із нас —
+angels with only one wing;	ангел лише з одним крилом;
+and we can only fly	і ми можемо літати,
+by embracing one another.	лише обійнявши одне одного.
+- Luciano de Crescenzo -	- Лучано де Крешенцо -
+He that feeds himself from waiting could die of hunger.	Хто годується очікуванням, може померти з голоду.
+- Danish Proverb -	- Данське прислів'я -
+A bad peace is better	Поганий мир кращий
+than a good war.	за добру війну.
+- Russian Proverb -	- Російське прислів'я -
+He who wants to warm himself	Хто хоче гріти кістки
+in old age must build	на старість, мусить збудувати
+a fireplace in his youth.	камін замолоду.
+- German Proverb -	- Німецьке прислів'я -
+Those who are choosy often pick the worst.	Перебірливі часто вибирають найгірше.
+- Ilocano Proverb -	- Прислів'я ілоканців -
+Even a God will lose money	Навіть бог програється,
+after three days of gambling.	якщо три дні гратиме в азартні ігри.
+- Chinese Proverb -	- Китайське прислів'я -
+I fear not the man	Я не боюся людини,
+who has practiced 10,000 kicks once,	що відпрацювала 10,000 ударів по разу,
+but I fear the man	але боюся людини,
+who has practiced one kick 10,000 times.	що відпрацювала один удар 10,000 разів.
+- Bruce Lee -	- Брюс Лі -
+The best way to be remembered	Найкращий спосіб, щоб тебе пам'ятали, —
+is to have a life.	прожити життя,
+worth remembering.	варте пам'яті.
+To know oneself is to study oneself	Пізнати себе — значить вивчати себе
+in action with another person.	в дії з іншою людиною.
+I'm not one of those,	Я не з тих,
+who do not believe	хто не вірить
+in love at first sight,	у кохання з першого погляду,
+but I believe in taking a second look.	але вірю, що варто глянути вдруге.
+One should never rush marriage.	Ніколи не слід поспішати з шлюбом.
+Unlike fruit, marriage is	На відміну від фруктів, шлюб
+always in season.	завжди в сезон.
+- Leo Tolstoy -	- Лев Толстой -
+Those who want to succeed	Хто хоче досягти успіху,
+will find a way, those who	знайде спосіб, а хто
+don't will find an excuse.	не хоче — знайде виправдання.
+- Leo Aguila -	- Лео Агіла -
+Motivation is what gets you started.	Мотивація допомагає почати.
+Habit is what keeps you going.	Звичка допомагає продовжувати.
+- Jim Ryan -	- Джим Раян -
+He has achieved success who has lived well,	Успіху досяг той, хто добре жив,
+laughed often, and loved much.	часто сміявся й багато кохав.
+- Bessie Stanley -	- Бессі Стенлі -
+A poor person spends his money	Бідна людина витрачає гроші,
+and invests the rest.	а решту інвестує.
+A rich person invests his money	Багата людина інвестує гроші,
+and spends what's left.	а витрачає те, що лишилося.
+- Jim Rohn -	- Джим Рон -
+If you can't find the key to success,	Якщо не можеш знайти ключ до успіху,
+pick the lock.	зламай замок.
+One of the most important principles of success is	Один із найважливіших принципів успіху —
+developing the habit of going the extra mile.	звичка робити трохи більше, ніж треба.
+- Napoleon Hill -	- Наполеон Гілл -
+The human race has	У людства є
+one really effective weapon,	одна справді дієва зброя,
+and that is laughter.	і це сміх.
+- Mark Twain -	- Марк Твен -
+A day without laughter is a day wasted.	День без сміху — змарнований день.
+- Charlie Chaplin -	- Чарлі Чаплін -
+He who laughs best today,	Хто сьогодні сміється найкраще,
+will also laugh last.	той і сміятиметься останнім.
+- Nietzsche -	- Ніцше -
+Laughter is the sun that	Сміх — це сонце, що
+drives winter from the human face.	проганяє зиму з людського обличчя.
+- Victor Hugo -	- Віктор Гюго -
+Laugh, and the world laughs	Смійся — і світ сміятиметься
+with you; weep, and	з тобою; плач — і
+you weep alone.	плакатимеш сам.
+- Ella Wheeler Wilcox -	- Елла Вілер Вілкокс -
+It is impossible for you to be angry	Неможливо водночас гніватися
+and laugh at the same time.	й сміятися.
+Anger and laughter are mutually exclusive	Гнів і сміх взаємовиключні,
+and you have the power to choose either.	і ти маєш силу вибрати будь-що.
+- Wayne Dyer -	- Вейн Даєр -
+We don't laugh because we're happy	Ми сміємося не тому, що щасливі,
+- we're happy because we laugh.	— ми щасливі, бо сміємося.
+- William James -	- Вільям Джеймс -
+The person who knows how to laugh at himself	Людина, що вміє сміятися з себе,
+will never cease to be amused.	ніколи не перестане розважатися.
+- Shirley MacLaine -	- Ширлі Маклейн -
+The young man who has not wept is a savage,	Юнак, що не плакав, — дикун,
+and the older man who will not laugh is a fool.	а старий, що не сміється, — дурень.
+- George Santayana -	- Джордж Сантаяна -
+I do not have much patience	У мене мало терпіння
+with a thing of beauty	до краси,
+that must be explained	яку треба пояснювати,
+to be understood.	щоб зрозуміти.
+If it does need additional interpretation	Якщо їй потрібне додаткове тлумачення,
+then I question	я сумніваюся,
+whether it has fulfilled its purpose.	чи виконала вона своє призначення.
+Life is a tragedy	Життя — трагедія,
+when seen in close-up,	якщо дивитися зблизька,
+but a comedy	але комедія,
+in long-shot.	якщо здалеку.
+The clearest sign of wisdom is continued cheerfulness.	Найясніша ознака мудрості — незмінна бадьорість духу.
+- Michel de Montaigne -	- Мішель де Монтень -
+The time you enjoyed wasting	Час, який ти із задоволенням змарнував,
+was not wasted.	не змарнований.
+- John Lennon -	- Джон Леннон -
+True humor springs not more from the head than from the heart.	Справжній гумор народжується не стільки в голові, скільки в серці.
+It is not contempt; its essence is love.	Це не зневага; його суть — любов.
+It issues not in laughter,	Він виливається не в сміх,
+but in still smiles, which lie far deeper.	а в тихі усмішки, що лежать набагато глибше.
+- Thomas Carlyle -	- Томас Карлейль -
+Through humor, you can soften	Гумором можна пом'якшити
+some of the worst blows	деякі з найтяжчих ударів,
+that life delivers.	що завдає життя.
+And once you find laughter,	А коли знайдеш сміх,
+no matter how painful	хоч яким болісним
+your situation might be,	буде твоє становище,
+you can survive it.	ти його переживеш.
+- Bill Cosby -	- Білл Косбі -
+My great hope is to laugh	Моя велика надія — сміятися
+as much as I cry;	стільки ж, скільки плачу;
+to get my work done	виконати свою роботу
+and try to love somebody	й спробувати когось любити,
+and have the courage	і мати мужність
+to accept the love in return.	прийняти любов у відповідь.
+- Maya Angelou -	- Мая Енджелоу -
+People take what they hear	Люди сприймають почуте
+differently.	по-різному.
+I wonder what you think	Цікаво, що ти думаєш
+about what I've told you.	про те, що я тобі сказав.
+I don't know. There is no one answer	Не знаю. На це запитання
+to this question...	немає однієї відповіді...
+Hold onto your thought.	Тримайся своєї думки.
+[Upset Traveler]	[Розлючений мандрівник]
+You... you dare play a game with me?	Ти... ти смієш зі мною гратися?
+[Traveler That Posed the Question]	[Мандрівник, що загадав загадку]
+What...? Do you have proof?	Що...? У тебе є доказ?
+Do you have proof?!!	У тебе є доказ?!!
+[Traveler Trying to Stop the Fight]	[Мандрівник, що намагається зупинити бійку]
+Look, stop it, just stop it!	Слухайте, годі, годі вже!
+I'm afraid it will turn into a big fight...	Боюся, це переросте у велику бійку...
+Oh! Why don't we ask	О! Чому б нам не спитати
+that person there...?	он ту людину...?
+Oh, yes! That's a great idea.	О, так! Чудова ідея.
+Well~ Hello there~	Що ж~ Привіт~
+You there, traveler!	Ти, мандрівнику!
+They seem to be calling out to you.	Схоже, вони кличуть тебе.
+See what the matter is.	Дізнатися, у чому справа.
+I have nothing to do with it.	Мене це не стосується.
+You went on your way	Ти пішов своєю дорогою,
+leaving the travelers behind you.	залишивши мандрівників позаду.
+I'll tell you what.	Ось що я скажу.
+Rose's mother had 10 sons.	У мами Рози було 10 синів.
+The eldest son is called Roseone,	Найстаршого звуть Роза-один,
+the second Rosetwo,	другого — Роза-два,
+the third Rosethree...	третього — Роза-три...
+the ninth Rosenine...	дев'ятого — Роза-дев'ять...
+you get how it works, right?	ти ж зрозумів принцип, так?
+Right, that's how it works.	Так, саме так.
+So I asked what the youngest one would be called,	Тож я спитав, як звати наймолодшого,
+and when I told him the answer,	а коли сказав йому відповідь,
+he got all upset and started cursing me.	він розлютився й почав мене лаяти.
+You... you bastard!	Ти... ти покидьку!
+Hey there, what do you think	Гей, як гадаєш,
+the answer to the question is?	яка відповідь на це запитання?
+Roseten.	Роза-десять.
+Rose.	Роза.
+How would I know that?	Звідки мені знати?
+The answer to the question is Roseten.	Відповідь на запитання — Роза-десять.
+Why are you fighting over such a trivial matter?	Чого ви сваритеся через таку дрібницю?
+See? Even this traveler says	Бачиш? Навіть цей мандрівник каже,
+Roseten is the answer.	що відповідь — Роза-десять.
+How dare you try to play tricks on me?	Як ти смієш мене дурити?
+You idiot... you don't have the slightest clue!	Ідіоте... ти й гадки не маєш!
+The answer to the question is Rose.	Відповідь на запитання — Роза.
+You said Rose's mother had 10 sons.	Ти ж сказав, що в мами Рози було 10 синів.
+So even if the other sons' names are	Тож навіть якщо інших синів звуть
+Roseone, Rosetwo, ... Rosenine,	Роза-один, Роза-два, ... Роза-дев'ять,
+the youngest one must be Rose,	наймолодший мусить бути Роза,
+or she wouldn't be called Rose's mother.	інакше її не звали б мамою Рози.
+That's exactly what I mean!	Саме це я й маю на увазі!
+I can't hang around with him.	Не можу я з ним водитися.
+I guess we live in two different worlds.	Мабуть, ми живемо в різних світах.
+You bastard... What did you	Ти покидьку... Що ти
+get from this guy...?	отримав від цього типа...?
+I have no idea.	Гадки не маю.
+Try to sort it out yourselves.	Спробуйте розібратися самі.
+You good-for-nothing bastard,	Ах ти нікчемний покидьку,
+you're trying to leave this mess to me?	хочеш лишити цей безлад мені?
+You feel a sudden impact on the back of your head.	Ти раптом відчуваєш удар по потилиці.
+Your sight is going blurry.	У очах темніє.
+You feel somebody rummaging through your pockets before you pass out.	Перш ніж знепритомніти, ти відчуваєш, як хтось нишпорить у твоїх кишенях.
+[Mora Villager]	[Мешканець Mora]
+Phew~ Phew~	Фух~ Фух~
+Snore...	Хр-р-р...
+Snort--	Хрю--
+Moan...	Стогін...
+Phew phew pheeew~	Фух-фух-фу-у-ух~
+z Z	z Z
+Oh~ looks like we have another adventurer.	О~ схоже, у нас ще один шукач пригод.
+Just save the game.	Просто збережіть гру.
+I'd like to get some rest.	Я хотів би відпочити.
+The place I used to live is called...	Місце, де я жив, зветься...
+How can I use the warehouse?	Як скористатися складом?
+Wow, what's the rush?	Ого, куди поспішати?
+You've just come here, and you're already going someplace else?	Щойно прийшли, а вже кудись ідете?
+You know, haste makes waste. Tsk tsk.	Знаєте, поспіх — людей смішити. Тц-тц.
+Well, the game's been saved.	Що ж, гру збережено.
+My my, I need some rest also.	Ох-ох, мені теж треба відпочити.
+The rate is 5000 zeny. Do you want a room?	Ціна — 5000 zeny. Бажаєте кімнату?
+The rate is 5000z.	Ціна — 5000z.
+Make yourself at home.	Почувайтеся як удома.
+If you don't have the money, go soak yourself in the puddle in the center of the village.	Якщо немає грошей, ідіть поніжтеся в калюжі посеред селища.
+It will warm you up.	Вона вас зігріє.
+Oh, I think I've heard about the place before!	О, здається, я чув про це місце!
+I heard there's an old tower where horrible witches put Savages in a giant cauldron and cast evil spells on them, right?	Я чув, що там стара вежа, де жахливі відьми кладуть Savage у величезний казан і накладають на них злі закляття, так?
+What's worse is that whoever takes medicine made out of Savages will come back for more!	А найгірше, що хто прийме ліки із Savage, повертатиметься по ще!
+And he will wander around looking for the tower, and eventually turn into an enormous Savage!	І блукатиме, шукаючи ту вежу, а зрештою перетвориться на величезного Savage!
+I heard that there are creeps there who won't get up at all even if it rains or snows, or their sweethearts or parents call them!	Я чув, що там є дивні істоти, які зовсім не встають, навіть коли дощ чи сніг, чи кличуть кохані або батьки!
+And that black clouds hover over them all the time, causing a storm!	І що над ними весь час висять чорні хмари, спричиняючи бурю!
+How terrible!	Як жахливо!
+Search through the vegetable-shaped drawer to my right.	Пошукайте в шухляді у формі овоча праворуч від мене.
+- You don't remember how to open the warehouse. -	- Ти не пам'ятаєш, як відкрити склад. -
+- The figure 1 0 0 is written in small letters on the vegetable-shaped drawer. -	- На шухляді у формі овоча дрібно написано 1 0 0. -
+Insert 100 zeny.	Вкинути 100 zeny.
+Don't do anything.	Нічого не робити.
+- You don't seem to have 100 zeny with you. -	- Схоже, у тебе немає 100 zeny. -
+- You gave up using the warehouse. -	- Ти відмовився від складу. -
+At the end of the small path through the bright flower garden	У кінці стежки крізь яскравий квітник
+is an entrance to something that looks like a small hill.	вхід до чогось, схожого на невеликий пагорб.
+Knock-knock	Тук-тук
+Is this a wormhole?	Це червоточина?
+When you knock on the door-like thing just for fun,	Коли ти жартома стукаєш у щось схоже на двері,
+the door clicks open and you feel some mysterious force pulling you inside.	двері з клацанням відчиняються, і якась таємнича сила тягне тебе всередину.
+[Monster Information Retrieval System]	[Довідкова система про монстрів]
+This is Monster Information Retrieval System. Information of the monsters that appear in this dungeon can be searched. Enter Monster Name, including spaces, when searching.	Це довідкова система про монстрів. Тут можна знайти відомості про монстрів цього підземелля. Для пошуку введіть назву монстра англійською, з пробілами.
+Now searching	Шукаю
+Search has been completed.	Пошук завершено.
+Now showing the search results.	Показую результати пошуку.
+There is no information available for that monster.	Про цього монстра відомостей немає.
+Please check your monster name.	Будь ласка, перевірте назву монстра.
+--------------------------------^FD8D02	--------------------------------^FD8D02
+Would you like to search for other monster information?	Шукати відомості про інших монстрів?
+Search	Пошук
+Monster search system will now shut down.	Систему пошуку монстрів вимкнено.
+Requested information will appear - There's no problem if it appears	Запитані відомості з'являться — якщо з'являться, все гаразд
+Operation Error.	Помилка роботи.
+[Adventurer Group]	[Гільдія шукачів пригод]
+For more Information on the monsters	Щоб дізнатися більше про монстрів,
+Monster Information Retrieval System	потрібно скористатися
+Must be used.	довідковою системою про монстрів.
+In order for Adventurers to travel all over the world for a relaxing adventure, Information gathered from various adventurers are made public. Please provide information tips to the adventurer group to revise the information.	Щоб шукачі пригод могли спокійно мандрувати світом, відомості від різних шукачів пригод оприлюднюються. Будь ласка, надсилайте гільдії шукачів пригод підказки, щоб оновлювати дані.
+-- Adventurer Group --	-- Гільдія шукачів пригод --
+Ant Hell dungeon is infested with gigantic insects, when one is attacked others may join the fight.	Підземелля Ant Hell кишить велетенськими комахами; коли нападаєш на одну, інші можуть приєднатися до бою.
+------------ Monster ------------	------------ Монстри ------------
+<Maya Purple? What the hell difference with Maya! Hand who knows--I wonder Grape killing explorer.>	<Maya Purple? Яка в біса різниця з Maya! Хто знає, хай підкаже — Шукач-Виноград, що цікавиться вбивствами.>
+<The Queen of ants! Boss Monster Maya! I view it's disgusting - huh? Maya did not get two? Okay I got it. Drop the rock! - Maya love grape explorer>	<Королева мурах! Бос Maya! На мій погляд, огидна — га? Maya не дає двох? Гаразд, зрозумів. Кидай камінь! — Шукач-Виноград, що любить Maya>
+Glast Heim is an enormous dungeon with countless levels. Recommended for adventurers levels 70~130.	Glast Heim — величезне підземелля з безліччю рівнів. Рекомендовано шукачам пригод 70~130 рівня.
+The dungeons consist of several underground levels connected by ancient tunnels. Be prepared for attacks from Undead or demonic monsters within.	Підземелля складається з кількох підземних рівнів, з'єднаних давніми тунелями. Будьте готові до нападу нежиті чи демонів.
+Middle 6 o'clock - Level B2	Середній, 6 годин — Level B2
+Middle 9 o'clock, 3 o'clock, Big 1 o'clock - Under Prison B1	Середній, 9 і 3 години, великий, 1 година — Under Prison B1
+Big 6 o'clock - Level B1	Великий, 6 годин — Level B1
+Big 9 o'clock, 12 o'clock, 3 o'clock - Chivalry B2	Великий, 9, 12 і 3 години — Chivalry B2
+Middle 2 o'clock - Culvert B2	Середній, 2 години — Culvert B2
+Big 9 o'clock, 12 o'clock, 3 o'clock - Chivalry B1	Великий, 9, 12 і 3 години — Chivalry B1
+Big 11 o'clock, 5 o'clock - Churchyard	Великий, 11 і 5 годин — Churchyard
+Big 12 o'clock, 6 o'clock - St. Abbey	Великий, 12 і 6 годин — St. Abbey
+Big 9 o'clock - Culvert B2	Великий, 9 годин — Culvert B2
+<Dark Lord is quite tall. Dark Illusion is also tall. ... Damn.. - Short Explorer Grape>	<Dark Lord досить високий. Dark Illusion теж високий. ... Чорт.. — Низенький Шукач-Виноград>
+Big 11 o'clock - Culvert B4	Великий, 11 годин — Culvert B4
+Big 5 o'clock - Cave B2	Великий, 5 годин — Cave B2
+Big 2 o'clock - Cave B1	Великий, 2 години — Cave B1
+Big 1 o'clock - Under Prison B2	Великий, 1 година — Under Prison B2
+Big 8 o'clock - Level B1	Великий, 8 годин — Level B1
+Big 11 o'clock - Culvert B1	Великий, 11 годин — Culvert B1
+Big 5 o'clock - Under Prison B1	Великий, 5 годин — Under Prison B1
+Big 8 o'clock - Culvert B2	Великий, 8 годин — Culvert B2
+Big 1 o'clock - Culvert B3	Великий, 1 година — Culvert B3
+Big 3 o'clock - Staircase Dungeon	Великий, 3 години — Staircase Dungeon
+Big 5 o'clock - Chivalry B1	Великий, 5 годин — Chivalry B1
+Big 7 o'clock - Under Prison B2	Великий, 7 годин — Under Prison B2
+Big 10 o'clock - Churchyard	Великий, 10 годин — Churchyard
+Big 12 o'clock - Culvert B2	Великий, 12 годин — Culvert B2
+Big 7 o'clock - Culvert B4	Великий, 7 годин — Culvert B4
+Big 11 o'clock - Culvert B3	Великий, 11 годин — Culvert B3
+Middle 7 o'clock - Cave B1	Середній, 7 годин — Cave B1
+Middle - Culvert B2	Середній — Culvert B2
+Big 7 o'clock - Glastheim Field	Великий, 7 годин — Glastheim Field
+A twisty, turny maze with varying levels of monsters within.	Заплутаний лабіринт із монстрами різних рівнів.
+Forest of Labyrinth is comprised of B3 floors, where various monsters reside in 1, 2, B3. Be well prepared before venturing to this dungeon.	Forest of Labyrinth має 3 підземні поверхи, на 1, 2 і 3 живуть різні монстри. Добре підготуйтеся, перш ніж іти в це підземелля.
+<Looking at all those Baphomet Jr., Don't you think Baphomet is vigorous? No? - Jealous Explorer Grape>	<Дивлячись на всіх цих Baphomet Jr., хіба не скажеш, що Baphomet бадьорий? Ні? — Заздрісний Шукач-Виноград>
+Juperos Ruins is comprised to 2 floors that can be accessed normally, and 1 center floor that can only be accessed by completing specific challenges.	Juperos Ruins має 2 поверхи, доступні звичайно, і 1 центральний поверх, доступний лише після певних випробувань.
+Ant Hell B1	Ant Hell B1
+Ant Hell B2	Ant Hell B2
+[Ant Hell B1]	[Ant Hell B1]
+Familiar(24)	Familiar(24)
+Ant Egg(28)	Ant Egg(28)
+Deniro(31)	Deniro(31)
+Piere(32)	Piere(32)
+Andre(33)	Andre(33)
+Vitata(35)	Vitata(35)
+Giearth(42)	Giearth(42)
+Maya Purple(81)	Maya Purple(81)
+[Ant Hell B2]	[Ant Hell B2]
+[Glastheim]	[Glastheim]
+Glastheim Indoor	Glastheim Indoor
+Glastheim Level B1	Glastheim Level B1
+Glastheim Level B2	Glastheim Level B2
+Glastheim Chivalry B1	Glastheim Chivalry B1
+Glastheim Chivalry B2	Glastheim Chivalry B2
+Glastheim St. Abbey	Glastheim St. Abbey
+Glastheim Churchyard	Glastheim Churchyard
+Glastheim Cave B1	Glastheim Cave B1
+Glastheim Cave B2	Glastheim Cave B2
+Glast Heim Underprison B1	Glast Heim Underprison B1
+Glast Heim Underprison B2	Glast Heim Underprison B2
+Glastheim Culvert B1	Glastheim Culvert B1
+Glastheim Culvert B2	Glastheim Culvert B2
+Glastheim Culvert B3	Glastheim Culvert B3
+Glastheim Culvert B4	Glastheim Culvert B4
+Glastheim Staircase	Glastheim Staircase
+[Glastheim Indoor]	[Glastheim Indoor]
+Sageworm(70)	Sageworm(70)
+Rideword(74)	Rideword(74)
+Dark Frame(76)	Dark Frame(76)
+Marionette(90)	Marionette(90)
+Alice(100)	Alice(100)
+Wanderer(120)	Wanderer(120)
+[Glastheim Level B1]	[Glastheim Level B1]
+Whisper(34)	Whisper(34)
+Owl Duke(92)	Owl Duke(92)
+Carat(103)	Carat(103)
+Owl Baron(120)	Owl Baron(120)
+[Glastheim Level B2]	[Glastheim Level B2]
+Mimic(59)	Mimic(59)
+Chimera(70)	Chimera(70)
+Evil Druid(80)	Evil Druid(80)
+Raydric Archer(82)	Raydric Archer(82)
+Ogretooth(114)	Ogretooth(114)
+Raydric(115)	Raydric(115)
+Khalitzburg(118)	Khalitzburg(118)
+Abysmal Knight(122)	Abysmal Knight(122)
+Mysteltainn(130)	Mysteltainn(130)
+[Glastheim Chivalry B1]	[Glastheim Chivalry B1]
+GiantWhisper(66)	GiantWhisper(66)
+[Glastheim Chivalry B2]	[Glastheim Chivalry B2]
+Bloody Knight(116)	Bloody Knight(116)
+[Glastheim St. Abbey]	[Glastheim St. Abbey]
+Mimic(56)	Mimic(56)
+Ghoul(61)	Ghoul(61)
+Wraith(77)	Wraith(77)
+Dark Illusion(96)	Dark Illusion(96)
+Dark Priest(98)	Dark Priest(98)
+[Glastheim Churchyard]	[Glastheim Churchyard]
+Zombie(17)	Zombie(17)
+Hunter Fly(63)	Hunter Fly(63)
+Dark Lord(96)MVP	Dark Lord(96)MVP
+[Glastheim Cave B1]	[Glastheim Cave B1]
+Sting(104)	Sting(104)
+Arclouze(107)	Arclouze(107)
+[Glastheim Cave B2]	[Glastheim Cave B2]
+Gargoyle(100)	Gargoyle(100)
+Majoruros(107)	Majoruros(107)
+[Glast Heim Underprison B1]	[Glast Heim Underprison B1]
+Zombie Prisoner(89)	Zombie Prisoner(89)
+Injustice(95)	Injustice(95)
+Rybio(98)	Rybio(98)
+[Glast Heim Underprison B2]	[Glast Heim Underprison B2]
+Cramp(82)	Cramp(82)
+Skel Prisoner(91)	Skel Prisoner(91)
+Phendark(102)	Phendark(102)
+Zealotus(105)	Zealotus(105)
+[Glastheim Culvert B1]	[Glastheim Culvert B1]
+[Glastheim Culvert B2]	[Glastheim Culvert B2]
+[Glastheim Culvert B3]	[Glastheim Culvert B3]
+[Glastheim Culvert B4]	[Glastheim Culvert B4]
+Drainliar(47)	Drainliar(47)
+Anolian(109)	Anolian(109)
+[Glastheim Staircase]	[Glastheim Staircase]
+Wind Ghost(80)	Wind Ghost(80)
+[Forest of Labyrinth]	[Forest of Labyrinth]
+Forest of Labyrinth B1	Forest of Labyrinth B1
+Forest of Labyrinth B2	Forest of Labyrinth B2
+Forest of Labyrinth B3	Forest of Labyrinth B3
+[Forest of Labyrinth B1]	[Forest of Labyrinth B1]
+Poring(1)	Poring(1)
+Lunatic(3)	Lunatic(3)
+Pupa(4)	Pupa(4)
+Chonchon(5)	Chonchon(5)
+Fabre(6)	Fabre(6)
+Rocker(15)	Rocker(15)
+Boa(18)	Boa(18)
+Stainer(21)	Stainer(21)
+Creamy(23)	Creamy(23)
+Caramel(25)	Caramel(25)
+Bigfoot(29)	Bigfoot(29)
+Smokie(29)	Smokie(29)
+PoPoring(30)	PoPoring(30)
+Horn(32)	Horn(32)
+Coco(38)	Coco(38)
+Yoyo(38)	Yoyo(38)
+Martin(39)	Martin(39)
+Wolf(45)	Wolf(45)
+Argos(47)	Argos(47)
+Steel Chonchon(48)	Steel Chonchon(48)
+Choco(48)	Choco(48)
+Savage(59)	Savage(59)
+Dustiness(62)	Dustiness(62)
+Mantis(65)	Mantis(65)
+Side Winder(70)	Side Winder(70)
+Argiope(75)	Argiope(75)
+Vagabond Wolf(93)	Vagabond Wolf(93)
+[Forest of Labyrinth B2]	[Forest of Labyrinth B2]
+Sasquatch(72)	Sasquatch(72)
+Leib Olmai(87)	Leib Olmai(87)
+[Forest of Labyrinth B3]	[Forest of Labyrinth B3]
+Vocal(18)	Vocal(18)
+Eclipse(31)	Eclipse(31)
+Mastering(42)	Mastering(42)
+Baphomet Jr.(57)	Baphomet Jr.(57)
+Stem Worm(84)	Stem Worm(84)
+Ghostring(90)	Ghostring(90)
+Killer Mantis(91)	Killer Mantis(91)
+[Juperos Ruins]	[Juperos Ruins]
+Juperos Ruins B1	Juperos Ruins B1
+Juperos Ruins B2	Juperos Ruins B2
