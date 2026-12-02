@@ -130,7 +130,7 @@
 
 // = Portals
 //============================================================
-prontera,50,293,0	warp	Grademk_Int	1,1,grademk,13,172
+//[OFF:empty-location 2026-12-02] prontera,50,293,0	warp	Grademk_Int	1,1,grademk,13,172
 //[BACKPORT-BOUNDARY:grademk] grademk,9,172,0	warp	Grademk_Out	1,1,prontera,50,290
 //[BACKPORT-BOUNDARY:paramk] paramk,8,171,0	warp	grade_in	1,1,paramk,141,64
 //[BACKPORT-BOUNDARY:paramk] paramk,145,64,0	warp	grade_out	1,1,paramk,11,171

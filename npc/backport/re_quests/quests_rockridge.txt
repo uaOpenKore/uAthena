@@ -4012,20 +4012,20 @@ harboro1,333,138,6	script	Jamie	4_F_KAFRA9,{
 	close;
 }
 
-harboro1,332,144,6	script	Underground Passage#1	PORTAL,{
-	if ((BaseLevel < 99 || JobLevel < 70)) {
-		mes "^0000ffWarning: This place is not for the weak or faint-hearted.^000000";
-		close;
-	}
-	mes "^0000ffDo you want to move to the underground village?^000000";
-	next;
-	if (select( "Move.", "Do it later." ) == 2) {
-		mes "You have decided not to use the underground passage.";
-		close;
-	}
-	warp "harboro2",329,187;
-	end;
-}
+//[OFF:empty-location 2026-12-02] harboro1,332,144,6	script	Underground Passage#1	PORTAL,{
+//[OFF:empty-location 2026-12-02] 	if ((BaseLevel < 99 || JobLevel < 70)) {
+//[OFF:empty-location 2026-12-02] 		mes "^0000ffWarning: This place is not for the weak or faint-hearted.^000000";
+//[OFF:empty-location 2026-12-02] 		close;
+//[OFF:empty-location 2026-12-02] 	}
+//[OFF:empty-location 2026-12-02] 	mes "^0000ffDo you want to move to the underground village?^000000";
+//[OFF:empty-location 2026-12-02] 	next;
+//[OFF:empty-location 2026-12-02] 	if (select( "Move.", "Do it later." ) == 2) {
+//[OFF:empty-location 2026-12-02] 		mes "You have decided not to use the underground passage.";
+//[OFF:empty-location 2026-12-02] 		close;
+//[OFF:empty-location 2026-12-02] 	}
+//[OFF:empty-location 2026-12-02] 	warp "harboro2",329,187;
+//[OFF:empty-location 2026-12-02] 	end;
+//[OFF:empty-location 2026-12-02] }
 
 //[BACKPORT-BOUNDARY:harboro2] harboro2,333,187,6	script	Underground Passage#2	PORTAL,{
 //[BACKPORT-BOUNDARY:harboro2] 	mes "^0000ffDo you want to go above ground?^000000";
