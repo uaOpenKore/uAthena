@@ -1,0 +1,7 @@
+// enchstones_e2e only: the stock card-removal commands on worn armor (equip slot 2 = armor), like the
+// card-removal NPCs do. An enchant stone above the item's own slots must stay on the item.
+prontera,152,150,4	script	EnchUncard	111,{
+	mes "cnt " + getequipcardcnt(2);
+	successremovecards 2;
+	close;
+}
