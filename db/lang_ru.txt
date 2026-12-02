@@ -27349,3 +27349,1203 @@ Oh....pardon?!	О....простите?!
 Of course, I really wanna know.	Конечно, очень хочу знать.
 Oh my! You fell asleep after you asked me something? Well, anyway I feel lazy to explain again so I will just continue.	Ой! Вы уснули, как только что-то у меня спросили? Что ж, мне лень объяснять снова, так что просто продолжу.
 Good, I am content that you are listening to my story carefully. Then I will keep explaining.	Хорошо, я довольна, что вы внимательно слушаете мою историю. Тогда буду объяснять дальше.
+MSP - 100, Increases 10% of Damage impacted with Cannon Spear, Additional ATK power of Cannon Spear equivalent to 3 times Refine Lv.	MSP - 100, урон Cannon Spear +10%, дополнительная сила Cannon Spear, равная 3 x уровень заточки.
+Those '^F2766EWill of Warrior^000000' and '^952420Thirst for Blood^000000'..... are aggressive but warm materials.	Эти «^F2766EWill of Warrior^000000» и «^952420Thirst for Blood^000000»..... агрессивные, но тёплые материалы.
+So '^F2766EWill of Warrior^000000' can dwell a special power to the 4th slot of an equipment,	Так что «^F2766EWill of Warrior^000000» может вселить особую силу в 4-й слот снаряжения,
+and '^952420Thirst for Blood^000000' can dwell a special power to the 3rd slot.	а «^952420Thirst for Blood^000000» — особую силу в 3-й слот.
+Whereas!!!	Зато!!!
+'^88C6F7Chill of the Dead^000000' is a cold type material	«^88C6F7Chill of the Dead^000000» — холодный материал,
+which allows the return of power from '^F2766EWill of Warrior^000000' or '^952420Thirst for Blood^000000' so makes the equipment no longer enchanted.	который возвращает силу «^F2766EWill of Warrior^000000» или «^952420Thirst for Blood^000000», так что снаряжение больше не зачаровано.
+What do you say? Doesn't it sound interesting? But, there's a problem...	Что скажете? Разве не интересно звучит? Но есть проблема...
+Since those materials can only be found from the monsters in the Lab., the special power also can be dwelt into certain equipments which can be obtained from the Lab.	Так как эти материалы можно найти только у монстров лаборатории, особую силу можно вселить только в определённое снаряжение, которое добывают в лаборатории.
+So what's the conclusion?	Так какой вывод?
+Gee.. I told you not to cut while I talk, didn't I? Well, I will answer that because that's important.	Ох.. Я же говорила не перебивать, пока я говорю, правда? Что ж, отвечу, потому что это важно.
+If you bring me 10 '^F2766EWill of Warrior^000000' or 10 '^952420Thirst for Blood^000000', I will dwell some power to certain equipments that you can find in the Lab..	Если принесёте мне 10 «^F2766EWill of Warrior^000000» или 10 «^952420Thirst for Blood^000000», я вселю силу в определённое снаряжение, которое можно найти в лаборатории..
+And if you are not satisfied with the power you got, bring me 10 '^88C6F7Chill of the Dead^000000', and I will take off that power.	А если полученная сила вас не устроит, принесите мне 10 «^88C6F7Chill of the Dead^000000», и я сниму эту силу.
+What do you say? Having both options.....quite nice, huh?	Что скажете? Иметь оба варианта.....довольно неплохо, а?
+If you obtain '^F2766EWill of Warrior^000000' or '^952420Thirst for Blood^000000', and obtain also equipment which is capable to accept their power, bring them to me. I will be waiting.	Если добудете «^F2766EWill of Warrior^000000» или «^952420Thirst for Blood^000000» и снаряжение, способное принять их силу, приносите ко мне. Я буду ждать.
+Hm.... Equipment which are discovered so far are....	Хм.... Снаряжение, найденное на сегодня, это....
+- checking -	- проверяет -
+Pudding takes some paper out from a pocket.	Пудинг достаёт из кармана какую-то бумажку.
+Let me see.. the equipments discovered until now are....	Посмотрим.. снаряжение, найденное на сегодня, это....
+7 Armors, 14 Weapons.	7 брони, 14 оружия.
+Ok, I don't have to know more.	Ладно, мне больше знать не нужно.
+7 Armors	7 брони
+14 Weapons	14 оружия
+< Armor List >	< Список брони >
+Giant Shield[1]	Giant Shield[1]
+Ancient Book of Geffenia-Water[1]	Ancient Book of Geffenia-Water[1]
+Bible of Promise(2nd Vol.)[1]	Bible of Promise(2nd Vol.)[1]
+Salvage Cape[0]	Salvage Cape[0]
+Assassin's Handcuffs[1]	Assassin's Handcuffs[1]
+Green Operating Gown[1]	Green Operating Gown[1]
+Ancient Gold Decoration[1]	Ancient Gold Decoration[1]
+So far these are the Armors discovered. Do you wanna see other things?	Это вся броня, найденная на сегодня. Хотите посмотреть другое?
+< Weapon List >	< Список оружия >
+Agent Katar[1]	Agent Katar[1]
+Guillotine Katar[1]	Guillotine Katar[1]
+Ygnus Stale[1]	Ygnus Stale[1]
+End Sektura[1]	End Sektura[1]
+Cannon Spear[1]	Cannon Spear[1]
+Giant Lance[0]	Giant Lance[0]
+Chilly Spell Book[2]	Chilly Spell Book[2]
+Recovery Light[1]	Recovery Light[1]
+Aztoe Nail[0]	Aztoe Nail[0]
+Scarletto Nail[0]	Scarletto Nail[0]
+Bloody Cross[0]	Bloody Cross[0]
+Catapult[2]	Catapult[2]
+Big CrossBow[2]	Big CrossBow[2]
+Creeper Bow[2]	Creeper Bow[2]
+So far these are the Weapons discovered. Do you wanna see other things?	Это всё оружие, найденное на сегодня. Хотите посмотреть другое?
+Ohhhhh Have you brought them?	О-о-о, вы их принесли?
+OKAY! In which equipment you want to dwell the power?	ОТЛИЧНО! В какое снаряжение вселить силу?
+Well, I was looking forward to doing it, but I cannot help then.	Что ж, я ждала этого, но тогда ничем не помогу.
+Hey..Where is the armor?	Эй..А где броня?
+Well.. You have nothing equipped on the left hand.	Что ж.. В левой руке у вас ничего нет.
+Well.. You have nothing equipped on the right hand.	Что ж.. В правой руке у вас ничего нет.
+Um.... Where's your robe?	Э-э.... А где ваш плащ?
+.....Where's the accessory?	.....А где аксессуар?
+Hey.. Are you not wearing any helm?	Эй.. Вы не носите шлем?
+First! I need to check if this equipment can accept the power.	Сначала! Нужно проверить, может ли это снаряжение принять силу.
+Hm.... This equipment cannot accept the power of '^F2766EWill of Warrior^000000' or '^952420Thirst for Blood^000000'.	Хм.... Это снаряжение не может принять силу «^F2766EWill of Warrior^000000» или «^952420Thirst for Blood^000000».
+OHHH.. This equipment could accept the power of '^F2766EWill of Warrior^000000' or '^952420Thirst for Blood^000000'.	О-О-О.. Это снаряжение может принять силу «^F2766EWill of Warrior^000000» или «^952420Thirst for Blood^000000».
+OK! Which power do you want to dwell into your equipment?	ОТЛИЧНО! Какую силу вселить в ваше снаряжение?
+Ohhh.. I was looking forward to doing it, but it's all up to you......	О-о.. Я ждала этого, но всё зависит от вас......
+Not enough '^F2766EWill of Warrior^000000'. You need to bring 10 '^F2766EWill of Warrior^000000'	Не хватает «^F2766EWill of Warrior^000000». Нужно принести 10 «^F2766EWill of Warrior^000000»
+This equipment already has the power of '^F2766EWill of Warrior^000000'.	Это снаряжение уже имеет силу «^F2766EWill of Warrior^000000».
+Not enough '^952420Thirst for Blood^000000'. You need to bring 10 '^952420Thirst for Blood^000000'	Не хватает «^952420Thirst for Blood^000000». Нужно принести 10 «^952420Thirst for Blood^000000»
+This equipment already has the power of '^952420Thirst for Blood^000000'.	Это снаряжение уже имеет силу «^952420Thirst for Blood^000000».
+Alright, which power do you want to remove?	Хорошо, какую силу снять?
+Really? Ok. I got it..	Правда? Хорошо. Поняла..
+Not enough '^88C6F7Chill of the Dead^000000'. You need to bring 10 '^88C6F7Chill of the Dead^000000'	Не хватает «^88C6F7Chill of the Dead^000000». Нужно принести 10 «^88C6F7Chill of the Dead^000000»
+This equipment didn't get any special power.	У этого снаряжения нет никакой особой силы.
+The power of '^952420Thirst for Blood^000000' has been perfectly removed.	Сила «^952420Thirst for Blood^000000» полностью снята.
+The power of '^F2766EWill of Warrior^000000' has been perfectly removed.	Сила «^F2766EWill of Warrior^000000» полностью снята.
+Before I dwell the power, let me caution you.	Прежде чем вселить силу, должна предупредить.
+While I dwell the power of '^F2766EWill of Warrior^000000' or '^952420Thirst for Blood^000000', the equipment could be not capable of accepting it and will be destroyed as a result..	Пока я вселяю силу «^F2766EWill of Warrior^000000» или «^952420Thirst for Blood^000000», снаряжение может не выдержать её и из-за этого уничтожиться..
+^9D2628If the equipment is destroyed, you will also lose the cards you inserted in it, and the refine Lv will be removed too.^000000	^9D2628Если снаряжение уничтожится, вы потеряете и вставленные в него карты, а заточка тоже пропадёт.^000000
+Alright. Do you really wish to dwell the power into the equipment?	Хорошо. Вы правда хотите вселить силу в снаряжение?
+Wait, I will think again.	Подождите, я ещё подумаю.
+Sure, carry on.	Конечно, продолжайте.
+OK. I hope to see you again.	Хорошо. Надеюсь, ещё увидимся.
+I hope you made the correct decision...	Надеюсь, вы приняли правильное решение...
+[Blacksmith Dister]	[Кузнец Дистер]
+In this highly competitive society, we must be different in order to survive!	В этом обществе бешеной конкуренции нужно быть другим, чтобы выжить!
+I only refine equipment at the +6 ~ 12 levels.	Я затачиваю снаряжение только на уровнях +6 ~ 12.
+I will need ^ff9999Blessed Oridecon^000000 for weapons, and ^ff9999Blessed Elunium^000000 for armors.	Для оружия мне нужен ^ff9999Blessed Oridecon^000000, а для брони — ^ff9999Blessed Elunium^000000.
+Failed refines ^FF0000will not break or reduce the refine level^000000.	Неудачная заточка ^FF0000не сломает предмет и не понизит уровень заточки^000000.
+How about it? Do you want to refine?	Ну как? Хотите заточить?
+I'm a blacksmith, not a hairstylist.	Я кузнец, а не парикмахер.
+With my hammer, I will make you a star of the sky.	Своим молотом я сделаю из вас звезду неба.
+Making artificial hands is not my specialty.	Делать искусственные руки — не моя специальность.
+Bring out the item so I can refine it!	Доставайте предмет, чтобы я его заточил!
+Where is this weird smell coming from?	Откуда этот странный запах?
+Where is the accessory?	Где аксессуар?
+What do you want me to refine?	Что мне заточить?
+Huh? What do you want me to do?	А? Что вы хотите, чтобы я сделал?
+This item cannot be refined.	Этот предмет нельзя заточить.
+Do you want to proceed?	Продолжить?
+I am busy, don't joke with me!	Я занят, не шутите со мной!
+Of course, the refining fee will not be returned! Do you want to continue?	Конечно, плату за заточку не вернут! Продолжить?
+Good. I'd be sad if it failed, too.	Хорошо. Мне тоже было бы грустно, если бы не удалось.
+Materials insufficient.	Не хватает материалов.
+Tac! Tac! Tac!	Тук! Тук! Тук!
+Hahahahahaha!!!	Ха-ха-ха-ха-ха!!!
+Refine was a huge success~ Hahaha!	Заточка удалась на славу~ Ха-ха-ха!
+Oh my goodness!!!!	О боже мой!!!!
+My mood is worse when I fail!!	Когда не удаётся, моё настроение ещё хуже!!
+You have too many items, please reduce it and come back later!	У вас слишком много предметов, уменьшите их и приходите позже!
+You are overweight now, please reduce it and come back later!	Вы сейчас перегружены, уменьшите вес и приходите позже!
+[Terminator RX1]	[Терминатор RX1]
+Text Explanation Begins:	Начало текстового пояснения:
+Press 1 for Cancel,	Нажмите 1 — отмена,
+Press 2 for Explanation,	Нажмите 2 — пояснение,
+Press 3 for Coin Exchange,	Нажмите 3 — обмен на монеты,
+Press 4 for Card Exchange.	Нажмите 4 — обмен на карты.
+1.Cancel	1.Отмена
+2.Explanation	2.Пояснение
+3.Change Card into Coin	3.Обменять карту на монету
+4.Change Coin into Card	4.Обменять монету на карту
+^ffffff5.Start Security System^000000	^ffffff5.Запустить систему безопасности^000000
+You are welcome!	Пожалуйста!
+No.3, when you choose Coin Exchange, system will collect ONE card from your inventory randomly to exchange into ONE Coin.	№3: когда вы выбираете обмен на монеты, система случайно забирает ОДНУ карту из инвентаря и обменивает на ОДНУ монету.
+No.4, when you choose Card Excahnge, system will collect FIVE coin from your inventory to exchange into ONE Card randomly.	№4: когда вы выбираете обмен на карты, система забирает ПЯТЬ монет из инвентаря и обменивает на ОДНУ случайную карту.
+Card searching has finished!	Поиск карт завершён!
+Thank you for coming!	Спасибо, что заглянули!
+You do not have enough coins.	У вас не хватает монет.
+All cards have finished.	Все карты обработаны.
+Found unauthorized signal, starting security system...	Обнаружен несанкционированный сигнал, запускаю систему безопасности...
+Do you want to exchange ONE Card into ONE Coin?	Обменять ОДНУ карту на ОДНУ монету?
+^980078Do you want search for other cards?^000000	^980078Искать другие карты?^000000
+^980078Card searching is interrupted^000000	^980078Поиск карт прерван^000000
+^980078Your inventory does not contain the card for exchange.^000000	^980078В вашем инвентаре нет карт для обмена.^000000
+You have too many kinds of objects. Let's try to continue after reducing those objects.	У вас слишком много видов предметов. Попробуйте продолжить, уменьшив их количество.
+Can't continue because you have too many heavy objects. Let's try to continue after reducing the weight.	Невозможно продолжить, так как у вас слишком много тяжёлых предметов. Попробуйте продолжить, уменьшив вес.
+Long time no see~	Давно не виделись~
+I have learned a new skill that separates cards from Armor, Shoes, Garment and Headgear. Do you want to try it?	Я научился новому умению, которое отделяет карты от брони, обуви, плаща и головного убора. Хотите попробовать?
+Silly Jeremy does not want to touch weapons and shields because of picking several cards that might be damaged. That is why I prepared a card separaion skill for weapons and shields...	Глупыш Джереми не хочет трогать оружие и щиты, потому что можно повредить несколько карт. Поэтому я подготовил умение отделения карт для оружия и щитов...
+Generally the fee is 1,000,000 Zeny. During the card separation, you can use ^990000special items that reduce the rate of destroying equipment or cards^000000. We don't charge additional zeny for this.	Обычно плата — 1,000,000 Zeny. Во время отделения карт можно использовать ^990000особые предметы, которые снижают шанс уничтожения снаряжения или карт^000000. Дополнительных zeny за это не берём.
+There is a possibility of destroying them even using a special item. Also, ^ff0000the refine level might be lost^000000. Do you have any equipment to separate?	Даже с особым предметом есть вероятность уничтожения. Также ^ff0000уровень заточки может пропасть^000000. У вас есть снаряжение для отделения?
+Whenever you need the work, visit me here.	Когда понадобится работа, приходите ко мне сюда.
+You wonder what is so special. Well, I hate to give only a guide, so let me tell you the story...	Вам интересно, что здесь особенного. Что ж, не люблю давать лишь инструкции, так что расскажу историю...
+^000099Jeremy is stretching his shoulders and hands. He might be waiting for someone to talk with him.^000000	^000099Джереми разминает плечи и руки. Наверное, ждёт, чтобы кто-нибудь с ним поговорил.^000000
+Do you know that Malangdo's specialty is canned food?	Вы знаете, что фирменный продукт Malangdo — консервы?
+I knew that well. Is it that limited?	Я хорошо это знал. Он такой ограниченный?
+Hehe... Everyone loves it. But there were some problems before.	Хе-хе... Все его любят. Но раньше были некоторые проблемы.
+Problems? Is there any faulty fish?	Проблемы? Какая-то испорченная рыба?
+No, the fish does not have any problem. The problem is lots of fish oil produced after processing. That is such an industrial waste.	Нет, с рыбой всё в порядке. Проблема в куче рыбьего жира, который остаётся после переработки. Это настоящие промышленные отходы.
+However, after a revitalizing refining process, this fish oil became valuable to use for old equipment care and industrial lubricant.	Однако после восстановительной очистки этот рыбий жир стал ценным для ухода за старым снаряжением и как промышленная смазка.
+In addition, this oil is so useful to separate relics from equipped weapons that we can't buy Premium Lubricant and Ordinary Lubricant with Zeny.	Кроме того, это масло так полезно для отделения реликвий от экипированного оружия, что Premium Lubricant и Ordinary Lubricant не купишь за Zeny.
+Well, don't worry about money. Surely the Premium Lubricant is expensive. If you pay some zeny, I can give you cheaper lubricant.	Что ж, не волнуйтесь о деньгах. Конечно, Premium Lubricant дорогой. Если заплатите немного zeny, я дам вам смазку подешевле.
+I'm not sure about the quality of success. Anyway, this is so cheap, right?	За качество успеха не ручаюсь. Как бы то ни было, это ведь так дёшево, правда?
+In this part, there is nothing?	На этой части ничего нет?
+There is nothing on that part?	На той части ничего нет?
+The card is not equipped. Do you want to check again?	Карта не вставлена. Хотите проверить ещё раз?
+[Richard]	[Ричард]
+Which number socket do you want to separate the card? From the left socket, they are sorted 1,2,3,4.	Из какого слота по номеру отделить карту? Слева направо они пронумерованы 1,2,3,4.
+Whenever you need to work, please come to me.	Когда понадобится работа, приходите ко мне.
+This socket is not equipped with any card. Why don't you check again?	В этом слоте нет карты. Почему бы не проверить ещё раз?
+Except cards, ^ff0000all enchanted effects will disappear.^000000 If you agree to this, please choose the work type:	Кроме карт, ^ff0000все эффекты зачарований пропадут.^000000 Если согласны, выберите тип работы:
+Please choose the working fee.	Пожалуйста, выберите плату за работу.
+You don't have enough zeny. Please come back with enough fees.	У вас не хватает zeny. Пожалуйста, приходите с достаточной платой.
+This is pretty old equipment. There is a high rate of destroying the cards or equipment during the work. Are you sure you want to continue?	Это довольно старое снаряжение. Во время работы велик шанс уничтожить карты или снаряжение. Вы уверены, что хотите продолжить?
+Next time...	В следующий раз...
+You don't have Premium Lubricant.	У вас нет Premium Lubricant.
+If you use the Premium Lubricant, the rate of destruction will be decreased highly, but I can't give you a 100% guarantee. Are you sure you want to continue?	Если используете Premium Lubricant, шанс уничтожения значительно снизится, но 100% гарантии я не дам. Вы уверены, что хотите продолжить?
+You don't have Ordinary Lubricant.	У вас нет Ordinary Lubricant.
+If you use the Ordinary Lubricant, the rate of destruction will be decreased highly, but I can't give you a 100% guarantee. Are you sure you want to continue?	Если используете Ordinary Lubricant, шанс уничтожения значительно снизится, но 100% гарантии я не дам. Вы уверены, что хотите продолжить?
+This equipment contains a precious MVP card. This card can't be separated with lubricant. If you bring the super surfactant ^0000ffSillit Pong^000000, I will be able to work.	В этом снаряжении ценная карта MVP. Её нельзя отделить смазкой. Если принесёте суперповерхностно-активное вещество ^0000ffSillit Pong^000000, я смогу работать.
+I have a Sillit Pong.	У меня есть Sillit Pong.
+You don't have Sillit Pong.	У вас нет Sillit Pong.
+May I continue?	Можно продолжить?
+-- Result of Card Separation --	-- Результат отделения карты --
+Crack has not occurred during the card separation process.	Во время отделения карты трещин не возникло.
+^0000FFEquipment separation is normal.^000000	^0000FFСнаряжение отделено нормально.^000000
+Crack has occurred during the card separation process.	Во время отделения карты возникла трещина.
+Equipment has been damaged. ^ff0000Unrecoverable.^000000	Снаряжение повреждено. ^ff0000Восстановлению не подлежит.^000000
+Erosion of surface has not occurred during the card separation process.	Во время отделения карты поверхность не разъелась.
+^0000ffCard separation has succeeded.^000000	^0000ffКарта успешно отделена.^000000
+Erosion of surface has occurred during the card separation process.	Во время отделения карты поверхность разъелась.
+Card has been damaged. ^ff0000Unrecoverable.^000000	Карта повреждена. ^ff0000Восстановлению не подлежит.^000000
+That is all for the results of the card separation. Please come again.	Это все результаты отделения карты. Приходите ещё.
+- You have too many items. Please make space. -	- У вас слишком много предметов. Освободите место. -
+[Catalog Magician]	[Маг каталогов]
+Look... the Magic Academy	Смотрите... Магическая академия
+in Geffen is now directly	в Geffen теперь напрямую
+selling the brand new	продаёт новенький
+^007777Universal Catalog Silver^000000!	^007777Universal Catalog Silver^000000!
+He is looking at the words	Он смотрит на слова,
+written on his hand.	написанные на ладони.
+He seems too busy	Похоже, он слишком занят,
+to look at you.	чтобы взглянуть на вас.
+A brand new catalog	Только что вышел
+has just come out!	новенький каталог!
+You can check	Можно проверить,
+what items you can trade	какими предметами можно торговать
+and what items are on sale	и что продаётся
+from the vendor.	у торговца.
+The ^007777Universal Catalog Silver^000000	^007777Universal Catalog Silver^000000
+costs only 200z!	стоит всего 200z!
+You can buy up to 50 pieces at once!	За раз можно купить до 50 штук!
+Buy a ^007777Universal Catalog Silver^000000	Купить ^007777Universal Catalog Silver^000000
+You don't look like a vendor!	Вы не похожи на торговца!
+You... want all 50 pieces?	Вы... хотите все 50 штук?
+Or how many do you need?	Или сколько вам нужно?
+The trade has been stopped!	Торговля остановлена!
+I don't know what to do next...	Я не знаю, что делать дальше...
+It should be less than 50 pieces.	Должно быть меньше 50 штук.
+It seems you don't have enough money.	Похоже, у вас не хватает денег.
+You can sell your equipment	Можете продать своё снаряжение,
+to make more money... if you want.	чтобы заработать больше... если хотите.
+Ok, here you go.	Хорошо, вот, пожалуйста.
+Argh... you really need this	Ах... вам правда нужен этот
+item... Do you want me to	предмет... Объяснить
+explain again? I don't know	ещё раз? Я не знаю,
+what to do next...	что делать дальше...
+My real job is a magician.	На самом деле я маг.
+I was going to ask the merchant	Я хотел попросить гильдию
+guild to sell them, but they were	торговцев продавать их, но они
+trying use them as an appendix	хотели давать их как приложение
+into broom sales. That's why	к продаже веников. Поэтому
+I'm selling these by myself.	я продаю их сам.
+There are many adventurers	Здесь много искателей приключений,
+here who come and go.	которые приходят и уходят.
+I'm pretty sure that I can sell to all of them soon.	Уверен, скоро продам всем.
+Don't you think so?	Разве нет?
+So... let's start!! Buy more of them, please! PLEASE...!	Итак... начнём!! Покупайте больше, пожалуйста! ПОЖАЛУЙСТА...!
+[Derek Shot]	[Дерек Шот]
+Are you unable to participate in battle because of clothing buffs? It has to be annoying.	Не можете участвовать в бою из-за баффов одежды? Это, наверное, раздражает.
+While it looks good on you, it can also get really annoying. I can get rid of it with a single hand gesture!! I will arrange it neatly. If you are ready, choose your option!	Хоть вам и идёт, это может очень раздражать. Я избавлю вас от этого одним взмахом руки!! Всё аккуратно уберу. Если готовы, выберите вариант!
+Keep it	Оставить
+Release it immediately	Снять немедленно
+Come back to me, if you change your mind.	Возвращайтесь ко мне, если передумаете.
+Removal has been completed. Make sure you can move freely now.	Снятие завершено. Убедитесь, что теперь можете свободно двигаться.
+[Coin Exchanger CX-1]	[Обменник монет CX-1]
+Welcome to CX-1. If you have coins, you can exchange them to high or low grade coins.	Добро пожаловать в CX-1. Если у вас есть монеты, можете обменять их на монеты высшего или низшего сорта.
+You chose a coin that you don't have.	Вы выбрали монету, которой у вас нет.
+----Rate of exchange----	----Курс обмена----
+Higher exchange - 30 to 10	Обмен вверх — 30 на 10
+Lower exchange - 10 to 30	Обмен вниз — 10 на 30
+^ff3333When you exchange, we charge a fee according to the current market price.^000000	^ff3333При обмене мы берём комиссию по текущей рыночной цене.^000000
+[Special Vending Machine]	[Особый торговый автомат]
+Welcome to CX-82. You have a Silvervine Fruit, so you can purchase the Malangdo Specialty that has special ability.	Добро пожаловать в CX-82. У вас есть Silvervine Fruit, так что можете купить фирменный продукт Malangdo с особым свойством.
+Seagod's Protection is an item used for entering the Culvert memorial dungeon during a certain period.	Seagod's Protection — предмет для входа в мемориальное подземелье Culvert в течение определённого периода.
+Octopus Hunting Stick is an item used for entering the Culvert memorial dungeon during a certain period.	Octopus Hunting Stick — предмет для входа в мемориальное подземелье Culvert в течение определённого периода.
+Premium and Ordinary Lubricant are items used for separation of equipment and cards. If you visit the specialist Jeremy with either item, he will explain more details of the effects.	Premium и Ordinary Lubricant — предметы для отделения карт от снаряжения. Если придёте к специалисту Джереми с любым из них, он подробнее объяснит их действие.
+Sillit Pong is special item that separates sockets with MVP cards. Unable to separate MVP card by Premium and Ordinary Lubricant.	Sillit Pong — особый предмет, который отделяет слоты с картами MVP. Карты MVP нельзя отделить Premium или Ordinary Lubricant.
+Not enough Silvervine Fruit.	Не хватает Silvervine Fruit.
+Closing the transaction.	Завершение сделки.
+The transaction is completed. Thank you for coming.	Сделка завершена. Спасибо, что заглянули.
+It seems you have too much in your inventory. Let's try again after getting rid of some of your belongings.	Похоже, у вас слишком много в инвентаре. Попробуйте ещё раз, избавившись от части вещей.
+Your inventory is too heavy now. Please come back after getting rid of some of your belongings.	Ваш инвентарь сейчас слишком тяжёлый. Приходите, избавившись от части вещей.
+[Merchant K]	[Торговец K]
+Thank you for the trade.	Спасибо за сделку.
+We exchange ^ff000010 C Grade Coin^000000 to ^3333ff1 Mora Coin^000000. Shall we begin then?	Мы обмениваем ^ff000010 C Grade Coin^000000 на ^3333ff1 Mora Coin^000000. Начнём?
+Let's exchange some other time.	Обменяем в другой раз.
+[Dark Machine TX100]	[Тёмная машина TX100]
+Thank you for visiting TX100. You can exchange coins into higher or lower level coins.	Спасибо, что заглянули в TX100. Вы можете обменять монеты на монеты высшего или низшего уровня.
+For a lower level coin exchange you can do 500 as a 1 time maximum, and for higher level coin exchange you can do 99 as a 1 time maximum.	Обмен на низший уровень — не более 500 за раз, а на высший — не более 99 за раз.
+You've chosen abnormal menu.	Вы выбрали неверный пункт меню.
+Aborting process. Thank you for coming.	Процесс прерван. Спасибо, что заглянули.
+----Exchange Rate----	----Курс обмена----
+Higher Coin - 3 to 1	Высший уровень — 3 на 1
+Lower Coin - 1 to 3	Низший уровень — 1 на 3
+^ff3333We take a small vendor fee from your exchanged coins.^000000	^ff3333Мы берём небольшую комиссию с обменянных монет.^000000
+You seem to have too many items. Give it a try after sorting out the item kinds.	Похоже, у вас слишком много предметов. Попробуйте, разобрав виды предметов.
+You're not likely to be able to go on due to the heavy items you've got. Give it a try after lightening the weight.	Вы вряд ли сможете продолжить из-за тяжёлых предметов. Попробуйте, уменьшив вес.
+[Can Agency Guard]	[Охранник консервного агентства]
+Hey, you there... Have you seen any ^0000ffMalangdo Cat Can^000000s around here?	Эй, ты... Не видел здесь ^0000ffMalangdo Cat Can^000000?
+Why are you asking?	Почему спрашиваешь?
+Oh, you mean these?	О, ты об этих?
+Umm.	Э-э.
+We at the Can Agency recently got some suspicious intelligence about them...	Мы в консервном агентстве недавно получили о них подозрительные сведения...
+There were faulty products in bulk on the can production line for Malangdo specialty. These products, to be discarded, seem to have fallen into a retail dealer's hands.	На линии производства консервов фирменного продукта Malangdo была большая партия брака. Эти изделия, которые должны были быть уничтожены, похоже, попали в руки розничного торговца.
+Actually they were hard to distinguish from normal products. But it obviously says ^0000ffMalangdo Cat Can^000000 outside.	На самом деле их трудно отличить от обычных изделий. Но снаружи явно написано ^0000ffMalangdo Cat Can^000000.
+As faulty products are moving around on the market, we've been collecting them as is our duty. Have you ever seen anyone who has things like what I'm describing?	Так как бракованная продукция ходит по рынку, мы, как того требует долг, её собираем. Ты видел кого-нибудь с таким, как я описываю?
+If you find anyone selling these products, please come and tell me.	Если найдёшь кого-нибудь, кто продаёт эти изделия, приди и скажи мне.
+Umm? I cannot see the ^0000ffMalangdo Cat Can^000000 from you. Don't forget to bring it to me if you've found out...	Э-э? Не вижу у тебя ^0000ffMalangdo Cat Can^000000. Не забудь принести мне, если найдёшь...
+The Malangdo Cat Can is a faulty product. Let me exchange it to 3 E Grade Coins. How about that?	Malangdo Cat Can — бракованное изделие. Обменяю его на 3 E Grade Coin. Как насчёт этого?
+I won't exchange	Не буду обменивать
+^0000ff1^000000 Can -> ^0000ff3^000000 E Grade Coin	^0000ff1^000000 банка -> ^0000ff3^000000 E Grade Coin
+^0000ff10^000000 Can -> ^0000ff30^000000 E Grade Coin	^0000ff10^000000 банок -> ^0000ff30^000000 E Grade Coin
+^0000ff100^000000 Can -> ^0000ff300^000000 E Grade Coin	^0000ff100^000000 банок -> ^0000ff300^000000 E Grade Coin
+Exchange all I've got	Обменять всё, что есть
+Umm, I'm not here forever, so come to me if you'd like to exchange while I still am.	Э-э, я здесь не навсегда, так что приходи, если хочешь обменять, пока я ещё здесь.
+Umm? I don't think you have enough to exchange... Come to me again when the amount is exactly decided.	Э-э? Кажется, тебе не хватает для обмена... Приходи снова, когда точно определишься с количеством.
+Ahaaa~	А-ха-а~
+If you want to buy this stuff,	Если хочешь купить эти вещи,
+you can talk to me	приходи ко мне,
+when you grow up a little more.	когда немного подрастёшь.
+This stuff is too expensive	Эти вещи слишком дорогие
+for a child~	для ребёнка~
+Nice to meet you~~	Рад знакомству~~
+I am! YES~~ That's right!	Это я! ДА~~ Именно так!
+I'm selling special stuff	Я продаю особые вещи,
+which you can see only here on Meow Meow Island!	которые можно увидеть только здесь, на острове Мяу-Мяу!
+How about it? What are you waiting for?	Ну как? Чего же ты ждёшь?
+Why don't you take a look at	Почему бы тебе не посмотреть,
+what kinds of stuff I have?	какие вещи у меня есть?
+[Wandering Merchant]	[Странствующий торговец]
+These are rental items, so make sure you know if you have the ^0000FF1 hour^000000 or ^0000FF7 day^000000 version.	Это вещи напрокат, так что убедитесь, какая у вас версия: на ^0000FF1 час^000000 или на ^0000FF7 дней^000000.
+[Roving Merchant]	[Бродячий торговец]
+Just for your information,	К вашему сведению,
+Sow Bug, Starfish, Dried Squid, and Flying Fish are the items which you can use for 1 hour.	Sow Bug, Starfish, Dried Squid и Flying Fish — предметы, которыми можно пользоваться 1 час.
+Well then, do you want to take a look at what I have now?	Что ж, хотите посмотреть, что у меня сейчас есть?
+It seems that there are too many items in your inventory.	Похоже, в вашем инвентаре слишком много предметов.
+Please make space and come back again~	Пожалуйста, освободите место и приходите снова~
+It seems that you're overweight.	Похоже, вы перегружены.
+Please reduce your weight and come back again~	Пожалуйста, уменьшите вес и приходите снова~
+Well, take a good look at them~~~	Что ж, рассмотрите как следует~~~
+Well, then. I'll see you next time.	Что ж. До встречи в следующий раз.
+Would you like to purchase	Желаете купить
+Sorry, you've purchased too many.	Извините, вы купили слишком много.
+You need to make more space in your inventory. Please come back later.	Нужно освободить место в инвентаре. Пожалуйста, приходите позже.
+Always be careful	Всегда будьте внимательны,
+when you purchase items.	покупая предметы.
+[Spearfish(1hr)] 8 E-Coins/50 Cans	[Spearfish (1 ч)] 8 E-Coin/50 банок
+[Tuna(1hr)] 8 E-Coins/50 Cans	[Tuna (1 ч)] 8 E-Coin/50 банок
+[Hairtail(1hr)] 8 E-Coins/50 Cans	[Hairtail (1 ч)] 8 E-Coin/50 банок
+[Saurel(1hr)] 8 E-Coins/50 Can	[Saurel (1 ч)] 8 E-Coin/50 банок
+[Malang Snow Crab(1hr)] 8 E-Coins/50 Can	[Malang Snow Crab (1 ч)] 8 E-Coin/50 банок
+[Brindle Eel(1hr)] 8 E-Coins/50 Can	[Brindle Eel (1 ч)] 8 E-Coin/50 банок
+[Hairtail(7Days)] 10 Silvervine Fruit	[Hairtail (7 дней)] 10 Silvervine Fruit
+[Spearfish(7Days)] 10 Silvervine Fruit	[Spearfish (7 дней)] 10 Silvervine Fruit
+[Saurel(7Days)] 10 Silvervine Fruit	[Saurel (7 дней)] 10 Silvervine Fruit
+[Tuna(7Days)] 10 Silvervine Fruit	[Tuna (7 дней)] 10 Silvervine Fruit
+[Brindle Eel(7Days)] 10 Silvervine Fruit	[Brindle Eel (7 дней)] 10 Silvervine Fruit
+[Malang Snow Crab(7Days)] 10 Silvervine Fruit	[Malang Snow Crab (7 дней)] 10 Silvervine Fruit
+End purchasing.	Завершить покупку.
+This is... a fish that moves according to the season, very tasty!	Это... рыба, которая мигрирует по сезону, очень вкусная!
+But this is only a food that I'm talking about, yummy~	Но это я лишь о еде говорю, вкуснятина~
+Of course, this is ^DC143CTwo-Handed Spear^000000.	Конечно, это ^DC143Cдвуручное копьё^000000.
+It gives a high chance of	Оно даёт высокий шанс
+causing the Bleeding status	наложить состояние Bleeding,
+when you're using Pierce or Clashing Spiral~	когда используете Pierce или Clashing Spiral~
+More details are...	Подробнее...
+Increase 100% of Clashing Spiral ATK and 50% of Inspiration ATK,	Сила Clashing Spiral +100% и сила Inspiration +50%,
+additional ATK + 30 when Base Lv. is over 100.	дополнительно ATK + 30, когда базовый уровень выше 100.
+Base ATK is 220.	Базовый ATK — 220.
+This is a very popular fish	Это очень популярная рыба,
+which is used in various dishes.	которую используют в разных блюдах.
+Swordman, Merchant, and Acolyte classes can use it	Классы мечника, торговца и послушника могут использовать её
+as a ^DC143CMace^000000.	как ^DC143Cбулаву^000000.
+It gives a high chance of executing the Stun or Auto-Spell Bash	Даёт высокий шанс оглушения или автоматического Bash
+when using close-range physical attacks.	при ближних физических атаках.
+Base ATK is 180.	Базовый ATK — 180.
+additional ATK + 20 when Base Lv. is over 100,	дополнительно ATK + 20, когда базовый уровень выше 100,
+freeze self with low rate.	с низким шансом замораживает владельца.
+This fish looks like a long belt.	Эта рыба похожа на длинный пояс.
+This is a ^DC143CTwo-Handed Sword^000000	Это ^DC143Cдвуручный меч^000000,
+which most swordmen can use.	которым может пользоваться большинство мечников.
+It increases 50% of critical damage when attacking and CRI + 20.	Критический урон +50% при атаке и CRI + 20.
+additional ATK + 50 when Base Lv. is over 100.	дополнительно ATK + 50, когда базовый уровень выше 100.
+This is a ^DC143CDagger^000000 which gives MATK + 100	Это ^DC143Cкинжал^000000, который даёт MATK + 100
+and ATK + 30 for 7sec at a certain rate with physical attacks.	и ATK + 30 на 7 сек с определённым шансом при физических атаках.
+gives MATK + 20 for 7sec at a certain rate with magical attacks	даёт MATK + 20 на 7 сек с определённым шансом при магических атаках
+and additional MATK + 10, ATK + 10 when Base Lv. is over 100.	и дополнительно MATK + 10, ATK + 10, когда базовый уровень выше 100.
+Base ATK is 160.	Базовый ATK — 160.
+This is a ^DC143CBow^000000 which increases LUK + 3 and 50% of critical damage,	Это ^DC143Cлук^000000, который даёт LUK + 3 и критический урон +50%,
+and increases 20% of long rage physical ATK when Base Lv. is over 100.	а также +20% к дальним физическим атакам, когда базовый уровень выше 100.
+Base ATK is 120.	Базовый ATK — 120.
+can be used by Archer, Thief, and Rogue classes.	могут использовать классы лучника, вора и разбойника.
+This is a ^DC143CBow^000000.	Это ^DC143Cлук^000000.
+Because it has elastic force,	Так как он упругий,
+we started to use it as a Bow.	мы начали использовать его как лук.
+AGI + 3, and ASPD + 2 for 5sec at a certain rate with long range physical attacks.	AGI + 3 и ASPD + 2 на 5 сек с определённым шансом при дальних физических атаках.
+Also gives additional 20% of long range physical ATK when Base Lv. is over 100.	Также даёт ещё +20% к дальним физическим атакам, когда базовый уровень выше 100.
+Hunter, Bard, and Dancer classes can use it.	Могут использовать классы охотника, барда и танцовщицы.
+[Cat Paw Glove] 32 E-Coins/200 Cans	[Cat Paw Glove] 32 E-Coin/200 банок
+[Cat Club] 32 E-Coins/200 Cans	[Cat Club] 32 E-Coin/200 банок
+[Stinky Merchant]	[Вонючий торговец]
+This is a glove which can give happiness	Это перчатка, которая дарит счастье,
+just by wearing it.	стоит только её надеть.
+This is an ^DC143CAccessory^000000	Это ^DC143Cаксессуар^000000,
+and its defense is 5.	его защита — 5.
+It also gives	Также даёт
+VIT + 1, AGI + 1, DEX + 1, LUK + 1.	VIT + 1, AGI + 1, DEX + 1, LUK + 1.
+SLOT : 1 / Refine : Unable / Destruction : Unable	СЛОТ : 1 / Заточка : нет / Разрушение : нет
+It looks like it wouldn't hurt, don't you think so?	На вид не больно, правда?
+But I'm telling you, it can hurt someone.	Но говорю вам, ею можно сделать больно.
+This is a ^DC143CMace^000000 that increases 15% of damage to the animal type of monster.	Это ^DC143Cбулава^000000, которая увеличивает урон монстрам типа животное на 15%.
+Base ATK is 88.	Базовый ATK — 88.
+The other details are	Другие подробности:
+Weapon Lv : 1 / SLOT : 3 / Refine : Able / Destruction : Unable	Ур. оружия : 1 / СЛОТ : 3 / Заточка : да / Разрушение : нет
+[Flying Fish] 200 Cans	[Flying Fish] 200 банок
+[Sow Bug] 200 Cans	[Sow Bug] 200 банок
+[Dried Squid] 200 Cans	[Dried Squid] 200 банок
+[Starfish] 200 Cans	[Starfish] 200 банок
+This is the one that flies	Это та, что летает
+with a big pectoral.	с большими грудными плавниками.
+This is a ^DC143CThrowing Weapon^000000.	Это ^DC143Cметательное оружие^000000.
+Of course, it can give fatal wounds to the enemy	Конечно, с определённым шансом оно наносит врагу
+at a certain rate when attacking.	смертельные раны при атаке.
+Its property is neutral and ATK is 50.	Свойство нейтральное, ATK — 50.
+In that case, I'll explain for you.	В таком случае я объясню.
+This is a ^DC143CBullet^000000 which stuns the enemy at a certain rate when attacking.	Это ^DC143Cпуля^000000, которая с определённым шансом оглушает врага при атаке.
+I feel somthing bad	Я чувствую, что в кармане
+is moving in my pocket but...	шевелится что-то плохое, но...
+it is neutral property and its ATK is 50.	свойство нейтральное, ATK — 50.
+I'll explain about this item.	Объясню про этот предмет.
+This is a ^DC143CThrowing Weapon^000000 which causes darkness at a certain rate.	Это ^DC143Cметательное оружие^000000, которое с определённым шансом ослепляет.
+It's neutral property and its ATK is 50.	Свойство нейтральное, ATK — 50.
+It is compressed	Оно спрессовано
+and put into a very small box,	и положено в очень маленькую коробку,
+so be careful when you open it.	так что осторожно, когда открываете.
+This is a ^DC143CThrowing Weapon^000000 which stuns the enemy at a certain rate.	Это ^DC143Cметательное оружие^000000, которое с определённым шансом оглушает врага.
+It is perfectly organized and packed	Оно идеально упорядочено и упаковано,
+so you can't even see inside.	так что внутрь даже не заглянешь.
+It is neutral property and its ATK is 110.	Свойство нейтральное, ATK — 110.
+For your information,	К вашему сведению,
+one box contains	в одной коробке
+200 units.	200 штук.
+- Stop Here!! -	- Остановитесь!! -
+- You have too many items. -	- У вас слишком много предметов. -
+- You cannot carry any more items. -	- Вы не можете нести больше предметов. -
+- Lighten your load and -	- Уменьшите нагрузку и -
+- try again. -	- попробуйте ещё раз. -
+[Armor Merchant]	[Торговец бронёй]
+Hello, this is Naphara's store, a place of high class goods.	Привет, это магазин Нафары, место товаров высокого класса.
+What would you need?	Что вам нужно?
+Str Glove	Str Glove
+Int Glove	Int Glove
+Agi Glove	Agi Glove
+Vit Glove	Vit Glove
+Dex Glove	Dex Glove
+Luk Glove	Luk Glove
+^3131FFStr Glove^000000	^3131FFStr Glove^000000
+^3131FFMHP + 100, MSP + 20^000000	^3131FFMHP + 100, MSP + 20^000000
+^3131FFATK+1 increases for every STR+10^000000	^3131FFATK+1 за каждые STR+10^000000
+^3131FFATK +1% added above STR 110^000000	^3131FFATK +1% выше STR 110^000000
+^3131FFInt Glove^000000	^3131FFInt Glove^000000
+^3131FFMATK+1 increases for every INT+10^000000	^3131FFMATK+1 за каждые INT+10^000000
+^3131FFMATK +1% added above INT 110^000000	^3131FFMATK +1% выше INT 110^000000
+^3131FFAgi Glove^000000	^3131FFAgi Glove^000000
+^3131FFFLEE+1 increases for every AGI+10^000000	^3131FFFLEE+1 за каждые AGI+10^000000
+^3131FFComplete Flee +1 added above AGI 110^000000	^3131FFАбсолютное уклонение +1 выше AGI 110^000000
+^3131FFVit Glove^000000	^3131FFVit Glove^000000
+^3131FFMHP+50 for every VIT+10^000000	^3131FFMHP+50 за каждые VIT+10^000000
+^3131FFMHP+1% added above VIT 110^000000	^3131FFMHP+1% выше VIT 110^000000
+^3131FFDex Glove^000000	^3131FFDex Glove^000000
+^3131FFHIT+1 increases for every DEX+10^000000	^3131FFHIT+1 за каждые DEX+10^000000
+^3131FFRanged attack power +1% added above DEX 110^000000	^3131FFСила дальних атак +1% выше DEX 110^000000
+^3131FFLuk Glove^000000	^3131FFLuk Glove^000000
+^3131FFCRI+1 increases for every LUK+10^000000	^3131FFCRI+1 за каждые LUK+10^000000
+^3131FFCritical damage +1% added above LUK 110^000000	^3131FFКритический урон +1% выше LUK 110^000000
+^3131FFRequired Level: 100^000000	^3131FFНужен уровень: 100^000000
+^3131FFSlot: 0^000000	^3131FFСлот: 0^000000
+^3131FFWeight: 10^000000	^3131FFВес: 10^000000
+are the characteristic options.	— такие свойства.
+It costs 10 Splendide Coins.	Стоит 10 Splendide Coin.
+Would you like to buy it?	Желаете купить?
+Buy it.	Купить.
+Don't buy it.	Не покупать.
+It seems like you don't have enough coins.	Похоже, у вас не хватает монет.
+Great, it's yours. Thank you.	Отлично, это ваше. Спасибо.
+[Slot Expert]	[Знаток слотов]
+I am Slot Expert Nattuer.	Я знаток слотов Наттуер.
+If you bring me an item from my little brother Naphara along with 5 Splendide Coins, I will open up one Slot for you.	Если принесёте мне предмет от моего младшего брата Нафары и 5 Splendide Coin, я открою вам один слот.
+Activate a Slot.	Открыть слот.
+Slot activation is an extremely difficult procedure that can fail even with heightened care and the use of a magnifying lens.	Открытие слота — чрезвычайно сложная процедура, которая может не удаться даже при величайшей осторожности и с увеличительным стеклом.
+Of course, if your heart were as big as that flower-filled land, you wouldn't mind. Right? Should I go for it?	Конечно, будь ваше сердце большим, как та цветущая земля, вы бы не возражали. Правда ведь? Делать?
+Which item would you like to activate with a Slot?	В каком предмете открыть слот?
+Ag Glove	Ag Glove
+Why don't you talk to me when you know for sure.	Приходите, когда будете знать наверняка.
+You don't have that item. Why don't you talk to me when you know for sure.	У вас нет этого предмета. Приходите, когда будете знать наверняка.
+You don't have enough coins. Why don't you talk to me when you know for sure.	У вас не хватает монет. Приходите, когда будете знать наверняка.
+Shoot, I'm sorry. It failed.	Эх, простите. Не удалось.
+But I'm sure it will work next time. I have a feeling.	Но уверен, в следующий раз получится. Я чувствую.
+My eyes feel like they're gonna pop out.	Мои глаза, кажется, сейчас вылезут.
+Nonetheless, congratulations. Slot activation was successful.	Однако поздравляю. Слот успешно открыт.
+[Herb Merchant]	[Торговец травами]
+Welcome, this is Plafina's Herb Store where only the freshest herbs are provided~!	Добро пожаловать, это магазин трав Плафины, где только самые свежие травы~!
+Snow Flip	Snow Flip
+Peony Mommy	Peony Mommy
+Slapping Herb	Slapping Herb
+Yggdrasil Dust	Yggdrasil Dust
+Come back anytime.	Приходите в любое время.
+Snow Flip has special effects on ^3131FFBurning, Bleeding, Deep Sleep, Sleep^000000.	Snow Flip имеет особое действие при ^3131FFBurning, Bleeding, Deep Sleep, Sleep^000000.
+Peony Mamy has special effects on ^3131FFFrost, Frozen, Freezing^000000	Peony Mamy имеет особое действие при ^3131FFFrost, Frozen, Freezing^000000
+Slapping Herb has special effects on ^3131FFStun, Fear, Chaos, Hallucination^000000	Slapping Herb имеет особое действие при ^3131FFStun, Fear, Chaos, Hallucination^000000
+Yggdrasil Dust has special effects on ^3131FFBlind, Curse, Decrease Agility, Reverse Orcish^000000.	Yggdrasil Dust имеет особое действие при ^3131FFBlind, Curse, Decrease Agility, Reverse Orcish^000000.
+Requires 5 seconds between uses.	Между использованиями нужно 5 секунд.
+Buy 1.	Купить 1.
+Buy 10.	Купить 10.
+Don't buy.	Не покупать.
+Thank you for your business.	Спасибо за покупку.
+You have too many items to continue.	У вас слишком много предметов, чтобы продолжить.
+[Paltu]	[Палту]
+Woohoo- Greetings. What are you looking for? Lots of goods here.	Ву-ху- Приветствую. Что ищете? Здесь куча товаров.
+Replication?	Копирование?
+I know you got lots up your sleeve!	Знаю, у тебя ещё много чего в рукаве!
+Really? Hmm?	Правда? Хм?
+One can say that there's no one better in Eclage than I at utilizing magic resistance.	Можно сказать, что в Eclage никто лучше меня не умеет использовать магическое сопротивление.
+I'll give you a good price whatever it is. Just trust me.	Что бы это ни было, дам хорошую цену. Просто доверьтесь мне.
+Could you do something for me?	Можете кое-что для меня сделать?
+Hey, I like your attitude.	Эй, мне нравится ваш подход.
+Ah- you know the hat you're wearing?	А- знаете шляпу, что на вас?
+Don't you have any of those hats lying around in storage that are solid but too ugly to wear? You do, right?	Разве у вас в хранилище не валяются такие шляпы, крепкие, но слишком уродливые, чтобы носить? Валяются, правда?
+See! I knew it. I knew it from the first minute.	Видите! Я знал. Знал с первой минуты.
+If you bring me ^ff0000 50 Splendide Coins and the ingredients^000000, I'll make you a new hat in the same shape but worn as a ^ff0000Costume^000000.	Если принесёте мне ^ff0000 50 Splendide Coin и ингредиенты^000000, я сделаю вам новую шляпу той же формы, но как ^ff0000костюм^000000.
+Hmm, what was it...?	Хм, как там было...?
+I think you adventurers call them ^0571B0Costumes^000000? right?	Кажется, вы, искатели приключений, зовёте их ^0571B0костюмами^000000? Да?
+Yes~ What do you need?	Да~ Что вам нужно?
+I need 1 ^0571B0hat to replicate^000000 and	Мне нужна 1 ^0571B0шляпа для копирования^000000 и
+I need ^E1281E 4 Crystal Mirrors^000000 for magic resistance, ^E1281E 1 Fairy Magic Powder^000000 as the catalyst, and ^E1281E Emerald, Ruby, Sapphire, Topaz, and Zircon, 10 of each^000000, to be used for amplifying the magic power.	мне нужны ^E1281E 4 Crystal Mirror^000000 для магического сопротивления, ^E1281E 1 Fairy Magic Powder^000000 как катализатор и ^E1281E Emerald, Ruby, Sapphire, Topaz и Zircon, по 10 каждого^000000, для усиления магической силы.
+There's quite a lot of ingredients, right? Well, I can't do anything about that. Dealing with magic power is not a joke.	Немало ингредиентов, правда? Что ж, ничего не поделаешь. С магической силой шутки плохи.
+Which hats can be replicated?	Какие шляпы можно скопировать?
+Oh! You're pretty sharp!	О! Вы довольно сообразительны!
+Almost forgot the most important thing.	Чуть не забыл самое важное.
+Hats that I can replicate are:	Я могу скопировать такие шляпы:
+^0571B0Frog Hat, Romantic Flower, Magestic Goat, Blush, Valkyrie Helm, Deviruchi Hat, Assassin Mask, Elven Ears, Hahoe Mask, and Boys Cap^000000 a total of 10 types.	^0571B0Frog Hat, Romantic Flower, Magestic Goat, Blush, Valkyrie Helm, Deviruchi Hat, Assassin Mask, Elven Ears, Hahoe Mask и Boys Cap^000000, всего 10 видов.
+What do you think? I'll make it happen as long as I have the ingredients and the compensation.	Что скажете? Я всё сделаю, если будут ингредиенты и вознаграждение.
+I'll do it later.	Сделаю позже.
+Show me what you got!	Покажите, что у вас есть!
+What? Are you kidding me? Please tell me you are!	Что? Вы шутите? Скажите, что шутите!
+Oh wow.	Ого.
+You made the right call. I thought I was going to starve to death because the Laphines have no interest in pretty hats.	Вы правильно решили. Я думал, что умру с голоду, потому что лафины совсем не интересуются красивыми шляпами.
+I'll make it a great deal for you. You really should know I'm giving you a good deal here.	Я сделаю вам отличную сделку. Вам правда стоит знать, что я даю выгодные условия.
+Is there something you had in mind? Why don't you take a look?	Вы что-то задумали? Почему бы не посмотреть?
+Ay... Credit purchases are difficult for me.	Ай... В кредит мне тяжело.
+^E1281E50 Splendide Coins, 4 Crystal Mirrors, 1 Fairy Magic Powder, 10 of each Emerald, Ruby, Sapphire, Topaz, and Zircon^000000 are necessary.	Нужны ^E1281E50 Splendide Coin, 4 Crystal Mirror, 1 Fairy Magic Powder, по 10 Emerald, Ruby, Sapphire, Topaz и Zircon^000000.
+I'm in a tight spot myself. Please consider my situation also.	Мне и самому туго. Пожалуйста, учтите и моё положение.
+Yes, this is more than enough. Should I make it now?	Да, этого более чем достаточно. Делать сейчас?
+Please make it now.	Пожалуйста, сделайте сейчас.
+Oops, I have to take care of something...	Ой, мне нужно кое-что уладить...
+Hey.. Hey! Hey! Where you going?	Эй.. Эй! Эй! Куда вы?
+I got it. Oh right! Almost forgot again.	Понял. О, точно! Чуть опять не забыл.
+^FF0000In the process of replication, magic intervention phenomenon causes the hat to lose all of its refinements, cards, and hidden enchantments.^000000	^FF0000При копировании из-за магического вмешательства шляпа теряет всю заточку, карты и скрытые зачарования.^000000
+^FF0000And if you possess multiple hats of the same type, the one you don't want can undergo the replication process, so please check to make sure.^000000	^FF0000А если у вас несколько шляп одного вида, копированию может подвергнуться не та, так что обязательно проверьте.^000000
+So any problems with that?	Так с этим проблем нет?
+Let me go check.	Пойду проверю.
+Start the replication process.	Начать копирование.
+Yeah, please make sure!	Да, обязательно проверьте!
+Woohoo- Got it.	Ву-ху- Понял.
+It's finally time for me to use my skills again.	Наконец пора снова применить мои умения.
+Do this thing here, and do that thing there, and then do this thing here again...	Делаем здесь это, а там то, а потом здесь снова это...
+Good. This is a satisfying result.	Хорошо. Результат удовлетворительный.
+I'll do even a better job next time. Please tell others about my work. Have a good day~	В следующий раз сделаю ещё лучше. Пожалуйста, расскажите другим о моей работе. Хорошего дня~
+Ladies and Gentlemen! ! !	Дамы и господа! ! !
+You've heard rumors but you've never once seen with your own eyes	Вы слышали слухи, но ни разу не видели своими глазами
+the world's rarest diamond!	самый редкий бриллиант в мире!
+The ^FF82FF'17 Carat Diamond'^000000 is currently on sale for a cheap price!!	^FF82FF«17 Carat Diamond»^000000 сейчас продаётся по низкой цене!!
+If valuable diamonds interest you then listen up!	Если вас интересуют ценные бриллианты, слушайте!
+You can give the diamond as a gift to your lover.	Бриллиант можно подарить любимому человеку.
+The receiver of the ^FF82FF'17 Carat Diamond'^000000 will cherish it	Тот, кто получит ^FF82FF«17 Carat Diamond»^000000, будет его беречь
+and treasure you in their heart.	и хранить вас в сердце.
+What? You don't have a lover?	Что? У вас нет любимого человека?
+You can still just hang on to it for yourself.	Можете просто оставить его себе.
+The enchanting aura of the ^FF82FF'17 Carat Diamond'^000000 is likely	Чарующая аура ^FF82FF«17 Carat Diamond»^000000, наверняка,
+to bring love into your life.	принесёт любовь в вашу жизнь.
+Known as the captivating diamond of diamonds...	Известный как самый очаровательный из бриллиантов...
+It is the ^FF82FF'17 Carat Diamond'^000000!	Это ^FF82FF«17 Carat Diamond»^000000!
+Hehe, the ^FF82FF'17 Carat Diamond'^000000 you see right now	Хе-хе, ^FF82FF«17 Carat Diamond»^000000, который вы сейчас видите,
+is one of the highest quality 17 carat diamonds.	— один из самых качественных бриллиантов в 17 карат.
+Comparing it to any pea-sized, colorless rock you may have	Сравнивать его с любым бесцветным камешком размером с горошину,
+dug up from Morocc is unspeakable!	который вы выкопали в Morroc, — немыслимо!
+Some claim that this is the very same diamond	Некоторые утверждают, что это тот самый бриллиант,
+that was seen by Kachua in Comodo!	который видел Качуа в Comodo!
+How much is it?	Сколько он стоит?
+It's rather inexpensive!	Довольно недорого!
+If you're interested, talk to me any time!	Если интересно, обращайтесь в любое время!
+Of course! The most important thing is price!	Конечно! Самое важное — цена!
+As I've said earlier, the ^FF82FF'17 Carat Diamond'^000000 has been	Как я уже говорил, ^FF82FF«17 Carat Diamond»^000000
+appraised as a 17 carat diamond.	оценён как бриллиант в 17 карат.
+There aren't many like it in the world.	Таких в мире немного.
+The price is a mere 500 million zeny!	Цена — всего 500 миллионов zeny!
+There is also a 1,000,000z service fee.	Также есть комиссия 1,000,000z.
+Compared to the quality of the diamond	По сравнению с качеством бриллианта
+this is a small price to pay.	это небольшая цена.
+^828282It's too expensive.^000000	^828282Слишком дорого.^000000
+I'll buy it.	Я куплю.
+To say that a diamond such as the	Сказать, что такой бриллиант, как
+^FF82FF'17 Carat Diamond'^000000 is too expensive, 	^FF82FF«17 Carat Diamond»^000000, слишком дорогой, 
+you leave me speechless.	— у меня просто нет слов.
+OOOH! I knew from the moment I saw you that you were the rightful	О-О-О! Я с первого взгляда знал, что вы законный
+owner of this wonderful diamond.	владелец этого чудесного бриллианта.
+I'm glad I wasn't wrong!	Рад, что не ошибся!
+I believe this diamond will suit you quite well.	Уверен, этот бриллиант вам очень подойдёт.
+All I need from you is to complete this contract.	Мне нужно лишь, чтобы вы заключили этот договор.
+^B9062FI will sign the contract.^000000	^B9062FЯ подпишу договор.^000000
+^828282Nevermind, I changed my mind.^000000	^828282Нет, я передумал.^000000
+I see, that's too bad..	Понятно, жаль..
+Alright then, please sign here.	Хорошо, пожалуйста, подпишите здесь.
+Okay, good.	Хорошо, отлично.
+All that is left now is payment.	Осталась только оплата.
+Calculating the price and service fee..	Вычисляю цену и комиссию..
+501,000,000 zeny.	501,000,000 zeny.
+Amount has been confirmed.	Сумма подтверждена.
+You may exchange the diamond back for zeny at any time.	Вы можете в любое время обменять бриллиант обратно на zeny.
+However, there will be a 1,000,000z service fee.	Однако будет комиссия 1,000,000z.
+I'm sorry, but you don't have sufficient funds.	Извините, но у вас не хватает средств.
+Including the service fee, a total of 501,000,000z is required.	Вместе с комиссией нужно 501,000,000z.
+Please check your zeny balance and try again.	Пожалуйста, проверьте баланс zeny и попробуйте ещё раз.
+Is this really your signature?	Это правда ваша подпись?
+Will sign again to confirm?	Подпишете ещё раз для подтверждения?
+AAH. You would like to exchange your ^FF82FF'17 Carat Diamond'^000000 for zeny?	А-А. Хотите обменять свой ^FF82FF«17 Carat Diamond»^000000 на zeny?
+Then, what is it you desire?..	Тогда чего же вы желаете?..
+I see. After I receive your signature, 	Понятно. После того как я получу вашу подпись,
+You must offer your ^FF82FF'17 Carat Diamond'^000000.	вы должны отдать свой ^FF82FF«17 Carat Diamond»^000000.
+Also don't forget there is a 1,000,000z service fee!	И не забывайте о комиссии 1,000,000z!
+The trade cannot be completed without your signature.	Без вашей подписи сделку не завершить.
+Your signature has been received.	Ваша подпись получена.
+I will now take your ^FF82FF'17 Carat Diamond'^000000..	Теперь я заберу ваш ^FF82FF«17 Carat Diamond»^000000..
+You will receive ^0000FF499,000,000z^000000 afterwards.	После этого вы получите ^0000FF499,000,000z^000000.
+Whenever you need a ^FF82FF'17 Carat Diamond'^000000,	Когда понадобится ^FF82FF«17 Carat Diamond»^000000,
+come back anytime with 500 million zeny.	приходите в любое время с 500 миллионами zeny.
+[Temple Item Manager]	[Хранитель предметов храма]
+I'll do a good job. Leave it to me.	Я сделаю всё как следует. Доверьтесь мне.
+What is a Goddess' power?	Что такое сила Богини?
+Well then, please.	Что ж, пожалуйста.
+What is the power of a Goddess? Did you just ask about the power of the Goddess?	Что такое сила Богини? Вы только что спросили о силе Богини?
+Yes. I asked.	Да. Спросил.
+I'd like to talk to you, please listen.	Я хочу с вами поговорить, пожалуйста, выслушайте.
+Power of the Goddess!!! I love the Goddess! Goddess, you're awesome!!!	Сила Богини!!! Я люблю Богиню! Богиня, ты потрясающая!!!
+There's a story that needs to be told first.	Сначала нужно рассказать одну историю.
+I've always been a fan of the ^0000cdGoddess^000000. As I entered the temple and started my life as a devoted follower, my life began to blossom.	Я всегда была поклонницей ^0000cdБогини^000000. Когда я вступила в храм и начала жизнь преданной последовательницы, моя жизнь расцвела.
+One day before I went to sleep, I had a ^0000cddream^000000 while I way praying to the Goddess.	Однажды перед сном, молясь Богине, я увидела ^0000cdсон^000000.
+I heard the ^0000cdvoice^000000 of Goddess Freya in the full light.	Я услышала ^0000cdголос^000000 богини Freya в сиянии света.
+But unfortunately, as soon as I woke up, I forgot all about my dream. That's how dreams are.	Но, к сожалению, как только я проснулась, сон совсем забылся. Такие уж сны.
+I cried endlessly because I felt sorry for that fact. But if the Goddess lets me hear her voice through a dream, wouldn't we too, be able to reach the Goddess through dreaming?	Я без конца плакала, потому что мне было так жаль. Но если Богиня даёт мне услышать свой голос во сне, разве и мы не смогли бы достичь Богини через сны?
+I started to study dreams with all my passion. I thought this was the will of the Goddess, who's trying to convey to me through them.	Я начала со всей страстью изучать сны. Я думала, что это воля Богини, которая пытается что-то мне через них передать.
+While I was working hard on my research, I made the ^0000cdPassage of Dreams^000000 at the request of our aunt, High Priestess Niren, who's right next to me. It's the result of what I dedicated my life to.	Пока я усердно работала над исследованиями, я создала ^0000cdПроход снов^000000 по просьбе нашей тётушки, верховной жрицы Нирен, которая стоит рядом со мной. Это результат дела всей моей жизни.
+I can't reach the Goddess yet... But there aren't many people who encounter the Goddess in their dreams... Like me...	Я ещё не могу достичь Богини... Но немногие люди встречают Богиню во сне... Как я...
+Anyway, when I first heard the request from our aunt, High Priestess Niren, I was surprised.	Как бы то ни было, когда я впервые услышала просьбу нашей тётушки, верховной жрицы Нирен, я удивилась.
+Would you dare to enter the Pope's dream...? The High Priestess Niren convinced me to enter her dream, but there was nothing that I could do to help her.	Осмелиться войти в сон папессы...? Верховная жрица Нирен убедила меня войти в её сон, но я ничем не могла ей помочь.
+And the persuasion was surprisingly convincing.	А убеждала она на удивление убедительно.
+So what's the Power of the Goddess?	Так что такое сила Богини?
+When I first entered the Pope's dream, I was amazed.	Когда я впервые вошла в сон папессы, я была поражена.
+Of my ^0000cdgenius^000000.	Своей ^0000cdгениальностью^000000.
+Can anyone else in the world create a device that allows them to enter other people's dreams and experience them vividly? Kya- After all, Goddess' beloved lamb.	Может ли кто-то ещё в мире создать устройство, которое позволяет входить в чужие сны и ярко их переживать? Кья- В конце концов, любимый агнец Богини.
+As I was walking through the Pope's dream, I accidentally found a ^0000cdPriest's Necklace^000000 from the priest and a special energetic ^0000cdFragment^000000 from the faceless shrine there.	Идя по сну папессы, я случайно нашла ^0000cdPriest's Necklace^000000 у жреца и особый энергетический ^0000cdосколок^000000 в безликом святилище там.
+And I went around trying to find out as much as I could in my dreams, but when the Pope found me, she rejected me fiercely in fear.	И я ходила, пытаясь узнать как можно больше во снах, но когда папесса меня нашла, она в страхе решительно меня оттолкнула.
+I'm not the Pope's closest confidant, so I must have been just a stranger to her.	Я не самое близкое доверенное лицо папессы, так что для неё я, наверное, была просто чужой.
+So I was thrown out of the Pope's dream.	Так что меня выбросило из сна папессы.
+By the way. When I woke up from my dream, I had the Priest's Necklace from the shrine and the strange fragment still in my hands. What do you think?	Кстати. Когда я проснулась, Priest's Necklace из святилища и странный осколок всё ещё были у меня в руках. Что скажете?
+Amazing.	Удивительно.
+Oh Goddess, please pity the blunt sensibility of an adventurer who can express these tremendous results in a word that is just amazing-	О Богиня, смилуйся над притуплённым чутьём искателя приключений, который может описать эти невероятные результаты лишь словом «удивительно»-
+I was able to bring out the things I got from other people's dreams. This is a big deal! Let's get down to business because you don't seem to empathize.	Я смогла вынести вещи, добытые в чужих снах. Это большое дело! Перейдём к сути, раз вы, похоже, не сочувствуете.
+I began to study the necklace and the strange fragment of the shrine. The strange fragment was named the ^0000cdDream Fragment^000000, meaning the fragment obtained in a dream. Kyah- Name Sense!	Я начала изучать ожерелье и странный осколок святилища. Странный осколок получил название ^0000cdDream Fragment^000000, то есть осколок, добытый во сне. Кья- Чутьё на названия!
+They seemed normal when being separated, however I felt a subtle energy when I stacked them on top of each other.	По отдельности они казались обычными, но когда я положила их друг на друга, почувствовала тонкую энергию.
+From then on, I entered the Pope's dream and began to study by collecting them one by one, without being noticed by the Pope.	С тех пор я входила в сон папессы и начала исследовать, собирая их один за другим незаметно для папессы.
+I discovered that by collecting about ^0000cd100 Dream Fragments^000000, compressing them with force, and putting them into the ^0000cdPriest's Necklace^000000, I can grant it ^0000cdspecial powers^000000.	Я выяснила, что, собрав около ^0000cd100 Dream Fragment^000000, сжав их силой и вложив в ^0000cdPriest's Necklace^000000, можно придать ему ^0000cdособую силу^000000.
+And by continuously researching and researching, I've succeeded in separating that power into three degrees.	А непрерывно исследуя дальше и дальше, я сумела разделить эту силу на три степени.
+This power can help the wearer's ^0000cdphysical^000000, ^0000cdmagical^000000, or ^0000cdranged^000000 attacks. Without any side effects!	Эта сила усиливает ^0000cdфизические^000000, ^0000cdмагические^000000 или ^0000cdдальние^000000 атаки владельца. Без каких-либо побочных эффектов!
+I gave these powers the names of ^0000cdGoddess of Justice, Goddess of Mercy, Goddess of Insight^000000, respectively. Isn't that plausible?	Я дала этим силам названия ^0000cdБогиня справедливости, Богиня милосердия, Богиня прозрения^000000 соответственно. Правда ведь, убедительно?
+But what's even more surprising is that if you put a larger amount of ^0000cdDream Fragments^000000, that's about ^0000cd1000pcs^000000 or so, you can enchant an even more ^0000cdpowerful power^000000.	Но ещё удивительнее то, что если вложить больше ^0000cdDream Fragment^000000, где-то ^0000cd1000 шт.^000000, можно вселить ещё ^0000cdболее мощную силу^000000.
+Any more than that, the Priest's Necklace couldn't hold up to, so all the items I've gathered were destroyed. I'm still working on it, so I'm sure I'll succeed someday.	Больше Priest's Necklace не выдерживало, так что все собранные предметы уничтожились. Я до сих пор над этим работаю, так что уверена, что когда-нибудь добьюсь успеха.
+So, give me a three-line summary.	Так что коротко, в трёх строках.
+Oh my, what should I do with this person? Still, I'm a kind Lamb of the Goddess, so I'll tell you briefly.	Ох батюшки, что мне делать с этим человеком? И всё же я добрый агнец Богини, так что расскажу коротко.
+If you bring me ^0000cd1 Priest's Necklace and 100 Dream Fragments^000000 obtained in a dream, your ^0000cdPriest's Necklace will be enchanted with the Power of the Goddess^000000.	Если принесёте мне ^0000cd1 Priest's Necklace и 100 Dream Fragment^000000, добытых во сне, ваше ^0000cdPriest's Necklace будет зачаровано силой Богини^000000.
+And if you bring an enchanted ^0000ffPriest's Necklace with Goddess Power^000000 and ^0000ff1000 pieces of Dream Fragments^000000, you'll get even more power.	А если принесёте зачарованное ^0000ffPriest's Necklace с силой Богини^000000 и ^0000ff1000 Dream Fragment^000000, получите ещё большую силу.
+Would you like to hear it one more time?	Хотите услышать ещё раз?
+Oh no, that's enough. That's all right.	О нет, достаточно. Всё в порядке.
+Oh, that's a shame. I was going to go into more detail this time.	О, жаль. Я в этот раз хотела рассказать подробнее.
+Great decision! Do you want it on your ^0000cdleft^000000? Or the ^0000cdright^000000 side? I'm confident either way!...	Отличное решение! Хотите на ^0000cdлевый^000000? Или на ^0000cdправый^000000 бок? Я уверена в любом случае!...
+Oh, why!!! I'm being nice to you!!!	Ох, почему!!! Я же к вам добра!!!
+What special abilities would you like to enchant your necklace with?	Какими особыми способностями зачаровать ваше ожерелье?
+Please select the class	Пожалуйста, выберите класс
+Are you really sure to proceed with this enchantment process?	Вы правда уверены, что хотите продолжить зачарование?
+No, I need time to consider.	Нет, мне нужно подумать.
+Yes, please proceed.	Да, пожалуйста, продолжайте.
+The necklace has been enchanted according to your specifications.	Ожерелье зачаровано согласно вашим пожеланиям.
+Nothing? Did you forget what to say?	Ничего? Забыли, что хотели сказать?
+If you're not busy right now, would you like to eat with me?	Если сейчас не заняты, может, поедите со мной?
+Why don't you take the time with me to talk about dreams, science, and the goddess?	Почему бы вам не побыть со мной и не поговорить о снах, науке и богине?
+Well, I'm busy so...	Ну, я занят, так что...
+Even if you have nothing to say, just listen to me!!!	Даже если вам нечего сказать, просто послушайте меня!!!
+[Great Merchant]	[Великий торговец]
+Adventurer, do you have ^0000cdIllusion Stones^000000? If you have a ^0000cdweapon, a piece armor^000000, or ^0000cdan accessory at Refining Level 9 or higher^000000, 	Искатель приключений, у вас есть ^0000cdIllusion Stone^000000? Если у вас есть ^0000cdоружие, броня^000000 или ^0000cdаксессуар с заточкой 9 или выше^000000, 
+then I can exchange it for something better at the cost of some Illusion Stones and other materials.	то я могу обменять его на что-то получше за несколько Illusion Stone и другие материалы.
+So, what do you want?	Так что желаете?
+Exchange illusion equipment	Обменять иллюзорное снаряжение
+What are Illusion Stones?	Что такое Illusion Stone?
+Can I strengthen the exchanged item?	Можно ли усилить обменянный предмет?
+Use it well and come see me later if you find more Illusion Stones! *Chuckle*	Пользуйтесь на здоровье и приходите позже, если найдёте ещё Illusion Stone! *Посмеивается*
+What are ^0000cdIllusion Stones^000000, you ask? Well... I don't think anyone knows exactly what they are.	Спрашиваете, что такое ^0000cdIllusion Stone^000000? Что ж... Не думаю, что кто-то точно знает, что это.
+I only know they're rare and can only be found in some special places, and I'm here to collect them for my clients.	Я знаю лишь, что они редкие и встречаются только в некоторых особых местах, а я здесь, чтобы собирать их для клиентов.
+My clients want to figure out what these stones are. They're paying me a lot of money,	Мои клиенты хотят выяснить, что это за камни. Они платят мне много денег,
+so I could offer adventurers like you ^0000cdexpensive equipment in exchange for the stones^000000, and still fetch a profit.	так что я могу предложить искателям приключений, как вы, ^0000cdдорогое снаряжение в обмен на камни^000000 и всё равно иметь выгоду.
+Bring ^0000cda piece of refined equipment, Illusion Stones^000000, and various materials that are only found in this place. I'll ^0000cdupgrade the equipment, weapon, armor, or accessory?^000000for you.	Принесите ^0000cdзаточенное снаряжение, Illusion Stone^000000 и разные материалы, которые встречаются только здесь. Я ^0000cdулучшу для вас снаряжение: оружие, броню или аксессуар^000000.
+This benefits both of us. Let me know if you're interested in my proposition.	Это выгодно нам обоим. Скажите, если вас интересует моё предложение.
+So, you want to reinforce the equipment you get. You're thorough. I like that!	Так вы хотите усилить полученное снаряжение. Вы основательны. Мне это нравится!
+A while ago, an adventurer who passed through this place told me that a chemist in Prontera refines the Illusion equipment in exchange for Illusion Stones.	Недавно искатель приключений, проходивший здесь, рассказал мне, что химик в Prontera затачивает иллюзорное снаряжение в обмен на Illusion Stone.
+It seems Illusion Stones are a popular topic everywhere. Everyone wants to know about what they are.	Похоже, Illusion Stone — популярная тема везде. Все хотят знать, что это.
+If you want to refine your equipment, then go to the <NAVI>Illusion Enchanter<INFO>prontera,90,115,000,0,</INFO></NAVI> near the Town Office.	Если хотите заточить снаряжение, идите к <NAVI>Illusion Enchanter<INFO>prontera,90,115,000,0,</INFO></NAVI> возле ратуши.
+Did you find anything you liked? If you need anything, please let me know at any time.	Нашли что-то по душе? Если что-то нужно, говорите в любое время.
+[Illusion Stone Researcher]	[Исследователь Illusion Stone]
+Ah, Illusion Stones are truly mysterious...	Ах, Illusion Stone поистине загадочны...
+Upgrade equipments	Улучшить снаряжение
+I'm here to find some Illusion Stones that I need for my research.	Я здесь, чтобы найти Illusion Stone, нужные для моих исследований.
+This cave is very mysterious, but I'm not strong enough to explore it by myself.	Эта пещера очень загадочная, но я недостаточно силён, чтобы исследовать её сам.
+If you go in there, could you procure some things for me?	Если пойдёте туда, не могли бы вы кое-что для меня достать?
+In exchange, I'll improve your equipment.	Взамен я улучшу ваше снаряжение.
+Make sure ^4d4dffyour equipment is refined to at least +9^000000 before bringing it to me.	Убедитесь, что ^4d4dffваше снаряжение заточено как минимум на +9^000000, прежде чем приносить.
+Make sure you're ^4d4dffequipped with the item that you want to improve^000000.	Убедитесь, что ^4d4dffпредмет, который хотите улучшить, на вас надет^000000.
+As you may have guessed, your equipment will transform into something new after this.	Как вы, наверное, догадались, после этого ваше снаряжение превратится во что-то новое.
+In other words, ^4d4dffit'll lose its current Refining and Upgrade levels.^000000	Иначе говоря, ^4d4dffоно потеряет текущие уровни заточки и улучшения.^000000
+And I need ^4d4dffIllusion Stones and some other materials^000000 to upgrade your equipment.	А для улучшения снаряжения мне нужны ^4d4dffIllusion Stone и другие материалы^000000.
+Pick an item you want. I'll tell you what I need.	Выберите предмет, который хотите. Я скажу, что нужно.
+It's just hard to get..	Просто трудно достать..
+I'm overweight. I'd better lighten my bag first.	Я перегружен. Лучше сначала облегчу сумку.
+[Illusion Enchanter]	[Зачарователь иллюзий]
+Oh, do you have Illusion equipment?	О, у вас есть иллюзорное снаряжение?
+No. I don't even know what Illusion equipment is.	Нет. Я даже не знаю, что такое иллюзорное снаряжение.
+Oops, I'm sorry. I should've introduced myself first.	Ой, простите. Надо было сначала представиться.
+I'm a chemist specializing in the study of Illusion Stones, which have been circulating among adventurers.	Я химик, специализирующийся на изучении Illusion Stone, которые ходят среди искателей приключений.
+Illusion Stones?	Illusion Stone?
+You don't know, don't you? They're the hottest trend these days.	Не знаете, да? Это самый горячий тренд сейчас.
+I don't care about trends.	Мне безразличны тренды.
+You must have heard about the strange places that have sprung up here and there lately. Illusion Stones are only found in those places,	Вы, наверное, слышали о странных местах, которые в последнее время появились то тут, то там. Illusion Stone встречаются только в тех местах,
+and their atomic structure is unlike any mineral I've seen. *Blah Blah* ...Their chemical chains... *Blah Blah*	и их атомная структура не похожа ни на один минерал, который я видел. *Бла-бла* ...Их химические цепи... *Бла-бла*
+(Uh-oh, he's zoning out!)	(Ой-ой, он погрузился в свои мысли!)
+Anyway, I can enchant equipment that is exchanged for or purchased with Illusion Stones. I call them the Illusion equipment.	Как бы то ни было, я могу зачаровывать снаряжение, обменянное или купленное за Illusion Stone. Я называю его иллюзорным снаряжением.
+(He has no sense when it comes to names.)	(У него совсем нет чутья на названия.)
+This equipment at least responds positively to Illusion Stones, or it has the potential to be enchanted successfully.	Это снаряжение по крайней мере положительно реагирует на Illusion Stone, то есть обладает потенциалом для успешного зачарования.
+Explore the worlds of illusions, collect Illusion Stones, and exchange them for equipment. I can enchant the equipment for you.	Исследуйте миры иллюзий, собирайте Illusion Stone и обменивайте их на снаряжение. Я могу зачаровать для вас снаряжение.
+This benefits both of us. I need Illusion Stones for my studies, and you need powerful equipment for your adventures.	Это выгодно нам обоим. Мне нужны Illusion Stone для исследований, а вам — мощное снаряжение для приключений.
+That said, my service is not for free. It requires a few Illusion Stones and Zeny.	Впрочем, моя услуга не бесплатная. Нужно несколько Illusion Stone и Zeny.
+If you're interested, how'd you like to get a membership for my service? You can get discounts that way!	Если интересно, как насчёт членства в моей услуге? Так можно получить скидки!
+Not interested.	Не интересно.
+Okay, but let me know if you change your mind.	Хорошо, но скажите, если передумаете.
+Alright, then I'll add you to my member list. I hope you'll have some Illusion equipment next time I see you.	Хорошо, тогда добавлю вас в список членов. Надеюсь, в следующий раз у вас будет иллюзорное снаряжение.
+I can enchant Illusion equipment.	Я могу зачаровывать иллюзорное снаряжение.
+How much do you charge?	Сколько вы берёте?
+Add stats to Illusion equipment.	Добавить характеристики иллюзорному снаряжению.
+Reset enchanted Illusion equipment.	Сбросить зачарование иллюзорного снаряжения.
+First, let me tell you that I can only enchant certain types of Illusion equipment.	Сначала скажу, что могу зачаровывать только определённые виды иллюзорного снаряжения.
+Up to 2 sockets can be enchanted, and enchanting each socket requires 5 Illusion Stones. You can reset enchanted Illusion equipment at any time.	Можно зачаровать до 2 слотов, для каждого слота нужно 5 Illusion Stone. Сбросить зачарование можно в любое время.
+Enchanting never fails, but resetting sometimes failes. Even modern science can't change that.	Зачарование никогда не проваливается, но сброс иногда не удаётся. Даже современная наука этого не изменит.
+Resetting requires a different amount of Zeny depending on the success chance you choose. Select the menu if you'd like to see the available payment options.	Сброс стоит разную сумму Zeny в зависимости от выбранного шанса успеха. Выберите пункт меню, чтобы увидеть варианты оплаты.
+Right-handed Weapon	Оружие в правой руке
+Right Accessory	Правый аксессуар
+Left accessory	Левый аксессуар
+Helm (Upper)	Шлем (верх)
+Left-handed Weapon/Shield	Оружие в левой руке/щит
+You must be equipped with an item in the selected location to have it enchanted.	Чтобы зачаровать, в выбранном месте должен быть надет предмет.
+This equipment is not from a world of fantastic illusions. I'm offended that you even showed it to me.	Это снаряжение не из мира фантастических иллюзий. Меня обижает, что вы вообще мне его показали.
+^ff0000Random options are checked for that equipment. The equipment cannot be enchanted.^000000	^ff0000На этом снаряжении есть случайные опции. Его нельзя зачаровать.^000000
+This is the best of all Illusion equipment. There's no technology available in this day and age that can enchant it. Even the most skilled enchanter can't do that.	Это лучшее из всего иллюзорного снаряжения. Нынешние технологии не могут его зачаровать. Даже самый искусный зачарователь этого не сделает.
+Well, not unless he's willing to risk his mental and physical health.	Разве что он готов рискнуть своим психическим и физическим здоровьем.
+But who knows? Maybe someday you'll meet someone who is talented enough to handle this precious equipment.	Но кто знает? Может, когда-нибудь вы встретите кого-то достаточно талантливого, чтобы справиться с этим ценным снаряжением.
+This equipment is already enchanted to the maximum limit.	Это снаряжение уже зачаровано до предела.
+What kind of effect would you like to add?	Какой эффект желаете добавить?
+Melee	Ближний бой
+Ranged	Дальний бой
+Magic	Магия
+No problem. Come back if you change your mind.	Без проблем. Приходите, если передумаете.
+It's done. Please check.	Готово. Пожалуйста, проверьте.
+Only fully enchanted items can be reset. Please enchant it twice, and if you still want to reset it, then bring it to me.	Сбросить можно только полностью зачарованные предметы. Пожалуйста, зачаруйте его дважды, и если всё ещё захотите сбросить, принесите мне.
+Your resetting chance varies, depending on the amount of Zeny you pay. What would you like to do?	Шанс сброса зависит от суммы Zeny, которую вы заплатите. Что желаете сделать?
+100,000 Zeny (50%)	100,000 Zeny (50%)
+200,000 Zeny (60%)	200,000 Zeny (60%)
+300,000 Zeny (70%)	300,000 Zeny (70%)
+400,000 Zeny (80%)	400,000 Zeny (80%)
+500,000 Zeny (90%)	500,000 Zeny (90%)
+You don't have enough money.	У вас не хватает денег.
+Ah, that was unfortunate. Well, you can't always be lucky.	Ах, не повезло. Что ж, не всегда везёт.
+[Equipment Researcher]	[Исследователь снаряжения]
+If you have the materials I need for my research, wouldn't you hand them over?	Если у вас есть материалы для моих исследований, может, отдадите их?
+If you give me some equipment and some materials, I'll exchange them for my reinforced equipment.	Если дадите мне снаряжение и материалы, я обменяю их на своё усиленное снаряжение.
+Exchange equipment	Обменять снаряжение
+I think I met a girl...	Кажется, я встретил девушку...
+Anyway, after that, I couldn't find a way to go back.	Как бы то ни было, после этого я не мог найти путь назад.
+What are the equipment I can exchange? Wait a minute. I'll let you know.	Какое снаряжение можно обменять? Минутку. Сейчас скажу.
+As a material, you can bring ^0000CDexisting equipment that have been refined to +9 or higher.^000000	В качестве материала можно принести ^0000CDимеющееся снаряжение с заточкой +9 или выше.^000000
+Of course, we're giving you new equipment, so don't forget that all the existing ^0000CDsmelting and enchantments^000000 will disappear.	Конечно, мы даём новое снаряжение, так что не забывайте, что вся имеющаяся ^0000CDзаточка и зачарования^000000 пропадут.
+So, what kind of weapon do you want?	Так какое оружие желаете?
+[Artisan Tene]	[Мастер Тене]
+Hello? I'm Artisan Tene, the most respectful blacksmith of them all.	Привет? Я мастер Тене, самый уважаемый кузнец из всех.
+Which blacksmith?	Какой кузнец?
+I want to add option.	Хочу добавить опцию.
+I want to remove option.	Хочу убрать опцию.
+Oh! Sorry, I didn't introduce myself.	О! Простите, я не представился.
+I can add or remove options from some weapons and armor at a small price.	Я могу добавлять или убирать опции на некотором оружии и броне за небольшую плату.
+Oh! Do you want to know the list of weapons and armor I work on?	О! Хотите знать список оружия и брони, с которыми я работаю?
+Take a look at the weapon list.	Посмотреть список оружия.
+Take a look at the armor list.	Посмотреть список брони.
+Are you interested in the weapon list?	Вас интересует список оружия?
+The weapons I work on are 	Оружие, с которым я работаю: 
+^ff0000Raksasa Dagger [1]^000000	^ff0000Raksasa Dagger [1]^000000
+^ff0000Mikatsuki[1]^000000	^ff0000Mikatsuki[1]^000000
+^ff0000Huuma Swirling Petal [2]^000000	^ff0000Huuma Swirling Petal [2]^000000
+^ff0000Huuma Fluttering Snow^000000	^ff0000Huuma Fluttering Snow^000000
+^ff0000Huuma Thunderstorm^000000	^ff0000Huuma Thunderstorm^000000
+Are you interested in the armor list?	Вас интересует список брони?
+The armor I work on is	Броня, с которой я работаю:
+^ff0000Wolf Armguard [1]^000000	^ff0000Wolf Armguard [1]^000000
+^ff0000Crescent Armguard [1]^000000	^ff0000Crescent Armguard [1]^000000
+^ff0000Ninja Scale Armor [1]^000000	^ff0000Ninja Scale Armor [1]^000000
+^ff0000Tenebris Latitantes [1]^000000	^ff0000Tenebris Latitantes [1]^000000
+^ff0000Special Ninja Suit [1]^000000	^ff0000Special Ninja Suit [1]^000000
+This is it. I'm still in practice to learn and handle more battlegear.	Вот и всё. Я ещё учусь работать с большим количеством боевого снаряжения.
+If you'd like, I can add options to your 4th and 3rd Slots at a small cost.	Если желаете, я могу добавить опции в ваши 4-й и 3-й слоты за небольшую плату.
+Oh! You need to add an option.	О! Вам нужно добавить опцию.
+I use the method of adding options to your 4th and 3rd slots of battlegear equipped.	Я добавляю опции в 4-й и 3-й слоты надетого боевого снаряжения.
+Since I use a stable and unique way of adding options, there are no risks of ^ff0000'Reset Refine'^000000 or ^ff0000'Losing Cards'^000000 equipped.	Так как я использую стабильный и уникальный способ добавления опций, нет риска ^ff0000«сброса заточки»^000000 или ^ff0000«потери карт»^000000.
+But since the costs of materials are high, I only ask for a ^5565AA small cost^000000 for my services with the exception of the material expenses.	Но так как материалы дорогие, я прошу лишь ^5565AA небольшую плату^000000 за свои услуги, кроме расходов на материалы.
+Ha ha. I must have talked too much. Which class of equipment do you want to add an option to?	Ха-ха. Я, наверное, заболтался. К какому классу снаряжения желаете добавить опцию?
+Weapon...	Оружие...
+Armor...	Броня...
+So you want to add an option to your weapon. That will be ^ff0000100,000 Zeny for a 1 time service.^000000	Так вы хотите добавить опцию к оружию. Это будет ^ff0000100,000 Zeny за 1 услугу.^000000
+^FF0000Ah! I can add an additional option if you equip a one-handed weapon on your right hand because it is easier for me to work on.^000000	^FF0000А! Я могу добавить ещё одну опцию, если одноручное оружие в правой руке, так мне легче работать.^000000
+Which weapon do you want to add an option to?	К какому оружию желаете добавить опцию?
+Later...	Позже...
+Raksasa Dagger [1]	Raksasa Dagger [1]
+Mikatsuki [1]	Mikatsuki [1]
+Huuma Swirling Petal [2]	Huuma Swirling Petal [2]
+Huuma Fluttering Snow	Huuma Fluttering Snow
+Huuma Thunderstorm	Huuma Thunderstorm
+Changed your mind? Very well. Hope to see you later.	Передумали? Хорошо. Надеюсь, ещё увидимся.
+So you want to add an option to your armor. That will be ^ff0000100,000 Zeny for a 1 time service.^000000	Так вы хотите добавить опцию к броне. Это будет ^ff0000100,000 Zeny за 1 услугу.^000000
+Which armor do you want to add an option to?	К какой броне желаете добавить опцию?
+Wolf Armguard [1]	Wolf Armguard [1]
+Crescent Armguard [1]	Crescent Armguard [1]
+Ninja Scale Armor [1]	Ninja Scale Armor [1]
+Tenebris Latitantes [1]	Tenebris Latitantes [1]
+Special Ninja Suit [1]	Special Ninja Suit [1]
+You want to remove an option from your item. You didn't like the option?	Хотите убрать опцию с предмета. Опция не понравилась?
+Sorry but I'm not experienced enough. You've paid me for nothing.	Простите, мне не хватает опыта. Вы заплатили мне зря.
+^ff0000Removing an option will be 100,000 Zeny.^000000 Which option from the list of items do you want to remove?	^ff0000Убрать опцию стоит 100,000 Zeny.^000000 Какую опцию из списка предметов желаете убрать?
+Removing options is expensive, isn't it? Sorry. I will work harder in developing my skills and bring down costs as well.	Убирать опции дорого, правда? Простите. Я буду усерднее развивать умения и снижать цены.
+The cost is the same but I do provide a service to remove only the option on the 3rd slot and leave the 4th slot as is. Are you interested?	Цена та же, но я предлагаю услугу, которая убирает только опцию из 3-го слота, а 4-й оставляет как есть. Интересно?
+Reset only the 3rd Slot.	Сбросить только 3-й слот.
+Reset all.	Сбросить всё.
+Very well. I will reset only your 3rd slot.	Хорошо. Сброшу только ваш 3-й слот.
+Very well. I will reset all slots.	Хорошо. Сброшу все слоты.
+I'm sorry, but you don't have enough Zeny!	Простите, но у вас не хватает Zeny!
+Our charge is very low, so please bear with me.	Наша плата очень низкая, так что отнеситесь с пониманием.
+I don't think this is the equipment you requested.	Кажется, это не то снаряжение, которое вы просили.
+I cannot work on equipment other than those from my list.	Я не могу работать со снаряжением не из моего списка.
+The third slot is is not enchanted. Please check again.	Третий слот не зачарован. Пожалуйста, проверьте ещё раз.
+This equipment is is not enchanted. Please check again.	Это снаряжение не зачаровано. Пожалуйста, проверьте ещё раз.
+Initialization complete.	Сброс завершён.
+This equipment cannot be further enchanted.	Это снаряжение больше нельзя зачаровать.
+If you are not satisfied with the enchantments, I suggest that you initialize.	Если зачарования вас не устраивают, советую сбросить.
+The fourth slot has already been enchanted. Shall I enchant the third slot as well?	Четвёртый слот уже зачарован. Зачаровать и третий?
+Do it later	Сделать позже
+Do it now	Сделать сейчас
+Very well. Hope to see you later.	Хорошо. Надеюсь, ещё увидимся.
+Starting to enchant the third slot.	Начинаю зачаровывать третий слот.
+This equipment is not currently enchanted. Shall I enchant the fourth slot?	Это снаряжение сейчас не зачаровано. Зачаровать четвёртый слот?
+Starting to enchant the fourth slot.	Начинаю зачаровывать четвёртый слот.
+An unknown error has occurred. Please contact customer service. *^_^*	Произошла неизвестная ошибка. Пожалуйста, обратитесь в службу поддержки. *^_^*
+The equipment has been enchanted.	Снаряжение зачаровано.
+[Mayomayo]	[Майомайо]
+Wow welcome. It is new Mayomayo refinement store~ I enchant some luxury weapons including level 4 weapons.	Ого, добро пожаловать. Это новая мастерская заточки Майомайо~ Я зачаровываю роскошное оружие, в том числе оружие 4 уровня.
+Any store policy changes?	Правила мастерской изменились?
+Enchant High Ranked Weapon	Зачаровать оружие высокого ранга
+Initialize Enchant (Need Silvervine Fruit)	Сбросить зачарование (нужен Silvervine Fruit)
+When I enchant weapons, the slotted cards or refined level are dissipated sometimes. I hated it. However, one day I found how to do it without any extinction.	Когда я зачаровываю оружие, вставленные карты или заточка иногда пропадают. Я этого терпеть не мог. Однако однажды я нашёл, как делать это без каких-либо потерь.
+Have you ever seen a building of person of reinforcement capacity association?	Вы когда-нибудь видели здание ассоциации мастеров усиления?
+I've seen it before.	Видел.
+I haven't seen it before.	Не видел.
+That builiding is located to the southeast of where I am. Why don't you go on a field trip there?	То здание к юго-востоку от меня. Почему бы вам не сходить туда на экскурсию?
+If you go to the place, there is someone who enchants the Archangel Wing. At that time that was amazing, because that was impossible ability by my own skill.	Там есть человек, который зачаровывает Archangel Wing. Тогда это было удивительно, потому что моими умениями такое было невозможно.
+Every night I became his butler and did odd jobs. That is how I learned to enchant.	Каждую ночь я становился его дворецким и выполнял мелкую работу. Так я и научился зачаровывать.
+Several rules are changed. Well, you better have experience.	Несколько правил изменилось. Что ж, лучше попробуйте сами.
+This is not a suitable equipment for the enchant. Don't forget we only take care of high class weapons, including level 4 weapons~	Это снаряжение не подходит для зачарования. Не забывайте, мы работаем только с высококлассным оружием, в том числе оружием 4 уровня~
+This equipment can not be initialized. Don't forget we only handle some luxury weapons, including level 4 weapons~	Это снаряжение нельзя сбросить. Не забывайте, мы работаем только с некоторым роскошным оружием, в том числе оружием 4 уровня~
+Come back again if you change your mind.	Приходите снова, если передумаете.
+You don't have enough coins. Do you want to check again?	У вас не хватает монет. Хотите проверить ещё раз?
+Stop	Остановить
+Short Range Type	Тип ближнего боя
+Long Range Type	Тип дальнего боя
+Caster Type	Тип заклинателя
+Ok. If you change your mind, let me know.	Хорошо. Если передумаете, скажите.
+This equipment is at the end of enchant. Please initialize the enchant and you will be able to enchant it again, or bring another weapon.	Это снаряжение на пределе зачарования. Пожалуйста, сбросьте зачарование, и тогда его можно будет зачаровать снова, или принесите другое оружие.
+Please, continue.	Пожалуйста, продолжайте.
+Ok. If you change your mind, come back again.	Хорошо. Если передумаете, приходите снова.
+There is something wrong. Please try again.	Что-то не так. Пожалуйста, попробуйте ещё раз.
+This equipment is at the end of enchant. I provide enchant for two times maximum.	Это снаряжение на пределе зачарования. Я зачаровываю максимум дважды.
+Surely I don't enchant at card socket, therefore weapons that have 3 slots can be enchanted only 1 time. Don't forget this~	Конечно, слот для карт я не зачаровываю, так что оружие с 3 слотами можно зачаровать только 1 раз. Не забывайте~
+Oh my god!	О боже!
+This equipment is destroyed because it could not endure powerful ability. I'm so sorry.	Это снаряжение уничтожено, так как оно не выдержало мощной силы. Мне очень жаль.
+I will only initialize the enchant effect without touching previous refined level and cards.	Я сброшу только эффект зачарования, не трогая заточку и карты.
+If you change your mind, come back anytime.	Если передумаете, приходите в любое время.
+I'm sorry. You don't have Silvervine Fruit. Please check your inventory again?	Простите. У вас нет Silvervine Fruit. Проверьте инвентарь ещё раз?
+Did you take off the equipment?	Вы сняли снаряжение?
+This equipment has nothing to initialize. Please check again.	На этом снаряжении нечего сбрасывать. Пожалуйста, проверьте ещё раз.
+Initialize the enchant effect from the equipment.	Сбросить эффект зачарования со снаряжения.
+You have too many kinds of things with you to do that. Throw out some of them and try again.	У вас слишком много видов вещей для этого. Выбросьте часть и попробуйте ещё раз.
+You are carrying too much weight to do that. Reduce the weight and try again.	Вы несёте слишком большой вес для этого. Уменьшите вес и попробуйте ещё раз.
+[Artifice]	[Мастерица]
+Relics for Archbishops are meant for defense and support!	Реликвии для Archbishop предназначены для защиты и поддержки!
+Like the other Guardians, they may trade coins for their relics, so collect Mora Coins!	Как и другие хранители, они могут обменивать монеты на реликвии, так что собирайте Mora Coin!
+If you collect more than 10 coins then come to me to trade!	Если соберёте больше 10 монет, приходите ко мне обмениваться!
+By the light! You look like you are ready to gain access to our relics.	Светом клянусь! Похоже, вы готовы получить доступ к нашим реликвиям.
+Ring, Shoes, Shawl, Robe, Shield, or Weapon.	Кольцо, обувь, шаль, мантия, щит или оружие.
+Select one of the six kinds of relics to receive.	Выберите один из шести видов реликвий.
+I'll randomly give you one of 2 types of the equipment, depending upon the weather and my mood.	Я случайно дам вам один из 2 типов снаряжения, в зависимости от погоды и моего настроения.
+All I need is 10 Mora Coins of yours to grant you a relic!	Чтобы получить реликвию, мне нужно всего 10 ваших Mora Coin!
+I don't think I'm ready.	Кажется, я ещё не готов.
+I'm ready to exchange my Mora Coins.	Я готов обменять свои Mora Coin.
+Exchange my Ring.	Обменять моё кольцо.
+See you next time!	До следующего раза!
+What kind of relic do you want?	Какую реликвию желаете?
+Shawl	Шаль
+Robe	Мантия
+Go with the light.	Идите со светом.
+You are already allowed access to our relics by your possession of a Ring!	У вас уже есть доступ к нашим реликвиям, так как вы владеете кольцом!
+We prefer to only deal with Arch-Bishops.	Мы предпочитаем иметь дело только с Arch-Bishop.
+We exchange rings into coins for those who cannot control the ring.	Тем, кто не может управлять кольцом, мы обмениваем кольца на монеты.
+It seems that you have power to control the ring so I cannot exchange it into coins.	Похоже, у вас есть сила управлять кольцом, так что я не могу обменять его на монеты.
+Did you change something?	Вы что-то изменили?
+If you change your mind, please stop by again.	Если передумаете, пожалуйста, заходите снова.
+I think that was an even trade.	Думаю, это был равный обмен.
+[Relice]	[Релис]
+I enhance Relics that holy Arch-Bishops use, it will take 2 Mora Coins and the relic to allow me to attempt to enhance it.	Я усиливаю реликвии, которыми пользуются святые Arch-Bishop; чтобы я попробовал усилить, нужны 2 Mora Coin и сама реликвия.
+More details please.	Подробнее, пожалуйста.
+Please Enhance my Relic.	Пожалуйста, усильте мою реликвию.
+Let me briefly explain, for 2 Mora Coins and the relic I can give you a single Enchantment on that relic.	Коротко объясню: за 2 Mora Coin и реликвию я могу дать одно зачарование на эту реликвию.
+Even though this relic was already enchanted, we will re-enchant it without checking its status.	Даже если реликвия уже зачарована, мы зачаруем её заново, не проверяя состояние.
+So it you have already enchanted relic, please put it some place safe and come back.	Так что если у вас уже зачарованная реликвия, положите её в безопасное место и приходите.
+Ah, one more thing! It is possible I can fail though and if that happens the relic is lost forever.	А, ещё одно! Я могу ошибиться, и тогда реликвия будет потеряна навсегда.
+Ok, you can get a new Relic from Artifice if it fails.	Хорошо, если не удастся, новую реликвию можно получить у Мастерицы.
+If you have a ritual for luck, you should use it now!	Если у вас есть ритуал на удачу, самое время его выполнить!
+Light of Cure	Light of Cure
+Seal of Cathedral	Seal of Cathedral
+Ring of Archbishop	Ring of Archbishop
+Shoes of Affection	Shoes of Affection
+Shoes of Judgement	Shoes of Judgement
+Shawl of Affection	Shawl of Affection
+Shawl of Judgement	Shawl of Judgement
+Robe of Affection	Robe of Affection
+Robe of Judgement	Robe of Judgement
+Bible of Promise 1st Vol	Bible of Promise 1st Vol
+Wand of Affection	Wand of Affection
+Mace of Judgement	Mace of Judgement
+Certainly. Go with the Light.	Конечно. Идите со светом.
+For 2 Mora Coins I can strengthen the relic you have in many ways!	За 2 Mora Coin я могу усилить вашу реликвию на много ладов!
+Sometimes things just don't work out the way you want. I hope next time things go better for you. Until then, good bye.	Иногда всё выходит не так, как хочется. Надеюсь, в следующий раз повезёт больше. А пока — до свидания.
+The strengthening went well, lucky you!	Усиление удалось, вам повезло!
+[Guardian of Artifacts]	[Хранитель артефактов]
+My job is to guard the Warlock's ancient artifacts.	Моя задача — охранять древние артефакты Warlock.
+Well, it's not a big deal actually. I give out artifacts to those who deserve them for the price of a few Mora Coins.	Что ж, на самом деле ничего особенного. Я выдаю артефакты тем, кто их заслуживает, за несколько Mora Coin.
+You can trade with me when you have 10 or more Coins. See you later.	Можете обмениваться со мной, когда у вас будет 10 или больше монет. До встречи.
+Wow~ I see you're ready for the Warlock's Ancient Artifacts.	Ого~ Вижу, вы готовы к древним артефактам Warlock.
+You can choose from four types of items:	Можно выбрать из четырёх видов предметов:
+staffs, orbs, shoes, and robes.	посохи, сферы, обувь и мантии.
+There are four options available for each type, but the item available will change day to day, depending on my mood.	Для каждого вида есть четыре варианта, но доступный предмет меняется каждый день, в зависимости от моего настроения.
+Do you want to buy an artifact with your Mora Coins?	Желаете купить артефакт за Mora Coin?
+Maybe later... I have things to do.	Может, позже... У меня дела.
+Okay, see you later then.	Хорошо, тогда до встречи.
+What type of item do you want to buy?	Какой вид предмета желаете купить?
+Orbs	Сферы
+Robes	Мантии
+Staves	Посохи
+Would you please come back when you have enough Coins?	Пожалуйста, приходите, когда у вас будет достаточно монет.
+[Artifact Crafter]	[Создатель артефактов]
+My job is to imbue artifacts with new power. If you have enough Coins, you can have one of the following items reinforced.	Моя задача — наполнять артефакты новой силой. Если у вас достаточно монет, можно усилить один из следующих предметов.
+Tell me more.	Расскажите больше.
+I want to have my item reinforced.	Я хочу усилить свой предмет.
+Let me explain. One reinforcement costs you two Coins.	Объясню. Одно усиление стоит две монеты.
+And, I'll work on the item whether it's been already reinforced or not.	И я буду работать с предметом, усилен он уже или нет.
+So if you have an artifact reinforced to your liking, put it in a safe place and come back.	Так что если у вас есть артефакт, усиленный по вкусу, положите его в безопасное место и приходите.
+And another thing, the artifact will be destroyed if the reinforcement fails. Please keep that in mind.	И ещё одно: если усиление не удастся, артефакт уничтожится. Помните об этом.
+Crimson Shoes	Crimson Shoes
+Crimson Orb	Crimson Orb
+As you wish.	Как пожелаете.
+You have to have 2 Mora Coins and an item to be reinforced before I can do my work.	Чтобы я взялся за работу, нужно иметь 2 Mora Coin и предмет для усиления.
+Oh no... it broke... Well, it happens. Better luck next time.	О нет... сломался... Что ж, бывает. Повезёт в следующий раз.
+Looks like my effort was successful.	Похоже, мои усилия увенчались успехом.
+Reduce the amount of items that you have in your inventory before continuing.	Прежде чем продолжить, уменьшите количество предметов в инвентаре.
+You are carrying too much in your inventory.	Вы несёте слишком много в инвентаре.
+[Guardian of Power]	[Хранитель силы]
+I give Rune Knights, Guillotine Crosses, and Rangers ancient artifacts to help them carry out their missions.	Я даю Rune Knight, Guillotine Cross и Ranger древние артефакты, чтобы помочь им выполнять миссии.
+There are guardians that give Mora Village coins which you can use to exchange for these artifacts.	Есть хранители, которые дают монеты деревни Mora, которые можно обменять на эти артефакты.
+If you collect 10 or more Mora coins, then I can trade them for the artifacts.	Если соберёте 10 или больше Mora coin, я могу обменять их на артефакты.
+I think that you're ready to receive the ancient artifacts.	Думаю, вы готовы получить древние артефакты.
+Based on what class you specify, there are various artifacts available.	В зависимости от выбранного класса доступны разные артефакты.
+^ff0000Choose carefully because these artifacts aren't easy to come by^000000. So what class do you want it for?	^ff0000Выбирайте внимательно, потому что эти артефакты нелегко достать^000000. Так для какого класса?
+Rune Knight	Rune Knight
+Guillotine Cross	Guillotine Cross
+Ranger	Ranger
+Talk to me later then.	Тогда поговорите со мной позже.
+Which artifact do you want?	Какой артефакт желаете?
+Ur's Greaves (Shoes)	Ur's Greaves (обувь)
+Peuz's Greaves (Shoes)	Peuz's Greaves (обувь)
+Ur's Manteau (Garment)	Ur's Manteau (плащ)
+Peuz's Manteau (Garment)	Peuz's Manteau (плащ)
+Sapha Shoes (Shoes)	Sapha Shoes (обувь)
+Nab Shoes (Shoes)	Nab Shoes (обувь)
+Sapha Hood (Garment)	Sapha Hood (плащ)
+Nab Hood (Garment)	Nab Hood (плащ)
+White Wing Boots (Shoes)	White Wing Boots (обувь)
+Black Wing Boots (Shoes)	Black Wing Boots (обувь)
+White Wing Manteau (Garment)	White Wing Manteau (плащ)
+Black Wing Manteau (Garment)	Black Wing Manteau (плащ)
+Didn't I tell you to bring the correct amount of Mora Coins?	Разве я не говорил принести нужное количество Mora Coin?
+[Artifact Researcher]	[Исследователь артефактов]
+I'm here in Mora studying ancient relics and artifacts. The new discoveries of Adventurers has made this village very exciting for me.	Я здесь, в Mora, изучаю древние реликвии и артефакты. Новые открытия искателей приключений сделали эту деревню для меня очень захватывающей.
+Tell me more...	Расскажите больше...
+Give abilities to artifacts.	Придать артефактам способности.
+Reset Enhanced abilities.	Сбросить усиленные способности.
+New artifacts have been found here in Mora village, haven't you heard the news?	Здесь, в деревне Mora, нашли новые артефакты, вы не слышали новость?
+If you come across any of these artifacts, there are hidden powers that can be extracted from them.	Если наткнётесь на какой-то из этих артефактов, из них можно извлечь скрытые силы.
+I'm going to continue my research for these artifacts. We researchers are taking Mora Coins as payment for our services...	Я буду продолжать исследование этих артефактов. Мы, исследователи, берём за услуги Mora Coin...
+I'm offering my services to give abilities to the artifacts for 100,000 zeny and 1 Mora Coin.	Я предлагаю услугу придания артефактам способностей за 100,000 zeny и 1 Mora Coin.
+The best part of my service is that any enhancements that you have in these artifacts will not be harmed.	Лучшее в моей услуге то, что имеющимся усилениям артефактов ничего не угрожает.
+I'm not giving these services out for free pal. 100,000 zeny and 1 Mora Coin. Is that too much to ask?	Даром я эти услуги не оказываю, приятель. 100,000 zeny и 1 Mora Coin. Разве это слишком много?
+Ok, so are you ready? Before I start working on this, what kind of equipment did you want me to enhance?	Хорошо, готовы? Прежде чем начну, какое снаряжение вы хотели усилить?
+I'm not wearing the equipment	На мне нет снаряжения
+1. Weapon	1. Оружие
+2. Shoes	2. Обувь
+3. Garment	3. Плащ
+4. Armor	4. Броня
+5. Accessory	5. Аксессуар
+Make sure you're wearing the equipment first.	Сначала убедитесь, что снаряжение на вас.
+I really want to study this equipment...	Я так хочу исследовать это снаряжение...
+Mm-hmm something is wrong.	Хм-м, что-то не так.
+It's a considerable reinforcement to the equipment. In this case extended enhancements can be granted. Which stat do you want to enhance?	Это значительное усиление снаряжения. В таком случае можно дать расширенные усиления. Какую характеристику усилить?
+Attempting to strengthen the ability further. The previous enforcement won't be affected. Do you want to continue?	Попробую ещё больше усилить способность. Прежнее усиление не пострадает. Продолжить?
+Attempting second enhancement. The previous enforcement won't be affected.	Попытка второго усиления. Прежнее усиление не пострадает.
+I may have a chance to fail now with this attempt. Do you wish to continue?	В этот раз я могу ошибиться. Желаете продолжить?
+Let's start the third enhancement. I can give the best stats at this stage but remember, ^990000there is now a chance for the artifact to be destroyed and previous enhancements will be erased^000000. Continue?	Начнём третье усиление. На этом этапе я могу дать лучшие характеристики, но помните: ^990000теперь есть шанс, что артефакт уничтожится, а прежние усиления сотрутся^000000. Продолжить?
+This artifact has been strengthened to the limit. Further enhancement is impossible at its current state.	Этот артефакт усилен до предела. Дальнейшее усиление в нынешнем состоянии невозможно.
+Please continue!	Пожалуйста, продолжайте!
+An unknown error has occurred.	Произошла неизвестная ошибка.
+Well I guess I was wrong...	Что ж, наверное, я ошибался...
+I think there was an enhancing limit to the artifacts.	Кажется, у артефактов был предел усиления.
+I'm not going to do the work unless you pay the fee.	Я не буду делать работу, пока вы не заплатите.
+This!	Вот это!
+I... I'm sorry but the equipment has been destroyed.	П... простите, но снаряжение уничтожено.
+Since the balance of power does not match, the given existing ability has been destroyed. It is unfortunate but please try again next time.	Так как баланс сил не совпал, имеющаяся способность уничтожена. Жаль, но попробуйте в следующий раз.
+You've got to pay if you want the services.	Если хотите услуг, нужно платить.
+The ability to enhance remains.	Способность к усилению сохранилась.
+Those Mora Artifacts look so perfect!	Эти артефакты Mora такие совершенные!
+But I know you want them to be even better!	Но я знаю, что вы хотите, чтобы они были ещё лучше!
+[Artifact Collector]	[Коллекционер артефактов]
+Greetings Adventurer. We will be great friends in a moment after I tell you how to Empower your Artifacts!	Приветствую, искатель приключений. Мы станем отличными друзьями, как только я расскажу вам, как усилить ваши артефакты!
+Let's do this!	Сделаем это!
+Empower Artifacts?	Усилить артефакты?
+Nope, not for me!	Нет, это не для меня!
+You seem like a pretty good judge of character.	Похоже, вы неплохо разбираетесь в людях.
+For over 200 years I've been working with Artifacts here in Mora. Toiling to get the perfect +9!	Больше 200 лет я работаю с артефактами здесь, в Mora. Тяжко тружусь, чтобы получить идеальные +9!
+Gulp... +9?!	Глоток... +9?!
+My business is collecting the old relics and refining them to their essence!	Моё дело — собирать старые реликвии и очищать их до самой сути!
+Finding the perfect Artifact for me to experiment on is my life's work.	Найти идеальный артефакт для экспериментов — дело моей жизни.
+Plus seeing the wonder of our ancestor's legacy is also gratifying.	А ещё видеть чудо наследия наших предков тоже приятно.
+I can see how that could be fun.	Понимаю, как это может быть интересно.
+Thank you human.	Спасибо, человек.
+I've been doing this for over 200 years, and honestly the readily available supply is gone, and Artificer and Artifact Crafter won't trade me anymore...	Я занимаюсь этим больше 200 лет, и, честно говоря, доступные запасы кончились, а Мастерица и Создатель артефактов больше со мной не торгуют...
+But maybe the Humans that are starting to visit can bring in some new stock!	Но, может, люди, которые начали сюда приходить, принесут новый товар!
+Humans... Stock?	Люди... Товар?
+Yes! If the humans can bring me new artifacts I can work on my ultimate achievement!	Да! Если люди принесут мне новые артефакты, я смогу работать над своим высшим достижением!
+Ultimate Achievement?	Высшим достижением?
+Patience, we'll get to that...	Терпение, мы до этого дойдём...
+I am a collector, by trade, but my greatest achievement is empowering some artifacts with greater power!	По профессии я коллекционер, но моё величайшее достижение — наделять некоторые артефакты большей силой!
+I have only perfected my ability on a few Artifact types so far.	Пока я усовершенствовал своё умение лишь на нескольких видах артефактов.
+You might just be the human to help me complete my plan.	Может, именно вы тот человек, который поможет мне завершить план.
+Oh how I love how fate works sometimes...	Ох, как я люблю, когда судьба так складывается...
++1, +2, +3, +4, +5, +6 those refinements are not strong enough to work on my craft.	+1, +2, +3, +4, +5, +6 — такая заточка недостаточно сильна для моего ремесла.
+But +7! +7 is rare and just barely strong enough to work in my crafting attempts.	Но +7! +7 — редкость, и этого едва хватает для моих попыток.
+I'm gonna be abused again...	Меня опять будут использовать...
+Right you are! I know it is natural for you Humans to help a friend, even without the friend asking...	Именно так! Я знаю, что для вас, людей, естественно помогать другу, даже когда друг не просит...
+I'm not sure if...	Я не уверен, что...
+Of course I'll accept your help!  Find me...	Конечно, я приму вашу помощь! Найдите мне...
+- Golden Rod Staff -	- Golden Rod Staff -
+- Aqua Staff -	- Aqua Staff -
+- Crimson Staff -	- Crimson Staff -
+- Forest Staff -	- Forest Staff -
+- Staff of Mercy -	- Staff of Mercy -
+- Mace of Judgement -	- Mace of Judgement -
+Anything else?	Что-то ещё?
+Well aside from the +7, there are very specific enchantments that need to be on the artifact that help catalyze the process.	Что ж, кроме +7, на артефакте должны быть очень конкретные зачарования, которые помогают катализировать процесс.
+If either the +7 or the specific enchantment is missing I can't do it.	Если не хватает +7 или конкретного зачарования, я не смогу.
+So the Refining will be preserved?	Так заточка сохранится?
+No, but what you'll get back is so much better!	Нет, но то, что вы получите, гораздо лучше!
+By now you are wondering more about the artifacts I'm looking for?	Наверное, вам уже интересно больше узнать об артефактах, которые я ищу?
+Go ahead and ask!	Спрашивайте!
+I don't think I'm interested	Мне, наверное, не интересно
+Staff of Mercy	Staff of Mercy
+Ok, well maybe someday you will be.	Хорошо, может, когда-нибудь заинтересуетесь.
+But please if you do get one, please let me work on it, I'm begging you.	Но если всё же такой получите, пожалуйста, дайте мне с ним поработать, умоляю.
+Have yourself a great day. Bye~	Хорошего вам дня. Пока~
+Let me take a look at what you have brought me.	Посмотрим, что вы мне принесли.
+I don't know what you are trying to do... I can't enhance what you don't have.	Не знаю, что вы пытаетесь сделать... Я не могу усилить то, чего у вас нет.
+The weapon you have isn't one of the Artifacts I can work with.	Ваше оружие не из тех артефактов, с которыми я могу работать.
+I must insist that the refine level of the Artifact be at least +7!	Я настаиваю, чтобы заточка артефакта была не меньше +7!
+These attributes just won't do for my research process, try re-randoming them.	Эти свойства не подходят для моего исследования, попробуйте перероллить их.
+I'm tingling with excitement!	Аж дрожу от волнения!
+You've brought me everything I need!!	Вы принесли всё, что мне нужно!!
+NOOO!	НЕ-Е-ЕТ!
+Yes, I'm ready!	Да, я готов!
+What will it be after?	Что будет потом?
+You've got to be kidding... you got my hopes up...	Вы шутите... вы же подали мне надежду...
+Surely you want to go on?	Вы ведь, наверное, хотите продолжить?
+No, I don't.	Нет, не хочу.
+Yes, do it!	Да, делайте!
+It is perfectly done, you will be so happy! Good bye friend~	Сделано безупречно, вы будете очень довольны! До свидания, друг~
+One handed Staff / Attack : 30	Одноручный посох / Атака : 30
+Weight : 50 / Any Sex	Вес : 50 / Любой пол
+Archbishop only	Только Archbishop
+Weapon Level : 4 / ^ff0000Required Level: 130^000000	Ур. оружия : 4 / ^ff0000Нужен уровень: 130^000000
+MATK + 180, INT + 4.	MATK + 180, INT + 4.
+Adds 20% Heal Bonus.	Бонус Heal +20%.
+If worn with Robes, Shoes, and Robe of Mercy Increase Heal Bonus by an additional 45% and SP consumption of 'Heal' by 50.	В комплекте с мантией, обувью и Robe of Mercy бонус Heal ещё +45%, а расход SP на «Heal» +50.
+When receives close physical attack, Lv.1 Silentium will be excuted at a certain rate.	При получении ближней физической атаки с определённым шансом срабатывает Silentium ур. 1.
+Recuces 3 seconds of delay after excuting Clearance, Laudaramus, and Laudaagnus skills.	Уменьшает задержку после Clearance, Laudaramus и Laudaagnus на 3 секунды.
+Mace / Attack : 170	Булава / Атака : 170
+Weight : 120 / Any Sex	Вес : 120 / Любой пол
+MATK + 180, STR + 2, INT + 2.	MATK + 180, STR + 2, INT + 2.
+Physical and Magical Attacks have a chance to increase damage by 40% to Demon monsters for 7 seconds.	Физические и магические атаки с определённым шансом увеличивают урон монстрам-демонам на 40% на 7 секунд.
+If worn with Judgement Golves, Shoes and Shawl, increase Damage against Undead by 30%.	В комплекте с Judgement Gloves, обувью и шалью урон нежити +30%.
+Increase damage of Adoramus by 200%, and increase SP cost of Adoramus by 30.	Урон Adoramus +200%, расход SP на Adoramus +30.
+Staff / Attack: 30	Посох / Атака: 30
+Weight : 90 / Any Sex	Вес : 90 / Любой пол
+Warlock only	Только Warlock
+Weapon Level : 4 / ^ff0000Required Level : 130^000000	Ур. оружия : 4 / ^ff0000Нужен уровень : 130^000000
+INT + 5, MATK + 270.	INT + 5, MATK + 270.
+Increase Jupitel Thunder damage by 30%.	Урон Jupitel Thunder +30%.
+If worn with Golden Robe, Golden Shoes, and Golden Orb Increase Wind Magic damage by 60%.	В комплекте с Golden Robe, Golden Shoes и Golden Orb урон магии ветра +60%.
+Lower Earth Magic damage by 60% and resistance to Earth by 50%.	Урон магии земли -60%, сопротивление земле -50%.
+Staff / Attack : 30	Посох / Атака : 30
+Increase Cold Bolt and Frost Diver damage by 30%.	Урон Cold Bolt и Frost Diver +30%.
+If worn with Aqua Robe, Shoes, and Orb Increase Water Magic damage by 60%.	В комплекте с Aqua Robe, обувью и сферой урон магии воды +60%.
+Lower Wind Magic damage by 60% and resistance to Wind by 50%.	Урон магии ветра -60%, сопротивление ветру -50%.
+Increase Fire Bolt and Fireball damage by 30%.	Урон Fire Bolt и Fireball +30%.
+If worn with Crimson Robe, Shoes, and Orb Increase Fire Magic damage by 60%.	В комплекте с Crimson Robe, обувью и сферой урон магии огня +60%.
+Lower Water Magic damage by 60% and resistance to Water by 50%.	Урон магии воды -60%, сопротивление воде -50%.
+Increase Earth Spike and Heaven's Drive damage by 30%.	Урон Earth Spike и Heaven's Drive +30%.
+If worn with Forest Robe, Shoes, and Orb Increase Earth Magic damage by 60%.	В комплекте с Forest Robe, обувью и сферой урон магии земли +60%.
+Lower Fire Magic damage by 60% and resistance to Fire by 50%.	Урон магии огня -60%, сопротивление огню -50%.
+[Master Tailor]	[Мастер-портной]
+With my touch, I can turn a typical army padding into a piece of art. I'm Kay the Master Tailor, creating art with army paddings.	Своим прикосновением я могу превратить обычную армейскую подкладку в произведение искусства. Я Кей, мастер-портной, творящий искусство из армейских подкладок.
+Well, what's in a name? I can turn your army padding into a piece of art if you bring ^ff00005 Mora Coins and an Army Padding^000000.	Что ж, что в имени? Я могу превратить вашу армейскую подкладку в произведение искусства, если принесёте ^ff00005 Mora Coin и Army Padding^000000.
+I happen to have a few army paddings in stock. Would you like to buy one? The price is 1 Mora Coin. So cheap.	У меня как раз есть несколько армейских подкладок. Желаете купить? Цена — 1 Mora Coin. Так дёшево.
+I'll buy one now.	Куплю одну сейчас.
+Okay, I understand.	Хорошо, понятно.
+Come back for one if you change your mind.	Приходите за ней, если передумаете.
+It's very nice and fluffy. Please come back.	Она очень красивая и пушистая. Пожалуйста, приходите ещё.
+Have you come to add art to one of your army paddings?	Вы пришли добавить искусства одной из своих армейских подкладок?
+Please tell me more.	Пожалуйста, расскажите больше.
+A typical army padding isn't warm enough. It feels rough on your skin and doesn't look good. And artistic value? It has next to none.	Обычная армейская подкладка недостаточно тёплая. Она грубая на ощупь и некрасивая. А художественная ценность? Почти нулевая.
+However, I'll embroider it with velvet threads, and add three options to it.	Однако я вышью её бархатными нитками и добавлю три опции.
+Bring me ^8888005 Mora Coins^000000 and an Army Padding, and we can add some art together!	Принесите мне ^8888005 Mora Coin^000000 и Army Padding, и мы вместе добавим искусства!
+I'm telling you just in case - I'll do whatever I need to do with your army padding, whether it's brand-new or has been mended before.	Говорю на всякий случай: я буду делать с вашей армейской подкладкой всё, что нужно, новенькая она или уже чиненая.
+So if you have with you an army padding mended to your liking, put it in a safe place and come back.	Так что если у вас есть армейская подкладка, починенная по вкусу, положите её в безопасное место и приходите.
+And another thing - once I fail to add art to it, it becomes unusable... you'll need to buy a new one in that case.	И ещё одно: если мне не удастся добавить искусства, она станет непригодной... тогда придётся купить новую.
+Come on, what's the rush?	Да ладно, куда спешить?
+Okay! Let's do it!!	Хорошо! Сделаем это!!
+The villagers keep me busy enough.	Меня и так загружают селяне.
+It looks like you don't have everything you need.	Похоже, у вас нет всего нужного.
+You have to have 5 Mora Coins and an Army Padding with you before I can do my work.	Чтобы я взялся за работу, нужно иметь 5 Mora Coin и Army Padding.
+Oh......	О......
+I can't believe I messed up.	Не верится, что я ошибся.
+I want to be alone. Go away!	Хочу побыть один. Уходите!
+My art looks great.	Моё искусство выглядит отлично.
+[Pendant Crafter]	[Мастер кулонов]
+My job is to polish the stone in a Guardian's Pendant, and then carve a symbol with special power on it.	Моя задача — шлифовать камень в Guardian's Pendant, а потом вырезать на нём символ особой силы.
+The process gives the Guardian's Pendant more power than an ordinary accessory.	Благодаря этому Guardian's Pendant становится сильнее обычного аксессуара.
+If you're interested, I can work on your pendant for ^ff00005 Mora Coins^000000. Of course you need to have a Guardian's Pendant so I can work on with you.	Если интересно, я поработаю с вашим кулоном за ^ff00005 Mora Coin^000000. Конечно, вам нужно иметь Guardian's Pendant, чтобы я с ним работал.
+Have you come to have your Guardian's Pendant upgraded?	Вы пришли улучшить свой Guardian's Pendant?
+I'm telling you just in case - 	Говорю на всякий случай - 
+If I work on a Guardian's Pendant that's been upgraded before, it loses its original power.	Если я буду работать с Guardian's Pendant, который уже улучшали, он потеряет прежнюю силу.
+And worse, it can lose its power and become an ordinary pendant. Of course, stone is not as susceptible to damage as cloth, so you won't lose the pendant itself.	А хуже того, он может потерять силу и стать обычным кулоном. Конечно, камень не так уязвим, как ткань, так что сам кулон вы не потеряете.
+Come back when you're not in a hurry. I always have a lot of time on my hands.	Приходите, когда не будете спешить. У меня всегда куча времени.
+You must have 5 Mora Coins and a Guardian's Pendant with you before I can do my work.	Чтобы я взялся за работу, нужно иметь 5 Mora Coin и Guardian's Pendant.
+What~!!	Что~!!
+What on earth is wrong with it!!	Что же с ним, чёрт возьми, не так!!
+Looks like I did it!	Похоже, я справился!
+[Bulberry Westhood]	[Булберри Вестхуд]
+I'm Bulberry Westhood, keeping the tradition of quality hoods alive.	Я Булберри Вестхуд, храню традицию качественных капюшонов.
+I only handle quality items - not random scarfs from a marketplace.	Я работаю только с качественными вещами, а не с какими-то шарфами с рынка.
+If you have anything that you think is of high enough quality, come find me with ^ff00005 Mora Coins^000000.	Если у вас есть что-то, что вы считаете достаточно качественным, приходите ко мне с ^ff00005 Mora Coin^000000.
+I can improve its high quality with my own hands.	Я могу собственноручно улучшить его высокое качество.
+So you have a Loki's Scarf 1042 Special Edition. You really have an eye for quality. Can I start working on it right away?	Так у вас Loki's Scarf 1042 Special Edition. Вы правда разбираетесь в качестве. Можно сразу браться?
+Like I said, I only handle quality items - not random scarfs from a marketplace.	Как я говорил, я работаю только с качественными вещами, а не с какими-то шарфами с рынка.
+This Loki's Scarf you have is awesome. It's a limited edition product with Loki's crest on it!	Ваш Loki's Scarf великолепен. Это лимитированное изделие с гербом Loki!
+My specialty is bringing out the hidden power at the small cost of... 	Моя специальность — раскрывать скрытую силу за небольшую плату...
+5 Mora Coins.	5 Mora Coin.
+Come back if you change your mind.	Приходите, если передумаете.
+If I work on a Loki's Scarf that's been upgraded before, it loses its original power.	Если я буду работать с Loki's Scarf, который уже улучшали, он потеряет прежнюю силу.
+And worse, it can lose all its power becoming an ordinary scarf.	А хуже того, он может потерять всю силу и стать обычным шарфом.
+Of course, the Loki's Scarf is a quality item, so you won't lose the scarf itself in the process.	Конечно, Loki's Scarf — качественная вещь, так что сам шарф вы в процессе не потеряете.
+Maybe later, sir...	Может, позже, сударь...
+I'd like to own a quality item!	Я хочу иметь качественную вещь!
+You say 'later' when you can have the best quality item right away? Well, have it your own way.	Говорите «позже», когда можете сразу иметь самую качественную вещь? Что ж, как знаете.
+It looks like you don't everything you need.	Похоже, у вас нет всего нужного.
+You must have 5 Mora Coins and a Loki's Scarf with you before you can have the best quality item.	Чтобы получить самую качественную вещь, нужно иметь 5 Mora Coin и Loki's Scarf.
+Aaarrgghh, this is impossible!	А-а-ар-р-гх, это невозможно!
+My! My Loki's Scarf!....	Мой! Мой Loki's Scarf!....
+Oh, I apologize for my disgraceful behavior. I was too upset.	О, простите за моё позорное поведение. Я слишком расстроился.
+Fortunately, it's still in its original state before I started working on it. It's not torn or stretched. It's a quality item after all. Oh ho ho~	К счастью, он всё ещё в исходном состоянии, как до начала работы. Не порван и не растянут. В конце концов, это качественная вещь. О-хо-хо~
+Wow~ mission complete!	Ого~ миссия выполнена!
+You are carrying too many items, please reduce it and come back again!	Вы несёте слишком много предметов, пожалуйста, уменьшите количество и приходите снова!
+You are over the weight limit, please reduce it and come back again!	Вы превысили лимит веса, пожалуйста, уменьшите вес и приходите снова!
+[Devil Enchant Master]	[Дьявольский мастер зачарований]
+You are looking for me?	Вы меня ищете?
+This is the first time seeing you!	Вижу вас впервые!
+I heard that you are the best!	Я слышал, что вы лучший!
+Please initialize the enchant.	Пожалуйста, сбросьте зачарование.
+Ha ha ha~ Of course, I am not the kind of person that simply deals with people.	Ха-ха-ха~ Конечно, я не из тех, кто просто так имеет дело с людьми.
+Including you! Even if you offer me plenty of money, I will not simply enchant for you!!	И с вами тоже! Даже если предложите кучу денег, я не зачарую вам просто так!!
+Have you seen my title? Very few people have this title for a reason!	Вы видели мой титул? Очень немногие люди имеют его не просто так!
+I will only enchant if you bring an ^0000ffEnchant Book^000000 along!	Я буду зачаровывать, только если принесёте ^0000ffEnchant Book^000000!
+Else, I will not enchant for you....	Иначе я вам не зачарую....
+Are you listening to me? I will only do for you if you bring the Enchant Book!	Вы меня слушаете? Я сделаю это для вас, только если принесёте Enchant Book!
+Initializing will cost 100,000 zeny. It seems you do not have enough zeny...	Сброс стоит 100,000 zeny. Похоже, у вас не хватает zeny...
+Initializing will cost 100,000 zeny and confirming whether the weapon is enchanted!	Сброс стоит 100,000 zeny, и нужно проверить, зачаровано ли оружие!
+Initialize it now!	Сбросить сейчас!
+Come back after you have confirmed!	Приходите, когда проверите!
+Are you trying to remove the enchanted equipment?	Вы пытаетесь снять зачарованное снаряжение?

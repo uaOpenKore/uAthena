@@ -27349,3 +27349,1203 @@ Oh....pardon?!	О....перепрошую?!
 Of course, I really wanna know.	Звісно, дуже хочу знати.
 Oh my! You fell asleep after you asked me something? Well, anyway I feel lazy to explain again so I will just continue.	Ой! Ви заснули, щойно щось у мене спитавши? Що ж, мені лінь пояснювати знову, тож просто продовжу.
 Good, I am content that you are listening to my story carefully. Then I will keep explaining.	Добре, я задоволена, що ви уважно слухаєте мою історію. Тоді пояснюватиму далі.
+MSP - 100, Increases 10% of Damage impacted with Cannon Spear, Additional ATK power of Cannon Spear equivalent to 3 times Refine Lv.	MSP - 100, шкода Cannon Spear +10%, додаткова сила Cannon Spear, що дорівнює 3 x рівень заточки.
+Those '^F2766EWill of Warrior^000000' and '^952420Thirst for Blood^000000'..... are aggressive but warm materials.	Ці «^F2766EWill of Warrior^000000» і «^952420Thirst for Blood^000000»..... агресивні, але теплі матеріали.
+So '^F2766EWill of Warrior^000000' can dwell a special power to the 4th slot of an equipment,	Тож «^F2766EWill of Warrior^000000» може вселити особливу силу в 4-й слот спорядження,
+and '^952420Thirst for Blood^000000' can dwell a special power to the 3rd slot.	а «^952420Thirst for Blood^000000» — особливу силу в 3-й слот.
+Whereas!!!	Натомість!!!
+'^88C6F7Chill of the Dead^000000' is a cold type material	«^88C6F7Chill of the Dead^000000» — холодний матеріал,
+which allows the return of power from '^F2766EWill of Warrior^000000' or '^952420Thirst for Blood^000000' so makes the equipment no longer enchanted.	що повертає силу «^F2766EWill of Warrior^000000» чи «^952420Thirst for Blood^000000», тож спорядження більше не зачароване.
+What do you say? Doesn't it sound interesting? But, there's a problem...	Що скажете? Хіба не цікаво звучить? Але є проблема...
+Since those materials can only be found from the monsters in the Lab., the special power also can be dwelt into certain equipments which can be obtained from the Lab.	Оскільки ці матеріали можна знайти лише в монстрів лабораторії, особливу силу можна вселити лише в певне спорядження, яке здобувають у лабораторії.
+So what's the conclusion?	То який висновок?
+Gee.. I told you not to cut while I talk, didn't I? Well, I will answer that because that's important.	Ох.. Я ж казала не перебивати, поки я говорю, правда? Що ж, відповім, бо це важливо.
+If you bring me 10 '^F2766EWill of Warrior^000000' or 10 '^952420Thirst for Blood^000000', I will dwell some power to certain equipments that you can find in the Lab..	Якщо принесете мені 10 «^F2766EWill of Warrior^000000» або 10 «^952420Thirst for Blood^000000», я вселю силу в певне спорядження, яке можна знайти в лабораторії..
+And if you are not satisfied with the power you got, bring me 10 '^88C6F7Chill of the Dead^000000', and I will take off that power.	А якщо отримана сила вас не влаштує, принесіть мені 10 «^88C6F7Chill of the Dead^000000», і я зніму цю силу.
+What do you say? Having both options.....quite nice, huh?	Що скажете? Мати обидва варіанти.....досить непогано, га?
+If you obtain '^F2766EWill of Warrior^000000' or '^952420Thirst for Blood^000000', and obtain also equipment which is capable to accept their power, bring them to me. I will be waiting.	Якщо здобудете «^F2766EWill of Warrior^000000» чи «^952420Thirst for Blood^000000» і спорядження, здатне прийняти їхню силу, приносьте до мене. Я чекатиму.
+Hm.... Equipment which are discovered so far are....	Гм.... Спорядження, знайдене досі, це....
+- checking -	- перевіряє -
+Pudding takes some paper out from a pocket.	Пудинг дістає з кишені якийсь папірець.
+Let me see.. the equipments discovered until now are....	Подивімося.. спорядження, знайдене досі, це....
+7 Armors, 14 Weapons.	7 броні, 14 зброї.
+Ok, I don't have to know more.	Гаразд, мені більше знати не треба.
+7 Armors	7 броні
+14 Weapons	14 зброї
+< Armor List >	< Список броні >
+Giant Shield[1]	Giant Shield[1]
+Ancient Book of Geffenia-Water[1]	Ancient Book of Geffenia-Water[1]
+Bible of Promise(2nd Vol.)[1]	Bible of Promise(2nd Vol.)[1]
+Salvage Cape[0]	Salvage Cape[0]
+Assassin's Handcuffs[1]	Assassin's Handcuffs[1]
+Green Operating Gown[1]	Green Operating Gown[1]
+Ancient Gold Decoration[1]	Ancient Gold Decoration[1]
+So far these are the Armors discovered. Do you wanna see other things?	Це вся броня, знайдена досі. Хочете побачити інше?
+< Weapon List >	< Список зброї >
+Agent Katar[1]	Agent Katar[1]
+Guillotine Katar[1]	Guillotine Katar[1]
+Ygnus Stale[1]	Ygnus Stale[1]
+End Sektura[1]	End Sektura[1]
+Cannon Spear[1]	Cannon Spear[1]
+Giant Lance[0]	Giant Lance[0]
+Chilly Spell Book[2]	Chilly Spell Book[2]
+Recovery Light[1]	Recovery Light[1]
+Aztoe Nail[0]	Aztoe Nail[0]
+Scarletto Nail[0]	Scarletto Nail[0]
+Bloody Cross[0]	Bloody Cross[0]
+Catapult[2]	Catapult[2]
+Big CrossBow[2]	Big CrossBow[2]
+Creeper Bow[2]	Creeper Bow[2]
+So far these are the Weapons discovered. Do you wanna see other things?	Це вся зброя, знайдена досі. Хочете побачити інше?
+Ohhhhh Have you brought them?	О-о-о, ви їх принесли?
+OKAY! In which equipment you want to dwell the power?	ЧУДОВО! У яке спорядження вселити силу?
+Well, I was looking forward to doing it, but I cannot help then.	Що ж, я чекала цього, але тоді нічим не допоможу.
+Hey..Where is the armor?	Гей..А де броня?
+Well.. You have nothing equipped on the left hand.	Що ж.. У лівій руці у вас нічого немає.
+Well.. You have nothing equipped on the right hand.	Що ж.. У правій руці у вас нічого немає.
+Um.... Where's your robe?	Е-е.... А де ваш плащ?
+.....Where's the accessory?	.....А де аксесуар?
+Hey.. Are you not wearing any helm?	Гей.. Ви не носите шолом?
+First! I need to check if this equipment can accept the power.	Спершу! Треба перевірити, чи може це спорядження прийняти силу.
+Hm.... This equipment cannot accept the power of '^F2766EWill of Warrior^000000' or '^952420Thirst for Blood^000000'.	Гм.... Це спорядження не може прийняти силу «^F2766EWill of Warrior^000000» чи «^952420Thirst for Blood^000000».
+OHHH.. This equipment could accept the power of '^F2766EWill of Warrior^000000' or '^952420Thirst for Blood^000000'.	О-О-О.. Це спорядження може прийняти силу «^F2766EWill of Warrior^000000» чи «^952420Thirst for Blood^000000».
+OK! Which power do you want to dwell into your equipment?	ЧУДОВО! Яку силу вселити у ваше спорядження?
+Ohhh.. I was looking forward to doing it, but it's all up to you......	О-о.. Я чекала цього, але все залежить від вас......
+Not enough '^F2766EWill of Warrior^000000'. You need to bring 10 '^F2766EWill of Warrior^000000'	Бракує «^F2766EWill of Warrior^000000». Треба принести 10 «^F2766EWill of Warrior^000000»
+This equipment already has the power of '^F2766EWill of Warrior^000000'.	Це спорядження вже має силу «^F2766EWill of Warrior^000000».
+Not enough '^952420Thirst for Blood^000000'. You need to bring 10 '^952420Thirst for Blood^000000'	Бракує «^952420Thirst for Blood^000000». Треба принести 10 «^952420Thirst for Blood^000000»
+This equipment already has the power of '^952420Thirst for Blood^000000'.	Це спорядження вже має силу «^952420Thirst for Blood^000000».
+Alright, which power do you want to remove?	Гаразд, яку силу зняти?
+Really? Ok. I got it..	Справді? Гаразд. Зрозуміла..
+Not enough '^88C6F7Chill of the Dead^000000'. You need to bring 10 '^88C6F7Chill of the Dead^000000'	Бракує «^88C6F7Chill of the Dead^000000». Треба принести 10 «^88C6F7Chill of the Dead^000000»
+This equipment didn't get any special power.	Це спорядження не має жодної особливої сили.
+The power of '^952420Thirst for Blood^000000' has been perfectly removed.	Силу «^952420Thirst for Blood^000000» повністю знято.
+The power of '^F2766EWill of Warrior^000000' has been perfectly removed.	Силу «^F2766EWill of Warrior^000000» повністю знято.
+Before I dwell the power, let me caution you.	Перш ніж вселити силу, мушу попередити.
+While I dwell the power of '^F2766EWill of Warrior^000000' or '^952420Thirst for Blood^000000', the equipment could be not capable of accepting it and will be destroyed as a result..	Поки я вселяю силу «^F2766EWill of Warrior^000000» чи «^952420Thirst for Blood^000000», спорядження може не витримати її й через це знищитися..
+^9D2628If the equipment is destroyed, you will also lose the cards you inserted in it, and the refine Lv will be removed too.^000000	^9D2628Якщо спорядження знищиться, ви втратите й вставлені в нього карти, а заточка теж зникне.^000000
+Alright. Do you really wish to dwell the power into the equipment?	Гаразд. Ви справді хочете вселити силу в спорядження?
+Wait, I will think again.	Стривайте, я ще подумаю.
+Sure, carry on.	Звісно, продовжуйте.
+OK. I hope to see you again.	Гаразд. Сподіваюся, ще побачимося.
+I hope you made the correct decision...	Сподіваюся, ви ухвалили правильне рішення...
+[Blacksmith Dister]	[Коваль Дістер]
+In this highly competitive society, we must be different in order to survive!	У цьому суспільстві шаленої конкуренції треба бути іншим, щоб вижити!
+I only refine equipment at the +6 ~ 12 levels.	Я заточую спорядження лише на рівнях +6 ~ 12.
+I will need ^ff9999Blessed Oridecon^000000 for weapons, and ^ff9999Blessed Elunium^000000 for armors.	Для зброї мені потрібен ^ff9999Blessed Oridecon^000000, а для броні — ^ff9999Blessed Elunium^000000.
+Failed refines ^FF0000will not break or reduce the refine level^000000.	Невдала заточка ^FF0000не зламає предмет і не знизить рівень заточки^000000.
+How about it? Do you want to refine?	Ну як? Хочете заточити?
+I'm a blacksmith, not a hairstylist.	Я коваль, а не перукар.
+With my hammer, I will make you a star of the sky.	Своїм молотом я зроблю з вас зірку неба.
+Making artificial hands is not my specialty.	Робити штучні руки — не моя спеціальність.
+Bring out the item so I can refine it!	Доставайте предмет, щоб я його заточив!
+Where is this weird smell coming from?	Звідки цей дивний запах?
+Where is the accessory?	Де аксесуар?
+What do you want me to refine?	Що мені заточити?
+Huh? What do you want me to do?	Га? Що ви хочете, щоб я зробив?
+This item cannot be refined.	Цей предмет не можна заточити.
+Do you want to proceed?	Продовжити?
+I am busy, don't joke with me!	Я зайнятий, не жартуйте зі мною!
+Of course, the refining fee will not be returned! Do you want to continue?	Звісно, плату за заточку не повернуть! Продовжити?
+Good. I'd be sad if it failed, too.	Добре. Мені теж було б сумно, якби не вдалося.
+Materials insufficient.	Бракує матеріалів.
+Tac! Tac! Tac!	Тук! Тук! Тук!
+Hahahahahaha!!!	Ха-ха-ха-ха-ха!!!
+Refine was a huge success~ Hahaha!	Заточка вдалася на славу~ Ха-ха-ха!
+Oh my goodness!!!!	О боже мій!!!!
+My mood is worse when I fail!!	Коли не вдається, мій настрій ще гірший!!
+You have too many items, please reduce it and come back later!	У вас забагато предметів, зменште їх і приходьте пізніше!
+You are overweight now, please reduce it and come back later!	Ви зараз перевантажені, зменште вагу й приходьте пізніше!
+[Terminator RX1]	[Термінатор RX1]
+Text Explanation Begins:	Початок текстового пояснення:
+Press 1 for Cancel,	Натисніть 1 — скасувати,
+Press 2 for Explanation,	Натисніть 2 — пояснення,
+Press 3 for Coin Exchange,	Натисніть 3 — обмін на монети,
+Press 4 for Card Exchange.	Натисніть 4 — обмін на карти.
+1.Cancel	1.Скасувати
+2.Explanation	2.Пояснення
+3.Change Card into Coin	3.Обміняти карту на монету
+4.Change Coin into Card	4.Обміняти монету на карту
+^ffffff5.Start Security System^000000	^ffffff5.Запустити систему безпеки^000000
+You are welcome!	Будь ласка!
+No.3, when you choose Coin Exchange, system will collect ONE card from your inventory randomly to exchange into ONE Coin.	№3: коли ви вибираєте обмін на монети, система випадково забирає ОДНУ карту з інвентаря й обмінює на ОДНУ монету.
+No.4, when you choose Card Excahnge, system will collect FIVE coin from your inventory to exchange into ONE Card randomly.	№4: коли ви вибираєте обмін на карти, система забирає П'ЯТЬ монет з інвентаря й обмінює на ОДНУ випадкову карту.
+Card searching has finished!	Пошук карт завершено!
+Thank you for coming!	Дякуємо, що завітали!
+You do not have enough coins.	У вас бракує монет.
+All cards have finished.	Усі карти оброблено.
+Found unauthorized signal, starting security system...	Виявлено несанкціонований сигнал, запускаю систему безпеки...
+Do you want to exchange ONE Card into ONE Coin?	Обміняти ОДНУ карту на ОДНУ монету?
+^980078Do you want search for other cards?^000000	^980078Шукати інші карти?^000000
+^980078Card searching is interrupted^000000	^980078Пошук карт перервано^000000
+^980078Your inventory does not contain the card for exchange.^000000	^980078У вашому інвентарі немає карт для обміну.^000000
+You have too many kinds of objects. Let's try to continue after reducing those objects.	У вас забагато видів предметів. Спробуйте продовжити, зменшивши їх кількість.
+Can't continue because you have too many heavy objects. Let's try to continue after reducing the weight.	Неможливо продовжити, бо у вас забагато важких предметів. Спробуйте продовжити, зменшивши вагу.
+Long time no see~	Давно не бачилися~
+I have learned a new skill that separates cards from Armor, Shoes, Garment and Headgear. Do you want to try it?	Я навчився нового вміння, що відокремлює карти від броні, взуття, плаща й головного убору. Хочете спробувати?
+Silly Jeremy does not want to touch weapons and shields because of picking several cards that might be damaged. That is why I prepared a card separaion skill for weapons and shields...	Дурник Джеремі не хоче чіпати зброю й щити, бо можна пошкодити кілька карт. Тому я підготував уміння відокремлення карт для зброї й щитів...
+Generally the fee is 1,000,000 Zeny. During the card separation, you can use ^990000special items that reduce the rate of destroying equipment or cards^000000. We don't charge additional zeny for this.	Зазвичай плата — 1,000,000 Zeny. Під час відокремлення карт можна використати ^990000особливі предмети, що знижують шанс знищення спорядження чи карт^000000. Додаткових zeny за це не беремо.
+There is a possibility of destroying them even using a special item. Also, ^ff0000the refine level might be lost^000000. Do you have any equipment to separate?	Навіть з особливим предметом є ймовірність знищення. Також ^ff0000рівень заточки може зникнути^000000. У вас є спорядження для відокремлення?
+Whenever you need the work, visit me here.	Коли знадобиться робота, приходьте до мене сюди.
+You wonder what is so special. Well, I hate to give only a guide, so let me tell you the story...	Вам цікаво, що тут особливого. Що ж, не люблю давати лише інструкції, тож розповім історію...
+^000099Jeremy is stretching his shoulders and hands. He might be waiting for someone to talk with him.^000000	^000099Джеремі розминає плечі й руки. Мабуть, чекає, щоб хтось із ним поговорив.^000000
+Do you know that Malangdo's specialty is canned food?	Ви знаєте, що фірмовий продукт Malangdo — консерви?
+I knew that well. Is it that limited?	Я добре це знав. Він такий обмежений?
+Hehe... Everyone loves it. But there were some problems before.	Хе-хе... Усі його люблять. Але раніше були деякі проблеми.
+Problems? Is there any faulty fish?	Проблеми? Якась зіпсована риба?
+No, the fish does not have any problem. The problem is lots of fish oil produced after processing. That is such an industrial waste.	Ні, з рибою все гаразд. Проблема в купі риб'ячого жиру, що лишається після переробки. Це справжні промислові відходи.
+However, after a revitalizing refining process, this fish oil became valuable to use for old equipment care and industrial lubricant.	Однак після відновлювального очищення цей риб'ячий жир став цінним для догляду за старим спорядженням і як промислове мастило.
+In addition, this oil is so useful to separate relics from equipped weapons that we can't buy Premium Lubricant and Ordinary Lubricant with Zeny.	Крім того, ця олія така корисна для відокремлення реліквій від спорядженої зброї, що Premium Lubricant і Ordinary Lubricant не купиш за Zeny.
+Well, don't worry about money. Surely the Premium Lubricant is expensive. If you pay some zeny, I can give you cheaper lubricant.	Що ж, не хвилюйтеся про гроші. Звісно, Premium Lubricant дорогий. Якщо заплатите трохи zeny, я дам вам дешевше мастило.
+I'm not sure about the quality of success. Anyway, this is so cheap, right?	За якість успіху не ручаюся. Хай там як, це ж так дешево, правда?
+In this part, there is nothing?	На цій частині нічого немає?
+There is nothing on that part?	На тій частині нічого немає?
+The card is not equipped. Do you want to check again?	Карту не вставлено. Хочете перевірити ще раз?
+[Richard]	[Річард]
+Which number socket do you want to separate the card? From the left socket, they are sorted 1,2,3,4.	З якого слота за номером відокремити карту? Зліва направо вони пронумеровані 1,2,3,4.
+Whenever you need to work, please come to me.	Коли знадобиться робота, приходьте до мене.
+This socket is not equipped with any card. Why don't you check again?	У цьому слоті немає карти. Чому б не перевірити ще раз?
+Except cards, ^ff0000all enchanted effects will disappear.^000000 If you agree to this, please choose the work type:	Окрім карт, ^ff0000усі ефекти зачарувань зникнуть.^000000 Якщо згодні, виберіть тип роботи:
+Please choose the working fee.	Будь ласка, виберіть плату за роботу.
+You don't have enough zeny. Please come back with enough fees.	У вас бракує zeny. Будь ласка, приходьте з достатньою платою.
+This is pretty old equipment. There is a high rate of destroying the cards or equipment during the work. Are you sure you want to continue?	Це досить старе спорядження. Під час роботи великий шанс знищити карти чи спорядження. Ви певні, що хочете продовжити?
+Next time...	Наступного разу...
+You don't have Premium Lubricant.	У вас немає Premium Lubricant.
+If you use the Premium Lubricant, the rate of destruction will be decreased highly, but I can't give you a 100% guarantee. Are you sure you want to continue?	Якщо використаєте Premium Lubricant, шанс знищення значно зменшиться, але 100% гарантії я не дам. Ви певні, що хочете продовжити?
+You don't have Ordinary Lubricant.	У вас немає Ordinary Lubricant.
+If you use the Ordinary Lubricant, the rate of destruction will be decreased highly, but I can't give you a 100% guarantee. Are you sure you want to continue?	Якщо використаєте Ordinary Lubricant, шанс знищення значно зменшиться, але 100% гарантії я не дам. Ви певні, що хочете продовжити?
+This equipment contains a precious MVP card. This card can't be separated with lubricant. If you bring the super surfactant ^0000ffSillit Pong^000000, I will be able to work.	У цьому спорядженні цінна карта MVP. Її не можна відокремити мастилом. Якщо принесете суперповерхнево-активну речовину ^0000ffSillit Pong^000000, я зможу працювати.
+I have a Sillit Pong.	У мене є Sillit Pong.
+You don't have Sillit Pong.	У вас немає Sillit Pong.
+May I continue?	Можна продовжити?
+-- Result of Card Separation --	-- Результат відокремлення карти --
+Crack has not occurred during the card separation process.	Під час відокремлення карти тріщин не виникло.
+^0000FFEquipment separation is normal.^000000	^0000FFСпорядження відокремлено нормально.^000000
+Crack has occurred during the card separation process.	Під час відокремлення карти виникла тріщина.
+Equipment has been damaged. ^ff0000Unrecoverable.^000000	Спорядження пошкоджено. ^ff0000Не підлягає відновленню.^000000
+Erosion of surface has not occurred during the card separation process.	Під час відокремлення карти поверхня не роз'їлася.
+^0000ffCard separation has succeeded.^000000	^0000ffКарту успішно відокремлено.^000000
+Erosion of surface has occurred during the card separation process.	Під час відокремлення карти поверхня роз'їлася.
+Card has been damaged. ^ff0000Unrecoverable.^000000	Карту пошкоджено. ^ff0000Не підлягає відновленню.^000000
+That is all for the results of the card separation. Please come again.	Це всі результати відокремлення карти. Приходьте ще.
+- You have too many items. Please make space. -	- У вас забагато предметів. Звільніть місце. -
+[Catalog Magician]	[Маг каталогів]
+Look... the Magic Academy	Дивіться... Магічна академія
+in Geffen is now directly	в Geffen тепер напряму
+selling the brand new	продає новенький
+^007777Universal Catalog Silver^000000!	^007777Universal Catalog Silver^000000!
+He is looking at the words	Він дивиться на слова,
+written on his hand.	написані на долоні.
+He seems too busy	Схоже, він надто зайнятий,
+to look at you.	щоб глянути на вас.
+A brand new catalog	Щойно вийшов
+has just come out!	новенький каталог!
+You can check	Можна перевірити,
+what items you can trade	якими предметами можна торгувати
+and what items are on sale	й що продається
+from the vendor.	в торговця.
+The ^007777Universal Catalog Silver^000000	^007777Universal Catalog Silver^000000
+costs only 200z!	коштує лише 200z!
+You can buy up to 50 pieces at once!	За раз можна купити до 50 штук!
+Buy a ^007777Universal Catalog Silver^000000	Купити ^007777Universal Catalog Silver^000000
+You don't look like a vendor!	Ви не схожі на торговця!
+You... want all 50 pieces?	Ви... хочете всі 50 штук?
+Or how many do you need?	Чи скільки вам треба?
+The trade has been stopped!	Торгівлю зупинено!
+I don't know what to do next...	Я не знаю, що робити далі...
+It should be less than 50 pieces.	Має бути менше 50 штук.
+It seems you don't have enough money.	Схоже, у вас бракує грошей.
+You can sell your equipment	Можете продати своє спорядження,
+to make more money... if you want.	щоб заробити більше... якщо хочете.
+Ok, here you go.	Гаразд, ось, будь ласка.
+Argh... you really need this	Ах... вам справді потрібен цей
+item... Do you want me to	предмет... Пояснити
+explain again? I don't know	ще раз? Я не знаю,
+what to do next...	що робити далі...
+My real job is a magician.	Насправді я маг.
+I was going to ask the merchant	Я хотів попросити гільдію
+guild to sell them, but they were	торговців продавати їх, але вони
+trying use them as an appendix	хотіли давати їх як додаток
+into broom sales. That's why	до продажу віників. Тому
+I'm selling these by myself.	я продаю їх сам.
+There are many adventurers	Тут багато шукачів пригод,
+here who come and go.	що приходять і йдуть.
+I'm pretty sure that I can sell to all of them soon.	Певен, скоро продам усім.
+Don't you think so?	Хіба ні?
+So... let's start!! Buy more of them, please! PLEASE...!	Тож... почнімо!! Купуйте більше, будь ласка! БУДЬ ЛАСКА...!
+[Derek Shot]	[Дерек Шот]
+Are you unable to participate in battle because of clothing buffs? It has to be annoying.	Не можете брати участь у бою через бафи одягу? Це, мабуть, дратує.
+While it looks good on you, it can also get really annoying. I can get rid of it with a single hand gesture!! I will arrange it neatly. If you are ready, choose your option!	Хоч вам і личить, це може дуже дратувати. Я позбуду вас цього одним помахом руки!! Усе акуратно приберу. Якщо готові, виберіть варіант!
+Keep it	Залишити
+Release it immediately	Зняти негайно
+Come back to me, if you change your mind.	Повертайтеся до мене, якщо передумаєте.
+Removal has been completed. Make sure you can move freely now.	Зняття завершено. Переконайтеся, що тепер можете вільно рухатися.
+[Coin Exchanger CX-1]	[Обмінник монет CX-1]
+Welcome to CX-1. If you have coins, you can exchange them to high or low grade coins.	Ласкаво просимо до CX-1. Якщо маєте монети, можете обміняти їх на монети вищого чи нижчого ґатунку.
+You chose a coin that you don't have.	Ви вибрали монету, якої у вас немає.
+----Rate of exchange----	----Курс обміну----
+Higher exchange - 30 to 10	Обмін вгору — 30 на 10
+Lower exchange - 10 to 30	Обмін униз — 10 на 30
+^ff3333When you exchange, we charge a fee according to the current market price.^000000	^ff3333Під час обміну ми беремо комісію за поточною ринковою ціною.^000000
+[Special Vending Machine]	[Особливий торговий автомат]
+Welcome to CX-82. You have a Silvervine Fruit, so you can purchase the Malangdo Specialty that has special ability.	Ласкаво просимо до CX-82. У вас є Silvervine Fruit, тож можете купити фірмовий продукт Malangdo з особливою властивістю.
+Seagod's Protection is an item used for entering the Culvert memorial dungeon during a certain period.	Seagod's Protection — предмет для входу в меморіальне підземелля Culvert протягом певного періоду.
+Octopus Hunting Stick is an item used for entering the Culvert memorial dungeon during a certain period.	Octopus Hunting Stick — предмет для входу в меморіальне підземелля Culvert протягом певного періоду.
+Premium and Ordinary Lubricant are items used for separation of equipment and cards. If you visit the specialist Jeremy with either item, he will explain more details of the effects.	Premium і Ordinary Lubricant — предмети для відокремлення карт від спорядження. Якщо прийдете до фахівця Джеремі з будь-яким із них, він детальніше пояснить їхню дію.
+Sillit Pong is special item that separates sockets with MVP cards. Unable to separate MVP card by Premium and Ordinary Lubricant.	Sillit Pong — особливий предмет, що відокремлює слоти з картами MVP. Карти MVP не можна відокремити Premium чи Ordinary Lubricant.
+Not enough Silvervine Fruit.	Бракує Silvervine Fruit.
+Closing the transaction.	Завершення угоди.
+The transaction is completed. Thank you for coming.	Угоду завершено. Дякуємо, що завітали.
+It seems you have too much in your inventory. Let's try again after getting rid of some of your belongings.	Схоже, у вас забагато в інвентарі. Спробуйте ще раз, позбувшись частини речей.
+Your inventory is too heavy now. Please come back after getting rid of some of your belongings.	Ваш інвентар зараз надто важкий. Приходьте, позбувшись частини речей.
+[Merchant K]	[Торговець K]
+Thank you for the trade.	Дякую за угоду.
+We exchange ^ff000010 C Grade Coin^000000 to ^3333ff1 Mora Coin^000000. Shall we begin then?	Ми обмінюємо ^ff000010 C Grade Coin^000000 на ^3333ff1 Mora Coin^000000. Почнімо?
+Let's exchange some other time.	Обміняємо іншим разом.
+[Dark Machine TX100]	[Темна машина TX100]
+Thank you for visiting TX100. You can exchange coins into higher or lower level coins.	Дякуємо, що завітали до TX100. Ви можете обміняти монети на монети вищого чи нижчого рівня.
+For a lower level coin exchange you can do 500 as a 1 time maximum, and for higher level coin exchange you can do 99 as a 1 time maximum.	Обмін на нижчий рівень — щонайбільше 500 за раз, а на вищий — щонайбільше 99 за раз.
+You've chosen abnormal menu.	Ви вибрали неправильний пункт меню.
+Aborting process. Thank you for coming.	Процес перервано. Дякуємо, що завітали.
+----Exchange Rate----	----Курс обміну----
+Higher Coin - 3 to 1	Вищий рівень — 3 на 1
+Lower Coin - 1 to 3	Нижчий рівень — 1 на 3
+^ff3333We take a small vendor fee from your exchanged coins.^000000	^ff3333Ми беремо невелику комісію з обміняних монет.^000000
+You seem to have too many items. Give it a try after sorting out the item kinds.	Схоже, у вас забагато предметів. Спробуйте, упорядкувавши види предметів.
+You're not likely to be able to go on due to the heavy items you've got. Give it a try after lightening the weight.	Ви навряд чи зможете продовжити через важкі предмети. Спробуйте, зменшивши вагу.
+[Can Agency Guard]	[Вартовий консервного агентства]
+Hey, you there... Have you seen any ^0000ffMalangdo Cat Can^000000s around here?	Гей, ти... Не бачив тут ^0000ffMalangdo Cat Can^000000?
+Why are you asking?	Чому питаєш?
+Oh, you mean these?	О, ти про ці?
+Umm.	Е-е.
+We at the Can Agency recently got some suspicious intelligence about them...	Ми в консервному агентстві нещодавно отримали про них підозрілі відомості...
+There were faulty products in bulk on the can production line for Malangdo specialty. These products, to be discarded, seem to have fallen into a retail dealer's hands.	На лінії виробництва консервів фірмового продукту Malangdo була велика партія браку. Ці вироби, що мали бути знищені, схоже, потрапили до рук роздрібного торговця.
+Actually they were hard to distinguish from normal products. But it obviously says ^0000ffMalangdo Cat Can^000000 outside.	Насправді їх важко відрізнити від звичайних виробів. Але зовні явно написано ^0000ffMalangdo Cat Can^000000.
+As faulty products are moving around on the market, we've been collecting them as is our duty. Have you ever seen anyone who has things like what I'm describing?	Оскільки бракована продукція ходить ринком, ми, як того вимагає обов'язок, її збираємо. Ти бачив когось із таким, як я описую?
+If you find anyone selling these products, please come and tell me.	Якщо знайдеш когось, хто продає ці вироби, прийди й скажи мені.
+Umm? I cannot see the ^0000ffMalangdo Cat Can^000000 from you. Don't forget to bring it to me if you've found out...	Е-е? Не бачу в тебе ^0000ffMalangdo Cat Can^000000. Не забудь принести мені, якщо знайдеш...
+The Malangdo Cat Can is a faulty product. Let me exchange it to 3 E Grade Coins. How about that?	Malangdo Cat Can — бракований виріб. Обміняю його на 3 E Grade Coin. Як щодо цього?
+I won't exchange	Не обмінюватиму
+^0000ff1^000000 Can -> ^0000ff3^000000 E Grade Coin	^0000ff1^000000 банка -> ^0000ff3^000000 E Grade Coin
+^0000ff10^000000 Can -> ^0000ff30^000000 E Grade Coin	^0000ff10^000000 банок -> ^0000ff30^000000 E Grade Coin
+^0000ff100^000000 Can -> ^0000ff300^000000 E Grade Coin	^0000ff100^000000 банок -> ^0000ff300^000000 E Grade Coin
+Exchange all I've got	Обміняти все, що маю
+Umm, I'm not here forever, so come to me if you'd like to exchange while I still am.	Е-е, я тут не назавжди, тож приходь, якщо хочеш обміняти, поки я ще тут.
+Umm? I don't think you have enough to exchange... Come to me again when the amount is exactly decided.	Е-е? Здається, тобі бракує для обміну... Приходь знову, коли точно визначишся з кількістю.
+Ahaaa~	А-ха-а~
+If you want to buy this stuff,	Якщо хочеш купити ці речі,
+you can talk to me	приходь до мене,
+when you grow up a little more.	коли трохи підростеш.
+This stuff is too expensive	Ці речі надто дорогі
+for a child~	для дитини~
+Nice to meet you~~	Радий знайомству~~
+I am! YES~~ That's right!	Це я! ТАК~~ Саме так!
+I'm selling special stuff	Я продаю особливі речі,
+which you can see only here on Meow Meow Island!	які можна побачити лише тут, на острові Мяу-Мяу!
+How about it? What are you waiting for?	Ну як? Чого ж ти чекаєш?
+Why don't you take a look at	Чому б тобі не подивитися,
+what kinds of stuff I have?	які речі в мене є?
+[Wandering Merchant]	[Мандрівний торговець]
+These are rental items, so make sure you know if you have the ^0000FF1 hour^000000 or ^0000FF7 day^000000 version.	Це речі напрокат, тож переконайтеся, яка у вас версія: на ^0000FF1 годину^000000 чи на ^0000FF7 днів^000000.
+[Roving Merchant]	[Мандрівний торговець]
+Just for your information,	До вашого відома,
+Sow Bug, Starfish, Dried Squid, and Flying Fish are the items which you can use for 1 hour.	Sow Bug, Starfish, Dried Squid і Flying Fish — предмети, якими можна користуватися 1 годину.
+Well then, do you want to take a look at what I have now?	Що ж, хочете подивитися, що в мене зараз є?
+It seems that there are too many items in your inventory.	Схоже, у вашому інвентарі забагато предметів.
+Please make space and come back again~	Будь ласка, звільніть місце й приходьте знову~
+It seems that you're overweight.	Схоже, ви перевантажені.
+Please reduce your weight and come back again~	Будь ласка, зменште вагу й приходьте знову~
+Well, take a good look at them~~~	Що ж, роздивіться як слід~~~
+Well, then. I'll see you next time.	Що ж. До зустрічі наступного разу.
+Would you like to purchase	Бажаєте купити
+Sorry, you've purchased too many.	Вибачте, ви купили забагато.
+You need to make more space in your inventory. Please come back later.	Треба звільнити місце в інвентарі. Будь ласка, приходьте пізніше.
+Always be careful	Завжди будьте уважні,
+when you purchase items.	купуючи предмети.
+[Spearfish(1hr)] 8 E-Coins/50 Cans	[Spearfish (1 год)] 8 E-Coin/50 банок
+[Tuna(1hr)] 8 E-Coins/50 Cans	[Tuna (1 год)] 8 E-Coin/50 банок
+[Hairtail(1hr)] 8 E-Coins/50 Cans	[Hairtail (1 год)] 8 E-Coin/50 банок
+[Saurel(1hr)] 8 E-Coins/50 Can	[Saurel (1 год)] 8 E-Coin/50 банок
+[Malang Snow Crab(1hr)] 8 E-Coins/50 Can	[Malang Snow Crab (1 год)] 8 E-Coin/50 банок
+[Brindle Eel(1hr)] 8 E-Coins/50 Can	[Brindle Eel (1 год)] 8 E-Coin/50 банок
+[Hairtail(7Days)] 10 Silvervine Fruit	[Hairtail (7 днів)] 10 Silvervine Fruit
+[Spearfish(7Days)] 10 Silvervine Fruit	[Spearfish (7 днів)] 10 Silvervine Fruit
+[Saurel(7Days)] 10 Silvervine Fruit	[Saurel (7 днів)] 10 Silvervine Fruit
+[Tuna(7Days)] 10 Silvervine Fruit	[Tuna (7 днів)] 10 Silvervine Fruit
+[Brindle Eel(7Days)] 10 Silvervine Fruit	[Brindle Eel (7 днів)] 10 Silvervine Fruit
+[Malang Snow Crab(7Days)] 10 Silvervine Fruit	[Malang Snow Crab (7 днів)] 10 Silvervine Fruit
+End purchasing.	Завершити покупку.
+This is... a fish that moves according to the season, very tasty!	Це... риба, що мігрує за сезоном, дуже смачна!
+But this is only a food that I'm talking about, yummy~	Але це я лише про їжу кажу, смакота~
+Of course, this is ^DC143CTwo-Handed Spear^000000.	Звісно, це ^DC143Cдворучний спис^000000.
+It gives a high chance of	Він дає високий шанс
+causing the Bleeding status	накласти стан Bleeding,
+when you're using Pierce or Clashing Spiral~	коли використовуєте Pierce чи Clashing Spiral~
+More details are...	Докладніше...
+Increase 100% of Clashing Spiral ATK and 50% of Inspiration ATK,	Сила Clashing Spiral +100% і сила Inspiration +50%,
+additional ATK + 30 when Base Lv. is over 100.	додатково ATK + 30, коли базовий рівень понад 100.
+Base ATK is 220.	Базовий ATK — 220.
+This is a very popular fish	Це дуже популярна риба,
+which is used in various dishes.	яку використовують у різних стравах.
+Swordman, Merchant, and Acolyte classes can use it	Класи мечника, торговця й служки можуть використовувати її
+as a ^DC143CMace^000000.	як ^DC143Cбулаву^000000.
+It gives a high chance of executing the Stun or Auto-Spell Bash	Дає високий шанс оглушення або автоматичного Bash
+when using close-range physical attacks.	під час ближніх фізичних атак.
+Base ATK is 180.	Базовий ATK — 180.
+additional ATK + 20 when Base Lv. is over 100,	додатково ATK + 20, коли базовий рівень понад 100,
+freeze self with low rate.	з низьким шансом заморожує власника.
+This fish looks like a long belt.	Ця риба схожа на довгий пояс.
+This is a ^DC143CTwo-Handed Sword^000000	Це ^DC143Cдворучний меч^000000,
+which most swordmen can use.	яким може користуватися більшість мечників.
+It increases 50% of critical damage when attacking and CRI + 20.	Критична шкода +50% під час атаки й CRI + 20.
+additional ATK + 50 when Base Lv. is over 100.	додатково ATK + 50, коли базовий рівень понад 100.
+This is a ^DC143CDagger^000000 which gives MATK + 100	Це ^DC143Cкинджал^000000, що дає MATK + 100
+and ATK + 30 for 7sec at a certain rate with physical attacks.	й ATK + 30 на 7 сек з певним шансом під час фізичних атак.
+gives MATK + 20 for 7sec at a certain rate with magical attacks	дає MATK + 20 на 7 сек з певним шансом під час магічних атак
+and additional MATK + 10, ATK + 10 when Base Lv. is over 100.	і додатково MATK + 10, ATK + 10, коли базовий рівень понад 100.
+Base ATK is 160.	Базовий ATK — 160.
+This is a ^DC143CBow^000000 which increases LUK + 3 and 50% of critical damage,	Це ^DC143Cлук^000000, що дає LUK + 3 і критичну шкоду +50%,
+and increases 20% of long rage physical ATK when Base Lv. is over 100.	а також +20% до дальніх фізичних атак, коли базовий рівень понад 100.
+Base ATK is 120.	Базовий ATK — 120.
+can be used by Archer, Thief, and Rogue classes.	можуть використовувати класи лучника, злодія й розбійника.
+This is a ^DC143CBow^000000.	Це ^DC143Cлук^000000.
+Because it has elastic force,	Оскільки він пружний,
+we started to use it as a Bow.	ми почали використовувати його як лук.
+AGI + 3, and ASPD + 2 for 5sec at a certain rate with long range physical attacks.	AGI + 3 і ASPD + 2 на 5 сек з певним шансом під час дальніх фізичних атак.
+Also gives additional 20% of long range physical ATK when Base Lv. is over 100.	Також дає ще +20% до дальніх фізичних атак, коли базовий рівень понад 100.
+Hunter, Bard, and Dancer classes can use it.	Можуть використовувати класи мисливця, барда й танцівниці.
+[Cat Paw Glove] 32 E-Coins/200 Cans	[Cat Paw Glove] 32 E-Coin/200 банок
+[Cat Club] 32 E-Coins/200 Cans	[Cat Club] 32 E-Coin/200 банок
+[Stinky Merchant]	[Смердючий торговець]
+This is a glove which can give happiness	Це рукавичка, що дарує щастя,
+just by wearing it.	лише коли її вдягнеш.
+This is an ^DC143CAccessory^000000	Це ^DC143Cаксесуар^000000,
+and its defense is 5.	його захист — 5.
+It also gives	Також дає
+VIT + 1, AGI + 1, DEX + 1, LUK + 1.	VIT + 1, AGI + 1, DEX + 1, LUK + 1.
+SLOT : 1 / Refine : Unable / Destruction : Unable	СЛОТ : 1 / Заточка : ні / Руйнування : ні
+It looks like it wouldn't hurt, don't you think so?	На вигляд не боляче, правда?
+But I'm telling you, it can hurt someone.	Але кажу вам, нею можна зробити боляче.
+This is a ^DC143CMace^000000 that increases 15% of damage to the animal type of monster.	Це ^DC143Cбулава^000000, що збільшує шкоду монстрам типу тварина на 15%.
+Base ATK is 88.	Базовий ATK — 88.
+The other details are	Інші подробиці:
+Weapon Lv : 1 / SLOT : 3 / Refine : Able / Destruction : Unable	Рів. зброї : 1 / СЛОТ : 3 / Заточка : так / Руйнування : ні
+[Flying Fish] 200 Cans	[Flying Fish] 200 банок
+[Sow Bug] 200 Cans	[Sow Bug] 200 банок
+[Dried Squid] 200 Cans	[Dried Squid] 200 банок
+[Starfish] 200 Cans	[Starfish] 200 банок
+This is the one that flies	Це та, що літає
+with a big pectoral.	з великими грудними плавцями.
+This is a ^DC143CThrowing Weapon^000000.	Це ^DC143Cметальна зброя^000000.
+Of course, it can give fatal wounds to the enemy	Звісно, з певним шансом вона завдає ворогові
+at a certain rate when attacking.	смертельних ран під час атаки.
+Its property is neutral and ATK is 50.	Властивість нейтральна, ATK — 50.
+In that case, I'll explain for you.	У такому разі я поясню.
+This is a ^DC143CBullet^000000 which stuns the enemy at a certain rate when attacking.	Це ^DC143Cкуля^000000, що з певним шансом оглушує ворога під час атаки.
+I feel somthing bad	Я відчуваю, що в кишені
+is moving in my pocket but...	ворушиться щось погане, але...
+it is neutral property and its ATK is 50.	властивість нейтральна, ATK — 50.
+I'll explain about this item.	Поясню про цей предмет.
+This is a ^DC143CThrowing Weapon^000000 which causes darkness at a certain rate.	Це ^DC143Cметальна зброя^000000, що з певним шансом засліплює.
+It's neutral property and its ATK is 50.	Властивість нейтральна, ATK — 50.
+It is compressed	Вона спресована
+and put into a very small box,	й покладена в дуже маленьку коробку,
+so be careful when you open it.	тож обережно, коли відкриваєте.
+This is a ^DC143CThrowing Weapon^000000 which stuns the enemy at a certain rate.	Це ^DC143Cметальна зброя^000000, що з певним шансом оглушує ворога.
+It is perfectly organized and packed	Вона ідеально впорядкована й запакована,
+so you can't even see inside.	тож усередину навіть не зазирнеш.
+It is neutral property and its ATK is 110.	Властивість нейтральна, ATK — 110.
+For your information,	До вашого відома,
+one box contains	в одній коробці
+200 units.	200 штук.
+- Stop Here!! -	- Зупиніться!! -
+- You have too many items. -	- У вас забагато предметів. -
+- You cannot carry any more items. -	- Ви не можете нести більше предметів. -
+- Lighten your load and -	- Зменште навантаження й -
+- try again. -	- спробуйте ще раз. -
+[Armor Merchant]	[Торговець бронею]
+Hello, this is Naphara's store, a place of high class goods.	Привіт, це крамниця Нафари, місце товарів високого класу.
+What would you need?	Що вам потрібно?
+Str Glove	Str Glove
+Int Glove	Int Glove
+Agi Glove	Agi Glove
+Vit Glove	Vit Glove
+Dex Glove	Dex Glove
+Luk Glove	Luk Glove
+^3131FFStr Glove^000000	^3131FFStr Glove^000000
+^3131FFMHP + 100, MSP + 20^000000	^3131FFMHP + 100, MSP + 20^000000
+^3131FFATK+1 increases for every STR+10^000000	^3131FFATK+1 за кожні STR+10^000000
+^3131FFATK +1% added above STR 110^000000	^3131FFATK +1% понад STR 110^000000
+^3131FFInt Glove^000000	^3131FFInt Glove^000000
+^3131FFMATK+1 increases for every INT+10^000000	^3131FFMATK+1 за кожні INT+10^000000
+^3131FFMATK +1% added above INT 110^000000	^3131FFMATK +1% понад INT 110^000000
+^3131FFAgi Glove^000000	^3131FFAgi Glove^000000
+^3131FFFLEE+1 increases for every AGI+10^000000	^3131FFFLEE+1 за кожні AGI+10^000000
+^3131FFComplete Flee +1 added above AGI 110^000000	^3131FFАбсолютне ухилення +1 понад AGI 110^000000
+^3131FFVit Glove^000000	^3131FFVit Glove^000000
+^3131FFMHP+50 for every VIT+10^000000	^3131FFMHP+50 за кожні VIT+10^000000
+^3131FFMHP+1% added above VIT 110^000000	^3131FFMHP+1% понад VIT 110^000000
+^3131FFDex Glove^000000	^3131FFDex Glove^000000
+^3131FFHIT+1 increases for every DEX+10^000000	^3131FFHIT+1 за кожні DEX+10^000000
+^3131FFRanged attack power +1% added above DEX 110^000000	^3131FFСила дальніх атак +1% понад DEX 110^000000
+^3131FFLuk Glove^000000	^3131FFLuk Glove^000000
+^3131FFCRI+1 increases for every LUK+10^000000	^3131FFCRI+1 за кожні LUK+10^000000
+^3131FFCritical damage +1% added above LUK 110^000000	^3131FFКритична шкода +1% понад LUK 110^000000
+^3131FFRequired Level: 100^000000	^3131FFПотрібен рівень: 100^000000
+^3131FFSlot: 0^000000	^3131FFСлот: 0^000000
+^3131FFWeight: 10^000000	^3131FFВага: 10^000000
+are the characteristic options.	— такі властивості.
+It costs 10 Splendide Coins.	Коштує 10 Splendide Coin.
+Would you like to buy it?	Бажаєте купити?
+Buy it.	Купити.
+Don't buy it.	Не купувати.
+It seems like you don't have enough coins.	Схоже, у вас бракує монет.
+Great, it's yours. Thank you.	Чудово, це ваше. Дякую.
+[Slot Expert]	[Знавець слотів]
+I am Slot Expert Nattuer.	Я знавець слотів Наттуер.
+If you bring me an item from my little brother Naphara along with 5 Splendide Coins, I will open up one Slot for you.	Якщо принесете мені предмет від мого молодшого брата Нафари й 5 Splendide Coin, я відкрию вам один слот.
+Activate a Slot.	Відкрити слот.
+Slot activation is an extremely difficult procedure that can fail even with heightened care and the use of a magnifying lens.	Відкриття слота — надзвичайно складна процедура, що може не вдатися навіть за найбільшої обережності й зі збільшувальним склом.
+Of course, if your heart were as big as that flower-filled land, you wouldn't mind. Right? Should I go for it?	Звісно, якби ваше серце було велике, як та квітуча земля, ви б не заперечували. Правда ж? Робити?
+Which item would you like to activate with a Slot?	У якому предметі відкрити слот?
+Ag Glove	Ag Glove
+Why don't you talk to me when you know for sure.	Приходьте, коли знатимете напевно.
+You don't have that item. Why don't you talk to me when you know for sure.	У вас немає цього предмета. Приходьте, коли знатимете напевно.
+You don't have enough coins. Why don't you talk to me when you know for sure.	У вас бракує монет. Приходьте, коли знатимете напевно.
+Shoot, I'm sorry. It failed.	Ех, вибачте. Не вдалося.
+But I'm sure it will work next time. I have a feeling.	Але певен, наступного разу вийде. Я відчуваю.
+My eyes feel like they're gonna pop out.	Мої очі, здається, зараз вилізуть.
+Nonetheless, congratulations. Slot activation was successful.	Однак вітаю. Слот успішно відкрито.
+[Herb Merchant]	[Торговець травами]
+Welcome, this is Plafina's Herb Store where only the freshest herbs are provided~!	Ласкаво просимо, це крамниця трав Плафіни, де лише найсвіжіші трави~!
+Snow Flip	Snow Flip
+Peony Mommy	Peony Mommy
+Slapping Herb	Slapping Herb
+Yggdrasil Dust	Yggdrasil Dust
+Come back anytime.	Приходьте будь-коли.
+Snow Flip has special effects on ^3131FFBurning, Bleeding, Deep Sleep, Sleep^000000.	Snow Flip має особливу дію при ^3131FFBurning, Bleeding, Deep Sleep, Sleep^000000.
+Peony Mamy has special effects on ^3131FFFrost, Frozen, Freezing^000000	Peony Mamy має особливу дію при ^3131FFFrost, Frozen, Freezing^000000
+Slapping Herb has special effects on ^3131FFStun, Fear, Chaos, Hallucination^000000	Slapping Herb має особливу дію при ^3131FFStun, Fear, Chaos, Hallucination^000000
+Yggdrasil Dust has special effects on ^3131FFBlind, Curse, Decrease Agility, Reverse Orcish^000000.	Yggdrasil Dust має особливу дію при ^3131FFBlind, Curse, Decrease Agility, Reverse Orcish^000000.
+Requires 5 seconds between uses.	Між використаннями потрібно 5 секунд.
+Buy 1.	Купити 1.
+Buy 10.	Купити 10.
+Don't buy.	Не купувати.
+Thank you for your business.	Дякуємо за покупку.
+You have too many items to continue.	У вас забагато предметів, щоб продовжити.
+[Paltu]	[Палту]
+Woohoo- Greetings. What are you looking for? Lots of goods here.	Ву-ху- Вітаю. Що шукаєте? Тут купа товарів.
+Replication?	Копіювання?
+I know you got lots up your sleeve!	Знаю, у тебе ще багато чого в рукаві!
+Really? Hmm?	Справді? Гм?
+One can say that there's no one better in Eclage than I at utilizing magic resistance.	Можна сказати, що в Eclage ніхто краще за мене не вміє використовувати магічний опір.
+I'll give you a good price whatever it is. Just trust me.	Хоч би що це було, дам гарну ціну. Просто довіртеся мені.
+Could you do something for me?	Можете дещо для мене зробити?
+Hey, I like your attitude.	Гей, мені подобається ваш підхід.
+Ah- you know the hat you're wearing?	А- знаєте капелюх, що на вас?
+Don't you have any of those hats lying around in storage that are solid but too ugly to wear? You do, right?	Хіба у вас у сховищі не валяються такі капелюхи, міцні, але надто потворні, щоб носити? Валяються, правда?
+See! I knew it. I knew it from the first minute.	Бачите! Я знав. Знав із першої хвилини.
+If you bring me ^ff0000 50 Splendide Coins and the ingredients^000000, I'll make you a new hat in the same shape but worn as a ^ff0000Costume^000000.	Якщо принесете мені ^ff0000 50 Splendide Coin і інгредієнти^000000, я зроблю вам новий капелюх тієї ж форми, але як ^ff0000костюм^000000.
+Hmm, what was it...?	Гм, як там було...?
+I think you adventurers call them ^0571B0Costumes^000000? right?	Здається, ви, шукачі пригод, звете їх ^0571B0костюмами^000000? Так?
+Yes~ What do you need?	Так~ Що вам потрібно?
+I need 1 ^0571B0hat to replicate^000000 and	Мені потрібен 1 ^0571B0капелюх для копіювання^000000 і
+I need ^E1281E 4 Crystal Mirrors^000000 for magic resistance, ^E1281E 1 Fairy Magic Powder^000000 as the catalyst, and ^E1281E Emerald, Ruby, Sapphire, Topaz, and Zircon, 10 of each^000000, to be used for amplifying the magic power.	мені потрібні ^E1281E 4 Crystal Mirror^000000 для магічного опору, ^E1281E 1 Fairy Magic Powder^000000 як каталізатор і ^E1281E Emerald, Ruby, Sapphire, Topaz і Zircon, по 10 кожного^000000, для посилення магічної сили.
+There's quite a lot of ingredients, right? Well, I can't do anything about that. Dealing with magic power is not a joke.	Чимало інгредієнтів, правда? Що ж, нічого не вдієш. З магічною силою жарти погані.
+Which hats can be replicated?	Які капелюхи можна скопіювати?
+Oh! You're pretty sharp!	О! Ви досить кмітливі!
+Almost forgot the most important thing.	Мало не забув найважливіше.
+Hats that I can replicate are:	Я можу скопіювати такі капелюхи:
+^0571B0Frog Hat, Romantic Flower, Magestic Goat, Blush, Valkyrie Helm, Deviruchi Hat, Assassin Mask, Elven Ears, Hahoe Mask, and Boys Cap^000000 a total of 10 types.	^0571B0Frog Hat, Romantic Flower, Magestic Goat, Blush, Valkyrie Helm, Deviruchi Hat, Assassin Mask, Elven Ears, Hahoe Mask і Boys Cap^000000, усього 10 видів.
+What do you think? I'll make it happen as long as I have the ingredients and the compensation.	Що скажете? Я все зроблю, якщо будуть інгредієнти й винагорода.
+I'll do it later.	Зроблю пізніше.
+Show me what you got!	Покажіть, що маєте!
+What? Are you kidding me? Please tell me you are!	Що? Ви жартуєте? Скажіть, що жартуєте!
+Oh wow.	Ого.
+You made the right call. I thought I was going to starve to death because the Laphines have no interest in pretty hats.	Ви правильно вирішили. Я думав, що помру з голоду, бо лафіни зовсім не цікавляться гарними капелюхами.
+I'll make it a great deal for you. You really should know I'm giving you a good deal here.	Я зроблю вам чудову угоду. Вам справді варто знати, що я даю вигідні умови.
+Is there something you had in mind? Why don't you take a look?	Ви щось задумали? Чому б не подивитися?
+Ay... Credit purchases are difficult for me.	Ай... У кредит мені важко.
+^E1281E50 Splendide Coins, 4 Crystal Mirrors, 1 Fairy Magic Powder, 10 of each Emerald, Ruby, Sapphire, Topaz, and Zircon^000000 are necessary.	Потрібні ^E1281E50 Splendide Coin, 4 Crystal Mirror, 1 Fairy Magic Powder, по 10 Emerald, Ruby, Sapphire, Topaz і Zircon^000000.
+I'm in a tight spot myself. Please consider my situation also.	Мені й самому скрутно. Будь ласка, зважте й на моє становище.
+Yes, this is more than enough. Should I make it now?	Так, цього більш ніж досить. Робити зараз?
+Please make it now.	Будь ласка, зробіть зараз.
+Oops, I have to take care of something...	Ой, мені треба дещо владнати...
+Hey.. Hey! Hey! Where you going?	Гей.. Гей! Гей! Куди ви?
+I got it. Oh right! Almost forgot again.	Зрозумів. О, так! Мало знову не забув.
+^FF0000In the process of replication, magic intervention phenomenon causes the hat to lose all of its refinements, cards, and hidden enchantments.^000000	^FF0000Під час копіювання через магічне втручання капелюх втрачає всю заточку, карти й приховані зачарування.^000000
+^FF0000And if you possess multiple hats of the same type, the one you don't want can undergo the replication process, so please check to make sure.^000000	^FF0000А якщо у вас кілька капелюхів одного виду, копіюванню може піддатися не той, тож обов'язково перевірте.^000000
+So any problems with that?	Тож із цим проблем немає?
+Let me go check.	Піду перевірю.
+Start the replication process.	Почати копіювання.
+Yeah, please make sure!	Так, обов'язково перевірте!
+Woohoo- Got it.	Ву-ху- Зрозумів.
+It's finally time for me to use my skills again.	Нарешті час знову застосувати мої вміння.
+Do this thing here, and do that thing there, and then do this thing here again...	Робимо тут оце, а там оте, а тоді тут знову оце...
+Good. This is a satisfying result.	Добре. Результат задовільний.
+I'll do even a better job next time. Please tell others about my work. Have a good day~	Наступного разу зроблю ще краще. Будь ласка, розкажіть іншим про мою роботу. Гарного дня~
+Ladies and Gentlemen! ! !	Пані та панове! ! !
+You've heard rumors but you've never once seen with your own eyes	Ви чули чутки, але жодного разу не бачили на власні очі
+the world's rarest diamond!	найрідкісніший діамант у світі!
+The ^FF82FF'17 Carat Diamond'^000000 is currently on sale for a cheap price!!	^FF82FF«17 Carat Diamond»^000000 зараз продається за низькою ціною!!
+If valuable diamonds interest you then listen up!	Якщо вас цікавлять цінні діаманти, слухайте!
+You can give the diamond as a gift to your lover.	Діамант можна подарувати коханій людині.
+The receiver of the ^FF82FF'17 Carat Diamond'^000000 will cherish it	Той, хто отримає ^FF82FF«17 Carat Diamond»^000000, плекатиме його
+and treasure you in their heart.	й берегтиме вас у серці.
+What? You don't have a lover?	Що? У вас немає коханої людини?
+You can still just hang on to it for yourself.	Можете просто залишити його собі.
+The enchanting aura of the ^FF82FF'17 Carat Diamond'^000000 is likely	Чарівна аура ^FF82FF«17 Carat Diamond»^000000, напевно,
+to bring love into your life.	принесе кохання у ваше життя.
+Known as the captivating diamond of diamonds...	Відомий як найчарівніший серед діамантів...
+It is the ^FF82FF'17 Carat Diamond'^000000!	Це ^FF82FF«17 Carat Diamond»^000000!
+Hehe, the ^FF82FF'17 Carat Diamond'^000000 you see right now	Хе-хе, ^FF82FF«17 Carat Diamond»^000000, який ви зараз бачите,
+is one of the highest quality 17 carat diamonds.	— один із найякісніших діамантів на 17 карат.
+Comparing it to any pea-sized, colorless rock you may have	Порівнювати його з будь-яким безбарвним камінцем завбільшки з горошину,
+dug up from Morocc is unspeakable!	що ви викопали в Morroc, — немислимо!
+Some claim that this is the very same diamond	Дехто стверджує, що це той самий діамант,
+that was seen by Kachua in Comodo!	який бачив Качуа в Comodo!
+How much is it?	Скільки він коштує?
+It's rather inexpensive!	Досить недорого!
+If you're interested, talk to me any time!	Якщо цікаво, звертайтеся будь-коли!
+Of course! The most important thing is price!	Звісно! Найважливіше — ціна!
+As I've said earlier, the ^FF82FF'17 Carat Diamond'^000000 has been	Як я вже казав, ^FF82FF«17 Carat Diamond»^000000
+appraised as a 17 carat diamond.	оцінено як діамант на 17 карат.
+There aren't many like it in the world.	Таких у світі небагато.
+The price is a mere 500 million zeny!	Ціна — лише 500 мільйонів zeny!
+There is also a 1,000,000z service fee.	Також є комісія 1,000,000z.
+Compared to the quality of the diamond	Порівняно з якістю діаманта
+this is a small price to pay.	це невелика ціна.
+^828282It's too expensive.^000000	^828282Надто дорого.^000000
+I'll buy it.	Я куплю.
+To say that a diamond such as the	Сказати, що такий діамант, як
+^FF82FF'17 Carat Diamond'^000000 is too expensive, 	^FF82FF«17 Carat Diamond»^000000, надто дорогий, 
+you leave me speechless.	— у мене просто немає слів.
+OOOH! I knew from the moment I saw you that you were the rightful	О-О-О! Я з першого погляду знав, що ви законний
+owner of this wonderful diamond.	власник цього чудового діаманта.
+I'm glad I wasn't wrong!	Радий, що не помилився!
+I believe this diamond will suit you quite well.	Певен, цей діамант вам дуже личитиме.
+All I need from you is to complete this contract.	Мені потрібно лише, щоб ви уклали цей договір.
+^B9062FI will sign the contract.^000000	^B9062FЯ підпишу договір.^000000
+^828282Nevermind, I changed my mind.^000000	^828282Ні, я передумав.^000000
+I see, that's too bad..	Зрозуміло, шкода..
+Alright then, please sign here.	Гаразд, будь ласка, підпишіть тут.
+Okay, good.	Гаразд, добре.
+All that is left now is payment.	Лишилася тільки оплата.
+Calculating the price and service fee..	Обчислюю ціну й комісію..
+501,000,000 zeny.	501,000,000 zeny.
+Amount has been confirmed.	Суму підтверджено.
+You may exchange the diamond back for zeny at any time.	Ви можете будь-коли обміняти діамант назад на zeny.
+However, there will be a 1,000,000z service fee.	Однак буде комісія 1,000,000z.
+I'm sorry, but you don't have sufficient funds.	Вибачте, але у вас бракує коштів.
+Including the service fee, a total of 501,000,000z is required.	Разом із комісією потрібно 501,000,000z.
+Please check your zeny balance and try again.	Будь ласка, перевірте баланс zeny й спробуйте ще раз.
+Is this really your signature?	Це справді ваш підпис?
+Will sign again to confirm?	Підпишете ще раз для підтвердження?
+AAH. You would like to exchange your ^FF82FF'17 Carat Diamond'^000000 for zeny?	А-А. Хочете обміняти свій ^FF82FF«17 Carat Diamond»^000000 на zeny?
+Then, what is it you desire?..	Тоді чого ж ви бажаєте?..
+I see. After I receive your signature, 	Зрозуміло. Після того як я отримаю ваш підпис,
+You must offer your ^FF82FF'17 Carat Diamond'^000000.	ви маєте віддати свій ^FF82FF«17 Carat Diamond»^000000.
+Also don't forget there is a 1,000,000z service fee!	І не забувайте про комісію 1,000,000z!
+The trade cannot be completed without your signature.	Без вашого підпису угоду не завершити.
+Your signature has been received.	Ваш підпис отримано.
+I will now take your ^FF82FF'17 Carat Diamond'^000000..	Тепер я заберу ваш ^FF82FF«17 Carat Diamond»^000000..
+You will receive ^0000FF499,000,000z^000000 afterwards.	Після цього ви отримаєте ^0000FF499,000,000z^000000.
+Whenever you need a ^FF82FF'17 Carat Diamond'^000000,	Коли знадобиться ^FF82FF«17 Carat Diamond»^000000,
+come back anytime with 500 million zeny.	приходьте будь-коли з 500 мільйонами zeny.
+[Temple Item Manager]	[Хранитель предметів храму]
+I'll do a good job. Leave it to me.	Я зроблю все як слід. Довіртеся мені.
+What is a Goddess' power?	Що таке сила Богині?
+Well then, please.	Що ж, будь ласка.
+What is the power of a Goddess? Did you just ask about the power of the Goddess?	Що таке сила Богині? Ви щойно спитали про силу Богині?
+Yes. I asked.	Так. Спитав.
+I'd like to talk to you, please listen.	Я хочу з вами поговорити, будь ласка, вислухайте.
+Power of the Goddess!!! I love the Goddess! Goddess, you're awesome!!!	Сила Богині!!! Я люблю Богиню! Богине, ти неймовірна!!!
+There's a story that needs to be told first.	Спершу треба розповісти одну історію.
+I've always been a fan of the ^0000cdGoddess^000000. As I entered the temple and started my life as a devoted follower, my life began to blossom.	Я завжди була шанувальницею ^0000cdБогині^000000. Коли я вступила до храму й почала життя відданої послідовниці, моє життя розквітло.
+One day before I went to sleep, I had a ^0000cddream^000000 while I way praying to the Goddess.	Одного дня перед сном, молячись Богині, я побачила ^0000cdсон^000000.
+I heard the ^0000cdvoice^000000 of Goddess Freya in the full light.	Я почула ^0000cdголос^000000 богині Freya в сяйві світла.
+But unfortunately, as soon as I woke up, I forgot all about my dream. That's how dreams are.	Але, на жаль, щойно я прокинулася, сон геть забувся. Такі вже сни.
+I cried endlessly because I felt sorry for that fact. But if the Goddess lets me hear her voice through a dream, wouldn't we too, be able to reach the Goddess through dreaming?	Я безупинно плакала, бо мені було так шкода. Але якщо Богиня дає мені почути свій голос уві сні, хіба й ми не змогли б досягти Богині через сни?
+I started to study dreams with all my passion. I thought this was the will of the Goddess, who's trying to convey to me through them.	Я почала з усією пристрастю вивчати сни. Я думала, що це воля Богині, яка намагається щось мені через них передати.
+While I was working hard on my research, I made the ^0000cdPassage of Dreams^000000 at the request of our aunt, High Priestess Niren, who's right next to me. It's the result of what I dedicated my life to.	Поки я старанно працювала над дослідженнями, я створила ^0000cdПрохід снів^000000 на прохання нашої тітки, верховної жриці Нірен, що стоїть поруч зі мною. Це результат справи всього мого життя.
+I can't reach the Goddess yet... But there aren't many people who encounter the Goddess in their dreams... Like me...	Я ще не можу досягти Богині... Але небагато людей зустрічають Богиню уві сні... Як я...
+Anyway, when I first heard the request from our aunt, High Priestess Niren, I was surprised.	Хай там як, коли я вперше почула прохання нашої тітки, верховної жриці Нірен, я здивувалася.
+Would you dare to enter the Pope's dream...? The High Priestess Niren convinced me to enter her dream, but there was nothing that I could do to help her.	Наважитися ввійти в сон папеси...? Верховна жриця Нірен переконала мене ввійти в її сон, але я нічим не могла їй допомогти.
+And the persuasion was surprisingly convincing.	А переконувала вона напрочуд переконливо.
+So what's the Power of the Goddess?	То що таке сила Богині?
+When I first entered the Pope's dream, I was amazed.	Коли я вперше ввійшла в сон папеси, я була вражена.
+Of my ^0000cdgenius^000000.	Своєю ^0000cdгеніальністю^000000.
+Can anyone else in the world create a device that allows them to enter other people's dreams and experience them vividly? Kya- After all, Goddess' beloved lamb.	Чи може хтось іще у світі створити пристрій, що дає змогу входити в чужі сни й яскраво їх переживати? Кья- Зрештою, улюблене ягнятко Богині.
+As I was walking through the Pope's dream, I accidentally found a ^0000cdPriest's Necklace^000000 from the priest and a special energetic ^0000cdFragment^000000 from the faceless shrine there.	Ідучи сном папеси, я випадково знайшла ^0000cdPriest's Necklace^000000 у жерця й особливий енергетичний ^0000cdуламок^000000 у безликому святилищі там.
+And I went around trying to find out as much as I could in my dreams, but when the Pope found me, she rejected me fiercely in fear.	І я ходила, намагаючись дізнатися якомога більше в снах, але коли папеса мене знайшла, вона зі страху рішуче мене відштовхнула.
+I'm not the Pope's closest confidant, so I must have been just a stranger to her.	Я не найближча довірена особа папеси, тож для неї я, мабуть, була просто чужою.
+So I was thrown out of the Pope's dream.	Тож мене викинуло зі сну папеси.
+By the way. When I woke up from my dream, I had the Priest's Necklace from the shrine and the strange fragment still in my hands. What do you think?	До речі. Коли я прокинулася, Priest's Necklace зі святилища й дивний уламок досі були в моїх руках. Що скажете?
+Amazing.	Дивовижно.
+Oh Goddess, please pity the blunt sensibility of an adventurer who can express these tremendous results in a word that is just amazing-	О Богине, змилуйся над притупленим чуттям шукача пригод, що може описати ці неймовірні результати лише словом «дивовижно»-
+I was able to bring out the things I got from other people's dreams. This is a big deal! Let's get down to business because you don't seem to empathize.	Я змогла винести речі, здобуті в чужих снах. Це велика справа! Перейдімо до суті, бо ви, схоже, не співчуваєте.
+I began to study the necklace and the strange fragment of the shrine. The strange fragment was named the ^0000cdDream Fragment^000000, meaning the fragment obtained in a dream. Kyah- Name Sense!	Я почала вивчати намисто й дивний уламок святилища. Дивний уламок отримав назву ^0000cdDream Fragment^000000, тобто уламок, здобутий уві сні. Кья- Чуття назв!
+They seemed normal when being separated, however I felt a subtle energy when I stacked them on top of each other.	Окремо вони здавалися звичайними, але коли я поклала їх одне на одне, відчула тонку енергію.
+From then on, I entered the Pope's dream and began to study by collecting them one by one, without being noticed by the Pope.	Відтоді я входила в сон папеси й почала досліджувати, збираючи їх один за одним непомітно для папеси.
+I discovered that by collecting about ^0000cd100 Dream Fragments^000000, compressing them with force, and putting them into the ^0000cdPriest's Necklace^000000, I can grant it ^0000cdspecial powers^000000.	Я з'ясувала, що, зібравши близько ^0000cd100 Dream Fragment^000000, стиснувши їх силою й вклавши в ^0000cdPriest's Necklace^000000, можна надати йому ^0000cdособливої сили^000000.
+And by continuously researching and researching, I've succeeded in separating that power into three degrees.	А безупинно досліджуючи далі й далі, я зуміла розділити цю силу на три ступені.
+This power can help the wearer's ^0000cdphysical^000000, ^0000cdmagical^000000, or ^0000cdranged^000000 attacks. Without any side effects!	Ця сила посилює ^0000cdфізичні^000000, ^0000cdмагічні^000000 чи ^0000cdдальні^000000 атаки власника. Без жодних побічних ефектів!
+I gave these powers the names of ^0000cdGoddess of Justice, Goddess of Mercy, Goddess of Insight^000000, respectively. Isn't that plausible?	Я дала цим силам назви ^0000cdБогиня справедливості, Богиня милосердя, Богиня прозріння^000000 відповідно. Правда ж, переконливо?
+But what's even more surprising is that if you put a larger amount of ^0000cdDream Fragments^000000, that's about ^0000cd1000pcs^000000 or so, you can enchant an even more ^0000cdpowerful power^000000.	Але ще дивовижніше те, що якщо вкласти більше ^0000cdDream Fragment^000000, десь ^0000cd1000 шт.^000000, можна вселити ще ^0000cdпотужнішу силу^000000.
+Any more than that, the Priest's Necklace couldn't hold up to, so all the items I've gathered were destroyed. I'm still working on it, so I'm sure I'll succeed someday.	Більше Priest's Necklace не витримував, тож усі зібрані предмети знищилися. Я досі над цим працюю, тож певна, що колись досягну успіху.
+So, give me a three-line summary.	Тож коротко, у трьох рядках.
+Oh my, what should I do with this person? Still, I'm a kind Lamb of the Goddess, so I'll tell you briefly.	Ой лишенько, що мені робити з цією людиною? Та все ж я добре ягнятко Богині, тож розповім коротко.
+If you bring me ^0000cd1 Priest's Necklace and 100 Dream Fragments^000000 obtained in a dream, your ^0000cdPriest's Necklace will be enchanted with the Power of the Goddess^000000.	Якщо принесете мені ^0000cd1 Priest's Necklace і 100 Dream Fragment^000000, здобутих уві сні, ваш ^0000cdPriest's Necklace буде зачаровано силою Богині^000000.
+And if you bring an enchanted ^0000ffPriest's Necklace with Goddess Power^000000 and ^0000ff1000 pieces of Dream Fragments^000000, you'll get even more power.	А якщо принесете зачарований ^0000ffPriest's Necklace із силою Богині^000000 і ^0000ff1000 Dream Fragment^000000, отримаєте ще більшу силу.
+Would you like to hear it one more time?	Хочете почути ще раз?
+Oh no, that's enough. That's all right.	О ні, досить. Усе гаразд.
+Oh, that's a shame. I was going to go into more detail this time.	О, шкода. Я цього разу хотіла розповісти докладніше.
+Great decision! Do you want it on your ^0000cdleft^000000? Or the ^0000cdright^000000 side? I'm confident either way!...	Чудове рішення! Хочете на ^0000cdлівий^000000? Чи на ^0000cdправий^000000 бік? Я впевнена в будь-якому разі!...
+Oh, why!!! I'm being nice to you!!!	Ох, чому!!! Я ж до вас добра!!!
+What special abilities would you like to enchant your necklace with?	Якими особливими здібностями зачарувати ваше намисто?
+Please select the class	Будь ласка, виберіть клас
+Are you really sure to proceed with this enchantment process?	Ви справді певні, що хочете продовжити зачарування?
+No, I need time to consider.	Ні, мені треба подумати.
+Yes, please proceed.	Так, будь ласка, продовжуйте.
+The necklace has been enchanted according to your specifications.	Намисто зачаровано відповідно до ваших побажань.
+Nothing? Did you forget what to say?	Нічого? Забули, що хотіли сказати?
+If you're not busy right now, would you like to eat with me?	Якщо зараз не зайняті, може, поїсте зі мною?
+Why don't you take the time with me to talk about dreams, science, and the goddess?	Чому б вам не побути зі мною й поговорити про сни, науку й богиню?
+Well, I'm busy so...	Ну, я зайнятий, тож...
+Even if you have nothing to say, just listen to me!!!	Навіть якщо вам нічого сказати, просто послухайте мене!!!
+[Great Merchant]	[Великий торговець]
+Adventurer, do you have ^0000cdIllusion Stones^000000? If you have a ^0000cdweapon, a piece armor^000000, or ^0000cdan accessory at Refining Level 9 or higher^000000, 	Шукачу пригод, у вас є ^0000cdIllusion Stone^000000? Якщо у вас є ^0000cdзброя, броня^000000 чи ^0000cdаксесуар із заточкою 9 або вище^000000, 
+then I can exchange it for something better at the cost of some Illusion Stones and other materials.	то я можу обміняти його на щось краще за кілька Illusion Stone й інші матеріали.
+So, what do you want?	То що бажаєте?
+Exchange illusion equipment	Обміняти ілюзорне спорядження
+What are Illusion Stones?	Що таке Illusion Stone?
+Can I strengthen the exchanged item?	Чи можна посилити обміняний предмет?
+Use it well and come see me later if you find more Illusion Stones! *Chuckle*	Користуйтеся на здоров'я й приходьте пізніше, якщо знайдете ще Illusion Stone! *Посміюється*
+What are ^0000cdIllusion Stones^000000, you ask? Well... I don't think anyone knows exactly what they are.	Питаєте, що таке ^0000cdIllusion Stone^000000? Що ж... Не думаю, що хтось точно знає, що це.
+I only know they're rare and can only be found in some special places, and I'm here to collect them for my clients.	Я знаю лише, що вони рідкісні й трапляються тільки в деяких особливих місцях, а я тут, щоб збирати їх для клієнтів.
+My clients want to figure out what these stones are. They're paying me a lot of money,	Мої клієнти хочуть з'ясувати, що це за камені. Вони платять мені багато грошей,
+so I could offer adventurers like you ^0000cdexpensive equipment in exchange for the stones^000000, and still fetch a profit.	тож я можу запропонувати шукачам пригод, як ви, ^0000cdдороге спорядження в обмін на камені^000000 і все одно мати зиск.
+Bring ^0000cda piece of refined equipment, Illusion Stones^000000, and various materials that are only found in this place. I'll ^0000cdupgrade the equipment, weapon, armor, or accessory?^000000for you.	Принесіть ^0000cdзаточене спорядження, Illusion Stone^000000 і різні матеріали, що трапляються лише тут. Я ^0000cdпокращу для вас спорядження: зброю, броню чи аксесуар^000000.
+This benefits both of us. Let me know if you're interested in my proposition.	Це вигідно нам обом. Скажіть, якщо вас цікавить моя пропозиція.
+So, you want to reinforce the equipment you get. You're thorough. I like that!	Тож хочете посилити отримане спорядження. Ви ретельні. Мені це подобається!
+A while ago, an adventurer who passed through this place told me that a chemist in Prontera refines the Illusion equipment in exchange for Illusion Stones.	Нещодавно шукач пригод, що проходив тут, розповів мені, що хімік у Prontera заточує ілюзорне спорядження в обмін на Illusion Stone.
+It seems Illusion Stones are a popular topic everywhere. Everyone wants to know about what they are.	Схоже, Illusion Stone — популярна тема всюди. Усі хочуть знати, що це.
+If you want to refine your equipment, then go to the <NAVI>Illusion Enchanter<INFO>prontera,90,115,000,0,</INFO></NAVI> near the Town Office.	Якщо хочете заточити спорядження, йдіть до <NAVI>Illusion Enchanter<INFO>prontera,90,115,000,0,</INFO></NAVI> біля ратуші.
+Did you find anything you liked? If you need anything, please let me know at any time.	Знайшли щось до вподоби? Якщо щось потрібно, кажіть будь-коли.
+[Illusion Stone Researcher]	[Дослідник Illusion Stone]
+Ah, Illusion Stones are truly mysterious...	Ах, Illusion Stone справді таємничі...
+Upgrade equipments	Покращити спорядження
+I'm here to find some Illusion Stones that I need for my research.	Я тут, щоб знайти Illusion Stone, потрібні для моїх досліджень.
+This cave is very mysterious, but I'm not strong enough to explore it by myself.	Ця печера дуже таємнича, але я недостатньо сильний, щоб досліджувати її сам.
+If you go in there, could you procure some things for me?	Якщо підете туди, чи не могли б ви дещо для мене дістати?
+In exchange, I'll improve your equipment.	Натомість я покращу ваше спорядження.
+Make sure ^4d4dffyour equipment is refined to at least +9^000000 before bringing it to me.	Переконайтеся, що ^4d4dffваше спорядження заточене щонайменше на +9^000000, перш ніж приносити.
+Make sure you're ^4d4dffequipped with the item that you want to improve^000000.	Переконайтеся, що ^4d4dffпредмет, який хочете покращити, на вас надітий^000000.
+As you may have guessed, your equipment will transform into something new after this.	Як ви, мабуть, здогадалися, після цього ваше спорядження перетвориться на щось нове.
+In other words, ^4d4dffit'll lose its current Refining and Upgrade levels.^000000	Інакше кажучи, ^4d4dffвоно втратить поточні рівні заточки й покращення.^000000
+And I need ^4d4dffIllusion Stones and some other materials^000000 to upgrade your equipment.	А для покращення спорядження мені потрібні ^4d4dffIllusion Stone й інші матеріали^000000.
+Pick an item you want. I'll tell you what I need.	Виберіть предмет, який хочете. Я скажу, що потрібно.
+It's just hard to get..	Просто важко дістати..
+I'm overweight. I'd better lighten my bag first.	Я перевантажений. Краще спершу полегшу сумку.
+[Illusion Enchanter]	[Чарівник ілюзій]
+Oh, do you have Illusion equipment?	О, у вас є ілюзорне спорядження?
+No. I don't even know what Illusion equipment is.	Ні. Я навіть не знаю, що таке ілюзорне спорядження.
+Oops, I'm sorry. I should've introduced myself first.	Ой, вибачте. Треба було спершу представитися.
+I'm a chemist specializing in the study of Illusion Stones, which have been circulating among adventurers.	Я хімік, що спеціалізується на вивченні Illusion Stone, які ходять серед шукачів пригод.
+Illusion Stones?	Illusion Stone?
+You don't know, don't you? They're the hottest trend these days.	Не знаєте, так? Це найгарячіша мода нині.
+I don't care about trends.	Мені байдуже до моди.
+You must have heard about the strange places that have sprung up here and there lately. Illusion Stones are only found in those places,	Ви, мабуть, чули про дивні місця, що останнім часом з'явилися то тут, то там. Illusion Stone трапляються лише в тих місцях,
+and their atomic structure is unlike any mineral I've seen. *Blah Blah* ...Their chemical chains... *Blah Blah*	і їхня атомна структура не схожа на жоден мінерал, який я бачив. *Бла-бла* ...Їхні хімічні ланцюги... *Бла-бла*
+(Uh-oh, he's zoning out!)	(Ой-ой, він поринув у свої думки!)
+Anyway, I can enchant equipment that is exchanged for or purchased with Illusion Stones. I call them the Illusion equipment.	Хай там як, я можу зачаровувати спорядження, обміняне чи куплене за Illusion Stone. Я називаю його ілюзорним спорядженням.
+(He has no sense when it comes to names.)	(У нього зовсім немає чуття на назви.)
+This equipment at least responds positively to Illusion Stones, or it has the potential to be enchanted successfully.	Це спорядження принаймні позитивно реагує на Illusion Stone, тобто має потенціал для успішного зачарування.
+Explore the worlds of illusions, collect Illusion Stones, and exchange them for equipment. I can enchant the equipment for you.	Досліджуйте світи ілюзій, збирайте Illusion Stone й обмінюйте їх на спорядження. Я можу зачарувати для вас спорядження.
+This benefits both of us. I need Illusion Stones for my studies, and you need powerful equipment for your adventures.	Це вигідно нам обом. Мені потрібні Illusion Stone для досліджень, а вам — потужне спорядження для пригод.
+That said, my service is not for free. It requires a few Illusion Stones and Zeny.	Утім, моя послуга не безкоштовна. Потрібно кілька Illusion Stone і Zeny.
+If you're interested, how'd you like to get a membership for my service? You can get discounts that way!	Якщо цікаво, як щодо членства в моїй послузі? Так можна отримати знижки!
+Not interested.	Не цікаво.
+Okay, but let me know if you change your mind.	Гаразд, але скажіть, якщо передумаєте.
+Alright, then I'll add you to my member list. I hope you'll have some Illusion equipment next time I see you.	Гаразд, тоді додам вас до списку членів. Сподіваюся, наступного разу у вас буде ілюзорне спорядження.
+I can enchant Illusion equipment.	Я можу зачаровувати ілюзорне спорядження.
+How much do you charge?	Скільки ви берете?
+Add stats to Illusion equipment.	Додати характеристики ілюзорному спорядженню.
+Reset enchanted Illusion equipment.	Скинути зачарування ілюзорного спорядження.
+First, let me tell you that I can only enchant certain types of Illusion equipment.	Спершу скажу, що можу зачаровувати лише певні види ілюзорного спорядження.
+Up to 2 sockets can be enchanted, and enchanting each socket requires 5 Illusion Stones. You can reset enchanted Illusion equipment at any time.	Можна зачарувати до 2 слотів, для кожного слота потрібно 5 Illusion Stone. Скинути зачарування можна будь-коли.
+Enchanting never fails, but resetting sometimes failes. Even modern science can't change that.	Зачарування ніколи не провалюється, але скидання інколи не вдається. Навіть сучасна наука цього не змінить.
+Resetting requires a different amount of Zeny depending on the success chance you choose. Select the menu if you'd like to see the available payment options.	Скидання коштує різну суму Zeny залежно від вибраного шансу успіху. Виберіть пункт меню, щоб побачити варіанти оплати.
+Right-handed Weapon	Зброя в правій руці
+Right Accessory	Правий аксесуар
+Left accessory	Лівий аксесуар
+Helm (Upper)	Шолом (верх)
+Left-handed Weapon/Shield	Зброя в лівій руці/щит
+You must be equipped with an item in the selected location to have it enchanted.	Щоб зачарувати, у вибраному місці має бути надітий предмет.
+This equipment is not from a world of fantastic illusions. I'm offended that you even showed it to me.	Це спорядження не зі світу фантастичних ілюзій. Мене ображає, що ви взагалі мені його показали.
+^ff0000Random options are checked for that equipment. The equipment cannot be enchanted.^000000	^ff0000На цьому спорядженні є випадкові опції. Його не можна зачарувати.^000000
+This is the best of all Illusion equipment. There's no technology available in this day and age that can enchant it. Even the most skilled enchanter can't do that.	Це найкраще з усього ілюзорного спорядження. Нинішні технології не можуть його зачарувати. Навіть найвправніший зачаровувач цього не зробить.
+Well, not unless he's willing to risk his mental and physical health.	Хіба що він готовий ризикнути своїм психічним і фізичним здоров'ям.
+But who knows? Maybe someday you'll meet someone who is talented enough to handle this precious equipment.	Але хто знає? Може, колись ви зустрінете когось достатньо талановитого, щоб упоратися з цим цінним спорядженням.
+This equipment is already enchanted to the maximum limit.	Це спорядження вже зачароване до межі.
+What kind of effect would you like to add?	Який ефект бажаєте додати?
+Melee	Ближній бій
+Ranged	Дальній бій
+Magic	Магія
+No problem. Come back if you change your mind.	Без проблем. Приходьте, якщо передумаєте.
+It's done. Please check.	Готово. Будь ласка, перевірте.
+Only fully enchanted items can be reset. Please enchant it twice, and if you still want to reset it, then bring it to me.	Скинути можна лише повністю зачаровані предмети. Будь ласка, зачаруйте його двічі, і якщо все ще захочете скинути, принесіть мені.
+Your resetting chance varies, depending on the amount of Zeny you pay. What would you like to do?	Шанс скидання залежить від суми Zeny, яку ви заплатите. Що бажаєте зробити?
+100,000 Zeny (50%)	100,000 Zeny (50%)
+200,000 Zeny (60%)	200,000 Zeny (60%)
+300,000 Zeny (70%)	300,000 Zeny (70%)
+400,000 Zeny (80%)	400,000 Zeny (80%)
+500,000 Zeny (90%)	500,000 Zeny (90%)
+You don't have enough money.	У вас бракує грошей.
+Ah, that was unfortunate. Well, you can't always be lucky.	Ах, не пощастило. Що ж, не завжди щастить.
+[Equipment Researcher]	[Дослідник спорядження]
+If you have the materials I need for my research, wouldn't you hand them over?	Якщо у вас є матеріали для моїх досліджень, може, віддасте їх?
+If you give me some equipment and some materials, I'll exchange them for my reinforced equipment.	Якщо дасте мені спорядження й матеріали, я обміняю їх на своє посилене спорядження.
+Exchange equipment	Обміняти спорядження
+I think I met a girl...	Здається, я зустрів дівчину...
+Anyway, after that, I couldn't find a way to go back.	Хай там як, після того я не міг знайти шлях назад.
+What are the equipment I can exchange? Wait a minute. I'll let you know.	Яке спорядження можна обміняти? Хвилинку. Зараз скажу.
+As a material, you can bring ^0000CDexisting equipment that have been refined to +9 or higher.^000000	Як матеріал можна принести ^0000CDнаявне спорядження із заточкою +9 або вище.^000000
+Of course, we're giving you new equipment, so don't forget that all the existing ^0000CDsmelting and enchantments^000000 will disappear.	Звісно, ми даємо нове спорядження, тож не забувайте, що вся наявна ^0000CDзаточка й зачарування^000000 зникнуть.
+So, what kind of weapon do you want?	То яку зброю бажаєте?
+[Artisan Tene]	[Майстер Тене]
+Hello? I'm Artisan Tene, the most respectful blacksmith of them all.	Привіт? Я майстер Тене, найшанованіший коваль з усіх.
+Which blacksmith?	Який коваль?
+I want to add option.	Хочу додати опцію.
+I want to remove option.	Хочу прибрати опцію.
+Oh! Sorry, I didn't introduce myself.	О! Вибачте, я не представився.
+I can add or remove options from some weapons and armor at a small price.	Я можу додавати чи прибирати опції на деякій зброї й броні за невелику плату.
+Oh! Do you want to know the list of weapons and armor I work on?	О! Хочете знати список зброї й броні, з якими я працюю?
+Take a look at the weapon list.	Подивитися список зброї.
+Take a look at the armor list.	Подивитися список броні.
+Are you interested in the weapon list?	Вас цікавить список зброї?
+The weapons I work on are 	Зброя, з якою я працюю: 
+^ff0000Raksasa Dagger [1]^000000	^ff0000Raksasa Dagger [1]^000000
+^ff0000Mikatsuki[1]^000000	^ff0000Mikatsuki[1]^000000
+^ff0000Huuma Swirling Petal [2]^000000	^ff0000Huuma Swirling Petal [2]^000000
+^ff0000Huuma Fluttering Snow^000000	^ff0000Huuma Fluttering Snow^000000
+^ff0000Huuma Thunderstorm^000000	^ff0000Huuma Thunderstorm^000000
+Are you interested in the armor list?	Вас цікавить список броні?
+The armor I work on is	Броня, з якою я працюю:
+^ff0000Wolf Armguard [1]^000000	^ff0000Wolf Armguard [1]^000000
+^ff0000Crescent Armguard [1]^000000	^ff0000Crescent Armguard [1]^000000
+^ff0000Ninja Scale Armor [1]^000000	^ff0000Ninja Scale Armor [1]^000000
+^ff0000Tenebris Latitantes [1]^000000	^ff0000Tenebris Latitantes [1]^000000
+^ff0000Special Ninja Suit [1]^000000	^ff0000Special Ninja Suit [1]^000000
+This is it. I'm still in practice to learn and handle more battlegear.	Ось і все. Я ще вчуся працювати з більшою кількістю бойового спорядження.
+If you'd like, I can add options to your 4th and 3rd Slots at a small cost.	Якщо бажаєте, я можу додати опції у ваші 4-й і 3-й слоти за невелику плату.
+Oh! You need to add an option.	О! Вам треба додати опцію.
+I use the method of adding options to your 4th and 3rd slots of battlegear equipped.	Я додаю опції в 4-й і 3-й слоти надітого бойового спорядження.
+Since I use a stable and unique way of adding options, there are no risks of ^ff0000'Reset Refine'^000000 or ^ff0000'Losing Cards'^000000 equipped.	Оскільки я використовую стабільний і унікальний спосіб додавання опцій, немає ризику ^ff0000«скидання заточки»^000000 чи ^ff0000«втрати карт»^000000.
+But since the costs of materials are high, I only ask for a ^5565AA small cost^000000 for my services with the exception of the material expenses.	Але оскільки матеріали дорогі, я прошу лише ^5565AA невелику плату^000000 за свої послуги, крім витрат на матеріали.
+Ha ha. I must have talked too much. Which class of equipment do you want to add an option to?	Ха-ха. Я, мабуть, забалакався. До якого класу спорядження бажаєте додати опцію?
+Weapon...	Зброя...
+Armor...	Броня...
+So you want to add an option to your weapon. That will be ^ff0000100,000 Zeny for a 1 time service.^000000	Тож хочете додати опцію до зброї. Це буде ^ff0000100,000 Zeny за 1 послугу.^000000
+^FF0000Ah! I can add an additional option if you equip a one-handed weapon on your right hand because it is easier for me to work on.^000000	^FF0000А! Я можу додати ще одну опцію, якщо одноручна зброя в правій руці, бо так мені легше працювати.^000000
+Which weapon do you want to add an option to?	До якої зброї бажаєте додати опцію?
+Later...	Пізніше...
+Raksasa Dagger [1]	Raksasa Dagger [1]
+Mikatsuki [1]	Mikatsuki [1]
+Huuma Swirling Petal [2]	Huuma Swirling Petal [2]
+Huuma Fluttering Snow	Huuma Fluttering Snow
+Huuma Thunderstorm	Huuma Thunderstorm
+Changed your mind? Very well. Hope to see you later.	Передумали? Гаразд. Сподіваюся, ще побачимося.
+So you want to add an option to your armor. That will be ^ff0000100,000 Zeny for a 1 time service.^000000	Тож хочете додати опцію до броні. Це буде ^ff0000100,000 Zeny за 1 послугу.^000000
+Which armor do you want to add an option to?	До якої броні бажаєте додати опцію?
+Wolf Armguard [1]	Wolf Armguard [1]
+Crescent Armguard [1]	Crescent Armguard [1]
+Ninja Scale Armor [1]	Ninja Scale Armor [1]
+Tenebris Latitantes [1]	Tenebris Latitantes [1]
+Special Ninja Suit [1]	Special Ninja Suit [1]
+You want to remove an option from your item. You didn't like the option?	Хочете прибрати опцію з предмета. Опція не сподобалася?
+Sorry but I'm not experienced enough. You've paid me for nothing.	Вибачте, мені бракує досвіду. Ви заплатили мені даремно.
+^ff0000Removing an option will be 100,000 Zeny.^000000 Which option from the list of items do you want to remove?	^ff0000Прибрати опцію коштує 100,000 Zeny.^000000 Яку опцію зі списку предметів бажаєте прибрати?
+Removing options is expensive, isn't it? Sorry. I will work harder in developing my skills and bring down costs as well.	Прибирати опції дорого, правда? Вибачте. Я старанніше розвиватиму вміння й знижуватиму ціни.
+The cost is the same but I do provide a service to remove only the option on the 3rd slot and leave the 4th slot as is. Are you interested?	Ціна та сама, але я пропоную послугу, що прибирає лише опцію з 3-го слота, а 4-й лишає як є. Цікаво?
+Reset only the 3rd Slot.	Скинути лише 3-й слот.
+Reset all.	Скинути все.
+Very well. I will reset only your 3rd slot.	Гаразд. Скину лише ваш 3-й слот.
+Very well. I will reset all slots.	Гаразд. Скину всі слоти.
+I'm sorry, but you don't have enough Zeny!	Вибачте, але у вас бракує Zeny!
+Our charge is very low, so please bear with me.	Наша плата дуже низька, тож поставтеся з розумінням.
+I don't think this is the equipment you requested.	Здається, це не те спорядження, яке ви просили.
+I cannot work on equipment other than those from my list.	Я не можу працювати зі спорядженням не з мого списку.
+The third slot is is not enchanted. Please check again.	Третій слот не зачарований. Будь ласка, перевірте ще раз.
+This equipment is is not enchanted. Please check again.	Це спорядження не зачароване. Будь ласка, перевірте ще раз.
+Initialization complete.	Скидання завершено.
+This equipment cannot be further enchanted.	Це спорядження більше не можна зачарувати.
+If you are not satisfied with the enchantments, I suggest that you initialize.	Якщо зачарування вас не влаштовують, раджу скинути.
+The fourth slot has already been enchanted. Shall I enchant the third slot as well?	Четвертий слот уже зачаровано. Зачарувати й третій?
+Do it later	Зробити пізніше
+Do it now	Зробити зараз
+Very well. Hope to see you later.	Гаразд. Сподіваюся, ще побачимося.
+Starting to enchant the third slot.	Починаю зачаровувати третій слот.
+This equipment is not currently enchanted. Shall I enchant the fourth slot?	Це спорядження зараз не зачароване. Зачарувати четвертий слот?
+Starting to enchant the fourth slot.	Починаю зачаровувати четвертий слот.
+An unknown error has occurred. Please contact customer service. *^_^*	Сталася невідома помилка. Будь ласка, зверніться до служби підтримки. *^_^*
+The equipment has been enchanted.	Спорядження зачаровано.
+[Mayomayo]	[Майомайо]
+Wow welcome. It is new Mayomayo refinement store~ I enchant some luxury weapons including level 4 weapons.	Ого, ласкаво просимо. Це нова майстерня заточки Майомайо~ Я зачаровую розкішну зброю, зокрема зброю 4 рівня.
+Any store policy changes?	Правила майстерні змінилися?
+Enchant High Ranked Weapon	Зачарувати зброю високого рангу
+Initialize Enchant (Need Silvervine Fruit)	Скинути зачарування (потрібен Silvervine Fruit)
+When I enchant weapons, the slotted cards or refined level are dissipated sometimes. I hated it. However, one day I found how to do it without any extinction.	Коли я зачаровую зброю, вставлені карти чи заточка інколи зникають. Я цього не терпів. Однак якось я знайшов, як робити це без жодних втрат.
+Have you ever seen a building of person of reinforcement capacity association?	Ви колись бачили будівлю асоціації майстрів посилення?
+I've seen it before.	Бачив.
+I haven't seen it before.	Не бачив.
+That builiding is located to the southeast of where I am. Why don't you go on a field trip there?	Та будівля на південний схід від мене. Чому б вам не сходити туди на екскурсію?
+If you go to the place, there is someone who enchants the Archangel Wing. At that time that was amazing, because that was impossible ability by my own skill.	Там є людина, що зачаровує Archangel Wing. Тоді це було дивовижно, бо моїми вміннями таке було неможливо.
+Every night I became his butler and did odd jobs. That is how I learned to enchant.	Щоночі я ставав його дворецьким і виконував дрібну роботу. Так я й навчився зачаровувати.
+Several rules are changed. Well, you better have experience.	Кілька правил змінилося. Що ж, краще спробуйте самі.
+This is not a suitable equipment for the enchant. Don't forget we only take care of high class weapons, including level 4 weapons~	Це спорядження не підходить для зачарування. Не забувайте, ми працюємо лише з висококласною зброєю, зокрема зброєю 4 рівня~
+This equipment can not be initialized. Don't forget we only handle some luxury weapons, including level 4 weapons~	Це спорядження не можна скинути. Не забувайте, ми працюємо лише з деякою розкішною зброєю, зокрема зброєю 4 рівня~
+Come back again if you change your mind.	Приходьте знову, якщо передумаєте.
+You don't have enough coins. Do you want to check again?	У вас бракує монет. Хочете перевірити ще раз?
+Stop	Зупинити
+Short Range Type	Тип ближнього бою
+Long Range Type	Тип дальнього бою
+Caster Type	Тип заклинателя
+Ok. If you change your mind, let me know.	Гаразд. Якщо передумаєте, скажіть.
+This equipment is at the end of enchant. Please initialize the enchant and you will be able to enchant it again, or bring another weapon.	Це спорядження на межі зачарування. Будь ласка, скиньте зачарування, і тоді його можна буде зачарувати знову, або принесіть іншу зброю.
+Please, continue.	Будь ласка, продовжуйте.
+Ok. If you change your mind, come back again.	Гаразд. Якщо передумаєте, приходьте знову.
+There is something wrong. Please try again.	Щось не так. Будь ласка, спробуйте ще раз.
+This equipment is at the end of enchant. I provide enchant for two times maximum.	Це спорядження на межі зачарування. Я зачаровую щонайбільше двічі.
+Surely I don't enchant at card socket, therefore weapons that have 3 slots can be enchanted only 1 time. Don't forget this~	Звісно, слот для карт я не зачаровую, тож зброю з 3 слотами можна зачарувати лише 1 раз. Не забувайте~
+Oh my god!	О боже!
+This equipment is destroyed because it could not endure powerful ability. I'm so sorry.	Це спорядження знищено, бо воно не витримало потужної сили. Мені дуже прикро.
+I will only initialize the enchant effect without touching previous refined level and cards.	Я скину лише ефект зачарування, не чіпаючи заточку й карти.
+If you change your mind, come back anytime.	Якщо передумаєте, приходьте будь-коли.
+I'm sorry. You don't have Silvervine Fruit. Please check your inventory again?	Вибачте. У вас немає Silvervine Fruit. Перевірте інвентар ще раз?
+Did you take off the equipment?	Ви зняли спорядження?
+This equipment has nothing to initialize. Please check again.	На цьому спорядженні нічого скидати. Будь ласка, перевірте ще раз.
+Initialize the enchant effect from the equipment.	Скинути ефект зачарування зі спорядження.
+You have too many kinds of things with you to do that. Throw out some of them and try again.	У вас забагато видів речей для цього. Викиньте частину й спробуйте ще раз.
+You are carrying too much weight to do that. Reduce the weight and try again.	Ви несете забагато ваги для цього. Зменште вагу й спробуйте ще раз.
+[Artifice]	[Майстриня]
+Relics for Archbishops are meant for defense and support!	Реліквії для Archbishop призначені для захисту й підтримки!
+Like the other Guardians, they may trade coins for their relics, so collect Mora Coins!	Як і інші хранителі, вони можуть обмінювати монети на реліквії, тож збирайте Mora Coin!
+If you collect more than 10 coins then come to me to trade!	Якщо зберете понад 10 монет, приходьте до мене обмінюватися!
+By the light! You look like you are ready to gain access to our relics.	Світлом клянуся! Схоже, ви готові отримати доступ до наших реліквій.
+Ring, Shoes, Shawl, Robe, Shield, or Weapon.	Перстень, взуття, шаль, мантія, щит чи зброя.
+Select one of the six kinds of relics to receive.	Виберіть один із шести видів реліквій.
+I'll randomly give you one of 2 types of the equipment, depending upon the weather and my mood.	Я випадково дам вам один із 2 типів спорядження, залежно від погоди й мого настрою.
+All I need is 10 Mora Coins of yours to grant you a relic!	Щоб отримати реліквію, мені потрібно лише 10 ваших Mora Coin!
+I don't think I'm ready.	Здається, я ще не готовий.
+I'm ready to exchange my Mora Coins.	Я готовий обміняти свої Mora Coin.
+Exchange my Ring.	Обміняти мій перстень.
+See you next time!	До наступного разу!
+What kind of relic do you want?	Яку реліквію бажаєте?
+Shawl	Шаль
+Robe	Мантія
+Go with the light.	Йдіть зі світлом.
+You are already allowed access to our relics by your possession of a Ring!	Ви вже маєте доступ до наших реліквій, бо володієте перснем!
+We prefer to only deal with Arch-Bishops.	Ми воліємо мати справу лише з Arch-Bishop.
+We exchange rings into coins for those who cannot control the ring.	Тим, хто не може керувати перснем, ми обмінюємо персні на монети.
+It seems that you have power to control the ring so I cannot exchange it into coins.	Схоже, ви маєте силу керувати перснем, тож я не можу обміняти його на монети.
+Did you change something?	Ви щось змінили?
+If you change your mind, please stop by again.	Якщо передумаєте, будь ласка, заходьте знову.
+I think that was an even trade.	Гадаю, це був рівний обмін.
+[Relice]	[Реліс]
+I enhance Relics that holy Arch-Bishops use, it will take 2 Mora Coins and the relic to allow me to attempt to enhance it.	Я посилюю реліквії, якими користуються святі Arch-Bishop; щоб я спробував посилити, потрібні 2 Mora Coin і сама реліквія.
+More details please.	Докладніше, будь ласка.
+Please Enhance my Relic.	Будь ласка, посиліть мою реліквію.
+Let me briefly explain, for 2 Mora Coins and the relic I can give you a single Enchantment on that relic.	Коротко поясню: за 2 Mora Coin і реліквію я можу дати одне зачарування на цю реліквію.
+Even though this relic was already enchanted, we will re-enchant it without checking its status.	Навіть якщо реліквію вже зачаровано, ми зачаруємо її заново, не перевіряючи стану.
+So it you have already enchanted relic, please put it some place safe and come back.	Тож якщо у вас уже зачарована реліквія, покладіть її в безпечне місце й приходьте.
+Ah, one more thing! It is possible I can fail though and if that happens the relic is lost forever.	А, ще одне! Я можу схибити, і тоді реліквія буде втрачена назавжди.
+Ok, you can get a new Relic from Artifice if it fails.	Гаразд, якщо не вдасться, нову реліквію можна отримати в Майстрині.
+If you have a ritual for luck, you should use it now!	Якщо маєте ритуал на удачу, саме час його виконати!
+Light of Cure	Light of Cure
+Seal of Cathedral	Seal of Cathedral
+Ring of Archbishop	Ring of Archbishop
+Shoes of Affection	Shoes of Affection
+Shoes of Judgement	Shoes of Judgement
+Shawl of Affection	Shawl of Affection
+Shawl of Judgement	Shawl of Judgement
+Robe of Affection	Robe of Affection
+Robe of Judgement	Robe of Judgement
+Bible of Promise 1st Vol	Bible of Promise 1st Vol
+Wand of Affection	Wand of Affection
+Mace of Judgement	Mace of Judgement
+Certainly. Go with the Light.	Звісно. Йдіть зі світлом.
+For 2 Mora Coins I can strengthen the relic you have in many ways!	За 2 Mora Coin я можу посилити вашу реліквію на багато ладів!
+Sometimes things just don't work out the way you want. I hope next time things go better for you. Until then, good bye.	Інколи все виходить не так, як хочеться. Сподіваюся, наступного разу пощастить більше. А поки — до побачення.
+The strengthening went well, lucky you!	Посилення вдалося, вам пощастило!
+[Guardian of Artifacts]	[Хранитель артефактів]
+My job is to guard the Warlock's ancient artifacts.	Моє завдання — охороняти стародавні артефакти Warlock.
+Well, it's not a big deal actually. I give out artifacts to those who deserve them for the price of a few Mora Coins.	Що ж, насправді нічого особливого. Я видаю артефакти тим, хто на них заслуговує, за кілька Mora Coin.
+You can trade with me when you have 10 or more Coins. See you later.	Можете обмінюватися зі мною, коли матимете 10 або більше монет. До зустрічі.
+Wow~ I see you're ready for the Warlock's Ancient Artifacts.	Ого~ Бачу, ви готові до стародавніх артефактів Warlock.
+You can choose from four types of items:	Можна вибрати з чотирьох видів предметів:
+staffs, orbs, shoes, and robes.	посохи, сфери, взуття й мантії.
+There are four options available for each type, but the item available will change day to day, depending on my mood.	Для кожного виду є чотири варіанти, але доступний предмет змінюється щодня, залежно від мого настрою.
+Do you want to buy an artifact with your Mora Coins?	Бажаєте купити артефакт за Mora Coin?
+Maybe later... I have things to do.	Може, пізніше... У мене справи.
+Okay, see you later then.	Гаразд, тоді до зустрічі.
+What type of item do you want to buy?	Який вид предмета бажаєте купити?
+Orbs	Сфери
+Robes	Мантії
+Staves	Посохи
+Would you please come back when you have enough Coins?	Будь ласка, приходьте, коли матимете досить монет.
+[Artifact Crafter]	[Творець артефактів]
+My job is to imbue artifacts with new power. If you have enough Coins, you can have one of the following items reinforced.	Моє завдання — наповнювати артефакти новою силою. Якщо маєте досить монет, можна посилити один із таких предметів.
+Tell me more.	Розкажіть більше.
+I want to have my item reinforced.	Я хочу посилити свій предмет.
+Let me explain. One reinforcement costs you two Coins.	Поясню. Одне посилення коштує дві монети.
+And, I'll work on the item whether it's been already reinforced or not.	І я працюватиму з предметом, хоч його вже посилено, хоч ні.
+So if you have an artifact reinforced to your liking, put it in a safe place and come back.	Тож якщо у вас є артефакт, посилений до вподоби, покладіть його в безпечне місце й приходьте.
+And another thing, the artifact will be destroyed if the reinforcement fails. Please keep that in mind.	І ще одне: якщо посилення не вдасться, артефакт знищиться. Пам'ятайте про це.
+Crimson Shoes	Crimson Shoes
+Crimson Orb	Crimson Orb
+As you wish.	Як забажаєте.
+You have to have 2 Mora Coins and an item to be reinforced before I can do my work.	Щоб я взявся до роботи, треба мати 2 Mora Coin і предмет для посилення.
+Oh no... it broke... Well, it happens. Better luck next time.	О ні... зламався... Що ж, буває. Пощастить наступного разу.
+Looks like my effort was successful.	Схоже, мої зусилля увінчалися успіхом.
+Reduce the amount of items that you have in your inventory before continuing.	Перш ніж продовжити, зменште кількість предметів в інвентарі.
+You are carrying too much in your inventory.	Ви несете забагато в інвентарі.
+[Guardian of Power]	[Хранитель сили]
+I give Rune Knights, Guillotine Crosses, and Rangers ancient artifacts to help them carry out their missions.	Я даю Rune Knight, Guillotine Cross і Ranger стародавні артефакти, щоб допомогти їм виконувати місії.
+There are guardians that give Mora Village coins which you can use to exchange for these artifacts.	Є хранителі, що дають монети села Mora, які можна обміняти на ці артефакти.
+If you collect 10 or more Mora coins, then I can trade them for the artifacts.	Якщо зберете 10 або більше Mora coin, я можу обміняти їх на артефакти.
+I think that you're ready to receive the ancient artifacts.	Гадаю, ви готові отримати стародавні артефакти.
+Based on what class you specify, there are various artifacts available.	Залежно від вибраного класу доступні різні артефакти.
+^ff0000Choose carefully because these artifacts aren't easy to come by^000000. So what class do you want it for?	^ff0000Вибирайте уважно, бо ці артефакти нелегко дістати^000000. То для якого класу?
+Rune Knight	Rune Knight
+Guillotine Cross	Guillotine Cross
+Ranger	Ranger
+Talk to me later then.	Тоді поговоріть зі мною пізніше.
+Which artifact do you want?	Який артефакт бажаєте?
+Ur's Greaves (Shoes)	Ur's Greaves (взуття)
+Peuz's Greaves (Shoes)	Peuz's Greaves (взуття)
+Ur's Manteau (Garment)	Ur's Manteau (плащ)
+Peuz's Manteau (Garment)	Peuz's Manteau (плащ)
+Sapha Shoes (Shoes)	Sapha Shoes (взуття)
+Nab Shoes (Shoes)	Nab Shoes (взуття)
+Sapha Hood (Garment)	Sapha Hood (плащ)
+Nab Hood (Garment)	Nab Hood (плащ)
+White Wing Boots (Shoes)	White Wing Boots (взуття)
+Black Wing Boots (Shoes)	Black Wing Boots (взуття)
+White Wing Manteau (Garment)	White Wing Manteau (плащ)
+Black Wing Manteau (Garment)	Black Wing Manteau (плащ)
+Didn't I tell you to bring the correct amount of Mora Coins?	Хіба я не казав принести потрібну кількість Mora Coin?
+[Artifact Researcher]	[Дослідник артефактів]
+I'm here in Mora studying ancient relics and artifacts. The new discoveries of Adventurers has made this village very exciting for me.	Я тут, у Mora, вивчаю стародавні реліквії й артефакти. Нові відкриття шукачів пригод зробили це село для мене дуже захопливим.
+Tell me more...	Розкажіть більше...
+Give abilities to artifacts.	Надати артефактам здібності.
+Reset Enhanced abilities.	Скинути посилені здібності.
+New artifacts have been found here in Mora village, haven't you heard the news?	Тут, у селі Mora, знайшли нові артефакти, ви не чули новину?
+If you come across any of these artifacts, there are hidden powers that can be extracted from them.	Якщо натрапите на якийсь із цих артефактів, з них можна видобути приховані сили.
+I'm going to continue my research for these artifacts. We researchers are taking Mora Coins as payment for our services...	Я продовжуватиму дослідження цих артефактів. Ми, дослідники, беремо за послуги Mora Coin...
+I'm offering my services to give abilities to the artifacts for 100,000 zeny and 1 Mora Coin.	Я пропоную послугу надання артефактам здібностей за 100,000 zeny і 1 Mora Coin.
+The best part of my service is that any enhancements that you have in these artifacts will not be harmed.	Найкраще в моїй послузі те, що наявним посиленням артефактів нічого не загрожує.
+I'm not giving these services out for free pal. 100,000 zeny and 1 Mora Coin. Is that too much to ask?	Задарма я ці послуги не надаю, друже. 100,000 zeny і 1 Mora Coin. Хіба це забагато?
+Ok, so are you ready? Before I start working on this, what kind of equipment did you want me to enhance?	Гаразд, готові? Перш ніж почну, яке спорядження ви хотіли посилити?
+I'm not wearing the equipment	На мені немає спорядження
+1. Weapon	1. Зброя
+2. Shoes	2. Взуття
+3. Garment	3. Плащ
+4. Armor	4. Броня
+5. Accessory	5. Аксесуар
+Make sure you're wearing the equipment first.	Спершу переконайтеся, що спорядження на вас.
+I really want to study this equipment...	Я так хочу дослідити це спорядження...
+Mm-hmm something is wrong.	Гм-м, щось не так.
+It's a considerable reinforcement to the equipment. In this case extended enhancements can be granted. Which stat do you want to enhance?	Це значне посилення спорядження. У такому разі можна надати розширені посилення. Яку характеристику посилити?
+Attempting to strengthen the ability further. The previous enforcement won't be affected. Do you want to continue?	Спробую ще більше посилити здібність. Попереднє посилення не постраждає. Продовжити?
+Attempting second enhancement. The previous enforcement won't be affected.	Спроба другого посилення. Попереднє посилення не постраждає.
+I may have a chance to fail now with this attempt. Do you wish to continue?	Цього разу я можу схибити. Бажаєте продовжити?
+Let's start the third enhancement. I can give the best stats at this stage but remember, ^990000there is now a chance for the artifact to be destroyed and previous enhancements will be erased^000000. Continue?	Почнімо третє посилення. На цьому етапі я можу дати найкращі характеристики, але пам'ятайте: ^990000тепер є шанс, що артефакт знищиться, а попередні посилення зітруться^000000. Продовжити?
+This artifact has been strengthened to the limit. Further enhancement is impossible at its current state.	Цей артефакт посилено до межі. Подальше посилення в нинішньому стані неможливе.
+Please continue!	Будь ласка, продовжуйте!
+An unknown error has occurred.	Сталася невідома помилка.
+Well I guess I was wrong...	Що ж, мабуть, я помилявся...
+I think there was an enhancing limit to the artifacts.	Здається, в артефактів була межа посилення.
+I'm not going to do the work unless you pay the fee.	Я не робитиму роботу, доки ви не заплатите.
+This!	Оце!
+I... I'm sorry but the equipment has been destroyed.	В... вибачте, але спорядження знищено.
+Since the balance of power does not match, the given existing ability has been destroyed. It is unfortunate but please try again next time.	Оскільки баланс сил не збігся, наявну здібність знищено. Шкода, але спробуйте наступного разу.
+You've got to pay if you want the services.	Якщо хочете послуг, треба платити.
+The ability to enhance remains.	Здатність до посилення збереглася.
+Those Mora Artifacts look so perfect!	Ці артефакти Mora такі досконалі!
+But I know you want them to be even better!	Але я знаю, що ви хочете, щоб вони були ще кращими!
+[Artifact Collector]	[Колекціонер артефактів]
+Greetings Adventurer. We will be great friends in a moment after I tell you how to Empower your Artifacts!	Вітаю, шукачу пригод. Ми станемо чудовими друзями, щойно я розповім вам, як посилити ваші артефакти!
+Let's do this!	Зробімо це!
+Empower Artifacts?	Посилити артефакти?
+Nope, not for me!	Ні, це не для мене!
+You seem like a pretty good judge of character.	Схоже, ви непогано розбираєтеся в людях.
+For over 200 years I've been working with Artifacts here in Mora. Toiling to get the perfect +9!	Понад 200 років я працюю з артефактами тут, у Mora. Тяжко працюю, щоб отримати ідеальні +9!
+Gulp... +9?!	Ковток... +9?!
+My business is collecting the old relics and refining them to their essence!	Моя справа — збирати старі реліквії й очищати їх до самої суті!
+Finding the perfect Artifact for me to experiment on is my life's work.	Знайти ідеальний артефакт для експериментів — справа мого життя.
+Plus seeing the wonder of our ancestor's legacy is also gratifying.	А ще бачити диво спадщини наших предків теж приємно.
+I can see how that could be fun.	Розумію, як це може бути цікаво.
+Thank you human.	Дякую, людино.
+I've been doing this for over 200 years, and honestly the readily available supply is gone, and Artificer and Artifact Crafter won't trade me anymore...	Я займаюся цим понад 200 років, і, чесно кажучи, доступні запаси скінчилися, а Майстриня й Творець артефактів більше зі мною не торгують...
+But maybe the Humans that are starting to visit can bring in some new stock!	Але, може, люди, що почали сюди приходити, принесуть новий товар!
+Humans... Stock?	Люди... Товар?
+Yes! If the humans can bring me new artifacts I can work on my ultimate achievement!	Так! Якщо люди принесуть мені нові артефакти, я зможу працювати над своїм найвищим досягненням!
+Ultimate Achievement?	Найвищим досягненням?
+Patience, we'll get to that...	Терпіння, ми до цього дійдемо...
+I am a collector, by trade, but my greatest achievement is empowering some artifacts with greater power!	За фахом я колекціонер, але моє найбільше досягнення — наділяти деякі артефакти більшою силою!
+I have only perfected my ability on a few Artifact types so far.	Досі я вдосконалив своє вміння лише на кількох видах артефактів.
+You might just be the human to help me complete my plan.	Може, саме ви та людина, що допоможе мені завершити план.
+Oh how I love how fate works sometimes...	Ох, як я люблю, коли доля так складається...
++1, +2, +3, +4, +5, +6 those refinements are not strong enough to work on my craft.	+1, +2, +3, +4, +5, +6 — така заточка недостатньо сильна для мого ремесла.
+But +7! +7 is rare and just barely strong enough to work in my crafting attempts.	Але +7! +7 — рідкість, і цього ледь вистачає для моїх спроб.
+I'm gonna be abused again...	Мене знову використовуватимуть...
+Right you are! I know it is natural for you Humans to help a friend, even without the friend asking...	Саме так! Я знаю, що для вас, людей, природно допомагати другові, навіть коли друг не просить...
+I'm not sure if...	Я не певен, чи...
+Of course I'll accept your help!  Find me...	Звісно, я прийму вашу допомогу! Знайдіть мені...
+- Golden Rod Staff -	- Golden Rod Staff -
+- Aqua Staff -	- Aqua Staff -
+- Crimson Staff -	- Crimson Staff -
+- Forest Staff -	- Forest Staff -
+- Staff of Mercy -	- Staff of Mercy -
+- Mace of Judgement -	- Mace of Judgement -
+Anything else?	Ще щось?
+Well aside from the +7, there are very specific enchantments that need to be on the artifact that help catalyze the process.	Що ж, крім +7, на артефакті мають бути дуже конкретні зачарування, що допомагають каталізувати процес.
+If either the +7 or the specific enchantment is missing I can't do it.	Якщо бракує +7 чи конкретного зачарування, я не зможу.
+So the Refining will be preserved?	Тож заточка збережеться?
+No, but what you'll get back is so much better!	Ні, але те, що ви отримаєте, набагато краще!
+By now you are wondering more about the artifacts I'm looking for?	Мабуть, вам уже цікаво більше дізнатися про артефакти, які я шукаю?
+Go ahead and ask!	Питайте!
+I don't think I'm interested	Мені, мабуть, не цікаво
+Staff of Mercy	Staff of Mercy
+Ok, well maybe someday you will be.	Гаразд, може, колись зацікавитеся.
+But please if you do get one, please let me work on it, I'm begging you.	Але якщо все ж такий отримаєте, будь ласка, дайте мені з ним попрацювати, благаю.
+Have yourself a great day. Bye~	Гарного вам дня. Бувайте~
+Let me take a look at what you have brought me.	Подивімося, що ви мені принесли.
+I don't know what you are trying to do... I can't enhance what you don't have.	Не знаю, що ви намагаєтеся зробити... Я не можу посилити те, чого у вас немає.
+The weapon you have isn't one of the Artifacts I can work with.	Ваша зброя не з тих артефактів, з якими я можу працювати.
+I must insist that the refine level of the Artifact be at least +7!	Я наполягаю, щоб заточка артефакту була щонайменше +7!
+These attributes just won't do for my research process, try re-randoming them.	Ці властивості не підходять для мого дослідження, спробуйте перевипадкувати їх.
+I'm tingling with excitement!	Аж тремчу від хвилювання!
+You've brought me everything I need!!	Ви принесли все, що мені потрібно!!
+NOOO!	НІ-І-І!
+Yes, I'm ready!	Так, я готовий!
+What will it be after?	Що буде потім?
+You've got to be kidding... you got my hopes up...	Ви жартуєте... ви ж подали мені надію...
+Surely you want to go on?	Ви ж, певно, хочете продовжити?
+No, I don't.	Ні, не хочу.
+Yes, do it!	Так, робіть!
+It is perfectly done, you will be so happy! Good bye friend~	Зроблено бездоганно, ви будете дуже задоволені! До побачення, друже~
+One handed Staff / Attack : 30	Одноручний посох / Атака : 30
+Weight : 50 / Any Sex	Вага : 50 / Будь-яка стать
+Archbishop only	Лише Archbishop
+Weapon Level : 4 / ^ff0000Required Level: 130^000000	Рів. зброї : 4 / ^ff0000Потрібен рівень: 130^000000
+MATK + 180, INT + 4.	MATK + 180, INT + 4.
+Adds 20% Heal Bonus.	Бонус Heal +20%.
+If worn with Robes, Shoes, and Robe of Mercy Increase Heal Bonus by an additional 45% and SP consumption of 'Heal' by 50.	У комплекті з мантією, взуттям і Robe of Mercy бонус Heal ще +45%, а витрата SP на «Heal» +50.
+When receives close physical attack, Lv.1 Silentium will be excuted at a certain rate.	При отриманні ближньої фізичної атаки з певним шансом спрацьовує Silentium рів. 1.
+Recuces 3 seconds of delay after excuting Clearance, Laudaramus, and Laudaagnus skills.	Зменшує затримку після Clearance, Laudaramus і Laudaagnus на 3 секунди.
+Mace / Attack : 170	Булава / Атака : 170
+Weight : 120 / Any Sex	Вага : 120 / Будь-яка стать
+MATK + 180, STR + 2, INT + 2.	MATK + 180, STR + 2, INT + 2.
+Physical and Magical Attacks have a chance to increase damage by 40% to Demon monsters for 7 seconds.	Фізичні й магічні атаки з певним шансом збільшують шкоду монстрам-демонам на 40% на 7 секунд.
+If worn with Judgement Golves, Shoes and Shawl, increase Damage against Undead by 30%.	У комплекті з Judgement Gloves, взуттям і шаллю шкода нежиті +30%.
+Increase damage of Adoramus by 200%, and increase SP cost of Adoramus by 30.	Шкода Adoramus +200%, витрата SP на Adoramus +30.
+Staff / Attack: 30	Посох / Атака: 30
+Weight : 90 / Any Sex	Вага : 90 / Будь-яка стать
+Warlock only	Лише Warlock
+Weapon Level : 4 / ^ff0000Required Level : 130^000000	Рів. зброї : 4 / ^ff0000Потрібен рівень : 130^000000
+INT + 5, MATK + 270.	INT + 5, MATK + 270.
+Increase Jupitel Thunder damage by 30%.	Шкода Jupitel Thunder +30%.
+If worn with Golden Robe, Golden Shoes, and Golden Orb Increase Wind Magic damage by 60%.	У комплекті з Golden Robe, Golden Shoes і Golden Orb шкода магії вітру +60%.
+Lower Earth Magic damage by 60% and resistance to Earth by 50%.	Шкода магії землі -60%, опір землі -50%.
+Staff / Attack : 30	Посох / Атака : 30
+Increase Cold Bolt and Frost Diver damage by 30%.	Шкода Cold Bolt і Frost Diver +30%.
+If worn with Aqua Robe, Shoes, and Orb Increase Water Magic damage by 60%.	У комплекті з Aqua Robe, взуттям і сферою шкода магії води +60%.
+Lower Wind Magic damage by 60% and resistance to Wind by 50%.	Шкода магії вітру -60%, опір вітру -50%.
+Increase Fire Bolt and Fireball damage by 30%.	Шкода Fire Bolt і Fireball +30%.
+If worn with Crimson Robe, Shoes, and Orb Increase Fire Magic damage by 60%.	У комплекті з Crimson Robe, взуттям і сферою шкода магії вогню +60%.
+Lower Water Magic damage by 60% and resistance to Water by 50%.	Шкода магії води -60%, опір воді -50%.
+Increase Earth Spike and Heaven's Drive damage by 30%.	Шкода Earth Spike і Heaven's Drive +30%.
+If worn with Forest Robe, Shoes, and Orb Increase Earth Magic damage by 60%.	У комплекті з Forest Robe, взуттям і сферою шкода магії землі +60%.
+Lower Fire Magic damage by 60% and resistance to Fire by 50%.	Шкода магії вогню -60%, опір вогню -50%.
+[Master Tailor]	[Майстер-кравець]
+With my touch, I can turn a typical army padding into a piece of art. I'm Kay the Master Tailor, creating art with army paddings.	Своїм дотиком я можу перетворити звичайну армійську підкладку на витвір мистецтва. Я Кей, майстер-кравець, що творить мистецтво з армійських підкладок.
+Well, what's in a name? I can turn your army padding into a piece of art if you bring ^ff00005 Mora Coins and an Army Padding^000000.	Що ж, що в імені? Я можу перетворити вашу армійську підкладку на витвір мистецтва, якщо принесете ^ff00005 Mora Coin і Army Padding^000000.
+I happen to have a few army paddings in stock. Would you like to buy one? The price is 1 Mora Coin. So cheap.	У мене якраз є кілька армійських підкладок. Бажаєте купити? Ціна — 1 Mora Coin. Так дешево.
+I'll buy one now.	Куплю одну зараз.
+Okay, I understand.	Гаразд, зрозуміло.
+Come back for one if you change your mind.	Приходьте по неї, якщо передумаєте.
+It's very nice and fluffy. Please come back.	Вона дуже гарна й пухнаста. Будь ласка, приходьте ще.
+Have you come to add art to one of your army paddings?	Ви прийшли додати мистецтва одній зі своїх армійських підкладок?
+Please tell me more.	Будь ласка, розкажіть більше.
+A typical army padding isn't warm enough. It feels rough on your skin and doesn't look good. And artistic value? It has next to none.	Звичайна армійська підкладка недостатньо тепла. Вона груба на дотик і негарна. А художня цінність? Майже нульова.
+However, I'll embroider it with velvet threads, and add three options to it.	Однак я вишию її оксамитовими нитками й додам три опції.
+Bring me ^8888005 Mora Coins^000000 and an Army Padding, and we can add some art together!	Принесіть мені ^8888005 Mora Coin^000000 і Army Padding, і ми разом додамо мистецтва!
+I'm telling you just in case - I'll do whatever I need to do with your army padding, whether it's brand-new or has been mended before.	Кажу про всяк випадок: я робитиму з вашою армійською підкладкою все, що треба, хоч вона новенька, хоч уже лагоджена.
+So if you have with you an army padding mended to your liking, put it in a safe place and come back.	Тож якщо у вас є армійська підкладка, полагоджена до вподоби, покладіть її в безпечне місце й приходьте.
+And another thing - once I fail to add art to it, it becomes unusable... you'll need to buy a new one in that case.	І ще одне: якщо мені не вдасться додати мистецтва, вона стане непридатною... тоді доведеться купити нову.
+Come on, what's the rush?	Та годі, куди поспішати?
+Okay! Let's do it!!	Гаразд! Зробімо це!!
+The villagers keep me busy enough.	Мене й так завантажують селяни.
+It looks like you don't have everything you need.	Схоже, у вас немає всього потрібного.
+You have to have 5 Mora Coins and an Army Padding with you before I can do my work.	Щоб я взявся до роботи, треба мати 5 Mora Coin і Army Padding.
+Oh......	О......
+I can't believe I messed up.	Не віриться, що я схибив.
+I want to be alone. Go away!	Хочу побути сам. Ідіть геть!
+My art looks great.	Моє мистецтво виглядає чудово.
+[Pendant Crafter]	[Майстер кулонів]
+My job is to polish the stone in a Guardian's Pendant, and then carve a symbol with special power on it.	Моє завдання — шліфувати камінь у Guardian's Pendant, а тоді вирізати на ньому символ особливої сили.
+The process gives the Guardian's Pendant more power than an ordinary accessory.	Завдяки цьому Guardian's Pendant стає сильнішим за звичайний аксесуар.
+If you're interested, I can work on your pendant for ^ff00005 Mora Coins^000000. Of course you need to have a Guardian's Pendant so I can work on with you.	Якщо цікаво, я попрацюю з вашим кулоном за ^ff00005 Mora Coin^000000. Звісно, вам треба мати Guardian's Pendant, щоб я з ним працював.
+Have you come to have your Guardian's Pendant upgraded?	Ви прийшли покращити свій Guardian's Pendant?
+I'm telling you just in case - 	Кажу про всяк випадок - 
+If I work on a Guardian's Pendant that's been upgraded before, it loses its original power.	Якщо я працюватиму з Guardian's Pendant, який уже покращували, він втратить попередню силу.
+And worse, it can lose its power and become an ordinary pendant. Of course, stone is not as susceptible to damage as cloth, so you won't lose the pendant itself.	А гірше того, він може втратити силу й стати звичайним кулоном. Звісно, камінь не такий вразливий, як тканина, тож сам кулон ви не втратите.
+Come back when you're not in a hurry. I always have a lot of time on my hands.	Приходьте, коли не поспішатимете. У мене завжди купа часу.
+You must have 5 Mora Coins and a Guardian's Pendant with you before I can do my work.	Щоб я взявся до роботи, треба мати 5 Mora Coin і Guardian's Pendant.
+What~!!	Що~!!
+What on earth is wrong with it!!	Що ж із ним, у біса, не так!!
+Looks like I did it!	Схоже, я впорався!
+[Bulberry Westhood]	[Булберрі Вестгуд]
+I'm Bulberry Westhood, keeping the tradition of quality hoods alive.	Я Булберрі Вестгуд, зберігаю традицію якісних каптурів.
+I only handle quality items - not random scarfs from a marketplace.	Я працюю лише з якісними речами, а не з якимись шарфами з ринку.
+If you have anything that you think is of high enough quality, come find me with ^ff00005 Mora Coins^000000.	Якщо маєте щось, що вважаєте досить якісним, приходьте до мене з ^ff00005 Mora Coin^000000.
+I can improve its high quality with my own hands.	Я можу власноруч покращити його високу якість.
+So you have a Loki's Scarf 1042 Special Edition. You really have an eye for quality. Can I start working on it right away?	То у вас Loki's Scarf 1042 Special Edition. Ви справді знаєтеся на якості. Можна одразу братися?
+Like I said, I only handle quality items - not random scarfs from a marketplace.	Як я казав, я працюю лише з якісними речами, а не з якимись шарфами з ринку.
+This Loki's Scarf you have is awesome. It's a limited edition product with Loki's crest on it!	Ваш Loki's Scarf чудовий. Це лімітований виріб із гербом Loki!
+My specialty is bringing out the hidden power at the small cost of... 	Моя спеціальність — розкривати приховану силу за невелику плату...
+5 Mora Coins.	5 Mora Coin.
+Come back if you change your mind.	Приходьте, якщо передумаєте.
+If I work on a Loki's Scarf that's been upgraded before, it loses its original power.	Якщо я працюватиму з Loki's Scarf, який уже покращували, він втратить попередню силу.
+And worse, it can lose all its power becoming an ordinary scarf.	А гірше того, він може втратити всю силу й стати звичайним шарфом.
+Of course, the Loki's Scarf is a quality item, so you won't lose the scarf itself in the process.	Звісно, Loki's Scarf — якісна річ, тож сам шарф ви в процесі не втратите.
+Maybe later, sir...	Може, пізніше, пане...
+I'd like to own a quality item!	Я хочу мати якісну річ!
+You say 'later' when you can have the best quality item right away? Well, have it your own way.	Кажете «пізніше», коли можете одразу мати найякіснішу річ? Що ж, як знаєте.
+It looks like you don't everything you need.	Схоже, у вас немає всього потрібного.
+You must have 5 Mora Coins and a Loki's Scarf with you before you can have the best quality item.	Щоб отримати найякіснішу річ, треба мати 5 Mora Coin і Loki's Scarf.
+Aaarrgghh, this is impossible!	А-а-ар-р-гх, це неможливо!
+My! My Loki's Scarf!....	Мій! Мій Loki's Scarf!....
+Oh, I apologize for my disgraceful behavior. I was too upset.	О, вибачте за мою ганебну поведінку. Я надто засмутився.
+Fortunately, it's still in its original state before I started working on it. It's not torn or stretched. It's a quality item after all. Oh ho ho~	На щастя, він досі в первісному стані, як до початку роботи. Не порваний і не розтягнутий. Зрештою, це якісна річ. О-хо-хо~
+Wow~ mission complete!	Ого~ місію виконано!
+You are carrying too many items, please reduce it and come back again!	Ви несете забагато предметів, будь ласка, зменште кількість і приходьте знову!
+You are over the weight limit, please reduce it and come back again!	Ви перевищили ліміт ваги, будь ласка, зменште вагу й приходьте знову!
+[Devil Enchant Master]	[Диявольський майстер зачарувань]
+You are looking for me?	Ви мене шукаєте?
+This is the first time seeing you!	Бачу вас уперше!
+I heard that you are the best!	Я чув, що ви найкращий!
+Please initialize the enchant.	Будь ласка, скиньте зачарування.
+Ha ha ha~ Of course, I am not the kind of person that simply deals with people.	Ха-ха-ха~ Звісно, я не з тих, хто просто так має справу з людьми.
+Including you! Even if you offer me plenty of money, I will not simply enchant for you!!	І з вами теж! Навіть якщо запропонуєте купу грошей, я не зачарую вам просто так!!
+Have you seen my title? Very few people have this title for a reason!	Ви бачили мій титул? Дуже небагато людей мають його не просто так!
+I will only enchant if you bring an ^0000ffEnchant Book^000000 along!	Я зачаровуватиму, лише якщо принесете ^0000ffEnchant Book^000000!
+Else, I will not enchant for you....	Інакше я вам не зачарую....
+Are you listening to me? I will only do for you if you bring the Enchant Book!	Ви мене слухаєте? Я зроблю це для вас, лише якщо принесете Enchant Book!
+Initializing will cost 100,000 zeny. It seems you do not have enough zeny...	Скидання коштує 100,000 zeny. Схоже, у вас бракує zeny...
+Initializing will cost 100,000 zeny and confirming whether the weapon is enchanted!	Скидання коштує 100,000 zeny, і треба перевірити, чи зброя зачарована!
+Initialize it now!	Скинути зараз!
+Come back after you have confirmed!	Приходьте, коли перевірите!
+Are you trying to remove the enchanted equipment?	Ви намагаєтеся зняти зачароване спорядження?
