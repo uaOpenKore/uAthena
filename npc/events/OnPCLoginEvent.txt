@@ -7,6 +7,7 @@ OnPCLoginEvent:
 	atcommand "@showzeny";
 	atcommand "/noctrl";
 	charcommand "/nc";
+	doevent "LangFirstLogin::OnLangFirst"; // [lang] the first-login language question (npc/custom/plague/sorceress.txt)
 
 	goto L_FixAppearance;
 

@@ -686,6 +686,8 @@ struct map_session_data {
 	int storage_fee_guild; // [storagefee] 1: the fee is for the guild storage
 	t_tick storage_fee_tick; // [storagefee] when the command asked for it
 	unsigned short bornrok_build; // [client] N of BornRok 0.0.N.0 (map login bytes 2-3); 0 = before 0.0.64 or not BornRok
+	unsigned char client_lang; // [lang] BornRok's UI language (map login byte 8): 1-based index into the fixed
+	                          // append-only list in npc/custom/plague/sorceress.txt; 0 = not sent (uaRO.exe, older BornRok)
 	t_tick play_login_tick; // [playlimit] minutes on the map-server count from here (status.play_minutes before it)
 	int play_warned;        // [playlimit] the 30/10/1-minute warnings given today (playlimit_warning)
 	int play_kick_tid;      // [playlimit] the 40 s disconnect after the limit message; -1 = none

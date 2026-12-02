@@ -8416,6 +8416,11 @@ void clif_parse_WantToConnection(int fd, TBL_PC* sd)
 		// [client] BornRok: bytes 2-3 carry its build N of 0.0.N.0 since 0.0.64 (before: 39 33, the original padding)
 		sd->state.bornrok = 1;
 		sd->bornrok_build = RFIFOW(fd,2) == 0x3339 ? 0 : RFIFOW(fd,2);
+
+		// [lang] capability bit 1: byte 8 (the original client's 0x65 padding) is BornRok's UI language, a 1-based
+		// index into the fixed list shared with BornRok (net/Protocol.cpp kClientLangs) and F_Sorceress
+		if ((RFIFOB(fd,16) & 2) && RFIFOB(fd,8) >= 1 && RFIFOB(fd,8) <= 250)
+			sd->client_lang = RFIFOB(fd,8);
 	}
 	session[fd]->session_data = sd;
 
@@ -8640,6 +8645,7 @@ void clif_parse_LoadEndAck(int fd,struct map_session_data *sd)
 		clif_foreachclient(clif_friendslist_toggle_sub, sd->status.account_id, sd->status.char_id, 1);
 
 		//Login Event
+		pc_setreg(sd, add_str("@client_lang"), sd->client_lang); // [lang] for the first-login language question
 		npc_script_event(sd, NPCE_LOGIN);
 	} else {
 		//For some reason the client "loses" these on map-change.
