@@ -1,0 +1,27 @@
+// rentscript_e2e only: the stock item commands on a rented, worn Knife with a card (equip slot 4 = right hand).
+prontera,150,150,4	script	RentUncard	111,{
+	mes "cnt " + countitem(1201) + " " + countitem2(1201,1,0,0,4001,0,0,0);
+	successremovecards 4;
+	mes "after";
+	close;
+}
+prontera,151,150,4	script	RentFailUncard	111,{
+	failedremovecards 4,2;
+	mes "after";
+	close;
+}
+prontera,152,150,4	script	RentDelequip	111,{
+	delequip 4;
+	mes "after";
+	close;
+}
+prontera,153,150,4	script	RentDelitem	111,{
+	delitem 1201,1;
+	mes "after";
+	close;
+}
+prontera,154,150,4	script	RentDelitem2	111,{
+	delitem2 1201,1,1,0,0,4001,0,0,0;
+	mes "after";
+	close;
+}
