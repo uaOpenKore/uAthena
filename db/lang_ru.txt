@@ -18708,3 +18708,547 @@ To use one command, type it inside the message window where you usually type to 
 @statall/@statsall/@allstats/@allstat [value] - Adds value in all stats (maximum if no value).	@statall/@statsall/@allstats/@allstat [значение] - добавляет значение ко всем характеристикам (максимум, если без значения).
  @addwarp <map name> <x coord> <y coord>	 @addwarp <карта> <x> <y>
 @exp - Displays current levels and % progress	@exp - показывает текущие уровни и прогресс в %
+--- MONSTERS CMD ---	--- КОМАНДЫ МОНСТРОВ ---
+@killmonster2 - kill all monsters of your map (without drops)	@killmonster2 - убить всех монстров на твоей карте (без дропа)
+/monster <monster_name> - Spawns 1 of the desired monster.	/monster <название_монстра> - призывает 1 указанного монстра.
+@spawn/@monster/@summon <monster_name_or_monster_ID> [<number to spawn> [<desired_monster_name> [<x coord> [<y coord>]]]]	@spawn/@monster/@summon <название_или_ID_монстра> [<количество> [<желаемое_имя> [<x> [<y>]]]]
+@monster2 <desired_monster_name> <monster_name_or_monster_ID> [<number to spawn> [<x coord> [<y coord>]]]	@monster2 <желаемое_имя> <название_или_ID_монстра> [<количество> [<x> [<y>]]]
+@spawn/@monster/@summon/@monster2 "desired monster name" <monster_name_or_monster_ID> [<number to spawn> [<x coord> [<y coord>]]]	@spawn/@monster/@summon/@monster2 "желаемое имя" <название_или_ID_монстра> [<количество> [<x> [<y>]]]
+@spawn/@monster/@summon/@monster2 <monster_name_or_monster_ID> "desired monster name" [<number to spawn> [<x coord> [<y coord>]]]	@spawn/@monster/@summon/@monster2 <название_или_ID_монстра> "желаемое имя" [<количество> [<x> [<y>]]]
+@monstersmall [Mob ID|Mob Name] - Spawns a smaller version of a monster.	@monstersmall [ID|название] - призывает уменьшенную версию монстра.
+@monsterbig [Mob ID|Mob Name] - Spawns a larger version of a monster.	@monsterbig [ID|название] - призывает увеличенную версию монстра.
+@killmonster [map] - kill all monsters of the map (they drop)	@killmonster [карта] - убить всех монстров на карте (с дропом)
+--- MISC CMD ---	--- РАЗНЫЕ КОМАНДЫ ---
+@autoloot [on|off|#] - Makes items go straight into your inventory.	@autoloot [on|off|#] - предметы попадают сразу в инвентарь.
+@autotrade/@at - Allows you to vend while you are offline.	@autotrade/@at - позволяет торговать с лотка, когда ты не в сети.
+@changegm [Player Name] - Changes the leader of your guild (You must be guild leader)	@changegm [Имя игрока] - меняет лидера твоей гильдии (нужно быть лидером гильдии)
+@changeleader [Player Name] - Changes the leader of your party (You must be party leader)	@changeleader [Имя игрока] - меняет лидера твоей группы (нужно быть лидером группы)
+@request [Message] - Sends a message to all connected GMs (via the gm whisper system)	@request [Сообщение] - отправляет сообщение всем GM в сети (через шёпот GM)
+@sound [Path way to file in Data or GRF file] - Plays a sound from the data or grf file located on the client.	@sound [Путь к файлу в Data или GRF] - проигрывает звук из data или grf клиента.
+@clone [Player Name] - Spawns a supportive clone of the given player.	@clone [Имя игрока] - призывает клона-помощника игрока.
+@slaveclone [Player Name] - Spawns a supportive clone of the given player that follows the creator around.	@slaveclone [Имя игрока] - призывает клона-помощника игрока, который ходит за создателем.
+@evilclone [Player Name] - Spawns an agressive clone of the given player.	@evilclone [Имя игрока] - призывает агрессивного клона игрока.
+@changesex - Changes your gender.	@changesex - меняет твой пол.
+--- DUEL CMD ---	--- КОМАНДЫ ДУЭЛИ ---
+@duel - Starts a duel.	@duel - начинает дуэль.
+@invite - Invites a player to a duel.	@invite - приглашает игрока на дуэль.
+@accept - Accepts an invitation to a duel.	@accept - принимает приглашение на дуэль.
+@reject - Rejects an invitation to a duel.	@reject - отклоняет приглашение на дуэль.
+@leave - Leaves a duel.	@leave - покинуть дуэль.
+--- MAIL SYSTEM --- (SQL Only) (Must be enabled)	--- ПОЧТА --- (только SQL) (должна быть включена)
+@checkmail - Check # of messages.	@checkmail - проверить количество сообщений.
+@listmail - List all messages.	@listmail - список всех сообщений.
+@listnewmail - List only new mail.	@listnewmail - список только новых писем.
+@readmail - Read a message.	@readmail - прочитать сообщение.
+@sendmail - Send mail.	@sendmail - отправить письмо.
+deletemail - Deletes a message.	deletemail - удаляет сообщение.
+@sendprioritymail - Sends priority mail (cannot be deleted until read)	@sendprioritymail - отправляет приоритетное письмо (нельзя удалить, пока не прочитано)
+--- ITEMS CMD ---	--- КОМАНДЫ ПРЕДМЕТОВ ---
+@storage - Opens storage	@storage - открывает хранилище
+@itemreset - Remove all your items.	@itemreset - удалить все твои предметы.
+@gstorage - Opens guild storage	@gstorage - открывает хранилище гильдии
+@itemcheck - Check your items with authorised items.	@itemcheck - проверить твои предметы на разрешённые.
+@idsearch <part_of_item_name> - Search all items that name have part_of_item_name	@idsearch <часть_названия> - ищет все предметы, в названии которых есть часть_названия
+@refine <equip position> <+/- amount>	@refine <позиция снаряжения> <+/- количество>
+@produce <equip name or equip ID> <element> <# of very's>	@produce <название или ID снаряжения> <стихия> <количество very>
+@repairall - Repair all items of your inventory	@repairall - починить все предметы в инвентаре
+/item <item_name> - Gives you 1 of the desired item.	/item <название_предмета> - даёт 1 указанный предмет.
+@item <item name or ID> <quantity> - Gives you the desired item.	@item <название или ID предмета> <количество> - даёт указанный предмет.
+@item2 <item name or ID> <quantity> <identified_flag> <refine> <broken_flag> <Card1> <Card2> <Card3> <Card4> - Gives you the desired item.	@item2 <название или ID предмета> <количество> <identified_flag> <refine> <broken_flag> <Card1> <Card2> <Card3> <Card4> - даёт указанный предмет.
+--- PVP CMD ---	--- КОМАНДЫ PVP ---
+@pvpon - Turns pvp on on the current map	@pvpon - включает pvp на текущей карте
+@pvpoff - Turns pvp off on the current map	@pvpoff - выключает pvp на текущей карте
+@gvgon/@gpvpon - Turns gvg on on the current map	@gvgon/@gpvpon - включает gvg на текущей карте
+@gvgoff/@gpvpoff - Turns gvg off on the current map	@gvgoff/@gpvpoff - выключает gvg на текущей карте
+@agitstart - Starts War of Emperium	@agitstart - начинает War of Emperium
+@agitend - End War of Emperium	@agitend - завершает War of Emperium
+--- GROUPS CMD ---	--- КОМАНДЫ ГРУПП ---
+@party <party_name> - Create a party.	@party <название_группы> - создать группу.
+@guild <guild_name> - Create a guild.	@guild <название_гильдии> - создать гильдию.
+@guildlvup/@guildlvlup <# of levels> - Raise Guild by desired number of levels	@guildlvup/@guildlvlup <количество уровней> - повысить гильдию на указанное количество уровней
+@guildrecall <guild_name/id> - Warps all online characters of a guild to you.	@guildrecall <название/id гильдии> - переносит к тебе всех персонажей гильдии в сети.
+@partyrecall <party_name/id> - Warps all online characters of a party to you.	@partyrecall <название/id группы> - переносит к тебе всех персонажей группы в сети.
+--- PETS CMD ---	--- КОМАНДЫ ПИТОМЦЕВ ---
+@petrename - Re-enable pet rename	@petrename - снова разрешить переименование питомца
+@pettalk [Message] - Makes your pet say a message.	@pettalk [Сообщение] - заставляет питомца сказать сообщение.
+@petfriendly <#> - Set pet friendly amount (0-1000) 1000 = Max	@petfriendly <#> - установить дружелюбие питомца (0-1000), 1000 = максимум
+@pethungry <#> - Set pet hungry amount (0-100) 100 = Max	@pethungry <#> - установить голод питомца (0-100), 100 = максимум
+@hatch - Create a pet from your inventory eggs list.	@hatch - создать питомца из яиц в инвентаре.
+@makeegg <pet_id> - Gives pet egg for monster number in pet DB	@makeegg <pet_id> - даёт яйцо питомца для номера монстра из базы питомцев
+--- REMOTE CHAR CMD ---	--- КОМАНДЫ ДЛЯ ДРУГИХ ПЕРСОНАЖЕЙ ---
+@kick <char name> - Kicks specified character off the server	@kick <имя персонажа> - выкидывает указанного персонажа с сервера
+@charkillable <char name> - make another character killable	@charkillable <имя персонажа> - сделать другого персонажа уязвимым для убийства
+@unjail/@discharge <char name> - Discharges specified character/prisoner	@unjail/@discharge <имя персонажа> - освобождает указанного персонажа/заключённого
+@kill <char name> - Kills specified character.	@kill <имя персонажа> - убивает указанного персонажа.
+@chardropall <char name> - throws all a chars possession on the ground	@chardropall <имя персонажа> - выбрасывает всё имущество персонажа на землю
+@charstoreall <char name> - puts all of anothers charactes possessions in storage	@charstoreall <имя персонажа> - кладёт все вещи другого персонажа в хранилище
+/recall/@recall <char name> - Warps target character to you.	/recall/@recall <имя персонажа> - переносит персонажа к тебе.
+@revive <char name> - Revives target character.	@revive <имя персонажа> - воскрешает персонажа.
+@charblock/@block <char name> - Blocks definitively a account	@charblock/@block <имя персонажа> - навсегда блокирует учётную запись
+@charunblock/@unblock <char name> - Unblocks a account	@charunblock/@unblock <имя персонажа> - разблокирует учётную запись
+@charban/@ban/@banish/@charbanish <time> <name> - Ban temporarily a account	@charban/@ban/@banish/@charbanish <время> <имя> - временно блокирует учётную запись
+@charunban/@unban/@unbanish/@charunbanish <name> - Unban a account	@charunban/@unban/@unbanish/@charunbanish <имя> - снимает временную блокировку
+@jail <char name> - Sends specified character in jails	@jail <имя персонажа> - отправляет персонажа в тюрьму
+@trade <char name> - Open a trade window with a another player	@trade <имя персонажа> - открыть окно обмена с другим игроком
+@recallall - Warps every character online to you.	@recallall - переносит к тебе всех персонажей в сети.
+@doom - Kills all NON GM chars on the server.	@doom - убивает всех персонажей на сервере, кроме GM.
+@doommap - Kills all non GM characters on the map.	@doommap - убивает всех персонажей на карте, кроме GM.
+@raise - Resurrects all characters on the server.	@raise - воскрешает всех персонажей на сервере.
+@raisemap - Resurrects all characters on the map.	@raisemap - воскрешает всех персонажей на карте.
+--- ENVIRONMENT CMD ---	--- КОМАНДЫ ОКРУЖЕНИЯ ---
+@night - Uses @option 00 16 00 on all characters. All characters are in darkness.	@night - применяет @option 00 16 00 ко всем персонажам. Все персонажи в темноте.
+@day - Uses @option 00 00 00 on all characters.	@day - применяет @option 00 00 00 ко всем персонажам.
+@skillon - turn skills on for a map	@skillon - включить навыки на карте
+@skilloff - turn skills on for a map	@skilloff - выключить навыки на карте
+@rain - Makes all maps to have the rain weather effect.	@rain - на всех картах идёт дождь.
+@snow - Makes all maps to have the snow weather effect.	@snow - на всех картах идёт снег.
+@clouds - Makes all maps to have the cloudy weather effect.	@clouds - на всех картах облачно.
+@clouds2 - Makes all maps to have another cloudy weather effect.	@clouds2 - на всех картах другой эффект облаков.
+@fog - Makes all maps to have the fog weather effect.	@fog - на всех картах туман.
+@fireworks - Makes all maps to have the fireworks weather effect.	@fireworks - на всех картах фейерверки.
+@sakura - Makes all maps to have the sakura weather effect.	@sakura - на всех картах лепестки сакуры.
+@leaves - Makes all maps to have the leaves weather effect.	@leaves - на всех картах падают листья.
+--- ADMIN CMD ---	--- КОМАНДЫ АДМИНИСТРАТОРА ---
+@shownpc <NPC name> - Enable a NPC	@shownpc <имя NPC> - включить NPC
+@hidenpc <NPC name> - Disable a NPC	@hidenpc <имя NPC> - выключить NPC
+@loadnpc <path to script> - Load script	@loadnpc <путь к скрипту> - загрузить скрипт
+@unloadnpc <NPC name> - Unload script	@unloadnpc <имя NPC> - выгрузить скрипт
+@adjgmlvl <level> <char name> - Do a temporary adjustment of the GM level of a player	@adjgmlvl <уровень> <имя персонажа> - временно изменить уровень GM игрока
+@adjcmdlvl <level> <command> - Do a temporary adjustment of the GM level of a command	@adjcmdlvl <уровень> <команда> - временно изменить уровень GM для команды
+@kickall - Kick all characters off the server	@kickall - выкинуть всех персонажей с сервера
+@mapexit - Kick all players and shut down map-server.	@mapexit - выкинуть всех игроков и выключить map-server.
+@reloaditemdb - Reload item database.	@reloaditemdb - перезагрузить базу предметов.
+@reloadmobdb - Reload monster database.	@reloadmobdb - перезагрузить базу монстров.
+@reloadskilldb - Reload skills definition database.	@reloadskilldb - перезагрузить базу навыков.
+@reloadscript - Reload all scripts.	@reloadscript - перезагрузить все скрипты.
+@reloadgmdb - Reload GM levels.	@reloadgmdb - перезагрузить уровни GM.
+@gat - For debugging (you inspect around gat)	@gat - для отладки (осмотр gat вокруг)
+@packet - For debugging (packet variety)	@packet - для отладки (разные пакеты)
+@nuke <char name> -	@nuke <имя персонажа> -
+@GM <password> - it becomes GM! (password is set in login_athena.conf)	@GM <пароль> - стать GM! (пароль задаётся в login_athena.conf)
+Usage:	Использование:
+   @send len <packet hex number>	   @send len <номер пакета hex>
+   @send <packet hex number> {<value>}*	   @send <номер пакета hex> {<значение>}*
+   Value: <type=B(default),W,L><number> or S<length>"<string>"	   Значение: <type=B(default),W,L><число> или S<длина>"<строка>"
+Unexpected end of string	Неожиданный конец строки
+Please, enter a map (usage: @warp/@rura/@mapmove <mapname> <x> <y>).	Пожалуйста, укажи карту (использование: @warp/@rura/@mapmove <карта> <x> <y>).
+Please, enter a player name (usage: @where <char name>).	Пожалуйста, укажи имя игрока (использование: @where <имя персонажа>).
+Please, enter a player name (usage: @jumpto/@warpto/@goto <char name>).	Пожалуйста, укажи имя игрока (использование: @jumpto/@warpto/@goto <имя персонажа>).
+Please, enter at least a option (usage: @option <param1:0+> <param2:0+> <param3:0+>).	Пожалуйста, укажи хотя бы один параметр (использование: @option <param1:0+> <param2:0+> <param3:0+>).
+Please, enter job ID (usage: @job/@jobchange <job ID>).	Пожалуйста, укажи ID профессии (использование: @job/@jobchange <ID профессии>).
+Please, enter a valid job ID (usage: @job/@jobchange <job ID>).	Пожалуйста, укажи правильный ID профессии (использование: @job/@jobchange <ID профессии>).
+Please, enter a player name (usage: @kill <char name>).	Пожалуйста, укажи имя игрока (использование: @kill <имя персонажа>).
+Please, enter a message (usage: @kami <message>).	Пожалуйста, укажи сообщение (использование: @kami <сообщение>).
+Please, enter color and message (usage: @kamic <color> <message>).	Пожалуйста, укажи цвет и сообщение (использование: @kamic <цвет> <сообщение>).
+Invalid color.	Неверный цвет.
+Please, enter an item name/id (usage: @item <item name or ID> [quantity]).	Пожалуйста, укажи название/id предмета (использование: @item <название или ID предмета> [количество]).
+Please, enter all informations (usage: @item2 <item name or ID> <quantity>	Пожалуйста, укажи все данные (использование: @item2 <название или ID предмета> <количество>
+  <Identify_flag> <refine> <attribut> <Card1> <Card2> <Card3> <Card4>).	  <Identify_flag> <refine> <attribut> <Card1> <Card2> <Card3> <Card4>).
+Please, enter a level adjustment (usage: @lvup/@blevel/@baselvlup <number of levels>).	Пожалуйста, укажи изменение уровня (использование: @lvup/@blevel/@baselvlup <количество уровней>).
+Please, enter a level adjustment (usage: @joblvup/@jlevel/@joblvlup <number of levels>).	Пожалуйста, укажи изменение уровня (использование: @joblvup/@jlevel/@joblvlup <количество уровней>).
+Please, enter a password (usage: @gm <password>).	Пожалуйста, укажи пароль (использование: @gm <пароль>).
+You can not use @go on this map.	На этой карте нельзя использовать @go.
+Give a monster name/id please.	Укажи, пожалуйста, название/id монстра.
+Invalid monster ID	Неверный ID монстра
+Please, enter a position and a amount (usage: @refine <equip position> <+/- amount>).	Пожалуйста, укажи позицию и количество (использование: @refine <позиция снаряжения> <+/- количество>).
+Please, enter at least an item name/id (usage: @produce <equip name or equip ID> <element> <# of very's>).	Пожалуйста, укажи хотя бы название/id предмета (использование: @produce <название или ID снаряжения> <стихия> <количество very>).
+Your actual memo positions are (except respawn point):	Твои текущие точки запоминания (кроме точки возрождения):
+Packet mode changed.	Режим пакетов изменён.
+Please, enter a status type/flag (usage: @packet <status type> <flag>).	Пожалуйста, укажи тип/флаг состояния (использование: @packet <тип состояния> <флаг>).
+Please, enter a number (usage: @stpoint <number of points>).	Пожалуйста, укажи число (использование: @stpoint <количество очков>).
+Please, enter a number (usage: @skpoint <number of points>).	Пожалуйста, укажи число (использование: @skpoint <количество очков>).
+Please, enter an amount (usage: @zeny <amount>).	Пожалуйста, укажи сумму (использование: @zeny <сумма>).
+Please, enter a valid level (usage: @guildlvup/@guildlvlup <# of levels>).	Пожалуйста, укажи правильный уровень (использование: @guildlvup/@guildlvlup <количество уровней>).
+Please, enter a monster/egg name/id (usage: @makeegg <pet_id>).	Пожалуйста, укажи название/id монстра или яйца (использование: @makeegg <pet_id>).
+Please, enter a valid value (usage: @petfriendly <0-1000>).	Пожалуйста, укажи правильное значение (использование: @petfriendly <0-1000>).
+Please, enter a valid number (usage: @pethungry <0-100>).	Пожалуйста, укажи правильное число (использование: @pethungry <0-100>).
+Please, enter a player name (usage: @recall <char name>).	Пожалуйста, укажи имя игрока (использование: @recall <имя персонажа>).
+You are not authorised to warp somenone to your actual map.	Тебе не разрешено переносить кого-то на твою текущую карту.
+You are not authorized to warp this player from its actual map.	Тебе не разрешено переносить этого игрока с его текущей карты.
+Please, enter a player name (usage: @revive <char name>).	Пожалуйста, укажи имя игрока (использование: @revive <имя персонажа>).
+Please, enter a player name (usage: @charblock/@block <name>).	Пожалуйста, укажи имя игрока (использование: @charblock/@block <имя>).
+Please, enter ban time and a player name (usage: @charban/@ban/@banish/@charbanish <time> <name>).	Пожалуйста, укажи время бана и имя игрока (использование: @charban/@ban/@banish/@charbanish <время> <имя>).
+Please, enter a player name (usage: @charunblock <player_name>).	Пожалуйста, укажи имя игрока (использование: @charunblock <имя_игрока>).
+Please, enter a player name (usage: @charunban <player_name>).	Пожалуйста, укажи имя игрока (использование: @charunban <имя_игрока>).
+Please, enter a player name (usage: @kick <charname>).	Пожалуйста, укажи имя игрока (использование: @kick <имя>).
+Please, enter a quest skill number (usage: @questskill <#:0+>).	Пожалуйста, укажи номер квестового навыка (использование: @questskill <#:0+>).
+Please, enter a quest skill number (usage: @lostskill <#:0+>).	Пожалуйста, укажи номер квестового навыка (использование: @lostskill <#:0+>).
+Please, enter a spirit ball number (usage: @spiritball <number: 0-1000>).	Пожалуйста, укажи количество духовных сфер (использование: @spiritball <число: 0-1000>).
+Please, enter a party name (usage: @party <party_name>).	Пожалуйста, укажи название группы (использование: @party <название_группы>).
+Please, enter a guild name (usage: @guild <guild_name>).	Пожалуйста, укажи название гильдии (использование: @guild <название_гильдии>).
+War of Emperium SE is currently in progress.	War of Emperium SE сейчас идёт.
+War of Emperium SE has been initiated.	War of Emperium SE начата.
+War of Emperium SE is currently not in progress.	War of Emperium SE сейчас не идёт.
+War of Emperium SE has been ended.	War of Emperium SE завершена.
+Please, enter a part of item name (usage: @idsearch <part_of_item_name>).	Пожалуйста, укажи часть названия предмета (использование: @idsearch <часть_названия>).
+Please, enter a guild name/id (usage: @guildrecall <guild_name/id>).	Пожалуйста, укажи название/id гильдии (использование: @guildrecall <название/id гильдии>).
+Please, enter a party name/id (usage: @partyrecall <party_name/id>).	Пожалуйста, укажи название/id группы (использование: @partyrecall <название/id группы>).
+Please, enter at least a valid list number (usage: @mapinfo <0-3> [map]).	Пожалуйста, укажи хотя бы правильный номер списка (использование: @mapinfo <0-3> [карта]).
+------ Map Info ------	------ Информация о карте ------
+------ Map Flags ------	------ Флаги карты ------
+----- Players in Map -----	----- Игроки на карте -----
+----- NPCs in Map -----	----- NPC на карте -----
+----- Chats in Map -----	----- Чаты на карте -----
+Please, enter a player name (usage: @charmountpeco <char_name>).	Пожалуйста, укажи имя игрока (использование: @charmountpeco <имя>).
+The mapserver has spy command support disabled.	На map-server отключена поддержка команд слежки.
+Please, enter a guild name/id (usage: @guildspy <guild_name/id>).	Пожалуйста, укажи название/id гильдии (использование: @guildspy <название/id гильдии>).
+Please, enter a party name/id (usage: @partyspy <party_name/id>).	Пожалуйста, укажи название/id группы (использование: @partyspy <название/id группы>).
+Please, enter a player name (usage: @nuke <char name>).	Пожалуйста, укажи имя игрока (использование: @nuke <имя персонажа>).
+\tSpawns the desired monster with any desired name.	\tSpawns the desired monster with any desired name.
+\tElement: 0=None 1=Ice 2=Earth 3=Fire 4=Wind	\tElement: 0=None 1=Ice 2=Earth 3=Fire 4=Wind
+\tYou can add up to 3 Star Crumbs and 1 element	\tYou can add up to 3 Star Crumbs and 1 element
+\ttime usage: adjustment (+/- value) and element (y/a, m, d/j, h, mn, s)	\ttime usage: adjustment (+/- value) and element (y/a, m, d/j, h, mn, s)
+\tExample: @ban +1m-2mn1s-6y testplayer	\tExample: @ban +1m-2mn1s-6y testplayer
+ 0=Prontera         1=Morroc       2=Geffen	 0=Prontera         1=Morroc       2=Geffen
+ 3=Payon            4=Alberta      5=Izlude	 3=Payon            4=Alberta      5=Izlude
+ 6=Al De Baran      7=Lutie        8=Comodo	 6=Al De Baran      7=Lutie        8=Comodo
+ 9=Yuno             10=Amatsu      11=Gon Ryun	 9=Yuno             10=Amatsu      11=Gon Ryun
+ 12=Umbala          13=Niflheim    14=Lou Yang	 12=Umbala          13=Niflheim    14=Lou Yang
+ 15=Novice Grounds  16=Prison      17=Jawaii	 15=Novice Grounds  16=Prison      17=Jawaii
+ 18=Ayothaya        19=Einbroch    20=Lighthalzen	 18=Ayothaya        19=Einbroch    20=Lighthalzen
+ 21=Einbech         22=Hugel       23=Rachel	 21=Einbech         22=Hugel       23=Rachel
+ 24=Veins	 24=Veins
+Please, enter a NPC name (usage: @tonpc <NPC_name>).	Пожалуйста, укажи имя NPC (использование: @tonpc <имя_NPC>).
+Please, enter a NPC name (usage: @enablenpc <NPC_name>).	Пожалуйста, укажи имя NPC (использование: @enablenpc <имя_NPC>).
+Please, enter a NPC name (usage: @hidenpc <NPC_name>).	Пожалуйста, укажи имя NPC (использование: @hidenpc <имя_NPC>).
+Please, enter a script file name (usage: @loadnpc <file name>).	Пожалуйста, укажи файл скрипта (использование: @loadnpc <имя файла>).
+Please, enter a NPC name (usage: @npcoff <NPC_name>).	Пожалуйста, укажи имя NPC (использование: @npcoff <имя_NPC>).
+Please, enter an item name/id, a quantity and a player name (usage: @chardelitem <item_name_or_ID> <quantity> <player>).	Пожалуйста, укажи название/id предмета, количество и имя игрока (использование: @chardelitem <название_или_ID> <количество> <игрок>).
+Please, enter a player name (usage: @jail <char_name>).	Пожалуйста, укажи имя игрока (использование: @jail <имя>).
+Please, enter a player name (usage: @unjail/@discharge <char_name>).	Пожалуйста, укажи имя игрока (использование: @unjail/@discharge <имя>).
+Invalid time for jail command.	Неверное время для команды тюрьмы.
+You are not in jail.	Ты не в тюрьме.
+You have been jailed indefinitely.	Тебя посадили в тюрьму бессрочно.
+You have been jailed for an unknown amount of time.	Тебя посадили в тюрьму на неизвестный срок.
+Please, enter a player name (usage: @charjailtime <character name>).	Пожалуйста, укажи имя игрока (использование: @charjailtime <имя персонажа>).
+This player has been jailed indefinitely.	Этот игрок в тюрьме бессрочно.
+This player has been jailed for an unknown amount of time.	Этот игрок в тюрьме на неизвестный срок.
+Please, enter a Monster/NPC name/id (usage: @disguise <monster_name_or_monster_ID>).	Пожалуйста, укажи название/id монстра или NPC (использование: @disguise <название_или_ID>).
+Please, enter a Monster/NPC name/id (usage: @disguiseall <monster_name_or_monster_ID>).	Пожалуйста, укажи название/id монстра или NPC (использование: @disguiseall <название_или_ID>).
+Please, enter a message (usage: @broadcast <message>).	Пожалуйста, укажи сообщение (использование: @broadcast <сообщение>).
+Please, enter a message (usage: @localbroadcast <message>).	Пожалуйста, укажи сообщение (использование: @localbroadcast <сообщение>).
+Please, enter a Monster/NPC name/id and a player name (usage: @chardisguise <monster_name_or_monster_ID> <char name>).	Пожалуйста, укажи название/id монстра или NPC и имя игрока (использование: @chardisguise <название_или_ID> <имя>).
+Please, enter a player name (usage: @charundisguise <char name>).	Пожалуйста, укажи имя игрока (использование: @charundisguise <имя>).
+Please enter 2 emails (usage: @email <actual@email> <new@email>).	Пожалуйста, укажи 2 e-mail (использование: @email <текущий@email> <новый@email>).
+Please, enter a type and a send flag (usage: @effect <type> <flag>).	Пожалуйста, укажи тип и флаг отправки (использование: @effect <тип> <флаг>).
+Please, enter a player name (usage: @cartlist <char name>).	Пожалуйста, укажи имя игрока (использование: @cartlist <имя>).
+No item found in the cart of this player.	В тележке этого игрока нет предметов.
+Usage: @npcmove <X> <Y> <npc_name>	Использование: @npcmove <X> <Y> <имя_npc>
+Follow mode OFF.	Режим следования выключен.
+Follow mode ON.	Режим следования включён.
+Ever play 52 card pickup?	Играл когда-нибудь в «52 карты подбери»?
+It is done	Готово
+run this command again..	запусти эту команду ещё раз..
+You can't open the storage currently.	Сейчас нельзя открыть хранилище.
+Had to open the characters storage window...	Пришлось открыть окно хранилища персонажа...
+The character currently can't use the storage.	Персонаж сейчас не может пользоваться хранилищем.
+Everything you own has been put away for safe keeping.	Всё твоё имущество убрано на хранение.
+go to the nearest kafka to retrieve it..	забери его у ближайшей Kafra..
+   -- the management	   -- администрация
+Usage: @useskill <skillnum> <skillv> <target>	Использование: @useskill <номер навыка> <уровень> <цель>
+Usage: @displayskill <skillnum> {<skillv>}>	Использование: @displayskill <номер навыка> {<уровень>}>
+Usage: @skilltree <skillnum> <target>	Использование: @skilltree <номер навыка> <цель>
+Usage: @marry <player1>,<player2>	Использование: @marry <игрок1>,<игрок2>
+They are married.. wish them well	Они поженились.. пожелайте им счастья
+Usage: @divorce <player>.	Использование: @divorce <игрок>.
+debug mark set	отметка отладки установлена
+malloc changes logged	изменения malloc записаны
+Usage: @grind <target>	Использование: @grind <цель>
+Usage: @changelook [<position>] <view id> -- [] = optional	Использование: @changelook [<позиция>] <view id> -- [] = необязательно
+Position: 1-Top 2-Middle 3-Bottom 4-Weapon 5-Shield	Позиция: 1-верх 2-середина 3-низ 4-оружие 5-щит
+You need to be a Guild Master to use this command.	Чтобы воспользоваться этой командой, нужно быть мастером гильдии.
+Command usage: @changegm <guildmember name>	Использование: @changegm <имя члена гильдии>
+Target character must be online and be a guildmate.	Персонаж должен быть в сети и в твоей гильдии.
+Command usage: @changeleader <party member name>	Использование: @changeleader <имя члена группы>
+Command usage: @changeoption <pickup share: yes/no> <item distribution: yes/no>	Использование: @changeoption <делить подобранное: yes/no> <распределение предметов: yes/no>
+Autoloot is now off.	Автоподбор теперь выключен.
+The rain has stopped.	Дождь прекратился.
+It is made to rain.	Пошёл дождь.
+Snow has stopped falling.	Снег перестал падать.
+It is made to snow.	Пошёл снег.
+Cherry tree leaves no longer fall.	Лепестки сакуры больше не падают.
+Cherry tree leaves is made to fall.	Падают лепестки сакуры.
+The clouds has disappear.	Облака исчезли.
+Clouds appear.	Появились облака.
+The alternative clouds disappear.	Другие облака исчезли.
+Alternative clouds appear.	Появились другие облака.
+The fog has gone.	Туман рассеялся.
+Fog hangs over.	Опустился туман.
+Leaves no longer fall.	Листья больше не падают.
+Fallen leaves fall.	Падают опавшие листья.
+Fireworks are ended.	Фейерверки закончились.
+Fireworks are launched.	Запущены фейерверки.
+Please, enter a sound filename. (usage: @sound <filename>)	Пожалуйста, укажи файл звука. (использование: @sound <файл>)
+All dropped items have been cleaned up.	Все выброшенные предметы убраны.
+Please, enter the correct info (usage: @npctalk <npc name>, <message>).	Пожалуйста, укажи правильные данные (использование: @npctalk <имя npc>, <сообщение>).
+Usage: @adjcmdlvl <lvl> <command>.	Использование: @adjcmdlvl <уровень> <команда>.
+You can't make a command require higher GM level than your own.	Нельзя требовать для команды более высокий уровень GM, чем твой.
+You can't adjust the level of a command which's level is above your own.	Нельзя изменить уровень команды, если он выше твоего.
+@command level changed.	Уровень @команды изменён.
+@command not found.	@команда не найдена.
+Usage: @adjgmlvl <lvl> <user>.	Использование: @adjgmlvl <уровень> <пользователь>.
+Usage: @setbattleflag <flag> <value>.	Использование: @setbattleflag <флаг> <значение>.
+unknown battle_config flag	неизвестный флаг battle_config
+battle_config set as requested	battle_config установлен, как просили
+Player unmuted	С игрока снято заглушение
+Player is not muted	Игрок не заглушён
+Usage: @mute <time> <character name>.	Использование: @mute <время> <имя персонажа>.
+Be more specific, can't send more than	Уточни запрос, нельзя отправить больше чем
+There are no items to appraise.	Нет предметов для оценки.
+Please, enter a player AID (usage: @jumptoid/@warptoid/@gotoid <account id>).	Пожалуйста, укажи AID игрока (использование: @jumptoid/@warptoid/@gotoid <account id>).
+Please, enter a player AID (usage: @recallid2 <account id>).	Пожалуйста, укажи AID игрока (использование: @recallid2 <account id>).
+Please, enter a player AID (usage: @kickid2 <account id>).	Пожалуйста, укажи AID игрока (использование: @kickid2 <account id>).
+Please, enter a player AID (usage: @reviveid2 <account id>).	Пожалуйста, укажи AID игрока (использование: @reviveid2 <account id>).
+Please, enter a player AID (usage: @killid2 <account id>).	Пожалуйста, укажи AID игрока (использование: @killid2 <account id>).
+You must specify a message number.	Нужно указать номер сообщения.
+Message number cannot be negative or zero.	Номер сообщения не может быть отрицательным или нулём.
+You must specify a recipient and a message.	Нужно указать получателя и сообщение.
+You have no quests.	У тебя нет квестов.
+--- Quests (completed) ---	--- Квесты (выполненные) ---
+--- Quests (active) ---	--- Квесты (активные) ---
+@quest <N> = details, @quest <N> cancel = drop	@quest <N> = подробности, @quest <N> cancel = бросить
+Usage: @quest <N> [cancel]   (N from @quests)	Использование: @quest <N> [cancel]   (N из @quests)
+No quest with that number. Type @quests.	Квеста с таким номером нет. Введи @quests.
+@quest <N> cancel = drop this quest	@quest <N> cancel = бросить этот квест
+Usage: @market <item name>	Использование: @market <название предмета>
+No vendors selling that.	Никто это не продаёт.
+Buying stores are disabled on this server.	Магазины скупки на этом сервере отключены.
+You need the Open Buying Store skill (learn it from the Buying Shop NPC).	Нужен навык Open Buying Store (изучи его у NPC Buying Shop).
+Usage: @buystore add <itemID> <amount> <price> | list | remove <itemID> | open <title> | close	Использование: @buystore add <itemID> <количество> <цена> | list | remove <itemID> | open <название> | close
+A buying store is already open. Close it first (@buystore close).	Магазин скупки уже открыт. Сначала закрой его (@buystore close).
+Usage: @buystore add <itemID> <amount> <price>	Использование: @buystore add <itemID> <количество> <цена>
+Unknown item id.	Неизвестный id предмета.
+Invalid amount or price.	Неверное количество или цена.
+That item cannot be bought through a buying store.	Этот предмет нельзя покупать через магазин скупки.
+That item is already on your buying list.	Этот предмет уже есть в твоём списке скупки.
+Close the store first (@buystore close) to edit the list.	Чтобы изменить список, сначала закрой магазин (@buystore close).
+Usage: @buystore remove <itemID>	Использование: @buystore remove <itemID>
+That item is not on your buying list.	Этого предмета нет в твоём списке скупки.
+Removed from buying list.	Убрано из списка скупки.
+Your buying list is empty. Add items with '@buystore add <itemID> <amount> <price>'.	Твой список скупки пуст. Добавь предметы командой '@buystore add <itemID> <количество> <цена>'.
+Your buying list (not open yet):	Твой список скупки (ещё не открыт):
+A buying store is already open.	Магазин скупки уже открыт.
+Add items first: '@buystore add <itemID> <amount> <price>'.	Сначала добавь предметы: '@buystore add <itemID> <количество> <цена>'.
+Invalid total cost.	Неверная общая стоимость.
+You can't open a buying store here right now.	Сейчас здесь нельзя открыть магазин скупки.
+Failed to open buying store (check items, zeny or weight).	Не удалось открыть магазин скупки (проверь предметы, zeny или вес).
+Buying store closed.	Магазин скупки закрыт.
+You have no open buying store.	У тебя нет открытого магазина скупки.
+Open buying stores ('@buymarket <id>' for details):	Открытые магазины скупки ('@buymarket <id>' — подробности):
+  (none)	  (нет)
+No such open buying store.	Такого открытого магазина скупки нет.
+Sell with: @sellto <id> <itemID> <amount>	Продать: @sellto <id> <itemID> <количество>
+Usage: @sellto <storeid> <itemID> <amount>   (see @buymarket)	Использование: @sellto <storeid> <itemID> <количество>   (см. @buymarket)
+Invalid amount.	Неверное количество.
+You don't have that item.	У тебя нет этого предмета.
+You don't have that many of that item in one stack.	У тебя нет столько этого предмета в одной стопке.
+Sale failed (store full, out of budget, no longer wanted, or too far).	Продажа не удалась (магазин полон, бюджет исчерпан, предмет больше не нужен или слишком далеко).
+No dishes ready. Need a Cookbook (Lv1-5) + ingredients. Try '@cooking all'.	Готовых блюд нет. Нужна Cookbook (Lv1-5) + ингредиенты. Попробуй '@cooking all'.
+Type '@cooking <number>' to cook a dish listed above.	Введи '@cooking <номер>', чтобы приготовить блюдо из списка выше.
+Type '@cooking <number>' to cook (needs the Cookbook + ingredients).	Введи '@cooking <номер>', чтобы приготовить (нужны Cookbook + ингредиенты).
+Usage: @cooking | @cooking all | @cooking <number>	Использование: @cooking | @cooking all | @cooking <номер>
+Cooking success!	Блюдо удалось!
+The dish was ruined...	Блюдо испорчено...
+You lack the required Cookbook or ingredients.	Не хватает нужной Cookbook или ингредиентов.
+Invalid dish number. Use @cooking to list.	Неверный номер блюда. Список: @cooking.
+== Custom chat commands (this server) ==	== Собственные команды чата (этот сервер) ==
+@quests / @quest <N> [cancel] - quest journal: list / detail / cancel	@quests / @quest <N> [cancel] - журнал квестов: список / подробности / отмена
+@status (@cd) - your active status effects + skill cooldowns	@status (@cd) - твои активные эффекты + перезарядка навыков
+@whereis <mob> - where a monster spawns (maps+count) and what it drops	@whereis <монстр> - где появляется монстр (карты+количество) и что дропает
+@market <item> - search open vending shops for an item + price	@market <предмет> - поиск предмета и цены в открытых магазинах игроков
+@cooking (@cook) - cooking UI	@cooking (@cook) - кулинария
+@achievements (@ach) - your achievements + progress	@achievements (@ach) - твои достижения + прогресс
+@title <N> / @title off - set or clear an earned title	@title <N> / @title off - установить или снять полученный титул
+@merc (@mercenary) - your hired mercenary's status (HP/SP/loyalty/skills)	@merc (@mercenary) - состояние твоего наёмника (HP/SP/верность/навыки)
+Title cleared.	Титул снят.
+Title set.	Титул установлен.
+You don't have that title. Use @title to list.	У тебя нет этого титула. Список: @title.
+Usage: @whereis <mob name>	Использование: @whereis <название монстра>
+Spawns:	Появления:
+Drops:	Дроп:
+--- Status (buffs/debuffs) ---	--- Состояния (баффы/дебаффы) ---
+No active status.	Активных состояний нет.
+--- Cooldowns ---	--- Перезарядка ---
+No cooldowns.	Перезарядки нет.
+Please, enter a Monster/ID (usage: @mobinfo <monster_name_or_monster_ID>).	Пожалуйста, укажи монстра/ID (использование: @mobinfo <название_или_ID>).
+ Drops:	 Дроп:
+This monster has no drops.	У этого монстра нет дропа.
+This monster has no MVP prizes.	У этого монстра нет призов MVP.
+Please, enter a level adjustment: (usage: @homlevel <+/- # of levels>.	Пожалуйста, укажи изменение уровня: (использование: @homlevel <+/- количество уровней>.
+You do not have a homunculus.	У тебя нет гомункула.
+Your homunculus doesn't evolve.	Твой гомункул не эволюционирует.
+Please, enter a homunculus id: (usage: @makehomun <homunculus id>.	Пожалуйста, укажи id гомункула: (использование: @makehomun <id гомункула>.
+Invalid Homunculus id.	Неверный id гомункула.
+Please, enter a friendly value: (usage: @homfriendly <friendly value[0-1000]>.	Пожалуйста, укажи дружелюбие: (использование: @homfriendly <значение[0-1000]>.
+Please, enter a hunger value: (usage: @homhungry <hunger value[0-100]>.	Пожалуйста, укажи голод: (использование: @homhungry <значение[0-100]>.
+Homunculus stats :	Характеристики гомункула:
+usage: @homshuffle <Alchemist's name>	использование: @homshuffle <имя алхимика>
+Use this to recalculate your (or someone else's) homunculus growth data	Пересчитывает данные роста твоего (или чужого) гомункула
+Homunculus stats altered	Характеристики гомункула изменены
+Please, enter Item name or its ID (usage: @iteminfo <item_name_or_ID>).	Пожалуйста, укажи название предмета или его ID (использование: @iteminfo <название_или_ID>).
+Please, enter Item name or its ID (usage: @whodrops <item name or ID>).	Пожалуйста, укажи название предмета или его ID (использование: @whodrops <название или ID>).
+usage: @adopt <player1>,<player2>,<player3>.	использование: @adopt <игрок1>,<игрок2>,<игрок3>.
+They are too young to be parents!	Они ещё слишком молоды, чтобы быть родителями!
+They are family.. wish them luck	Теперь они семья.. пожелайте им удачи
+Cannot determine SVN revision	Не удалось определить ревизию SVN
+Please, enter a message (usage: @me <message>).	Пожалуйста, укажи сообщение (использование: @me <сообщение>).
+You are now inmune to attacks.	Теперь ты неуязвим для атак.
+Returned to normal state.	Возвращено обычное состояние.
+Returned to real name.	Возвращено настоящее имя.
+You must enter a name.	Нужно указать имя.
+Fake name must be at least two characters.	Вымышленное имя должно содержать не меньше двух символов.
+Fake name enabled.	Вымышленное имя включено.
+Gained exp will not be shown.	Полученный опыт не будет показываться.
+Gained exp is now shown	Полученный опыт теперь показывается
+Gained zeny will not be shown.	Полученные zeny не будут показываться.
+Gained zeny is now shown	Полученные zeny теперь показываются
+Skill delay failures won't be shown.	Неудачи из-за задержки навыка не будут показываться.
+Skill delay failures are shown now.	Неудачи из-за задержки навыка теперь показываются.
+You must enter a name or character ID.	Нужно указать имя или ID персонажа.
+Reset 'Feeling' maps.	Карты «Ощущения» сброшены.
+Packet 0x%x length: %d	Длина пакета 0x%x: %d
+Unknown packet: 0x%x	Неизвестный пакет: 0x%x
+(CID:%d/AID:%d) 	(CID:%d/AID:%d) 
+Name: %s 	Имя: %s 
+Name: %s (GM:%d) | Location: %s %d %d	Имя: %s (GM:%d) | Место: %s %d %d
+Name: %s | Location: %s %d %d	Имя: %s | Место: %s %d %d
+Name: %s (GM:%d) | BLvl: %d | Job: %s (Lvl: %d)	Имя: %s (GM:%d) | Баз. ур.: %d | Профессия: %s (ур.: %d)
+Name: %s | BLvl: %d | Job: %s (Lvl: %d)	Имя: %s | Баз. ур.: %d | Профессия: %s (ур.: %d)
+Name: %s (GM:%d) | Party: '%s' | Guild: '%s'	Имя: %s (GM:%d) | Группа: '%s' | Гильдия: '%s'
+Name: %s | Party: '%s' | Guild: '%s'	Имя: %s | Группа: '%s' | Гильдия: '%s'
+Name: %s (GM)	Имя: %s (GM)
+       BLvl: %d | Job: %s (Lvl: %d)	       Баз. ур.: %d | Профессия: %s (ур.: %d)
+       Party: '%s' | Guild: '%s'	       Группа: '%s' | Гильдия: '%s'
+Name: %s | Zeny: %d	Имя: %s | Zeny: %d
+Please, enter a speed value (usage: @speed <%d-%d>).	Пожалуйста, укажи скорость (использование: @speed <%d-%d>).
+Please, enter a valid speed value (usage: @speed <%d-%d>).	Пожалуйста, укажи правильную скорость (использование: @speed <%d-%d>).
+Please, enter a speed and a player name (usage: @charspeed <speed <%d-%d>> <char name>).	Пожалуйста, укажи скорость и имя игрока (использование: @charspeed <скорость <%d-%d>> <имя>).
+Not enough zeny: @storage costs %d zeny.	Не хватает zeny: @storage стоит %d zeny.
+Not enough zeny: @gstorage costs %d zeny.	Не хватает zeny: @gstorage стоит %d zeny.
+Please, enter at least a value (usage: @model <hair ID: %d-%d> <hair color: %d-%d> <clothes color: %d-%d>).	Пожалуйста, укажи хотя бы одно значение (использование: @model <ID причёски: %d-%d> <цвет волос: %d-%d> <цвет одежды: %d-%d>).
+Please, enter a clothes color (usage: @dye/@ccolor <clothes color: %d-%d>).	Пожалуйста, укажи цвет одежды (использование: @dye/@ccolor <цвет одежды: %d-%d>).
+Please, enter a hair style (usage: @hairstyle/@hstyle <hair ID: %d-%d>).	Пожалуйста, укажи причёску (использование: @hairstyle/@hstyle <ID причёски: %d-%d>).
+Please, enter a hair color (usage: @haircolor/@hcolor <hair color: %d-%d>).	Пожалуйста, укажи цвет волос (использование: @haircolor/@hcolor <цвет волос: %d-%d>).
+%d - %s (%d,%d)	%d - %s (%d,%d)
+Please, enter a valid position (usage: @memo <memo_position:%d-%d>).	Пожалуйста, укажи правильную позицию (использование: @memo <позиция:%d-%d>).
+%s (x= %d, y= %d) %02X %02X %02X %02X %02X	%s (x= %d, y= %d) %02X %02X %02X %02X %02X
+Please, enter a valid value (usage: @str,@agi,@vit,@int,@dex,@luk <+/-adjustment>).	Пожалуйста, укажи правильное значение (использование: @str,@agi,@vit,@int,@dex,@luk <+/-изменение>).
+Because you are not authorised to warp from some maps, %d player(s) have not been recalled.	Тебе не разрешено переносить с некоторых карт, поэтому не отозвано игроков: %d.
+Map Name: %s | Players In Map: %d | NPCs In Map: %d | Chats In Map: %d	Карта: %s | Игроков на карте: %d | NPC на карте: %d | Чатов на карте: %d
+No Exp Penalty: %s | No Zeny Penalty: %s	Без штрафа опыта: %s | Без штрафа zeny: %s
+No Save (Return to last Save Point)	Без сохранения (возврат в последнюю точку сохранения)
+No Save, Save Point: %s,Random	Без сохранения, точка сохранения: %s,случайно
+No Save, Save Point: %s,%d,%d	Без сохранения, точка сохранения: %s,%d,%d
+Player '%s' (session #%d) | Location: %d,%d	Игрок '%s' (сессия #%d) | Место: %d,%d
+NPC %d: %s | Direction: %s | Sprite: %d | Location: %d %d	NPC %d: %s | Направление: %s | Спрайт: %d | Место: %d %d
+Chat %d: %s | Player: %s | Location: %d %d	Чат %d: %s | Игрок: %s | Место: %d %d
+   Users: %d/%d | Password: %s | Public: %s	   Пользователи: %d/%d | Пароль: %s | Публичный: %s
+Base Level: %d (%.3f%%) | Job Level: %d (%.3f%%)	Базовый уровень: %d (%.3f%%) | Уровень профессии: %d (%.3f%%)
+------ Cart items list of '%s' ------	------ Предметы в тележке '%s' ------
+%d %s %+d (%s %+d, id: %d)	%d %s %+d (%s %+d, id: %d)
+%d %s (%s, id: %d)	%d %s (%s, id: %d)
+%d item(s) found in %d kind(s) of items.	Найдено %d предметов %d видов.
+New warp NPC => %s	Новый NPC-портал => %s
+skill %d: %s	навык %d: %s
+Player is using %s skill tree (%d basic points)	Игрок использует дерево навыков %s (%d базовых очков)
+I do not believe the player can use that skill	Не думаю, что игрок может использовать этот навык
+player requires level %d of skill %s	игроку нужен %d уровень навыка %s
+I believe the player meets all the requirements for that skill	Думаю, игрок соответствует всем требованиям этого навыка
+The divorce has failed.. Cannot find player '%s' or his(her) partner online.	Развод не удался.. Не найден в сети игрок '%s' или его (её) партнёр.
+'%s' and his(her) partner are now divorced.	'%s' и его (её) партнёр теперь разведены.
+Cannot find player '%s' online	Игрока '%s' нет в сети
+MVP Monster: '%s'/'%s'/'%s' (%d)	MVP-монстр: '%s'/'%s'/'%s' (%d)
+Monster: '%s'/'%s'/'%s' (%d)	Монстр: '%s'/'%s'/'%s' (%d)
+ Level:%d  HP:%d  SP:%d  Base EXP:%u  Job EXP:%u	 Уровень:%d  HP:%d  SP:%d  Баз. опыт:%u  Опыт проф.:%u
+ DEF:%d  MDEF:%d  STR:%d  AGI:%d  VIT:%d  INT:%d  DEX:%d  LUK:%d	 DEF:%d  MDEF:%d  STR:%d  AGI:%d  VIT:%d  INT:%d  DEX:%d  LUK:%d
+ ATK:%d~%d  Range:%d~%d~%d  Size:%s  Race: %s  Element: %s (Lv:%d)	 ATK:%d~%d  Дальность:%d~%d~%d  Размер:%s  Раса: %s  Стихия: %s (ур:%d)
+ MVP Bonus EXP:%d  %02.02f%%	 Бонус опыта MVP:%d  %02.02f%%
+Item: '%s'/'%s'[%d] (%d) Type: %s | Extra Effect: %s	Предмет: '%s'/'%s'[%d] (%d) Тип: %s | Доп. эффект: %s
+NPC Buy:%dz%s, Sell:%dz%s | Weight: %.1f 	Покупка у NPC:%dz%s, продажа:%dz%s | Вес: %.1f 
+ - Maximal monsters drop chance: %02.02f%%	 - Наибольший шанс дропа с монстров: %02.02f%%
+Item: '%s'[%d]	Предмет: '%s'[%d]
+- Common mobs with highest drop chance (only max %d are listed):	- Обычные монстры с наибольшим шансом дропа (показано не больше %d):
+Cannot find player %s online	Игрока %s нет в сети
+eAthena Version SVN r%s	eAthena, версия SVN r%s
+%s %s %d %d	%s %s %d %d
+Autoloot is on: items with drop rates of %0.02f%% and below, free for your account. Usage: @autoloot on|off|<drop rate %%>	Автоподбор включён: предметы с шансом дропа %0.02f%% и ниже, бесплатно для твоей учётной записи. Использование: @autoloot on|off|<шанс дропа %%>
+Autoloot is off (free for your account). Usage: @autoloot on|off|<drop rate %%>	Автоподбор выключен (бесплатно для твоей учётной записи). Использование: @autoloot on|off|<шанс дропа %%>
+Autolooting items with drop rates of %0.02f%% and below.	Автоподбор предметов с шансом дропа %0.02f%% и ниже.
+%2d[%3d:%3d] %s	%2d[%3d:%3d] %s
+Invalid mob id %s!	Неверный id монстра %s!
+Mob Search... %s %s	Поиск монстра... %s %s
+[%d] %d "%s" - %s%s%s%s	[%d] %d "%s" - %s%s%s%s
+Quest [%d] (id %d) cancelled.	Квест [%d] (id %d) отменён.
+  - %s: %d / %d	  - %s: %d / %d
+Item not found: %s	Предмет не найден: %s
+Vendors selling %s:	Продавцы %s:
+  ...(+%d more)	  ...(ещё %d)
+Your buying list is full (%d slots from Vending level).	Твой список скупки полон (%d мест по уровню Vending).
+Added: %s x%d @ %dz  (%d/%d slots). Use '@buystore open <title>' when ready.	Добавлено: %s x%d @ %dz  (%d/%d мест). Когда будешь готов: '@buystore open <название>'.
+Buying store #%d open ("%s"), budget left %dz:	Магазин скупки #%d открыт ("%s"), остаток бюджета %dz:
+  %s x%u @ %dz	  %s x%u @ %dz
+Not enough zeny to back the buying store (need %.0f, you have %d).	Не хватает zeny для магазина скупки (нужно %.0f, у тебя %d).
+Buying store #%d opened with %d item(s), budget %dz. Buyers: @sellto %d <itemID> <amount>.	Магазин скупки #%d открыт, предметов: %d, бюджет %dz. Покупателям: @sellto %d <itemID> <количество>.
+Buying store #%d by %s @ %s %d,%d "%s":	Магазин скупки #%d игрока %s @ %s %d,%d "%s":
+  [%d] %s  wants x%u @ %dz	  [%d] %s  нужно x%u @ %dz
+Sold %s x%d for %dz.	Продано %s x%d за %dz.
+%s (aid %d, IP %s): %u.%02u ticks/s, online %u min, walk pad %s - %s	%s (aid %d, IP %s): %u.%02u тик/с, в сети %u мин, walk pad %s - %s
+@whobot: %d of %d online: %d tick more than %u.%02u/s, %d walk like OpenKore and tick under %u.%02u/s (%d online over a minute).	@whobot: %d из %d в сети: %d тикают чаще %u.%02u/с, %d ходят как OpenKore и тикают реже %u.%02u/с (%d в сети больше минуты).
+Active title: %s	Активный титул: %s
+Mob not found: %s	Монстр не найден: %s
+[%s] (id %d)	[%s] (id %d)
+[Status] %s: %ds	[Состояние] %s: %dс
+[Status] SC#%d: %ds	[Состояние] SC#%d: %dс
+[CD] %s: %ds	[Перезарядка] %s: %dс
+Can't show Boss mobs!	Боссов показывать нельзя!
+HP : %d/%d - SP : %d/%d	HP : %d/%d - SP : %d/%d
+ATK : %d - MATK : %d~%d	ATK : %d - MATK : %d~%d
+Hungry : %d - Intimacy : %u	Голод : %d - Близость : %u
+Stats: Str %d / Agi %d / Vit %d / Int %d / Dex %d / Luk %d	Характеристики: Str %d / Agi %d / Vit %d / Int %d / Dex %d / Luk %d
+Homunculus growth stats (Lv %d %s):	Рост гомункула (ур. %d %s):
+Max HP: %d (%d~%d)	Макс. HP: %d (%d~%d)
+Max SP: %d (%d~%d)	Макс. SP: %d (%d~%d)
+Str: %d (%d~%d)	Str: %d (%d~%d)
+Agi: %d (%d~%d)	Agi: %d (%d~%d)
+Vit: %d (%d~%d)	Vit: %d (%d~%d)
+Int: %d (%d~%d)	Int: %d (%d~%d)
+Dex: %d (%d~%d)	Dex: %d (%d~%d)
+Luk: %d (%d~%d)	Luk: %d (%d~%d)
+Please, enter a job and a player name (usage: #job/#jobchange <job ID> <char name>).	Пожалуйста, укажи профессию и имя игрока (использование: #job/#jobchange <ID профессии> <имя>).
+Please, enter a player name (usage: #petrename <char name>).	Пожалуйста, укажи имя игрока (использование: #petrename <имя>).
+Please, enter a valid value (usage: 	Пожалуйста, укажи правильное значение (использование: 
+Please, enter a player name (usage: #stats <char name>).	Пожалуйста, укажи имя игрока (использование: #stats <имя>).
+Please, enter a player name (usage: #reset <charname>).	Пожалуйста, укажи имя игрока (использование: #reset <имя>).
+Please, enter valid options and a player name (usage: #option <param1> <param2> <param3> <charname>).	Пожалуйста, укажи правильные параметры и имя игрока (использование: #option <param1> <param2> <param3> <имя>).
+Please, enter a valid save point and a player name (usage: #save <map> <x> <y> <charname>).	Пожалуйста, укажи правильную точку сохранения и имя игрока (использование: #save <карта> <x> <y> <имя>).
+You are not authorised to set this map as a save map.	Тебе не разрешено делать эту карту точкой сохранения.
+Usage: @spiritball <number: 0-1000>) <CHARACTER_NAME>.	Использование: @spiritball <число: 0-1000>) <ИМЯ_ПЕРСОНАЖА>.
+Please, enter a player name (usage: #itemlist <char name>).	Пожалуйста, укажи имя игрока (использование: #itemlist <имя>).
+No item found on this player.	У этого игрока предметов не найдено.
+usage: #effect <type+> <target>.	использование: #effect <тип+> <цель>.
+No item found in the storage of this player.	В хранилище этого игрока предметов не найдено.
+This player has no storage.	У этого игрока нет хранилища.
+Please, enter an item name/id (usage: #item <item name or ID> <quantity> <char name>).	Пожалуйста, укажи название/id предмета (использование: #item <название или ID> <количество> <имя>).
+Usage: #warp/#rura/#rura+ <mapname> <x> <y> <char name>	Использование: #warp/#rura/#rura+ <карта> <x> <y> <имя>
+You are not authorised to warp someone to this map.	Тебе не разрешено переносить кого-то на эту карту.
+You are not authorised to warp this player from its actual map.	Тебе не разрешено переносить этого игрока с его текущей карты.
+Please, enter a number and a player name (usage: #zeny <zeny> <name>).	Пожалуйста, укажи число и имя игрока (использование: #zeny <zeny> <имя>).
+Usage: #fakename <char name> <fake name>.	Использование: #fakename <имя персонажа> <вымышленное имя>.
+Or: #fakename <char name> to disable.	Или: #fakename <имя персонажа>, чтобы отключить.
+Character does not has a fake name.	У персонажа нет вымышленного имени.
+Please, enter a level adjustment and a player name (usage: #baselvl <#> <nickname>).	Пожалуйста, укажи изменение уровня и имя игрока (использование: #baselvl <#> <имя>).
+Please, enter a level adjustment and a player name (usage: #joblvl <#> <nickname>).	Пожалуйста, укажи изменение уровня и имя игрока (использование: #joblvl <#> <имя>).
+Please, enter a quest skill number and a player name (usage: #questskill <#:0+> <nickname>).	Пожалуйста, укажи номер квестового навыка и имя игрока (использование: #questskill <#:0+> <имя>).
+Please, enter a quest skill number and a player name (usage: @charlostskill <#:0+> <char_name>).	Пожалуйста, укажи номер квестового навыка и имя игрока (использование: @charlostskill <#:0+> <имя>).
+Please, enter a player name (usage: @charskreset <charname>).	Пожалуйста, укажи имя игрока (использование: @charskreset <имя>).
+Please, enter a player name (usage: @charstreset <charname>).	Пожалуйста, укажи имя игрока (использование: @charstreset <имя>).
+Please, enter a number and a player name (usage: @charskpoint <amount> <name>).	Пожалуйста, укажи число и имя игрока (использование: @charskpoint <количество> <имя>).
+Please, enter a number and a player name (usage: @charstpoint <amount> <name>).	Пожалуйста, укажи число и имя игрока (использование: @charstpoint <количество> <имя>).
+Please, enter a player name (usage: @charchangesex <name>).	Пожалуйста, укажи имя игрока (использование: @charchangesex <имя>).
+Please, enter a player name (usage: #feelreset <charname>).	Пожалуйста, укажи имя игрока (использование: #feelreset <имя>).
+Name: %s | BLvl: %d | Job: %s (Lvl: %d) | HP: %d/%d | SP: %d/%d	Имя: %s | Баз. ур.: %d | Профессия: %s (ур.: %d) | HP: %d/%d | SP: %d/%d
+STR: %d | AGI: %d | VIT: %d | INT: %d | DEX: %d | LUK: %d | Zeny: %d %s	STR: %d | AGI: %d | VIT: %d | INT: %d | DEX: %d | LUK: %d | Zeny: %d %s
+------ Items list of '%s' ------	------ Предметы '%s' ------
+%d %s %+d (%s %+d, id: %d) %s	%d %s %+d (%s %+d, id: %d) %s
+%d %s (%s, id: %d) %s	%d %s (%s, id: %d) %s
+------ Storage items list of '%s' ------	------ Предметы в хранилище '%s' ------
