@@ -3681,7 +3681,7 @@ static int lang_ntmpl[LANG_COUNT], lang_maxtmpl[LANG_COUNT];
 static char lang_spec(const char* f, const char** end)
 {
 	f++;
-	while( *f && strchr("-+ #0", *f) ) f++;
+	while( *f && strchr("-+#0", *f) ) f++;	// not the ' ' flag: "50% off" / "and % progress" are plain text
 	while( ISDIGIT(*f) ) f++;
 	if( *f == '.' ) { f++; while( ISDIGIT(*f) ) f++; }
 	while( *f && strchr("hlLqjzt", *f) ) f++;
