@@ -24351,3 +24351,1503 @@ worthy opponent...	достойный соперник...
 Bwah Hah Hah!	Бва-ха-ха!
 You lose!	Ты проиграл!
 Still...	И всё же...
+chance?	?
+That was too	Было слишком
+close for comfort...	близко...
+I almost chose Rock...	Я чуть не выбрал камень...
+Scissors...!	Ножницы...!
+BAM...!	БАХ...!
+Smashed you up!	Разгромил тебя!
+Who's your daddy?!	Кто здесь главный?!
+It can't be...!	Не может быть...!
+I've spent seven years training to get a black belt in this game!	Я семь лет тренировался, чтобы получить чёрный пояс в этой игре!
+Uh oh...	Ой-ой...
+Looks like	Похоже,
+you've got the	у тебя
+eye of the tiger.	глаз тигра.
+It may be a tie,	Пусть будет ничья,
+But next time...	Но в следующий раз...
+I will crush you.	я тебя раздавлю.
+That's fine...	Ничего...
+I understand if you're a little intimidated to take on ^7A378BThe Master^000000.	Понимаю, если ты немного боишься бросить вызов ^7A378BМастеру^000000.
+[Ogleson]	[Оглсон]
+That blueish glow around you! You're really, really strong! That's soooo cool! You must not be afraid of anything, not even Desert Wolves.	Это голубое сияние вокруг тебя! Ты правда очень сильный! Это та-а-ак круто! Ты, наверное, ничего не боишься, даже Desert Wolf.
+Everyone must like you!	Тебя, наверное, все любят!
+If you have to go through the desert, you have to look out for the Desert Wolves. Those things are so mean and vicious...	Если придётся идти через пустыню, остерегайся Desert Wolf. Они такие злые и свирепые...
+Those wolves are always traveling around in a pack. If they find that you're threatening one of them, you'll have to take all of them on.	Эти волки всегда ходят стаей. Если они решат, что ты угрожаешь одному из них, придётся сражаться со всеми.
+I'm just so glad that, somehow, they keep those wild creatures out of the city. Otherwise, none of us would be able to sleep at night.	Я так рада, что как-то удаётся держать этих диких зверей подальше от города. Иначе никто из нас не смог бы спать по ночам.
+[Silas]	[Сайлас]
+I work in the trading business, so I always have to cross the hot, dry Morroc Desert on business.	Я занимаюсь торговлей, так что мне постоянно приходится пересекать жаркую, сухую пустыню Morroc по делам.
+One time, while I was in the middle of the desert, I was so thirsty that I caught a cactus. As you may know, you can find water inside of those things.	Однажды посреди пустыни мне так хотелось пить, что я схватил кактус. Как ты, наверное, знаешь, у них внутри есть вода.
+But before I was able to cut it, it slapped me! Then it shot me in the arse with all these needles. Man, did that smart!	Но не успел я его разрезать, как он дал мне пощёчину! А потом выстрелил мне в зад кучей иголок. Ох и жгло же!
+The worst part of it all? I had to buy some Holy Water from a stingy Merchant. Man, I hate it when they know Overcharge!	А хуже всего? Пришлось покупать Holy Water у скупого торговца. Ох, ненавижу, когда они знают Overcharge!
+Later, I learned that it wasn't a normal cactus I found, but the monster we call 'Muka.' So, try to bring water on your long trips, it might save you some pain.	Позже я узнал, что это был не обычный кактус, а монстр, которого мы зовём «Muka». Так что старайся брать воду в дальние поездки, это может уберечь тебя от боли.
+[Lapidary]	[Ювелир]
+The undisputed queen of jewels has to be the Diamond. After looking at it just once, no one can deny its beauty.	Бесспорная королева драгоценностей — это Diamond. Взглянув на него хоть раз, никто не станет отрицать его красоту.
+Many factors determine its value, but the most important thing is its size.	Его ценность определяет много факторов, но самый важный — размер.
+It should also be a perfect crystal, not cracked or chipped, if you want to sell the Diamond for a lot of zeny.	А ещё он должен быть идеальным кристаллом, без трещин и сколов, если хочешь продать Diamond за много zeny.
+[Trevor]	[Тревор]
+Hey guy.	Эй, приятель.
+What are you doing here all the way in Morroc? You know, this place is full of Thieves, Rogues and Assassins, right?	Что ты делаешь аж здесь, в Morroc? Ты же знаешь, что здесь полно воров, разбойников и убийц, да?
+Heh heh~	Хе-хе~
+I guess that means you fit right in! It's nice to be in your element, don't you agree?	Наверное, это значит, что ты здесь как раз на своём месте! Приятно быть в своей стихии, согласен?
+Wait a second...	Постой...
+Only people of bravery, or maybe even greed, would wander around here for fun. You must be an adventurer, right?	Только смельчаки, а может, и жадины бродят здесь ради развлечения. Ты, наверное, искатель приключений, да?
+Anyway, there's this dagger that brings incredible luck to however possesses it. Luck... I'm use we can all use more of that. Supposedly, the Thief that used to own it has never been caught!	Как бы то ни было, есть такой кинжал, который приносит невероятную удачу тому, кто им владеет. Удача... уверен, всем нам её не помешает побольше. Говорят, вора, который когда-то им владел, так и не поймали!
+I guess that could be a helpful tip to someone like you.	Думаю, такому, как ты, этот совет пригодится.
+There's some guy around here that's making these toootally funky hats. Yeah, they're pretty weird.	Здесь есть один тип, который делает вот такие безумно чудные шляпы. Ага, они довольно странные.
+Supposedly, he's studied science, and he's making these hats that you can wear to beat the heat on hot days. But the way they look is totally ridiculous.	Говорят, он изучал науку и делает эти шляпы, чтобы спасаться от жары в жаркие дни. Но вид у них совершенно нелепый.
+Actually, to tell the truth, some of them might actually be cute. But I saw someone leave him wearing a fish on his head! It was soooo weird!	Вообще-то, по правде говоря, некоторые из них даже милые. Но я видел, как от него вышел кто-то с рыбой на голове! Это было та-а-ак странно!
+[Syvia]	[Сильвия]
+The fields of Rune-Midgard are infested with wild and dangerous monsters that threaten the lives of traveling adventurers...	Поля Rune-Midgard кишат дикими и опасными монстрами, которые угрожают жизни странствующих искателей приключений...
+But, you've got to admit a bunch of them are soooo cute!	Но признай, куча из них та-а-ак милые!
+You know, like how Spore sticks out its tongue after you kill it, or how little Picky wears that tiny egg shell sometimes?	Ну знаешь, как Spore высовывает язык, когда его убиваешь, или как маленький Picky иногда носит крошечную скорлупку?
+And you certainly can't deny that ^F08080Poring^000000 is the cutest of them all!	И уж точно не поспоришь, что ^F08080Poring^000000 самый милый из всех!
+What about Angeling?	А Angeling?
+How about Ghostring?	А Ghostring?
+Quit Conversation	Закончить разговор
+Ooh! Angeling is even cuter! It's just like Poring, except it has angel wings! Of course, I don't know if they can actually fly...	О-о! Angeling ещё милее! Он как Poring, только с ангельскими крылышками! Правда, не знаю, умеют ли они на самом деле летать...
+Angelings are rarely seen, but can be found among large groups of Porings living in one of the fields south of Prontera.	Angeling редко встречаются, но их можно найти среди больших групп Poring на одном из полей к югу от Prontera.
+Angeling is a high level monster with Holy property, so it's immune to most magic, aside from spells that have Neutral or Shadow attack properties.	Angeling — монстр высокого уровня со святым свойством, так что он невосприимчив к большей части магии, кроме заклинаний нейтрального или тёмного свойства.
+Hehe~ Don't you think I know a lot about Porings? I love them soooo much~	Хи-хи~ Правда ведь, я много знаю о Poring? Я та-а-ак их люблю~
+Ghostring?!	Ghostring?!
+Yeah, that	Да, этот
+little guy	малыш
+is kind of... 	какой-то... 
+gnarly looking.	жуткий на вид.
+Ghostring is an evil ghost Poring. It's rarely seen, but can be found among mass groups of Porings living in one of the fields south of Prontera.	Ghostring — злой призрак-Poring. Он редко встречается, но его можно найти среди больших групп Poring на одном из полей к югу от Prontera.
+Ghostring is a high-leveled monster with the Ghost property, so it can withstand all physical attacks.	Ghostring — монстр высокого уровня со свойством призрака, так что он выдерживает все физические атаки.
+Damage can only be caused to Ghostring through magic spells or weapons with an a specific property.	Нанести урон Ghostring можно только магией или оружием с определённым свойством.
+Huh?! Where are you going? I was just about to tell you how cute Porings are! W-Wait~!	А?! Куда ты? Я же как раз собиралась рассказать, какие милые Poring! П-подожди~!
+[Akira]	[Акира]
+When you walk through the desert about one map North and 3 maps East, you'll find the entrance to Ant Hell.	Если пройти через пустыню примерно одну карту на север и 3 карты на восток, найдёшь вход в Ant Hell.
+Ant Hell?	Ant Hell?
+Ants?	Муравьи?
+Ant Hell seems to be a colony of giant ant monsters. If you wander in there, look out. They can be pretty dangerous.	Ant Hell, похоже, колония гигантских муравьёв-монстров. Если забредёшь туда, будь осторожен. Они бывают довольно опасны.
+Giearth, the elderly fairy, also roams around Ant Hill mining for Ores. If you bother him, you'll be in trouble, so watch out for him too.	Giearth, старый фейри, тоже бродит по Ant Hill, добывая руду. Если его потревожишь, будут проблемы, так что и его остерегайся.
+To get to Ant Hell, you can head east till you see the bridge which connects to the Payon Forest. In the map right before that bridge, head north to find the entrance to Ant Hell.	Чтобы добраться до Ant Hell, иди на восток, пока не увидишь мост к лесу Payon. На карте прямо перед этим мостом иди на север — там вход в Ant Hell.
+Ant Hell is swarming with Ant monsters. You'll notice that they all classed with different names.	Ant Hell кишит муравьями-монстрами. Заметишь, что у них разные имена по рангу.
+Andre is the weakest, Piere is comparatively average, and Deniro is the strongest Ant. Keep that in mind so you can fight the Ants suitable to your level.	Andre самый слабый, Piere средний, а Deniro самый сильный. Помни это, чтобы сражаться с муравьями по своему уровню.
+Oh, and you should be especially careful not to drop items. Those ants will grab anything on the ground in a flash!	О, и особенно берегись, чтобы не уронить предметы. Эти муравьи мигом хватают всё, что лежит на земле!
+[Timmy]	[Тимми]
+Unbeatable in man-to-man fights, Assassins always overcome their enemies! Erm, always overcome their enemies without a trace.	Непобедимые в поединках, ассасины всегда одолевают врагов! Э-э, всегда одолевают врагов, не оставляя следа.
+Say what?	Что-что?
+Where I can find the Assassin clan?	Где найти клан ассасинов?
+I hear Assassins practice killing people, quietly and stealthfully of course, everyday! I want to become one so bad!	Говорят, ассасины каждый день тренируются убивать людей, конечно, тихо и незаметно! Я так хочу стать одним из них!
+I left home three months ago, and have been searching for their secret base ever since. Are they really that invisible?!	Я ушёл из дома три месяца назад и с тех пор ищу их тайную базу. Неужели они настолько невидимые?!
+Well, I hear that if you leave this town and go 2 maps east, and then 2 maps South, you should be able to find it.	Ну, я слышал, что если выйти из города и пройти 2 карты на восток, а потом 2 карты на юг, то её можно найти.
+The 'Mirage Tower,' the head building of Sograt Desert, is supposed to appear in this awesome sandstorm! But, I still haven't found it.	«Башня миража», главное сооружение пустыни Sograt, будто бы появляется в этой невероятной песчаной буре! Но я до сих пор её не нашёл.
+If you find them, and the clan master thinks you're qualified, you can become an Assassin! Or, at least, I think...	Если найдёшь их и мастер клана решит, что ты достоин, можешь стать ассасином! По крайней мере мне так кажется...
+Oh..!	О..!
+And I hear the coolest Assassin of them all is the Assassin Cross! But, that's even a bigger mystery~	А ещё говорят, что самый крутой из всех ассасинов — Assassin Cross! Но это ещё большая тайна~
+Assassin is one of the advanced jobs for Thief, and specializes in fighting with Neutral and Poison property attacks.	Ассасин — одна из высших профессий вора, он специализируется на атаках нейтрального и ядовитого свойства.
+They're also very sneaky! I hear that they're able to cloak so that no one can see them!	А ещё они очень хитрые! Говорят, они умеют маскироваться так, что их никто не видит!
+[Dimitri]	[Дмитрий]
+Man, this place is so hot! You would think they would sell Deodorant, maybe even some cologne in this city, but noooooo...	Ох, здесь так жарко! Казалось бы, в этом городе должны продавать дезодорант, а может, и одеколон, но не-е-ет...
+The desert?!	Пустыня?!
+It's definitely	Там безусловно
+much hotter than	гораздо жарче, чем
+this city.	в этом городе.
+Still, you can sit down and take a rest whenever you need to and your ass won't burn. I guess the Morroc sand doesn't conduct heat as much as it should.	И всё же можно сесть и отдохнуть когда угодно, и зад не обожжёшь. Наверное, песок Morroc проводит тепло не так, как должен.
+I mean, when I sit down, it does feel ^EE2C2Cpleasantly toasty^000000. I get almost a guilty sensation when I do that.	То есть когда я сажусь, становится ^EE2C2Cприятно тепленько^000000. Аж немного стыдно от этого.
+Try it when you're in the desert sometime. You'll see that you can still recover your HP and SP.	Попробуй как-нибудь в пустыне. Увидишь, что и там можно восстанавливать HP и SP.
+When you're tired, just drink a Potion. Those things taste great!	Когда устанешь, просто выпей зелье. Они такие вкусные!
+I know, the Pharmacist who can make them always says ^EE3B3BDon't drink too much, it's abuse, blah blah blah^000000, but whatever.	Знаю, фармацевт, который их делает, всегда говорит ^EE3B3BНе пей слишком много, это злоупотребление, бла-бла-бла^000000, но плевать.
+Red Potions have become steadily popular since they're so affordable, even though they only recover a little bit of HP.	Red Potion становятся всё популярнее, потому что они такие доступные, хоть и восстанавливают совсем немного HP.
+Just know that you should try to carry Potions in case you run into some sort of crazy situation, alright?	Просто знай: стоит носить зелья на случай какой-нибудь безумной ситуации, ладно?
+Sometimes 'Milk' comes out of 'PecoPeco's Egg.' Now...	Иногда из «PecoPeco Egg» выпадает «Milk». Ну...
+I may not be a man of science, but how is that even possible?	Может, я и не учёный, но как такое вообще возможно?
+I mean, did the Milk come prepackaged with the egg, or did it get in there somehow?	То есть молоко было упаковано вместе с яйцом, или как-то туда попало?
+[Armani]	[Армани]
+I really saw it...	Я правда видел его...
+The Fly Lord!	Повелителя мух!
+Why doesn't anyone	Почему никто
+believe me?!	мне не верит?!
+The Fly Lord?!	Повелитель мух?!
+Isn't that a book?	Разве это не книга?
+Yes, yes! I'm talking about the Dragon Fly, master of all flies!	Да, да! Я о Dragon Fly, повелителе всех мух!
+It's much stronger than the other flies, and when you kill it, there's even a chance that you might earn a ^880000Clip^000000 item!	Он гораздо сильнее других мух, и если его убить, есть даже шанс получить предмет ^880000Clip^000000!
+You can insert certain monster cards into the Clip item. Those Clip accessories seem pretty valuable to you adventurers...	В Clip можно вставлять определённые карты монстров. Эти аксессуары Clip, похоже, довольно ценные для вас, искателей приключений...
+Anyhow, why don't you go search for it? I'm sure if you're lucky, you'll find a Dragon Fly around here!	Как бы то ни было, почему бы тебе не поискать его? Уверен, если повезёт, найдёшь Dragon Fly где-то здесь!
+Yes, it is.	Да, книга.
+It's a pretty good novel, even though 'The Fly Lord' isn't really the exact title. It's actually Lord of the--Wait, why are we talking about this?	Довольно хороший роман, хоть «Повелитель мух» и не совсем точное название. На самом деле это «Властелин--» Постой, чего это мы об этом говорим?
+[Phlanette]	[Фланетта]
+Morroc is located in an extremely dry region, surrounded by desert. No place in the world is as hot as Morroc.	Morroc расположен в крайне засушливом краю, окружённом пустыней. Нигде в мире не бывает так жарко, как в Morroc.
+Tell me about the desert.	Расскажи о пустыне.
+You want to	Хочешь
+know about	узнать о
+the desert?	пустыне?
+Well, um...	Ну, э-э...
+Due to low annual rainfall, low humidity and high evaporation rate, little vegetation can be found in the desert.	Из-за малого количества осадков, низкой влажности и сильного испарения в пустыне мало растительности.
+Nonetheless, there are a few hardy plants that can survive and grow in the desert. I learned all that in the Juno Library.	Однако есть несколько выносливых растений, которые могут выжить и расти в пустыне. Я всё это узнала в библиотеке Juno.
+Unfortunately some of those plants growing around Morroc have been mutated into monsters. One of those is Muka, the mutated cactus.	К сожалению, некоторые из растений вокруг Morroc мутировали в монстров. Одно из них — Muka, кактус-мутант.
+Although it can be pretty uncomfortable for us, other creatures can thrive in the desert near Morroc.	Хоть нам здесь довольно неуютно, другие существа могут процветать в пустыне возле Morroc.
+[Old Scholar]	[Старый учёный]
+I've devoted my life to researching the mysterious pyramids near Morroc. I haven't been able to concretely confirm anything yet, but...	Я посвятил жизнь исследованию таинственных пирамид возле Morroc. Пока ничего конкретно подтвердить не удалось, но...
+I'm sure that the largest pyramid contains the tomb of the ancient king, Osiris! I'm willing to stake my life on it!	Я уверен, что в самой большой пирамиде гробница древнего царя Osiris! Готов поставить на это собственную жизнь!
+According to my notes, Osiris, one of the greatest kings in history, sleeps eternally within the depths of that pyramid. If only I were younger, I could see it for myself...	Согласно моим записям, Osiris, один из величайших царей в истории, вечно спит в глубинах той пирамиды. Будь я моложе, увидел бы это своими глазами...
+Do I smell...?	Не чую ли я...?
+It is! That's the scent of ^993300Tiger's Footskin^000000!	Так и есть! Это запах ^993300Tiger's Footskin^000000!
+One glance at it can restore your strength, one sniff and your blood boils with vigorous pleasure...	Один взгляд на неё восстанавливает силы, один вдох — и кровь кипит от бодрого наслаждения...
+Just one bite... Will revive my virility!!!! The Tiger's Footskin~!! Ohhhh! Ohh My God !! Please!!! Please give me that... Please...	Всего один укус... И вернётся моя мужская сила!!!! Tiger's Footskin~!! О-о-о! Боже мой !! Пожалуйста!!! Пожалуйста, дай мне её... Пожалуйста...
+If you gave it to me, I would give you absolutely nothing in return. ^EE0000Nothing at all^000000...	Если бы ты мне её дал, я бы не дал тебе взамен совсем ничего. ^EE0000Ровным счётом ничего^000000...
+I guess it'll be up to the younger generation to explore the mysteries of the past firsthand...	Наверное, исследовать тайны прошлого своими глазами придётся молодому поколению...
+[Hashisid]	[Хашисид]
+Assassins are trained to approach their enemies steathily, as well as to shroad their intent. For this purpose, we never look our targets in the eye.	Ассасинов учат приближаться к врагам незаметно и скрывать свои намерения. Поэтому мы никогда не смотрим цели в глаза.
+Notion of Assassin	Понятие ассасина
+Assassins may be commonly known as infiltrators and murderers who kill without remorse.	Ассасинов обычно считают лазутчиками и душегубами, которые убивают без жалости.
+In actuality, the Assassin clan is forbidden to harm innocent people, or at least, not without good reason.	На самом деле клану ассасинов запрещено вредить невинным людям, по крайней мере без веской причины.
+Our true directive is to assassinate evil creatures, and to use our stealth to gather intelligence for the good of all Rune-Midgard.	Наша истинная задача — уничтожать злых существ и, пользуясь скрытностью, собирать сведения на благо всего Rune-Midgard.
+Once upon a time, our ancestors would smoke tobacco before performing their duties.	Когда-то наши предки курили табак перед выполнением заданий.
+However, we no longer do so, since insect or animal monsters are very senstive to the smell.	Однако теперь мы этого не делаем, потому что монстры-насекомые и животные очень чувствительны к запаху.
+There are many factors that contribute to successful stealth. Depending on your opponent, it's not enough to just be invisible sometimes...	Успешная скрытность зависит от многих факторов. В зависимости от противника, иногда мало быть просто невидимым...
+[La Conte]	[Ла Конте]
+Once Thiefs are promoted to Assassins, they will be able to vary their battle style.	Став ассасинами, воры могут разнообразить свой стиль боя.
+There are 2 main battle styles available to Assassins. They may either wield dual daggers, or fight with a set of Katars.	Ассасинам доступны 2 основных стиля боя. Они могут сражаться двумя кинжалами или катарами.
+Specialty of Katar	Особенности катара
+Specialty of Dual Daggers	Особенности двух кинжалов
+A set of Katars is worn on both of the hands, and allows Assassins to quickly slash their enemies.	Катары надевают на обе руки, и они позволяют ассасинам быстро рубить врагов.
+Anyone can actually buy a basic set of Katars in Morroc somewhere. Of course, only Assassins can use them.	Обычные катары может купить кто угодно где-то в Morroc. Конечно, пользоваться ими могут только ассасины.
+The right Katar usually does more damage, while the left Katar is used for the follow-through.	Правый катар обычно наносит больше урона, а левый — для добивания.
+But since Katars are equipped on both hands, you can't equip a shield or an extra weapon.	Но так как катары надевают на обе руки, щит или дополнительное оружие взять нельзя.
+Compared to Dual Daggers, Katars have faster attack speed. Also, the ^663399Sonic Blow^000000 skill can only be used with Katars.	По сравнению с двумя кинжалами, у катаров выше скорость атаки. К тому же умение ^663399Sonic Blow^000000 работает только с катарами.
+You can learn the Sonic Blow skill at ^663399Level 4 Katar Mastery^000000. If you're an Assassin, it's a handy skill to know.	Умение Sonic Blow можно изучить при ^663399Katar Mastery 4 уровня^000000. Если ты ассасин, это полезное умение.
+Dual Daggers enables you to equip 2 different kinds of Daggers at the same time.	Два кинжала позволяют держать 2 разных кинжала одновременно.
+Of course, there are other weapons you can equip aside from daggers, but they'll probably be lacking in attack speed.	Конечно, кроме кинжалов можно взять и другое оружие, но, наверное, скорости атаки будет не хватать.
+Also, without a dagger in your right hand, you won't be able to use the ^663399Double Attack^000000 skill.	Кроме того, без кинжала в правой руке не получится использовать умение ^663399Double Attack^000000.
+So with Dual Daggers, you would have a double attack with the right hand dagger, and a single attack with your left hand weapon.	Так что с двумя кинжалами ты наносишь двойной удар правым кинжалом и одинарный — оружием в левой руке.
+So that's three strikes in one blow! You can't argue against that kind of damage!	Итого три удара за раз! С таким уроном не поспоришь!
+Hopefully you will make good use of the weapons at your disposal. Remember the importance of strategy and planning your attacks.	Надеюсь, ты умело будешь пользоваться своим оружием. Помни, как важны стратегия и планирование атак.
+What are you going to order?	Что будете заказывать?
+Vemillion the Beach	Вермильон «Пляж»
+Nothing.	Ничего.
+Here you go.	Прошу.
+Fruits are major ingredients,	Фрукты — главные ингредиенты,
+but don't drink too much.	но не пейте слишком много.
+Are you asking me to give it for free?	Вы просите дать это даром?
+You are one crazy person.	Вы какой-то сумасшедший.
+Don't even think about drinking if you don't have 1,000 zeny.	Даже не думайте пить, если у вас нет 1,000 zeny.
+Meeting a dead man is basically	Встретить мертвеца, по сути,
+impossible.	невозможно.
+Even if you met one,	Даже если бы вы его встретили,
+he would not have the full memory of his life.	у него не было бы полной памяти о своей жизни.
+But if you brought a thing that he	Но если бы вы принесли вещь, которую он
+used to keep in his life,	хранил при жизни,
+it would be possible to retrieve his memory of the life.	можно было бы вернуть ему память о жизни.
+Of course, we can confirm this theory only	Конечно, проверить эту теорию можно лишь,
+when we meet a dead man.	когда встретим мертвеца.
+[Assassin Guardian]	[Страж ассасинов]
+Hmmm..........	Хм..........
+Hmmm... you shouldn't be here.....	Хм... тебе здесь не место.....
+You're trespassing on forbidden grounds.......	Ты вторгся на запретную землю.......
+[Kirz]	[Кирц]
+Humans are not allowed here!	Людям сюда нельзя!
+Living things-! are not	Живым-! сюда
+allowed to pass!	не пройти!
+[Spirit]	[Дух]
+Welcome to my world...	Добро пожаловать в мой мир...
+This land we call....	Эту землю мы зовём....
+Niflheim....	Niflheim....
+[Gigantia]	[Гигантия]
+The Lord of Death always sees everything...	Повелитель смерти всегда всё видит...
+[Feline]	[Кошка]
+Why are you in this dangerous village?	Зачем ты в этой опасной деревне?
+Better go back fast...	Лучше скорее возвращайся...
+[Dead Cock]	[Мёртвый петух]
+I was eaten by humans when alive,	При жизни меня съели люди,
+now it's my turn to eat you! Gugugugu~	теперь моя очередь есть тебя! Гу-гу-гу-гу~
+Aaah, I can't believe there's such a world after death, gugugu	А-а, не верится, что после смерти есть такой мир, гу-гу-гу
+[Vampire Bat]	[Летучая мышь-вампир]
+Alive or dead, human blood	Живая или мёртвая, человеческая кровь
+is always the tastiest!	всегда самая вкусная!
+What? You want your blood	Что? Хочешь, чтобы я выпил
+to be sucked by me? Nice nice-!	твою кровь? Отлично, отлично-!
+[Alakina Ann]	[Алакина Энн]
+Where, is this place? I just woke up	Где это я? Я только что проснулась
+and found myself here... mommy...	и оказалась здесь... мама...
+have you seen my mommy, hmm? ... sob...	вы не видели мою маму, а? ... всхлип...
+I want to go home...	Я хочу домой...
+About the witch...	О ведьме...
+About the curse...	О проклятии...
+Stop conversation	Закончить разговор
+A witch? I don't know any witches...	Ведьма? Я не знаю никаких ведьм...
+although I read about them in storybooks,	хоть я читала о них в сказках,
+but I don't know if they're real or not,	но не знаю, настоящие ли они,
+must be really scary if she is real...	было бы очень страшно, если бы она была настоящая...
+But why is it so cold?	Но почему так холодно?
+Aren't you cold, brother? Wierd... Hu~	Тебе не холодно, братик? Странно... Ху~
+Aren't you cold, sister? Wierd... Hu~	Тебе не холодно, сестричка? Странно... Ху~
+I miss my warm home,	Я скучаю по тёплому дому,
+Can you help me please? Hmmm? Hmmm?	Поможете мне, пожалуйста? Хм? Хм?
+Curse... My grandma told me	Проклятие... Бабушка говорила мне,
+she has a way to avoid any curse	что знает, как избежать любого проклятия,
+unlifteable by holy blessings...	которое не снимут святые благословения...
+Klaatu...	Klaatu...
+Verata.....	Verata.....
+And... something... something... what was it?	А дальше... что-то... что-то... что же там было?
+I can't remember the last one.	Не помню последнее.
+She said if you can pronounce these magic words	Она говорила, что если произнести эти волшебные слова,
+to escape a cursed fate.	можно избежать проклятой судьбы.
+Now I can't remember what she said was important...	А теперь я не помню, что она говорила важного...
+looks like I forgot them too.	похоже, я их тоже забыла.
+So cold... so cold... I wish I could	Так холодно... так холодно... Хотела бы я
+go home... if you can please take me with you...	пойти домой... если можно, возьмите меня с собой...
+it's too scary here...	здесь так страшно...
+please.... help me....	пожалуйста.... помогите....
+[Ashe Bruce]	[Эш Брюс]
+I feel a strong curse on youaaaahhhhh	Я чувствую на тебе сильное проклятие-е-е-е-е
+I shall deny your existanceahhhhhhh	Я отрицаю твоё существование-е-е-е
+Turn back or you will dieeeaaaahhhh	Поворачивай назад, или умрёшь-ш-ш-ш
+Don't touch my boookkssaaaahhhh	Не трогай мои книги-и-и-и
+Pick up 1st book	Взять 1-ю книгу
+Pick up 2nd book	Взять 2-ю книгу
+Pick up 3rd book	Взять 3-ю книгу
+Leave silently	Тихо уйти
+Don't you touch my bookssssahhh!!	Не смей трогать мои книги-и-и!!
+Ahahaha, I curse you for being bitten, torn and clawed at!!	А-ха-ха-ха, проклинаю тебя быть покусанным, растерзанным и исцарапанным!!
+Forever binded to this curse!!	Навеки скован этим проклятием!!
+I said don't touch my booksssahhh...	Я же сказал, не трогай мои книги-и-и...
+Get lost....	Прочь отсюда....
+Don't disrupt my restingggaaahh!!	Не нарушай мой поко-о-ой!!
+Ahahaha.... I see you are brave!!	А-ха-ха-ха.... Вижу, ты смелый!!
+Start reading your prayersahahahah!!	Начинай читать молитвы-а-ха-ха-ха!!
+Your prayers were correctaaahhhh...	Твои молитвы были верны-ы-ы...
+but your curse still remainsaaahhhh!!	но проклятие всё ещё на тебе-е-е!!
+Haahahahaha.....!!!	Ха-а-ха-ха-ха.....!!
+Hahahaha!! Your curse has been lifted!!	Ха-ха-ха!! Твоё проклятие снято!!
+Gahahahaha.....!!!	Га-ха-ха-ха.....!!!
+Hahahaha!! Your prayers were wrong!!	Ха-ха-ха!! Твои молитвы были неверны!!
+Time to face deathohohohoho,	Время встретить смерть-о-хо-хо-хо,
+May you be cursed forevahahahaha!!	Будь проклят навеки-а-ха-ха-ха!!
+Ahahahaha! Not bad thinking at alllhhhaahaaa...	А-ха-ха-ха! Совсем неплохо придумано-о-а-ха-а...
+I shall pray that you live to returnahhhh....	Буду молиться, чтобы ты вернулся живым-м-м....
+A long time ago,	Давным-давно,
+when Payon was still	когда Payon ещё
+developing, many of the	строился, многие
+villagers lived in poverty.	жители жили в нищете.
+Many families had to struggle to survive, and often could not even afford to properly bury their dead. Some people threw their dead into the cave near the village.	Многие семьи едва выживали и часто не могли даже достойно похоронить своих умерших. Некоторые бросали мертвецов в пещеру возле деревни.
+So in that cave, it is said that there are many walking Zombies,	Так что говорят, что в той пещере бродит много зомби,
+the dead who cannot rest in peace and are unable to pass on to the next world.	мертвецов, которые не могут упокоиться и уйти в иной мир.
+The Zombies, upon sensing the warmth of a human, begin to assault them, but that doesn't mean these Undead hold a grudge against	Зомби, почуяв человеческое тепло, нападают, но это не значит, что эта нежить держит зло на
+the living.	живых.
+Their rotten bodies can't leave the cold, dark and damp cave, so it's instinctual for them to attack warmth which would speed up the decomposition of their bodies.	Их гнилые тела не могут покинуть холодную, тёмную и сырую пещеру, так что они инстинктивно нападают на тепло, которое ускорило бы разложение их тел.
+The Zombies in the Payon Cave	Зомби в пещере Payon
+may be spooky, but their story	могут пугать, но их история
+is also kind of tragic.	ещё и довольно трагична.
+From your attire,	По твоей одежде
+I can see that you	вижу, что ты
+are a stranger here.	здесь чужак.
+Welcome to Payon.	Добро пожаловать в Payon.
+You must be a well-experienced fighter, otherwise you'd never be able to arrive here after passing the steep, mountainous areas and dangerous creatures surrounding this city.	Ты, наверное, опытный боец, иначе никогда бы не добрался сюда через крутые горы и опасных существ вокруг города.
+I'm no expert at fighting, but someone once told me that sheer strength alone won't be able to win some battles.	Я не знаток боёв, но кто-то как-то говорил мне, что одной лишь силой некоторые битвы не выиграть.
+Sometimes, you may encounter creatures protected by a hard-shell that don't be damaged by physical attacks. Only psychic power, like Magic, can easily defeat such creatures.	Иногда попадаются существа с твёрдым панцирем, которым физические атаки не вредят. Только психическая сила, вроде магии, легко их одолевает.
+Clover.	Clover.
+Klaatu.	Klaatu.
+Kleitos.	Kleitos.
+Verit.	Verit.
+Veritas.	Veritas.
+Verata.	Verata.
+Necktie.	Necktie.
+Necklace.	Necklace.
+Nero.	Nero.
+^FFFFFFNictu.^000000	^FFFFFFNictu.^000000
+Of course, not everyone can study magic. The point is that you should keep different kinds of friends and comrades close to you, as you can't possibly handle every situation by yourself.	Конечно, не каждый может изучать магию. Суть в том, что стоит держать рядом разных друзей и товарищей, ведь сам ты не справишься с каждой ситуацией.
+I remember the story my dearly departed grandfather has told me.	Помню историю, которую рассказывал мне мой покойный дедушка.
+It's about this Amulet that possesses an Evil Power.	Об амулете, который обладает злой силой.
+With it, you could awaken	С ним можно поднять
+the Dead from the Grave.	мёртвых из могил.
+Well, I'm not sure if it's true or not. But, I wonder, what would happen if I used it to summon	Не знаю, правда это или нет. Но интересно, что будет, если я с его помощью призову
+my grandfather from the other realm....	своего дедушку из иного мира....
+^3299CCNever think	^3299CCНикогда даже не думай
+of such a thing...	о таком...
+My son.^000000	Сын мой.^000000
+EEEEEEK-!	А-А-А-А-А-!
+What was that?!	Что это было?!
+G-grandpa...?	Д-дедушка...?
+G-God...?	Б-Боже...?
+[Guardsman]	[Стражник]
+This is the Central Palace of Payon. This place is open to the public, but in accordance with our laws, you must behave in an orderly fashion once inside.	Это Центральный дворец Payon. Он открыт для всех, но по нашим законам внутри следует вести себя прилично.
+In the interest of protecting the peace, we will disarm your equipment once you enter.	Ради сохранения спокойствия мы снимем с вас оружие при входе.
+Your cooperation is	Большое спасибо
+much appreciated.	за сотрудничество.
+[Woman]	[Женщина]
+You must have had	Тебе, наверное,
+a hard time getting	было нелегко пройти
+through the Payon Forest.	через лес Payon.
+How was your trip?	Как поездка?
+We've been receiving less tourists because of the increasing numbers of monsters outside, so it's quieter nowadays.	Туристов становится меньше из-за всё большего числа монстров вокруг, так что сейчас здесь тише.
+ To be honest, things are getting tough because of all those monsters. ^666666*Sigh...*^000000	 Честно говоря, из-за всех этих монстров становится тяжело. ^666666*Вздыхает...*^000000
+Whoa~! I just noticed those arms of yours look pretty solid. You look pretty strong, guy. Just how many monsters have you killed?!	Ого~! Я только что заметила, какие у тебя крепкие руки. Ты, парень, на вид очень сильный. Сколько же монстров ты убил?!
+Oooh! I didn't notice before, but you look pretty strong beneath all of that feminine charm.	О-о! Я раньше не заметила, но под всем этим женским очарованием ты, похоже, очень сильная.
+Hey, I know of a good place for you to hunt. It just so happens that there's a cave in the middle of Payon.	Эй, я знаю хорошее место для охоты. Как раз посреди Payon есть пещера.
+If you're interested, just head North, pass the forest, and go towards the Northwest. You'll know you've arrived when you're in the place filled with the smell of stinky monsters.	Если интересно, просто иди на север, минуй лес и направляйся на северо-запад. Поймёшь, что пришёл, когда окажешься в месте, где воняет монстрами.
+Oh come on, don't be a coward.	Да ладно, не будь трусом.
+It's just a simple cave filled with normal monsters. It's quite safe. We've even established an Archer Village near that cave to prevent misfortunate incidents. Hohoohoho~ 	Это просто пещера с обычными монстрами. Там вполне безопасно. Мы даже основали возле той пещеры деревню лучников, чтобы не случалось несчастий. Хо-хо-хо-хо~ 
+Oh don't worry about any preparations. There's a Tool Dealer right in front of the cave, so you can purchase anything you need from my husban, er, that guy~	О, не волнуйся о подготовке. Прямо перед пещерой есть торговец припасами, так что купишь всё нужное у моего му-- то есть у того парня~
+Oh hohohoho!	О-хо-хо-хо!
+So you've noticed?	Так ты заметила?
+I hear this is the	Говорят, это
+latest trend in Prontera	последняя мода в Prontera
+these days.	сейчас.
+Most of the women in this town don't know anything about fashion! My husband bought this for me as	Большинство женщин в этом городе ничего не смыслят в моде! Мой муж купил мне это
+a present. He makes quite a lot of money, you know. Hohohoho~	в подарок. Он, знаешь, немало зарабатывает. Хо-хо-хо~
+H-Hey...!	Э-эй...!
+I wonder why those	Интересно, зачем эти
+stupid Archers even	глупые лучники вообще
+bother trying to aim!	силятся целиться!
+You're all weak!	Вы все слабаки!
+Weeeeak!	Слаба-а-аки!
+Buy me a drink?!	Угостишь меня?!
+An Archer!	Лучник!
+Oh man, you guys!	Ох, вы, ребята!
+You guys are the best!	Вы лучшие!
+Thanks...!	Спасибо...!
+..Brother!	..Брат!
+Most people don't even wanna	Большинство людей даже не хотят
+buy me drinks! Maybe cuz I used to fool around too much with the ladies back in my day!	меня угощать! Наверное, потому что я в своё время слишком много крутил с дамами!
+Though, the women I used to play with are grannies now! Hahahaha! One of them still primps herself with makeup and stuff! Can you believe that?!	Хотя женщины, с которыми я крутил, теперь бабушки! Ха-ха-ха-ха! Одна из них до сих пор мажется косметикой и всё такое! Представляешь?!
+I'm like...	А я такой...
+Come on...!	Да ладно...!
+Some faces are	Некоторые лица
+beyond fixing!	уже не спасёшь!
+Oh? I made a funny!	О? Я пошутил!
+Bwahahahahahah!	Бва-ха-ха-ха-ха-ха!
+Man, this is great!	Ох, это здорово!
+You the maaaaaaan~!	Ты молоде-е-ец~!
+Muhahahahaha!	Му-ха-ха-ха-ха!
+Bah!	Тьфу!
+Kids nowadays!	Ох, эта молодёжь!
+Now respect for	Никакого уважения
+their elders! Fine!	к старшим! Ну и ладно!
+I'm not gonna beg you!	Не буду тебя умолять!
+Fine...!	Ладно...!
+Fine by me!	Мне и так хорошо!
+[Monster Scholar Vuicokk]	[Исследователь монстров Вуйкок]
+Nice to meet you.	Рад знакомству.
+I am called Vuicokk.	Меня зовут Вуйкок.
+I am a scholar in the Monster Research organization of the Rune Midgarts Kingdom. Do you have any questions about monsters?	Я учёный организации исследования монстров королевства Rune Midgarts. Есть вопросы о монстрах?
+Payon is located deep inside the forest where it can easily be attacked by hordes of monsters. Monsters also come from the dangerous cave located near town.	Payon расположен глубоко в лесу, где на него легко нападают орды монстров. Монстры приходят и из опасной пещеры возле города.
+Since Undead monsters roam the Payon Cave, it has attracted the attention of the monster academic world. My job here is to analyze their characteristics.	Так как по пещере Payon бродит нежить, она привлекла внимание учёных, изучающих монстров. Моя задача здесь — анализировать их свойства.
+What is most remarkable of the Undead monsters in Payon is their origin Most of them used to be citizens of Payon!	Самое удивительное в нежити Payon — её происхождение. Большинство из них когда-то были жителями Payon!
+However, these souls are	Однако эти души
+unable to rest in peace and still wander about as Undead bound	не могут упокоиться и до сих пор бродят как нежить, привязанная
+to this world.	к этому миру.
+These monsters cannot be classified with other monsters that have mutated from living creatures, so our wise and benevolent ruler, King Tristram III, has taken a great interest in Payon's Undead.	Этих монстров нельзя отнести к другим монстрам, мутировавшим из живых существ, так что наш мудрый и добрый правитель, король Tristram III, очень заинтересовался нежитью Payon.
+After all, some of these	В конце концов, некоторые из этой
+Undead used to belong to	нежити когда-то принадлежали
+the Rune-Midgarts Kingdom.	королевству Rune-Midgarts.
+As his subjects,	Как за своих подданных,
+King Tristram III	король Tristram III
+feels some responsbility	чувствует определённую ответственность
+to release their souls.	за освобождение их душ.
+His Majesty has been supporting	Его величество поддерживает
+us in our search to discover how to eliminate all of the Undead in this world. We will try to accomplish this goal as soon as we	наши поиски способа уничтожить всю нежить в этом мире. Мы постараемся достичь этой цели как можно
+possibly can.	скорее.
+For the safety of our people,	Ради безопасности нашего народа,
+for the sake of their bereaved families, and in accordance with King Tristram III's order, we must succeed!	ради их скорбящих семей и по приказу короля Tristram III мы должны добиться успеха!
+As you may well know,	Как вы, наверное, знаете,
+monsters have been endlessly spawning in this world, and the threat of their attacks is grows greater every day.	монстры непрерывно появляются в этом мире, и угроза их нападений растёт с каждым днём.
+In response to this,	В ответ на это
+ the Monster Research	 создали организацию
+Organization has been formed.	исследования монстров.
+Talented people around the world have joined forces in an effort to deduce the origin of monsters, and a way to eliminate them once and for all.	Талантливые люди со всего мира объединились, чтобы выяснить происхождение монстров и способ уничтожить их раз и навсегда.
+Of course, it's not	Конечно, это не так
+as easy as you would may believe. Many have sacrificed their lives in the pursuit of this knowledge.	просто, как может показаться. Многие отдали жизнь в погоне за этим знанием.
+In our missions, the number of victims of monster attacks have been countless. Still, nothing can stop us. If our suffering can save humanity, so be it!	Во время наших миссий жертвам нападений монстров нет числа. Но ничто нас не остановит. Если наши страдания могут спасти человечество, пусть так и будет!
+^666666*Ahem*^000000 My apologies, I get too excited sometimes. But if you happen to meet other scholars such as myself, please treat them well. Our jobs are very difficult!	^666666*Кхм*^000000 Прошу прощения, я иногда слишком увлекаюсь. Но если встретите других учёных, как я, пожалуйста, относитесь к ним хорошо. Наша работа очень тяжёлая!
+[Pub Lady]	[Трактирщица]
+This place is always bustling with busy people. Little Novices come and go to become Archers, and everyone else is buying arrows while I have to stay here in this small shop.	Здесь всегда кипит занятой народ. Маленькие новички приходят и уходят, чтобы стать лучниками, а все остальные покупают стрелы, пока я должна сидеть в этой лавочке.
+And I'm sick and tired of making this noodle soup. I have to shower all the time so I can get rid of the smell. And it's not so easy to get rid of.	И мне до смерти надоело варить этот суп с лапшой. Приходится постоянно мыться, чтобы избавиться от запаха. А от него не так легко избавиться.
+I feel so...	Мне так...
+Bored.	Скучно.
+And lonely...	И одиноко...
+Where I can find the right person, a hot and sexy hunk who can take me away from here? Um, hey mister, are you listening?	Где найти своего принца, горячего и сексуального красавца, который заберёт меня отсюда? Э-э, эй, господин, вы слушаете?
+Where I can find the right person, a cute, yet hard-bodied hunk who can take me away from here?	Где найти своего принца, милого, но мускулистого красавца, который заберёт меня отсюда?
+Um, hey lady, are you listening?	Э-э, эй, сударыня, вы слушаете?
+The old fortune teller told me that I'd have great luck in the near future! But what's wrong with me? I'm just living day to day. Maybe I'm just dumb and wishy-washy.	Старая гадалка сказала, что скоро мне очень повезёт! Но что со мной не так? Я просто живу день за днём. Может, я просто глупая и безвольная.
+I'm so sorry, I've said too much. Now I'm just acting stupid. I'm sorry you had to listen to all that.	Простите, я слишком много наговорила. Теперь я просто веду себя как дура. Простите, что вам пришлось всё это слушать.
+So... How may I help you? 	Так... Чем могу помочь? 
+Of course I've heard of Zombies! This is Payon, after all. Zombies are the walking Undead, and you can easily find them around here.	Конечно, я слышала о зомби! Это же Payon, в конце концов. Зомби — это ходячая нежить, и здесь их легко найти.
+I hear that they fear holiness, so Archers prefer to use arrow made out of silver, a holy metal, against them.	Говорят, они боятся святости, так что лучники предпочитают стрелять в них стрелами из серебра, святого металла.
+Legend says that the chief of this town used silver arrows against Zombies that used to be his brethren in order to release their souls so that they may rest in peace.	Легенда гласит, что вождь этого города стрелял серебряными стрелами в зомби, которые когда-то были его братьями, чтобы освободить их души и дать им упокоиться с миром.
+We believe that exorcising Zombies in this way will lead them peacefully to the afterlife. Their souls no longer need to anguish.	Мы верим, что изгнанные так зомби мирно уходят в загробный мир. Их душам больше не нужно мучиться.
+You might not share our beliefs, but my grandfather was one of the Undead. I appreciate that the chief was able to free him from being bound to the world of the living.	Может, вы и не разделяете нашей веры, но мой дедушка был одним из нежити. Я благодарна, что вождь смог освободить его от привязки к миру живых.
+Oh! Our fortune teller is a really extraordinary person. Well, she doesn't hang around here as much as she used to do. 	О! Наша гадалка правда необыкновенный человек. Правда, она уже не бывает здесь так часто, как раньше. 
+She used to stay here to tell fortunes for our patrons, but ever since the chief recognized her talents, she now stays in the Central Palace. So you'd better go there if you want to see her.	Раньше она гадала здесь нашим посетителям, но с тех пор как вождь признал её талант, она живёт в Центральном дворце. Так что иди туда, если хочешь её увидеть.
+You... needs some booze, eh? Don't we all?	Тебе... нужно выпить, а? А кому нет?
+But I'm so sorry, we sold out. And we can't afford to prepare alcohol anymore because of the hostile creatures out there. But please come again later. I'm sorry for the inconvenience.	Но извини, всё распродано. И мы больше не можем готовить алкоголь из-за враждебных существ вокруг. Но приходи позже. Извини за неудобства.
+Have a nice day, dearie.	Хорошего дня, дорогуша.
+When will I be romanced by my perfectly formed, yet well read man?	Когда же меня очарует мой идеально сложенный, но начитанный мужчина?
+[Chief Guardsman]	[Начальник стражи]
+What brings	Что привело
+you here? 	тебя сюда? 
+I can see that you are not one of the Payon locals. I would just like to remind you to conduct yourself in an orderly manner. Remember,	Вижу, ты не из местных Payon. Хочу лишь напомнить, чтобы ты вёл себя прилично. Помни,
+you are a guest here.	ты здесь гость.
+In the interest of protecting the public peace, I will disarm your equipment. Thank you for your cooperation.	Ради сохранения общественного спокойствия я сниму с тебя оружие. Спасибо за сотрудничество.
+I'm kind of worried	Я немного волнуюсь
+about one of my pals.	за одного своего приятеля.
+Even though he's an expert at archery, no one likes his motor mouth. Even our chief is getting fed up with him!	Хоть он и мастер стрельбы из лука, никто не любит его болтливость. Даже нашему вождю он уже надоел!
+Ah, right. This buddy of mine is the number one archer in Payon.	А, да. Этот мой приятель — лучший лучник в Payon.
+He teaches newbie Archers around the Archer Village. It might be a good idea to talk to him at least once.	Он обучает лучников-новичков возле деревни лучников. Стоит хоть раз с ним поговорить.
+Our chief lives in the Central Palace. I guess you can say that he's the spiritual guide of Payon.	Наш вождь живёт в Центральном дворце. Можно сказать, он духовный наставник Payon.
+[Archer Zakk]	[Лучник Зак]
+He used to menace the monsters in Payon Forest, carrying his Gakkung. I remember watching him fight when I was just a little kid.	Когда-то он наводил ужас на монстров леса Payon со своим Gakkung. Помню, как смотрел на его бои ещё малышом.
+But now he	А теперь он
+seems old and weak.	кажется старым и слабым.
+Still, his eyes are as sharp as they used to be during his days	И всё же его глаза такие же зоркие, как во времена
+of battle, where he'd never miss	сражений, когда он никогда не промахивался
+a target.	по цели.
+I admire our chief	Я восхищаюсь нашим вождём
+from the bottom	от всего
+of my heart. 	сердца. 
+You don't know	Ты не знаешь,
+what a motormouth is...?	что такое болтун...?
+Motormouth	Болтун
+Noun. Some fool who chatters	Существительное. Дурак, который трещит
+way too much about stuff that doesn't really matter and doesn't know when to stop.	слишком много о всякой ерунде и не знает, когда остановиться.
+But yeah, my pal is not only	Так вот, мой приятель не только
+a legend at archery, he's also well known for how long he's let that mouth of his run.	легенда стрельбы из лука, но и славится тем, как долго может не закрывать рот.
+Anyway, my pal Wolt doesn't have	Как бы то ни было, у моего приятеля Вольта нет
+a place of his own, so he stays at the Inn. Why don't you go and meet him? He's actually an okay guy if you can stand all the chatter.	собственного жилья, так что он живёт на постоялом дворе. Почему бы тебе с ним не встретиться? Он, вообще-то, нормальный парень, если выдержишь всю эту болтовню.
+[Archer Wolt]	[Лучник Вольт]
+Archers should	Лучники должны
+practice as much	тренироваться как можно
+as they can. Otherwise,	больше. Иначе
+they'll never become experts.	они никогда не станут мастерами.
+Oh, hey there!	О, привет!
+I'm Wolt the Archer,	Я лучник Вольт,
+but, erm, you can	но, э-э, можешь
+just call me 'Wolt.'	звать меня просто «Вольт».
+I know this is a bit of an unexpected question, but do	Знаю, вопрос немного неожиданный, но
+you tend to spend a lot of your	ты часто проводишь
+time in idleness?	время без дела?
+Ooh. That's good. In fact, that's great! If only all of us Archers had that kind of attitude. If you have time to just sit around, then you have the time to go out and practice!	О-о. Это хорошо. Даже отлично! Если бы все лучники так относились. Если есть время просто сидеть, значит, есть время пойти и потренироваться!
+As Archers, we kind of look	Мы, лучники, немного свысока
+down on people who slack off	смотрим на тех, кто отлынивает
+on the training.	от тренировок.
+If you don't work hard, then you'll end up being a horrible Archer. No one can depend on your aim!	Если не работать усердно, станешь ужасным лучником. Никто не сможет положиться на твою меткость!
+I mean, nobody!	То есть никто!
+Did you ask how we go about	Спрашиваешь, как мы
+our training? Well, the Archers of Payon don't have much time to just play around with their Bows.	тренируемся? Что ж, у лучников Payon нет много времени, чтобы просто баловаться с луками.
+I guess we go out and	Наверное, мы просто идём и
+engage in actual fighting.	сражаемся по-настоящему.
+So we just carry out Bows wherever we go, and spend all day looking for monsters to kill. Oh, and after we find some monsters, we	Так что мы просто носим луки повсюду и весь день ищем монстров, чтобы убить. О, а найдя монстров, мы,
+kill them of course. That almost goes without saying.	конечно, их убиваем. Это, наверное, и так понятно.
+An Archer depends	Лучник зависит
+on the strength	от силы
+of his Bow!	своего лука!
+Bows constructed in Payon	Луки, сделанные в Payon,
+are the greatest on this continent! They are light and stout, made out of high quality tree Trunks from Payon Forest!	лучшие на этом континенте! Они лёгкие и прочные, сделаны из качественных стволов деревьев леса Payon!
+The quality of the wood often determines the quality of the Bow. My lil' sweety was made out of a walnut tree, and is strong enough to bear thousands of pounds	Качество древесины часто определяет качество лука. Мой любимчик сделан из ореха и выдерживает тысячи фунтов
+of force.	силы.
+Oh, oh! And my Bow's stylish as well. It comes in a sophisticated ebony color, and I just look so cool and heroic while I'm killing monsters~!	О, о! А ещё мой лук стильный. Он изысканного чёрного цвета, и я такой крутой и героический, когда убиваю монстров~!
+Oh, and the trees in Payon Forest are famous for the quality of their wood. But then, more and more of them have been turning into monsters. Is this the work of evil forces?!	О, а деревья леса Payon славятся качеством древесины. Но всё больше из них превращаются в монстров. Это работа злых сил?!
+It's a pity because the tree monsters used to be beautiful, majestic trees. But then it's okay if we kill them, so that we can make Bows out of their wood.	Жаль, ведь деревья-монстры когда-то были прекрасными, величественными деревьями. Но ведь ничего, если мы их убиваем, чтобы делать луки из их древесины.
+And then we use these Bows to kill even more tree monsters... And then make more wood! Mwahahahaha! It's an endless cycle!	А потом этими луками убиваем ещё больше деревьев-монстров... И делаем ещё больше древесины! Мва-ха-ха-ха! Это бесконечный цикл!
+You're right.	Ты прав.
+Monsters are everywhere,	Монстры повсюду,
+can you believe it?	представляешь?
+Do you understand	Понимаешь,
+why the Archer Village	почему деревню лучников
+was built where it is?	построили именно там?
+To the West, near Archer Village, you'll see Payon Cave. Inside the cave, an enormous amount of monster endlessly spawn without showing any sign of slowing down.	На западе, возле деревни лучников, увидишь пещеру Payon. В пещере непрерывно появляется огромное количество монстров, и этому не видно конца.
+We Archers are here to protect our territory against them, as ordered by our honorable chief!	Мы, лучники, здесь, чтобы защищать нашу землю от них, как приказал наш уважаемый вождь!
+If you head North	Если пойти на север
+of town, you'll find	от города, найдёшь
+Payon Cave.	пещеру Payon.
+Once inside, you'll encounter all sorts lots of ugly monsters. Like those nasty looking Bats, and	Внутри попадётся куча всяких уродливых монстров. Вроде этих мерзких летучих мышей и
+those Zombies...	этих зомби...
+If we let them out of that place, they'd run all over Payon! So, we gotta get in there and clean that place up of monsters.	Если выпустим их оттуда, они разбегутся по всему Payon! Так что надо идти туда и очищать то место от монстров.
+But since these monsters endlessly respawn, sometimes I feel like we're wasting our time and energy for nothing...	Но так как эти монстры непрерывно возрождаются, иногда кажется, что мы зря тратим время и силы...
+Alright, I think yet my mouth run	Ладно, кажется, мой язык опять пробежал
+a marathon again. I better let you go. There's lots of training to do, and plenty of monsters to kill!	марафон. Лучше отпущу тебя. Нужно много тренироваться и убить кучу монстров!
+Our chief? Ah, he's such a swell guy. Then again, he's always scolds me for talking too much.	Наш вождь? А, он замечательный. Хотя он всегда ругает меня за болтливость.
+He always working to make sure	Он всегда заботится, чтобы
+that Payon is safe from harm. Lately, I've been worried since he hasn't been coming out the Palace lately. That might be a bad sign.	Payon был в безопасности. В последнее время я волнуюсь, потому что он не выходит из дворца. Это может быть плохой знак.
+A bad sign of what, I'm not really sure. There could be problems with Payon, or maybe he's got something he needs to handle on his own. Anyway, there's always guards in his room for some reason.	Плохой знак чего — не знаю. Может, в Payon какие-то проблемы, а может, у него есть что-то, с чем он должен справиться сам. Как бы то ни было, в его комнате почему-то всегда стража.
+I'll get in trouble if he knows	Мне влетит, если он узнает,
+I told an outsider know too much about his affairs. Oh well! It's too late. I already told you! There's no use regretting it!	что я рассказал чужаку слишком много о его делах. Ну что ж! Уже поздно. Я уже рассказал! Нечего жалеть!
+It's not too late for me to just shut my mouth. Keep it closed. Shutting up now. Quiet as a mouse. Seeya later~!	Ещё не поздно просто закрыть рот. Держать закрытым. Уже молчу. Тихо как мышь. Пока~!
+And you don't?	А ты нет?
+What better practice	Что может быть лучшей тренировкой,
+than the real, honest	чем настоящая, честная
+to goodness thing?	драка?
+Though, you may have a point	Хотя, может, ты и
+there. I mean, you should be able to practice without having to suffer serious consequences.	прав. То есть тренироваться нужно так, чтобы не было тяжёлых последствий.
+You know, like death.	Ну знаешь, вроде смерти.
+But we've gotta make do	Но приходится обходиться
+do with what we've got!	тем, что есть!
+An Archer's life is	Жизнь лучника —
+endless training!	бесконечные тренировки!
+Endless practice!	Бесконечная практика!
+Hm...?	Хм...?
+Are you tired of me repeating the same thing over and over again?	Тебе надоело, что я повторяю одно и то же снова и снова?
+Oh, just bear with me. Think of it as practicing your patience~	О, просто потерпи. Считай это тренировкой терпения~
+Eh...	Э-э...
+I guess it's important	Наверное, важно
+to set aside time to rest.	выделять время на отдых.
+But it's also a good idea to set aside time for practicing and training, and practicing and training!	Но так же хорошо выделять время на практику и тренировки, и практику и тренировки!
+And it's a very bad idea to rest when you should be alert, or well, when you're supposed to be doing something else.	И очень плохая идея отдыхать, когда нужно быть начеку, ну, или когда должен делать что-то другое.
+That reminds me of the time	Это напоминает мне, как
+I set fire to my house during the holidays. It was an accident, of course, but boy, were my folks angry!	я поджёг свой дом на праздники. Конечно, случайно, но ох и разозлились же мои родные!
+Hahahaha~	Ха-ха-ха-ха~
+It all started when I decided to take a bath. Here, in Payon, we use the old style baths, so we need to make a fire to heat the water. Cold baths are just so uncomfortable.	Всё началось, когда я решил принять ванну. Здесь, в Payon, у нас ванны старого образца, так что нужно развести огонь, чтобы нагреть воду. Холодные ванны такие неудобные.
+But nice, warm baths are veeeery comfortable. That was probably the best bath I had in my life! It was so comfortable, I fell asleep.	А хорошие тёплые ванны о-о-очень приятные. Это была, наверное, лучшая ванна в моей жизни! Так приятно, что я уснул.
+But while I was sleeping,	Но пока я спал,
+I guess I didn't notice the fire reach the floor, walls and ceiling! Luckily, I was in a tub full of water, so I was okay.	я, наверное, не заметил, как огонь перекинулся на пол, стены и потолок! К счастью, я был в ванне, полной воды, так что со мной всё было в порядке.
+I would've gotten help if it weren't for the fact that the fire had burned my clothes while I was napping. So, of course, I couldn't just run around town in the nude.	Я бы позвал на помощь, если бы огонь не сжёг мою одежду, пока я дремал. Так что, конечно, я не мог бегать по городу голышом.
+I just sat in the water for about an hour, completely naked, and yelling 'Help me,' until someone could hear me.	Я просто сидел в воде около часа, совсем голый, и кричал «Спасите», пока кто-нибудь не услышит.
+But, it turned out that no one could hear me. Luckily, our roof caved in and totally demolished our walls so that my screams could finally reach passerby. And it was in that way that I survived.	Но оказалось, что никто меня не слышал. К счастью, наша крыша обрушилась и совсем разрушила стены, так что мои крики наконец долетели до прохожих. Вот так я и выжил.
+What's the point of what?	В чём суть чего?
+Oh, the story!	А, истории!
+Well, I just wanted to say that you never know what's going to happen when you're resting.	Ну, я просто хотел сказать, что никогда не знаешь, что случится, пока отдыхаешь.
+See, if I hadn't been resting, my house might not have burned down! But then again, if it hadn't burned down, I wouldn't have known how sturdy our walls were! Hahahaha!	Видишь, если бы я не отдыхал, мой дом, может, и не сгорел бы! Но, с другой стороны, если бы он не сгорел, я бы не узнал, какие крепкие у нас стены! Ха-ха-ха-ха!
+What? You didn't like the story?	Что? Тебе не понравилась история?
+I've got plenty more! How about the time I tried to tame a wild boar with a homemade fishing rod?	У меня их ещё куча! Как насчёт того раза, когда я пытался приручить дикого кабана самодельной удочкой?
+For now, yes! But don't worry, I'll be here if you ever want to hear more of my adventures!	Пока да! Но не волнуйся, я буду здесь, если когда-нибудь захочешь услышать ещё о моих приключениях!
+Show your respect	Прояви уважение
+to our chief!	к нашему вождю!
+Heeeey!	Э-э-эй!
+I said... 	Я сказал... 
+[Chief]	[Вождь]
+It's fine, it's fine.	Ничего, ничего.
+It's been a long time	Давно я
+since I've spoken to	не разговаривал с
+such young people.	такой молодёжью.
+Payon is the city of highlanders. As long as our history can relate, our city has been self-sufficient.	Payon — город горцев. Сколько помнит наша история, наш город всегда обеспечивал себя сам.
+Although our ancestors did not enjoy the benefits of cultural exchange with the Rune-Midgarts Kingdom as we do today, they knew how to make a living without any help.	Хоть наши предки и не имели преимуществ культурного обмена с королевством Rune-Midgarts, как мы сегодня, они умели жить без чужой помощи.
+Payon has developed its own cultures and ways. We've invented our own means to protect ourselves against the elements, and Payon men and women train as Archers and Hunters to defend themselves.	Payon развил собственную культуру и обычаи. Мы изобрели собственные способы защищаться от стихий, а мужчины и женщины Payon тренируются как лучники и охотники, чтобы защищать себя.
+I've heard of weak, cowardly young people who fear the fields or dungeons filled with monsters. But to us, battle is a way of life.	Я слышал о слабой, трусливой молодёжи, которая боится полей или подземелий, полных монстров. Но для нас битва — это образ жизни.
+That is why his Majesty, King Tristram III wishes for us to train young people how to effectively fight against evil creatures.	Поэтому его величество король Tristram III желает, чтобы мы обучали молодёжь эффективно сражаться со злыми существами.
+Even since I was young, Prontera has sent civil servants and envoys to Payon.	Ещё с тех пор, как я был молод, Prontera посылала в Payon чиновников и посланников.
+Royal troops, Kafra Ladies, Guards... At first, there was conflict brought about by differences in our customs and cultures.	Королевские войска, Kafra, стражники... Сначала были конфликты из-за различий наших обычаев и культур.
+However, as time passed, we've been able to resolve such petty differences. I cannot deny that they've helped us speedily develop our trade with foreign nations.	Однако со временем мы смогли преодолеть эти мелкие разногласия. Не могу отрицать, что они помогли нам быстро развить торговлю с другими странами.
+Now, people who used to be outsiders are now bonifide Payon citizens. When I was young, I would never imagined such a thing possible. Hahahaha~!	Теперь люди, которые когда-то были чужаками, — настоящие жители Payon. В молодости я и представить не мог, что такое возможно. Ха-ха-ха-ха~!
+It pleases me to see and meet with them. Even though have come from other places, they have a love for Payon that is as sincere as my own.	Мне приятно видеть их и встречаться с ними. Хоть они и пришли из других мест, их любовь к Payon так же искренна, как моя.
+Ah... I used to go to the cave to the North sometimes. But it is harder now than it was then.	А... Когда-то я иногда ходил в пещеру на севере. Но теперь это труднее, чем тогда.
+Evil creatures that I've never seen before endlessly respawn in that place. The monsters in Payon Cave today are different than the ones we used to fight with.	В том месте непрерывно появляются злые существа, которых я никогда не видел. Монстры пещеры Payon сейчас не такие, с которыми мы когда-то сражались.
+Have you ever happened to see the Zombies...? Some of them are warriors who entered the cave to protect this village, but never came back.	Ты случайно не видел зомби...? Некоторые из них — воины, которые вошли в пещеру, чтобы защитить эту деревню, но так и не вернулись.
+Although they are a threat, some of those Undead are also victims of that cave. I'm too old to endure that kind of pain...	Хоть они и угроза, некоторые из этой нежити — тоже жертвы той пещеры. Я слишком стар, чтобы терпеть такую боль...
+I must do anything I can to stop the Undead, and release their souls from eternal anguish.	Я должен сделать всё возможное, чтобы остановить нежить и освободить их души от вечных мук.
+Ah, it is fortunate that archery is a specialty here in Payon. Because of the surrounding forest, we have an abundant supply of wood to create Bows.	А, к счастью, стрельба из лука — наше ремесло здесь, в Payon. Благодаря лесу вокруг у нас вдоволь древесины для луков.
+The forest also is a good training place for Archers to learn how to use their environment to impede the advance of their enemies while attacking from a safe distance.	Лес — ещё и хорошее место для тренировки лучников: здесь они учатся использовать местность, чтобы сдерживать врагов, атакуя с безопасного расстояния.
+The forest can also be convenient in unexpected ways. When I was young, I ran out of arrows while fighting against monsters in the woods, but arrows dropped by other monsters saved my life! Mwahah!	Лес бывает полезен и неожиданным образом. В молодости у меня кончились стрелы во время боя с монстрами в лесу, но стрелы, выпавшие из других монстров, спасли мне жизнь! Мва-ха!
+As foreign cultures were introduced to Payon, changes have been brought about to our battle style.	Когда в Payon пришли чужие культуры, изменился и наш стиль боя.
+Technology, especially that of explosives, enabled new methods of battle. We were no longer limited to the use of just bows and arrows.	Технологии, особенно взрывчатка, дали новые способы сражаться. Мы больше не ограничивались луками и стрелами.
+Trapping skills, which make hunting monsters much easier, were developed enable here in Payon. Experts in the new skills were dubbed 'Hunters' by our previous Chief.	Умение ставить ловушки, которые значительно облегчают охоту на монстров, разработали именно здесь, в Payon. Знатоков новых умений наш прежний вождь назвал «охотниками».
+Although highly effective, trapping is a really dangerous skill if not used properly. That's why we do not approve of the inexperienced becoming Hunters.	Хоть ловушки и очень действенны, это весьма опасное умение, если пользоваться им неправильно. Поэтому мы не одобряем, когда охотниками становятся неопытные.
+However, we welcome people who have proven to be capable to take the challange of the Hunter class.	Однако мы рады тем, кто доказал, что способен принять вызов профессии охотника.
+So tired...	Так устал...
+I'd better rest.	Лучше отдохну.
+Please, take care of yourself.	Пожалуйста, береги себя.
+You're not	Тебе сюда
+allowed here!	нельзя!
+Go back outside!	Возвращайся назад!
+but you're	но тебе
+not allowed here.	сюда нельзя.
+Please leave.	Пожалуйста, уйди.
+[Archer Joe]	[Лучник Джо]
+Payon!	Payon!
+Such a wonderful	Такое чудесное
+place! Superb Bows	место! Отличные луки
+and skillful Archers!	и умелые лучники!
+Hey you~!	Эй, ты~!
+of famous Payon?	знаменитого Payon?
+Oh! You the man!	О! Ты молодец!
+You know the Archers of Payon!	Ты знаешь лучников Payon!
+We never miss our target! Even from a distance, the hearts of our foes are unsafe!	Мы никогда не промахиваемся! Даже издалека сердца наших врагов не в безопасности!
+Yes! I love this place!	Да! Я обожаю это место!
+I love this city so much,	Я так люблю этот город,
+I've even been doing research on it! If there's anything you wanna know about Payon, please ask me!	что даже исследую его! Если хочешь что-то узнать о Payon, спрашивай меня!
+Yes, I agree.	Да, согласен.
+You must know this place used to be isolated because of the thick forests and the mountainous area.	Ты, наверное, знаешь, что это место когда-то было отрезано от мира из-за густых лесов и гор.
+Because of that, the Payon developed a culture of its own, which is quite different than that of the rest of Rune-Midgard.	Из-за этого Payon развил собственную культуру, довольно непохожую на остальной Rune-Midgard.
+This garment is traditional Payon clothing! Why don't you try wearing one? It's very comfortable~	Эта одежда — традиционный наряд Payon! Почему бы тебе не примерить? Она очень удобная~
+You mean the Central Palace? Strangers aren't allowed to enter that place. People say the royal family and their friends from outside gather there.	Ты о Центральном дворце? Чужакам туда нельзя. Говорят, там собираются королевская семья и их друзья извне.
+I'd like to go there sometime, and see what it's like on the inside!	Хотел бы я когда-нибудь туда попасть и посмотреть, какой он внутри!
+Oh! That guy's notorious!	О! Этот тип печально известен!
+Whatever you do, don't treat	Что бы ни случилось, не
+him to any drinks!	угощай его выпивкой!
+You'll regret it!	Пожалеешь!
+Okay!	Хорошо!
+See ya!	Пока!
+Catch you later!	До встречи!
+What a shame...	Жаль...
+How have you not heard of the Payon Archers?	Как ты мог не слышать о лучниках Payon?
+Well, when you learn more about us,	Что ж, когда узнаешь о нас больше,
+let's talk again and I can tell you why the Payon Archers are so great!	поговорим снова, и я расскажу, почему лучники Payon такие замечательные!
+Why are you so quiet?	Чего ты такой молчаливый?
+You're not shy, are you?	Ты ведь не стесняешься, правда?
+Come on, there's no reason to be bashful around me~	Да ладно, передо мной нечего стесняться~
+[Prontera Guard]	[Стражник Prontera]
+Welcome to Prontera.	Добро пожаловать в Prontera.
+[Shuger]	[Шугер]
+Outside the safety of the city, there is a pink beast known as ^000077Poring^000000.	За пределами безопасного города живёт розовый зверь, известный как ^000077Poring^000000.
+Though it's cute in appearance and does not actively harm people, Poring is known to absorb items that are on the ground into its own body.	Хоть на вид он милый и не нападает на людей сам, известно, что Poring поглощает предметы, лежащие на земле.
+So if there's something on the ground that you want to pick up, be careful lest it be consumed by a Poring. Then again... Porings are pretty weak...	Так что если на земле есть что-то, что хочешь поднять, берегись, чтобы это не съел Poring. Хотя... Poring довольно слабые...
+The green colored ^000077Poporing^000000 is tougher than Poring. Newbies generally make the mistake of attacking it without being aware of its power... So be careful!	Зелёный ^000077Poporing^000000 крепче, чем Poring. Новички часто ошибаются, нападая на него, не зная его силы... Так что будь осторожен!
+[Tono]	[Тоно]
+Did you know?	А ты знал?
+The larva of Creamy is Fabre. So, those green little wormy things are actually the babies of those pinkish, purply butterfly things you see around.	Личинка Creamy — это Fabre. Так что эти зелёные червячки на самом деле детёныши тех розово-фиолетовых бабочек, которых ты видишь вокруг.
+But before Fabres can become Creamys, they go into a pupa stage. When that happens, they turn into these dark purple cocoons we call Pupa. Simple, huh?	Но прежде чем Fabre станут Creamy, они проходят стадию куколки. Тогда они превращаются в тёмно-фиолетовые коконы, которых мы зовём Pupa. Просто, правда?
+There's another monster that goes through a really big change... Pickys.	Есть ещё один монстр, который очень сильно меняется... Picky.
+Pickys are so cute when they're young, but when they grow up, they turn into those big, gawky looking Peco Pecos. Talk about awkward puberty.	Picky такие милые в детстве, но когда вырастают, становятся теми большими неуклюжими Peco Peco. Вот это неуклюжий переходный возраст.
+[Merideth]	[Мередит]
+The weather was nice on my day off so my family and I went for a picnic. We chose to go to a slightly secluded area where I saw something really interesting...	В мой выходной была хорошая погода, так что мы с семьёй поехали на пикник. Мы выбрали немного уединённое место, где я увидела кое-что очень интересное...
+It was a large group of Giant Hornets! What was even weirder was that they were all controlled by this one Queen Bee, following her every command.	Это был большой рой Giant Hornet! А ещё страннее — всеми ими управляла одна королева пчёл, и они выполняли каждый её приказ.
+They might just be bugs, but I think they've got the right idea. Men really ought to take commands from us women... We do things right!	Может, это и просто насекомые, но, по-моему, они правы. Мужчинам правда стоит слушаться нас, женщин... Мы всё делаем правильно!
+[YuPi]	[Юпи]
+Although many monsters may look the same, be careful! There are variations among monsters that have the same basic form.	Хоть многие монстры похожи, будь осторожен! Среди монстров одной формы есть разновидности.
+One monster, that looks just like a peaceful and weak one that you've already encountered, may actually be wild and ferocious!	Монстр, который выглядит точь-в-точь как мирный и слабый, которого ты уже встречал, на самом деле может быть диким и свирепым!
+You can tell these kinds of monsters apart by their body color. Wilder and more powerful monsters have more dangerous looking colors.	Таких монстров можно различить по цвету тела. Более дикие и сильные монстры имеют более опасные цвета.
+[YuNa]	[Юна]
+Behold...	Узри...
+Mighty Odin!	Могучий Odin!
+God of wisdom!	Бог мудрости!
+God of war!	Бог войны!
+Here, in Rune-Midgard, we serve Odin, the fearsome god who sacrificed one of his eyes in order to acquire wisdom.	Здесь, в Rune-Midgard, мы служим Odin, грозному богу, который пожертвовал глазом, чтобы обрести мудрость.
+The statue you see behind of me is a sculpture of mighty Odin. But, it's a shame because it's such a bad likeness.	Статуя позади меня — скульптура могучего Odin. Но жаль, ведь сходство ужасное.
+I mean, this statue is totally different from our image of Odin. I guess the sculptor took too many artistic liberties.	То есть эта статуя совсем не похожа на наш образ Odin. Наверное, скульптор дал себе слишком много творческой свободы.
+I bet the first time you saw this statue, you thought, '^3355FFOh, what a nice muscle man on a horse^000000.'	Уверен, когда ты впервые увидел эту статую, подумал: «^3355FFО, какой красивый мускулистый мужчина на коне^000000».
+But this statue is obviously not muscular enough, not godly enough to fairly represent a god! Maybe if he had a halo?	Но эта статуя явно недостаточно мускулистая, недостаточно божественная, чтобы достойно изображать бога! Может, если бы у него был нимб?
+[Strife]	[Страйф]
+Whew!	Фух!
+Man oh man...	Ох, ох...
+I'm gonna be such	Я буду таким
+an awesome Knight!	потрясающим рыцарем!
+I know, I know...	Знаю, знаю...
+First, I gotta be a Swordie. But if I keep practicing, I can become an awesome Swordie. And then after that...	Сначала нужно стать мечником. Но если буду тренироваться, стану потрясающим мечником. А потом...
+I'll be the most	Я стану самым крутым
+awesomest Knight around!	рыцарем на свете!
+It's... It's my most precious dream.	Это... Это моя самая заветная мечта.
+MAGNUM BREAK!	MAGNUM BREAK!
+Wow...!	Ого...!
+That's so awesome!	Это так круто!
+We both share the	У нас обоих
+same dream!	одинаковая мечта!
+Hey, if you wanna become a Swordie, you gotta go to Izlude. There, you can go ahead and take the Swordman job test. The first time, I, um, failed miserably. But I won't fail again!	Эй, если хочешь стать мечником, тебе в Izlude. Там можно сдать экзамен на мечника. В первый раз я, э-э, позорно провалился. Но больше не провалюсь!
+Training! Training! Gotta keep training! You need to be strong too! Once we both get stronger, we'll meet again!	Тренировка! Тренировка! Надо тренироваться! Ты тоже должен быть сильным! Когда мы оба станем сильнее, встретимся снова!
+Heh heh! I will for sure! 'Strife, the courageous Knight.' It sounds cool, doesn't it?	Хе-хе! Обязательно! «Страйф, отважный рыцарь». Звучит круто, правда?
+Fight...!	Сражайся...!
+Fight Fight FIGHT!	Сражайся, сражайся, СРАЖАЙСЯ!
+You look different now. *Gasp* You've gotten... ^993333stronger^000000. Wow, that's so coooool!	Ты теперь другой. *Ахает* Ты стал... ^993333сильнее^000000. Ого, это так кру-у-уто!
+I guess that means	Наверное, это значит,
+that now, I gotta	что теперь мне нужно
+train even harder!	тренироваться ещё усерднее!
+This is, well, for you to help you get even stronger. I guess I want to thank you for being such a good example.	Это, ну, тебе, чтобы ты стал ещё сильнее. Наверное, хочу поблагодарить за такой хороший пример.
+Fight! Fight!	Сражайся! Сражайся!
+Yes, yes of course! Someday, I'll even be as strong as you! When that day comes, I hope that we can train together!	Да, да, конечно! Когда-нибудь я стану таким же сильным, как ты! Когда этот день настанет, надеюсь, мы будем тренироваться вместе!
+Wha--?	Что--?
+Fine! But I'm gonna keep on training, and we'll see who gets the last laugh!	Ну и ладно! Но я буду тренироваться дальше, и посмотрим, кто будет смеяться последним!
+[Towngirl Dairenne]	[Горожанка Дайренн]
+Ahh...	Ах...
+The streets are too crowded these days. *Cough Cough* Look at all this dust, not everything about living in the capital city is good. Anyway, may I help you?	Улицы сейчас слишком людные. *Кхе-кхе* Посмотри на эту пыль, не всё в жизни в столице хорошо. Как бы то ни было, чем могу помочь?
+I wonder if you are interested in parties or dresses. Hehehe. These days, the hot topic is definitely the colorful, extravagent, magnificent dresses you can wear.	Интересно, интересуют ли тебя вечеринки или платья. Хи-хи-хи. Сейчас самая горячая тема — яркие, роскошные, пышные платья, которые можно надеть.
+To get such dazzling colors, I heard you have to use a dye that you can only get in Morroc. But I also heard that the price is beyond imagination.	Говорят, чтобы получить такие ослепительные цвета, нужна краска, которую можно достать только в Morroc. Но ещё говорят, что цена невообразимая.
+Aahhhh~ I wish I could wear such a dress. Even if it's just once...	А-а-ах~ Хотела бы я надеть такое платье. Хоть раз...
+Eh~? Why talk to me in the first place? What a strange person.	Э~? Зачем ты вообще со мной заговорил? Какой странный человек.
+[Curator Guiss]	[Хранитель Гис]
+Here, in the Western branch of the Prontera Library, 	Здесь, в западном отделе библиотеки Prontera, 
+we keep records of monsters found in various dungeons scattered around the Rune-Midgarts Kingdom.	мы храним записи о монстрах, которые встречаются в разных подземельях королевства Rune-Midgarts.
+You'll find that these Monster Encyclopedias are of great convenience,	Увидите, что эти энциклопедии монстров очень удобны,
+as creatures are organized by the dungeon in which they reside.	потому что существа упорядочены по подземельям, где они обитают.
+I must say, this is a most useful reference for you adventurers. When dealing with beasts, it's good to be informed and understand what you're up against.	Должен сказать, это весьма полезный справочник для вас, искателей приключений. Имея дело со зверями, хорошо знать, с чем сталкиваешься.
+If you would like to peruse monster records organized by their properties, please visit the Eastern branch of our library.	Если желаете просмотреть записи о монстрах, упорядоченные по свойствам, загляните в восточный отдел нашей библиотеки.
+[Library Girl Ellen]	[Библиотекарь Эллен]
+Here in the Eastern branch of the Prontera Library, we provide Monster Encyclopedias in which creatures are organized by their properties. We also have books on Merchant and Blacksmith skills.	Здесь, в восточном отделе библиотеки Prontera, есть энциклопедии монстров, где существа упорядочены по свойствам. Также у нас есть книги об умениях торговцев и кузнецов.
+Ooh~! The other branch of our library also has many interesting things to read! So if you get a chance, you just might want to visit.	О-о~! В другом отделе нашей библиотеки тоже много интересного! Так что если представится случай, стоит заглянуть.
+[Old Man]	[Старик]
+The Prontera Culvert sewers have been left unattended for a long time. Now that place is infested with ^000077Thief Bugs^000000!	За канализацией Prontera Culvert давно никто не следит. Теперь там кишат ^000077Thief Bug^000000!
+These Thief Bugs seem to quickly grab items dropped on the ground, and then run away with them... They're even more annoying than cockroaches!!	Эти Thief Bug быстро хватают предметы, упавшие на землю, и убегают с ними... Они ещё надоедливее тараканов!!
+I dunno if you'll believe me, but I saw the weirdest thing down in the ^000077Culvert Sewers^000000...	Не знаю, поверишь ли, но я видел самую странную вещь внизу, в ^000077канализации Culvert^000000...
+I've been training in the 3rd level for so long that there isn't anything that I don't know about in that area. But when I finally went to the 4th level...	Я так долго тренировался на 3-м уровне, что знаю там всё. Но когда наконец спустился на 4-й уровень...
+There, I saw a shimmering light. I was completely captivated and went to approach it. It must have been some sort of beautiful fairy...	Там я увидел мерцающий свет. Я был очарован и пошёл к нему. Наверное, это была какая-то прекрасная фея...
+But when I got	Но когда я подошёл
+close enough,	достаточно близко,
+I saw it was	увидел, что это
+a ^000077Thief Bug^000000!	^000077Thief Bug^000000!
+I've never seen a Thief Bug shining with light before! Man, just when you think you've seen it all...	Никогда раньше не видел светящегося Thief Bug! Ох, только думаешь, что видел всё...
+Sigh...as more and more people coming into Prontera,	Эх... чем больше людей приезжает в Prontera,
+better and better my business has become nowadays. But...	тем лучше сейчас идут мои дела. Но...
+Well, I am having a hard time to keep a good stock of food ingredients.	Мне трудно держать хороший запас продуктов.
+As you see, the numbers of the monsters outside of town has been greatly increased and they have caused trouble to my suppliers to deliver the goods at a right time.	Как видите, монстров за городом стало значительно больше, и из-за них мои поставщики не могут вовремя привозить товар.
+I cannot make my ultra nice menus with common ingredients because they are super special!	Я не могу готовить свои суперсмачные блюда из обычных продуктов, потому что они суперособенные!
+So I have been contacting super heavy champion hunters for fresh and special ingredients.	Так что я обращаюсь к самым сильным охотникам-чемпионам за свежими и особенными продуктами.
+But the demand has exceeded the supply in these days.	Но сейчас спрос превышает предложение.
+I can't keep my business busy without my special menu 'Crunch Crunch Sour' and 'Savory Yum Yum'...*Sigh*	Я не могу вести дела без моих фирменных блюд «Хрум-хрум кислое» и «Вкуснятина ням-ням»...*Вздыхает*
+The basic ingredients of my Crunch Crunch Sour are the ants roadming inside the Ant Hell in the desert.	Основной ингредиент моего «Хрум-хрум кислого» — муравьи, которые бродят в Ant Hell в пустыне.
+Rumor has it that the numbers of the ants have been greatly increased and they have become more violent, so that no one wants to get in the place.	Говорят, муравьёв стало значительно больше и они стали свирепее, так что никто не хочет туда идти.
+*Sigh*...I am afraid that my business days are numbered now.	*Вздыхает*...Боюсь, дни моего заведения сочтены.
+Savory Yum Yum's basic ingredients are the grasshoppers romping in a place over the west forest. Yeah, it is the best selling menu ever.	Основной ингредиент «Вкуснятины ням-ням» — кузнечики, которые прыгают в местности за западным лесом. Да, это самое популярное блюдо за всё время.
+Rumor has it that they have become very violent and Bees have built their habitat in the place, so that no one wants to get in there.	Говорят, они стали очень свирепыми, а ещё там поселились пчёлы, так что никто не хочет туда идти.
+Take care of yourself~.	Берегите себя~.
+[Shevild]	[Шевильд]
+Hey, come on over and let's drink! I have lots of interesting stories to tell!	Эй, иди сюда, выпьем! У меня куча интересных историй!
+I know lots of things about Prontera. I have seen many fine views and I also have explored some monster lairs around this city.	Я много знаю о Prontera. Я видел много прекрасных видов и даже исследовал несколько логовищ монстров вокруг этого города.
+I may appear to be a drunken man but I am more than meets the eye.	Может, я и похож на пьяницу, но я не такой простой, как кажется.
+Well, I happened to enter the places for carrying weapons for hunters or for delivering stuffs and whatsoever.	Ну, мне приходилось бывать в тех местах, когда носил оружие охотникам или доставлял всякое такое.
+You might think of me as a mere delivery guy,	Может, ты считаешь меня обычным курьером,
+But I am very proud of my job. You know how tough the world has become?	Но я очень горжусь своей работой. Знаешь, каким суровым стал мир?
+No matter how hard a work is, I am not afraid of doing that.	Какой бы тяжёлой ни была работа, я её не боюсь.
+Anyways, that is how I have explored some strange places like monster lairs...	Как бы то ни было, так я и исследовал несколько странных мест, вроде логовищ монстров...
+That is also a reason why I keep my job.	Это тоже одна из причин, почему я держусь этой работы.
+Ah, I just recall being inside the maze and the spooky forest!	А, я как раз вспомнил, как был в лабиринте и в жутком лесу!
+Yes. Few days ago, I have entered a mysterious maze following a group of hunters at the north of Prontera.	Да. Несколько дней назад я вошёл в таинственный лабиринт к северу от Prontera вслед за группой охотников.
+They said that they could get lots and lots of rare items from the maze even if the maze was filled with awfully strong mosters.	Они говорили, что в лабиринте можно найти кучу редких предметов, хоть там и полно ужасно сильных монстров.
+So we went there but as soon as we entered, we were just stuck inside the maze, you know.	Так что мы пошли туда, но как только вошли, просто заблудились в лабиринте, понимаешь.
+We were just circling around and then we decided to leave the place. That was one hell of the maze.	Мы ходили кругами, а потом решили уйти оттуда. Вот это был лабиринт так лабиринт.
+But I made up my mind that I would successfully explore the maze one day.	Но я решил, что когда-нибудь всё-таки успешно исследую тот лабиринт.
+Err? Haven't you still toured the outside of Prontera?	Э-э? Ты ещё не бывал за пределами Prontera?
+The maze can be found inside a forest at the north of Prontera. Go check the north west side of the forest.	Лабиринт в лесу к северу от Prontera. Поищи в северо-западной части леса.
+When you go outside of Prontrea heading to north east, you will arrive at the peaceful ruins. I have been there a while ago, to deliver something to a priest.	Если выйти из Prontera на северо-восток, дойдёшь до мирных руин. Я был там недавно, чтобы доставить кое-что священнику.
+I had to pass a forest on the way to the ruins, and the forest was filled with monkeys and raccoons.	По дороге к руинам пришлось пройти лес, и в том лесу было полно обезьян и енотов.
+Be forewarned that the forest is not a place to go on a picnic. If you drop something on the ground, the monkeys come out from nowhere and take away all of your possessions.	Предупреждаю: тот лес — не место для пикника. Если что-то уронишь на землю, обезьяны появляются из ниоткуда и забирают всё твоё добро.
+There is no road directly leads to the ruins. But if you go north and keep heading to east, you will get there.	Прямой дороги к руинам нет. Но если пойти на север и держаться востока, дойдёшь.
+Oh, be careful on your way to the ruins because there are some weird plant things that assault passersby for no reason.	О, будь осторожен по дороге к руинам, потому что там есть какие-то странные растения, которые нападают на прохожих без причины.
+Yeap, be careful when you adventure alone~	Да, будь осторожен, когда путешествуешь один~
+Come back any time~	Заходи в любое время~
+[TenSue]	[Тенсу]
+What...?	Что...?
+Sick and tired of killing monsters on fields and in dungeons already? Come on...	Уже надоело убивать монстров в полях и подземельях? Да ладно...
+Hahaha, it seems you're pretty confident of your strength, huh? Hmm... Why don't you go join a guild? I mean, all the tough guys are going it.	Ха-ха-ха, похоже, ты довольно уверен в своей силе, а? Хм... Почему бы тебе не вступить в гильдию? То есть все крутые ребята так делают.
+Personally though, I don't know any guilds, so you'll have to ask around. Make some contacts, connections, you know, networking.	Лично я не знаю никаких гильдий, так что придётся поспрашивать. Заведи знакомства, связи, ну знаешь, нетворкинг.
+I don't even know if you don't like taking orders, but if that's the case, why don't you make your own guild?	Не знаю, не любишь ли ты выполнять приказы, но если так, почему бы не создать собственную гильдию?
+One time I walked all the way to Al de Baran, instead of taking a warp. It was pretty dangerous with all those monsters!	Однажды я шёл пешком аж до Al de Baran, вместо телепорта. Было довольно опасно со всеми этими монстрами!
+I almost died! Some of those monsters just kept following me and trying to kill me, even though I did nothing to them! It was pretty crazy.	Я чуть не погиб! Некоторые монстры просто шли за мной и пытались меня убить, хоть я им ничего не сделал! Это было довольно безумно.
+Well, still, I feel that taking the scenic route was worth it. There were some pretty magnificent sights on the way.	И всё же, думаю, живописный путь того стоил. По дороге были довольно величественные виды.
+Even the city of Al de Baran is a splendid vision to the eyes, with its elegant architecture and romantic canal.	Даже сам город Al de Baran — прекрасное зрелище с элегантной архитектурой и романтичным каналом.
+The headquarters of Kafra Corporation is also located in Al de Baran. You should really stop by and check it out for yourself.	Штаб-квартира корпорации Kafra тоже в Al de Baran. Тебе правда стоит заглянуть и посмотреть самому.
+The kingdom of	Королевством
+Rune-Midgarts is ruled	Rune-Midgarts правит
+by kind and benevolent	добрый и милостивый
+King Tristram III.	король Tristram III.
+We really owe the prosperity of Rune-Midgarts to him. He was able to convince the people to welcome outsiders into Prontera, as well as establish trade to foreign lands, like Amatsu and Kunlun.	Мы правда обязаны ему процветанием Rune-Midgarts. Он сумел убедить людей принимать чужаков в Prontera, а также наладил торговлю с далёкими землями, вроде Amatsu и Kunlun.
+But sometimes...	Но иногда...
+It can be hard to believe he's such a brilliant and capable leader.	Трудно поверить, что он такой блестящий и способный правитель.
+After all, the only time I see him is when he's conducting weddings. Even if a wedding isn't going on, he's still kind of loitering around the Prontera church!	В конце концов, я вижу его только когда он проводит свадьбы. Даже когда свадьбы нет, он всё равно слоняется возле церкви Prontera!
+I guess you can get away with a lot of things when you happen to be lord and ruler of an entire nation.	Наверное, многое можно себе позволить, когда ты владыка и правитель целой страны.
+[Marvin]	[Марвин]
+Whether it's schmoozing with a member of the opposite sex, or battling monsters, I gotta say, it's all about ^333399skills^000000.	Флиртуешь ли с представителем противоположного пола, сражаешься ли с монстрами, скажу так: всё решают ^333399умения^000000.
+I can't help you much when it comes to the subject of talking to attractive women such as myself, but I can tell you a little more about skills that help in battle.	Не могу помочь тебе в разговорах с привлекательными женщинами, как я, но могу немного рассказать об умениях, которые помогают в бою.
+I don't really have any advice for skills when it comes to talking to a cute guy, but I can let you in on what I know about skills that help in battle.	У меня нет советов насчёт умений для разговоров с милыми парнями, но могу поделиться тем, что знаю об умениях, которые помогают в бою.
+For most skills, the maximum level is level 10. It's easy to stress yourself out, since it takes so many points to completely master a skill. What skills should you choose?!	Для большинства умений максимальный уровень — 10. Легко разнервничаться, ведь чтобы полностью освоить умение, нужно так много очков. Какие умения выбрать?!
+After all, if you spend too many skill points on one skill, you might not be able to learn another. That's right, there's a limit to the number of total skill points you can earn.	В конце концов, если потратишь слишком много очков умений на одно умение, можешь не суметь выучить другое. Да, количество очков умений, которые можно заработать, ограничено.
+But you know what? Not every skill is mastered at level 10. You can master some skills at only level 5. And even better, some skills are already mastered at level 1 or 2.	Но знаешь что? Не каждое умение осваивается на 10 уровне. Некоторые умения осваиваются уже на 5 уровне. А ещё лучше — некоторые уже на 1 или 2 уровне.
+So relax and plan ahead, so you can master all the skills that you really want to master the most. Also, don't just put skill points into anything. Remember to use your skill points wisely.	Так что расслабься и планируй заранее, чтобы освоить все умения, которых правда хочешь больше всего. И не вкладывай очки умений куда попало. Помни, трать очки умений с умом.
+[Tailor Ginedin Rephere]	[Портной Жинедин Рефер]
+Mmm, good. I think I'll be able to finish before tonight's party.	М-м, хорошо. Думаю, успею закончить до сегодняшней вечеринки.
+Oh! I didn't realize I had a guest. How may I help you?	О! Я и не заметил, что у меня гость. Чем могу помочь?
+Life may have gotten a little better, but receiving all these orders? *Whew!* Young ladies these days must be very well off, so my services may no longer be a luxury.	Жизнь, может, и немного улучшилась, но получать столько заказов? *Фух!* Нынешние барышни, наверное, очень состоятельные, так что мои услуги, может, уже и не роскошь.
+Well, people like them probably further the pursuit of beauty and fashion. But, of course, that's only my opinion.	Что ж, такие люди, наверное, двигают вперёд стремление к красоте и моде. Но это, конечно, лишь моё мнение.
+I believe for us humans, clothes are one of the few ways to show our personality, style, and beauty.	Я считаю, что для нас, людей, одежда — один из немногих способов показать свою личность, стиль и красоту.
+Considering this, I personally think my job is very helpful and rather fancy. This in itself makes it all worthwhile. Coarse fabric and rough leather burst with energy and life when colored...	С учётом этого, лично я считаю свою работу очень полезной и довольно изысканной. Именно это делает её стоящей усилий. Грубая ткань и шершавая кожа наполняются энергией и жизнью, когда их окрасить...
+It is a very hard and tedious process, but the happiness and delight you feel when your clothes are done makes up for all the hard work.	Это очень тяжёлый и кропотливый процесс, но счастье и радость, которые чувствуешь, когда одежда готова, вознаграждают за весь тяжёлый труд.
+You came to dye	Вы тоже пришли
+your clothes as well.	покрасить одежду.
+But... I'm so sorry. I don't have enough time to dye your clothes right now. I have so many orders that are still waiting to be done.	Но... Мне очень жаль. Сейчас у меня нет времени красить вашу одежду. У меня столько заказов, которые ещё ждут.
+I'm sorry for the inconvenience, but could you come back again next time?	Простите за неудобства, но не могли бы вы прийти в следующий раз?
+Feel free to take your time and relax here. I apologize that I have nothing to serve you, though.	Не спешите и отдохните здесь. Правда, простите, что мне нечем вас угостить.
+[Garnet]	[Гарнет]
+Are you interested in learning more about helping and supporting other people?	Хочешь узнать больше о том, как помогать и поддерживать других?
+The Acolytes and Priests trained in this church can heal people, cure them of certain conditions, and even awaken the battle potential of other adventurers.	Послушники и священники, которые обучаются в этой церкви, могут лечить людей, снимать с них определённые состояния и даже пробуждать боевой потенциал других искателей приключений.
+Go and ahead and ask if you have any questions about skills for Acolytes and Priests.	Спрашивай, если есть вопросы об умениях послушников и священников.
+You can recover your own HP with the ^6666CCHeal^000000 skill. Healing is one of the most important ways you can help your friends in battle.	Восстановить своё HP можно умением ^6666CCHeal^000000. Лечение — один из важнейших способов помочь друзьям в бою.
+Even though our powers are usually used to heal others, you can actually use the ^6666CCHeal^000000 skill to hurt Undead monsters.	Хоть наши силы обычно служат для лечения других, умение ^6666CCHeal^000000 на самом деле может вредить нежити.
+Just remember to hold down the ^6666CCShift^000000 key when you use Cure or Heal on Undead monsters. Just be sure to hurt the monsters though, and don't use it to help monsters.	Просто не забудь удерживать клавишу ^6666CCShift^000000, когда применяешь Cure или Heal на нежить. Только убедись, что вредишь монстрам, а не помогаешь им.
+Later, if you've learned ^6666CCHeal^000000 as an Acolyte, you can learn ^6666CCSanctuary^000000 if you become a Priest.	Позже, если послушником выучишь ^6666CCHeal^000000, то, став священником, сможешь выучить ^6666CCSanctuary^000000.
+Priests use ^6666CCSantuary^000000 to create an area which will restore the HP of you and your friends if you rest within the Sanctuary's area.	Священники применяют ^6666CCSantuary^000000, чтобы создать зону, которая восстанавливает HP тебе и друзьям, если отдыхать в её пределах.
+Once you reach ^6666CCLevel 2 Heal^000000 as an Acolyte, you can learn ^6666CCCure^000000, which can be used to treat abnormal statuses.	Когда послушником достигнешь ^6666CCHeal 2 уровня^000000, сможешь выучить ^6666CCCure^000000, которое лечит негативные состояния.
+This skill can be such a life saver, since almost every abnormal status can be cured with the Cure skill. Just remember that you need ^6666CCLevel 2 Heal^000000 before you can learn Cure.	Это умение может спасти жизнь, ведь почти любое негативное состояние лечится умением Cure. Просто помни, что перед Cure нужно иметь ^6666CCHeal 2 уровня^000000.
+Now, the ^6666CCIncrease AGI^000000 skill can be used on you or your friends. For a while your AGI stat is increased, making you attack faster and dodge monster attacks more easily.	А умение ^6666CCIncrease AGI^000000 можно применять на себя или друзей. На некоторое время AGI растёт, так что ты атакуешь быстрее и легче уклоняешься от атак монстров.
+If you're an Acolyte that wants to learn ^6666CCIncrease AGI^000000, you need to learn ^6666CCLevel 3 Heal^000000 first.	Если ты послушник и хочешь выучить ^6666CCIncrease AGI^000000, сначала нужно выучить ^6666CCHeal 3 уровня^000000.
+You can use ^6666CCAngelus^000000 to increase your Defense, as well as the Defense of other party members. Remember though, you can only use ^6666CCAngelus^000000 on other people if they are in your party.	^6666CCAngelus^000000 повышает защиту тебе и другим членам группы. Но помни: применять ^6666CCAngelus^000000 на других можно, только если они в твоей группе.
+Before you can learn Angelus, you will need to have ^6666CCLevel 3 Divine Protection^000000.	Прежде чем выучить Angelus, нужно иметь ^6666CCDivine Protection 3 уровня^000000.
+Also, if you keep learning Angelus, you'll eventually be able to learn ^6666CCKyrie Eleison^000000. That skill helps you evade initial attacks automatically.	А ещё, если дальше будешь изучать Angelus, со временем сможешь выучить ^6666CCKyrie Eleison^000000. Это умение автоматически помогает избегать первых атак.
+^6666CCBlessing^000000 temporarily increases STR, DEX and INT. This skill will give you and your friends a great advantage in battle!	^6666CCBlessing^000000 временно повышает STR, DEX и INT. Это умение даст тебе и друзьям большое преимущество в бою!
+Before you can learn Blessing, you must first learn ^6666CCLevel 5 Divine Protection^000000.	Прежде чем выучить Blessing, сначала нужно выучить ^6666CCDivine Protection 5 уровня^000000.
+^6666CCWarp Portal^000000 is a pretty complex skill, and you need to know some other skills before you can learn it.	^6666CCWarp Portal^000000 — довольно сложное умение, и перед ним нужно знать несколько других.
+First, you need to learn ^6666CCRuwach^000000 which lets you see invisible monsters. After Ruwach, you will need to learn the ^6666CCTeleport^000000 skill.	Сначала нужно выучить ^6666CCRuwach^000000, которое позволяет видеть невидимых монстров. После Ruwach нужно выучить умение ^6666CCTeleport^000000.
+Once you learn ^6666CCWarp Portal^000000, the level of the Warp Portal skill will determine how many warp destinations, or Warp Points, you can memorize.	Когда выучишь ^6666CCWarp Portal^000000, уровень умения будет определять, сколько точек назначения, или точек телепорта, ты можешь запомнить.
+If you master the Warp Portal skill, you can have a maximum of 4 different Warp Points. But at least one Warp Point is designated as the Save Point that you've made with a Kafra Employee.	Если полностью освоишь Warp Portal, у тебя будет до 4 разных точек телепорта. Но как минимум одна из них — точка сохранения, которую ты сделал у сотрудницы Kafra.
+Well, it's a bit of hassle, but if you want to make a certain place one of your Warp Points, you need to be physically there first. Then, type in ^6666CC/memo^000000 into the command prompt.	Что ж, это немного хлопотно, но чтобы сделать какое-то место точкой телепорта, нужно сначала там побывать. Тогда введи в чате ^6666CC/memo^000000.
+Just so you know, you can't save a Warp Point inside of a dungeon. Oh, and don't forget, each time you make a Warp Portal, you must use 1 ^6666CCBlue Gemstone^000000 as a Catalyst.	Чтобы ты знал, в подземелье точку телепорта сохранить нельзя. О, и не забывай: каждый раз, создавая Warp Portal, нужно потратить 1 ^6666CCBlue Gemstone^000000 как катализатор.
+Alright, I've	Хорошо, я
+heard enough.	услышал достаточно.
+[Henson]	[Хенсон]
+We Priests and Acolytes are not only limited to easing the suffering of our fellow man...	Мы, священники и послушники, не только облегчаем страдания наших ближних...
+We also mete swift and merciless punishment to the forces of evil. Well, purifying any poor souls that may have been turned into the Undead is also another duty.	Мы также вершим быструю и беспощадную кару силам зла. Что ж, очищение бедных душ, которые могли стать нежитью, — тоже наша обязанность.
+Did you have any questions about Acolyte and Priest skills?	Есть вопросы об умениях послушников и священников?
+If you want to permanently improve your Defense against the Undead, learn ^6666CCDivine Protection^000000.	Если хочешь навсегда усилить защиту от нежити, выучи ^6666CCDivine Protection^000000.
+Learning Divine Protection to certain levels will also allow you to learn other skills, like ^6666CCAngelus^000000 and ^6666CCBlessing^000000, which Garnet can explain.	Изучение Divine Protection до определённых уровней откроет и другие умения, вроде ^6666CCAngelus^000000 и ^6666CCBlessing^000000, о которых может рассказать Гарнет.
+When you learn ^6666CCLevel 3 Divine Protection^000000, you will then be able to learn the ^6666CCDemon Bane^000000 skill.	Когда выучишь ^6666CCDivine Protection 3 уровня^000000, сможешь выучить умение ^6666CCDemon Bane^000000.
+With ^6666CCDemon Bane^000000, the damage of your attacks against the Undead will be increased. Permanently.	С ^6666CCDemon Bane^000000 урон твоих атак по нежити растёт. Навсегда.
+^6666CCDemon Bane^000000 increases the damage you will inflict upon the Undead. Permanently.	^6666CCDemon Bane^000000 увеличивает урон, который ты наносишь нежити. Навсегда.
+First, you'll need to learn ^6666CCLevel 3 Divine Protection^000000 to be able to learn Demon Bane, so keep that in mind.	Сначала нужно выучить ^6666CCDivine Protection 3 уровня^000000, чтобы выучить Demon Bane, так что помни об этом.
+When you learn ^6666CCLevel 3 Demon Bane^000000, you will be able to learn ^6666CCSignum Crusis^000000, which lowers the Defense of Undead monsters, as well as monsters with the Dark property.	Когда выучишь ^6666CCDemon Bane 3 уровня^000000, сможешь выучить ^6666CCSignum Crusis^000000, которое снижает защиту нежити и монстров тёмного свойства.
+Using ^6666CCDecrease AGI^000000 on monsters will slow their movement, attack speed, and the rate at which they can evade your own attacks. That way, you can maim them properly.	^6666CCDecrease AGI^000000 на монстрах замедляет их движение, скорость атаки и способность уклоняться от твоих атак. Так можно как следует их покалечить.
+Remember, you must first learn ^6666CCLevel 2 Increase AGI^000000 if you want to be able to learn the Decrease AGI skill.	Помни: чтобы выучить Decrease AGI, сначала нужно выучить ^6666CCIncrease AGI 2 уровня^000000.
+The ^6666CCSignum Crusis^000000 skill lowers the Defense of monsters with the Undead or Dark properties. It has a wide range and can be quite powerful.	Умение ^6666CCSignum Crusis^000000 снижает защиту монстров свойства нежити или тьмы. У него большой радиус, и оно может быть довольно мощным.
+However, it's a very difficult skill to use, and it has a relatively low success rate. But, do not despair if this skill is not successful all the time.	Однако им очень трудно пользоваться, и шанс успеха сравнительно низкий. Но не отчаивайся, если умение срабатывает не каждый раз.
+When it does work, it will give you a great battle advantage. Remember, you will ^6666CCLevel 3 Demon Bane^000000 to acquire this skill.	Когда оно срабатывает, даёт большое преимущество в бою. Помни: для этого умения тебе понадобится ^6666CCDemon Bane 3 уровня^000000.
+The ^6666CCPneuma^000000 allows you to generate a barrier that will block all long-range attacks in a certain range, creating a zone that will protect you from monsters that attack from a distance.	^6666CCPneuma^000000 позволяет создать барьер, который блокирует все дальние атаки в определённом радиусе, — зону, которая защищает тебя от монстров, атакующих издалека.
+In order to become ready to learn Pneuma, you must first completely master the ^6666CCWarp Portal^000000 skill.	Чтобы выучить Pneuma, сначала нужно полностью освоить умение ^6666CCWarp Portal^000000.
+Nothing can escape the eyes of the Holy! ^6666CCRuwach^000000 allows you to see monsters, as well as other adventurers, that are hidden or invisible.	Ничто не скроется от глаз святости! ^6666CCRuwach^000000 позволяет видеть скрытых или невидимых монстров, а также других искателей приключений.
+Once you learn Ruwach, you will be able to learn the ^6666CCTeleport^000000 skill.	Когда выучишь Ruwach, сможешь выучить умение ^6666CCTeleport^000000.
+First, you must learn the ^6666CCRuwach^000000 skill in order to learn how to Teleport.	Сначала нужно выучить умение ^6666CCRuwach^000000, чтобы научиться телепортироваться.
+The ^6666CCTeleport^000000 skill teleports you to a random location in the field or city which you are currently in. Teleport will prove useful for quick escapes, but where you may end up is... unpredictable.	Умение ^6666CCTeleport^000000 переносит тебя в случайное место поля или города, где ты сейчас. Teleport пригодится для быстрого бегства, но где ты окажешься... непредсказуемо.
+Once the Teleport skill is mastered, you can Teleport to the latest Save Point that you have made with a Kafra Employee. I do not know why it is that way, but the Lord works in mysterious ways.	Когда освоишь Teleport, сможешь телепортироваться к последней точке сохранения, которую ты сделал у сотрудницы Kafra. Не знаю, почему так, но пути Господни неисповедимы.
+When Teleport is mastered, you can also learn the ^6666CCWarp Portal^000000 skill. Ask Garnet if you wish to know more about Warp Portal.	Когда освоишь Teleport, сможешь выучить и умение ^6666CCWarp Portal^000000. Спроси Гарнет, если хочешь знать больше о Warp Portal.
+If you wish to understand more about an Acolyte or Priest skill, you are welcome to visit me at any time.	Если хочешь лучше понять умение послушника или священника, приходи ко мне в любое время.
+H-hey!	Э-эй!
+What are	Что ты
+you doing here?!	здесь делаешь?!
+Don't you know there's a Demon living in this forest?! I can't guarantee your safety	Ты разве не знаешь, что в этом лесу живёт демон?! Я не могу гарантировать твою безопасность,
+if you go in!	если ты войдёшь!
+*Sigh...* The last guy that entered this place haven't come back at all. He didn't listen to me and went in to gather Herbs or something dumb like that...	*Вздыхает...* Последний, кто сюда вошёл, так и не вернулся. Он не послушал меня и пошёл собирать травы или какую-то такую ерунду...
+Whaaaat a stupid guy. Why would anyone want to throw his life away just to collect some silly Herbs?	Вот дурак. Зачем кому-то бросать жизнь ради каких-то глупых трав?
+Missing dialog.	Диалог отсутствует.
+^3131FFLoomin, the boy	^3131FFЛумин, мальчик,
+trapped in the Ice Cave.^000000	заточённый в Ледяной пещере.^000000
+Class: 1st	Класс: 1-й
+^333333The pope was born together	^333333Папесса родилась вместе
+with a twin brother, a fair	с братом-близнецом, светлым
+skinned boy with pale skin	мальчиком с бледной кожей
+and silver blonde hair. This	и серебристо-светлыми волосами. Такого
+had never happened before	никогда раньше не случалось,
+and presented a unique problem	и это стало небывалой проблемой
+High Priest Niren acted as	Верховная жрица Нирен была
+their maternity nurse and	их повитухой и
+came to Rachel, where the	прибыла в Rachel, где
+twins were cared for by the	за близнецами ухаживали
+Priests. They all argued	жрецы. Все они спорили
+over the boy's ultimate fate...	об окончательной судьбе мальчика...
+No one doubted that the boy	Никто не сомневался, что мальчик
+was spiritually powerful, but	духовно могуществен, но
+was he a sacred complement to	был ли он священным дополнением
+his sister, or a great evil that	сестры или великим злом,
+was in direct opposition to	прямо противоположным
+her? It was a grueling debate	ей? Это был изнурительный спор
+In the end, the High Priests	В итоге верховные жрецы
+decided that the boy posed	решили, что мальчик представляет
+a great risk to their society	большую угрозу для их общества
+People may not consider the	Люди могли бы не считать
+pope's birth as divine if they	рождение папессы божественным, если бы
+knew she had a twin brother.	знали, что у неё есть брат-близнец.
+However, not wanting to fear	Однако, боясь
+the wrath of the gods, the	гнева богов,
+High Priests did not kill the	верховные жрецы не убили
+boy. Instead, they sealed	мальчика. Вместо этого они запечатали
+him in the Ice Cave.	его в Ледяной пещере.
+The High Priests made	Верховные жрецы заключили
+a contract with Ktullanux,	договор с Ktullanux,
+a fearsome ice monster, to	грозным ледяным монстром, чтобы
+guard the boy's prison, and	он стерёг темницу мальчика и
+to insure that no one would.	чтобы никто не смог.
+May Freya bless	Пусть Freya благословит
+you, and give you an	тебя и даст тебе
+abundance of health,	вдоволь здоровья,
+wealth, joy, and happiness!	богатства, радости и счастья!
+Freya is the goddess of	Freya — богиня
+love and beauty. Do you	любви и красоты. Как
+think that if I pray hard	думаешь, если молиться достаточно
+enough, she'll help me	усердно, она поможет мне
+get a really pretty girlfriend?	найти очень красивую девушку?
+I've never seen our pope	Я никогда не видела нашу папессу,
+before, I hear that she has	но слышала, что у неё
+silver blonde hair and really	серебристо-светлые волосы и очень
+white skin. Daddy says that	белая кожа. Папа говорит, что
+only one girl is like that	такая девочка бывает только одна
+in every generation.	в каждом поколении.
+My daddy says the pope is	Папа говорит, что папесса
+very special to us because	очень особенная для нас, потому что
+she's Freya. I mean, Freya	она — Freya. То есть Freya —
+is a goddess, but she also	богиня, но она также
+becomes people like us to talk	становится такой, как мы, чтобы говорить
+to us. Well, just the priests...	с нами. Ну, только со жрецами...
+I don't get it all,	Я не всё понимаю,
+but it sounds like	но похоже, что
+she's a secret princess.	она тайная принцесса.
+Doesn't that sound so nice?	Разве не чудесно звучит?
+But when I tell that to Daddy,	Но когда я говорю это папе,
+he gets so mad at me! Oh, well.	он так на меня сердится! Ну что ж.
+[Cheshrumnir Guard]	[Стражник Cheshrumnir]
+You are at Cheshrumnir,	Ты в Cheshrumnir,
+the hallowed grounds occupied	священной земле, где живёт
+by our pope, Freya's mortal	наша папесса, смертное воплощение
+incarnation. In respect for	Freya. Из уважения к
+her Excellency, I expect you	её святейшеству я жду, что ты
+to enter with a pious heart.	войдёшь с благочестивым сердцем.
+[Kid]	[Ребёнок]
+If you open this door, you	Если открыть эту дверь,
+can go inside this house,	можно войти в этот дом
+and live in one of the rooms!	и жить в одной из комнат!
+Then, you can add your couches	Тогда можно поставить диваны
+and a bed, and all of your stuff!	и кровать, и все свои вещи!
+All you gotta do is...	Нужно лишь...
+Ugh! Turn this knob	Ух! Повернуть эту ручку
+and... Grrrrah! Open	и... Гр-р-ра! Открыть
+this door... But it's	эту дверь... Но это
+almost impossible..	почти невозможно..
+[Anku]	[Анку]
+It's been so long	Прошло уже так
+already! I can't find	много времени! Не могу найти
+Himuhimu! Hide-and-Seek	Химухиму! Прятки
+shouldn't take this long...	не должны длиться так долго...
+Oh, I'm already hungry...	Ох, я уже голодный...
+Himuhimu, come out so	Химухиму, выходи,
+we can go home and eat!	пойдём домой есть!
+Himuhimu! I give up!	Химухиму! Я сдаюсь!
+H-Himuhimu...?	Х-Химухиму...?
+[Himuhimu]	[Химухиму]
+Zzzz...Z...	Хр-р-р...Х...
+Anku, you'll never	Анку, ты никогда
+find m... never find	не найдёшь м... не найдёшь
+me here... Zzzzz...	меня здесь... Хр-р-р...
+... So hungry...	... Так есть хочется...
+[Rachel Guard]	[Стражник Rachel]
+Welcome to Rachel	Добро пожаловать в Rachel,
+the capital of Arunafeltz.	столицу Arunafeltz.
+Please ask our guide	Обращайтесь к нашему гиду
+at the center of the city	в центре города
+for information and	за информацией и
+guest services.	услугами для гостей.
+[Rachel Priest]	[Жрец Rachel]
+Bwahahaha! Somehow,	Бва-ха-ха-ха! Почему-то
+drinks taste much better	в рабочее время напитки
+during work hours!	гораздо вкуснее!
+[Airship Guide]	[Гид дирижабля]
+The Schwaltzvalt Republic's	Международным рейсом дирижабля
+international Airship service	Республики Schwaltzvalt
+for Arunafeltz can only be	в Arunafeltz можно
+accessed in Rachel. Please	воспользоваться только в Rachel. Пожалуйста,
+follow the mark on your	следуйте за отметкой на
+Mini-Map to find the Airport.	мини-карте, чтобы найти аэропорт.
+[Freya's Follower]	[Последователь Freya]
+All of Arunafeltz believes	Весь Arunafeltz верит
+in the goddess Freya, but	в богиню Freya, но
+there are those of us that	есть среди нас те, кто
+are more seriously involved	ревностнее предаётся
+in adoration and worship.	поклонению и почитанию.
+First, there are ''Freya's	Во-первых, есть «Последователи
+Followers,'' men and women	Freya», мужчины и женщины,
+like me that dress in holy masks	как я, которые носят святые маски
+and garments. I realize that our	и одеяния. Понимаю, что наше
+dress may seem a bit peculiar	одеяние может показаться тебе
+to you, but that is our way.	немного странным, но таков наш путь.
+Then, there are the Priests	Далее есть жрецы,
+who dress in clean, white	которые одеваются в чистые, белые
+flowing robes. They work in	длинные одеяния. Они служат
+the temple and serve the	в храме и служат
+community as religious leaders.	общине как духовные наставники.
+Among these priests are	Среди этих жрецов есть
+the elite High Priests that	избранные верховные жрецы, которые
+directly assist our pope.	непосредственно помогают папессе.
+They wear more colorful	Они носят более яркую
+clothes as a sign of their	одежду в знак своего
+higher status in Rachel.	более высокого положения в Rachel.
+All of us work tirelessly	Все мы неустанно трудимся,
+to bring prosperity to	чтобы принести процветание
+Arunafeltz, and to carry	Arunafeltz и воплощать
+out the teachings of our	учение нашей
+beloved goddess Freya.	любимой богини Freya.
+[Freya's Priest]	[Жрица Freya]
+This...	Это...
+bores me...	меня утомляет...
+You!	Ты!
+Entertain me!	Развлеки меня!
+What? You can't tell me what to do!	Что? Ты не можешь мне приказывать!
+You got it.	Как скажешь.
+Oh. That much is	О. Это, пожалуй,
+true, I suppose.	правда.
+Well, then,	Что ж, тогда,
+what will you be	как ты
+doing to entertain me?	будешь меня развлекать?
+Here's a funny story...	Вот смешная история...
+I will do what you want me to do.	Я сделаю то, что ты хочешь.
+^3355FFYou told her the first	^3355FFТы рассказал ей первую
+funny story that you	смешную историю, какая
+could think of.^000000	пришла в голову.^000000
+That's supposed to	Это должно было быть
+be funny? I suppose	смешно? Наверное,
+that I don't understand	я не понимаю
+hoi polloi humor.	юмора простонародья.
+Fine, fine~	Ладно, ладно~
+Let me see what these	Посмотрим, что умеют
+item of yours can do...	эти твои вещи...
+Oh? Oh! That's wonderful!	О? О! Чудесно!
+[Bard]	[Бард]
+I've wandered this	Я странствовал по этой
+land, singing my songs~	земле, распевая песни~
+Searching for someone	Ища ту,
+for my heart longs~	по которой сердце тоскует~
+Can I fulfill this hope~?	Сбудется ли эта надежда~?
+Meeting the girl with	Встретить девушку с
+skin as white as lillies,	кожей белой, как лилии,
+eyes sparkling like stars~	с глазами, сияющими, как звёзды~
+Yes, I'm talking about the pope~	Да, я о папессе~
+Pope, yeah~ Pope, yeah~	Папесса, да~ Папесса, да~
+You must be off your	Ты, наверное, с ума
+rocker singing that	сошёл, распевая такую
+kind of song here	песню здесь,
+in Arunafeltz!	в Arunafeltz!
+[Follower Akarna]	[Последовательница Акарна]
+Cheshrumnir...	Cheshrumnir...
+It is said that one	Говорят, что однажды
+day, our goddess Freya	наша богиня Freya
+will descend to this place	сойдёт сюда
+in all of her glory. I hope	во всей своей славе. Надеюсь
+that I live to see that.	дожить до этого.
+[Follower Yakum]	[Последовательница Якум]
+^3355FFShe is completely	^3355FFОна полностью
+immersed in deep,	погрузилась в глубокую
+meditative prayer.	медитативную молитву.
+It'd be rude to	Было бы невежливо
+disturb her now.^000000	беспокоить её сейчас.^000000
+[Follower Lekua]	[Последовательница Лекуа]
+Look at these flowers.	Посмотри на эти цветы.
+Aren't they so beautiful?	Правда ведь, они прекрасны?
+I've spent a lot of time	Я провела много времени,
+cultivating this flower garden.	выращивая этот цветник.
+I think it's Freya's	Думаю, воля Freya —
+will for us to	чтобы мы
+bring as much beauty into	приносили в мир как можно больше
+the world as we can. What	красоты. Что ты
+do you think about that?	об этом думаешь?
+Once atain, I didn't get	Опять я вчера
+any sleep yesterday... I'm	не спала... Я так
+praying so hard for Freya's	усердно молюсь о втором
+second coming. I'm exhausted,	пришествии Freya. Я измотана,
+but I feel pretty good about	но мне довольно приятно
+making that small sacrifice.	от этой маленькой жертвы.
+You have done well,	Ты хорошо справился,
+my brother. I am certain	мой брат. Я уверена,
+that Freya would be proud	что Freya гордилась бы
+of all your effots.	всеми твоими усилиями.
+[Child Follower]	[Ребёнок-последователь]
+No! My Mingming is dead!	Нет! Мой Минмин умер!
+Mingming?	Минмин?
+Mingming is a sick bird	Минмин — больная птичка,
+I found on the street, and	которую я нашёл на улице, и
+I really wanted it to just	я так хотел, чтобы она просто
+rest and be healthy again	отдохнула и выздоровела,
+but it died! Waaaaah!	а она умерла! Уа-а-а-а!
+I... I'm going to	Я... Я попробую
+try to ask the pope!	попросить папессу!
+M-maybe she can bring	М-может, она оживит
+Mingming back to life!	Минмина!
+Do you know how I can	Ты не знаешь, как
+find our pope?	найти нашу папессу?
+[Papaii]	[Папаи]
+Welcome to Arunafeltz,	Добро пожаловать в Arunafeltz,
+adventurer! Enjoy your stay~	искатель приключений! Приятного пребывания~
+Are you a guide?	Ты гид?
+Thanks, have a good day.	Спасибо, хорошего дня.
+Oh, actually, if you	О, вообще-то, если
+want to speak to a guide,	хочешь поговорить с гидом,
+head west to Rachel, and	иди на запад в Rachel, а
+then go north from the plaza	потом на север от площади
+in the center of the city.	в центре города.
+You'll find one over there.	Там найдёшь гида.
+My name is Papaii,	Меня зовут Папаи,
+and I've been sent here to	меня прислали сюда
+promote the upcoming festival	рассказывать о предстоящем празднике
+in honor of Freya. I encourage	в честь Freya. Призываю
+you to donate for our festival	тебя пожертвовать на наш праздник,
+if you can spare the zeny.	если можешь выделить zeny.
+If you're interested in	Если хочешь узнать
+learning more, then please	больше, пожалуйста,
+visit our temple, which will	загляни в наш храм, который
+be accepting donations and	будет принимать пожертвования и
+hosting the festival, and	проводить праздник, и
+speak to Priestess Nemma.	поговори с жрицей Неммой.
+If you donate, you can	Пожертвовав, можно
+receive Lottery Tickets	получить лотерейные билеты,
+that you can redeem for	которые можно обменять на
+randomly selected items from	случайно выбранные предметы
+the temple's storage. May	из хранилища храма. Пусть
+Freya bless you, traveler~	Freya благословит тебя, путник~
+May Freya bless you.	Пусть Freya благословит тебя.
+If you have time, please	Если есть время, пожалуйста,
+visit our temple and make	загляни в наш храм и
+a donation if you can~	пожертвуй, если можешь~
+Welcome to Arunafeltz!	Добро пожаловать в Arunafeltz!
+The city over the rampart	Город за валом —
+is Rachel, the capital of	это Rachel, столица
+Arunafeltz. If you'd like to	Arunafeltz. Если хочешь
+rest from your travels, why	отдохнуть с дороги, почему
+don't you visit Rachel?	бы не заглянуть в Rachel?
+Tell me more about Rachel.	Расскажи больше о Rachel.
+Actually, my name is	Вообще-то меня зовут
+Papaii, and I'm stationed	Папаи, и я стою
+here on behalf of the temple	здесь от имени храма, чтобы
+spread awareness of this our	рассказывать о нашей
+religion to visiting tourists.	вере туристам.
+The entire nation of	Весь народ
+Arunafeltz worships the	Arunafeltz почитает
+goddess Freya, and most	богиню Freya, и большинство
+aspects of our lives are	сторон нашей жизни
+largely influenced by our	во многом определяет наша
+religion. Did you know that?	вера. Ты знал об этом?
+I invite you to visit	Приглашаю тебя заглянуть
+our temple if you'd like	в наш храм, если хочешь
+to learn more about goddess	узнать больше о богине
+Freya. May Freya guide you	Freya. Пусть Freya ведёт тебя
+in all that you do, and may she	во всём, что ты делаешь, и пусть она
+protect you in your journeys!	бережёт тебя в странствиях!
+Well, Rachel used to be	Что ж, Rachel когда-то был
+a barren desert until our	бесплодной пустыней, пока наша
+goddess led our ancestors to	богиня не привела наших предков на
+this land. They cultivated the	эту землю. Они освоили
+desert by Freya's grace, and	пустыню по милости Freya и
+made this area habitable.	сделали этот край пригодным для жизни.
+Everything that you see here	Всё, что ты здесь видишь,
+has been artificially created	искусственно создали
+by humans. See? The blessings	люди. Видишь? Благословение
+of Freya truly enable us to	Freya правда позволяет нам
+do miraculous things. You'll	творить чудеса. Увидишь,
+see once you enter the capital.	когда войдёшь в столицу.
+[Deno]	[Дено]
+Although we pray to	Хоть мы и молимся
+the goddess Freya and	богине Freya и
+ask her for all sorts of	просим её о всяком,
+things, we can't expect	мы не можем ожидать,
+her to do everything for us.	что она всё сделает за нас.
+As humans, it is our	Как люди, мы обязаны
+responsibility to do all	делать всё, что
+in our power to conceive	в наших силах, чтобы творить
+our own happiness. We	собственное счастье. Мы
+believe that if it is Freya's	верим, что если на то воля Freya,
+will, then it shall be realized.	то оно осуществится.
+I know it might seem	Знаю, чужаку это может
+a little confusing to	показаться немного запутанным:
+an outsider, the idea of	полагаться на
+being reliant on our goddess	нашу богиню и одновременно
+while relying our ourselves.	полагаться на себя.
+[Lewei]	[Левей]
+Shushh!	Тс-с-с!
+Be quiet.	Тихо.
+Go away! If someone!	Уходи! Если кто-то
+sees you, I'm gonna	тебя увидит, меня
+get caught, you jerk!	найдут, дурак!
+What are you doing?	Что ты делаешь?
+Alright.	Ладно.
+Hellooo~?	Ау~?
+Can't you see?	Разве не видишь?
+It's called Hide-and-	Это называется
+Go-Seek. Gee whiz!	прятки. Ну и ну!
+Hurry, get away!	Быстрее, уходи!
+Hurry, and get	Быстрее, убирайся
+outta here!	отсюда!
+[Zhikka]	[Жикка]
+Shh! I'm playing	Тс-с! Я играю
+Hide-and-Seek. Would	в прятки. Оставь
+you leave me alone, please?	меня, пожалуйста, а?
+I don't wanna get caught again!	Не хочу, чтобы меня снова нашли!
+Maybe it's because I always	Может, это потому, что я всегда
+use the same hiding place...	прячусь в одном и том же месте...
+[Emmet]	[Эммет]
+Oh my Freya! You scared me!	О моя Freya! Ты меня напугал!
+I thought you were one of the	Я думал, ты один из
+kids playing Hide-and-Seek!	детей, которые играют в прятки!
+Ack! Get away, get away!	Ой! Уходи, уходи!
+Can't let them find me!	Нельзя, чтобы меня нашли!
+[Harse]	[Харс]
+Where are yoooou~	Где ты-ы-ы~
+Come out, come out	Выходи, выходи,
+wherever you are~	где бы ты ни был~
+What the Freya?	Что за Freya?
+What's a grown-up	Что взрослый
+doing around here?	здесь делает?
+Can't you see I'm	Разве не видишь, что я
+playing Hide-and-Go-Seek?	играю в прятки?
+[Adventurer]	[Искатель приключений]
+You know that the temple	Знаешь, что храм
+in Rachel is accepting	в Rachel принимает
+donations? They're asking	пожертвования? Просят
+for a lot of zeny, but my buddies	кучу zeny, но мы с
+and I donated anyway. Heck, we	друзьями всё равно пожертвовали. Чёрт, мы
+wanted to see what we could win~	хотели посмотреть, что можно выиграть~
+One of my buddies was	Одному из моих друзей
+real freakin' lucky. He	безумно повезло. Он
+got some kind of album,	получил какой-то альбом,
+opened it up and found	открыл его и нашёл
+some kinda card inside.	внутри какую-то карту.
+Really pretty stuff.	Очень красивая штука.
+Another buddy of mine?	Другому моему другу?
+Not so lucky. He got a	Не так повезло. Он получил
+Condensed White Potion...	Condensed White Potion...
+Yeah, I don't blame him for	Да, я не удивляюсь, что он
+feeling a little gypped, but he	чувствовал себя немного обманутым, но он
+donated for a good cause, right?	пожертвовал на доброе дело, так?
+Me? I got some yellow	Я? Я получил какой-то жёлтый
+bell shaped fruit. I didn't	фрукт в форме колокольчика. Мне
+really feel like eating it,	не очень хотелось его есть,
+but after I took a bite,	но когда я откусил,
+it was like... whoa.	это было... ого.
+So refreshing!	Так освежающе!
+Anyway, all the donations	Как бы то ни было, все пожертвования
+will be used to fund some	пойдут на какой-то
+kinda festival. Sooo, I don't	праздник. Так что, думаю,
+think they'll be holding this	этой особой лотереи
+special lottery anymore once	больше не будет, когда
+they get enough money, you know?	они соберут достаточно денег, понимаешь?
+You know, one of the	Знаешь, одна из
+priestesses at the temple	жриц в храме
+in Rachel looked troubled	в Rachel почему-то выглядела
+for some reason. I should've	встревоженной. Надо было
+asked what was bothering her,	спросить, что её беспокоит,
+and offered my help. Mm, nah.	и предложить помощь. М-м, да ну.
+[Reid]	[Рид]
+There's a huuuuuuuge treasure hidden	Где-то здесь спрятано огро-о-омное
+somewhere around here!	сокровище!
+[Heath]	[Хит]
+If only we could get our hands on it,	Если бы нам до него добраться,
+the people who call us the 'Dunce Duo'	те, кто зовёт нас «Глупым дуэтом»,
+will certainly have to eat their words!!	точно должны будут взять свои слова обратно!!
+We'll keep looking as long as it takes!	Будем искать сколько понадобится!
+Hey, Reid, come on!	Эй, Рид, пошли!
+Okay, okay...I'm coming.	Ладно, ладно...Иду.
+Hey, wait!  Treasure?	Эй, постойте! Сокровище?
+You mean you've never heard of it?!	Ты хочешь сказать, что никогда о нём не слышал?!
+Oh, you want to hear the story of the	О, хочешь услышать историю
+treasure, huh?  Well, how important	сокровища, а? Ну, насколько
+is it to you, really?	это для тебя правда важно?
+[Reid and Heath]	[Рид и Хит]
+Important enough for you to	Настолько важно, чтобы
+cough up 1000 zeny?!	выложить 1000 zeny?!
+Alright.  I'll be a sucker today	Ладно. Сегодня я буду простаком
+Dream on, Dunce Duo!	Мечтайте дальше, глупый дуэт!
+Alright, my 'friend'. listen up.	Ладно, мой «друг», слушай.
+A famous adventurer named Niles	Известный искатель приключений по имени Найлз
+returned to this village from his	вернулся в эту деревню из своих
+adventures abroad.	приключений за границей.
+He was dragging...	Он тащил...
+...(Whisperwhisperwhisper)	...(Шепчет-шепчет-шепчет)
+a really big box along behind him!!	огромный сундук за собой!!
+He returned during the dead of night,	Он вернулся глубокой ночью,
+hoping no one would see his cargo.	надеясь, что никто не увидит его груз.
+There has to be something	В том сундуке должно быть
+valuable in that box!	что-то ценное!
+There's no other explanation!	Другого объяснения нет!
+I'm on a search for that box!	Я ищу тот сундук!
+I'm going to find it!	Я его найду!
+There's just one problem.	Есть лишь одна проблема.
+We don't have the slightest	Мы понятия не имеем,
+idea where Niles put the treasure.	куда Найлз дел сокровище.
+Niles is making us look foolish!	Найлз делает из нас дураков!
+Where is Niles now?	Где сейчас Найлз?
+He's on the north side of the village.	Он на севере деревни.
+I hope this information was worth	Надеюсь, эта информация того
+it.	стоила.
+It was certainly worth it to us!	Для нас она точно того стоила!
+Heh heh heh!	Хе-хе-хе!
+Hey!  Come back when you're not dirt	Эй! Приходи, когда не будешь
+poor!  Gotta spend money to make money, right?	гол как сокол! Чтобы заработать деньги, надо их потратить, так?
+Whaaaaat?!  I swear that our marks	Что-о-о?! Клянусь, наши жертвы
+aren't as gullible as they used to be.	уже не такие доверчивые, как раньше.
+How are we supposed to make an honest zeny?!	Как нам заработать честный zeny?!
+[Iria]	[Ирия]
+That guy over at the far table	Тот парень за дальним столом
+in the corner is the adventurer	в углу — искатель приключений
+Niles.  He seems to have a wealth	Найлз. Похоже, у него множество
+of stories about his many adventures.	историй о его многочисленных приключениях.
+He's always so boisterous, saying things	Он всегда такой шумный, говорит что-то
+like 'Will your journey lead you to fame,	вроде «Твоё путешествие приведёт к славе
+or to certain death?!'	или к верной смерти?!»
+Nevertheless, anyone who talks to Niles	Однако каждый, кто хоть немного
+for any length of time seems to be invariably	поговорит с Найлзом, неизменно
+inspired by his passion.	вдохновляется его страстью.
+[Niles]	[Найлз]
+Oh?	О?
+Another fool come to ask about	Ещё один дурак пришёл спросить о
+that idiotic rumour circulating	том идиотском слухе, что ходит
+around town?	по городу?
+The story about me finding a great	История о том, что я нашёл великое
+treasure is a big misunderstanding.	сокровище, — большое недоразумение.
+In reality, it's just my collection	На самом деле это лишь моя коллекция
+of modest finds.	скромных находок.
+That said, I think I have a lead	Впрочем, думаю, у меня есть след
+on a potentially lucrative 	потенциально прибыльного 
+item just waiting to be found.	предмета, который ждёт, когда его найдут.
+Don't you think that cave	Тебе не кажется интересной та пещера
+near Comodo village is interesting?	возле деревни Comodo?
+I think a large jewel may be	Думаю, в её недрах может быть
+hidden within its confines.	спрятан большой драгоценный камень.
+Until recently, we didn't know how to	До недавнего времени мы не знали, как
+reach the cave.	добраться до пещеры.
+.......Hm?	.......Хм?
+Is your mind set on going there?!	Ты решил туда пойти?!
+Can you imagine what you'll find?!	Представляешь, что ты найдёшь?!
+Doesn't just talking about it make	Разве от одного разговора об этом тебе
+you want to go on an adventure?!!!	не хочется отправиться в приключение?!!!
+Just break down any barrier in your	Просто круши любую преграду на
+path and trust your primal instincts	своём пути и доверься первобытным инстинктам,
+to guide you to your goal!	чтобы они привели тебя к цели!
+Go!  Quickly!	Иди! Быстрее!
+Will you find the path to fame on	Найдёшь ли ты путь к славе в
+your journey, or the path to certain	своём путешествии или путь к верной
+death?!  Hahahaha!!!!	смерти?! Ха-ха-ха-ха!!!!
+Hello!  I'm a member of	Привет! Я из
+the Utan tribe.	племени Утан.
+My name is Hatan!  Nice to	Меня зовут Хатан! Приятно
+meet you.	познакомиться.
+[Hatan]	[Хатан]
+...I can't play now, because	...Я не могу сейчас играть, потому что
+a recent thunderstorm caused	недавняя гроза
+the roof of our house to become	повредила крышу нашего дома,
+cracked...	и она треснула...
+Hey!  You guys seem pretty well	Эй! Вы, похоже, довольно
+off.  Do you think you could	состоятельные. Может, вы
+give us a little zeny	дадите нам немного zeny,
+so we can fix the crack?	чтобы мы починили трещину?
+Please!	Пожалуйста!
+Nod	Кивнуть
+Shake Head	Покачать головой
+Yay!!	Ура!!
+You're the best!!	Вы лучшие!!
+Please take this as a token of my gratitude.	Примите это в знак моей благодарности.
+Well, maybe I underestimated your	Что ж, может, я переоценил ваше
+wealth, but you shouldn't lie...	богатство, но врать нехорошо...
+...Awwwww.	...О-о-о-ох.
+Umba!	Umba!
+Umbaluwababawamuba.	Umbaluwababawamuba.
+Umba!  Umbaumba!	Umba!  Umbaumba!
+Umbabama Hatan baba.	Umbabama Hatan baba.
+...Umba, Umbaumbaumba.	...Umba, Umbaumbaumba.
+Umbaumbaumbababa.	Umbaumbaumbababa.
+Umbabawaumbaumbaba.	Umbabawaumbaumbaba.
+Umbaumba.	Umbaumba.
+...Umbaumbamabababumba.	...Umbaumbamabababumba.
+Umbababaumbawabaumba!	Umbababaumbawabaumba!
+wamfuba!  Umba!	wamfuba!  Umba!
+Umbaumba!!	Umbaumba!!
+Um!-babaumba-baumba-.	Um!-babaumba-baumba-.
+Umba-umba-Umbabawamamaba!	Umba-umba-Umbabawamamaba!
+Umbaumba....	Umbaumba....
+Umba-Umbana!	Umba-Umbana!
+....Umba....	....Umba....
+[Kotan]	[Котан]
+...I want meat.	...Хочу мяса.
+...Gimme meat!	...Дай мяса!
+Hey, thanks!	Эй, спасибо!
+Take these!	Возьми это!
+...I'm hungry!	...Я голодный!
+Hey!  You said you have	Эй! Ты же говорил, что у тебя есть
+meat!  So you were lying?	мясо! Так ты врал?
+I hate you!	Ненавижу тебя!
+...Umbaba!	...Umbaba!
+...Famba!	...Famba!
+Umba	Umba
+Umbabu	Umbabu
+Umbababauma.	Umbababauma.
+......Unguba!	......Unguba!
+....Umbababa.	....Umbababa.
+Umbawamufumabababa!	Umbawamufumabababa!
+Umbabababaumbaumbu!	Umbabababaumbaumbu!
+[Bast]	[Баст]
+Oh!  Another outsider.  It's	О! Ещё один чужак. Как
+great to encounter another one	приятно встретить ещё одного
+in this village!  My name is	в этой деревне! Меня зовут
+Bast.	Баст.
+Because Umbala village is isolated	Так как деревня Umbala отрезана от мира
+within a deep forest, its culture	в глубоком лесу, её культура
+is unaffected by the steady pull	не испытывает влияния неуклонного
+of progress.	прогресса.
+Not only that, but the natives' skin colour	Мало того, у местных другой цвет кожи
+and language are also different.	и язык.
+Aren't you confused by their	Тебя не смущают их
+alien gestures and expressions?	чуждые жесты и выражения?
+Even the things you would expect	Даже то, что, казалось бы,
+to transcend culture have a	выше культур, имеет
+different meaning in Umbala.	в Umbala другое значение.
+Just because a tribeman's face laughs	То, что лицо соплеменника смеётся,
+doesn't necessarily mean his	не обязательно значит, что его
+heart is laughing.  Understand?	сердце смеётся. Понимаешь?
+Because of that, people in the village	Из-за этого люди в деревне,
+who know our language may have trouble!!	которые знают наш язык, могут иметь проблемы!!
+[Yuki]	[Юки]
+Umbaubaugau...Oh!	Умбаубаугау...О!
+You're from abroad?  That's	Ты из-за границы? Это
+wonderful!  I didn't think that	замечательно! Не думал, что
+I would meet someone else from abroad.	встречу ещё кого-то из-за границы.
+Hahaha.	Ха-ха-ха.
+I came here looking for strong	Я пришёл сюда искать сильных
+companions, but I was unable	товарищей, но не смог
+to understand the language.	понять язык.
+I had to listen to the language being spoken	Пришлось некоторое время слушать, как
+for some time before I picked it up.	на нём говорят, прежде чем я его освоил.
+The people here seem to want to	Люди здесь, похоже, хотят
+preserve their native culture while	сохранить свою родную культуру,
+eschewing the trappings of modern life.	сторонясь атрибутов современной жизни.
+The tribesmen are really prone to	Соплеменники очень склонны
+mischief-making.	к проказам.
+The primitive atmosphere here is really	Первобытная атмосфера здесь правда
+refreshing.  Tribal law is very lax and	освежает. Племенные законы очень мягкие и
+doesn't intrude upon one's enjoyment of	не мешают наслаждаться
+the village.  It's really wonderful.	деревней. Это правда чудесно.
+[Seirutan]	[Сейрутан]
+Bungy jumping is extremely dangerous.	Банджи-джампинг чрезвычайно опасен.
+As such, completing a successful	Поэтому удачный
+jump is a prerequisite for recognition	прыжок — обязательное условие, чтобы
+as an adult in the Utan tribe.	тебя признали взрослым в племени Утан.
+Umbaumbafumba.	Umbaumbafumba.
+Uwambaunbaumbabaufumba	Uwambaunbaumbabaufumba
+Umbababaumbaumba.	Umbababaumbaumba.
+[Arotan]	[Аротан]
+Making a safe bungy jump is a	Безопасный прыжок банджи —
+really big deal.  When someone makes	очень большое событие. Когда кто-то
+their first jump safely, many people	впервые удачно прыгает, много людей
+gather for a large feast.	собирается на большой пир.
+Umbaumbaumbabaumbaba.	Umbaumbaumbabaumbaba.
+Umbaumbabaumbababaumufumuba.	Umbaumbabaumbababaumufumuba.
+[Kryubatan]	[Крюбатан]
+I'm really afraid of heights,	Я ужасно боюсь высоты,
+so I really don't want to jump,	так что совсем не хочу прыгать,
+but I must in order to be	но должен, чтобы меня
+recognized as a courageous	признали отважным
+member of the Utan tribe.	членом племени Утан.
+Umbaumbaumumbabaumfumuba.	Umbaumbaumumbabaumfumuba.
+Umbaumbaumumubafumba.	Umbaumbaumumubafumba.
+[Hartan]	[Хартан]
+You want to know why our	Хочешь знать, почему наша
+skin is jet-black?	кожа чёрная как смоль?
+Every night before we sleep,	Каждый вечер перед сном
+we eat lots of chocolate!	мы едим много шоколада!
+Mmmmmmm...Chocolate...	М-м-м-м-м...Шоколад...
+Umbaumbaumba	Umbaumbaumba
+Umbaumbabaungaha.	Umbaumbabaungaha.
+[Burkatan]	[Буркатан]
+An outsider?	Чужак?
+Are you here to try bungy jumping?	Ты пришёл попробовать банджи-джампинг?
+You got it	Так и есть
+Well....	Ну....
+What courage!	Какая отвага!
+The Utan tribe welcomes those	Племя Утан приветствует тех,
+with courageous hearts.	у кого отважное сердце.
+The adults don't want me to even	Взрослые не хотят, чтобы я даже
+get close to the bungy jumping area.	подходил к месту для прыжков.
+In this tribe, bungy jumping is a rite	В этом племени банджи-джампинг — обряд
+of passage.  If I can show them that	посвящения. Если покажу им, что
+I'm big enough to brave bungy jumping,	я достаточно взрослый, чтобы решиться на прыжок,
+they'll have to recognize me as an adult!	им придётся признать меня взрослым!
+Umbaumbababaumfumuba.	Umbaumbababaumfumuba.
+Umbababaumbabaumbaumba.	Umbababaumbabaumbaumba.
+Um...yes?	Э-э...да?
+Nope...	Нет...
+Umbaumbaumubaba.	Umbaumbaumubaba.
+Umbaumbaumuam.	Umbaumbaumuam.
+Umbaumbaumbaba.	Umbaumbaumbaba.
+Umbaumfumababaumu.	Umbaumfumababaumu.
+[Fuitan]	[Фуйтан]
+When I was younger, I went bungy	В молодости я прыгал банджи,
+jumping even though it was extremely	хоть это было крайне
+dangerous.  I did it, though, and my	опасно. Но я это сделал, и моя
+chest swelled with a feeling of achievement.	грудь наполнилась чувством свершения.
+The tradition encourages rash behavior, but	Эта традиция поощряет безрассудство, но
+boys will be boys, don't you think?	мальчишки есть мальчишки, разве нет?
+Umbaumbababa.	Umbaumbababa.
+Umbamubafumabaumumbabamua	Umbamubafumabaumumbabamua
+Umumbababaumbafuma.	Umumbababaumbafuma.
+[Tsunitan]	[Цунитан]
+Awesome!  I haven't seen an outsider in some time.	Здорово! Давно не видел чужака.
+You're just in time to watch as	Ты как раз вовремя, чтобы посмотреть, как
