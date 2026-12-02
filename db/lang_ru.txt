@@ -21952,3 +21952,903 @@ There you go~	Вот, пожалуйста~
 Enjoy your meal~!	Приятного аппетита~!
 I'm sorry but...	Извините, но...
 This isn't enough money...	Этих денег мало...
+If you	Если
+need anything,	что-то понадобится,
+1 Yellow Potion	1 Yellow Potion
+at 1,000 zeny.	за 1,000 zeny.
+I am sorry but you don't have enough money?!	Извините, но вам не хватает денег?!
+Oh, just go toward the center	О, просто идите в центр
+of the tavern. I hope you have	таверны. Надеюсь, вы
+a good time, but be careful and	хорошо проведёте время, но осторожно и
+don't drink too much! Have fun!	не пейте слишком много! Развлекайтесь!
+Hey, hey...!	Эй, эй...!
+I have no idea	Понятия не имею,
+why you're here...	зачем вы здесь...
+But we don't tolerate singles messing around with the happily married couples around here.	Но мы не терпим одиноких, что пристают к счастливым супружеским парам.
+Just have your drink	Просто выпейте
+and then leave!	и уходите!
+[Employee]	[Работник]
+Yeah, right.	Ага, как же.
+Knock it off already.	Хватит уже.
+Why can't you be happy	Почему вы не можете радоваться
+for other people?!	за других?!
+^666666*Sigh*^000000	^666666*Вздыхает*^000000
+You will be welcome	Вам здесь будут рады,
+here when you visit	когда придёте
+with your partner, okay?	с парой, хорошо?
+Huh? Did you just	А? Вы только что
+say you wanted to	сказали, что хотите
+congratulate them?	их поздравить?
+Oh, you must be close	О, вы, наверное, близкий
+friends with one	друг одной
+of the couples...	из пар...
+I'm sorry!	Извините!
+Let me apologize	Позвольте извиниться
+for my rudeness.	за грубость.
+I hope you have	Надеюсь, вы
+a good time.	хорошо проведёте время.
+[Bartender]	[Бармен]
+Jawaii Tavern bar.	Бар таверны Jawaii.
+What would you	Что желаете
+like to drink?	выпить?
+Hm, I'm sorry	Хм, извините,
+but you do not	но вам
+have enough	не хватает
+money for a drink.	денег на напиток.
+....Hmm...	....Хм...
+Hey...!	Эй...!
+Bartender...	Бармен...
+Gimmie one more.	Ещё одну.
+Okay...	Ладно...
+It's on me.	За мой счёт.
+Have a drink.	Выпить.
+Follow Bartender's Recommendation.	На выбор бармена.
+I want a Gunslinger.	Хочу Gunslinger.
+I want a Cobo.	Хочу Cobo.
+I want a Bomb.	Хочу Bomb.
+I want a Boogieman.	Хочу Boogieman.
+You seem to have	Похоже, вы уже
+had enough to drink.	достаточно выпили.
+Are you sure you'll be okay?	Уверены, что с вами всё будет в порядке?
+Bartender,	Бармен,
+I'm so depressed	мне так грустно
+because of...	из-за...
+There you go...	Вот, пожалуйста...
+Let me make	Позвольте приготовить
+a ^0000FF'Special J&Z'^000000 for you.	для вас ^0000FF«Special J&Z»^000000.
+And this is on me.	И это за мой счёт.
+Thank you...	Спасибо...
+So much...	Огромное...
+How about this cocktail?	Как насчёт этого коктейля?
+I recommend	Советую
+a '^0000FFBarcadie 150^000000.'	«^0000FFBarcadie 150^000000».
+It's the drink of pirates!	Напиток пиратов!
+^3355FFYou examined	^3355FFВы рассмотрели
+the small glass	маленькую рюмку
+containing a glossy	с блестящей
+brown liquid...^000000	коричневой жидкостью...^000000
+^3355FFAlthough the glass is tiny and only holds a small amount, the liquid inside still smells pretty dangerous...^000000	^3355FFХоть рюмка крошечная и жидкости в ней немного, пахнет она довольно опасно...^000000
+It's strong and flammable,	Он крепкий и горючий,
+so you might feel like your	так что может показаться, что
+throat is burning.	горло горит.
+^3355FFYou gulped it down.^000000	^3355FFВы опрокинули его одним глотком.^000000
+I recommend a '^0000FFBlack Russian Double^000000.' It will make you dream of lying in a vast Russian field...	Советую «^0000FFBlack Russian Double^000000». Он заставит мечтать, как лежишь в бескрайнем русском поле...
+^3355FFYou examined the large glass holding a dark brown liquid chilled with ice cubes. There's a faint sweetness in the aroma, as well	^3355FFВы рассмотрели большой стакан с тёмно-коричневой жидкостью, охлаждённой кубиками льда. В аромате лёгкая сладость, а также
+a musk that reminds you of an old, mustached man.^000000	мускус, напоминающий старого усатого мужчину.^000000
+I suggest you take your time	Советую пить медленно,
+drinking this since it's very strong. The Black Russian Double is rumored to be the favorite drink of the Russian mafia.	потому что он очень крепкий. Говорят, Black Russian Double — любимый напиток русской мафии.
+^3355FFYou drank it sip by sip,	^3355FFВы пили его глоток за глотком,
+savoring its rich,	смакуя насыщенный,
+robust flavor.^000000	крепкий вкус.^000000
+How about this..?	Как насчёт этого..?
+Why don't you try	Почему бы не попробовать
+a '^0000FFKiss of Fire	«^0000FFKiss of Fire
+the Spinbird Kick^000000?'	the Spinbird Kick^000000»?
+Don't be fooled by its sweet scent or beautiful red color. This is one of the strongest drinks around.	Не обманывайтесь сладким ароматом и красивым красным цветом. Это один из самых крепких напитков.
+^3355FFYou receive a crystal cocktail glass with a little bit of sugar sprinkled around the rim. It has	^3355FFВы получаете хрустальный бокал для коктейлей с щепоткой сахара по краю. У него
+a sweet fragrance that makes your mouth water. However, you can also feel that it is a dangerously strong cocktail.	сладкий аромат, от которого аж слюнки текут. Однако чувствуется, что это опасно крепкий коктейль.
+Lick the sugar before taking a sip. That will make it taste a little sweeter and will soften the taste.	Слизните сахар, прежде чем глотнуть. Так будет немного слаще, и вкус смягчится.
+^3355FFYou carefully took a sip.^000000	^3355FFВы осторожно глотнули.^000000
+I see...	Ясно...
+Let me think	Дайте-ка подумать,
+of something	что бы вам
+you might like.	понравилось.
+Okay, how about	Хорошо, как насчёт
+a '^0000FFWhite Margarita'^000000?'	«^0000FFWhite Margarita'^000000»?
+You will smell a sourish lemon scent which makes your mouth water. As you taste it, you will be filled with a pleasant, comforting warmth that spreads throughout your body.	Вы почувствуете кисловатый лимонный аромат, от которого аж слюнки текут. Попробовав, вы наполнитесь приятным, уютным теплом, которое разойдётся по телу.
+^3355FFYou receive a fancy cocktail glass with salt and lemon juice sprinkled on the rim. Its sour scent does make your mouth water. How could something so appetizing be dangerous?	^3355FFВы получаете изысканный бокал для коктейлей с солью и лимонным соком по краю. От кислого аромата правда текут слюнки. Как что-то настолько аппетитное может быть опасным?
+It has a sweet and sour taste so it's favored by female customers	У него кисло-сладкий вкус, так что его любят и женщины.
+as well. I guarantee that you will enjoy its flavor.	Гарантирую, вкус вам понравится.
+^3355FFYou gulp the delicious	^3355FFВы опрокинули вкусную
+Margarita down in one sip.^000000	Маргариту одним глотком.^000000
+When you want to look super cool, this will be the best drink for you. It's a strong drink with a particular scent, so people who drink Gunslingers are usually seen as having impressive of taste.	Если хотите выглядеть суперкруто, это лучший напиток для вас. Он крепкий и с особым ароматом, так что тех, кто пьёт Gunslinger, обычно считают людьми с впечатляющим вкусом.
+^3355FFYou received a simple glass containing a gray liquid. Although it smells faintly sweet, it looks like industrial strength liquor. It's time to summon your courage and take a sip~	^3355FFВы получили простой стакан с серой жидкостью. Хоть пахнет она чуть сладко, на вид — как промышленный спирт. Пора набраться смелости и глотнуть~
+That drink is bitter and sweet, just like life. Taste it with your tongue, don't drink it all at once.	Этот напиток горький и сладкий, как жизнь. Смакуйте языком, не пейте всё сразу.
+^3355FFYou slowly drank some	^3355FFВы медленно отпили
+of your Gunslinger drink.^000000	свой Gunslinger.^000000
+Yeeehaw~!	И-и-иха~!
+I'm a cowboy hero!	Я герой-ковбой!
+Bang Bang Bang!	Бах, бах, бах!
+People say that the more you drink a mixed Cobo, the tastier it will be. It grows on you, kind of like the company of an old friend. This is a nice drink to have with anyone at anytime.	Говорят, чем больше пьёшь смешанный Cobo, тем вкуснее он становится. Он становится родным, как компания старого друга. Отличный напиток с кем угодно и когда угодно.
+^3355FFThe Bartender brought a beautifully engraved glass holding a cobalt blue liquid and placed it in front of you. It smells pleasantly sweet and sour.	^3355FFБармен принёс красиво гравированный стакан с кобальтово-синей жидкостью и поставил перед вами. Она приятно пахнет кисло-сладким.
+Once you taste this once, you almost can't stop drinking. It tastes so smooth and goes	Попробовав раз, почти невозможно остановиться. Вкус такой мягкий, и он
+down even smoother.	пьётся ещё мягче.
+^3355FFYou finished	^3355FFВы допили
+your drink in 3 sips.	напиток в 3 глотка.
+Your mouth was filled	Рот наполнился
+with a luxurious, sweet and	роскошным кисло-сладким
+sour flavor.^000000	вкусом.^000000
+Aaaaaahhhhhh~!	А-а-а-а-ах~!
+This drink is really good!	Этот напиток правда хорош!
+This is for one who wants to relive wild, youthful days, honor those who have fought for justice and liberty, or just to drink alcohol until they vomit stomach acid.	Это для тех, кто хочет снова пережить буйные молодые дни, почтить тех, кто боролся за справедливость и свободу, или просто пить, пока не стошнит желудочным соком.
+for one who wants to remember people fighting for liberty...	для тех, кто хочет вспомнить людей, что боролись за свободу...
+^3355FFYou receive a tumbler filled with brown liquid. It a has a very thick, machine like smell. It kind of reminds you of gunpowder.^000000	^3355FFВы получаете стакан с коричневой жидкостью. У неё очень густой, машинный запах. Чем-то напоминает порох.^000000
+It might look too big to drink at once, but I suggest that you finish it in one gulp. If you drink it slowly, you'll pass out.	Может показаться, что это слишком много, чтобы выпить сразу, но советую опрокинуть одним глотком. Если пить медленно, потеряете сознание.
+^3355FFYou firmly grabbed	^3355FFВы крепко схватили
+the tumbler and	стакан и
+gulped it down.^000000	опрокинули его.^000000
+^3355FFYou feel pretty hammered.^000000	^3355FFВы чувствуете себя изрядно захмелевшим.^000000
+There are not many people who like this drink. But the ones that do like this drink, love it.	Мало кому нравится этот напиток. Но те, кому нравится, обожают его.
+Although it has a beautiful, appetizing color, its appearance can be misleading. Most people feel cold and empty after having some	Хоть у него красивый аппетитный цвет, внешность может обманывать. Большинство людей чувствуют холод и пустоту, выпив
+of this.	его.
+^3355FFYou receive a crooked glass	^3355FFВы получаете кривой стакан
+filled with purple fluid. Although it smells pleasnt, you have a strange feeling of disgust as you draw it closer to your face.	с фиолетовой жидкостью. Хоть пахнет она приятно, когда подносите её к лицу, появляется странное отвращение.
+If you don't want to drink it, tell me now. But it might be good to try it once, just to experience it.	Если не хотите пить, скажите сейчас. Но, может, стоит попробовать раз, ради опыта.
+^3355FFYou took a sip of it and sighed.^000000	^3355FFВы глотнули и вздохнули.^000000
+^3355FFAnd promised yourself that you would never drink it ever again.^000000	^3355FFИ пообещали себе больше никогда этого не пить.^000000
+Master...	Мастер...
+One more please...	Ещё одну, пожалуйста...
+Mr. Bartender...	Господин бармен...
+There you go.	Вот, пожалуйста.
+[Buchi]	[Бучи]
+Grrrr...	Гр-р-р...
+Damn! I don't	Чёрт! Мне не
+like this place!	нравится это место!
+I don't like this at all!	Совсем не нравится!
+I can't believe my eyes! Everyone else looks disgustingly happy! It makes me feel so miserable!	Глазам не верю! Все вокруг отвратительно счастливы! Мне от этого так паршиво!
+You agree, don't you?!	Ты ведь согласен, правда?!
+Bartender!	Бармен!
+Give me one more!	Ещё одну!
+Hey, why aren't you drinking?	Эй, а чего ты не пьёшь?
+I guess you're all out of dough.	Наверное, деньги кончились.
+But I know how you feel. Disgusted with all the lovey dovey around this place, aren't you?	Но я понимаю, что ты чувствуешь. Тошнит от всех этих сюсюканий вокруг, правда?
+Heh.	Хе.
+Lemme buy	Дай-ка я тебя
+you a drink!	угощу!
+Drink this at once, and forget about your miserable life! Cheer up, you got the whole future ahead of you and a drink in front of you! Come on, now~!	Выпей залпом и забудь о своей жалкой жизни! Не грусти, у тебя впереди всё будущее и выпивка перед носом! Ну же~!
+^3355FFHe ordered a JJ special for me.^000000	^3355FFОн заказал мне JJ special.^000000
+Damn...!	Чёрт...!
+Damn! I will be	Чёрт! Смеяться буду
+the one who laughs last!	последним я!
+^3355FFYou drank to your fill.^000000	^3355FFВы напились вволю.^000000
+You look happy...	Ты выглядишь счастливым...
+I hope you'll be	Надеюсь, ты
+able to feel that	будешь чувствовать себя так
+way forever...	всегда...
+^666666*Hiccup...!*^000000	^666666*Ик...!*^000000
+[Cage]	[Кейдж]
+....Bah!	....Пф!
+What are you so happy about?	Чему ты так радуешься?
+After all, everyone knows marriage is a sham for desperate, lonely people!	В конце концов, все знают, что брак — это обман для отчаявшихся одиноких людей!
+I don't trust anybody!	Я никому не верю!
+You're a fool for chaining	Ты дурак, что приковал
+yourself to some gorgeous	себя к какой-то роскошной
+woman for life!	женщине на всю жизнь!
+You hear me?!	Слышишь?!
+A FOOL!	ДУРАК!
+Look at you!	Посмотри на себя!
+You're a fool for	Ты дура, что
+chaining yourself to	приковала себя к
+some pretty boy for life!	какому-то красавчику на всю жизнь!
+You hear me?! A FOOL!	Слышишь?! ДУРА!
+The single life is	Холостая жизнь — вот
+what it's all about!	в чём вся суть!
+Women may break my	Женщины могут сломить мой
+spirit, but they'll never take...	дух, но никогда не заберут...
+MY FREEDOM!	МОЮ СВОБОДУ!
+Drink, drink...!!	Пей, пей...!!
+Eat, eat...!!	Ешь, ешь...!!
+Join me,	Присоединяйся,
+my brother	мой брат
+in singlehood!	по одиночеству!
+We are free...!	Мы свободны...!
+We are free from	Мы свободны от
+the hell of marriage...!	ада брака...!
+We are the sincere and	Мы искренние и
+competent singles...!	достойные одиночки...!
+[SoloHan]	[СолоХан]
+Oh man...	Ох...
+I think I'm drunk~	Кажется, я пьян~
+Hey, you...!	Эй, ты...!
+You understand, don't you?!	Ты ведь понимаешь, правда?!
+Aren't you upset looking at all these happily married couples?!	Разве тебя не расстраивают все эти счастливые супружеские пары?!
+Yeah~? Me too!	Да~? Меня тоже!
+How dare they show off their happiness in front of people like us--!! ^666666*Sniff*^000000 Just because they found everlasting love, they think they're better than we are?!	Как они смеют хвастаться счастьем перед такими, как мы--!! ^666666*Шмыг*^000000 Нашли вечную любовь и думают, что лучше нас?!
+I remember when couples were polite and were lovey dovey behind closed doors. Nowadays they hold hands, and even cuddle in public. I mean, come on! Get a room!	Помню, когда-то пары были вежливы и нежничали за закрытыми дверями. А сейчас держатся за руки и даже обнимаются на людях. Да хватит! Снимите комнату!
+I mean, ^666666*Sniff*^000000, it's not like,	То есть ^666666*шмыг*^000000 не то чтобы
+I'm lonely or anything. I don't neeeeeeeed a woman~!	я был одинок или что-то такое. Мне не ну-у-ужна женщина~!
+Right, Bachewcca!	Правда ведь, Бачевка!
+[Bachewcca]	[Бачевка]
+It's doesn't really matter whether you're married	Не так уж и важно, женат ты
+or not, right buddy? Right?!	или нет, правда, приятель? Правда?!
+Come on! Drink with me!!	Ну же! Выпей со мной!!
+^3355FFSuddenly he treated me as a close friend. It's a little embarassing, but it's not a bad idea to accept	^3355FFВдруг он стал обращаться со мной как с близким другом. Немного неловко, но почему бы не принять
+a free drink...^000000	бесплатную выпивку...^000000
+^3355FF* Gulp Gulp Gulp *^000000	^3355FF* Глоть, глоть, глоть *^000000
+So, what do you say?	Так что скажешь?
+Let's go somewhere	Пошли куда-нибудь,
+with some real liquor.	где есть настоящий алкоголь.
+...One more drink.	...Ещё одну.
+...What kind of place is it?	...Что это за место?
+Yeah~!	Да~!
+That's the spirit!	Вот это дух!
+Hey, Bachewcca...	Эй, Бачевка...
+Let's drink!	Выпьем!
+^666666*Grunt!*^000000	^666666*Рычит!*^000000
+To...	За...
+To being single!	За одиночество!
+F-Forever!!!	Н-навеки!!!
+You alright?	Ты в порядке?
+You seem kind of drunk...	Ты, похоже, немного пьян...
+I guess now's the perfect time to have you sign this! Don't worry, I'll send you straight to paradise!	Наверное, самое время тебе это подписать! Не волнуйся, я отправлю тебя прямо в рай!
+Sign	Подписать
+Refuse to Sign	Отказаться подписывать
+Alright!	Отлично!
+Take care!	Береги себя!
+Hahaha!	Ха-ха-ха!
+Man.	Эх.
+So, you spoil parties	Так ты всегда вот так портишь
+like this all the time, eh?	гулянки, а?
+^666666*Hiccup!*^000000	^666666*Ик!*^000000
+So you feel like having some	Так хочешь настоящих
+real fun? Okay, then just sign over here. Count on me, I'll send you to paradise.	развлечений? Хорошо, тогда просто подпиши вот здесь. Положись на меня, я отправлю тебя в рай.
+Alright~!	Отлично~!
+Take care and have fun!	Береги себя и развлекайся!
+Harass some couples over there for me, will you?	Подоставай там парочки за меня, ладно?
+No wonder you're single. You can't even recognize a good time when it's right in front of you.	Неудивительно, что ты одинок. Ты даже не замечаешь хорошей гулянки, когда она у тебя перед носом.
+Drink, drink!	Пей, пей!
+That's not enough!	Этого мало!
+Drink more, buddy!	Пей ещё, приятель!
+FOR EVER.	НАВЕКИ.
+^3355FF*Gulp Gulp Gulp*^000000	^3355FF*Глоть, глоть, глоть*^000000
+*Hiccup!*	*Ик!*
+...Wha!?	...Что!?
+Oh man!	Ох!
+Get outta my face!	Прочь с глаз!
+You smell like,	От тебя несёт
+whupped boyfriend	подкаблучником
+or something!	или что-то такое!
+I think I know a naggy wife	Ворчливую жену я
+when I see one! Go boss your	узнаю с первого взгляда! Иди командуй
+hubby around or something!	мужем или что!
+Leave me alone!	Оставь меня в покое!
+I don't want any of your marital bliss to rub off on me. Come on, Bachewcca! Tell 'em their kind ain't welcome here!	Не хочу, чтобы твоё супружеское счастье меня коснулось. Ну же, Бачевка! Скажи им, что таким, как они, здесь не рады!
+^666666*Grrr...!*^000000	^666666*Гр-р-р...!*^000000
+What is that...?	Что это...?
+Is this the third time this week I've gotten plastered? Bachewcca, help me count!	Это уже в третий раз на этой неделе я напился? Бачевка, помоги посчитать!
+^666666*Gulp....gulp...*^000000	^666666*Глоть....глоть...*^000000
+Grrrrr!! That hit the spot!	Гр-р-р!! Вот это в самый раз!
+Newlyweds and	Молодожёны и
+long time couples...	давние пары...
+We invite you to Jawaii,	Приглашаем вас в Jawaii,
+the honeymoon resort!	курорт для медового месяца!
+Jawaii?	Jawaii?
+Let's go to Jawaii~!	Поехали в Jawaii~!
+There is an island far, far away from the Rune-Midgard continent.	Далеко-далеко от континента Rune-Midgard есть остров.
+It is a very quiet and beautiful island resort that only opens	Это очень тихий и красивый остров-курорт, который открывает
+its doors to couples.	двери только для пар.
+This is an exclusive travel offer to the special honeymoon resort for Rune-Midgard's citizens. The price, 100,000 zeny, may be expensive, but you really get what you pay for.	Это эксклюзивное предложение поездки на особый курорт для медового месяца для граждан Rune-Midgard. Цена, 100,000 zeny, может показаться высокой, но вы правда получаете то, за что платите.
+I guarantee you that some of	Гарантирую, что одни из
+the happiest moments you can	самых счастливых мгновений, которые можно
+experience in your marriage will be on this island. Can you really put a price on that?	пережить в браке, будут на этом острове. Разве можно оценить это деньгами?
+Errm...	Э-э-э...
+Unfortunately, singles are not allowed on the island. Why don't you go forget your loneliness in the Prontera pub?	К сожалению, одиноких на остров не пускают. Почему бы вам не пойти забыть одиночество в таверне Prontera?
+Bon Voyage...!!	Счастливого пути...!!
+Let me guide	Позвольте проводить
+you to 'Jawaii!'	вас в «Jawaii»!
+As I explained, you must have 100,000 zeny in order to visit Jawaii. Why don't you ask your partner for help in gathering the zeny for this trip?	Как я объяснял, чтобы посетить Jawaii, нужно 100,000 zeny. Почему бы не попросить партнёра помочь собрать zeny на это путешествие?
+There's there no better way to share special, secluded moments with your beloved than through	Нет лучшего способа разделить особые, уединённые мгновения с любимым человеком, чем
+a secret trip to a remote, exotic area.	тайное путешествие в далёкий экзотический край.
+A vacation in Jawaii could very well be the greatest gift that you could give to the one you love~	Отпуск в Jawaii вполне может стать лучшим подарком любимому человеку~
+[Jiwon]	[Дживон]
+I think we're really	Думаю, мы правда
+fortunate to be able to	счастливы, что можем
+live in such a beautiful	жить в таком красивом
+and peaceful city like this.	и мирном городе.
+It's just so nice to	Так приятно, когда
+have this pleasant weather,	мягкая погода,
+these lush gardens and to	пышные сады и можно
+meet all of these kind people.	встретить всех этих добрых людей.
+Lighthalzen is like Asgard	Lighthalzen — словно Асгард
+in Midgard, heaven on earth~	в Мидгарде, рай на земле~
+[Samnang]	[Самнанг]
+It gets harder for me	С возрастом мне всё труднее
+to move around as I get	передвигаться. Для пожилой
+older. That's understandable	женщины это понятно,
+for an elderly person, right?	правда?
+Just the other day, these	Недавно какие-то
+hoodlums in black suits	хулиганы в чёрных костюмах
+were yelling at me to get out	кричали, чтобы я убиралась
+of their way. But of course,	с дороги. Но, конечно,
+I didn't move quickly enough.	я отошла недостаточно быстро.
+So what did they do to me?	И что они мне сделали?
+They punched me.	Ударили.
+Right in the womb!	Прямо в лоно!
+I know that i'm not	Знаю, что я не
+pregnant, but that's	беременна, но дело
+besides the point. Never hit	не в этом. Никогда не бей
+a lady, especially an old one!	женщину, особенно пожилую!
+[Ruth]	[Рут]
+Sweety, isn't it	Сладенький, разве не
+nice to be together	чудесно быть вместе
+under this beautiful	под этим прекрасным
+sunlight? It's perfect	солнцем? Идеально
+for our date. Ahhhh~	для нашего свидания. А-ах~
+I'm so happy to be	Я так счастлива быть
+with you. I feel like	с тобой. Кажется,
+I'm just melting with	я просто таю
+happiness. Ohm I love	от счастья. О, я так
+you so much, Oyoung.	тебя люблю, Оюнг.
+This couple is	Эта парочка явно
+really headed for	на седьмом небе,
+Cloud 9, aren't they?	правда?
+[Oyoung]	[Оюнг]
+Girl, you look like	Девочка, ты, похоже,
+you're comin' down with	подхватила любовный
+the love bug. But there's	вирус. Но от этой болезни
+only one prescription for	есть только один рецепт,
+this ailment, ooooh yeah...	о-о-о да...
+You need yo'self	Тебе нужна
+your daily dose of	ежедневная доза
+vitamin O-YOUNG.	витамина О-ЮНГ.
+And your lips look like	А твоим губам, похоже,
+they got vitamin deficiency.	не хватает витаминов.
+i better take care of that~	Надо это исправить~
+Sweet Sister!	Боже милостивый!
+I don't know what's	Не знаю, что
+more mind boggling--	больше поражает —
+The fact that he used	то, что он использовал
+that line or the fact that	эту фразу, или то, что
+it's actually working...	она правда работает...
+[Kariya]	[Кария]
+I think "Lighthalzen" is	Кажется, «Lighthalzen»
+supposed to mean "crest of	должно означать «гребень
+light", though i hear that this	света», хотя говорят, что этот
+city was actually named after	город на самом деле назвали в честь
+somebody. Who knows for sure?	кого-то. Кто знает наверняка?
+Still, It's a fitting	И всё же это подходящее
+name for the wealthiest	название для самого богатого
+and most luxurious city in	и самого роскошного города
+all the Schwarzwald Republic.	всей Республики Schwarzwald.
+So how do you like this place?	Так как тебе здесь?
+[Sung]	[Сун]
+When i grow up, I want	Когда вырасту, хочу
+to become such a great	стать таким великим
+person that they'll make	человеком, чтобы мне поставили
+a statue of me, just like	статую, как
+those statues over there.	те статуи вон там.
+Then people would be like,	И тогда люди будут говорить:
+"Hey yo. That statue. That	«Эй. Эта статуя. Этот
+guy must have been great!"	парень, наверное, был великим!»
+Just thinking about that	От одной мысли
+makes me feel so good!	мне так хорошо!
+That's it. I'm gonna	Всё. Я
+grow up as soon as i can.	вырасту как можно скорее.
+Ooh, and i better grow tall	О, и лучше вырасти высоким
+and handsome so my statue	и красивым, чтобы моя статуя
+will be even more awesome.	была ещё круче.
+Yeah. Yeah, good idea, Sung...	Да. Да, хорошая идея, Сун...
+[Sameer]	[Самир]
+There are too many	В этом городе слишком много
+loving couples in this city.	влюблённых пар.
+Cuddling and kissing and	Обнимаются, целуются,
+hugging and necking. It's...	тискаются и милуются. Это...
+It's utterly distasteful.	Это совершенно безвкусно.
+I can't believe the	Не верится, какую
+indencenct I see everyday	непристойность я каждый день вижу
+near my own home. Don't	у собственного дома. Неужели
+they know better than to be	они не понимают, что не следует
+so affectionate in places	так нежничать в местах,
+where the public can see them?!	где их видят люди?!
+Fortunately for the	К счастью для
+world, i'm a bulwark	мира, я оплот
+of morality. In fact, I have	морали. Вообще-то мне
+no need for a woman. All	не нужна женщина. Мне
+I need are my ship models,	достаточно моделей кораблей,
+teen novels and dominos.	подростковых романов и домино.
+I'm a completely well	Я вполне
+adjusted individual, which	уравновешенный человек, поэтому
+is why the authorities should	власти должны прислушаться ко мне,
+listen to me when i tell them	когда я говорю им
+to arrest couples for indecency!	арестовывать пары за непристойность!
+Hand holding. Have they no shame!?	Держатся за руки. Есть ли у них стыд!?
+[Janice]	[Дженис]
+Oh no, I think i got	Ох, кажется, я снова
+lost again. The roads	заблудилась. Дороги
+here are so confusing!	здесь такие запутанные!
+I've lived here for such	Я живу здесь так
+a long time and I still	давно, а до сих пор
+can't find my way around...	не ориентируюсь...
+[Elmer Keays]	[Элмер Киз]
+Walking side by side	Вот так идти бок о бок
+with you like this reminds	с тобой — это напоминает
+me of the old days. Back	мне старые дни. Тогда
+then, everyone was jealous	все завидовали, что
+that i had such a beautiful	рядом со мной такая
+woman by my side. Heh heh~	красавица. Хе-хе~
+You're still the most	Ты до сих пор самое дорогое
+precious sight to these	зрелище для этих
+old eyes, my dear. I'm	старых глаз, дорогая. Мне
+really lucky to be with you.	правда повезло быть с тобой.
+[Margie Keays]	[Марджи Киз]
+Oh darling, the	Ох, дорогой,
+weather is so nice	погода сегодня такая
+and pleasant today.	хорошая и приятная.
+I'm really glad we	Я так рада, что мы
+decided to go take	решили пойти
+a walk together~	погулять вместе~
+[Maivi]	[Маиви]
+I just had the nicest	Я только что так чудесно
+nap, This nice weather	вздремнула. Эта хорошая погода
+never fails to relax me.	всегда меня расслабляет.
+The air here is so clean,	Воздух здесь такой чистый,
+not like that Einbroch~	не то что в Einbroch~
+This clean, pristine	Этой чистой, нетронутой
+environment is all thanks	средой мы обязаны
+to the Rekenber Corporation.	корпорации Rekenber.
+It's incredible what they can	Невероятно, что сейчас
+do with technology now, isn't	можно сделать с технологиями,
+it? Ahhh, it's so peaceful~	правда? А-ах, так спокойно~
+[Nannan]	[Наннан]
+You know, I always thought	Знаешь, я всегда думал,
+that all Alchemists were bookish,	что все алхимики — книжники,
+scholarly types, their faces always	учёные, что вечно
+buried in books and studying. But	сидят за книгами. Но
+I managed to find one who doesn't	я нашёл одного, который совсем не
+fit that nerdy stereotype at all.	похож на тот ботанский стереотип.
+This guy, What's-his-face,	Этот парень, как там его,
+Broncher, is always wasting	Бронхер, вечно тратит
+his time drinking. I guess he	время на пьянство. Наверное, он
+discovered the secret of turning	открыл секрет превращения
+water into Grade A booze. But	воды в первоклассную выпивку. Но
+at least he's not the stuffy type.	по крайней мере он не зануда.
+I don't know how much	Не знаю, насколько
+help he'd be to an aspiring	он поможет будущему
+Alchemist, but in my opinion,	алхимику, но, по-моему,
+the man is a fully fledged	этот человек — настоящий
+genius! At least, compared	гений! По крайней мере по сравнению
+to a street guy like me...	с таким уличным парнем, как я...
+[Klaubis]	[Клаубис]
+Excuse me, but are you	Простите, вы
+a tourist? Well, welcome	турист? Что ж, добро пожаловать
+to Lighthalzen! This city	в Lighthalzen! В этом городе
+has everything we need,	есть всё, что нам нужно,
+but it can be a little too	но здесь бывает немного слишком
+quiet and uneventful here.	тихо и скучно.
+Have you lived in here long?	Вы давно здесь живёте?
+I agree.	Согласен.
+Have you heard about the serial killer?	Вы слышали о серийном убийце?
+Yes, our family has	Да, наша семья
+lived in this city for a	живёт в этом городе
+long time, starting with	давно, ещё с
+my great grandfather. Let's	моего прадеда. Так,
+see, my family's been here	наша семья здесь
+for about two hundred years.	примерно двести лет.
+You'd be surprised how	Вы бы удивились, сколько
+many people stay in their	людей остаётся в
+hometowns. Even if you do	родных городах. Даже если
+leave, though, you can always	уедешь, всегда можно
+come back. It wouldn't be your	вернуться. Иначе это не был бы
+hometown if you couldn't, right?	родной город, правда?
+Yes, the atmosphere	Да, атмосфера
+can get pretty listless	здесь бывает довольно
+around here. But still,	вялой. И всё же
+there are plenty of nice	в Lighthalzen есть много
+sights to enjoy here in	красивых мест,
+Lighthalzen, so look around~	так что осматривайтесь~
+You mean the Serial	Вы о серийном убийце
+Axe Murderer? I thought	с топором? Я думал,
+that was an old ghost story.	это старая страшилка.
+Hm. I think that lady inside	Хм. Думаю, дама в
+the Weapon Shop would	оружейной лавке
+know more about that tale...	знает об этой истории больше...
+[Sigmund Ting]	[Зигмунд Тинг]
+You know what i noticed?	Знаете, что я заметил?
+The guards at the border	Стражники на границе
+to the slum seem distracted	с трущобами иногда
+sometimes. I made use of one	рассеянны. Я воспользовался одним
+of their less attentive moments	из таких моментов невнимательности
+and basically jumped the fence!	и просто перепрыгнул забор!
+But once i was in the	Но оказавшись в
+Slums, I was pretty bored.	трущобах, я ужасно заскучал.
+There really isn't much to	Там правда нечего
+do there. Which makes me	делать. Так что мне
+Wonder... Why guard it?	интересно... Зачем их охранять?
+[Joyce]	[Джойс]
+I can sense your	Я чувствую твой
+longing look within	страстный взгляд
+the depths of my heart,	в глубине сердца,
+beating faster and faster	которое бьётся всё быстрее
+with a feverish passion~	с лихорадочной страстью~
+[Dan Song]	[Дэн Сонг]
+Those eyes of yours...	Эти твои глаза...
+So pure and so deep,	Такие чистые и такие глубокие,
+like glimmering pools	словно мерцающие озёра
+of light. So, so beautiful...	света. Такие, такие красивые...
+[Collins]	[Коллинз]
+I really wish that my	Очень хочу, чтобы мой
+son will be able to join	сын смог устроиться
+the Rekenber Corporation.	в корпорацию Rekenber.
+They certainly provide the	Там, несомненно,
+best jobs in Lighthalzen.	лучшая работа в Lighthalzen.
+Although they're a large,	Хотя это большая,
+major corporation, it's	мощная корпорация,
+almost impossible to get	устроиться туда почти
+emplyed by them. How	невозможно. Как
+do people get hired there	туда вообще
+in the first place anyway?	берут людей?
+[Villagomez]	[Вильягомес]
+I just step out to get	Вышел только
+a haircut and now i'm	подстричься, а теперь
+lost. Boy oh boy, I hope	заблудился. Ох-ох, надеюсь,
+i don't keep my family	семья меня не заждётся.
+waiting. *Sigh...*	*Вздыхает...*
+[Kemp]	[Кемп]
+Have you ever seen the	Ты когда-нибудь видел
+people who work in that big	людей, которые работают в той большой
+corporation over there? I think	корпорации? По-моему,
+their employees are all a bit	их работники почему-то
+off kilter for some reason.	немного не в себе.
+I haven't been there	Сам я там
+myself, but something	не бывал, но со всеми,
+strange is happening with	кто там работает,
+all the people who work there.	происходит что-то странное.
+[Mauro]	[Мауро]
+The youth in this city	Молодёжь этого города
+have no appreciation for	совсем не ценит
+their elders. i've worked	старших. Я столько
+so hard to help build this	лет тяжело работал,
+city for so many years and	строя этот город, и
+this is the thanks i get?	вот такая мне благодарность?
+Bah! If it weren't for	Пф! Если бы не
+us, Lighthalzen wouldn't	мы, Lighthalzen не был бы
+be as prosperous as it is	таким процветающим, как
+today! Those kids don't	сегодня! Эти дети не
+know that they owe their	знают, что своей роскошной
+lives of luxury to us...	жизнью обязаны нам...
+[Sefith]	[Сефит]
+Good looks. Intelligence.	Красивый. Умный.
+Excellent manners. A strong,	Отличные манеры. Крепкий,
+manly chin and overpowering,	мужественный подбородок и властные,
+piercing eyes. Perfectly balanced	пронзительные глаза. Идеальный баланс
+passion and charisma. All the	страсти и харизмы. Всё
+good things that ladies want.	хорошее, чего хотят женщины.
+But Enough about me. Let's	Но хватит обо мне. Поговорим,
+discuss how sorry i should	как мне жаль
+feel for any other man living	всех других мужчин
+in Lighthalzen. They don't hold	Lighthalzen. Им до меня
+a candle to my studliness~	как до луны~
+[Jade]	[Джейд]
+I've heard that there's a	Я слышала, что где-то есть
+strange kingdom out there	странное королевство,
+that's basically ruled by	где, по сути, правят
+magic and swords, where	магия и мечи, а искателей приключений
+adventurers are enlisted	набирают
+for the greater good.	ради общего блага.
+So are you from	Так ты из
+Rune-Midgard?	Rune-Midgard?
+of our city with its	нашего города с его
+advanced technology	передовыми технологиями
+and economy? Huh...	и экономикой? Хм...
+Someday, I'd like	Когда-нибудь я хотела бы
+to go visit the land	посетить край,
+where you came from.	откуда ты.
+It sounds so fantastic	Звучит так фантастически
+and romantic in a way...	и по-своему романтично...
+[Khramptd]	[Храмптд]
+The land around here	Земля здесь
+is some pretty expensive	довольно дорогая.
+property. Yes, it's perfect	Да, идеально
+for building my awesome palace!	для моего великолепного дворца!
+I don't have enough funds at the	Сейчас мне не хватает средств,
+moment, but the day will come~	но такой день настанет~
+[Maggie]	[Мэгги]
+Sure, I sell a lot	Да, я продаю здесь
+of flowers here, but	много цветов, но
+the lease that this city	аренда, которую город
+makes me pay cuts into	заставляет меня платить, съедает
+my profits. It's almost not	мою прибыль. Этот участок почти
+worth renting this property.	не стоит аренды.
+I pay such a ridiculous	Я плачу безумные
+amount for the lease and the	деньги за аренду, а
+laws here won't let me raise	здешние законы не дают мне поднимать
+the price of my flowers. Why	цены на цветы. Почему
+are the city officials so greedy?	городские чиновники такие жадные?
+[Wallace]	[Уоллес]
+That lady, working	Та дама, что работает
+for that one company	на ту компанию,
+Kafra, Mafra or whatever	Kafra, Mafra или как её там,
+She certainly is very charming.	несомненно очень очаровательна.
+Now, if I were	Эх, если бы я был
+thirty years younger...	на тридцать лет моложе...
+Wait! I'm a rich and powerful	Постой! Я богатый и влиятельный
+man. I could ask her out now.	мужчина. Я мог бы пригласить её уже сейчас.
+Hm? What's that look for?	Хм? Чего ты так смотришь?
+[Lucius]	[Луций]
+Hello youngster~	Привет, юноша~
+make a donation	пожертвуешь
+to help the hungry?	на помощь голодным?
+I understand. Still,	Понимаю. И всё же
+keep in mind that when	помни: когда
+you give from your heart,	даёшь от чистого сердца,
+you will be rewarded tenfold.	воздастся вдесятеро.
+Though I admit, the benefits	Хотя, признаю, польза
+aren't always readily apparent.	не всегда сразу заметна.
+Now, you can donate 1 to	Ты можешь пожертвовать от 1 до
+30,000 zeny that will be used	30,000 zeny, которые пойдут
+to support the poor and feed	на поддержку бедных и кормление
+starving children. If you wish	голодающих детей. Если хочешь
+to cancel, please enter '0'.	отменить, введи «0».
+I'm sorry but you can't	Извини, но нельзя
+donate more than 30,000	пожертвовать больше 30,000
+zeny. Please choose another	zeny. Пожалуйста, выбери другое
+number.	число.
+I'm sorry but you do	Извини, но у тебя
+not have as much zeny	нет столько zeny,
+as you wish to donate.	сколько хочешь пожертвовать.
+Please come back when you	Пожалуйста, приходи, когда
+do!	будут!
+Thank you so much	Огромное спасибо
+I promise that your money	Обещаю, что твои деньги
+will be put to good use in	пойдут на доброе дело
+benefiting the poor and needy.	для бедных и нуждающихся.
+So far, I've received	Пока что я получил
+donations. I'm glad to see	пожертвований. Рад видеть,
+that there are still kinda and	что в мире ещё есть добрые и
+generous people in the world.	щедрые люди.
+This should be enough	Этого должно хватить,
+to send to the Poor Relief	чтобы отправить в Организацию
+Organization. Please accpet	помощи бедным. Пожалуйста, прими
+this small gift as a token of	этот скромный подарок в знак
+my gratitude, adventurer. Bless	моей благодарности, искатель приключений. Благослови
+you, youngster and take care.	тебя Бог, юноша, береги себя.
+[Laqumet]	[Лакумет]
+Sure, manliness is quite	Конечно, мужественность довольно
+attractive, but I think women	привлекательна, но, думаю, женщины
+appreciate a guy who could	ценят парней, которые умеют
+sympathize and talk with them	сочувствовать и немного больше
+a little more. Don't you agree?	разговаривать с ними. Разве нет?
+I might not be like Sefith,	Может, я и не такой, как Сефит,
+but I guess I've got a cute	но, думаю, у меня милая
+smile, a good personality and	улыбка, хороший характер, и
+I'm a dandy to boot. Hopefully,	я ещё и щёголь. Надеюсь,
+my honesty and loyalty will	моя честность и верность
+help me find someone good.	помогут найти кого-то хорошего.
+the Royal Dragon,	Royal Dragon,
+where you can find the	где вы найдёте
+finest accomodations	лучшие номера
+and the best service.	и лучший сервис.
+Save Point	Точка сохранения
+Rest - 5,000 zeny	Отдохнуть - 5,000 zeny
+have a nice day.	хорошего дня.
+Thank you, your	Спасибо, ваша
+Respawn Point has	точка возрождения
+been saved here in	сохранена здесь, в
+the Royal Dragon.	Royal Dragon.
+your stay in the	вашего пребывания в
+Royal Dragon.	Royal Dragon.
+I'm sorry but you do not	Извините, но вам
+have enough zeny, please	не хватает zeny, пожалуйста,
+come back when you do!	приходите, когда будут!
+Please use the stairs	Пожалуйста, воспользуйтесь лестницей
+at the northern end to	в северном конце, чтобы
+go downstairs so that you	спуститься вниз и
+can go to the Front Desk.	дойти до стойки регистрации.
+Thank you and I hope that	Спасибо, надеюсь,
+you enjoy your stay here.	вам здесь понравится.
+[Christopher Michael]	[Кристофер Майкл]
+OoooOoh~	О-о-о-о-о~
+Soooo comfortable	Та-а-ак удобно
+Don't want to wake up.	Не хочу просыпаться.
+Don't want to get up.	Не хочу вставать.
+Ever again. OoOoooh...	Никогда. О-о-о-ох...
+[Safwat Fahmy]	[Сафват Фахми]
+This hotel is nice	Эта гостиница хорошая
+and comfortable, but	и удобная, но,
+to be quite frank, the	честно говоря, напитки
+drinks here are horrible.	здесь ужасные.
+They're unfit for being	Они не годятся
+drunk by men such as myself.	для таких мужчин, как я.
+If this is the best hotel,	Если это лучшая гостиница,
+I expect them to provide me	я жду от них
+with the best alcohol. When	лучшего алкоголя. Когда
+I stay at a hotel, that's what	я останавливаюсь в гостинице, я хочу
+I want. To spend the entire	именно этого. Провести весь
+day not being sober.	день нетрезвым.
+It looks like that	Похоже,
+today I'll be heading	сегодня я снова
+out ot to the bar again...	пойду в бар...
+I just wish there were	Хотел бы я, чтобы было
+some place quieter to drink.	место потише для выпивки.
+This is the Couple Suite.	Это номер для пар.
+A single can also check	Одинокие тоже могут здесь
+in here, but our hotel will	поселиться, но наша гостиница
+prioritize couples when	отдаёт приоритет парам,
+assigning this room.	распределяя этот номер.
+[Tanoue]	[Таноуэ]
+This chair looks	Это кресло выглядит
+very nice, but it really	очень красиво, но от него
+chills my bottom. Brr...!	мёрзнет зад. Бр-р...!
+It's mighty uncomfortable!	Ужасно неудобно!
+You know what the	Знаешь, каким должно
+perfect chair would	быть идеальное кресло?
+be like? It would be	Мягким, с
+plush and have electronic	электрическим
+massage and heating controls...	массажем и подогревом...
+[Ben Allen]	[Бен Аллен]
+Aaahhh Oooooh~	А-а-ах, о-о-ох~
+It's sooooo comfy~	Та-а-ак удобно~
+The air's so fresh and	Воздух такой свежий, а
+this couch is so plush...	этот диван такой мягкий...
+Why can't home be like this?	Почему дома не так?
+I've been in those other	Я бывал в других
+hotels and let me tell you,	гостиницах, и скажу тебе:
+this place is the best ever.	это место лучшее.
+After a night's sleep over	После ночи здесь
+here, I feel like a new man!	чувствую себя новым человеком!
+[Harp]	[Харп]
+Oh sweet jiminy...	Батюшки мои...
+That Kafra Lady is so hot.	Та дама из Kafra такая горячая.
+What a body. And those glasses.	Какая фигура. А эти очки.
+I just gotta ask her out somehow.	Должен как-то пригласить её на свидание.
+Hm, but what should	Хм, но что мне
+I do? A love letter? Naw,	делать? Любовное письмо? Не,
+that's kind of outdated.	это как-то устарело.
+Argh, I can't think! Just	Аргх, не могу думать! Только
+looking at her makes me feel	смотрю на неё — и мне
+so happy! Praise be to Kafra!	так радостно! Хвала Kafra!
+"Hospitality with a smile	«Гостеприимство с улыбкой
+and total devotion to your	и полная преданность вашему
+comfort." That's our motto	удобству». Таков наш девиз
+in the Royal Dragon Hotel.	в гостинице Royal Dragon.
+Please inquire at the front	Чтобы заселиться, обращайтесь
+desk if you wish to check in.	к стойке регистрации.
+Royal Dragon Hotel Bar.	Бар гостиницы Royal Dragon.
+How about a nice night	Как насчёт бокала
+cap before going to bed?	перед сном?
+If you're looking	Если ищешь
+for a friend, you	друга, в этом баре
+can almost always	почти всегда
+make one in this bar.	можно его найти.
+Alcohol certainly is the	Алкоголь несомненно —
+grease for social gears.	смазка для общественных шестерёнок.
+[Hachi]	[Хачи]
+Oh yeah. I love-love-love	О да. Я обожаю-обожаю
+bars. If I don't come here	бары. Если прихожу сюда
+for the booze, then I'm here	не за выпивкой, то я здесь
+for all these beautiful ladies.	ради всех этих красоток.
+Weird. It's the very first	Странно. Я впервые
+time I've tried this place's	пробую здешний
+rum, but doesn't it taste like	ром, но разве он не на вкус
+pure sexiness to you? Huh...	как чистая сексуальность? Хм...
+Oh well, back to schmoozin'	Ну что ж, обратно к флирту
+with all the hot chicks~	со всеми горячими девушками~
+[Duff]	[Дафф]
+Hey, you're from	Эй, ты ведь из
+Rune-Midgard, right?	Rune-Midgard, правда?
+Please make yourself	Пожалуйста, чувствуй себя
+at home while you're here	как дома, пока ты
+in Lighthalzen and have	в Lighthalzen, и
+yourself a good time.	хорошо проведи время.
+[Rona]	[Рона]
+I hate it when guys	Ненавижу, когда парни
+just sidle up and sort	просто подкатывают и как бы
+of just skip Steps One	пропускают шаги Один и
+and Two. And before you	Два. И пока ты не
+get all weird, Step Three	начал что-то странное думать, шаг Три —
+is "Ask for my phone number."	«Попросить мой номер телефона».
+I would just really	Я была бы правда
+appreciate it if one	благодарна, если бы хоть один
+nice boy would just	хороший парень просто
+talk to me for real.	поговорил со мной по-настоящему.
+[Greenfield]	[Гринфилд]
+I don't believe it...	Не верится...
+This unluck streak	Эта полоса неудач
+will never end, will it?	никогда не кончится, да?
+I lost all my Apples	Сегодня я проиграл все свои Apple,
+playing Dice today.	играя в кости.
+Again. Oh man...	Снова. Ох...
+Okay. Okay.	Ладно. Ладно.
+If I just keep	Если просто
+playing, eventually	играть дальше, в конце концов
+I'll win. I mean, that's	выиграю. То есть так
+the way the odds work, right?	работает вероятность, правда?
+Even when they're against me...	Даже когда она против меня...
+[Merpi]	[Мерпи]
+Isn't the weather nice	Разве не хорошая погода
+today? All this sunlight	сегодня? Всё это солнце
+will dry these clothes	быстро высушит одежду
+quickly and give them	и придаст ей
+a fresh, lovely scent.	свежий чудесный аромат.
+Oh, an adventurer from	О, искатель приключений из
+Rune-Midgarts, are you?	Rune-Midgarts, да?
+How do you like our city?	Как тебе наш город?
+feel free to ask me anything.	спрашивай меня о чём угодно.
+Well, I have nothing to ask...	Да мне не о чем спрашивать...
+Any news or rumors?	Есть новости или слухи?
+I like laundry too.	Я тоже люблю стирку.
+Oh, really?	О, правда?
+Well, if you've traveled	Что ж, если ты путешествовал
+all over the world, maybe	по всему миру, может,
+you've found a place just	ты нашёл место, похожее
+like Lighthalzen, so maybe	на Lighthalzen, так что, может,
+you're already comfortable?	тебе здесь уже привычно?
+Well, things have	Что ж, последние несколько
+been pretty peaceful	лет всё было
+for the past few years.	довольно спокойно.
+The only rumor floating	Единственный слух, что ходит, —
+around is about some	о каком-то странном
+weird axe murderer...	убийце с топором...
+Oh, that's wonderful!	О, чудесно!
+I so love doing hand	Я так люблю стирать
+laundry, though I'm not	вручную, хотя не
+quite sure why. Oh well~	совсем понимаю почему. Ну что ж~
+[Pilia]	[Пилия]
+Hmm? Oh, I'm sorry,	Хм? Ой, извини,
+but my little brother	мой младший братик
+just won't stop crying.	никак не перестанет плакать.
+I'm sorry if we're loud...	Извини, если мы шумим...
+[Berru]	[Берру]
+Daddy...! Waaaaah~!	Папа...! Ва-а-а-а~!
+I wanna see my daddy!	Хочу к папе!
+Berru, I don't	Берру, не
+think Daddy's coming	думаю, что папа сегодня
+home tonight. Come on,	придёт домой. Ну же,
+we should go to bed.	пойдём спать.
+No, I'm not gonna	Нет, я не
+sleep 'til Daddy gets	лягу, пока папа не
+home! He said he'll	придёт! Он сказал, что
+bring us candy tonight!	сегодня принесёт нам конфет!
+You go sleep first, Pilia!	Ложись первой, Пилия!
+Where's out Daddy?	Где наш папа?
+He said he found a	Он сказал, что нашёл
+good job, but we haven't	хорошую работу, но с тех пор
+heard from him since then...	мы о нём ничего не слышали...
+[Beggar]	[Нищий]
+My child is starving...	Мой ребёнок голодает...
+Would you give me	Дадите мне
+some money?	немного денег?
+Give him some money.	Дать ему денег.
+Ignore him.	Не обращать внимания.
+You don't seem to have	У тебя, похоже,
+enough zeny.	не хватает zeny.
+Here you go,	Вот,
+take this.	возьмите.
+Thank you so much.	Огромное спасибо.
+I have nothing to offer you	Мне нечего вам дать
+in exchange, but I can share	взамен, но я могу поделиться
+a story with you and impart	историей и передать
+some of the wisdom I've	немного мудрости, которой я
+learned over the years.	набрался за годы.
+Anger. People deal with	Гнев. Люди справляются
+it in different ways. Some	с ним по-разному. Кто-то
+suppress it. Some relish it.	его сдерживает. Кто-то смакует.
+Some fear being angry. Now,	Кто-то боится гневаться. Так вот,
+to be simple, let's say there	для простоты скажем, что есть
+are two kinds of anger.	два вида гнева.
+The first is the kind that	Первый — не слишком
+isn't so productive. More of	продуктивный. Скорее
+a frustration that you can let	досада, которую можно
+go. Someone cut you off on the	отпустить. Тебя подрезали на
+freeway or a friend innocently	дороге или друг ненароком
+forgot your birthday? No Biggie.	забыл о твоём дне рождения? Пустяк.
+Don't let this kind of	Не дай такому
+anger get to you or you'll	гневу тебя задеть, иначе
+look like a looser. Think of	будешь выглядеть неудачником. Думай
+the big picture and if you're	об общей картине, а если
+still upset, vent appropriatly.	всё ещё расстроен, выплесни чувства уместно.
+Be honest without hurting anyone.	Будь честным, никого не раня.
+The second kind of anger is	Второй вид гнева —
+righteous anger. You've been	праведный гнев. Тебя
+wronged and need some form	обидели, и нужно какого-то
+of retribution. Remember to	возмездия. Помни

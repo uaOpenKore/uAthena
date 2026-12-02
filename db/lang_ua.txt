@@ -21952,3 +21952,903 @@ There you go~	Ось, будь ласка~
 Enjoy your meal~!	Смачного~!
 I'm sorry but...	Вибачте, але...
 This isn't enough money...	Цих грошей замало...
+If you	Якщо
+need anything,	щось знадобиться,
+1 Yellow Potion	1 Yellow Potion
+at 1,000 zeny.	за 1,000 zeny.
+I am sorry but you don't have enough money?!	Вибачте, але вам бракує грошей?!
+Oh, just go toward the center	О, просто йдіть до центру
+of the tavern. I hope you have	шинку. Сподіваюся, ви
+a good time, but be careful and	гарно проведете час, але обережно й
+don't drink too much! Have fun!	не пийте забагато! Розважайтеся!
+Hey, hey...!	Гей, гей...!
+I have no idea	Гадки не маю,
+why you're here...	навіщо ви тут...
+But we don't tolerate singles messing around with the happily married couples around here.	Але ми не терпимо самотніх, що чіпляються до щасливих подружніх пар.
+Just have your drink	Просто випийте
+and then leave!	й ідіть!
+[Employee]	[Працівник]
+Yeah, right.	Ага, аякже.
+Knock it off already.	Годі вже.
+Why can't you be happy	Чому ви не можете радіти
+for other people?!	за інших?!
+^666666*Sigh*^000000	^666666*Зітхає*^000000
+You will be welcome	Вам тут будуть раді,
+here when you visit	коли прийдете
+with your partner, okay?	з парою, гаразд?
+Huh? Did you just	Га? Ви щойно
+say you wanted to	сказали, що хочете
+congratulate them?	їх привітати?
+Oh, you must be close	О, ви, мабуть, близький
+friends with one	друг однієї
+of the couples...	з пар...
+I'm sorry!	Вибачте!
+Let me apologize	Дозвольте вибачитися
+for my rudeness.	за грубість.
+I hope you have	Сподіваюся, ви
+a good time.	гарно проведете час.
+[Bartender]	[Бармен]
+Jawaii Tavern bar.	Бар шинку Jawaii.
+What would you	Що бажаєте
+like to drink?	випити?
+Hm, I'm sorry	Гм, вибачте,
+but you do not	але вам
+have enough	бракує
+money for a drink.	грошей на напій.
+....Hmm...	....Гм...
+Hey...!	Гей...!
+Bartender...	Бармене...
+Gimmie one more.	Ще одну.
+Okay...	Гаразд...
+It's on me.	За мій рахунок.
+Have a drink.	Випити.
+Follow Bartender's Recommendation.	На вибір бармена.
+I want a Gunslinger.	Хочу Gunslinger.
+I want a Cobo.	Хочу Cobo.
+I want a Bomb.	Хочу Bomb.
+I want a Boogieman.	Хочу Boogieman.
+You seem to have	Схоже, ви вже
+had enough to drink.	досить випили.
+Are you sure you'll be okay?	Певні, що з вами все буде гаразд?
+Bartender,	Бармене,
+I'm so depressed	мені так сумно
+because of...	через...
+There you go...	Ось, будь ласка...
+Let me make	Дозвольте приготувати
+a ^0000FF'Special J&Z'^000000 for you.	для вас ^0000FF«Special J&Z»^000000.
+And this is on me.	І це за мій рахунок.
+Thank you...	Дякую...
+So much...	Щиро...
+How about this cocktail?	Як щодо цього коктейлю?
+I recommend	Раджу
+a '^0000FFBarcadie 150^000000.'	«^0000FFBarcadie 150^000000».
+It's the drink of pirates!	Напій піратів!
+^3355FFYou examined	^3355FFВи роздивилися
+the small glass	маленьку чарку
+containing a glossy	з блискучою
+brown liquid...^000000	коричневою рідиною...^000000
+^3355FFAlthough the glass is tiny and only holds a small amount, the liquid inside still smells pretty dangerous...^000000	^3355FFХоч чарка крихітна й рідини в ній небагато, пахне вона досить небезпечно...^000000
+It's strong and flammable,	Він міцний і горючий,
+so you might feel like your	тож може здатися, що
+throat is burning.	горло горить.
+^3355FFYou gulped it down.^000000	^3355FFВи вихилили його одним ковтком.^000000
+I recommend a '^0000FFBlack Russian Double^000000.' It will make you dream of lying in a vast Russian field...	Раджу «^0000FFBlack Russian Double^000000». Він змусить мріяти, як лежиш у безкрайньому російському полі...
+^3355FFYou examined the large glass holding a dark brown liquid chilled with ice cubes. There's a faint sweetness in the aroma, as well	^3355FFВи роздивилися велику склянку з темно-коричневою рідиною, охолодженою кубиками льоду. В ароматі легка солодкість, а також
+a musk that reminds you of an old, mustached man.^000000	мускус, що нагадує старого вусатого чоловіка.^000000
+I suggest you take your time	Раджу пити повільно,
+drinking this since it's very strong. The Black Russian Double is rumored to be the favorite drink of the Russian mafia.	бо він дуже міцний. Кажуть, Black Russian Double — улюблений напій російської мафії.
+^3355FFYou drank it sip by sip,	^3355FFВи пили його ковток за ковтком,
+savoring its rich,	смакуючи насичений,
+robust flavor.^000000	міцний смак.^000000
+How about this..?	Як щодо цього..?
+Why don't you try	Чому б не спробувати
+a '^0000FFKiss of Fire	«^0000FFKiss of Fire
+the Spinbird Kick^000000?'	the Spinbird Kick^000000»?
+Don't be fooled by its sweet scent or beautiful red color. This is one of the strongest drinks around.	Не вводьтеся в оману солодким ароматом і гарним червоним кольором. Це один із наймiцніших напоїв.
+^3355FFYou receive a crystal cocktail glass with a little bit of sugar sprinkled around the rim. It has	^3355FFВи отримуєте кришталевий келих для коктейлів із дрібкою цукру по краю. У нього
+a sweet fragrance that makes your mouth water. However, you can also feel that it is a dangerously strong cocktail.	солодкий аромат, від якого аж слинка тече. Однак відчувається, що це небезпечно міцний коктейль.
+Lick the sugar before taking a sip. That will make it taste a little sweeter and will soften the taste.	Злизніть цукор, перш ніж ковтнути. Так буде трохи солодше, і смак пом'якшиться.
+^3355FFYou carefully took a sip.^000000	^3355FFВи обережно ковтнули.^000000
+I see...	Ясно...
+Let me think	Дайте-но подумати,
+of something	що б вам
+you might like.	сподобалося.
+Okay, how about	Гаразд, як щодо
+a '^0000FFWhite Margarita'^000000?'	«^0000FFWhite Margarita'^000000»?
+You will smell a sourish lemon scent which makes your mouth water. As you taste it, you will be filled with a pleasant, comforting warmth that spreads throughout your body.	Ви відчуєте кислуватий лимонний аромат, від якого аж слинка тече. Скуштувавши, ви сповнитеся приємним, затишним теплом, що розійдеться тілом.
+^3355FFYou receive a fancy cocktail glass with salt and lemon juice sprinkled on the rim. Its sour scent does make your mouth water. How could something so appetizing be dangerous?	^3355FFВи отримуєте вишуканий келих для коктейлів із сіллю й лимонним соком по краю. Від кислого аромату справді тече слинка. Як щось таке апетитне може бути небезпечним?
+It has a sweet and sour taste so it's favored by female customers	Він має кисло-солодкий смак, тож його люблять і жінки.
+as well. I guarantee that you will enjoy its flavor.	Гарантую, смак вам сподобається.
+^3355FFYou gulp the delicious	^3355FFВи вихилили смачну
+Margarita down in one sip.^000000	Маргариту одним ковтком.^000000
+When you want to look super cool, this will be the best drink for you. It's a strong drink with a particular scent, so people who drink Gunslingers are usually seen as having impressive of taste.	Якщо хочете виглядати суперкруто, це найкращий напій для вас. Він міцний і з особливим ароматом, тож тих, хто п'є Gunslinger, зазвичай вважають людьми з вражаючим смаком.
+^3355FFYou received a simple glass containing a gray liquid. Although it smells faintly sweet, it looks like industrial strength liquor. It's time to summon your courage and take a sip~	^3355FFВи отримали простий стакан із сірою рідиною. Хоч пахне вона ледь солодко, на вигляд — як промисловий спирт. Час набратися сміливості й ковтнути~
+That drink is bitter and sweet, just like life. Taste it with your tongue, don't drink it all at once.	Цей напій гіркий і солодкий, як життя. Смакуйте язиком, не пийте все одразу.
+^3355FFYou slowly drank some	^3355FFВи повільно відпили
+of your Gunslinger drink.^000000	свого Gunslinger.^000000
+Yeeehaw~!	Ї-ї-їха~!
+I'm a cowboy hero!	Я герой-ковбой!
+Bang Bang Bang!	Бах, бах, бах!
+People say that the more you drink a mixed Cobo, the tastier it will be. It grows on you, kind of like the company of an old friend. This is a nice drink to have with anyone at anytime.	Кажуть, що більше п'єш змішаний Cobo, то смачнішим він стає. Він стає рідним, як товариство старого друга. Чудовий напій із будь-ким і будь-коли.
+^3355FFThe Bartender brought a beautifully engraved glass holding a cobalt blue liquid and placed it in front of you. It smells pleasantly sweet and sour.	^3355FFБармен приніс гарно гравійовану склянку з кобальтово-синьою рідиною й поставив перед вами. Вона приємно пахне кисло-солодким.
+Once you taste this once, you almost can't stop drinking. It tastes so smooth and goes	Скуштувавши раз, майже неможливо зупинитися. Смак такий м'який, і він
+down even smoother.	п'ється ще м'якше.
+^3355FFYou finished	^3355FFВи допили
+your drink in 3 sips.	напій за 3 ковтки.
+Your mouth was filled	Рот сповнився
+with a luxurious, sweet and	розкішним кисло-солодким
+sour flavor.^000000	смаком.^000000
+Aaaaaahhhhhh~!	А-а-а-а-ах~!
+This drink is really good!	Цей напій справді добрий!
+This is for one who wants to relive wild, youthful days, honor those who have fought for justice and liberty, or just to drink alcohol until they vomit stomach acid.	Це для тих, хто хоче знову пережити буйні молоді дні, вшанувати тих, хто боровся за справедливість і свободу, або просто пити, поки не знудить шлунковим соком.
+for one who wants to remember people fighting for liberty...	для тих, хто хоче згадати людей, що боролися за свободу...
+^3355FFYou receive a tumbler filled with brown liquid. It a has a very thick, machine like smell. It kind of reminds you of gunpowder.^000000	^3355FFВи отримуєте склянку з коричневою рідиною. Вона має дуже густий, машинний запах. Чимось нагадує порох.^000000
+It might look too big to drink at once, but I suggest that you finish it in one gulp. If you drink it slowly, you'll pass out.	Може здатися, що це забагато, щоб випити одразу, але раджу вихилити одним ковтком. Якщо пити повільно, знепритомнієте.
+^3355FFYou firmly grabbed	^3355FFВи міцно схопили
+the tumbler and	склянку й
+gulped it down.^000000	вихилили її.^000000
+^3355FFYou feel pretty hammered.^000000	^3355FFВи почуваєтеся неабияк захмелілим.^000000
+There are not many people who like this drink. But the ones that do like this drink, love it.	Мало кому подобається цей напій. Але ті, кому подобається, обожнюють його.
+Although it has a beautiful, appetizing color, its appearance can be misleading. Most people feel cold and empty after having some	Хоч у нього гарний апетитний колір, зовнішність може вводити в оману. Більшість людей відчувають холод і порожнечу, випивши
+of this.	його.
+^3355FFYou receive a crooked glass	^3355FFВи отримуєте викривлену склянку
+filled with purple fluid. Although it smells pleasnt, you have a strange feeling of disgust as you draw it closer to your face.	з фіолетовою рідиною. Хоч пахне вона приємно, коли підносите її до обличчя, з'являється дивна огида.
+If you don't want to drink it, tell me now. But it might be good to try it once, just to experience it.	Якщо не хочете пити, скажіть зараз. Але, може, варто спробувати раз, заради досвіду.
+^3355FFYou took a sip of it and sighed.^000000	^3355FFВи ковтнули й зітхнули.^000000
+^3355FFAnd promised yourself that you would never drink it ever again.^000000	^3355FFІ пообіцяли собі більше ніколи цього не пити.^000000
+Master...	Майстре...
+One more please...	Ще одну, будь ласка...
+Mr. Bartender...	Пане бармене...
+There you go.	Ось, будь ласка.
+[Buchi]	[Бучі]
+Grrrr...	Гр-р-р...
+Damn! I don't	Чорт! Мені не
+like this place!	подобається це місце!
+I don't like this at all!	Зовсім не подобається!
+I can't believe my eyes! Everyone else looks disgustingly happy! It makes me feel so miserable!	Очам не вірю! Усі довкола огидно щасливі! Мені від цього так паршиво!
+You agree, don't you?!	Ти ж згоден, правда?!
+Bartender!	Бармене!
+Give me one more!	Ще одну!
+Hey, why aren't you drinking?	Гей, а чого ти не п'єш?
+I guess you're all out of dough.	Мабуть, гроші закінчилися.
+But I know how you feel. Disgusted with all the lovey dovey around this place, aren't you?	Але я розумію, що ти відчуваєш. Нудить від усіх цих сюсюкань довкола, правда?
+Heh.	Хе.
+Lemme buy	Дай-но я тебе
+you a drink!	пригощу!
+Drink this at once, and forget about your miserable life! Cheer up, you got the whole future ahead of you and a drink in front of you! Come on, now~!	Випий одним духом і забудь про своє жалюгідне життя! Не сумуй, у тебе попереду все майбутнє й випивка перед носом! Ну ж бо~!
+^3355FFHe ordered a JJ special for me.^000000	^3355FFВін замовив мені JJ special.^000000
+Damn...!	Чорт...!
+Damn! I will be	Чорт! Сміятимуся
+the one who laughs last!	останнім я!
+^3355FFYou drank to your fill.^000000	^3355FFВи напилися досхочу.^000000
+You look happy...	Ти виглядаєш щасливим...
+I hope you'll be	Сподіваюся, ти
+able to feel that	почуватимешся так
+way forever...	завжди...
+^666666*Hiccup...!*^000000	^666666*Гик...!*^000000
+[Cage]	[Кейдж]
+....Bah!	....Пф!
+What are you so happy about?	Чого ти такий радий?
+After all, everyone knows marriage is a sham for desperate, lonely people!	Зрештою, усі знають, що шлюб — це обман для відчайдушних самотніх людей!
+I don't trust anybody!	Я нікому не вірю!
+You're a fool for chaining	Ти дурень, що прикув
+yourself to some gorgeous	себе до якоїсь розкішної
+woman for life!	жінки на все життя!
+You hear me?!	Чуєш?!
+A FOOL!	ДУРЕНЬ!
+Look at you!	Поглянь на себе!
+You're a fool for	Ти дурепа, що
+chaining yourself to	прикувала себе до
+some pretty boy for life!	якогось красунчика на все життя!
+You hear me?! A FOOL!	Чуєш?! ДУРЕПА!
+The single life is	Самотнє життя — ось
+what it's all about!	у чому вся суть!
+Women may break my	Жінки можуть зламати мені
+spirit, but they'll never take...	дух, але ніколи не заберуть...
+MY FREEDOM!	МОЮ СВОБОДУ!
+Drink, drink...!!	Пий, пий...!!
+Eat, eat...!!	Їж, їж...!!
+Join me,	Приєднуйся,
+my brother	мій брате
+in singlehood!	по самотності!
+We are free...!	Ми вільні...!
+We are free from	Ми вільні від
+the hell of marriage...!	пекла шлюбу...!
+We are the sincere and	Ми щирі й
+competent singles...!	гідні самотні...!
+[SoloHan]	[СолоХан]
+Oh man...	Ох...
+I think I'm drunk~	Здається, я п'яний~
+Hey, you...!	Гей, ти...!
+You understand, don't you?!	Ти ж розумієш, правда?!
+Aren't you upset looking at all these happily married couples?!	Хіба тебе не засмучують усі ці щасливі подружні пари?!
+Yeah~? Me too!	Так~? Мене теж!
+How dare they show off their happiness in front of people like us--!! ^666666*Sniff*^000000 Just because they found everlasting love, they think they're better than we are?!	Як вони сміють хизуватися щастям перед такими, як ми--!! ^666666*Шмиг*^000000 Знайшли вічне кохання й думають, що кращі за нас?!
+I remember when couples were polite and were lovey dovey behind closed doors. Nowadays they hold hands, and even cuddle in public. I mean, come on! Get a room!	Пам'ятаю, колись пари були чемні й ніжилися за зачиненими дверима. А нині тримаються за руки й навіть обіймаються на людях. Та годі! Зніміть кімнату!
+I mean, ^666666*Sniff*^000000, it's not like,	Тобто ^666666*шмиг*^000000 не те щоб
+I'm lonely or anything. I don't neeeeeeeed a woman~!	я був самотній чи щось таке. Мені не тре-е-еба жінки~!
+Right, Bachewcca!	Правда ж, Бачевко!
+[Bachewcca]	[Бачевка]
+It's doesn't really matter whether you're married	Не так уже й важливо, одружений ти
+or not, right buddy? Right?!	чи ні, правда, друже? Правда?!
+Come on! Drink with me!!	Ну ж бо! Випий зі мною!!
+^3355FFSuddenly he treated me as a close friend. It's a little embarassing, but it's not a bad idea to accept	^3355FFРаптом він став поводитися зі мною як із близьким другом. Трохи ніяково, але чом би не прийняти
+a free drink...^000000	безкоштовну випивку...^000000
+^3355FF* Gulp Gulp Gulp *^000000	^3355FF* Ковть, ковть, ковть *^000000
+So, what do you say?	То що скажеш?
+Let's go somewhere	Ходімо кудись,
+with some real liquor.	де є справжній алкоголь.
+...One more drink.	...Ще одну.
+...What kind of place is it?	...Що це за місце?
+Yeah~!	Так~!
+That's the spirit!	Оце дух!
+Hey, Bachewcca...	Гей, Бачевко...
+Let's drink!	Вип'ємо!
+^666666*Grunt!*^000000	^666666*Гарчить!*^000000
+To...	За...
+To being single!	За самотність!
+F-Forever!!!	Н-навіки!!!
+You alright?	Ти в порядку?
+You seem kind of drunk...	Ти, схоже, трохи п'яний...
+I guess now's the perfect time to have you sign this! Don't worry, I'll send you straight to paradise!	Мабуть, саме час тобі це підписати! Не хвилюйся, я відправлю тебе просто в рай!
+Sign	Підписати
+Refuse to Sign	Відмовитися підписувати
+Alright!	Чудово!
+Take care!	Бережи себе!
+Hahaha!	Ха-ха-ха!
+Man.	Ех.
+So, you spoil parties	То ти завжди отак псуєш
+like this all the time, eh?	гулянки, га?
+^666666*Hiccup!*^000000	^666666*Гик!*^000000
+So you feel like having some	То хочеш справжніх
+real fun? Okay, then just sign over here. Count on me, I'll send you to paradise.	розваг? Гаразд, тоді просто підпиши ось тут. Покладися на мене, я відправлю тебе в рай.
+Alright~!	Чудово~!
+Take care and have fun!	Бережи себе й розважайся!
+Harass some couples over there for me, will you?	Подокучай там парочкам за мене, гаразд?
+No wonder you're single. You can't even recognize a good time when it's right in front of you.	Не дивно, що ти самотній. Ти навіть не помічаєш гарної гулянки, коли вона в тебе перед носом.
+Drink, drink!	Пий, пий!
+That's not enough!	Цього мало!
+Drink more, buddy!	Пий ще, друже!
+FOR EVER.	НАВІКИ.
+^3355FF*Gulp Gulp Gulp*^000000	^3355FF*Ковть, ковть, ковть*^000000
+*Hiccup!*	*Гик!*
+...Wha!?	...Що!?
+Oh man!	Ох!
+Get outta my face!	Геть з очей!
+You smell like,	Від тебе тхне
+whupped boyfriend	підкаблучником
+or something!	чи щось таке!
+I think I know a naggy wife	Буркотливу дружину я
+when I see one! Go boss your	впізнаю з першого погляду! Іди командуй
+hubby around or something!	чоловіком чи що!
+Leave me alone!	Дай мені спокій!
+I don't want any of your marital bliss to rub off on me. Come on, Bachewcca! Tell 'em their kind ain't welcome here!	Не хочу, щоб твоє подружнє щастя мене торкнулося. Ну ж бо, Бачевко! Скажи їм, що таким, як вони, тут не раді!
+^666666*Grrr...!*^000000	^666666*Гр-р-р...!*^000000
+What is that...?	Що це...?
+Is this the third time this week I've gotten plastered? Bachewcca, help me count!	Це вже втретє цього тижня я впився? Бачевко, допоможи порахувати!
+^666666*Gulp....gulp...*^000000	^666666*Ковть....ковть...*^000000
+Grrrrr!! That hit the spot!	Гр-р-р!! Оце в саму точку!
+Newlyweds and	Молодята й
+long time couples...	давні пари...
+We invite you to Jawaii,	Запрошуємо вас до Jawaii,
+the honeymoon resort!	курорту для медового місяця!
+Jawaii?	Jawaii?
+Let's go to Jawaii~!	Їдьмо до Jawaii~!
+There is an island far, far away from the Rune-Midgard continent.	Далеко-далеко від континенту Rune-Midgard є острів.
+It is a very quiet and beautiful island resort that only opens	Це дуже тихий і гарний острів-курорт, що відчиняє
+its doors to couples.	двері лише для пар.
+This is an exclusive travel offer to the special honeymoon resort for Rune-Midgard's citizens. The price, 100,000 zeny, may be expensive, but you really get what you pay for.	Це ексклюзивна пропозиція поїздки на особливий курорт для медового місяця для громадян Rune-Midgard. Ціна, 100,000 zeny, може здатися високою, але ви справді отримуєте те, за що платите.
+I guarantee you that some of	Гарантую, що деякі з
+the happiest moments you can	найщасливіших митей, які можна
+experience in your marriage will be on this island. Can you really put a price on that?	пережити в шлюбі, будуть на цьому острові. Хіба можна оцінити це грошима?
+Errm...	Е-е-е...
+Unfortunately, singles are not allowed on the island. Why don't you go forget your loneliness in the Prontera pub?	На жаль, самотніх на острів не пускають. Чому б вам не піти забути самотність у шинку Prontera?
+Bon Voyage...!!	Щасливої дороги...!!
+Let me guide	Дозвольте провести
+you to 'Jawaii!'	вас до «Jawaii»!
+As I explained, you must have 100,000 zeny in order to visit Jawaii. Why don't you ask your partner for help in gathering the zeny for this trip?	Як я пояснював, щоб відвідати Jawaii, потрібно 100,000 zeny. Чому б не попросити партнера допомогти зібрати zeny на цю подорож?
+There's there no better way to share special, secluded moments with your beloved than through	Немає кращого способу розділити особливі, усамітнені миті з коханою людиною, ніж
+a secret trip to a remote, exotic area.	таємна подорож до далекого екзотичного краю.
+A vacation in Jawaii could very well be the greatest gift that you could give to the one you love~	Відпустка в Jawaii цілком може стати найкращим подарунком коханій людині~
+[Jiwon]	[Джівон]
+I think we're really	Гадаю, ми справді
+fortunate to be able to	щасливі, що можемо
+live in such a beautiful	жити в такому гарному
+and peaceful city like this.	й мирному місті.
+It's just so nice to	Так приємно, коли
+have this pleasant weather,	лагідна погода,
+these lush gardens and to	пишні сади й можна
+meet all of these kind people.	зустріти всіх цих добрих людей.
+Lighthalzen is like Asgard	Lighthalzen — наче Асґард
+in Midgard, heaven on earth~	у Мідґарді, рай на землі~
+[Samnang]	[Самнанґ]
+It gets harder for me	З віком мені все важче
+to move around as I get	пересуватися. Для старої
+older. That's understandable	людини це зрозуміло,
+for an elderly person, right?	правда?
+Just the other day, these	Нещодавно якісь
+hoodlums in black suits	хулігани в чорних костюмах
+were yelling at me to get out	кричали, щоб я забиралася
+of their way. But of course,	з дороги. Але, звісно,
+I didn't move quickly enough.	я відійшла недостатньо швидко.
+So what did they do to me?	І що вони мені зробили?
+They punched me.	Ударили.
+Right in the womb!	Просто в лоно!
+I know that i'm not	Знаю, що я не
+pregnant, but that's	вагітна, але річ
+besides the point. Never hit	не в тім. Ніколи не бий
+a lady, especially an old one!	жінку, особливо стару!
+[Ruth]	[Рут]
+Sweety, isn't it	Солоденький, хіба не
+nice to be together	чудово бути разом
+under this beautiful	під цим гарним
+sunlight? It's perfect	сонцем? Ідеально
+for our date. Ahhhh~	для нашого побачення. А-ах~
+I'm so happy to be	Я така щаслива бути
+with you. I feel like	з тобою. Здається,
+I'm just melting with	я просто тану
+happiness. Ohm I love	від щастя. О, я так
+you so much, Oyoung.	тебе кохаю, Оюнґ.
+This couple is	Ця парочка явно
+really headed for	на сьомому небі,
+Cloud 9, aren't they?	правда?
+[Oyoung]	[Оюнґ]
+Girl, you look like	Дівчинко, ти, схоже,
+you're comin' down with	підхопила любовний
+the love bug. But there's	вірус. Але від цієї хвороби
+only one prescription for	є лише один рецепт,
+this ailment, ooooh yeah...	о-о-о так...
+You need yo'self	Тобі потрібна
+your daily dose of	щоденна доза
+vitamin O-YOUNG.	вітаміну О-ЮНҐ.
+And your lips look like	А твоїм губам, схоже,
+they got vitamin deficiency.	бракує вітамінів.
+i better take care of that~	Треба це виправити~
+Sweet Sister!	Боже милий!
+I don't know what's	Не знаю, що
+more mind boggling--	більше дивує —
+The fact that he used	те, що він ужив
+that line or the fact that	цю фразу, чи те, що
+it's actually working...	вона справді діє...
+[Kariya]	[Карія]
+I think "Lighthalzen" is	Здається, «Lighthalzen»
+supposed to mean "crest of	мало б означати «гребінь
+light", though i hear that this	світла», хоча кажуть, що це
+city was actually named after	місто насправді назвали на честь
+somebody. Who knows for sure?	когось. Хто знає напевно?
+Still, It's a fitting	Та все ж це влучна
+name for the wealthiest	назва для найбагатшого
+and most luxurious city in	й найрозкішнішого міста
+all the Schwarzwald Republic.	всієї Республіки Schwarzwald.
+So how do you like this place?	То як тобі тут?
+[Sung]	[Сун]
+When i grow up, I want	Коли виросту, хочу
+to become such a great	стати такою великою
+person that they'll make	людиною, щоб мені поставили
+a statue of me, just like	статую, як
+those statues over there.	оті статуї там.
+Then people would be like,	І тоді люди казатимуть:
+"Hey yo. That statue. That	«Гей. Ця статуя. Цей
+guy must have been great!"	хлопець, мабуть, був великий!»
+Just thinking about that	Від однієї думки
+makes me feel so good!	мені так добре!
+That's it. I'm gonna	Все. Я
+grow up as soon as i can.	виросту якнайшвидше.
+Ooh, and i better grow tall	О, і краще вирости високим
+and handsome so my statue	й гарним, щоб моя статуя
+will be even more awesome.	була ще крутіша.
+Yeah. Yeah, good idea, Sung...	Так. Так, гарна ідея, Сун...
+[Sameer]	[Самір]
+There are too many	У цьому місті забагато
+loving couples in this city.	закоханих пар.
+Cuddling and kissing and	Обіймаються, цілуються,
+hugging and necking. It's...	тискаються й милуються. Це...
+It's utterly distasteful.	Це цілковито несмачно.
+I can't believe the	Не віриться, яку
+indencenct I see everyday	непристойність я щодня бачу
+near my own home. Don't	біля власного дому. Невже
+they know better than to be	вони не розуміють, що не слід
+so affectionate in places	так ніжничати в місцях,
+where the public can see them?!	де їх бачать люди?!
+Fortunately for the	На щастя для
+world, i'm a bulwark	світу, я оплот
+of morality. In fact, I have	моралі. Власне, мені
+no need for a woman. All	не потрібна жінка. Мені
+I need are my ship models,	досить моделей кораблів,
+teen novels and dominos.	підліткових романів і доміно.
+I'm a completely well	Я цілком
+adjusted individual, which	врівноважена людина, тому
+is why the authorities should	влада має прислухатися до мене,
+listen to me when i tell them	коли я кажу їм
+to arrest couples for indecency!	арештовувати пари за непристойність!
+Hand holding. Have they no shame!?	Тримаються за руки. Чи є в них сором!?
+[Janice]	[Дженіс]
+Oh no, I think i got	Ох, здається, я знову
+lost again. The roads	заблукала. Дороги
+here are so confusing!	тут такі заплутані!
+I've lived here for such	Я живу тут так
+a long time and I still	давно, а досі
+can't find my way around...	не орієнтуюся...
+[Elmer Keays]	[Елмер Кіз]
+Walking side by side	Отак іти пліч-о-пліч
+with you like this reminds	з тобою — це нагадує
+me of the old days. Back	мені давні дні. Тоді
+then, everyone was jealous	всі заздрили, що
+that i had such a beautiful	поруч зі мною така
+woman by my side. Heh heh~	красуня. Хе-хе~
+You're still the most	Ти досі найдорожче
+precious sight to these	видовище для цих
+old eyes, my dear. I'm	старих очей, люба. Мені
+really lucky to be with you.	справді пощастило бути з тобою.
+[Margie Keays]	[Марджі Кіз]
+Oh darling, the	Ох, любий,
+weather is so nice	погода сьогодні така
+and pleasant today.	гарна й приємна.
+I'm really glad we	Я так рада, що ми
+decided to go take	вирішили піти
+a walk together~	погуляти разом~
+[Maivi]	[Маїві]
+I just had the nicest	Я щойно так чудово
+nap, This nice weather	подрімала. Ця гарна погода
+never fails to relax me.	завжди мене розслабляє.
+The air here is so clean,	Повітря тут таке чисте,
+not like that Einbroch~	не те що в Einbroch~
+This clean, pristine	Цим чистим, незайманим
+environment is all thanks	довкіллям ми завдячуємо
+to the Rekenber Corporation.	корпорації Rekenber.
+It's incredible what they can	Неймовірно, що нині
+do with technology now, isn't	можна зробити з технологіями,
+it? Ahhh, it's so peaceful~	правда? А-ах, так спокійно~
+[Nannan]	[Наннан]
+You know, I always thought	Знаєш, я завжди думав,
+that all Alchemists were bookish,	що всі алхіміки — книжники,
+scholarly types, their faces always	учені, що вічно
+buried in books and studying. But	сидять за книжками. Але
+I managed to find one who doesn't	я знайшов одного, що зовсім не
+fit that nerdy stereotype at all.	схожий на той ботанський стереотип.
+This guy, What's-his-face,	Цей хлопець, як там його,
+Broncher, is always wasting	Бронхер, вічно марнує
+his time drinking. I guess he	час на пиятику. Мабуть, він
+discovered the secret of turning	відкрив секрет перетворення
+water into Grade A booze. But	води на першосортну випивку. Але
+at least he's not the stuffy type.	принаймні він не зануда.
+I don't know how much	Не знаю, наскільки
+help he'd be to an aspiring	він допоможе майбутньому
+Alchemist, but in my opinion,	алхімікові, але, як на мене,
+the man is a fully fledged	цей чоловік — справжній
+genius! At least, compared	геній! Принаймні порівняно
+to a street guy like me...	з таким вуличним хлопцем, як я...
+[Klaubis]	[Клаубіс]
+Excuse me, but are you	Перепрошую, ви
+a tourist? Well, welcome	турист? Що ж, ласкаво просимо
+to Lighthalzen! This city	до Lighthalzen! У цьому місті
+has everything we need,	є все, що нам треба,
+but it can be a little too	але тут буває трохи надто
+quiet and uneventful here.	тихо й нудно.
+Have you lived in here long?	Ви давно тут живете?
+I agree.	Згоден.
+Have you heard about the serial killer?	Ви чули про серійного вбивцю?
+Yes, our family has	Так, наша родина
+lived in this city for a	живе в цьому місті
+long time, starting with	давно, ще з
+my great grandfather. Let's	мого прадіда. Так,
+see, my family's been here	наша родина тут
+for about two hundred years.	приблизно двісті років.
+You'd be surprised how	Ви б здивувалися, скільки
+many people stay in their	людей лишається в
+hometowns. Even if you do	рідних містах. Навіть якщо
+leave, though, you can always	поїдеш, завжди можна
+come back. It wouldn't be your	повернутися. Інакше це не було б
+hometown if you couldn't, right?	рідне місто, правда?
+Yes, the atmosphere	Так, атмосфера
+can get pretty listless	тут буває досить
+around here. But still,	млявою. Та все ж
+there are plenty of nice	у Lighthalzen є багато
+sights to enjoy here in	гарних місць,
+Lighthalzen, so look around~	тож роздивляйтеся~
+You mean the Serial	Ви про серійного вбивцю
+Axe Murderer? I thought	з сокирою? Я думав,
+that was an old ghost story.	це стара страшилка.
+Hm. I think that lady inside	Гм. Думаю, пані в
+the Weapon Shop would	збройовій крамниці
+know more about that tale...	знає про цю історію більше...
+[Sigmund Ting]	[Зиґмунд Тінґ]
+You know what i noticed?	Знаєте, що я помітив?
+The guards at the border	Вартові на кордоні
+to the slum seem distracted	з нетрями інколи
+sometimes. I made use of one	неуважні. Я скористався однією
+of their less attentive moments	з таких хвилин неуважності
+and basically jumped the fence!	й просто перестрибнув паркан!
+But once i was in the	Але опинившись у
+Slums, I was pretty bored.	нетрях, я страшенно занудьгував.
+There really isn't much to	Там справді нема чого
+do there. Which makes me	робити. Тож мені
+Wonder... Why guard it?	цікаво... Навіщо їх охороняти?
+[Joyce]	[Джойс]
+I can sense your	Я відчуваю твій
+longing look within	палкий погляд
+the depths of my heart,	в глибині серця,
+beating faster and faster	що б'ється дедалі швидше
+with a feverish passion~	з гарячковою пристрастю~
+[Dan Song]	[Ден Сонґ]
+Those eyes of yours...	Ці твої очі...
+So pure and so deep,	Такі чисті й такі глибокі,
+like glimmering pools	наче мерехтливі озерця
+of light. So, so beautiful...	світла. Такі, такі гарні...
+[Collins]	[Коллінз]
+I really wish that my	Дуже хочу, щоб мій
+son will be able to join	син зміг влаштуватися
+the Rekenber Corporation.	в корпорацію Rekenber.
+They certainly provide the	Там, безперечно,
+best jobs in Lighthalzen.	найкраща робота в Lighthalzen.
+Although they're a large,	Хоча це велика,
+major corporation, it's	потужна корпорація,
+almost impossible to get	влаштуватися туди майже
+emplyed by them. How	неможливо. Як
+do people get hired there	туди взагалі
+in the first place anyway?	беруть людей?
+[Villagomez]	[Вільяґомес]
+I just step out to get	Вийшов лише
+a haircut and now i'm	підстригтися, а тепер
+lost. Boy oh boy, I hope	заблукав. Ох-ох, сподіваюся,
+i don't keep my family	родина мене не зачекається.
+waiting. *Sigh...*	*Зітхає...*
+[Kemp]	[Кемп]
+Have you ever seen the	Ти колись бачив
+people who work in that big	людей, що працюють у тій великій
+corporation over there? I think	корпорації? Як на мене,
+their employees are all a bit	їхні працівники чомусь
+off kilter for some reason.	трохи не при собі.
+I haven't been there	Сам я там
+myself, but something	не бував, але з усіма,
+strange is happening with	хто там працює,
+all the people who work there.	відбувається щось дивне.
+[Mauro]	[Мауро]
+The youth in this city	Молодь цього міста
+have no appreciation for	зовсім не шанує
+their elders. i've worked	старших. Я стільки
+so hard to help build this	років тяжко працював,
+city for so many years and	будуючи це місто, і
+this is the thanks i get?	ось така мені подяка?
+Bah! If it weren't for	Пф! Якби не
+us, Lighthalzen wouldn't	ми, Lighthalzen не був би
+be as prosperous as it is	таким заможним, як
+today! Those kids don't	сьогодні! Ці діти не
+know that they owe their	знають, що своїм розкішним
+lives of luxury to us...	життям завдячують нам...
+[Sefith]	[Сефіт]
+Good looks. Intelligence.	Вродливий. Розумний.
+Excellent manners. A strong,	Чудові манери. Міцне,
+manly chin and overpowering,	мужнє підборіддя й владні,
+piercing eyes. Perfectly balanced	пронизливі очі. Ідеальний баланс
+passion and charisma. All the	пристрасті й харизми. Усе
+good things that ladies want.	добре, чого хочуть жінки.
+But Enough about me. Let's	Але годі про мене. Поговорімо,
+discuss how sorry i should	як мені шкода
+feel for any other man living	всіх інших чоловіків
+in Lighthalzen. They don't hold	Lighthalzen. Їм до мене
+a candle to my studliness~	як до неба рачки~
+[Jade]	[Джейд]
+I've heard that there's a	Я чула, що десь є
+strange kingdom out there	дивне королівство,
+that's basically ruled by	де, по суті, правлять
+magic and swords, where	магія й мечі, а шукачів пригод
+adventurers are enlisted	набирають
+for the greater good.	заради загального блага.
+So are you from	То ти з
+Rune-Midgard?	Rune-Midgard?
+of our city with its	нашого міста з його
+advanced technology	передовими технологіями
+and economy? Huh...	й економікою? Гм...
+Someday, I'd like	Колись я хотіла б
+to go visit the land	відвідати край,
+where you came from.	звідки ти.
+It sounds so fantastic	Звучить так фантастично
+and romantic in a way...	й по-своєму романтично...
+[Khramptd]	[Храмптд]
+The land around here	Земля тут
+is some pretty expensive	досить дорога.
+property. Yes, it's perfect	Так, ідеально
+for building my awesome palace!	для мого чудового палацу!
+I don't have enough funds at the	Зараз мені бракує коштів,
+moment, but the day will come~	але такий день настане~
+[Maggie]	[Меґґі]
+Sure, I sell a lot	Так, я продаю тут
+of flowers here, but	багато квітів, але
+the lease that this city	оренда, яку місто
+makes me pay cuts into	змушує мене платити, з'їдає
+my profits. It's almost not	мій прибуток. Ця ділянка майже
+worth renting this property.	не варта оренди.
+I pay such a ridiculous	Я плачу шалені
+amount for the lease and the	гроші за оренду, а
+laws here won't let me raise	тутешні закони не дають мені піднімати
+the price of my flowers. Why	ціни на квіти. Чому
+are the city officials so greedy?	міські чиновники такі жадібні?
+[Wallace]	[Воллес]
+That lady, working	Та пані, що працює
+for that one company	на ту компанію,
+Kafra, Mafra or whatever	Kafra, Mafra чи як її там,
+She certainly is very charming.	безперечно дуже чарівна.
+Now, if I were	Ох, якби я був
+thirty years younger...	на тридцять років молодший...
+Wait! I'm a rich and powerful	Стривай! Я багатий і впливовий
+man. I could ask her out now.	чоловік. Я міг би запросити її вже зараз.
+Hm? What's that look for?	Гм? Чого ти так дивишся?
+[Lucius]	[Луцій]
+Hello youngster~	Привіт, юначе~
+make a donation	пожертвуєш
+to help the hungry?	на допомогу голодним?
+I understand. Still,	Розумію. Та все ж
+keep in mind that when	пам'ятай: коли
+you give from your heart,	даєш від щирого серця,
+you will be rewarded tenfold.	віддячиться удесятеро.
+Though I admit, the benefits	Хоча, визнаю, користь
+aren't always readily apparent.	не завжди одразу помітна.
+Now, you can donate 1 to	Ти можеш пожертвувати від 1 до
+30,000 zeny that will be used	30,000 zeny, які підуть
+to support the poor and feed	на підтримку бідних і годування
+starving children. If you wish	голодних дітей. Якщо хочеш
+to cancel, please enter '0'.	скасувати, введи «0».
+I'm sorry but you can't	Вибач, але не можна
+donate more than 30,000	пожертвувати більше 30,000
+zeny. Please choose another	zeny. Будь ласка, обери інше
+number.	число.
+I'm sorry but you do	Вибач, але в тебе
+not have as much zeny	немає стільки zeny,
+as you wish to donate.	скільки хочеш пожертвувати.
+Please come back when you	Будь ласка, приходь, коли
+do!	будуть!
+Thank you so much	Щиро дякую
+I promise that your money	Обіцяю, що твої гроші
+will be put to good use in	підуть на добру справу
+benefiting the poor and needy.	для бідних і нужденних.
+So far, I've received	Поки що я отримав
+donations. I'm glad to see	пожертв. Радий бачити,
+that there are still kinda and	що у світі ще є добрі й
+generous people in the world.	щедрі люди.
+This should be enough	Цього має вистачити,
+to send to the Poor Relief	щоб надіслати до Організації
+Organization. Please accpet	допомоги бідним. Будь ласка, прийми
+this small gift as a token of	цей скромний дарунок на знак
+my gratitude, adventurer. Bless	моєї вдячності, шукачу пригод. Благослови
+you, youngster and take care.	тебе Бог, юначе, бережи себе.
+[Laqumet]	[Лакумет]
+Sure, manliness is quite	Звісно, мужність досить
+attractive, but I think women	приваблива, але, гадаю, жінки
+appreciate a guy who could	цінують хлопців, що вміють
+sympathize and talk with them	співчувати й трохи більше
+a little more. Don't you agree?	говорити з ними. Хіба ні?
+I might not be like Sefith,	Може, я й не такий, як Сефіт,
+but I guess I've got a cute	але, гадаю, у мене мила
+smile, a good personality and	усмішка, гарний характер, і
+I'm a dandy to boot. Hopefully,	я ще й чепуруха. Сподіваюся,
+my honesty and loyalty will	моя чесність і вірність
+help me find someone good.	допоможуть знайти когось доброго.
+the Royal Dragon,	Royal Dragon,
+where you can find the	де ви знайдете
+finest accomodations	найкращі номери
+and the best service.	й найкращий сервіс.
+Save Point	Точка збереження
+Rest - 5,000 zeny	Відпочити - 5,000 zeny
+have a nice day.	гарного дня.
+Thank you, your	Дякуємо, вашу
+Respawn Point has	точку відродження
+been saved here in	збережено тут, у
+the Royal Dragon.	Royal Dragon.
+your stay in the	вашого перебування в
+Royal Dragon.	Royal Dragon.
+I'm sorry but you do not	Вибачте, але вам
+have enough zeny, please	бракує zeny, будь ласка,
+come back when you do!	приходьте, коли будуть!
+Please use the stairs	Будь ласка, скористайтеся сходами
+at the northern end to	в північному кінці, щоб
+go downstairs so that you	спуститися вниз і
+can go to the Front Desk.	дійти до стійки реєстрації.
+Thank you and I hope that	Дякуємо, сподіваюся,
+you enjoy your stay here.	вам тут сподобається.
+[Christopher Michael]	[Крістофер Майкл]
+OoooOoh~	О-о-о-о-о~
+Soooo comfortable	Та-а-ак зручно
+Don't want to wake up.	Не хочу прокидатися.
+Don't want to get up.	Не хочу вставати.
+Ever again. OoOoooh...	Ніколи. О-о-о-ох...
+[Safwat Fahmy]	[Сафват Фахмі]
+This hotel is nice	Цей готель гарний
+and comfortable, but	й зручний, але,
+to be quite frank, the	щиро кажучи, напої
+drinks here are horrible.	тут жахливі.
+They're unfit for being	Вони не годяться
+drunk by men such as myself.	для таких чоловіків, як я.
+If this is the best hotel,	Якщо це найкращий готель,
+I expect them to provide me	я чекаю від них
+with the best alcohol. When	найкращого алкоголю. Коли
+I stay at a hotel, that's what	я зупиняюся в готелі, я хочу
+I want. To spend the entire	саме цього. Провести весь
+day not being sober.	день нетверезим.
+It looks like that	Схоже,
+today I'll be heading	сьогодні я знову
+out ot to the bar again...	піду до бару...
+I just wish there were	Хотів би я, щоб було
+some place quieter to drink.	тихіше місце для пиятики.
+This is the Couple Suite.	Це номер для пар.
+A single can also check	Самотні теж можуть тут
+in here, but our hotel will	поселитися, але наш готель
+prioritize couples when	віддає пріоритет парам,
+assigning this room.	розподіляючи цей номер.
+[Tanoue]	[Таноуе]
+This chair looks	Це крісло виглядає
+very nice, but it really	дуже гарно, але від нього
+chills my bottom. Brr...!	мерзне зад. Бр-р...!
+It's mighty uncomfortable!	Страшенно незручно!
+You know what the	Знаєш, яким має
+perfect chair would	бути ідеальне крісло?
+be like? It would be	М'яким, з
+plush and have electronic	електричним
+massage and heating controls...	масажем і підігрівом...
+[Ben Allen]	[Бен Аллен]
+Aaahhh Oooooh~	А-а-ах, о-о-ох~
+It's sooooo comfy~	Та-а-ак зручно~
+The air's so fresh and	Повітря таке свіже, а
+this couch is so plush...	цей диван такий м'який...
+Why can't home be like this?	Чому вдома не так?
+I've been in those other	Я бував в інших
+hotels and let me tell you,	готелях, і скажу тобі:
+this place is the best ever.	це місце найкраще.
+After a night's sleep over	Після ночі тут
+here, I feel like a new man!	почуваюся новою людиною!
+[Harp]	[Гарп]
+Oh sweet jiminy...	Матінко рідна...
+That Kafra Lady is so hot.	Та пані з Kafra така гаряча.
+What a body. And those glasses.	Яка фігура. А ці окуляри.
+I just gotta ask her out somehow.	Мушу якось запросити її на побачення.
+Hm, but what should	Гм, але що мені
+I do? A love letter? Naw,	робити? Любовний лист? Не,
+that's kind of outdated.	це якось застаріло.
+Argh, I can't think! Just	Аргх, не можу думати! Лише
+looking at her makes me feel	дивлюся на неї — і мені
+so happy! Praise be to Kafra!	так радісно! Хвала Kafra!
+"Hospitality with a smile	«Гостинність з усмішкою
+and total devotion to your	й повна відданість вашій
+comfort." That's our motto	зручності». Таке наше гасло
+in the Royal Dragon Hotel.	в готелі Royal Dragon.
+Please inquire at the front	Щоб поселитися, звертайтеся
+desk if you wish to check in.	до стійки реєстрації.
+Royal Dragon Hotel Bar.	Бар готелю Royal Dragon.
+How about a nice night	Як щодо келиха
+cap before going to bed?	перед сном?
+If you're looking	Якщо шукаєш
+for a friend, you	друга, у цьому барі
+can almost always	майже завжди
+make one in this bar.	можна його знайти.
+Alcohol certainly is the	Алкоголь безперечно —
+grease for social gears.	мастило для суспільних шестерень.
+[Hachi]	[Хачі]
+Oh yeah. I love-love-love	О так. Я обожнюю-обожнюю
+bars. If I don't come here	бари. Якщо приходжу сюди
+for the booze, then I'm here	не по випивку, то я тут
+for all these beautiful ladies.	заради всіх цих красунь.
+Weird. It's the very first	Дивно. Я вперше
+time I've tried this place's	куштую тутешній
+rum, but doesn't it taste like	ром, але хіба він не на смак
+pure sexiness to you? Huh...	як чиста сексуальність? Гм...
+Oh well, back to schmoozin'	Ну що ж, назад до фліртів
+with all the hot chicks~	з усіма гарячими дівчатами~
+[Duff]	[Дафф]
+Hey, you're from	Гей, ти ж з
+Rune-Midgard, right?	Rune-Midgard, правда?
+Please make yourself	Будь ласка, почувайся
+at home while you're here	як удома, поки ти
+in Lighthalzen and have	в Lighthalzen, і
+yourself a good time.	гарно проведи час.
+[Rona]	[Рона]
+I hate it when guys	Ненавиджу, коли хлопці
+just sidle up and sort	просто підкочують і ніби
+of just skip Steps One	пропускають кроки Один і
+and Two. And before you	Два. І поки ти не
+get all weird, Step Three	почав щось дивне думати, крок Три —
+is "Ask for my phone number."	«Попросити мій номер телефону».
+I would just really	Я була б справді
+appreciate it if one	вдячна, якби хоч один
+nice boy would just	гарний хлопець просто
+talk to me for real.	поговорив зі мною по-справжньому.
+[Greenfield]	[Ґрінфілд]
+I don't believe it...	Не віриться...
+This unluck streak	Ця смуга невдач
+will never end, will it?	ніколи не скінчиться, так?
+I lost all my Apples	Сьогодні я програв усі свої Apple,
+playing Dice today.	граючи в кості.
+Again. Oh man...	Знову. Ох...
+Okay. Okay.	Гаразд. Гаразд.
+If I just keep	Якщо просто
+playing, eventually	грати далі, зрештою
+I'll win. I mean, that's	виграю. Тобто так
+the way the odds work, right?	працює ймовірність, правда?
+Even when they're against me...	Навіть коли вона проти мене...
+[Merpi]	[Мерпі]
+Isn't the weather nice	Хіба не гарна погода
+today? All this sunlight	сьогодні? Усе це сонце
+will dry these clothes	швидко висушить одяг
+quickly and give them	й дасть йому
+a fresh, lovely scent.	свіжий чудовий аромат.
+Oh, an adventurer from	О, шукач пригод із
+Rune-Midgarts, are you?	Rune-Midgarts, так?
+How do you like our city?	Як тобі наше місто?
+feel free to ask me anything.	питай мене про що завгодно.
+Well, I have nothing to ask...	Та мені нема про що питати...
+Any news or rumors?	Є новини чи чутки?
+I like laundry too.	Я теж люблю прання.
+Oh, really?	О, справді?
+Well, if you've traveled	Що ж, якщо ти мандрував
+all over the world, maybe	по всьому світу, може,
+you've found a place just	ти знайшов місце, схоже
+like Lighthalzen, so maybe	на Lighthalzen, тож, може,
+you're already comfortable?	тобі тут уже звично?
+Well, things have	Що ж, останні кілька
+been pretty peaceful	років усе було
+for the past few years.	досить спокійно.
+The only rumor floating	Єдина чутка, що ходить, —
+around is about some	про якогось дивного
+weird axe murderer...	вбивцю з сокирою...
+Oh, that's wonderful!	О, чудово!
+I so love doing hand	Я так люблю прати
+laundry, though I'm not	вручну, хоча не
+quite sure why. Oh well~	зовсім розумію чому. Ну що ж~
+[Pilia]	[Пілія]
+Hmm? Oh, I'm sorry,	Гм? Ой, вибач,
+but my little brother	мій молодший братик
+just won't stop crying.	ніяк не перестане плакати.
+I'm sorry if we're loud...	Вибач, якщо ми галасуємо...
+[Berru]	[Берру]
+Daddy...! Waaaaah~!	Тато...! Ва-а-а-а~!
+I wanna see my daddy!	Хочу до тата!
+Berru, I don't	Берру, не
+think Daddy's coming	думаю, що тато сьогодні
+home tonight. Come on,	прийде додому. Ну ж бо,
+we should go to bed.	ходімо спати.
+No, I'm not gonna	Ні, я не
+sleep 'til Daddy gets	ляжу, поки тато не
+home! He said he'll	прийде! Він сказав, що
+bring us candy tonight!	сьогодні принесе нам цукерок!
+You go sleep first, Pilia!	Лягай перша, Пілія!
+Where's out Daddy?	Де наш тато?
+He said he found a	Він сказав, що знайшов
+good job, but we haven't	добру роботу, але відтоді
+heard from him since then...	ми про нього нічого не чули...
+[Beggar]	[Жебрак]
+My child is starving...	Моя дитина голодує...
+Would you give me	Дасте мені
+some money?	трохи грошей?
+Give him some money.	Дати йому грошей.
+Ignore him.	Не звертати уваги.
+You don't seem to have	У тебе, схоже,
+enough zeny.	бракує zeny.
+Here you go,	Ось,
+take this.	візьміть.
+Thank you so much.	Щиро дякую.
+I have nothing to offer you	Мені нічого вам дати
+in exchange, but I can share	натомість, але я можу поділитися
+a story with you and impart	історією й передати
+some of the wisdom I've	трохи мудрості, якої я
+learned over the years.	набувся за роки.
+Anger. People deal with	Гнів. Люди справляються
+it in different ways. Some	з ним по-різному. Хтось
+suppress it. Some relish it.	його стримує. Хтось смакує.
+Some fear being angry. Now,	Хтось боїться гніватися. Тож,
+to be simple, let's say there	для простоти скажімо, що є
+are two kinds of anger.	два види гніву.
+The first is the kind that	Перший — не надто
+isn't so productive. More of	продуктивний. Радше
+a frustration that you can let	досада, яку можна
+go. Someone cut you off on the	відпустити. Тебе підрізали на
+freeway or a friend innocently	дорозі чи друг ненавмисно
+forgot your birthday? No Biggie.	забув про твій день народження? Дрібниця.
+Don't let this kind of	Не дай такому
+anger get to you or you'll	гніву тебе зачепити, інакше
+look like a looser. Think of	виглядатимеш невдахою. Думай
+the big picture and if you're	про загальну картину, а якщо
+still upset, vent appropriatly.	досі засмучений, вилий почуття доречно.
+Be honest without hurting anyone.	Будь чесним, нікого не ранячи.
+The second kind of anger is	Другий вид гніву —
+righteous anger. You've been	праведний гнів. Тебе
+wronged and need some form	скривдили, і треба якоїсь
+of retribution. Remember to	відплати. Пам'ятай
