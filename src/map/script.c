@@ -6268,6 +6268,8 @@ BUILDIN_FUNC(viewpoint)
 /*==========================================
  *
  *------------------------------------------*/
+static int script_rental_refuse(struct script_state* st, struct map_session_data* sd);  // [rentmarket], below
+
 BUILDIN_FUNC(countitem)
 {
 	int nameid, i;
@@ -6299,7 +6301,7 @@ BUILDIN_FUNC(countitem)
 	}
 
 	for(i = 0; i < MAX_INVENTORY; i++)
-		if(sd->status.inventory[i].nameid == nameid)
+		if(sd->status.inventory[i].nameid == nameid && !sd->status.inventory[i].expire_time)  // [rentmarket] not rentals
 			count += sd->status.inventory[i].amount;
 
 	script_pushint(st,count);
@@ -6355,7 +6357,7 @@ BUILDIN_FUNC(countitem2)
 			sd->status.inventory[i].identify == iden && sd->status.inventory[i].refine == ref &&
 			sd->status.inventory[i].attribute == attr && sd->status.inventory[i].card[0] == c1 &&
 			sd->status.inventory[i].card[1] == c2 && sd->status.inventory[i].card[2] == c3 &&
-			sd->status.inventory[i].card[3] == c4
+			sd->status.inventory[i].card[3] == c4 && !sd->status.inventory[i].expire_time  // [rentmarket] not rentals
 		)
 			count += sd->status.inventory[i].amount;
 
@@ -6904,12 +6906,23 @@ BUILDIN_FUNC(delitem)
 		//eprintf("wrong item ID or amount<=0 : delitem %i,\n",nameid,amount);
 		return 0;
 	}
+	{	// [rentmarket] rented items are never handed in: when only a rental would make up the amount, refuse
+		int own = 0, rented = 0;
+		for(i=0;i<MAX_INVENTORY;i++)
+			if(sd->status.inventory[i].nameid == nameid && sd->status.inventory[i].amount > 0) {
+				if(sd->status.inventory[i].expire_time) rented += sd->status.inventory[i].amount;
+				else own += sd->status.inventory[i].amount;
+			}
+		if(own < amount && rented > 0)
+			return script_rental_refuse(st, sd);
+	}
 	//1st pass
 	//here we won't delete items with CARDS, named items but we count them
 	for(i=0;i<MAX_INVENTORY;i++){
 		//we don't delete wrong item or equipped item
 		if(sd->status.inventory[i].nameid<=0 || sd->inventory_data[i] == NULL ||
-		   sd->status.inventory[i].amount<=0 || sd->status.inventory[i].nameid!=nameid)
+		   sd->status.inventory[i].amount<=0 || sd->status.inventory[i].nameid!=nameid ||
+		   sd->status.inventory[i].expire_time)
 			continue;
 		//1 egg uses 1 cell in the inventory. so it's ok to delete 1 pet / per cycle
 		if(sd->inventory_data[i]->type==IT_PETEGG &&
@@ -6954,7 +6967,8 @@ BUILDIN_FUNC(delitem)
 		for(i=0;i<MAX_INVENTORY;i++){
 			//we don't delete wrong item
 			if(sd->status.inventory[i].nameid<=0 || sd->inventory_data[i] == NULL ||
-				sd->status.inventory[i].amount<=0 || sd->status.inventory[i].nameid!=nameid )
+				sd->status.inventory[i].amount<=0 || sd->status.inventory[i].nameid!=nameid ||
+				sd->status.inventory[i].expire_time )
 				continue;
 
 			if(sd->status.inventory[i].amount>=amount){
@@ -7016,6 +7030,20 @@ BUILDIN_FUNC(delitem2)
 		 return 0;
 	}
 
+	{	// [rentmarket] as delitem: a rented item is never handed in or taken apart
+		int own = 0, rented = 0;
+		for(i=0;i<MAX_INVENTORY;i++)
+			if(sd->status.inventory[i].nameid == nameid && sd->status.inventory[i].amount > 0 &&
+				sd->status.inventory[i].identify == iden && sd->status.inventory[i].refine == ref &&
+				sd->status.inventory[i].attribute == attr && sd->status.inventory[i].card[0] == c1 &&
+				sd->status.inventory[i].card[1] == c2 && sd->status.inventory[i].card[2] == c3 &&
+				sd->status.inventory[i].card[3] == c4) {
+				if(sd->status.inventory[i].expire_time) rented += sd->status.inventory[i].amount;
+				else own += sd->status.inventory[i].amount;
+			}
+		if(own < amount && rented > 0)
+			return script_rental_refuse(st, sd);
+	}
 	for(i=0;i<MAX_INVENTORY;i++){
 	//we don't delete wrong item or equipped item
 		if(sd->status.inventory[i].nameid<=0 || sd->inventory_data[i] == NULL ||
@@ -7023,7 +7051,7 @@ BUILDIN_FUNC(delitem2)
 			sd->status.inventory[i].identify!=iden || sd->status.inventory[i].refine!=ref ||
 			sd->status.inventory[i].attribute!=attr || sd->status.inventory[i].card[0]!=c1 ||
 			sd->status.inventory[i].card[1]!=c2 || sd->status.inventory[i].card[2]!=c3 ||
-			sd->status.inventory[i].card[3]!=c4)
+			sd->status.inventory[i].card[3]!=c4 || sd->status.inventory[i].expire_time)
 			continue;
 	//1 egg uses 1 cell in the inventory. so it's ok to delete 1 pet / per cycle
 		if(sd->inventory_data[i]->type==IT_PETEGG && sd->status.inventory[i].card[0] == CARD0_PET)
@@ -10777,6 +10805,16 @@ BUILDIN_FUNC(getequipcardcnt)
 /* ================================================================
  * J[hO
  * ----------------------------------------------------------------*/
+/// [rentmarket] NPC item commands never take apart or use up a rented item (S. 2026-12-02: the card remover gave
+/// the renter the owner's real cards and re-created the item without its end -> a permanent copy). Stops the script
+/// so whatever it would do next (getitem2 of the "new" item, a reward) does not happen either.
+static int script_rental_refuse(struct script_state* st, struct map_session_data* sd)
+{
+	clif_displaymessage(sd->fd, "Rented items can't be used here.");
+	st->state = END;
+	return 0;
+}
+
 BUILDIN_FUNC(successremovecards)
 {
 	int i,j,num,cardflag=0,flag;
@@ -10792,6 +10830,10 @@ BUILDIN_FUNC(successremovecards)
 	num=script_getnum(st,2);
 	sd=script_rid2sd(st);
 	i=pc_checkequip(sd,equip[num-1]);
+	if(i < 0)
+		return 0;
+	if(sd->status.inventory[i].expire_time)
+		return script_rental_refuse(st, sd);
 	if(itemdb_isspecial(sd->status.inventory[i].card[0]))
 		return 0;
 	// Only the item's own slots hold removable cards: enchant stones above them stay on the item.
@@ -10867,6 +10909,10 @@ BUILDIN_FUNC(failedremovecards)
 	typefail=script_getnum(st,3);
 	sd=script_rid2sd(st);
 	i=pc_checkequip(sd,equip[num-1]);
+	if(i < 0)
+		return 0;
+	if(sd->status.inventory[i].expire_time)
+		return script_rental_refuse(st, sd);
 	if(itemdb_isspecial(sd->status.inventory[i].card[0]))
 		return 0;
 	// Only the item's own slots hold removable cards: enchant stones above them stay on the item.
@@ -14386,6 +14432,10 @@ BUILDIN_FUNC(delequip)
 		script_pushint(st, 0);
 		st->state = END;
 		return 1;
+	}
+	if( sd->status.inventory[i].expire_time ) {
+		script_pushint(st, 0);
+		return script_rental_refuse(st, sd);
 	}
 	pc_unequipitem(sd, i, 3);
 	script_pushint(st, pc_delitem(sd, i, 1, 0) == 0);
