@@ -31549,3 +31549,1508 @@ Killer Mantis(91)	Killer Mantis(91)
 [Juperos Ruins]	[Juperos Ruins]
 Juperos Ruins B1	Juperos Ruins B1
 Juperos Ruins B2	Juperos Ruins B2
+Juperos Ruins Center	Juperos Ruins Center
+[Juperos Ruins B1]	[Juperos Ruins B1]
+Venatu (Green)(113)	Venatu (Green)(113)
+Venatu (Purple)(113)	Venatu (Purple)(113)
+Venatu (Orange)(113)	Venatu (Orange)(113)
+Venatu (Blue)(113)	Venatu (Blue)(113)
+Dimik (Green)(116)	Dimik (Green)(116)
+Dimik (Blue)(116)	Dimik (Blue)(116)
+Dimik (Orange)(116)	Dimik (Orange)(116)
+Dimik (Red)(116)	Dimik (Red)(116)
+[Juperos Ruins B2]	[Juperos Ruins B2]
+Apocalipse(121)	Apocalipse(121)
+[Juperos Ruins Center]	[Juperos Ruins Center]
+Archdam(119)	Archdam(119)
+[Izlude Undersea Tunnel]	[Izlude Undersea Tunnel]
+Izlude Undersea Tunnel B1	Izlude Undersea Tunnel B1
+Izlude Undersea Tunnel B2	Izlude Undersea Tunnel B2
+Izlude Undersea Tunnel B3	Izlude Undersea Tunnel B3
+Izlude Undersea Tunnel B4	Izlude Undersea Tunnel B4
+Izlude Undersea Tunnel B5	Izlude Undersea Tunnel B5
+Izlude Undersea Tunnel B6	Izlude Undersea Tunnel B6
+[Izlude Undersea Tunnel B1]	[Izlude Undersea Tunnel B1]
+Hydra(34)	Hydra(34)
+Plankton(40)	Plankton(40)
+Kukre(42)	Kukre(42)
+Marina(42)	Marina(42)
+Vadon(45)	Vadon(45)
+[Izlude Undersea Tunnel B2]	[Izlude Undersea Tunnel B2]
+Cornutus(48)	Cornutus(48)
+[Izlude Undersea Tunnel B3]	[Izlude Undersea Tunnel B3]
+Marse(47)	Marse(47)
+Obeaune(53)	Obeaune(53)
+Merman(60)	Merman(60)
+[Izlude Undersea Tunnel B4]	[Izlude Undersea Tunnel B4]
+Marine Sphere(51)	Marine Sphere(51)
+Phen(52)	Phen(52)
+Marc(56)	Marc(56)
+Swordfish(57)	Swordfish(57)
+[Izlude Undersea Tunnel B5]	[Izlude Undersea Tunnel B5]
+Deviace(60)	Deviace(60)
+Strouf(61)	Strouf(61)
+[Izlude Undersea Tunnel B6]	[Izlude Undersea Tunnel B6]
+Lamp Rey(110)	Lamp Rey(110)
+Squidgitte(113)	Squidgitte(113)
+Octo Pot(115)	Octo Pot(115)
+King Kray(117)	King Kray(117)
+[Sunken Ship]	[Sunken Ship]
+Sunken Ship B1	Sunken Ship B1
+Sunken Ship B2	Sunken Ship B2
+[Sunken Ship B1]	[Sunken Ship B1]
+Poison Spore(26)	Poison Spore(26)
+Pirate Skeleton(48)	Pirate Skeleton(48)
+[Sunken Ship B2]	[Sunken Ship B2]
+Penomena(85)	Penomena(85)
+[Comodo East Cave, Mao]	[Comodo East Cave, Mao]
+Thara Frog(40)	Thara Frog(40)
+Megalodon(46)	Megalodon(46)
+Nereid(98)	Nereid(98)
+[Comodo West Cave, Karu]	[Comodo West Cave, Karu]
+Pest(89)	Pest(89)
+Medusa(102)	Medusa(102)
+[Comodo North Cave, Ruande]	[Comodo North Cave, Ruande]
+Megalith(65)	Megalith(65)
+Tri Joint(66)	Tri Joint(66)
+Stalactic Golem(68)	Stalactic Golem(68)
+Payon Cave B1	Payon Cave B1
+Payon Cave B2	Payon Cave B2
+Payon Cave B3	Payon Cave B3
+Payon Cave B4	Payon Cave B4
+Payon Cave B5	Payon Cave B5
+[Payon Cave B1]	[Payon Cave B1]
+Skeleton(27)	Skeleton(27)
+[Payon Cave B2]	[Payon Cave B2]
+Soldier Skeleton(34)	Soldier Skeleton(34)
+Archer Skeleton(50)	Archer Skeleton(50)
+Eggyra(53)	Eggyra(53)
+[Payon Cave B3]	[Payon Cave B3]
+Mandragora(13)	Mandragora(13)
+Munak(58)	Munak(58)
+Bongun(59)	Bongun(59)
+Nine Tail(72)	Nine Tail(72)
+[Payon Cave B4]	[Payon Cave B4]
+Greatest General(55)	Greatest General(55)
+Sohee(64)	Sohee(64)
+[Payon Cave B5]	[Payon Cave B5]
+Horong(66)	Horong(66)
+Dokebi(68)	Dokebi(68)
+Am Mut(76)	Am Mut(76)
+Skeleton General(88)	Skeleton General(88)
+[Abyss Lake Dungeon]	[Abyss Lake Dungeon]
+Abyss Lake Dungeon B1	Abyss Lake Dungeon B1
+Abyss Lake Dungeon B2	Abyss Lake Dungeon B2
+Abyss Lake Dungeon B3	Abyss Lake Dungeon B3
+[Abyss Lake Dungeon B1]	[Abyss Lake Dungeon B1]
+Novus (Red)(84)	Novus (Red)(84)
+Novus (Yellow)(90)	Novus (Yellow)(90)
+Ancient Mimic(112)	Ancient Mimic(112)
+Dragon Egg(119)	Dragon Egg(119)
+Ferus (Red)(126)	Ferus (Red)(126)
+Ferus (Green)(126)	Ferus (Green)(126)
+[Abyss Lake Dungeon B2]	[Abyss Lake Dungeon B2]
+Acidus (Gold)(130)	Acidus (Gold)(130)
+Acidus (Blue)(130)	Acidus (Blue)(130)
+[Abyss Lake Dungeon B3]	[Abyss Lake Dungeon B3]
+Hydrolancer(121)	Hydrolancer(121)
+[Einbech Dungeon]	[Einbech Dungeon]
+Einbech Dungeon 1f	Einbech Dungeon 1f
+Einbech Dungeon 2f	Einbech Dungeon 2f
+[Einbech Dungeon 1f]	[Einbech Dungeon 1f]
+Porcellio(85)	Porcellio(85)
+Noxious(87)	Noxious(87)
+Venomous(87)	Venomous(87)
+Pitman(90)	Pitman(90)
+Waste Stove(92)	Waste Stove(92)
+Ungoliant(94)	Ungoliant(94)
+[Einbech Dungeon 2f]	[Einbech Dungeon 2f]
+Teddy Bear(91)	Teddy Bear(91)
+Mineral(96)	Mineral(96)
+Obsidian(97)	Obsidian(97)
+[Ice Cave]	[Ice Cave]
+Ice Cave B1	Ice Cave B1
+Ice Cave B2	Ice Cave B2
+Ice Cave B3	Ice Cave B3
+[Ice Cave B1]	[Ice Cave B1]
+Roween(95)	Roween(95)
+Siroma(98)	Siroma(98)
+Muscipular(105)	Muscipular(105)
+Gazeti(106)	Gazeti(106)
+[Ice Cave B2]	[Ice Cave B2]
+Iceicle(100)	Iceicle(100)
+Snowier(103)	Snowier(103)
+Ice Titan(110)	Ice Titan(110)
+[Ice Cave B3]	[Ice Cave B3]
+[Thor Volcano Dungeon]	[Thor Volcano Dungeon]
+Thor Volcano Dungeon B1	Thor Volcano Dungeon B1
+Thor Volcano Dungeon B2	Thor Volcano Dungeon B2
+Thor Volcano Dungeon B3	Thor Volcano Dungeon B3
+[Thor Volcano Dungeon B1]	[Thor Volcano Dungeon B1]
+Magmaring(110)	Magmaring(110)
+Imp(129)	Imp(129)
+Bow Guardian(132)	Bow Guardian(132)
+Sword Guardian(133)	Sword Guardian(133)
+Kasa(135)	Kasa(135)
+Byorgue(135)	Byorgue(135)
+Salamander(138)	Salamander(138)
+[Thor Volcano Dungeon B2]	[Thor Volcano Dungeon B2]
+Kaho(98)	Kaho(98)
+Knocker(126)	Knocker(126)
+[Thor Volcano Dungeon B3]	[Thor Volcano Dungeon B3]
+[Odin Temple]	[Odin Temple]
+Odin Temple West	Odin Temple West
+Odin Temple South	Odin Temple South
+Odin Temple North	Odin Temple North
+[Odin Temple West]	[Odin Temple West]
+Breeze(92)	Breeze(92)
+Plasma (Blue)(115)	Plasma (Blue)(115)
+Plasma (Green)(116)	Plasma (Green)(116)
+Plasma (Purple)(117)	Plasma (Purple)(117)
+Plasma (Red)(118)	Plasma (Red)(118)
+Plasma (Yellow)(119)	Plasma (Yellow)(119)
+Skogul(126)	Skogul(126)
+Frus(128)	Frus(128)
+[Odin Temple South]	[Odin Temple South]
+Skeggiold (Black)(131)	Skeggiold (Black)(131)
+Skeggiold (Blue)(131)	Skeggiold (Blue)(131)
+Valkyrie(141)	Valkyrie(141)
+[Odin Temple North]	[Odin Temple North]
+[Starlight Reef]	[Starlight Reef]
+Starlight Reef	Starlight Reef
+Crab(43)	Crab(43)
+Shellfish(50)	Shellfish(50)
+Aster(50)	Aster(50)
+Siorava(87)	Siorava(87)
+Red Eruma(91)	Red Eruma(91)
+Wild Rider(95)	Wild Rider(95)
+[Geffenia]	[Geffenia]
+Geffenia Section 1	Geffenia Section 1
+Geffenia Section 2	Geffenia Section 2
+Geffenia Section 3	Geffenia Section 3
+Geffenia Section 4	Geffenia Section 4
+[Geffenia Section 1]	[Geffenia Section 1]
+Executioner(101)	Executioner(101)
+False Angel(105)	False Angel(105)
+Mini Demon(117)	Mini Demon(117)
+Violy(118)	Violy(118)
+Succubus(118)	Succubus(118)
+Incubus(120)	Incubus(120)
+[Geffenia Section 2]	[Geffenia Section 2]
+[Geffenia Section 3]	[Geffenia Section 3]
+[Geffenia Section 4]	[Geffenia Section 4]
+[Nameless Island St. Abbey]	[Nameless Island St. Abbey]
+Nameless Island St. Abbey 1F	Nameless Island St. Abbey 1F
+Nameless Island St. Abbey 2F	Nameless Island St. Abbey 2F
+Nameless Island St. Abbey 3F	Nameless Island St. Abbey 3F
+[Nameless Island St. Abbey 1F]	[Nameless Island St. Abbey 1F]
+Hell Poodle(115)	Hell Poodle(115)
+Flame Skull(121)	Flame Skull(121)
+Ragged Zombie(123)	Ragged Zombie(123)
+Zombie Slaughter(124)	Zombie Slaughter(124)
+Banshee(130)	Banshee(130)
+[Nameless Island St. Abbey 2F]	[Nameless Island St. Abbey 2F]
+Necromancer(133)	Necromancer(133)
+[Nameless Island St. Abbey 3F]	[Nameless Island St. Abbey 3F]
+[Somatology Laboratory]	[Somatology Laboratory]
+Somatology Laboratory 1F	Somatology Laboratory 1F
+Somatology Laboratory 2F	Somatology Laboratory 2F
+Somatology Laboratory 3F	Somatology Laboratory 3F
+[Somatology Laboratory 1F]	[Somatology Laboratory 1F]
+Metaling(81)	Metaling(81)
+Anopheles(95)	Anopheles(95)
+Remover(121)	Remover(121)
+Wickebine Tres(132)	Wickebine Tres(132)
+Errende Ebecee(133)	Errende Ebecee(133)
+Laurell Weinder(133)	Laurell Weinder(133)
+Armeyer Dinze(134)	Armeyer Dinze(134)
+Kavach Icarus(135)	Kavach Icarus(135)
+Gemini-S58(135)	Gemini-S58(135)
+Egnigem Cenia(136)	Egnigem Cenia(136)
+[Somatology Laboratory 2F]	[Somatology Laboratory 2F]
+Eremes Guile(140)	Eremes Guile(140)
+[Somatology Laboratory 3F]	[Somatology Laboratory 3F]
+Margaretha Sorin(140)	Margaretha Sorin(140)
+Cecil Damon(141)	Cecil Damon(141)
+Kathryne Keyron(141)	Kathryne Keyron(141)
+Seyren Windsor(142)	Seyren Windsor(142)
+Howard Alt-Eisen(142)	Howard Alt-Eisen(142)
+Holy Ground	Holy Ground
+[Holy Ground]	[Holy Ground]
+Holy Ground 1F	Holy Ground 1F
+Holy Ground 2F	Holy Ground 2F
+Holy Ground 3F	Holy Ground 3F
+Holy Ground 4F	Holy Ground 4F
+Holy Ground 5F	Holy Ground 5F
+[Holy Ground 1F]	[Holy Ground 1F]
+Gremlin(118)	Gremlin(118)
+Beholder(120)	Beholder(120)
+Hodremlin(122)	Hodremlin(122)
+Vanberk(123)	Vanberk(123)
+Isilla(124)	Isilla(124)
+[Holy Ground 2F]	[Holy Ground 2F]
+Seeker(124)	Seeker(124)
+[Holy Ground 3F]	[Holy Ground 3F]
+[Holy Ground 4F]	[Holy Ground 4F]
+Echio(126)	Echio(126)
+Agav(128)	Agav(128)
+[Holy Ground 5F]	[Holy Ground 5F]
+[Robot Factory]	[Robot Factory]
+Robot Factory 1F	Robot Factory 1F
+Robot Factory 2F	Robot Factory 2F
+[Robot Factory 1F]	[Robot Factory 1F]
+Constant(108)	Constant(108)
+Aliot(112)	Aliot(112)
+Aliza(112)	Aliza(112)
+Alicel(115)	Alicel(115)
+[Robot Factory 2F]	[Robot Factory 2F]
+Kiel(90)	Kiel(90)
+[Thanatos Tower Guide]	[Гид башни Thanatos]
+<Whoever that's reading this! Have you seen MVP monster, Vesper?? I can't understand! How is that a brute? Just how could it be... - Conspiracy suspecting Explorer Grape>	<Кто бы это ни читал! Вы видели MVP-монстра Vesper?? Не понимаю! Разве это зверь? Как такое вообще возможно... — Искатель-Виноград, подозревающий заговор>
+Byalan Island's Undersea Tunnel is comprised of 6 floors. This dungeon is appropriate for beginners to expert adventurers. Most monsters in this dungeon are water element, therefore having wind element weapons will prove to be helpful.	Подводный туннель острова Byalan имеет 6 этажей. Подземелье подходит и новичкам, и опытным искателям приключений. Большинство монстров здесь водной стихии, так что оружие стихии ветра пригодится.
+<Where is this? You don't know? Are you scared? This is definitely underwater, but I can breathe. Did I just grow gills out of nowhere? - Silly Explorer Grape>	<Где это я? Не знаете? Вам страшно? Это точно под водой, но я могу дышать. Неужели у меня откуда-то выросли жабры? — Простоватый Искатель-Виноград>
+<Kraken is a squid? But why does it have octopus legs?! A.. Amazing..? - Visiting Explorer Grape>	<Kraken — кальмар? Но почему у него щупальца осьминога?! У.. Удивительно..? — Гость, Искатель-Виноград>
+Sunken Ship is not completely submerged in water, allowing access to a total of 2 floors. Despite the size of the map, many monsters appear in this dungeon. Exercise caution inside the dungeon.	Затонувший корабль не полностью под водой, так что доступно 2 этажа. Несмотря на размер карты, здесь появляется много монстров. Будьте осторожны в подземелье.
+<Ghostring runs away when it sees me.. It must be shy. Former captain of this sunken ship is also very rude. Pfft~! - Jealous of Captain's hat, Explorer Grape>	<Ghostring убегает, увидев меня.. Наверное, стеснительный. Бывший капитан этого затонувшего корабля тоже очень грубый. Пф~! — Искатель-Виноград, завидующий капитанской шляпе>
+East Cave, Mao is a tunnel that leads to Papuchicha Forest. This place is popular for highly sought after cards, Thara Frog and Hydra. Visit this place if you are in dire need of zeny.	Восточная пещера Mao — туннель в лес Papuchicha. Место славится очень желанными картами Thara Frog и Hydra. Приходите сюда, если очень нужны zeny.
+<Thara Frog.. It's just a frog right? Ew.. It looks hideous.. - Frog loving Explorer Grape>	<Thara Frog.. Это же просто лягушка, правда? Фу.. Какая мерзкая.. — Искатель-Виноград, любящий лягушек>
+This dungeon introduces Medusa monster that will surely cause you to turn to stone if you look at it in the eyes. There are no other exits in this cave.	В этом подземелье живёт Medusa, которая непременно обратит тебя в камень, если взглянешь ей в глаза. Других выходов из пещеры нет.
+<Tao Gunka? That monster with huge face? How strong is it? It's weak.. very weak.. Oh!! It might be strong for you.. - Trolling Explorer Grape>	<Tao Gunka? Тот монстр с огромным лицом? Насколько он силён? Слабый.. очень слабый.. О!! Для тебя, может, и сильный.. — Искатель-Виноград-тролль>
+Adventurers can reach Umbala by going through Ruande cave. Stalactic Golem monster can only be seen in this cave.	Через пещеру Ruande искатели приключений могут добраться до Umbala. Монстра Stalactic Golem можно увидеть только в этой пещере.
+<Stalactic Golem? Phew~ Why did I come here? Ah! That's right I came here to go to Umbala..!! - Passing explorer Grape>	<Stalactic Golem? Фух~ Зачем я сюда пришёл? А! Точно, я же пришёл, чтобы идти в Umbala..!! — Прохожий Искатель-Виноград>
+Payon Cave is comprised of 5 floors. Most monsters are Undead or Demon. Holy property weapons will prove to be useful in this dungeon.	Пещера Payon имеет 5 этажей. Большинство монстров — нежить или демоны. Оружие святого свойства здесь пригодится.
+<Cat O'Nine Tails wears an underwear, but I'm not wearing one. Hey you over there, don't just watch!! - Extremely embarrassed Explorer Grape>	<Cat O'Nine Tails носит нижнее бельё, а я нет. Эй, ты там, не смотри просто так!! — Очень смущённый Искатель-Виноград>
+Abyss Lake Dungeon is comprised of B3 floors, and monsters in this dungeon are mostly Dragon race. Prepare yourself before venturing into this dungeon.	Подземелье Abyss Lake имеет 3 этажа, а монстры здесь в основном расы драконов. Подготовьтесь, прежде чем идти в это подземелье.
+<Detardeurus is so big!! Doesn't it look strong? If you are not interested, nevermind. - Eager to ride the dragon, Explorer Grape>	<Detardeurus такой большой!! Разве не выглядит сильным? Если не интересно, то и неважно. — Искатель-Виноград, мечтающий оседлать дракона>
+Einbech Dungeon is comprised of 2 floors, and most of the monsters that appear in this dungeon are Formless. Prepare before venturing into this dungeon.	Подземелье Einbech имеет 2 этажа, и большинство монстров здесь бесформенные. Подготовьтесь, прежде чем идти в это подземелье.
+<RSX-0806 ... That name is complex. - Intelligent Explorer Grape>	<RSX-0806 ... Сложное имя. — Умный Искатель-Виноград>
+Ice Cave is comprised of B3 floors, and most monsters within the dungeon are Water element. Prepare before venturing into this dungeon.	Ледяная пещера имеет 3 этажа, и большинство монстров здесь водной стихии. Подготовьтесь, прежде чем идти в это подземелье.
+<Rare monster Ktullanux.. Sigh.. Even it's name is complex.. How would Ktullanux ice shave taste like? - Ice shave hungering Explorer Grape>	<Редкий монстр Ktullanux.. Эх.. Даже имя сложное.. Какой на вкус ледяной десерт из Ktullanux? — Искатель-Виноград, жаждущий ледяного десерта>
+Thor Volcano Dungeon is comprised of B3 floors, and the monsters that appear in this dungeon are mostly Fire element. Prepare before venturing into this dungeon.	Подземелье Thor Volcano имеет 3 этажа, и монстры здесь в основном огненной стихии. Подготовьтесь, прежде чем идти в это подземелье.
+<Young explorer~ Why are you here in Thor Volcano Dungeon~ Why are you crying~ Wah~ Wah~ Ifrit is scalding hot~ - Thor Sauna representative explorer Grape>	<Юный искатель~ Зачем ты здесь, в Thor Volcano Dungeon~ Почему ты плачешь~ Уа~ Уа~ Ifrit адски горячий~ — Искатель-Виноград, представитель сауны Thor>
+Odin Temple is comprised of 3 areas , and most monsters that appear here have fast movement speed. Be prepared to get ambushed by multiple monsters.	Храм Odin имеет 3 зоны, и большинство монстров здесь быстро двигаются. Будьте готовы к засаде нескольких монстров сразу.
+<Valkyrie Randgris, how I wish to be wrapped around your soft wings - Dreamy explorer Grape>	<Валькирия Randgris, как я мечтаю укутаться в твои мягкие крылья — Мечтательный Искатель-Виноград>
+Starlight Reef introduces rather weak monsters. Be careful around Red Eruma monsters as it will assist other monsters in its vicinity. Prepare before venturing into this dungeon.	В Starlight Reef довольно слабые монстры. Остерегайтесь Red Eruma: он помогает другим монстрам поблизости. Подготовьтесь, прежде чем идти в это подземелье.
+<Wild Rider..? Huh? Is it a cat? Why is a cat riding on a swordfish? - Mounted on picky, explorer Grape>	<Wild Rider..? А? Это кот? Почему кот едет на рыбе-мече? — Искатель-Виноград верхом на picky>
+Ancient Elf's lost city, Geffenia is comprised of 4 sections. Most monsters that appear in this dungeon are strong, so be prepared before you venture into this dungeon.	Потерянный город древних эльфов Geffenia имеет 4 секции. Большинство монстров здесь сильные, так что подготовьтесь, прежде чем идти в это подземелье.
+<Hey Incubus~ Look at... Ugh... - Embarrassed Explorer Grape>	<Эй, Incubus~ Посмотри на... Ох... — Смущённый Искатель-Виноград>
+Nameless Island St. Abbey is comprised of 3 floors, and most monsters that appear in this dungeon are Undead or demon. Prepare before venturing into this dungeon.	Аббатство Nameless Island имеет 3 этажа, и большинство монстров здесь — нежить или демоны. Подготовьтесь, прежде чем идти в это подземелье.
+<Do you know how scary a Bishop can be when it becomes fallen..? Hibram.. I saw it.. - All knowing Explorer Grape>	<Знаете, каким страшным может быть епископ, когда падёт..? Hibram.. Я видел его.. — Всезнайка Искатель-Виноград>
+<Beelzebub is not a Steel Chonchon, because Chonchons are weak. ... ... ... Run away! - Fleeing Explorer Grape>	<Beelzebub — не Steel Chonchon, потому что Chonchon слабые. ... ... ... Бегите! — Убегающий Искатель-Виноград>
+Somatology Laboratory is comprised of 3 floors, and monsters that appear are mostly Demi-human. These monsters are very powerful so be sure to explore with another adventurer.	Лаборатория соматологии имеет 3 этажа, и монстры здесь в основном полулюди. Эти монстры очень сильные, так что обязательно исследуйте вместе с другим искателем приключений.
+<There are even places like these.. Conducting experiments on human specimen.. MVP Egnigem Cenia... She's.. - Tearful Explorer Grape>	<Бывают же такие места.. Опыты на людях.. MVP Egnigem Cenia... Она.. — Искатель-Виноград в слезах>
+<I've finally reached here.. Who's conducting these experiments.. What did they do to these people? Eremes.. Margaretha.. Cecil.. Kathryne.. Seyren.. Howard.. ... - Extremely tearful explorer Grape>	<Я наконец добрался сюда.. Кто проводит эти опыты.. Что они сделали с этими людьми? Eremes.. Margaretha.. Cecil.. Kathryne.. Seyren.. Howard.. ... — Горько плачущий Искатель-Виноград>
+- High Priest Zhed -	- Верховный жрец Жед -
+Only those that have requested permission from High Priest Zhed may enter this dungeon. Please provide information tips to the adventurer group to revise the information.	Входить в это подземелье могут только те, кто получил разрешение верховного жреца Жеда. Пожалуйста, присылайте гильдии искателей приключений подсказки, чтобы обновлять данные.
+Holy Ground is comprised of 5 floors, and monsters that appear in this dungeon use magic skills. Prepare before venturing into this dungeon.	Holy Ground имеет 5 этажей, а монстры здесь используют магические умения. Подготовьтесь, прежде чем идти в это подземелье.
+<Gloom Under Night's eyes are so round and cute. I want to make it my pet.. But what's its taming item? I probably can't tame it then.. - Hopeful Explorer Grape>	<У Gloom Under Night такие круглые милые глаза. Хочу сделать его питомцем.. Но чем его приручать? Наверное, не выйдет.. — Полный надежд Искатель-Виноград>
+- Your ^0000FFLuxurious Keycard^000000resonates with Signpost and uncovers new information. -	- Ваша ^0000FFLuxurious Keycard^000000 откликается на указатель и открывает новые сведения. -
+Kiel Hyre Academy students cannot enter here.	Студентам академии Kiel Hyre сюда нельзя.
+Robot Factory is comprised of 2 floors, and monsters that appear here are mostly formless. Constant monster self destructs to repel any invaders, so be cautious.	Фабрика роботов имеет 2 этажа, и монстры здесь в основном бесформенные. Constant самоуничтожается, чтобы отбить захватчиков, так что будьте осторожны.
+<I don't know why but there are 2 types of Kiel. Kiel and Kiel-D-01... Kiel-D-01 is the newer version of the two.. Should I request Kiel to make me a robot too? - Greedy Explorer Grape>	<Не знаю почему, но есть 2 вида Kiel. Kiel и Kiel-D-01... Kiel-D-01 — более новая версия.. Может, попросить Kiel сделать и мне робота? — Жадный Искатель-Виноград>
+Thanatos Tower is comprised of 12 floors, but only 3 floors are open to the public. If you wish to progress, you must have signed a contract with '^0000FFRenkenber^000000'.	Башня Thanatos имеет 12 этажей, но открыты только 3. Чтобы идти дальше, нужно заключить договор с «^0000FFRenkenber^000000».
+[Public Announcement]	[Объявление]
+Thanatos Tower 1F	Thanatos Tower 1F
+Thanatos Tower 2F	Thanatos Tower 2F
+Thanatos Tower 3F	Thanatos Tower 3F
+Thanatos Tower 4F	Thanatos Tower 4F
+Thanatos Tower 5F	Thanatos Tower 5F
+Thanatos Tower 6F	Thanatos Tower 6F
+Thanatos Tower 7F	Thanatos Tower 7F
+Thanatos Tower 8F	Thanatos Tower 8F
+Thanatos Tower 9F	Thanatos Tower 9F
+[Thanatos Tower 1F]	[Thanatos Tower 1F]
+Lady Solace(123)	Lady Solace(123)
+[Thanatos Tower 2F]	[Thanatos Tower 2F]
+Elder(92)	Elder(92)
+Death Word(114)	Death Word(114)
+Plasma (Blue)(116)	Plasma (Blue)(116)
+Baroness of Retribution(121)	Baroness of Retribution(121)
+[Thanatos Tower 3F]	[Thanatos Tower 3F]
+Mistress of Shelter(125)	Mistress of Shelter(125)
+[Thanatos Tower 4F]	[Thanatos Tower 4F]
+Dame of Sentinel(127)	Dame of Sentinel(127)
+[Thanatos Tower 5F]	[Thanatos Tower 5F]
+Dolor of Thanatos(129)	Dolor of Thanatos(129)
+[Thanatos Tower 6F]	[Thanatos Tower 6F]
+Maero of Thanatos(129)	Maero of Thanatos(129)
+[Thanatos Tower 7F]	[Thanatos Tower 7F]
+Despero of Thanatos(129)	Despero of Thanatos(129)
+[Thanatos Tower 8F]	[Thanatos Tower 8F]
+Odium of Thanatos(129)	Odium of Thanatos(129)
+[Thanatos Tower 9F]	[Thanatos Tower 9F]
+[Thanatos Tower 10F]	[Thanatos Tower 10F]
+[Thanatos Tower 11F]	[Thanatos Tower 11F]
+[Thanatos Tower 12F]	[Thanatos Tower 12F]
+[Thanatos Tower Top Floor]	[Thanatos Tower Top Floor]
+[Turtle Island]	[Turtle Island]
+Permeter(90)	Permeter(90)
+Solider(92)	Solider(92)
+Freezer(94)	Freezer(94)
+[Turtle Island - Turtle Village]	[Turtle Island - Turtle Village]
+Heater(98)	Heater(98)
+Assaulter(100)	Assaulter(100)
+[Turtle Island - Turtle Palace]	[Turtle Island - Turtle Palace]
+[Amatsu Dungeon]	[Amatsu Dungeon]
+[Amatsu Dungeon - Tatami Maze]	[Amatsu Dungeon - Tatami Maze]
+Miyabi Doll(85)	Miyabi Doll(85)
+Firelock Soldier(88)	Firelock Soldier(88)
+Shinobi(95)	Shinobi(95)
+[Amatsu Dungeon - Battle Field in the Underground Forest]	[Amatsu Dungeon - Battle Field in the Underground Forest]
+Poisonous Toad(87)	Poisonous Toad(87)
+The Paper(97)	The Paper(97)
+[Amatsu Dungeon - Amatsu Underground Shrine]	[Amatsu Dungeon - Amatsu Underground Shrine]
+Tengu(98)	Tengu(98)
+[Kunlun Dungeon]	[Kunlun Dungeon]
+[Kunlun Dungeon - Shrine of Kunlun Queen]	[Kunlun Dungeon - Shrine of Kunlun Queen]
+Zipper Bear(90)	Zipper Bear(90)
+Enchanted Peach Tree(92)	Enchanted Peach Tree(92)
+Bloody Butterfly(94)	Bloody Butterfly(94)
+[Kunlun Dungeon - Hermit's Checkers]	[Kunlun Dungeon - Hermit's Checkers]
+Baby Leopard(68)	Baby Leopard(68)
+Taoist Hermit(96)	Taoist Hermit(96)
+[Kunlun Dungeon - Arcadia]	[Kunlun Dungeon - Arcadia]
+Hermit Plant(90)	Hermit Plant(90)
+Evil Nymph(97)	Evil Nymph(97)
+[Luoyang Dungeon]	[Luoyang Dungeon]
+[Luoyang Dungeon - Suei Long Gon]	[Luoyang Dungeon - Suei Long Gon]
+Grizzly(66)	Grizzly(66)
+Jing Guai(80)	Jing Guai(80)
+Mi Gao(83)	Mi Gao(83)
+[Luoyang Dungeon - The Royal Tomb]	[Luoyang Dungeon - The Royal Tomb]
+Zhu Po Long(82)	Zhu Po Long(82)
+Yao Jun(87)	Yao Jun(87)
+[Luoyang Dungeon - Inside the Royal Tomb]	[Luoyang Dungeon - Inside the Royal Tomb]
+Green Maiden(82)	Green Maiden(82)
+Mao Guai(89)	Mao Guai(89)
+[Ayothaya Dungeon]	[Ayothaya Dungeon]
+[Ayothaya Dungeon - Ancient Shrine Maze]	[Ayothaya Dungeon - Ancient Shrine Maze]
+Leaf Cat(64)	Leaf Cat(64)
+Kraben(70)	Kraben(70)
+[Ayothaya Dungeon - Inside Ancient Shrine]	[Ayothaya Dungeon - Inside Ancient Shrine]
+Tamruan(73)	Tamruan(73)
+[Moscovia Dungeon]	[Moscovia Dungeon]
+[Moscovia Dungeon - Forest]	[Moscovia Dungeon - Forest]
+Wood Goblin(81)	Wood Goblin(81)
+Les(82)	Les(82)
+[Moscovia Dungeon - Deep within the Forest]	[Moscovia Dungeon - Deep within the Forest]
+Uzhas(85)	Uzhas(85)
+Baba Yaga(87)	Baba Yaga(87)
+[Moscovia Dungeon - Extremely Deep within the Forest]	[Moscovia Dungeon - Extremely Deep within the Forest]
+Mavka(84)	Mavka(84)
+[Brasilis Dungeon]	[Brasilis Dungeon]
+[Brasilis Dungeon Entrance]	[Brasilis Dungeon Entrance]
+Piranha(75)	Piranha(75)
+Iara(79)	Iara(79)
+[Brasilis Dungeon Interior]	[Brasilis Dungeon Interior]
+[Krakatau Volcano]	[Krakatau Volcano]
+Comodo(81)	Comodo(81)
+Ancient Worm(83)	Ancient Worm(83)
+Gullinbursti(89)	Gullinbursti(89)
+[Istana Cave]	[Istana Cave]
+Gajomart(81)	Gajomart(81)
+Banaspaty(85)	Banaspaty(85)
+Butoijo(88)	Butoijo(88)
+[Kamidal Tunnel]	[Kamidal Tunnel]
+Uni-horn Scaraba Egg(125)	Uni-horn Scaraba Egg(125)
+Horn Scaraba Egg(126)	Horn Scaraba Egg(126)
+Uni-horn Scaraba(130)	Uni-horn Scaraba(130)
+Horn Scaraba(134)	Horn Scaraba(134)
+[Scaraba Hall]	[Scaraba Hall]
+Antler Scaraba Egg(127)	Antler Scaraba Egg(127)
+Rake Scaraba Egg(128)	Rake Scaraba Egg(128)
+Antler Scaraba(136)	Antler Scaraba(136)
+Rake Scaraba(139)	Rake Scaraba(139)
+[Expedition Guide]	[Гид экспедиции]
+[Dewata Guide]	[Гид Dewata]
+[ Kafra Employee ]	[ Сотрудница Kafra ]
+[ Weapon Dealer ]	[ Торговец оружием ]
+[ Armor Dealer ]	[ Торговец бронёй ]
+[ Tool Dealer ]	[ Торговец припасами ]
+[ Restauranteur ]	[ Ресторатор ]
+[ Krakatau Gatekeeper ]	[ Привратник Krakatau ]
+[ Alberta Sailor ]	[ Моряк Alberta ]
+[Traveler Ichack]	[Путешественник Ичак]
+[Malangdo Guide]	[Гид Malangdo]
+[ Major Facilities ]	[ Главные заведения ]
+[ Trader & Assistant ]	[ Торговец и помощник ]
+[ Cat Gamers Director ]	[ Директор кошачьих игр ]
+[ Special Vending Machine ]	[ Особый торговый автомат ]
+[ Coin Exchanger ]	[ Обменник монет ]
+[ Starry Coral ]	[ Звёздный коралл ]
+[ Chief Thomas ]	[ Вожак Томас ]
+[ Stinky Merchant ]	[ Вонючий торговец ]
+[ Wandering Merchant ]	[ Странствующий торговец ]
+[ Inn Owner ]	[ Владелец постоялого двора ]
+[ Storekeeper ]	[ Лавочник ]
+[ Portali ]	[ Портали ]
+[ Clink ]	[ Клинк ]
+[ Holink ]	[ Холинк ]
+[ Roving Merchant ]	[ Бродячий торговец ]
+[Port Malaya Guide]	[Гид Port Malaya]
+[ Kafra Employees ]	[ Сотрудницы Kafra ]
+[ Inn & Tavern ]	[ Постоялый двор и таверна ]
+[ Weapon & Armor Shop ]	[ Магазин оружия и брони ]
+[ Tool Shop ]	[ Лавка припасов ]
+[ Hospital ]	[ Больница ]
+[ Park ]	[ Парк ]
+[ Harbor ]	[ Гавань ]
+[Raffoh]	[Раффо]
+[ Inn ]	[ Постоялый двор ]
+[ Residences ]	[ Жилища ]
+[ Stores ]	[ Магазины ]
+[ Warehouse ]	[ Склад ]
+[Raffuh]	[Раффух]
+[Raffla]	[Раффла]
+According to the information there are a total of 12 floors. Prepare for all kinds of situation before venturing in this dungeon....	По сведениям, всего здесь 12 этажей. Подготовьтесь к любым ситуациям, прежде чем идти в это подземелье....
+Please don't touch it. Only those that have a contract with '^0000FFRenkenber^000000' can progress.	Пожалуйста, не трогайте. Идти дальше могут только те, у кого есть договор с «^0000FFRenkenber^000000».
+Thanatos Tower is comprised of 12 floors, but only 3 floors are open to the public. If you wish to progress, you must have signed a contract with'^0000FFRenkenber^000000'.	Башня Thanatos имеет 12 этажей, но открыты только 3. Чтобы идти дальше, нужно заключить договор с «^0000FFRenkenber^000000».
+According to the information there are a total of 12 floors. Prepare for all kinds of situation before venturing in this dungeon.	По сведениям, всего здесь 12 этажей. Подготовьтесь к любым ситуациям, прежде чем идти в это подземелье.
+You have signed the contract with '^0000FFRenkenber^000000', the following information are now available. To revise the information, contact Adventurer Group or '^0000FFRenkenber^000000'with information tip.	Вы заключили договор с «^0000FFRenkenber^000000», так что теперь доступны следующие сведения. Чтобы обновить данные, обратитесь с подсказкой в гильдию искателей приключений или к «^0000FFRenkenber^000000».
+Please choose an appropriate floor for monster information.	Пожалуйста, выберите этаж для сведений о монстрах.
+Thanatos Tower 10F	Thanatos Tower 10F
+Thanatos Tower 11F	Thanatos Tower 11F
+Thanatos Tower 12F	Thanatos Tower 12F
+Thanatos Tower Top Floor	Thanatos Tower — верхний этаж
+- Adventurer's tips are needed -	- Нужны подсказки искателей приключений -
+<It's so empty.. I came all the way up here but there's nothing here.. - Angry Explorer Grape>	<Так пусто.. Я поднялся аж сюда, а здесь ничего нет.. — Разозлённый Искатель-Виноград>
+Turtle Island is comprised of 3 floors, and the monsters that appear here are mostly brute. Prepare before venturing into this dungeon.	Остров черепах имеет 3 этажа, и монстры здесь в основном звери. Подготовьтесь, прежде чем идти в это подземелье.
+Turtle Island	Turtle Island
+Turtles Village	Turtles Village
+Turtle Palace	Turtle Palace
+<Turtles are known for their longevity right? How old is Turtle General? - Young explorer Grape>	<Черепахи ведь славятся долголетием, правда? Сколько лет Turtle General? — Юный Искатель-Виноград>
+Amatsu Dungeon is comprised of 3 floors. This dungeon's maze is very complex and fly wings cannot be used. Prepare before venturing into this dungeon.	Подземелье Amatsu имеет 3 этажа. Лабиринт здесь очень запутанный, и Fly Wing не работают. Подготовьтесь, прежде чем идти в это подземелье.
+Amatsu Dungeon - Tatami Maze	Amatsu Dungeon - Tatami Maze
+Amatsu Dungeon - Battle Field in the Underground Forest	Amatsu Dungeon - Battle Field in the Underground Forest
+Amatsu Dungeon - Amatsu Underground Shrine	Amatsu Dungeon - Amatsu Underground Shrine
+<Samurai Specter is very rude. I wanted to introduce myself to him by giving him my name card, but he wasn't happy about it.. Pfft - Dejected Explorer Grape>	<Samurai Specter очень грубый. Я хотел представиться, дав ему свою визитку, но он был недоволен.. Пф — Подавленный Искатель-Виноград>
+Kunlun Dungeon is comprised of 3 floors. Royal Jelly and Dead Branch items can be obtained from monsters in this dungeon.	Подземелье Kunlun имеет 3 этажа. С монстров этого подземелья можно добыть Royal Jelly и Dead Branch.
+Kunlun Dungeon - Shrine of Kunlun Queen	Kunlun Dungeon - Shrine of Kunlun Queen
+Kunlun Dungeon - Hermit's Checkers	Kunlun Dungeon - Hermit's Checkers
+Kunlun Dungeon - Arcadia	Kunlun Dungeon - Arcadia
+<Is it true that Evil Snake Lord's caligraphy is phenomenal? I went there to take a look at it.. But I couldn't see its caligraphy.. - Forgetful Explorer Grape>	<Правда ли, что каллиграфия Evil Snake Lord потрясающая? Я ходил посмотреть.. Но так и не увидел его каллиграфии.. — Забывчивый Искатель-Виноград>
+Luoyang Dungeon is comprised of 3 floors and the monsters that appear here tend to overpower adventurers in mass numbers. Prepare before venturing into this dungeon.	Подземелье Luoyang имеет 3 этажа, и монстры здесь обычно задавливают искателей приключений числом. Подготовьтесь, прежде чем идти в это подземелье.
+Luoyang Dungeon - Suei Long Gon	Luoyang Dungeon - Suei Long Gon
+Luoyang Dungeon - The Royal Tomb	Luoyang Dungeon - The Royal Tomb
+Luoyang Dungeon - Inside the Royal Tomb	Luoyang Dungeon - Inside the Royal Tomb
+<White Lady.. She's.. Beautiful.. She's Kind.. If it wasn't for Green Maidens.. Pfft - Dejected Explorer Grape>	<White Lady.. Она.. Прекрасна.. Она добрая.. Если бы не Green Maiden.. Пф — Подавленный Искатель-Виноград>
+Ayothaya Dungeon is comprised of 2 floors. Monsters in this dungeon can be found hiding in the labyrinth.	Подземелье Ayothaya имеет 2 этажа. Монстры этого подземелья прячутся в лабиринте.
+Ayothaya Dungeon - Ancient Shrine Maze	Ayothaya Dungeon - Ancient Shrine Maze
+Ayothaya Dungeon - Inside Ancient Shrine	Ayothaya Dungeon - Inside Ancient Shrine
+<Oh Lady Tanee, don't be so shy and run away~ - Catch me ~ Explorer Grape>	<О госпожа Tanee, не стесняйся и не убегай~ — Поймай меня ~ Искатель-Виноград>
+Moscovia Dungeon is comprised of 3 areas, introducing passive and aggressive monsters in each areas. Prepare before venturing into this area.	Подземелье Moscovia имеет 3 зоны, в каждой есть мирные и агрессивные монстры. Подготовьтесь, прежде чем идти сюда.
+Moscovia Dungeon - Forest	Moscovia Dungeon - Forest
+Moscovia Dungeon - Deep within the Forest	Moscovia Dungeon - Deep within the Forest
+Moscovia Dungeon - Extremely Deep within the forest	Moscovia Dungeon - Extremely Deep within the forest
+<Gopinch is 3 headed yah? Yes, well just telling you that it has 3 heads. - One headed Explorer Grape>	<У Gopinch 3 головы, да? Да, просто говорю, что у него 3 головы. — Одноголовый Искатель-Виноград>
+Brasilis Dungeon is comprised of 2 floors, and the monsters that appear in this dungeon are mostly water element. Wind element weapon will prove to be exceptional useful in this dungeon.	Подземелье Brasilis имеет 2 этажа, и монстры здесь в основном водной стихии. Оружие стихии ветра здесь будет чрезвычайно полезным.
+Brasilis Dungeon Entrance	Brasilis Dungeon Entrance
+Brasilis Dungeon Interior	Brasilis Dungeon Interior
+<There is a monster named Boitata making a bell sound. Why is it making such noise? - Misperceiving it as a pet dog - Explorer Grape>	<Есть монстр по имени Boitata, который звенит, как колокольчик. Зачем он так шумит? — Искатель-Виноград, принявший его за собачку>
+Dewata Volcano can only be accessed by adventurers who have received permission from the Jati tribe. All of the monsters that appear in this place are aggressive. Only experienced adventurers should venture here.	В вулкан Dewata могут попасть только искатели приключений с разрешения племени Jati. Все монстры здесь агрессивные. Идти сюда стоит только опытным.
+<Scary MVP Leak lives in Krakatau Volcano.. What's so scary about it though? - It's more cute than scary(?) Explorer Grape>	<Страшный MVP Leak живёт в вулкане Krakatau.. Но что в нём такого страшного? — Искатель-Виноград, которому он кажется скорее милым(?), чем страшным>
+Monsters that appear in Istana Cave are all aggressive. Only experienced adventurers should venture here.	Все монстры в пещере Istana агрессивные. Идти сюда стоит только опытным.
+Dewata's Jaty tribe holds their trial of strength here. - Brave Explorer Grape>	Племя Jaty с Dewata проводит здесь испытание силы. — Отважный Искатель-Виноград>
+Adventurers who travel all over the world, combining the information gathered from the public.	Искатели приключений, путешествующие по миру, объединяя сведения, собранные отовсюду.
+-- Adventurer Tip --	-- Совет искателя приключений --
+This tunnel consists of two floors, and most monsters that appear here are insect-type.	Этот туннель имеет два этажа, и большинство монстров здесь — насекомые.
+Kamidal Tunnel	Kamidal Tunnel
+Scaraba Hall	Scaraba Hall
+<MVP Queen Scaraba... You'll have to explore to find it.>	<MVP Queen Scaraba... Чтобы её найти, придётся исследовать.>
+Welcome to Izlude, the satellite of Prontera. Izlude was built to support Prontera's defense and to accomodate its burgeoning population.	Добро пожаловать в Izlude, спутник Prontera. Izlude построили для поддержки обороны Prontera и размещения её растущего населения.
+The main buildings here are to accomodate the growth of the Cryptura Academy.	Главные здания здесь — для развития академии Cryptura.
+Points of interest include the Swordman Association building which allows adventurers to change their job to Swordman, and the Battle Area that is East of Izlude.	Среди интересных мест — здание Ассоциации мечников, где искатели приключений могут стать мечниками, и боевая арена к востоку от Izlude.
+At the docks, you may take a ship and travel to ^003399Alberta^000000 or ^660000Byalan Island^000000.	В доках можно сесть на корабль и отправиться в ^003399Alberta^000000 или на ^660000остров Byalan^000000.
+From Izlude, ^3355FFProntera^000000 is located to the Northwest, and ^006600Payon^000000 is located to the South. Enjoy your travels in the Rune-Midgarts Kingdom.	От Izlude ^3355FFProntera^000000 на северо-западе, а ^006600Payon^000000 на юге. Приятных путешествий по королевству Rune-Midgarts.
+Are you going to enter the ^0000FFDimensional Gap^000000?  Please use this Transport Device you see here.	Хотите войти в ^0000FFПространственную щель^000000? Пожалуйста, воспользуйтесь этим транспортным устройством.
+What is the Dimensional Gap?	Что такое Пространственная щель?
+As you know we've already entered through the Dimensional Rift to get to Ash Vacuum right?  The Dimensional Gap is an expansion of that initial discovery.	Как вы знаете, мы уже прошли через пространственный разлом в Ash Vacuum, так? Пространственная щель — расширение того первого открытия.
+A member of the Expedition team found these backdoor passages to get through the Dimensional Rifts.	Член экспедиции нашёл эти чёрные ходы через пространственные разломы.
+This is like a Midgard Alliance version of the Bifrost bridge so it can connect us to different parts of the New World.	Это что-то вроде моста Bifrost от Альянса Midgard, соединяющего нас с разными частями Нового мира.
+Time and space is distorted in the Dimensional Gap.  Not all passageways have been discovered so please be sure to use caution when entering an unverified area.	В Пространственной щели время и пространство искажены. Не все проходы открыты, так что будьте осторожны, входя в непроверенную зону.
+Anyone who has become lost here has yet to return.	Никто из тех, кто здесь потерялся, ещё не вернулся.
+Please use a ^0000FFTransport Device^000000 if you wish to travel through the dimensional rift.  The insides have not been fully explored yet so please be careful in there.	Если хотите пройти через пространственный разлом, воспользуйтесь ^0000FFтранспортным устройством^000000. Внутри ещё не всё исследовано, так что будьте осторожны.
+Welcome to ^8B4513Dewata Island^000000,	Добро пожаловать на ^8B4513остров Dewata^000000,
+a place with dazzling waves and charming views it's a great place to relax.	место с ослепительными волнами и очаровательными видами, отличное для отдыха.
+If you have any questions, please ask me.	Если есть вопросы, спрашивайте меня.
+Where can I guide you?	Куда вас проводить?
+Remove marks from Mini-Map	Убрать отметки с мини-карты
+I'll remove all marks from your mini-map.	Я уберу все отметки с вашей мини-карты.
+Is there anything else I can do for you?	Чем ещё могу помочь?
+Enjoy your trip!!	Приятного путешествия!!
+marked on your mini-map.	отмечено на мини-карте.
+Check your mini-map.	Проверьте мини-карту.
+Oh!! You are a stranger!	О!! Вы чужак!
+I'm Ichack, the first adventurer that arrived here in El Dicastes!	Я Ичак, первый искатель приключений, добравшийся сюда, в El Dicastes!
+There was someone in the expedition team claiming that he was the first, but it WAS me. That's right.	В экспедиции кто-то утверждал, что он первый, но первым БЫЛ я. Именно так.
+That's why I will provide a service to guide adventurers from Midgard.	Поэтому я провожу искателей приключений из Midgard.
+Dicastes Diel	Dicastes Diel
+Residential Area	Жилой квартал
+Training Room	Тренировочный зал
+Cat Paw Caravan	Караван Кошачьей Лапы
+Ah~ That's a beautiful building.	Ах~ Какое красивое здание.
+It's said they discuss important things...	Говорят, там обсуждают важные дела...
+Go directly north from here and you can't miss it.	Идите прямо на север отсюда, не пропустите.
+The Sapha tribe is so weird. How can they sleep in there?	Племя сафов такое странное. Как они могут там спать?
+You don't understand?	Не понимаете?
+You won't believe me until you see it! Go see it for yourself!	Не поверите, пока не увидите! Идите посмотрите сами!
+The residential area is divided into 2 areas.	Жилой квартал разделён на 2 зоны.
+Because of the dangers here, we need better security...	Из-за здешних опасностей нам нужна лучшая охрана...
+Have you ever been to the 	Вы когда-нибудь бывали в 
+This is one of the most important reasons why they live here.	Это одна из важнейших причин, почему они здесь живут.
+Although I arrived here as the first adventurer, the owner of the pub was the first person here.	Хоть я и прибыл сюда первым искателем приключений, хозяин таверны был здесь самым первым.
+He might have some valuable information for you.	У него могут быть ценные сведения для вас.
+Perhaps it's because trading is involved.	Наверное, потому что здесь замешана торговля.
+Poor cats. They must be shivering from the cold out there.	Бедные коты. Они, наверное, дрожат от холода там.
+You can find their caravan just outside the gates.	Их караван сразу за воротами.
+Welcome, Adventurer. This is the plaza of Eclage, a great and sacred tree. How can I help you?	Добро пожаловать, искатель приключений. Это площадь Eclage, великого священного дерева. Чем могу помочь?
+Orb	Сфера
+Store	Магазин
+Prison	Тюрьма
+Clinic	Клиника
+Our great king, courageous generals, and scholars are all staying at the palace.	Наш великий король, отважные генералы и учёные — все во дворце.
+The palace is located at the top of Eclage. We usually fly there, but I see you don't have wings. Follow the path on your right then. It will lead you to the palace.	Дворец на вершине Eclage. Обычно мы летим туда, но вижу, у вас нет крыльев. Тогда идите по тропинке справа. Она приведёт ко дворцу.
+The Orb behind me is like a symbol of us Laphines.	Сфера позади меня — что-то вроде символа нас, лафинов.
+It's filled with great and mysterious power. We always keep an eye on it and guard it carefully.	Она наполнена великой таинственной силой. Мы всегда следим и тщательно её охраняем.
+This is the plaza of Eclage. You'll find everything you need around here.	Это площадь Eclage. Здесь найдёте всё нужное.
+Prison is a place for criminals. Why would an adventurer like you go there?	Тюрьма — место для преступников. Зачем искателю приключений, как вы, туда идти?
+Well, it's a little suspicious...but I'll tell you the location. Follow the path on your left. They don't let anyone in though.	Что ж, немного подозрительно... но я скажу, где она. Идите по тропинке слева. Хотя туда никого не пускают.
+All your pain and weariness melt away in the arms of nature. Restore your mind and body at Eclage Clinic.	Вся боль и усталость тают в объятиях природы. Восстановите разум и тело в клинике Eclage.
+Follow the path on your left.	Идите по тропинке слева.
+Haven't you seen our decorations for Yai? Take a trip outside. You'll see our residential area.	Вы не видели наших украшений к Yai? Выйдите наружу. Увидите наш жилой квартал.
+Nice to meet you, welcome to ^8C4210Malangdo^000000. The island of cat paw!	Рад знакомству, добро пожаловать на ^8C4210Malangdo^000000. Остров кошачьей лапы!
+Need some guidance?	Нужна помощь?
+Clear Mini-Map	Очистить мини-карту
+Previous Menu	Предыдущее меню
+I will remove all marks from your Mini-Map.	Я уберу все отметки с вашей мини-карты.
+Need more help?	Ещё нужна помощь?
+I wish you a pleasant trip.	Желаю вам приятного путешествия.
+Do you need other information?	Нужны другие сведения?
+Welcome to ^8B4513Port Malaya^000000, the Breathing Village.	Добро пожаловать в ^8B4513Port Malaya^000000, Дышащую деревню.
+Where cultures and legends come to life!	Где культуры и легенды оживают!
+Do you need help navigating the village?	Нужна помощь, чтобы ориентироваться в деревне?
+I hope you enjoy your journey.	Надеюсь, вам понравится путешествие.
+Laoh~!	Лао~!
+Welcome to the Village of Mora.	Добро пожаловать в деревню Mora.
+I can tell you whatever you want to know about the village~!	Я могу рассказать всё, что хотите знать о деревне~!
+Remove markers from the mini-map	Убрать отметки с мини-карты
+Get some rest!	Отдохните!
+But keep the noise down because people are asleep~!	Но не шумите, потому что люди спят~!
+There are many things that don't belong to the Raffles, so be careful!	Здесь много вещей, которые не принадлежат раффлам, так что будьте осторожны!
+Laoh~! I'm removing them all~!	Лао~! Убираю всё~!
+What kinds of sports are popular in your homeland?	Какие виды спорта популярны на вашей родине?
+This, this is the Village of Mora.	Это, это деревня Mora.
+Uh... which place do you want to know about?	Э-э... о каком месте хотите узнать?
+Are, are you sleepy?	Вы, вы хотите спать?
+Uh, no... I'd like to live with my friends--	Э-э, нет... Я хотел бы жить с друзьями--
+Many of the things there are from outside the village-- Raffuh has been in trouble several times--	Многие вещи там — извне деревни-- Раффух уже несколько раз имел из-за этого проблемы--
+Are you sure you want them removed?	Вы уверены, что хотите их убрать?
+Being a guide doesn't help much with my social phobia--	Быть гидом не очень помогает с моей социофобией--
+Lala!	Ла-ла!
+Welcome to the Village of Mora la!	Добро пожаловать в деревню Mora, ла!
+If you need to know anything about the village, just ask me la!	Если нужно что-то знать о деревне, просто спрашивайте меня, ла!
+^0099FFItem Drops^000000: Single Cell, Garlet,	^0099FFДобыча^000000: Single Cell, Garlet,
+^0099FFItem Drops^000000: Worm Peeling, Garlet,	^0099FFДобыча^000000: Worm Peeling, Garlet,
+^0099FFItem Drops^000000: Tentacle, Sticky Mucus,	^0099FFДобыча^000000: Tentacle, Sticky Mucus,
+^0099FFItem Drops^000000: Nipper, Garlet, Solid	^0099FFДобыча^000000: Nipper, Garlet, Solid
+^0099FFItem Drops^000000: Single Cell, Sticky	^0099FFДобыча^000000: Single Cell, Sticky
+^0099FFItem Drops^000000: Conch, Scell, Solid	^0099FFДобыча^000000: Conch, Scell, Solid
+^0099FFItem Drops^000000: Jellopy, Garlet, Scell	^0099FFДобыча^000000: Jellopy, Garlet, Scell
+^0099FFItem Drops^000000: Tendon, Detonator	^0099FFДобыча^000000: Tendon, Detonator
+^0099FFItem Drops^000000: Jellopy, Sticky Mucus,	^0099FFДобыча^000000: Jellopy, Sticky Mucus,
+^0099FFItem Drops^000000: Sticky Webfoot, Spawn,	^0099FFДобыча^000000: Sticky Webfoot, Spawn,
+^0099FFItem Drops^000000: Spore, Red Herb, Blue	^0099FFДобыча^000000: Spore, Red Herb, Blue
+^0099FFItem Drops^000000: Yellow Herb, Red	^0099FFДобыча^000000: Yellow Herb, Red
+^0099FFItem Drops^000000: Spawn, Scell, Sticky	^0099FFДобыча^000000: Spawn, Scell, Sticky
+^0099FFItem Drops^000000: Fish Tail, Sharp Scale,	^0099FFДобыча^000000: Fish Tail, Sharp Scale,
+^0099FFItem Drops^000000: Squid Ink, Tentacle	^0099FFДобыча^000000: Squid Ink, Tentacle
+^0099FFItem Drops^000000: Heart of Mermaid, Fin	^0099FFItem Drops^000000: Heart of Mermaid, Fin
+^0099FFItem Drops^000000: Black Hair, Red Herb	^0099FFДобыча^000000: Black Hair, Red Herb
+^0099FFItem Drops^000000: Gill, Fin	^0099FFДобыча^000000: Gill, Fin
+^0099FFItem Drops^000000: Ancient Tooth, Ancient	^0099FFДобыча^000000: Ancient Tooth, Ancient
+^0099FFItem Drops^000000: Snail's Shell,	^0099FFДобыча^000000: Snail's Shell,
+^0099FFItem Drops^000000: Sharp Scale, Gill	^0099FFДобыча^000000: Sharp Scale, Gill
+^0099FFItem Drops^000000: Shell, Jellopy, Fly	^0099FFДобыча^000000: Shell, Jellopy, Fly
+^0099FFItem Drops^000000: Bee Sting, Jellopy,	^0099FFДобыча^000000: Bee Sting, Jellopy,
+^0099FFItem Drops^000000: Powder of Butterfly,	^0099FFДобыча^000000: Powder of Butterfly,
+^0099FFItem Drops^000000: Rainbow Shell, Garlet	^0099FFДобыча^000000: Rainbow Shell, Garlet
+^0099FFItem Drops^000000: Garlet, Shell, Solid	^0099FFДобыча^000000: Garlet, Shell, Solid
+^0099FFItem Drops^000000: Moth Dust, Moth Wing	^0099FFДобыча^000000: Moth Dust, Moth Wing
+^0099FFItem Drops^000000: Solid Shell, Zargon	^0099FFДобыча^000000: Solid Shell, Zargon
+^0099FFItem Drops^000000: Talon, Arrow, Meat,	^0099FFДобыча^000000: Talon, Arrow, Meat,
+^0099FFItem Drops^000000: Blue Hair, Zargon,	^0099FFДобыча^000000: Blue Hair, Zargon,
+^0099FFItem Drops^000000: Dragon Canine, Dragon	^0099FFДобыча^000000: Dragon Canine, Dragon
+^0099FFItem Drops^000000: High Heels	^0099FFДобыча^000000: High Heels
+^0099FFItem Drops^000000: Fabric	^0099FFДобыча^000000: Fabric
+^0099FFItem Drops^000000: Golden Hair, Trunk	^0099FFДобыча^000000: Golden Hair, Trunk
+Nogg Road	Nogg Road
+Mjolnir Dead Pit	Mjolnir Dead Pit
+Umbala Dungeon	Umbala Dungeon
+Einbroch Mine Dungeon	Einbroch Mine Dungeon
+Payon Dungeon	Payon Dungeon
+Toy Dungeon	Toy Dungeon
+Glast Heim Underprison	Glast Heim Underprison
+Louyang Dungeon	Louyang Dungeon
+Hermit's Checkers	Hermit's Checkers
+Izlude Dungeon	Izlude Dungeon
+Turtle Island Dungeon	Turtle Island Dungeon
+Clock Tower B3f	Clock Tower B3f
+Clock Tower	Clock Tower
+Sticky Mucus, Empty Bottle	Sticky Mucus, Empty Bottle
+Monster's Feed, Red Herb, Insect	Monster's Feed, Red Herb, Insect
+Feeler	Feeler
+Meat.	Meat.
+Shell, Shell	Shell, Shell
+Mucus	Mucus
+Apple, Empty Bottle, Red Herb	Apple, Empty Bottle, Red Herb
+Green Herb, Empty Bottle	Green Herb, Empty Bottle
+Meat, Fin	Meat, Fin
+Lips	Lips
+Garlet, Shell, Solid Shell	Garlet, Shell, Solid Shell
+Wing	Wing
+Honey, Butterfly Wing, Flower	Honey, Butterfly Wing, Flower
+Shell, Solid Shell	Shell, Solid Shell
+Insect Feeler, Red Herb	Insect Feeler, Red Herb
+Tail, Zargon	Tail, Zargon
+The innkeeper is very kind, so try to talk to him a lot la!	Хозяин постоялого двора очень добрый, так что чаще с ним говорите, ла!
+Head over there la!	Идите туда, ла!
+So you want to buy something la?	Так хотите что-то купить, ла?
+Be careful so you don't get robbed la!	Будьте осторожны, чтобы вас не ограбили, ла!
+Okay, I'll remove all the markers from the map la!	Хорошо, уберу все отметки с карты, ла!
+I really don't know how my family ends up doing these things la!	Я правда не знаю, как моя семья в это ввязывается, ла!
+[Raffli]	[Раффли]
+Lali?	Лали?
+If you need to know anything about the village, just ask me.	Если нужно что-то знать о деревне, просто спрашивайте меня.
+The innkeeper is very kind, so get to know him.	Хозяин постоялого двора очень добрый, так что познакомьтесь с ним.
+Are you coming to Raffli's house li? I'm so happy.	Вы идёте в дом Раффли, ли? Я так рада.
+There are a lot of things I want to buy.	Я так много всего хочу купить.
+But don't get robbed.	Но не дайте себя ограбить.
+I'll remove all the markers.	Уберу все отметки.
+Brother seems to be upset today li. Did I do anything wrong?	Брат сегодня, кажется, расстроен, ли. Я что-то не так сделала?
+A Secret Box where no one knows what's inside.	Тайная шкатулка, и никто не знает, что внутри.
+^FF0000[Notice]^000000	^FF0000[Объявление]^000000
+Stop conversation.	Закончить разговор.
+You have decided not to open the Box.	Вы решили не открывать шкатулку.
+^4d4dffPlease make sure you have enough space in your inventory.^000000	^4d4dffУбедитесь, что в инвентаре достаточно места.^000000
+Were you lucky?	Повезло?
+You have been transcended.	Вы уже переродились.
+You are not allowed to enter.	Вам сюда нельзя.
+You have not transcended.	Вы ещё не переродились.
+Academy sent here to Izlude	Академия прислала сюда, в Izlude,
+stat/skill resets for now, I have	пока что сброс характеристик/умений, у меня
+lower than ^FF0000Base Level 50^000000.	ниже ^FF0000базового уровня 50^000000.
+Taekwon Boy, or Taekwon Girl,	Taekwon Boy или Taekwon Girl,
+Gunslinger and Ninja^000000	Gunslinger и Ninja^000000
+^FF0000Stat/Skill Reset?	^FF0000Сбросить характеристики/умения?
+Reset stats	Сбросить характеристики
+Reset skills^000000	Сбросить умения^000000
+Stat/Skill Resets allow adventuers	Сброс характеристик/умений даёт искателям приключений
+a Stat/Skill Reset, you must	сброс характеристик/умений, вы должны
+than 50 are ineligible for the	выше 50 не могут
+Boy, Taekwon Girl,	Boy, Taekwon Girl,
+Gunslinder and Ninja^000000.	Gunslinger и Ninja^000000.
+[Ore Tester Sorty]	[Сортировщик руды Сорти]
+Do you have ^3131FFany same type of ores in your inventories^000000 which take many spaces?	В ваших ^3131FFинвентарях есть одинаковые руды^000000, которые занимают много места?
+I can distinguish your ores and organize them right away~!	Я могу рассортировать руды и сразу их упорядочить~!
+Refine my Ore.	Упорядочить мою руду.
+At the moment I can only distinguish ^FF0000Steel^000000, ^FF0000Iron^000000, ^FF0000Iron Ore^000000, and ^FF0000Rough Oridecon^000000 and organize them.	Сейчас я могу распознать и упорядочить только ^FF0000Steel^000000, ^FF0000Iron^000000, ^FF0000Iron Ore^000000 и ^FF0000Rough Oridecon^000000.
+Please note that ^3131FFother items are unable^000000!	Учтите, что ^3131FFс другими предметами нельзя^000000!
+So, would you like me to organize your ores?	Так упорядочить ваши руды?
+Steel, please.	Steel, пожалуйста.
+Iron, please.	Iron, пожалуйста.
+Iron Ore, please.	Iron Ore, пожалуйста.
+Rough Oridecon, please.	Rough Oridecon, пожалуйста.
+Huh, I really hate messy people!	Ох, ненавижу неряшливых людей!
+It's done. Looks great! Don't you think so?	Готово. Отлично выглядит! Правда ведь?
+It seems that your bag is clean? Huhu! You might be the master of cleaning!	Похоже, у вас в сумке порядок? Хе-хе! Вы, наверное, мастер уборки!
+[Kafra Employee]	[Сотрудница Kafra]
+Welcome to the Kafra Corporation.	Добро пожаловать в корпорацию Kafra.
+Here, let me open your Storage for you.	Вот, открываю вам склад.
+^FF0000[Monster Encyclopedia]^000000	^FF0000[Энциклопедия монстров]^000000
+This is a Monster Encyclopedia	Это энциклопедия монстров
+containing information on Water,	со сведениями о монстрах свойств
+Wind and Ghost property monsters.	воды, ветра и призрака.
+Water Property Monsters	Монстры свойства воды
+Wind Property Monsters	Монстры свойства ветра
+Spritual Property Monsters	Монстры свойства призрака
+Small Sized Monsters	Маленькие монстры
+Medium Sized Monsters	Средние монстры
+Great Sized Monsters	Большие монстры
+^FF0000[Vol. 1: Small Water Monsters]^000000	^FF0000[Том 1: маленькие водные монстры]^000000
+1. Plankton	1. Plankton
+Even though they seem	Хоть они и кажутся
+insignificantly small, be careful	ничтожно маленькими, остерегайтесь,
+not to step on them. Plankton are	чтобы не наступить. Plankton
+light and can drift on the water.	лёгкие и могут дрейфовать по воде.
+2. Kukre	2. Kukre
+Kukre look better than Thief Bugs	Kukre симпатичнее Thief Bug,
+but basically loot items just the	но так же подбирают
+same. Luckily, they don't attack	предметы. К счастью, они не нападают
+players in a group.	на игроков толпой.
+3. Hydra	3. Hydra
+Vegetable Monstesr that live near	Монстры-растения, которые живут возле
+water or in the deep sea that	воды или в глубоком море и
+attack using tentacles. As a group,	атакуют щупальцами. Толпой
+they're a pain in the ass.	они — настоящая головная боль.
+4. Vadon	4. Vadon
+Covered in a thick, protective	Покрытые толстым защитным
+shell, Vadons attack with powerful	панцирем, Vadon атакуют мощными
+pincers. Although they look like	клешнями. Хоть они и похожи на
+crabs, their meat can't be eaten.	крабов, их мясо есть нельзя.
+5. Marina	5. Marina
+Transparent jellyfish that attack	Прозрачные медузы, которые атакуют,
+by stretching their flexible bodies	вытягивая гибкие тела,
+in a whip-like fashion. They live	словно хлыст. Живут
+in cool places near water.	в прохладных местах возле воды.
+6. Cornutus	6. Cornutus
+Benign monsters that conceal	Мирные монстры, которые прячутся
+themselves in hard, turban shaped	в твёрдых раковинах, похожих на тюрбан.
+shells. They try to live as	Они стараются жить как можно
+peacefully as they can in this	мирнее в этом
+crazy, crazy world.	безумном-безумном мире.
+7. Magnolia	7. Magnolia
+Cute looking creatures that appear	Милые создания, похожие
+as large frying pans cooking an	на большую сковородку, на которой жарится
+egg. They mercilessly spank all	яйцо. Они безжалостно шлёпают всех,
+that oppose them.	кто им противится.
+8. Marine Sphere	8. Marine Sphere
+Strange, round-shaped monsters that	Странные круглые монстры, которые
+pulse with destructive energy.	пульсируют разрушительной энергией.
+Gathering their Detonators may be	Их Detonator могут
+useful for Alchemists.	пригодиться алхимикам.
+^FF0000[Vol. 2: Medium Water Monsters]^000000	^FF0000[Том 2: средние водные монстры]^000000
+1. Poring	1. Poring
+Small, pink monsters that are made	Маленькие розовые монстры из
+of a living gelatinous substance.	живого студенистого вещества.
+They're cute, and move by	Они милые и передвигаются,
+bouncing.	подпрыгивая.
+2. Roda Frog	2. Roda Frog
+Amphibious frogs that have an	Земноводные лягушки с
+annoying croak. In some countries,	надоедливым кваканьем. В некоторых странах
+their legs are a delicacy.	их лапки — деликатес.
+3. Spore	3. Spore
+Mushroom-like monsters that utilise	Похожие на грибы монстры, которые размножаются
+mycelial reproduction. Usually live	мицелием. Обычно живут
+in forests or dungeons.	в лесах или подземельях.
+4. Goblin	4. Goblin
+Small, mask wearing monsters that	Маленькие монстры в масках, которые
+viciously attack passerby's. There	свирепо нападают на прохожих. Похоже,
+seem to be different types that use	есть разные виды, которые используют
+different weapons.	разное оружие.
+5. Thara Frog	5. Thara Frog
+Red Frogs that are much stronger	Красные лягушки, гораздо сильнее
+than the green Roda Frogs. They	зелёных Roda Frog. Они
+also produce an annoying croaking	тоже надоедливо
+noise.	квакают.
+6. Phen	6. Phen
+A blue fish with a pointed nose and	Голубая рыба с острым носом и
+sad, incredibly sad, vacant eyes.	грустными, невероятно грустными, пустыми глазами.
+7. Marse	7. Marse
+A miniature squid with miniature	Миниатюрный кальмар с миниатюрными
+tentacles. How it moves through	щупальцами. Как он передвигается
+water with those tiny things is	в воде с такими крошками, —
+still a scientific mystery.	до сих пор научная загадка.
+8. Obeaune	8. Obeaune
+A female Mermaid that attacks with	Русалка, которая атакует
+its wild, flowing hair. Whether or	дикими распущенными волосами. Является ли
+not its male version is Merman is	её мужской версией Merman —
+still under debate.	до сих пор спорят.
+9. Sohee	9. Sohee
+A female Ghost that harbours a deep	Женщина-призрак, которая таит глубокую
+grudge. Although she is usually	обиду. Хоть она обычно
+crying, she can become fierce upon	плачет, может рассвирепеть,
+encountering the living.	встретив живых.
+10. Marc	10. Marc
+A proud looking Sea Horse that sort	Горделивый морской конёк, немного
+of looks like a dragon.	похожий на дракона.
+Unfortunately, you can't ride it.	К сожалению, оседлать его нельзя.
+11. Deviace	11. Deviace
+Fish monster with a big mouth	Монстр-рыба с большой пастью,
+attached to a suction cup. Small,	прикреплённой к присоске. Маленький,
+strong, and sort of looks like a	сильный и немного похож на
+watermelon.	арбуз.
+^FF0000[Vol. 3: Great Water Monsters]^000000	^FF0000[Том 3: большие водные монстры]^000000
+1. Ambernite	1. Ambernite
+A snail shaped monster, it is	Монстр в форме улитки с
+highly strong offense and defense.	очень сильной атакой и защитой.
+However, it is incredibly slow like	Однако он невероятно медленный, как
+all other snails.	и все улитки.
+2. Sword Fish	2. Sword Fish
+Fish Monster with a sharp, long nose	Монстр-рыба с острым длинным носом,
+that's just like a sword. Although it	точь-в-точь как меч. Хоть у неё
+has googly eyes, it's a dangerous	глаза навыкате, это опасный
+monster. Why wasn't it named Sword	монстр. Почему её не назвали
+Nose Fish?	рыбой с носом-мечом?
+^FF0000[Vol. 4: Small Wind Monsters]^000000	^FF0000[Том 4: маленькие монстры ветра]^000000
+1. Chonchon	1. Chonchon
+Fly monsters that move with great	Монстры-мухи, которые двигаются с большой
+speed. Amazingly, they can heal in	скоростью. Удивительно, но они лечатся
+the presense of fecal matter.	возле фекалий.
+2. Hornet	2. Hornet
+Usually benign, they will attack in	Обычно мирные, но нападают
+groups if one of them is harmed.	толпой, если одного из них задеть.
+3. Creamy	3. Creamy
+A flying monster with beautiful	Летающий монстр с прекрасными
+wings. It will escape by	крыльями. Он убегает,
+teleporting if it thinks that it is	телепортируясь, если считает, что ему
+in grave danger.	грозит серьёзная опасность.
+4. Stainer	4. Stainer
+Tiny little insect with a splended,	Крошечное насекомое с великолепным,
+ladybug-like shell. It can sense	как у божьей коровки, панцирем. Оно чувствует
+magic and will attack once a spell	магию и атакует, как только
+begins casting.	начинается каст заклинания.
+5. Steel Chonchon	5. Steel Chonchon
+Similar to Chonchon, but is yellow	Похож на Chonchon, но жёлто-
+and green. It picks up everything	зелёный. Он подбирает всё
+from the ground, so be careful not	с земли, так что берегитесь, чтобы не
+to drop items.	уронить предметы.
+6. Dustiness	6. Dustiness
+This flying monsters has a high	Этот летающий монстр часто
+dodge rate, so if you have low	уклоняется, так что если у вас низкая
+attack accuracy, you may want to	меткость, лучше
+leave it alone.	оставьте его в покое.
+7. Hunter Fly	7. Hunter Fly
+Winged insect covered in the blood	Крылатое насекомое, покрытое кровью
+of innocents. It's incredibly	невинных. Невероятно
+quick, as well as strong. Novices	быстрое и сильное. Новичкам
+must flee from this monster at all	следует бежать от этого монстра любой
+cost.	ценой.
+^FF0000[Vol. 5: Medium Wind Monsters]^000000	^FF0000[Том 5: средние монстры ветра]^000000
+1. Condor	1. Condor
+A bald, funny looking vulture-like	Лысая, забавная птица, похожая
+bird. They tend to attack in a	на грифа. Они обычно нападают
+group if one of them is	толпой, если одному из них
+threatened.	угрожают.
+2. Cobold the 1st	2. Cobold the 1st
+A monster looks like a baby wolf,	Монстр похож на волчонка,
+but it is smart enough to make and	но достаточно умён, чтобы делать
+use tools. Although Kobolds are	и использовать орудия. Хоть Kobold
+cute, they're actually quite	милые, на самом деле они довольно
+hostile.	враждебные.
+3. Petite	3. Petite
+A tiny, cute flying Dragon. There	Крошечный милый летающий дракон. Есть
+is another kind of Petite that	ещё один вид Petite, который
+walks, but it is of the Earth	ходит, но он свойства
+property.	земли.
+^FF0000[Vol. 6: Great Wind Monsters]^000000	^FF0000[Том 6: большие монстры ветра]^000000
+1. Joker	1. Joker
+A large, enchanted playing card. If	Большая зачарованная игральная карта. Если
+you don't have good attack	у вас плохая
+accuracy, the stakes are against	меткость, в бою с Joker ставки
+you when fighting Joker.	не на вашей стороне.
+1. Whisper	1. Whisper
+A piece of living fabric that gives	Кусок живой ткани, от которого
+off spooky vibes. Sometimes, it	веет жутью. Иногда
+likes to turn invisible...	он любит становиться невидимым...
+2. Marionette	2. Marionette
+A monster reborn as a cursed doll	Монстр, возрождённый как проклятая кукла,
+that is bound to strings attached	привязанная верёвками
+to wooden sticks.	к деревянным палочкам.
+^FF0000[Vol. 7: Small Ghost Monsters]^000000	^FF0000[Том 7: маленькие монстры-призраки]^000000
+^FF0000[Vol. 8: Medium Ghost Monsters]^000000	^FF0000[Том 8: средние монстры-призраки]^000000
+Webfoot	Webfoot
+1. Eggyra	1. Eggyra
+^0099FFItem Drops^000000: Scell, Sticky Mucus,	^0099FFДобыча^000000: Scell, Sticky Mucus,
+1. Nightmare	1. Nightmare
+^0099FFItem Drops^000000: Horseshoe, Blue Herb	^0099FFДобыча^000000: Horseshoe, Blue Herb
+2. Medusa	2. Medusa
+^0099FFItem Drops^000000: Medusa Head, Horrendous	^0099FFДобыча^000000: Medusa Head, Horrendous
+Hair, White Herb	Hair, White Herb
+1. Fabre	1. Fabre
+^0099FFItem Drops^000000: Feather, Fluff, Green	^0099FFДобыча^000000: Feather, Fluff, Green
+Herb, Clover	Herb, Clover
+2. Pupa	2. Pupa
+^0099FFItem Drops^000000: Chrysalis, Sticky	^0099FFДобыча^000000: Chrysalis, Sticky
+3. Martin	3. Martin
+^0099FFItem Drops^000000: Mole Whiskers, Mole	^0099FFДобыча^000000: Mole Whiskers, Mole
+4. Savage Bebe	4. Savage Bebe
+^0099FFItem Drops^000000: Animal Skin, Meat,	^0099FFДобыча^000000: Animal Skin, Meat,
+Arrow, Feather	Arrow, Feather
+5. Andre	5. Andre
+6. Coco	6. Coco
+^0099FFItem Drops^000000: Acorn, Fluff, Animal	^0099FFДобыча^000000: Acorn, Fluff, Animal
+Skin, Sweet Potato	Skin, Sweet Potato
+7. Piere	7. Piere
+8. Smokie	8. Smokie
+^0099FFItem Drops^000000: Raccoon Leaf, Animal	^0099FFДобыча^000000: Raccoon Leaf, Animal
+9. Deniro	9. Deniro
+10. Yoyo	10. Yoyo
+^0099FFItem Drops^000000: Yoyo Tail, Banana,	^0099FFДобыча^000000: Yoyo Tail, Banana,
+Yellow Herb, Animal Skin	Yellow Herb, Animal Skin
+11. Vitata	11. Vitata
+^0099FFItem Drops^000000: Worm Peeling, Scell,	^0099FFДобыча^000000: Worm Peeling, Scell,
+12. Caramel	12. Caramel
+^0099FFItem Drops^000000: Porcupine Quill,	^0099FFДобыча^000000: Porcupine Quill,
+13. Giearth	13. Giearth
+^0099FFItem Drops^000000: Old Pixie's Moustache	^0099FFДобыча^000000: Old Pixie's Moustache
+1. Willow	1. Willow
+^0099FFItem Drops^000000: Tree Root, Trunk, Red	^0099FFДобыча^000000: Tree Root, Trunk, Red
+Herb, Sweet Potato	Herb, Sweet Potato
+2. Rocker	2. Rocker
+^0099FFItem Drops^000000: Grasshopper's Leg,	^0099FFДобыча^000000: Grasshopper's Leg,
+3. Mandragora	3. Mandragora
+^0099FFItem Drops^000000: Stem, Green Herb,	^0099FFДобыча^000000: Stem, Green Herb,
+4. Wolf	4. Wolf
+^0099FFItem Drops^000000: Wolf Claw, Meat,	^0099FFДобыча^000000: Wolf Claw, Meat,
+Monster's Feed, Animal Skin	Monster's Feed, Animal Skin
+5. Snake	5. Snake
+^0099FFItem Drops^000000: Snake Scale, Red Herb	^0099FFДобыча^000000: Snake Scale, Red Herb
+6. Horn	6. Horn
+^0099FFItem Drops^000000: Horn, Shell, Solid	^0099FFДобыча^000000: Horn, Shell, Solid
+7. Orc Warrior	7. Orc Warrior
+^0099FFItem Drops^000000: Orcish Voucher	^0099FFДобыча^000000: Orcish Voucher
+8. Hode	8. Hode
+^0099FFItem Drops^000000: Earthworm Peeling,	^0099FFДобыча^000000: Earthworm Peeling,
+9. Mantis	9. Mantis
+^0099FFItem Drops^000000: Mantis Scythe, Scell	^0099FFДобыча^000000: Mantis Scythe, Scell
+Solid Shell, Red Herb	Solid Shell, Red Herb
+10. Savage	10. Savage
+^0099FFItem Drops^000000: Mane, Animal Skin	^0099FFДобыча^000000: Mane, Animal Skin
+11. Petite	11. Petite
+1. Worm Tail	1. Worm Tail
+^0099FFItem Drops^000000: Pointed Scale, Yellow	^0099FFДобыча^000000: Pointed Scale, Yellow
+2. Muka	2. Muka
+^0099FFItem Drops^000000: Cactus Needle, Empty	^0099FFДобыча^000000: Cactus Needle, Empty
+Bottle, Green Herb, Red Herb	Bottle, Green Herb, Red Herb
+3. Bigfoot	3. Bigfoot
+^0099FFItem Drops^000000: Bear's Foot Skin,	^0099FFДобыча^000000: Bear's Foot Skin,
+Animal Skin, Sweet Potato	Animal Skin, Sweet Potato
+4. Flora	4. Flora
+^0099FFItem Drops^000000: Maneater Blossom, Stem	^0099FFДобыча^000000: Maneater Blossom, Stem
+1. Picky	1. Picky
+^0099FFItem Drops^000000: Feather of Birds,	^0099FFДобыча^000000: Feather of Birds,
+Feather, Red Herb, Milk	Feather, Red Herb, Milk
+2. Baby Desert Wolf	2. Baby Desert Wolf
+^0099FFItem Drops^000000: Animal Skin, Meat	^0099FFДобыча^000000: Animal Skin, Meat
+3. Horong,	3. Horong,
+^0099FFItem Drops^000000: Stone Heart, Zargon,	^0099FFДобыча^000000: Stone Heart, Zargon,
+1. Drops	1. Drops
+2. Elder Willow	2. Elder Willow
+^0099FFItem Drops^000000: Resin, Trunk, Sweet	^0099FFДобыча^000000: Resin, Trunk, Sweet
+3. Metaller	3. Metaller
+^0099FFItem Drops^000000: Red Blood,	^0099FFДобыча^000000: Red Blood,
+Grasshopper's Leg, Scell, Shell	Grasshopper's Leg, Scell, Shell
+4. Zerom	4. Zerom
+^0099FFItem Drops^000000: Panties	^0099FFДобыча^000000: Panties
+5. Scorpion	5. Scorpion
+^0099FFItem Drops^000000: Scorpion Tail, Green	^0099FFДобыча^000000: Scorpion Tail, Green
+Herb, Yellow Herb	Herb, Yellow Herb
+6. Desert Wolf	6. Desert Wolf
+Item Drops; Animal Skin, Mink	Добыча: Animal Skin, Mink
+Coat, Meat, Wolf Claw	Coat, Meat, Wolf Claw
+7. Frilldora	7. Frilldora
+^0099FFItem Drops^000000: Frill, Reptile Tongue,	^0099FFДобыча^000000: Frill, Reptile Tongue,
+Red Herb, Zargon	Red Herb, Zargon
+8. Cobold the 3rd	8. Cobold the 3rd
+9. Jakk	9. Jakk
+^0099FFItem Drops^000000: Jack'o'Pumpkin, Zargon	^0099FFДобыча^000000: Jack'o'Pumpkin, Zargon
+1. Peco Peco	1. Peco Peco
+^0099FFItem Drops^000000: Bill of Birds, Yellow	^0099FFДобыча^000000: Bill of Birds, Yellow
+Herb, Red Herb	Herb, Red Herb
+2. Marduk	2. Marduk
+^0099FFItem Drops^000000: Flame Heart	^0099FFДобыча^000000: Flame Heart
+1. Lunatic	1. Lunatic
+^0099FFItem Drops^000000: Clover, Feather,	^0099FFДобыча^000000: Clover, Feather,
+Carrot, Red Herb	Carrot, Red Herb
+2. Peco Peco Egg	2. Peco Peco Egg
+^0099FFItem Drops^000000: Shell, Red Herb,	^0099FFДобыча^000000: Shell, Red Herb,
+3. Ant Egg	3. Ant Egg
+^0099FFItem Drops^000000: Shell, Jellopy, Sticky	^0099FFДобыча^000000: Shell, Jellopy, Sticky
+Mucus, Empty Bottle	Mucus, Empty Bottle
+4. Baby Thief Bug	4. Baby Thief Bug
+A weird, robotic egg looking thing	Странная штука, похожая на яйцо-робота,
+that waddles when it walks. No one	которая переваливается при ходьбе. Никто
+knows where these things come	не знает, откуда эти штуки
+from.	берутся.
+^FF0000[Vol. 9: Great Ghost Monsters]^000000	^FF0000[Том 9: большие монстры-призраки]^000000
+A ghostly horse that radiates a	Призрачный конь, излучающий
+violet aura of evil.	фиолетовую ауру зла.
+Monster with hair composed of	Монстр, у которого вместо волос
+snakes. It is rumoured to turn	змеи. Говорят, она обращает
+people into stone if they look into	людей в камень, если те взглянут
+her eyes.	ей в глаза.
+containing information on Earth,	со сведениями о монстрах свойств земли,
+Fire and Neutral property	огня и нейтрального
+monsters.	свойства.
+Earth Property Monsters	Монстры свойства земли
+Fire Property Monsters	Монстры свойства огня
+Neutral Property Monsters	Монстры нейтрального свойства
+^FF0000[Vol. 10: Small Earth Monsters]^000000	^FF0000[Том 10: маленькие монстры земли]^000000
+The weak and small larva of Creamy.	Слабая и маленькая личинка Creamy.
+Although some say it is cute, the	Хоть некоторые и говорят, что она милая,
+author must disagree.	автор вынужден не согласиться.
+Whole-heartedly.	От всего сердца.
+Monster that is the pupal stage of	Монстр — стадия куколки
+Fabre. It doesn't attack at all, so	Fabre. Совсем не атакует, так что
+it's easy to kill for Novices.	новичкам легко его убить.
+An adorable mole wearing a safety	Очаровательный крот в защитной
+helmet. He's deathly afraid of	каске. Он смертельно боится
+cave-ins and occasionally stops to	обвалов и иногда останавливается,
+cower in fear.	дрожа от страха.
+Tiny, pink baby Savage. It's	Крошечный розовый детёныш Savage.
+disheartening to know that it grows	Обидно знать, что он вырастет
+up to become ugly-looking.	уродливым.
+A kind of worker ant, Andres are	Разновидность муравьёв-рабочих, Andre
+yellow, very diligent and gather	жёлтые, очень старательные и собирают
+everything in sight for the Queen	всё, что видят, для королевы
+Ant.	муравьёв.
+Sticky Mucus, Shell	Sticky Mucus, Shell
+A small Squirrel with dark	Маленькая белка с тёмными
+piercing eyes. It's always holding	пронзительными глазами. Всегда держит
+an Acorn, and would be cute if it	жёлудь и была бы милой, если бы
+didn't always have a look of utter	не имела всегда вида полного
+contempt.	презрения.
+Pieres are green worker ants that	Piere — зелёные муравьи-рабочие,
+are subtly different than Andres.	которые немного отличаются от Andre.
+A chubby little raccoon that loves	Пухленький маленький енот, который больше всего
+nothing better than to scamper.	любит бегать туда-сюда.
+It's rumored to use a magic leaf to	Говорят, он становится невидимым
+become invisible!	благодаря волшебному листку!
+Red worker ants that live to serve	Красные муравьи-рабочие, которые живут,
+the Queen Ant. If there's anything	чтобы служить королеве муравьёв. Если что-то
+on the ground, they'll pick it up.	лежит на земле, они это подберут.
+A naughty monkey that picks up	Озорная обезьяна, которая подбирает
+anything from the ground. They're	всё с земли. Они
+very quick and will gang up on you	очень быстрые и нападут толпой,
+if you attack just one of them.	если заденешь хоть одну.
+Plump worker ants that heal the	Пухлые муравьи-рабочие, которые лечат
+other ants in their colony. When	других муравьёв колонии. Когда их
+killed their bodies leak... honey?	убивают, из них вытекает... мёд?
+An adorable porcupine with tiny	Очаровательный дикобраз с крошечными
+spiky quills. However, it gets	острыми иглами. Однако он
+incredibly angry when touched.	ужасно злится, когда его трогают.
+An elderly pixie that wanders caves	Старый фейри, который бродит по пещерам,
+to gather ores. They're incredible	собирая руду. Они заядлые
+chain smokers.	курильщики.
+^FF0000[Vol. 11: Medium Earth Monsters]^000000	^FF0000[Том 11: средние монстры земли]^000000
+Creature reborn from an old tree.	Существо, возрождённое из старого дерева.
+Its features and the sounds it	Её вид и звуки, которые она
+makes are incredibly eerie.	издаёт, невероятно жуткие.
+A lazy grasshopper that loves to	Ленивый кузнечик, который любит
+play the violin, just like in	играть на скрипке, точь-в-точь как в
+Aesop's fable.	басне Эзопа.
+Although it stays in the same	Хоть он и стоит на одном
+place, it can attack passerby from	месте, может атаковать прохожих
+a distance using underground	издалека подземными
+stalks.	стеблями.
+Wild, roving wolves with blue	Дикие бродячие волки с голубыми
+manes. They tend to attack as a	гривами. Они обычно нападают
+pack when even one of them is	стаей, как только хоть одного из них
+Green snake that lives in the	Зелёная змея, которая живёт в
+forests and deserts. They're not	лесах и пустынях. Она не
+poisonous, but their bites still	ядовита, но её укусы всё равно
+hurt.	болезненны.
+Although it looks fierce, it's	Хоть он и выглядит грозно, на самом деле
+actually a peaceful insect. It	это мирное насекомое. Оно
+roams around fields with a	бродит по полям, хрустя
+crunching sound.	и треща.
+A warrior of the proud race of	Воин гордой расы
+Orcs. At one time, Orcs and humans	орков. Когда-то орки и люди
+were allies, but now they are	были союзниками, а теперь они
+bitter enemies.	заклятые враги.
+A huge earthworm that usually hides	Огромный дождевой червь, который обычно прячется
+under the ground. It can usually be	под землёй. Чаще всего его можно
+found in the desert.	найти в пустыне.
+It wanders about fields, waving a	Он бродит по полям, размахивая
+tiny fan. An entire martial arts	крошечным веером. Целый стиль боевых
+style is based on the movements of	искусств основан на движениях
+this insect.	этого насекомого.
+A wild boar that walks around,	Дикий кабан, который ходит вокруг,
+grunting restlessly. Its rough	беспокойно хрюкая. С его грубыми
+looking tusks make it hard to	клыками трудно поверить,
+believe it was cute as a baby.	что он был милым малышом.
+Cute, walking Dragon. There is	Милый дракон, который ходит. Есть
+another kind of Petite that flys,	ещё один вид Petite, который летает,
+but it is of the Wind property.	но он свойства ветра.
+^FF0000[Vol. 12: Great Earth Monsters]^000000	^FF0000[Том 12: большие монстры земли]^000000
+A strange monster that uses	Странный монстр, который хлещет
+whiping attacks with a tail that	хвостом, похожим на
+looks like a blade of grass.	травинку.
+Cute Cactus commonly found in the	Милый кактус, который часто встречается
+desert. It tries to threaten	в пустыне. Он пытается пугать
+passerby with its growls, but its	прохожих рычанием, но его
+noises are too funny to be scary.	звуки слишком смешные, чтобы пугать.
+Although its name may be	Хоть имя может
+misleading, Bigfoot is actually a	ввести в заблуждение, Bigfoot на самом деле
+large bera. It walks like it owns	большой медведь. Он ходит, будто лесом владеет,
+the forest, and it does.	и так оно и есть.
+A man-eating plant. Its parts are	Растение-людоед. Его части
+considered useful for Alchemists to	считаются полезными для алхимиков,
+make monsters of their own...	чтобы создавать собственных монстров...
+^FF0000[Vol. 13: Small Fire Monsters]^000000	^FF0000[Том 13: маленькие монстры огня]^000000
+Cute little chick that may grow up	Милый маленький цыплёнок, который может
+to be a Peco Peco, unless, of	вырасти в Peco Peco, если,
+course, you kill it.	конечно, ты его не убьёшь.
+A Baby Desert Wolf that tires to	Волчонок пустыни, который пытается
+threaten adventurers with its cute,	запугать искателей приключений милым
+little yelps.	тявканьем.
+An eerie-looking, violent fireball.	Жуткий, свирепый огненный шар.
+It's useless to use hiding skills	Возле этого мстительного духа бесполезно
+near this vengeful spirit.	использовать умения маскировки.
+^FF0000[Vol. 14: Medium Fire Monsters]^000000	^FF0000[Том 14: средние монстры огня]^000000
+The desert version of the Poring	Пустынная версия Poring
+that has a pale orange colour. It	бледно-оранжевого цвета. Впрочем,
+seems a tiny bit stronger than	она немного сильнее
+Poring, though.	Poring.
+The elderly version of the Willow	Старшая версия монстра
+monster. It's red and can even use	Willow. Она красная и даже умеет
+some magic.	немного колдовать.
+The evolved form of Rocker. It is	Развитая форма Rocker. Он
+dim brown and lives in the desert.	тускло-коричневый и живёт в пустыне.
+This cricket will pick items up	Этот сверчок подбирает предметы
+from the ground.	с земли.
+An undead slave. Sadly, not even	Раб-нежить. Увы, даже
+death will bring peace to the	смерть не принесёт покоя от
+abusive hours of labor Zerom	изнурительных часов труда, которые Zerom
+suffers from his Pharaoh.	терпит от своего фараона.
+Scorpions can be found in areas	Скорпионов можно найти там,
+where there is desert. It has a	где есть пустыня. У него
+beautiful colour, but can be	красивый цвет, но он может
+dangerous.	быть опасен.
+Wolves in the desert are much	Пустынные волки гораздо
+stronger than those living in the	сильнее тех, что живут в
+forset. If you strike one, you'll	лесу. Если ударишь одного, придётся
+have to deal with the whole pack.	иметь дело со всей стаей.
+Lizard with a frilly, fan-like	Ящерица с воротником-веером
+neck. Although it looks rediculous,	на шее. Хоть и выглядит смешно,
+it's actually pretty strong.	на самом деле довольно сильная.
+A blue, wolf-like monster that is	Синий волкоподобный монстр,
+amazingly cuddly. However, all	на удивление пушистый. Однако все
+Kobolds have sworn to hate humans.	Kobold поклялись ненавидеть людей.
+There are different kinds of	Есть разные виды
+Kobolds that use different	Kobold, которые используют разное
+weapons.	оружие.
+A spooky, Pumpkin-headed monster	Жуткий монстр с головой-тыквой,
+that dresses in a slick formal	одетый в изысканный
+suit. It's been known to invade	костюм. Известно, что он
+Prontera on St. Hallow's Eve in the	нападал на Prontera накануне Дня всех святых
+^FF0000[Vol. 15: Great Fire Monsters]^000000	^FF0000[Том 15: большие монстры огня]^000000
+Nowadays peco peco is popular as a	Сейчас peco peco популярны как
+vehicle for Knights and Crusaders.	ездовые животные рыцарей и крестоносцев.
+They live in the Desert or Forest	Они живут в пустыне или лесу
+and will also attack in packs if	и тоже нападают стаей, если
+one of them is threatened.	одному из них угрожают.
+A gangly wizard of darkness. Look	Долговязый колдун тьмы. Берегись,
+out, it knows magic!	он знает магию!
+^FF0000[Vol. 16: Small Neutral Monsters]^000000	^FF0000[Том 16: маленькие нейтральные монстры]^000000
+A shaggy monster that looks kind of	Лохматый монстр, немного похожий
+like a rabbit. Although some may	на кролика. Хоть некоторые и
+think it's cute, the author	считают его милым, автор
+believes it to be absolutely	считает его совершенно
+hideous. Perhaps that is because of	уродливым. Наверное, из-за
+his alleriges.	своей аллергии.
+The egg of a Peco Peco. It's small,	Яйцо Peco Peco. Маленькое
+and defenseless, making it a	и беззащитное, так что идеальная
+perfect target for Novices.	цель для новичков.
+An Ant Egg that is also	Муравьиное яйцо, тоже
+defenseless. Some of them actually	беззащитное. Хотя некоторые всё же
+hatch, though.	вылупляются.
+Dirty, filthy Creatures that tend	Грязные, мерзкие создания, которые обычно
+to work in groups. Whatever you do,	действуют толпой. Что бы ты ни делал,
+don't let them pollute the Prontera	не дай им загрязнить Prontera
+past.	в прошлом.
+^0099FFItem Drops^000000: Worm Peeling, Red Herb,	^0099FFДобыча^000000: Worm Peeling, Red Herb,
+1. Golem	1. Golem
+^0099FFItem Drops^000000: Scell	^0099FFДобыча^000000: Scell
+1. Thief Bug Egg	1. Thief Bug Egg
+2. Familiar	2. Familiar
+^0099FFItem Drops^000000: Tooth of Bat, Fly Wing,	^0099FFДобыча^000000: Tooth of Bat, Fly Wing,
+Grape, Red Herb	Grape, Red Herb
+3. Tarou	3. Tarou
+^0099FFItem Drops^000000: Rat Tail, Animal	^0099FFДобыча^000000: Rat Tail, Animal
+Skin, Feather, Monster's Feed	Skin, Feather, Monster's Feed
+4. Drainliar	4. Drainliar
+^0099FFItem Drops^000000: Tooth of Bat, Red Herb	^0099FFДобыча^000000: Tooth of Bat, Red Herb
+5. Dokkaebi	5. Dokkaebi
+^0099FFItem Drops^000000: Dokkaebi Horn	^0099FFДобыча^000000: Dokkaebi Horn
+6. Deviruchi	6. Deviruchi
+^0099FFItem Drops^000000: Little Evil Horn,	^0099FFДобыча^000000: Little Evil Horn,
+Little Evil Wing, Zargon	Little Evil Wing, Zargon
+1. Female Thief Bug	1. Female Thief Bug
+2. Male Thief Bug	2. Male Thief Bug
+3. Matyr	3. Matyr
+^0099FFItem Drops^000000: Monster's Feed,	^0099FFДобыча^000000: Monster's Feed,
+4. Zenorc	4. Zenorc
+^0099FFItem Drops^000000: Zenorc's Fang, Sticky	^0099FFДобыча^000000: Zenorc's Fang, Sticky
+Mucus, Yellow Herb	Mucus, Yellow Herb
+5. Requiem	5. Requiem
+^0099FFItem Drops^000000: Old Blue Box	^0099FFДобыча^000000: Old Blue Box
+6. Bathory	6. Bathory
+^0099FFItem Drops^000000: Witch Starsand	^0099FFДобыча^000000: Witch Starsand
+1. Isis	1. Isis
+^0099FFItem Drops^000000: Scale Skin, Shining	^0099FFДобыча^000000: Scale Skin, Shining
+Scale	Scale
+2. Raydric	2. Raydric
+^0099FFItem Drops^000000: Elunium, Chivalry	^0099FFДобыча^000000: Elunium, Chivalry
+Emblem	Emblem
+1. Poporing	1. Poporing
+^0099FFItem Drops^000000: Sticky Mucus, Garlet,	^0099FFДобыча^000000: Sticky Mucus, Garlet,
+2. Poison Spore	2. Poison Spore
+^0099FFItem Drops^000000: Spore, Green Herb	^0099FFДобыча^000000: Spore, Green Herb
+3. Cobold the 2nd	3. Cobold the 2nd
+4. Side Winder	4. Side Winder
+^0099FFItem Drops^000000: Shining Scale, Zargon,	^0099FFДобыча^000000: Shining Scale, Zargon,
+Poisonous Canine, Snake Scale	Poisonous Canine, Snake Scale
+1. Argos	1. Argos
+^0099FFItem Drops^000000: Cobweb, Scell, Bug Leg,	^0099FFДобыча^000000: Cobweb, Scell, Bug Leg,
+Green Herb, Yellow Herb	Green Herb, Yellow Herb
+2. Argriope	2. Argriope
+^0099FFItem Drops^000000: Bug Leg, Zargon, Green	^0099FFДобыча^000000: Bug Leg, Zargon, Green
+3. Myst	3. Myst
+^0099FFItem Drops^000000: Trunk, Gas Mask	^0099FFДобыча^000000: Trunk, Gas Mask
+1. Zombie	1. Zombie
+^0099FFItem Drops^000000: Decayed Nail, Sticky	^0099FFДобыча^000000: Decayed Nail, Sticky
+Mucus, Horrendous Mouth	Mucus, Horrendous Mouth
+2. Megalodon	2. Megalodon
+^0099FFItem Drops^000000: Stinky Scale,	^0099FFДобыча^000000: Stinky Scale,
+3. Orc Zombie	3. Orc Zombie
+^0099FFItem Drops^000000: Orc Claw, Sticky Mucus	^0099FFДобыча^000000: Orc Claw, Sticky Mucus
+4. Pirate Skel	4. Pirate Skel
+^0099FFItem Drops^000000: Skel-Bone	^0099FFДобыча^000000: Skel-Bone
+5. Orc Skeleton	5. Orc Skeleton
+^0099FFItem Drops^000000: Orc's Fang, Green	^0099FFДобыча^000000: Orc's Fang, Green
+6. Soldier Skeleton	6. Soldier Skeleton
+^0099FFItem Drops^000000: Skel-Bone, Red Herb	^0099FFДобыча^000000: Skel-Bone, Red Herb
+7. Munak	7. Munak
+^0099FFItem Drops^000000: Daenggie, Munak Turban	^0099FFДобыча^000000: Daenggie, Munak Turban
+8. Skel Worker	8. Skel Worker
+^0099FFItem Drops^000000: Iron, Lantern	^0099FFДобыча^000000: Iron, Lantern
+9. Archer Skeleton	9. Archer Skeleton
+^0099FFItem Drops^000000: Skel-Bone, Fire Arrow,	^0099FFДобыча^000000: Skel-Bone, Fire Arrow,
+10. Mummy	10. Mummy
+^0099FFItem Drops^000000: Rotten Bandage	^0099FFДобыча^000000: Rotten Bandage
+11. Verit	11. Verit
+^0099FFItem Drops^000000: Immortal Heart, Zargon	^0099FFДобыча^000000: Immortal Heart, Zargon
+12. Ghoul	12. Ghoul
+^0099FFItem Drops^000000: Horrendous Mouth	^0099FFДобыча^000000: Horrendous Mouth
+1. Evil Druid	1. Evil Druid
+^0099FFItem Drops^000000: Amulet, White Herb	^0099FFДобыча^000000: Amulet, White Herb
+1. Ant Egg	1. Ant Egg
+2. Andre	2. Andre
+^0099FFItem Drops^000000: Worm Peeling, Garlet	^0099FFДобыча^000000: Worm Peeling, Garlet
+3. Piere	3. Piere
+^0099FFItem Drops^000000: Worm	^0099FFДобыча^000000: Worm
+Peeling, Garlet, Sticky Mucus, Shell	Peeling, Garlet, Sticky Mucus, Shell
+4. Deniro	4. Deniro
+5. Vitata	5. Vitata
+^0099FFItem Drops^000000: Worm Peeling, Scell	^0099FFДобыча^000000: Worm Peeling, Scell
+6. Giearth	6. Giearth
+7. Phreeoni	7. Phreeoni
+^0099FFItem Drops^000000: Tongue, Ant Jaw	^0099FFДобыча^000000: Tongue, Ant Jaw
+1. Familiar	1. Familiar
+2. Poporing	2. Poporing
+^0099FFItem Drops^000000: Sticky Mucus, Garlet	^0099FFДобыча^000000: Sticky Mucus, Garlet
+3. Dustiness	3. Dustiness
+^0099FFItem Drops^000000: Moth Dust, Moth Wing,	^0099FFДобыча^000000: Moth Dust, Moth Wing,
+4. Poison Spore	4. Poison Spore
+2. Dustiness	2. Dustiness
+3. Poison Spore	3. Poison Spore
+4. Argos	4. Argos
+5. Whisper	5. Whisper
+Jellopy, Garlet, Insect Feeler	Jellopy, Garlet, Insect Feeler
+Jellopy, Garlet, Insect Feeler,	Jellopy, Garlet, Insect Feeler,
+Ant Hell	Ant Hell
+Sphinx	Sphinx
+1F	1F
+2F	2F
+3F	3F
+4F	4F
+Culvert, it'd be a disaster!	Culvert, иначе это будет катастрофа!
+^FF0000[Vol. 17: Medium Neutral Monsters]^000000	^FF0000[Том 17: средние нейтральные монстры]^000000
+^0099FF...^000000	^0099FF...^000000
+^0099FF......^000000	^0099FF......^000000
+^0099FFSome pages seem to have been ripped^000000	^0099FFПохоже, некоторые страницы^000000
+^0099FFout of this book, and replaced with^000000	^0099FFвырвали из этой книги и заменили^000000
+^0099FFpinups of the Isis monster. It^000000	^0099FFплакатами с монстром Isis.^000000
+^0099FFlooks like you'll need to learn^000000	^0099FFПохоже, о нейтральных монстрах^000000
+^0099FFabout Neutral, medium sizd^000000	^0099FFсреднего размера^000000
+^0099FFmonsters on your own.^000000	^0099FFпридётся узнавать самому.^000000
+^FF0000[Vol. 18: Great Neutral Monsters]^000000	^FF0000[Том 18: большие нейтральные монстры]^000000
+A being of living stone that has	Существо из живого камня,
+been enchanted with black magic. It	зачарованное чёрной магией. Оно
+can recognise spell casting, but	распознаёт каст заклинаний, но
+moves incredibly slowly due to its	двигается невероятно медленно из-за
+weight problem.	проблем с весом.
+containing information on Dark,	со сведениями о монстрах тьмы,
+Poison and Undead monsters.	яда и нежити.
+Dark Property Monsters	Монстры свойства тьмы
+Poison Property Monsters	Монстры свойства яда
+Undead Property Monsters	Монстры свойства нежити
+^FF0000[Vol. 19: Small Dark Monsters]^000000	^FF0000[Том 19: маленькие монстры тьмы]^000000
+A filthy egg from a filthy Thief	Грязное яйцо грязного Thief
+Bug. They make horrible omelets.	Bug. Из них получается ужасная яичница.
+A gray bat that's not very strong,	Серая летучая мышь, не очень сильная,
+but really annoying because it	но очень надоедливая, потому что
+attacks very fast and relentlessly	атакует очень быстро и неотступно
+pursues passerby.	преследует прохожих.
+A tiny, little white mouse. Its	Крошечная белая мышка. Её
+squeaks can be heard in the Dead	писк слышен в Dead
+Pit and the Prontera Culvert.	Pit и в Prontera Culvert.
+A blood red bat that's much	Кроваво-красная летучая мышь, гораздо
+stronger than Familiar. It also	сильнее Familiar. Она тоже
+tends to pursue any human it	преследует каждого человека, которого
+finds.	найдёт.
+A traditional Korean demon with the	Традиционный корейский демон,
+power to generate wealth. Using	способный создавать богатство. Для них
+Mammonite is no big deal to them.	использовать Mammonite — пустяк.
+A miniature demon that repeatedly	Миниатюрный демон, который раз за разом
+stabs umans with its pitchfork.	колет людей своими вилами.
+It's cute, but nonetheless a true	Он милый, но всё же настоящий
+fiend of darkness.	исчадие тьмы.
+^FF0000[Vol. 20: Medium Dark Monsters]^000000	^FF0000[Том 20: средние монстры тьмы]^000000
+Large, brown insects that are	Большие коричневые насекомые,
+gruesome to the eye and disgusting	отвратительные на вид и мерзкие
+to the touch. Notorious for quickly	на ощупь. Славятся тем, что быстро
+grabbing whatever drops to the	хватают всё, что падает на
+ground.	землю.
+A large, green insect, the Male	Большое зелёное насекомое, самец
+Thief Bug is considerably powerful.	Thief Bug довольно силён.
+They're also very aggressive	Они также очень агрессивны
+towards humans.	к людям.
+A hound saturated with evil. It's	Пёс, пропитанный злом. Он
+always sleeping, but springs to	всегда спит, но бросается
+action after smelling an	в бой, как только почует
+adventurer.	искателя приключений.
+A dishonourable Orc whose body has	Бесчестный орк, чьё тело
+been cursed. They continue their	проклято. Они продолжают
+shameful ways by looting items that	позорно подбирать предметы, которые
+have been dropped to the ground.	упали на землю.
+An ancient slave that carries a	Древний раб, который несёт на спине
+heavy coffin on its back. Weary	тяжёлый гроб. Измученный
+from its labour, Requiem simply	трудом, Requiem просто
+collapses, hoping the coffing will	падает, надеясь, что гроб
+hit its mark, when attacking	попадёт в цель, когда атакует
+A wart-nosed Witch wearing bunny	Ведьма с бородавкой на носу в трусах
+boxers that will attack anything	с зайчиками, которая атакует всё,
+prettier that her. In other words,	что красивее её. Иначе говоря,
+she attacks everyone.	она атакует всех.
+^FF0000[Vol. 21: Great Dark Monsters]^000000	^FF0000[Том 21: большие монстры тьмы]^000000
+A monster that is half serpent and	Монстр — наполовину змея,
+half woman, as well as one of	наполовину женщина, а ещё один из
+Osiris' trusted champions.	доверенных чемпионов Osiris.
+The soul of a castle guard bound to	Душа стража замка, прикованная
+a living suit of armour through a	проклятием к живым
+curse.	доспехам.
+^FF0000[Vol. 22: Small Poison Monsters]^000000	^FF0000[Том 22: маленькие ядовитые монстры]^000000
+^FF0000[Vol. 22: Small Posion Monsters]^000000	^FF0000[Том 22: маленькие ядовитые монстры]^000000
+^0099FFThere are^000000	^0099FFНа этих страницах^000000
+^0099FFPoring stickers^000000	^0099FFполно наклеек с Poring^000000
+^0099FFall over these pages!^000000	^0099FFпо всем страницам!^000000
+^0099FFIt looks like you'll have to learn^000000	^0099FFПохоже, о маленьких ядовитых^000000
+^0099FFabout small, poisonous monsters all^000000	^0099FFмонстрах придётся узнавать^000000
+^0099FFon your own.^000000	^0099FFсамому.^000000
+^FF0000[Vol. 23: Medium Posion Monsters]^000000	^FF0000[Том 23: средние ядовитые монстры]^000000
+A light green Poring with the	Светло-зелёный Poring со
+Poison property. It's much stronger	свойством яда. Гораздо сильнее
+than Poring, but still moves by	Poring, но так же передвигается,
+means of bouncing.	подпрыгивая.
+A black capped mushroom. It attacks	Гриб с чёрной шляпкой. Он атакует
+adventurers in fear of being eaten,	искателей приключений, боясь, что его съедят,
+despite being poisonous and not	хоть он ядовит и совсем
+delicious.	не вкусный.
+A small, wolf-like monster that's	Маленький волкоподобный монстр,
+intelligent enough to use weapons.	достаточно умный, чтобы пользоваться оружием.
+Look out, though, he's pretty mean	Но берегись, он довольно злой
+for a little guy.	для такого малыша.
+A dark coloured snake that hates	Тёмная змея, которая ненавидит
+people. Be careful, and kill them	людей. Будь осторожен и убей её,
+before they can poison you.	прежде чем она тебя отравит.
+^FF0000[Vol. 24: Great Poison Monsters]^000000	^FF0000[Том 24: большие ядовитые монстры]^000000
+A monstrous spider that will attack	Чудовищный паук, который нападает
+adventurers on sight. It's too big	на искателей приключений, как только увидит. Слишком большой,
+for adventurers to squish with	чтобы искатели приключений раздавили его
+their feet.	ногой.
+A segmented, millipede type monster	Членистый монстр, похожий на многоножку,
+that will attack passerby with	который нападает на прохожих
+poison.	с ядом.
+A strange, monster made of mist	Странный монстр из тумана,
+that is attached to a phantom	прикованный к призрачному
+window.	окну.
+^FF0000[Vol. 25: Small Undead Monsters]^000000	^FF0000[Том 25: маленькие монстры-нежить]^000000
+^0099FF...!^000000	^0099FF...!^000000
+^0099FFSome stupid kid scribbled pictures^000000	^0099FFКакой-то глупый ребёнок изрисовал^000000
+^0099FFall over this chapter! It looks^000000	^0099FFкартинками весь этот раздел! Похоже,^000000
+^0099FFlike you'll have to learn about^000000	^0099FFо маленьких монстрах-нежити^000000
+^0099FFsmall Undead monsters^000000	^0099FFпридётся узнавать^000000
+^0099FFon your very own.^000000	^0099FFсамому.^000000
+^FF0000[Vol. 26: Medium Undead Monsters]^000000	^FF0000[Том 26: средние монстры-нежить]^000000
+An innocent human that has been	Невинный человек, поднятый из
+raised from the dead through black	мёртвых чёрной
+magic.	магией.
+An animated fish skeleton that	Оживший скелет рыбы, который бродит
+roams the seas. Although it looks	по морям. Хоть и выглядит
+scary, it's actually benign.	страшно, на самом деле мирный.
+Orcs that have risen back from the	Орки, восставшие
+dead. The honourable fighting spirit	из мёртвых. Благородный боевой дух
+of the Orc Warrior never dies!	Orc Warrior никогда не умирает!
+A topless pirate skeleton that	Скелет пирата без рубашки, который
+skips around in purple socks.	скачет в фиолетовых носках.
+Scourge of the seven seas.	Гроза семи морей.
+The skeleton of an Orc that has	Скелет орка, которого
+been brought back to life. Even in	вернули к жизни. Даже после
+death, Orcs continue to do battle.	смерти орки продолжают сражаться.
+A skeleton soldier that wields two	Скелет-солдат, который сражается двумя
+swords at once. He must have been a	мечами одновременно. Наверное, был
+badass when he was alive.	тем ещё крутым при жизни.
+A beautiful zombie that seems to be	Прекрасная зомби, которая, похоже,
+linked to Bongun somehow.	как-то связана с Bongun.
+A reanimated skeleton of a miner	Оживший скелет шахтёра,
+that has died without receiving its	который умер, так и не получив
+severance pay.	выходного пособия.
+Despite not having actual eyes,	Хоть у них и нет глаз,
+Archer Skeletons have great aim.	Archer Skeleton отлично целятся.
+A walking corpse covered with	Ходячий труп, обмотанный
+bandages. It probably used to be	бинтами. Наверное, когда-то была
+beautiful once.	красавицей.
+A mummified dog that will pick up	Мумифицированный пёс, который подбирает
+anything dropped to the ground.	всё, что упало на землю.
+Although it's a zombie, it seems	Хоть он и зомби, похоже,
+happy to be alive again.	рад снова жить.
+Similar to a Zombie, but Ghouls are	Похожи на Zombie, но Ghoul
+green and much stronger. Its	зелёные и гораздо сильнее. Его
+retching is offensive in more ways	рвота отвратительна во
+than one.	многих смыслах.
+^FF0000[Vol. 27: Great Undead Monsters]^000000	^FF0000[Том 27: большие монстры-нежить]^000000
+A flamboyantly evil druid. It's	Ярко злой друид. Он
+always using a floating spellbook	всегда использует летающую книгу заклинаний,
+that crackles with energy to cause	которая трещит энергией, чтобы причинять
+misery to adventurers	искателям приключений страдания
+^FF0000[Dungeon Monster Encyclopedia]^000000	^FF0000[Энциклопедия монстров подземелий]^000000
+This is an Encyclopedia describing	Это энциклопедия с описанием
+monsters living in Dungeons.	монстров, живущих в подземельях.
+^FF0000[Ant Hell 1F Monsters]^000000	^FF0000[Монстры Ant Hell 1F]^000000
+Merely an Ant Egg. It can't hurt	Просто муравьиное яйцо. Оно не может
+you.	тебе навредить.
+A diligent worker ant that lives	Старательный муравей-рабочий, который живёт
+for the sake of the colony. Look	ради колонии. Но берегись:
+out though, hit one and you'll	ударишь одного — будешь драться
+fight them all.	со всеми.
+A green worker ant that works just	Зелёный муравей-рабочий, который трудится
+as diligently as Andre.	так же старательно, как Andre.
+The red worker ant, and is	Красный муравей-рабочий, быстрее
+faster than Pieres and Deniros.	Piere и Deniro.
+Worker ants that are plump with	Муравьи-рабочие, пухлые от
+honey... So plump, they won't pick	мёда... Такие пухлые, что ничего
+up anything.	не подбирают.
+to gather ores. When he dies, he	собирать руду. Когда умрёт, он
+plans to leave the world his	планирует оставить миру свои
+beautiful moustache.	прекрасные усы.
+^FF0000[Ant Hell 2F Monsters]^000000	^FF0000[Монстры Ant Hell 2F]^000000
+Ant eggs incapable of attacking, or	Муравьиные яйца, которые не могут атаковать
+even feeling pain.	и даже чувствовать боль.
+A yellow worker ant that may be the	Жёлтый муравей-рабочий, наверное,
+slowest of its race, aside from	самый медленный в своём роду, кроме
+Vitata.	Vitata.
+A green worker and obviously	Зелёный муравей-рабочий, явно
+hailing from France.	родом из Франции.
+The speediest of the worker ants	Самый быстрый из муравьёв-рабочих,
+that comes in a flashy red colour.	ярко-красного цвета.
+Worker ants in charge of storing	Муравьи-рабочие, которые хранят
+honey inside their bellies.	мёд в своих брюшках.
+to gather ores. Almost a dwarf, but	собирать руду. Почти гном, но
+not quite.	не совсем.
+An extremely strong bastard that is	Невероятно сильный мерзавец, который
+forty percent tongue.	на сорок процентов состоит из языка.
+^FF0000[Geffen Dungeon 1F Monsters]^000000	^FF0000[Монстры Geffen Dungeon 1F]^000000
+This flying monster has a high	Этот летающий монстр часто
+^FF0000[Geffen Dungeon 2F Monsters]^000000	^FF0000[Монстры Geffen Dungeon 2F]^000000
