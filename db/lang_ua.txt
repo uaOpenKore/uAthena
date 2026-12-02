@@ -20752,3 +20752,1203 @@ Oh, aren't you	О, ти ж
 an adventurer?	шукач пригод?
 Have you ever seen any Orcs from the Demi-Human tribe? If you go down southward from here, I think you can find Orcs in the deep forest.	Ти колись бачив орків із племені напівлюдей? Якщо піти звідси на південь, мабуть, знайдеш орків у глибокому лісі.
 I hear that Orcs have their own culture and language, supposedly just like us humans. Does that mean Orcs go on dates...?	Кажуть, у орків своя культура й мова, ніби як у нас, людей. Чи означає це, що орки ходять на побачення...?
+You know, where they tenderly whisper sweet nothings and then... Oh! I really want to know!	Ну, ніжно шепочуть солодкі дурниці, а потім... Ой! Так хочеться знати!
+[Theodore]	[Теодор]
+Hello!	Привіт!
+Isn't it a	Хіба не
+wonderful	чудовий
+day today?	сьогодні день?
+Well, I wouldn't know. I've been studying too hard to become a Mage. I've been staying up all night, agonizing over anything that's magical.	Ну, я не знаю. Я так старанно вчуся, щоб стати магом. Ночами не сплю, мучуся над усім магічним.
+I especially worry about all the drawbacks to using magic.	Особливо мене турбують усі вади використання магії.
+Oh darn! It was really annoying when a long-ranged enemy found me the last time I went exploring. That crummy monster disrupted the casting of all my spells! I didn't hit it at all!	Ох, чорт! Так дратувало, коли минулого разу в мандрах мене помітив ворог далекого бою. Той паршивий монстр зривав мені всі закляття! Я в нього жодного разу не влучив!
+After that, I realized I needed some sort of weapon to counter long-ranged attacks from enemies. Something that can attack from a distance...	Після того я зрозумів, що мені потрібна якась зброя проти атак здалеку. Щось, що б'є на відстані...
+Some sort of...	Щось на кшталт...
+Sharp, piercing	гострого, пробивного
+projectile launcher, preferably made out of wood.	метального пристрою, бажано дерев'яного.
+But where could	Але де ж
+I find something	знайти щось
+like that?!	таке?!
+^333333*Psssst!*	^333333*Пс-с-ст!*
+H-Hey you!	Г-гей, ти!
+You wanna get your hands on some great stuff? Come on over!^000000	Хочеш роздобути класні речі? Підходь!^000000
+[Suspicious Guy]	[Підозрілий тип]
+Hey there tough guy. You look smart enough to recognize a bargain when it's right in front of your eyes.	Привіт, кремезний. Ти, схоже, досить кмітливий, щоб упізнати вигідну угоду, коли вона в тебе перед очима.
+Well, well, well. Aren't you a pretty girl. Today just happens to be your lucky day!	Ну-ну-ну. Яка гарненька дівчина. Сьогодні якраз твій щасливий день!
+So just tell me what you want, and I'll cut you a deal from amongst my valuable, yet affordable, wares.	Тож просто скажи, чого хочеш, і я зроблю тобі знижку на мій цінний, але доступний товар.
+Gimme some potion so I can recover HP.	Дай якесь зілля, щоб відновити HP.
+Um, you got a Knife?	Е-е, а Knife є?
+Don't you have a good Manteau?	А доброго Manteau немає?
+Don't you have something besides this?	А чогось іншого немає?
+Ah, you into Potions, eh?	А, ти по зіллях, га?
+Yeah, I got the stuff!	Так, у мене є товар!
+Here it is! High quality Red Potion! It starts working right away once you take it. Once it hits your lips, you can't stop. This stuff is that good.	Ось воно! Якісне Red Potion! Діє одразу, щойно вип'єш. Як торкнеться губ — не зупинишся. Таке воно добре.
+C'mon dude. This is the latest Red Potion. I got it from a close friend of a friend, you know, a real dependable source, and it's real cheap too. You can't pass this up!	Ну ж бо, друже. Це найновіше Red Potion. Дістав через близького друга друга, знаєш, дуже надійне джерело, і воно ще й дуже дешеве. Таке не можна пропустити!
+Uh, can I buy White Potions instead?	Е, а можна замість нього White Potion?
+White Potions? Oh, those don't exist. But, er, if someone's selling that kind of stuff, bring it to me so I can, um, test the difference. But yeah, I got the real stuff.	White Potion? О, такого не буває. Але, е, якщо хтось таке продає, принеси мені, щоб я, е-е, перевірив різницю. Але так, у мене справжній товар.
+You can heal all your wounds by drinking Red Potions! And I'll sell you one for just ^FF3333500 zeny^000000!	Випиваючи Red Potion, можна загоїти всі рани! А я продам тобі одне всього за ^FF3333500 zeny^000000!
+Now, how cheap is that?! Since they're in such high demand, I can only sell you 100 of	Ну, хіба не дешево?! Через великий попит я можу продати тобі лише 100
+them at a time.	за раз.
+Ah duuuuuude~ You're breakin' my heart! I mean, at these prices, I'm practically performing charity!	Ах, дру-у-уже~ Ти розбиваєш мені серце! За такими цінами я ж фактично займаюся благодійністю!
+W-waaaait! You didn't let me tell you the part about how Red Potions help you lose and gain weight in all the right places! Waaaaait!	З-зачека-а-ай! Я ж не встиг розповісти, як Red Potion допомагає схуднути й набрати вагу де треба! Зачека-а-ай!
+Whoa...	Ого...
+I can't let you buy that many. I mean, it's not like, you know, there's a trace impurity in these Potions or anything like that...	Стільки я тобі не продам. Тобто не те щоб, знаєш, у цьому зіллі була якась домішка чи щось таке...
+Oh maaan~	О-о-ох~
+Are you	У тебе
+short on dough?	бракує грошей?
+That's no good.	Кепсько.
+^333333Now I gotta find some other sucker to dump this junk on!^000000 *Ahem* I mean, come again!	^333333Тепер доведеться шукати іншого лоха, щоб збути цей мотлох!^000000 *Кхм* Тобто приходь ще!
+What would a strong guy like you want a knife for? Those will just break under the force of your incredibly powerful swings!	Навіщо такому силачеві, як ти, ніж? Він же зламається від твоїх неймовірно потужних замахів!
+Now...	А от...
+What you really	що тобі справді
+need is a ^FF3333manly Dagger^000000.	треба — це ^FF3333мужній Dagger^000000.
+A nice lady like you? Come on now, kitchen knives are for old naggy wives and the hired help.	Такій гарній пані? Та годі, кухонні ножі — для старих буркотливих дружин і найманої прислуги.
+need is a fine, exquisite	треба — це вишуканий, витончений
+^FF3333French Dagger^000000 to match your beauty and elegance.	^FF3333французький кинджал^000000 під стать твоїй красі й елегантності.
+I call it...	Я зву його...
+The ^FF3333Main Gauche^000000! I invented it myself. And I'm only selling it for 9,400 zeny!	^FF3333Main Gauche^000000! Сам вигадав. І продаю лише за 9,400 zeny!
+Aren't you going to give me a sheath too?	А піхви ти мені не даси?
+A sheath?	Піхви?
+Whoa, that's almost asking too much! Alright, alright...	Ого, це вже майже забагато! Ну гаразд, гаразд...
+Since I like you so much, I'm giving you a free sheath with your purchase! Now how's that	Ти мені так подобаєшся, що дам піхви безкоштовно до покупки! Ну, як тобі
+for a bargain?	така угода?
+There's no way you can pass this up! Now, how many do you want?	Таке ніяк не можна пропустити! То скільки тобі?
+Man, how many chances of a lifetime have you passed up? Man, I hope you win the lottery...	Ех, скільки ж нагод на все життя ти вже пропустив? Сподіваюся, ти виграєш у лотерею...
+You'd probably	Хоча, мабуть, і
+pass that up too.	це пропустиш.
+Whoa!	Ого!
+I can't sell that many Daggers! That'll attract the Prontera Chiv--I mean, um, I was gonna donate some Daggers to... Hungry children?	Стільки кинджалів я не продам! Це приверне лицарів Prontera-- тобто, е-е, я збирався пожертвувати кинджали... голодним дітям?
+Short on zeny?	Бракує zeny?
+When the greatest deal in your life is right before your eyes?! Tragic, truly tragic...	Коли найвигідніша угода в житті просто перед очима?! Трагедія, справжня трагедія...
+A Manteau? That's old news! You know what's the latest in protective armors?	Manteau? Це вже вчорашній день! Знаєш, що зараз наймодніше із захисної броні?
+Now why would such a beautiful woman wear something out of style? You know what would make you look even better?	Навіщо такій вродливій жінці щось немодне? Знаєш, у чому ти виглядатимеш ще краще?
+A Hood! Wearing one of those is the quickest way to win respect these days!	У Hood! Нині це найшвидший спосіб здобути повагу!
+If you've got a Hood on, monsters will fear you and run away in terror! And check out this sturdy fabric. I can pull it all I want and it won't tear!	Якщо на тобі Hood, монстри боятимуться й тікатимуть у жаху! А поглянь на цю міцну тканину. Можу тягти скільки завгодно — не порветься!
+This hood has no drawstrings...? 	У цього каптура немає шнурків...? 
+Haha! What are you saying? You don't need drawstrings! The space age Rayon and Nylon and Krypton fibers keep the Hood secure on your head!	Ха-ха! Що ти кажеш? Шнурки не потрібні! Космічні волокна віскози, нейлону й криптону тримають Hood на голові!
+Man...	Ех...
+So much technology was invested into this Hood. Can you believe I'm only selling it for 930 zeny?	Стільки технологій вкладено в цей Hood. Віриш, що я продаю його лише за 930 zeny?
+Clearly, this is the deal of the century. So how many do you want?	Очевидно, це угода століття. То скільки тобі?
+It wasn't because of the whole drawstrings thing, was it?	Це ж не через ті шнурки, правда?
+Whoa~!	Ого~!
+I can't sell you that many! What are you trying to do, take advantage of me?	Стільки я тобі не продам! Ти що, хочеш мною скористатися?
+Oh nuts...	Ох, чорт...
+Short on zeny, eh?	Бракує zeny, га?
+You sure like to ask for the impossible. Well, let me tell you right now. No other Merchant in the world sells the goods only I can offer.	Ти таки любиш просити неможливого. Що ж, скажу тобі просто зараз. Жоден інший торговець у світі не продає того, що можу запропонувати лише я.
+You just gotta believe me!	Просто повір мені!
+No need to look anywhere else at all when I clearly have the best items around!	Нема чого шукати деінде, коли в мене явно найкращі речі!
+Please come back sometime, and buy more of my stuff. I love a customer who knows what they want! Hehe~	Приходь, будь ласка, ще й купуй більше. Люблю клієнтів, які знають, чого хочуть! Хе-хе~
+[Crumpler]	[Крамплер]
+Ooooh~!	О-о-о~!
+You sure are dressed pretty,	Ну й розфуфирений ти,
+ya fancy schmancy Mage!	маг-вихиляса!
+^3355FFSomeday, you swear to yourself, you will have your bloody revenge on this belligerent drunk for besmirching the proud Mage profession. Someday...^000000	^3355FFКолись, присягаєшся ти собі, ти криваво помстишся цьому задиркуватому п'яниці за образу гордої професії мага. Колись...^000000
+Actually, I'm a Wizard.	Взагалі-то я Wizard.
+I'm so scared!	Ой, як страшно!
+A Wizard?! Bwahaha!	Wizard?! Бва-ха-ха!
+Everyone knows Wizards are all intelligence and no strength! Come on, smart man! Show me how tough you are!	Усі знають, що Wizard — суцільний інтелект і нуль сили! Ну ж бо, розумнику! Покажи, який ти крутий!
+Meteor Storm!	Meteor Storm!
+Lord of Vermilion!	Lord of Vermilion!
+Show Mercy.	Змилуватися.
+Huh?	Га?
+What'd you just say?	Що ти щойно сказав?
+Ooooooooh	О-о-о-о-о-ой
+crraaaap!	ли-и-ихо!
+Help meeeee!	Рятуйте-е-е!
+Hahahahaah!	Ха-ха-ха-ха-ха!
+Silly Wizard! Only a monster like Baphomet can handle a big spell like th--	Дурний Wizard! Лише монстр, як Baphomet, упорається з таким великим закляттям, як--
+Oh sweet lord...	О Господи...
+You're serious...	Ти серйозно...
+ARRRRRGH~!	А-А-А-А-АРГХ~!
+IT BUUUURNS!	ПЕЧЕ-Е-Е!
+No...	Ні...
+I can only use	Я можу використовувати
+my powers for good.	свою силу лише на добро.
+Haw haw!	Го-го!
+Good...	На добро...
+For nothing!	Добряк-нікчема!
+Actually, sir, I'm a Sage.	Взагалі-то, пане, я Sage.
+A...	Sa...
+Sage?	Sage?
+I don't know what that is. But I guess it can't be half as bad as a Mage.	Не знаю, що це таке. Але, мабуть, і наполовину не так погано, як маг.
+Soooo...	То-о-о...
+Wanna drink with me?	Вип'єш зі мною?
+Wait a sec...	Хвилиночку...
+You're not a Mage!	Ти ж не маг!
+J-just how drunk am I?!	Н-наскільки ж я п'яний?!
+Man, I hate Mages with a passion! Always studying and chanting and making taxes high and stuff...	Ох, як я ненавиджу магів! Вічно вчаться, бубонять закляття, піднімають податки й таке інше...
+Taking our jobs, censoring the media, ruining our education system, causing air pollution, starting wars, making rap music...	Забирають нашу роботу, цензурують пресу, руйнують освіту, забруднюють повітря, розв'язують війни, пишуть реп...
+[Skyler]	[Скайлер]
+Hello hello.	Привіт-привіт.
+You're not looking	Ти, часом, не
+for Eric, are you?	Еріка шукаєш?
+Eric? Who's that?	Еріка? Хто це?
+Yes. Yes, I am.	Так. Так, його.
+Oh, I see. He's just some guy in the room to the left of me. He's always working on some sort of project.	А, ясно. Це просто один хлопець у кімнаті ліворуч від мене. Він вічно працює над якимсь проєктом.
+Something to do with these magic sort of Ear Muffs. I guess he's been looking for investors to help him finish building whatever he's making.	Щось пов'язане з якимись магічними навушниками. Схоже, він шукає інвесторів, щоб доробити те, що робить.
+Oh, alright. You can find Eric in the room to the left of me. He'll probably be happy to know someone is interested in what he's trying to build.	А, гаразд. Еріка знайдеш у кімнаті ліворуч від мене. Він, мабуть, зрадіє, що хтось цікавиться його задумом.
+From what I remember, he seemed really discouraged, thinking he'd never be able to finish his little project.	Наскільки пам'ятаю, він був дуже засмучений і думав, що ніколи не доробить свій маленький проєкт.
+I'm glad to hear you've come this way to help out that young fellow.	Радий чути, що ти прийшов допомогти тому юнакові.
+[Elenore]	[Еленора]
+This place...	Це місце...
+Certainly has	Безперечно має
+atmosphere.	атмосферу.
+We've got some kind of Fortune Teller that's always hanging around in the corner, and a loud, belligerent drunk who's always picking on Mages.	У нас тут ворожка, що вічно стирчить у кутку, і гучний задиркуватий п'яниця, що вічно чіпляється до магів.
+What can	Чим можу
+I do for you?	допомогти?
+May I have a drink?	Можна мені випити?
+Is there any interesting gossip?	Є цікаві плітки?
+If you're looking for alcohol, King Tristram III outlawed it a while ago. Now I hear they only serve it in certain places.	Якщо шукаєш алкоголь, король Трістрам III давно його заборонив. Тепер, кажуть, його подають лише в певних місцях.
+Still, people manage to get drunk off the imitation drinks that we serve here. I guess it's all psychological.	Та все ж люди примудряються п'яніти від підробних напоїв, що ми тут подаємо. Мабуть, це все психологія.
+I reeeeally want to be able to visit that place where they serve real drinks. I hear it's just like paradise!	Я ду-у-уже хочу побувати в тому місці, де подають справжні напої. Кажуть, там просто рай!
+Gossip...?	Плітки...?
+Well, I've heard that they're opening a new Airship Service	Ну, я чула, що відкривають нову службу дирижаблів
+in Juno!	в Juno!
+Or at least, they're planning to. The airship isn't really ready to take off just yet. In the meantime, there's some weird customer representative over there who's offering a teleport service.	Ну, принаймні планують. Дирижабль ще не зовсім готовий до злету. А тим часом там якийсь дивний представник пропонує телепорт.
+It seems like Kafra Corporation may finally have a competitor! Then again, I don't think many girls are as attractive as the Kafra Employees...	Схоже, у Kafra Corporation нарешті з'явиться конкурент! Хоча навряд чи багато дівчат такі ж привабливі, як працівниці Kafra...
+Have you heard?	Чув?
+There are some new fashions floating around the Rune-Midgarts Kingdom!	Королівством Rune-Midgarts ширяться нові моди!
+People have been coming in, wearing some cute new hats. There was this cute Teddy Bear Hat I've never seen before, and a girl came in wearing these black Kitty Ears...	Люди приходять у милих нових капелюшках. Був такий милий капелюх-ведмедик, якого я ще не бачила, а одна дівчина прийшла в чорних котячих вушках...
+Of course, not every popular style suits my taste. I mean, I saw someone walking around with a Mushroom on their head. And I hear someone has been making hats made out of Fish?	Звісно, не кожен модний стиль мені до смаку. Тобто я бачила когось із грибом на голові. А ще кажуть, хтось робить капелюхи з риби?
+I guess those	Мабуть, такі
+kinds of hats are too	капелюхи надто
+artistic for my taste.	мистецькі для мене.
+Gossip, eh?	Плітки, кажеш?
+I hear there's this person somewhere in Rune-Midgard...	Я чула, десь у Rune-Midgard є одна людина...
+W-wait...	С-стривай...
+Ooooh...	О-о-ох...
+My he-head...	Моя го-голова...
+It huuurts...	Боли-и-ить...
+[William's Spirit]	[Дух Вільяма]
+^990000You get the hell away from my daughter, low-life, before I sell your organs for zeny!	^990000Забирайся геть від моєї доньки, негіднику, поки я не продав твої органи за zeny!
+You hear me?!^000000	Чуєш?!^000000
+*Cough*	*Кахи*
+Sorry about that!	Вибач!
+I must be coming	Я, мабуть,
+down with the flu!	підхоплюю грип!
+...Or something.	...Чи щось таке.
+^3355FFWeird...	^3355FFДивно...
+Her voice was	Її голос на мить
+really deep for	став дуже
+a minute there...	низьким...
+^990000Hey you sex crazed bastard!! Stop looking at my daughter like that before I rip out your eyes, and eat them with pasta!^000000	^990000Гей ти, збоченцю!! Годі так дивитися на мою доньку, поки я не вирвав тобі очі й не з'їв їх із пастою!^000000
+C-come again?	Щ-що, перепрошую?
+Oh, Dad must have possessed me again. It happens to me and my sister all the time.	О, мабуть, тато знову в мене вселився. Таке трапляється зі мною й сестрою весь час.
+No kidding?	Серйозно?
+Huh. Total bummer.	Ох. Шкода.
+Yeah...	Так...
+Tell me about it.	І не кажи.
+W-waaaaait~	З-зачека-а-ай~
+But, But I'm a girl!	Але ж, але ж я дівчина!
+^990000What part of ^FF0000I will whup you where you stand^000000 ^990000do you not understand?! Now, quit it you pervert!^000000	^990000Що з ^FF0000відлупцюю тебе просто тут^000000 ^990000тобі незрозуміло?! А ну годі, збоченко!^000000
+^3355FFWaaah~!	^3355FFВа-а-а~!
+How did she	Як вона стала
+get all scary?!^000000	такою страшною?!^000000
+[Elisa]	[Еліза]
+Hello there~	Привіт~
+Can I help you	Чим можу
+with anything?	допомогти?
+May I ask for a drink?	Можна мені випити?
+Is there any interesting gossip lately?	Останнім часом є цікаві плітки?
+Drink?	Випити?
+You know that we don't serve alcohol here anymore. We just have all these fake, flavorless drinks that have no effect. Yeah, they're pretty boring...	Ти ж знаєш, що алкоголь ми більше не подаємо. Лише всі ці фальшиві несмачні напої, що ніяк не діють. Так, нудно...
+We pretty much only serve water around here. That, and really bad alcoholic imitation drinks.	Ми тут подаємо майже лише воду. І ще дуже кепські підробки алкоголю.
+It's horrible that King Tristram III outlawed alcohol in the kingdom! It's probably the only bad decision he's made throughout his entire reign!	Жахливо, що король Трістрам III заборонив алкоголь у королівстві! Мабуть, це єдине погане рішення за все його правління!
+You know	Знаєш, що
+what's so weird?	дуже дивно?
+I went down to the Prontera Sanctuary, and I could have sworn	Я ходила до святилища Prontera й могла б заприсягтися,
+that a Priest got married to a Priestess!	що священик одружився зі священицею!
+I really had no idea whether or not Priests could marry, but since King Tristram III was there himself,	Я й гадки не мала, чи можуть священики одружуватися, але оскільки там був сам король Трістрам III,
+I suppose that it's okay!	мабуть, можна!
+I don't like to stereotype people, but haven't you noticed that Swordsmen and Knights	Не люблю стереотипів, але ти не помічав, що мечники й лицарі
+tend to be, you know...	бувають, знаєш...
+...INT challenged?	...з INT не дуже?
+All they seem to know	Вони, схоже, тільки й
+is smashing things!	вміють, що трощити!
+Rumors...?	Чутки...?
+Hmmmm, well...	Гм-м-м, ну...
+You know the name	Ти ж знаєш назву
+of our kingdom, right?	нашого королівства?
+The Rune-Midgarts Kingdom?	Королівство Rune-Midgarts?
+I hear that it was originally called the Rune-Midgard Kingdom, after our continent. However, for some reason, the name was changed to 'Rune-Midgarts.'	Кажуть, спочатку воно звалося Королівство Rune-Midgard, як наш континент. Але чомусь назву змінили на «Rune-Midgarts».
+It was obviously a wise decision, since too many people kept confusing the our continent with our kingdom. Weird, huh?	Явно мудре рішення, бо надто багато людей плутали наш континент із королівством. Дивно, правда?
+That's funny...	Дивно...
+I, I can't think of anything. E-everything feels so fuzzy...	Я, я нічого не можу пригадати. В-все таке туманне...
+^990000Stay away from my daughter, or I'll beat your brains out, punk! Elisa's gonna marry a doctor! Or a lawyer!^000000	^990000Тримайся подалі від моєї доньки, або я виб'ю тобі мізки, шмаркачу! Еліза вийде за лікаря! Або за юриста!^000000
+Y-y-y-yes, sir!	Т-т-т-так, пане!
+^3355FFThat was scary...!	^3355FFЦе було страшно...!
+It looks like a father's love endures forever, even in	Схоже, батьківська любов вічна, навіть у
+the afterlife.^000000	потойбічному світі.^000000
+But...	Але...
+I'm a girl!	Я ж дівчина!
+^990000WHAT...?!	^990000ЩО...?!
+That's even worse!!^000000	Це ще гірше!!^000000
+It looks like a father's love endures forever, even in the afterlife.^000000	Схоже, батьківська любов вічна, навіть у потойбічному світі.^000000
+^990000How dare you try to pick up on my precious daughter! Do you wish to taste an angry father's fury?!^000000	^990000Як ти смієш чіплятися до моєї дорогоцінної доньки! Хочеш скуштувати гніву розлюченого батька?!^000000
+W-whoa...!	О-ого...!
+I'm so sorry!	Мені так прикро!
+It's just...	Просто...
+The spirit of my father,	Дух мого батька,
+God rest his soul, is	царство йому небесне,
+a little overprotective!	трохи надто опікується мною!
+^3355FFYou step away.	^3355FFТи відходиш.
+Very. Carefully.^000000	Дуже. Обережно.^000000
+[Merchant Daven]	[Торговець Дейвен]
+I remember Geffen	Я пам'ятаю Geffen
+back when it was boring. 	ще нудним. 
+But now there are Mages and Wizards, and a flourishing	А тепер тут маги й Wizard, і в місті процвітає
+economy in this town!	економіка!
+Mages...?	Маги...?
+Economy?	Економіка?
+Who are you?	Хто ви?
+Mages are wielders of magic. But you would know more about that topic now, wouldn't you?	Маги володіють магією. Але тепер ти й сам про це знаєш більше, правда?
+Mages and Wizards are always carrying books and studying magic. That's just the way they are.	Маги й Wizard завжди носять книжки й вивчають магію. Такі вже вони є.
+There's a Magic School in the NorthWest part of the city for Novices interested in becoming Mages. There, they can learn the basics of magic.	У північно-західній частині міста є школа магії для новачків, що хочуть стати магами. Там вони вивчають основи магії.
+After becoming well experienced in the use of magic, Mages can become qualified to become Wizards.	Набувши досвіду в магії, маги можуть стати Wizard.
+Wizards have access to more powerful and destructive magic spells than Mages. Mages can apply to become Wizards at the top of Geffen Tower.	Wizard мають доступ до могутніших і руйнівніших заклять, ніж маги. Маги можуть подати заяву, щоб стати Wizard, на вершині вежі Geffen.
+The economy...?	Економіка...?
+Why, that's all thanks to Blacksmiths! But you should know that already, shouldn't you?	Це все завдяки ковалям! Але ти мав би це вже знати, правда?
+Well, I guess you can thank the Blacksmiths for the economy here in Geffen. Sure, they always dirty, sweaty, smelly and talk kind of rudely...	Що ж, мабуть, за економіку Geffen варто дякувати ковалям. Звісно, вони вічно брудні, спітнілі, смердючі й говорять грубувато...
+But they're hard working people. Also, the ores they refine and the weapons they create are high in demand.	Але вони працьовиті люди. До того ж руди, які вони очищують, і зброя, яку кують, дуже затребувані.
+Adventurers pay Blacksmiths lots of their hard earned zeny for the high quality weapons that only they can create.	Шукачі пригод платять ковалям багато тяжко заробленого zeny за якісну зброю, яку можуть зробити лише вони.
+Me? I'm the world's most prettiest street merchant. Heh heh~	Я? Я найвродливіший вуличний торговець у світі. Хе-хе~
+...^EE0000Magnum Break^000000!	...^EE0000Magnum Break^000000!
+Whoa, whoa!	Ого, ого!
+It was just a joke!	Це ж був жарт!
+Forgive me!	Пробачте!
+Magnum Break?	Magnum Break?
+But you can't even do that, can you?	Але ж ти навіть цього не вмієш, правда?
+[Hans Hadenheim]	[Ганс Гаденгайм]
+Man, the Rune-Midgard continent sure is big! How's it going, youngster?	Ох, континент Rune-Midgard таки величезний! Як справи, юначе?
+This Geffen sure is strange. But it was worth it to travel here all the way from the Schubaltzwald Republic.	Цей Geffen таки дивний. Але варто було їхати сюди аж із Республіки Schubaltzwald.
+Schubaltzwald Republic?	Республіка Schubaltzwald?
+So, why are you traveling?	То навіщо ви подорожуєте?
+You...	Ти...
+Don't know the	не знаєш
+You know, ally of the Rune-Midgarts Kingdom. Um... Our capital city is Juno?	Ну, союзник королівства Rune-Midgarts. Е-е... Наша столиця — Juno?
+You should really	Тобі справді варто
+read up on your	почитати про
+world events!	світові події!
+Oh, you know, for business. It seems there's a lot of good money in foreign commerce.	О, знаєш, у справах. Схоже, на зовнішній торгівлі можна непогано заробити.
+I mean, all these new cities are being discovered by explorers, so import and export trade is really booming!	Тобто дослідники відкривають усі ці нові міста, тож імпорт і експорт просто процвітають!
+[Hans Handenheim]	[Ганс Ганденгайм]
+You're in the trading business yourself, right? So of course you'd understand that we're in a Golden Age of trade!	Ти й сам у торгівлі, правда? Тож, звісно, розумієш, що в нас золоте століття торгівлі!
+I guess...	Мабуть...
+Those kinds of concepts might be too high brow for a rookie like you.	такі поняття надто складні для такого новачка, як ти.
+Anyway...	Хай там як...
+Have you been some of these new lands? They're really interesting and you can learn a lot of new things from these foreign cultures.	Ти бував у цих нових краях? Вони дуже цікаві, і в чужих культурах можна багато чого навчитися.
+Still, if you want to go sightseeing, I personally recommend that you visit my hometown of Juno. It's quite beautiful, you know.	Та все ж якщо хочеш подивитися світ, особисто я раджу відвідати моє рідне місто Juno. Воно дуже гарне, знаєш.
+[Psychic Advisor]	[Ясновидиця]
+Don't tell me! You've come to have your fortune told, yes? I know,	Не кажи! Ти прийшов дізнатися свою долю, так? Я знаю,
+I know... I can see the future! So what kind of fortune do you want?	знаю... Я бачу майбутнє! То яке пророцтво хочеш?
+Life!	Життя!
+Love!	Кохання!
+Money!	Гроші!
+Grades!	Оцінки!
+Future!	Майбутнє!
+Fashion!	Мода!
+Life...?	Життя...?
+Wow, that's a really broad category. But let me contact some spirits of the spirit world and I'll see what I can do.	Ого, це дуже широка категорія. Але дай-но я зв'яжуся з духами потойбіччя, і подивимося, що можна зробити.
+Alright, I got something. Ummmm, you will live to be very, very old. How old you ask?	Гаразд, щось є. Е-е-е, ти доживеш до глибокої старості. До якої, питаєш?
+^333333*cough!*^000000ty-nine years old. Isn't that good news? That's a ripe old age, and you have plenty of blissful years left to enjoy.	До ^333333*кахи!*^000000десяти дев'яти років. Хіба не добра новина? Це поважний вік, і в тебе ще багато щасливих років попереду.
+Also, you'll always be successful. You'll successfully win in life and you'll successfully lose in life!	А ще ти завжди матимеш успіх. Ти успішно виграватимеш у житті й успішно програватимеш у житті!
+You might not understand that little nugget of wisdom now, but as you learn more about this crazy, crazy world, it will make more sense.	Може, зараз ти й не зрозумієш цієї мудрості, але що більше дізнаватимешся про цей божевільний, божевільний світ, то зрозуміліше стане.
+What can I tell you about life? Let me contact the spirit world real quick~	Що тобі сказати про життя? Дай-но я швиденько зв'яжуся зі світом духів~
+Alright, I got it!	Гаразд, є!
+Your dreams	Твої мрії
+will come true!	здійсняться!
+Of course, I'm not sure exactly which dreams will come true, but hopefully the good dreams that you've had will become reality, rather than any of your weird nightmares.	Звісно, я не певна, які саме мрії здійсняться, але, сподіваюся, добрі мрії стануть реальністю, а не твої дивні жахіття.
+Which dreams exactly? Well, the spirits are awfully reticent today. They're not exactly in the mood to talk. Spirits have lives too, you know. Wait, did that make any sense?	Які саме мрії? Ну, духи сьогодні страшенно мовчазні. Не в настрої говорити. У духів теж є життя, знаєш. Стривай, це взагалі має сенс?
+I sense that you may be about to make a rash decision that you might regret. I must advise you to slow down and think first.	Я відчуваю, що ти от-от ухвалиш необдумане рішення, про яке можеш пошкодувати. Мушу порадити тобі не поспішати й спершу подумати.
+Although the pressure may be high, remember that any decision made in excitement is usually a bad decision. Take a deep breath and relax.	Хоч тиск може бути великим, пам'ятай: рішення, ухвалене на емоціях, зазвичай погане. Глибоко вдихни й розслабся.
+Even if you're running out of time, it's better to slowly plan things out so that you don't waste any of your efforts, or make costly mistakes.	Навіть якщо час спливає, краще повільно все спланувати, щоб не змарнувати зусиль і не наробити дорогих помилок.
+Remember that calm,	Пам'ятай: спокійне,
+collected patience	зібране терпіння —
+is the key to overcoming crisis.	ключ до подолання кризи.
+Hmmm... I sense that you are experiencing a loss of direction in life. Should you prioritize security or happiness?	Гм-м-м... Я відчуваю, що ти втратив напрямок у житті. Що важливіше — безпека чи щастя?
+I suggest that you think fully and carefully before deciding what path is best for you. And remember, you can only learn from your mistakes.	Раджу ретельно все обдумати, перш ніж вирішити, який шлях для тебе найкращий. І пам'ятай: учитися можна лише на власних помилках.
+If you plan carefully and perform positive, constructive actions with a good attitude, you can	Якщо ретельно плануватимеш і робитимеш добрі, конструктивні справи з гарним настроєм, то зможеш
+have it all!	мати все!
+I sense that you've had a quarrel with someone close to you. Someone for whom you care for dearly.	Я відчуваю, що ти посварився з кимось близьким. З кимось, хто тобі дуже дорогий.
+You must take the initiative! Try and resolve this matter without getting too caught up in your emotions.	Ти маєш виявити ініціативу! Спробуй розв'язати це, не надто піддаючись емоціям.
+Try to make amends, swallow your pride and apologize sincerely if you have to. Isn't friendship worth it? I think so.	Спробуй помиритися, приборкай гордість і щиро вибачся, якщо треба. Хіба дружба того не варта? Гадаю, варта.
+Well, I hope I settled any doubts you've had about the future. That is, after all, my job as a professional psychic consultant. Come back anytime~	Що ж, сподіваюся, я розвіяла твої сумніви щодо майбутнього. Зрештою, це моя робота як професійної ясновидиці. Приходь будь-коли~
+You want to know your Love fortune? Oh ho~ Then there must be somebody that you like! Come on, you can tell me!	Хочеш знати про кохання? О-хо~ Отже, тобі хтось подобається! Ну ж бо, мені можна сказати!
+Oh right...	А, точно...
+Um, I sense a strong love energy emanating from your soul. It's quite intimidating and pushes away the weak and the spineless.	Е-е, я відчуваю сильну енергію кохання, що йде від твоєї душі. Вона досить грізна й відштовхує слабких і безхребетних.
+So basically, I foresee that you'll only be attracting really strong people soon. You know, like professional athletes, bodybuilders, construction workers, that sort of thing.	Тож, по суті, я передбачаю, що скоро ти приваблюватимеш лише дуже сильних людей. Ну, професійних спортсменів, культуристів, будівельників і таке інше.
+So if this is what you want, congratulations! Fortune smiles upon you with joy this day.	Тож якщо ти цього й хотів — вітаю! Доля радісно всміхається тобі сьогодні.
+But if this is the opposite of what you want, well, I'm sorry. Fortune smiles upon you with sarcasm this day. But it's not too late to change destiny!	А якщо ти хотів якраз протилежного — ну, вибач. Доля всміхається тобі сьогодні з сарказмом. Але змінити долю ще не пізно!
+Looooove, eh? 	Ко-о-охання, га? 
+Let me contact	Дай-но я зв'яжуся
+the spirits for a second.	з духами на хвилинку.
+Ah! An old flame will return! I don't know if they'll fall in love with you again, ask you for money, or if that person's back for revenge...	А! Повернеться давнє кохання! Не знаю, чи закохається в тебе знову, чи попросить грошей, чи повернулося помститися...
+But an old flame will definitely resurface in your life. Somehow. So if that's good news, congratulations! But, if that's bad news, then be careful!	Але давнє кохання точно знову з'явиться у твоєму житті. Якось. Тож якщо це добра новина — вітаю! А якщо погана — будь обережний!
+Um...	Е-е...
+The boy that you	Хлопець, з яким ти
+The girl that you	Дівчина, з якою ти
+are currently seeing	зараз зустрічаєшся,
+is perfect for you!	ідеально тобі пасує!
+How did you know?	Звідки ви знаєте?
+You're so wrong!	Ви геть помиляєтеся!
+I'm single!	Я самотній!
+We psychics are pretty accurate at this kind of thing. And it's so good to see that you're really happy with your partner!	Ми, ясновидці, у таких речах досить точні. І так приємно бачити, що ти справді щасливий зі своєю парою!
+You didn't let me finish my sentence. What I meant to say was...	Ти не дав мені закінчити речення. Я хотіла сказати...
+are currently seeing is perfect for you if you want to live the rest of your life in utter misery!	зараз зустрічаєшся, ідеально тобі пасує, якщо хочеш прожити решту життя в цілковитій біді!
+But even if you break up, do it as soon as possible and try to be good friends after the matter.	Але якщо й розійдетеся, зробіть це якнайшвидше й постарайтеся потім лишитися добрими друзями.
+It'll make better people out of both of you. But that's just what I think.	Це зробить вас обох кращими людьми. Але це лише моя думка.
+Um, I'm sorry.	Е-е, вибач.
+Sometimes, I get the future and the present mixed up. You know, since I'm always looking into the future...?	Інколи я плутаю майбутнє з теперішнім. Ну, бо я весь час дивлюся в майбутнє...?
+What I meant to say was	Я хотіла сказати, що
+^3355FFyou and the perfect woman will soon fall in love^000000. Yes, that's what I meant!	^3355FFти й ідеальна жінка скоро закохаєтеся^000000. Так, саме це я мала на увазі!
+^3355FFyou will soon be swept off your feet by the perfect guy^000000. Yes, that's what I meant!	^3355FFтебе скоро закрутить ідеальний хлопець^000000. Так, саме це я мала на увазі!
+Looking for romance, eh? Life can always use a little more excitement.	Шукаєш романтики, га? Трохи більше хвилювання житті не завадить.
+That's strange, I foresee a Love Triangle in your future. No, wait! A Love...	Дивно, я бачу у твоєму майбутньому любовний трикутник. Ні, стривай! Любовний...
+Decagon?	десятикутник?
+What's the shape with eleven sides? Now, you can't expect me to know that off the top of my head. I'm a psychic, not a mathematician!	Як зветься фігура з одинадцятьма сторонами? Ну, не чекай, що я знатиму це напам'ять. Я ясновидиця, а не математик!
+Love is always fun! Even in this bleak world, love surrounds us in its inviting glow. Treasure that person who is special to you, and come back for another reading!	Кохання — це завжди весело! Навіть у цьому похмурому світі кохання оточує нас своїм привабливим сяйвом. Бережи ту особливу людину й приходь по нове пророцтво!
+Money? Well, you must be more fortunate in money than I am. After all, I sit here all day and give this service for free!	Гроші? Ну, тобі з грошима, мабуть, щастить більше, ніж мені. Зрештою, я сиджу тут цілий день і надаю цю послугу безкоштовно!
+Um, the spirits tell me that you might not win the lottery, no matter how many tickets you buy. I'm sorry, but it's true.	Е-е, духи кажуть, що ти, мабуть, не виграєш у лотерею, хоч скільки квитків купиш. Вибач, але це правда.
+But I just saved you a lifetime's worth of lottery tickets! That could be quite a hefty sum of money!	Але я щойно зберегла тобі лотерейних квитків на ціле життя! Це може бути чимала сума!
+Ah yes. Let me contact the spirit world. They usually have sound financial advice, despite the fact that don't have any sort of economy over there.	А, так. Дай-но я зв'яжуся зі світом духів. Вони зазвичай дають слушні фінансові поради, хоч у них там і немає жодної економіки.
+First off, be accountable for your own money and use a budget that works for you. A good rule of thumb? For every ten zeny you earn, put one zeny aside and either save it or invest it for later.	По-перше, відповідай за свої гроші й тримайся зручного бюджету. Добре правило? З кожних десяти zeny, які заробляєш, відкладай один — заощаджуй або вкладай на потім.
+And whatever you do, don't work as a psychic advisor in Rune-Midgard. The real cash, apparently, is in discovering new countries. Why didn't I do that?!	І хоч би що, не працюй ясновидцем у Rune-Midgard. Справжні гроші, схоже, у відкритті нових країн. Чому я до цього не додумалася?!
+So you want to know about money, eh? Let me commune with the spirits of the supernatural realm...	То хочеш знати про гроші, га? Дай-но я поспілкуюся з духами надприродного світу...
+Ah yes. They are telling me that it's best to be moderate in all things. Certainly, you must make sure that your expeditures don't exceed your budget.	А, так. Вони кажуть, що в усьому найкраще бути поміркованим. Звісно, стеж, щоб витрати не перевищували бюджет.
+However, you should also avoid gambling with your money. By that, I mean you should save and invest carefully. Don't be tempted into risky get-rich-quick schemes!	Однак уникай і азартних ігор із грошима. Тобто заощаджуй і вкладай обережно. Не піддавайся спокусі ризикованих схем швидкого збагачення!
+On the other hand, get-rich-not-as-quick schemes are okay, so long as you know what you are doing. I'm right, aren't I?	З іншого боку, схеми не такого швидкого збагачення — нормально, якщо знаєш, що робиш. Я ж права?
+Well, you need money to live, but having money alone isn't living. Don't forget that there are other important things. And try not to stress out, okay?	Що ж, гроші потрібні, щоб жити, але самі гроші — це ще не життя. Не забувай, що є й інші важливі речі. І намагайся не нервувати, гаразд?
+Your grades? You're still in school? I'm impressed! Your eyes tell me you are rather mature for your age. Alright, let me contact the spirits...	Твої оцінки? Ти ще вчишся? Я вражена! З очей видно, що ти досить зрілий для свого віку. Гаразд, дай-но я зв'яжуся з духами...
+Hm? All the spirits said was 'Did you study?' Well, I guess I answered your question with yet another question!	Гм? Духи сказали лише: «А ти вчився?» Ну, мабуть, я відповіла на твоє питання ще одним питанням!
+You're asking me about your grades? That's weird. I mean, they only ask about your report card at school, right?	Ти питаєш мене про оцінки? Дивно. Тобто про табель питають лише в школі, правда?
+An education is really important, but don't be discouraged if your grades aren't as good as you'd like.	Освіта справді важлива, але не впадай у відчай, якщо оцінки не такі добрі, як хотілося б.
+Perhaps your style of learning isn't really supported by your school, or maybe you're not that interested in academics. Understandable.	Може, твій спосіб навчання школа не дуже підтримує, а може, тобі не надто цікава наука. Зрозуміло.
+The spirits tell me that you should experiment with different learning styles, so that you can make sure that you get the grades that you want.	Духи кажуть, що варто спробувати різні способи навчання, щоб отримувати бажані оцінки.
+The spirits are	Духи сьогодні
+awfully lazy today.	страшенно ліниві.
+^FF0000F MINUS^000000!	^FF0000ДВІЙКА З МІНУСОМ^000000!
+Hahahahahahaha~!	Ха-ха-ха-ха-ха-ха~!
+Oh, I'm sorry, I just love doing that. Okay, let me ask the spirits for real this time. Hmmmm...	Ой, вибач, просто обожнюю так робити. Гаразд, цього разу спитаю духів по-справжньому. Гм-м-м...
+Hmm. The spirits are being awfully rude today. They're saying, 'If you're so worried about your grades, why don't you ask your teacher?'	Гм. Духи сьогодні страшенно грубі. Кажуть: «Якщо так хвилюєшся за оцінки, чому б не спитати вчителя?»
+Now that I think about it, they do have a point. Why don't you ask your teacher, professor or whatever to see if you have any problems?	А як подумати, вони мають рацію. Чому б не спитати вчителя, професора чи кого там, чи є в тебе проблеми?
+I mean, they're being paid to help you. And well, my service is free. So... Yeah.	Тобто їм платять, щоб допомагати тобі. А моя послуга безкоштовна. Тож... ага.
+Oh cool!	О, клас!
+I sense that you will soon be receiving straight A's...	Я відчуваю, що скоро отримаєш самі п'ятірки...
+In Effort!	за старанність!
+Now, I couldn't tell you what your real grades are. You might be destined to get an A in every class or subject, but if I told you that...	Справжніх оцінок я тобі не скажу. Може, тобі судилося отримати п'ятірку з кожного предмета, але якби я тобі сказала...
+You'd probably get cocky, slack off on studying, fail your classes and cause a time paradox. I mean, I have to actually be in the future to actually see it, you know?	Ти б, мабуть, зазнався, закинув навчання, провалив предмети й спричинив часовий парадокс. Тобто мені ж треба справді бути в майбутньому, щоб його побачити, розумієш?
+Instead of worrying about time paradoxes, why don't you make your own destiny?	Замість перейматися часовими парадоксами, чому б не творити власну долю?
+Well, in any case, concentrating on your studies is tough, but it can be rewarding. I hope you do well in whatever you choose to do~	Так чи інакше, зосередитися на навчанні важко, але це винагороджується. Сподіваюся, тобі вдасться все, що обереш~
+The future? I thought it was implied that any fortune I tell you is about the future in the specific field that you choose.	Майбутнє? Я думала, само собою зрозуміло, що будь-яке пророцтво — про майбутнє в обраній тобою сфері.
+I guess you want to know about the future in general. Let me commune with the spirits, and we'll see what they have to say, okay?	Мабуть, ти хочеш знати про майбутнє загалом. Дай-но я поспілкуюся з духами, і подивимося, що вони скажуть, гаразд?
+In the future, Sex, Violence, and Rock and Roll are completely abolished. Mankind experiences an era of complete peace and utter boredom.	У майбутньому секс, насильство й рок-н-рол цілковито заборонять. Людство переживе добу повного миру й цілковитої нудьги.
+I don't know how far in the future that will occur, but it better not happen soon!	Не знаю, наскільки далекого майбутнього це стосується, але краще б не скоро!
+In the future, Earth is protected by a single giant robot: Plutonium Overdrive Ignition Negatron G a.k.a POING.	У майбутньому Землю захищатиме один велетенський робот: Plutonium Overdrive Ignition Negatron G, він же POING.
+POING fights off many Kylorian invasions for years, until it is finally defeated by Dr. Hubris' Mechanical Overlord: Nyxltron 47.	POING роками відбиватиме численні навали кілоріанців, доки його нарешті не переможе механічний володар доктора Губріса: Nyxltron 47.
+Luckily, Doctor Pyeus finishes the Gravitron Oblivion Drive for the Plutonium Overdrive Ignition Negatron G system just in time.	На щастя, доктор Піеус якраз вчасно добудує Gravitron Oblivion Drive для системи Plutonium Overdrive Ignition Negatron G.
+And so, POING rises again, reborn as the Automatic Hero: GOD-POING. Of course, Nyxltron 47 is destroyed.	І так POING повстане знову, відроджений як автоматичний герой: GOD-POING. Звісно, Nyxltron 47 буде знищено.
+That's probably the most important thing you'll ever learn about the future. Trust me, the rest of it's boring.	Мабуть, це найважливіше, що ти колись дізнаєшся про майбутнє. Повір, решта нудна.
+In the future, believe it or not, the internet will be replaced by a giant brain. I don't know how, but trust me, this brain's huge.	У майбутньому, хочеш вір, хочеш ні, інтернет замінить велетенський мозок. Не знаю як, але повір, цей мозок величезний.
+Thanks to the number of internet web journals, this brain becomes peaceful, and decides not to take over the world as it originally planned.	Завдяки кількості веб-щоденників цей мозок стане мирним і вирішить не захоплювати світ, як спершу планував.
+Yes...	Так...
+This weird brain thing definitely becomes a source for good, a loving benefactor to the human race, so long as people keep writing personal entries on the internet.	Цей дивний мозок безперечно стане джерелом добра, люблячим благодійником людства, поки люди писатимуть особисті записи в інтернеті.
+In the future, they genetically engineer all sorts of plants.	У майбутньому генетично створюватимуть усілякі рослини.
+So many kinds! It's crazy I tell you!	Стільки видів! Це божевілля, кажу тобі!
+Eventually, they create trees that grow celebrity impersonators. Today, it looks like a miracle of science, and a threat to Hollywood starlets.	Зрештою створять дерева, на яких ростуть двійники знаменитостей. Сьогодні це здається дивом науки й загрозою для голлівудських зірочок.
+However, the people who buy these trees are the same kind who who wear those really tacky shirts...	Однак ці дерева купуватимуть ті самі люди, що носять отакі геть несмачні футболки...
+You know, the kind with a lame sense of humor where it will have the word 'Cat-o-strophic' and there's this little kitten dressed like a mad scientist or something.	Ну, з убогим почуттям гумору, де написано «Кото-строфа», а на малюнку кошеня, вбране як божевільний учений чи щось таке.
+That's my prediction. Can you really argue with the wisdom of the spirit world?	Таке моє пророцтво. Хіба можна сперечатися з мудрістю світу духів?
+Fashion...?	Мода...?
+What does that have to do with matters of the supernatural? Well, um, let me contact the spirits. Ah! Here we go...	До чого тут надприродне? Ну, е-е, дай-но я зв'яжуся з духами. А! Ось...
+I'm seeing something...	Я щось бачу...
+It looks like, a...	Схоже на...
+A... Fish?	На... рибу?
+On someone's head?	На чиїйсь голові?
+It was the most horrible vision!	Це було найжахливіше видіння!
+It feels nice to wear expensive headgears! And it's nice to wear fancy clothing too! But remember...	Приємно носити дорогі головні убори! І вишуканий одяг теж! Але пам'ятай...
+No matter how much zeny you may put into your wardrobe, you'll look silly unless you match the things you wear.	Хоч скільки zeny вкладеш у гардероб, виглядатимеш безглуздо, якщо речі не пасуватимуть одна до одної.
+Now, here's a good example of a mismatched outfit. Imagine some Crusader wearing a Crown, Elven ears and an Iron Cain.	Ось гарний приклад невдалого вбрання. Уяви хрестоносця в короні, ельфійських вухах і з Iron Cain.
+Instead of looking cool, they look sort of like an Evil Keebler Prince. Spooky, huh?	Замість того щоб виглядати круто, він схожий на злого принца-ельфа з печива. Моторошно, правда?
+I predict...	Я передбачаю...
+That Cowboy Hats will be very popular among female	що ковбойські капелюхи стануть дуже популярними серед
+Super Novices	Super Novice-дівчат
+very soon!	дуже скоро!
+Come on, wouldn't you agree? Cowboy Hats look great on Super Novices!	Ну ж бо, хіба ні? Ковбойські капелюхи чудово виглядають на Super Novice!
+Sometimes, it's a cute idea to follow a theme. Like, if you wear both Angel Wing and Angel Wing Ears at the same time.	Інколи мило дотримуватися теми. Наприклад, носити водночас Angel Wing і Angel Wing Ears.
+Of course, that might be too expensive for most people, but you get the idea.	Звісно, для більшості це може бути надто дорого, але суть ти зрозумів.
+I now predict that the Sombrero will be come very popular when a mass group of Bards form a guild in which the members only wear Sombreros.	Тепер я передбачаю, що Sombrero стане дуже популярним, коли багато бардів створять гільдію, члени якої носять лише Sombrero.
+Or was it the Feathered Bonnet that's supposed to skyrocket in popularity? Both of those hats are just sooo stylish, especially on Bards...	Чи то мав злетіти в популярності Feathered Bonnet? Обидва ці капелюхи та-а-акі стильні, особливо на бардах...
+We psychic consultants aren't really trained for fashion matters, but I hope I was at least a little bit of help to you.	Нас, ясновидців, не надто вчать моди, але сподіваюся, я хоч трохи тобі допомогла.
+[Estheres]	[Естерес]
+Hello, I'm the resident expert of Monsterology here in Geffen. Is there anything in particular that you're curious about?	Привіт, я місцевий знавець монстрології тут, у Geffen. Тебе щось особливо цікавить?
+Monsters in the Area.	Монстри поблизу.
+Recent Monster News.	Останні новини про монстрів.
+Era of Monsters	Доба монстрів
+Jellopy Theory.	Теорія Jellopy.
+Well, as you may already know, since Wizards and Mages train in Geffen, monsters tend to stay away from the city. So tired adventurers are welcome to rest here.	Ну, як ти, мабуть, знаєш, оскільки в Geffen тренуються Wizard і маги, монстри тримаються подалі від міста. Тож утомлені шукачі пригод можуть тут відпочити.
+Still, if you want to seek out strong monsters, you can cross the bridge to the West and fight Kobolds.	Та все ж якщо шукаєш сильних монстрів, можеш перейти міст на захід і битися з Kobold.
+You look strong enough for that kind of challenge. But if you see anyone more reckless cross the Western bridge, you might want to give them a warning.	Ти, схоже, досить сильний для такого випробування. Але якщо побачиш когось безрозсуднішого на західному мосту, варто його попередити.
+Um, but if you're planning to go there, you better not go alone. I really recommend that you be well prepared if you're gonna fight those kinds of monsters.	Е-е, але якщо збираєшся туди, краще не йди сам. Дуже раджу добре підготуватися, якщо битимешся з такими монстрами.
+Recent news?	Останні новини?
+Well, the Juno Monster Musuem is now open to the public. They have a fascinating exhibit and various monsters are now on display!	Ну, Музей монстрів у Juno тепер відкритий для відвідувачів. Там захоплива виставка й показують різних монстрів!
+I mean, I've read about all sorts of monsters in the Prontera and Juno Libraries, and encountered a few in the wild, but now I get a chance to see some strong monsters in real life!	Тобто я читала про всяких монстрів у бібліотеках Prontera й Juno й кількох зустрічала в дикій природі, а тепер маю нагоду побачити сильних монстрів наживо!
+What's also exciting is the exploration achieved by you adventurers for the Rune-Midgarts Kingdom.	А ще захоплюють дослідження, які ви, шукачі пригод, здійснюєте для королівства Rune-Midgarts.
+When a new land is discovered, there are usually unique monsters that are indigenous to that area.	Коли відкривають нову землю, там зазвичай є унікальні монстри, що водяться лише в тій місцевості.
+So new monsters are basically being discovered all the time! The variety of creatures that roam this world is really quite fascinating.	Тож нових монстрів відкривають, по суті, постійно! Розмаїття істот, що блукають цим світом, справді захоплює.
+The truth is that monsters have existed since ancient times. The Era of Monsters was when the power of the monsters was at its peak.	Правда в тому, що монстри існують з давніх-давен. Доба монстрів — це час, коли їхня сила була на піку.
+They've plagued humans for a long time, but were completely annihilated in a great war between mankind and the monsters.	Вони довго мучили людей, але були повністю знищені у великій війні між людством і монстрами.
+However, as the balance of nature has changed, the monsters have inevitably returned. Not too many people know this, but most monsters were gentle creatures at one time. It's sad, really...	Однак коли рівновага природи змінилася, монстри неминуче повернулися. Мало хто знає, але колись більшість монстрів були лагідними створіннями. Справді сумно...
+Ah yes, Jellopy.	А, так, Jellopy.
+It seems that almost every monster around is composed of Jellopy. But is it just a crystallization made by some monsters, or is it... More?	Схоже, майже кожен монстр складається з Jellopy. Але чи це просто кристалізація, яку утворюють деякі монстри, чи... щось більше?
+From our research of ancient monsters and studies of recently discovered monsters, it seems that that traces of Jellopy cannot be found in stronger beasts.	З наших досліджень давніх монстрів і нещодавно відкритих схоже, що слідів Jellopy в сильніших звірах не знайти.
+Still, may of us believe that there might be some relation to Jellopy and monsters, although it may be hard to believe that there is any.	Та все ж багато хто з нас вірить, що між Jellopy й монстрами може бути зв'язок, хоч у це й важко повірити.
+It's possible that Jellopy may be linked to a monster's personality and strength. So, if you mixed Jellopy with something, you'd create a stronger monster.	Можливо, Jellopy пов'язаний із характером і силою монстра. Тож якби змішати Jellopy з чимось, вийшов би сильніший монстр.
+Of course, doing that kind of experimentation just seems dangerous. You might be able to unleash some really scary monsters into the world...	Звісно, такі досліди здаються небезпечними. Можна випустити у світ справді страшних монстрів...
+[Citizen]	[Містянин]
+There was a skillful weaponsmith	В Al De Baran жив вправний зброяр,
+in Al De Baran who had 4 sons.	у якого було 4 сини.
+Unfortunately he lost all of his sons	На жаль, він утратив усіх синів,
+while developing a powerful weapon.	розробляючи могутню зброю.
+The father survived alone from the tragedy.	Батько вцілів у цій трагедії сам.
+How sad it will be for the father...	Як же тяжко батькові...
+Because of the incident, the weaponsmith	Через той випадок зброяр
+retired from his work and hid himself somewhere.	покинув ремесло й десь сховався.
+After that, no one could ever see	Відтоді ніхто не бачив
+the powerful weapon that he and his sons were developing.	могутньої зброї, яку розробляли він і його сини.
+I don't think that 4 sons of him	Не думаю, що 4 його сини
+went to the heaven with the anxiety.	відійшли на небеса спокійно.
+[Waba]	[Ваба]
+Hello there! I have traveled far from the Kingdom of Gonryun, my hometown.	Привіт! Я подорожую здалеку, з Королівства Gonryun, мого рідного краю.
+I invite all to visit and celebrate the diversity of Gonryun! We welcome all sorts of visitors.	Запрошую всіх відвідати Gonryun і насолодитися його розмаїттям! Ми раді всім гостям.
+Gonryun? What is that?	Gonryun? Що це?
+Travel to Gonryun.	Вирушити до Gonryun.
+Nevermind.	Не треба.
+The Kingdom of Gonryun is a sight to behold! It floats high above the sky, beyond the pillar of light!	Королівство Gonryun — видовище! Воно ширяє високо в небі, за стовпом світла!
+You can certainly appreciate the sights of the floating mainland! If you go, be sure to try.	Ти неодмінно оціниш краєвиди ширяючого материка! Якщо підеш, обов'язково скуштуй.
+The steamed dumplings and peaches, they're a Gonryun specialty not to be missed!	Парові пиріжки й персики — фірмові страви Gonryun, їх не можна пропустити!
+The traveling expenses are ^0000ff10,000 zeny^000000.  The fee is a bit pricy but this is because of the dangerous nature of the trip.	Дорога коштує ^0000ff10,000 zeny^000000. Плата трохи висока, але це через небезпечність подорожі.
+The return trip is free, however. Are you prepared to go?	Однак повернення безкоштовне. Ти готовий вирушати?
+Let's Go!	Рушаймо!
+Actually... I changed my mind, sorry.	Власне... я передумав, вибачте.
+I am sorry if it seems like a lot, but the ^0000ff10,000 zeny^000000 we request is necessary in order to make the trip.	Вибач, якщо здається, що це багато, але ^0000ff10,000 zeny^000000, які ми просимо, потрібні для подорожі.
+Please see me again if you want to visit! I am pleased just to meet an honored guest from the Continent.	Приходь до мене знову, якщо захочеш відвідати! Я радий просто зустріти шановного гостя з континенту.
+We are ready to head back as soon as the conditions are favorable.	Ми готові повертатися, щойно буде сприятлива погода.
+ALBERTA.	ALBERTA.
+I'll stay a bit longer.	Я ще трохи побуду.
+Oh there's no rush! Enjoy yourself and take in all the sights!	О, не поспішай! Розважайся й подивися всі визначні місця!
+[Choseryu]	[Чосерю]
+The sacred pillar of light connects this island to Gonryun Kingdom. There's no time to idly chit chat now, be on your way.	Священний стовп світла з'єднує цей острів із Королівством Gonryun. Немає часу на пусті балачки, рушай.
+I hope you will have many fond memories of Gonryun before you leave.	Сподіваюся, перш ніж поїдеш, у тебе лишиться багато теплих спогадів про Gonryun.
+If you're ready to set sail I can send you back to the harbor.	Якщо готовий відплисти, я можу відправити тебе назад до гавані.
+Send me to the harbor.	Відправте мене до гавані.
+I'd like to stay a bit longer.	Я хочу ще трохи побути.
+Please come back to visit soon!	Будь ласка, приїжджай знову!
+Be sure to see all that Gonryun has to offer!	Обов'язково подивися все, що пропонує Gonryun!
+[Mayouban]	[Маюбан]
+Welcome! Your face is new around here. We've had many strangers from the outside coming into the village recently.	Ласкаво просимо! Твоє обличчя тут нове. Останнім часом до села приходить багато чужинців.
+We've been quite short-handed here at the hotel.	У готелі нам дуже бракує рук.
+It always seems to be 'get me this' or 'get me that' with the customers! Never a tip or a compliment. I suppose I should really welcome all the extra business.	Від клієнтів завжди лише «принеси те» чи «принеси се»! Ні чайових, ні компліменту. Мабуть, варто радіти додатковим клієнтам.
+I'd like something to drink.	Я б щось випив.
+I'll be on my way.	Я піду.
+Here you go.  There have been so many rowdy customers lately sometimes I'd just like to sit down and have a drink myself.	Ось, будь ласка. Останнім часом стільки буйних клієнтів, що інколи хочеться самій сісти й випити.
+May you have a safe journey! Come back any time.	Щасливої дороги! Приходь будь-коли.
+[Chen Wan Sok]	[Чен Ван Сок]
+The village Elder here is truly a sociable fellow. Just because he is friendly does not mean he is lax on the rules! He can get riled up sometimes.	Тутешній старійшина села справді товариська людина. Але те, що він привітний, не означає, що він поблажливий до правил! Інколи він буває запальним.
+When the Elder's blessing, you can get away with a lot of things in this town. Sometimes there are those that cause mischief, but they are always dealt with.	З благословення старійшини в цьому місті багато що минає безкарно. Інколи трапляються бешкетники, але з ними завжди розбираються.
+[Hanyon Kyou]	[Ганйон Кьоу]
+How could I have done something like this?	Як я міг таке зробити?
+I've dropped my lucky knife! Now it's probably gone forever.	Я загубив свій щасливий ніж! Тепер його, мабуть, не знайти.
+[Gaiysonchoru]	[Ґаїсончору]
+Well......... I'm worried.	Ну......... Я хвилююся.
+So very worried.	Дуже хвилююся.
+-something is hidden underneath the sand dunes-	-під дюнами щось заховано-
+-You have found an -	-Ви знайшли -
+-undefined knife.-	-невідомий ніж.-
+[Sungson Gam]	[Сонсон Ґам]
+Festival is always wonderful.	Свято — це завжди чудово.
+That's why I love this town.	Тому я й люблю це місто.
+This town make me feel that I am	У цьому місті почуваюся,
+in the middle of festival all the time. hehe.	ніби весь час на святі. Хе-хе.
+[Joonpo Lyang]	[Чунпо Лян]
+We are proud in name of independent nation	Ми пишаємося незалежністю нашого народу
+We've been fighting againt the evil envaders	Ми боролися зі злими загарбниками,
+who wanted to take this blessed land.	що хотіли захопити цю благословенну землю.
+And we did win the battles and kept our land until now.	І ми перемагали й зберегли свою землю донині.
+We believe in Victory of Triumphal song!	Ми віримо в переможну пісню тріумфу!
+That represents our sunrise!	Вона — наш світанок!
+[Wonsuk Chen]	[Вонсук Чен]
+A chieft of this town is	Голова цього міста —
+an open-hearted man.	щира людина.
+But I heard that there are some	Але я чув, що декому
+people who don't like his character. hmm..	не подобається його вдача. Гм..
+Well, I like my town. Chief's efforts	Що ж, я люблю своє місто. Зусилля голови
+make our town way better. I just hope	роблять наше місто значно кращим. Сподіваюся лише,
+I don't get to see some dummies	що більше не бачитиму
+around the town anymore.	дурнів у місті.
+[Moonjin Chung]	[Мунчин Чон]
+The men in our town, Gonryun are	Чоловіки нашого міста Gonryun —
+all brave and energetic.	усі сміливі й енергійні.
+But, they are unable to get married	Але останнім часом вони не можуть
+these days..	одружитися..
+It's all because there are	А все тому, що чоловіків
+way more men than women.	набагато більше, ніж жінок.
+I am not even sure whether	Я навіть не певна, чи
+my son could get married	мій син зможе одружитися
+or not. hmm..	чи ні. Гм..
+[Gatekeeper]	[Вартовий брами]
+Welcome. This is a resident	Ласкаво просимо. Це резиденція
+of SaYumMoon, a chief	СаЮмМуна, голови
+of this town.	цього міста.
+It won't likely to happen	Навряд чи таке станеться,
+but, if we see anything suspicious,	але якщо побачимо щось підозріле,
+we'll arrest you right away.	одразу тебе заарештуємо.
+But do not worry that much.	Але не хвилюйся надто.
+Nothing will happen I believe.	Гадаю, нічого не станеться.
+Enjoy your visit.	Приємного відвідування.
+[SungChul Ki]	[Сончхоль Кі]
+puuuuu....This sure is	Пу-у-ух.... Ось це вже
+something to worry about.	справжній привід хвилюватися.
+SungChul Ki is my name.	Мене звуть Сончхоль Кі.
+I am a great tea maker.	Я чудовий майстер чаю.
+I give all my efforts	Я докладаю всіх зусиль,
+in making tasty tea	щоб готувати смачний чай
+night and day.	вдень і вночі.
+hu...but I haven't make any	Ху... але останнім часом не вдалося
+great tea lately.	зробити жодного чудового чаю.
+I need some special	Потрібні якісь особливі
+ingredients...	інгредієнти...
+There's a rumor says with snake,	Кажуть, зі змією
+it's possible to make great tea.	можна зробити чудовий чай.
+But where can I find and how can	Але де її знайти й як
+I catch one? that's not possible.	упіймати? Це неможливо.
+hmm...	Гм...
+[Kuha Woo]	[Куха У]
+Like I expected, with my age,	Як я й думав, у моєму віці
+they don't sell alcohol to me.	мені не продають алкоголь.
+Adults seems enjoying drinks.	Дорослим, схоже, подобаються напої.
+I wonder how it taste.	Цікаво, який він на смак.
+However, they're making	Зате вони готують
+some tasty tea that even kid	смачний чай, який навіть такий малий,
+like me can enjoy.	як я, може пити.
+It's such a heart beating	Аж серце калатає,
+just even thinking about this new tea.	щойно подумаю про цей новий чай.
+[Wonchi Ha]	[Вончі Га]
+Come to Gonryun where passion	Приїжджайте до Gonryun, де вирує пристрасть
+and energy overflows. You can feel liveliness	й енергія. Життя тут відчуваєш
+just by walking around!	просто прогулюючись!
+I am responsible to help you	Я відповідаю за допомогу
+with any questions you may have.	з будь-якими вашими питаннями,
+so please feel free to ask any	тож, будь ласка, питайте про
+resident of Chief	резиденцію голови
+Tool Dealer	Крамниця знарядь
+Weapon Dealer	Зброяр
+Armor Dealer	Бронник
+wine shop	винна крамниця
+In your minimap	На мінікарті
+Head to ^FF3355+^000000	йдіть до ^FF3355+^000000
+You'll get to a resident of chief.	Там резиденція голови.
+Enjoy your trip in	Приємної подорожі
+lovely Gonryun!	чудовим Gonryun!
+Head to ^CE6300+^000000	Йдіть до ^CE6300+^000000
+You'll get to a Tool Dealer.	Там крамниця знарядь.
+Head to ^55FF33+^000000	Йдіть до ^55FF33+^000000
+You'll get to a Weapon Dealer.	Там зброяр.
+Head to ^3355FF+^000000	Йдіть до ^3355FF+^000000
+You'll get to an Armor Dealer.	Там бронник.
+Head to ^FFFFFF+^000000	Йдіть до ^FFFFFF+^000000
+You'll get to a wine shop.	Там винна крамниця.
+[Waguo]	[Ваґуо]
+You know what?	Знаєш що?
+This place used to be a shrine.	Колись тут було святилище.
+From the certain period time,	З певного часу
+the Taoist hermits who failed to	сюди почали сходитися даоські відлюдники,
+get to the kingdom in the sky began	яким не вдалося потрапити до небесного королівства,
+to gather, it became a den of monsters.	і воно стало кублом монстрів.
+It was pretty noisy last night huh?	Учора вночі було досить галасливо, га?
+Because of that theif, it was a mess.	Через того злодія все пішло шкереберть.
+Noisier than the festivals.	Галасливіше, ніж на святах.
+I couldn't sleep at all...	Я зовсім не спав...
+Ahh~~~~!	А-а-ах~~~~!
+I was night working last night	Учора я працював уночі
+and all of a sudden, I saw	й раптом побачив,
+something running straight	як щось біжить просто
+into a shrine.	до святилища.
+It was moving so fast that	Воно рухалося так швидко, що
+I couldn't even decide to chase it	я навіть не встиг вирішити, чи гнатися
+at all.  It was a ponderous creature	за ним. Це була незграбна істота,
+looked like human.  I wonder	схожа на людину. Цікаво,
+what it was...	що це було...
+You know what??	Знаєш що??
+Town is getting ready for the	Місто готується до
+Festival, But it's taking long time.	свята, але це триває довго.
+It never happended in the past.	Такого раніше ніколи не було.
+[Leeheemin]	[Лі Хі Мін]
+Welcome~	Ласкаво просимо~
+Did you enjoy sightseeing	Тобі сподобалися краєвиди
+on the way?	дорогою?
+Small buildings you saw are a structures	Маленькі будівлі, які ти бачив, — це споруди,
+we made with hard working efforts.	які ми зробили тяжкою працею.
+They are a miniatures of	Це мініатюри
+Rune-Midgarts Kingdom.	королівства Rune-Midgarts.
+You can have a view of	Можна одним поглядом
+cities at a glance.	охопити міста.
+It was not easy to work on it.	Працювати над ними було нелегко.
+Don't you think they're masterpiece?	Хіба не шедеври?
+If you look around carefully,	Якщо уважно роззирнешся,
+You'll find a lots of beautiful	знайдеш багато гарних
+sights all over the town.	місць по всьому місту.
+[Young Man]	[Юнак]
+Huh. So that giant	Ого. То той велетенський
+air pouch can make	мішок із повітрям може
+people float in midair?	підняти людей у повітря?
+Would filling my tummy	А якщо надути живіт
+with air work the same way?	повітрям, спрацює так само?
+[Emily]	[Емілі]
+I feel so blessed to	Я така щаслива, що
+live in this quant, little	живу в цьому чарівному
+town. It's so beautiful, and	містечку. Тут так гарно,
+everyone here is so nice~	і всі такі привітні~
+For some reason, my older	Чомусь моя старша
+sister wants to move out of	сестра хоче якнайшвидше
+Hugel as soon as she can. She	поїхати з Hugel. Вона
+Says that she's getting creeped	каже, що її лякають
+out by the people that live here.	люди, які тут живуть.
+Don't you think that sounds weird?	Хіба це не дивно звучить?
+[Mudie]	[Муді]
+The Monster Races	Перегони монстрів —
+are probably the biggest	мабуть, найбільша
+attraction here in Hugel.	розвага тут, у Hugel.
+We don't have much else	Боюся, більше в нас
+going on here, I'm afraid.	особливо нічого немає.
+If you want to go visit	Якщо хочеш відвідати
+the Monster Race Arena,	арену перегонів монстрів,
+just head towards the	просто йди в напрямку
+7 'o clock direction on	7 годин на
+your Mini-Map, and look for	мінікарті й шукай
+the hill surrounded by a fence.	пагорб, обнесений парканом.
+You should find the arena	Десь там і знайдеш
+somewhere around that area.	арену.
+Anyway, if you want to wager	Хай там як, якщо хочеш зробити ставку
+or just watch the races, just	чи просто подивитися перегони,
+ask one of the Eckar brothers.	звернися до когось із братів Еккар.
+I hope you enjoy our little town~	Сподіваюся, тобі сподобається наше містечко~
+[Kayplas]	[Кейплас]
+Ooh, I really want to	О-о, як я хочу
+have that red bottle.	ту червону пляшечку.
+I should ask my mom	Треба попросити маму
+to buy me one. It doesn't	купити мені таку. Вона ж
+look too expensive, does it?	не надто дорога на вигляд, правда?
+[Lisa]	[Ліза]
+Hugel is a pretty	Hugel — досить
+small, homely village.	маленьке затишне село.
+Everyone knows everyone,	Усі знають усіх,
+everybody knows what	усі знають, що
+everybody else is doing.	роблять інші.
+It's so suffocating!	Аж душно!
+There's no privacy in	У маленьких містах немає
+small towns. Someday,	особистого простору. Колись
+I wanna go out and	я хочу поїхати й
+live in the big city~	жити у великому місті~
+[Old Nikki]	[Стара Ніккі]
+You must not be from	Ти, мабуть,
+around here. Ah, you're	нетутешній. А, ти
+an adventurer, right? Do	шукач пригод, так?
+you know how I could tell?	Знаєш, як я здогадалася?
+It's because everyone	Бо всі, хто
+who's lived here starts	тут живе, з часом стають
+to look alike after a while.	схожими одне на одного.
+And you certainly don't look	А ти явно не такий
+as old as us. Well, have	старий, як ми. Що ж,
+a nice day, adventurer~	гарного дня, шукачу пригод~
+[Marius]	[Маріус]
+Yes, I'm an old man, but	Так, я старий, але
+I can lick a whippersnapper	поб'ю такого шмаркача,
+like you any day of the week!	як ти, будь-якого дня тижня!
+You know, Hugel's got a longer	Знаєш, у Hugel тривалість життя
+life expectancy than all the other towns. You wanna know why?	більша, ніж у всіх інших містах. Хочеш знати чому?
+It's because the old	Бо старі
+coots in this town refuse	дідугани цього міста відмовляються
+to just lay down and die!	просто лягти й померти!
+Now, c'mon! Lemme show	Ну ж бо! Дай-но покажу,
+you how strong I am! Let's	який я сильний! Поборімося
+wrestle or something, kid~	чи щось таке, малий~
+[Chris]	[Кріс]
+You know, the people don't	Знаєш, люди тут не
+fight harmful monsters, they	б'ються зі шкідливими монстрами, вони
+just protect themselves by	просто захищаються,
+equipping armor. That's	вдягаючи броню. Такі
+just the way they are.	вже вони є.
+If you want to buy	Якщо хочеш купити
+some nicer armors,	кращу броню,
+then I suggest buying	раджу купувати
+some in a bigger city.	у більшому місті.
+[Rachel]	[Рейчел]
+You know what I love?	Знаєш, що я люблю?
+Sitting in front of a warm	Сидіти перед теплою
+stove on a cold night. I just	піччю холодної ночі. Мені
+feel so fuzzy and comfortable,	так тепло й затишно,
+and it's so relaxing!	і це так розслабляє!
+[Shopkeeper]	[Крамар]
+Welcome to the party supplies	Ласкаво просимо до крамниці
+shop!	святкових товарів!
+Why don't you enjoy some	Чому б не насолодитися
+spectacular fireworks with your	чудовими феєрверками з
+friends?	друзями?
+We can provide you with 5 of them	Можемо запропонувати 5 штук
+at 500 zeny.	за 500 zeny.
+Buy	Купити
+Here you go!	Ось, будь ласка!
+Have fun with them!	Розважайтеся!
+I am sorry, but you don't have	Вибачте, але вам
+enough money~	бракує грошей~
+Thank you, please come again.	Дякуємо, приходьте ще.
+Shrine Expedition Office.	Офіс експедиції до святилища.
+I'm Luda, a part-time	Я Люда, помічниця
+assistant. My job is to	на півставки. Моя робота —
+keep this office neat and	тримати офіс у чистоті й
+clean, but look at this place!	порядку, але поглянь на це!
+Still, I think I can	Та все ж, гадаю, я
+handle this difficult task~	впораюся з цим важким завданням~
+This room is the office for	Ця кімната — офіс
+the Schwaltzvalt Republic team,	команди Республіки Schwaltzvalt,
+and the other is for the Rune-	а інша — команди королівства
+Midgarts Kingdom team.	Rune-Midgarts.
+I have to clean both rooms,	Мені треба прибирати обидві кімнати,
+so they keep me pretty busy.	тож роботи вистачає.
+Why don't you volunteer for	Чому б тобі не зголоситися до
+their expedition? I know they	їхньої експедиції? Знаю, вони
+can't really pay you, but it's	не можуть тобі заплатити, але це
+a great chance to explore~	чудова нагода для досліджень~
+^3355FFThis part-timer is	^3355FFЦей працівник на півставки
+completely engrossed	повністю поринув
+in his task of organizing	у впорядкування
+files and books.^000000	папок і книжок.^000000
+[Sailor]	[Моряк]
+Hey everybody!	Гей, усі!
+Attention, attention!	Увага, увага!
+Come and ride the wind	Приходьте й мчіть із вітром
+on a fascinating Ship!	на чудовому кораблі!
+Hurry, hurry!	Швидше, швидше!
+Byalan Island -> 150 Zeny.	Острів Byalan -> 150 Zeny.
+Alberta Marina  -> 500 Zeny.	Пристань Alberta  -> 500 Zeny.
+150 Zeny!	150 Zeny!
+Only 150 Zeny to ride!	Проїзд лише 150 Zeny!
+500 Zeny!	500 Zeny!
+Only 500 Zeny to ride!	Проїзд лише 500 Zeny!
+[Bonne]	[Бонне]
+Greetings!	Вітаю!
+Izlude welcomes you.	Izlude вітає вас.
+Izlude is the satellite city of Prontera, capital of the Rune-Midgarts kingdom.	Izlude — місто-супутник Prontera, столиці королівства Rune-Midgarts.
+Izlude is key to our kingdom because of the Swordsman Association located here, as well as the fact that Izlude is in charge of protecting the Rune-Midgard coastline.	Izlude важливий для нашого королівства, бо тут розташована Асоціація мечників, а ще Izlude відповідає за захист узбережжя Rune-Midgard.
+I know, this bridge might look weak and fragile, but it is actually state of the art, built with the most sophisticated technology.	Знаю, цей міст може здаватися слабким і крихким, але насправді він найсучасніший, збудований за найдосконалішими технологіями.
+No matter how strong storms may be, or how many people may stand on it, this bridge will NEEEEVER collapse.	Хоч би які сильні шторми були й хоч би скільки людей на ньому стояло, цей міст НІ-І-ІКОЛИ не завалиться.
+your visit	вашого перебування
+here in Izlude.	тут, в Izlude.
+[Charfri]	[Чарфрі]
+Some people may think Izlude is just a satellite city of Prontera, and not really that important...	Дехто може думати, що Izlude — лише місто-супутник Prontera, і не таке вже важливе...
+But Izlude is a beautiful town right next to the ocean, as well as beautiful Bylan Island.	Але Izlude — гарне місто біля самого океану, а ще поруч чудовий острів Byalan.
+You'll have to board on a ship at the port to get to Byalan Island. There are dangerous dungeons on that island, so don't go snooping around just anywhere.	Щоб дістатися острова Byalan, доведеться сісти на корабель у порту. На тому острові небезпечні підземелля, тож не никай де завгодно.
+Though it is very beautiful, Byalan Island has a mysterious dungeon that extends deep under the sea.	Хоч острів Byalan і дуже гарний, на ньому є таємниче підземелля, що тягнеться глибоко під море.
+People who've actually been there have said that if you go deep enough, the dungeon actually descends underwater.	Ті, хто там справді бував, кажуть, що якщо зайти досить глибоко, підземелля спускається під воду.
+Surprisingly, once you're underwater, you can breathe just like a fish. Maybe some kind of supernatural force is in effect.	Дивно, але під водою можна дихати, як риба. Може, діє якась надприродна сила.
+The people who've seen the underwater view say it is so fantastic that they've kept dreaming of it ever since.	Ті, хто бачив підводні краєвиди, кажуть, що вони такі фантастичні, що відтоді вони про них мріють.
+But unfortunately, the monsters are too strong for ordinary people to merely go sight seeing there. Still, just once, I'd like to go down there...	Але, на жаль, монстри там надто сильні, щоб звичайні люди могли просто подивитися. Та все ж хоч раз я б хотів туди спуститися...
+[Cuskoal]	[Кускоаль]
+The Arena here is THE place for capable young people from all over the Rune-Midgarts Kingdom to challenge themselves and test their skills.	Тутешня арена — ТЕ САМЕ місце, де здібна молодь з усього королівства Rune-Midgarts випробовує себе й свої вміння.
+You can battle with monsters of differing levels. So, the number of stages you survive will be a testiment to your battle prowess.	Можна битися з монстрами різних рівнів. Тож кількість етапів, які ти пройдеш, засвідчить твою бойову майстерність.
+So, whaddya say?	То що скажеш?
+The pubs in Prontera are always full of people from local areas and from out-of-town. It can get pretty busy.	Шинки Prontera завжди повні місцевих і приїжджих. Буває досить людно.
+It's a pretty good place to stop by for general information and to listen to rumors.	Це непогане місце, щоб зайти по загальну інформацію й послухати чутки.
+So if you listen carefully, you just might get lucky and learn some very useful information for yourself.	Тож якщо уважно слухатимеш, може, пощастить дізнатися щось дуже корисне.
+[Dega]	[Деґа]
+Mt. Mjornir, located north of Prontera, is a tough	Mt. Mjornir на північ від Prontera — важке
+and steep climb.	й круте сходження.
+Aside from the dangers of the mountain itself, insanely vicious insects live there too. I mean, they'll just attack you for no reason.	Крім небезпек самої гори, там живуть ще й шалено люті комахи. Тобто вони просто нападають без причини.
+If you ever want to visit somewhere past Mt. Mjolnir, then you prepare yourself for the challenge.  Or you could walk around it.	Якщо колись захочеш потрапити кудись за Mt. Mjolnir, готуйся до випробування. Або можеш обійти її.
+Some monsters in the world have the unique ability to sense mystical energy, and can detect Magic spells before they are cast.	Деякі монстри у світі мають унікальну здатність відчувати містичну енергію й можуть помітити закляття ще до того, як його прочитають.
+Golem of the desert is one of them. Don't underestimate it due to its sluggishness...	Golem пустелі — один із них. Не недооцінюй його через повільність...
+If you try to cast magic near it, it will notice and saunter over to smash you. So you better watch out for Golem.	Якщо спробуєш чаклувати поруч, він помітить і повільно підійде, щоб тебе розчавити. Тож стережися Golem.
+There's a very delightful place where you can find every	Є дуже чудове місце, де можна знайти
+type of Poring.	всі види Poring.
+It's somewhere near the bridge connecting the forest and the desert, on the way to the city of Payon which is Southeast from here.	Десь біля мосту, що з'єднує ліс і пустелю, дорогою до міста Payon, на південний схід звідси.
+There are not only pink Porings but also Drops, which can be found at the desert, and the green Poporing.	Там не лише рожеві Poring, а й Drops, що водяться в пустелі, і зелені Poporing.
+But be careful, before you realize it, you may come face to face with Ghostring, a deadly Poring that floats around in the air like a ghost.	Але обережно: не встигнеш оком змигнути, як опинишся віч-на-віч із Ghostring — смертельним Poring, що ширяє в повітрі, як привид.
+Well, of course, they are all very cute, but Ghostring is an EXCEPTION. It is very very dangerous.	Звісно, усі вони дуже милі, але Ghostring — ВИНЯТОК. Він дуже-дуже небезпечний.
+If you are lucky enough, you might even bump into Angelring, the Poring with Angel wings.	Якщо дуже пощастить, можеш навіть натрапити на Angelring — Poring з ангельськими крилами.
+Ghostring?	Ghostring?
+Angelring?	Angelring?
+Ghostring is a grayish Poring that floats around in the air like a ghost. Just like other ghosts, physical attacks can't do any damage to it.	Ghostring — сіруватий Poring, що ширяє в повітрі, як привид. Як і іншим привидам, фізичні атаки йому не шкодять.
+Those whose main attack methods are physical like Swordman and Archer might have to run for their lives when facing Ghostrings.	Тим, чия головна атака фізична, як-от мечникам і лучникам, перед Ghostring доведеться тікати, рятуючи життя.
+But don't leave just yet~! There is great news for people with those jobs. Making a weapon of some elemental property is the key.	Але не йди поки~! Для людей цих професій є чудова новина. Ключ — зброя з певною стихією.
+This way, even a Swordman or an Archer can inflict damage, the way Magic does, on Ghostrings.	Так навіть мечник чи лучник може завдати Ghostring шкоди, як магія.
+Angelrings are immune to Magic attacks. If people who can only attack with Magic face an Angelring, then it's time for	Angelring невразливі до магічних атак. Якщо ті, хто вміє атакувати лише магією, зустрінуть Angelring,
+them to run.	час тікати.
+If you've got an extra knife or sword, you could give it a shot. But it will be very difficult alone, don't you think?	Якщо маєш зайвий ніж чи меч, можеш спробувати. Але самому буде дуже важко, хіба ні?
+Good Luck~	Удачі~
+[Kylick]	[Кайлік]
+Don't you think Binoculars	Хіба бінокль не
+are really COOL?! You can	КРУТА штука?! Можна
+see all sorts of places...!	побачити всілякі місця...!
+Here in Izlude, we are responsible for maintaining peace not only on land but also at sea. That's why this city has a huge telescope.	Тут, в Izlude, ми відповідаємо за мир не лише на суші, а й на морі. Тому в місті є величезний телескоп.
+This telecope constantly watches over the sea, so that we can prevent any serious trouble from happening. You know...	Цей телескоп постійно стежить за морем, щоб ми могли запобігти серйозним неприємностям. Знаєш...
+An ounce of	Краще
+prevention is worth	запобігти,
+a pound of cure	ніж лікувати,
+after all, right?	правда ж?
+I was thinking, even though the people of Izlude live so close to the ocean...	Я думав: хоч люди Izlude й живуть так близько до океану...
+There are other cultures that have completely developed by living off of the sea. Of course, I'm talking about Amatsu.	є інші культури, що повністю розвинулися завдяки морю. Звісно, я про Amatsu.
+I hear the cuisine there is really good! Although the idea of eating raw fish is new to me, I would love to go there, and try it just once!	Кажуть, кухня там дуже смачна! Хоч їсти сиру рибу для мене й незвично, я б дуже хотів поїхати туди й хоч раз скуштувати!
+[Red]	[Ред]
+The only skill that's needed for a Swordman is ^FF2400Bash^000000! Bash, Bash and ONLY ^FF2400Bash^000000! No need to waste time and effort for smaller skills! Everything else is for cowards and wusses!	Мечникові потрібна лише одна навичка — ^FF2400Bash^000000! Bash, Bash і ЛИШЕ ^FF2400Bash^000000! Нема чого марнувати час і сили на дрібні навички! Решта — для боягузів і слабаків!
+[Cebalis]	[Себаліс]
+What are you talking about!? The ideal Swordman resolutely stands alone, surrounded by countless enemies and smashing them all with one awesome attack.	Що ти мелеш!? Ідеальний мечник рішуче стоїть сам, оточений незліченними ворогами, і трощить їх усіх однією приголомшливою атакою.
+^EE0000MAGNUM BREAK!^000000	^EE0000MAGNUM BREAK!^000000
+That's right, Magnum Break	Саме так, Magnum Break —
+is the skill that does	ось навичка, що робить
+the job right~!!	справу як слід~!!
+Well... Sometimes the explosive damage might accidentally hit some wandering monsters, and those guys end up coming after you, but that's a risk a Swordman should be willing to take!!	Ну... Інколи вибух випадково зачіпає мандрівних монстрів, і ті кидаються за тобою, але мечник має бути готовий ризикувати!!
+That's exactly why you're dumb, you idiot! And what's this about the 'the ideal Swordman?' I still remember the last time you used Magnum Break...	Саме тому ти й дурень, ідіоте! І що це за «ідеальний мечник»? Я досі пам'ятаю, як ти востаннє використав Magnum Break...
+You ended up running away from all those monsters you hit with that stupid skill! Weakling! All those Porings around you got hit and they all tried to kill you. 	Тобі довелося тікати від усіх монстрів, яких ти зачепив тією дурною навичкою! Слабак! Усі Poring довкола отримали удар і хотіли тебе вбити. 
+Hmpf. As I recall, you were running away too, apparently too busy to use your precious Bash. In any case, Magnum Break is THE skill for a Swordman~!!	Пф. Наскільки пам'ятаю, ти теж тікав, мабуть, надто зайнятий, щоб використати свій дорогоцінний Bash. Хай там як, Magnum Break — ТА САМА навичка для мечника~!!
+Something simplistic like Bash	Щось примітивне, як Bash, —
+is just one of the little steps towards Magnum Break.	лише один із маленьких кроків до Magnum Break.
+Oh man~	Ох~
+Hey, I know you just	Гей, я знаю, ти
+heard everything.	все чув.
+So what do you think?	То що скажеш?
+Which one do you think is better? The critical damage skill, ^FF2400Bash^000000, or the Splash damage skill, ^EE0000Magnum Break^000000?	Що, на твою думку, краще? Навичка критичної шкоди ^FF2400Bash^000000 чи навичка шкоди по площі ^EE0000Magnum Break^000000?
+Bash	Bash
+Magnum Break	Magnum Break
+Hahahaha!!! I knew you'd see things my way!! You ARE a great guy!! Undoubtedly, only ^FF2400Bash^000000 suits a Swordman. Please tell that to this BONEHEAD over here~ Hahaha!	Ха-ха-ха-ха!!! Я знав, що ти погодишся зі мною!! Ти ЧУДОВИЙ хлопець!! Безперечно, мечникові пасує лише ^FF2400Bash^000000. Скажи це, будь ласка, цьому ТУПАКОВІ~ Ха-ха-ха!
+Hmm, let me give you a bit of advice. After you achieve level 5 'Bash', the amount of SP consumed by the skill increases greatly, so watch out for your SP.	Гм, дам тобі пораду. Після 5 рівня Bash витрата SP навички сильно зростає, тож стеж за SP.
+Hahahaha!! See!? Someone who pursues a different job agrees with me~! You really are a great guy! Hahaha!! Undoubtedly, only ^FF2400Bash^000000 suits a Swordman. Please tell that to this NIMROD over here~ Hahaha!	Ха-ха-ха-ха!! Бачиш!? Навіть людина іншої професії погоджується зі мною~! Ти справді чудовий хлопець! Ха-ха-ха!! Безперечно, мечникові пасує лише ^FF2400Bash^000000. Скажи це, будь ласка, цьому БОВДУРОВІ~ Ха-ха-ха!
+Alright!! ^EE0000Magnum Break^000000 is the BEST!! Now you're talking~!! You know the stuff~ HaHaHa!	Чудово!! ^EE0000Magnum Break^000000 — НАЙКРАЩА!! Ось це розмова~!! Ти знаєшся на справі~ Ха-ха-ха!
+You wanna know some useful information? Okay, okay lemme tell ya! Magnum Break has Fire Property.	Хочеш корисну інформацію? Гаразд, гаразд, розповім! Magnum Break має стихію Вогню.
+So it won't be too effective against monsters with the Water property, but this is THE skill to use against Undead and Earth property monsters!	Тож проти монстрів стихії Води вона не надто ефективна, але це ТА САМА навичка проти монстрів стихій Нежиті й Землі!
+And most importantly, look around before you use it. Otherwise you'll be in BIG trouble~ 	А найважливіше — роззирнися, перш ніж використовувати. Інакше матимеш ВЕЛИКІ проблеми~ 
+Right?! ^EE0000Magnum Break^000000 is THE BEST!!! You know what you're talking about, eh? I don't know why this jerkface is being sooooo stubborn.	Правда ж?! ^EE0000Magnum Break^000000 — НАЙКРАЩА!!! Ти знаєш, про що кажеш, га? Не розумію, чого цей бевзь та-а-ак упирається.
+The only skill that's needed for a Swordman is ^FF2400Bash^000000! Bash, Bash and ONLY ^FF2400Bash^000000! No need to waste time and effort on smaller skills~~ Everything else is for cowards and wusses!	Мечникові потрібна лише одна навичка — ^FF2400Bash^000000! Bash, Bash і ЛИШЕ ^FF2400Bash^000000! Нема чого марнувати час і сили на дрібні навички~~ Решта — для боягузів і слабаків!
+What are you talking about!? The ideal Swordman resolutely stands alone, surrounded by countless foes, smashing them all with one awesome attack...	Що ти мелеш!? Ідеальний мечник рішуче стоїть сам, оточений незліченними ворогами, і трощить їх усіх однією приголомшливою атакою...
+is the perfect	— ідеальна
+Swordman skill.	навичка мечника.
+Sometimes the explosion accidentally hits some monsters that are just wandering around.	Інколи вибух випадково зачіпає монстрів, що просто блукають довкола.
+Then they all end up coming after you, but that's a risk a true Swordman should be willing to take.	Тоді вони всі кидаються за тобою, але справжній мечник має бути готовий ризикувати.
+That's exactly why you're dumb, you idiot! And what was that about the 'ideal Swordman?' You remember the last time you used Magnum Break?!	Саме тому ти й дурень, ідіоте! І що там про «ідеального мечника»? Пам'ятаєш, як ти востаннє використав Magnum Break?!
+You had to run away from all those Porings hit by that stupid skill! You weakling! All those Porings that you hit tried to kill you! 	Тобі довелося тікати від усіх Poring, яких ти зачепив тією дурною навичкою! Слабак! Усі Poring, яких ти вдарив, хотіли тебе вбити! 
+Oh shut up. And those were Poporings. As I recall, you were running away too, apparently too busy to use your precious Bash.	Та замовкни. І то були Poporing. Наскільки пам'ятаю, ти теж тікав, мабуть, надто зайнятий, щоб використати свій дорогоцінний Bash.
+In any case, Magnum Break is THE skill for a Swordman~!! Something simplistic like Bash is just one of those little steps towards Magnum Break.	Хай там як, Magnum Break — ТА САМА навичка для мечника~!! Щось примітивне, як Bash, — лише один із маленьких кроків до Magnum Break.
+Hey, I know you	Гей, я знаю, ти
+Hahahaha!!! I knew you'd see things my way!! You ARE a great guy!! Without a doubt, only ^FF2400Bash^000000 suits a Swordman. Please tell that to FUNBOY over here!! Hahaha.	Ха-ха-ха-ха!!! Я знав, що ти погодишся зі мною!! Ти ЧУДОВИЙ хлопець!! Без сумніву, мечникові пасує лише ^FF2400Bash^000000. Скажи це, будь ласка, оцьому ВЕСЕЛУНОВІ!! Ха-ха-ха.
+Hmm, let me give you a bit of advice. After you achieve level 5 Bash, the amount of SP consumed by the skill increases greatly, so watch out for your SP.	Гм, дам тобі пораду. Після 5 рівня Bash витрата SP навички сильно зростає, тож стеж за SP.
+Hahahaha!!	Ха-ха-ха-ха!!
+See!? Someone who pursues a different job agrees with me~! You really are a great guy! Hahaha!!	Бачиш!? Навіть людина іншої професії погоджується зі мною~! Ти справді чудовий хлопець! Ха-ха-ха!!
+Without a doubt, only ^FF2400Bash^000000 suits a Swordman. Please tell that to this MORON over here!! Hahaha~	Без сумніву, мечникові пасує лише ^FF2400Bash^000000. Скажи це, будь ласка, оцьому ДУРНЕВІ!! Ха-ха-ха~
+ Alright!! ^EE0000Magnum Break^000000 is the BEST!! Now you're talking~!! You know your stuff, kid. HaHaHa~!	 Чудово!! ^EE0000Magnum Break^000000 — НАЙКРАЩА!! Ось це розмова~!! Ти знаєшся на справі, малий. Ха-ха-ха~!
+You wanna know some useful information? Okay, okay lemme tell ya! The explosion from 'Magnum Break' has the Fire Property.	Хочеш корисну інформацію? Гаразд, гаразд, розповім! Вибух «Magnum Break» має стихію Вогню.
+So it won't be very effective against Water property monsters, but this is THE skill to use against Undead and Earth property monsters.!	Тож проти монстрів стихії Води вона не дуже ефективна, але це ТА САМА навичка проти монстрів стихій Нежиті й Землі.!
+I'm right, aren't I?! ^EE0000Magnum Break^000000 is THE BEST!!! You know what you're talking about, eh? I don't know why this LARDFACE is sooooo stubborn.	Я ж правий?! ^EE0000Magnum Break^000000 — НАЙКРАЩА!!! Ти знаєш, про що кажеш, га? Не розумію, чого цей ЖИРТРЕСТ та-а-ак упирається.
+HeHeHeHe..HaHaHaHa 	Хе-хе-хе-хе..Ха-ха-ха-ха 
+Huh? Why am I so happy?	Га? Чого я такий радий?
+You wanna know?	Хочеш знати?
+Sure, why?	Звісно, а що?
+Not really, I don't care.	Не дуже, мені байдуже.
+Ah~~ There's not much for us to do these days. You see, Merchants buy items dropped by monsters.  But you knew that, right? 	А-ах~~ Останнім часом у нас мало роботи. Розумієш, торговці скуповують предмети, що дропають монстри. Але ти ж це знаєш, правда?
+Of course	Звісно
+Eh? Really?	Га? Справді?
+HaHa~ In fact, that was actually part of our job. But there were more and more hunters who came to us in order to get paid and it became too much to handle.	Ха-ха~ Власне, колись це було частиною нашої роботи. Але мисливців, що приходили по плату, ставало дедалі більше, і ми вже не справлялися.
+We had to work overtime every day. Ah, it was a nightmare...! Anyway, the government eventually made a wise decision in creating the Registration System.	Щодня доводилося працювати понаднормово. Ах, це був жах...! Хай там як, зрештою уряд мудро запровадив систему реєстрації.
+The Office of Prize Compensation only pays those who have the Registration. Of course, you'd have to be a merchant and stay in the same place all day long.	Управління виплат платить лише тим, хто має реєстрацію. Звісно, треба бути торговцем і весь день стояти на одному місці.
+The Office gives away the registration to any merchant who fulfills those requirements. So nowadays, the hunters sell their goods to the registered merchants.	Управління видає реєстрацію будь-якому торговцю, що відповідає цим вимогам. Тож нині мисливці продають свій товар зареєстрованим торговцям.
+So nowadays, the hunters sell their goods to the registered merchants.  Not too many people come to us for that anymore.	Тож нині мисливці продають свій товар зареєстрованим торговцям. До нас із цим уже мало хто приходить.
+I mean we are still busy, but that's nothing compared to how it was before. People who have felt suffering know how to appreciate even the slightest comfort.	Тобто ми й досі зайняті, але це ніщо порівняно з тим, що було. Хто зазнав страждань, той уміє цінувати навіть найменшу розраду.
+What?! What do you mean you didn't know?! Well, you know you can get items by killing monsters. If you bring and sell those to a merchant, you can make some money. 	Що?! Як це ти не знав?! Ну, ти ж знаєш, що, вбиваючи монстрів, можна отримати предмети. Якщо принесеш і продаси їх торговцю, заробиш грошей. 
+HaHa, in fact, that used to be part of our job. But there were more and more hunters who come in order to get paid, so it became too much to handle.	Ха-ха, власне, колись це було частиною нашої роботи. Але мисливців, що приходили по плату, ставало дедалі більше, і ми вже не справлялися.
+Okay Good Bye~~	Гаразд, бувай~~
+[Aaron]	[Аарон]
+Don't you think Strong VIT and training in a unique breathing method which enables quick HP recovery are the greatest advantages for a Swordman?	Хіба міцний VIT і тренування особливого способу дихання для швидкого відновлення HP — не найбільші переваги мечника?
+If you train your skills very hard, you can even see your HP recovering. The amount	Якщо старанно тренувати навички, можна навіть побачити, як відновлюється HP. Скільки
+recovered depends	відновиться, залежить від
+vitality, or VIT.	живучості, тобто VIT.
+So if you invest more of your stats in VIT, you'll recover more HP overall when resting.	Тож якщо вкладатимеш більше очок у VIT, загалом відновлюватимеш більше HP під час відпочинку.
+But of course, it'd be good to have high Attack, wouldn't it? You can either acquire a good weapon or bring up your STR to support you Attack.	Але, звісно, висока атака теж не завадить, правда? Можна дістати добру зброю або підняти STR, щоб підсилити атаку.
+You know you'll need some strength anyway to swing good weapons easily, anyway.	Сила тобі все одно знадобиться, щоб легко махати доброю зброєю.
+Another important thing is how accurate you can hit your opponents. DEX is the key here. If you train DEX, then the gap between the MIN and MAX damage will also decrease.	Ще одне важливе — наскільки точно ти влучаєш у супротивників. Тут ключ — DEX. Якщо тренувати DEX, різниця між мінімальною й максимальною шкодою теж зменшиться.
+Hm...	Гм...
+Are you bored by all this talk? Or do you want me to go on?	Тобі набридли ці балачки? Чи розповідати далі?
+Tell me more please.	Розкажіть ще, будь ласка.
+In that case, I'll explain about the other attributes to you briefly. In order to attack and evade quickly, you've gotta pay attention to AGI. 	Тоді коротко поясню про інші характеристики. Щоб швидко атакувати й ухилятися, зважай на AGI. 
+In case you want to make more critical hits, it's a good idea to invest in LUK. INT also increases Max SP, which is needed to use various skills... But it's really up to you.	Якщо хочеш частіше завдавати критичних ударів, варто вкладати в LUK. INT також підвищує макс. SP, потрібне для різних навичок... Але вирішувати тобі.
+Okay then,	Що ж, тоді
+train hard~~	тренуйся старанно~~
+Wanna	Хочеш
+head back?	повернутися?
+Yeah, I'm tired to death.	Так, я до смерті втомився.
+Nope, I love this place!	Ні, мені тут дуже подобається!
+[Mariner]	[Моряк]
+This ship	Цей корабель
+is heading	пливе
+towards ^666699Izlude^000000.	до ^666699Izlude^000000.
+Have you enjoyed your time in Jawaii? You should check to see	Тобі сподобалося в Jawaii? Перевір,
+if you forgot anything before we go.	чи нічого не забув, перш ніж вирушимо.
+Well, then.	Що ж, тоді.
+to go back to Izlude?	повернутися до Izlude?
+Now, let me	Тепер дозволь
+guide you to	відвезти тебе до
+Izlude.	Izlude.
+Take your time	Не поспішай
+and look around as	й роздивляйся
+much as you like.	скільки хочеш.
+Somehow,  this is not	Зрештою, це не те
+a place that you can	місце, куди можна
+visit often, you know?	часто приїжджати, знаєш?
+is headed back	повертається
+towards ^003399Alberta^000000.	до ^003399Alberta^000000.
+Now, are you	Ну що, ти
+ready to go back	готовий повертатися
+to Alberta?	до Alberta?
+take you back	відвезу тебе назад
+to Alberta.	до Alberta.
+Try to enjoy your	Намагайся насолоджуватися
+vacation as much	відпусткою якнайбільше. Ми
+as you can. We'll be	будемо готові
+ready to leave when	відплисти, коли будеш готовий
+you are.	ти.
+[Lady]	[Пані]
+Oh, dear!	Ой, любий!
+You're not going	Ти ж не йдеш
+to the tavern, are you?	до шинку?
+No, I am not.	Ні, не йду.
+Hell yeah~	Ще й як~
+Whew~!	Фух~!
+Thank goodness!	Слава Богу!
+It's just that...	Просто...
+The tavern probably	Шинок, мабуть,
+isn't the best place for	не найкраще місце, щоб
+you to enjoy yourself.	розважитися.
+Even though I work there, I still can't believe that kind of place exists! I mean, I thought alcohol was outlawed in the Rune-Midgarts Kingdom!	Хоч я там і працюю, досі не віриться, що таке місце існує! Я думала, алкоголь у королівстві Rune-Midgarts заборонено!
+I have no idea how singles are	Гадки не маю, як самотні
+able to find this place. But I've heard that lots of different people come here for different reasons.	знаходять це місце. Але чула, що сюди приходять різні люди з різних причин.
+I've even seen unmarried single people coming here just to get drunk! Oh! And for some reason, people have been disappearing	Я навіть бачила неодружених, що приходять сюди лише напитися! О! І чомусь люди зникають
+from the tavern!	із шинку!
+I wonder what's going on?	Цікаво, що відбувається?
+^666666*Sigh*^000000 I'm a waitress there, but still I just want to tell you not to go in there...	^666666*Зітхає*^000000 Я там офіціантка, але все одно хочу сказати тобі не ходити туди...
+[Jawa Jawa]	[Джава Джава]
+You know what's	Знаєш, яке
+the most beautiful	найкрасивіше
+place in Jawaii?	місце в Jawaii?
+It's 'Heart Island,' which is just a little north of here. The water surrounding Heart Island is not that deep, so you can just walk across if you're careful.	Це «Острів Серця», трохи на північ звідси. Вода довкола Острова Серця не така глибока, тож можна перейти вбрід, якщо обережно.
+That's the best place to share an intimate moment with the person	Це найкраще місце, щоб побути наодинці з тим,
+you love. It's perfectly secluded and such a beautiful area.	кого кохаєш. Там цілковита усамітненість і так гарно.
+Of course, it's probably not	Звісно, мабуть,
+a good idea to go there by	не варто йти туди
+yourself if you're single.	самому, якщо ти самотній.
+You'd look like such	Виглядатимеш як
+a pathetic loser!	жалюгідний невдаха!
+[Waii Waii]	[Ваї Ваї]
+Welcome to Jawaii!	Ласкаво просимо до Jawaii!
+Here, you can enjoy your	Тут можна насолоджуватися
+honeymoon without worrying about any interruptions. You don't even have to bother with that notorious Single Army!	медовим місяцем, не боячись, що завадять. Навіть не доведеться зважати на ту сумнозвісну Армію самотніх!
+Well, there are a few monsters around, but you'll be okay as long as you don't attack them first. Think of them as the original residents of this island, another sight to enjoy.	Ну, тут є кілька монстрів, але все буде гаразд, якщо не нападатимеш першим. Вважай їх корінними мешканцями острова, ще однією визначною пам'яткою.
+[Waja Waja]	[Ваджа Ваджа]
+Ah, you must be a tourist.	А, ти, мабуть, турист.
+If you're lost, just head West. Accomodations for newlyweds	Якщо заблукав, просто йди на захід. Житло для молодят
+are located in the western part of Jawaii. The lodging here is	у західній частині Jawaii. Помешкання тут
+pretty amazing.	просто чудові.
+There are four different themed rooms, so you can choose one to your liking. There's a Guide around if you want to ask for more information.	Є чотири тематичні кімнати, тож можна обрати до смаку. Якщо хочеш дізнатися більше, поруч є провідник.
+When you want to go back, please head to the NorthWest to board	Коли захочеш повернутися, йди на північний захід, щоб сісти
+a ship to Alberta. If you want to sail to Izlude, there's a ship waiting in the SouthEast.	на корабель до Alberta. Якщо хочеш до Izlude, корабель чекає на південному сході.
+[Iwa Iwa]	[Іва Іва]
+Jawaii~	Джава-ї~
+Jawa~ii~	Джа-ва~ї~
+Where you can	Де можна
+find happiness~	знайти щастя~
+Oh, isn't it beautiful? You don't have to do anything other than relax and breathe in the peaceful atmosphere. That's one of the	О, хіба не гарно? Не треба нічого робити, лише відпочивати й дихати мирною атмосферою. Це одна з
+best things about Jawaii.	найкращих рис Jawaii.
+Ooh! Sometimes we hold	О! Інколи ми влаштовуємо
+concerts on this stage. If you're good at singing, why don't you	концерти на цій сцені. Якщо добре співаєш, чому б тобі не
+go up on stage and sing	вийти на сцену й заспівати
+a song for us?	нам пісню?
+[Alowa]	[Алова]
+W-Welcome...?	Л-ласкаво просимо...?
+This is o-o-our	Це н-н-наш
+s-sweet room.	н-номер люкс.
+We, we just c-cleaned	Ми, ми щойно п-прибрали
+this r-room for you	цей н-номер для вас,
+o-of course.	з-звісно.
+Th-The charge is is	П-плата с-становить
+1000 zeny p-p-per person?	1000 zeny з-з-з особи?
+P-please pay me the fee and	Б-будь ласка, заплатіть, і
+I,I'll let you in. I ssss...swear!	я, я вас впущу. Ч-ч-чесне слово!
+I, I'll also ca-carry your luggage. B-but pay me first. Otherwise, my bo-boss will be unhappy and... ^666666*Gulp*^000000	Я, я ще й п-понесу ваш багаж. А-але спершу заплатіть. Інакше мій б-бос буде незадоволений і... ^666666*Ковть*^000000
+^333333Beat me to death...^000000	^333333Заб'є мене до смерті...^000000
+Use.	Скористатися.
+T-Thank you ssso much!	Д-дуже вам дякую!
+L-Let open the room door	Д-дозвольте відчинити двері
+ffffor you. Thank y-you.	дддля вас. Д-дякую.
+Ha-have a good time.	Г-гарно проведіть час.
+Oh no! Oh no no no no no.	О ні! О ні-ні-ні-ні.
+Th-This isn't enough money?	Ц-цих грошей замало?
+I-I'm ssssorry, but my b-boss w-will beat me if I l-let you	В-вибачте, але м-мій бос м-мене поб'є, якщо я в-впущу вас
+in without paying...	без оплати...
+^666666*Sniff*^000000	^666666*Шмиг*^000000
+B-but I promise th-that this room is the nicest and cl-cleanest room! P-Please! C-come back!	А-але обіцяю, щ-що цей номер найкращий і на-найчистіший! Б-будь ласка! П-повертайтеся!
+[Pine Oran]	[Пайн Оран]
+the Antique room.	Антикварний номер.
+This room provides lovers with	Цей номер дарує закоханим
+an atmosphere of plush elegance.	атмосферу розкішної елегантності.
+Every comfort is provided for	Тут є всі зручності
+young couples in this room.	для молодих пар.
+All the rooms may have the same basic structure, but each of them has their own unqiue interior to suit the tastes of different people.	Усі номери мають однакове планування, але кожен має свій неповторний інтер'єр на різні смаки.
+If you would like to lodge here, it is required to pay a 1,000 zeny fee for each person before entering. Since you're here to make fond memories of your honeymoon,	Якщо бажаєте тут зупинитися, перед входом треба сплатити 1,000 zeny з кожної особи. Оскільки ви тут, щоб створити теплі спогади про медовий місяць,
+you should stay in the nicest room.	вам варто зупинитися в найкращому номері.
+Do not hesitate to let me know when you've decided on the Antique Room. Once you've made your choice,	Не соромтеся сказати мені, коли оберете Антикварний номер. Щойно оберете,
+I will guide you there.	я вас проведу.
+for using	за те, що
+Please...	Будь ласка...
+Make yourself	почувайтеся
+comfortable.	як удома.
+I am sorry, but you don't seem to have enough money. If it's alright, why don't you check your current funds and see what you can do	Вибачте, але, схоже, вам бракує грошей. Якщо можна, перевірте свої кошти й подивіться, що можна вдіяти
+about this situation?	в цій ситуації?
+Take your time.	Не поспішайте.
+There should be no rush	Коли йдеться про відпочинок,
+when it comes to leisure.	поспішати не треба.
+[Sharkie Rania]	[Шаркі Ранія]
+I'll take you	Я відведу вас
+to the Honey Room.	до Медового номера.
+It costs 1,000 zeny.	Це коштує 1,000 zeny.
+So you wanna go?	То підете?
+Eh, alright.	Е, гаразд.
+Let's get going.	Ходімо.
+Don't have	Вам бракує
+enough money.	грошей.
+C'mon, romance	Ну ж бо, романтика
+takes zeny, got it?	потребує zeny, ясно?
+No prob.	Без проблем.
+[Larks Rania]	[Ларкс Ранія]
+Hello dear,	Привіт, любі,
+how are you?	як ся маєте?
+Are you looking for	Шукаєте
+a room to stay in?	номер, щоб зупинитися?
+This is called the Villa Room.	Це Вілла-номер.
+I recommend this room to people	Раджу цей номер тим,
+who prefer to stay in a place with	хто любить зупинятися там, де
+a comfortable atmosphere	затишна атмосфера,
+much like home.	наче вдома.
+Just like all the other rooms,	Як і за всі інші номери,
+the lodging charge is 1,000 zeny.	плата за проживання — 1,000 zeny.
+I can guide you to the Villa Room	Можу провести вас до Вілла-номера
+right now, if you wish. Would you	просто зараз, якщо бажаєте. Бажаєте
+like to stay?	зупинитися?
+Thank you~	Дякую~
+Enjoy your stay.	Приємного відпочинку.
+Oh what a shame!	Ой, як шкода!
+You don't seem	Схоже, вам
+to have enough money...?	бракує грошей...?
+Why don't you ask your	Чому б не попросити
+partner to help you	партнера допомогти
+with the charge?	з оплатою?
+No problem~	Без проблем~
+If you like, you may wish to check the Honey Room. Although the roomkeeper, Sharkie, is a shy girl, the room is really beautiful.	Якщо бажаєте, можете подивитися Медовий номер. Хоч його доглядачка Шаркі й сором'язлива дівчина, номер справді гарний.
+[Helper]	[Помічник]
+There is no place	Немає кращого місця
+better for having your	для медового місяця,
+honeymoon than Jawaii.	ніж Jawaii.
+Why don't you make the best of your time here, and make a lot of sweet memories that you will cherish for years to come?	Чому б не використати час тут якнайкраще й не створити багато солодких спогадів, які ви плекатимете роками?
+Mementos that remind you of your happy times can be your most precious possessions. Like your wedding ring, for instance, or the tuxedo and wedding dress worn during your wedding ceremony...	Пам'ятки, що нагадують про щасливі часи, можуть стати найдорожчими речами. Наприклад, обручка чи смокінг і весільна сукня з весільної церемонії...
+Even if the wedding ceremony	Хоч весільна церемонія
+is over, isn't it nice to look back upon the happy memories of your marriage ceremony? With the magical photo album at a cheap price, now you can!	й минула, хіба не приємно згадувати щасливі миті вашого весілля? З чарівним фотоальбомом за невелику ціну тепер можна!
+Its name is...	Він зветься...
+'Sweet Memory of Marriage'!!	«Солодкий спогад про весілля»!!
+It will instantly bring you to the wedding hall with magic power!	Він миттю перенесе вас до весільної зали чарівною силою!
+And it only costs 50,000 zeny...	І коштує лише 50,000 zeny...
+I shall buy it.	Я куплю.
+Thank you very much~!	Щиро дякуємо~!
+Please remember, you	Пам'ятайте:
+should use this with your	використовуйте його разом
+partner in a place that is	з партнером у місці,
+special to the both of you.	особливому для вас обох.
+'Sweet Memory of Marriage' is 50,000 zeny. But don't seem to have enough money with you right now. Maybe you and your partner could help each other to buy the Sweet Memory of Marriage?	«Солодкий спогад про весілля» коштує 50,000 zeny. Але зараз у вас, схоже, бракує грошей. Може, ви з партнером допоможете одне одному купити «Солодкий спогад про весілля»?
+Even if your relationship ends,	Навіть якщо ваші стосунки скінчаться,
+the memories the both of you have shared will remain forever...	спогади, які ви розділили, лишаться назавжди...
+[Employee Tryteh]	[Працівниця Трайте]
+Welcome to Jawaii Tavern~	Ласкаво просимо до шинку Jawaii~
+Anyway, I am so glad that you two have gotten married. I hope you both will live happily ever after~	Хай там як, я така рада, що ви одружилися. Сподіваюся, ви житимете щасливо довіку~
+Try to be a little careful if you bump into any rude customers.	Будьте трохи обережні, якщо натрапите на грубих відвідувачів.
+They might be drunk and do something stupid. You know	Вони можуть бути п'яні й зробити дурницю. Ну, знаєте,
+how it is...	як воно буває...
+I hope you enjoy your stay	Сподіваюся, вам тут
+over here. But try not	сподобається. Але намагайтеся
+to drink too much~	не пити забагато~
+I hope you will have a good time.	Сподіваюся, ви гарно проведете час.
+[Employee Fey]	[Працівниця Фей]
+We hope that you enjoy your time here with the one that you love. Isn't this place nice and cozy,	Сподіваємося, вам тут добре з коханою людиною. Хіба тут не гарно й затишно,
+a perfect romantic atmosphere?	ідеальна романтична атмосфера?
+It would be absolutely perfect if it weren't for those 'Invincible Single Army' weirdos. Somehow,	Було б просто ідеально, якби не ті дивакуваті з «Непереможної армії самотніх». Якось
+a few of those dorks found their way here. To hell with them!	кілька цих бовдурів сюди потрапили. Хай їм грець!
+Have a good time! But please,	Гарно проведіть час! Але, будь ласка,
+try not to interrupt the happily married people here!	не заважайте щасливим подружжям тут!
+I hope you will have a good time~	Сподіваюся, ви гарно проведете час~
+[Employee Buffy]	[Працівниця Баффі]
+Look at you...	Погляньте на себе...
+You look perfect	Ви ідеально пасуєте
+for your wife~	своїй дружині~
+with your husband~	своєму чоловікові~
+Awwww, I want to	О-о-ох, я теж хочу
+get married soon~!	скоріше заміж~!
+You don't look like	Ви не схожі
+you're married, are you?	на одруженого, правда?
+I'm pretty good	Я досить добре
+at cooking and cleaning	готую й прибираю
+^666666*AHEM*^000000 I've got a ^FF0000nice body^000000.	^666666*КХМ*^000000 У мене ^FF0000гарна фігура^000000.
+So what do you think...?	То що скажете...?
+[Employee Itere]	[Працівниця Ітере]
+Jawaii Tavern~	шинок Jawaii~
+You look so happy	Ви такі щасливі,
+to be here with your	що тут зі своєю
+partner! How precious~	парою! Як мило~
+enjoy your st--	приємного відпоч--
+Wait a minute...!	Хвилиночку...!
+You're...	Ви...
+You better not be part of	Краще вам не бути з
+the Invincible Single Army!	Непереможної армії самотніх!
+Well, whatever you do, don't despair, get drunk and then	Ну, хоч би що робили, не впадайте у відчай, не напивайтеся й
+bother the married couples!	не чіпляйтеся до подружніх пар!
+[Employee Tonia]	[Працівниця Тонія]
+Congratulations to both of you!	Вітаю вас обох!
+^666666*Sigh...*^000000	^666666*Зітхає...*^000000
+^333333I hope those Single Army morons don't get drunk and do something stupid again...	^333333Сподіваюся, ті бовдури з Армії самотніх знову не нап'ються й не накоять дурниць...
+Wait a sec. You're...!	Хвилинку. Ви...!
+Hey--!	Гей--!
+You're not welcome here!	Вам тут не раді!
+S-Stop drinking! Right this instant!	П-перестаньте пити! Негайно!
+[Employee Kay]	[Працівниця Кей]
+Oh gosh...!	Ой лишенько...!
+Lately, I've been dealing with too many drunks in this place! It's been really hard for me to take care of it all...	Останнім часом тут забагато п'яних! Мені дуже важко з усім цим упоратися...
+I understand that you want to relax and take a break, but please be careful and don't drink too much.	Розумію, що ви хочете розслабитися й відпочити, але, будь ласка, будьте обережні й не пийте забагато.
+[Employee Amy]	[Працівниця Емі]
+Oh! You and your partner look perfect for each other. Like, um,	О! Ви з партнером ідеально пасуєте одне одному. Як, е-е,
+a gun and a bullet! No...?	пістолет і куля! Ні...?
+How about...	А як щодо...
+Milk and cookies?	Молока й печива?
+Gin and tonic?	Джину з тоніком?
+Jackie Tucker	Джекі Такера
+and Chris Chan...?	й Кріса Чана...?
+Ummmm....	Е-е-е-е....
+Hmm, I don't think this place is for you. But, I see no problem in letting you drink and have a good time, so long as you don't	Гм, не думаю, що це місце для вас. Але не бачу проблеми в тому, щоб ви випили й гарно провели час, якщо не
+make a fuss.	здіймете галасу.
+[Employee Yasmine]	[Працівниця Ясмін]
+Just like the moon and the stars, you and your partner look perfect together. I'm really happy for you!	Як місяць і зорі, ви з партнером ідеально пасуєте одне одному. Я дуже за вас рада!
+You don't look like you belong here, but I hope you find your perfect match one of these days. Have fun!	Ви не схожі на тутешнього, але сподіваюся, колись ви знайдете свою ідеальну пару. Розважайтеся!
+[Waitress]	[Офіціантка]
+Hello,	Вітаю,
+how can I help you?	чим можу допомогти?
+Give me food.	Дайте їжі.
+Bring me drink.	Принесіть випити.
+Where's the bar?	Де бар?
+You can have	Можна взяти
+1 Meat for 1,000 zeny.	1 м'ясо за 1,000 zeny.
+Would you like one?	Бажаєте?
+Wha--! It's too expensive!	Що--! Надто дорого!
+There you go~	Ось, будь ласка~
+Enjoy your meal~!	Смачного~!
+I'm sorry but...	Вибачте, але...
+This isn't enough money...	Цих грошей замало...

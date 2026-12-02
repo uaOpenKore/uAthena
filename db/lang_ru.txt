@@ -20752,3 +20752,1203 @@ Oh, aren't you	О, ты ведь
 an adventurer?	искатель приключений?
 Have you ever seen any Orcs from the Demi-Human tribe? If you go down southward from here, I think you can find Orcs in the deep forest.	Ты когда-нибудь видел орков из племени полулюдей? Если пойти отсюда на юг, наверное, найдёшь орков в глубоком лесу.
 I hear that Orcs have their own culture and language, supposedly just like us humans. Does that mean Orcs go on dates...?	Говорят, у орков своя культура и язык, вроде как у нас, людей. Значит ли это, что орки ходят на свидания...?
+You know, where they tenderly whisper sweet nothings and then... Oh! I really want to know!	Ну, нежно шепчут сладкие глупости, а потом... Ой! Так хочется знать!
+[Theodore]	[Теодор]
+Hello!	Привет!
+Isn't it a	Разве не
+wonderful	чудесный
+day today?	сегодня день?
+Well, I wouldn't know. I've been studying too hard to become a Mage. I've been staying up all night, agonizing over anything that's magical.	Ну, я не знаю. Я так усердно учусь, чтобы стать магом. Ночами не сплю, мучаюсь над всем магическим.
+I especially worry about all the drawbacks to using magic.	Особенно меня беспокоят все недостатки использования магии.
+Oh darn! It was really annoying when a long-ranged enemy found me the last time I went exploring. That crummy monster disrupted the casting of all my spells! I didn't hit it at all!	Ох, чёрт! Так бесило, когда в прошлый раз в странствиях меня заметил враг дальнего боя. Тот паршивый монстр срывал мне все заклинания! Я в него ни разу не попал!
+After that, I realized I needed some sort of weapon to counter long-ranged attacks from enemies. Something that can attack from a distance...	После этого я понял, что мне нужно какое-то оружие против атак издалека. Что-то, что бьёт на расстоянии...
+Some sort of...	Что-то вроде...
+Sharp, piercing	острого, пробивного
+projectile launcher, preferably made out of wood.	метательного устройства, желательно деревянного.
+But where could	Но где же
+I find something	найти что-то
+like that?!	такое?!
+^333333*Psssst!*	^333333*Пс-с-ст!*
+H-Hey you!	Э-эй, ты!
+You wanna get your hands on some great stuff? Come on over!^000000	Хочешь раздобыть классные вещи? Подходи!^000000
+[Suspicious Guy]	[Подозрительный тип]
+Hey there tough guy. You look smart enough to recognize a bargain when it's right in front of your eyes.	Привет, здоровяк. Ты, похоже, достаточно смышлёный, чтобы распознать выгодную сделку, когда она у тебя перед глазами.
+Well, well, well. Aren't you a pretty girl. Today just happens to be your lucky day!	Ну-ну-ну. Какая хорошенькая девушка. Сегодня как раз твой счастливый день!
+So just tell me what you want, and I'll cut you a deal from amongst my valuable, yet affordable, wares.	Так что просто скажи, чего хочешь, и я сделаю тебе скидку на мой ценный, но доступный товар.
+Gimme some potion so I can recover HP.	Дай какое-нибудь зелье, чтобы восстановить HP.
+Um, you got a Knife?	Э-э, а Knife есть?
+Don't you have a good Manteau?	А хорошего Manteau нет?
+Don't you have something besides this?	А чего-то другого нет?
+Ah, you into Potions, eh?	А, ты по зельям, а?
+Yeah, I got the stuff!	Да, у меня есть товар!
+Here it is! High quality Red Potion! It starts working right away once you take it. Once it hits your lips, you can't stop. This stuff is that good.	Вот оно! Качественное Red Potion! Действует сразу, как только выпьешь. Как коснётся губ — не остановишься. Настолько оно хорошее.
+C'mon dude. This is the latest Red Potion. I got it from a close friend of a friend, you know, a real dependable source, and it's real cheap too. You can't pass this up!	Ну же, приятель. Это новейшее Red Potion. Достал через близкого друга друга, знаешь, очень надёжный источник, и оно ещё и очень дешёвое. Такое нельзя упустить!
+Uh, can I buy White Potions instead?	Э, а можно вместо него White Potion?
+White Potions? Oh, those don't exist. But, er, if someone's selling that kind of stuff, bring it to me so I can, um, test the difference. But yeah, I got the real stuff.	White Potion? О, такого не бывает. Но, э, если кто-то такое продаёт, принеси мне, чтобы я, э-э, проверил разницу. Но да, у меня настоящий товар.
+You can heal all your wounds by drinking Red Potions! And I'll sell you one for just ^FF3333500 zeny^000000!	Выпивая Red Potion, можно залечить все раны! А я продам тебе одно всего за ^FF3333500 zeny^000000!
+Now, how cheap is that?! Since they're in such high demand, I can only sell you 100 of	Ну, разве не дёшево?! Из-за большого спроса я могу продать тебе только 100
+them at a time.	за раз.
+Ah duuuuuude~ You're breakin' my heart! I mean, at these prices, I'm practically performing charity!	Ах, дру-у-уг~ Ты разбиваешь мне сердце! По таким ценам я же фактически занимаюсь благотворительностью!
+W-waaaait! You didn't let me tell you the part about how Red Potions help you lose and gain weight in all the right places! Waaaaait!	П-подожди-и-и! Я же не успел рассказать, как Red Potion помогает похудеть и набрать вес где надо! Подожди-и-и!
+Whoa...	Ого...
+I can't let you buy that many. I mean, it's not like, you know, there's a trace impurity in these Potions or anything like that...	Столько я тебе не продам. То есть не то чтобы, знаешь, в этом зелье была какая-то примесь или что-то такое...
+Oh maaan~	О-о-ох~
+Are you	У тебя
+short on dough?	не хватает денег?
+That's no good.	Плохо.
+^333333Now I gotta find some other sucker to dump this junk on!^000000 *Ahem* I mean, come again!	^333333Теперь придётся искать другого лоха, чтобы сбыть этот хлам!^000000 *Кхм* То есть приходи ещё!
+What would a strong guy like you want a knife for? Those will just break under the force of your incredibly powerful swings!	Зачем такому силачу, как ты, нож? Он же сломается от твоих невероятно мощных взмахов!
+Now...	А вот...
+What you really	что тебе правда
+need is a ^FF3333manly Dagger^000000.	нужно — это ^FF3333мужественный Dagger^000000.
+A nice lady like you? Come on now, kitchen knives are for old naggy wives and the hired help.	Такой милой даме? Да бросьте, кухонные ножи — для старых ворчливых жён и наёмной прислуги.
+need is a fine, exquisite	нужно — это изысканный, утончённый
+^FF3333French Dagger^000000 to match your beauty and elegance.	^FF3333французский кинжал^000000 под стать твоей красоте и элегантности.
+I call it...	Я зову его...
+The ^FF3333Main Gauche^000000! I invented it myself. And I'm only selling it for 9,400 zeny!	^FF3333Main Gauche^000000! Сам придумал. И продаю всего за 9,400 zeny!
+Aren't you going to give me a sheath too?	А ножны ты мне не дашь?
+A sheath?	Ножны?
+Whoa, that's almost asking too much! Alright, alright...	Ого, это уже почти слишком! Ну ладно, ладно...
+Since I like you so much, I'm giving you a free sheath with your purchase! Now how's that	Ты мне так нравишься, что дам ножны бесплатно к покупке! Ну, как тебе
+for a bargain?	такая сделка?
+There's no way you can pass this up! Now, how many do you want?	Такое никак нельзя упустить! Так сколько тебе?
+Man, how many chances of a lifetime have you passed up? Man, I hope you win the lottery...	Эх, сколько же шансов на всю жизнь ты уже упустил? Надеюсь, ты выиграешь в лотерею...
+You'd probably	Хотя, наверное, и
+pass that up too.	это упустишь.
+Whoa!	Ого!
+I can't sell that many Daggers! That'll attract the Prontera Chiv--I mean, um, I was gonna donate some Daggers to... Hungry children?	Столько кинжалов я не продам! Это привлечёт рыцарей Prontera-- то есть, э-э, я собирался пожертвовать кинжалы... голодным детям?
+Short on zeny?	Не хватает zeny?
+When the greatest deal in your life is right before your eyes?! Tragic, truly tragic...	Когда самая выгодная сделка в жизни прямо перед глазами?! Трагедия, настоящая трагедия...
+A Manteau? That's old news! You know what's the latest in protective armors?	Manteau? Это уже вчерашний день! Знаешь, что сейчас самое модное из защитной брони?
+Now why would such a beautiful woman wear something out of style? You know what would make you look even better?	Зачем такой красивой женщине что-то немодное? Знаешь, в чём ты будешь выглядеть ещё лучше?
+A Hood! Wearing one of those is the quickest way to win respect these days!	В Hood! Сейчас это самый быстрый способ заслужить уважение!
+If you've got a Hood on, monsters will fear you and run away in terror! And check out this sturdy fabric. I can pull it all I want and it won't tear!	Если на тебе Hood, монстры будут бояться и убегать в ужасе! А посмотри на эту прочную ткань. Могу тянуть сколько угодно — не порвётся!
+This hood has no drawstrings...? 	У этого капюшона нет шнурков...? 
+Haha! What are you saying? You don't need drawstrings! The space age Rayon and Nylon and Krypton fibers keep the Hood secure on your head!	Ха-ха! Что ты говоришь? Шнурки не нужны! Космические волокна вискозы, нейлона и криптона держат Hood на голове!
+Man...	Эх...
+So much technology was invested into this Hood. Can you believe I'm only selling it for 930 zeny?	Столько технологий вложено в этот Hood. Веришь, что я продаю его всего за 930 zeny?
+Clearly, this is the deal of the century. So how many do you want?	Очевидно, это сделка века. Так сколько тебе?
+It wasn't because of the whole drawstrings thing, was it?	Это ведь не из-за тех шнурков, правда?
+Whoa~!	Ого~!
+I can't sell you that many! What are you trying to do, take advantage of me?	Столько я тебе не продам! Ты что, хочешь мной воспользоваться?
+Oh nuts...	Ох, чёрт...
+Short on zeny, eh?	Не хватает zeny, а?
+You sure like to ask for the impossible. Well, let me tell you right now. No other Merchant in the world sells the goods only I can offer.	Ты и правда любишь просить невозможного. Что ж, скажу тебе прямо сейчас. Ни один другой торговец в мире не продаёт того, что могу предложить только я.
+You just gotta believe me!	Просто поверь мне!
+No need to look anywhere else at all when I clearly have the best items around!	Незачем искать где-то ещё, когда у меня явно лучшие вещи!
+Please come back sometime, and buy more of my stuff. I love a customer who knows what they want! Hehe~	Приходи, пожалуйста, ещё и покупай больше. Люблю клиентов, которые знают, чего хотят! Хе-хе~
+[Crumpler]	[Крамплер]
+Ooooh~!	О-о-о~!
+You sure are dressed pretty,	Ну и разодет же ты,
+ya fancy schmancy Mage!	маг-франт!
+^3355FFSomeday, you swear to yourself, you will have your bloody revenge on this belligerent drunk for besmirching the proud Mage profession. Someday...^000000	^3355FFКогда-нибудь, клянёшься ты себе, ты кроваво отомстишь этому задиристому пьянице за оскорбление гордой профессии мага. Когда-нибудь...^000000
+Actually, I'm a Wizard.	Вообще-то я Wizard.
+I'm so scared!	Ой, как страшно!
+A Wizard?! Bwahaha!	Wizard?! Бва-ха-ха!
+Everyone knows Wizards are all intelligence and no strength! Come on, smart man! Show me how tough you are!	Все знают, что Wizard — сплошной интеллект и ноль силы! Ну же, умник! Покажи, какой ты крутой!
+Meteor Storm!	Meteor Storm!
+Lord of Vermilion!	Lord of Vermilion!
+Show Mercy.	Смилостивиться.
+Huh?	А?
+What'd you just say?	Что ты только что сказал?
+Ooooooooh	О-о-о-о-о-ой
+crraaaap!	бли-и-ин!
+Help meeeee!	Спасите-е-е!
+Hahahahaah!	Ха-ха-ха-ха-ха!
+Silly Wizard! Only a monster like Baphomet can handle a big spell like th--	Глупый Wizard! Только монстр вроде Baphomet справится с таким большим заклинанием, как--
+Oh sweet lord...	О Господи...
+You're serious...	Ты серьёзно...
+ARRRRRGH~!	А-А-А-А-АРГХ~!
+IT BUUUURNS!	ЖЖЁ-Ё-ЁТ!
+No...	Нет...
+I can only use	Я могу использовать
+my powers for good.	свою силу только во благо.
+Haw haw!	Го-го!
+Good...	Во благо...
+For nothing!	Добряк-никчёмыш!
+Actually, sir, I'm a Sage.	Вообще-то, господин, я Sage.
+A...	Sa...
+Sage?	Sage?
+I don't know what that is. But I guess it can't be half as bad as a Mage.	Не знаю, что это такое. Но, наверное, и вполовину не так плохо, как маг.
+Soooo...	Так-с...
+Wanna drink with me?	Выпьешь со мной?
+Wait a sec...	Минуточку...
+You're not a Mage!	Ты же не маг!
+J-just how drunk am I?!	Н-насколько же я пьян?!
+Man, I hate Mages with a passion! Always studying and chanting and making taxes high and stuff...	Ох, как я ненавижу магов! Вечно учатся, бормочут заклинания, поднимают налоги и всё такое...
+Taking our jobs, censoring the media, ruining our education system, causing air pollution, starting wars, making rap music...	Забирают нашу работу, цензурируют прессу, разрушают образование, загрязняют воздух, развязывают войны, пишут рэп...
+[Skyler]	[Скайлер]
+Hello hello.	Привет-привет.
+You're not looking	Ты, случайно, не
+for Eric, are you?	Эрика ищешь?
+Eric? Who's that?	Эрика? Кто это?
+Yes. Yes, I am.	Да. Да, его.
+Oh, I see. He's just some guy in the room to the left of me. He's always working on some sort of project.	А, ясно. Это просто один парень в комнате слева от меня. Он вечно работает над каким-то проектом.
+Something to do with these magic sort of Ear Muffs. I guess he's been looking for investors to help him finish building whatever he's making.	Что-то связанное с какими-то волшебными наушниками. Похоже, он ищет инвесторов, чтобы доделать то, что делает.
+Oh, alright. You can find Eric in the room to the left of me. He'll probably be happy to know someone is interested in what he's trying to build.	А, хорошо. Эрика найдёшь в комнате слева от меня. Он, наверное, обрадуется, что кто-то интересуется его задумкой.
+From what I remember, he seemed really discouraged, thinking he'd never be able to finish his little project.	Насколько помню, он был очень расстроен и думал, что никогда не доделает свой маленький проект.
+I'm glad to hear you've come this way to help out that young fellow.	Рад слышать, что ты пришёл помочь тому юноше.
+[Elenore]	[Элеонора]
+This place...	Это место...
+Certainly has	Определённо имеет
+atmosphere.	атмосферу.
+We've got some kind of Fortune Teller that's always hanging around in the corner, and a loud, belligerent drunk who's always picking on Mages.	У нас тут гадалка, которая вечно торчит в углу, и громкий задиристый пьяница, который вечно цепляется к магам.
+What can	Чем могу
+I do for you?	помочь?
+May I have a drink?	Можно мне выпить?
+Is there any interesting gossip?	Есть интересные сплетни?
+If you're looking for alcohol, King Tristram III outlawed it a while ago. Now I hear they only serve it in certain places.	Если ищешь алкоголь, король Тристрам III давно его запретил. Теперь, говорят, его подают только в определённых местах.
+Still, people manage to get drunk off the imitation drinks that we serve here. I guess it's all psychological.	И всё же люди умудряются пьянеть от поддельных напитков, что мы здесь подаём. Наверное, это всё психология.
+I reeeeally want to be able to visit that place where they serve real drinks. I hear it's just like paradise!	Я о-о-очень хочу побывать в том месте, где подают настоящие напитки. Говорят, там просто рай!
+Gossip...?	Сплетни...?
+Well, I've heard that they're opening a new Airship Service	Ну, я слышала, что открывают новую службу дирижаблей
+in Juno!	в Juno!
+Or at least, they're planning to. The airship isn't really ready to take off just yet. In the meantime, there's some weird customer representative over there who's offering a teleport service.	Ну, по крайней мере планируют. Дирижабль ещё не совсем готов к взлёту. А тем временем там какой-то странный представитель предлагает телепорт.
+It seems like Kafra Corporation may finally have a competitor! Then again, I don't think many girls are as attractive as the Kafra Employees...	Похоже, у Kafra Corporation наконец появится конкурент! Хотя вряд ли многие девушки так же привлекательны, как сотрудницы Kafra...
+Have you heard?	Слышал?
+There are some new fashions floating around the Rune-Midgarts Kingdom!	По королевству Rune-Midgarts расходятся новые моды!
+People have been coming in, wearing some cute new hats. There was this cute Teddy Bear Hat I've never seen before, and a girl came in wearing these black Kitty Ears...	Люди приходят в милых новых шапочках. Была такая милая шляпа-мишка, какой я ещё не видела, а одна девушка пришла в чёрных кошачьих ушках...
+Of course, not every popular style suits my taste. I mean, I saw someone walking around with a Mushroom on their head. And I hear someone has been making hats made out of Fish?	Конечно, не каждый модный стиль мне по вкусу. То есть я видела кого-то с грибом на голове. А ещё говорят, кто-то делает шляпы из рыбы?
+I guess those	Наверное, такие
+kinds of hats are too	шляпы слишком
+artistic for my taste.	художественные для меня.
+Gossip, eh?	Сплетни, говоришь?
+I hear there's this person somewhere in Rune-Midgard...	Я слышала, где-то в Rune-Midgard есть один человек...
+W-wait...	П-постой...
+Ooooh...	О-о-ох...
+My he-head...	Моя го-голова...
+It huuurts...	Боли-и-ит...
+[William's Spirit]	[Дух Уильяма]
+^990000You get the hell away from my daughter, low-life, before I sell your organs for zeny!	^990000Убирайся прочь от моей дочери, негодяй, пока я не продал твои органы за zeny!
+You hear me?!^000000	Слышишь?!^000000
+*Cough*	*Кхе*
+Sorry about that!	Извини!
+I must be coming	Я, наверное,
+down with the flu!	подхватываю грипп!
+...Or something.	...Или что-то такое.
+^3355FFWeird...	^3355FFСтранно...
+Her voice was	Её голос на миг
+really deep for	стал очень
+a minute there...	низким...
+^990000Hey you sex crazed bastard!! Stop looking at my daughter like that before I rip out your eyes, and eat them with pasta!^000000	^990000Эй ты, извращенец!! Хватит так смотреть на мою дочь, пока я не вырвал тебе глаза и не съел их с пастой!^000000
+C-come again?	Ч-что, простите?
+Oh, Dad must have possessed me again. It happens to me and my sister all the time.	О, наверное, папа снова в меня вселился. Такое случается со мной и сестрой всё время.
+No kidding?	Серьёзно?
+Huh. Total bummer.	Ох. Обидно.
+Yeah...	Да...
+Tell me about it.	И не говори.
+W-waaaaait~	П-подожди-и-и~
+But, But I'm a girl!	Но ведь, но ведь я девушка!
+^990000What part of ^FF0000I will whup you where you stand^000000 ^990000do you not understand?! Now, quit it you pervert!^000000	^990000Что в ^FF0000отлуплю тебя прямо здесь^000000 ^990000тебе непонятно?! А ну хватит, извращенка!^000000
+^3355FFWaaah~!	^3355FFВа-а-а~!
+How did she	Как она стала
+get all scary?!^000000	такой страшной?!^000000
+[Elisa]	[Элиза]
+Hello there~	Привет~
+Can I help you	Чем могу
+with anything?	помочь?
+May I ask for a drink?	Можно мне выпить?
+Is there any interesting gossip lately?	В последнее время есть интересные сплетни?
+Drink?	Выпить?
+You know that we don't serve alcohol here anymore. We just have all these fake, flavorless drinks that have no effect. Yeah, they're pretty boring...	Ты ведь знаешь, что алкоголь мы больше не подаём. Только все эти фальшивые безвкусные напитки, которые никак не действуют. Да, скучно...
+We pretty much only serve water around here. That, and really bad alcoholic imitation drinks.	Мы здесь подаём почти только воду. И ещё очень плохие подделки алкоголя.
+It's horrible that King Tristram III outlawed alcohol in the kingdom! It's probably the only bad decision he's made throughout his entire reign!	Ужасно, что король Тристрам III запретил алкоголь в королевстве! Наверное, это единственное плохое решение за всё его правление!
+You know	Знаешь, что
+what's so weird?	очень странно?
+I went down to the Prontera Sanctuary, and I could have sworn	Я ходила в святилище Prontera и могла бы поклясться,
+that a Priest got married to a Priestess!	что священник женился на священнице!
+I really had no idea whether or not Priests could marry, but since King Tristram III was there himself,	Я и понятия не имела, могут ли священники жениться, но поскольку там был сам король Тристрам III,
+I suppose that it's okay!	наверное, можно!
+I don't like to stereotype people, but haven't you noticed that Swordsmen and Knights	Не люблю стереотипов, но ты не замечал, что мечники и рыцари
+tend to be, you know...	бывают, знаешь...
+...INT challenged?	...с INT не очень?
+All they seem to know	Они, похоже, только и
+is smashing things!	умеют, что крушить!
+Rumors...?	Слухи...?
+Hmmmm, well...	Хм-м-м, ну...
+You know the name	Ты ведь знаешь название
+of our kingdom, right?	нашего королевства?
+The Rune-Midgarts Kingdom?	Королевство Rune-Midgarts?
+I hear that it was originally called the Rune-Midgard Kingdom, after our continent. However, for some reason, the name was changed to 'Rune-Midgarts.'	Говорят, сначала оно называлось Королевство Rune-Midgard, как наш континент. Но почему-то название сменили на «Rune-Midgarts».
+It was obviously a wise decision, since too many people kept confusing the our continent with our kingdom. Weird, huh?	Явно мудрое решение, потому что слишком многие путали наш континент с королевством. Странно, правда?
+That's funny...	Странно...
+I, I can't think of anything. E-everything feels so fuzzy...	Я, я ничего не могу вспомнить. В-всё такое туманное...
+^990000Stay away from my daughter, or I'll beat your brains out, punk! Elisa's gonna marry a doctor! Or a lawyer!^000000	^990000Держись подальше от моей дочери, или я вышибу тебе мозги, сопляк! Элиза выйдет за врача! Или за юриста!^000000
+Y-y-y-yes, sir!	Д-д-д-да, господин!
+^3355FFThat was scary...!	^3355FFЭто было страшно...!
+It looks like a father's love endures forever, even in	Похоже, отцовская любовь вечна, даже в
+the afterlife.^000000	загробном мире.^000000
+But...	Но...
+I'm a girl!	Я же девушка!
+^990000WHAT...?!	^990000ЧТО...?!
+That's even worse!!^000000	Это ещё хуже!!^000000
+It looks like a father's love endures forever, even in the afterlife.^000000	Похоже, отцовская любовь вечна, даже в загробном мире.^000000
+^990000How dare you try to pick up on my precious daughter! Do you wish to taste an angry father's fury?!^000000	^990000Как ты смеешь приставать к моей драгоценной дочери! Хочешь отведать гнева разъярённого отца?!^000000
+W-whoa...!	О-ого...!
+I'm so sorry!	Мне так жаль!
+It's just...	Просто...
+The spirit of my father,	Дух моего отца,
+God rest his soul, is	царство ему небесное,
+a little overprotective!	немного слишком меня опекает!
+^3355FFYou step away.	^3355FFТы отходишь.
+Very. Carefully.^000000	Очень. Осторожно.^000000
+[Merchant Daven]	[Торговец Дейвен]
+I remember Geffen	Я помню Geffen
+back when it was boring. 	ещё скучным. 
+But now there are Mages and Wizards, and a flourishing	А теперь здесь маги и Wizard, и в городе процветает
+economy in this town!	экономика!
+Mages...?	Маги...?
+Economy?	Экономика?
+Who are you?	Кто вы?
+Mages are wielders of magic. But you would know more about that topic now, wouldn't you?	Маги владеют магией. Но теперь ты и сам об этом знаешь больше, правда?
+Mages and Wizards are always carrying books and studying magic. That's just the way they are.	Маги и Wizard всегда носят книги и изучают магию. Такие уж они есть.
+There's a Magic School in the NorthWest part of the city for Novices interested in becoming Mages. There, they can learn the basics of magic.	В северо-западной части города есть школа магии для новичков, которые хотят стать магами. Там они изучают основы магии.
+After becoming well experienced in the use of magic, Mages can become qualified to become Wizards.	Набравшись опыта в магии, маги могут стать Wizard.
+Wizards have access to more powerful and destructive magic spells than Mages. Mages can apply to become Wizards at the top of Geffen Tower.	Wizard имеют доступ к более мощным и разрушительным заклинаниям, чем маги. Маги могут подать заявление, чтобы стать Wizard, на вершине башни Geffen.
+The economy...?	Экономика...?
+Why, that's all thanks to Blacksmiths! But you should know that already, shouldn't you?	Это всё благодаря кузнецам! Но ты ведь должен это уже знать, правда?
+Well, I guess you can thank the Blacksmiths for the economy here in Geffen. Sure, they always dirty, sweaty, smelly and talk kind of rudely...	Что ж, наверное, за экономику Geffen стоит благодарить кузнецов. Конечно, они вечно грязные, потные, вонючие и говорят грубовато...
+But they're hard working people. Also, the ores they refine and the weapons they create are high in demand.	Но они трудолюбивые люди. К тому же руды, которые они очищают, и оружие, которое куют, очень востребованы.
+Adventurers pay Blacksmiths lots of their hard earned zeny for the high quality weapons that only they can create.	Искатели приключений платят кузнецам много тяжело заработанного zeny за качественное оружие, которое могут сделать только они.
+Me? I'm the world's most prettiest street merchant. Heh heh~	Я? Я самый красивый уличный торговец в мире. Хе-хе~
+...^EE0000Magnum Break^000000!	...^EE0000Magnum Break^000000!
+Whoa, whoa!	Ого, ого!
+It was just a joke!	Это же была шутка!
+Forgive me!	Простите!
+Magnum Break?	Magnum Break?
+But you can't even do that, can you?	Но ведь ты даже этого не умеешь, правда?
+[Hans Hadenheim]	[Ханс Хаденхайм]
+Man, the Rune-Midgard continent sure is big! How's it going, youngster?	Ох, континент Rune-Midgard и правда огромный! Как дела, юноша?
+This Geffen sure is strange. But it was worth it to travel here all the way from the Schubaltzwald Republic.	Этот Geffen и правда странный. Но стоило ехать сюда аж из Республики Schubaltzwald.
+Schubaltzwald Republic?	Республика Schubaltzwald?
+So, why are you traveling?	Так зачем вы путешествуете?
+You...	Ты...
+Don't know the	не знаешь
+You know, ally of the Rune-Midgarts Kingdom. Um... Our capital city is Juno?	Ну, союзник королевства Rune-Midgarts. Э-э... Наша столица — Juno?
+You should really	Тебе правда стоит
+read up on your	почитать о
+world events!	мировых событиях!
+Oh, you know, for business. It seems there's a lot of good money in foreign commerce.	О, знаешь, по делам. Похоже, на внешней торговле можно неплохо заработать.
+I mean, all these new cities are being discovered by explorers, so import and export trade is really booming!	То есть исследователи открывают все эти новые города, так что импорт и экспорт просто процветают!
+[Hans Handenheim]	[Ханс Ханденхайм]
+You're in the trading business yourself, right? So of course you'd understand that we're in a Golden Age of trade!	Ты и сам в торговле, правда? Так что, конечно, понимаешь, что у нас золотой век торговли!
+I guess...	Наверное...
+Those kinds of concepts might be too high brow for a rookie like you.	такие понятия слишком сложны для такого новичка, как ты.
+Anyway...	Как бы то ни было...
+Have you been some of these new lands? They're really interesting and you can learn a lot of new things from these foreign cultures.	Ты бывал в этих новых краях? Они очень интересные, и в чужих культурах можно многому научиться.
+Still, if you want to go sightseeing, I personally recommend that you visit my hometown of Juno. It's quite beautiful, you know.	И всё же если хочешь посмотреть мир, лично я советую посетить мой родной город Juno. Он очень красивый, знаешь.
+[Psychic Advisor]	[Ясновидящая]
+Don't tell me! You've come to have your fortune told, yes? I know,	Не говори! Ты пришёл узнать свою судьбу, да? Я знаю,
+I know... I can see the future! So what kind of fortune do you want?	знаю... Я вижу будущее! Так какое предсказание хочешь?
+Life!	Жизнь!
+Love!	Любовь!
+Money!	Деньги!
+Grades!	Оценки!
+Future!	Будущее!
+Fashion!	Мода!
+Life...?	Жизнь...?
+Wow, that's a really broad category. But let me contact some spirits of the spirit world and I'll see what I can do.	Ого, это очень широкая категория. Но дай-ка я свяжусь с духами потустороннего мира, и посмотрим, что можно сделать.
+Alright, I got something. Ummmm, you will live to be very, very old. How old you ask?	Хорошо, кое-что есть. Э-э-э, ты доживёшь до глубокой старости. До какой, спрашиваешь?
+^333333*cough!*^000000ty-nine years old. Isn't that good news? That's a ripe old age, and you have plenty of blissful years left to enjoy.	До ^333333*кхе!*^000000десяти девяти лет. Разве не хорошая новость? Это почтенный возраст, и у тебя ещё много счастливых лет впереди.
+Also, you'll always be successful. You'll successfully win in life and you'll successfully lose in life!	А ещё у тебя всегда будет успех. Ты будешь успешно выигрывать в жизни и успешно проигрывать в жизни!
+You might not understand that little nugget of wisdom now, but as you learn more about this crazy, crazy world, it will make more sense.	Может, сейчас ты и не поймёшь этой мудрости, но чем больше будешь узнавать об этом безумном, безумном мире, тем понятнее станет.
+What can I tell you about life? Let me contact the spirit world real quick~	Что тебе сказать о жизни? Дай-ка я быстренько свяжусь с миром духов~
+Alright, I got it!	Хорошо, есть!
+Your dreams	Твои мечты
+will come true!	сбудутся!
+Of course, I'm not sure exactly which dreams will come true, but hopefully the good dreams that you've had will become reality, rather than any of your weird nightmares.	Конечно, я не уверена, какие именно мечты сбудутся, но, надеюсь, добрые мечты станут реальностью, а не твои странные кошмары.
+Which dreams exactly? Well, the spirits are awfully reticent today. They're not exactly in the mood to talk. Spirits have lives too, you know. Wait, did that make any sense?	Какие именно мечты? Ну, духи сегодня ужасно молчаливы. Не в настроении говорить. У духов тоже есть жизнь, знаешь. Постой, это вообще имеет смысл?
+I sense that you may be about to make a rash decision that you might regret. I must advise you to slow down and think first.	Я чувствую, что ты вот-вот примешь необдуманное решение, о котором можешь пожалеть. Должна посоветовать тебе не торопиться и сначала подумать.
+Although the pressure may be high, remember that any decision made in excitement is usually a bad decision. Take a deep breath and relax.	Хоть давление может быть большим, помни: решение, принятое на эмоциях, обычно плохое. Глубоко вдохни и расслабься.
+Even if you're running out of time, it's better to slowly plan things out so that you don't waste any of your efforts, or make costly mistakes.	Даже если время уходит, лучше медленно всё спланировать, чтобы не растратить усилия и не наделать дорогих ошибок.
+Remember that calm,	Помни: спокойное,
+collected patience	собранное терпение —
+is the key to overcoming crisis.	ключ к преодолению кризиса.
+Hmmm... I sense that you are experiencing a loss of direction in life. Should you prioritize security or happiness?	Хм-м-м... Я чувствую, что ты потерял направление в жизни. Что важнее — безопасность или счастье?
+I suggest that you think fully and carefully before deciding what path is best for you. And remember, you can only learn from your mistakes.	Советую тщательно всё обдумать, прежде чем решить, какой путь для тебя лучший. И помни: учиться можно только на своих ошибках.
+If you plan carefully and perform positive, constructive actions with a good attitude, you can	Если будешь тщательно планировать и делать добрые, конструктивные дела с хорошим настроем, то сможешь
+have it all!	иметь всё!
+I sense that you've had a quarrel with someone close to you. Someone for whom you care for dearly.	Я чувствую, что ты поссорился с кем-то близким. С кем-то, кто тебе очень дорог.
+You must take the initiative! Try and resolve this matter without getting too caught up in your emotions.	Ты должен проявить инициативу! Попробуй решить это, не слишком поддаваясь эмоциям.
+Try to make amends, swallow your pride and apologize sincerely if you have to. Isn't friendship worth it? I think so.	Попробуй помириться, усмири гордость и искренне извинись, если нужно. Разве дружба того не стоит? Думаю, стоит.
+Well, I hope I settled any doubts you've had about the future. That is, after all, my job as a professional psychic consultant. Come back anytime~	Что ж, надеюсь, я развеяла твои сомнения насчёт будущего. В конце концов, это моя работа как профессиональной ясновидящей. Приходи в любое время~
+You want to know your Love fortune? Oh ho~ Then there must be somebody that you like! Come on, you can tell me!	Хочешь знать о любви? О-хо~ Значит, тебе кто-то нравится! Ну же, мне можно сказать!
+Oh right...	А, точно...
+Um, I sense a strong love energy emanating from your soul. It's quite intimidating and pushes away the weak and the spineless.	Э-э, я чувствую сильную энергию любви, исходящую от твоей души. Она довольно грозная и отталкивает слабых и бесхребетных.
+So basically, I foresee that you'll only be attracting really strong people soon. You know, like professional athletes, bodybuilders, construction workers, that sort of thing.	Так что, по сути, я предсказываю, что скоро ты будешь привлекать только очень сильных людей. Ну, профессиональных спортсменов, культуристов, строителей и всё такое.
+So if this is what you want, congratulations! Fortune smiles upon you with joy this day.	Так что если ты этого и хотел — поздравляю! Судьба радостно улыбается тебе сегодня.
+But if this is the opposite of what you want, well, I'm sorry. Fortune smiles upon you with sarcasm this day. But it's not too late to change destiny!	А если ты хотел как раз противоположного — ну, извини. Судьба улыбается тебе сегодня с сарказмом. Но изменить судьбу ещё не поздно!
+Looooove, eh? 	Любо-о-овь, а? 
+Let me contact	Дай-ка я свяжусь
+the spirits for a second.	с духами на минутку.
+Ah! An old flame will return! I don't know if they'll fall in love with you again, ask you for money, or if that person's back for revenge...	А! Вернётся давняя любовь! Не знаю, влюбится ли в тебя снова, попросит денег или вернулась отомстить...
+But an old flame will definitely resurface in your life. Somehow. So if that's good news, congratulations! But, if that's bad news, then be careful!	Но давняя любовь точно снова появится в твоей жизни. Как-то. Так что если это хорошая новость — поздравляю! А если плохая — будь осторожен!
+Um...	Э-э...
+The boy that you	Парень, с которым ты
+The girl that you	Девушка, с которой ты
+are currently seeing	сейчас встречаешься,
+is perfect for you!	идеально тебе подходит!
+How did you know?	Откуда вы знаете?
+You're so wrong!	Вы совсем ошибаетесь!
+I'm single!	Я одинок!
+We psychics are pretty accurate at this kind of thing. And it's so good to see that you're really happy with your partner!	Мы, ясновидящие, в таких вещах довольно точны. И так приятно видеть, что ты правда счастлив со своей парой!
+You didn't let me finish my sentence. What I meant to say was...	Ты не дал мне закончить предложение. Я хотела сказать...
+are currently seeing is perfect for you if you want to live the rest of your life in utter misery!	сейчас встречаешься, идеально тебе подходит, если хочешь прожить остаток жизни в полном несчастье!
+But even if you break up, do it as soon as possible and try to be good friends after the matter.	Но если и расстанетесь, сделайте это как можно скорее и постарайтесь потом остаться хорошими друзьями.
+It'll make better people out of both of you. But that's just what I think.	Это сделает вас обоих лучше. Но это лишь моё мнение.
+Um, I'm sorry.	Э-э, извини.
+Sometimes, I get the future and the present mixed up. You know, since I'm always looking into the future...?	Иногда я путаю будущее с настоящим. Ну, потому что я всё время смотрю в будущее...?
+What I meant to say was	Я хотела сказать, что
+^3355FFyou and the perfect woman will soon fall in love^000000. Yes, that's what I meant!	^3355FFты и идеальная женщина скоро влюбитесь^000000. Да, именно это я имела в виду!
+^3355FFyou will soon be swept off your feet by the perfect guy^000000. Yes, that's what I meant!	^3355FFтебя скоро закружит идеальный парень^000000. Да, именно это я имела в виду!
+Looking for romance, eh? Life can always use a little more excitement.	Ищешь романтики, а? Немного больше волнения жизни не помешает.
+That's strange, I foresee a Love Triangle in your future. No, wait! A Love...	Странно, я вижу в твоём будущем любовный треугольник. Нет, постой! Любовный...
+Decagon?	десятиугольник?
+What's the shape with eleven sides? Now, you can't expect me to know that off the top of my head. I'm a psychic, not a mathematician!	Как называется фигура с одиннадцатью сторонами? Ну, не жди, что я буду знать это наизусть. Я ясновидящая, а не математик!
+Love is always fun! Even in this bleak world, love surrounds us in its inviting glow. Treasure that person who is special to you, and come back for another reading!	Любовь — это всегда весело! Даже в этом мрачном мире любовь окружает нас своим манящим сиянием. Береги того особенного человека и приходи за новым предсказанием!
+Money? Well, you must be more fortunate in money than I am. After all, I sit here all day and give this service for free!	Деньги? Ну, тебе с деньгами, наверное, везёт больше, чем мне. В конце концов, я сижу здесь целый день и оказываю эту услугу бесплатно!
+Um, the spirits tell me that you might not win the lottery, no matter how many tickets you buy. I'm sorry, but it's true.	Э-э, духи говорят, что ты, наверное, не выиграешь в лотерею, сколько бы билетов ни купил. Извини, но это правда.
+But I just saved you a lifetime's worth of lottery tickets! That could be quite a hefty sum of money!	Но я только что сберегла тебе лотерейных билетов на целую жизнь! Это может быть немалая сумма!
+Ah yes. Let me contact the spirit world. They usually have sound financial advice, despite the fact that don't have any sort of economy over there.	А, да. Дай-ка я свяжусь с миром духов. Они обычно дают дельные финансовые советы, хоть у них там и нет никакой экономики.
+First off, be accountable for your own money and use a budget that works for you. A good rule of thumb? For every ten zeny you earn, put one zeny aside and either save it or invest it for later.	Во-первых, отвечай за свои деньги и держись удобного бюджета. Хорошее правило? С каждых десяти zeny, которые зарабатываешь, откладывай один — копи или вкладывай на потом.
+And whatever you do, don't work as a psychic advisor in Rune-Midgard. The real cash, apparently, is in discovering new countries. Why didn't I do that?!	И что бы ни было, не работай ясновидящим в Rune-Midgard. Настоящие деньги, похоже, в открытии новых стран. Почему я до этого не додумалась?!
+So you want to know about money, eh? Let me commune with the spirits of the supernatural realm...	Так хочешь знать о деньгах, а? Дай-ка я пообщаюсь с духами сверхъестественного мира...
+Ah yes. They are telling me that it's best to be moderate in all things. Certainly, you must make sure that your expeditures don't exceed your budget.	А, да. Они говорят, что во всём лучше быть умеренным. Конечно, следи, чтобы расходы не превышали бюджет.
+However, you should also avoid gambling with your money. By that, I mean you should save and invest carefully. Don't be tempted into risky get-rich-quick schemes!	Однако избегай и азартных игр с деньгами. То есть копи и вкладывай осторожно. Не поддавайся соблазну рискованных схем быстрого обогащения!
+On the other hand, get-rich-not-as-quick schemes are okay, so long as you know what you are doing. I'm right, aren't I?	С другой стороны, схемы не такого быстрого обогащения — нормально, если знаешь, что делаешь. Я ведь права?
+Well, you need money to live, but having money alone isn't living. Don't forget that there are other important things. And try not to stress out, okay?	Что ж, деньги нужны, чтобы жить, но сами деньги — это ещё не жизнь. Не забывай, что есть и другие важные вещи. И старайся не нервничать, хорошо?
+Your grades? You're still in school? I'm impressed! Your eyes tell me you are rather mature for your age. Alright, let me contact the spirits...	Твои оценки? Ты ещё учишься? Я впечатлена! По глазам видно, что ты довольно зрелый для своего возраста. Хорошо, дай-ка я свяжусь с духами...
+Hm? All the spirits said was 'Did you study?' Well, I guess I answered your question with yet another question!	Хм? Духи сказали только: «А ты учился?» Ну, наверное, я ответила на твой вопрос ещё одним вопросом!
+You're asking me about your grades? That's weird. I mean, they only ask about your report card at school, right?	Ты спрашиваешь меня об оценках? Странно. То есть о табеле спрашивают только в школе, правда?
+An education is really important, but don't be discouraged if your grades aren't as good as you'd like.	Образование правда важно, но не отчаивайся, если оценки не такие хорошие, как хотелось бы.
+Perhaps your style of learning isn't really supported by your school, or maybe you're not that interested in academics. Understandable.	Может, твой способ обучения школа не очень поддерживает, а может, тебе не слишком интересна учёба. Понятно.
+The spirits tell me that you should experiment with different learning styles, so that you can make sure that you get the grades that you want.	Духи говорят, что стоит попробовать разные способы обучения, чтобы получать желаемые оценки.
+The spirits are	Духи сегодня
+awfully lazy today.	ужасно ленивы.
+^FF0000F MINUS^000000!	^FF0000ДВОЙКА С МИНУСОМ^000000!
+Hahahahahahaha~!	Ха-ха-ха-ха-ха-ха~!
+Oh, I'm sorry, I just love doing that. Okay, let me ask the spirits for real this time. Hmmmm...	Ой, извини, просто обожаю так делать. Хорошо, в этот раз спрошу духов по-настоящему. Хм-м-м...
+Hmm. The spirits are being awfully rude today. They're saying, 'If you're so worried about your grades, why don't you ask your teacher?'	Хм. Духи сегодня ужасно грубы. Говорят: «Если так волнуешься за оценки, почему бы не спросить учителя?»
+Now that I think about it, they do have a point. Why don't you ask your teacher, professor or whatever to see if you have any problems?	А если подумать, они правы. Почему бы не спросить учителя, профессора или кого там, есть ли у тебя проблемы?
+I mean, they're being paid to help you. And well, my service is free. So... Yeah.	То есть им платят, чтобы помогать тебе. А моя услуга бесплатная. Так что... ага.
+Oh cool!	О, класс!
+I sense that you will soon be receiving straight A's...	Я чувствую, что скоро получишь одни пятёрки...
+In Effort!	за старание!
+Now, I couldn't tell you what your real grades are. You might be destined to get an A in every class or subject, but if I told you that...	Настоящих оценок я тебе не скажу. Может, тебе суждено получить пятёрку по каждому предмету, но если бы я тебе сказала...
+You'd probably get cocky, slack off on studying, fail your classes and cause a time paradox. I mean, I have to actually be in the future to actually see it, you know?	Ты бы, наверное, зазнался, забросил учёбу, провалил предметы и вызвал временной парадокс. То есть мне ведь нужно правда быть в будущем, чтобы его увидеть, понимаешь?
+Instead of worrying about time paradoxes, why don't you make your own destiny?	Вместо того чтобы беспокоиться о временных парадоксах, почему бы не творить собственную судьбу?
+Well, in any case, concentrating on your studies is tough, but it can be rewarding. I hope you do well in whatever you choose to do~	Так или иначе, сосредоточиться на учёбе трудно, но это вознаграждается. Надеюсь, тебе удастся всё, что выберешь~
+The future? I thought it was implied that any fortune I tell you is about the future in the specific field that you choose.	Будущее? Я думала, само собой разумеется, что любое предсказание — о будущем в выбранной тобой области.
+I guess you want to know about the future in general. Let me commune with the spirits, and we'll see what they have to say, okay?	Наверное, ты хочешь знать о будущем вообще. Дай-ка я пообщаюсь с духами, и посмотрим, что они скажут, хорошо?
+In the future, Sex, Violence, and Rock and Roll are completely abolished. Mankind experiences an era of complete peace and utter boredom.	В будущем секс, насилие и рок-н-ролл полностью запретят. Человечество переживёт эпоху полного мира и абсолютной скуки.
+I don't know how far in the future that will occur, but it better not happen soon!	Не знаю, насколько далёкого будущего это касается, но лучше бы не скоро!
+In the future, Earth is protected by a single giant robot: Plutonium Overdrive Ignition Negatron G a.k.a POING.	В будущем Землю будет защищать один гигантский робот: Plutonium Overdrive Ignition Negatron G, он же POING.
+POING fights off many Kylorian invasions for years, until it is finally defeated by Dr. Hubris' Mechanical Overlord: Nyxltron 47.	POING годами будет отбивать многочисленные нашествия килорианцев, пока его наконец не победит механический повелитель доктора Хубриса: Nyxltron 47.
+Luckily, Doctor Pyeus finishes the Gravitron Oblivion Drive for the Plutonium Overdrive Ignition Negatron G system just in time.	К счастью, доктор Пиеус как раз вовремя достроит Gravitron Oblivion Drive для системы Plutonium Overdrive Ignition Negatron G.
+And so, POING rises again, reborn as the Automatic Hero: GOD-POING. Of course, Nyxltron 47 is destroyed.	И так POING восстанет снова, возрождённый как автоматический герой: GOD-POING. Конечно, Nyxltron 47 будет уничтожен.
+That's probably the most important thing you'll ever learn about the future. Trust me, the rest of it's boring.	Наверное, это самое важное, что ты когда-либо узнаешь о будущем. Поверь, остальное скучно.
+In the future, believe it or not, the internet will be replaced by a giant brain. I don't know how, but trust me, this brain's huge.	В будущем, хочешь верь, хочешь нет, интернет заменит гигантский мозг. Не знаю как, но поверь, этот мозг огромный.
+Thanks to the number of internet web journals, this brain becomes peaceful, and decides not to take over the world as it originally planned.	Благодаря количеству веб-дневников этот мозг станет мирным и решит не захватывать мир, как сначала планировал.
+Yes...	Да...
+This weird brain thing definitely becomes a source for good, a loving benefactor to the human race, so long as people keep writing personal entries on the internet.	Этот странный мозг непременно станет источником добра, любящим благодетелем человечества, пока люди будут писать личные записи в интернете.
+In the future, they genetically engineer all sorts of plants.	В будущем генетически будут создавать всевозможные растения.
+So many kinds! It's crazy I tell you!	Столько видов! Это безумие, говорю тебе!
+Eventually, they create trees that grow celebrity impersonators. Today, it looks like a miracle of science, and a threat to Hollywood starlets.	В итоге создадут деревья, на которых растут двойники знаменитостей. Сегодня это кажется чудом науки и угрозой для голливудских звёздочек.
+However, the people who buy these trees are the same kind who who wear those really tacky shirts...	Однако эти деревья будут покупать те же люди, что носят такие совершенно безвкусные футболки...
+You know, the kind with a lame sense of humor where it will have the word 'Cat-o-strophic' and there's this little kitten dressed like a mad scientist or something.	Ну, с убогим чувством юмора, где написано «Кото-строфа», а на картинке котёнок, одетый как безумный учёный или что-то такое.
+That's my prediction. Can you really argue with the wisdom of the spirit world?	Таково моё предсказание. Разве можно спорить с мудростью мира духов?
+Fashion...?	Мода...?
+What does that have to do with matters of the supernatural? Well, um, let me contact the spirits. Ah! Here we go...	При чём тут сверхъестественное? Ну, э-э, дай-ка я свяжусь с духами. А! Вот...
+I'm seeing something...	Я что-то вижу...
+It looks like, a...	Похоже на...
+A... Fish?	На... рыбу?
+On someone's head?	У кого-то на голове?
+It was the most horrible vision!	Это было самое ужасное видение!
+It feels nice to wear expensive headgears! And it's nice to wear fancy clothing too! But remember...	Приятно носить дорогие головные уборы! И изысканную одежду тоже! Но помни...
+No matter how much zeny you may put into your wardrobe, you'll look silly unless you match the things you wear.	Сколько бы zeny ни вложил в гардероб, будешь выглядеть глупо, если вещи не сочетаются друг с другом.
+Now, here's a good example of a mismatched outfit. Imagine some Crusader wearing a Crown, Elven ears and an Iron Cain.	Вот хороший пример неудачного наряда. Представь крестоносца в короне, эльфийских ушах и с Iron Cain.
+Instead of looking cool, they look sort of like an Evil Keebler Prince. Spooky, huh?	Вместо того чтобы выглядеть круто, он похож на злого принца-эльфа с печенья. Жутко, правда?
+I predict...	Я предсказываю...
+That Cowboy Hats will be very popular among female	что ковбойские шляпы станут очень популярны среди
+Super Novices	Super Novice-девушек
+very soon!	очень скоро!
+Come on, wouldn't you agree? Cowboy Hats look great on Super Novices!	Ну же, разве нет? Ковбойские шляпы отлично смотрятся на Super Novice!
+Sometimes, it's a cute idea to follow a theme. Like, if you wear both Angel Wing and Angel Wing Ears at the same time.	Иногда мило придерживаться темы. Например, носить одновременно Angel Wing и Angel Wing Ears.
+Of course, that might be too expensive for most people, but you get the idea.	Конечно, для большинства это может быть слишком дорого, но суть ты понял.
+I now predict that the Sombrero will be come very popular when a mass group of Bards form a guild in which the members only wear Sombreros.	Теперь я предсказываю, что Sombrero станет очень популярным, когда много бардов создадут гильдию, члены которой носят только Sombrero.
+Or was it the Feathered Bonnet that's supposed to skyrocket in popularity? Both of those hats are just sooo stylish, especially on Bards...	Или это Feathered Bonnet должен был взлететь в популярности? Обе эти шляпы та-а-акие стильные, особенно на бардах...
+We psychic consultants aren't really trained for fashion matters, but I hope I was at least a little bit of help to you.	Нас, ясновидящих, не особо учат моде, но надеюсь, я хоть немного тебе помогла.
+[Estheres]	[Эстерес]
+Hello, I'm the resident expert of Monsterology here in Geffen. Is there anything in particular that you're curious about?	Привет, я местный знаток монстрологии здесь, в Geffen. Тебя что-то особенно интересует?
+Monsters in the Area.	Монстры поблизости.
+Recent Monster News.	Последние новости о монстрах.
+Era of Monsters	Эпоха монстров
+Jellopy Theory.	Теория Jellopy.
+Well, as you may already know, since Wizards and Mages train in Geffen, monsters tend to stay away from the city. So tired adventurers are welcome to rest here.	Ну, как ты, наверное, знаешь, поскольку в Geffen тренируются Wizard и маги, монстры держатся подальше от города. Так что уставшие искатели приключений могут здесь отдохнуть.
+Still, if you want to seek out strong monsters, you can cross the bridge to the West and fight Kobolds.	И всё же если ищешь сильных монстров, можешь перейти мост на запад и сражаться с Kobold.
+You look strong enough for that kind of challenge. But if you see anyone more reckless cross the Western bridge, you might want to give them a warning.	Ты, похоже, достаточно силён для такого испытания. Но если увидишь кого-то более безрассудного на западном мосту, стоит его предупредить.
+Um, but if you're planning to go there, you better not go alone. I really recommend that you be well prepared if you're gonna fight those kinds of monsters.	Э-э, но если собираешься туда, лучше не ходи один. Очень советую хорошо подготовиться, если будешь сражаться с такими монстрами.
+Recent news?	Последние новости?
+Well, the Juno Monster Musuem is now open to the public. They have a fascinating exhibit and various monsters are now on display!	Ну, Музей монстров в Juno теперь открыт для посетителей. Там захватывающая выставка и показывают разных монстров!
+I mean, I've read about all sorts of monsters in the Prontera and Juno Libraries, and encountered a few in the wild, but now I get a chance to see some strong monsters in real life!	То есть я читала о всяких монстрах в библиотеках Prontera и Juno и нескольких встречала в дикой природе, а теперь у меня есть шанс увидеть сильных монстров вживую!
+What's also exciting is the exploration achieved by you adventurers for the Rune-Midgarts Kingdom.	А ещё захватывают исследования, которые вы, искатели приключений, проводите для королевства Rune-Midgarts.
+When a new land is discovered, there are usually unique monsters that are indigenous to that area.	Когда открывают новую землю, там обычно есть уникальные монстры, которые водятся только в той местности.
+So new monsters are basically being discovered all the time! The variety of creatures that roam this world is really quite fascinating.	Так что новых монстров открывают, по сути, постоянно! Разнообразие существ, что бродят по этому миру, правда захватывает.
+The truth is that monsters have existed since ancient times. The Era of Monsters was when the power of the monsters was at its peak.	Правда в том, что монстры существуют с древних времён. Эпоха монстров — это время, когда их сила была на пике.
+They've plagued humans for a long time, but were completely annihilated in a great war between mankind and the monsters.	Они долго мучили людей, но были полностью уничтожены в великой войне между человечеством и монстрами.
+However, as the balance of nature has changed, the monsters have inevitably returned. Not too many people know this, but most monsters were gentle creatures at one time. It's sad, really...	Однако когда равновесие природы изменилось, монстры неизбежно вернулись. Мало кто знает, но когда-то большинство монстров были кроткими созданиями. Правда грустно...
+Ah yes, Jellopy.	А, да, Jellopy.
+It seems that almost every monster around is composed of Jellopy. But is it just a crystallization made by some monsters, or is it... More?	Похоже, почти каждый монстр состоит из Jellopy. Но это просто кристаллизация, которую образуют некоторые монстры, или... что-то большее?
+From our research of ancient monsters and studies of recently discovered monsters, it seems that that traces of Jellopy cannot be found in stronger beasts.	Из наших исследований древних монстров и недавно открытых похоже, что следов Jellopy у более сильных зверей не найти.
+Still, may of us believe that there might be some relation to Jellopy and monsters, although it may be hard to believe that there is any.	И всё же многие из нас верят, что между Jellopy и монстрами может быть связь, хоть в это и трудно поверить.
+It's possible that Jellopy may be linked to a monster's personality and strength. So, if you mixed Jellopy with something, you'd create a stronger monster.	Возможно, Jellopy связан с характером и силой монстра. Так что если смешать Jellopy с чем-то, получился бы более сильный монстр.
+Of course, doing that kind of experimentation just seems dangerous. You might be able to unleash some really scary monsters into the world...	Конечно, такие опыты кажутся опасными. Можно выпустить в мир по-настоящему страшных монстров...
+[Citizen]	[Горожанин]
+There was a skillful weaponsmith	В Al De Baran жил искусный оружейник,
+in Al De Baran who had 4 sons.	у которого было 4 сына.
+Unfortunately he lost all of his sons	К сожалению, он потерял всех сыновей,
+while developing a powerful weapon.	разрабатывая мощное оружие.
+The father survived alone from the tragedy.	Отец выжил в этой трагедии один.
+How sad it will be for the father...	Как же тяжело отцу...
+Because of the incident, the weaponsmith	Из-за того случая оружейник
+retired from his work and hid himself somewhere.	оставил ремесло и где-то спрятался.
+After that, no one could ever see	С тех пор никто не видел
+the powerful weapon that he and his sons were developing.	мощного оружия, которое разрабатывали он и его сыновья.
+I don't think that 4 sons of him	Не думаю, что 4 его сына
+went to the heaven with the anxiety.	отошли на небеса спокойно.
+[Waba]	[Ваба]
+Hello there! I have traveled far from the Kingdom of Gonryun, my hometown.	Привет! Я путешествую издалека, из Королевства Gonryun, моего родного края.
+I invite all to visit and celebrate the diversity of Gonryun! We welcome all sorts of visitors.	Приглашаю всех посетить Gonryun и насладиться его разнообразием! Мы рады всем гостям.
+Gonryun? What is that?	Gonryun? Что это?
+Travel to Gonryun.	Отправиться в Gonryun.
+Nevermind.	Не надо.
+The Kingdom of Gonryun is a sight to behold! It floats high above the sky, beyond the pillar of light!	Королевство Gonryun — зрелище! Оно парит высоко в небе, за столпом света!
+You can certainly appreciate the sights of the floating mainland! If you go, be sure to try.	Ты непременно оценишь виды парящего материка! Если пойдёшь, обязательно попробуй.
+The steamed dumplings and peaches, they're a Gonryun specialty not to be missed!	Паровые пирожки и персики — фирменные блюда Gonryun, их нельзя пропустить!
+The traveling expenses are ^0000ff10,000 zeny^000000.  The fee is a bit pricy but this is because of the dangerous nature of the trip.	Дорога стоит ^0000ff10,000 zeny^000000. Плата немного высокая, но это из-за опасности путешествия.
+The return trip is free, however. Are you prepared to go?	Однако возвращение бесплатное. Ты готов отправляться?
+Let's Go!	Поехали!
+Actually... I changed my mind, sorry.	Вообще-то... я передумал, извините.
+I am sorry if it seems like a lot, but the ^0000ff10,000 zeny^000000 we request is necessary in order to make the trip.	Извини, если кажется, что это много, но ^0000ff10,000 zeny^000000, которые мы просим, нужны для путешествия.
+Please see me again if you want to visit! I am pleased just to meet an honored guest from the Continent.	Приходи ко мне снова, если захочешь посетить! Я рад просто встретить почётного гостя с континента.
+We are ready to head back as soon as the conditions are favorable.	Мы готовы возвращаться, как только будет благоприятная погода.
+ALBERTA.	ALBERTA.
+I'll stay a bit longer.	Я ещё немного побуду.
+Oh there's no rush! Enjoy yourself and take in all the sights!	О, не торопись! Развлекайся и посмотри все достопримечательности!
+[Choseryu]	[Чосерю]
+The sacred pillar of light connects this island to Gonryun Kingdom. There's no time to idly chit chat now, be on your way.	Священный столп света соединяет этот остров с Королевством Gonryun. Нет времени на пустую болтовню, отправляйся.
+I hope you will have many fond memories of Gonryun before you leave.	Надеюсь, прежде чем уедешь, у тебя останется много тёплых воспоминаний о Gonryun.
+If you're ready to set sail I can send you back to the harbor.	Если готов отплыть, я могу отправить тебя обратно в гавань.
+Send me to the harbor.	Отправьте меня в гавань.
+I'd like to stay a bit longer.	Я хочу ещё немного побыть.
+Please come back to visit soon!	Пожалуйста, приезжай снова!
+Be sure to see all that Gonryun has to offer!	Обязательно посмотри всё, что предлагает Gonryun!
+[Mayouban]	[Маюбан]
+Welcome! Your face is new around here. We've had many strangers from the outside coming into the village recently.	Добро пожаловать! Твоё лицо здесь новое. В последнее время в деревню приходит много чужаков.
+We've been quite short-handed here at the hotel.	В гостинице нам очень не хватает рук.
+It always seems to be 'get me this' or 'get me that' with the customers! Never a tip or a compliment. I suppose I should really welcome all the extra business.	От клиентов всегда только «принеси то» или «принеси это»! Ни чаевых, ни комплимента. Наверное, стоит радоваться дополнительным клиентам.
+I'd like something to drink.	Я бы что-нибудь выпил.
+I'll be on my way.	Я пойду.
+Here you go.  There have been so many rowdy customers lately sometimes I'd just like to sit down and have a drink myself.	Вот, пожалуйста. В последнее время столько буйных клиентов, что иногда хочется самой сесть и выпить.
+May you have a safe journey! Come back any time.	Счастливого пути! Приходи в любое время.
+[Chen Wan Sok]	[Чен Ван Сок]
+The village Elder here is truly a sociable fellow. Just because he is friendly does not mean he is lax on the rules! He can get riled up sometimes.	Здешний старейшина деревни правда общительный человек. Но то, что он приветлив, не значит, что он снисходителен к правилам! Иногда он бывает вспыльчивым.
+When the Elder's blessing, you can get away with a lot of things in this town. Sometimes there are those that cause mischief, but they are always dealt with.	С благословения старейшины в этом городе многое сходит с рук. Иногда попадаются хулиганы, но с ними всегда разбираются.
+[Hanyon Kyou]	[Ханьон Кёу]
+How could I have done something like this?	Как я мог такое сделать?
+I've dropped my lucky knife! Now it's probably gone forever.	Я потерял свой счастливый нож! Теперь его, наверное, не найти.
+[Gaiysonchoru]	[Гаисончору]
+Well......... I'm worried.	Ну......... Я волнуюсь.
+So very worried.	Очень волнуюсь.
+-something is hidden underneath the sand dunes-	-под дюнами что-то спрятано-
+-You have found an -	-Вы нашли -
+-undefined knife.-	-неизвестный нож.-
+[Sungson Gam]	[Сунсон Гам]
+Festival is always wonderful.	Праздник — это всегда чудесно.
+That's why I love this town.	Поэтому я и люблю этот город.
+This town make me feel that I am	В этом городе чувствую себя,
+in the middle of festival all the time. hehe.	будто всё время на празднике. Хе-хе.
+[Joonpo Lyang]	[Чунпо Лян]
+We are proud in name of independent nation	Мы гордимся независимостью нашего народа
+We've been fighting againt the evil envaders	Мы сражались со злыми захватчиками,
+who wanted to take this blessed land.	которые хотели захватить эту благословенную землю.
+And we did win the battles and kept our land until now.	И мы побеждали и сохранили свою землю до сих пор.
+We believe in Victory of Triumphal song!	Мы верим в победную песнь триумфа!
+That represents our sunrise!	Она — наш рассвет!
+[Wonsuk Chen]	[Вонсук Чен]
+A chieft of this town is	Глава этого города —
+an open-hearted man.	открытый человек.
+But I heard that there are some	Но я слышал, что некоторым
+people who don't like his character. hmm..	не нравится его характер. Хм..
+Well, I like my town. Chief's efforts	Что ж, я люблю свой город. Усилия главы
+make our town way better. I just hope	делают наш город гораздо лучше. Надеюсь лишь,
+I don't get to see some dummies	что больше не увижу
+around the town anymore.	дураков в городе.
+[Moonjin Chung]	[Мунчин Чон]
+The men in our town, Gonryun are	Мужчины нашего города Gonryun —
+all brave and energetic.	все смелые и энергичные.
+But, they are unable to get married	Но в последнее время они не могут
+these days..	жениться..
+It's all because there are	А всё потому, что мужчин
+way more men than women.	гораздо больше, чем женщин.
+I am not even sure whether	Я даже не уверена,
+my son could get married	сможет ли мой сын жениться
+or not. hmm..	или нет. Хм..
+[Gatekeeper]	[Привратник]
+Welcome. This is a resident	Добро пожаловать. Это резиденция
+of SaYumMoon, a chief	СаЮмМуна, главы
+of this town.	этого города.
+It won't likely to happen	Вряд ли такое случится,
+but, if we see anything suspicious,	но если увидим что-то подозрительное,
+we'll arrest you right away.	сразу тебя арестуем.
+But do not worry that much.	Но не волнуйся слишком.
+Nothing will happen I believe.	Думаю, ничего не случится.
+Enjoy your visit.	Приятного посещения.
+[SungChul Ki]	[Сончхоль Ки]
+puuuuu....This sure is	Пу-у-ух.... Вот это уж
+something to worry about.	настоящий повод волноваться.
+SungChul Ki is my name.	Меня зовут Сончхоль Ки.
+I am a great tea maker.	Я отличный мастер чая.
+I give all my efforts	Я прикладываю все усилия,
+in making tasty tea	чтобы готовить вкусный чай
+night and day.	днём и ночью.
+hu...but I haven't make any	Ху... но в последнее время не удалось
+great tea lately.	сделать ни одного отличного чая.
+I need some special	Нужны какие-то особые
+ingredients...	ингредиенты...
+There's a rumor says with snake,	Говорят, со змеёй
+it's possible to make great tea.	можно сделать отличный чай.
+But where can I find and how can	Но где её найти и как
+I catch one? that's not possible.	поймать? Это невозможно.
+hmm...	Хм...
+[Kuha Woo]	[Куха У]
+Like I expected, with my age,	Как я и думал, в моём возрасте
+they don't sell alcohol to me.	мне не продают алкоголь.
+Adults seems enjoying drinks.	Взрослым, похоже, нравятся напитки.
+I wonder how it taste.	Интересно, какой он на вкус.
+However, they're making	Зато они готовят
+some tasty tea that even kid	вкусный чай, который даже такой малыш,
+like me can enjoy.	как я, может пить.
+It's such a heart beating	Аж сердце колотится,
+just even thinking about this new tea.	стоит подумать об этом новом чае.
+[Wonchi Ha]	[Вончи Ха]
+Come to Gonryun where passion	Приезжайте в Gonryun, где бурлит страсть
+and energy overflows. You can feel liveliness	и энергия. Жизнь здесь чувствуешь,
+just by walking around!	просто прогуливаясь!
+I am responsible to help you	Я отвечаю за помощь
+with any questions you may have.	с любыми вашими вопросами,
+so please feel free to ask any	так что, пожалуйста, спрашивайте о
+resident of Chief	резиденции главы
+Tool Dealer	Лавка инструментов
+Weapon Dealer	Оружейник
+Armor Dealer	Бронник
+wine shop	винная лавка
+In your minimap	На миникарте
+Head to ^FF3355+^000000	идите к ^FF3355+^000000
+You'll get to a resident of chief.	Там резиденция главы.
+Enjoy your trip in	Приятного путешествия
+lovely Gonryun!	по чудесному Gonryun!
+Head to ^CE6300+^000000	Идите к ^CE6300+^000000
+You'll get to a Tool Dealer.	Там лавка инструментов.
+Head to ^55FF33+^000000	Идите к ^55FF33+^000000
+You'll get to a Weapon Dealer.	Там оружейник.
+Head to ^3355FF+^000000	Идите к ^3355FF+^000000
+You'll get to an Armor Dealer.	Там бронник.
+Head to ^FFFFFF+^000000	Идите к ^FFFFFF+^000000
+You'll get to a wine shop.	Там винная лавка.
+[Waguo]	[Вагуо]
+You know what?	Знаешь что?
+This place used to be a shrine.	Когда-то здесь было святилище.
+From the certain period time,	С определённого времени
+the Taoist hermits who failed to	сюда начали собираться даосские отшельники,
+get to the kingdom in the sky began	которым не удалось попасть в небесное королевство,
+to gather, it became a den of monsters.	и оно стало логовом монстров.
+It was pretty noisy last night huh?	Вчера ночью было довольно шумно, а?
+Because of that theif, it was a mess.	Из-за того вора всё пошло кувырком.
+Noisier than the festivals.	Шумнее, чем на праздниках.
+I couldn't sleep at all...	Я совсем не спал...
+Ahh~~~~!	А-а-ах~~~~!
+I was night working last night	Вчера я работал ночью
+and all of a sudden, I saw	и вдруг увидел,
+something running straight	как что-то бежит прямо
+into a shrine.	к святилищу.
+It was moving so fast that	Оно двигалось так быстро, что
+I couldn't even decide to chase it	я даже не успел решить, гнаться ли
+at all.  It was a ponderous creature	за ним. Это было неуклюжее существо,
+looked like human.  I wonder	похожее на человека. Интересно,
+what it was...	что это было...
+You know what??	Знаешь что??
+Town is getting ready for the	Город готовится к
+Festival, But it's taking long time.	празднику, но это длится долго.
+It never happended in the past.	Такого раньше никогда не было.
+[Leeheemin]	[Ли Хи Мин]
+Welcome~	Добро пожаловать~
+Did you enjoy sightseeing	Тебе понравились виды
+on the way?	по дороге?
+Small buildings you saw are a structures	Маленькие здания, которые ты видел, — это сооружения,
+we made with hard working efforts.	которые мы сделали тяжёлым трудом.
+They are a miniatures of	Это миниатюры
+Rune-Midgarts Kingdom.	королевства Rune-Midgarts.
+You can have a view of	Можно одним взглядом
+cities at a glance.	охватить города.
+It was not easy to work on it.	Работать над ними было нелегко.
+Don't you think they're masterpiece?	Разве не шедевры?
+If you look around carefully,	Если внимательно осмотришься,
+You'll find a lots of beautiful	найдёшь много красивых
+sights all over the town.	мест по всему городу.
+[Young Man]	[Юноша]
+Huh. So that giant	Ого. Так тот гигантский
+air pouch can make	мешок с воздухом может
+people float in midair?	поднять людей в воздух?
+Would filling my tummy	А если надуть живот
+with air work the same way?	воздухом, сработает так же?
+[Emily]	[Эмили]
+I feel so blessed to	Я так счастлива, что
+live in this quant, little	живу в этом очаровательном
+town. It's so beautiful, and	городке. Здесь так красиво,
+everyone here is so nice~	и все такие приветливые~
+For some reason, my older	Почему-то моя старшая
+sister wants to move out of	сестра хочет как можно скорее
+Hugel as soon as she can. She	уехать из Hugel. Она
+Says that she's getting creeped	говорит, что её пугают
+out by the people that live here.	люди, которые здесь живут.
+Don't you think that sounds weird?	Разве это не странно звучит?
+[Mudie]	[Муди]
+The Monster Races	Скачки монстров —
+are probably the biggest	наверное, главная
+attraction here in Hugel.	достопримечательность здесь, в Hugel.
+We don't have much else	Боюсь, больше у нас
+going on here, I'm afraid.	особо ничего нет.
+If you want to go visit	Если хочешь посетить
+the Monster Race Arena,	арену скачек монстров,
+just head towards the	просто иди в направлении
+7 'o clock direction on	7 часов на
+your Mini-Map, and look for	миникарте и ищи
+the hill surrounded by a fence.	холм, обнесённый забором.
+You should find the arena	Где-то там и найдёшь
+somewhere around that area.	арену.
+Anyway, if you want to wager	Как бы то ни было, если хочешь сделать ставку
+or just watch the races, just	или просто посмотреть скачки,
+ask one of the Eckar brothers.	обратись к кому-нибудь из братьев Эккар.
+I hope you enjoy our little town~	Надеюсь, тебе понравится наш городок~
+[Kayplas]	[Кейплас]
+Ooh, I really want to	О-о, как я хочу
+have that red bottle.	ту красную бутылочку.
+I should ask my mom	Надо попросить маму
+to buy me one. It doesn't	купить мне такую. Она ведь
+look too expensive, does it?	не слишком дорогая на вид, правда?
+[Lisa]	[Лиза]
+Hugel is a pretty	Hugel — довольно
+small, homely village.	маленькая уютная деревня.
+Everyone knows everyone,	Все знают всех,
+everybody knows what	все знают, что
+everybody else is doing.	делают другие.
+It's so suffocating!	Аж душно!
+There's no privacy in	В маленьких городах нет
+small towns. Someday,	личного пространства. Когда-нибудь
+I wanna go out and	я хочу уехать и
+live in the big city~	жить в большом городе~
+[Old Nikki]	[Старая Никки]
+You must not be from	Ты, наверное,
+around here. Ah, you're	нездешний. А, ты
+an adventurer, right? Do	искатель приключений, да?
+you know how I could tell?	Знаешь, как я догадалась?
+It's because everyone	Потому что все, кто
+who's lived here starts	здесь живёт, со временем становятся
+to look alike after a while.	похожими друг на друга.
+And you certainly don't look	А ты явно не такой
+as old as us. Well, have	старый, как мы. Что ж,
+a nice day, adventurer~	хорошего дня, искатель приключений~
+[Marius]	[Мариус]
+Yes, I'm an old man, but	Да, я старик, но
+I can lick a whippersnapper	побью такого сопляка,
+like you any day of the week!	как ты, в любой день недели!
+You know, Hugel's got a longer	Знаешь, в Hugel продолжительность жизни
+life expectancy than all the other towns. You wanna know why?	больше, чем во всех других городах. Хочешь знать почему?
+It's because the old	Потому что старые
+coots in this town refuse	хрычи этого города отказываются
+to just lay down and die!	просто лечь и умереть!
+Now, c'mon! Lemme show	Ну же! Дай-ка покажу,
+you how strong I am! Let's	какой я сильный! Поборемся
+wrestle or something, kid~	или что-то такое, малыш~
+[Chris]	[Крис]
+You know, the people don't	Знаешь, люди здесь не
+fight harmful monsters, they	сражаются с вредными монстрами, они
+just protect themselves by	просто защищаются,
+equipping armor. That's	надевая броню. Такие
+just the way they are.	уж они есть.
+If you want to buy	Если хочешь купить
+some nicer armors,	броню получше,
+then I suggest buying	советую покупать
+some in a bigger city.	в городе побольше.
+[Rachel]	[Рейчел]
+You know what I love?	Знаешь, что я люблю?
+Sitting in front of a warm	Сидеть перед тёплой
+stove on a cold night. I just	печкой холодной ночью. Мне
+feel so fuzzy and comfortable,	так тепло и уютно,
+and it's so relaxing!	и это так расслабляет!
+[Shopkeeper]	[Лавочник]
+Welcome to the party supplies	Добро пожаловать в лавку
+shop!	праздничных товаров!
+Why don't you enjoy some	Почему бы не насладиться
+spectacular fireworks with your	великолепными фейерверками с
+friends?	друзьями?
+We can provide you with 5 of them	Можем предложить 5 штук
+at 500 zeny.	за 500 zeny.
+Buy	Купить
+Here you go!	Вот, пожалуйста!
+Have fun with them!	Развлекайтесь!
+I am sorry, but you don't have	Извините, но вам
+enough money~	не хватает денег~
+Thank you, please come again.	Спасибо, приходите ещё.
+Shrine Expedition Office.	Офис экспедиции в святилище.
+I'm Luda, a part-time	Я Люда, помощница
+assistant. My job is to	на полставки. Моя работа —
+keep this office neat and	держать офис в чистоте и
+clean, but look at this place!	порядке, но посмотри на это!
+Still, I think I can	И всё же, думаю, я
+handle this difficult task~	справлюсь с этим трудным заданием~
+This room is the office for	Эта комната — офис
+the Schwaltzvalt Republic team,	команды Республики Schwaltzvalt,
+and the other is for the Rune-	а другая — команды королевства
+Midgarts Kingdom team.	Rune-Midgarts.
+I have to clean both rooms,	Мне нужно убирать обе комнаты,
+so they keep me pretty busy.	так что работы хватает.
+Why don't you volunteer for	Почему бы тебе не вызваться в
+their expedition? I know they	их экспедицию? Знаю, они
+can't really pay you, but it's	не могут тебе заплатить, но это
+a great chance to explore~	отличный шанс для исследований~
+^3355FFThis part-timer is	^3355FFЭтот работник на полставки
+completely engrossed	полностью погрузился
+in his task of organizing	в упорядочивание
+files and books.^000000	папок и книг.^000000
+[Sailor]	[Моряк]
+Hey everybody!	Эй, все!
+Attention, attention!	Внимание, внимание!
+Come and ride the wind	Приходите и мчитесь с ветром
+on a fascinating Ship!	на чудесном корабле!
+Hurry, hurry!	Скорее, скорее!
+Byalan Island -> 150 Zeny.	Остров Byalan -> 150 Zeny.
+Alberta Marina  -> 500 Zeny.	Пристань Alberta  -> 500 Zeny.
+150 Zeny!	150 Zeny!
+Only 150 Zeny to ride!	Проезд всего 150 Zeny!
+500 Zeny!	500 Zeny!
+Only 500 Zeny to ride!	Проезд всего 500 Zeny!
+[Bonne]	[Бонне]
+Greetings!	Приветствую!
+Izlude welcomes you.	Izlude приветствует вас.
+Izlude is the satellite city of Prontera, capital of the Rune-Midgarts kingdom.	Izlude — город-спутник Prontera, столицы королевства Rune-Midgarts.
+Izlude is key to our kingdom because of the Swordsman Association located here, as well as the fact that Izlude is in charge of protecting the Rune-Midgard coastline.	Izlude важен для нашего королевства, потому что здесь расположена Ассоциация мечников, а ещё Izlude отвечает за защиту побережья Rune-Midgard.
+I know, this bridge might look weak and fragile, but it is actually state of the art, built with the most sophisticated technology.	Знаю, этот мост может казаться слабым и хрупким, но на самом деле он самый современный, построенный по совершеннейшим технологиям.
+No matter how strong storms may be, or how many people may stand on it, this bridge will NEEEEVER collapse.	Какими бы сильными ни были штормы и сколько бы людей на нём ни стояло, этот мост НИ-И-ИКОГДА не рухнет.
+your visit	вашего пребывания
+here in Izlude.	здесь, в Izlude.
+[Charfri]	[Чарфри]
+Some people may think Izlude is just a satellite city of Prontera, and not really that important...	Некоторые могут думать, что Izlude — всего лишь город-спутник Prontera, и не такой уж важный...
+But Izlude is a beautiful town right next to the ocean, as well as beautiful Bylan Island.	Но Izlude — красивый город у самого океана, а ещё рядом чудесный остров Byalan.
+You'll have to board on a ship at the port to get to Byalan Island. There are dangerous dungeons on that island, so don't go snooping around just anywhere.	Чтобы добраться до острова Byalan, придётся сесть на корабль в порту. На том острове опасные подземелья, так что не броди где попало.
+Though it is very beautiful, Byalan Island has a mysterious dungeon that extends deep under the sea.	Хоть остров Byalan и очень красив, на нём есть таинственное подземелье, которое тянется глубоко под море.
+People who've actually been there have said that if you go deep enough, the dungeon actually descends underwater.	Те, кто там правда бывал, говорят, что если зайти достаточно глубоко, подземелье уходит под воду.
+Surprisingly, once you're underwater, you can breathe just like a fish. Maybe some kind of supernatural force is in effect.	Удивительно, но под водой можно дышать, как рыба. Может, действует какая-то сверхъестественная сила.
+The people who've seen the underwater view say it is so fantastic that they've kept dreaming of it ever since.	Те, кто видел подводные виды, говорят, что они настолько фантастические, что с тех пор они о них мечтают.
+But unfortunately, the monsters are too strong for ordinary people to merely go sight seeing there. Still, just once, I'd like to go down there...	Но, к сожалению, монстры там слишком сильны, чтобы обычные люди могли просто посмотреть. И всё же хоть раз я бы хотел туда спуститься...
+[Cuskoal]	[Кускоаль]
+The Arena here is THE place for capable young people from all over the Rune-Midgarts Kingdom to challenge themselves and test their skills.	Здешняя арена — ТО САМОЕ место, где способная молодёжь со всего королевства Rune-Midgarts испытывает себя и свои умения.
+You can battle with monsters of differing levels. So, the number of stages you survive will be a testiment to your battle prowess.	Можно сражаться с монстрами разных уровней. Так что количество этапов, которые ты пройдёшь, засвидетельствует твоё боевое мастерство.
+So, whaddya say?	Так что скажешь?
+The pubs in Prontera are always full of people from local areas and from out-of-town. It can get pretty busy.	Таверны Prontera всегда полны местных и приезжих. Бывает довольно людно.
+It's a pretty good place to stop by for general information and to listen to rumors.	Это неплохое место, чтобы зайти за общей информацией и послушать слухи.
+So if you listen carefully, you just might get lucky and learn some very useful information for yourself.	Так что если будешь внимательно слушать, может, повезёт узнать что-то очень полезное.
+[Dega]	[Дега]
+Mt. Mjornir, located north of Prontera, is a tough	Mt. Mjornir к северу от Prontera — тяжёлый
+and steep climb.	и крутой подъём.
+Aside from the dangers of the mountain itself, insanely vicious insects live there too. I mean, they'll just attack you for no reason.	Кроме опасностей самой горы, там живут ещё и безумно свирепые насекомые. То есть они просто нападают без причины.
+If you ever want to visit somewhere past Mt. Mjolnir, then you prepare yourself for the challenge.  Or you could walk around it.	Если когда-нибудь захочешь попасть куда-то за Mt. Mjolnir, готовься к испытанию. Или можешь обойти её.
+Some monsters in the world have the unique ability to sense mystical energy, and can detect Magic spells before they are cast.	Некоторые монстры в мире обладают уникальной способностью чувствовать мистическую энергию и могут заметить заклинание ещё до того, как его прочтут.
+Golem of the desert is one of them. Don't underestimate it due to its sluggishness...	Golem пустыни — один из них. Не недооценивай его из-за медлительности...
+If you try to cast magic near it, it will notice and saunter over to smash you. So you better watch out for Golem.	Если попробуешь колдовать рядом, он заметит и неспешно подойдёт, чтобы тебя раздавить. Так что берегись Golem.
+There's a very delightful place where you can find every	Есть очень чудесное место, где можно найти
+type of Poring.	все виды Poring.
+It's somewhere near the bridge connecting the forest and the desert, on the way to the city of Payon which is Southeast from here.	Где-то у моста, что соединяет лес и пустыню, по дороге в город Payon, к юго-востоку отсюда.
+There are not only pink Porings but also Drops, which can be found at the desert, and the green Poporing.	Там не только розовые Poring, но и Drops, которые водятся в пустыне, и зелёные Poporing.
+But be careful, before you realize it, you may come face to face with Ghostring, a deadly Poring that floats around in the air like a ghost.	Но осторожно: не успеешь глазом моргнуть, как окажешься лицом к лицу с Ghostring — смертельным Poring, который парит в воздухе, как призрак.
+Well, of course, they are all very cute, but Ghostring is an EXCEPTION. It is very very dangerous.	Конечно, все они очень милые, но Ghostring — ИСКЛЮЧЕНИЕ. Он очень-очень опасен.
+If you are lucky enough, you might even bump into Angelring, the Poring with Angel wings.	Если очень повезёт, можешь даже наткнуться на Angelring — Poring с ангельскими крыльями.
+Ghostring?	Ghostring?
+Angelring?	Angelring?
+Ghostring is a grayish Poring that floats around in the air like a ghost. Just like other ghosts, physical attacks can't do any damage to it.	Ghostring — сероватый Poring, который парит в воздухе, как призрак. Как и другим призракам, физические атаки ему не вредят.
+Those whose main attack methods are physical like Swordman and Archer might have to run for their lives when facing Ghostrings.	Тем, чья главная атака физическая, например мечникам и лучникам, перед Ghostring придётся бежать, спасая жизнь.
+But don't leave just yet~! There is great news for people with those jobs. Making a weapon of some elemental property is the key.	Но не уходи пока~! Для людей этих профессий есть отличная новость. Ключ — оружие с определённой стихией.
+This way, even a Swordman or an Archer can inflict damage, the way Magic does, on Ghostrings.	Так даже мечник или лучник может нанести Ghostring урон, как магия.
+Angelrings are immune to Magic attacks. If people who can only attack with Magic face an Angelring, then it's time for	Angelring неуязвимы к магическим атакам. Если те, кто умеет атаковать только магией, встретят Angelring,
+them to run.	пора бежать.
+If you've got an extra knife or sword, you could give it a shot. But it will be very difficult alone, don't you think?	Если есть лишний нож или меч, можешь попробовать. Но одному будет очень трудно, разве нет?
+Good Luck~	Удачи~
+[Kylick]	[Кайлик]
+Don't you think Binoculars	Разве бинокль не
+are really COOL?! You can	КРУТАЯ штука?! Можно
+see all sorts of places...!	увидеть всякие места...!
+Here in Izlude, we are responsible for maintaining peace not only on land but also at sea. That's why this city has a huge telescope.	Здесь, в Izlude, мы отвечаем за мир не только на суше, но и на море. Поэтому в городе есть огромный телескоп.
+This telecope constantly watches over the sea, so that we can prevent any serious trouble from happening. You know...	Этот телескоп постоянно следит за морем, чтобы мы могли предотвратить серьёзные неприятности. Знаешь...
+An ounce of	Лучше
+prevention is worth	предупредить,
+a pound of cure	чем лечить,
+after all, right?	правда ведь?
+I was thinking, even though the people of Izlude live so close to the ocean...	Я думал: хоть люди Izlude и живут так близко к океану...
+There are other cultures that have completely developed by living off of the sea. Of course, I'm talking about Amatsu.	есть другие культуры, которые полностью развились благодаря морю. Конечно, я об Amatsu.
+I hear the cuisine there is really good! Although the idea of eating raw fish is new to me, I would love to go there, and try it just once!	Говорят, кухня там очень вкусная! Хоть есть сырую рыбу для меня и непривычно, я бы очень хотел поехать туда и хоть раз попробовать!
+[Red]	[Ред]
+The only skill that's needed for a Swordman is ^FF2400Bash^000000! Bash, Bash and ONLY ^FF2400Bash^000000! No need to waste time and effort for smaller skills! Everything else is for cowards and wusses!	Мечнику нужен только один навык — ^FF2400Bash^000000! Bash, Bash и ТОЛЬКО ^FF2400Bash^000000! Незачем тратить время и силы на мелкие навыки! Остальное — для трусов и слабаков!
+[Cebalis]	[Себалис]
+What are you talking about!? The ideal Swordman resolutely stands alone, surrounded by countless enemies and smashing them all with one awesome attack.	Что ты мелешь!? Идеальный мечник решительно стоит один, окружённый бесчисленными врагами, и крушит их всех одной потрясающей атакой.
+^EE0000MAGNUM BREAK!^000000	^EE0000MAGNUM BREAK!^000000
+That's right, Magnum Break	Именно так, Magnum Break —
+is the skill that does	вот навык, который делает
+the job right~!!	дело как надо~!!
+Well... Sometimes the explosive damage might accidentally hit some wandering monsters, and those guys end up coming after you, but that's a risk a Swordman should be willing to take!!	Ну... Иногда взрыв случайно задевает бродячих монстров, и те бросаются за тобой, но мечник должен быть готов рисковать!!
+That's exactly why you're dumb, you idiot! And what's this about the 'the ideal Swordman?' I still remember the last time you used Magnum Break...	Именно поэтому ты и дурак, идиот! И что это за «идеальный мечник»? Я до сих пор помню, как ты в последний раз использовал Magnum Break...
+You ended up running away from all those monsters you hit with that stupid skill! Weakling! All those Porings around you got hit and they all tried to kill you. 	Тебе пришлось убегать от всех монстров, которых ты задел тем дурацким навыком! Слабак! Все Poring вокруг получили удар и хотели тебя убить. 
+Hmpf. As I recall, you were running away too, apparently too busy to use your precious Bash. In any case, Magnum Break is THE skill for a Swordman~!!	Пф. Насколько помню, ты тоже убегал, наверное, слишком занятый, чтобы использовать свой драгоценный Bash. Как бы то ни было, Magnum Break — ТОТ САМЫЙ навык для мечника~!!
+Something simplistic like Bash	Что-то примитивное вроде Bash —
+is just one of the little steps towards Magnum Break.	лишь один из маленьких шагов к Magnum Break.
+Oh man~	Ох~
+Hey, I know you just	Эй, я знаю, ты
+heard everything.	всё слышал.
+So what do you think?	Так что скажешь?
+Which one do you think is better? The critical damage skill, ^FF2400Bash^000000, or the Splash damage skill, ^EE0000Magnum Break^000000?	Что, по-твоему, лучше? Навык критического урона ^FF2400Bash^000000 или навык урона по площади ^EE0000Magnum Break^000000?
+Bash	Bash
+Magnum Break	Magnum Break
+Hahahaha!!! I knew you'd see things my way!! You ARE a great guy!! Undoubtedly, only ^FF2400Bash^000000 suits a Swordman. Please tell that to this BONEHEAD over here~ Hahaha!	Ха-ха-ха-ха!!! Я знал, что ты согласишься со мной!! Ты ОТЛИЧНЫЙ парень!! Несомненно, мечнику подходит только ^FF2400Bash^000000. Скажи это, пожалуйста, этому ТУПИЦЕ~ Ха-ха-ха!
+Hmm, let me give you a bit of advice. After you achieve level 5 'Bash', the amount of SP consumed by the skill increases greatly, so watch out for your SP.	Хм, дам тебе совет. После 5 уровня Bash расход SP навыка сильно растёт, так что следи за SP.
+Hahahaha!! See!? Someone who pursues a different job agrees with me~! You really are a great guy! Hahaha!! Undoubtedly, only ^FF2400Bash^000000 suits a Swordman. Please tell that to this NIMROD over here~ Hahaha!	Ха-ха-ха-ха!! Видишь!? Даже человек другой профессии согласен со мной~! Ты правда отличный парень! Ха-ха-ха!! Несомненно, мечнику подходит только ^FF2400Bash^000000. Скажи это, пожалуйста, этому БОЛВАНУ~ Ха-ха-ха!
+Alright!! ^EE0000Magnum Break^000000 is the BEST!! Now you're talking~!! You know the stuff~ HaHaHa!	Отлично!! ^EE0000Magnum Break^000000 — ЛУЧШИЙ!! Вот это разговор~!! Ты разбираешься в деле~ Ха-ха-ха!
+You wanna know some useful information? Okay, okay lemme tell ya! Magnum Break has Fire Property.	Хочешь полезную информацию? Ладно, ладно, расскажу! У Magnum Break стихия Огня.
+So it won't be too effective against monsters with the Water property, but this is THE skill to use against Undead and Earth property monsters!	Так что против монстров стихии Воды он не слишком эффективен, но это ТОТ САМЫЙ навык против монстров стихий Нежити и Земли!
+And most importantly, look around before you use it. Otherwise you'll be in BIG trouble~ 	А самое важное — осмотрись, прежде чем использовать. Иначе будут БОЛЬШИЕ проблемы~ 
+Right?! ^EE0000Magnum Break^000000 is THE BEST!!! You know what you're talking about, eh? I don't know why this jerkface is being sooooo stubborn.	Правда ведь?! ^EE0000Magnum Break^000000 — ЛУЧШИЙ!!! Ты знаешь, о чём говоришь, а? Не понимаю, чего этот балбес та-а-ак упирается.
+The only skill that's needed for a Swordman is ^FF2400Bash^000000! Bash, Bash and ONLY ^FF2400Bash^000000! No need to waste time and effort on smaller skills~~ Everything else is for cowards and wusses!	Мечнику нужен только один навык — ^FF2400Bash^000000! Bash, Bash и ТОЛЬКО ^FF2400Bash^000000! Незачем тратить время и силы на мелкие навыки~~ Остальное — для трусов и слабаков!
+What are you talking about!? The ideal Swordman resolutely stands alone, surrounded by countless foes, smashing them all with one awesome attack...	Что ты мелешь!? Идеальный мечник решительно стоит один, окружённый бесчисленными врагами, и крушит их всех одной потрясающей атакой...
+is the perfect	— идеальный
+Swordman skill.	навык мечника.
+Sometimes the explosion accidentally hits some monsters that are just wandering around.	Иногда взрыв случайно задевает монстров, которые просто бродят вокруг.
+Then they all end up coming after you, but that's a risk a true Swordman should be willing to take.	Тогда они все бросаются за тобой, но настоящий мечник должен быть готов рисковать.
+That's exactly why you're dumb, you idiot! And what was that about the 'ideal Swordman?' You remember the last time you used Magnum Break?!	Именно поэтому ты и дурак, идиот! И что там об «идеальном мечнике»? Помнишь, как ты в последний раз использовал Magnum Break?!
+You had to run away from all those Porings hit by that stupid skill! You weakling! All those Porings that you hit tried to kill you! 	Тебе пришлось убегать от всех Poring, которых ты задел тем дурацким навыком! Слабак! Все Poring, которых ты ударил, хотели тебя убить! 
+Oh shut up. And those were Poporings. As I recall, you were running away too, apparently too busy to use your precious Bash.	Да замолчи. И это были Poporing. Насколько помню, ты тоже убегал, наверное, слишком занятый, чтобы использовать свой драгоценный Bash.
+In any case, Magnum Break is THE skill for a Swordman~!! Something simplistic like Bash is just one of those little steps towards Magnum Break.	Как бы то ни было, Magnum Break — ТОТ САМЫЙ навык для мечника~!! Что-то примитивное вроде Bash — лишь один из маленьких шагов к Magnum Break.
+Hey, I know you	Эй, я знаю, ты
+Hahahaha!!! I knew you'd see things my way!! You ARE a great guy!! Without a doubt, only ^FF2400Bash^000000 suits a Swordman. Please tell that to FUNBOY over here!! Hahaha.	Ха-ха-ха-ха!!! Я знал, что ты согласишься со мной!! Ты ОТЛИЧНЫЙ парень!! Без сомнения, мечнику подходит только ^FF2400Bash^000000. Скажи это, пожалуйста, вот этому ВЕСЕЛЬЧАКУ!! Ха-ха-ха.
+Hmm, let me give you a bit of advice. After you achieve level 5 Bash, the amount of SP consumed by the skill increases greatly, so watch out for your SP.	Хм, дам тебе совет. После 5 уровня Bash расход SP навыка сильно растёт, так что следи за SP.
+Hahahaha!!	Ха-ха-ха-ха!!
+See!? Someone who pursues a different job agrees with me~! You really are a great guy! Hahaha!!	Видишь!? Даже человек другой профессии согласен со мной~! Ты правда отличный парень! Ха-ха-ха!!
+Without a doubt, only ^FF2400Bash^000000 suits a Swordman. Please tell that to this MORON over here!! Hahaha~	Без сомнения, мечнику подходит только ^FF2400Bash^000000. Скажи это, пожалуйста, вот этому ДУРАКУ!! Ха-ха-ха~
+ Alright!! ^EE0000Magnum Break^000000 is the BEST!! Now you're talking~!! You know your stuff, kid. HaHaHa~!	 Отлично!! ^EE0000Magnum Break^000000 — ЛУЧШИЙ!! Вот это разговор~!! Ты разбираешься в деле, малыш. Ха-ха-ха~!
+You wanna know some useful information? Okay, okay lemme tell ya! The explosion from 'Magnum Break' has the Fire Property.	Хочешь полезную информацию? Ладно, ладно, расскажу! У взрыва «Magnum Break» стихия Огня.
+So it won't be very effective against Water property monsters, but this is THE skill to use against Undead and Earth property monsters.!	Так что против монстров стихии Воды он не очень эффективен, но это ТОТ САМЫЙ навык против монстров стихий Нежити и Земли.!
+I'm right, aren't I?! ^EE0000Magnum Break^000000 is THE BEST!!! You know what you're talking about, eh? I don't know why this LARDFACE is sooooo stubborn.	Я ведь прав?! ^EE0000Magnum Break^000000 — ЛУЧШИЙ!!! Ты знаешь, о чём говоришь, а? Не понимаю, чего этот ЖИРТРЕСТ та-а-ак упирается.
+HeHeHeHe..HaHaHaHa 	Хе-хе-хе-хе..Ха-ха-ха-ха 
+Huh? Why am I so happy?	А? Почему я такой довольный?
+You wanna know?	Хочешь знать?
+Sure, why?	Конечно, а что?
+Not really, I don't care.	Не очень, мне всё равно.
+Ah~~ There's not much for us to do these days. You see, Merchants buy items dropped by monsters.  But you knew that, right? 	А-ах~~ В последнее время у нас мало работы. Понимаешь, торговцы скупают предметы, которые дропают монстры. Но ты ведь это знаешь, правда?
+Of course	Конечно
+Eh? Really?	А? Правда?
+HaHa~ In fact, that was actually part of our job. But there were more and more hunters who came to us in order to get paid and it became too much to handle.	Ха-ха~ Вообще-то когда-то это было частью нашей работы. Но охотников, что приходили за платой, становилось всё больше, и мы уже не справлялись.
+We had to work overtime every day. Ah, it was a nightmare...! Anyway, the government eventually made a wise decision in creating the Registration System.	Каждый день приходилось работать сверхурочно. Ах, это был кошмар...! Как бы то ни было, в итоге правительство мудро ввело систему регистрации.
+The Office of Prize Compensation only pays those who have the Registration. Of course, you'd have to be a merchant and stay in the same place all day long.	Управление выплат платит только тем, у кого есть регистрация. Конечно, нужно быть торговцем и весь день стоять на одном месте.
+The Office gives away the registration to any merchant who fulfills those requirements. So nowadays, the hunters sell their goods to the registered merchants.	Управление выдаёт регистрацию любому торговцу, который соответствует этим требованиям. Так что сейчас охотники продают свой товар зарегистрированным торговцам.
+So nowadays, the hunters sell their goods to the registered merchants.  Not too many people come to us for that anymore.	Так что сейчас охотники продают свой товар зарегистрированным торговцам. К нам с этим уже мало кто приходит.
+I mean we are still busy, but that's nothing compared to how it was before. People who have felt suffering know how to appreciate even the slightest comfort.	То есть мы и сейчас заняты, но это ничто по сравнению с тем, что было. Кто испытал страдания, тот умеет ценить даже малейшее утешение.
+What?! What do you mean you didn't know?! Well, you know you can get items by killing monsters. If you bring and sell those to a merchant, you can make some money. 	Что?! Как это ты не знал?! Ну, ты ведь знаешь, что, убивая монстров, можно получить предметы. Если принесёшь и продашь их торговцу, заработаешь денег. 
+HaHa, in fact, that used to be part of our job. But there were more and more hunters who come in order to get paid, so it became too much to handle.	Ха-ха, вообще-то когда-то это было частью нашей работы. Но охотников, что приходили за платой, становилось всё больше, и мы уже не справлялись.
+Okay Good Bye~~	Ладно, пока~~
+[Aaron]	[Аарон]
+Don't you think Strong VIT and training in a unique breathing method which enables quick HP recovery are the greatest advantages for a Swordman?	Разве крепкий VIT и тренировка особого способа дыхания для быстрого восстановления HP — не главные преимущества мечника?
+If you train your skills very hard, you can even see your HP recovering. The amount	Если усердно тренировать навыки, можно даже увидеть, как восстанавливается HP. Сколько
+recovered depends	восстановится, зависит от
+vitality, or VIT.	живучести, то есть VIT.
+So if you invest more of your stats in VIT, you'll recover more HP overall when resting.	Так что если будешь вкладывать больше очков в VIT, в целом будешь восстанавливать больше HP во время отдыха.
+But of course, it'd be good to have high Attack, wouldn't it? You can either acquire a good weapon or bring up your STR to support you Attack.	Но, конечно, высокая атака тоже не помешает, правда? Можно добыть хорошее оружие или поднять STR, чтобы усилить атаку.
+You know you'll need some strength anyway to swing good weapons easily, anyway.	Сила тебе всё равно понадобится, чтобы легко махать хорошим оружием.
+Another important thing is how accurate you can hit your opponents. DEX is the key here. If you train DEX, then the gap between the MIN and MAX damage will also decrease.	Ещё одно важное — насколько точно ты попадаешь по противникам. Здесь ключ — DEX. Если тренировать DEX, разница между минимальным и максимальным уроном тоже уменьшится.
+Hm...	Хм...
+Are you bored by all this talk? Or do you want me to go on?	Тебе надоели эти разговоры? Или рассказывать дальше?
+Tell me more please.	Расскажите ещё, пожалуйста.
+In that case, I'll explain about the other attributes to you briefly. In order to attack and evade quickly, you've gotta pay attention to AGI. 	Тогда коротко объясню о других характеристиках. Чтобы быстро атаковать и уклоняться, обращай внимание на AGI. 
+In case you want to make more critical hits, it's a good idea to invest in LUK. INT also increases Max SP, which is needed to use various skills... But it's really up to you.	Если хочешь чаще наносить критические удары, стоит вкладывать в LUK. INT также повышает макс. SP, нужное для разных навыков... Но решать тебе.
+Okay then,	Что ж, тогда
+train hard~~	тренируйся усердно~~
+Wanna	Хочешь
+head back?	вернуться?
+Yeah, I'm tired to death.	Да, я смертельно устал.
+Nope, I love this place!	Нет, мне здесь очень нравится!
+[Mariner]	[Моряк]
+This ship	Этот корабль
+is heading	плывёт
+towards ^666699Izlude^000000.	в ^666699Izlude^000000.
+Have you enjoyed your time in Jawaii? You should check to see	Тебе понравилось в Jawaii? Проверь,
+if you forgot anything before we go.	не забыл ли чего, прежде чем отправимся.
+Well, then.	Что ж, тогда.
+to go back to Izlude?	вернуться в Izlude?
+Now, let me	Теперь позволь
+guide you to	отвезти тебя в
+Izlude.	Izlude.
+Take your time	Не торопись
+and look around as	и осматривайся
+much as you like.	сколько хочешь.
+Somehow,  this is not	В конце концов, это не то
+a place that you can	место, куда можно
+visit often, you know?	часто приезжать, знаешь?
+is headed back	возвращается
+towards ^003399Alberta^000000.	в ^003399Alberta^000000.
+Now, are you	Ну что, ты
+ready to go back	готов возвращаться
+to Alberta?	в Alberta?
+take you back	отвезу тебя обратно
+to Alberta.	в Alberta.
+Try to enjoy your	Старайся наслаждаться
+vacation as much	отпуском как можно больше. Мы
+as you can. We'll be	будем готовы
+ready to leave when	отплыть, когда будешь готов
+you are.	ты.
+[Lady]	[Дама]
+Oh, dear!	Ой, дорогой!
+You're not going	Ты ведь не идёшь
+to the tavern, are you?	в таверну?
+No, I am not.	Нет, не иду.
+Hell yeah~	Ещё как~
+Whew~!	Фух~!
+Thank goodness!	Слава Богу!
+It's just that...	Просто...
+The tavern probably	Таверна, наверное,
+isn't the best place for	не лучшее место, чтобы
+you to enjoy yourself.	развлечься.
+Even though I work there, I still can't believe that kind of place exists! I mean, I thought alcohol was outlawed in the Rune-Midgarts Kingdom!	Хоть я там и работаю, до сих пор не верится, что такое место существует! Я думала, алкоголь в королевстве Rune-Midgarts запрещён!
+I have no idea how singles are	Понятия не имею, как одинокие
+able to find this place. But I've heard that lots of different people come here for different reasons.	находят это место. Но слышала, что сюда приходят разные люди по разным причинам.
+I've even seen unmarried single people coming here just to get drunk! Oh! And for some reason, people have been disappearing	Я даже видела холостых, что приходят сюда только напиться! О! И почему-то люди исчезают
+from the tavern!	из таверны!
+I wonder what's going on?	Интересно, что происходит?
+^666666*Sigh*^000000 I'm a waitress there, but still I just want to tell you not to go in there...	^666666*Вздыхает*^000000 Я там официантка, но всё равно хочу сказать тебе не ходить туда...
+[Jawa Jawa]	[Джава Джава]
+You know what's	Знаешь, какое
+the most beautiful	самое красивое
+place in Jawaii?	место в Jawaii?
+It's 'Heart Island,' which is just a little north of here. The water surrounding Heart Island is not that deep, so you can just walk across if you're careful.	Это «Остров Сердца», немного к северу отсюда. Вода вокруг Острова Сердца не такая глубокая, так что можно перейти вброд, если осторожно.
+That's the best place to share an intimate moment with the person	Это лучшее место, чтобы побыть наедине с тем,
+you love. It's perfectly secluded and such a beautiful area.	кого любишь. Там полное уединение и так красиво.
+Of course, it's probably not	Конечно, наверное,
+a good idea to go there by	не стоит идти туда
+yourself if you're single.	одному, если ты одинок.
+You'd look like such	Будешь выглядеть как
+a pathetic loser!	жалкий неудачник!
+[Waii Waii]	[Ваи Ваи]
+Welcome to Jawaii!	Добро пожаловать в Jawaii!
+Here, you can enjoy your	Здесь можно наслаждаться
+honeymoon without worrying about any interruptions. You don't even have to bother with that notorious Single Army!	медовым месяцем, не боясь, что помешают. Даже не придётся обращать внимание на ту печально известную Армию одиноких!
+Well, there are a few monsters around, but you'll be okay as long as you don't attack them first. Think of them as the original residents of this island, another sight to enjoy.	Ну, здесь есть несколько монстров, но всё будет хорошо, если не будешь нападать первым. Считай их коренными жителями острова, ещё одной достопримечательностью.
+[Waja Waja]	[Ваджа Ваджа]
+Ah, you must be a tourist.	А, ты, наверное, турист.
+If you're lost, just head West. Accomodations for newlyweds	Если заблудился, просто иди на запад. Жильё для молодожёнов
+are located in the western part of Jawaii. The lodging here is	в западной части Jawaii. Жильё здесь
+pretty amazing.	просто чудесное.
+There are four different themed rooms, so you can choose one to your liking. There's a Guide around if you want to ask for more information.	Есть четыре тематические комнаты, так что можно выбрать по вкусу. Если хочешь узнать больше, рядом есть гид.
+When you want to go back, please head to the NorthWest to board	Когда захочешь вернуться, иди на северо-запад, чтобы сесть
+a ship to Alberta. If you want to sail to Izlude, there's a ship waiting in the SouthEast.	на корабль в Alberta. Если хочешь в Izlude, корабль ждёт на юго-востоке.
+[Iwa Iwa]	[Ива Ива]
+Jawaii~	Джава-и~
+Jawa~ii~	Джа-ва~и~
+Where you can	Где можно
+find happiness~	найти счастье~
+Oh, isn't it beautiful? You don't have to do anything other than relax and breathe in the peaceful atmosphere. That's one of the	О, разве не красиво? Не нужно ничего делать, только отдыхать и дышать мирной атмосферой. Это одна из
+best things about Jawaii.	лучших черт Jawaii.
+Ooh! Sometimes we hold	О! Иногда мы устраиваем
+concerts on this stage. If you're good at singing, why don't you	концерты на этой сцене. Если хорошо поёшь, почему бы тебе не
+go up on stage and sing	выйти на сцену и спеть
+a song for us?	нам песню?
+[Alowa]	[Алова]
+W-Welcome...?	Д-добро пожаловать...?
+This is o-o-our	Это н-н-наш
+s-sweet room.	н-номер люкс.
+We, we just c-cleaned	Мы, мы только что у-убрали
+this r-room for you	этот н-номер для вас,
+o-of course.	к-конечно.
+Th-The charge is is	П-плата с-составляет
+1000 zeny p-p-per person?	1000 zeny с-с-с человека?
+P-please pay me the fee and	П-пожалуйста, заплатите, и
+I,I'll let you in. I ssss...swear!	я, я вас впущу. Ч-ч-честное слово!
+I, I'll also ca-carry your luggage. B-but pay me first. Otherwise, my bo-boss will be unhappy and... ^666666*Gulp*^000000	Я, я ещё и п-понесу ваш багаж. Н-но сначала заплатите. Иначе мой б-босс будет недоволен и... ^666666*Глоть*^000000
+^333333Beat me to death...^000000	^333333Забьёт меня до смерти...^000000
+Use.	Воспользоваться.
+T-Thank you ssso much!	Б-большое вам спасибо!
+L-Let open the room door	П-позвольте открыть дверь
+ffffor you. Thank y-you.	дддля вас. С-спасибо.
+Ha-have a good time.	Х-хорошо проведите время.
+Oh no! Oh no no no no no.	О нет! О нет-нет-нет-нет.
+Th-This isn't enough money?	Э-этих денег мало?
+I-I'm ssssorry, but my b-boss w-will beat me if I l-let you	И-извините, но м-мой босс м-меня побьёт, если я в-впущу вас
+in without paying...	без оплаты...
+^666666*Sniff*^000000	^666666*Шмыг*^000000
+B-but I promise th-that this room is the nicest and cl-cleanest room! P-Please! C-come back!	Н-но обещаю, ч-что этот номер лучший и са-самый чистый! П-пожалуйста! В-возвращайтесь!
+[Pine Oran]	[Пайн Оран]
+the Antique room.	Антикварный номер.
+This room provides lovers with	Этот номер дарит влюблённым
+an atmosphere of plush elegance.	атмосферу роскошной элегантности.
+Every comfort is provided for	Здесь есть все удобства
+young couples in this room.	для молодых пар.
+All the rooms may have the same basic structure, but each of them has their own unqiue interior to suit the tastes of different people.	Все номера имеют одинаковую планировку, но у каждого свой неповторимый интерьер на разные вкусы.
+If you would like to lodge here, it is required to pay a 1,000 zeny fee for each person before entering. Since you're here to make fond memories of your honeymoon,	Если желаете здесь остановиться, перед входом нужно заплатить 1,000 zeny с каждого человека. Поскольку вы здесь, чтобы создать тёплые воспоминания о медовом месяце,
+you should stay in the nicest room.	вам стоит остановиться в лучшем номере.
+Do not hesitate to let me know when you've decided on the Antique Room. Once you've made your choice,	Не стесняйтесь сказать мне, когда выберете Антикварный номер. Как только выберете,
+I will guide you there.	я вас провожу.
+for using	за то, что
+Please...	Пожалуйста...
+Make yourself	чувствуйте себя
+comfortable.	как дома.
+I am sorry, but you don't seem to have enough money. If it's alright, why don't you check your current funds and see what you can do	Извините, но, похоже, вам не хватает денег. Если можно, проверьте свои средства и посмотрите, что можно сделать
+about this situation?	в этой ситуации?
+Take your time.	Не торопитесь.
+There should be no rush	Когда речь об отдыхе,
+when it comes to leisure.	спешить не нужно.
+[Sharkie Rania]	[Шарки Рания]
+I'll take you	Я отведу вас
+to the Honey Room.	в Медовый номер.
+It costs 1,000 zeny.	Это стоит 1,000 zeny.
+So you wanna go?	Так пойдёте?
+Eh, alright.	Э, ладно.
+Let's get going.	Пойдёмте.
+Don't have	Вам не хватает
+enough money.	денег.
+C'mon, romance	Ну же, романтика
+takes zeny, got it?	требует zeny, ясно?
+No prob.	Без проблем.
+[Larks Rania]	[Ларкс Рания]
+Hello dear,	Привет, дорогие,
+how are you?	как поживаете?
+Are you looking for	Ищете
+a room to stay in?	номер, чтобы остановиться?
+This is called the Villa Room.	Это номер «Вилла».
+I recommend this room to people	Советую этот номер тем,
+who prefer to stay in a place with	кто любит останавливаться там, где
+a comfortable atmosphere	уютная атмосфера,
+much like home.	словно дома.
+Just like all the other rooms,	Как и за все другие номера,
+the lodging charge is 1,000 zeny.	плата за проживание — 1,000 zeny.
+I can guide you to the Villa Room	Могу проводить вас в номер «Вилла»
+right now, if you wish. Would you	прямо сейчас, если желаете. Желаете
+like to stay?	остановиться?
+Thank you~	Спасибо~
+Enjoy your stay.	Приятного отдыха.
+Oh what a shame!	Ой, как жаль!
+You don't seem	Похоже, вам
+to have enough money...?	не хватает денег...?
+Why don't you ask your	Почему бы не попросить
+partner to help you	партнёра помочь
+with the charge?	с оплатой?
+No problem~	Без проблем~
+If you like, you may wish to check the Honey Room. Although the roomkeeper, Sharkie, is a shy girl, the room is really beautiful.	Если желаете, можете посмотреть Медовый номер. Хоть его смотрительница Шарки и застенчивая девушка, номер правда красивый.
+[Helper]	[Помощник]
+There is no place	Нет лучшего места
+better for having your	для медового месяца,
+honeymoon than Jawaii.	чем Jawaii.
+Why don't you make the best of your time here, and make a lot of sweet memories that you will cherish for years to come?	Почему бы не провести время здесь наилучшим образом и не создать много сладких воспоминаний, которые вы будете хранить годами?
+Mementos that remind you of your happy times can be your most precious possessions. Like your wedding ring, for instance, or the tuxedo and wedding dress worn during your wedding ceremony...	Памятные вещи, что напоминают о счастливых временах, могут стать самыми дорогими. Например, обручальное кольцо или смокинг и свадебное платье со свадебной церемонии...
+Even if the wedding ceremony	Хоть свадебная церемония
+is over, isn't it nice to look back upon the happy memories of your marriage ceremony? With the magical photo album at a cheap price, now you can!	и прошла, разве не приятно вспоминать счастливые мгновения вашей свадьбы? С волшебным фотоальбомом по небольшой цене теперь можно!
+Its name is...	Он называется...
+'Sweet Memory of Marriage'!!	«Сладкое воспоминание о свадьбе»!!
+It will instantly bring you to the wedding hall with magic power!	Он мигом перенесёт вас в свадебный зал волшебной силой!
+And it only costs 50,000 zeny...	И стоит всего 50,000 zeny...
+I shall buy it.	Я куплю.
+Thank you very much~!	Большое спасибо~!
+Please remember, you	Помните:
+should use this with your	используйте его вместе
+partner in a place that is	с партнёром в месте,
+special to the both of you.	особенном для вас обоих.
+'Sweet Memory of Marriage' is 50,000 zeny. But don't seem to have enough money with you right now. Maybe you and your partner could help each other to buy the Sweet Memory of Marriage?	«Сладкое воспоминание о свадьбе» стоит 50,000 zeny. Но сейчас у вас, похоже, не хватает денег. Может, вы с партнёром поможете друг другу купить «Сладкое воспоминание о свадьбе»?
+Even if your relationship ends,	Даже если ваши отношения закончатся,
+the memories the both of you have shared will remain forever...	воспоминания, которые вы разделили, останутся навсегда...
+[Employee Tryteh]	[Работница Трайте]
+Welcome to Jawaii Tavern~	Добро пожаловать в таверну Jawaii~
+Anyway, I am so glad that you two have gotten married. I hope you both will live happily ever after~	Как бы то ни было, я так рада, что вы поженились. Надеюсь, вы будете жить счастливо всю жизнь~
+Try to be a little careful if you bump into any rude customers.	Будьте немного осторожны, если наткнётесь на грубых посетителей.
+They might be drunk and do something stupid. You know	Они могут быть пьяны и сделать глупость. Ну, знаете,
+how it is...	как оно бывает...
+I hope you enjoy your stay	Надеюсь, вам здесь
+over here. But try not	понравится. Но старайтесь
+to drink too much~	не пить слишком много~
+I hope you will have a good time.	Надеюсь, вы хорошо проведёте время.
+[Employee Fey]	[Работница Фей]
+We hope that you enjoy your time here with the one that you love. Isn't this place nice and cozy,	Надеемся, вам здесь хорошо с любимым человеком. Разве здесь не мило и уютно,
+a perfect romantic atmosphere?	идеальная романтическая атмосфера?
+It would be absolutely perfect if it weren't for those 'Invincible Single Army' weirdos. Somehow,	Было бы просто идеально, если бы не те чудики из «Непобедимой армии одиноких». Как-то
+a few of those dorks found their way here. To hell with them!	несколько этих болванов сюда попали. Чёрт бы их побрал!
+Have a good time! But please,	Хорошо проведите время! Но, пожалуйста,
+try not to interrupt the happily married people here!	не мешайте счастливым супругам здесь!
+I hope you will have a good time~	Надеюсь, вы хорошо проведёте время~
+[Employee Buffy]	[Работница Баффи]
+Look at you...	Посмотрите на себя...
+You look perfect	Вы идеально подходите
+for your wife~	своей жене~
+with your husband~	своему мужу~
+Awwww, I want to	О-о-ох, я тоже хочу
+get married soon~!	поскорее замуж~!
+You don't look like	Вы не похожи
+you're married, are you?	на женатого, правда?
+I'm pretty good	Я довольно хорошо
+at cooking and cleaning	готовлю и убираю
+^666666*AHEM*^000000 I've got a ^FF0000nice body^000000.	^666666*КХМ*^000000 У меня ^FF0000хорошая фигура^000000.
+So what do you think...?	Так что скажете...?
+[Employee Itere]	[Работница Итере]
+Jawaii Tavern~	таверна Jawaii~
+You look so happy	Вы такие счастливые,
+to be here with your	что здесь со своей
+partner! How precious~	парой! Как мило~
+enjoy your st--	приятного отды--
+Wait a minute...!	Минуточку...!
+You're...	Вы...
+You better not be part of	Лучше вам не быть из
+the Invincible Single Army!	Непобедимой армии одиноких!
+Well, whatever you do, don't despair, get drunk and then	Ну, что бы ни делали, не отчаивайтесь, не напивайтесь и
+bother the married couples!	не приставайте к супружеским парам!
+[Employee Tonia]	[Работница Тония]
+Congratulations to both of you!	Поздравляю вас обоих!
+^666666*Sigh...*^000000	^666666*Вздыхает...*^000000
+^333333I hope those Single Army morons don't get drunk and do something stupid again...	^333333Надеюсь, те болваны из Армии одиноких снова не напьются и не наделают глупостей...
+Wait a sec. You're...!	Минутку. Вы...!
+Hey--!	Эй--!
+You're not welcome here!	Вам здесь не рады!
+S-Stop drinking! Right this instant!	П-перестаньте пить! Немедленно!
+[Employee Kay]	[Работница Кей]
+Oh gosh...!	Ой батюшки...!
+Lately, I've been dealing with too many drunks in this place! It's been really hard for me to take care of it all...	В последнее время здесь слишком много пьяных! Мне очень трудно со всем этим справиться...
+I understand that you want to relax and take a break, but please be careful and don't drink too much.	Понимаю, что вы хотите расслабиться и отдохнуть, но, пожалуйста, будьте осторожны и не пейте слишком много.
+[Employee Amy]	[Работница Эми]
+Oh! You and your partner look perfect for each other. Like, um,	О! Вы с партнёром идеально подходите друг другу. Как, э-э,
+a gun and a bullet! No...?	пистолет и пуля! Нет...?
+How about...	А как насчёт...
+Milk and cookies?	Молока и печенья?
+Gin and tonic?	Джина с тоником?
+Jackie Tucker	Джеки Такера
+and Chris Chan...?	и Криса Чана...?
+Ummmm....	Э-э-э-э....
+Hmm, I don't think this place is for you. But, I see no problem in letting you drink and have a good time, so long as you don't	Хм, не думаю, что это место для вас. Но не вижу проблемы в том, чтобы вы выпили и хорошо провели время, если не
+make a fuss.	поднимете шума.
+[Employee Yasmine]	[Работница Ясмин]
+Just like the moon and the stars, you and your partner look perfect together. I'm really happy for you!	Как луна и звёзды, вы с партнёром идеально подходите друг другу. Я очень за вас рада!
+You don't look like you belong here, but I hope you find your perfect match one of these days. Have fun!	Вы не похожи на здешнего, но надеюсь, когда-нибудь вы найдёте свою идеальную пару. Развлекайтесь!
+[Waitress]	[Официантка]
+Hello,	Здравствуйте,
+how can I help you?	чем могу помочь?
+Give me food.	Дайте еды.
+Bring me drink.	Принесите выпить.
+Where's the bar?	Где бар?
+You can have	Можно взять
+1 Meat for 1,000 zeny.	1 мясо за 1,000 zeny.
+Would you like one?	Желаете?
+Wha--! It's too expensive!	Что--! Слишком дорого!
+There you go~	Вот, пожалуйста~
+Enjoy your meal~!	Приятного аппетита~!
+I'm sorry but...	Извините, но...
+This isn't enough money...	Этих денег мало...
