@@ -37522,3 +37522,1503 @@ Aww shoot!	Вот блин!
 ^FF0000Emperium^000000	^FF0000Emperium^000000
 ^FF0000Zombie Attack^000000	^FF0000Нападение зомби^000000
 ^FF0000-------------^000000	^FF0000-------------^000000
+The undead have invaded Payon Cave!	Нежить вторглась в Payon Cave!
+I remember when Payon Cave used to be a safe place to visit, but now undead Zombies have infested the cave! Please contact ^FF0000Flora outside on Payon Cave^000000 and aid her.	Помню, когда-то Payon Cave была безопасным местом, а теперь пещеру наводнили зомби! Пожалуйста, свяжитесь с ^FF0000Флорой у Payon Cave^000000 и помогите ей.
+^FF0000Mystic Wizard^000000	^FF0000Мистический волшебник^000000
+Proto-type of a Staff must be delivered to Zed the Wizard.	Прототип посоха нужно доставить волшебнику Зеду.
+Zed the Wizard has requested to try out a new un-named proto-type staff. It will be your job to deliver this to him. Zed tend to stay within the general area of Juno.	Волшебник Зед попросил испытать новый безымянный прототип посоха. Твоё задание — доставить его ему. Зед обычно бывает где-то в окрестностях Juno.
+^FF0000Aww shoot!^000000	^FF0000Вот блин!^000000
+^FF0000----------^000000	^FF0000----------^000000
+A little girl is in trouble.	Маленькая девочка в беде.
+There is a little girl in trouble, her name is Dassy and she is ^FF0000east of the prontera fountan^000000.	Маленькая девочка в беде, её зовут Дэсси, и она ^FF0000к востоку от фонтана prontera^000000.
+^FF0000********^000000	^FF0000********^000000
+This is a strange quest that I know little about.	Это странное задание, о котором я мало знаю.
+Someone in ^FF0000Prontera Guild Hall^000000 has requested to see one of our members, his name is Czhore.	Кто-то в ^FF0000Зале гильдий Prontera^000000 хочет видеть одного из наших членов, его зовут Чжор.
+Savage Land	Дикая земля
+Pyramid's part 1	Пирамиды, часть 1
+Thinking first	Сначала подумай
+^FF0000The not so friendly ghost^000000	^FF0000Не слишком дружелюбный призрак^000000
+^FF0000Savage Land^000000	^FF0000Дикая земля^000000
+^FF0000-----------^000000	^FF0000-----------^000000
+Easy for some very hard for others.	Кому-то легко, кому-то очень трудно.
+A man named Lithin wish's to give you a quest, you can find him north of prontera inside of ^FF0000The Hidden Temple^000000	Человек по имени Литин хочет дать тебе задание, ты найдёшь его к северу от prontera в ^FF0000Скрытом храме^000000
+^FF0000Pyramid's^000000	^FF0000Пирамиды^000000
+^FF0000---------^000000	^FF0000---------^000000
+Its funny cause no one knows how these were really made.	Смешно, потому что никто не знает, как их на самом деле построили.
+Aperently the Pyramids have are beganing to be infested with undead activity,outside the pyramids a man will be nexting for you. He did no give us his name but he asked for you to hurry.	Похоже, в Пирамидах всё больше нежити; у пирамид тебя будет ждать человек. Имени он не назвал, но просил поторопиться.
+^FF0000Thinking first^000000	^FF0000Сначала подумай^000000
+^FF0000--------------^000000	^FF0000--------------^000000
+This sounds like another one of those ditzy girl quests...	Похоже на ещё одно из тех заданий от легкомысленных девиц...
+Dazzy the local blond around Geffen has asked for you to deliver her these flowers. I don't know why someone would send flowers to herself...	Даззи, местная блондинка из окрестностей Geffen, попросила доставить ей эти цветы. Не знаю, зачем кому-то отправлять цветы самой себе...
+^FF0000*************************^000000	^FF0000*************************^000000
+Well no one ever said Casper was nice behind the sceens.	Ну, никто и не говорил, что Каспер за кулисами милый.
+A wizard on the 3rd floor of geffen tower want's to talk to you about the anchient ruins underneath the city.	Волшебник на 3-м этаже башни geffen хочет поговорить с тобой о древних руинах под городом.
+Package for thiefs	Посылка для воров
+Pyramid's part 2	Пирамиды, часть 2
+Special delivery	Особая доставка
+^FF0000Geffenia^000000	^FF0000Geffenia^000000
+^FF0000Package for thiefs^000000	^FF0000Посылка для воров^000000
+How ironic.	Какая ирония.
+Deliver this Box to the Thiefs guild.	Доставь эту коробку в гильдию воров.
+^FF0000Pyramid's part 2^000000	^FF0000Пирамиды, часть 2^000000
+More undead action in this triangle!	Ещё больше нежити в этом треугольнике!
+Talk to a man outside the entrance of the pyramids, he seems to have another quest for you.	Поговори с человеком у входа в пирамиды, кажется, у него есть для тебя ещё одно задание.
+^FF0000Special delivery^000000	^FF0000Особая доставка^000000
+Well most of what we do is run packages, this is no different from other's.	Ну, в основном мы разносим посылки, и это не исключение.
+Take this box, DO NOT OPEN IT! To a little girl in Lutie named Chirach she should be around santa.	Отнеси эту коробку, НЕ ОТКРЫВАЙ ЕЁ! маленькой девочке в Lutie по имени Чирач, она должна быть возле Санты.
+The little children of Geffen have been haveing strange nightmares.	Маленьким детям Geffen снятся странные кошмары.
+We belive that the ruins underneath geffen are causeing this problem, talk to a Wizard named Zuuzuu inside Geffen Tower for your mission.	Мы считаем, что причина — руины под geffen; поговори с волшебником по имени Зуузуу в башне Geffen, чтобы получить миссию.
+Delivery	Доставка
+^FF0000Golden Thief Bug^000000	^FF0000Golden Thief Bug^000000
+^FF0000Evil Pirates^000000	^FF0000Злые пираты^000000
+^FF0000Apple Juice^000000	^FF0000Яблочный сок^000000
+Can't say no to some good apple juice.	Кто же откажется от хорошего яблочного сока.
+There is a little girl up in prontera Square a bit north from the fountain, go talk to her.	На площади prontera чуть к северу от фонтана есть маленькая девочка, поговори с ней.
+^FF0000Delivery^000000	^FF0000Доставка^000000
+^FF0000--------^000000	^FF0000--------^000000
+So many packages so little time.	Столько посылок, так мало времени.
+Take this box to a man in Alberta named Charles.	Отнеси эту коробку человеку в Alberta по имени Чарльз.
+^FF0000****************^000000	^FF0000****************^000000
+The prontera Culvert has never been the same...	Prontera Culvert уже никогда не будет прежним...
+Well there have been reports of a Golden Thief Bug running around the bottem on the Culvert. Talk to a Knight inside the Culvert.	Поступают сообщения, что на дне стоков бегает Golden Thief Bug. Поговори с рыцарем в стоках.
+^FF0000************^000000	^FF0000************^000000
+A ghost ship has washed up on shore on an island outside of Izlude.	На берег острова у Izlude выбросило корабль-призрак.
+A female assasin has a quest for you, she is nexting outside the Ghost Ship.There have been reports of evil undead pirates lurking around inside the ship.	У женщины-ассасина есть для тебя задание, она ждёт у корабля-призрака. Говорят, внутри корабля таятся злые пираты-нежить.
+Another Delivery	Ещё одна доставка
+My lost beeds	Мои потерянные бусы
+^FF0000Baphomet!^000000	^FF0000Baphomet!^000000
+^FF0000Banana Juice^FF0000	^FF0000Банановый сок^FF0000
+^FF0000------------^FF0000	^FF0000------------^FF0000
+Sound gross to some good to others.	Кому-то мерзко, кому-то вкусно.
+^FF0000Another Delivery^FF0000	^FF0000Ещё одна доставка^FF0000
+^FF0000----------------^FF0000	^FF0000----------------^FF0000
+Well yah box delivering is in high demand,lots of lazy people.	Ну да, доставка коробок очень востребована, много лентяев.
+Take this package to a man in Morroc named Klye.	Отнеси эту посылку человеку в Morroc по имени Клайв.
+^FF0000Baphomet!^FF0000	^FF0000Baphomet!^FF0000
+^FF0000*********^FF0000	^FF0000*********^FF0000
+Hidden in the Temple he watches and guards.	Скрытый в Храме, он следит и стережёт.
+Rumor has it that a Goat Man is lurking in the Hidden Temple, There is also a man in the Hidden Temple names Zack that needs you help with this Goat Man known as Baphomet.	Ходят слухи, что в Скрытом храме прячется Козлочеловек; там же есть человек по имени Зак, которому нужна твоя помощь с этим Козлочеловеком, известным как Baphomet.
+^FF0000My lost Beeds^FF0000	^FF0000Мои потерянные бусы^FF0000
+^FF0000-------------^FF0000	^FF0000-------------^FF0000
+Oh great I smell stupidity...	О, отлично, чую запах глупости...
+A little girl in Payon wants to talk to you, her name is Flower, What a stupid name,Hahaha.	Маленькая девочка в Payon хочет с тобой поговорить, её зовут Цветочек. Ну и дурацкое имя, ха-ха-ха.
+Smelly Box	Вонючая коробка
+^FF0000Sohee's Everywere!^000000	^FF0000Sohee повсюду!^000000
+^FF0000Moonlight Flower^000000	^FF0000Moonlight Flower^000000
+^FF0000Smelly Box^FF0000	^FF0000Вонючая коробка^FF0000
+^FF0000----------^FF0000	^FF0000----------^FF0000
+Oh god please get this out of here fast.	О боже, пожалуйста, унеси это отсюда поскорее.
+Oh man smells like someone died in here.Take this to the Magic School in Geffen and hurry,ahh the smell its burning my eye's!!!	Ох, тут воняет, будто кто-то умер. Отнеси это в Школу магии в Geffen, и быстрее, ах, эта вонь жжёт мне глаза!!!
+^FF0000Sohee's Everywere!^FF0000	^FF0000Sohee повсюду!^FF0000
+^FF0000******************^FF0000	^FF0000******************^FF0000
+Hmmm seem's a man named Jack wants to speak to you in the Archer Guild House.	Хм, похоже, человек по имени Джек хочет поговорить с тобой в Доме гильдии лучников.
+Well what we know about Payon is that a while ago there was a freak fire that burnt down the old school.	О Payon мы знаем, что некоторое время назад странный пожар сжёг старую школу.
+The strange thing about what happened was that the children inside did not seem to die from the flames.	Странно то, что дети внутри, похоже, погибли не от пламени.
+Speak to the little school girl somewere in Payon.	Поговори с маленькой школьницей где-то в Payon.
+^FF0000Moonlight Flower^FF0000	^FF0000Moonlight Flower^FF0000
+^FF0000****************^FF0000	^FF0000****************^FF0000
+Well I don't know much about this, it has to do with the deepest reagions of Payon Cave, We don't know much because no one ever seems to make it back alive.	Ну, я мало об этом знаю, это связано с самыми глубокими частями Payon Cave. Мы знаем мало, потому что оттуда, похоже, никто не возвращается живым.
+^FF0000Payon Cave^FF0000	^FF0000Payon Cave^FF0000
+The farther we go into the cave the stranger it gets.	Чем глубже в пещеру, тем страннее.
+The Blank Box	Пустая коробка
+^FF0000Eddga^000000	^FF0000Eddga^000000
+^FF0000Phreeoni^000000	^FF0000Phreeoni^000000
+^FF0000Maya^000000	^FF0000Maya^000000
+^FF0000The Blank Box^FF0000	^FF0000Пустая коробка^FF0000
+Package to Morroc	Посылка в Morroc
+There is nothing writen on this box but a notice to deliver it to a man Kreg.	На этой коробке ничего не написано, кроме указания доставить её человеку по имени Крег.
+^FF0000Eddga^FF0000	^FF0000Eddga^FF0000
+^FF0000*****^FF0000	^FF0000*****^FF0000
+Tony the Tiger is on crack and destroying the forest.	Тигр Тони слетел с катушек и крушит лес.
+Talk to a man outside the 'Hidden' Hunter Guild, He needs your help.	Поговори с человеком у «Скрытой» гильдии охотников, ему нужна твоя помощь.
+^FF0000Phreeoni^FF0000	^FF0000Phreeoni^FF0000
+^FF0000********^FF0000	^FF0000********^FF0000
+He is big and Pink and you run and hide!	Он большой и розовый, а ты бежишь и прячешься!
+This guy just poped into some hole one day, He dosent look that tough but you would be supprised. Talk to a man named Caral outside of Ant Hell.	Этот тип однажды просто выскочил из какой-то норы. На вид он не такой уж грозный, но ты удивишься. Поговори с человеком по имени Карал у Ant Hell.
+^FF0000Maya^FF0000	^FF0000Maya^FF0000
+^FF0000****^FF0000	^FF0000****^FF0000
+Something scary!	Что-то страшное!
+This half naked freak need an army to take down, now its your job, good luck. Meet a girl named Jeni outside of the back entrance to Ant Hell.	Чтобы завалить это полуголое чудище, нужна армия, а теперь это твоё задание, удачи. Встреться с девушкой по имени Дженни у заднего входа в Ant Hell.
+Eh! Can't and old man walk in peace anymore?!	Эх! Старику уже и погулять спокойно нельзя?!
+Eh? whats that?!	А? Что такое?!
+My wife wants me home?! Alright, alright... I'm going, I'm going. Thank you for telling me the message.	Жена хочет, чтобы я шёл домой?! Ладно, ладно... Иду, иду. Спасибо, что передал.
+Here take this Treasure Token.	Вот, возьми этот Treasure Token.
+[Kieth]	[Кит]
+Sorry can't talk, I'm a busy man, I'm waiting for my package.	Извини, не могу говорить, я занятой человек, жду посылку.
+Ahh, you must be from the Treasure Hunter Agensy. Do you have my bow??	А, ты, наверное, из агентства охотников за сокровищами. Мой лук у тебя??
+Ahh, good,thank you for your time. Take this Treasure Token.	А, хорошо, спасибо за твоё время. Возьми этот Treasure Token.
+[Billy-Bob]	[Билли-Боб]
+Arrrg!... Those Bastard Bugs have eaten everything, this place donest even look like my farm anymore!!	Ар-р-р!... Эти проклятые жуки всё сожрали, это место уже даже не похоже на мою ферму!!
+Ohhh, thank you thats a good start for me.	О-о, спасибо, для меня это хорошее начало.
+Well those bugs can bugger off...	Ну, пусть эти жуки убираются прочь...
+Well here take these 2 Treasure Tokens.	Вот, возьми эти 2 Treasure Token.
+Those Bastard Bugs are Everywere!!!	Эти проклятые жуки повсюду!!!
+You must be from the guild! OK, bring me 20 Worm Peelings, 20 Jellopys, 20 fluff and 20 Clovers.	Ты, наверное, из гильдии! Хорошо, принеси мне 20 Worm Peeling, 20 Jellopy, 20 Fluff и 20 Clover.
+This is my husbands grave... I'm just paying him a little visit.	Это могила моего мужа... Я просто немного его навещаю.
+You have them?!	Они у тебя?!
+Thank you sooo much here have these 3 Treasure Tokens.	Огромное-огромное спасибо, вот тебе 3 Treasure Token.
+So your the one that has come to help me?	Так это ты пришёл мне помочь?
+Ok well this is what I wanted you to do,this greave beside me is my husbands grave and I promised him that I would bury some Mementos with him, The problem is that I have no Mementos...	Хорошо, вот о чём я хотела попросить: эта могила рядом — могила моего мужа, и я обещала ему похоронить с ним несколько Memento. Беда в том, что Memento у меня нет...
+Bring me 15 Mementos, please.	Принеси мне 15 Memento, пожалуйста.
+[Erika]	[Эрика]
+Hello my name is Erika.	Привет, меня зовут Эрика.
+What's that? You have a letter for me!!	Что такое? У тебя для меня письмо!!
+Oooooh I just love,love letters :D. next here will I open it.	О-о-ох, я просто обожаю любовные письма :D. Сейчас открою.
+[Letter]	[Письмо]
+Dear Erika	Уважаемая Эрика
+Sorry to inform you but you have been evicted, please move out within 3-5 days.	С сожалением сообщаем, что вас выселяют, пожалуйста, съезжайте в течение 3-5 дней.
+-Managment	-Администрация
+Oh... um... Well fuck, that bastard thinks he can kick me out!!!!! He's got another thing coming!	О... эм... Ну чёрт побери, этот мерзавец думает, что может меня выгнать!!!!! Он ещё пожалеет!
+Well thank you for delivering this anyway have this Treasure Token.	Что ж, всё равно спасибо за доставку, держи этот Treasure Token.
+So your the one that has a letter for me?	Так это у тебя письмо для меня?
+Ok well where's the letter?	Хорошо, и где письмо?
+[Jeramiah]	[Джеремия]
+Its so boring when you have to next on people...	Так скучно, когда приходится ждать людей...
+Ahh hello, you must be from the Treasure Hunter Guild.	А, привет, ты, наверное, из гильдии охотников за сокровищами.
+Do you have my Jur? Ahh good good. Thank you.	Мой Jur у тебя? А, хорошо, хорошо. Спасибо.
+Here have this Treasure Hunter Token.	Вот, держи этот Treasure Hunter Token.
+So your the one that is supposed to bring my Jur?	Так это ты должен принести мой Jur?
+So where's my Jur?	И где мой Jur?
+[Lenith]	[Ленит]
+Hello, sorry I don't have much time to talk I'm waiting for someone.	Привет, извини, у меня мало времени на разговоры, я кое-кого жду.
+Oh hello, OH you have my honey, my bees and I thank you.	О, привет, О, у тебя мой мёд, мои пчёлы и я благодарим тебя.
+Here have these 2 Treasure Hunter Tokens.	Вот, держи эти 2 Treasure Hunter Token.
+Hello, my name is Lenith and I have a quest for you.	Привет, меня зовут Ленит, и у меня есть для тебя задание.
+Well resently a bunch of stupid bears stole the supers off all my bee's nests...Stupid bears.	Недавно шайка глупых медведей утащила магазины со всех моих ульев... Глупые медведи.
+What I need you to do is find me some more honey so these bee's can get through the winter. I will need about 20 Honey.	Мне нужно, чтобы ты нашёл ещё мёда, чтобы эти пчёлы пережили зиму. Мне понадобится около 20 Honey.
+[Molly]	[Молли]
+Sorry can't talk, I'm waiting for someone.	Извини, не могу говорить, я кое-кого жду.
+WOW YOU DID IT!!!	ОГО, У ТЕБЯ ПОЛУЧИЛОСЬ!!!
+I knew you looked strong, I have no idea how you could have killed that monster though.	Я знала, что ты с виду сильный, хотя понятия не имею, как ты смог убить того монстра.
+thank you so much, here have these 3 Guild Tokens as a reward.	огромное спасибо, вот тебе 3 жетона гильдии в награду.
+Wow you must be the brave man from the treasure hunter guild!	Ого, ты, наверное, тот храбрый человек из гильдии охотников за сокровищами!
+Ok here is whats happening, I don't know what started it but there is a strange Ronan Skeleton running aroung the woods 2 East from here.	Хорошо, вот что происходит: не знаю, с чего всё началось, но в лесу в 2 к востоку отсюда бегает странный скелет Ронан.
+We have try to kill him in the past but it was not...ummm...It was a bad idea. What I want you to do is go there and bring me back his Skull as proof of you killing him.	Мы уже пытались его убить, но это было... эм... Это была плохая идея. Я хочу, чтобы ты пошёл туда и принёс мне его Skull в доказательство, что ты его убил.
+Good Luck	Удачи
+[Clark]	[Кларк]
+Love to chat, but I'm waiting for someone.	С удовольствием поболтал бы, но я кое-кого жду.
+Ok well this is a start.	Хорошо, это уже начало.
+I hope that this hole will go away 1 day, and I might have another quest for you in the future.	Надеюсь, однажды эта нора исчезнет, а в будущем, может, будет для тебя ещё задание.
+here take these 2 Treasure Tokens.	вот, возьми эти 2 Treasure Token.
+Well hello to you.	Ну, и тебе привет.
+You must be from the Treasure Hunter Guild.	Ты, наверное, из гильдии охотников за сокровищами.
+Ok well this is my problem, yah see that hole in the ground? Yah that thing just popped out of nowhere a couple years ago, inside its full of these ugly ants and these monsters called Giearths.	Хорошо, вот моя проблема: видишь ту нору в земле? Ага, эта штука выскочила из ниоткуда пару лет назад, а внутри полно мерзких муравьёв и монстров, которых зовут Giearth.
+What I want you to do is kill some of the Giearths.Bring me 30 of there little Moustaches.	Я хочу, чтобы ты убил нескольких Giearth. Принеси мне 30 их маленьких Moustache.
+[Flank]	[Фланк]
+Sorry I'm waiting for my package so I don't want to talk.	Извини, я жду посылку, так что не хочу говорить.
+Perfect right on time, now I must be going to plant this bomb.... Err I meen give this package to my mother for her birthday.	Отлично, как раз вовремя, теперь мне пора идти заложить эту бомбу.... То есть подарить эту посылку маме на день рождения.
+Thanks	Спасибо
+Have this Treasure Token	Держи этот Treasure Token
+So you have my packages?	Так мои посылки у тебя?
+Well where is it then?	Ну, и где она?
+[Sewer Managmant]	[Управление канализации]
+Live dosent get any worse for me,working in the bug filled Culvert every day...	Хуже жизни у меня уже не будет: каждый день работать в стоках, полных жуков...
+[Sewer Managment]	[Управление канализации]
+Well that looked like it was no trouble for you.	Ну, похоже, тебе это было совсем не трудно.
+Thanks have these 4 Treause Tokens.	Спасибо, вот тебе 4 Treasure Token.
+For a while now we have had monster, mostly bugs infesting the culvert...	Уже какое-то время стоки кишат монстрами, в основном жуками...
+What I want you to do is kinda clean some of it out, every little bit counts.	Я хочу, чтобы ты немного их расчистил, каждая мелочь важна.
+Bring me 150 Worm Peelings.	Принеси мне 150 Worm Peeling.
+[Rudolfo]	[Рудольфо]
+Danger, the Coal Mine is now a hostile area.	Опасность, угольная шахта теперь враждебная зона.
+Well its good to see that you have come back alive.	Что ж, приятно видеть, что ты вернулся живым.
+I had my doughts but thank you for your help.	У меня были сомнения, но спасибо за помощь.
+Here have these 4 Treasure Tokens.	Вот, держи эти 4 Treasure Token.
+Hello, you must be from the Treasure Hunter Guild.	Привет, ты, наверное, из гильдии охотников за сокровищами.
+They must have filled you in on what is happening on the lower levels of this Coal Mine, I know its desturbing and we are still trying to figure out why and how 2 Evil Druids got down there.	Тебя, наверное, уже ввели в курс того, что творится на нижних уровнях этой угольной шахты; знаю, это тревожно, и мы всё ещё пытаемся выяснить, почему и как туда попали 2 Evil Druid.
+Well what I want you to do is bring me 50 Lantern's as proof that you have cleaned some of them out, any loot you find down there you may keep other then what I have asked you to get for me.	Я хочу, чтобы ты принёс мне 50 Lantern в доказательство, что ты их немного расчистил; всю добычу, которую найдёшь там, можешь оставить себе, кроме того, что я попросил принести.
+[Flora]	[Флора]
+Well hello be carfull in the cave, we have heard reports of Undead monster funning around.	Ну, привет, будь осторожен в пещере, говорят, там бегают монстры-нежить.
+Welcome back, good job you did it. (I wonder if that Flaming Bastard is still alive)	С возвращением, молодец, у тебя получилось. (Интересно, жив ли ещё тот Пылающий гад)
+Well I hope that cut down a bit on the monsters and here have these 2 Tokens.	Надеюсь, монстров хоть немного поубавилось, а вот тебе 2 жетона.
+Well hello there.	Ну, привет.
+Well this is what I need you to do, bring me 50 Decayed Nails - awile back Payon Cave used to be a safe place to go...But now things have gone out of controll and Zombies have invaded the first floor...	Вот что мне нужно: принеси мне 50 Decayed Nail — когда-то Payon Cave была безопасным местом... Но теперь всё вышло из-под контроля, и зомби захватили первый этаж...
+There is also these new monsters that have just poped out of no were, we call them Flaming Bastards...Be carfull if you arn't powerfull yet because they are very strong.	А ещё есть эти новые монстры, что выскочили из ниоткуда, мы зовём их Пылающими гадами... Осторожно, если ты ещё не силён, потому что они очень сильные.
+Remember I need 50 Nail's	Помни, мне нужно 50 Nail
+[Zed]	[Зед]
+Get out of my face you flake.	Прочь с глаз, ничтожество.
+Dear god took you long enough you bastard!	Боже, как долго ты тащился, гад!
+You know how much my time is worth!!!!	Ты знаешь, сколько стоит моё время!!!
+Your slow and I'm never gona recomend a job for you, Gimmie my staff and get out of me face!	Ты медленный, и я никогда не порекомендую тебя для работы. Давай мой посох и прочь с глаз!
+Well you can take this crapy Treausre Token.	Ну, можешь взять этот паршивый Treasure Token.
+Where's my staff?	Где мой посох?
+[Dassy]	[Дэсси]
+Yes! Now my pet will not starve!	Да! Теперь мой питомец не будет голодать!
+Have this Treasure Token.	Держи этот Treasure Token.
+Hello person!!	Привет, человек!!
+You have come to help me? Yes, yes.	Ты пришёл мне помочь? Да, да.
+Ok I don't want to talk about it but I need you to fine me 20 Shoot's	Хорошо, я не хочу об этом говорить, но мне нужно, чтобы ты нашёл 20 Shoot
+[Czhore]	[Чжор]
+Hello friend	Привет, друг
+Have you come to check out one of these guild halls?	Пришёл осмотреть один из этих залов гильдий?
+Thank god!	Слава богу!
+Here have these 2 Treasure Tokens.	Вот, держи эти 2 Treasure Token.
+And some of my old treasure...	И немного моего старого сокровища...
+I know this may sound stupid but ever since I was a boy I have dreamed of having an Emperium...	Знаю, это может показаться глупым, но с детства я мечтал иметь Emperium...
+As I know I look old, I have just never been able to find one, now that I am retired from the Treasure Hunter Guild there is no more action for me...	Знаю, я выгляжу старым, но так и не смог найти ни одного, а теперь, когда я ушёл на пенсию из гильдии охотников за сокровищами, приключений для меня больше нет...
+If you can get me one I shall reward you.	Если достанешь мне один, я тебя награжу.
+[Lithin]	[Литин]
+Well hello.	Ну, привет.
+Welcome to the Forest Maze.	Добро пожаловать в Forest Maze.
+Oh thank you so much, but they will be back...	О, огромное спасибо, но они вернутся...
+Take these 2 Treasure Tokens	Возьми эти 2 Treasure Token
+Welcome to the Forest Maze, I have a task for you.	Добро пожаловать в Forest Maze, у меня есть для тебя задание.
+Ever heard of a moster called a Savage? It looks like a boar but it makes very annoying noices.	Слышал когда-нибудь о монстре Savage? Похож на кабана, но издаёт очень раздражающие звуки.
+What I want you to do is bring me 15 Manes from the savages.	Я хочу, чтобы ты принёс мне 15 Mane с Savage.
+Much thanks I have for you.	Большое спасибо от меня тебе.
+Take with you these 2 Treasure Token's.	Возьми с собой эти 2 Treasure Token.
+Must do for me you shall.Venture through the Pyramid.	Сделать для меня ты должен. Через Пирамиду пройди.
+When second floor you have reached,slay skeletons of evil.	Когда второго этажа достигнешь, злых скелетов убей.
+Bring me back there bones you must.	Их кости принести мне ты должен.
+It is 30 that I desire.	30 — вот чего я желаю.
+[Blonde Girl]	[Блондинка]
+I wonder what happened to my flowers	Интересно, что случилось с моими цветами
+Oh are these my flower! To bad I don't want them anymore...	О, это мои цветы! Жаль, что они мне уже не нужны...
+You can keep them is you want.	Можешь оставить их себе, если хочешь.
+Here take this Treasure Token as a reward.	Вот, возьми этот Treasure Token в награду.
+Hello, did you bring me flowers!?!	Привет, ты принёс мне цветы!?!
+[Wizard]	[Волшебник]
+Hello, have you seen my Whisper friend?	Привет, ты не видел моего друга Whisper?
+Thank you for helping me, I presume the worse.	Спасибо за помощь, боюсь худшего.
+Here take these 4 Treasure Tokens.	Вот, возьми эти 4 Treasure Token.
+Hello, the reason why I brought you here was because of a long time ago I made a friend, which happened to be a Whipser.	Привет, я позвал тебя, потому что когда-то давно подружился с одним Whisper.
+He told me that he was always bullied by the other ghosts down there and I haven't seen him in a while.	Он говорил, что другие призраки там, внизу, постоянно его травят, а я уже давно его не видел.
+Thinking of the worse case here, I want vengance!	Если случилось худшее, я хочу мести!
+Bring me 50 Fabrics!	Принеси мне 50 Fabric!
+[Thief]	[Вор]
+Welcome to the Thiefs Guild.	Добро пожаловать в гильдию воров.
+Thank you for this delivery.	Спасибо за доставку.
+Where's my delivery?	Где моя доставка?
+Another quest for you I have.	Ещё одно задание для тебя есть у меня.
+Futher into the pyramid you must go.	Дальше в пирамиду пойти ты должен.
+Fighting Mummys is future for you.	Сражаться с мумиями тебе придётся.
+Bring back for me their wrappings you must.	Их обмотки принести мне ты должен.
+It is 30 Rotten bandages I desire.	30 Rotten Bandage — вот чего я желаю.
+Much thanks for you that I have.	Большое спасибо тебе от меня.
+Take with you these 3 tokens.	Возьми с собой эти 3 жетона.
+[Chirach]	[Чирач]
+[Zuuzuu]	[Зуузуу]
+Hello, welcome to geffen tower.	Привет, добро пожаловать в башню geffen.
+Oh dear god!!!	О боже!!!
+One of those evil mosters has followed you up here, Kill it, Kill it!!!	Один из тех злых монстров последовал за тобой сюда, убей его, убей!!!
+Hello, the reason I sent for a young adventurer was because of the problems we are having under the tower.	Привет, я позвал юного искателя приключений из-за проблем, которые у нас под башней.
+There seem to be more ghosts day after day down there. What I need you to do is go down there and find these mosters we call Nightmares.	Призраков там внизу с каждым днём всё больше. Мне нужно, чтобы ты спустился туда и нашёл монстров, которых мы зовём Nightmare.
+You must slay them and bring me 20 of there horse shoes.	Ты должен убить их и принести мне 20 их подков.
+Have these 1 Treasure Tokens.	Держи 1 Treasure Token.
+Hi mister person. Can you get me some apple juice?	Привет, господин человек. Принесёшь мне яблочного сока?
+I want 5 of them.	Я хочу 5 штук.
+[Charles]	[Чарльз]
+So where is my package?	Так где моя посылка?
+Well there have been reports of a Golden Thief Bug running around the bottem on the Culvert	Поступают сообщения, что на дне стоков бегает Golden Thief Bug
+Bring me 1 Gold Bar from him.	Принеси мне с него 1 Gold.
+[Scarlet]	[Скарлет]
+Sorry, busy.	Извини, я занята.
+Good your here. Ok there are reports of an old captain named Drake abored this ship. Kill Him!	Хорошо, что ты здесь. Говорят, на борту этого корабля старый капитан по имени Дрейк. Убей его!
+Bring me his Saber as proof!	Принеси мне его саблю в доказательство!
+Hi mister person. Can you get me some Banana juice?	Привет, господин человек. Принесёшь мне бананового сока?
+[Klye]	[Клайв]
+[Kyle]	[Кайл]
+So where's my Delivery	Так где моя доставка
+[Zack]	[Зак]
+Here take these 5 Treasure Tokens.	Вот, возьми эти 5 Treasure Token.
+Hello,the reason why I brought you here was because of a very strange monster known as Baphomet.	Привет, я позвал тебя из-за очень странного монстра, известного как Baphomet.
+People say that Baphomet guilds the gate to the under-world but I don't belive them, Kill Baphomet!	Говорят, Baphomet стережёт врата в подземный мир, но я не верю. Убей Baphomet!
+Bring me his Evil Horn!	Принеси мне его Evil Horn!
+[Flower]	[Цветочек]
+Sorry I'm waiting for someone. You will have to come back later.	Извини, я кое-кого жду. Приходи позже.
+Here take these 2 Treasure Tokens.	Вот, возьми эти 2 Treasure Token.
+Help, help I have lost my Beads!! My brother Bush is going to kill me please help	Помогите, помогите, я потеряла бусы!! Мой брат Буш меня убьёт, пожалуйста, помоги
+Bring me 10 Glass Beads!	Принеси мне 10 Glass Bead!
+Thank you for this delivery. Sorry about the smell, Its a box of Toad Tounges	Спасибо за доставку. Извини за запах, это коробка жабьих языков
+[School Girl]	[Школьница]
+Sorry I'm waiting for someone, you will have to come back later	Извини, я кое-кого жду, приходи позже
+Help, Well what we know about Payon is that a while ago there was a freak fire that burnt down the old school.	Помоги! О Payon мы знаем, что некоторое время назад странный пожар сжёг старую школу.
+The strange thing about what happened was that the children inside did not seem to die from the flames. They have taken over the entire 3rd floor of Payon Cave.	Странно то, что дети внутри, похоже, погибли не от пламени. Они захватили весь 3-й этаж Payon Cave.
+Bring me 20 Black Hair!	Принеси мне 20 Black Hair!
+Well I don't know much about this, it has to do with the deepest reagions of Payon Cave. We don't know much because no one ever seems to make it back alive. We suspect a monster we call the Moonlight Flower	Ну, я мало об этом знаю, это связано с самыми глубокими частями Payon Cave. Мы знаем мало, потому что оттуда, похоже, никто не возвращается живым. Мы подозреваем монстра, которого зовём Moonlight Flower
+Bring me back 1 Nine Tales!	Принеси мне 1 Nine Tails!
+Hello, we need you to investigate some crap in the 3rd level of payon.	Привет, нам нужно, чтобы ты расследовал какую-то гадость на 3-м уровне payon.
+Bring me back 40 Daenggie's.	Принеси мне 40 Daenggie.
+Here take these 3 Treasure Tokens.	Вот, возьми эти 3 Treasure Token.
+[Kreg]	[Крег]
+Tony the Tiger is on Crack! He must be stoped, KILL HIM!	Тигр Тони слетел с катушек! Его надо остановить, УБЕЙ ЕГО!
+Bring me back 1 Tiger's_Skin!	Принеси мне 1 Tiger Skin!
+[Caral]	[Карал]
+Sorry I'm waiting for someone, you will have to come back later.	Извини, я кое-кого жду, приходи позже.
+Phreeoni the Pink Fluff is terrorizing little novices! He must be stoped, KILL HIM!	Розовый Пушок Phreeoni терроризирует маленьких новичков! Его надо остановить, УБЕЙ ЕГО!
+Bring me back 1 Tounge!	Принеси мне 1 Tongue!
+[Jeni]	[Дженни]
+Sorry I'm waiting for someone, You will have to come back later	Извини, я кое-кого жду, приходи позже
+This half naked freak need an army to take down, now its your job,good luck.	Чтобы завалить это полуголое чудище, нужна армия, а теперь это твоё задание, удачи.
+Bring me back 1 Round Shell!	Принеси мне 1 Round Shell!
+[Ash]	[Эш]
+How does this place work?	Как здесь всё устроено?
+What do you have in stock?	Что у вас есть?
+Nevermind	Ничего
+Well you see here you can exchange your treasure hunter tokens for zeny or rare weapons forged by our blacksmiths.	Понимаешь, здесь можно обменять Treasure Hunter Token на zeny или редкое оружие, выкованное нашими кузнецами.
+Everything has its own price value and the only way you can get the tokens is by completing quests assigned to you,the system normally works like this.	Всё имеет свою цену, а жетоны можно получить только за выполнение выданных тебе заданий; обычно система работает так.
+The harder the mission the more Tokens you will earn. All red quests are worth 4-8 Tokens, and the rest are worth 1-5.	Чем тяжелее миссия, тем больше жетонов заработаешь. Все красные задания дают 4-8 жетонов, остальные — 1-5.
+Hope that solves your problem and questions.	Надеюсь, это отвечает на твои вопросы.
+Ok here is our Big list of goods.	Хорошо, вот наш большой список товаров.
+(Note T stands for a Treasure Token.)	(Примечание: T означает Treasure Token.)
+Trade for Zeny	Обменять на Zeny
+Trade for Weapons	Обменять на оружие
+Trade for Cards	Обменять на карты
+This is what we have to offer.	Вот что мы можем предложить.
+1000z - 1T	1000z - 1T
+10000z - 10T	10000z - 10T
+100000z - 100T	100000z - 100T
+You don't have enough tokens!	У тебя не хватает жетонов!
+Axe's	Топоры
+1 Handed Swords	Одноручные мечи
+2 Handed Swords	Двуручные мечи
+Book's	Книги
+Bow's	Луки
+Katar's	Катары
+Knuckle's	Кастеты
+Mace's	Булавы
+Whips	Кнуты
+Wands	Жезлы
+Sabbath - 320	Sabbath - 320
+Slaughter - 320T	Slaughter - 320T
+Tomahawk - 360T	Tomahawk - 360T
+Great Axe - 400T	Great Axe - 400T
+Guillotine - 400T	Guillotine - 400T
+Edge - 260T	Edge - 260T
+Solar Sword - 300T	Solar Sword - 300T
+Caesar's Sword - 340T	Caesar's Sword - 340T
+Nagan - 360T	Nagan - 360T
+Immaterial Sword - 400T	Immaterial Sword - 400T
+Excalibur - 600T	Excalibur - 600T
+Byeollungum - 480T	Byeollungum - 480T
+Talefing - 640T	Talefing - 640T
+Dragon Slayer - 280T	Dragon Slayer - 280T
+Schweizersabel - 400T	Schweizersabel - 400T
+Katzbalger - 600T	Katzbalger - 600T
+Muramasa - 600T	Muramasa - 600T
+Masamune - 800T	Masamune - 800T
+Balmung - 4000T	Balmung - 4000T
+Book of the Burning Sun - 160T	Book of the Burning Sun - 160T
+Book of the Rough Seas - 160T	Book of the Rough Seas - 160T
+Book of the Dry Winds - 160T	Book of the Dry Winds - 160T
+Book of the Ripe Earth - 160T	Book of the Ripe Earth - 160T
+Book of the Revelations - 160T	Book of the Revelations - 160T
+Bible - 200T	Bible - 200T
+Tablet - 240T	Tablet - 240T
+Rudra's Bow - 500T	Rudra's Bow - 500T
+Roguemaster's Bow - 300T	Roguemaster's Bow - 300T
+Katar of the Blazing Rage - 200T	Katar of the Blazing Rage - 200T
+Katar of the Cold Icicle - 200T	Katar of the Cold Icicle - 200T
+Katar of the Piercing Wind - 400T	Katar of the Piercing Wind - 400T
+Katar of the Dusty Thornbush - 200T	Katar of the Dusty Thornbush - 200T
+Sharpened Legbone of Ghoul - 250T	Sharpened Legbone of Ghoul - 250T
+Infiltrator - 500T	Infiltrator - 500T
+Kaiser Knuckle - 250T	Kaiser Knuckle - 250T
+Berserk - 250T	Berserk - 250T
+Spike - 130T	Spike - 130T
+Slash - 180T	Slash - 180T
+Grand Cross - 400T	Grand Cross - 400T
+Quadrille - 250T	Quadrille - 250T
+Mjolnir - 2000T	Mjolnir - 2000T
+Rapture Rose - 100T	Rapture Rose - 100T
+Chemeti - 130T	Chemeti - 130T
+Mighty Staff - 180T	Mighty Staff - 180T
+Wizardry Staff - 300T	Wizardry Staff - 300T
+Bone Wand - 220T	Bone Wand - 220T
+Staff of Soul - 240T	Staff of Soul - 240T
+This is what we have to offer. All Cards are 300T	Вот что мы можем предложить. Все карты по 300T
+[Mason]	[Мейсон]
+Hey there, I came here to Prontera in search of an old lady who can remove cards from slots. Do you know where I can find her?	Привет, я приехал в Prontera искать старушку, которая умеет вынимать карты из слотов. Не знаешь, где её найти?
+Oooo, could you please tell me where she's at? I'd be really appreciative.	О-о-о, пожалуйста, скажи, где она? Я буду очень благодарен.
+Swordsman Association	Ассоциация мечников
+Sanctuary	Святилище
+Kit Shop	Магазин наборов
+Hmm... I dunno why she would be there... guess I'll take a look.	Хм... Не знаю, зачем ей там быть... но гляну.
+Wow I never knew she was a religious person... I'll see to it thanks.	Ого, я и не знал, что она религиозная... Гляну, спасибо.
+Hmm.... are you sure about that?	Хм.... ты уверен?
+Why would she need to go there? I think you might be mistaken.	Зачем ей туда идти? Наверное, ты ошибаешься.
+The only thing she'd need at a Kit shop is medicine for her rheumatism. She's probably long gone from there by now.	Единственное, что ей может понадобиться в магазине наборов, — это лекарство от ревматизма. Наверное, она давно оттуда ушла.
+I don't think she needs to be there, she LIVES here in Prontera.	Не думаю, что ей нужно туда, она ЖИВЁТ здесь, в Prontera.
+Ah I see, if she's studying then I don't want to bother her. Thanks anyways.	А, понятно, если она учится, не хочу её беспокоить. Всё равно спасибо.
+Job Agency?  I don't think so.  Don't lead me all around Prontera please! She's already a teacher here.	Агентство вакансий? Вряд ли. Не води меня по всей Prontera, пожалуйста! Она здесь уже учительница.
+The castle eh, I don't want to step in there... just doesn't feel like my style. I don't like that noble feeling of importance type of thing.	Замок, говоришь... Не хочу туда соваться... не мой стиль. Не люблю этого дворянского ощущения собственной важности.
+O wow, did she become an important part of Prontera? I'd think she's too busy for me to visit. I'll try again later.	Ого, она стала важной персоной в Prontera? Наверное, она слишком занята, чтобы меня принимать. Попробую позже.
+Ah, I heard that her class was somewhere around there... thanks a lot! Here's a lil something for your help.	А, я слышал, что её класс где-то там... большое спасибо! Вот тебе кое-что за помощь.
+Yay, I found her! Thank you very much for you help!	Ура, я её нашёл! Большое спасибо за помощь!
+Hi! I came here to Prontera in search of an old lady... But...	Привет! Я приехал в Prontera искать старушку... Но...
+Oh.. Ok.. Thanks anyways.	О.. Ладно.. Всё равно спасибо.
+Oh no!  I lost my teacher's ^FF0000old magic book^000000!	О нет! Я потеряла ^FF0000старую магическую книгу^000000 своего учителя!
+What am I going to do... those dumb Bathory...	Что же мне делать... эти глупые Bathory...
+I lost my teacher's book!  What am I going to do...	Я потеряла книгу учителя! Что же мне делать...
+[Marie]	[Мари]
+Hello, is there something you need?	Привет, тебе что-то нужно?
+No nothing at all.	Нет, ничего.
+Your teacher sent me.	Меня прислал твой учитель.
+What does he want from me?	Чего он от меня хочет?
+Oh wait, I see... he wants his reference scroll back am I right? Well, I'm kinda still using it buuut... I'll give it back if you can gimme a poring egg and an incubator. Those things are so cute!	О, подожди, понятно... он хочет обратно свой справочный свиток, да? Ну, я ещё немного им пользуюсь, но-о-о... отдам, если дашь мне яйцо поринга и инкубатор. Они такие милые!
+Hi! What do you want from me?	Привет! Чего ты от меня хочешь?
+Hrrmm okay? Cya then..	Хм-м, ладно? Тогда пока..
+Heyyy there, you have a poring egg and the pet incubator to go with it! Are those for me?	Э-гей, у тебя есть яйцо поринга и инкубатор к нему! Это мне?
+Yep!	Ага!
+Sorry, no.	Извини, нет.
+Yatta!  Here's a lil something in return.	Ура! Вот тебе кое-что взамен.
+Oh.. pooo... sigh...	О.. фу... эх...
+Yay! I love Porings!	Ура! Я обожаю Poring!
+[Fabius]	[Фабиус]
+You speak Umbalian fluently! So you will never forget the language of Umbalians!	Ты свободно говоришь на умбальском! Так что никогда не забудешь язык умбальцев!
+Ah, you've done well in retrieving my references. These artifacts holds information about ruins around the world, from the burning hell of the Magma Dungeon, to the strange eerie Hidden Forest of Yggsadril.	А, ты молодец, что вернул мои справочники. Эти артефакты хранят сведения о руинах по всему миру — от пылающего ада Magma Dungeon до странного жуткого Скрытого леса Yggdrasil.
+But enough talk, you're just eager to get your reward aren't you?  Well it may not sound much, but my reward for you is knowledge...	Но хватит болтать, тебе ведь не терпится получить награду, да? Что ж, звучит, может, и не очень, но моя награда тебе — знание...
+Actually it is knowledge of the Umbalian people. They are connected to this world of Midgard in some special way, we just can't confirm it yet. There is a theory that they may be like the elves and protect the ancient tree of Yggsadril.	А именно — знание о народе Умбалы. Они как-то особенно связаны с этим миром Midgard, мы просто ещё не можем этого подтвердить. Есть теория, что они, как эльфы, защищают древнее дерево Yggdrasil.
+And I, a great wise man of Yuno, will teach you their language!	И я, великий мудрец Yuno, научу тебя их языку!
+^0000FF Learned the language of Umbalians! ^000000	^0000FF Выучен язык умбальцев! ^000000
+Argh! My three students ran off with my references! Hey you! Can you get them back for me? I'll gladly reward you.	Ар-р! Мои трое учеников сбежали с моими справочниками! Эй, ты! Можешь их вернуть? Я охотно награжу.
+From what I know, they're in different seperate towns making something out of themselves.	Насколько я знаю, они в разных городах и пытаются чего-то добиться.
+Oh... You found Marie in Amatsu.	О... Ты нашёл Мари в Amatsu.
+You saw Mojo in Aldebaran?	Ты видел Моджо в Aldebaran?
+So... Mason's in Prontera now... Well...	Значит... Мейсон теперь в Prontera... Ну...
+I wonder where is our sea girl Marie?	Интересно, где наша морская девушка Мари?
+Mojo should be somewhere near water...	Моджо должен быть где-то у воды...
+Where'd Mason go then...	Так куда делся Мейсон...
+Oh yeah, tell them I sent you	А, да, скажи им, что это я тебя прислал
+Oh yeah, tell them I sent you, their names are Marie, Mason and Mojo.	А, да, скажи им, что это я тебя прислал; их зовут Мари, Мейсон и Моджо.
+[Errende]	[Errende]
+Why, hello there~	О, привет~
+Isn't the weather	Разве погода
+especially pleasant today?	сегодня не особенно приятная?
+Ah~ There are only two things that can make this picturesque moment even more beautiful: story and song. Now then, which would you like to hear?	Ах~ Лишь две вещи могут сделать этот живописный миг ещё прекраснее: история и песня. Ну, что хочешь услышать?
+Ah, so how did it go?	А, так как всё прошло?
+Wait, you already found it?	Подожди, ты уже нашёл?
+Yes, this is it! Great!	Да, это оно! Отлично!
+This is so amazing!!	Это так удивительно!!
+Ah, yes, right.	А, да, точно.
+Right.	Точно.
+I would like to express my gratitute. But, what would be appropriate for an adventurer	Я хотел бы выразить благодарность. Но что подойдёт искателю приключений
+like yourself?	такому, как ты?
+Oh~! I have just the thing. Alright, please make yourself comfortable, and listen to my song.	О~! У меня как раз то, что нужно. Хорошо, устраивайся поудобнее и послушай мою песню.
+^483D8BEvery god never grows old	^483D8BНи один бог не стареет,
+Goddess of immortality.^000000	Богиня бессмертия.^000000
+^483D8BEvery god never grows old.	^483D8BНи один бог не стареет.
+Idun, the wife of Bragi,	Идунн, жена Браги,
+Idun, Odin's daughter in law~	Идунн, невестка Одина~
+The apples she keeps	Яблоки, что она хранит
+In her basket.^000000	В своей корзине.^000000
+^483D8BWithout Idun,	^483D8BБез Идунн
+Every god would	Каждый бог
+have succumbed to age.	поддался бы старости.
+Even Thor, the strongest of gods,	Даже Тор, сильнейший из богов,
+would grow frail, Megingjard would	ослаб бы, Megingjard
+slip from his waist, and Mjolnir	сполз бы с пояса, а Mjolnir
+would never fly again.^000000	больше никогда бы не полетел.^000000
+Loki was careless once,	Локи однажды был беспечен
+and made her lost to the gods.	и потерял её для богов.
+He was forced to get her back.^000000	Ему пришлось её вернуть.^000000
+^483D8BMy goddess stands	^483D8BМоя богиня стоит
+In the field of Asgard	На поле Asgard,
+She hands me fruit from heaven.	Она даёт мне плод с небес.
+You will be loved by every god...	Тебя будет любить каждый бог...
+You will be blessed	Тебя благословит
+By every god...^000000	Каждый бог...^000000
+^483D8BIf you share the	^483D8BЕсли поделишься
+Apple of youth with me	Яблоком молодости со мной,
+Even a bite of it with	Хоть кусочком
+This poor poet.	С этим бедным поэтом.
+^3355FFWhile listening to his song, you feel at ease, and your thoughts become clearer. You believe that you see the vision of an angel, and you gain some experience points.^000000	^3355FFСлушая его песню, ты чувствуешь покой, а мысли проясняются. Тебе видится ангел, и ты получаешь немного опыта.^000000
+So, how do you feel now? I hope my song has refreshed you. I'm afraid it may not be enough to repay you, but please understand that this is the best way for me to express my gratitude.	Ну, как себя чувствуешь? Надеюсь, моя песня тебя освежила. Боюсь, этого мало, чтобы отблагодарить, но пойми, это лучший способ, которым я могу выразить благодарность.
+Besides, I've been thinking of you now as my friend, with whom I may candidly speak without any worry. And I think you have a beautiful smile. Am I wrong~? Hahaha~	К тому же я теперь считаю тебя другом, с которым можно говорить откровенно и ничего не бояться. А ещё, по-моему, у тебя красивая улыбка. Разве нет~? Ха-ха-ха~
+I hope that you'll always remain honest and respectful towards other people, and that you continue to ignore greed for fortune or power.	Надеюсь, ты всегда будешь честным и уважительным к другим и дальше будешь пренебрегать жаждой богатства или власти.
+Is that the seal of black...? Huh. Kino Kitty removed the one he gave me without a trace, so I surmise that he likes you a lot. Otherwise...	Это печать чёрного...? Ха. Kino Kitty убрал ту, что дал мне, без следа, так что, думаю, ты ему очень нравишься. Иначе...
+^3355FFYou give Errende the letter	^3355FFТы отдаёшь Errende письмо,
+you have received from Kino Kitty.^000000	которое получил от Kino Kitty.^000000
+Er, he knows everything already? From this spot of blood, I think he still has health problems. He should stop torturing himself...	Э, он уже всё знает? Судя по этому пятну крови, у него всё ещё проблемы со здоровьем. Хватит ему себя мучить...
+Thank you, I really appreciate what you've done for me. But, what would be an appropriate way to express my gratitude for an adventurer like yourself?	Спасибо, я правда ценю то, что ты для меня сделал. Но как лучше всего отблагодарить такого искателя приключений, как ты?
+Oh~! I have just the thing. Alright, please make yourself comfortable, and listen	О~! У меня как раз то, что нужно. Хорошо, устраивайся поудобнее и послушай
+to my song.	мою песню.
+It seems you haven't found it yet. Well, take your time, I can wait as long as you want. It doesn't really bore me, since waiting seems to be a part of my profession.	Похоже, ты ещё не нашёл. Что ж, не спеши, я могу ждать сколько угодно. Мне не скучно, ведь ожидание, кажется, часть моей профессии.
+Mr. Skezti has a small book store on the book street at the right side of Mineta in Juno. If you show him the seal, he'll help you out.	У господина Sketzi небольшой книжный магазин на книжной улице справа от Mineta в Juno. Если покажешь ему печать, он поможет.
+So, have you met Mr. Kitty?	Так ты встретил господина Kitty?
+Ah, in Morroc? He has a chronic disease, but obviously doesn't	А, в Morroc? У него хроническая болезнь, но ему, очевидно,
+seem to care about it.	до неё нет дела.
+So what did he say?	И что он сказал?
+Hm? In Juno?	А? В Juno?
+Then that must be it.	Тогда, наверное, так и есть.
+It won't be easy if you want to go visit Mr. Sketzi's book store. Here, let me mark you with	В магазин господина Sketzi будет непросто попасть. Вот, дай я отмечу тебя
+^483D8BThe Seal of Friendship^000000.	^483D8BПечатью дружбы^000000.
+Give me your left hand.	Дай мне левую руку.
+Now, let me cast a spell...	Теперь я наложу заклинание...
+^3355FFOn your left wrist, a crescent shaped mark glowing with a silver light appeared. It's only noticeable when you concentrate on finding it, but it might clearly appear under the moonlight.^000000	^3355FFНа левом запястье появился знак в форме полумесяца, светящийся серебром. Его видно, только если сосредоточиться, но при лунном свете он может проступать отчётливо.^000000
+There you go. Now, you may go to Mr. Sketzi. Remember, you must	Вот и всё. Теперь можешь идти к господину Sketzi. Помни, ты должен
+show him the Seal of Friendship.	показать ему Печать дружбы.
+Good luck, now~	Ну, удачи~
+^483D8BWhat day is	^483D8BКакой же день
+best for drinking?	лучший, чтобы выпить?
+La la la~	Ла-ла-ла~
+It's the day of	Это день
+the earth, the sun	земли, солнца
+And the moon~	и луны~
+La la la~^000000	Ла-ла-ла~^000000
+^483D8BLa la la~	^483D8BЛа-ла-ла~
+I'll only	Я буду пить
+drink on one day~	лишь в один день~
+So if you'll tell me	Так что если скажешь,
+when you'll drink	когда будешь пить ты,
+I'll tell you when	Я скажу, когда
+I'll drink with you~^000000	выпью с тобой~^000000
+^483D8BLet's get together	^483D8BСоберёмся вместе,
+Yea yea ye-^000000 Hmmmmm...?	Да-да-да-^000000 Хм-м-м-м...?
+Why, hello there. Oh, have you come to listen to my song and forget your worries?	О, привет. Ты пришёл послушать мою песню и забыть о заботах?
+new around here...	новенький здесь...
+Mm? Ah yes. I am merely another wandering poet who goes where the wind takes him. Please call me ^483D8BErrende^000000, the Bard who wishes to please you.	Мм? А, да. Я лишь ещё один странствующий поэт, который идёт туда, куда несёт ветер. Зовите меня ^483D8BErrende^000000, Бард, желающий вас порадовать.
+If you will let me, I will tell you of my travels. By your leave,	Если позволишь, я расскажу о своих странствиях. С твоего позволения
+I will play a song that will help you forget your troubles.	я сыграю песню, которая поможет забыть о бедах.
+Waaah, wah~	Уа-а-а, уа~
+You can't just ignore me like that! Where's your sense of merriment, your sense of romance?	Нельзя же вот так меня игнорировать! Где твоё чувство радости, чувство романтики?
+How could I forget the song?	Как я мог забыть песню?
+I'm worthless as a Bard~!	Я никудышный бард~!
+Please... Just...	Пожалуйста... Просто...
+Please just leave	Пожалуйста, просто оставь
+me alone.	меня в покое.
+Is there any way I can help you?	Могу ли я чем-то помочь?
+Waaaah~! You're so mean!	Уа-а-а-а~! Ты такой злой!
+You're supposed to say, 'Errende, what's wrong? Maybe I can help?'	Ты должен был сказать: «Errende, что случилось? Может, я помогу?»
+I mean, we're supposed	То есть мы же должны
+to know each other better	знать друг друга лучше,
+than that. But...	чем так. Но...
+Maybe I was wrong!	Может, я ошибался!
+*Sob...*	*Всхлип...*
+Who made this poor Bard cry by neglecting him? *Sniff* I do believe it was you!	Кто довёл этого бедного барда до слёз своим равнодушием? *Шмыг* Думаю, это был ты!
+Help me?	Помочь мне?
+That's it!	Точно!
+Gunther!	Gunther!
+Let me ask you a favor.	Позволь попросить тебя об услуге.
+If perchance you happen to meet ^483D8BGunther Doubleharmony^000000, please inform him of my dilemna.	Если вдруг встретишь ^483D8BGunther Doubleharmony^000000, пожалуйста, расскажи ему о моей беде.
+Tell him that ^483D8BMinty Errende^000000 happened to forget a line of the song, ^483D8BAt One, I Fall in Love^000000. The line is called ^483D8B8th love^000000.	Скажи ему, что ^483D8BMinty Errende^000000 забыл строчку песни ^483D8BAt One, I Fall in Love^000000. Строчка называется ^483D8B«8-я любовь»^000000.
+I beseech you, if you meet him, please ask him of the 8th love and inform me of that lyric immediately~	Умоляю, если встретишь его, спроси про 8-ю любовь и немедленно передай мне те слова~
+Argh...!	Ар-р...!
+Who changed the words of this song anyway? It's really difficult to understand. I wish I could ask the person who changed the words.	Кто вообще изменил слова этой песни? Её очень трудно понять. Вот бы спросить того, кто изменил слова.
+This is so frustrating!	Это так досадно!
+Now, I've lost the passion	Теперь я потерял вдохновение
+to sing or play...	петь или играть...
+Don't you think...	Как думаешь...
+The person would be...	Кто бы это мог быть... (введи имя по-английски)
+Ah! Of course!	А! Ну конечно!
+I think you're right!	Думаю, ты прав!
+How could I not think of that?	Как я сам не догадался?
+It all makes sense now. After all, he used to be a member of the Invincible Single Army. His changes might have been a little mean, since this song used to be about a happy couple...	Теперь всё понятно. В конце концов, он когда-то был членом Непобедимой армии одиночек. Его изменения, может, немного злые, ведь эта песня когда-то была о счастливой паре...
+Ummm...	Эм-м-м...
+I'm sorry to ask a favor of you again, but in your travels, do you think you could find the original lyrics for this song? I can wait for it...	Извини, что снова прошу об услуге, но не мог бы ты в странствиях найти оригинальные слова этой песни? Я могу подождать...
+I can, so stop crying.	Могу, только перестань плакать.
+Ah, I guess it was too much to ask of you. My apologies. Don't worry about it, I'll find out some other way.	А, наверное, я слишком многого прошу. Прошу прощения. Не обращай внимания, я узнаю как-нибудь иначе.
+You must be an angel!	Ты, наверное, ангел!
+An angel that truly understands the heart of a poet!	Ангел, который правда понимает сердце поэта!
+I'll pay you back somehow!	Я как-нибудь тебя отблагодарю!
+Thank you for your trouble	Заранее спасибо
+in advance~	за хлопоты~
+Gunther? I don't think he would do this. He always puts lines in his songs like 'doubleharmony for you.' Plus, he's too silly for that.	Gunther? Вряд ли он такое сделал бы. Он всегда вставляет в песни строчки вроде «doubleharmony для тебя». К тому же он для этого слишком легкомысленный.
+Surely you jest!	Ты, наверное, шутишь!
+If I did, why would	Если бы это был я, разве я
+I not know what	не знал бы, о чём
+this song is about?	эта песня?
+I don't think I know that person. Maybe you misunderstood	Кажется, я не знаю этого человека. Может, ты что-то не так
+something? *Sigh...*	понял? *Вздыхает...*
+What was the line...?	Какая же там строчка...?
+How could I forget	Как я мог забыть
+the 8th love?	8-ю любовь?
+These tears just won't stop!	Эти слёзы никак не останавливаются!
+Wh-why must people always treat Bards like this?	П-почему люди всегда так относятся к бардам?
+^483D8BWho made	^483D8BКто довёл
+this poor Bard cry?	бедного барда до слёз?
+Who broke his	Кто разбил его
+tender heart of glass?	нежное стеклянное сердце?
+Shattering his dreams...^000000	Разрушив его мечты...^000000
+^483D8BNo dreams,	^483D8BНи мечты,
+No heart,	Ни сердца,
+No love,	Ни любви,
+No hope	Ни надежды,
+No....^000000	Ни....^000000
+^3355FFErrende continues to sing about his personal despair. He seems to be disappointed in your refusal to help him. Of course, you begin to feel sorry for him.^000000	^3355FFErrende продолжает петь о своём отчаянии. Похоже, его расстроил твой отказ помочь. Конечно, тебе становится его жаль.^000000
+Well, I should help him then...	Что ж, тогда надо ему помочь...
+Ignore him anyway.	Всё равно игнорировать его.
+Hey. Hey, Errende. Stop singing this song. It's embarassing, okay? Alright, I'll go find the original song for you.	Эй. Эй, Errende. Перестань петь эту песню. Это стыдно, ясно? Ладно, я найду для тебя оригинальную песню.
+*Gasp!* Really! Are you sure? Thank you! Thank you so much!	*Ах!* Правда! Ты уверен? Спасибо! Огромное спасибо!
+You really do care about	Тебе правда не безразлична
+the sadness of a Bard!	грусть барда!
+I promise to pay you back as best as I can! I'll wait for you here until you return!	Обещаю отблагодарить как смогу! Я буду ждать тебя здесь, пока не вернёшься!
+^3355FFYou ignore his	^3355FFТы игнорируешь его
+heart wrenching song.	песню, разрывающую сердце.
+But at what cost to your soul?^000000	Но какой ценой для твоей души?^000000
+You don't have anything you want to ask me, do you? If not, would you like to listen to my song...?	Ты ведь ничего не хочешь у меня спросить, да? Если нет, может, послушаешь мою песню...?
+^483D8BMiiiiserable...	^483D8BНесча-а-астный...
+Noboooody looooves meee	Никто-о-о меня не лю-ю-юбит
+Friends foooooor never...	Друзья на-а-а-авсегда нет...
+Ooooooooh wah!^000000	О-о-о-о-о-ох уа!^000000
+I am not sure exactly where Mr. Kitty is. Maybe you might be able to find out at the Monster Museum in Juno? I think he's a member of the Monster Research Organization.	Я не знаю точно, где господин Kitty. Может, узнаешь в Музее монстров в Juno? Кажется, он член Организации исследования монстров.
+If you're experienced in exploration, you'd know the Monster Research Organization. Recently, many scholars have been wounded as a result of researching monsters.	Если ты опытный исследователь, то знаешь Организацию исследования монстров. В последнее время многие учёные пострадали при исследованиях монстров.
+Because of the dangers of monster research, adventurers are needed to gather the information for the researchers.	Из-за опасности исследований монстров нужны искатели приключений, которые собирают сведения для исследователей.
+For wanderers like myself, it's a great way to earn money. We give them the information they need, and they give us financial support to live the way we please.	Для странников вроде меня это отличный заработок. Мы даём им нужные сведения, а они дают нам деньги, чтобы жить, как хотим.
+Anyway, you should visit the Monster Museum in Juno to find out about Mr. Kitty. It's pretty far from here, but when you get to Juno, the Museum is West of the central plaza.	Как бы там ни было, тебе стоит зайти в Музей монстров в Juno и узнать о господине Kitty. Это довольно далеко отсюда, но в Juno музей к западу от центральной площади.
+Once again,	Ещё раз
+thank you so much	огромное спасибо
+for your help.	за помощь.
+Where can	Где же мне найти
+I find the 8th love...?	8-ю любовь...?
+Have you met Gunther?	Ты встретил Gunther?
+Ah, perhaps not yet.	А, наверное, ещё нет.
+*Sigh* I've lost the heart to sing ever since I've forgotten that line to the song. I just... can't. My spirit is unmoved. There's no inspiration.	*Вздыхает* С тех пор как я забыл ту строчку песни, мне не до пения. Я просто... не могу. Дух не тронут. Нет вдохновения.
+Please ask ^483D8BGunther^000000 about the ^483D8B8th love^000000 in ^483D8BAt One, I Fall in Love^000000. Thank you in advance.	Пожалуйста, спроси ^483D8BGunther^000000 про ^483D8B8-ю любовь^000000 из песни ^483D8BAt One, I Fall in Love^000000. Заранее спасибо.
+Have you	Ты видел
+seen Gunther?	Gunther?
+^3355FFYou turn around	^3355FFТы поворачиваешься
+to show him your back.^000000	и показываешь ему спину.^000000
+Isn't that?!	Разве это не...?!
+Is that the line of the song written on your back? Wait, don't move! The 8th love is...	Это у тебя на спине написана строчка песни? Подожди, не двигайся! 8-я любовь — это...
+Now I see!	Теперь понятно!
+At One, I fall in love.	Раз — и я влюблён.
+At Two, you give me your smile.	Два — ты даришь улыбку.
+At Three, I adore your touch.	Три — я обожаю твоё касание.
+At Four, a tender kiss.	Четыре — нежный поцелуй.
+At Five, we change our minds.	Пять — мы передумываем.
+A petal scatters through the air.	Лепесток кружится в воздухе.
+At Six, I fall in love~	Шесть — я влюбляюсь~
+At Seven, you fall in love~	Семь — ты влюбляешься~
+At Eight we turn away...	Восемь — мы отворачиваемся...
+At Nine, love is reborn.	Девять — любовь возрождается.
+At Ten, my Love is gone.	Десять — моя Любовь ушла.
+At Eleven I find out why.	Одиннадцать — я узнаю почему.
+At Twelve I see his new girlfriend?	Двенадцать — я вижу его новую девушку?
+At Twelve I see her new boyfriend?	Двенадцать — я вижу её нового парня?
+This cannot be.	Не может быть.
+This song is supposed to be about love, not a romantic travesty!	Эта песня должна быть о любви, а не романтический фарс!
+The lyrics. They must have been changed. Did Gunther say anything about this?! Hmmm, but who would change the lyrics...?	Слова. Их, наверное, изменили. Gunther что-то говорил об этом?! Хм-м, но кто мог изменить слова...?
+I not know what this	не знал бы, о чём эта
+song is about?	песня?
+Welcome back,	С возвращением,
+What would you like	Что мне для тебя
+me to do for you?	сделать?
+Would you like to hear	Хочешь услышать
+a tale or listen to a song?	историю или послушать песню?
+I'm worthless as a Bard~! Please... Just... Please just leave me alone.	Я никудышный бард~! Пожалуйста... Просто... Пожалуйста, просто оставь меня в покое.
+No problem.	Без проблем.
+I mean, we're supposed to know each other better than that. But, but maybe I was wrong!	То есть мы же должны знать друг друга лучше, чем так. Но, но, может, я ошибался!
+Hmmmmmmm...	Хм-м-м-м-м...
+Let me ask you a favor. If perchance you happen to meet ^3355FFGunther Doubleharmony^000000, please inform him of my dilemna.	Позволь попросить тебя об услуге. Если вдруг встретишь ^3355FFGunther Doubleharmony^000000, пожалуйста, расскажи ему о моей беде.
+Who could have changed the lyrics to the song? I can't understand why such a thing would happen. I really wish I could ask the person who changed the words...	Кто мог изменить слова песни? Не понимаю, почему такое могло случиться. Вот бы спросить того, кто изменил слова...
+*Sigh* I'm so frustrated I can't even sing. I just... can't. My spirit is unmoved. There's no inspiration.	*Вздыхает* Мне так досадно, что даже петь не могу. Я просто... не могу. Дух не тронут. Нет вдохновения.
+Could it be that	Может, тот,
+the person who	кто изменил
+changed the song is...	песню, — это... (введи имя по-английски)
+Are you serious? Oh, thank you so much! You must be an angel! An angel that truly understands the heart of a poet!	Ты серьёзно? О, огромное спасибо! Ты, наверное, ангел! Ангел, который правда понимает сердце поэта!
+I'll pay you back somehow! Thank you for your trouble in advance~	Я как-нибудь тебя отблагодарю! Заранее спасибо за хлопоты~
+Surely you jest! If I did, why would I not know what this song is about?	Ты, наверное, шутишь! Если бы это был я, разве я не знал бы, о чём эта песня?
+I don't think I know that person. Maybe you misunderstood something? *Sigh...*	Кажется, я не знаю этого человека. Может, ты что-то не так понял? *Вздыхает...*
+^483D8BWho made this poor Bard cry?	^483D8BКто довёл бедного барда до слёз?
+Who broke his tender heart of glass?	Кто разбил его нежное стеклянное сердце?
+Shattering his dreams...	Разрушив его мечты...
+No dreams, no heart, no love, no hope, no...^000000	Ни мечты, ни сердца, ни любви, ни надежды, ни...^000000
+*Gasp!* Really! Are you sure? Thank you! Thank you so much! You really do care about the sadness of a Bard!	*Ах!* Правда! Ты уверен? Спасибо! Огромное спасибо! Тебе правда не безразлична грусть барда!
+Ooooooooooh wah!^000000	О-о-о-о-о-о-ох уа!^000000
+*Sigh...* Where can I find the 8th love...? Have you met Gunther?	*Вздыхает...* Где же мне найти 8-ю любовь...? Ты встретил Gunther?
+*Sigh* I've lost the heart to sing ever since I forgotten that line to the song. I just... can't. My spirit is unmoved. There's no inspiration.	*Вздыхает* С тех пор как я забыл ту строчку песни, мне не до пения. Я просто... не могу. Дух не тронут. Нет вдохновения.
+Would you play a song?	Сыграешь песню?
+Eh, maybe later.	Э, может, позже.
+You like stories, huh? What kind of story would you like me to tell? I'll you whatever I know... Just for you, of course. *Grins*	Любишь истории, да? Какую историю тебе рассказать? Расскажу всё, что знаю... Конечно, только для тебя. *Ухмыляется*
+News and rumors~	Новости и слухи~
+Hmmm. Then shall we talk about this town, Geffen? Have you ever been to the Pub or the Inn here?	Хм-м. Тогда поговорим об этом городе, Geffen? Ты бывал здесь в пабе или на постоялом дворе?
+I'd be lying if I didn't say that the sisters that work the Pub and Inn are... ^FF6699sensuously captivating^000000.	Я бы соврал, если бы не сказал, что сёстры, работающие в пабе и на постоялом дворе, просто... ^FF6699чувственно очаровательны^000000.
+The elder one is gorgeous, graceful and carries with her an air of refinement. And the younger one is so cheerful, energetic and so... ^FF6699nubile^000000.	Старшая — роскошная, грациозная и с утончёнными манерами. А младшая такая весёлая, энергичная и такая... ^FF6699юная^000000.
+But I digress.	Но я отвлёкся.
+Sometimes though,	Иногда,
+just sometimes mind you,	лишь иногда, заметь,
+they're not as sexy as usual.	они не так соблазнительны, как обычно.
+It seems the spirit of their late father, God bless his soul for siring such hot women, possesses them from time to time.	Похоже, дух их покойного отца, да благословит его Бог за таких горячих дочек, время от времени вселяется в них.
+I guess when someone acts even	Думаю, когда кто-нибудь хоть немного
+a little flirtacious towards those girls, their father's spirit takes over. I should know.	флиртует с этими девушками, верх берёт дух отца. Мне это известно.
+I guess a father's love endures forever, even into the afterlife. Of course, I wouldn't know.	Наверное, отцовская любовь вечна, даже по ту сторону жизни. Хотя откуда мне знать.
+Look out for this really shady Merchant that hangs out behind	Остерегайся очень подозрительного торговца, что ошивается за
+the Pub in Geffen.	пабом в Geffen.
+Judging from his clothes, he must be from Morroc, which is a lot warmer. That's why he's got a Hood, even though it has no drawstrings, for the cooler weather over here.	Судя по одежде, он из Morroc, где гораздо теплее. Поэтому у него Hood, хоть и без завязок, для здешней прохладной погоды.
+I must warn you, don't let him talk you into buying that Hood of his since he's selling it for an outrageous price. He's definitely not trustworthy.	Должен предупредить: не дай ему уговорить тебя купить этот Hood, потому что он продаёт его по бешеной цене. Ему точно нельзя верить.
+Lastly, I want to mention the lost city of Geffenia, hidden under the Geffen Tower. I hear some kind of condition is required to enter Geffenia, but I'm not sure.	И напоследок хочу упомянуть затерянный город Geffenia, спрятанный под башней Geffen. Слышал, что для входа в Geffenia нужно какое-то условие, но я не уверен.
+Geffenia is related to the two attractive ladies I mentioned earlier. It seems their father, William, entered Geffen Tower with a party to exterminate monsters, but he never returned.	Geffenia связана с теми двумя привлекательными дамами, о которых я говорил. Похоже, их отец Уильям вошёл в башню Geffen с отрядом истреблять монстров, но так и не вернулся.
+It's tragic that he left his family behind in that way. But perhaps, it is more tragic that his spirit scares away anyone interested in those girls.	Трагично, что он вот так оставил семью. Но, может, ещё трагичнее то, что его дух отпугивает всех, кто интересуется этими девушками.
+Okay, let me tell you a story about Morroc, city of the desert. Adventurers worth their salt are expected to have explored the city and its surrounding desert.	Хорошо, расскажу историю про Morroc, город пустыни. От каждого стоящего искателя приключений ждут, что он исследовал город и окружающую пустыню.
+The Sphinx and the Pyramids are especially popular areas of exploration for adventurers. Have you been there before? I haven't yet, but perhaps someday I'll go.	Sphinx и Пирамиды — особенно популярные места для исследователей. Ты там бывал? Я ещё нет, но, может, когда-нибудь пойду.
+While I was in Morroc, I found a Merchant that sells Sword Maces to Priests and Priestess. Aside from those, Priests are prohibited from using any kind of weapon with blades.	В Morroc я нашёл торговца, который продаёт Sword Mace священникам и священницам. Кроме неё, священникам запрещено пользоваться любым оружием с лезвием.
+I also saw an energetic little boy who kept begging his father to tame a Munak for him. I heard the father speak a bit, and it seems that one of his friends from Morroc is lost in Alberta.	А ещё я видел энергичного мальчика, который всё просил отца приручить ему Munak. Я немного послушал отца, и, похоже, один его друг из Morroc потерялся в Alberta.
+In any case, I helped the father with an errand, and he gave me a mysterious box in return. When I opened that box, I found a strange feather. I'm unaware of how it works, though...	Как бы там ни было, я помог отцу с поручением, и он дал мне взамен таинственную коробку. Открыв её, я нашёл странное перо. Правда, не знаю, как оно действует...
+I wonder if that man's friend, Pandger Mayer, ever found	Интересно, нашёл ли друг того человека, Pandger Mayer,
+his way back home...	дорогу домой...
+Why don't we talk about Alberta? There is a sunken ship developed by an event agency as a place where adventurers may go on expeditions. It seems they're making a lot of money.	А как насчёт Alberta? Там есть затонувший корабль, который агентство событий обустроило как место для экспедиций искателей приключений. Похоже, они зарабатывают кучу денег.
+When the sunken ship first drifted near Alberta, it was immediately found by one of the Alberta Security Knights.	Когда затонувший корабль впервые прибило к Alberta, его сразу нашёл один из рыцарей охраны Alberta.
+That Security Knight ventured inside and found an infant deep inside one of the rooms. Next to the baby was a music box.	Тот рыцарь зашёл внутрь и в глубине одной из кают нашёл младенца. Рядом с ребёнком лежала музыкальная шкатулка.
+This baby was the one and only survivor from the sunken ship. He was brought up in Alberta, although he was treated with contempt when he was a child. He's fine now, but I digress.	Этот младенец был единственным выжившим на затонувшем корабле. Его вырастили в Alberta, хотя в детстве к нему относились с презрением. Сейчас у него всё хорошо, но я отвлёкся.
+As for the sunken ship, I'm unsure of whether or not it was a pirate ship. It is said that skeleton monsters wearing pirate costumes roam its remains.	Что до затонувшего корабля — не знаю, был ли он пиратским. Говорят, по его остаткам бродят монстры-скелеты в пиратских костюмах.
+One of Alberta's other mysteries is the elusive Turtle Island. It seems that one seafarer has found a dependable route to that place and is giving passage to adventurers.	Ещё одна тайна Alberta — неуловимый Черепаший остров. Похоже, один мореплаватель нашёл надёжный путь туда и перевозит искателей приключений.
+Still, it seems Turtle Island is not quite safe. Two squads of Alberta Security Knights have already traveled there, but have not yet returned. Verily, this is cause for concern.	Впрочем, на Черепашьем острове, похоже, не слишком безопасно. Два отряда рыцарей охраны Alberta уже отправились туда, но до сих пор не вернулись. Воистину, это тревожно.
+Still, that didn't stop me from visiting that place. By sheer accident, I found the journal of an adventurer who had already been there. It seems he's a famous scholar now.	Однако это не помешало мне там побывать. Совершенно случайно я нашёл дневник искателя приключений, который уже бывал там. Похоже, теперь он известный учёный.
+In that journal are details about an ultimate swordsman, and the exploration of Turtle Island. I'm sure that anyone seeking treasure in that place will find exciting adventure.	В том дневнике — подробности о непревзойдённом мечнике и исследовании Черепашьего острова. Уверен, каждый, кто ищет там сокровища, найдёт захватывающие приключения.
+Oh, how disappointing. But promise me that you will drop by later, so that we can share stories and merriment.	О, как жаль. Но пообещай, что зайдёшь позже, чтобы мы поделились историями и весельем.
+You recognize my talent, so you deserve to listen to my songs! Now, what would you like to hear? I can play anything you want, you know.	Ты признаёшь мой талант, так что заслуживаешь послушать мои песни! Ну, что хочешь услышать? Я могу сыграть что угодно, знаешь.
+At last, I've met someone who recognizes my talent! You deserve to listen to my songs! Now, what would you like to hear? I can play anything you want, you know.	Наконец я встретил того, кто признаёт мой талант! Ты заслуживаешь послушать мои песни! Ну, что хочешь услышать? Я могу сыграть что угодно, знаешь.
+Hmm, any song will do.	Хм, любая песня подойдёт.
+Play an upbeat song~!	Сыграй что-нибудь весёлое~!
+Never mind...	Не нужно...
+Here we go~	Начинаем~
+Ahahaha~	А-ха-ха~
+My apologies,	Прошу прощения,
+But I cannot offer my services for free. Even a Bard needs zeny to live, wouldn't you agree?	Но я не могу предлагать свои услуги бесплатно. Даже барду нужны zeny, чтобы жить, согласен?
+An upbeat song...?	Весёлую песню...?
+Hmmm... Let's see.	Хм-м... Посмотрим.
+An upbeat song,	Весёлую песню,
+An upbeat song...	Весёлую песню...
+Okay, here we go~	Хорошо, начинаем~
+^483D8BValhalla dazzles in gold	^483D8BValhalla сияет золотом
+The fifth as we know	Пятой, как известно,
+Is old Glast Heim!	Стал старый Glast Heim!
+Glorious warriors answer	Славные воины отвечают
+The summons of Odin.^000000	На зов Одина.^000000
+^483D8BPalace of the dead	^483D8BДворец мёртвых
+With a silver roof~	С серебряной крышей~
+The third as we know...	Третья, как известно...
+Valaskjalf!	Валаскьяльв!
+^483D8BFive hundred forty doors	^483D8BПятьсот сорок дверей
+In the grand halls of Valhalla	В величественных залах Valhalla
+Fling open to the heart of a hero.	Распахиваются сердцу героя.
+Eight hundred warriors gather	Восемьсот воинов собираются
+Under the will of God, and	По воле Бога и
+Charge as one out through	Вместе бросаются сквозь
+Those doors.^000000	Те двери.^000000
+^483D8BGodly warriors	^483D8BБожественные воины
+Step into Yggdrassil	Ступают в Yggdrasil
+Towards their fate.	Навстречу судьбе.
+With pride and honor,	С гордостью и честью
+They accept Valyrie's	Они принимают приветствие
+Welcome.^000000	Валькирии.^000000
+^483D8BWarriors fallen in battle	^483D8BВоины, павшие в бою,
+In glorious clashes of red	В славных багровых сечах,
+Death may have come,	Пусть пришла смерть,
+But your fame lives on	Но слава ваша живёт,
+and your spirit will be	А дух ваш будет
+led to Valhalla.^000000	Отведён в Valhalla.^000000
+You know this song is about a legend regarding Valhalla don't you? Supposedly, more than one place was used as the sacred Hall of Honor.	Ты ведь знаешь, что эта песня — о легенде про Valhalla? Говорят, священным Залом чести служило не одно место.
+But only the gods will know if this was true or not. Was a place like Glast Heim really the fifth Valhalla? We humans	Но лишь боги знают, правда ли это. Действительно ли такое место, как Glast Heim, было пятой Valhalla? Мы, люди,
+may never know	можем никогда не узнать
+with certainty.	наверняка.
+^483D8BThe sounds of galloping	^483D8BЗвуки галопа
+Echo in the distance.	Эхом звучат вдали.
+A cloud of hazy dust	Облако мутной пыли
+Fills the setting sun.	Застилает закатное солнце.
+Thousands of eyes open	Тысячи глаз открываются,
+Torches on the castle	Факелы на замке
+Flare like thousands of Ifrits.	Вспыхивают, как тысячи Ifrit.
+^483D8BHear the throbbing of my heart,	^483D8BСлышишь, как колотится моё сердце,
+The blood flowing in my veins.	Как кровь течёт в моих жилах.
+Feeling the heaviness of my armor.	Чувствую тяжесть доспехов.
+The enemy has appeared before us.^000000	Враг появился перед нами.^000000
+^483D8BBeat the drums hard, harder!	^483D8BБейте в барабаны сильнее, ещё сильнее!
+Courage, soldiers, march forward!	Смелее, солдаты, вперёд!
+Shout loud, soldiers, louder!	Кричите громче, солдаты, ещё громче!
+Today will never come back!^000000	Этот день больше не вернётся!^000000
+^483D8BStun the sky	^483D8BОглушите небо,
+Provoke the earth.	Растревожьте землю.
+I feel my heartbeat again.	Я снова слышу, как бьётся сердце.
+Blow the bugle to	Трубите в рог, чтобы
+Sway the fortress.	Пошатнуть крепость.
+Ah, this is called 'Drumming in the Battlefield,' which was written by Mr. Iolo. Yes, I rather like this song.	А, это называется «Барабаны на поле боя», её написал господин Iolo. Да, эта песня мне довольно нравится.
+Heroic warrior,	Героический воин,
+My fair lady,	Моя прекрасная дама,
+Please listen to my song. If you have a flower in hand and are in love, let's count the flower petals as we go along.	Пожалуйста, послушайте мою песню. Если у вас в руке цветок и вы влюблены, давайте считать лепестки вместе.
+^483D8BAt One, I fall in love.	^483D8BРаз — и я влюблён.
+A petal scatters through the air.^000000	Лепесток кружится в воздухе.^000000
+^483D8BAt Six, I fall in love~	^483D8BШесть — я влюбляюсь~
+At Eight~^000000	Восемь~^000000
+At eight~	Восемь~
+At... Eight...	Во... семь...
+What was next...?	А что дальше...?
+Oh my...!	Ох батюшки...!
+What was the next part?!	Какая же там следующая часть?!
+What was the 8th love?!	Что же там в 8-й любви?!
+How shameful for a Bard	Какой позор для барда —
+to forget the words	забыть слова
+to a song!	песни!
+I can't bear the humiliation!	Я не вынесу этого унижения!
+Or the suspense of what	Ни неизвестности, что же
+happens next...!	будет дальше...!
+You're an adventurer, aren't you? So you must travel quite a bit? It's embarassing for me to ask,	Ты ведь искатель приключений, да? Значит, много странствуешь? Мне неловко спрашивать,
+but I have a favor to ask...!	но у меня к тебе просьба...!
+I ain't gonna help you.	Не буду я тебе помогать.
+Thank you, so much!	Огромное спасибо!
+Let's see, who would know?	Посмотрим, кто бы мог знать?
+I've got it! Gunther!	Знаю! Gunther!
+I can't remember the 8th part of this song if my life depended on it. And it does~! *Wahhhh~*	Я хоть убей не вспомню 8-ю часть этой песни. А от неё и правда зависит моя жизнь~! *Уа-а-а-а~*
+^483D8BA good Bard sings	^483D8BХороший бард поёт,
+To please his listener.	Чтобы порадовать слушателя.
+So do not expect a sad song	Так что не жди грустной песни,
+That deepens your anguish.^000000	Что углубит твою тоску.^000000
+^483D8BA good Dancer dances	^483D8BХорошая танцовщица танцует,
+To please her audience.	Чтобы порадовать зрителей.
+Shall we dance together?	Потанцуем вместе?
+Just hold my hands.	Просто возьми меня за руки.
+La la la~ La la la~^000000	Ла-ла-ла~ Ла-ла-ла~^000000
+By the way...	Кстати...
+Why do you guys play	Почему вы иногда играете
+discords sometimes?	диссонансы?
+It sounds weird	Звучит странно,
+when you do that.	когда вы так делаете.
+But of course.	Конечно.
+Merriment is best	Весельем лучше всего
+enjoyed when you	наслаждаться, когда
+are in the mood for it.	для него есть настроение.
+Please come again.	Пожалуйста, приходи ещё.
+Hmm~?	Хм~?
+Well, alright. Though, listening to a good story or cheerful song can really do you some good. Alright then, see you later.	Ну, ладно. Хотя хорошая история или весёлая песня правда могут пойти на пользу. Ну, тогда до встречи.
+[Kino Kitty]	[Kino Kitty]
+Everything will be	В конце концов всё
+fine in the end, right?	будет хорошо, правда?
+I'll be okay, Jorti will be okay, and she'll be... Oh.	Я буду в порядке, Йорти будет в порядке, и она будет... О.
+I'm sorry, I was just	Извини, я просто
+muttering to myself.	бормотал сам с собой.
+Is there anything	Тебе что-то
+you want from me?	от меня нужно?
+Tell me a story...	Расскажи историю...
+Your voice is...	Твой голос...
+No thanks, I appreciate it though.	Нет, спасибо, но я ценю.
+Many legends have been passed down as songs. Stories of Gods and tales of brave warriors have all been written as songs.	Многие легенды передавали как песни. Истории о богах и сказания о храбрых воинах — всё это сложено в песни.
+Many people love to listen to those songs because they dream of the romantic past. To sing these kinds of songs is the reason people like me exist.	Многие любят слушать эти песни, потому что мечтают о романтическом прошлом. Петь такие песни — вот зачем существуют такие, как я.
+^3355FFKino Kitty adjusted the strings on his guitar, and began to sing in a low voice.^000000	^3355FFKino Kitty подстроил струны гитары и начал петь низким голосом.^000000
+^D43D1ARheingold...	^D43D1AЗолото Рейна...
+^D43D1AProtected by a spell	^D43D1AЗащищённую заклятьем,
+^D43D1AGiants built beautiful Valhalla	^D43D1AВеликаны построили прекрасную Valhalla
+^D43D1AThe gods would	^D43D1AБоги бы
+^D43D1ABut Alberich cursed his ring	^D43D1AНо Альберих проклял своё кольцо
+^D43D1AThe ring was given to the giants	^D43D1AКольцо отдали великанам
+^333333*Cough Cough*^000000	^333333*Кхе-кхе*^000000
+This old song	Эта старая песня
+is about the ring	о кольце
+of the Nibelungs.	Нибелунгов.
+Hah... I can't sing more than one song nowadays. But did you like it? ^333333*Cough Cough*^000000	Эх... Сейчас я не могу спеть больше одной песни. Но тебе понравилось? ^333333*Кхе-кхе*^000000
+I do feel like singing a song. You know, every song has its own story. ^333333*Cough Cough*^000000	Мне и правда хочется спеть. Знаешь, у каждой песни своя история. ^333333*Кхе-кхе*^000000
+^3355FFKino Kitty coughed a few times, wiping his mouth with his sleeve. As he adjusts the guitar strings, you notice small stains of blood on his sleeve. Then, he began to sing.^000000	^3355FFKino Kitty несколько раз кашлянул и вытер рот рукавом. Когда он подстраивает струны, ты замечаешь на рукаве маленькие пятна крови. Потом он начал петь.^000000
+^D43D1ABrave hero Siegfried 	^D43D1AХрабрый герой Зигфрид 
+Vanquished a mighty dragon\t	Одолел могучего дракона,
+Its blood coated his skin	Его кровь покрыла кожу героя,
+Making it impenetrable	Сделав её непробиваемой,
+Save for one tender spot	Кроме одного уязвимого места,
+Blocked by a single leaf	Закрытого одним листком
+From a linden tree.^000000	Липы.^000000
+^D43D1ASiegfried was powerful	^D43D1AЗигфрид был могуч,
+Clearly invincible, save for	Наверно, непобедим — для всех,
+those who knew of his secret.	кто не знал его тайны.
+In the end he was killed, by	В конце концов его убили
+A spear flung into his back	Копьём, брошенным в спину,
+set into motion by the wrath	Из-за гнева
+And jealousy of a woman.^000000	И ревности женщины.^000000
+[Jorti]	[Йорти]
+Bravo, Bravo~!	Браво, браво~!
+Uncle Kino is the best Bard in the world~! Jorti likes Uncle Kino's singing!	Дядя Kino — лучший бард в мире~! Йорти нравится, как поёт дядя Kino!
+Thank you, Jorti.	Спасибо, Йорти.
+Anytime for my	Всегда рад для моей
+little princess.	маленькой принцессы.
+This song is about Sigfried, who was invincible, except for a single spot on his back. Just singing this reminds me of the influence women have over the world.	Эта песня о Зигфриде, который был непобедим, кроме одного места на спине. Стоит её спеть, вспоминаю, какое влияние женщины имеют на мир.
+listen to a story?	послушать историю?
+Mmm, let me think...	Мм, дай подумать...
+When you go venture Southwest from Morroc, you will arrive at Fortress Sandarman. Did you know that the fortress is built on a sand hill, which serves as a natural defense?	Если отправишься на юго-запад от Morroc, дойдёшь до крепости Sandarman. Знаешь, что крепость построена на песчаном холме, который служит естественной защитой?
+When you go South of Sandarman, you will see Paros Lighthouse. East from the Lighthouse, you will see Kokomo Beach. North of the beach is Papuchica Forest.	К югу от Sandarman увидишь маяк Paros. К востоку от маяка — пляж Kokomo. К северу от пляжа — лес Papuchica.
+I'm not boring you, am I? I just wanted to tell you about the village of Umbala, which is above that last place I was telling you about. Have you ever been there?	Я ведь тебя не утомляю? Я просто хотел рассказать о деревне Umbala, что выше того последнего места, о котором я говорил. Ты там бывал?
+Umbala itself is a pretty interesting place. But I'm really interested in this giant tree in Umbala. I've heard that it leads to Niffheim...	Umbala сама по себе довольно интересное место. Но меня очень интересует огромное дерево в Umbala. Говорят, оно ведёт в Niflheim...
+Could that tree be Yggdrasil? Is it possible that I could meet her in the Niffheim, realm of the dead?	Не Yggdrasil ли это дерево? Могу ли я встретить её в Niflheim, царстве мёртвых?
+Oh... Well, I have a chronic disease so I can't speak out loud. I, um, even cough up a little blood. But aside from that, I'm perfectly healthy.	О... Ну, у меня хроническая болезнь, так что я не могу говорить громко. Я, эм, даже немного кашляю кровью. Но кроме этого я совершенно здоров.
+^3355FFA look of bitterness momentarily flashed across Kino Kitty's face. He then adjusted his guitar strings and began to play, humming a low tune.^000000	^3355FFНа миг лицо Kino Kitty исказила горечь. Потом он подстроил струны гитары и начал играть, напевая тихую мелодию.^000000
+I wish everyone in the world were as kind and honest as you. If that were the case, there'd be no selfish fights. Hahahahaha~	Вот если бы все в мире были такими добрыми и честными, как ты. Тогда не было бы эгоистичных ссор. Ха-ха-ха-ха-ха~
+Tell me a story, or sing something~	Расскажи историю или спой что-нибудь~
+No thanks. I appreciate it, though.	Нет, спасибо. Но я ценю.
+Vanquished a mighty dragon	Одолел могучего дракона,
+^D43D1AI still remember feeling	^D43D1AЯ всё ещё помню
+Your shoulder's warmth	Тепло твоего плеча,
+As I leaned on it.	Когда я на него опирался.
+You held my hands	Ты держал меня за руки
+until the final moment.^000000	до последнего мгновения.^000000
+^D43D1ACrying on the inside,	^D43D1AПлача в душе,
+I saw you off with a smile.	Я провожал тебя с улыбкой.
+Things would never be the same,	Всё уже не будет как прежде,
+But I'd remember every single	Но я буду помнить каждое
+Moment we shared.^000000	Мгновение, что мы разделили.^000000
+^D43D1AI still remember the clear chimes	^D43D1AЯ всё ещё помню чистый перезвон
+Of the Prontera Church Bells	Колоколов церкви Prontera,
+The ice cream we shared in Morroc,	Мороженое, что мы делили в Morroc,
+Being chased by bats	Как за нами гнались летучие мыши
+In Payon dungeon.^000000	В подземелье Payon.^000000
+^D43D1AGazing together at	^D43D1AКак мы вместе смотрели
+Comodo's fireworks	На фейерверки Comodo,
+Snuggles under the	Как прижимались друг к другу
+Gently falling Lutie	Под тихим снегопадом
+Snowflakes...^000000	В Lutie...^000000
+^D43D1AYour beautiful soul	^D43D1AТвоя прекрасная душа
+Will be with Odin.	Будет с Одином.
+When the day	Когда настанет день
+Of the dusk comes,	Сумерек,
+A brand new place	Совсем новое место
+Will be before your eyes.^000000	Предстанет перед твоими глазами.^000000
+^D43D1AI will remember you forever.	^D43D1AЯ буду помнить тебя вечно.
+Forget me not, call my name.	Не забудь меня, позови моё имя.
+I'll hear you, and look to the skies.^000000	Я услышу и посмотрю в небо.^000000
+Ah, Uncle Kino, isn't this the song my mom always sang? Sing more songs, please! Please~!	Ой, дядя Kino, разве это не та песня, которую всегда пела моя мама? Спой ещё, пожалуйста! Пожалуйста~!
+You're right...	Ты права...
+She always used to sing this song... ^333333*Cough*^000000 There are always people waiting for their beloved to return...	Она всегда пела эту песню... ^333333*Кхе*^000000 Всегда есть те, кто ждёт возвращения любимых...
+If you have someone who you've left behind, someone that is waiting for you, make sure you come back to that person. You'll regret it if you don't.	Если у тебя есть кто-то, кого ты оставил, кто-то, кто тебя ждёт, обязательно возвращайся к этому человеку. Иначе пожалеешь.
+Errende must be waiting for you. Although others would be in anguish if they were made to wait, and people like Errende and me wouldn't mind, it's still more polite to hurry when you can.	Тебя, наверное, ждёт Errende. Хотя других ожидание мучило бы, а таким, как Errende и я, всё равно, всё же вежливее поторопиться, когда можешь.
+I guess you've met Mr. Sketzi.	Похоже, ты встретил господина Sketzi.
+By the way, why do you have that look on your face? Didn't find what you were looking for? Haha, would you show me your left hand?	Кстати, почему у тебя такое выражение лица? Не нашёл, что искал? Ха-ха, покажешь мне левую руку?
+Um... No!	Эм... Нет!
+Well, while you were gone,	Ну, пока тебя не было,
+I remembered the original lyrics to the song. I guess they really are important.	я вспомнил оригинальные слова песни. Наверное, они правда важны.
+Here, let me give you a letter with the lyrics to Errende. I should also give you my seal so that Errende will know it's me. You don't mind, do you?	Вот, давай я передам тебе письмо со словами для Errende. А ещё нужно дать тебе мою печать, чтобы Errende знал, что это от меня. Ты ведь не против?
+Yes, I mind!	Да, я против!
+No, I don't mind.	Нет, я не против.
+Ah, right.	А, точно.
+You already have a seal marked by Errende. Oh well, if you don't want it, what can I do?	У тебя уже есть печать от Errende. Ну, если не хочешь, что я могу поделать?
+Now, let's see...	Ну, посмотрим...
+How is it supposed to go?	Как же там было?
+...Lu lu lu...	...Лу-лу-лу...
+...La la la...	...Ла-ла-ла...
+^D43D1AAt One, I fall in love.	^D43D1AРаз — и я влюблён.
+^D43D1AAt Six, I fall in love~	^D43D1AШесть — я влюбляюсь~
+At Eight, we're both in love.	Восемь — мы оба влюблены.
+At Nine, you know my heart.	Девять — ты знаешь моё сердце.
+At Ten, I know you've	Десять — я знаю, что ты
+been waiting for me.^000000	ждала меня.^000000
+^D43D1AAt Eleven, a precious	^D43D1AОдиннадцать — драгоценный
+Whisper: 'Will you marry me?'	Шёпот: «Ты выйдешь за меня?»
+At Twelve, our two hearts	Двенадцать — наши два сердца
+Are one. 12 petals, our	Одно. 12 лепестков, наша
+Love finally blossoms.^000000	Любовь наконец расцветает.^000000
+^3355FFAfter the song, Kino smiles at you. You feel a sharp pain on your wrist. On the spot where the silver crescent was, you see a tiny black cross.^000000	^3355FFПосле песни Kino улыбается тебе. Ты чувствуешь острую боль в запястье. Там, где был серебряный полумесяц, теперь крошечный чёрный крест.^000000
+So, how do you like it? Well, I'm certain that Errende will love it for sure. Hahahahaha~ ^333333*Cough Cough*^000000	Ну, как тебе? Уверен, Errende точно понравится. Ха-ха-ха-ха-ха~ ^333333*Кхе-кхе*^000000
+I want to apologize.	Хочу извиниться.
+I didn't mean to make you wait, but I just remembered the old lyrics to the song. Now, hurry to Errende, I'm sure he's waiting.	Я не хотел заставлять тебя ждать, но только что вспомнил старые слова песни. А теперь поспеши к Errende, уверен, он ждёт.
+^3355FFKino Kitty hands you a letter that is labeled 'Dear Errende'	^3355FFKino Kitty даёт тебе письмо, на котором написано «Дорогому Errende»
+on the front.^000000	на лицевой стороне.^000000
+There's no reason to be scared.	Нечего бояться.
+I mean, I won't bite or anything.	Я же не кусаюсь или что-то такое.
+Didn't you leave already?	Разве ты уже не ушёл?
+I'm sure you can find the lyrics in a bookstore in Juno.	Уверен, слова можно найти в книжном магазине в Juno.
+Well, I'm sure Errende knows more about bookstores, so he can probably tell you where to look in Juno. Why don't you ask Errende?	Ну, Errende, наверное, больше знает о книжных магазинах, так что, наверное, подскажет, где искать в Juno. Почему бы не спросить Errende?
+If you don't mind, please come again and listen to this poor Bard's songs. I'll prepare a song just for you.	Если не против, заходи ещё послушать песни этого бедного барда. Я подготовлю песню специально для тебя.
+Don't worry about my health. I'm a Bard at heart, and I can't help but sing for my audience.	Не беспокойся о моём здоровье. Я бард в душе и не могу не петь для слушателей.
+Also, I'd like to thank you for helping Errende. He may be a little whiny, but he's a good person.	А ещё хочу поблагодарить, что помог Errende. Он, может, немного нытик, но хороший человек.
+A silver seal...?	Серебряная печать...?
+Well, welcome to the wanderer's club. I must say, the silver crescent suits you.	Что ж, добро пожаловать в клуб странников. Должен сказать, серебряный полумесяц тебе идёт.
+If you have that seal, Mr. Sketzi will permit you to read his books full of Norse songs.	Если у тебя есть эта печать, господин Sketzi позволит читать его книги, полные скандинавских песен.
+What business	Какое у тебя
+do you have with me,	ко мне дело,
+my friend?	друг?
+^3355FFYou gave candy to the crying little girl, and relate the problem with the lyrics to Kino Kitty.^000000	^3355FFТы даёшь конфету плачущей девочке и рассказываешь Kino Kitty о проблеме со словами.^000000
+I'm insulted that Errende does not like the words I wrote for 'At One, I Fall in Love.' But, I suppose he is a romantic at heart.	Меня обижает, что Errende не по душе слова, которые я написал для «At One, I Fall in Love». Но, наверное, он романтик в душе.
+original words	оригинальные слова
+for the song?	песни?
+The original lyrics were horrible. There's not enough room in my mind to remember so romantic nonsense. ^333333*Cries*...^000000	Оригинальные слова были ужасны. В моей голове нет места, чтобы помнить такую романтическую чушь. ^333333*Плачет*...^000000
+Romance is for foolish dreamers!	Романтика — для глупых мечтателей!
+I refuse to sing or even remember such vapid lyrics!	Я отказываюсь петь или даже помнить такие пустые слова!
+U-uncle Kino	Д-дядя Kino,
+You're scaring me.	Ты меня пугаешь.
+Please don't yell!	Пожалуйста, не кричи!
+It makes me want	От этого мне хочется
+to cry...	плакать...
+I'm sorry, princess.	Прости, принцесса.
+It won't happen again.	Это больше не повторится.
+Your Unclde Kino will	Твой дядя Kino
+try to be good	постарается быть хорошим
+from now on.	отныне.
+Alright, listen.	Ладно, слушай.
+You'll need an old book of edda lyrics for the original words to the song. All the new books no longer contain the original version.	Чтобы найти оригинальные слова песни, тебе понадобится старая книга с текстами эдды. Ни в одной новой книге оригинальной версии уже нет.
+How did Errende happen to know the original lyrics? In any case, I'm sorry about all this. I suppose I'm a little jaded.	Откуда Errende вообще знал оригинальные слова? Как бы там ни было, прости за всё это. Наверное, я немного разочаровался в жизни.
+You know, maybe you should go to Juno. There's a small book store on the book street, and you can probably find the song in that store.	Знаешь, может, тебе стоит пойти в Juno. На книжной улице есть небольшой книжный магазин, и там, наверное, найдётся эта песня.
+^333333^333333*Cough Cough*^000000^000000	^333333^333333*Кхе-кхе*^000000^000000
+Wh-why do I have to suffer? Are my final days as a Bard on this earth soon approaching? I feel so pathetic...	П-почему я должен страдать? Неужели мои последние дни барда на этой земле уже близко? Я чувствую себя таким жалким...
+Sing a song.	Спой песню.
+A story? Mmmm...	Историю? Мм-м...
+My throat hurts,	У меня болит горло,
+but if you listen,	но если послушаешь,
+to relate a tale.	пересказать историю.
+Do you know how Baldur, son of Odin, died? There is a story involving his obsessive mother	Знаешь, как погиб Бальдр, сын Одина? Это история о его чрезмерно заботливой матери
+and the wicked god, Loki.	и коварном боге Локи.
+One night, Baldur had a nightmare where he was cast into the pit of Hell. Upon hearing of this, Baldur's mother Frigg was stricken with panic.	Однажды Бальдру приснилось, что его бросили в адскую бездну. Услышав об этом, мать Бальдра Фригг пришла в ужас.
+To prevent tragedy from befalling her son, she made every single object on earth to agree to an oath where they would not harm Baldur.	Чтобы отвести беду от сына, она заставила каждую вещь на земле поклясться, что та не причинит Бальдру вреда.
+^333333*Cough Cough*^000000 And they all got together to ^333333*Wheeeeze*^000000 celebr--^333333^333333*Cough*^000000^000000...	^333333*Кхе-кхе*^000000 И все они собрались, чтобы ^333333*Хри-и-ип*^000000 отпразд--^333333^333333*Кхе*^000000^000000...
+Uncle Kino...?	Дядя Kino...?
+Are you okay?....?	Ты в порядке?....?
+...Hah...	...Ох...
+I'm sorry, but I don't think I can speak for much longer.	Прости, но, кажется, дольше говорить я не смогу.
+Sorry, but I don't feel like singing at the moment. I hope you understand. I want to sing the last song of my life for Jorti...	Прости, но сейчас мне не до пения. Надеюсь, ты поймёшь. Последнюю песню своей жизни я хочу спеть для Йорти...
+You have no	У тебя нет
+^D43D1AEven in the sandy wind,	^D43D1AДаже в песчаном ветре,
+Even in the pouring rain,	Даже под ливнем,
+Even in the falling snow,	Даже в снегопаде,
+I know it's you~^000000	Я знаю, что это ты~^000000
+[Mysterious Bard]	[Таинственный бард]
+^333333*Cough*^000000 but this is	^333333*Кхе*^000000 но это
+a private performance	частное выступление
+for my little	для моей маленькой
+princess.	принцессы.
+Um, was that a love song?	Эм, это была песня о любви?
+I'm sorry for interrupting you.	Прости, что прервал.
+Love song?!	Песня о любви?!
+Love songs are for fools who have never known true love, or never had their hearts broken. Happy songs are fine, but I refuse to sing nonsense!	Песни о любви — для дураков, которые никогда не знали настоящей любви или чьих сердец никогда не разбивали. Весёлые песни — пожалуйста, но петь чушь я отказываюсь!
+Waaaah~!	Уа-а-а-а~!
+Uncle Kino,	Дядя Kino,
+I'm scared!	мне страшно!
+I wanna see	Я хочу к
+my mommy...!	маме...!
+*Cries*	*Плачет*
+There, there,	Ну-ну,
+princess. Don't cry.	принцесса. Не плачь.
+Everything's okay.	Всё хорошо.
+There's no reason to be scared. The scary people with swords only use them on monsters, okay?	Нечего бояться. Страшные люди с мечами бьют ими только монстров, хорошо?
+You don't need to be scared, that person is a servant of God, okay?	Не нужно бояться, этот человек — слуга Божий, хорошо?
+There's no reason to be afraid of this riffraff, your Uncle Kino is here, okay?	Нечего бояться этого сброда, здесь твой дядя Kino, хорошо?
+There's no reason to be afraid. I know that person looks scary, but you're a good girl, so you'll be okay.	Нечего бояться. Знаю, с виду этот человек страшный, но ты хорошая девочка, так что всё будет хорошо.
+There's no reason to be scared, honey. It's just a Blacksmith.	Нечего бояться, солнышко. Это просто кузнец.
+There's no reason to be scared. See...? That person won't hurt you.	Нечего бояться. Видишь...? Этот человек тебя не обидит.
+^333333(Wasn't the little girl	^333333(Разве девочку не напугала
+scared by your outburst...?)^000000	именно твоя вспышка...?)^000000
+You're such a kind, young person. I will remember your name. I would much appreciate it if you would also remember mine.	Ты такой добрый молодой человек. Я запомню твоё имя. Буду очень благодарен, если и ты запомнишь моё.
+I am known as Kino Kitty. I am a wandering poet who wishes to rediscover wishes and dreams.	Меня знают как Kino Kitty. Я странствующий поэт, который хочет заново открыть желания и мечты.
+When next we meet, I will tell you what I have heard and experienced. That is, I am willing to spend my time with you.	Когда встретимся в следующий раз, я расскажу, что слышал и пережил. То есть я охотно проведу с тобой время.
+Oh, you're most admirable. You truly do respect Bards, don't you?	О, это достойно восхищения. Ты правда уважаешь бардов, да?
+Now that I think about it, are you look for anything, or is there a reason you wish to speak to me?	Кстати, ты что-то ищешь или у тебя есть причина поговорить со мной?
+I'm looking for Kino Kitty...	Я ищу Kino Kitty...
+Nothing, really.	Да ничего.
+How do you	Откуда ты
+Ah, I'm flattered	А, мне льстит,
+that my reputation	что моя слава
+precedes me.	опережает меня.
+^3355FFYou give some candy to the crying girl and relate your tale regarding the lyrics for the song 'At One, I Fall in Love.'^000000	^3355FFТы даёшь плачущей девочке конфету и рассказываешь о словах песни «At One, I Fall in Love».^000000
+Romance is for foolish dreamers! I refuse to sing or even remember such vapid lyrics!	Романтика — для глупых мечтателей! Я отказываюсь петь или даже помнить такие пустые слова!
+I'm sorry, princess. It won't happen again. Your Unclde Kino will try to be good from now on.	Прости, принцесса. Это больше не повторится. Твой дядя Kino постарается быть хорошим отныне.
+How did Errende happen to know the original lyrics? In any case, I'm sorry about all this. I supposed I'm a little jaded.	Откуда Errende вообще знал оригинальные слова? Как бы там ни было, прости за всё это. Наверное, я немного разочаровался в жизни.
+That's strange.	Странно.
+You adventurers are always one some kind of adventure, aren't you? I mean, that's the very definition of the word.	Вы, искатели приключений, всегда в каком-нибудь приключении, да? В конце концов, именно это слово и означает.
+You're such a nice young man. I will remember your name. I would much appreciate it if you would also remember mine.	Ты такой славный юноша. Я запомню твоё имя. Буду очень благодарен, если и ты запомнишь моё.
+Ah, it is a privilege to meet a noble woman such as yourself. By your leave, I shall give you my name.	О, для меня честь встретить такую благородную даму. С вашего позволения, назову своё имя.
+My lady, fair as wisteria, whose beauty rivals that of the goddess Freya, let me introduce myself as the poor poet who wanders the earth, Kino Kitty. I hope you remember me.	Моя госпожа, прекрасная, как глициния, чья красота соперничает с красотой богини Фрейи, позвольте представиться бедным поэтом, странствующим по миру, — Kino Kitty. Надеюсь, вы меня запомните.
+Jorti tries not to cry anymore because it hurts Uncle Kino and then he coughs up more blood.	Йорти старается больше не плакать, потому что от этого дяде Kino больно, и он кашляет ещё больше кровью.
+I miss my mommy a lot, but I'm worried, it makes Uncle Kino worry a lot too.	Я очень скучаю по маме, но я волнуюсь, а от этого очень волнуется и дядя Kino.
+I don't see my mommy and daddy aren't here anymore, and I don't want Uncle Jorti to go away either.	Я не вижу маму, а папы больше нет, и я не хочу, чтобы дядя Йорти тоже ушёл.
+Um, I don't remember my daddy, but mommy lives far away, somewhere near the sky. That's what Uncle Kino says.	Эм, я не помню папу, а мама живёт далеко, где-то возле неба. Так говорит дядя Kino.
+U-Uncle Kino says we can't go see her yet because there are no flying boats yet...	Д-дядя Kino говорит, что мы ещё не можем к ней поехать, потому что ещё нет летающих кораблей...
+La la la...	Ла-ла-ла...
+Jorti doesn't cry anymore!	Йорти больше не плачет!
+Jorti is going to enjoy Uncle Kino's songs and stories for as long as she can!	Йорти будет наслаждаться песнями и историями дяди Kino, сколько сможет!
+The songs Uncle Kino sings are ones that my mommy used to sing. She's not here, but maybe we can visit her someday!	Песни, которые поёт дядя Kino, когда-то пела моя мама. Её здесь нет, но, может, когда-нибудь мы её навестим!
+Hey... The shiny black cross on your hand means you're a friend of Uncle Kino's. So that means, you're my friend too!	Эй... Блестящий чёрный крест на твоей руке значит, что ты друг дяди Kino. Значит, ты и мой друг!
+I miss my mommy a lot, but when I'm worried, it makes Uncle Kino worry a lot too.	Я очень скучаю по маме, но когда я волнуюсь, от этого очень волнуется и дядя Kino.
+My mommy and daddy aren't here anymore, and I don't want Uncle Jorti to go away either.	Мамы и папы больше нет, и я не хочу, чтобы дядя Йорти тоже ушёл.
+Even in the sandy wind,	Даже в песчаном ветре,
+I know it's--	Я знаю, что это--
+Uncle...?	Дядя...?
+Are you okay?	Ты в порядке?
+I'm sorry, but this is a private performance. This song is only intended for my little Jorti.	Прости, но это частное выступление. Эта песня только для моей маленькой Йорти.
+[Sketzi Bundin]	[Sketzi Bundin]
+Well, did you find what you were seeking for? Although all we have are old, dusty books, I hope you come by to visit. And please give my regards to your Bard friends.	Ну, ты нашёл, что искал? Хотя у нас только старые пыльные книги, надеюсь, ты ещё зайдёшь. И передавай привет своим друзьям-бардам.
+Interesting...	Интересно...
+You have a black cross seal on your hand. Is Kitty still around? I'm glad to see he's still alive. If you're a friend of his, then you are most welcome here.	У тебя на руке печать чёрного креста. Kitty ещё здесь? Рад, что он ещё жив. Если ты его друг, тебе здесь всегда рады.
+Well, well, well. You're here again. So, what kind of books are you seeking today? Of course, all we have are old, dusty tomes full of eddas. Hahahaha~	Так-так-так. Ты снова здесь. Так какие книги ищешь сегодня? Конечно, у нас только старые пыльные тома, полные эдд. Ха-ха-ха-ха~
+You must be looking for something special. Well, we have almost every Norse poem, or 'edda.' This is the only place where you can find those kinds of old songs.	Ты, наверное, ищешь что-то особенное. Что ж, у нас почти все скандинавские поэмы, или «эдды». Только здесь можно найти такие старые песни.
+However, I cannot show these fragile books to just anybody. For the sake of preservation, I can only show these works to preferred customers.	Однако я не могу показывать эти хрупкие книги кому попало. Ради их сохранности я показываю их только особым клиентам.
+Show him your left hand.	Показать ему левую руку.
+Show him your right hand.	Показать ему правую руку.
+Ah~! You must be the friend of a high ranking Bard! I see, I see. You must be a friend of Minty Errende.	А~! Ты, наверное, друг высокого барда! Понятно, понятно. Ты, наверное, друг Minty Errende.
+So, what is it that you're looking for? Well, I suppose I don't really need to ask that. Hahahaha~	Так что ты ищешь? Хотя, наверное, можно и не спрашивать. Ха-ха-ха-ха~
+I hope you find	Надеюсь, ты найдёшь
+what you're	то, что
+looking for.	ищешь.
+Let's see... Okay.	Посмотрим... Хорошо.
+Well, your heartbeat is a little faster than normal. You might want to look into that. You know, for the sake of your health?	Что ж, сердце у тебя бьётся немного быстрее обычного. Может, стоит этим заняться. Знаешь, ради здоровья?
+You're not looking for any medical or health related books, are you? I'm sorry, but we don't carry any of those.	Ты ведь не ищешь медицинских или оздоровительных книг, правда? Извини, таких у нас нет.
+You must be looking for something special and rare. But we only carry one kind of book around here.	Ты, наверное, ищешь что-то особенное и редкое. Но у нас здесь только один вид книг.
+If you're looking for monster information, why don't you check the Pronrera Library or the Monster Museum here in Juno?	Если ищешь сведения о монстрах, загляни в библиотеку Prontera или в Музей монстров здесь, в Juno.
+^3355FFYou opened the book. There's a crisp brittleness to the pages, and the letters are faded and barely readable. You can't even identify the author's name.^000000	^3355FFТы открываешь книгу. Страницы сухие и хрупкие, а буквы выцвели и едва читаются. Имя автора даже не разобрать.^000000
+[Collection of Eddas]	[Сборник эдд]
+This is a love song. Everyone suffers from unrequited love at least once in their lifetime.	Это песня о любви. Каждый хоть раз в жизни страдает от неразделённой любви.
+At Four, a tender kiss...	Четыре — нежный поцелуй...
+At Seven, you fall in love...	Семь — ты влюбляешься...
+I think this is it...!	Кажется, это оно...!
+I better write it down.	Лучше запишу.
+been waiting for me.	ждала меня.
+At Eleven, a precious	Одиннадцать — драгоценный
+Love finally blossoms.	Любовь наконец расцветает.
+^3355FFYou copy down the final lines, and keep them in a note inside your pocket.	^3355FFТы переписываешь последние строки и прячешь записку в карман.
+*Sigh* I can barely read this book. Maybe I should try flipping through another one.	*Вздыхает* Эту книгу едва можно прочитать. Может, полистать другую.
+I'm sorry, but that book is too fragile for handling. Only special customers can peruse these books.	Извини, эта книга слишком хрупкая, чтобы брать её в руки. Эти книги могут листать только особые клиенты.
+[Preface]	[Предисловие]
+I, Luke of Izlude, greatest of Bards in my time, leave the lyrics of my essential songs for posterity.	Я, Люк из Izlude, величайший бард своего времени, оставляю потомкам слова своих главных песен.
+Contents	Содержание
+Wedding Song	Свадебная песня
+Life is a Water Mill	Жизнь — водяная мельница
+We	Мы
+[Wedding Song]	[Свадебная песня]
+Prontera Sanctuary	В святилище Prontera
+Is where all are heading	Все спешат,
+To celebrate your union	Чтобы ваш союз отпраздновать
+At your most happy wedding.	На вашей счастливой свадьбе.
+With joy I strum my Lute	Радостно я на лютне бренчу,
+As that is my trade	Ведь таково моё ремесло —
+To bring cheerful song	Весёлой песней веселить
+To your wedding parade.	Ваше свадебное шествие.
+For my songs, pay me	За мои песни платите мне
+Not Zeny or Gold,	Не Zeny и не золотом,
+But the smile of the	А улыбкой
+Bride, if I may	Невесты, если мне
+be so bold.	позволено быть таким смелым.
+The glistening eyes	Блестящие глаза
+Of a beautiful lass	Прекрасной девицы,
+Those lustrous locks	Эти сияющие локоны
+And that firm, supple--	И эти упругие, гибкие--
+Forgive me, groom!	Прости, жених!
+But she's just so beautiful!	Но она так прекрасна!
+May your union be blessed!	Пусть ваш союз будет благословен!
+Er, may your wife be dutiful.	Э, пусть ваша жена будет послушна.
+[Luke's Note]	[Примечание Люка]
+This song is about a certain Bard who was invited to a wedding ceremony and could not resist the bride's beauty. He ended up singing a song of seduction.	Эта песня об одном барде, которого пригласили на свадьбу, и он не устоял перед красотой невесты. В итоге он спел песню-соблазн.
+The lyrics, of course, are fictional, and are in no way anecdotal.	Слова, конечно, вымышлены и вовсе не из жизни.
+[Life is a Water Mill]	[Жизнь — водяная мельница]
+This song was	Эта песня
+made to give comfort	сложена, чтобы утешать
+to people in despair.	людей в отчаянии.
+[We]	[Мы]
+A good Bard sings	Хороший бард поёт
+That deepens your anguish.	Что углубит твою тоску.
+A good Dancer dances	Хорошая танцовщица танцует
+Towner: 'Then why the hell do you guys make discords sometimes?!'	Горожанин: «Так какого чёрта вы иногда играете диссонансы?!»
+Bard: 'Well... Nobody's perfect!	Бард: «Ну... Никто не идеален!»
+This song is good to be sung during festivals, as the intentional discord encourages the audience to participate. Aside from that, this song is pretty meaningless.	Эту песню хорошо петь на праздниках, потому что намеренный диссонанс побуждает слушателей подпевать. Кроме этого, песня довольно бессмысленная.
+I'm sorry, but that book is not available for public exhibition.	Извини, эта книга не для общего показа.
+[Drumming in the battlefield]	[Барабаны на поле боя]
+This song was written to give courage to soldiers on the battlefield.	Эту песню написали, чтобы придать мужества солдатам на поле боя.
+The sounds of galloping	Звуки галопа
+Hear the throbbing of my heart,	Слышишь, как колотится моё сердце,
+The enemy has appeared before us.	Враг появился перед нами.
+Beat the drums hard, harder!	Бейте в барабаны сильнее, ещё сильнее!
+Today will never come back!	Этот день больше не вернётся!
+Stun the sky	Оглушите небо,
+Provoke the earth,	Растревожьте землю,
+[Apple of Idun]	[Яблоко Идунн]
+This song praises the golden apples of the goddess Idun. These were the source of the God's power, as it prevented them from growing old.	Эта песня восхваляет золотые яблоки богини Идунн. Они были источником силы богов, потому что не давали им стареть.
+Every god never grows old.	Ни один бог не стареет.
+In her basket.	В своей корзине.
+Without Idun,	Без Идунн
+would never fly again.	больше никогда бы не полетел.
+Loki was forced to get her back.	Локи был вынужден её вернуть.
+My goddess stands	Моя богиня стоит
+By every god...	Каждый бог...
+If you share the	Если поделишься
+[Gunther Doubleharmony]	[Gunther Doubleharmony]
+Listen, listen!	Слушайте, слушайте!
+I was told this song from one of my friends about this Merchant who lives in Payon and everyone loves this song, especially because I'm singing it and you know that...	Эту песню мне рассказал один друг, она о торговце, который живёт в Payon, и все её любят, особенно потому, что пою её я, а вы же знаете...
+Gunther Doubleharmony?	Gunther Doubleharmony?
+...the Merchant was so poor he didn't even have--eh? Oh yeah, right. That's me. What's up?	...торговец был так беден, что даже не имел--э? А, да, точно. Это я. Что такое?
+^3355FFYou explain that you have come to him, seeking lost song lyrics.^000000	^3355FFТы объясняешь, что пришёл к нему за потерянными словами песни.^000000
+Ahhhhhhh, I see.	А-а-а-а-а, понятно.
+Now, what was the	Так как там
+name of the song again?	называлась песня? (по-английски)
+Ah~ that song...?	А~ та песня...?
+By the way, who asked you	Кстати, кто попросил тебя
+to find out about the song?	узнать о песне? (полное имя по-английски)
+Yes, that's my friend! Minty Errende! We used to so close to each other, so I'll write every word of the song for my friend Minty Errende, so turn around please!	Да, это мой друг! Minty Errende! Мы когда-то были так близки, так что я напишу каждое слово песни для моего друга Minty Errende, так что повернись, пожалуйста!
+^3355FFGunther furiously scribbled something upon your back.^000000	^3355FFGunther яростно что-то царапает у тебя на спине.^000000
+There you go! Now you can go back to Minty Errende and show him your back and he will see what I wrote and then remember the lyrics!	Готово! Теперь можешь вернуться к Minty Errende, показать ему спину, и он увидит, что я написал, и вспомнит слова!
+No no no, I don't know anyone with that name, so you better go and check the name of the person asking again, okay?	Нет-нет-нет, я не знаю никого с таким именем, так что лучше пойди и ещё раз проверь имя того, кто просит, хорошо?
+No no no no, I don't know any song with that title, it might not even exist, so you should go and check the name of the song again and tell me, okay?	Нет-нет-нет-нет, я не знаю песни с таким названием, может, её и не существует, так что пойди ещё раз проверь название песни и скажи мне, хорошо?
+You came back again!	Ты снова вернулся!
+Huh, the song I wrote on your back? Hold on, hold on, let me think let me--ah, right, I got it!	А, песня, которую я написал у тебя на спине? Подожди, подожди, дай подумать, дай--а, точно, вспомнил!
+The words I wrote down on your back were written by Mr. Kitty, my idol, my hero! That song is the art of ^228B22Kino Kitty^000000!	Слова, что я написал у тебя на спине, написал господин Kitty, мой кумир, мой герой! Эта песня — искусство ^228B22Kino Kitty^000000!
+I wish that someday I could be as great a Bard as him!	Вот бы когда-нибудь стать таким великим бардом, как он!
+Oh, right...!	О, точно...!
+Do you wanna listen	Хочешь послушать
+to my song or a story?	мою песню или историю?
+I know you want to!	Я знаю, что хочешь!
+Right, right?	Правда ведь, правда?
+Show some interest.	Проявить интерес.
+Yay~! I knew it!	Ура~! Я так и знал!
+So you wanna hear	Так хочешь послушать
+a song or a story?	песню или историю?
+A song	Песню
+A story	Историю
+Maybe some other time	Может, в другой раз
+Gunther sings!	Gunther поёт!
+Gunther dances!	Gunther танцует!
+The tile of this song is~	Эта песня называется~
+'The Rich Mr. Kim~!'	«Богатый господин Ким~!»
+^228B22Merchant of Payon	^228B22Торговец из Payon,
+So poooooooor~	Такой бе-е-е-едный~
+No money for armor	Нет денег на броню,
+No money to make.	Не на чем заработать.
+^228B22Sold the	^228B22Продал
+Off his back	Со своей спины,
+No pity he'll take.^000000	Жалости не примет он.^000000
+^228B22First he only sold Red Pots	^228B22Сначала продавал лишь Red Potion
+At first, he only sold red pots.	Сначала он продавал лишь красные зелья.
+Then he moved up to Carrots, whoohoo~	Потом перешёл на морковь, у-ху~
+He could afford new armor	Смог купить новую броню
+and even wear it,	и даже её носить,
+whoohoo~^000000	у-ху~^000000
+^228B22But one day, he was scammed	^228B22Но однажды его обманули,
+Scammed by a wicked guild.	Обманула подлая гильдия.
+Made poor once again.	И снова он беден.
+He decided to go to Ant Hell	Он решил пойти в Ant Hell
+Right there	Прямо туда
+And right then.	И прямо тогда.
+^228B22Bats, Dwarves, Eggs, Ants!	^228B22Летучие мыши, гномы, яйца, муравьи!
+He battled them all~	Со всеми он сражался~
+Worm Peelings, Jellopy!	Worm Peeling, Jellopy!
+He gathered loot great and small.	Добычу большую и малую он собирал.
+^228B22Then the glorious day came	^228B22А потом настал славный день
+When he found a valuable card	Когда нашёл ценную карту,
+That'd bring great wealth to his naaaame~^000000	Что принесла бы его имени большое богатство~^000000
+^228B22But he kept it dear to him	^228B22Но он берёг её,
+To remember his times of	Чтобы помнить те времена,
+working so hard.	когда тяжело трудился.
+He never sold it, never sold	Он никогда не продал, не продал
+his precious card~^000000	своей драгоценной карты~^000000
+That's a very old story about rich Mr. Kim, and his rise from rags to riches to rags to riches. Is it true or is it fiction? Oh, please don't ask me! I've no clue!	Это очень старая история о богатом господине Киме, как он из бедности стал богатым, потом бедным и снова богатым. Правда это или выдумка? Ой, только не спрашивайте меня! Понятия не имею!
+*Ahem*	*Кхм*
+Gunther sings 	Gunther поёт 
+of Yggdrasil~	про Yggdrasil~
+^228B22Evergreen Yggdrasil~	^228B22Вечнозелёный Yggdrasil~
+Giant ashen tree	Гигантский ясень,
+reaching for the sky.	тянущийся к небу.
+Crystal, morning dew	Хрустальная утренняя роса
+From its leaves	С его листьев
+Formed Urd's Pond.^000000	Образовала пруд Урд.^000000
+^228B22Three wise girls.	^228B22Три мудрые девы
+Seated beneath its boughs.	Сидят под его ветвями.
+Urd of the past,	Урд — прошлое,
+Belldandy of the present	Верданди — настоящее,
+Skuld the future.^000000	Скульд — будущее.^000000
+^228B22Spinning, weaving	^228B22Прядут и ткут
+Threads of destiny.	Нити судьбы.
+Evergreen Yggdrasil~	Вечнозелёный Yggdrasil~
+Its roots soaked with tears.^000000	Его корни пропитаны слезами.^000000
+^228B22Death in Hvergelmir.	^228B22Смерть в Хвергельмире.
+An evil dragon	Злой дракон
+Burning its roots	Жжёт его корни
+With eternal flame.	Вечным пламенем.
+The evil dragon Nidhogg	Злой дракон Нидхёгг,
+Living between Yggdrasil	Живущий между Yggdrasil
+and Niffheim.^000000	и Niflheim.^000000
+Wisdom in its roots	Мудрость в его корнях,
+Roots reaching	Корни достигают
+Mimir's pond.^000000	пруда Мимира.^000000
+^228B22Guarded by a wise giant.	^228B22Его стережёт мудрый великан.
+Odin sacrificed one	Один отдал один
+of his eyes for the wisdom.	глаз за мудрость.
+Heimdall's horn hidden	Рог Хеймдалля, спрятанный
+In Yggdrasil's roots	В корнях Yggdrasil,
+Will sound one last time	Протрубит в последний раз,
+Signaling Ragnarok.^000000	Возвещая Ragnarok.^000000
+This is a very old story...	Это очень старая история...
+Is it truth or fiction? But please don't ask me, I have no idea~!	Правда это или выдумка? Только не спрашивайте меня, понятия не имею~!
+I will sing one of Luke's songs, you know, Luke, one of the greatest Bards of his time? But I changed the words a little bit.	Я спою одну из песен Люка — знаете, Люка, одного из величайших бардов своего времени? Но я немного изменил слова.
+^228B22I found it in a drawer.	^228B22Я нашёл его в ящике.
+Old, worn letters	Старые, потёртые буквы
+Forming elaborate words.	Складываются в витиеватые слова.
+Sincere reflection	Искреннее отражение
+Of a sincere mind.^000000	Искренней души.^000000
+Was I really like that once?	Неужели я когда-то был таким?
+Was I really that childish?	Неужели я был таким ребёнком?
+My memories are tarnished.	Мои воспоминания потускнели.
+Love I had forgotten.	Любовь, которую я забыл.
+She never got this letter.	Она так и не получила это письмо.
+But both of us were too shy.	Но мы оба были слишком застенчивы.
+I never gave her this letter.	Я так и не отдал ей это письмо.
+But both of us were too proud.	Но мы оба были слишком горды.
+Do you have anyone in mind? Do you? If you ever write a love letter, you must send it and express yourself.	У вас кто-то есть на примете? Есть? Если когда-нибудь напишете любовное письмо, обязательно отправьте его и выразите чувства.
+If you've written love letters that you'll never send, throw them away. Throw your goddamn pride away.	Если вы писали любовные письма, которые никогда не отправите, выбросьте их. Выбросьте свою чёртову гордость.
+Um, have you ever	Эм, вы когда-нибудь
+tasted Comodo cheese?	пробовали сыр из Comodo?
+You can only taste it in Comodo, but you need to have a good strong stomach to digest it. Oh! And the cheese has a secret!	Попробовать его можно только в Comodo, но нужен крепкий желудок, чтобы его переварить. О! И у этого сыра есть тайна!
+You ^228B22might^000000 be invulnerable to the power of the doomed swords, which come from the other world, if you eat it!	Если его съесть, вы ^228B22возможно^000000 станете неуязвимы для силы проклятых мечей, что приходят из другого мира!
+Why don't you go taste it if you haven't yet? I tried to taste it once. It was kind of yummy, but then I fainted. Hahahaha~!	Почему бы не попробовать, если ещё не пробовали? Я как-то пробовал. Было довольно вкусно, но потом я упал в обморок. Ха-ха-ха-ха~!
+I was passing Prontera the other day at the place where it used to be the Swordman training ground.	На днях я проходил Prontera у места, где когда-то была тренировочная площадка мечников.
+I saw some kid training really really hard and he didn't notice me watching him, so I guess he was really really serious!	Я видел, как какой-то парень очень-очень усердно тренировался и даже не заметил, что я на него смотрю, так что, наверное, он был очень-очень серьёзен!
+He looked like he wanted to be a professional Swordman, but he was also giving his gear away to other Novices.	Похоже, он хотел стать профессиональным мечником, но и раздавал своё снаряжение другим новичкам.
+I got bored watching him do the same thing over and over and over again, but I think the Monster Research Organization would like him if I introduced him.	Мне надоело смотреть, как он делает одно и то же снова, и снова, и снова, но, думаю, Организации исследования монстров он понравился бы, если бы я его представил.
+Have you ever been in Lutie,	Вы когда-нибудь бывали в Lutie,
+land of year round snow?	краю вечного снега?
+There is a snowman named	Там есть снеговик по имени
+SnowySnow and if you met him, you'd know all sorts of things about him like he can talk! It's so strange and mysterious~!	SnowySnow, и если бы вы его встретили, то узнали бы о нём всякое, например, что он умеет говорить! Это так странно и таинственно~!
+He has a mysterious bag where endless gifts come out, and he's got a mysterious past involving some colder town and something about a nasty witch.	У него есть волшебный мешок, из которого без конца сыплются подарки, и загадочное прошлое, связанное с каким-то более холодным городом и какой-то злой ведьмой.
+But it's okay because he was rescued by some Alchemist and came back to life, but you should go to Lutie if you wanna know more about him, okay?	Но всё хорошо, ведь его спас какой-то алхимик и вернул к жизни, но вам стоит съездить в Lutie, если хотите знать больше, хорошо?
+You're gonna leave right now and not even listen to me a little bit? Okay, I'm cool, but promise you'll come back and listen to just one of my songs, okay?	Вы уходите прямо сейчас и даже чуть-чуть меня не послушаете? Ладно, я не обижаюсь, но пообещайте вернуться и послушать хоть одну мою песню, хорошо?
+Wow, you're ignoring me, huh? Alright, that's fine by me! Unless you have some kind of problem where you can't talk, then I'm really really sorry.	Ого, вы меня игнорируете, да? Ладно, мне нормально! Разве что у вас какая-то проблема и вы не можете говорить — тогда мне очень-очень жаль.
+[Marlin Putiur]	[Марлин Путиур]
+Monster Research	Организация исследования
+Organization.	монстров.
+We are researching monsters based upon information from adventurers in order to efficiently cope with monsters out in the wild.	Мы исследуем монстров на основе сведений от искателей приключений, чтобы эффективно противостоять монстрам в дикой природе.
+We're accepting any kind of information related to monsters,	Мы принимаем любые сведения о монстрах,
+so if you have any news or info, please don't hesitate to submit it to me.	так что если у вас есть новости или информация, не стесняйтесь передать их мне.
+You can use the report documentation form in	Можете в любое время воспользоваться бланком отчёта
+this room at your convenience.	в этой комнате.
+Did you just say	Вы только что сказали,
+you're looking for	что ищете
+someone? Well...	кого-то? Что ж...
+Well, if he's a registered	Если он зарегистрированный
+member of this organization,	член этой организации,
+I can help you.	я могу помочь.
+What was the name?	Как там его зовут?
+Hermite Charles...?	Hermite Charles...?
+Oh, I found him.	О, нашла.
+Errr, but he didn't submit all of the required information when he applied for membership...	Э-э, но он не предоставил всех нужных сведений при вступлении...
+Oh. He's a Rogue.	О. Он разбойник.
+Well, that explains everything. Anyway, did you want to see all	Что ж, это всё объясняет. Как бы там ни было, хотите увидеть все
+the information we have?	сведения, которые у нас есть?
+^3355FFMarlin shows you	^3355FFМарлин показывает вам
+the membership	анкету
+application card.^000000	члена организации.^000000
+[Membership Card]	[Членский билет]
+Name: Hermite Charles	Имя: Hermite Charles
+Job: Rogue	Профессия: разбойник
+Sex: Rogue	Пол: разбойник
+Address: Yo Mama Street, Prontera	Адрес: улица Твоей Мамки, Prontera
+Unfortunately, we don't have any more information. But I hope this will be helpful to you in some way.	К сожалению, больше сведений у нас нет. Но надеюсь, это вам как-то поможет.
+Still, it may be a good idea to visit the Rogue Guild. Perhaps	Впрочем, стоит зайти в гильдию разбойников. Может,
+they can help you.	там помогут.
+We are researching monsters based on information from adventurers in order to efficiently cope with monsters out in the wild.	Мы исследуем монстров на основе сведений от искателей приключений, чтобы эффективно противостоять монстрам в дикой природе.
+We're accepting any kind of information related to monsters, so if you have any news or info, please don't hesitate to submit it to me.	Мы принимаем любые сведения о монстрах, так что если у вас есть новости или информация, не стесняйтесь передать их мне.
+You can use the report documentation form in this room at your convenience.	Можете в любое время воспользоваться бланком отчёта в этой комнате.
+Adventurers of this organization? Ah, you say you're looking for a Bard?	Искатели приключений этой организации? А, говорите, ищете барда?
+[Marlin Putuir]	[Марлин Путиур]
+Yes, we have a few Bard members who regularly send us information related to monsters.	Да, у нас есть несколько бардов, которые регулярно присылают нам сведения о монстрах.
+I also hear the Bards have been helping scholars instill bulletin boards in fields which indicate the location for new adventurers. Would you let me know the full name of the person you're looking for?	А ещё я слышала, что барды помогают учёным ставить в полях доски объявлений, которые показывают новым искателям приключений, где они. Скажите мне полное имя того, кого ищете (по-английски).
+Minty Errende...	Minty Errende...
+Oh yes, I remember him. He told me a while ago that he's heading South, and that he's staying in Geffen now.	О да, я его помню. Он говорил мне какое-то время назад, что идёт на юг и теперь остановился в Geffen.
+He's a very kind, friendly person. Errende's always doing his best to provide us with the information we need. When you get a chance, would you please give him my regards?	Он очень добрый и приветливый. Errende всегда старается предоставить нам нужные сведения. Когда будет возможность, передайте ему от меня привет, пожалуйста.
+Kino Kitty, Kino Kitty... Oh, here we are. He sent us a letter that says, 'I will stay in the desert until I find my real self.'	Kino Kitty, Kino Kitty... О, вот он. Он прислал нам письмо: «Я останусь в пустыне, пока не найду себя настоящего».
+He doesn't seem healthy, but I guess he's still traveling. Trying seeking him out in Morroc, and give my regards to him if you get the chance.	Здоровьем он, похоже, похвастаться не может, но, наверное, всё ещё странствует. Поищите его в Morroc и, если будет возможность, передайте от меня привет.
+Ah, are you a friend of Gunther's? Haha, he's a very funny guy, if a little excitable. Let's see, Gunther, Gunther...	А, вы друг Gunther? Ха-ха, он очень забавный, хоть и немного вспыльчивый. Посмотрим, Gunther, Gunther...
+Ah, it says here that he wanted to look around Payon and Alberta. So he'll be at one of those places. I'm sorry I can't be more specific.	А, здесь написано, что он хотел осмотреть Payon и Alberta. Так что он в одном из этих мест. Извините, что не могу сказать точнее.
+Ummm hmm...	Хм-м-м...
+I'm sorry, but we don't have any records for that person.	Извините, но об этом человеке у нас нет записей.
+We are endeavoring to research monsters in this world with the intent to aid each and every adventurer on their journeys.	Мы стремимся исследовать монстров этого мира, чтобы помогать каждому искателю приключений в странствиях.
+^3355FF*Scribble Scribble*^000000	^3355FF*Скрип-скрип*^000000
+[Energetic Young Man]	[Энергичный юноша]
+Err...?	Э-э...?
+A beautiful,	Красивая
+young lady~!	молодая дама~!
+My name is Pane.	Меня зовут Пане.
+May I ask yours?	Можно узнать ваше?
+Such a wonderful name!	Какое чудесное имя!
+I shall remember your name, my lady. Oh, but I'm so sorry. I'm kind of busy right now. Would you come back later? I'll do my best to please you next time.	Я запомню ваше имя, госпожа. Ой, но мне так жаль. Я сейчас немного занят. Может, зайдёте позже? В следующий раз я постараюсь вам угодить.
+That's your name?	Это ваше имя?
+Eh, whatever. Oh, but I'm so sorry. I'm kind of busy right now. Would you come back later? I'll do my best to please you next time.	Э, неважно. Ой, но мне так жаль. Я сейчас немного занят. Может, зайдёте позже? В следующий раз я постараюсь вам угодить.
+What, man...!	Что, мужик...!
+Leave me alone.	Оставь меня в покое.
+Can't you see I'm busy?	Не видишь, я занят?
+[Vandt]	[Вандт]
+Just a second! You're	Секунду! Вы сейчас
+carrying too many items	несёте слишком много
+right now. You'd better	вещей. Лучше
+put your stuff in Kafra	положите их на склад Kafra,
+Storage or you won't be	а то не сможете
+able to pick up anything new...	взять ничего нового...
+Hi there, welcome	Привет, добро пожаловать
+to my pub. So what	в мой паб. Что
+would you like to have?	желаете?
+Beer, please	Пиво, пожалуйста
+A cocktail, please	Коктейль, пожалуйста
+Soju, please.	Соджу, пожалуйста.
+You look worried, what's up?	Вы встревожены, что случилось?
+Alright, let me get	Хорошо, сейчас налью
+you a glass of beer on	вам бокал разливного
+tap. There you are, this	пива. Вот, пожалуйста, это
+is out special Schwaltz Beer.	наше особое пиво Schwaltz.
+^3355FF*Gulp gulp gulp*^000000	^3355FF*Глоть-глоть-глоть*^000000
+Ahhh, it's really	А-а-ах, какое же
+good! That really	хорошее! Как раз то,
+hits the spot!	что нужно!
+I'm sorry, but I have to	Извините, но мне нужно
+deliver all of our cocktail	доставить все ингредиенты
+ingredients to other customers.	для коктейлей другим клиентам.
+Maybe I'll have enough to make	Может, в следующий раз хватит,
+you something next time, okay?	чтобы что-то вам приготовить, хорошо?
+S-soju? I'm sorry,	С-соджу? Извините,
+but we don't serve that	но мы его здесь
+here. It's too much of	не подаём. Это слишком
+a tough guy drink for me...	суровый напиток для меня...
+Oh, did you overhear?	О, вы услышали?
+I'm sorry, it's just that one	Извините, просто один
+of my employees had an	из моих работников попал
+accident and was pretty hurt,	в передрягу и сильно ушибся,
+so I have nodoby that can	так что некому
+deliver this merchandise.	доставить этот товар.
+I have an urgent order	У меня срочный заказ,
+that I need to send to	который нужно отправить
+the Kiel Hyre Academy,	в Академию Kiel Hyre,
+but I can't find anyone	но я не могу найти никого,
+that's available for this	кто взялся бы за такую
+kind of temporary job.	временную работу.
+I'm sorry to hear that	Жаль это слышать
+Do you want me to help you?	Хотите, я помогу?
+Well, I'm sure that I'll	Что ж, уверен, я
+figure something out.	что-нибудь придумаю.
+Do you know anyone	Не знаете никого,
+that'd be interested in	кого заинтересовала бы
+some part time work?	подработка?
+Really? That's great!	Правда? Отлично!
+But first, I think it's fair to	Но сначала, думаю, честно
+tell you that this job may not	предупредить, что эта работа может
+be as simple as you'd think.	быть не такой простой, как кажется.
+I expect you to complete the	Я ожидаю, что вы доставите
+delivery, no matter what.	товар что бы ни случилось.
+Sure I'll do it	Конечно, сделаю
+Wait, let me think about it...	Подождите, дайте подумать...
+I'm glad to hear that.	Рад это слышать.
+Well then, please take this	Тогда, пожалуйста, отнесите эту
+bottle of Culinary Wine to	бутылку Culinary Wine
+Mrs. ^ff0000Lecollane^000000 in the Kiel	госпоже ^ff0000Lecollane^000000 в Академию
+Hyre Academy. I'll pay you	Kiel Hyre. Я заплачу вам,
+once you finish the job, okay?	когда закончите работу, хорошо?
+Sure thing. I really need	Конечно. Мне очень нужно
+to get this done, so if you	это сделать, так что если вы
+can't do it, but know any	не сможете, но знаете
+capable, responsible	способных, ответственных
+people that can, then please	людей, которые смогут, то, пожалуйста,
+tell them about my situation.	расскажите им о моей ситуации.
+Sure, just take	Конечно, не спешите,
+your time, relax,	отдохните
+and order something	и закажите что-нибудь,
+when you're ready.	когда будете готовы.
+Please deliver that bottle	Пожалуйста, доставьте ту бутылку
+of Wine I gave you to Mrs.	вина, которую я вам дал, госпоже
+Mrs. ^ff0000Lecollane^000000, who should be	госпоже ^ff0000Lecollane^000000, она должна быть
+inside the Kiel Hyre Academy.	в Академии Kiel Hyre.
+Hurry and get it to her before she	Поторопитесь, пока она не
+can complain about the delivery.	начала жаловаться на доставку.
+Oh, you're back.	О, вы вернулись.
+Thanks for making that	Спасибо, что выполнили
+delivery. Just give me	доставку. Минутку,
+a moment, and then I can	и я смогу
+pay you in zeny, okay?	заплатить вам zeny, хорошо?
+I need more wine...	Мне нужно ещё вина...
+Oh, you need to deliver	О, нужно доставить
+another bottle? Alright,	ещё одну бутылку? Хорошо,
+let me look around, and	дайте поищу, и
+I'll give you the wine	я дам вам вино
+and your payment.	и оплату.
+^3355FFRummage Rummage^000000	^3355FFШурх-шурх^000000
+for helping me out~	что помогли мне~
+Hey, thanks a lot	Эй, огромное спасибо,
+for helping me out that	что помогли мне
+last time. I knew I asked	в прошлый раз. Знаю, я попросил
+you out of the blue, but	вас неожиданно, но
+you ended up being a life	вы меня просто
+saver! I really appreicate it!	спасли! Я правда благодарен!
+Arrrggghhh...	А-р-р-р-гх...
+This can't be good...	Это нехорошо...
+This isn't good at all!	Это совсем нехорошо!
+What am I suposed to do?	Что же мне делать?
+[Cezu]	[Сезу]
+Fresh, crunchy toast!	Свежие хрустящие тосты!
+If you want some, come	Кто хочет — подходите
+and get some tooooast~	и берите то-о-осты~
+Oh! Hi hi~ Did you want	О! Привет-привет~ Хотите
+to buy some yummy toast?	купить вкусных тостов?
