@@ -18108,3 +18108,203 @@ I am sorry, but you do not have the 10,000 Zeny to travel to Ayothaya. Such a pr
 Ummm.	Хм.
 Hmmmmm...	Хм-м-м-м...
 Ummmmm...?	Хм-м-м-м...?
+Warped.	Перемещено.
+Map not found.	Карта не найдена.
+Invalid coordinates, using random target cell.	Неверные координаты, выбрана случайная клетка.
+Character not found.	Персонаж не найден.
+Jump to %s	Переход к %s
+Jump to %d %d	Переход к %d %d
+Character respawn point saved.	Точка возрождения персонажа сохранена.
+Warping to respawn point.	Перемещение в точку возрождения.
+Speed changed.	Скорость изменена.
+Options changed.	Параметры изменены.
+Invisible: Off	Невидимость: выключена
+Invisible: On	Невидимость: включена
+Your job has been changed.	Твоя профессия изменена.
+You've died.	Ты погиб.
+Character killed.	Персонаж убит.
+Player warped (message sent to player too).	Игрок перемещён (ему тоже отправлено сообщение).
+You've been revived!	Тебя воскресили!
+HP, SP recovered.	HP и SP восстановлены.
+Item created.	Предмет создан.
+Invalid item ID or name.	Неверный ID или название предмета.
+All of your items have been removed.	Все твои предметы удалены.
+Base level raised.	Базовый уровень повышен.
+Base level lowered.	Базовый уровень понижен.
+Job level can't go any higher.	Уровень профессии уже не может быть выше.
+Job level raised.	Уровень профессии повышен.
+Job level lowered.	Уровень профессии понижен.
+Help commands:	Команды справки:
+File help.txt not found.	Файл help.txt не найден.
+No player found.	Игроков не найдено.
+1 player found.	Найден 1 игрок.
+%d players found.	Найдено игроков: %d.
+PvP: Off.	PvP: выключено.
+PvP: On.	PvP: включено.
+GvG: Off.	GvG: выключено.
+GvG: On.	GvG: включено.
+You can't use this command with this class.	Эту команду нельзя использовать с этой профессией.
+Appearance changed.	Внешность изменена.
+An invalid number was specified.	Указано неверное число.
+Invalid location number or name.	Неверный номер или название места.
+All monsters summoned!	Все монстры призваны!
+Invalid monster ID or name.	Неверный ID или название монстра.
+Impossible to decrease the number/value.	Невозможно уменьшить число/значение.
+Stat changed.	Характеристика изменена.
+You're not in a guild.	Ты не в гильдии.
+You're not the master of your guild.	Ты не мастер своей гильдии.
+Guild level change failed.	Не удалось изменить уровень гильдии.
+%s recalled!	%s отозван!
+Base level can't go any higher.	Базовый уровень уже не может быть выше.
+Character's job changed.	Профессия персонажа изменена.
+Invalid job ID.	Неверный ID профессии.
+You already have some GM powers.	У тебя уже есть некоторые полномочия GM.
+Character revived.	Персонаж воскрешён.
+This option cannot be used in PK Mode.	Этот параметр нельзя использовать в режиме PK.
+'%s' stats:	Характеристики «%s»:
+No player found in map '%s'.	На карте «%s» игроков не найдено.
+1 player found in map '%s'.	На карте «%s» найден 1 игрок.
+%d players found in map '%s'.	Найдено игроков: %d на карте «%s».
+Character's respawn point changed.	Точка возрождения персонажа изменена.
+Character's options changed.	Параметры персонажа изменены.
+Night Mode Activated.	Ночной режим включён.
+Day Mode Activated.	Дневной режим включён.
+The holy messenger has given judgement.	Святой посланник вынес приговор.
+Judgement has passed.	Приговор вынесен.
+Mercy has been shown.	Проявлено милосердие.
+Mercy has been granted.	Даровано милосердие.
+Character's base level raised.	Базовый уровень персонажа повышен.
+Character's base level lowered.	Базовый уровень персонажа понижен.
+Character's job level can't go any higher.	Уровень профессии персонажа уже не может быть выше.
+character's job level raised.	Уровень профессии персонажа повышен.
+Character's job level lowered.	Уровень профессии персонажа понижен.
+You have learned the skill.	Ты изучил навык.
+You have forgotten the skill.	Ты забыл навык.
+Guild siege warfare start!	Осадная война гильдий началась!
+Guild siege warfare has already started.	Осадная война гильдий уже началась.
+Guild siege warfare end!	Осадная война гильдий закончилась!
+Siege warfare hasn't started yet.	Осадная война ещё не началась.
+You have received all skills.	Ты получил все навыки.
+The reference result of '%s' (name: id):	Результат поиска «%s» (название: id):
+It is %d affair above.	Ещё %d совпадений выше.
+Give a display name and monster name/id please.	Укажи, пожалуйста, отображаемое имя и название/id монстра.
+Your GM level doesn't authorize you to do this action on this player.	Твой уровень GM не позволяет делать это с этим игроком.
+Please, use one of this number/name:	Пожалуйста, используй один из этих номеров/названий:
+Cannot spawn emperium.	Невозможно призвать Emperium.
+All stats changed!	Все характеристики изменены!
+Invalid time for ban command.	Неверное время для команды бана.
+Sorry, but a player name have at least 4 characters.	Извини, но имя игрока должно содержать не меньше 4 символов.
+Sorry, but a player name has 23 characters maximum.	Извини, но имя игрока может содержать максимум 23 символа.
+Sending request to login server...	Отправка запроса на сервер входа...
+Sorry, it's already the night. Impossible to execute the command.	Извини, уже ночь. Невозможно выполнить команду.
+Sorry, it's already the day. Impossible to execute the command.	Извини, уже день. Невозможно выполнить команду.
+Character's base level can't go any higher.	Базовый уровень персонажа уже не может быть выше.
+All characters recalled!	Все персонажи отозваны!
+All online characters of the %s guild are near you.	Все персонажи гильдии %s, которые в сети, рядом с тобой.
+Incorrect name/ID, or no one from the guild is online.	Неверное название/ID или никого из гильдии нет в сети.
+All online characters of the %s party are near you.	Все персонажи группы %s, которые в сети, рядом с тобой.
+Incorrect name or ID, or no one from the party is online.	Неверное название или ID или никого из группы нет в сети.
+Item database reloaded.	База предметов перезагружена.
+Monster database reloaded.	База монстров перезагружена.
+Skill database reloaded.	База навыков перезагружена.
+Scripts reloaded.	Скрипты перезагружены.
+Login-server asked to reload GM accounts and their level.	Сервер входа перезагрузит учётные записи GM и их уровни.
+Mounted Peco.	Ты верхом на Peco.
+No longer spying on the %s guild.	Больше не следишь за гильдией %s.
+Spying on the %s guild.	Следишь за гильдией %s.
+No longer spying on the %s party.	Больше не следишь за группой %s.
+Spying on the %s party.	Следишь за группой %s.
+All items have been repaired.	Все предметы починены.
+No item need to be repaired.	Ни один предмет не нуждается в ремонте.
+Player has been nuked!	Игрок уничтожен!
+NPC Enabled.	NPC включён.
+This NPC doesn't exist.	Такого NPC не существует.
+NPC Disabled.	NPC выключен.
+%d item(s) removed by a GM.	GM удалил предметы: %d.
+%d item(s) removed from the player.	У игрока удалены предметы: %d.
+%d item(s) removed. Player had only %d on %d items.	Удалено предметов: %d. У игрока было только %d из %d.
+Character does not have the item.	У персонажа нет этого предмета.
+GM has sent you to jail.	GM отправил тебя в тюрьму.
+Player warped to jail.	Игрок отправлен в тюрьму.
+This player is not in jail.	Этого игрока нет в тюрьме.
+A GM has discharged you.	GM освободил тебя.
+Player unjailed.	Игрок освобождён из тюрьмы.
+Disguise applied.	Маскировка применена.
+Monster/NPC name/ID hasn't been found.	Название/ID монстра или NPC не найдено.
+Undisguise applied.	Маскировка снята.
+You're not disguised.	Ты не замаскирован.
+Cannot clone a player of higher GM level than yourself.	Нельзя клонировать игрока с более высоким уровнем GM, чем у тебя.
+You've reached your slave clones limit.	Ты достиг лимита клонов-слуг.
+Evil clone spawned.	Злой клон создан.
+Unable to spawn evil clone.	Не удалось создать злого клона.
+Clone spawned.	Клон создан.
+Unable to spawn clone.	Не удалось создать клона.
+Slave clone spawned.	Клон-слуга создан.
+Unable to spawn slave clone.	Не удалось создать клона-слугу.
+Character's disguise applied.	Маскировка персонажа применена.
+Character's undisguise applied.	Маскировка персонажа снята.
+Character is not disguised.	Персонаж не замаскирован.
+Commands are disabled on this map.	На этой карте команды отключены.
+Invalid e-mail. If you have default e-mail, type a@a.com.	Неверный e-mail. Если у тебя e-mail по умолчанию, введи a@a.com.
+Invalid new e-mail. Please enter a real e-mail.	Неверный новый e-mail. Пожалуйста, введи настоящий e-mail.
+New e-mail must be a real e-mail.	Новый e-mail должен быть настоящим.
+New e-mail must be different from the current e-mail.	Новый e-mail должен отличаться от текущего.
+Information sent to login-server via char-server.	Данные отправлены на сервер входа через сервер персонажей.
+Impossible to increase the number/value.	Невозможно увеличить число/значение.
+No GM found.	GM не найдено.
+1 GM found.	Найден 1 GM.
+%d GMs found.	Найдено GM: %d.
+%s is Unknown Command.	%s — неизвестная команда.
+%s failed.	%s: не удалось.
+Impossible to change your job.	Невозможно изменить твою профессию.
+HP or/and SP modified.	HP и/или SP изменены.
+HP and SP are already with the good value.	HP и SP уже имеют нужное значение.
+Base level can't go any lower.	Базовый уровень уже не может быть ниже.
+Job level can't go any lower.	Уровень профессии уже не может быть ниже.
+PvP is already Off.	PvP уже выключено.
+PvP is already On.	PvP уже включено.
+GvG is already Off.	GvG уже выключено.
+GvG is already On.	GvG уже включено.
+Your memo point #%d doesn't exist.	Твоей точки запоминания #%d не существует.
+All monsters killed!	Все монстры убиты!
+No item has been refined!	Ни один предмет не улучшен!
+1 item has been refined!	Улучшен 1 предмет!
+%d items have been refined!	Улучшено предметов: %d!
+This item (%d: '%s') is not an equipment.	Этот предмет (%d: «%s») не является снаряжением.
+This item is not an equipment.	Этот предмет не является снаряжением.
+%d - void	%d - пусто
+You replace previous memo position %d - %s (%d,%d).	Ты заменил прежнюю точку запоминания %d - %s (%d,%d).
+Note: you don't have the 'Warp' skill level to use it.	Примечание: у тебя нет нужного уровня навыка Warp, чтобы им воспользоваться.
+Number of status points changed!	Количество очков характеристик изменено!
+Number of skill points changed!	Количество очков навыков изменено!
+Number of zenys changed!	Количество zeny изменено!
+Impossible to decrease a stat.	Невозможно уменьшить характеристику.
+Impossible to increase a stat.	Невозможно увеличить характеристику.
+Guild level changed.	Уровень гильдии изменён.
+The monster/egg name/ID doesn't exist.	Такого названия/ID монстра или яйца не существует.
+You already have a pet.	У тебя уже есть питомец.
+Pet friendly value changed!	Дружелюбие питомца изменено!
+Pet friendly is already in the good value.	Дружелюбие питомца уже имеет нужное значение.
+Sorry, but you have no pet.	Извини, но у тебя нет питомца.
+Pet hungry value changed!	Голод питомца изменён!
+Pet hungry is already in the good value.	Голод питомца уже имеет нужное значение.
+You can now rename your pet.	Теперь ты можешь переименовать питомца.
+You can already rename your pet.	Ты уже можешь переименовать питомца.
+This player can now rename his/her pet.	Теперь этот игрок может переименовать своего питомца.
+This player can already rename his/her pet.	Этот игрок уже может переименовать своего питомца.
+Sorry, but this player has no pet.	Извини, но у этого игрока нет питомца.
+Impossible to change the character's job.	Невозможно изменить профессию персонажа.
+Character's base level can't go any lower.	Базовый уровень персонажа уже не может быть ниже.
+Character's job level can't go any lower.	Уровень профессии персонажа уже не может быть ниже.
+All players have been kicked!	Все игроки выгнаны!
+You already have this quest skill.	У тебя уже есть этот квестовый навык.
+This skill number doesn't exist or isn't a quest skill.	Такого номера навыка не существует, или это не квестовый навык.
+This skill number doesn't exist.	Такого номера навыка не существует.
+This player has learned the skill.	Этот игрок изучил навык.
+This player already has this quest skill.	У этого игрока уже есть этот квестовый навык.
+You don't have this quest skill.	У тебя нет этого квестового навыка.
+This player has forgotten the skill.	Этот игрок забыл навык.
+This player doesn't have this quest skill.	У этого игрока нет этого квестового навыка.
+WARNING: more than 1000 spiritballs can CRASH your server and/or client!	ВНИМАНИЕ: больше 1000 духовных сфер могут ОБРУШИТЬ сервер и/или клиент!
+You already have this number of spiritballs.	У тебя уже столько духовных сфер.
+'%s' skill points reseted!	Очки навыков «%s» сброшены!
