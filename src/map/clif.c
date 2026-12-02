@@ -8441,11 +8441,14 @@ void clif_parse_WantToConnection(int fd, TBL_PC* sd)
 			sd->state.utf8_text = 1;
 	}
 	// [client] uOK210 (the uaRO OpenKore fork) marks the same padding with "UOK" + a capability byte and puts its
-	// revision in bytes 2-3. Bit 1: byte 8 is its language (the BornRok list). It gets none of BornRok's treatment:
-	// still a bot for playlimit/@whobot, and no renewal NPC sprites.
+	// revision in bytes 2-3. Bit 1: byte 8 is its language (the BornRok list). Bit 0: it is shown the Renewal NPCs
+	// (S. 2026-12-02: it draws nothing, so it can work with them). Otherwise none of BornRok's treatment: still a
+	// bot for playlimit/@whobot.
 	if (cmd == 0x9b && packet_db[packet_ver][cmd].len == 26 && RFIFOB(fd,13) == 'U' && RFIFOB(fd,14) == 'O' && RFIFOB(fd,15) == 'K') {
 		sd->state.uok210 = 1;
 		sd->uok_rev = RFIFOW(fd,2);
+		if (RFIFOB(fd,16) & 1)
+			sd->state.renewal_npc = 1;
 		if ((RFIFOB(fd,16) & 2) && RFIFOB(fd,8) >= 1 && RFIFOB(fd,8) <= 250)
 			sd->client_lang = RFIFOB(fd,8);
 	}

@@ -608,7 +608,7 @@ static int pc_playlimit_kick(int tid, t_tick tick, intptr_t id, intptr_t data)
 		sd->status.name, pc_playlimit_minutes(sd));
 	pc_playlimit_count_kick(sd);
 	// BornRok shows its own text for 10; uaRO.exe gets the plain "server closed" (the reason is in its chat)
-	clif_authfail_fd(sd->fd, sd->state.renewal_npc ? 10 : 1);
+	clif_authfail_fd(sd->fd, sd->state.bornrok ? 10 : 1);
 	return 0;
 }
 
