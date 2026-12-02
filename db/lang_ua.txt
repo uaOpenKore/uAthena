@@ -10008,3 +10008,1503 @@ Haha, but don't worry, you are not going to travel that far.	Ха-ха, але не хвилю
 Please go talk to the guildsman inside the building for more details about your next test.	Будь ласка, поговори з членом гільдії в будівлі, щоб дізнатися подробиці наступного тесту.
 I want to change my job quickly! But...oh well.	Я хочу швидше змінити професію! Але... ну що ж.
 Grrr! Enough is enough!	Гр-р! Досить!
+I'm sorry, but I'm sure you understand, right? We can't just casually accept anybody into	Вибач, але ти ж розумієш, правда? Ми не можемо отак просто приймати будь-кого
+our guild!	до гільдії!
+If we don't keep our standards,	Якщо не триматимемо планку,
+we won't be able to maintain the respectability of the Blacksmith Guild!	не збережемо поваги до Гільдії ковалів!
+We can't embarass our guild in this manner! *Ahem* Anyway, you talk to the guildsman inside the building now.	Ми не можемо так ганьбити гільдію! *Кхм* Хай там як, тепер поговори з членом гільдії в будівлі.
+Are you saying you're going	Ти хочеш сказати, що
+to quit the application process? That's an insult to our guild!	кидаєш вступ? Це образа для нашої гільдії!
+Get out of here! With that kind of attitude, you can forget becoming a member of the Blacksmith Guild!	Геть звідси! З таким ставленням про членство в Гільдії ковалів можеш забути!
+You have no spirit!	У тебе немає духу!
+If you can't endure this, you'll never be a Blacksmith!	Якщо не витримаєш цього, ніколи не станеш Blacksmith!
+Um? Haven't you talk to the guildsman yet?	Гм? Ти ще не говорив із членом гільдії?
+If you haven't, I suggest you to do so as soon as possible.	Якщо ні, раджу зробити це якнайшвидше.
+Excellent, I can tell by the twinkle in your eye that you were successful. I can now bestow upon you the gift of the smithing, the art of the Blacksmith.	Чудово, з блиску в очах бачу, що тобі вдалося. Тепер я можу подарувати тобі дар кування, мистецтво Blacksmith.
+Always remember that we are creators, and artists over metals. Be wary that you do not fall into the pitfalls of selfishness	Завжди пам'ятай, що ми — творці й митці металу. Стережися пасток егоїзму
+and greed.	й жадібності.
+Here is a little	Ось невеличкий
+gift to mark the	подарунок на знак
+beginning of your	початку твого
+life as a Blacksmith.	життя як Blacksmith.
+Congratulations!!!	Вітаю!!!
+[Geschupenschte]	[Ґешупеншт]
+I'm ^8E6B23Geschupenschte^000000,	Я ^8E6B23Ґешупеншт^000000,
+a Blacksmith by trade.	коваль за ремеслом.
+Oh ho ho!	О-хо-хо!
+You're a Merchant!	Ти торговець!
+Excellent! I was	Чудово! Мені якраз
+in need of some help!	потрібна допомога!
+But, of course,	Але, звісно,
+I wouldn't bother you	я не турбуватиму тебе,
+if you're busy. Go along	якщо ти зайнятий. Іди своєю
+your way if you must~	дорогою, якщо треба~
+I should know	Я ж знаю,
+how it's like	як це —
+to be busy~	бути зайнятим~
+Am I correct in assuming you are the help sent by the Blacksmith Guild? There aren't many trustyworthy people I can hire to help me, so I'm always	Я правильно розумію, що тебе прислала Гільдія ковалів на допомогу? Надійних людей, яких можна найняти, небагато, тож мені завжди
+short on help.	бракує рук.
+Hmm, in any case,	Гм, у будь-якому разі,
+you are the help that was sent, right? Okay, I have some work for you that must be handled	ти ж та допомога, яку прислали, так? Гаразд, у мене для тебе робота, яку треба зробити
+right away!	негайно!
+Some time ago, I had a boy working for me who had no experience and bought the wrong supplies! It was terrible...	Колись у мене працював хлопчина без досвіду, який купив не ті матеріали! Це був жах...
+Anyone would hate to lose money through a foolish mistake like that. However, I have a slightly more difficult job for you.	Кожному прикро втрачати гроші через таку дурну помилку. Однак у мене для тебе трохи складніша робота.
+However, I want to make sure that you have some basic knowledge as a Merchant. I'd like to ask you some questions, if that's okay.	Але я хочу переконатися, що ти маєш базові знання торговця. Хочу поставити кілька питань, якщо можна.
+Um, can I have some time to prepare?	Е-е, можна мені трохи часу підготуватися?
+1. Which one of the following regions is matched incorrectly	1. Який із цих регіонів неправильно поєднано
+with its specialty item?	з його фірмовим товаром?
+Morroc - Thief Clothes	Morroc - Thief Clothes
+Alberta - Two Hand Axe	Alberta - Two Hand Axe
+Comodo - Berserk Potion	Comodo - Berserk Potion
+Alberta - Swordmace	Alberta - Swordmace
+2. What status can	2. Який стан можна
+be inflicted with the	накласти навичкою
+^8E6B23Hammer Fall^000000 skill?	^8E6B23Hammer Fall^000000?
+Stun	Оглушення
+Blind	Сліпота
+Silence	Мовчання
+Sleep	Сон
+3. Which one of the following skills cannot be performed	3. Яку з цих навичок торговець
+by a Merchant?	не може виконати?
+Vending	Vending
+Discount	Discount
+Overcharge	Overcharge
+4. Where can you find a store	4. Де можна знайти крамницю,
+that sells Blue Gemstones?	що продає Blue Gemstone?
+5. Where is the	5. Де
+located in Geffen?	розташовано в Geffen?
+8 o'clock direction from the town square	На 8 годин від міської площі
+11 o'clock direction from the town square	На 11 годин від міської площі
+6 o'clock direction from the town square	На 6 годин від міської площі
+5 o'clock direction from the town square	На 5 годин від міської площі
+6. Which weapon	6. Якою зброєю
+cannot be used	не можна користуватися
+7. Which one of the following	7. Що з наведеного
+has the highest defense rate?	має найвищий захист?
+Panties	Panties
+8. For Level 3 weapons,	8. До якого рівня зброю 3 рівня
+what is the ^8E6B23Safe^000000 limit	можна ^8E6B23безпечно^000000
+for upgrading?	заточувати?
+up to + 3	до + 3
+up to + 4	до + 4
+up to + 5	до + 5
+up to + 6	до + 6
+9. What item	9. Яку річ
+can be made using	можна зробити з
+the ^8E6B23Trunks^000000 item?	^8E6B23Trunk^000000?
+Antler	Antler
+10. The most important	10. Найважливіше
+part of being a Merchant is...?	для торговця — це...?
+Credit	Кредит довіри
+Integrity	Чесність
+Money	Гроші
+Rhetoric	Красномовство
+1. Among the following cities, which one is not correctly matched with its specialty?	1. Яке з цих міст неправильно поєднано з його фірмовим товаром?
+Al De Baran - Yggdrasil Leaf	Al De Baran - Yggdrasil Leaf
+Alberta - Hammer	Alberta - Hammer
+Al De Baran - Hammer	Al De Baran - Hammer
+2. How much Zeny	2. Скільки Zeny
+is one Jellopy worth?	коштує один Jellopy?
+1 Zeny	1 Zeny
+2 Zeny	2 Zeny
+3 Zeny	3 Zeny
+4 Zeny	4 Zeny
+3. What is required	3. Що потрібно
+for a Merchant to use	торговцю, щоб користуватися
+the ^8E6B23Vending^000000 Skill?	навичкою ^8E6B23Vending^000000?
+Must have a Cart.	Мати візок.
+Must have items to sell.	Мати речі на продаж.
+Must be wielding a weapon.	Тримати зброю.
+Must be wearing armor.	Носити обладунки.
+4. Where can you	4. Де можна змінити
+change your Job to	професію, щоб
+become a Merchant?	стати торговцем?
+Weapons Dealer	Торговець зброєю
+located in Morroc?	розташований у Morroc?
+7 o'clock from the town's center	На 7 годин від центру міста
+11 o'clock from the town's center	На 11 годин від центру міста
+6 o'clock from the town's center	На 6 годин від центру міста
+5 o'clock from the town's center	На 5 годин від центру міста
+6. What weapon	6. Якою зброєю
+can a Merchant	торговець
+not use?	не може користуватися?
+Two handed Axe	Two handed Axe
+9. What monster does	9. Який монстр
+NOT drop Iron Ore?	НЕ дропає Iron Ore?
+Chon Chon	Chon Chon
+Steel Chon Chon	Steel Chon Chon
+10. What is most	10. Що найважливіше
+important to a Merchant?	для торговця?
+Umm. You did a good job!	Гм. Ти добре впорався!
+Oh ho ho~	О-хо-хо~
+You'll have	З таким результатом
+no problem	у тебе не буде
+with this score!	жодних проблем!
+I will entrust you with a job!	Я доручу тобі роботу!
+Give me a little time to make the necessary arrangements.	Дай мені трохи часу все підготувати.
+When you get back, I'll be ready!	Коли повернешся, я буду готовий!
+How do I say this?	Як би це сказати?
+How did you fail again?!	Як ти знову провалився?!
+If you plan to perform your duties in this manner, I can't trust you with any kind of job...	Якщо ти так збираєшся виконувати обов'язки, я не можу довірити тобі жодної роботи...
+It pains me to say this, but it seems you need to study a little more. You can never be	Боляче це казати, але, схоже, тобі треба ще трохи повчитися. З таким
+a Blacksmith with	результатом тобі ніколи
+this score!	не стати Blacksmith!
+Ah, of course I don't mind if you came back a little later. Being prepared prevents disasters	А, звісно, я не проти, якщо ти повернешся трохи пізніше. Зрештою, підготовка запобігає лиху
+later, after all. No harm in	згодом. Обережність ніколи
+being careful~	не завадить~
+studied a little	цього разу трохи
+more this time?	більше повчився?
+I admit that it's pretty unreasonable to expect anyone to get a perfect score the first time around, so I'll give you	Визнаю, досить нерозумно чекати від будь-кого ідеального результату з першого разу, тож зроблю тобі
+a little break...	невелику поблажку...
+You can miss	Можеш помилитися
+one problem!	в одному питанні!
+Alright, let's start	Гаразд, почнімо
+with the questions~	з питань~
+Now, where were	Так, де ж
+those order request forms...	ті бланки замовлень...
+^3355FF*Shuffling of Papers*	^3355FF*Шелест паперів*
+*Rustling of Papers*^000000	*Шурхіт паперів*^000000
+Oh! Here it is!	О! Ось він!
+This is order that	Це замовлення, яке
+has been delayed	затримується
+the most...	найдовше...
+Well, to make	Що ж, щоб це
+this you will need...	зробити, тобі знадобиться...
+you can buy from	можна купити в
+an NPC shop.	крамниці NPC.
+Collecting these items will be your test. Coincidentally, it's also a bit of a good way for me to save money. I'll repeat what you'll need to bring back to me...	Зібрати ці предмети — і є твій тест. Так збіглося, що це ще й непоганий спосіб для мене заощадити. Повторю, що тобі треба принести...
+Good luck	Удачі
+on your first job!	на першій роботі!
+I requested?	які я просив?
+to get 3 Steel?	добути 3 Steel?
+Oh, I guess it was	О, мабуть, таки
+two after all. Let's see...	два. Подивімося...
+Yeah, you got everything!	Так, у тебе все є!
+Now, just give me a second.	Тепер дай мені секунду.
+Oh, could you give me a second?	О, дасте мені секунду?
+Oh, I brought what you asked for.	О, я приніс те, що ви просили.
+Hmmm, it would be	Гм, було б
+a good idea to put the	добре покласти
+rest of your items	решту речей
+in Kafra Storage.	у сховище Kafra.
+Great~!!	Чудово~!!
+^3355FF*Crash Crash!*^000000	^3355FF*Бах-бах!*^000000
+Wooooo~~~	У-у-у-у~~~
+All done...	Готово...
+Okay, now take this to ^8E6B23Baisulist^000000 in Geffen of Rune-Midgarts Kingdom. Simply deliver it and bring me the receipt.	Гаразд, тепер віднеси це ^8E6B23Байсулісту^000000 в Geffen королівства Rune-Midgarts. Просто доставиш і принесеш мені квитанцію.
+This is not a normal	Це не звичайний
+Arc Wand! Look closely	Arc Wand! Придивися
+at the handle...	до руків'я...
+^3355FFThe handle reads:	^3355FFНа руків'ї написано:
+'Super Arc Wand	«Super Arc Wand
+of Geschupenschte	of Geschupenschte
+Mark 2.' It does seem	Mark 2». Він справді
+to have a completely	відчувається зовсім
+different feel.^000000	інакше.^000000
+Anyway, take this	Хай там як, віднеси це
+to ^8E6B23Baisulist^000000 in Geffen of Rune-Midgarts Kingdom,	^8E6B23Байсулісту^000000 в Geffen королівства Rune-Midgarts,
+Okay, now take this to ^8E6B23Wickebine^000000 in Morroc of Rune-Midgarts Kingdom. Simply deliver it and bring me the receipt.	Гаразд, тепер віднеси це ^8E6B23Вікебіні^000000 в Morroc королівства Rune-Midgarts. Просто доставиш і принесеш мені квитанцію.
+Gladius! Look closely	Gladius! Придивися
+'Super Gladius	«Super Gladius
+to ^8E6B23Wickebine^000000 in Morroc of Rune-Midgarts Kingdom,	^8E6B23Вікебіні^000000 в Morroc королівства Rune-Midgarts,
+Okay, now take this to ^8E6B23Krongast^000000 in Lighthalzen. Simply deliver it and bring me the receipt.	Гаразд, тепер віднеси це ^8E6B23Кронгасту^000000 в Lighthalzen. Просто доставиш і принесеш мені квитанцію.
+Tsurugi! Look closely	Tsurugi! Придивися
+at the blade...	до клинка...
+^3355FFThe blade reads:	^3355FFНа клинку написано:
+'Fine-edged	«Fine-edged
+Geschupenschte	Geschupenschte
+Tsurugi Special.'	Tsurugi Special».
+It does seem to feel	Він справді відчувається
+completely different	зовсім інакше, ніж
+than normal Tsurugis...^000000	звичайні Tsurugi...^000000
+to ^8E6B23Krongast^000000 in Izlude	^8E6B23Кронгасту^000000 в Izlude
+Okay, now take this to ^8E6B23Talpiz^000000 in Payon of Rune-Midgarts Kingdom. Simply deliver this and bring me the receipt.	Гаразд, тепер віднеси це ^8E6B23Тальпізу^000000 в Payon королівства Rune-Midgarts. Просто доставиш і принесеш мені квитанцію.
+Arbalest! Look closely	Arbalest! Придивися
+at the bow...	до лука...
+^3355FFThe bow reads:	^3355FFНа луці написано:
+Arbalest Luxury Edition.	Arbalest Luxury Edition.
+It does seem more luxurious	Він справді розкішніший
+than regular Arbalests.^000000	за звичайні Arbalest.^000000
+to ^8E6B23Talpiz^000000 in Payon of Rune-Midgarts Kindgom,	^8E6B23Тальпізу^000000 в Payon королівства Rune-Midgarts,
+Okay, now take this to ^8E6B23Bismarc^000000 in Hugel. Simply deliver this and bring back the receipt.	Гаразд, тепер віднеси це ^8E6B23Бісмарку^000000 в Hugel. Просто доставиш і принесеш квитанцію.
+Ring Pommel Saber!	Ring Pommel Saber!
+Look closely at	Придивися до
+the handle...	руків'я...
+'Green Herbal	«Green Herbal
+The power of Green Herbs, which is imbued in this sword, can be very useful! You can save someone from slowly dying of poison by stabbing them quickly with this weapon!	Сила Green Herb, вкладена в цей меч, може дуже знадобитися! Можна врятувати когось від повільної смерті від отрути, швидко штрикнувши його цією зброєю!
+to ^8E6B23Bismarc^000000 in Hugel	^8E6B23Бісмарку^000000 в Hugel
+and don't forget	і не забудь
+the receipt!	квитанцію!
+You still haven't	Ти ще не приніс
+brought all the items.	усіх предметів.
+Do you need to be reminded	Нагадати тобі
+or something? Bring me...	чи що? Принеси мені...
+Now, be sure to have	Тож коли повернешся,
+everything I need when	неодмінно май усе
+you come back. Remember,	потрібне. Пам'ятай,
+this is a test! You can't	це тест! Не можна
+be a Blacksmith if you	стати Blacksmith, якщо
+slack off!	лінуватися!
+Hurry and deliver	Швидше доставляй
+the package~!	посилку~!
+Did you forget	Забув,
+where to go?	куди йти?
+In Geffen, at the	У Geffen, на
+11 o'clock direction from the town center, you will find ^8E6B23Baisulist^000000. And don't forget the receipt.	11 годин від центру міста, знайдеш ^8E6B23Байсуліста^000000. І не забудь квитанцію.
+Find the Swordmace	Знайди торговця
+dealer ^8E6B23Wickebine^000000 in Morroc. And don't forget the receipt.	мечебулавами ^8E6B23Вікебіну^000000 в Morroc. І не забудь квитанцію.
+In Lighthalzen, 6 o'clock direction from the town center, you will find ^8E6B23Krongast^000000 near the weapon shop. And don't forget the receipt.	У Lighthalzen, на 6 годин від центру міста, знайдеш ^8E6B23Кронгаста^000000 біля крамниці зброї. І не забудь квитанцію.
+In Payon, at the 5 o'clock direction from the town center, you will find ^8E6B23Talpiz^000000. And don't forget the receipt.	У Payon, на 5 годин від центру міста, знайдеш ^8E6B23Тальпіза^000000. І не забудь квитанцію.
+In Hugel, at the 1 o'clock direction from the town center, you will find ^8E6B23Bismarc^000000 near the airship. And don't forget the receipt.	У Hugel, на 1 годину від центру міста, знайдеш ^8E6B23Бісмарка^000000 біля дирижабля. І не забудь квитанцію.
+completed	виконав
+the delivery?	доставку?
+Let's see that receipt~	Покажи-но квитанцію~
+Yes sir, here it is.	Так, пане, ось вона.
+Receipt? I, uh, have it somewhere.	Квитанція? Вона, е-е, десь у мене є.
+You're truly	Ти справді
+a great Merchant!	чудовий торговець!
+Return to ^8E6B23Altiregen^000000 in Einbroch, the guy you first met when you applied for the Blacksmith job.	Повертайся до ^8E6B23Альтірегена^000000 в Einbroch, того, кого ти першим зустрів, подаючи заяву на Blacksmith.
+I have faith that you	Я вірю, що ти
+will be a great Blacksmith!	станеш чудовим Blacksmith!
+You mean...	Тобто...
+You didn't get	Ти не взяв
+a receipt?	квитанцію?
+A receipt is	Квитанція —
+a Merchant's best friend!	найкращий друг торговця!
+It's necessary to your job!	Вона необхідна в роботі!
+You'll have to start your	Доведеться починати
+test all over again!	тест заново!
+Return when you	Повертайся, коли
+find the receipt~	знайдеш квитанцію~
+You didn't forget	Ти ж не забув
+to receive a receipt.	узяти квитанцію.
+Right...?	Правда...?
+very much	дуже
+your help.	за допомогу.
+Return to Einbroch	Повертайся в Einbroch
+and see ^8E6B23Altiregen^000000!	до ^8E6B23Альтірегена^000000!
+You already finished	Ти вже склав
+your test here with me!	у мене свій тест!
+And surprisingly, I don't	І, на диво, сьогодні мені
+need any more help, today.	більше не потрібна допомога.
+Being	Бути
+a Blacksmith	Blacksmith —
+is truly great!	це справді чудово!
+Mwahahahahah!!	Му-ха-ха-ха-ха!!
+[Baisulist]	[Байсуліст]
+to deliver my	доставити мій
+Arc Wand?	Arc Wand?
+You sure this is what I ordered, right? I mean, if it's been used,	Ти певен, що це те, що я замовляв? Бо якщо ним уже користувалися,
+I don't want it.	мені він не потрібен.
+Whoops, this is one of the items I use...	Ой, це одна з речей, якими я користуюся...
+I'm sure! It's brand new!	Певен! Він новенький!
+wait a little longer.	зачекати ще трохи.
+Please hurry with	Будь ласка, поквапся
+my delivery~	з моєю доставкою~
+You're	Ти
+absolutely sure?	абсолютно певен?
+Thank you so much for traveling all the way here. That Geschupenschte, please smack him for me when you meet him for being so late on this order...	Щиро дякую, що пройшов такий шлях. Той Ґешупеншт — будь ласка, дай йому від мене стусана, коли зустрінеш, за таку затримку із замовленням...
+Please wait	Зачекай
+a second, let	секунду, дам
+me give you a receipt~	тобі квитанцію~
+Oh, and good luck~	О, і удачі~
+the delivery~	доставку~
+since I've been	відколи я
+I ordered something	Я замовляв дещо
+from there a while ago,	звідти давненько,
+but I haven't received	але досі не отримав
+my delivery...	доставку...
+Could the Blacksmith Guild	Може, у Гільдії ковалів
+be undermanned? I can't think of any other reason for them to be late...	бракує людей? Іншої причини запізнення я не бачу...
+When will I get	Коли ж я отримаю
+my special Arc Wand?	свій особливий Arc Wand?
+It's here!	Ось він!
+This is what I ordered, right?	Це ж те, що я замовляла, правда?
+I don't want any used or old Gladius that you might have!	Вживаний чи старий Gladius, який у тебе може бути, мені не потрібен!
+Whoops, not that one.	Ой, не цей.
+I guarantee you it is new.	Гарантую, він новий.
+with my Gladius~	з моїм Gladius~
+- She seems to be upset. -	- Вона, схоже, засмучена. -
+Finally! Now...	Нарешті! Тепер...
+Let me have	Дай-но
+a look!	подивлюся!
+- She looks very happy. -	- Вона виглядає дуже щасливою. -
+Are you with the	Ти з
+Einbroch Blacksmith Guild?	Гільдії ковалів Einbroch?
+Give this message to Geschupenschte!	Передай це послання Ґешупеншту!
+'^660000You're late!	«^660000Ти запізнився!
+Do you know how long	Знаєш, скільки
+I've been waiting?!^000000'	я чекала?!^000000»
+But, this is also	Але це ще й
+a masterfully crafted item.	майстерно зроблена річ.
+Tell him I'm satisfied with the quality of the workmanship.	Скажи йому, що я задоволена якістю роботи.
+Here's the receipt.	Ось квитанція.
+I think you did	Гадаю, ти добре
+a good job.	впорався.
+Thanks for the delivery.	Дякую за доставку.
+[Wickemine]	[Вікебіна]
+[Wickmine]	[Вікміна]
+They're late.	Запізнюються.
+They're late,	Запізнюються,
+they're late,	запізнюються,
+they're late~!	запізнюються~!
+How long does it take for something to ship from Geschupenschte? Usually, the Geffen Blacksmith Guild is pretty prompt...	Скільки ж треба часу, щоб щось доставили від Ґешупеншта? Зазвичай Гільдія ковалів Geffen досить оперативна...
+Ooohh...	О-о-ох...
+This is very	Це дуже
+upsetting...	засмучує...
+[Krongast]	[Кронгаст]
+Ohhhhhh~	О-о-о-о~
+Is it here?	Він тут?
+Very nice.	Дуже гарно.
+Let me take a look.	Дай-но подивлюся.
+So you're sure this is the item	Отже, ти певен, що це та річ,
+I ordered, right? I wouldn't want it if it's been used.	яку я замовляв, так? Вживаної мені не треба.
+Whoops, this one is used!	Ой, цей вживаний!
+It was just made, so it's new.	Його щойно зробили, тож він новий.
+Please deliver	Будь ласка, доставте
+the right sword!	правильний меч!
+long enough already...	і так досить довго...
+You double checked?	Ти двічі перевірив?
+Alright then, I'll take it!	Гаразд, беру!
+This is good.	Це добре.
+Much better than	Набагато краще,
+what I expected.	ніж я чекав.
+With this sword...	З цим мечем...
+My special moves will be even more powerful! I may even be able to perfect my fast attacking techniques! I love it!	Мої особливі прийоми стануть ще потужнішими! Може, я навіть удосконалю свої техніки швидких атак! Мені подобається!
+you a receipt.	тобі квитанцію.
+Here is	Ось
+your receipt.	твоя квитанція.
+for the delivery.	за доставку.
+When will the sword	Коли ж нарешті прибуде
+I ordered finally arrive?	меч, який я замовив?
+I need to try my ultimate skill, ^2F4F4FFine Edge^000000 with it.	Мені треба випробувати з ним свою найкращу навичку ^2F4F4FFine Edge^000000.
+Ahhhhhhh!	А-а-а-а-а!
+I need to	Мені треба
+have that sword!	той меч!
+[Talpiz]	[Тальпіз]
+Is it finally here?	Нарешті прибуло?
+The package I ordered?	Посилка, яку я замовляв?
+Um, this is what I ordered, right? I don't want an Arbalest that's been used before.	Е-е, це ж те, що я замовляв, так? Arbalest, яким уже користувалися, мені не потрібен.
+Whoops, this is a used one.	Ой, цей вживаний.
+I'm sure it's new.	Я певен, що він новий.
+Hmmmm.	Гм-м-м.
+Please hurry	Будь ласка, швидше
+and bring the	принесіть
+correct item.	правильну річ.
+I've waited too	Я вже надто довго
+long already...	чекаю...
+So, you're sure?	То ти певен?
+Let me take a look...	Дай-но подивлюся...
+*wheet whoo*	*фью-фьюх*
+Very nice!!	Дуже гарно!!
+This is truly a quality made custom item. I love how there is a case for an eye patch! I really reallly love this~	Це справді якісна річ на замовлення. Мені так подобається футляр для пов'язки на око! Мені дуже-дуже подобається~
+For something of this quality,	Таку якісну річ
+I can even sell it for a high price even after I've used it!	я зможу дорого продати навіть після того, як покористуюся!
+Here!	Ось!
+your hard work.	твою важку працю.
+Really,	Справді,
+I can't say it	не можу
+enough. This is	натішитися. Це
+top quality work~!	робота найвищого ґатунку~!
+When will my	Коли прибуде
+order arrive?	моє замовлення?
+A custom made Arbalest	Arbalest на замовлення
+with a quality case to hold your eye patches. Only one person can make something like that...	з якісним футляром для пов'язок на око. Таке може зробити лише одна людина...
+Ahhhhhh...	А-а-а-а-а...
+The waiting	Це очікування
+is unbearable!	нестерпне!
+[Bismarc]	[Бісмарк]
+Sweet God...	Боже милий...
+Have you sent	Ти послав
+an angel...?	ангела...?
+Is that the Ring Pommel Saber	Це Ring Pommel Saber,
+I ordered? It's my only hope...	який я замовляв? Це моя єдина надія...
+^666666*Huuuk*^000000 This is what I ordered, right? I needed one especially	^666666*Гхх*^000000 Це ж те, що я замовляв, так? Мені потрібен був спеціальний,
+made to stop this poison...	щоб зупинити цю отруту...
+Whoops, this is my own Ring Pommel Saber.	Ой, це мій власний Ring Pommel Saber.
+I'm sure this is the one.	Я певен, що це він.
+N-Nooo...	Н-ні-і-і...
+Hurry...!	Швидше...!
+I need that	Мені потрібен
+sword for its	цей меч заради
+an...ti...d-dote!	про...ти...отрути!
+^3355FFIt looks like	^3355FFСхоже, він
+he's slowly dying...!	повільно помирає...!
+You'd better hurry.^000000	Краще поспішіть.^000000
+^666666*Ghklk*^000000	^666666*Кх-х-х*^000000
+Give it...!	Дай...!
+Pleeeease!	Будь ла-а-аска!
+^3355FFBismarc stabs	^3355FFБісмарк раз у раз
+himself, repeatedly,	штрикає себе
+with the Ring Pommel Saber	Ring Pommel Saber,
+that has been imbued with	наповненим
+the power of Green Herbs.^000000	силою Green Herb.^000000
+^666666*Ghyklk*^000000	^666666*Гх-х-х*^000000
+*Gasp gasp*	*Хапає повітря*
+Help me up.	Допоможи встати.
+The poison is	Отрута
+still coarsing	досі розтікається
+through my body...	моїм тілом...
+OwwwWWWW!!	О-о-о-о-ОЙ!!
+IT'S BURNING!	ПЕЧЕ!
+*Gasp Gasp*	*Хапає повітря*
+*Whew* Okay,	*Фух* Гаразд,
+antidote working now.	протиотрута діє.
+Just what I needed.	Саме те, що треба.
+T-take it...!	Б-бери...!
+It's yours!	Це твоє!
+You saved	Ти врятував
+my life...	мені життя...
+^666666*Huk Hukk*^000000	^666666*Гх Гхх*^000000
+o-order arrive...?	з-замовлення прибуде...?
+The poison in	Отрута в
+my body... the pain...	моєму тілі... біль...
+excruciating... L-lord...	нестерпний... Г-господи...
+When is the	Коли ж
+antidote gonna	протиотрута
+get here?!	прибуде?!
+[Mitehmaeeuh]	[Мітемаеу]
+Oh...so you're the one who wants to be a blacksmith?	О... то це ти хочеш стати ковалем?
+Nice, heh heh.	Гарно, хе-хе.
+As you've realized from your past tests, you won't be promoted from Merchant to Blacksmtih immediately.	Як ти вже зрозумів із попередніх тестів, торговцем ти не станеш Blacksmith одразу.
+How much do you truly understand about smithing? Are you ready for me to ask you some questions?	Наскільки ти справді розумієш ковальство? Готовий до моїх питань?
+No, not yet~	Ні, ще ні~
+My test is simple.	Мій тест простий.
+I'll ask five questions.	Я поставлю п'ять питань.
+If you miss too many,	Якщо помилишся надто часто,
+you fail. And I won't	провалишся. І я не скажу,
+tell you what you missed.	де ти помилився.
+and answer carefully...	й відповідай уважно...
+1. What ability	1. Що потрібно,
+is required to learn	щоб вивчити
+the ^8E6B23Discount^000000 skill?	навичку ^8E6B23Discount^000000?
+Level 3 Push Cart	Push Cart 3 рівня
+Item Appraisal	Item Appraisal
+Level 10 Mammonite	Mammonite 10 рівня
+Level 3 Enlarge Weight	Enlarge Weight 3 рівня
+2. When you attack	2. Атакуючи
+with ^8E6B23Hammerfall^000000,	^8E6B23Hammerfall^000000,
+what status effect can	який стан можна
+you inflict on enemies?	накласти на ворогів?
+Blindness	Сліпота
+Chaos	Хаос
+3. How much Zeny is spent	3. Скільки Zeny витрачається
+when attacking with the	на атаку
+mastered Mammonite skill?	опанованою Mammonite?
+(Level 10 Mammonite)	(Mammonite 10 рівня)
+900 Zeny	900 Zeny
+1000 Zeny	1000 Zeny
+2000 Zeny	2000 Zeny
+100,000 Zeny	100 000 Zeny
+4. What is the	4. Яка
+discount rate when	знижка, коли
+the ^8E6B23Discount^000000	навичку ^8E6B23Discount^000000
+skill is mastered?	опановано?
+5. What is the maximum	5. Який максимальний
+percentage that you can	відсоток надбавки
+overcharge items sold to	при продажу речей NPC
+NPCs after mastering the	після опанування
+^8E6B23Overcharge^000000 skill?	^8E6B23Overcharge^000000?
+1. Which of the	1. Який із
+following monsters	цих монстрів
+drops Steel?	дропає Steel?
+Skel Worker	Skel Worker
+2. Which of the following	2. Який із цих
+stones can be made from	каменів можна зробити з
+Red Bloods?	Red Blood?
+3. Which of the following	3. Якого з цих
+stones do you have the most	каменів у тебе найбільше
+of in your Kafra Storage?	у сховищі Kafra?
+4. In general,	4. Загалом,
+which of the following	яка з цих
+properties receives the	стихій отримує
+most damage from a Wind	найбільше шкоди від зброї
+attribute weapon?	стихії Вітру?
+Fire Property	Стихія Вогню
+Water Property	Стихія Води
+Earth Property	Стихія Землі
+Wind Property	Стихія Вітру
+5. How many Iron Ore	5. Скільки Iron Ore
+is required to make	потрібно, щоб зробити
+1 Steel?	1 Steel?
+5 Iron Ore 	5 Iron Ore
+4 Iron Ore	4 Iron Ore
+3 Iron Ore	3 Iron Ore
+6 Iron Ore	6 Iron Ore
+1. What do you usually	1. Що ти зазвичай
+do when you meet someone	робиш, коли випадково
+randomly on the street?	зустрічаєш когось на вулиці?
+Ask them what they need.	Питаю, що їм потрібно.
+Have a brief conversation.	Коротко розмовляю.
+Ignore them.	Ігнорую.
+Give items and run away.	Даю речі й тікаю.
+2. In what village	2. У якому селищі
+can you learn the	можна вивчити
+^8E6B23Crazy Uproar^000000 and	навички ^8E6B23Crazy Uproar^000000 і
+^8E6B23Change Cart^000000 skills?	^8E6B23Change Cart^000000?
+3. From the center of Einbroch,	3. У якому напрямку від центру Einbroch
+in which direction is the Blacksmith Guild?	Гільдія ковалів?
+11 o'clock	11 годин
+5 o'clock	5 годин
+7 o'clock	7 годин
+12 o'clock	12 годин
+4. In which town	4. У якому місті
+can you find the	можна знайти
+most Blacksmiths?	найбільше ковалів?
+5. Which of the	5. Яка з цих
+following statuses	характеристик
+affect your skill	впливає на твоє вміння
+as a Blacksmith?	як Blacksmith?
+STR 	STR
+DEX	DEX
+AGI 	AGI
+VIT 	VIT
+You've completed	Ти закінчив
+the quiz. Let's see...	тест. Подивімося...
+You earned	Ти набрав
+Very nice!	Дуже добре!
+You just passed!	Ти щойно склав!
+However, don't let your early success make you overconfident. A Blacksmith's life isn't a picnic. As proof that you have passed the test, I give you this Hammer of Blacksmith.	Однак не дай ранньому успіху зробити тебе самовпевненим. Життя Blacksmith — не пікнік. На доказ того, що ти склав тест, даю тобі цей Hammer of Blacksmith.
+Take this Hammer	Візьми цей Hammer
+of Blacksmith and go back to the Einbroch Blacksmith Guild. Okay then? I wish you the best of luck!	of Blacksmith і повертайся до Гільдії ковалів Einbroch. Гаразд? Бажаю найкращої удачі!
+You failed! You better study up before coming back here.	Ти провалився! Краще повчися, перш ніж повертатися.
+With your knowledge, or lack thereof, you'll just end up hurting yourself holding a hammer!	З такими знаннями, а точніше їх браком, ти лише поранишся, тримаючи молот!
+Please prepare	Будь ласка, підготуйся
+yourself and return	й повертайся,
+when you are ready...	коли будеш готовий...
+Yeap, you just passed the Blacksmith job test~	Ага, ти щойно склав тест на Blacksmith~
+Why don't you go back to Mr.Geschupenschte?	Може, повернешся до пана Ґешупеншта?
+Don't forget to bring the Hammer of Blacksmith with you!	Не забудь узяти з собою Hammer of Blacksmith!
+Oh, also make sure that you have no skill point left before you change your job~	О, і переконайся, що в тебе не лишилося очок навичок, перш ніж змінювати професію~
+I had to deal with the heat when I was in Morroc,	У Morroc мені доводилося терпіти спеку,
+and now I have to deal with the smog in this Einbroch!	а тепер доводиться терпіти смог у цьому Einbroch!
+But, I must admit that this is the perfect place for Blacksmiths because we have an abundance of crafting material supplies as well as highly developed equipment.	Але мушу визнати, що це ідеальне місце для ковалів, бо тут повно матеріалів для ремесла й дуже розвинене обладнання.
+We, Blacksmiths are trying our best to forge the best of the best weapons.	Ми, ковалі, з усіх сил намагаємося кувати найкращу з найкращої зброю.
+We pledge our honor on that!	Присягаємося в цьому своєю честю!
+[Blacksmith Guildsman]	[Член Гільдії ковалів]
+Good day, are you here to visit Blacksmith Guild?	Доброго дня, ви прийшли до Гільдії ковалів?
+I thank you for coming this far to visit our guild. However, I regret to inform you that Blacksmith Guild has been	Дякую, що пройшли такий шлях до нашої гільдії. Однак, на жаль, мушу повідомити, що Гільдію ковалів
+moved to ^3131FF'Einbroch' in the Schwaltzvalt Republic^000000.	перенесено в ^3131FF«Einbroch» у Республіці Schwaltzvalt^000000.
+You can travel to Schwaltzvalt Republic by using the airship.	До Республіки Schwaltzvalt можна дістатися дирижаблем.
+I can provide you a teleport service to Izlude, where you can use the airship.	Я можу телепортувати вас в Izlude, звідки відлітає дирижабль.
+Would you like to move to Izlude immediately?	Бажаєте одразу перенестися в Izlude?
+How to go to Einbroch	Як дістатися Einbroch
+Oops, haven't you used the airship yet?	Ой, ви ще не літали дирижаблем?
+Unlike Rune-Midgarts Kingdom, Schwalitzvalt Republic has 'the airship' instead of teleport services to move between towns.	На відміну від королівства Rune-Midgarts, у Республіці Schwalitzvalt між містами замість телепортів курсує «дирижабль».
+In ^3131FF'Izlude'^000000, you can use ^3131FF'the international airship'^000000 which travels between ^3131FFIzlude and Juno in Schwaltzvalt Republic^000000.	В ^3131FF«Izlude»^000000 можна сісти на ^3131FF«міжнародний дирижабль»^000000, що курсує між ^3131FFIzlude та Juno в Республіці Schwaltzvalt^000000.
+Take the airship, and go to Juno. Then from Juno, you need to take ^3131FFthe domestic airship^000000 to go to Einbroch.	Летіть дирижаблем до Juno. А з Juno треба сісти на ^3131FFвнутрішній дирижабль^000000 до Einbroch.
+Remember, you are ^3131FFnot going outside of the airport^000000 upon transit from the international to the domestic airship.	Пам'ятайте, при пересадці з міжнародного на внутрішній дирижабль ^3131FFне виходьте з аеропорту^000000.
+It might sound complicated, but you will know once you are in the airport.	Може здатися складним, але в аеропорту ви все зрозумієте.
+When you arrive in Blacksmith Guild, please send my regard to my coworkers!	Коли прибудете до Гільдії ковалів, передайте, будь ласка, вітання моїм колегам!
+Excuse me, but you do not have enough money.	Вибачте, але у вас не вистачає грошей.
+Please take care!	Бережіть себе!
+============ Notice ============	============ Оголошення ============
+We would like to inform that the Hunter Job Change Location	Повідомляємо, що місце зміни професії Hunter
+has been moved to ^ff0000Hugel^000000 in the Schwaltzvalt Republic.	перенесено в ^ff0000Hugel^000000 у Республіці Schwaltzvalt.
+You can now use the Hugel airline, so please use the airship to visit Hugel.	Тепер працює авіалінія до Hugel, тож летіть до Hugel дирижаблем.
+You will find the new Job Change Location at ^ff0000 Hugel 208 222 ^000000.	Нове місце зміни професії — ^ff0000 Hugel 208 222 ^000000.
+^804000(You found a tiny line written at the end of the notice.)^000000	^804000(Наприкінці оголошення ви помітили крихітний рядок.)^000000
+I, the Falcon breeder have moved out as well.	Я, розводчик соколів, теж переїхав.
+[Hunter Sherin]	[Мисливиця Шерін]
+Oh, how have you been? It's been a long time, hasn't it?	О, як ти? Давно не бачилися, правда?
+...Wait.	...Зачекай.
+Oops! I'm sorry, I could have sworn that we've met before. Huh. How weird.	Ой! Вибач, я готова була присягтися, що ми вже зустрічалися. Гм. Як дивно.
+[Hunter Guildsman]	[Член Гільдії мисливців]
+Eh? You haven't had enough training as an Archer yet. To become a Hunter, you must gain a certain level of experience as an Archer first.	Га? Ти ще недостатньо натренувався як лучник. Щоб стати Hunter, спершу треба набути певного досвіду лучником.
+Go out and train yourself a bit more. You'll need to be at least Job Level 40 before you'll be ready to become a Hunter. Of course, you can train more than that if you want.	Іди ще потренуйся. Щоб бути готовим стати Hunter, треба щонайменше 40 рівень професії. Звісно, можна тренуватися й більше, якщо хочеш.
+You can't change jobs without using all your skill points. Please use all of your skill points before applying to change jobs~	Не можна змінити професію, не витративши всіх очок навичок. Будь ласка, витрать усі очки навичок, перш ніж подавати заяву~
+a Novice? Wow, you've got a long way ahead of you. I don't think there's much you can do here.	новачок? Ого, у тебе ще довгий шлях попереду. Не думаю, що ти тут багато чого зробиш.
+You have chosen the path of the sword. I can respect the strength of your blade. Of course, from far away, you can't really afford to throw your sword at enemies, can you?	Ти обрав шлях меча. Я поважаю силу твого клинка. Хоча, звісно, здалеку меч у ворогів не пожбурляєш, правда?
+You deal with magic? It must feel great to be able to wield mystic power.	Ти маєш справу з магією? Мабуть, чудово володіти містичною силою.
+Oh, a person who serves God! Nice to meet you. There aren't many people like you that visit this place~ Hehe.	О, слуга Божий! Радий знайомству. Таких, як ти, тут буває небагато~ Хе-хе.
+How's your business coming along?	Як твій бізнес?
+Agh?!	А-а?!
+This place doesn't have anything worth stealing or anyone worth killing!!	Тут нема чого красти й нема кого вбивати!!
+Phew...sometimes it is really hard for being a hunter, you know...	Фух... часом бути мисливцем справді важко, знаєш...
+So how do you like your bohemian life? Yeah, I am envious of you for having so much freedom...	То як тобі богемне життя? Так, я заздрю твоїй свободі...
+Long time no see~ What brings you here? Did your Falcon run away or something?	Давно не бачилися~ Що тебе привело? Сокіл утік абощо?
+I don't really have any official notices from the guild at the moment, so I hope you didn't come here just for that...	Офіційних оголошень від гільдії зараз немає, тож сподіваюся, ти прийшов не лише заради цього...
+You can't apply to change jobs if you still have unused skill points. Use your remaining skill points first.	Не можна подати заяву на зміну професії, якщо лишилися невикористані очки навичок. Спершу витрать їх.
+Hmm... I've been informed that you passed the test. But you don't have the necessary 'Necklace of Wisdom (Penetration)' that proves your accomplishment.	Гм... Мені повідомили, що ти склав тест. Але в тебе немає потрібного «Necklace of Wisdom (Penetration)», що підтверджує твоє досягнення.
+I'll let you change your job, but you must bring back a 'Necklace of Wisdom (Penetration),' no matter what it takes.	Я дозволю тобі змінити професію, але ти маєш принести «Necklace of Wisdom (Penetration)», хоч чого б це коштувало.
+You passed	Ти склав
+the job test?!	тест на професію?!
+Congratulations~!!	Вітаю~!!
+I will now change	Тепер зміню
+your job to a Hunter~	тобі професію на Hunter~
+Tada~ Congratulations!	Та-дам~ Вітаю!
+You look great as a Hunter!!	Ти чудово виглядаєш як Hunter!!
+Become a noble person and become a worthy representative of our Hunter Guild. Show your love of nature as a Hunter~	Стань шляхетною людиною й гідним представником нашої Гільдії мисливців. Показуй свою любов до природи як Hunter~
+And also, here is a little reward for all the effort you put in. It's from me, of course~	А ще ось невеличка нагорода за всі твої зусилля. Від мене, звісно~
+Oh, you're an Archer! It seems as if you've trained enough as an Archer... You came here to become a Hunter, right?	О, ти лучник! Схоже, ти досить натренувався як лучник... Ти прийшов стати Hunter, так?
+Yes. That's what I'm here for.	Так. Я саме для цього тут.
+What are the requirements to change jobs?	Які вимоги для зміни професії?
+....I don't want to change yet.	....Я ще не хочу змінювати.
+I was right! Let me put you on the candidate list. Let's see~*	Я так і знала! Внесу тебе до списку кандидатів. Так~*
+Hmm... Let's start with the interview. Wait and relax a moment. No need to worry, I'll prepare everything~	Гм... Почнімо зі співбесіди. Зачекай і розслабся трохи. Не хвилюйся, я все підготую~
+^3355FF*Gathers and flips through papers*^000000	^3355FF*Збирає й гортає папери*^000000
+^3355FF*Rummage rummage*^000000	^3355FF*Шурх-шурх*^000000
+Here they are: the interview questions~ First of all, my name is 'Sherin.' Nice to meet you!	Ось вони: питання співбесіди~ По-перше, мене звуть «Шерін». Приємно познайомитися!
+Yes~ Let's start now.	Так~ Почнімо.
+No, I'll be back later.	Ні, я прийду пізніше.
+Listen carefully to the scenarios I describe. When I ask a question, you choose an answer. Pretty simple, don't you think?	Уважно слухай ситуації, які я описую. Коли я поставлю питання, обери відповідь. Досить просто, правда?
+I just want to know how you think about life, and why you want to become a Hunter, so there's no need to be nervous.	Я просто хочу знати, як ти дивишся на життя й чому хочеш стати Hunter, тож нервувати не треба.
+You are an Archer, and you don't know where you should go to hunt. What do you do?	Ти лучник і не знаєш, куди піти полювати. Що робиш?
+Scream out loud asking where you should go.	Голосно кричу й питаю, куди йти.
+Quietly ask a person passing by.	Тихо питаю перехожого.
+Wander around alone and search for a place.	Блукаю сам і шукаю місце.
+So you've decided on a place to hunt. You're going to hunt the monsters known as Hodes in the Sograt Desert.	Отже, ти обрав місце для полювання. Ти збираєшся полювати на монстрів Hode в пустелі Sograt.
+But you are in Payon!!	Але ти в Payon!!
+How do you go to the desert?	Як дістатися пустелі?
+Ask a Priest to open a free warp portal.	Попросити священика відкрити безкоштовний портал.
+Use the Kafra service.	Скористатися послугами Kafra.
+Walk with a friend.	Піти пішки з другом.
+There is no Priest to ask for a warp, and no friend is around to walk with you. You must use the Kafra service, but you have no Zeny!	Немає священика, щоб попросити портал, і немає друга, щоб піти разом. Доведеться скористатися Kafra, але в тебе немає Zeny!
+How would you go	Як ти
+about to make the	добудеш
+Zeny that you need?	потрібні Zeny?
+Beg here and there.	Жебракуватиму тут і там.
+Sell items I do not need.	Продам непотрібні речі.
+Hunt at a nearby field.	Полюватиму на сусідньому полі.
+So you finally arrive at the Sograt Desert. But you realize that Hodes are a bit too strong for you to hunt alone.	Нарешті ти в пустелі Sograt. Але розумієш, що Hode для тебе надто сильні, щоб полювати самому.
+What is your	Як ти
+solution to this	вийдеш із цієї
+situation?	ситуації?
+Attack a Hode from the top of a hill.	Атакуватиму Hode з вершини пагорба.
+Go back to town.	Повернуся в місто.
+Attack someone else's Hode.	Атакую чужого Hode.
+Let's say you were having too much trouble hunting Hodes and returned to town. Now you are out of HP and a Priest happens to be around. How would you ask for a Heal?	Скажімо, полювати на Hode було надто важко, і ти повернувся в місто. HP скінчилося, а поруч якраз священик. Як ти попросиш Heal?
+Would it be possible to get a Heal, please?	Чи можна, будь ласка, Heal?
+Heal, please.	Heal, будь ласка.
+Heal me.	Вилікуй мене.
+This time, you found a rare item while you were going through your inventory. You go out to sell the item, and there are many people with stores and chatrooms open.	Цього разу, переглядаючи інвентар, ти знайшов рідкісну річ. Ти йдеш її продати, а довкола багато людей із відкритими крамницями й чатами.
+What is the	Як
+best way to	найкраще продати
+sell your item?	твою річ?
+Scream out loud to everyone in sight.	Голосно кричати всім довкола.
+Open a chatroom and wait.	Відкрити чат і чекати.
+Look to see if anyone already wants it.	Подивитися, чи хтось її вже шукає.
+While you are waiting, someone is begging for items and Zeny. What should you do?	Поки ти чекаєш, хтось жебракує речі й Zeny. Що робити?
+Give some of my items and Zeny.	Дати трохи речей і Zeny.
+Ignore and walk away.	Зігнорувати й піти.
+Tell the person about a good place to hunt.	Підказати добре місце для полювання.
+By now, you decide to go to the Maze by yourself.	Тепер ти вирішуєш піти до Лабіринту сам.
+But on your way, you run	Але дорогою ти
+into someone that is lost.	зустрічаєш когось, хто заблукав.
+Tell them which way to go.	Підказати, куди йти.
+Guide them to their destination.	Провести до місця призначення.
+After meeting this lost person, you decide to get back to hunting. Just then, you find that someone is attacking a boss!	Зустрівши заблукалого, ти вирішуєш повернутися до полювання. Аж тут бачиш, що хтось атакує боса!
+Watch, then attack when asked for help.	Спостерігати й атакувати, коли попросять допомоги.
+Attack and see what happens.	Атакувати й подивитися, що буде.
+Just go back to town.	Просто повернутися в місто.
+You are now very exhausted after your day of hunting. It's time to go back to town.	Після дня полювання ти дуже втомився. Час повертатися в місто.
+But what's this!? You find an expensive item lying on the floor! What should you do with it?	Але що це!? Ти бачиш на землі дорогу річ! Що з нею робити?
+Try to find the owner.	Спробувати знайти власника.
+Just walk by.	Просто пройти повз.
+Okay, this is the end of the test!	Гаразд, на цьому тест закінчено!
+Well done! Your answers show you've got the right outlook on life. You definitely have the right qualities to become a Hunter~	Молодець! Твої відповіді показують правильний погляд на життя. У тебе точно є всі якості, щоб стати Hunter~
+I'm glad to say you've passed the interview~ Now, go to that person in the corner and confirm which item is necessary for your job change test~	Рада повідомити, що ти пройшов співбесіду~ Тепер підійди до тієї людини в кутку й дізнайся, які предмети потрібні для тесту на зміну професії~
+Well, I'm looking at your answers and your score isn't perfect. But I'll let you pass anyway. I don't know what our Guildmaster will think, though.	Що ж, дивлюся на твої відповіді, і результат не ідеальний. Але я все одно тебе пропущу. Не знаю, правда, що скаже наш гільдмайстер.
+Just remember to always keep basic etiquette in mind. Try harder in the following tests and make me happy, okay?	Просто завжди пам'ятай про базовий етикет. Постарайся більше в наступних тестах і порадуй мене, гаразд?
+Hmm... I don't think this'll work out. You can't become a Hunter without knowing basic etiquette.	Гм... Не думаю, що вийде. Не можна стати Hunter, не знаючи базового етикету.
+Think about how you answered the questions one more time. In order to value nature, you must first value your relationship with others.	Подумай ще раз, як ти відповідав на питання. Щоб цінувати природу, спершу треба цінувати стосунки з іншими.
+Then, you'll be more in tune with nature and with other people. It's this kind of harmony that makes the best Hunters.	Тоді ти будеш у злагоді з природою й іншими людьми. Саме така гармонія робить найкращих Hunter.
+when you're ready~	коли будеш готовий~
+Job change	Вимоги
+requirements?	для зміни професії?
+You must be an Archer.	Треба бути лучником.
+Second...	По-друге...
+at least Job Level 40.	щонайменше 40 рівень професії.
+Third...	По-третє...
+You must bring all of the items that will be requested by the guild. You can worry about that later.	Треба принести всі предмети, які попросить гільдія. Про це потурбуєшся пізніше.
+Fourth...	По-четверте...
+You've gotta pass the test administered by the guild. If you have had enough training as an Archer, you should be able to pass the test~	Треба скласти тест від гільдії. Якщо ти досить натренувався як лучник, мав би скласти~
+see you next time~	до наступної зустрічі~
+Welcome back...!	З поверненням...!
+Well, let's start with the interview. This time, carefully think about the answers to each question.	Що ж, почнімо зі співбесіди. Цього разу уважно обдумай відповіді на кожне питання.
+Just give the item to the Demon Hunter, the guy who's all the way to the left in this area~	Просто віддай предмети Мисливцю на демонів, тому хлопцеві, що зовсім ліворуч у цій залі~
+If you decide to become a Hunter, promise to come visit me. I want to see you as a Hunter. You would look great!!	Якщо вирішиш стати Hunter, пообіцяй зайти до мене. Я хочу побачити тебе мисливцем. Ти виглядатимеш чудово!!
+If you decide to become a Hunter, come and visit me, okay? You're pretty, but... You'd be even prettier as a Hunter. Hehe~	Якщо вирішиш стати Hunter, заходь до мене, гаразд? Ти гарненька, але... мисливицею була б іще гарнішою. Хе-хе~
+You weren't able to find the Demon Hunter? That guy is just to the left! Hehe~	Не зміг знайти Мисливця на демонів? Він же просто ліворуч! Хе-хе~
+I want to see you become a Hunter...! Waaah~ I think you'd look great, so please hurry!	Я хочу побачити, як ти станеш Hunter...! У-а-а~ Гадаю, ти виглядатимеш чудово, тож поспішай!
+Hmm, I think you're supposed to visit someone else, not me. Like our Guildmaster who's out for business, you know?	Гм, здається, тобі треба до когось іншого, а не до мене. Наприклад, до нашого гільдмайстра, що поїхав у справах, знаєш?
+I heard he's at the Payon Central Palace... Or in the Archer Village, one of those two places. Try visiting those places and find him, okay?	Чула, він у Центральному палаці Payon... Або в селищі лучників, в одному з двох місць. Спробуй пошукати його там, гаразд?
+Eh? You haven't trained enough as an Archer. To become a Hunter, you need to gain more experience as an Archer first.	Га? Ти недостатньо натренувався як лучник. Щоб стати Hunter, спершу треба набути більше досвіду лучником.
+Well then, go train some more. You must be at least Job Level 40 to be exact. Of course, you can always go higher. See you next time~	Що ж, іди ще потренуйся. Точніше, треба щонайменше 40 рівень професії. Звісно, завжди можна піднятися вище. До наступної зустрічі~
+[Guild Receptionist]	[Реєстратор гільдії]
+Yes, that is correct.	Так, правильно.
+Nope~~(heeheehee)	Ні~~ (хі-хі-хі)
+[Demon Hunter]	[Мисливець на демонів]
+Okay. These are the items you need for the test. Since we provide all the arrows you will be using for this test, we need you to get the materials to make them.	Гаразд. Ось предмети, потрібні для тесту. Оскільки всі стріли для тесту даємо ми, нам потрібні від тебе матеріали для них.
+You see, we're having some financial problems. Let's see, we're short on these items...	Розумієш, у нас фінансові труднощі. Так, нам бракує ось цих предметів...
+Oh right. Our Guildmaster has gone on an official trip to the Payon Central Palace. You have to go visit him because the one that administers the test.	А, точно. Наш гільдмайстер поїхав в офіційну поїздку до Центрального палацу Payon. Тобі треба зайти до нього, бо тест проводить він.
+Alright then, come back to me when you have everything ready~	Гаразд, повертайся до мене, коли все підготуєш~
+Hey, stop messing around.	Гей, годі дуріти.
+Hehehe. I keep telling you, it's not~~	Хе-хе-хе. Кажу ж тобі, ні~~
+Okay, then. These are the items you need for the test. Since we provide all of the necessary arrows you'll use for the test, we need you to get the materials to make them.	Гаразд. Ось предмети, потрібні для тесту. Оскільки всі потрібні для тесту стріли даємо ми, нам потрібні від тебе матеріали для них.
+You see, right now we're having some financial problems. Let's see, we're short on these items...	Розумієш, зараз у нас фінансові труднощі. Так, нам бракує ось цих предметів...
+Leave if you plan to trifle me your petty tricks. Do you not realize that you are toying with ^660000The Demon Hunter^000000?!'	Іди геть, якщо збираєшся гратися зі мною своїми дрібними витівками. Хіба не розумієш, що жартуєш із ^660000Мисливцем на демонів^000000?!'
+You brought all of the necessary materials... You can get directions to the testing area from our Guildmaster who is currently in the Payon Central Palace.	Ти приніс усі потрібні матеріали... Як дістатися місця тесту, дізнаєшся в нашого гільдмайстра, що зараз у Центральному палаці Payon.
+You don't have all	У тебе немає всіх
+of the required materials...	потрібних матеріалів...
+The items you need are	Тобі потрібні
+Come back once you have	Повертайся, коли
+gathered all the items.	збереш усі предмети.
+Hmm? You didn't go to the Guildmaster either in Payon Central Palace or at the Archer Guild? He should be at one of the two places, so go look for him.	Гм? Ти не ходив до гільдмайстра ні в Центральний палац Payon, ні в Гільдію лучників? Він має бути в одному з двох місць, тож іди шукай.
+Ooh. You passed the test. Congratulations~ You should go talk to Sherin now.	О. Ти склав тест. Вітаю~ Тепер поговори з Шерін.
+If you wish to change your job to a Hunter, you must register first.	Якщо хочеш змінити професію на Hunter, спершу треба зареєструватися.
+[Hunter Guildmaster]	[Гільдмайстер мисливців]
+Hmpf. You must be here for the Hunter job test. Let me tell you about the testing process. What would you like to know?	Гм. Ти, мабуть, прийшов на тест Hunter. Розповім про порядок тесту. Що хочеш знати?
+What is the test?	Що за тест?
+What are the passing requirements?	Які умови складання?
+Any warnings?	Є попередження?
+Begin test.	Почати тест.
+You have to hunt down certain monsters with a particular name. But you must avoid all the traps while you're at it.	Треба вполювати певних монстрів із певним ім'ям. Але при цьому оминати всі пастки.
+This is to test your ability to move swiftly and locate targets in various situations.	Це перевіряє, як швидко ти рухаєшся й знаходиш цілі в різних ситуаціях.
+Within the time limit, starting in the 6 o'clock direction of the map, you must hunt the target monsters and then hit the escape switch that will appear in the center of the map.	За відведений час, почавши з напрямку 6 годин карти, треба вполювати цільових монстрів, а тоді натиснути перемикач виходу, що з'явиться в центрі карти.
+You will pass if you are able to escape in the 12 o'clock direction of the map after you hit the switch.	Ти складеш, якщо після натискання перемикача зможеш вибратися в напрямку 12 годин карти.
+Hmm. Warnings... Well, if you fall into a trap, you have to start from the beginning. Also, only one person can take the test at a time.	Гм. Попередження... Що ж, якщо потрапиш у пастку, доведеться починати спочатку. А ще тест проходить лише одна людина за раз.
+I will send you to the testing place. There will be a waiting room, but if someone else is taking the test, you must wait in the chatroom.	Я відправлю тебе на місце тесту. Там буде кімната очікування, але якщо тест проходить хтось інший, треба чекати в чаті.
+If the person in front succeeds, resigns or fails, the next person waiting in the chatroom is sent to the testing area. If nobody is waiting, the test will begin as soon as you enter the chatroom.	Якщо попередник складе, здасться чи провалиться, наступного з чату відправляють на місце тесту. Якщо ніхто не чекає, тест почнеться, щойно ти зайдеш у чат.
+Okay. I'll send you to the testing area right now. Don't blame me if you get lost or confused because you didn't listen to my explanation.	Гаразд. Зараз відправлю тебе на місце тесту. Не вини мене, якщо заблукаєш чи заплутаєшся, бо не слухав моїх пояснень.
+Okay. Best of luck.	Гаразд. Удачі.
+I'll send you right now.	Відправляю просто зараз.
+Well, then. Your arrows are probably still being made, so you can use mine to take the test.	Що ж. Твої стріли, мабуть, ще роблять, тож можеш скористатися моїми для тесту.
+What is an Archer	Навіщо лучник
+visiting me for?	прийшов до мене?
+I wasn't notified about anything in particular from the Hunter Guild. You're not trying to skip the middle part of the Hunter test, are you?	Гільдія мисливців мені нічого особливого не повідомляла. Ти ж не намагаєшся проскочити середню частину тесту Hunter?
+Go gather the items for the test, and come back after you've visited the Hunter Guild.	Іди збери предмети для тесту й повертайся, коли зайдеш до Гільдії мисливців.
+[Hunter]	[Hunter]
+Hmm? Can I help you? If you wish to change jobs, you should visit the person at the Archer Guild, not me.	Гм? Чим допомогти? Якщо хочеш змінити професію, тобі до людини в Гільдії лучників, а не до мене.
+Hmm. You're the Archer that almost gave up on changing jobs. You do have everything ready, right? Then I'll send you to take the test right away.	Гм. Ти той лучник, що мало не відмовився від зміни професії. У тебе ж усе готове, так? Тоді одразу відправлю тебе на тест.
+If you have any	Якщо є
+questions, ask now.	питання, питай зараз.
+You have to hunt down certain monsters with a particular name, but you also avoid all the traps at the same time. This is to test your ability to move swiftly and locate targets in various situations.	Треба вполювати певних монстрів із певним ім'ям і водночас оминати всі пастки. Це перевіряє, як швидко ти рухаєшся й знаходиш цілі в різних ситуаціях.
+Within the given time, you will start at the 6 o'clock direction of the map, hunt the target monsters, and then hit the escape switch that will appear in the center of the map.	За відведений час ти почнеш із напрямку 6 годин карти, вполюєш цільових монстрів, а тоді натиснеш перемикач виходу, що з'явиться в центрі карти.
+I'll send you to the testing place. There is a waiting room, but if someone else is taking the test, you must wait in the chatroom.	Я відправлю тебе на місце тесту. Там є кімната очікування, але якщо тест проходить хтось інший, треба чекати в чаті.
+Okay. Good luck.	Гаразд. Удачі.
+Eh? Why won't I give you Silver Arrows? Don't expect anything when you don't bring any materials.	Га? Чому я не даю тобі Silver Arrow? Не чекай нічого, якщо не приносиш матеріалів.
+Anyway, I believe you've prepared it yourself. Let's begin now.	Хай там як, гадаю, ти підготувався сам. Почнімо.
+Okay. Let's start...	Гаразд. Почнімо...
+Ah, wait a sec.	А, зачекайте.
+Okay!! I hope	Гаразд!! Сподіваюся,
+you will pass this time!	цього разу складеш!
+Then hurry and finish	Тоді швидше закінчуй
+all of your preparations.	усі приготування.
+Wow, you came back in one piece!	Ого, ти повернувся цілим!
+I mean, good job. I'll give you the item which proves that you have passed the test.	Тобто, гарна робота. Дам тобі предмет, що доводить, що ти склав тест.
+Okay, here it is. Now, go back to the Hunter Guild. I have some more business left to do here, but I hope you can become a Hunter soon.	Гаразд, ось він. Тепер повертайся до Гільдії мисливців. У мене тут ще є справи, але сподіваюся, ти скоро станеш Hunter.
+I see you aren't in a hurry to become a Hunter? When I first became a Hunter, I ran around for a month wildly brandishing my bow because I was so happy. Hehe~	Бачу, ти не поспішаєш ставати Hunter? Коли я тільки став мисливцем, то місяць бігав, шалено розмахуючи луком, такий був щасливий. Хе-хе~
+Now, you should go back to the Hunter Guild~	Тепер повертайся до Гільдії мисливців~
+...Can I help you?	...Чим допомогти?
+I'm here for official business and am busy at the moment. If you'll excuse me...	Я тут в офіційній справі й зараз зайнятий. Дозвольте...
+Mmm. I see you're here for the Hunter job test. Let me explain the testing process. What would you like to know?	М-м. Бачу, ти прийшов на тест Hunter. Поясню порядок тесту. Що хочеш знати?
+You have to hunt down certain monsters with a particular name, but you must avoid all of the traps here at the same time.	Треба вполювати певних монстрів із певним ім'ям, але водночас оминати всі тутешні пастки.
+Within the given time, you will start in the 6 o'clock direction of the map, hunt the target monsters, and hit the escape switch that will appear in the center of the map.	За відведений час ти почнеш із напрямку 6 годин карти, вполюєш цільових монстрів і натиснеш перемикач виходу, що з'явиться в центрі карти.
+You will pass if you are able to escape in the 12 o'clock direction of the map when the switch is activated.	Ти складеш, якщо зможеш вибратися в напрямку 12 годин карти, коли перемикач спрацює.
+Mmm. Warnings... Well, if you fall into a trap, you have to start the test over from the beginning. And only one person can take the test at a time.	М-м. Попередження... Що ж, якщо потрапиш у пастку, доведеться починати тест спочатку. І тест проходить лише одна людина за раз.
+If the person currently taking the test passes or fails, the next person waiting in the chatroom is sent to the testing area. If nobody is waiting, the test will begin as soon as you enter the chatroom.	Якщо той, хто проходить тест, складе чи провалиться, наступного з чату відправляють на місце тесту. Якщо ніхто не чекає, тест почнеться, щойно ти зайдеш у чат.
+...Okay. I'll send you to the testing area right now. Don't blame me if you get lost or confused because you didn't listen to the explanation.	...Гаразд. Зараз відправлю тебе на місце тесту. Не вини мене, якщо заблукаєш чи заплутаєшся, бо не слухав пояснень.
+Okay, best of luck.	Гаразд, удачі.
+Well, your arrows are probably still being made, so you can use mine to take the test.	Що ж, твої стріли, мабуть, ще роблять, тож можеш скористатися моїми для тесту.
+Why is an Archer	Навіщо лучник
+visiting me?	прийшов до мене?
+I wasn't notified by the Hunter Guild about anything. You're not trying to skip the middle part of the Hunter test, are you?	Гільдія мисливців мені нічого не повідомляла. Ти ж не намагаєшся проскочити середню частину тесту Hunter?
+Stop by once you have gathered all the items needed for the test.	Заходь, коли збереш усі потрібні для тесту предмети.
+Oh, you must be	О, ти, мабуть,
+a Hunter applicant.	кандидат у Hunter.
+If you wish to change jobs, I think you need to go visit the person at Payon Central Palace.	Якщо хочеш змінити професію, гадаю, тобі треба до людини в Центральному палаці Payon.
+Mmm? Aren't you the Archer who gave up last time? Now you're ready, right? Then I'll send you to the job change area right now.	М-м? Ти ж той лучник, що минулого разу здався? Тепер готовий, так? Тоді одразу відправлю тебе на місце зміни професії.
+If you still	Якщо ще маєш
+have questions,	питання,
+feel free to ask.	питай.
+What are the requirements to pass the test?	Які умови складання тесту?
+Okay, good luck.	Гаразд, удачі.
+I'll send you right now...	Відправляю просто зараз...
+Eh? Why don't I give you any Silver Arrows? Well, you shouldn't expect to get anything when you didn't even bring the materials.	Га? Чому я не даю тобі Silver Arrow? Що ж, не варто чекати нічого, якщо навіть матеріалів не приніс.
+Let's begin.	Почнімо.
+Yes, let's start.	Так, почнімо.
+Ah, wait a moment.	А, хвилинку.
+Okay!! Now...	Гаразд!! Тепер...
+Pass this time!	Склади цього разу!
+you're done with	закінчиш
+your preparations.	приготування.
+Wow. You're back in one piece!	Ого. Ти повернувся цілим!
+I mean, good job. Well then, I'll give you the item which serves as proof that you passed the test.	Тобто, гарна робота. Що ж, дам тобі предмет, що доводить, що ти склав тест.
+Now hurry back to the Hunter Guild, and join us~	А тепер швидше повертайся до Гільдії мисливців і приєднуйся до нас~
+I see you're not in a hurry to become a Hunter. I was running around with joy, wildly brandishing my bow the first month I became a Hunter. Hehe~	Бачу, ти не поспішаєш ставати Hunter. Я перший місяць мисливцем бігав від радощів, шалено розмахуючи луком. Хе-хе~
+They're waiting	На тебе
+for you back	чекають
+at the Hunter Guild.	у Гільдії мисливців.
+What do you want? I'm on an official trip and am busy at the moment. Now if you'll excuse me.	Чого тобі? Я в офіційній поїздці й зараз зайнятий. А тепер, перепрошую.
+Good day. Welcome to the Hunter testing site. The test begins when you enter the next room.	Доброго дня. Ласкаво просимо на місце тесту Hunter. Тест почнеться, коли ви зайдете в наступну кімнату.
+As explained before, hunt 4 or more of the monsters named ^3355FFJob change monster^000000. Upon doing so, a switch in the center of the map will then appear.	Як уже пояснювали, вполюйте 4 чи більше монстрів на ім'я ^3355FFJob change monster^000000. Після цього в центрі карти з'явиться перемикач.
+When you destroy the switch, the exit will appear in the 12 o'clock direction of the map. Complete everything within the given time and escape.	Коли знищите перемикач, у напрямку 12 годин карти з'явиться вихід. Зробіть усе за відведений час і вибирайтеся.
+If you faint in the middle, fall into a trap, or go over the time limit, you'll fail. Then you must then retake the test.	Якщо знепритомнієте посередині, потрапите в пастку чи перевищите час, ви провалитеся. Тоді доведеться складати тест знову.
+We will provide the arrows, so just make sure that you bring a bow. Well, then. Please enter when you are ready.	Стріли надамо ми, тож просто подбайте, щоб у вас був лук. Що ж. Заходьте, коли будете готові.
+Did you mess up?	Не вийшло?
+I'll recover some	Поки що відновлю
+of your HP and SP for now.	трохи HP і SP.
+If it's too hard, it wouldn't hurt to try again next time. Would you like to resign for now?	Якщо надто важко, не завадить спробувати наступного разу. Бажаєте поки що здатися?
+Keep trying.	Пробувати далі.
+Resign.	Здатися.
+Okay. Do your best and become a great Hunter. Please enter the waiting room. If someone is already taking the test, you must wait until that person is done.	Гаразд. Старайтеся й станьте великим Hunter. Будь ласка, зайдіть у кімнату очікування. Якщо тест уже хтось проходить, доведеться чекати, поки ця людина закінчить.
+Very well. I'll send you to Payon. Hope to see you next time. Don't forget to save when you leave.	Добре. Відправлю вас у Payon. Сподіваюся на наступну зустріч. Не забудьте зберегтися, коли підете.
+You shouldn't be here. How about finding the required job change item first?	Вам тут не місце. Може, спершу знайдете потрібний для зміни професії предмет?
+^3355FFThere are 3 buttons	^3355FFНа перемикачі виходу
+on the escape switch.^000000	3 кнопки.^000000
+Escape	Вихід
+Re-test	Перескласти
+^3355FFThe Escape Warp Portal	^3355FFПортал виходу
+has now been activated.^000000	активовано.^000000
+^3355FFCanceling	^3355FFСкасування
+Operation.^000000	операції.^000000
+^3355FFYou will soon be	^3355FFНезабаром вас
+returned to the	повернуть у
+waiting room.^000000	кімнату очікування.^000000
+[Captain Herman]	[Капітан Герман]
+Hm? You're... What is it about you? I've been an honorable Knight for a long time, but I cannot understand this feeling I'm getting from you...	Гм? Ти... Що в тобі таке? Я давно вже шановний лицар, але не можу зрозуміти цього відчуття, яке ти в мені викликаєш...
+May god bless your body and soul, warrior. I hope you will show your courage and protect those who are weaker than you.	Хай Бог благословить твоє тіло й душу, воїне. Сподіваюся, ти виявиш мужність і захищатимеш тих, хто слабший за тебе.
+Ah, a member of our Chivalry.	А, член нашого лицарства.
+I hope you are living up to my expectations. We have vowed to be strong for our kingdom, even if death is upon us...	Сподіваюся, ти виправдовуєш мої сподівання. Ми присягнули бути сильними заради королівства, навіть перед лицем смерті...
+this is the	це
+Prontera Chivalry.	Лицарство Prontera.
+I want to change my job to Swordman.	Я хочу змінити професію на мечника.
+I want to change my job to a Knight.	Я хочу змінити професію на лицаря.
+Just visiting.	Просто завітав.
+A-ha~	Ага~
+A Swordman, you say?	Мечником, кажеш?
+I'm sorry, lad, but you've	Вибач, хлопче, але ти
+I'm sorry, lass, but you've	Вибач, дівчино, але ти
+come to the wrong place!	прийшов не туди!
+This isn't the Swordsman guild, it's the Prontera Chivalry! If you wish to become a Swordman, visit the Swordman Guild located in Izlude.	Це не гільдія мечників, це Лицарство Prontera! Якщо хочеш стати мечником, іди до Гільдії мечників в Izlude.
+Ah, I see that you have great ambition. But you must first become a Swordman before becoming	А, бачу, у тебе великі амбіції. Але спершу треба стати мечником, а вже тоді
+a Knight. One step at a time...	лицарем. Крок за кроком...
+First, visit the Swordman guild in Izlude. Then, come visit us again once you have become a well experienced Swordman.	Спершу зайди до гільдії мечників в Izlude. А тоді приходь до нас знову, коли станеш досвідченим мечником.
+You must have lots of free time. Why don't you go hunt some monsters instead of wandering about aimlessly?	У тебе, мабуть, купа вільного часу. Може, підеш полювати на монстрів, замість безцільно тинятися?
+Welcome. We, the proud Knights of the Prontera Chivalry, will give our lives for king and country! Please enjoy your stay.	Ласкаво просимо. Ми, горді лицарі Лицарства Prontera, віддамо життя за короля й королівство! Будь ласка, почувайтеся як удома.
+Welcome, this is	Ласкаво просимо, це
+the Prontera Chivalry.	Лицарство Prontera.
+A young man who wishes	Юнак, що бажає
+A young lady who wishes	Юна пані, що бажає
+to become a Knight!	стати лицарем!
+Our Prontera Chivalry	Наше Лицарство Prontera
+will assist you.	тобі допоможе.
+First of all, I am the captain of the Prontera Chivalry, Herman Phon Efesirsus. I'm pleased to meet young people eager to join the Prontera Chivalry.	По-перше, я капітан Лицарства Prontera, Герман фон Ефесірсус. Радий зустріти молодь, що прагне вступити до Лицарства Prontera.
+We only accept Swordmen	Ми приймаємо лише мечників
+who are at least Job Level 40.	щонайменше 40 рівня професії.
+We cannot consider applicants that are not yet experienced enough to become Knights.	Кандидатів, які ще недостатньо досвідчені, щоб стати лицарями, ми не розглядаємо.
+Once you apply, and we find	Коли подаси заяву й ми визнаємо
+you eligible, we will begin the job change procedure. Would you	тебе гідним, почнемо процедуру зміни професії. Бажаєш
+like to apply now?	подати заяву зараз?
+Yes, I would like to apply.	Так, хочу подати заяву.
+I'd like to think about it please.	Я б хотів подумати, будь ласка.
+Ah, you are not yet ready to become a Knight! Didn't I specifically mention the Job Level 40 requirement?	А, ти ще не готовий стати лицарем! Хіба я не казав чітко про вимогу 40 рівня професії?
+Of course I understand your strong desire to join us, but now is not the time. Go out and fight some more monsters. We will be here waiting.	Звісно, я розумію твоє палке бажання приєднатися до нас, але зараз не час. Іди ще побийся з монстрами. Ми тут чекатимемо.
+You cannot change jobs if you have unused skill points remaining. Return when you have used	Не можна змінити професію, якщо лишилися невикористані очки навичок. Повертайся, коли витратиш
+all of your skill points.	усі очки навичок.
+Your name is	Тебе звати
+Let me explain the job change procedure. You must visit a series of Knights and pass each	Поясню процедуру зміни професії. Ти маєш відвідати кількох лицарів і скласти
+of their tests.	кожен їхній тест.
+Once all the tests are completed, every Knight involved in your testing will gather and discuss your performance.	Коли всі тести буде складено, усі лицарі, що тебе перевіряли, зберуться й обговорять твої результати.
+The Knights must unanimously approve of you before you can join the Prontera Chivalry. If only one person objects, you must	Лицарі мають одностайно схвалити тебе, перш ніж ти зможеш вступити до Лицарства Prontera. Якщо заперечить хоч один, тобі доведеться
+start over.	почати знову.
+But I believe if you persist with an earnest heart, you shall be acknowledged by the Knights and ultimately recognized as a member of our Chivalry.	Але я вірю, що якщо ти наполегливо йтимеш із щирим серцем, лицарі тебе визнають і зрештою приймуть до нашого лицарства.
+So, let's not waste any more time talking! Go and meet these Knights and begin their tests. Once you have completed all of the tests, come back to me.	Тож не гаймо більше часу на розмови! Іди до цих лицарів і починай їхні тести. Коли складеш усі, повертайся до мене.
+Well, I don't want to pressure you. Take your time and think it over. Return when you are ready to	Що ж, я не хочу тиснути. Не поспішай і подумай. Повертайся, коли будеш готовий
+change jobs, for we will be waiting.	змінити професію, ми чекатимемо.
+Come to think of it, aren't you a Swordman? It looks like you've encountered many foes in battle.	До речі, хіба ти не мечник? Схоже, ти зустрів у бою чимало ворогів.
+You should consider changing jobs to a Knight. Come and talk to me if you are interested.	Тобі варто подумати про зміну професії на лицаря. Якщо цікаво, поговори зі мною.
+your time in	свій час
+looking around.	на огляд.
+Mmm?	М-м?
+what can I do for you?	чим можу допомогти?
+Ah, you don't know	А, ти не знаєш,
+who to visit?	до кого йти?
+I believe the Knights in charge of testing have set an order in which you must visit them. I suppose it helps the testing process.	Здається, лицарі, що проводять тести, встановили порядок, у якому треба до них ходити. Мабуть, так простіше.
+First, go and visit	Спершу зайди до
+Sir Andrew for your first test. Don't be too nervous, he'll explain everything once you talk to him.	сера Ендрю на перший тест. Не надто хвилюйся, він усе пояснить, коли поговориш із ним.
+How are the tests?	Як тести?
+It may be difficult,	Може бути важко,
+but do your best.	але старайся.
+Ah~ You do not know	А~ Ти не знаєш,
+who to visit next?	до кого йти далі?
+It appears that you have finished one test. Let's see. Sir Andrew, who must this Swordman visit next?	Схоже, ти склав один тест. Подивімося. Сере Ендрю, до кого цей мечник має йти далі?
+[Sir Andrew]	[Сер Ендрю]
+I said to	Я ж казав
+visit Sir Siracuse.	іти до сера Сіракуза.
+Funny, I thought I told	Дивно, я думав, що
+you. Did I forget...?	сказав тобі. Невже забув...?
+Did you hear?	Чув?
+Go to Sir Siracuse and take his test. Once you complete his test, do not forget who you're supposed to visit next as well.	Іди до сера Сіракуза й склади його тест. Коли складеш, не забудь, до кого йти далі.
+You've completed two tests.	Ти склав два тести.
+Sir Siracuse, who must this Swordman visit next?	Сере Сіракуз, до кого цей мечник має йти далі?
+[Sir Siracuse]	[Сер Сіракуз]
+Um, who was next...?	Е-е, хто там далі...?
+Right! Sir Windsor!	Точно! Сер Віндзор!
+Head over to	Іди до
+Sir Windsor Benedict for your next test. Listen carefully to the Knights in charge of testing so that you don't feel lost, alright?	сера Віндзора Бенедикта на наступний тест. Уважно слухай лицарів, що проводять тести, щоб не розгубитися, гаразд?
+Sir Windor...?	Сере Віндзоре...?
+Who must this	До кого цей
+Swordman visit	мечник має йти
+next?	далі?
+[Sir Windsor]	[Сер Віндзор]
+...Amy Beatrice.	...Емі Беатріс.
+Ah, go and visit	А, іди до
+Lady Amy and take her test. Make sure you pay attention to who you must go to for your next test.	леді Емі й склади її тест. Неодмінно звертай увагу, до кого йти на наступний тест.
+Lady Amy, who	Леді Емі, до кого
+must this Swordman	цей мечник має
+visit next?	йти далі?
+[Lady Amy]	[Леді Емі]
+I said to visit	Я ж казала йти
+Sir Edmond!	до сера Едмонда!
+Now, go and speak	А тепер іди поговори
+to Sir Edmond. He will	із сером Едмондом. Він
+be in charge of your	проводитиме твій
+next test.	наступний тест.
+Don't you only have to visit one more person? The Knight in	Хіба тобі не лишилося відвідати лише одну людину? Лицар,
+charge of the final test	що проводить останній тест, —
+is Sir Gray Prospheiro.	сер Ґрей Просферо.
+[Sir Edmond]	[Сер Едмонд]
+This world operates according	Цей світ живе за законом
+to the law of cause and effect.	причини й наслідку.
+All will be revealed in the end.	Зрештою все відкриється.
+Be alert and do	Будь пильним і
+your best, as this	старайся, бо це
+is the last test.	останній тест.
+after you have	після того, як
+completed the	складеш
+final test.	останній тест.
+Finish the last test.	Склади останній тест.
+Once that is complete, all the Knights involved in your testing shall gather, and we will evaluate your performance.	Коли його буде складено, усі лицарі, що тебе перевіряли, зберуться, і ми оцінимо твої результати.
+You cannot change jobs if you have unused skill points remaining. Return once you have distributed all your skill points.	Не можна змінити професію, якщо лишилися невикористані очки навичок. Повертайся, коли розподілиш усі очки навичок.
+Oh, have you completed all the tests? But not everyone who completes the tests can	О, ти склав усі тести? Але не кожен, хто склав тести, може
+become a Knight.	стати лицарем.
+During the test we see how loyal, honorable and strong you are. We also see if you were courteous and if you know the value of modesty and reverence.	Під час тесту ми бачимо, наскільки ти вірний, шляхетний і сильний. А ще — чи ти чемний і чи знаєш ціну скромності й шанобливості.
+Through this process, I have also observed your actions. All seven of our opinions will be reflected in the decision of your job change.	Під час цього процесу я теж спостерігав за твоїми діями. Думки всіх сімох буде враховано в рішенні про зміну професії.
+We shall listen	Вислухаймо
+to everyone's thoughts!	думки всіх!
+Andrew, what do you think?	Ендрю, що думаєш?
+I approve!	Схвалюю!
+Having lived as	Того, що прожив
+a Swordsman up	мечником
+until now	досі,
+is enough.	досить.
+This one has	Цей кандидат
+gathered items	зібрав предмети,
+that are troublesome	які важко
+to obtain. I approve!	добути. Схвалюю!
+I believe he will continue to be loyal after becoming a Knight.	Вірю, що він і далі буде вірним, ставши лицарем.
+I believe she will continue to be loyal after becoming a Knight.	Вірю, що вона і далі буде вірною, ставши лицарем.
+What a nice review.	Який гарний відгук.
+Siracuse, what are your thoughts?	Сіракузе, твоя думка?
+Heh, very well. Not quite what	Хе, добре. Не зовсім те,
+I would want, but hopefully will become better in the future.	чого б я хотів, але, сподіваюся, згодом стане краще.
+After becoming a Knight, you must build a good reputation through honor. Ehh... I approve.	Ставши лицарем, треба здобути добру репутацію честю. Е-е... схвалюю.
+Windsor,	Віндзоре,
+what about you?	а ти?
+....Approved.	....Схвалюю.
+he disapproves.	він не схвалює.
+Then, let's listen	Тоді вислухаймо
+to Amy's opinion.	думку Емі.
+Mmm~ He's so polite!	М-м~ Він такий чемний!
+He'll grow to be a wonderful Knight. And he's got such cute widdle cheeeeks~ Hee hee!	З нього виросте чудовий лицар. А які в нього милі щі-і-ічки~ Хі-хі!
+Mmm~ She should be great!	М-м~ Вона буде чудовою!
+She's very courteous and also very cute, so a few more points! Heh~	Вона дуже чемна й ще й дуже мила, тож кілька балів зверху! Хе~
+I shouldn't be saying things like this!	Не варто мені таке казати!
+A strange review,	Дивний відгук,
+but I believe	але, гадаю,
+she approves.	вона схвалює.
+Edmond, speak	Едмонде, кажи
+He seems a little rough, but something bright shines within him. With polish and refinement, his true value will shine forth	Він здається трохи грубуватим, але всередині нього сяє щось світле. Відшліфований, він засяє своєю справжньою цінністю,
+as the sun.	як сонце.
+It's difficult to see, but there is a spiritual beauty within her. With polish and refinement, her true value will glow as resplendently	Це важко помітити, але в ній є духовна краса. Відшліфована, вона засяє своєю справжньою цінністю так яскраво,
+as the moon.	як місяць.
+Lastly...	І наостанок...
+Gray. I would like	Ґрею. Хочу
+to hear your thoughts.	почути твою думку.
+[Gray]	[Ґрей]
+A young gentleman coming here with the determination to become a Knight is enough...	Того, що юнак прийшов сюди з рішучістю стати лицарем, досить...
+A young lady coming here with the determination to become a Knight is enough...	Того, що юна пані прийшла сюди з рішучістю стати лицарем, досить...
+Everyone	Усі
+has approved.	схвалили.
+No one has opposed.	Ніхто не заперечив.
+Then I shall tell	Тоді скажу
+you my opinion.	свою думку.
+My decision is...	Моє рішення...
+I approve.	Схвалюю.
+You may not have finished all the tests perfectly, but you have all the necessary qualities to become	Можливо, ти склав не всі тести ідеально, але маєш усі якості, потрібні, щоб стати
+a Knight.	лицарем.
+I hereby declare	Цим оголошую
+you a member of	тебе членом
+Protect the weak and	Захищай слабких і
+live with honor.	живи з честю.
+We have prepared a small gift to congratulate you on your job change. Please use it when you are in battle as you honorably protect others.	Ми підготували невеличкий подарунок, щоб привітати тебе зі зміною професії. Користуйся ним у бою, шляхетно захищаючи інших.
+Go forth!	Вперед!
+The future of	Майбутнє
+Rune-Midgard	Rune-Midgard
+rests on your	лежить на твоїх
+shoulders!	плечах!
+a member of	член
+the Chivalry.	лицарства.
+You must work diligently to gather food as well as save zeny to buy equipment. Save everything you	Треба старанно запасати їжу й заощаджувати zeny на спорядження. Зберігай усе, що
+find in battle, even the smallest Jellopy.	знаходиш у бою, навіть найменший Jellopy.
+But it's not good	Але бути надто
+to be too greedy.	жадібним недобре.
+After all, we are Knights.	Зрештою, ми лицарі.
+Hey there,	Привіт,
+little Novice.	маленький новачку.
+You might that you're	Можливо, ти зараз
+weak right now, but someday	слабкий, але колись
+you'll become stronger.	станеш сильнішим.
+Dream of a bright future, and go look forward on the path that you choose to take.	Мрій про світле майбутнє й іди вперед обраним шляхом.
+We, the members of the	Ми, члени
+Prontera Chivalry, are putting our best effort in protecting peace in this world.	Лицарства Prontera, щосили бережемо мир у цьому світі.
+Even during the battles we face each and every day, we dream of	Навіть у боях, які ми ведемо щодня, ми мріємо про
+a bright future that is to come.	світле майбутнє, що прийде.
+May I help you	Чим можу допомогти
+I would like to take the test.	Я хотів би скласти тест.
+You wish	Ти бажаєш
+to become a Knight.	стати лицарем,
+correct?	так?
+I am a Knight of	Я лицар
+the Prontera Chivalry,	Лицарства Prontera,
+Andrew Shylock.	Ендрю Шайлок.
+your first test.	твій перший тест.
+I will be testing your sense of loyalty. Every Knight must possess this virtue. For this exam, you will be gathering prizes from	Я перевірю твою вірність. Кожен лицар має мати цю чесноту. Для цього іспиту ти збиратимеш трофеї
+the battlefield.	з поля бою.
+Hold on there.	Зачекай.
+You look like you've	Схоже, ти
+mastered being	досконало опанував
+a Swordsman.	професію мечника.
+Impressive...!	Вражає...!
+On second thought,	Якщо подумати,
+I don't think your	гадаю, твою
+loyalty needs to	вірність перевіряти
+be tested.	не треба.
+Please go to my fellow Knight, Sir Siracuse, as he will give you your next test. Well done in mastering the Swordman job.	Будь ласка, іди до мого товариша-лицаря, сера Сіракуза, він дасть тобі наступний тест. Молодець, що опанував професію мечника.
+Without	Без
+further ado,	зайвих слів,
+let's begin!	почнімо!
+Go and gather the	Іди й збери
+following items...	такі предмети...
+I shall be	Я чекатиму
+waiting here for	тут, поки ти
+you to bring the	принесеш
+items I've listed.	перелічені предмети.
+Did you gather	Ти зібрав
+all the items?	усі предмети?
+Let's check and see...	Подивімося...
+Perfect! We appreciate your effort in gathering these items. Thesee will be used to support the Chivalry's finances.	Ідеально! Цінуємо твої зусилля зі збору цих предметів. Вони підуть на підтримку фінансів лицарства.
+Please visit my fellow Knight, Sir Siracuse, and continue the tests with the dedication and loyalty you've shown to me this day.	Будь ласка, іди до мого товариша-лицаря, сера Сіракуза, і продовжуй тести з тією відданістю й вірністю, які ти сьогодні показав мені.
+I think you're	Гадаю, тобі ще
+still missing some	бракує кількох
+items. In case you	предметів. Якщо ти
+forgot, let me	забув, дозволь
+remind you...	нагадати...
+Now, please take this test seriously and with sincerity.	А тепер, будь ласка, постав до цього тесту серйозно й щиро.
+Now, I'll be waiting for you	Що ж, я чекатиму, поки ти
+to complete this task.	виконаєш це завдання.
+Did you have something you needed to ask me? You should go and take the next test. Hurry, Sir Siracuse is waiting for you~	Ти хотів щось у мене спитати? Тобі треба йти на наступний тест. Швидше, сер Сіракуз на тебе чекає~
+You must have finished all the tests. Good job! You should go see our Captain so that we can all give our evaluation.	Схоже, ти склав усі тести. Молодець! Іди до нашого капітана, щоб ми всі дали оцінку.
+Did you have something you needed to ask me? You should go and take your next test. Do your best.	Ти хотів щось у мене спитати? Тобі треба йти на наступний тест. Старайся.
+I know you can do it!	Я знаю, ти зможеш!
+The Chivalry's been	Лицарство
+doing pretty well.	почувається непогано.
+We've been	Ми перевіряємо
+testing new members,	нових членів,
+but not all of them	але не всі вони
+show as much promise	подають такі надії,
+as you.	як ти.
+I hope these new recruits all behave themselves, and don't	Сподіваюся, усі ці новобранці поводитимуться гідно й не
+bring shame to the Chivalry.	ганьбитимуть лицарство.
+If you catch any of the new guys acting in a way unbecoming of a Knight, scold them for me please?	Якщо побачиш, що хтось із новеньких поводиться не по-лицарськи, насвари їх за мене, гаразд?
+What is a Novice	Що тут робить
+doing here?	новачок?
+Are you interested in becoming a Knight? You just can't change into a Knight from a Novice, you know.	Хочеш стати лицарем? Просто так із новачка лицарем не станеш, знаєш.
+First, you have	Спершу треба
+to become a well	стати досвідченим
+experienced Swordman	мечником,
+before you can consider	а вже тоді думати
+becoming a Knight.	про лицарство.
+Offense and defense.	Атака й захист.
+Is there a way to have both without compromising one or the other?	Чи можна мати і те, і те, не жертвуючи жодним?
+Two-handed weapons greatly	Дворучна зброя дуже
+improve your offense but decrease your defenses. Is there something that can overcome this weakness?	посилює атаку, але знижує захист. Чи є щось, що може подолати цю ваду?
+A weapon or some sort	Така зброя чи якась
+of technique like that	техніка дуже
+would help Knights greatly...	допомогла б лицарям...
+Do you have	Ти хочеш
+something to	щось у мене
+ask me?	спитати?
+I would like to take the test to change jobs.	Я хотів би скласти тест на зміну професії.
+Oh, to become	О, стати
+a Knight? Come to	лицарем? До речі, хіба
+think of it, aren't	ти не той
+you the guy that	хлопець, що
+you the girl that	та дівчина, що
+just applied?	щойно подав заяву?
+Your name was	Тебе звали
+But, before you come to me, you must visit the others. The way	Але, перш ніж прийти до мене, треба відвідати інших. Як
+I see it, you haven't proven that you know the basics. But I'll	на мене, ти ще не довів, що знаєш основи. Але я
+reconsider once you	передумаю, коли ти
+pass the first test.	складеш перший тест.
+It's just that	Просто в тебе
+you had that	був такий
+look on your	вираз
+face.	обличчя.
+Aren't you supposed to be taking Andrew's test? You can't just skip that, you know! All of our tests are important.	Хіба ти не мав складати тест Ендрю? Його не можна просто пропустити, знаєш! Усі наші тести важливі.
+Speak to Sir Andrew first.	Спершу поговори із сером Ендрю.
+My test for you will come after you've finished his test.	Мій тест буде після того, як складеш його.
+Sir Andrew sent me to take your test.	Сер Ендрю послав мене до вас на тест.
+I see, you've passed the first test. Very well, I'll make some time for you. Let me introduce myself. My name is James Siracuse.	Ясно, ти склав перший тест. Добре, знайду для тебе час. Дозволь відрекомендуватися. Мене звуть Джеймс Сіракуз.
+This test will measure how much you know about Knighthood. More importantly, I want to know your thoughts about honor.	Цей тест покаже, скільки ти знаєш про лицарство. А головне — я хочу знати твої думки про честь.
+Don't be nervous, I won't keep you too long. These will be quick questions. Plus, you still have to see the others, right?	Не нервуй, я тебе надовго не затримаю. Питання будуть швидкі. До того ж тобі ще треба до інших, так?
+let's begin.	почнімо.
+Please answer	Будь ласка, відповідай
+promptly.	швидко.
+A Knight must possess great strength, defense, speed, and the skill to wield a Two-Handed Sword. Which of the following weapons are not affected by the Two Hand Quicken skill?	Лицар має мати велику силу, захист, швидкість і вміння володіти дворучним мечем. На яку з цих зброй не впливає навичка Two Hand Quicken?
+Broadsword	Broadsword
+Wrong!	Неправильно!
+That's a Two-Handed Sword!	Це дворучний меч!
+Are you sure you want to be a Knight? You don't even know the basics...	Ти певен, що хочеш бути лицарем? Ти навіть основ не знаєш...
+If you're not sure about anything, go into town and ask any Knight. You need to learn more about Knights before applying for the job!	Якщо в чомусь не певен, іди в місто й спитай будь-якого лицаря. Треба більше дізнатися про лицарів, перш ніж подавати заяву!
+Good, now let me ask about some skills. Which of the following is not necessary to learn Bowling Bash?	Добре, тепер спитаю про навички. Що з наведеного не потрібне, щоб вивчити Bowling Bash?
+Two Handed Sword Mastery Lv.5	Two Handed Sword Mastery 5 рів.
+Magnum Break Lv.3	Magnum Break 3 рів.
+Provoke Lv.10	Provoke 10 рів.
+Bash Lv.10	Bash 10 рів.
+You need that to learn Bowling Bash! You should learn more about the Knight class before applying for the job!	Це потрібно, щоб вивчити Bowling Bash! Дізнайся більше про професію лицаря, перш ніж подавати заяву!
+Knights can also use Spears, unlike other jobs, and have skills related to Spears as well. What skills are not necessary to learn the skill Brandish Spear?	Лицарі, на відміну від інших професій, можуть користуватися списами й мають пов'язані з ними навички. Які навички не потрібні, щоб вивчити Brandish Spear?
+Pierce Lv.5	Pierce 5 рів.
+Spear Stab Lv.3	Spear Stab 3 рів.
+Spear Boomerang Lv.3	Spear Boomerang 3 рів.
+Peco Peco Ride Lv.1	Peco Peco Ride 1 рів.
+Wrong! You need to learn that to learn Brandish Spear! How can you not know about Knights if you want to become one?	Неправильно! Це треба, щоб вивчити Brandish Spear! Як можна не знати про лицарів, якщо хочеш ним стати?
+If you aren't sure about anything, go into town and ask any Knight	Якщо в чомусь не певен, іди в місто й попроси допомоги в будь-якого лицаря.
+for help. Come back after you've learned more about Knights.	Повертайся, коли більше дізнаєшся про лицарів.
+Some Spears also have magical attributes, just like spells. Of the following, which can attack a Nightmare, which has the Ghost attribute?	Деякі списи, як і закляття, мають магічні стихії. Який із цих може атакувати Nightmare стихії Привида?
+Wrong! You'll be doing absolutely no damage with that type of Spear! Come back after you've learned more about Knights!	Неправильно! Таким списом ти не завдаси жодної шкоди! Повертайся, коли більше дізнаєшся про лицарів!
+If you have a question, just ask any Knight in town. This is basic knowledge for us!	Якщо є питання, просто спитай будь-якого лицаря в місті. Це для нас базові знання!
+When you become a Knight you can ride a Peco Peco. However, your attack speed decreases once you're mounted on a Peco Peco.	Ставши лицарем, можна їздити на Peco Peco. Однак верхи на Peco Peco швидкість атаки знижується.
+But, you can counter this speed decrease as you learn the Cavalier Mastery skill. What percentage of your normal attack speed will you have after learning Level 3 Cavalier Mastery?	Але це зниження можна компенсувати, вивчивши навичку Cavalier Mastery. Скільки відсотків звичайної швидкості атаки в тебе буде після Cavalier Mastery 3 рівня?
+70 % of normal attack speed	70 % звичайної швидкості атаки
+80 % of normal attack speed	80 % звичайної швидкості атаки
+90 % of normal attack speed	90 % звичайної швидкості атаки
+100 % of normal attack speed	100 % звичайної швидкості атаки
+Don't bother riding a Peco Peco if you don't know about Cavalier Mastery!	Нема чого їздити на Peco Peco, якщо не знаєш про Cavalier Mastery!
+You better come back after you've learned a little more about Knights!	Краще повертайся, коли трохи більше дізнаєшся про лицарів!
+I'm pretty sure you know a decent amount about Knights. Now, let me ask you some personal questions about Knights.	Певен, про лицарів ти знаєш непогано. А тепер поставлю кілька особистих питань про лицарів.
+What should you do when you run into a Novice asking for help in town?	Що робити, коли в місті до тебе звертається новачок по допомогу?
+Tell the Novice of a reasonable hunting area.	Підказати новачкові відповідне місце для полювання.
+Let the Novice fight while you take the damage.	Хай новачок б'ється, а ти приймаєш шкоду.
+Give the Novice a bunch of Zeny and items.	Дати новачкові купу Zeny й речей.
+Of course, even a Novice needs to learn how to be independent. Giving good guidance to Novices is one of the best things we can do.	Звісно, навіть новачок має вчитися самостійності. Добре наставляти новачків — одна з найкращих речей, які ми можемо робити.
+You have the wrong idea. Do you really believe that is helping the Novice? Give a man a fish, he will eat for a day. Teach him to fish, he will eat for a lifetime!	Ти неправильно думаєш. Ти справді вважаєш, що це допомагає новачкові? Дай людині рибу — і вона буде сита день. Навчи її рибалити — і вона буде сита все життя!
+Do you really believe that this will truly help the poor Novice? It's generous but, they will not know the true value of zeny and items until they earn it themselves.	Ти справді вважаєш, що це допоможе бідному новачкові? Це щедро, але вони не знатимуть справжньої ціни zeny й речей, поки не заробляють їх самі.
+Now, how should	А як треба
+you act within	поводитися
+a party?	в групі?
+Protect everyone in the front of the battle.	Захищати всіх на передовій.
+Gather monsters and destroy them at once.	Зібрати монстрів і знищити їх разом.
+Get as many items possible, at all cost.	Збирати якомога більше речей, будь-що.
+That's it! Our strength and attacks are very important in a party. All Knights should engage in a battle with that mindset.	Саме так! Наша сила й атаки дуже важливі в групі. Кожен лицар має йти в бій із таким настроєм.
+Are you crazy? Don't you realize the flaw in that kind of thinking? You can't control large mobs. What if they kill you? Who will protect the innocent?	Ти здурів? Хіба не бачиш ваду такого мислення? Великих зграй не втримаєш. А якщо тебе вб'ють? Хто тоді захистить невинних?
+I see your greed and we will have none of it here! It seems you do not truly care for others!	Я бачу твою жадібність, і тут їй не місце! Схоже, тобі насправді байдуже до інших!
+what's the most	яка найважливіша
+important value	цінність, що має
+a Knight must have?	бути в лицаря?
+Honor	Честь
+Wealth	Багатство
+Status	Статус
+Right, above all else, Knights must be honorable! We live and die for honor! Always keep that in mind.	Так, понад усе лицарі мають бути шляхетними! Ми живемо й помираємо заради честі! Завжди пам'ятай це.
+You're scum! You strive to become a Knight for personal wealth? Get lost! We will not accept someone like you in our Chivalry!	Ти покидьок! Хочеш стати лицарем заради особистого багатства? Геть! Таких, як ти, у нашому лицарстві не буде!
+So you're trying to become famous through the Chivalry? That's pathetic. We won't accept someone like you in our Chivalry!	То ти хочеш прославитися через лицарство? Жалюгідно. Таких, як ти, у нашому лицарстві не буде!
+end of my test.	кінець мого тесту.
+For your next	На наступний
+test, please go	тест іди, будь ласка,
+see Sir Windsor.	до сера Віндзора.
+He's very quiet,	Він дуже мовчазний,
+but don't let that	але хай тебе це
+get to you.	не бентежить.
+You again?	Знову ти?
+I wish to take the test again.	Я хочу перескласти тест.
+prepared this time?	цього разу підготувався?
+here we go again...	ну, знову почнімо...
+You already took my test, didn't you? You're done here. You should go visit Sir Windsor now...	Ти ж уже складав мій тест, так? Тут ти закінчив. Тепер іди до сера Віндзора...
+You finished	Ти склав
+everyone else's	і тести всіх
+tests as well?	інших?
+go and see the	іди до
+captain. We'll all	капітана. Ми всі
+be there to evaluate	будемо там оцінювати
+your performance.	твої результати.
+Hey again.	Знову привіт.
+Did you need something?	Тобі щось потрібно?
+Sorry, but I'm busy at the moment. You should go and finish the rest of your tests.	Вибач, але зараз я зайнятий. Іди закінчуй решту тестів.
+Protect.	Захищати.
+...Go play	...Іди гратися
+outside.	надвір.
+...Hmpf.	...Гм.
+...It's not my turn.	...Не моя черга.
+.....What?	.....Що?
+...Follow me.	...За мною.
+...Fine.	...Добре.
+...This way.	...Сюди.
+...Talk to	...Поговори з
+the captain.	капітаном.
+...You're	...Тут ти
+done here.	закінчив.
+...Question?	...Питання?
+What kind of test is this?	Що це за тест?
+How do I take the test?	Як скласти тест?
+I'd like to leave.	Я хотів би піти.
+...You fight monsters.	...Б'єшся з монстрами.
+...Kill them all.	...Убий усіх.
+...Three stages.	...Три етапи.
+Beat them all.	Здолай усіх.
+......3 minutes	......3 хвилини
+for each stage.	на кожен етап.
+...Go in the	...Іди в
+waiting room.	кімнату очікування.
+...Then it	...Тоді
+will begin.	почнеться.
+...You have to wait	...Якщо хтось складає,
+if someone is testing.	треба чекати.
+...You can go in	...Можеш зайти
+after that person.	після нього.
+...On to	...На
+the next level.	наступний рівень.
+...One stage left.	...Лишився один етап.
+...Very good.	...Дуже добре.
+...Go talk to	...Тепер іди до
+Amy Beatrice now.	Емі Беатріс.
+I wonder, why	Цікаво, чого
+have you come	ти прийшов
+to visit me?	до мене?
+You're not having	У тебе ж немає
+trouble as a Knight,	труднощів як у лицаря,
+are you? Well, I think	так? Ну, як на мене,
+you're doing well~	ти справляєшся добре~
+Of course~	Звісно~
+You're a member of	Ти член
+the Prontera Chivalry~	Лицарства Prontera~
+Aww~	О-о~
+What a cute	Який милий
+little Novice!	маленький новачок!
+Soooooo cute!	Та-а-акий милий!
+Are you interested	Хочеш згодом
+in becoming a Knight	стати лицарем?
+later on? You'd be	З тебе вийшов би
+a great Knight~	чудовий лицар~
+Remember, you're	Пам'ятай, ти
+going to be a Knight,	станеш лицарем,
+alright? Promise?	гаразд? Обіцяєш?
+We're only Knights,	Ми лише лицарі,
+but hope you enjoy	але сподіваюся, тобі
+your stay here.	тут сподобається.
+Ooh, you're	О-о, ти
+a Swordsman...?	мечник...?
+Did you come to	Ти прийшов
+change jobs to	змінити професію на
+a Knight?	лицаря?
+To apply, talk	Щоб подати заяву,
+to the captain	поговори з капітаном
+all the way over	он там,
+there. Hee hee~	у кінці. Хі-хі~
+Why did you	Чого ти
+come to Amy?	прийшов до Емі?
+You applied to change jobs! Okay! You'll soon be a Knight with that kind of determination!	Ти подав заяву на зміну професії! Гаразд! З такою рішучістю ти скоро станеш лицарем!
+You have to go	Тобі треба спершу
+to the other Knights	до інших лицарів,
+before talking to Amy.	а вже тоді до Емі.
+I'd love to test	Я б охоче перевірила
+you from the beginning,	тебе з самого початку,
+but I'm not allowed to.	але мені не можна.
+Sir Windsor told me to--	Сер Віндзор сказав мені--
+No need to say	Більше нічого
+anything more.	не кажи.
+Welcome! It's time	Ласкаво просимо! Час
+to take Amy's test!	складати тест Емі!
+My name is Amy Beatrice,	Мене звуть Емі Беатріс,
+a proud Lady Knight of the Prontera Chivalry. Amy's test will test your etiquette as a Knight~	горда лицарка Лицарства Prontera. Тест Емі перевірить твій етикет як лицаря~
+I'll tell you a story and you choose an answer whenever	Я розповідатиму історію, а ти обиратимеш відповідь щоразу,
+I ask a question. Your etiquette will be judged on your answers.	коли я поставлю питання. Твій етикет оцінять за відповідями.
+So listen carefully	Тож слухай уважно
+and answer as if you're	й відповідай так, ніби
+already a Knight, okay?	ти вже лицар, гаразд?
+Then,	Отже,
+You are a Knight and you are looking for a party in Morroc.	Ти лицар і шукаєш групу в Morroc.
+How would you go about doing so?	Як ти це зробиш?
+Shout out that you are looking for a party.	Прокричу, що шукаю групу.
+Open a chat room and wait.	Відкрию чат і чекатиму.
+Look for people seeking Knights.	Шукатиму тих, хто шукає лицаря.
+You have formed a party with equal leveled players. There's a Priest, a Wizard, a Hunter, an Assassin, and a Blacksmith...	Ти зібрав групу з гравцями свого рівня. Там Priest, Wizard, Hunter, Assassin і Blacksmith...
+The six of you decide to go hunt and have decided to go to the Pyramids.	Ви вшістьох вирішили піти полювати й обрали Піраміди.
+You reach Level 4	Ти з групою дійшов
+of the Pyramids	до 4 рівня
+with your party.	Пірамід.
+What should you do?	Що робити?
+Check out the area and plan ahead.	Оглянути місцевість і спланувати.
+Gather monsters for your party members.	Збирати монстрів для членів групи.
+Lead the party slowly at the front.	Повільно вести групу попереду.
+But some rude players came with a group of monsters and disappeared! What should you do?	Але якісь нечемні гравці привели зграю монстрів і зникли! Що робити?
+Keep the monsters from reaching the party.	Не підпускати монстрів до групи.
+Defend while the party retreats.	Оборонятися, поки група відступає.
+Run away on your Peco Peco.	Утекти на своєму Peco Peco.
+Luckily, you all lived through the crisis. But as you walk, you find a person, who is not in your party, collapsed on the ground.	На щастя, ви всі пережили кризу. Але, ідучи далі, ти бачиш людину не з твоєї групи, що впала на землю.
+The person is asking politely for help. What should you do?	Людина чемно просить допомоги. Що робити?
+Ask your party's Priest to help.	Попросити священика групи допомогти.
+Say you will help for Zeny.	Сказати, що допоможеш за Zeny.
+Ignore and move on.	Зігнорувати й іти далі.
+You must bid farewell to your party members because you must go somewhere else.	Тобі треба попрощатися з групою, бо мусиш іти деінде.
+But you find	Але ти знаходиш
+a rare item during	рідкісну річ у
+the battle. What	бою. Що
+should you do?	робити?
+Give it to who deserves it the most.	Віддати тому, хто найбільше заслуговує.
+Pretend like nothing happened and keep it.	Вдати, що нічого не сталося, й залишити собі.
+Decide with party who gets it.	Вирішити з групою, кому вона дістанеться.
+You end up with the item and you go to Prontera to sell it. There are many people with shops and chat rooms opened selling items.	Річ лишається в тебе, і ти йдеш продати її в Prontera. Там багато людей із відкритими крамницями й чатами.
+What should you	Що робити,
+do to sell your item?	щоб продати річ?
+Shout out loud to everyone.	Голосно кричати всім.
+Inquire if there is anyone that is interested.	Спитати, чи хтось зацікавлений.
+While you are waiting,	Поки ти чекаєш,
+someone comes and begs	хтось підходить і жебракує
+for items and zeny.	речі й zeny.
+Give them some Zeny and items.	Дати трохи Zeny й речей.
+Simply ignore them.	Просто зігнорувати.
+Give suggestions for a place to hunt.	Порадити місце для полювання.
+Now you decide to go to the Hidden Temple by yourself. You happily ride on your Peco Peco.	Тепер ти вирішуєш піти до Hidden Temple сам. Ти радісно їдеш на своєму Peco Peco.
+But you run into	Але зустрічаєш
+someone that is lost.	когось, хто заблукав.
+Tell the person how to reach the exit.	Підказати, як дістатися виходу.
+Lead the person to the exit.	Провести до виходу.
+Give a Butterfly Wing.	Дати Butterfly Wing.
+You've been hunting for a while, and now you're low on HP!	Ти довго полюєш, і тепер HP мало!
+It's red now, which is very dangerous.	Воно вже червоне, це дуже небезпечно.
+Ah, then a Priest	А, тут якраз
+happens to walk by.	проходить священик.
+How would you ask	Як ти попросиш
+the Priest for a Heal?	у священика Heal?
+Would it be possible to get a heal please?	Чи можна, будь ласка, Heal?
+Can I have a heal?	Можна мені Heal?
+Heal plz!!	Хіл плз!!
+You are now very	Ти дуже
+exhausted and it's time	втомився, і час
+to go back to town.	повертатися в місто.
+You then find	Тут ти знаходиш
+a rare item on	рідкісну річ
+the street.	на вулиці.
+What should	Що
+you do?	робити?
+Pick it up and keep it.	Підібрати й залишити собі.
+Ask around to find the owner.	Розпитати, щоб знайти власника.
+Simply walk by.	Просто пройти повз.
+that was the	це був
+end of my test!	кінець мого тесту!
+Well done, that kind of mentality is needed for a Knight! For your next test, visit Sir Edmond, please~	Молодець, саме таке мислення потрібне лицарю! На наступний тест іди, будь ласка, до сера Едмонда~
+I'll have nice comments about you for the captain. Do well on the tests you have left, okay?	Я скажу про тебе капітанові гарні слова. Добре склади решту тестів, гаразд?
+Well, it wasn't perfect,	Що ж, не ідеально,
+but I think you know enough	але, гадаю, ти достатньо
+about etiquette to be	знаєш етикет, щоб бути
+a fine Knight.	добрим лицарем.
+Now, it's time for you to go to Sir Edmond for your next test. Do well on the rest of your tests. You better promise~	Тепер час іти до сера Едмонда на наступний тест. Добре склади решту тестів. Обіцяй~
+To be honest, I don't think your attitude is good enough to be a Knight quite yet.	Чесно кажучи, гадаю, твоє ставлення ще не дотягує до лицарського.
+If you really act like that, everyone will think Knights are rude! Think about how you answered my questions and come again later.	Якщо ти справді так поводитимешся, усі вважатимуть лицарів грубіянами! Подумай, як ти відповідав, і приходь пізніше.
+I'll let you	Я дозволю тобі
+retake the test, okay?	перескласти тест, гаразд?
+Mmm~?	М-м~?
+Have you learned	Ти зрозумів,
+what you did wrong	що зробив не так
+last time? If you	минулого разу? Якщо
+fail again, I'm going	знову провалишся, я
+to be mad!	розсерджуся!
+and answer as if you	і відповідай так, ніби
+are a Knight.	ти лицар.
+You have to go to	Тобі треба до
+Sir Edmond for your	сера Едмонда на
+next test, okay?	наступний тест, гаразд?
+everyone to decide	щоб усі вирішили
+on your job change!	щодо зміни професії!
+Let's go talk to our	Ходімо поговоримо з нашим
+captain. Don't worry	капітаном. Не хвилюйся
+too much. It should	надто. Усе має
+be okay.	бути гаразд.
+You still have	Тобі ще треба
+other tests to take.	скласти інші тести.
+Hurry and finish~	Швидше закінчуй~
+Think of your	Уяви свій розум
+mind as if it were	як воду,
+flowing water.	що тече.
+Flowing water	Вода, що тече,
+avoids obstacles,	оминає перешкоди,
+going on its way...	продовжуючи свій шлях...
+Knights must be	Лицарі мають
+able to pass things,	вміти все проходити,
+like calm water, in	як спокійна вода, в
+any situation.	будь-якій ситуації.
+Trees with deep roots don't sway with the wind. The fact that powerful skills must be built on strong basics is immutable...	Дерева з глибоким корінням не гойдаються від вітру. Те, що потужні навички мають спиратися на міцні основи, незмінне...
+Your future	Твоє майбутнє
+can even be	може вирішитися
+decided now...	навіть зараз...
+Everything in this world exists in harmony. Living without disrupting this harmony is the right way to live...	Усе в цьому світі існує в гармонії. Жити, не порушуючи цієї гармонії, — правильний шлях...
+Those with ominous thoughts will only dream such dreams. It's better to have no dreams at all than to have dreams of sadness and despair.	Тим, у кого зловісні думки, сняться лише такі сни. Краще не мати снів зовсім, ніж мати сни про смуток і відчай.
+What is it...	Що таке...
+Wandering Swordman?	Мандрівний мечнику?
+A seed must first be nestled	Зерно спершу має лягти
+in the earth before the seed may sprout. Then, the sprout must grow leaves before its buds blossom into flowers...	в землю, перш ніж прорости. Тоді паросток має пустити листя, перш ніж бруньки розквітнуть квітами...
+If not...	Інакше...
+The flower will	Квітка буде
+be incomplete.	неповною.
+Go to the others	Спершу йди до інших,
+first, so that you	щоб ти
+may find your path...	знайшов свій шлях...
+The life that you	Життя, якого ти
+want will soon be	хочеш, скоро постане
+before your eyes.	перед твоїми очима.
+Everything will	Усе прийде
+come in perfect	в досконалому
+order.	порядку.
+Wandering Swordman.	Мандрівний мечнику.
+Lady Amy sent me.	Мене прислала леді Емі.
+It is now time to take my test. Please do your best, as you have done on the other tests.	Тепер час складати мій тест. Будь ласка, старайся, як і на інших тестах.
+Edmond Groster.	Едмонд Ґростер.
+I am a member of	Я член
+Knights are in the position for others to follow. Therefore, you must modestly think about the world's order and have the personality to fit the role you will play.	Лицарі — ті, за ким ідуть інші. Тож ти маєш скромно розмірковувати про порядок світу й мати вдачу, що пасує до ролі, яку гратимеш.
+You must not make careless decisions. Your will should bend as the reeds or be as firm as stone when the situation calls for it.	Не можна ухвалювати необдуманих рішень. Твоя воля має гнутися, як очерет, або бути твердою, як камінь, коли того вимагає ситуація.
+You must not kill monsters without reason and not take joy in doing so. Take this time to quietly think about this on your own...	Не можна вбивати монстрів без причини й радіти цьому. Використай цей час, щоб тихо поміркувати над цим наодинці...
+Then, we shall	Тоді
+begin the test.	почнімо тест.
+Keep in mind	Пам'ятай про
+the quality of	чесноту
+reverence.	шанобливості.
+The life you want	Життя, якого ти хочеш,
+will soon be before	скоро постане перед
+your eyes.	твоїми очима.
+I'm sorry, I didn't mean to...	Вибачте, я не хотів...
+You were too careless in the last test. A Knight's sword exists to protect others, not to torment weaker monsters.	На минулому тесті ти був надто необережним. Меч лицаря існує, щоб захищати інших, а не мучити слабших монстрів.
+In a world where everything exists in harmony, you can't have humans continuously destroying without purpose. This principle applies to the real world, not to this test alone.	У світі, де все існує в гармонії, люди не можуть безперервно нищити без мети. Цей принцип стосується реального світу, а не лише цього тесту.
+The test	Тест
+shall begin.	починається.
+Show me your	Покажи мені своє
+patience...	терпіння...
+I have seen your character for myself. It is now time for you to take the last test. Go and speak	Я побачив твій характер на власні очі. Тепер час тобі складати останній тест. Іди поговори
+to Sir Gray...	із сером Ґреєм...
+Go and speak	Іди поговори
+to our captain.	з нашим капітаном.
+for all of us to	щоб усі ми
+evaluate your	оцінили твої
+performance.	результати.
+[Sir Gray]	[Сер Ґрей]
+The glint of light	Відблиск світла,
+that shines off this blade cannot be put into words. This is the weapon every Knight must have.	що сяє на цьому клинку, словами не передати. Це зброя, яку має мати кожен лицар.
+^3355FFClaymore^000000!	^3355FFClaymore^000000!
+Every Knight	Кожен лицар
+would want one!	хотів би такий!
+About ^3355FFClaymore^000000	Про ^3355FFClaymore^000000
+Buy Claymore	Купити Claymore
+Claymore, one of the best among the famous swords you can attain in Rune-Midgarts's Prontera!! Its value is priceless when considered by a Knight.	Claymore — один із найкращих серед славетних мечів, які можна здобути в Prontera королівства Rune-Midgarts!! Для лицаря його цінність безцінна.
+Now, the Prontera Chivalry is making these fabulous Claymores. For Knights, they are only ^3355FF74,000^000000 Zeny.	Тепер Лицарство Prontera робить ці чудові Claymore. Для лицарів — лише ^3355FF74 000^000000 Zeny.
+But not only that, you need	Але й це не все, потрібно
