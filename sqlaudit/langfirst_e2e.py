@@ -7,7 +7,8 @@ Sorceress language choice on the first login of a level-1 Novice and marks the c
  3 BornRok in German (index 7): the intro names German (English until it is translated), no mark; Close keeps EN
  4 the original client (no BRK): the same question without marks; choice 3 -> #gl_ru 1
  5 a level 2 character is not asked
- 6 the Sorceress NPC itself (no argument) still offers the plain menu"""
+ 6 the Sorceress NPC itself (no argument) still offers the plain menu
+ 7 uOK210 ("UOK" mark, Russian index 3): Russian marked, the map-server logs the client as uOK210 r1"""
 import os, struct, subprocess, sys, time
 SCR = "/tmp/claude-0/-root-uaroClient/f1b47459-6a36-42ec-9fb0-528e8a9c2531/scratchpad"
 sys.path.insert(0, SCR + "/c1/e2e")
@@ -106,6 +107,11 @@ try:
     t, m = talk_sorceress(4)
     check("6 the Sorceress NPC: the plain menu, no first-login question",
           m[:1] == ["English:Українська:Русский:Close"] and not any("NPC dialogs" in x for x in t), (t, m))
+    srv("stop"); reset_asked(); sql("UPDATE `char` SET base_level=1 WHERE name='%s'" % N); srv("start"); time.sleep(10)
+    t, m = login(4, pad8=3, pad13=b"UOK\x02", pad2=1)
+    out = open(os.path.join(run, "map.out"), "rb").read().decode("latin-1")
+    check("7 uOK210 ru: Russian marked, logged as uOK210 r1",
+          m[:1] == ["English:Українська:Русский (язык клиента):Close"] and "Client: 'uOK210 r1'" in out, (t, m))
 finally:
     srv("stop"); clean()
 print("ALL PASSED" if ok else "FAILED")
