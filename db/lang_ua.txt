@@ -42672,3 +42672,91 @@ But I do find that you	Але мушу визнати, що
 adventurers do have	у вас, шукачів пригод, є
 your strong points...	свої сильні сторони...
 Oh! Pardon the squalor	О! Вибачте за безлад
+[Rental Broker]	[Посередник оренди]
+Welcome to the Rental Exchange!	Ласкаво просимо до бюро оренди!
+Here adventurers lend their equipment to each other for a daily fee.	Тут шукачі пригод здають одне одному спорядження за щоденну плату.
+How it works	Як це працює
+Rent equipment	Орендувати спорядження
+My rentals	Мої оренди
+Lend my equipment	Здати своє спорядження
+My listed equipment	Моє виставлене спорядження
+Collect my income	Забрати дохід
+Goodbye	До побачення
+The owner lists an item, sets the price per day, the deposit and the longest rental term (1-90 days).	Власник виставляє річ і задає ціну за день, заставу й найдовший строк оренди (1-90 днів).
+The renter books a number of days and pays the deposit and the first day at once.	Орендар бронює кількість днів і одразу платить заставу та перший день.
+Every next day is paid automatically from the renter's zeny, even offline.	Кожен наступний день сплачується автоматично з zeny орендаря, навіть коли він не в грі.
+If the zeny is not enough, the rental ends and the item goes back to its owner.	Якщо zeny не вистачає, оренда закінчується, і річ повертається власникові.
+A rented item can't be stored, traded, sold, put into a cart or get cards.	Орендовану річ не можна покласти на склад чи у візок, передати, продати або вставити в неї карти.
+It can't be worn in a castle during the War of Emperium.	Її не можна носити в замку під час War of Emperium.
+If it comes back broken, the repair is paid from the deposit, the rest of the deposit returns to the renter.	Якщо річ повернеться зламаною, ремонт оплачується із застави, решта застави повертається орендареві.
+The Rental Exchange keeps 2% of every payment.	Бюро оренди залишає собі 2% кожної оплати.
+Nobody lends anything right now. Please come back later.	Зараз ніхто нічого не здає. Будь ласка, приходьте пізніше.
+Choose the equipment:	Виберіть спорядження:
+Next page	Наступна сторінка
+Previous page	Попередня сторінка
+Back	Назад
+Price per day:	Ціна за день:
+Deposit:	Застава:
+Longest term, days:	Найдовший строк, днів:
+Owner:	Власник:
+Can be extended	Можна продовжити
+Can't be extended	Продовжити не можна
+How many days do you book?	На скільки днів бронюєте?
+Now you pay:	Зараз ви платите:
+Rent it	Орендувати
+Here it is. Take good care of it!	Ось вона. Бережіть її!
+Somebody has just rented this item.	Цю річ щойно орендував хтось інший.
+You can't rent your own equipment.	Не можна орендувати власне спорядження.
+You already have 10 rentals.	У вас уже 10 оренд.
+Your inventory is too full or too heavy.	Ваш інвентар переповнений або заважкий.
+The number of days must be from 1 to the longest term.	Кількість днів має бути від 1 до найдовшого строку.
+You don't rent anything.	Ви нічого не орендуєте.
+Paid until:	Сплачено до:
+Booked until:	Заброньовано до:
+Return it now	Повернути зараз
+Extend the booking	Продовжити бронь
+The paid days are not refunded. Return it now?	Сплачені дні не повертаються. Повернути зараз?
+Yes, return it	Так, повернути
+Thank you. The item is back with its owner.	Дякую. Річ повернулася до власника.
+The deposit you get back:	Застава, яку ви отримуєте назад:
+The repair was paid from the deposit:	Ремонт оплачено із застави:
+Please take the item off first.	Спершу зніміть річ.
+The owner doesn't allow extending this rental.	Власник не дозволяє продовжувати цю оренду.
+How many days do you add?	Скільки днів додаєте?
+A rental can't be longer than 90 days in total.	Оренда не може тривати довше 90 днів загалом.
+The booking is extended.	Бронь продовжено.
+Which item do you lend?	Яку річ здаєте?
+You have no equipment to lend. Worn and rented items can't be lent.	У вас немає спорядження, яке можна здати. Надіті й орендовані речі здати не можна.
+You already lend 50 items.	Ви вже здаєте 50 речей.
+Price per day, in zeny?	Ціна за день, у zeny?
+Deposit, in zeny? It can't be less than the repair price:	Застава, у zeny? Не менше за ціну ремонту:
+The longest term, 1-90 days?	Найдовший строк, 1-90 днів?
+May the renter extend the booking?	Чи може орендар продовжити бронь?
+Check it once more:	Перевірте ще раз:
+List it	Виставити
+Your item is listed. I keep it until somebody rents it or you take it back.	Вашу річ виставлено. Вона в мене, доки хтось її не орендує або ви її не заберете.
+The price must be at least 1 zeny.	Ціна має бути не менше 1 zeny.
+You don't lend anything.	Ви нічого не здаєте.
+Free	Вільна
+Rented until:	В оренді до:
+Take it back	Забрати
+It is rented now. You can take it back when the rental ends.	Зараз вона в оренді. Ви зможете забрати її, коли оренда закінчиться.
+Here is your item.	Ось ваша річ.
+Your income:	Ваш дохід:
+You have no income yet.	У вас ще немає доходу.
+Take it	Забрати
+You can't carry that much zeny.	Ви не можете мати при собі стільки zeny.
+Here is your income.	Ось ваш дохід.
+Rental: %d zeny paid for one more day of %s.	Оренда: сплачено %d zeny за ще один день %s.
+Rental: not enough zeny for %s, the rental has ended.	Оренда: не вистачило zeny на %s, оренду завершено.
+Rental: the booking of %s has ended.	Оренда: бронь %s закінчилася.
+Rental items can't be worn in a castle during the War of Emperium.	Орендовані речі не можна носити в замку під час War of Emperium.
+Cards can't be put into a rented item.	У орендовану річ не можна вставляти карти.
+Rented items can't go into the cart.	Орендовані речі не можна класти у візок.
+Rented items can't be dropped.	Орендовані речі не можна викидати.
+Rented items can't be traded.	Орендовані речі не можна передавати іншим гравцям.
+Rented items can't be sold.	Орендовані речі не можна продавати.
+Rented items can't be put into storage.	Орендовані речі не можна класти на склад.
+Rented items can't be put into the guild storage.	Орендовані речі не можна класти на склад гільдії.
+Close the window you have open first.	Спершу закрийте відкрите вікно.
+The Rental Exchange is closed.	Бюро оренди зачинене.

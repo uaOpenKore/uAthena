@@ -358,7 +358,7 @@ void trade_tradeadditem(struct map_session_data *sd, int index, int amount)
 	item = &sd->status.inventory[index];
 	if( item->expire_time )
 	{ // [Backport] rental items can't be traded
-		clif_displaymessage (sd->fd, msg_txt(260));
+		clif_displaymessage (sd->fd, "Rented items can't be traded.");
 		clif_tradeitemok(sd, index+2, 1);
 		return;
 	}

@@ -296,6 +296,7 @@ enum AtCommandType {
 	AtCommand_Title, // active title
 	AtCommand_Merc, // mercenary status chat UI
 	AtCommand_H3, // help page listing our custom chat commands
+	AtCommand_RentExtend, // [rentmarket]
 	AtCommand_WhoBot, // [whobot] online players sending more ticks than a game client
 	AtCommand_PlayTime, // [playlimit] minutes played today and the time left
 	AtCommand_BuyPlayTime, // [playlimit] buy back played minutes for zeny

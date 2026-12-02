@@ -23,6 +23,7 @@
 #include "char_archive.h"
 #include "char_idcompact.h"
 #include "char_webstorage.h"
+#include "char_rental.h"
 #include "char.h"
 #include "char_async_load.h"	// async character-load lane (auth-resilience)
 
@@ -973,6 +974,18 @@ int char_webstorage_char_free(int account_id, int char_id)
 	if (c->fd >= 0 && session_isActive(c->fd) && session[c->fd]->session_data
 	 && ((struct char_session_data*)session[c->fd]->session_data)->account_id == account_id)
 		return 0; // a character-select connection of the account is open
+	if (idb_get(char_db_, char_id) != NULL)
+		return 0;
+	return char_pending_flush(char_id);
+}
+
+// [rentmarket] May the char-server change this character's zeny and inventory rows in the database now?
+// Only when the game holds neither in memory: the account is not on the server at all (or another character
+// of it plays, as for web requests), the character is not cached here and no failed save of it is pending.
+int char_rental_char_free(int account_id, int char_id)
+{
+	if (char_archive_account_busy(account_id))
+		return char_webstorage_char_free(account_id, char_id);
 	if (idb_get(char_db_, char_id) != NULL)
 		return 0;
 	return char_pending_flush(char_id);
@@ -5054,6 +5067,8 @@ int char_config_read(const char* cfgName)
 			; // [archive] account_archive_*
 		} else if (char_idcompact_config(w1, w2)) {
 			; // [idcompact] id_compact_*
+		} else if (char_rental_config(w1, w2)) {	// [rentmarket]
+			;
 		} else if (char_webstorage_config(w1, w2)) {
 			; // [webstorage] web_storage_*
 		} else if (strcmpi(w1, "import") == 0) {
@@ -5270,6 +5285,7 @@ int do_init(int argc, char **argv)
 			"(run sql-files/upgrade_2026-11-28_char_dates.sql).\n", char_db);
 	char_archive_init(); // [archive]
 	char_webstorage_init(); // [webstorage]
+	char_rental_init(); // [rentmarket]
 	onlinestat_start(); // [onlinestat]
 	ShowInfo("char server initialized.\n");
 

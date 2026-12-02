@@ -41,6 +41,7 @@
 #include "unit.h"
 #include "pet.h"
 #include "script.h"
+#include "rental_market.h"
 
 #include <stdio.h>
 #include <stdlib.h>
@@ -3986,6 +3987,10 @@ BUILDIN_FUNC(deletearray);
 BUILDIN_FUNC(getelementofarray);
 BUILDIN_FUNC(getitem);
 BUILDIN_FUNC(rentitem);
+BUILDIN_FUNC(rentitem2);
+BUILDIN_FUNC(rental_takeidx);
+BUILDIN_FUNC(rental_return);
+BUILDIN_FUNC(rental_freetag);
 BUILDIN_FUNC(getitem2);
 BUILDIN_FUNC(getnameditem);
 BUILDIN_FUNC(grouprandomitem);
@@ -4381,6 +4386,10 @@ struct script_function buildin_func[] = {
 	BUILDIN_DEF(getelementofarray,"ri"),
 	BUILDIN_DEF(getitem,"vi?"),
 	BUILDIN_DEF(rentitem,"vi"),
+	BUILDIN_DEF(rentitem2,"iiiiiiii"),	// [rentmarket]
+	BUILDIN_DEF(rental_takeidx,"i"),
+	BUILDIN_DEF(rental_return,"i"),
+	BUILDIN_DEF(rental_freetag,"i"),
 	BUILDIN_DEF(getitem2,"iiiiiiiii*"),
 	BUILDIN_DEF(getnameditem,"is"),
 	BUILDIN_DEF2(grouprandomitem,"groupranditem","i"),
@@ -6536,6 +6545,108 @@ BUILDIN_FUNC(rentitem)
 	if( log_config.enable_logs&LOG_SCRIPT_TRANSACTIONS )
 		log_pick_pc(sd, "N", nameid, 1, NULL);
 
+	return 0;
+}
+
+/*==========================================
+ * [rentmarket] rentitem2 <id>,<refine>,<attribute>,<card0>,<card1>,<card2>,<card3>,<expire_time>;
+ * A rental copy of an exact item (refine, cards) until an exact unix time (Doc/rental_market.md).
+ * Returns 1 when the item was given, 0 when it did not fit (nothing given).
+ *------------------------------------------*/
+BUILDIN_FUNC(rentitem2)
+{
+	struct map_session_data *sd = script_rid2sd(st);
+	struct item it;
+	int nameid = script_getnum(st,2), k;
+	unsigned int expire = (unsigned int)script_getnum(st,9);
+
+	if( sd == NULL || nameid <= 0 || !itemdb_exists(nameid) || expire <= (unsigned int)time(NULL) ) {
+		script_pushint(st,0);
+		return 0;
+	}
+	memset(&it, 0, sizeof(it));
+	it.nameid = nameid;
+	it.identify = 1;
+	it.refine = cap_value(script_getnum(st,3), 0, MAX_REFINE);
+	it.attribute = script_getnum(st,4) ? 1 : 0;
+	for( k = 0; k < MAX_SLOTS; k++ )
+		it.card[k] = script_getnum(st,5+k);
+	it.expire_time = expire;
+	if( pc_additem(sd, &it, 1) ) {
+		script_pushint(st,0);
+		return 0;
+	}
+	clif_rental_time(sd->fd, nameid, (int)(expire - time(NULL)));
+	pc_inventory_rental_add(sd, (int)(expire - time(NULL)));
+	if( log_config.enable_logs&LOG_SCRIPT_TRANSACTIONS )
+		log_pick_pc(sd, "N", nameid, 1, &it);
+	script_pushint(st,1);
+	return 0;
+}
+
+/*==========================================
+ * [rentmarket] rental_takeidx(<inventory index>) - take one piece of equipment out of the inventory for a
+ * listing: weapon or armor, not worn, not a rental, not a pet egg. 1 = taken (read its data before with
+ * getinventorylist), 0 = refused.
+ *------------------------------------------*/
+BUILDIN_FUNC(rental_takeidx)
+{
+	struct map_session_data *sd = script_rid2sd(st);
+	int idx = script_getnum(st,2);
+	struct item_data *id;
+
+	if( sd == NULL || idx < 0 || idx >= MAX_INVENTORY || sd->status.inventory[idx].nameid <= 0 || sd->status.inventory[idx].amount != 1
+	 || (id = sd->inventory_data[idx]) == NULL || (id->type != IT_WEAPON && id->type != IT_ARMOR)
+	 || sd->status.inventory[idx].equip || sd->status.inventory[idx].expire_time || sd->status.inventory[idx].card[0] == CARD0_PET ) {
+		script_pushint(st,0);
+		return 0;
+	}
+	if( log_config.enable_logs&LOG_SCRIPT_TRANSACTIONS )
+		log_pick_pc(sd, "N", sd->status.inventory[idx].nameid, -1, &sd->status.inventory[idx]);
+	pc_delitem(sd, idx, 1, 0);
+	script_pushint(st,1);
+	return 0;
+}
+
+/*==========================================
+ * [rentmarket] rental_return(<tag>) - give a market rental copy back early: the item of the attached player whose
+ * expire_time is the tag. -1 = no such item, -2 = it is worn (take it off first), 0 = removed, 1 = removed and it
+ * was broken (the repair is paid from the deposit).
+ *------------------------------------------*/
+BUILDIN_FUNC(rental_return)
+{
+	struct map_session_data *sd = script_rid2sd(st);
+	unsigned int tag = (unsigned int)script_getnum(st,2);
+	int i, broken;
+
+	if( sd == NULL || tag == 0 ) {
+		script_pushint(st,-1);
+		return 0;
+	}
+	for( i = 0; i < MAX_INVENTORY; i++ )
+		if( sd->status.inventory[i].nameid > 0 && sd->status.inventory[i].expire_time == tag )
+			break;
+	if( i == MAX_INVENTORY ) {
+		script_pushint(st,-1);
+		return 0;
+	}
+	if( sd->status.inventory[i].equip ) {
+		script_pushint(st,-2);
+		return 0;
+	}
+	broken = sd->status.inventory[i].attribute ? 1 : 0;
+	if( log_config.enable_logs&LOG_SCRIPT_TRANSACTIONS )
+		log_pick_pc(sd, "N", sd->status.inventory[i].nameid, -1, &sd->status.inventory[i]);
+	clif_rental_expired(sd->fd, i, sd->status.inventory[i].nameid);
+	pc_delitem(sd, i, 1, 1);
+	script_pushint(st,broken);
+	return 0;
+}
+
+/// [rentmarket] rental_freetag(<unix time>) - a rental tag (expire time) no running rental uses, at or after it.
+BUILDIN_FUNC(rental_freetag)
+{
+	script_pushint(st,(int)rental_market_free_tag((unsigned int)script_getnum(st,2)));
 	return 0;
 }
 
@@ -10426,10 +10537,18 @@ BUILDIN_FUNC(maprespawnguildid)
 	return 0;
 }
 
+
+/// [rentmarket] WoE started: rentals come off everyone already in a castle.
+static int buildin_agitstart_rentals(DBKey key, void* data, va_list ap)
+{
+	pc_unequip_rentals_woe((struct map_session_data*)data);
+	return 0;
+}
 BUILDIN_FUNC(agitstart)
 {
 	if(agit_flag==1) return 0;      // Agit already Start.
 	agit_flag=1;
+	map_foreachpc(buildin_agitstart_rentals);	// [rentmarket]
 	guild_agit_start();
 	return 0;
 }
@@ -11417,6 +11536,7 @@ BUILDIN_FUNC(getinventorylist)
 			pc_setreg(sd,add_str("@inventorylist_refine")+(j<<24),sd->status.inventory[i].refine);
 			pc_setreg(sd,add_str("@inventorylist_identify")+(j<<24),sd->status.inventory[i].identify);
 			pc_setreg(sd,add_str("@inventorylist_attribute")+(j<<24),sd->status.inventory[i].attribute);
+			pc_setreg(sd,add_str("@inventorylist_expire")+(j<<24),(int)sd->status.inventory[i].expire_time);	// [rentmarket] 0 = not a rental
 			for (k = 0; k < MAX_SLOTS; k++)
 			{
 				sprintf(card_var, "@inventorylist_card%d",k+1);
@@ -14771,6 +14891,7 @@ BUILDIN_FUNC(agitstart2)
 {
 	if( agit2_flag == 1 ) return 0;
 	agit2_flag = 1;
+	map_foreachpc(buildin_agitstart_rentals);	// [rentmarket]
 	guild_agit2_start();
 	return 0;
 }

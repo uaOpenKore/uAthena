@@ -220,6 +220,8 @@ int pc_resetfeel(struct map_session_data*);
 int pc_resethate(struct map_session_data*);
 int pc_equipitem(struct map_session_data*,int,int);
 int pc_unequipitem(struct map_session_data*,int,int);
+int pc_rental_woe_blocked(struct map_session_data* sd);	// [rentmarket]
+int pc_unequip_rentals_woe(struct map_session_data* sd);
 int pc_checkitem(struct map_session_data*);
 int pc_useitem(struct map_session_data*,int);
 

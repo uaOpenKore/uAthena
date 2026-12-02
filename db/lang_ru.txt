@@ -42672,3 +42672,91 @@ But I do find that you	Но должен признать, что
 adventurers do have	у вас, искателей приключений, есть
 your strong points...	свои сильные стороны...
 Oh! Pardon the squalor	О! Простите за беспорядок
+[Rental Broker]	[Посредник аренды]
+Welcome to the Rental Exchange!	Добро пожаловать в бюро аренды!
+Here adventurers lend their equipment to each other for a daily fee.	Здесь искатели приключений сдают друг другу снаряжение за ежедневную плату.
+How it works	Как это работает
+Rent equipment	Арендовать снаряжение
+My rentals	Мои аренды
+Lend my equipment	Сдать своё снаряжение
+My listed equipment	Моё выставленное снаряжение
+Collect my income	Забрать доход
+Goodbye	До свидания
+The owner lists an item, sets the price per day, the deposit and the longest rental term (1-90 days).	Владелец выставляет вещь и задаёт цену за день, залог и самый долгий срок аренды (1-90 дней).
+The renter books a number of days and pays the deposit and the first day at once.	Арендатор бронирует количество дней и сразу платит залог и первый день.
+Every next day is paid automatically from the renter's zeny, even offline.	Каждый следующий день оплачивается автоматически из zeny арендатора, даже когда он не в игре.
+If the zeny is not enough, the rental ends and the item goes back to its owner.	Если zeny не хватает, аренда заканчивается, и вещь возвращается владельцу.
+A rented item can't be stored, traded, sold, put into a cart or get cards.	Арендованную вещь нельзя положить на склад или в тележку, передать, продать или вставить в неё карты.
+It can't be worn in a castle during the War of Emperium.	Её нельзя носить в замке во время War of Emperium.
+If it comes back broken, the repair is paid from the deposit, the rest of the deposit returns to the renter.	Если вещь вернётся сломанной, ремонт оплачивается из залога, остаток залога возвращается арендатору.
+The Rental Exchange keeps 2% of every payment.	Бюро аренды оставляет себе 2% каждой оплаты.
+Nobody lends anything right now. Please come back later.	Сейчас никто ничего не сдаёт. Пожалуйста, приходите позже.
+Choose the equipment:	Выберите снаряжение:
+Next page	Следующая страница
+Previous page	Предыдущая страница
+Back	Назад
+Price per day:	Цена за день:
+Deposit:	Залог:
+Longest term, days:	Самый долгий срок, дней:
+Owner:	Владелец:
+Can be extended	Можно продлить
+Can't be extended	Продлить нельзя
+How many days do you book?	На сколько дней бронируете?
+Now you pay:	Сейчас вы платите:
+Rent it	Арендовать
+Here it is. Take good care of it!	Вот она. Берегите её!
+Somebody has just rented this item.	Эту вещь только что арендовал кто-то другой.
+You can't rent your own equipment.	Нельзя арендовать собственное снаряжение.
+You already have 10 rentals.	У вас уже 10 аренд.
+Your inventory is too full or too heavy.	Ваш инвентарь переполнен или слишком тяжёлый.
+The number of days must be from 1 to the longest term.	Количество дней должно быть от 1 до самого долгого срока.
+You don't rent anything.	Вы ничего не арендуете.
+Paid until:	Оплачено до:
+Booked until:	Забронировано до:
+Return it now	Вернуть сейчас
+Extend the booking	Продлить бронь
+The paid days are not refunded. Return it now?	Оплаченные дни не возвращаются. Вернуть сейчас?
+Yes, return it	Да, вернуть
+Thank you. The item is back with its owner.	Спасибо. Вещь вернулась к владельцу.
+The deposit you get back:	Залог, который вы получаете обратно:
+The repair was paid from the deposit:	Ремонт оплачен из залога:
+Please take the item off first.	Сначала снимите вещь.
+The owner doesn't allow extending this rental.	Владелец не разрешает продлевать эту аренду.
+How many days do you add?	Сколько дней добавляете?
+A rental can't be longer than 90 days in total.	Аренда не может длиться дольше 90 дней в сумме.
+The booking is extended.	Бронь продлена.
+Which item do you lend?	Какую вещь сдаёте?
+You have no equipment to lend. Worn and rented items can't be lent.	У вас нет снаряжения, которое можно сдать. Надетые и арендованные вещи сдать нельзя.
+You already lend 50 items.	Вы уже сдаёте 50 вещей.
+Price per day, in zeny?	Цена за день, в zeny?
+Deposit, in zeny? It can't be less than the repair price:	Залог, в zeny? Не меньше цены ремонта:
+The longest term, 1-90 days?	Самый долгий срок, 1-90 дней?
+May the renter extend the booking?	Может ли арендатор продлить бронь?
+Check it once more:	Проверьте ещё раз:
+List it	Выставить
+Your item is listed. I keep it until somebody rents it or you take it back.	Ваша вещь выставлена. Она у меня, пока кто-то её не арендует или вы её не заберёте.
+The price must be at least 1 zeny.	Цена должна быть не меньше 1 zeny.
+You don't lend anything.	Вы ничего не сдаёте.
+Free	Свободна
+Rented until:	В аренде до:
+Take it back	Забрать
+It is rented now. You can take it back when the rental ends.	Сейчас она в аренде. Вы сможете забрать её, когда аренда закончится.
+Here is your item.	Вот ваша вещь.
+Your income:	Ваш доход:
+You have no income yet.	У вас ещё нет дохода.
+Take it	Забрать
+You can't carry that much zeny.	Вы не можете носить при себе столько zeny.
+Here is your income.	Вот ваш доход.
+Rental: %d zeny paid for one more day of %s.	Аренда: оплачено %d zeny за ещё один день %s.
+Rental: not enough zeny for %s, the rental has ended.	Аренда: не хватило zeny на %s, аренда завершена.
+Rental: the booking of %s has ended.	Аренда: бронь %s закончилась.
+Rental items can't be worn in a castle during the War of Emperium.	Арендованные вещи нельзя носить в замке во время War of Emperium.
+Cards can't be put into a rented item.	В арендованную вещь нельзя вставлять карты.
+Rented items can't go into the cart.	Арендованные вещи нельзя класть в тележку.
+Rented items can't be dropped.	Арендованные вещи нельзя выбрасывать.
+Rented items can't be traded.	Арендованные вещи нельзя передавать другим игрокам.
+Rented items can't be sold.	Арендованные вещи нельзя продавать.
+Rented items can't be put into storage.	Арендованные вещи нельзя класть на склад.
+Rented items can't be put into the guild storage.	Арендованные вещи нельзя класть на склад гильдии.
+Close the window you have open first.	Сначала закройте открытое окно.
+The Rental Exchange is closed.	Бюро аренды закрыто.

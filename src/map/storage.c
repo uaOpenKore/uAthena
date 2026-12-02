@@ -232,7 +232,7 @@ static int storage_additem(struct map_session_data *sd,struct storage *stor,stru
 
 	if (item_data->expire_time)
 	{	// [Backport] rental items can't be stored (would pause expiry while parked)
-		clif_displaymessage (sd->fd, msg_txt(264));
+		clif_displaymessage (sd->fd, "Rented items can't be put into storage.");
 		return 1;
 	}
 
@@ -595,7 +595,7 @@ int guild_storage_additem(struct map_session_data *sd,struct guild_storage *stor
 
 	if (item_data->expire_time)
 	{	// [Backport] rental items can't be stored in guild storage
-		clif_displaymessage (sd->fd, msg_txt(264));
+		clif_displaymessage (sd->fd, "Rented items can't be put into the guild storage.");
 		return 1;
 	}
 

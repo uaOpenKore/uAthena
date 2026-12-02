@@ -32,6 +32,7 @@
 #include "vending.h" // vending_closevending()
 #include "buyingstore.h" // [Backport] buyingstore_close()
 #include "pc.h"
+#include "rental_market.h"
 #include "../common/playlimit.h"
 #include "autotrade.h"
 #include "tickrate.h" // [playlimit] OpenKore pays more for play time
@@ -1098,8 +1099,22 @@ void pc_inventory_rentals(struct map_session_data *sd)
 		if( sd->status.inventory[i].expire_time == 0 )
 			continue;
 
+		if( sd->status.inventory[i].expire_time <= (unsigned int)time(NULL) && sd->bl.prev == NULL )
+		{ // [rentmarket] still logging in (not on a map): no zeny/item packets before the client is in; in 3 s
+			next_tick = min(3000, next_tick);
+			c++;
+			continue;
+		}
 		if( sd->status.inventory[i].expire_time <= (unsigned int)time(NULL) )
 		{
+			if( rental_market_expire(sd, i) )
+			{ // [rentmarket] another day paid: the copy lives on
+				expire_tick = (unsigned int)(sd->status.inventory[i].expire_time - time(NULL)) * 1000;
+				clif_rental_time(sd->fd, sd->status.inventory[i].nameid, (int)(expire_tick / 1000));
+				next_tick = min(expire_tick, next_tick);
+				c++;
+				continue;
+			}
 			clif_rental_expired(sd->fd, i, sd->status.inventory[i].nameid);
 			pc_delitem(sd, i, sd->status.inventory[i].amount, 1);
 		}
@@ -3465,6 +3480,12 @@ int pc_insert_card(struct map_session_data *sd,int idx_card,int idx_equip)
 	cardid=sd->status.inventory[idx_card].nameid;
 	ep=sd->inventory_data[idx_card]->equip;
 
+	if( sd->status.inventory[idx_equip].expire_time )
+	{	// [rentmarket] a rental copy keeps the owner's cards: nothing goes in (or would vanish with the copy)
+		clif_displaymessage(sd->fd, "Cards can't be put into a rented item.");
+		clif_insert_card(sd,idx_equip,idx_card,1);
+		return 0;
+	}
 	//Check validity
 	if( nameid <= 0 || cardid <= 0 ||
 		sd->status.inventory[idx_equip].amount < 1 || //These two should never be required due to pc_delitem zero'ing the data.
@@ -3755,6 +3776,10 @@ int pc_dropitem(struct map_session_data *sd,int n,int amount)
 		return 0; //Can't drop items in nodrop mapflag maps.
 	}
 	
+	if (sd->status.inventory[n].expire_time) {	// [rentmarket] say why
+		clif_displaymessage (sd->fd, "Rented items can't be dropped.");
+		return 0;
+	}
 	if (!pc_candrop(sd,&sd->status.inventory[n])) {
 		clif_displaymessage (sd->fd, msg_txt(263));
 		return 0;
@@ -4002,6 +4027,12 @@ int pc_cart_additem(struct map_session_data *sd,struct item *item_data,int amoun
 	if(item_data->nameid <= 0 || amount <= 0)
 		return 1;
 	data = itemdb_search(item_data->nameid);
+
+	if(item_data->expire_time)
+	{	// [rentmarket] rentals stay in the inventory (the expiry and the market's day payments run there)
+		clif_displaymessage(sd->fd, "Rented items can't go into the cart.");
+		return 1;
+	}
 
 	if(!itemdb_cancartstore(item_data, pc_isGM(sd)))
 	{	//Check item trade restrictions	[Skotlex]
@@ -7272,6 +7303,28 @@ static void pc_streak_equipchange(struct map_session_data *sd, int n, int pos)
 /*==========================================
  * ACe?
  *------------------------------------------*/
+/// [rentmarket] Rented items can't be worn in a castle during the War of Emperium (forum tid=253).
+int pc_rental_woe_blocked(struct map_session_data* sd)
+{
+	return (agit_flag || agit2_flag) && map[sd->bl.m].flag.gvg_castle;
+}
+
+/// [rentmarket] Take every worn rented item off when the player is in a castle during WoE. 1 = something came off.
+int pc_unequip_rentals_woe(struct map_session_data* sd)
+{
+	int i, n = 0;
+	if (sd == NULL || !pc_rental_woe_blocked(sd))
+		return 0;
+	for (i = 0; i < MAX_INVENTORY; i++)
+		if (sd->status.inventory[i].nameid > 0 && sd->status.inventory[i].equip && sd->status.inventory[i].expire_time) {
+			pc_unequipitem(sd, i, 2);
+			n++;
+		}
+	if (n)
+		clif_displaymessage(sd->fd, "Rental items can't be worn in a castle during the War of Emperium.");
+	return n > 0;
+}
+
 int pc_equipitem(struct map_session_data *sd,int n,int req_pos)
 {
 	int i,pos,flag=0;
@@ -7292,6 +7345,12 @@ int pc_equipitem(struct map_session_data *sd,int n,int req_pos)
 // -- moonsoul (if player is berserk then cannot equip)
 //
 	if(sd->sc.count && sd->sc.data[SC_BERSERK].timer!=-1){
+		clif_equipitemack(sd,n,0,0);	// fail
+		return 0;
+	}
+
+	if(sd->status.inventory[n].expire_time && pc_rental_woe_blocked(sd)){	// [rentmarket]
+		clif_displaymessage(sd->fd, "Rental items can't be worn in a castle during the War of Emperium.");
 		clif_equipitemack(sd,n,0,0);	// fail
 		return 0;
 	}
