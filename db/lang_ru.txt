@@ -42760,3 +42760,262 @@ Rented items can't be put into storage.	Арендованные вещи нельзя класть на склад
 Rented items can't be put into the guild storage.	Арендованные вещи нельзя класть на склад гильдии.
 Close the window you have open first.	Сначала закройте открытое окно.
 The Rental Exchange is closed.	Бюро аренды закрыто.
+[Riss]	[Рисс]
+I found some beautiful places	Я нашёл несколько прекрасных мест,
+while I travelled all over the world.	пока путешествовал по всему миру.
+I am an adventurer.	Я искатель приключений.
+What? My name is...	Что? Как меня зовут?..
+'Bossnia Staff'?? No no...	«Персонал Боссни»?? Нет-нет...
+Well, my name is not so important.	Да моё имя не так уж и важно.
+Sometimes you should be generous.	Иногда нужно быть снисходительным.
+No time for considering that kind of small stuff	Нет времени думать о таких мелочах,
+when you have to concentrate on more important things.	когда нужно сосредоточиться на более важном.
+Hum... anyway I want to say... something..	Хм... в общем, я хочу сказать... кое-что...
+While I was travelling through some places,	Путешествуя по разным местам,
+I found a really fearful place.	я нашёл по-настоящему страшное место.
+Most of the time when you come to a place,	Обычно, когда приходишь куда-то,
+there is one strong and fearful monster.	там есть один сильный и страшный монстр.
+Isn't it?	Разве нет?
+But... but... in there...	Но... но... там...
+There are lots of fearful and strong monsters in there...	Там полно страшных и сильных монстров...
+That was really frightful.	Это было по-настоящему жутко.
+If I had reacted a bit later... a few seconds...	Если бы я среагировал чуть позже... на несколько секунд...
+I might have been killed.	меня могли бы убить.
+You want to go in there?	Хочешь туда пойти?
+Oh~ Boy~ you didn't get me.	Ох~ Парень~ ты меня не понял.
+In there.......	Там.......
+Uh... you already know?	Э... ты уже знаешь?
+Although you know the place, you want to go in...	Знаешь это место и всё равно хочешь туда...
+Good, I will send you there.	Хорошо, я отправлю тебя туда.
+But after you went there, don't hold	Но когда попадёшь туда, не держи
+a grudge against me. It'll cost you 1 Reset Stone for 5 access.	на меня зла. Это стоит 1 Reset Stone за 5 входов.
+Do you want to go?	Хочешь пойти?
+You don't have a ticket now.....	У тебя сейчас нет билета.....
+So come to me again with a Reset Stone later.	Так что приходи ко мне позже с Reset Stone.
+First	Первый
+Second	Второй
+Third	Третий
+Fourth	Четвёртый
+Warp 1	Телепорт 1
+Warp 2	Телепорт 2
+Warp 3	Телепорт 3
+Warp 4	Телепорт 4
+a grudge against me. Also it costs 5,000 zeny.	на меня зла. А ещё это стоит 5,000 зени.
+Would you really like to take the challenge?	Ты действительно хочешь принять вызов?
+Ok, just choose the course.	Ладно, просто выбери маршрут.
+Take care, boy~	Береги себя, парень~
+Don't hold a grudge against me.	Не держи на меня зла.
+You don't have enough money...	У тебя не хватает денег...
+Come back when you have at least 5,000 zeny.	Возвращайся, когда будет хотя бы 5,000 зени.
+[Brasilis Guide]	[Гид Бразилиса]
+Welcome to everyone that has come to Brasilis, a wonderfull land with	Добро пожаловать всем, кто прибыл в Бразилис, чудесную землю,
+a warm sun shining down on us.	над которой светит тёплое солнце.
+If you have any question, just ask me.	Если есть вопросы, просто спросите меня.
+Delete marks on the mini-map.	Убрать отметки с миникарты.
+Toucan Happy Inn	Гостиница «Счастливый тукан»
+Jungle Cable	Канатная дорога в джунгли
+Art Museum	Художественный музей
+Brasilis Market	Рынок Бразилиса
+The Toucan Happy Inn is near here, it's located here ^FF0000+^000000.	Гостиница «Счастливый тукан» рядом, она вот здесь ^FF0000+^000000.
+Want to travel to the Jungle? You can	Хотите в джунгли? Можно
+go to the Jungle Cable located here ^0xCC6600+^000000.	воспользоваться канатной дорогой, она вот здесь ^0xCC6600+^000000.
+The Art Museum, is the pride of Brasilis, it is located here ^00FF00+^000000.	Художественный музей — гордость Бразилиса, он вот здесь ^00FF00+^000000.
+You can buy many items in the Market located here ^00FF00+^000000.	Много товаров можно купить на рынке, он вот здесь ^00FF00+^000000.
+If you want to delete the location	Чтобы убрать отметку,
+choose 'Delete marks on the	выберите «Убрать отметки с
+Exploring things here on your own can also be fun.	Исследовать всё здесь самому тоже бывает интересно.
+Anyway, take care.	Как бы то ни было, берегите себя.
+[Moscovia Guide]	[Гид Московии]
+Here is the paradise spreading on	Вот рай, раскинувшийся
+the endless seas	среди бескрайних морей
+You'll be happy with the beautiful	Вас порадуют прекрасные
+scenery and the sunlight!	виды и солнечный свет!
+I was sent from Moscovia Palace	Меня прислали из дворца Московии,
+to guide tourists and to give them	чтобы я сопровождал туристов и
+information on this town.	рассказывал им об этом городе.
+If you have some questions, please ask me.	Если есть вопросы, пожалуйста, спрашивайте.
+Ask where you can go.	Спросить, куда можно пойти.
+Delete all the marks on the mini-map.	Убрать все отметки с миникарты.
+The Palace	Дворец
+Armor Shop	Магазин брони
+An Inn	Гостиница
+The Palace can be found ^ff0000+^000000 at the	Дворец находится ^ff0000+^000000 у
+end of the North sea from	конца Северного моря от
+Rune-Midgarts.	Рун-Мидгарда.
+There resides our Lord the Czar of	Там живут наш повелитель — царь
+Moscovia and his retainers.	Московии — и его приближённые.
+The Armor Shop is located at the	Магазин брони находится в
+southwest corner of town..	юго-западном углу города..
+You can buy armor made by the best	Там можно купить броню, сделанную
+craftsmen of Moscovia there.	лучшими мастерами Московии.
+The Tool Shop is located just south	Магазин вещей находится чуть южнее
+from the center of town.	центра города.
+You can find all sorts of things	Там есть всё, что нужно
+you need for your travels.	в путешествиях.
+The Inn 'Sticky Herb Tree' is just	Гостиница «Липкое Травяное Дерево» — чуть
+north from the center of town.	севернее центра города.
+If you need to rest, there is no	Если нужно отдохнуть, лучшего
+better place to stay.	места не найти.
+I've deleted all marks on the mini-map.	Я убрал все отметки с миникарты.
+Whenever you'd like to put marks	Если захотите снова поставить
+there, you can ask me.	отметки, обращайтесь ко мне.
+It'd be great to walk about alone.	Здорово было бы прогуляться одному.
+[Veins Guide]	[Гид Вейнса]
+Desert City Veins welcomes adventurers seeking shelter from harsh sandstorms.	Пустынный город Вейнс приветствует путников, ищущих укрытия от свирепых песчаных бурь.
+If this is the first time for you to use the guide services, why don't you check the ...	Если вы впервые пользуетесь услугами гида, почему бы не посмотреть...
+I can tell you any building location as long as it is in Veins.	Я подскажу, где любое здание, если оно в Вейнсе.
+Temple	Храм
+Airship	Воздушный корабль
+Geological Research Institute	Геологический исследовательский институт
+Our temple is located north,	Наш храм на севере,
+and always crowded with sincere followers of Goddess Freya.	и там всегда полно искренних последователей богини Фреи.
+You can rest your fatigue of the journey in the Inn.	Усталость с дороги можно снять в гостинице.
+The left building next to me is the Inn of Veins.	Здание слева от меня — гостиница Вейнса.
+Yes, you should protect yourself from danger on your own.	Да, от опасностей нужно защищаться самому.
+Purchase high quality weapons at affordable prices.	Покупайте качественное оружие по доступным ценам.
+The Veins Weapon Shop is located to the West.	Оружейный магазин Вейнса — на западе.
+Have you packed enough necessities  for your adventure?	Вы запаслись всем нужным для приключений?
+If not, I suggest you check what the Veins in the Center can offer you.	Если нет, советую посмотреть, что может предложить Вейнс в центре.
+Please be aware that Veins only operates cargo airships.	Учтите: в Вейнсе летают только грузовые воздушные корабли.
+If you'd like to make friends with	Если хотите подружиться
+the townspeople, I suggest you	с горожанами, советую
+go have a drink at the tavern to	выпить в таверне
+the west.	на западе.
+Are you interested in studying geology?	Интересуетесь геологией?
+Then you'd better go check out the	Тогда вам стоит заглянуть в
+Geological Research Institute on	Геологический исследовательский институт
+the 2nd floor of the weapon shop.	на 2-м этаже оружейного магазина.
+just ask me again, and choose 'Remove Marks from Mini-Map' menu.	просто спросите меня снова и выберите пункт «Убрать отметки с миникарты».
+Enjoy your stay in Veins.	Приятного пребывания в Вейнсе.
+[Brace]	[Брейс]
+Great job. Now, all you	Отличная работа. Теперь вам
+need to do is destroy this	осталось уничтожить этот
+Emperium to gain ownership	Эмпериум, чтобы завладеть
+over this stronghold.	этой крепостью.
+As guardian of this	Как страж этой
+stronghold, I answer only	крепости я подчиняюсь только
+to the master of the guild	мастеру гильдии,
+that controls this place.	которая владеет этим местом.
+I am Brace, guardian of	Я Брейс, страж
+this stronghold. For now,	этой крепости. Пока что
+all is quiet in this place.	здесь всё спокойно.
+Converse	Поговорить
+Do you have any questions	Есть вопросы
+about this stronghold?	об этой крепости?
+Guardian Stones	Камни-хранители
+Fortress Gates	Врата крепости
+Link Flags	Флаги-переходы
+Battle Strategy	Стратегия боя
+There is one Emperium	Есть один Эмпериум
+and two Guardian Stones in	и два Камня-хранителя в
+each fortress. These stones	каждой крепости. Эти камни —
+are the first line of defense,	первая линия обороны,
+and must be destroyed before	и их нужно уничтожить,
+enemies can even enter.	прежде чем враги смогут войти.
+The stones are located in	Камни находятся в
+^4D4DFFGate Houses^000000 which must be	^4D4DFFНадвратных башнях^000000, которые нужно
+protected to prevent enemies	защищать, чтобы враги
+from reaching the Emperium.	не добрались до Эмпериума.
+Guardian Stones can ^4D4DFFrecall	Камни-хранители могут ^4D4DFFпризывать
+your Guardians^000000 for protection.	ваших Стражей^000000 для защиты.
+Fortresses with higher levels	Крепости с более высоким уровнем
+of defense can summon more	обороны могут призывать больше
+Guardians: this is why it is	Стражей: вот почему гильдиям
+so important for guilds to	так важно вкладываться
+invest in Defense Growth.	в развитие обороны.
+Guardian Stones that have	Уничтоженные Камни-хранители
+been destroyed can be revived	можно восстановить через
+after a certain time, but one of^FFFFFF ^000000 the guild members must give	некоторое время, но кто-то из^FFFFFF ^000000 членов гильдии должен отдать
+me the order. I can also report^FFFFFF ^000000 the status of the Guardian Stones.	мне приказ. Также я могу доложить^FFFFFF ^000000 о состоянии Камней-хранителей.
+^4D4DFFFortress Gates^000000 are the second ^FFFFFF ^000000 line of guild stronghold defense,	^4D4DFFВрата крепости^000000 — вторая ^FFFFFF ^000000 линия обороны крепости гильдии,
+and are protected by extra barricades activated by the Guardian Stones.	их защищают дополнительные баррикады, которые включают Камни-хранители.
+These gates are located in three different parts of the fortress.	Эти врата стоят в трёх разных частях крепости.
+Barricades are protected by	Баррикады защищены
+Guardian Stones, and are	Камнями-хранителями и
+restored when the Guardian	восстанавливаются, когда Камни-
+Stones are retrieved. However,	хранители восстановлены. Но
+it is not as easy to restore	восстановить уничтоженные Врата
+destroyed Fortress Gates.	крепости не так просто.
+Fortress Gates can only be	Врата крепости можно
+restored when the ^4D4DFFguild	восстановить, только когда ^4D4DFFсменится
+master of a stronghold	мастер гильдии
+changes^000000, or if ^4D4DFFrestoration	крепости^000000 или когда ^4D4DFFвосстановление
+is requested by the guild	запросит мастер
+master of the stronghold^000000.	гильдии крепости^000000.
+Strongholds have many	В крепостях много
+Link Flags that allow you	Флагов-переходов, ведущих
+to access vital areas within	в важные места в обход
+restrictions placed by the	ограничений, которые ставят
+Barricades. Usually, ^4D4DFFFlag 1	Баррикады. Обычно ^4D4DFFФлаг 1
+links to the Gate House^000000.	ведёт к Надвратной башне^000000.
+Many flags link directly to	Многие флаги ведут прямо
+the flag near the Emperium.	к флагу у Эмпериума.
+The final numbered flag is	Последний по номеру флаг
+linked to the Convenience	ведёт к Удобствам
+Facility of the stronghold's	владельца крепости.
+owner. Keep this in mind.	Помните об этом.
+Strategy? It would be better	Стратегия? Лучше составить
+to develop your battle plan to	план боя, который использует
+exploit your guild's advantages	преимущества вашей гильдии
+and your enemies' weaknesses.	и слабости врагов.
+Use the Gate Houses and Barricades, and rebuild as quickly as you can!	Используйте Надвратные башни и Баррикады и восстанавливайте всё как можно быстрее!
+You have no questions	Вопросов ко мне
+to ask of me? Well, I'm	нет? Что ж, я здесь,
+here to serve your needs.	чтобы служить вам.
+I'm always here, so	Я всегда здесь, так что
+feel free to request my	не стесняйтесь обращаться
+assistance whenever	за помощью,
+the need arises.	как только понадобится.
+What are your orders?	Какие будут приказы?
+Increase Stronghold Defense	Усилить оборону крепости
+Situational Briefing	Доклад об обстановке
+I'm sorry, but the Guardian	Простите, но Камни-
+Stones aren't powerful enough	хранители ещё недостаточно сильны,
+to summon Guardians yet. We	чтобы призывать Стражей. Нам
+need to accumulate more	нужно накопить больше
+knowledge before they can	знаний, прежде чем они смогут
+summon any Guardians.	призывать Стражей.
+I shall endeavor to summon	Я попробую призвать
+a Guardian through a Guardian	Стража через Камень-
+Stone. However, keep in mind	хранитель. Но помните,
+that this will not work if the	что это не сработает, если
+Guardian Stone is destroyed.	Камень-хранитель уничтожен.
+You've already commanded	Вы уже приказали мне
+me to summon a Guardian	призвать Стража
+to defend the stronghold.	для защиты крепости.
+Our defense status is...	Состояние нашей обороны...
+1st Guardian Stone: ^FF0000Destroyed^000000	1-й Камень-хранитель: ^FF0000Уничтожен^000000
+1st Guardian Stone: ^008000Repairing^000000	1-й Камень-хранитель: ^008000Ремонтируется^000000
+1st Guardian Stone: ^4D4DFFOperational^000000	1-й Камень-хранитель: ^4D4DFFРаботает^000000
+2nd Guardian Stone: ^FF0000Destroyed^000000	2-й Камень-хранитель: ^FF0000Уничтожен^000000
+2nd Guardian Stone: ^008000Repairing^000000	2-й Камень-хранитель: ^008000Ремонтируется^000000
+2nd Guardian Stone: ^4D4DFFOperational^000000	2-й Камень-хранитель: ^4D4DFFРаботает^000000
+1st Fortress Gate: ^FF0000Destroyed^000000	1-е Врата крепости: ^FF0000Уничтожены^000000
+1st Fortress Gate: ^008000Repairing^000000	1-е Врата крепости: ^008000Ремонтируются^000000
+1st Fortress Gate: ^4D4DFFOperational^000000	1-е Врата крепости: ^4D4DFFРаботают^000000
+2nd Fortress Gate: ^FF0000Destroyed^000000	2-е Врата крепости: ^FF0000Уничтожены^000000
+2nd Fortress Gate: ^008000Repairing^000000	2-е Врата крепости: ^008000Ремонтируются^000000
+2nd Fortress Gate: ^4D4DFFOperational^000000	2-е Врата крепости: ^4D4DFFРаботают^000000
+3rd Fortress Gate: ^FF0000Destroyed^000000	3-и Врата крепости: ^FF0000Уничтожены^000000
+3rd Fortress Gate: ^008000Repairing^000000	3-и Врата крепости: ^008000Ремонтируются^000000
+3rd Fortress Gate: ^4D4DFFOperational^000000	3-и Врата крепости: ^4D4DFFРаботают^000000
+I'll be standing by,	Я буду наготове,
+awaiting your orders.	буду ждать ваших приказов.
+Who are you? Scoundrel!	Кто вы? Негодяй!
+Leave this stronghold now!	Немедленно покиньте эту крепость!
+^3355FFYou will need the	^3355FFЧтобы восстановить
+following materials to	уничтоженный Камень-хранитель,
+rebuild a destroyed	понадобятся следующие
+Guardian Stone.^000000	материалы.^000000
+1 Oridecon	1 Oridecon
+1 Elunium	1 Elunium
+30 Stones	30 Stone
+5 Blue Gemstones	5 Blue Gemstone
+5 Red Gemstones	5 Red Gemstone
+^3355FFDo you want to continue?^000000	^3355FFПродолжить?^000000
+^3355FFWork canceled.^000000	^3355FFРабота отменена.^000000
+^3355FFArrange Stones, Elunium, and	^3355FFРазложите в центре Stone, Elunium и
+Oridecon, in that order, in the	Oridecon именно в таком порядке.
+center. Then you must arrange	Затем разложите
+the enchanted Gemstones to	зачарованные самоцветы, чтобы
+rebuild the Guardian Stone.^000000	восстановить Камень-хранитель.^000000
