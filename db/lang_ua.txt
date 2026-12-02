@@ -13308,3 +13308,2103 @@ have to watch him make it again.	треба знову подивитися, як він робить.
 If you can't tell the exact items that you need in an experiment,	Якщо не знаєш точно, які предмети потрібні в експерименті,
 you might end up hurting yourself!	можеш зрештою поранитися!
 Good, you've learned well.	Добре, ти добре навчився.
+Okay, now you know something about experimentation. You're done here, so now I can continue with my experiments.	Гаразд, тепер ти дещо знаєш про експерименти. Тут ти закінчив, тож я можу продовжити свої експерименти.
+Go out and find the room next	Вийди й знайди сусідню
+to this one and talk to Nicholas. He'll continue your training.	кімнату, поговори з Ніколасом. Він продовжить твоє навчання.
+Go! We both have	Іди! У нас обох є
+more important	важливіші
+things to do!	справи!
+What item do	Який предмет
+you need to make	потрібен, щоб зробити
+Monster Feed	Monster Feed
+Be honest. You don't know, do you?! Didn't I say to go to Molgenstein and have him teach you?!	Чесно. Ти не знаєш, так?! Хіба я не казав піти до Мольгенштейна, щоб він тебе навчив?!
+Don't even think about coming back until you talk to him! Now stop bothering me and get out of here!	І не думай повертатися, поки з ним не поговориш! А тепер годі мене турбувати й забирайся!
+I thought I told you to	Я ж сказав тобі
+talk to Nicholas next door?	поговорити з Ніколасом у сусідній кімнаті?
+I need to continue my research,	Мені треба продовжувати дослідження,
+and you need to finish becoming an Alchemist. Come on, get moving!	а тобі — довершити шлях до алхіміка. Ну ж бо, ворушися!
+all correct! Wait...	правильні! Стривай...
+Perhaps, if I capacitated the thermal flux by using the neutronic gradient, it just might work...	Може, якщо накопичити тепловий потік за допомогою нейтронного градієнта, це спрацює...
+[Vincent Carsciallo]	[Вінсент Карсіалло]
+You have transcended...	Ти перевершив межі...
+You don't belong here.	Тобі тут не місце.
+Go and explore the wide world, my friend.	Іди й досліджуй широкий світ, друже.
+So how is your	То як просувається
+research coming along?	твоє дослідження?
+At times you get results that are unexpected from an experiment. Although these may be setbacks in your research, such results can also lead to new discoveries.	Часом експеримент дає несподівані результати. Хоч це й можуть бути невдачі в дослідженні, такі результати також можуть привести до нових відкриттів.
+If you discover something new,	Якщо відкриєш щось нове,
+come and tell us. Don't forget that we are all working together to unlock the mysteries of science!	приходь і розкажи нам. Не забувай, що всі ми разом працюємо, щоб розгадати таємниці науки!
+You shouldn't be	Тобі не варто
+playing in a place	гратися в такому
+like this.	місці.
+There are a lot of volatile chemicals and dangerous	У цій будівлі багато летких хімікатів і небезпечних
+materials in this building. It'd be a lot better if you just played outside.	матеріалів. Набагато краще було б гратися надворі.
+doing here in the	робиш тут, у
+Alchemist Union?	Спілці алхіміків?
+I'm afraid there's	Боюся, нам тут
+not much we can offer	мало що є тобі
+you here if you're not	запропонувати, якщо ти не
+a member of our Union.	член нашої Спілки.
+A Merchant?	Торговець?
+in learning Alchemy?	вивчати алхімію?
+This is the Alchemist Union.	Це Спілка алхіміків.
+We research and experiment with many different substances in order to create new materials without using magic.	Ми досліджуємо й експериментуємо з багатьма різними речовинами, щоб створювати нові матеріали без магії.
+Someday, we hope to unlock	Колись ми сподіваємося розгадати
+the secret of life, as well as the other mysteries of science.	таємницю життя, а також інші таємниці науки.
+After being traveling as a Merchant for a long time, you must have developed some scientific curiosity. If you'd like to learn Alchemy, why don't you try joining the Alchemist Union?	Довго мандруючи торговцем, ти, мабуть, набув наукової цікавості. Якщо хочеш вивчати алхімію, чому б не вступити до Спілки алхіміків?
+Hmm...you don't seem to be qualified yet.	Гм... схоже, ти ще не відповідаєш вимогам.
+Remember, you must reach at least job level 40 to become an Alchemist.	Пам'ятай, щоб стати алхіміком, треба досягти щонайменше 40 рівня професії.
+Ah, you're almost	А, ти майже
+ready to become an	готовий стати
+Alchemist, but you must	алхіміком, але спершу
+first allocate your unused	розподіли невикористані
+Skill Points.	очки навичок.
+Talk to me again	Поговори зі мною знову,
+once you have spent	коли витратиш
+all of your extra	усі зайві
+Ah, well done.	А, молодець.
+have learned all of	вивчив усі
+the basics of Alchemy.	основи алхімії.
+Henceforth, you are	Відтепер ти
+now a member of our	член нашої
+illustrious Union.	славетної Спілки.
+I hope you learn a lot...	Сподіваюся, ти багато чого навчишся...
+something special.	дещо особливе.
+You can use this to	Можеш скористатися цим,
+begin your life	щоб почати своє
+of research.	дослідницьке життя.
+something to help	дещо на допомогу,
+you begin your	щоб почати
+research.	дослідження.
+I'll see	Що ж, ще
+you later then...	побачимося...
+Remember to carry	Пам'ятай тримати
+yourself with pride	себе з гордістю
+as an Alchemist!	як алхімік!
+I believe you've	Здається, ти
+already registered	вже зареєструвався
+for training to become	на навчання, щоб стати
+Please listen to the	Будь ласка, слухай
+other Alchemists and follow their instructions carefully. You will learn much from them.	інших алхіміків і уважно виконуй їхні вказівки. Ти багато чого в них навчишся.
+[Nicholas Flamel]	[Ніколас Фламель]
+You're the upstart	Ти той вискочка-торговець,
+Merchant that wants	що хоче
+to become an Alchemist?	стати алхіміком?
+Not just anyone can become an Alchemist, you know. You've got to have motivation and clear goals and a strong sense of focus.	Не кожен може стати алхіміком, знаєш. Потрібні мотивація, чіткі цілі й сильна зосередженість.
+Alchemists must memorize many chemical equations, scientific laws and a lot of other information. It's actually pretty tough.	Алхіміки мають запам'ятовувати багато хімічних рівнянь, наукових законів і купу іншої інформації. Насправді це досить важко.
+If you can't focus, you'll be confused later when you look at Alchemy charts. My test will judge your ability to do just that.	Якщо не вмієш зосереджуватися, згодом заплутаєшся в алхімічних таблицях. Мій тест перевірить саме це вміння.
+Find the words scrambled	Знайди слова, заховані
+in the group of letters I give you. They can be made by using some	в наборі літер, який я дам. Їх можна скласти з частини
+or all of the letters.	чи всіх літер.
+You pass if you	Ти складеш, якщо
+choose the word	обереш слово,
+that is ^551A8BIN^000000 the puzzle.	яке ^551A8BЄ^000000 в головоломці.
+t m y a n y e o b n e g p r i	t m y a n y e o b n e g p r i
+Brake	Brake
+Brass	Brass
+Bug	Bug
+Broken	Broken
+Brigan?	Brigan?
+o n c u t a p j l e r s v m u	o n c u t a p j l e r s v m u
+vendor	vendor
+storage	storage
+weapon	weapon
+simple	simple
+streetshop	streetshop
+t v a r m e g p h e u b o y l	t v a r m e g p h e u b o y l
+molasses	molasses
+leader	leader
+sweets	sweets
+treacle	treacle
+q z a h n a i n b r d p t n c	q z a h n a i n b r d p t n c
+partisan	partisan
+partizan	partizan
+pato	pato
+paros	paros
+pack	pack
+m p d i c f a r o g n k w a s	m p d i c f a r o g n k w a s
+packman	packman
+sunshine	sunshine
+ragnarok	ragnarok
+wonderland	wonderland
+g b n o p r e f a r e t a s k	g b n o p r e f a r e t a s k
+purple	purple
+smoker	smoker
+bolt	bolt
+burnt wood	burnt wood
+u g n i s j e k c e o g n d p	u g n i s j e k c e o g n d p
+scab	scab
+kinship	kinship
+donate	donate
+source	source
+opening	opening
+r o e h n r o m c a i n p t t	r o e h n r o m c a i n p t t
+forgemerchant	forgemerchant
+potionmerchant	potionmerchant
+dcmerchant	dcmerchant
+vendingmerchant	vendingmerchant
+battlemerchant	battlemerchant
+s m i e x b w u n e t a g l r	s m i e x b w u n e t a g l r
+tiger	tiger
+wolf	wolf
+pumpkin	pumpkin
+tripped	tripped
+tore	tore
+n i e g b o p d s o a u w r v	n i e g b o p d s o a u w r v
+bash	bash
+provoke	provoke
+endure	endure
+stun	stun
+abracadabra	abracadabra
+l r m g r e x t a v i n e d e	l r m g r e x t a v i n e d e
+alberta	alberta
+latifoliate	latifoliate
+crimson	crimson
+maple	maple
+evergreen	evergreen
+Ah, you finished.	А, ти закінчив.
+Excellent job!	Чудова робота!
+Great, you found all of those hidden words. With that kind of concentration, you should have no problem memorizing information.	Чудово, ти знайшов усі заховані слова. З такою зосередженістю тобі не буде проблем запам'ятовувати інформацію.
+Come back in a little bit while	Приходь трохи згодом, поки
+I prepare the next assignment	я готую наступне завдання
+for your training.	для твого навчання.
+Oh, and before you talk to	О, і перш ніж знову говорити
+me again, make sure you have	зі мною, переконайся, що в тебе
+^551A8Bplenty of room in your inventory^000000.	^551A8Bдосить місця в інвентарі^000000.
+^666666*Gasp!*^000000 H-horrible!	^666666*Ахає!*^000000 Ж-жах!
+Judging from these results, you obviously have a problem with concentrating.	Судячи з результатів, у тебе явно проблеми із зосередженістю.
+If you can't even solve these easy word puzzles, how can you keep track of your experiments and research?	Якщо ти не можеш розв'язати навіть ці легкі словесні головоломки, як ти стежитимеш за своїми експериментами й дослідженнями?
+and rest a bit before	і трохи відпочинеш, перш ніж
+you take the test again?	складати тест знову?
+You're carrying too much stuff! First, put some of your things in Kafra Storage.	Ти несеш забагато речей! Спершу поклади частину у сховище Kafra.
+assignment, you'll	завдання тобі
+need to travel to ^551A8BJuno^000000.	треба вирушити в ^551A8BJuno^000000.
+There, you'll need to talk to ^551A8BBain^000000 and ^551A8BBajin^000000. Those two are doing Alchemy research with the Sages	Там поговори з ^551A8BБейном^000000 і ^551A8BБаджином^000000. Вони вдвох досліджують алхімію разом із мудрецями
+in Juno. You'll learn something by assisting them with their project.	в Juno. Допомагаючи їм із проєктом, ти дечого навчишся.
+Come back here to me after you	Повертайся до мене, коли
+help them out. They'll need all of these items to continue their experiments.	допоможеш їм. Для продовження експериментів їм знадобляться всі ці предмети.
+1 Mixture,	1 Mixture,
+5 Burnt Tree,	5 Burnt Tree,
+5 Fine Sand,	5 Fine Sand,
+3 Rough Oridecon	3 Rough Oridecon
+and 3 Rough Elunium.	і 3 Rough Elunium.
+Have a safe trip	Щасливої дороги,
+and come back in	повертайся
+one piece.	цілим.
+Didn't I say to	Хіба я не казав
+go to Juno and help	піти в Juno й допомогти
+Bain and Bajin with	Бейну й Баджину з
+their Alchemy research?	їхнім алхімічним дослідженням?
+I just got a message from Bain	Я щойно отримав звістку від Бейна
+and Bajin. They let me know that they were very happy with your assistance.	й Баджина. Вони повідомили, що дуже задоволені твоєю допомогою.
+If you were good enough	Якщо ти досить добре
+to help out those brothers,	допоміг тим братам,
+you definitely qualify to be	ти точно гідний бути
+All you have to do now is speak to the Union Leader on the 2nd floor! Congratulations, you'll become an Alchemist very soon!	Лишилося тільки поговорити з головою Спілки на 2-му поверсі! Вітаю, ти дуже скоро станеш алхіміком!
+Vivamus sem. Sed metus	Vivamus sem. Sed metus
+lacus, viverra id, rutrum eget,	lacus, viverra id, rutrum eget,
+rhoncus sit amet, lectus.	rhoncus sit amet, lectus.
+Suspendisse sit amet urna in	Suspendisse sit amet urna in
+nisl fringilla faucibus. Nulla scelerisque eros...	nisl fringilla faucibus. Nulla scelerisque eros...
+^666666*Mumble Mumble*^000000	^666666*Бурмоче-бурмоче*^000000
+[Lalo]	[Лало]
+Chosen ones who are destined to become Gods	Обраних, кому судилося стати богами,
+are so many in this era	так багато в цю добу,
+but they never realise their fate while alive.	та за життя вони не усвідомлюють своєї долі.
+They end up to become ordinary men...	І зрештою стають звичайними людьми...
+Wind and Clouds, please send this message to them,	Вітре й хмари, перекажіть їм це послання,
+who pursue food, clothing, shelter and wealth.	тим, хто женеться за їжею, одягом, дахом і багатством.
+Tell them they are wasting their time...	Скажіть, що вони марнують час...
+Tell them they forget the most important goal of the life...	Скажіть, що вони забувають найважливішу мету життя...
+Ooh hey! How's your singing these days?	О, гей! Як твій спів останнім часом?
+I wonder if your voice got any better.	Цікаво, чи покращився твій голос.
+You don't forget to spread good news in each town, right?	Ти ж не забуваєш розносити добрі новини по містах, правда?
+And don't forget to learn new songs, too...	І не забувай вивчати нові пісні...
+Never forget to have a positive attitude and the meaning of joy.	Ніколи не забувай про позитивний настрій і сенс радості.
+Our songs are supposed to deliver happiness and joy to everyone.	Наші пісні мають нести всім щастя й радість.
+The sadness that overcomes my heart.. 	Смуток, що огортає моє серце..
+It will not reside..	Він не мине..
+Is this the reason behind my troubles,	Чи це причина моїх бід,
+is this why I am weak,	чи тому я слабкий,
+This must be why I cannot seem to forget you...	Мабуть, тому я ніяк не можу тебе забути...
+Oh, sorry. I didn't see you because I was concentrating on writing some lyrics.	О, вибач. Я тебе не помітив, бо зосередився на віршах.
+Do you want to listen to my songs? Shall I sing a song for you?	Хочеш послухати мої пісні? Заспівати тобі пісню?
+Heh... try asking someone else.	Хе... спитай-но когось іншого.
+I'm trying to compose a new song.	Я намагаюся скласти нову пісню.
+Lalala, lalala. Beautiful Comodo.	Ля-ля-ля, ля-ля-ля. Прекрасний Comodo.
+Always full of happy moments~	Завжди повний щасливих миттєвостей~
+Forget about your worries~	Забудь про турботи~
+And enjoy everything~	І насолоджуйся всім~
+Cute lady, shall we dance~	Мила пані, потанцюймо~
+Youth never repeats itself~	Молодість не повторюється~
+Hi! Delightful Archer.	Привіт! Чарівний лучнику.
+Hello! Beautif ul Archer Lady.	Привіт! Прекрасна лучнице.
+How can a wanderer like me help you?	Чим такий мандрівник, як я, може допомогти?
+You have a nice voice.	У вас гарний голос.
+Could you sing for me, please?	Заспіваєте мені, будь ласка?
+Hahaha! Of course!	Ха-ха-ха! Звісно!
+if you sing with a happy heart, your voice always gets better.	якщо співаєш із радісним серцем, голос завжди стає кращим.
+But, to Bards your voice is your life.	Але для бардів голос — це життя.
+Sometimes your voice will go, but you must be careful.	Часом голос пропадає, тож треба бути обережним.
+A song... let's see.	Пісню... подивімося.
+Ok, I got one...	Гаразд, є одна...
+I'll sing.. Drums of War.	Заспіваю.. Барабани війни.
+*ehem...*cough...gag..mememememe...	*кхм...*кхе...кх..мі-мі-мі-мі...
+^000088The sound of horses galloping over the horizon	^000088Тупіт коней, що мчать за обрій,
+The dust that covers the distant sun	Пил, що вкриває далеке сонце,
+When thousands of eyes open in the night sky	Коли тисячі очей розкриваються в нічному небі,
+The castle's fire will burn with power.^000000	Вогонь замку палахкотітиме з силою.^000000
+^000088I can hear.. the beating of my heart.	^000088Я чую.. биття свого серця.
+I can feel.. the blood rushing through my veins.	Я відчуваю.. як кров мчить жилами.
+.. and the weight of my armor.	.. і вагу своїх обладунків.
+I can see.. my enemies.^000000	Я бачу.. своїх ворогів.^000000
+^000088Louder, louder louder..	^000088Гучніше, гучніше, гучніше..
+Give strength to the warriors!	Дайте силу воїнам!
+Higher, higher, higher..	Вище, вище, вище..
+This day will never come again!^000000	Цей день більше не повториться!^000000
+^000088Shake the sky and roar through the land.	^000088Струсни небо й прогуркочи землею.
+Make my heart pound again!	Змусь моє серце знову калатати!
+Let the trumpets sound, and castle walls ring.	Хай сурмлять сурми й дзвенять стіни замку.
+This moment will never come again!^000000	Ця мить більше не повториться!^000000
+Hmm... that's always a good song to sing.	Гм... цю пісню завжди приємно співати.
+How was it? Don't you think it's a nice song?	Як тобі? Правда ж гарна пісня?
+Yes, it was very nice.	Так, дуже гарна.
+Thanks! if you enjoyed my song, it makes me happy, too.	Дякую! Якщо тобі сподобалася моя пісня, мені теж радісно.
+It would be nice if more people went around and sang...	Було б чудово, якби більше людей ходили й співали...
+Well, it's quite ok as it is now... hmmhmm.	Що ж, і так непогано... гм-гм.
+if you ever want to hear my song again, just ask.	якщо колись захочеш знову почути мою пісню, просто попроси.
+Hmm... Did I lose my senses, I'll have to try harder.	Гм... Невже я втратив хист, доведеться старатися більше.
+Anyways.. Thanks for listening.	Хай там як.. Дякую, що послухав.
+Oy, not requesting a song when you run into a Bard isn't very polite.	Ой, не попросити пісню, зустрівши барда, — не дуже чемно.
+Well... can't help it since you look like you're in a hurry anyways.	Що ж... нічого не вдієш, ти ж наче поспішаєш.
+Hunting is good... but you can't forget to relax once in a while.	Полювати добре... але не можна забувати часом і відпочити.
+Youth is short and won't come again once it passes by..	Молодість коротка й не повернеться, коли мине..
+Hey there Archer fellow.	Привіт, друже-лучнику.
+Hoho, your voice is rather nice as well?	Хо-хо, а голос у тебе теж непоганий?
+Ever think about singing?	Ніколи не думав співати?
+I can't quite possibly...	Навряд чи я зможу...
+Haha, nice attitude. You have to be like that to become a Bard.	Ха-ха, гарне ставлення. Таким і треба бути, щоб стати бардом.
+I'll help you become a Bard then.	Тоді я допоможу тобі стати бардом.
+But before that... do you think you can bring me a Flower?	Але спершу... можеш принести мені квітку?
+I need to smell the scent of a Flower to feel like teaching.	Мені треба відчути аромат квітки, щоб мене потягло вчити.
+It doesn't really matter which Flower, but try to bring one that I like.	Яка квітка — не так важливо, але спробуй принести таку, що мені сподобається.
+And don't just buy any random Flower, ok?	І не купуй будь-яку квітку навмання, гаразд?
+Haha, what a timid one.	Ха-ха, яке ж ти несміливе.
+Don't think so little of yourself.	Не думай про себе так мало.
+You have plenty of talent.	У тебе чимало таланту.
+Hmm... seems like you have some singing talents?	Гм... схоже, у тебе є хист до співу?
+Don't just request songs.. singing to others is quite fun, too.	Не лише проси пісень.. співати іншим теж дуже весело.
+Try enjoying your life as a Bard.	Спробуй насолоджуватися життям барда.
+You go from town to town, singing to the people. Doesn't it sound great?	Ходиш від міста до міста й співаєш людям. Хіба не чудово звучить?
+Hmm... I'm not sure what's what, but enjoy life.	Гм... не знаю, що до чого, але насолоджуйся життям.
+You look too uptight.	Ти виглядаєш надто напруженим.
+Well then~ Have a great time~	Що ж~ Гарно проведи час~
+Welcome! Archer friend.	Ласкаво просимо! Друже-лучнику.
+Did you bring a Flower? Let me see.	Ти приніс квітку? Покажи-но.
+Ooh! It's a Singing Flower!	О-о! Це Singing Flower!
+It's full of my memories...	Вона сповнена моїх спогадів...
+My friend Tchaikovsky used to like it.	Мій друг Чайковський колись її любив.
+I wonder what he's doing now...	Цікаво, що він зараз робить...
+Aah... the cute Hinelle...	А-ах... мила Hinelle...
+It doesn't have a scent but it's a very moderate cute flower.	Вона не пахне, але дуже скромна мила квітка.
+The leaves gave me strength when I used to fall.	Її листя давало мені сили, коли я падав.
+I really like this flower, thank you.	Мені дуже подобається ця квітка, дякую.
+Aloe... This is a rare flower.	Aloe... Це рідкісна квітка.
+How'd you get it? Rather skilled, eh?	Як ти її дістав? Вправний, га?
+The leaves are good and Aloe Vera is delicious, too..	Листя добре, і Aloe Vera теж смачне..
+but it's defnitely the most beautiful when it's a flower.	але найгарніше вона, безперечно, як квітка.
+Ment... You can forget about all your hardships with one of these.	Ment... З нею можна забути всі негаразди.
+Nice to see it in such a long time!	Як приємно бачити її після такої перерви!
+I heard you can make Anodyne with it...	Чув, із неї можна зробити Anodyne...
+But that would be a slight waste.. thanks!	Але це було б трохи марнотратно.. дякую!
+Ooh, isn't this an Izidor?	О-о, це ж Izidor?
+It's a dangerous yet beautiful flower...	Небезпечна, але гарна квітка...
+The deep purple charms a person.. 	Глибокий пурпур чарує людину..
+Thank you, I really like this flower.	Дякую, мені дуже подобається ця квітка.
+Ooh, a Witherless Rose. The strong flower that doesn't wither.	О-о, Witherless Rose. Сильна квітка, що не в'яне.
+Great to give to a girlfriend.	Чудово дарувати дівчині.
+I wonder if it would be ok for a wanderer like me to accept it.	Цікаво, чи можна такому мандрівникові, як я, її прийняти.
+Haha, it should be ok.. right?	Ха-ха, мабуть, можна.. правда?
+Frozen Rose... you can't really call this a flower,	Frozen Rose... це не зовсім квітка,
+But it is still beautiful... a clear Rose.	Але все одно гарна... прозора троянда.
+You can call it a flower even though it doesn't have a scent anymore.	Її можна назвати квіткою, хоч вона вже й не пахне.
+Then I'll greatly take this.	Тоді з вдячністю її візьму.
+Oh, isn't this an Illusion Flower!?	О, це ж Illusion Flower!?
+Wow, how did you obtain such a rare flower!!	Ого, як ти здобув таку рідкісну квітку!!
+Than you very much, aah... I feel like heaven is in front of my eyes.	Щиро дякую, а-ах... наче рай перед очима.
+What a wonderful feeling! I'm really happy!	Яке чудове відчуття! Я справді щасливий!
+Eh? This is just a normal flower.	Га? Це ж звичайна квітка.
+I like it... but it's not enough.	Вона мені подобається... але цього мало.
+You can get this flower from the girl in Prontera.	Таку квітку можна взяти в дівчини в Prontera.
+Please bring me a different flower.	Будь ласка, принеси іншу квітку.
+Oh no, you brought a Bouquet?	Ох, ти приніс букет?
+You can't bring me something like this.	Таке мені приносити не можна.
+Go give this to a graduating Sage or something.	Подаруй це випускникові-мудрецеві абощо.
+Since it's great as that kind of gift... Bring a different flower.	Це чудовий подарунок саме для такого... Принеси іншу квітку.
+Oy oy... did you go to a wedding or something?	Гей-гей... ти що, був на весіллі?
+What do you expect a guy to do with a Wedding Bouquet?	Що хлопцеві робити з весільним букетом?
+It's not me. Go give it to a lady or something.	Це не до мене. Подаруй його якійсь пані.
+This isn't the type of flower I wanted.	Це не та квітка, яку я хотів.
+Mmm... a Fancy Flower.	М-м... Fancy Flower.
+It's nice... but this isn't good enough.	Гарна... але цього недостатньо.
+I like flowers that have a scent and are beautiful.	Я люблю квіти, що пахнуть і гарні.
+I don't like fake flowers that go on top of heads.	Не люблю штучних квітів, що носять на голові.
+...Agh, why'd you bring such a hideous thing?	...Фу, навіщо ти приніс таку бридоту?
+Are you thinking at all?	Ти взагалі думаєш?
+if you were trying to be funny, it was a good attempt...	якщо хотів пожартувати, то спроба непогана...
+but bring a normal flower now.	але тепер принеси нормальну квітку.
+Hmm? What... you didnt' bring anything.	Гм? Що... ти нічого не приніс.
+Didn't I ask you to bring a flower?	Хіба я не просив принести квітку?
+Well... if you want to learn on your own, then so be it.	Що ж... якщо хочеш учитися сам, хай так.
+Anyone can just go out and sing.	Будь-хто може просто вийти й заспівати.
+As I promised, I'll help you become a Bard.	Як і обіцяв, допоможу тобі стати бардом.
+But it's not easy my friend. Haha!	Але це нелегко, друже. Ха-ха!
+It is important to get to know a lot of people to learn how to sing.	Щоб навчитися співати, важливо знати багато людей.
+You must also keep up with all the things going on in different villages...	А ще треба стежити за всім, що відбувається в різних селищах...
+There's a talking snowman in a town called Lutie.	У містечку Lutie є сніговик, що говорить.
+Go there and bring back a present.	Іди туди й принеси подарунок.
+if you become friends with ^008800Jack Frost^000000, you will receive something.	якщо подружишся з ^008800Jack Frost^000000, отримаєш дещо.
+And also talk to the townspeople while you're at it...	І заодно поговори з місцевими...
+How was the trip? Did you meet a lot of people?	Як мандрівка? Зустрів багато людей?
+You should have been able to learn something more important than a gift.	Ти мав навчитися чогось важливішого за подарунок.
+Then, do you want to try singing...?	Тоді хочеш спробувати заспівати...?
+I'll sing a short melody...	Я заспіваю коротку мелодію...
+and you try after.	а ти повтори за мною. (Рядки пісні вводь англійською, як написано.)
+Here I go.	Починаю.
+Ehem *clears throat*	Кхм *прокашлюється*
+Oy, You got the lyrics wrong!	Гей, ти переплутав слова!
+Can't you even sing along..?	Ти що, навіть підспівати не можеш..?
+Your pronunciation is very unclear.	Твоя вимова дуже нечітка.
+Do a better job next time.	Наступного разу постарайся краще.
+Wonderful! Finished it in one try!	Чудово! З першої спроби!
+You can become a great Bard. 	З тебе може вийти великий бард.
+Mmm... So you will not become a Bard.	М-м... Отже, бардом ти не станеш.
+But I want to give you a souvenir...	Але я хочу дати тобі сувенір...
+Do you want to just change jobs now?	Хочеш просто змінити професію зараз?
+Or do you want a present.	Чи хочеш подарунок.
+Just change my job please.	Просто змініть мені професію, будь ласка.
+I'd be thankful for a present.	Буду вдячний за подарунок.
+Ah... Everything is good, but you still have some skill points left.	А... Усе добре, але в тебе ще лишилися очки навичок.
+Go learn the rest of the skills and come back.	Іди довчи решту навичок і повертайся.
+And I am going to give you a small present...	А я дам тобі невеличкий подарунок...
+So bring some trunks.	Тож принеси Trunk.
+It doesn't matter what kind, as long as they are 60 of the same kind...	Неважливо яких, аби 60 однакових...
+Very well! Hope you sing happy enjoyable songs.	Чудово! Сподіваюся, ти співатимеш щасливі приємні пісні.
+Live like the wind and the clouds!	Живи, як вітер і хмари!
+See you again next time!	До наступної зустрічі!
+Hmm... very well, bring some trunks.	Гм... добре, принеси Trunk.
+I will give you a gift once you bring them.	Коли принесеш, дам подарунок.
+Eh, you still haven't become his friend?	Га, ти досі з ним не подружився?
+Talking will not be enough.	Лише балачок замало.
+And talk with the village people, too...	І з жителями селища поговори...
+Hmm... this time you can do better, right?	Гм... цього разу вийде краще, правда?
+Let's try again, you can do it.	Спробуймо ще раз, ти зможеш.
+I'll sing one part...	Я заспіваю частину...
+and you try it after.	а ти повтори. (Рядки вводь англійською, як написано.)
+Here we go.	Починаємо.
+*Ehem*	*Кхм*
+So don't forget the trunks.	Тож не забудь про Trunk.
+It doesn't matter what kind, as long as they are 60 of the same sort...	Неважливо яких, аби 60 однакових...
+Mmm? Seems like you haven't prepared all trunks the yet? 	М-м? Схоже, ти ще не підготував усі Trunk?
+Do you want to just change jobs anyways?	Хочеш однаково змінити професію?
+Yes, just change my job already.	Так, просто змініть мені професію.
+No, I'll go prepare them.	Ні, піду підготую їх.
+Hmm... ok, bring some ^3355FFtrunks^000000.	Гм... гаразд, принеси ^3355FFTrunk^000000.
+Doesn't matter what kind, as long as they are 60 of the same sort.	Неважливо яких, аби 60 однакових.
+I'll give you a present if you bring them.	Коли принесеш, дам подарунок.
+Whee~ whee~ whee~	Ві-і~ ві-і~ ві-і~
+Good job. I will make you a job change souvenir with this.	Молодець. Зроблю з цього сувенір на згадку про зміну професії.
+Wait just a moment.	Хвилиночку.
+^3355FFScrape Scrape Tang Tang^000000	^3355FFШкряб-шкряб, дзень-дзень^000000
+^3355FFSqueak Squeak Scratch Scratch^000000	^3355FFРип-рип, шкряб-шкряб^000000
+Here you go, a souvenir. It is useful when you sing.	Ось, сувенір. Знадобиться, коли співатимеш.
+Hope you sing happy songs.	Сподіваюся, ти співатимеш щасливі пісні.
+[Michael Halig]	[Майкл Галіг]
+Go and train yourself in preparation for the holy war that is coming. Victory will be in the hands of those who are most ready to receive it.	Іди тренуйся, готуючись до прийдешньої святої війни. Перемога буде в руках тих, хто найкраще готовий її прийняти.
+You don't belong here, my friend.	Тобі тут не місце, друже.
+Be advised to continue practicing yourself.	Раджу тренуватися й далі.
+Chaos will one day arise to challenge our principles of peace, justice and order. Until we have eliminated evil and created our ideal world, we must not cease training.	Одного дня хаос повстане, щоб кинути виклик нашим принципам миру, справедливості й порядку. Поки ми не знищимо зло й не створимо ідеальний світ, тренувань не припинимо.
+We are Crusaders,	Ми — хрестоносці,
+warriors preparing	воїни, що готуються
+to fight in the Holy War.	до Святої війни.
+If you wish to join us, you must first learn the Swordsman discipline and train yourself thoroughly...	Якщо хочеш приєднатися, спершу опануй дисципліну мечника й ретельно натренуйся...
+As it happened one thousand years ago, evil forces will one day attack in droves in an attempt to take over the world once again.	Як і тисячу років тому, сили зла одного дня нападуть ордами, щоб знову захопити світ.
+I see that you have been called to become a Crusader. We are assured of your will, but now we must test your capabilities.	Бачу, тебе покликано стати хрестоносцем. У твоїй волі ми впевнені, але тепер маємо перевірити твої здібності.
+Meet with Moorenak Miyol who is training in the underground dungeon of the Prontera Castle. Go, and speak with him first.	Зустрінься з Мурнаком Міолем, що тренується в підземеллі замку Prontera. Іди й спершу поговори з ним.
+Moorenak and others like him will test the limits of your capabilities and help you find your path. Return to me after you have completed their tests...	Мурнак та інші, як він, перевірять межі твоїх здібностей і допоможуть знайти свій шлях. Повертайся до мене, коли складеш їхні тести...
+We are Crusaders, warriors preparing for the Holy War.	Ми — хрестоносці, воїни, що готуються до Святої війни.
+to this place?	у це місце?
+I want to prepare for the Holy War!	Я хочу готуватися до Святої війни!
+You wish to become	Ти хочеш стати
+a Crusader...?	хрестоносцем...?
+Joining us is not as	Приєднатися до нас не так
+easy as it sounds.	легко, як здається.
+I am Michael Halig. I am one of but many Crusaders preparing for the Holy War. We continuously train ourselves with sincere faith and endless loyalty.	Я Майкл Галіг. Один із багатьох хрестоносців, що готуються до Святої війни. Ми безустанно тренуємося зі щирою вірою й безмежною вірністю.
+We recruit Swordsmen that express exceptional faith, or those who were born as warriors	Ми набираємо мечників, що виявляють виняткову віру, або тих, хто народився воїном
+by Odin's will.	з волі Одіна.
+Possessing the ^3355FFChivalry Emblem^000000 and ^3355FFHand of God^000000 is seen as a sign that you have been called to become a Crusader.	Володіння ^3355FFChivalry Emblem^000000 і ^3355FFHand of God^000000 вважається знаком, що тебе покликано стати хрестоносцем.
+After obtaining those items and passing our tests, you too, can become a Crusader.	Здобувши ці предмети й склавши наші тести, ти теж можеш стати хрестоносцем.
+I don't know what type of person you are right now though. But	Поки що не знаю, що ти за людина. Але
+I shall test you if you desire. Are you willing to endure these tests in preparation for the Holy War?	перевірю тебе, якщо бажаєш. Чи готовий ти витримати ці випробування, готуючись до Святої війни?
+I'd like to think about it.	Я хотів би подумати.
+You're not ready yet.	Ти ще не готовий.
+You need to be at least	Щоб стати хрестоносцем,
+Job Level 40 to become	треба щонайменше 40 рівень
+a Crusader.	професії.
+Train yourself more as a Swordsman and wait for your calling. I understand your intent, but as of now, you cannot join us.	Тренуйся далі як мечник і чекай свого покликання. Я розумію твій намір, але наразі ти не можеш приєднатися до нас.
+You haven't finished learning everything as a Swordsman. Use all of your remaining skill points, and then return to me.	Ти ще не все вивчив як мечник. Витрать усі очки навичок, що лишилися, і повертайся до мене.
+I shall test you to see if you are fit to become a Crusader.	Я перевірю, чи гідний ти стати хрестоносцем.
+Mmm. I can't discern whether or not you have the heart to become a Crusader. However, if you have the will and put forth the effort, you may have what it takes.	М-м. Не можу розпізнати, чи маєш ти серце хрестоносця. Але якщо маєш волю й докладеш зусиль, можливо, у тебе все вийде.
+This is my test for you. Bring me the following items and prove your determination to me.	Ось мій тест для тебе. Принеси мені такі предмети й доведи свою рішучість.
+Show me the strength of your will by gathering these items. If you prove successful, you will progress to the next test. May Odin protect you.	Покажи силу своєї волі, зібравши ці предмети. Якщо впораєшся, перейдеш до наступного тесту. Хай Одін береже тебе.
+Nobody knows when the Holy War will come. We must prepare in advance and cannot afford to slacken	Ніхто не знає, коли прийде Свята війна. Ми маємо готуватися заздалегідь і не можемо дозволити собі послабити
+our training.	тренування.
+If you feel that participating in the Holy War is your calling, please come back right away and take the test to become	Якщо відчуваєш, що участь у Святій війні — твоє покликання, негайно повертайся й складай тест, щоб стати
+If you, too, are a man of the sword, constantly train and prepare yourself. No one knows when the Holy War may begin.	Якщо ти теж людина меча, постійно тренуйся й готуйся. Ніхто не знає, коли почнеться Свята війна.
+As a woman of the sword, you must train diligently and constantly. Prepare yourself, for no one knows when the Holy War may be coming.	Як жінка меча, ти маєш старанно й постійно тренуватися. Готуйся, бо ніхто не знає, коли прийде Свята війна.
+Have you proven your determination with the task I have given you, or do you possess the items proving that you have received your calling?	Ти довів свою рішучість завданням, яке я дав, чи маєш предмети, що доводять твоє покликання?
+I must acknowledge your efforts and determination. You may now proceed to take the next test.	Мушу визнати твої зусилля й рішучість. Тепер можеш переходити до наступного тесту.
+Ah, you still have not completed the task I have given to you. Bring me the following items, and prove your will to become a Crusader to me...	А, ти ще не виконав завдання, яке я дав. Принеси мені такі предмети й доведи мені свою волю стати хрестоносцем...
+If you put forth the effort, you'll be able to accomplish this task. May Odin protect you on your journeys.	Якщо докладеш зусиль, упораєшся. Хай Одін береже тебе в мандрах.
+Congratulations on completing all of your tests. You are truly worthy of fighting alongside side us in the Holy War as a Crusader.	Вітаю зі складанням усіх тестів. Ти справді гідний битися поруч із нами у Святій війні як хрестоносець.
+Together, let us ready ourselves and be victorious over evil and tyranny!	Разом підготуймося й переможімо зло й тиранію!
+Behold...!	Дивись...!
+You are now a Crusader!	Тепер ти хрестоносець!
+When the Holy War comes, we shall fight side by side against the forces of evil.	Коли прийде Свята війна, ми битимемося пліч-о-пліч проти сил зла.
+Now you are	Тепер ти
+one of us!	один із нас!
+...Brother.	...Брате.
+...Comrade.	...Товаришу.
+And use this in times of dire peril. It will give you strength when your wounds are most grievous.	І скористайся цим у годину смертельної небезпеки. Воно дасть тобі сили, коли рани найтяжчі.
+Never forget that the Holy War is approaching. We must be prepare for the inevitable tide of evil that will sweep this world. Now, go forth and fight for the principles of freedom and justice!	Ніколи не забувай, що Свята війна наближається. Ми маємо підготуватися до неминучої хвилі зла, що прокотиться світом. А тепер іди й борися за принципи свободи й справедливості!
+It seems that you have not yet completed all of the testing. You will not be ready to become a Crusader until you have completed the tests set before you.	Схоже, ти ще не пройшов усіх тестів. Ти не будеш готовий стати хрестоносцем, поки не складеш тести, що стоять перед тобою.
+Return to me when you have completed all of your tests. When you finally prove eligible, you will join the proud ranks of the mighty Crusaders.	Повертайся до мене, коли складеш усі тести. Коли нарешті доведеш, що гідний, приєднаєшся до гордих лав могутніх хрестоносців.
+[Murnak Mijoul]	[Мурнак Міоль]
+Don't linger around in a place like this and forge your own path towards discovering your own strengths. The day that we will join hands in battle will come soon.	Не затримуйся в такому місці, а прокладай свій шлях до пізнання власної сили. Скоро настане день, коли ми разом підемо в бій.
+A Novice...?	Новачок...?
+So green, and yet,	Такий зелений, і водночас
+so much potential.	такий перспективний.
+Let me assure you that I'm no criminal. I'm here merely to train myself. Perhaps as you become stronger, you will understand.	Запевняю, я не злочинець. Я тут лише тренуюся. Можливо, коли станеш сильнішим, зрозумієш.
+Hm. You have no business in a place like this. Please leave, and do not interrupt my training.	Гм. Тобі нема чого робити в такому місці. Будь ласка, йди й не заважай моєму тренуванню.
+What do you want...?	Чого тобі...?
+If you have no business here,	Якщо справ немає,
+then please leave. A tranquil state of mind is essential in self training...	то, будь ласка, йди. Спокійний розум — основа самотренування...
+I wish to improve the sense of serenity in my heart in preparation for the Holy War that is to come. So please, do not disturb me.	Я хочу зміцнити спокій у серці, готуючись до прийдешньої Святої війни. Тож, будь ласка, не турбуй мене.
+What is it...?	Що таке...?
+Do you have business	У тебе до мене справа,
+with me, man of the sword?	людино меча?
+with me, woman of the sword?	жінко меча?
+I'd like to take the Crusader test.	Я хочу скласти тест хрестоносця.
+You wish to become a Crusader...? Hm, fighting in the Holy War is an admirable goal we may both share.	Ти хочеш стати хрестоносцем...? Гм, битися у Святій війні — гідна мета, яку ми обидва можемо поділяти.
+Let me take	Дай-но я
+a look at your face.	гляну на твоє обличчя.
+Hmm. You wish to become a Crusader, but do not wear a Rosary? I have no business with you if you cannot uphold our customs.	Гм. Хочеш стати хрестоносцем, а не носиш Rosary? Якщо не дотримуєшся наших звичаїв, мені з тобою нема про що говорити.
+You seem so-so, but also young and ambitious. Ambition may work against you if it is not tempered with patience.	Ти так собі, але молодий і честолюбний. Честолюбство може зашкодити, якщо не врівноважене терпінням.
+Don't give me a reason to doubt you, and show me your patience. You must endure my test with your patience if you wish to become a Crusader.	Не давай мені приводу сумніватися в тобі й покажи своє терпіння. Якщо хочеш стати хрестоносцем, маєш витримати мій тест терпінням.
+You may take my test right away. It's actually quite simple. All you must do is walk to the end of the corridor.	Можеш скласти мій тест просто зараз. Насправді він дуже простий. Треба лише дійти до кінця коридору.
+You must keep one thing in mind. Under no condition are you allowed to kill the monsters.	Пам'ятай одне. За жодних умов не можна вбивати монстрів.
+You seem to have a lot of time on your hands. Why don't you do something more productive, like pick Jellopy off the streets or something?	У тебе, схоже, купа вільного часу. Може, займешся чимось кориснішим, наприклад збиратимеш Jellopy з вулиць абощо?
+You're the Swordman from before. What happened, did you fail?	Ти той мечник, що був раніше. Що сталося, провалився?
+Let me retake the test.	Дайте перескласти тест.
+What kind of test was that?!	Що це за тест такий?!
+I'll let you retake the test as much as you like. But if you continuously fail, there's an inherent problem with your	Перескладай скільки хочеш. Але якщо постійно провалюєшся, проблема в
+state of mind.	твоєму стані розуму.
+Where have you left your Rosary? You can't let that lie around just anywhere. We are supposed to be warriors of holiness.	Де ти залишив свій Rosary? Його не можна кидати будь-де. Ми ж маємо бути воїнами святості.
+Carelessly losing things is an attitude for mere Swordsmen. If you really want to retake the test, you must respect the Crusader traditions.	Недбало губити речі — звичка простих мечників. Якщо справді хочеш перескласти тест, маєш шанувати традиції хрестоносців.
+Your problem is your habit of hitting monsters the moment you see one. You must develop your patience and endurance.	Твоя проблема — звичка бити монстрів, щойно побачиш. Тобі треба розвивати терпіння й витривалість.
+Just focus...	Просто зосередься...
+Your only goal is to walk from one end of the corridor to the other. It's simple when you think	Твоя єдина мета — пройти з одного кінця коридору в інший. Це просто, якщо
+about it.	подумати.
+No matter what you do, do not kill any of the monsters. This time, think carefully before you draw your sword.	Хоч би що ти робив, не вбивай жодного монстра. Цього разу добре подумай, перш ніж виймати меч.
+Who are you to say that you don't like my test? With that kind of attitude, you'll never become a Crusader.	Хто ти такий, щоб казати, що тобі не подобається мій тест? З таким ставленням ніколи не станеш хрестоносцем.
+I can understand if you are easily frustrated, but you must overcome your frustration to pass this test.	Розумію, якщо ти легко дратуєшся, але щоб скласти тест, треба подолати роздратування.
+Hmm, seems like you did well. It shouldn't have been too hard. You no longer have any business	Гм, схоже, ти добре впорався. Це не мало бути надто важко. Справ до мене в тебе
+with me.	більше немає.
+For your next test, go look for Gabriel Valentine in the Prontera Sanctuary. Well then, I'll see you around.	На наступний тест шукай Габріеля Валентайна в Святилищі Prontera. Що ж, ще побачимося.
+You still have tests to complete if you want to become a Crusader, don't you?	Тобі ж ще треба скласти тести, щоб стати хрестоносцем, так?
+[Gabriel Valentine]	[Габріель Валентайн]
+Welcome, fellow Crusader.	Ласкаво просимо, побратиме-хрестоносцю.
+How is your training	Як просувається
+coming along?	твоє тренування?
+You must not forget to train everyday, and prepare for the day the Holy War will come upon us.	Не забувай тренуватися щодня й готуватися до дня, коли настане Свята війна.
+Welcome, I am a Crusader.	Ласкаво просимо, я хрестоносець.
+I am preparing for the	Я готуюся до
+foretold Holy War	передреченої Святої війни,
+that is to come.	що має прийти.
+If you are interested in becoming a Crusader, you must train first as a Swordman. Come and visit us again when you believe that you have learned enough as a Swordman...	Якщо хочеш стати хрестоносцем, спершу треба натренуватися мечником. Приходь знову, коли вважатимеш, що достатньо навчився як мечник...
+We are located in the Prontera Central Palace, so if you have time, it wouldn't hurt to stop by.	Ми в Центральному палаці Prontera, тож якщо буде час, зайти не завадить.
+Welcome, we are Crusaders.	Ласкаво просимо, ми хрестоносці.
+We are preparing for the	Ми готуємося до
+I hope you will train yourself in preparation for the future as well.	Сподіваюся, ти теж тренуватимешся, готуючись до майбутнього.
+Welcome. We are Crusaders.	Ласкаво просимо. Ми хрестоносці.
+If you would like to become a Crusader, please speak with our leader in the Prontera Central Palace.	Якщо хочеш стати хрестоносцем, поговори з нашим лідером у Центральному палаці Prontera.
+Did you do well	Ти добре впорався
+on those painful tests?	з тими болісними тестами?
+I will be conducting your next test.	Наступний тест проводитиму я.
+My name is Gabriel Valentine. I, too, am preparing for the Holy War. For the time being, I act as guard for this church.	Мене звуть Габріель Валентайн. Я теж готуюся до Святої війни. А поки що охороняю цю церкву.
+I will test to see if you have acquired the knowledge that is necessary to become a Crusader.	Я перевірю, чи маєш ти знання, потрібні хрестоносцю.
+We can't very well win the Holy War just by swinging a sword.	Святу війну не виграєш, лише розмахуючи мечем.
+you 10 questions.	поставлю тобі 10 питань.
+Answer them correctly.	Відповідай правильно.
+Did you prepare	Ти добре підготувався
+well for this test?	до цього тесту?
+Let's try again,	Спробуймо ще раз,
+shall we...?	гаразд...?
+Once again, I'm going	Ще раз
+^3377FFThere was a man^000000	^3377FFThere was a man^000000
+who was said to be immortal.	who was said to be immortal.
+His name Jichfreid,	His name Jichfreid,
+Son of the hero Jichmunt.	Son of the hero Jichmunt.
+The evil giant Papner,	The evil giant Papner,
+Turned into a dragon and ate him.	Turned into a dragon and ate him.
+^3377FFThere was a man	^3377FFThere was a man
+who was said to be immortal.^000000	who was said to be immortal.^000000
+His name Jichfreid,^000000	His name Jichfreid,^000000
+Son of the hero Jichmunt.^000000	Son of the hero Jichmunt.^000000
+The evil giant Papner,^000000	The evil giant Papner,^000000
+Turned into a dragon and ate him.^000000	Turned into a dragon and ate him.^000000
+^3377FFA Merchant without money or equipment,^000000	^3377FFA Merchant without money or equipment,^000000
+a Merchant that couldn't sell anything.	a Merchant that couldn't sell anything.
+But he was too proud to beg.	But he was too proud to beg.
+So he gathered some money selling items.	So he gathered some money selling items.
+At first he only sold Red Potions.	At first he only sold Red Potions.
+Some say he sold Sweet Potatoes, too.	Some say he sold Sweet Potatoes, too.
+^3377FFA Merchant without money or equipment,	^3377FFA Merchant without money or equipment,
+a Merchant that couldn't sell anything.^000000	a Merchant that couldn't sell anything.^000000
+But he was too proud to beg.^000000	But he was too proud to beg.^000000
+So he gathered some money selling items.^000000	So he gathered some money selling items.^000000
+At first he only sold Red Potions.^000000	At first he only sold Red Potions.^000000
+Some say he sold Sweet Potatoes, too.^000000	Some say he sold Sweet Potatoes, too.^000000
+^3377FFAll Gods never age.^000000	^3377FFAll Gods never age.^000000
+The ever so Beautiful Goddess Eden,	The ever so Beautiful Goddess Eden,
+Beautiful and graceful Goddess Eden,	Beautiful and graceful Goddess Eden,
+Odin's daughter-in-law and Bragi's wife.	Odin's daughter-in-law and Bragi's wife.
+Her sweet apples in her basket,	Her sweet apples in her basket,
+All thanks to her sweet apples.	All thanks to her sweet apples.
+^3377FFAll Gods never age.	^3377FFAll Gods never age.
+The ever so Beautiful Goddess Eden,^000000	The ever so Beautiful Goddess Eden,^000000
+Beautiful and graceful Goddess Eden,^000000	Beautiful and graceful Goddess Eden,^000000
+Odin's daughter-in-law and Bragi's wife.^000000	Odin's daughter-in-law and Bragi's wife.^000000
+Her sweet apples in her basket,^000000	Her sweet apples in her basket,^000000
+All thanks to her sweet apples.^000000	All thanks to her sweet apples.^000000
+^3377FFBragi, Bragi,^000000	^3377FFBragi, Bragi,^000000
+Forever call the poets name.	Forever call the poets name.
+My songs are his breath,	My songs are his breath,
+My mind is his will,	My mind is his will,
+All wandering poets are his people,	All wandering poets are his people,
+And all praise shall go to him.	And all praise shall go to him.
+^3377FFBragi, Bragi,	^3377FFBragi, Bragi,
+Forever call the poets name.^000000	Forever call the poets name.^000000
+My songs are his breath,^000000	My songs are his breath,^000000
+My mind is his will,^000000	My mind is his will,^000000
+All wandering poets are his people,^000000	All wandering poets are his people,^000000
+And all praise shall go to him.^000000	And all praise shall go to him.^000000
+^3377FFLouder, louder, louder.^000000	^3377FFLouder, louder, louder.^000000
+Shake the sky and roar through the land.	Shake the sky and roar through the land.
+Let the castle walls ring.	Let the castle walls ring.
+This day will never come again!	This day will never come again!
+^3377FFLouder, louder, louder.	^3377FFLouder, louder, louder.
+Give strength to the warriors!^000000	Give strength to the warriors!^000000
+Shake the sky and roar through the land.^000000	Shake the sky and roar through the land.^000000
+Make my heart pound again!^000000	Make my heart pound again!^000000
+Let the castle walls ring.^000000	Let the castle walls ring.^000000
+to give you 10 questions	поставлю тобі 10 питань,
+choose the correct answer.	обирай правильну відповідь.
+1. Which attribute is the most effective in atttacking the Undead?	1. Яка стихія найефективніша проти нежиті?
+Neutral	Нейтральна
+Undead	Нежить
+Holy	Свята
+2. If the monster is a Level 2 Undead, how much more damage does a Holy attack do compared to Fire?	2. Якщо монстр — нежить 2 рівня, наскільки більше шкоди завдає свята атака порівняно з вогняною?
+3. What item can you not get from an Evil Druid?	3. Який предмет не можна добути з Evil Druid?
+Yggdrasil leaf	Yggdrasil leaf
+Amulet 	Amulet
+4. Which Undead monster	4. Який монстр-нежить
+has the highest HP?	має найбільше HP?
+5. Which of the following monsters is a different size than the others?	5. Який із цих монстрів іншого розміру, ніж решта?
+6. Which card grants you tolerance to Undead property attacks?	6. Яка карта дає стійкість до атак стихії нежиті?
+Skel Worker Card	Skel Worker Card
+7. What was the relationship between Munak and Bongun before they passed away?	7. Ким були Munak і Bongun одне одному до смерті?
+Big Brother and Little Sister	Старший брат і молодша сестра
+Childhood friends in the same village	Друзі дитинства з одного селища
+Stepbrother and sister	Зведені брат і сестра
+Complete strangers	Зовсім незнайомі
+8. Which of the following monsters is not aggressive?	8. Який із цих монстрів не агресивний?
+9. What is the name of the shield in which a Munak Card has been inserted?	9. Як називається щит, у який вставлено Munak Card?
+Atomic Shield	Atomic Shield
+Amulet Shield	Amulet Shield
+Hypnotic Shield	Hypnotic Shield
+Homeroth Shield	Homeroth Shield
+10. Which of the following monsters does not drop Memento?	10. Який із цих монстрів не дропає Memento?
+1. Which of the following monsters is a different attribute than the others?	1. Який із цих монстрів іншої стихії, ніж решта?
+2. Which sword is effective in attacking Demon monsters?	2. Який меч ефективний проти демонів?
+Decussate Tsurugi	Decussate Tsurugi
+Hollowed Tsurugi	Hollowed Tsurugi
+Damned Tsurugi	Damned Tsurugi
+Drowsy Tsurugi	Drowsy Tsurugi
+3. Which item is NOT dropped by Dokebi?	3. Який предмет НЕ дропає Dokebi?
+4. Which Demon monster has the most HP?	4. Який демон має найбільше HP?
+5. Which Demon monster is a different size than the others?	5. Який демон іншого розміру, ніж решта?
+Baphomet Junior	Baphomet Junior
+6. Which shield reduces damage inflicted by Demon monsters?	6. Який щит зменшує шкоду від демонів?
+Satanic Shield	Satanic Shield
+Shield from Hell	Shield from Hell
+Excellent Shield	Excellent Shield
+7. Which attribute is the most effective on the Wind Ghost?	7. Яка стихія найефективніша проти Wind Ghost?
+8. Which monster is different from the other Demon monsters?	8. Який монстр відрізняється від інших демонів?
+9. What effect does the Marionette Card have?	9. Що дає Marionette Card?
+Increase defense against Shadow attacks by 30 %	Захист від атак Темряви +30 %
+Increase defense against poison attacks by 30 %	Захист від атак Отрути +30 %
+Increase defense against Ghost attacks by 30 %	Захист від атак Привида +30 %
+Increase defense against Neutral attacks by 30 %	Захист від нейтральних атак +30 %
+10. Which of the following is an effective way to react when encountering a demon monster?	10. Як найкраще діяти, зустрівши демона?
+Scream, 'Evil one, go away!'	Закричати: «Лихий, згинь!»
+Offer your soul and get a deal.	Віддати душу й укласти угоду.
+Put Holy Water on a weapon and attack.	Облити зброю святою водою й атакувати.
+Put on a Deviruchi hat.	Вдягнути капелюх Deviruchi.
+1. What level of 'Divine Protection' do you need to learn 'Demon Bane?'	1. Який рівень «Divine Protection» потрібен, щоб вивчити «Demon Bane»?
+Level 1	1 рівень
+Level 2	2 рівень
+Level 3	3 рівень
+Level 4	4 рівень
+2. If your INT is 30, including INT bonuses from quipment, at level 55, how much HP does Level 5 Heal recover?	2. Якщо твій INT 30 з урахуванням бонусів від спорядження, на 55 рівні скільки HP відновить Heal 5 рівня?
+3. With Level 7 Divine Protection, by how much is your defense against the Undead increased?	3. На скільки зростає захист від нежиті з Divine Protection 7 рівня?
+4. Which of the following spears can attack Nightmare, which is endowed with the Ghost attribute?	4. Який із цих списів може атакувати Nightmare стихії Привида?
+Cresent scythe	Cresent scythe
+5. What level of 'Heal' do you need to learn 'Cure?'	5. Який рівень «Heal» потрібен, щоб вивчити «Cure»?
+6. What is the attack speed when Level 3 Cavalier Mastery is learned?	6. Яка швидкість атаки з Cavalier Mastery 3 рівня?
+70 % of normal speed	70 % звичайної швидкості
+80 % of normal speed	80 % звичайної швидкості
+90 % of normal speed	90 % звичайної швидкості
+100 % of normal speed	100 % звичайної швидкості
+7. Which of the following is not correct of the Demon Bane skill?	7. Що з наведеного неправильно щодо навички Demon Bane?
+Increase attack on Undead	Підвищує атаку проти нежиті
+Only Acolytes can learn the skill	Вивчити можуть лише служителі
+When mastered, + 30 increase	На максимумі +30
+Passive Skill	Пасивна навичка
+8. How much SP does Level 7 Heal use?	8. Скільки SP витрачає Heal 7 рівня?
+9. What status cannot be	9. Який стан не можна
+cured with the Cure skill?	вилікувати навичкою Cure?
+10. What best describes a Crusader?	10. Що найкраще описує хрестоносця?
+One preparing for matrimony.	Той, хто готується до шлюбу.
+One preparing for the Holy War.	Той, хто готується до Святої війни.
+One preparing consummation.	Той, хто готується до завершення.
+One preparing potions.	Той, хто готує зілля.
+Good work~	Гарна робота~
+Well, first let me	Що ж, спершу
+look at your results.	гляну на твої результати.
+Superb! Now, it's time for	Чудово! Тепер час
+you to take the next test.	тобі складати наступний тест.
+Go to Prontera Castle	Іди до замку Prontera
+and meet Bliant Piyord.	і зустрінься з Бліантом Піордом.
+I will inform him that	Я повідомлю його, що
+he will be testing you next.	наступним тебе перевірятиме він.
+Well done~ Now, it's time for	Молодець~ Тепер час
+Seems like you prepared a lot so I'll let you pass this time.	Схоже, ти добре підготувався, тож цього разу пропущу тебе.
+Hurry now and go take the next test.	Швидше йди складати наступний тест.
+Go to the Prontera Castle and meet Bliant Piyord.	Іди до замку Prontera й зустрінься з Бліантом Піордом.
+I will inform him to prepare the next test.	Я попрошу його підготувати наступний тест.
+Hmmm... What a pity.	Гм... Як шкода.
+Go study some more and	Іди ще повчися й
+take this test again, okay?	склади цей тест знову, гаразд?
+Don't stress, you need to know a lot in order to pass this test. In any case, I'll be waiting right here. When you think you're ready, come back, alright?	Не переживай, щоб скласти цей тест, треба знати багато. Хай там як, я чекатиму тут. Коли відчуєш, що готовий, повертайся, гаразд?
+Like I mentioned before, you should go to Prontera Castle and meet with Bliant Piyord to take your next test. Good luck, and become a Crusder soon, alright?	Як я вже казав, іди до замку Prontera й зустрінься з Бліантом Піордом на наступний тест. Удачі, і ставай швидше хрестоносцем, гаразд?
+What are you still doing here? You've already completed all the tests. Go talk to our leader, you're pretty much ready to become a Crusader now.	Що ти досі тут робиш? Ти вже склав усі тести. Іди поговори з нашим лідером, ти вже майже готовий стати хрестоносцем.
+You will soon join us in our preparations for the Holy War. Continue to live with faith after becoming a Crusader.	Незабаром ти приєднаєшся до нас у підготовці до Святої війни. Ставши хрестоносцем, і далі живи з вірою.
+It seems that you're	Схоже, ти
+an aspiring Crusader...	кандидат у хрестоносці...
+But, it's not my turn	Але ще не моя черга
+to test you quite yet.	тебе перевіряти.
+Finish those other tests,	Склади інші тести
+and come to me once you're	й приходь до мене, коли
+instructed. Until then,	тобі скажуть. А доти,
+[Bliant Piyord]	[Бліант Піорд]
+How goes	Як просувається
+your training?	твоє тренування?
+Develop your faith. From faith springs strength and discipline. Day after day, train yourself and become a great Crusader.	Розвивай віру. З віри народжуються сила й дисципліна. День у день тренуйся й ставай великим хрестоносцем.
+warriors of holiness preparing for the great Holy War that is to come.	воїни святості, що готуються до великої прийдешньої Святої війни.
+in becoming a Crusader?	стати хрестоносцем?
+We are always waiting	Ми завжди чекаємо
+for more capable men and	здібних чоловіків і
+women to join our ranks.	жінок у наші лави.
+Train as a Swordsman and come to us when you think you are ready. If you have been called by Odin to become a Crusader, that would be even better.	Тренуйся мечником і приходь до нас, коли вважатимеш, що готовий. Якщо Одін покликав тебе стати хрестоносцем — ще краще.
+Even in these relatively peaceful times, our training is ceaseless. We must be ready for the day with the tides of darkness shall rush against mankind...	Навіть у ці відносно мирні часи наші тренування безупинні. Ми маємо бути готові до дня, коли хвилі темряви ринуть на людство...
+To become a Crusader, you must train until you are Job Level 40. For more details, please speak with our leader inside.	Щоб стати хрестоносцем, треба натренуватися до 40 рівня професії. Подробиці — у нашого лідера всередині.
+May Odin	Хай Одін
+It's nice	Приємно
+It is now time	Тепер час
+for your final test.	для останнього тесту.
+My name is Bliant Piyord and I too, am preparing for the Holy War. It must've been quite a hassle to come all this way.	Мене звуть Бліант Піорд, і я теж готуюся до Святої війни. Мабуть, нелегко було прийти аж сюди.
+This test will gauge your skills in battle. Only those with great fighting ability can become Crusaders.	Цей тест оцінить твої бойові вміння. Хрестоносцями можуть стати лише ті, хто має великі бойові здібності.
+To take the battle test, bring	Щоб скласти бойовий тест, принеси
+1 ^3355FFHoly Water^000000. This will be used to purify you prior to taking the test.	1 ^3355FFHoly Water^000000. Нею тебе очистять перед тестом.
+Shall we	Почнімо
+begin right away?	одразу?
+Or do you need time	Чи тобі треба час
+to prepare yourself?	підготуватися?
+Are you prepared	Ти тепер готовий
+for the test now?	до тесту?
+Would you like to begin now, or do you still need time to make preparations?	Почнеш зараз чи тобі ще треба час на підготовку?
+I would like to begin.	Хочу почати.
+Give me some time to prepare.	Дайте трохи часу підготуватися.
+Just a second, you do not have a Rosary equipped. As a Crusader, you must always have a Rosary on your person.	Стривай, у тебе не вдягнено Rosary. Хрестоносець завжди має носити Rosary при собі.
+Come back and take	Повертайся й складай
+the test after you	тест, коли
+have a Rosary.	матимеш Rosary.
+For the battle test, please prepare one ^3355FFHoly water^000000.	Для бойового тесту підготуй, будь ласка, одну ^3355FFHoly water^000000.
+I told you just to purify the candidates.	Я ж сказав — лише щоб очистити кандидатів.
+Get prepares and come back to here.	Підготуйся й повертайся сюди.
+I will wait for you.	Я чекатиму.
+Then, I'll start	Тоді почну
+the test. You will	тест. Тебе
+be purified with the	очистять Holy Water,
+Holy Water you prepared.	яку ти підготував.
+Go and enter	Іди й зайди
+the waiting room.	в кімнату очікування.
+Defeat the monsters	Перемагай монстрів,
+that appear in	що з'являться на
+the 4 stages.	4 етапах.
+Prepare 1 ^3355FFHoly Water^000000 to take the battle test. As I've said, it will be used to purify you prior to taking the test.	Підготуй 1 ^3355FFHoly Water^000000 для бойового тесту. Як я казав, нею тебе очистять перед тестом.
+have prepared	підготував
+1 Holy Water.	1 Holy Water.
+waiting.	чекаю.
+You have completed	Ти склав
+all the tests to	усі тести, щоб
+become a Crusader.	стати хрестоносцем.
+Go talk to our	Іди поговори з нашим
+leader inside.	лідером усередині.
+We welcome you into	Вітаємо тебе в
+the ranks of those	лавах тих, хто
+preparing for the	готується до
+coming Holy War.	прийдешньої Святої війни.
+Are you not one of the ones in the process of becoming a Crusader?	Ти ж не один із тих, хто зараз стає хрестоносцем?
+It's not your turn	Ще не твоя черга
+to take my test yet.	складати мій тест.
+Come back after taking	Повертайся, коли складеш
+all the other tests.	усі інші тести.
+I'll see you soon.	До скорої зустрічі.
+May Odin's blessings	Хай благословення Одіна
+be with you.	буде з тобою.
+You will take	Останній тест ти
+the last test here.	складатимеш тут.
+If you are ready for	Якщо готовий до
+the test, enter the	тесту, зайди в
+Only one person can take the test at a time. If someone else is already testing, please wait until the testing area is made available once again.	Тест складає лише одна людина за раз. Якщо хтось уже складає, зачекайте, поки місце тесту знову звільниться.
+Each person will get 4 minutes to complete the test. If you wish to leave in the middle of the test, please disconnect from the game.	На тест кожному дається 4 хвилини. Якщо хочете вийти посеред тесту, вийдіть із гри.
+Go forth and defeat all	Іди й перемагай усіх
+the monsters that appear.	монстрів, що з'являться.
+You will not pass if any	Якщо хоч один лишиться,
+are remaining.	не складеш.
+4 minutes. Go forth	4 хвилини. Вперед,
+and do your best...	і старайся...
+[Athena Sonotora]	[Атена Сонотора]
+They say the	Кажуть,
+famous dance school	знаменита школа танцю
+here in Comodo is going	тут, у Comodo, скоро
+to open soon.	відкриється.
+To be a prima donna	Бути прима-балериною
+in the spotlight!	в променях прожекторів!
+I want to sign up too,	Я теж хочу записатися,
+but the requirements are	але вимоги такі
+so specific. I wonder if	специфічні. Може, все ж
+I should just try anyways...	спробувати...
+[Bor Robin]	[Бор Робін]
+Aah....	А-ах....
+A prima donna	Прима
+I'll be able to watch them become Dancers right before my eyes...!	Я побачу, як вони стають танцівницями просто на моїх очах...!
+It's great to be	Як добре бути
+a man in this day and age! Hurray for the Comodo Theater!	чоловіком у наш час! Слава театру Comodo!
+You want	Ти теж хочеш
+to go, too?	піти?
+It's a good opportunity to watch the Dancer job change test.	Чудова нагода подивитися тест зміни професії на Dancer.
+Go to the Job Change Area	Іти до місця зміни професії
+Yaay~~	Ура-а~~
+Well, I can't	Що ж, нічого не
+help it if you don't	вдієш, якщо ти не
+want to accompany me.	хочеш піти зі мною.
+[Aile]	[Айле]
+One two three four,	Раз два три чотири,
+Two two three four,	Два два три чотири,
+three four, three four,	три чотири, три чотири,
+one two three four.	раз два три чотири.
+Um?	Гм?
+I'm sorry, but you're interrupting my practice by looking at me funny.	Вибач, але ти заважаєш мені тренуватися, так дивно на мене дивлячись.
+.....Hey, haven't I seen you before?	.....Гей, ми ж уже бачилися?
+That's weird, I can't remember where I've seen you.	Дивно, не можу згадати, де я тебе бачила.
+if you have any new songs. We can always use some new music to complement our performances.	якщо в тебе є нові пісні. Нам завжди знадобиться нова музика до виступів.
+How are you	Як ти
+Do many people enjoy	Багатьом подобаються
+your performances?	твої виступи?
+Welco--Mmm?	Ласкаво прос--Гм?
+Hey, only authorized personnel can come here. Not just anyone can enter the Dance School.	Гей, сюди можна лише уповноваженим. До школи танцю може зайти не кожен.
+If you want to watch, why don't you go to the Dance Stage in town?	Якщо хочеш подивитися, іди на танцювальну сцену в місті.
+'Comodo Dance School,'	«Школа танцю Comodo»,
+where we teach various dances from different countries. We provide entertainement for travelers from all over the world.	де ми вчимо різних танців різних країн. Ми розважаємо мандрівників з усього світу.
+We also provide the opportunity for aspiring Dancers to become famous throughout the Rune-Midgarts Kingdom! Doesn't dancing in the spotlight sound spectacular?	А ще ми даємо майбутнім танцівницям нагоду прославитися на все королівство Rune-Midgarts! Хіба танцювати в променях прожекторів — не чудово?
+I think it's fair to let you know that our school is selective. So we don't accept students who don't seem to have the talent to become Dancers.	Чесно попереджу, що наша школа вибаглива. Тож учениць, у яких, схоже, немає таланту до танцю, ми не беремо.
+Do you want to sign up? You only have to write a couple of things on the application, and you can just come to the lessons once or twice and try it out.	Хочеш записатися? Треба лише вписати кілька речей у заяву, і можеш прийти на урок раз-другий спробувати.
+So what do	То що
+you want to do~?	хочеш зробити~?
+Fill out the application.	Заповнити заяву.
+I'll pass.	Я пас.
+Good choice!!	Чудовий вибір!!
+Just fill out the application right there.	Просто заповни заяву ось там.
+^3355FF*Shuffle Shuffle*^000000	^3355FF*Шурх-шурх*^000000
+Wow! What a pretty name! Just a moment, I have to show this to the director, so come back in a little bit, okay?	Ого! Яке гарне ім'я! Хвилинку, мені треба показати це директорці, тож приходь трохи згодом, гаразд?
+It seems that	Схоже, ти
+you aren't quite qualified to enroll in our school yet. You need to be at least Job Level 40.	ще не відповідаєш вимогам для вступу до нашої школи. Треба щонайменше 40 рівень професії.
+that you apply	щоб ти подала
+again when you meet	заяву знову, коли
+Just think about it.	Просто подумай.
+Don't forget to come back	Не забудь повернутися,
+if you change your mind.	якщо передумаєш.
+Hey, this place is only for authorized personnel. If you want to sing, you should go look into being a Bard.	Гей, сюди можна лише уповноваженим. Якщо хочеш співати, тобі варто подумати про бардів.
+Not all Archers	Не кожен лучник
+can become Dancers.	може стати танцівницею.
+At least, not without some sort of sex change~	Принаймні без зміни статі~
+Since you signed up earlier, I'll let you know some things you'll need to bring for your lessons.	Оскільки ти вже записалася, скажу, що треба принести на уроки.
+We're short on some supplies, but you'll be using them for yourself anyway. Just think of it as part of the tuition, so don't worry too much.	Нам бракує деяких припасів, але ти однаково використовуватимеш їх сама. Вважай це частиною плати за навчання, тож не переймайся.
+First, there's the tuition fee of ^CD688910,000 Zeny^000000. Then, you'll about ^CD688920 Sticky Mucus^000000 for shoe polish.	По-перше, плата за навчання — ^CD688910 000 Zeny^000000. Потім близько ^CD688920 Sticky Mucus^000000 для крему для взуття.
+Then, bring ^CD68893 Jellopy^000000 and ^CD68895 Red Potions^000000 to use as ointment. And of course, you'll need a pair of ^CD6889Shoes^000000.	Далі принеси ^CD68893 Jellopy^000000 і ^CD68895 Red Potion^000000 на мазь. І, звісно, пару ^CD6889Shoes^000000.
+Once again, that's	Ще раз: це
+^CD688910,000 Zeny^000000,	^CD688910 000 Zeny^000000,
+^CD688920 Sticky Mucus^000000,	^CD688920 Sticky Mucus^000000,
+^CD68893 Jellopy^000000,	^CD68893 Jellopy^000000,
+^CD68895 Red Potions^000000 and	^CD68895 Red Potion^000000 і
+^CD68891 Shoes^000000.	^CD68891 Shoes^000000.
+First, there's the tuition fee of ^CD688910,000 Zeny^000000. Then, bring ^CD68895 Earthworm Peelings^000000 for polishing the floor and, of course, a pair of ^CD6889Boots^000000.	По-перше, плата за навчання — ^CD688910 000 Zeny^000000. Потім принеси ^CD68895 Earthworm Peeling^000000 для натирання підлоги й, звісно, пару ^CD6889Boots^000000.
+Once again that's	Ще раз: це
+^CD68895 Earthworm Peelings^000000 and 	^CD68895 Earthworm Peeling^000000 і
+^CD68891 Boots^000000.	^CD68891 Boots^000000.
+First, there's the tuition fee of ^CD688910,000 Zeny^000000. Then, bring ^CD68892 Clam Shells^000000 for your costume, ^CD68895 Yellow Potions^000000 and ^CD688920 Jellopy^000000 to treat foot injuries.	По-перше, плата за навчання — ^CD688910 000 Zeny^000000. Потім принеси ^CD68892 Clam Shell^000000 для костюма, ^CD68895 Yellow Potion^000000 і ^CD688920 Jellopy^000000, щоб лікувати травми ніг.
+You'll also need to bring ^CD688910 Black Hairs^000000 to make wigs for the performances and, of course, a pair of ^CD6889Sandals^000000. Once again, that's...	А ще принеси ^CD688910 Black Hair^000000 на перуки для виступів і, звісно, пару ^CD6889Sandals^000000. Ще раз: це...
+^CD68892 Clam Shells^000000,	^CD68892 Clam Shell^000000,
+^CD68895 Yellow Potions^000000,	^CD68895 Yellow Potion^000000,
+^CD688920 Jellopy^000000,	^CD688920 Jellopy^000000,
+^CD688910 Black Hairs^000000 and	^CD688910 Black Hair^000000 і
+^CD6889Sandals^000000.	^CD6889Sandals^000000.
+Once you've gathered everything that you need, come back so that we can begin the lessons, okay?	Коли збереш усе потрібне, повертайся, і почнемо уроки, гаразд?
+everything!	усе!
+let me take your	візьму твою
+tuition fee.	плату за навчання.
+Next, go to ^CD6889Bijou^000000, who is in charge of the interviewing process. She will have a couple of things she'll need to ask you.	Далі йди до ^CD6889Біжу^000000, яка проводить співбесіду. Вона має кілька питань до тебе.
+everything yet?	ще не все?
+Let me remind you	Нагадаю тобі,
+so you can bring	щоб наступного разу
+what you need next time.	принесла потрібне.
+Bring...	Принеси...
+^CD6889Bijou^000000?	^CD6889Біжу^000000?
+You need to talk to her because she's in charge of the interviewing process. Don't worry, she should be somewhere here in the Dance School.	Тобі треба поговорити з нею, бо вона проводить співбесіду. Не хвилюйся, вона десь тут, у школі танцю.
+I'll be looking	Чекатиму на
+forward to a great	чудовий
+performance~	виступ~
+Welcom--Hm?	Ласкаво прос--Гм?
+Hey, only authorized	Гей, сюди можна
+personnel are allowed	лише уповноваженим
+in here.	особам.
+If you want to watch, be quiet and don't disturb the performers. Everyone here is busy practicing so that they can become fine Dancers.	Якщо хочеш подивитися, поводься тихо й не заважай виконавицям. Усі тут зайняті тренуваннями, щоб стати чудовими танцівницями.
+[Bijou]	[Біжу]
+You can't change jobs	Не можна змінити професію,
+if you still have skill	поки лишилися очки
+points left. Use the rest	навичок. Витрать решту
+and come back later.	й повертайся пізніше.
+Ooh, a Bard! Do you have any new songs to show us? We can always use some musical accompaniment for our dances.	О-о, бард! Маєш нові пісні для нас? Нам завжди знадобиться музичний супровід до танців.
+A lot of people	Мабуть, багатьом
+must love watching	подобається дивитися,
+you dance. Are you	як ти танцюєш. Тобі
+enjoying the spotlight?	подобається бути в центрі уваги?
+Oh dear~	Ох~
+You seem to have traveled quite a distance to watch me perform.	Схоже, ти пройшла чималий шлях, щоб подивитися, як я виступаю.
+I'm sorry, but I've retired. Now I'm focusing on training new Dancers. If you go to the Center Stage, you can watch my students~	Вибач, але я вже на спокої. Тепер я навчаю нових танцівниць. Якщо підеш до Центральної сцени, побачиш моїх учениць~
+Oh my~	Ох~
+become a Dancer,	стати танцівницею,
+I know you're excited, but the first step is the application. Go over to the left side of the stage where Aile can help you with that.	Я знаю, ти схвильована, але перший крок — заява. Іди на ліву частину сцени, там Айле тобі допоможе.
+G-goodness!	Б-боже!
+Look at that stomach fat!	Глянь на цей жирок на животі!
+Well, it's not much, so you'll lose it in no time. Especially since I'll be handling your training~	Що ж, його небагато, тож скинеш миттю. Тим паче що тренуватиму тебе я~
+The idea of the	Уявлення про
+perfect body sure	ідеальну фігуру так
+has changed since	змінилося, відколи
+I was young. Anyway...	я була молода. Хай там як...
+Let's start	Почнімо
+with the interview.	зі співбесіди.
+I'm only going to ask	Я поставлю лише
+a couple of simple things	кілька простих питань,
+so don't worry~	тож не хвилюйся~
+Oh, you're back~	О, ти повернулася~
+Have you studied	Ти ще
+some more? Try to	повчилася? Постарайся
+pass this time, okay?	цього разу скласти, гаразд?
+1. The Dancer's dance, ^CD6889Lady Luck^000000,	1. Танець танцівниці ^CD6889Lady Luck^000000
+increases which of the following?	підвищує що з наведеного?
+Intelligence (INT)	Інтелект (INT)
+Dexterity (DEX)	Спритність рук (DEX)
+Vitality (VIT)	Витривалість (VIT)
+Critical Attack Rate	Шанс критичної атаки
+2. Of the following,	2. Що з наведеного
+which can you not consider	не можна вважати
+to be a dance?	танцем?
+Tango	Танго
+Tap Dance	Чечітка
+HIP-HOP	HIP-HOP
+Hip Shaker	Hip Shaker
+best describes a Dancer?	найкраще описує танцівницю?
+Person who yells.	Та, що кричить.
+A loud person.	Гучна людина.
+A person who dances.	Та, що танцює.
+A person who sings.	Та, що співає.
+4. Which of the following	4. Що з наведеного
+cannot be associated with Comodo?	не пов'язане з Comodo?
+Beach city.	Пляжне місто.
+Dancer Job Change.	Зміна професії на Dancer.
+Always dark like the night.	Завжди темно, як уночі.
+Dungeons in 3 directions.	Підземелля в 3 боки.
+A lot of Thieves.	Багато злодіїв.
+5. Before Comodo, what is the region name of the region NorthEast of Pharoah's Lighthouse Island?	5. Як до Comodo називався регіон на північний схід від острова маяка Pharos?
+Elmeth Plateau	Плато Ельмет
+Comuko Beach	Пляж Комуко
+Comodo Beach	Пляж Комодо
+Ginai Swamp	Болото Ґінай
+6. Who is the most	6. Хто найкрасивіша
+beautiful dancer?	танцівниця?
+^660000completely wrong^000000.	^660000зовсім неправильно^000000.
+Didn't you see the	Ти що, не бачила
+other choices?!	інших варіантів?!
+Minus points...!	Мінус бали...!
+7. Of the following,	7. Хто з наведених
+who can perform together	може виступати разом
+with a Dancer?	із танцівницею?
+Assassin	Assassin
+Bard	Bard
+Sage	Sage
+8. Which of the following	8. Що з наведеного
+is not a specialty of Comodo?	не є фірмовим товаром Comodo?
+9. Who is the manager	9. Хто керує
+of the Comodo Casino?	казино Comodo?
+Yoo	Ю
+Moo	Му
+Hoon	Хун
+Roul	Рул
+10. Who accepts the	10. Хто приймає
+Dancer job change	заяви на зміну професії
+applications?	на Dancer?
+Aile	Айле
+Athena	Атена
+Sonotora	Сонотора
+1. What is the effect	1. Яка дія
+of the combined skill,	спільної навички
+^CD6889Mental Sensing^000000?	^CD6889Mental Sensing^000000?
+Instant monster death.	Миттєва смерть монстра.
+Doubles damage.	Подвоює шкоду.
+Increases experience.	Збільшує досвід.
+Increases attack speed.	Збільшує швидкість атаки.
+2. Which is considered	2. Що вважається
+bad etiquette on the dance	поганим етикетом на танцмайданчику
+floor after a dance?	після танцю?
+Thank your partner.	Подякувати партнерові.
+Praise your partner's dance.	Похвалити танець партнера.
+Ask to dance a different dance.	Запросити на інший танець.
+Criticize your partner.	Розкритикувати партнера.
+3. Which is not an	3. Яка реакція
+appropriate response	недоречна,
+when someone makes	коли партнер
+a mistake while you	помиляється, поки ви
+are dancing together?	танцюєте разом?
+Smile at each other and continue dancing.	Усміхнутися одне одному й танцювати далі.
+Point out the mistake.	Вказати на помилку.
+Ignore it if the dancer does not realize it.	Не зважати, якщо партнер не помітив.
+Give them a smile.	Усміхнутися.
+can you change jobs	можна змінити професію
+to a Dancer?	на Dancer?
+Cocomo	Cocomo
+Sandarman	Sandarman
+Comudo	Comudo
+5. How many dungeons	5. Скільки підземель
+are directly connected	безпосередньо пов'язані
+to Comodo?	з Comodo?
+6. Which of the following	6. Хто з наведених
+is not a Cute Pet monster?	не є Cute Pet?
+7. Who is the most	7. Хто найграційніша
+graceful dancer?	танцівниця?
+8. What is the	8. Яка точна
+exact name of the	назва
+Kafra in Comodo?	Kafra в Comodo?
+Kafra Headquarters	Kafra Headquarters
+Kafra West Headquarters	Kafra West Headquarters
+Kafra Service	Kafra Service
+ Western Branch	 Western Branch
+9. What is my name?	9. Як мене звати?
+Borjuis	Боржуїс
+Bourgeois	Буржуа
+Beruberu	Беруберу
+10. What is the	10. Яка дія
+effect of ^CD6889Lullaby^000000?	^CD6889Lullaby^000000?
+Casts the Blind effect in the area.	Накладає сліпоту на ділянку.
+Casts the Sleep effect on the area.	Накладає сон на ділянку.
+Puts a night effect on the area.	Накладає ефект ночі на ділянку.
+Freezes the area.	Заморожує ділянку.
+of the skill ^CD6889Dance Lessons^000000?	навички ^CD6889Dance Lessons^000000?
+Increases INT	Підвищує INT
+Increases the effect of dancing skills	Посилює танцювальні навички
+Increase damage of Whip weapons.	Збільшує шкоду батогів.
+Inflict Stun on a certain area around the caster.	Оглушує на певній ділянці навколо.
+2. What dance uses shoes	2. У якому танці взуття
+that are designed to make	зроблене так, щоб
+sound as the dancer rolls	звучати, коли танцівник
+their feet and taps the	перекочує стопу й
+ground to create a rhythm?	вистукує ритм?
+Improve Concentration	Improve Concentration
+Double Strafing	Double Strafing
+is not a characteristic of a Dancer?	не є рисою танцівниці?
+Uses Dance skills. 	Використовує танцювальні навички.
+Attacks from a distance.	Атакує на відстані.
+Uses Whips.	Використовує батоги.
+Uses Two-handed swords.	Використовує дворучні мечі.
+4. Which town has	4. У якому місті
+the most Dancers?	найбільше танцівниць?
+5. Of the following,	5. Хто з наведених
+who dances most beautifully?	танцює найкрасивіше?
+6. What is the Dancer	6. У чому танцівниця
+better at than the other	краща за інші
+job classes?	професії?
+Health	Здоров'я
+Acting 	Акторство
+Dancing 	Танець
+Magic 	Магія
+7. Who is the manager	7. Хто керує
+Ryu	Рю
+8. What item cannot	8. Яку річ танцівниця
+be equipped by a Dancer?	не може вдягнути?
+Kitty Band 	Kitty Band
+Two-handed Sword	Two-handed Sword
+9. Do you think you	9. Як думаєш, можна
+can say this quiz is	сказати, що ця вікторина
+frustrating and annoying?	дратує й набридає?
+10. Which of the following	10. Хто з наведених
+is not a Jazz musician?	не джазовий музикант?
+Art Blakey	Art Blakey
+Billie Holiday 	Billie Holiday
+Louis Armstrong 	Louis Armstrong
+Bud Powell 	Bud Powell
+Elder Willow 	Elder Willow
+Good job~	Гарна робота~
+It seems like you	Схоже, ти
+answered all the	відповіла на всі
+questions~	питання~
+Your score is	Твій результат
+Very well done!	Дуже добре!
+A perfect score!	Ідеальний результат!
+There aren't too many people who apply for the Dancer job with this kind of knowledge. I'm sorry for judging you by your looks~	Не так багато хто подає заяву на Dancer із такими знаннями. Вибач, що судила про тебе з вигляду~
+Whew~	Фух~
+Now you only have the Dance Test. While we prepare the test, why don't you rest a bit? Ho ho ho~	Тепер лишився тільки танцювальний тест. Поки ми його готуємо, може, трохи відпочинеш? Хо-хо-хо~
+It wasn't perfect, but I'll let you pass.	Не ідеально, але я тебе пропущу.
+You.. You failed!	Ти.. Ти провалилася!
+Was it too hard?	Було надто важко?
+When I was young, everyone knew at least enough to pass this test. Go and study some more before coming back, okay?	Коли я була молода, усі знали щонайменше стільки, щоб скласти цей тест. Іди ще повчися й повертайся, гаразд?
+for the Dance Test?	до танцювального тесту?
+If you like, I can	Якщо хочеш, можу
+explain the instructions.	пояснити правила.
+Listen to instructions.	Вислухати правила.
+Go to the testing area.	Іти на місце тесту.
+First of all, each person gets ^CD68891 minute^000000 for the test, and everyone dances ^CD6889one at a time^000000. Don't worry if you've never danced before~	По-перше, на тест кожній дається ^CD68891 хвилина^000000, і танцюють ^CD6889по одній^000000. Не хвилюйся, якщо ніколи не танцювала~
+Once you enter the testing area, you will see the stage. First, ^CD6889change your camera angle so that it faces forward^000000. It will probably work if you ^CD6889double-click on the right mouse button^000000.	Зайшовши на місце тесту, побачиш сцену. Спершу ^CD6889поверни камеру так, щоб вона дивилася вперед^000000. Мабуть, спрацює ^CD6889подвійний клік правою кнопкою миші^000000.
+If you don't reset your camera angle, you may get the ^CD6889Up, Down, Left, Right^000000 commands confused.	Якщо не скинеш кут камери, можеш переплутати команди ^CD6889Вгору, Вниз, Ліворуч, Праворуч^000000.
+Wait for your turn in the ^CD6889waiting room^000000. If the person in front of you fails, or if it's your turn in line, your test will begin.	Чекай своєї черги в ^CD6889кімнаті очікування^000000. Якщо та, що перед тобою, провалиться або настане твоя черга, твій тест почнеться.
+If there are a lot of people, not everyone might fit in the waiting room. If that's the case, just create an orderly line~	Якщо людей багато, не всі вмістяться в кімнату очікування. Тоді просто станьте в чергу~
+When the test begins, the music will be broadcast, as well as the direction in which you should move. Just follow the instructions and move your legs.	Коли тест почнеться, гратиме музика й оголошуватимуть, куди рухатися. Просто виконуй вказівки й рухай ногами.
+Remember, ^CD6889you will be disqualified if you don't perform the steps with the right timing^000000. Be careful, the test is very strict~	Пам'ятай: ^CD6889тебе дискваліфікують, якщо не виконаєш кроки в такт^000000. Обережно, тест дуже суворий~
+Well then~	Що ж~
+Good luck...!!	Удачі...!!
+fail last time?	провалилася минулого разу?
+Don't worry, just	Не хвилюйся, просто
+try to feel the rhythm~	спробуй відчути ритм~
+I saw your	Я бачила
+dance earlier.	твій танець щойно.
+You were great!	Ти була чудова!
+Your performance shows that you are than qualified to become a Dancer. Well then, let me change your job.	Твій виступ показує, що ти більш ніж гідна стати танцівницею. Що ж, дозволь змінити тобі професію.
+With the blessing of our goddess, you shall be reborn as a Dancer. From now on, no one will leave your presense without a smile~	З благословення нашої богині ти відродишся танцівницею. Відтепер ніхто не піде від тебе без усмішки~
+You look great	Ти чудово виглядаєш
+as a Dancer~	як танцівниця~
+Here's a small	Ось невеличкий
+gift from me.	подарунок від мене.
+May your performances always bring joy to your audience~	Хай твої виступи завжди дарують радість глядачам~
+[Pyorgin]	[Пйоргін]
+Please wait in	Будь ласка, зачекайте в
+Click the Chatroom	Клацніть віконце чату,
+box to enter.	щоб увійти.
+Also, those who	А ще ті, кому
+are curious about	цікаво подивитися
+the test can watch	тест, можуть дивитися
+backstage.	з-за лаштунків.
+[Tohobu]	[Тохобу]
+Hmm? What business do you have here?	Гм? Яка в тебе тут справа?
+If you wish to enter this sacred area,	Якщо хочеш увійти до цього святого місця,
+you must give me your name and job level!	назви мені своє ім'я й рівень професії!
+....Eh?	....Га?
+Oh!^FF0000gosh^000000! I am sorry, I think I misunderstood you from someone I know.	О! ^FF0000Боже^000000! Вибач, здається, я сплутав тебе з одним знайомим.
+It is odd...I never misunderstand people...oh, well. Have a good day.	Дивно... я ніколи не плутаю людей... ну що ж. Гарного дня.
+Now, please tell me your name and job level.	А тепер, будь ласка, назви своє ім'я й рівень професії.
+Tell him.	Сказати йому.
+To ignore another is disrespectful, get out!	Ігнорувати іншого — неповага, геть!
+...did I say it right?	...я правильно сказав?
+Very well... why have you come here	Добре... навіщо ти прийшов сюди
+To visit and learn about monks.	Відвідати й дізнатися про ченців.
+I wish to become a monk...	Я хочу стати ченцем...
+I'm tired and need to rest...	Я втомився й хочу відпочити...
+We monks live our lives for spiritual enlightenment.	Ми, ченці, живемо заради духовного просвітлення.
+We improve our bodies as well as our minds to reach true inner peace.	Ми вдосконалюємо і тіло, і розум, щоб досягти справжнього внутрішнього спокою.
+May you find your inner peace as well.	Хай і ти знайдеш свій внутрішній спокій.
+Hmm you seem as though you have been training for this...	Гм, схоже, ти до цього тренувався...
+That is good. Go see our sensei Moohae. Speak with him.	Це добре. Іди до нашого сенсея Мухе. Поговори з ним.
+He will help you start your training.	Він допоможе тобі почати тренування.
+Hmm, you do not seem ready to become a monk.	Гм, ти, схоже, не готовий стати ченцем.
+To become a monk you must be,	Щоб стати ченцем, треба бути
+at least a job level 40 Acolyte.	служителем щонайменше 40 рівня професії.
+If not, you are not yet ready to become a monk.	Якщо ні — ти ще не готовий стати ченцем.
+Come back to me when you have trained more	Повертайся до мене, коли більше потренуєшся,
+and I will let you know if you are ready.	і я скажу, чи ти готовий.
+I hope that you will soon join us on our	Сподіваюся, ти скоро приєднаєшся до нас на
+path of inner peace and enlightenment.	шляху внутрішнього спокою й просвітлення.
+I'll be waiting here for you.	Я чекатиму на тебе тут.
+Hahahha that was a good joke!	Ха-ха-ха, гарний жарт!
+Yes, we all need to take a rest once in a while...	Так, усім нам часом треба відпочивати...
+It is a good idea not to stress your self.	Добра думка — не перенапружуватися.
+Come in and make yourself comfortable.	Заходь і розташовуйся зручно.
+Rest as long as you need to.	Відпочивай скільки треба.
+I hope that you become energized	Сподіваюся, ти наберешся сил,
+when observing our brothers in their	спостерігаючи за нашими братами в їхньому
+pursuit of spiritual enlightenment.	прагненні духовного просвітлення.
+I hope you reach it too.	Сподіваюся, ти теж його досягнеш.
+What do you think? Did your visit reveal anything to your spirit?	Що скажеш? Чи відкрив твій візит щось твоєму духу?
+I wish to become a monk.	Я хочу стати ченцем.
+I need to rest...	Мені треба відпочити...
+I see, there is no shame in that.	Розумію, у цьому немає сорому.
+I hope that your experience here with	Сподіваюся, досвід тут із
+our brothers has helped you become one	нашими братами допоміг тобі стати на
+step closer to true enlightenment.	крок ближче до справжнього просвітлення.
+Come back to me when you have trained more on your own	Повертайся до мене, коли більше потренуєшся сам,
+I hope that you will soon join us in our	Сподіваюся, ти скоро приєднаєшся до нас на
+path to inner peace and enlightenment.	шляху до внутрішнього спокою й просвітлення.
+You must give me your name, job level, and level!	Назви мені своє ім'я, рівень професії й рівень!
+Now, please tell me your name as well as your job level!	А тепер, будь ласка, назви своє ім'я й рівень професії!
+Okay, Now, why have you come here	Гаразд, тепер — навіщо ти прийшов сюди
+We monks live our lives for God and spiritual enlightenment.	Ми, ченці, живемо заради Бога й духовного просвітлення.
+That is good. Go see our sensei Moohae, speak with him	Це добре. Іди до нашого сенсея Мухе, поговори з ним,
+and he will help you start new training.	і він допоможе тобі почати нове тренування.
+Listen carefully on your journey.	Уважно слухай у своїй мандрівці.
+There is much to learn.	Є чого вчитися.
+Hmm... would you like to meet sensei Moohae?	Гм... хочеш зустрітися із сенсеєм Мухе?
+He is in the south east area in 'The Hall of Monks'.	Він у південно-східній частині «Зали ченців».
+I hope you do well in your training and I look forward to seeing you again.	Сподіваюся, ти добре тренуватимешся, і чекаю на нашу наступну зустріч.
+Welcome to the central chamber of our Church.	Ласкаво просимо до центральної зали нашої Церкви.
+Please, try not to disturb the other monks.	Будь ласка, намагайся не турбувати інших ченців.
+Even if you are a monk yourself.	Навіть якщо ти сам чернець.
+How dare you set foot in	Як ти смієш ступати
+this holy building! ! !	до цієї святої будівлі!!!
+Where is your respect?!	Де твоя повага?!
+Leave this place ! ! !	Покинь це місце!!!
+Hmmm... come in.	Гм... заходь.
+You may learn something...	Можливо, чогось навчишся...
+Hmm.....you wish to see our sensei Moohae?	Гм..... хочеш побачити нашого сенсея Мухе?
+He is in the south east section of this building.	Він у південно-східній частині цієї будівлі.
+I look forward to seeing you become a monk and joining us.	Чекаю, коли ти станеш ченцем і приєднаєшся до нас.
+[Sensei Moohae]	[Сенсей Мухе]
+Greetings, you seem to be on a pure path.	Вітаю, ти, схоже, на чистому шляху.
+Come in, come in, what can I do for you today?	Заходь, заходь, чим можу допомогти сьогодні?
+If you have free skill points, you will lose them during a job change.	Якщо маєш вільні очки навичок, при зміні професії ти їх втратиш.
+Make sure to use any skill points you have.	Обов'язково витрать усі очки навичок.
+I sense a fighting spirit, do you wish to become a monk? 	Я відчуваю бойовий дух, ти хочеш стати ченцем?
+My apologies... It has been some time since	Вибач... Давно я не відчував
+I have sensed someone with your strength.	людини з такою силою.
+I hope you find your path young one.	Сподіваюся, ти знайдеш свій шлях, юначе.
+There are still those who wish to follow the old ways.	Ще є ті, хто хоче йти старими шляхами.
+A strong young man. I am pleased of your will to join us.	Сильний юнак. Я радий твоїй волі приєднатися до нас.
+Such a delicate flower. I am pleased to see your will to join us.	Така тендітна квітка. Я радий бачити твою волю приєднатися до нас.
+Oh, you are the new pupil that wishes to join us...	О, ти новий учень, що хоче приєднатися до нас...
+Well there are a few things that you should know prior to beginning your training.	Що ж, є кілька речей, які тобі варто знати перед початком навчання.
+We monks are on a path of inner peace and enlightenment.	Ми, ченці, на шляху внутрішнього спокою й просвітлення.
+We strive to bring such peace to all others with great care.	Ми прагнемо з великою дбайливістю нести цей спокій усім іншим.
+We monks achieve this from mental and physical training.	Ми, ченці, досягаємо цього розумовим і фізичним тренуванням.
+We search for enlightenment in our surroundings and in nature.	Ми шукаємо просвітлення в довколишньому світі й у природі.
+It is, of course, important to always keep our original faith in God.	Звісно, важливо завжди зберігати нашу первісну віру в Бога.
+This is not an easy life and the true test of becoming a monk is having the ability to endure all of which I said...	Це нелегке життя, і справжнє випробування на шляху до ченця — здатність витримати все, про що я сказав...
+The life of a monk is not for everybody, only those strong enough can become a monk.	Життя ченця не для кожного, ченцем можуть стати лише достатньо сильні.
+Now, that you understand all of this,	Тепер, коли ти все це розумієш,
+prepare yourself to train	приготуйся тренувати
+your strength and spirit.	свою силу й дух.
+Let us start with a simple task.	Почнімо з простого завдання.
+Find these items and return to me.	Знайди ці предмети й повертайся до мене.
+Why the face? This is a test of your abilities.	Чого ти кривишся? Це перевірка твоїх здібностей.
+What's wrong? This is a test of your abilities.	Що не так? Це перевірка твоїх здібностей.
+You do understand don't you? This is a test of your abilities.	Ти ж розумієш? Це перевірка твоїх здібностей.
+Don't look at me like that. This is a test of your abilities.	Не дивися на мене так. Це перевірка твоїх здібностей.
+You don't seem concerned, this is a test of your abilities You should take this seriously.	Ти, схоже, не переймаєшся, а це перевірка твоїх здібностей. Тобі варто поставитися серйозно.
+It is a test of your abilities so make sure you acquire these on your own.	Це перевірка твоїх здібностей, тож добудь їх неодмінно сам.
+Don't be concerned, I believe you can do it. This is only to test your abilities.	Не хвилюйся, я вірю, що ти зможеш. Це лише перевірка твоїх здібностей.
+If you are unable to return with these items, you are not yet ready to become a monk.	Якщо не зможеш повернутися з цими предметами, ти ще не готовий стати ченцем.
+Be sure to collect all the items I listed.	Неодмінно збери всі перелічені предмети.
+You are back, did you bring what I asked?	Ти повернувся, приніс те, що я просив?
+Well done, you found all the items.	Молодець, ти знайшов усі предмети.
+I will tell this to the elders.	Я скажу про це старійшинам.
+Let's see who is to see you next..	Подивімося, до кого тобі далі..
+Ah... go find elder Touha.	А... іди знайди старійшину Туху.
+He is in the north west.	Він на північному заході.
+How can you think to be done?	Як ти можеш думати, що закінчив?
+You do not have what I asked for!	У тебе немає того, що я просив!
+5 Sticky Mucus,	5 Sticky Mucus,
+10 Earthworm Peeling,	10 Earthworm Peeling,
+20 Green Herb.	20 Green Herb.
+These are the items I require, go find them all.	Ось які предмети мені потрібні, іди знайди їх усі.
+...eh?	...га?
+Very good, you found all the items.	Дуже добре, ти знайшов усі предмети.
+Why did you return?	Чого ти повернувся?
+20 Yoyo Tail,	20 Yoyo Tail,
+5 Iron Ore,	5 Iron Ore,
+3 Blue Herb.	3 Blue Herb.
+See, that wasn't so bad you real found all the items.	Бачиш, не так уже й погано, ти справді знайшов усі предмети.
+The next step will be given	Наступний крок дасть
+to you by Touha.	тобі Туха.
+30 Stem,	30 Stem,
+5 Jellopy	5 Jellopy
+10 Worm Peelings	10 Worm Peeling
+Impressive, you really found all the items.	Вражає, ти справді знайшов усі предмети.
+Your next step will be with..	Твій наступний крок буде з..
+elder Touha. Go find him.	старійшиною Тухою. Іди знайди його.
+5 Solid Shell,	5 Solid Shell,
+20 Shell,	20 Shell,
+5 Zargon.	5 Zargon.
+Hello again. Back so soon?	Знову привіт. Так швидко?
+Very nice, you found all the items.	Дуже гарно, ти знайшов усі предмети.
+Where are the items...?	Де предмети...?
+5 Cyfar,	5 Cyfar,
+10 White Herb,	10 White Herb,
+10 Yellow Herb.	10 Yellow Herb.
+Excellent, all the items I asked for.	Чудово, усі предмети, які я просив.
+10 Tooth of Bat,	10 Tooth of Bat,
+5 Bear's Foot skin	5 Bear's Foot skin
+20 Poison Spore	20 Poison Spore
+Wow, you found all the items!!	Ого, ти знайшов усі предмети!!
+5 Porcupine Quill,	5 Porcupine Quill,
+20 Cobweb,	20 Cobweb,
+10 Bug Leg.	10 Bug Leg.
+I told you already.	Я ж уже казав.
+Go find ^CC0000Touha^000000.	Іди знайди ^CC0000Туху^000000.
+He is a little north west of here.	Він трохи на північний захід звідси.
+Oh, are you still in the process of training?	О, ти ще тренуєшся?
+Hurry and finish!	Швидше закінчуй!
+I hear good things coming from your training.	Я чую гарні відгуки про твоє тренування.
+Good luck and work hard. You will do great things as a monk.	Удачі й старанно працюй. Ти зробиш великі справи як чернець.
+.......Hmmm.....	.......Гм.....
+Go to Tomoon, get a special potion from him. It will look like a green potion, but it isn't. Bring it to me...	Іди до Тумуна, візьми в нього особливе зілля. Воно схоже на зелене зілля, але це не воно. Принеси його мені...
+Do you still have the medicine you were supposed to bring?	У тебе ще є ліки, які ти мав принести?
+You must drink that green potion to strengthen yourself for becoming a monk.	Ти маєш випити те зелене зілля, щоб зміцнитися на шляху до ченця.
+Have you finished the task? Good, so you do have what it takes to become a monk.	Ти виконав завдання? Добре, отже, ти маєш те, що потрібно, щоб стати ченцем.
+You didn't throw away the precious potion did you?	Ти ж не викинув дорогоцінне зілля?
+The potion you drank earlier must be taking its effect by now.	Зілля, яке ти випив, мабуть, уже діє.
+Now that you drank the potion your training to become a monk will begin shortly...	Тепер, коли ти випив зілля, твоє тренування на ченця скоро почнеться...
+But first, answer me these questions.	Але спершу відповідай на ці питання.
+Do you dedicate the remainder of your life to the pursuit of purity?	Чи присвячуєш ти решту життя прагненню чистоти?
+....with that kind of reply...	....з такою відповіддю...
+Have you not enough heart to become a monk?	Хіба в тебе не досить серця, щоб стати ченцем?
+Do you feel you have not suffered enough?	Ти відчуваєш, що настраждався замало?
+Think about it a little more and return!	Подумай ще трохи й повертайся!
+We cannot accept a monk who is tainted with doubt...	Ми не можемо прийняти ченця, затьмареного сумнівом...
+Will you take advantage of the abilities gained through our training to use for personal benefit?	Чи використовуватимеш здібності, здобуті тренуваннями, для особистої вигоди?
+...then we cannot accept you as a monk. We, monks do not practice for personal benefit.	...тоді ми не можемо прийняти тебе в ченці. Ми, ченці, тренуємося не заради особистої вигоди.
+We lead our lives honorably and as holy executioners to the damned.	Ми живемо шляхетно, як святі кати проклятих.
+Go back where you're from and reconsider what it means to be a monk...	Повертайся, звідки прийшов, і переосмисли, що означає бути ченцем...
+How you stand before me now, you will never last as a monk and will be tainted by that which is evil...	Такий, як ти стоїш переді мною зараз, ти ніколи не встоїш як чернець і будеш заплямований злом...
+Will you punishing those who are against	Чи каратимеш тих, хто стоїть проти
+veritas and aequitas? ^CCCCCC(Truth and Justice)^000000	veritas і aequitas? ^CCCCCC(Істини й Справедливості)^000000
+Who do you think we, the monks are for!	Для чого, по-твоєму, існуємо ми, ченці!
+Any creature that is against the will of such spawns from the dregs of the world!	Будь-яке створіння, що йде проти такої волі, — породження покидьків світу!
+They are not worthy to exist!	Вони не гідні існувати!
+Return when you are ready to face and eliminate that which is evil.	Повертайся, коли будеш готовий протистояти злу й знищувати його.
+Then you will know what you have to do next without my instructions.	Тоді ти знатимеш, що робити далі, без моїх вказівок.
+Will you cooperate with others who have the same goal as yours and sacrifice yourself as a means to an end?	Чи співпрацюватимеш з іншими, хто має ту саму мету, жертвуючи собою заради неї?
+Did you say no...? This is unacceptable...	Ти сказав «ні»...? Це неприйнятно...
+If you can help your comrades by sacrificing yourself that is a true display of purity.	Якщо можеш допомогти товаришам, пожертвувавши собою, — це справжній прояв чистоти.
+Go back and contemplate upon what it means to sacrifice yourself for those you care for.	Повертайся й поміркуй, що означає жертвувати собою заради тих, хто тобі дорогий.
+Sacrificing yourself for others may seem easy, but it's the most difficult thing to do as a human being.	Жертвувати собою заради інших може здаватися легким, але для людини це найважче.
+Will you assist your comrades by gathering monsters to follow you?	Чи допомагатимеш товаришам, збираючи за собою монстрів?
+That is not acceptable. Purposely taunting monsters to follow you can be very dangerous and harmful to others. This is not the way of a monk.	Це неприйнятно. Навмисно водити за собою монстрів дуже небезпечно й шкідливо для інших. Це не шлях ченця.
+... that behavior is regarded as careless and is not tolerated.	... така поведінка вважається безвідповідальною й неприпустима.
+Even though you may be nearly invincible when hardening your body that skill is meant to be used for emergency situation not to be used for such disrespectful use!	Хоч загартувавши тіло, ти можеш бути майже невразливим, ця навичка призначена для надзвичайних ситуацій, а не для такого неповажного вжитку!
+You might feel that's helping others, but it's not true.	Тобі може здаватися, що це допомагає іншим, але це не так.
+Consider what it is you must do as a monk for others again.	Подумай ще раз, що ти маєш робити як чернець для інших.
+Will you yell and shout the same things over and over again in towns or in fields?	Чи кричатимеш те саме знову й знову в містах чи на полях?
+You are not allowed to do so. This doesn't apply only to monks but to everyone.	Так не можна. Це стосується не лише ченців, а всіх.
+Nobody wants their peace disturbed!	Ніхто не хоче, щоб порушували його спокій!
+Even if you mean well by it, it is disrespectful and not allowed.	Навіть якщо в тебе добрі наміри, це неповажно й не дозволено.
+Are you willing to die for others on your monk's path of being a holy executioner?	Чи готовий ти померти за інших на шляху ченця, святого ката?
+You cannot become a monk with such an attitude!!!	З таким ставленням ченцем не стати!!!
+If we can eliminate at least one more enemy of ours by sacrificing ourselves, that's what is expected of you as a holy executioner in whom we are trained to be.	Якщо, пожертвувавши собою, ми можемо знищити бодай ще одного ворога, — саме цього чекають від тебе як від святого ката, яким нас навчають бути.
+If you are unwilling to sacrifice yourself for those you care about,	Якщо ти не готовий жертвувати собою заради тих, хто тобі дорогий,
+how can you expect to reach true enlightenment?	як ти сподіваєшся досягти справжнього просвітлення?
+Ponder upon the real meaning of life and death!!	Поміркуй над справжнім сенсом життя й смерті!!
+Lastly, make your oath that you will keep these vows.	І наостанок присягни, що дотримуватимешся цих обітниць.
+ I vow to keep these oaths.	 Присягаю дотримуватися цих обітниць.
+...eh...no...	...е...ні...
+Then your training isn't completed.	Тоді твоє тренування не завершене.
+You will not be accepted as a monk my boy.	Тебе не приймуть у ченці, хлопче.
+You will not be accepted as a monk little girl.	Тебе не приймуть у ченці, дівчинко.
+In light of this, your training will start again from the beginning....	З огляду на це твоє тренування почнеться знову з початку....
+Calm down yourself... I reconsidered... perhaps you are simply not ready for the commitment yet.	Заспокойся... Я передумав... можливо, ти просто ще не готовий до такого зобов'язання.
+Come back later when you're ready...	Повертайся пізніше, коли будеш готовий...
+I hope that you are able to realize what you are to become soon my boy...	Сподіваюся, ти скоро усвідомиш, ким маєш стати, хлопче...
+I hope that you are able to realize what you are to become soon my girl...	Сподіваюся, ти скоро усвідомиш, ким маєш стати, дівчино...
+Then your training is complete...	Тоді твоє тренування завершене...
+Please come closer.	Будь ласка, підійди ближче.
+We welcome you brother, in our holy battle against evil!	Вітаємо тебе, брате, у нашій святій битві проти зла!
+We welcome you sister, in our holy battle against evil!	Вітаємо тебе, сестро, у нашій святій битві проти зла!
+My brother, your oath has been heard by all around us.	Брате мій, твою присягу почули всі довкола.
+My sister, your oath has been heard by all around us.	Сестро моя, твою присягу почули всі довкола.
+I will now perform the ultimate techniques upon your body...	Тепер я застосую до твого тіла найвищі техніки...
+I will use these ancient techniques to amplify your strength through the use of pressure points on your body.	За допомогою цих давніх технік я посилю твою силу через точки тиску на твоєму тілі.
+Close your eyes.........	Заплющ очі.........
+And relax your body.......	І розслаб тіло.......
+^00CCCC- You breathe in deeply -^000000	^00CCCC- Ви глибоко вдихаєте -^000000
+^CC0000- You feel fingers poking you all over your body with swiftness -^000000	^CC0000- Ви відчуваєте, як пальці швидко тицяють вас по всьому тілу -^000000
+Kiiii~~~Yahahhhhhhh!!!	Кі-і-і~~~Я-ха-а-а-а!!!
+Ooooohaaa!!!	У-у-у-ха!!!
+Kiii~~~Yahahhhhhhh!!!	Кі-і-і~~~Я-ха-а-а-а!!!
+Haa~ Haa~ Haa~!!!!!	Ха~ Ха~ Ха~!!!!
+.... now open your eyes......	.... тепер розплющ очі......
+....and see life through the eyes of a monk.	....і подивися на життя очима ченця.
+....You are a monk.	....Ти чернець.
+...heh.	...хе.
+Well...I guess I am too old to do that anymore...I was better when I was younger...	Що ж... мабуть, я вже застарий для такого... замолоду в мене виходило краще...
+...anyways, you are a monk now.	...хай там як, тепер ти чернець.
+I hope you will keep your vow..	Сподіваюся, ти дотримаєш обітниці..
+continue your training on your path and practice harder.	продовжуй тренування на своєму шляху й тренуйся старанніше.
+Now...you may leave where the wind may take you.	Тепер... можеш іти, куди понесе вітер.
+Oh and I have a gift for you before you leave.	О, і в мене для тебе подарунок, перш ніж підеш.
+You are...an acolyte..?	Ти... служитель..?
+If you seek consultation, go to the Sanctuary in Prontera. This place is for Monks, not for you.	Якщо шукаєш поради, іди до Святилища в Prontera. Це місце для ченців, а не для тебе.
+Unless you intend to become a monk....please leave.	Якщо не збираєшся стати ченцем... будь ласка, йди.
+How's your practice going?	Як твоє подвижництво?
+I hope you are still training and keeping your vows.	Сподіваюся, ти й далі тренуєшся й дотримуєшся обітниць.
+We must always continue our training in life and stay true to our path.	Ми маємо завжди продовжувати тренування в житті й лишатися вірними своєму шляху.
+Otherwise evil will come and taint our mind with impurities.	Інакше прийде зло й заплямує наш розум нечистотами.
+Don't forget your vows, stay on your path and	Не забувай обітниць, тримайся свого шляху й
+do not let any evil taint your pure heart.	не дай злу заплямувати твоє чисте серце.
+If you seek consultation, go to the Sanctuary in Prontera.	Якщо шукаєш поради, іди до Святилища в Prontera.
+We do not have anything of interest to you here, please leave and do not disturb the other monks.	Тут для тебе немає нічого цікавого, будь ласка, йди й не турбуй інших ченців.
+[Touha]	[Туха]
+What brings you to me.	Що тебе привело до мене.
+Do you wish to share a conversation with me?	Хочеш побесідувати зі мною?
+Oh, I see. You're on the monk in training.	О, ясно. Ти вчишся на ченця.
+You already possess a similar spirit as a monk's.	У тебе вже дух, схожий на дух ченця.
+By the looks of you, it seems, you	З вигляду, схоже, ти
+have already visited Sensei Moohae. Good.	вже був у сенсея Мухе. Добре.
+Let me inform you about certain things you must know as a monk.	Розповім тобі деякі речі, які ченцеві треба знати.
+Then I will help you to strengthen your body so that you can bear your next training.	Потім допоможу зміцнити тіло, щоб ти витримав наступне тренування.
+Calm your mind.	Заспокой розум.
+Relax your body...are you ready?	Розслаб тіло... ти готовий?
+Please come back when you're ready.	Будь ласка, повертайся, коли будеш готовий.
+Ok...then.	Гаразд... тоді.
+Please repeat after me.	Будь ласка, повторюй за мною.
+I seek the path	Я шукаю шлях
+of enlightenment.	просвітлення.
+We monks	Ми, ченці,
+shall hold true	будемо вірні
+to what we believe	тому, у що віримо,
+and will help protect others	і захищатимемо інших
+through the teachings	вченням,
+we learn through our lives.	що осягаємо в житті.
+In nomine Patris, et Filii	In nomine Patris, et Filii
+et Spiritus Sancti.	et Spiritus Sancti.
+I commit myself to	Я присвячую себе
+veritas and aequitas.	veritas і aequitas.
+I will follow my path	Я йтиму своїм шляхом
+to enlightenment and purity.	до просвітлення й чистоти.
+I will protect my	Я захищатиму
+brothers with my life.	братів своїм життям.
+Evil shall never be	Зло ніколи не
+victorious while I breathe.	переможе, поки я дихаю.
+And shepherds we shall be,	І пастирями ми будемо
+for thee my lord for thee.	для тебе, мій Господи, для тебе.
+Power hath descended forth	Сила зійшла
+from the hand	з руки,
+so our feet may swiftly carry	щоб ноги наші швидко несли
+out thy command. And we shall	твій наказ. І потечемо ми
+flow a river forth to thee and	рікою до тебе,
+teeming with souls shall it ever be	і повна душ буде вона довіку
+Ok, that is all. Now repeat what I have spoken.	Гаразд, це все. Тепер повтори те, що я сказав.
+...well done, that was perfect. You pay attention well...	...молодець, ідеально. Ти добре слухаєш...
+However, now is not the time to relax. Your path is still long ahead of you.	Однак зараз не час розслаблятися. Твій шлях ще довгий.
+Now as I promised, I will help strengthen your body.	Тепер, як я обіцяв, допоможу зміцнити твоє тіло.
+Focus your mind and do not move.	Зосередь розум і не рухайся.
+^33CCFFYou feel wind all around your body.^000000	^33CCFFВи відчуваєте вітер довкола тіла.^000000
+^33CCFFAn energy within you grows.^000000	^33CCFFУ вас росте енергія.^000000
+I feel what grows within you.	Я відчуваю, що в тобі росте.
+You may now continue on...	Тепер можеш іти далі...
+...the next course will be with Boohae.	...наступний курс буде в Бухе.
+I wish you well on your journey.	Бажаю добра у твоїй мандрівці.
+Don't forget, his name is ^CC0000Boohae^000000.	Не забудь, його звуть ^CC0000Бухе^000000.
+I see you did not pay attention.. If you wish to become a monk, you must take this seriously.	Бачу, ти не був уважним.. Якщо хочеш стати ченцем, мусиш ставитися серйозно.
+Perhaps the path of a monk is too difficult for you?	Може, шлях ченця для тебе надто важкий?
+You must take this seriously if you wish to continue...	Якщо хочеш продовжувати, мусиш ставитися серйозно...
+I will give you another chance.	Дам тобі ще шанс.
+If you cannot pay attention and repeat what I ask you to, I will not allow you to continue your training here..	Якщо не будеш уважним і не повториш, що я прошу, я не дозволю тобі продовжити тренування тут..
+Now, pay attention this time...	Тепер цього разу будь уважним...
+Ok, that is the end.	Гаразд, це кінець.
+That's it... were you paying attention?.	Ось і все... ти був уважним?.
+I hope you were paying attention this time. This is a sacred family prayer.	Сподіваюся, цього разу ти був уважним. Це свята родинна молитва.
+Hmm... did you forget who to visit?	Гм... ти забув, до кого йти?
+I wonder about your abilities if you cannot remember such a simple thing.	Сумніваюся у твоїх здібностях, якщо ти не можеш запам'ятати такої простої речі.
+...are you testing my patience?	...ти випробовуєш моє терпіння?
+You wear my patience thin...	Моє терпіння в тебе на межі...
+... go visit Boohae.	... іди до Бухе.
+...do your best for the final test.	...старайся на останньому тесті.
+Never shall innocent blood be shed.	Ніколи не проллється невинна кров.
+Yet the blood of the wicked shall flow like a river.	А кров лиходіїв потече рікою.
+We shall spread our blackened wings and be the vengeful striking hammer of god.	Ми розправимо чорні крила й станемо караючим молотом Божим.
+We shall flow a river forth to thee, and teeming with souls shall it ever be.	І потечемо ми рікою до тебе, і повна душ буде вона довіку.
+In nomine Patris, et Filii, et Spiritus Sancti.	In nomine Patris, et Filii, et Spiritus Sancti.
+...You don't have to be afraid of me...	...Не треба мене боятися...
+[Boohae]	[Бухе]
+...excuse me...?	...перепрошую...?
+You just interrupted my meditation, I should break your legs...	Ти щойно перервав мою медитацію, мені б тобі ноги переламати...
+I will give you a chance to explain why you interrupted me.	Дам тобі шанс пояснити, чому ти мене перервав.
+Well, start explaining... or you'll be crawling soon...	Ну, починай пояснювати... або скоро повзатимеш...
+Touha sent me.	Мене прислав Туха.
+Sorry, nothing.	Вибачте, нічого.
+...you must have a death wish to have interrupted me intentionally...	...ти, мабуть, смерті шукаєш, якщо перервав мене навмисно...
+Well then, let's see....	Що ж, подивімося....
+....your body seems..	....твоє тіло, схоже,
+strengthened. Good...	зміцніле. Добре...
+What did you do with Touha?	Що ти робив із Тухою?
+Umm... well...ah..	Е... ну... а..
+We recited a holy pledge.	Ми прочитали святу обітницю.
+He diagnosed my physical status.	Він оглянув мій фізичний стан.
+You are not ready if you	Ти не готовий, якщо
+cannot answer a simple question.	не можеш відповісти на просте питання.
+Leave me to my prayers.	Дай мені молитися.
+... I see...	... ясно...
+Didn't he do anything for you?	Хіба він нічого для тебе не зробив?
+He taught me about being a monk.	Він навчив мене, що таке бути ченцем.
+He modified my body.	Він змінив моє тіло.
+That is unimportant to me...	Для мене це неважливо...
+Stop disturbing me and go away!	Годі мене турбувати, іди геть!
+The teachings of becoming a monk are learned after becoming one.	Вчення ченця осягають, уже ставши ним.
+This is not what I am looking for...	Це не те, що я шукаю...
+Very well, you seem to realize your body has something new inside.	Добре, схоже, ти усвідомлюєш, що в тілі з'явилося щось нове.
+Well then, we shall move on to the next step...	Що ж, переходимо до наступного кроку...
+...You interrupted me to tell me that...?	...Ти перервав мене, щоб сказати оце...?
+Get lost before I break your legs...	Забирайся, поки я не переламав тобі ноги...
+Alright... well we have two tests...	Гаразд... у нас два тести...
+Choose which one you want to do...	Обери, який хочеш...
+Gathering mushrooms	Збирання грибів
+Marathon	Марафон
+Hmm....gathering mushrooms. So you want to test your tolerance huh?	Гм.... збирання грибів. Отже, хочеш перевірити свою витримку, га?
+Go prepare and come back later when you're ready.	Іди підготуйся й повертайся, коли будеш готовий.
+Good choice. Forcing your physical limits to their boundaries and grants a higher amount of self control.	Гарний вибір. Довести фізичні межі до краю — це дає більше самовладання.
+So, are you ready? You won't need anything but a great deal of determination.	Отже, готовий? Тобі не знадобиться нічого, крім великої рішучості.
+The gathering mushroom test is intended,	Тест зі збирання грибів має на меті
+to test your patience.	перевірити твоє терпіння.
+Go inside the building near this abbey.	Зайди в будівлю біля цього абатства.
+Other monk candidates will be with you for the same test,	Там будуть інші кандидати в ченці на той самий тест,
+The more people that are there, the less mushrooms they'll find.	Що більше там людей, то менше грибів вони знайдуть.
+So I hope you will understand that they are testing their patience, just like you.	Тож сподіваюся, ти зрозумієш, що вони, як і ти, перевіряють своє терпіння.
+Welcome back, did you prepare? You won't need anything except strong legs.	З поверненням, ти підготувався? Тобі не знадобиться нічого, крім міцних ніг.
+The marathon is intended,	Марафон має на меті
+to test your self-control ability.	перевірити твою здатність до самоконтролю.
+All you have to do is run around the building as many times as you're required.	Треба лише оббігти будівлю стільки разів, скільки скажуть.
+Well... get going.	Що ж... рушай.
+Now, go visit 'Tomoon'. How many times should I tell you this?	Тепер іди до «Тумуна». Скільки разів тобі казати?
+Now you have a lot of chance to damage your body because you're so exhausted right now.	Зараз ти легко можеш зашкодити тілу, бо дуже виснажений.
+'Tomoon' is staying in a deepest place inside a building near this abbey.	«Тумун» у найдальшому місці будівлі біля цього абатства.
+-He seems to be in meditation.-	-Схоже, він медитує.-
+Hmmmm....!!	Гм-м-м....!!
+[Keeper Chorip]	[Хоронитель Чоріп]
+....this place is for those	....це місце для тих,
+ in testing for becoming a monk.	 хто проходить випробування на ченця.
+Huh? Did you just say Boohae?	Га? Ти сказав Бухе?
+Boohae... tends to hide in some quite places, so you might not be able to find him. For instance... a corner...	Бухе... любить ховатися в тихих місцях, тож ти можеш його не знайти. Наприклад... у кутку...
+Alright you're cool... go on in. Your test is waiting for you. Good luck.	Гаразд, усе добре... заходь. На тебе чекає тест. Удачі.
+Yeah right, I know who you are... get in there... your test is ready.	Ага, знаю, хто ти... заходь... твій тест готовий.
+...please be quiet inside.	...будь ласка, усередині тихо.
+[Bashu]	[Башу]
+So, which test do you want to do...?	То який тест хочеш проходити...?
+From what I've heard, you chose the mushroom test...	Наскільки я чув, ти обрав тест із грибами...
+Oh well, it's still your choice.	Що ж, однаково вибір за тобою.
+Which test hall do you wish to enter?	До якої екзаменаційної зали хочеш зайти?
+Well, as far as I've been told, you chose the marathon test...	Що ж, наскільки мені казали, ти обрав марафон...
+Oh well, it's your choice.	Що ж, вибір за тобою.
+You can choose which one you want.	Можеш обрати, який хочеш.
+Tolerance - Gathering Mushrooms	Витримка — збирання грибів
+Self-Control - Marathon	Самоконтроль — марафон
+You have decided to take the test of tolerance by ^FF0000gathering mushrooms^000000.	Ти вирішив пройти тест на витримку — ^FF0000збирання грибів^000000.
+You have decided to take the test of self control by taking a ^FF0000marathon^000000.	Ти вирішив пройти тест на самоконтроль — ^FF0000марафон^000000.
+Welcome... this place is a training place for monks, Saint Capitolina Abbey.	Ласкаво просимо... це місце тренування ченців, абатство Святої Капітоліни.
+When you go inside....you will meet Tomoon the oldest monk who succeeds to the predecessors,	Коли зайдеш... зустрінеш Тумуна, найстаршого ченця, наступника попередників,
+Please be advised and do not touch anything.	Будь ласка, нічого не чіпай.
+And please avoid talking loud in front of Tomoon.	І, будь ласка, не говори голосно перед Тумуном.
+I hope you will have a great time in here.	Сподіваюся, тобі тут сподобається.
+[Monk Apprentice]	[Учень ченця]
+W... welcome!	Л... ласкаво просимо!
+Th... this place is for testing the tolerance of monk candidates!	Т... тут перевіряють витримку кандидатів у ченці!
+Ju... just run...	П... просто біжи...
+until you're told to stop,	поки тобі не скажуть зупинитися,
+Ru...ruu....run!	Б...бі...біжи!
+M... m... me? I'll run one of these days!	Я... я... я? Я колись теж побіжу!
+M... monk... are you going to be... a... m...m...monk??	Ч... чернець... ти станеш... ч...ч...ченцем??
+Ar...are...you...sure you are.. aren't... going to quit?	Т...ти...точно не... не здасися?
+Keep running.	Біжи далі.
+Until you're told to stop,	Поки тобі не скажуть зупинитися,
+[Supervisor]	[Наглядач]
+Now...you may go visit Tomoon.	Тепер... можеш іти до Тумуна.
+Tomoon is in the deepest room inside a building near this abbey.	Тумун у найдальшій кімнаті будівлі біля цього абатства.
+[Hyunmoo]	[Хьонму]
+You didn't bring enough mushrooms... go get some more.	Ти приніс замало грибів... іди збери ще.
+Or is it you want to quit... do you want to quit?	Чи ти хочеш здатися... хочеш здатися?
+Then move!	Тоді ворушися!
+.....I figured as much....you don't have a spirit.	.....Я так і думав.... у тебе немає духу.
+Nice to meet you. My name is Hyunmoo. I am in charge of the mushroom test.	Радий знайомству. Мене звуть Хьонму. Я відповідаю за тест із грибами.
+Your task will be to gather mushrooms.	Твоє завдання — збирати гриби.
+Picking the mushrooms is to train your tolerance.	Збирання грибів тренує витримку.
+We planted a garden in order to survive as well as to discipline our minds.	Ми розбили город, щоб вижити й дисциплінувати розум.
+I believe there is no better way to find true inner peace then to be one with nature.	Я вірю, що немає кращого способу знайти справжній внутрішній спокій, ніж стати одним цілим із природою.
+So we created our garden, however these mushrooms started sprouting up everywhere!	Тож ми розбили город, але ці гриби почали проростати всюди!
+What we ask of you as part of your training is to remove these mushrooms.	У межах тренування просимо тебе прибрати ці гриби.
+Go help the others remove as many mushrooms as you can and bring me back	Іди допоможи іншим прибрати якомога більше грибів і принеси мені
+enough ^FF0000Orange Net Mushrooms^000000 and ^FF0000Orange Gooey Mushroom^000000 as proof.	досить ^FF0000Orange Net Mushroom^000000 і ^FF0000Orange Gooey Mushroom^000000 як доказ.
+Now, go get some mushrooms.	А тепер іди збирай гриби.
+Check back with me when you have picked some, I will tell you if it is enough.	Приходь до мене, коли назбираєш, я скажу, чи досить.
+And remember, find peace when gardening.	І пам'ятай: знаходь спокій у праці на городі.
+...or do you want to quit?	...чи хочеш здатися?
+Alright then, keep going.	Гаразд, тоді продовжуй.
+.....yeah I thought as much....you don't have the spirit needed to become a monk.	.....так я й думав.... у тебе немає духу, потрібного ченцеві.
+...hmm... not bad.	...гм... непогано.
+Ok, you passed.	Гаразд, ти склав.
+Go meet Tomoon for your next test.	Іди до Тумуна на наступний тест.
+Tomoon is staying in the deepest room inside a building near this abbey.	Тумун у найдальшій кімнаті будівлі біля цього абатства.
+Didn't I tell you to go meet ^FF0000Tomoon^000000? Or do you want to pick some more mushrooms?	Хіба я не казав тобі йти до ^FF0000Тумуна^000000? Чи хочеш ще позбирати гриби?
+As I see vegetables growing, I feel myself growing within.	Дивлячись, як ростуть овочі, я відчуваю, як росту всередині.
+As I see other monks working hard on growing vegetables,	Коли бачу, як інші ченці старанно вирощують овочі,
+it warms my heart to see others enjoying gardening as I do.	на серці тепло, що й інші люблять город, як я.
+To be honest with you, I think gardening is the greatest thing ever...	Чесно кажучи, я вважаю, що город — найкраща річ на світі...
+We should give thanks to the brothers who prepare our food for us through their hard work.	Ми маємо дякувати братам, що тяжкою працею готують нам їжу.
+Don't forget to thank them as you go by for their hard work.	Не забувай дякувати їм за працю, коли проходиш повз.
+Didn't I tell you to go meet Tomoon? Or do you want to pick more mushrooms?	Хіба я не казав тобі йти до Тумуна? Чи хочеш ще позбирати грибів?
+[Tomoon]	[Тумун]
+Welcome young one.	Ласкаво просимо, юначе.
+My name is Tomoon, I am in charge of the last test of spiritual training!	Мене звуть Тумун, я відповідаю за останній тест духовного тренування!
+Now you don't need to be instructed any more then this:	Більше вказівок тобі не треба:
+^990000Terminate every living thing in your way!^000000 That's all!	^990000Знищуй усе живе на своєму шляху!^000000 От і все!
+While you're wandering around within the maze, if you encounter any evil creatures, just kill them! Release their tortured souls!!	Блукаючи лабіринтом, якщо натрапиш на злих створінь — просто вбивай! Звільняй їхні змучені душі!!
+Do not compare us to the weakling priests! We are monks and we will always be the strongest!!	Не рівняй нас із тими слабаками-священиками! Ми ченці, і ми завжди будемо найсильнішими!!
+We are not like priests who cower behind the strength of others!	Ми не як священики, що ховаються за чужою силою!
+Now, focus!! Keep your fists tight and your eyes open! It's time to show me what you got.	А тепер зосередься!! Стисни кулаки й не заплющуй очей! Час показати, на що ти здатен.
+Let's see if you got what it takes to be a true monk!!	Подивімося, чи маєш ти те, що потрібно справжньому ченцеві!!
+Hmm... you failed?	Гм... ти провалився?
+Cheer up! Failure is but a process to success!	Не сумуй! Невдача — лише крок до успіху!
+Go! Start again! Kill them all!!	Вперед! Почни знову! Убий їх усіх!!
+Excellent job!!	Чудова робота!!
+I knew you'd make it through!	Я знав, що ти впораєшся!
+Now...I will give you a secret potion which will double your physical strength.	Тепер... дам тобі таємне зілля, що подвоїть твою фізичну силу.
+Drink this potion and you will be able to become a monk!!!	Випий це зілля — і зможеш стати ченцем!!!
+... now go back to sensei Moohae!!!	... а тепер повертайся до сенсея Мухе!!!
+I already told you, go back to sensei Moohae!!!	Я ж уже казав, повертайся до сенсея Мухе!!!
+....be quiet.	....тихо.
+I will not allow anyone to cause any trouble in this abbey.	Я нікому не дозволю чинити неподобства в цьому абатстві.
+You'd better not be thinking about causing any trouble.	Краще й не думай чинити неподобства.
+[Proctor]	[Екзаменатор]
+So, are you ready to undergo the spiritual training?	Отже, ти готовий пройти духовне тренування?
+Alright! I wish you luck. If you get lost and can't find a way out, simply log out and log back in.	Гаразд! Бажаю удачі. Якщо заблукаєш і не знайдеш виходу, просто вийди з гри й зайди знову.
+Then you will return to your save point. What's that mean? Heck if I know, I'm just told to say that. Oh yes and also, please cooperate with your comrades.	Тоді повернешся в точку збереження. Що це означає? А біс його знає, мені просто сказали так казати. А, і ще, будь ласка, співпрацюй із товаришами.
+I see. Take your time.	Ясно. Не поспішай.
+Inside this test hall is the maze of spirits.	У цій екзаменаційній залі — лабіринт духів.
+There are spirits inside which will block you from moving freely.	Усередині є духи, що заважатимуть тобі вільно рухатися.
+If you want to exit the test hall, you must make your way to the warp portal located at the opposite side from the start point.	Щоб вийти з екзаменаційної зали, треба дістатися порталу на протилежному від старту боці.
+....Oh yes and also there are monsters wandering around in the maze, please clear them.	....А, і ще в лабіринті блукають монстри, будь ласка, зачисть їх.
+You did well. Please return to Tomoon, he's waiting for you.	Ти добре впорався. Будь ласка, повертайся до Тумуна, він на тебе чекає.
+So, are you ready to undergo this spiritual training?	Отже, ти готовий пройти це духовне тренування?
+Check the caution for the test.	Переглянути застереження до тесту.
+All monsters in the monk job chance place have been reset.	Усіх монстрів на місці зміни професії ченця скинуто.
+Timer's activated.	Таймер запущено.
+What is life?	Що таке життя?
+And what use	І навіщо
+is money? ...Damn.	гроші? ...Чорт.
+Damn this worthless life!	Бодай йому, цьому нікчемному життю!
+Hey, kid.	Гей, малий.
+are you lookin' at?	чого витріщився?
+Me? N-nothing!'	Я? Н-нічого!'
+Then get the	Тоді
+hell out of my face!	забирайся з-перед очей!
+Didn't you hear me?	Не чув?
+Maybe I'll swing by the ^0000FFRogue Guild^000000 in ^0000FFParos Lighthouse^000000...	Мабуть, зазирну до ^0000FFГільдії Rogue^000000 на ^0000FFмаяку Paros^000000...
+I needz my money,	Мені потрібні мої гроші,
+and they best have it...	і краще б вони в них були...
+[Markie]	[Маркі]
+Eh? You...you...?!	Га? Ти... ти...?!
+Hey, haven't we met before?	Гей, ми ж уже бачилися?
+Awww, ^FF0000I am sorry^000000! I think I misunderstood you from someone I know.	О-о, ^FF0000вибач^000000! Здається, я сплутала тебе з одним знайомим.
+........It is strange though. Umm.	........Дивно, правда. Гм.
+I never misunderstand people...oh well, be safe anyway!	Я ніколи не плутаю людей... ну що ж, бережи себе!
+[Rogue Guildsman]	[Член Гільдії Rogue]
+Yo, what are you doin'?!	Йо, що ти робиш?!
+You can't change your job if you got unused skill points, so use 'em all up. You bettah check yo-self before you wreck yo-self.	Не можна змінити професію, якщо в тебе невикористані очки навичок, тож витрать їх усі. Краще схаменися, поки не накоїв дурниць.
+So what's a kid	То що таке мале,
+like you doin' here?	як ти, тут робить?
+Oh, I get it now...	О, тепер зрозуміла...
+The widdle boy wants	Маленький хлопчик хоче
+Lil' cutie wants 	Маленька милашка хоче
+to be a ^800000Rogue^000000.	стати ^800000Rogue^000000.
+Eh, nice meetin' you, I guess. I'm Markie, and I do work for the Rogue Guild, a philanthro-- *ahem* a ^800000feelanthropist^000000 group, as you can see. So what's your name?	Е, рада знайомству, мабуть. Я Маркі, працюю на Гільдію Rogue, філантро-- *кхм* ^800000філантропну^000000 групу, як бачиш. То як тебе звати?
+Heh heh! Cool name.	Хе-хе! Круте ім'я.
+If it was dorky, we'd	Якби воно було дурнувате, ми б
+make you change it,	змусили тебе змінити його,
+so you're in luck.	тож тобі пощастило.
+So why you wanna join up with the Rogues? I guess you gave me your real name, so you'd be an honest Rogue. Not many of those around, heh heh~	То чого ти хочеш до Rogue? Мабуть, ти назвав мені справжнє ім'я, тож будеш чесним Rogue. Таких небагато, хе-хе~
+Rule number 1 for Rouges...	Правило номер 1 для Rogue...
+Never give out your real identity to most people, most of the time. It's just a little backup measure we like to use.	Здебільшого ніколи не розкривай більшості людей, хто ти насправді. Це просто маленький запобіжник, який ми любимо.
+Right. I'm officially accepting your application, so now you gotta take a test. Don't sweat it, this first one is real simple.	Отже. Офіційно приймаю твою заяву, тож тепер маєш скласти тест. Не парся, перший дуже простий.
+Let's get started!	Почнімо!
+Okay, you probably screwed up last time 'cuz you were way too nervous. So just chill and pass	Гаразд, мабуть, минулого разу ти схибив, бо дуже нервував. Тож просто розслабся й склади
+this test, okay?	цей тест, гаразд?
+Go talk to Smith. His test might be pretty hard. He's one of the guys who makes sure that people pay up their debts to us. So yeah, he might be a bit of a hard case.	Іди поговори зі Смітом. Його тест може бути досить важким. Він один із тих, хто стежить, щоб нам повертали борги. Тож так, він може бути крутим горішком.
+That guy can be pretty anal, but we need a guy like him in our guild. Anyway, be careful. Lots of luck to you, pal.	Той тип буває страшенним занудою, але такий потрібен нашій гільдії. Хай там як, обережно. Удачі тобі, друже.
+Hey yo...	Гей, йо...
+Do your best.	Старайся.
+Fresh meat. This'll be	Свіже м'ясо. Це буде
+a cinch to--Wait! Er, I wasn't talkin' about you! I meant the other fresh meat~	раз плюнути--Стоп! Е, я не про тебе! Я про інше свіже м'ясо~
+You did a good job, guy.	Ти добре впорався, друже.
+Now, lemme change your	Тепер дай-но зміню тобі
+job to Rogue. You earned it!	професію на Rogue. Заслужив!
+Congrats~!	Вітаю~!
+You look	Виглядаєш
+sooo dope!	та-а-ак круто!
+Oh! It's you!	О! Це ти!
+You were actually able to put up with that guy? Good stuff! Must've had a rough time collect all those items, eh?	Ти справді витримав того типа? Клас! Мабуть, нелегко було зібрати всі ті предмети, га?
+Hey hey~	Гей-гей~
+Congrats!	Вітаю!
+You've been	Ти чудово
+doin' a great job~	справляєшся~
+It's time	Час
+for me to make	мені виголосити
+a speech~ *Ahem*	промову~ *Кхм*
+Enjoy your freedom as a Rogue. Just remember that you gotta be free and responsible at the same time. So treat other guys the way you wanna be treated, kay? Alright, seeya round.	Насолоджуйся свободою Rogue. Просто пам'ятай, що треба бути водночас вільним і відповідальним. Тож поводься з іншими так, як хочеш, щоб поводилися з тобою, ага? Гаразд, бувай.
+Hold on, I need to get ready!	Стривай, мені треба підготуватися!
+Get ready...?	Підготуватися...?
+Fine, fine.	Гаразд, гаразд.
+Take your sweet	Не поспішай,
+time, why don't you?	чого ж.
+But hurry up and	Але швидше
+come back, got it?	повертайся, ясно?
+Listen carefully, and	Слухай уважно й
+pick the right answer.	обирай правильну відповідь.
+Capish? Now, lemme	Зрозумів? Тепер дай-но
+read these questions...	прочитаю питання...
+1. Choose the skill necessary for learning ^880000Stalk^000000.	1. Оберіть навичку, потрібну для вивчення ^880000Stalk^000000.
+^880000Hiding^000000	^880000Hiding^000000
+^880000Steal^000000	^880000Steal^000000
+^880000Improve Dodge^000000	^880000Improve Dodge^000000
+^880000Bash^000000	^880000Bash^000000
+2. In comparison to the Merchant's Level 10 ^880000Discount^000000 skill, how much more of a discount, in terms of percent, can a Rogue get with Level 10 ^880000Haggle^000000 skill?	2. Порівняно з навичкою торговця ^880000Discount^000000 10 рівня, на скільки відсотків більшу знижку отримує Rogue з ^880000Haggle^000000 10 рівня?
+3. What is the correct description for the skill, ^880000Mug^000000?	3. Який правильний опис навички ^880000Mug^000000?
+Steal items from players	Красти речі в гравців
+Steal items from monsters	Красти речі в монстрів
+Steal Zeny from monsters	Красти Zeny в монстрів
+Steal Zeny from players	Красти Zeny в гравців
+4. How many Rogues does it require to activate the skill, ^880000Slyness^000000?	4. Скільки Rogue потрібно, щоб активувати навичку ^880000Slyness^000000?
+1 Rogues + 2 Assassin	1 Rogue + 2 Assassin
+1 Thief + 2 Rogue	1 злодій + 2 Rogue
+4 Thieves	4 злодії
+2 Rogues	2 Rogue
+5. Choose the skill that you can learn at Level 5 ^880000Divest Helm^000000.	5. Оберіть навичку, яку можна вивчити з ^880000Divest Helm^000000 5 рівня.
+^880000Envenom^000000	^880000Envenom^000000
+^880000Strip Tease^000000	^880000Strip Tease^000000
+^880000Venom Splasher^000000	^880000Venom Splasher^000000
+^880000Divest Shield^000000	^880000Divest Shield^000000
+6. Choose the skill which allows its user to move while hiding.	6. Оберіть навичку, що дає змогу рухатися, ховаючись.
+^880000Back Slide^000000	^880000Back Slide^000000
+^880000Stalk^000000	^880000Stalk^000000
+^880000Sand Attack^000000	^880000Sand Attack^000000
+7. Choose the card that increases the accuracy rate of its owner.	7. Оберіть карту, що підвищує влучність власника.
+8. Choose the monster that receives more damage when it's attacked by a weapon with the Vadon card (20 % more damage on Fire property).	8. Оберіть монстра, що отримує більше шкоди від зброї з Vadon card (+20 % шкоди стихії Вогню).
+9. How much SP does the skill ^880000Double Attack^000000 require when used with a Dagger?	9. Скільки SP потребує навичка ^880000Double Attack^000000 з кинджалом?
+Passive skill, no SP required.	Пасивна навичка, SP не потрібне.
+Passive skill, 10 SP	Пасивна навичка, 10 SP
+10. Choose the most efficient dagger to use in the Byalan Dungeon.	10. Оберіть найефективніший кинджал для Byalan Dungeon.
+Wind Main-Gauche	Wind Main-Gauche
+Ice Main-Gauche	Ice Main-Gauche
+Earth Main-Gauche	Earth Main-Gauche
+Fire Main-Gauche	Fire Main-Gauche
+1. Which monster drops a slotted Gladius?	1. Який монстр дропає Gladius зі слотом?
+2. Which monster drops a slotted Main-Gauche?	2. Який монстр дропає Main-Gauche зі слотом?
+3. Choose the class that is able to create unique potions.	3. Оберіть професію, що може створювати унікальні зілля.
+Alchemist	Alchemist
+4. Choose the weapon that Rogues aren't allowed to use.	4. Оберіть зброю, якою Rogue не можуть користуватися.
+Gakkung	Gakkung
+5. Choose the property that the monster Hode possesses.	5. Оберіть стихію монстра Hode.
+6. Choose the monster that is unable to be tamed for as a Cute Pet.	6. Оберіть монстра, якого не можна приручити як Cute Pet.
+Orc	Orc
+7. Choose the monster that receives more damage from a Dagger with the Fire property.	7. Оберіть монстра, що отримує більше шкоди від кинджала стихії Вогню.
+8. Choose the town that doesn't have any guild castles.	8. Оберіть місто, у якому немає замків гільдій.
+9. Choose the plant that drops Blue Herbs.	9. Оберіть рослину, що дропає Blue Herb.
+10. Choose the monster that does not have the Undead property.	10. Оберіть монстра, що не має стихії нежиті.
+1. By what percentage is the flee rate increased when a Thief masters the ^880000Improve Dodge^000000?	1. На скільки відсотків зростає ухилення, коли злодій опанує ^880000Improve Dodge^000000?
+2. Choose the monster that detects a characters using the Hiding or Cloaking skill.	2. Оберіть монстра, що виявляє персонажів під Hiding чи Cloaking.
+3. Choose the location where Thieves can change their jobs to Rogues.	3. Оберіть місце, де злодії можуть змінити професію на Rogue.
+Kokomo Beach	Пляж Кокомо
+Paros Lighthouse	Маяк Paros
+4. In which town can Novices change their jobs to Thieves?	4. У якому місті новачки можуть змінити професію на злодія?
+5. Choose the card that does not affect the DEX stat.	5. Оберіть карту, що не впливає на DEX.
+6. So what's cool about being a Rogue?	6. То що крутого в тому, щоб бути Rogue?
+Being totally badass.	Бути повним крутяком.
+The clothes, the style.	Одяг, стиль.
+Getting to call other people, 'foo''	Можна обзивати інших «лохами»'
+Excellent attack strength	Чудова сила атаки
+7. When is it possible to change jobs from Thief to Rogue?	7. Коли можна змінити професію зі злодія на Rogue?
+At job Level 30	На 30 рівні професії
+At job Level 35	На 35 рівні професії
+At Job Level 40	На 40 рівні професії
+At Job Level 50	На 50 рівні професії
+8. You want to dye your hair blue. What town do you go to, and in which direction, with 12 o' clock being North.	8. Хочеш пофарбувати волосся в синій. У яке місто й у який бік іти, якщо 12 годин — це північ?
+Morroc, 7 o'clock	Morroc, на 7 годин
+Prontera, 7 o'clock	Prontera, на 7 годин
+Morroc, 5 o'clock	Morroc, на 5 годин
+Prontera, 1 o'clock	Prontera, на 1 годину
+9. Choose the mushroom that is required on the Thief job change quest.	9. Оберіть гриб, потрібний для квесту зміни професії на злодія.
+Red Hairy Mushroom	Red Hairy Mushroom
+Orange Sticky Mushroom	Orange Sticky Mushroom
+10. Choose the card that least benefits the Rogue class.	10. Оберіть карту, що зазвичай найменше корисна для Rogue.
+*Whew~*	*Фух~*
+Finally.	Нарешті.
+We're done.	Закінчили.
+You got...	Ти набрав...
+Good. You passed.	Добре. Ти склав.
+We don't gotta	Більше нам
+do that again.	цього не робити.
+But don't get too comfortable just yet, you got more o' these tests. Your next one will be from Smith.	Але не розслабляйся, на тебе чекають ще такі тести. Наступний — від Сміта.
+Go find Smith and finish up this test, yeah? Be careful though, Smith's a pretty anal guy.	Знайди Сміта й закінчи цей тест, ага? Але обережно, Сміт той ще зануда.
+Aw crud... You failed!	Ох, чорт... Ти провалився!
+Man, you shoulda learned more when you had the chance. Thanks for wasting my time.	Слухай, треба було вчитися, поки була нагода. Дякую, що змарнував мій час.
+*Sigh...* Lemme give you some tips, yeah? I'm supposed to tell you about some kind of ^990000iro.ragnarokonline.com^000000 to help you learn what you need to know.	*Зітхає...* Дам кілька порад, ага? Мені наказали розповідати про якесь ^990000iro.ragnarokonline.com^000000, щоб ти дізнався, що треба.
+Of course, I don't know what the heck it means, but if you understand it, it'll probably help you out a lot.	Звісно, я гадки не маю, що це означає, але якщо ти зрозумієш, мабуть, дуже допоможе.
+Whoa, slow down newbie. We only accept people who are at least Thief Job Level 40. I ain't risking myself by letting you in before you're ready. Got it?	Ого, не так швидко, новачку. Ми беремо лише злодіїв від 40 рівня професії. Я не ризикуватиму, пускаючи тебе, поки ти не готовий. Зрозумів?
+What's an Assassin doin' here? Uh, you haven't been assigned to kill someone in the Rogue Guild, are you?	Що тут робить Assassin? Е, тебе ж не прислали когось убити в Гільдії Rogue?
+In any case, don't mess with us! You can't catch me... I'm a smooth criminal!	Хай там як, не зв'язуйся з нами! Мене не впіймаєш... я спритний злочинець!
+Don't get it, huh? It's something I always used to say to Huey. If you're in the Assassin Guild, you oughta have met him...	Не зрозумів, га? Я завжди так казала Г'юї. Якщо ти з Гільдії асасинів, ти мав його зустрічати...
+Eh, right now we don't	Е, зараз у нас
+any requests from the	немає для тебе доручень
+guild for you, so just	від гільдії, тож просто
+check back again later.	зазирни пізніше.
+Get your ugly	Забирай свою
+ass out of here	бридку пику звідси,
+before I redecorate	поки я її тобі
+that face of yours!	не переоформила!
+[Mr. Smith]	[Пан Сміт]
+the Rogue guild.	Гільдії Rogue.
+From here on, I will	Відтепер я
+verify your qualification.	перевірятиму твою придатність.
+Before we get started,	Перш ніж почнемо,
+I want you to know	хочу, щоб ти знав
+about something...	дещо...
+All new Rogues are required to pay an application fee, so I hope you take care of that first.	Усі нові Rogue мають сплатити вступний внесок, тож сподіваюся, ти спершу про це подбаєш.
+What you have to understand is that the Rogue Guild does a lot of business, ^666666sometimes illegally^000000, that needs financial backup.	Ти маєш розуміти, що Гільдія Rogue веде багато справ, ^666666часом незаконних^000000, що потребують фінансової підтримки.
+I will let you know...	Я тобі скажу...
+I will let you know......	Я тобі скажу......
+I will let you know........	Я тобі скажу........
+By the way.....	До речі.....
+Damn...	Чорт...
+Annoying!	Дратує!
+Today, I'm in a pissed off mood, ya' know why?! I haven't collected any bills! God! Idiot Thieves coming at me all the time, wanting to become Rogues!	Сьогодні я злий як собака, знаєш чому?! Я не стягнув жодного боргу! Боже! Ці дурні злодії весь час лізуть до мене, хочуть стати Rogue!
+Jesus! Now I understand why our leader told us that working as customer support sucks.	Господи! Тепер я розумію, чому наш лідер казав, що робота з клієнтами — відстій.
+That god damn guild master assigned me to this shitty job. I'm better than this F$@king job!	Той клятий гільдмайстер приставив мене до цієї паскудної роботи. Я вартий більшого, ніж ця Х#@!ва робота!
+That bastard should go to F$@king hell, I'm gonna kick that mother F$@kers ass! F#%k F#%k F#%k !!!	Хай той гад іде під три Х#@! чорти, я йому надеру Х#@!ну дупу! Х#%! Х#%! Х#%!!!
+That dipshit who just tried to change his job, the one before you...	Той бовдур, що щойно хотів змінити професію, той, що перед тобою...
+You know what the f#@k he talked to me about?!?	Знаєш, про що, Х#@!, він зі мною говорив?!?
+F#$@%#$*#$%@#$!!	Х#$@%#$*#$%@#$!!
+What the--?! What's with this chat filter?! Stop #*!@$ing me! you stupid F#$%*! Let me talk!!!	Що за--?! Що з цим фільтром чату?! Годі мене #*!@$ити! ти дурний Х#$%*! Дайте сказати!!!
+I didn't mean to make you upset. I just came here to so I could become a Rogue.	Я не хотів вас засмутити. Я просто прийшов сюди, щоб стати Rogue.
+Holy shit on a stick, what the f#$k was I just f!#king talking about, you moron!	Святі Х#@!, про що я, Х#@!, щойно говорив, ти, бовдуре!
+Just leave me alone! Just leave alone! Just leave me alone!	Дай мені спокій! Дай спокій! Дай мені спокій!
+Do whatever you want, okay? Just do whatever the F$!!K you want...!!	Роби що хочеш, ясно? Просто роби що, Х#@!, хочеш...!!
+Your application fee... ^FF000010,000 zeny^000000!!	Твій вступний внесок... ^FF000010 000 zeny^000000!!
+^FF00005 Crysalis^000000!	^FF00005 Chrysalis^000000!
+^FF00005 Empty Bottle^000000!	^FF00005 Empty Bottle^000000!
+^FF00005 Iron Ore^000000!	^FF00005 Iron Ore^000000!
+^FF00005 Stone Heart^000000!!	^FF00005 Stone Heart^000000!!
+^FF00005 Red Herb^000000!	^FF00005 Red Herb^000000!
+^FF00005 Animal Skin^000000!!	^FF00005 Animal Skin^000000!!
+^FF00005 Yellow Gemstone^000000!!	^FF00005 Yellow Gemstone^000000!!
+^FF00005 Tooth of Bat^000000!	^FF00005 Tooth of Bat^000000!
+^FF00005 Scorpion Tail^000000!!	^FF00005 Scorpion Tail^000000!!
+^FF00005 Yoyo Tail^000000!!	^FF00005 Yoyo Tail^000000!!
+^FF00005 Monster's Feed^000000!	^FF00005 Monster's Feed^000000!
+^FF00005 Fluff^000000!!	^FF00005 Fluff^000000!!
+^FF00005 Clover^000000!!	^FF00005 Clover^000000!!
+^FF00005 Feather of Birds^000000!	^FF00005 Feather of Birds^000000!
+^FF00005 Talon^000000!!	^FF00005 Talon^000000!!
+^FF00005 Spawn^000000!!	^FF00005 Spawn^000000!!
+Don't even think about coming back until you've got all those or I'll kill you where you stand.	І не думай повертатися, поки не збереш усе, бо вб'ю на місці.
+What the F$@k? Did you just say I'm annoying you? Shut up, you ungrateful prick!	Що за Х#@!? Ти сказав, що я тебе дратую? Замовкни, невдячна тварюко!
+I just added ^FF000010 Raccoon Leaf^000000 to the list. You better get it!	Я щойно додав до списку ^FF000010 Raccoon Leaf^000000. Краще принеси!
+F%$#*&#@$%#@$@#$%@$%&*k! Haven't you ever thought about how hard it would be to be an NPC!?!	Х%$#*&#@$%#@$@#$%@$%&*! Ти хоч раз думав, як важко бути NPC!?!
+Three thousand, two hundred seventy two. Three thousand, two hundred seventy three. Three thousand, two hundred seventy four...	Три тисячі двісті сімдесят два. Три тисячі двісті сімдесят три. Три тисячі двісті сімдесят чотири...
+Headache...	Голова болить...
+This is too much	Забагато zeny,
+zeny to count.	щоб порахувати.
+Uh...?	Е...?
+What are you doing here? If you're going to talk about the job change, you need to speak to the other guy first.	Що ти тут робиш? Якщо хочеш говорити про зміну професії, спершу поговори з іншим хлопцем.
+...Shit!	...Чорт!
+I lost count!	Збився з рахунку!
+Ummm...let's see...	Е-е-е... подивімося...
+Wow, you've brought each and every single thing I asked you to. Good work... I salute you.	Ого, ти приніс геть усе, що я просив. Гарна робота... Знімаю капелюха.
+^CCCCCC- Middle Finger -^000000'	^CCCCCC- Середній палець -^000000'
+*Grins*	*Усміхається*
+Since you showed such great effort, I'm going to write a recommendation letter for you. I usually don't do that, you know.	Оскільки ти доклав стільки зусиль, напишу тобі рекомендаційного листа. Зазвичай я такого не роблю, знаєш.
+But I'm sure you'll be a great asset to the Rogue Guild. Hmm, I don't have a blank piece of paper right now, so take this instead...	Але певен, ти будеш цінним надбанням Гільдії Rogue. Гм, у мене зараз немає чистого аркуша, тож візьми ось це...
+I know, I know. I'm supposed to control myself in the work place. Getting enraged is a bad habit...	Знаю, знаю. Я маю стримуватися на роботі. Лютувати — погана звичка...
+How was I... *Mumble...*	Як я... *Бурмоче...*
+How did... I remember...	Як я... пам'ятаю...
+*Sigh* It was all because of my bad temper!	*Зітхає* Усе через мою погану вдачу!
+Wah....!!!	Ва-а-а....!!!
+^3355FFIt might be a better	^3355FFМабуть, краще
+idea to come back later.^000000	прийти пізніше.^000000
+Listen this time!	Цього разу слухай!
+Application fee:	Вступний внесок:
+^FF000010000 zeny^000000,	^FF000010000 zeny^000000,
+^FF000010 Raccoon Leaf^000000!!	^FF000010 Raccoon Leaf^000000!!
+of coming back	повертатися
+without them!	без них!
+Who would should	До кого ж тебе
+I send you to...?	послати...?
+Right! I know	Точно! Знаю
+just the guy~!	якраз того хлопця~!
+Go visit Aragham Junior who lives South of the Sandarman Fortress. That area is located one field east from here.	Іди до Араґама Молодшого, що живе на південь від фортеці Sandarman. Це за одне поле на схід звідси.
+He's a pretty nice guy, you know. He works hard and is really good at bill collecting.	Він досить гарний хлопець, знаєш. Старанно працює й дуже добре стягує борги.
+Before he joined the Rogue Guild, people have been trying to kill him for something his father did in the past. So, he became a runaway.	Ще до вступу в Гільдію Rogue його намагалися вбити через щось, що колись зробив його батько. Тож він утік.
+Well anyway, that's why he's been with us. We've been helping him hide from his enemies.	Хай там як, тому він з нами. Ми допомагаємо йому ховатися від ворогів.
+Ah, you might want to remember the password if you want to meet him. He doesn't let anybody in his house without the password.	А, запам'ятай пароль, якщо хочеш його побачити. Без пароля він нікого не пускає до хати.
+The password is ^0000FFAragham never hoarded upgrade items^000000.	Пароль — ^0000FFAragham never hoarded upgrade items^000000 (у меню обирай ці англійські слова).
+Well, I will wish you luck. His place isn't that far from here, so come back as soon as possible. Being swift... That is the spirit of the Rogue.	Що ж, бажаю удачі. Його оселя недалеко звідси, тож повертайся якнайшвидше. Швидкість... ось дух Rogue.
+This guy might be	Цей хлопець може
+good for you, but...	тобі підійти, але...
+He's a little dangerous.	Він трохи небезпечний.
+I want you to meet Antonio Junior, son of Antonio the first. For some reason people have been trying to kill him because of something his father did in the past.	Хочу, щоб ти зустрівся з Антоніо Молодшим, сином Антоніо Першого. Чомусь його намагаються вбити через щось, що колись зробив його батько.
+He was brought up in Payon, but he's staying in an empty house near the Kokomo beach at the moment.	Він виріс у Payon, але зараз живе в порожньому будинку біля пляжу Кокомо.
+I've heard lately that he's been complaining a lot about the noise outside of his house, and he fears an assassination attempt. Anyway...	Останнім часом я чув, що він багато скаржиться на шум біля будинку й боїться замаху. Хай там як...
+He's kind of tense, so he throws a dagger at anyone who approches his house. He has a violent personality.	Він досить напружений, тож кидає кинджал у будь-кого, хто підходить до будинку. У нього буйна вдача.
+However, he does have magnificiant business skills. And he also loves gambling. Once you get to know him, he'll take care of your Rogue training really well.	Однак у нього чудова ділова хватка. А ще він обожнює азартні ігри. Коли познайомишся ближче, він добре подбає про твоє навчання Rogue.
+Ah, you might want to remember the password to meet him in person. The password is ^0000FFAntonio doesn't enjoy destroying upgrade items^000000.	А, запам'ятай пароль, щоб зустрітися з ним особисто. Пароль — ^0000FFAntonio doesn't enjoy destroying upgrade items^000000 (у меню обирай ці англійські слова).
+His name is	Його звуть
+Hollgrehenn Junior,	Гольґрегенн Молодший,
+a genius at manipulation.	геній маніпуляцій.
+However, because of something his father did long ago, people ahve been trying to kill him. Because of this, he is very high strung and will throw daggers at people he doesn't trust.	Однак через щось, що давно зробив його батько, його намагаються вбити. Тому він дуже знервований і кидає кинджали в тих, кому не довіряє.
+Our leader has been able to get him to join our guild, and his brilliant mind has been an asset to us. Once you get to know him, he'll take care of your Rogue training really well.	Нашому лідерові вдалося залучити його до гільдії, і його блискучий розум нам дуже знадобився. Коли познайомишся ближче, він добре подбає про твоє навчання Rogue.
+Ah, you might want to remember the password to meet him in person. The password is ^0000FFMy father never hoarded upgrade items^000000.	А, запам'ятай пароль, щоб зустрітися з ним особисто. Пароль — ^0000FFMy father never hoarded upgrade items^000000 (у меню обирай ці англійські слова).
+Alright... Now that I've calmed down, I can inform you of your next destination. *Whew*	Гаразд... Тепер, коли я заспокоївся, можу сказати, куди тобі далі. *Фух*
+Go and find Hermanthorn Junior, who is living near the ^0000FFthe checkpoint of Paros Lighthouse^000000, which is at the border between Morroc and Comodo.	Іди знайди Германторна Молодшого, що живе біля ^0000FFблокпоста маяка Paros^000000, на кордоні між Morroc і Comodo.
+Ah...almost forgot, keep in mind not to mention anything about upgrading items. This is very important.	А... мало не забув: пам'ятай, нічого не згадуй про покращення предметів. Це дуже важливо.
+forgot where to go?	забув, куди йти?
+Head one field East and enter the building that is South of the Sandarman Fortress to meet Aragham Junior.	Іди на одне поле на схід і зайди в будівлю на південь від фортеці Sandarman, щоб зустрітися з Араґамом Молодшим.
+Go to the building	Іди до будівлі
+at Kokomo Beach,	на пляжі Кокомо,
+which is on the way	що дорогою
+to Comodo, to meet	до Comodo, щоб зустрітися
+Antonio Junior.	з Антоніо Молодшим.
+The password is ^0000FF'Antonio doesn't enjoy destroying upgrade items'^000000.	Пароль — ^0000FF'Antonio doesn't enjoy destroying upgrade items'^000000 (у меню обирай ці англійські слова).
+Go to the field South of Sandarman Fortress, which is on the way to Morroc from here, to meet Hollgrehenn Junior.	Іди на поле на південь від фортеці Sandarman, дорогою звідси до Morroc, щоб зустрітися з Гольґрегенном Молодшим.
+The password is ^0000FFMy father never hoarded upgrade items^000000.	Пароль — ^0000FFMy father never hoarded upgrade items^000000 (у меню обирай ці англійські слова).
+to go somewhere	піти деінде
+else to complete	щоб завершити
+your Rogue training?	навчання Rogue?
+First, the	По-перше,
+application fee:	вступний внесок:
+^FF000010,000 zeny^000000.	^FF000010 000 zeny^000000.
+We also need	А ще треба,
+you to bring	щоб ти приніс
+Did you just say that	Ти щойно сказав, що
+you're willing to donate	готовий пожертвувати
+more for the guild?	гільдії ще більше?
+That sounds sweet,	Звучить солодко,
+I appreciate that.	ціную.
+Great, great...	Чудово, чудово...
+I think you	Гадаю, ти
+brought everything.	приніс усе.
+Alright, wait just a moment while	Гаразд, зачекай хвилинку, поки
+I prepare these things. Let's see... Your next test is...	я все підготую. Так... Твій наступний тест...
+What the f$@k!? You didn't bring all the required items?! Are you telling me that you need to check the requirements again!?	Що за Х#@!? Ти не приніс усіх потрібних предметів?! Хочеш сказати, тобі треба ще раз перевірити вимоги!?
+Now listen...!	Слухай...!
+Bring ^FF000010,000 zeny^000000,	Принеси ^FF000010 000 zeny^000000
+and the following items...	і такі предмети...
+You got it this time?	Цього разу зрозумів?
+intrude my territory?	вдерся на мою територію?
+^3355FF*Creeeeak*	^3355FF*Ри-и-ип*
+The door slowly opens.^000000	Двері повільно відчиняються.^000000
+.....Get lost!	.....Геть!
+[HermanthornJr.]	[Германторн Мол.]
+You must be from	Ти, мабуть, із
+You must be one of the	Ти, мабуть, один із
+ones Mr. Smith wasn't	тих, ким пан Сміт
+too happy with...	був не надто задоволений...
+He threw a fit and you brought him all the items he asked for, didn't you? Well, I can see that you're still pretty naive. Hahaha~	Він влаштував істерику, а ти приніс йому всі предмети, які він просив, так? Що ж, бачу, ти ще досить наївний. Ха-ха-ха~
+I suppose he suckered you into gathering those items, and then passed you on to me. Sad, really.	Мабуть, він обдурив тебе, змусивши збирати ті предмети, а потім спихнув на мене. Сумно, справді.
+Well, since you were tortured by him, I'll try to be especially generous to you. My test for you will be simple, so simple.	Що ж, раз він тебе мучив, спробую бути особливо щедрим. Мій тест буде простий, дуже простий.
+All you have to do is go through a underground tunnel, and walk all the way back to the Rogue Guild.	Треба лише пройти підземним тунелем і дійти аж до Гільдії Rogue.
+There is one thing I should tell you, though. You might want to be careful inside, alright?	Одне скажу. Усередині будь обережний, гаразд?
+A bunch of pricks have been throwing Dead Branches and casting Hocus Pocus all over the place...	Купа покидьків розкидала там Dead Branch і читала Hocus Pocus...
+Just make it back to the Rogue Guild alive. That's all you have to do!	Просто дійди живим до Гільдії Rogue. Більше нічого не треба!
+Oh right. This is really important. You need a password to enter the tunnel. To unlock the door, the four number combination is ^0000FF3019^000000.	А, точно. Це дуже важливо. Щоб увійти в тунель, потрібен пароль. Щоб відчинити двері, комбінація з чотирьох цифр — ^0000FF3019^000000.
+are you doing here.	ти тут робиш.
+Scram, why don't you?	Зникни, га?
+^3355FFThe door is locked. You'll need to enter the four number combination to open it.^000000	^3355FFДвері замкнено. Щоб відчинити, введіть комбінацію з чотирьох цифр.^000000
+^3355FFIt didn't work. Please re-enter the four number combination.^000000	^3355FFНе спрацювало. Будь ласка, введіть комбінацію з чотирьох цифр ще раз.^000000
+^3355FFPlease enter a combination of four numbers.^000000	^3355FFБудь ласка, введіть комбінацію з чотирьох цифр.^000000
+^3355FFThe door	^3355FFДвері
+has opened.^000000	відчинилися.^000000
+that I changed the	що я змінив
+password? *Wink Wink*	пароль? *Підморгує*
+is still locked.^000000	досі замкнені.^000000
+[Aragham Jr.]	[Араґам Мол.]
+from the Rogue Guild...	з Гільдії Rogue...
+Aragham Junior,	Араґам Молодший,
+Rogue of the Desert.	Rogue пустелі.
+Are you ready to learn	Готовий учитися
+how to be a Rogue?	бути Rogue?
+See, as a Rogue, our motto is, '^0000FFAvoid the strong! Be malicious to the weak!^000000' That rule especially goes true for monsters.	Бачиш, наш девіз як Rogue: «^0000FFОминай сильних! Будь злим до слабких!^000000» Особливо це правило стосується монстрів.
+Avoid the strong!	Оминай сильних!
+Be malicious to the weak!	Будь злим до слабких!
+It's a simple rule...	Просте правило...
+Now, remember it as you go through ^0000FFthe Underground Tunnel^000000. Try to walk all the way to the Rogue Guild.	Тепер пам'ятай його, проходячи ^0000FFпідземний тунель^000000. Спробуй дійти аж до Гільдії Rogue.
+There will be a few monsters, but don't worry. I know you're strong. Alright, are you ready to go or what?	Там буде кілька монстрів, але не хвилюйся. Я знаю, ти сильний. Ну що, готовий іти чи ні?
+Yes, let's go.	Так, ходімо.
+and come back	і повертайся
+I think you'll do well this time. Another motto Rogues have is '^0000FFFailure teaches success^000000.' Well, then again...	Гадаю, цього разу вийде. Ще один девіз Rogue: «^0000FFНевдача вчить успіху^000000». Хоча, знову ж таки...
+Re-Test	Перескласти
+You're not from	Ти не з
+the Rogue Guild!!	Гільдії Rogue!!
+You've come here to kill me, haven't you? N-no! I'm can't die yet! Get lost! Otherwise, I'll kill you first!	Ти прийшов мене вбити, так? Н-ні! Я ще не можу померти! Забирайся! Інакше я вб'ю тебе першим!
+you back here?	тебе сюди знову?
+take a rest	відпочинеш
+before you leave?	перед дорогою?
+[Hollgrehenn Jr.]	[Гольґрегенн Мол.]
+From the	З
+Rogue guild, huh?	Гільдії Rogue, га?
+I'm Hollgrehenn Junior. I tend to a lot of our underground business. So are you ready to take on my test?	Я Гольґрегенн Молодший. Займаюся багатьма нашими підпільними справами. То ти готовий до мого тесту?
+We Rogues share this motto: ^0000FFAvoid the strong! Be malicious to the weak!^000000 This rule applies to any threat, especially monsters.	Ми, Rogue, маємо такий девіз: ^0000FFОминай сильних! Будь злим до слабких!^000000 Це правило стосується будь-якої загрози, особливо монстрів.
+It's easy to remember.	Легко запам'ятати.
+Just don't forget to put it into practice. You got it?	Тільки не забудь застосувати на ділі. Зрозумів?
+For my test, you'll go through the ^0000FFUnderground Tunnel^000000. Follow it all the way back to the Rogue Guild.	Мій тест — пройти ^0000FFпідземним тунелем^000000. Іди ним аж до Гільдії Rogue.
+There are some monsters there, but that'll be part of your training. Now, are you ready to go or not?	Там є монстри, але це частина твого навчання. Ну що, готовий іти чи ні?
+Come back here	Повертайся сюди
+You failed.	Ти провалився.
+Gonna try again?	Спробуєш ще раз?
+the Rogue Guild...	Гільдії Rogue...
+You better get out	Краще забирайся
+of here right now	звідси просто зараз,
+if you know what's	якщо знаєш, що для тебе
+good for you...	краще...
+Beat it before	Зникни, поки
+I change my mind	я не передумав
+about killing you.	тебе вбивати.
+Come to visit?	Прийшов у гості?
+We Rogues gotta	Ми, Rogue, маємо
+stick together, huh?	триматися разом, га?
+[Antonio Jr.]	[Антоніо Мол.]
+the Rogue guild?	з Гільдії Rogue?
+If you wanna learn	Якщо хочеш дізнатися,
+about becoming a Rogue,	як стати Rogue,
+then shut up and stay put.	то замовкни й стій на місці.
+^0000FFAvoid the strong! Be malicious to the weak!^000000 That's our motto for battling monsters.	^0000FFОминай сильних! Будь злим до слабких!^000000 Ось наш девіз для боїв із монстрами.
+Show no mercy when you fight weaker monsters, and try to keep away from stronger monsters.	Не жалій слабших монстрів і намагайся триматися подалі від сильніших.
+Now, I want you to walk all the way to the Rogue Guild through this ^0000FFUnderground Tunnel^000000.	Тепер я хочу, щоб ти пройшов аж до Гільдії Rogue цим ^0000FFпідземним тунелем^000000.
+There are monsters there, but if you avoid the strong and be malicious to the weak, you'll be fine.	Там є монстри, але якщо оминатимеш сильних і будеш злим до слабких, усе буде гаразд.
+W-wait~	З-зачекай~
+I hope you do	Сподіваюся, ти
+not fail this test	не провалиш цей тест
+You can only become	Стати Rogue можна,
+a Rogue if you pass...	лише склавши його...
+I don't have time	Мені ніколи
+to fool around with	з тобою
+you. Hurry up, get	бавитися. Швидше
+ready, then take	готуйся й складай
+the test.	тест.
+You failed...?	Провалився...?
+I guess that's life.	Ну, таке життя.
+Are you gonna try	Спробуєш ще раз
+again or what?	чи що?
+Remember, I'm doing	Пам'ятай, я роблю
+you a favor here...	тобі послугу...
+Now, don't come back	А тепер не повертайся,
+until you're a Rogue.	поки не станеш Rogue.
+You've come here to kill me?! I won't let you!! Come on, give me your best shot! You can't fight if I rip out your eyes!	Ти прийшов мене вбити?! Не дозволю!! Ну ж бо, бий щосили! Без очей не поб'єшся!
+Hey, how's it goin'?	Гей, як справи?
+Take it easy, and just	Не поспішай і просто
+relax before you leave.	відпочинь перед дорогою.
+^F08080Tah dah~	^F08080Та-дам~
+Monsters for the	Монстрів для
+Rogue Job Change	зміни професії на Rogue
+have been reset^000000.	скинуто^000000.
+[Kayron Grik]	[Кайрон Ґрік]
+Haha, I have seen many people	Ха-ха, я бачив багато людей,
+but it seems you possess special power and abilities.	але, схоже, ти маєш особливу силу й здібності.
+You'd better leave and increase your reputation.	Краще йди й здобувай собі репутацію.
+Never forget that once you also used to be a novice.	Ніколи не забувай, що колись і ти був новачком.
+What brings you here? Is there anything bothering you recently?	Що тебе привело? Тебе останнім часом щось турбує?
+Although you're already a Sage, that doesn't mean you can stop studying.	Хоч ти вже Sage, це не означає, що можна перестати вчитися.
+Our knowledge is the mainspring of activity which helps the kingdom to be developed faster.	Наші знання — рушій, що допомагає королівству розвиватися швидше.
+Please keep this in mind: you must study and record everything you've discovered so that all in the kingdom may benefit.	Будь ласка, пам'ятай: ти маєш вивчати й записувати все, що відкрив, щоб користь мало все королівство.
+Hahah, so my little Novice, what brings you this way? ...I guess you're on a sightseeing trip?	Ха-ха, то що привело тебе сюди, мій маленький новачку? ...Мабуть, ти на екскурсії?
+You must have had a really hard time to reach this place. I must say, you seem interested in the Sage class.	Тобі, мабуть, було дуже важко дістатися сюди. Мушу сказати, тебе, схоже, цікавить професія Sage.
+If you aspire to become a Sage, you must first live life as a Mage. Only then shall you have a chance.	Якщо прагнеш стати Sage, спершу маєш прожити життя мага. Лише тоді матимеш шанс.
+I am looking forward seeing you again.	Чекаю на нашу наступну зустріч.
+*Chuckle* Although we've been studying this world for a long time, I know that studying in itself will fulfill all the needs of the people.	*Посміюється* Хоч ми давно вивчаємо цей світ, я знаю, що навчання саме по собі задовольнить усі потреби людей.
+Other classes are just as important to the welfare of Rune-Midgarts...	Інші професії не менш важливі для добробуту Rune-Midgarts...
+However, if you happen to meet a Sage down the road, I hope you will lend him your assistance.	Однак якщо зустрінеш дорогою Sage, сподіваюся, ти йому допоможеш.
+And if you do, he shall repay you in kind...	А якщо допоможеш, він віддячить тим самим...
+Welcome, young one. I can see that you're intrigued by the wonders of magic.	Ласкаво просимо, юначе. Бачу, тебе захоплюють дива магії.
+So what kind of business brings you to me?	То яка справа привела тебе до мене?
+I would like to be a Sage.	Я хотів би стати Sage.
+Let me know about the Sage job change.	Розкажіть про зміну професії на Sage.
+Hm? Do you wish to become a Sage?	Гм? Хочеш стати Sage?
+Well then, I would like to suggest a few things that are required of a Sage.	Що ж, тоді хочу підказати кілька речей, потрібних Sage.
+Sages are those who promote the development of this continent through the endless studying and recording of all knowledge related to this world.	Sage — ті, хто сприяє розвитку цього континенту, безкінечно вивчаючи й записуючи всі знання про цей світ.
+Becoming a Sage is more than just a costume change: It's an important job where you must be always aware of your duty and responsibility to the people.	Стати Sage — це більше, ніж переодягтися: це важлива робота, де треба завжди пам'ятати про обов'язок і відповідальність перед людьми.
+You may want to enter an enrollment application to the Schweicherbil Magic Academy.	Можливо, тобі варто подати заяву на вступ до Магічної академії Schweicherbil.
+I believe they can explain in detail what you need to become a Sage.	Гадаю, там докладно пояснять, що потрібно, щоб стати Sage.
+Sage job change...hmm...an interesting turn of phrase, I must say.	Зміна професії на Sage... гм... цікавий зворот, мушу сказати.
+Although that is what we say, it is very inappropriate to think of becoming a Sage as merely changing a job.	Хоч ми так і кажемо, дуже недоречно думати про те, щоб стати Sage, як про просту зміну професії.
+In order to be a Sage, you must enter an application to the Schweicherbil Magic Academy.	Щоб стати Sage, треба подати заяву до Магічної академії Schweicherbil.
+You will then take the entrance examination.	Потім складеш вступний іспит.
+After the examination, you will be assigned to study a specific subject...	Після іспиту тобі призначать певну тему для вивчення...
+and finally, you will submit your dissertation to the university.	і нарешті ти подаси дисертацію до університету.
+I am the one who evaluates your dissertation.	Твою дисертацію оцінюю я.
+When you pass all the courses, you will become a Sage.	Коли пройдеш усі курси, станеш Sage.
+Please visit the Schweicherbil Magic Academy.	Будь ласка, зайди до Магічної академії Schweicherbil.
+A young Sage named Metheus Sylphe will accept your application.	Твою заяву прийме молодий Sage на ім'я Метеус Сільф.
+My father	My father
+Aragham	Aragham
+Aragon	Aragon
+Legolas	Legolas
+did not	did not
+didn't	didn't
+never	never
+ever	ever
+hoard	hoard
+hoarded	hoarded
+hide	hide
+took	took
+take	take
+upgrade items.	upgrade items.
+forging items.	forging items.
+refining item.	refining item.
+upgrade item.	upgrade item.
+takes	takes
+Anntonio	Anntonio
+Hollgrehenn	Hollgrehenn
+enjoys	enjoys
+doesn't enjoy	doesn't enjoy
+doesn't like	doesn't like
+damaging	damaging
+destroying	destroying
+fixing	fixing
+forging	forging
+forging item.	forging item.
+refining items.	refining items.
+refined items.	refined items.
+upgraded items.	upgraded items.
+forged items.	forged items.
