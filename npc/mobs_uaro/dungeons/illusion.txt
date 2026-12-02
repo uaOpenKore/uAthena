@@ -1,0 +1,26 @@
+// [Backport] Illusion of Moonlight (pay_d03_i) / Illusion of Vampire (gef_d01_i) monsters, from rAthena
+// npc/re/mobs/dungeons/pay_dun.txt + gef_dun.txt (S. 2026-12-02: port what can be ported). The rAthena death
+// events (illusion_mob#moonlight, ill_moonlight_wizard) belong to scripts we don't have: left out.
+pay_d03_i,0,0,0,0	monster	Blue Plant	1079,1,0,0,0
+pay_d03_i,0,0,0,0	monster	Green Plant	1080,1,5000,0,0
+pay_d03_i,0,0,0,0	monster	Yellow Plant	1081,1,5000,0,0
+pay_d03_i,0,0,0,0	monster	White Plant	1082,5,5000,0,0
+pay_d03_i,0,0,0,0	monster	Whisper	1185,1,5000,0,0
+pay_d03_i,154,112,0,0	monster	Whisper	1185,1,5000,0,0
+pay_d03_i,161,117,0,0	monster	Whisper	1185,1,5000,0,0
+pay_d03_i,84,63,0,0	monster	Whisper	1185,1,5000,0,0
+pay_d03_i,81,61,0,0	monster	Whisper	1185,1,5000,0,0
+pay_d03_i,0,0,0,0	monster	Resentful Munak	3760,20,5000,0,0
+pay_d03_i,0,0,0,0	monster	Resentful Bongun	3761,20,5000,0,0
+pay_d03_i,0,0,0,0	monster	Resentful Sohee	3762,20,5000,0,0
+pay_d03_i,0,0,0,0	monster	Resentful Soldier	3763,15,0,0,0
+pay_d03_i,0,0,0,0	monster	Deranged Adventurer	3765,5,15000,0,0
+pay_d03_i,0,0,0,0	monster	Angry Nine Tail	3759,10,5000,0,0
+gef_d01_i,0,0,0,0	monster	White Plant	1082,12,0,0,0
+gef_d01_i,0,0,0,0	monster	Blue Plant	1079,2,0,0,0
+gef_d01_i,0,0,0,0	monster	Matt Drainliar	3750,25,0,0,0
+gef_d01_i,0,0,0,0	monster	Living Dead	3751,10,0,0,0
+gef_d01_i,0,0,0,0	monster	Starving Living Dead	3752,20,0,0,0
+gef_d01_i,0,0,0,0	monster	Living Dead	3753,30,0,0,0
+gef_d01_i,0,0,0,0	monster	Sweet Nightmare	3754,25,0,0,0
+gef_d01_i,0,0,0,0	monster	Black Mushroom	3755,15,0,0,0

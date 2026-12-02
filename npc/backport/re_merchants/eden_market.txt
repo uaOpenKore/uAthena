@@ -284,62 +284,62 @@ OnSat2200:
 }
 
 // Eden Market Group Hustler
-moc_para01,106,38,4	script	Market Group Hustler#ent	4_M_YOYOROGUE,{
-	mes "[Hustler]";
-	mes "Hey, adventurer.";
-	mes "I can take you to somewhere nice. Are you interested?";
-	next;
-	switch (select("Move to Eden Market Group!:About Eden Market Group.:Cancel.")) {
-	case 1:
-		mes "[Hustler]";
-		mes "Moving~!";
-		close2;
-		warp "paramk",97,17;
-		end;
-	case 2:
-		mes "[Hustler]";
-		mes "Hahaha... The Eden Market Group is a place where merchants gather around to sell various items.";
-		mes "And I don't mean common stuff like Jellopy, which you can acquire anywhere. Here, we only deal in real goods.";
-		next;
-		mes "[Hustler]";
-		mes "Simple ingredients, precious stones, rare items from dungeons and excavation sites, and exotic artifacts that hail from another dimension...";
-		mes "Everything you could ever want!";
-		next;
-		select("You mean, this is a black market?!");
-		mes "[Hustler]";
-		mes "Ah... I wouldn't say that.";
-		mes "This marketplace is, say, technically legal...";
-		mes "Keep in mind that most special products are of ^4d4dfflimited quantity^000000. If you are late, they might be sold out.";
-		next;
-		mes "[Hustler]";
-		mes "Don't expect discounts for most limited quantity items.";
-		mes "You have to pay the full price.";
-		next;
-		mes "[Hustler]";
-		mes "Adventurers sometimes come by to sell what they have found on their expeditions.";
-		mes "But you have to see for yourself!";
-		next;
-		mes "[Hustler]";
-		mes "Keep in mind that most stores are closed one day out of the week; ^4d4dffmost stores are not open on Wednesdays^000000.";
-		mes "Though, not all of them close on Wednesdays; majority of them are still open.";
-		next;
-		mes "[Hustler]";
-		mes "More special items are sold on weekends.";
-		mes "I have even seen an " + mesitemlink( 709, false ) + " being sold~";
-		mes "It was amazing.";
-		mes "Of course it was super expensive and only a handful were up for sale.";
-		next;
-		mes "[Hustler]";
-		mes "How about it? Interested?";
-		mes "Isn't it worth paying a visit?";
-		mes "Hahahahaha!";
-		close;
-	case 3:
-		mes "[Hustler]";
-		mes "Come by anytime, if you want to go to the Eden Market Group!";
-		close;
-	}
-}
+//[OFF:empty-location 2026-12-02] moc_para01,106,38,4	script	Market Group Hustler#ent	4_M_YOYOROGUE,{
+//[OFF:empty-location 2026-12-02] 	mes "[Hustler]";
+//[OFF:empty-location 2026-12-02] 	mes "Hey, adventurer.";
+//[OFF:empty-location 2026-12-02] 	mes "I can take you to somewhere nice. Are you interested?";
+//[OFF:empty-location 2026-12-02] 	next;
+//[OFF:empty-location 2026-12-02] 	switch (select("Move to Eden Market Group!:About Eden Market Group.:Cancel.")) {
+//[OFF:empty-location 2026-12-02] 	case 1:
+//[OFF:empty-location 2026-12-02] 		mes "[Hustler]";
+//[OFF:empty-location 2026-12-02] 		mes "Moving~!";
+//[OFF:empty-location 2026-12-02] 		close2;
+//[OFF:empty-location 2026-12-02] 		warp "paramk",97,17;
+//[OFF:empty-location 2026-12-02] 		end;
+//[OFF:empty-location 2026-12-02] 	case 2:
+//[OFF:empty-location 2026-12-02] 		mes "[Hustler]";
+//[OFF:empty-location 2026-12-02] 		mes "Hahaha... The Eden Market Group is a place where merchants gather around to sell various items.";
+//[OFF:empty-location 2026-12-02] 		mes "And I don't mean common stuff like Jellopy, which you can acquire anywhere. Here, we only deal in real goods.";
+//[OFF:empty-location 2026-12-02] 		next;
+//[OFF:empty-location 2026-12-02] 		mes "[Hustler]";
+//[OFF:empty-location 2026-12-02] 		mes "Simple ingredients, precious stones, rare items from dungeons and excavation sites, and exotic artifacts that hail from another dimension...";
+//[OFF:empty-location 2026-12-02] 		mes "Everything you could ever want!";
+//[OFF:empty-location 2026-12-02] 		next;
+//[OFF:empty-location 2026-12-02] 		select("You mean, this is a black market?!");
+//[OFF:empty-location 2026-12-02] 		mes "[Hustler]";
+//[OFF:empty-location 2026-12-02] 		mes "Ah... I wouldn't say that.";
+//[OFF:empty-location 2026-12-02] 		mes "This marketplace is, say, technically legal...";
+//[OFF:empty-location 2026-12-02] 		mes "Keep in mind that most special products are of ^4d4dfflimited quantity^000000. If you are late, they might be sold out.";
+//[OFF:empty-location 2026-12-02] 		next;
+//[OFF:empty-location 2026-12-02] 		mes "[Hustler]";
+//[OFF:empty-location 2026-12-02] 		mes "Don't expect discounts for most limited quantity items.";
+//[OFF:empty-location 2026-12-02] 		mes "You have to pay the full price.";
+//[OFF:empty-location 2026-12-02] 		next;
+//[OFF:empty-location 2026-12-02] 		mes "[Hustler]";
+//[OFF:empty-location 2026-12-02] 		mes "Adventurers sometimes come by to sell what they have found on their expeditions.";
+//[OFF:empty-location 2026-12-02] 		mes "But you have to see for yourself!";
+//[OFF:empty-location 2026-12-02] 		next;
+//[OFF:empty-location 2026-12-02] 		mes "[Hustler]";
+//[OFF:empty-location 2026-12-02] 		mes "Keep in mind that most stores are closed one day out of the week; ^4d4dffmost stores are not open on Wednesdays^000000.";
+//[OFF:empty-location 2026-12-02] 		mes "Though, not all of them close on Wednesdays; majority of them are still open.";
+//[OFF:empty-location 2026-12-02] 		next;
+//[OFF:empty-location 2026-12-02] 		mes "[Hustler]";
+//[OFF:empty-location 2026-12-02] 		mes "More special items are sold on weekends.";
+//[OFF:empty-location 2026-12-02] 		mes "I have even seen an " + mesitemlink( 709, false ) + " being sold~";
+//[OFF:empty-location 2026-12-02] 		mes "It was amazing.";
+//[OFF:empty-location 2026-12-02] 		mes "Of course it was super expensive and only a handful were up for sale.";
+//[OFF:empty-location 2026-12-02] 		next;
+//[OFF:empty-location 2026-12-02] 		mes "[Hustler]";
+//[OFF:empty-location 2026-12-02] 		mes "How about it? Interested?";
+//[OFF:empty-location 2026-12-02] 		mes "Isn't it worth paying a visit?";
+//[OFF:empty-location 2026-12-02] 		mes "Hahahahaha!";
+//[OFF:empty-location 2026-12-02] 		close;
+//[OFF:empty-location 2026-12-02] 	case 3:
+//[OFF:empty-location 2026-12-02] 		mes "[Hustler]";
+//[OFF:empty-location 2026-12-02] 		mes "Come by anytime, if you want to go to the Eden Market Group!";
+//[OFF:empty-location 2026-12-02] 		close;
+//[OFF:empty-location 2026-12-02] 	}
+//[OFF:empty-location 2026-12-02] }
 
 // Eden Market Group Guide
 //[BACKPORT-BOUNDARY:paramk] paramk,101,22,3	script	Market Group Guide#info	4_F_ZONDAGIRL,{
