@@ -41522,3 +41522,1153 @@ slot, and successfully	щілину й успішно
 unlock and open the door.^000000	відмикаєш і відчиняєш двері.^000000
 but there is a small	але біля ручки є
 keyhole next to the knob.^000000	маленька замкова шпарина.^000000
+^3355FFYou insert the key into	^3355FFТи вставляєш ключ
+the keyhole, and the door	у шпарину, і двері
+unlocks with a click as	з клацанням відмикаються,
+you turn the key.^000000	коли ти повертаєш ключ.^000000
+^3355FFAs soon as you	^3355FFЩойно ти
+touch the test tube,	торкаєшся пробірки,
+a bunch of robots	раптом з'являється
+suddenly appeared.^000000.	купа роботів.^000000.
+^3355FFThis large door..	^3355FFЦі великі двері..
+is closed shut.	щільно зачинені.
+If you listen carefully,	Якщо прислухатися,
+you can hear the door	чути, як ледь
+hinges slightly squeak.^000000	рипають завіси.^000000
+Push Door	Штовхнути двері
+Kick Door	Копнути двері
+Shake Door	Потрусити двері
+Pull Door	Потягнути двері
+Lift Door	Підняти двері
+^3355FFA group of monsters	^3355FFЩойно ти натиснув
+suddenly appeared as	на двері, раптом
+soon as you applied	з'явилася зграя
+pressure to the door.	монстрів.
+This must be some	Це, мабуть, якийсь
+kind of security device.^000000	захисний пристрій.^000000
+^3355FFYou apply some	^3355FFТи натискаєш
+pressure to the door,	на двері й бачиш,
+and find that you can	що можеш трохи
+budge it slightly, but	зрушити їх, але
+you can't fully open it.^000000	повністю відчинити не можеш.^000000
+^3355FFIf you wedged something	^3355FFЯкщо вклинити щось
+into the gap between the	у щілину між
+door and its frame, and	дверима й одвірком і
+fully leveraged it, then you	як слід натиснути, то
+should be able to open it.^000000	мало б вийти відчинити.^000000
+Rusty Iron Piece	Rusty Iron Piece
+Iron Piece	Iron Piece
+Screw	Screw
+^3355FFYou insert one end of	^3355FFТи вставляєш край
+a Solid Iron Piece into the	Solid Iron Piece у
+door's gap in a strenuous	щілину дверей, щосили
+effort to pry the door open	намагаючись їх відважити
+The gap widens a little bit,	Щілина трохи ширшає,
+but you break one of your	але один із твоїх
+Solid Iron Pieces.^000000	Solid Iron Piece ламається.^000000
+^3355FFWith a mighty heave,	^3355FFМогутнім ривком
+you pry a Solid Iron	ти вклинюєш Solid Iron
+Piece into the door jamb,	Piece в одвірок
+and fling the door wide open	й розчахуєш двері навстіж
+Unable the withstand the	Не витримавши
+awesome force, this Solid	страшної сили, цей Solid
+Iron Piece shatters into dust.^000000	Iron Piece розсипається на порох.^000000
+^3355FFIf only you had a Solid	^3355FFОт якби в тебе був Solid
+Iron Piece you could use to	Iron Piece, щоб
+pry open this door.^000000	відважити ці двері.^000000
+^3355FFLet's look for something	^3355FFПошукаймо щось
+heavy we can use to pry	важке, щоб відважити
+open this door.^000000	ці двері.^000000
+to weak for what you're using it for	занадто слабкий для того, для чого ти його використовуєш,
+and breaks.^000000	і ламається.^000000
+^3355FFThe large door	^3355FFВеликі двері
+is wide open, and.	навстіж відчинені, і.
+you may now enter.^000000	тепер можна увійти.^000000
+^3355FFWho knows what is on the	^3355FFХтозна, що там по
+other side of this door. Let's	той бік дверей. Подумаймо
+think about it before barging in..^000000	спершу, перш ніж уриватися..^000000
+[Kiehl]	[Kiehl]
+I'm surprised you made	Дивно, що ти дійшов
+it this far, adventurer~	аж сюди, шукачу пригод~
+I bid you welcome to my	Вітаю тебе в моїй
+humble room. I assume that	скромній кімнаті. Гадаю,
+you've come for the Condensed	ти прийшов по Condensed
+Memory Scroll... my mind.	Memory Scroll... мій розум.
+You can understand	Ти ж розумієш,
+why I can't let you have it,	чому я не можу його віддати,
+so if you really want the	тож якщо справді хочеш
+Condensed Memory Scroll,	Condensed Memory Scroll,
+then show me what you've got!	то покажи, на що здатен!
+Hmpf! You're pretty good.	Хм! А ти непоганий.
+Father must have spent	Батько, мабуть, витратив
+a lot of money to hire	купу грошей, щоб найняти
+you. So has he sent	тебе. То він послав
+you to kill me?	тебе вбити мене?
+Kiel Hyre sent me to ask	Kiel Hyre послав мене попросити
+you to stop turning all of	тебе перестати перетворювати всіх
+into killing machines! How	на машини для вбивства! Як
+can do something like that	можна робити таке
+to other robots like you?	з іншими роботами, як ти?
+Why not? It's said that man	А чому б ні? Кажуть, людину
+was made in the image of God.	створено на образ Божий.
+Well, robots were made in the	А роботів створено на образ
+image of man. You humans kill	людини. Ви, люди, вбиваєте
+each other as much as you	одне одного скільки
+like, as far as I can tell.	заманеться, наскільки я бачу.
+It might not be ethical	Може, це й не надто етично —
+for me to provide weapons	постачати зброю
+to humans that need them...	людям, яким вона потрібна...
+But that's what they are.	Але такими вони й є.
+Weapons. It's more humane	Зброєю. Гуманніше,
+for robots to fight than humans.	щоб билися роботи, а не люди.
+Robots don't naturally	Роботи від природи
+feel pain or emotions.	не відчувають болю чи емоцій.
+Not unless they're specially	Хіба що їх спеціально
+programmed. Sorry, but I don't	запрограмують. Вибач, але я не
+plans to stop what I'm doing.	збираюся припиняти те, що роблю.
+Humankind may not be	Людство, може, й не
+perfect, but think about	досконале, але подумай,
+who you're working with!	з ким ти працюєш!
+Rekenber is the epitome of	Rekenber — втілення
+human evil! How can you	людського зла! Як ти можеш
+support them like this?	отак їх підтримувати?
+I've had a long relationship	У мене давні стосунки
+with Rekenber. I'm fully aware	з Rekenber. Я чудово знаю,
+of their capabilities. Do you	на що вони здатні. Ти
+remember the first room you	пам'ятаєш першу кімнату, яку
+passed on your way here, the	ти пройшов дорогою сюди,
+one with all the toys?	ту, з усіма іграшками?
+I bet you didn't know that there	Певен, ти не знав, що
+were 5 Second Generation	було 5 роботів другого
+robots. Me, and my four other	покоління. Я і ще четверо
+brothers and sisters. Father	моїх братів і сестер. Батько
+built that room so that all	збудував ту кімнату, щоб усі
+five of us could live together.	п'ятеро ми жили разом.
+I was the only one to	Вижив лише
+survive. I returned to	я. Я повернувся до
+Father and even got a	Батька й навіть отримав
+name. But yes, I know	ім'я. Але так, я знаю,
+how bad Rekenber really is.	наскільки погана Rekenber насправді.
+I don't... I don't want	Я не... я не хочу
+to talk about this any more	більше про це говорити
+You've made me... Just leave.	Ти змусив мене... Просто йди.
+I think I will let you live.	Мабуть, я залишу тебе живим.
+Freeze!	Стояти!
+Kiehl Hyre, you're	Kiehl Hyre, ви
+under arrest for creating	заарештовані за створення
+and trading illegal weapons!	й торгівлю незаконною зброєю!
+Ah, Schwaltzvalt Republic	А, агенти Республіки
+agents. Heh. I haven't had	Schwaltzvalt. Хе. У мене ще
+this many guests before.	ніколи не було стільки гостей.
+Well, I guess this means	Що ж, отже, нам
+we'll have to fight after	таки доведеться битися,
+all, you and I. *Sigh* Pity...	тобі й мені. *Зітхає* Шкода...
+First, in all fairness,	Спершу, задля чесності,
+let me take care of these	дай я розберуся з цими
+nuisances. They're just	набридами. Вони лише
+mindlessly doing their	бездумно виконують свою
+jobs--sort of like robots-- but	роботу — як роботи, — але
+don't worry, they won't be hurt.	не хвилюйся, вони не постраждають.
+Nooooo!	Ні-і-і-і!
+And now, you and I can	А тепер ми з тобою можемо
+have a proper duel, human	влаштувати справжню дуель, людино
+I'm interested in seeing just	Мені цікаво побачити, наскільки
+how strong you really are~	ти насправді сильний~
+D-damn...!	Ч-чорт...!
+Well played, adventurer	Добре зіграно, шукачу пригод
+Well played. I should have	Добре зіграно. Мені слід було
+known that Father would send	знати, що Батько пошле
+the very best after me. Still,	найкращого по мене. Проте
+you've failed to truly defeat me.	по-справжньому здолати мене тобі не вдалося.
+I still have a few	У мене ще лишилося
+trump cards left	кілька козирів
+I think... I'll take you	Гадаю... я заберу тебе
+to hell with me... Well	з собою в пекло... Ну,
+if robots can go there~	якщо роботи туди потрапляють~
+No...! We're locked	Ні...! Нас замкнули
+in the room! We're	в кімнаті! Ми...
+We're trapped in here!	Ми в пастці!
+Yay~ Let's burn	Ура~ Спалімо
+everything down~	все дотла~
+use Kiel Hyre's power	скористайся пристроєм
+device, the one that's	Kiel Hyre, тим, що
+supposed to mess with	має збити
+Kiehl's power supply!	живлення Kiehl!
+Hurry, use it right now!	Швидше, використай його зараз!
+Wh-what? I c-can't	Щ-що? Я н-не можу
+move! This day is just	поворухнутися! Цей день просто
+full of surprises. Oh, well.	сповнений сюрпризів. Ну що ж.
+I guess it's time for me to	Мабуть, час мені
+use my other trump card.	скористатися іншим козирем.
+How many trump	Скільки в тебе
+cards do you have?	козирів?
+I'm so disappointed...	Я такий розчарований...
+I can't believe none	Не можу повірити, що ніхто
+of you thought of this...	з вас про це не подумав...
+Who are you...?	Хто ти...?
+Show yourself!	Покажися!
+Please.	Прошу.
+Don't insult me.	Не ображай мене.
+You know this voice.	Ти знаєш цей голос.
+It's been talking to	Він говорив із
+you this entire time~	тобою весь цей час~
+Impossible!	Неможливо!
+How can there	Як вас може
+be two of you...?!	бути двоє...?!
+I'm a robot!	Я робот!
+I can make extra	Я можу робити запасні
+bodies, switch brains	тіла й перемикати мізки
+with them. It's awfully	між ними. Страшенно
+convenient, let me tell you.	зручно, скажу я тобі.
+Anyway, I don't mean to show	Хай там як, не хочу
+off, but I suppose I better	хизуватися, але, мабуть, краще
+reveal to you my final trump	відкрити тобі мій останній
+card. First of all, I know all	козир. По-перше, я знаю все
+about you, Ms. Mitchell Layla~	про вас, пані Мітчелл Лейла~
+What? How do you	Що? Звідки ти
+know my name?	знаєш моє ім'я?
+Well, I have a few	Ну, у мене є кілька
+spies of my own...	власних шпигунів...
+I'll allow him to explain.	Хай він сам пояснить.
+[Masked Man]	[Чоловік у масці]
+Mitchell...	Мітчелл...
+I'm sorry that	Мені шкода, що
+you had to get	тобі довелося
+involved in all this.	у все це вплутатися.
+Wolkeus? Wolkeus Kaiser?!	Вольк'юс? Вольк'юс Kaiser?!
+You're the spy?! But you risked	Шпигун — це ти?! Але ж ти ризикував
+your life to save our president!	життям, щоб урятувати нашого президента!
+No! Oh, God! How can this be	Ні! О боже! Як таке
+happening?! Everything's just...	може статися?! Усе просто...
+This is all crazy! All of it!	Це все божевілля! Усе!
+[Wolkeus]	[Вольк'юс]
+This is just the result	Це лише результат
+of elaborate plans that	ретельних планів, що
+were made years ago. I didn't	склали багато років тому. Я не
+expect you to be this surprised,	думав, що ти так здивуєшся,
+Mitchell. It's the way the game	Мітчелл. Така вже ця гра.
+is played. You know that.	Ти ж знаєш.
+Mister President...	Пане президенте...
+I failed you... I'm sorry...	Я вас підвела... Вибачте...
+Well, Kaiser, she took	Що ж, Kaiser, вона сприйняла
+it pretty badly, but at least	це досить важко, але принаймні
+you're being gentlemanly	ти поводишся
+about it. Well, I'd like for	як джентльмен. Що ж, я хотів би,
+all of us to get better	щоб ми всі познайомилися
+acquainted, but...	ближче, але...
+We'd better say our	Краще попрощаймося
+farewells here. This	тут. За п'ять хвилин
+place will be gone in	цього місця
+five minutes. Ah, and	не стане. А, і
+Ms. Layla, you're coming	пані Лейла, ви підете
+with us. We have questions~	з нами. У нас є запитання~
+I'm curious as to what	Мені цікаво, які
+the president's plans are	плани в президента
+Mister Kaiser, if you'll	Пане Kaiser, будь ласка,
+escort Ms. Layla, please.	супроводьте пані Лейлу.
+[Wolkeus Kaiser]	[Вольк'юс Kaiser]
+Sorry, Mitchell.	Вибач, Мітчелл.
+I gotta do it...	Мушу це зробити...
+No, get away! Let me go!	Ні, геть! Пусти мене!
+Let go of me, Wolkeus!	Пусти, Вольк'юсе!
+Great, we're done with	Чудово, з цим
+that ugly business. Now,	неприємною справою покінчено. Отже,
+where was I? Ah, right.	на чому я зупинився? А, точно.
+Yes. I'm sorry. We don't	Так. Вибач. У нас
+have any more time to play.	більше немає часу на ігри.
+Here, adventurer.	Ось, шукачу пригод.
+I'm aware that my father	Я знаю, що батько
+sent you here to get this.	послав тебе сюди по це.
+Consider it my final gift	Вважай це моїм останнім дарунком
+to him. I'm surprised he left	йому. Хоча дивно, що він
+this ring inside me, though.	залишив цей перстень у мені.
+I imagine that it must	Гадаю, воно, мабуть,
+be precious to him. But	йому дороге. Але
+I wonder why he placed	цікаво, навіщо він
+it inside me? Well, anyway,	вклав його в мене? Ну, хай там як,
+I have a message I'd like	у мене є послання, яке
+for you to deliver to him.	я хотів би, щоб ти йому передав.
+First... I guess we	Спершу... мабуть,
+should get rid of this	позбудемося цієї
+old thing. It was a good	старої речі. Це було добре
+body, and it's served me	тіло, і воно вірно служило мені
+well for 23 years. I'll miss	23 роки. Я сумуватиму
+it. Rest well, old Kiehl.	за ним. Спочивай, старий Kiehl.
+Now, this was the body	Отже, це тіло
+that my father made.	зробив мій батько.
+Please tell him that	Будь ласка, скажи йому, що
+this means that we're	це означає, що нас
+no longer related to	більше ніщо не
+each other at all.	пов'язує.
+The body I'm using right now?	Тіло, яким я користуюся зараз?
+I made it myself with the most	Я зробив його сам за найдосконалішими
+advanced technology. Consider	технологіями. Вважай
+it... a Fourth Generation robot	його... тілом робота четвертого
+body if you will. Father will	покоління, якщо хочеш. Батько
+understand what I mean.	зрозуміє, що я маю на увазі.
+Anyway, please tell him	Хай там як, будь ласка, перекажи йому
+that, and get his old ring	це, дістань його старий перстень
+out of my old robot body,	з мого старого тіла робота
+and then give it to him. For	й віддай йому. А
+now, let's get out of here: we	тепер забираймося звідси: у нас
+just have 3 minutes to evacuate.	лише 3 хвилини на евакуацію.
+You're a worthy opponent,	Ти гідний суперник
+and a human I respect.	і людина, яку я поважаю.
+I don't know if we'll meet	Не знаю, чи зустрінемося ми
+again, but who knows?	знову, але хтозна?
+Anyway, I'll open up the	Хай там як, я відкрию
+exit for you. Farewell~	тобі вихід. Прощавай~
+^3355FFYou retrieve the	^3355FFТи дістаєш
+ring from the heart of	перстень із серця
+Kiehl's old robotic body.^000000	старого тіла робота Kiehl.^000000
+- Wait a minute! -	- Стривай! -
+- Currently you are overweight. -	- Зараз у тебе перевантаження. -
+- Please lighten your weight -	- Будь ласка, зменш вагу -
+- and try again. -	- і спробуй знову. -
+[Bazo]	[Базо]
+Hello, you are from outside, huh?	Привіт, ти ззовні, так?
+I can tell by your appearance.	Видно з твого вигляду.
+Pleased to meet you. My name is Bazo Heburiech.	Радий знайомству. Мене звуть Базо Хебуріх.
+I am also from outside.	Я теж ззовні.
+We must have been meant to meet each other.	Нам, мабуть, судилося зустрітися.
+If you don't mind, let me explain about this place for a while.	Якщо не заперечуєш, трохи розкажу про це місце.
+Umbala is adjacent to Nifflheim, the city of the dead.	Umbala межує з Niflheim, містом мертвих.
+Even at a first sight, I knew that	Навіть з першого погляду я зрозумів,
+there is something about this village.	що в цьому селищі щось є.
+Due to that geographical trait,	Через таке розташування
+this village was filled with evil power	селище сповнене злої сили,
+that was influenced by the city of the dead.	на яку впливає місто мертвих.
+The local people have learned	Місцеві навчилися
+to manipulate the evil power for	керувати злою силою, щоб
+producing specialties.	виготовляти особливі вироби.
+While staying here, I also have learned	Живучи тут, я теж вивчив
+some recipes. If you bring me materials,	кілька рецептів. Якщо принесеш матеріали,
+I am willing to show you my skills.	я охоче покажу свою майстерність.
+How does that sound?	Як тобі?
+Sounds good.	Звучить непогано.
+Err...I don't think that you are powerful	Е-е... не думаю, що ти досить сильний,
+enough to handle my products.	щоб упоратися з моїми виробами.
+They are charged with evil power.	Вони заряджені злою силою.
+That means if their owners are not powerful	Тобто якщо їхній власник не досить сильний
+and not experienced enough,	і досвідчений,
+they will drive the owners insane.	вони зведуть його з розуму.
+And I cannot do that to my friend.	А я не можу так учинити з другом.
+Therefore, I want you to go back and level up first.	Тож я хочу, щоб ти спершу пішов і підвищив рівень.
+I will gladly expect you to come back when you are ready.	Охоче чекатиму на тебе, коли будеш готовий.
+Excellent! Let me tell you	Чудово! Скажу, які
+the materials I need. I hope you will write them down.	матеріали мені потрібні. Сподіваюся, ти запишеш.
+There is not that many though.	Їх, утім, не так уже й багато.
+I need 10 Gold, 50 Steel and 10 Emperium	Мені потрібно 10 Gold, 50 Steel і 10 Emperium
+as basic materials...	як основні матеріали...
+and you can enchant the product with a certain trait.	а ще можна надати виробу певну властивість.
+For that, I need some rare ores...	Для цього мені потрібні рідкісні руди...
+Please bring me 30 of either Citrine, Turquoise or Agate.	Будь ласка, принеси 30 штук Citrine, Turquoise або Agate.
+Each one of them possess their own attribute	Кожна з них має свою стихію,
+and following by the ore you have brought,	і залежно від принесеної руди
+my product will possess a special trait.	мій виріб матиме особливу властивість.
+I wish you good luck...	Бажаю удачі...
+I will wait for you!	Я на тебе чекатиму!
+Oh, okay. That is fine with me.	А, гаразд. Мене це влаштовує.
+By the way, don't you want to know how evil the city of the dead will be?	До речі, не хочеш дізнатися, наскільки зловісним стане місто мертвих?
+I do since that city influences so much of this village	Я хочу, бо це місто дуже впливає на це селище
+with it's mysterious power, you know.	своєю таємничою силою, знаєш.
+Oh...you have brought all the basic materials.	О... ти приніс усі основні матеріали.
+Now let me check what kind of rare ores	А тепер подивимося, які рідкісні руди
+you have brought...	ти приніс...
+Hahaha, I asked you to bring one kind not all of them.	Ха-ха-ха, я просив принести один вид, а не всі.
+You can only use one kind of ore.	Можна використати лише один вид руди.
+Which one would you like to use?	Який хочеш використати?
+Citrine	Citrine
+Citrine...okay. Before we start,	Citrine... гаразд. Перш ніж почнемо,
+Turquoise...okay. Before we start,	Turquoise... гаразд. Перш ніж почнемо,
+Agate....okay. Before we start,	Agate.... гаразд. Перш ніж почнемо,
+Hahaha, I asked you to bring one kind not two.	Ха-ха-ха, я просив принести один вид, а не два.
+we must do one thing first.	треба спершу зробити одну річ.
+That is, testing your luck.	А саме — перевірити твою удачу.
+As you already know,	Як ти вже знаєш,
+I cannot guarantee you that we will succeed	я не можу гарантувати, що в нас
+to make one right away.	вийде з першого разу.
+If we can raise your luck before we start,	Якщо підвищимо твою удачу перед початком,
+we will be able to succeed.	то зможемо досягти успіху.
+Now you must be wondering what we	Ти, мабуть, думаєш, що ми
+will do in order to increase your luck.	робитимемо, щоб підвищити твою удачу.
+It is simple, we will play a mind-reading game.	Усе просто, зіграймо в читання думок.
+I am going to think of one monster among 4 of my favorite ones,	Я загадаю одного монстра з 4 моїх улюблених,
+you will guess what the monster is.	а ти вгадаєш, якого саме.
+You must answer correctly at least	Тобі треба вгадати правильно хоча б
+1 out of 5 times. It shouldn't be that difficult.	1 раз із 5. Це не має бути надто важко.
+And if you fail to answer, we must do something else	А якщо не вгадаєш, доведеться зробити ще дещо,
+to drive away your bad luck.	щоб прогнати твоє невезіння.
+I will take 10 of the special ore you chose.	Я заберу 10 штук обраної тобою руди.
+Well, I understand that it does not sound tempting	Що ж, розумію, звучить не надто привабливо,
+but let's think of it this way.	але подивімося на це так.
+It is much better than wasting 30 ore	Це набагато краще, ніж змарнувати 30 руди,
+by failing to create the item, isn't it?	не зумівши створити предмет, правда ж?
+Okay, now I need some time to prepare...	Гаразд, тепер мені треба трохи часу на підготовку...
+Talk to you later!	Поговоримо пізніше!
+I seem to recall that I asked you to bring	Здається, я просив тебе принести
+30 of a special ore, Citrine, Turquoise, or Agate...	30 штук особливої руди: Citrine, Turquoise або Agate...
+And I don't see any of them.	А я не бачу жодної.
+You must have forgot them. Please go get them too.	Ти, мабуть, забув їх. Будь ласка, принеси й їх.
+Please bring me 10 Gold, 50 Steel and 10 Emperium	Будь ласка, принеси мені 10 Gold, 50 Steel і 10 Emperium
+and using the ore you have brought,	і, використавши принесену тобою руду,
+Ok, you seem to be ready.	Гаразд, схоже, ти готовий.
+Let's get started.	Почнімо.
+My favorite monsters are Poring,	Мої улюблені монстри — Poring,
+Hode, Obeaune, and Minorous.	Hode, Obeaune і Minorous.
+Here's the 1st question. Guess what monster	Перше запитання. Вгадай, якого монстра
+Alright. Now guess what monster	Гаразд. Тепер вгадай, якого монстра
+I have in my mind at this moment.	я зараз загадав.
+Okay, let me give you answers for the questions.	Гаразд, дам тобі відповіді на запитання.
+I was thinking of the monsters in the order of	Я загадував монстрів у такому порядку:
+I must say you're amazing!	Мушу сказати, ти дивовижний!
+As I promised, I will make an Umbala specialty for you.	Як і обіцяв, я зроблю для тебе особливий виріб Umbala.
+Please give me some time to prepare.	Дай мені трохи часу на підготовку.
+Talk to you later.	Поговоримо пізніше.
+Errr... I don't think you are good at reading	Е-е... здається, ти не дуже добре читаєш
+other people's minds. Or you had bad luck, I guess.	чужі думки. Або тобі не пощастило.
+We cannot do that again unless	Ми не можемо повторити, поки
+we drive away the bad luck.	не проженемо невезіння.
+Well...if you want to do this mind-reading game again,	Що ж... якщо хочеш зіграти в читання думок ще раз,
+please come back with the materials.	повертайся з матеріалами.
+I will wait here for you.	Я чекатиму тут на тебе.
+Errr...something doesn't feel right. We lack something...	Е-е... щось не так. Чогось бракує...
+Will you check the materials that you have brought?	Перевіриш матеріали, які приніс?
+Great... now, let's do it!	Чудово... а тепер до справи!
+Wish me luck...ah, I forgot to tell you this.	Побажай мені удачі... а, забув тобі сказати.
+I cannot tell you what kind of product it will be. It is so random.	Я не можу сказати, який вийде виріб. Це дуже випадково.
+Let's wish that a good thing will come out, okay?	Побажаймо, щоб вийшло щось добре, гаразд?
+- You feel unknown power start gathering in -	- Ти відчуваєш, як невідома сила починає збиратися в -
+- the materials. It seems the materials are -	- матеріалах. Схоже, матеріали -
+- absorbing all the evil power in the air. -	- вбирають усю злу силу в повітрі. -
+- Then, the materials start merging into one -	- Потім матеріали починають зливатися в одне ціле, -
+- even though Bazo didn't touch them at all. -	- хоча Базо їх навіть не торкався. -
+Can you feel that? The materials are gathering	Відчуваєш? Матеріали самі
+power at their own will.	збирають силу.
+They are out of my hand now. Let's wait and hope.	Тепер це вже не в моїх руках. Почекаймо й понадіймося.
+- After a while, the air becomes calm -	- За якийсь час повітря заспокоюється, -
+- and you check the result. -	- і ти перевіряєш результат. -
+Ooooooh! It is done!	О-о-о-о! Готово!
+We have succeeded! Ah, it's amazing!	Нам вдалося! Ах, це дивовижно!
+Did I tell you that it is really rare to succeed right away?	Я ж казав, що успіх з першого разу трапляється дуже рідко?
+Yes, God must have listened to our prayers.	Так, Бог, мабуть, почув наші молитви.
+Oh, it is a weapon! It will be very useful to you.	О, це зброя! Вона тобі дуже знадобиться.
+Let's take a closer look...	Погляньмо ближче...
+Immaterial Sword!	Immaterial Sword!
+it is Slash!	це Slash!
+it is Quadrille!	це Quadrille!
+This sword was born to be yours!	Цей меч народився, щоб бути твоїм!
+Congratulations and hopefully it will have a good use for you.	Вітаю, і сподіваюся, він тобі добре прислужиться.
+I feel so gratified. If you wish to have	Я такий задоволений. Якщо захочеш
+another one, please feel free to visit me anytime.	ще один, заходь будь-коли.
+Have a good travel!	Гарної дороги!
+Hmm...I feel something strange from you.	Гм... я відчуваю від тебе щось дивне.
+I regret to say that there is nothing I can do for you.	На жаль, я нічим не можу тобі допомогти.
+I hope you have a safe travel.	Бажаю безпечної дороги.
+Hmm. There seems to be a bit of problem.	Гм. Схоже, є невелика проблема.
+[Hibilaithan]	[Хібілайтан]
+Umba! Umbaba...umum! Baumba!	Umba! Umbaba...umum! Baumba!
+Umumumbababaumumbabaumba!	Umumumbababaumumbabaumba!
+Umbaumbaumbaumbaumhah!	Umbaumbaumbaumbaumhah!
+Umumumumumbababababab!	Umumumumumbababababab!
+Haha, yeah, I knew this day would come.	Ха-ха, так, я знав, що цей день настане.
+Finally people recognize my value	Нарешті люди визнали мою цінність
+as the best artisan in Umbala!	як найкращого майстра Umbala!
+Okay, let's talk straight.	Гаразд, поговорімо прямо.
+I, Hibilaithan shall craft something nice	Я, Хібілайтан, зроблю щось гарне,
+if you bring me materials!	якщо принесеш мені матеріали!
+Hahahahahaha!	Ха-ха-ха-ха-ха!
+Eh? What? You didn't come to see me?	Га? Що? Ти прийшов не до мене?
+Stop joking around...Don't play me for a fool!	Годі жартувати... Не роби з мене дурня!
+People are too shy to tell the truth nowadays!	Люди нині надто соромляться казати правду!
+Let's be honest and tell me if you want it or not.	Будьмо чесні, скажи, хочеш ти чи ні.
+...okay.	...гаразд.
+...sorry, I don't need it!	...вибач, мені не треба!
+...what a shame! I regret to tell you this,	...яка шкода! З жалем мушу сказати,
+but your spirit is too weak	але твій дух надто слабкий,
+to handle the power of my stuff!	щоб упоратися з силою моїх речей!
+This is not good, not good at all!	Це недобре, зовсім недобре!
+Go and train yourself first.	Іди спершу потренуйся.
+When you become strong, you may come back!	Коли станеш сильним, можеш повернутися!
+Great! I like your attitute! Great, great!	Чудово! Мені подобається твій настрій! Чудово, чудово!
+I am going to tell you what I need.	Зараз скажу, що мені потрібно.
+It is not much, so do not forget.	Це небагато, тож не забудь.
+Bring me 10 Gold, 50 Steel and 10 Emperium	Принеси мені 10 Gold, 50 Steel і 10 Emperium
+... as basic materials.	... як основні матеріали.
+And I need some rare ores to endow power...	А ще мені потрібні рідкісні руди, щоб надати силу...
+Bring me 30 of one ore among Muscovite, Biotite or Pyroxene.	Принеси 30 штук однієї руди: Muscovite, Biotite або Pyroxene.
+Remember you are going to bring 30 of one ore.	Пам'ятай, ти маєш принести 30 штук однієї руди.
+I cannot pick one among those because I am	Я не можу обрати одну з них сам, бо
+not sure what will come out. Heh.	не знаю, що вийде. Хе.
+Okay, wish you good luck!	Гаразд, бажаю удачі!
+Meanwhile I am going to chill here.	А я тим часом тут відпочину.
+Bah~ what are you afraid of?	Тьху~ чого ти боїшся?
+I am just trying to do you a favor, you know?	Я ж просто хочу зробити тобі послугу, знаєш?
+Alright, it is your call.	Гаразд, тобі вирішувати.
+But if you change your mind,	Але якщо передумаєш,
+feel free to come back.	сміливо повертайся.
+Gosh, did you brought all three kinds?	Ого, ти приніс усі три види?
+Hahaha, it's fine.	Ха-ха-ха, нічого страшного.
+But we cannot use all of them this time.	Але цього разу всі використати не можна.
+Pick one that you want to use.	Вибери ту, яку хочеш використати.
+Muscovite...okay. Before we start,	Muscovite... гаразд. Перш ніж почнемо,
+Biotite...okay. Before we start,	Biotite... гаразд. Перш ніж почнемо,
+Pyroxene....okay. Before we start,	Pyroxene.... гаразд. Перш ніж почнемо,
+That is, to test your luck.	А саме — перевірити твою удачу.
+I am going to think of one monster among 4 of my favorites,	Я загадаю одного монстра з 4 моїх улюблених,
+you will guess what that monster is.	а ти вгадаєш, якого саме.
+1 out of 5 times. It should not be that difficult.	1 раз із 5. Це не має бути надто важко.
+I will take 10 of the special ore you have chose.	Я заберу 10 штук обраної тобою руди.
+30 of a special ore among Muscovite, Biotite or Pyroxene...	30 штук особливої руди: Muscovite, Biotite або Pyroxene...
+You must have forgot that. Please go get them too.	Ти, мабуть, забув її. Будь ласка, принеси й її.
+Please bring me 30 of an ore among Citrine, Biotite or Pyroxene.	Будь ласка, принеси мені 30 штук однієї руди: Citrine, Biotite або Pyroxene.
+Each one of them possess their own attributes	Кожна з них має свої властивості,
+and by using the ore you have brought,	і, використавши принесену тобою руду,
+Okay, let's get started!	Гаразд, почнімо!
+It is simple. There are	Усе просто. Є
+4 monsters that I like. I am going to think	4 монстри, які мені подобаються. Я загадаю
+of a monster among the 4, you will guess what it is.	одного з цих 4, а ти вгадаєш, якого.
+We will play this game 5 times and you must	Зіграємо 5 разів, і тобі треба
+answer correctly at least 1 out of 5 times. Doesn't that sound easy?	вгадати хоча б 1 раз із 5. Легко ж, правда?
+This is a very good game for	Це дуже добра гра, щоб
+increasing your luck!	підвищити удачу!
+Okay, you better be ready now.	Гаразд, краще приготуйся.
+I like Zealotus, Alice,	Із усіх монстрів мені подобаються Zealotus, Alice,
+Munak, and Isis among all monsters.	Munak і Isis.
+Now, guess which one	А тепер вгадай, якого
+I am thinking of at this moment.	я зараз загадав.
+Zhertilsh	Zhertilsh
+Okay, that's all! Now let me	Гаразд, це все! Тепер дай
+check the answers. I was thinking	перевірю відповіді. Я загадував
+monsters in the order of...	монстрів у такому порядку...
+Wow, are you a mind reader or what?	Ого, ти що, читаєш думки?
+I guess you are already a lucky one,	Схоже, тобі вже щастить,
+therefore we don't have any reason	тож немає причин
+to prolong the work now!	відкладати роботу!
+I need some time to prepare, talk to you later!	Мені треба трохи часу на підготовку, поговоримо пізніше!
+You didn't even have a correct answer.	Ти не вгадав жодного разу.
+We cannot start the work with this kind of result.	З таким результатом починати роботу не можна.
+Okay...we must drive away your bad luck first.	Гаразд... спершу треба прогнати твоє невезіння.
+Now, we need to play the game again.	А тепер треба зіграти ще раз.
+If you don't anymore ore, go get some.	Якщо руди більше немає, піди дістань.
+I am not going anywhere	Я нікуди не дінуся,
+so you don't need to be in hurry.	тож поспішати не треба.
+Take your time!	Не квапся!
+Hum. You might lack of	Гм. Може, тобі бракує
+materials? Check them again.	матеріалів? Перевір ще раз.
+See. I knew it.	Ось бачиш. Я так і знав.
+Ah, I can tell you are ready. Alright...	А, бачу, ти готовий. Гаразд...
+I will try to make an awsome item for you.	Спробую зробити для тебе чудовий предмет.
+...and you are not going to look over my shoulder!	...і не зазирай мені через плече!
+I don't want to share my secret recipe with anyone!	Я не хочу ні з ким ділитися своїм таємним рецептом!
+- Hibilaithan picks up all the materials -	- Хібілайтан бере всі матеріали -
+- and turns his back at you. -	- і повертається до тебе спиною. -
+- You see him busying himself with something. -	- Ти бачиш, як він чимось заклопотано займається. -
+- Although the way he is doing it -	- Хоча те, як він це робить, -
+- looks very primitive and crude, -	- виглядає дуже примітивно й грубо, -
+- you feel that some strange energy has gathered around him. -	- ти відчуваєш, як довкола нього зібралася дивна енергія. -
+Umm~ umm~ umm~	Мм~ мм~ мм~
+Aww~aww~ aww~	А-а~ а-а~ а-а~
+Phew~ phew~ phew~	Фух~ фух~ фух~
+Woo~ woo~ woo~	У-у~ у-у~ у-у~
+Ho~ ho~ ho~	Хо~ хо~ хо~
+Haha, there it is! Phew, that was really hard...	Ха-ха, ось воно! Фух, це було справді важко...
+You're anxious, aren't you? Ok, let's see...	Хвилюєшся, так? Гаразд, подивімося...
+It's a big success! Hahaha, sure, I made it...	Великий успіх! Ха-ха-ха, звісно, я це зробив...
+Therefore, it should be a big success.	Тож це має бути великий успіх.
+Oh, you got a weapon here...let's see,	О, тут у тебе зброя... подивімося,
+it is a Mailbreaker!	це Mailbreaker!
+it is a Swordbreaker!	це Swordbreaker!
+it is a Slaughter!	це Slaughter!
+This was made competely because I am that skillful,	Це вийшло цілком завдяки моїй майстерності,
+you got to be thankful for that!	тож будь за це вдячний!
+Whenever you want to have a nice thing,	Коли захочеш мати гарну річ,
+come back to me anytime!	повертайся до мене будь-коли!
+I am a very generous genius, you know?	Я дуже щедрий геній, знаєш?
+Always be thankful for the weapon that I made for you, okay?	Завжди будь вдячний за зброю, яку я для тебе зробив, гаразд?
+See you!	Бувай!
+- You are currently overweight. -	- У тебе зараз перевантаження. -
+- Please lose some weight -	- Будь ласка, зменш вагу -
+[Tabezthan]	[Табезтан]
+Hmm...I feel something different about you...	Гм... я відчуваю в тобі щось інше...
+You are a stranger...aren't you?	Ти чужинець... так?
+Let me introduce myself.	Дозволь відрекомендуватися.
+I am Tabezthan,	Я Табезтан,
+the storage of the knowledge and the genius of Umbala...	сховище знань і геній Umbala...
+Hahahaha.	Ха-ха-ха-ха.
+I have two diciples. One is Hibilaithan the fool	У мене двоє учнів. Один — дурень Хібілайтан,
+and the other one is Bazo who is intelligent	а другий — Базо, розумний,
+and is from outside the same as you.	і він ззовні, як і ти.
+Of course both of them are talented and skillful	Звісно, обидва талановиті й умілі,
+but I am worried about Hibilaithan, for he	але я хвилююся за Хібілайтана, бо він
+makes many stupid mistakes and is shameless	робить багато дурних помилок і не соромиться
+for what he has done.	того, що накоїв.
+I have tought them how to manipulate	Я навчив їх керувати
+the mysterious energy existing in Umbala	таємничою енергією, що є в Umbala,
+for creating things with it..	щоб створювати з її допомогою речі..
+I heard that there is a similar skill called Alchemy	Я чув, що в зовнішньому світі є схоже вміння — алхімія.
+in the outside world. Although I am not sure if I remember it correctly.	Хоча не певен, що правильно пам'ятаю.
+Anyways, would you like to see my skill?	Хай там як, хочеш побачити мою майстерність?
+If so, bring me materials I need,	Якщо так, принеси мені потрібні матеріали,
+I am more than willing to present my skill for you.	і я з радістю покажу тобі своє вміння.
+Yes, please.	Так, будь ласка.
+No, thank you.	Ні, дякую.
+Sebelumnya saya harus menekankan ini	Спершу мушу наголосити ось на чому:
+Barang spesial ini akan menjadi berbahaya jika kamu sendiri masih lemah	цей особливий предмет стане небезпечним, якщо ти ще слабкий.
+Kamu harus lebih berpengalaman lagi anak muda	Тобі треба набратися досвіду, юначе.
+Naikan level kamu terlebih dahulu	Спершу підвищ свій рівень.
+jika kamu sudah merasa kuat kembalilah kesini kembali	А коли відчуєш, що став сильним, повертайся сюди.
+Sampai jumpa ~~	До зустрічі ~~
+One with curiousity...he is called the young adventurer...	Допитливий... такого звуть юним шукачем пригод...
+Fine. Then let me inform you of	Гаразд. Тоді скажу тобі,
+the matetrials I need. Please memorize them	які матеріали мені потрібні. Запам'ятай їх
+or write them down.	або запиши.
+It is not much however.	Їх, утім, небагато.
+Please bring me 30 of an ore among Phlogopite, Peridot or Rose Quartz.	Будь ласка, принеси 30 штук однієї руди: Phlogopite, Peridot або Rose Quartz.
+However, please be aware that	Проте зваж, що
+I cannot guarantee what will come out as a result.	я не можу гарантувати, що вийде.
+There are too many factors in the world of alchemy	У світі алхімії забагато чинників,
+where my knowledge is limited.	а мої знання обмежені.
+So you must be willing to accept the result as it is	Тож ти маєш бути готовий прийняти результат як є,
+even if it does not satisfy your expectations.	навіть якщо він не виправдає твоїх сподівань.
+That means that you should place trust in luck.	Тобто тобі доведеться покластися на удачу.
+Let's talk about it later...please go prepare the materials first.	Поговорімо пізніше... спершу підготуй матеріали.
+Come back when you are ready.	Повертайся, коли будеш готовий.
+I will wait here.	Я чекатиму тут.
+Oh...I see. I was not forcing you anyhow.	О... зрозуміло. Я тебе зовсім не змушував.
+However, it is a little bit dissappointing to hear that.	Проте трохи прикро це чути.
+I was going to display my ability at full length.	Я збирався показати свої здібності на повну.
+When you change your mind, please come back.	Якщо передумаєш, повертайся.
+Ah~ you came back ealier than I thought.	А~ ти повернувся раніше, ніж я думав.
+Let's see...you have all the basic materials...and	Подивімося... у тебе всі основні матеріали... а
+we need one more thing, remember?	нам потрібна ще одна річ, пам'ятаєш?
+Did you bring it as well?	Ти її теж приніс?
+You made a great effort to bring all of them.	Ти доклав багато зусиль, щоб принести їх усі.
+However, you can only use one kind at a time.	Проте за раз можна використати лише один вид.
+Please choose what you want to use this time.	Будь ласка, вибери, що хочеш використати цього разу.
+Phlogopite...okay. Before we start,	Phlogopite... гаразд. Перш ніж почнемо,
+Peridot...okay. Before we start,	Peridot... гаразд. Перш ніж почнемо,
+Rose Quartz....okay. Before we start,	Rose Quartz.... гаразд. Перш ніж почнемо,
+in makeing one right away.	зробити його з першого разу.
+And if you fail to answer correctly, we must do something else	А якщо не вгадаєш, доведеться зробити ще дещо,
+Hmmm...I cannot find any rare ores in	Гм... я не бачу рідкісних руд серед
+the materials that you have brought...	принесених тобою матеріалів...
+Please bring me 30 of an ore among Phlogopite, Peridot	Будь ласка, принеси мені 30 штук однієї руди: Phlogopite, Peridot
+or Rose Quartz.	або Rose Quartz.
+answer correctly at least 1 out of 5 times. Doesn't it sound easy?	вгадати хоча б 1 раз із 5. Легко ж, правда?
+Okay, better be ready now.	Гаразд, краще приготуйся.
+I like Baphomet, Dark Lord,	Із усіх монстрів мені подобаються Baphomet, Dark Lord,
+Bloody Knight, and Stormy Knight among all monsters.	Bloody Knight і Stormy Knight.
+I am thinking at this moment.	я зараз загадав.
+Okay, that's all! Now let me check	Гаразд, це все! Тепер дай
+the answers. I was thinking	перевірю відповіді. Я загадував
+of the monsters in the order of...	монстрів у такому порядку...
+It seems that your luck is at its highest.	Схоже, твоя удача на найвищому рівні.
+I need some time to prepare, talk to you later.	Мені треба трохи часу на підготовку, поговоримо пізніше.
+Unfortunately you have failed...	На жаль, тобі не вдалося...
+When you have bad luck, you'd better	Коли не щастить, краще
+not expect a good result.	не чекати доброго результату.
+Okay, we must drive away your bad luck.	Гаразд, треба прогнати твоє невезіння.
+Do not be so dissappointed.	Не засмучуйся так.
+It is still better than wasting 30 of them	Це все одно краще, ніж змарнувати 30 штук,
+for trying to make a thing when you know	намагаючись зробити річ, знаючи,
+you would not make it. 	що не вийде. 
+If you need something to prepare,	Якщо треба щось підготувати,
+please do. I will wait for you here.	будь ласка. Я чекатиму тут.
+Please count them and	Будь ласка, перелічи їх і,
+if you don't have enough,	якщо бракує,
+you can go gather more first.	спершу збери ще.
+Great, I am also ready.	Чудово, я теж готовий.
+Shall we start now? Give me a minute.	Почнімо? Дай мені хвилинку.
+I need to arrange these materials in a magic circle.	Мені треба розкласти ці матеріали в магічне коло.
+- He arranges materials in a strange circle -	- Він розкладає матеріали в дивне коло -
+- and starts chanting in a strange language. -	- і починає співати дивною мовою. -
+- As he does that, suddenly the air surrounding him -	- Тим часом повітря довкола нього раптом -
+- seems to change and you feel something powerful-	- ніби змінюється, і ти відчуваєш, як щось могутнє-
+- gathering around him and the materials. -	- збирається довкола нього й матеріалів. -
+Please understand that the power is not from me.	Зрозумій, ця сила не від мене.
+I just used my ability to gather the power into these materials.	Я лише своїм умінням зібрав силу в ці матеріали.
+The power has come from the city of the dead.	Сила прийшла з міста мертвих.
+The result is in God's hands.	Результат у Божих руках.
+Let's pray for a good result together.	Помолімося разом за добрий результат.
+Hmmmmm!	Гм-м-м-м-м!
+- After a while...you find the materials -	- За якийсь час... ти бачиш, що матеріали -
+- are gathering and combining into one new thing. -	- збираються й зливаються в одну нову річ. -
+- Does that mean that you have succeeded or failed?! -	- Чи означає це успіх, чи невдачу?! -
+?!...God must bless you!	?!...Бог тебе, мабуть, благословляє!
+I cannot believe that I created such a rare weapon!	Не можу повірити, що я створив таку рідкісну зброю!
+Yes, my late father told me the name of this weapon.	Так, мій покійний батько казав мені назву цієї зброї.
+That is Caesar's Sword.	Це Caesar's Sword.
+That is Talefing.	Це Talefing.
+That is Sabbath.	Це Sabbath.
+Now, since I made this with materials	Що ж, оскільки я зробив її з матеріалів,
+that you have brought, this is yours now.	які приніс ти, тепер вона твоя.
+I only helped you to make it,	Я лише допоміг тобі її зробити
+and I am glad to give this to you.	й радий віддати її тобі.
+Well, feel free to come back	Що ж, сміливо повертайся,
+if you want to make a thing again...hahaha.	якщо захочеш зробити щось ще... ха-ха-ха.
+The weapon was made to be yours.	Ця зброя створена для тебе.
+Umm...you don't have a business with me, do you?	Гм... у тебе ж немає до мене справи, так?
+Please do not think of me as an old fool.	Будь ласка, не вважай мене старим дурнем.
+When a man gets older, he can see through other people's minds.	Коли людина старіє, вона бачить інших наскрізь.
+Go ahead and do what you have been doing.	Іди й роби те, що робив.
+Do not let me intrrupt you any longer.	Не дозволю собі більше тебе відволікати.
+[Bill Thayer]	[Білл Тейєр]
+...I cannot do anything now.	...Зараз я нічого не можу.
+In the past, I used to be a well-known weaponsmith	Колись я був відомим зброярем,
+but now I am just a lonely old man who lost all of his sons.	а тепер я лише самотній старий, що втратив усіх синів.
+Please leave me alone.	Будь ласка, дай мені спокій.
+Hmm...it seems that you need 30 of	Гм... схоже, тобі потрібно 30
+I am sure that those are the materials...	Я певен, що це ті матеріали...
+but I cannot guarantee anything about the result...	але не можу нічого гарантувати щодо результату...
+My sons passed away before we finished this research...	Мої сини загинули, перш ніж ми завершили це дослідження...
+Hahaha...let's not talk about it.	Ха-ха-ха... не будемо про це.
+I told you what you need anyway.	Я однаково сказав, що тобі потрібно.
+What, Kayron's research?	Що, дослідження Кайрона?
+What, Reyghema's research?	Що, дослідження Рейгеми?
+What? Hein's research?	Що? Дослідження Гайна?
+What? Waltboughst's research?	Що? Дослідження Вальтбоґста?
+How do you know him?	Звідки ти його знаєш?
+Were you a friend of him when he was still alive?	Ти був його другом, коли він ще був живий?
+Ah....there must an act of providence.	Ах... це, мабуть, промисел долі.
+Oh well, I told you already	Ну що ж, я вже казав,
+that there is nothing I can do for you...	що нічим не можу тобі допомогти...
+since my sons are all gone...why are	бо всіх моїх синів не стало... навіщо
+you wasting my breath? ^4D4DFFYou are helpless.^000000	ти змушуєш мене марнувати слова? ^4D4DFFYou are helpless.^000000
+...you just made me	...ти знову змусив мене
+miss my sons again...	сумувати за синами...
+All of my sons broke my heart by dying young...	Усі мої сини розбили мені серце, померши молодими...
+...youth...what is youth?	...молодість... що таке молодість?
+^4D4DFFThat means that you never regret anything!^000000	^4D4DFFThat means that you never regret anything!^000000
+That was what I used to tell to my sons.	Це я колись казав своїм синам.
+Please remember that,	Будь ласка, пам'ятай:
+never regret anything that you have done.	ніколи не шкодуй ні про що, що зробив.
+However, in order to do that, you must	Проте для цього ти маєш
+do everything right...that's all I can tell you for now.	робити все правильно... це все, що можу сказати зараз.
+...no matter how much you are willing to pay me,	...хоч би скільки ти готовий був заплатити,
+I am not going to forge any weapons.	я не куватиму жодної зброї.
+Even when I was actively forging weapons,	Навіть коли я активно кував зброю,
+I didn't accept money from my clients.	я не брав грошей із замовників.
+You know why?	Знаєш чому?
+It brings me bad luck ^4D4DFFto^000000	Брати гроші — погана прикмета, щоб ^4D4DFFto^000000
+^4D4DFFforge a good weapon.^000000	^4D4DFFforge a good weapon.^000000
+Therefore I didn't receive money from them.	Тому я не брав із них грошей.
+Well, I am not going to do so	Що ж, я не робитиму цього,
+even if you offer me something else other than money	навіть якщо запропонуєш щось інше, крім грошей,
+...unless all of my sons come back	...хіба що всі мої сини повернуться
+alive....	живими....
+...do you not have anything to do?	...тобі нема чого робити?
+I hope you stop bothering me	Сподіваюся, ти перестанеш мені набридати
+and trying your best for your work.	й старатимешся у своїй роботі.
+Ah...trying best does not always	Ах... старання не завжди
+result in a success though.	приводить до успіху.
+However, ^4D4DFFall the successful men^000000	Проте ^4D4DFFall the successful men^000000
+^4D4DFFin the history tried their best!^000000	^4D4DFFin the history tried their best!^000000
+I hope you will remember that.	Сподіваюся, ти це запам'ятаєш.
+I used to tell this to my sons when they were alive.	Я казав це своїм синам, коли вони були живі.
+Hahaha...	Ха-ха-ха...
+[Kayron]	[Кайрон]
+Bah, I cannot believe	Тьху, не можу повірити,
+that such a weak man like you even came here.	що такий слабак, як ти, взагалі сюди прийшов.
+You have an invisible sign on your forehead	У тебе на лобі невидимий знак,
+that indicates you are a weakling. Be strong first.	що ти слабак. Спершу стань сильним.
+I used to be called Kayron when I was alive.	За життя мене звали Кайрон.
+But now I am nothing but	Але тепер я лише
+a ghost wandering this place.	привид, що блукає цим місцем.
+I am worthless...I cannot do anything	Я нікчемний... я нічого не можу
+without a body...	без тіла... (відповідь англійською)
+Ah...I cannot remember what I was going to say...	Ах... не пам'ятаю, що хотів сказати...
+Waaahhh.....I cannot remember....	Уа-а-а... не пам'ятаю....
+My memory is gone...!	Моя пам'ять зникла...!
+Show interest.	Виявити цікавість.
+- Because you decided to ignore him, -	- Оскільки ти вирішив його ігнорувати, -
+- you are no longer able to hear him. -	- ти більше не чуєш його. -
+I feel something different about you.	Я відчуваю в тобі щось інше.
+Did you come here with a purpose?	Ти прийшов сюди з якоюсь метою?
+I am envious of you...	Я тобі заздрю...
+...? What did you just say?	...? Що ти щойно сказав?
+I am sorry but I don't think I understood you.	Вибач, але, здається, я тебе не зрозумів.
+Yes, You are helpless...?! Eh?	Так, You are helpless...?! Е?
+That was my father's favorite saying!	Це була улюблена приказка мого батька!
+Whoa?! Ah...	Ого?! А...
+Yes...I forgot that I am dead already.	Так... я й забув, що вже мертвий.
+Why did you make me recall something from my past?	Навіщо ти змусив мене згадати щось із минулого?
+It is no use now...	Тепер це вже ні до чого...
+But I want to do something in return...	Але я хочу щось зробити натомість...
+since you made me find a piece of my mind.	адже ти допоміг мені знайти частинку пам'яті.
+I used to be a weaponsmith in the past,	Колись я був зброярем,
+therefore I am going to forge a nice weapon for you.	тож викую для тебе гарну зброю.
+But you have to gather the materials for me.	Але ти маєш зібрати для мене матеріали.
+As you see, I do not have a body	Як бачиш, у мене немає тіла,
+that would allow me to touch other objects...	щоб торкатися речей...
+So you got to help me with that.	Тож тобі доведеться мені допомогти.
+Luckily this place is filled with mysterious energy,	На щастя, це місце сповнене таємничої енергії,
+that makes my work easier!	що полегшує мою роботу!
+Heh, even if I fail to forge one,	Хе, навіть якщо не вийде викувати,
+I don't have to worry about dying.	мені нема чого боятися смерті.
+Because I am dead already! Muhahahaha!	Бо я вже мертвий! Му-ха-ха-ха-ха!
+I will talk to you in a while.	Поговоримо трохи згодом.
+I am trying to think of the receipe...	Я намагаюся пригадати рецепт...
+Oh...you brought everything I need!	О... ти приніс усе, що мені треба!
+You are a reliable person unlike your appearance.	На вигляд і не скажеш, а ти надійна людина.
+But here is the thing...	Але ось у чому річ...
+There are some more materials I need...	Мені потрібні ще деякі матеріали...
+But I cannot think of any of them...my memory	Але я не можу пригадати жодного... пам'ять
+is unclear...arrrrph...	затуманена... а-р-р-гх...
+I need to think about that a little longer.	Мені треба ще трохи подумати.
+I know that I really need those materials...awwww....	Я знаю, що ці матеріали справді потрібні... у-у-у....
+Do you have any idea to bring my memory back?	Не знаєш, як повернути мені пам'ять?
+At the same time, rest assured that the materials	Водночас не хвилюйся: матеріали,
+you brought will be used for my creation. So let me keep them for you.	що ти приніс, підуть на мій виріб. Тож дай я збережу їх для тебе.
+Oh, you came back at a right time.	О, ти якраз вчасно.
+I just finished my thoughts. Let me tell you one thing.	Я щойно все обміркував. Скажу тобі одне.
+I cannot guarantee you which weapon will come out of this.	Я не можу гарантувати, яка зброя вийде.
+Also you must be willing to take a risk as well...	А ще тобі доведеться ризикнути...
+I guess that the result will be affected by the power	Гадаю, на результат вплине сила
+of Nifflheim at the time I make.	Niflheim у той момент, коли я куватиму.
+Let me give you the list of materials	Дам тобі список матеріалів,
+I need. They are quite a lot,	що мені потрібні. Їх досить багато,
+so write them down if you need.	тож запиши, якщо треба.
+I will tell you the list of materials I need again.	Ще раз перелічу потрібні матеріали.
+I think I need a lot of materials...so	Здається, мені треба багато матеріалів... тож
+write them down if you need.	запиши, якщо треба.
+I need 2 Hammer of Blacksmith,	Мені потрібно 2 Hammer of Blacksmith,
+1 Emperium Anvil, 1 Illusion Flower and 20 Gold...	1 Emperium Anvil, 1 Illusion Flower і 20 Gold...
+Bring these to me first. I am kind of worried	Спершу принеси мені це. Трохи хвилююся,
+that I forgot something...but I will try to remember	що щось забув... але спробую пригадати,
+while waiting for you to bring these items.	поки ти носиш ці предмети.
+Have a safe travel.	Безпечної дороги.
+...Um? The items that you brought to me seem	...Гм? Предмети, які ти приніс, здаються
+to be good materials for my creation...	добрими матеріалами для мого виробу...
+Give them to me, I shall try first!	Давай їх сюди, я спробую першим!
+Oh...I was right! How did you	О... я мав рацію! Звідки ти
+know these are materials I need?	знав, що мені потрібні саме ці матеріали?
+Great, give me a moment!	Чудово, дай мені хвилинку!
+...wait, I must test your luck first.	...стривай, спершу треба перевірити твою удачу.
+Since I am not sure about the result,	Оскільки я не певен результату,
+we should place trust in luck for the result of my creation.	треба покластися на удачу.
+You must have good luck...	Тобі має щастити...
+We are going to play 'Rock, Paper, Scissors'.	Зіграймо в «Камінь, ножиці, папір».
+You must win at least 2 out of 3 times.	Тобі треба виграти хоча б 2 рази з 3.
+If you fail, you must throw away a large amount	Якщо програєш, доведеться викинути багато
+of one of the 3 kinds of ore that you have brought.	одного з 3 видів руди, які ти приніс.
+It is for driving away your bad luck.	Це щоб прогнати невезіння.
+I will give you a piece of paper.	Я дам тобі аркуш паперу.
+You will write down one among 'Rock, Paper, or Scissors'.	Ти напишеш одне з: «Камінь», «Папір» чи «Ножиці».
+I will do the same at the same time.	Я зроблю те саме одночасно.
+We will compare each other's paper after.	Потім порівняємо наші аркуші.
+Let's play the second one!	Друга гра!
+This will be the last one!	Це остання!
+Let's compare after this.	Порівняймо після неї.
+Okay...I played in the order of...	Отже... я грав у такому порядку...
+You did in the order of...	А ти — в такому...
+Well well well...you lost the game.	Так-так-так... ти програв.
+Ah~ you were close though...	А~ хоча було близько...
+We must drive away bad luck.	Треба прогнати невезіння.
+Okay, I will wait here,	Гаразд, я чекатиму тут,
+go bring me the materials again...	іди знову принеси матеріали...
+Ah~ you must be really good at game!	А~ ти, мабуть, дуже добре граєш!
+Yes, your luck is at its highest!	Так, твоя удача на найвищому рівні!
+I am going to keep my promise.	Я дотримаю обіцянки.
+But I need some time to prepare.	Але мені треба трохи часу на підготовку.
+Give me the materials now and I will talk to you later.	Віддай мені матеріали зараз, а поговоримо пізніше.
+Arph...it has not gotten into my memory yet.	А-р-ф... ще не пригадалося.
+Awww....this is a problem.	У-у-у.... це проблема.
+I used to often discuss the materials	Я часто обговорював матеріали
+with my family...now I cannot remember what they are...	з родиною... а тепер не можу пригадати, які вони...
+Hahaha...you came back at the right time.	Ха-ха-ха... ти якраз вчасно.
+The result? Do you want to know about the result?...	Результат? Хочеш знати результат?...
+Haha...okay...let's see...	Ха-ха... гаразд... подивімося...
+...YES! It's a success!	...ТАК! Успіх!
+I created the weapon that got me killed last time!	Я створив зброю, через яку загинув минулого разу!
+Look at this...haha! I died while making this!	Глянь на це... ха-ха! Я помер, роблячи її!
+... The name of the weapon is...	... Ця зброя зветься...
+Great Axe! Weee~ I made it!	Great Axe! Ура~ У мене вийшло!
+Longinus's Spear! Weee~ I made it!	Longinus's Spear! Ура~ У мене вийшло!
+Guillotine! Weee~ I made it!	Guillotine! Ура~ У мене вийшло!
+Brionac! Weee~ I made it!	Brionac! Ура~ У мене вийшло!
+I finally succeeded in the research...	Нарешті я завершив дослідження...
+I want to show this result to my father...	Хочу показати цей результат батькові...
+He will be really happy for this.	Він дуже зрадіє.
+Ah~ I feel my memories are fading again...	А~ відчуваю, як спогади знову згасають...
+If you see me next time...	Якщо побачиш мене наступного разу...
+please let me remember the memories again...	будь ласка, поверни мені спогади знову...
+[Reyghema]	[Рейгема]
+Um? Do you have any business with me?	Гм? У тебе до мене справа?
+Sorry but I don't. I'm also not	Вибач, а в мене до тебе ні. І я не
+speaking to a weak person like you.	розмовляю з такими слабаками, як ти.
+Have a safe travel~	Безпечної дороги~
+Darn it...I didn't want to die!	Чорт... я не хотів помирати!
+Well...there is no living thing that wants to die but...	Ну... жодна жива істота не хоче помирати, але...
+Especially me, I was too young to die!	Особливо я, я був надто молодий, щоб померти!
+Youth! ...Ah...I just remember the word.	Молодість! ...А... я щойно згадав це слово.
+Speaking of which...I think I usually said something related to that...	До речі... здається, я часто казав щось про це... (відповідь англійською)
+Igonore him.	Ігнорувати його.
+I used to be called Reyghema when I was alive.	За життя мене звали Рейгема.
+What? Do you want to play a game with me or what?	Що? Хочеш зі мною пограти чи що?
+Unfortunately I have something to do...	На жаль, у мене є справи...
+wait...what was I going to do?	стривай... що я збирався робити?
+That's right! I am Bill Thayer the Weaponsmith's	Точно! Я другий син зброяра
+second son! And I must forge a weapon	Білла Тейєра! І я маю викувати зброю,
+in order to not regret my youth!	щоб не шкодувати про свою молодість!
+Even if I am dead, I cannot give it up!	Хоч я й мертвий, я не можу від цього відмовитися!
+Hey you, thank you for letting me have my memory back!	Гей, ти, дякую, що повернув мені пам'ять!
+You need to do me another favor!	Зроби мені ще одну послугу!
+Bring me some items, I need to forge a weapon.	Принеси мені кілька предметів, мені треба викувати зброю.
+Once I make one, I will give it to you in return for your favor.	Щойно зроблю, віддам її тобі на подяку.
+Reyghema, breathe deeply first...phew~.	Рейгемо, спершу глибоко вдихни... фух~.
+Give me a second!	Дай мені секунду!
+You are a reliable person unlike you appear.	На вигляд і не скажеш, а ти надійна людина.
+Okay. You don't need any other explaination, do you?	Гаразд. Пояснення тобі не потрібні, так?
+I will tell you what I need	Скажу, що мені потрібно,
+so please do not forget those materials.	тож не забудь ці матеріали.
+...wait...are they all...or do I need more?!	...стривай... це все... чи треба ще?!
+Ah...I think need something more...it's very important...	А... здається, треба ще щось... дуже важливе...
+But I cannot remember what more I need....!	Але я не можу пригадати, що ще потрібно....!
+Bah...this is so frustrating.	Тьху... як це дратує.
+If you fail, you must leave a large amount	Якщо програєш, доведеться залишити багато
+of one material you have brought.	одного з принесених матеріалів.
+We will then compare each other's paper.	Потім порівняємо наші аркуші.
+Not yet! I have not remembered it yet! Awwww...	Ще ні! Я ще не пригадав! У-у-у...
+This is killing me...	Це мене вбиває...
+Oh, wait...I died already...	О, стривай... я ж уже мертвий...
+God damn it!	Чорт забирай!
+Berserk! Weee~ Weee~ I made it!	Berserk! Ура~ Ура~ У мене вийшло!
+Tjungkuletti! Weee~ I made it!	Tjungkuletti! Ура~ У мене вийшло!
+Rudra's Bow! Weee~ I made it!	Rudra's Bow! Ура~ У мене вийшло!
+Brocca!	Brocca!
+...*sigh*.	...*зітхає*.
+Happiness lasts too short...	Щастя триває надто недовго...
+As I am a dead man, I think I am not allowed	Я мертвий, тож, мабуть, мені не дозволено
+to keep the memory of past....	зберігати спогади про минуле....
+My memory is fading again...	Моя пам'ять знову згасає...
+But thank you for letting me achieve	Але дякую, що допоміг мені здійснити
+my long-cherished desire.	давню мрію.
+If we meet again, please let me	Якщо ми знову зустрінемося, будь ласка, допоможи
+retrieve my memory of past again.	мені знову повернути спогади.
+So I can try forging another weapon.	Тоді я спробую викувати ще одну зброю.
+Farewell, adventurer.	Прощавай, шукачу пригод.
+[Hein]	[Гайн]
+You should care about other people	Треба дбати про інших людей
+more than yourself...	більше, ніж про себе...
+You are quite weak for an adventurer.	Як на шукача пригод, ти досить слабкий.
+Ah...are you going to ask me something?	А... ти хочеш мене про щось спитати?
+However, I am not accepting money	Проте я не беру грошей
+from my client. Because.	із замовників. Бо.
+It brings me bad luck to...	Це погана прикмета, щоб... (закінчи англійською)
+...whaat? What did I just say?	...що-о? Що я щойно сказав?
+Awww....I am confused.	У-у-у.... я заплутався.
+Why did I speak of money?	Чому я заговорив про гроші?
+I am a dead man and dead people	Я мертвий, а мертвим
+do not need money...arf!	гроші не потрібні... арф!
+My head is hurting...I guess that	Голова болить... схоже,
+a dead man can have a headache!	у мертвого теж може боліти голова!
+I feel something different from you.	Я відчуваю в тобі щось інше.
+...? What are you talking about?	...? Про що ти?
+What was I going to say?	Що я збирався сказати?
+Arf....my head is hurting...!	А-р-ф.... голова болить...!
+That's right! It's bad luck!	Точно! Це погана прикмета!
+Creating weapons is betting! And I am...I am?	Кування зброї — це ставка! А я... я?
+Oh right...I forgot that. Yes, I am dead.	А, точно... я й забув. Так, я мертвий.
+Ahahahahaha.	А-ха-ха-ха-ха-ха.
+Well, I must be a lucky dead man	Що ж, мабуть, я щасливий мертвець
+for remembering my past!	бо згадав своє минуле!
+Hahahahaha!	Ха-ха-ха-ха-ха!
+Perhaps God wants me to	Може, Бог хоче, щоб я
+continue my research...?	продовжив дослідження...?
+wait, let me ask you a favor.	стривай, дозволь попросити тебе про послугу.
+Can you bring me some materials	Принесеш мені матеріали,
+that I need for my research?	потрібні для мого дослідження?
+If I succeed in the research,	Якщо дослідження вдасться,
+I will give you the result in return.	я віддам тобі його результат.
+You can take your time to think of my offer.	Можеш не поспішати й обміркувати пропозицію.
+Please talk to me later.	Поговори зі мною пізніше.
+Oh, you have brought the materials I asked.	О, ти приніс матеріали, які я просив.
+Here's the thing. I cannot remember what I need other than those...	Ось у чому річ. Я не можу пригадати, що ще потрібно, крім них...
+Aww....I need some more time to think of them...	У-у-у.... мені треба ще трохи часу, щоб пригадати...
+Please try to search what I need...if you can.	Спробуй з'ясувати, що мені потрібно... якщо зможеш.
+Of course, it will not be an easy job for you	Звісно, тобі буде непросто
+to do so...but I know you have a body to move with your will...	це зробити... але в тебе є тіло, що слухається твоєї волі...
+It is still better than being a ghost like me...	Це все одно краще, ніж бути привидом, як я...
+Please give me all the materials you have brought.	Будь ласка, віддай мені всі принесені матеріали.
+I will keep them for you.	Я збережу їх для тебе.
+I will take you speaking to me again	Якщо ти знову зі мною заговориш, я вважатиму це
+as the approval of my request.	згодою на моє прохання.
+Most likely they are the ones I need.	Найімовірніше, це ті, що мені потрібні.
+And I do need 3 more things...	І мені потрібні ще 3 речі...
+but I have a hard time remembering what they are.	але мені важко пригадати, які саме.
+That means that my memory of the past is not	Отже, пам'ять про минуле ще не
+absolutely back.	повністю повернулася.
+*sigh*...I am so sorry to ask of you this...	*зітхає*... мені так ніяково тебе про це просити...
+but please search for what those 3 things are.	але, будь ласка, з'ясуй, що це за 3 речі.
+In the meantime, I will try to remember them.	А я тим часом спробую їх пригадати.
+...Wait, I must test your luck first.	...Стривай, спершу треба перевірити твою удачу.
+we should trust to luck for the result of my creation.	треба покластися на удачу.
+We will then compare each other's paper at the end.	Наприкінці порівняємо наші аркуші.
+I am sorry but please give me more time to remember the materials...	Вибач, але дай мені ще часу пригадати матеріали...
+I had really good memory when I was alive...	За життя в мене була чудова пам'ять...
+So I could even recite them right after I woke up...	Я міг перелічити їх одразу, щойно прокинувшись...
+Oh, yes. I just finished the work.	О, так. Я щойно закінчив роботу.
+Do you want to know the result? Okay...	Хочеш знати результат? Гаразд...
+Breathe deeply...before we check.	Глибоко вдихни... перш ніж ми подивимося.
+The result is...	Результат...
+a Big Success! This is great!	Великий успіх! Чудово!
+I have not labored in vain!	Я працював не марно!
+Let's see the weapon...it is...	Погляньмо на зброю... це...
+Edge.	Edge.
+Dragon Slayer.	Dragon Slayer.
+Excalibur.	Excalibur.
+Schweizersabel.	Schweizersabel.
+Well...this is it.	Що ж... ось і все.
+I feel my memory is fading again...	Відчуваю, як пам'ять знову згасає...
+Hahaha...being dead is not good.	Ха-ха-ха... бути мертвим погано.
+Thank you for your help. And if you have	Дякую за допомогу. І якщо матимеш
+a chance to visit Nifflheim again,	нагоду знову відвідати Niflheim,
+please come back and retrieve my memory once more...	повертайся й поверни мені пам'ять ще раз...
+Aaahhhh! I don't think I will	А-а-а-ах! Не думаю, що наступного разу
+remember you next time...	тебе згадаю...
+Take care, adventurer...father, I made it...	Бережи себе, шукачу пригод... батьку, у мене вийшло...
+[Waltboughst]	[Вальтбоґст]
+...Hah!	...Ха!
+Ah~ it is so frustrating to be a dead man.	А~ як прикро бути мертвим.
+Because I cannot do anything without a body.	Бо без тіла нічого не можу зробити.
+You know what my father used to say?	Знаєш, що казав мій батько?
+Trying best does not always	Старання не завжди
+result in a success.	приводить до успіху.
+However...errr?	Проте... е-е?
+...What was my father's	...Як там казав
+quote? Why am I stuck in	батько? Чому я застряг
+here after death? Hey, you	тут після смерті? Гей, ти
+Do you know anything about	Ти щось знаєш про
+Waltboughst when he was	Вальтбоґста, коли він був
+alive?	живий?
+...what did he say afterwards?	...що він казав далі?
+Speaking of which, why am I	До речі, чому мені так
+so anxious to do something?	кортить щось зробити?
+I am a dead man, and a dead man is not supposed to do anything!	Я мертвий, а мертвим нічого не треба робити!
+Hey, do you know anything about me when I was alive?	Гей, ти щось знаєш про мене за життя?
+However...	Проте... (закінчи англійською)
+...What? What did you just say?	...Що? Що ти щойно сказав?
+Hmmm.	Гм-м.
+Yes! That was it!	Так! Саме так!
+Since I am dead, I cannot even try!	Я мертвий, тож навіть спробувати не можу!
+Eh...?! Ah!	Е...?! А!
+I see, I see now.	Зрозуміло, тепер зрозуміло.
+I must have been killed by some kind of accident!	Мабуть, я загинув через якийсь нещасний випадок!
+Okay, I am not going to end this way.	Гаразд, я так цього не залишу.
+Hey, you were meant to meet me!	Гей, нам судилося зустрітися!
+You got to do me a favor, now!	Ти мусиш зробити мені послугу, і негайно!
+I will give you the result of my research	Я віддам тобі результат свого дослідження
+in return! All I want is to compete my research,	натомість! Я хочу лише завершити дослідження,
+not the result.	а не результат.
+Well, give me some time to remember	Що ж, дай мені трохи часу пригадати,
+what I need for my research.	що потрібно для мого дослідження.
+I will talk to you later.	Поговоримо пізніше.
+You were quick this time...I am still having	Цього разу ти швидко... мені досі
+a hard time remembering what I need other than those.	важко пригадати, що ще потрібно, крім цього.
+This is not good, this is not good at all.	Це недобре, зовсім недобре.
+Anyways, I will keep those materials for you.	Хай там як, я збережу ці матеріали для тебе.
+And give me some more times to	І дай мені ще трохи часу
+remember what I need...arph!	пригадати, що потрібно... а-р-ф!
+Umm, you came back so early.	Гм, ти так рано повернувся.
+I just remembered the materials.	Я щойно пригадав матеріали.
+I do need some other items...but I need some time	Мені потрібні й інші предмети... але треба трохи часу,
+to remember those. Oh well,	щоб їх пригадати. Ну що ж,
+we have enough time, so let me think of them.	часу в нас досить, тож дай подумаю.
+Most likey they will be the ones I need...	Найімовірніше, це будуть ті, що мені потрібні...
+Arph...I haven't remembered them yet.	А-р-ф... я ще їх не пригадав.
+I must think of them as soon as possible...	Мушу пригадати якнайшвидше...
+Hehe, I made something with the materials	Хе-хе, я дещо зробив із матеріалів
+in this short time! Wanna see?	за цей короткий час! Хочеш глянути?
+Aren't you wondering about the result?	Тобі ж цікаво, що вийшло?
+Hmmm....let's see...	Гм-м.... подивімося...
+Waltboughst never fails!	Вальтбоґст ніколи не помиляється!
+Besides you had good luck,	До того ж тобі пощастило,
+so it resulted in a perfect success!	тож вийшов ідеальний успіх!
+You got a nice weapon here, it is...	У тебе тут чудова зброя, це...
+Byeollungum!	Byeollungum!
+Exorciser!	Exorciser!
+Combat Knife!	Combat Knife!
+Grand Cross!!	Grand Cross!!
+I am genius! Hahahaha!	Я геній! Ха-ха-ха!
+I made it when my brothers could not!	Мені вдалося те, що не вдалося братам!
+Muhahahahahaha!	Му-ха-ха-ха-ха-ха!
+Eh...err? Arrr...phhh?	Е... е-е? А-р-р... ф?
+Damn...I must try too hard.	Чорт... мабуть, я перестарався.
+Oh well, somehow I proved	Ну що ж, я таки довів,
+that I am a genius even after I died.	що я геній, навіть після смерті.
+If you want me to display my genius again,	Якщо хочеш, щоб я знову показав свою геніальність,
+come retrieve my memory again.	прийди й поверни мені пам'ять знову.
+And thank you!	І дякую!
+Ah...my memory's dying again...	А... пам'ять знову згасає...
+Farewell~ I don't think I will remember you	Прощавай~ Не думаю, що згадаю тебе,
+but I hope you will remember me as Waltboughst	але сподіваюся, ти запам'ятаєш мене як Вальтбоґста,
+the genius in the age!	генія свого часу!
+[Kafra Corp. Rep.]	[Представник Kafra Corp.]
+^529DFFSpecial Event, ^FF0000Bunny Band ^529DFFQuest!!^000000	^529DFFОсоблива подія: завдання ^FF0000Bunny Band ^529DFF!!^000000
+Join	Узяти участь
+To thank our customers for using the Kafra Corp. services, we have prepapred a small event for them...	Щоб подякувати клієнтам за користування послугами Kafra Corp., ми підготували для них невеличку подію...
+The ^FF0000Bunny Band ^529DFFquest!!!^000000. (Sponsered by: The Alberta Merchant Association.)	Завдання ^FF0000Bunny Band ^529DFF!!!^000000. (Спонсор: Асоціація торговців Alberta.)
+This quest allows players to obtain the ultra-rare ^FF0000Bunny Band^000000!	Це завдання дає змогу отримати ультрарідкісний ^FF0000Bunny Band^000000!
+All you have to do is collect a number of items and bring them to a Kafra Corp. representative such as myself.	Треба лише зібрати кілька предметів і принести їх представникові Kafra Corp., такому як я.
+We will then carefully handmake a Bunny Band for you on the spot!	Тоді ми власноруч дбайливо зробимо для вас Bunny Band на місці!
+Here are the items that you will need for the Bunny Band.	Ось предмети, потрібні для Bunny Band.
+^5555FF100 Feather^000000,	^5555FF100 Feather^000000,
+^5555FF1 Four Leaf Clover^000000,	^5555FF1 Four Leaf Clover^000000,
+^5555FF1 Pearl^000000,	^5555FF1 Pearl^000000,
+^5555FF1 Kitty Band^000000.	^5555FF1 Kitty Band^000000.
+When you've collected all of the items, just speak with any Kafra Corp. representative like myself.	Коли зберете всі предмети, просто поговоріть із будь-яким представником Kafra Corp., як я.
+We can be found in every town across Rune Midgard.	Нас можна знайти в кожному місті Rune Midgard.
+Thank you for participating in the event. Please come back when you have gathered all of the items.	Дякуємо за участь у події. Повертайтеся, коли зберете всі предмети.
+Have a nice day.	Гарного дня.
+Wow! Well-done, well-done! You've got every single item! I will make the Bunny Band for you right away...	Ого! Молодці, молодці! У вас усі предмети до одного! Зараз же зроблю вам Bunny Band...
+Tah dah!!! Here is your ^FF0000Bunny Band^000000... Please take it!	Та-дам!!! Ось ваш ^FF0000Bunny Band^000000... Тримайте!
+We appreciate your participation in this special event. Thank you and enjoy your Bunny Band!	Дякуємо за участь в особливій події. Дякуємо, і насолоджуйтеся своїм Bunny Band!
+[Charles Orleans]	[Шарль Орлеан]
+Just one second.	Хвилиночку.
+right now, so you better	зараз, тож краще
+place some of your things	покладіть частину речей
+into Kafra Storage, yes?	на склад Kafra, так?
+Excuse me, monsieur?	Перепрошую, мсьє?
+Yes, you. If you're not	Так, ви. Якщо ви не
+here as hired help for the	найнятий помічник для
+kitchen, then I'd like to	кухні, то прошу
+ask you to leave now.	вас піти.
+Please don't be	Не ображайтеся,
+offended, but I can't	але я не можу
+concentrate on my 	зосередитися на куховарстві, 
+cooking when Novices	коли тут бігають
+like yourself are running	новачки на кшталт вас,
+around here like children.	мов діти.
+Mademoiselle, what	Мадемуазель, що
+are you doing in this	ви робите в цій
+area of the castle?	частині замку?
+Oh, you must be lost~	О, ви, мабуть, заблукали~
+Please, use the stairs	Будь ласка, скористайтеся сходами
+to the right to exit into the	праворуч, щоб вийти до
+main structure. My dear,	головної будівлі. Люба,
+be careful and watch your	будьте обережні й дивіться під ноги,
+step when you climb up	коли підійматиметеся
+the stairs for me, alright?	сходами, гаразд?
+Monsieur, why you look	Мсьє, чого ви так
+at me so? Is it the Morroc	на мене дивитеся? Через сорочку
+silk shirt I am wearing, my	з морокського шовку,
+hair styled by Madam Veronica,	зачіску від мадам Вероніки
+or my brand name muffler	чи фірмовий шарф,
+refined by Monsieur Antonio?	заточений мсьє Антоніо?
+Perhaps you are in awe	А може, вас вразили
+of the latest, fashionable	найновіші модні
+spectacles that was designed	окуляри від митців
+by the artists from the Rekenber Corporation? Please, do tell~	корпорації Rekenber? Ну ж бо, скажіть~
+Wait, wait just a	Стривайте, хвилинку.
+moment. Do you know	Ви хоч щось
+anything about the latest	знаєте про останні
+trends? You don't seem	тренди? Ви не схожі
+to be very fashionable...	на модника...
+Ugh, if I can avoid it,	Фе, якщо можна уникнути,
+I usually prefer not to	я зазвичай волію не
+associate with ruffians.	знатися з грубіянами.
+But I do find that you	Але мушу визнати, що
+adventurers do have	у вас, шукачів пригод, є
+your strong points...	свої сильні сторони...
+Oh! Pardon the squalor	О! Вибачте за безлад
