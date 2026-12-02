@@ -4,7 +4,8 @@ arug_dun01 empty).
  1 a restart brings back the unopened treasure chests: castle 29 (arug_cas01) owned, $treasure_arug_cas01 = 3 ->
    3 Treasure Chests (1943 / 1324) in the treasure room after OnAgitInit2
  2 arug_dun01 has monsters (Banshee Master 1974 / Beholder Master 1975 / Aunoe 1796 / Necromancer 1870 / Fanat 1797)
- 3 schg_dun01 too (Hell Apocalypse 1978 / Zakudam 1979 / Heavy Metaling 1977 / Cobalt Mineral 1976)"""
+ 3 schg_dun01 too (Hell Apocalypse 1978 / Zakudam 1979 / Heavy Metaling 1977 / Cobalt Mineral 1976)
+ 4 / 5 the Illusion dungeons pay_d03_i / gef_d01_i have their monsters (npc/mobs_uaro/dungeons/illusion.txt)"""
 import os, struct, subprocess, sys, time
 SCR = "/tmp/claude-0/-root-uaroClient/f1b47459-6a36-42ec-9fb0-528e8a9c2531/scratchpad"
 sys.path.insert(0, SCR + "/c1/e2e")
@@ -63,6 +64,14 @@ try:
     for _ in range(6):
         m += me.mobs_at("schg_dun01", 0, 0)
     check("3 schg_dun01 has its monsters", any(c in (1976, 1977, 1978, 1979) for c in m), m)
+    m = []
+    for _ in range(6):
+        m += me.mobs_at("pay_d03_i", 0, 0)
+    check("4 Illusion of Moonlight (pay_d03_i) has its monsters", any(c in (3759, 3760, 3761, 3762, 3763, 3765) for c in m), m)
+    m = []
+    for _ in range(6):
+        m += me.mobs_at("gef_d01_i", 0, 0)
+    check("5 Illusion of Vampire (gef_d01_i) has its monsters", any(c in (3750, 3751, 3752, 3753, 3754, 3755) for c in m), m)
     try: me.s.quit_game(wait=2)
     except Exception: pass
 finally:
