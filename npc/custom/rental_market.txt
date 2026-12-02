@@ -1,0 +1,452 @@
+//===== uAthena Script =======================================
+//= Rental Broker - equipment rental between players
+//===== Description: =========================================
+//= Forum tid=253, S. 2026-12-02, Doc/rental_market.md and
+//= Doc/rental_market_dialogs.md (texts + uk/ru translations).
+//= TXT version: the listings live in the map-server
+//= (rental_market.c, save/rental_market.txt) and this script uses
+//= the rental_* commands instead of query_sql. The renter gets a
+//= copy (rentitem2) whose expire time is the end of the paid day
+//= and the rental's tag. An offline renter's rental ends with the
+//= paid day; the deposit comes at the next login.
+//= Values sit on their own lines: a translated line must match
+//= the dictionary as a whole.
+//============================================================
+
+prontera,148,88,4	script	Rental Broker#prt	86,{
+	callsub S_Main;
+	end;
+
+OnExtend:	// @rentextend (atcommand.c runs this event with the player attached)
+	callsub S_MyRentals;
+	end;
+
+S_Main:
+	mes "[Rental Broker]";
+	mes "Welcome to the Rental Exchange!";
+	mes "Here adventurers lend their equipment to each other for a daily fee.";
+	next;
+	switch(select("How it works:Rent equipment:My rentals:Lend my equipment:My listed equipment:Collect my income:Goodbye")) {
+	case 1: callsub S_Info; break;
+	case 2: callsub S_Browse; break;
+	case 3: callsub S_MyRentals; break;
+	case 4: callsub S_Lend; break;
+	case 5: callsub S_MyListed; break;
+	case 6: callsub S_Income; break;
+	}
+	close;
+
+S_Info:
+	mes "[Rental Broker]";
+	mes "The owner lists an item, sets the price per day, the deposit and the longest rental term (1-90 days).";
+	mes "The renter books a number of days and pays the deposit and the first day at once.";
+	next;
+	mes "[Rental Broker]";
+	mes "Every next day is paid automatically from the renter's zeny, even offline.";
+	mes "If the zeny is not enough, the rental ends and the item goes back to its owner.";
+	next;
+	mes "[Rental Broker]";
+	mes "A rented item can't be stored, traded, sold, put into a cart or get cards.";
+	mes "It can't be worn in a castle during the War of Emperium.";
+	mes "If it comes back broken, the repair is paid from the deposit, the rest of the deposit returns to the renter.";
+	mes "The Rental Exchange keeps 2% of every payment.";
+	close;
+
+// ---- the line of an item: "+7 Knife" ----
+S_ItemName:
+	if (getarg(1)) return "+" + getarg(1) + " " + getitemname(getarg(0));
+	return getitemname(getarg(0));
+
+// ---- a unix time as a date ----
+S_Date:
+	return rental_date(getarg(0));
+
+// ---- cards of an item, one per line ----
+S_Cards:
+	if (getarg(0) == 255 || getarg(0) == 254 || getarg(0) == -256) return;
+	for (set .@i,0; .@i < 4; set .@i,.@i+1) {
+		if (getarg(.@i) > 0) mes "^0055FF" + getitemname(getarg(.@i)) + "^000000";
+	}
+	return;
+
+S_Browse:
+	set .@page, 0;
+	while (1) {
+		set .@n, rental_query(0, .@page * 10);
+		copyarray .@id[0], @rental_id[0], .@n;
+		copyarray .@nameid[0], @rental_nameid[0], .@n;
+		copyarray .@refine[0], @rental_refine[0], .@n;
+		copyarray .@price[0], @rental_price[0], .@n;
+		if (.@n == 0 && .@page == 0) {
+			mes "[Rental Broker]";
+			mes "Nobody lends anything right now. Please come back later.";
+			close;
+		}
+		// options: the items, then Next / Previous / Back where they apply
+		deletearray .@act[0], 20;
+		set .@menu$, "";
+		set .@k, 0;
+		for (set .@i,0; .@i < .@n && .@i < 10; set .@i,.@i+1) {
+			set .@menu$, .@menu$ + callsub(S_ItemName, .@nameid[.@i], .@refine[.@i]) + " - " + .@price[.@i] + "z:";
+			set .@act[.@k], .@i; set .@k, .@k + 1;
+		}
+		if (.@n > 10) { set .@menu$, .@menu$ + "Next page:"; set .@act[.@k], 100; set .@k, .@k + 1; }
+		if (.@page) { set .@menu$, .@menu$ + "Previous page:"; set .@act[.@k], 101; set .@k, .@k + 1; }
+		set .@menu$, .@menu$ + "Back"; set .@act[.@k], 102;
+		mes "[Rental Broker]";
+		mes "Choose the equipment:";
+		next;
+		set .@c, .@act[select(.@menu$) - 1];
+		if (.@c == 100) { set .@page, .@page + 1; continue; }
+		if (.@c == 101) { set .@page, .@page - 1; continue; }
+		if (.@c == 102) return;
+		callsub S_RentOne, .@id[.@c];
+		return;
+	}
+
+S_RentOne:
+	set .@lid, getarg(0);
+	set .@n, 0;
+	if (rental_get(.@lid) && @rental_status == 0) set .@n, 1;
+	set .@nameid, @rental_nameid; set .@refine, @rental_refine;
+	set .@c0, @rental_card0; set .@c1, @rental_card1; set .@c2, @rental_card2; set .@c3, @rental_card3;
+	set .@price, @rental_price; set .@deposit, @rental_deposit; set .@maxd, @rental_maxd; set .@ext, @rental_ext;
+	set .@oacc, @rental_owner_aid; set .@owner$, @rental_owner$;
+	mes "[Rental Broker]";
+	if (.@n == 0) {
+		mes "Somebody has just rented this item.";
+		close;
+	}
+	mes "^0055FF" + callsub(S_ItemName, .@nameid, .@refine) + "^000000";
+	callsub S_Cards, .@c0, .@c1, .@c2, .@c3;
+	mes "Price per day:";
+	mes "^0055FF" + .@price + " z^000000";
+	mes "Deposit:";
+	mes "^0055FF" + .@deposit + " z^000000";
+	mes "Longest term, days:";
+	mes "^0055FF" + .@maxd + "^000000";
+	mes "Owner:";
+	mes "^0055FF" + .@owner$ + "^000000";
+	if (.@ext) {
+		mes "Can be extended";
+	} else {
+		mes "Can't be extended";
+	}
+	next;
+	if (select("Rent it:Back") == 2) return;
+	mes "[Rental Broker]";
+	if (.@oacc == getcharid(3)) {
+		mes "You can't rent your own equipment.";
+		close;
+	}
+	set .@have, rental_count(1);
+	if (.@have >= 10) {
+		mes "You already have 10 rentals.";
+		close;
+	}
+	mes "How many days do you book?";
+	mes "^0055FF1 - " + .@maxd + "^000000";
+	next;
+	input .@days;
+	mes "[Rental Broker]";
+	if (.@days < 1 || .@days > .@maxd) {
+		mes "The number of days must be from 1 to the longest term.";
+		close;
+	}
+	set .@total, .@deposit + .@price;
+	mes "Now you pay:";
+	mes "^0055FF" + .@total + " z^000000";
+	next;
+	if (select("Rent it:Back") == 2) return;
+	mes "[Rental Broker]";
+	if (Zeny < .@total) {
+		mes "You don't have enough zeny.";
+		close;
+	}
+	if (checkweight(.@nameid, 1) == 0) {
+		mes "Your inventory is too full or too heavy.";
+		close;
+	}
+	set .@now, gettimetick(2);
+	set .@tag, rental_freetag(.@now + 86400);
+	set .@ok, rental_rent(.@lid, .@days, .@tag);
+	if (.@ok != 1) {
+		mes "Somebody has just rented this item.";
+		close;
+	}
+	set Zeny, Zeny - .@total;
+	if (rentitem2(.@nameid, .@refine, 0, .@c0, .@c1, .@c2, .@c3, .@tag) == 0) {
+		set Zeny, Zeny + .@total;
+		set .@ok, rental_end(.@lid, .@tag);
+		mes "Your inventory is too full or too heavy.";
+		close;
+	}
+	mes "Here it is. Take good care of it!";
+	close;
+
+S_MyRentals:
+	set .@n, rental_query(1, 0);
+	copyarray .@id[0], @rental_id[0], .@n;
+	copyarray .@nameid[0], @rental_nameid[0], .@n;
+	copyarray .@refine[0], @rental_refine[0], .@n;
+	copyarray .@tag[0], @rental_tag[0], .@n;
+	copyarray .@booked[0], @rental_booked[0], .@n;
+	copyarray .@ext[0], @rental_ext[0], .@n;
+	copyarray .@start[0], @rental_start[0], .@n;
+	copyarray .@deposit[0], @rental_deposit[0], .@n;
+	mes "[Rental Broker]";
+	if (.@n == 0) {
+		mes "You don't rent anything.";
+		close;
+	}
+	mes "Choose the equipment:";
+	next;
+	set .@menu$, "";
+	for (set .@i,0; .@i < .@n; set .@i,.@i+1) {
+		set .@menu$, .@menu$ + callsub(S_ItemName, .@nameid[.@i], .@refine[.@i]) + ":";
+	}
+	set .@c, select(.@menu$ + "Back") - 1;
+	if (.@c == .@n) return;
+	mes "[Rental Broker]";
+	mes "^0055FF" + callsub(S_ItemName, .@nameid[.@c], .@refine[.@c]) + "^000000";
+	mes "Paid until:";
+	mes "^0055FF" + callsub(S_Date, .@tag[.@c]) + "^000000";
+	mes "Booked until:";
+	mes "^0055FF" + callsub(S_Date, .@booked[.@c]) + "^000000";
+	next;
+	switch(select("Return it now:Extend the booking:Back")) {
+	case 1:
+		mes "[Rental Broker]";
+		mes "The paid days are not refunded. Return it now?";
+		next;
+		if (select("Yes, return it:No") == 2) return;
+		mes "[Rental Broker]";
+		set .@r, rental_return(.@tag[.@c]);
+		if (.@r == -2) {
+			mes "Please take the item off first.";
+			close;
+		}
+		if (.@r == -1) {
+			mes "You don't rent anything.";
+			close;
+		}
+		set .@ok, rental_end(.@id[.@c], .@tag[.@c]);
+		mes "Thank you. The item is back with its owner.";
+		if (.@ok == 1) {
+			set .@back, .@deposit[.@c];
+			if (.@r == 1) set .@back, .@back - 5000;
+			if (.@r == 1) {
+				mes "The repair was paid from the deposit:";
+				mes "^0055FF5000 z^000000";
+			}
+			if (.@back > 0) {
+				mes "The deposit you get back:";
+				mes "^0055FF" + .@back + " z^000000";
+				if (Zeny + .@back > 1000000000) set Zeny, 1000000000;
+				else set Zeny, Zeny + .@back;
+			}
+		}
+		close;
+	case 2:
+		mes "[Rental Broker]";
+		if (.@ext[.@c] == 0) {
+			mes "The owner doesn't allow extending this rental.";
+			close;
+		}
+		mes "How many days do you add?";
+		next;
+		input .@add;
+		mes "[Rental Broker]";
+		if (.@add < 1 || .@booked[.@c] + .@add * 86400 - .@start[.@c] > 90 * 86400) {
+			mes "A rental can't be longer than 90 days in total.";
+			close;
+		}
+		set .@ok, rental_extend(.@id[.@c], .@add);
+		if (.@ok == 1) mes "The booking is extended.";
+		else mes "A rental can't be longer than 90 days in total.";
+		close;
+	}
+	return;
+
+S_Lend:
+	set .@listed, rental_count(2);
+	mes "[Rental Broker]";
+	if (.@listed >= 50) {
+		mes "You already lend 50 items.";
+		close;
+	}
+	getinventorylist;
+	set .@k, 0;
+	set .@menu$, "";
+	for (set .@i,0; .@i < @inventorylist_count; set .@i,.@i+1) {
+		set .@t, getiteminfo(@inventorylist_id[.@i], 2);
+		if ((.@t != 4 && .@t != 5) || @inventorylist_equip[.@i] || @inventorylist_expire[.@i] || @inventorylist_card1[.@i] == -256 || @inventorylist_amount[.@i] != 1)
+			continue;
+		set .@cand[.@k], .@i;
+		set .@menu$, .@menu$ + callsub(S_ItemName, @inventorylist_id[.@i], @inventorylist_refine[.@i]) + ":";
+		set .@k, .@k + 1;
+	}
+	if (.@k == 0) {
+		mes "You have no equipment to lend. Worn and rented items can't be lent.";
+		close;
+	}
+	mes "Which item do you lend?";
+	next;
+	set .@c, select(.@menu$ + "Back") - 1;
+	if (.@c == .@k) return;
+	set .@j, .@cand[.@c];
+	set .@nameid, @inventorylist_id[.@j];
+	set .@refine, @inventorylist_refine[.@j];
+	set .@idx, @inventorylist_idx[.@j];
+	set .@c0, @inventorylist_card1[.@j];
+	set .@c1, @inventorylist_card2[.@j];
+	set .@c2, @inventorylist_card3[.@j];
+	set .@c3, @inventorylist_card4[.@j];
+	mes "[Rental Broker]";
+	mes "Price per day, in zeny?";
+	next;
+	input .@price;
+	if (.@price < 1) {
+		mes "[Rental Broker]";
+		mes "The price must be at least 1 zeny.";
+		close;
+	}
+	mes "[Rental Broker]";
+	mes "Deposit, in zeny? It can't be less than the repair price:";
+	mes "^0055FF5000 z^000000";
+	next;
+	input .@deposit;
+	if (.@deposit < 5000) set .@deposit, 5000;
+	mes "[Rental Broker]";
+	mes "The longest term, 1-90 days?";
+	next;
+	input .@maxd;
+	if (.@maxd < 1) set .@maxd, 1;
+	if (.@maxd > 90) set .@maxd, 90;
+	mes "[Rental Broker]";
+	mes "May the renter extend the booking?";
+	next;
+	set .@ext, 0;
+	if (select("Yes:No") == 1) set .@ext, 1;
+	mes "[Rental Broker]";
+	mes "Check it once more:";
+	mes "^0055FF" + callsub(S_ItemName, .@nameid, .@refine) + "^000000";
+	callsub S_Cards, .@c0, .@c1, .@c2, .@c3;
+	mes "Price per day:";
+	mes "^0055FF" + .@price + " z^000000";
+	mes "Deposit:";
+	mes "^0055FF" + .@deposit + " z^000000";
+	mes "Longest term, days:";
+	mes "^0055FF" + .@maxd + "^000000";
+	if (.@ext) {
+		mes "Can be extended";
+	} else {
+		mes "Can't be extended";
+	}
+	next;
+	if (select("List it:Cancel") == 2) return;
+	// the item must still be the one chosen (same index, same data)
+	getinventorylist;
+	set .@ok, 0;
+	for (set .@i,0; .@i < @inventorylist_count; set .@i,.@i+1) {
+		if (@inventorylist_idx[.@i] == .@idx) {
+			set .@same, 1;
+			if (@inventorylist_id[.@i] != .@nameid) set .@same, 0;
+			if (@inventorylist_refine[.@i] != .@refine) set .@same, 0;
+			if (@inventorylist_card1[.@i] != .@c0) set .@same, 0;
+			if (@inventorylist_card2[.@i] != .@c1) set .@same, 0;
+			if (@inventorylist_card3[.@i] != .@c2) set .@same, 0;
+			if (@inventorylist_card4[.@i] != .@c3) set .@same, 0;
+			if (.@same) set .@ok, 1;
+		}
+	}
+	if (.@ok) set .@ok, rental_takeidx(.@idx);
+	if (.@ok == 0) {
+		mes "[Rental Broker]";
+		mes "You have no equipment to lend. Worn and rented items can't be lent.";
+		close;
+	}
+	set .@lid, rental_add(.@nameid, .@refine, .@c0, .@c1, .@c2, .@c3, .@price, .@deposit, .@maxd, .@ext);
+	mes "[Rental Broker]";
+	mes "Your item is listed. I keep it until somebody rents it or you take it back.";
+	close;
+
+S_MyListed:
+	set .@n, rental_query(2, 0);
+	copyarray .@id[0], @rental_id[0], .@n;
+	copyarray .@nameid[0], @rental_nameid[0], .@n;
+	copyarray .@refine[0], @rental_refine[0], .@n;
+	copyarray .@st[0], @rental_status[0], .@n;
+	copyarray .@paid[0], @rental_paid[0], .@n;
+	copyarray .@c0[0], @rental_card0[0], .@n;
+	copyarray .@c1[0], @rental_card1[0], .@n;
+	copyarray .@c2[0], @rental_card2[0], .@n;
+	copyarray .@c3[0], @rental_card3[0], .@n;
+	mes "[Rental Broker]";
+	if (.@n == 0) {
+		mes "You don't lend anything.";
+		close;
+	}
+	mes "Choose the equipment:";
+	next;
+	set .@menu$, "";
+	for (set .@i,0; .@i < .@n; set .@i,.@i+1) {
+		set .@menu$, .@menu$ + callsub(S_ItemName, .@nameid[.@i], .@refine[.@i]) + ":";
+	}
+	set .@c, select(.@menu$ + "Back") - 1;
+	if (.@c == .@n) return;
+	mes "[Rental Broker]";
+	mes "^0055FF" + callsub(S_ItemName, .@nameid[.@c], .@refine[.@c]) + "^000000";
+	if (.@st[.@c]) {
+		mes "Rented until:";
+		mes "^0055FF" + callsub(S_Date, .@paid[.@c]) + "^000000";
+		mes "It is rented now. You can take it back when the rental ends.";
+		close;
+	}
+	mes "Free";
+	next;
+	if (select("Take it back:Back") == 2) return;
+	mes "[Rental Broker]";
+	if (checkweight(.@nameid[.@c], 1) == 0) {
+		mes "Your inventory is too full or too heavy.";
+		close;
+	}
+	set .@ok, rental_withdraw(.@id[.@c]);
+	if (.@ok != 1) {
+		mes "It is rented now. You can take it back when the rental ends.";
+		close;
+	}
+	getitem2 .@nameid[.@c], 1, 1, .@refine[.@c], 0, .@c0[.@c], .@c1[.@c], .@c2[.@c], .@c3[.@c];
+	mes "Here is your item.";
+	close;
+
+S_Income:
+	set .@z, rental_payout();
+	mes "[Rental Broker]";
+	if (.@z <= 0) {
+		mes "You have no income yet.";
+		close;
+	}
+	mes "Your income:";
+	mes "^0055FF" + .@z + " z^000000";
+	next;
+	if (select("Take it:Back") == 2) return;
+	mes "[Rental Broker]";
+	if (Zeny + .@z > 1000000000) {
+		mes "You can't carry that much zeny.";
+		close;
+	}
+	set .@ok, rental_payout_take(.@z);
+	if (.@ok == 1) set Zeny, Zeny + .@z;
+	mes "Here is your income.";
+	close;
+}
+
+// The broker next to the Kafras: copies of the one script, the same data
+geffen,122,64,4	duplicate(Rental Broker#prt)	Rental Broker#gef	86
+payon,183,106,4	duplicate(Rental Broker#prt)	Rental Broker#pay	86
+morocc,158,99,4	duplicate(Rental Broker#prt)	Rental Broker#moc	86
+aldebaran,145,121,4	duplicate(Rental Broker#prt)	Rental Broker#alb	86
+einbroch,244,207,4	duplicate(Rental Broker#prt)	Rental Broker#ein	86
+lighthalzen,166,102,4	duplicate(Rental Broker#prt)	Rental Broker#lhz	86
+yuno,154,189,4	duplicate(Rental Broker#prt)	Rental Broker#yun	86

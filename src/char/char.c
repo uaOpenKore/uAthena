@@ -515,6 +515,8 @@ int mmo_char_tostr(char *str, struct mmo_charstatus *p, struct global_reg *reg, 
 				p->inventory[i].identify,p->inventory[i].refine,p->inventory[i].attribute);
 			for(j=0; j<MAX_SLOTS; j++)
 				str_p += sprintf(str_p,",%d",p->inventory[i].card[j]);
+			if (p->inventory[i].expire_time) // [rentmarket] a rental keeps its end (an old build reads it as nothing)
+				str_p += sprintf(str_p,",%u",p->inventory[i].expire_time);
 			str_p += sprintf(str_p," ");
 		}
 	*(str_p++) = '\t';
@@ -526,6 +528,8 @@ int mmo_char_tostr(char *str, struct mmo_charstatus *p, struct global_reg *reg, 
 				p->cart[i].identify,p->cart[i].refine,p->cart[i].attribute);
 			for(j=0; j<MAX_SLOTS; j++)
 				str_p += sprintf(str_p,",%d",p->cart[i].card[j]);
+			if (p->cart[i].expire_time) // [rentmarket] a rental keeps its end (an old build reads it as nothing)
+				str_p += sprintf(str_p,",%u",p->cart[i].expire_time);
 			str_p += sprintf(str_p," ");
 		}
 	*(str_p++) = '\t';
@@ -800,8 +804,13 @@ int mmo_char_fromstr(char *str, struct mmo_charstatus *p, struct global_reg *reg
 			p->inventory[i].refine = tmp_int[5];
 			p->inventory[i].attribute = tmp_int[6];
 
-			for(j = 0; j < MAX_SLOTS && tmp_str[0] && sscanf(tmp_str[0], ",%d%[0-9,-]",&tmp_int[0], tmp_str[0]) > 0; j++)
-				p->inventory[i].card[j] = tmp_int[0];
+			{ // the 4 cards, then [rentmarket] the end of a rental if there is one
+				int c[MAX_SLOTS] = {0}; unsigned int ex = 0;
+				int got = sscanf(tmp_str[0], ",%d,%d,%d,%d,%u", &c[0], &c[1], &c[2], &c[3], &ex);
+				for(j = 0; j < MAX_SLOTS && j < got; j++)
+					p->inventory[i].card[j] = c[j];
+				p->inventory[i].expire_time = got > MAX_SLOTS ? ex : 0;
+			}
 			}
 
 			next += len;
@@ -828,8 +837,13 @@ int mmo_char_fromstr(char *str, struct mmo_charstatus *p, struct global_reg *reg
 			p->cart[i].refine = tmp_int[5];
 			p->cart[i].attribute = tmp_int[6];
 
-			for(j = 0; j < MAX_SLOTS && tmp_str && sscanf(tmp_str[0], ",%d%[0-9,-]",&tmp_int[0], tmp_str[0]) > 0; j++)
-				p->cart[i].card[j] = tmp_int[0];
+			{ // the 4 cards, then [rentmarket] the end of a rental if there is one
+				int c[MAX_SLOTS] = {0}; unsigned int ex = 0;
+				int got = sscanf(tmp_str[0], ",%d,%d,%d,%d,%u", &c[0], &c[1], &c[2], &c[3], &ex);
+				for(j = 0; j < MAX_SLOTS && j < got; j++)
+					p->cart[i].card[j] = c[j];
+				p->cart[i].expire_time = got > MAX_SLOTS ? ex : 0;
+			}
 			}
 
 			next += len;

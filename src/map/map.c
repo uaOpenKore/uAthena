@@ -15,6 +15,7 @@
 #include "../common/strlib.h"
 
 #include "map.h"
+#include "rental_market.h"
 #include "chrif.h"
 #include "clif.h"
 #include "intif.h"
@@ -3657,6 +3658,7 @@ void do_final(void)
 	ShowStatus("Terminating...\n");
 
 	discord_final();  // stop the Discord relay worker thread
+	do_final_rental_market(); // [rentmarket] the listings as they are now
 	do_final_autotrade(); // [autotrade] the kept shops as they are now, before the autotraders are removed
 
 	for (i = 0; i < map_num; i++)
@@ -3931,6 +3933,7 @@ int do_init(int argc, char *argv[])
 	attacklog_init("map"); // [attack] log/attack-mapN.log (N = UA_MAP_INSTANCE)
 	do_init_chrif();
 	do_init_autotrade(); // [autotrade] after map_sql_init: it checks its tables
+	do_init_rental_market(); // [rentmarket] save/rental_market.txt
 	do_init_clif();
 	do_init_script();
 	do_init_itemdb();

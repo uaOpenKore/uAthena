@@ -276,6 +276,7 @@ ACMD_FUNC(achievements); // achievements chat UI
 ACMD_FUNC(title); // active title
 ACMD_FUNC(merc); // mercenary status chat UI
 ACMD_FUNC(h3); // help page for our custom chat commands
+ACMD_FUNC(rentextend); // [rentmarket] extend a booking at the Rental Broker
 ACMD_FUNC(whobot); // [whobot] online players sending more ticks than a game client
 ACMD_FUNC(playtime); // [playlimit] minutes played today and the time left
 ACMD_FUNC(buyplaytime); // [playlimit] buy back played minutes for zeny
@@ -621,6 +622,7 @@ static AtCommandInfo atcommand_info[] = {
 	{ AtCommand_Merc,               "@merc",             1, atcommand_merc }, // mercenary status
 	{ AtCommand_Merc,               "@mercenary",        1, atcommand_merc }, // alias
 	{ AtCommand_H3,                 "@h3",               1, atcommand_h3 }, // help: our custom commands
+	{ AtCommand_RentExtend,         "@rentextend",       0, atcommand_rentextend }, // [rentmarket]
 	{ AtCommand_WhoBot,             "@whobot",          60, atcommand_whobot }, // [whobot] tick rate > a client's
 	{ AtCommand_PlayTime,           "@playtime",         0, atcommand_playtime }, // [playlimit] time played today
 	{ AtCommand_BuyPlayTime,        "@buyplaytime",      0, atcommand_buyplaytime }, // [playlimit] buy back played minutes
@@ -9270,6 +9272,24 @@ int atcommand_h3(const int fd, struct map_session_data* sd, const char* command,
 	clif_displaymessage(fd, "@achievements (@ach) - your achievements + progress");
 	clif_displaymessage(fd, "@title <N> / @title off - set or clear an earned title");
 	clif_displaymessage(fd, "@merc (@mercenary) - your hired mercenary's status (HP/SP/loyalty/skills)");
+	return 0;
+}
+
+/*==========================================
+ * @rentextend [rentmarket] (forum tid=253): the renter's "My rentals" menu of the Rental Broker, wherever the
+ * player is, to extend a booking while hunting (npc/custom/rental_market.txt, label OnExtend).
+ *------------------------------------------*/
+int atcommand_rentextend(const int fd, struct map_session_data* sd, const char* command, const char* message)
+{
+	nullpo_retr(-1, sd);
+	if (sd->npc_id || sd->trade_partner || sd->vender_id || sd->state.storage_flag) {
+		clif_displaymessage(fd, "Close the window you have open first.");
+		return -1;
+	}
+	if (npc_event(sd, "Rental Broker#prt::OnExtend", 0) != 0) {
+		clif_displaymessage(fd, "The Rental Exchange is closed.");
+		return -1;
+	}
 	return 0;
 }
 

@@ -2173,7 +2173,7 @@ int clif_buylist(struct map_session_data *sd, struct npc_data *nd)
  *------------------------------------------*/
 int clif_selllist(struct map_session_data *sd)
 {
-	int fd,i,c=0,val;
+	int fd,i,c=0,val,rentals=0;
 
 	nullpo_retr(0, sd);
 
@@ -2184,8 +2184,10 @@ int clif_selllist(struct map_session_data *sd)
 		if(sd->status.inventory[i].nameid > 0 && sd->inventory_data[i]) {
 			if (!itemdb_cansell(&sd->status.inventory[i], pc_isGM(sd)))
 				continue;
-			if (sd->status.inventory[i].expire_time) // [Backport] rentals can't be sold to NPC
+			if (sd->status.inventory[i].expire_time) { // [Backport] rentals can't be sold to NPC
+				rentals++;
 				continue;
+			}
 
 			val=sd->inventory_data[i]->value_sell;
 			if (val < 0)
@@ -2200,6 +2202,8 @@ int clif_selllist(struct map_session_data *sd)
 	}
 	WFIFOW(fd,2)=c*10+4;
 	WFIFOSET(fd,WFIFOW(fd,2));
+	if (rentals) // [rentmarket] say why they are not in the list
+		clif_displaymessage(fd, "Rented items can't be sold.");
 
 	return 0;
 }
@@ -8538,6 +8542,7 @@ void clif_parse_LoadEndAck(int fd,struct map_session_data *sd)
 			pc_setinvincibletimer(sd,battle_config.pc_invincible_time);
 	}
 	map_addblock(&sd->bl);	// ubNo^
+	pc_unequip_rentals_woe(sd);	// [rentmarket] entering a castle during WoE
 	clif_spawn(&sd->bl);	// spawn
 
 
