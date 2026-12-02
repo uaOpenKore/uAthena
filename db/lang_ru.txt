@@ -1,2 +1,2212 @@
 // [lang] NPC dialog dictionary (ru): <English text><TAB><translation>, one per line, cp1251; \t \n \\ escaped.
 // The English must match the script's mes / select / menu text exactly (colour codes too). @reloadscript reloads.
+[Blessing Master]	[Мастер благословений]
+I will grant you power!	Я дарую тебе силу!
+Just trust me.	Просто доверься мне.
+Receive the blessing (249 zeny)	Получить благословение (249 zeny)
+The spirit of your class (299 zeny)	Дух твоей профессии (299 zeny)
+The blessing costs 249 zeny.	Благословение стоит 249 zeny.
+Done! Good luck on your journey!	Готово! Удачи в пути!
+There is no spirit for your class.	Для твоей профессии духа нет.
+The spirit costs 299 zeny.	Дух стоит 299 zeny.
+Done! The spirit is with you.	Готово! Дух с тобой.
+[Merchant]	[Торговец]
+Go away, I don't know you!	Уходи, я тебя не знаю!
+Yes, yes... The young man who helped old Panas!	Да, да... Тот юноша, что помог старому Панасу!
+Here are my goods for ^CD0000Bronze Coins^000000:	Вот мои товары за ^CD0000Bronze Coins^000000:
+Blessing Scroll 10 lvl (1 coins)	Blessing Scroll 10 ур. (1 монета)
+Agility Scroll 10 lvl (1 coins)	Agility Scroll 10 ур. (1 монета)
+Elemental Converter Fire (2 coins)	Elemental Converter Fire (2 монеты)
+Elemental Converter Water (2 coins)	Elemental Converter Water (2 монеты)
+Elemental Converter Earth (2 coins)	Elemental Converter Earth (2 монеты)
+Elemental Converter Wind (2 coin)	Elemental Converter Wind (2 монеты)
+Giant Fly Wing (2 coins)	Giant Fly Wing (2 монеты)
+Halohalo (5 coins)	Halohalo (5 монет)
+Box of Sunlight (1 coins)	Box of Sunlight (1 монета)
+Bloody Brunch (25 coins)	Bloody Brunch (25 монет)
+You don't have enough coins! Come back when you have them.	У тебя не хватает монет! Возвращайся, когда будут.
+[Item Spawner]	[Создатель предметов]
+Greetings. I can destroy any item from your inventory.	Приветствую. Я могу уничтожить любой предмет из твоего инвентаря.
+I ^FF0000cannot see^000000 items that you are currently wearing.	Я ^FF0000не вижу^000000 вещей, которые сейчас на тебе надеты.
+[Mail Service]	[Почта]
+The postal service welcomes you.	Почтовая служба приветствует тебя.
+Check Mail	Проверить почту
+Send a Letter	Отправить письмо
+[Recipient]	[Получатель]
+Recipient name?	Имя получателя?
+Would you like to attach an item?	Хочешь прикрепить предмет?
+No, that's it	Нет, это всё
+[Card Exchanger]	[Обменщик карт]
+Hello. I am a card collector.	Здравствуй. Я коллекционирую карты.
+I will give you one ^0000FFOld Card Album^000000.	Я дам тебе один ^0000FFOld Card Album^000000.
+I have 20 cards to trade.	У меня есть 20 карт на обмен.
+You don't have enough cards.	У тебя недостаточно карт.
+Excellent! I will take 20 of your cards now.	Отлично! Сейчас я заберу 20 твоих карт.
+Here is your album. Use it wisely!	Вот твой альбом. Используй его с умом!
+Fine. Many people want my albums anyway.	Ладно. Мои альбомы и так многим нужны.
+[Shady Dealer]	[Тёмный делец]
+Psst... Hey, you! Come closer, don't draw any attention.	Псст... Эй, ты! Подойди поближе, не привлекай внимания.
+Look, here's the deal... Some rich guy in Prontera was talking too much, and this chest accidentally... uh... changed owners.	Слушай, дело такое... Один богач в Пронтере слишком много болтал, и этот сундук случайно... э-э... сменил владельца.
+Anyway, it's too hot for me to keep. Take this ^FF0000Jewel Box^000000 for just ^0000FF1 Silver Coin^000000.	В общем, держать его у себя мне слишком горячо. Бери эту ^FF0000Jewel Box^000000 всего за ^0000FF1 Silver Coin^000000.
+Deal, give me the box	Договорились, давай сундук
+No, I don't buy stolen goods	Нет, я не покупаю краденое
+Fine, beat it! But if you say a word to the guards — I'll find you.	Ладно, проваливай! Но если скажешь хоть слово стражникам — я тебя найду.
+Are you kidding me? You don't even have one coin!	Ты что, шутишь? У тебя нет даже одной монеты!
+Get lost before I call my guild mates.	Исчезни, пока я не позвал своих друзей из гильдии.
+Here! Remember — we never met. Now disappear.	Держи! Запомни — мы никогда не встречались. А теперь исчезни.
+[Sorceress]	[Волшебница]
+Choose the language the world will speak to you in.	Выбери язык, на котором с тобой будут говорить в этом мире.
+English	English
+The language is English now.	Теперь язык — английский.
+Goodbye!	До свидания!
+[Transmutation Master]	[Мастер трансмутации]
+Greetings, traveler. I possess ancient knowledge that allows me to change the form and essence of things.	Приветствую, путник. Я владею древним знанием, которое позволяет менять форму и сущность вещей.
+I can offer you several ritual options.	Могу предложить тебе несколько ритуалов.
+I can make your Lord Kaho's Horns look like a Helm of Sun God.	Я могу сделать так, чтобы твои Lord Kaho's Horns выглядели как Helm of Sun God.
+This will cost you 1,000,000 zeny.	Это обойдётся тебе в 1,000,000 zeny.
+Oh, this is a very complex exchange. If you give me a full set of rare accessories, I will create a special hat for you.	О, это очень сложный обмен. Если дашь мне полный набор редких аксессуаров, я создам для тебя особую шляпу.
+I will need:	Мне понадобятся:
+- Angel Wings and Evil Wings,	- Angel Wings и Evil Wings,
+- Elven Ears,	- Elven Ears,
+- Angel Wing Ears and Evil Wing Ears.	- Angel Wing Ears и Evil Wing Ears.
+It will also cost 1,000,000 zeny for the work.	А ещё 1,000,000 zeny за работу.
+It seems you are missing one or more items from the set.	Похоже, тебе не хватает одного или нескольких предметов из набора.
+Check your inventory and come back.	Проверь инвентарь и возвращайся.
+The ritual has been completed successfully! Wear your new item with pride!	Ритуал успешно завершён! Носи свою новую вещь с гордостью!
+I cannot change what you do not have. Bring me Lord Kaho's Horns.	Я не могу изменить то, чего у тебя нет. Принеси мне Lord Kaho's Horns.
+You do not have enough gold to perform such a complex ritual.	У тебя недостаточно золота для такого сложного ритуала.
+As you wish. My doors are always open for those who seek change.	Как пожелаешь. Мои двери всегда открыты для тех, кто ищет перемен.
+[Cool Event Corp. Staff]	[Сотрудник Cool Event Corp.]
+Welcome to Cool Event Corp.	Добро пожаловать в Cool Event Corp.
+Our staff is always working to surpass your expactations for quality service. So how may I assist you today?	Наш персонал всегда стремится превзойти ваши ожидания по качеству обслуживания. Чем я могу помочь вам сегодня?
+Use Storage	Воспользоваться хранилищем
+Rent a Pushcart	Арендовать тележку
+Your Respawn Point has been saved here in the village of Hugel.	Ваша точка возрождения сохранена здесь, в деревне Hugel.
+Thank you for using the Cool Event Corp. service~	Спасибо, что воспользовались услугами Cool Event Corp.~
+I'm sorry, but you need the Novice's Basic Skill Level 6 to use the Storage Service.	Извините, но для хранилища нужен Basic Skill новичка 6-го уровня.
+I'm sorry, but you don't have enough Zeny. Storage fee is 40 Zeny.	Извините, но у вас недостаточно Zeny. Плата за хранилище — 40 Zeny.
+Let me open your personal storage for you right away. Have a good day~	Сейчас открою ваше личное хранилище. Хорошего дня~
+I'm sorry, but the Pushcart rental service is only available to Merchants.	Извините, но аренда тележки доступна только торговцам.
+You can only rent a cart after learning the Pushcart Skill.	Арендовать тележку можно только после изучения навыка Pushcart.
+You already have a Pushcart equipped.	У вас уже есть тележка.
+The Pushcart rental fee is 800 Zeny. Would you like to rent a Pushcart?	Аренда тележки стоит 800 Zeny. Хотите арендовать тележку?
+Help us become the best by providing us with your opinions. Thank you.	Помогите нам стать лучшими — поделитесь своим мнением. Спасибо.
+Our staff is always working to surpass your expactations. How may I assist you today?	Наш персонал всегда стремится превзойти ваши ожидания. Чем я могу помочь вам сегодня?
+Your Respawn Point has been saved here in Rachel.	Ваша точка возрождения сохранена здесь, в Rachel.
+Thank you for using our service~	Спасибо, что воспользовались нашими услугами~
+You need the Novice's Basic Skill Level 6.	Нужен Basic Skill новичка 6-го уровня.
+You don't have enough Zeny (40 needed).	У вас недостаточно Zeny (нужно 40).
+Let me open your personal storage. Have a good day!	Сейчас открою ваше личное хранилище. Хорошего дня!
+Only for Merchants and related classes.	Только для торговцев и родственных профессий.
+You need the Pushcart Skill.	Нужен навык Pushcart.
+You already have a Pushcart.	У вас уже есть тележка.
+Rental fee is 800 Zeny. OK?	Аренда стоит 800 Zeny. Согласны?
+You don't have enough Zeny.	У вас недостаточно Zeny.
+Thank you for stopping by. Please visit us again.	Спасибо, что зашли. Приходите ещё.
+Your Respawn Point has been saved here in Veins.	Ваша точка возрождения сохранена здесь, в Veins.
+[Kudiuu]	[Кудиу]
+Holy...!	Батюшки...!
+Will this place	Неужели здесь
+ever get cleaned up?!	когда-нибудь уберут?!
+*Cough cough* There's	*Кхе-кхе* Тут
+so much dust here, it's	столько пыли, что это
+almost a health hazard!	уже почти вредно для здоровья!
+[Cesuna]	[Цесуна]
+Ack! I'm totally	Ой! Я просто
+swamped with all this	тону в этой
+work! But I don't wannna	работе! Но не хочу
+do any of it. That's it!	ничего делать. Всё!
+I totally need a break	Мне срочно нужен перерыв
+I wonder if Saera	Интересно, согласилась бы Саера
+would ever consider	когда-нибудь
+going out with me?	пойти со мной на свидание?
+That would be nice~	Было бы здорово~
+[Jellarin]	[Джелларин]
+I don't like this.	Мне это не нравится.
+But I don't like that	Но и та идея мне
+idea either. What will	тоже не по душе. Что же
+I do for a new event, eh?	устроить для нового ивента, а?
+I need something	Мне нужно что-то
+major, something that'll	грандиозное, такое, что
+really shake up the world,	по-настоящему встряхнёт мир,
+something epochal, but what?	что-то эпохальное, но что?
+Hey, do you have any ideas	Эй, а у тебя есть идеи?
+[Baoto]	[Баото]
+The employees seem	Кажется, сотрудники
+to be having too much	в последнее время слишком уж
+fun amongst themselves	развлекаются между собой.
+recently. This does not	Это совсем не
+bode well at all...	сулит ничего хорошего...
+It looks like I'm	Похоже, мне
+just going to have to	придётся чаще
+start cracking that whip	и сильнее
+more often and much	держать их в ежовых рукавицах.
+harder. Ha ha ha ha!	гораздо строже. Ха-ха-ха-ха!
+[Saera]	[Саера]
+temporary headquarters	временная штаб-квартира
+of Cool Event Corporation	Cool Event Corporation
+How may I help you today?	Чем я могу вам помочь сегодня?
+Why, I didn't even	О, я даже
+notice you there,	не заметила вас,
+you like to do today?	чем хотите заняться сегодня?
+Our headquarters building	Здание нашей штаб-квартиры
+is currently undergoing	сейчас на
+reconstruction, so we are	реконструкции, поэтому мы
+basing our operations in	работаем здесь
+this place for the meantime	временно
+Currently, Kafra Corporation	Сейчас Kafra Corporation
+and Cool Event Corp are working	и Cool Event Corp работают
+on a collaborative program that	над совместной программой, которая
+will provide direct teleport	обеспечит прямой телепорт
+services to dungeons.	в подземелья.
+Due to technical issues,	Из-за технических проблем
+both companies cannot provide	обе компании не могут
+teleport services to the same	телепортировать в одно и то
+dungeon. Therefore, we will be	же подземелье. Поэтому мы
+selecting our valued customers	выбираем наших уважаемых клиентов,
+to choose the company they want.	чтобы они решили, какую компанию выбрать.
+Only a limited number of	Будет выбрано лишь ограниченное
+voters will be chosen, so	число избирателей, поэтому
+you can check your voting	проверить своё право голоса
+eligibility at the headquarters	можно в штаб-квартирах
+of both participating companies.	обеих компаний-участниц.
+Thank you for your patronage~	Спасибо за доверие~
+It appears that you are	Похоже, у вас
+eligible to vote	есть право голоса,
+so please cast your	так что отдайте свой
+vote at any Voting Staff	голос любому сотруднику
+representative. Thank you~	избирательной службы. Спасибо~
+You are eligible to vote, but	У вас есть право голоса, но
+you have already voted. Thank	вы уже проголосовали. Спасибо
+you for your participation	за участие
+Umm, sure..	Э-э, ладно..
+The vote is currently tied.	Сейчас голоса поровну.
+To who would you like to give votes to?	Кому вы хотите отдать голоса?
+Kafra	Kafra
+Cool Event Corp	Cool Event Corp
+Please input the amount you wish to give to Kafra Corp	Введите количество голосов для Kafra Corp
+Are you sure you would like to	Вы уверены, что хотите
+make these changes?	внести эти изменения?
+Okay, you fixed the vote	Хорошо, вы исправили голоса
+of Kafra Corp.	за Kafra Corp.
+Let me find the papers...	Сейчас найду бумаги...
+Please input new vote for Cool Event Corp	Введите новое количество голосов для Cool Event Corp
+of Cool Event Corp.	за Cool Event Corp.
+Type Kafra for Kafra-enabled warp,	Введите Kafra — телепорт от Kafra,
+Cool for Cool Event Corp-enabled	Cool — телепорт от Cool Event Corp,
+warp ,Election for election mode,	Election — режим выборов,
+or Cancel to cancel.	или Cancel — отменить.
+The election is currently in election mode.	Сейчас включён режим выборов.
+Cool Event Corp is currently the DTS warper.	Сейчас телепорт DTS — от Cool Event Corp.
+Kafra Corp is currently the DTS warper.	Сейчас телепорт DTS — от Kafra Corp.
+Set to election mode.	Включён режим выборов.
+Cool Event Corp. is now the DTS warper.	Теперь телепорт DTS — от Cool Event Corp.
+Kafra Corp. is now the DTS warper.	Теперь телепорт DTS — от Kafra Corp.
+Please input a correct name for the election	Введите правильное название для выборов
+Type Kafra for election records to show Kafra,	Введите Kafra, чтобы в записях выборов была Kafra,
+Cool for Cool for election records to show Cool Event Corp,	Cool, чтобы в записях выборов была Cool Event Corp,
+None for no winner in election records,	None — без победителя в записях выборов,
+There was no previous winner	Предыдущего победителя не было
+Cool Event Corp was the last winner	Последним победителем была Cool Event Corp
+Kafra Corp was the last winner	Последним победителем была Kafra Corp
+Set records to show no previous winner.	В записях теперь нет предыдущего победителя.
+Cool Event Corp. is now the previous winner.	Cool Event Corp. теперь предыдущий победитель.
+Kafra Corp. is now the previous winner.	Kafra Corp. теперь предыдущий победитель.
+Please input a correct name	Введите правильное название
+for previous winner	для предыдущего победителя
+Are you sure you would like to run	Вы уверены, что хотите снова
+the vote check again?	проверить голосование?
+Vote check run again.	Проверка голосования запущена снова.
+[Cool Event Corp. Voting Staff]	[Избирательная служба Cool Event Corp.]
+Hello! Don't forget to make	Здравствуйте! Не забудьте, чтобы
+your voice be heard and make	ваш голос услышали, и обязательно
+sure you vote in the elections	проголосуйте на выборах
+between Cool Event Corp. and	между Cool Event Corp. и
+Kafra Corporation for control of	Kafra Corporation за право управлять
+the Dungeon Teleport Service!	Службой телепортации в подземелья!
+[Kafra Voting Staff]	[Избирательная служба Kafra]
+As you may be aware, we	Как вы, возможно, знаете, мы
+are holding an election to	проводим выборы, чтобы
+provide the Dungeon Teleport	запустить Службу телепортации
+Service. How may I help you?	в подземелья. Чем могу помочь?
+Cool Event Corp. has been	Cool Event Corp. давно
+planning to provide a new	планирует предложить новую
+Dungeon Teleport Service to	Службу телепортации в подземелья
+its customers, a service not	своим клиентам — услугу, которой
+already provided by the Kafra	ещё не предоставляет Kafra
+Corporation. However...	Corporation. Однако...
+Kafra Corporation, which	Kafra Corporation, которая
+already monopolizes the	и так монополизировала
+public teleportation market,	рынок общественной телепортации,
+actually also had plans to	на самом деле тоже планировала
+provide a similar service.	запустить похожую услугу.
+Because of technological	Из-за технических
+limitations, only one company	ограничений только одну компанию
+can be chosen as the provider	можно выбрать поставщиком
+of this Dungeon Teleport Service.	этой Службы телепортации в подземелья.
+Hence, we will let the customers	Поэтому мы дадим клиентам
+decide through these elections.	решить это на выборах.
+Multiple elections will be	Выборы будут проходить несколько раз,
+held so that our customers	чтобы наши клиенты
+can test out the special services	могли сами испытать особые услуги
+of each company for themselves.	каждой из компаний.
+However, keep in mind that you	Однако помните, что голосовать
+must be eligible in order to vote.	могут только те, у кого есть на это право.
+For voter eligibility	Подробности о праве
+details, please visit our	голоса — в нашей
+headquarters in the city of	штаб-квартире в городе
+Lighthalzen located in the	Lighthalzen, что в
+Schwarzwald Republic.	Республике Schwarzwald.
+Thank you for your time.	Спасибо, что уделили нам время.
+Cool Event Corp and the	Cool Event Corp и
+Kafra Corporation have both	Kafra Corporation обе
+been planning to provide a	планировали запустить
+Teleport Service to dungeons.	Службу телепортации в подземелья.
+But due to technological	Но из-за технических
+can serve as provider for this	поставщиком этой
+Dungeon Teleport Service at a	Службы телепортации в подземелья может быть
+time. There, both companies have	только одна. Поэтому обе компании
+agreed to hold special elections	договорились провести особые выборы
+Each company has its own	У каждой компании свои
+policies and guarantees in	правила и гарантии в отношении
+regards to the Dungeon Teleport	Службы телепортации в подземелья,
+Service, and in this election, the	и на этих выборах
+customers will ultimately decide	именно клиенты решат
+and choose what's best for them.	и выберут, что для них лучше.
+For now, the Dungeon	Пока Служба
+Teleport Service will be	телепортации в подземелья
+provided in a series of trial	будет работать пробными
+periods. This way, customers can	периодами. Так клиенты смогут
+see the benefits of both companies	увидеть преимущества обеих компаний
+before making the final decision	прежде чем принять окончательное решение
+If you are qualified,	Если у вас есть право,
+please vote in each election	голосуйте на каждых выборах,
+to decide which company will	чтобы решить, какая компания
+Service for the next trial period.	будет предоставлять Службу в следующий пробный период.
+Thank you for your support~	Спасибо за поддержку~
+I'm sorry, but you are not	Извините, но сейчас у вас
+eligible to vote at this time.	нет права голоса.
+Please visit our headquarters	Загляните в нашу штаб-квартиру
+in Lighthalzen for information	в Lighthalzen за информацией
+related to acquiring voting	о том, как получить право
+rights. Thank you for your time.	голоса. Спасибо, что уделили нам время.
+Oh, I'm so sorry, but you	Ой, извините, но вы
+are currently not qualified to	сейчас не можете
+vote. For voting qualification	голосовать. О праве
+information, please visit the	голоса узнайте в
+Al De Baran Kafra Headquarters.	Главном офисе Kafra в Al De Baran.
+Thank you and have a nice day.	Спасибо и хорошего дня.
+Checking your credentials, you	Я проверила ваши данные: вы
+are able to vote for the	можете голосовать на выборах
+Dungeon Teleport Service	Службы телепортации в подземелья.
+elections. Who would you like	За кого вы хотите
+to vote for?	проголосовать?
+It appears that you qualify	Похоже, у вас есть право
+to vote for the Dungeon	голосовать на выборах Службы
+Teleport Service elections.	телепортации в подземелья.
+Who would you like to vote for	За кого вы хотите проголосовать
+Cool Event Corp.	Cool Event Corp.
+Kafra Corp.	Kafra Corp.
+Thank you for voting for us.	Спасибо, что проголосовали за нас.
+Your vote has been counted,	Ваш голос засчитан,
+and we appreciate your input	и мы ценим ваше мнение
+Thank you and have a good day.	Спасибо и хорошего дня.
+We thank you for your vote.	Благодарим за ваш голос.
+Your opinion matters very much	Ваше мнение очень важно
+and has been counted for Cool	и засчитано в пользу Cool
+Event Corp.	Event Corp.
+Thank you for your opinion.	Спасибо за ваше мнение.
+Your vote for Kafra corp.	Ваш голос за Kafra corp.
+has been counted. Thank	засчитан. Спасибо
+Your vote for us has been	Ваш голос за нас
+counted. We thank you very	засчитан. Большое спасибо
+much for your input, and	за ваше мнение, и
+we hope that we meet your	надеемся, что удовлетворим
+adventuring needs and	ваши потребности в приключениях и
+standards of excellence.	высшие стандарты качества.
+I'm sorry, but the	Извините, но
+Dungeon Teleport Service is	Служба телепортации в подземелья
+unavailable during elections	недоступна во время выборов
+and will be reactivated after the	и снова заработает после
+election results are announced.	объявления результатов.
+I'm sorry, but Cool Event	Извините, но Cool Event
+Corp. does not currently offer	Corp. сейчас не предоставляет
+the Dungeon Teleport Service	Службу телепортации в подземелья
+due to the results of the last	по результатам последних
+election. Please vote for us	выборов. Проголосуйте за нас
+next time, alright? Good day~	в следующий раз, хорошо? Хорошего дня~
+Sorry, but the elections for	Извините, но сейчас идут
+which Dungeon Teleport System	выборы о том, какую Службу
+to use is currently going on	телепортации в подземелья
+right now. We are unable to	использовать. Мы не можем
+vote until results are announced	ею воспользоваться до объявления результатов
+We're sorry, but Kafra Corp	Извините, но Kafra Corp
+doesn't currently offer the	сейчас не предоставляет
+Dungeon Teleport System due	Службу телепортации в подземелья
+to last election's results,	по результатам последних выборов,
+Please vote for Kafra Corp	Проголосуйте за Kafra Corp
+next time~	в следующий раз~
+Please remember that we	Помните, что мы
+cannot accept Free Warp Tickets	не принимаем Free Warp Tickets
+or award Special Reserve Points	и не начисляем Special Reserve Points
+for this service. Now, please	за эту услугу. А теперь
+choose your destination.	выберите пункт назначения.
+Thank you for choosing the	Спасибо, что выбрали
+Please keep in mind that the	Имейте в виду, что
+Free Warp Tickets and Kafra	Free Warp Tickets и Kafra
+Special Reserve Points do not	Special Reserve Points не
+apply in this special service.	действуют для этой особой услуги.
+Umm, apparently you don't have	Э-э, похоже, у вас
+adequate funds for your	недостаточно средств для
+selected warp. Please check	выбранного телепорта. Проверьте,
+that you have the correct amount	что у вас нужная сумма,
+of money, and try again later	и попробуйте позже
+It appears as if you don't	Похоже, у вас
+have enough zeny for the warp	недостаточно zeny на телепорт
+Please check your funds and	Проверьте свои средства и
+try again.	попробуйте ещё раз.
+Cool Event Corp. is always	Cool Event Corp. всегда
+working to make sure that	работает над тем, чтобы
+not only are our customers	наши клиенты были не просто
+satisfied, but that we also	довольны, но и чтобы мы
+exceed your utmost standards.	превосходили ваши самые высокие ожидания.
+We, here at Kafra Corporation,	Мы, Kafra Corporation,
+are alwyas endeavoring to provide	всегда стремимся предоставлять
+you with the best services. We hope	вам лучшие услуги. Надеемся,
+that we meet your adventuring needs	что удовлетворим ваши потребности в приключениях
+and the standards of excellence.	и высшие стандарты качества.
+Welcome to Kafra Corp.  We will stay with you wherever you go.	Добро пожаловать в Kafra Corp. Мы с вами, куда бы вы ни пошли.
+Welcome... Kafra Services.... Will be with you even if you die.....	Добро пожаловать... Служба Kafra... Будет с вами даже после смерти.....
+So, have you come from a faraway land to study our culture, or are you just sightseeing?	Так вы прибыли из дальних краёв изучать нашу культуру или просто путешествуете?
+In either case, why not stay awhile?	В любом случае, почему бы не задержаться немного?
+The air is eternally heavy with the	Воздух здесь всегда наполнен
+scent of pleasant wildflowers.	ароматом чудесных полевых цветов.
+With our many Kafra	Благодаря множеству
+service locations, you're never	пунктов Kafra вы никогда
+far from home.	не далеко от дома.
+Because of the ^FF0000Limited Transport Agreement^000000, the Kafra Corporation cannot provide Teleport Services in the Schwarzwald Republic.	Из-за ^FF0000Ограниченного транспортного соглашения^000000 Kafra Corporation не может предоставлять услуги телепортации в Республике Schwarzwald.
+We ask that you please	Просим вас
+use the Airship Service	воспользоваться вместо этого
+instead. Thank you for your	услугами дирижабля. Спасибо
+understanding and cooperation.	за понимание и сотрудничество.
+I'm sorry but another guild member is using the guild storage	Извините, но гильдейским хранилищем сейчас пользуется другой член гильдии
+right now.  Please wait until that person is finished.	Пожалуйста, подождите, пока он закончит.
+I am sorry but you have to be at least Novice level 6 if you want to use the storage.	Извините, но чтобы пользоваться хранилищем, нужен хотя бы 6-й уровень новичка.
+Dear you don't have enough money. The Storage fee is 40 Zeny.	Дорогой, у вас недостаточно денег. Плата за хранилище — 40 Zeny.
+Close this window to open your storage.	Закройте это окно, чтобы открыть хранилище.
+We hope to see you again soon.	Надеемся скоро увидеть вас снова.
+Please set your destination.	Выберите пункт назначения.
+Dear you don't have enough money. Please check your funds again.	Дорогой, у вас недостаточно денег. Проверьте свои средства ещё раз.
+I'm sorry dear.  The Cart service is only provided for the Merchant and Blacksmith Class.	Извините, дорогой. Услуга тележки доступна только торговцам и кузнецам.
+I'm sorry but you need the skill ^0000FF'Pushcart'^000000 to rent a cart.	Извините, но чтобы арендовать тележку, нужен навык ^0000FF'Pushcart'^000000.
+Excuse me... but you already have a cart....	Простите... но у вас уже есть тележка....
+The Cart Fee is 800 Zeny.  Do you want to Rent a Cart?	Тележка стоит 800 Zeny. Хотите арендовать?
+-Rent a Cart.	-Арендовать тележку.
+-Cancel.	-Отмена.
+Dear, you don't have enough Money. You need 800 Zeny.	Дорогой, у вас недостаточно денег. Нужно 800 Zeny.
+Here is your cart.	Вот ваша тележка.
+WIP...	В разработке...
+-Special Reserve Check	-Проверить спецбонусы
+-Storage Password Service	-Пароль к хранилищу
+-Kafra Locations	-Где найти Kafra
+-Cancel	-Отмена
+Here is your current amount of special reserve points:	Вот сколько у вас бонусных очков:
+Remember to continue using Kafra services such as Storage and Teleport, to earn more special reserve points.	Продолжайте пользоваться услугами Kafra, такими как хранилище и телепорт, чтобы получать больше бонусных очков.
+You can trade them in at the Kafra Main Office in Al De Baran for useful items and cool prizes.	Их можно обменять в Главном офисе Kafra в Al De Baran на полезные вещи и классные призы.
+The flashing signals on your mini-map point to the locations of all of the Kafra Agents in this city.	Мигающие сигналы на миникарте показывают, где в этом городе стоят все агенты Kafra.
+Your respawn point has been saved.	Ваша точка возрождения сохранена.
+Thank you for using Kafra Services.  We hope to see you again soon.	Спасибо, что воспользовались услугами Kafra. Надеемся скоро увидеть вас снова.
+We, Kafra Corporation.... Will be with you.... whenever.... wherever... therefore.... please don't forget us.....	Мы, Kafra Corporation.... Будем с вами.... всегда.... везде... поэтому.... пожалуйста, не забывайте нас.....
+Enter your storage password:	Введите пароль к хранилищу:
+Your storage is protected with a password. What would you do now?	Ваше хранилище защищено паролем. Что будете делать?
+Kafra Services proudly presents you a new service:	Служба Kafra с гордостью представляет новую услугу:
+Additional storage protection with a password.	Дополнительная защита хранилища паролем.
+At first, please enter your ^0000FFold password^000000.	Сначала введите ваш ^0000FFстарый пароль^000000.
+Wrong password. You can't set a new password.	Неверный пароль. Новый пароль установить нельзя.
+Now enter your ^FF0000new password^000000 to protect your storage from thieves.	Теперь введите ^FF0000новый пароль^000000, чтобы защитить хранилище от воров.
+The password hasn't been changed.	Пароль не изменён.
+You've protected your storage with a secret password.	Вы защитили хранилище секретным паролем.
+Thank you for using Kafra Services.	Спасибо, что воспользовались услугами Kafra.
+Please, enter your password before its removal.	Пожалуйста, введите пароль перед его удалением.
+The password hasn't been removed.	Пароль не удалён.
+You've successfully cleared your storage password.	Вы успешно убрали пароль к хранилищу.
+Wrong password. We won't return your 1000z.	Неверный пароль. Ваши 1000z мы не вернём.
+Please, next time enter correct password.	Пожалуйста, в следующий раз вводите правильный пароль.
+Enter a number 1000~10000000:	Введите число 1000~10000000:
+You shouldn't use such short password.	Не стоит использовать такой короткий пароль.
+You can't use such big password.	Такой большой пароль использовать нельзя.
+Opening storage. Please wait.	Открываю хранилище. Подождите.
+Welcome to Kafra Service!	Добро пожаловать в службу Kafra!
+Would you like to go back to the world of the living?	Хотите вернуться в мир живых?
+Teleport to Prontera costs ^FF00002,000 Zeny^000000.	Телепорт в Пронтеру стоит ^FF00002,000 Zeny^000000.
+Teleport to Prontera	Телепорт в Пронтеру
+Open Storage	Открыть хранилище
+I'm sorry, but you don't have enough Zeny.	Извините, но у вас недостаточно Zeny.
+Have a safe journey!	Счастливого пути!
+Let me open your personal storage for you.	Сейчас открою ваше личное хранилище.
+[Alberta Guide]	[Гид Альберты]
+the Port City. Feel free	портового города. Не стесняйтесь
+to ask me if you're having	обращаться ко мне, если
+trouble finding anything in	не можете что-то найти в
+town, or if you just need	городе или просто нуждаетесь
+guidance around the city.	в подсказке, как тут сориентироваться.
+City Guide	Путеводитель по городу
+Remove Marks from Mini-Map	Убрать отметки с миникарты
+Notice	Объявление
+Please select	Пожалуйста, выберите
+a location from	место из
+the following menu.	меню ниже.
+to mark locations	отметить места
+on your Mini-Map?	на вашей миникарте?
+^FF0000Merchant Guild^000000	^FF0000Гильдия торговцев^000000
+Weapon Shop	Оружейный магазин
+Tool Shop	Магазин инструментов
+Inn	Гостиница
+Forge	Кузница
+The Merchant Guild	Гильдия торговцев
+handles Job Changes	занимается сменой профессии
+to the Merchant Class,	на торговца
+and is located in the	и находится в
+southwest corner	юго-западном углу
+of Alberta.	Alberta.
+The Weapon Shop	Оружейный магазин
+can be found in the	можно найти в
+southern end of Alberta.	южной части Alberta.
+The Tool Shop	Магазин инструментов
+is kind of close	находится довольно близко
+to the center of	к центру
+Alberta. It shouldn't	Alberta. Найти его
+be too hard to find.	будет несложно.
+There's an Inn	Гостиница
+at the northern	в северной
+end of Alberta	части Alberta,
+where you can rest.	там можно отдохнуть.
+The Forge in Alberta	Кузница в Alberta
+is in the same building	в том же здании,
+as the Merchant Guild.	что и Гильдия торговцев.
+It's to the southwest.	Она на юго-западе.
+Please ask me to ''Remove	Попросите меня «Убрать
+Marks from Mini-Map'' if you	отметки с миникарты», если
+no longer wish to have the	вам больше не нужны
+location marks displayed	отметки мест
+Advances in sorcery and	Достижения магии и
+technology have allowed	техники позволили
+us to update our information	нам обновить нашу информационную
+system, enabling up to mark	систему: теперь мы можем отмечать
+locations on your Mini-Map	места на вашей миникарте
+for easier navigation.	для более удобной навигации.
+Your Mini-Map is located	Ваша миникарта находится
+in the upper right corner	в верхнем правом углу
+of the screen. If you can't	экрана. Если вы её не
+see it, press the Ctrl + Tab	видите, нажмите Ctrl + Tab
+keys or click the ''Map'' button in your Basic Info Window.	или кнопку «Карта» в окне основной информации.
+On your Mini-Map,	На миникарте
+click on the ''+'' and ''-''	нажимайте «+» и «-»,
+symbols to zoom in and	чтобы приблизить
+our of your Mini-Map. We	или отдалить её. Мы
+hope you enjoy your travels	желаем вам приятного путешествия
+here in the city of Alberta.	по городу Alberta.
+Be safe when you	Будьте осторожны
+travel and don't hesitate	в пути и не стесняйтесь
+to ask me if you have any	спрашивать меня, если у вас есть
+questions about Alberta.	вопросы об Alberta.
+[Al De Baran Guard]	[Стражник Al De Baran]
+I'm just an ordinary guard	Я обычный стражник,
+that you could find in any other city. I don't think I even have a name...	такого можно встретить в любом городе. Кажется, у меня даже имени нет...
+I am in charge of the Service Guides from the Al De Baran Garrison. Let me guide you	Я отвечаю за справочную службу гарнизона Al De Baran. Позвольте провести вас
+through our town!	по нашему городу!
+Get Location Guide.	Получить путеводитель.
+^FF6633+^000000 -> Kafra Main Office 	^FF6633+^000000 -> Главный офис Kafra
+^0000FF+^000000 -> Weapon Shop 	^0000FF+^000000 -> Оружейный магазин
+^00FFFF+^000000 -> Sorcerer Guild (Closed)	^00FFFF+^000000 -> Гильдия чародеев (закрыто)
+^515151+^000000 -> Pub	^515151+^000000 -> Таверна
+^3355FF+^000000 -> Item Shop	^3355FF+^000000 -> Магазин вещей
+^FF5555+^000000 -> Alchemist Guild	^FF5555+^000000 -> Гильдия алхимиков
+We are sworn to protect Al De Baran! May the forces of evil always be crushed by the	Мы поклялись защищать Al De Baran! Пусть силы зла всегда будут сокрушены
+righteous fist of good!	праведным кулаком добра!
+I'm just an	Я просто
+ordinary guard,	обычный стражник,
+the kind you can	такого можно
+find in any other city.	встретить в любом городе.
+When I'm not too busy	Когда я не слишком занят
+protecting the Al De Baran	защитой жителей
+populace, I'm here giving directions to adventurers	Al De Baran, я здесь показываю дорогу искателям приключений
+like yourself.	вроде вас.
+Kafra Main Office 	Главный офис Kafra
+Weapon Shop 	Оружейный магазин
+Sorcerer Guild 	Гильдия чародеев
+Pub 	Таверна
+Item Shop 	Магазин вещей
+Alchemist Guild 	Гильдия алхимиков
+End Conversation 	Закончить разговор
+^515151+^000000 -> Pub 	^515151+^000000 -> Таверна
+^3355FF+^000000 -> Item Shop 	^3355FF+^000000 -> Магазин вещей
+We are sworn to	Мы поклялись
+protect Al De Baran!	защищать Al De Baran!
+May the forces of good	Пусть силы добра
+always prevail over evil~	всегда побеждают зло~
+[Amachang]	[Амачан]
+Welcome to Amatsu,	Добро пожаловать в Amatsu,
+the town of kind towners	город добрых жителей
+and beautiful cherry blossoms.	и прекрасных цветущих сакур.
+I'm Amachang,	Я Амачан,
+the 13th Miss Amatsu.	13-я Мисс Amatsu.
+I will guide you about town	Я расскажу вам о городе
+as Miss Amatsu.	как Мисс Amatsu.
+Please tell me	Скажите, пожалуйста,
+if you want to know something.	если хотите что-то узнать.
+Palace	Дворец
+Bar	Бар
+On the mini-map,	На миникарте
+go to ^FF3355+^000000	идите к ^FF3355+^000000,
+to find the Palace.	там Дворец.
+Have a good time	Приятно провести время
+in Amatsu.	в Amatsu.
+go to ^CE6300+^000000	идите к ^CE6300+^000000,
+to find the Tool Shop.	там Магазин инструментов.
+go to ^55FF33+^000000	идите к ^55FF33+^000000,
+to find the Weapon Shop.	там Оружейный магазин.
+go to ^3355FF+^000000	идите к ^3355FF+^000000,
+to find the Bar.	там Бар.
+[Guide Man]	[Проводник]
+Welcome, tourist from Rune-Midgard.	Добро пожаловать, гость из Rune-Midgard.
+I'm the guide of	Я проводник
+our beautiful town, Amatsu.	по нашему прекрасному городу Amatsu.
+[Noi]	[Ной]
+Welcome to Ayotaya.	Добро пожаловать в Ayotaya.
+Our beautiful village is built	Наша прекрасная деревня построена
+above the water, surrounded	над водой и окружена
+by a dense forest.	густым лесом.
+There are many tourist attractions in this village that you won't be able to find anywhere else. Our fish markets and the the unique architecture of our buildings is enough reason to visit Ayotaya.	В нашей деревне много достопримечательностей, которых вы больше нигде не найдёте. Наши рыбные рынки и необычная архитектура — уже достаточная причина посетить Ayotaya.
+Please feel free	Не стесняйтесь
+to take a look around.	всё здесь осмотреть.
+Building Locations.	Расположение зданий.
+Remove marks from mini-map.	Убрать отметки с миникарты.
+Where would	Куда бы вы
+you like to visit?	хотели пойти?
+Tavern	Таверна
+Shrine	Святилище
+Fishing Spot	Место для рыбалки
+At our Weapon Shop,	В нашем оружейном магазине
+you will find great weapons	вы найдёте отличное оружие,
+favored by brave Ayotayan seafarers.	которое любят отважные мореходы Ayotaya.
+Our Weapon Shop	Наш оружейный магазин
+is located at ^55FF33+^000000.	находится на ^55FF33+^000000.
+We Ayotayans always make sure we have everything we need before we go traveling. It never hurts to be prepared, doesn't it?	Мы в Ayotaya всегда проверяем, что у нас есть всё нужное, прежде чем отправиться в путь. Быть готовым никогда не помешает, правда?
+Our Tool Shop	Наш магазин инструментов
+is located at ^3355FF+^000000.	находится на ^3355FF+^000000.
+One of the basics of adventuring is gathering information, or at least that's what they say. You can meet people from all sorts of places in the Tavern. I'm sure you can learn something useful there.	Говорят, одна из основ приключений — собирать информацию. В таверне можно встретить людей со всех концов света. Наверняка вы там узнаете что-то полезное.
+Of course, you must	Конечно, вы обязательно
+drop by our Tavern.	должны заглянуть в нашу таверну.
+It is located at ^00FF00+^000000.	Она находится на ^00FF00+^000000.
+If you wish to pray to God, or achieve a state of peace in your mind, why don't you visit our Shrine? Even if it's just for sight-seeing, everyone is	Если хотите помолиться Богу или обрести покой в душе, почему бы не посетить наше святилище? Даже просто как туристам там рады
+welcome there.	всем.
+Our Shrine	Наше святилище
+is located at ^00FF00+^000000.	находится на ^00FF00+^000000.
+Since Ayothaya was built above the surface of the water and close to a beach, it's been a favorite spot for fishermen. Why don't you catch some fish for dinner at the Fishing Spot?	Поскольку Ayothaya построена над водой и рядом с пляжем, её давно облюбовали рыбаки. Почему бы не поймать рыбки на ужин в месте для рыбалки?
+Our famous	Наше знаменитое
+is located at ^00FF00+^000000	находится на ^00FF00+^000000
+If you wish to remove location marks on your mini-map, please select the 'Remove marks from mini-map' command from the menu.	Если хотите убрать отметки с миникарты, выберите в меню пункт «Убрать отметки с миникарты».
+I've removed all the	Я убрал все
+location marks from	отметки с
+your mini-map.	вашей миникарты.
+your travels.	вашего путешествия.
+Welcome to Comodo, the	Добро пожаловать в Comodo,
+city of dreams and fantasy,	город грёз и фантазий,
+where the nightlife never ends!	где ночная жизнь никогда не заканчивается!
+I know this area really well,	Я хорошо знаю эти места,
+so let me know if you need	так что говорите, если нужно
+directions anywhere here.	подсказать дорогу.
+Casino	Казино
+Hula Dance Stage ^3355FF(Dancer Job Change)^000000	Сцена хула-танца ^3355FF(смена профессии на Dancer)^000000
+Weapon and Armor Shop	Магазин оружия и доспехов
+Tourist Shop	Сувенирный магазин
+Kafra Co. Western Branch	Западный филиал Kafra Co.
+Chief's House	Дом старосты
+Pub	Таверна
+Campground	Кемпинг
+Please refer to the cross mark,	Ищите на миникарте крестик
+^FF6633+^000000, on your Mini-Map to find the	^FF6633+^000000 — там
+Casino, a haven for rest for	Казино, приют для
+weary travlers and the heart	уставших путников и сердце
+of Comodo's nightlife.	ночной жизни Comodo.
+^0000FF+^000000, on your Mini-Map to find the	^0000FF+^000000 на миникарте — там
+Hula Dance Stage, the place	сцена хула-танца, место,
+where female Archers can	где лучницы могут
+change jobs to Dancers.	стать Dancer.
+^00FFFF+^000000, on your Mini-Map to find the	^00FFFF+^000000 на миникарте — там
+Weapon and Armor shop. Be	магазин оружия и доспехов.
+sure to check that shop for	Обязательно поищите там
+any special items that are	особые вещи, которые есть
+unique to Comodo!	только в Comodo!
+^515151+^000000, on your Mini-Map to find the	^515151+^000000 на миникарте — там
+Tool Shop. If you've never been	магазин инструментов. Если вы там ещё не были,
+there before, then I suggest	советую заглянуть
+you check it out and stock up	и запастись
+on tools you might need later.	инструментами, которые понадобятся позже.
+^3355FF+^000000, on your Mini-Map to find the	^3355FF+^000000 на миникарте — там
+Tourist Shop where you can 	сувенирный магазин, где можно
+buy gifts that can only be found^FFFFFF ^000000 in the Comodo region~	купить подарки, которые есть только^FFFFFF ^000000 в Comodo~
+^FF5555+^000000, on your Mini-Map to find the	^FF5555+^000000 на миникарте — там
+Western branch of the Kafra	западный филиал Kafra
+Corporation. They offer some	Corporation. Там предлагают
+pretty important services that^FFFFFF ^000000 you may want to check out later.	довольно важные услуги, на которые^FFFFFF ^000000 стоит потом обратить внимание.
+Chief's House. You're welcome	дом старосты. Можете
+to visit him, and he's usually	его навестить, он обычно
+happy to have visitors.	рад гостям.
+Pub. There, you can meet other	таверна. Там можно встретить других
+tourists, relax, and socialize	туристов, отдохнуть и пообщаться
+in an enjoyable environment~	в приятной обстановке~
+Campground. Gather with your	кемпинг. Собирайтесь там с
+family and friends, and enjoy	семьёй и друзьями и попробуйте
+the special barbeque of	особое барбекю
+Comodo's camping grounds~	кемпинга Comodo~
+Actually, it always looks	На самом деле в Comodo всегда
+like nighttime in Comodo	будто ночь,
+because it's built in a huge	потому что он построен в огромной
+cave. We don't get any sunlight	пещере. Солнца здесь нет,
+here, but the darkness here is	но темнота здесь скорее
+more exciting than gloomy~	захватывает, чем угнетает~
+[Einbech Guide]	[Гид Einbech]
+Welcome to Einbech,	Добро пожаловать в Einbech,
+the Mining Town. We're	шахтёрский город. Мы
+here to assist tourists,	здесь, чтобы помогать туристам,
+so if you have any questions,	так что если у вас есть вопросы,
+please feel free to ask us.	не стесняйтесь спрашивать.
+City Guide.	Путеводитель по городу.
+Remove Marks from Mini-Map.	Убрать отметки с миникарты.
+Notice.	Объявление.
+Train Station	Вокзал
+Swordman Guild	Гильдия мечников
+Mine	Шахта
+The Train Stations are	Вокзалы
+located in the northwest	находятся на северо-западе
+and northeast parts of	и северо-востоке
+Einbech. There, you can	Einbech. Оттуда
+take a train to Einbroch.	ходит поезд в Einbroch.
+The Tavern is located	Таверна находится
+in the southern part of	в южной части
+Einbech. It's a nice place	Einbech. Хорошее место,
+to relax after a long day.	чтобы отдохнуть после долгого дня.
+You can find the Tool	Магазин инструментов
+Shop in the center of	в центре города,
+purchase any tools you	там можно купить всё,
+might need for your travels.	что понадобится в пути.
+The Swordman Guild	Гильдия мечников
+is located in the eastern	находится на восточной
+outskirts of Einbech. It's	окраине Einbech. Она
+under construction and they	ещё строится, и заявки
+haven't started accepting	там пока не
+applications.	принимают.
+The Mine, which is	Шахта — главная
+Einbech's major industry,	отрасль Einbech —
+is located in the northern	находится в северной
+part of this town. It's where	части города. Оттуда мы
+we get all our ores, although monsters get in the miners' way.	берём всю руду, хотя монстры мешают шахтёрам.
+Okay, the marks from	Хорошо, отметки с
+your Mini-Map have been	вашей миникарты
+removed. If you need any	убраны. Если понадобится
+guidance around Einbech,	помощь в Einbech,
+please let me or one of the	обращайтесь ко мне или к
+other Einbech Guides know.	другим гидам Einbech.
+Through the technology of	Благодаря технологии
+the Schwaltzvalt Republic,	Республики Schwaltzvalt,
+we've upgraded to a digital	мы перешли на цифровую
+information system that allows	информационную систему, которая позволяет
+us to mark locations on your	нам отмечать места на вашей
+Mini-Map for easier navigation.	миникарте для более удобной навигации.
+here in Einbech, adventurer.	здесь, в Einbech, искатель приключений.
+We hope that you	Надеемся, вам
+enjoy your travels	понравится путешествие
+here in Einbech.	здесь, в Einbech.
+[Einbroch Guide]	[Гид Einbroch]
+to Einbroch,	в Einbroch,
+the City of Steel.	Стальной город.
+Please ask me if you	Обращайтесь ко мне, если
+have any questions.	у вас есть любые вопросы.
+^FF0000Airport^000000	^FF0000Аэропорт^000000
+Factory	Фабрика
+Plaza	Площадь
+Hotel	Отель
+Blacksmith Guild	Гильдия кузнецов
+Einbroch Tower	Башня Einbroch
+The ^FF0000Airport^000000 is located	^FF0000Аэропорт^000000 находится
+in the northwestern part	в северо-западной части
+of the city. There you can	города. Там можно
+see our city's pride and joy, the Airship. Remember that you must pay admission to board the Airship.	увидеть гордость нашего города — дирижабль. Помните, что за посадку на дирижабль нужно платить.
+The Train Station is	Вокзал
+located in the northeast	находится на северо-востоке
+part of Einbroch. Trains	Einbroch. Поезда
+running between here	между этим городом
+and Einbech run all day	и Einbech ходят весь
+long, everyday.	день, каждый день.
+The Factory, perhaps the	Фабрика, пожалуй,
+most important facility in	самое важное сооружение
+Einbroch, is located in the	Einbroch, находится в
+southern part of the city.	южной части города.
+The Plaza, our biggest	Площадь, наш крупнейший
+shopping district, can be	торговый район, можно
+found just east from the	найти чуть восточнее
+center of Einbroch.	центра Einbroch.
+The Hotel is east of	Отель к востоку от
+the Plaza and offers top	Площади предлагает первоклассное
+caliber accomodations.	размещение.
+There, you can enjoy your	Там вы сможете с комфортом
+stay in Einbroch in comfort~	провести время в Einbroch~
+The Weapon Shop is	Оружейный магазин
+located north from the	находится к северу от
+Plaza. There you can	Площади. Там можно
+purchase weapons for	приобрести оружие для
+your personal use.	личного пользования.
+The Laboratory is an	Лаборатория — это
+annex of the Factory and	пристройка к Фабрике, она
+is located in the southwest	находится в юго-западной
+sector of Einbroch.	части Einbroch.
+The Blacksmith Guild is	Гильдия кузнецов
+located in the southeast	находится на юго-востоке
+part of Einbroch. You can	Einbroch. Там можно
+upgrade your equipment	улучшить снаряжение,
+by using their services.	воспользовавшись их услугами.
+The Einbroch Tower is	Башня Einbroch
+located in the center of	стоит в центре
+the city. From the top of	города. С её вершины
+the tower, you can view	видно
+all of Einbroch.	весь Einbroch.
+guidance around Einbroch,	помощь в Einbroch,
+other Einbroch Guides know.	другим гидам Einbroch.
+here in Einbroch, adventurer.	здесь, в Einbroch, искатель приключений.
+here in Einbroch.	здесь, в Einbroch.
+Oh, and please be	И, пожалуйста, учитывайте
+aware of the Smog Alerts.	предупреждения о смоге.
+[Geffen Guide]	[Гид Geffen]
+the City of Magic. If you	Город магии. Если
+need any guidance around	вам нужна помощь
+the city, feel free to ask me	в городе, не стесняйтесь спрашивать,
+and I'll do my best to assist you. ^FFFFFFcobo^000000	и я сделаю всё, чтобы помочь. ^FFFFFFcobo^000000
+^FF0000Magic Acedemy^000000	^FF0000Магическая академия^000000
+Forge Shop	Кузница
+Geffen Tower	Башня Geffen
+The Magic Academy in	Магическая академия на
+northwest Geffen handles	северо-западе Geffen занимается
+Job Changes to the Mage class.	сменой профессии на мага.
+The Forge Shop is	Кузница
+located just southeast	находится чуть юго-восточнее
+from the center of Geffen.	центра Geffen.
+can be found northwest	находится на северо-западе
+You can find the	Найти
+Tool Shop by heading	магазин инструментов можно,
+southwest from the	направившись на юго-запад
+center of Geffen.	от центра Geffen.
+The Pub can be	Таверна
+found northeast	находится к северо-востоку
+from the Geffen Tower.	от Башни Geffen.
+The Inn can be	Гостиница
+found by traveling	можно найти,
+northeast from the	направившись на северо-восток от
+Geffen Tower is found	Башня Geffen находится
+The Wizard Guild is at the	Гильдия волшебников — на
+top, and there's even a dungeon	вершине, а под ней есть даже
+underneath it. There's many a	подземелье. Вокруг этой башни
+mystery surrounding that tower...	немало тайн...
+here in the city of Geffen.	здесь, в городе Geffen.
+Alright, adventurer.	Хорошо, искатель приключений.
+I wish you safety on	Желаю вам безопасности
+your journeys through	в странствиях
+the lands you may travel...	по землям, которые пройдёте...
+[Hugel Guide Granny]	[Бабушка-гид Hugel]
+Oh, hello~ you are one energetic adventurer.	О, здравствуй~ какой ты энергичный искатель приключений.
+Welcome to Hugel. I was honored to guide you to this beautiful village.	Добро пожаловать в Hugel. Для меня честь провести тебя по этой чудесной деревне.
+If this is the first time for you to use the guide services, why don't you check the ''Notice'' menu first?	Если ты впервые пользуешься услугами гида, загляни сперва в меню «Объявление».
+Village Guide	Путеводитель по деревне
+I can tell you any building location as long as it is in Hugel.	Я скажу, где любое здание, если оно в Hugel.
+So where do you want to go?	Так куда ты хочешь пойти?
+Church	Церковь
+Airport	Аэропорт
+Party Supplies Shop	Магазин праздничных товаров
+^3131FFHunter Job Change Place^000000	^3131FFМесто смены профессии на Hunter^000000
+^3131FFShrine Expedition's Place^000000	^3131FFЭкспедиция к святилищу^000000
+Monster Race Arena	Арена гонок монстров
+Bingo Game Room	Зал игры в бинго
+Well, to me, this Church is rather like a place for old folks like me, you know...	Ну, для меня эта церковь — скорее место для таких стариков, как я, знаешь...
+Pudding rather than praise.	Мне пудинг милее проповедей.
+You'd better unpack your stuffs first before you start looking around this village.	Лучше сперва разложи вещи, а потом уже осматривай деревню.
+It is the building right next to me.	Это здание прямо рядом со мной.
+Yes, when you travel, you want to drop by a pub and make new friends.	Да, в путешествии хочется заглянуть в таверну и завести новых друзей.
+Go east from here, then you will arrive at the pub.	Иди отсюда на восток — и дойдёшь до таверны.
+A while ago, strangers came to village and built that strange airport kind of thing...	Недавно в деревню пришли чужаки и построили ту странную штуку, что-то вроде аэропорта...
+What do they call it? Airship?	Как они её называют? Дирижабль?
+Well, we have a weapon shop in the center of village.	Ну, в центре деревни есть оружейный магазин.
+But I don't know if there is any weapon that you find useful.	Но не знаю, найдёшь ли ты там что-то полезное.
+Yes, I love Hugel brand Red Potions. I haven't tasted Red Potions from any other brands yet...hohoho. 	Да, я обожаю Red Potion от Hugel. Красные зелья других марок я ещё и не пробовала...хо-хо-хо.
+The tool shop is located in the center of village.	Магазин инструментов в центре деревни.
+The party supplies shop is around the center of village.	Магазин праздничных товаров — где-то в центре деревни.
+Make sure that you will not use any firecracker stuffs near other people, because it is dangerous, you know?	Только не запускай петарды рядом с другими людьми, это же опасно, знаешь?
+Oh, are you an aspiring Hunter?	О, ты мечтаешь стать охотником?
+Then head northeast following the beach, then you will find the Hunter job change place.	Тогда иди на северо-восток вдоль пляжа — и найдёшь место смены профессии на Hunter.
+I heard that the shrine expedition is staying in a house at the west.	Я слышала, что экспедиция к святилищу остановилась в доме на западе.
+They have put some kind of sign in the middle of village, so I guess that they are hiring people for something...	Посреди деревни они поставили какую-то табличку, так что, наверное, кого-то нанимают...
+I wonder what they are doing in here...hmmm.	Интересно, что они тут делают...хм.
+I also like playing Monster Race games. It is pretty fun, you know?	Я тоже люблю играть в гонки монстров. Это довольно весело, знаешь?
+Oh, you haven't tried it yet? No~ you'd better try. Trust me, you will like it.	О, ты ещё не пробовал? Нет~ обязательно попробуй. Поверь, тебе понравится.
+Do you like bingo games? If you do, go visit Euklan's Bingo Game Room.	Любишь бинго? Если да, загляни в зал бинго Euklan.
+If you like to get rid of all the location marks on your Mini-Map,	Если хочешь убрать все отметки с миникарты,
+just ask me again, and choose ''Remove Marks from Mini-Map'' menu.	просто спроси меня ещё раз и выбери в меню «Убрать отметки с миникарты».
+Okay, they are gone now. If you have more locations to ask, just let me know.	Хорошо, их больше нет. Если хочешь узнать о других местах, говори.
+When you are using the ''Village Guide'' menu, 	Когда пользуешься меню «Путеводитель по деревне»,
+make sure that building locations will be marked on your mini-map at the upper right side of your screen.	здания отмечаются на миникарте в правом верхнем углу экрана.
+If you cannot see your mini-map, use the short cut key ''ctrl+tab'' or press the ''Map'' button on your basic information windows, okay?	Если не видишь миникарту, нажми «Ctrl+Tab» или кнопку «Карта» в окне основной информации, хорошо?
+And you can also zoom out your mini-map by using the ''-'' button in case you cannot view the entire map of the village.	А ещё миникарту можно отдалить кнопкой «-», если не видно всей деревни.
+This guide job is pretty exciting. Hohoho~	Эта работа гида такая увлекательная. Хо-хо-хо~
+[Izlude Guide]	[Гид Izlude]
+Welcome to Izlude,	Добро пожаловать в Izlude,
+Prontera's satellite city.	город-спутник Prontera.
+If you need any guidance	Если вам нужна помощь
+around Izlude, feel free	в Izlude, не стесняйтесь
+to ask me at anytime.	обращаться ко мне в любое время.
+^FF0000Swordman Association^000000	^FF0000Ассоциация мечников^000000
+Swordman Hall	Зал мечников
+Arena	Арена
+Izlude Marina	Пристань Izlude
+The Swordman Association	Ассоциация мечников
+is located on an island that is	находится на острове
+in west Izlude. If you're thinking of changing jobs to Swordman,	на западе Izlude. Если думаете стать мечником,
+you should check it out.	вам стоит туда заглянуть.
+The Swordman Hall	Зал мечников
+island connected to Izlude.	остров, соединённый с Izlude.
+Izlude's famous	Знаменитая
+Arena is located at the	арена Izlude находится в
+northern end of Izlude.	северной части Izlude.
+Marina in the northeast	Пристань в северо-восточной
+part of Izlude. There, you can	части Izlude. Оттуда
+ride a ship which will take you	ходит корабль, который отвезёт вас
+to Alberta or Byalan Island.	в Alberta или на остров Byalan.
+You can easily	Вы легко
+find the Weapon Shop	найдёте оружейный магазин
+in northwest Izlude.	на северо-западе Izlude.
+The Tool Shop shouldn't	Магазин инструментов
+be too hard to find in the	несложно найти
+northeast part of Izlude.	на северо-востоке Izlude.
+here in the city of Izlude.	здесь, в городе Izlude.
+Okay then, feel	Хорошо, тогда
+free to come to me	обращайтесь ко мне,
+if you ever feel lost	если когда-нибудь заблудитесь
+around Izlude, alright?	в Izlude, хорошо?
+[Ms. Yoon]	[Госпожа Юн]
+A place that takes the vision of the future, and gives it form in the present. Welcome to	Место, которое берёт видение будущего и воплощает его в настоящем. Добро пожаловать в
+the city of Juno!	город Juno!
+Armory	Оружейная
+Sage Castle (Sage Job Change Place)	Замок мудрецов (смена профессии на Sage)
+Street of Book Stores	Улица книжных магазинов
+Juphero Plaza	Площадь Juphero
+Library of the Republic	Библиотека Республики
+Schweicherbil Magic Academy	Магическая академия Schweicherbil
+Monster Museum	Музей монстров
+Please look	Посмотрите, пожалуйста,
+at the mini map.	на миникарту.
+^FF3355+^000000 -> Armory	^FF3355+^000000 -> Оружейная
+^3355FF+^000000 -> Tool Shop	^3355FF+^000000 -> Магазин инструментов
+^33FF55+^000000 -> Sage Castle	^33FF55+^000000 -> Замок мудрецов
+( Sage Job Change Place )	( Смена профессии на Sage )
+Thank you, have a good day.	Спасибо, хорошего дня.
+^FF3355+^000000 -> Street of Book Stores	^FF3355+^000000 -> Улица книжных магазинов
+^3355FF+^000000 -> Juphero Plaza	^3355FF+^000000 -> Площадь Juphero
+^33FF55+^000000 -> Library of the Republic	^33FF55+^000000 -> Библиотека Республики
+Please look at the mini map.	Посмотрите, пожалуйста, на миникарту.
+^FF3355+^000000 -> Schweicherbil Magic Academy	^FF3355+^000000 -> Магическая академия Schweicherbil
+^3355FF+^000000 -> Monster Museum	^3355FF+^000000 -> Музей монстров
+^FF3355+^000000 -> Forge	^FF3355+^000000 -> Кузница
+The forge is located underneath Armory.	Кузница находится под оружейной.
+^FF3355+^000000 -> Airport	^FF3355+^000000 -> Аэропорт
+A great city of wise men.	Великий город мудрецов.
+A city of Knowledge!	Город знаний!
+Welcome to Juno.	Добро пожаловать в Juno.
+[Lighthalzen Guide]	[Гид Lighthalzen]
+Welcome to Lighthalzen,	Добро пожаловать в Lighthalzen,
+the Corporation City-State.	город-государство корпораций.
+around the city, feel free	в городе, не стесняйтесь
+to ask me and I'll do my	спрашивать, и я сделаю всё
+very best to help you.	возможное, чтобы помочь.
+Please be aware that I'm	Обратите внимание, что я
+in charge of providing info	даю информацию
+regarding the West District	о Западном районе
+of Lighthalzen. Now, please	Lighthalzen. А теперь выберите,
+select the location that you'd	о каком месте вы хотели бы
+like to learn more about.	узнать больше.
+But before that,	Но перед этим
+would you like me	хотите, чтобы я
+^FF0000Rekenber Corporation^000000	^FF0000Корпорация Rekenber^000000
+Train Staition	Вокзал
+Police Station	Полицейский участок
+Bank	Банк
+Merchant Guild	Гильдия торговцев
+Jewelry Shop	Ювелирный магазин
+Departement Store	Универмаг
+Rekenber Corporation,	Корпорация Rekenber,
+the largest company in	крупнейшая компания в
+in located in northwestern	находится на северо-западе
+Lighthalzen. You can't miss	Lighthalzen. Её штаб-квартиру
+the headquarters building.	трудно не заметить.
+the city, where we have	города, откуда идёт
+a direct railroad to Einbroch.	прямая железная дорога в Einbroch.
+Our Police Station is just	Наш полицейский участок —
+north of the city's center.	чуть севернее центра города.
+Please don't hesitate to report	Не стесняйтесь сообщать
+any suspicious persons and	о подозрительных лицах или
+activity, or if you have any	действиях, или если у вас
+problems whatsoever.	возникли любые проблемы.
+The Bank is located	Банк находится
+just opposite to the	напротив
+Lighthalzen Police Station,	полицейского участка Lighthalzen,
+which is a pretty good idea	и, если подумать, это довольно
+when I think about it, actually. ^FFFFFFspacer^000000	разумная идея. ^FFFFFFspacer^000000
+Our Hotel is located in	Наш отель находится
+the middle of the South Plaza.	посреди Южной площади.
+Due to its quality services and	Благодаря качественному обслуживанию
+luxurious accomodations, this	и роскошным номерам этот
+hotel is extremely popular.	отель чрезвычайно популярен.
+The Airport is to the far	Аэропорт — на крайнем
+west of the Central Promenade.	западе Центрального бульвара.
+You can travel anywhere within	На дирижабле можно добраться
+the Schwaltzvalt Republic by	куда угодно в Республике Schwaltzvalt.
+riding on one of the Airships.	сев на один из дирижаблей.
+The Merchant Guild can be	Гильдию торговцев можно
+found in the southwestern	найти в юго-западной
+part of Lighthalzen.	части Lighthalzen.
+The Jewelry Shop is	Ювелирный магазин
+located just west of	находится чуть западнее
+the South Plaza.	Южной площади.
+located at the end of	находится в конце
+the Central Promenade.	Центрального бульвара.
+It's at least worth a look	На него стоит хотя бы взглянуть,
+if you're serious about	если вы всерьёз настроены
+adventuring around here.	путешествовать по этим краям.
+The Department Store is	Универмаг
+located in the middle of	находится посреди
+Lighthalzen and is the biggest	Lighthalzen — это самое большое
+and most convenient place for	и удобное место, чтобы
+shopping for almost everything.	купить почти всё.
+here in Lighthalzen.	здесь, в Lighthalzen.
+Lighthalzen is divided	Lighthalzen разделён
+into the East and West	на Восточный и Западный
+districts by a railroad that	районы железной дорогой, которая
+runs right through the middle.	проходит прямо посередине.
+There are always guards on	Здесь всегда дежурят стражники,
+watch to protect the peace.	чтобы хранить покой.
+Please don't hesitate	Не стесняйтесь
+to report any suspicious	сообщать нам о подозрительных
+activity or persons to us.	действиях или лицах.
+We hope that you enjoy	Надеемся, вам понравится
+our fair city, adventurer.	наш прекрасный город, искатель приключений.
+Welcome to Louyang,	Добро пожаловать в Louyang,
+a city with a long	город с долгой
+and colorful history.	и яркой историей.
+Recently we've developed	Недавно мы проложили
+an ocean lane to accomodate	морской путь, чтобы развивать
+positive exchange with	добрые связи с
+foreign nations.	иностранными государствами.
+Louyang is well-known for various specialties in addition to its rich history. Here you can find many things unique to our land.	Louyang славится не только богатой историей, но и множеством особенностей. Здесь вы найдёте множество вещей, которых больше нигде нет.
+Please take your time	Не торопитесь
+and we invite you to enjoy	и наслаждайтесь
+your trip here in Louyang.	путешествием в Louyang.
+Ask Building Locations.	Узнать, где здания.
+Remove all marks from mini-map.	Убрать все отметки с миникарты.
+Where would you like to go?	Куда бы вы хотели пойти?
+Dragon Castle	Драконий замок
+Doctor's Office	Кабинет врача
+City Hall	Ратуша
+The Dragon Castle is located at ^FF3355+^000000. It is where all the nobles reside, including our lord.	Драконий замок находится на ^FF3355+^000000. Там живут все вельможи, включая нашего правителя.
+Since you're an outsider, I guess it would be appropriate for you to visit our lord first.	Раз вы чужеземец, думаю, уместно сначала посетить нашего правителя.
+We have a very skillful doctor.	У нас очень искусный врач.
+You can find her office at ^CE6300+^000000.	Её кабинет на ^CE6300+^000000.
+It is said that there	Говорят, нет такой
+is no disease she cannot cure. Well, I can't guarantee if that's true or not.	болезни, которую она не вылечит. Ну, не могу гарантировать, правда ли это.
+We have a City Hall where the federal government operates.	У нас есть ратуша, где работает центральное правительство.
+It is located at ^A5BAAD+^000000.	Она находится на ^A5BAAD+^000000.
+If you have any problems,	Если у вас какие-то проблемы,
+you should talk with the	стоит поговорить с
+employees in City Hall.	сотрудниками ратуши.
+The Weapon Shop is located at ^55FF33+^000000.	Оружейный магазин на ^55FF33+^000000.
+You will see	Вы увидите
+marvelous weapons forged	удивительное оружие, выкованное
+by the well-experienced	опытными
+blacksmiths of Louyang.	кузнецами Louyang.
+The Tool Shop is located at ^3355FF+^000000.	Магазин инструментов на ^3355FF+^000000.
+Knowing your enemy	Знать своего врага —
+is half the battle!	это половина победы!
+It's also safer to prepare yourself than to be sorry later. Why don't you go check their supplies?	И лучше подготовиться, чем потом жалеть. Почему бы не взглянуть на их товар?
+When you get tired during your trip, I suggest that you visit the Tavern. It's located at ^00FF00+^000000.	Если устанете в пути, советую заглянуть в таверну. Она на ^00FF00+^000000.
+The Tavern is a good place	Таверна — хорошее место,
+to meet other tourists, as well as to hear of any news that may be helpful to know.	чтобы встретить других туристов и услышать новости, которые могут пригодиться.
+If you wish to remove all marks	Если хотите убрать все отметки
+on your mini-map, please choose 'Remove all marks from mini-map.' from the menu.	с миникарты, выберите в меню «Убрать все отметки с миникарты».
+There, I've erased all the marks on your mini-map. Feel free to ask me about building locations whenever you need to.	Готово, я стёр все отметки с вашей миникарты. Спрашивайте меня о расположении зданий в любое время.
+I guess it's fun	Наверное, иногда интересно
+sometimes to go exploring	исследовать всё
+on your own. Take care.	самому. Берегите себя.
+[Representative]	[Представитель]
+an ancient land with	древняя земля
+a history full of tales	с историей, полной преданий
+of bravery.	об отваге.
+We now provide an ocean lane to accomodate foreign travelers and intercultural exchange from which all can benefit.	Теперь у нас есть морской путь для иностранных путешественников и культурного обмена, полезного для всех.
+Louyang is famous for	Louyang славится
+its elaborate history, as well as specialties that are unique to this nation. Please take your time and enjoy your stay.	богатой историей и особенностями, которых больше нигде нет. Не торопитесь и наслаждайтесь пребыванием.
+Done! All the marks on your mini-map are erased. Feel free to ask me about building locations whenever you need to.	Готово! Все отметки с миникарты стёрты. Спрашивайте меня о расположении зданий в любое время.
+I understand that you want to explore Louyang and see the	Понимаю, вы хотите исследовать Louyang и сами увидеть
+sights for yourself. Alright then, take care!	достопримечательности. Что ж, берегите себя!
+[Morroc Guide]	[Гид Morroc]
+Welcome to Morroc,	Добро пожаловать в Morroc,
+the frontier town of the	приграничный город
+Please ask me for help if	Обращайтесь за помощью, если
+you're having any trouble	вам трудно что-то
+finding anything in town.	найти в городе.
+^FF0000Thief Guild^000000	^FF0000Гильдия воров^000000
+Mercenary Guild	Гильдия наёмников
+The Thief Guild is	Гильдия воров
+in charge of all Job	занимается всеми сменами
+Changes to the Thief	профессии на вора.
+Class. From what I hear,	Насколько я слышал,
+you can find them inside	их можно найти в
+the Pyramids nearby...	пирамидах неподалёку...
+is in the southeast	находится в юго-восточной
+end of Morroc.	части Morroc.
+There are Inns	Есть гостиницы,
+where you can rest	где можно отдохнуть,
+at the southeast and	в юго-восточной и
+northeast ends of Morroc.	северо-восточной частях Morroc.
+Pub in northeast Morroc.	Таверна на северо-востоке Morroc.
+The Mercenary	Гильдия
+Guild is located	наёмников находится
+in East Morroc.	в восточном Morroc.
+The Forge is	Кузница
+located just	находится чуть
+southwest from	юго-западнее
+the center of Morroc.	центра Morroc.
+here in the city of Morroc.	здесь, в городе Morroc.
+try to stay out of	старайтесь не
+too much trouble	влипать в неприятности
+out there, adventurer.	там, искатель приключений.
+[Ricael]	[Рикаэль]
+You must be lost...	Вы, наверное, заблудились...
+Why would anyone come	Кто же придёт
+to this horrid, dreadful	в это ужасное, жуткое
+place on purpose...??	место по своей воле...??
+Ever since I stumbled fell down into this giant tree, I've suffered endlessly here. I've wasted years in sadness, being unable to escape Niflheim.	С тех пор как я провалился в это огромное дерево, я бесконечно страдаю здесь. Я потратил годы в печали, не в силах выбраться из Niflheim.
+But in searching for an	Но, ища
+escape route, I probably know	выход, я, наверное, знаю
+this town better than anyone	этот город лучше кого бы то ни было
+else. I guess knowing the	ещё. Знание
+layout might help you escape	планировки, может, помогло бы вам сбежать,
+if it weren't so futile.	если бы это не было бесполезно.
+Ask building locations.	Узнать, где здания.
+Remove marks on the mini-map.	Убрать отметки с миникарты.
+So, um, which place do you want to know about?	Так, э-э, о каком месте хотите узнать?
+Witch's castle	Замок ведьмы
+Tool shop	Магазин инструментов
+Weapon shop	Оружейный магазин
+There. I made a ^FF3355+^000000 mark	Вот. Я поставил отметку ^FF3355+^000000
+on your mini-map so that you can	на вашей миникарте, чтобы вы могли
+go to the castle where that	дойти до замка, где живёт
+creepy witch lives.	та жуткая ведьма.
+I went there once, but then I	Я был там однажды, но потом
+ran away and decided that I	сбежал и решил, что
+should try to not die as much	нужно стараться умирать как можно
+as possible. That's pretty	реже. Это, по сути,
+much my life goal here in	и есть моя жизненная цель здесь, в
+Niflheim.	Niflheim.
+The Tool shop is located	Магазин инструментов
+at the ^CE6300+^000000 mark I made	там, где отметка ^CE6300+^000000, которую я поставил
+on your mini-map.	на вашей миникарте.
+They sell some unique items that	Там продают особые вещи, которых
+you cannot find outside of this	не найти за пределами этого
+town. Of course, they weren't so	города. Правда, они стали не такими
+special once I realized no	особенными, когда я понял, что ни одно
+Potion can ease the pain I feel.	зелье не уймёт моей боли.
+...I wish I was in prison.	...Лучше бы я был в тюрьме.
+The Weapon shop is located	Оружейный магазин
+at the ^55FF33+^000000 mark I made	там, где отметка ^55FF33+^000000, которую я поставил
+They sell some unique items which	Там продают особые вещи, которых
+town... Of course, fighting	городе... Конечно, драка
+the monsters here will just	с местными монстрами только
+make them angrier. You may as	разозлит их. Можете
+well let them eat you.	просто дать им себя съесть.
+The Pub is located at	Таверна там, где
+the ^3355FF+^000000 mark I've made	отметка ^3355FF+^000000, которую я поставил
+Sometimes I see dead people in the	Иногда я вижу в таверне мертвецов, которые
+Pub enjoying themselves, having a	развлекаются и прекрасно
+good time. I used to be able to	проводят время. Когда-то и я
+have fun once, but now all I feel	умел веселиться, а теперь чувствую лишь
+is the cold tingle of loneliness	холодное касание одиночества
+and despair...every waking moment.	и отчаяния...каждую минуту.
+If you want to remove the location	Если хотите убрать отметки
+marks from your mini-map, please	с миникарты, выберите
+choose 'Remove marks on the	в меню «Убрать отметки с
+mini-map' from the menu.	миникарты».
+I removed the location marks from	Я убрал отметки с
+your mini-map. Go ahead and ask	вашей миникарты. Спрашивайте,
+me if you want to mark the	если захотите снова отметить
+building locations again. It	здания. Это
+helps me ignore the depression	помогает мне не думать о тоске,
+that gnaws at me constantly.	которая постоянно меня грызёт.
+It's not a good idea to search	Не стоит бродить
+Niflheim by yourself...	по Niflheim в одиночку...
+At least try to be careful.	По крайней мере будьте осторожны.
+[Payon Guide]	[Гид Payon]
+mountain city of Payon.	горный город Payon.
+If you're unfamiliar with this	Если вы не знаете этой
+area, I can help you find what	местности, я помогу найти то,
+you're looking for around here.	что вы ищете.
+^FF0000Archer Guild^000000	^FF0000Гильдия лучников^000000
+Central Palace	Центральный дворец
+The Empress	Императрица
+Palace Annex	Пристройка дворца
+Royal Kitchen	Королевская кухня
+The Archer Guild handles	Гильдия лучников занимается
+Job Changes to the Archer	сменой профессии на лучника.
+Class. You'll need to enter	Вам нужно будет зайти в
+the Archer Village which is	Деревню лучников, которая
+to the northeast of Payon.	к северо-востоку от Payon.
+northwest corner of	северо-западном углу
+the city of Payon.	города Payon.
+is located near	находится у
+the northwest	северо-западного
+corner of Payon.	угла Payon.
+found in the northeast	находится в северо-восточной
+part of Payon. It's the	части Payon. Это
+best place to relax after	лучшее место, чтобы отдохнуть после
+a long day of hunting.	долгого дня охоты.
+The Central Palace	Центральный дворец
+is located to the north	находится на севере
+within the city of Payon.	города Payon.
+can be found to the	можно найти на
+northwest in Payon.	северо-западе Payon.
+The Palace Annex	Пристройка дворца
+western part of Payon.	западная часть Payon.
+The Royal Kitchen	Королевская кухня
+is located near the	находится у
+northern end of Payon.	северного края Payon.
+situated near	находится у
+the center of Payon.	центра Payon.
+here in the city of Payon.	здесь, в городе Payon.
+Be safe in	Безопасных вам
+your travels,	странствий,
+Please, select a menu.	Пожалуйста, выберите пункт меню.
+Would you like to leave indicators on the mini-map?	Хотите оставить отметки на миникарте?
+The Archer Guild,	Гильдия лучников,
+found northeast in	что на северо-востоке
+the Archer Village,	Деревни лучников,
+to the Archer Class.	на лучника.
+You can find	Вы найдёте
+a Tool Shop in	магазин инструментов в
+the northeast corner	северо-восточном углу
+of the Archer Village.	Деревни лучников.
+The entrance to	Вход в
+the Payon Dungeon	подземелье Payon
+is located at the west	находится на западной
+end of the village.	окраине деревни.
+If you'd like to erase the marks on the mini-map, select menu, 'Wipe all indicators on the mini-map'.	Если хотите стереть отметки с миникарты, выберите в меню «Убрать все отметки с миникарты».
+[Prontera Guide]	[Гид Prontera]
+Welcome to Prontera,	Добро пожаловать в Prontera,
+the beautiful capital of the	прекрасную столицу
+Rune-Midgarts Kingdom. If	Королевства Rune-Midgarts. Если
+you have questions or need^FFFFFF33333^000000 help finding something in the^FFFFFFco^000000 city, don't hesitate to ask.	у вас есть вопросы или нужна^FFFFFF33333^000000 помощь, чтобы что-то найти в^FFFFFFco^000000 городе, не стесняйтесь спрашивать.
+Swordman Association	Ассоциация мечников
+^0000FFSanctuary^000000	^0000FFСвятилище^000000
+Prontera Chivalry	Рыцарство Prontera
+Trading Post	Торговый пост
+Library	Библиотека
+Job Agency	Агентство профессий
+Prontera Castle	Замок Prontera
+The Swordman Association,	Ассоциация мечников,
+which handles Job Changes	которая занимается сменой профессии
+to the Swordman class, has	на мечника,
+moved to Izlude. This facility	переехала в Izlude. Теперь
+is just an empty building now.	это просто пустое здание.
+The Prontera Sanctuary	Святилище Prontera
+handles Job Changes to	занимается сменой профессии
+the Acolyte class, and can	на служителя, его
+be found in the northeast	можно найти в северо-восточном
+corner of Prontera.	углу Prontera.
+The Prontera Chivralry,	Рыцарство Prontera,
+which is responsible for	которое отвечает за
+the safety of our capital, is	безопасность нашей столицы, —
+in Prontera's northwest corner.	в северо-западном углу Prontera.
+is located northeast	находится к северо-востоку
+of the central fountain.	от центрального фонтана.
+is located northwest	находится к северо-западу
+The Inns in Prontera are	Гостиницы Prontera
+located both to the east	находятся к востоку
+and west of Prontera's	и к западу от
+central fountain area.	центрального фонтана.
+The Trading Post	Торговый пост
+can be found southeast	можно найти к юго-востоку
+from the central fountain.	от центрального фонтана.
+The Pub is located	Таверна находится
+southeast of the fountain,	к юго-востоку от фонтана,
+behind the Trading Post.	за торговым постом.
+If you head north from	Если пойти на север от
+the central fountain, you'll	центрального фонтана, вы
+find an empty area in which	найдёте пустой участок, откуда
+both branches of the Prontera	можно попасть в оба
+Library can be accessed if you	крыла библиотеки Prontera,
+head towards the east or west.	если идти на восток или запад.
+The Job Agency is	Агентство профессий
+just southwest of the	чуть юго-западнее
+The Prontera Castle is	Замок Prontera
+located at the northern	находится в северной
+sector of this city. You can	части города. Через
+go to the fields that are north	задний выход замка можно
+of Prontera by going through	выйти в поля к северу
+the castle's rear exit.	от Prontera.
+The City Hall	Ратуша
+is located in the	находится в
+in our city of Prontera.	нашем городе Prontera.
+here in the city of Prontera.	здесь, в городе Prontera.
+Well, adventurer...	Что ж, искатель приключений...
+I hope your journeys	надеюсь, ваши странствия
+through Rune-Midgard	по Rune-Midgard
+are both fun and safe.	будут и весёлыми, и безопасными.
+[Rachel Guide]	[Гид Rachel]
+Welcome to the capital of	Добро пожаловать в столицу
+Arunafeltz, Rachel where a warm	Arunafeltz — Rachel, куда доходит тёплое
+breath of goddess Freya reaches.	дыхание богини Freya.
+If this is the first time for you	Если вы впервые
+to use the guide services, why	пользуетесь услугами гида,
+don't you check the "Notice" menu first?	загляните сперва в меню «Объявление».
+I can tell you any building location as long as it is in Rachel.	Я скажу, где любое здание, если оно в Rachel.
+Cheshrumnir	Cheshrumnir
+Cheshrumnir is a holy ground where pope, the incarnation of goddess Freya stays.	Cheshrumnir — святая земля, где пребывает папа, воплощение богини Freya.
+Take the road to the norh to find the building.	Идите по дороге на север, чтобы найти здание.
+You can rest your fatigue off the journey in the Inn.	В гостинице можно отдохнуть от дорожной усталости.
+The left building next to me is the Inn of Rachel.	Здание слева от меня — гостиница Rachel.
+Do you want to check out the weapons that are sold in Rachel?	Хотите посмотреть, каким оружием торгуют в Rachel?
+The weapon shop is located nearby the western gate.	Оружейный магазин у западных ворот.
+Rachel tool shop sells the best quality potions.	Магазин инструментов Rachel продаёт самые качественные зелья.
+It's located nearby the western gate.	Он у западных ворот.
+The Airport is located outside the eastern gate.	Аэропорт за восточными воротами.
+just ask me again, and choose "Remove Marks from Mini-Map" menu.	просто спросите меня ещё раз и выберите в меню «Убрать отметки с миникарты».
+When you are using the ''Village Guide'' menu,	Когда пользуетесь меню «Путеводитель по деревне»,
+Hope you have a wonderfull journey	Желаю вам чудесного путешествия
+in Arunafeltz.	по Arunafeltz.
+This is a very strange place...	Это очень странное место...
+It's underdeveloped, and there	Оно плохо обустроено, тут
+are a number of complex, winding paths...	множество запутанных, извилистых тропинок...
+However, since I have been here	Однако я здесь уже
+for months, I am familiar with	несколько месяцев, так что хорошо знаю
+this area's geography and points	здешнюю географию и интересные
+of interest in this village.	места этой деревни.
+You're welcome to ask me about the	Можете спрашивать меня,
+locations of buildings.	где какие здания.
+Locations of buildings.	Расположение зданий.
+Remove marks on the mini map.	Убрать отметки с миникарты.
+So, which one do you want to check?	Так что хотите проверить?
+Shaman's House	Дом шаманки
+Bungee Jump Place	Место для банджи-прыжков
+I have made a ^FF3355+^000000 mark	Я поставил отметку ^FF3355+^000000
+on your mini map.	на вашей миникарте.
+Only the chief knows the language	Только вождь знает язык
+of the outside world. So you'd	внешнего мира. Так что вам
+better visit him before anything else.	лучше сначала навестить его.
+I have made a ^CE6300+^000000 mark	Я поставил отметку ^CE6300+^000000
+The Utan Shaman has some	Шаманка Utan обладает
+sort of mystic power...	какой-то мистической силой...
+People say she can create rough	Говорят, она умеет создавать грубые
+enchanted stones, and divide a	зачарованные камни и разделять
+pure enchanted stone into rough ones.	чистый зачарованный камень на грубые.
+I have made a ^55FF33+^000000 mark	Я поставил отметку ^55FF33+^000000
+The Utans are usually well armed	Utan обычно хорошо вооружены
+in preparation for attacks from	на случай нападения
+their enemies. Apparently, they	врагов. Похоже, на них
+have been attacked from the outside many times in the past.	в прошлом не раз нападали извне.
+I have made a ^3355FF+^000000 mark	Я поставил отметку ^3355FF+^000000
+There are many useful things for	В магазине инструментов много полезного
+traveling in the Tool Shop, so why don't you go look around?	для путешествий, так почему бы не заглянуть туда?
+I have made a ^00FF00+^000000 mark	Я поставил отметку ^00FF00+^000000
+Umbala has a unique locale called	В Umbala есть необычное место —
+the 'Bungee Jump Place'.	«Место для банджи-прыжков».
+If you're interested in testing	Если хотите испытать
+your courage, why don't you go	свою храбрость, почему бы
+and partake in this Utan	самому не поучаствовать в этом
+ritual yourself?	ритуале Utan?
+marks on your mini map, please	отметки с миникарты, пожалуйста,
+choose 'Remove marks on the mini map' menu.	выберите в меню «Убрать отметки с миникарты».
+I removed all the marks from your	Я убрал все отметки с вашей
+mini map. Feel free to ask me	миникарты. Спрашивайте меня
+again if you want me to mark building locations.	снова, если нужно отметить здания.
+It's fun to learn Utan culture on your own. Take care.	Интересно самому познавать культуру Utan. Берегите себя.
+[Soldier]	[Солдат]
+Halt right there!	Стой на месте!
+We have information	Нам известно,
+that you've been secretly	что ты тайно
+communicating with	общаешься с
+Baba Yaga, the Horrible.	ужасной Бабой-Ягой.
+If you have something to say,	Если есть что сказать,
+speak to the Csar.	говори Царю.
+Come with us.	Пойдём с нами.
+We expected	Мы так и знали,
+that you would appear again.	что ты снова появишься.
+What is your business with the Csar?	Какое у тебя дело к Царю?
+Run away.	Убежать.
+Explain the situation.	Объяснить ситуацию.
+I should get out of here...	Надо бежать отсюда...
+-I explain what happend until now.-	-Я объясняю всё, что произошло до сих пор.-
+If you have something to say, speak	Если есть что сказать, говори
+to the Csar.	Царю.
+If you leave to this place,	Если уйдёшь отсюда,
+you will be considered as our enemy.	тебя будут считать нашим врагом.
+We're the Csar's soldiers.	Мы солдаты Царя.
+We're called out for emergencies,	Нас вызвали по чрезвычайной ситуации,
+don't disturb us anymore.	не мешай нам больше.
+- There is writing on a big rock. -	- На большом камне есть надпись. -
+^3131FF- Those who serve the Sun will die, Go to the North. -^000000	^3131FF- Кто служит Солнцу — погибнет. Иди на Север. -^000000
+^3131FF- Those who advance may get hurt but are courageous of heart and those who move back will remain safe.	^3131FF- Кто идёт вперёд, может пострадать, но у него отважное сердце, а кто отступает, останется невредимым.
+If you have courage, step forward. Otherwise, step backward. -^000000	Если есть смелость — шаг вперёд. Иначе — шаг назад. -^000000
+Step forward.	Шаг вперёд.
+Stay.	Остаться.
+- You follow the way before you. -	- Ты идёшь по дороге перед собой. -
+- You won't advance. -	- Ты не пойдёшь вперёд. -
+^3131FF- Those who advance may get hurt but are brave of heart and those who move back will remain safe.	^3131FF- Кто идёт вперёд, может пострадать, но у него храброе сердце, а кто отступает, останется невредимым.
+If you are brave, then take a step forward. Otherwise, step back. -^000000	Если ты храбр — сделай шаг вперёд. Иначе — шаг назад. -^000000
+- You decide to stay. -	- Ты решаешь остаться. -
+^3131FF- Those who advance may get hurt but are valorous of heart and those who move back will remain safe.	^3131FF- Кто идёт вперёд, может пострадать, но у него доблестное сердце, а кто отступает, останется невредимым.
+If you valorous, then take a step forward. Otherwise, step back. -^000000	Если ты доблестен — сделай шаг вперёд. Иначе — шаг назад. -^000000
+Go back.	Вернуться назад.
+- You sense danger and decide to go back -	- Ты чувствуешь опасность и решаешь вернуться назад -
+- You decided to stay. -	- Ты решил остаться. -
+^3131FF- Those who step forward will gain honor but may die, those who step backward will have courage but may still get hurt.	^3131FF- Кто шагнёт вперёд, обретёт честь, но может погибнуть; кто шагнёт назад, будет храбр, но всё равно может пострадать.
+If you are truly brave, step forward. Otherwise, step back -^000000	Если ты по-настоящему храбр — шаг вперёд. Иначе — шаг назад -^000000
+- You bravely step forward. -	- Ты отважно шагаешь вперёд. -
+^3131FF- Those who stay may die but will gain honor, those who go back may get hurt but will gain courage.	^3131FF- Кто останется, может погибнуть, но обретёт честь; кто вернётся, может пострадать, но обретёт смелость.
+Those who have courage will go back, otherwise step forward and stay. -^000000	Кто храбр — возвращается, иначе шагни вперёд и оставайся. -^000000
+There is writing on a big rock.	На большом камне есть надпись.
+Those who are afraid of the death will go back, otherwise step forward and stay. -^000000	Кто боится смерти — возвращается, иначе шагни вперёд и оставайся. -^000000
+- If you want to protect your life, go back -	- Если хочешь сохранить жизнь, возвращайся -
+- You find a ship at anchor. -	- Ты находишь корабль на якоре. -
+Take the ship and go back to the village.	Сесть на корабль и вернуться в деревню.
+Explore more.	Исследовать дальше.
+- You board the ship and pull at the oars. -	- Ты садишься на корабль и берёшься за вёсла. -
+- That unknown area arouses your interest. -	- Эта неизведанная местность разжигает твоё любопытство. -
+[Desert Coast Sailor]	[Моряк с пустынного побережья]
+Hey you! Yes, you!	Эй, ты! Да, ты!
+Have you ever heard	Ты когда-нибудь слышал
+about Nameless Island?...	про Безымянный остров?...
+Shh! Not that loudly!	Тсс! Не так громко!
+Rumors say there is an	Говорят, там есть
+old monastery... you might	старый монастырь... тебе, может,
+want to take a look at it...	стоит на него взглянуть...
+But you know... It is kind	Но знаешь... Об этом месте
+of forbidden to talk about	вроде как запрещено
+this place... Sure, going	говорить... Ну, а попасть
+there is somewhat impossible.	туда почти невозможно.
+I can lead you there.	Я могу тебя туда отвезти.
+10.000 zenys.	10.000 zeny.
+And I'll make sure nobody	И я позабочусь, чтобы никто
+knows you went there. It looks	не узнал, что ты там был.
+like a fair trade, doesn't it?	Честная сделка, разве нет?
+Sure.	Конечно.
+Forget it.	Забудь.
+Did you really think I would	Ты правда думал, что я
+take that much risk for free?	так рискну задаром?
+No money, no travel, understood?	Нет денег — нет поездки, ясно?
+Haha! I knew you truly were	Ха-ха! Я так и знал, что ты
+an adventurer! Let's go!	настоящий искатель приключений! Поехали!
+I hope you didn't forget	Надеюсь, ты ничего
+anything...	не забыл...
+Fine, as you wish.	Ладно, как хочешь.
+Remember, don't talk to	Помни: никому не говори
+anyone about that place,	об этом месте,
+or you might have problems...	а то могут быть проблемы...
+It's not like I care	Не то чтобы мне было
+about you... But please,	до тебя дело... Но, пожалуйста,
+be careful, I heard some	осторожнее, я слышал
+screams from the center of	крики из центра
+the island...	острова...
+I'm going back to Veins,	Я возвращаюсь в Veins,
+I don't like that place	мне это место совсем
+at all. Do you want to return	не нравится. Хочешь вернуться
+with me?	со мной?
+Take me far away.	Забери меня подальше отсюда.
+I'll be fine by myself.	Я сам справлюсь.
+Okay. I see you are an	Ладно. Вижу, ты
+adventurer, but at least	искатель приключений, но хотя бы
+you're a wise one.	благоразумный.
+I don't want to stay here.	Я не хочу здесь оставаться.
+That's your problem now.	Теперь это твоя проблема.
+I don't want to be part	Я не хочу участвовать
+of this expedition.	в этой экспедиции.
+Take care.	Береги себя.
+^000000This light...	^000000Этот свет...
+It feels like...	Такое чувство...
+Its warmth is...	Его тепло...
+Wrapping all over me...	Окутывает меня всего...
+Ah, it's so nice...	Ах, как приятно...
+No! This is wrong!	Нет! Что-то тут не так!
+^000000N-No! This is	^000000Н-нет! Что-то
+wrong! Something	не так! Происходит
+weird's happening!	что-то странное!
+I gotta get away!	Надо бежать!
+^000000Ahhhh...	^000000А-а-ах...
+It feels like	Такое чувство,
+I'm floating...	будто я парю...
+Are you sure you want to enter the Juperos Core?	Вы уверены, что хотите войти в Juperos Core?
+Yes	Да
+No	Нет
+Leave Juperos Core?	Покинуть Juperos Core?
+You see some pipes for a sewage system.	Вы видите трубы канализации.
+You found the way into the lab.	Вы нашли путь в лабораторию.
+Go in.	Войти.
+Do not go in.	Не входить.
+Non-Advanced class characters must be at least base level 95 to enter level 3 of the Bio Lab Dungeon	Персонажи не переродившейся профессии должны быть не ниже 95 базового уровня, чтобы войти на 3-й уровень Bio Lab
+Advanced class characters must be at least base level 90 to enter level 3 of the Bio Lab Dungeon	Персонажи переродившейся профессии должны быть не ниже 90 базового уровня, чтобы войти на 3-й уровень Bio Lab
+^3355FFThere are 3 oddly	^3355FFНа поверхности этой
+shaped grooves on	колонны есть 3 странной
+the surface of this	формы углубления.
+column. It seems that	Похоже, определённые
+certain dragon body parts	части тела дракона
+would fit perfectly into	идеально подойдут
+the column grooves.^000000	к углублениям колонны.^000000
+Insert Dragon Body Parts	Вложить части тела дракона
+Eat Dragon Body Parts	Съесть части тела дракона
+^3355FFYou carefully place a	^3355FFТы осторожно вкладываешь
+Dragon Canine into one of	Dragon Canine в одно из
+the grooves, and then you	углублений и слышишь
+hear a powerful rumbling	мощный грохот
+from within the column.^000000	внутри колонны.^000000
+^3355FFYou slowly insert a	^3355FFТы медленно вкладываешь
+Dragon Scale into another	Dragon Scale в другое
+of the column's grooves,	углубление колонны,
+trigerring another small	и она снова слегка
+tremor from the column.^000000	вздрагивает.^000000
+^3355FFYou cautiously insert	^3355FFТы осторожно вкладываешь
+a Dragon Tail into the	Dragon Tail в
+final groove. Lights shine	последнее углубление. Из трещин
+forth from cracks in the	на поверхности колонны
+column's surface...^000000	бьёт свет...^000000
+^3355FFThe ground beneath	^3355FFЗемля под
+your feet begins to	ногами начинает
+violently shake.^000000	сильно трястись.^000000
+^3355FFYou gingerly place a	^3355FFТы осторожно кладёшь в рот
+Dragon's Canine, a Dragon	Dragon's Canine, Dragon
+Scale, and a Dragon Tail into	Scale и Dragon Tail
+your mouth and slowly begin	и медленно начинаешь
+to chew. Nothing happens	жевать. Ничего не происходит,
+and the taste of these items	а вкус у этих вещей
+is surprisingly putrid.^000000	на удивление мерзкий.^000000
+^3355FFThis column looks	^3355FFЭта колонна очень
+very similar to the	похожа на ту,
+one you've seen in	которую ты видел
+the lake. There is	в озере. На её
+a conspicious blue	поверхности заметно синее
+groove on its surface.^000000	углубление.^000000
+Touch the Groove	Коснуться углубления
+Remove Item from Groove	Вынуть предмет из углубления
+^3355FF*Clatter Clatter*^000000	^3355FF*Бряк-бряк*^000000
+^3355FFThe light emanating from	^3355FFСвет из
+the groove distorts and	углубления искажается,
+the column starts to shake.	и колонна начинает трястись.
+You hear a faint rumbling	Ты слышишь едва различимый грохот
+from inside the column.^000000	внутри колонны.^000000
+*Ggghhhhhzzzz!*	*Ггггххххззз!*
+*BAM!*	*БАХ!*
+^3355FFThe light shining from	^3355FFСвет из
+the column's groove grows	углубления колонны становится
+brighter as you feel the	ярче, и ты чувствуешь,
+ground beneath your feet	как земля под ногами
+begin to slowly sink away...^000000	медленно оседает...^000000
+^3355FF*Ppppsssh!*	^3355FF*Пшшшш!*
+You accidentally	Ты случайно
+broke the item.^000000	сломал предмет.^000000
+^3355FF*Gggggggghhhhhhhhzzzzzzjjjjhh!*^000000	^3355FF*Ггггггггххххххххззззззжжжжх!*^000000
+The tremors in the ground	Из-за толчков
+make it difficult to stand	трудно устоять на ногах,
+steadily, but suddently you	но вдруг тебя
+are warped somewhere else...^000000	куда-то переносит...^000000
+[Airship Crew]	[Экипаж дирижабля]
+If we've landed at	Если мы прибыли
+your destination and	в ваш пункт назначения
+you'd like to leave the	и вы хотите сойти
+Airship, please use the	с дирижабля, воспользуйтесь
+stairs up ahead. Thank	лестницей впереди. Спасибо,
+you for you patronage.	что выбрали нас.
+[Airship Staff]	[Персонал дирижабля]
+Welcome	Добро пожаловать
+to the Airship.	на дирижабль.
+Using the Airship	Как пользоваться дирижаблем
+Captain's Cabin	Каюта капитана
+Facilities	Удобства
+Well, I hope you like	Надеюсь, вам понравится
+your flight aboard	полёт на борту
+our Airships. Thank	наших дирижаблей. Спасибо
+you and have a good day.	и хорошего дня.
+When you see a broadcast	Когда услышите объявление,
+announcing that we have	что мы прибыли
+arrived at your destination,	в ваш пункт назначения,
+please use one of the exits	воспользуйтесь одним из выходов
+located at the north and	в северной и
+south ends of the Airship	южной части дирижабля
+If you happen to miss	Если пропустите
+your stop, don't worry.	свою остановку — не волнуйтесь.
+The airship is constantly	Дирижабль постоянно
+on route and you'll get	в пути, так что у вас будет
+another chance to arrive	ещё возможность прибыть
+to your intended destination.	туда, куда нужно.
+The Captain's Cabin	Каюта капитана
+is located at the front	находится в носовой
+of the Airship. There, you	части дирижабля. Там
+can meet the captain and	можно встретить капитана и
+the pilot of the Airship.	пилота дирижабля.
+The Airship provides	На дирижабле есть
+various Mini Games for	разные мини-игры для
+the entertainment of all	развлечения всех
+our passengers. We invite	пассажиров. Приглашаем
+you to try your luck and skills	испытать удачу и умения
+in the Airship's Mini Games~	в мини-играх дирижабля~
+[Meltz]	[Мельц]
+Welcome to Meltz's	Добро пожаловать в
+Shop where you can	магазин Мельца, где можно
+purchase Apples or grind	купить яблоки или сделать
+them to make Apple Juice.	из них яблочный сок.
+Buy Apples	Купить яблоки
+Make Apple Juice	Сделать яблочный сок
+Thanks for stopping	Спасибо, что заглянули
+by my shop. Farewell!	в мой магазин. Прощайте!
+Come back anytime when	Приходите в любое время,
+you feel like having an	когда захочется
+Apple to snack on~	погрызть яблочко~
+Please enter the amount	Введите количество
+of Apples that you wish to	яблок, которые хотите
+buy. Each Apple is 15 zeny	купить. Яблоко стоит 15 zeny,
+and you can buy a maximum	за раз можно купить
+of 500 at a time. Please enter	не больше 500. Введите
+"0" to cancel your order.	«0», чтобы отменить.
+The maximum amount of apples	Наибольшее количество яблок,
+you can buy at the same time	которое можно купить за раз, —
+over 500.	500.
+Would you like to continue?	Хотите продолжить?
+Thanks for stopping by	Спасибо, что заглянули
+my shop. I hope you enjoy	в мой магазин. Приятного
+the flavor of these Apples~!	вам аппетита~!
+I'm sorry buy you don't	Извините, но у вас,
+seem to have enough zeny.	похоже, недостаточно zeny.
+Okay, I'll need	Хорошо, мне нужны
+^FF00003 Apples and 1 Empty Bottle^000000	^FF00003 яблока и 1 Empty Bottle^000000,
+to make 1 Apple Juice for you.	чтобы сделать вам 1 Apple Juice.
+Would you like to proceed?	Продолжаем?
+please wait	подождите
+just a moment.	минутку.
+*Grind grind*	*Хрум-хрум*
+*Clang...!*	*Дзынь...!*
+I hope you enjoy!	Приятного аппетита!
+Please feel free to	Заходите
+stop by for your Apple	за яблоками
+and Apple Juice needs	и яблочным соком
+at anytime, adventurer~	в любое время, искатель приключений~
+I'm sorry, but you don't	Извините, но у вас
+have enough materials to	недостаточно материалов, чтобы
+create a bottle of Apple Juice.	сделать бутылку яблочного сока.
+Remember, I need 3 Apples	Помните: нужны 3 яблока
+and 1 Empty Bottle to do it.	и 1 Empty Bottle.
+[Zerta]	[Зерта]
+Oh, hello adventurer.	О, здравствуй, искатель приключений.
+I am currently on a	Я сейчас в
+sacred journey, offering	священном странствии, молюсь
+prayer for the sake of the	ради
+Rune-Midgard continent.	континента Rune-Midgard.
+[Maelin]	[Маэлин]
+Um, this Airship is	Э-э, этот дирижабль
+to Lutie, isn't it? I've	летит в Lutie, да? Я
+been waiting so long,	так долго жду,
+but I haven't heard any	а объявления о Lutie
+broadcast about Lutie.	всё нет.
+[Aanos]	[Аанос]
+Oh wooow~	О-о-ох~
+The sky looks	Отсюда небо
+so different and	такое другое
+pretty from up there!	и красивое!
+[Nils]	[Нильс]
+^FF0000RO Typing Challenge^000000.	^FF0000Соревнование по печати RO^000000.
+Would you like to play	Хотите сыграть
+a quick typing game?	в быструю игру на печать?
+Play ^FF0000RO Typing Challenge^000000	Играть в ^FF0000Соревнование по печати RO^000000
+View Top Records	Лучшие результаты
+Feel free to take on the	Приходите на
+Ro Typing Challenge	Соревнование по печати RO
+anytime. I'll be here~	в любое время. Я буду здесь~
+Okay, we have	Итак, у нас
+a new challenger!	новый участник!
+Enter the following	Введите этот
+text as quickly as you	текст как можно быстрее
+can without making any	и без единой
+mistakes! Let's start~!	ошибки! Начинаем~!
+^000000[Nils]	^000000[Нильс]
+Your typing time	Ваше время печати
+and your score is	и ваш результат
+Congratulations!	Поздравляю!
+It's a new record.	Это новый рекорд.
+I'll put you on the high-	Сразу внесу вас
+score list immediately.	в таблицу рекордов.
+I'm sorry you didn't type	К сожалению, вы ввели не
+all characters correctly.	все символы правильно.
+But remember, practice makes	Но помните: практика —
+perfect!	путь к совершенству!
+The RO Typing Challenge	Соревнование по печати RO —
+is a game where you enter	это игра, где нужно ввести
+the given text as quickly as you	заданный текст как можно
+can. The name of the top player	быстрее. Имя лучшего игрока
+is recorded for posterity. If you	останется для потомков. Если
+want fame, here's your chance!	жаждете славы — вот ваш шанс!
+I'd just like to let	Хочу лишь
+you know that you type	напомнить: весь текст, который видите,
+all the text that you see	вводите
+in the single input line that	в одном поле ввода, которое
+you're given. So don't press	вам дают. Так что не нажимайте
+the enter key, just click 'OK'.	Enter, просто нажмите «OK».
+is the current	— действующий
+record holder with	рекордсмен с
+points. Try to beat	очками. Попробуйте побить
+that record next time~	этот рекорд в следующий раз~
+[Pilot]	[Пилот]
+Longitude, 131 degrees east.	Долгота — 131 градус восточной.
+Latitude, 37 degrees north.	Широта — 37 градусов северной.
+We're right on course, captain.	Держим курс, капитан.
+Looks like a really	Похоже, день сегодня
+cloudy day. Always hard	очень облачный. Всегда трудно
+to navigate when the skies	вести судно, когда небо
+aren't clear. Guess we'll	не ясное. Наверное, придётся
+need to amp the radar.	усилить радар.
+The Captain is a good	Капитан — хороший
+man and I can't think of	человек, и я не представляю
+a finer person to command	лучшего командира
+this ship. Still, he's pretty	этого судна. Но он довольно
+tough, a real slave driver.	суров, настоящий надсмотрщик.
+[^ff0000Tarlock^000000]	[^ff0000Тарлок^000000]
+^ff0000Hey...!^000000	^ff0000Эй...!^000000
+^ff0000Less chit-chat^000000	^ff0000Меньше болтовни^000000
+^ff0000and more piloting!^000000	^ff0000и больше пилотирования!^000000
+R-right away, sir!	Т-так точно, сэр!
+(See what I mean?)	(Видите, о чём я?)
+This uniform is	Эта униформа
+really dapper, but	очень элегантная, но
+it's way too thick to	слишком тёплая, чтобы
+wear around the Airship.	ходить в ней по дирижаблю.
+No one ever really	Сюда почти никто
+comes into this room.	не заходит.
+And the captain IS a reindeer.	А капитан вообще — северный олень.
+I could just strip to my boxers.	Можно было бы раздеться до трусов.
+Oh...! Hello there!	О...! Здравствуйте!
+E-e-enjoying your flight?!	Н-н-нравится полёт?!
+[Dianne]	[Дианна]
+It's so weird!	Так странно!
+I went to visit the	Я пошла к
+Airship Captain and	капитану дирижабля, а
+all I saw was this	увидела только какого-то
+weird reindeer. Oh!	странного оленя. О!
+Do you think that...	Как думаете, а может...
+[Mendel]	[Мендель]
+As I expected, the	Как я и думал,
+in-flight meals are	бортовое питание
+three star quality at best.	максимум на три звезды.
+^111111*Harrrumph*^000000 I really should	^111111*Кхм*^000000 Надо было
+have brought my chef so that	взять своего повара, чтобы
+I could enjoy a real meal.	поесть по-настоящему.
+[Clarice]	[Кларис]
+Hi, I'm Clarice~	Привет, я Кларис~
+How would you like	Как насчёт того, чтобы
+to wager some Apples	поставить несколько яблок
+in a friendly game of Dice?	в дружеской игре в кости?
+[Swordsman Shimizu]	[Мечник Симидзу]
+Finally, after five	Наконец, после пяти
+years of waiting...	лет ожидания...
+I can have my revenge!	я смогу отомстить!
+I just...	Мне лишь...
+Have to make sure that	нужно убедиться, что
+I don't keep missing my	я снова не пропущу свою
+stop. But soon, very soon,	остановку. Но скоро, очень скоро,
+vengeance will be mine!	месть будет моей!
+Welcome to the International Airship.	Добро пожаловать на Международный дирижабль.
+Board the Airship	Сесть на дирижабль
+The Airship boarding fee	Посадка на дирижабль
+is 1,200 zeny, but if you've	стоит 1,200 zeny, но если у вас
+got a Free Ticket for Airship,	есть Free Ticket for Airship,
+the fee will be waived. Will	плату не берут.
+you board the Airship?	Садитесь на дирижабль?
+You don't have enough zeny.	У вас недостаточно zeny.
+Welcome to the Schwarzwald Republic's Airship.	Добро пожаловать на дирижабль Республики Schwarzwald.
+to ^FF0000Einbroch^000000,^FF0000Hugel^000000 or	в ^FF0000Einbroch^000000, ^FF0000Hugel^000000 или
+^FF0000Lighthalzen^000000?	^FF0000Lighthalzen^000000?
+to ^FF0000Izlude^000000 or ^FF0000Rachel^000000?	в ^FF0000Izlude^000000 или ^FF0000Rachel^000000?
+Welcome to Juno Airport.	Добро пожаловать в аэропорт Juno.
+Please use this door to	Воспользуйтесь этой дверью,
+board the Airship that will	чтобы сесть на дирижабль, который
+be flying all the way to Izlude	летит до самого Izlude
+in the Rune-Midgarts Kingdom.	в Королевстве Rune-Midgarts.
+Otherwise, if Juno is	А если Juno —
+your intended destination,	ваш пункт назначения,
+please head down the stairs	спуститесь по лестнице
+and ask the Arrival Staff to lead	и попросите сотрудника зала прибытия проводить
+you to the main terminal. Thank	вас в главный терминал. Спасибо
+you, and enjoy your travels.	и приятного путешествия.
+Play Dice Game	Сыграть в кости
+Learn Dice Game Rules	Правила игры в кости
+I'm up for a game of	Я всегда готова сыграть
+dice whenever you feel	в кости, когда
+like it. Just talk to me if	захотите. Просто скажите мне,
+you ever get hit with the	если вдруг нападёт
+sudden urge to gamle, kay?	желание поиграть с судьбой, ладно?
+The rules for the Dice game	Правила игры в кости
+are pretty simple. First, you	очень простые. Сначала вы
+place a bet by wagering Apples.	делаете ставку яблоками.
+You can bet a maximum of 50	Можно поставить не больше 50
+Apples at a time. To keep things	яблок за раз. Чтобы всё было
+legal, I can only accept Apples.	законно, я принимаю только яблоки.
+But hey, if all that zeny	Но если zeny
+is burning a hole in your	так и жгут вам
+pocket, head over to Fruitz	карман, загляните в Fruitz,
+and you can buy as many	там можно купить сколько
+Apples as you want, playah~	угодно яблок, игрок~
+Now, we begin with me	Итак, сначала я
+rolling wto 6-sided dice.	бросаю два шестигранных кубика.
+When it's your turn, you'll	Когда придёт ваша очередь, вы
+roll two 6-sided dice. After	бросите два шестигранных кубика. После
+that, both of us will have the	этого каждый из нас сможет
+option of rolling a third die.	бросить третий кубик.
+Now here's the important	А теперь самое важное.
+thing. If your total is higher	Если ваша сумма больше
+than 12, you'll bust, meaning	12 — перебор, то есть
+that you lose. Otherwise, the	вы проиграли. Иначе
+person with the higher total	побеждает тот, у кого
+is the winner. Got it?	сумма больше. Понятно?
+Now, you'll be the first	Итак, вы первым
+to decide whether or not	решаете, бросать ли
+you'll roll the third die. Then,	третий кубик. Потом,
+depending on your result, I'll	в зависимости от вашего результата, я
+roll my third die... Or maybe not.	брошу свой третий кубик... А может, и нет.
+When you win, you'll	Если выиграете,
+receive twice as many	получите вдвое больше
+Apples as you wagered.	яблок, чем поставили.
+But if we happen to tie, you	А если будет ничья,
+get the Apples that you bet	ваши яблоки
+returned to you. Fair, right?	возвращаются вам. Честно, правда?
+Ooh, so you'll play with	О-о, так вы сыграете
+me? Great! How many	со мной? Отлично! Сколько
+Apples would you like to bet?	яблок хотите поставить?
+Remember, you can wager	Помните, можно поставить
+up to 50 Apples. If you'd like	до 50 яблок. Если хотите
+Changed your mind?	Передумали?
+I understand. Well then,	Понимаю. Что ж,
+I hope we can play sometime.	надеюсь, когда-нибудь сыграем.
+So you'll be	Итак, вы ставите
+Is that right?	Верно?
+Mm, made a mistake?	М-м, ошиблись?
+Alright, please enter the	Хорошо, введите
+number of Apples you	количество яблок, которые
+wish to place in this bet	хотите поставить
+Ooh...	О-о...
+You don't have that	У вас столько
+many Apples with you,	яблок нет,
+now do you?	не так ли?
+Good!	Отлично!
+Now we can start	Теперь можем начать
+this game! I'll roll first~	игру! Я бросаю первой~
+^0000FF*Rolling and rumbling*	^0000FF*Кубики катятся и гремят*
+Now it's your turn,	Теперь ваша очередь,
+Roll Dice.	Бросить кубики.
+Well, well, well.	Ну-ну-ну.
+Both of us have a total	У нас обоих сумма
+your court. Are you going	мяч на вашей стороне. Будете ли
+to roll your third die,	бросать третий кубик,
+you have the advantage for	у вас преимущество на
+you wanna roll one more die?	бросите ещё один кубик?
+Remember, you'll bust if all three	Помните, если сумма трёх
+of your dice total more than 12.	кубиков больше 12 — перебор.
+I have the advantage for	У меня преимущество на
+Roll another dice.	Бросить ещё кубик.
+Don't Roll.	Не бросать.
+Not gonna roll, huh?	Не будете бросать, а?
+You better hope I roll	Тогда надейтесь, что я выброшу
+too high and bust, or	слишком много и переберу, а то
+I'll beat you for sure!	я вас точно побью!
+Okay, here goes nothing...	Ладно, была не была...
+Alright, I see that you	Хорошо, вижу, вы
+don't want to risk rolling	не хотите рисковать выбросить
+higher than 12 and busting.	больше 12 и перебрать.
+I'll go ahead and roll then.	Тогда бросаю я.
+Well, then I'm not	Что ж, тогда я
+gonna roll either.	тоже не буду бросать.
+That means that I	Это значит, что я
+I'm sorry, but you lose	Мне жаль, но вы проиграли
+luck next time.	Удачи в следующий раз.
+That's more then 12, meaning you bust.	Это больше 12, то есть перебор.
+Sorry, but you lose this	К сожалению, вы проиграли эту
+Oh hey! You rolled	О, смотрите! Вы выбросили
+roll, I'll lose for sure!	брошу — то точно проиграю!
+I'm gonna go for it...	Рискну...
+Wich still isn't enough	Чего всё равно мало
+the breaks, I suppose...	ну, такова судьба...
+it, but I gambled and lost.	но я рискнула и проиграла.
+Take your winnings before	Забирайте выигрыш, пока
+But... It's still not enough	Но... Этого всё равно мало
+like I can't compete with	похоже, мне не тягаться с
+is the same as your total.	равна вашей сумме.
+Well, this game didn't have a	Что ж, в этой игре не было
+[Airport Staff]	[Сотрудник аэропорта]
+Welcome to the Airport.	Добро пожаловать в аэропорт.
+Please head this	Пожалуйста, пройдите
+way to board the Airship.	сюда для посадки на дирижабль.
+Exit to Main Terminal	Выйти в главный терминал
+If you leave the	Если вы покинете
+main terminal, you'll	главный терминал,
+have to pay the admission	придётся снова заплатить
+fee again in order to board	за вход, чтобы сесть
+the Airship. Are you sure	на дирижабль. Вы уверены,
+that you want to exit?	что хотите выйти?
+Alright, thank you	Хорошо, спасибо,
+for your patronage	что выбрали нас,
+and I hope you have	и надеюсь, ваш полёт
+a pleasant flight~	будет приятным~
+Einbroch Airport.	Аэропорт Einbroch.
+board the Airship wich stops	сесть на дирижабль, который останавливается
+over Lighthalzen and Juno in	в Lighthalzen и Juno
+the Schwarzwald Republic	Республики Schwarzwald
+Otherwise, if Einbroch is	А если Einbroch —
+[Gever AI Sharp]	[Гевер Аль Шарп]
+Welcome to the Alchemist Union.	Добро пожаловать в Союз алхимиков.
+How can I assist you today?	Чем могу помочь сегодня?
+Purchase materials.	Купить материалы.
+Purchase a production manual.	Купить руководство по изготовлению.
+Cancel Deal.	Отменить сделку.
+What would you like?	Что желаете?
+Medicine Bowl - 8z	Medicine Bowl - 8z
+Enter '0' if you want to quit.	Введите «0», чтобы выйти.
+What do you need?	Что вам нужно?
+Manuals are generally 100,000 zeny.	Руководства обычно стоят 100,000 zeny.
+Except for a couple of special manuals.	Кроме нескольких особых руководств.
+Purchase.	Купить.
+Thank you for buying!	Спасибо за покупку!
+Come again.	Приходите ещё.
+You don't seem to have enough money.	Похоже, у вас недостаточно денег.
+Hmm.... it seems that you are overweight...	Хм.... похоже, у вас перевес...
+Then come again next time.	Тогда приходите в следующий раз.
+[Kenny]	[Кенни]
+I am the Casing Dealer, Kenny!	Я Кенни, торговец гильзами!
+I'm here to package the Shells	Я упаковываю заряды
+and Bullets for Gunslingers.	и пули для стрелков.
+But you don't look like a	Но вы не похожи
+Gunslinger to me. I'm afraid	на стрелка. Боюсь,
+that I must ask you to leave	придётся попросить вас уйти,
+after you're done looking around.	когда закончите осматриваться.
+If your bullets are getting	Если пули стали
+too heavy, come to me!	слишком тяжёлыми — приходите!
+I can make you Casings and Packs,	Я сделаю вам гильзы и пакеты,
+which will let you carry the	с которыми
+Spheres at a lower weight!	сферы будут весить меньше!
+Come on! Take a look!	Ну же! Взгляните!
+Lightning Sphere Pack	Lightning Sphere Pack
+Blind Sphere Pack	Blind Sphere Pack
+Poison Sphere Pack	Poison Sphere Pack
+Freezing Sphere Pack	Freezing Sphere Pack
+Flare Sphere Pack	Flare Sphere Pack
+Bullet Casing	Bullet Casing
+Shell of Blood Casing	Shell of Blood Casing
+Silver Bullet Casing	Silver Bullet Casing
+Alright. If there's	Хорошо. Если есть
+something else I can help	ещё что-то, чем я могу помочь
+you with, please tell me.	— скажите мне.
+Please input the amount you want.	Введите нужное количество.
+cost 500 Shells of Blood	стоят 500 Shells of Blood
+and 500 zeny each.	и 500 zeny за каждый.
+You can trade a maximum of 50.	Обменять можно не больше 50.
+Input 0 if you want to cancel.	Введите 0, чтобы отменить.
+You've exceeded the limit!	Вы превысили лимит!
+Try again next time?	Попробуете в следующий раз?
+You are overweight.	У вас перевес.
+Please clear your inventory.	Освободите инвентарь.
+Huh......	Ха......
+materials to trade for	материалов для обмена на
+the number of items you	нужное вам количество
+want. Please come with the	предметов. Приходите с
+correct amount of items.	нужным количеством.
+Erm... You don't have enough money.	Э-э... У вас недостаточно денег.
+The fee is 500 zeny	Плата — 500 zeny
+Check your zeny and come again.	Проверьте zeny и приходите снова.
+Ah very well!	А, отлично!
+The number is confirmed!	Количество подтверждено!
+I'll get you the Packs right away.	Сейчас дам вам пакеты.
+I'll get you the Casings right away.	Сейчас дам вам гильзы.
+I'm Bullet-tooth Tony!	Я Тони Пуля-в-Зубе!
+Whenever your out of bullets,	Когда закончатся пули,
+Visit me!!!	приходите ко мне!!!
+Now~! Friend~Companion~ Buddy~	Ну~! Друг~ Товарищ~ Брат~
+What do you need?!	Что вам нужно?!
+Choose anything~!	Выбирайте что угодно~!
+And pay money~!	И платите деньги~!
+Poison Sphere	Poison Sphere
+Flare Sphere	Flare Sphere
+Lighting Sphere	Lighting Sphere
+Blind Sphere	Blind Sphere
+Freezing Sphere	Freezing Sphere
+Mmm~ Okay~	М-м~ Ладно~
+Please visit again~	Приходите ещё~
+I, Bullet-tooth Tony,	Я, Тони Пуля-в-Зубе,
+Will always be here~!!!	всегда буду здесь~!!!
+I'm a trader who supplies	Я торговец, который снабжает
+Gunslingers with trade items.	стрелков товарами для обмена.
+I am called Bullet-tooth Tony.	Меня зовут Тони Пуля-в-Зубе.
+I don't think you are a Gunslinger	Не похоже, что вы стрелок,
+So just look around	так что просто посмотрите
+and go.	и идите.
+Input the amount you wish to purchase.	Введите количество, которое хотите купить.
+1 Phracon,	1 Phracon,
+1 Emveretarcon,	1 Emveretarcon,
+The maximum number you can trade is 500.	Обменять можно не больше 500.
+If you want to cancel, input 0.	Чтобы отменить, введите 0.
+Invalid Amount!	Неверное количество!
+Enter again~!	Введите ещё раз~!
+I cannot give it to you because your inventory is full. Come back after your inventory has more space.	Я не могу вам это дать, потому что инвентарь полон. Приходите, когда освободите место.
+Oh~ Good!	О~ Отлично!
+Trade number checked!	Количество для обмена проверено!
+I'll trade immediately.	Обмениваю немедленно.
+Tsk Tsk~	Ц-ц-ц~
+You do not have	У вас
+enough items for the	недостаточно предметов
+items you want to trade.	для обмена на то, что вы хотите.
+Prepare again and come back.	Подготовьтесь и приходите снова.
+[Buying Agent]	[Агент по закупкам]
+You already hold a Bulk Buyer License.	У вас уже есть Bulk Buyer License.
+Use ^0000FF@buystore^000000 to manage your buying store.	Управляйте своей скупкой через ^0000FF@buystore^000000.
+A ^8B4513Bulk Buyer License^000000 lets you open a	^8B4513Bulk Buyer License^000000 позволяет открыть
+^0000FFbuying store^000000 - post items you want to BUY,	^0000FFскупку^000000 — выставить вещи, которые хотите КУПИТЬ,
+and other adventurers sell them to you for zeny.	а другие искатели приключений продадут их вам за zeny.
+...but this trade secret is for the	...но этот торговый секрет — только для
+^8B4513Merchant^000000 guild only. Sorry.	гильдии ^8B4513Merchant^000000. Извините.
+The license costs ^FF000010,000z^000000.	Лицензия стоит ^FF000010,000z^000000.
+Shall I register you?	Зарегистрировать вас?
+Register me	Зарегистрировать меня
+Not now	Не сейчас
+Come back any time.	Приходите в любое время.
+You don't have 10,000 zeny.	У вас нет 10,000 zeny.
+Done! You may now open a buying store.	Готово! Теперь вы можете открыть скупку.
+Manage it with ^0000FF@buystore^000000.	Управляйте ей через ^0000FF@buystore^000000.
+Sellers find you with ^0000FF@buymarket^000000	Продавцы найдут вас через ^0000FF@buymarket^000000
+and sell with ^0000FF@sellto^000000.	и продадут через ^0000FF@sellto^000000.
+- Wait a moment! -	- Минутку! -
+- Currently you're carrying -	- Сейчас у вас с собой -
+- too many items with you. -	- слишком много вещей. -
+- Please come back later -	- Вернитесь позже, -
+- after you put some items into kafra storage. -	- когда положите часть вещей в хранилище kafra. -
+[Dye Maker Java Dullihan]	[Красильщик Джава Дуллахан]
+Such a nice day. Days like this are perfect to make dyes.	Какой хороший день. В такие дни самое то делать краски.
+Talk	Поговорить
+Make Dyestuffs	Сделать краску
+Erm, I don't really have much to say to you. But, if you would like me to tell you about my life, I can do that. It's a little long and boring, but would you like to listen?	Э-э, мне особо нечего вам сказать. Но если хотите, могу рассказать о своей жизни. Это немного долго и скучно, но послушаете?
+Listen	Послушать
+Don't Listen	Не слушать
+As long as I can remember, my father has been making dyes. He used to spend countless hours making dyes of different colors. Even when my mother passed away, he never stopped.	Сколько себя помню, отец делал краски. Он проводил бесчисленные часы, делая краски разных цветов. Даже когда умерла мать, он не останавливался.
+At one point in my life, I became rebellious and ran away from home. I didn't want to be stuck to the family business and wanted to try other things.	Однажды я взбунтовался и сбежал из дома. Не хотел быть привязанным к семейному делу, хотел попробовать что-то другое.
+Anyways...	Как бы то ни было...
+I eventually wound up back home to carry on the family tradition, making dyes for 15 years already. I guess it was really in my blood.	В конце концов я вернулся домой, чтобы продолжить семейную традицию, и делаю краски уже 15 лет. Видно, это и правда в крови.
+Something I realized these days is that now I can understand my father. Why my father devoted everything to making dyes...	В последнее время я понял, что теперь понимаю отца. Почему он отдал всё краскам...
+In the middle of all that tedious and hard work, he probably felt the magic of those colors passing on so many dreams for other people.	Среди той скучной и тяжёлой работы он, наверное, чувствовал магию цветов, которые несут столько мечтаний другим людям.
+It was probably for those dreams that he tried so hard to make dyes for his customers...	Наверное, именно ради тех мечтаний он так старался делать краски для своих клиентов...
+Heh... How do I know this? Well, that's the way I feel right now. Since a couple years ago, I've been able to hear what the colors were saying...	Хех... Откуда я знаю? Ну, именно так я сейчас себя чувствую. Уже несколько лет я слышу, что говорят цвета...
+[Dye Maker Java Dullian]	[Красильщик Джава Дуллахан]
+Just watch. Someday, I'm going to succeed in making the color my father wanted to, but never got the chance to make.	Вот увидите. Когда-нибудь я сумею сделать тот цвет, который хотел сделать отец, но так и не успел.
+Ahahahaha...	А-ха-ха-ха...
+Well, I guess no one would want to listen to a measly dyemaker's story anyway. Hahaha....	Ну, наверное, никто и не хочет слушать историю какого-то жалкого красильщика. Ха-ха-ха....
+Great! If you want it, I'll make it for you. I promise I'll make you the color you want. But what color dye would you like to make? The fee is different depending on the color.	Отлично! Если хотите, я сделаю. Обещаю сделать именно тот цвет, что вы хотите. Но краску какого цвета желаете? Цена зависит от цвета.
+Why, do you ask? Just remember that there are colors that are easy to make, and those that require more effort and work. Please don't think the fee is too expensive.	Почему, спрашиваете? Просто знайте, что есть цвета, которые сделать легко, а есть такие, что требуют больше усилий и труда. Пожалуйста, не думайте, что цена слишком высока.
+The color of the dye is special, made with all my heart and soul.	Цвет краски особый, сделанный от всей души.
+Scarlet Dyestuffs	Scarlet Dyestuffs
+Lemon Dyestuffs	Lemon Dyestuffs
+Cobaltblue Dyestuffs	Cobaltblue Dyestuffs
+Darkgreen Dyestuffs	Darkgreen Dyestuffs
+Orange Dyestuffs	Orange Dyestuffs
+Violet Dyestuffs	Violet Dyestuffs
+White Dyestuffs	White Dyestuffs
+Black Dyestuffs	Black Dyestuffs
+Eeeehhhh!! What's this? You change your mind now!? So disappointing...	Э-э-э!! Что это? Вы передумали!? Какое разочарование...
+I'm not bragging or anything. But I have the skills to make dyestuff. If you ever need dyestuff, please come to me. I'll make them for you at a reasonable price.	Не хвастаюсь, но я умею делать краски. Если когда-нибудь понадобятся — приходите. Сделаю по разумной цене.
+Mmm... I need 30 Red Herbs, 1 Counteragent, and 1 Empty Bottle to make Red Dyestuffs. The fee is only 3000 zeny to make it.	М-м... Для Red Dyestuffs мне нужны 30 Red Herb, 1 Counteragent и 1 Empty Bottle. Работа стоит всего 3000 zeny.
+Mmm... I need 30 Yellow Herbs, 1 Couneragent, and 1 Empty Bottle to make Lemon Dyestuffs. The fee is only 3000 zeny to make it.	М-м... Для Lemon Dyestuffs мне нужны 30 Yellow Herb, 1 Counteragent и 1 Empty Bottle. Работа стоит всего 3000 zeny.
+Mmm... I need 20 Blue Herbs, 1 Counteragent, and 1 Empty Bottle to make Cobaltblue Dyestuff. It's hard to use the Blue Herb, so the fee is going to be 3500 zeny.	М-м... Для Cobaltblue Dyestuff мне нужны 20 Blue Herb, 1 Counteragent и 1 Empty Bottle. С Blue Herb трудно работать, поэтому цена — 3500 zeny.
+Mmm... I need 5 Blue Herbs, 20 Green Herbs, 20 Yellow Herbs, 1 Counteragent, 1 Mixture, and 1 Empty Bottle to make Darkgreen Dyestuffs. Don't get all of the materials confused. The fee is only 5000 zeny.	М-м... Для Darkgreen Dyestuffs мне нужны 5 Blue Herb, 20 Green Herb, 20 Yellow Herb, 1 Counteragent, 1 Mixture и 1 Empty Bottle. Не перепутайте материалы. Цена — всего 5000 zeny.
+Mmm... I need 20 Red Herbs, 20 Yellow Herbs, 1 Counteragent, 1 Mixture, and 1 Empty Bottle to make Orange Dyestuff. The fee is going to be 5000 zeny.	М-м... Для Orange Dyestuff мне нужны 20 Red Herb, 20 Yellow Herb, 1 Counteragent, 1 Mixture и 1 Empty Bottle. Цена — 5000 zeny.
+Mmm... I need 10 Blue Herbs, 30 Red Herbs, 1 Counteragent, 1 Mixture, and 1 Empty Bottle to make Violet Dyestuffs. The fee will be 5000 zeny.	М-м... Для Violet Dyestuffs мне нужны 10 Blue Herb, 30 Red Herb, 1 Counteragent, 1 Mixture и 1 Empty Bottle. Цена — 5000 zeny.
+Mmm... I need 30 White Herbs, 1 Counteragent, and 1 Empty bottle to make White Dyestuffs. The fee will be 3000 zeny.	М-м... Для White Dyestuffs мне нужны 30 White Herb, 1 Counteragent и 1 Empty Bottle. Цена — 3000 zeny.
+Mmm... I need 30 of each Red, Yellow, and Green Herb, 5 Blue Herbs, 1 Counteragent, 1 Mixture, and 1 Empty Bottle. The process takes longer and more effort than the others, so it is going to be 7000 zeny.	М-м... Мне нужно по 30 Red, Yellow и Green Herb, 5 Blue Herb, 1 Counteragent, 1 Mixture и 1 Empty Bottle. Процесс дольше и сложнее других, поэтому цена — 7000 zeny.
+Ah! I think you would have everything ready. Would you like to start the process?	А! Кажется, у вас всё готово. Начнём?
+Okay! I believe you would have everything ready. Would you like to start the process?	Хорошо! Полагаю, у вас всё готово. Начнём?
+Okay! I believe you would have everything ready. Shall we begin the process?	Хорошо! Полагаю, у вас всё готово. Начинаем?
+Okay! I believe you would have everything prepared. Would you like to start the process?	Хорошо! Полагаю, вы всё подготовили. Начнём?
+Hmmm. Not enough...	Хм. Недостаточно...
+I don't think I'll be able to make the color you want with those materials. Why don't you go get some more materials...?	Вряд ли я сделаю нужный вам цвет из этих материалов. Может, принесёте ещё...?
+Hmm... It came out pretty well. A very rich color. Of course I'll be trying harder to make a more charming color...	Хм... Получилось неплохо. Очень насыщенный цвет. Конечно, я буду стараться сделать ещё очаровательнее...
+Well, then. Stop by whenever you need more dyes.	Что ж. Заходите, когда понадобятся краски.
+Eeeehhhh!! What's this?	Э-э-э!! Что это?
+You change your mind now!? So disappointing...	Вы передумали!? Какое разочарование...
+Bring me two	Принесите мне два
+Gemstones of the	самоцвета
+same color, and I will	одного цвета, и я
+change them to Gemstones	превращу их в самоцвет
+of a different color.	другого цвета.
+Blue Gemstones into Red ones!	Синие самоцветы в красные!
+Red Gemstones into Yellow ones!	Красные самоцветы в жёлтые!
+Yellow Gemstones into Blue ones!	Жёлтые самоцветы в синие!
+Hah...!	Ха...!
+You're kidding me, right?	Вы ведь шутите, да?
+I can't provide you with this	Я не могу оказать вам эту
+service if you don't	услугу, если вы не
+give me at least	дадите мне хотя бы
+I believe I can create	Думаю, я могу сделать
+that you currently have.	что у вас сейчас есть.
+What do you want to do?	Что хотите сделать?
+Give me as many as you can.	Дайте столько, сколько можно.
+I want to set the amount.	Я хочу задать количество.
+I quit.	Я отказываюсь.
+Feel free to come	Приходите
+back any time.	в любое время.
+Hm, what's that look for?	Хм, что это за взгляд?
+Is there something on my face?	У меня что-то на лице?
+So how many	Так сколько
+do you want?	вам нужно?
+The maximum number	Наибольшее число,
+that you can enter is 100.	которое можно ввести, — 100.
+None at all?	Ни одного?
+I guess you	Видимо, вы
+changed your mind...	передумали...
+I asked you to enter	Я же просил ввести
+an amount no greater	количество не больше
+than 100, remember...?	100, помните...?
+[Hairdresser Jovovich]	[Парикмахер Йовович]
+How may I help you?	Чем могу помочь?
+Oh, no! Your hair is damaged. It seems as if you may need professional treatment. Come sit over here, please. Come.	Ой, нет! Ваши волосы повреждены. Похоже, вам нужен профессиональный уход. Садитесь сюда, пожалуйста. Садитесь.
+Eh!? Oh my! Oh no no no no! Your hair is sooo damaged! It's not good if you leave your hair like this.	А!? Боже! Нет-нет-нет-нет! Ваши волосы так повреждены! Нельзя их так оставлять.
+Would you let me treat your hair? Please?	Позволите мне поухаживать за вашими волосами? Пожалуйста?
+Wow! Your hair would be perfect once it's dyed~ How about dying your hair for a change?	Ого! Ваши волосы будут идеальны, если их покрасить~ Может, покрасите для разнообразия?
+Dye Hair	Покрасить волосы
+Tips and Information	Советы и информация
+Yes yes, good choice~	Да-да, отличный выбор~
+Well then, this is your chance for a make-over, your chance to blossom in beauty! Choose the color you would like.	Что ж, это ваш шанс на преображение, шанс расцвести! Выберите цвет, который хотите.
+What do you think? Did you want a different color?	Как вам? Хотели другой цвет?
+Okay! Choose the color that you would like.	Хорошо! Выберите цвет, который хотите.
+Hmm, I'm sort of disappointed. I wanted to do a better job. But I promise I'll do it better next time. Please come again~	Хм, я немного разочарована. Хотела сделать лучше. Но обещаю, в следующий раз получится лучше. Приходите ещё~
+Red, please.	Красный, пожалуйста.
+Yellow, please.	Жёлтый, пожалуйста.
+Violet, please.	Фиолетовый, пожалуйста.
+Orange, please.	Оранжевый, пожалуйста.
+Green, please.	Зелёный, пожалуйста.
+Blue, please.	Синий, пожалуйста.
+White, please.	Белый, пожалуйста.
+Black, please.	Чёрный, пожалуйста.
+Actually, I like my hair as it is.	Вообще-то мне нравятся мои волосы как есть.
+You must like your hair color~	Вам, наверное, нравится ваш цвет волос~
+Eehh~? You're not going to dye your hair? I'm a little sad...	Э-э~? Не будете красить? Мне немного грустно...
+Eh? But that's the hair color you already have. Please choose a different color.	А? Но это же ваш нынешний цвет. Выберите другой.
+The fee is 1000 zeny. Do you not have enough...?	Плата — 1000 zeny. Вам не хватает...?
+When you're feeling down , when you get dumped, when you want to impress someone, or even when you just want to stand out...	Когда вам грустно, когда вас бросили, когда хотите кого-то впечатлить или просто выделиться...
+For that special place and time, wouldn't you want a hairstyle of your very own? As long as you have the appropriate dyestuffs, I will make your hair look wonderful.	Для особого места и времени разве не хочется своей причёски? Если у вас есть нужная краска, я сделаю ваши волосы чудесными.
+And try not to worry too much about the fee. Acquiring beauty is the same as acquiring everything. Hehe~	И не слишком переживайте о цене. Обрести красоту — то же самое, что обрести всё. Хе-хе~
+* Fees and Information *	* Цены и информация *
+- 1 Dyestuffs item of the color of hair you want.	- 1 краска того цвета, который хотите.
+- 1000 zeny fee.	- Плата 1000 zeny.
+Men or Women...	Мужчины или женщины...
+Everyone has the right and obligation to be beautiful.	У каждого есть право и обязанность быть красивым.
+[Veronica]	[Вероника]
+Welcome~~Welcome~~	Добро пожаловать~~ Добро пожаловать~~
+Welcome to the one of the best Hair shop, Veronicas Beauty Saloon!!	Добро пожаловать в один из лучших салонов — салон красоты Вероники!!
+HoHoHo	Хо-хо-хо
+Come here for new hair, right?	За новой причёской пришли, да?
+Look through the Hair Styles.	Посмотреть причёски.
+Change Hair Style	Сменить причёску
+Stop talking.	Хватит болтать.
+There are 19 Hair Styles, 1~19!!!	Есть 19 причёсок, 1~19!!!
+Which number do you want to look at first?	Какую посмотрим первой?
+If you want to stop looking, please choose 0.	Чтобы закончить просмотр, выберите 0.
+Oh~ 'Trickdead' style!	О~ Причёска «Trickdead»!
+It is very neat feature and comfortable.	Очень аккуратная и удобная.
+How do you think? Do you like it?	Как вам? Нравится?
+Oh~'Two-Handed Sword Mastery' style!	О~ Причёска «Two-Handed Sword Mastery»!
+It's style is very similar to one of the famous Swordsman.	Она очень похожа на причёску одного известного мечника.
+Oh~'Napalm Beat' style!	О~ Причёска «Napalm Beat»!
+It makes feeling there is unknown power...	От неё чувствуется неведомая сила...
+Oh~'Double Strafe' style!	О~ Причёска «Double Strafe»!
+It will make your mind is very clear.	С ней мысли становятся очень ясными.
+Oh~'Angelus' style!	О~ Причёска «Angelus»!
+It feels calm your reference.	Она успокаивает.
+Oh~'Pushcart' style!	О~ Причёска «Pushcart»!
+This is the style based on motive of string cart..	Эта причёска создана по мотивам тележки..
+Oh~'Envenom' style!	О~ Причёска «Envenom»!
+It makes feel addicting into something..	От неё что-то затягивает..
+Oh~'Bowling Bash' style!	О~ Причёска «Bowling Bash»!
+Once people sees it, they will fall for it.	Кто увидит — сразу влюбится.
+Oh~'Venom Dust' style!	О~ Причёска «Venom Dust»!
+It is the style gives feeling deadly charm.	Эта причёска дарит смертельный шарм.
+Oh~'Turn Undead' style!	О~ Причёска «Turn Undead»!
+It gives feeling one attack can make Devils disappear!	Такое чувство, будто одним ударом можно прогнать демонов!
+Oh~'Dragnology' style!	О~ Причёска «Dragnology»!
+This is the style bases on motive of mysterious Dragon...	Эта причёска создана по мотивам таинственного дракона...
+Oh~'Mace Mastery' style!	О~ Причёска «Mace Mastery»!
+It looks very hard and attractive.	Выглядит очень сурово и привлекательно.
+Oh~'Thunderstorm' style!	О~ Причёска «Thunderstorm»!
+It feels hit by Thunderstorm!!	Будто тебя ударила гроза!!
+Oh~'Encore' style!	О~ Причёска «Encore»!
+It is the style make people feels like asking you to sing~	С ней люди так и будут просить вас спеть~
+Oh~'Grommtooht' style!	О~ Причёска «Grimtooth»!
+It feels like you will be picked by hair!	Такое чувство, будто вас схватят за волосы!
+Oh~'Blitz Beat' style!	О~ Причёска «Blitz Beat»!
+It feels it will attack 5 times...?	Кажется, она атакует 5 раз...?
+Oh~'Ore Discovery' style!	О~ Причёска «Ore Discovery»!
+It feels like picking up things while walking.	Будто подбираешь вещи на ходу.
+Oh~'Fire Pillar' style!	О~ Причёска «Fire Pillar»!
+It has been a great style over the one generation...!	Отличная причёска уже целое поколение...!
+Oh~'Guillotine Fist' style!	О~ Причёска «Guillotine Fist»!
+It feels like betting all at once!!	Будто ставишь всё разом!!
+It is the style people wants to stroke your hair.	От этой причёски людям хочется погладить вас по голове.
+Oh~'Bash' style!	О~ Причёска «Bash»!
+It feels unrevealed strong power is hidden inside of....	Кажется, внутри скрыта нераскрытая сила....
+Oh~'Frost Diver' style!	О~ Причёска «Frost Diver»!
+It feels cold, but also warm....	Холодная, но в то же время тёплая....
+Oh~'Arrow Shower' style!	О~ Причёска «Arrow Shower»!
+It feels very refreshed~	Очень освежает~
+Oh~'Heal' style!	О~ Причёска «Heal»!
+It feels mind in cured.	Душа будто исцелена.
+Oh~'Vending' style!	О~ Причёска «Vending»!
+It seems like making lots of money.	Похоже, с ней можно заработать кучу денег.
+It makes whomever dash twice.	С ней кто угодно рванёт вперёд вдвое быстрее.
+Oh~'Gloria' style!	О~ Причёска «Gloria»!
+Its nobleness and holiness moods are great.	Прекрасная атмосфера благородства и святости.
+Oh~'Increase Sp Recovery' style!	О~ Причёска «Increase Sp Recovery»!
+It makes fell like recovering spirit fully.	Будто полностью восстанавливаешь силы духа.
+Oh~'Prepare Potion' style!	О~ Причёска «Prepare Potion»!
+It feels a wound is healed already.	Будто рана уже зажила.
+Oh~'Grand Cross' style!	О~ Причёска «Grand Cross»!
+It feels like a firm faith.	Чувствуется твёрдая вера.
+Oh~'Intimidate' style!	О~ Причёска «Intimidate»!
+It seems you saw this style somewhere...?	Кажется, вы уже где-то видели эту причёску...?
+Oh~'Spiritual Sphere Absorption' style!	О~ Причёска «Spiritual Sphere Absorption»!
+Its catch people's spirits.	Она захватывает души людей.
+Oh~'Gypsy's Kiss' style!	О~ Причёска «Gypsy's Kiss»!
+It makes people think you are very kind to all...	С ней люди будут думать, что вы очень добры ко всем...
+Oh~'Counter Attack' style!	О~ Причёска «Counter Attack»!
+It feels it will kick when someone is near.	Кажется, она пнёт, как только кто-то приблизится.
+Oh~'Ankle Snare' style!	О~ Причёска «Ankle Snare»!
+This is the style hardly moved	Эту причёску почти невозможно сдвинуть
+Oh~'Hammer Fall' style!	О~ Причёска «Hammer Fall»!
+It will make feeling dizzy.	От неё кружится голова.
+Oh~'Jupiter Thunder' style!	О~ Причёска «Jupiter Thunder»!
+It feels very neat.	Очень аккуратная.
+Oh~'Whirlwind' style!	О~ Причёска «Whirlwind»!
+It feels very refreshed like wind.	Освежает, как ветер.
+Did you find a style you like?	Нашли причёску по вкусу?
+If you want to change your hair style at anytime, I will do my best!!	Если захотите сменить причёску, я всегда сделаю всё возможное!!
+Sorry, there aren't any Hairstyles with that number.	Извините, причёски с таким номером нет.
+Please choose a number from 1 to 19.	Выберите число от 1 до 19.
+Well, then... Please choose Hair Style you like most.	Что ж... Выберите причёску, которая вам больше всего нравится.
+I will do my best	Я сделаю всё возможное
+There are 19 different Hair Styles.	Есть 19 разных причёсок.
+Numbers from 1 to 19~	Номера от 1 до 19~
+This is the (1) style.	Это причёска (1).
+I will change your Hair with this Again.	Я снова сделаю вам эту причёску.
+Is that OK for you??	Вас это устраивает??
+Yeah~ I'd love to.	Да~ С удовольствием.
+No..I don't like it..	Нет.. Мне не нравится..
+Now it begins~. Hold still~	Начинаем~. Не двигайтесь~
