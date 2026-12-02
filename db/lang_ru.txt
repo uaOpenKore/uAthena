@@ -28549,3 +28549,1503 @@ Initializing will cost 100,000 zeny and confirming whether the weapon is enchant
 Initialize it now!	Сбросить сейчас!
 Come back after you have confirmed!	Приходите, когда проверите!
 Are you trying to remove the enchanted equipment?	Вы пытаетесь снять зачарованное снаряжение?
+I don't want to touch your equipment now!	Я не хочу сейчас трогать ваше снаряжение!
+Which type of effect do you want to enchant?	Какой тип эффекта желаете зачаровать?
+Physical Series	Физическая серия
+Magical Series	Магическая серия
+Come back again after you change your mind!	Приходите снова, когда передумаете!
+This equipment has been enchanted! You need to initialize first before you want to enchant it again.	Это снаряжение уже зачаровано! Чтобы зачаровать снова, сначала нужно сбросить.
+The enchant process might fail, and ^ff0000it will reduce partial refine level^000000, but the slotted card and weapon will not be broken! Are you sure you want to continue?	Зачарование может не удаться, и тогда ^ff0000заточка частично понизится^000000, но вставленная карта и оружие не сломаются! Вы уверены, что хотите продолжить?
+Next time!	В следующий раз!
+Start now!	Начать сейчас!
+Come back again after you have decided!	Приходите снова, когда решите!
+It seems there's a problem, let me take a look.	Похоже, есть проблема, дайте-ка взгляну.
+Hmm! This item is having a problem, please check it again!	Хм! С этим предметом проблема, пожалуйста, проверьте ещё раз!
+This item has been enchanted!	Этот предмет зачарован!
+Oh! Unbelievable!! It failed!! Please come again!	О! Невероятно!! Не удалось!! Пожалуйста, приходите ещё!
+The slot ^9900004^000000 has been enchanted!	Слот ^9900004^000000 зачарован!
+You need to bring some money to initialize!!	Чтобы сбросить, нужно принести деньги!!
+This item is not enchanted!	Этот предмет не зачарован!
+Are you unequipping now?	Вы сейчас снимаете снаряжение?
+I initialized the enchant effects.	Я сбросил эффекты зачарования.
+It seems you have chosen the wrong job??	Похоже, вы выбрали не ту профессию??
+[Falcon Flute Trader]	[Торговец соколиными флейтами]
+With a magical Flute, you can call your Falcon from anywhere!	Волшебной флейтой можно позвать сокола откуда угодно!
+It's marvelous, isn't it? Ha ha ha!	Удивительно, правда? Ха-ха-ха!
+Why I'm selling these Falcon Flutes?	Почему я продаю эти соколиные флейты?
+It's because I have no clue how they work.	Потому что понятия не имею, как они работают.
+Of course, you'll need the Skill ^ff0000Falcon Mastery^000000.	Конечно, вам понадобится умение ^ff0000Falcon Mastery^000000.
+I don't have the Skill, so I don't know how to handle Falcons.	У меня нет этого умения, так что я не знаю, как обращаться с соколами.
+As it's for now, I may never have a Falcon.	Как на то, у меня, может, никогда и не будет сокола.
+But I can't give you one for free!	Но даром я вам не дам!
+I have to make money since i also need to eat!	Мне нужно зарабатывать, потому что я тоже должен есть!
+If you need a Falcon Flute I will sell them for 12,500 zeny. Or is that too expensive?	Если нужна соколиная флейта, продам за 12,500 zeny. Или это слишком дорого?
+For Rangers, however, I have a special price of 10,000 zeny!	А для Ranger у меня особая цена — 10,000 zeny!
+Don't buy one	Не покупать
+Buy a Falcon Flute	Купить соколиную флейту
+That's too bad. If you need one, come back!	Жаль. Если понадобится, возвращайтесь!
+As I can see you already have a Falcon Flute!	Вижу, у вас уже есть соколиная флейта!
+Don't worry, my young friend, once you've purchased the Falcon Flute you won't need to do so again	Не волнуйтесь, мой юный друг, купив соколиную флейту, второй раз покупать не придётся,
+since the Falcon Flute won't disappear upon usage, isn't that great?	так как флейта не пропадает после использования, разве не здорово?
+Here, take this flute.	Вот, возьмите эту флейту.
+With it you can whistle for your Falcon from anywhere.	С ней можно свистнуть соколу откуда угодно.
+Just a reminder.	Напоминаю.
+You need the Skill ^ff0000Falcon Mastery^000000 in order to use it!	Чтобы ею пользоваться, нужно умение ^ff0000Falcon Mastery^000000!
+I'm sorry but you don't have enough money to buy a Falcon Flute, please come back when you have more money!	Извините, но у вас не хватает денег на соколиную флейту, приходите, когда будет больше денег!
+Hello, young one!	Привет, юноша!
+Currently I can't help you,	Сейчас я не могу вам помочь,
+but why don't you return to me when you've become a great Hunter and learned how to handle Falcons properly?	но почему бы вам не вернуться, когда станете великим охотником и научитесь как следует обращаться с соколами?
+Isn't it a beautiful day today?	Разве сегодня не чудесный день?
+[Expert Flute Crafter]	[Мастер флейт]
+The Wolf Flute you have is crafted by myself, with wood.	Волчью флейту, что у вас есть, я сделал сам из дерева.
+You can come back here and find me if you lose your Wolf flute!	Если потеряете волчью флейту, можете вернуться сюда и найти меня!
+The flute can only be crafted by me.	Эту флейту могу сделать только я.
+It is just a little matter for me to craft another flute!!	Сделать ещё одну флейту для меня пустяк!!
+Do you need anything?	Вам что-то нужно?
+A new Wolf Flute?	Новая волчья флейта?
+Please give me a new Wolf Flute.	Пожалуйста, дайте мне новую волчью флейту.
+Have you brought all the materials?	Вы принесли все материалы?
+Wow! All your materials are not bad!	Ого! Все ваши материалы неплохие!
+That's good enough.	Этого достаточно.
+Here's the new Wolf Flute.	Вот новая волчья флейта.
+Hope you are ready to use it.	Надеюсь, вы готовы ею пользоваться.
+If you want to craft a new Wolf Flute, I need you to bring me ^4d4dff1 Bamboo Cut and 100,000 zeny.^000000	Чтобы сделать новую волчью флейту, мне нужно, чтобы вы принесли ^4d4dff1 Bamboo Cut и 100,000 zeny.^000000
+^4d4dffBamboo Cut can be obtained from Kapha or Karakasa.^000000	^4d4dffBamboo Cut можно добыть с Kapha или Karakasa.^000000
+If you do not summon a wolf, then you don't need the Wolf Flute.	Если вы не вызываете волка, волчья флейта вам не нужна.
+You can come back here and find me if you change your mind.	Если передумаете, можете вернуться сюда и найти меня.
+Isn't that right?	Разве нет?
+Eeehh? You are not a Ranger?	Э-э-э? Вы не Ranger?
+Then this flute is totally useless for you!	Тогда эта флейта вам совсем ни к чему!
+You have too many items to proceed with the quest.	У вас слишком много предметов, чтобы продолжить задание.
+Please lighten your load and try again.	Пожалуйста, уменьшите нагрузку и попробуйте ещё раз.
+It's a machine that exchanges Commemorative Siege Guild Coins for special items.	Это автомат, который обменивает памятные монеты осады гильдий на особые предметы.
+Select the desired item and insert as many coins as necessary.	Выберите нужный предмет и бросьте столько монет, сколько нужно.
+View exchangeable items	Посмотреть предметы для обмена
+Trade for Investment Certificates	Обменять на инвестиционные сертификаты
+Trade for Good Medicines	Обменять на хорошие лекарства
+Trade for Gifts	Обменять на подарки
+Kvasir's Ring	Kvasir's Ring
+[ClickClick MeowMeow-GX]	[Клик-Клик Мяу-Мяу-GX]
+Thank you for choosing ClickClick MeowMeow!	Спасибо, что выбрали Клик-Клик Мяу-Мяу!
+Here is a list of items you can purchase with Commemorative Siege Guild Coins.	Вот список предметов, которые можно купить за памятные монеты осады гильдий.
+= Blood of Frost Giant =	= Blood of Frost Giant =
+New medicine developed by the joint effort of Alchemy Union of 3 countries. Gives the user supernatural powers for a short period of time.	Новое лекарство, разработанное совместными усилиями алхимического союза 3 стран. Ненадолго даёт сверхъестественную силу.
+^4d4dffDrains 3000 HP, but increases physical and magical damage to the user's counterpart players by 100% for 10 seconds.	^4d4dffЗабирает 3000 HP, но на 10 секунд увеличивает физический и магический урон игрокам-противникам на 100%.
+Required Level: 80 or higher^000000	Нужен уровень: 80 или выше^000000
+= Core of Golem =	= Core of Golem =
+^4d4dffDrains 300 SP, but decreases the damage taken from the user's counterpart players by 50% for 10 seconds.	^4d4dffЗабирает 300 SP, но на 10 секунд уменьшает урон от игроков-противников на 50%.
+A potion developed by Vicent, a pharmaceutical genius. Gives the user supernatural powers for a short period of time.	Зелье, разработанное фармацевтическим гением Висентом. Ненадолго даёт сверхъестественную силу.
+= Feather Beret[1] =	= Feather Beret[1] =
+A comfortable, sky blue-colored hat decorated with feathers.	Удобная небесно-голубая шляпа, украшенная перьями.
+^4d4dffMDEF + 1, Decreases the damage taken from the user's counterpart players by 10%.	^4d4dffMDEF + 1, уменьшает урон от игроков-противников на 10%.
+Card Slot [1], available to all job classes except for Novices.	Слот для карты [1], доступен всем профессиям, кроме новичков.
+= Feather Beret Costume =	= Feather Beret Costume =
+^4d4dffCostume Equipment, available to all job classes.^000000	^4d4dffКостюмное снаряжение, доступно всем профессиям.^000000
+This is the end of the list.	Это конец списка.
+We exchange the ^4d4dff1Investment Certificate^000000 of Cat's Paw Merchant Group for ^4d4dff10Commemorative Coins!^000000	Мы обмениваем ^4d4dff1 инвестиционный сертификат^000000 торговой группы Кошачьей Лапы на ^4d4dff10 памятных монет!^000000
+Do you want to exchange?	Желаете обменять?
+View other items.	Посмотреть другие предметы.
+Thank you for using our service, meow!	Спасибо, что воспользовались нашей услугой, мяу!
+You don't have enough coins for Investment Certificates.	У вас не хватает монет на инвестиционные сертификаты.
+1 Investment Certificate is worth 10 coins.	1 инвестиционный сертификат стоит 10 монет.
+You've decided to view other items.	Вы решили посмотреть другие предметы.
+You have selected a list of good medicines!	Вы выбрали список хороших лекарств!
+All items listed below are worth ^4d4dff300 coins each^000000, meow!	Каждый предмет ниже стоит ^4d4dff300 монет^000000, мяу!
+Blood of Frost Giants	Blood of Frost Giants
+Core of Golem	Core of Golem
+Fairy's Tear (Stun)	Fairy's Tear (Stun)
+Fairy's Tear (Frozen)	Fairy's Tear (Frozen)
+Fairy's Tear (Sleep)	Fairy's Tear (Sleep)
+Fairy's Tear (Curse)	Fairy's Tear (Curse)
+Fairy's Tear (Petrify)	Fairy's Tear (Petrify)
+Fairy's Tear (Silence)	Fairy's Tear (Silence)
+Fairy's Tear (Blind)	Fairy's Tear (Blind)
+You have selected a list of good gifts!	Вы выбрали список хороших подарков!
+The price for each item is listed separately, meow!	Цена каждого предмета указана отдельно, мяу!
+Old Card Album -500 Coins	Old Card Album — 500 монет
+Old Purple Box -300 Coins	Old Purple Box — 300 монет
+Old Blue Box -100 Coins	Old Blue Box — 100 монет
+Jewelry Box -500 Coins	Jewelry Box — 500 монет
+Wrapped Mask -500 Coins	Wrapped Mask — 500 монет
+You have selected a nice beret decorated with feathers!	Вы выбрали красивый берет, украшенный перьями!
+We have Feather Berets and Feather Beret Costumes to which you can install cards, meow!	У нас есть Feather Beret, в которые можно вставлять карты, и Feather Beret Costume, мяу!
+Feather Beret[1] -1500 Coins	Feather Beret[1] — 1500 монет
+Feather Beret Costume -800 Coins	Feather Beret Costume — 800 монет
+Purchase a Beret	Купить берет
+It's a feather beret to which you can install cards!	Это берет с перьями, в который можно вставить карты!
+It is worth 1500 Commemorative Coins. Do you want to purchase it?	Он стоит 1500 памятных монет. Желаете купить?
+You need 1500 Commemorative Coins in order to purchase the selected item.	Чтобы купить выбранный предмет, нужно 1500 памятных монет.
+It's a feather beret costume!	Это костюмный берет с перьями!
+It is worth 800 Commemorative Coins. Do you want to purchase it?	Он стоит 800 памятных монет. Желаете купить?
+You need 800 Commemorative Coins in order to purchase the selected item.	Чтобы купить выбранный предмет, нужно 800 памятных монет.
+The preparations for changing the color of feather beret costumes are under way.	Идёт подготовка к смене цвета костюмных беретов с перьями.
+Please come back later!	Пожалуйста, приходите позже!
+Let me show you other items!	Покажу вам другие предметы!
+Do not use the exchange machine.	Не пользоваться автоматом обмена.
+This is the category of Kvasir's Rings.	Это категория Kvasir's Ring.
+You can view the description for each ring and purchase one here.	Здесь можно посмотреть описание каждого кольца и купить его.
+Trade for Kvasir's Ring (Blue)	Обменять на Kvasir's Ring (Blue)
+Trade for Kvasir's Ring (Red)	Обменять на Kvasir's Ring (Red)
+Trade for Kvasir's Ring (Green)	Обменять на Kvasir's Ring (Green)
+Trade for Kvasir's Ring (Brown)	Обменять на Kvasir's Ring (Brown)
+= Kvasir's Ring (Blue) =	= Kvasir's Ring (Blue) =
+A ring that is rumored to be filled with the power of Kvasir, a sage god. 	Кольцо, которое, по слухам, наполнено силой Kvasir, бога-мудреца. 
+^4d4dffMSP + 30. 'Snow Flip' 1Lv available^000000	^4d4dffMSP + 30. Доступно «Snow Flip» ур. 1^000000
+Accessory. Available to all job classes. Required Level: 1	Аксессуар. Доступен всем профессиям. Нужен уровень: 1
+Kvasir's Ring (Blue) can be purchased with ^4d4dff20Blood of Frost Giant and 20 Core of Golem^000000	Kvasir's Ring (Blue) можно купить за ^4d4dff20 Blood of Frost Giant и 20 Core of Golem^000000
+or ^4d4dff1Kvasir's Ring in different color and 10 Commemorative Coins!^000000	или за ^4d4dff1 Kvasir's Ring другого цвета и 10 памятных монет!^000000
+Do you want to purchase it?	Желаете купить?
+Pay with Blood and Core	Заплатить Blood и Core
+Pay with Kvasir's Ring (Red)	Заплатить Kvasir's Ring (Red)
+Pay with Kvasir's Ring (Green)	Заплатить Kvasir's Ring (Green)
+Pay with Kvasir's Ring (Brown)	Заплатить Kvasir's Ring (Brown)
+Kvasir's Ring (Blue) has been purchased.	Kvasir's Ring (Blue) куплено.
+Looks like Kvasir's Ring (Blue) can be purchased with ^4d4dff20Blood of Frost Giant and 20 Core of Golem.^000000	Похоже, Kvasir's Ring (Blue) можно купить за ^4d4dff20 Blood of Frost Giant и 20 Core of Golem.^000000
+You don't have enough items to complete the purchase. View other items.	У вас не хватает предметов для покупки. Посмотрите другие предметы.
+= Kvasir's Ring (Red) =	= Kvasir's Ring (Red) =
+^4d4dffMSP + 30. 'Peony Mamy' 1Lv available^000000	^4d4dffMSP + 30. Доступно «Peony Mamy» ур. 1^000000
+Kvasir's Ring (Red) can be purchased with ^4d4dff1Kvasir's Ring and 10 Commemorative Coins.^000000	Kvasir's Ring (Red) можно купить за ^4d4dff1 Kvasir's Ring и 10 памятных монет.^000000
+Which of the followings do you want to trade for Kvasir's Ring (Red)?	Что из перечисленного желаете обменять на Kvasir's Ring (Red)?
+Kvasir's Ring (Blue)	Kvasir's Ring (Blue)
+Kvasir's Ring (Green)	Kvasir's Ring (Green)
+Kvasir's Ring (Brown)	Kvasir's Ring (Brown)
+= Kvasir's Ring (Green) =	= Kvasir's Ring (Green) =
+^4d4dffMSP + 100. 'Sada Ear' 1Lv available^000000	^4d4dffMSP + 100. Доступно «Sada Ear» ур. 1^000000
+Kvasir's Ring (Green) can be purchased with ^4d4dff1Kvasir's Ring and 10 Commemorative Coins.^000000	Kvasir's Ring (Green) можно купить за ^4d4dff1 Kvasir's Ring и 10 памятных монет.^000000
+Kvasir's Ring (Red)	Kvasir's Ring (Red)
+= Kvasir Ring Brown =	= Kvasir Ring Brown =
+^4d4dffMSP + 100. 'Dust of Galaxy' 1Lv available^000000	^4d4dffMSP + 100. Доступно «Dust of Galaxy» ур. 1^000000
+Kvasir's Ring (Brown) can be purchased with ^4d4dff1Kvasir's Ring and 10 Commemorative Coins.^000000	Kvasir's Ring (Brown) можно купить за ^4d4dff1 Kvasir's Ring и 10 памятных монет.^000000
+One good medicine is worth 300 commemorative coins that you've raked and scraped...	Одно хорошее лекарство стоит 300 памятных монет, которые вы так старательно наскребли...
+- You have carried too much items, -	- Вы несёте слишком много предметов, -
+- Therefore unable receive any item again, -	- Поэтому больше ничего не можете получить, -
+- Please reduce your weight, -	- Пожалуйста, уменьшите вес, -
+- And come back again later! -	- И приходите позже! -
+[Designer Heidam]	[Дизайнер Хейдам]
+I am Designer Heidam, who has all kinds of cool costumes in the World.	Я дизайнер Хейдам, у меня есть всевозможные классные костюмы мира.
+If you have any Kitcoins with you, come look for Designer Heidam!	Если у вас есть Kitcoin, ищите дизайнера Хейдама!
+Exchange costume for random enchant box	Обменять костюм на шкатулку случайного зачарования
+Continue conversation	Продолжить разговор
+Though I look out of shape right now, I used to be a well known fashion model and designer!	Хоть сейчас я и не в форме, когда-то я был известной фотомоделью и дизайнером!
+Don't pity me! I am well aware of my looks, but I like who I am inside.	Не жалейте меня! Я хорошо знаю, как выгляжу, но мне нравится, какой я внутри.
+This item is useless to me! Do you have anything else?	Этот предмет мне ни к чему! У вас есть что-то другое?
+Oh, then I can exchange it for a box of costume enchantment items.	О, тогда я могу обменять его на шкатулку предметов зачарования костюмов.
+- Rummaging -	- Роется -
+Look for something else	Искать что-то другое
+Stop Exchanging	Прекратить обмен
+Oh~ Something suddenly disappeared...	О~ Что-то вдруг пропало...
+Exchange Completed.	Обмен завершён.
+Let me check you for another item to exchange...	Проверю, есть ли у вас ещё что-то для обмена...
+Meow? Where are you going?	Мяу? Куда вы?
+Guess that is all.	Наверное, это всё.
+Look more	Искать ещё
+Bye~	Пока~
+[Aver De Dosh]	[Авер Де Дош]
+Welcome to Fashion Stone!!	Добро пожаловать в Fashion Stone!!
+We take various costume items.	Мы принимаем разные костюмные предметы.
+If you want cool styling for your costume, please come to me 'Aver De Dosh'!	Если хотите классный стиль для своего костюма, приходите ко мне, «Авер Де Дош»!
+Don't forget to bring ^ff0000your own costume and costume stones^000000~	Не забудьте принести ^ff0000свой костюм и костюмные камни^000000~
+Apply enchant.	Применить зачарование.
+Please check our other upgrading services~	Посмотрите и другие наши услуги улучшения~
+Kiaaaaach!!!	Кья-а-а-ах!!!
+I hate bulging bags!	Ненавижу раздутые сумки!
+No matter how cool your costume looks, that fat bag of yours is a fashion terror you know!	Каким бы классным ни был ваш костюм, эта ваша толстая сумка — настоящий модный ужас!
+It seems you have too many items on you.	Похоже, у вас слишком много предметов.
+Come back after clearing some inventory space.	Приходите, освободив место в инвентаре.
+You must wear the costume you want to enchant.	Костюм, который хотите зачаровать, должен быть на вас.
+Then, I will be able to help you out.	Тогда я смогу вам помочь.
+This costume is currently not available for an upgrade.	Этот костюм сейчас нельзя улучшить.
+What kind of stone do you want to use for the upgrade?	Какой камень использовать для улучшения?
+Upper	Верх
+The costume can't be enhanced at this location.	Костюм в этом месте нельзя усилить.
+Hmm? You are lacking components.	Хм? Вам не хватает компонентов.
+You must have both, the costume and an enchant stone for this upgrade.	Для улучшения нужны и костюм, и камень зачарования.
+^FF0000   !!! Caution !!!^000000	^FF0000   !!! Внимание !!!^000000
+^ff0000This upgrade can fail.^000000	^ff0000Улучшение может не удаться.^000000
+^ff0000If the item already has an enchant, it will be reset and only the costume will be returned.^000000	^ff0000Если на предмете уже есть зачарование, оно сбросится, и вернётся только костюм.^000000
+^FF0000Are you sure about upgrading this item?^000000	^FF0000Вы уверены, что хотите улучшить этот предмет?^000000
+Wow... Elegance!!	Ого... Элегантность!!
+This is perfect... Wow!	Это совершенно... Ого!
+History is known for failure...	История известна неудачами...
+Just like the history of fashion...	Как и история моды...
+Sorry...to disappoint you..~ LoL.	Простите...что разочаровал..~ LoL.
+[Lace La Zard]	[Лейс Ла Зард]
+My name is Lace La Zard who will make your 'Power Shoulder' dream come true.	Меня зовут Лейс Ла Зард, я осуществлю вашу мечту о «Power Shoulder».
+Bring your ^ff0000Costume Garment^000000 and ^ff0000Garment Stone^000000, I will complete the perfect upgrade for you.!	Принесите ^ff0000костюмный плащ^000000 и ^ff0000камень для плаща^000000, и я выполню идеальное улучшение.!
+I found this formula while working on my own humble body upgrading!	Я нашёл эту формулу, работая над улучшением собственного скромного тела!
+Yes? Do you want to keep looking?	Да? Хотите смотреть дальше?
+Well... Your heavy shoulder doesn't seem capable for an upgrade...!	Что ж... Ваше тяжёлое плечо, похоже, не готово к улучшению...!
+Don't be so cruel to your shoulder!	Не будьте так жестоки к своему плечу!
+Put the garment on your shoulder.	Наденьте плащ на плечо.
+I need to have a look at it before I can tell if it's worth to be upgraded..	Мне нужно на него взглянуть, прежде чем сказать, стоит ли его улучшать..
+I need to have a look at it to check for upgrading posibility..	Мне нужно на него взглянуть, чтобы проверить возможность улучшения..
+Great!! I'm fully ready for this upgrade!!	Отлично!! Я полностью готов к этому улучшению!!
+^ff0000Are you sure about upgrading this item?^000000	^ff0000Вы уверены, что хотите улучшить этот предмет?^000000
+Beautiful!!	Прекрасно!!
+Did I really made this myself?!!!	Неужели я правда сделал это сам?!!!
+Oh no!	О нет!
+Crash!!!!! I cannot show this failure to the world!!!	Трах!!!!! Я не могу показать эту неудачу миру!!!
+[Heart Merchant]	[Торговец сердцами]
+Hello! I see you are an adventurer who gives your heart to traveling, uses a boat to sail across the continent, and enjoys the thrill of danger!	Привет! Вижу, вы искатель приключений, который отдаёт сердце странствиям, пересекает континент на лодке и любит острые ощущения опасности!
+Why are you exchanging it?	Зачем вы это обмениваете?
+Are you curious about that? I'm a merchant. Buying and selling things is my fate, whether it's related to one's life or death. Do you think I'm going to miss this opportunity to make money? I make money, and the living get a leeway from the pain of death. Isn't that a good deal?	Интересно? Я торговец. Покупать и продавать — моя судьба, касается ли это жизни или смерти. Думаете, я упущу шанс заработать? Я зарабатываю, а живые получают передышку от боли смерти. Разве не выгодная сделка?
+Hm~ What do you think? Isn't it a fair trade? Do you want to always worry about time? It's a must-have for adventurers who enjoy breathtaking adventures.	Хм~ Что скажете? Разве не честный обмен? Хотите вечно волноваться о времени? Это вещь, без которой не обойтись искателям приключений, любящим захватывающие приключения.
+Yeah, yeah. Good decision. It's better to exchange it for a better one, isn't it?	Да, да. Хорошее решение. Лучше обменять на что-то получше, правда?
+Shall we exchange it now?	Обменяем сейчас?
+Exchange it please!	Обменяйте, пожалуйста!
+I don't want to exchange it.	Я не хочу обменивать.
+Hm? Are you not interested? This is a great product, and it's really good for someone like you. But if you don't want to protect your live, I won't force you either.	Хм? Вам не интересно? Это отличный товар, и для таких, как вы, правда очень полезный. Но если не хотите беречь свою жизнь, я тоже не буду заставлять.
+Like I said, ^0000cdyou can only exchange up to 10^000000 at a time. Check the quantity again.	Как я говорил, ^0000cdза раз можно обменять не более 10^000000. Проверьте количество ещё раз.
+This is a great deal! Adventurer, it's a must-have item for people like you who ventures in dangerous places!	Это отличная сделка! Искатель приключений, для таких, как вы, кто ходит в опасные места, это обязательная вещь!
+If you become interested in it, be sure to come back for the exchange. Okay?	Если заинтересуетесь, обязательно возвращайтесь для обмена. Хорошо?
+Vending Machine for Novices.	Торговый автомат для новичков.
+There are many buttons.	Здесь много кнопок.
+[Trade Novice Gears]	[Обмен снаряжения новичка]
+Novice Eggshell can be exchanged into Criatura Hair Coupon for changing your hairstyle.	Novice Eggshell можно обменять на Criatura Hair Coupon для смены причёски.
+Exchange all Novice equipments into coupons.	Обменять всё снаряжение новичка на купоны.
+Select continue to proceed.	Выберите «продолжить», чтобы продолжить.
+The trade was interrupted.	Обмен прерван.
+Exchanging all equipment into coupons.	Обмениваю всё снаряжение на купоны.
+[Pet Groomer]	[Грумер питомцев]
+Hello! Do you need some Q-Pet food?	Привет! Нужен корм для Q-Pet?
+Or maybe some accessories to decorate your Q-Pet?	Или, может, аксессуары, чтобы украсить Q-Pet?
+There is also a Q-Pet taming item!	Есть и предмет для приручения Q-Pet!
+Buy Pet Food.	Купить корм для питомца.
+Exchange Q-Pet Related Supplies.	Обменять принадлежности для Q-Pet.
+I'll come next time	Приду в следующий раз
+Okay, please buy it yourself.	Хорошо, покупайте сами.
+Okay, let's barter.	Хорошо, поменяемся.
+Okay, come back whenever you want.	Хорошо, приходите в любое время.
+[Quiver Maker]	[Мастер колчанов]
+You have too many things with you.	У вас слишком много вещей.
+Make some space in your inventory and come back. I'll tell you something interesting.	Освободите место в инвентаре и приходите. Я расскажу вам кое-что интересное.
+You seem worn out with all that stuff.	Похоже, вы совсем измотаны со всем этим добром.
+Mora villagers ask what good quivers are. They just don't know how the world works.	Селяне Mora спрашивают, зачем нужны колчаны. Они просто не знают, как устроен мир.
+No wonder they don't know a thing about quivers - spreading jam over leaves all day long.	Не удивительно, что они ничего не смыслят в колчанах — целыми днями мажут джем на листья.
+Finally, someone has appeared who knows the true value of a quiver. I will do it for those who know its worth.	Наконец появился кто-то, кто знает истинную цену колчана. Я сделаю это для тех, кто знает ему цену.
+At last someone appreciates a quiver!	Наконец кто-то ценит колчан!
+I can make Elven Quivers and Hunting Quivers.	Я могу сделать Elven Quiver и Hunting Quiver.
+Which do you need?	Что вам нужно?
+An Elven Quiver	Elven Quiver
+A Hunting Quiver	Hunting Quiver
+I don't need a quiver.	Мне не нужен колчан.
+You can buy arrows off the tool merchant next to me.	Стрелы можно купить у торговца припасами рядом со мной.
+I don't sell ordinary arrows. These are artisan arrows that can only be purchased here. Would you really recognize its worth, right?	Я не продаю обычные стрелы. Это мастерские стрелы, которые можно купить только здесь. Вы ведь оцените их стоимость, правда?
+An arrow may be thin and light, but carrying hundreds and thousands of arrows is like carrying a whole log.	Стрела, может, и тонкая и лёгкая, но нести сотни и тысячи стрел — всё равно что нести целое бревно.
+But when you have quivers, you can put arrows in them and save weight and space.	Но с колчанами можно положить в них стрелы и сэкономить вес и место.
+If you're interested in one, I'll stitch one up for you.	Если интересно, я сошью вам один.
+Are you interested in using a quiver? It's really convenient!	Интересует колчан? Это правда удобно!
+Trade all the arrows you have	Обменять все стрелы, что есть
+Get only one quiver	Получить только один колчан
+Don't trade	Не обменивать
+Trade?	Обменять?
+Trade	Обменять
+Hey, you don't doubt my skills, do you?	Эй, вы ведь не сомневаетесь в моих умениях?
+I said I'd accept human coins just for you, and you still don't want to spend the money?	Я сказал, что приму человеческие монеты только ради вас, а вы всё равно не хотите тратить деньги?
+You really don't expect to get your hands on a masterpiece for nothing, do you?	Вы ведь правда не надеетесь получить шедевр даром?
+Hey, here you are.	Эй, вот, пожалуйста.
+There is ^3131FFsomething you need to know^000000 - try to remember it.	Есть ^3131FFкое-что, что вам нужно знать^000000, — постарайтесь запомнить.
+^FF0000You can't use quivers when your encumbrance is over 70%.^000000	^FF0000Колчанами нельзя пользоваться, когда нагрузка выше 70%.^000000
+You'd better keep that in mind, or you might be in trouble later.	Лучше помните об этом, иначе потом могут быть проблемы.
+- after you lose some weight. -	- когда уменьшите вес. -
+If you bring me 3	Если принесёте мне 3
+Oridecon or Elunium	Oridecon или Elunium,
+I can exchange them for	я могу обменять их на
+Bradium or Carnium.	Bradium или Carnium.
+Just give me 50,000z.	Только дайте мне 50,000z.
+Oridecon to Bradium.	Oridecon на Bradium.
+Elunium to Carnium.	Elunium на Carnium.
+Purified Bradium to Carnium.	Purified Bradium на Carnium.
+Refining with Refined Bradium	Заточка с Refined Bradium
+can be a little expensive.	может быть немного дорогой.
+I can exchange it for some Carnium.	Я могу обменять его на Carnium.
+Take it and use it well.	Берите и пользуйтесь на здоровье.
+You better not be trying	Лучше не пытайтесь
+to cheat me because you	меня обмануть, потому что у вас
+don't have enough money	не хватает денег
+[Equipment Reform PR Agent]	[Агент реформы снаряжения]
+Hello, adventurer!	Привет, искатель приключений!
+Are you unhappy with your equipment now?	Вы недовольны своим снаряжением?
+Don't you want to try a new modification than just any other normal method?	Не хотите попробовать новую модификацию вместо любого обычного способа?
+Join the Regenschirm Institute!	Присоединяйтесь к институту Regenschirm!
+Listen to the explanation.	Выслушать пояснение.
+Good! Other facilities in the institute are confidential and are not accessible, so we will guide you on a special path where you outsiders can enter!	Отлично! Другие помещения института засекречены и недоступны, так что мы проведём вас особым путём, которым могут пройти посторонние!
+All around the world research is being conducted at the Regenschirm Institute to modify weapons, armor, accessories and other equipment items...	По всему миру в институте Regenschirm ведутся исследования модификации оружия, брони, аксессуаров и другого снаряжения...
+We're still collecting data and researching modifications, so we need a lot of adventurer's equipment to increase our modification research.	Мы ещё собираем данные и исследуем модификации, так что нам нужно много снаряжения искателей приключений, чтобы расширить исследования.
+Research is ongoing, so please look forward to the addition of multiple new equipment as soon as it is completed!	Исследования продолжаются, так что ждите новое снаряжение, как только они будут завершены!
+If you're interested later, come back!	Если позже заинтересуетесь, возвращайтесь!
+[Rental Items Manager]	[Менеджер проката]
+^4d4dffWe offer various battlegears that you can use in the regions of Gloria and Kafragarten based on the rules of Siege Battle TE.^000000	^4d4dffМы предлагаем разное боевое снаряжение для регионов Gloria и Kafragarten по правилам Siege Battle TE.^000000
+^4d4dffWe provide 1-day rental periods for free.^000000	^4d4dffМы предоставляем прокат на 1 день бесплатно.^000000
+However, the provided rental items ^4d4dffwill not be effective outside the Siege Battle TE area.^000000	Однако арендованные предметы ^4d4dffне действуют вне зоны Siege Battle TE.^000000
+^4d4dffYou have to be Lv 40 or higher in order to rent an item.^000000	^4d4dffЧтобы арендовать предмет, нужно иметь уровень 40 или выше.^000000
+Select the desired equipment.	Выберите нужное снаряжение.
+Here is a list of rental items and descriptions.	Вот список предметов для проката с описаниями.
+Come back anytime then.	Тогда приходите в любое время.
+We offer various battlegears that you can use in the regions of Gloria and Kafragarten based on the rules of Siege Battle TE.	Мы предлагаем разное боевое снаряжение для регионов Gloria и Kafragarten по правилам Siege Battle TE.
+I'm sorry but your job class is not allowed to participate in Siege Battles TE.	Извините, но ваша профессия не может участвовать в Siege Battle TE.
+I'm afraid I can't offer any items to you.	Боюсь, я не могу предложить вам предметы.
+You already have too many items to receive a new rental equipment.	У вас уже слишком много предметов, чтобы получить новое арендованное снаряжение.
+Select the desired item.	Выберите нужный предмет.
+^4d4dffThis item is effective for the next 24 hours^000000 and after that it expires.	^4d4dffЭтот предмет действует следующие 24 часа^000000, а потом пропадает.
+Do you need anything else?	Вам ещё что-то нужно?
+[Refine Master]	[Мастер заточки]
+I'm a specialist	Я специалист
+for refining items,	по заточке предметов,
+but I don't work anymore.	но уже не работаю.
+I'll go on my way.	Я пойду своей дорогой.
+Hmm... this makes me curious.	Хм... мне аж интересно.
+Take care, adventurer.	Берегите себя, искатель приключений.
+Actually, I sometimes provide refine services for adventurers with a ^006400Refine Ticket^000000...	На самом деле я иногда затачиваю предметы для искателей приключений с ^006400Refine Ticket^000000...
+Bye bye~!	Пока~!
+I can refine an item up to the ^006400same level as your ticket^000000.	Я могу заточить предмет до ^006400того же уровня, что и ваш билет^000000.
+You don't have to worry! There's no chance of breaking your item.	Не волнуйтесь! Предмет не сломается.
+Refine item with ticket.	Заточить предмет по билету.
+You can come again later.	Можете прийти позже.
+Which equipment would you like to refine?	Какое снаряжение желаете заточить?
+You have to equip the item you want to refine.	Предмет, который хотите заточить, должен быть на вас.
+This item is impossible to refine.	Этот предмет невозможно заточить.
+See you later!	До встречи!
+Please check again.	Пожалуйста, проверьте ещё раз.
+^8B4513This item is already refined as much as your deed.^000000	^8B4513Этот предмет уже заточен до уровня вашего билета.^000000
+Please come along with an item refined less than your ticket.	Пожалуйста, приходите с предметом, заточенным меньше, чем ваш билет.
+May I proceed?	Можно продолжить?
+Oh, you changed your mind.	О, вы передумали.
+As you wish!	Как пожелаете!
+I have my own special way to refine...	У меня свой особый способ заточки...
+.......ka boom!	.......бабах!
+Error!	Ошибка!
+Please report this.	Пожалуйста, сообщите об этом.
+Do you think I'm stupid?!	Вы думаете, я дурак?!
+You switched the item while I wasn't looking! Get out of here!	Вы подменили предмет, пока я не смотрел! Вон отсюда!
+Alright, here it is~	Хорошо, вот он~
+You look GREAT!	Вы ОТЛИЧНО выглядите!
+Farewell~!	Прощайте~!
+[Crewman]	[Матрос]
+Hey, have you heard of a place called Brasilis?	Эй, ты слышал о месте под названием Brasilis?
+It's a tropical city that's hot like the desert but also rainy. It is a very mysterious place.	Это тропический город, жаркий, как пустыня, но и дождливый. Очень загадочное место.
+We recently found a new ocean route to get there easily.	Недавно мы нашли новый морской путь, чтобы легко туда добраться.
+It's just 10,000 zeny for a round trip! So do you want to go?	Всего 10,000 zeny за поездку туда и обратно! Ну что, поедешь?
+Take me to Brasilis!	Отвези меня в Brasilis!
+I'll stay here.	Я останусь здесь.
+Cool~!! Let's go~!	Класс~!! Поехали~!
+I said 10,000 zeny.	Я же сказал, 10,000 zeny.
+Well if you're ever interested, let me know and I can take you there.	Что ж, если когда-нибудь заинтересуешься, скажи мне, и я тебя туда отвезу.
+My ship is going to back to Alberta, do you want to join us?	Мой корабль возвращается в Alberta, хочешь с нами?
+Not yet~.	Пока нет~.
+I sure do miss home.	Я так скучаю по дому.
+Ok, suit yourself. We'll see you when we get back then.	Ладно, как знаешь. Увидимся, когда вернёмся.
+:: Art Museum ::	:: Художественный музей ::
+:: Verass Monument ::	:: Памятник Verass ::
+:: Market ::	:: Рынок ::
+- For your Potions and Weaponry -	- Зелья и оружие -
+:: Jungle Cable ::	:: Канатная дорога в джунглях ::
+- Not for the faint of heart -	- Не для слабонервных -
+:: Brasilis Hotel ::	:: Отель Brasilis ::
+Come~come~	Подходите~подходите~
+Ice cream is the perfect snack for a hot day~	Мороженое — идеальная закуска в жаркий день~
+It's just ^3355FF100 Zeny^000000~	Всего ^3355FF100 Zeny^000000~
+Ice Cream~	Мороженое~
+Get 'yer Ice Cream!	Покупайте мороженое!
+Give me one!	Дайте одно!
+Ice Cream?	Мороженое?
+Since there are so many people want to get a cool ice cream you can order only 5 at a time.	Так как желающих холодного мороженого так много, за раз можно заказать только 5.
+So how many d'ya want?	Так сколько хочешь?
+None?	Ни одного?
+Fine get outta the way, I have customers to serve.	Ну тогда отойди, мне нужно обслуживать клиентов.
+Wow.	Ого.
+You ordered too much.	Ты заказал слишком много.
+If you eat over 5 you might need to fight with a monster in your stomach. Calm down buddy.	Если съешь больше 5, придётся сражаться с монстром в желудке. Успокойся, приятель.
+Dood~! You don't have enough money.	Чувак~! У тебя не хватает денег.
+It's only ^3355FF100 Zeny^000000~ Seriously!	Это всего ^3355FF100 Zeny^000000~ Серьёзно!
+You seem to have too much stuff.	Похоже, у тебя слишком много вещей.
+Lighten your pack before buying this.	Облегчи рюкзак, прежде чем покупать.
+'Ice cream is...	«Мороженое — это...
+Wait, don't you know	Постой, ты не знаешь,
+what Ice Cream is?	что такое мороженое?
+What rock have you	Под каким камнем ты
+been living under?	жил?
+I'm not going to even start with how weird that sounds.	Даже не начну говорить, как странно это звучит.
+Anyway, get 'yer Ice Cream right here while it's nice and cold.	Как бы то ни было, покупай мороженое здесь, пока оно вкусное и холодное.
+Don't miss your chance to eat the greatest Ice Cream in all the land~!	Не упусти шанс попробовать лучшее мороженое во всём краю~!
+[Food Provider]	[Поставщик еды]
+The Manuk family subsists mostly on refining Gray Hollows that were burried a long time ago deep down under the ground.	Семья Manuk живёт в основном очисткой Gray Hollow, давно похороненных глубоко под землёй.
+Gdiios duuie Dssoas pogggd fdrul fdddoweet	Gdiios duuie Dssoas pogggd fdrul fdddoweet
+[Injured Manuk Soldier]	[Раненый солдат Manuk]
+I can't absorb Bradium Essence anymore because of my fatal injury.	Я больше не могу поглощать эссенцию Bradium из-за смертельного ранения.
+Those wicked fairies attacked me and left me like this.	Эти коварные феи напали на меня и оставили таким.
+I wish I could kill all the fairies...	Если бы я мог перебить всех фей...
+[Injured Manuk Soldier	[Раненый солдат Manuk
+Bhiio aaas dgwer fdds rrrrrpppp Ee	Bhiio aaas dgwer fdds rrrrrpppp Ee
+Foi dsddff gggeeeerr pqowe	Foi dsddff gggeeeerr pqowe
+[Anxious Soldier]	[Встревоженный солдат]
+Hurry, I am in big trouble. I lost all the Manuk Coins. I think I dropped them somewhere on the snowfield. Gosh, I saw them right before I fell asleep!	Скорее, у меня большая беда. Я потерял все Manuk Coin. Наверное, обронил где-то на снежном поле. Боже, я ведь видел их прямо перед тем, как уснул!
+Qosi dhhui rffd poaner ouh.	Qosi dhhui rffd poaner ouh.
+[Piom]	[Пиом]
+As our wi nueo woud bus	As our wi nueo woud bus
+Gw pii rooop pishe	Gw pii rooop pishe
+Fw iusbn podim bn usow 	Fw iusbn podim bn usow 
+Psbh io whe pasn jd	Psbh io whe pasn jd
+[Benknee]	[Бенкни]
+Are you a human?	Ты человек?
+If you are human, you shouldn't be here.	Если ты человек, тебе здесь не место.
+Jotunheim is a blessed and sacred place.	Jotunheim — благословенное и священное место.
+We, Saphas will be standing with our own feet.	Мы, сафы, будем стоять на собственных ногах.
+And rise against oppression!	И восстанем против гнёта!
+Bdf sdio hs ioq	Bdf sdio hs ioq
+Wfn is ao ps od jd	Wfn is ao ps od jd
+No pip dd dow hso le	No pip dd dow hso le
+Wsd oup nc xkh d	Wsd oup nc xkh d
+Rww o jsd sp	Rww o jsd sp
+Yd aihd oa sd s dd	Yd aihd oa sd s dd
+We, Saphas are always together!	Мы, сафы, всегда вместе!
+Wherever we are. We are always connected to each other.	Где бы мы ни были. Мы всегда связаны друг с другом.
+I don't know where you are from but, you should learn our spirits.	Не знаю, откуда ты, но тебе стоит перенять наш дух.
+Ng go oois yus dd	Ng go oois yus dd
+You ii iaao nfb ud	You ii iaao nfb ud
+Wqq ifn isp did	Wqq ifn isp did
+Uy ydf sd fs wee	Uy ydf sd fs wee
+Mgg gf fs d ff	Mgg gf fs d ff
+[Galtun]	[Галтун]
+Recently, tiny things have been flying around.	В последнее время вокруг летают какие-то крошечные штуки.
+I am not sure if they are flies or not.	Не знаю, мухи это или нет.
+But it is very annoying.	Но это очень раздражает.
+They can only use their small magic from a long distance.	Они могут лишь колдовать своей мелкой магией издалека.
+But I can kick them off quickly.	Но я могу быстро их отбросить.
+They are so bothersome. But I better not waste my time with them.	Они такие надоедливые. Но лучше не тратить на них время.
+Ya sda sdou sh dbi	Ya sda sdou sh dbi
+Av bu dgs ldo gp gf 	Av bu dgs ldo gp gf 
+Jg gfs dsd fw eerr 	Jg gfs dsd fw eerr 
+Mb ih ids oj fd	Mb ih ids oj fd
+Pg sdf dd sd fff	Pg sdf dd sd fff
+Bq wer jfsd fsd ut yy	Bq wer jfsd fsd ut yy
+Nx cxd fsd fs df 	Nx cxd fsd fs df 
+I can relax now that we have those piles of Bradium.	Теперь, когда у нас эти кучи Bradium, можно расслабиться.
+But I am also worried that we can spend them in a short time.	Но я также боюсь, что мы потратим их за короткое время.
+Bu iu bus sfi a sd	Bu iu bus sfi a sd
+Zsd dwo uf sh osad 	Zsd dwo uf sh osad 
+Qdf aih fas io d hoas	Qdf aih fas io d hoas
+Nas d iy as di	Nas d iy as di
+Huh? Who?? Who are you??	А? Кто?? Кто ты??
+Oh, you are not a fairy.	О, ты не фея.
+I thought you were a fairy thing.	Я думал, ты одна из тех фей.
+Anyway, who are you? Can you speak?	Как бы то ни было, кто ты? Ты умеешь говорить?
+Bao j pj a sd	Bao j pj a sd
+Gi oh as d	Gi oh as d
+Ya sd Yrt sd ad	Ya sd Yrt sd ad
+Bq we ojj jd	Bq we ojj jd
+I'll never forget the deep-rooted rancor against those traitors.	Я никогда не забуду глубокую злобу на тех предателей.
+I remember how our ancestors died.	Я помню, как погибли наши предки.
+I swear that I would avenge them.	Клянусь, что отомщу за них.
+First, I'll kick those bastards.	Сначала я раскидаю тех мерзавцев.
+Those flying little things bother me so much.	Эти летающие мелкие штуки мне так надоели.
+Vio hs pf I aps	Vio hs pf I aps
+Vs ou oas de ee	Vs ou oas de ee
+Bzi sh da opd	Bzi sh da opd
+Mc oju asop dj a ps	Mc oju asop dj a ps
+Be juas da sd	Be juas da sd
+Eoj ssr owq w e 	Eoj ssr owq w e 
+Wps dj i ao sj daasd asd	Wps dj i ao sj daasd asd
+Our lives exist for Saphas.	Наша жизнь существует для сафов.
+On the other hand,	С другой стороны,
+Saphas lives exist for me.	жизнь сафов существует для меня.
+Hum hahaha!	Хм, ха-ха-ха!
+Wherever we are!	Где бы мы ни были!
+Cheer for Saphas!	Слава сафам!
+Esd fas hdi as sp ad osd	Esd fas hdi as sp ad osd
+Ns id pie sj idf	Ns id pie sj idf
+Rto osd ps ad 	Rto osd ps ad 
+Mi sho oo pesd	Mi sho oo pesd
+N sd sou as d 	N sd sou as d 
+Ma asd psh ds ii 	Ma asd psh ds ii 
+Qso uf lj dhis id	Qso uf lj dhis id
+I will devote myself to	Я посвящу себя
+protect my family and Saphas.	защите семьи и сафов.
+That is all I want...	Больше мне ничего не нужно...
+Mr ishh qw e ee	Mr ishh qw e ee
+Baa eou sh ua sd	Baa eou sh ua sd
+Up idhs ish dk I jsd	Up idhs ish dk I jsd
+Human, you think our battle is stupid, don't you?	Человек, ты думаешь, наша битва глупая, правда?
+And a waste of time?	И пустая трата времени?
+But it is really depends on this war whether we can survive or not.	Но от этой войны правда зависит, выживем ли мы.
+Nsa dhi pao sdi a jp das	Nsa dhi pao sdi a jp das
+Uaa as iijds kn sdg f	Uaa as iijds kn sdg f
+Bzi hd sia pasd 	Bzi hd sia pasd 
+Es do ja pda sj d	Es do ja pda sj d
+Bs oju lujdi ni sdgf g 	Bs oju lujdi ni sdgf g 
+Us id jd nai dh	Us id jd nai dh
+[Worker]	[Рабочий]
+It is dangerous if the valve is not checked properly every day.	Опасно, если вентиль каждый день не проверять как следует.
+In fact, there was an incident.	На самом деле был один случай.
+It gives me the creeps just thinking about it.	Аж жутко, как подумаю.
+Gs df o aj ud pa	Gs df o aj ud pa
+N sd asw ewt jj 	N sd asw ewt jj 
+Ud aso pda s 	Ud aso pda s 
+What!! Wh.. Oh... I... I didn't fall asleep!!	Что!! Ч.. О... Я... Я не уснул!!
+Let's get back to work... that's right work...	Вернёмся к работе... именно так, к работе...
+Ns ad jai osd	Ns ad jai osd
+Rt odj as jo dp as	Rt odj as jo dp as
+Hmm... It's working just fine... No probems at all...	Хм... Работает отлично... Никаких проблем...
+Mou ii ros oa d d 	Mou ii ros oa d d 
+My eyesight is getting weaker these days.	В последнее время моё зрение слабеет.
+Yw I eus ia d ap s	Yw I eus ia d ap s
+Isn't this fabulous?	Разве не чудесно?
+R tt osj dj d	R tt osj dj d
+It is fortunate to have lots of fine quality Bradium today.	Повезло, что сегодня много качественного Bradium.
+This is all that is left for us.	Это всё, что у нас осталось.
+Qw eI hs pado as d p 	Qw eI hs pado as d p 
+Too fn ish d fd	Too fn ish d fd
+[Manuk Galtun]	[Галтун Manuk]
+Here is Manuk where the Sapha who is descendant of Hwergelmir lives.	Это Manuk, где живут сафы, потомки Hwergelmir.
+Zd sng pps fsr	Zd sng pps fsr
+To osn dia fg gh gh	To osn dia fg gh gh
+[Manuk Piom]	[Пиом Manuk]
+Galtuns are brave Sapha warriors.	Галтуны — отважные воины сафов.
+I am a Piom class which is general labor.	Я из класса пиомов, то есть обычных рабочих.
+By virtue of the braveness of the Galtun, we can stand for a long time from the diversions of the Laphine.	Благодаря отваге галтунов мы долго выдерживаем диверсии лафинов.
+We always appreciate their efforts.	Мы всегда ценим их усилия.
+H dn i sid p sd 	H dn i sid p sd 
+Nd isjd sapd j s id	Nd isjd sapd j s id
+Bsi o ps dkm jgf	Bsi o ps dkm jgf
+Eo oo ptr n sid	Eo oo ptr n sid
+My leg...	Моя нога...
+It's time to already.	Уже пора.
+Fn is d id 	Fn is d id 
+Yon sdi dh so dps	Yon sdi dh so dps
+Hey, Be careful!	Эй, осторожно!
+This mineral is Bradium which is the life of our tribe.	Этот минерал — Bradium, жизнь нашего племени.
+If you don't handle the stone carefully, you'll be in trouble!	Если обращаться с камнем неосторожно, будут проблемы!
+Bmm ish di sd	Bmm ish di sd
+Fii sd ani s a d s k ds 	Fii sd ani s a d s k ds 
+Ti h is so so pd	Ti h is so so pd
+[Manuk Benknee]	[Бенкни Manuk]
+Can you see that statue?	Видишь ту статую?
+He's the Hwergelmir, who is like a legend for us Sapha.	Это Hwergelmir, он для нас, сафов, как легенда.
+He was a real majestic and brave man.	Он был поистине величественным и отважным.
+Ys oadj oa s d	Ys oadj oa s d
+Bni ii osd jo as das	Bni ii osd jo as das
+Qa oj df isd oo o	Qa oj df isd oo o
+[Young Villager]	[Молодой селянин]
+It's past the time of our date, why isn't she here yet!!?	Время нашего свидания прошло, почему её до сих пор нет!!?
+[Asd]	[Asd]
+Ywo di pi butfs oui Afbsu 	Ywo di pi butfs oui Afbsu 
+[Mechanic]	[Механик]
+Alien races are not allowed to enter.	Чужим расам вход запрещён.
+It's very dangerous here, please don't come any closer.	Здесь очень опасно, пожалуйста, не подходите ближе.
+[Asoui]	[Asoui]
+Fs iua sdjosow ww 	Fs iua sdjosow ww 
+Adds wwpq iusnd 	Adds wwpq iusnd 
+Hmm, it smells delicious.	Хм, вкусно пахнет.
+It should be time to turn it around now.	Пора уже переворачивать.
+Hardrock Mammoth steak should be eaten slightly raw!	Стейк из Hardrock Mammoth нужно есть слегка сырым!
+[Tee]	[Tee]
+As woue dpi sha we	As woue dpi sha we
+Two psie bu le	Two psie bu le
+Tr sdou powee wwee 	Tr sdou powee wwee 
+Chef Cook, how many plates should I put down?	Шеф-повар, сколько тарелок поставить?
+We pishd bugs ouwwe iro 	We pishd bugs ouwwe iro 
+[Scientist]	[Учёный]
+Is there only one way we can survive..?	Неужели у нас лишь один способ выжить..?
+[Apti]	[Apti]
+Dso piey pioit ioep 	Dso piey pioit ioep 
+[Moscovia P.R. Officer]	[Представитель Moscovia]
+Moscovia! Do you know Moscovia?	Moscovia! Ты знаешь Moscovia?
+the paradise spreading on the endless seas...	рай, раскинувшийся среди бескрайних морей...
+Welcome to Moscovia	Добро пожаловать в Moscovia
+It's adventurous and mystic.	Она полна приключений и тайн.
+About Moscovia...	О Moscovia...
+Go to Moscovia.	Отправиться в Moscovia.
+Moscovia is a beautiful kingdom	Moscovia — прекрасное королевство
+on an island located north of Rune	на острове к северу от Rune
+Midgarts.	Midgarts.
+I'm sure that you will be	Уверена, вас
+absolutely fascinated	непременно очаруют
+by Moscovia's beautiful scenery	прекрасные виды Moscovia
+and gorgeous palace.	и роскошный дворец.
+Now that our long winter has	Теперь, когда наша долгая зима
+passed,	прошла,
+I'm happy that I can now show you	я рада, что могу показать вам
+our gorgeous hometown.	наш чудесный родной город.
+If you feel like visiting Moscovia	Если хотите посетить Moscovia,
+take the chance now!	пользуйтесь случаем сейчас!
+I'll help you to have a nice trip	Я помогу вам хорошо съездить
+to Moscovia!	в Moscovia!
+Ok then, let us start now.	Что ж, тогда отправляемся.
+You should pay me 10,000 zeny	Чтобы поехать в Moscovia,
+to go to Moscovia.	нужно заплатить мне 10,000 zeny.
+But when you come back,	Но возвращаться
+you don't have to pay.	бесплатно.
+Can we leave now?	Можем отправляться?
+If you're too busy now,	Если сейчас вы слишком заняты,
+please tell me again whenever you want.	скажите мне снова, когда захотите.
+I'm always ready to guide anyone to Moscovia.	Я всегда готова проводить кого угодно в Moscovia.
+I'm sorry but you don't have	Простите, но сейчас у вас
+enough zeny now	не хватает zeny
+You need 10,000 zeny	Чтобы поехать в Moscovia,
+to go to Moscovia	нужно 10,000 zeny
+Ok then, we're leaving now.	Что ж, отправляемся.
+Do you have good memories from Moscovia?	У вас остались хорошие воспоминания о Moscovia?
+A ship is now leaving	Корабль сейчас отплывает
+for Rune Midgarts.	в Rune Midgarts.
+Return to Alberta	Вернуться в Alberta
+If you want to see more	Если хотите увидеть больше,
+please take your time.	не спешите.
+Please come and visit soon.	Пожалуйста, приезжайте ещё.
+Ok then, Let's get going.	Что ж, поехали.
+Our dear Csar Alexsay III is in the palace.	Наш дорогой царь Алексей III во дворце.
+He rules over Moscovia.	Он правит Moscovia.
+Please be careful not to cause him any trouble.	Пожалуйста, остерегайтесь доставить ему хлопот.
+Please be silent or the Csar will be angry.	Пожалуйста, тише, иначе царь разгневается.
+[Exhausted Fairy]	[Измождённая фея]
+Wait, don't come any closer. I can't stand your smell, it makes me feel dizzy.	Постой, не подходи ближе. Не выношу твоего запаха, от него кружится голова.
+OdesKoUor Ko NuffSharUden Ko CyaVenah An NudNuffser An KoRivehAdor Mu LarseorAnu O DorNe	OdesKoUor Ko NuffSharUden Ko CyaVenah An NudNuffser An KoRivehAdor Mu LarseorAnu O DorNe
+[Kalua]	[Калуа]
+You don't look sophisticated, but I think you are better than those uncivilized guys who are around the snowfield.	Ты не похож на утончённого, но, думаю, ты лучше тех неотёсанных, что слоняются по снежному полю.
+AlahCyamah U MeKoser Ir TimaurRiveh Di LarsRasTi Di AgolKones Or AlahUdenAndu Ee FusRe	AlahCyamah U MeKoser Ir TimaurRiveh Di LarsRasTi Di AgolKones Or AlahUdenAndu Ee FusRe
+[Flowa]	[Флова]
+No offense, I was not looking at you with sympathy.	Без обид, я не смотрела на тебя с сочувствием.
+I just wondered how you could walk with that heavy body...	Мне просто интересно, как ты можешь ходить с таким тяжёлым телом...
+AnuFuloUor Ko CyaWosnes Ha WosAnuAsh O WosDuAno O 	AnuFuloUor Ko CyaWosnes Ha WosAnuAsh O WosDuAno O 
+FuloAndueo Ie WosGothLars Ee Tinarmaur Or AlahnahVa Or narAnuFulo So KoCya	FuloAndueo Ie WosGothLars Ee Tinarmaur Or AlahnahVa Or narAnuFulo So KoCya
+[Fairy]	[Фея]
+It is shame that I have to	Стыдно, что мне приходится
+cope with those fat beasts.	иметь дело с этими толстыми зверями.
+I am just too delicate to fight with them.	Я слишком хрупкая, чтобы с ними сражаться.
+RiniHirDieb Ie nahImanMe Di Mush	RiniHirDieb Ie nahImanMe Di Mush
+mahnarAsh So HirAnMod O Ras	mahnarAsh So HirAnMod O Ras
+neaLoDath Ha KoRivehWha So Thusnea	neaLoDath Ha KoRivehWha So Thusnea
+Huh? You are a human.	А? Ты человек.
+You are better than those fat Saphas, but still you are not a beautiful thing also.	Ты лучше тех толстых сафов, но всё равно не красавчик.
+How did you find this wonderful place?	Как ты нашёл это чудесное место?
+This is a sophisticated place.	Это изысканное место.
+I don't think you can be here with us.	Не думаю, что тебе можно быть здесь с нами.
+ImanAnuUor Yee NeUorVer Ir RivehAshOsa	ImanAnuUor Yee NeUorVer Ir RivehAshOsa
+AdorserHir er OsaAlahAno Mu RivehDath	AdorserHir er OsaAlahAno Mu RivehDath
+LarsFuloSar Yu VilGotheor Yu nes	LarsFuloSar Yu VilGotheor Yu nes
+Anuneseor Ie remuSeDieb er 	Anuneseor Ie remuSeDieb er 
+WosLoNud Ko NuffDuIman Ir 	WosLoNud Ko NuffDuIman Ir 
+Lalalalal~Lala~Lalala~	Ла-ла-ла-ла-ла~Ла-ла~Ла-ла-ла~
+Let's sing a song~!	Споём песню~!
+My voice is so fantastic!	У меня такой чудесный голос!
+Don't even think about getting close to me!	Даже не думай подходить ко мне!
+WehVeldHir Or ThusNorAnu	WehVeldHir Or ThusNorAnu
+ReImanWos Yu marFuloNor Yee 	ReImanWos Yu marFuloNor Yee 
+SharneaVrum Ir Ruff	SharneaVrum Ir Ruff
+BurKoWeh Ie nesThusLu Ee 	BurKoWeh Ie nesThusLu Ee 
+This land was such a waste land.	Эта земля была такой пустошью.
+It was extremely cold and	Здесь было ужасно холодно, и
+nothing could live here.	ничто не могло здесь жить.
+but, once we inhabited this place, it has been changing day by day.	но как только мы здесь поселились, она меняется день ото дня.
+Now, all the problems are gone.	Теперь все проблемы исчезли.
+Except those ugly fat Saphas.	Кроме тех уродливых толстых сафов.
+How can we be rid of those things?	Как нам от них избавиться?
+DiebVohlWeh Ko RasVeldFar Ie AshVohl	DiebVohlWeh Ko RasVeldFar Ie AshVohl
+neaAmanIman Ie DorDuMe No Hireo	neaAmanIman Ie DorDuMe No Hireo
+tassermaur Yee DorAdorNud Ee 	tassermaur Yee DorAdorNud Ee 
+NohThorVe O FusImanAman	NohThorVe O FusImanAman
+OsaVeldWeh U GothIyazVer Or 	OsaVeldWeh U GothIyazVer Or 
+LarsAnDor Yee TurVeldVil	LarsAnDor Yee TurVeldVil
+LarsDanaFus An DiebImanmar er Dim	LarsDanaFus An DiebImanmar er Dim
+tasLoRini Ir WehAndu	tasLoRini Ir WehAndu
+Ah-Ha, I am so stunning.	А-га, я такая потрясающая.
+AgolWhaNe O LoRini	AgolWhaNe O LoRini
+Hey, you~! Human! How did you find us?	Эй, ты~! Человек! Как ты нас нашёл?
+What does your human world look like?	Какой он, твой человеческий мир?
+Is it fun to be there?	Там весело?
+AnnarNor So marFarAno Di NudThusNei Ir Ir 	AnnarNor So marFarAno Di NudThusNei Ir Ir 
+narVaTi Mu SharDimmaur Or Ano	narVaTi Mu SharDimmaur Or Ano
+WhaModKo Or eoNeiNor Di ImanDunah O O 	WhaModKo Or eoNeiNor Di ImanDunah O O 
+Don't talk to me. What do you want?	Не говори со мной. Чего тебе?
+I know you will blame something on me right?	Знаю, ты в чём-то меня обвинишь, да?
+I don't want to listen to other people...	Не хочу слушать других...
+I am perfect as I am!	Я совершенна такая, как есть!
+narnahNoh Di WehRiniLars Yee ModAnu	narnahNoh Di WehRiniLars Yee ModAnu
+LuAlahNe Or FarAnduOsa No AgolKo	LuAlahNe Or FarAnduOsa No AgolKo
+LarsVilDim No WhaVilFus Ha Ash	LarsVilDim No WhaVilFus Ha Ash
+ReLarsShar Mu AnduLoLon Ie Nufftas	ReLarsShar Mu AnduLoLon Ie Nufftas
+Listen carefully and learn more!	Слушай внимательно и учись!
+Let's sing and dance!	Поём и танцуем!
+You can be part of us!	Ты можешь стать одним из нас!
+Shake your hips!	Покачай бёдрами!
+Wow~Woo~Wow~	Вау~Ву~Вау~
+Dance~!	Танцуй~!
+NuffMushLars Ra WehVilnah Ra DielWeh	NuffMushLars Ra WehVilnah Ra DielWeh
+RivehnarWos Ra YurSharRe	RivehnarWos Ra YurSharRe
+TalVaThor O VerWhatas	TalVaThor O VerWhatas
+FuloDimIyaz Mu WhaNoreo U 	FuloDimIyaz Mu WhaNoreo U 
+AlahNeLo Ra UorOsa	AlahNeLo Ra UorOsa
+SeAnduMush Ur 	SeAnduMush Ur 
+I don't want to touch them at all.	Я совсем не хочу их трогать.
+But they are ruining my Yggdrasilberries.	Но они губят мои Yggdrasilberry.
+I can't stand it anymore!	Я больше не могу этого терпеть!
+Fighting is not my thing...	Сражаться — не моё...
+But for our glory, I will fight!	Но ради нашей славы я буду сражаться!
+They should feel honored to be battling with us!	Они должны считать за честь сражаться с нами!
+AshAmanNei Ir LonVeldremu O 	AshAmanNei Ir LonVeldremu O 
+AnduSarHir No NudAnumaur Ha Veld	AnduSarHir No NudAnumaur Ha Veld
+Semarmah U VeTingDieb Yu 	Semarmah U VeTingDieb Yu 
+mahsertas Ra marAmanAdor Ir 	mahsertas Ra marAmanAdor Ir 
+TingAgolLu So MushAndumah U neseor	TingAgolLu So MushAndumah U neseor
+WhaDuFulo er ImanThusNe Di Tur	WhaDuFulo er ImanThusNe Di Tur
+DathUornah Ir MemaurDeh Yu Fulo	DathUornah Ir MemaurDeh Yu Fulo
+CyaMeDor Ko VeLarsAgol	CyaMeDor Ko VeLarsAgol
+Hu...feel sleepy.	Ху...хочется спать.
+I am so bored. I have nothing to do.	Мне так скучно. Нечего делать.
+Even my friends are fighting with those giants, but it is not really my job to help them.	Даже мои друзья сражаются с теми великанами, но помогать им — не моё дело.
+I better check my make-up	Лучше проверю макияж
+in the dressing room.	в гардеробной.
+Or should I get more beauty sleep?	Или, может, ещё поспать для красоты?
+AnduNothUor O eomaurShar Mu AnduVeld	AnduNothUor O eomaurShar Mu AnduVeld
+AdorFulotas Ko NorAlahAsh Ie Ala	AdorFulotas Ko NorAlahAsh Ie Ala
+KoOsaLon Ha AnuNeiNoh Di Ting	KoOsaLon Ha AnuNeiNoh Di Ting
+tasKoDiel O IyazGoth	tasKoDiel O IyazGoth
+OdesmahHir Or mahneaLars So 	OdesmahHir Or mahneaLars So 
+HirNudAman O AdorWosDu	HirNudAman O AdorWosDu
+DimYurVa So DanaRuYur	DimYurVa So DanaRuYur
+Flying in the sky is not easy.	Летать в небе нелегко.
+But it is better than a walk on the ground.	Но это лучше, чем ходить по земле.
+Are you a human? Poor thing...	Ты человек? Бедняжка...
+You can't have these beautiful wings?	У тебя не может быть таких красивых крыльев?
+Pathetic lives.	Жалкие жизни.
+It is obvious that we are the only ones who are blessed.	Очевидно, что благословенны только мы.
+WharemuLars Ur SharUdenWha Yu Agol	WharemuLars Ur SharUdenWha Yu Agol
+LontasSar Ra DathVeAlah Ee Noh	LontasSar Ra DathVeAlah Ee Noh
+LarsLonnah Ko TalnesIman Ie Diel	LarsLonnah Ko TalnesIman Ie Diel
+tasSarNuff Or WehFarDieb Ir FarRu	tasSarNuff Or WehFarDieb Ir FarRu
+FusYurnah So MeAshnar O Noth	FusYurnah So MeAshnar O Noth
+YurBurDu Yu VeldVaMush So Thor	YurBurDu Yu VeldVaMush So Thor
+AgolDiebUor No TurnahAla O 	AgolDiebUor No TurnahAla O 
+Neatness, tidiness and cleanness!	Опрятность, порядок и чистота!
+Those are the words.	Вот слова,
+that can describe us!	которые могут нас описать!
+Others are so dirty and messy!	Другие такие грязные и неряшливые!
+FusYurnah So M 	FusYurnah So M 
+WehFarDieb Ir FarRu 	WehFarDieb Ir FarRu 
+FusYurnah 	FusYurnah 
+AgolDiebUor No Tur	AgolDiebUor No Tur
+[Splendide Soldier]	[Солдат Splendide]
+This is Splendide, the garrison base of the Laphine.	Это Splendide, гарнизонная база лафинов.
+SeAshLu Di YurDiebTing Ee VeModTur No NuffLarsVa No 	SeAshLu Di YurDiebTing Ee VeModTur No NuffLarsVa No 
+[Middle-Ranked Laphine]	[Лафин среднего ранга]
+Haap-!	Хап-!
+See? Same as a streetlight, right?	Видишь? Как уличный фонарь, правда?
+sehrVa	sehrVa
+IyazAnman Di TurHirCya	IyazAnman Di TurHirCya
+Wow~ Great!!	Ого~ Отлично!!
+MushIyazTur Ee YurDana	MushIyazTur Ee YurDana
+[Security Officer]	[Офицер безопасности]
+This is the underground prison of Splendide.	Это подземная тюрьма Splendide.
+Those who are guilty and prisoners are detained here.	Здесь держат виновных и заключённых.
+If you do something supicious, you must be detained here too, so you'd better to be careful!	Если сделаешь что-то подозрительное, тебя тоже здесь задержат, так что будь осторожен!
+GothremuAman Ha DimDielNuff	GothremuAman Ha DimDielNuff
+GothAnAsh er NohVaAgol Yee CyaOsaDor U Aman U 	GothAnAsh er NohVaAgol Yee CyaOsaDor U Aman U 
+TurOdesVrum Ir TalDathOsa Ie WosAgolVrum Ha neaNudHir Ha SeAnVil Di narAlahLars Yu	TurOdesVrum Ir TalDathOsa Ie WosAgolVrum Ha neaNudHir Ha SeAnVil Di narAlahLars Yu
+[Splendide Guard]	[Стражник Splendide]
+If you make too much noise, the prisoners will cause trouble. So try to keep quiet at all times.	Если слишком шуметь, заключённые начнут буянить. Так что старайся всё время вести себя тихо.
+AnduVeldRe Ko VeldReFulo So LomaurDu So\tSo 	AnduVeldRe Ko VeldReFulo So LomaurDu So\tSo 
+[Manuk Prisoner]	[Заключённый Manuk]
+My, my body...!!	Моё, моё тело...!!
+Injection! Please!! Help me!	Укол! Пожалуйста!! Помогите!
+Gi ha sd I das 	Gi ha sd I das 
+Yda sod ja si dsa	Yda sod ja si dsa
+[Voice from another side]	[Голос с другой стороны]
+Sir, Please!!!	Господин, пожалуйста!!!
+How can I communicate secretly with Manuk!!	Как я могу тайно общаться с Manuk!!
+I'm innocent. Please.	Я невиновен. Пожалуйста.
+RuffUdeneo Mu VilAsh	RuffUdeneo Mu VilAsh
+YurReDur Ha DielTalNe Ko Lars	YurReDur Ha DielTalNe Ko Lars
+HirVerWeh Yu AnuNud	HirVerWeh Yu AnuNud
+[Poet Nell]	[Поэт Нелл]
+Hi~~ do you hear the beautiful music comeing from afar~?	Привет~~ слышишь прекрасную музыку, что льётся издалека~?
+Who, me...?	Кто, я...?
+I am just a poet enjoying the ambience...	Я просто поэт, наслаждающийся атмосферой...
+I cam here the other day, requesting to take notes of this new world and they allow me to follow the adventurers here.	Я пришёл сюда недавно, попросив разрешения описать этот новый мир, и мне разрешили следовать за искателями приключений.
+I became familliar with the Lapine.	Я подружился с лафинами.
+It was quite awkward at first... Since I didn't knew their language.	Сначала было довольно неловко... Ведь я не знал их языка.
+But, one I started to play my instruments... they loved it.	Но как только я заиграл на своих инструментах... им это понравилось.
+They're fairies that know how to enjoy their lives..	Это феи, которые умеют наслаждаться жизнью..
+How happy they are...	Какие они счастливые...
+They are quite curious... I am honored to have met them...	Они довольно любопытные... Для меня честь, что я их встретил...
+So do you want to listen to my playing?	Так хочешь послушать мою игру?
+What song do you want??	Какую песню желаешь??
+Poet of Bragie	Poet of Bragie
+Chaos in Eternity	Chaos in Eternity
+Sunset Assassin	Sunset Assassin
+Ring of Nibelungen	Ring of Nibelungen
+Poet of Bragie!	Poet of Bragie!
+You must have a keen ear.	У тебя, наверное, тонкий слух.
+Chaos in Eternity...	Chaos in Eternity...
+This is a great piece but I wouldn't reccomend it while dining...	Это отличное произведение, но не советую слушать его во время еды...
+Sunset Assassin!	Sunset Assassin!
+Do you like Assassins?	Тебе нравятся ассасины?
+This song tells of a legendary Assassin Cross that lived in the desert.	Эта песня рассказывает о легендарном Assassin Cross, жившем в пустыне.
+Ring of Nibelungen...	Ring of Nibelungen...
+This song has quite an interesting story~	У этой песни довольно интересная история~
+^4d4dff There was a niver named Rhein that	^4d4dff Была река по имени Рейн,
+that would shine as if made of gold.	что сияла, будто из золота.
+It's secret hidden from all since	Её тайну от всех скрывали,
+before this story was told...^000000	ещё до того, как эту историю рассказали...^000000
+^4d4dff Valhalla was born from the goddess Freya.	^4d4dff Valhalla родилась от богини Freya.
+The envious Rocky destroyed the goddess of beauty.^000000	Завистливый Локи уничтожил богиню красоты.^000000
+^4d4dff Out of it's depths was born a ring made of fire.	^4d4dff Из её глубин родилось огненное кольцо.
+A ring so strong it held the god's desires~^000000	Кольцо такое могучее, что хранило желания богов~^000000
+^4d4dff Alberich's treasure now holds that power.	^4d4dff Сокровище Альбериха теперь хранит ту силу.
+The power of the ring that held all the god's desires.^000000	Силу кольца, что хранило все желания богов.^000000
+^4d4dff The treasure was used to buy the world's soul.	^4d4dff Сокровищем купили душу мира.
+A soul purchased with the weight of gold.^000000	Душу, купленную весом золота.^000000
+^4d4dff Rocky afraid of losing control. transforms poor Alberich to the shape of a toad.	^4d4dff Локи, боясь потерять власть, превращает бедного Альбериха в жабу.
+^4d4dff Alberich swears with the last of his breath, that his treasured ring will curse it's wearer till death.	^4d4dff Альберих с последним вздохом клянётся, что его заветное кольцо будет проклинать владельца до смерти.
+^4d4dff Forever will the bearer be, cursed with Rocky's jealousy.	^4d4dff Навеки будет владелец проклят завистью Локи.
+Why would you stare at me like that if you didn't want to listen to my playing	Зачем ты так на меня смотришь, если не хотел слушать мою игру
+You look like someone I know.	Ты похож на одного моего знакомого.
+Maybe you're confused..!	Наверное, ты обознался..!
+Yes, I look quite common...	Да, у меня довольно обычная внешность...
+But I doubt we've ever met before.	Но сомневаюсь, что мы когда-нибудь встречались.
+- Nell seems embarrassed, then starts playing very complicated music -	- Нелл, кажется, смутился, а потом начинает играть очень сложную музыку -
+[Resting Laphine]	[Отдыхающий лафин]
+The poet on the stagie is mysterious.	Поэт на сцене загадочный.
+The moment you came here...	Как только ты сюда пришёл...
+He arrived and started playing music.	Он прибыл и начал играть музыку.
+This is music from your country yes?	Это музыка из твоей страны, да?
+I think it sounds great.	По-моему, звучит отлично.
+IyazLarsSe Or An.	IyazLarsSe Or An.
+marLoOsa Yee NeiBur	marLoOsa Yee NeiBur
+Rinisehrnea Mu...? 	Rinisehrnea Mu...? 
+- He is nodding his head to the sound of the music -	- Он кивает головой в такт музыке -
+Do you know how to play a similar sound?	Ты умеешь играть что-то похожее?
+This tone is unbelievable.	Этот тон невероятный.
+GothTingNoth Di~ nar..	GothTingNoth Di~ nar..
+DiebIyazNud Yu FarAn	DiebIyazNud Yu FarAn
+nesFarDor U ~	nesFarDor U ~
+[Dining Laphine]	[Обедающий лафин]
+I got bored eating home cooked food.	Мне надоела домашняя еда.
+The only thing that keeps me coming here is fruit soup...	Единственное, что заставляет меня сюда приходить, — фруктовый суп...
+Why are you staring at me eating dinner?	Чего ты смотришь, как я ужинаю?
+NothFarLu Ra...? 	NothFarLu Ra...? 
+RuffYur..!	RuffYur..!
+- He is giving me a odd stare as he eats his dinner -	- Он странно на тебя смотрит, ужиная -
+[Laphine taking notes]	[Лафин, делающий записи]
+We are quite impressed by the poet.	Поэт нас очень впечатлил.
+We Laphine love music aswell.	Мы, лафины, тоже любим музыку.
+I never imagined that I would ever hear such exotic music.	Никогда не думал, что услышу такую экзотическую музыку.
+I want to study music someday.	Когда-нибудь я хочу изучать музыку.
+I plan to write much about the study of instruments and music	Я планирую много писать об изучении инструментов и музыки
+Someday you should listen to mu people's music.	Когда-нибудь тебе стоит послушать музыку моего народа.
+TiTalLars Ur tasThorNoth O AnImanWha.	TiTalLars Ur tasThorNoth O AnImanWha.
+FusLuRuff..... Mu TingLuAla Yee AnmanAndu	FusLuRuff..... Mu TingLuAla Yee AnmanAndu
+- He seems frustrated that you don't understand him -	- Он, кажется, расстроен, что ты его не понимаешь -
+- He is almost sleeping but he is still managing to hold a cup with a drink in it. He must be really tired-	- Он почти спит, но всё ещё держит чашку с напитком. Наверное, очень устал -
+[Laphine Soldier]	[Солдат-лафин]
+You are a stranger here, aren't you?	Ты здесь чужак, да?
+I am watching him to prevent anything bad from happening.	Я слежу за ним, чтобы ничего плохого не случилось.
+Definitely you are involved.	Ты определённо в этом замешан.
+The upper side people allow you to pass here...	Те, кто наверху, разрешают тебе здесь проходить...
+But nobody knows what's going to happen in this battlefield.	Но никто не знает, что случится на этом поле боя.
+Anyway, whats that instrument over there?	Как бы то ни было, что это за инструмент вон там?
+We have a similar one...	У нас есть похожий...
+But it sounds totally different.	Но звучит совсем иначе.
+FusVohlAnu Ur Lon.	FusVohlAnu Ur Lon.
+LoUdenFar Ha Dormaur?	LoUdenFar Ha Dormaur?
+...marAmanYur Mu.	...marAmanYur Mu.
+-The Laphine Soldier wants to tell you something, but just stops talking as you give him a blank stare -	- Солдат-лафин хочет что-то тебе сказать, но замолкает, увидев твой пустой взгляд -
+[Laphine Staff]	[Персонал лафинов]
+Hm, what's up?	Хм, что случилось?
+I'm sorry, but we don't sell food to strangers.	Извини, но чужакам мы еду не продаём.
+You guys also need to be careful of food here.	Вам тоже стоит быть осторожными с едой здесь.
+Food is scarce here.	Еды здесь мало.
+You're going to have to find food somewhere else.	Придётся искать еду где-то ещё.
+VeldAnoWeh Or 	VeldAnoWeh Or 
+TurWos	TurWos
+......ah...	......а...
+- You just grin and smile. It's frustrating not to be able to understand their language. -	- Ты лишь улыбаешься. Обидно не понимать их язык. -
+his camp serves a military purpose. But we also have a need for bars.	Этот лагерь имеет военное назначение. Но нам нужны и бары.
+How else can a soldier release stress if not through drinking...	Как ещё солдату снять стресс, если не выпивкой...
+We are here to support the laphine soldier by giving good drinks and entertainment.	Мы здесь, чтобы поддерживать солдат-лафинов хорошими напитками и развлечениями.
+NorVerNuff Ee Re!	NorVerNuff Ee Re!
+remuDurOdes Mu AshFus~!	remuDurOdes Mu AshFus~!
+OdesTalWeh Ur??? 	OdesTalWeh Ur??? 
+[High-Ranked Soldier]	[Солдат высокого ранга]
+Are ther any new supplies?	Есть новые поставки?
+This sword just arrived...	Этот меч только что прибыл...
+This is inspired by stars, and we tested it by cutting the thread floating over the water.	Его вдохновили звёзды, и мы испытали его, разрезав нить, плывущую над водой.
+Hmm, we rarely used swords. But it looks great as a decoration.	Хм, мечами мы пользуемся редко. Но как украшение выглядит отлично.
+- Seems their busy talking about weapons -	- Похоже, они заняты разговором об оружии -
+NorVerNuff Ee Re....	NorVerNuff Ee Re....
+FusVerAlah Di 	FusVerAlah Di 
+ModNorNor U DimVohlWeh O DimAmannea An WosAnoNoh An AnduMeOdes So TalAdor.	ModNorNor U DimVohlWeh O DimAmannea An WosAnoNoh An AnduMeOdes So TalAdor.
+DurNohHir Ha UorVaThus Di AshNuffLon U mahNuffThus U RuAmanAgol Ir NohHir...?	DurNohHir Ha UorVaThus Di AshNuffLon U mahNuffThus U RuAmanAgol Ir NohHir...?
+Are you a stranger?	Ты чужак?
+Have you come here to see the Laphine's military storage?	Ты пришёл посмотреть на военный склад лафинов?
+Nevermind. These are useless to them...	Неважно. Им это ни к чему...
+How can this delicate sword be used by those brutes...?	Как эти грубияны могут пользоваться таким тонким мечом...?
+O	O
+Have you ever gone to the East side?	Ты когда-нибудь бывал на восточной стороне?
+Theres lots of ice~	Там куча льда~
+How cold...	Как холодно...
+[nes]	[nes]
+VaFuloDor An 	VaFuloDor An 
+WosNuffremu Ha TurAshTi	WosNuffremu Ha TurAshTi
+VilTiRini O 	VilTiRini O 
+What are you looking at!	На что ты смотришь!
+Oh me! You know beauty when you see it don't you~?!	Ох, я! Ты ведь разбираешься в красоте, правда~?!
+UorVeLars No Ador	UorVeLars No Ador
+SeGothShar An AshDur	SeGothShar An AshDur
+[Towner]	[Горожанин]
+I love cacti. They're	Я обожаю кактусы. Это
+the most beautiful plants	самые красивые растения
+in the desert. Sometimes,	в пустыне. Иногда
+they're the only signs of	они единственный признак
+life in a barren land.	жизни в бесплодной земле.
+If you feel a stirring	Если твоё сердце
+in your heart when you	трепещет, когда ты
+look at a cactus, you	смотришь на кактус, ты,
+must appreciate the	наверное, ценишь истинную
+desert's true beauty.	красоту пустыни.
+Well, I don't know if	Что ж, не знаю,
+I can find anyone that	найду ли я кого-то, кто
+finds the desert as	считает пустыню такой же
+wonderful and enchanting	чудесной и волшебной,
+as I do. It's a pity, really.	как я. Правда жаль.
+Welcome to Veins, the	Добро пожаловать в Veins,
+town near the Temple of	город возле храма
+Cheshrumnir. You may think	Cheshrumnir. Может, ты думаешь,
+this is a dreary desert town,	что это унылый пустынный город,
+but you'll find that it's as	но увидишь, что он такой же
+lively as any other place.	оживлённый, как любой другой.
+Sure, there are a few	Конечно, есть в городе несколько
+characters in town, like	чудаков, вроде
+that cactus loving loony	вон того любителя кактусов,
+over there, but not everyone's	но не все такие,
+like him. There's lots of nice,	как он. Здесь можно встретить
+kind people that you can meet.	много хороших, добрых людей.
+Well then, I hope that	Что ж, надеюсь, тебе
+you enjoy your stay~	здесь понравится~
+Geez, why is our weapon	Ох, почему наша оружейная
+shop so boring? Nothing	лавка такая скучная? Там
+there but the same ol'	ничего, кроме того же
+regular junk. Sad to say,	обычного хлама. Грустно, но
+there's nothing special.	ничего особенного.
+Wouldn't it be great	Разве не здорово было бы,
+if there was a shop that	если бы был магазин, который
+sold the legendary godly	продавал бы легендарное божественное
+weapons? Of course, that's	оружие? Конечно,
+asking a bit too much.	это уже слишком много хотеть.
+Though we're in the	Хоть мы и посреди
+middle of the desert,	пустыни,
+our enemies continue	враги продолжают нам
+to threaten us. Fools!	угрожать. Глупцы!
+Goddess Freya will	Богиня Freya всегда
+always protect us!	нас защитит!
+So long as we continue to	Пока мы тренируемся,
+train, Freya will watch over	Freya будет присматривать за нами
+us and bless us with victory	и благословлять победой
+over our foes. That, friend,	над врагами. Это, друг,
+is the power of faith.	и есть сила веры.
+Whoa, get out of here!	Ой, уходи отсюда!
+Can't you see that I'm	Разве не видишь, что я
+playing hide and go seek?!	играю в прятки?!
+Move before they find me!	Отойди, пока меня не нашли!
+Gosh, where could she	Ох, где же она
+be hiding? I hate being	прячется? Ненавижу
+it... There's so many places	водить... Здесь столько мест,
+to hide around here. There	где спрятаться. Наверное,
+must be someplace I haven't	есть место, которое я ещё не
+checked yet... Let's see...	проверил... Посмотрим...
+Praise be to Freya	Хвала Freya
+for blessing me with	за благословение
+long life, but I wonder	долгой жизнью, но интересно,
+if I've fully lived life.	прожил ли я её сполна.
+I don't have any regrets	Я ни о чём не жалею
+or doubts, but maybe there	и не сомневаюсь, но, может, есть
+are a few things I missed	несколько вещей, которые я
+out on. I guess an old man	упустил. Наверное, старик
+can't help but think about	не может не думать
+these sorts of things...	о таких вещах...
+Cacti are wonderful,	Кактусы чудесны,
+they're the most beautiful	это самые красивые
+plants in the desert. Yes, we	растения в пустыне. Да, мы
+must cherish and nurture them~	должны беречь и растить их~
+Regular cacti are 	Обычные кактусы 
+pretty uncommon, but	довольно редки, но
+I hear there's a kind of	я слышал, что есть такой
+cactus that roams the desert	кактус, который бродит по пустыне
+and makes loud, obnoxious	и издаёт громкие, мерзкие
+noises. How can that be true?	звуки. Как такое может быть?
+Sorry, but I'm just	Извини, но я просто
+a normal guy with normal	обычный парень с обычными
+problems. Nothing that	проблемами. Ничего такого,
+I can't solve on my own.	чего я сам не решу.
+Unless... You can do my	Разве что... Ты заполнишь мою
+taxes? Pay off my mortgage?	налоговую? Выплатишь мою ипотеку?
+No? Heh. Didn't think so.	Нет? Хе. Так я и думал.
+What's an adventurer	Что искатель приключений
+doing here in such an	делает в таком
+isolated, dreary town?	глухом, унылом городе?
+Shouldn't you be looking	Разве ты не должен искать
+for adventures? Take it from	приключений? Поверь мне,
+me, this place if bo-ring.	здесь ску-у-учно.
+Whoa, it's been a while	Ого, давно я
+seen I've seen tourists	не видел туристов
+in town. You might think	в городе. Может, тебе кажется,
+there's nothing here, but	что здесь ничего нет, но
+take a closer look. You	присмотрись внимательнее. Может,
+might learn something.	чему-то научишься.
+Just like people, you	Как и людей, нельзя
+can't know everything about	узнать всё о месте
+a place with only a glance.	с одного взгляда.
+If you give it a chance, I'm	Если дашь ему шанс, я
+sure you'll find something	уверен, ты найдёшь что-то,
+to like about this town.	что тебе понравится в этом городе.
+and try to find things that mind interest you?	и попробуй найти то, что может тебя заинтересовать?
+What do I mean by ''a	Что я имею в виду под «присмотрись
+closer look?'' Heh, you'll	внимательнее»? Хе, ты
+see... Maybe. Hahahaha!	увидишь... Возможно. Ха-ха-ха!
+Oh, forget it, it's not	О, забудь, это не
+that important anyway.	так уж и важно.
+May Freya bless you~	Пусть Freya благословит тебя~
+I really want to look	Я так хочу заглянуть
+inside the temple, but	в храм, но снаружи он
+it looks so scary from	такой страшный! Интересно,
+the outside! I wonder	почему он
+why it's like that?	такой?
+Don't get me wrong:	Не пойми меня неправильно:
+I'd give my life in Freya's	я отдала бы жизнь во имя
+name, but that so-called	Freya, но этот так называемый
+temple just looks so strange	храм выглядит таким странным
+and suspicious. How can it	и подозрительным. Как он может
+be a place of worship?	быть местом поклонения?
+I guess you can tell	Наверное, по этому
+from this withered tree	засохшему дереву видно,
+that our town is short	что нашему городу не хватает
+on water. I guess that's	воды. Наверное, это
+a natural consequence of	естественное следствие
+living here in the desert...	жизни в пустыне...
+When I look down on	Глядя отсюда
+Veins from here, I've	на Veins, я
+come to realize many things.	многое осознал.
+I don't think you'd understand	Не думаю, что ты поймёшь,
+no matter how much I explained.	сколько бы я ни объяснял.
+I suppose it's one of those	Наверное, это одна из тех
+things that you learn with age.	вещей, которые постигаешь с возрастом.
+Yes, there's no substitute for	Да, в некоторых вещах ничто
+experience when it comes to	не заменит
+some things. You'll see.	опыта. Увидишь.
+^FFFFFFYes, like secret knowledge.^000000	^FFFFFFДа, как тайное знание.^000000
+This isn't good.	Это нехорошо.
+The elderly outnumber	Стариков здесь, в Veins,
+the youth here in Veins.	больше, чем молодёжи.
+We're too close to becoming	Мы уже почти стали
+something of a retirement	чем-то вроде
+community. You see it, right?	посёлка пенсионеров. Ты же видишь, правда?
+I guess the young people	Наверное, молодёжь
+aren't content living here	не довольна жизнью здесь,
+since we lack a lot of the	потому что нам не хватает
+material excitement of other	материальных развлечений других
+towns. They can't appreciate	городов. Они не ценят
+what's really special here...	того, что здесь правда особенное...
+People cherish water	Здесь люди ценят
+around here, but I've	воду, но у меня есть
+something even more	кое-что ещё более
+precious to me. Yes, even	ценное. Да, даже
+more precious than water...	ценнее воды...
+You guessed it--true love.	Ты угадал — настоящая любовь.
+We actually started dating	Мы, собственно, начали встречаться
+here, so this place really	здесь, так что это место правда
+means a lot to me. It's my	много для меня значит. Это моё
+favorite spot for spending	любимое место, чтобы проводить
+time with my girl. Hahaha~	время с моей девушкой. Ха-ха-ха~
+Well, I'm actually	Ну, мне уже немного
+a little tired of coming	надоело постоянно
+here all the time. I kind	сюда приходить. Хочется
+of want to try someplace	попробовать какое-то другое место,
+else, but I also know he	но я знаю, что он
+really loves coming here.	очень любит сюда приходить.
+It would actually be	Было бы даже
+kind of sad if we stopped	немного грустно, если бы мы совсем
+coming here altogether.	перестали сюда приходить.
+I'm just happy so long	Я счастлива, пока
+as he's with me~ Hoho~	он со мной~ Хо-хо~
+Why don't you take	Почему бы тебе не
+a look at my goods?	взглянуть на мой товар?
+I've got many things	У меня много вещей,
+that might interest you~	которые могут тебя заинтересовать~
+Praise be to Freya,	Хвала Freya,
+who watches over us,	которая присматривает за нами
+and blesses us with	и благословляет нас
+food and drink. Don't	едой и питьём. Разве
+you think that's great,	не чудесно, юный
+young adventurer?	искатель приключений?
+Owning a lot of stuff	Иметь много вещей
+might seem great, but	может казаться чудесным, но
+many things aren't that	многие вещи не так уж
+valuable when you think	и ценны, если подумать
+of them in terms of	об их настоящей
+real emotional value.	эмоциональной ценности.
+Well, that might have been	Что ж, это, наверное, рискованное
+a dangerous remark when	замечание, когда
+I'm trying to sell things to	я пытаюсь продавать вещи
+customers. Still, I wish	покупателям. И всё же хотел бы я
+I could carry a wider	иметь более широкий
+selection of goods.	выбор товаров.
+Of course, we're here	Конечно, мы здесь
+in the middle of the desert,	посреди пустыни,
+so maybe I'm asking too much.	так что, может, я слишком многого хочу.
+Hey! Do you think	Эй! Как думаешь,
+I can reach the bridge	я допрыгну до моста
+over there if I jump	вон там, если прыгну
+from over here? Do	отсюда? Как
+you think you can try it?	думаешь, ты сможешь?
+What?! You can't do it?	Что?! Ты не можешь?
+Well, I'm gonna be different	Ну, а я буду другим,
+when I grow up! I'm gonna	когда вырасту! Я стану
+be the world's best jumper!	лучшим прыгуном в мире!
+I'm gonna be able to jump	Я смогу прыгнуть
+all the way to the mooooon!	аж до Лу-у-уны!
+The clothes we make here	Одежда, которую мы здесь шьём,
+are high, airy, and sewn	высокая, лёгкая и сшита
+with high quality fabric.	из качественной ткани.
+Of course, we need to wear	Конечно, нам приходится носить
+stuff like this since the	такое, потому что
+weather is unbearably hot.	жара невыносимая.
+The fabric? Well,	Ткань? Что ж,
+I'll give you a hint.	дам тебе подсказку.
+It's made of something	Она сделана из чего-то,
+related to camels. Heh!	связанного с верблюдами. Хе!
+I'll leave you to figure it	Оставлю тебе догадаться
+out on your own. Haha!	самому. Ха-ха!
+Let me tell you a secret.	Расскажу тебе тайну.
+But promise not to tell	Но пообещай никому
+anyone else about it, okay?	о ней не говорить, ладно?
+When the time comes,	Когда настанет время,
+the Temple of Cheshrumnir	храм Cheshrumnir
+will open up and the giant	откроется, и запустится
+Freya robot will launch!	гигантский робот Freya!
+It'll destroy every country	Он уничтожит все страны,
+except Arunafeltz!	кроме Arunafeltz!
+That robot can blow	Этот робот может выдувать
+hurricanes from its mouth,	изо рта ураганы,
+and shoot lightning from	стрелять молниями
+its horns, and it can fire	из рогов, может запускать
+its fists away, and its	свои кулаки, а его
+chest is a flame thrower!	грудь — огнемёт!
+You don't believe me, either.	Ты тоже мне не веришь.
+What did you just say? Zinger?	Что ты только что сказал? Зингер?
+Amazing Z? The hell's that?	Удивительный Z? Это ещё что такое?
+Argh! I'm a war god	Аргх! Я бог войны,
+protecting Goddess Freya	защищающий богиню Freya
+and Arunafeltz! Ahhhhh!	и Arunafeltz! А-а-а-а-ах!
+Death to all our enemies!	Смерть всем врагам!
+Burn, heretics, buuurn!	Горите, еретики, гори-и-ите!
+Destroy your homes, your	Уничтожу ваши дома, ваши
+families, and build a new	семьи и построю новый
+perfect world for Freya!	совершенный мир для Freya!
+Hee hee! Doesn't that	Хи-хи! Разве это не
+sound wonderful! When	чудесно звучит! Когда
+I grow up, I wanna be	я вырасту, хочу стать
+that kind of hero!	таким героем!
+Fr... Fr...	Фр... Фр...
+Fr...	Фр...
+Praise Freya! ^333333*Keck*^000000	Хвала Freya! ^333333*Кхек*^000000
+^333333*Cough cough*^000000 Fre...	^333333*Кхе-кхе*^000000 Фре...
+^333333*Cough*^000000 Praise Freya!	^333333*Кхе*^000000 Хвала Freya!
+Freya! Conquer those	Freya! Одолей тех
+that blaspheme you! Let	кто тебя хулит! Дай
+me see it before I die!	мне увидеть это перед смертью!
+I have never regretted	Я никогда не жалел
+^333333*Cough*^000000 my faith in you,	^333333*Кхе*^000000 о своей вере в тебя,
+my goddess! ^333333*Keck*^000000 May	моя богиня! ^333333*Кхек*^000000 Пусть
+the suffering of all our	страдания всех наших
+enemies drive them to	врагов доведут их до
+madness before death!	безумия перед смертью!
+I wonder what my	Интересно, как я
+standing with Freya	стою в глазах Freya.
+is like. Hopefully, she	Надеюсь, она
+will take mercy upon me	смилуется надо мной,
+when I leave this world.	когда я покину этот мир.
+My days here are numbered...	Мои дни здесь сочтены...
+Huh? You don't live here.	А? Ты здесь не живёшь.
+Are you... Are you a traveler?	Ты... Ты путешественник?
+You musta been to so many	Ты, наверное, бывал в стольких
+other places, huh? What	других местах, да? Какие
+do they look like? I want to	они? Я тоже хочу
+travel too when I grow up~	путешествовать, когда вырасту~
+I like this town, but I want	Мне нравится этот город, но я хочу
+to see how other people live.	увидеть, как живут другие люди.
+The grown-ups think it's a bad	Но взрослые считают это плохой
+idea, though. They say Freya	идеей. Говорят, Freya
+hates it. Is it that bad that	этого не любит. Неужели это так плохо,
+I can't stop wondering?	что я не могу перестать думать?
+Oh. You must be	О. Ты, наверное,
+sightseeing. Um,	осматриваешь достопримечательности. Э-э,
+Veins is a small town,	Veins — маленький город,
+visit Cheshrumnir Temple?	посетить храм Cheshrumnir?
+your stay. Now if	пребывания. А теперь,
+you'll excuse me, I'd	прошу прощения, я
+like to continue with	хотел бы продолжить
+my prayers to Freya.	молитвы Freya.
+Oh, gracious Freya, your	О милостивая Freya, твой
+servant humbly beseeches	слуга смиренно умоляет
+you on bended knee...	тебя на коленях...
+Heal me of this infirmity!	Исцели меня от этой немощи!
+The body is droopingly limp,	Тело вялое и бессильное,
+but the spirit is willing...!	но дух бодр...!
+must be... Cheshrumnir Temple.	наверное... храм Cheshrumnir.
+You know what's good	Знаешь, что хорошего
+about the desert? No?	в пустыне? Нет?
+The desert makes you	Пустыня делает тебя
+stronger. Understand	сильнее. Понимаешь,
+what I mean? Heh, you'll	что я имею в виду? Хе,
+know as you spend more	поймёшь, когда пробудешь
+time here in the desert.	больше времени здесь, в пустыне.
+[Prisoner]	[Заключённый]
+Unbelievable!	Невероятно!
+What kind of country	Что это за страна?!
+is this?! How can you	Как можно
+lock me up just because	запереть меня только потому,
+I don't believe in Freya?!	что я не верю в Freya?!
+This isn't civilized!	Это нецивилизованно!
+You're a bunch of savages	Вы кучка дикарей,
+if you can't respect my	если не можете уважать мои
+beliefs, you know that?	убеждения, знаете?
+Someone, someone help!	Кто-нибудь, помогите!
+[Ward]	[Надзиратель]
+This place ensures that	Это место гарантирует, что
+dangerous criminals aren't	опасные преступники не
+threatening the publi--	угрожают обществ--
+Wait. Why are you even	Постой. Чего ты вообще
+here?! This place isn't	здесь?! Здесь для тебя
+safe for you! Leave!	опасно! Уходи!
+I'm grateful that our	Я благодарен, что наш
+town is relatively peaceful.	город относительно мирный.
+If it were any other place,	Будь это другое место,
+that tiny cell would be	эта крошечная камера была бы
+crammed full of criminals.	набита преступниками.
+Thank Freya that I've	Слава Freya, что меня
+been assigned to such	назначили в такое
+a peaceful, quiet place.	мирное, тихое место.
+^333333*Pant Pant*^000000	^333333*Задыхается*^000000
+I must study as hard as I can	Я должен учиться как можно усерднее
+for the grace of Goddess Freya.	ради милости богини Freya.
+I really believe that	Я правда верю, что
+I can serve Freya one of	когда-нибудь смогу служить Freya,
+these days if I can just	если только
+expand my knowledge.	расширю свои знания.
+It's too hot...	Слишком жарко...
+So sweaty...	Так вспотел...
+Tricked you!	Обманул!
+Thought I was dead,	Думал, я умер,
+didn't you? Hahaha~	правда? Ха-ха-ха~
+The drinks in this	Напитки в этом
+town are so... They're...	городе такие... Они...
+They're so damn strong!	Они такие чертовски крепкие!
+Why...	Почему...
+Why does the ground	Почему земля
+keep wobbling?! It's...	всё время качается?! Она...
+It's like it's trying to	Она будто пытается
+betray me! Every time!	меня предать! Каждый раз!
+^333333*Hiccup*^000000	^333333*Ик*^000000
+It's nice when a town	Хорошо, когда город
+is peaceful and quiet...	мирный и тихий...
+But it's lame when a	Но плохо, когда
+tavern is dead like this.	таверна вот так мертва.
+Well, there's good	Что ж, во всём есть
+and bad points to	хорошие и плохие
+everything. Hopefully	стороны. Надеюсь,
+things will pick up	здесь оживится, когда
+around here as more of	больше вас, искателей приключений,
+you adventurers come visit.	будет приходить.
+There's nothing but	В этом городе никого,
+old people and children	кроме стариков и детей. Где
+in this town. Where's a	приличный мужчина,
+decent man worth marrying?	за которого стоит выйти замуж?
+There's a few bachelors that	Есть несколько холостяков
+are my age, but... Well...	моего возраста, но... Ну...
+They're all too hairy or	Они все слишком волосатые или
+too muscular. I don't think	слишком мускулистые. Не думаю,
+I'll be able to get married	что выйду замуж
+anytime soon! Oh, the misery!	в ближайшее время! Ох, какая беда!
+Well, our town doesn't	Что ж, у нашего города
+have a choice but to	нет выбора, кроме как
+defend itself in dangerous	защищаться в опасные
+times. The young men we	времена. Наши молодые мужчины
+have here are all buff and	все накачанные и
+tough to protect us.	крепкие, чтобы нас защищать.
+[Town]	[Город]
+They may not be beautiful,	Может, они и не красивы,
+but they have kind and	но у них добрые и
+gentle hearts. It's a pity	нежные сердца. Жаль,
+that the women here	что женщины здесь
+are more concerned	больше заботятся
+with appearances.	о внешности.
+Don't judge a book	Не судите книгу
+by its cover, but	по обложке, а
+by its contents.	по содержанию.
+This storage solely	Этот склад существует
+exists for serious drinkers.	только для заядлых пьяниц.
+If it's ever shut down,	Если его когда-нибудь закроют,
+I think everyone in town	думаю, весь город
+will riot. Crazy, huh?	взбунтуется. Безумие, правда?
+Veins is famous for its	Veins славится
+wide variety of delicious,	большим выбором вкусного,
+irresistable liquor. Just one	неотразимого спиртного. Одного
+sip's enough to hook you.	глотка достаточно, чтобы подсесть.
+Praise Freya for	Хвала Freya за
+blessing us with the	благословение
+gift of awesome liquor.	чудесным спиртным.
+Her graciousness, her	Её милость, её
+compassion, her liquor	сострадание, её спиртное
+is limitless. Let us pray.	безграничны. Помолимся.
+I really want to	Я так хочу
+ask out the woman	пригласить на свидание женщину,
+right in front of me.	которая прямо передо мной.
+Do you think she'll...?	Как думаешь, она...?
+Crap! Did I say that	Чёрт! Я сказал это
+out loud? I-I-I really	вслух? Я-я-я правда
+didn't want her to hear!	не хотел, чтобы она слышала!
+I heard all that...	Я всё слышала...
+Gosh, he's so clueless.	Ох, какой он бестолковый.
+I don't hate him, but he	Я его не ненавижу, но ему
+should show a bit more	стоило бы показать немного
+backbone if he wants	больше характера, если он хочет
+to impress me. Hmmm...	меня впечатлить. Хм-м...
+If you enjoy a good,	Если любишь хороший
+stiff drink, then you have	крепкий напиток, тебе
+to stop by Veins Tavern~	обязательно стоит заглянуть в таверну Veins~
+If you don't love	Если ты не любишь
+drinking, then Veins	выпить, то таверна Veins
+Tavern is the perfect	— идеальное
+place to learn! ...To	место научиться! ...Как
+love... drinking...	любить... выпивку...
+Isn't the sun so hot?	Разве солнце не печёт?
+Doesn't it make you feel	Разве от него не хочется
+so thirsty? Well, you may	так пить? Что ж, может,
+want to consider quenching	стоит утолить
+that nasty thirst with liquor!	эту ужасную жажду спиртным!
+My job is to serve	Моя работа — подавать
+delicious, life giving	вкусный, живительный
+liquor to my customers to	напиток клиентам, чтобы
+relieve their parched throats.	облегчить их пересохшие глотки.
+Seeing their drunken smiles	Видеть их пьяные улыбки —
+really makes my day~	это правда украшает мой день~
+A lone wolf of the desert.	Одинокий волк пустыни.
+That's me. Well, that's why	Это я. Поэтому
+I'm drinking here alone.	я и пью здесь один.
+Sweet Freya, these	Милая Freya, эти
+drinks are so good.	напитки такие хорошие.
+I could drink all day.	Я мог бы пить целый день.
+Man, the world is just...	Ох, мир — это просто...
+It's just desires...!	Это просто желания...!
+Faith? It helps, you	Вера? Она помогает,
+know? Cuz-cuz desires	знаешь? Пото-потому что желания
+are all just nothing!	— это просто ничто!
+They're nooooooothing!	Они ни-и-и-и-чего не стоят!
+Argh! What is life?!	Аргх! Что такое жизнь?!
+I don't know what to	Я уже не знаю, во что
+believe anymore! Freya!	верить! Freya!
+Freya looooves you!	Freya лю-ю-юбит тебя!
+[Dewata Sailor]	[Моряк Dewata]
+Do you want to visit ^8B4513Dewata Island^000000?	Хотите посетить ^8B4513остров Dewata^000000?
+With its dazzling waves and charming vistas it's a great place to relax.	С ослепительными волнами и очаровательными видами это отличное место для отдыха.
+The transit fee is 10,000 Zeny and 1,000 for VIP.	Плата за переезд — 10,000 Zeny, для VIP — 1,000.
+The transit fee is 10,000 Zeny.	Плата за переезд — 10,000 Zeny.
+^8B4513Dewata^000000 is a beautiful and peaceful island country.	^8B4513Dewata^000000 — прекрасная и мирная островная страна.
+Have a nice trip~	Хорошей поездки~
+You don't have the dough, kid.	У тебя нет деньжат, малыш.
+Come back when you have a bigger wallet.	Приходи, когда кошелёк будет толще.
+Let me know	Скажите мне,
+when you're ready to travel~	когда будете готовы отправиться~
+[Alberta Sailor]	[Моряк Alberta]
+Do you want to go back to Alberta?	Хотите вернуться в Alberta?
+I hope you had a lot of fun on	Надеюсь, вам было очень весело
+your trip to ^8B4513Dewata^000000 Island.	на острове ^8B4513Dewata^000000.
+Have some more fun before you go.	Развлекитесь ещё немного, прежде чем уезжать.
+^8B4513Dewata^000000 Island still has more to offer.	Остров ^8B4513Dewata^000000 может предложить ещё многое.
+[Fruit Fancier]	[Любитель фруктов]
+What's wrong with your faaaaaace? You must really be clueless!	Что с твоим ли-и-ицом? Ты, наверное, совсем ничего не смыслишь!
+Let me drop some knowledge on ya.	Дай-ка я тебе кое-что расскажу.
+I may be a youngling, but no one knows more than I do about ^777700Palm fruit^000000. All right! What do you want to know?	Может, я и маленький, но никто не знает больше меня о ^777700пальмовых плодах^000000. Хорошо! Что хочешь знать?
+About the shell...	О скорлупе...
+About the pulp...	О мякоти...
+About the palm kernel...	О ядре...
+So you want to know about Palm fruit's pulp? Let me explain.	Так хочешь знать о мякоти пальмового плода? Объясню.
+Normally Palm fruit shell is used for making oil. Palm Oil is a useful ingredient for many dishes.	Обычно скорлупу пальмового плода используют для масла. Пальмовое масло — полезный ингредиент многих блюд.
+Hmm... Have you met Memo already? Then it should be easy for you to understand.	Хм... Ты уже видел Мемо? Тогда тебе будет легко понять.
+If you want to know how to use Palm Oil, go find Memo on the north side of Dewata island. Everyday, he makes traditional drinks with Palm Oil.	Если хочешь знать, как использовать пальмовое масло, найди Мемо на севере острова Dewata. Он каждый день делает с пальмовым маслом традиционные напитки.
+Anyways, we refer to the oil that comes from the Palm fruit as Palm oil or Coconut oil, which is well known for it's quality.	Как бы то ни было, масло из пальмового плода мы зовём пальмовым или кокосовым, оно славится качеством.
+The leftovers from oil production gets dried, and used for fuel in cooking or heating.	Остатки после производства масла сушат и используют как топливо для готовки или отопления.
+It burns well and has a good smell, can't get better than that.	Горит хорошо и приятно пахнет, лучшего и не надо.
+Ok!! That is all about the pulp, it takes too long to explain all those useful effects for Palm fruit shells.	Хорошо!! Это всё о мякоти, слишком долго объяснять все полезные свойства скорлупы пальмовых плодов.
+It's not like this is the extent of my knowledge. Don't get me wrong!	Не думай, что на этом мои знания заканчиваются. Не пойми меня неправильно!
+So you want to know about the Palm interior? Let me explain.	Так хочешь знать о внутренности пальмового плода? Объясню.
+Palm tree fruit has 2 layers of pulp. Outside is very rough, and the inside is smooth...	Плод пальмы имеет 2 слоя мякоти. Снаружи очень грубый, а внутри гладкий...
+Hmm... Yes! the pulp of Palm tree fruit is a little bit harder than a walnut shell, must be the water it contains inside.	Хм... Да! Мякоть плода пальмы немного твёрже скорлупы грецкого ореха, наверное, из-за воды внутри.
+Inside of the shell, there's about 300cc water which is useful in quenching people's thirst since Dewata island has very hot weather.	Внутри скорлупы около 300 мл воды, которая хорошо утоляет жажду, ведь на острове Dewata очень жарко.
+And it's not like we just throw it away once we drink the water inside!!	И мы не просто выбрасываем его, выпив воду!!
+We also can make a quality canteen out of it! Like I said, it has really thick outer shell enough and can act as a water bottle.	Из него ещё можно сделать хорошую флягу! Как я говорил, у него достаточно толстая внешняя скорлупа, чтобы служить бутылкой для воды.
+It is also great to make charcoal. Charcoal made out of palm fruit is well known for long lasting and quality fire,	Из него также отличный уголь. Уголь из пальмовых плодов славится долгим и качественным жаром,
+People love to cook seafoods and chicken with Palm fruit charcoal..	люди любят готовить на нём морепродукты и курицу..
+It has the extra bonus of being burning with a pleasant palm smell	А ещё бонус — он горит с приятным пальмовым запахом
+Ok!! That is all for pulp information, it takes too long to explain all those useful effects.	Хорошо!! Это всё о мякоти, слишком долго объяснять все полезные свойства.
+It's not like this is all I know. Don't get me wrong!	Не думай, что это всё, что я знаю. Не пойми меня неправильно!
+So, you want to know about tender kernel inside? Let me explain for you	Так хочешь знать о нежном ядре внутри? Объясню тебе
+The kernel inside of the hard pulp is used as a natural digestive.	Ядро внутри твёрдой мякоти используют как природное средство для пищеварения.
+Not much to say about the kernel inside..	О ядре внутри много не скажешь..
+but we do make sure to use every part of the palm fruit.	но мы обязательно используем каждую часть пальмового плода.
+Wouldn't you agree?	Разве нет?
+Arrgg! You have no interest in the world!	А-р-ргх! Тебя ничего в мире не интересует!
+[Lazy Young Man]	[Ленивый юноша]
+Why are you carrying so much? Isn't it heavy?	Зачем ты несёшь столько? Разве не тяжело?
+Wewt~!! Isn't that Palm Juice?	Ого~!! Это же Palm Juice?
+Can you give me that? I just woke	Дашь мне? Я только что проснулся,
+up, and my throat is parched!	в горле пересохло!
+Do not give	Не давать
+Really? For me?? I'll give you this in return... Thanks... Hehe~	Правда? Мне?? Дам тебе взамен вот это... Спасибо... Хе-хе~
+So be it~ Ok...	Ну и пусть~ Ладно...
+Ah~ Thristy~ Anyone have some Palm	Ах~ Пить хочу~ У кого-нибудь есть Palm
+juice for me?~	juice для меня?~
+Arrgg~ I'm thirsty~~ so thirsty~~	А-р-ргх~ Пить хочу~~ так пить хочу~~
+Give me Palm juice... Palm Juuiice~~	Дайте Palm juice... Palm Ju-u-uice~~
+[Nasolo]	[Насоло]
+Wow~ Pure ocean, a warm beach...	Ого~ Чистое море, тёплый пляж...
+Perfect for a date with a girlfriend...	Идеально для свидания с девушкой...
+If only I had one...	Если бы она у меня была...
+I wonder when my princess will come...	Интересно, когда же придёт моя принцесса...
+[Restauranteur]	[Ресторатор]
+You came to taste my dish? It is always good to eat with an empty stomach.	Ты пришёл попробовать моё блюдо? Есть всегда хорошо на голодный желудок.
+Welcome to the island of Dewata.	Добро пожаловать на остров Dewata.
+I hope you behave like a noble	Надеюсь, ты будешь вести себя как благородный
+traveler, unlike some of these	путешественник, а не как некоторые из этих
+teenage punks...	юных хулиганов...
+About Dewata dishes	О блюдах Dewata
+Today's menu?	Меню на сегодня?
+I'm okay.	Мне ничего не нужно.
+Need info about our foods? Well... I don't have much to talk about, but feel free to listen if you want.	Нужны сведения о нашей еде? Что ж... Мне особо нечего рассказывать, но послушай, если хочешь.
+So much to cover, let me begin.	Столько всего рассказать, начну.
+First, Dewata dishes have special names based on each cooking recipe,	Во-первых, блюда Dewata имеют особые названия в зависимости от рецепта,
+If dish name has 'Goreng' in it, then it is either stir or deep fried food.	Если в названии блюда есть «Goreng», это жареная или обжаренная во фритюре еда.
+If it is a type of 'Bakar', then it is a grilled food.	Если это «Bakar», то это еда на гриле.
+And if it's 'Satay', then you are eating a skewered dish.	А если «Satay», то ты ешь блюдо на шпажках.
+Second, we have dishes named after basic ingredients,	Во-вторых, у нас есть блюда, названные по основным ингредиентам,
+In Dewata island, we call rice as Nasi, noodle as Mie, bread as Roti, chicken as Ayam, fish as Ikan, and corn as Jagung.	На острове Dewata рис мы зовём Nasi, лапшу — Mie, хлеб — Roti, курицу — Ayam, рыбу — Ikan, а кукурузу — Jagung.
+So, if rice is fried we call it 'Nasi Goreng', and fried noodle is 'Mie Goreng'.	Так что жареный рис мы зовём «Nasi Goreng», а жареную лапшу — «Mie Goreng».
+Well... This is enough to enjoy our foods in Dewata!! If you are hungry, we have our special set menu for only ^0000FF5000^000000 Zeny.	Что ж... Этого достаточно, чтобы наслаждаться нашей едой на Dewata!! Если ты голоден, у нас есть особый комплекс всего за ^0000FF5000^000000 Zeny.
+We have 2 items 'Nasi Goreng' and 'Satay'. Which one do you want?	У нас 2 блюда: «Nasi Goreng» и «Satay». Какое хочешь?
+Nasi Goreng	Nasi Goreng
+This is Nasi Goreng fried with my special sauce plus egg fry on the top. It only costs ^0000FF5000^000000 Zeny.	Это Nasi Goreng, жаренный с моим особым соусом и яичницей сверху. Стоит всего ^0000FF5000^000000 Zeny.
+This is the Satay, a slice of meat skewered and grilled over Palm fruit charcoal. It costs only ^0000FF5000^000000 Zeny.	Это Satay — кусочки мяса на шпажке, зажаренные на угле из пальмовых плодов. Стоит всего ^0000FF5000^000000 Zeny.
+Taste	Попробовать
+Walk away	Уйти
+Where's the money kid? Sheesh! No free food here! Ok?	Где деньги, малыш? Эх! Бесплатной еды здесь нет! Ясно?
+It's a shame you won't taste this great dish...	Жаль, что ты не попробуешь этого отличного блюда...
+Are you serious? This is not even funny.	Ты серьёзно? Это даже не смешно.
+[Gourmet]	[Гурман]
+Oh... it's like a party in my	О... это как праздник у меня во
+mouth... and everyone's invited!	рту... и все приглашены!
+Master~ One more please~	Хозяин~ Ещё одну, пожалуйста~
+You must try this! The Food here is succulent~	Ты должен это попробовать! Еда здесь сочная~
+How many has he already eaten?	Сколько он уже съел?
+He must be big eater, not the gourmet...	Он, наверное, обжора, а не гурман...
+Have you been to Prontera yet? I think I've seen him somewhere..	Ты уже бывал в Prontera? Кажется, я где-то его видел..
+This temple behind me is called Borobudur.	Храм позади меня называется Borobudur.
+Borobudur temple was built in the 9th century	Храм Borobudur построили в 9 веке,
+to venerate the Great Buddha, an ancient religious figure.	чтобы почитать Великого Будду, древнюю религиозную фигуру.
