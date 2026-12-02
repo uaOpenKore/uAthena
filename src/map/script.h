@@ -90,7 +90,7 @@ struct dbt* script_get_userfunc_db(void);
 
 int script_config_read(char *cfgName);
 int do_init_script(void);
-// [lang] NPC dialog translation (db/lang_ua.txt, db/lang_ru.txt)
+// [lang] NPC dialog translation (db/lang_<code>.txt; Ukrainian db/lang_ua.txt)
 void script_lang_load(void);
 const char* script_lang_text(struct map_session_data* sd, const char* text);
 const char* script_lang_menu(struct map_session_data* sd, const char* menu, char* out, size_t outlen);
