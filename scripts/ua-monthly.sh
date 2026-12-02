@@ -15,30 +15,65 @@ systemctl stop uAthena.target
 for i in $(seq 1 90); do systemctl is-active --quiet $GAME || break; sleep 2; done
 if systemctl is-active --quiet $GAME; then echo "uAthena did not stop - aborting"; exit 1; fi
 
-# 2. Backup of both databases (the log tables may be in ragnarok or in log), checked before anything is
-#    deleted: mysqldump writes "-- Dump completed" as its last line only when the whole dump went through.
-#    Kept in /root/backup, the last 6.
+# 2. The databases are wherever the game's conf says (on prod another server, 51.77.43.93): a plain "mysql" here
+#    talks to the local socket, found nothing and the backup "failed" - the 2026-12-01 run stopped there and
+#    restarted the game without a reboot. Host / port / user / password come from conf/inter_athena.conf and
+#    conf/import/inter_conf.txt (the import wins), main DB from char_server_*, log DB from log_db_*.
+UA="${UA_DIR:-$(cd "$(dirname "$0")/.." && pwd)}"   # the game dir (scripts/..); UA_DIR=... to override
+[ -f "$UA/conf/inter_athena.conf" ] || UA=/opt/uathena/bin
+conf_val() {  # conf_val <key> -> last value of "<key>: value" in the inter conf + its import
+	local v=""
+	for f in "$UA/conf/inter_athena.conf" "$UA/conf/import/inter_conf.txt"; do
+		[ -f "$f" ] || continue
+		grep -q "^[[:space:]]*$1:" "$f" || continue   # a key present in the import wins, even when empty
+		v=$(sed -n "s/^[[:space:]]*$1:[[:space:]]*//p" "$f" | sed 's/[[:space:]]*$//' | tail -n 1)
+	done
+	printf '%s' "$v"
+}
+make_cnf() {  # make_cnf <file> <host> <port> <user> <password>: client options, readable by root only
+	umask 077
+	printf '[client]\nhost=%s\nport=%s\nuser=%s\n' "$2" "$3" "$4" > "$1"
+	[ -n "$5" ] && printf 'password="%s"\n' "$5" >> "$1"
+	return 0
+}
+CNF_MAIN=$(mktemp); CNF_LOG=$(mktemp)
+trap 'rm -f "$CNF_MAIN" "$CNF_LOG"' EXIT
+DB_MAIN=$(conf_val char_server_db); DB_LOG=$(conf_val log_db)
+make_cnf "$CNF_MAIN" "$(conf_val char_server_ip)" "$(conf_val char_server_port)" "$(conf_val char_server_id)" "$(conf_val char_server_pw)"
+make_cnf "$CNF_LOG" "$(conf_val log_db_ip)" "$(conf_val log_db_port)" "$(conf_val log_db_id)" "$(conf_val log_db_pw)"
+echo "databases: $DB_MAIN on $(conf_val char_server_ip), $DB_LOG on $(conf_val log_db_ip)"
+
+#    Backup of both databases, checked before anything is deleted: mysqldump writes "-- Dump completed" as its
+#    last line only when the whole dump went through. Kept in /root/backup, the last 6.
 BK=/root/backup
 mkdir -p "$BK"
+dump() {  # dump <cnf> <db> <file>
+	mysqldump --defaults-file="$1" --single-transaction --routines --triggers --databases "$2" | gzip > "$3" \
+		&& zcat "$3" | tail -n 1 | grep -q '^-- Dump completed'
+}
 F="$BK/rag_backup_$(date +%F).sql.gz"
-DBS=$(mysql -N -e "SELECT schema_name FROM information_schema.schemata WHERE schema_name IN ('ragnarok','log')")
-if [ -z "$DBS" ] || ! mysqldump --single-transaction --routines --triggers --databases $DBS | gzip > "$F" \
-		|| ! zcat "$F" | tail -n 1 | grep -q '^-- Dump completed'; then
+FL="$BK/rag_log_backup_$(date +%F).sql.gz"
+if [ -z "$DB_MAIN" ] || ! dump "$CNF_MAIN" "$DB_MAIN" "$F" || { [ -n "$DB_LOG" ] && ! dump "$CNF_LOG" "$DB_LOG" "$FL"; }; then
 	echo "BACKUP FAILED - nothing truncated, no update, no reboot; starting the game again"
 	systemctl start uAthena.target
 	exit 1
 fi
-echo "backup: $F ($(du -h "$F" | cut -f1))"
+echo "backup: $F ($(du -h "$F" | cut -f1))${DB_LOG:+, $FL ($(du -h "$FL" | cut -f1))}"
 ls -1t "$BK"/rag_backup_*.sql.gz | tail -n +7 | xargs -r rm -f
+ls -1t "$BK"/rag_log_backup_*.sql.gz 2>/dev/null | tail -n +7 | xargs -r rm -f
 
 # 3. Log tables: whichever of them exist, in either database.
-for t in $(mysql -N -e "SELECT CONCAT(table_schema,'.',table_name) FROM information_schema.tables
-		WHERE table_schema IN ('ragnarok','log') AND table_name IN ('charlog','loginlog','login_error',
-		'interlog','picklog','zenylog','mvplog','branchlog','atcommandlog','npclog','chatlog','droplog',
-		'presentlog','producelog','refinelog','tradelog','vendlog')"); do
-	mysql -e "TRUNCATE TABLE $t" && echo "truncated $t"
+for cnf_db in "$CNF_MAIN:$DB_MAIN" "$CNF_LOG:$DB_LOG"; do
+	cnf=${cnf_db%%:*}; db=${cnf_db#*:}
+	[ -n "$db" ] || continue
+	for t in $(mysql --defaults-file="$cnf" -N -e "SELECT table_name FROM information_schema.tables
+			WHERE table_schema='$db' AND table_name IN ('charlog','loginlog','login_error',
+			'interlog','picklog','zenylog','mvplog','branchlog','atcommandlog','npclog','chatlog','droplog',
+			'presentlog','producelog','refinelog','tradelog','vendlog')"); do
+		mysql --defaults-file="$cnf" -e "TRUNCATE TABLE \`$db\`.\`$t\`" && echo "truncated $db.$t"
+	done
+	mariadb-check --defaults-file="$cnf" --optimize --databases "$db"
 done
-mariadb-check --optimize --databases $DBS
 
 # 4. System logs.
 logrotate -f /etc/logrotate.conf
