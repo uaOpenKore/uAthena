@@ -123,11 +123,13 @@ class Session:
             raise RuntimeError("select: unexpected packet 0x%04x" % cmd)
 
     # ------------------------------------------------------------ map server
-    def map_enter(self, cid=None, lid1=None, timeout=15, pad13=b"\x37\x33\x36\x64"):
-        """Send the map login. Returns ('ok', None) | ('refused', code) | ('timeout', None)."""
+    def map_enter(self, cid=None, lid1=None, timeout=15, pad8=0x65, pad13=b"\x37\x33\x36\x64"):
+        """Send the map login. Returns ('ok', None) | ('refused', code) | ('timeout', None).
+        pad8 / pad13: byte 8 and bytes 13-16 (the original client's padding); BornRok sends its UI language index
+        in pad8 and b"BRK" + a capability byte in pad13."""
         s = socket.create_connection((HOST, MAP_PORT), timeout=timeout)
         self.map_sock = s
-        pkt = (struct.pack("<H", 0x9b) + b"\x39\x33" + struct.pack("<I", self.aid) + b"\x65"
+        pkt = (struct.pack("<H", 0x9b) + b"\x39\x33" + struct.pack("<I", self.aid) + bytes([pad8])
                + struct.pack("<I", cid if cid is not None else self.cid) + pad13
                + struct.pack("<I", lid1 if lid1 is not None else self.lid1)
                + struct.pack("<I", int(time.time() * 1000) & 0xFFFFFFFF) + bytes([self.sex or 0]))
