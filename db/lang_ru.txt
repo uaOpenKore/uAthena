@@ -15408,3 +15408,1803 @@ refining items.	refining items.
 refined items.	refined items.
 upgraded items.	upgraded items.
 forged items.	forged items.
+I see...Well, seeing as you have leisure time to spare, I encourage you to peruse as many books as you can.	Ясно... Что ж, раз у тебя есть свободное время, советую прочитать как можно больше книг.
+You can find and research every worldly matter within their pages.	На их страницах можно найти и исследовать любое дело этого мира.
+Ah yes, you can not become the most intelligent person merely by reading all the books around you...	А, да, самым умным человеком не станешь, просто прочитав все книги вокруг...
+However, for a Sage such as myself, the knowledge found in books is most important.	Однако для Sage, как я, знания из книг — самое важное.
+You don't seem to be qualified yet.	Ты, похоже, ещё не соответствуешь требованиям.
+Remember, you must reach at least job level 40 to become a Sage.	Помни, чтобы стать Sage, нужно достичь хотя бы 40 уровня профессии.
+You possess remaining skill points...	У тебя остались очки навыков...
+Before you submit your dissertation, please take care this matter first.	Прежде чем подавать диссертацию, пожалуйста, сначала уладь это.
+Ho~ So? Did you finally complete your dissertation? Well done.	Хо~ Ну? Ты наконец завершил диссертацию? Молодец.
+Although it's roughly written, it's well done for a beginner.	Хоть написано грубовато, для начинающего очень хорошо.
+Ah yes...you seem to be proficient in studying.	А да... ты, похоже, искусен в учёбе.
+Congratulations! You have now become a Sage.	Поздравляю! Теперь ты Sage.
+Always remember to keep a studious and analytical mindset.	Всегда сохраняй любознательный и аналитический склад ума.
+Also, keep this dissertation and treat it with care, since it is one and only book you have written.	А ещё береги эту диссертацию и обращайся с ней бережно, ведь это единственная книга, которую ты написал.
+You may have need of it one of these days. And it shall forever remind of this grandiose moment.	Когда-нибудь она может тебе понадобиться. И она всегда будет напоминать об этом величественном мгновении.
+Well then...May God fill your path with knowledge.	Что ж... Да наполнит Бог твой путь знаниями.
+Study with diligence!!	Учись усердно!!
+Hmm? What has happened to you? Where did you leave your dissertation?	Хм? Что с тобой случилось? Где ты оставил диссертацию?
+Please bring it to me so that you may pass the test.	Пожалуйста, принеси её мне, чтобы сдать тест.
+Wait...you didn't lose it, did you?	Постой... ты ведь её не потерял?
+Well...that's your business. It is regrettable that you won't be able to get a chance to write a book anymore.	Что ж... это твоё дело. Жаль, что у тебя уже не будет возможности написать книгу.
+*Chuckle* Becoming a Sage isn't as simple as you may have assumed.	*Посмеивается* Стать Sage не так просто, как ты, наверное, думал.
+You cannot become a Sage because your magic skills are inadequate...	Ты не можешь стать Sage, потому что твои магические навыки недостаточны...
+Study diligently, and return when you finish your dissertation.	Учись усердно и возвращайся, когда завершишь диссертацию.
+Until then, farewell!	До тех пор — прощай!
+[Metheus Sylphe]	[Метеус Сильф]
+Schweicherbil Magic	Магическая академия
+Academy. W-wait a second...	Schweicherbil. П-постой...
+Do I know you from somewhere?	Мы откуда-то знакомы?
+We've met before, haven't	Мы ведь уже встречались,
+we? Oh gosh, I must sound	правда? Ох, наверное, я звучу
+pretty crazy. I'm sorry, I guess it's because I haven't been	как сумасшедший. Извини, наверное, это потому, что я плохо
+sleeping too well? Oh well,	сплю? Ну что ж,
+have a good day, adventurer~	хорошего дня, путник~
+Oh nice to meet you again, long time no see.	О, рад снова видеть, давно не виделись.
+So how's it going with the studying?	Так как учёба?
+It's okay to study books and magic scrolls all day, 	Можно весь день изучать книги и магические свитки,
+but you must go outside and fight with monsters as much as you can in order to be a well experienced Sage.	но чтобы стать опытным Sage, нужно выходить и как можно больше сражаться с монстрами.
+If you know any Sage candidates, please give them some advice...	Если знаешь кандидатов в Sage, пожалуйста, дай им совет...
+Also, please give my regards to your colleagues as well.	И передавай привет коллегам.
+Welcome to the Schweicherbil Magic Academy.	Добро пожаловать в Магическую академию Schweicherbil.
+This place is specialized in Sage class training. Mostly, what we do is study about monsters and magic spells.	Здесь специализируются на обучении Sage. В основном мы изучаем монстров и заклинания.
+We always welcome new students.	Мы всегда рады новым студентам.
+People who are at job jevel 40 as Mage class are qualified to apply for enrollment.	Подать заявление на поступление могут маги 40 уровня профессии.
+By passing selected courses, we will then approve them as Sages.	Пройдя определённые курсы, мы признаём их Sage.
+If you're interested in the Sage class, please come again.	Если интересуешься профессией Sage, приходи снова.
+And have a good day.	И хорошего дня.
+This place is specialized in Sage class training. What we do is study about monsters and magic spells.	Здесь специализируются на обучении Sage. Мы изучаем монстров и заклинания.
+If you have any Mage friends, please let them know about this academy.	Если у тебя есть друзья-маги, расскажи им об этой академии.
+Oh, You're a Mage. How may I assist you?	О, ты маг. Чем могу помочь?
+I want to enroll in the school.	Я хочу поступить в школу.
+I see. Do you wish to become a Sage?	Ясно. Хочешь стать Sage?
+Unfortunately, we are not in charge of changing your job to the Sage class.	К сожалению, мы не занимаемся сменой профессии на Sage.
+After you enter this academy and pass certain courses...	После поступления в эту академию и прохождения определённых курсов...
+you will receive official approval to conduct studies as a Sage.	ты получишь официальное разрешение вести исследования как Sage.
+For this reason, we do not speak of this proccess as a job change, but as graduation.	Поэтому мы называем этот процесс не сменой профессии, а выпуском.
+Anyway, if you enter your application for this academy, I will inform you about the registration fee and will let you take the test.	Как бы то ни было, если подашь заявление в эту академию, я скажу о регистрационном взносе и допущу тебя к тесту.
+For your information, if you bring ^3355FFOld Magicbook^000000 and ^3355FFNecklace of Wisdom^000000, 	К твоему сведению: если принесёшь ^3355FFOld Magicbook^000000 и ^3355FFNecklace of Wisdom^000000,
+you don't have to pay for the Registration Fee to enroll in the school.	регистрационный взнос для поступления платить не придётся.
+After you register, you will be able to take the entrance test.	Зарегистрировавшись, сможешь сдать вступительный тест.
+If you pass the test, you will write a thesis for a given subject.	Если сдашь, напишешь диссертацию на заданную тему.
+The Dean of the academy will decide whether or not you are qualified.	Декан академии решит, достоин ли ты.
+If you're granted admission, you will be able to join in study and research activities as a Sage.	Если тебя примут, сможешь присоединиться к учёбе и исследованиям как Sage.
+You're always welcome to join us.	Тебе всегда рады.
+I see, you want to join the academy. Once again, welcome to the Schweicherbil Magic Academy.	Ясно, хочешь поступить в академию. Ещё раз добро пожаловать в Магическую академию Schweicherbil.
+People who have already met the basic requirement by reaching at Mage job level 40 are qualified for enrollment.	Поступать могут те, кто уже выполнил базовое требование — 40 уровень профессии мага.
+A small registration fee will also be required.	Также нужен небольшой регистрационный взнос.
+The registration fee is 70,000 zeny.	Регистрационный взнос — 70 000 zeny.
+However, if you bring ^3355FFOld Magicbook^000000 and ^3355FFNecklace of Wisdom^000000, you will be exempt from this fee.	Однако если принесёшь ^3355FFOld Magicbook^000000 и ^3355FFNecklace of Wisdom^000000, тебя освободят от взноса.
+So, do you wish to apply immediately?	Так желаешь подать заявление сразу?
+The fee is much too expensive.	Взнос слишком дорогой.
+I will come back later.	Я приду позже.
+I'm sorry, but you haven't met the basic requirements yet.	Извини, но ты ещё не выполнил базовых требований.
+Please go study more and reach Mage job level 40 first.	Пожалуйста, иди поучись ещё и сначала достигни 40 уровня профессии мага.
+You have unused skill points left. Please go learn all those skills you've been planning to learn.	У тебя остались неиспользованные очки навыков. Пожалуйста, иди изучи все навыки, которые планировал.
+We do not accept any ambiguous candidates.	Мы не принимаем неопределившихся кандидатов.
+Very well. Let's complete your application form.	Хорошо. Заполним твоё заявление.
+Please put your signature here.	Пожалуйста, подпишись здесь.
+Oh, you've mastered the Mage job! You're great!! *Clap Clap Clap*	О, ты освоил профессию мага! Ты великолепен!! *Аплодисменты*
+In reward for your great effort, you will be exempt from the registration fee!	В награду за твои большие усилия ты освобождён от регистрационного взноса!
+Yes, everything's ready.	Да, всё готово.
+Next, you will take an entrance test.	Дальше сдашь вступительный тест.
+Please visit Professor Claytos.	Пожалуйста, зайди к профессору Клайтосу.
+He's in the left room.	Он в левой комнате.
+Will you pay the registration fee with 70,000 zeny?	Оплатишь регистрационный взнос 70 000 zeny?
+Or will you give me ^3355FFOld Magicbook^000000 and ^3355FFNecklace of Wisdom^000000?	Или отдашь мне ^3355FFOld Magicbook^000000 и ^3355FFNecklace of Wisdom^000000?
+Pay 70,000 zeny.	Оплатить 70 000 zeny.
+Give him Old Magicbook and Necklace of Wisdom.	Отдать Old Magicbook и Necklace of Wisdom.
+Thank you, your application has been accepted.	Спасибо, твоё заявление принято.
+What a shame! It seems you didn't bring enough money for tuition.	Жаль! Похоже, ты принёс мало денег на обучение.
+Please make sure you have at least 70,000 zeny to enroll in classes.	Пожалуйста, убедись, что у тебя есть хотя бы 70 000 zeny, чтобы записаться на занятия.
+Next, you will take the entrance test.	Дальше сдашь вступительный тест.
+Umm...It seems you didn't bring any of those?	Хм... Похоже, ты не принёс ни одного из них?
+I suppose you left them somewhere behind. Please go get them, and then come back.	Наверное, где-то оставил. Пожалуйста, принеси их и возвращайся.
+Before we talk about the registration fee, it seems you haven't met the basic requirement yet, Mage job level 40.	Прежде чем говорить о регистрационном взносе: похоже, ты ещё не выполнил базовое требование — 40 уровень профессии мага.
+Please go study more, and then come back to enroll.	Пожалуйста, иди ещё поучись и возвращайся поступать.
+Well, I can't help you with that issue. If you don't have the fee, you are not allowed to enter the academy.	Что ж, с этим я не помогу. Без взноса в академию не пускают.
+Even if you might think it's absurdly expensive, it's a justifiable price to pay in order to become a Sage.	Даже если тебе кажется, что это безумно дорого, это оправданная цена, чтобы стать Sage.
+Anyway... oh! You mastered the Mage job! You're truly exemplary!! *Clap Clap Clap*.	Как бы то ни было... о! Ты освоил профессию мага! Ты поистине образцовый!! *Аплодисменты*.
+As a reward for your great effort, you will be exempt from the registration fee!	В награду за твои большие усилия ты освобождён от регистрационного взноса!
+Okay, let's complete the application form.	Хорошо, заполним заявление.
+Please visit professor Claytos.	Пожалуйста, зайди к профессору Клайтосу.
+Even if you may think it's absurdly expensive, it's a justifiable price to pay in order to become a Sage.	Даже если тебе кажется, что это безумно дорого, это оправданная цена, чтобы стать Sage.
+Alternatively, you could try to find ^3355FFOld Magicbook^000000 and ^3355FFNecklace of Wisdom^000000.	Или можешь попробовать найти ^3355FFOld Magicbook^000000 и ^3355FFNecklace of Wisdom^000000.
+If you don't wish to do that, you must save some money for the registration fee.	Если не хочешь этого, придётся накопить денег на регистрационный взнос.
+Goodbye, and have a good day.	До свидания и хорошего дня.
+Oh, I guess you don't have enough money?	О, похоже, тебе не хватает денег?
+Under the existing provisions, you must pay 70,000 zeny for the application...	Согласно действующим правилам, за заявление нужно заплатить 70 000 zeny...
+Please...is there any way?	Пожалуйста... есть ли какой-то способ?
+Ok, I will come back later.	Хорошо, я приду позже.
+Hmmm...then I shall offer a special option!	Хм-м... тогда предложу особый вариант!
+You will pay 30,000 zeny and bring some items as compensation for the tuition discount.	Заплатишь 30 000 zeny и принесёшь несколько предметов как компенсацию за скидку на обучение.
+Please gather the following items.	Пожалуйста, собери такие предметы.
+50 ^3355FFFeather of Birds^000000	50 ^3355FFFeather of Birds^000000
+50 ^3355FFFluff^000000	50 ^3355FFFluff^000000
+25 ^3355FFIron Ore^000000	25 ^3355FFIron Ore^000000
+If you bring those items, your tuition will be 30,000 zeny, in lieu of the original 70,000 zeny fee.	Если принесёшь эти предметы, обучение будет стоить 30 000 zeny вместо исходных 70 000 zeny.
+50 ^3355FFClover^000000	50 ^3355FFClover^000000
+50 ^3355FFFeather^000000	50 ^3355FFFeather^000000
+25 ^3355FFSquid Ink^000000	25 ^3355FFSquid Ink^000000
+If you bring the aforementioned items, the tuition fee will be 30,000 zeny, rather than the original 70,000 zeny fee.	Если принесёшь указанные предметы, плата за обучение будет 30 000 zeny, а не исходные 70 000 zeny.
+If you bring those items, your tuition will only be 30,000 zeny, instead of the original 70,000 zeny fee.	Если принесёшь эти предметы, обучение будет стоить всего 30 000 zeny вместо исходных 70 000 zeny.
+I am sure it's a very reasonable option for you.	Уверен, это очень выгодный для тебя вариант.
+Ah yes, before gathering all of those items, if you happen to have 70,000 zeny, I will be more than happy to receive the full payment.	А, да, если ещё до сбора всех этих предметов у тебя найдётся 70 000 zeny, я с радостью приму полную оплату.
+That is, after all, our original policy.	В конце концов, это наше исходное правило.
+Alternatively, you can bring me ^3355FFOld Magicbook^000000 and ^3355FFNecklace of Wisdom^000000.	Или можешь принести мне ^3355FFOld Magicbook^000000 и ^3355FFNecklace of Wisdom^000000.
+Ah yes, take your time...	А, да, не торопись...
+I see, take your time. You can also take a look around.	Ясно, не торопись. Можешь и осмотреться вокруг.
+Welcome, once again.	Ещё раз добро пожаловать.
+Well done. Let me proceed with your application request.	Молодец. Позволь продолжить обработку твоего заявления.
+I am sorry to say that you are not ready yet.	Жаль говорить, но ты ещё не готов.
+Although you brought all of the items, the money you have now is less than 30,000 zeny.	Хоть ты и принёс все предметы, денег у тебя сейчас меньше 30 000 zeny.
+As I told you before, you must bring all of those items, as well as the 30,000 zeny together.	Как я уже говорил, нужно принести все эти предметы вместе с 30 000 zeny.
+Please make sure that you have the required items and money.	Пожалуйста, убедись, что у тебя есть нужные предметы и деньги.
+I am sorry to say that it seems you didn't bring all of the required items.	Жаль говорить, но, похоже, ты принёс не все нужные предметы.
+I shall remind you what to bring, in case you have forgotten.	Напомню, что нужно принести, если ты забыл.
+Please bring the following items to me.	Пожалуйста, принеси мне такие предметы.
+If you bring all of these items, your tuition fee will be reduced from 70,000 zeny to 30,000 zeny.	Если принесёшь все эти предметы, плата за обучение будет снижена с 70 000 zeny до 30 000 zeny.
+Let's complete the application form.	Заполним заявление.
+Ah yes, everything is in readiness.	А, да, всё готово.
+Huh? What are you doing here? You're supposed to be taking the entrance test by now.	А? Что ты тут делаешь? Ты уже должен был сдавать вступительный тест.
+Please visit Professor Claytos in the left room.	Пожалуйста, зайди к профессору Клайтосу в левой комнате.
+Oh, are you done with the dissertation?	О, ты закончил диссертацию?
+Sure, you can submit it to Dean Kayron.	Конечно, можешь подать её декану Кайрону.
+So long as you make the effort, you should achieve good results.	Если приложишь усилия, достигнешь хороших результатов.
+Oh sorry, this is a rather inconvenient time to converse.	Ой, извини, сейчас довольно неудобное время для разговора.
+Please come back later. I apologize for troubling you.	Пожалуйста, приходи позже. Извини за беспокойство.
+[Claytos Verdo]	[Клайтос Вердо]
+Eh? What? Why are you back here?	А? Что? Зачем ты вернулся?
+Do you want to enter the school again?	Хочешь снова поступить в школу?
+Now, I understand how you feel. Since you graduated, you have become a Sage. A Sage...until the end of your days.	Что ж, я понимаю твои чувства. С тех пор как ты выпустился, ты стал Sage. Sage... до конца своих дней.
+So, be strong and independent. Try to explore some places where nobody else has ventured to go.	Так что будь сильным и самостоятельным. Попробуй исследовать места, куда ещё никто не ходил.
+Don't forget to record everything you've experienced.	Не забывай записывать всё пережитое.
+You must share your knowledge with others by taking excellent notes.	Ты должен делиться знаниями с другими, ведя отличные заметки.
+What are you doing here, kid?	Что ты тут делаешь, малыш?
+This is a Magic Academy, not a day care center.	Это магическая академия, а не детский сад.
+Go outside and play with the Porings. That's your job.	Иди на улицу и играй с Poring. Это твоя работа.
+Go out, chop chop!!	Вон, живо-живо!!
+Well...look who came crawling back. Magic addict.	Ну... гляньте, кто приполз обратно. Магический зависимый.
+Yeah yeah, so it's not so bad to be devoted to magic.	Да-да, не так уж и плохо быть преданным магии.
+But I hope you remember, no one can live alone.	Но надеюсь, ты помнишь: никто не может жить один.
+Although you're strong enough for solo play, you must cooperate and help other people. That's what a Wizard shoud stand for.	Хоть ты и достаточно силён, чтобы играть одному, ты должен сотрудничать и помогать другим. Вот за что должен стоять Wizard.
+Hmm... I understand that you want to enter our prestigious academy, but since you chose to live as a different class,	Хм... Я понимаю, что ты хочешь поступить в нашу престижную академию, но поскольку ты выбрал жизнь другой профессии,
+I don't think you can become a Sage.	не думаю, что ты можешь стать Sage.
+So, don't go around regretting why you chose a job other than Sage. You'd better go out and hunt, leveling up your current job.	Так что не жалей, что выбрал другую профессию, а не Sage. Лучше иди охоться и качай свою нынешнюю профессию.
+What, do you want to be a sage?	Что, хочешь быть Sage?
+I can tell by your eyes, hungering for wisdom.	Вижу по глазам, что ты жаждешь мудрости.
+Of course, if you want to be a Sage, you must first enter the academy.	Конечно, если хочешь стать Sage, сначала нужно поступить в академию.
+Apply for enrollment, and then come again.	Подай заявление на поступление и приходи снова.
+Hah! You didn't even finish the application process!?	Ха! Ты даже не завершил подачу заявления!?
+I see...did Metheus tell you something?	Ясно... Метеус тебе что-то сказал?
+Do your best. It'll be a good experience for you.	Старайся. Для тебя это будет хороший опыт.
+Come again when you finish the application.	Приходи снова, когда завершишь заявление.
+You applied for this test already, didn't you?	Ты ведь уже подал заявление на этот тест, да?
+The test that I am going to give you will test your knowledge on all of the academic subjects in the world.	Тест, который я тебе дам, проверит твои знания по всем академическим предметам мира.
+I will give you 20 questions, with each question being worth 5 points. When you earn a grade of 80 points, you will pass the test.	Я задам 20 вопросов, каждый по 5 баллов. Набрав 80 баллов, сдашь тест.
+Okay, there's no need to wait. Let's start right away	Хорошо, нечего ждать. Начнём сразу
+Oh, and if you don't answer immediately, the test will be cancelled.	О, и если не ответишь сразу, тест отменят.
+1. Choose an item that the Gift merchant in Prontera does not sell.	1. Выберите предмет, который не продаёт торговец подарками в Prontera.
+2. Choose a city where you cannot purchase a Stiletto.	2. Выберите город, где нельзя купить Stiletto.
+3. Choose the closest city to Turtle Island.	3. Выберите ближайший к Turtle Island город.
+4. Choose the monster that is a different type than the others.	4. Выберите монстра другого типа, чем остальные.
+5. Choose the monster that has a different attribute than the others.	5. Выберите монстра другой стихии, чем остальные.
+6. Choose the monster that is different sized than the others.	6. Выберите монстра другого размера, чем остальные.
+7. Choose the monster which doesn't drop 'Alcohol'.	7. Выберите монстра, который не дропает «Alcohol».
+8. Choose the NPC that is irrelevant to the Knight job change quest.	8. Выберите NPC, не связанного с квестом смены профессии на рыцаря.
+Sir Siracuse	Sir Siracuse
+Thomas Servantes	Thomas Servantes
+Sir Windsor	Sir Windsor
+Lady Amy	Lady Amy
+9. Choose the NPC that is not a citizen of Prontera.	9. Выберите NPC, который не является жителем Prontera.
+Tono	Tono
+Pina	Pina
+YuPi	YuPi
+10. Choose the right name for the Kafra lady who wears glasses.	10. Выберите правильное имя сотрудницы Kafra в очках.
+Pavianne	Pavianne
+Roxie	Roxie
+Leilah	Leilah
+Curly Sue	Curly Sue
+11. How much SP is spent to use lvl 7 Thunderstorm?	11. Сколько SP тратит Thunderstorm 7 ур.?
+12. Choose the right amount of damage reduction and SP consumption of the Energy Coat skill when the caster's remaining SP is 50%.	12. Выберите правильное снижение урона и расход SP навыка Energy Coat, когда у заклинателя осталось 50% SP.
+Damage -24% SP1.5%	Урон -24% SP1.5%
+Damage -24% SP2%	Урон -24% SP2%
+Damage -18% SP1.5%	Урон -18% SP1.5%
+Damage -18% SP2%	Урон -18% SP2%
+13. Choose the property that is irrelevant to 'Bolt' type skills for the Mage class.	13. Выберите стихию, не связанную с навыками типа «Bolt» мага.
+14. Choose the right chance and attack strength for lvl 7 Double Attack, the Thief skill.	14. Выберите правильный шанс и силу атаки навыка вора Double Attack 7 ур.
+15. Choose the skill that is irrelevant to learning Magnus Exorcismus, the Priest skill.	15. Выберите навык, не связанный с изучением навыка священника Magnus Exorcismus.
+Divine Protection	Divine Protection
+Ruwach	Ruwach
+16. Choose the correct defense and ability of the Bunny Band.	16. Выберите правильную защиту и свойство Bunny Band.
+1 / LUK +2	1 / LUK +2
+1 / LUK +5	1 / LUK +5
+2 / LUK +2	2 / LUK +2
+2 / LUK +5	2 / LUK +5
+17. Choose the class that cannot equip Padded Armor.	17. Выберите профессию, которая не может надеть Padded Armor.
+18. Choose the item that cures all abnormal status and restores full HP and SP at the same time.	18. Выберите предмет, который лечит все ненормальные состояния и одновременно полностью восстанавливает HP и SP.
+Mastella Fruit	Mastella Fruit
+19. Who rules the Rune-Midgarts kingdom right now?	19. Кто сейчас правит королевством Rune-Midgarts?
+Tristun the 3rd	Tristun the 3rd
+Tristram the 3rd	Tristram the 3rd
+Tristar the 3rd	Tristar the 3rd
+Trast the 3rd	Trast the 3rd
+20. Choose the god of Crusaders.	20. Выберите бога крестоносцев.
+Loki	Loki
+Venadin	Venadin
+1. Choose the jewel that the Morroc Jewel Merchant does not sell.	1. Выберите самоцвет, который не продаёт ювелир в Morroc.
+Diamond	Diamond
+2. Choose the city where users cannot purchase Monster's Feed from an NPC.	2. Выберите город, где нельзя купить Monster's Feed у NPC.
+3. Choose the closest city to the Maze.	3. Выберите ближайший к Лабиринту город.
+5. Choose the monster with the different attribute.	5. Выберите монстра с другой стихией.
+6. Choose the monster that is different in size.	6. Выберите монстра другого размера.
+Thiefbug (Aggressive)	Thiefbug (агрессивный)
+7. Choose the monster which does not drop 'Yggdrasil Leaf'.	7. Выберите монстра, который не дропает «Yggdrasil Leaf».
+8. Choose the NPC that is irrelevant to the Priest job change quest.	8. Выберите NPC, не связанного с квестом смены профессии на священника.
+Paul	Paul
+Peter S. Alberto	Peter S. Alberto
+Cecilia	Cecilia
+9. Choose the NPC that is not a citizen of Morroc.	9. Выберите NPC, который не является жителем Morroc.
+Syvia	Syvia
+Akira	Akira
+Dmitrii	Dmitrii
+10. Choose the Kafra lady who has gorgeous blue hair.	10. Выберите сотрудницу Kafra с роскошными синими волосами.
+11. Choose the skill that is irrelevant to learning Fire Wall, the Mage skill.	11. Выберите навык, не связанный с изучением навыка мага Fire Wall.
+lvl 4 Fire Bolt	Fire Bolt 4 ур.
+lvl 4 Napalm Beat	Napalm Beat 4 ур.
+lvl 5 Fire Ball	Fire Ball 5 ур.
+lvl 1 Sight	Sight 1 ур.
+12. How much SP can be restored when learning SP recovery at lvl 6 (without being affected by INT)?	12. Сколько SP восстанавливается с SP recovery 6 ур. (без учёта INT)?
+13. How many INT points does a Mage receive as a bonus at job lvl 33?	13. Сколько очков INT получает маг как бонус на 33 уровне профессии?
+14. Choose the correct SP consumption and the skill duration for Improve Concentration lvl 5 (Archer skill).	14. Выберите правильный расход SP и длительность навыка лучника Improve Concentration 5 ур.
+45 / 80 sec	45 / 80 с
+50 / 80 sec	50 / 80 с
+45 / 90 sec	45 / 90 с
+50 / 90 sec	50 / 90 с
+15. Choose the skill that is irrelevant to learning Maximize Power, the Blacksmith skill.	15. Выберите навык, не связанный с изучением навыка кузнеца Maximize Power.
+Hilt Binding	Hilt Binding
+Skin Tempering	Skin Tempering
+Hammer Fall	Hammer Fall
+Weapon Perfection	Weapon Perfection
+16. What is the correct defense rate and ability of Cute Ribbon?	16. Какая правильная защита и свойство Cute Ribbon?
+0 / SP +20	0 / SP +20
+0 / SP +30	0 / SP +30
+1 / SP +20	1 / SP +20
+1 / SP +30	1 / SP +30
+17. Choose the class that cannot equip Saint Robe.	17. Выберите профессию, которая не может надеть Saint Robe.
+18. Choose the abnormal status that cannot be cured by Green Potion.	18. Выберите ненормальное состояние, которое не лечит Green Potion.
+19. Choose the correct name for the ancient kingdom that disappeared somewhere in Geffen.	19. Выберите правильное название древнего королевства, которое исчезло где-то в Geffen.
+Geffayon	Geffayon
+Geffenia	Geffenia
+Gefenn	Gefenn
+Jaffen	Jaffen
+20. Choose the correct name for the tree that has become the root of this world.	20. Выберите правильное название дерева, которое стало корнем этого мира.
+Yggdrasil	Yggdrasil
+Iggdrassil	Iggdrassil
+Mastella	Mastella
+1. Choose the item that the Magical Tool merchant in Geffen does not sell.	1. Выберите предмет, который не продаёт торговец магическими инструментами в Geffen.
+2. Choose the city where users cannot purchase Blade from an NPC.	2. Выберите город, где нельзя купить Blade у NPC.
+3. Choose the closest city to Glast Heim.	3. Выберите ближайший к Glast Heim город.
+5. Choose the monster that has a different attribute.	5. Выберите монстра с другой стихией.
+6. Choose the monster that is different sized.	6. Выберите монстра другого размера.
+7. Choose the monster that does not drop 'Phracon'.	7. Выберите монстра, который не дропает «Phracon».
+Savage Bebe	Savage Bebe
+8. Choose the NPC that is irrelevant to the Blacksmith job change quest.	8. Выберите NPC, не связанного с квестом смены профессии на кузнеца.
+Altiregen	Altiregen
+Barcadi	Barcadi
+Baisulist	Baisulist
+9. Choose the NPC that is not a citizen of Al De Baran.	9. Выберите NPC, который не является жителем Al De Baran.
+RS125	RS125
+GOD-POING	GOD-POING
+Stromme	Stromme
+Chemirre	Chemirre
+10. Choose the Kafra lady who is the youngest among the staff.	10. Выберите самую молодую сотрудницу Kafra.
+11. Choose the correct SP consumption and the number of evasions when using Safety Wall lvl 6.	11. Выберите правильный расход SP и количество уклонений Safety Wall 6 ур.
+12. Choose the correct amount of magic attack for Napalm Beat lvl 6.	12. Выберите правильную магическую атаку Napalm Beat 6 ур.
+MATK * 1.2	MATK * 1.2
+MATK * 1.3	MATK * 1.3
+MATK * 1.4	MATK * 1.4
+MATK * 1.5	MATK * 1.5
+13. Choose the catalyst stone for Mage Solution no. 4 that is used for the Mage job change quest.	13. Выберите камень-катализатор для раствора мага № 4 в квесте смены профессии на мага.
+14. Choose the correct attack strength and SP consumption for Bash lvl 6, the Swordman skill.	14. Выберите правильную силу атаки и расход SP навыка мечника Bash 6 ур.
+15. Choose the skill that is irrelevant to learning Claymore Trap, the Hunter skill.	15. Выберите навык, не связанный с изучением навыка охотника Claymore Trap.
+Remove Trap	Remove Trap
+Land Mine	Land Mine
+Ankle Snare	Ankle Snare
+Flasher	Flasher
+16. Choose the correct defense and ability of Wedding Veil.	16. Выберите правильную защиту и свойство Wedding Veil.
+0 / MDEF +3	0 / MDEF +3
+0 / MDEF +5	0 / MDEF +5
+1 / MDEF +3	1 / MDEF +3
+1 / MDEF +5	1 / MDEF +5
+17. Choose the class that cannot equip Coat.	17. Выберите профессию, которая не может надеть Coat.
+Novice	Novice
+18. Choose the item that is not an ingredient for Blue Dyestuffs.	18. Выберите предмет, который не является ингредиентом Blue Dyestuffs.
+19. When the world was created by the god Odin, what did he use for the material?	19. Когда бог Один создавал мир, что он использовал как материал?
+The heart of Ymir	Сердце Имира
+The nail of Ymir	Ноготь Имира
+The tooth of Ymir	Зуб Имира
+The memento of Ymir	Память Имира
+20. Choose the metal that has rumored to bring fortune and fame to a person with the destiny.	20. Выберите металл, который, по слухам, приносит удачу и славу тому, кому это суждено.
+Empelium Gold	Empelium Gold
+Emperor	Emperor
+Well, you answered all 20 of the questions.	Что ж, ты ответил на все 20 вопросов.
+Okay, let me check your answers and add up your score.	Хорошо, дай-ка проверю ответы и подсчитаю баллы.
+Well, we finished all 20 questions.	Что ж, мы закончили все 20 вопросов.
+Now, let's check how many points you got.	Теперь проверим, сколько баллов ты набрал.
+Hmm... hmm...	Хм... хм...
+Excellent! You seem fully qualified to become a Sage!	Отлично! Похоже, ты вполне достоин стать Sage!
+Excellent! You must have studed really hard for this test!	Отлично! Ты, наверное, очень усердно готовился к этому тесту!
+You have passed the written test.	Ты сдал письменный тест.
+Go visit Professor Hermes for the practical examination.	Иди к профессору Гермесу на практический экзамен.
+Yeah, not bad. I assume that you will at least understand what you're going to learn in class.	Да, неплохо. Думаю, ты хотя бы будешь понимать, что будешь изучать на занятиях.
+You passed the written test.	Ты сдал письменный тест.
+Oh well...what a shame: You failed.	Эх... жаль: ты провалился.
+But I'll give you another chance to take the written test,	Но я дам тебе ещё одну возможность сдать письменный тест,
+Go study harder and come back later.	Иди учись усерднее и возвращайся позже.
+Oh what a shame: You failed.	Эх, жаль: ты провалился.
+But I'll give you another chance,	Но я дам тебе ещё одну возможность,
+Go study even harder and come back.	Иди учись ещё усерднее и возвращайся.
+So, did you study harder this time?	Ну что, в этот раз учился усерднее?
+You will take the written test under the same conditions as the test you took before. I'll give you 20 questions.	Ты будешь сдавать письменный тест на тех же условиях, что и в прошлый раз. Я задам 20 вопросов.
+Each correct answer will give you 5 points. When your score reaches 80 points, you pass the test.	Каждый правильный ответ даёт 5 баллов. Когда наберёшь 80 баллов, сдашь тест.
+Okay, there's no need to wait.	Хорошо, нечего ждать.
+Answer immediately, or I'll fail you again.	Отвечай сразу, а то снова завалю.
+What else do you want?! Do you want to take this test again?	Чего тебе ещё?! Хочешь снова сдать тест?
+You've already passed!	Ты уже сдал!
+Move!	Шевелись!
+Heh heh, It seems you're done with your dissertation.	Хе-хе, похоже, ты завершил диссертацию.
+But I'm not the person handling that part of the test.	Но этой частью теста занимаюсь не я.
+submit your thesis to Dean Kayron.	подай диссертацию декану Кайрону.
+He will decide whether you are qualified to graduate or not.	Он решит, достоин ли ты выпуска.
+I'm too busy to take care of written tests.	Я слишком занят, чтобы заниматься письменными тестами.
+Come back later, and I'll spare some time to talk.	Приходи позже, и я найду время поговорить.
+[Hermes Tris]	[Гермес Трис]
+Welcome. How have you been?	Добро пожаловать. Как поживаешь?
+I guess you've been through a lot of hard times...I can tell by your appearance.	Наверное, тебе пришлось нелегко... я вижу это по твоему виду.
+I know how hard it is to explore all those perilous areas, but it will help you to gain more knowledge.	Знаю, как трудно исследовать все эти опасные места, но это поможет тебе получить больше знаний.
+Book smarts never can beat street smarts.	Книжная мудрость никогда не победит жизненный опыт.
+However, it's a very dangerous idea to go deep inside a dungeon alone. 	Однако лезть глубоко в подземелье одному — очень опасная идея.
+You'd better look for trustworthy comrades.	Лучше поищи надёжных товарищей.
+Heh heh, now ain't that a cute little Novice?	Хе-хе, ну разве не милый маленький новичок?
+In this continent of Rune-Midgarts, there are a lot of unknown places and objects that haven't been fully discovered.	На этом континенте Rune-Midgarts много неизвестных мест и предметов, ещё не до конца исследованных.
+The monsters, mysterious objects and heroes of myths...	Монстры, таинственные предметы и герои мифов...
+Why don't you consider being a Sage in the future?	Почему бы тебе не подумать о том, чтобы в будущем стать Sage?
+You will love studying the world.	Тебе понравится изучать мир.
+If by chance you do decide to do that, we'll meet again.	Если вдруг решишь так, мы ещё встретимся.
+Take care, kiddy.	Береги себя, малыш.
+We Sages are more like scholars than Mages.	Мы, Sage, больше учёные, чем маги.
+We are very helpful and powerful as members of a party.	Мы очень полезны и сильны как члены группы.
+Try to make a party with a Sage next time.	В следующий раз попробуй собрать группу с Sage.
+The wisdom a Sage will bring will be more than helpful for your party...	Мудрость, которую принесёт Sage, очень пригодится твоей группе...
+I am Professor Hermes, in charge of practical examinations.	Я профессор Гермес, отвечаю за практические экзамены.
+Are you a candidate for the Sage class?	Ты кандидат в Sage?
+Register your application and take the written test first.	Сначала зарегистрируй заявление и сдай письменный тест.
+I am professor Hermes, in charge of practical examinations.	Я профессор Гермес, отвечаю за практические экзамены.
+Go pass the written test with Professor Claytos first.	Сначала сдай письменный тест у профессора Клайтоса.
+Then I will take care of you.	Тогда я тобой займусь.
+Welcome, you just passed the written test, didn't you?	Добро пожаловать, ты только что сдал письменный тест, да?
+Now it's time for the practical examination.	Теперь время практического экзамена.
+There is nothing difficult or special about this test.	В этом тесте нет ничего сложного или особенного.
+All you have to do is kill all the monsters within the time limit.	Нужно лишь убить всех монстров за отведённое время.
+It's better to experience this for yourself, rather than be told about this test 100 times.	Лучше попробовать самому, чем сто раз слушать про этот тест.
+How about it? Are you ready to take this test?	Ну как? Готов сдать этот тест?
+Sorry, give me some time.	Извините, дайте мне немного времени.
+Good, let's start immediately.	Хорошо, начнём сразу.
+Do your best and come back safely!	Старайся и возвращайся целым!
+Yes, you don't need to hurry... take your time and come back.	Да, не нужно спешить... не торопись и возвращайся.
+Welcome again! So, did you fully prepare yourself this time?	Снова добро пожаловать! Ну что, в этот раз хорошо подготовился?
+Oh well, it's not that hard. Give it your all, okay?	Ну, это не так уж и трудно. Выложись на полную, хорошо?
+Good job~ Since you passed the practical examination as well...	Молодец~ Поскольку ты сдал и практический экзамен...
+I'll accept your admission.	Я принимаю тебя.
+Now I need to decide what subject you will learn and study...	Теперь мне нужно решить, какой предмет ты будешь изучать...
+Let's see... let me check your written test grade and the time spent on the practical examination.	Посмотрим... проверю оценку за письменный тест и время, потраченное на практический экзамен.
+Hmm, hmm... I see.	Хм, хм... Ясно.
+Well... I think you're okay.	Что ж... думаю, с тобой всё в порядке.
+Now, you will study Yggdrasil.	Теперь ты будешь изучать Yggdrasil.
+Yggdrasil is the tree that was rumored to be the source of life for this world.	Yggdrasil — дерево, которое, по слухам, является источником жизни этого мира.
+That is a good subject which helps us to recognize changes in the world, as well as the direction of its improvement.	Это хороший предмет, который помогает распознавать перемены в мире и направление его развития.
+Go ask for help from Professor Saphien. He's in the Lecture Room.	Попроси помощи у профессора Сафиена. Он в лекционном зале.
+I wish you luck.	Желаю удачи.
+Now, you will study monsters.	Теперь ты будешь изучать монстров.
+The purpose of this study is to learn and understand more about creatures existing all over the continent.	Цель этого изучения — узнать и понять больше о существах, живущих по всему континенту.
+This is a good subject which will help you lead your life as a well-experienced Sage.	Это хороший предмет, который поможет тебе жить как опытный Sage.
+Go ask for help from Professor Lucius. He's in the Monster Museum.	Попроси помощи у профессора Луция. Он в Музее монстров.
+Now, you will study magic skills that have certain properties.	Теперь ты будешь изучать магические навыки с определёнными свойствами.
+The purpose of this study is to better understand basic magic skills that we use in everyday life.	Цель этого изучения — лучше понять базовые магические навыки, которыми мы пользуемся каждый день.
+That is a good subject which helps you to deeply understand of the truth of magic.	Это хороший предмет, который помогает глубоко понять истину магии.
+Go ask Professor Aebecee for help...He's in the Somatology Laboratory.	Попроси помощи у профессора Эбеси... Он в лаборатории соматологии.
+Huh? Didn't you understand what I said?	А? Ты не понял, что я сказал?
+I told you to study Yggdrasil.	Я сказал тебе изучать Yggdrasil.
+I told you to study monsters.	Я сказал тебе изучать монстров.
+I told you to study magic spells that possess certain properties.	Я сказал тебе изучать заклинания с определёнными свойствами.
+Go ask a help from Professor Aebecee. He's in the Somatology Laboratory.	Попроси помощи у профессора Эбеси. Он в лаборатории соматологии.
+What are you doing here? Aren't you supposed to be with Dean Kayron?	Что ты тут делаешь? Разве ты не должен быть у декана Кайрона?
+Oh well, there's no harm in showing me your dissertation though...	Ну, хотя показать мне диссертацию не помешает...
+But then again, maybe there is. Go see Dean Kayron.	А впрочем, может, и помешает. Иди к декану Кайрону.
+Oh sorry, I'm quite busy at the moment...	Ой, извини, я сейчас довольно занят...
+If you have any questions, go visit the professor I've assigned to you.	Если есть вопросы, иди к профессору, которого я тебе назначил.
+[Saphien Layless]	[Сафиен Лейлесс]
+Do I know you? Were you one of my students?	Мы знакомы? Ты был моим студентом?
+Oh, it doesn't matter anyway. You wouldn't be a Sage without graduating from this academy...	О, всё равно. Ты не был бы Sage, не окончив эту академию...
+In any case, you must study the past in order to better understand the present and to predict...the future.	Как бы то ни было, ты должен изучать прошлое, чтобы лучше понимать настоящее и предсказывать... будущее.
+This sentence contains all the truth of the world.	В этом предложении вся истина мира.
+I guess you're treading the right path...	Думаю, ты идёшь правильным путём...
+One of these days you'll look back to this moment and realize it changed your life.	Когда-нибудь ты оглянешься на это мгновение и поймёшь, что оно изменило твою жизнь.
+A Novice? Why is a novice here?	Новичок? Что новичок тут делает?
+One whose life has many possibilities... 	Тот, в чьей жизни множество возможностей...
+How do you wish to lead your life?	Как ты хочешь прожить свою жизнь?
+No matter what you decide to be, everything depends on your choice.	Кем бы ты ни решил стать, всё зависит от твоего выбора.
+May God bless you so that you can choose the path best for you...	Да благословит тебя Бог выбрать лучший для тебя путь...
+Welcome, I am in charge of historical studies here in the academy.	Добро пожаловать, я отвечаю в академии за исторические исследования.
+The world as we know it is a result of events that described in the records of the ages. It is historical events that have shaped the world as it is today.	Мир, каким мы его знаем, — результат событий, описанных в летописях веков. Именно исторические события сформировали мир таким, каков он сегодня.
+Therefore, knowing the past means you will better understand the present and...the future.	Так что знать прошлое значит лучше понимать настоящее и... будущее.
+Reflect upon your past.	Поразмысли над своим прошлым.
+You will see your path in the future...	И увидишь свой путь в будущем...
+My name is Saphien Layless, I will be in charge of your class for a while.	Меня зовут Сафиен Лейлесс, я какое-то время буду вести твои занятия.
+The subject you're studying is Yggdrasil.	Твой предмет — Yggdrasil.
+So...do you even know what Yggdrasil is?	Так... ты вообще знаешь, что такое Yggdrasil?
+Yes, I know very well.	Да, очень хорошо знаю.
+Okay then, what is Yggdrasil?	Хорошо, тогда что такое Yggdrasil?
+It's a name of a health item.	Это название лечебного предмета.
+It's the source of life in the world.	Это источник жизни в мире.
+Suckah, I lied.	Попался, я соврал.
+That's just one of the gifts from Yggdrasil.	Это лишь один из даров Yggdrasil.
+Yggdrasil is the name of the tree that is the source of life in this world.	Yggdrasil — название дерева, которое является источником жизни в этом мире.
+That's right. Yggdrasil, the so-called 'World Tree', 	Именно так. Yggdrasil, так называемое «Мировое древо»,
+is the name of the tree that has been the source of life in this world.	— это название дерева, которое было источником жизни в этом мире.
+Great Schott...If you don't know, just say so.	Святой Шотт... Если не знаешь, так и скажи.
+Ah well, I expected you would know at least a little bit about Yggdrasil...	Ну что ж, я ожидал, что ты хоть немного знаешь о Yggdrasil...
+Before we start the class, I'll need some reserve items.	Прежде чем начать занятие, мне понадобятся некоторые запасные предметы.
+It's for better understanding of Yggdrasil.	Это для лучшего понимания Yggdrasil.
+Anything is fine as long as it's related to the Yggdrasil tree.	Подойдёт что угодно, лишь бы связанное с деревом Yggdrasil.
+Seeds or fruits of the tree would be good. I know it's difficult to find, but please try.	Семена или плоды дерева были бы отлично. Знаю, их трудно найти, но, пожалуйста, постарайся.
+When we have the reserve items, we will start the class.	Когда у нас будут запасные предметы, начнём занятие.
+Please come back.	Пожалуйста, возвращайся.
+Oh, did you bring them with you? Excellent!	О, ты их принёс? Отлично!
+You brought Yggdrasilberry!	Ты принёс Yggdrasilberry!
+Okay, now I am starting the class.	Хорошо, начинаю занятие.
+Listen carefully, I will not accept dozing off in the middle of class.	Слушай внимательно, дремать посреди занятия я не позволю.
+Hmm, did you prepare for class? Let's see...	Хм, ты подготовился к занятию? Посмотрим...
+Oh! So you brought me the Yggdrasil Seed?	О! Так ты принёс мне Yggdrasil Seed?
+Very well. Now I am starting the class..	Хорошо. Теперь начинаю занятие..
+Yggdrasil Leaf...	Yggdrasil Leaf...
+You can purchase this item from the town of Al De Baran! You didn't show any effort.	Этот предмет можно купить в Al De Baran! Ты не приложил никаких усилий.
+Listen carefully, I will not accept you dozing off in the middle of class, or any more slacking.	Слушай внимательно, дремать посреди занятия или ещё лениться я не позволю.
+Huh? You're not ready to this class yet!	А? Ты ещё не готов к этому занятию!
+I told you to bring me any items related Yggdrasil.	Я говорил тебе принести любые предметы, связанные с Yggdrasil.
+Tell me when you're ready.	Скажи, когда будешь готов.
+Don't worry about being late, we professors are paid to wait around.	Не волнуйся, что опоздаешь, нам, профессорам, платят за ожидание.
+The root of this world, Yggdrasil, is a gigantic tree.	Корень этого мира, Yggdrasil, — гигантское дерево.
+It takes root all over the continent of Rune-Midgarts and its leaves reach the sky.	Оно пускает корни по всему континенту Rune-Midgarts, а его листья достигают неба.
+Outside of this continent, there is a ocean where a giant snake named Yormungandr is coiled up.	За пределами этого континента есть океан, где свернулся гигантский змей по имени Ёрмунганд.
+The world as we know it consists of 3 places: Asgard, Midgard and Utgard.	Мир, каким мы его знаем, состоит из 3 мест: Асгард, Мидгард и Утгард.
+Utgard is where all the titans live.	Утгард — там, где живут все титаны.
+Midgard is where all human beings live.	Мидгард — там, где живут все люди.
+And Asgard is where the gods reside...	А Асгард — там, где обитают боги...
+An ash tree taking root in the middle of the Rune-Midgarts continent, that is Yggdrasil.	Ясень, пустивший корни посреди континента Rune-Midgarts, — это Yggdrasil.
+This continent was born from the heart of Ymir, and Yggdrasil holds the continent together by grasping it with its 3 roots.	Этот континент родился из сердца Имира, а Yggdrasil держит континент воедино, обхватив его 3 корнями.
+These roots stretch into 3 different places.	Эти корни тянутся в 3 разных места.
+The first root reaches Asgard where the gods live and 	Первый корень достигает Асгарда, где живут боги и
+where we, mere humans, haven't yet explored or experienced.	куда мы, простые люди, ещё не ступали и чего не познали.
+The second root reaches Jotunnheim where all the giants live.	Второй корень достигает Йотунхейма, где живут все великаны.
+We've been told this name many times through myths and legends.	Это название мы слышали много раз в мифах и легендах.
+The third one reaches Niflheim.	Третий достигает Нифльхейма.
+That place is rumored to be covered with a thick, black fog.	Говорят, то место покрыто густым чёрным туманом.
+Items, such as Seed of Yggdrasil, Yggdrasilbrry and Leaf of Yggdrasil are	Такие предметы, как Seed of Yggdrasil, Yggdrasilberry и Leaf of Yggdrasil,
+considered a part of Yggdrasil tree.	считают частью дерева Yggdrasil.
+Yggdrasilberry has a fascinating scent that is rumored to	У Yggdrasilberry чарующий аромат, и, по слухам, она
+restore full HP and SP at once.	восстанавливает всё HP и SP сразу.
+The seed of Yggdrasil which has the fragrance of a blooming flower and the flavor of nut is rumored to	Семя Yggdrasil с ароматом цветущего цветка и вкусом ореха, по слухам,
+restore half of HP and SP at once.	восстанавливает половину HP и SP сразу.
+The leaf of Yggdrasil which is filled with vital force is rumored to	Лист Yggdrasil, полный жизненной силы, по слухам,
+revive the dead, bringing them back to this world.	воскрешает мёртвых, возвращая их в этот мир.
+Lastly... if by some chance you discover a way into Asgard in the future, 	И напоследок... если когда-нибудь ты случайно найдёшь путь в Асгард,
+I hope you will find the Yggdrasil tree.	надеюсь, ты найдёшь дерево Yggdrasil.
+Even though the story of the Yggdrasil tree only exists in myths and legends, 	Хоть история дерева Yggdrasil существует лишь в мифах и легендах,
+we Sages are obligated to discover the truth of the Yggdrasil tree.	мы, Sage, обязаны открыть правду о дереве Yggdrasil.
+That is the end of today's class.	На этом сегодняшнее занятие окончено.
+Please record the articles you've learned today, and try to remember as much as you can.	Пожалуйста, запиши, что изучил сегодня, и постарайся запомнить как можно больше.
+In the next class, you will write a thesis about Yggdrasil...	На следующем занятии ты напишешь диссертацию о Yggdrasil...
+Please bring the following items to prepare for class.	Пожалуйста, принеси такие предметы, чтобы подготовиться к занятию.
+^3355FF1 Feather of Birds^000000 which will be used as a pen,	^3355FF1 Feather of Birds^000000 — вместо пера,
+^3355FF1 Animal Skin^000000 which will be used as paper,	^3355FF1 Animal Skin^000000 — вместо бумаги,
+^3355FF1 Trunk^000000 which will be used to bind a book,	^3355FF1 Trunk^000000 — чтобы переплести книгу,
+^3355FF1 Squid Ink^000000 which will be used as ink,	^3355FF1 Squid Ink^000000 — вместо чернил,
+^3355FF1 Empty Bottle^000000 which will be used for holding the squid ink.	^3355FF1 Empty Bottle^000000 — чтобы держать чернила кальмара.
+I will help you to write your thesis when you're ready with all those items.	Я помогу тебе написать диссертацию, когда у тебя будут все эти предметы.
+I am looking forward to the next class with you.	Жду следующего занятия с тобой.
+Now, you're writing your thesis.	Теперь ты пишешь диссертацию.
+I will assist you with your writing.	Я буду помогать тебе писать.
+.....There is a ocean around the continent,	.....Вокруг континента есть океан,
+The ocean is coiled up by	Океан обвивает
+A giant ash tree.	Гигантский ясень.
+A giant snake Yormungandr.	Гигантский змей Ёрмунганд.
+A giant turtle and elephants.	Гигантская черепаха и слоны.
+A giant dragon.	Гигантский дракон.
+The continent consists of three places such as,	Континент состоит из трёх мест, таких как:
+Mt.Mjolnir, where spiders live,	Гора Мьёльнир, где живут пауки,
+Uranos, where titans live,	Уранос, где живут титаны,
+Utgard, where titans live,	Утгард, где живут титаны,
+Lutie, the winter land,	Lutie, зимний край,
+Mt.Mjolnir where spiders live,	Гора Мьёльнир, где живут пауки,
+Uranos where titans live,	Уранос, где живут титаны,
+Utgard where titans live,	Утгард, где живут титаны,
+Midgard, where humans live,	Мидгард, где живут люди,
+Rune-Midgarts where humans live,	Rune-Midgarts, где живут люди,
+Tritonia, where mermaids live,	Тритония, где живут русалки,
+Morroc, the desert city,	Morroc, город в пустыне,
+Midgard, where humans live in,	Мидгард, где живут люди,
+Rune-Midgarts, where humans live,	Rune-Midgarts, где живут люди,
+Abguard, where gods live.	Абгард, где живут боги.
+Asgard, where gods live.	Асгард, где живут боги.
+Schwarzwald, where citizens live.	Schwarzwald, где живут граждане.
+Prontera, the capital of Rune-Midgarts.	Prontera, столица Rune-Midgarts.
+Abguard where gods live.	Абгард, где живут боги.
+The continent consists of the three places stated above.	Континент состоит из трёх названных выше мест.
+Your work is too poor to be considered as a thesis!	Твоя работа слишком слабая, чтобы считаться диссертацией!
+I don't think you can submit your work to the dean.	Не думаю, что ты можешь подать её декану.
+Go study harder and try again!	Иди учись усерднее и попробуй ещё!
+.....as we studied from the last class,	.....как мы изучили на прошлом занятии,
+Yggdrasil is...	Yggdrasil — это...
+A fabulous Mastella tree.	Чудесное дерево Mastella.
+A giant willow.	Гигантская ива.
+A giant dead branch.	Гигантская мёртвая ветка.
+The root of Yggdrasil is divided into 3 parts. Those parts reach to 3 places...	Корень Yggdrasil разделён на 3 части. Эти части достигают 3 мест...
+Schwarzwald, Jotunnheim, Niflheim.	Schwarzwald, Йотунхейм, Нифльхейм.
+Midgard, Jotunnheim, Naffleheim.	Мидгард, Йотунхейм, Нафльхейм.
+Asgard, Jotunnheim, Naffleheim.	Асгард, Йотунхейм, Нафльхейм.
+Asgard, Jotunnheim, Niflheim.	Асгард, Йотунхейм, Нифльхейм.
+One who has a Seed of Yggdrasil,	Тот, у кого есть Seed of Yggdrasil,
+can be cured from all the abnormal statuses.	может излечиться от всех ненормальных состояний.
+can restore full HP and SP at once.	может сразу восстановить всё HP и SP.
+can restore half of total HP and SP.	может восстановить половину всего HP и SP.
+can be cured from Silence, Curse and Chaos.	может излечиться от Silence, Curse и Chaos.
+Oh, did you finish already? Well done.	О, ты уже закончил? Молодец.
+Please handle this with care, because you won't be able to do this ever again.	Пожалуйста, береги её, потому что второй раз ты этого сделать не сможешь.
+I assume you're ready to submit your work to the dean.	Думаю, ты готов подать работу декану.
+Whether you will pass the test or not is his decision.	Сдашь ли ты тест — решать ему.
+I am not sure that you're ready to write a thesis.	Не уверен, что ты готов писать диссертацию.
+I am afraid to say I already informed you of what you need.	Боюсь, я уже говорил тебе, что нужно.
+^3355FF1 Empty Bottle^000000 which will be used for holding squid ink.	^3355FF1 Empty Bottle^000000 — чтобы держать чернила кальмара.
+I will assist you in writing your thesis.	Я помогу тебе написать диссертацию.
+Please bring all those items with you.	Пожалуйста, принеси все эти предметы.
+Huh? Aren't you supposed to head over to the dean?	А? Разве ты не должен был идти к декану?
+If you've finished writing your thesis, please bring it to the dean.	Если дописал диссертацию, пожалуйста, отнеси её декану.
+You can have only one chance to write your thesis before you become a Sage.	Написать диссертацию можно только раз, прежде чем стать Sage.
+So please move on.	Так что, пожалуйста, двигайся дальше.
+I am not sure if you have business with me, but please come back later.	Не уверен, что у тебя ко мне дело, но, пожалуйста, приходи позже.
+I have some issues to think about..	Мне нужно кое-что обдумать..
+[Lucius Celsus]	[Луций Цельс]
+What is your business with me?	Какое у тебя ко мне дело?
+You must make a reservation a week in advance if you have any questions.	Если есть вопросы, записывайся за неделю вперёд.
+You don't know how busy person I am...don't you?	Ты и не представляешь, какой я занятой человек... правда?
+If you're a Sage, you're supposed to know about me by now.	Если ты Sage, ты уже должен был бы обо мне знать.
+You have too much time on your hands. Go explore some dungeons.	У тебя слишком много свободного времени. Иди исследуй подземелья.
+I think it will be more helpful than wasting your time on me.	Думаю, это будет полезнее, чем тратить время на меня.
+What brings you to me, kid?	Что тебя ко мне привело, малыш?
+You'd better go out and play with your pals. 	Лучше иди погуляй с друзьями.
+This is not a place where you can fool around.	Здесь не место для баловства.
+Hmm? What brings you to me? Are you interested in watching monsters?	Хм? Что тебя ко мне привело? Интересуешься наблюдением за монстрами?
+You're allowed to watch. However, do not disturb them by making any fuss.	Наблюдать можно. Однако не беспокой их шумом.
+And keep your hands off, some of these guys are way too dangerous to touch.	И руки прочь, некоторых из этих ребят трогать слишком опасно.
+By the way, if you catch any rare monsters in future, let me know.	Кстати, если когда-нибудь поймаешь редких монстров, дай знать.
+I am willing to purchase those at any cost.	Я готов купить их за любую цену.
+Welcome to my class, did you earn good results in the practical exam?	Добро пожаловать на моё занятие, ты хорошо сдал практический экзамен?
+My name is Lucius Celsus, the expert of Biology.	Меня зовут Луций Цельс, я знаток биологии.
+Huh...how rude of you! You're expected to introduce yourself to me as soon as I greet you!	А... как грубо! Ты должен был представиться, как только я тебя поприветствовал!
+What is your name, young one?	Как тебя зовут, юноша?
+A fine name. It's nice to meet you.	Хорошее имя. Рад знакомству.
+So, are you aware of the subject you're studying?	Так ты знаешь, какой предмет изучаешь?
+As you know, your topic of study is monsters.	Как ты знаешь, твоя тема — монстры.
+How many times have you fought with monsters?	Сколько раз ты сражался с монстрами?
+Well, I can't even count.	Ну, я и не сосчитаю.
+A few times, I guess...	Несколько раз, наверное...
+Oh shut up, you brat. Don't be so sure about yourself.	Да замолчи, сопляк. Не будь так уверен в себе.
+Even if you have much experience with monsters, you will have a hard time comprehending my lecture.	Даже если у тебя много опыта с монстрами, тебе будет трудно понять мою лекцию.
+Yes, that's what I guessed about you. You're just book smart.	Да, я так о тебе и думал. Ты знаешь только по книгам.
+However, I am sure you will encounter most of the monsters mentioned in my lecture.	Однако уверен, ты встретишь большинство монстров, упомянутых в моей лекции.
+Make sure you're ready for the practical examination during my lecture.	Во время моей лекции будь готов к практическому экзамену.
+Go bring the following items to me.	Иди принеси мне такие предметы.
+5 ^3355FFTentacle^000000,	5 ^3355FFTentacle^000000,
+5 ^3355FFSingle Cell^000000,	5 ^3355FFSingle Cell^000000,
+5 ^3355FFFish Tail^000000.	5 ^3355FFFish Tail^000000.
+5 ^3355FFNipper^000000,	5 ^3355FFNipper^000000,
+5 ^3355FFClam Flesh^000000,	5 ^3355FFClam Flesh^000000,
+5 ^3355FFHeart of Mermaid^000000.	5 ^3355FFHeart of Mermaid^000000.
+Go bring following items to me.	Иди принеси мне такие предметы.
+5 ^3355FFTendon^000000,	5 ^3355FFTendon^000000,
+5 ^3355FFSharp Scale^000000.	5 ^3355FFSharp Scale^000000.
+I will proceed with the class when you bring those to me.	Продолжу занятие, когда их принесёшь.
+Have fun.	Развлекайся.
+You showed great effort to gather all of those.	Ты приложил немало усилий, чтобы всё это собрать.
+Well, I am not sure if you gathered them by yourself or bought them from shops...	Хотя не уверен, собрал ли ты их сам или купил в магазинах...
+Somehow the monsters that drop those items have something in common.	Так или иначе, у монстров, которые дропают эти предметы, есть что-то общее.
+Can you tell me what that similarity is?	Можешь сказать, что именно?
+They possess water property.	У них стихия Воды.
+They are fishes.	Они рыбы.
+They are aggressive.	Они агрессивные.
+Um...they monsters.	Э-э... они монстры.
+Yes, they possess water property and at the same time they are fishes.	Да, у них стихия Воды, и одновременно они рыбы.
+Most fish class monsters live underwater, so they are attributed with the water property.	Большинство монстров-рыб живёт под водой, так что им присуща стихия Воды.
+...I didn't know Phens were aggressive nowadays?	...Не знал, что Phen нынче агрессивные?
+Or do Marina and Plankton team up to start a fight with you?	Или, может, Marina и Plankton объединяются, чтобы напасть на тебя?
+All the monsters from which you obtained these items are not agressive... get a grip.	Все монстры, с которых ты получил эти предметы, не агрессивные... возьми себя в руки.
+They are all fishes and possess water property.	Все они рыбы и имеют стихию Воды.
+What...! What are you here for!? You are here to study about specific monsters, microcephalic moron!	Что...! Зачем ты здесь!? Ты здесь, чтобы изучать определённых монстров, микроцефальный болван!
+Sigh...they are all fishes and possess water property.	Эх... все они рыбы и имеют стихию Воды.
+Not all fish class monsters possess water property, but most of them do.	Не все монстры-рыбы имеют стихию Воды, но большинство — да.
+So which kind of magic would work best on most fish class monsters?	Так какая магия лучше всего действует на большинство монстров-рыб?
+Lightening Bolt.	Lightening Bolt.
+Fire Bolt.	Fire Bolt.
+Thunder Storm.	Thunder Storm.
+Frost Diver.	Frost Diver.
+That's right, Lightening Bolt, which possesses the wind property, works best on water property monsters.	Правильно, Lightening Bolt со стихией Ветра лучше всего действует на монстров стихии Воды.
+Although you might want to be careful of monsters that recognize magic casting.	Хотя стоит остерегаться монстров, которые замечают чтение заклинаний.
+What? Fire Bolt! Fire cannot beat water, you imbecile!	Что? Fire Bolt! Огонь не победит воду, идиот!
+Most fishes are attributed with the water property. Therefore, they are weak to wind property magic spells. Don't you get it?	Большинству рыб присуща стихия Воды. Так что они слабы к заклинаниям стихии Ветра. Неужели не ясно?
+Yeah, Thunder Storm spell is fine... it's a wind property spell.	Да, заклинание Thunder Storm подойдёт... это заклинание стихии Ветра.
+However, you will be in trouble if you use the spell in a poorly chosen spot.	Однако будут проблемы, если применишь его в неудачном месте.
+I can't fathom such stupidity! This question asks you to choose a property that counters water! Don't you get it?	Не могу постичь такой глупости! Вопрос просит выбрать стихию, которая противостоит воде! Неужели не ясно?
+Logically, any magic spell possessing the water property cannot overcome the water atrribute monsters!	Логично, что никакое заклинание стихии Воды не одолеет монстров стихии Воды!
+By the way, although some monsters such as Penomena or Aster are considered to be fish class monsters, 	Кстати, хотя некоторые монстры, такие как Penomena или Aster, считаются рыбами,
+they have a different property than the others. You'd better be careful with them.	у них другая стихия, чем у остальных. Лучше будь с ними осторожен.
+Okay, let me teach you about insect monsters.	Хорошо, расскажу тебе о монстрах-насекомых.
+Let's see... hmm... hmm...	Посмотрим... хм... хм...
+5 ^3355FFCobweb^000000,	5 ^3355FFCobweb^000000,
+5 ^3355FFShell^000000,	5 ^3355FFShell^000000,
+5 ^3355FFInsect Feeler^000000.	5 ^3355FFInsect Feeler^000000.
+5 ^3355FFHorn^000000,	5 ^3355FFHorn^000000,
+5 ^3355FFSnail's Shell^000000,	5 ^3355FFSnail's Shell^000000,
+5 ^3355FFMoth Dust^000000.	5 ^3355FFMoth Dust^000000.
+5 ^3355FFMantis Scythe^000000,	5 ^3355FFMantis Scythe^000000,
+5 ^3355FFWorm Peeling^000000,	5 ^3355FFWorm Peeling^000000,
+5 ^3355FFRainbow Shell^000000.	5 ^3355FFRainbow Shell^000000.
+5 ^3355FFSolid Shell^000000.	5 ^3355FFSolid Shell^000000.
+What, you already forgot what I told you just a minute before?	Что, ты уже забыл, что я говорил минуту назад?
+What a nusance... listen carefully this time.	Ну и морока... в этот раз слушай внимательно.
+Well done. So, did you watch insects while gathering those items?	Молодец. Так ты наблюдал за насекомыми, пока собирал эти предметы?
+Oh well, I believe you did a good job with the task.	Что ж, думаю, с заданием ты справился хорошо.
+Insect class monsters do not share the same property most of the time, 	Монстры-насекомые чаще всего не имеют одинаковой стихии,
+You must think twice before you cast a magic spell on an insect.	так что дважды подумай, прежде чем бросать заклинание на насекомое.
+It's remarkable that insects can detect hidden objects.	Удивительно, что насекомые могут обнаруживать скрытое.
+Therefore, any hiding skill such as the Hiding skill or Cloaking skill will not work on insect monsters.	Так что никакой навык скрытности, такой как Hiding или Cloaking, не действует на монстров-насекомых.
+Some insects form a group and live together.	Некоторые насекомые собираются в группы и живут вместе.
+They are controlled by the head of the group...	Ими управляет глава группы...
+For instance, Maya the queen ant...	Например, Maya, королева муравьёв...
+Mistress, the queen of hornets,	Mistress, королева шершней,
+or Golden Thiefbug, the king of thiefbugs...	или Golden Thiefbug, король жуков-воров...
+You cannot beat those boss monsters alone, 	Этих боссов в одиночку не одолеть,
+you'd better form a party if you want to fight with them.	лучше собери группу, если хочешь с ними сражаться.
+That's the end of my class...it's time for you to write a thesis.	На этом моё занятие окончено... пора тебе писать диссертацию.
+Bring me following items for writing the thesis.	Принеси мне такие предметы для написания диссертации.
+I will help you in writing the thesis when you bring all of those items.	Я помогу тебе написать диссертацию, когда принесёшь все эти предметы.
+You're almost there. Isn't learning easy?	Ты почти у цели. Разве учиться не легко?
+What, you already forgot what I told you?	Что, ты уже забыл, что я тебе говорил?
+What a nuisance...listen carefully this time.	Ну и морока... в этот раз слушай внимательно.
+Hmph. Lucky brat brought all of the items.	Хм. Везучий сопляк принёс все предметы.
+Well, I don't expect you to write an outrageously great thesis though...	Что ж, я не жду от тебя невероятно великолепной диссертации...
+Well, if you really want to write it by yourself, I can let you handle it but...	Ну, если очень хочешь написать сам, могу позволить, но...
+I will give you a work of staggering genius. Just make a copy of it under your name.	Я дам тебе работу ошеломляющего гения. Просто перепиши её под своим именем.
+You got a problem with that? Tough, that's my style.	Есть возражения? Переживёшь, таков мой стиль.
+Just do what I say.	Просто делай, что говорю.
+.....Monsters vary by physical appearance,	.....Монстры различаются внешним видом,
+...and possess various elemental properties.	...и имеют разные стихии.
+You must be aware of each monster's properties,	Нужно знать стихию каждого монстра,
+...and be aware that certain spells work differently on different monsters.	...и помнить, что определённые заклинания по-разному действуют на разных монстров.
+You must be especially careful of holy property and shadow property monsters.	Особенно осторожным нужно быть с монстрами стихий Святости и Тени.
+These monsters are most dangerous, though occasionally cute.	Эти монстры самые опасные, хотя иногда и милые.
+These monsters are most dangerous.	Эти монстры самые опасные.
+Are you done? Okay, then it's over.	Закончил? Хорошо, тогда всё.
+You won't be able to write another thesis again, handle this with care.	Ещё одну диссертацию ты написать не сможешь, так что береги эту.
+Show this masterpiece to the dean.	Покажи этот шедевр декану.
+Then, he will let you graduate from the academy. See you.	Тогда он позволит тебе окончить академию. Пока.
+What, are you sure that you're ready? No, I don't think so.	Что, уверен, что готов? Нет, не думаю.
+Oh well... listen carefully this time.	Ну что ж... в этот раз слушай внимательно.
+You have been doing fine, I guess you can do this without a problem.	У тебя всё получалось, думаю, справишься без проблем.
+Go get them. Hurry up.	Иди принеси их. Скорее.
+What are you doing here, Go show your thesis to the dean!	Что ты тут делаешь? Иди покажи диссертацию декану!
+Don't wasn't any more time here.	Не трать здесь больше времени.
+It seems you have too much time on your hands. Okay, I will assign you some tasks.	Похоже, у тебя слишком много свободного времени. Ладно, дам тебе несколько заданий.
+Hahaha, did you say no? Alright then, fine. Scram.	Ха-ха-ха, ты сказал «нет»? Ну и хорошо. Исчезни.
+Wah~! My brain is gonna blow up soon! Why must I have to prepare all of these things?!	Ва~! У меня сейчас мозг взорвётся! Почему я должен всё это готовить?!
+Who are you?! Don't disturb me, I'm busy!!	Кто ты?! Не мешай, я занят!!
+If you just want to watch monsters here, fine with me...	Если просто хочешь посмотреть на монстров, пожалуйста...
+Just don't ask me any questions.	Только не задавай мне вопросов.
+[Aebecee George]	[Эбеси Джордж]
+Tee hee, hello there! What brings you here again, sweetie?	Хи-хи, приветик! Что тебя снова привело, сладенький?
+Oh, I see... you're just excited because you finally became a Sage? Tee hee~	О, ясно... ты просто радуешься, что наконец стал Sage? Хи-хи~
+Oh well, although you have become a Sage, you're just doing the same thing, tee hee...we're mages down to the core!	Ну, хоть ты и стал Sage, ты делаешь то же самое, хи-хи... мы маги до мозга костей!
+We're way better than any other class because we're pretty good with our heads, you know?	Мы намного лучше любой другой профессии, потому что у нас хорошо варит голова, знаешь?
+Okay, is there anything you want to talk about?	Ладно, хочешь о чём-то поговорить?
+Oh dearie, don't be nervous...where's your sense of adventure?	Ох, дорогуша, не волнуйся... где твой дух приключений?
+Well, aren't you the cutest little Novice~	Ну разве ты не самый милый маленький новичок~
+What are you doing here, sweetcakes? Do you just come over to see what's in here?	Что ты тут делаешь, пирожочек? Просто зашёл посмотреть, что тут?
+Do you want some candy? Candy, my precious? Tee hee.	Хочешь конфетку? Конфетку, моё сокровище? Хи-хи.
+Oh gosh...Sorry, I thought I had some...	Ой батюшки... Извини, я думала, что у меня есть несколько...
+But I've got other treats, you catch my drift?	Но у меня есть другие сладости, понимаешь, о чём я?
+Hey there, tee hee, how's it going sailor?	Приветик, хи-хи, как дела, морячок?
+Did you come here to look around? Huh...?	Пришёл осмотреться? А...?
+Well, if you're not here for business, you must be here...	Что ж, если ты здесь не по делу, то, наверное, ты здесь...
+...for PLEASURE.	...для УДОВОЛЬСТВИЯ.
+Hey wait! Come back~!	Эй, постой! Вернись~!
+Hello~? Nice to meet you, tee hee.	Привет~? Рада знакомству, хи-хи.
+Did you come to see me? Oh, you're a student!	Ты пришёл ко мне? О, ты студент!
+Tee hee, I am the Professor in charge of you, Abecee George.	Хи-хи, я твой руководитель, профессор Эбеси Джордж.
+So...aren't you happy to be with me, dearie? Aren't you gay? Tee hee~	Так... разве ты не рад быть со мной, дорогуша? Разве не весел? Хи-хи~
+However, before we get start class, I need you to do me...a favor.	Однако прежде чем начнём занятие, мне нужно, чтобы ты оказал мне... услугу.
+Don't be scared, its just an eensy weensy favor. Tee hee~	Не бойся, это крохотная-крохотная услуга. Хи-хи~
+Please bring me ^3355FF30 Stone^000000, that's all.	Пожалуйста, принеси мне ^3355FF30 Stone^000000, вот и всё.
+It's not so hard, isn't it?	Не так уж и трудно, правда?
+Why don't you ask a thief pal for help?	Почему бы не попросить помощи у друга-вора?
+We'll start the class when you bring me those stones~ Tee hee~	Начнём занятие, когда принесёшь мне эти камни~ Хи-хи~
+Oh~ how sweet! You brought them all~ thank you~	О~ как мило! Ты принёс все~ спасибо~
+Oh, can you wait a little bit? I need to do something before we start. Tee hee~	О, можешь чуточку подождать? Мне нужно кое-что сделать, прежде чем начнём. Хи-хи~
+Hocus-focus!!	Фокус-покус!!
+Hocus~focus!!	Фокус~покус!!
+Ho~cus~fo~cus!!	Фо~кус~по~кус!!
+Tee hee, you naughty stone~	Хи-хи, непослушный камушек~
+Only 3 of them worked for me. Tee hee~	Сработали только 3. Хи-хи~
+Here's my other favor to ask of you. Oh, are those tears of...joy?	Вот моя вторая услуга, о которой прошу. О, это слёзы... радости?
+Oh, I'm sooo excited too! Tee hee~	Ой, я тоже та-а-ак взволнована! Хи-хи~
+I will give you these elemental ores...but...they are not for free.	Я дам тебе эти стихийные руды... но... не даром.
+Whoa there cowboy! Don't pull out so soon~ Listen, tee hee~	Тпру, ковбой! Не убегай так быстро~ Слушай, хи-хи~
+Please make arrows using these items and bring them to me, pretty please~	Пожалуйста, сделай из этих предметов стрелы и принеси мне, ну пожалуйста~
+50 ^3355FFCrystal Arrow^000000,	50 ^3355FFCrystal Arrow^000000,
+50 ^3355FFStone Arrow^000000,	50 ^3355FFStone Arrow^000000,
+50 ^3355FFWind Arrow^000000.	50 ^3355FFWind Arrow^000000.
+Ask any of your Archer friends if you know any.	Попроси кого-нибудь из друзей-лучников, если такие есть.
+I am looking forward to seeing you again, tee hee~	Жду новой встречи, хи-хи~
+You don't have all the items? And here I was, getting all hot and bothered.	У тебя не все предметы? А я ведь так разгорячилась.
+Go on, sweetheart, and hurry baaack~	Иди, сердечко, и скорее возвращайся~
+I asked you to bring ^3355FF30 Stone^000000.	Я просила принести ^3355FF30 Stone^000000.
+There are many out there, so you won't have too hard a time getting them~ tee hee.	Их там полно, так что достать будет не слишком трудно~ хи-хи.
+Oh~ how sweet! You brought them all~ Oh thank you~	О~ как мило! Ты принёс все~ О, спасибо~
+Well now, let's get down to business. Tee hee~	Ну что ж, перейдём к делу. Хи-хи~
+I'll say something, and you just write everything down.	Я буду говорить, а ты просто всё записывай.
+Don't forget to underline the important sentences~	Не забывай подчёркивать важные предложения~
+Water property magic is sooo strong against the fire property.	Магия стихии Воды та-а-ак сильна против стихии Огня.
+Just remember those burly, sexay fire fighters, shall we say, putting out that fire with water. Ooh, wet!	Просто вспомни тех крепких, сексуальных пожарных, которые, скажем так, тушат огонь водой. Ох, мокро!
+Wind property magic totally dominates the water property! Oh, yes~	Магия стихии Ветра полностью господствует над стихией Воды! О, да~
+Think of a hot flash, and by that I mean ligntening, striking a lake. Oh, I'm bad!	Представь горячую вспышку, то есть молнию, бьющую в озеро. Ох, какая я плохая!
+In terms of strength, magic with earth property goes on top of wind property magic! Ho~~	По силе магия стихии Земли берёт верх над магией стихии Ветра! Хо~~
+Just think of how the wind passionately beats against the cliffside near the Lookout Point or Lover's Lane. Tee hee~	Просто представь, как ветер страстно бьётся о скалу у Смотровой площадки или Аллеи влюблённых. Хи-хи~
+Magic with fire property is strong against earth property! Tee hee~	Магия стихии Огня сильна против стихии Земли! Хи-хи~
+Just think of burning wood, sprung from the earth, in a cozy fireplace. On the bearskin, in the dark~	Просто представь, как горят дрова, выросшие из земли, в уютном камине. На медвежьей шкуре, в темноте~
+...Oh my gosh! Time flies sooo fast!	...Ой батюшки! Время летит та-а-ак быстро!
+Let's call it a day, dear, tee hee~	На сегодня хватит, дорогуша, хи-хи~
+When you come to the next class, bring ^3355FF1 Holy Water^000000~	На следующее занятие принеси ^3355FF1 Holy Water^000000~
+I hope you have at least one Priest friend. Oh, you don't? Well, it couldn't hurt to get friendly with one.	Надеюсь, у тебя есть хоть один друг-священник. О, нет? Что ж, подружиться с одним не помешает.
+What are you doing here, precious...are you trying to fool me? Tee hee~	Что ты тут делаешь, сокровище... пытаешься меня обмануть? Хи-хи~
+I hope you didn't sell the elemental ores I gave you? Naughty naughty~ Don't you know diamonds are a girl's best friend? Tee hee~	Надеюсь, ты не продал стихийные руды, которые я тебе дала? Ай-ай-ай~ Разве не знаешь, что бриллианты — лучшие друзья девушек? Хи-хи~
+Ask your Archer friend if you have one~ tee hee.	Попроси друга-лучника, если такой есть~ хи-хи.
+Oh~ how sweet! You brought some Holy Water~ thanks honey~	О~ как мило! Ты принёс Holy Water~ спасибо, дорогой~
+Oh righty, we should start class. Tee hee~	О, точно, надо начинать занятие. Хи-хи~
+Just Like last time, I will speak and you just write down everything I say.	Как и в прошлый раз, я буду говорить, а ты просто записывай всё, что я говорю.
+Even if you don't understand, just pretend and go with the flow, alright? Tee hee~	Даже если не понимаешь, просто делай вид и плыви по течению, хорошо? Хи-хи~
+Water Magic is weak against wind property! Yes, that's right~	Магия Воды слаба против стихии Ветра! Да, именно так~
+Just remember why you don't keep the electric fan around when you're taking a hot bubble bath. Ooh! So electric!	Просто вспомни, почему не держишь электровентилятор рядом, когда принимаешь горячую ванну с пеной. Ох! Аж искрит!
+Magic with the wind property is weak against earth property!	Магия стихии Ветра слаба против стихии Земли!
+Think of how the wind can't, shall we say, penetrate a mud facial mask~	Представь, как ветер не может, скажем так, пробиться сквозь грязевую маску для лица~
+Magic with earth property is weak against fire property! Tee hee~	Магия стихии Земли слаба против стихии Огня! Хи-хи~
+Just think of burning wood, sprung from the earth, in a cozy fireplace. On the be--oh? I said that already? Oh poopy.	Просто представь, как горят дрова, выросшие из земли, в уютном камине. На медве-- ой? Я это уже говорила? Ой, досада.
+Magic with fire property is weak against water property! Yes~	Магия стихии Огня слаба против стихии Воды! Да~
+When things get flaming hot, it's best to splash things in cold water. Don't you agree~?	Когда становится жарко, лучше всего плеснуть холодной водой. Разве нет~?
+Oh, it's the end of the class~ tee hee.	Ой, занятие закончилось~ хи-хи.
+So? Do you think you've learned a lot? You can thank me, honey!	Ну? Думаешь, многому научился? Можешь поблагодарить меня, дорогой!
+Well, that's it. You can write your thesis with what I've taught you!	Что ж, вот и всё. Можешь писать диссертацию по тому, чему я научила!
+Tee hee~ yes! Yes! I am the best teacher in the world! Oh, I am on fire! Tee hee~	Хи-хи~ да! Да! Я лучший учитель в мире! Ох, я горю! Хи-хи~
+Okay, please gather these items so you can write the thesis, dear~ Tee hee~	Хорошо, пожалуйста, собери эти предметы, чтобы написать диссертацию, дорогуша~ Хи-хи~
+^3355FF1 Empty Bottle^000000 to keep that Squid Ink from splashing.	^3355FF1 Empty Bottle^000000, чтобы Squid Ink не расплескалось.
+So get on out there cowboy and hurry back~ Tee hee~	Так что вперёд, ковбой, и скорее возвращайся~ Хи-хи~
+What are you doing here, precious...are you playing games? Tee hee.	Что ты тут делаешь, сокровище... играешь? Хи-хи.
+Oh, poor dear. Did you already forget what I told you? Do you want me to remind you? Tee hee~	Ох, бедняжка. Ты уже забыл, что я говорила? Напомнить? Хи-хи~
+^3355FF1 Holy Water^000000,	^3355FF1 Holy Water^000000,
+It couldn't hurt to get friendly with an Aco or Priest...tee hee.	Подружиться с аколитом или священником не помешает... хи-хи.
+So...do you have the time? I'm kidding, girlfriend!	Так... есть минутка? Шучу, подружка!
+Okay~ so its now or never~ tee hee~	Хорошо~ так что сейчас или никогда~ хи-хи~
+I taught you everything I know. Don't be nervous, you'll be okay~	Я научила тебя всему, что знаю. Не волнуйся, всё будет хорошо~
+.....Magic spells are varied into 4 elements such as	.....Заклинания делятся на 4 стихии, такие как
+Water, Earth, Fire and Wind.	Вода, Земля, Огонь и Ветер.
+Earth, Water, Fire and Wind.	Земля, Вода, Огонь и Ветер.
+Water, Wind, Earth and Fire.	Вода, Ветер, Земля и Огонь.
+Each property has an opposing property,	У каждой стихии есть противоположная,
+Magic with wind property is strong against water	Магия стихии Ветра сильна против Воды,
+Magic with water property is strong against fire	Магия стихии Воды сильна против Огня,
+Magic with fire property is strong against earth	Магия стихии Огня сильна против Земли,
+Magic with earth property is strong against wind.	Магия стихии Земли сильна против Ветра.
+However, that does not work on the opposite case 	Однако в обратном случае это не действует
+This theory works the same for earth property weapons	Эта теория так же действует для оружия стихии Земли
+Elemental properties are varied by monster types	Стихии зависят от типов монстров
+You must be aware of the limit of your ability.	Нужно знать предел своих возможностей.
+You must apply different types of property by the situation or place.	Нужно применять разные стихии в зависимости от ситуации или места.
+Red Potion is rumored to taste like strawberries.	Говорят, Red Potion на вкус как клубника.
+The most adorable NPC is YuPi in Prontera	Самый милый NPC — YuPi в Prontera
+Red Potion is rumored to be made out of Porings	Говорят, Red Potion делают из Poring
+You never know the limits of magic	Пределы магии никогда не известны
+Merchant Lady in Morroc is also as cute as YuPi.	Торговка в Morroc так же мила, как YuPi.
+Nobody knows why Red Potion tastes like strawberries.	Никто не знает, почему Red Potion на вкус как клубника.
+It is not suggested to be too addicted to magic spells.	Не стоит слишком увлекаться заклинаниями.
+If I had a Bunny Band,	Если бы у меня был Bunny Band,
+If so, what about the taste of White Potion?	Если так, то какой на вкус White Potion?
+Only pertinent uses of magic, as well as rest	Только уместное использование магии, а также отдых
+I would want to give it to her as a present.	Я бы хотел подарить его ей.
+I can't even imagine the taste.	Даже представить не могу этот вкус.
+will guarantee you a safe battle.	гарантируют тебе безопасный бой.
+Although the Bunny Band best fits the Acolyte class	Хотя Bunny Band лучше всего подходит аколитам
+I love this thrilling feeling	Обожаю это волнение
+Forming a party with people of different classes	Группа из людей разных профессий
+I still wonder if the Bunny Band would be perfect for GOD-POING.	До сих пор думаю, подойдёт ли Bunny Band к GOD-POING.
+I won't be able to drink it even if my HP is less than 1.	Я не смогу его выпить, даже если HP меньше 1.
+is considered the best way to ready for battle.	считается лучшим способом подготовиться к бою.
+Tee hee, so... are you done with your thesis? What do you think of your work? I think you did fine~	Хи-хи, так... закончил диссертацию? Что думаешь о своей работе? Думаю, ты справился~
+Don't forget, this is the first and the last time you'll write a thesis, okay? Tee hee~	Не забывай, это первая и последняя диссертация, которую ты пишешь, хорошо? Хи-хи~
+Okay, now you can show the dean your thesis~	Хорошо, теперь можешь показать диссертацию декану~
+You're almost there~ tee hee.	Ты почти у цели~ хи-хи.
+What are you still doing here, sweet cheeks? Tee hee~	Что ты до сих пор тут делаешь, сладенький? Хи-хи~
+Oh, poor dear. Did you already forget what I told you? Do you want me to remind you? Not a problem, tee hee.	Ох, бедняжка. Ты уже забыл, что я говорила? Напомнить? Без проблем, хи-хи.
+You are supposed to prepare all of those items, aren't you?	Ты ведь должен подготовить все эти предметы, да?
+Hurry baaack~! Tee hee~	Скорее возвращайся~! Хи-хи~
+What are you doing here, dearie? Don't you want to meet the dean and show him your stuff?	Что ты тут делаешь, дорогуша? Разве не хочешь встретиться с деканом и показать ему, что умеешь?
+Take it from me, boys like him won't wait for you forever, tee hee~	Поверь мне, такие парни не будут ждать тебя вечно, хи-хи~
+I know, I know...you wanna play with little ol' me. But you should become a Sage first.	Знаю, знаю... ты хочешь поиграть со мной. Но сначала стань Sage.
+Please hurry up, tee hee.	Пожалуйста, поторопись, хи-хи.
+Well well...what do we have here?	Ну-ну... что тут у нас?
+You're not a Sage. Pity, sweet thang like yourself...	Ты не Sage. Жаль, такой сладенький...
+But seeing as you're not here for business, you must be here for...	Но раз ты здесь не по делу, то, наверное, ты здесь для...
+...PLEASURE. Wait, where are you going, hon?	...УДОВОЛЬСТВИЯ. Постой, куда ты, дорогой?
+[Test Helper]	[Помощник на тесте]
+Welcome to the Sage practical examination hall.	Добро пожаловать в зал практического экзамена Sage.
+If you wish to take the test right now, please enter the waiting room.	Если хочешь сдать тест сейчас, пожалуйста, зайди в комнату ожидания.
+If someone is currently taking the test, please wait until that person finishes.	Если кто-то сейчас сдаёт тест, пожалуйста, подожди, пока он закончит.
+The progression of the test is announced on the entire map. An announcement will be made when the next person is ready to leave the waiting room.	Ход теста объявляют на всю карту. Когда следующий будет готов выйти из комнаты ожидания, прозвучит объявление.
+The Test takes 5 ~ 10 minutes per each person.	Тест длится 5 ~ 10 минут на каждого.
+If you wish to leave the arena, please log out from the game.	Если хочешь покинуть арену, пожалуйста, выйди из игры.
+*sniff sniff*	*шмыг-шмыг*
+The little boy is crying and	Мальчик плачет, и
+it doesn't look like you're	похоже, тебе не удастся
+going to be able to stop him.	его успокоить.
+Hey, Thank you for helping	Эй, спасибо, что помог
+me earlier ^_^	мне тогда ^_^
+Excuse me. *sniff*	Извините. *шмыг*
+I don't suppose you couldvhelp me?	Вы не могли бы мне помочь?
+Go on...	Рассказывай...
+No, I'm busy.	Нет, я занят.
+Waaaaaaaaaaaaaah~	Ва-а-а-а-а-а-а-а-а~
+Well you see, I was doing some	Понимаете, я делал покупки
+shopping for my daddy, who's	для моего папы, он
+an alchemist, and on my way home	алхимик, и по дороге домой
+a thief came and took my shopping!	пришёл вор и забрал мои покупки!
+I'll get you your stuff.	Я достану тебе твои вещи.
+Awww, that's too bad.	Ох, жаль.
+Really!?	Правда!?
+You'll do that for me?	Вы сделаете это для меня?
+Ok, what I need is:	Хорошо, мне нужно:
+^0000FF- 1 3-Carat Diamond^000000	^0000FF- 1 3-Carat Diamond^000000
+^0000FF- 1 Witherless Rose^000000	^0000FF- 1 Witherless Rose^000000
+^0000FF- 1 Immortal Heart^000000	^0000FF- 1 Immortal Heart^000000
+Please find these things quickly...	Пожалуйста, найдите эти вещи поскорее...
+Wow, Thank you so much!	Ого, большое вам спасибо!
+You're so helpful, I think I	Вы так помогаете, я, кажется,
+know of a few other people	знаю ещё нескольких людей,
+who could use your help.	которым понадобится ваша помощь.
+Lead the way.	Веди.
+Umm... Not right now.	Э-э... Не сейчас.
+Okay, come back when you change your mind.	Хорошо, приходите, когда передумаете.
+Awww... you haven't found all the items yet.	Ох... вы ещё не нашли все предметы.
+Remember, it was:	Помните, это было:
+Okay, here we go.	Хорошо, поехали.
+It seems you have some skill	Похоже, у вас остались очки
+points left. I can't warp you	навыков. Я не могу перенести вас
+to my friends until you use them.	к друзьям, пока вы их не потратите.
+[Lost Soul]	[Потерянная душа]
+I have said all I have needed to say. Thank you.	Я сказал всё, что должен был сказать. Спасибо.
+Welcome to the lost plane	Добро пожаловать в потерянный мир
+This is where souls of	Сюда попадают души
+those who have passed on	тех, кто ушёл,
+go if they have not yet	если они ещё не
+let go of what they believe	отпустили того, что, как они верят,
+they were meant to do.	должны были сделать.
+I am here because I wanted	Я здесь, потому что хотел
+to protect people with my	защищать людей своими
+strong arms.	сильными руками.
+Yet they were not strong	Но они не были достаточно
+enough to protect myself	сильны, чтобы защитить меня
+and those I truly loved...	и тех, кого я по-настоящему любил...
+So now I float here in	Так что теперь я парю здесь
+death, reflecting on the past	в смерти, размышляя о прошлом
+and how it could have been	и о том, как всё могло бы быть
+different had I been stronger.	иначе, будь я сильнее.
+But with time I have decided	Но со временем я решил,
+that dwelling on the past	что жить прошлым
+accomplishes nothing.	ничего не даёт.
+Only actions can protect	Только действия могут защитить
+those around you.	тех, кто рядом с тобой.
+You seem strong.	Ты, похоже, сильный.
+I shall join you, and add	Я присоединюсь к тебе и добавлю
+My strength to yours so	свою силу к твоей, чтобы
+that you might protect others.	ты мог защищать других.
+Thank you for hearing me out.	Спасибо, что выслушал меня.
+I have said all I have	Я сказал всё, что должен был
+needed to say. Thank you.	сказать. Спасибо.
+Please talk to the others first.	Пожалуйста, сначала поговори с другими.
+It seems that you already know where you are.	Похоже, ты уже знаешь, где ты.
+to cure the sick an injured	лечить больных и раненых
+with my herbs and potions.	своими травами и зельями.
+But I was inexperienced	Но я была неопытна
+and accidentally mixed	и случайно смешала
+ingrediants I should not have...	ингредиенты, которые не следовало...
+Those I was trying to save,	Те, кого я пыталась спасти,
+myself, and families in the	я сама и семьи
+close vicinity all in flames	поблизости — все сгорели
+because of my incompetance.	из-за моей некомпетентности.
+I've spent years here furious	Я провела здесь годы, в ярости
+at myself for making that one	на себя за ту одну
+simple mistake.	простую ошибку.
+Sure, lots of people make	Конечно, многие
+mistakes, but seldom on that scale.	ошибаются, но редко так масштабно.
+And so I shall join you, so as to	Так что я присоединюсь к тебе, чтобы
+be a guiding voice, reminding you	быть голосом-проводником, напоминающим тебе,
+that you should always prethink	что всегда нужно заранее обдумывать
+your own actions.	собственные действия.
+I guess it's time for my story...	Наверное, пора для моей истории...
+Study. Study. Study.	Учиться. Учиться. Учиться.
+All I ever did was study.	Я только и делал, что учился.
+Oh! The things I learnt.	О! Чего я только не узнал.
+My vocabulary was larger than	Мой словарный запас был больше,
+others, I new the names of all	чем у других, я знал названия всех
+the local plants, I even helped	местных растений, даже помогал
+in the writing of the code for	писать код для
+the AI Guardian, Apocolypse.	ИИ-стража Apocalypse.
+But in all my time studying	Но за всё время учёбы
+I never made any time for	я никогда не находил времени для
+friends, and never spent any	друзей и никогда не проводил
+time with my family.	времени с семьёй.
+It wasn't until one day when I got sick from lack of sleep and	Лишь однажды, когда я заболел от недосыпа и
+no one came to my aid, that I realised just how lonely I was.	никто не пришёл на помощь, я понял, как одинок.
+So I wish to join with you.	Так что я хочу присоединиться к тебе.
+I shall be that gentle reminder	Я буду тем мягким напоминанием,
+that no matter how important	что каким бы важным
+something is to you, you must	что-то для тебя ни было, ты должен
+always make time for friends and family.	всегда находить время для друзей и семьи.
+So you have listened to the tales of my friends?	Так ты выслушал истории моих друзей?
+They aren't bad people they've just been depressed for so very long.	Они не плохие люди, просто очень долго были в унынии.
+But they seem to have renewed vigour since they talked to you.	Но после разговора с тобой у них, похоже, появились новые силы.
+I haven't seen them this lively ever.	Я ещё никогда не видел их такими оживлёнными.
+You seem to have a gift with people, so with your permisson,	Похоже, у тебя талант к людям, так что с твоего позволения
+I would like to make you a Soul Linker.	я хотел бы сделать тебя Soul Linker.
+Very Well then.	Что ж, хорошо.
+You are now a Soul Linker.	Теперь ты Soul Linker.
+Please try to help others.	Пожалуйста, старайся помогать другим.
+If you change your mind come and talk to me.	Если передумаешь, приходи поговорить со мной.
+[Assassin Cross]	[Assassin Cross]
+Congratulations...	Поздравляю...
+Honor to	Честь
+the warriors.	воинам.
+We are the warriors	Мы воины
+of the desert. Nobody	пустыни. Никто
+looks down upon us.	не смотрит на нас свысока.
+Nobody...	Никто...
+The world needs you...	Мир нуждается в тебе...
+More than ever.	Больше, чем когда-либо.
+I ask that you continue to live in the shadows, but as an even greater Assassin with a new appearance.	Прошу тебя и дальше жить в тени, но уже как ещё более великий Assassin в новом облике.
+Will you become	Станешь ли ты
+an Assassin Cross?	Assassin Cross?
+When you are	Когда будешь
+ready, come back.	готов, возвращайся.
+learned everything	изучил всё,
+that you can.	что можешь.
+Use all your	Потрать все
+Skill Points	очки навыков
+and then come back.	и возвращайся.
+As an Assassin Cross,	Надеюсь, как Assassin Cross
+I hope that you fight for a brighter future within the darkness.	ты будешь бороться за светлое будущее во тьме.
+Honor to the warriors.	Честь воинам.
+[High Priest]	[High Priest]
+Through the power	Силой
+of holiness, may we	святости да обретём мы
+find peace, strength	мир, силу
+and protection. Deliver	и защиту. Избави
+us from the forces of evil...	нас от сил зла...
+Our world is in	Наш мир
+need of people of	нуждается в людях
+talent and conviction.	таланта и убеждений.
+Please continue your	Пожалуйста, продолжай
+good works as an even	свои добрые дела как ещё
+greater hero of holiness...	более великий герой святости...
+to become a High Priest?	стать High Priest?
+As a High Priest,	Надеюсь, как High Priest
+I hope you will guide	ты поведёшь
+others upon the path	других путём
+to holiness...	святости...
+[High Wizard]	[High Wizard]
+We High Wizards have	На нас, High Wizard, лежит
+the responsibility of	ответственность
+using our destructive magic	использовать разрушительную магию
+for the right purposes.	для правильных целей.
+A lifetime of training	Чтобы стать High Wizard,
+is required before becoming	нужно обучение
+a High Wizard. Can you imagine	всей жизни. Представляешь,
+what would happen if our power	что случилось бы, если бы наша сила
+was placed in the wrong hands?!	попала в плохие руки?!
+It is time.	Время пришло.
+And Rune-Midgard has	И Rune-Midgard
+need of those who can	нуждается в тех, кто
+wield the strongest of magic...	владеет сильнейшей магией...
+become a High Wizard?	стать High Wizard?
+As a High Wizard,	Надеюсь, как High Wizard
+I hope use you use	ты используешь
+your powers to bring	свою силу, чтобы принести
+peace to the oppressed.	мир угнетённым.
+[Lord Knight]	[Lord Knight]
+We Knights have an	На нас, рыцарях, лежит
+awesome responsibility...	огромная ответственность...
+To serve and protect.	Служить и защищать.
+Even at the cost	Даже ценой
+of our own lives,	собственной жизни
+we must safeguard the	мы должны беречь
+well being of our comrades.	благополучие товарищей.
+Your time has come!	Твоё время пришло!
+The world still needs you.	Мир всё ещё нуждается в тебе.
+Please continue your life	Пожалуйста, продолжай жить
+as a hero with a new appearance.	как герой в новом облике.
+to become a Lord Knight?	стать Lord Knight?
+When you're ready,	Когда будешь готов,
+It is still possible for you to learn more skills. Please use	Ты ещё можешь изучить навыки. Пожалуйста, потрать
+all of your remaining Skill Points before returning to me.	все оставшиеся очки навыков, прежде чем возвращаться ко мне.
+As a Lord Knight,	Надеюсь, как Lord Knight
+I hope that you will be	ты будешь
+at the forefront of battle,	на передовой боя
+and lead your allies to victory!	и поведёшь союзников к победе!
+[Sniper]	[Sniper]
+One shot.	Один выстрел.
+One kill.	Одно убийство.
+It's not so hard	Это не так трудно,
+once you develop the	когда выработаешь
+vision for that style	видение такого стиля
+of battling.	боя.
+The world is in	Мир
+need of mighty Bowmen	нуждается в могучих лучниках,
+like you. Are you ready for	как ты. Готов ли ты к
+the awesome responsibility?	этой огромной ответственности?
+Are you willing to	Готов ли ты
+take the next step and	сделать следующий шаг и
+become a Sniper?	стать Sniper?
+As a Sniper, I hope	Надеюсь, как Sniper
+that the minions of evil	ты не дашь прислужникам зла
+will never be safe so	чувствовать себя в безопасности,
+long as they are in	пока они
+your sight!	у тебя на прицеле!
+[MasterSmith]	[MasterSmith]
+The pinnacle	Вершина
+of craftsmanship.	мастерства.
+That's the work of	Вот работа
+a MasterSmith.	MasterSmith.
+Once you're the	Став
+the best of the best,	лучшим из лучших,
+you begin forging with	ты куёшь с
+the goal of discovering	целью открыть
+new and better ways of	новые и лучшие способы
+crafting...	ремесла...
+The time has come!	Время пришло!
+Our world needs brave,	Наш мир нуждается в смелых,
+hard-working adventurers	трудолюбивых искателях приключений,
+like you...	как ты...
+become a MasterSmith?	стать MasterSmith?
+As a MasterSmith,	Надеюсь, как MasterSmith
+I hope you will forge	ты выкуешь
+a path towards a brighter	путь к светлому
+future for Rune-Midgard.	будущему Rune-Midgard.
+[Champion]	[Champion]
+Skill.	Умение.
+Speed.	Скорость.
+Strength.	Сила.
+Agility.	Ловкость.
+A Champion can	Champion может
+benefit from all	извлечь пользу из всего
+these things. But	этого. Но
+one can only master	за жизнь можно освоить
+so much in life...	лишь столько...
+It's time.	Время пришло.
+Time for great heroes	Время великим героям
+to stand up against the	встать против
+forces of evil which plague	сил зла, что терзают
+the world of Rune-Midgard!	мир Rune-Midgard!
+to become a Champion?	стать Champion?
+Live as a Champion,	Живи как Champion
+and bring light into	и неси свет
+the world through the	в мир
+strength of your fists.	силой своих кулаков.
+sing a song with me?	споёшь со мной песню?
+Sha la la la la~	Ша-ла-ла-ла-ла~
+The dreary world	Унылый мир
+of mortals is in need	смертных нуждается
+of more cheerful song.	в более весёлых песнях.
+Will you bring it to them	Принесёшь ли ты их
+and turn the tide in the	и переломишь ход
+battle against evil?	битвы против зла?
+Will you do this	Сделаешь ли ты это
+for Rune-Midgard...	для Rune-Midgard...
+As a Minstrel?	как Minstrel?
+As a Minstrel, your	Как Minstrel ты
+your songs will bring	своими песнями принесёшь
+hope to your allies, and	надежду союзникам и
+desperation to your foes.	отчаяние врагам.
+[Biochemist]	[Biochemist]
+It's strange that	Странно, что
+someone like me is here.	кто-то вроде меня здесь.
+But even someone skilled	Но даже знаток
+in the ways of science	науки
+can manage to be a hero.	может стать героем.
+In this instance,	В этом случае
+it's not necessarily	место в Valhalla мне принесли
+the means I've used, but	не столько средства, которыми я
+the ends for which I've	пользовался, сколько цели, за которые я
+fought that earned me	боролся, — вот что принесло мне
+a place in Valhalla...	место в Valhalla...
+We need more geniuses	Нам нужно больше гениев,
+like you on Rune-Midgard.	как ты, в Rune-Midgard.
+become a Biochemist?	стать Biochemist?
+As a Biochemist,	Надеюсь, как Biochemist
+I hope you use your	ты используешь свои
+vast knowledge for the	обширные знания для
+right purposes.	правильных целей.
+Ah, have you come to	А, ты пришёл
+retrieve the memories	вернуть утраченные
+lost to you? Yes, you	воспоминания? Да, ты,
+must be here for the	наверное, здесь за
+secrets of life that	тайнами жизни, что
+were once yours...	когда-то были твоими...
+Close your eyes and	Закрой глаза и
+put your mind at rest.	успокой разум.
+We will return to your	Мы вернёмся в твоё
+past to recollect the	прошлое, чтобы собрать
+fragments of your lost	осколки твоих утраченных
+When you open your eyes,	Когда откроешь глаза,
+you will clearly remember	ты ясно вспомнишь
+the secret of life. You will	тайну жизни. А ещё
+also remember the weight of	вспомнишь бремя
+responsibility in using these	ответственности за использование этих
+secrets for the right ends...	тайн для правильных целей...
+Open your eyes...	Открой глаза...
+Now that you have	Теперь, когда ты
+remembered how to	вспомнил, как
+create artificial life, I only	создавать искусственную жизнь, я лишь
+ask that you treat all of your	прошу относиться ко всем
+creations with respect.	своим творениям с уважением.
+If you wish to	Если захочешь
+retrieve your lost	вернуть утраченные
+memories, please	воспоминания, пожалуйста,
+come back to me.	возвращайся ко мне.
+The secret to creating	Тайна создания
+life is no trifling thing...	жизни — не пустяк...
+[Gypsy]	[Gypsy]
+Move left,	Шаг влево,
+move right~!	шаг вправо~!
+And step...!	И шаг...!
+Dancing can be	Танец может быть
+more than a hobby.	больше, чем хобби.
+For me, it's a way of life~	Для меня это образ жизни~
+The land of Rune-Midgard	Земля Rune-Midgard
+is in need of talented women	нуждается в талантливых женщинах,
+to subtly change the balances	чтобы тонко менять равновесие
+in the battle between good	в битве между добром
+and evil.	и злом.
+to take up this role,	взять на себя эту роль
+and become a Gypsy?	и стать Gypsy?
+As a Gypsy, I know	Как Gypsy, я знаю,
+that your performances	твои выступления
+sway the hearts of all	тронут сердца всех,
+those who will be watching...	кто будет смотреть...
+[Paladin]	[Paladin]
+Do not forget	Не забывай,
+that the Holy War	что Священная война
+is fast approaching!	быстро приближается!
+We must ready ourselves!	Мы должны подготовиться!
+May the light of justice	Да озаряет свет справедливости
+always brighten our path!	всегда наш путь!
+The Holy War will	Священная война
+be upon us before we	наступит раньше, чем мы
+know it. More than ever,	успеем оглянуться. Больше, чем когда-либо,
+we have need of strong men	нам нужны сильные мужчины
+and women to fight for what	и женщины, чтобы бороться за то, что
+is good and right.	хорошо и правильно.
+Will you fight on	Будешь ли ты сражаться
+the side of righteousness	на стороне праведности
+as a Paladin?	как Paladin?
+As a Paladin, I hope	Надеюсь, как Paladin
+you will protect those	ты будешь защищать тех,
+weaker than you, and bring	кто слабее тебя, и принесёшь
+us victory in the upcoming	нам победу в грядущей
+war between good and evil.	войне между добром и злом.
+It takes a lifetime...	Это занимает всю жизнь...
+Literally a lifetime	Буквально всю жизнь,
+to amass the knowledge	чтобы накопить знания,
+necessary to become	нужные, чтобы стать
+a Scholar...	Scholar...
+It's overwhelming.	Это ошеломляет.
+The more you learn, the	Чем больше узнаёшь,
+more you discover what	тем больше открываешь,
+else you don't know.	чего ещё не знаешь.
+There's no end to the	Учёбе нет
+process of learning...	конца...
+Rune-Midgard doesn't	В Rune-Midgard
+have enough Scholars to	не хватает Scholar, чтобы
+help usher in a new age	открыть новую эпоху
+of prosperity. The	процветания.
+world needs you...	Мир нуждается в тебе...
+Will you take this	Возьмёшь ли ты эту
+awesome responsibility?	огромную ответственность?
+Will you serve Rune-Midgard	Будешь ли служить Rune-Midgard
+as a Scholar?	как Scholar?
+As a Professor, I hope	Надеюсь, как Professor
+that you will take an	ты примешь
+active part in bringing	активное участие в том, чтобы нести
+the light of knowledge	свет знаний
+where there is darkness.	туда, где тьма.
+[Stalker]	[Stalker]
+It's tough	Трудно
+being a hero	быть героем
+and being shady,	и одновременно тёмной лошадкой,
+untrustworthy,	ненадёжным,
+sneaky...	коварным...
+But when the	Но когда
+going gets rough	становится туго,
+my pals know they	мои друзья знают, что
+can count on me.	могут на меня положиться.
+I need them and	Они нужны мне, а
+they need me.	я — им.
+This world needs	Этому миру нужно
+more heroes who are	больше героев, готовых
+willing to walk the line	ходить по грани
+between order and lawlessness.	между порядком и беззаконием.
+to join the ranks	встать в ряды
+of the sneakiest of	самых коварных
+warriors? Are you ready	воинов? Готов ли ты
+to become a Stalker?	стать Stalker?
+As a Stalker, I hope	Надеюсь, как Stalker
+you stab the right people	ты будешь бить в спину
+in the back. Banish the	тех, кого надо. Изгоняй
+wicked using their own	злодеев их же
+dastardly methods!	подлыми методами!
+[Valkyrie]	[Valkyrie]
+to Valhalla,	в Valhalla,
+the Hall of Honor.	Зал Чести.
+yourself comfortable	Чувствуй себя как дома,
+while you are here.	пока ты здесь.
+Honor to the warriors!	Честь воинам!
+You will now end	Теперь ты завершишь
+your present life and	нынешнюю жизнь и
+begin an entirely new life.	начнёшь совершенно новую.
+There are a few things you must	Прежде чем начнём, ты должен
+do before we start. You must	сделать несколько вещей. Сначала
+first empty your mind and body.	очисти разум и тело.
+Honor comes when you abandon	Честь приходит, когда отбрасываешь
+all your selfish desires...	все эгоистичные желания...
+You cannot take anything with you to the next life. Your items, pets and Pushcart all have to be left behind. Your zeny you may keep.	В следующую жизнь ничего не возьмёшь. Предметы, питомцев и Pushcart придётся оставить. Zeny можешь сохранить.
+When you are ready	Когда будешь готов,
+please return to me,	пожалуйста, возвращайся ко мне,
+I see you've already	Вижу, ты уже
+released yourself from	освободился от
+all worldy attachments,	всех земных привязанностей,
+That's an admirable attitude for an adventurer such as yourself. Honor comes when you abandon all personal desires for the sake of mankind.	Достойное восхищения отношение для такого искателя приключений, как ты. Честь приходит, когда отбрасываешь все личные желания ради человечества.
+Hmm... I sense that you have	Хм... Я чувствую, что у тебя есть
+some lingering attachment or	какая-то привязанность или
+unfinished business in your	незавершённое дело в
+current life. Take care of that,	нынешней жизни. Уладь это
+and bring closure to your present life.	и заверши нынешнюю жизнь.
+Now, let me remove all	Теперь позволь мне стереть все
+of your present memories...	твои нынешние воспоминания...
+However, you will be able to	Однако ты сможешь
+remember the most honorable	помнить самые славные
+moments of this life.	мгновения этой жизни.
+With one,	На раз
+I will ask the	я попрошу
+goddess Urd to remove	богиню Урд стереть
+all of your present	все твои нынешние
+memories.	воспоминания.
+With two,	На два —
+goddess Verdani to keep	богиню Верданди сохранить
+and record the most honorable moments of your present life.	и записать самые славные мгновения твоей нынешней жизни.
+With three,	На три —
+goddess Skuld to	богиню Скульд
+guide you to your	провести тебя в
+next life.	следующую жизнь.
+One...	Раз...
+Two......	Два......
+And Three.	И три.
+You are now reborn	Теперь ты возрождён
+into a brand new life.	в совершенно новую жизнь.
+Please take these small gifts	Пожалуйста, возьми эти скромные дары
+in preparation for your new adventures.	для подготовки к новым приключениям.
+I wish that the release the goddess Urd has granted you proves to be a blessing. I hope that the memories Verdandi has recorded will always honor you.	Пусть освобождение, дарованное тебе богиней Урд, станет благословением. Надеюсь, воспоминания, записанные Верданди, всегда будут приносить тебе честь.
+And I pray that the new life to which the goddess Skuld will guide you will be even more honorable than your last.	И молюсь, чтобы новая жизнь, в которую тебя проведёт богиня Скульд, была ещё славнее прошлой.
+Unfortunately, you have not yet been invited here. I ask you to leave immediately. Honor to the warriors!	К сожалению, тебя сюда ещё не приглашали. Прошу немедленно уйти. Честь воинам!
+Welcome to the Library of the Schweicherbil Magic Academy.	Добро пожаловать в библиотеку Магической академии Schweicherbil.
+I assume you have come here	Полагаю, ты пришёл
+to read the 'Book of Ymir.'	почитать «Книгу Имира».
+Unfortunately, the original copy of the book has been damaged over time. We currently only allow the public to view a copy of the book.	К сожалению, оригинал книги со временем повредился. Сейчас посетителям разрешено просматривать только копию.
+Also, in order to preserve the original 'Book of Ymir,' we have decided to accept donations from people who wish to read the copy we have provided.	Также, чтобы сохранить оригинал «Книги Имира», мы решили принимать пожертвования от желающих прочитать предоставленную копию.
+The suggested	Рекомендуемая
+donation amount is	сумма пожертвования —
+1,285,000 zeny.	1 285 000 zeny.
+Donate.	Пожертвовать.
+Thank you, your donation will be used for a good cause. You may	Спасибо, ваше пожертвование будет использовано на доброе дело. Теперь
+now go in and read the book.	можете войти и прочитать книгу.
+Unfortunately, you don't seem to possess enough zeny at the moment. Please check your funds and come back again.	К сожалению, похоже, сейчас у вас не хватает zeny. Пожалуйста, проверьте средства и приходите снова.
+Take your time, and	Не торопитесь и
+enjoy your travels.	наслаждайтесь путешествиями.
+Once again, thank you for your generous donation. Feel free to read a carbon copy of the 'Book of Ymir' at your leisure.	Ещё раз спасибо за щедрое пожертвование. Можете в любое время прочитать копию «Книги Имира».
+Here, we have a countless number of books. Please take your time and look around.	Здесь у нас бесчисленное множество книг. Пожалуйста, не торопитесь и осматривайтесь.
+[The Book of Ymir]	[Книга Имира]
+...The entrance to the Hall of Honor is open to anyone who has moved forward into their next life. It is there to help heroes decide what they want to do, and can lead them to anywhere in this world.	...Вход в Зал Чести открыт каждому, кто перешёл в следующую жизнь. Он помогает героям решить, к чему они стремятся, и может привести их куда угодно в этом мире.
+In the Hall of Honor, everything is prepared for heroes. It is rumored that any wish that cannot be fulfilled in our reality can be realized in the Hall of Honor.	В Зале Чести для героев приготовлено всё. Говорят, любое желание, которое не может сбыться в нашей реальности, можно воплотить в Зале Чести.
+Continue reading.	Читать дальше.
+There is a forgotten path which leads to the Hall of Honor, the closest place to the heavens. The ordinary will never discover this place...	Есть забытый путь, ведущий в Зал Чести — ближайшее к небесам место. Обычные люди никогда не найдут это место...
+...Therefore, ancient heroes were	...Поэтому древние герои
+always in anguish, knowing that	всегда мучились, зная, что
+eventually, they were mortal and	в конце концов они смертны и
+would pass from this realm...	покинут этот мир...
+There were no documents,	Не было никаких документов,
+songs, or remaining folklore that had any information on life after death. However, I recently uncovered an old scroll	песен или преданий, где были бы хоть какие-то сведения о жизни после смерти. Однако недавно я нашёл старый свиток
+about Valkyrie...	о Valkyrie...
+Valkyrie...	Valkyrie...
+The legendary	Легендарный
+guardian angel.	ангел-хранитель.
+Angel of Ragnarok.	Ангел Рагнарёка.
+Adventurers of great strength	Искателей приключений великой силы
+and bravery will be lead by	и храбрости Valkyrie
+Valkyrie to Valhalla, the Hall	поведёт в Valhalla, Зал
+of Honor. There, they will be	Чести. Там им
+given a new life.	дадут новую жизнь.
+Reborn, they will live again as	Возрождённые, они будут жить снова как
+even greater heroes that will	ещё более великие герои, что
+brighten the world. Bodies that	озарят мир. Истощённые
+were exhausted will be filled	тела наполнятся
+with energy...	силой...
+And their souls will be given abilities with the heart of Ymir. However, the heart of Ymir was totally destroyed and scattered all over the world after the battle for Rune-Midgarts.	А их души получат способности с сердцем Имира. Однако сердце Имира было полностью разрушено и разбросано по всему миру после битвы за Rune-Midgarts.
+I have found a small amount of	За очень долгое время я нашёл
+Ymir heart pieces over a long	небольшое количество осколков
+long period of time. But I can't	сердца Имира. Но я не могу
+confirm if the story of Valkyrie	подтвердить, что история о Valkyrie
+and Valhalla is true just	и Valhalla правдива, только
+through scientific tests.	научными опытами.
+So, I am leaving this record in hope that someone in the future	Поэтому я оставляю эту запись в надежде, что кто-то в будущем
+can confirm that Valkyrie and Valhalla actually exist...	подтвердит, что Valkyrie и Valhalla действительно существуют...
+[The book of Ymir]	[Книга Имира]
+Let the heroes live new lives	Пусть герои живут новой жизнью,
+so they can protect the world	чтобы защищать мир
+from danger. And then...	от опасности. А затем...
+Honors to the warriors!	Честь воинам!
+Please refrain	Пожалуйста, воздержитесь
+from touching any	от прикосновения к любым
+of the exhibitions.	экспонатам.
+Honorable one,	Достопочтенный,
+which place do you wish to go?	куда желаете отправиться?
+[Fabian]	[Фабиан]
+Man... When you travel all around	Эх... Когда путешествуешь по всему
+the world, you'll hear of some	миру, наслушаешься всякой
+crazy things.	чепухи.
+Once, I heard that there are Cards	Как-то я слышал, что есть карты,
+which contain the power of	в которых заключена сила
+monsters. If someone happens to get	монстров. Если кому-то посчастливится
+their hands on a card, they'll be	достать такую карту, он
+able to use that monster's power.	сможет использовать силу того монстра.
+I'm guessing it's some sort of fad	Наверное, это какая-то мода
+or scam, where they make you	или мошенничество, где тебя заставляют
+collect all the cards or whatever.	собирать все карты или что-то такое.
+I mean, how can a card really hold	Ну как карта может содержать
+the power of a monster?!	силу монстра?!
+Seriously...	Серьёзно...
+[Steiner]	[Штайнер]
+Oh...!	О...!
+Welcome to Alberta,	Добро пожаловать в Alberta,
+young adventurer!	юный искатель приключений!
+Pardon me if I seem distracted.	Извини, если я рассеян.
+I'm milling about, trying to	Я брожу туда-сюда, пытаясь
+make a plan.	составить план.
+a store in Geffen that sells	магазин в Geffen, который продаёт
+armour that is resistant to magic.	броню, стойкую к магии.
+If I buy a lot of them in bulk,	Если куплю их много оптом,
+and then resell them here for a	а потом перепродам здесь
+higher price...	подороже...
+[Chad]	[Чад]
+People say the legendary weapon	Говорят, легендарное оружие
+Gungnir never misses its target. I	Gungnir никогда не промахивается.
+wonder if it's possibly true...	Интересно, правда ли это...
+People also say that babies are	А ещё говорят, что детей
+assembled by the storks before	собирают аисты перед
+delivery, girls dig guys who act	доставкой, девушкам нравятся парни,
+like jerks, and that Santa Claus	которые ведут себя как гады, и что Санта Клаус
+exists! But only in Lutie.	существует! Но только в Lutie.
+I wonder...	Интересно...
+If any of that	Может ли что-то из этого
+is possibly	быть
+true...	правдой...
+[Fisk]	[Фиск]
+Ahoy mate,	Эй, приятель,
+where'd ya	куда хочешь
+wanna go?	отправиться?
+Sunken Ship -> 250 zeny.	Sunken Ship -> 250 zeny.
+Izlude Marina -> 500 zeny.	Пристань Izlude -> 500 zeny.
+Never mind.	Не надо.
+Hey now, don't try to cheat me!	Эй, не пытайся меня надуть!
+I said 250 zeny!	Я сказал 250 zeny!
+Ain't no way yer getting there	Туда ты никак не попадёшь,
+without the 500 zeny first!	пока не заплатишь 500 zeny!
+Alright...	Ладно...
+Landlubber.	Сухопутная крыса.
+So you wanna head back to the	Так хочешь обратно на
+mainland in Alberta, eh?	материк, в Alberta, а?
+Yes please.	Да, пожалуйста.
+I changed my mind.	Я передумал.
+[Deagle]	[Дигл]
+*^CCCCCCHiccup^000000*	*^CCCCCCИк^000000*
+Wh-what are you	Ч-чего ты
+staring at? Get lost!!	уставился? Проваливай!!
+Say nothing.	Промолчать.
+Leave him alone.	Оставить его в покое.
+Hahahahaha *^CCCCCChiccup^000000*... You've got	Ха-ха-ха-ха-ха *^CCCCCCик^000000*... А ты
+some nerve. I may look worthless	наглый. Может, сейчас я
+now, but I used to be a sailor on	и ничтожество, но когда-то я был матросом на
+the 'Going Mary.'	«Going Mary».
+Never heard of it.	Никогда не слышал.
+Really? No kidding!	Правда? Не может быть!
+Never heard of it?! Everybody knows	Никогда не слышал?! Все знают
+th'notorious pirate ship 'Going	печально известный пиратский корабль «Going
+Mary!' *^CCCCCCHiccup~^000000*	Mary»! *^CCCCCCИк~^000000*
+Ah~ The ol'days. If only... if only	Ах~ Старые добрые времена. Если бы... если бы
+we hadn't run into that	мы не попали в тот
+STORM... *^CCCCCChiccup^000000*	ШТОРМ... *^CCCCCCик^000000*
+AH~ Captain. I miss our cap'n more	АХ~ Капитан. Я скучаю по нашему капитану
+than anything... No foe survived	больше всего... Ни один враг не выжил
+before cap'n's sword.	перед мечом капитана.
+That's right! NOBODY meshes with	Именно так! НИКТО не связывается с
+the crew of the 'Going Mary!' And	командой «Going Mary»! И
+nobody can beat our cap'n in a	никто не победит нашего капитана
+sword fight!	на мечах!
+CAPTAIN~!!! *^CCCCCCHICCUP~^000000* He would	КАПИТАН~!!! *^CCCCCCИК~^000000* Он
+swing his sword like this, then	замахивался мечом вот так, а потом,
+THEN!!	ПОТОМ!!
+The bastard the captain was	Гада, с которым дрался капитан,
+fighting, and anyone of his friends	и любого из его друзей
+near him, were surrounded in	рядом охватывало
+flame!	пламя!
+Man, that sword must have had some	Эх, тот меч, наверное, имел какую-то
+sort of mysterious power, or the	таинственную силу, или
+captain was just that good...!	капитан был просто настолько искусен...!
+Phew~~ *^CCCCCCSob^000000* *^CCCCCCSob...^000000* God, I miss	Фух~~ *^CCCCCCВсхлип^000000* *^CCCCCCВсхлип...^000000* Боже, я скучаю по
+everyone! Now I'm depressed!	всем! Теперь мне грустно!
+Please, go away now.	Пожалуйста, уходи уже.
+That's right!	Именно так!
+Go AWAY~	ПРОЧЬ~
+[Shakir]	[Шакир]
+We Merchants have our own	У нас, торговцев, есть собственный
+negotiating skill when we sell	навык торга, когда продаём
+goods. This skill can get us more	товары. Этот навык даёт нам больше
+money than when other people sell	денег, чем когда продают другие
+goods.	люди.
+It's more than just yelling 'You'll	Это больше, чем просто кричать «Вам
+have to give more money please!'	придётся дать больше денег, пожалуйста!»
+You need to have charisma, and	Нужно иметь харизму и
+master rhetoric!	владеть риторикой!
+We can get up to 24% more zeny	Этот невероятный навык даёт нам до 24%
+with this incredible skill. But	больше zeny. Но
+remember to train hard to acquire	помни: чтобы его получить, нужно усердно
+it!	тренироваться!
+We Merchants can	Мы, торговцы, можем
+open roadside stands	открывать придорожные лотки,
+to do business.	чтобы торговать.
+With the Discount skill, we can buy	С навыком Discount мы можем покупать
+goods really cheap from the stores	товары очень дёшево в магазинах
+in towns and load them into the	городов и грузить их в
+cart we rent.	арендованную тележку.
+Then afterwards, we can travel	А потом можем путешествовать
+anywhere, and sell our goods to	куда угодно и продавать товары,
+make a profit!	получая прибыль!
+This way, business is more	Так торговать
+convenient and safe. Don't fall	удобнее и безопаснее. Не усни,
+asleep, although it's too easy to	хотя это слишком легко
+do that.	сделать.
+[Sonya]	[Соня]
+You know those lazy looking bears	Знаешь тех ленивых на вид медведей,
+that live in the forest on the way	что живут в лесу по дороге
+to Payon?	в Payon?
+Just for fun, I threw a rock at it	Ради забавы я кинула в одного камень,
+and all of a sudden it rushed at me!	и вдруг он бросился на меня!
+I was soooooo scared, I started to	Я та-а-ак испугалась, начала
+run away, then BAM!!!	убегать, а потом БАХ!!!
+It ran into a low tree branch and	Он врезался в низкую ветку
+knocked itself out! I swear, I'll	и потерял сознание! Клянусь, я
+never provoke an animal for fun	больше никогда не буду дразнить животных
+Hey, you know, this one time I was	Эй, знаешь, как-то я
+walking through the forest and I	шла по лесу и
+saw this little green stem moving	увидела маленький зелёный стебелёк, который
+around.	шевелился.
+I went to see what it was and when	Я подошла посмотреть, что это, и когда
+I went to touch it, the stem	хотела потрогать, стебелёк
+actually slapped my hand!	шлёпнул меня по руке!
+It startled me, so I jumped back a	Я испугалась, отскочила
+bit and then I realised it wasn't a	немного и поняла, что это не
+stem, but a very small animal.	стебелёк, а очень маленький зверёк.
+I was lucky I didn't upset it. Even	Мне повезло, что я его не разозлила. Даже
+the smallest animal can be	самый маленький зверёк может быть
+dangerous if angered.	опасным, если его разозлить.
+I once saw a pack of wolves take on	Как-то я видела, как стая волков напала на
+one of those huge, lazy bears!	одного из тех огромных ленивых медведей!
+Wolves are much more cooperative	Волки гораздо дружнее,
+than they may seem. If one of them	чем кажется. Если на одного из них
+is attacked, then any nearby wolves	нападут, все волки поблизости
+will run to help.	бросятся на помощь.
+I'd think twice if you ever want to	Я бы дважды подумала, прежде чем
+fight one when others of its kind	драться с одним, когда рядом есть его
+are around. Be careful: don't get	сородичи. Осторожно: не дай
+ganged up on!	наброситься на тебя толпой!
+[Grandmother Alma]	[Бабушка Альма]
+Some time ago,	Когда-то давно
+a derelict ship	брошенный корабль
+drifted into	прибило к
+Alberta harbour.	гавани Alberta.
+Hoping to save any survivors, some	Надеясь спасти выживших, некоторые
+of the townspeople ventured into	из горожан решились войти
+the ship. However, they all ran out	на корабль. Но все выбежали
+terrified, saying that corpses were	в ужасе, говоря, что внутри
+walking around inside the ship.	ходят мертвецы.
+The ship was also packed with	А ещё корабль кишел
+dangerous marine organisms, and	опасными морскими существами, и
+they couldn't get inside, even if	туда нельзя было войти, даже если бы
+they wanted to.	хотели.
+We couldn't do anything about that	Мы ничего не могли поделать с тем
+ominous looking ship, and just left	зловещим кораблём и просто оставили
+it as it was. Nowadays, exploration	его как есть. Сейчас
+teams try to enter that ship and	исследовательские отряды пытаются войти на корабль и
+wipe out its monsters.	уничтожить его монстров.
+So it might be a good experience	Так что для такого молодого человека, как ты,
+for a young person like yourself to	это может быть хороший опыт —
+be a recruit. But, it's still not	стать новобранцем. Но всё же
+worth risking your life if you're	не стоит рисковать жизнью, если ты
+not strong enough.	недостаточно силён.
+[Paul]	[Пол]
+Good day~	Добрый день~
+Would you like	Желаете
+to join the	присоединиться к
+exploration team	исследовательскому отряду
+of the Sunken Ship?	Sunken Ship?
+Oh! Before you join, I must warn	О! Прежде чем присоединиться, должен предупредить.
+you. If you're not that strong, you	Если вы не очень сильны,
+may not want to go.	возможно, лучше не идти.
+So, want	Ну что,
+to sign up?	записываетесь?
+The admission	Вступительный
+fee is only	взнос всего
+200 Zeny.	200 Zeny.
+Sign me up!	Запишите меня!
+Uh, no thanks.	Э, нет, спасибо.
+It seems you don't have the money,	Похоже, у вас нет денег,
+my friend. But please come back	друг. Но, пожалуйста, возвращайтесь,
+when you're able to pay.	когда сможете заплатить.
+Alright, well...	Хорошо, что ж...
+I'll be around	Я буду рядом,
+if you change	если
+your mind.	передумаете.
+[Phelix]	[Феликс]
+Wait a moment!!	Минутку!!
+You have brought too many things!	У тебя слишком много вещей!
+You cannot accept any more items!	Ты не можешь взять больше предметов!
+Please reduce the amount of items,	Пожалуйста, уменьши количество предметов
+then come see me again.	и приходи ко мне снова.
+The hell are you doing here?	Какого чёрта ты тут делаешь?
+There is nothing you can get for	На этом корабле ничего не получишь
+free on this ship, if you want	даром, если хочешь
+somethin', work for it!!	чего-то — зарабатывай!!
+Hmm, so why don't you bring me	Хм, так почему бы тебе не принести мне
+10 jellopies and I will give 1	10 Jellopy, а я дам 1
+potion. How's that sound?	зелье. Как тебе?
+Or if that's too hard for your	А если это слишком трудно для
+pansy ass, 3 jellopies for 1	такого слабака, 3 Jellopy за 1
+Carrot.	Carrot.
+If you're interested in my offer,	Если интересует моё предложение,
+get me the stuff I mentioned.	принеси то, что я сказал.
+Hmm... you want to exchange	Хм... хочешь обменять
+jellopies for Red Potions or some	Jellopy на Red Potion или
+Carrots eh? Well... which one?	Carrot, а? Ну... что именно?
+Red Potions please.	Red Potion, пожалуйста.
+Carrots please.	Carrot, пожалуйста.
+Let's see	Посмотрим,
+what'cha got...	что у тебя есть...
+Hey! Weren't you listening? I said	Эй! Ты не слушал? Я сказал
+10 jellopies for 1 Red Potion.. are	10 Jellopy за 1 Red Potion.. ты
+ya deaf?	глухой?
+Hmm, not bad...	Хм, неплохо...
+How many potions	Сколько зелий
+do you want to get?	хочешь получить?
+As many as I can, please.	Сколько можно, пожалуйста.
+I want this many.	Хочу столько.
+Never mind, I like my jellopy.	Нет, мне нравится мой Jellopy.
+There you go! As I promised. Don't	Вот! Как и обещал. Не
+go suckin' them all down at once.	выхлебай всё сразу.
+I'm not giving you more than 100	Больше 100 за раз я не даю,
+at a time so don't bother, OK? If	так что не старайся, ясно? Если
+you don't want any, just say '0'.	ничего не хочешь, просто введи «0».
+Right now, the most you can get is	Сейчас больше всего, что можешь получить, —
+you want to break my back?	хочешь мне спину сломать?
+Much obliged, come again anytime.	Премного благодарен, заходи в любое время.
+Hey, what'd I say? 100 at a time at	Эй, что я говорил? Максимум 100 за
+most, you're trying to kill me	раз, ты хочешь меня
+aren't you!	убить, что ли!
+Hmmm, it looks like you don't have	Хм, похоже, у тебя
+enough. Go get more jellopies if	мало. Иди принеси ещё Jellopy, если
+you want anything else from me.	хочешь от меня ещё что-то.
+No problem,	Без проблем,
+see you next time.	до следующего раза.
+Alright, let's see what ya got...	Хорошо, посмотрим, что у тебя есть...
+Hmm, look pansy ass, I said 3	Хм, слушай, слабак, я сказал 3
+jellopies for 1 Carrot.. got it?	Jellopy за 1 Carrot.. ясно?
+Not too bad pansy...	Неплохо, слабак...
+How many do you want?	Сколько хочешь?
+As many as I can get, please	Сколько можно, пожалуйста
+There you go~! As I promised. Try	Вот~! Как и обещал. Старайся
+not to stuff yer face.	не набивать рот.
+Right I'm not giving you more than	Больше 100 за раз
+100 at a time so don't bother,	я не даю, так что не старайся,
+okay? If you don't want any, just	ладно? Если ничего не хочешь, просто
+say '0'.	введи «0».
+Alright then, see you next time.	Ладно, до следующего раза.
+Hey pansy ass, I said 100 at most,	Эй, слабак, я сказал максимум 100,
+no more than that! I'm not going to	не больше! Я не собираюсь
+break my back for the likes of you!	гнуть спину ради таких, как ты!
+Seems you don't have enough. Go get	Похоже, у тебя мало. Иди принеси
+some more if you want anything	ещё, если хочешь
+Catch'ya later.	Бывай.
+[Machen]	[Махен]
+Why...?	Почему...?
+How did my	Как богатство
+family's wealth	и престиж моей семьи
+and prestige just	просто
+go down the drain?	пошли прахом?
+Ever since the	С тех пор как
+Alcheshs came to Alberta,	Алькеши пришли в Alberta,
+they quickly took our place	они быстро заняли наше место
+as the biggest business owners	крупнейших владельцев бизнеса
+here. It's our biggest shame...	здесь. Это наш величайший позор...
+[Tourist]	[Турист]
+Where am I...?	Где я...?
+...Who am I?	...Кто я?
+Mahahahahahahaha!!	Ма-ха-ха-ха-ха-ха-ха!!
+*Drools*...I love chocolate!	*Пускает слюни*...Я обожаю шоколад!
+Wait...	Постой...
+I have a girlfriend...	У меня есть девушка...
+and...and...	и... и...
+cookies...?	печенье...?
+I feel sooo lost...	Я чувствую себя та-а-ак потерянно...
+^3355FFWe don't talk to crazy people~^000000	^3355FFМы с сумасшедшими не разговариваем~^000000
+[Frank]	[Фрэнк]
+My back~	Моя спина~
+It's so sore!	Так болит!
+And my eyes are	А глаза
+hurting worse and worse.	болят всё сильнее.
+*Sigh* I'm getting old...	*Вздыхает* Старею...
+[Munster]	[Мюнстер]
+My family used to live in Geffen. So I guess it was natural that we studied forging and eventually became Blacksmiths. Then, we finally moved to this town,	Моя семья когда-то жила в Geffen. Так что, наверное, естественно, что мы изучали кузнечное дело и в итоге стали кузнецами. Потом мы наконец переехали в этот город,
+Al De Baran.	Al De Baran.
+About ^3355FFItem Upgrade^000000	Об ^3355FFулучшении предметов^000000
+Quit	Выйти
+My father was a famous blacksmith in Geffen, and he taught me a lot about forging equipment.	Мой отец был известным кузнецом в Geffen и многому научил меня в ковке снаряжения.
+One of the fundamentals is that the success probability of upgrading an item depends on the level of the weapon.	Одна из основ: шанс успешно улучшить предмет зависит от уровня оружия.
+For level 1 weapons, you may upgrade up to + 7 without the risk of breaking the weapon. Level 2 weapons can be upgraded to +6. Level 3 weapons can be upgraded to +5 safely.	Оружие 1 уровня можно улучшить до +7 без риска сломать. Оружие 2 уровня — до +6. Оружие 3 уровня можно безопасно улучшить до +5.
+For level 4 weapons, you can upgrade + 4 without too much risk. As for armors, you can upgrade them to +4. But if the upgrade for the equipment fails, it will be destroyed!	Оружие 4 уровня можно улучшить до +4 без большого риска. Броню — до +4. Но если улучшение снаряжения не удастся, оно разрушится!
+Hmm...	Хм...
+If you get a chance, try to visit my father's workshop here in Al de Baran. If I may say so, he's a pretty talented Blacksmith.	Если будет возможность, зайди в мастерскую моего отца здесь, в Al de Baran. Скажу без ложной скромности, он довольно талантливый кузнец.
+[Quatro]	[Кватро]
+Have you heard that a famous Blacksmith moved here from Geffen?	Слышал, что сюда из Geffen переехал известный кузнец?
+Famous Blacksmith?	Известный кузнец?
+End Conversation	Закончить разговор
+From what I've heard, he's one of those Blacksmiths that can upgrade your weapons and armor. When you upgrade a weapon, its attack strength is increased.	Насколько я слышал, он из тех кузнецов, что могут улучшать оружие и броню. Когда улучшаешь оружие, его сила атаки растёт.
+For each upgrade level, attack strength increases by 2 for level 1 weapons. On level 2 weapons, 3 attack strength is added.	За каждый уровень улучшения сила атаки оружия 1 уровня растёт на 2. Оружию 2 уровня добавляется 3 атаки.
+On level 3 weapons, 5 attack strength is added for each level, and for level 4 weapons, 7 attack strength is added for each level.	Оружию 3 уровня за каждый уровень добавляется 5 атаки, а оружию 4 уровня — 7 атаки за каждый уровень.
+This Blacksmith's family lives here, since his wife is sick and weak. Because of her condition, she needs to take medicinal herbs that grow near Al de Baran.	Семья этого кузнеца живёт здесь, потому что его жена больна и слаба. Из-за её состояния ей нужны лечебные травы, растущие у Al de Baran.
+They also have a dutiful son who's always helping out with the family business. I'm sure that kid will grow up to become a good Blacksmith like his father.	А ещё у них послушный сын, который всегда помогает в семейном деле. Уверен, малой вырастет хорошим кузнецом, как отец.
+[Miller]	[Миллер]
+Aren't level 4 weapons cool!	Оружие 4 уровня такое крутое!
+I can't believe such powerful	Не верится, что существует такое мощное
+weapons exist!	оружие!
+Well, they're rarely seen in the open market, but boss monsters will drop them by a low chance if you happen to be able to kill them.	Что ж, на открытом рынке его редко увидишь, но боссы дропают его с небольшим шансом, если тебе удастся их убить.
+[Joanne]	[Джоанна]
+I enjoy gathering shells from the sea. It's really fun and relaxing~	Я люблю собирать ракушки на море. Это так весело и успокаивает~
+Shell Gathering?	Сбор ракушек?
+When you see bubbles popping up from the sand or muddy puddles, try digging into the ground a bit. You might find some shells underneath the ground!	Когда видишь, как из песка или грязи всплывают пузырьки, попробуй немного покопать. Под землёй могут быть ракушки!
+Have you heard	Ты слышал
+of Ambernite?	про Ambernite?
+That shell monster	Тот монстр-ракушка
+is pretty tough~	довольно крепкий~
+It's usually seen at the beach near the west province of Prontera. If you ever try attacking it without being prepared, you might be in trouble.	Его обычно видят на пляже у западной провинции Prontera. Если нападёшь на него неподготовленным, могут быть проблемы.
+Ambernite is	Ambernite
+pretty strong!	довольно сильный!
+So look out for it!	Так что берегись его!
+[Panama]	[Панама]
+Al De Baran is known world wide as the City of Canals. The waterways really add a sophisticated, romantic touch to our fair city.	Al De Baran известен на весь мир как Город каналов. Водные пути действительно добавляют нашему прекрасному городу изысканности и романтики.
+About the Canals	О каналах
+Well, a canal is an artificial waterway used for travel,	Что ж, канал — это искусственный водный путь для путешествий,
+shipping, or irrigation.	перевозок или орошения.
+However, the canals over here are just for show. If we needed to transport anything, we just use the Kafra Corporation Teleport service!	Однако здешние каналы только для красоты. Если нужно что-то перевезти, мы просто пользуемся телепортом Kafra Corporation!
+I have that you will enjoy your stay in Al De Baran.	Надеюсь, тебе понравится пребывание в Al De Baran.
+[Isenberg]	[Изенберг]
+Mt. Mjolnir and Payon Forest.	Mt. Mjolnir и лес Payon.
+Both of those places are tough	Оба эти места трудно
+to travel through.	пройти.
+Mt.Mjolnir?	Mt.Mjolnir?
+Payon Forest...?	Лес Payon...?
+To arrive here from Prontera or Geffen, you've got to cross the Mjolnir Mountains.	Чтобы добраться сюда из Prontera или Geffen, нужно перейти горы Mjolnir.
+If you've made it here by foot without using the Kafra Teleportation service,	Если ты дошёл сюда пешком без телепорта Kafra,
+then good job!	то молодец!
+The Mjolnir Mountains are really steep, and it's full of aggressive and hostile monsters. So it's always a risk to travel through there alone.	Горы Mjolnir очень крутые и полны агрессивных и враждебных монстров. Так что путешествовать там в одиночку всегда рискованно.
+If you wish to visit Alberta or the city of Payon, you must first travel through the Payon Forest.	Если хочешь посетить Alberta или город Payon, сначала нужно пройти лесом Payon.
+The Payon Forest is a winding, intricate maze where it's easy to get lost. Unless you concentrate and keep track of your path, you might be stuck wandering in that dangerous place.	Лес Payon — извилистый запутанный лабиринт, где легко заблудиться. Если не сосредоточишься и не будешь следить за путём, можешь застрять в том опасном месте.
+Payon, the Archer Village, was built deep inside this steep and rugged forest so that it may be protected from outside invaders. So I guess that a good decision on their part.	Payon, деревню лучников, построили глубоко в этом крутом и суровом лесу, чтобы защитить от внешних захватчиков. Думаю, это было мудрое решение.
+The huge mountains surrounding this town	Огромные горы вокруг этого города
+blocks people from outside to come into this town.	не пускают сюда людей извне.
+That may be a part of the reason how we have been able to	Наверное, отчасти поэтому нам и удалось
+keep this beautiful canal and mysterious alchemy	сохранить эти прекрасные каналы и таинственную алхимию
+without any influence from outside.	без всякого внешнего влияния.
+[Epthiel]	[Эптиэль]
+Some weapons or armor have Slots where you can insert Cards obtained from monsters.	У некоторого оружия или брони есть слоты, куда можно вставлять карты, полученные с монстров.
+About the number of Slots	О количестве слотов
+Relation between Cards and Slots	Связь карт и слотов
+Items dropped by monsters possess more Slots than ordinary weapons or armor sold in NPC shops.	У предметов, которые дропают монстры, больше слотов, чем у обычного оружия или брони из магазинов NPC.
+I guess you can assume that an item with more Slots is more valuable than the same item with fewer Slots.	Наверное, можно считать, что предмет с большим количеством слотов ценнее того же предмета с меньшим.
+Once a Card is inserted into a Slot, it is impossible to remove it. So please be careful when you insert Cards into weapons or armor.	Вставленную в слот карту невозможно извлечь. Так что будь осторожен, вставляя карты в оружие или броню.
+Also, when you mouse over equipment in the Item Window or Vending Window, the name of the item will be followed by the number of its Slots in brackets.	А ещё, когда наводишь курсор на снаряжение в окне предметов или окне торговли, после названия предмета в скобках указано количество его слотов.
+For example, a Shield with 1 Slot, when moused over, would display the name 'Shield [1].'	Например, щит с 1 слотом при наведении будет показывать название «Shield [1]».
+You may also right-click an item, and check the Card Slot window below the item description window for the number of Slots.	Также можно щёлкнуть правой кнопкой по предмету и посмотреть количество слотов в окне карт под описанием предмета.
+[Epithiel]	[Эпитиэль]
+Have you ever obtained a card from a monster?	Тебе когда-нибудь выпадала карта с монстра?
+[Joy]	[Джой]
+Level 1 weapons, which are the lowest grade, need a metal named ^3355FFPhracon^000000 in order to be upgraded.	Оружию 1 уровня, низшего сорта, для улучшения нужен металл ^3355FFPhracon^000000.
+About Phracon	О Phracon
+Advice about Phracon	Совет по Phracon
+Phracon is a pretty common metal and can be found all over the Rune-Midgard continent.	Phracon — довольно распространённый металл, его можно найти по всему континенту Rune-Midgard.
+Although it lacks the strength of other metals, it's easy to find and obtain. You can get Phracons by killing monsters or by buying them in Forging Shops in towns.	Хоть он и уступает прочностью другим металлам, его легко найти и добыть. Phracon можно получить, убивая монстров, или купить в кузнечных лавках городов.
+When you no longer need Phracons because you are using higher level weapons, you can sell them for some zeny!	Когда Phracon уже не нужен, потому что ты пользуешься оружием высшего уровня, его можно продать за zeny!
+Well, I hear lots of monsters carry Phracons and will drop them once killed. Why don't you go hunting for them?	Говорят, многие монстры носят Phracon и дропают его, когда их убьют. Почему бы не пойти на них охотиться?
+It shouldn't be too difficult. Once I found a Phracon that dropped after killing a Bebe Savage! But if you're desperate, you can always buy them at the Forging Shop.	Это не должно быть слишком трудно. Как-то мне выпал Phracon после убийства Bebe Savage! Но если очень нужно, всегда можно купить в кузнечной лавке.
+Good luck with finding Phracons!	Удачи в поисках Phracon!
+[Chemirre]	[Шемирре]
+Alchemists, one of the 2nd Jobs, are able to create items out of several materials using knowledge from the ancient age of Al De Baran.	Alchemist, одна из вторых профессий, умеет создавать предметы из нескольких материалов, используя знания древней эпохи Al De Baran.
+About Alchemy in Payon	Об алхимии в Payon
+Definition of Alchemy	Что такое алхимия
+Most people don't know that there was an oriental form of Alchemy that developed in Payon.	Мало кто знает, что в Payon развивалась восточная форма алхимии.
+These Payon Alchemists were able to create Gold out of different materials. However, Payon Alchemy never advanced as much as the Alchemy in Al De Baran.	Эти алхимики Payon умели создавать золото из разных материалов. Однако алхимия Payon так и не достигла уровня алхимии Al De Baran.
+Materials for Alchemy in Payon were scarse and interest in that field eventually waned. Now, you can only study Alchemy here in Al De Baran.	Материалов для алхимии в Payon не хватало, и интерес к ней в итоге угас. Сейчас алхимию можно изучать только здесь, в Al De Baran.
+Still, I can't help but wonder what secrets were lost after the Payon art of Alchemy disappeared from the face of the Earth...	И всё же я не могу не думать, какие тайны потерялись, когда искусство алхимии Payon исчезло с лица земли...
+Alchemists specialize in chemical research in order to create useful items out of various things.	Алхимики специализируются на химических исследованиях, чтобы создавать полезные предметы из разных вещей.
+I also hear that they create all sorts of Potions, and can even summon certain monsters! It seems that their studies have all sorts of nifty applications.	А ещё говорят, они создают всевозможные зелья и даже могут призывать определённых монстров! Похоже, их исследования имеют всевозможные интересные применения.
+You are bored, aren't you?	Тебе скучно, правда?
+Alright then, I will tell you a story about monster cards and item slots.	Хорошо, расскажу тебе о картах монстров и слотах предметов.
+As you already know, if you ever have obtained a monster card before,	Как ты уже знаешь, если тебе когда-нибудь выпадала карта монстра,
+you can only insert a monster card to an item	вставить её можно только в предмет,
+that satisfies the card's location requirement.	который соответствует требованию карты по расположению.
+For instance, let's say, you have obtained a Poring Card.	Например, скажем, тебе выпала Poring Card.
+When you right click on the card, you will see	Когда щёлкнешь по карте правой кнопкой, увидишь,
+its ability as LUK+2 and Perfect Dodge+1	что её свойство — LUK+2 и Perfect Dodge+1,
+and its location as 'Armor'. 	а расположение — «Armor».
+If you try to insert this card to a dagger with many slots,	Если попробуешь вставить эту карту в кинжал с множеством слотов,
+it is not going to work because the card only can be inserted to	ничего не выйдет, потому что эту карту можно вставить только в
+armor items.	броню.
+Almost every armor items that are being sold	Почти вся броня, которая продаётся
+in town shops do not have slots on them.	в городских магазинах, не имеет слотов.
+That means, you can only obtain	То есть броню со слотами
+slotted armors by hunting monsters.	можно добыть только охотой на монстров.
+Ah, let me tell you how you can insert a card to an item.	А, расскажу, как вставить карту в предмет.
+If you want to insert a card on your equipped armor,	Если хочешь вставить карту в броню, которую носишь,
+you must unequip the armor first.	сначала сними её.
+And then, double click a card that you want to use.	Потом дважды щёлкни по карте, которую хочешь использовать.
+Then a list of armor, that you can insert the card, will be displayed.	Появится список брони, в которую можно вставить карту.
+It is not that complicated, is it?	Не так уж и сложно, правда?
+You can talk about Rune Midgard's alchemy	Нельзя говорить об алхимии Rune Midgard,
+without talking about the Al De Baran Alchemist Guild!	не упомянув Гильдию алхимиков Al De Baran!
+Long Live Alchemists!	Да здравствуют алхимики!
+[Bebe]	[Бебе]
+again!	ради забавы!
+else.	что-то ещё.

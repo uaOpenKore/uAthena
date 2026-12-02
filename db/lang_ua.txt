@@ -15408,3 +15408,1803 @@ refining items.	refining items.
 refined items.	refined items.
 upgraded items.	upgraded items.
 forged items.	forged items.
+I see...Well, seeing as you have leisure time to spare, I encourage you to peruse as many books as you can.	Ясно... Що ж, раз у тебе є вільний час, раджу прочитати якомога більше книжок.
+You can find and research every worldly matter within their pages.	На їхніх сторінках можна знайти й дослідити будь-яку справу цього світу.
+Ah yes, you can not become the most intelligent person merely by reading all the books around you...	А, так, найрозумнішою людиною не станеш, просто прочитавши всі книжки довкола...
+However, for a Sage such as myself, the knowledge found in books is most important.	Однак для Sage, як я, знання з книжок — найважливіше.
+You don't seem to be qualified yet.	Ти, схоже, ще не відповідаєш вимогам.
+Remember, you must reach at least job level 40 to become a Sage.	Пам'ятай, щоб стати Sage, треба досягти щонайменше 40 рівня професії.
+You possess remaining skill points...	У тебе лишилися очки навичок...
+Before you submit your dissertation, please take care this matter first.	Перш ніж подавати дисертацію, будь ласка, спершу владнай це.
+Ho~ So? Did you finally complete your dissertation? Well done.	Хо~ Ну? Ти нарешті завершив дисертацію? Молодець.
+Although it's roughly written, it's well done for a beginner.	Хоч написано грубувато, для початківця дуже добре.
+Ah yes...you seem to be proficient in studying.	А так... ти, схоже, вправний у навчанні.
+Congratulations! You have now become a Sage.	Вітаю! Тепер ти Sage.
+Always remember to keep a studious and analytical mindset.	Завжди зберігай допитливий і аналітичний склад розуму.
+Also, keep this dissertation and treat it with care, since it is one and only book you have written.	А ще бережи цю дисертацію й поводься з нею дбайливо, бо це єдина книжка, яку ти написав.
+You may have need of it one of these days. And it shall forever remind of this grandiose moment.	Колись вона може тобі знадобитися. І вона завжди нагадуватиме про цю величну мить.
+Well then...May God fill your path with knowledge.	Що ж... Хай Бог наповнить твій шлях знаннями.
+Study with diligence!!	Вчися старанно!!
+Hmm? What has happened to you? Where did you leave your dissertation?	Гм? Що з тобою сталося? Де ти залишив дисертацію?
+Please bring it to me so that you may pass the test.	Будь ласка, принеси її мені, щоб скласти тест.
+Wait...you didn't lose it, did you?	Стривай... ти ж її не загубив?
+Well...that's your business. It is regrettable that you won't be able to get a chance to write a book anymore.	Що ж... це твоя справа. Шкода, що в тебе вже не буде нагоди написати книжку.
+*Chuckle* Becoming a Sage isn't as simple as you may have assumed.	*Посміюється* Стати Sage не так просто, як ти, мабуть, думав.
+You cannot become a Sage because your magic skills are inadequate...	Ти не можеш стати Sage, бо твої магічні навички недостатні...
+Study diligently, and return when you finish your dissertation.	Вчися старанно й повертайся, коли завершиш дисертацію.
+Until then, farewell!	До того часу — прощавай!
+[Metheus Sylphe]	[Метеус Сільф]
+Schweicherbil Magic	Магічна академія
+Academy. W-wait a second...	Schweicherbil. С-стривай...
+Do I know you from somewhere?	Ми звідкись знайомі?
+We've met before, haven't	Ми ж уже зустрічалися,
+we? Oh gosh, I must sound	правда? Ох, мабуть, я звучу
+pretty crazy. I'm sorry, I guess it's because I haven't been	як божевільний. Вибач, мабуть, це тому, що я погано
+sleeping too well? Oh well,	сплю? Ну що ж,
+have a good day, adventurer~	гарного дня, мандрівнику~
+Oh nice to meet you again, long time no see.	О, радий знову бачити, давно не бачилися.
+So how's it going with the studying?	То як навчання?
+It's okay to study books and magic scrolls all day, 	Можна весь день вивчати книжки й магічні сувої,
+but you must go outside and fight with monsters as much as you can in order to be a well experienced Sage.	але щоб стати досвідченим Sage, треба виходити й якомога більше битися з монстрами.
+If you know any Sage candidates, please give them some advice...	Якщо знаєш кандидатів у Sage, будь ласка, дай їм пораду...
+Also, please give my regards to your colleagues as well.	І переказуй вітання колегам.
+Welcome to the Schweicherbil Magic Academy.	Ласкаво просимо до Магічної академії Schweicherbil.
+This place is specialized in Sage class training. Mostly, what we do is study about monsters and magic spells.	Тут спеціалізуються на навчанні Sage. Здебільшого ми вивчаємо монстрів і закляття.
+We always welcome new students.	Ми завжди раді новим студентам.
+People who are at job jevel 40 as Mage class are qualified to apply for enrollment.	Подати заяву на вступ можуть маги 40 рівня професії.
+By passing selected courses, we will then approve them as Sages.	Пройшовши певні курси, ми визнаємо їх Sage.
+If you're interested in the Sage class, please come again.	Якщо цікавишся професією Sage, приходь знову.
+And have a good day.	І гарного дня.
+This place is specialized in Sage class training. What we do is study about monsters and magic spells.	Тут спеціалізуються на навчанні Sage. Ми вивчаємо монстрів і закляття.
+If you have any Mage friends, please let them know about this academy.	Якщо маєш друзів-магів, розкажи їм про цю академію.
+Oh, You're a Mage. How may I assist you?	О, ти маг. Чим можу допомогти?
+I want to enroll in the school.	Я хочу вступити до школи.
+I see. Do you wish to become a Sage?	Ясно. Хочеш стати Sage?
+Unfortunately, we are not in charge of changing your job to the Sage class.	На жаль, ми не займаємося зміною професії на Sage.
+After you enter this academy and pass certain courses...	Після вступу до цієї академії й проходження певних курсів...
+you will receive official approval to conduct studies as a Sage.	ти отримаєш офіційний дозвіл вести дослідження як Sage.
+For this reason, we do not speak of this proccess as a job change, but as graduation.	Тому ми звемо цей процес не зміною професії, а випуском.
+Anyway, if you enter your application for this academy, I will inform you about the registration fee and will let you take the test.	Хай там як, якщо подаси заяву до цієї академії, я скажу про реєстраційний внесок і допущу тебе до тесту.
+For your information, if you bring ^3355FFOld Magicbook^000000 and ^3355FFNecklace of Wisdom^000000, 	До твого відома: якщо принесеш ^3355FFOld Magicbook^000000 і ^3355FFNecklace of Wisdom^000000,
+you don't have to pay for the Registration Fee to enroll in the school.	реєстраційний внесок для вступу платити не доведеться.
+After you register, you will be able to take the entrance test.	Зареєструвавшись, зможеш скласти вступний тест.
+If you pass the test, you will write a thesis for a given subject.	Якщо складеш, напишеш дисертацію на задану тему.
+The Dean of the academy will decide whether or not you are qualified.	Декан академії вирішить, чи гідний ти.
+If you're granted admission, you will be able to join in study and research activities as a Sage.	Якщо тебе приймуть, зможеш долучитися до навчання й досліджень як Sage.
+You're always welcome to join us.	Тобі завжди раді.
+I see, you want to join the academy. Once again, welcome to the Schweicherbil Magic Academy.	Ясно, хочеш вступити до академії. Ще раз ласкаво просимо до Магічної академії Schweicherbil.
+People who have already met the basic requirement by reaching at Mage job level 40 are qualified for enrollment.	Вступати можуть ті, хто вже виконав базову вимогу — 40 рівень професії мага.
+A small registration fee will also be required.	Також потрібен невеликий реєстраційний внесок.
+The registration fee is 70,000 zeny.	Реєстраційний внесок — 70 000 zeny.
+However, if you bring ^3355FFOld Magicbook^000000 and ^3355FFNecklace of Wisdom^000000, you will be exempt from this fee.	Однак якщо принесеш ^3355FFOld Magicbook^000000 і ^3355FFNecklace of Wisdom^000000, тебе звільнять від внеску.
+So, do you wish to apply immediately?	То бажаєш подати заяву одразу?
+The fee is much too expensive.	Внесок надто дорогий.
+I will come back later.	Я прийду пізніше.
+I'm sorry, but you haven't met the basic requirements yet.	Вибач, але ти ще не виконав базових вимог.
+Please go study more and reach Mage job level 40 first.	Будь ласка, іди повчися ще й спершу досягни 40 рівня професії мага.
+You have unused skill points left. Please go learn all those skills you've been planning to learn.	У тебе лишилися невикористані очки навичок. Будь ласка, іди вивчи всі навички, які планував.
+We do not accept any ambiguous candidates.	Ми не приймаємо невизначених кандидатів.
+Very well. Let's complete your application form.	Добре. Заповнімо твою заяву.
+Please put your signature here.	Будь ласка, підпишися тут.
+Oh, you've mastered the Mage job! You're great!! *Clap Clap Clap*	О, ти опанував професію мага! Ти чудовий!! *Оплески*
+In reward for your great effort, you will be exempt from the registration fee!	На нагороду за твої великі зусилля тебе звільнено від реєстраційного внеску!
+Yes, everything's ready.	Так, усе готово.
+Next, you will take an entrance test.	Далі складеш вступний тест.
+Please visit Professor Claytos.	Будь ласка, зайди до професора Клайтоса.
+He's in the left room.	Він у лівій кімнаті.
+Will you pay the registration fee with 70,000 zeny?	Сплатиш реєстраційний внесок 70 000 zeny?
+Or will you give me ^3355FFOld Magicbook^000000 and ^3355FFNecklace of Wisdom^000000?	Чи віддаси мені ^3355FFOld Magicbook^000000 і ^3355FFNecklace of Wisdom^000000?
+Pay 70,000 zeny.	Сплатити 70 000 zeny.
+Give him Old Magicbook and Necklace of Wisdom.	Віддати Old Magicbook і Necklace of Wisdom.
+Thank you, your application has been accepted.	Дякую, твою заяву прийнято.
+What a shame! It seems you didn't bring enough money for tuition.	Шкода! Схоже, ти приніс замало грошей на навчання.
+Please make sure you have at least 70,000 zeny to enroll in classes.	Будь ласка, переконайся, що маєш щонайменше 70 000 zeny, щоб записатися на заняття.
+Next, you will take the entrance test.	Далі складеш вступний тест.
+Umm...It seems you didn't bring any of those?	Гм... Схоже, ти не приніс жодного з них?
+I suppose you left them somewhere behind. Please go get them, and then come back.	Мабуть, десь залишив. Будь ласка, принеси їх і повертайся.
+Before we talk about the registration fee, it seems you haven't met the basic requirement yet, Mage job level 40.	Перш ніж говорити про реєстраційний внесок: схоже, ти ще не виконав базової вимоги — 40 рівня професії мага.
+Please go study more, and then come back to enroll.	Будь ласка, іди ще повчися й повертайся вступати.
+Well, I can't help you with that issue. If you don't have the fee, you are not allowed to enter the academy.	Що ж, із цим я не допоможу. Без внеску до академії не пускають.
+Even if you might think it's absurdly expensive, it's a justifiable price to pay in order to become a Sage.	Навіть якщо тобі здається, що це шалено дорого, це виправдана ціна, щоб стати Sage.
+Anyway... oh! You mastered the Mage job! You're truly exemplary!! *Clap Clap Clap*.	Хай там як... о! Ти опанував професію мага! Ти справді взірцевий!! *Оплески*.
+As a reward for your great effort, you will be exempt from the registration fee!	На нагороду за твої великі зусилля тебе звільнено від реєстраційного внеску!
+Okay, let's complete the application form.	Гаразд, заповнімо заяву.
+Please visit professor Claytos.	Будь ласка, зайди до професора Клайтоса.
+Even if you may think it's absurdly expensive, it's a justifiable price to pay in order to become a Sage.	Навіть якщо тобі здається, що це шалено дорого, це виправдана ціна, щоб стати Sage.
+Alternatively, you could try to find ^3355FFOld Magicbook^000000 and ^3355FFNecklace of Wisdom^000000.	Або можеш спробувати знайти ^3355FFOld Magicbook^000000 і ^3355FFNecklace of Wisdom^000000.
+If you don't wish to do that, you must save some money for the registration fee.	Якщо не хочеш цього, доведеться назбирати грошей на реєстраційний внесок.
+Goodbye, and have a good day.	До побачення й гарного дня.
+Oh, I guess you don't have enough money?	О, схоже, тобі не вистачає грошей?
+Under the existing provisions, you must pay 70,000 zeny for the application...	Згідно з чинними правилами, за заяву треба сплатити 70 000 zeny...
+Please...is there any way?	Будь ласка... чи є якийсь спосіб?
+Ok, I will come back later.	Гаразд, я прийду пізніше.
+Hmmm...then I shall offer a special option!	Гм-м... тоді запропоную особливий варіант!
+You will pay 30,000 zeny and bring some items as compensation for the tuition discount.	Сплатиш 30 000 zeny й принесеш кілька предметів як компенсацію за знижку на навчання.
+Please gather the following items.	Будь ласка, збери такі предмети.
+50 ^3355FFFeather of Birds^000000	50 ^3355FFFeather of Birds^000000
+50 ^3355FFFluff^000000	50 ^3355FFFluff^000000
+25 ^3355FFIron Ore^000000	25 ^3355FFIron Ore^000000
+If you bring those items, your tuition will be 30,000 zeny, in lieu of the original 70,000 zeny fee.	Якщо принесеш ці предмети, навчання коштуватиме 30 000 zeny замість початкових 70 000 zeny.
+50 ^3355FFClover^000000	50 ^3355FFClover^000000
+50 ^3355FFFeather^000000	50 ^3355FFFeather^000000
+25 ^3355FFSquid Ink^000000	25 ^3355FFSquid Ink^000000
+If you bring the aforementioned items, the tuition fee will be 30,000 zeny, rather than the original 70,000 zeny fee.	Якщо принесеш зазначені предмети, плата за навчання буде 30 000 zeny, а не початкові 70 000 zeny.
+If you bring those items, your tuition will only be 30,000 zeny, instead of the original 70,000 zeny fee.	Якщо принесеш ці предмети, навчання коштуватиме лише 30 000 zeny замість початкових 70 000 zeny.
+I am sure it's a very reasonable option for you.	Певен, це дуже вигідний для тебе варіант.
+Ah yes, before gathering all of those items, if you happen to have 70,000 zeny, I will be more than happy to receive the full payment.	А, так, якщо ще до збору всіх цих предметів у тебе знайдеться 70 000 zeny, я з радістю прийму повну оплату.
+That is, after all, our original policy.	Зрештою, це наше початкове правило.
+Alternatively, you can bring me ^3355FFOld Magicbook^000000 and ^3355FFNecklace of Wisdom^000000.	Або можеш принести мені ^3355FFOld Magicbook^000000 і ^3355FFNecklace of Wisdom^000000.
+Ah yes, take your time...	А, так, не поспішай...
+I see, take your time. You can also take a look around.	Ясно, не поспішай. Можеш і роздивитися довкола.
+Welcome, once again.	Ще раз ласкаво просимо.
+Well done. Let me proceed with your application request.	Молодець. Дозволь продовжити обробку твоєї заяви.
+I am sorry to say that you are not ready yet.	Шкода казати, але ти ще не готовий.
+Although you brought all of the items, the money you have now is less than 30,000 zeny.	Хоч ти й приніс усі предмети, грошей у тебе зараз менше 30 000 zeny.
+As I told you before, you must bring all of those items, as well as the 30,000 zeny together.	Як я вже казав, треба принести всі ці предмети разом із 30 000 zeny.
+Please make sure that you have the required items and money.	Будь ласка, переконайся, що маєш потрібні предмети й гроші.
+I am sorry to say that it seems you didn't bring all of the required items.	Шкода казати, але, схоже, ти приніс не всі потрібні предмети.
+I shall remind you what to bring, in case you have forgotten.	Нагадаю, що треба принести, якщо ти забув.
+Please bring the following items to me.	Будь ласка, принеси мені такі предмети.
+If you bring all of these items, your tuition fee will be reduced from 70,000 zeny to 30,000 zeny.	Якщо принесеш усі ці предмети, плату за навчання буде знижено з 70 000 zeny до 30 000 zeny.
+Let's complete the application form.	Заповнімо заяву.
+Ah yes, everything is in readiness.	А, так, усе готово.
+Huh? What are you doing here? You're supposed to be taking the entrance test by now.	Га? Що ти тут робиш? Ти вже мав складати вступний тест.
+Please visit Professor Claytos in the left room.	Будь ласка, зайди до професора Клайтоса в лівій кімнаті.
+Oh, are you done with the dissertation?	О, ти закінчив дисертацію?
+Sure, you can submit it to Dean Kayron.	Звісно, можеш подати її декану Кайрону.
+So long as you make the effort, you should achieve good results.	Якщо докладеш зусиль, досягнеш гарних результатів.
+Oh sorry, this is a rather inconvenient time to converse.	Ой, вибач, зараз досить незручний час для розмови.
+Please come back later. I apologize for troubling you.	Будь ласка, приходь пізніше. Вибач за клопіт.
+[Claytos Verdo]	[Клайтос Вердо]
+Eh? What? Why are you back here?	Га? Що? Чого ти повернувся?
+Do you want to enter the school again?	Хочеш знову вступити до школи?
+Now, I understand how you feel. Since you graduated, you have become a Sage. A Sage...until the end of your days.	Що ж, я розумію твої почуття. Відколи ти випустився, ти став Sage. Sage... до кінця своїх днів.
+So, be strong and independent. Try to explore some places where nobody else has ventured to go.	Тож будь сильним і самостійним. Спробуй дослідити місця, куди ще ніхто не ходив.
+Don't forget to record everything you've experienced.	Не забувай записувати все пережите.
+You must share your knowledge with others by taking excellent notes.	Ти маєш ділитися знаннями з іншими, ведучи чудові нотатки.
+What are you doing here, kid?	Що ти тут робиш, малий?
+This is a Magic Academy, not a day care center.	Це магічна академія, а не дитячий садок.
+Go outside and play with the Porings. That's your job.	Іди надвір і грайся з Poring. Це твоя робота.
+Go out, chop chop!!	Геть, хутко-хутко!!
+Well...look who came crawling back. Magic addict.	Ну... гляньте, хто приповз назад. Магічний залежник.
+Yeah yeah, so it's not so bad to be devoted to magic.	Так-так, не так уже й погано бути відданим магії.
+But I hope you remember, no one can live alone.	Але сподіваюся, ти пам'ятаєш: ніхто не може жити сам.
+Although you're strong enough for solo play, you must cooperate and help other people. That's what a Wizard shoud stand for.	Хоч ти й досить сильний, щоб грати сам, ти маєш співпрацювати й допомагати іншим. Ось за що має стояти Wizard.
+Hmm... I understand that you want to enter our prestigious academy, but since you chose to live as a different class,	Гм... Я розумію, що ти хочеш вступити до нашої престижної академії, але оскільки ти обрав життя іншої професії,
+I don't think you can become a Sage.	не думаю, що ти можеш стати Sage.
+So, don't go around regretting why you chose a job other than Sage. You'd better go out and hunt, leveling up your current job.	Тож не шкодуй, що обрав іншу професію, а не Sage. Краще йди полюй і качай свою нинішню професію.
+What, do you want to be a sage?	Що, хочеш бути Sage?
+I can tell by your eyes, hungering for wisdom.	Бачу з очей, що ти прагнеш мудрості.
+Of course, if you want to be a Sage, you must first enter the academy.	Звісно, якщо хочеш стати Sage, спершу треба вступити до академії.
+Apply for enrollment, and then come again.	Подай заяву на вступ і приходь знову.
+Hah! You didn't even finish the application process!?	Ха! Ти навіть не завершив подачу заяви!?
+I see...did Metheus tell you something?	Ясно... Метеус тобі щось сказав?
+Do your best. It'll be a good experience for you.	Старайся. Для тебе це буде добрий досвід.
+Come again when you finish the application.	Приходь знову, коли завершиш заяву.
+You applied for this test already, didn't you?	Ти ж уже подав заяву на цей тест, так?
+The test that I am going to give you will test your knowledge on all of the academic subjects in the world.	Тест, який я тобі дам, перевірить твої знання з усіх академічних предметів світу.
+I will give you 20 questions, with each question being worth 5 points. When you earn a grade of 80 points, you will pass the test.	Я поставлю 20 питань, кожне по 5 балів. Набравши 80 балів, складеш тест.
+Okay, there's no need to wait. Let's start right away	Гаразд, нема чого чекати. Почнімо одразу
+Oh, and if you don't answer immediately, the test will be cancelled.	О, і якщо не відповіси одразу, тест скасують.
+1. Choose an item that the Gift merchant in Prontera does not sell.	1. Оберіть предмет, якого не продає торговець подарунками в Prontera.
+2. Choose a city where you cannot purchase a Stiletto.	2. Оберіть місто, де не можна купити Stiletto.
+3. Choose the closest city to Turtle Island.	3. Оберіть найближче до Turtle Island місто.
+4. Choose the monster that is a different type than the others.	4. Оберіть монстра іншого типу, ніж решта.
+5. Choose the monster that has a different attribute than the others.	5. Оберіть монстра іншої стихії, ніж решта.
+6. Choose the monster that is different sized than the others.	6. Оберіть монстра іншого розміру, ніж решта.
+7. Choose the monster which doesn't drop 'Alcohol'.	7. Оберіть монстра, що не дропає «Alcohol».
+8. Choose the NPC that is irrelevant to the Knight job change quest.	8. Оберіть NPC, не пов'язаного з квестом зміни професії на лицаря.
+Sir Siracuse	Sir Siracuse
+Thomas Servantes	Thomas Servantes
+Sir Windsor	Sir Windsor
+Lady Amy	Lady Amy
+9. Choose the NPC that is not a citizen of Prontera.	9. Оберіть NPC, що не є жителем Prontera.
+Tono	Tono
+Pina	Pina
+YuPi	YuPi
+10. Choose the right name for the Kafra lady who wears glasses.	10. Оберіть правильне ім'я працівниці Kafra в окулярах.
+Pavianne	Pavianne
+Roxie	Roxie
+Leilah	Leilah
+Curly Sue	Curly Sue
+11. How much SP is spent to use lvl 7 Thunderstorm?	11. Скільки SP витрачає Thunderstorm 7 рів.?
+12. Choose the right amount of damage reduction and SP consumption of the Energy Coat skill when the caster's remaining SP is 50%.	12. Оберіть правильне зменшення шкоди й витрату SP навички Energy Coat, коли в заклинача лишилося 50% SP.
+Damage -24% SP1.5%	Шкода -24% SP1.5%
+Damage -24% SP2%	Шкода -24% SP2%
+Damage -18% SP1.5%	Шкода -18% SP1.5%
+Damage -18% SP2%	Шкода -18% SP2%
+13. Choose the property that is irrelevant to 'Bolt' type skills for the Mage class.	13. Оберіть стихію, не пов'язану з навичками типу «Bolt» мага.
+14. Choose the right chance and attack strength for lvl 7 Double Attack, the Thief skill.	14. Оберіть правильний шанс і силу атаки навички злодія Double Attack 7 рів.
+15. Choose the skill that is irrelevant to learning Magnus Exorcismus, the Priest skill.	15. Оберіть навичку, не пов'язану з вивченням навички священика Magnus Exorcismus.
+Divine Protection	Divine Protection
+Ruwach	Ruwach
+16. Choose the correct defense and ability of the Bunny Band.	16. Оберіть правильний захист і властивість Bunny Band.
+1 / LUK +2	1 / LUK +2
+1 / LUK +5	1 / LUK +5
+2 / LUK +2	2 / LUK +2
+2 / LUK +5	2 / LUK +5
+17. Choose the class that cannot equip Padded Armor.	17. Оберіть професію, що не може вдягнути Padded Armor.
+18. Choose the item that cures all abnormal status and restores full HP and SP at the same time.	18. Оберіть предмет, що лікує всі ненормальні стани й водночас повністю відновлює HP і SP.
+Mastella Fruit	Mastella Fruit
+19. Who rules the Rune-Midgarts kingdom right now?	19. Хто зараз править королівством Rune-Midgarts?
+Tristun the 3rd	Tristun the 3rd
+Tristram the 3rd	Tristram the 3rd
+Tristar the 3rd	Tristar the 3rd
+Trast the 3rd	Trast the 3rd
+20. Choose the god of Crusaders.	20. Оберіть бога хрестоносців.
+Loki	Loki
+Venadin	Venadin
+1. Choose the jewel that the Morroc Jewel Merchant does not sell.	1. Оберіть самоцвіт, якого не продає ювелір у Morroc.
+Diamond	Diamond
+2. Choose the city where users cannot purchase Monster's Feed from an NPC.	2. Оберіть місто, де не можна купити Monster's Feed у NPC.
+3. Choose the closest city to the Maze.	3. Оберіть найближче до Лабіринту місто.
+5. Choose the monster with the different attribute.	5. Оберіть монстра з іншою стихією.
+6. Choose the monster that is different in size.	6. Оберіть монстра іншого розміру.
+Thiefbug (Aggressive)	Thiefbug (агресивний)
+7. Choose the monster which does not drop 'Yggdrasil Leaf'.	7. Оберіть монстра, що не дропає «Yggdrasil Leaf».
+8. Choose the NPC that is irrelevant to the Priest job change quest.	8. Оберіть NPC, не пов'язаного з квестом зміни професії на священика.
+Paul	Paul
+Peter S. Alberto	Peter S. Alberto
+Cecilia	Cecilia
+9. Choose the NPC that is not a citizen of Morroc.	9. Оберіть NPC, що не є жителем Morroc.
+Syvia	Syvia
+Akira	Akira
+Dmitrii	Dmitrii
+10. Choose the Kafra lady who has gorgeous blue hair.	10. Оберіть працівницю Kafra з розкішним синім волоссям.
+11. Choose the skill that is irrelevant to learning Fire Wall, the Mage skill.	11. Оберіть навичку, не пов'язану з вивченням навички мага Fire Wall.
+lvl 4 Fire Bolt	Fire Bolt 4 рів.
+lvl 4 Napalm Beat	Napalm Beat 4 рів.
+lvl 5 Fire Ball	Fire Ball 5 рів.
+lvl 1 Sight	Sight 1 рів.
+12. How much SP can be restored when learning SP recovery at lvl 6 (without being affected by INT)?	12. Скільки SP відновлюється з SP recovery 6 рів. (без урахування INT)?
+13. How many INT points does a Mage receive as a bonus at job lvl 33?	13. Скільки очок INT отримує маг як бонус на 33 рівні професії?
+14. Choose the correct SP consumption and the skill duration for Improve Concentration lvl 5 (Archer skill).	14. Оберіть правильну витрату SP і тривалість навички лучника Improve Concentration 5 рів.
+45 / 80 sec	45 / 80 с
+50 / 80 sec	50 / 80 с
+45 / 90 sec	45 / 90 с
+50 / 90 sec	50 / 90 с
+15. Choose the skill that is irrelevant to learning Maximize Power, the Blacksmith skill.	15. Оберіть навичку, не пов'язану з вивченням навички коваля Maximize Power.
+Hilt Binding	Hilt Binding
+Skin Tempering	Skin Tempering
+Hammer Fall	Hammer Fall
+Weapon Perfection	Weapon Perfection
+16. What is the correct defense rate and ability of Cute Ribbon?	16. Який правильний захист і властивість Cute Ribbon?
+0 / SP +20	0 / SP +20
+0 / SP +30	0 / SP +30
+1 / SP +20	1 / SP +20
+1 / SP +30	1 / SP +30
+17. Choose the class that cannot equip Saint Robe.	17. Оберіть професію, що не може вдягнути Saint Robe.
+18. Choose the abnormal status that cannot be cured by Green Potion.	18. Оберіть ненормальний стан, який не лікує Green Potion.
+19. Choose the correct name for the ancient kingdom that disappeared somewhere in Geffen.	19. Оберіть правильну назву давнього королівства, що зникло десь у Geffen.
+Geffayon	Geffayon
+Geffenia	Geffenia
+Gefenn	Gefenn
+Jaffen	Jaffen
+20. Choose the correct name for the tree that has become the root of this world.	20. Оберіть правильну назву дерева, що стало коренем цього світу.
+Yggdrasil	Yggdrasil
+Iggdrassil	Iggdrassil
+Mastella	Mastella
+1. Choose the item that the Magical Tool merchant in Geffen does not sell.	1. Оберіть предмет, якого не продає торговець магічним знаряддям у Geffen.
+2. Choose the city where users cannot purchase Blade from an NPC.	2. Оберіть місто, де не можна купити Blade у NPC.
+3. Choose the closest city to Glast Heim.	3. Оберіть найближче до Glast Heim місто.
+5. Choose the monster that has a different attribute.	5. Оберіть монстра з іншою стихією.
+6. Choose the monster that is different sized.	6. Оберіть монстра іншого розміру.
+7. Choose the monster that does not drop 'Phracon'.	7. Оберіть монстра, що не дропає «Phracon».
+Savage Bebe	Savage Bebe
+8. Choose the NPC that is irrelevant to the Blacksmith job change quest.	8. Оберіть NPC, не пов'язаного з квестом зміни професії на коваля.
+Altiregen	Altiregen
+Barcadi	Barcadi
+Baisulist	Baisulist
+9. Choose the NPC that is not a citizen of Al De Baran.	9. Оберіть NPC, що не є жителем Al De Baran.
+RS125	RS125
+GOD-POING	GOD-POING
+Stromme	Stromme
+Chemirre	Chemirre
+10. Choose the Kafra lady who is the youngest among the staff.	10. Оберіть наймолодшу працівницю Kafra.
+11. Choose the correct SP consumption and the number of evasions when using Safety Wall lvl 6.	11. Оберіть правильну витрату SP і кількість ухилень Safety Wall 6 рів.
+12. Choose the correct amount of magic attack for Napalm Beat lvl 6.	12. Оберіть правильну магічну атаку Napalm Beat 6 рів.
+MATK * 1.2	MATK * 1.2
+MATK * 1.3	MATK * 1.3
+MATK * 1.4	MATK * 1.4
+MATK * 1.5	MATK * 1.5
+13. Choose the catalyst stone for Mage Solution no. 4 that is used for the Mage job change quest.	13. Оберіть камінь-каталізатор для розчину мага № 4 у квесті зміни професії на мага.
+14. Choose the correct attack strength and SP consumption for Bash lvl 6, the Swordman skill.	14. Оберіть правильну силу атаки й витрату SP навички мечника Bash 6 рів.
+15. Choose the skill that is irrelevant to learning Claymore Trap, the Hunter skill.	15. Оберіть навичку, не пов'язану з вивченням навички мисливця Claymore Trap.
+Remove Trap	Remove Trap
+Land Mine	Land Mine
+Ankle Snare	Ankle Snare
+Flasher	Flasher
+16. Choose the correct defense and ability of Wedding Veil.	16. Оберіть правильний захист і властивість Wedding Veil.
+0 / MDEF +3	0 / MDEF +3
+0 / MDEF +5	0 / MDEF +5
+1 / MDEF +3	1 / MDEF +3
+1 / MDEF +5	1 / MDEF +5
+17. Choose the class that cannot equip Coat.	17. Оберіть професію, що не може вдягнути Coat.
+Novice	Novice
+18. Choose the item that is not an ingredient for Blue Dyestuffs.	18. Оберіть предмет, що не є інгредієнтом Blue Dyestuffs.
+19. When the world was created by the god Odin, what did he use for the material?	19. Коли бог Одін створював світ, що він використав як матеріал?
+The heart of Ymir	Серце Іміра
+The nail of Ymir	Ніготь Іміра
+The tooth of Ymir	Зуб Іміра
+The memento of Ymir	Пам'ятку Іміра
+20. Choose the metal that has rumored to bring fortune and fame to a person with the destiny.	20. Оберіть метал, що, за чутками, приносить удачу й славу тому, кому це судилося.
+Empelium Gold	Empelium Gold
+Emperor	Emperor
+Well, you answered all 20 of the questions.	Що ж, ти відповів на всі 20 питань.
+Okay, let me check your answers and add up your score.	Гаразд, дай-но перевірю відповіді й підрахую бали.
+Well, we finished all 20 questions.	Що ж, ми закінчили всі 20 питань.
+Now, let's check how many points you got.	Тепер перевірмо, скільки балів ти набрав.
+Hmm... hmm...	Гм... гм...
+Excellent! You seem fully qualified to become a Sage!	Чудово! Схоже, ти цілком гідний стати Sage!
+Excellent! You must have studed really hard for this test!	Чудово! Ти, мабуть, дуже старанно готувався до цього тесту!
+You have passed the written test.	Ти склав письмовий тест.
+Go visit Professor Hermes for the practical examination.	Іди до професора Гермеса на практичний іспит.
+Yeah, not bad. I assume that you will at least understand what you're going to learn in class.	Так, непогано. Гадаю, ти принаймні розумітимеш, що вивчатимеш на заняттях.
+You passed the written test.	Ти склав письмовий тест.
+Oh well...what a shame: You failed.	Ох... шкода: ти провалився.
+But I'll give you another chance to take the written test,	Але я дам тобі ще одну нагоду скласти письмовий тест,
+Go study harder and come back later.	Іди вчися старанніше й повертайся пізніше.
+Oh what a shame: You failed.	Ох, шкода: ти провалився.
+But I'll give you another chance,	Але я дам тобі ще одну нагоду,
+Go study even harder and come back.	Іди вчися ще старанніше й повертайся.
+So, did you study harder this time?	То що, цього разу вчився старанніше?
+You will take the written test under the same conditions as the test you took before. I'll give you 20 questions.	Ти складатимеш письмовий тест на тих самих умовах, що й минулого разу. Я поставлю 20 питань.
+Each correct answer will give you 5 points. When your score reaches 80 points, you pass the test.	Кожна правильна відповідь дає 5 балів. Коли набереш 80 балів, складеш тест.
+Okay, there's no need to wait.	Гаразд, нема чого чекати.
+Answer immediately, or I'll fail you again.	Відповідай одразу, бо знову завалю.
+What else do you want?! Do you want to take this test again?	Чого тобі ще?! Хочеш знову скласти тест?
+You've already passed!	Ти вже склав!
+Move!	Рухайся!
+Heh heh, It seems you're done with your dissertation.	Хе-хе, схоже, ти завершив дисертацію.
+But I'm not the person handling that part of the test.	Але цією частиною тесту займаюся не я.
+submit your thesis to Dean Kayron.	подай дисертацію декану Кайрону.
+He will decide whether you are qualified to graduate or not.	Він вирішить, чи гідний ти випуску.
+I'm too busy to take care of written tests.	Я надто зайнятий, щоб займатися письмовими тестами.
+Come back later, and I'll spare some time to talk.	Приходь пізніше, і я знайду час поговорити.
+[Hermes Tris]	[Гермес Тріс]
+Welcome. How have you been?	Ласкаво просимо. Як поживаєш?
+I guess you've been through a lot of hard times...I can tell by your appearance.	Мабуть, тобі довелося нелегко... я бачу це з твого вигляду.
+I know how hard it is to explore all those perilous areas, but it will help you to gain more knowledge.	Знаю, як важко досліджувати всі ці небезпечні місця, але це допоможе тобі здобути більше знань.
+Book smarts never can beat street smarts.	Книжкова мудрість ніколи не переможе життєвий досвід.
+However, it's a very dangerous idea to go deep inside a dungeon alone. 	Однак лізти глибоко в підземелля самому — дуже небезпечна ідея.
+You'd better look for trustworthy comrades.	Краще пошукай надійних товаришів.
+Heh heh, now ain't that a cute little Novice?	Хе-хе, ну хіба не милий маленький новачок?
+In this continent of Rune-Midgarts, there are a lot of unknown places and objects that haven't been fully discovered.	На цьому континенті Rune-Midgarts є багато невідомих місць і предметів, ще не до кінця досліджених.
+The monsters, mysterious objects and heroes of myths...	Монстри, таємничі предмети й герої міфів...
+Why don't you consider being a Sage in the future?	Чому б тобі не подумати про те, щоб у майбутньому стати Sage?
+You will love studying the world.	Тобі сподобається вивчати світ.
+If by chance you do decide to do that, we'll meet again.	Якщо раптом вирішиш так, ми ще зустрінемося.
+Take care, kiddy.	Бережи себе, малий.
+We Sages are more like scholars than Mages.	Ми, Sage, більше вчені, ніж маги.
+We are very helpful and powerful as members of a party.	Ми дуже корисні й сильні як члени групи.
+Try to make a party with a Sage next time.	Наступного разу спробуй зібрати групу з Sage.
+The wisdom a Sage will bring will be more than helpful for your party...	Мудрість, яку принесе Sage, дуже знадобиться твоїй групі...
+I am Professor Hermes, in charge of practical examinations.	Я професор Гермес, відповідаю за практичні іспити.
+Are you a candidate for the Sage class?	Ти кандидат у Sage?
+Register your application and take the written test first.	Спершу зареєструй заяву й склади письмовий тест.
+I am professor Hermes, in charge of practical examinations.	Я професор Гермес, відповідаю за практичні іспити.
+Go pass the written test with Professor Claytos first.	Спершу склади письмовий тест у професора Клайтоса.
+Then I will take care of you.	Тоді я тобою займуся.
+Welcome, you just passed the written test, didn't you?	Ласкаво просимо, ти щойно склав письмовий тест, так?
+Now it's time for the practical examination.	Тепер час для практичного іспиту.
+There is nothing difficult or special about this test.	У цьому тесті немає нічого складного чи особливого.
+All you have to do is kill all the monsters within the time limit.	Треба лише вбити всіх монстрів за відведений час.
+It's better to experience this for yourself, rather than be told about this test 100 times.	Краще спробувати самому, ніж сто разів слухати про цей тест.
+How about it? Are you ready to take this test?	Ну як? Готовий скласти цей тест?
+Sorry, give me some time.	Вибачте, дайте мені трохи часу.
+Good, let's start immediately.	Добре, почнімо одразу.
+Do your best and come back safely!	Старайся й повертайся цілим!
+Yes, you don't need to hurry... take your time and come back.	Так, не треба поспішати... не квапся й повертайся.
+Welcome again! So, did you fully prepare yourself this time?	Знову ласкаво просимо! То що, цього разу добре підготувався?
+Oh well, it's not that hard. Give it your all, okay?	Ну, це не так уже й важко. Викладися на повну, гаразд?
+Good job~ Since you passed the practical examination as well...	Молодець~ Оскільки ти склав і практичний іспит...
+I'll accept your admission.	Я приймаю тебе.
+Now I need to decide what subject you will learn and study...	Тепер мені треба вирішити, який предмет ти вивчатимеш...
+Let's see... let me check your written test grade and the time spent on the practical examination.	Подивімося... перевірю оцінку за письмовий тест і час, витрачений на практичний іспит.
+Hmm, hmm... I see.	Гм, гм... Ясно.
+Well... I think you're okay.	Що ж... гадаю, з тобою все гаразд.
+Now, you will study Yggdrasil.	Тепер ти вивчатимеш Yggdrasil.
+Yggdrasil is the tree that was rumored to be the source of life for this world.	Yggdrasil — дерево, що, за чутками, є джерелом життя цього світу.
+That is a good subject which helps us to recognize changes in the world, as well as the direction of its improvement.	Це добрий предмет, що допомагає розпізнавати зміни у світі й напрям його розвитку.
+Go ask for help from Professor Saphien. He's in the Lecture Room.	Попроси допомоги в професора Сафієна. Він у лекційній залі.
+I wish you luck.	Бажаю удачі.
+Now, you will study monsters.	Тепер ти вивчатимеш монстрів.
+The purpose of this study is to learn and understand more about creatures existing all over the continent.	Мета цього вивчення — дізнатися й зрозуміти більше про істот, що живуть по всьому континенту.
+This is a good subject which will help you lead your life as a well-experienced Sage.	Це добрий предмет, що допоможе тобі жити як досвідчений Sage.
+Go ask for help from Professor Lucius. He's in the Monster Museum.	Попроси допомоги в професора Луція. Він у Музеї монстрів.
+Now, you will study magic skills that have certain properties.	Тепер ти вивчатимеш магічні навички з певними властивостями.
+The purpose of this study is to better understand basic magic skills that we use in everyday life.	Мета цього вивчення — краще зрозуміти базові магічні навички, якими ми користуємося щодня.
+That is a good subject which helps you to deeply understand of the truth of magic.	Це добрий предмет, що допомагає глибоко зрозуміти істину магії.
+Go ask Professor Aebecee for help...He's in the Somatology Laboratory.	Попроси допомоги в професора Ебесі... Він у лабораторії соматології.
+Huh? Didn't you understand what I said?	Га? Ти не зрозумів, що я сказав?
+I told you to study Yggdrasil.	Я сказав тобі вивчати Yggdrasil.
+I told you to study monsters.	Я сказав тобі вивчати монстрів.
+I told you to study magic spells that possess certain properties.	Я сказав тобі вивчати закляття з певними властивостями.
+Go ask a help from Professor Aebecee. He's in the Somatology Laboratory.	Попроси допомоги в професора Ебесі. Він у лабораторії соматології.
+What are you doing here? Aren't you supposed to be with Dean Kayron?	Що ти тут робиш? Хіба ти не маєш бути в декана Кайрона?
+Oh well, there's no harm in showing me your dissertation though...	Ну, хоча показати мені дисертацію не завадить...
+But then again, maybe there is. Go see Dean Kayron.	А втім, може, й завадить. Іди до декана Кайрона.
+Oh sorry, I'm quite busy at the moment...	Ой, вибач, я зараз досить зайнятий...
+If you have any questions, go visit the professor I've assigned to you.	Якщо маєш питання, іди до професора, якого я тобі призначив.
+[Saphien Layless]	[Сафієн Лейлесс]
+Do I know you? Were you one of my students?	Ми знайомі? Ти був моїм студентом?
+Oh, it doesn't matter anyway. You wouldn't be a Sage without graduating from this academy...	О, однаково. Ти не був би Sage, не закінчивши цю академію...
+In any case, you must study the past in order to better understand the present and to predict...the future.	Хай там як, ти маєш вивчати минуле, щоб краще розуміти теперішнє й передбачати... майбутнє.
+This sentence contains all the truth of the world.	У цьому реченні вся істина світу.
+I guess you're treading the right path...	Гадаю, ти йдеш правильним шляхом...
+One of these days you'll look back to this moment and realize it changed your life.	Колись ти озирнешся на цю мить і зрозумієш, що вона змінила твоє життя.
+A Novice? Why is a novice here?	Новачок? Чого новачок тут?
+One whose life has many possibilities... 	Той, у чийому житті безліч можливостей...
+How do you wish to lead your life?	Як ти хочеш прожити своє життя?
+No matter what you decide to be, everything depends on your choice.	Ким би ти не вирішив стати, усе залежить від твого вибору.
+May God bless you so that you can choose the path best for you...	Хай Бог благословить тебе обрати найкращий для тебе шлях...
+Welcome, I am in charge of historical studies here in the academy.	Ласкаво просимо, я відповідаю в академії за історичні дослідження.
+The world as we know it is a result of events that described in the records of the ages. It is historical events that have shaped the world as it is today.	Світ, яким ми його знаємо, — наслідок подій, описаних у літописах віків. Саме історичні події сформували світ таким, яким він є сьогодні.
+Therefore, knowing the past means you will better understand the present and...the future.	Тож знати минуле означає краще розуміти теперішнє й... майбутнє.
+Reflect upon your past.	Поміркуй над своїм минулим.
+You will see your path in the future...	І побачиш свій шлях у майбутньому...
+My name is Saphien Layless, I will be in charge of your class for a while.	Мене звуть Сафієн Лейлесс, я деякий час вестиму твої заняття.
+The subject you're studying is Yggdrasil.	Твій предмет — Yggdrasil.
+So...do you even know what Yggdrasil is?	То... ти взагалі знаєш, що таке Yggdrasil?
+Yes, I know very well.	Так, дуже добре знаю.
+Okay then, what is Yggdrasil?	Гаразд, тоді що таке Yggdrasil?
+It's a name of a health item.	Це назва лікувального предмета.
+It's the source of life in the world.	Це джерело життя у світі.
+Suckah, I lied.	Попався, я збрехав.
+That's just one of the gifts from Yggdrasil.	Це лише один із дарів Yggdrasil.
+Yggdrasil is the name of the tree that is the source of life in this world.	Yggdrasil — назва дерева, що є джерелом життя в цьому світі.
+That's right. Yggdrasil, the so-called 'World Tree', 	Саме так. Yggdrasil, так зване «Світове дерево»,
+is the name of the tree that has been the source of life in this world.	— це назва дерева, що було джерелом життя в цьому світі.
+Great Schott...If you don't know, just say so.	Святий Шотте... Якщо не знаєш, так і скажи.
+Ah well, I expected you would know at least a little bit about Yggdrasil...	Ну що ж, я очікував, що ти хоч трохи знаєш про Yggdrasil...
+Before we start the class, I'll need some reserve items.	Перш ніж почати заняття, мені знадобляться деякі запасні предмети.
+It's for better understanding of Yggdrasil.	Це для кращого розуміння Yggdrasil.
+Anything is fine as long as it's related to the Yggdrasil tree.	Підійде будь-що, аби пов'язане з деревом Yggdrasil.
+Seeds or fruits of the tree would be good. I know it's difficult to find, but please try.	Насіння чи плоди дерева були б чудові. Знаю, їх важко знайти, але, будь ласка, постарайся.
+When we have the reserve items, we will start the class.	Коли матимемо запасні предмети, почнемо заняття.
+Please come back.	Будь ласка, повертайся.
+Oh, did you bring them with you? Excellent!	О, ти їх приніс? Чудово!
+You brought Yggdrasilberry!	Ти приніс Yggdrasilberry!
+Okay, now I am starting the class.	Гаразд, починаю заняття.
+Listen carefully, I will not accept dozing off in the middle of class.	Слухай уважно, дрімати посеред заняття я не дозволю.
+Hmm, did you prepare for class? Let's see...	Гм, ти підготувався до заняття? Подивімося...
+Oh! So you brought me the Yggdrasil Seed?	О! То ти приніс мені Yggdrasil Seed?
+Very well. Now I am starting the class..	Добре. Тепер починаю заняття..
+Yggdrasil Leaf...	Yggdrasil Leaf...
+You can purchase this item from the town of Al De Baran! You didn't show any effort.	Цей предмет можна купити в Al De Baran! Ти не доклав жодних зусиль.
+Listen carefully, I will not accept you dozing off in the middle of class, or any more slacking.	Слухай уважно, дрімати посеред заняття чи ще лінуватися я не дозволю.
+Huh? You're not ready to this class yet!	Га? Ти ще не готовий до цього заняття!
+I told you to bring me any items related Yggdrasil.	Я казав тобі принести будь-які предмети, пов'язані з Yggdrasil.
+Tell me when you're ready.	Скажи, коли будеш готовий.
+Don't worry about being late, we professors are paid to wait around.	Не хвилюйся, що запізнишся, нам, професорам, платять за чекання.
+The root of this world, Yggdrasil, is a gigantic tree.	Корінь цього світу, Yggdrasil, — велетенське дерево.
+It takes root all over the continent of Rune-Midgarts and its leaves reach the sky.	Воно пускає коріння по всьому континенту Rune-Midgarts, а його листя сягає неба.
+Outside of this continent, there is a ocean where a giant snake named Yormungandr is coiled up.	За межами цього континенту є океан, де згорнувся велетенський змій на ім'я Йормунганд.
+The world as we know it consists of 3 places: Asgard, Midgard and Utgard.	Світ, яким ми його знаємо, складається з 3 місць: Асґард, Мідґард і Утґард.
+Utgard is where all the titans live.	Утґард — там, де живуть усі титани.
+Midgard is where all human beings live.	Мідґард — там, де живуть усі люди.
+And Asgard is where the gods reside...	А Асґард — там, де мешкають боги...
+An ash tree taking root in the middle of the Rune-Midgarts continent, that is Yggdrasil.	Ясен, що пустив коріння посеред континенту Rune-Midgarts, — це Yggdrasil.
+This continent was born from the heart of Ymir, and Yggdrasil holds the continent together by grasping it with its 3 roots.	Цей континент народився із серця Іміра, а Yggdrasil тримає континент докупи, обхопивши його 3 корінням.
+These roots stretch into 3 different places.	Це коріння тягнеться в 3 різні місця.
+The first root reaches Asgard where the gods live and 	Перший корінь сягає Асґарду, де живуть боги і
+where we, mere humans, haven't yet explored or experienced.	куди ми, прості люди, ще не ступали й чого не пізнали.
+The second root reaches Jotunnheim where all the giants live.	Другий корінь сягає Йотунгейму, де живуть усі велетні.
+We've been told this name many times through myths and legends.	Цю назву ми чули багато разів у міфах і легендах.
+The third one reaches Niflheim.	Третій сягає Нифльгейму.
+That place is rumored to be covered with a thick, black fog.	Кажуть, те місце вкрите густим чорним туманом.
+Items, such as Seed of Yggdrasil, Yggdrasilbrry and Leaf of Yggdrasil are	Такі предмети, як Seed of Yggdrasil, Yggdrasilberry і Leaf of Yggdrasil,
+considered a part of Yggdrasil tree.	вважають частиною дерева Yggdrasil.
+Yggdrasilberry has a fascinating scent that is rumored to	Yggdrasilberry має чарівний аромат і, за чутками,
+restore full HP and SP at once.	відновлює все HP і SP одразу.
+The seed of Yggdrasil which has the fragrance of a blooming flower and the flavor of nut is rumored to	Насіння Yggdrasil з ароматом квітучої квітки й смаком горіха, за чутками,
+restore half of HP and SP at once.	відновлює половину HP і SP одразу.
+The leaf of Yggdrasil which is filled with vital force is rumored to	Лист Yggdrasil, сповнений життєвої сили, за чутками,
+revive the dead, bringing them back to this world.	воскрешає мертвих, повертаючи їх у цей світ.
+Lastly... if by some chance you discover a way into Asgard in the future, 	І наостанок... якщо колись ти випадково знайдеш шлях до Асґарду,
+I hope you will find the Yggdrasil tree.	сподіваюся, ти знайдеш дерево Yggdrasil.
+Even though the story of the Yggdrasil tree only exists in myths and legends, 	Хоч історія дерева Yggdrasil існує лише в міфах і легендах,
+we Sages are obligated to discover the truth of the Yggdrasil tree.	ми, Sage, зобов'язані відкрити правду про дерево Yggdrasil.
+That is the end of today's class.	На цьому сьогоднішнє заняття закінчено.
+Please record the articles you've learned today, and try to remember as much as you can.	Будь ласка, запиши, що вивчив сьогодні, і постарайся запам'ятати якомога більше.
+In the next class, you will write a thesis about Yggdrasil...	На наступному занятті ти напишеш дисертацію про Yggdrasil...
+Please bring the following items to prepare for class.	Будь ласка, принеси такі предмети, щоб підготуватися до заняття.
+^3355FF1 Feather of Birds^000000 which will be used as a pen,	^3355FF1 Feather of Birds^000000 — замість пера,
+^3355FF1 Animal Skin^000000 which will be used as paper,	^3355FF1 Animal Skin^000000 — замість паперу,
+^3355FF1 Trunk^000000 which will be used to bind a book,	^3355FF1 Trunk^000000 — щоб переплести книжку,
+^3355FF1 Squid Ink^000000 which will be used as ink,	^3355FF1 Squid Ink^000000 — замість чорнила,
+^3355FF1 Empty Bottle^000000 which will be used for holding the squid ink.	^3355FF1 Empty Bottle^000000 — щоб тримати чорнило кальмара.
+I will help you to write your thesis when you're ready with all those items.	Я допоможу тобі написати дисертацію, коли матимеш усі ці предмети.
+I am looking forward to the next class with you.	Чекаю на наступне заняття з тобою.
+Now, you're writing your thesis.	Тепер ти пишеш дисертацію.
+I will assist you with your writing.	Я допомагатиму тобі писати.
+.....There is a ocean around the continent,	.....Довкола континенту є океан,
+The ocean is coiled up by	Океан обвиває
+A giant ash tree.	Велетенський ясен.
+A giant snake Yormungandr.	Велетенський змій Йормунганд.
+A giant turtle and elephants.	Велетенська черепаха й слони.
+A giant dragon.	Велетенський дракон.
+The continent consists of three places such as,	Континент складається з трьох місць, як-от:
+Mt.Mjolnir, where spiders live,	Гора Мйольнір, де живуть павуки,
+Uranos, where titans live,	Уранос, де живуть титани,
+Utgard, where titans live,	Утґард, де живуть титани,
+Lutie, the winter land,	Lutie, зимовий край,
+Mt.Mjolnir where spiders live,	Гора Мйольнір, де живуть павуки,
+Uranos where titans live,	Уранос, де живуть титани,
+Utgard where titans live,	Утґард, де живуть титани,
+Midgard, where humans live,	Мідґард, де живуть люди,
+Rune-Midgarts where humans live,	Rune-Midgarts, де живуть люди,
+Tritonia, where mermaids live,	Тритонія, де живуть русалки,
+Morroc, the desert city,	Morroc, місто в пустелі,
+Midgard, where humans live in,	Мідґард, де живуть люди,
+Rune-Midgarts, where humans live,	Rune-Midgarts, де живуть люди,
+Abguard, where gods live.	Абґард, де живуть боги.
+Asgard, where gods live.	Асґард, де живуть боги.
+Schwarzwald, where citizens live.	Schwarzwald, де живуть громадяни.
+Prontera, the capital of Rune-Midgarts.	Prontera, столиця Rune-Midgarts.
+Abguard where gods live.	Абґард, де живуть боги.
+The continent consists of the three places stated above.	Континент складається з трьох названих вище місць.
+Your work is too poor to be considered as a thesis!	Твоя робота надто слабка, щоб вважатися дисертацією!
+I don't think you can submit your work to the dean.	Не думаю, що ти можеш подати її декану.
+Go study harder and try again!	Іди вчися старанніше й спробуй ще!
+.....as we studied from the last class,	.....як ми вивчили на минулому занятті,
+Yggdrasil is...	Yggdrasil — це...
+A fabulous Mastella tree.	Чудове дерево Mastella.
+A giant willow.	Велетенська верба.
+A giant dead branch.	Велетенська мертва гілка.
+The root of Yggdrasil is divided into 3 parts. Those parts reach to 3 places...	Корінь Yggdrasil поділений на 3 частини. Ці частини сягають 3 місць...
+Schwarzwald, Jotunnheim, Niflheim.	Schwarzwald, Йотунгейм, Нифльгейм.
+Midgard, Jotunnheim, Naffleheim.	Мідґард, Йотунгейм, Нафльгейм.
+Asgard, Jotunnheim, Naffleheim.	Асґард, Йотунгейм, Нафльгейм.
+Asgard, Jotunnheim, Niflheim.	Асґард, Йотунгейм, Нифльгейм.
+One who has a Seed of Yggdrasil,	Той, хто має Seed of Yggdrasil,
+can be cured from all the abnormal statuses.	може вилікуватися від усіх ненормальних станів.
+can restore full HP and SP at once.	може одразу відновити все HP і SP.
+can restore half of total HP and SP.	може відновити половину всього HP і SP.
+can be cured from Silence, Curse and Chaos.	може вилікуватися від Silence, Curse і Chaos.
+Oh, did you finish already? Well done.	О, ти вже закінчив? Молодець.
+Please handle this with care, because you won't be able to do this ever again.	Будь ласка, бережи її, бо вдруге ти цього зробити не зможеш.
+I assume you're ready to submit your work to the dean.	Гадаю, ти готовий подати роботу декану.
+Whether you will pass the test or not is his decision.	Чи складеш ти тест — вирішувати йому.
+I am not sure that you're ready to write a thesis.	Не певен, що ти готовий писати дисертацію.
+I am afraid to say I already informed you of what you need.	Боюся, я вже казав тобі, що потрібно.
+^3355FF1 Empty Bottle^000000 which will be used for holding squid ink.	^3355FF1 Empty Bottle^000000 — щоб тримати чорнило кальмара.
+I will assist you in writing your thesis.	Я допоможу тобі написати дисертацію.
+Please bring all those items with you.	Будь ласка, принеси всі ці предмети.
+Huh? Aren't you supposed to head over to the dean?	Га? Хіба ти не мав іти до декана?
+If you've finished writing your thesis, please bring it to the dean.	Якщо дописав дисертацію, будь ласка, віднеси її декану.
+You can have only one chance to write your thesis before you become a Sage.	Написати дисертацію можна лише раз, перш ніж стати Sage.
+So please move on.	Тож, будь ласка, рухайся далі.
+I am not sure if you have business with me, but please come back later.	Не певен, що в тебе до мене справа, але, будь ласка, приходь пізніше.
+I have some issues to think about..	Мені треба дещо обміркувати..
+[Lucius Celsus]	[Луцій Цельс]
+What is your business with me?	Яка в тебе до мене справа?
+You must make a reservation a week in advance if you have any questions.	Якщо маєш питання, записуйся за тиждень наперед.
+You don't know how busy person I am...don't you?	Ти й не уявляєш, яка я зайнята людина... правда?
+If you're a Sage, you're supposed to know about me by now.	Якщо ти Sage, ти вже мав би про мене знати.
+You have too much time on your hands. Go explore some dungeons.	У тебе забагато вільного часу. Іди досліджуй підземелля.
+I think it will be more helpful than wasting your time on me.	Гадаю, це буде корисніше, ніж марнувати час на мене.
+What brings you to me, kid?	Що тебе до мене привело, малий?
+You'd better go out and play with your pals. 	Краще йди погуляй із друзями.
+This is not a place where you can fool around.	Тут не місце для пустощів.
+Hmm? What brings you to me? Are you interested in watching monsters?	Гм? Що тебе до мене привело? Цікавишся спостереженням за монстрами?
+You're allowed to watch. However, do not disturb them by making any fuss.	Спостерігати можна. Однак не турбуй їх галасом.
+And keep your hands off, some of these guys are way too dangerous to touch.	І руки геть, деяких із цих хлопців торкатися надто небезпечно.
+By the way, if you catch any rare monsters in future, let me know.	До речі, якщо колись спіймаєш рідкісних монстрів, дай знати.
+I am willing to purchase those at any cost.	Я готовий купити їх за будь-яку ціну.
+Welcome to my class, did you earn good results in the practical exam?	Ласкаво просимо на моє заняття, ти добре склав практичний іспит?
+My name is Lucius Celsus, the expert of Biology.	Мене звуть Луцій Цельс, я знавець біології.
+Huh...how rude of you! You're expected to introduce yourself to me as soon as I greet you!	Га... як грубо! Ти мав представитися, щойно я тебе привітав!
+What is your name, young one?	Як тебе звати, юначе?
+A fine name. It's nice to meet you.	Гарне ім'я. Радий знайомству.
+So, are you aware of the subject you're studying?	То ти знаєш, який предмет вивчаєш?
+As you know, your topic of study is monsters.	Як ти знаєш, твоя тема — монстри.
+How many times have you fought with monsters?	Скільки разів ти бився з монстрами?
+Well, I can't even count.	Ну, я й не злічу.
+A few times, I guess...	Кілька разів, мабуть...
+Oh shut up, you brat. Don't be so sure about yourself.	Та замовкни, шмаркачу. Не будь такий упевнений у собі.
+Even if you have much experience with monsters, you will have a hard time comprehending my lecture.	Навіть якщо маєш багато досвіду з монстрами, тобі буде важко збагнути мою лекцію.
+Yes, that's what I guessed about you. You're just book smart.	Так, я так про тебе й думав. Ти знаєш лише з книжок.
+However, I am sure you will encounter most of the monsters mentioned in my lecture.	Однак певен, ти зустрінеш більшість монстрів, згаданих у моїй лекції.
+Make sure you're ready for the practical examination during my lecture.	Під час моєї лекції будь готовий до практичного іспиту.
+Go bring the following items to me.	Іди принеси мені такі предмети.
+5 ^3355FFTentacle^000000,	5 ^3355FFTentacle^000000,
+5 ^3355FFSingle Cell^000000,	5 ^3355FFSingle Cell^000000,
+5 ^3355FFFish Tail^000000.	5 ^3355FFFish Tail^000000.
+5 ^3355FFNipper^000000,	5 ^3355FFNipper^000000,
+5 ^3355FFClam Flesh^000000,	5 ^3355FFClam Flesh^000000,
+5 ^3355FFHeart of Mermaid^000000.	5 ^3355FFHeart of Mermaid^000000.
+Go bring following items to me.	Іди принеси мені такі предмети.
+5 ^3355FFTendon^000000,	5 ^3355FFTendon^000000,
+5 ^3355FFSharp Scale^000000.	5 ^3355FFSharp Scale^000000.
+I will proceed with the class when you bring those to me.	Продовжу заняття, коли їх принесеш.
+Have fun.	Розважайся.
+You showed great effort to gather all of those.	Ти доклав чималих зусиль, щоб усе це зібрати.
+Well, I am not sure if you gathered them by yourself or bought them from shops...	Хоча не певен, чи ти зібрав їх сам, чи купив у крамницях...
+Somehow the monsters that drop those items have something in common.	Так чи інакше, у монстрів, що дропають ці предмети, є щось спільне.
+Can you tell me what that similarity is?	Можеш сказати, що саме?
+They possess water property.	Вони мають стихію Води.
+They are fishes.	Вони риби.
+They are aggressive.	Вони агресивні.
+Um...they monsters.	Е-е... вони монстри.
+Yes, they possess water property and at the same time they are fishes.	Так, вони мають стихію Води й водночас є рибами.
+Most fish class monsters live underwater, so they are attributed with the water property.	Більшість монстрів-риб живе під водою, тож їм притаманна стихія Води.
+...I didn't know Phens were aggressive nowadays?	...Не знав, що Phen нині агресивні?
+Or do Marina and Plankton team up to start a fight with you?	Чи, може, Marina й Plankton об'єднуються, щоб напасти на тебе?
+All the monsters from which you obtained these items are not agressive... get a grip.	Усі монстри, з яких ти отримав ці предмети, не агресивні... опануй себе.
+They are all fishes and possess water property.	Усі вони риби й мають стихію Води.
+What...! What are you here for!? You are here to study about specific monsters, microcephalic moron!	Що...! Навіщо ти тут!? Ти тут, щоб вивчати певних монстрів, мікроцефальний бовдуре!
+Sigh...they are all fishes and possess water property.	Ех... усі вони риби й мають стихію Води.
+Not all fish class monsters possess water property, but most of them do.	Не всі монстри-риби мають стихію Води, але більшість — так.
+So which kind of magic would work best on most fish class monsters?	То яка магія найкраще діє на більшість монстрів-риб?
+Lightening Bolt.	Lightening Bolt.
+Fire Bolt.	Fire Bolt.
+Thunder Storm.	Thunder Storm.
+Frost Diver.	Frost Diver.
+That's right, Lightening Bolt, which possesses the wind property, works best on water property monsters.	Правильно, Lightening Bolt зі стихією Вітру найкраще діє на монстрів стихії Води.
+Although you might want to be careful of monsters that recognize magic casting.	Хоча варто остерігатися монстрів, що помічають читання заклять.
+What? Fire Bolt! Fire cannot beat water, you imbecile!	Що? Fire Bolt! Вогонь не переможе воду, ідіоте!
+Most fishes are attributed with the water property. Therefore, they are weak to wind property magic spells. Don't you get it?	Більшості риб притаманна стихія Води. Тож вони слабкі до заклять стихії Вітру. Невже не ясно?
+Yeah, Thunder Storm spell is fine... it's a wind property spell.	Так, закляття Thunder Storm підійде... це закляття стихії Вітру.
+However, you will be in trouble if you use the spell in a poorly chosen spot.	Однак матимеш клопіт, якщо застосуєш його в невдалому місці.
+I can't fathom such stupidity! This question asks you to choose a property that counters water! Don't you get it?	Не можу збагнути такої дурості! Питання просить обрати стихію, що протидіє воді! Невже не ясно?
+Logically, any magic spell possessing the water property cannot overcome the water atrribute monsters!	Логічно, що жодне закляття стихії Води не здолає монстрів стихії Води!
+By the way, although some monsters such as Penomena or Aster are considered to be fish class monsters, 	До речі, хоча деякі монстри, як-от Penomena чи Aster, вважаються рибами,
+they have a different property than the others. You'd better be careful with them.	у них інша стихія, ніж у решти. Краще будь із ними обережний.
+Okay, let me teach you about insect monsters.	Гаразд, розповім тобі про монстрів-комах.
+Let's see... hmm... hmm...	Подивімося... гм... гм...
+5 ^3355FFCobweb^000000,	5 ^3355FFCobweb^000000,
+5 ^3355FFShell^000000,	5 ^3355FFShell^000000,
+5 ^3355FFInsect Feeler^000000.	5 ^3355FFInsect Feeler^000000.
+5 ^3355FFHorn^000000,	5 ^3355FFHorn^000000,
+5 ^3355FFSnail's Shell^000000,	5 ^3355FFSnail's Shell^000000,
+5 ^3355FFMoth Dust^000000.	5 ^3355FFMoth Dust^000000.
+5 ^3355FFMantis Scythe^000000,	5 ^3355FFMantis Scythe^000000,
+5 ^3355FFWorm Peeling^000000,	5 ^3355FFWorm Peeling^000000,
+5 ^3355FFRainbow Shell^000000.	5 ^3355FFRainbow Shell^000000.
+5 ^3355FFSolid Shell^000000.	5 ^3355FFSolid Shell^000000.
+What, you already forgot what I told you just a minute before?	Що, ти вже забув, що я казав хвилину тому?
+What a nusance... listen carefully this time.	Ну й морока... цього разу слухай уважно.
+Well done. So, did you watch insects while gathering those items?	Молодець. То ти спостерігав за комахами, поки збирав ці предмети?
+Oh well, I believe you did a good job with the task.	Що ж, гадаю, із завданням ти впорався добре.
+Insect class monsters do not share the same property most of the time, 	Монстри-комахи здебільшого не мають однакової стихії,
+You must think twice before you cast a magic spell on an insect.	тож двічі подумай, перш ніж кидати закляття на комаху.
+It's remarkable that insects can detect hidden objects.	Дивовижно, що комахи можуть виявляти приховане.
+Therefore, any hiding skill such as the Hiding skill or Cloaking skill will not work on insect monsters.	Тож жодна навичка схованки, як-от Hiding чи Cloaking, не діє на монстрів-комах.
+Some insects form a group and live together.	Деякі комахи збираються в групи й живуть разом.
+They are controlled by the head of the group...	Ними керує голова групи...
+For instance, Maya the queen ant...	Наприклад, Maya, королева мурах...
+Mistress, the queen of hornets,	Mistress, королева шершнів,
+or Golden Thiefbug, the king of thiefbugs...	чи Golden Thiefbug, король жуків-злодіїв...
+You cannot beat those boss monsters alone, 	Цих босів самому не здолати,
+you'd better form a party if you want to fight with them.	краще збери групу, якщо хочеш із ними битися.
+That's the end of my class...it's time for you to write a thesis.	На цьому моє заняття закінчено... час тобі писати дисертацію.
+Bring me following items for writing the thesis.	Принеси мені такі предмети для написання дисертації.
+I will help you in writing the thesis when you bring all of those items.	Я допоможу тобі написати дисертацію, коли принесеш усі ці предмети.
+You're almost there. Isn't learning easy?	Ти майже на місці. Хіба вчитися не легко?
+What, you already forgot what I told you?	Що, ти вже забув, що я тобі казав?
+What a nuisance...listen carefully this time.	Ну й морока... цього разу слухай уважно.
+Hmph. Lucky brat brought all of the items.	Гм. Щасливий шмаркач приніс усі предмети.
+Well, I don't expect you to write an outrageously great thesis though...	Що ж, я не чекаю від тебе неймовірно чудової дисертації...
+Well, if you really want to write it by yourself, I can let you handle it but...	Ну, якщо дуже хочеш написати сам, можу дозволити, але...
+I will give you a work of staggering genius. Just make a copy of it under your name.	Я дам тобі роботу приголомшливого генія. Просто перепиши її під своїм ім'ям.
+You got a problem with that? Tough, that's my style.	Маєш щось проти? Перетерпиш, такий мій стиль.
+Just do what I say.	Просто роби, що кажу.
+.....Monsters vary by physical appearance,	.....Монстри різняться зовнішнім виглядом,
+...and possess various elemental properties.	...і мають різні стихії.
+You must be aware of each monster's properties,	Треба знати стихію кожного монстра,
+...and be aware that certain spells work differently on different monsters.	...і пам'ятати, що певні закляття по-різному діють на різних монстрів.
+You must be especially careful of holy property and shadow property monsters.	Особливо обережним треба бути з монстрами стихій Святості й Тіні.
+These monsters are most dangerous, though occasionally cute.	Ці монстри найнебезпечніші, хоч часом і милі.
+These monsters are most dangerous.	Ці монстри найнебезпечніші.
+Are you done? Okay, then it's over.	Закінчив? Гаразд, тоді все.
+You won't be able to write another thesis again, handle this with care.	Ще одну дисертацію ти написати не зможеш, тож бережи цю.
+Show this masterpiece to the dean.	Покажи цей шедевр декану.
+Then, he will let you graduate from the academy. See you.	Тоді він дозволить тобі закінчити академію. Бувай.
+What, are you sure that you're ready? No, I don't think so.	Що, певен, що готовий? Ні, не думаю.
+Oh well... listen carefully this time.	Ну що ж... цього разу слухай уважно.
+You have been doing fine, I guess you can do this without a problem.	У тебе все виходило, гадаю, впораєшся без проблем.
+Go get them. Hurry up.	Іди принеси їх. Швидше.
+What are you doing here, Go show your thesis to the dean!	Що ти тут робиш? Іди покажи дисертацію декану!
+Don't wasn't any more time here.	Не марнуй тут більше часу.
+It seems you have too much time on your hands. Okay, I will assign you some tasks.	Схоже, у тебе забагато вільного часу. Гаразд, дам тобі кілька завдань.
+Hahaha, did you say no? Alright then, fine. Scram.	Ха-ха-ха, ти сказав «ні»? Ну й добре. Зникни.
+Wah~! My brain is gonna blow up soon! Why must I have to prepare all of these things?!	Ва~! У мене зараз мозок вибухне! Чому я маю все це готувати?!
+Who are you?! Don't disturb me, I'm busy!!	Хто ти?! Не заважай, я зайнятий!!
+If you just want to watch monsters here, fine with me...	Якщо просто хочеш подивитися на монстрів, будь ласка...
+Just don't ask me any questions.	Тільки не став мені питань.
+[Aebecee George]	[Ебесі Джордж]
+Tee hee, hello there! What brings you here again, sweetie?	Хі-хі, привітик! Що тебе знову привело, солоденький?
+Oh, I see... you're just excited because you finally became a Sage? Tee hee~	О, ясно... ти просто радієш, що нарешті став Sage? Хі-хі~
+Oh well, although you have become a Sage, you're just doing the same thing, tee hee...we're mages down to the core!	Ну, хоч ти й став Sage, ти робиш те саме, хі-хі... ми маги до кісток!
+We're way better than any other class because we're pretty good with our heads, you know?	Ми набагато кращі за будь-яку іншу професію, бо в нас добре варить голова, знаєш?
+Okay, is there anything you want to talk about?	Гаразд, хочеш про щось поговорити?
+Oh dearie, don't be nervous...where's your sense of adventure?	Ох, любчику, не хвилюйся... де твій дух пригод?
+Well, aren't you the cutest little Novice~	Ну хіба ти не наймиліший маленький новачок~
+What are you doing here, sweetcakes? Do you just come over to see what's in here?	Що ти тут робиш, пиріжечку? Просто зайшов подивитися, що тут?
+Do you want some candy? Candy, my precious? Tee hee.	Хочеш цукерку? Цукерку, мій скарбе? Хі-хі.
+Oh gosh...Sorry, I thought I had some...	Ой лишенько... Вибач, я думала, що маю кілька...
+But I've got other treats, you catch my drift?	Але в мене є інші ласощі, розумієш, про що я?
+Hey there, tee hee, how's it going sailor?	Привітик, хі-хі, як справи, морячку?
+Did you come here to look around? Huh...?	Прийшов роздивитися? Га...?
+Well, if you're not here for business, you must be here...	Що ж, якщо ти тут не у справах, то, мабуть, ти тут...
+...for PLEASURE.	...для ЗАДОВОЛЕННЯ.
+Hey wait! Come back~!	Гей, стривай! Повернися~!
+Hello~? Nice to meet you, tee hee.	Привіт~? Рада знайомству, хі-хі.
+Did you come to see me? Oh, you're a student!	Ти прийшов до мене? О, ти студент!
+Tee hee, I am the Professor in charge of you, Abecee George.	Хі-хі, я твоя керівниця, професорка Ебесі Джордж.
+So...aren't you happy to be with me, dearie? Aren't you gay? Tee hee~	То... хіба ти не радий бути зі мною, любчику? Хіба не веселий? Хі-хі~
+However, before we get start class, I need you to do me...a favor.	Однак перш ніж почнемо заняття, мені треба, щоб ти зробив мені... послугу.
+Don't be scared, its just an eensy weensy favor. Tee hee~	Не бійся, це крихітна-крихітна послуга. Хі-хі~
+Please bring me ^3355FF30 Stone^000000, that's all.	Будь ласка, принеси мені ^3355FF30 Stone^000000, от і все.
+It's not so hard, isn't it?	Не так уже й важко, правда?
+Why don't you ask a thief pal for help?	Чому б не попросити допомоги в друга-злодія?
+We'll start the class when you bring me those stones~ Tee hee~	Почнемо заняття, коли принесеш мені ці камені~ Хі-хі~
+Oh~ how sweet! You brought them all~ thank you~	О~ як мило! Ти приніс усі~ дякую~
+Oh, can you wait a little bit? I need to do something before we start. Tee hee~	О, можеш трішки зачекати? Мені треба дещо зробити, перш ніж почнемо. Хі-хі~
+Hocus-focus!!	Фокус-покус!!
+Hocus~focus!!	Фокус~покус!!
+Ho~cus~fo~cus!!	Фо~кус~по~кус!!
+Tee hee, you naughty stone~	Хі-хі, неслухняний камінчику~
+Only 3 of them worked for me. Tee hee~	Спрацювали лише 3. Хі-хі~
+Here's my other favor to ask of you. Oh, are those tears of...joy?	Ось моя друга послуга, про яку прошу. О, це сльози... радості?
+Oh, I'm sooo excited too! Tee hee~	Ой, я теж та-а-ак схвильована! Хі-хі~
+I will give you these elemental ores...but...they are not for free.	Я дам тобі ці стихійні руди... але... не задарма.
+Whoa there cowboy! Don't pull out so soon~ Listen, tee hee~	Тпру, ковбою! Не тікай так швидко~ Слухай, хі-хі~
+Please make arrows using these items and bring them to me, pretty please~	Будь ласка, зроби з цих предметів стріли й принеси мені, ну будь ласочка~
+50 ^3355FFCrystal Arrow^000000,	50 ^3355FFCrystal Arrow^000000,
+50 ^3355FFStone Arrow^000000,	50 ^3355FFStone Arrow^000000,
+50 ^3355FFWind Arrow^000000.	50 ^3355FFWind Arrow^000000.
+Ask any of your Archer friends if you know any.	Попроси когось із друзів-лучників, якщо маєш таких.
+I am looking forward to seeing you again, tee hee~	Чекаю на нову зустріч, хі-хі~
+You don't have all the items? And here I was, getting all hot and bothered.	У тебе не всі предмети? А я ж так розпалилася.
+Go on, sweetheart, and hurry baaack~	Іди, серденько, й швидше вертайся~
+I asked you to bring ^3355FF30 Stone^000000.	Я просила принести ^3355FF30 Stone^000000.
+There are many out there, so you won't have too hard a time getting them~ tee hee.	Їх там повно, тож дістати буде не надто важко~ хі-хі.
+Oh~ how sweet! You brought them all~ Oh thank you~	О~ як мило! Ти приніс усі~ О, дякую~
+Well now, let's get down to business. Tee hee~	Ну що ж, перейдімо до справи. Хі-хі~
+I'll say something, and you just write everything down.	Я говоритиму, а ти просто все записуй.
+Don't forget to underline the important sentences~	Не забувай підкреслювати важливі речення~
+Water property magic is sooo strong against the fire property.	Магія стихії Води та-а-ак сильна проти стихії Вогню.
+Just remember those burly, sexay fire fighters, shall we say, putting out that fire with water. Ooh, wet!	Просто згадай тих кремезних, сексі пожежників, що, скажімо так, гасять вогонь водою. Ох, мокро!
+Wind property magic totally dominates the water property! Oh, yes~	Магія стихії Вітру повністю панує над стихією Води! О, так~
+Think of a hot flash, and by that I mean ligntening, striking a lake. Oh, I'm bad!	Уяви гарячий спалах, тобто блискавку, що б'є в озеро. Ох, яка я погана!
+In terms of strength, magic with earth property goes on top of wind property magic! Ho~~	За силою магія стихії Землі бере гору над магією стихії Вітру! Хо~~
+Just think of how the wind passionately beats against the cliffside near the Lookout Point or Lover's Lane. Tee hee~	Просто уяви, як вітер пристрасно б'ється об скелю біля Оглядового майданчика чи Алеї закоханих. Хі-хі~
+Magic with fire property is strong against earth property! Tee hee~	Магія стихії Вогню сильна проти стихії Землі! Хі-хі~
+Just think of burning wood, sprung from the earth, in a cozy fireplace. On the bearskin, in the dark~	Просто уяви, як горять дрова, що виросли із землі, у затишному каміні. На ведмежій шкурі, у темряві~
+...Oh my gosh! Time flies sooo fast!	...Ой лишенько! Час летить та-а-ак швидко!
+Let's call it a day, dear, tee hee~	На сьогодні досить, любчику, хі-хі~
+When you come to the next class, bring ^3355FF1 Holy Water^000000~	На наступне заняття принеси ^3355FF1 Holy Water^000000~
+I hope you have at least one Priest friend. Oh, you don't? Well, it couldn't hurt to get friendly with one.	Сподіваюся, у тебе є хоч один друг-священик. О, немає? Що ж, потоваришувати з одним не завадить.
+What are you doing here, precious...are you trying to fool me? Tee hee~	Що ти тут робиш, скарбе... намагаєшся мене обдурити? Хі-хі~
+I hope you didn't sell the elemental ores I gave you? Naughty naughty~ Don't you know diamonds are a girl's best friend? Tee hee~	Сподіваюся, ти не продав стихійні руди, які я тобі дала? Ай-ай-ай~ Хіба не знаєш, що діаманти — найкращі друзі дівчат? Хі-хі~
+Ask your Archer friend if you have one~ tee hee.	Попроси друга-лучника, якщо маєш такого~ хі-хі.
+Oh~ how sweet! You brought some Holy Water~ thanks honey~	О~ як мило! Ти приніс Holy Water~ дякую, любий~
+Oh righty, we should start class. Tee hee~	О, точно, треба починати заняття. Хі-хі~
+Just Like last time, I will speak and you just write down everything I say.	Як і минулого разу, я говоритиму, а ти просто записуй усе, що я кажу.
+Even if you don't understand, just pretend and go with the flow, alright? Tee hee~	Навіть якщо не розумієш, просто вдавай і пливи за течією, гаразд? Хі-хі~
+Water Magic is weak against wind property! Yes, that's right~	Магія Води слабка проти стихії Вітру! Так, саме так~
+Just remember why you don't keep the electric fan around when you're taking a hot bubble bath. Ooh! So electric!	Просто згадай, чому не тримаєш електровентилятор поруч, коли приймаєш гарячу ванну з піною. Ох! Аж іскрить!
+Magic with the wind property is weak against earth property!	Магія стихії Вітру слабка проти стихії Землі!
+Think of how the wind can't, shall we say, penetrate a mud facial mask~	Уяви, як вітер не може, скажімо так, пробитися крізь грязьову маску для обличчя~
+Magic with earth property is weak against fire property! Tee hee~	Магія стихії Землі слабка проти стихії Вогню! Хі-хі~
+Just think of burning wood, sprung from the earth, in a cozy fireplace. On the be--oh? I said that already? Oh poopy.	Просто уяви, як горять дрова, що виросли із землі, у затишному каміні. На ведме-- ой? Я це вже казала? Ой, халепа.
+Magic with fire property is weak against water property! Yes~	Магія стихії Вогню слабка проти стихії Води! Так~
+When things get flaming hot, it's best to splash things in cold water. Don't you agree~?	Коли стає палко, найкраще хлюпнути холодною водою. Хіба ні~?
+Oh, it's the end of the class~ tee hee.	Ой, заняття закінчилося~ хі-хі.
+So? Do you think you've learned a lot? You can thank me, honey!	Ну? Думаєш, багато навчився? Можеш подякувати мені, любий!
+Well, that's it. You can write your thesis with what I've taught you!	Що ж, от і все. Можеш писати дисертацію з того, чого я навчила!
+Tee hee~ yes! Yes! I am the best teacher in the world! Oh, I am on fire! Tee hee~	Хі-хі~ так! Так! Я найкраща вчителька у світі! Ох, я палаю! Хі-хі~
+Okay, please gather these items so you can write the thesis, dear~ Tee hee~	Гаразд, будь ласка, збери ці предмети, щоб написати дисертацію, любчику~ Хі-хі~
+^3355FF1 Empty Bottle^000000 to keep that Squid Ink from splashing.	^3355FF1 Empty Bottle^000000, щоб Squid Ink не розхлюпалося.
+So get on out there cowboy and hurry back~ Tee hee~	Тож рушай, ковбою, і швидше вертайся~ Хі-хі~
+What are you doing here, precious...are you playing games? Tee hee.	Що ти тут робиш, скарбе... граєшся? Хі-хі.
+Oh, poor dear. Did you already forget what I told you? Do you want me to remind you? Tee hee~	Ох, бідолашний. Ти вже забув, що я казала? Нагадати? Хі-хі~
+^3355FF1 Holy Water^000000,	^3355FF1 Holy Water^000000,
+It couldn't hurt to get friendly with an Aco or Priest...tee hee.	Потоваришувати з аколітом чи священиком не завадить... хі-хі.
+So...do you have the time? I'm kidding, girlfriend!	То... маєш хвилинку? Жартую, подружко!
+Okay~ so its now or never~ tee hee~	Гаразд~ тож зараз або ніколи~ хі-хі~
+I taught you everything I know. Don't be nervous, you'll be okay~	Я навчила тебе всього, що знаю. Не хвилюйся, усе буде добре~
+.....Magic spells are varied into 4 elements such as	.....Закляття поділяються на 4 стихії, як-от
+Water, Earth, Fire and Wind.	Вода, Земля, Вогонь і Вітер.
+Earth, Water, Fire and Wind.	Земля, Вода, Вогонь і Вітер.
+Water, Wind, Earth and Fire.	Вода, Вітер, Земля й Вогонь.
+Each property has an opposing property,	Кожна стихія має протилежну,
+Magic with wind property is strong against water	Магія стихії Вітру сильна проти Води,
+Magic with water property is strong against fire	Магія стихії Води сильна проти Вогню,
+Magic with fire property is strong against earth	Магія стихії Вогню сильна проти Землі,
+Magic with earth property is strong against wind.	Магія стихії Землі сильна проти Вітру.
+However, that does not work on the opposite case 	Однак у зворотному випадку це не діє
+This theory works the same for earth property weapons	Ця теорія так само діє для зброї стихії Землі
+Elemental properties are varied by monster types	Стихії залежать від типів монстрів
+You must be aware of the limit of your ability.	Треба знати межу своїх можливостей.
+You must apply different types of property by the situation or place.	Треба застосовувати різні стихії залежно від ситуації чи місця.
+Red Potion is rumored to taste like strawberries.	Кажуть, Red Potion на смак як полуниця.
+The most adorable NPC is YuPi in Prontera	Наймиліший NPC — YuPi у Prontera
+Red Potion is rumored to be made out of Porings	Кажуть, Red Potion роблять із Poring
+You never know the limits of magic	Межі магії ніколи не відомі
+Merchant Lady in Morroc is also as cute as YuPi.	Торговка в Morroc так само мила, як YuPi.
+Nobody knows why Red Potion tastes like strawberries.	Ніхто не знає, чому Red Potion на смак як полуниця.
+It is not suggested to be too addicted to magic spells.	Не варто надто захоплюватися закляттями.
+If I had a Bunny Band,	Якби в мене був Bunny Band,
+If so, what about the taste of White Potion?	Якщо так, то який на смак White Potion?
+Only pertinent uses of magic, as well as rest	Лише доречне використання магії, а також відпочинок
+I would want to give it to her as a present.	Я б хотів подарувати його їй.
+I can't even imagine the taste.	Навіть уявити не можу цей смак.
+will guarantee you a safe battle.	гарантують тобі безпечний бій.
+Although the Bunny Band best fits the Acolyte class	Хоча Bunny Band найкраще пасує аколітам
+I love this thrilling feeling	Обожнюю це хвилювання
+Forming a party with people of different classes	Група з людей різних професій
+I still wonder if the Bunny Band would be perfect for GOD-POING.	Досі думаю, чи пасуватиме Bunny Band до GOD-POING.
+I won't be able to drink it even if my HP is less than 1.	Я не зможу його випити, навіть якщо HP менше 1.
+is considered the best way to ready for battle.	вважається найкращим способом підготуватися до бою.
+Tee hee, so... are you done with your thesis? What do you think of your work? I think you did fine~	Хі-хі, то... закінчив дисертацію? Що думаєш про свою роботу? Гадаю, ти впорався~
+Don't forget, this is the first and the last time you'll write a thesis, okay? Tee hee~	Не забувай, це перша й остання дисертація, яку ти пишеш, гаразд? Хі-хі~
+Okay, now you can show the dean your thesis~	Гаразд, тепер можеш показати дисертацію декану~
+You're almost there~ tee hee.	Ти майже на місці~ хі-хі.
+What are you still doing here, sweet cheeks? Tee hee~	Що ти досі тут робиш, солоденький? Хі-хі~
+Oh, poor dear. Did you already forget what I told you? Do you want me to remind you? Not a problem, tee hee.	Ох, бідолашний. Ти вже забув, що я казала? Нагадати? Без проблем, хі-хі.
+You are supposed to prepare all of those items, aren't you?	Ти ж маєш підготувати всі ці предмети, так?
+Hurry baaack~! Tee hee~	Швидше вертайся~! Хі-хі~
+What are you doing here, dearie? Don't you want to meet the dean and show him your stuff?	Що ти тут робиш, любчику? Хіба не хочеш зустрітися з деканом і показати йому, що вмієш?
+Take it from me, boys like him won't wait for you forever, tee hee~	Повір мені, такі хлопці не чекатимуть на тебе вічно, хі-хі~
+I know, I know...you wanna play with little ol' me. But you should become a Sage first.	Знаю, знаю... ти хочеш погратися зі мною. Але спершу стань Sage.
+Please hurry up, tee hee.	Будь ласка, поквапся, хі-хі.
+Well well...what do we have here?	Ну-ну... що тут у нас?
+You're not a Sage. Pity, sweet thang like yourself...	Ти не Sage. Шкода, такий солоденький...
+But seeing as you're not here for business, you must be here for...	Але раз ти тут не у справах, то, мабуть, ти тут для...
+...PLEASURE. Wait, where are you going, hon?	...ЗАДОВОЛЕННЯ. Стривай, куди ти, любий?
+[Test Helper]	[Помічник на тесті]
+Welcome to the Sage practical examination hall.	Ласкаво просимо до зали практичного іспиту Sage.
+If you wish to take the test right now, please enter the waiting room.	Якщо хочеш скласти тест зараз, будь ласка, зайди до кімнати очікування.
+If someone is currently taking the test, please wait until that person finishes.	Якщо хтось зараз складає тест, будь ласка, зачекай, поки він закінчить.
+The progression of the test is announced on the entire map. An announcement will be made when the next person is ready to leave the waiting room.	Хід тесту оголошують на всю карту. Коли наступний буде готовий вийти з кімнати очікування, пролунає оголошення.
+The Test takes 5 ~ 10 minutes per each person.	Тест триває 5 ~ 10 хвилин на кожного.
+If you wish to leave the arena, please log out from the game.	Якщо хочеш покинути арену, будь ласка, вийди з гри.
+*sniff sniff*	*шмиг-шмиг*
+The little boy is crying and	Хлопчик плаче, і
+it doesn't look like you're	схоже, тобі не вдасться
+going to be able to stop him.	його заспокоїти.
+Hey, Thank you for helping	Гей, дякую, що допоміг
+me earlier ^_^	мені тоді ^_^
+Excuse me. *sniff*	Вибачте. *шмиг*
+I don't suppose you couldvhelp me?	Ви не могли б мені допомогти?
+Go on...	Розповідай...
+No, I'm busy.	Ні, я зайнятий.
+Waaaaaaaaaaaaaah~	Ва-а-а-а-а-а-а-а-а~
+Well you see, I was doing some	Розумієте, я робив покупки
+shopping for my daddy, who's	для мого тата, він
+an alchemist, and on my way home	алхімік, і дорогою додому
+a thief came and took my shopping!	прийшов злодій і забрав мої покупки!
+I'll get you your stuff.	Я дістану тобі твої речі.
+Awww, that's too bad.	Ох, шкода.
+Really!?	Справді!?
+You'll do that for me?	Ви зробите це для мене?
+Ok, what I need is:	Гаразд, мені потрібно:
+^0000FF- 1 3-Carat Diamond^000000	^0000FF- 1 3-Carat Diamond^000000
+^0000FF- 1 Witherless Rose^000000	^0000FF- 1 Witherless Rose^000000
+^0000FF- 1 Immortal Heart^000000	^0000FF- 1 Immortal Heart^000000
+Please find these things quickly...	Будь ласка, знайдіть ці речі швидше...
+Wow, Thank you so much!	Ого, дуже вам дякую!
+You're so helpful, I think I	Ви так допомагаєте, я, здається,
+know of a few other people	знаю ще кількох людей,
+who could use your help.	яким знадобиться ваша допомога.
+Lead the way.	Веди.
+Umm... Not right now.	Е-е... Не зараз.
+Okay, come back when you change your mind.	Гаразд, приходьте, коли передумаєте.
+Awww... you haven't found all the items yet.	Ох... ви ще не знайшли всіх предметів.
+Remember, it was:	Пам'ятайте, це було:
+Okay, here we go.	Гаразд, рушаймо.
+It seems you have some skill	Схоже, у вас лишилися очки
+points left. I can't warp you	навичок. Я не можу перенести вас
+to my friends until you use them.	до друзів, поки ви їх не витратите.
+[Lost Soul]	[Загублена душа]
+I have said all I have needed to say. Thank you.	Я сказав усе, що мав сказати. Дякую.
+Welcome to the lost plane	Ласкаво просимо до загубленого світу
+This is where souls of	Сюди потрапляють душі
+those who have passed on	тих, хто відійшов,
+go if they have not yet	якщо вони ще не
+let go of what they believe	відпустили того, що, як вони вірять,
+they were meant to do.	мали зробити.
+I am here because I wanted	Я тут, бо хотів
+to protect people with my	захищати людей своїми
+strong arms.	сильними руками.
+Yet they were not strong	Та вони не були досить
+enough to protect myself	сильні, щоб захистити мене
+and those I truly loved...	й тих, кого я справді любив...
+So now I float here in	Тож тепер я ширяю тут
+death, reflecting on the past	у смерті, розмірковуючи про минуле
+and how it could have been	і про те, як усе могло б бути
+different had I been stronger.	інакше, якби я був сильніший.
+But with time I have decided	Але з часом я вирішив,
+that dwelling on the past	що жити минулим
+accomplishes nothing.	нічого не дає.
+Only actions can protect	Лише дії можуть захистити
+those around you.	тих, хто поруч із тобою.
+You seem strong.	Ти, схоже, сильний.
+I shall join you, and add	Я приєднаюся до тебе й додам
+My strength to yours so	свою силу до твоєї, щоб
+that you might protect others.	ти міг захищати інших.
+Thank you for hearing me out.	Дякую, що вислухав мене.
+I have said all I have	Я сказав усе, що мав
+needed to say. Thank you.	сказати. Дякую.
+Please talk to the others first.	Будь ласка, спершу поговори з іншими.
+It seems that you already know where you are.	Схоже, ти вже знаєш, де ти.
+to cure the sick an injured	лікувати хворих і поранених
+with my herbs and potions.	своїми травами й зіллями.
+But I was inexperienced	Але я була недосвідчена
+and accidentally mixed	й випадково змішала
+ingrediants I should not have...	інгредієнти, яких не слід було...
+Those I was trying to save,	Ті, кого я намагалася врятувати,
+myself, and families in the	я сама й сім'ї
+close vicinity all in flames	поблизу — усі згоріли
+because of my incompetance.	через мою некомпетентність.
+I've spent years here furious	Я провела тут роки, люта
+at myself for making that one	на себе за ту одну
+simple mistake.	просту помилку.
+Sure, lots of people make	Звісно, багато хто
+mistakes, but seldom on that scale.	помиляється, але рідко так масштабно.
+And so I shall join you, so as to	Тож я приєднаюся до тебе, щоб
+be a guiding voice, reminding you	бути голосом-провідником, що нагадує тобі,
+that you should always prethink	що завжди треба наперед обмірковувати
+your own actions.	власні дії.
+I guess it's time for my story...	Мабуть, час для моєї історії...
+Study. Study. Study.	Вчитися. Вчитися. Вчитися.
+All I ever did was study.	Я тільки й робив, що вчився.
+Oh! The things I learnt.	О! Чого я тільки не дізнався.
+My vocabulary was larger than	Мій словниковий запас був більший
+others, I new the names of all	за інших, я знав назви всіх
+the local plants, I even helped	місцевих рослин, навіть допомагав
+in the writing of the code for	писати код для
+the AI Guardian, Apocolypse.	ШІ-вартового Apocalypse.
+But in all my time studying	Але за весь час навчання
+I never made any time for	я ніколи не знаходив часу для
+friends, and never spent any	друзів і ніколи не проводив
+time with my family.	часу з родиною.
+It wasn't until one day when I got sick from lack of sleep and	Лише одного дня, коли я захворів від недосипу й
+no one came to my aid, that I realised just how lonely I was.	ніхто не прийшов на допомогу, я зрозумів, який самотній.
+So I wish to join with you.	Тож я хочу приєднатися до тебе.
+I shall be that gentle reminder	Я буду тим лагідним нагадуванням,
+that no matter how important	що хоч би яке важливе
+something is to you, you must	щось для тебе було, ти маєш
+always make time for friends and family.	завжди знаходити час для друзів і родини.
+So you have listened to the tales of my friends?	То ти вислухав історії моїх друзів?
+They aren't bad people they've just been depressed for so very long.	Вони не погані люди, просто дуже довго були в зневірі.
+But they seem to have renewed vigour since they talked to you.	Але після розмови з тобою в них, схоже, з'явилися нові сили.
+I haven't seen them this lively ever.	Я ще ніколи не бачив їх такими жвавими.
+You seem to have a gift with people, so with your permisson,	Схоже, ти маєш хист до людей, тож із твого дозволу
+I would like to make you a Soul Linker.	я хотів би зробити тебе Soul Linker.
+Very Well then.	Що ж, добре.
+You are now a Soul Linker.	Тепер ти Soul Linker.
+Please try to help others.	Будь ласка, намагайся допомагати іншим.
+If you change your mind come and talk to me.	Якщо передумаєш, приходь поговорити зі мною.
+[Assassin Cross]	[Assassin Cross]
+Congratulations...	Вітаю...
+Honor to	Шана
+the warriors.	воїнам.
+We are the warriors	Ми воїни
+of the desert. Nobody	пустелі. Ніхто
+looks down upon us.	не дивиться на нас зверхньо.
+Nobody...	Ніхто...
+The world needs you...	Світ потребує тебе...
+More than ever.	Більше, ніж будь-коли.
+I ask that you continue to live in the shadows, but as an even greater Assassin with a new appearance.	Прошу тебе й далі жити в тіні, але вже як іще величніший Assassin у новій подобі.
+Will you become	Чи станеш ти
+an Assassin Cross?	Assassin Cross?
+When you are	Коли будеш
+ready, come back.	готовий, повертайся.
+learned everything	вивчив усе,
+that you can.	що можеш.
+Use all your	Витрать усі
+Skill Points	очки навичок
+and then come back.	і повертайся.
+As an Assassin Cross,	Сподіваюся, як Assassin Cross
+I hope that you fight for a brighter future within the darkness.	ти боротимешся за світле майбутнє в темряві.
+Honor to the warriors.	Шана воїнам.
+[High Priest]	[High Priest]
+Through the power	Силою
+of holiness, may we	святості хай ми
+find peace, strength	знайдемо мир, силу
+and protection. Deliver	й захист. Збав
+us from the forces of evil...	нас від сил зла...
+Our world is in	Наш світ
+need of people of	потребує людей
+talent and conviction.	таланту й переконань.
+Please continue your	Будь ласка, продовжуй
+good works as an even	свої добрі справи як іще
+greater hero of holiness...	величніший герой святості...
+to become a High Priest?	стати High Priest?
+As a High Priest,	Сподіваюся, як High Priest
+I hope you will guide	ти поведеш
+others upon the path	інших шляхом
+to holiness...	святості...
+[High Wizard]	[High Wizard]
+We High Wizards have	На нас, High Wizard, лежить
+the responsibility of	відповідальність
+using our destructive magic	використовувати руйнівну магію
+for the right purposes.	для правильних цілей.
+A lifetime of training	Щоб стати High Wizard,
+is required before becoming	потрібне навчання
+a High Wizard. Can you imagine	всього життя. Уявляєш,
+what would happen if our power	що сталося б, якби наша сила
+was placed in the wrong hands?!	потрапила в погані руки?!
+It is time.	Час настав.
+And Rune-Midgard has	І Rune-Midgard
+need of those who can	потребує тих, хто
+wield the strongest of magic...	володіє найсильнішою магією...
+become a High Wizard?	стати High Wizard?
+As a High Wizard,	Сподіваюся, як High Wizard
+I hope use you use	ти використаєш
+your powers to bring	свою силу, щоб принести
+peace to the oppressed.	мир пригнобленим.
+[Lord Knight]	[Lord Knight]
+We Knights have an	На нас, лицарях, лежить
+awesome responsibility...	величезна відповідальність...
+To serve and protect.	Служити й захищати.
+Even at the cost	Навіть ціною
+of our own lives,	власного життя
+we must safeguard the	ми маємо берегти
+well being of our comrades.	добробут товаришів.
+Your time has come!	Твій час настав!
+The world still needs you.	Світ досі потребує тебе.
+Please continue your life	Будь ласка, продовжуй жити
+as a hero with a new appearance.	як герой у новій подобі.
+to become a Lord Knight?	стати Lord Knight?
+When you're ready,	Коли будеш готовий,
+It is still possible for you to learn more skills. Please use	Ти ще можеш вивчити навички. Будь ласка, витрать
+all of your remaining Skill Points before returning to me.	усі лишені очки навичок, перш ніж повертатися до мене.
+As a Lord Knight,	Сподіваюся, як Lord Knight
+I hope that you will be	ти будеш
+at the forefront of battle,	на передовій бою
+and lead your allies to victory!	й поведеш союзників до перемоги!
+[Sniper]	[Sniper]
+One shot.	Один постріл.
+One kill.	Одне вбивство.
+It's not so hard	Це не так важко,
+once you develop the	коли виробиш
+vision for that style	бачення такого стилю
+of battling.	бою.
+The world is in	Світ
+need of mighty Bowmen	потребує могутніх лучників,
+like you. Are you ready for	як ти. Чи готовий ти до
+the awesome responsibility?	цієї величезної відповідальності?
+Are you willing to	Чи готовий ти
+take the next step and	зробити наступний крок і
+become a Sniper?	стати Sniper?
+As a Sniper, I hope	Сподіваюся, як Sniper
+that the minions of evil	ти не даси прислужникам зла
+will never be safe so	почуватися в безпеці,
+long as they are in	поки вони
+your sight!	в тебе на прицілі!
+[MasterSmith]	[MasterSmith]
+The pinnacle	Вершина
+of craftsmanship.	майстерності.
+That's the work of	Ось робота
+a MasterSmith.	MasterSmith.
+Once you're the	Ставши
+the best of the best,	найкращим з найкращих,
+you begin forging with	ти куєш із
+the goal of discovering	метою відкрити
+new and better ways of	нові й кращі способи
+crafting...	ремесла...
+The time has come!	Час настав!
+Our world needs brave,	Наш світ потребує сміливих,
+hard-working adventurers	працьовитих шукачів пригод,
+like you...	як ти...
+become a MasterSmith?	стати MasterSmith?
+As a MasterSmith,	Сподіваюся, як MasterSmith
+I hope you will forge	ти викуєш
+a path towards a brighter	шлях до світлого
+future for Rune-Midgard.	майбутнього Rune-Midgard.
+[Champion]	[Champion]
+Skill.	Вміння.
+Speed.	Швидкість.
+Strength.	Сила.
+Agility.	Спритність.
+A Champion can	Champion може
+benefit from all	мати користь від усього
+these things. But	цього. Але
+one can only master	за життя можна опанувати
+so much in life...	лише стільки...
+It's time.	Час настав.
+Time for great heroes	Час великим героям
+to stand up against the	стати проти
+forces of evil which plague	сил зла, що тероризують
+the world of Rune-Midgard!	світ Rune-Midgard!
+to become a Champion?	стати Champion?
+Live as a Champion,	Живи як Champion
+and bring light into	і неси світло
+the world through the	у світ
+strength of your fists.	силою своїх кулаків.
+sing a song with me?	заспіваєш зі мною пісню?
+Sha la la la la~	Ша-ла-ла-ла-ла~
+The dreary world	Похмурий світ
+of mortals is in need	смертних потребує
+of more cheerful song.	веселіших пісень.
+Will you bring it to them	Чи принесеш ти їх
+and turn the tide in the	і переломиш хід
+battle against evil?	битви проти зла?
+Will you do this	Чи зробиш ти це
+for Rune-Midgard...	для Rune-Midgard...
+As a Minstrel?	як Minstrel?
+As a Minstrel, your	Як Minstrel ти
+your songs will bring	своїми піснями принесеш
+hope to your allies, and	надію союзникам і
+desperation to your foes.	відчай ворогам.
+[Biochemist]	[Biochemist]
+It's strange that	Дивно, що
+someone like me is here.	хтось, як я, тут.
+But even someone skilled	Але навіть знавець
+in the ways of science	науки
+can manage to be a hero.	може стати героєм.
+In this instance,	У цьому випадку
+it's not necessarily	місце у Valhalla мені здобули
+the means I've used, but	не так засоби, якими я
+the ends for which I've	користувався, як цілі, за які я
+fought that earned me	боровся, — от що здобуло мені
+a place in Valhalla...	місце у Valhalla...
+We need more geniuses	Нам потрібно більше геніїв,
+like you on Rune-Midgard.	як ти, у Rune-Midgard.
+become a Biochemist?	стати Biochemist?
+As a Biochemist,	Сподіваюся, як Biochemist
+I hope you use your	ти використаєш свої
+vast knowledge for the	величезні знання для
+right purposes.	правильних цілей.
+Ah, have you come to	А, ти прийшов
+retrieve the memories	повернути втрачені
+lost to you? Yes, you	спогади? Так, ти,
+must be here for the	мабуть, тут по
+secrets of life that	таємниці життя, що
+were once yours...	колись були твоїми...
+Close your eyes and	Заплющ очі й
+put your mind at rest.	заспокой розум.
+We will return to your	Ми повернемося в твоє
+past to recollect the	минуле, щоб зібрати
+fragments of your lost	уламки твоїх втрачених
+When you open your eyes,	Коли розплющиш очі,
+you will clearly remember	ти чітко пам'ятатимеш
+the secret of life. You will	таємницю життя. А ще
+also remember the weight of	згадаєш тягар
+responsibility in using these	відповідальності за використання цих
+secrets for the right ends...	таємниць для правильних цілей...
+Open your eyes...	Розплющ очі...
+Now that you have	Тепер, коли ти
+remembered how to	згадав, як
+create artificial life, I only	створювати штучне життя, я лише
+ask that you treat all of your	прошу ставитися до всіх
+creations with respect.	своїх творінь із повагою.
+If you wish to	Якщо захочеш
+retrieve your lost	повернути втрачені
+memories, please	спогади, будь ласка,
+come back to me.	повертайся до мене.
+The secret to creating	Таємниця створення
+life is no trifling thing...	життя — не дрібниця...
+[Gypsy]	[Gypsy]
+Move left,	Крок ліворуч,
+move right~!	крок праворуч~!
+And step...!	І крок...!
+Dancing can be	Танець може бути
+more than a hobby.	більшим, ніж хобі.
+For me, it's a way of life~	Для мене це спосіб життя~
+The land of Rune-Midgard	Земля Rune-Midgard
+is in need of talented women	потребує талановитих жінок,
+to subtly change the balances	щоб тонко змінювати рівновагу
+in the battle between good	в битві між добром
+and evil.	і злом.
+to take up this role,	взяти на себе цю роль
+and become a Gypsy?	й стати Gypsy?
+As a Gypsy, I know	Як Gypsy, я знаю,
+that your performances	твої виступи
+sway the hearts of all	зворушать серця всіх,
+those who will be watching...	хто дивитиметься...
+[Paladin]	[Paladin]
+Do not forget	Не забувай,
+that the Holy War	що Свята війна
+is fast approaching!	швидко наближається!
+We must ready ourselves!	Ми маємо підготуватися!
+May the light of justice	Хай світло справедливості
+always brighten our path!	завжди осяює наш шлях!
+The Holy War will	Свята війна
+be upon us before we	настане раніше, ніж ми
+know it. More than ever,	встигнемо озирнутися. Більше, ніж будь-коли,
+we have need of strong men	нам потрібні сильні чоловіки
+and women to fight for what	й жінки, щоб боротися за те, що
+is good and right.	добре й правильно.
+Will you fight on	Чи битимешся ти
+the side of righteousness	на боці праведності
+as a Paladin?	як Paladin?
+As a Paladin, I hope	Сподіваюся, як Paladin
+you will protect those	ти захищатимеш тих,
+weaker than you, and bring	хто слабший за тебе, і принесеш
+us victory in the upcoming	нам перемогу в прийдешній
+war between good and evil.	війні між добром і злом.
+It takes a lifetime...	Це займає ціле життя...
+Literally a lifetime	Буквально ціле життя,
+to amass the knowledge	щоб накопичити знання,
+necessary to become	потрібні, щоб стати
+a Scholar...	Scholar...
+It's overwhelming.	Це приголомшує.
+The more you learn, the	Що більше дізнаєшся,
+more you discover what	то більше відкриваєш,
+else you don't know.	чого ще не знаєш.
+There's no end to the	Навчанню немає
+process of learning...	кінця...
+Rune-Midgard doesn't	У Rune-Midgard
+have enough Scholars to	бракує Scholar, щоб
+help usher in a new age	відкрити нову добу
+of prosperity. The	процвітання.
+world needs you...	Світ потребує тебе...
+Will you take this	Чи візьмеш ти цю
+awesome responsibility?	величезну відповідальність?
+Will you serve Rune-Midgard	Чи служитимеш Rune-Midgard
+as a Scholar?	як Scholar?
+As a Professor, I hope	Сподіваюся, як Professor
+that you will take an	ти візьмеш
+active part in bringing	активну участь у тому, щоб нести
+the light of knowledge	світло знань
+where there is darkness.	туди, де темрява.
+[Stalker]	[Stalker]
+It's tough	Важко
+being a hero	бути героєм
+and being shady,	і водночас темною конячкою,
+untrustworthy,	ненадійним,
+sneaky...	підступним...
+But when the	Але коли
+going gets rough	стає скрутно,
+my pals know they	мої друзі знають, що
+can count on me.	можуть на мене покластися.
+I need them and	Вони потрібні мені, а
+they need me.	я — їм.
+This world needs	Цьому світу потрібно
+more heroes who are	більше героїв, готових
+willing to walk the line	ходити по межі
+between order and lawlessness.	між порядком і беззаконням.
+to join the ranks	стати до лав
+of the sneakiest of	найпідступніших
+warriors? Are you ready	воїнів? Чи готовий ти
+to become a Stalker?	стати Stalker?
+As a Stalker, I hope	Сподіваюся, як Stalker
+you stab the right people	ти битимеш у спину
+in the back. Banish the	тих, кого треба. Виганяй
+wicked using their own	лиходіїв їхніми ж
+dastardly methods!	підлими методами!
+[Valkyrie]	[Valkyrie]
+to Valhalla,	до Valhalla,
+the Hall of Honor.	Зали Шани.
+yourself comfortable	Почувайся як удома,
+while you are here.	поки ти тут.
+Honor to the warriors!	Шана воїнам!
+You will now end	Тепер ти завершиш
+your present life and	нинішнє життя й
+begin an entirely new life.	почнеш зовсім нове.
+There are a few things you must	Перш ніж почнемо, ти маєш
+do before we start. You must	зробити кілька речей. Спершу
+first empty your mind and body.	очисти розум і тіло.
+Honor comes when you abandon	Шана приходить, коли відкидаєш
+all your selfish desires...	усі егоїстичні бажання...
+You cannot take anything with you to the next life. Your items, pets and Pushcart all have to be left behind. Your zeny you may keep.	У наступне життя нічого не візьмеш. Предмети, улюбленців і Pushcart доведеться залишити. Zeny можеш зберегти.
+When you are ready	Коли будеш готовий,
+please return to me,	будь ласка, повертайся до мене,
+I see you've already	Бачу, ти вже
+released yourself from	звільнився від
+all worldy attachments,	усіх земних прив'язаностей,
+That's an admirable attitude for an adventurer such as yourself. Honor comes when you abandon all personal desires for the sake of mankind.	Гідне захоплення ставлення для такого шукача пригод, як ти. Шана приходить, коли відкидаєш усі особисті бажання заради людства.
+Hmm... I sense that you have	Гм... Я відчуваю, що в тебе є
+some lingering attachment or	якась прив'язаність чи
+unfinished business in your	незавершена справа в
+current life. Take care of that,	нинішньому житті. Владнай це
+and bring closure to your present life.	й заверши нинішнє життя.
+Now, let me remove all	Тепер дозволь мені стерти всі
+of your present memories...	твої нинішні спогади...
+However, you will be able to	Однак ти зможеш
+remember the most honorable	пам'ятати найславетніші
+moments of this life.	миті цього життя.
+With one,	На раз
+I will ask the	я попрошу
+goddess Urd to remove	богиню Урд стерти
+all of your present	всі твої нинішні
+memories.	спогади.
+With two,	На два —
+goddess Verdani to keep	богиню Верданді зберегти
+and record the most honorable moments of your present life.	й записати найславетніші миті твого нинішнього життя.
+With three,	На три —
+goddess Skuld to	богиню Скульд
+guide you to your	провести тебе до
+next life.	наступного життя.
+One...	Раз...
+Two......	Два......
+And Three.	І три.
+You are now reborn	Тепер ти відроджений
+into a brand new life.	у зовсім нове життя.
+Please take these small gifts	Будь ласка, візьми ці скромні дарунки
+in preparation for your new adventures.	для підготовки до нових пригод.
+I wish that the release the goddess Urd has granted you proves to be a blessing. I hope that the memories Verdandi has recorded will always honor you.	Хай звільнення, яке дарувала тобі богиня Урд, стане благословенням. Сподіваюся, спогади, записані Верданді, завжди даруватимуть тобі шану.
+And I pray that the new life to which the goddess Skuld will guide you will be even more honorable than your last.	І молюся, щоб нове життя, до якого тебе проведе богиня Скульд, було ще славетнішим за минуле.
+Unfortunately, you have not yet been invited here. I ask you to leave immediately. Honor to the warriors!	На жаль, тебе сюди ще не запрошували. Прошу негайно піти. Шана воїнам!
+Welcome to the Library of the Schweicherbil Magic Academy.	Ласкаво просимо до бібліотеки Магічної академії Schweicherbil.
+I assume you have come here	Гадаю, ти прийшов
+to read the 'Book of Ymir.'	почитати «Книгу Іміра».
+Unfortunately, the original copy of the book has been damaged over time. We currently only allow the public to view a copy of the book.	На жаль, оригінал книги з часом пошкодився. Нині відвідувачам дозволено переглядати лише копію.
+Also, in order to preserve the original 'Book of Ymir,' we have decided to accept donations from people who wish to read the copy we have provided.	Також, щоб зберегти оригінал «Книги Іміра», ми вирішили приймати пожертви від охочих прочитати надану копію.
+The suggested	Рекомендована
+donation amount is	сума пожертви —
+1,285,000 zeny.	1 285 000 zeny.
+Donate.	Пожертвувати.
+Thank you, your donation will be used for a good cause. You may	Дякуємо, вашу пожертву буде використано на добру справу. Тепер
+now go in and read the book.	можете зайти й прочитати книгу.
+Unfortunately, you don't seem to possess enough zeny at the moment. Please check your funds and come back again.	На жаль, схоже, зараз у вас бракує zeny. Будь ласка, перевірте кошти й приходьте знову.
+Take your time, and	Не поспішайте й
+enjoy your travels.	насолоджуйтеся подорожами.
+Once again, thank you for your generous donation. Feel free to read a carbon copy of the 'Book of Ymir' at your leisure.	Ще раз дякуємо за щедру пожертву. Можете будь-коли прочитати копію «Книги Іміра».
+Here, we have a countless number of books. Please take your time and look around.	Тут у нас незліченно книжок. Будь ласка, не поспішайте й роздивляйтеся.
+[The Book of Ymir]	[Книга Іміра]
+...The entrance to the Hall of Honor is open to anyone who has moved forward into their next life. It is there to help heroes decide what they want to do, and can lead them to anywhere in this world.	...Вхід до Зали Шани відкритий кожному, хто перейшов у наступне життя. Вона допомагає героям вирішити, чого вони прагнуть, і може привести їх куди завгодно в цьому світі.
+In the Hall of Honor, everything is prepared for heroes. It is rumored that any wish that cannot be fulfilled in our reality can be realized in the Hall of Honor.	У Залі Шани для героїв приготовано все. Кажуть, будь-яке бажання, що не може здійснитися в нашій реальності, можна втілити в Залі Шани.
+Continue reading.	Читати далі.
+There is a forgotten path which leads to the Hall of Honor, the closest place to the heavens. The ordinary will never discover this place...	Є забутий шлях, що веде до Зали Шани — найближчого до небес місця. Звичайні люди ніколи не знайдуть цього місця...
+...Therefore, ancient heroes were	...Тож давні герої
+always in anguish, knowing that	завжди мучилися, знаючи, що
+eventually, they were mortal and	зрештою вони смертні й
+would pass from this realm...	покинуть цей світ...
+There were no documents,	Не було жодних документів,
+songs, or remaining folklore that had any information on life after death. However, I recently uncovered an old scroll	пісень чи переказів, що мали б бодай якісь відомості про життя після смерті. Однак нещодавно я знайшов старий сувій
+about Valkyrie...	про Valkyrie...
+Valkyrie...	Valkyrie...
+The legendary	Легендарний
+guardian angel.	ангел-охоронець.
+Angel of Ragnarok.	Ангел Рагнарьоку.
+Adventurers of great strength	Шукачів пригод великої сили
+and bravery will be lead by	й хоробрості Valkyrie
+Valkyrie to Valhalla, the Hall	поведе до Valhalla, Зали
+of Honor. There, they will be	Шани. Там їм
+given a new life.	дадуть нове життя.
+Reborn, they will live again as	Відроджені, вони житимуть знову як
+even greater heroes that will	ще величніші герої, що
+brighten the world. Bodies that	осяють світ. Виснажені
+were exhausted will be filled	тіла сповняться
+with energy...	силою...
+And their souls will be given abilities with the heart of Ymir. However, the heart of Ymir was totally destroyed and scattered all over the world after the battle for Rune-Midgarts.	А їхні душі отримають здібності із серцем Іміра. Однак серце Іміра було вщент зруйноване й розкидане по всьому світу після битви за Rune-Midgarts.
+I have found a small amount of	За дуже довгий час я знайшов
+Ymir heart pieces over a long	невелику кількість уламків
+long period of time. But I can't	серця Іміра. Але я не можу
+confirm if the story of Valkyrie	підтвердити, що історія про Valkyrie
+and Valhalla is true just	й Valhalla правдива, лише
+through scientific tests.	науковими дослідами.
+So, I am leaving this record in hope that someone in the future	Тож я залишаю цей запис у надії, що хтось у майбутньому
+can confirm that Valkyrie and Valhalla actually exist...	підтвердить, що Valkyrie й Valhalla справді існують...
+[The book of Ymir]	[Книга Іміра]
+Let the heroes live new lives	Хай герої живуть новим життям,
+so they can protect the world	щоб захищати світ
+from danger. And then...	від небезпеки. А тоді...
+Honors to the warriors!	Шана воїнам!
+Please refrain	Будь ласка, утримайтеся
+from touching any	від дотику до будь-яких
+of the exhibitions.	експонатів.
+Honorable one,	Шановний,
+which place do you wish to go?	куди бажаєте вирушити?
+[Fabian]	[Фабіан]
+Man... When you travel all around	Ех... Коли мандруєш по всьому
+the world, you'll hear of some	світу, наслухаєшся всякої
+crazy things.	маячні.
+Once, I heard that there are Cards	Якось я чув, що є карти,
+which contain the power of	які містять силу
+monsters. If someone happens to get	монстрів. Якщо комусь пощастить
+their hands on a card, they'll be	дістати таку карту, він
+able to use that monster's power.	зможе використовувати силу того монстра.
+I'm guessing it's some sort of fad	Мабуть, це якась мода
+or scam, where they make you	чи шахрайство, де тебе змушують
+collect all the cards or whatever.	збирати всі карти чи щось таке.
+I mean, how can a card really hold	Ну як карта може містити
+the power of a monster?!	силу монстра?!
+Seriously...	Серйозно...
+[Steiner]	[Штайнер]
+Oh...!	О...!
+Welcome to Alberta,	Ласкаво просимо до Alberta,
+young adventurer!	юний шукачу пригод!
+Pardon me if I seem distracted.	Вибач, якщо я неуважний.
+I'm milling about, trying to	Я никаю туди-сюди, намагаючись
+make a plan.	скласти план.
+a store in Geffen that sells	крамниця в Geffen, що продає
+armour that is resistant to magic.	броню, стійку до магії.
+If I buy a lot of them in bulk,	Якщо куплю їх багато оптом,
+and then resell them here for a	а тоді перепродам тут
+higher price...	дорожче...
+[Chad]	[Чад]
+People say the legendary weapon	Кажуть, легендарна зброя
+Gungnir never misses its target. I	Gungnir ніколи не схибить.
+wonder if it's possibly true...	Цікаво, чи це правда...
+People also say that babies are	А ще кажуть, що дітей
+assembled by the storks before	збирають лелеки перед
+delivery, girls dig guys who act	доставкою, дівчатам подобаються хлопці,
+like jerks, and that Santa Claus	що поводяться як покидьки, і що Санта Клаус
+exists! But only in Lutie.	існує! Але лише в Lutie.
+I wonder...	Цікаво...
+If any of that	Чи може щось із цього
+is possibly	бути
+true...	правдою...
+[Fisk]	[Фіск]
+Ahoy mate,	Агов, друже,
+where'd ya	куди хочеш
+wanna go?	вирушити?
+Sunken Ship -> 250 zeny.	Sunken Ship -> 250 zeny.
+Izlude Marina -> 500 zeny.	Пристань Izlude -> 500 zeny.
+Never mind.	Не треба.
+Hey now, don't try to cheat me!	Гей, не намагайся мене надурити!
+I said 250 zeny!	Я сказав 250 zeny!
+Ain't no way yer getting there	Туди ти ніяк не потрапиш,
+without the 500 zeny first!	поки не заплатиш 500 zeny!
+Alright...	Гаразд...
+Landlubber.	Сухопутний щур.
+So you wanna head back to the	То хочеш назад на
+mainland in Alberta, eh?	материк, до Alberta, га?
+Yes please.	Так, будь ласка.
+I changed my mind.	Я передумав.
+[Deagle]	[Дігл]
+*^CCCCCCHiccup^000000*	*^CCCCCCГик^000000*
+Wh-what are you	Ч-чого ти
+staring at? Get lost!!	витріщився? Геть!!
+Say nothing.	Промовчати.
+Leave him alone.	Дати йому спокій.
+Hahahahaha *^CCCCCChiccup^000000*... You've got	Ха-ха-ха-ха-ха *^CCCCCCгик^000000*... А ти
+some nerve. I may look worthless	зухвалий. Може, зараз я
+now, but I used to be a sailor on	й нікчема, але колись я був матросом на
+the 'Going Mary.'	«Going Mary».
+Never heard of it.	Ніколи не чув.
+Really? No kidding!	Справді? Не може бути!
+Never heard of it?! Everybody knows	Ніколи не чув?! Усі знають
+th'notorious pirate ship 'Going	сумнозвісний піратський корабель «Going
+Mary!' *^CCCCCCHiccup~^000000*	Mary»! *^CCCCCCГик~^000000*
+Ah~ The ol'days. If only... if only	Ах~ Старі добрі часи. Якби ж... якби ж
+we hadn't run into that	ми не потрапили в ту
+STORM... *^CCCCCChiccup^000000*	БУРЮ... *^CCCCCCгик^000000*
+AH~ Captain. I miss our cap'n more	АХ~ Капітане. Я сумую за нашим капітаном
+than anything... No foe survived	понад усе... Жоден ворог не вижив
+before cap'n's sword.	перед мечем капітана.
+That's right! NOBODY meshes with	Саме так! НІХТО не зв'язується з
+the crew of the 'Going Mary!' And	командою «Going Mary»! І
+nobody can beat our cap'n in a	ніхто не переможе нашого капітана
+sword fight!	на мечах!
+CAPTAIN~!!! *^CCCCCCHICCUP~^000000* He would	КАПІТАНЕ~!!! *^CCCCCCГИК~^000000* Він
+swing his sword like this, then	замахувався мечем отак, а тоді,
+THEN!!	ТОДІ!!
+The bastard the captain was	Гада, з яким бився капітан,
+fighting, and anyone of his friends	і будь-кого з його друзів
+near him, were surrounded in	поруч охоплювало
+flame!	полум'я!
+Man, that sword must have had some	Ех, той меч, мабуть, мав якусь
+sort of mysterious power, or the	таємничу силу, або
+captain was just that good...!	капітан був просто такий вправний...!
+Phew~~ *^CCCCCCSob^000000* *^CCCCCCSob...^000000* God, I miss	Фух~~ *^CCCCCCСхлип^000000* *^CCCCCCСхлип...^000000* Боже, я сумую за
+everyone! Now I'm depressed!	всіма! Тепер мені сумно!
+Please, go away now.	Будь ласка, іди вже.
+That's right!	Саме так!
+Go AWAY~	ГЕТЬ~
+[Shakir]	[Шакір]
+We Merchants have our own	Ми, торговці, маємо власну
+negotiating skill when we sell	навичку торгу, коли продаємо
+goods. This skill can get us more	товари. Ця навичка дає нам більше
+money than when other people sell	грошей, ніж коли продають інші
+goods.	люди.
+It's more than just yelling 'You'll	Це більше, ніж просто кричати «Вам
+have to give more money please!'	доведеться дати більше грошей, будь ласка!»
+You need to have charisma, and	Треба мати харизму й
+master rhetoric!	володіти риторикою!
+We can get up to 24% more zeny	Ця неймовірна навичка дає нам до 24%
+with this incredible skill. But	більше zeny. Але
+remember to train hard to acquire	пам'ятай: щоб її здобути, треба наполегливо
+it!	тренуватися!
+We Merchants can	Ми, торговці, можемо
+open roadside stands	відкривати придорожні лотки,
+to do business.	щоб торгувати.
+With the Discount skill, we can buy	З навичкою Discount ми можемо купувати
+goods really cheap from the stores	товари дуже дешево в крамницях
+in towns and load them into the	міст і вантажити їх у
+cart we rent.	орендований візок.
+Then afterwards, we can travel	А потім можемо мандрувати
+anywhere, and sell our goods to	куди завгодно й продавати товари,
+make a profit!	отримуючи прибуток!
+This way, business is more	Так торгувати
+convenient and safe. Don't fall	зручніше й безпечніше. Не засни,
+asleep, although it's too easy to	хоча це надто легко
+do that.	зробити.
+[Sonya]	[Соня]
+You know those lazy looking bears	Знаєш тих лінивих на вигляд ведмедів,
+that live in the forest on the way	що живуть у лісі дорогою
+to Payon?	до Payon?
+Just for fun, I threw a rock at it	Задля забави я кинула в одного камінь,
+and all of a sudden it rushed at me!	і раптом він кинувся на мене!
+I was soooooo scared, I started to	Я та-а-ак злякалася, почала
+run away, then BAM!!!	тікати, а тоді БАХ!!!
+It ran into a low tree branch and	Він врізався в низьку гілку
+knocked itself out! I swear, I'll	й знепритомнів! Клянуся, я
+never provoke an animal for fun	більше ніколи не дражнитиму тварин
+Hey, you know, this one time I was	Гей, знаєш, якось я
+walking through the forest and I	йшла лісом і
+saw this little green stem moving	побачила маленьке зелене стебельце, що
+around.	ворушилося.
+I went to see what it was and when	Я підійшла подивитися, що це, і коли
+I went to touch it, the stem	хотіла торкнутися, стебельце
+actually slapped my hand!	ляснуло мене по руці!
+It startled me, so I jumped back a	Я злякалася, відскочила
+bit and then I realised it wasn't a	трохи й зрозуміла, що це не
+stem, but a very small animal.	стебельце, а дуже маленька тваринка.
+I was lucky I didn't upset it. Even	Мені пощастило, що я її не розлютила. Навіть
+the smallest animal can be	найменша тваринка може бути
+dangerous if angered.	небезпечною, якщо її розлютити.
+I once saw a pack of wolves take on	Якось я бачила, як зграя вовків напала на
+one of those huge, lazy bears!	одного з тих величезних лінивих ведмедів!
+Wolves are much more cooperative	Вовки набагато дружніші,
+than they may seem. If one of them	ніж здається. Якщо на одного з них
+is attacked, then any nearby wolves	нападуть, усі вовки поблизу
+will run to help.	кинуться на допомогу.
+I'd think twice if you ever want to	Я б двічі подумала, перш ніж
+fight one when others of its kind	битися з одним, коли поруч є його
+are around. Be careful: don't get	родичі. Обережно: не дай
+ganged up on!	накинутися на тебе гуртом!
+[Grandmother Alma]	[Бабуся Альма]
+Some time ago,	Колись давно
+a derelict ship	покинутий корабель
+drifted into	прибило до
+Alberta harbour.	гавані Alberta.
+Hoping to save any survivors, some	Сподіваючись врятувати вцілілих, дехто
+of the townspeople ventured into	з городян наважився зайти
+the ship. However, they all ran out	на корабель. Але всі вибігли
+terrified, saying that corpses were	нажахані, кажучи, що всередині
+walking around inside the ship.	ходять мерці.
+The ship was also packed with	А ще корабель кишів
+dangerous marine organisms, and	небезпечними морськими істотами, і
+they couldn't get inside, even if	туди не можна було зайти, навіть якби
+they wanted to.	хотіли.
+We couldn't do anything about that	Ми нічого не могли вдіяти з тим
+ominous looking ship, and just left	зловісним кораблем і просто лишили
+it as it was. Nowadays, exploration	його як є. Нині
+teams try to enter that ship and	дослідницькі загони намагаються зайти на корабель і
+wipe out its monsters.	знищити його монстрів.
+So it might be a good experience	Тож для такої молодої людини, як ти,
+for a young person like yourself to	це може бути добрий досвід —
+be a recruit. But, it's still not	стати новобранцем. Але все ж
+worth risking your life if you're	не варто ризикувати життям, якщо ти
+not strong enough.	недостатньо сильний.
+[Paul]	[Пол]
+Good day~	Добрий день~
+Would you like	Бажаєте
+to join the	приєднатися до
+exploration team	дослідницького загону
+of the Sunken Ship?	Sunken Ship?
+Oh! Before you join, I must warn	О! Перш ніж приєднатися, мушу попередити.
+you. If you're not that strong, you	Якщо ви не дуже сильні,
+may not want to go.	можливо, краще не йти.
+So, want	То що,
+to sign up?	записуєтеся?
+The admission	Вступний
+fee is only	внесок лише
+200 Zeny.	200 Zeny.
+Sign me up!	Запишіть мене!
+Uh, no thanks.	Е, ні, дякую.
+It seems you don't have the money,	Схоже, у вас немає грошей,
+my friend. But please come back	друже. Але, будь ласка, повертайтеся,
+when you're able to pay.	коли зможете заплатити.
+Alright, well...	Гаразд, що ж...
+I'll be around	Я буду поруч,
+if you change	якщо
+your mind.	передумаєте.
+[Phelix]	[Фелікс]
+Wait a moment!!	Хвилинку!!
+You have brought too many things!	У тебе забагато речей!
+You cannot accept any more items!	Ти не можеш узяти більше предметів!
+Please reduce the amount of items,	Будь ласка, зменш кількість предметів
+then come see me again.	й приходь до мене знову.
+The hell are you doing here?	Якого біса ти тут робиш?
+There is nothing you can get for	На цьому кораблі нічого не дістанеш
+free on this ship, if you want	задарма, якщо хочеш
+somethin', work for it!!	чогось — заробляй!!
+Hmm, so why don't you bring me	Гм, то чому б тобі не принести мені
+10 jellopies and I will give 1	10 Jellopy, а я дам 1
+potion. How's that sound?	зілля. Як тобі?
+Or if that's too hard for your	А якщо це надто важко для
+pansy ass, 3 jellopies for 1	такого слабака, 3 Jellopy за 1
+Carrot.	Carrot.
+If you're interested in my offer,	Якщо цікавить моя пропозиція,
+get me the stuff I mentioned.	принеси те, що я сказав.
+Hmm... you want to exchange	Гм... хочеш обміняти
+jellopies for Red Potions or some	Jellopy на Red Potion чи
+Carrots eh? Well... which one?	Carrot, га? Ну... що саме?
+Red Potions please.	Red Potion, будь ласка.
+Carrots please.	Carrot, будь ласка.
+Let's see	Подивімося,
+what'cha got...	що в тебе є...
+Hey! Weren't you listening? I said	Гей! Ти не слухав? Я сказав
+10 jellopies for 1 Red Potion.. are	10 Jellopy за 1 Red Potion.. ти
+ya deaf?	глухий?
+Hmm, not bad...	Гм, непогано...
+How many potions	Скільки зілля
+do you want to get?	хочеш отримати?
+As many as I can, please.	Скільки можна, будь ласка.
+I want this many.	Хочу стільки.
+Never mind, I like my jellopy.	Ні, мені подобається мій Jellopy.
+There you go! As I promised. Don't	Ось! Як і обіцяв. Не
+go suckin' them all down at once.	видудли все одразу.
+I'm not giving you more than 100	Більше 100 за раз я не даю,
+at a time so don't bother, OK? If	тож не старайся, ясно? Якщо
+you don't want any, just say '0'.	нічого не хочеш, просто введи «0».
+Right now, the most you can get is	Зараз найбільше, що можеш отримати, —
+you want to break my back?	хочеш мені спину зламати?
+Much obliged, come again anytime.	Дуже вдячний, заходь будь-коли.
+Hey, what'd I say? 100 at a time at	Гей, що я казав? Щонайбільше 100 за
+most, you're trying to kill me	раз, ти хочеш мене
+aren't you!	вбити, чи що!
+Hmmm, it looks like you don't have	Гм, схоже, у тебе
+enough. Go get more jellopies if	замало. Іди принеси ще Jellopy, якщо
+you want anything else from me.	хочеш від мене ще щось.
+No problem,	Без проблем,
+see you next time.	до наступного разу.
+Alright, let's see what ya got...	Гаразд, подивімося, що в тебе є...
+Hmm, look pansy ass, I said 3	Гм, слухай, слабаку, я сказав 3
+jellopies for 1 Carrot.. got it?	Jellopy за 1 Carrot.. ясно?
+Not too bad pansy...	Непогано, слабаку...
+How many do you want?	Скільки хочеш?
+As many as I can get, please	Скільки можна, будь ласка
+There you go~! As I promised. Try	Ось~! Як і обіцяв. Намагайся
+not to stuff yer face.	не напихатися.
+Right I'm not giving you more than	Більше 100 за раз
+100 at a time so don't bother,	я не даю, тож не старайся,
+okay? If you don't want any, just	гаразд? Якщо нічого не хочеш, просто
+say '0'.	введи «0».
+Alright then, see you next time.	Гаразд, до наступного разу.
+Hey pansy ass, I said 100 at most,	Гей, слабаку, я сказав щонайбільше 100,
+no more than that! I'm not going to	не більше! Я не збираюся
+break my back for the likes of you!	гнути спину заради таких, як ти!
+Seems you don't have enough. Go get	Схоже, у тебе замало. Іди принеси
+some more if you want anything	ще, якщо хочеш
+Catch'ya later.	Бувай.
+[Machen]	[Махен]
+Why...?	Чому...?
+How did my	Як багатство
+family's wealth	й престиж моєї родини
+and prestige just	просто
+go down the drain?	пішли за водою?
+Ever since the	Відколи
+Alcheshs came to Alberta,	Алькеші прийшли в Alberta,
+they quickly took our place	вони швидко зайняли наше місце
+as the biggest business owners	найбільших власників бізнесу
+here. It's our biggest shame...	тут. Це наша найбільша ганьба...
+[Tourist]	[Турист]
+Where am I...?	Де я...?
+...Who am I?	...Хто я?
+Mahahahahahahaha!!	Ма-ха-ха-ха-ха-ха-ха!!
+*Drools*...I love chocolate!	*Пускає слину*...Я обожнюю шоколад!
+Wait...	Стривай...
+I have a girlfriend...	У мене є дівчина...
+and...and...	і... і...
+cookies...?	печиво...?
+I feel sooo lost...	Я почуваюся та-а-ак розгублено...
+^3355FFWe don't talk to crazy people~^000000	^3355FFМи з божевільними не розмовляємо~^000000
+[Frank]	[Френк]
+My back~	Моя спина~
+It's so sore!	Так болить!
+And my eyes are	А очі
+hurting worse and worse.	болять дедалі гірше.
+*Sigh* I'm getting old...	*Зітхає* Старію...
+[Munster]	[Мюнстер]
+My family used to live in Geffen. So I guess it was natural that we studied forging and eventually became Blacksmiths. Then, we finally moved to this town,	Моя родина колись жила в Geffen. Тож, мабуть, природно, що ми вивчали ковальство й зрештою стали ковалями. Потім ми нарешті переїхали в це місто,
+Al De Baran.	Al De Baran.
+About ^3355FFItem Upgrade^000000	Про ^3355FFпокращення предметів^000000
+Quit	Вийти
+My father was a famous blacksmith in Geffen, and he taught me a lot about forging equipment.	Мій батько був відомим ковалем у Geffen і багато навчив мене кувати спорядження.
+One of the fundamentals is that the success probability of upgrading an item depends on the level of the weapon.	Одна з основ: шанс успішно покращити предмет залежить від рівня зброї.
+For level 1 weapons, you may upgrade up to + 7 without the risk of breaking the weapon. Level 2 weapons can be upgraded to +6. Level 3 weapons can be upgraded to +5 safely.	Зброю 1 рівня можна покращити до +7 без ризику зламати. Зброю 2 рівня — до +6. Зброю 3 рівня можна безпечно покращити до +5.
+For level 4 weapons, you can upgrade + 4 without too much risk. As for armors, you can upgrade them to +4. But if the upgrade for the equipment fails, it will be destroyed!	Зброю 4 рівня можна покращити до +4 без великого ризику. Броню — до +4. Але якщо покращення спорядження не вдасться, воно зруйнується!
+Hmm...	Гм...
+If you get a chance, try to visit my father's workshop here in Al de Baran. If I may say so, he's a pretty talented Blacksmith.	Якщо матимеш нагоду, зайди до майстерні мого батька тут, в Al de Baran. Скажу без зайвої скромності, він досить талановитий коваль.
+[Quatro]	[Кватро]
+Have you heard that a famous Blacksmith moved here from Geffen?	Чув, що сюди з Geffen переїхав відомий коваль?
+Famous Blacksmith?	Відомий коваль?
+End Conversation	Завершити розмову
+From what I've heard, he's one of those Blacksmiths that can upgrade your weapons and armor. When you upgrade a weapon, its attack strength is increased.	Наскільки я чув, він із тих ковалів, що можуть покращувати зброю й броню. Коли покращуєш зброю, її сила атаки зростає.
+For each upgrade level, attack strength increases by 2 for level 1 weapons. On level 2 weapons, 3 attack strength is added.	За кожен рівень покращення сила атаки зброї 1 рівня зростає на 2. Зброї 2 рівня додається 3 атаки.
+On level 3 weapons, 5 attack strength is added for each level, and for level 4 weapons, 7 attack strength is added for each level.	Зброї 3 рівня за кожен рівень додається 5 атаки, а зброї 4 рівня — 7 атаки за кожен рівень.
+This Blacksmith's family lives here, since his wife is sick and weak. Because of her condition, she needs to take medicinal herbs that grow near Al de Baran.	Родина цього коваля живе тут, бо його дружина хвора й слабка. Через її стан їй потрібні лікувальні трави, що ростуть біля Al de Baran.
+They also have a dutiful son who's always helping out with the family business. I'm sure that kid will grow up to become a good Blacksmith like his father.	А ще в них слухняний син, що завжди допомагає в родинній справі. Певен, малий виросте добрим ковалем, як батько.
+[Miller]	[Міллер]
+Aren't level 4 weapons cool!	Зброя 4 рівня така крута!
+I can't believe such powerful	Не віриться, що існує така могутня
+weapons exist!	зброя!
+Well, they're rarely seen in the open market, but boss monsters will drop them by a low chance if you happen to be able to kill them.	Що ж, на відкритому ринку її рідко побачиш, але боси дропають її з невеликим шансом, якщо тобі вдасться їх убити.
+[Joanne]	[Джоанна]
+I enjoy gathering shells from the sea. It's really fun and relaxing~	Я люблю збирати мушлі на морі. Це так весело й заспокійливо~
+Shell Gathering?	Збирання мушель?
+When you see bubbles popping up from the sand or muddy puddles, try digging into the ground a bit. You might find some shells underneath the ground!	Коли бачиш, як із піску чи грязюки виринають бульбашки, спробуй трохи покопати. Під землею можуть бути мушлі!
+Have you heard	Ти чув
+of Ambernite?	про Ambernite?
+That shell monster	Той монстр-мушля
+is pretty tough~	досить міцний~
+It's usually seen at the beach near the west province of Prontera. If you ever try attacking it without being prepared, you might be in trouble.	Його зазвичай бачать на пляжі біля західної провінції Prontera. Якщо нападеш на нього непідготовленим, можеш мати клопіт.
+Ambernite is	Ambernite
+pretty strong!	досить сильний!
+So look out for it!	Тож стережися його!
+[Panama]	[Панама]
+Al De Baran is known world wide as the City of Canals. The waterways really add a sophisticated, romantic touch to our fair city.	Al De Baran відомий на весь світ як Місто каналів. Водні шляхи справді додають нашому прекрасному місту витонченості й романтики.
+About the Canals	Про канали
+Well, a canal is an artificial waterway used for travel,	Що ж, канал — це штучний водний шлях для подорожей,
+shipping, or irrigation.	перевезень чи зрошення.
+However, the canals over here are just for show. If we needed to transport anything, we just use the Kafra Corporation Teleport service!	Однак тутешні канали лише для краси. Якщо треба щось перевезти, ми просто користуємося телепортом Kafra Corporation!
+I have that you will enjoy your stay in Al De Baran.	Сподіваюся, тобі сподобається перебування в Al De Baran.
+[Isenberg]	[Ізенберг]
+Mt. Mjolnir and Payon Forest.	Mt. Mjolnir і ліс Payon.
+Both of those places are tough	Обидва ці місця важко
+to travel through.	пройти.
+Mt.Mjolnir?	Mt.Mjolnir?
+Payon Forest...?	Ліс Payon...?
+To arrive here from Prontera or Geffen, you've got to cross the Mjolnir Mountains.	Щоб дістатися сюди з Prontera чи Geffen, треба перейти гори Mjolnir.
+If you've made it here by foot without using the Kafra Teleportation service,	Якщо ти дійшов сюди пішки без телепорту Kafra,
+then good job!	то молодець!
+The Mjolnir Mountains are really steep, and it's full of aggressive and hostile monsters. So it's always a risk to travel through there alone.	Гори Mjolnir дуже круті й повні агресивних і ворожих монстрів. Тож мандрувати там самому завжди ризиковано.
+If you wish to visit Alberta or the city of Payon, you must first travel through the Payon Forest.	Якщо хочеш відвідати Alberta чи місто Payon, спершу треба пройти лісом Payon.
+The Payon Forest is a winding, intricate maze where it's easy to get lost. Unless you concentrate and keep track of your path, you might be stuck wandering in that dangerous place.	Ліс Payon — звивистий заплутаний лабіринт, де легко заблукати. Якщо не зосередишся й не стежитимеш за шляхом, можеш застрягнути в тому небезпечному місці.
+Payon, the Archer Village, was built deep inside this steep and rugged forest so that it may be protected from outside invaders. So I guess that a good decision on their part.	Payon, село лучників, збудували глибоко в цьому крутому й суворому лісі, щоб захистити від зовнішніх загарбників. Гадаю, це було мудре рішення.
+The huge mountains surrounding this town	Величезні гори довкола цього міста
+blocks people from outside to come into this town.	не пускають сюди людей ззовні.
+That may be a part of the reason how we have been able to	Мабуть, почасти тому нам і вдалося
+keep this beautiful canal and mysterious alchemy	зберегти ці прекрасні канали й таємничу алхімію
+without any influence from outside.	без жодного зовнішнього впливу.
+[Epthiel]	[Ептієль]
+Some weapons or armor have Slots where you can insert Cards obtained from monsters.	Деяка зброя чи броня має слоти, куди можна вставляти карти, здобуті з монстрів.
+About the number of Slots	Про кількість слотів
+Relation between Cards and Slots	Зв'язок карт і слотів
+Items dropped by monsters possess more Slots than ordinary weapons or armor sold in NPC shops.	Предмети, що дропають монстри, мають більше слотів, ніж звичайна зброя чи броня з крамниць NPC.
+I guess you can assume that an item with more Slots is more valuable than the same item with fewer Slots.	Мабуть, можна вважати, що предмет із більшою кількістю слотів цінніший за той самий предмет із меншою.
+Once a Card is inserted into a Slot, it is impossible to remove it. So please be careful when you insert Cards into weapons or armor.	Вставлену в слот карту неможливо вийняти. Тож будь обережний, вставляючи карти у зброю чи броню.
+Also, when you mouse over equipment in the Item Window or Vending Window, the name of the item will be followed by the number of its Slots in brackets.	А ще, коли наводиш курсор на спорядження у вікні предметів чи вікні торгівлі, після назви предмета в дужках стоїть кількість його слотів.
+For example, a Shield with 1 Slot, when moused over, would display the name 'Shield [1].'	Наприклад, щит з 1 слотом при наведенні показуватиме назву «Shield [1]».
+You may also right-click an item, and check the Card Slot window below the item description window for the number of Slots.	Також можна клацнути правою кнопкою на предмет і подивитися кількість слотів у вікні карт під описом предмета.
+[Epithiel]	[Епітієль]
+Have you ever obtained a card from a monster?	Тобі колись випадала карта з монстра?
+[Joy]	[Джой]
+Level 1 weapons, which are the lowest grade, need a metal named ^3355FFPhracon^000000 in order to be upgraded.	Зброї 1 рівня, найнижчого ґатунку, для покращення потрібен метал ^3355FFPhracon^000000.
+About Phracon	Про Phracon
+Advice about Phracon	Порада щодо Phracon
+Phracon is a pretty common metal and can be found all over the Rune-Midgard continent.	Phracon — досить поширений метал, його можна знайти по всьому континенту Rune-Midgard.
+Although it lacks the strength of other metals, it's easy to find and obtain. You can get Phracons by killing monsters or by buying them in Forging Shops in towns.	Хоч він і поступається міцністю іншим металам, його легко знайти й дістати. Phracon можна отримати, вбиваючи монстрів, або купити в ковальських крамницях міст.
+When you no longer need Phracons because you are using higher level weapons, you can sell them for some zeny!	Коли Phracon уже не потрібен, бо ти користуєшся зброєю вищого рівня, його можна продати за zeny!
+Well, I hear lots of monsters carry Phracons and will drop them once killed. Why don't you go hunting for them?	Кажуть, багато монстрів носять Phracon і дропають його, коли їх уб'ють. Чому б не піти на них полювати?
+It shouldn't be too difficult. Once I found a Phracon that dropped after killing a Bebe Savage! But if you're desperate, you can always buy them at the Forging Shop.	Це не має бути надто важко. Якось мені випав Phracon після вбивства Bebe Savage! Але якщо дуже треба, завжди можна купити в ковальській крамниці.
+Good luck with finding Phracons!	Удачі в пошуках Phracon!
+[Chemirre]	[Шемірре]
+Alchemists, one of the 2nd Jobs, are able to create items out of several materials using knowledge from the ancient age of Al De Baran.	Alchemist, одна з другорядних професій, вміє створювати предмети з кількох матеріалів, використовуючи знання давньої доби Al De Baran.
+About Alchemy in Payon	Про алхімію в Payon
+Definition of Alchemy	Що таке алхімія
+Most people don't know that there was an oriental form of Alchemy that developed in Payon.	Мало хто знає, що в Payon розвивалася східна форма алхімії.
+These Payon Alchemists were able to create Gold out of different materials. However, Payon Alchemy never advanced as much as the Alchemy in Al De Baran.	Ці алхіміки Payon уміли створювати золото з різних матеріалів. Однак алхімія Payon так і не досягла рівня алхімії Al De Baran.
+Materials for Alchemy in Payon were scarse and interest in that field eventually waned. Now, you can only study Alchemy here in Al De Baran.	Матеріалів для алхімії в Payon бракувало, і інтерес до неї зрештою згас. Нині алхімію можна вивчати лише тут, в Al De Baran.
+Still, I can't help but wonder what secrets were lost after the Payon art of Alchemy disappeared from the face of the Earth...	Та все ж я не можу не думати, які таємниці загубилися, коли мистецтво алхімії Payon зникло з лиця землі...
+Alchemists specialize in chemical research in order to create useful items out of various things.	Алхіміки спеціалізуються на хімічних дослідженнях, щоб створювати корисні предмети з різних речей.
+I also hear that they create all sorts of Potions, and can even summon certain monsters! It seems that their studies have all sorts of nifty applications.	А ще кажуть, вони створюють усілякі зілля й навіть можуть викликати певних монстрів! Схоже, їхні дослідження мають усілякі цікаві застосування.
+You are bored, aren't you?	Тобі нудно, правда?
+Alright then, I will tell you a story about monster cards and item slots.	Гаразд, розповім тобі про карти монстрів і слоти предметів.
+As you already know, if you ever have obtained a monster card before,	Як ти вже знаєш, якщо тобі колись випадала карта монстра,
+you can only insert a monster card to an item	вставити її можна лише в предмет,
+that satisfies the card's location requirement.	що відповідає вимозі карти щодо розташування.
+For instance, let's say, you have obtained a Poring Card.	Наприклад, скажімо, тобі випала Poring Card.
+When you right click on the card, you will see	Коли клацнеш на карту правою кнопкою, побачиш,
+its ability as LUK+2 and Perfect Dodge+1	що її властивість — LUK+2 і Perfect Dodge+1,
+and its location as 'Armor'. 	а розташування — «Armor».
+If you try to insert this card to a dagger with many slots,	Якщо спробуєш вставити цю карту в кинджал з багатьма слотами,
+it is not going to work because the card only can be inserted to	нічого не вийде, бо цю карту можна вставити лише в
+armor items.	броню.
+Almost every armor items that are being sold	Майже вся броня, що продається
+in town shops do not have slots on them.	в міських крамницях, не має слотів.
+That means, you can only obtain	Тобто броню зі слотами
+slotted armors by hunting monsters.	можна дістати лише полюванням на монстрів.
+Ah, let me tell you how you can insert a card to an item.	А, розповім, як вставити карту в предмет.
+If you want to insert a card on your equipped armor,	Якщо хочеш вставити карту в броню, яку носиш,
+you must unequip the armor first.	спершу зніми її.
+And then, double click a card that you want to use.	Потім двічі клацни на карту, яку хочеш використати.
+Then a list of armor, that you can insert the card, will be displayed.	З'явиться список броні, у яку можна вставити карту.
+It is not that complicated, is it?	Не так уже й складно, правда?
+You can talk about Rune Midgard's alchemy	Не можна говорити про алхімію Rune Midgard,
+without talking about the Al De Baran Alchemist Guild!	не згадавши Гільдію алхіміків Al De Baran!
+Long Live Alchemists!	Хай живуть алхіміки!
+[Bebe]	[Бебе]
+again!	заради забави!
+else.	ще щось.
