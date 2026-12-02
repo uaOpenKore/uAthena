@@ -208,7 +208,8 @@ static int ws_take(const struct ws_req* r, int c, const char* owner, const char*
 	char q[1536];
 	MYSQL_RES* res;
 	MYSQL_ROW row;
-	int ids[MAX_GUILD_STORAGE], amts[MAX_GUILD_STORAGE], n = 0, i, left;
+	unsigned long long ids[MAX_GUILD_STORAGE]; // the id columns are INT UNSIGNED: past 2^31 on prod (atoi made them negative)
+	int amts[MAX_GUILD_STORAGE], n = 0, i, left;
 	long long total = 0;
 	// equipped (inventory) and rental items stay where they are
 	snprintf(q, sizeof(q), "SELECT `id`, `amount` FROM `%s` WHERE %s AND %s%s%s ORDER BY `id`", cont_table(c), owner, match,
@@ -218,7 +219,7 @@ static int ws_take(const struct ws_req* r, int c, const char* owner, const char*
 		return 0;
 	}
 	while ((row = mysql_fetch_row(res)) != NULL && n < MAX_GUILD_STORAGE) {
-		ids[n] = atoi(row[0]); amts[n] = atoi(row[1]);
+		ids[n] = strtoull(row[0], NULL, 10); amts[n] = atoi(row[1]);
 		total += amts[n++];
 	}
 	mysql_free_result(res);
@@ -228,13 +229,14 @@ static int ws_take(const struct ws_req* r, int c, const char* owner, const char*
 	}
 	for (i = 0, left = r->amount; i < n && left > 0; i++) {
 		if (amts[i] <= left) {
-			snprintf(q, sizeof(q), "DELETE FROM `%s` WHERE `id` = '%d'", cont_table(c), ids[i]);
+			snprintf(q, sizeof(q), "DELETE FROM `%s` WHERE `id` = '%llu'", cont_table(c), ids[i]);
 			left -= amts[i];
 		} else {
-			snprintf(q, sizeof(q), "UPDATE `%s` SET `amount` = `amount` - %d WHERE `id` = '%d'", cont_table(c), left, ids[i]);
+			snprintf(q, sizeof(q), "UPDATE `%s` SET `amount` = `amount` - %d WHERE `id` = '%llu'", cont_table(c), left, ids[i]);
 			left = 0;
 		}
-		if (!sqlarc_query(&mysql_handle, q)) {
+		if (!sqlarc_query(&mysql_handle, q) || mysql_affected_rows(&mysql_handle) != 1) {
+			// a row that changed no row was not taken: never count it, or the destination gets a duplicate
 			snprintf(why, wsize, "database error while taking the item (%d of %d left untaken)", left, r->amount);
 			return 0;
 		}
