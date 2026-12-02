@@ -577,6 +577,7 @@ struct map_session_data {
 		unsigned at_restoring : 1; // [autotrade] a kept shop being brought back after a restart (no client)
 		unsigned renewal_npc : 1; // [npcsprite] the client draws the renewal NPC sprites (BornRok marks its map login)
 		unsigned bornrok : 1; // [client] the map login carries BornRok's BRK mark
+		unsigned uok210 : 1; // [client] the map login carries uOK210's (OpenKore fork) UOK mark
 		unsigned autopay : 1; // [playlimit] @autopay on: every minute played is paid in zeny instead of counted
 		unsigned reg_dirty : 3; //By Skotlex (marks whether registry variables have been saved or not yet)
 		unsigned showdelay :1;
@@ -686,6 +687,7 @@ struct map_session_data {
 	int storage_fee_guild; // [storagefee] 1: the fee is for the guild storage
 	t_tick storage_fee_tick; // [storagefee] when the command asked for it
 	unsigned short bornrok_build; // [client] N of BornRok 0.0.N.0 (map login bytes 2-3); 0 = before 0.0.64 or not BornRok
+	unsigned short uok_rev; // [client] uOK210's map login revision (bytes 2-3 after its UOK mark)
 	unsigned char client_lang; // [lang] BornRok's UI language (map login byte 8): 1-based index into the fixed
 	                          // append-only list in npc/custom/plague/sorceress.txt; 0 = not sent (uaRO.exe, older BornRok)
 	t_tick play_login_tick; // [playlimit] minutes on the map-server count from here (status.play_minutes before it)
