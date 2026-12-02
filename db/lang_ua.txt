@@ -33054,3 +33054,1861 @@ forty percent tongue.	на сорок відсотків складається з язика.
 ^FF0000[Geffen Dungeon 1F Monsters]^000000	^FF0000[Монстри Geffen Dungeon 1F]^000000
 This flying monster has a high	Цей літаючий монстр часто
 ^FF0000[Geffen Dungeon 2F Monsters]^000000	^FF0000[Монстри Geffen Dungeon 2F]^000000
+6. Jakk	6. Jakk
+2. Whisper	2. Whisper
+3. Jakk	3. Jakk
+4. Myst	4. Myst
+5. Marionette	5. Marionette
+^0099FFItem Drops^000000: With Starsand	^0099FFЗдобич^000000: With Starsand
+7. Nightmare	7. Nightmare
+1. Myst	1. Myst
+2. Deviruchi	2. Deviruchi
+3. Raydric	3. Raydric
+4. Joker	4. Joker
+5. Doppelganger	5. Doppelganger
+^0099FFItem Drops^000000: Spiky Band, Blue	^0099FFЗдобич^000000: Spiky Band, Blue
+Potion, Cursed Ruby, Ruby	Potion, Cursed Ruby, Ruby
+^0099FFItem Drops^000000: Tooth of Bat, Fly	^0099FFЗдобич^000000: Tooth of Bat, Fly
+Wing, Grape, Red Herb	Wing, Grape, Red Herb
+2. Snake	2. Snake
+3. Zerom	3. Zerom
+4. Matyr	4. Matyr
+5. Requieum	5. Requieum
+2. Matyr	2. Matyr
+3. Requiem	3. Requiem
+4. Whisper	4. Whisper
+1. Matyr	1. Matyr
+3. Marduk	3. Marduk
+3. Medusa	3. Medusa
+^0099FFItem Drops^000000: Dead Medusa, Horrendous	^0099FFЗдобич^000000: Dead Medusa, Horrendous
+Snake, White Herb	Snake, White Herb
+4. Orc Skeleton	4. Orc Skeleton
+3. Orc Skeleton	3. Orc Skeleton
+^0099FFItem Drops^000000: Single Cell, Garlet	^0099FFЗдобич^000000: Single Cell, Garlet
+Vegetable Monsters that live near	Vegetable Monsters that live near
+6. Thara Frog	6. Thara Frog
+1. Hydra	1. Hydra
+2. Thara Frog	2. Thara Frog
+3. Cornutus	3. Cornutus
+4. Marse	4. Marse
+5. Obeaune	5. Obeaune
+2. Marse	2. Marse
+3. Obeaune	3. Obeaune
+4. Marine Sphere	4. Marine Sphere
+5. Phen	5. Phen
+6. Sword Fish	6. Sword Fish
+1. Marine Sphere	1. Marine Sphere
+3. Marse	3. Marse
+4. Obeaune	4. Obeaune
+5. Marc	5. Marc
+6. Strouf	6. Strouf
+^0099FFItem Drops^000000: Fin, Feather, Gill	^0099FFЗдобич^000000: Fin, Feather, Gill
+2. Thief Bug Baby	2. Thief Bug Baby
+^0099FFItem Drops^000000: Worm Peeling, Red	^0099FFЗдобич^000000: Worm Peeling, Red
+Herb, Jellopy	Herb, Jellopy
+3. Familiar	3. Familiar
+4. Spore	4. Spore
+5. Tarou	5. Tarou
+6. Plankton	6. Plankton
+7. Hydra	7. Hydra
+8. Female Thief Bug	8. Female Thief Bug
+3. Female Thief Bug	3. Female Thief Bug
+4. Tarou	4. Tarou
+5. Familiar	5. Familiar
+6. Poporing	6. Poporing
+1. Theif Bug Egg	1. Theif Bug Egg
+4. Male Thief Bug	4. Male Thief Bug
+5. Golden Thief Bug	5. Golden Thief Bug
+^0099FFItem Drops^000000: Blue Herb, Gold, Ora	^0099FFЗдобич^000000: Blue Herb, Gold, Ora
+Ora, Insect Feeler	Ora, Insect Feeler
+Payon Cave	Payon Cave
+Pyramid	Pyramid
+^0099FFItem Drops^000000: Tooth of Bat, Fly Wing	^0099FFЗдобич^000000: Tooth of Bat, Fly Wing
+2. Tarou	2. Tarou
+1. Martin	1. Martin
+2. Drainliar	2. Drainliar
+3. Skel Wroker	3. Skel Wroker
+1. Skel Worker	1. Skel Worker
+2. Myst	2. Myst
+3. Evil Druid	3. Evil Druid
+^0099FFItem Drops^000000: Tooth of Batt, Fly Wing,	^0099FFЗдобич^000000: Tooth of Batt, Fly Wing,
+2. Spore	2. Spore
+3. Zombie	3. Zombie
+2. Eggyra	2. Eggyra
+3. Magnolia	3. Magnolia
+4. Soldier Skeleton	4. Soldier Skeleton
+2. Soldier Skeleton	2. Soldier Skeleton
+3. Munak	3. Munak
+4. Archer Skeleton	4. Archer Skeleton
+^0099FFItem Drops^000000: Skel-Bone, Fire Arrow	^0099FFЗдобич^000000: Skel-Bone, Fire Arrow
+1. Soldier Skeleton	1. Soldier Skeleton
+2. Archer Skeleton	2. Archer Skeleton
+3. Sohee	3. Sohee
+4. Horong	4. Horong
+5. Moonlight Flower	5. Moonlight Flower
+^0099FFItem Drops^000000: 9 Tails, White Herb	^0099FFЗдобич^000000: 9 Tails, White Herb
+Topaz, Elunium	Topaz, Elunium
+3. Poporing	3. Poporing
+^0099FFItem Drops^000000: Sticky Mucus,	^0099FFЗдобич^000000: Sticky Mucus,
+Garlet, Green Herb	Garlet, Green Herb
+3. Soldier Skeleton	3. Soldier Skeleton
+1. Drainliar	1. Drainliar
+3. Archer Skeleton	3. Archer Skeleton
+4. Mummy	4. Mummy
+5. Verit	5. Verit
+^0099FFItem Drops^000000: Immortal Herat, Zargon	^0099FFЗдобич^000000: Immortal Herat, Zargon
+1. Mummy	1. Mummy
+2. Verit	2. Verit
+^0099FFItem Drops^000000: Immortal Heart, Zargon,	^0099FFЗдобич^000000: Immortal Heart, Zargon,
+3. Ghoul	3. Ghoul
+4. Isis	4. Isis
+2. Ghoul	2. Ghoul
+3. Isis	3. Isis
+5. Osiris	5. Osiris
+^0099FFItem Drops^000000: Memento, Rotten	^0099FFЗдобич^000000: Memento, Rotten
+Bandage, Hand of God, Elunium	Bandage, Hand of God, Elunium
+Sunken Ship near Alberta	Sunken Ship near Alberta
+Prontera Maze	Prontera Maze
+^0099FFItem Drops^000000: Tentacles, Sticky Mucus	^0099FFЗдобич^000000: Tentacles, Sticky Mucus
+4. Poporing	4. Poporing
+5. Poison Spore	5. Poison Spore
+6. Pirate Skel	6. Pirate Skel
+1. Kukre	1. Kukre
+2. Hydra	2. Hydra
+4. Thara Frog	4. Thara Frog
+6. Megalodon	6. Megalodon
+^0099FFItem Drops^000000: Stinky Scale, Skel-Bone	^0099FFЗдобич^000000: Stinky Scale, Skel-Bone
+7. Pirate Skel	7. Pirate Skel
+8. Marionette	8. Marionette
+9. Drake	9. Drake
+^0099FFItem Drops^000000: Skel-Bone, White	^0099FFЗдобич^000000: Skel-Bone, White
+Herb, Elunium	Herb, Elunium
+2. Lunatic	2. Lunatic
+^0099FFItem Drops^000000:	^0099FFЗдобич^000000:
+Clover, Feather, Carrot, Red Herb	Clover, Feather, Carrot, Red Herb
+3. Fabre	3. Fabre
+^0099FFItem Drops^000000: Fluff, Feather, Green	^0099FFЗдобич^000000: Fluff, Feather, Green
+4. Creamy	4. Creamy
+^0099FFItem Drops^000000: Powder of Butterfly	^0099FFЗдобич^000000: Powder of Butterfly
+5. Pupa	5. Pupa
+7. Rocker	7. Rocker
+8. Bigfoot	8. Bigfoot
+9. Smokie	9. Smokie
+10. Snake	10. Snake
+11. Wolf	11. Wolf
+12. Agriope	12. Agriope
+13. Agros	13. Agros
+14. Chonchon	14. Chonchon
+15. Horn	15. Horn
+16. Hunter Fly	16. Hunter Fly
+17. Mantis	17. Mantis
+^0099FFItem Drops^000000: Mantis Scythe, Scell,	^0099FFЗдобич^000000: Mantis Scythe, Scell,
+18. Stainer	18. Stainer
+^0099FFItem Drops^000000: Rainbow Shell, Garlet,	^0099FFЗдобич^000000: Rainbow Shell, Garlet,
+19. Side Winder	19. Side Winder
+20. Yoyo	20. Yoyo
+^0099FFItem Drops^000000: Yoyo Tail, Banana, Yellow	^0099FFЗдобич^000000: Yoyo Tail, Banana, Yellow
+Herb, Animal Skin	Herb, Animal Skin
+21. Caramel	21. Caramel
+22. Steel Chonchon	22. Steel Chonchon
+23. Coco	23. Coco
+24. Dustiness	24. Dustiness
+25. Martin	25. Martin
+26. Savage	26. Savage
+11. Wolf.	11. Wolf.
+14. Horn	14. Horn
+15. Hunter Fly	15. Hunter Fly
+16. Mantis	16. Mantis
+17. Stainer	17. Stainer
+18. Side Winder	18. Side Winder
+19. Yoyo	19. Yoyo
+20. Caramel	20. Caramel
+21. Steel Chonchon	21. Steel Chonchon
+22. Coco	22. Coco
+23. Dustiness	23. Dustiness
+24. Martin	24. Martin
+25. Savage	25. Savage
+26. Savage Bebe	26. Savage Bebe
+27. Mastering	27. Mastering
+^0099FFItem Drops^000000: Apple, Apple Juice	^0099FFЗдобич^000000: Apple, Apple Juice
+28. Eclipse	28. Eclipse
+5F	5F
+Orc Dungeon	Orc Dungeon
+Byalan Cave near Izlude	Byalan Cave near Izlude
+Prontera Culvert	Prontera Culvert
+1F.	1F.
+2F.	2F.
+3F.	3F.
+4F.	4F.
+6F	6F
+^FF0000[Geffen Dungeon 3F Monsters]^000000	^FF0000[Монстри Geffen Dungeon 3F]^000000
+^FF0000[Geffen Dungeon 4F Monsters]^000000	^FF0000[Монстри Geffen Dungeon 4F]^000000
+^FF0000[Sphinx 1F Monsters]^000000	^FF0000[Монстри Sphinx 1F]^000000
+^FF0000[Sphinx 2F Monsters]^000000	^FF0000[Монстри Sphinx 2F]^000000
+^FF0000[Sphinx 3F Monsters]^000000	^FF0000[Монстри Sphinx 3F]^000000
+^FF0000[Sphinx 4F Monsters]^000000	^FF0000[Монстри Sphinx 4F]^000000
+^FF0000[Sphinx 5F Monsters]^000000	^FF0000[Монстри Sphinx 5F]^000000
+^FF0000[Orc Dungeon 1F Monsters]^000000	^FF0000[Монстри Orc Dungeon 1F]^000000
+^FF0000[Orc Dungeon 2F Monsters]^000000	^FF0000[Монстри Orc Dungeon 2F]^000000
+^FF0000[Byalan Cave 1F Monsters]^000000	^FF0000[Монстри Byalan Cave 1F]^000000
+^FF0000[Byalan Cave 2F Monsters]^000000	^FF0000[Монстри Byalan Cave 2F]^000000
+^FF0000[Byalan Cave 3F Monsters]^000000	^FF0000[Монстри Byalan Cave 3F]^000000
+^FF0000[Byalan Cave 4F Monsters]^000000	^FF0000[Монстри Byalan Cave 4F]^000000
+^FF0000[Byalan Cave 5F Monsters]^000000	^FF0000[Монстри Byalan Cave 5F]^000000
+^FF0000[Prontera Culvert 1F Monsters]^000000	^FF0000[Монстри Prontera Culvert 1F]^000000
+^FF0000[Prontera Culvert 2F Monsters]^000000	^FF0000[Монстри Prontera Culvert 2F]^000000
+^FF0000[Prontera Culvert 3F Monsters]^000000	^FF0000[Монстри Prontera Culvert 3F]^000000
+^FF0000[Prontera Culvert 4F Monsters]^000000	^FF0000[Монстри Prontera Culvert 4F]^000000
+^FF0000[Dead Pit 1F Monsters]^000000	^FF0000[Монстри Dead Pit 1F]^000000
+^FF0000[Dead Pit 2F Monsters]^000000	^FF0000[Монстри Dead Pit 2F]^000000
+^FF0000[Dead Pit 3F Monsters]^000000	^FF0000[Монстри Dead Pit 3F]^000000
+^FF0000[Payon Cave 1F Monsters]^000000	^FF0000[Монстри Payon Cave 1F]^000000
+^FF0000[Payon Cave 2F Monsters]^000000	^FF0000[Монстри Payon Cave 2F]^000000
+^FF0000[Payon Cave 3F Monsters]^000000	^FF0000[Монстри Payon Cave 3F]^000000
+^FF0000[Payon Cave 4F Monsters]^000000	^FF0000[Монстри Payon Cave 4F]^000000
+^FF0000[Payon Cave 5F Monsters]^000000	^FF0000[Монстри Payon Cave 5F]^000000
+^FF0000[Pyramid 1F Monsters]^000000	^FF0000[Монстри Pyramid 1F]^000000
+^FF0000[Pyramid 2F Monsters]^000000	^FF0000[Монстри Pyramid 2F]^000000
+^FF0000[Pyramid 3F Monsters]^000000	^FF0000[Монстри Pyramid 3F]^000000
+^FF0000[Pyramid 4F Monsters]^000000	^FF0000[Монстри Pyramid 4F]^000000
+^FF0000[Pyramid 5F Monsters]^000000	^FF0000[Монстри Pyramid 5F]^000000
+^FF0000[Pyramid 6F Monsters]^000000	^FF0000[Монстри Pyramid 6F]^000000
+^FF0000[Sunken Ship 1F Monsters]^000000	^FF0000[Монстри Sunken Ship 1F]^000000
+^FF0000[Sunken Ship 2F Monsters]^000000	^FF0000[Монстри Sunken Ship 2F]^000000
+^FF0000[Prontera Maze 1F Monsters]^000000	^FF0000[Монстри Prontera Maze 1F]^000000
+^FF0000[Prontera Maze 3F Monsters]^000000	^FF0000[Монстри Prontera Maze 3F]^000000
+Prontera on St. Hallow's Even in the	Prontera напередодні Дня всіх святих у
+prettier than her. In other words,	гарніше за неї. Інакше кажучи,
+A minature demon that repeatedly	Мініатюрний демон, що раз у раз
+stabs humans with its pitchfork.	коле людей своїми вилами.
+A ghostly double of a Swordman.	Примарний двійник мечника.
+Perhaps the coolest and baddest	Мабуть, найкрутіший і найзліший
+monster in all of Rune-Midgard.	монстр у всьому Rune-Midgard.
+abusive hours of labour Zerom	виснажливих годин праці, які Zerom
+suffers for his Pharaoh.	терпить заради свого фараона.
+collapses, hoping the coffin will	падає, сподіваючись, що труна
+hit its mark, when attacking.	влучить у ціль, коли атакує.
+Monsters living in Dungeons.	монстрів, що живуть у підземеллях.
+dead. The honorable fighting spirit	мертвих. Шляхетний бойовий дух
+pursues passerbys.	переслідує перехожих.
+A dishonorable Orc whose body has	Безчесний орк, чиє тіло
+water or in the deep sea. Attack	води чи в глибокому морі. Атакують
+using tentacles. As a group,	щупальцями. Гуртом
+Frogs of red colour, surely stronger	Червоні жаби, безперечно сильніші
+than Roda Frogs. However there is	за Roda Frog. Однак у них
+obviously one thing in common about	явно є одна спільна риса —
+them, an annoying croaking noise.	набридливе кумкання.
+A lordly fish monster that looks	Велична риба-монстр, схожа
+like the God of the Seas. Carries a	на бога морів. Несе
+lightning trident to fight the	тризуб-блискавку, щоб битися з
+surface people.	мешканцями суходолу.
+A filthy egg form a filthy Thief	Брудне яйце брудного Thief
+The undeveloped version of the	Нерозвинена форма
+Thief Bug. Even as babies, they're	Thief Bug. Навіть малими вони
+pretty disgusting.	досить огидні.
+Mushroom-like monsters that usually	Схожі на гриби монстри, що зазвичай
+live in forests or dungeons. The	живуть у лісах чи підземеллях.
+strange, chocolate chip like nubs	Дивні горбики, схожі на шоколадну крихту,
+on its cap are actually something	на капелюшку — насправді щось
+A large, blue insect, the Male	Велика синя комаха, самець
+A Thief Bug with a shell that	Thief Bug із панцирем, що
+shimmers in a brilliant, golden	мерехтить блискучим золотим
+light. Beautiful, but still a nasty	світлом. Гарний, але все одно гидкий
+bug through and through.	жук до кісток.
+that has died, but come back to	що помер, але повернувся,
+abuse its health insurance policy.	щоб зловживати медичною страховкою.
+that has died, but returned to join	що помер, але повернувся, щоб приєднатися
+his brothers in the Miner's Union	до братів на страйку профспілки
+Strike.	шахтарів.
+misery to adventurers.	шукачам пригод страждань.
+Mushroom-like monsters that attack	Схожі на гриби монстри, що атакують
+with mushy headbutts. Usually live	м'якими ударами голови. Зазвичай живуть
+Bad Case of the Dead which has been	Тяжкий випадок мерця,
+reborn as a Walking Corpse by Black	відродженого чорною магією як ходячий труп.
+magic. Let's lead it to Nirvana.	Проведімо його до нірвани.
+knows what these things are made	знає, з чого ці штуки
+out of.	зроблені.
+egg. Ironically, they're not	яйце. Іронічно, але вони не
+morning monsters.	ранкові монстри.
+swords at once. In life, they	мечами одночасно. За життя з нього
+laughed at him for being obese, but	сміялися через огрядність, а
+now he will have his revenge.	тепер він помститься.
+A double sword wielding skeleton.	Скелет із двома мечами.
+Like all good soldiers, this	Як і в усіх добрих солдатів, у цього
+skeleton has a nice, manly cleft in	скелета гарна мужня ямка на
+its chin.	підборідді.
+An excellent, Undead bowman.	Чудовий лучник-нежить.
+A skeleton wielding two swords at	Скелет, що б'ється двома мечами
+the same time> Wear shorts and	одночасно. Носить шорти й
+booties, but not socks and	чобітки, але ні шкарпеток, ні
+underwear. A very risque monster.	білизни. Дуже зухвалий монстр.
+swords at once. He might have	мечами одночасно. Колись він, може,
+fought for justice at one time, but	бився за справедливість, але
+now he's one of the undead!	тепер він нежить!
+Despite not having actualy eyes,	Хоч у них і немає очей,
+A wild Girl that command the 9 Tail	Дика дівчина, що командує дев'ятихвостими
+Foxes. She carries around a staff	лисицями. Носить посох
+topped with a Bell.	із дзвіночком на верхівці.
+Giant sized mushroom-like monsters	Велетенські схожі на гриби монстри,
+that might taste good on giant	що, мабуть, смачні на велетенській
+sized pizza. Usually live in	піці. Зазвичай живуть
+forests or dungeons.	у лісах чи підземеллях.
+swords at once. Doesn't have much	мечами одночасно. Нічого особливого
+to do, other than attack passerby.	не робить, крім нападів на перехожих.
+swords at once. Surprisingly quick	мечами одночасно. Напрочуд швидкий
+for an Undead monster.	як на нежить.
+The indisputable King of Mummies.	Беззаперечний король мумій.
+He wears a crown and rotting	Носить корону й гнилі
+bandages that are decidedly royal	бинти безперечно королівського
+purple colour.	пурпурового кольору.
+Skeleton Fish having spooky empty	Риба-скелет зі страшними порожніми
+eye-holes.	очницями.
+A peg-legged, ghostly pirate	Примарний капітан-пірат на дерев'яній
+captain that takes its leisurely	нозі, що не поспішає
+time to attack the living.	нападати на живих.
+Plump and shaggy monster shaped in	Пухкий кудлатий монстр у формі
+a Rabbit. However it won't give you a	кролика. Однак «Bunny Band»
+'Bunny Band'.	він тобі не дасть.
+teleporting if it thinks that it's	телепортуючись, якщо вважає, що йому
+Posion property. It's much stronger	властивістю отрути. Набагато сильніший
+Althought its name may be	Хоч ім'я може
+large bear. It walks like it owns	великий ведмідь. Він ходить, наче лісом володіє
+It's rumoured to use a magic leaf to	Кажуть, він стає невидимим
+Green Coloured Snake living in the	Зелена змія, що живе в
+Forest or Desert. Not poisonous but	лісі чи пустелі. Не отруйна, але
+be careful.	будь обережний.
+Winged insects covered in the blood	Крилаті комахи, вкриті кров'ю
+Tiny little insect with a splendid,	Крихітна комаха з чудовим,
+Pink coloured Monkey. Not only do	Рожева мавпа. Мало того,
+they pick up everything dropped on the	що вони нахабно підбирають усе, що
+ground, outrageously, but they are	впало на землю, вони ще й
+nimble and cooperative, you must be	спритні й діють разом, тож стережися,
+cautious of being attacked by a	щоб на тебе не напали
+group.	гуртом.
+A small Squirrel with dark,	Маленька білка з темними,
+grunting restlessly. It's rough	неспокійно рохкаючи. Його грубі
+A giant Poring rarely seen in the	Велетенський Poring, що рідко трапляється в
+Morroc Desert, Mt. Mjolnir or the	пустелі Morroc, на горі Mjolnir чи в
+Prontera Maze. It may be the Master	Prontera Maze. Може, він і повелитель
+of Porings, but... it's still a	Poring, але... він усе одно
+Lord and Master of all Lunatics.	Владар і повелитель усіх Lunatic.
+Its attacks may be weak, but it	Його атаки, може, й слабкі, але він
+^0099FFItem Drops^000000: Carrot, Glass Bead,	^0099FFЗдобич^000000: Carrot, Glass Bead,
+Milk, Carrot Juice	Milk, Carrot Juice
+29. Baphomet	29. Baphomet
+^0099FFItem Drops^000000: Evil Horn,	^0099FFЗдобич^000000: Evil Horn,
+Yggdrasilberry, Animal Skin,	Yggdrasilberry, Animal Skin,
+has considerable defense.	має неабиякий захист.
+A horned goat-like beast that	Рогатий козлоподібний звір, що
+wields an intimidating scythe with	з неймовірною силою орудує грізною
+incredible might. Sired countless	косою. Батько незліченних
+Baphomet Jrs.	Baphomet Jr.
+^FF0000[Vending Guide for Dummies]^000000	^FF0000[Торгівля для чайників]^000000
+So you want to open your own shop	То ти хочеш відкрити власну крамницю,
+so that you can sell items to other	щоб продавати предмети іншим
+players and make zeny?	гравцям і заробляти zeny?
+Yes, I do!	Так, хочу!
+Close the book.	Закрити книжку.
+First, only certain job classes can	По-перше, крамниці можуть відкривати
+open vending shops. As a Merchant,	лише певні професії. Торговцем,
+Blacksmith or Alchemist, you must	ковалем чи алхіміком треба
+first learn ^009933Level 5 Enlarge Weight^000000	спершу вивчити ^009933Enlarge Weight^000000
+^009933Limit^000000, and then learn the ^009933Pushcart^000000	^009933Limit 5 рівня^000000, а тоді ^009933Pushcart^000000
+When you have learned the Pushcart	Вивчивши вміння Pushcart,
+skill, you can go ahead and rent a	можна орендувати візок у
+Cart form a Kafra Employee. Once	працівниці Kafra. Надягнутий
+this cart is equipped, it won't	візок не зникне, доки
+disappear as long as you don't take	ти його не
+However, equipping a Cart reduces	Однак візок знижує
+your movement speed. You can	швидкість руху. Її можна
+recover this movement speed by	повернути, вкладаючи й далі
+continuing to add skill points to	очки вмінь у
+the ^009933Pushcart^000000 skill.	вміння ^009933Pushcart^000000.
+Now, this next part is very	А тепер дуже важлива
+important. If you want to be able	частина. Щоб мати змогу
+to sell what is inside your cart,	продавати вміст візка,
+you must learn ^009933Level 3 Pushcart^000000 so	треба вивчити ^009933Pushcart 3 рівня^000000, щоб
+that youc an learn ^009933Vending^000000,	вивчити ^009933Vending^000000,
+allowing you to sell items inside	яке дає змогу продавати предмети з
+your cart.	візка.
+Remember, only items inside your	Пам'ятай: умінням Vending можна продавати
+Cart can be sold with the Vending	лише предмети з
+skill. Press the '^009933Alt^000000' and ^009933W^000000' keys	візка. Натисни клавіші «^009933Alt^000000» і «^009933W^000000»,
+to open the Cart Window labeled	щоб відкрити вікно візка
+'Rent a Cart Item.'	«Предмети у візку».
+You can drag and drop items from	Предмети можна перетягувати з
+your Inventory Window into this	вікна інвентаря в це
+Cart Window. You can also click the	вікно візка. Також можна натиснути
+'^009933items^000000' button int he Equipment	кнопку «^009933items^000000» у вікні
+Window (^009933Alt^000000 + ^009933Q^000000) to open the Cart	спорядження (^009933Alt^000000 + ^009933Q^000000), щоб відкрити вікно
+Window.	візка.
+Now use the Vending skill. Two	Тепер використай уміння Vending. З'являться
+windows will pop up. ^009933Available^000000	два вікна: ^009933Предмети^000000
+^009933 items for Vending^000000 and ^009933 Vend a Shop^000000.	^009933 для продажу^000000 і ^009933 Відкрити крамницю^000000.
+Drag and drop items from the	Перетягни предмети з
+^009933Available items for Vending^000000	вікна ^009933Предмети для продажу^000000
+Window into the ^009933Vend a Shop^000000 Window.	у вікно ^009933Відкрити крамницю^000000.
+Then, in the ^009933Vend a Shop^000000 window,	Потім у вікні ^009933Відкрити крамницю^000000
+you may set prices and name your	можна встановити ціни й назвати
+shop.	крамницю.
+After confirming the items and	Перевіривши предмети й
+prices, click the 'OK' button. The	ціни, натисни «OK». З'явиться
+^009933My Shop^000000 window will appear.	вікно ^009933Моя крамниця^000000.
+Congratulations, you are now	Вітаю, ти тепер
+vending your items!	торгуєш своїми предметами!
+When you close the ^009933My Shop^000000 window,	Коли закриєш вікно ^009933Моя крамниця^000000,
+your shop will be closed. You can	крамниця закриється. Ціни
+check the prices of your items in	предметів можна перевірити
+the ^009933My Shop^000000 window, and your sales	у вікні ^009933Моя крамниця^000000, а продажі
+will be recorded in the chat	записуватимуться в чат
+When everything's sold out, the	Коли все розпродано,
+shop will automatically close.	крамниця закриється сама.
+SuperNovices can learn all the	Супер-новачки можуть вивчити всі
+skills needed to open vending	вміння, потрібні для відкриття
+shops, but none of the Kafra	крамниці, але жодна працівниця Kafra
+Employees will rent Carts to them.	не дасть їм візок.
+If only they could find somewhere	Якби ж вони знайшли, де
+to rent a cart...	орендувати візок...
+^FF0000[Blacksmith Guide for Dummies]^000000	^FF0000[Ковальство для чайників]^000000
+This is a useful guide detailing	Корисний посібник, що докладно описує
+the process of Ore Refining and	очищення руди й
+Weapon Crafting for Blacksmith job	виготовлення зброї для
+class characters.	персонажів-ковалів.
+Ore Refining.	Очищення руди.
+Weapon Craft	Виготовлення зброї
+^FF0000[Ore Refining for Dummies]^000000	^FF0000[Очищення руди для чайників]^000000
+Rough ores, like Iron Ore, and	Сиру руду, як-от Iron Ore, і
+rough enchanted stones can be	сирі зачаровані камені можна
+refined to create a higher quality	очистити, щоб отримати якісніший
+metal or stone. Refining rough	метал чи камінь. Для очищення сировини
+materials requires a ^0099FFMini Furnace^000000.	потрібна ^0099FFMini Furnace^000000.
+Several rough ores are also needed	Щоб отримати одну одиницю вищої якості,
+to create just one of a higher	потрібно кілька шматків
+quality. When you think you have	сирої руди. Коли вважатимеш, що маєш
+enough rough ores or stones of the	досить сирої руди чи каменів
+same kind, double-click the Mini	одного виду, двічі клацни Mini
+Furnace item in the Inventory	Furnace у вікні
+If you have the available materials	Якщо маєш потрібні матеріали
+and creation skills, a list of	й уміння, з'явиться список
+enchanted stones or metals that you	зачарованих каменів чи металів, які
+can create will appear in a new	можна створити, у новому
+window labeled ^0099FFItem List you can^000000	вікні ^0099FFСписок предметів, які можна^000000
+^0099FFcraft^000000.	^0099FFстворити^000000.
+However, if you don't have the	Однак якщо бракує
+necessary skills or materials, you	потрібних умінь чи матеріалів, ти
+will receive a message stating '^0099FFYou^000000	отримаєш повідомлення «^0099FFТи^000000
+^0099FFcan't Create Items yet^000000'.	^0099FFще не можеш створювати предмети^000000».
+Remember that there is a	Пам'ятай, що
+possibility that the refining	очищення може
+process may fail. Also, be aware	не вдатися. А ще зважай,
+that a Mini Furnace will be used	що Mini Furnace витрачається
+each time you double-click it,	щоразу, як ти двічі клацаєш її,
+regardless of the end result.	незалежно від результату.
+^FF0000[Weapon Craft for Dummies]^000000	^FF0000[Виготовлення зброї для чайників]^000000
+To create weapons, you must first	Щоб створювати зброю, треба спершу
+learn the appropriate smithing	вивчити відповідні ковальські
+skills, depending on the weapon you	вміння залежно від зброї, яку
+wish to create. The following is a	хочеш створити. Ось
+list of Blacksmith weapon creation	список умінь коваля для створення
+skills.	зброї.
+^0099FFSmith Dagger^000000	^0099FFSmith Dagger^000000
+^0099FFSmith Sword^000000	^0099FFSmith Sword^000000
+^0099FFSmith Two-handed Sword^000000	^0099FFSmith Two-handed Sword^000000
+^0099FFSmith Axe^000000	^0099FFSmith Axe^000000
+^0099FFSmith Mace^000000	^0099FFSmith Mace^000000
+^0099FFSmith Spear^000000	^0099FFSmith Spear^000000
+^0099FFSmith Knucklebrace^000000	^0099FFSmith Knucklebrace^000000
+Every Weapon requires ^0099FFSteel^000000 and the	Для кожної зброї потрібні ^0099FFSteel^000000 і
+consumption of one ^0099FFHammer^000000.	один ^0099FFHammer^000000.
+When you double-click on a Hammer	Коли двічі клацнеш Hammer
+item in the Inventory Window, a new	у вікні інвентаря, з'явиться нове
+^0099FFcraft^000000 will appear.	вікно ^0099FFстворення^000000.
+A list of weapons that you are	З'явиться список зброї, яку
+currently able to craft will	ти зараз можеш створити.
+appear. Clicking a Weapon in that	Клацнувши зброю в цьому
+list will show the items required	списку, побачиш предмети, потрібні
+for creation.	для створення.
+In that list window, there are 3	У вікні списку є 3
+sockets into which you can insert	слоти, у які можна вставити
+additional items, such as Enchanted	додаткові предмети, як-от зачаровані
+Stones or Star Crumbs, which enable	камені чи Star Crumb, щоб
+you to enhance the smithed weapon.	посилити викувану зброю.
+Afterwards, cick the 'OK' button	Потім натисни «OK»,
+to confirm that you want to create	щоб підтвердити створення
+the selected item. The materials	вибраного предмета. Матеріали,
+required to create the weapon will	потрібні для зброї, автоматично
+be automatically consumed from your	заберуться з твого
+inventory.	інвентаря.
+The chance of smithing success will	Шанс успішного кування
+depend on your character stats and	залежить від характеристик, умінь
+skills, and other factors. If the	та інших чинників. Якщо
+smithing fails, any items used to	кування не вдасться, усі предмети,
+create the new weapon will still be	використані для нової зброї, все одно
+consumed. Good luck!	витратяться. Удачі!
+[Alberta: The Port City]	[Alberta: портове місто]
+Welcome to Alberta, the Port City.	Ласкаво просимо до Alberta, портового міста.
+In Alberta, you can find the Merchant guild where adventurers can change their job to merchant	В Alberta є гільдія торговців, де шукачі пригод можуть стати торговцями
+As a city that provides dependable sea travel, Alberta has provided the means for the foreign commerce that has brought prosperity to the Rune-Midgarts Kingdom.	Як місто надійних морських перевезень, Alberta забезпечила зовнішню торгівлю, що принесла процвітання королівству Rune-Midgarts.
+On the docks, you may find representatives from foreign lands that will guide tourists to their countries.	У доках можна знайти представників далеких країн, що проводять туристів до своїх земель.
+Among seafarers, there is a rumor of a place known as ^338C60Turtle Island^000000. Intrepid adventurers may seek to investigate this rumor and learn the truth for themselves	Серед мореплавців ходять чутки про місце під назвою ^338C60Turtle Island^000000. Сміливі шукачі пригод можуть перевірити ці чутки й дізнатися правду самі
+There is also a sunken ship that has been discovered near Alberta, and it has become a popular area for adventurers to explore	Біля Alberta знайшли й затонулий корабель, і він став популярним місцем для досліджень
+From Alberta, ^1F3A11Payon^000000 is located to the Northwest. You can board passenger ships at the dock to travel to ^5E5C69Izlude^000000.	Від Alberta ^1F3A11Payon^000000 на північному заході. У доках можна сісти на пасажирський корабель до ^5E5C69Izlude^000000.
+Enjoy your travels.	Приємних мандрів.
+[Geffen: The City of Magic]	[Geffen: місто магії]
+Welcome to Geffen, the City of Magic. Geffen is well known for its various legends related to magic.	Ласкаво просимо до Geffen, міста магії. Geffen славиться численними легендами, пов'язаними з магією.
+Points of interest in the city include the Forge, where people can change their jobs to Blacksmith, the Magic Academy for aspiring mages, and the Geffen Tower for the Wizard job change.	Серед цікавих місць — кузня, де можна стати ковалем, магічна академія для майбутніх магів і вежа Geffen для зміни професії на чарівника.
+Underneath the Geffen Tower lies a dungeon in which dreadful monsters are rumored to appear.	Під вежею Geffen — підземелля, де, кажуть, з'являються жахливі монстри.
+It is said that the lost city of Gefenia, a place of elven lore and legend, is hidden within the depths of this dungeon.	Кажуть, що в глибинах цього підземелля захована загублена ельфійська Gefenia — місто переказів і легенд.
+From Geffen, the ^828E28Orc Village^000000 is located to the South, ^4C6055Glast Heim^000000 to the West, ^6D6FE0Prontera^000000 to the far East, and ^744B2DMt. Mjolnir^000000 to the North. Enjoy your stay here in Geffen.	Від Geffen ^828E28Orc Village^000000 на півдні, ^4C6055Glast Heim^000000 на заході, ^6D6FE0Prontera^000000 далеко на сході, а ^744B2DMt. Mjolnir^000000 на півночі. Приємного перебування в Geffen.
+[Orc Dungeon]	[Підземелля орків]
+^6B1312Caution!^000000	^6B1312Увага!^000000
+The Orc Dungeon is comprised of 2 levels. Although not very strong individually, the monsters here attack in groups. Be careful.	Підземелля орків має 2 рівні. Хоч поодинці монстри тут не дуже сильні, вони нападають гуртом. Будьте обережні.
+Only in this dungeon will you be able to encounter Orc Skeletons, Zenorcs and Orc Zombies.	Лише в цьому підземеллі можна зустріти Orc Skeleton, Zenorc і Orc Zombie.
+Holy attribute weapons will greatly aid you in this place, since most of the monsters in this dungeon are Undead.	Зброя святої властивості тут дуже допоможе, бо більшість монстрів цього підземелля — нежить.
+If you don't have a Holy Weapon and you're teamed with a Priest, the Priest's Aspersio spell would be of tremendous help.	Якщо у вас немає святої зброї, але ви в групі зі священником, закляття Aspersio дуже допоможе.
+[Byalan Island]	[Острів Byalan]
+The Izlude dungeon is comprised of 5 levels. The first few levels are suited for newer adventurers.	Підземелля Izlude має 5 рівнів. Перші рівні підходять новачкам.
+As you venture deeper into the Byalan dungeon, you will encounter stronger, more powerful monsters.	Що глибше в підземелля Byalan, то сильніші й могутніші монстри трапляються.
+With a few exceptions, most of the monsters in this dungeon are of the Water attribute. Therefore, a Wind attribute weapon will help you greatly	За кількома винятками, більшість монстрів тут водної властивості. Тож зброя властивості вітру дуже допоможе
+[Izlude: The Satellite City]	[Izlude: місто-супутник]
+Welcome to Izlude, the satellite of Prontera. Izlude was built to support Prontera's defense and to accommodate its burgeoning population	Ласкаво просимо до Izlude, супутника Prontera. Izlude збудували для підтримки оборони Prontera й розміщення її зростаючого населення
+Points of interest include the Swordsman Association building which allows adventurers to change their job to Swordsman, and the Battle Area that is North of Izlude.	Серед цікавих місць — будівля Асоціації мечників, де можна стати мечником, і бойова арена на північ від Izlude.
+At the docks, you may take a ship and travel to ^123972Alberta^000000 or ^2F0400Byalan Island^000000.	У доках можна сісти на корабель до ^123972Alberta^000000 чи ^2F0400острова Byalan^000000.
+From Izlude, ^6D6FE0Prontera^000000 is located to the Northwest, and ^1F3A11Payon^000000 is located to the South.	Від Izlude ^6D6FE0Prontera^000000 на північному заході, а ^1F3A11Payon^000000 на півдні.
+Enjoy your travels in the Rune-Midgarts Kingdom.	Приємних мандрів королівством Rune-Midgarts.
+[Payon: The Mountain City]	[Payon: гірське місто]
+Welcome to Payon, the mountain city. Payon has recently been renovated, so we hope you enjoy the clean, nice streets and buildings.	Ласкаво просимо до Payon, гірського міста. Payon нещодавно оновили, тож сподіваємося, вам сподобаються чисті, гарні вулиці й будівлі.
+Payon is famous for being a city of archery. For a long time, its citizens have made their living by hunting with bows and arrows. Bow crafting and training have also been developed here in Payon	Payon славиться як місто лучників. Здавна його мешканці жили з полювання з луком. Тут розвинулися й виготовлення луків, і тренування
+Payon has various armor and weapons, especially for the Archer class. If you wish to become an Archer, it would be best to become familiar with this city.	У Payon різна броня й зброя, особливо для класу лучника. Якщо хочете стати лучником, варто добре познайомитися з цим містом.
+Payon Palace is located in the center of the city. The Archer Village is located in the Northern part of Payon. There, people can change their jobs to Archer.	Палац Payon у центрі міста. Селище лучників у північній частині Payon. Там можна стати лучником.
+Near the Archer Village, you can find the ^2F0400Payon Cave^000000 where Undead monsters reside.	Біля селища лучників є ^2F0400печера Payon^000000, де живе нежить.
+From Payon, ^123972Alberta^000000 is located to the Southeast, and ^866C4BMorroc^000000 is to the West. ^5E5C69Izlude^000000 and ^6D6FE0Prontera^000000 are North of Payon.	Від Payon ^123972Alberta^000000 на південному сході, а ^866C4BMorroc^000000 на заході. ^5E5C69Izlude^000000 і ^6D6FE0Prontera^000000 на північ від Payon.
+[Archer Village]	[Селище лучників]
+Welcome to the Payon Archer Village where Novices can change their jobs to Archer.	Ласкаво просимо до селища лучників Payon, де новачки можуть стати лучниками.
+The Archer Village provides Bows and Tights that are available for purchase. These are necessities for new Archers and Hunters.	У селищі лучників продають луки й трико. Вони необхідні новим лучникам і мисливцям.
+If you wish to become an Archer, it is suggested to become familiar with this village. For aspiring Hunters, the Hunter Guild is located in a field that is East of Payon.	Якщо хочете стати лучником, варто добре познайомитися з цим селищем. Для майбутніх мисливців гільдія мисливців у полі на схід від Payon.
+[Payon Cave]	[Печера Payon]
+Payon Cave consists of 5 levels full of Undead and Demon monsters. Beware of swarms of Hydra in the third and fourth levels.	Печера Payon має 5 рівнів, повних нежиті й демонів. Стережіться зграй Hydra на третьому й четвертому рівнях.
+In the fifth level, there is a pretty, yet dreadful boss monster known as ^6B1312Moonlight^000000 that spawns at certain times. Approach with extreme caution.	На п'ятому рівні в певний час з'являється гарна, але жахлива босиня ^6B1312Moonlight^000000. Наближайтеся вкрай обережно.
+[Prontera: Capital of the]	[Prontera: столиця]
+[Rune-Midgards Kingdom]	[королівства Rune-Midgards]
+Welcome to Prontera, the capital city of Rune-Midgard.	Ласкаво просимо до Prontera, столиці Rune-Midgard.
+Prontera is located in the center of the Rune-Midgard continent and is very well-known as a city of flourishing commerce.	Prontera розташована в центрі континенту Rune-Midgard і добре відома як місто квітучої торгівлі.
+In this city, you can fint the Sanctuary, where people can change their jobs to Acolyte and Priest.	У цьому місті є Святилище, де можна стати служкою чи священником.
+You can also find the Castle, where people can change their jobs to Crusader.	Також є замок, де можна стати хрестоносцем.
+Please feel free to explore the streets of Prontera, as there are various tourist attractions within the city.	Не соромтеся досліджувати вулиці Prontera, бо в місті багато туристичних пам'яток.
+When you need to upgrade your weapons and armors, please visit the building in the 5 o'clock direction from the fountain in the center of Prontera.	Коли треба покращити зброю й броню, завітайте до будівлі в напрямку 5 годин від фонтану в центрі Prontera.
+From Prontera, ^5E5C69Izlude^000000 is located to the Southeast, ^1F3A11Payon^000000 to the far South, ^683C1FGeffen^000000 to the far West and ^2D3832Al De Baran^000000 to the far North.	Від Prontera ^5E5C69Izlude^000000 на південному сході, ^1F3A11Payon^000000 далеко на півдні, ^683C1FGeffen^000000 далеко на заході, а ^2D3832Al De Baran^000000 далеко на півночі.
+Enjoy Your time in Prontera.	Приємного часу в Prontera.
+[Coal Mine]	[Вугільна шахта]
+The Coal Mine consists of a total of 3 levels. This dungeon is suited to both new and experienced adventurers, depending on the dungeon level.	Вугільна шахта має 3 рівні. Залежно від рівня, підземелля підходить і новачкам, і досвідченим шукачам пригод.
+In the third level, monsters tend to attack adventurers in swarms, so avoid being surrounded. Since this area is a mine, many Ores can be found within the depths of this dungeon.	На третьому рівні монстри зазвичай нападають зграями, тож не дайте себе оточити. Оскільки це шахта, у її глибинах можна знайти багато руди.
+[Morroc: The Frontier Town]	[Morroc: прикордонне місто]
+Welcome to Morroc, the City of the	Ласкаво просимо до Morroc, міста
+Desert. Morroc was built on an	пустелі. Morroc збудований
+on an oasis, so this town can accommodate	на оазі, тож місто може прийняти
+its many visitors and travelers.	безліч гостей і мандрівників.
+Morroc Castle lies in the center of	Замок Morroc у центрі
+this city. Please feel free to	міста. Не соромтеся
+explore this town, and enjoy its	досліджувати місто й насолоджуватися
+unique atmosphere. However, watch	його неповторною атмосферою. Однак
+your pockets and beware of Rogues	пильнуйте кишені й стережіться розбійників
+and Thieves.	й злодіїв.
+From Morroc, the ^6B1312Pyramid Dungeon^000000	Від Morroc ^6B1312Pyramid Dungeon^000000
+can be found to the Northwest, and	на північному заході, а
+the ^6B1312Sphinx Dungeon^000000 can be found to	^6B1312Sphinx Dungeon^000000 — на
+the West. To the southeast, you may	заході. На південному сході можна
+find ^6B1312Ant Hell.	знайти ^6B1312Ant Hell.
+The Assassin Guild is rumored to be	Кажуть, гільдія убивць
+located to the Southeast. When you	на південному сході. Якщо
+head East from Morroc, and then	піти від Morroc на схід, а тоді
+North, you will arrive at	на північ, дійдете до
+^6D6FE0Prontera^000000.	^6D6FE0Prontera^000000.
+[Comodo: The Beach City]	[Comodo: пляжне місто]
+Welcome! This town of Comodo is	Ласкаво просимо! Місто Comodo
+surrounded by many ancient relics	оточене багатьма давніми реліквіями
+from a forgotten era.	забутої епохи.
+Only in Comodo can you find the	Лише в Comodo є
+Dancer Guild and Bard Guild which	гільдії танцівниць і бардів,
+provide the opportunity for	що дають змогу
+adventurers to change their jobs to	шукачам пригод стати
+Dancers and Bards.	танцівницями й бардами.
+You can also visit the Casino,	Також можна завітати до казино,
+which is a popular as a tourist	популярної туристичної
+attraction and place to lounge	пам'ятки й місця відпочинку
+You can buy Berserk Potions, a	У місцевих торговців припасами можна купити Berserk Potion,
+special product of Comodo, from the	особливий продукт
+Tool Dealers in the area.	Comodo.
+There are 3 caves around Comodo	Довкола Comodo 3 печери,
+that are inhabited by many	де живе багато
+different monsters. If you enter	різних монстрів. Якщо
+these areas, please be extremely	ввійдете туди, будьте вкрай
+careful.	обережні.
+From Comodo, you can travel to	Від Comodo можна дістатися до
+^866C4BMorroc^000000 through the East Cave	^866C4BMorroc^000000 через Східну печеру
+and to ^7D2272Umbala^000000 through the North	й до ^7D2272Umbala^000000 через Північну
+Cave.	печеру.
+To the East, you can find ^BF2B0DParos	На сході можна знайти ^BF2B0DParos
+^BF2B0DLighthouse^000000, where the Rogue Guild	^BF2B0DLighthouse^000000, де розташована гільдія
+is located. Enjoy the Comodo night	розбійників. Насолоджуйтеся нічним життям
+life~	Comodo~
+[Umbala: The Utan Village]	[Umbala: селище утанів]
+Welcome to Umbala,	Ласкаво просимо до Umbala,
+the village of the Utan tribe.	селища племені Утан.
+Umbala, as well as the Utan tribe	Umbala, а також плем'я Утан,
+which speak their own unique	що розмовляє власною неповторною
+language, was recently discovered	мовою, нещодавно відкрили
+by a few intrepid adventurers.	кілька сміливих шукачів пригод.
+Scholars believe that Umbala may be	Учені вважають, що Umbala може бути
+the border between our world	межею між нашим світом
+and another realm. They believe the	та іншим світом. Вони вважають, що
+junction between the worlds might	місцем з'єднання світів може
+be the Yggdrasil tree to the North.	бути дерево Yggdrasil на півночі.
+Points of interest include the	Серед цікавих місць —
+Chief's House, the Shaman's House,	дім вождя, дім шамана
+and the Bungee Jump Area. Thousands	й місце для банджі-джампінгу. Тисячі
+of tourists visit the Bungee Jump	туристів приходять до місця для банджі-джампінгу,
+Area to test their courage.	щоб перевірити свою відвагу.
+From Umbala, head South to go to	Від Umbala йдіть на південь до
+^D91B73Comodo^000000. Please enjoy your	^D91B73Comodo^000000. Приємного
+stay here in Umbala.	перебування в Umbala.
+[Orc Village]	[Селище орків]
+Beyond this point	За цим місцем
+lies the Orc Village.	лежить селище орків.
+Be aware that this village is	Зважайте, що в селищі
+teeming with dangerous Orcs, namely	повно небезпечних орків, а саме
+Orc Warriors, Orc Ladies and High	Orc Warrior, Orc Lady й High
+Orcs. Two boss monsters, ^6B1312Orc Hero^000000	Orc. Два боси, ^6B1312Orc Hero^000000
+and ^6B1312Orc Lord^000000 will also appear at certain times.	і ^6B1312Orc Lord^000000, теж з'являються в певний час.
+[Kobold Village]	[Селище кобольдів]
+You're heading to the Kobold Village.	Ви прямуєте до селища кобольдів.
+Please be aware this village is filled with many kobolds.	Зважайте, що в цьому селищі повно кобольдів.
+[Goblin Village]	[Селище гоблінів]
+You're heading to the Goblin Village.	Ви прямуєте до селища гоблінів.
+Please be aware this village is filled with many goblins.	Зважайте, що в цьому селищі повно гоблінів.
+[Culvert]	[Culvert]
+Culvert is comprised of a total of	Culvert має загалом
+4 levels, and is a good training	4 рівні й добре підходить для тренування
+ground for new adventurers.	нових шукачів пригод.
+In order to access the Culver, you	Щоб потрапити в Culvert,
+must volunteer as a monster	треба зголоситися винищувачем
+exterminator at the Prontera	монстрів у лицарському ордені
+Chivalry. Remember that the	Prontera. Пам'ятайте, що
+monsters here may attack in	монстри тут можуть нападати
+swarms.	зграями.
+In the fourth level of the Prontera	На четвертому рівні Prontera
+Culvert, you may encounter the boss	Culvert можна зустріти боса
+monster known as the ^6B1312Golden Thief	на ім'я ^6B1312Golden Thief
+^6B1312Bug^000000. New adventurers should	^6B1312Bug^000000. Новим шукачам пригод
+exercise caution.	варто бути обережними.
+[Juno: Capital of]	[Juno: столиця]
+[The Schwarzwald Republic]	[Республіки Schwarzwald]
+Welcome to Juno, the City of Sages.	Ласкаво просимо до Juno, міста мудреців.
+Juno is kept aloft in the air by	Juno тримається в повітрі
+the power of the Ymir Heart	завдяки силі уламків
+Pieces	Серця Ymir
+Those interested in becoming Sages	Тим, хто хоче стати мудрецем,
+should visit the Sage Castle for	варто завітати до замку мудреців
+more information on the Sage job	по відомості про професію мудреця
+skill.	(вміння).
+it off.	знімеш.
+and its requirements.	і вимоги до неї.
+Other notable places include the	Серед інших визначних місць —
+Monster Museum, Magic Academy	музей монстрів, магічна академія
+and the Juno Library.	й бібліотека Juno.
+Somewhere around Juno, there is	Десь біля Juno є
+information regarding secret access	відомості про таємний шлях
+to the world where adventurers may	у світ, де шукачі пригод можуть
+be reborn with newfound strength.	переродитися з новою силою.
+To the Southeast of Juno lies ^6B1312Nogg	На південний схід від Juno лежить ^6B1312Nogg
+^6B1312Road^000000, the Magma Dungeon. Nogg Road	^6B1312Road^000000, магмове підземелля. Nogg Road
+is infamous for its aggressive	сумнозвісна своїми агресивними
+creatures, so be careful	істотами, тож будьте обережні
+From Juno, ^2D3832Al De Baran^000000, a city of	Від Juno ^2D3832Al De Baran^000000, місто
+the Rune-Midgarts Kingdom, is	королівства Rune-Midgarts,
+located to the South.	розташоване на півдні.
+[Al De Baran: The Border City]	[Al De Baran: прикордонне місто]
+Welcome to Al De Baran, the border	Ласкаво просимо до Al De Baran, прикордонного
+city of the Rune-Midgarts Kingdom.	міста королівства Rune-Midgarts.
+Al De Baran's beautiful canals and	Прекрасні канали й
+majestic Clock Tower are a source	велична годинникова вежа Al De Baran —
+of pride for its citizens.	гордість його мешканців.
+Adventurers can explore the Clock	Шукачі пригод можуть досліджувати
+Tower located in the city's center.	годинникову вежу в центрі міста.
+Other notable places are the Kafra	Інші визначні місця — штаб-квартира
+Corporation Headquarters, and the	корпорації Kafra і
+Alchemist Guild which provides the	гільдія алхіміків, де можна
+Alchemist job change.	стати алхіміком.
+There is a fully trained Santa	Десь в Al De Baran є повністю
+Claus somewhere in Al De Baran who	навчений Санта Клаус, що
+can send you to the magical town of	може відправити вас до чарівного міста
+^1D2585Lutie^000000. If you're interested in	^1D2585Lutie^000000. Якщо хочете
+seeing it for yourself, you must	побачити його на власні очі, шукайте
+seek Santa Claus.	Санта Клауса.
+From this city, ^60D5FDJuno^000000 is located to	Від цього міста ^60D5FDJuno^000000
+the North, and ^6D6FE0Prontera^000000 is located	на півночі, а ^6D6FE0Prontera^000000
+to the South.	на півдні.
+[Clock Tower]	[Годинникова вежа]
+Only well-experienced adventurers	Лише досвідченим шукачам пригод
+should consider entering the Clock	варто входити в годинникову
+Tower. There are a total of 8	вежу. Усього в ній 8
+levels: 4 beneath the ground and 4 above the earth.	рівнів: 4 під землею й 4 над землею.
+The main monsters of the Clock	Головні монстри годинникової
+Tower are Clocks, Alarms and	вежі — Clock, Alarm і
+Bathories. Beware of the Clock	Bathory. Стережіться Clock
+Tower Keepers on patrol.	Tower Keeper, що патрулюють.
+The paths in the Clock Tower are	Стежки в годинниковій вежі
+winding and complicated, so please	звивисті й заплутані, тож, будь ласка,
+be careful and avoid getting	будьте обережні, щоб не
+lost.	заблукати.
+[Sphinx]	[Сфінкс]
+The Sphinx consists of 5 levels.	Сфінкс має 5 рівнів.
+This dungeon is suited for training	Це підземелля підходить для тренування
+well-experienced adventurers.	досвідчених шукачів пригод.
+There are many aggressive monsters	У Сфінксі живе багато
+residing in the Sphinx, and it is	агресивних монстрів, і якщо
+advised to run away if you happen	вони вас оточать, краще
+to be surrounded by them.	тікати.
+In the fifth level, the boss	На п'ятому рівні в певний час
+monster ^6B1312Pharaoh^000000 will appear at	з'являється бос ^6B1312Pharaoh^000000.
+certain times. Exorcise with	Виганяйте його
+extreme prejudice.	без жодної жалості.
+[Geffen Dungeon]	[Підземелля Geffen]
+Geffen dungeon is consisted of 3 levels	Підземелля Geffen має 3 рівні
+is too difficult for new adventurers to venture.	й надто складне для новачків.
+As main monsters constantly appear,	Серед головних монстрів, що постійно з'являються, —
+there are ^6B1312Hunter Flies^000000, ^6B1312Nightmares^000000 and ^6B1312Jakks^000000.	^6B1312Hunter Fly^000000, ^6B1312Nightmare^000000 і ^6B1312Jakk^000000.
+Nightmares and Jakks only appear in this dungeon.	Nightmare і Jakk трапляються лише в цьому підземеллі.
+On the 2nd level of this dungeon,	На 2-му рівні цього підземелля
+^6B1312Ogretooth^000000, the creature of a doomed sword and ^6B1312Dracula^000000,	^6B1312Ogretooth^000000, створіння проклятого меча, і ^6B1312Dracula^000000,
+the boss monster appear without warning.	бос, з'являються без попередження.
+On the 3rd level, ^6B1312Doppelganger^000000 one of the strongest boss monster appears at certain time.	На 3-му рівні в певний час з'являється ^6B1312Doppelganger^000000, один із найсильніших босів.
+[Winter Town, Lutie]	[Зимове місто Lutie]
+Welcome to Lutie, the town of snowfall.	Ласкаво просимо до Lutie, міста снігопадів.
+Manufacturing toys in the toy factory is the main	Виготовлення іграшок на фабриці — головна
+business of this town.	справа цього міста.
+You can access to the toy factory dungeon	Потрапити до підземелля фабрики іграшок
+at the north of Lutie.	можна на півночі Lutie.
+Please remember to visit Lutie in Christmas season.	Не забудьте завітати до Lutie на Різдво.
+There are various event held with joy.	Тоді тут радісно проводять різні свята.
+Please beware of ^6B1312Stormy Knight^000000 and ^6B1312Hatii^000000 the boss monsters of the toy factory dungeon.	Стережіться ^6B1312Stormy Knight^000000 і ^6B1312Hatii^000000, босів підземелля фабрики іграшок.
+[Toy Factory]	[Фабрика іграшок]
+Toy Factory is consisting of 2 levels.	Фабрика іграшок має 2 рівні.
+This dungeon is not that difficult to venture for new adventurers,	Це підземелля не надто складне для новачків,
+but there are 3 dangerous boss monsters spawn at certain time.	але в певний час тут з'являються 3 небезпечні боси.
+In 1st level, you will encounter a boss monster, ^6B1312Angeling^000000.	На 1-му рівні вас чекає бос ^6B1312Angeling^000000.
+In 2nd level, you will encounter 2 dangrous boss monsters which are	На 2-му рівні — 2 небезпечні боси:
+^6B1312Stormy Knight^000000 and ^6B1312Hatii^000000. It is advised to be attentive while venturing.	^6B1312Stormy Knight^000000 і ^6B1312Hatii^000000. Радимо бути уважними.
+For your reference, ^6B1312Myst Cases^000000, ^6B1312Cruisers^000000 and ^6B1312Cookies^000000 only appear in this dungeon.	До відома: ^6B1312Myst Case^000000, ^6B1312Cruiser^000000 і ^6B1312Cookie^000000 трапляються лише в цьому підземеллі.
+[The Magma Dungeon, Nogg Road]	[Магмове підземелля Nogg Road]
+Nogg Road is filled with very dangerous creatures.	Nogg Road повна дуже небезпечних істот.
+It is limited to enter only to well-experienced adventurers.	Входити сюди можуть лише досвідчені шукачі пригод.
+Main Monsters of this dungeon is	Головні монстри цього підземелля —
+^6B1312Kahos^000000 and ^6B1312Nightmare Terrors^000000.	^6B1312Kaho^000000 і ^6B1312Nightmare Terror^000000.
+Please be attentive.	Будьте уважні.
+[City of the Dead, Nifflheim]	[Місто мертвих Niflheim]
+Welcome to Nifflheim, the City of the Dead.	Ласкаво просимо до Niflheim, міста мертвих.
+Nifflheim was known as the other world where	Niflheim знали як інший світ, куди
+you come after the death.	потрапляєш після смерті.
+However, recently people found out a secret path behind of a mysterious tree.	Однак нещодавно люди знайшли таємний шлях за таємничим деревом.
+So, you will find many other people travelling around this area.	Тож тут можна зустріти багато мандрівників.
+As a tourist attraction, The Witch's castle is suggested.	Як туристичну пам'ятку радимо замок відьми.
+Unlike normal towns, it is prohibited to save respawn point or	На відміну від звичайних міст, у Niflheim заборонено зберігати точку відродження чи
+warp point inside Nifflheim. Also monsters spawn within the town as well.	точку телепорту. Також монстри з'являються й у самому місті.
+Especially, please be attentive with a boss monster	Особливо стережіться боса
+called ^6B1312Lord of the Death^000000.	на ім'я ^6B1312Lord of the Death^000000.
+When you go ahead west, you will arrive at ^6B1312Valley of Gyoll^000000	Якщо піти на захід, дійдете до ^6B1312Valley of Gyoll^000000,
+where all the powerful and fearful monsters dwell upon.	де живуть усі могутні й страшні монстри.
+It is suggested to leave the area immediately in case of a new solo adventurer.	Новачкам-одинакам радимо негайно покинути цю місцевість.
+[Ant Hell]	[Ant Hell]
+Ant Hell is consisting of 2 levels.	Ant Hell має 2 рівні.
+As the name shows, this dungeon is filled with various ants	Як видно з назви, підземелля повне різних мурах
+and good as the training grounds for new adventurers.	і добре підходить для тренування новачків.
+However, please be aware that ^6B1312Maya Purple^000000 appears in the 1st level	Однак зважайте, що ^6B1312Maya Purple^000000 з'являється на 1-му рівні,
+and ^6B1312Maya^000000 does in the 2nd level. They are the queens of ants.	а ^6B1312Maya^000000 — на 2-му. Це королеви мурах.
+Also, in the field where you're standing	Також у полі, де ви стоїте,
+a boss monster called ^6B1312Phreeoni^000000 will appear at certain time.	у певний час з'являється бос ^6B1312Phreeoni^000000.
+[Pyramids]	[Піраміди]
+Pyramids is consisting of total 7 levels as 4 levels on the earth and the rest under the ground.	Піраміди мають загалом 7 рівнів: 4 над землею, решта під землею.
+First few levels are suited for new adventurers to venture, but as deeper you go down, you will encounter stronger monsters.	Перші рівні підходять новачкам, але що глибше спускаєтеся, то сильніші монстри трапляються.
+In first level, there is the thief guild where people can change their jobs into Thief.	На першому рівні є гільдія злодіїв, де можна стати злодієм.
+In the 4:th level, a boss monster called ^6B1312Osiris^000000 appears at certain time.	На 4-му рівні в певний час з'являється бос ^6B1312Osiris^000000.
+In the 3:d basement, ^6B1312Amon Ra^000000 appears at certain time.	На 3-му підземному рівні в певний час з'являється ^6B1312Amon Ra^000000.
+^6B1312Owl Baron^000000, ^6B1312Owl Duke^000000, ^6B1312Dark Illusion^000000,	^6B1312Owl Baron^000000, ^6B1312Owl Duke^000000, ^6B1312Dark Illusion^000000,
+^6B1312Bloody Knight^000000, ^6B1312Abysmal Knight^000000, ^6B1312Chimera^000000	^6B1312Bloody Knight^000000, ^6B1312Abysmal Knight^000000, ^6B1312Chimera^000000
+[Glast Heim]	[Glast Heim]
+Glast Heim is an enormous dungeon with countless levels.	Glast Heim — величезне підземелля з безліччю рівнів.
+This dungeon is definately not for new or experienced adventurers	Це підземелля точно не для новачків і навіть не для досвідчених шукачів пригод,
+but for dungeon experts.	а для знавців підземель.
+There are many fearsome monsters such as ^6B1312Dark Lord^000000,	Тут багато страшних монстрів, як-от ^6B1312Dark Lord^000000,
+^6B1312Owl Baron^000000, ^6B1312Owl Duke^000000, ^6B1312Dark Illusion^000000, ^6B1312Bloody Knight^000000, ^6B1312Abysmal Knight^000000, ^6B1312Chimera^000000 and various types of doomed swords.	^6B1312Owl Baron^000000, ^6B1312Owl Duke^000000, ^6B1312Dark Illusion^000000, ^6B1312Bloody Knight^000000, ^6B1312Abysmal Knight^000000, ^6B1312Chimera^000000 і різні прокляті мечі.
+However, more difficult the expedition is, greater the reward is.	Однак що складніша експедиція, то більша нагорода.
+Therefore, this dungeon is pretty popular among dungeon experts.	Тож це підземелля досить популярне серед знавців.
+Enjoy your dungeon expedition.	Приємної експедиції підземеллям.
+[Kachua]	[Качуа]
+Diamonds...!	Діаманти...!
+I simply can't get my mind off	Я просто не можу перестати
+them! Ever since that man	про них думати! Відколи той чоловік
+showed me that diamond,	показав мені той діамант,
+it's been all I think about!	я тільки про нього й думаю!
+Would you like to have mine?	Хочете отримати мій?
+Ah, what a shame...	Ах, яка шкода...
+Yes, I know...	Так, я знаю...
+Even among everything	Навіть серед усього
+in my collections, nothing	в моїх колекціях ніщо
+compares to diamonds...	не зрівняється з діамантами...
+*piff*	*пф*
+You don't have any diamonds!	У вас немає діамантів!
+Don't even try to fool me!	Навіть не намагайтеся мене обдурити!
+Are you sure you don't mind	Ви певні, що не шкода
+giving this to me? Thank you	віддати його мені? Щиро
+so much! I don't have much in	дякую! Грошей у мене небагато,
+the way of money, but i can give	але я можу дати
+you something from one of my	вам щось з однієї зі своїх
+collections~	колекцій~
+You brought too many things.	Ви принесли забагато речей.
+You can't receive this item now.	Зараз ви не можете отримати цей предмет.
+You better reorganize your inventory and try again.	Краще впорядкуйте інвентар і спробуйте ще раз.
+So what would	То що б
+you like to have?	ви хотіли отримати?
+Weapon	Зброю
+Armor	Броню
+Garment	Плащ
+Helmet	Шолом
+Ah~ that Diamond is so beautiful.	Ах~ який прекрасний цей діамант.
+I wish I could repay you better.	Хотіла б я віддячити вам краще.
+[Dwayne]	[Двейн]
+I've dug up a fortune!	Я викопав цілий статок!
+Diamonds! Hundreds and	Діаманти! Сотні й
+thousands of Diamonds,	тисячі діамантів,
+all of them mine!	і всі мої!
+I'm rich!	Я багатий!
+I want to buy some.	Я хочу купити трохи.
+Congratulations.	Вітаю.
+Haha, thank you~	Ха-ха, дякую~
+If by any chance	Якщо раптом
+you need a diamond,	вам знадобиться діамант,
+please drop by.	заходьте.
+I'll sell them to	Продам їх
+you at a cheap price.	вам дешево.
+Ah, you have an	А, ви знаєтеся
+eye for valuables!	на коштовностях!
+Sure, sure why not!	Звісно, звісно, чому б ні!
+I'll give you a discount, too!	Ще й знижку дам!
+55,000 Zeny for a diamond,	55,000 Zeny за діамант,
+how does that sound?	як вам?
+How many	Скільки
+diamonds do you need?	діамантів вам потрібно?
+If you change your mind	Якщо передумаєте,
+please enter '0' to cancel	введіть «0», щоб скасувати
+Alright, you've	Гаразд, ви
+canceled the trade.	скасували угоду.
+The maximum number you can enter is 500.	Найбільше можна ввести 500.
+Please enter no more than 500.	Будь ласка, введіть не більше 500.
+You can't fool me!	Мене не обдуриш!
+Zeny for that many!	Zeny за стільки!
+Errr... You brought too many things.	Е-е... Ви принесли забагато речей.
+You can't receive this item at this time.	Зараз ви не можете отримати цей предмет.
+You better reorganise your inventory and try again.	Краще впорядкуйте інвентар і спробуйте ще раз.
+buying my diamonds!	що купили мої діаманти!
+You're welcome to	Приходьте
+come back anytime.	будь-коли.
+[Devellin]	[Девеллін]
+It seems some traveller showed	Здається, якийсь мандрівник показав
+a huge diamond to Kachua a while	Качуа величезний діамант
+ago. Ever since then, all she's	деякий час тому. Відтоді вона
+been talking about is diamonds and	тільки й говорить про діаманти й
+how much she wants them.	про те, як їх хоче.
+She's been getting pretty obsessive	Вона вже геть одержима
+about it, which scares me. It seems	ними, і це мене лякає. Схоже,
+she's more than willing to	вона ладна
+sacrifice anything she owns for a	віддати що завгодно за
+diamond.	діамант.
+She's the type of person who'll do	Вона з тих, хто піде
+anything to get what she wants. I'm	на все заради свого. Я
+worried that she might give away	боюся, що вона може віддати
+something far more valuable than a	щось набагато цінніше за
+diamond in exchange...	діамант в обмін...
+[Cain]	[Каїн]
+Heeeey...	Гей-ей-ей...
+It seems we share the same line of	Схоже, ми з тобою
+work, you and me, Heh heh, lemme	одного фаху, хе-хе, дай-но
+give  you a hot tip.	дам тобі гарячу пораду.
+I've been charging other people for	Я брав з інших гроші
+this information, but since, shall	за ці відомості, але оскільки
+we say, we work in the same	ми, скажімо так, працюємо в одній
+professional field, I don't have	професійній сфері, серце не
+the heart to take your zeny.	дозволяє брати твої zeny.
+You see that lady over there?	Бачиш он ту пані?
+She's just totally in love with	Вона просто закохана в
+diamonds. And from what my sources	діаманти. І, як кажуть мої джерела,
+tell me, she's loaded. Tons and	вона при грошах. Купа
+tons of valuables.	цінностей.
+I'm talking' rare items.	Я про рідкісні предмети.
+I took the liberty of sneaking a	Я дозволив собі нишком
+peek at what she owns, and saw	глянути, що в неї є, і побачив,
+she's got a helmet with goat horns	що в неї шолом із козячими рогами
+and even a crown! She's so rich	й навіть корона! Вона така багата,
+it's ridiculous!	що аж смішно!
+The buzz that's been going around	Ходять чутки,
+is that she's got a cache of rare	що в неї ще й схованка рідкісного
+equipment and weapons too! So	спорядження й зброї! То
+whaddya say? Wanna be partners in	що скажеш? Будеш моїм
+crime and rob her house?	спільником і пограбуємо її дім?
+Sweet, I'm in.	Клас, я в ділі.
+Wha... ?	Що... ?
+C'mon I thought pilfering was	Та годі, я думав, крадіжки —
+something you do! Aw well, I'm	це твоє! Ну й добре, я
+gonna do it, but stay hushed on	все одно це зроблю, але мовчи
+this, got it?	про це, зрозумів?
+Ha ha ha!	Ха-ха-ха!
+... Dork!	... Телепень!
+I'm just jivin'	Я просто жартую,
+so fuggedabout it!	тож забудь!
+Ah right. Supposedly, there's a	А, точно. Кажуть, є
+mountain where tons of diamonds are	гора, де закопано купу
+burried. A pal o'mine says there's	діамантів. Мій приятель каже, що
+a mine near the mountain too, so I	біля гори є й шахта, тож
+guess if you went to the mine,	якщо піти в шахту,
+you'd find Diamonds.	знайдеш діаманти.
+I guess it can't hurt to gather	Мабуть, не завадить зібрати
+some Diamonds there and try to	там трохи діамантів і спробувати
+exchange them for whatever the old	обміняти їх на те, що є в старої
+lady's got. Take care, pal~	пані. Бережи себе, друже~
+I got a hot tip for you.	У мене для тебе гаряча порада.
+It'll cost you 500 zeny	Вона коштуватиме тобі 500 zeny,
+and trust me, it's worth it.	і, повір, вона того варта.
+So whaddya say... ?	То що скажеш... ?
+Hey hey!	Гей-гей!
+What are you, a cheapskate? You	Ти що, скнара? Ти ж
+understand that everything has its	розумієш, що все має свою
+price and this information is so	ціну, а ця інформація того
+worth it. C'mon, you can't pass	варта. Та годі, ти ж не можеш
+this up, can you?	від такого відмовитися, правда?
+What the hell?!	Що за чорт?!
+Don't you even have any money? Didn't I	У тебе навіть грошей немає? Хіба я не
+say 500 zeny? Hey man, Info like	сказав 500 zeny? Гей, друже, такі
+this doesn't come cheap!	відомості дешево не коштують!
+There's a chance that rare	Є шанс, що рідкісне
+equipment and weapons might be	спорядження й зброя можуть
+yours! She'll give anything for a	стати твоїми! Вона віддасть що завгодно за
+3carat diamond. So if you have any	діамант на 3 карати. Тож якщо такі в тебе є,
+of those, you might as well see	то варто до неї
+her.	сходити.
+mountain where tons of diamonds	гора, де закопано купу
+are burried. A pal o'mine says	діамантів. Мій приятель каже,
+there's a mine near the mountain	що біля гори є й шахта,
+too, so I guess if you went to the	тож якщо піти в
+mine, you'd find Diamonds.	шахту, знайдеш діаманти.
+[Deviruchi]	[Деві]
+Bwah hah hah~!	Бва-ха-ха~!
+That look in your eyes~!	Цей погляд~!
+Those are definitely the eyes	Це безперечно очі
+of a lonely male bachelor.	самотнього холостяка.
+I'm almost 100 percent sure	Я майже на 100 відсотків певен,
+you got ditched at the altar.	що тебе покинули біля вівтаря.
+They're just filled with the	Вони аж сповнені
+pain of an old maid--!	болю старої діви--!
+Couldn't rope some poor guy	Не вдалося затягти якогось бідолаху
+into marriage, huh?	під вінець, га?
+HHAHAHAHA~!	ХА-ХА-ХА-ХА-ХА~!
+Oooooh...Hee hee~	О-о-о-о...Хі-хі~
+I'd be more sympathetic if,	Я б співчував більше, якби,
+you know, I weren't a creature	знаєш, не був створінням
+of darkness.	темряви.
+You look awfully depressed...	Ти такий пригнічений...
+Lucky for you, I could care	На твоє щастя, мені байдуже
+less about happy people...	до щасливих людей...
+It's the humans in despair	Мене цікавлять люди
+that I take an interest in.	у відчаї.
+Hahahahahahah~!	Ха-ха-ха-ха-ха-ха~!
+I sense that you carry a	Відчуваю, ти несеш
+tiresome burden...	виснажливий тягар...
+If I'm not wrong, you're	Якщо не помиляюся, ти
+a married man, aren't you?	одружений, правда?
+a married woman, aren't you?	заміжня, правда?
+Let me ask you one thing.	Дозволь спитати одне.
+Are you happy to be married?	Ти щасливий у шлюбі?
+Forget about responsibilities,	Забудь поки про обов'язки,
+romance and all that other junk	романтику й інший мотлох.
+I mean, can just one single	Тобто чи може одна-єдина
+person really bring you all that	людина справді дати тобі стільки
+happiness? I know all about how	щастя? Я все знаю про те,
+special weddings and the magic	які особливі весілля й чарівне
+of love is supposed to be, but...	кохання, але...
+At the end of the day, you and	Зрештою ти й
+your partner fight, and you feel	твій партнер сваритеся, і тобі
+totally totally miserable.	геть-геть паскудно.
+...all because of HER.	...і все через НЕЇ.
+...all because of HIM.	...і все через НЬОГО.
+Yes, it's your destiny to find me	Так, твоя доля — знайти мене
+here. We all make mistakes...	тут. Усі ми помиляємося...
+Even if you promised everlasting	Навіть якщо ти обіцяв вічне
+love, even if you made a vow...	кохання, навіть якщо дав клятву...
+I can free you from that prison	Я можу звільнити тебе з цієї в'язниці
+of matrimony.	шлюбу.
+It's simple if you look at	Усе просто, якщо дивитися на
+marriage as a contract...a	шлюб як на договір...
+contract that ends with 'till	договір, що закінчується словами «доки
+death do we part.' Here in	смерть не розлучить нас». Тут, у
+Nifleheim, it's easy to use	Niflheim, легко скористатися
+that little loophole...	цією маленькою лазівкою...
+*whispers*	*шепоче*
+^555555It's not like you're breaking^000000	^555555Ти ж не порушуєш^000000
+^555555any promises, and it's not	^555555жодних обіцянок, і
+like your wife will care if she	дружині буде байдуже, якщо
+doesn't know... Don't you	вона не дізнається... Хіба ти не
+want to be freed from her?^000000	хочеш від неї звільнитися?^000000
+^555555any promises. Hell, your husband	^555555жодних обіцянок. Чорт, твій чоловік
+doesn't even have to know	навіть не мусить
+about it... you deserve	про це знати... ти заслуговуєш
+real happiness, right?^000000	справжнього щастя, так?^000000
+You can have a brand new love	Ти можеш мати зовсім нове кохання
+with a better person...	з кращою людиною...
+Wouldn't that be great...?	Хіба це не чудово...?
+I can help you if you want...	Я можу допомогти, якщо хочеш...
+I can make all of this happen!	Я можу все це влаштувати!
+No thanks, I am happy.	Ні, дякую, я щасливий.
+Yes, please do.	Так, будь ласка.
+Hmpf~! You must still be	Хм-пф~! Ти, мабуть, досі
+fascinated with the silly	зачарований дурною
+notion of eternal love. Well,	ідеєю вічного кохання. Що ж,
+if you think you're happy,	якщо вважаєш, що щасливий,
+then I'll have nothing	то мені з тобою нема чого
+to do with you--!	робити--!
+Good, good...	Добре, добре...
+Now all you have to do is give	Тепер тобі лише треба дати
+me what I want in exchange...	мені те, чого я хочу, натомість...
+Just 2,500,000 zeny and...*cough!*	Лише 2,500,000 zeny і...*кахи!*
+^666666An eensy piece of your soul.^000000	^666666Крихітний шматочок твоєї душі.^000000
+After that, it's the carefree	Після цього — безтурботне
+single's life. All you have to	життя самотньої людини. Тобі лише
+do is say the word...	треба сказати слово...
+...Give me some time to think.	...Дай мені час подумати.
+Any price will do, give me a divorce right now!	Будь-яка ціна, розведи мене негайно!
+I understand. But if you think	Розумію. Але якщо вже про щось
+about anything, think about	думати, то думай про
+your wife's nagging, and	буркотіння дружини й про те,
+how great it would be to	як чудово було б
+finally free yourself of the	нарешті скинути цей
+old ball and chain~	старий кайдан~
+how horrible your husband is,	який жахливий твій чоловік,
+and what a relief it would	і яке полегшення буде
+be to be rid of that crumbum~	позбутися цього нікчеми~
+Excellent choice~	Чудовий вибір~
+Let's get started right	Почнімо
+away! This may take some	негайно! Це може зайняти
+time, but it's better than	якийсь час, але це краще, ніж
+being hopelessly married	безнадійно бути в шлюбі
+^FF0000for the rest of your life.^000000	^FF0000до кінця життя.^000000
+Bwahhahahaha~!	Бва-ха-ха-ха-ха~!
+Now you're free~!	Тепер ти вільний~!
+Don't you feel so much	Хіба не набагато
+better now as a single?	краще бути самотнім?
+Ah, bachelorhood...	Ах, холостяцьке життя...
+Hmmm...I did tell you to bring	Гм...Я ж казав принести
+2,500,000 zeny, right?	2,500,000 zeny, правда?
+No one else in this world can	Ніхто інший у світі не
+offer this kind of freedom...	запропонує такої свободи...
+You can't put a price on	Душевному спокою ціни не
+peace of mind, can you?	скласти, правда?
+Hmmm...your spouse isn't online...	Гм...твого подружжя немає в мережі...
+[Lhimetorra]	[Ліметорра]
+I would like a tarot card reading.	Я хочу ворожіння на таро.
+What's a tarot card reading?	Що таке ворожіння на таро?
+Is that so...?	Он як...?
+Well, if you want a monster card reading, you must first show me your faith. Otherwise, the monster spirits will grow angry and place a curse on you.	Що ж, якщо хочеш ворожіння на картах монстрів, спершу покажи мені свою віру. Інакше духи монстрів розгніваються й проклянуть тебе.
+So, would you like a monster card reading? 	То хочеш ворожіння на картах монстрів? 
+I would like to think it over once more.	Я хотів би ще раз подумати.
+Then...	Тоді...
+Please pay your fee with all of your sincerity.	Будь ласка, заплати від щирого серця.
+Ah...?!	А...?!
+You have angered the monster spirits!	Ти розгнівав духів монстрів!
+There's no need to overdo it. Just give with all your heart... *Tsk tsk*	Не треба перестаратися. Просто дай від щирого серця... *Тц-тц*
+I accept your heart and your devotion with my gratitude. Thoughts are more important than the amount when paying a fortune teller.	З вдячністю приймаю твоє серце й відданість. Коли платиш ворожці, думки важливіші за суму.
+Then, I will begin to tell the fortune of your wish. Concentrate on yourself...	Тоді почну ворожити на твоє бажання. Зосередься на собі...
+Clear your mind... 	Очисти розум... 
+Once you have emptied your mind, think of the thing you most wish to know.	Очистивши розум, подумай про те, що найбільше хочеш знати.
+ (I would like to know my love fortune.) 	 (Я хочу знати свою долю в коханні.) 
+ (How rich will I be?) 	 (Наскільки я буду багатим?) 
+ (I need advice about my future.) 	 (Мені потрібна порада щодо майбутнього.) 
+ (Can I get a warning of any dangers awaiting?) 	 (Чи можна попередити мене про небезпеки, що чекають?) 
+ I see it... I see a sign of love... 	 Я бачу... Бачу знак кохання... 
+ You are afraid to show yourself working, to your loved one.. 	 Ти боїшся показати коханій людині, як працюєш.. 
+ But that is not love. Do not be afraid to show different sides of yourself to your loved one.. 	 Але це не кохання. Не бійся показувати коханій людині різні свої боки.. 
+ So do not worry and move on. 	 Тож не хвилюйся й рухайся далі. 
+ Maybe you are using love as an excuse to work? The card is saying to try observing love from a different perspective. 	 Може, ти використовуєш кохання як виправдання, щоб працювати? Карта каже спробувати глянути на кохання з іншого боку. 
+ Shoveling requires skills as well. 	 Копати лопатою теж треба вміти. 
+ How about taking a break from love and giving yourself time to relax.. I agree with what the card is saying. 	 Як щодо перерви в коханні й часу, щоб розслабитися.. Я згодна з картою. 
+ Love is not meant to be so hard. 	 Кохання не має бути таким важким. 
+ A shovel..? 	 Лопата..? 
+ Strange that this would come up about love.. bizarre.. You aren't using this shovel to take revenge on someone, are you?? 	 Дивно, що це випало на кохання.. химерно.. Ти ж не збираєшся цією лопатою комусь мститися?? 
+ Don't get malicious thoughts. Keep a kind heart. 	 Не плекай лихих думок. Зберігай добре серце. 
+ How about taking a break from love and giving yourself time to relax.. I agree with this card. 	 Як щодо перерви в коханні й часу, щоб розслабитися.. Я згодна з цією картою. 
+ Its pure eyes look at a loved one but cannot recognize them, the wings flutter towards the loved one, but it helplessly stays in one place, 	 Його чисті очі дивляться на кохану людину, але не впізнають її, крила тріпочуть до коханої, але воно безпорадно лишається на місці, 
+ it calls its loved one, but they cannot hear.. 	 воно кличе кохану людину, але та не чує.. 
+ What a sad fortune.. 	 Яка сумна доля.. 
+ Indeed, it is sad love... it might be hard to overcome. 	 Справді, сумне кохання... його, може, важко подолати. 
+ The passion of love like a raging wave... You can't even hide it. 	 Пристрасть кохання, мов шалена хвиля... Ти навіть не можеш її приховати. 
+ With such passionate love, isn't there only one way..? 	 З таким пристрасним коханням хіба є лише один шлях..? 
+ Passionate love is nearby. It is a good sign. 	 Пристрасне кохання поруч. Це добрий знак. 
+ The teeth of dustiness are very strong. This means.. use your teeth for victory?! 	 Зуби Dustiness дуже міцні. Це означає.. використай зуби для перемоги?! 
+ The card is telling me, 'Fly to your loved one as if you were a butterfly and shoot at it as if you were a star.' 	 Карта каже мені: «Пурхай до коханої людини, як метелик, і жаль, як бджола». 
+..even though it doesn't sound like something a moth would say. 	..хоч це й не схоже на те, що сказав би метелик-міль. 
+ The passion of love like a raging wave.. You can't even hide it. 	 Пристрасть кохання, мов шалена хвиля.. Ти навіть не можеш її приховати. 
+ Perhaps the person you believe to be a butterfly is actually a moth. This fortune is awaiting a prudent judgement. 	 Може, той, кого ти вважаєш метеликом, насправді міль. Ця доля чекає на розважливе рішення. 
+ Love is indeed a subject to be dealt with prudence. Keep that in mind young one. 	 Кохання справді потребує розважливості. Пам'ятай це, юначе. 
+ The one you love will give you a kiss of death. 	 Той, кого ти кохаєш, подарує тобі поцілунок смерті. 
+ The irresistable kiss.. It is up to you to decide whether to avoid it or not. 	 Невідпорний поцілунок.. Тобі вирішувати, уникати його чи ні. 
+ Charisma... is the sweetest poison. 	 Харизма... — найсолодша отрута. 
+ You are looking at a wonderful person, but their eyes are fixed in darkness. 	 Ти дивишся на чудову людину, але її очі прикуті до темряви. 
+ How about trying to grab their attention? 	 Як щодо того, щоб привернути її увагу? 
+ If so, you need to try something other than charisma. 	 Якщо так, треба спробувати щось, крім харизми. 
+ Your love needs fresh blood. Healthy exercises and eating habits are necessary! 	 Твоєму коханню потрібна свіжа кров. Потрібні корисні вправи й харчування! 
+ You must change your living pattern first. 	 Спершу треба змінити спосіб життя. 
+ Health is the best. 	 Здоров'я понад усе. 
+ Don't you think you are infatuated by outer appearance and gambling with love? You might have to be more careful about it this time. 	 Тобі не здається, що ти захоплений зовнішністю й граєш у кохання, як в азартну гру? Цього разу, може, варто бути обережнішим. 
+ Beauty is only skin deep. 	 Краса лише на поверхні. 
+ Become a pirate of love! It is a simple, yet strong fortune! 	 Стань піратом кохання! Проста, але сильна доля! 
+ No matter how romantic and beautiful love is, if it is not rightful, it is undesirable.. 	 Хоч яким романтичним і прекрасним буде кохання, якщо воно неправедне, воно небажане.. 
+ is what this card means. 	 ось що означає ця карта. 
+ I hope you are not disappointed by the moral of this fortune. 	 Сподіваюся, тебе не розчарувала мораль цього ворожіння. 
+ In the rough sea called the world, only pirates, the outlaws of love, are the law. 	 У бурхливому морі, що зветься світом, закон — лише пірати, вигнанці кохання. 
+ This card supports strong love. 	 Ця карта підтримує сильне кохання. 
+ You must overcome it - no matter how strong the wave is. 	 Ти мусиш її подолати — хоч якою сильною буде хвиля. 
+ It is a warning not to get involved in false love like pirated editions! 	 Це застереження не вплутуватися у фальшиве кохання, як-от піратські копії! 
+ You may have to reconsider your love right now. 	 Тобі, може, варто переглянути своє кохання просто зараз. 
+ Illegal copying is not love! 	 Незаконне копіювання — не кохання! 
+ This is praising the type of love that is always there, yet barely has a form as if it does not exist. 	 Це хвала коханню, що завжди поруч, але майже не має форми, ніби його й немає. 
+ Are you involved this type of love? 	 Ти в такому коханні? 
+ Love's form is obscure. 	 Форма кохання невиразна. 
+ You must be careful. Love is quietly approaching and spreading poison. Be careful of the poison of love. 	 Будь обережний. Кохання тихо наближається й поширює отруту. Стережися отрути кохання. 
+ There is no cure for this poison! 	 Від цієї отрути немає ліків! 
+ Aren't you already caught in love that you cannot run away from? Look around you. 	 Хіба ти вже не потрапив у кохання, від якого не втечеш? Роззирнися. 
+ You might be captured inside invisible walls. 	 Може, ти полонений невидимими стінами. 
+ You have been blinded by love and became a prisoner! Shouldn't you escape? 	 Кохання засліпило тебе, і ти став в'язнем! Хіба не час утекти? 
+ This fortune is saying that love is.. approaching wobbly and softly~ and then bam~ embracing it. 	 Ця доля каже, що кохання.. наближається хитко й лагідно~ а тоді бац~ обіймає. 
+ Very romantic. Hehe. 	 Дуже романтично. Хі-хі. 
+ Romance is the best part of love~ 	 Романтика — найкраще в коханні~ 
+ This card is warning you to not treat your loved one like a puppet. 	 Ця карта застерігає не поводитися з коханою людиною, як із маріонеткою. 
+ You're not doing this, are you? 	 Ти ж так не робиш, правда? 
+ Love is not supposed to be about controlling and restraining~ mm~ 	 Кохання не має бути про контроль і обмеження~ м-м~ 
+ Dolls understand a human's heart more than a human. Try treating your loved one as if they were a doll. 	 Ляльки розуміють людське серце краще за людей. Спробуй поводитися з коханою людиною, як із лялькою. 
+ Your loved one can't be worse than a doll, can they? 	 Кохана людина ж не може бути гіршою за ляльку, правда? 
+ If you are afraid to look into a doll's eyes, that is because there is a dark shadow covering your love. 	 Якщо ти боїшся дивитися ляльці в очі, то тому, що твоє кохання вкриває темна тінь. 
+ Rid yourselves of that shadow. Then the doll will smile as well. 	 Позбудьтеся цієї тіні. Тоді й лялька всміхнеться. 
+ That is what love is. 	 Ось що таке кохання. 
+ Dolls become accustomed to the owner the more they are handled. Give your doll more attention. 	 Ляльки звикають до власника, що більше з ними бавляться. Приділи своїй ляльці більше уваги. 
+ The doll is craving attention. A lot of attention. 	 Лялька жадає уваги. Багато уваги. 
+ Delicate treatment and attention is the best in love. 	 Делікатність і увага — найкраще в коханні. 
+ Do you fear the snake hair of a Medusa? However, love cannot be achieved with fear. 	 Ти боїшся зміїного волосся Medusa? Однак страхом кохання не досягнеш. 
+ You must move forward! 	 Ти мусиш рухатися вперед! 
+ Love must be pushed forward! 	 Кохання треба штовхати вперед! 
+ Warriors that hastily attacked the Medusa all failed, but the one hero that used a mirror succeeded. 	 Воїни, що поспішно атакували Medusa, усі зазнали поразки, але один герой, що скористався дзеркалом, переміг. 
+ You cannot succeed in love with brute force. You must use wisdom. 	 Грубою силою в коханні не досягнеш успіху. Треба мудрості. 
+ Do you understand what I mean young one? 	 Розумієш, про що я, юначе? 
+ Must you love the one that has hair of snakes? Reconsider this love and think about it earnestly. 	 Невже ти мусиш кохати ту, що має зміїне волосся? Переглянь це кохання й серйозно подумай. 
+ What do you think? Isn't this a great opportunity to ponder about the relationship. 	 Що скажеш? Хіба не чудова нагода поміркувати про стосунки. 
+ It is a hint saying that a strong hairstyle is the key to turning over the situation. Change your hairstyle! 	 Це підказка, що сильна зачіска — ключ до перелому ситуації. Зміни зачіску! 
+ Fashion is in the hands of those who are ahead! 	 Мода в руках тих, хто попереду! 
+ Love must have two things: great strength and the will to live. Have you thought about whether or not you can overcome this with your current self? 	 У коханні має бути дві речі: велика сила й воля до життя. Ти думав, чи зможеш подолати це таким, як ти є зараз? 
+ Know love and know thyself! 	 Пізнай кохання й пізнай себе! 
+ A scythe may seem burdensome but a strong Baphomet can freely use it. 	 Коса може здаватися обтяжливою, але сильний Baphomet вільно нею орудує. 
+ It is the same concept. If you are ready, any type of love is possible. There is no such thing as impossible. 	 Тут те саме. Якщо ти готовий, можливе будь-яке кохання. Неможливого не буває. 
+ Love requires preparation as well! 	 Кохання теж потребує підготовки! 
+ There are those who are born, destined to run into this wall, an obstacle. Your love seems to have reached that wall.. It must be hard. 	 Є ті, кому судилося натрапити на цю стіну, перешкоду. Твоє кохання, схоже, дійшло до тієї стіни.. Мабуть, важко. 
+ What a pity. 	 Яка шкода. 
+ This Baphomet looks as if it is having a hard time. The person must be exhausted even if it may not seem so. 	 Цей Baphomet ніби переживає важкі часи. Людина, мабуть, виснажена, хоч так і не здається. 
+ Approach then with affection. 	 Тоді підходь із ніжністю. 
+ Can't you hear the cry of the card? It is suffering. Love is like that.. 	 Хіба ти не чуєш плачу карти? Вона страждає. Кохання таке.. 
+ So don't be upset about it! 	 Тож не засмучуйся через це! 
+ Your love right now is so bored that it is yawning. How about trying something fresh and new? 	 Твоєму коханню зараз так нудно, що воно позіхає. Як щодо чогось свіжого й нового? 
+ Try changing your dating style. 	 Спробуй змінити стиль побачень. 
+ Deep sleep brings happiness and dreams. I think what you need right now is sleep. 	 Глибокий сон приносить щастя й мрії. Думаю, тобі зараз потрібен сон. 
+ Get some sleep. 	 Поспи. 
+ I feel some sort of emptiness.. Maybe there is a gap in your love? 	 Я відчуваю якусь порожнечу.. Може, у твоєму коханні є прогалина? 
+ Take a close look. 	 Придивись уважно. 
+ Even a traditional beauty can seem cold to others. Try looking at your loved one from a different point of view. 	 Навіть традиційна красуня може здаватися іншим холодною. Спробуй глянути на кохану людину з іншого боку. 
+ Look at love from a different perspective. You never know when you'll be able to discover something. 	 Поглянь на кохання з іншого боку. Ніколи не знаєш, коли щось відкриєш. 
+ They may seem dreary and ominous but their attire is spotless. They show devotion to the other. 	 Вони можуть здаватися похмурими й зловісними, але їхнє вбрання бездоганне. Вони віддані іншим. 
+ Even though you are not satisfied with your love right now, take a look at their attire. 	 Навіть якщо зараз ти не задоволений своїм коханням, поглянь на їхнє вбрання. 
+ If it is carefully worn, their heart for you can be seen in it as well.. 	 Якщо його носять дбайливо, у ньому видно й серце до тебе.. 
+ There is a person you must not deal with thoughtlessly nearby. Don't say or do anything carelessly. You must be careful when dealing with this person. 	 Поруч є людина, з якою не можна поводитися бездумно. Не кажи й не роби нічого необачно. З цією людиною треба бути обережним. 
+ Bear that in mind. 	 Пам'ятай про це. 
+ Even if the wind blows and the trail of her clothes flutter, her posture never changes. Loving a person with that type of heart will bring goodwill and happiness. 	 Навіть коли віє вітер і поли її вбрання тріпочуть, її постава ніколи не змінюється. Кохати людину з таким серцем — принесе добро й щастя. 
+ Keep a righteous heart and mind. 	 Зберігай праведні серце й розум. 
+ That lightens and attacks with a pickaxe! You must aggressively move forward. What do you think? Your fortune is a good one. 	 Той, що світить і атакує кайлом! Треба рішуче рухатися вперед. Що скажеш? Твоя доля добра. 
+ Is your heart ready young one? 	 Твоє серце готове, юначе? 
+ The card only shows gaunt bones, but notice how it has all the necessary tools?	 На карті лише худі кістки, але помітив, що в нього є всі потрібні знаряддя?
+ Even though your love right now may seem as if there is nothing to it, it has everything you need. 	 Хоч твоє кохання зараз здається порожнім, у ньому є все, що потрібно. 
+ Don't get too greedy about things. 	 Не будь надто жадібним. 
+ It has a lantern on its back and even in its hand.. it believes one light is insufficient. 	 У нього ліхтар на спині й навіть у руці.. він вважає, що одного світла замало. 
+ If you are only shining one type of light to your loved one, shining another might help. 	 Якщо ти світиш коханій людині лише одним світлом, може допомогти й інше. 
+ They might be feeling that one is not enough. 	 Може, їй здається, що одного замало. 
+ You know the smile of Mona Lisa.. Perhaps the person you are looking at has the same expression? 	 Ти знаєш усмішку Мони Лізи.. Може, в людини, на яку ти дивишся, такий самий вираз? 
+ Don't try to gaze straight them. Make an effort to approach them. 	 Не намагайся дивитися їй просто у вічі. Спробуй наблизитися. 
+ A knight on a horse is a fantasy in every person's heart. Make it so that this fantasy becomes real. 	 Лицар на коні — мрія кожного серця. Зроби так, щоб ця мрія стала реальністю. 
+ Then there will surely be progress. 	 Тоді неодмінно буде поступ. 
+ Is that soldier waiting to attack? I can feel great tension between the horse and knight. 	 Той солдат чекає, щоб напасти? Я відчуваю велике напруження між конем і лицарем. 
+ Don't run forward carelessly. Raise your sword and wait for your chance. 	 Не біжи вперед необачно. Підніми меч і чекай нагоди. 
+ This means now is a time to wait. How about it, would you like to wait a while? 	 Це означає, що зараз час чекати. Як щодо того, щоб трохи почекати? 
+ He is falling asleep awaiting a battle. Is it because he is laid back, or simply pathetic? Depends on the situation I suppose. 	 Він засинає в очікуванні битви. Бо він незворушний чи просто жалюгідний? Мабуть, залежить від ситуації. 
+ But youve got to give him credit for his boldness. 	 Але віддай йому належне за сміливість. 
+ How about becoming a brave warrior in the battle of love? 	 Як щодо того, щоб стати відважним воїном у битві кохання? 
+ Very favorable. It's to a point that I can feel strong energy from the card. I will give some of this energy to you. 	 Дуже сприятливо. Аж відчуваю сильну енергію від карти. Дам тобі трохи цієї енергії. 
+ Devote that energy to love..! 	 Віддай цю енергію коханню..! 
+ What does the god of death have to say about love? It is something ominous for sure. 	 Що бог смерті має сказати про кохання? Щось зловісне, певно. 
+ I think it is trying to give a warning. Be careful. 	 Думаю, він намагається застерегти. Будь обережний. 
+ Hmm. How about giving a cute puppy as a gift? One with a round nose. Then they will surely be happy. 	 Гм. Як щодо того, щоб подарувати милого цуценятка? Із круглим носиком. Тоді вона неодмінно зрадіє. 
+ But can't help it if they don't like puppies. 	 Але нічого не вдієш, якщо вона не любить цуценят. 
+ I can tell what it was doing from the way it is crying while holding an axe with blood. It is deeply wounded by love. 	 З того, як воно плаче, тримаючи закривавлену сокиру, видно, що воно робило. Воно глибоко поранене коханням. 
+ If that wound isn't cured soon, it will become as Anubis wanted. 	 Якщо ця рана скоро не загоїться, усе буде так, як хотів Anubis. 
+ The pattern of the clothes symbolizes a warning. It is saying to be careful of love. 	 Візерунок одягу символізує застереження. Він каже бути обережним із коханням. 
+Be cautious. 	Будь обачний. 
+ He is a warning you not to drool over someone else. 	 Він застерігає не пускати слину на когось іншого. 
+ Thats bad! You will be punished! 	 Це погано! Тебе покарають! 
+ Who is he so fiercly gazing at with those grand muscles? He is looking at someone else for sure. 	 На кого він так люто дивиться зі своїми величезними м'язами? Безперечно, на когось іншого. 
+ Don't get sidetracked and look elsewhere! You will be cursed! 	 Не відволікайся й не дивися деінде! Тебе проклянуть! 
+ Strengthen your body and observe the target. That is the step to success. 	 Зміцни тіло й спостерігай за ціллю. Це крок до успіху. 
+ If you want love as well, why don't you take the card's advice and prepare yourself first? 	 Якщо теж хочеш кохання, чому б не послухати поради карти й спершу не підготуватися? 
+ His navel is very pretty. You have to meet someone with that type of navel to be happy. 	 У нього дуже гарний пупок. Щоб бути щасливим, тобі треба зустріти когось із таким пупком. 
+ Ok? Keep that in mind~ 	 Гаразд? Пам'ятай це~ 
+ You'll get hurt if you mess around. This card is giving you a piece of advice. 	 Якщо бавитимешся, постраждаєш. Ця карта дає тобі пораду. 
+ You did something wrong to your loved one, didn't you? Make an effort to make up for it~! 	 Ти завинив перед коханою людиною, так? Постарайся загладити провину~! 
+ From the way he is massaging its back because of a shoulder cramp, maybe your love is seeking someone to massage them. Love starts from little thoughts.	 З того, як він розминає спину через судому в плечі, може, твоє кохання шукає, хто б їй зробив масаж. Кохання починається з маленьких думок.
+ Next time you meet them, give them a massage. Start with the little things. 	 Наступного разу, коли зустрінетеся, зроби масаж. Почни з дрібниць. 
+ His expression is in awe. When encountering an absurd incident, his face and expression becomes peculiarly distorted. 	 Його вираз — благоговійний. Коли трапляється щось безглузде, його обличчя дивно перекошується. 
+ I think the one you are looking towards has that type of expression. 	 Думаю, в того, на кого ти дивишся, такий самий вираз. 
+ Did you do something absurd to that person? Are you sure? Think about it~ 	 Ти зробив тій людині щось безглузде? Певен? Подумай~ 
+ If the lover does something wrong he pokes them with a needle. How scary.. 	 Якщо кохана людина завинить, він коле її голкою. Як страшно.. 
+ A person's heart is like this card. If you flip it over nobody can tell what is behind it. Try turning the person's card over. 	 Серце людини — як ця карта. Якщо її перевернути, ніхто не знає, що на звороті. Спробуй перевернути карту цієї людини. 
+ You must approach their true heart. Understand? 	 Ти маєш дістатися до її справжнього серця. Розумієш? 
+ Jokers are sly, but that is just because it is their habit. 	 Joker хитрі, але це просто їхня звичка. 
+ The reason the person may seem capricious or cunning is partially because they are born like that. 	 Людина може здаватися примхливою чи хитрою частково тому, що такою народилася. 
+ Will you be able to approach them regardless? To do so, you must prepare you heart.. mm.. 	 Чи зможеш ти все одно до неї наблизитися? Для цього треба підготувати серце.. м-м.. 
+ The joker can't use any of his strength because he is tied to a card. Perhaps the person is caught in something and can't show their true merit? 	 Joker не може використати жодної сили, бо прив'язаний до карти. Може, людина в чомусь заплуталася й не може показати свою справжню цінність? 
+ If you love them, free them from the chains tying them down.. That is consideration.. and love 	 Якщо кохаєш, звільни її від кайданів, що тримають.. Це турбота.. і кохання 
+ Dont get fooled by tricks. They are a person, too. They know how to lie once in a while. Search for the trick calmly and carefully. 	 Не дай обдурити себе трюками. Вона теж людина. Інколи вміє збрехати. Шукай трюк спокійно й уважно. 
+ And then search for a different route. That is the wise decision. 	 А тоді шукай інший шлях. Це мудре рішення. 
+ It is saying that daring action is necessary, such as that of the Hode that strikes up from the sand. 	 Вона каже, що потрібна смілива дія, як-от у Hode, що вистрибує з піску. 
+ Maybe you are discouraged a little too much right now. Be brave and daring young one. 	 Може, ти зараз надто зневірився. Будь хоробрим і сміливим, юначе. 
+ Seeing that the Hode spits out sand to those who bother them, you must have done something to bother the person somehow. 	 Оскільки Hode плюється піском у тих, хто йому заважає, ти, мабуть, якось потурбував цю людину. 
+ Maybe you are being troublesome? Make an effort to relax a little more. 	 Може, ти надокучаєш? Спробуй трохи розслабитися. 
+ The Hode has a very strong will to live. It is to survive in the forest. It is suggesting dating with that kind of will.	 У Hode дуже сильна воля до життя. Щоб вижити в лісі. Карта радить зустрічатися з такою волею.
+ Hmm, try love with more spirit. You will get good results. 	 Гм, спробуй кохати з більшим запалом. Матимеш добрі результати. 
+ Ah.. there is a noble person up north. North it is. This direction will never change. 	 А.. на півночі є шляхетна людина. На півночі. Цей напрямок ніколи не зміниться. 
+ Trust me and go for it. 	 Довірся мені й дій. 
+ A walking bull is rare. The person you are looking towards is that rare. Don't let go of them. You may never see them again.. 	 Бик, що ходить, — рідкість. Людина, на яку ти дивишся, така ж рідкісна. Не відпускай її. Може, більше ніколи не побачиш.. 
+ The card is saying this. 	 Ось що каже карта. 
+ Can you see the strong muscles that even arrows cannot pierce? The person is like that, too. 	 Бачиш міцні м'язи, яких не проб'ють навіть стріли? Людина така сама. 
+ To attack with love.. you will need a stronger attack.. Mmm.. 	 Щоб атакувати коханням.. потрібна сильніша атака.. М-м.. 
+ The scariest thing is not the hammer nor horn. It is the massive legs that support its heavy weight. Nobody can survive a hit by those legs. The person is also probably hiding the most dangerous part. 	 Найстрашніше — не молот і не ріг. Це масивні ноги, що тримають його важку вагу. Удару тих ніг ніхто не переживе. Людина теж, мабуть, приховує найнебезпечніше. 
+ You must love but be careful at the same time. You never know when you will be hit by the hind legs. 	 Ти мусиш кохати, але водночас бути обережним. Ніколи не знаєш, коли тебе вдарять задні ноги. 
+ No matter how fearful the bull may be, if it has a nose ring, it has already been tamed by humans. No matter how astonishing that person may be, taming is your responsibility. 	 Хоч яким страшним буде бик, якщо в нього кільце в носі, його вже приручили люди. Хоч якою приголомшливою буде та людина, приручення — твоя відповідальність. 
+ Approach them with more sincerity and consideration. 	 Підходь до неї з більшою щирістю й турботою. 
+ You seeked advice about love. 	 Ти шукав поради щодо кохання. 
+ Even if you may not pleased with it, consider it calmly and make an effort to find true happiness. 	 Навіть якщо вона тобі не до вподоби, обміркуй її спокійно й постарайся знайти справжнє щастя. 
+ Then... 	 Тоді... 
+ Ooh... something about your fortune is starting to show... 	 О-о... щось у твоїй долі починає проявлятися... 
+ You must work hard to become wealthy. Don't think of other things.. Focus on and put effort into achieving your goals. 	 Щоб розбагатіти, треба старанно працювати. Не думай про інше.. Зосередься й докладай зусиль до своїх цілей.
+for now.	на якийсь час.
+ Then good luck and try your best. 	 Тоді удачі й старайся. 
+ Something very rare may come your way. A gold mine has been the dream of many since ancient times. You have a gold mine right in front of you. 	 До тебе може прийти щось дуже рідкісне. Золота жила — мрія багатьох із давніх часів. Золота жила просто перед тобою. 
+ All in all, a big fortune is right in front of your eyes. Ill be looking forward to it. 	 Загалом великий статок просто перед твоїми очима. Чекатиму на це. 
+ In the stomach pocket, there must be a secret treasure. There may be something in your pocket as well. 	 У кишені на животі, мабуть, таємний скарб. Може, і в твоїй кишені щось є. 
+ Are you hiding things from other people? You should get rid of them. They may bring bad luck. 	 Ти щось приховуєш від інших? Краще цього позбутися. Воно може принести нещастя. 
+ The card says that you should not be too greedy, for that may cause you to dig your own grave. 	 Карта каже не бути надто жадібним, бо так можна вирити собі могилу. 
+ You may not feel good about it, but you should accept the cards advice..! 	 Може, тобі це й не до вподоби, але прийми пораду карти..! 
+ Did you know that a moth's wings has infinite amounts of powder on it? A moth symbolizes wealth in the sense that it can gather wealth just as the powder on its wings. 	 Ти знав, що на крилах молі безліч пилку? Міль символізує багатство в тому сенсі, що може збирати статки, як пилок на крилах. 
+ Young one, you will gather much wealth. 	 Юначе, ти збереш багато статків. 
+ You must work hard to become wealthy. Don't think of other things. Simply focusing on your goals putting effort into it will help. 	 Щоб розбагатіти, треба старанно працювати. Не думай про інше. Просто зосередься на цілях і докладай зусиль. 
+ Good luck and try your best. 	 Удачі й старайся. 
+ There is a common saying that when a moth flaps its wings, wealth will fly away as well. It's not a very good sign. 	 Є приказка, що коли міль махає крилами, багатство теж відлітає. Не дуже добрий знак. 
+ Be careful not to lose your assets. Take good care of your wallet. 	 Стережися втратити статки. Бережи гаманець. 
+ Dustiness teeth are very strong. This means.. 	 Зуби Dustiness дуже міцні. Це означає.. 
+ Your tooth will become a gold tooth?! 	 Твій зуб стане золотим?! 
+ When a dustiness flies around, a big expense comes up. You may need to spend some money soon. 	 Коли літає Dustiness, з'являються великі витрати. Тобі, може, скоро доведеться витратитися. 
+ You might want to set up a budget to prepare for this expense. 	 Може, варто скласти бюджет, щоб підготуватися до цих витрат. 
+ Dracula brings in money. Maybe it is the moral influence from when it was a count. It is expensive to be a vampire, but I've never seen a poor one before. 	 Dracula приносить гроші. Може, це вплив тих часів, коли він був графом. Бути вампіром дорого, але бідного вампіра я ще не бачила. 
+ You don't need to worry about money. 	 Тобі не треба хвилюватися про гроші. 
+ To Dracula, money is not important. Blood is more valuable. To you, money must not be that important. You don't need to be concerned about money. 	 Для Dracula гроші не важливі. Кров цінніша. Для тебе гроші теж не мають бути такими важливими. Не треба про них турбуватися. 
+ How about it? Try being a little more casual about money. 	 Ну як? Спробуй ставитися до грошей трохи легше. 
+ Dracula mocks human's money. To him it is worthless. 	 Dracula глузує з людських грошей. Для нього вони нічого не варті. 
+ You should not be so concerned about money and assets, too. 	 Тобі теж не варто так перейматися грошима й статками. 
+ No matter what, stealing is wrong! Even if a Drake blesses you in the name of pirates! Stealing is forbidden! 	 Хай там як, красти погано! Навіть якщо Drake благословить тебе в ім'я піратів! Красти заборонено! 
+ Noooooooo stealing! 	 Ні-і-і-і-і-якої крадіжки! 
+ You will gather good fortune in a secretive and peculiar way.. Although, there seems to be shadows over some parts of your life. 	 Ти здобудеш удачу таємним і дивним шляхом.. Хоча над деякими сторонами твого життя, схоже, тіні. 
+ It's an uneasy fortune. Are you ready? 	 Тривожна доля. Ти готовий? 
+ The reason pirates indulge in others assets in the vast rough ocean, is because it is the only way to let the people of the land know of their existence. 	 Пірати привласнюють чуже в безкрайньому бурхливому океані, бо лише так можуть дати людям суходолу знати про своє існування. 
+ But those who live on land do not need to do so. Don't look over other people's belongings. It is the advice of a pirate. 	 Але тим, хто живе на суходолі, цього не треба. Не задивляйся на чуже добро. Це порада пірата. 
+ Marina prefers clean funds. It hates suspicious money. Your possessions should be clean as well. 	 Marina любить чисті гроші. Вона ненавидить підозрілі гроші. Твоє майно теж має бути чистим. 
+ Why? The Marina might get rid of it all. 	 Чому? Marina може все це знищити. 
+ The Marina gathers money quietly, little by little, and freely roaming at the same time. That's the real way to make money. The Marina is suggesting this method to you. 	 Marina збирає гроші тихо, потроху, і водночас вільно блукає. Це справжній спосіб заробляти. Marina радить тобі цей спосіб. 
+ You should take a shot at it. You've got nothing to lose. 	 Спробуй. Ти нічого не втрачаєш. 
+ The Marina is not interested in money. The card suggests that you will resemble these traits as well. You will enjoy life apart from money. 	 Marina не цікавиться грошима. Карта каже, що й ти будеш таким. Ти радітимеш життю, окремо від грошей. 
+ That's the fortune from a Marina card. 	 Ось доля з карти Marina. 
+ You will gather money swiftly and quietly, then boom~ blow it all at once. 	 Ти швидко й тихо збереш гроші, а тоді бах~ розтринькаєш усе разом. 
+ Very witty, hoho. 	 Дуже дотепно, хо-хо. 
+ The Marionette treasures art over wealth. Bear that in mind. Honor over assets. 	 Marionette цінує мистецтво понад багатство. Пам'ятай. Честь понад статки. 
+ What an important lesson.. Mmm... 	 Який важливий урок.. М-м-м... 
+ The Marionette likes shiny money. Not dull money, but the shiny kind. 	 Marionette любить блискучі гроші. Не тьмяні, а блискучі. 
+ Anyways, search for that type of money. 	 Хай там як, шукай саме такі гроші. 
+ The Marionette requires lots of money. Its expenditures are enormous. You must have many expenditures ahead of you. 	 Marionette потребує багато грошей. Її витрати величезні. На тебе, мабуть, чекає багато витрат. 
+ A gloomy fortune. How about being cautious? 	 Похмура доля. Як щодо обережності? 
+ The Marionette uses a lot of money. There is someone around you that is like that, too. 	 Marionette витрачає багато грошей. Поруч із тобою теж є такий. 
+ There is a person like that for sure. You should watch out. 	 Такий є напевно. Стережися. 
+ The hair of the Medusa symbolizes the amount of wealth. Seems as if something good will happen to you, young one. 	 Волосся Medusa символізує кількість багатства. Схоже, з тобою станеться щось добре, юначе. 
+ You can look forward to it. 	 Можеш на це чекати. 
+ The hair of the Medusa are all snakes. Snakes symbolize greed and slyness. When gathering things, it seems as if a cunning force will join you. It's not exactly a bright sign.. 	 Волосся Medusa — самі змії. Змії символізують жадібність і хитрість. Схоже, коли збиратимеш щось, до тебе приєднається хитра сила. Не дуже світлий знак.. 
+ But you surely will get money. Hmm.. 	 Але гроші ти точно отримаєш. Гм.. 
+ The Medusa is strongly recommending saving. This card is telling you to save. It says to put many savings accounts in your hair and make yourself resemble its head shape. 	 Medusa наполегливо радить заощаджувати. Карта каже тобі заощаджувати. Вона каже завести багато ощадних рахунків у волоссі й стати схожим формою голови на неї. 
+ That is what it believes to be wealth. Oooh! 	 Ось що вона вважає багатством. О-о-о! 
+ The Medusa does not enjoy playing with money. If you are attempting to use money other than the way it should be used, you should stop. Why? 	 Medusa не любить гратися з грошима. Якщо намагаєшся використовувати гроші не так, як слід, зупинись. Чому? 
+ Because there can be a curse of the Medusa. 	 Бо може впасти прокляття Medusa. 
+ The great strength of the Baphomet brings in fortune. It seems as if you will be able to gather much wealth with the aid of the Baphomet's force! 	 Велика сила Baphomet приносить статки. Схоже, з допомогою сили Baphomet ти зможеш зібрати багато багатства! 
+ It's a good sign! Congratulations! 	 Добрий знак! Вітаю! 
+ The scythe of the Baphomet means a strong tool to gather wealth. If you have a strong tool like his, it should be easy to gather wealth. 	 Коса Baphomet означає сильне знаряддя для збирання статків. Якщо маєш таке сильне знаряддя, як у нього, збирати статки легко. 
+ What the Baphomet is trying to say is, find a mean that can help you like his tool. 	 Baphomet хоче сказати: знайди засіб, що допоможе тобі, як його знаряддя. 
+ How about getting involved in raising cattle? It seems like you can gather much wealth through it. 	 Як щодо скотарства? Схоже, ти зможеш зібрати на ньому багато статків. 
+ The Baphomet would like a tribute. He is saying that if you do, he will return great benefits. 	 Baphomet хоче данини. Він каже, що коли даси її, він щедро віддячить. 
+ So try offering a part of your assets to the Baphomet. 	 Тож спробуй пожертвувати частину статків Baphomet. 
+ The Sandman cries with sadness when money comes up. It is sad because money does not possess love or affection. 	 Sandman плаче від смутку, коли мова заходить про гроші. Йому сумно, бо в грошах немає любові й прихильності. 
+ I wonder if the meaning of money will slowly disappear from your life as well. 	 Цікаво, чи сенс грошей поступово зникне й з твого життя. 
+ The Sandman is screaming because it saw too much money. It saw the money in the hands of your future. I wonder what all that money is? 	 Sandman кричить, бо побачив забагато грошей. Він побачив гроші в руках твого майбутнього. Цікаво, що це за гроші? 
+ I wonder.. Aren't you curious? 	 Цікаво.. Тобі не цікаво? 
+ The Sandman's body is empty inside. Your wallet seems to be emtpy, too. You should save up some money. 	 Тіло Sandman порожнє всередині. Твій гаманець, схоже, теж порожній. Варто заощадити трохи грошей. 
+ The Sandman likes to save, too. Even a monster likes to save, but when a human doesn't... 	 Sandman теж любить заощаджувати. Навіть монстр любить заощаджувати, а коли людина ні... 
+ Money is like sand. Even if you save it, once the wind blows, it disappears. This card shows the emptiness of money. 	 Гроші — як пісок. Навіть якщо збереш, щойно подме вітер — зникнуть. Ця карта показує марність грошей. 
+ Indeed, money is futile. 	 Справді, гроші марні. 
+ Sohee is wearing a fine article. To wear something like that, you would need plenty of money. Do you know what the secret is? Sohee saved very much when she was once alive. 	 Sohee вбрана у вишукане вбрання. Щоб таке носити, треба багато грошей. Знаєш секрет? Sohee багато заощаджувала, коли ще була жива. 
+ So you should start saving, too. 	 Тож і ти починай заощаджувати. 
+ Sohee hates misers. She believes she has become like that because of a miser. Don't be stingy in front of Sohee! 	 Sohee ненавидить скнар. Вона вважає, що стала такою через скнару. Не скупися перед Sohee! 
+ That type of stinginess will spite other people. Use money when it is necessary. 	 Така скупість дратує інших. Витрачай гроші, коли треба. 
+ Sohee dislikes the wealthy. They try to gather money, but never use it for others. If you don't want to be cursed by Sohee, you need to learn how to be generous with money. 	 Sohee не любить багатіїв. Вони намагаються збирати гроші, але ніколи не витрачають на інших. Якщо не хочеш, щоб Sohee тебе прокляла, навчися бути щедрим. 
+ So if you have malicious desires, forget them. An ill heart easily gathers misfortune. 	 Тож якщо маєш лихі бажання, забудь їх. Лихе серце легко збирає нещастя. 
+ Sohee likes foreign money. They are cute and pretty. If you have foreign currency, Sohee will love you. 	 Sohee любить іноземні гроші. Вони милі й гарні. Якщо маєш іноземну валюту, Sohee тебе полюбить. 
+ Keep an eye out for foreign currency. It will bring you luck. 	 Шукай іноземну валюту. Вона принесе тобі удачу. 
+ Those who work hard will gather great fortune. The Skeleton says diligent work will help greatly in gathering wealth. 	 Хто старанно працює, той збере великі статки. Skeleton каже, що старанна праця дуже допоможе збирати багатство. 
+ Hmm~ a ghost is saying strange things. 	 Гм~ привид каже дивні речі. 
+ Its youth is gone after a lifetime of chasing after gold. It became a monster with only bones left. No matter how much you like money and your work, look after your life as well. 	 Його молодість минула в гонитві за золотом. Він став монстром, від якого лишилися самі кістки. Хоч як любиш гроші й роботу, дбай і про життя. 
+ There is much more to life than wealth. 	 У житті є набагато більше, ніж багатство. 
+ To become rich, you must work hard as if you became a skeleton. The Skeleton is saying to work hard until you become a skeleton. 	 Щоб розбагатіти, треба працювати так, ніби став скелетом. Skeleton каже працювати, доки не станеш скелетом. 
+ Then not only the Skeleton, but many people will repay you greatly. 	 Тоді не лише Skeleton, а й багато людей щедро тобі віддячать. 
+ The Skeleton says that you can make money by going north. Go north. 	 Skeleton каже, що заробити можна, пішовши на північ. Іди на північ. 
+ There must be great fortune in that direction. 	 У тому напрямку, мабуть, велика удача. 
+ A knight is a job that requires a lot of money. A hint of a big expense. You might want to tighten your belt. 	 Лицар — професія, що потребує багато грошей. Натяк на великі витрати. Може, варто затягнути пасок. 
+ That is, if you don't want go to bankrupt. 	 Тобто якщо не хочеш збанкрутувати. 
+ Knights do not fight for money. If they did, they would be a mercenary. A knight reaches for something higher. What the knight wants to tell you is the way to live. 	 Лицарі не б'ються за гроші. Інакше вони були б найманцями. Лицар прагне чогось вищого. Лицар хоче розповісти тобі, як жити. 
+ Set a goal higher than money and wealth. Do you understand, young one? 	 Постав мету вищу за гроші й статки. Розумієш, юначе? 
+ A knight values honor more than fortune. They consider discussing wealth itself dirty not worthy. How would you be able to ask such a knight a fortune about wealth? 	 Лицар цінує честь понад статки. Вони вважають саму розмову про багатство брудною й негідною. Як можна питати в такого лицаря долю щодо багатства? 
+ The knight says that a new road of life will open once you look away from fortune. 	 Лицар каже, що нова дорога життя відкриється, щойно ти відвернешся від статків. 
+ You need to think of an ideal more noble than money. The fortune the knight suggests is this: Knights never speak of ways to make money. 	 Тобі треба думати про ідеал, шляхетніший за гроші. Доля, яку радить лицар: лицарі ніколи не говорять про те, як заробити. 
+ Compared to life, they believe money is foolish. The knight would like to understand these ideas of life. 	 Порівняно з життям гроші для них — дурниця. Лицар хотів би, щоб ти зрозумів ці думки про життя. 
+ Working hard is the only way to gather wealth; don't get sidetracked and put effort into working will help your fortune. 	 Старанна праця — єдиний спосіб зібрати статки; не відволікайся, і зусилля в роботі допоможуть твоїй долі. 
+ So do your best. 	 Тож старайся. 
+ What does the god of death have to say about wealth? It is surely a bad omen. It is trying to warn something. 	 Що бог смерті має сказати про багатство? Певно, лихий знак. Він намагається щось застерегти. 
+ Be careful. It is the word of the god of death. 	 Будь обережний. Це слово бога смерті. 
+ The Anubis is very interested in the sacrifices offered. The offerings he likes are youth and effort. 	 Anubis дуже цікавиться пожертвами. Він любить такі дари, як молодість і зусилля. 
+ If you offer these two things, the Anubis says he will bring you wealth. 	 Anubis каже, що коли пожертвуєш ці дві речі, він принесе тобі багатство. 
+ The Anubis is giving a warning of the west. There is a being there that can break away your wealth. 	 Anubis застерігає щодо заходу. Там є істота, що може зруйнувати твої статки. 
+ If you want to protect your assets, beware of the west. 	 Якщо хочеш уберегти статки, стережися заходу. 
+ The Anubis hates those who try to gather money for his death. He believes it's a waste of money. Don't make the mistake of gathering money for death. 	 Anubis ненавидить тих, хто збирає гроші на власну смерть. Він вважає це марнотратством. Не помиляйся, збираючи гроші на смерть. 
+ This is the true advice of a Anubis. 	 Це щира порада Anubis. 
+ The Orc Lord possesses much wealth. Its because of greed. Greed is essential in collecting money. The desire and greediness to make money is not something to be ashamed about. Be diligent and go make money. 	 Orc Lord має багато статків. Усе через жадібність. Жадібність необхідна, щоб збирати гроші. Прагнення й жадоба заробити — не те, чого треба соромитися. Будь старанним і заробляй. 
+ But, too much greed is forbidden. 	 Але надмірна жадібність заборонена. 
+ The Orc Lord starts drooling about anything involving money. He targets anybody with money. 	 Orc Lord пускає слину на все, що стосується грошей. Він полює на будь-кого з грошима. 
+ Therefore, don't speak of money to the Orc Lord. 	 Тож не говори з Orc Lord про гроші. 
+ Same goes for humans. Be wary of those who are avaricious like the Orc Lord. 	 З людьми те саме. Стережися тих, хто жадібний, як Orc Lord. 
+ There should be great wealth awaiting in the direction the Orc Lord's horn is pointing. The card is directing towards.. 	 У напрямку, куди вказує ріг Orc Lord, мабуть, чекає велике багатство. Карта вказує на.. 
+ The northwest? Would you like to try your luck in that direction? 	 Північний захід? Хочеш спробувати щастя в тому напрямку? 
+ The Orc Lord likes gold. Of all the treasures, gold is the best. Closely watch gold. 	 Orc Lord любить золото. З усіх скарбів золото — найкраще. Пильно стеж за золотом. 
+ Gold is rather peculiar compared to other assets. 	 Золото досить особливе порівняно з іншими статками. 
+ Jack makes money through jokes. Others' happiness is the key to his wealth. 	 Jack заробляє жартами. Щастя інших — ключ до його багатства. 
+ Why dont you learn how to make others happy? It should be of great help. 	 Чому б тобі не навчитися робити інших щасливими? Це дуже допоможе. 
+ Jack likes fun money. He detests sad and burdensome money. 	 Jack любить веселі гроші. Він терпіти не може сумних і обтяжливих грошей. 
+ He always says this. Light-hearted and easy money isn't dangerous even if it piles up. 	 Він завжди каже: легкі й веселі гроші не небезпечні, навіть якщо їх набереться купа. 
+ As Jack's advice says, stay closer to light money. It is safer and better. 	 Як радить Jack, тримайся ближче до легких грошей. Так безпечніше й краще. 
+ Jack thinks of money as a foolish item. But somehow he makes that kind of money. 	 Jack вважає гроші дурницею. Але чомусь заробляє саме такі гроші. 
+ That's why those who are controlled by fools consider the other a fool, too. 	 Тому ті, ким керують дурниці, теж вважають інших дурнями. 
+ If you don't want to be considered a fool by Jack, don't be controlled by money. 	 Якщо не хочеш, щоб Jack вважав тебе дурнем, не дай грошам керувати тобою. 
+ Or else, Jack will attack. 	 Інакше Jack нападе. 
+ Jack is asking for money. Don't be stingy about paying those who bring entertainment and fun. 	 Jack просить грошей. Не скупися платити тим, хто приносить розваги й веселощі. 
+ Then, Jack will reward you in return. 	 Тоді Jack віддячить тобі. 
+ Do you know what a joker's specialty is? It is tricking others and making money. Be wary of the joker. 	 Знаєш, у чому фах Joker? Обманювати інших і заробляти. Стережися Joker. 
+ Jokers do not exist in one form. They will aim for your money in several different ways. 	 Joker не мають однієї подоби. Вони полюватимуть на твої гроші різними способами. 
+ The Joker says if you let him borrow money, he will repay you with more. You're going to refuse, right? But the Joker's temptation does not end after one try. 	 Joker каже, що коли позичиш йому грошей, він поверне більше. Ти ж відмовишся, правда? Але спокуса Joker не закінчується однією спробою. 
+ He will linger around you as a neighbor, or a rare item and ask for money. 	 Він крутитиметься довкола тебе як сусід чи як рідкісний предмет і проситиме грошей. 
+ Act wisely! You'll be in trouble if you are tricked easily! 	 Поводься мудро! Якщо тебе легко обдурити, матимеш клопіт! 
+ Even if a joker asks for change, never give any to him. He will ask for change, then end up ask for a big sum of money. 	 Навіть якщо Joker попросить дрібних, ніколи не давай. Він попросить дрібних, а закінчить великою сумою. 
+ Jokers are like that. They have the ability to turn a small mistake into a big calamity. 	 Такі вони, Joker. Вони вміють перетворити дрібну помилку на велике лихо. 
+ That's why you should be more careful about it. 	 Тому з ними треба бути обережнішим. 
+ There is only one reason a Joker requests money.. to take yours. 	 Joker просить грошей лише з однієї причини.. щоб забрати твої. 
+ His goal is not to become rich. A real foul playful one. 	 Його мета — не розбагатіти. Справжній бешкетник. 
+ But losing money isn't a joke now, is it? You should be careful. 	 Але втрачати гроші — не жарт, правда? Будь обережний. 
+ Hodes do not know about money. They just gobble everything up. But that might be the shortcut to gaining great wealth. 	 Hode не знають про гроші. Вони просто все ковтають. Але, може, це найкоротший шлях до великого багатства. 
+ Don't focus too much on money. Just work at it. It's saying that it is the best method. 	 Не зосереджуйся надто на грошах. Просто працюй. Карта каже, що це найкращий спосіб. 
+ Hodes do not know anything about money. But they do not forgive those who have an eye on their things. 	 Hode нічого не знають про гроші. Але не прощають тих, хто зазіхає на їхнє. 
+ Not being greedy and taking care of your share is the wisest way to manage your wealth. 	 Не бути жадібним і берегти своє — наймудріший спосіб керувати статками. 
+ Indeed, the Hode is right. Do you understand as well? 	 Справді, Hode має рацію. Ти теж розумієш? 
+ The Hode knows nothing about money. But a very rare item drops from a Hode's body. 	 Hode нічого не знає про гроші. Але з тіла Hode випадає дуже рідкісний предмет. 
+ It has a treasure in it without knowing. 	 У ньому скарб, а він і не знає. 
+ Take a careful look around you. Treasures are hidden all over. 	 Уважно роззирнися. Скарби сховані всюди. 
+ Hodes are strong even though they live in the desert. Just because the environment is poor, doesn't mean that you can't gather wealth. 	 Hode сильні, хоч і живуть у пустелі. Те, що оточення бідне, не означає, що не можна зібрати статки. 
+ Don't blame the environment. That excuse is only for whiners. 	 Не звинувачуй оточення. Таке виправдання — для скиглій. 
+ Do you know the saying that says those who work like bulls become rich? Working hard is the best way. 	 Знаєш приказку, що хто працює як віл, той багатіє? Старанна праця — найкращий спосіб. 
+ Just like a bull. 	 Точнісінько як віл. 
+ Bulls only know how to work, but the bull itself has a lot to offer. Meat, leather, horn.. 	 Воли вміють лише працювати, але сам віл дає багато. М'ясо, шкіра, ріг.. 
+ You, too, should look after yourself and not just work. You have many hidden values. 	 Ти теж дбай про себе, а не лише працюй. У тебе багато прихованої цінності. 
+ Bulls continue to work even on gloomy days. Then they can gather a lot of things. 	 Воли працюють навіть у похмурі дні. Тоді вони можуть зібрати багато всього. 
+ Don't be picky about the days you work. You will be able to make more money. 	 Не перебирай днями для роботи. Так заробиш більше. 
+ Bulls do not like working for money. They are disgruntled when others consider labor as money. 	 Воли не люблять працювати за гроші. Вони невдоволені, коли інші вважають працю грошима. 
+ Shouldn't you reconsider working against your will just for money? 	 Може, варто переглянути, чи працювати проти волі лише заради грошей? 
+ It is a serious problem. It is your life, so ponder about it young one. 	 Це серйозне питання. Це твоє життя, тож поміркуй, юначе. 
+ Most people are curious about money. 	 Більшість людей цікавляться грошима. 
+ It is a very humanly and common curiosity. Cards are very stingy about fortunes regarding wealth. 	 Це дуже людська й звична цікавість. Карти дуже скупі на долю щодо багатства. 
+ Therefore, getting a fortune like this is considered being lucky. Use this fortune to prosper. 	 Тож отримати таке ворожіння вважається удачею. Використай цю долю, щоб процвітати. 
+ Future... the card that sees the future is beginning to speak...... Prepare yourself... 	 Майбутнє... карта, що бачить майбутнє, починає говорити...... Приготуйся... 
+ Youth is not eternal. At one point when you wake up, you realize you are already a middle-aged worker. 	 Молодість не вічна. Одного разу, прокинувшись, усвідомиш, що ти вже робітник середніх літ. 
+ Even reminiscing about the past over a cup of coffee can't bring back time. 	 Навіть спогади про минуле за чашкою кави не повернуть час. 
+ Treasure the present.. is what the card is saying. 	 Цінуй теперішнє.. ось що каже карта. 
+ This fortune is foreshadowing that you will become a strong and healthy worker in the future. 	 Ця доля пророкує, що в майбутньому ти станеш сильним і здоровим робітником. 
+ Not a normal worker, but one that has great strength and might.. 	 Не звичайним робітником, а таким, що має велику силу й міць.. 
+ You should prepare for your future. 	 Тобі варто підготуватися до майбутнього. 
+ Smoking in a mine is an imprudent, life-threatening thing to do. You are wasting your precious life with that kind of behavior. 	 Курити в шахті — необачно й небезпечно для життя. Такою поведінкою ти марнуєш своє дорогоцінне життя. 
+ Act with a little more wisdom for your future. 	 Поводься трохи мудріше заради свого майбутнього. 
+ You may be shoveling in the future. In a dark dark place, shoveling that requires great strength. You must be careful young one. 	 У майбутньому ти, може, копатимеш лопатою. У темному-темному місці, копатимеш, і це потребуватиме великої сили. Будь обережний, юначе. 
+ This type of fortune is never wrong. 	 Таке ворожіння ніколи не помиляється. 
+ The moth is used when it is a caterpillar and ignored after it becomes a moth, by humans. 	 Люди використовують міль, поки вона гусінь, і нехтують нею, коли вона стає міллю. 
+ Which is better? 	 Що краще? 
+ Check to see if there is an aspect of your life that is like the moth. 	 Перевір, чи немає в твоєму житті чогось схожого на міль. 
+ The moth flies around without worrying about the future. It is telling you to fly freely rather than getting anxious about the future.. 	 Міль літає, не переймаючись майбутнім. Вона каже тобі літати вільно, а не тривожитися про майбутнє.. 
+ This is the fortune from this card. 	 Ось доля з цієї карти. 
+ Dustiness' teeth are very strong. This means... 	 Зуби Dustiness дуже міцні. Це означає... 
+ To live the future with strong teeth?! 	 Жити в майбутньому з міцними зубами?! 
+ The moth says that this is not a time to think about wealth and prosperity. It says that someone important has appeared near you. 	 Міль каже, що зараз не час думати про багатство й процвітання. Каже, що поруч із тобою з'явився хтось важливий. 
+ Any ideas who that may be? 	 Є думки, хто б це міг бути? 
+ Dustiness symbolizes a hazy future. It is similar to your mind right now. It says it is obvious. 	 Dustiness символізує туманне майбутнє. Воно схоже на твій стан розуму зараз. Карта каже, що це очевидно. 
+ It says that there is no set path in the future. Isn't a relief in a way? 	 Вона каже, що в майбутньому немає визначеного шляху. Хіба це в певному сенсі не полегшення? 
+ It is not good nor bad, so there is always room for new possibilities. 	 Ні добре, ні погано, тож завжди є місце для нових можливостей. 
+ Sometime in your future, a future like Dracula awaits you. 	 Колись у майбутньому на тебе чекає майбутнє, як у Dracula. 
+ If you hope for that type of future, it is no problem, but you should be careful nonetheless. 	 Якщо сподіваєшся на таке майбутнє, без проблем, але все одно будь обережний. 
+ If the condition is just right, vampires can live forever. But, when that perfect condition is disrupted, they meet a tragic end. 	 За ідеальних умов вампіри можуть жити вічно. Але коли ці ідеальні умови порушуються, на них чекає трагічний кінець. 
+ This means that if you go after fame and eternal life, tragedy awaits you in the end. They are not the important things in life. 	 Це означає, що коли женешся за славою й вічним життям, наприкінці на тебе чекає трагедія. Це не головне в житті. 
+ The Dracula says to be true to the present. Indeed, thinking and being true to the present is much more important than trying to figure out your future. 	 Dracula каже бути вірним теперішньому. Справді, думати про теперішнє й бути йому вірним набагато важливіше, ніж намагатися розгадати майбутнє. 
+ Unfortunately, I agree with it young one. 	 На жаль, я з ним згодна, юначе. 
+ Pirates do not have a future. That doesn't mean you do not have one. But.. you simply need to make more prudent decisions. 	 У піратів немає майбутнього. Це не означає, що в тебе його немає. Але.. тобі просто треба ухвалювати розважливіші рішення. 
+ How about changing your lifestyle? That's what this means. 	 Як щодо того, щоб змінити спосіб життя? Ось що це означає. 
+ In this world, being a pirate out in the rough seas is very dangerous. But, they do not regret their decisions. 	 У цьому світі бути піратом у бурхливому морі дуже небезпечно. Але вони не шкодують про свій вибір. 
+ Because they find their meaning of life in the process. Young one, how about searching for the meaning of your life? 	 Бо в цьому вони знаходять сенс життя. Юначе, як щодо того, щоб пошукати сенс свого життя? 
+ Pirates are remembered as pirates even after they pass away. A person's name is beyond the matter of life and death. 	 Піратів пам'ятають як піратів навіть після смерті. Ім'я людини вище за життя й смерть. 
+ You should live with that aspect in mind.	 Живи, пам'ятаючи про це.
+ The Marina does not think of its future.. But I can tell you one thing. Survival. The Marina only thinks about survival and life. 	 Marina не думає про майбутнє.. Але одне можу сказати. Виживання. Marina думає лише про виживання й життя. 
+ You.. no, all of us should learn and do the same. 	 Тобі.. ні, усім нам варто навчитися й робити так само. 
+ The Marina doesn't think of its future.. but I can tell you one thing. Freedom. The Marina swims freely. 	 Marina не думає про майбутнє.. але одне можу сказати. Свобода. Marina плаває вільно. 
+ How about living like that, too? 	 Як щодо того, щоб і тобі так жити? 
+ Leave your future to the Marina. The Marina treasures its precious ocean. The sea will be of great significance in your future, too. 	 Залиш майбутнє Marina. Marina береже свій дорогоцінний океан. Море матиме велике значення й у твоєму майбутньому. 
+ A fisherman? Oceanographer? Pirate? Although I do not know which job it is... 	 Рибалка? Океанолог? Пірат? Хоч я й не знаю, яка це професія... 
+ A Marionette is a Marionette forever. Its past and future never changes. Its present is its future. Don't you think it is rather sad? 	 Marionette — назавжди Marionette. Її минуле й майбутнє ніколи не змінюються. Її теперішнє — її майбутнє. Хіба не сумно? 
+ But that could also be a good thing. This is the meaning of a Marionette. 	 Але це може бути й добре. Ось значення Marionette. 
+ A Marionette is restrained but it has hope that it will be freed one day. 	 Marionette скута, але має надію, що колись її звільнять. 
+ Very nice. This fortune signifies 'hope'. 	 Дуже гарно. Ця доля означає «надію». 
+ The eyes of a Marionette symbolize 'challenge.' Challenge will mean a lot in your future. 	 Очі Marionette символізують «виклик». Виклик багато значитиме у твоєму майбутньому. 
+ ...to the point where that challenge will change your life. 	 ...аж до того, що цей виклик змінить твоє життя. 
+ The Marionette believes the present is more important than the future. Basically, asking about the future is pointless. 	 Marionette вважає теперішнє важливішим за майбутнє. Тобто питати про майбутнє безглуздо. 
+ The Marionette devotes everything into the present. It suggests that type of attitude to you, too. 	 Marionette віддає все теперішньому. Вона радить і тобі таке ставлення. 
+ The Medusa symbolizes the absolute one who accepts everyone's challenge. Your future will be in a position that is challenged by many. 	 Medusa символізує абсолютну, що приймає виклик кожного. У майбутньому ти будеш у становищі, якому кидатимуть виклик багато хто. 
+ It could be good and bad. It is also a very tiring position. 	 Це може бути й добре, й погано. А ще це дуже виснажливе становище. 
+ The Medusa symbolizes the absolute one who accepts everyone's challenge. Your future must be filled with challenges! 	 Medusa символізує абсолютну, що приймає виклик кожного. Твоє майбутнє, мабуть, сповнене викликів! 
+ Always challenge others! It is alright to fail, since challenge itself will become life. 	 Завжди кидай виклик іншим! Програвати не страшно, бо сам виклик стане життям. 
+ The Medusa says that there will be great chaos in the future. Chaos... I'm not sure what type of chaos it means, but it is definitely something that has never happened before. 	 Medusa каже, що в майбутньому буде великий хаос. Хаос... Не знаю, який саме, але це безперечно щось небувале. 
+ There is something that you must fight.. and win, in your future. 	 У твоєму майбутньому є щось, із чим ти мусиш битися.. і перемогти. 
+ The hair of the Medusa are sticking up. It is nervous about the big change that is going to happen. A change that even makes the scary Medusa worried. 	 Волосся Medusa стоїть дибки. Вона нервує через велику зміну, що станеться. Зміну, що непокоїть навіть страшну Medusa. 
+ How about preparing yourself as well? 	 Як щодо того, щоб і тобі підготуватися? 
+ The Baphomet doesn't care about a human's future. They simply observe quietly. Hmm... It seems like it has nothing to say about your future as well... 	 Baphomet байдуже до людського майбутнього. Він просто тихо спостерігає. Гм... Схоже, про твоє майбутнє йому теж нема чого сказати... 
+ It has an unconcerned expression. 	 У нього байдужий вираз. 
+ The scythe the Baphomet is holding signifies the strong will to conquer the future. 	 Коса в руках Baphomet означає сильну волю підкорити майбутнє. 
+ What you need is not someone else's help or wisdom, but strong willpower. 	 Тобі потрібна не чужа допомога чи мудрість, а сильна воля. 
+ Once you have that type of willpower, the road to the future will be very broad and promising. 	 Щойно матимеш таку волю, дорога в майбутнє буде дуже широкою й багатообіцяльною. 
+ The Baphomet says that humans have no future. It says that their greed and selfishness shows no hope. 	 Baphomet каже, що в людей немає майбутнього. Каже, що їхня жадібність і егоїзм не дають надії. 
+ The future will only open to those that go beyond human's greed. 	 Майбутнє відкриється лише тим, хто вийде за межі людської жадібності. 
+ The card expects something like that from you. 	 Карта чекає від тебе чогось такого. 
+ The Baphomet is facing the future. No matter how much effort you put in, without an eye that looks towards the future, it is pointless. 	 Baphomet дивиться в майбутнє. Хоч скільки зусиль докладеш, без погляду в майбутнє це марно. 
+ The Baphomet is telling you to look towards the future. 	 Baphomet каже тобі дивитися в майбутнє. 
+ To know your position right now and where to aim in the future. 	 Знати своє становище зараз і куди цілитися в майбутньому. 
+ A sand's future is simply sand. Not a rock, nor mud. Some things just dont change young one. 	 Майбутнє піску — просто пісок. Не камінь і не багнюка. Деякі речі просто не змінюються, юначе. 
+ What the Sandman card is trying to say is to treasure your present self. 	 Карта Sandman хоче сказати: цінуй себе теперішнього. 
+ A sand dune changes its shape even after a day. The Sandman card is speaking of a future with many changes. 	 Піщана дюна змінює форму навіть за день. Карта Sandman говорить про майбутнє з багатьма змінами. 
+ It says not to be too caught up with the present, because the future is always changing. 	 Вона каже не чіплятися надто за теперішнє, бо майбутнє завжди змінюється. 
+ You will have a son in the future. Hmm? What'd you say? No plans for a baby? 	 У майбутньому в тебе буде син. Гм? Що ти сказав? Не плануєш дитину? 
+ That's why it is the future. Unexpected things happen every once in a while in the future. Lala~ 	 Тому це й майбутнє. У майбутньому інколи стається несподіване. Ла-ла~ 
+ There are rare and precious treasures in the sand. The Sandman says that in the vast sand of the world, a treasure, will be discovered. That treasure is you young one.	 У піску є рідкісні й цінні скарби. Sandman каже, що в безкрайньому піску світу знайдуть скарб. Цей скарб — ти, юначе.
+ Hmm... Expecting a lot. Hehe~ 	 Гм... Багато чекає. Хі-хі~ 
+ Do you know what a Sohee thinks the most pitiful thing is? The future. It is because she was not able to live her future. 	 Знаєш, що Sohee вважає найжалюгіднішим? Майбутнє. Бо вона не змогла прожити своє майбутнє. 
+ That is why you cannot bring up the subject of future in front of Sohee. I'm very sorry I cannot help. 	 Тому при Sohee не можна заводити мову про майбутнє. Мені дуже шкода, що не можу допомогти. 
+ But isn't it better than a curse. Just think of it as that and forget about it. 	 Але хіба це не краще за прокляття. Просто вважай так і забудь. 
+ Even in darkness you will shine for your goal. 	 Навіть у темряві ти сяятимеш заради своєї мети. 
+ The Skeleton is encouraging you to not lose your light even in a life in dark and damp places. 	 Skeleton підбадьорює тебе не втрачати світла навіть у житті в темних і вологих місцях. 
+ You must feel good, getting a word of encouragement from the Skeleton. Lala~ 	 Мабуть, приємно отримати слово підтримки від Skeleton. Ла-ла~ 
+ The story I heard from the skeleton goes like this. I am the king of the future. What in the world is that supposed to mean? 	 Історія, яку я почула від скелета, така. Я король майбутнього. Що це взагалі має означати? 
+ I don't know. Maybe it is saying that a scrawny person will do something great in the future? 	 Не знаю. Може, каже, що худорлява людина в майбутньому зробить щось велике? 
+ If you want to do something great in the future, you must express your thankfulness to the Skeleton. 	 Якщо хочеш у майбутньому зробити щось велике, мусиш висловити вдячність Skeleton. 
+ Then the Skeleton will help you. How do you express your thankfulness? 	 Тоді Skeleton тобі допоможе. Як висловити вдячність? 
+ If you see someone that resembles the Skeleton, help them. 	 Якщо побачиш когось схожого на Skeleton, допоможи йому. 
+ Then the Skeleton will think that you helped itself and be happy. What a silly monster. Haha. 	 Тоді Skeleton подумає, що ти допоміг йому самому, і зрадіє. Який кумедний монстр. Ха-ха. 
+ The Skeleton has the ability to dig where it feels the future, rather than looking into it. 	 Skeleton уміє копати там, де відчуває майбутнє, а не зазирати в нього. 
+ It is digging in the east right now. How about it, won't you try going there? 	 Зараз він копає на сході. Ну як, не хочеш піти туди? 
+ Who knows, the key to the future may be lying in the east. 	 Хто знає, може, ключ до майбутнього лежить на сході. 
+ A knight's future leads to death. An honorable death on the battlefield. 	 Майбутнє лицаря веде до смерті. Почесної смерті на полі бою. 
+ One cannot live as a knight without being proud of that type of future. 	 Не можна жити лицарем, не пишаючись таким майбутнім. 
+ The knight wants you to be proud of yourself. 	 Лицар хоче, щоб ти пишався собою. 
+ It says what you need is pride. Not honor, wealth, or love.. but pride. 	 Він каже, що тобі потрібна гордість. Не честь, не багатство, не кохання.. а гордість. 
+ A knight commenting about a person's future is very rare. 	 Лицар, що коментує чиєсь майбутнє, — велика рідкість. 
+ It says nothing for you in particular. Nothing ominous. 	 Для тебе він нічого особливого не каже. Нічого зловісного. 
+ It is a very good thing. Means a bright and clear future. Hohoho~ 	 Це дуже добре. Означає світле й ясне майбутнє. Хо-хо-хо~ 
+ It says it will say one thing for you. Dark clouds can be seen beyond the clear skies. 	 Він каже, що скаже тобі одне. За ясним небом видно темні хмари. 
+ You must find out for yourself what those clouds mean. Anyways, you must be careful. 	 Що означають ці хмари, мусиш з'ясувати сам. Хай там як, будь обережний. 
+ It is necessary to reflect upon the past and present in order to look into the future. This card says to look carefully into your past. 	 Щоб зазирнути в майбутнє, треба обміркувати минуле й теперішнє. Ця карта каже уважно поглянути на своє минуле. 
+ ..with the attitude of reflecting upon yourself. What do you think? Don't you think you lived too much looking into the future? 	 ..з наміром поміркувати про себе. Що скажеш? Хіба ти не жив, надто зазираючи в майбутнє? 
+ What does the god of death want to say about the future? It is definitely an ominous sign. 	 Що бог смерті хоче сказати про майбутнє? Безперечно, зловісний знак. 
+ It is trying to warn something about the future. Be careful. 	 Він намагається щось застерегти про майбутнє. Будь обережний. 
+ The Anubis likes comedy despite people's expectations. It looks forward to comedy. Comedy must be important in the future. 	 Anubis, усупереч очікуванням, любить комедію. Він чекає на комедію. Комедія, мабуть, важлива в майбутньому. 
+ In your case, it would be wise to grow your sense of humor. 	 У твоєму випадку мудро було б розвивати почуття гумору. 
+ The Anubis is the god of death, but it expresses more interest in the future than death. 	 Anubis — бог смерті, але виявляє більше цікавості до майбутнього, ніж до смерті. 
+ Even the Anubis doesn't think about death, so why should you be thinking about it? Expect a good future young one. 	 Навіть Anubis не думає про смерть, то навіщо думати тобі? Чекай доброго майбутнього, юначе. 
+ The Anubis says it has no interest in you. It is a good sign. 	 Anubis каже, що ти йому не цікавий. Це добрий знак. 
+ What can be better than being ignored by the god of death? 	 Що може бути краще, ніж коли бог смерті тебе ігнорує? 
+ The Orc Lord says that dairy farming will develop in the future. Why don't you invest in it as well? 	 Orc Lord каже, що в майбутньому розвиватиметься молочне скотарство. Чому б і тобі не вкласти в нього? 
+ A business looking into the future? 	 Справа з поглядом у майбутнє? 
+ The Orc Lord says you need great strength in the future. Strength that is three, four times greater than now. 	 Orc Lord каже, що в майбутньому тобі знадобиться велика сила. Сила втричі-вчетверо більша, ніж зараз. 
+ Make yourself stronger in any form. In the future, you will need it. 	 Стань сильнішим у будь-якій формі. У майбутньому це знадобиться. 
+ The Orc Lord says that love for your companions will become great strength in the future. 	 Orc Lord каже, що любов до товаришів у майбутньому стане великою силою. 
+ Your strength is not enough. 	 Твоєї сили недостатньо. 
+ To become a Lord, you will need colleagues. You should take the Orc Lord's advice! 	 Щоб стати володарем, потрібні соратники. Прислухайся до поради Orc Lord! 
+ The Orc Lord is expressing opposition in being too curious about the future. 	 Orc Lord проти надмірної цікавості до майбутнього. 
+ Pay a little more attention to the present. 	 Приділи трохи більше уваги теперішньому. 
+ Respect his opinion young one. You have nothing to lose. 	 Поважай його думку, юначе. Ти нічого не втрачаєш. 
+ Jack says something interesting will happen in the future. According to him, the future will be more fun than the present. 	 Jack каже, що в майбутньому станеться щось цікаве. За ним, майбутнє буде веселішим за теперішнє. 
+ Are you looking forward to it? 	 Чекаєш на це? 
+ Jack says, in order to prepare for the future, a delightful preparation is necessary. 	 Jack каже, що для підготовки до майбутнього потрібна весела підготовка. 
+ Delightful preparation? I don't understand.. I suppose I am too old. Maybe young ones get it.. 	 Весела підготовка? Не розумію.. Мабуть, я застара. Може, молодь розуміє.. 
+ What do you think? Any assumptions? 	 Як гадаєш? Є припущення? 
+ Jack is jealous because a splendid person is headed your way in the future. 	 Jack заздрить, бо в майбутньому до тебе прямує чудова людина. 
+ I wonder what type of person it is to make that Jack jealous! 	 Цікаво, що це за людина, що змусила заздрити самого Jack! 
+ One thing for sure is that you will be very happy! Congratulations young one! 	 Одне певно — ти будеш дуже щасливий! Вітаю, юначе! 
+ Jack says you may be frustrated in the future. 	 Jack каже, що в майбутньому ти можеш зневіритися. 
+ He says to overcome the frustration, it is necessary to think of happy thoughts. 	 Він каже, що щоб подолати розчарування, треба думати про щасливе. 
+ Meaning your future will become a battle between happiness and frustration.. 	 Тобто твоє майбутнє стане битвою між щастям і розчаруванням.. 
+ The Joker is trying to trick you. This card has all different types of ominous fortunes. 	 Joker намагається тебе обдурити. У цій карті всілякі зловісні долі. 
+ He wants to enjoy watching you tremble with anxiety. 	 Він хоче насолоджуватися тим, як ти тремтиш від тривоги. 
+ Sadness, failure, darkness, loneliness.. you may feel all of these emotions, but they are not fatal. Don't worry. 	 Смуток, невдача, темрява, самотність.. ти можеш відчути все це, але це не смертельно. Не хвилюйся. 
+ Jokers don't just appear and go away. They come back in the future. 	 Joker не просто з'являються й зникають. Вони повертаються в майбутньому. 
+ They will seduce you numerous times. 	 Вони спокушатимуть тебе знову й знову. 
+ So train yourself not to be tempted. 	 Тож навчися не піддаватися спокусі. 
+ Or else you will face frustration or commit a blunder. 	 Інакше зіткнешся з розчаруванням чи наробиш дурниць. 
+ Do you see the thing that looks like a leaf flying around the Joker? That is the spade mark. 	 Бачиш, як довкола Joker літає щось схоже на листок? Це знак пік. 
+ Spades means death. Jokers leave those kinds of marks on purpose. 	 Піки означають смерть. Joker навмисно лишають такі знаки. 
+ Don't get disturbed by the mark of death. It's merely a Joker's joke. 	 Не бентежся через знак смерті. Це лише жарт Joker. 
+ Joker offers a nice insurance and says to prepare for the future, but most of it is a waste of time. 	 Joker пропонує гарну страховку й каже готуватися до майбутнього, але здебільшого це марнування часу. 
+ Don't prepare for the future carelessly. A loose measure is worse than a prepared adventure. 	 Не готуйся до майбутнього абияк. Недбала підготовка гірша за підготовлену пригоду. 
+ Hodes do not know about tomorrow. But though they are quiet, they endanger other living things. 	 Hode не знають про завтра. Але хоч вони й тихі, вони загрожують іншим живим істотам. 
+ Effort into oneself puts great power into the mere existence of one. 	 Зусилля, вкладені в себе, наповнюють саме існування людини великою силою.
+ Don't forget that you must think about yorsrelf the most. 	 Не забувай, що думати треба передусім про себе. 
+ Hodes do not know about tomorrow, but they still know about death. 	 Hode не знають про завтра, але про смерть знають. 
+ Even though you may be honest and simple, in a time of a crisis, you must be alert. 	 Хоч ти, може, й чесний і простий, у час кризи треба бути пильним. 
+ Or else you will really be a simple and honest fool. That may be troublesome. 	 Інакше справді станеш простим і чесним дурнем. Це може бути клопітно. 
+ Hodes do not ponder about life, but their will to live is very strong.	 Hode не розмірковують про життя, але їхня воля до життя дуже сильна.
+ You can gain a lot simply through the will to hold on to life. 	 Самою волею триматися за життя можна багато здобути. 
+ Be thankful that you are alive. Thankfullness itself should help greatly. 	 Будь вдячний, що живий. Сама вдячність дуже допоможе. 
+ Hodes are afraid of crises. You should try not to be afraid of crises either. 	 Hode бояться криз. Намагайся й ти не боятися криз. 
+ Don't think of them too much. A crisis is simply a crisis. 	 Не думай про них забагато. Криза — це просто криза. 
+ Before, bulls used to be thought of as foolishly honest workers, but these days bulls are great strong fighters. 	 Колись волів вважали наївно чесними трудягами, а нині воли — великі сильні бійці. 
+ Finding different sides of oneself is the way to improve. Study about yourself. 	 Відкривати різні свої сторони — шлях до вдосконалення. Вивчай себе. 
+ Do bulls leave leather when they pass away? Or was it the tiger? 	 Воли лишають по смерті шкіру? Чи то був тигр? 
+ Anyways, he is jealous of the humans that leave their name in history. 	 Хай там як, він заздрить людям, що лишають своє ім'я в історії. 
+ If you don't leave your name, he may bear hatred against you for wasting your life. 	 Якщо не лишиш свого імені, він може зненавидіти тебе за змарноване життя. 
+ So, to not be cursed, make an effort to leave your name in history. 	 Тож, щоб тебе не прокляли, постарайся лишити своє ім'я в історії. 
+ It might seem funny that a bull will look into the future, but the bull is looking into your future right now. 	 Може здатися смішним, що віл зазирає в майбутнє, але віл саме зараз дивиться у твоє майбутнє. 
+ He says your future is mixed with storms and fall weather. 	 Він каже, що твоє майбутнє змішане з бурями й осінньою погодою. 
+ It may be difficult if you are caught up with one situation. In good times, prepare for the bad, and in bad times look forward to good luck. 	 Може бути важко, якщо зациклишся на одній ситуації. У добрі часи готуйся до поганих, а в погані чекай удачі. 
+ The bull thinks of the happiness awaiting in the future, but it doesn't like reduced efficiency because of that happiness. 	 Віл думає про щастя, що чекає в майбутньому, але йому не подобається, коли через це щастя падає продуктивність. 
+ Even though happiness may be on its way, don't let it affect your work right now. 	 Хоч щастя, може, й уже в дорозі, не дай йому вплинути на твою роботу зараз. 
+ This is the bull's thought and your fortune. 	 Це думка вола й твоя доля. 
+ Speaking of the future is as dangerous act. 	 Говорити про майбутнє — небезпечна справа. 
+ Humans may face disaster if speaking of the future carelessly. That's why we ask cards about the future. 	 Люди можуть накликати лихо, необачно говорячи про майбутнє. Тому ми питаємо про майбутнє карти. 
+ Your fortune is a rather good one. There are some in this world who get more horrible fortunes. 	 Твоя доля досить добра. У світі є ті, кому випадає набагато гірша. 
+ Use this fortune as a support in your life. Ok? 	 Нехай ця доля буде тобі опорою в житті. Гаразд? 
+ Someone that knows of the dangers you do not, will warn you in the form of cards... so listen carefully-! 	 Хтось, хто знає про небезпеки, яких не знаєш ти, застереже тебе у вигляді карт... тож слухай уважно-! 
+ Do you see the forbidden mark on its shoulder? It is telling you to not do something. 	 Бачиш знак заборони на його плечі? Він каже тобі чогось не робити. 
+ If you are thinking of something right now, stop your movement. Or else disaster may be headed your way. 	 Якщо ти зараз щось задумав, зупинись. Інакше на тебе може чекати лихо. 
+ Someone is after you. The person is very strong like the picture. They might be holding grudges against you. 	 Хтось за тобою полює. Ця людина дуже сильна, як на картинці. Може, вона тримає на тебе зло. 
+ Look around you. Of course, look for anyone you might have spited.. 	 Роззирнися. Звісно, пошукай тих, кому ти міг насолити.. 
+ It is saying to be careful not to burn your mustache with a cigarette. When you do something, something is always at risk.. It is probably warning about that. 	 Карта каже стерегтися, щоб не обпалити вуса цигаркою. Коли щось робиш, завжди щось під загрозою.. Мабуть, це застереження про це. 
+ 'Be careful of shoveling'.. You might get hit by a shovel. Should you be careful around a construction site? 	 «Стережися лопати».. Тебе може вдарити лопата. Може, варто стерегтися будівельних майданчиків? 
+ The sound of a moth's wings fluttering means chaos. A chaotic event may occur around you. 	 Шурхіт крил молі означає хаос. Довкола тебе може статися хаотична подія. 
+ The moth is warning you of this. You should be careful. 	 Міль застерігає тебе про це. Будь обережний. 
+ Be aware of the wings. Wings symbolize flight, adventure, and fickleness of a player. 	 Зважай на крила. Крила символізують політ, пригоди й непостійність гравця. 
+ If a word strikes you, be wary of that. Maybe.. a player? 	 Якщо якесь слово тебе зачепило, стережися цього. Може.. гравця? 
+ The teeth of Dustiness are very strong. This means.. Someone may attempt to bite you with their teeth?! 	 Зуби Dustiness дуже міцні. Це означає.. Хтось може спробувати тебе вкусити?! 
+ The moth's warning: 'Dangerous!'. A very simple, yet obvious warning. 	 Застереження молі: «Небезпечно!». Дуже просте, але очевидне застереження. 
+ Dracula says, 'Be careful in the streets at night.' 	 Dracula каже: «Будь обережний на вулицях уночі». 
+ Dracula says, 'Don't be too picky.' 	 Dracula каже: «Не будь надто перебірливим». 
+ Dracula says, 'Brush your teeth 3 times a day.' Make sure you brush your teeth! 	 Dracula каже: «Чисти зуби 3 рази на день». Обов'язково чисти зуби! 
+ Dracula says, 'Study the important points first.' Cramming will not work! 	 Dracula каже: «Спершу вивчай головне». Зубріння не допоможе! 
+ If you see the flag of a pirate, either run or do as they say. Pirates do not give more than one warning. 	 Якщо побачиш піратський прапор, або тікай, або роби, що кажуть. Пірати не попереджають двічі. 
+ It is the same in life. 	 У житті те саме. 
+ Pirates give warnings about many things. But right now, this card is speaking of betrayal. 	 Пірати застерігають про багато що. Але зараз ця карта говорить про зраду. 
+ To pirates, betrayal means tragic death. Be careful of betrayals. 	 Для піратів зрада означає трагічну смерть. Стережися зради. 
+ The pirate is warning you of your beauty. Don't show off your beauty too much. Pirates are very jealous of appearance, as well. 	 Пірат застерігає тебе щодо твоєї краси. Не хизуйся красою надто. Пірати теж дуже заздрять зовнішності. 
+ The Marina is warning of a hot stinging poison. Be cautious of poison. 	 Marina застерігає про пекучу жалку отруту. Стережися отрути. 
+ The Marina is warning about a lazy lifestyle. It says such a lifestyle will lead to something like itself. 	 Marina застерігає про ледачий спосіб життя. Каже, що такий спосіб життя зробить тебе схожим на неї. 
+ The Marina doesn't really think about anything else.. But it will say one thing. Food. The Marina loves food. 	 Marina ні про що інше особливо не думає.. Але одне скаже. Їжа. Marina любить їжу. 
+ Eating is happiness. Same goes for humans as well. Value food and enjoy eating. 	 Їсти — це щастя. І для людей теж. Цінуй їжу й насолоджуйся нею. 
+ The Marina is warning about a big belly. It's not happy because it resembles itself.. How about losing some weight? 	 Marina застерігає про великий живіт. Їй неприємно, бо він схожий на неї саму.. Може, схуднути? 
+ The Marionette says that you must not rely on violence and to use a different method. 	 Marionette каже не покладатися на насильство й шукати інший спосіб. 
+ I'm not quite sure, but it may become an important word of advice to you..? 	 Не зовсім певна, але це може стати для тебе важливою порадою..? 
+ The Marionette is warning about ominous activities. If you did something recently, you should settle it soon. 	 Marionette застерігає про зловісні справи. Якщо ти щось нещодавно накоїв, швидше владнай це. 
+ A bad result may come your way. 	 Інакше на тебе може чекати поганий результат. 
+ The Marionette's eyes are warning about your falsehood. Lies, deceit, fake calculations and actions.. The Marionette is warning about all of them. 	 Очі Marionette застерігають про твою фальш. Брехня, обман, нечесні розрахунки й вчинки.. Marionette застерігає про все це. 
+ This is all for you young one. Therefore, follow this fortune and rid yourself of falsehood. 	 Усе це для тебе, юначе. Тож дослухайся до цієї долі й позбудься фальші. 
+ The Marionette is emphasizing a proper diet. Don't rely too much on meat. 	 Marionette наголошує на правильному харчуванні. Не налягай надто на м'ясо. 
+ Take the Marionette's advice. She never says anything wrong. Hoho... 	 Прислухайся до поради Marionette. Вона ніколи не каже дурниць. Хо-хо... 
+ The Medusa punishes those who challenge it without warning. Unexpected punishment. 	 Medusa карає тих, хто кидає їй виклик, без попередження. Несподівана кара. 
+ That is a Medusa. You should be careful. The warning ended a long time ago. 	 Така вона, Medusa. Будь обережний. Попередження закінчилося давно. 
+ The Medusa is warning you to be nice to others, or else it will turn you into stone.	 Medusa застерігає тебе бути добрим до інших, інакше вона оберне тебе на камінь.
+ What a rightful Medusa. Hmm... 	 Яка справедлива Medusa. Гм... 
+ The Medusa is warning you to return anything you borrow on time. 	 Medusa застерігає вчасно повертати все позичене. 
+ Saying it will not forgive those who use other's things like a black hole.. borrowing and never returning 	 Каже, що не пробачить тим, хто користується чужим, як чорна діра.. позичає й ніколи не повертає 
+ Are you sure you returned everything you have borrowed? Better take care of everything before you get punished. 	 Ти певен, що повернув усе позичене? Краще владнай усе, поки тебе не покарали. 
+ The Medusa is warning about a person near you. Of their existence.. and the relationship, 	 Medusa застерігає про людину поруч із тобою. Про її існування.. і стосунки, 
+ The Medusa's warning is very stern. Take a close look around you. 	 Застереження Medusa дуже суворе. Уважно роззирнися. 
+ The Baphomet says to beware when intervening with others' issues. 	 Baphomet каже стерегтися, втручаючись у чужі справи. 
+ He is very angry about intruding in others' spaces. Accept the Baphomet's warning. 	 Він дуже сердиться, коли вторгаються в чужий простір. Прийми застереження Baphomet. 
+ The Baphomet is warning about arrogance. Even a strong and wise warrior must show respect to a Baphomet, 	 Baphomet застерігає про зарозумілість. Навіть сильний і мудрий воїн мусить шанувати Baphomet, 
+ Arrogance takes away that respect. The Baphomet hates that type of arrogance. 	 Зарозумілість забирає цю шану. Baphomet ненавидить таку зарозумілість. 
+ Maybe it means he sees that type of arrogance in you? Since the Baphomet is warning you.. 	 Може, це означає, що він бачить таку зарозумілість у тобі? Раз Baphomet тебе застерігає.. 
+ The Baphomet is warning about the laziness that stops one from sharpening the scythe. 	 Baphomet застерігає про лінь, що заважає гострити косу. 
+ That laziness will cause you to lose your life in an instant. 	 Ця лінь змусить тебе втратити життя в одну мить. 
+ Laziness is more dangerous than the monster in front of you. Don't forget about this warning. 	 Лінь небезпечніша за монстра перед тобою. Не забувай цього застереження. 
+ The Baphomet says it has nothing to say. I wonder why? Isn't it a very good sign?!! 	 Baphomet каже, що йому нема чого сказати. Цікаво чому? Хіба це не дуже добрий знак?!! 
+ Sand is an instant cure of athlete's foot. He says to beware of athlete's foot and that he hates those rubbing their infected feet into his body. 	 Пісок — швидкі ліки від грибка стоп. Він каже стерегтися грибка й що ненавидить тих, хто треться об його тіло хворими ногами. 
+ A Sandman's warning is very stern. Wash your feet regularly, young one. 	 Застереження Sandman дуже суворе. Регулярно мий ноги, юначе. 
+ A chicken puts sand in its mouth to aid its insufficient digestion system. 	 Курка кладе пісок у дзьоб, щоб допомогти слабкому травленню. 
+ The Sandman says to watch out before you become like a chicken. 	 Sandman каже стерегтися, щоб не стати схожим на курку. 
+ And don't eat too much spicy and salty food, alcohol, etc. What a thoughtful Sandman. 	 І не їсти забагато гострого, солоного, алкоголю тощо. Який турботливий Sandman. 
+ The Sandman says over-sleepers will be punished by society! 	 Sandman каже, що любителів поспати суспільство покарає! 
+ Oooh, a stern warning about the future! Young one, bear this in mind. 	 О-о-о, суворе застереження про майбутнє! Юначе, пам'ятай це. 
+ One warning from the Sandman, respect your parents. 	 Одне застереження від Sandman: шануй батьків. 
+ If you don't, you will end up like him. Listen to the Sandman. 	 Інакше станеш таким, як він. Слухай Sandman. 
+ Sohee dislikes stinky feet. Don't forget to wash your feet. 	 Sohee не любить смердючих ніг. Не забувай мити ноги. 
+ Bah, don't laugh about it! This is a solemn warning. 	 Ба, не смійся! Це урочисте застереження. 
+ Sohee stands on the tip of her toes. It is because her toes are very strong. 	 Sohee стоїть навшпиньках. Бо в неї дуже сильні пальці ніг. 
+ No matter what a person does, physical strength is the most important. Exercise and get stronger. 	 Хоч що б людина робила, фізична сила найважливіша. Тренуйся й ставай сильнішим. 
+ If you sit around all day, even the things that were going to work won't. Got it? Exercise, exercise! 	 Якщо цілий день сидітимеш, навіть те, що мало вийти, не вийде. Зрозумів? Тренуйся, тренуйся! 
+ Look at Sohee's hairstyle. Isn't it splendid. 	 Поглянь на зачіску Sohee. Хіба не чудова. 
+ Sohee likes to take care of her appearance. If you don't, Sohee will get mad at you. 	 Sohee любить дбати про зовнішність. Якщо ти не дбаєш, Sohee на тебе розсердиться. 
+ Making yourself look presentable is just as important as keeping a good heart. 	 Мати охайний вигляд так само важливо, як мати добре серце. 
+ Take care of your appearance. And get that pepper out from between your teeth! 	 Дбай про зовнішність. І витягни той перець із зубів! 
+ Once, Sohee didn't get her change back when she asked a baby ghost to run an errand. 	 Якось Sohee не отримала решти, коли попросила маленького привида збігати в справах. 
+ No can do! Always return the change. 	 Так не можна! Завжди повертай решту. 
+ No matter how little the amount, you must not just keep it. Sohee greatly dislikes it. 	 Хоч якою малою буде сума, не можна просто її залишати. Sohee цього дуже не любить. 
+ Even though it is a skeleton with only bones, it has all the safety gear needed. 	 Хоч це скелет із самих кісток, у нього є все потрібне захисне спорядження. 
+ What the skeleton wants to say is, be aware of 'safety'. Being ignorant about safety is dangerous. 	 Скелет хоче сказати: дбай про «безпеку». Нехтувати безпекою небезпечно. 
+ The skeleton card has a gray tone. If you read the grey, you can see the darkness. 	 Карта скелета сірих тонів. Якщо прочитати сірий, побачиш темряву. 
+ It seems like darkness is on its way. Be careful, this darkness isn't ordinary. 	 Схоже, наближається темрява. Будь обережний, ця темрява незвичайна. 
+ Hmm.. would you like an amulet? 	 Гм.. хочеш оберіг? 
+ The skeleton is warning you about an irregular eating pattern. 	 Скелет застерігає про нерегулярне харчування. 
+ It says it became like that because of a bad eating habit. 	 Каже, що став таким через погані харчові звички. 
+ Eat the right food at the right time. That's the only way your body will survive. You can't afford to become like a skeleton. 	 Їж правильну їжу в правильний час. Лише так твоє тіло виживе. Тобі не можна стати схожим на скелет. 
+ The skeleton's pickaxe is very strong. Even though its body seems weak, with the right tools, it can do great things. 	 Кайло скелета дуже міцне. Хоч тіло й здається слабким, із правильними знаряддями воно може робити великі справи. 
+ So don't blame your body right now and go search for the right tools. Then you will have a good result. 	 Тож не звинувачуй зараз своє тіло й шукай правильні знаряддя. Тоді матимеш добрий результат. 
+ The knight is warning you of reckless driving. Do you ride a Pecopeco by any chance? 	 Лицар застерігає тебе від необачної їзди. Ти часом не їздиш на Pecopeco? 
+ Anyhow, you should avoid reckless driving.. If a knight is saying that, it is a big problem. 	 Хай там як, уникай необачної їзди.. Якщо так каже лицар, це велика проблема. 
+ The knight is warning you of cruelty. It could be yours or that of someone around you. 	 Лицар застерігає тебе про жорстокість. Твою чи когось поруч. 
+ Anyhow, cruelty will harm you for sure. Be cautious of it. 	 Хай там як, жорстокість тобі точно зашкодить. Стережися її. 
+ The misfortune shown in the knight card is hastiness. That is also what takes away a knight's life, too. 	 Нещастя, яке показує карта лицаря, — поспіх. Саме він забирає й життя лицаря. 
+ This knight is warning you from the bottom of his heart, 	 Цей лицар застерігає тебе від щирого серця, 
+ so that you don't repeat his mistake. Be ware of hastiness. 	 щоб ти не повторив його помилки. Стережися поспіху. 
+ This knight is warning you of loneliness. He doesn't have a person to help his horse, 	 Цей лицар застерігає тебе від самотності. У нього немає нікого, хто б доглядав коня, 
+ nor a lover awaiting him, so loneliness hits him in the heart. 	 ні коханої, що чекала б його, тож самотність б'є його в серце. 
+ Loneliness is not simply sadness. It is a formless devil eating your life. Stay away from loneliness. 	 Самотність — не просто смуток. Це безформний демон, що пожирає твоє життя. Тримайся від самотності подалі. 
+ The warning of the god of death is death itself. 	 Застереження бога смерті — сама смерть. 
+ Be cautious of death.. death that can be your turn, or maybe someone else. 	 Стережися смерті.. смерті, що може прийти по тебе чи когось іншого. 
+ The Anubis says to be careful of darkness. In darkness, death lingers in the dark. 	 Anubis каже стерегтися темряви. У темряві чатує смерть. 
+ Take the Anubis's advice and avoid the dark. That is the wisest choice. 	 Прислухайся до поради Anubis і уникай темряви. Це наймудріший вибір. 
+ The Anubis doesn't like foul language. You don't have a foul mouth, do you? 	 Anubis не любить лайки. Ти ж не лихослов, правда? 
+ Watch your mouth. The Anubis is after those that say foul language.	 Стеж за язиком. Anubis полює на тих, хто лається.
+ Humans have a problem with their mouths. Mmm~ Agh. Me, too?! 	 У людей проблеми з язиком. М-м~ Ах. І в мене теж?! 
+ The Anubis is warning you of hatred. Hatred only brings upon death. 	 Anubis застерігає тебе від ненависті. Ненависть приносить лише смерть. 
+ The Anubis must not like being busy these days. 	 Anubis, мабуть, не любить бути зайнятим останнім часом. 
+ Seeing that he is warning about hatred. Don't you think it's a good idea to avoid his eyes at a time like this? 	 Раз він застерігає про ненависть. Хіба не краще уникати його погляду в такий час? 
+ The Orc Lord is warning you of self-righteousness. It is the most dangerous noxious bug that will feed on you. 	 Orc Lord застерігає тебе від самовпевненості. Це найнебезпечніший шкідник, що живиться тобою. 
+ Learn how to accept others' opinions. How about starting from accepting the Orc Lord's? 	 Навчися приймати чужі думки. Як щодо того, щоб почати з думки Orc Lord? 
+ The Orc Lord is warning you about freedom. Isn't freedom a good thing? 	 Orc Lord застерігає тебе щодо свободи. Хіба свобода — не добре? 
+ Not always! Too much freedom can lead to self-indulgence! 	 Не завжди! Надмір свободи може призвести до розпусти! 
+ He knows about the danger of freedom as a lord. 	 Як володар, він знає про небезпеку свободи. 
+ The Orc Lord warning you of the opposite sex. Yes. They are poisonous. Keep your distance. 	 Orc Lord застерігає тебе щодо протилежної статі. Так. Вони отруйні. Тримай дистанцію. 
+ Especially a young one like you... You are too close to one. Cough. 	 Особливо такий юнак, як ти... Ти надто близько до одного з них. Кхм. 
+ The Orc Lord is warning about destruction. He knows destruction very well because he is a master of destruction. 	 Orc Lord застерігає про руйнування. Він добре знає руйнування, бо він майстер руйнувань. 
+ That's why he knows about the danger and misfortune destruction brings. Don't destroy thoughtlessly. You will end up destroying yourself as well. 	 Тому він знає про небезпеку й нещастя, які несе руйнування. Не руйнуй бездумно. Зрештою зруйнуєш і себе. 
+ Jack is warning you of lame jokes. When he finds one saying them, he tends to hit them with his stick. 	 Jack застерігає тебе від несмішних жартів. Коли когось на цьому ловить, зазвичай б'є палицею. 
+ If you don't want to be hit, stop your lame jokes! 	 Якщо не хочеш, щоб тебе вдарили, годі несмішних жартів! 
+ Jack is warning you about others' anger and that anger takes away happiness and kills a joke. 	 Jack застерігає про чужий гнів: гнів забирає щастя й убиває жарт. 
+ Anger only exhausts you. Keep your distance from anger and befriend jokes. Jack's word. 	 Гнів лише виснажує. Тримайся від гніву подалі й дружи з жартами. Слово Jack. 
+ It seems like Jack is worried about excessive jokes. 	 Схоже, Jack турбується про надмір жартів. 
+ Jokes are fun, but too much will turn you into a ghost like him. 	 Жарти — це весело, але надмір перетворить тебе на привида, як він. 
+ Be careful. When Jack speaks like this, he playfulness is gone. 	 Будь обережний. Коли Jack так говорить, від його грайливості нічого не лишається. 
+ Jokers enjoy giving opposite warnings. He says to enjoy sleeping in.	 Joker люблять давати застереження навпаки. Він каже насолоджуватися тим, що довго спиш.
+ I think you should wake up early. 	 Думаю, тобі варто прокидатися рано. 
+ Jokers enjoy giving opposite warnings. He says to enjoy a midnight snack. 	 Joker люблять давати застереження навпаки. Він каже насолоджуватися нічними перекусами. 
+ Don't eat anything at night. Your stomach will hurt. 	 Нічого не їж уночі. Болітиме шлунок. 
+ Jokers enjoy giving opposite warnings. 	 Joker люблять давати застереження навпаки. 
+ He says if someone has something you want, make it yours. 	 Він каже: якщо в когось є те, чого ти хочеш, забери собі. 
+ Need I say more? That's a dangerous thought!! 	 Треба ще щось казати? Це небезпечна думка!! 
+ Joker enjoys giving opposite warnings. 	 Joker любить давати застереження навпаки. 
+ What he is telling you is to not fear death. 	 Він каже тобі не боятися смерті. 
+ If a Joker is saying this, be careful. There is no cure for thoughtless fools. 	 Якщо таке каже Joker, будь обережний. Від бездумних дурнів ліків немає. 
+ The Hode can forgive others, but not those who hurt it. 	 Hode може пробачити іншим, але не тим, хто йому зашкодив. 
+ You should also only not forgive those who hurt you. 	 Ти теж не пробачай лише тим, хто тобі зашкодив. 
+ A small territory will ensure great happiness. 	 Невелика територія забезпечить велике щастя. 
+ The Hode is warning you of voracious eating that made it sluggish. 	 Hode застерігає від ненажерливості, що зробила його млявим. 
+ Eating is good, but the wild is a dangerous place. Leave your stomach partially empty. 	 Їсти добре, але дика природа — небезпечне місце. Лишай шлунок трохи порожнім. 
+ So you can quickly respond to crises. 	 Щоб швидко реагувати на кризи. 
+ Eating is good, but the wild is a dangerous place. Leave your stomach partially empty.	 Їсти добре, але дика природа — небезпечне місце. Лишай шлунок трохи порожнім.
+ If you are to the point of being warned by a Hode.. you must be one considerable person. 	 Якщо вже тебе застерігає Hode.. ти, мабуть, неабияка людина. 
+ It says to do better.. I have no idea what it means. 	 Він каже старатися краще.. Гадки не маю, що це означає. 
+ The Bull warns of corruption. A lazy hedonist that is not diligent. 	 Віл застерігає від розбещеності. Ледачий гедоніст, що не старається. 
+ He believes that is like a cancer cell that can't be removed. 	 Він вважає це раковою клітиною, яку не видалити. 
+ Be careful to not have that kind of cell stuck on you. 	 Стережися, щоб на тобі не завелася така клітина. 
+ The bull is warning about ignorance about a crisis. 	 Віл застерігає від нехтування кризою. 
+ Not knowing that a crisis is a crisis is the most dangerous of all. 	 Не знати, що криза — це криза, найнебезпечніше з усього. 
+ You will need to learn how to read danger. Accept the bull's advice. 	 Тобі треба навчитися розпізнавати небезпеку. Прийми пораду вола. 
+ The bull is warning of something that will make life sad. 	 Віл застерігає про те, що зробить життя сумним. 
+ Sadness is a natural feeling, but don't let that put you down. 	 Смуток — природне почуття, але не дай йому тебе пригнітити. 
+ A bull is an honest worker that cries even while it works. It knows that it must not be lazy about what it needs to do, even when expressing sadness. 	 Віл — чесний трудяга, що плаче навіть під час роботи. Він знає, що не можна лінуватися з тим, що треба зробити, навіть коли сумно. 
+ It seems like he wants to tell you this. 	 Схоже, він хоче сказати тобі саме це. 
+ The bull is warning about meat from watered cows. 	 Віл застерігає про м'ясо накачаних водою корів. 
+ Saying that, that type of behavior will surely bring upon monsters' curses. 	 Кажучи, що така поведінка неодмінно накличе прокляття монстрів. 
+ I don't know why he would warn you about it.. Do you raise cattle by any chance? 	 Не знаю, чому він тебе про це застерігає.. Ти часом не тримаєш худобу? 
+ A warning is always a useful fortune. You can never lose anything. 	 Застереження — завжди корисна доля. Нічого не втратиш. 
+ I hope you will be able to avoid misfortune with this warning. Then... 	 Сподіваюся, з цим застереженням ти зможеш уникнути нещастя. Тоді... 
+ Ok then. Young adventurer, may luck be with you... 	 Що ж. Юний шукачу пригод, хай удача буде з тобою... 
+ Monster card reading uses the cards of familiar monsters around us to get advice about our future, love, and many other things. 	 Ворожіння на картах монстрів використовує карти знайомих монстрів довкола нас, щоб отримати пораду щодо майбутнього, кохання й багато чого іншого. 
+ A fortuneteller like me takes a question from a person and asks the card. The card answers and I tell the person. 	 Ворожка, як я, бере запитання людини й питає карту. Карта відповідає, а я передаю людині. 
+ You should not get more than one card reading a day, and don't get one often since the card can get angry or confused. 	 Не варто ворожити більше одного разу на день і не варто робити це часто, бо карта може розгніватися чи заплутатися. 
+ Also, it can have a bad influence on your life, too! 	 А ще це може погано вплинути на твоє життя! 
+ And... one more thing. 	 І... ще одне. 
+ A card reading is only a reading... No matter how extraordinary the result may be, don't get too caught up with it. Bear that in mind. 	 Ворожіння — лише ворожіння... Хоч яким незвичайним буде результат, не захоплюйся надто. Пам'ятай. 
+[Chocarle]	[Шокарле]
+ What brings you here today!? 	 Що привело тебе сюди сьогодні!? 
+ I would like a Poring card reading. 	 Я хочу ворожіння на картах Poring. 
+ What is a Poring card reading? 	 Що таке ворожіння на картах Poring? 
+ Ah~ is that so! 	 А~ он як! 
+ Solving the wonders of the future with these cute and adorable Poring cards! 	 Розгадуємо дива майбутнього з цими милими й чарівними картами Poring! 
+ It is 1000z for each fortune! Shall we begin? 	 Кожне ворожіння — 1000z! Почнімо? 
+ Yes. 	 Так. 
+ I would like to think about it once more. 	 Я хотів би ще раз подумати. 
+You don't even have 1000 zeny!	У тебе навіть 1000 zeny немає!
+Nope, I can read cards for you!	Ні, я можу поворожити тобі!
+Nope!	Ні!
+ Thank you~! Then we shall look into your fortune! 	 Дякую~! Тоді подивімося на твою долю! 
+ First, clear your mind! Just like washing when you wash dishes! 	 Спершу очисти розум! Як миєш посуд! 
+ Then~ gently think of your wish! 	 А тоді~ ніжно подумай про своє бажання! 
+ (I'm curious about love!) 	 (Мені цікаво про кохання!) 
+ (I would like to do well in school!) 	 (Я хочу добре вчитися!) 
+ (Will my friendship be intact?) 	 (Чи збережеться моя дружба?) 
+ (I want to know about my future self!) 	 (Хочу знати про себе в майбутньому!) 
+ (Will I make a lot of money?) 	 (Чи заробляю я багато грошей?) 
+ Ohh! Cute love fortune! Heh! Lets look at the cards! 	 О-о! Мила доля в коханні! Хе! Подивімося на карти! 
+ Oh! Your lover is about to leave your side! Hold on tight! 	 О! Кохана людина ось-ось піде від тебе! Тримайся міцно! 
+ Agh! You're about to give your soul to your loved one! Take it down a notch! 	 Ах! Ти ось-ось віддаси душу коханій людині! Трохи притримай! 
+ No! Your heart is about to leave your love! Catch it! 	 Ні! Твоє серце ось-ось покине кохання! Злови його! 
+ Love is like juice in the forest! It is refreshing! Take care of your loved one! 	 Кохання — як сік у лісі! Воно освіжає! Бережи кохану людину! 
+ Uh! You didn't share your juice with your loved one! What a shame! Take care of your loved one! 	 Ой! Ти не поділився соком із коханою людиною! Як прикро! Бережи кохану людину! 
+ Why not share with your loved one? Don't be too greedy and try to keep it all! 	 Чому б не поділитися з коханою людиною? Не будь жадібним і не тримай усе собі! 
+ Your love is going to have a crisis! Protect your love! 	 Твоє кохання чекає криза! Захисти своє кохання! 
+ Hee! Go after your love like a mole! Puhahaha! 	 Хі! Ганяйся за коханням, як кріт! Пу-ха-ха-ха! 
+ Oh no! Your love is in danger! Run away from the menace! 	 О ні! Твоє кохання в небезпеці! Тікай від загрози! 
+ Oh no! You lost your loved one. And, nobody similar around you. Cheer up! 	 О ні! Ти втратив кохану людину. І поруч нікого схожого. Не сумуй! 
+ Ah! A sexy rival has appeared! Don't get sidetracked! 	 А! З'явився спокусливий суперник! Не відволікайся! 
+ You are desperately searching for love! If you go beyond this desert, you can find love! 	 Ти відчайдушно шукаєш кохання! Якщо пройдеш цю пустелю, знайдеш кохання! 
+ Prepare an event of love! They will be flying with happiness! 	 Влаштуй романтичну подію! Вона аж літатиме від щастя! 
+ Love is sweet! Be careful not to get cavities! 	 Кохання солодке! Стережися карієсу! 
+ Prepare a present for your love! They might get a heart attack because they will be overwhelmed with happiness! 	 Приготуй подарунок для коханої людини! Від щастя може статися серцевий напад! 
+ Don't be shy in front of your loved one! Love transcends everything! 	 Не соромся перед коханою людиною! Кохання понад усе! 
+ Embrace every aspect of your loved one! That is true love! 	 Приймай кохану людину цілком! Це справжнє кохання! 
+ Love will blossom with a totally different person! Wow, so cool! 	 Кохання розквітне з зовсім іншою людиною! Ого, як круто! 
+ No matter what other people say, run towards your loved one! One-track love! 	 Хоч що кажуть інші, біжи до коханої людини! Кохання в один бік! 
+ Go to your loved one with a present! They will be very happy! 	 Іди до коханої людини з подарунком! Вона дуже зрадіє! 
+ Love requires health and strength! Exercise to become stronger! Power and love! 	 Коханню потрібні здоров'я й сила! Тренуйся, щоб стати сильнішим! Сила й кохання! 
+ Even if you wish to approach your loved one, your body is discomforted! Take a break and rest! 	 Хоч ти й хочеш наблизитися до коханої людини, тіло не слухається! Перепочинь! 
+ Love is bending yourself for someone! Service! Sacrifice! 	 Кохання — це поступатися заради когось! Служіння! Жертва! 
+ You will be meeting your lover's parents! Prepare well! 	 Ти зустрінешся з батьками коханої людини! Добре підготуйся! 
+ Your relationship must be very happy as it seems you two are flying amongst the clouds! Very jealous! 	 Ваші стосунки, мабуть, дуже щасливі, ви ніби літаєте в хмарах! Дуже заздрю! 
+ Make an opportunity to be alone with each other! It will bring much happiness! 	 Знайдіть нагоду побути наодинці! Це принесе багато щастя! 
+ Uh oh! Someone is peeping at your love! Go scold them! 	 Ой-ой! Хтось підглядає за вашим коханням! Іди насвари їх! 
+ Love blossoms from the foundation! Be true to the basics! 	 Кохання розквітає з основ! Будь вірним основам! 
+ When your loved one is hurt, be by them! They will be very happy! 	 Коли кохана людина поранена, будь поруч! Вона дуже зрадіє! 
+ One day, when you wake up, your loved one will leave a present! Be happy! 	 Одного дня, прокинувшись, побачиш подарунок від коханої людини! Радій! 
+ Give lots~~ of presents to your loved one! Then you will experience many~ many good things! 	 Даруй коханій людині бага~ато подарунків! Тоді на тебе чекатиме бага~ато доброго! 
+ Lean against a wall and await your love! *Boom* Love will appear! 	 Сперся на стіну й чекай кохання! *Бум* З'явиться кохання! 
+ You must be lonely! It's ok, cheer up! 	 Тобі, мабуть, самотньо! Нічого, не сумуй! 
+ A fortune of love was told! What do you think! Do you like it? 	 Доля в коханні розказана! Що скажеш! Сподобалося? 
+ Even if you did not get the fortune you wished for, don't be do upset and simply go for your love! 	 Навіть якщо доля не та, на яку ти сподівався, не засмучуйся й просто йди до свого кохання! 
+ Then, see you next time~~~~~ 	 Тоді до наступного разу~~~~~ 
+ Issues about studying is a serious matter! Lets take a look! Yap! 	 Навчання — серйозна справа! Подивімося! Ап! 
+ Agh! Don't die from studying! Take breaks while you're at it! You need some rest! 	 Ах! Не помри від навчання! Роби перерви! Тобі треба відпочити! 
+ Oh, no! You're missing the main points! Figure out the essentials! 	 О ні! Ти пропускаєш головне! Розберися в суті! 
+ Mmph! You're dying not to study! At times like this, a break is the best! 	 М-м! Ти аж умираєш, так не хочеш учитися! У такий час перерва — найкраще! 
+ Studying is just like hunting a monster in the desert. Resting for a little is the best. Understand? 	 Навчання — як полювання на монстра в пустелі. Трохи відпочити — найкраще. Зрозумів? 
+ A nice cup of cold juice under the hot sun! Studying should be done like that, too! 	 Склянка холодного соку під спекотним сонцем! Учитися треба так само! 
+ Even though it is the desert, you seem to have a relaxed smile! Maybe you need to relax like this when studying as well! 	 Хоч і пустеля, а в тебе розслаблена усмішка! Може, і під час навчання треба так розслаблятися! 
+ Your grades are in danger! You must study harder! 	 Твої оцінки під загрозою! Треба вчитися старанніше! 
+ There may be a big crisis! Don't get too stressed just because you can't study! 	 Може бути велика криза! Не напружуйся надто лише через те, що не можеш учитися! 
+ It is saying studying in the dark night can be dangerous! Careful when studying at night! 	 Карта каже, що вчитися темної ночі може бути небезпечно! Обережно з навчанням уночі! 
+ Studying came to a strange place! It needs to find its original path! You can do it! 	 Навчання завело в дивне місце! Треба знайти свій шлях! Ти зможеш! 
+ You're gazing at a smart friend with the eyes of a Poring! Heehee! Doing good! 	 Ти дивишся на розумного друга очима Poring! Хі-хі! Молодець! 
+ Eh? You're too smart! You're at a much higher level than your friends! Take a break! 	 Е? Ти надто розумний! Ти набагато вище за друзів! Перепочинь! 
+ You will be rewarded for your accomplishments! It was worth the effort! 	 Тебе винагородять за досягнення! Зусилля були того варті! 
+ Forget about studying for a moment and enjoy the party! It should be refreshing~! 	 Забудь на хвильку про навчання й насолоджуйся вечіркою! Освіжить~! 
+ Study something that will make people happy! Future set! 	 Вивчай те, що робитиме людей щасливими! Майбутнє визначено! 
+ If you're not sure of something, ask a friend! It's not something to be ashamed about! You can do it! 	 Якщо в чомусь не певен, спитай друга! Нема чого соромитися! Ти зможеш! 
+ Don't think that your head is empty! Because, you are smart! You can do it! 	 Не думай, що в голові порожньо! Бо ти розумний! Ти зможеш! 
+ There's a phenomenon you don't understand! Do a little more research! You'll be able to figure it out soon! 	 Є явище, якого ти не розумієш! Дослідь трохи більше! Скоро зрозумієш! 
+ Don't get lazy about studying wherever you go! Seek the road of truth and go down it to find the answer! 	 Хоч куди йдеш, не лінуйся вчитися! Шукай дорогу істини й іди нею, щоб знайти відповідь! 
+ You need strength to study! Get stronger! Running is a start! 	 Щоб учитися, потрібна сила! Стань сильнішим! Почни з бігу! 
+ You will become an admirable person because of all the effort put into studying! You must feel very worth while! 	 Ти станеш гідною людиною завдяки всім зусиллям у навчанні! Мабуть, відчуваєш, що це того варте! 
+ Try studying the history of our country! From when the tiger started smoking! 	 Спробуй вивчити історію нашої країни! Від часів, коли тигр почав курити! 
+ You must be having a hard time studying because of all the pressure! Go out and get some fresh air! 	 Тобі, мабуть, важко вчитися через тиск! Вийди подихати свіжим повітрям! 
+ Your head seems to be heavy because of studying! You need a diversion! Put studying aside for a moment! 	 Голова, схоже, важка від навчання! Тобі треба відволіктися! Відклади навчання на хвильку! 
+ Try studying aerospace or meteorology! Don't you think it would be fun? 	 Спробуй вивчати аерокосмічну справу чи метеорологію! Хіба не цікаво? 
+ How about studying theology? You even get to study about angels! 	 Як щодо богослов'я? Навіть про ангелів вивчатимеш! 
+ Study little by little and make yourself feel lighter! You can't study if you're overloaded with words! 	 Учись потроху й полегши собі! Не можна вчитися, коли перевантажений словами! 
+ When studying, you should have a snack! It may seem trivial, but it is rather important! 	 Під час навчання треба перекусити! Може здатися дрібницею, але це досить важливо! 
+ Even when you are sick, don't forget about studying! Where there is effort, there is bound to be good results! 	 Навіть коли хворієш, не забувай про навчання! Де зусилля, там неодмінно добрі результати! 
+ Newton discovered gravity through a falling apple! Be wary of even the little things in your surroundings! 	 Ньютон відкрив гравітацію завдяки яблуку, що впало! Зважай навіть на дрібниці довкола! 
+ Green is good for studying! Color your walls green or get a green drink! The lucky color! Green! 	 Зелений добрий для навчання! Пофарбуй стіни в зелений чи візьми зелений напій! Щасливий колір! Зелений! 
+ There is a jewel in your mind! You need to bring all the wisdom to life! Don't study bad things! 	 У твоєму розумі є коштовність! Треба оживити всю мудрість! Не вивчай поганого! 
+ You will receive good results from studying! You can focus on your current studies! 	 Навчання дасть тобі добрі результати! Можеш зосередитися на поточному навчанні! 
+ Youve been told your study fortune! Was it a good one? 	 Тобі розказали долю в навчанні! Добра була? 
+ But in studying, effort is more important than any type of fortune! 	 Але в навчанні зусилля важливіші за будь-яку долю! 
+ Try your best. Then, see you again! Byyyyyyyyyyyyyyyyeeeee~~byyyyeeee~ 	 Старайся. Тоді до зустрічі! Бува-а-а-а-а-а-а-а-ай~~бува-ай~ 
+ Relationships among friends is more difficult than people think! Lets use the cards to try and solve this complicated puzzle of friendship! 	 Стосунки між друзями складніші, ніж здається! Розгадаймо цю заплутану головоломку дружби картами! 
+ Ah! Your friend has gone crazy! They need the heal of friendship! 	 А! Твій друг збожеволів! Йому потрібне зцілення дружбою! 
+ Mmm! You both have gone crazy. You must overcome it through conversations! 	 М-м! Ви обидва збожеволіли. Треба подолати це розмовами! 
+ Agh! You are suffering because of your friend! Try opening your heart and be more lenient! 	 Ах! Ти страждаєш через друга! Спробуй відкрити серце й бути поблажливішим! 
+ You even split a pea between friends! Don't be so cruel. Reflect upon yourself and apologize! 	 Ти навіть горошину ділиш між друзями! Не будь таким жорстоким. Поміркуй над собою й перепроси! 
+ Oh no! Your friend is ignoring you! Offer a bottle of juice to your friend! Your friendship may come back? 	 О ні! Друг тебе ігнорує! Запропонуй другові пляшку соку! Може, дружба повернеться? 
+ Eh!? What kind of friendship is this?! Hurry up and make up! 	 Е!? Що це за дружба?! Швидше миріться! 
+Oh no?! This person is not your friend, but an enemy! You must be careful! 	О ні?! Це не друг, а ворог! Будь обережний!
+ Your friend is in danger! You must help your friend! 	 Твій друг у небезпеці! Мусиш допомогти другові! 
+ Your friendship is on the verge of falling apart! Cast a shield around your friendship! 	 Ваша дружба на межі розпаду! Огорни дружбу щитом! 
+ One person is left out amongst your friends! Be more friendly! 	 Одного з друзів залишили осторонь! Будь привітнішим! 
+ Your friend hit you! Don't cry even if it may hurt! Hurry and make up! 	 Друг тебе вдарив! Не плач, хоч і болить! Швидше миріться! 
+ You must be alone! It must be hard to make friends! Try putting on a brighter face! 	 Ти, мабуть, самотній! Мабуть, важко заводити друзів! Спробуй мати світліше обличчя! 
+ Give your friends a present! Your friendship will become deeper! 	 Подаруй друзям подарунок! Ваша дружба поглибиться! 
+ Prepare a hat to cover your friend's large head! They will be moved by your care! 	 Приготуй капелюх, щоб прикрити велику голову друга! Він буде зворушений твоєю турботою! 
+ A friend is waiting for you! Be nice to your friend! 	 Друг на тебе чекає! Будь добрим до друга! 
+ Being close friends despite differences is true friendship! Shelter each other's differences! 	 Бути близькими друзями попри відмінності — справжня дружба! Бережіть відмінності одне одного! 
+ Your misunderstandings will be removed if you take the time to talk! Go have a conversation with your friend! 	 Непорозуміння зникнуть, якщо знайдете час поговорити! Іди поговори з другом! 
+ When a friend is sick, visit them! They will be happy! For sure! 	 Коли друг хворий, провідай його! Він зрадіє! Точно! 
+ Go out and have some fun with your friend! Your friendship will surely get stronger! 	 Вийди розважитися з другом! Ваша дружба неодмінно зміцніє!
