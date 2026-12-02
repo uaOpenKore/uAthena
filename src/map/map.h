@@ -578,6 +578,7 @@ struct map_session_data {
 		unsigned renewal_npc : 1; // [npcsprite] the client draws the renewal NPC sprites (BornRok marks its map login)
 		unsigned bornrok : 1; // [client] the map login carries BornRok's BRK mark
 		unsigned uok210 : 1; // [client] the map login carries uOK210's (OpenKore fork) UOK mark
+		unsigned utf8_text : 1; // [lang] BornRok shows UTF-8 NPC text (BRK capability bit 2): the non-cp1251 languages
 		unsigned autopay : 1; // [playlimit] @autopay on: every minute played is paid in zeny instead of counted
 		unsigned reg_dirty : 3; //By Skotlex (marks whether registry variables have been saved or not yet)
 		unsigned showdelay :1;

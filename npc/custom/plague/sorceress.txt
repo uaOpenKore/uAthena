@@ -1,13 +1,30 @@
-// Sorceress: the language NPC talks in. #gl_lang 1 = Ukrainian (scripts' own branches + db/lang_ua.txt);
-// #gl_ru 1 = Russian (scripts see English, db/lang_ru.txt translates it) [lang] S. 2026-12-02.
+// Sorceress: the language NPC talks in. #lang = the index below (setlang keeps the legacy #gl_lang 1 = Ukrainian,
+// the scripts' own branches + db/lang_ua.txt, and #gl_ru 1 = Russian, db/lang_ru.txt, in step) [lang] S. 2026-12-02.
 // [lang] BornRok sends its UI language in the map login (byte 8): a 1-based index into this fixed, append-only
-// list (same order as BornRok net/Protocol.cpp kClientLangs). The server puts it in @client_lang at login.
+// list (same order as BornRok net/Protocol.cpp kClientLangs, the server's lang_info). The server puts it in
+// @client_lang at login. The menu offers what langok() allows: English and every language with a dictionary
+// (db/lang_<code>.txt) this client can show (S. 2026-12-02: cp1251 ones for every client, the rest only for BornRok).
 function	script	F_ClientLangName	{
 	setarray .@n$[1], "English", "Ukrainian", "Russian", "Arabic", "Czech", "Danish", "German", "Greek", "Spanish",
 		"Finnish", "French", "Hebrew", "Hindi", "Hungarian", "Indonesian", "Italian", "Japanese", "Korean",
 		"Norwegian", "Dutch", "Polish", "Portuguese", "Romanian", "Slovak", "Serbian", "Swedish", "Thai", "Turkish",
-		"Vietnamese", "Chinese (Simplified)", "Chinese (Traditional)";
+		"Vietnamese", "Chinese (Simplified)", "Chinese (Traditional)", "Belarusian", "Bulgarian", "Macedonian";
 	return .@n$[getarg(0)];
+}
+
+// A language's name in itself where cp1251 can write it, else in English.
+function	script	F_LangNative	{
+	switch(getarg(0)) {
+	case 1: return "English";
+	case 2: return "Українська";
+	case 3: return "Русский";
+	case 15: return "Bahasa Indonesia";
+	case 25: return "Српски";
+	case 32: return "Беларуская";
+	case 33: return "Български";
+	case 34: return "Македонски";
+	}
+	return callfunc("F_ClientLangName", getarg(0));
 }
 
 // callfunc "F_Sorceress";           the Sorceress NPCs
@@ -15,13 +32,13 @@ function	script	F_ClientLangName	{
 //                                   client's language (<lang> = @client_lang, 0 when the client did not send one)
 function	script	F_Sorceress	{
 	set .@first, getargcount() > 0;
-	set .@cl, getarg(0, 0);
+	set .@cl, getarg(0, @client_lang);
 	if (.@first) {
 		mes "[Sorceress]";
 		mes "Choose the language of NPC dialogs.";
 		mes "Оберіть мову діалогів NPC.";
 		mes "Выберите язык диалогов NPC.";
-		if (.@cl > 3)
+		if (.@cl > 1 && !langok(.@cl))
 			mes "Your client is in " + callfunc("F_ClientLangName", .@cl) + ": NPC dialogs in it will come later, English until then.";
 	} else if (#gl_lang == 1) {
 		mes "[Чарівниця]";
@@ -37,37 +54,40 @@ function	script	F_Sorceress	{
 		mes "Choose the language the world will speak to you in.";
 	}
 	next;
-	set .@en$, "English";
-	set .@ua$, "Українська";
-	set .@ru$, "Русский";
-	if (.@cl == 1) set .@en$, .@en$ + " (client language)";
-	if (.@cl == 2) set .@ua$, .@ua$ + " (мова клієнта)";
-	if (.@cl == 3) set .@ru$, .@ru$ + " (язык клиента)";
-	switch(select(.@en$ + ":" + .@ua$ + ":" + .@ru$ + ":Close")) {
-	case 1:
-		set #gl_lang, 0;
-		set #gl_ru, 0;
-		mes "[Sorceress]";
-		mes "The language is English now.";
-		mes "Goodbye!";
-		close;
-	case 2:
-		set #gl_lang, 1;
-		set #gl_ru, 0;
+	set .@k, 0;
+	set .@menu$, "";
+	for (set .@i, 1; .@i <= 40; set .@i, .@i + 1) {
+		if (langok(.@i)) {
+			set .@name$, callfunc("F_LangNative", .@i);
+			if (.@i == .@cl) {
+				if (.@i == 2) set .@name$, .@name$ + " (мова клієнта)";
+				else if (.@i == 3) set .@name$, .@name$ + " (язык клиента)";
+				else set .@name$, .@name$ + " (client language)";
+			}
+			set .@menu$, .@menu$ + .@name$ + ":";
+			set .@lid[.@k], .@i;
+			set .@k, .@k + 1;
+		}
+	}
+	set .@c, select(.@menu$ + "Close") - 1;
+	if (.@c < 0 || .@c >= .@k) close;
+	set .@l, .@lid[.@c];
+	setlang .@l;
+	if (.@l == 2) {
 		mes "[Чарівниця]";
 		mes "Встановлено українську мову.";
 		mes "Слава Україні!";
-		close;
-	case 3:
-		set #gl_lang, 0;
-		set #gl_ru, 1;
+	} else if (.@l == 3) {
 		mes "[Волшебница]";
 		mes "Установлен русский язык.";
 		mes "До встречи!";
-		close;
-	case 4:
-		close;
+	} else {
+		// English, translated by the new language's dictionary when it has these lines
+		mes "[Sorceress]";
+		mes "The language is " + callfunc("F_ClientLangName", .@l) + " now.";
+		mes "Goodbye!";
 	}
+	close;
 	return;
 }
 
@@ -83,7 +103,7 @@ new_zone01.gat,63,114,6	script	Sorceress#start	719,{
 }
 
 // A new character's first login (S. 2026-12-02: "после первого входа новым чаром появлялся диалог выбора языка"):
-// a level-1 Novice that was never asked gets the language question once; the choice is per account (#gl_*).
+// a level-1 Novice that was never asked gets the language question once; the choice is per account (#lang).
 // event_script_type is 0 (only the NPC named OnPCLoginEvent gets the login event), so npc/events/OnPCLoginEvent.txt
 // calls this with doevent; it runs once that login script ends.
 -	script	LangFirstLogin	-1,{

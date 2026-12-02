@@ -8421,6 +8421,9 @@ void clif_parse_WantToConnection(int fd, TBL_PC* sd)
 		// index into the fixed list shared with BornRok (net/Protocol.cpp kClientLangs) and F_Sorceress
 		if ((RFIFOB(fd,16) & 2) && RFIFOB(fd,8) >= 1 && RFIFOB(fd,8) <= 250)
 			sd->client_lang = RFIFOB(fd,8);
+		// [lang] capability bit 2: it shows UTF-8 NPC text, so it is offered the languages cp1251 cannot hold
+		if (RFIFOB(fd,16) & 4)
+			sd->state.utf8_text = 1;
 	}
 	// [client] uOK210 (the uaRO OpenKore fork) marks the same padding with "UOK" + a capability byte and puts its
 	// revision in bytes 2-3. Bit 1: byte 8 is its language (the BornRok list). It gets none of BornRok's treatment:

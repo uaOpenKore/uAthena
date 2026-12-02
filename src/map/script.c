@@ -3642,14 +3642,32 @@ int do_final_script()
  *
  *------------------------------------------*/
 /*==========================================
- * [lang] NPC dialog translation dictionaries (S. 2026-12-02): db/lang_ua.txt, db/lang_ru.txt, lines
- * "<English text><TAB><translation>" (\t \n \\ escaped, cp1251 like the scripts). A mes / select / menu line the
- * player's language has an entry for is sent translated, else as the script wrote it. The language: #gl_lang 1 =
- * Ukrainian (the scripts' own branches too), else #gl_ru 1 = Russian (the scripts see an English player: many
- * branch "#gl_lang == 1 / < 1", a 2 would show nothing), else English.
+ * [lang] NPC dialog translation dictionaries (S. 2026-12-02): db/lang_<code>.txt (Ukrainian: db/lang_ua.txt), lines
+ * "<English text><TAB><translation>" (\t \n \\ escaped). A mes / select / menu line the player's language has an
+ * entry for is sent translated, else as the script wrote it. The language: #lang, an index into lang_info; before
+ * #lang (and kept in step by setlang) #gl_lang 1 = Ukrainian (the scripts' own branches too), #gl_ru 1 = Russian
+ * (the scripts see an English player: many branch "#gl_lang == 1 / < 1", a 2 would show nothing).
+ * S. 2026-12-02: "uaRO.exe can do the Cyrillic languages, Belarusian and others; the other languages only BornRok".
+ * A cp1251 language (its dictionary is cp1251 like the scripts) is for every client; any other (its dictionary is
+ * UTF-8) only for a BornRok that announced UTF-8 NPC text, else that player reads English.
  *------------------------------------------*/
-static struct dbt* lang_db[3];	// [1] Ukrainian, [2] Russian
-static const char* lang_file[3] = { NULL, "db/lang_ua.txt", "db/lang_ru.txt" };
+// The fixed, append-only list, 1-based: BornRok net/Protocol.cpp kClientLangs, uOK210 Network/UOKMark.pm and
+// F_ClientLangName (npc/custom/plague/sorceress.txt) use the same order; be bg mk have no BornRok UI.
+static const struct { const char* code; bool cp1251; } lang_info[] = {
+	{ NULL, false },
+	{ "en", true },  { "uk", true },  { "ru", true },  { "ar", false }, { "cs", false }, { "da", false },
+	{ "de", false }, { "el", false }, { "es", false }, { "fi", false }, { "fr", false }, { "he", false },
+	{ "hi", false }, { "hu", false }, { "id", true },  { "it", false }, { "ja", false }, { "ko", false },
+	{ "nb", false }, { "nl", false }, { "pl", false }, { "pt", false }, { "ro", false }, { "sk", false },
+	{ "sr", true },  { "sv", false }, { "th", false }, { "tr", false }, { "vi", false }, { "zh", false },
+	{ "zh_TW", false }, { "be", true }, { "bg", true }, { "mk", true },
+};
+#define LANG_COUNT ((int)(sizeof(lang_info) / sizeof(lang_info[0])))
+#define LANG_EN 1
+#define LANG_UK 2
+#define LANG_RU 3
+static struct dbt* lang_db[LANG_COUNT];	// [l] the dictionary of language l (none for English)
+static int lang_entries[LANG_COUNT];
 
 static void lang_unescape(char* s)
 {
@@ -3677,16 +3695,18 @@ static int lang_db_final(DBKey key, void* data, va_list ap)
 void script_lang_load(void)
 {
 	int l;
-	for( l = 1; l < 3; l++ )
+	for( l = LANG_EN + 1; l < LANG_COUNT; l++ )
 	{
-		char line[8192];
+		char line[8192], file[64];
 		FILE* fp;
 		int n = 0;
 		if( lang_db[l] == NULL )
 			lang_db[l] = db_alloc(__FILE__, __LINE__, DB_STRING, DB_OPT_BASE, 0);
 		else
 			lang_db[l]->clear(lang_db[l], lang_db_final);
-		if( (fp = fopen(lang_file[l], "r")) == NULL )
+		lang_entries[l] = 0;
+		snprintf(file, sizeof(file), "db/lang_%s.txt", l == LANG_UK ? "ua" : lang_info[l].code);
+		if( (fp = fopen(file, "r")) == NULL )
 			continue;
 		while( fgets(line, sizeof(line), fp) )
 		{
@@ -3703,19 +3723,41 @@ void script_lang_load(void)
 			n++;
 		}
 		fclose(fp);
-		ShowStatus("Done reading '"CL_WHITE"%d"CL_RESET"' translations in '"CL_WHITE"%s"CL_RESET"'.\n", n, lang_file[l]);
+		lang_entries[l] = n;
+		ShowStatus("Done reading '"CL_WHITE"%d"CL_RESET"' translations in '"CL_WHITE"%s"CL_RESET"'.\n", n, file);
 	}
 }
 
+/// Can this player's client show language l? English and the cp1251 ones: every client; the others: a BornRok
+/// that announced UTF-8 NPC text.
+static bool script_lang_shows(struct map_session_data* sd, int l)
+{
+	if( l < LANG_EN || l >= LANG_COUNT )
+		return false;
+	return lang_info[l].cp1251 || (sd->state.bornrok && sd->state.utf8_text);
+}
+
+/// The player's language as chosen: #lang, else the legacy #gl_lang / #gl_ru, else English.
+static int script_lang_chosen(struct map_session_data* sd)
+{
+	int l = pc_readaccountreg(sd, "#lang");
+	if( l >= LANG_EN && l < LANG_COUNT )
+		return l;
+	if( pc_readaccountreg(sd, "#gl_lang") == 1 )
+		return LANG_UK;
+	if( pc_readaccountreg(sd, "#gl_ru") == 1 )
+		return LANG_RU;
+	return LANG_EN;
+}
+
+/// The language the player reads now: the chosen one if this client can show it, else English.
 static int script_lang_of(struct map_session_data* sd)
 {
+	int l;
 	if( sd == NULL )
-		return 0;
-	if( pc_readaccountreg(sd, "#gl_lang") == 1 )
-		return 1;
-	if( pc_readaccountreg(sd, "#gl_ru") == 1 )
-		return 2;
-	return 0;
+		return LANG_EN;
+	l = script_lang_chosen(sd);
+	return script_lang_shows(sd, l) ? l : LANG_EN;
 }
 
 /// The text in the player's language: its dictionary entry, or the text itself.
@@ -3723,7 +3765,7 @@ const char* script_lang_text(struct map_session_data* sd, const char* text)
 {
 	int l = script_lang_of(sd);
 	const char* t;
-	if( l == 0 || lang_db[l] == NULL || text == NULL || text[0] == '\0' )
+	if( l == LANG_EN || lang_db[l] == NULL || text == NULL || text[0] == '\0' )
 		return text;
 	t = (const char*)strdb_get(lang_db[l], text);
 	return t ? t : text;
@@ -3734,7 +3776,7 @@ const char* script_lang_menu(struct map_session_data* sd, const char* menu, char
 {
 	const char *p = menu;
 	size_t w = 0;
-	if( script_lang_of(sd) == 0 || outlen == 0 )
+	if( script_lang_of(sd) == LANG_EN || outlen == 0 )
 		return menu;
 	for( ;; )
 	{
@@ -4215,6 +4257,10 @@ BUILDIN_FUNC(refine2_chance);
 BUILDIN_FUNC(refine2_breakchance);
 BUILDIN_FUNC(refine2_protchance);
 BUILDIN_FUNC(refine2_do);
+// [lang] the player's NPC dialog language
+BUILDIN_FUNC(getlang);
+BUILDIN_FUNC(langok);
+BUILDIN_FUNC(setlang);
 
 
 struct script_function buildin_func[] = {
@@ -4608,6 +4654,10 @@ struct script_function buildin_func[] = {
 	BUILDIN_DEF(refine2_breakchance,"i"),
 	BUILDIN_DEF(refine2_protchance,""),
 	BUILDIN_DEF(refine2_do,"iiiii"),
+	// [lang] the player's NPC dialog language
+	BUILDIN_DEF(getlang,""),
+	BUILDIN_DEF(langok,"i"),
+	BUILDIN_DEF(setlang,"i"),
 	BUILDIN_DEF2(progressbar,"progressbar_npc","*"),	// no cast-bar packet here either
 	{NULL,NULL,NULL},
 };
@@ -14236,6 +14286,37 @@ BUILDIN_FUNC(isnpccloaked)
 }
 BUILDIN_FUNC(setpcblock) { return 0; }
 BUILDIN_FUNC(getpcblock) { script_pushint(st, 0); return 0; }
+
+/// getlang() -> the language the attached player reads NPC dialogs in now (an index of the [lang] list, 1 English)
+BUILDIN_FUNC(getlang)
+{
+	TBL_PC* sd = script_rid2sd(st);
+	script_pushint(st, sd ? script_lang_of(sd) : LANG_EN);
+	return 0;
+}
+
+/// langok(<lang>) -> 1 if the attached player can be offered that language: English, or one with a dictionary that
+/// the player's client can show
+BUILDIN_FUNC(langok)
+{
+	TBL_PC* sd = script_rid2sd(st);
+	int l = script_getnum(st,2);
+	script_pushint(st, sd && script_lang_shows(sd, l) && (l == LANG_EN || lang_entries[l] > 0));
+	return 0;
+}
+
+/// setlang <lang>; -> the attached player's (account's) NPC dialog language, with the legacy #gl_lang / #gl_ru in step
+BUILDIN_FUNC(setlang)
+{
+	TBL_PC* sd = script_rid2sd(st);
+	int l = script_getnum(st,2);
+	if( sd == NULL || l < LANG_EN || l >= LANG_COUNT )
+		return 0;
+	pc_setaccountreg(sd, "#lang", l);
+	pc_setaccountreg(sd, "#gl_lang", l == LANG_UK);
+	pc_setaccountreg(sd, "#gl_ru", l == LANG_RU);
+	return 0;
+}
 BUILDIN_FUNC(clear) { return 0; }
 
 /// mesitemlink(<item id>{,<brackets>{,"<name>"}}) -> "[Item Name]" (the old client has no item-link tag)
