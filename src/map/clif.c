@@ -8422,6 +8422,15 @@ void clif_parse_WantToConnection(int fd, TBL_PC* sd)
 		if ((RFIFOB(fd,16) & 2) && RFIFOB(fd,8) >= 1 && RFIFOB(fd,8) <= 250)
 			sd->client_lang = RFIFOB(fd,8);
 	}
+	// [client] uOK210 (the uaRO OpenKore fork) marks the same padding with "UOK" + a capability byte and puts its
+	// revision in bytes 2-3. Bit 1: byte 8 is its language (the BornRok list). It gets none of BornRok's treatment:
+	// still a bot for playlimit/@whobot, and no renewal NPC sprites.
+	if (cmd == 0x9b && packet_db[packet_ver][cmd].len == 26 && RFIFOB(fd,13) == 'U' && RFIFOB(fd,14) == 'O' && RFIFOB(fd,15) == 'K') {
+		sd->state.uok210 = 1;
+		sd->uok_rev = RFIFOW(fd,2);
+		if ((RFIFOB(fd,16) & 2) && RFIFOB(fd,8) >= 1 && RFIFOB(fd,8) <= 250)
+			sd->client_lang = RFIFOB(fd,8);
+	}
 	session[fd]->session_data = sd;
 
 	pc_setnewpc(sd, account_id, char_id, login_id1, client_tick, sex, fd);

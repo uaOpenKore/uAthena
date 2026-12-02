@@ -1299,8 +1299,10 @@ int pc_authok(struct map_session_data *sd, int login_id2, int connect_until_time
 
 	{	//Add IP field
 		uint32 ip = session[sd->fd]->client_addr;
-		char client[40]; // [client] which client: BornRok with its version, or not BornRok (uaRO.exe, a bot...)
-		if (!sd->state.bornrok)
+		char client[40]; // [client] which client: BornRok with its version, uOK210 with its revision, or other (uaRO.exe, a bot...)
+		if (sd->state.uok210)
+			snprintf(client, sizeof(client), "uOK210 r%u", (unsigned int)sd->uok_rev);
+		else if (!sd->state.bornrok)
 			snprintf(client, sizeof(client), "other");
 		else if (sd->bornrok_build)
 			snprintf(client, sizeof(client), "BornRok 0.0.%u.0", (unsigned int)sd->bornrok_build);
