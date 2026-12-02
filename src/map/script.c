@@ -3555,6 +3555,123 @@ int do_final_script()
 /*==========================================
  *
  *------------------------------------------*/
+/*==========================================
+ * [lang] NPC dialog translation dictionaries (S. 2026-12-02): db/lang_ua.txt, db/lang_ru.txt, lines
+ * "<English text><TAB><translation>" (\t \n \\ escaped, cp1251 like the scripts). A mes / select / menu line the
+ * player's language has an entry for is sent translated, else as the script wrote it. The language: #gl_lang 1 =
+ * Ukrainian (the scripts' own branches too), else #gl_ru 1 = Russian (the scripts see an English player: many
+ * branch "#gl_lang == 1 / < 1", a 2 would show nothing), else English.
+ *------------------------------------------*/
+static struct dbt* lang_db[3];	// [1] Ukrainian, [2] Russian
+static const char* lang_file[3] = { NULL, "db/lang_ua.txt", "db/lang_ru.txt" };
+
+static void lang_unescape(char* s)
+{
+	char *r = s, *w = s;
+	while( *r )
+	{
+		if( r[0] == '\\' && (r[1] == 't' || r[1] == 'n' || r[1] == '\\') )
+		{
+			*w++ = r[1] == 't' ? '\t' : r[1] == 'n' ? '\n' : '\\';
+			r += 2;
+		}
+		else
+			*w++ = *r++;
+	}
+	*w = '\0';
+}
+
+static int lang_db_final(DBKey key, void* data, va_list ap)
+{
+	aFree((char*)key.str);
+	aFree(data);
+	return 0;
+}
+
+void script_lang_load(void)
+{
+	int l;
+	for( l = 1; l < 3; l++ )
+	{
+		char line[8192];
+		FILE* fp;
+		int n = 0;
+		if( lang_db[l] == NULL )
+			lang_db[l] = db_alloc(__FILE__, __LINE__, DB_STRING, DB_OPT_BASE, 0);
+		else
+			lang_db[l]->clear(lang_db[l], lang_db_final);
+		if( (fp = fopen(lang_file[l], "r")) == NULL )
+			continue;
+		while( fgets(line, sizeof(line), fp) )
+		{
+			char* tab;
+			line[strcspn(line, "\r\n")] = '\0';
+			if( line[0] == '\0' || (line[0] == '/' && line[1] == '/') || (tab = strchr(line, '\t')) == NULL )
+				continue;
+			*tab = '\0';
+			lang_unescape(line);
+			lang_unescape(tab + 1);
+			if( line[0] == '\0' || tab[1] == '\0' || strdb_get(lang_db[l], line) )
+				continue;	// the first entry for a text wins
+			strdb_put(lang_db[l], aStrdup(line), aStrdup(tab + 1));
+			n++;
+		}
+		fclose(fp);
+		ShowStatus("Done reading '"CL_WHITE"%d"CL_RESET"' translations in '"CL_WHITE"%s"CL_RESET"'.\n", n, lang_file[l]);
+	}
+}
+
+static int script_lang_of(struct map_session_data* sd)
+{
+	if( sd == NULL )
+		return 0;
+	if( pc_readaccountreg(sd, "#gl_lang") == 1 )
+		return 1;
+	if( pc_readaccountreg(sd, "#gl_ru") == 1 )
+		return 2;
+	return 0;
+}
+
+/// The text in the player's language: its dictionary entry, or the text itself.
+const char* script_lang_text(struct map_session_data* sd, const char* text)
+{
+	int l = script_lang_of(sd);
+	const char* t;
+	if( l == 0 || lang_db[l] == NULL || text == NULL || text[0] == '\0' )
+		return text;
+	t = (const char*)strdb_get(lang_db[l], text);
+	return t ? t : text;
+}
+
+/// A select / menu option list ("a:b:c") in the player's language, option by option, into out (size outlen).
+const char* script_lang_menu(struct map_session_data* sd, const char* menu, char* out, size_t outlen)
+{
+	const char *p = menu;
+	size_t w = 0;
+	if( script_lang_of(sd) == 0 || outlen == 0 )
+		return menu;
+	for( ;; )
+	{
+		char part[2048];
+		const char *e = strchr(p, ':'), *t;
+		size_t n = e ? (size_t)(e - p) : strlen(p), tl;
+		if( n >= sizeof(part) )
+			return menu;	// absurdly long option: leave the menu as it is
+		memcpy(part, p, n); part[n] = '\0';
+		t = script_lang_text(sd, part);
+		tl = strlen(t);
+		if( w + tl + 2 > outlen )
+			return menu;
+		memcpy(out + w, t, tl); w += tl;
+		if( !e )
+			break;
+		out[w++] = ':';
+		p = e + 1;
+	}
+	out[w] = '\0';
+	return out;
+}
+
 int do_init_script()
 {
 	mapreg_db= db_alloc(__FILE__,__LINE__,DB_INT,DB_OPT_BASE,sizeof(int));
@@ -3565,6 +3682,7 @@ int do_init_script()
 	autobonus_db=db_alloc(__FILE__,__LINE__,DB_STRING,DB_OPT_DUP_KEY,0); // parse-once cache for autobonus scripts [autobonus]
 
 	script_load_mapreg();
+	script_lang_load();
 
 	add_timer_func_list(script_autosave_mapreg,"script_autosave_mapreg");
 	add_timer_interval(gettick()+MAPREG_AUTOSAVE_INTERVAL,
@@ -3605,6 +3723,7 @@ int script_reload()
 
 	if(reload_mapreg)
 		script_load_mapreg(); // replaces the registers only if the table could be read
+	script_lang_load();	// [lang] @reloadscript picks up edited dictionaries too
 	return 0;
 }
 

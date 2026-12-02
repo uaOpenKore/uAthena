@@ -1,113 +1,55 @@
-
-prontera.gat,139,173,6	script		Sorceress	719, {
-
-    if (#gl_lang == 1) {
-    mes "[Чарівниця]";
-    mes "Привіт";
-    mes "Обери мову якою з тобою будуть спілкуватися в світі.";
+// Sorceress: the language NPC talks in. #gl_lang 1 = Ukrainian (scripts' own branches + db/lang_ua.txt);
+// #gl_ru 1 = Russian (scripts see English, db/lang_ru.txt translates it) [lang] S. 2026-12-02.
+function	script	F_Sorceress	{
+	if (#gl_lang == 1) {
+		mes "[Чарівниця]";
+		mes "Привіт!";
+		mes "Обери мову, якою з тобою спілкуватимуться у світі.";
+	} else if (#gl_ru == 1) {
+		mes "[Волшебница]";
+		mes "Привет!";
+		mes "Выбери язык, на котором с тобой будут говорить в этом мире.";
+	} else {
+		mes "[Sorceress]";
+		mes "Hello!";
+		mes "Choose the language the world will speak to you in.";
+	}
+	next;
+	switch(select("English:Українська:Русский:Close")) {
+	case 1:
+		set #gl_lang, 0;
+		set #gl_ru, 0;
+		mes "[Sorceress]";
+		mes "The language is English now.";
+		mes "Goodbye!";
+		close;
+	case 2:
+		set #gl_lang, 1;
+		set #gl_ru, 0;
+		mes "[Чарівниця]";
+		mes "Встановлено українську мову.";
+		mes "Слава Україні!";
+		close;
+	case 3:
+		set #gl_lang, 0;
+		set #gl_ru, 1;
+		mes "[Волшебница]";
+		mes "Установлен русский язык.";
+		mes "До встречи!";
+		close;
+	case 4:
+		close;
+	}
+	return;
 }
 
-    else if (#gl_lang == 0) {
-    mes "[Sorceress]";
-    mes "Hello";
-    mes "Choose the language in which they will communicate with you in the wolrd";
-}
-next;
-
-switch(select("English:Українська:Close")) {
-
-case 1: 
-    set #gl_lang, 0; 
-    mes "[Sorceress]";
-    mes "The English language is Set";
-    mes "GoogBye";
-close;
-
-case 2:
-    set #gl_lang, 1;
-    mes "[Чарівниця]";
-    mes "Встановлено Українську мову";
-    mes "Слава Україні";
-close;
-
-case 3:
-    if (#gl_lang == 0) {
-    mes "[Sorceress]";
-    mes "Your langeage is English";
-    mes "GoodBye";
-}
-    else if (#gl_lang == 1) {
-    mes "[Чарівниця]";
-    mes "Ваша мова Українська";
-    mes "Слава Україні!";
-}
-    else {
-    mes "You have not yet chosen the language of communication.";
-}
-
-close;
-
-end;
-}
+prontera.gat,139,173,6	script	Sorceress	719,{
+	callfunc "F_Sorceress";
+	end;
 }
 
 //Start Location ---------------------------
-
-new_zone01.gat,63,114,6	script		Sorceress	719, {
-
-    if (#gl_lang == 1) {
-    mes "[Чарівниця]";
-    mes "Привіт";
-    mes "Обери мову якою з тобою будуть спілкуватися в світі.";
+new_zone01.gat,63,114,6	script	Sorceress#start	719,{
+	callfunc "F_Sorceress";
+	end;
 }
-
-    else if (#gl_lang == 0) {
-    mes "[Sorceress]";
-    mes "Hello";
-    mes "Choose the language in which they will communicate with you in the wolrd";
-}
-next;
-
-switch(select("English:Українська:Close")) {
-
-case 1: 
-    set #gl_lang, 0; 
-    mes "[Sorceress]";
-    mes "The English language is Set";
-    mes "GoogBye";
-close;
-
-case 2:
-    set #gl_lang, 1;
-    mes "[Чарівниця]";
-    mes "Встановлено Українську мову";
-    mes "Слава Україні";
-close;
-
-case 3:
-    if (#gl_lang == 0) {
-    mes "[Sorceress]";
-    mes "Your langeage is English";
-    mes "GoodBye";
-}
-    else if (#gl_lang == 1) {
-    mes "[Чарівниця]";
-    mes "Ваша мова Українська";
-    mes "Слава Україні!";
-}
-    else {
-    mes "You have not yet chosen the language of communication.";
-}
-
-close;
-
-end;
-
-
-}
-}
-
-
-
-
-

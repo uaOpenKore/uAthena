@@ -1,0 +1,2 @@
+// [lang] NPC dialog dictionary (ru): <English text><TAB><translation>, one per line, cp1251; \t \n \\ escaped.
+// The English must match the script's mes / select / menu text exactly (colour codes too). @reloadscript reloads.
