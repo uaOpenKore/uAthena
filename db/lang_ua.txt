@@ -18108,3 +18108,203 @@ I am sorry, but you do not have the 10,000 Zeny to travel to Ayothaya. Such a pr
 Ummm.	Гм.
 Hmmmmm...	Гм-м-м-м...
 Ummmmm...?	Гм-м-м-м...?
+Warped.	Переміщено.
+Map not found.	Карту не знайдено.
+Invalid coordinates, using random target cell.	Неправильні координати, обрано випадкову клітинку.
+Character not found.	Персонажа не знайдено.
+Jump to %s	Перехід до %s
+Jump to %d %d	Перехід до %d %d
+Character respawn point saved.	Точку відродження персонажа збережено.
+Warping to respawn point.	Переміщення до точки відродження.
+Speed changed.	Швидкість змінено.
+Options changed.	Параметри змінено.
+Invisible: Off	Невидимість: вимкнено
+Invisible: On	Невидимість: увімкнено
+Your job has been changed.	Твою професію змінено.
+You've died.	Ти загинув.
+Character killed.	Персонажа вбито.
+Player warped (message sent to player too).	Гравця переміщено (йому теж надіслано повідомлення).
+You've been revived!	Тебе воскрешено!
+HP, SP recovered.	HP і SP відновлено.
+Item created.	Предмет створено.
+Invalid item ID or name.	Неправильний ID чи назва предмета.
+All of your items have been removed.	Усі твої предмети видалено.
+Base level raised.	Базовий рівень підвищено.
+Base level lowered.	Базовий рівень знижено.
+Job level can't go any higher.	Рівень професії вже не може бути вищим.
+Job level raised.	Рівень професії підвищено.
+Job level lowered.	Рівень професії знижено.
+Help commands:	Команди довідки:
+File help.txt not found.	Файл help.txt не знайдено.
+No player found.	Гравців не знайдено.
+1 player found.	Знайдено 1 гравця.
+%d players found.	Знайдено гравців: %d.
+PvP: Off.	PvP: вимкнено.
+PvP: On.	PvP: увімкнено.
+GvG: Off.	GvG: вимкнено.
+GvG: On.	GvG: увімкнено.
+You can't use this command with this class.	Цю команду не можна використати з цією професією.
+Appearance changed.	Зовнішність змінено.
+An invalid number was specified.	Вказано неправильне число.
+Invalid location number or name.	Неправильний номер чи назва місця.
+All monsters summoned!	Усіх монстрів викликано!
+Invalid monster ID or name.	Неправильний ID чи назва монстра.
+Impossible to decrease the number/value.	Неможливо зменшити число/значення.
+Stat changed.	Характеристику змінено.
+You're not in a guild.	Ти не в гільдії.
+You're not the master of your guild.	Ти не майстер своєї гільдії.
+Guild level change failed.	Не вдалося змінити рівень гільдії.
+%s recalled!	%s відкликано!
+Base level can't go any higher.	Базовий рівень уже не може бути вищим.
+Character's job changed.	Професію персонажа змінено.
+Invalid job ID.	Неправильний ID професії.
+You already have some GM powers.	У тебе вже є певні повноваження GM.
+Character revived.	Персонажа воскрешено.
+This option cannot be used in PK Mode.	Цей параметр не можна використати в режимі PK.
+'%s' stats:	Характеристики «%s»:
+No player found in map '%s'.	На карті «%s» гравців не знайдено.
+1 player found in map '%s'.	На карті «%s» знайдено 1 гравця.
+%d players found in map '%s'.	Знайдено гравців: %d на карті «%s».
+Character's respawn point changed.	Точку відродження персонажа змінено.
+Character's options changed.	Параметри персонажа змінено.
+Night Mode Activated.	Нічний режим увімкнено.
+Day Mode Activated.	Денний режим увімкнено.
+The holy messenger has given judgement.	Святий посланець виніс вирок.
+Judgement has passed.	Вирок винесено.
+Mercy has been shown.	Виявлено милосердя.
+Mercy has been granted.	Дароване милосердя.
+Character's base level raised.	Базовий рівень персонажа підвищено.
+Character's base level lowered.	Базовий рівень персонажа знижено.
+Character's job level can't go any higher.	Рівень професії персонажа вже не може бути вищим.
+character's job level raised.	Рівень професії персонажа підвищено.
+Character's job level lowered.	Рівень професії персонажа знижено.
+You have learned the skill.	Ти вивчив навичку.
+You have forgotten the skill.	Ти забув навичку.
+Guild siege warfare start!	Облогова війна гільдій почалася!
+Guild siege warfare has already started.	Облогова війна гільдій уже почалася.
+Guild siege warfare end!	Облогова війна гільдій закінчилася!
+Siege warfare hasn't started yet.	Облогова війна ще не почалася.
+You have received all skills.	Ти отримав усі навички.
+The reference result of '%s' (name: id):	Результат пошуку «%s» (назва: id):
+It is %d affair above.	Ще %d збігів вище.
+Give a display name and monster name/id please.	Вкажи, будь ласка, назву для показу й назву/id монстра.
+Your GM level doesn't authorize you to do this action on this player.	Твій рівень GM не дозволяє робити це з цим гравцем.
+Please, use one of this number/name:	Будь ласка, використай один із цих номерів/назв:
+Cannot spawn emperium.	Неможливо викликати Emperium.
+All stats changed!	Усі характеристики змінено!
+Invalid time for ban command.	Неправильний час для команди бану.
+Sorry, but a player name have at least 4 characters.	Вибач, але ім'я гравця має містити щонайменше 4 символи.
+Sorry, but a player name has 23 characters maximum.	Вибач, але ім'я гравця має щонайбільше 23 символи.
+Sending request to login server...	Надсилання запиту на сервер входу...
+Sorry, it's already the night. Impossible to execute the command.	Вибач, уже ніч. Неможливо виконати команду.
+Sorry, it's already the day. Impossible to execute the command.	Вибач, уже день. Неможливо виконати команду.
+Character's base level can't go any higher.	Базовий рівень персонажа вже не може бути вищим.
+All characters recalled!	Усіх персонажів відкликано!
+All online characters of the %s guild are near you.	Усі персонажі гільдії %s, що в мережі, поруч із тобою.
+Incorrect name/ID, or no one from the guild is online.	Неправильна назва/ID або нікого з гільдії немає в мережі.
+All online characters of the %s party are near you.	Усі персонажі групи %s, що в мережі, поруч із тобою.
+Incorrect name or ID, or no one from the party is online.	Неправильна назва чи ID або нікого з групи немає в мережі.
+Item database reloaded.	Базу предметів перезавантажено.
+Monster database reloaded.	Базу монстрів перезавантажено.
+Skill database reloaded.	Базу навичок перезавантажено.
+Scripts reloaded.	Скрипти перезавантажено.
+Login-server asked to reload GM accounts and their level.	Сервер входу перезавантажить облікові записи GM та їхні рівні.
+Mounted Peco.	Ти верхи на Peco.
+No longer spying on the %s guild.	Більше не стежиш за гільдією %s.
+Spying on the %s guild.	Стежиш за гільдією %s.
+No longer spying on the %s party.	Більше не стежиш за групою %s.
+Spying on the %s party.	Стежиш за групою %s.
+All items have been repaired.	Усі предмети полагоджено.
+No item need to be repaired.	Жоден предмет не потребує ремонту.
+Player has been nuked!	Гравця знищено!
+NPC Enabled.	NPC увімкнено.
+This NPC doesn't exist.	Такого NPC не існує.
+NPC Disabled.	NPC вимкнено.
+%d item(s) removed by a GM.	GM видалив предмети: %d.
+%d item(s) removed from the player.	У гравця видалено предмети: %d.
+%d item(s) removed. Player had only %d on %d items.	Видалено предметів: %d. У гравця було лише %d з %d.
+Character does not have the item.	У персонажа немає цього предмета.
+GM has sent you to jail.	GM відправив тебе до в'язниці.
+Player warped to jail.	Гравця відправлено до в'язниці.
+This player is not in jail.	Цього гравця немає у в'язниці.
+A GM has discharged you.	GM звільнив тебе.
+Player unjailed.	Гравця звільнено з в'язниці.
+Disguise applied.	Маскування застосовано.
+Monster/NPC name/ID hasn't been found.	Назву/ID монстра чи NPC не знайдено.
+Undisguise applied.	Маскування знято.
+You're not disguised.	Ти не замаскований.
+Cannot clone a player of higher GM level than yourself.	Не можна клонувати гравця з вищим рівнем GM, ніж у тебе.
+You've reached your slave clones limit.	Ти досяг ліміту клонів-слуг.
+Evil clone spawned.	Злого клона створено.
+Unable to spawn evil clone.	Не вдалося створити злого клона.
+Clone spawned.	Клона створено.
+Unable to spawn clone.	Не вдалося створити клона.
+Slave clone spawned.	Клона-слугу створено.
+Unable to spawn slave clone.	Не вдалося створити клона-слугу.
+Character's disguise applied.	Маскування персонажа застосовано.
+Character's undisguise applied.	Маскування персонажа знято.
+Character is not disguised.	Персонаж не замаскований.
+Commands are disabled on this map.	На цій карті команди вимкнено.
+Invalid e-mail. If you have default e-mail, type a@a.com.	Неправильний e-mail. Якщо в тебе e-mail за замовчуванням, введи a@a.com.
+Invalid new e-mail. Please enter a real e-mail.	Неправильний новий e-mail. Будь ласка, введи справжній e-mail.
+New e-mail must be a real e-mail.	Новий e-mail має бути справжнім.
+New e-mail must be different from the current e-mail.	Новий e-mail має відрізнятися від поточного.
+Information sent to login-server via char-server.	Дані надіслано на сервер входу через сервер персонажів.
+Impossible to increase the number/value.	Неможливо збільшити число/значення.
+No GM found.	GM не знайдено.
+1 GM found.	Знайдено 1 GM.
+%d GMs found.	Знайдено GM: %d.
+%s is Unknown Command.	%s — невідома команда.
+%s failed.	%s: не вдалося.
+Impossible to change your job.	Неможливо змінити твою професію.
+HP or/and SP modified.	HP і/або SP змінено.
+HP and SP are already with the good value.	HP і SP уже мають потрібне значення.
+Base level can't go any lower.	Базовий рівень уже не може бути нижчим.
+Job level can't go any lower.	Рівень професії вже не може бути нижчим.
+PvP is already Off.	PvP уже вимкнено.
+PvP is already On.	PvP уже увімкнено.
+GvG is already Off.	GvG уже вимкнено.
+GvG is already On.	GvG уже увімкнено.
+Your memo point #%d doesn't exist.	Твоєї точки запам'ятовування #%d не існує.
+All monsters killed!	Усіх монстрів убито!
+No item has been refined!	Жоден предмет не покращено!
+1 item has been refined!	Покращено 1 предмет!
+%d items have been refined!	Покращено предметів: %d!
+This item (%d: '%s') is not an equipment.	Цей предмет (%d: «%s») не є спорядженням.
+This item is not an equipment.	Цей предмет не є спорядженням.
+%d - void	%d - порожньо
+You replace previous memo position %d - %s (%d,%d).	Ти замінив попередню точку запам'ятовування %d - %s (%d,%d).
+Note: you don't have the 'Warp' skill level to use it.	Примітка: у тебе немає потрібного рівня навички Warp, щоб скористатися нею.
+Number of status points changed!	Кількість очок характеристик змінено!
+Number of skill points changed!	Кількість очок навичок змінено!
+Number of zenys changed!	Кількість zeny змінено!
+Impossible to decrease a stat.	Неможливо зменшити характеристику.
+Impossible to increase a stat.	Неможливо збільшити характеристику.
+Guild level changed.	Рівень гільдії змінено.
+The monster/egg name/ID doesn't exist.	Такої назви/ID монстра чи яйця не існує.
+You already have a pet.	У тебе вже є улюбленець.
+Pet friendly value changed!	Дружелюбність улюбленця змінено!
+Pet friendly is already in the good value.	Дружелюбність улюбленця вже має потрібне значення.
+Sorry, but you have no pet.	Вибач, але в тебе немає улюбленця.
+Pet hungry value changed!	Голод улюбленця змінено!
+Pet hungry is already in the good value.	Голод улюбленця вже має потрібне значення.
+You can now rename your pet.	Тепер ти можеш перейменувати улюбленця.
+You can already rename your pet.	Ти вже можеш перейменувати улюбленця.
+This player can now rename his/her pet.	Тепер цей гравець може перейменувати свого улюбленця.
+This player can already rename his/her pet.	Цей гравець уже може перейменувати свого улюбленця.
+Sorry, but this player has no pet.	Вибач, але в цього гравця немає улюбленця.
+Impossible to change the character's job.	Неможливо змінити професію персонажа.
+Character's base level can't go any lower.	Базовий рівень персонажа вже не може бути нижчим.
+Character's job level can't go any lower.	Рівень професії персонажа вже не може бути нижчим.
+All players have been kicked!	Усіх гравців вигнано!
+You already have this quest skill.	У тебе вже є ця квестова навичка.
+This skill number doesn't exist or isn't a quest skill.	Такого номера навички не існує, або це не квестова навичка.
+This skill number doesn't exist.	Такого номера навички не існує.
+This player has learned the skill.	Цей гравець вивчив навичку.
+This player already has this quest skill.	У цього гравця вже є ця квестова навичка.
+You don't have this quest skill.	У тебе немає цієї квестової навички.
+This player has forgotten the skill.	Цей гравець забув навичку.
+This player doesn't have this quest skill.	У цього гравця немає цієї квестової навички.
+WARNING: more than 1000 spiritballs can CRASH your server and/or client!	УВАГА: понад 1000 духовних сфер можуть ОБВАЛИТИ сервер і/або клієнт!
+You already have this number of spiritballs.	У тебе вже стільки духовних сфер.
+'%s' skill points reseted!	Очки навичок «%s» скинуто!
