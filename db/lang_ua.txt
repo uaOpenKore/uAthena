@@ -18308,3 +18308,403 @@ This player doesn't have this quest skill.	У цього гравця немає цієї квестової н
 WARNING: more than 1000 spiritballs can CRASH your server and/or client!	УВАГА: понад 1000 духовних сфер можуть ОБВАЛИТИ сервер і/або клієнт!
 You already have this number of spiritballs.	У тебе вже стільки духовних сфер.
 '%s' skill points reseted!	Очки навичок «%s» скинуто!
+'%s' stats points reseted!	Очки характеристик «%s» скинуто!
+'%s' skill and stats points reseted!	Очки навичок і характеристик «%s» скинуто!
+Character's number of skill points changed!	Кількість очок навичок персонажа змінено!
+Character's number of status points changed!	Кількість очок характеристик персонажа змінено!
+Character's number of zenys changed!	Кількість zeny персонажа змінено!
+Cannot mount a Peco while in disguise.	Не можна осідлати Peco в маскуванні.
+You can not mount a peco with your job.	З твоєю професією не можна осідлати Peco.
+Unmounted Peco.	Ти зліз із Peco.
+This player cannot mount a Peco while in disguise.	Цей гравець не може осідлати Peco в маскуванні.
+This player mounted a peco.	Цей гравець осідлав Peco.
+This player cannot mount a peco with his/her job.	Цей гравець не може осідлати Peco зі своєю професією.
+Now, this player no longer has a peco.	Тепер у цього гравця більше немає Peco.
+%d day	%d дн.
+%d days	%d дн.
+%s %d hour	%s %d год.
+%s %d hours	%s %d год.
+%s %d minute	%s %d хв.
+%s %d minutes	%s %d хв.
+%s and %d second	%s і %d с
+%s and %d seconds	%s і %d с
+Party modification is disabled on this map.	На цій карті змінювати групу заборонено.
+Guild modification is disabled on this map.	На цій карті змінювати гільдію заборонено.
+Your effect has changed.	Твій ефект змінено.
+Server time (normal time): %A, %B %d %Y %X.	Server time (normal time): %A, %B %d %Y %X.
+Game time: The game is in permanent daylight.	Ігровий час: у грі вічний день.
+Game time: The game is in permanent night.	Ігровий час: у грі вічна ніч.
+Game time: The game is in night for %s.	Ігровий час: у грі ніч ще %s.
+Game time: After, the game will be in permanent daylight.	Ігровий час: потім у грі буде вічний день.
+Game time: The game is in daylight for %s.	Ігровий час: у грі день ще %s.
+Game time: After, the game will be in permanent night.	Ігровий час: потім у грі буде вічна ніч.
+Game time: After, the game will be in night for %s.	Ігровий час: потім у грі буде ніч %s.
+Game time: A day cycle has a normal duration of %s.	Ігровий час: звичайна тривалість доби — %s.
+Game time: After, the game will be in daylight for %s.	Ігровий час: потім у грі буде день %s.
+%d monster(s) summoned!	Викликано монстрів: %d!
+You can now kill anybody	Тепер ти можеш убити будь-кого
+You are now killable by anyone	Тепер тебе може вбити будь-хто
+Map skills are off	Навички на карті вимкнено
+Map skills are on	Навички на карті ввімкнено
+Server Uptime: %ld days, %ld hours, %ld minutes, %ld seconds.	Сервер працює: %ld дн., %ld год., %ld хв., %ld с.
+Your GM level doesn't authorize you to do this action.	Твій рівень GM не дозволяє цієї дії.
+You are not authorized to warp to this map.	Тобі не дозволено переміщатися на цю карту.
+You are not authorized to warp from your current map.	Тобі не дозволено переміщатися з поточної карти.
+You are not authorized to warp to your save map.	Тобі не дозволено переміщатися до точки збереження.
+You have already opened your storage. Close it first.	Ти вже відкрив своє сховище. Спершу закрий його.
+You have already opened your guild storage. Close it first.	Ти вже відкрив сховище гільдії. Спершу закрий його.
+You are not in a guild.	Ти не в гільдії.
+You are not authorized to memo this map.	Тобі не дозволено запам'ятовувати цю карту.
+GM command configuration reloaded.	Налаштування команд GM перезавантажено.
+Battle configuration reloaded.	Налаштування бою перезавантажено.
+Status database reloaded.	Базу станів перезавантажено.
+Player database reloaded.	Базу гравців перезавантажено.
+Sent packet 0x%x (%d)	Надіслано пакет 0x%x (%d)
+Invalid packet	Неправильний пакет
+This item cannot be traded.	Цим предметом не можна обмінюватися.
+Script could not be loaded.	Не вдалося завантажити скрипт.
+Script loaded.	Скрипт завантажено.
+This item cannot be dropped.	Цей предмет не можна викинути.
+This item cannot be stored.	Цей предмет не можна покласти на зберігання.
+%s has bought your item(s).	%s купив твої предмети.
+Some of your items cannot be vended and were removed from the shop.	Деякі твої предмети не можна продавати, їх прибрано з крамниці.
+'%s' designated maps reseted!	Призначені карти «%s» скинуто!
+Reloaded the Message of the Day.	Повідомлення дня перезавантажено.
+Displaying first %d out of %d matches	Показано перші %d з %d збігів
+You can't drop items on this map	На цій карті не можна викидати предмети
+You can't trade on this map	На цій карті не можна торгувати
+Commands available:	Доступні команди:
+%d commands found.	Знайдено команд: %d.
+No commands found.	Команд не знайдено.
+You can't open shop on this map	На цій карті не можна відкривати крамницю
+Usage: @request <petition/message to online GMs>.	Використання: @request <звернення/повідомлення до GM у мережі>.
+(@request): %s	(@request): %s
+@request sent.	@request надіслано.
+Invalid name.	Неправильне ім'я.
+You can't create chat rooms on this map	На цій карті не можна створювати чати
+You need to be a party leader to use this command.	Щоб скористатися цією командою, треба бути лідером групи.
+Target character must be online and be in your party.	Персонаж має бути в мережі й у твоїй групі.
+Leadership transferred.	Лідерство передано.
+You've become the party leader.	Ти став лідером групи.
+There's been no change in the setting.	Налаштування не змінилися.
+Killer state reset	Стан убивці скинуто
+You are no longer killable	Тебе більше не можна вбити
+The player is now killable	Тепер гравця можна вбити
+The player is no longer killable	Гравця більше не можна вбити
+Weather effects will dispell on warp/refresh	Погодні ефекти зникнуть після переміщення/оновлення
+None Taken	Нічого не захоплено
+One Castle	Один замок
+Two Castles	Два замки
+Three Castles	Три замки
+Four Castles	Чотири замки
+Five Castles	П'ять замків
+Six Castles	Шість замків
+Seven Castles	Сім замків
+Eight Castles	Вісім замків
+Nine Castles	Дев'ять замків
+Ten Castles	Десять замків
+Eleven Castles	Одинадцять замків
+Twelve Castles	Дванадцять замків
+Thirteen Castles	Тринадцять замків
+Fourteen Castles	Чотирнадцять замків
+Fifteen Castles	П'ятнадцять замків
+Sixteen Castles	Шістнадцять замків
+Seventeen Castles	Сімнадцять замків
+Eighteen Castles	Вісімнадцять замків
+Nineteen Castles	Дев'ятнадцять замків
+Twenty Castles	Двадцять замків
+Twenty One Castles	Двадцять один замок
+Twenty Two Castles	Двадцять два замки
+Twenty Three Castles	Двадцять три замки
+Total Domination	Повне панування
+Super player:%d	Суперігрок:%d
+Super player+:%d	Суперігрок+:%d
+Mediator:%d	Посередник:%d
+Sub-GM:%d	Під-GM:%d
+Sub-GM+:%d	Під-GM+:%d
+GM:%d	GM:%d
+GM Chief:%d	Головний GM:%d
+Administrator:%d	Адміністратор:%d
+Name: %s	Ім'я: %s
+| Party: '%s'	| Група: '%s'
+| Guild: '%s'	| Гільдія: '%s'
+| L:%d/%d | Job: %s	| Рів:%d/%d | Професія: %s
+| Location: %s %d %d	| Місце: %s %d %d
+Duel: You can't use @invite. You aren't a duelist.	Дуель: ти не можеш використати @invite. Ти не учасник дуелі.
+Duel: The limit of players has been reached.	Дуель: досягнуто ліміту гравців.
+Duel: Player name not found.	Дуель: гравця з таким ім'ям не знайдено.
+Duel: The Player is in the duel already.	Дуель: гравець уже в дуелі.
+Duel: Invitation has been sent.	Дуель: запрошення надіслано.
+Duel: You can't use @duel without @reject.	Дуель: не можна використати @duel без @reject.
+Duel: You can take part in duel once per %d minutes.	Дуель: брати участь у дуелі можна раз на %d хв.
+Duel: Invalid value.	Дуель: неправильне значення.
+Duel: You can't use @leave. You aren't a duelist.	Дуель: ти не можеш використати @leave. Ти не учасник дуелі.
+Duel: You've left the duel.	Дуель: ти покинув дуель.
+Duel: You can't use @accept without a duel invitation.	Дуель: не можна використати @accept без запрошення на дуель.
+Duel: The duel invitation has been accepted.	Дуель: запрошення на дуель прийнято.
+Duel: You can't use @reject without a duel invitation.	Дуель: не можна використати @reject без запрошення на дуель.
+Duel: The duel invitation has been rejected.	Дуель: запрошення на дуель відхилено.
+Duel: You can't invite %s because he/she isn't on the same map.	Дуель: не можна запросити %s, бо він/вона не на тій самій карті.
+ -- Duels: %d/%d, Members: %d/%d, Max players: %d --	 -- Дуелі: %d/%d, учасники: %d/%d, макс. гравців: %d --
+ -- Duels: %d/%d, Members: %d/%d --	 -- Дуелі: %d/%d, учасники: %d/%d --
+ -- Duel has been created (Use @invite/@leave) --	 -- Дуель створено (використовуй @invite/@leave) --
+ -- Player %s invites %s to duel --	 -- Гравець %s запрошує %s на дуель --
+Blue -- Player %s invites you to PVP duel (Use @accept/@reject) --	Blue -- Гравець %s запрошує тебе на PVP-дуель (використовуй @accept/@reject) --
+ <- Player %s has left the duel --	 <- Гравець %s покинув дуель --
+ -> Player %s has accepted the duel --	 -> Гравець %s прийняв дуель --
+ -- Player %s has rejected the duel --	 -- Гравець %s відхилив дуель --
+Main chat has been activated.	Головний чат увімкнено.
+Main chat already activated.	Головний чат уже ввімкнено.
+Main chat has been disabled.	Головний чат вимкнено.
+Main chat already disabled.	Головний чат уже вимкнено.
+Main chat is currently enabled. Usage: @main <on|off>, @main <message>.	Головний чат зараз увімкнено. Використання: @main <on|off>, @main <повідомлення>.
+Main chat is currently disabled. Usage: @main <on|off>, @main <message>.	Головний чат зараз вимкнено. Використання: @main <on|off>, @main <повідомлення>.
+Main@%s : %s	Main@%s : %s
+You cannot use Main chat while muted.	Ти не можеш писати в головний чат, поки тебе заглушено.
+You should enable main chat with "@main on" command.	Увімкни головний чат командою «@main on».
+Autorejecting is activated.	Автовідмову ввімкнено.
+Autorejecting is deactivated.	Автовідмову вимкнено.
+You request has been rejected by autoreject option.	Твій запит відхилено автовідмовою.
+Autorejected trade request from %s.	Автовідмова: запит на обмін від %s.
+Autorejected party invite from %s.	Автовідмова: запрошення до групи від %s.
+Autorejected guild invite from %s.	Автовідмова: запрошення до гільдії від %s.
+Autorejected alliance request from %s.	Автовідмова: запит на союз від %s.
+Autorejected opposition request from %s.	Автовідмова: запит на ворожнечу від %s.
+Autorejected friend request from %s.	Автовідмова: запит у друзі від %s.
+Usage: @jailfor <time> <character name>	Використання: @jailfor <час> <ім'я персонажа>
+You have been jailed for %d years, %d months, %d days, %d hours and %d minutes	Тебе ув'язнено на %d р., %d міс., %d дн., %d год. і %d хв.
+%s in jail for %d years, %d months, %d days, %d hours and %d minutes	%s у в'язниці на %d р., %d міс., %d дн., %d год. і %d хв.
+You already have a homunculus	У тебе вже є гомункул
+Night Mode is already active	Нічний режим уже ввімкнено
+Your account time limit is: %d-%m-%Y %H:%M:%S.	Your account time limit is: %d-%m-%Y %H:%M:%S.
+Day Mode is activated	Денний режим увімкнено
+Night Mode is activated	Нічний режим увімкнено
+Guardian Angel, can you hear my voice? ^^;	Guardian Angel, can you hear my voice? ^^;
+My name is %s, and I'm a Super Novice~	My name is %s, and I'm a Super Novice~
+Please help me~ T.T	Please help me~ T.T
+This player has been banned for %d minute(s).	Цього гравця заблоковано на %d хв.
+This player hasn't been banned (Ban option is disabled).	Цього гравця не заблоковано (бан вимкнено).
+You have no messages.	У тебе немає повідомлень.
+%d - From : %s (New - Priority)	%d - Від: %s (нове, пріоритетне)
+%d - From : %s (New)	%d - Від: %s (нове)
+%d - From : %s	%d - Від: %s
+You have %d new messages.	У тебе нових повідомлень: %d.
+You have %d unread priority messages.	У тебе непрочитаних пріоритетних повідомлень: %d.
+You have no new messages.	У тебе немає нових повідомлень.
+Message not found.	Повідомлення не знайдено.
+Reading message from %s.	Читання повідомлення від %s.
+Cannot delete unread priority mail.	Не можна видалити непрочитаний пріоритетний лист.
+You have received new mail, use @listmail before deleting.	Ти отримав нового листа, спершу скористайся @listmail, а потім видаляй.
+Message deleted.	Повідомлення видалено.
+You must wait 10 minutes before sending another message.	Перш ніж надіслати ще одне повідомлення, зачекай 10 хвилин.
+Access Denied.	Доступ заборонено.
+Character does not exist.	Такого персонажа не існує.
+Mail has been sent.	Листа надіслано.
+You have new mail.	У тебе нова пошта.
+Possible use of BOT (99%% of chance) or modified client by '%s' (account: %d, char_id: %d). This player ask your name when you are hidden.	Можливо, використовується БОТ (шанс 99%%) або змінений клієнт: «%s» (обліковий запис: %d, char_id: %d). Цей гравець питає твоє ім'я, коли ти прихований.
+Character '%s' (account: %d) is trying to use a bot (it tries to detect a fake player).	Персонаж «%s» (обліковий запис: %d) намагається використовувати бота (виявляє фальшивого гравця).
+Character '%s' (account: %d) is trying to use a bot (it tries to detect a fake mob).	Персонаж «%s» (обліковий запис: %d) намагається використовувати бота (виявляє фальшивого монстра).
+Hack on trade: character '%s' (account: %d) try to trade more items that he has.	Злом обміну: персонаж «%s» (обліковий запис: %d) намагається передати більше предметів, ніж має.
+This player has %d of a kind of item (id: %d), and tried to trade %d of them.	Цей гравець має %d предметів одного виду (id: %d) і намагався передати %d.
+This player has been definitivly blocked.	Цього гравця заблоковано назавжди.
+'%s' won %s's %s (chance: %0.02f%%)	«%s» виграв у %s: %s (шанс: %0.02f%%)
+'%s' stole %s's %s (chance: %0.02f%%)	«%s» вкрав у %s: %s (шанс: %0.02f%%)
+(Automessage has been sent)	(Автовідповідь надіслано)
+Away [AT] - "%s"	Відійшов [AT] - "%s"
+Away - "%s"	Відійшов - "%s"
+Away automessage has been activated.	Автовідповідь «Відійшов» увімкнено.
+Away automessage has been disabled.	Автовідповідь «Відійшов» вимкнено.
+Usage: @away,@aw <message>. Enter empty message for disable it.	Використання: @away,@aw <повідомлення>. Порожнє повідомлення вимикає.
+You should be vending to use @autotrade.	Щоб скористатися @autotrade, треба торгувати з лотка.
+Swordsman	Swordsman
+Archer	Archer
+Acolyte	Acolyte
+Knight	Knight
+Wizard	Wizard
+Hunter	Hunter
+Crusader	Crusader
+Monk	Monk
+Rogue	Rogue
+Dancer	Dancer
+Wedding	Весілля
+Super Novice	Super Novice
+Gunslinger	Gunslinger
+Ninja	Ninja
+Christmas	Різдво
+High Novice	High Novice
+High Swordsman	High Swordsman
+High Mage	High Mage
+High Archer	High Archer
+High Acolyte	High Acolyte
+High Merchant	High Merchant
+High Thief	High Thief
+Lord Knight	Lord Knight
+High Priest	High Priest
+High Wizard	High Wizard
+Whitesmith	Whitesmith
+Sniper	Sniper
+Assassin Cross	Assassin Cross
+Paladin	Paladin
+Champion	Champion
+Professor	Professor
+Stalker	Stalker
+Creator	Creator
+Clown	Clown
+Gypsy	Gypsy
+Baby Novice	Baby Novice
+Baby Swordsman	Baby Swordsman
+Baby Mage	Baby Mage
+Baby Archer	Baby Archer
+Baby Acolyte	Baby Acolyte
+Baby Merchant	Baby Merchant
+Baby Thief	Baby Thief
+Baby Knight	Baby Knight
+Baby Priest	Baby Priest
+Baby Wizard	Baby Wizard
+Baby Blacksmith	Baby Blacksmith
+Baby Hunter	Baby Hunter
+Baby Assassin	Baby Assassin
+Baby Crusader	Baby Crusader
+Baby Monk	Baby Monk
+Baby Sage	Baby Sage
+Baby Rogue	Baby Rogue
+Baby Alchemist	Baby Alchemist
+Baby Bard	Baby Bard
+Baby Dancer	Baby Dancer
+Super Baby	Super Baby
+Taekwon	Taekwon
+Star Gladiator	Star Gladiator
+Soul Linker	Soul Linker
+Unknown Job	Невідома професія
+To use one command, type it inside the message window where you usually type to chat.	Щоб використати команду, введи її у вікні повідомлень, де зазвичай пишеш у чат.
+@h/@help - display this help guide.	@h/@help - показати цю довідку.
+@h2/@help2 - displays the second help guide.	@h2/@help2 - показати другу довідку.
+--- MESSAGE CMD ---	--- КОМАНДИ ПОВІДОМЛЕНЬ ---
+@main [on|off|message] - Turns on or off global chat (@main must be on to see global chat messages)	@main [on|off|повідомлення] - вмикає чи вимикає загальний чат (щоб бачити загальний чат, @main має бути ввімкнено)
+@noask - Auto rejects Deals/Invites	@noask - автоматично відхиляти обміни/запрошення
+@playtime - Time played today and the time left before the daily play-time limit.	@playtime - скільки зіграно сьогодні й скільки лишилося до денного ліміту гри.
+@buyplaytime <minutes> - Buy back played minutes for zeny (the price grows with your base level).	@buyplaytime <хвилини> - викупити зіграні хвилини за zeny (ціна росте з базовим рівнем).
+@autopay on|off - Pay every minute you play in zeny instead of using up the daily play-time limit.	@autopay on|off - платити zeny за кожну хвилину гри замість витрачати денний ліміт гри.
+@gmotd - Broadcasts the Message of The Day file to all players.	@gmotd - розсилає всім гравцям повідомлення дня.
+@me <message> - Displays normal text as a message in this format: *name message* (like /me in mIRC)	@me <повідомлення> - показує текст у форматі *ім'я повідомлення* (як /me в mIRC)
+@fakename [Name] - Changes your name to your choice temporarly.	@fakename [Ім'я] - тимчасово змінює твоє ім'я на вибране.
+@npctalk [NPC Name],[Message] - Forces a NPC to display a message in normal chat.	@npctalk [Ім'я NPC],[Повідомлення] - змушує NPC сказати повідомлення у звичайному чаті.
+/b/@broadcast <message> - Broadcasts a GM message with name of the GM (in yellow)	/b/@broadcast <повідомлення> - оголошення GM з ім'ям GM (жовтим)
+/nb <message>/@kami <message> - Broadcasts a GM message without name of the GM (in yellow)	/nb <повідомлення>/@kami <повідомлення> - оголошення GM без імені GM (жовтим)
+@kamib <message> - Broadcasts a GM message without name of the GM (in blue)	@kamib <повідомлення> - оголошення GM без імені GM (синім)
+/lb/@localbroadcast <message> - Broadcasts a GM message with name of the GM (in yellow) ONLY on your map	/lb/@localbroadcast <повідомлення> - оголошення GM з ім'ям GM (жовтим) ЛИШЕ на твоїй карті
+/nlb <message> - Broadcasts a GM message without name of the GM (in yellow) ONLY on your map	/nlb <повідомлення> - оголошення GM без імені GM (жовтим) ЛИШЕ на твоїй карті
+--- INFORMATION CMD ---	--- ІНФОРМАЦІЙНІ КОМАНДИ ---
+@commands - Displays a list of commands that you can use.	@commands - показує список доступних тобі команд.
+@rates - Displays the server's current rates.	@rates - показує поточні рейти сервера.
+@uptime - Displays how long the server has been online.	@uptime - показує, скільки часу сервер працює.
+@showdelay - Shows/Hides the "there is a delay after this skill" message.	@showdelay - показує/приховує повідомлення «після цієї навички є затримка».
+@mobinfo/@monsterinfo/@mi [Mob ID|Part of monster name] - Shows Monster Info (rates, stats, drops, MVP stuff)	@mobinfo/@monsterinfo/@mi [ID монстра|частина назви] - інформація про монстра (рейти, характеристики, дроп, MVP)
+@iteminfo/@ii [Item ID|Part of item name] - Shows Item info (type, price, etc)	@iteminfo/@ii [ID предмета|частина назви] - інформація про предмет (тип, ціна тощо)
+@whodrops [Item ID|Part of item name] - Shows who drops an item (mobs with highest drop rates)	@whodrops [ID предмета|частина назви] - хто дропає предмет (монстри з найвищим шансом)
+@version - Displays SVN version of the server	@version - показує SVN-версію сервера
+@email <actual@email> <new@email> - to change your e-mail (characters protection)	@email <поточний@email> <новий@email> - змінити e-mail (захист персонажів)
+@where [char name] - Tells you the location of a character	@where [ім'я персонажа] - показує, де персонаж
+@time/@date/@server_date/@serverdate/@server_time/@servertime - Display the date/time of the server	@time/@date/@server_date/@serverdate/@server_time/@servertime - показує дату й час сервера
+@showexp - Displays/Hides Experience gained.	@showexp - показує/приховує отриманий досвід.
+@showzeny - Displays/Hides Zeny gained.	@showzeny - показує/приховує отримані Zeny.
+@mobsearch [Mob ID|Monster Name] - Shows the location of a certain mob on the current map.	@mobsearch [ID монстра|назва] - показує, де на поточній карті певний монстр.
+@who/@whois/@w [match_text] - Display a listing of who is online and their party/guild.	@who/@whois/@w [текст] - список гравців у мережі з групою/гільдією.
+@who2 [match_text] - Display a listing of who is online and their job.	@who2 [текст] - список гравців у мережі з професією.
+@who3 [match_text] - Display a listing of who is online and where.	@who3 [текст] - список гравців у мережі з місцем.
+@whomap/@whomap2/@whomap3 [map] - like @who/@who2/@who3 but only for specifical map.	@whomap/@whomap2/@whomap3 [карта] - як @who/@who2/@who3, але лише для вказаної карти.
+@whogm [match_text] - Like @who+@who2+who3, but only for GM.	@whogm [текст] - як @who+@who2+who3, але лише для GM.
+@charcartlist <char name> - Displays all items of a player's cart.	@charcartlist <ім'я персонажа> - показує всі предмети у візку гравця.
+@guildspy <guild_name/id> - You will receive all messages of the guild channel (Chat logging must be enabled)	@guildspy <назва/id гільдії> - отримувати всі повідомлення каналу гільдії (потрібне ведення журналу чату)
+@partyspy <party_name/id> - You will receive all messages of the party channel (Chat logging must be enabled)	@partyspy <назва/id групи> - отримувати всі повідомлення каналу групи (потрібне ведення журналу чату)
+@whobot - Players online over a minute who send more than 1 tick/s (a client ticks every few seconds, OpenKore 10/s).	@whobot - гравці в мережі понад хвилину, що надсилають понад 1 тік/с (клієнт тікає раз на кілька секунд, OpenKore 10/с).
+@mapinfo [<0-3> [map]] - Give information about a map (general info +: 0: no more, 1: players, 2: NPC, 3: shops/chat).	@mapinfo [<0-3> [карта]] - інформація про карту (загальна +: 0: більше нічого, 1: гравці, 2: NPC, 3: крамниці/чати).
+--- CHANGE GM STATE CMD ---	--- КОМАНДИ ЗМІНИ СТАНУ GM ---
+@die - Kills yourself	@die - убиває тебе
+@go <number/city_name> - Warps you to a city.	@go <номер/назва міста> - переносить тебе до міста.
+  -3: (Memo point 2)  1: morocc   5: izlude         9: yuno     13: niflheim	  -3: (Memo point 2)  1: morocc   5: izlude         9: yuno     13: niflheim
+  -2: (Memo point 1)  2: geffen   6: aldebaran     10: amatsu   14: louyang	  -2: (Memo point 1)  2: geffen   6: aldebaran     10: amatsu   14: louyang
+  -1: (Memo point 0)  3: payon    7: xmas (lutie)  11: gonryun  15: start point	  -1: (Memo point 0)  3: payon    7: xmas (lutie)  11: gonryun  15: start point
+   0: prontera        4: alberta  8: comodo        12: umbala   16: prison/jail	   0: prontera        4: alberta  8: comodo        12: umbala   16: prison/jail
+/shift/@jumpto/@warpto/@goto <char name> - Warps you to selected character	/shift/@jumpto/@warpto/@goto <ім'я персонажа> - переносить тебе до вибраного персонажа
+@follow <char_name> - follow a player	@follow <ім'я> - іти за гравцем
+@mountpeco - Give/remove you a peco (Class is required, but not skill)	@mountpeco - дати/забрати Peco (потрібна професія, навичка не потрібна)
+@disguise <monster_name_or_monster_ID> - Change your appearence to other players to a mob.	@disguise <назва_чи_ID_монстра> - для інших гравців ти виглядаєш як монстр.
+@undisguise - Restore your normal appearance.	@undisguise - повернути звичайний вигляд.
+@model <hair ID: 0-17> <hair color: 0-8> <clothes color: 0-4> - Changes your characters appearence.	@model <ID зачіски: 0-17> <колір волосся: 0-8> <колір одягу: 0-4> - змінює вигляд персонажа.
+@size <1-3> Changes your size (1-Smallest 2-Biggest 3-Normal)	@size <1-3> змінює твій розмір (1-найменший 2-найбільший 3-звичайний)
+/hide/@hide - Makes you character invisible (GM invisibility). Type /hide or@hide again become visible.	/hide/@hide - робить персонажа невидимим (невидимість GM). Введи /hide чи @hide ще раз, щоб стати видимим.
+@save - Sets respawn point to current spot	@save - встановлює точку відродження тут
+@load/@return - Warps you to your save point	@load/@return - переносить до точки збереження
+/mm//mapmove/@warp/@rura/@mapmove <mapname> <x> <y> - Warps you to the selected position	/mm//mapmove/@warp/@rura/@mapmove <карта> <x> <y> - переносить у вибране місце
+@jump [x [y]]- Randomly warps you like a flywing.	@jump [x [y]]- випадково переносить, як Fly Wing.
+@job/@jobchange <job ID> - Changes your job	@job/@jobchange <ID професії> - змінює професію
+   0: Novice           18: Alchemist      4015: Paladin	   0: Novice           18: Alchemist      4015: Paladin
+   1: Swordman         19: Bard           4016: Champion	   1: Swordman         19: Bard           4016: Champion
+   2: Mage             20: Dancer         4017: Professor	   2: Mage             20: Dancer         4017: Professor
+   3: Archer           23: Super Novice   4018: Stalker	   3: Archer           23: Super Novice   4018: Stalker
+   4: Acolyte        4001: High Novice    4019: Creator	   4: Acolyte        4001: High Novice    4019: Creator
+   5: Merchant       4002: High Swordman  4020: Clown	   5: Merchant       4002: High Swordman  4020: Clown
+   6: Thief          4003: High Mage      4021: Gypsy	   6: Thief          4003: High Mage      4021: Gypsy
+   7: Knight         4004: High Archer    4046: Taekwon	   7: Knight         4004: High Archer    4046: Taekwon
+   8: Priest         4005: High Acolyte   4047: Star Gladiator	   8: Priest         4005: High Acolyte   4047: Star Gladiator
+   9: Wizard         4006: High Merchant  4049: Soul Linker	   9: Wizard         4006: High Merchant  4049: Soul Linker
+  10: Blacksmith     4007: High Thief     24: Gunslinger	  10: Blacksmith     4007: High Thief     24: Gunslinger
+  11: Hunter         4008: Lord Knight    25: Ninja	  11: Hunter         4008: Lord Knight    25: Ninja
+  12: Assassin       4009: High Priest	  12: Assassin       4009: High Priest
+  14: Crusader       4010: High Wizard	  14: Crusader       4010: High Wizard
+  15: Monk           4011: Whitesmith	  15: Monk           4011: Whitesmith
+  16: Sage           4012: Sniper	  16: Sage           4012: Sniper
+  17: Rogue          4013: Assassin Cross	  17: Rogue          4013: Assassin Cross
+ ---- Baby Classes ----	 ---- Baby Classes ----
+ 4023: Baby          4024: Baby Swordman   4025: Baby Mage	 4023: Baby          4024: Baby Swordman   4025: Baby Mage
+ 4026: Baby Archer   4027: Baby Acolyte    4028: Baby Merchant	 4026: Baby Archer   4027: Baby Acolyte    4028: Baby Merchant
+ 4029: Baby Thief    4030: Baby Knight     4031: Baby Priest	 4029: Baby Thief    4030: Baby Knight     4031: Baby Priest
+ 4032: Baby Wizard   4033: Baby Blacksmith 4034: Baby Hunter	 4032: Baby Wizard   4033: Baby Blacksmith 4034: Baby Hunter
+ 4035: Baby Assassin 4037: Baby Crusader   4038: Baby Monk	 4035: Baby Assassin 4037: Baby Crusader   4038: Baby Monk
+ 4039: Baby Sage     4040: Baby Rogue      4041: Baby Alchemist	 4039: Baby Sage     4040: Baby Rogue      4041: Baby Alchemist
+ 4042: Baby Bard     4043: Baby Dancer     4045: Super Baby	 4042: Baby Bard     4043: Baby Dancer     4045: Super Baby
+\t<param1>      <param2>      <p3>(stackable)   <param3>               <param3>	\t<param1>      <param2>      <p3>(stackable)   <param3>               <param3>
+\t1 Petrified   (stackable)   01 Sight           32 Peco Peco riding   2048 Orc Head	\t1 Petrified   (stackable)   01 Sight           32 Peco Peco riding   2048 Orc Head
+\t2 Frozen      01 Poison     02 Hide            64 GM Perfect Hide    4096 Wedding Sprites	\t2 Frozen      01 Poison     02 Hide            64 GM Perfect Hide    4096 Wedding Sprites
+\t3 Stunned     02 Cursed     04 Cloak          128 Level 2 Cart       8192 Ruwach	\t3 Stunned     02 Cursed     04 Cloak          128 Level 2 Cart       8192 Ruwach
+\t4 Sleeping    04 Silenced   08 Level 1 Cart   256 Level 3 Cart	\t4 Sleeping    04 Silenced   08 Level 1 Cart   256 Level 3 Cart
+\t6 darkness    08 ???        16 Falcon         512 Level 4 Cart	\t6 darkness    08 ???        16 Falcon         512 Level 4 Cart
+\t              16 darkness                    1024 Level 5 Cart	\t              16 darkness                    1024 Level 5 Cart
+  Novice                 Swordsman                  Thief                Merchant	  Novice                 Swordsman                  Thief                Merchant
+  142 = Emergency Care   144 = Moving HP Recovery   149 = Throw Sand     153 = Cart Revolution	  142 = Emergency Care   144 = Moving HP Recovery   149 = Throw Sand     153 = Cart Revolution
+  143 = Act dead         145 = Attack Weak Point    150 = Back Sliding   154 = Change Cart	  143 = Act dead         145 = Attack Weak Point    150 = Back Sliding   154 = Change Cart
+  Archer                 146 = Auto Berserk         151 = Take Stone     155 = Crazy Uproar/Loud Voice	  Archer                 146 = Auto Berserk         151 = Take Stone     155 = Crazy Uproar/Loud Voice
+  147 = Arrow Creation   Acolyte                    152 = Stone Throw    Magician	  147 = Arrow Creation   Acolyte                    152 = Stone Throw    Magician
+  148 = Charge Arrows    156 = Holy Light                                157 = Energy Coat	  148 = Charge Arrows    156 = Holy Light                                157 = Energy Coat
+ @skilltree <	 @skilltree <
+\t(If the number you use is > 1000, your server may become instable or crash)	\t(Якщо число > 1000, сервер може стати нестабільним або впасти)
+@heal [<HP> <SP>] - Heals the desired amount of HP and SP. No value specified will do a full heal.	@heal [<HP> <SP>] - відновлює вказану кількість HP і SP. Без значень - повне лікування.
+@option <param1> <param2> <param3> - Adds different visual effects on or around your character	@option <param1> <param2> <param3> - додає різні візуальні ефекти на персонажі чи довкола нього
+@dye/@ccolor <clothes color: 0-4> - Changes your characters appearence (only clothes color).	@dye/@ccolor <колір одягу: 0-4> - змінює вигляд персонажа (лише колір одягу).
+@hairstyle/@hstyle <hair ID: 0-17> - Changes your characters appearence (only hair style).	@hairstyle/@hstyle <ID зачіски: 0-17> - змінює вигляд персонажа (лише зачіску).
+@haircolor/@hcolor <hair color: 0-8> - Changes your characters appearence (only hair color).	@haircolor/@hcolor <колір волосся: 0-8> - змінює вигляд персонажа (лише колір волосся).
+@speed <1-1000> - Changes you walking speed. 1 being the fastest and 1000 the slowest. Default 150.	@speed <1-1000> - змінює швидкість ходьби. 1 - найшвидше, 1000 - найповільніше. За замовчуванням 150.
+@effect <effect_id> [flag] - Give an efect to your character.	@effect <effect_id> [flag] - дає ефект твоєму персонажу.
+@dropall - throws all your possession on the ground	@dropall - викидає все твоє майно на землю
+@storeall - puts all your possessions in storage	@storeall - кладе все твої речі до сховища
+@killable - make your character killable	@killable - робить твого персонажа вразливим для вбивства
+@memo [memo_position] - set/change a memo location (no position: display memo points).	@memo [номер] - встановити/змінити точку запам'ятовування (без номера: показати точки).
+@spiritball <number: 1-1000> - Gives you "spirit spheres" like from the skill "Call Spirits"	@spiritball <число: 1-1000> - дає «духовні сфери», як навичка «Call Spirits»
+@questskill <#> - Gives you the specified quest skill	@questskill <#> - дає вказану квестову навичку
+@lostskill <#> - Takes away the specified quest skill from you	@lostskill <#> - забирає вказану квестову навичку
+@skillid <name> - look up a skill by name	@skillid <назва> - знайти навичку за назвою
+@useskill <skillid> <skillv> <target> - use a skill on target	@useskill <skillid> <skillv> <ціль> - застосувати навичку до цілі
+ @marry <player1>,<player2> - marry two players	 @marry <гравець1>,<гравець2> - одружити двох гравців
+ @divorce <player>  - divorces the two players (you need just one name of them)	 @divorce <гравець>  - розлучає двох гравців (досить імені одного з них)
+@alive - Revives yourself from death	@alive - воскрешає тебе
+@lvup/@blevel/@baselvlup <number of levels> - Raises your base level the desired number of levels. The max is 255 (User Defined).	@lvup/@blevel/@baselvlup <кількість рівнів> - підвищує базовий рівень на вказану кількість. Максимум 255 (налаштовується).
+@joblvup/@jlevel/@joblvlup <number of levels> -Raises your job level the desired number of levels. The max is 50 For Basic Classes. For Super Novice and Advanced Classes it is 70.	@joblvup/@jlevel/@joblvlup <кількість рівнів> - підвищує рівень професії на вказану кількість. Максимум 50 для базових професій, 70 для Super Novice і просунутих.
+@allskill/@allskills/@skillall/@skillsall - Give you all skills.	@allskill/@allskills/@skillall/@skillsall - дає всі навички.
+@stpoint <number of points> - Gives you the desired number of stat points.	@stpoint <кількість очок> - дає вказану кількість очок характеристик.
+@skpoint <number of points> - Gives you the desired number of skill points.	@skpoint <кількість очок> - дає вказану кількість очок навичок.
+@zeny <amount> - Gives you desired amount of Zeny.	@zeny <сума> - дає вказану суму Zeny.
+@str,@agi,@vit,@int,@dex,@luk <amount> - Adds desired amount to any stat. For example "@str 10" raises your str by 10	@str,@agi,@vit,@int,@dex,@luk <кількість> - додає вказану кількість до характеристики. Наприклад, «@str 10» підвищує str на 10
+@statall/@statsall/@allstats/@allstat [value] - Adds value in all stats (maximum if no value).	@statall/@statsall/@allstats/@allstat [значення] - додає значення до всіх характеристик (максимум, якщо без значення).
+ @addwarp <map name> <x coord> <y coord>	 @addwarp <карта> <x> <y>
+@exp - Displays current levels and % progress	@exp - показує поточні рівні й прогрес у %
