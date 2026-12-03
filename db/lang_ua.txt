@@ -124257,3 +124257,303 @@ Is he really going to return the Heroic Emblem?	Він справді збирається повернути
 I can't believe it.	Не можу повірити.
 I won't recognize you as a Hero.	Я не визнаю тебе Героєм.
 He forgets even the most basic things.	Він забуває навіть найпростіші речі.
+How can he be called warrior... Humans!!	Як його можна звати воїном... Люди!!
+Go to the west forest now.	Іди зараз до західного лісу.
+I want you to pass the trial again...!	Я хочу, щоб ти знову пройшов випробування...!
+Milk, Cheese,	Milk, Cheese,
+Old Frying Pans,	Old Frying Pan,
+Pieces of Cake...	Piece of Cake...
+Th-that's everything	Ц-це все, що мені
+I need to make lunch for	потрібно, щоб зробити обід
+my friends in the Factory!	моїм друзям на Заводі!
+Well, I did promise to help you.	Що ж, я обіцяв допомогти.
+I must have confused	Я, мабуть, сплутав
+you with someone else.	вас із кимось іншим.
+You see, I've been asking	Розумієте, я прошу
+adventurers that have been	шукачів пригод, що
+passing through to provide	проходять повз, дати
+me with food supplies so that	мені продукти, щоб
+I can make lunch for my friends	я міг зробити обід своїм друзям,
+that are working in Einbroch.	які працюють в Einbroch.
+To... Bother you.	Щоб... Вас потурбувати.
+^3355FFAs if entranced,	^3355FFНаче заворожений,
+Kasis continues to	Kasis не відводить
+stare at the Milk, Cheese	очей від Milk, Cheese,
+Old Frying Pans and Pieces	Old Frying Pan і Piece
+of Cake that you are carrying.^000000	of Cake, що ви несете.^000000
+You can have these if you want.	Можете взяти це, якщо хочете.
+Um, why are you staring?	Е-е, чого ви так дивитеся?
+Really? Is it alright	Справді? Ви не заперечуєте,
+with you for me to have	щоб я взяв
+all of this Milk, Cheese,	увесь цей Milk, Cheese,
+Pieces of Cake and these	Piece of Cake і ці
+Old Frying Pans? Oh, bless	Old Frying Pan? О, хай благословить
+your kind heart, adventurer~	ваше добре серце, шукачу пригод~
+Oh, let me apologize	О, дозвольте ще раз
+again. But I can't help	перепросити. Але я не можу
+but admire the quality of	не захоплюватися якістю
+your goods. Er, you know,	вашого товару. Е-е, тобто
+the food you're carrying. I'm	їжі, яку ви несете. Я ж
+a chef by trade, after all.	кухар за фахом.
+I'm sorry, but we're closed	Вибачте, але зараз ми
+right now. Unfortunately, we	зачинені. На жаль,
+don't have any more bread	хліба більше немає.
+in stock. ^333333*Siiiiiiiiigh...*^000000	^333333*Зі-і-і-і-ітхає...*^000000
+Well, my current contract	Річ у тім, що мій контракт
+with the company that's been	із компанією, що
+providing me with ingredients	постачала мені продукти,
+has expired. Of course, it's	закінчився. Звісно, і так
+bad enough that I don't have	погано, що в мене немає
+the food to run this business.	продуктів для роботи.
+But I also feel like I'm	Але я ще й відчуваю, що
+letting my friends down.	підводжу своїх друзів.
+You see, I've been sending	Розумієте, я щодня надсилаю
+them lunch every day since	їм обід, відколи
+they've been working in the	вони працюють на
+Factory over in Einbroch.	Заводі в Einbroch.
+I'm unable to make	Зараз я не можу
+lunch for them at the	зробити їм
+moment, but I really want to	обід, але дуже хочу
+help my buddies, especially	допомогти друзям, особливо
+since their financial situation	тому, що з грошима в них зараз,
+seems pretty bad right now.	схоже, дуже скрутно.
+I'm so sorry to hear that.	Мені дуже шкода це чути.
+Sure, I'm willing to accept	Звісно, я радо прийму
+help from wherever I can find	допомогу звідки завгодно.
+it. If you would, I'd like you to bring me some food supplies	Якщо можна, принесіть мені продукти,
+that I can use to make lunches	з яких я зроблю обіди
+for my friends at the Factory.	для своїх друзів на Заводі.
+please get me	будь ласка, принесіть мені
+^4D4DFF50 Milk^000000,	^4D4DFF50 Milk^000000,
+^4D4DFF50 Cheese^000000,	^4D4DFF50 Cheese^000000,
+^4D4DFF50 Pieces of Cake^000000 and	^4D4DFF50 Piece of Cake^000000 і
+^4D4DFF50 Old Frying Pans^000000?	^4D4DFF50 Old Frying Pan^000000?
+I'd really appreciate	Я був би дуже вдячний
+your help. My friends seem	за допомогу. Мої друзі здаються
+so depressed to be working	такими пригніченими через роботу
+in the Factory and I want to	на Заводі, і я хочу
+do all I can to cheer them up.	зробити все, щоб їх підбадьорити.
+Thanks for your kind offer~	Дякую за вашу добру пропозицію~
+I'm trying to renew	Я намагаюся поновити
+my contract with the	контракт із
+company that's been	компанією, що
+providing me with food	постачала мені продукти,
+supplies, but it hasn't	але поки нічого
+been working out so far...	не виходить...
+happening, but hopefully	так трапляється, але, сподіваюся,
+I can find a new supplier	скоро знайду нового постачальника.
+soon. There are my friends	Треба думати про друзів,
+to worry about, as well as	а також
+the sake of my business.	про свою справу.
+Anyway, please come	Хай там як, будь ласка, приходьте
+again. Hopefully, we'll	ще. Сподіваюся, наступного разу
+have some good bread	в нас буде
+in stock next time, okay?	добрий хліб, гаразд?
+Wait! Don't say	Стривайте! Нічого не
+anything! You must be	кажіть! Ви, мабуть,
+an adventurer from the	шукач пригод із
+So... I'm right, aren't I?	Отже... Я маю рацію, правда?
+Allow me to	Дозвольте
+introduce myself.	відрекомендуватися.
+My name is Morris Poe,	Мене звати Morris Poe,
+detective of great acclaim	я знаменитий детектив
+and world wide fame.	зі світовою славою.
+You're kidding me.	Ви жартуєте.
+Morris Poe?	Morris Poe?
+Renown detective?	Славетний детектив?
+Advocate for justice in	Захисник справедливості в
+the Schwarzwald Republic?	Schwarzwald Republic?
+Surely you recognize one	Ви, певно, впізнаєте хоч один
+of my esteemed titles.	із моїх поважних титулів.
+Nope, I don't know you.	Ні, я вас не знаю.
+You're Morris Poe?!	Ви Morris Poe?!
+You don't...?	Не знаєте...?
+But I'm a famous hero.	Але ж я знаменитий герой.
+Children look up to me	Діти рівняються на мене
+and wish they'd grow	й мріють вирости
+up to be as smart as me.	такими ж розумними, як я.
+I'm famouser than	Я знаменитіший
+that. A household name	за це. Моє ім'я на вустах
+even. I've got a sterling	у кожного. У мене бездоганна
+public image, how could	репутація, як ви могли
+you never have heard of me...?	ніколи про мене не чути...?
+Kidding? Ha ha!	Жартую? Ха-ха!
+Look at these keen,	Погляньте в ці гострі,
+deductive and deeply	проникливі й глибоко
+analytical eyes and	аналітичні очі
+tell me I'm joking.	й скажіть, що я жартую.
+Whoa, those ARE keen eyes.	Ого, очі справді гострі.
+Okay. You're joking.	Гаразд. Ви жартуєте.
+Yes, this sharp,	Так, цей гострий,
+penetrating, yet	пронизливий і водночас
+highly intelligent gaze	надзвичайно розумний погляд
+belongs to the world	належить світовому
+detective and crime	детективові й борцеві зі
+fighter, Morris Poe!	злочинністю, Morris Poe!
+Golly, Morris Poe?!	Ну й ну, Morris Poe?!
+Never heard of...?	Ніколи не чув...?
+Impossible! If there are	Неможливо! Якщо є
+two things I hate more	дві речі, які я ненавиджу більше
+than crime, they would be	за злочини, то це
+dishonesty... And rejection	нечесність... І відмови
+from beautiful women.	від гарних жінок.
+When you get over your	Коли подолаєте свою
+sense of pride and gain	гордість і трохи
+a little maturity, then we	подорослішаєте, тоді ми,
+might share an actual	може, справді
+conversation. Until then,	поговоримо. А доти
+you'll just have to grow up.	вам доведеться подорослішати.
+Hahahahahaah--Huh.	Ха-ха-ха-ха-ха--Хм.
+If there are two things	Якщо є дві речі,
+I hate more than criminals,	які я ненавиджу більше за злочинців,
+they would be sarcasm...	то це сарказм...
+And receiving fake phone	І фальшиві номери телефонів
+numbers from really cute girls.	від справді милих дівчат.
+Yeah, you're no Don Juan.	Так, ви не Дон Жуан.
+Did you just--?!	Ви щойно--?!
+Ugh, you're the worst	Тьху, ви найгірший тип
+type of person, you know that?	людей, знаєте?
+I think it's too late to	Гадаю, вибачатися
+apologize. Why would you	вже пізно. Чому ви
+treat someone of my stature	ставитеся до людини мого рівня
+with such caustic sarcasm?!	з таким уїдливим сарказмом?!
+What excuse could possibly	Що може виправдати
+exonerate your behavior?!	вашу поведінку?!
+I... I was intimidated...	Я... Я розгубився...
+It's how I treat all losers.	Я так ставлюся до всіх невдах.
+Of course: intense feelings	Звісно: сильне почуття
+of awe and fear of my vast	благоговіння й страху перед моїм
+intellect would result in that	величезним розумом призвело до такої
+kind of deviant behavior. I'll	відхиленої поведінки. Доведеться,
+have to forgive you, I suppose.	мабуть, вам пробачити.
+Morris Poe, a loser?	Morris Poe — невдаха?
+Such defamatory remarks	Такі наклепницькі слова
+cannot be forgiven, no	не можна пробачити, хоч
+matter how unfounded	якими безпідставними
+and groundless they are!	й необґрунтованими вони не були!
+Hahaha, oh, that's	Ха-ха-ха, о, це
+funny. Wait. You're...	смішно. Стривайте. Ви...
+You're really leaving.	Ви справді йдете.
+N-no, come baaaack!	Н-ні, поверні-і-і-іться!
+How did I know?	Як я дізнався?
+Elementary, my friend.	Елементарно, мій друже.
+There was an abundance	Підказок було
+of clues for me to make	вдосталь, щоб зробити
+that sort of simple deduction.	такий простий висновок.
+Hello...?	Агов...?
+Oh, this is embarassing.	Ох, як ніяково.
+I can't believe I'm getting	Не віриться, що мене
+the silent treatment...	ігнорують...
+Yes, I know it's	Так, знаю, важко
+difficult to believe that	повірити, що вам
+you would be fortunate	так пощастило стояти
+enough to stand in the	тут,
+presence of genius. Now,	перед генієм. А тепер
+you must be wondering...	вам, мабуть, цікаво...
+Um, wondering what?	Е-е, що цікаво?
+You're wondering,	Вам цікаво:
+"How in the world	"Як же мені стати
+can I be as brilliant	таким блискучим,
+as Morris Poe, the	як геніальний детектив
+genius detective?"	Morris Poe?"
+First, I think it's fair	Спершу, гадаю, чесно буде
+to let you know that it's	вам сказати, що це
+an impossible dream. Men like	нездійсненна мрія. Такі, як
+myself only arise in this world	я, народжуються у світі
+perhaps once every generation.	хіба що раз на покоління.
+I'm sorry, but don't give up!	Вибачте, але не здавайтеся!
+Now, you can try to reach	Ви можете спробувати досягти
+a level of intelligence that	рівня інтелекту,
+is comparable to my own by	порівнянного з моїм,
+joining the Young Detective's	вступивши до Клубу юних
+Club. To become a member, you just need one essential article.	детективів. Щоб стати членом, потрібна лише одна обов'язкова річ.
+Yes, you will need the	Так, вам знадобиться
+^0000FFRenown Detective's Cap^000000!	^0000FFRenown Detective's Cap^000000!
+Luckily, I'm giving them	На щастя, я роздаю їх
+away for a relatively small	за відносно невелику
+material cost, but you must	плату матеріалами, але поспішайте,
+hurry while supplies last.	доки не скінчилися.
+Simply bring me	Просто принесіть мені
+But first, let me warn you	Але спершу попереджаю:
+not to bring a ^FF0000slotted Bucket	не приносьте ^FF0000Bucket
+Hat with a card compounded to	Hat зі слотом і вставленою
+it, or any upgraded Bucket Hats. I'm not responsible for any	картою чи заточені Bucket Hat. Я не відповідаю за
+loss resulting from that.	втрати через це.
+those items! There are	ці предмети! Лишилося
+only 20,000,000 Renown	всього 20,000,000 Renown
+Detective Caps left!	Detective Cap!
+Once they're gone,	Щойно вони скінчаться,
+they'll be extinct!	вони зникнуть назавжди!
+So, did you want to	Тож ви хотіли
+buy, er, receive this	купити, е-е, отримати це
+and become an honored	й стати почесним
+member of the Young	членом Клубу юних
+Detective's Club?	детективів?
+Now, if you have only	Отже, якщо у вас лише
+1 Bucket Hat, we can begin.	1 Bucket Hat, можемо починати.
+Young Detective's Club... Salute! 	Клуб юних детективів... Салют!
+Salute.	Салют.
+Whatever...	Та байдуже...
+Great, done like a pro!	Чудово, як справжній профі!
+Now, I need to check your	А тепер мені треба перевірити ваш
+fee--I mean qualifications.	внесок — тобто кваліфікацію.
+Let's see now, I need to	Подивімося, мені треба
+look through your Inventory...	переглянути ваш інвентар...
+Wait. You don't have	Стривайте. У вас
+enough Magnifiers. You	недостатньо Magnifier. Ви ж
+do want to join this club,	хочете вступити до клубу,
+don't you? Did you need to	правда? Вам треба
+hear the requirements again?	ще раз почути вимоги?
+^333333*Sigh*^000000 You need	^333333*Зітхає*^000000 Вам потрібно
+Now, remember everything	А тепер запам'ятайте все,
+that you need this time, okay?	що потрібно цього разу, гаразд?
+I'll be waiting to welcome	Я чекатиму, щоб привітати
+you into the elite ranks of 	вас в елітних лавах
+the Young Detective's Club.	Клубу юних детективів.
+Great, that's everything!	Чудово, це все!
+Welcome to the club! Here's	Ласкаво просимо до клубу! Ось
+your Renown Detective's Cap,	ваш Renown Detective's Cap,
+so wear it with pride as you	носіть його з гордістю,
+take an active part in our club's	беручи активну участь у діяльності
+activities and promotion!	й просуванні нашого клубу!
+Wait, promotion?	Стривайте, просуванні?
+Of course, isn't it obvious?	Звісно, хіба не очевидно?
+As a member, one of your duties	Як член клубу, ви маєте
+will be to sing accolades of this club so that more members	вихваляти цей клуб, щоб більше людей
+will join and earn their own	вступали й отримували власні
+Renown Detective's Caps.	Renown Detective's Cap.
+Huh. You just failed	Хм. Ви щойно провалили
+the "Test of Respect."	"Іспит на повагу."
+You don't deserve the	Ви не заслуговуєте на
+honor of wearing the	честь носити
+Renowned Detective's Cap!	Renowned Detective's Cap!
+Have you come to me	Ви прийшли до мене,
+in order to obtain another	щоб отримати ще один
+Renown Detective's Cap?	Renown Detective's Cap?
+I realize that such a stylish	Розумію, такий стильний
+headgear is in high demand.	головний убір дуже затребуваний.
+As a proud member of	Як гордий член
+the Young Detective's Club,	Клубу юних детективів,
+did you bring everything	ви принесли все,
+you need in order to earn	що потрібно, щоб отримати
+a Renown Detective's Cap?	Renown Detective's Cap?
+I'm not sure~	Не певен~
+What...?! Every good	Що...?! Кожен добрий
+detective must have a	детектив повинен мати
+photographic memory	фотографічну пам'ять
+and be able to recall	й пам'ятати
+minute details in order	найдрібніші деталі, щоб
+to crack the case.	розкрити справу.
+Now let me just	А тепер дайте я
+check to see if you	перевірю, чи ви
+brought everything...	все принесли...
+Great! You've just qualified	Чудово! Ви щойно отримали право
+to own yet another Renowned	володіти ще одним Renowned
+Detective's Cap. Congratulations! Now, let me collect all of these	Detective's Cap. Вітаю! А тепер дайте я заберу всі ці
+goods and zeny from you...	товари й zeny...
+Hahaha! It's what	Ха-ха-ха! Саме цього
+I expect from one of	я й чекаю від
+our Junior Gold Members!	наших Junior Gold Members!
+How does it feel like to be	Як воно — бути
+the cream of the cream of	вершками вершків
+the crop? Great, isn't it?	еліти? Чудово, правда?
