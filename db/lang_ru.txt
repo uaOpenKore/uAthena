@@ -108957,3 +108957,303 @@ Well I got this far, I'll hear you out.	Ну, раз я уже дошёл сюда, выслушаю.
 That's too bad. You are the only adventurer that I ever told this much. I guess I can't do much about it. Come back to me when you change your mind.	Жаль. Ты единственный искатель приключений, кому я столько рассказал. Наверное, ничего не поделаешь. Возвращайся, когда передумаешь.
 Great. That's a deal. First, I thank you for this favor. I hope that home tree will have many blessings.	Отлично. Договорились. Прежде всего спасибо за услугу. Пусть родовое древо получит много благословений.
 The reason why Hiel was researching rift fragments is because he has the same goal as I do. ^000099He wants to resolve things by directly meeting the Laphines of the past by transcending the space-time continuum.^000000	Hiel исследовал осколки разлома, потому что у него та же цель, что и у меня. ^000099Он хочет всё решить, встретившись с Laphine прошлого напрямую, преодолев пространство и время.^000000
+For me, it is to find out the truth about history and for Hiel, it is to obtain one of the limited copies of the interior architectural planning of home tree.	Для меня — узнать правду об истории, а для Hiel — заполучить один из немногих экземпляров планов внутреннего устройства родового древа.
+Somehow, it feels like Hiel's goal is different.	Почему-то кажется, что цель Hiel другая.
+Let him be. He's an engineer, so he has that passion only engineers have. While he sometimes lacks the sense of conventionality, but his ability as an engineer is considered outstanding.	Пусть себе. Он инженер, так что у него страсть, присущая только инженерам. Ему порой не хватает чувства общепринятого, но как инженера его считают выдающимся.
+^000099Well, even a person like you are far from the normal Laphines, aren't you...? The thought just crosses my mind.^000000	^000099Ну, даже такой, как ты, далёк от обычных Laphine, разве нет...? Просто мелькнула такая мысль.^000000
+While we were talking about history this way, I bet the guy figured out dozens of ways to operate through and apply the dimensional rift.	Пока мы вот так говорили об истории, тот парень, уверен, придумал десятки способов работать с пространственным разломом и применять его.
+He might be already talking about the engineering manual with the Laphines of the past.	Может, он уже обсуждает инженерное руководство с Laphine прошлого.
+Since we're talking about this...	Раз уж мы об этом заговорили...
+You're here.	Ты здесь.
+Yes, did Hiel's research find good outcome?	Да, исследования Hiel дали хороший результат?
+Tell him about the things that happened.	Рассказать ему, что случилось.
+Yes, I see.	Да, понятно.
+As expected, the sacrifices of Etran and Robert, two young Donas, built this Eclage. Now it's for certain that the official history is recorded incorrectly.	Как и следовало ожидать, Eclage построен на жертвах Etran и Robert, двух молодых Dona. Теперь наверняка известно, что официальная история записана неправильно.
+Oh, wait... The two friends reunited together again, right?	О, погоди... Двое друзей снова воссоединились, да?
+That I am not sure.	В этом я не уверен.
+I'm sure they would sometime soon, right?	Уверен, когда-нибудь вскоре так и будет, правда?
+Yes, I guess we wouldn't know that at this point.	Да, наверное, сейчас мы этого не знаем.
+Well, I guess that doesn't matter anymore!	Ну, наверное, это уже не важно!
+I feel like I accomplished something truly significant! Shall we sing?!	Чувствую, что я сделал что-то по-настоящему значимое! Может, споём?!
+^000099I can see Etran's face through Clever's smile. This must be from the joy he's feeling.^000000	^000099В улыбке Clever я вижу лицо Etran. Наверное, это от радости, которую он испытывает.^000000
+Thank you for hearing me out all this time. Thanks to you, after my release from prison, I have much to record into the history with full confidence. In return, I will pray for home tree's blessings.	Спасибо, что всё это время меня выслушивал. Благодаря тебе после выхода из тюрьмы мне будет что уверенно записать в историю. Взамен я буду молиться о благословении родового древа.
+^000099Upon receiving the blessings to home tree from Clever, you gained experience points and job experience points.^000000	^000099Получив от Clever благословение родового древа, ты получил опыт и опыт профессии.^000000
+^000099Clever is diligently transcribing things on paper.^000000	^000099Clever усердно что-то переписывает на бумагу.^000000
+It is said that the leaves from home tree have the length X with the average m and standard deviation of 4. If P(m<X<a)=0.3413 ... (Mumble mumble)	Говорят, что листья родового древа имеют длину X со средним m и стандартным отклонением 4. Если P(m<X<a)=0.3413 ... (Бормочет-бормочет)
+^0000ffIt doesn't look like I'll understand anything he says. Let's get out of here.^000000	^0000ffКажется, я ничего из его слов не пойму. Пойдём отсюда.^000000
+Hmm? What brings a human traveler to my room? This is not a room that anyone can enter.	Хм? Что привело человека-странника в мою комнату? Сюда не каждый может войти.
+I was referred to meet you here.	Меня направили к тебе.
+Oh~ Someone referred you to me? Who was it? You better make sense, or I'll be sure to kick you out.	О~ Кто-то тебя ко мне направил? Кто? Лучше говори что-нибудь толковое, а то непременно выгоню.
+Oh really? Give me a minute. I'm going to wrap up what I am doing and come back.	О, правда? Дай минутку. Закончу, что делаю, и вернусь.
+I don't know that person! Aren't you suspicious!	Я не знаю этого человека! Разве ты не подозрительный!
+I don't really believe that you could have a normal conversation with the socially inept Clever, but I'll at least give you the benefit of the doubt. So, what did he tell you?	Не очень верится, что с нелюдимым Clever можно нормально поговорить, но дам тебе хотя бы шанс. Так что он тебе сказал?
+Forget this conversation.	Забудь этот разговор.
+How uninteresting. I'm busy so why don't you go on your way.	Как неинтересно. Я занят, так что иди своей дорогой.
+I don't have much interest in the rumors about the royalty here.	Меня не особо интересуют слухи о здешней знати.
+I don't even know how this gossip is going to useful for me. Is this all you talked about with Clever?	Даже не знаю, как эта сплетня мне пригодится. Это всё, о чём ты говорил с Clever?
+The current name of the assistant chief of staff is not real?	Нынешнее имя заместителя руководителя аппарата не настоящее?
+I mean, even so, how does that matter to me? I'd rather just continue my research.	Ну, даже если так, мне какое дело? Я лучше продолжу исследование.
+Hoh~ You really know how to find an interesting topic. As Clever may have told you, I have in my room a fragment of the dimensional rift.	Хо~ Ты правда умеешь найти интересную тему. Как, наверное, сказал тебе Clever, в моей комнате есть осколок пространственного разлома.
+^000099Hie, super excited, showed me a weird container filled with rubble and talked on and on for 30 minutes.^000000	^000099Hie, ужасно возбуждённый, показал мне странный контейнер, полный обломков, и тараторил 30 минут.^000000
+^000099This is... irritating on a different level from Clever. I have to somehow stop his nonstop talking...^000000	^000099Это... раздражает совсем иначе, чем Clever. Нужно как-то остановить его безостановочную болтовню...^000000
+Ask about using the rift	Спросить, как использовать разлом
+Ask how the fragment was obtained	Спросить, как добыт осколок
+So what can you do with this?	Так что с этим можно делать?
+Well, I am working on figuring that out. The past and the future. I just know for sure that you can trascend the conception of space and overcome the dimensional barriers.	Ну, именно это я и выясняю. Прошлое и будущее. Я лишь наверняка знаю, что можно преодолеть понятие пространства и перейти границы измерений.
+If you can operate the rift fragment properly, it would not be very hard to meet ^000099historical figures of the past^000000.	Если правильно управлять осколком разлома, встретить ^000099исторических личностей прошлого^000000 будет не слишком сложно.
+Not too long ago, there was a huge dimensional rift. Although, lots of Laphine soldiers are regulating the area now.	Не так давно здесь был огромный пространственный разлом. Хотя сейчас ту местность охраняет много солдат-Laphine.
+Very briefly, for research purposes, they allowed access to the area. That's when I slipped one for myself.	Ненадолго, для исследований, туда пустили. Тогда я и прихватил один себе.
+Of course, if this is discovered, I would immediately be jailed. So please don't let anyone else know.	Конечно, если это обнаружат, меня сразу посадят. Так что, пожалуйста, никому не говори.
+Hmm... (Deflate...)	Хм... (Сникает...)
+Why are you getting down on yourself?	Чего ты так упал духом?
+You see, I tried everything possible. Haha... This rift fragment won't listen to me at all. It is essentially void of any reaction.	Понимаешь, я перепробовал всё возможное. Ха-ха... Этот осколок разлома меня совсем не слушается. Никакой реакции.
+What I really desire is to witness with my own eyes the kind of chemical reaction given off by this metaphysical thing.	На самом деле я хочу своими глазами увидеть, какую химическую реакцию даёт эта метафизическая вещь.
+But it's not like I have the necessary resources or information... (Mumble mumble)	Но ведь у меня нет нужных ресурсов или сведений... (Бормочет-бормочет)
+^000099This guy's mood swings are insane!^000000	^000099У этого типа безумные перепады настроения!^000000
+^000099How does someone get so depressed so quickly?! ^000000	^000099Как можно так быстро впасть в уныние?! ^000000
+I heard that you human beings have succeeded in combining the right materials to create a reaction with the rift fragment. Is that true?	Я слышал, что вам, людям, удалось соединить нужные материалы и вызвать реакцию с осколком разлома. Это правда?
+That's how I got here.	Так я сюда и попал.
+I guess those cats were right.	Наверное, те коты были правы.
+Cats?	Коты?
+Guys who regarded themselves as former cat merchants came by here to sell books containing the knowledge of Midgard humans.	Сюда приходили типы, называвшие себя бывшими котами-торговцами, продавать книги со знаниями людей Midgard.
+At that time, they told me that they knew the contents of humans' rift experiments, so I called them liars and kicked them out.	Тогда они сказали, что знают содержание человеческих экспериментов с разломом, так что я назвал их лжецами и выгнал.
+Cats don't mess around with money.	Коты с деньгами не шутят.
+Oh, is that right? I guess what they said was true. I'm really sorry to ask you this favor, but would you mind retrieving that information from them?	О, вот как? Наверное, они говорили правду. Мне очень неудобно просить, но не мог бы ты узнать у них эти сведения?
+I would like to go myself, but as you can see, I have to continue my research... And... (Fidget fidget)	Я бы и сам пошёл, но, как видишь, должен продолжать исследование... И... (Ёрзает-ёрзает)
+Oh, are you here to help me out? I guess what they said was true. I'm really sorry to ask you this favor, but would you mind retrieving that information from them?	О, ты пришёл мне помочь? Наверное, они говорили правду. Мне очень неудобно просить, но не мог бы ты узнать у них эти сведения?
+Hmm, I'd like to, but I'm busy myself...	Хм, хотел бы, но я и сам занят...
+Sure, I'll go check it out.	Конечно, пойду проверю.
+Oh... I guess it was too much to ask for. That's too bad then.	О... Наверное, я слишком многого прошу. Тогда жаль.
+Wow wow! Thank you so much! I'll return the favor by operating it together when the experiments are complete! In the meantime, I'll start preparing for material combination!	Ого-ого! Огромное спасибо! Отплачу тебе, когда эксперименты завершатся, — запустим его вместе! А тем временем начну готовиться к соединению материалов!
+Cat merchants are stationed at various places in El Dicastes which is far east of Mora village. I am not exactly sure which of those really have that information...	Коты-торговцы стоят в разных местах El Dicastes, далеко на восток от деревни Mora. Не знаю точно, у кого из них правда есть эти сведения...
+Did you find something out?	Ты что-то узнал?
+Tell him about the materials necessary.	Рассказать ему о нужных материалах.
+I see, both Dark Debris and Gem Stone are unfamiliar to me. Could it be that my work was just impossible to begin with...?	Понятно, и Dark Debris, и Gem Stone мне незнакомы. Неужели моя работа с самого начала была невозможна...?
+I see, I guess changing the very physics is an impossible thing...	Понятно, наверное, изменить саму физику невозможно...
+Would you do that for me?? If so, I have nothing more to ask!	Ты сделаешь это для меня?? Если так, мне больше ничего не нужно!
+Ooo, so this is what is called Dark Debris. I'm so glad that I can continue my experiments.	О-о-о, так вот что зовётся Dark Debris. Как я рад, что могу продолжить эксперименты.
+I didn't say that I'd just give them to you.	Я не говорил, что просто их тебе отдам.
+Give the materials to him.	Отдать ему материалы.
+How ruthless... Saying that he won't give them after showing them to me.	Как жестоко... Показал мне, а потом говорит, что не отдаст.
+Wow~ This will be a big step forward in the scientific progress among the Laphines. I pray for your home tree's blessings.	Ого~ Это будет большой шаг вперёд для науки среди Laphine. Молюсь о благословении твоего родового древа.
+^000099Upon receiving Scientist Hiel's blessings to home tree, you gained experience points and job experience points.^000000	^000099Получив от учёного Hiel благословение родового древа, ты получил опыт и опыт профессии.^000000
+Wait, but where is the material you are talking about? I don't see it.	Погоди, а где тот материал, о котором ты говоришь? Я его не вижу.
+Hmm... But this is very strange. I arranged them exactly the way it says on the documents, but why isn't there any reaction?	Хм... Но это очень странно. Я разложил их точно так, как написано в документах, но почему нет реакции?
+Hmm. Is it this way? No, that's not it. Is it this way? Okay here. We'll put this guy over here. And there.	Хм. Вот так? Нет, не то. Вот так? Ладно, сюда. Этого положим сюда. И туда.
+Ahh~ Why isn't this working! You, you have to react when I place you like this!! Ahh nothing is working! Whoa, it slipped from my hand! (CLASH)	А-а~ Почему не работает! Ты, ты должен реагировать, когда я тебя так кладу!! А-а, ничего не выходит! Ой, выскользнуло из рук! (ДЗЫНЬ)
+^000099Hiel, moving wildly for lack of reaction, dropped the Dark Debris to the floor. At this rate, it might shatter...^000000	^000099Hiel, бешено мечась из-за отсутствия реакции, уронил Dark Debris на пол. Так он может и разбиться...^000000
+I grabbed it before it dropped to the floor.	Я поймал его, прежде чем он упал на пол.
+Hey, how can you handle something like this so carelessly! This is hard to find!	Эй, как можно так небрежно с таким обращаться! Это трудно найти!
+Ok, let's say that you restore home tree first. Then what? What are you going to do about all of the energy it's going to suck from the land?	Ладно, допустим, ты сначала возродишь родовое древо. А дальше? Что ты будешь делать со всей энергией, которую оно высосет из земли?
+You might be right. To restore home tree, we will probably need a life force that is beyond our imagination. But even so, home tree must be revived.	Может, ты и прав. Чтобы возродить родовое древо, нам, наверное, понадобится немыслимая жизненная сила. Но даже так родовое древо должно возродиться.
+Then what are you going to do about all the other living creatures? The land might grow barren for at least decades, or even centuries. Are things aside from home tree not even considered living?	А что тогда будет с остальными живыми существами? Земля может опустеть как минимум на десятилетия, а то и на века. Разве всё, кроме родового древа, даже не считается живым?
+Even if you sustain other life forms, it won't be for long without home tree. We have to tolerate the immediate losses. Don't you know that, Etran?!	Даже если сохранить другие формы жизни, без родового древа они долго не продержатся. Мы должны смириться с немедленными потерями. Разве ты этого не знаешь, Etran?!
+Sure, it would be easy to restore the land after we revive home tree!	Конечно, после возрождения родового древа восстановить землю будет легко!
+But do we even have the right to let all other life forms die while we wait until home tree revives?	Но имеем ли мы вообще право дать погибнуть всем другим формам жизни, пока ждём возрождения родового древа?
+I don't think anyone has that right! No one!	Не думаю, что у кого-то есть такое право! Ни у кого!
+You are dreaming big, Etran. In any case, this isn't something that we can solve by arguing. I'm going to follow the decision of the Elder Assembly.	Ты слишком мечтательный, Etran. Как бы там ни было, спором этого не решить. Я буду следовать решению Совета старейшин.
+Did you see that just now?! The weird sounds. Ahhh~ I'm an engineer who does not believe in spiritual things. Is it because I haven't studied enough? How could there be such an illogical occurrence?!	Ты только что это видел?! Эти странные звуки. А-а-а~ Я инженер, который не верит в потустороннее. Неужели я мало учился? Как могло случиться что-то настолько нелогичное?!
+Tell him what was seen.	Рассказать ему, что видел.
+Yes, what I heard was the same. I don't know what that was. And I never heard anything about reviving a home tree.	Да, я слышал то же самое. Не знаю, что это было. И никогда не слышал ничего о возрождении родового древа.
+Ok, there's no other way. If it's not of our imagination, we have to confirm it again to identify what that sound really was. We have to make sure that it's just just some hallucinations.	Ладно, другого выхода нет. Если это не наше воображение, нужно проверить ещё раз и выяснить, что это был за звук. Нужно убедиться, что это не просто галлюцинации.
+^000099Hiel took more time to rethe arrangements = but the rift fragment did not react to any of his movements.^000000	^000099Hiel дольше перекладывал всё, но осколок разлома не реагировал ни на одно его движение.^000000
+I don't think this is anything spiritual, but rather a moment from the past.	Не думаю, что это что-то потустороннее, скорее миг из прошлого.
+Do you have an idea of whose those voices may be?	Ты догадываешься, чьи это могут быть голоса?
+No, no, I have no historical knowledge. But I do have a friend who is truly an expert in that field. He's also the person you met recently.	Нет-нет, я не разбираюсь в истории. Но у меня есть друг, настоящий знаток в этой области. Ты тоже недавно с ним встречался.
+Oh... You don't mean Clever..?	О... Ты же не о Clever..?
+Yeah, that's him. He really has problems with his social skills that left him in prison. In historical knowledge, he is truly unparallel.	Да, о нём. Из-за проблем с общением он оказался в тюрьме. Но в исторических знаниях ему правда нет равных.
+If you want to figure out more about the content of that dialogue, it would be better to go and ask him. In the meantime, I'll analyze the arrangement of this.	Если хочешь больше узнать о содержании того разговора, лучше пойти и спросить его. А я тем временем проанализирую эту раскладку.
+If you would like to find out more about the dialogue heard in the reaction, go talk to Clever in prison. He is far better than I am in that field.	Если хочешь больше узнать о разговоре, услышанном во время реакции, поговори с Clever в тюрьме. В этой области он гораздо лучше меня.
+While you are gone, I tried constructing a portable rift reactor, but I think there is a slight problem.	Пока тебя не было, я попробовал собрать портативный реактор разлома, но, кажется, есть небольшая проблема.
+A slight problem?	Небольшая проблема?
+Who in the world are you! How are you looking just like me? Answer me! Are you an imposter established by the Elder Assembly to be used after assassinating me?!	Кто ты, чёрт возьми, такой! Почему ты выглядишь точь-в-точь как я? Отвечай! Ты самозванец, которого Совет старейшин подготовил, чтобы подменить меня после убийства?!
+Excuse me, please calm down and listen to me. My name is Hiel and the Elder Assembly no longer exists in the world.	Простите, успокойтесь и выслушайте. Меня зовут Hiel, и Совета старейшин в мире больше не существует.
+You see... This is very complicated to explain... Where do I start...	Понимаете... Это очень сложно объяснить... С чего же начать...
+^000099A Dona that looks surprisingly similar to Hiel (^990000Although he seems so much more dignified...^000099) is holding Hiel by his collar. Who could that Dona be?^000000	^000099Dona, на удивление похожий на Hiel (^990000Хотя он кажется гораздо величественнее...^000099), держит Hiel за воротник. Кто бы мог быть этот Dona?^000000
+I'm sorry, but who are you?	Простите, а вы кто?
+My name is ^000099Robert^000000.	Меня зовут ^000099Robert^000000.
+I am a high-level Laphine Life Restorer. How are you related to this look-alike of mine?	Я Laphine высокого уровня, Восстановитель жизни. Как ты связан с этим моим двойником?
+^000099Robert?... Is this the Life Restorer whose sillouette I've been seeing all this time?^000000	^000099Robert?... Неужели это тот Восстановитель жизни, чей силуэт я всё это время видел?^000000
+Explain the situation until now.	Объяснить ситуацию до сих пор.
+Hmm, this is very difficult for me to comprehend. So you are saying that you are from thousands of years away? My head is beginning to hurt.	Хм, мне очень трудно это постичь. То есть вы из времён за тысячи лет отсюда? Голова уже болит.
+Yes, but if I were to let you know another thing...	Да, но если сказать вам ещё одно...
+The engineer scientist Hiel and Sir Robert are very similar in appearance, but the way he carries himself is extremely different. So please refrain yourself from stating that the two look alike. It hurts me to listen.	Инженер-учёный Hiel и господин Robert очень похожи внешне, но держатся совсем по-разному. Так что, пожалуйста, не говорите, что они похожи. Мне больно это слышать.
+I thought I was looking into a mirror.	Я думал, что смотрю в зеркало.
+To hear that we are so different in quality, I am quite offended... At any rate, let me explain the current situation.	Слышать, что мы такие разные по качеству, довольно обидно... Как бы там ни было, позвольте объяснить нынешнюю ситуацию.
+^000099Hiel added his explanation of his research up to now. Robert seemed to follow most of the story.^000000	^000099Hiel добавил объяснение своих исследований до сих пор. Robert, похоже, понял большую часть истории.^000000
+That's the basic gist. Anyways, I'm having trouble remaining calm. I can't believe you, Sir Robert, really existed.	Вот основная суть. Как бы там ни было, мне трудно сохранять спокойствие. Не верится, что вы, господин Robert, правда существовали.
+You are like a legend to all engineering scientists. It's almost difficult to believe a person like you existed in the past.	Для всех инженеров-учёных вы как легенда. Почти не верится, что такой человек жил в прошлом.
+It's just so incredible how you were able to construct home tree in its amazing form by amalgamating the life and the setting.	Просто невероятно, как вам удалось создать родовое древо в его удивительной форме, соединив жизнь и среду.
+home tree... I can't believe it grew back... It was nearly an impossible task. It has restored to its full form in the future of thousands of years later?	Родовое древо... Не могу поверить, что оно выросло снова... Это была почти невыполнимая задача. Оно полностью восстановилось в будущем, через тысячи лет?
+It's true. I can show it to you if you'd like.	Это правда. Могу показать, если хотите.
+I thought it was impossible. In the end, it actually succeeded in the future. Please take me to home tree immediately! If you lied to me, I won't let you off easy.	Я думал, это невозможно. В итоге в будущем всё удалось. Немедленно ведите меня к родовому древу! Если солгали — легко не отделаетесь.
+His personality is like fire. If you would like to lead the way to home tree, please exit this place and go to the center of the plaza.	Характер у него огненный. Если хочешь проводить его к родовому древу, выйди отсюда и иди к центру площади.
+Hmm... I think this is the problematic area here. Darn, I should have had studied more.	Хм... Кажется, проблема именно здесь. Чёрт, надо было больше учиться.
+Robert disappeared during the conversation.	Robert исчез посреди разговора.
+Oh, that error. Hoh... Oh no! It's a problem that I did not anticipate.	О, та ошибка. Хо... Ой, нет! Проблема, которую я не предусмотрел.
+That sounds very risky...	Звучит очень рискованно...
+Ahahhaa, no, it's not like that. I just found out a few minor problems while operating the portable rift reactor.	А-ха-ха, нет, ничего такого. Я просто обнаружил несколько мелких проблем во время работы портативного реактора разлома.
+This thing is made portable, so the output is not very strong. In other words, the range of reaction is very limited.	Это устройство портативное, так что мощность небольшая. Иначе говоря, радиус реакции очень ограничен.
+To find Sir Robert, this machine's chronological frequency is set at the time right when we encountered him. We will be able to meet him many times over.	Чтобы найти господина Robert, хронологическая частота этой машины настроена именно на тот момент, когда мы его встретили. Мы сможем встречаться с ним сколько угодно.
+The only problem is that... it has to be at a designated location.	Единственная проблема в том... что это должно быть в определённом месте.
+Does that mean it can't be at any other location?	То есть ни в каком другом месте нельзя?
+I think so, according to my estimation. Entities with life cannot communicate beyond the range of this reactor while inanimate objects are not affected the same way.	Думаю, да, по моим оценкам. Живые существа не могут общаться за пределами радиуса этого реактора, а на неживые предметы это так не действует.
+^000099(Holding up a very worn out pen)^000000 The pen that Sir Robert was using is still here as proof even though we lost contact with him.	^000099(Поднимая очень потёртую ручку)^000000 Ручка, которой пользовался господин Robert, до сих пор здесь как доказательство, хотя мы и потеряли с ним связь.
+^000099When did he steal that... ^000000	^000099Когда он успел её стащить... ^000000
+Then could we also meet his contemporary, Etran?	Тогда, может, мы встретим и его современника, Etran?
+Theorectically, we could. However, we have to go to the location where he may have been. No matter how many times we operate this reactor here, we can only meet Robert.	Теоретически — да. Но нужно пойти туда, где он мог быть. Сколько ни включай реактор здесь, встретим только Robert.
+We could expand this machine's output to increase the range, but at this time it's not possible. We can't do much else for now.	Можно усилить мощность машины, чтобы увеличить радиус, но сейчас это невозможно. Пока что больше ничего не поделаешь.
+I see, that's too bad.	Понятно, жаль.
+Would you let me see that reactor for a minute?	Можно мне на минутку взглянуть на тот реактор?
+I don't know how long it will take. It would be difficult to meet Etran and Robert simultaneously for now.	Не знаю, сколько это займёт. Пока что встретить Etran и Robert одновременно будет трудно.
+You are not thinking of taking this out to Bifrost, are you? I think you are taking things too far. It's probably too dangerous.	Ты же не думаешь вынести это в Bifrost? Кажется, ты заходишь слишком далеко. Это, наверное, слишком опасно.
+I am a person who made it all the way here alive and well.	Я добрался аж сюда живым и здоровым.
+Don't you want to test out your theory?	Разве тебе не хочется проверить свою теорию?
+No, I'm not worried about you. I'm worried that this precious reactor will break.	Нет, я не за тебя волнуюсь. Я волнуюсь, что этот драгоценный реактор сломается.
+Who's worrying about you?	Кто за тебя волнуется?
+(It is so obvious that Hiel is genuinely in a dilemma)	(Так очевидно, что Hiel искренне колеблется)
+Surely, it is dangerous. But what you're saying is right. The engineer's blood that runs through me wants to test this machine out.	Конечно, это опасно. Но ты говоришь правильно. Инженерная кровь, что течёт во мне, хочет испытать эту машину.
+Arg. Well, it can't be helped! Please be careful with this! While I do have a spare, that's the only one with the correct chronological frequency settings!	Эх. Что ж, ничего не поделаешь! Пожалуйста, осторожно с ним! У меня есть запасной, но правильная хронологическая частота настроена только на этом!
+^000099Hiel's rift reactor was obtained. The energy from the reactor feels like it's channeling through the body.	^000099Получен реактор разлома Hiel. Кажется, энергия реактора течёт сквозь тело.
+You gained experience points and job experience points.^000000	Ты получил опыт и опыт профессии.^000000
+Please handle the reactor with care. That's the only one we can use at this time...	Пожалуйста, осторожно с реактором. Сейчас это единственный, которым мы можем пользоваться...
+Now the rift will react wherever you are at the speed of light. Also infinite data transfer is now made available. Ah, what should I call this?	Теперь разлом будет реагировать со скоростью света, где бы ты ни был. А ещё теперь доступна бесконечная передача данных. Ах, как бы это назвать?
+Can we obtain a leaf of home tree?	Можно ли достать лист родового древа?
+Huh? Even if the reactor were to be very capable, it can't possibly do something like creating a home tree leaf. That just couldn't be. This is merely a communicator.	А? Даже самый способный реактор не может создать лист родового древа. Это просто невозможно. Это лишь средство связи.
+Explain to him the promise made with Etran.	Объяснить ему обещание, данное Etran.
+Hmm, even so, that's very difficult. Any action that harms a home tree leaf is illegal in Eclage. The consequence is immediate exile.	Хм, даже так, это очень сложно. Любое действие, вредящее листу родового древа, в Eclage незаконно. Наказание — немедленное изгнание.
+Besides, dried up home tree leaves don't just drop to the ground, but transform into life energy and spread throughout the land. It's impossible to even pick them up as dried leaves.	К тому же засохшие листья родового древа не просто падают на землю, а превращаются в жизненную энергию и расходятся по земле. Подобрать их как сухие листья даже невозможно.
+Hmm... I wonder if there's a way.	Хм... Интересно, есть ли способ.
+Hmm...Hmm...	Хм...Хм...
+This is just a maybe.	Это лишь предположение.
+It won't be illegal if the creator of home tree himself hands you its leaf.	Это не будет незаконно, если создатель родового древа сам даст тебе его лист.
+You mean Robert?	Ты о Robert?
+That's right. I don't know why I didn't think of that earlier. If it's Robert who gives you the home tree leaf, it would be perfectly fine.	Именно так. Не знаю, почему я не подумал об этом раньше. Если лист родового древа даст тебе Robert, всё будет совершенно в порядке.
+Let's try channeling our way to Robert. Well... This isn't exactly to test out the machine's new functionality. (Hesitating)	Попробуем связаться с Robert. Ну... Это не совсем для того, чтобы испытать новую функцию машины. (Колеблется)
+I'll look for another way.	Я поищу другой способ.
+Let's try communicating with Robert.	Попробуем связаться с Robert.
+Hmm, that's too bad. If you are thinking of attacking home tree, it's way too dangerous. You'll just be jailed.	Хм, жаль. Если думаешь напасть на родовое древо, это слишком опасно. Тебя просто посадят.
+Alright!! Awesome, awesome!	Ладно!! Отлично, отлично!
+Now, shall we start our communication? Place your hand on the reactor here.	Ну что, начнём связь? Положи руку сюда, на реактор.
+Focus on the rift reactor.	Сосредоточиться на реакторе разлома.
+It always feels like looking into a mirror whenever I meet Sir Robert...	Каждый раз, как встречаю господина Robert, будто смотрю в зеркало...
+Not in the least bit delightful...	Ничуть не радостно...
+I only met him twice, and I feel really familiar and somewhat nostalgic when I meet him. I don't know how to call it. It's just a very familiar feeling.	Я встречал его лишь дважды, а при встрече чувствую что-то очень знакомое и немного ностальгическое. Не знаю, как это назвать. Просто очень знакомое чувство.
+Oh, anyways, don't you lose your focus on the reactor. It is currently connecting.	О, как бы там ни было, не теряй сосредоточенности на реакторе. Сейчас идёт соединение.
+Hey hey~ Now it's almost complete.	Эй-эй~ Почти готово.
+The current range of this reactor surpasses Eclage and reaches Bifrost.	Нынешний радиус этого реактора выходит за пределы Eclage и достигает Bifrost.
+If I modify it a bit, I am sure I could even freely select the time point of interest.	Если немного его доработать, уверен, смогу даже свободно выбирать нужный момент времени.
+Etran wanted me to thank you on his behalf.	Etran просил поблагодарить тебя от его имени.
+Really? I'm glad... I would like to one day help Sir Etran and Sir Robert to reunite within this reactor.	Правда? Я рад... Когда-нибудь я хотел бы помочь господину Etran и господину Robert воссоединиться в этом реакторе.
+^000099Instantly, Hiel's smile reminded me of Robert. I must have been in the moment.^000000	^000099Улыбка Hiel на миг напомнила мне Robert. Наверное, я погрузился в момент.^000000
+Oh, hello~ I'm busy as usual, ahah.	О, привет~ Я, как всегда, занят, ага.
+I just came by to say hi.	Я просто зашёл поздороваться.
+Ask to modify Etran's necklace.	Попросить изменить кулон Etran.
+Please come anytime to use it. I made it to reach a variety of time channels, but I don't exactly know what will come of it myself.	Приходи когда угодно им воспользоваться. Я сделал его так, чтобы он достигал разных временных каналов, но сам точно не знаю, что из этого выйдет.
+You mean Sir Etran's keepsake? I could try to utilize a special magic power stone to imbue the desired effects, but it is an expensive material costing 10 Splendide Coins...	Ты о памятной вещи господина Etran? Могу попробовать вложить желаемые свойства с помощью особого магического камня силы, но это дорогой материал — 10 Splendide Coins...
+I guess I'll come back next time...	Наверное, приду в следующий раз...
+I have the necessary coins.	У меня есть нужные монеты.
+Sure, let me know when you have them ready. I'll imbue the desired effects.	Конечно, скажи, когда они будут. Я вложу желаемые свойства.
+Oh ok, then should we try imbuing the effects? This process isn't my specialty so I'm a bit nervous, but... hahaha...	О, ладно, тогда попробуем вложить свойства? Это не моя специализация, так что я немного нервничаю, но... ха-ха-ха...
+I'll do it next time~	Сделаю в следующий раз~
+Imbue Physical Ability	Вложить физическую силу
+Imbue Magical Ability	Вложить магическую силу
+Imbue Ranged Ability	Вложить дальнюю атаку
+Imbue Recovering Ability	Вложить восстановление
+Sure, let me know when you have them ready. I'll restore its effects.	Конечно, скажи, когда они будут. Я восстановлю его свойства.
+It looks like you don't have enough coins. I would like to take care of it for you, but the material is just way too expensive...	Похоже, тебе не хватает монет. Я бы охотно всё сделал, но материал слишком дорогой...
+You don't seem to carry Etran's keepsake with you right now.	Похоже, памятной вещи Etran сейчас у тебя нет.
+The effect was imbued successfully.	Свойство успешно вложено.
+Hmm, what else should I fix. I should have had studied more...	Хм, что бы ещё починить. Надо было больше учиться...
+^000099He is busy fighting against Ford. If no one stops this fight, it might be impossible to ever talk to him again.^000000	^000099Он занят дракой с Ford. Если никто не остановит эту драку, с ним, может, уже никогда не удастся поговорить.^000000
+Where did you find that canned food?	Где ты нашёл эти консервы?
+I got it for myself.	Я взял их себе.
+I brought it for you guys.	Я принёс их вам.
+You are a human being and you eat canned food? What are you doing?	Ты человек — и ешь консервы? Что ты делаешь?
+Shelby is looking away!! Ford doesn't miss this chance! (Pow pow)	Shelby отвернулся!! Ford не упускает момент! (Бац-бац)
+Ow~ This useless cat!!	Ой~ Никчёмный кот!!
+^000099The fight continues. If no one stops this fight, it might be impossible to ever talk to him again.^000000	^000099Драка продолжается. Если никто не остановит эту драку, с ним, может, уже никогда не удастся поговорить.^000000
+ should I really receive this from you?......	 мне правда взять это у тебя?......
+Forget it if you don't want it.	Забудь, если не хочешь.
+Yeah of course~	Да, конечно~
+Nah, I'm just kidding! Why would I?	Да нет, я шучу! С чего бы это?
+Alright. What is it that you want? Is it what you asked earlier, about dimensional rift fragment?	Ладно. Чего ты хочешь? Того, о чём спрашивал раньше, об осколке пространственного разлома?
+Ask about activating the rift fragment.	Спросить, как активировать осколок разлома.
+I see, that is what you wanted. It was really difficult to find out since even Midgard scientists try to keep the information away from everyone. Although the information itself was relatively simple compared to the security for it.	Понятно, вот чего ты хотел. Узнать было очень трудно, потому что даже учёные Midgard скрывают эти сведения от всех. Хотя сами сведения по сравнению с тем, как их охраняют, довольно простые.
+First, to activate the dimensional rift fragment, you need ^0000991 Dark Debris ^000000 to serve as a host. Since the fragment reacts with Moroq's body, you need something that at least resembles it.	Во-первых, чтобы активировать осколок пространственного разлома, нужен ^0000991 Dark Debris ^000000 как основа. Поскольку осколок реагирует на тело Moroq, нужно что-то хотя бы похожее на него.
+If you have Dark Crystal, you could exert a greater force, but I could not attain that combination method.	Если бы был Dark Crystal, можно было бы приложить большую силу, но способа такого соединения я не раздобыл.
+If I were to arrange all of the ingredients, you need ^0000991Dark Debris ^000000in addition to ^000099Red/Yellow/Blue Gemstones, 2 of each^000000.	Если перечислить все ингредиенты, нужны ^0000991Dark Debris ^000000, а также ^000099Red/Yellow/Blue Gemstones, по 2 каждого^000000.
+Why do you need gemstones?	Зачем нужны самоцветы?
+When you create a reaction with rift fragment with the Dark Debris as the host, the surrounding is placed under much metaphysical force. At that time, if you don't have something to offthat side effect = what would happen?	Когда вызываешь реакцию осколка разлома с Dark Debris в качестве основы, вокруг действует огромная метафизическая сила. Что случится, если тогда не будет ничего, что уравновесит этот побочный эффект?
+You probably have seen it before. Like the dimensional rift found in Morocc, the area surrounding it deteriorates. The sacrificial fodder to prevent that are the gemstones.	Ты, наверное, уже такое видел. Как с пространственным разломом в Morocc, местность вокруг приходит в упадок. Жертвенный материал, который этому препятствует, — самоцветы.
+Now, did I explain that enough? But why are you trying to activate such dangerous items as rift fragments? Are you trying to hold a ritual of summoning from hell or something?	Ну, я достаточно объяснил? Но зачем ты пытаешься активировать такие опасные вещи, как осколки разлома? Хочешь провести ритуал призыва из ада или что?
+First hand him the canned food.	Сначала дать ему консервы.
+Hmm? What happened to the canned food you had until a minute ago? Why are your hands empty now?	Хм? А где консервы, которые были у тебя минуту назад? Почему у тебя теперь пустые руки?
+Oh! Thanks! This is the first time to receive salary from a human being. I bless your future in the name of the Leopard God.	О! Спасибо! Впервые получаю жалованье от человека. Благословляю твоё будущее во имя Бога-Леопарда.
+^000099Shelby's chubby front paw pats your back to bless you. You gained experience points and job experience points.^000000	^000099Пухлая передняя лапа Shelby хлопает тебя по спине в благословение. Ты получил опыт и опыт профессии.^000000
+What an interesting cat.	Какой интересный кот.
+Why? Is it weird to see me after seeing all the cats that are so polite and overly excited?	Что? Странно видеть меня после всех тех вежливых и чрезмерно возбуждённых котов?
+Meow~ How are youeow~ I really liked canned fisheow~!!...Is this what you wanted?	Мяу~ Как делмяу~ Я очень любил рыбные консервмяу~!!... Ты этого хотел?
+Just because we are cats, it doesn't mean we are all the same. I'm also really depressed right now, so it's probably best for you to look for other cats to help you.	То, что мы коты, не значит, что мы все одинаковые. Я сейчас тоже очень подавлен, так что тебе, наверное, лучше поискать других котов, которые помогут.
+Ask about dimensional rift fragments	Спросить об осколках пространственного разлома
+Haha, I can't believe you are asking a cat about that. Our science is not something a lot of people pay attention to. We have our biggest interest in commerce and fishery.	Ха-ха, не верится, что ты спрашиваешь о таком кота. Нашей наукой мало кто интересуется. Больше всего нас интересуют торговля и рыболовство.
+Here's an advice. Don't waste your time with me. Look for other people to help you out.	Вот совет. Не трать со мной время. Поищи других, кто поможет.
+Here's some advice. Don't waste your time with me. Look for other people to help you out.	Вот совет. Не трать со мной время. Поищи других, кто поможет.
+Let me remind you before you forget, the materials you need to activate the rift fragment are ^000099 1 Dark Debris, 2 of each red/yellow/blue Gemstone^000000.	Напомню, пока не забыл: для активации осколка разлома нужны ^000099 1 Dark Debris, по 2 каждого red/yellow/blue Gemstone^000000.
+Hey~ Did you do the past experiment well?	Эй~ Хорошо провёл эксперимент с прошлым?
+Hmm? What's wrong?	Хм? Что случилось?
+^000099He is busy fighting against Shelby. If no one stops this fight, it might be impossible to ever talk to him again.^000000	^000099Он занят дракой с Shelby. Если никто не остановит эту драку, с ним, может, уже никогда не удастся поговорить.^000000
+Ask about the dimensional rift.	Спросить о пространственном разломе.
+Ford doesn't know a difficult thing like that. Ford knows sardines well! Also mackerels! ^000099Dimension... Stuff Shelby knows better!^000000 But Shelby isn't working because he's a down. I don't either!!	Ford не знает таких сложных вещей. Ford хорошо знает сардины! А ещё скумбрию! ^000099Измерения... Такие вещи лучше знает Shelby!^000000 Но Shelby не работает, потому что подавлен. И я тоже!!
+^000099You hear the sound of two cats fighting.^000000	^000099Слышно, как дерутся двое котов.^000000
+You gave us salary! You are kind! Shelby likes you too! We don't have to starve anymore!	Ты дал нам жалованье! Ты добрый! Shelby тоже тебя любит! Нам больше не нужно голодать!
+^000099Seeing how Shelby isn't screaming at Ford, he really must be in a good mood now.^000000	^000099Раз Shelby не кричит на Ford, он правда в хорошем настроении.^000000
+I've never seen you before... Are you a visitor?	Я тебя раньше не видел... Ты посетитель?
+I see, I don't think I ever saw you on our visitor's list. Who are you visiting?	Понятно, кажется, тебя нет в списке посетителей. К кому ты пришёл?
+Huh? I've got a visitor? Yahoo! It's a visit! Yay~	А? Ко мне посетитель? Ура! Посещение! Ура~
+^000099The guard's expression grows dim. He looks so terrible upon just mentioning the name Clever...^000000	^000099Лицо тюремщика мрачнеет. От одного упоминания имени Clever он выглядит ужасно...^000000
+Well, on the list at least... It doesn't seem like there is a visit scheduled with Clever...	Ну, по крайней мере по списку... Похоже, посещение Clever не запланировано...
+Hey~ Guard~ What are you doing? Open this cell quickly, would you! This is a visit, hahaha! If you interfere with my visits, I'm going to sing everytime you work! Aren't you excited?	Эй~ Стража~ Что ты делаешь? Открывай камеру быстрее! Это же посещение, ха-ха-ха! Если будешь мешать моим посещениям, я буду петь каждый раз, как ты работаешь! Разве не здорово?
+Actually, why don't I start singing now?	Собственно, а почему бы не начать петь прямо сейчас?
+^000099The guard's face grows even dimmer. His expression betrays his great irritation with the curent situation.^000000	^000099Лицо тюремщика мрачнеет ещё больше. Выражение выдаёт сильное раздражение нынешней ситуацией.^000000
+You aren't on the list, but, haha, I guess this is an administrative error. Please go ahead. As far as the time for visitation, hm...	Тебя нет в списке, но, ха-ха, наверное, это административная ошибка. Пожалуйста, проходи. Насчёт времени посещения, хм...
+You can take as much time as you want. Don't worry about it, and take your time.	Можешь оставаться сколько хочешь. Не волнуйся и не спеши.
+This is all thanks to you! The fact that Mr. Clever is sleeping, it means that he won't be awake for a few days.	Это всё благодаря тебе! Раз господин Clever спит, он не проснётся несколько дней.
+I don't know when's the last time I've had this much peace. I pray for the blessing of your home tree.	Не помню, когда в последний раз у меня был такой покой. Молюсь о благословении твоего родового древа.
+^000099You gained experience points and job experience points, thanks to Clever's sleep and the guard's happiness.^000000	^000099Благодаря сну Clever и счастью тюремщика ты получил опыт и опыт профессии.^000000
+Do you need something else?	Тебе ещё что-то нужно?
+Look inside.	Заглянуть внутрь.
+Get me out of here.	Выпусти меня отсюда.
+^000099I see a plain-looking journal. It seems to deal with third-rate gossip stories.^000000	^000099Вижу простенький журнал. Похоже, в нём третьесортные сплетни.^000000
+^990000---Eclage Monthly---^000000	^990000---Ежемесячник Eclage---^000000
+^999900(Shocking! Birth of Eclage Special)^000000	^999900(Сенсация! Спецвыпуск о рождении Eclage)^000000
+^000099This must be the one that Clever talked about. Extreme articles are faded out. ^000000	^000099Наверное, именно о нём говорил Clever. Самые острые статьи выцвели. ^000000
+^000099This isn't a history document. It's just a third-rate magazine. Let's look through the table of contents.^000000	^000099Это не исторический документ. Просто третьесортный журнал. Посмотрим на оглавление.^000000
+Close the book	Закрыть книгу
+Settlement of despair-------7p	Поселение отчаяния-------7с.
+Brutality of the Elder Assembly-------48p	Жестокость Совета старейшин-------48с.
+Eternal farewell--------132p	Вечное прощание--------132с.
+(Faded out areas)	(Выцветшие места)
+^000099Doesn't seem very interesting.^000000	^000099Не кажется слишком интересным.^000000
+^000099Chapter 1. Land of Despair^000000	^000099Глава 1. Земля отчаяния^000000
+Is there a problem in Yggdrasil? A smell of death began to fill the peaceful land.	Не случилось ли чего с Yggdrasil? Мирную землю начал наполнять запах смерти.
+Polluted gardens, dried lands, attack of various mutant life forms. A huge change is found in Laphine's place of life.	Загрязнённые сады, высохшие земли, нападения различных мутантов. В местах жизни Laphine произошли огромные перемены.
+^000099(I flip through various faded out pages.)^000000	^000099(Листаю несколько выцветших страниц.)^000000
+Laphine's leaders did not doubt that this is the best place for Yggdrasil's guardian. Because of the Elder Assemblly's pressure to establish at such a barren land, it is now difficult to control Laphine citizens.	Вожди Laphine не сомневались, что это лучшее место для стража Yggdrasil. Поскольку Совет старейшин настоял поселиться на такой бесплодной земле, теперь трудно держать граждан Laphine в повиновении.
+Cursed times passed with many families and friends suffering through multiple diseases and attacks by indigenous life forms.	Проходили проклятые времена: многие семьи и друзья страдали от болезней и нападений местных существ.
+^000099(The rest of it is faded out significantly, so it is hard to tell.)^000000	^000099(Остальное сильно выцвело, так что трудно разобрать.)^000000
+^000099Chapter 2. Elder Assembly's Scheme^000000	^000099Глава 2. Замысел Совета старейшин^000000
+Elder Assembly continued to blame the Laphine leaders for ongoing failures.	Совет старейшин продолжал обвинять вождей Laphine в постоянных неудачах.
+Upon hearing that the land has been selected incorrectly, they internally decided to move the capital to the southern areas where the area is flourishing with forests.	Услышав, что земля выбрана неправильно, они втайне решили перенести столицу на юг, где буйствуют леса.
+^000099(I flip a ripped page.)^000000	^000099(Листаю порванную страницу.)^000000
+The scouts sent south found the shocking truth. The forests in the south could not be close to being safe. 90% of the scouts sent were eliminated by an unknown monstrous figure.	Разведчики, посланные на юг, обнаружили потрясающую правду. Южные леса были вовсе не безопасны. 90% разведчиков уничтожила неизвестная чудовищная фигура.
+However, the Elder Assembly insisted that the area was our destiny and continued to delegate scouting teams. It was a ridiculous decision.	Однако Совет старейшин настаивал, что та местность — наша судьба, и продолжал посылать разведотряды. Это было нелепое решение.
+As for the leaders, they needed something drastic to oppose Elder Assembly's ridiculous demands. The elders were just too old and ambitious to think practically.	Вождям же нужно было что-то решительное, чтобы противостоять нелепым требованиям Совета старейшин. Старейшины были слишком стары и честолюбивы, чтобы мыслить практично.
+At this point, two Donas, ^000099Etran and Robert,^000000 suggested large-scale restorative efforts to the leaders. These were individuals of greatest restorative abilities and authority among the Laphines.	Тогда двое Dona, ^000099Etran и Robert,^000000 предложили вождям масштабное восстановление. Среди Laphine у них были наибольшие восстановительные способности и авторитет.
+The leaders began to listen to the strategies suggested by the experts of nature restoration who lived out the principles of restoration all their lives.	Вожди начали прислушиваться к стратегиям знатоков восстановления природы, которые всю жизнь жили по принципам восстановления.
+The suggestions made by the two Dona were crystal clear. ^000099It was to create an enormous home tree to directly fellowship with Yggdrasil and to restore the land all at once^000000.	Предложения двух Dona были кристально ясны. ^000099Создать огромное родовое древо, чтобы напрямую соединиться с Yggdrasil и восстановить землю за один раз^000000.
+As expected, Elder Assembly completely undermines their suggestion. ^000099In order to create home tree, it was necessary to drain the life force from the land. ^000000	Как и следовало ожидать, Совет старейшин полностью обесценивает их предложение. ^000099Чтобы создать родовое древо, нужно было высосать из земли жизненную силу. ^000000
+As such, ^000099creating a home tree to restore the land could be an obstacle instead.^000000 The Elder Assembly argued that the process would be impossible.	Поэтому ^000099создание родового древа для восстановления земли могло вместо этого стать препятствием.^000000 Совет старейшин утверждал, что этот процесс невозможен.
+And they continued to say that for everyone to live, it would be better to move to the south than to restore the barren land. That was their ploy to begin with.	И они продолжали говорить, что, чтобы все выжили, лучше переселиться на юг, чем восстанавливать бесплодную землю. С самого начала это и был их замысел.
+^000099(Pages were ripped after this.)^000000	^000099(Дальше страницы вырваны.)^000000
+There is a folded page.	Есть загнутая страница.

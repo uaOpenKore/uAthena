@@ -108957,3 +108957,303 @@ Well I got this far, I'll hear you out.	Ну, раз я вже дійшов сюди, вислухаю.
 That's too bad. You are the only adventurer that I ever told this much. I guess I can't do much about it. Come back to me when you change your mind.	Шкода. Ти єдиний шукач пригод, кому я стільки розповів. Мабуть, нічого не вдієш. Повертайся, коли передумаєш.
 Great. That's a deal. First, I thank you for this favor. I hope that home tree will have many blessings.	Чудово. Домовилися. Насамперед дякую за послугу. Хай родове дерево матиме багато благословень.
 The reason why Hiel was researching rift fragments is because he has the same goal as I do. ^000099He wants to resolve things by directly meeting the Laphines of the past by transcending the space-time continuum.^000000	Hiel досліджував уламки розламу, бо має ту саму мету, що й я. ^000099Він хоче все вирішити, зустрівшись із Laphine минулого напряму, подолавши простір і час.^000000
+For me, it is to find out the truth about history and for Hiel, it is to obtain one of the limited copies of the interior architectural planning of home tree.	Для мене — дізнатися правду про історію, а для Hiel — здобути один із нечисленних примірників планів внутрішнього устрою родового дерева.
+Somehow, it feels like Hiel's goal is different.	Чомусь здається, що мета Hiel інша.
+Let him be. He's an engineer, so he has that passion only engineers have. While he sometimes lacks the sense of conventionality, but his ability as an engineer is considered outstanding.	Хай собі. Він інженер, тож має пристрасть, властиву лише інженерам. Йому часом бракує відчуття загальноприйнятого, але як інженера його вважають видатним.
+^000099Well, even a person like you are far from the normal Laphines, aren't you...? The thought just crosses my mind.^000000	^000099Ну, навіть такий, як ти, далекий від звичайних Laphine, хіба ні...? Просто спала на думку така думка.^000000
+While we were talking about history this way, I bet the guy figured out dozens of ways to operate through and apply the dimensional rift.	Поки ми отак говорили про історію, той хлопець, певен, вигадав десятки способів працювати з просторовим розламом і застосовувати його.
+He might be already talking about the engineering manual with the Laphines of the past.	Може, він уже обговорює інженерний посібник із Laphine минулого.
+Since we're talking about this...	Раз уже ми про це заговорили...
+You're here.	Ти тут.
+Yes, did Hiel's research find good outcome?	Так, дослідження Hiel дали добрий результат?
+Tell him about the things that happened.	Розповісти йому, що сталося.
+Yes, I see.	Так, зрозуміло.
+As expected, the sacrifices of Etran and Robert, two young Donas, built this Eclage. Now it's for certain that the official history is recorded incorrectly.	Як і слід було чекати, Eclage збудовано на жертвах Etran і Robert, двох молодих Dona. Тепер напевно відомо, що офіційну історію записано неправильно.
+Oh, wait... The two friends reunited together again, right?	О, стривай... Двоє друзів знову возз'єдналися, так?
+That I am not sure.	Цього я не певен.
+I'm sure they would sometime soon, right?	Певен, колись незабаром так і буде, правда?
+Yes, I guess we wouldn't know that at this point.	Так, мабуть, зараз ми цього не знаємо.
+Well, I guess that doesn't matter anymore!	Ну, мабуть, це вже не важливо!
+I feel like I accomplished something truly significant! Shall we sing?!	Відчуваю, що я зробив щось справді значуще! Може, заспіваємо?!
+^000099I can see Etran's face through Clever's smile. This must be from the joy he's feeling.^000000	^000099В усмішці Clever я бачу обличчя Etran. Мабуть, це від радості, яку він відчуває.^000000
+Thank you for hearing me out all this time. Thanks to you, after my release from prison, I have much to record into the history with full confidence. In return, I will pray for home tree's blessings.	Дякую, що весь цей час мене вислуховував. Завдяки тобі після виходу з в'язниці мені буде що впевнено записати в історію. Натомість я молитимуся про благословення родового дерева.
+^000099Upon receiving the blessings to home tree from Clever, you gained experience points and job experience points.^000000	^000099Отримавши від Clever благословення родового дерева, ти здобув досвід і досвід професії.^000000
+^000099Clever is diligently transcribing things on paper.^000000	^000099Clever старанно щось переписує на папір.^000000
+It is said that the leaves from home tree have the length X with the average m and standard deviation of 4. If P(m<X<a)=0.3413 ... (Mumble mumble)	Кажуть, що листя родового дерева має довжину X із середнім m і стандартним відхиленням 4. Якщо P(m<X<a)=0.3413 ... (Бурмоче-бурмоче)
+^0000ffIt doesn't look like I'll understand anything he says. Let's get out of here.^000000	^0000ffЗдається, я нічого з його слів не зрозумію. Ходімо звідси.^000000
+Hmm? What brings a human traveler to my room? This is not a room that anyone can enter.	Хм? Що привело людину-мандрівника до моєї кімнати? Сюди не кожен може зайти.
+I was referred to meet you here.	Мене направили до тебе.
+Oh~ Someone referred you to me? Who was it? You better make sense, or I'll be sure to kick you out.	О~ Хтось тебе до мене направив? Хто? Краще кажи щось путнє, бо неодмінно вижену.
+Oh really? Give me a minute. I'm going to wrap up what I am doing and come back.	О, справді? Дай хвилинку. Закінчу, що роблю, і повернуся.
+I don't know that person! Aren't you suspicious!	Я не знаю цієї людини! Хіба ти не підозрілий!
+I don't really believe that you could have a normal conversation with the socially inept Clever, but I'll at least give you the benefit of the doubt. So, what did he tell you?	Не дуже віриться, що з нетовариським Clever можна нормально поговорити, але дам тобі хоча б шанс. Тож що він тобі сказав?
+Forget this conversation.	Забудь цю розмову.
+How uninteresting. I'm busy so why don't you go on your way.	Як нецікаво. Я зайнятий, тож іди своєю дорогою.
+I don't have much interest in the rumors about the royalty here.	Мене не надто цікавлять чутки про тутешню знать.
+I don't even know how this gossip is going to useful for me. Is this all you talked about with Clever?	Навіть не знаю, як ця плітка мені знадобиться. Це все, про що ти говорив із Clever?
+The current name of the assistant chief of staff is not real?	Теперішнє ім'я заступника керівника апарату не справжнє?
+I mean, even so, how does that matter to me? I'd rather just continue my research.	Ну, навіть якщо так, мені яке діло? Я краще продовжу дослідження.
+Hoh~ You really know how to find an interesting topic. As Clever may have told you, I have in my room a fragment of the dimensional rift.	Хо~ Ти справді вмієш знайти цікаву тему. Як, мабуть, сказав тобі Clever, у моїй кімнаті є уламок просторового розламу.
+^000099Hie, super excited, showed me a weird container filled with rubble and talked on and on for 30 minutes.^000000	^000099Hie, страшенно збуджений, показав мені дивний контейнер, повний уламків, і торохтів 30 хвилин.^000000
+^000099This is... irritating on a different level from Clever. I have to somehow stop his nonstop talking...^000000	^000099Це... дратує зовсім інакше, ніж Clever. Треба якось зупинити його безупинну балаканину...^000000
+Ask about using the rift	Спитати, як використати розлам
+Ask how the fragment was obtained	Спитати, як здобуто уламок
+So what can you do with this?	То що з цим можна робити?
+Well, I am working on figuring that out. The past and the future. I just know for sure that you can trascend the conception of space and overcome the dimensional barriers.	Ну, саме це я й з'ясовую. Минуле й майбутнє. Я лише напевно знаю, що можна подолати поняття простору й перейти межі вимірів.
+If you can operate the rift fragment properly, it would not be very hard to meet ^000099historical figures of the past^000000.	Якщо правильно керувати уламком розламу, зустріти ^000099історичних постатей минулого^000000 буде не надто складно.
+Not too long ago, there was a huge dimensional rift. Although, lots of Laphine soldiers are regulating the area now.	Не так давно тут був величезний просторовий розлам. Хоча зараз ту місцевість стереже багато солдатів-Laphine.
+Very briefly, for research purposes, they allowed access to the area. That's when I slipped one for myself.	Ненадовго, для досліджень, туди пустили. Тоді я й прихопив один собі.
+Of course, if this is discovered, I would immediately be jailed. So please don't let anyone else know.	Звісно, якщо це виявлять, мене одразу посадять. Тож, будь ласка, нікому не кажи.
+Hmm... (Deflate...)	Хм... (Здувається...)
+Why are you getting down on yourself?	Чого ти так занепав духом?
+You see, I tried everything possible. Haha... This rift fragment won't listen to me at all. It is essentially void of any reaction.	Розумієш, я перепробував усе можливе. Ха-ха... Цей уламок розламу мене зовсім не слухається. Жодної реакції.
+What I really desire is to witness with my own eyes the kind of chemical reaction given off by this metaphysical thing.	Насправді я хочу на власні очі побачити, яку хімічну реакцію дає ця метафізична річ.
+But it's not like I have the necessary resources or information... (Mumble mumble)	Але ж у мене немає потрібних ресурсів чи відомостей... (Бурмоче-бурмоче)
+^000099This guy's mood swings are insane!^000000	^000099У цього типа божевільні перепади настрою!^000000
+^000099How does someone get so depressed so quickly?! ^000000	^000099Як можна так швидко впасти в зневіру?! ^000000
+I heard that you human beings have succeeded in combining the right materials to create a reaction with the rift fragment. Is that true?	Я чув, що вам, людям, вдалося поєднати потрібні матеріали й викликати реакцію з уламком розламу. Це правда?
+That's how I got here.	Так я сюди й потрапив.
+I guess those cats were right.	Мабуть, ті коти мали рацію.
+Cats?	Коти?
+Guys who regarded themselves as former cat merchants came by here to sell books containing the knowledge of Midgard humans.	Сюди приходили типи, що називали себе колишніми котами-торговцями, продавати книги зі знаннями людей Midgard.
+At that time, they told me that they knew the contents of humans' rift experiments, so I called them liars and kicked them out.	Тоді вони сказали, що знають зміст людських експериментів із розламом, тож я назвав їх брехунами й вигнав.
+Cats don't mess around with money.	Коти з грошима не жартують.
+Oh, is that right? I guess what they said was true. I'm really sorry to ask you this favor, but would you mind retrieving that information from them?	О, он як? Мабуть, вони казали правду. Мені дуже незручно просити, але чи не міг би ти дізнатися в них ці відомості?
+I would like to go myself, but as you can see, I have to continue my research... And... (Fidget fidget)	Я б і сам пішов, але, як бачиш, мушу продовжувати дослідження... І... (Соває-соває)
+Oh, are you here to help me out? I guess what they said was true. I'm really sorry to ask you this favor, but would you mind retrieving that information from them?	О, ти прийшов мені допомогти? Мабуть, вони казали правду. Мені дуже незручно просити, але чи не міг би ти дізнатися в них ці відомості?
+Hmm, I'd like to, but I'm busy myself...	Хм, хотів би, але я й сам зайнятий...
+Sure, I'll go check it out.	Звісно, піду перевірю.
+Oh... I guess it was too much to ask for. That's too bad then.	О... Мабуть, я забагато прошу. Тоді шкода.
+Wow wow! Thank you so much! I'll return the favor by operating it together when the experiments are complete! In the meantime, I'll start preparing for material combination!	Ого-ого! Щиро дякую! Віддячу тобі, коли експерименти завершаться, — запустимо його разом! А тим часом почну готуватися до поєднання матеріалів!
+Cat merchants are stationed at various places in El Dicastes which is far east of Mora village. I am not exactly sure which of those really have that information...	Коти-торговці стоять у різних місцях El Dicastes, далеко на схід від села Mora. Не знаю точно, в кого з них справді є ці відомості...
+Did you find something out?	Ти щось дізнався?
+Tell him about the materials necessary.	Розповісти йому про потрібні матеріали.
+I see, both Dark Debris and Gem Stone are unfamiliar to me. Could it be that my work was just impossible to begin with...?	Зрозуміло, і Dark Debris, і Gem Stone мені незнайомі. Невже моя робота від самого початку була неможлива...?
+I see, I guess changing the very physics is an impossible thing...	Зрозуміло, мабуть, змінити саму фізику неможливо...
+Would you do that for me?? If so, I have nothing more to ask!	Ти зробиш це для мене?? Якщо так, мені більше нічого не треба!
+Ooo, so this is what is called Dark Debris. I'm so glad that I can continue my experiments.	О-о-о, то ось що зветься Dark Debris. Як я радий, що можу продовжити експерименти.
+I didn't say that I'd just give them to you.	Я не казав, що просто їх тобі віддам.
+Give the materials to him.	Віддати йому матеріали.
+How ruthless... Saying that he won't give them after showing them to me.	Як жорстоко... Показав мені, а тоді каже, що не віддасть.
+Wow~ This will be a big step forward in the scientific progress among the Laphines. I pray for your home tree's blessings.	Ого~ Це буде великий крок уперед для науки серед Laphine. Молюся про благословення твого родового дерева.
+^000099Upon receiving Scientist Hiel's blessings to home tree, you gained experience points and job experience points.^000000	^000099Отримавши від ученого Hiel благословення родового дерева, ти здобув досвід і досвід професії.^000000
+Wait, but where is the material you are talking about? I don't see it.	Стривай, а де той матеріал, про який ти кажеш? Я його не бачу.
+Hmm... But this is very strange. I arranged them exactly the way it says on the documents, but why isn't there any reaction?	Хм... Але це дуже дивно. Я розклав їх точно так, як написано в документах, але чому немає реакції?
+Hmm. Is it this way? No, that's not it. Is it this way? Okay here. We'll put this guy over here. And there.	Хм. Отак? Ні, не те. Отак? Гаразд, сюди. Цього покладемо сюди. І туди.
+Ahh~ Why isn't this working! You, you have to react when I place you like this!! Ahh nothing is working! Whoa, it slipped from my hand! (CLASH)	А-а~ Чому не працює! Ти, ти мусиш реагувати, коли я тебе так кладу!! А-а, нічого не виходить! Ой, вислизнуло з рук! (ДЗЕНЬ)
+^000099Hiel, moving wildly for lack of reaction, dropped the Dark Debris to the floor. At this rate, it might shatter...^000000	^000099Hiel, шалено метушачись через відсутність реакції, впустив Dark Debris на підлогу. Так воно може й розбитися...^000000
+I grabbed it before it dropped to the floor.	Я впіймав його, перш ніж він упав на підлогу.
+Hey, how can you handle something like this so carelessly! This is hard to find!	Агов, як можна так недбало з таким поводитися! Це важко знайти!
+Ok, let's say that you restore home tree first. Then what? What are you going to do about all of the energy it's going to suck from the land?	Гаразд, припустімо, ти спершу відродиш родове дерево. А далі? Що ти робитимеш з усією енергією, яку воно висмокче з землі?
+You might be right. To restore home tree, we will probably need a life force that is beyond our imagination. But even so, home tree must be revived.	Може, ти й маєш рацію. Щоб відродити родове дерево, нам, мабуть, знадобиться немислима життєва сила. Але навіть так родове дерево мусить відродитися.
+Then what are you going to do about all the other living creatures? The land might grow barren for at least decades, or even centuries. Are things aside from home tree not even considered living?	А що тоді буде з рештою живих істот? Земля може спустошитися щонайменше на десятиліття, а то й на століття. Хіба все, крім родового дерева, навіть не вважається живим?
+Even if you sustain other life forms, it won't be for long without home tree. We have to tolerate the immediate losses. Don't you know that, Etran?!	Навіть якщо зберегти інші форми життя, без родового дерева вони довго не протримаються. Ми мусимо змиритися з негайними втратами. Хіба ти цього не знаєш, Etran?!
+Sure, it would be easy to restore the land after we revive home tree!	Звісно, після відродження родового дерева відновити землю буде легко!
+But do we even have the right to let all other life forms die while we wait until home tree revives?	Але чи маємо ми взагалі право дати загинути всім іншим формам життя, поки чекаємо відродження родового дерева?
+I don't think anyone has that right! No one!	Не думаю, що хтось має таке право! Ніхто!
+You are dreaming big, Etran. In any case, this isn't something that we can solve by arguing. I'm going to follow the decision of the Elder Assembly.	Ти надто мрійливий, Etran. Хай там як, суперечкою цього не розв'язати. Я виконуватиму рішення Ради старійшин.
+Did you see that just now?! The weird sounds. Ahhh~ I'm an engineer who does not believe in spiritual things. Is it because I haven't studied enough? How could there be such an illogical occurrence?!	Ти щойно це бачив?! Ці дивні звуки. А-а-а~ Я інженер, що не вірить у потойбічне. Невже я мало вчився? Як могло статися щось таке нелогічне?!
+Tell him what was seen.	Розповісти йому, що бачив.
+Yes, what I heard was the same. I don't know what that was. And I never heard anything about reviving a home tree.	Так, я чув те саме. Не знаю, що це було. І ніколи не чув нічого про відродження родового дерева.
+Ok, there's no other way. If it's not of our imagination, we have to confirm it again to identify what that sound really was. We have to make sure that it's just just some hallucinations.	Гаразд, іншого виходу немає. Якщо це не наша уява, треба перевірити ще раз і з'ясувати, що це був за звук. Треба переконатися, що це не просто галюцинації.
+^000099Hiel took more time to rethe arrangements = but the rift fragment did not react to any of his movements.^000000	^000099Hiel довше перекладав усе, але уламок розламу не реагував на жоден його рух.^000000
+I don't think this is anything spiritual, but rather a moment from the past.	Не думаю, що це щось потойбічне, радше мить із минулого.
+Do you have an idea of whose those voices may be?	Ти здогадуєшся, чиї це можуть бути голоси?
+No, no, I have no historical knowledge. But I do have a friend who is truly an expert in that field. He's also the person you met recently.	Ні-ні, я не знаюся на історії. Але маю друга, справжнього знавця в цій галузі. Ти теж нещодавно з ним зустрічався.
+Oh... You don't mean Clever..?	О... Ти ж не про Clever..?
+Yeah, that's him. He really has problems with his social skills that left him in prison. In historical knowledge, he is truly unparallel.	Так, про нього. Через проблеми зі спілкуванням він опинився у в'язниці. Але в історичних знаннях йому справді немає рівних.
+If you want to figure out more about the content of that dialogue, it would be better to go and ask him. In the meantime, I'll analyze the arrangement of this.	Якщо хочеш більше дізнатися про зміст тієї розмови, краще піти й спитати його. А я тим часом проаналізую цей розклад.
+If you would like to find out more about the dialogue heard in the reaction, go talk to Clever in prison. He is far better than I am in that field.	Якщо хочеш більше дізнатися про розмову, почуту під час реакції, поговори з Clever у в'язниці. У цій галузі він набагато кращий за мене.
+While you are gone, I tried constructing a portable rift reactor, but I think there is a slight problem.	Поки тебе не було, я спробував зібрати портативний реактор розламу, але, здається, є невеличка проблема.
+A slight problem?	Невеличка проблема?
+Who in the world are you! How are you looking just like me? Answer me! Are you an imposter established by the Elder Assembly to be used after assassinating me?!	Хто ти в біса такий! Чому ти виглядаєш точнісінько як я? Відповідай! Ти самозванець, якого Рада старійшин підготувала, щоб підмінити мене після вбивства?!
+Excuse me, please calm down and listen to me. My name is Hiel and the Elder Assembly no longer exists in the world.	Перепрошую, заспокойтеся й вислухайте. Мене звати Hiel, і Ради старійшин у світі більше не існує.
+You see... This is very complicated to explain... Where do I start...	Розумієте... Це дуже складно пояснити... З чого ж почати...
+^000099A Dona that looks surprisingly similar to Hiel (^990000Although he seems so much more dignified...^000099) is holding Hiel by his collar. Who could that Dona be?^000000	^000099Dona, напрочуд схожий на Hiel (^990000Хоча він здається набагато величнішим...^000099), тримає Hiel за комір. Хто б міг бути цей Dona?^000000
+I'm sorry, but who are you?	Перепрошую, а ви хто?
+My name is ^000099Robert^000000.	Мене звати ^000099Robert^000000.
+I am a high-level Laphine Life Restorer. How are you related to this look-alike of mine?	Я Laphine високого рівня, Відновлювач життя. Як ти пов'язаний із цим моїм двійником?
+^000099Robert?... Is this the Life Restorer whose sillouette I've been seeing all this time?^000000	^000099Robert?... Невже це той Відновлювач життя, чий силует я весь цей час бачив?^000000
+Explain the situation until now.	Пояснити ситуацію досі.
+Hmm, this is very difficult for me to comprehend. So you are saying that you are from thousands of years away? My head is beginning to hurt.	Хм, мені дуже важко це збагнути. Тобто ви з часів за тисячі років звідси? Голова вже болить.
+Yes, but if I were to let you know another thing...	Так, але якщо сказати вам ще одне...
+The engineer scientist Hiel and Sir Robert are very similar in appearance, but the way he carries himself is extremely different. So please refrain yourself from stating that the two look alike. It hurts me to listen.	Інженер-учений Hiel і пан Robert дуже схожі на вигляд, але тримаються зовсім по-різному. Тож, будь ласка, не кажіть, що вони схожі. Мені боляче це чути.
+I thought I was looking into a mirror.	Я думав, що дивлюся в дзеркало.
+To hear that we are so different in quality, I am quite offended... At any rate, let me explain the current situation.	Чути, що ми такі різні за якістю, досить образливо... Хай там як, дозвольте пояснити теперішню ситуацію.
+^000099Hiel added his explanation of his research up to now. Robert seemed to follow most of the story.^000000	^000099Hiel додав пояснення своїх досліджень досі. Robert, схоже, зрозумів більшу частину історії.^000000
+That's the basic gist. Anyways, I'm having trouble remaining calm. I can't believe you, Sir Robert, really existed.	Ось основна суть. Хай там як, мені важко зберігати спокій. Не віриться, що ви, пане Robert, справді існували.
+You are like a legend to all engineering scientists. It's almost difficult to believe a person like you existed in the past.	Для всіх інженерів-учених ви як легенда. Майже не віриться, що така людина жила в минулому.
+It's just so incredible how you were able to construct home tree in its amazing form by amalgamating the life and the setting.	Просто неймовірно, як вам вдалося створити родове дерево в його дивовижній формі, поєднавши життя й середовище.
+home tree... I can't believe it grew back... It was nearly an impossible task. It has restored to its full form in the future of thousands of years later?	Родове дерево... Не можу повірити, що воно відросло... Це було майже нездійсненне завдання. Воно повністю відновилося в майбутньому, через тисячі років?
+It's true. I can show it to you if you'd like.	Це правда. Можу показати, якщо хочете.
+I thought it was impossible. In the end, it actually succeeded in the future. Please take me to home tree immediately! If you lied to me, I won't let you off easy.	Я думав, це неможливо. Зрештою, в майбутньому все вдалося. Негайно ведіть мене до родового дерева! Якщо збрехали — легко не відбудетеся.
+His personality is like fire. If you would like to lead the way to home tree, please exit this place and go to the center of the plaza.	Характер у нього вогняний. Якщо хочеш провести його до родового дерева, вийди звідси й іди до центру площі.
+Hmm... I think this is the problematic area here. Darn, I should have had studied more.	Хм... Здається, проблема саме тут. Трясця, треба було більше вчитися.
+Robert disappeared during the conversation.	Robert зник посеред розмови.
+Oh, that error. Hoh... Oh no! It's a problem that I did not anticipate.	О, та помилка. Хо... Ой, ні! Проблема, якої я не передбачив.
+That sounds very risky...	Звучить дуже ризиковано...
+Ahahhaa, no, it's not like that. I just found out a few minor problems while operating the portable rift reactor.	А-ха-ха, ні, нічого такого. Я просто виявив кілька дрібних проблем під час роботи портативного реактора розламу.
+This thing is made portable, so the output is not very strong. In other words, the range of reaction is very limited.	Цей пристрій портативний, тож потужність невелика. Інакше кажучи, радіус реакції дуже обмежений.
+To find Sir Robert, this machine's chronological frequency is set at the time right when we encountered him. We will be able to meet him many times over.	Щоб знайти пана Robert, хронологічну частоту цієї машини налаштовано саме на той момент, коли ми його зустріли. Ми зможемо зустрічатися з ним скільки завгодно.
+The only problem is that... it has to be at a designated location.	Єдина проблема в тому... що це має бути в певному місці.
+Does that mean it can't be at any other location?	Тобто в жодному іншому місці не можна?
+I think so, according to my estimation. Entities with life cannot communicate beyond the range of this reactor while inanimate objects are not affected the same way.	Гадаю, так, за моїми оцінками. Живі істоти не можуть спілкуватися поза радіусом цього реактора, а на неживі предмети це так не діє.
+^000099(Holding up a very worn out pen)^000000 The pen that Sir Robert was using is still here as proof even though we lost contact with him.	^000099(Піднімаючи дуже потерту ручку)^000000 Ручка, якою користувався пан Robert, досі тут як доказ, хоч ми й утратили з ним зв'язок.
+^000099When did he steal that... ^000000	^000099Коли він устиг її поцупити... ^000000
+Then could we also meet his contemporary, Etran?	Тоді, може, ми зустрінемо і його сучасника, Etran?
+Theorectically, we could. However, we have to go to the location where he may have been. No matter how many times we operate this reactor here, we can only meet Robert.	Теоретично — так. Але треба піти туди, де він міг бути. Хоч скільки вмикай реактор тут, зустрінемо лише Robert.
+We could expand this machine's output to increase the range, but at this time it's not possible. We can't do much else for now.	Можна підсилити потужність машини, щоб збільшити радіус, але зараз це неможливо. Поки що більше нічого не вдієш.
+I see, that's too bad.	Зрозуміло, шкода.
+Would you let me see that reactor for a minute?	Можна мені на хвилинку глянути на той реактор?
+I don't know how long it will take. It would be difficult to meet Etran and Robert simultaneously for now.	Не знаю, скільки це триватиме. Поки що зустріти Etran і Robert одночасно буде важко.
+You are not thinking of taking this out to Bifrost, are you? I think you are taking things too far. It's probably too dangerous.	Ти ж не думаєш винести це в Bifrost? Здається, ти заходиш надто далеко. Це, мабуть, надто небезпечно.
+I am a person who made it all the way here alive and well.	Я дістався аж сюди живим і здоровим.
+Don't you want to test out your theory?	Хіба тобі не хочеться перевірити свою теорію?
+No, I'm not worried about you. I'm worried that this precious reactor will break.	Ні, я не за тебе хвилююся. Я хвилююся, що цей дорогоцінний реактор зламається.
+Who's worrying about you?	Хто за тебе хвилюється?
+(It is so obvious that Hiel is genuinely in a dilemma)	(Так очевидно, що Hiel щиро вагається)
+Surely, it is dangerous. But what you're saying is right. The engineer's blood that runs through me wants to test this machine out.	Звісно, це небезпечно. Але ти кажеш правильно. Інженерна кров, що тече в мені, хоче випробувати цю машину.
+Arg. Well, it can't be helped! Please be careful with this! While I do have a spare, that's the only one with the correct chronological frequency settings!	Ех. Що ж, нічого не вдієш! Будь ласка, обережно з ним! У мене є запасний, але правильна хронологічна частота налаштована лише на цьому!
+^000099Hiel's rift reactor was obtained. The energy from the reactor feels like it's channeling through the body.	^000099Отримано реактор розламу Hiel. Здається, енергія реактора тече крізь тіло.
+You gained experience points and job experience points.^000000	Ти здобув досвід і досвід професії.^000000
+Please handle the reactor with care. That's the only one we can use at this time...	Будь ласка, обережно з реактором. Зараз це єдиний, яким ми можемо користуватися...
+Now the rift will react wherever you are at the speed of light. Also infinite data transfer is now made available. Ah, what should I call this?	Тепер розлам реагуватиме зі швидкістю світла, хоч де ти будеш. А ще тепер доступна нескінченна передача даних. Ах, як би це назвати?
+Can we obtain a leaf of home tree?	Чи можна дістати листок родового дерева?
+Huh? Even if the reactor were to be very capable, it can't possibly do something like creating a home tree leaf. That just couldn't be. This is merely a communicator.	Га? Навіть найздібніший реактор не може створити листок родового дерева. Це просто неможливо. Це лише засіб зв'язку.
+Explain to him the promise made with Etran.	Пояснити йому обіцянку, дану Etran.
+Hmm, even so, that's very difficult. Any action that harms a home tree leaf is illegal in Eclage. The consequence is immediate exile.	Хм, навіть так, це дуже складно. Будь-яка дія, що шкодить листку родового дерева, в Eclage незаконна. Покарання — негайне вигнання.
+Besides, dried up home tree leaves don't just drop to the ground, but transform into life energy and spread throughout the land. It's impossible to even pick them up as dried leaves.	До того ж висохле листя родового дерева не просто падає на землю, а перетворюється на життєву енергію й розходиться по землі. Підібрати його як сухе листя навіть неможливо.
+Hmm... I wonder if there's a way.	Хм... Цікаво, чи є спосіб.
+Hmm...Hmm...	Хм...Хм...
+This is just a maybe.	Це лише припущення.
+It won't be illegal if the creator of home tree himself hands you its leaf.	Це не буде незаконно, якщо творець родового дерева сам дасть тобі його листок.
+You mean Robert?	Ти про Robert?
+That's right. I don't know why I didn't think of that earlier. If it's Robert who gives you the home tree leaf, it would be perfectly fine.	Саме так. Не знаю, чому я не подумав про це раніше. Якщо листок родового дерева дасть тобі Robert, усе буде цілком гаразд.
+Let's try channeling our way to Robert. Well... This isn't exactly to test out the machine's new functionality. (Hesitating)	Спробуймо зв'язатися з Robert. Ну... Це не зовсім для того, щоб випробувати нову функцію машини. (Вагається)
+I'll look for another way.	Я пошукаю інший спосіб.
+Let's try communicating with Robert.	Спробуймо зв'язатися з Robert.
+Hmm, that's too bad. If you are thinking of attacking home tree, it's way too dangerous. You'll just be jailed.	Хм, шкода. Якщо думаєш напасти на родове дерево, це надто небезпечно. Тебе просто посадять.
+Alright!! Awesome, awesome!	Гаразд!! Чудово, чудово!
+Now, shall we start our communication? Place your hand on the reactor here.	Ну що, почнімо зв'язок? Поклади руку сюди, на реактор.
+Focus on the rift reactor.	Зосередитися на реакторі розламу.
+It always feels like looking into a mirror whenever I meet Sir Robert...	Щоразу, як зустрічаю пана Robert, наче дивлюся в дзеркало...
+Not in the least bit delightful...	Анітрохи не втішно...
+I only met him twice, and I feel really familiar and somewhat nostalgic when I meet him. I don't know how to call it. It's just a very familiar feeling.	Я зустрічав його лише двічі, а при зустрічі відчуваю щось дуже знайоме й трохи ностальгійне. Не знаю, як це назвати. Просто дуже знайоме відчуття.
+Oh, anyways, don't you lose your focus on the reactor. It is currently connecting.	О, хай там як, не втрачай зосередженості на реакторі. Зараз іде з'єднання.
+Hey hey~ Now it's almost complete.	Агов-агов~ Майже готово.
+The current range of this reactor surpasses Eclage and reaches Bifrost.	Теперішній радіус цього реактора виходить за межі Eclage й сягає Bifrost.
+If I modify it a bit, I am sure I could even freely select the time point of interest.	Якщо трохи його доробити, певен, зможу навіть вільно обирати потрібний момент часу.
+Etran wanted me to thank you on his behalf.	Etran просив подякувати тобі від його імені.
+Really? I'm glad... I would like to one day help Sir Etran and Sir Robert to reunite within this reactor.	Справді? Я радий... Колись я хотів би допомогти панові Etran і панові Robert возз'єднатися в цьому реакторі.
+^000099Instantly, Hiel's smile reminded me of Robert. I must have been in the moment.^000000	^000099Усмішка Hiel на мить нагадала мені Robert. Мабуть, я поринув у момент.^000000
+Oh, hello~ I'm busy as usual, ahah.	О, привіт~ Я, як завжди, зайнятий, ага.
+I just came by to say hi.	Я просто зайшов привітатися.
+Ask to modify Etran's necklace.	Попросити змінити кулон Etran.
+Please come anytime to use it. I made it to reach a variety of time channels, but I don't exactly know what will come of it myself.	Приходь будь-коли ним скористатися. Я зробив його так, щоб він сягав різних часових каналів, але сам точно не знаю, що з цього вийде.
+You mean Sir Etran's keepsake? I could try to utilize a special magic power stone to imbue the desired effects, but it is an expensive material costing 10 Splendide Coins...	Ти про пам'ятну річ пана Etran? Можу спробувати вкласти бажані властивості за допомогою особливого магічного каменя сили, але це дорогий матеріал — 10 Splendide Coins...
+I guess I'll come back next time...	Мабуть, прийду наступного разу...
+I have the necessary coins.	У мене є потрібні монети.
+Sure, let me know when you have them ready. I'll imbue the desired effects.	Звісно, скажи, коли вони будуть. Я вкладу бажані властивості.
+Oh ok, then should we try imbuing the effects? This process isn't my specialty so I'm a bit nervous, but... hahaha...	О, гаразд, тоді спробуймо вкласти властивості? Це не моя спеціалізація, тож я трохи нервую, але... ха-ха-ха...
+I'll do it next time~	Зроблю наступного разу~
+Imbue Physical Ability	Вкласти фізичну силу
+Imbue Magical Ability	Вкласти магічну силу
+Imbue Ranged Ability	Вкласти дальню атаку
+Imbue Recovering Ability	Вкласти відновлення
+Sure, let me know when you have them ready. I'll restore its effects.	Звісно, скажи, коли вони будуть. Я відновлю його властивості.
+It looks like you don't have enough coins. I would like to take care of it for you, but the material is just way too expensive...	Схоже, тобі бракує монет. Я б охоче все зробив, але матеріал надто дорогий...
+You don't seem to carry Etran's keepsake with you right now.	Схоже, пам'ятної речі Etran зараз у тебе немає.
+The effect was imbued successfully.	Властивість успішно вкладено.
+Hmm, what else should I fix. I should have had studied more...	Хм, що б ще полагодити. Треба було більше вчитися...
+^000099He is busy fighting against Ford. If no one stops this fight, it might be impossible to ever talk to him again.^000000	^000099Він зайнятий бійкою з Ford. Якщо ніхто не зупинить цю бійку, з ним, може, вже ніколи не вдасться поговорити.^000000
+Where did you find that canned food?	Де ти знайшов ці консерви?
+I got it for myself.	Я взяв їх собі.
+I brought it for you guys.	Я приніс їх вам.
+You are a human being and you eat canned food? What are you doing?	Ти людина — і їси консерви? Що ти робиш?
+Shelby is looking away!! Ford doesn't miss this chance! (Pow pow)	Shelby відвернувся!! Ford не втрачає нагоди! (Бац-бац)
+Ow~ This useless cat!!	Ой~ Нікчемний кіт!!
+^000099The fight continues. If no one stops this fight, it might be impossible to ever talk to him again.^000000	^000099Бійка триває. Якщо ніхто не зупинить цю бійку, з ним, може, вже ніколи не вдасться поговорити.^000000
+ should I really receive this from you?......	 мені справді взяти це в тебе?......
+Forget it if you don't want it.	Забудь, якщо не хочеш.
+Yeah of course~	Так, звісно~
+Nah, I'm just kidding! Why would I?	Та ні, я жартую! З чого б це?
+Alright. What is it that you want? Is it what you asked earlier, about dimensional rift fragment?	Гаразд. Чого ти хочеш? Того, про що питав раніше, про уламок просторового розламу?
+Ask about activating the rift fragment.	Спитати, як активувати уламок розламу.
+I see, that is what you wanted. It was really difficult to find out since even Midgard scientists try to keep the information away from everyone. Although the information itself was relatively simple compared to the security for it.	Зрозуміло, ось чого ти хотів. Дізнатися було дуже важко, бо навіть учені Midgard приховують ці відомості від усіх. Хоча самі відомості порівняно з тим, як їх охороняють, досить прості.
+First, to activate the dimensional rift fragment, you need ^0000991 Dark Debris ^000000 to serve as a host. Since the fragment reacts with Moroq's body, you need something that at least resembles it.	По-перше, щоб активувати уламок просторового розламу, потрібен ^0000991 Dark Debris ^000000 як основа. Оскільки уламок реагує на тіло Moroq, потрібне щось хоча б схоже на нього.
+If you have Dark Crystal, you could exert a greater force, but I could not attain that combination method.	Якби був Dark Crystal, можна було б докласти більшої сили, але способу такого поєднання я не здобув.
+If I were to arrange all of the ingredients, you need ^0000991Dark Debris ^000000in addition to ^000099Red/Yellow/Blue Gemstones, 2 of each^000000.	Якщо перелічити всі інгредієнти, потрібні ^0000991Dark Debris ^000000, а також ^000099Red/Yellow/Blue Gemstones, по 2 кожного^000000.
+Why do you need gemstones?	Навіщо потрібні самоцвіти?
+When you create a reaction with rift fragment with the Dark Debris as the host, the surrounding is placed under much metaphysical force. At that time, if you don't have something to offthat side effect = what would happen?	Коли викликаєш реакцію уламка розламу з Dark Debris як основою, довкола діє величезна метафізична сила. Що станеться, якщо тоді не буде нічого, що врівноважить цей побічний ефект?
+You probably have seen it before. Like the dimensional rift found in Morocc, the area surrounding it deteriorates. The sacrificial fodder to prevent that are the gemstones.	Ти, мабуть, уже таке бачив. Як із просторовим розламом у Morocc, місцевість довкола занепадає. Жертовний матеріал, що цьому запобігає, — самоцвіти.
+Now, did I explain that enough? But why are you trying to activate such dangerous items as rift fragments? Are you trying to hold a ritual of summoning from hell or something?	Ну, я достатньо пояснив? Але навіщо ти намагаєшся активувати такі небезпечні речі, як уламки розламу? Хочеш провести ритуал виклику з пекла чи що?
+First hand him the canned food.	Спершу дати йому консерви.
+Hmm? What happened to the canned food you had until a minute ago? Why are your hands empty now?	Хм? А де консерви, що були в тебе хвилину тому? Чому в тебе тепер порожні руки?
+Oh! Thanks! This is the first time to receive salary from a human being. I bless your future in the name of the Leopard God.	О! Дякую! Уперше отримую платню від людини. Благословляю твоє майбутнє в ім'я Бога-Леопарда.
+^000099Shelby's chubby front paw pats your back to bless you. You gained experience points and job experience points.^000000	^000099Пухка передня лапа Shelby плескає тебе по спині на благословення. Ти здобув досвід і досвід професії.^000000
+What an interesting cat.	Який цікавий кіт.
+Why? Is it weird to see me after seeing all the cats that are so polite and overly excited?	Що? Дивно бачити мене після всіх тих чемних і надмірно збуджених котів?
+Meow~ How are youeow~ I really liked canned fisheow~!!...Is this what you wanted?	Няв~ Як справняв~ Я дуже любив рибні консервняв~!!... Ти цього хотів?
+Just because we are cats, it doesn't mean we are all the same. I'm also really depressed right now, so it's probably best for you to look for other cats to help you.	Те, що ми коти, не означає, що ми всі однакові. Я зараз теж дуже пригнічений, тож тобі, мабуть, краще пошукати інших котів, які допоможуть.
+Ask about dimensional rift fragments	Спитати про уламки просторового розламу
+Haha, I can't believe you are asking a cat about that. Our science is not something a lot of people pay attention to. We have our biggest interest in commerce and fishery.	Ха-ха, не віриться, що ти питаєш про таке кота. Нашою наукою мало хто цікавиться. Найбільше нас цікавлять торгівля й рибальство.
+Here's an advice. Don't waste your time with me. Look for other people to help you out.	Ось порада. Не марнуй зі мною час. Пошукай інших, хто допоможе.
+Here's some advice. Don't waste your time with me. Look for other people to help you out.	Ось порада. Не марнуй зі мною час. Пошукай інших, хто допоможе.
+Let me remind you before you forget, the materials you need to activate the rift fragment are ^000099 1 Dark Debris, 2 of each red/yellow/blue Gemstone^000000.	Нагадаю, поки не забув: для активації уламка розламу потрібні ^000099 1 Dark Debris, по 2 кожного red/yellow/blue Gemstone^000000.
+Hey~ Did you do the past experiment well?	Агов~ Добре провів експеримент із минулим?
+Hmm? What's wrong?	Хм? Що сталося?
+^000099He is busy fighting against Shelby. If no one stops this fight, it might be impossible to ever talk to him again.^000000	^000099Він зайнятий бійкою з Shelby. Якщо ніхто не зупинить цю бійку, з ним, може, вже ніколи не вдасться поговорити.^000000
+Ask about the dimensional rift.	Спитати про просторовий розлам.
+Ford doesn't know a difficult thing like that. Ford knows sardines well! Also mackerels! ^000099Dimension... Stuff Shelby knows better!^000000 But Shelby isn't working because he's a down. I don't either!!	Ford не знає таких складних речей. Ford добре знає сардини! А ще скумбрію! ^000099Виміри... Такі речі краще знає Shelby!^000000 Але Shelby не працює, бо пригнічений. І я теж!!
+^000099You hear the sound of two cats fighting.^000000	^000099Чути, як б'ються двоє котів.^000000
+You gave us salary! You are kind! Shelby likes you too! We don't have to starve anymore!	Ти дав нам платню! Ти добрий! Shelby теж тебе любить! Нам більше не треба голодувати!
+^000099Seeing how Shelby isn't screaming at Ford, he really must be in a good mood now.^000000	^000099Раз Shelby не кричить на Ford, він справді в доброму гуморі.^000000
+I've never seen you before... Are you a visitor?	Я тебе раніше не бачив... Ти відвідувач?
+I see, I don't think I ever saw you on our visitor's list. Who are you visiting?	Зрозуміло, здається, тебе немає в списку відвідувачів. До кого ти прийшов?
+Huh? I've got a visitor? Yahoo! It's a visit! Yay~	Га? До мене відвідувач? Ура! Відвідування! Ура~
+^000099The guard's expression grows dim. He looks so terrible upon just mentioning the name Clever...^000000	^000099Обличчя тюремника похмурнішає. Від самої згадки імені Clever він має жахливий вигляд...^000000
+Well, on the list at least... It doesn't seem like there is a visit scheduled with Clever...	Ну, принаймні за списком... Схоже, відвідування Clever не заплановано...
+Hey~ Guard~ What are you doing? Open this cell quickly, would you! This is a visit, hahaha! If you interfere with my visits, I'm going to sing everytime you work! Aren't you excited?	Агов~ Варто~ Що ти робиш? Відчиняй камеру мерщій! Це ж відвідування, ха-ха-ха! Якщо заважатимеш моїм відвідуванням, я співатиму щоразу, як ти працюєш! Хіба не чудово?
+Actually, why don't I start singing now?	Власне, а чом би не почати співати просто зараз?
+^000099The guard's face grows even dimmer. His expression betrays his great irritation with the curent situation.^000000	^000099Обличчя тюремника похмурнішає ще більше. Вираз видає велике роздратування теперішньою ситуацією.^000000
+You aren't on the list, but, haha, I guess this is an administrative error. Please go ahead. As far as the time for visitation, hm...	Тебе немає в списку, але, ха-ха, мабуть, це адміністративна помилка. Будь ласка, проходь. Щодо часу відвідування, хм...
+You can take as much time as you want. Don't worry about it, and take your time.	Можеш залишатися скільки хочеш. Не хвилюйся й не поспішай.
+This is all thanks to you! The fact that Mr. Clever is sleeping, it means that he won't be awake for a few days.	Це все завдяки тобі! Раз пан Clever спить, він не прокинеться кілька днів.
+I don't know when's the last time I've had this much peace. I pray for the blessing of your home tree.	Не пам'ятаю, коли востаннє мав такий спокій. Молюся про благословення твого родового дерева.
+^000099You gained experience points and job experience points, thanks to Clever's sleep and the guard's happiness.^000000	^000099Завдяки сну Clever і щастю тюремника ти здобув досвід і досвід професії.^000000
+Do you need something else?	Тобі ще щось потрібно?
+Look inside.	Зазирнути всередину.
+Get me out of here.	Випусти мене звідси.
+^000099I see a plain-looking journal. It seems to deal with third-rate gossip stories.^000000	^000099Бачу простенький журнал. Схоже, в ньому третьосортні плітки.^000000
+^990000---Eclage Monthly---^000000	^990000---Щомісячник Eclage---^000000
+^999900(Shocking! Birth of Eclage Special)^000000	^999900(Сенсація! Спецвипуск про народження Eclage)^000000
+^000099This must be the one that Clever talked about. Extreme articles are faded out. ^000000	^000099Мабуть, саме про нього казав Clever. Найгостріші статті вицвіли. ^000000
+^000099This isn't a history document. It's just a third-rate magazine. Let's look through the table of contents.^000000	^000099Це не історичний документ. Просто третьосортний журнал. Погляньмо на зміст.^000000
+Close the book	Закрити книгу
+Settlement of despair-------7p	Поселення відчаю-------7с.
+Brutality of the Elder Assembly-------48p	Жорстокість Ради старійшин-------48с.
+Eternal farewell--------132p	Вічне прощання--------132с.
+(Faded out areas)	(Вицвілі місця)
+^000099Doesn't seem very interesting.^000000	^000099Не здається надто цікавим.^000000
+^000099Chapter 1. Land of Despair^000000	^000099Розділ 1. Земля відчаю^000000
+Is there a problem in Yggdrasil? A smell of death began to fill the peaceful land.	Чи з Yggdrasil щось не так? Мирну землю почав сповнювати запах смерті.
+Polluted gardens, dried lands, attack of various mutant life forms. A huge change is found in Laphine's place of life.	Забруднені сади, висохлі землі, напади різних мутантів. У місцях життя Laphine сталися величезні зміни.
+^000099(I flip through various faded out pages.)^000000	^000099(Гортаю кілька вицвілих сторінок.)^000000
+Laphine's leaders did not doubt that this is the best place for Yggdrasil's guardian. Because of the Elder Assemblly's pressure to establish at such a barren land, it is now difficult to control Laphine citizens.	Вожді Laphine не сумнівалися, що це найкраще місце для вартового Yggdrasil. Оскільки Рада старійшин наполягла оселитися на такій безплідній землі, тепер важко втримувати громадян Laphine в покорі.
+Cursed times passed with many families and friends suffering through multiple diseases and attacks by indigenous life forms.	Минали прокляті часи: багато родин і друзів страждали від хвороб і нападів місцевих істот.
+^000099(The rest of it is faded out significantly, so it is hard to tell.)^000000	^000099(Решта сильно вицвіла, тож важко розібрати.)^000000
+^000099Chapter 2. Elder Assembly's Scheme^000000	^000099Розділ 2. Задум Ради старійшин^000000
+Elder Assembly continued to blame the Laphine leaders for ongoing failures.	Рада старійшин і далі звинувачувала вождів Laphine у постійних невдачах.
+Upon hearing that the land has been selected incorrectly, they internally decided to move the capital to the southern areas where the area is flourishing with forests.	Почувши, що землю обрано неправильно, вони потай вирішили перенести столицю на південь, де буяють ліси.
+^000099(I flip a ripped page.)^000000	^000099(Гортаю розірвану сторінку.)^000000
+The scouts sent south found the shocking truth. The forests in the south could not be close to being safe. 90% of the scouts sent were eliminated by an unknown monstrous figure.	Розвідники, послані на південь, виявили приголомшливу правду. Південні ліси були аж ніяк не безпечні. 90% розвідників знищила невідома чудовиськова постать.
+However, the Elder Assembly insisted that the area was our destiny and continued to delegate scouting teams. It was a ridiculous decision.	Однак Рада старійшин наполягала, що та місцевість — наша доля, і далі посилала розвідувальні загони. Це було безглузде рішення.
+As for the leaders, they needed something drastic to oppose Elder Assembly's ridiculous demands. The elders were just too old and ambitious to think practically.	Вождям же потрібно було щось рішуче, щоб протистояти безглуздим вимогам Ради старійшин. Старійшини були надто старі й честолюбні, щоб мислити практично.
+At this point, two Donas, ^000099Etran and Robert,^000000 suggested large-scale restorative efforts to the leaders. These were individuals of greatest restorative abilities and authority among the Laphines.	Тоді двоє Dona, ^000099Etran і Robert,^000000 запропонували вождям масштабне відновлення. Серед Laphine вони мали найбільші відновлювальні здібності й авторитет.
+The leaders began to listen to the strategies suggested by the experts of nature restoration who lived out the principles of restoration all their lives.	Вожді почали дослухатися до стратегій знавців відновлення природи, які все життя жили за принципами відновлення.
+The suggestions made by the two Dona were crystal clear. ^000099It was to create an enormous home tree to directly fellowship with Yggdrasil and to restore the land all at once^000000.	Пропозиції двох Dona були кришталево ясні. ^000099Створити величезне родове дерево, щоб напряму єднатися з Yggdrasil і відновити землю за один раз^000000.
+As expected, Elder Assembly completely undermines their suggestion. ^000099In order to create home tree, it was necessary to drain the life force from the land. ^000000	Як і слід було чекати, Рада старійшин цілком знецінює їхню пропозицію. ^000099Щоб створити родове дерево, треба було висмоктати з землі життєву силу. ^000000
+As such, ^000099creating a home tree to restore the land could be an obstacle instead.^000000 The Elder Assembly argued that the process would be impossible.	Тож ^000099створення родового дерева для відновлення землі могло натомість стати перешкодою.^000000 Рада старійшин стверджувала, що цей процес неможливий.
+And they continued to say that for everyone to live, it would be better to move to the south than to restore the barren land. That was their ploy to begin with.	І вони й далі казали, що, аби всі вижили, краще переселитися на південь, ніж відновлювати безплідну землю. Від початку це й був їхній задум.
+^000099(Pages were ripped after this.)^000000	^000099(Далі сторінки вирвано.)^000000
+There is a folded page.	Є загнута сторінка.
