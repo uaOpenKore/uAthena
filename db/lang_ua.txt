@@ -77457,3 +77457,603 @@ Not enough %s.	Бракує %s.
 ^FF0000Exchange 10 random items with 10 %ss.^000000	^FF0000Обміняти 10 випадкових предметів на 10 %s.^000000
 ^FF0000The items exchanged above cannot be withdrawn, nor can it be exchanged to %s.^000000	^FF0000Обміняні вище предмети не можна повернути чи обміняти на %s.^000000
 You do not have enough %s.	Тобі бракує %s.
+%s was opened 10 times!	%s відкрито 10 разів!
+my ^FF0000%s Reset^000000 service?	мою послугу ^FF0000скидання %s^000000?
+with the %s Reset service.	послугою скидання %s.
+If you're here for my %s	Якщо ти прийшов по моє %s
+reset your %ss until the	скинути свої %s, поки
+%s Reset service I provide.	послуга скидання %s, яку я надаю.
+my %s Redistribution	мій перерозподіл %s
+for the %s Reset service	за послугу скидання %s
+offer %s Resets to the	пропоную скидання %s для
+You don't have any %s...	У тебе немає %s...
+Remaining access: %s	Лишилося доступів: %s
+Let me check %s's current arena points.	Перевірю поточні бали арени %s.
+%s has total ^3131FF%s^000000 points.	У %s загалом ^3131FF%s^000000 балів.
+Currently the top player of the arena lvl 50 stage is ^3131FF %s^000000, the top record is ^3131FF%s^000000 minutes ^3131FF%s^000000 seconds.	Зараз найкращий гравець етапу арени 50 рівня — ^3131FF %s^000000, найкращий рекорд — ^3131FF%s^000000 хв ^3131FF%s^000000 с.
+Currenly the top player of the arena lvl 60 stage is ^3131FF%s^000000, the top record is ^3131FF%s^000000 minutes ^3131FF%s^000000 seconds.	Зараз найкращий гравець етапу арени 60 рівня — ^3131FF%s^000000, найкращий рекорд — ^3131FF%s^000000 хв ^3131FF%s^000000 с.
+Currenly the top player of the arena lvl 70 stage is ^3131FF%s^000000, the top record is ^3131FF%s^000000 minutes ^3131FF%s^000000 seconds.	Зараз найкращий гравець етапу арени 70 рівня — ^3131FF%s^000000, найкращий рекорд — ^3131FF%s^000000 хв ^3131FF%s^000000 с.
+Currenly the top player of the arena lvl 80 stage is ^3131FF%s^000000, the top record is ^3131FF%s^000000 minutes ^3131FF%s^000000 seconds.	Зараз найкращий гравець етапу арени 80 рівня — ^3131FF%s^000000, найкращий рекорд — ^3131FF%s^000000 хв ^3131FF%s^000000 с.
+Currenly the top party is ^3131FF%s^000000, the top record is ^3131FF%s^000000 minutes ^3131FF%s^000000 seconds.	Зараз найкраща група — ^3131FF%s^000000, найкращий рекорд — ^3131FF%s^000000 хв ^3131FF%s^000000 с.
+You have chosen to restart lvl %s arena stage.	Ти вирішив перезапустити етап арени %s рівня.
+Current lvl 50 ranker's play time has been rearranged to ^FF0000%s^000000 minutes and ^FF0000%s^000000 seconds.	Час гри поточного лідера 50 рівня змінено на ^FF0000%s^000000 хв і ^FF0000%s^000000 с.
+Current lvl 60 ranker's play time has been rearranged to ^FF0000%s^000000 minutes and ^FF0000%s^000000 seconds.	Час гри поточного лідера 60 рівня змінено на ^FF0000%s^000000 хв і ^FF0000%s^000000 с.
+Current lvl 70 ranker's play time has been rearranged to ^FF0000%s^000000 minutes and ^FF0000%s^000000 seconds.	Час гри поточного лідера 70 рівня змінено на ^FF0000%s^000000 хв і ^FF0000%s^000000 с.
+Current lvl 80 ranker's play time has been rearranged to ^FF0000%s^000000 minutes and ^FF0000%s^000000 seconds.	Час гри поточного лідера 80 рівня змінено на ^FF0000%s^000000 хв і ^FF0000%s^000000 с.
+Current party ranker's play time has been rearranged to ^FF0000%s^000000 minutes and ^FF0000%s^000000 seconds.	Час гри поточної групи-лідера змінено на ^FF0000%s^000000 хв і ^FF0000%s^000000 с.
+Would you like to take a picture with a %s?	Хочеш сфотографуватися з %s?
+Currently there are %s people in lvl 50s map.	Зараз на мапі 50-х рівнів %s людей.
+Currently there are %s people in lvl 60s map.	Зараз на мапі 60-х рівнів %s людей.
+Currently there are %s people in lvl 70s map.	Зараз на мапі 70-х рівнів %s людей.
+Currently there are %s people in lvl 80s map.	Зараз на мапі 80-х рівнів %s людей.
+Currently there are %s people in party map.	Зараз на груповій мапі %s людей.
+Currently there are %s people in the waiting room.	Зараз у кімнаті очікування %s людей.
+Would you like to exchange your arena points with %s?	Хочеш обміняти свої бали арени на %s?
+You can exchange ^3131FF%s arena points with %s %s^000000.	Можна обміняти ^3131FF%s балів арени на %s %s^000000.
+^FF00000%s^000000 more times if we continue	^FF00000%s^000000 разів більше, якщо продовжимо
+%s Mercenary Guild.	%s Гільдія найманців.
+%s Mercenary?	Найманець %s?
+So you want to hire a %s	Отже, ти хочеш найняти %s
+Grade %s Mercenary?	Найманець %s розряду?
+Base Level %s or higher, and	Базовий рівень %s або вище, і
+must pay the %s,000 zeny fee.	маєш сплатити %s,000 zeny.
+with the %s Mercenary	з найманцем %s
+%s or more Loyalty with us.	%s або більше лояльності в нас.
+once you reach Base Level %s.	щойно досягнеш базового рівня %s.
+The hiring fee is %s,000 zeny.	Плата за наймання — %s,000 zeny.
+each cost %s zeny.	кожен коштує %s zeny.
+Here's your %s.	Ось твій %s.
+Your name is...^3131FF%s^000000, isn't it?	Тебе звуть...^3131FF%s^000000, так?
+^3131FF%s^000000, total time you spent to pass the battle..	^3131FF%s^000000, загальний час, який ти витратив на проходження бою..
+is %sminutes %sseconds.	— %s хв %s с.
+The fastest player among people who cleared lvl 50s arena time force battle is ^3131FF%s^000000.	Найшвидший гравець серед тих, хто пройшов бій на час арени 50-х рівнів, — ^3131FF%s^000000.
+^3131FF%s^000000's running time was ^3131FF%s^000000minutes ^3131FF%s^000000seconds.	Час ^3131FF%s^000000 — ^3131FF%s^000000 хв ^3131FF%s^000000 с.
+You have been recorded as the fastest player among people who cleared ^FF0000Arena Time Force Battle lvl 50s^000000, ^3131FF%s^000000.	Тебе записано як найшвидшого гравця серед тих, хто пройшов ^FF0000Бій на час арени 50-х рівнів^000000, ^3131FF%s^000000.
+The fastest player among people who cleared lvl 60s arena time force battle is ^3131FF%s^000000.	Найшвидший гравець серед тих, хто пройшов бій на час арени 60-х рівнів, — ^3131FF%s^000000.
+You have been recorded as the fastest player among people who cleared ^FF0000Arena Time Force Battle lvl 60s^000000, ^3131FF%s^000000.	Тебе записано як найшвидшого гравця серед тих, хто пройшов ^FF0000Бій на час арени 60-х рівнів^000000, ^3131FF%s^000000.
+The fastest player among people who cleared lvl 70s arena time force battle is ^3131FF%s^000000.	Найшвидший гравець серед тих, хто пройшов бій на час арени 70-х рівнів, — ^3131FF%s^000000.
+You have been recorded as the fastest player among people who cleared ^FF0000Arena Time Force Battle lvl 70s^000000, ^3131FF%s^000000.	Тебе записано як найшвидшого гравця серед тих, хто пройшов ^FF0000Бій на час арени 70-х рівнів^000000, ^3131FF%s^000000.
+The fastest player among people who cleared lvl 80s arena time force battle is ^3131FF%s^000000.	Найшвидший гравець серед тих, хто пройшов бій на час арени 80-х рівнів, — ^3131FF%s^000000.
+You have been recorded as the fastest player among people who cleared ^FF0000Arena Time Force Battle lvl 80s^000000, ^3131FF%s^000000.	Тебе записано як найшвидшого гравця серед тих, хто пройшов ^FF0000Бій на час арени 80-х рівнів^000000, ^3131FF%s^000000.
+The fastest party among people who cleared party arena time force battle is ^3131FF%s^000000.	Найшвидша група серед тих, хто пройшов груповий бій на час арени, — ^3131FF%s^000000.
+You have entered ^3131FF%s^000000. Is it correct?	Ти ввів ^3131FF%s^000000. Правильно?
+%s Arena Points	%s балів арени
+and %s Turbo Track Points.	і %s балів Turbo Track.
+into 5 Arena Points %s times.	у 5 балів арени %s разів.
+A total of %s Turbo Track Points were converted into	Загалом %s балів Turbo Track перетворено на
+%s Arena Points.	%s балів арени.
+^4682B4%s^000000 Arena Points	^4682B4%s^000000 балів арени
+and ^00688B%s^000000 Turbo Track Points.	і ^00688B%s^000000 балів Turbo Track.
+you've converted %s Track	ти перетворив %s балів
+Points into %s Arena Point.	Track на %s балів арени.
+HP and SP for you, %s.	HP і SP для тебе, %s.
+^3131FF%s^000000, right?	^3131FF%s^000000, так?
+in %s min and %s seconds!	за %s хв і %s с!
+Currently, ^3131FF%s^000000	Зараз ^3131FF%s^000000
+of ^3131FF%s^000000 minutes, ^3131FF%s^000000 seconds, of the Acolyte Class Time Force Battle.	з ^3131FF%s^000000 хв ^3131FF%s^000000 с у Бою на час класу Аколітів.
+record. ^3131FF%s^000000, your	рекорд. ^3131FF%s^000000, твій
+with a time of ^3131FF%s^000000 minutes	з часом ^3131FF%s^000000 хв
+and ^3131FF%s^000000 seconds. Thank you	і ^3131FF%s^000000 с. Дякую
+with a time of ^3131FF%s minutes	з часом ^3131FF%s хв
+and ^3131FF%s seconds. Thank you	і ^3131FF%s с. Дякую
+Sorry, but you base level has to be between LV %s and LV %s.	Вибач, але твій базовий рівень має бути від %s до %s.
+%s Here, your documents are processed.	%s Ось, твої документи оформлено.
+%s Well, you should get going to Eclage.	%s Що ж, тобі варто вирушати до Eclage.
+Let's go!%s!	Ходімо!%s!
+Um... %s I ask because you look so dependable.	Е... %s Я питаю, бо ти виглядаєш таким надійним.
+%s would you mind ^0000cdvisiting my big brother in my place^000000 to find out what's going on and let me know?	%s, чи не міг би ти ^0000cdпровідати мого старшого брата замість мене^000000, дізнатися, що відбувається, і розповісти мені?
+%s - Hello, what brings you here?	%s - Привіт, що привело тебе сюди?
+Um... %s It looks like what you have in your coat is my letter...?	Е... %s Схоже, у твоєму плащі мій лист...?
+Sure, I'll write you another one %s. Compared to the trouble you have to go through, this is not a problem at all.	Звісно, я напишу тобі ще один, %s. Порівняно з тим, через що тобі доводиться проходити, це зовсім не проблема.
+Oh, %s Have you met my brother yet? How is he doing?	О, %s Ти вже зустрів мого брата? Як він?
+Yes. I know. That's why %s I asked you to help.	Так. Я знаю. Тому, %s, я й попросив тебе допомогти.
+%s You have much experience and have the necessary skills.	%s У тебе великий досвід і потрібні навички.
+%s Are you going to help me?	%s Ти мені допоможеш?
+All of the ^0000CDingredients^000000 in this research report are very difficult for me to gather myself. %s I would like to ask for your help.	Усі ^0000CDінгредієнти^000000 з цього дослідницького звіту мені дуже важко зібрати самому. %s Я хотів би попросити тебе про допомогу.
+All I can trust is you %s. Thank you.	Довіряти я можу лише тобі, %s. Дякую.
+Um... Where did you say the items were %s?	Е... Де, ти казав, були ці предмети, %s?
+I wish you best of luck in the coming future %s.	Бажаю тобі удачі в майбутньому, %s.
+%s ^006400Concentration Potion^000000	%s ^006400Concentration Potion^000000
+Featuring%s!	У головній ролі%s!
+You are here.%sI don't know what you did but Mr. Clever is quiet now.	Ти тут.%sНе знаю, що ти зробив, але пан Клевер тепер мовчить.
+No, no! What are you saying...%sYour prison visits are welcome at any time. I'll do it for you especially if it's for Mr. Clever!	Ні, ні! Що ти кажеш...%sТвої відвідини в'язниці завжди бажані. Я зроблю це для тебе, особливо якщо це заради пана Клевера!
+%sAre you already leaving? Ah... That's no good~ It just got quiet!!	%sТи вже йдеш? А... Це погано~ Щойно стало тихо!!
+What! What are you talking about? %s Is the time for a visitation a problem for you? Here.. I will extend it for 3 hours!	Що! Про що ти? %s Час відвідин для тебе проблема? Ось.. Я продовжу його на 3 години!
+It's not a song. %swhen you are not here, Mr. Clever keeps chanting some kind of spell and tortures me!	Це не пісня. %sколи тебе тут немає, пан Клевер усе бубонить якесь закляття й мучить мене!
+Thank you so much. %s if it weren't for you, I wouldn't have been able to achieve my long-cherished wish.	Щиро дякую. %s якби не ти, я не зміг би здійснити свою давню мрію.
+%s referred me (%s) to you.	%s направив мене (%s) до тебе.
+You're back. %s While you were gone, I added various functionalities onto the spare rift reactor.	Ти повернувся. %s Поки тебе не було, я додав різні функції до запасного реактора розлому.
+Well, there's really nothing else to improve. I'll let you, %s, especially to use this whenever you want.	Що ж, покращувати більше нічого. Дозволю тобі, %s, особливо, користуватися ним будь-коли.
+^000099%s^000000? ... That means...	^000099%s^000000? ... Це означає...
+Hmm? You want to visit ^000099%s^000000? I don't see that visitation on the list. Are you sure you made a formal request?	Гм? Ти хочеш відвідати ^000099%s^000000? Я не бачу таких відвідин у списку. Ти точно подавав офіційний запит?
+Is this real. This isn't a dream, is it... %s.	Невже це правда. Це ж не сон... %s.
+Hey, are you there? I can't hear my own voice. Hey!! %s Can you hear me?	Гей, ти там? Я не чую власного голосу. Гей!! %s Ти мене чуєш?
+Present%sDog	Подарунок%sПес
+Come to think of it,%s, you disappeared after leaving me in front of home tree!	Як подумати,%s, ти зник, залишивши мене перед рідним деревом!
+Current Status of Mushroom is -%sand	Поточний стан Гриба -%sі
+Nine status is -%s	Стан Дев'ятки -%s
+Mushroom status is -%s	Стан Гриба -%s
+[Wall Note %s]	[Записка на стіні %s]
+%s is you doing whatever Shenime tells you to do and finding out the truth...?	%s — це ти робиш усе, що каже Шеніме, і шукаєш правду...?
+We have to take care of the Orb and Shenime, but the biggest problem right now is %s taking care -.	Нам треба подбати про Сферу й Шеніме, але найбільша проблема зараз — %s піклується -.
+Then we return to the problem of %s- ....	Тоді повертаємося до проблеми %s- ....
+Let Kar proceed with the official works and %s let - be in charge of finding Shenime.	Хай Кар займається офіційними справами, а %s хай - відповідає за пошуки Шеніме.
+- ,%swho recently became famous.	- ,%sякий нещодавно прославився.
+Where should the %s book be placed?	Куди слід поставити %s книгу?
+Book 1 was placed at the %s spot.	Книгу 1 поставлено на місце %s.
+%s! I have nothing more to say to this guy.	%s! Мені більше нічого сказати цьому типу.
+%s you are~	%s ти~
+Total %s accounts, right?	Загалом %s рахунків, так?
+The number of cans you need is %s pieces.	Потрібна кількість банок — %s шт.
+%s accounts were invested in.	Вкладено в %s рахунків.
+%s's accounts increase to 20,000.	Рахунки %s зростають до 20,000.
+Now, %s, you can't invest further	Тепер, %s, ти не можеш вкладати більше
+%s accounts have been invested in.	Вкладено в %s рахунків.
+Number of accounts: %s	Кількість рахунків: %s
+%s, welcome~	%s, ласкаво просимо~
+%s~ I felt something upon your arrival.	%s~ Я дещо відчув, коли ти прийшов.
+Wow, thank you, %s~!	Ого, дякую, %s~!
+%s~ with your help	%s~ з твоєю допомогою
+Dear %s ~	Любий %s ~
+Ah, ah! Thanks to you, %s!	А, а! Дякуючи тобі, %s!
+It could've really been a disaster, if you, %s, didn't help us.	Це справді могло стати катастрофою, якби ти, %s, нам не допоміг.
+- to be so %s. -	- бути таким %s. -
+- Poured water on the %s skin. -	- Полито водою %s шкіру. -
+- the %s skin -	- %s шкіра -
+- The %s skin turned -	- %s шкіра стала -
+Then to %s~	Тоді до %s~
+^4d4dff %s ^000000 .	^4d4dff %s ^000000 .
+The order will be %s^000000.	Порядок буде такий: %s^000000.
+Delicate %s lights surround the %s.	Ніжні %s вогники оточують %s.
+^4d4dffYou have passed the %s! Run to the next destination!^000000	^4d4dffТи пройшов %s! Біжи до наступного пункту!^000000
+Which color button do you want to press %s?	Кнопку якого кольору хочеш натиснути, %s?
+My name is %s, Mr. Cat.	Мене звуть %s, пане Коте.
+Oh, ^0000FF%s^000000.	О, ^0000FF%s^000000.
+I like you, %s %s. Will you help us get out of this 10 game losing streak? Ehehe~	Ти мені подобаєшся, %s %s. Допоможеш нам вийти з цієї серії з 10 поразок? Е-хе-хе~
+Wow. I respect you, %s.	Ого. Поважаю тебе, %s.
+%s, will you help me out?	%s, допоможеш мені?
+I appreciate your help, %s. heh~	Дякую за допомогу, %s. хе~
+Heh~ I would much appreciate your help, %s~.	Хе~ Я був би дуже вдячний за твою допомогу, %s~.
+%s! Heh~	%s! Хе~
+Well, I kind of was eavesdropping when %s and Manager Cat were talking together. Heh~	Ну, я трохи підслуховував, коли %s і Менеджер Кіт розмовляли. Хе~
+Hey, %s. What did you say? Heh~	Гей, %s. Що ти сказав? Хе~
+I have a favor to ask you, %s...	У мене до тебе прохання, %s...
+Heh~ I feel strongly that you, %s, can be trusted for this. Heh~	Хе~ Я твердо відчуваю, що тобі, %s, можна це довірити. Хе~
+I didn't expect a refusal from a person like you, %s.	Не очікував відмови від такої людини, як ти, %s.
+We will always welcome you, %s, as a guest member of the Cat Gamers.	Ми завжди раді тобі, %s, як гостьовому члену Cat Gamers.
+Heh~ Ok, %s. I will see you in an hour. Heh~	Хе~ Гаразд, %s. Побачимося за годину. Хе~
+Aren't you %s?	Хіба ти не %s?
+But, let me tell you once again, %s.	Але дозволь сказати тобі ще раз, %s.
+%s will become our honorable member!!	%s стане нашим почесним членом!!
+Heh~ Hello, %s. How is it going practicing with the players?	Хе~ Привіт, %s. Як тренування з гравцями?
+Heh~ Wow, %s! I'm so touched by your care for the players.	Хе~ Ого, %s! Мене так зворушує твоя турбота про гравців.
+Heh~ For 13 years of my life, I've never seen anyone like you, %s. Heh~	Хе~ За 13 років свого життя я ніколи не бачив такого, як ти, %s. Хе~
+Heh~ %s, which player's condition are you interested in?	Хе~ %s, стан якого гравця тебе цікавить?
+Heh~ Please keep up the good work, %s. Heh~	Хе~ Так тримати, %s. Хе~
+Heh~ Hello there~ %s. You have such good manners~ Heh~	Хе~ Привіт~ %s. У тебе такі гарні манери~ Хе~
+Heh~ There should be more people like you, %s. Heh~	Хе~ Має бути більше таких людей, як ти, %s. Хе~
+Heh~ Please practice with our players more often~ Heh~ So they can learn some manners from you, %s. Heh~	Хе~ Будь ласка, частіше тренуйся з нашими гравцями~ Хе~ Щоб вони навчилися в тебе манер, %s. Хе~
+Heh~ What happened to your face, %s? Guess you lost from the practice, right? Heh~	Хе~ Що з твоїм обличчям, %s? Мабуть, програв на тренуванні, так? Хе~
+Heh~ It's not like I didn't feed them right... Heh~ I hope it was not too much for you, %s.	Хе~ Не те щоб я їх погано годував... Хе~ Сподіваюся, це було не надто для тебе, %s.
+Heh?! There's no favor note for you, %s. Heh~ What do you want to report? Heh~	Хе?! Для тебе немає записки з проханням, %s. Хе~ Про що хочеш доповісти? Хе~
+Heh~ Thanks for coming by, %s. Heh~ Keep up the good work. Heh~	Хе~ Дякую, що зайшов, %s. Хе~ Так тримати. Хе~
+Meow~ Aren't you %s? I heard Cat Gamers Director ordered a special certificate, meow~	Няв~ Хіба ти не %s? Я чув, Директор Cat Gamers замовив особливий сертифікат, няв~
+What is this? What do you mean by '%s'...?	Що це? Що ти маєш на увазі під '%s'...?
+What is this? What do you mean by '%s'? Meow...	Що це? Що ти маєш на увазі під '%s'? Няв...
+Hey, ^0000FF%s^000000. You haven't done what we asked you for. A promise is a promise, you know.	Гей, ^0000FF%s^000000. Ти не зробив того, що ми просили. Обіцянка є обіцянка, знаєш.
+Oh, ^0000FF%s^000000? Want to play the Rock Paper Scissors game?	О, ^0000FF%s^000000? Зіграємо в «Камінь, ножиці, папір»?
+%s match ~~	Матч %s ~~
+[Ser & %s]	[Сер і %s]
+[Ser] %s	[Сер] %s
+You were %s, I was %s~	Ти показав %s, я показав %s~
+I won %s times, and you, %s, won %s times, right?	Я виграв %s разів, а ти, %s, виграв %s разів, так?
+%s has won the game.	%s виграв гру.
+%s has lost. Ha... Ha...	%s програв. Ха... Ха...
+Oh, ^0000FF%s^000000 meow? Want to play the Rock Paper Scissors game meow?	О, ^0000FF%s^000000, няв? Зіграємо в «Камінь, ножиці, папір», няв?
+%s match ~~ meow.	Матч %s ~~ няв.
+I won %s times meow, and you, %s, won %s times, right meow?	Я виграв %s разів, няв, а ти, %s, виграв %s разів, так, няв?
+Oh great member you, ^0000FF%s^000000~ Let's play ChamChamCham yo~	О, чудовий члене, ^0000FF%s^000000~ Зіграймо в ЧамЧамЧам, йо~
+^0000FF%s^000000 with ^DE2B21%s^000000 winning streak yo~	^0000FF%s^000000 із серією перемог ^DE2B21%s^000000, йо~
+I expect that you, %s, can beat ^0000FF%s^000000 sometime yo~	Сподіваюся, ти, %s, колись переможеш ^0000FF%s^000000, йо~
+[Kuka & %s]	[Кука і %s]
+%s has won %s times yo~ Next game starts yo~	%s виграв %s разів, йо~ Наступна гра починається, йо~
+After the practice, %s has won %s in a row yo~	Після тренування %s виграв %s поспіль, йо~
+Congrats yo~ You won ^DE2B21%s^000000 in a row yo~	Вітаю, йо~ Ти виграв ^DE2B21%s^000000 поспіль, йо~
+You won ^DE2B21%s^000000 more than the recent ^DE2B21%s^000000 record yo~ Congrats yo~	Ти виграв на ^DE2B21%s^000000 більше за нещодавній рекорд ^DE2B21%s^000000, йо~ Вітаю, йо~
+And you have won ^DE2B21%s^000000 more than ^0000FF%s^000000's ^DE2B21%s^000000 winning streak yo~ New record yo~ Congrats yo~	І ти виграв на ^DE2B21%s^000000 більше за серію перемог ^0000FF%s^000000 у ^DE2B21%s^000000, йо~ Новий рекорд, йо~ Вітаю, йо~
+Congrats yo~ For winning %s times I'll give you %s cans yo~ Well done yo~ Come back tomorrow yo~	Вітаю, йо~ За %s перемог я дам тобі %s банок, йо~ Молодець, йо~ Приходь завтра, йо~
+%s didn't win at all yo~ You must work it out yo~	%s зовсім не виграв, йо~ Тобі треба потренуватися, йо~
+Regular snacks for our players have been reduced yo~ %s should go get 30 Rat Tails, and report to our Cat Gamers Director yo~	Звичайні перекуси для наших гравців урізали, йо~ %s має принести 30 Rat Tail і доповісти нашому Директорові Cat Gamers, йо~
+KungKung (^FF0000%s^000000/100)	КунгКунг (^FF0000%s^000000/100)
+[KungKung & %s]	[КунгКунг і %s]
+Tip: ^F86A08%s^000000	Порада: ^F86A08%s^000000
+Game ^C1653E%s^000000 results...	Результати гри ^C1653E%s^000000...
+~ Flag Game challenger %s ~	~ Учасник гри з прапорцями %s ~
+^FF0000%s^000000 for game ^C1653E%s^000000.	^FF0000%s^000000 у грі ^C1653E%s^000000.
+%s Flag Point remaining.	Лишилося %s балів прапорця.
+^FF0000%s^000000 the flag for game ^C1653E%s^000000.	^FF0000%s^000000 прапорець у грі ^C1653E%s^000000.
+%s Flag Point remaining for %s.	Лишилося %s балів прапорця для %s.
+Congrats %s. You have succeed on not waving your flag.	Вітаю, %s. Тобі вдалося не махнути прапорцем.
+Game %s has ended properly. Point penalty will be given after %s more.	Гру %s завершено як слід. Штраф балів буде після ще %s.
+After %s games, %s has %s Flag Point left.	Після %s ігор у %s лишилося %s балів прапорця.
+Congratulations. You have won the Flag-Waving Game. %s Canned Foods will be given as the present.	Вітаю. Ти виграв гру з махання прапорцями. Як подарунок отримаєш %s консервів.
+Recently, there have been a few that gained recognition for their bravery among the villagers.%s, %s, %s... Isn't that amazing?	Нещодавно кілька людей здобули визнання селян за хоробрість.%s, %s, %s... Хіба не дивовижно?
+Yesterday, I saw someone who was carried off to the hospital after rolling down the stairs at the park. That person went by the name of %s. I wonder if that person is alright.	Учора я бачив, як когось відвезли до лікарні після того, як він скотився сходами в парку. Ця людина звалася %s. Цікаво, чи з нею все гаразд.
+The one who contributed the most in the Jejeling hunt was %s.	Найбільше в полюванні на Jejeling зробив %s.
+Recently among visitors, one became a close friend to me. Do you know %s? Oh, of course you are a good friend as well.	Нещодавно серед відвідувачів один став мені близьким другом. Знаєш %s? О, звісно, ти теж добрий друг.
+There was a traveler who is as brave as you. The traveler went by the name of %s. Do you know that person?	Був мандрівник, такий самий хоробрий, як ти. Він звався %s. Знаєш цю людину?
+There is a traveler recently that has been gaining popularity in the village. The traveler's name was %s. Outsiders seem to be very vigorous.	Останнім часом у селищі набирає популярності один мандрівник. Його звали %s. Чужинці, здається, дуже енергійні.
+I have never in my life living as a Mumbaki seen a soul as pure and as strong as that of %s's. Yes, even stronger and purer than yours.	За все своє життя Мумбакі я не бачив душі такої чистої й сильної, як у %s. Так, навіть сильнішої й чистішої за твою.
+I witnessed a traveler who flipped backward after stepping on a fruit peel. %s. He cried out 'Ouch! Somebody please help~'. We all had a good laugh.	Я бачив мандрівника, який перекинувся назад, наступивши на шкірку фрукта. %s. Він закричав: «Ой! Хтось, допоможіть~». Ми всі добре посміялися.
+I don't know if you are aware of this, but %s even aided Baryo. I feel good to know that there is a one more good soul around.	Не знаю, чи ти в курсі, але %s навіть допомагав Baryo. Мені приємно знати, що поруч є ще одна добра душа.
+Do you know Capre? I hear %s travelers are helping out Capre... Anyhow...	Ти знаєш Капре? Я чув, мандрівники %s допомагають Капре... Хай там як...
+There are plenty of Spiritual Protection these days. %s was keen at giving out Spiritual Protections. Is it a tradition where you come from?	Останнім часом багато Духовного захисту. %s охоче роздавав Духовний захист. Це традиція там, звідки ти?
+I hear that, between merchants, %s? The name seems to pop up a lot. He seems to be talented in the business.	Чув, серед торговців — %s? Це ім'я часто спливає. Здається, він талановитий у торгівлі.
+Once, I saw a traveler who slipped on a piece of fruit. 'Someone help %s~' he shouted, which gave me a good laugh.	Якось я бачив мандрівника, що послизнувся на фрукті. «Хтось, допоможіть %s~» — закричав він, і я добре посміявся.
+I hear that %s is famous in Baryo. Why don't you try for some fame?	Чув, що %s відомий у Baryo. Чому б і тобі не спробувати прославитися?
+Ha ha, I had a dream last night, you see, and there was %s in the dream. Ha ha... Strange indeed...	Ха-ха, знаєш, мені вночі наснився сон, і в ньому був %s. Ха-ха... Справді дивно...
+Sometimes, my wife makes these sounds in her sleep. %s... %s... she says. Who is it? Do you know?! Is she possessed by a ghost?	Іноді моя дружина видає уві сні такі звуки. %s... %s... — каже вона. Хто це? Ти знаєш?! Невже в неї вселився привид?
+It's all thanks to %s for changing the atmosphere of the house. It seems like we were saved by the Holy Artifact and Spiritual Protection.	Це все завдяки %s, що атмосфера в домі змінилася. Здається, нас урятували Святий артефакт і Духовний захист.
+Without the slightest doubt, the most famous person in town is %s. Even famous in Baryo they say.	Без найменшого сумніву, найвідоміша людина в місті — %s. Кажуть, навіть у Baryo відома.
+Merchant Woeon says 'Our %s sir/ma'am' 'we %s sir/ma'am' during drinking. I wonder what happened between the two of them?	Торговець Воеон, випиваючи, каже «Наш %s пан/пані», «ми %s пан/пані». Цікаво, що між ними сталося?
+You know. %s. You are my hero for becoming stronger. I look up to you!	Знаєш. %s. Ти мій герой, бо став сильнішим. Я тебе поважаю!
+I've seen you, %s beating those Jejelings outside the town. The energy... I... I was so impressed!	Я бачив, як ти, %s, бив тих Jejeling за містом. Та енергія... Я... я був так вражений!
+You, %s, lit up my soul. It sparkles, you know. No? You don't?	Ти, %s, запалив мою душу. Вона сяє, знаєш. Ні? Не знаєш?
+As far as I can see, recently, %s is the most diligent person around. He's like a god of hard work.	Наскільки я бачу, останнім часом %s — найстаранніша людина довкола. Він як бог працьовитості.
+%smade a huge discovery. A dragon, they say.	%sзробив величезне відкриття. Дракона, кажуть.
+What is this! You said you wanted to upgrade %s but why are you giving me this? You should be wearing %s.	Що це! Ти казав, що хочеш покращити %s, то навіщо даєш мені це? Ти маєш бути вдягнений у %s.
+Awesome! Then let's start refining %s.	Чудово! Тоді почнімо заточувати %s.
+I am %s. You are Totoy, right? People say you've found a treasure. Is it true?	Я %s. Ти Тотой, так? Кажуть, ти знайшов скарб. Це правда?
+Oh by the way, when [%s], you were gone, I tried the door.	О, до речі, коли [%s], тебе не було, я спробував двері.
+Time Value: (%s/344)	Значення часу: (%s/344)
+Lesser Agimat Value: (%s/1,000)	Значення Lesser Agimat: (%s/1,000)
+Cross Value: (%s/1,000)	Значення хреста: (%s/1,000)
+Dyestuffs Value: (%s/300)	Значення барвників: (%s/300)
+Recent Tattoo Creator: %s	Останній автор татуювання: %s
+Villagers say that an adventurer named %s got a tattoo at the festival.	Селяни кажуть, що шукач пригод на ім'я %s зробив татуювання на святі.
+An adventurer named %s is famous in the village.	Шукач пригод на ім'я %s відомий у селищі.
+Lesser Agimat %s, Silver Cross %s, Dyestuff %s so far.	Lesser Agimat %s, Silver Cross %s, барвник %s на цей момент.
+Thanks! %s %s!!	Дякую! %s %s!!
+Wow! %s You've brought %s!	Ого! %s Ти приніс %s!
+Eh... oh? I already have all the %s I need. %s! But thank you for helping.	Е... о? У мене вже є всі потрібні %s. %s! Але дякую за допомогу.
+Sigh~ %s! Where is the %s?	Ох~ %s! Де %s?
+Sigh~ You don't have any %s.	Ох~ У тебе немає %s.
+%s! How many %s can you give me from the %s you have?	%s! Скільки %s ти можеш дати мені з наявних %s?
+Sigh... I'm short of %s.	Ох... Мені бракує %s.
+He he... Thanks. %s!	Хе-хе... Дякую. %s!
+Whoa! We've collected all the %s we need. Happy~!	Ого! Ми зібрали всі потрібні %s. Яке щастя~!
+I only need %s more %s.	Мені потрібно ще лише %s %s.
+Need 10 Ancient Grudges, 1 Piece of %s's Spirit, and 1 %s Doll to create a ^EE1D11%s Agimat Tattoo^000000.	Потрібно 10 Ancient Grudge, 1 Piece of %s's Spirit і 1 %s Doll, щоб створити ^EE1D11%s Agimat Tattoo^000000.
+And then %s stared intensely at the doll as if to remember every detail of it in his head.	А потім %s пильно втупився в ляльку, ніби запам'ятовуючи кожну деталь.
+Received back 5 Ancient Grudges, %s Doll, and Piece of %s's Spirit.	Повернено 5 Ancient Grudge, %s Doll і Piece of %s's Spirit.
+The %s Tattoo was completed almost instantly.	Татуювання %s завершено майже миттєво.
+Looks like he is satisfied with the %s drawing.	Схоже, він задоволений малюнком %s.
+The Tattooist's eyes started to shine after staring at the sky for awhile, then he broke the Piece of %s's Spirit with both his hands.	Очі татуювальника засяяли після того, як він деякий час дивився на небо, а потім він обома руками розламав Piece of %s's Spirit.
+The Piece of %s's Spirit is shattered into powder. The Tattooist's hands are glowing.	Piece of %s's Spirit розсипається на порох. Руки татуювальника світяться.
+All Ancient Grudges started to burn and then the glowing light from the %s drawing faded away.	Усі Ancient Grudge спалахнули, а потім сяйво від малюнка %s згасло.
+Light faded away and the %s drawing is no longer the simple one it was before.	Світло згасло, і малюнок %s уже не такий простий, як раніше.
+The %s drawing looks as if it is... alive.	Малюнок %s виглядає так, ніби... живий.
+The ^EE1D11%s Agimat Tattoo^000000 you've waited for is now completed.	^EE1D11%s Agimat Tattoo^000000, на яке ти чекав, готове.
+Will you buy %s?	Купиш %s?
+It says ^0000FF%s^000000.	Тут написано ^0000FF%s^000000.
+Unknown situation occurred. Case %s	Сталася невідома ситуація. Випадок %s
+Umm..%s	Гм..%s
+You've found a document about ^990099%s^000000. Check for details in the ^800080Quest Window^000000.	Ти знайшов документ про ^990099%s^000000. Подробиці дивись у ^800080Вікні квестів^000000.
+You were able to find information on the %s.	Тобі вдалося знайти відомості про %s.
+%s......ah... I see your name on the list.	%s......а... Бачу твоє ім'я в списку.
+Ah, you are %s..	А, ти %s..
+Here is your %s.	Ось твій %s.
+%s is 2000 Zeny.	%s — 2000 Zeny.
+- You show the %s you collected from near the crack.-	- Ти показуєш %s, зібрані біля тріщини.-
+Need more %s to report back to Doha at the expedition camp.	Потрібно більше %s, щоб доповісти Доха в таборі експедиції.
+No need to collect more %s.	Більше %s збирати не треба.
+%s, the guys said they wanted to meet up together sometime.	%s, хлопці казали, що хочуть якось зібратися разом.
+%s I'm forever in your debt!	%s Я навіки твій боржник!
+I don't even want to imagine what could have happened if you, %s, weren't here to help.	Навіть уявляти не хочу, що могло б статися, якби ти, %s, не допоміг.
+So you are %s.	Отже, ти %s.
+%s, you are invited.	%s, тебе запрошено.
+It is %s.	Це %s.
+Yes.. %s...	Так.. %s...
+%s? Human names are strange to me.	%s? Людські імена мені дивні.
+Bring me 160 %s from Midgard. You can buy them from merchants in big cities.	Принеси мені 160 %s із Midgard. Їх можна купити в торговців у великих містах.
+Bring me 50 %s from Midgard. You can buy them from merchants in big cities.	Принеси мені 50 %s із Midgard. Їх можна купити в торговців у великих містах.
+Bring me 60 %s from Midgard. You can buy them from merchants in big cities.	Принеси мені 60 %s із Midgard. Їх можна купити в торговців у великих містах.
+Bring me %s %s from Midgard. You can buy them from merchants in big cities.	Принеси мені %s %s із Midgard. Їх можна купити в торговців у великих містах.
+Today Spotty took a %s. Could you look for it? It may be easily replaceable, but I can't keep buying things every time Spotty takes something.	Сьогодні Плямка забрав %s. Чи не пошукаєш? Його, може, й легко замінити, але я не можу щоразу купувати речі, коли Плямка щось забирає.
+A %s-skinned fairy with %s hair and %s wings, dressed in %s clothing.......	Фея з %s шкірою, %s волоссям і %s крилами, вдягнена в %s одяг.......
+It's %s!	Це %s!
+I'm counting on you, %s.	Я розраховую на тебе, %s.
+and look for the creature's %s.	і пошукай %s істоти.
+Haven't you found the unidentified creature's %s yet?	Ти ще не знайшов %s невідомої істоти?
+dropped his %s somewhere.	десь загубив свій %s.
+You've collected all the %s samples, finally.	Ти нарешті зібрав усі зразки %s.
+This time, the %s... Yes.	Цього разу %s... Так.
+Please bring the %s samples.	Будь ласка, принеси зразки %s.
+is you, %s!!!	це ти, %s!!!
+Long time no see, %s.	Давно не бачилися, %s.
+*** Research Assistant - %s	*** Асистент-дослідник - %s
+[%s's Attack]	[Атака %s]
+You attempt to attack with your recent expensive purchase ^FF0000[%s]^000000, but the unidentified creature rapidly dodged.	Ти намагаєшся атакувати своєю нещодавньою дорогою покупкою ^FF0000[%s]^000000, але невідома істота спритно ухиляється.
+By mistake, you use ^FF0000[%s]^000000 that Holgren has thrown your way to attack the unidentified creature, but the creature foresaw the attack and dodged.	Помилково ти атакуєш невідому істоту ^FF0000[%s]^000000, який кинув тобі Холгрен, але істота передбачила атаку й ухилилася.
+You use your precious ^FF0000[+%s+]^000000 to attack the unidentified creature, but the creature pulled back and dodged your attack.	Ти атакуєш невідому істоту своїм дорогоцінним ^FF0000[+%s+]^000000, але істота відступає й ухиляється.
+%s ^FF0000[%s]^000000 damage inflicted.	%s завдано ^FF0000[%s]^000000 шкоди.
+You use skill ^0000FF[%s]^000000 but you couldn't concentrate, and failed to use the skill properly.	Ти використовуєш навичку ^0000FF[%s]^000000, але не можеш зосередитися, і навичка не вдається.
+You use skill ^0000FF[%s]^000000 with all your might, but the unidentified creature dodged lightly and mocked you.	Ти щосили використовуєш навичку ^0000FF[%s]^000000, але невідома істота легко ухиляється й глузує з тебе.
+You use skill ^0000FF[%s]^000000 to attack the creature, but he got out of sight and you failed to use the skill.	Ти використовуєш навичку ^0000FF[%s]^000000, щоб атакувати істоту, але вона зникає з очей, і навичка не вдається.
+You use skill ^0000FF[%s]^000000 to attack the unidentified creature. %s ^FF0000[%s]^000000 damage inflicted.	Ти використовуєш навичку ^0000FF[%s]^000000, щоб атакувати невідому істоту. %s завдано ^FF0000[%s]^000000 шкоди.
+You use your well-groomed teeth to bite the unidentified creature hard until your teeth sink into its flesh. ^FF0000[%s]^000000 damage inflicted.	Ти щосили кусаєш невідому істоту своїми доглянутими зубами, аж поки вони не впиваються в плоть. Завдано ^FF0000[%s]^000000 шкоди.
+[%s's Escape]	[Утеча %s]
+You do ^0000FF%s^000000 to bully the unidentified creature.	Ти робиш ^0000FF%s^000000, щоб подражнити невідому істоту.
+Unidentified Creature HP = %s	HP невідомої істоти = %s
+You stand still. The stream of water hits your face squarely. Your mind is clear in an instant. ^FF0000[%s]^000000 damage received.	Ти стоїш нерухомо. Струмінь води б'є тобі просто в обличчя. Думки миттю прояснюються. Отримано ^FF0000[%s]^000000 шкоди.
+You stand still. The creature headbutts you squarely. Your mind is clear in an instant. ^FF0000[%s]^000000 damage received.	Ти стоїш нерухомо. Істота б'є тебе головою просто в лоб. Думки миттю прояснюються. Отримано ^FF0000[%s]^000000 шкоди.
+You stand still. While you were standing stupidly, the creature comes near and bites you mercilessly. Your mind is clear in an instant. ^FF0000[%s]^000000 damage received.	Ти стоїш нерухомо. Поки ти по-дурному стоїш, істота підходить і безжально кусає тебе. Думки миттю прояснюються. Отримано ^FF0000[%s]^000000 шкоди.
+The stream of water hits your %s squarely. ^FF0000[%s]^000000 damage received.	Струмінь води б'є тобі просто в %s. Отримано ^FF0000[%s]^000000 шкоди.
+The unidentified creature dashes at you and headbutts. %s ^FF0000[%s]^000000 damage received.	Невідома істота кидається на тебе й б'є головою. %s Отримано ^FF0000[%s]^000000 шкоди.
+The unidentified creature runs at you with its teeth bared, and bites your %s ^FF0000[%s]^000000 damage received.	Невідома істота біжить на тебе з вищиреними зубами й кусає тебе за %s Отримано ^FF0000[%s]^000000 шкоди.
+[Defense of %s]	[Захист %s]
+%s ^FF0000[%s]^000000 damage received.	%s Отримано ^FF0000[%s]^000000 шкоди.
+The unidentified creature runs at you with its teeth bared, %s ^FF0000[%s]^000000 damage received.	Невідома істота біжить на тебе з вищиреними зубами, %s Отримано ^FF0000[%s]^000000 шкоди.
+You may be able to collect the unidentified creature's %s samples.	Можливо, тобі вдасться зібрати зразки %s невідомої істоти.
+Obtained a %s sample	Отримано зразок %s
+This appears to be the puddle to the %s	Схоже, це калюжа на %s
+You have collected a sample from the puddle to the %s.	Ти зібрав зразок із калюжі на %s.
+This is not the puddle to the %s.	Це не калюжа на %s.
+You arrived at the puddle to the %s.	Ти дійшов до калюжі на %s.
+No Family. %s No.	Немає родини. %s Ні.
+%s? Oh... How...	%s? О... Як...
+You have received the task ^005500%s^000000. Open and see the quest window for the details.	Ти отримав завдання ^005500%s^000000. Подробиці дивись у вікні квестів.
+Hmm... %s.	Гм... %s.
+You have received the task ^880088%s^000000. Open and see the quest window for the details.	Ти отримав завдання ^880088%s^000000. Подробиці дивись у вікні квестів.
+^990099Information on missing person %s^000000 has been found. Check your Quest Window for further information.	^990099Знайдено відомості про зниклу людину %s^000000. Подробиці дивись у вікні квестів.
+These must be [%s]'s Remains. So carefully gather his remains.	Мабуть, це останки [%s]. Тож обережно збери їх.
+You picked up %s Mora Coins next to the remains.	Ти підібрав %s Mora Coin біля останків.
+Good attitude, %s Soldier!	Гарне ставлення, солдате %s!
+I'm proud of you,%s Soldier!	Я пишаюся тобою, солдате%s!
+%s, to what do I owe the pleasure?	%s, чим зобов'язаний такій приємності?
+I'm ashamed to ask you this, but can you bring ^0000FF%s pieces of oil palm nuts^000000 please?	Мені соромно просити, але чи не принесеш ^0000FF%s горіхів олійної пальми^000000, будь ласка?
+Once you bring the %s pieces of oil palm nuts, Mr. Memo will exchange them with oil.	Щойно принесеш %s горіхів олійної пальми, пан Мемо обміняє їх на олію.
+Exactly %s pieces of oil palm nuts. Let you exchange them with oil right now.	Рівно %s горіхів олійної пальми. Обміняю їх тобі на олію просто зараз.
+Oh! %s, we meet again. What's going on?	О! %s, ми знову зустрілися. Що трапилося?
+Please~ %s.	Будь ласка~ %s.
+It's called %s. What's wrong?	Це називається %s. Що не так?
+Is that so... %s? %s... %s... %s...	Отакої... %s? %s... %s... %s...
+You're %s,	Ти %s,
+Your name is ^3131FFBo%sBa^000000...? Is that right?	Тебе звуть ^3131FFBo%sBa^000000...? Правильно?
+Ah~ ha. You are ^3131FF%s^000000.	А~ ха. Ти ^3131FF%s^000000.
+^3131FF%s^000000.. Is that your name?	^3131FF%s^000000.. Це твоє ім'я?
+^3131FF%s^000000, tell me what you want to register for.	^3131FF%s^000000, скажи, на що хочеш записатися.
+^3131FFMission Map: %s^000000	^3131FFМапа місії: %s^000000
+^3131FFMission:%s^000000	^3131FFМісія:%s^000000
+%s: Has already upgraded their Hat.	%s: уже покращив свій капелюх.
+I will ^4d4dffUpgrade %s^000000.	Я ^4d4dffпокращу %s^000000.
+You'll receive the %s.	Ти отримаєш %s.
+You've chosen the %s.	Ти обрав %s.
+A %s, Uniform and Boots all 3 supplies.	%s, уніформа й чоботи — усі 3 речі.
+Ah, ever so improving %s?	А, %s, що весь час покращується?
+So, have you been in ^4d4dff%s^000000 yet?	То ти вже бував у ^4d4dff%s^000000?
+Eden Group %s?	Eden Group %s?
+Hmm... Don't you have the %s?	Гм... Хіба в тебе немає %s?
+Good. Your weapon will increase attacks to %s type monsters.	Добре. Твоя зброя завдаватиме більше шкоди монстрам типу %s.
+Value of para_suv0%s has been changed to %s.	Value of para_suv0%s has been changed to %s.
+to %s is %s zeny.	до %s — %s zeny.
+I can still offer you a warp to %s though.	Утім, я ще можу запропонувати телепорт до %s.
+to %s is 1,800 zeny.	до %s — 1,800 zeny.
+^ff0000You have enough for up to %s Carrots.^000000	^ff0000Тобі вистачає щонайбільше на %s морквин.^000000
+that %s that	той %s, що
+Give me %s!	Дай мені %s!
+how much %s	скільки %s
+a total of %s %s...	загалом %s %s...
+a total of %s Red Potion(s).	загалом %s Red Potion.
+%s more useful	%s корисніший
+Check how many %s	Перевір, скільки %s
+I see you have %s %s.	Бачу, у тебе %s %s.
+So do you want to trade the 1st one in your inventory for ^00CC00%s Random Safe to 7 Certificates^000000?	То хочеш обміняти перший у твоєму інвентарі на ^00CC00%s Random Safe to 7 Certificate^000000?
+Oh perfect, you get ^CC0000%s^000000 Safe to 7 Certificates!	О, чудово, ти отримуєш ^CC0000%s^000000 Safe to 7 Certificate!
+How many %s do you want?	Скільки %s ти хочеш?
+That's a total of %s %s.	Разом %s %s.
+You don't have enough %s to make that trade.	Тобі бракує %s для такого обміну.
+Ok, I can give you ^ff0000%s^000000 for ^0066CC5 of your Eden Merit Badge(s)^000000.	Гаразд, я можу дати тобі ^ff0000%s^000000 за ^0066CC5 твоїх Eden Merit Badge^000000.
+Ok, I can give you ^ff0000%s Eden Merit Badge^000000 for ^00ff00%s^000000. Do you want to?	Гаразд, я можу дати тобі ^ff0000%s Eden Merit Badge^000000 за ^00ff00%s^000000. Хочеш?
+Welcome, %s!	Ласкаво просимо, %s!
+%s ^ff0000Given stats cannot be turned back.^000000 Do you want to proceed?	%s ^ff0000Надані характеристики не можна повернути.^000000 Продовжити?
+Giving ability to item's ^990000%s socket^000000.	Надаю здатність ^990000%s слоту^000000 предмета.
+ - Mission ^4d4dff%s^000000 - 	 - Місія ^4d4dff%s^000000 - 
+ - Mission '%s' - 	 - Місія '%s' - 
+You don't have enough %s.	Тобі бракує %s.
+You need to bring %s %s.	Тобі треба принести %s %s.
+You have completed the '%s' mission.	Ти виконав місію '%s'.
+Your level doesn't meet the requirements. You can't take the '%s' mission.	Твій рівень не відповідає вимогам. Ти не можеш узяти місію '%s'.
+Client : %s	Замовник : %s
+Client Location : %s	Розташування замовника : %s
+Requested Mission : %s	Запитана місія : %s
+You have declined the %s mission.	Ти відмовився від місії %s.
+You have accepted the %s mission.	Ти прийняв місію %s.
+'%s' completed. Do you want to turn it in and receive your reward?	'%s' виконано. Хочеш здати й отримати нагороду?
+You have re-accepted the quest '%s'.	Ти повторно прийняв квест '%s'.
+You've received the quest '%s'. View your quest info for more details.	Ти отримав квест '%s'. Подробиці дивись в інформації про квест.
+:: ^0000FF%s Hunting^000000.	:: ^0000FFПолювання на %s^000000.
+:: ^0000FF%s Hunting^000000	:: ^0000FFПолювання на %s^000000
+Have you finished hunting all 30 %s yet?	Ти вже вполював усіх 30 %s?
+You have re-accepted the %s Hunting mission.	Ти повторно прийняв місію з полювання на %s.
+Hunt 30 %s monsters there and post your success on this board.	Уполюй там 30 монстрів %s і повідом про успіх на цій дошці.
+%s will make a request list for you so go talk to my Master now and show your respects.	%s складе для тебе список завдань, тож іди зараз поговори з моїм Майстром і вияви повагу.
+If there is something good %s I will try to give you a couple things. I am not sure if there will be enough to give because of so many adventurers.	Якщо буде щось добре, %s, я спробую дати тобі пару речей. Не певен, чи вистачить, бо шукачів пригод так багато.
+I am busy but clearing a lot of requests %s I appreciate it. Lets see. I got some good food from an adventurer that he received during a request.	Я зайнятий, але ти виконуєш багато завдань, %s, і я це ціную. Подивимося. У мене є смачна їжа від шукача пригод, яку він отримав за завдання.
+Cheer up! %s I'm not sure if he thinks of you as his pupil. He is just out of control.	Не сумуй! %s Не певен, що він вважає тебе своїм учнем. Він просто некерований.
+It is tough work but also fun to with master right %s?	Важка робота, але з майстром і весело, правда, %s?
+You reach into the bag and grab ^0000FF%s %s^000000.	Ти засовуєш руку в мішок і дістаєш ^0000FF%s %s^000000.
+%s! You did a good job! There are more requests but reserve them for the other adventurers.	%s! Добра робота! Є й інші завдання, але залиш їх для інших шукачів пригод.
+^FF0000%s Hunting^000000.	^FF0000Полювання на %s^000000.
+.......%s wait...	.......%s, стривай...
+No~ I'm %s remember?	Ні~ Я ж %s, пам'ятаєш?
+Oh, %s its you... it is good you have ed, I was bored.	О, %s, це ти... добре, що ти прийшов, мені було нудно.
+Question %s! I was practising because new servant is coming soon.	Питання %s! Я тренувався, бо скоро прийде новий слуга.
+Maybe %s I'll let you be my servant if you are interested in doing this Eden Group request for my research.	Може, %s, я дозволю тобі бути моїм слугою, якщо захочеш виконати це завдання Eden Group для мого дослідження.
+Welcome! %s...	Ласкаво просимо! %s...
+Hello %s.	Привіт, %s.
+Contract is terminated. %s reward for completed research. ^FF0000I will delete incompleted research from your quest list.^000000	Контракт розірвано. %s нагорода за виконане дослідження. ^FF0000Невиконані дослідження я видалю з твого списку квестів.^000000
+Anyway %s thank you for helping me start my research.	Хай там як, %s, дякую, що допоміг мені почати дослідження.
+You finished researching about %s. Thank you.	Ти завершив дослідження про %s. Дякую.
+I will delete %s research from request list.	Я видалю дослідження %s зі списку завдань.
+You finished researching about %s and %s. Thank you.	Ти завершив дослідження про %s і %s. Дякую.
+I will delete %s and %s research from request list.	Я видалю дослідження %s і %s зі списку завдань.
+%s is cleared. No need to have more requests.	%s виконано. Більше завдань не треба.
+%s is cleared. A deal is a deal. I need to get paid.	%s виконано. Угода є угода. Мені мають заплатити.
+Oh, you've been working on %s Adventure task. Let me clear your record, so you can work on better tasks.	О, ти працював над пригодницьким завданням %s. Я очищу твій запис, щоб ти міг братися за кращі завдання.
+Oh, you've already finished %s Adventure. Thank you for helping me out with this task!.	О, ти вже завершив пригоду %s. Дякую, що допоміг мені з цим завданням!.
+The rest of the story of %s is Okay, I will ask to someone else.	Решта історії про %s... Гаразд, попрошу когось іншого.
+I will ask to other adventurers about the story of %s.	Я розпитаю інших шукачів пригод про історію %s.
+Did you hear the story of %s? Thanks you. I promise to make a good song.	Ти чув історію про %s? Дякую. Обіцяю скласти гарну пісню.
+You have used %s to create ^999900%s Essence^000000.	Ти використав %s, щоб створити ^999900Есенцію %s^000000.
+^008800The %s Essence will last permanently, unless there's a problem.^000000	^008800Есенція %s діятиме постійно, якщо не виникне проблем.^000000
+^008888You have failed to refine the essence using %s.^000000	^008888Тобі не вдалося очистити есенцію за допомогою %s.^000000
+You've already created %s Essence in this area.	Ти вже створив Есенцію %s у цій місцевості.
+<font color = 2ECCFA>Clean</font> through your <font color = DF0101>cramped</font> stomach with a glass of <i>refreshing</i> <b>%s</b>!	<font color = 2ECCFA>Clean</font> through your <font color = DF0101>cramped</font> stomach with a glass of <i>refreshing</i> <b>%s</b>!
+I was tasked with assisting Map Examiners in promoting the Monster Society in the city and managing %s vending machines.	Мені доручили допомагати Дослідникам мап, рекламувати Товариство монстрів у місті й керувати торговими автоматами %s.
+Yes, if you buy me a bottle of %s, I will warp it in a cool and refreshing way.	Так, якщо купиш мені пляшку %s, я телепортую тебе прохолодно й освіжаюче.
+You seem to have finished drinking the %s?	Схоже, ти вже допив %s?
+Jaja, you can purchase more %s by using this vending machine right next to me.	Ага, ще %s можна купити в цьому торговому автоматі поруч зі мною.
+You're not going? Heuk, I'll give you back the %s. You haven't drank it yet.	Не йдеш? Хек, я поверну тобі %s. Ти ж його ще не випив.
+Can I drink a bottle of %s?	Можна мені випити пляшку %s?
+You don't have %s.	У тебе немає %s.
+I feel refreshed just by receiving %s.	Мені стає легше, щойно я отримую %s.
+I can't help it. I'll return the %s here.	Нічого не вдієш. Повертаю тобі %s.
+Yes, give me a bottle of %s and I'll give you a warp service!	Так, дай мені пляшку %s, і я телепортую тебе!
+Uh, you're not going now? Then you won't be serving %s. I'm sorry.	Е, ти зараз не йдеш? Тоді %s мені не дістанеться. Шкода.
+%s is sold at this vending machine that looks cool and refreshing.	%s продається в цьому торговому автоматі, що виглядає прохолодно й освіжаюче.
+You just need to buy some cool %s and give it to me.	Тобі просто треба купити прохолодний %s і дати мені.
+Wow! Thank you. A bottle of this %s will take away your fatigue.	Ого! Дякую. Пляшка цього %s зніме з тебе втому.
+Oh, you're not going now? Then I'll return the %s.	О, ти зараз не йдеш? Тоді я поверну %s.
+If you give me a bottle of %s, I will provide you with a warp!	Якщо даси мені пляшку %s, я телепортую тебе!
+You don't have %s in your bag!	У тебе в сумці немає %s!
+Ahaha, a bottle of %s, well received!	Ага-га, пляшку %s отримано!
+Are you saying you won't go without giving me %s?	Хочеш сказати, що не підеш, не давши мені %s?
+Okay, can you give me a bottle of %s? Then I'll warp you!	Гаразд, даси мені пляшку %s? Тоді я тебе телепортую!
+You don't have %s in your bag.	У тебе в сумці немає %s.
+Ah! Fresh and cool %s!	А! Свіжий і прохолодний %s!
+Ugh... I'll return the %s...	Ех... Повертаю %s...
+I am responsible for promoting the work of the Juno Monster Society, managing the %s vending machines, and guiding you to the places where the Map Examiners connect.	Я відповідаю за рекламу роботи Товариства монстрів Juno, керую торговими автоматами %s і направляю тебе туди, де працюють Дослідники мап.
+Okay, can you give me a glass of %s? I'll warp it right away.	Гаразд, даси мені склянку %s? Одразу телепортую.
+I manage the %s vending machine.	Я керую торговим автоматом %s.
+Aren't you going? Then, the %s... Here, I'll return it.	Не йдеш? Тоді %s... Ось, повертаю.
+Okay!!! The price is a bottle of %s!!!	Гаразд!!! Ціна — пляшка %s!!!
+If you need %s, face this vending machine that I manage!!!	Якщо потрібен %s, звертайся до цього торгового автомата, яким я керую!!!
+Your %s, I gladly received it!!!	Твій %s я з радістю отримав!!!
+Don't say two words with one mouth!!! ...I'll give you back the %s.	Не кажи двох різних речей одним ротом!!! ...Повертаю тобі %s.
+Can you give me a bottle of %s? That will give me energy.	Даси мені пляшку %s? Це додасть мені сил.
+If you do not have %s, you can purchase it.	Якщо в тебе немає %s, можеш його купити.
+Okay, %s will definitely give you energy.	Гаразд, %s точно додасть тобі сил.
+Then I will return the %s.	Тоді я поверну %s.
+Where is the %s? Hing- It's good. I thought I'd get about three.	Де %s? Хінь- Ну й добре. Я думав, отримаю десь три.
+Can I move it to Einbroch? Give me one %s and I can teleport you.	Перенести тебе до Einbroch? Дай мені один %s, і я телепортую тебе.
+Give me 1 %s.	Дай мені 1 %s.
+You don't have %s, but why did the Juno Monster Society ask you to get this? It's just a drink.	У тебе немає %s, але навіщо Товариство монстрів Juno просило тебе це дістати? Це ж просто напій.
+You don't have %s. Only three drinks.	У тебе немає %s. Лише три напої.
+Ah! Is this %s popular these days? I'll drink it well.	А! Цей %s зараз популярний? Із задоволенням вип'ю.
+Give me 1 %s and I can teleport you to Geffen.	Дай мені 1 %s, і я телепортую тебе до Geffen.
+You don't have %s. It's just a drink.	У тебе немає %s. Це ж просто напій.
+If it's a nearby city, it's Lighthalzen. Give me one %s and I can teleport you.	Найближче місто — Lighthalzen. Дай мені один %s, і я телепортую тебе.
+Eh? Where is the %s?	Е? Де %s?
+What? Where did my 3 %s go?	Що? Куди поділися мої 3 %s?
+Malangdo? If you want to go, give me one %s. But isn't it better to walk from here?	Malangdo? Якщо хочеш туди, дай мені один %s. Але хіба не краще дійти звідси пішки?
+One %s. But I recommend just walking.	Один %s. Але раджу просто пройтися.
+Aren't you going to give me 3 %s?	Хіба ти не даси мені 3 %s?
+Are you going home? Hugel is the nearest city. I need 1 piece of %s.	Ідеш додому? Найближче місто — Hugel. Мені потрібен 1 %s.
+Nearest cities require 1 %s.	До найближчих міст потрібен 1 %s.
+You don't have %s. You'll have to give it three to get tired.	У тебе немає %s. Доведеться дати три, щоб утомитися.
+Oh! %s?! I heard that the person who made this made a lot of money, I'll drink it well.	О! %s?! Чув, що той, хто це зробив, заробив купу грошей, із задоволенням вип'ю.
+Give me one %s and I can teleport you to Alberta.	Дай мені один %s, і я телепортую тебе до Alberta.
+If you give me %s, I will teleport you to Alberta.	Якщо даси мені %s, я телепортую тебе до Alberta.
+ - Requires 3 %s. - 	 - Потрібно 3 %s. - 
+If you give me one %s, I will send it right away!	Якщо даси мені один %s, одразу відправлю!
+Hey, don't you have %s~	Гей, у тебе ж немає %s~
+Teleporting requires 1 %s.	Для телепортації потрібен 1 %s.
+I think I heard that they give you 3 %s, but I must have heard it wrong.	Здається, я чув, що дають 3 %s, але, мабуть, недочув.
+If you give me one %s, I can teleport you to the nearby city, Alberta.	Якщо даси мені один %s, я телепортую тебе до найближчого міста, Alberta.
+Teleportation to a nearby city is receiving 1 %s, so I just want to send it to you, but it's the official price..	За телепорт до найближчого міста беруть 1 %s, тож я б і так тебе відправив, але така офіційна ціна..
+Haha.. How expensive is %s, I can't give you three of them.	Ха-ха.. Який дорогий %s, не можу дати тобі аж три.
+Alberta Express 1 %s, left immediately.	Експрес до Alberta за 1 %s, вирушаєш негайно.
+Sorry. If you don't give me one %s, I won't send it. Good work.	Вибач. Якщо не даси мені один %s, не відправлю. Гарної роботи.
+If you give me one %s, I'll send it right away!	Якщо даси мені один %s, одразу відправлю!
+Huh? You don't have %s!!	Га? У тебе немає %s!!
+You need 1 %s to teleport!	Для телепортації потрібен 1 %s!
+If you give me one %s, I will help.	Якщо даси мені один %s, я допоможу.
+It seems you don't have %s.	Здається, у тебе немає %s.
+You need 1 %s to teleport.	Для телепортації потрібен 1 %s.
+Oh, this is my favorite %s!	О, це мій улюблений %s!
+If you have %s, please give me one... and I'll teleport you.	Якщо маєш %s, дай мені один... і я тебе телепортую.
+You don't seem to have %s?	Здається, у тебе немає %s?
+If you give me 1 %s, I will move it right away.	Якщо даси мені 1 %s, я одразу тебе перенесу.
+I wish you could beat 15 %s	Хотів би я, щоб ти переміг 15 %s
+and 15 of their mate %s, who haunted the banquet hall of the dead,	і 15 їхніх товаришів %s, що блукають бенкетною залою мертвих,
+It's called ^0000FF%s^000000.	Це називається ^0000FF%s^000000.
+I wish you could beat 10 %s	Хотів би я, щоб ти переміг 10 %s
+and 10 of their mate %s, who haunted the banquet hall of the dead,	і 10 їхніх товаришів %s, що блукають бенкетною залою мертвих,
+I mean, there are kids called ^0000FF%s^000000. 	Тобто є діти, яких звуть ^0000FF%s^000000. 
+^0000FF%s^000000, it can't be that loud when you get together with guys with broom hair.	^0000FF%s^000000, не може бути так гучно, коли збираєшся з хлопцями з волоссям, як мітла.
+the 15 ^0000FF%s^000000 and the 15 ^0000FF%s^000000	15 ^0000FF%s^000000 і 15 ^0000FF%s^000000
+you'll see the ones with dolls. There's %s and %s^000000...	побачиш тих, що з ляльками. Там є %s і %s^000000...
+the 10 ^0000FF%s^000000 and the 10 ^0000FF%s^000000	10 ^0000FF%s^000000 і 10 ^0000FF%s^000000
+A while ago, %s and %s went home saying they wouldn't make a noise again.	Нещодавно %s і %s пішли додому, сказавши, що більше не шумітимуть.
+%s times for a taming item.	%s разів за предмет для приручення.
+%s times. So please make sure	%s разів. Тож, будь ласка, переконайся
+exchange for an %s.	обміняти на %s.
+You have chosen %s.	Ти обрав %s.
+^FF0000%s^000000 monsters.	^FF0000%s^000000 монстрів.
+for an %s.	на %s.
+I will teach the real basic interface to %s.	Я навчу %s справжнього базового інтерфейсу.
+Your name is ^A62A2A'%s'^000000.	Тебе звуть ^A62A2A'%s'^000000.
+Finally, %s	Нарешті, %s
+Mr/Ms. ^A62A2A'%s'^000000!	Пане/пані ^A62A2A'%s'^000000!
+test, Mr/Ms. ^A62A2A'%s'^000000!!	випробування, пане/пані ^A62A2A'%s'^000000!!
+%s is your choise.	%s — твій вибір.
+Good luck, ^A62A2A' %s '^000000,	Щасти, ^A62A2A' %s '^000000,
+What kind of name is %s? Anyway, give me a second.	Що це за ім'я таке, %s? Хай там як, зачекай секунду.
+%s? Um, where is it? Ah, here it is. Let's see...	%s? Е, де ж воно? А, ось. Подивимося...
+Huh, %s of them.	Ха, %s штук.
+Now I'll just check your Orange Gooey Mushrooms. That's %s you gathered.	Тепер просто перевірю твої Orange Gooey Mushroom. Ти зібрав %s.
+Hmmm. %s degrees, multiplied by the speed of light, divided by the integral of pi times height plus the absolute value of politics...	Гм-м. %s градусів, помножити на швидкість світла, поділити на інтеграл від пі на висоту плюс модуль політики...
+Your name is %s? Ah, it's on the list. Alright, I'll let you into the Mushroom Farm , but I can't guarantee your safety...	Тебе звуть %s? А, ти є в списку. Гаразд, я пущу тебе на Грибну ферму, але не можу гарантувати твою безпеку...
+Are you...%s?	Ти...%s?
+ Grade S : %s ea, Grade: %s . 	 Сорт S : %s шт., оцінка: %s . 
+ Grade A : %s ea, Grade : %s . 	 Сорт A : %s шт., оцінка : %s . 
+ Grade B : %s ea, Grade : %s . 	 Сорт B : %s шт., оцінка : %s . 
+ Grade C : %s ea, Grade : %s . 	 Сорт C : %s шт., оцінка : %s . 
+Total Grades: ^FF0000%s^000000 / 40	Загальна оцінка: ^FF0000%s^000000 / 40
+Total Grades: ^0000FF%s^000000 / 40	Загальна оцінка: ^0000FF%s^000000 / 40
+Okay. Sign right there. Oh, you're very good at spelling. Alright. So your name is... %s.	Гаразд. Підпиши ось тут. О, ти чудово пишеш. Гаразд. Отже, тебе звуть... %s.
+%s's test was...	Випробування %s було...
+Jellopy: %s ea.	Jellopy: %s шт.
+Fluff: %s ea.	Fluff: %s шт.
+Milk: %s ea.	Milk: %s шт.
+The Serial Number is #%s, correct?	Серійний номер #%s, правильно?
+Oh, yeah? Okay, lemme check. Your name is %s? Alright, your destination was...	О, так? Гаразд, зараз перевірю. Тебе звуть %s? Гаразд, твій пункт призначення був...
+Destination is Prontera. The Serial Number is %s. Are you positive?	Пункт призначення — Prontera. Серійний номер %s. Ти впевнений?
+Destination is Geffen. Phew! That's really far! The Serial Number is %s. Are you positive?	Пункт призначення — Geffen. Фух! Це справді далеко! Серійний номер %s. Ти впевнений?
+Destination is Morocc. That's pretty far away! The Serial Number is %s. Are you positive?	Пункт призначення — Morocc. Це досить далеко! Серійний номер %s. Ти впевнений?
+Lucky you! Your destination is Byalan Island. The Serial Number is %s. Are you positive?	Пощастило тобі! Твій пункт призначення — острів Byalan. Серійний номер %s. Ти впевнений?
+Good. I accept %s's will to become an Acolyte. You understand that you must do penance before you can become a servant of God, right?	Добре. Я приймаю бажання %s стати Аколітом. Ти розумієш, що маєш покаятися, перш ніж стати слугою Божим, правда?
+Now, your name was %s, right? Excellent, thank you for visiting me.	Отже, тебе звали %s, так? Чудово, дякую, що відвідав мене.
+What is your name? %s? Let's see... Ah, you're on my list.	Як тебе звати? %s? Подивимося... А, ти є в моєму списку.
+I will send a message to the Sanctuary confirming that you, %s visited me and completed your penance.	Я надішлю до Святилища повідомлення, що ти, %s, відвідав мене й завершив покаяння.
+%s? Let's see...	%s? Подивимося...
+%s, huh?	%s, еге ж?
+Okay. I'll send a message to the Sanctuary that you, %s, came to visit me.	Гаразд. Я надішлю до Святилища повідомлення, що ти, %s, приходив до мене.
+%s, huh? Why isn't your name on my list?	%s, еге ж? Чому твого імені немає в моєму списку?
+This is the %s check point!Cheer up!	Це контрольний пункт %s! Не здавайся!
+Applicant %s. Do you surrender??	Претенденте %s. Здаєшся??
+Let's see...your score is...%s points.	Подивимося... твій результат... %s балів.
+^8E6B23%s %s^000000, and	^8E6B23%s %s^000000 і
+^8E6B23%s %s^000000, the kind	^8E6B23%s %s^000000, такі,
+Oh, you should make sure that you are not carrying ^FF0000more than one %s^000000, you should really only have an %s that you bought from an NPC shop in your inventory.	О, переконайся, що в тебе ^FF0000не більше одного %s^000000, у твоєму інвентарі має бути лише %s, куплений у NPC-крамниці.
+%s points...	%s балів...
+Swordman %s.	Мечник %s.
+^236B8E%s %s^000000 and	^236B8E%s %s^000000 і
+Greetings. They call me... ^660000The Demon Hunter^000000. I am the one in charge of processing applications. Your name is ... %s, correct?	Вітаю. Мене називають... ^660000Мисливцем на демонів^000000. Я відповідаю за розгляд заяв. Тебе звуть ... %s, правильно?
+Hmm. ^660000%s %s^000000 to use for arrow tips. ^660000%s %s^000000 to use here and there. And ^660000%s %s^000000 please.	Гм. ^660000%s %s^000000 на наконечники стріл. ^660000%s %s^000000 на всяке. І ^660000%s %s^000000, будь ласка.
+Your name is %s, right?	Тебе звуть %s, так?
+^660000%s %s^000000 and	^660000%s %s^000000 і
+It is good to see you again, Brother %s. Once again, God's grace has caused our paths to cross.	Радий знову тебе бачити, брате %s. Знову Божа благодать звела наші шляхи.
+It is good to see you once again, Sister %s. The grace of God has brought you once more before me.	Радий знову тебе бачити, сестро %s. Божа благодать знову привела тебе до мене.
+Now I will explain the Three Trials of Priesthood. These tribulations will bring you much suffering, but I hope you can complete them, Brother %s.	Тепер я поясню Три випробування священства. Ці випробування принесуть тобі багато страждань, але сподіваюся, ти їх пройдеш, брате %s.
