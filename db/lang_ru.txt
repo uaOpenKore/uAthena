@@ -58871,3 +58871,603 @@ Hey there...uhm..	Эй...э-э..
 Didn't I tell you to go to ^FF0000Geffen^000000?	Разве я не говорил тебе идти в ^FF0000Geffen^000000?
 You'll find a famous blacksmith	Там найдёшь известного кузнеца,
 that can repair the sword for you.	который починит тебе меч.
+That's all the information I can	Это всё, что я правда могу
+give you, really.	тебе сказать.
+It's up to you to make good use of it.	Теперь тебе решать, как этим воспользоваться.
+Helping people in trouble is	Помогать людям в беде —
+such a nice thing to do.	такое доброе дело.
+You are doing the right thing.	Ты поступаешь правильно.
+[Aumgarl]	[Аумгарл]
+*Sob*..*sob*....	*Всхлип*..*всхлип*....
+My poor baby Lyroo..	Моя бедная крошка Лиру..
+*Sniff*...	*Шмыг*...
+Sir...?	Господин...?
+Hmm...Who are you?	Хм...Кто вы?
+If not, please leave...	Если нет, пожалуйста, уходите...
+I came to repair this sword.	Я пришёл починить этот меч.
+I heard you are a famous blacksmith...	Я слышал, что вы известный кузнец...
+I'm sorry, but we're closed.	Простите, но мы закрыты.
+Come again another time.	Приходите в другой раз.
+Yes, I am a blacksmith,	Да, я кузнец,
+but I don't think I'm famous.	но не думаю, что известный.
+And unfortunately, we're closed right now.	И, к сожалению, мы сейчас закрыты.
+If you have nothing to say to me,	Если вам нечего мне сказать,
+then please leave me alone.	то, пожалуйста, оставьте меня в покое.
+Like I said, we're closed!	Как я говорил, мы закрыты!
+Come back later.	Приходите позже.
+Didn't you hear me?! Sheesh!	Вы что, не слышали?! Ох!
+You're a persistent one!!	Вы настойчивый!!
+What is it that you want?	Чего вы хотите?
+I want to marry your granddaughter.	Я хочу жениться на вашей внучке.
+Your granddaughter is such a pretty girl.	Ваша внучка такая красивая девочка.
+I came to repair the sword.	Я пришёл починить меч.
+Who the heck are you?	Кто вы, чёрт возьми, такой?
+What do you want with my	Чего вам вдруг нужно от моей
+granddaughter all of a sudden!?	внучки!?
+Don't ever come back here again!	Никогда больше сюда не приходите!
+You're darn right~	Ваша правда~
+My granddaughter is soo~ pretty.	Моя внучка та-а-акая красивая.
+Hahaha...ah....hah...	Ха-ха-ха...а....ха...
+.....*Sob, sob*....	.....*Всхлип, всхлип*....
+I want to marry her...	Я хочу на ней жениться...
+Anything wrong?	Что-то не так?
+Get out of here you pervert!	Вон отсюда, извращенец!
+A sword?	Меч?
+I don't remember when the last	Я уже и не помню, когда
+time I worked with steel was.	в последний раз работал со сталью.
+May I see the sword?	Можно взглянуть на меч?
+Hmmmm......	Хм-м-м......
+^0000FFHe intently studied the pieces of the sword for a while.^000000	^0000FFОн какое-то время пристально рассматривал обломки меча.^000000
+So this is the one, huh?	Так вот он какой, а?
+Well...I am sorry, but this sword	Что ж...Простите, но этот меч
+is not something I can repair	я починить не могу
+Why don't you go find	Почему бы вам не поискать
+another blacksmith?	другого кузнеца?
+I am truly sorry.	Мне правда жаль.
+Um..well...	Э-э..ну...
+This is not something I normally	Обычно я не рассказываю
+tell strangers, but....	такого незнакомцам, но....
+My granddaughter Lyroo has	У моей внучки Лиру
+an incurable disease...	неизлечимая болезнь...
+Not long after she was born,	Вскоре после её рождения
+her parents died from an accident.	её родители погибли в аварии.
+Since that day, I have been taking care of her...	С тех пор я забочусь о ней...
+But that wasn't the end of it...	Но на этом всё не закончилось...
+Soon after, she started to suffer	Вскоре она начала страдать
+from a serious illness. I've met	от тяжёлой болезни. Я встречался
+doctors from all around	с врачами со всего
+Rune-Midgard...	Rune-Midgard...
+But not one of them could	Но ни один из них не смог
+diagnose her sickness...	поставить ей диагноз...
+I am sorry to hear that.	Мне жаль это слышать.
+I'll make her happy.	Я сделаю её счастливой.
+I want to cure her.	Я хочу её вылечить.
+*Sigh*...	*Вздыхает*...
+I'll just have to accept it	Мне придётся просто смириться
+as her fate. I just feel	с её судьбой. Мне просто
+so sorry for Lyroo.	так жаль Лиру.
+What do you mean...?	Что вы имеете в виду...?
+'Make her happy?'	«Сделать её счастливой»?
+You're not making any sense...	Вы говорите чепуху...
+I'm confused...	Я растерян...
+I'll make her happy all the time.	Я всегда буду делать её счастливой.
+I want to take her with me.	Я хочу забрать её с собой.
+I will cure her.	Я её вылечу.
+Make her happy all the time?	Всегда делать её счастливой?
+She is dying even at	Она умирает даже
+this moment.	сейчас.
+I think you're out of	Думаю, вы с ума
+your mind, sicko!	сошли, извращенец!
+Get out of here!	Вон отсюда!
+...What do you mean?	...Что вы имеете в виду?
+You want to take her to where?	Вы хотите забрать её куда?
+What are you gonna do?	Что вы собираетесь делать?
+I am sorry.	Мне жаль.
+It's useless talking about	Нет смысла больше об этом
+it any longer. I don't think	говорить. Не думаю, что
+there is anyone who can	есть кто-то, кто может
+cure my granddaughter.	вылечить мою внучку.
+I'm not blaming you.	Я вас не виню.
+It's not your fault anyway.	Это же не ваша вина.
+...*Sigh*...	...*Вздыхает*...
+I'll pray for her recovery.	Я буду молиться за её выздоровление.
+Err..	Э-э..
+I am sorry to ask you this...	Простите, что прошу вас об этом...
+But would you do me a favor?	Но не окажете ли мне услугу?
+Err...	Э-э...
+Alright, I won't bother you..	Ладно, я не буду вас беспокоить..
+Goodbye...	До свидания...
+It won't be easy, but	Это будет нелегко, но
+would you help me to find	не поможете ли мне найти
+a doctor...No, anybody	врача...Нет, кого угодно,
+who can cure Lyroo...	кто может вылечить Лиру...
+Anyone who has any information about her illness?? Please...	Кого угодно, у кого есть сведения о её болезни?? Пожалуйста...
+...*Sob*...	...*Всхлип*...
+Yes, Sir.	Да, господин.
+If Lyroo can get her health back,	Если Лиру поправится,
+I'll never forget your help.	я никогда не забуду вашей помощи.
+Well...thank you.	Что ж...спасибо.
+I'm going to try my best to	Я изо всех сил постараюсь
+make her happy until the	делать её счастливой до
+very end..	самого конца..
+Please come by sometime	Пожалуйста, заходите когда-нибудь
+to say hi to Lyroo.	поздороваться с Лиру.
+How're you going to cure	Как вы собираетесь вылечить
+my granddaughter?	мою внучку?
+a doctor to me.	врача ко мне.
+I am a doctor.	Я врач.
+I know a famous doctor.	Я знаю известного врача.
+I'll cure her no matter what.	Я вылечу её во что бы то ни стало.
+Ehm...	Э-э...
+Do I look like a fool to you?	Я вам кажусь дураком?
+I hate people who lie like that. Get out of my sight.	Ненавижу людей, которые так врут. Прочь с глаз.
+Get out of my sight.	Прочь с глаз.
+A famous doctor?	Известного врача?
+I've met all kinds of	Я встречал всяких
+famous doctors. I've	известных врачей. Я,
+probably met whoever	наверное, уже встречал того,
+you may know already.	кого вы знаете.
+You want to cure her	Вы хотите вылечить её
+no matter what?	во что бы то ни стало?
+How're going to do that?	Как вы это сделаете?
+What if it turns worse,	А если ей станет хуже,
+I'm tired of your bragging.	Мне надоело ваше хвастовство.
+Please just leave us alone.	Пожалуйста, просто оставьте нас в покое.
+Thanks for your concern...	Спасибо за заботу...
+but you're a stranger to us.	но вы для нас чужой человек.
+I can't let you do that.	Я не могу вам этого позволить.
+Thanks anyways.	Всё равно спасибо.
+I'm sorry, but I am	Простите, но я
+very tired right now.	очень устал.
+Can't help you...	Не могу помочь...
+Why don't you try looking	Почему бы вам не поискать
+someplace that's always	там, где всегда
+crowded with people. I'm	людно. Я
+sure there must be someone	уверен, должен быть кто-то,
+out there who knows...	кто знает...
+Lyroo is upstairs...	Лиру наверху...
+Bue she's in pain.	Но ей больно.
+Try not to talk to her	Старайтесь не говорить с ней
+for too long.	слишком долго.
+I never thought you'd	Я и не думал, что вы
+really help me.	правда мне поможете.
+Go ahead and see Lyroo.	Идите, навестите Лиру.
+Without your help...	Без вашей помощи...
+it would have been hopeless.	всё было бы безнадёжно.
+Is there anything I can	Могу ли я что-то
+do for you? I want to	для вас сделать? Я хочу
+return your favor somehow.	как-то отблагодарить.
+No...I don't need anything.	Нет...мне ничего не нужно.
+Would you repair the sword for me?	Не почините ли мне меч?
+Whenever you have a favor to ask,	Когда вам понадобится услуга,
+come and find me. I'll do	приходите ко мне. Я изо всех сил
+my best to help you.	постараюсь помочь.
+Show me this sword.	Покажите мне этот меч.
+I need to take a look at it first	Мне нужно сначала на него взглянуть,
+to find out whether I can repair it or not.	чтобы понять, могу ли я его починить.
+^0000FFYou Show the pieces of the	^0000FFТы показываешь обломки
+broken sword to Aumgarl.	сломанного меча Аумгарлу.
+Aumgarl took a careful look	Аумгарл какое-то время внимательно
+at the pieces for awhile...^000000	рассматривал обломки...^000000
+It's not possible to start work	Сразу начать работу
+immediately. I'll need	нельзя. Мне понадобятся
+some materials.	некоторые материалы.
+To repair this sword, I need	Чтобы починить этот меч, мне нужно
+to restock my supplies.	пополнить запасы.
+Since Lyroo is upstairs in pain,	Поскольку Лиру наверху страдает,
+I don't think I can leave the house.	не думаю, что могу выйти из дома.
+So...could you get the	Так что...не достанете ли вы
+materials for me?	материалы для меня?
+I am sorry I am asking	Простите, что и об этом
+you to do this, as well.	вас прошу.
+Umm...let's do it next time.	Э-э...сделаем это в следующий раз.
+Alright, I'll go get them.	Ладно, я пойду их достану.
+Umm.....	Э-э.....
+I am sorry I can't	Простите, что не могу
+help you right away.	сразу вам помочь.
+Come back here when	Приходите сюда, когда
+you need my help then.	вам понадобится моя помощь.
+Oh~~ really?	О~~ правда?
+I'm sure I can repair it for you.	Уверен, я смогу его починить.
+Now, listen carefully,	А теперь слушайте внимательно,
+this is what I will need-	вот что мне понадобится-
+^FF00FF One Anvil	^FF00FF One Anvil
+2 Rough Oridecons	2 Rough Oridecons
+5 Broken Swords	5 Broken Swords
+2 Steels	2 Steels
+1 Hammer of Blacksmith	1 Hammer of Blacksmith
+2 Star Crumbs	2 Star Crumbs
+5 Live Coals^000000	5 Live Coals^000000
+It's quite a lot, huh?	Довольно много, да?
+But these are the necessary	Но это необходимые
+supplies we need to repair the sword.	припасы, чтобы починить меч.
+I'll go find some other materials.	Я пойду найду другие материалы.
+Oh~ It's you.	О~ Это вы.
+Got any favors to ask?	Есть какая-то просьба?
+I'll do my best	Я изо всех сил
+to help you.	постараюсь помочь.
+Maybe next time...	Может, в следующий раз...
+Please repair this sword for me.	Пожалуйста, почините мне этот меч.
+If you ever have a favor to	Если когда-нибудь будет просьба,
+ask, come and find me.	приходите ко мне.
+^0000FFYou show the pieces of the	^0000FFТы показываешь обломки
+at the pieces for a while...^000000	рассматривал обломки...^000000
+immediately.	сразу.
+I need some materials.	Мне нужны некоторые материалы.
+Umm..let's do it next time.	Э-э..сделаем это в следующий раз.
+It's quite alot, huh?	Довольно много, да?
+These are necessary supplies.	Это необходимые припасы.
+We need them to repair the sword.	Они нужны, чтобы починить меч.
+Oh, good! You got them all.	О, хорошо! Вы всё достали.
+Alright, come back later,	Ладно, приходите позже,
+and I'll have it repaired.	и он будет починен.
+Haven't found everything yet?	Ещё не всё нашли?
+Here's the list again-	Вот список ещё раз-
+^FF00FF 1 Anvil	^FF00FF 1 Anvil
+Wrote them down?	Записали?
+I've almost found the other materials.	Я почти нашёл другие материалы.
+Hey, you're back.	Эй, вы вернулись.
+Here it is! This sword	Вот он! Этот меч
+is a great one, for	правда великолепный, это
+sure. I noticed that at	я заметил с
+first sight.	первого взгляда.
+Indeed...	Действительно...
+I haven't seen quality	Я не видел
+of this magnitude in a	такого качества
+in a long time.	уже давно.
+I envy you...	Я вам завидую...
+Hehehe......	Хе-хе-хе......
+'You received repaired	«Вы получили починенный
+'^FF0000SaYumMoon's sword^000000'.	«^FF0000SaYumMoon's sword^000000».
+Umm... it's not done yet.	Э-э... ещё не готово.
+Would you give me a little	Не дадите ли мне ещё немного
+bit more time? It's taking	времени? Это занимает
+longer than I thought. Sorry.	больше, чем я думал. Простите.
+You've been a great help	Вы очень нам
+to us. I hope my work	помогли. Надеюсь, моя работа
+has been of some use to you.	вам пригодилась.
+[Lyroo]	[Лиру]
+Ah...Ah....	А...А....
+Ah...Hi.......	А...Привет.......
+^0000FFThis girl seems to be in serious pain...^000000	^0000FFЭтой девочке, похоже, очень больно...^000000
+Aaa....Aaa....	А-а-а....А-а-а....
+you...you....	ты...ты....
+you are the....one...	ты тот....кто...
+who will....cure....	меня....вылечит....
+...me? Aa....	...? А-а....
+..tha... thank you....	..спа... спасибо....
+^0000FFBetter stop talking to her and	^0000FFЛучше не говорить с ней
+hurry and find a cure.^000000	и скорее найти лекарство.^000000
+Ahh...ahh....	А-а...а-а....
+It's ..you.. pretty...sister..	Это ..ты.. красивая...сестрёнка..
+It's ..you.. handsome...brother..	Это ..ты.. красивый...братик..
+Ahh...heh heh...	А-а...хе-хе...
+Ask about her health condition.	Спросить о её здоровье.
+Talk to her for a while.	Немного поговорить с ней.
+Uh....umm...?	Э....э-э...?
+Umm... I...	Э-э... Я...
+I can't talk...too long..	Я не могу...долго...говорить..
+So...listen....	Так что...слушай....
+carefully..please...	внимательно..пожалуйста...
+^0030FFMy body...repeatedly turns cold and	^0030FFМоё тело...то холодеет, то
+hot... I'm not sweating at all...	горит... Я совсем не потею...
+....But I'm paralyzed...often	....Но меня часто...парализует...
+often..and...my heart beats...	часто..и...моё сердце бьётся...
+...irregularly.^000000	...неровно.^000000
+Ahh...hah~	А-а...ха~
+^0000FFShe seems to have fallen asleep.^000000	^0000FFКажется, она уснула.^000000
+I...am...so...	Я...так...
+...tired.	...устала.
+Ahh........	А-а-а........
+I..want to ...talk to...you..	Я..хочу...поговорить...с тобой..
+but.... sorry....	но.... прости....
+uh...umm?	э....э-э?
+Ah....It's you, pretty sister...	А....Это ты, красивая сестрёнка...
+Ah....It's you, handsome brother...	А....Это ты, красивый братик...
+Uhm? what is that you have?	Э-э? что это у тебя?
+It's nothing.	Ничего.
+It's your medicine.	Это твоё лекарство.
+^0000FFYou really should be giving her the medicine.^000000	^0000FFТебе правда стоит дать ей лекарство.^000000
+Ah!	А!
+You found the medicine~!	Ты нашёл лекарство~!
+I'm...so relieved...	Мне...так полегчало...
+^0000FFYou gave her the medicine you	^0000FFТы дал ей лекарство, которое
+received from Cylrnel.	получил от Силрнел.
+After taking the medicine, Lyroo	Приняв лекарство, Лиру
+fell asleep.^000000	уснула.^000000
+Heehehe...	Хи-хи-хи...
+Thank you my pretty sister.	Спасибо, моя красивая сестрёнка.
+Thank you handsome brother~	Спасибо, красивый братик~
+I'll get my health back	Я поправлюсь
+and be a strong girl!	и стану сильной девочкой!
+[Neil]	[Нил]
+Oh man, it feels so good	Ох, как же хорошо
+to be out of the hospital...	выйти из больницы...
+I thought I was going to be	Я думал, что застряну
+there forever~!	там навсегда~!
+Listen guy, appreciate	Слушай, друг, береги
+your health, 'cuz almost	здоровье, потому что почти
+nothing is worse than	ничто не хуже, чем
+being really really sick...	очень-очень тяжело болеть...
+Not long ago, I was in the	Недавно я лежал
+hospital, stuck lying in bed...	в больнице, прикованный к кровати...
+No one knew what was wrong	Никто не знал, что со мной
+with me...but I grew weaker	не так...а я с каждым днём
+everyday...	слабел...
+But then, this ^FF5000doctor from Juno^000000	Но потом приехала эта ^FF5000врач из Juno^000000,
+arrived, and she helped me	и она помогла мне
+recover in no time!	поправиться в два счёта!
+Though...I still can't walk so well.	Хотя...я до сих пор плохо хожу.
+All the other doctors had said	Все остальные врачи говорили,
+my case was hopeless, and that	что мой случай безнадёжен и что
+I'd never recover. Luckily,	я никогда не поправлюсь. К счастью,
+this Juno doctor was able to	эта врач из Juno смогла
+find a cure...	найти лекарство...
+It was a miracle!	Это было чудо!
+I'm so happy to be alive!	Я так счастлив, что жив!
+[Hisa]	[Хиса]
+This town is so boring.	Этот город такой скучный.
+No events, no festivals...	Никаких событий, никаких праздников...
+All people do all day is stay at	Люди целыми днями сидят
+at home and study. How dull!	дома и учатся. Как скучно!
+There's one person in Juno that	Есть один человек в Juno, которого
+I still respect. Her name is ^FF5500Cylrnel^000000.	я до сих пор уважаю. Её зовут ^FF5500Силрнел^000000.
+She's an expert in medical	Она знаток
+treatment. Whenever someone falls	медицины. Как только кто-то
+ill in this town, she comes to	заболеет в этом городе, она сразу приходит
+cure that person right away...	вылечить этого человека...
+She also tells me lots of	А ещё она рассказывает мне много
+interesting stories about	интересных историй о
+her experiences. She's even	своих приключениях. Она даже
+made a journey around the	путешествовала вокруг
+world... It's so interesting!	света... Это так интересно!
+She's probably at home after	Наверное, она дома,
+coming back from some trip.	вернувшись из какой-то поездки.
+Haha~	Ха-ха~
+Oh right~!	О, точно~!
+She's also known to be a fickle	Ещё она известна как капризная
+and forgetful woman. So you'd better watch out, hehe~	и забывчивая женщина. Так что лучше будь осторожен, хе-хе~
+I don't believe we've met	Не думаю, что мы раньше
+before, but would you mind	встречались, но не придёшь ли
+coming back later? I've got a lot of work to do at the moment.	позже? У меня сейчас много работы.
+[Cylrnel]	[Силрнел]
+Hello, can I help you?	Здравствуйте, чем могу помочь?
+If it's not urgent,	Если не срочно,
+please come back later.	пожалуйста, приходите позже.
+Hmm...you look like you	Хм...похоже, вы
+want to ask me something?	хотите меня что-то спросить?
+You're so beautiful.	Вы такая красивая.
+Do you like traveling?	Вы любите путешествовать?
+...excuse me?	...простите?
+Ah ha ha~	А-ха-ха~
+You're a funny guy.	Вы забавный.
+Trying to hit on me?	Пытаетесь за мной ухаживать?
+Ah ha ha ha.	А-ха-ха-ха.
+Yes, I fell in love at first sight.	Да, я влюбился с первого взгляда.
+I have a favor to ask.	У меня к вам просьба.
+HAHAHAHHAHAHAHAH!	ХА-ХА-ХА-ХА-ХА-ХА-ХА!
+Ah...I'm sorry..	А...простите..
+I haven't seen a guy like you	Я давно не видела таких,
+for a long time.	как вы.
+You make me laugh...	Вы меня смешите...
+But guess what?	Но знаете что?
+I already know you're not	Я уже знаю, что вы пришли
+here to hit on me.	не ухаживать.
+So what did you really want?	Так чего вы на самом деле хотели?
+Well, actually...	Что ж, собственно...
+^FF0000You Tell Cylrnel about Lyroo,	^FF0000Ты рассказываешь Силрнел о Лиру
+and about the favor for Aumgarl the blacksmith.^000000	и о просьбе кузнеца Аумгарла.^000000
+So that's what happened...	Вот что случилось...
+Well, I need to know the	Что ж, мне нужно знать
+exact symptoms...go and	точные симптомы...идите и
+find out for me and then	выясните их для меня, а потом
+come back afterwards.	возвращайтесь.
+Without the exact symptoms, I can't make an accurate diagnosis.	Без точных симптомов я не могу поставить точный диагноз.
+Well now...	Что ж...
+That's quite a long story.	Это довольно длинная история.
+I have no idea why you're	Я не представляю, почему вы
+trying to help these people,	пытаетесь помочь этим людям,
+so it's a bit hard to believe	так что мне немного трудно вам
+you...	поверить...
+Oh brother!	Ох, Боже!
+I never thought someone	Я и не думала, что такие, как вы,
+like you could still exist.	ещё существуют.
+really not my type.	совсем не в моём вкусе.
+Is that so?	Вот как?
+well then,	что ж, тогда,
+Let me hear your story.	Расскажите мне свою историю.
+Well, it's like this...	Что ж, дело вот в чём...
+and about the favor of Aumgarl the blacksmith.^000000	и о просьбе кузнеца Аумгарла.^000000
+While I'd like to help,	Хотя я хотела бы помочь,
+You're a stranger, and the	вы незнакомец, а
+residents need my help.	жителям нужна моя помощь.
+I don't have any extra time	У меня нет лишнего времени,
+to help you. Please leave.	чтобы вам помогать. Пожалуйста, уходите.
+Ahahaha..	А-ха-ха-ха..
+But, that won't	Но на меня это
+work on me!	не подействует!
+Err...well, I do, but...	Э-э...ну, есть, но...
+If you don't have any	Если у вас нет
+favors to ask, please leave.	просьб, пожалуйста, уходите.
+I'm very busy right now.	Я сейчас очень занята.
+I'm sorry, but I don't have	Простите, но у меня сейчас
+any time for you right now.	нет на вас времени.
+Oh, you're back...	О, вы вернулись...
+Did you figure out the symptoms?	Вы выяснили симптомы?
+I wanted to go with you, but	Я хотела пойти с вами, но
+I've been really busy.	была очень занята.
+Not yet...	Ещё нет...
+Yes, Here.	Да, вот.
+What! Why not!?	Что! Почему нет!?
+Hurry to her house!	Скорее к ней домой!
+She's in serious pain!	Ей очень больно!
+Her body could be paralyzed	Её тело может парализовать
+at any moment!	в любой момент!
+What a relief...	Какое облегчение...
+You're earlier than I thought.	Вы раньше, чем я думала.
+I'll ask you some questions about	Я задам вам несколько вопросов о
+her condition. Answer correctly.	её состоянии. Отвечайте правильно.
+First, how was her body temperature?	Сначала, какая у неё температура тела?
+Very hot.	Очень высокая.
+Very cold.	Очень низкая.
+Normal.	Нормальная.
+Turns hot and cold repeatedly.	То поднимается, то падает.
+Now, about physiological condition.	Теперь о физиологическом состоянии.
+No sweating at all.	Совсем не потеет.
+Sweating all over the body.	Потеет всем телом.
+Runny nose.	Насморк.
+No tears, sweats at all.	Никаких слёз, никакого пота.
+Next, tell me about	Дальше расскажите мне о
+her physical condition.	её физическом состоянии.
+Nothing in particular.	Ничего особенного.
+Becomes paralyzed often.	Часто парализует.
+Muscles became soft.	Мышцы стали мягкими.
+Muscles became hard.	Мышцы стали твёрдыми.
+How about internal organs?	А внутренние органы?
+Stomach hurts like it's been stabbed by a knife.	Живот болит, будто проткнут ножом.
+Head hurts like it's been smashed by a hammer.	Голова болит, будто разбита молотом.
+Heart beats irregularly.	Сердце бьётся неровно.
+Has difficulty in breathing.	Трудно дышать.
+Hmm.. alright.	Хм.. ладно.
+Let me check this.	Дайте проверю.
+so the symptoms are	значит, симптомы
+right?	правильные?
+No..not exactly..	Нет..не совсем..
+Yes, I am sure.	Да, я уверен.
+Then go back to her and	Тогда вернитесь к ней и
+find the exact symptoms	немедленно выясните точные
+right away~!!	симптомы~!!
+You're sure about this, right?	Вы в этом уверены, да?
+If they're the wrong symptoms,	Если симптомы неправильные,
+I can't be responsible.	я не могу отвечать.
+Err..let me go and double check.	Э-э..пойду ещё раз проверю.
+I'm sure.	Я уверен.
+Then, go back to her and	Тогда вернитесь к ней и
+Aright. I'll trust you.	Ладно. Я вам доверяю.
+Now, go get these ingredients.	А теперь достаньте эти ингредиенты.
+Get them as fast as possible.	Достаньте их как можно скорее.
+Alright?	Ладно?
+^FF00002 Yggdrasil Seeds	^FF00002 Yggdrasil Seeds
+3 Aloes	3 Aloes
+1 Witherless Rose	1 Witherless Rose
+10 Witch Starsands	10 Witch Starsands
+5 Burning Hearts	5 Burning Hearts
+5 Ice Cubics	5 Ice Cubics
+I'll tell you once again.	Скажу ещё раз.
+We need...	Нам нужно...
+^FF00001 Yggdrasil Seed	^FF00001 Yggdrasil Seed
+1 Aloe	1 Aloe
+5 Witch Starsands	5 Witch Starsands
+3 Burning Hearts	3 Burning Hearts
+3 Ice Cubics	3 Ice Cubics
+There isn't much time for Lyroo.	У Лиру мало времени.
+Good, you got them all.	Хорошо, вы всё достали.
+Let me see now...	Посмотрим...
+^FF0000Cylrnel began to mix	^FF0000Силрнел начала смешивать
+the ingredients.	ингредиенты.
+What the?!?!	Что за?!?!
+Hey you...	Эй, вы...
+You gave me the wrong information!	Вы дали мне неправильные сведения!
+I've chosen the ingredients	Я выбирала ингредиенты
+according to the symptoms	по симптомам,
+you've described...	которые вы описали...
+But this isn't medicine!!	Но это не лекарство!!
+Now go and find out her exact symptoms!	А теперь идите и выясните её точные симптомы!
+Hey~ you don't have all	Эй~ у вас ещё не все
+the ingredients yet.	ингредиенты.
+Go get them all right away.	Немедленно достаньте все.
+^FF00001 Seed of Yggdrasil	^FF00001 Seed of Yggdrasil
+Now, hurry up!	А теперь поторопитесь!
+Let me see..	Посмотрим..
+Here~! It's done...	Вот~! Готово...
+I don't think this medicine will	Не думаю, что это лекарство
+cure her disease completely.	полностью вылечит её болезнь.
+However, it will greatly alleviate her pain.	Однако оно значительно облегчит её боль.
+It wasn't easy to make this	Сделать это лекарство было нелегко.
+medicine. Take care, bring	Берегите себя, отнесите
+this to Lyroo and give her my regards...	это Лиру и передайте от меня привет...
+Hey~ You don't have all	Эй~ У вас ещё не все
+Go get them all right away!	Немедленно достаньте все!
+Go get them as fast as possible.	Достаньте их как можно скорее.
+Hey there...	Привет...
+How is she doing?	Как она?
+Getting better?	Ей лучше?
+By taking that medicine,	Принимая то лекарство,
+she'll recover fast.	она быстро поправится.
+Tell her to come to me	Скажите ей когда-нибудь прийти ко мне
+sometime to get medical	на лечение.
+treatment. Walking from her	Пройтись от её
+house to here would be good	дома сюда будет хорошим
+exercise too.	упражнением.
+The name of her disease is	Её болезнь
+called '^FF0000Amarhade^000000'.	называется «^FF0000Амархаде^000000».
+It's a rare, relatively	Это редкая, малоизвестная
+unknown illness, so an exact	болезнь, так что точного
+treatment hasn't been found yet.	лечения ещё не найдено.
+But I found a treatment...	Но я нашла способ лечения...
+And...it's..a...secret! Haha~!	И...он..это...секрет! Ха-ха~!
+^FF0000What are you doing here?	^FF0000Что вы здесь делаете?
+Get out of here!^000000	Вон отсюда!^000000
+I am very busy right now. Please leave.	Я сейчас очень занята. Пожалуйста, уходите.
+[Han Ran Jiao]	[Хань Жань Цзяо]
+Oh no! What will I do?!	Ой нет! Что же мне делать?!
+I can't believe I dropped	Не верится, что я уронил
+my irreplaceable knife! Ahhhhhh!	свой незаменимый нож! А-а-а-а-а!
+I need to go down to get it	Мне нужно спуститься за ним,
+but...the monsters...	но...монстры...
+I'm so scared... What should I do?!	Мне так страшно... Что же мне делать?!
+Oh no! What will I do?	Ой нет! Что же мне делать?
+Ehhhh... what should I do...	Э-э-эх... что же мне делать...
+Oh~! I didn't notice you there.	О~! Я вас не заметил.
+Can I help you with anything?	Могу чем-то помочь?
+Hmm?	Хм?
+That...that knife!	Этот...этот нож!
+That's my ancestor's sacred knife	Это священный нож моего предка,
+that I accidentally dropped from	который я случайно уронил
+here! Where did you get it!?	отсюда! Где вы его взяли!?
+I dropped that knife from being	Я уронил этот нож по
+careless. It belongs to one of my	неосторожности. Он принадлежал одному из моих
+ancestors. I know it looks like	предков. Знаю, он похож на
+a cheap knife...	дешёвый нож...
+But it has been in the	Но он очень долго
+family for a very long time.	в нашей семье.
+Would you please return that	Не вернёте ли мне
+knife to me?	тот нож?
+Return the knife.	Вернуть нож.
+Refuse.	Отказать.
+Please take these potions.	Пожалуйста, возьмите эти зелья.
+They may not be much, but they	Это, может, и немного, но это
+are the best I can give you.	лучшее, что я могу вам дать.
+You kept my family heirloom safe!	Вы сохранили мою семейную реликвию!
+I give you my deepest gratitude	Выражаю вам глубочайшую благодарность
+for returning this.	за то, что вы её вернули.
+No~! My family heirloom!!	Нет~! Моя семейная реликвия!!
+You scoundrel! May the spirits	Ах ты негодяй! Пусть духи
+forever haunt you! My curse shall be upon your head!	вечно тебя преследуют! Моё проклятие на твою голову!
+My neighbor seemed looked pretty bothered about something...	Мой сосед, кажется, чем-то довольно встревожен...
+Oh well, I have better things to worry about than his fancy tea.	Ну что ж, у меня есть заботы поважнее, чем его изысканный чай.
+^3355FFHm? What's this?	^3355FFХм? Что это?
+Something was hidden beneath the leaves...^000000	Под листьями что-то спрятано...^000000
+- You have found an old knife -	- Ты нашёл старый нож -
+[Allen]	[Аллен]
+*Groooooan~*	*Сто-о-онет~*
+Arrrgh, my back hurts...	А-а-ах, моя спина болит...
+And my stomach... Why do	И живот... Почему
+I have to suffer like this	я должен так страдать, пока
+while other people get to	другие люди живут счастливо
+live happy, luxurious lives?	и роскошно?
+My son is the only family	Мой сын — единственный родной человек,
+I've got. He used to be such	что у меня есть. Когда-то он был таким
+a good obedient kid, but now	послушным мальчиком, а теперь
+I doubt whether he cares about	я сомневаюсь, заботится ли он о
+his father! I told that lazy kid^FFFFFF ^000000 to hurry and bring me my meds...	своём отце! Я сказал этому ленивому парню^FFFFFF ^000000 скорее принести мне лекарство...
+But does he worry about	Но волнуют ли его
+his father's suffering?! No!	страдания отца?! Нет!
+I bet you he's hanging out with	Держу пари, он шатается со
+his no good hoodlum friends!	своими никчёмными друзьями-хулиганами!
+Argh! The pain is getting worse!^FFFFFF ^000000 I... I need my medication!	А-а-ах! Боль усиливается!^FFFFFF ^000000 Мне... Мне нужно лекарство!
+Oh! I can definitely feel	О! Я точно чувствую,
+it getting worse! Please,	что становится хуже! Пожалуйста,
+adventurer, would you help	искатель приключений, не поможете ли
+a sick man? I need you to	больному? Мне нужно, чтобы вы
+find my son Postell and to	нашли моего сына Постелла и
