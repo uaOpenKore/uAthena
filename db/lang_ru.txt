@@ -83157,3 +83157,603 @@ Defending has failed.	Защита не удалась.
 KungKung attacks the back of your hand with its sharp claw.	КунгКунг бьёт острым когтем по тыльной стороне твоей руки.
 Defending was successful.	Защита удалась.
 You can start attack now.	Теперь можешь начинать атаку.
+Do you want to challege?	Хочешь бросить вызов?
+You have used all your Flag Points.	Ты использовал все очки флажка.
+Let's move on to the next game.	Переходим к следующей игре.
+- ~ B 1 ~ -	- ~ П 1 ~ -
+Rock Paper Scissors practice room	Комната тренировок «Камень, ножницы, бумага»
+ChamChamCham practice room	Комната тренировок ЧамЧамЧам
+[Interview Cat]	[Кот-интервьюер]
+[Waiting Cat]	[Ждущий кот]
+I can't do it if you can't pay!	Не могу, если не заплатишь!
+Let me consider...	Дай подумать...
+Ok! Take your time to consider!	Ладно! Думай сколько нужно!
+The Archangel Wing has been taken out!	Archangel Wing достали!
+Take it!	Бери.
+Not bad.	Неплохо.
+Aha... a stone that disappears after absorbing the curse or magical affect instead of the holder.	Ага... камень, который исчезает, поглотив проклятие или магическое воздействие вместо владельца.
+Used in holy magic?	Используют в святой магии?
+6 Salt Bags. Silver Crosses and Sharpened Bamboos, please.	6 мешков соли. Silver Cross и заострённый бамбук, пожалуйста.
+Not today.	Не сегодня.
+Why not take a stroll in Malaya today?	Почему бы не прогуляться сегодня по Malaya?
+Of course, you'll still encounter ghosts here and there.	Конечно, тут и там ты всё равно будешь встречать призраков.
+Come back when you've given them all out.	Возвращайся, когда всё раздашь.
+Thanks for your concern, but I couldn't make any because I ran out of materials.	Спасибо за заботу, но я не смог ничего сделать, потому что закончились материалы.
+Shame, is it not?	Жаль, правда?
+I do hope there's somebody willing to get them for me.	Надеюсь, найдётся кто-то, кто захочет их для меня достать.
+To be honest, I do not believe that this Holy Artifact has any abilities.	Честно говоря, я не верю, что этот Святой артефакт обладает какими-то способностями.
+It's just for the peace of mind.	Он просто для душевного спокойствия.
+I'm sorry I ignored you.	Извини, что я тебя игнорировал.
+Go to Kiko in Mumbaki at Baryo Mahiwaga and deliver the Cast Iron Cauldron.	Иди к Кико в Мумбаки в Baryo Mahiwaga и доставь Cast Iron Cauldron.
+I'll do it.	Я сделаю.
+Is that so.	Вот как.
+- The troubled villagers desire your belongings because you fend off the ghosts. -	- Встревоженные жители хотят твои вещи, потому что ты отгоняешь призраков. -
+- So many have already asked you for this. Perhaps it will be better to speak with Phong in Mumbaki. -	- Тебя уже столько раз об этом просили. Возможно, лучше поговорить с Фонгом в Мумбаки. -
+Why did ghosts come along to bother me so.	Почему призраки пришли докучать именно мне.
+I wish I had a lucky charm or something...	Хотел бы я какой-нибудь оберег или что-то такое...
+Couldn't you help a guy out here, just for the sake of it?	Не поможешь парню просто так?
+Do you really think ignoring me is the best option?!	Ты правда думаешь, что игнорировать меня — лучший выбор?!
+... You're right...	... Ты прав...
+I knew I could count on you!	Я знал, что могу на тебя рассчитывать!
+Pandoi will always smile at you~	Пандой всегда будет тебе улыбаться~
+*Grin*	*Широко улыбается*
+- Pedro the Sailor seems to have given up, but he can't take his gaze off of me.-	- Моряк Педро, кажется, сдался, но не может отвести от меня взгляда.-
+Anyway, now that I have what they hate...	Как бы то ни было, теперь, когда у меня есть то, что они ненавидят...
+Now's the time to charge into my ship...!	Пора ворваться на мой корабль...!
+- A creepy Little Girl is standing.	- Стоит жуткая маленькая девочка.
+As our eyes meet, a chill runs down my spine with goose bumps all over. -	Как только наши взгляды встречаются, у меня холодеет спина и кожа покрывается мурашками. -
+Are you here to bully Diwata too?	Ты тоже пришёл обижать Диавату?
+I won't have it!	Я этого не допущу!
+The flowers you bring makes me calm down.	Цветы, которые ты приносишь, меня успокаивают.
+.. It's not because I miss people or I like the flowers. Don't take it the wrong way.	.. Это не потому, что я скучаю по людям или люблю цветы. Не пойми неправильно.
+-I was tossed out with Diwata's thunderous cry.-	-Меня выбросило громовым криком Диаваты.-
+Although the shirt is inside-out, it miraculously brings them back to where they should be.	Хоть рубашка и наизнанку, она чудом возвращает их туда, где они должны быть.
+The Inside-out Shirts...	Рубашки наизнанку...
+You can probably get them from the demons, since they ran away with them.	Их, наверное, можно отнять у демонов, раз те с ними сбежали.
+You interested in that fiend, my friend?	Тебя интересует тот злодей, друг?
+It's just a bully of the forest!	Это просто лесной задира!
+It picks on my animal friends!	Он обижает моих друзей-животных!
+Sadly, singing is all that Budidai is skilled at.	К сожалению, Будидай умеет только петь.
+I can't do anything about the scary gaze and the flailing club.	Я ничего не могу поделать против страшного взгляда и дубины, которой тот размахивает.
+Bongisungisu! I get the chills just by being in the same forest with it...	Bongisungisu! Меня морозит, даже когда я в одном лесу с ним...
+But Budidai is weak.	Но Будидай слабый.
+Hope you win the fight with the demon.	Надеюсь, ты победишь демона.
+Bakonawa Scale Armor	Bakonawa Scale Armor
+Kalasag	Kalasag
+Buwaya Sack Cloth	Buwaya Sack Cloth
+Bangungot Boots of Nightmare	Bangungot Boots of Nightmare
+^0000FFEquipping the Kalasag, Buwaya Sack Cloth, Bakonawa Scale Armor, and Bangungot Boots of Nightmare all at once will lose the ^FF0000Set Effects^0000FF.^000000	^0000FFЕсли надеть Kalasag, Buwaya Sack Cloth, Bakonawa Scale Armor и Bangungot Boots of Nightmare одновременно, ^FF0000эффекты набора^0000FF будут потеряны.^000000
+What? You didn't know this? Then, read through my instructions and come back again.	Что? Ты этого не знал? Тогда прочитай мои инструкции и возвращайся.
+- Look at you warily while whispering to each other. -	- Настороженно смотрят на тебя и перешёптываются. -
+- See someone shaky with dopey eyes. -	- Видишь кого-то, кто дрожит, с затуманенными глазами. -
+Can't talk long. I need to heal my eyes first.	Не могу долго говорить. Сначала нужно вылечить глаза.
+Poor Ed. I miss Ed. Wail!!!!	Бедный Эд. Я скучаю по Эду. А-а-а!!!!
+Oh! Really? Bring proof if you really think the kid is telling the truth.	О! Правда? Принеси доказательство, если правда думаешь, что малой говорит правду.
+Every living thing leaves some kind of trace behind. You also leave behind traces and scents wherever you go. Especially in private places, I mean. He he!	Всё живое оставляет какие-то следы. Ты тоже оставляешь следы и запахи, куда бы ни пошёл. Особенно в укромных местах, я имею в виду. Хе-хе!
+Try collecting 10 Animal Samples from where the kid saw the monster. I will look for traces of that monster from the samples.	Попробуй собрать 10 Animal Sample там, где малой видел монстра. Я поищу в образцах следы того монстра.
+- Sway, swag. -	- Качается, покачивается. -
+I knew I could count on you.	Я знал, что могу на тебя рассчитывать.
+^3131FFShoot a smoke bomb^000000 once you reach the area.	^3131FFВыстрели дымовой шашкой^000000, как только доберёшься до места.
+Then we will run to where the smoke bomb was shot.	Тогда мы побежим туда, где выстрелила дымовая шашка.
+Buwaya is known to be a very dangerous monster.	Buwaya известен как очень опасный монстр.
+There is no shame in rejecting this request.	Нет ничего постыдного в отказе от этого заказа.
+Keep this in mind and be cautious at all times.	Помни об этом и будь всегда осторожен.
+I recommend asking trustful colleagues for help.	Советую попросить о помощи надёжных товарищей.
+Bark bark!	Гав-гав!
+[Frightened Boy]	[Испуганный мальчик]
+to match Incubus.	чтобы соответствовать Incubus.
+Calm Bakonawa?	Успокоить Bakonawa?
+Down along this path	Вниз по этой тропе
+you will meet my granddaughter near the port.	ты встретишь мою внучку у порта.
+Get the Slate Piece from there.	Возьми у неё Slate Piece.
+you will see a person.	увидишь человека.
+Good luck to you... for our sake...	Удачи тебе... ради нас...
+Baryo Mahiwaga?	Baryo Mahiwaga?
+It seems all the villagers up until now	Кажется, все жители до сих пор
+Please get rid of this monster for us.	Пожалуйста, избавь нас от этого монстра.
+You must have a brave heart	Наверное, у тебя храброе сердце,
+to come to such a remote place.	раз ты пришёл в такое отдалённое место.
+How is Port Malaya these days?	Как там Порт Malaya нынче?
+I heard the monster that lives at the lake, Baknoawa	Я слышал, что монстр, который живёт в озере, Bakonawa,
+is threatening the villagers.	угрожает жителям.
+I am in the dark about what is going on because I'm here all the time.	Я не знаю, что происходит, потому что всё время здесь.
+^0000FFA wounded man who I had never seen before^000000	^0000FFРаненый мужчина, которого я никогда раньше не видел,^000000
+^0000FFcame to my house and asked for help.^000000	^0000FFпришёл в мой дом и попросил помощи.^000000
+From Baryo Mahiwaga village, using keyword ^0000FFMalaya^000000,	Из деревни Baryo Mahiwaga по ключевому слову ^0000FFMalaya^000000
+or ^0000FFBakonawa^000000,	или ^0000FFBakonawa^000000,
+maybe I could find out the identity and whereabouts	может, я смог бы выяснить, кто такой и где
+of the traveling merchant.	странствующий торговец.
+on the monster but in return	на монстра, но взамен
+Let's go to the	Пойдём к
+^FF0000Old Legend Teller^000000	^FF0000Старому рассказчику легенд^000000,
+now that I have the Slate Piece.	теперь, когда у меня есть Slate Piece.
+Retrieve three ^FF0000Lost Belongings^000000 from Tiyanak	Верни три ^FF0000Потерянные вещи^000000 от Tiyanak
+Retrieve five ^FF0000Lost Belongings^000000 from Tiyanak	Верни пять ^FF0000Потерянных вещей^000000 от Tiyanak
+Young Fortune Teller is looking for your help	Юная гадалка просит твоей помощи,
+saying that the energy of the moon seems strange.	говоря, что энергия луны кажется странной.
+The first trap will be set up at	Первую ловушку поставят на
+Baryo Mahiwaga Field	поле Baryo Mahiwaga
+near the village entrance. ^0000FFGruffy Worker^000000	у входа в деревню. ^0000FFГрубоватый рабочий^000000
+The man is unable to continue as he tries to hold back his tears.	Мужчина не может продолжить, пытаясь сдержать слёзы.
+and deliver them to ^0000FFMissing Person's Friend^000000.	и доставь их ^0000FFДругу пропавшего^000000.
+My baby... my poor baby...	Мой малыш... мой бедный малыш...
+A mother that has gone mad...	Мать, которая сошла с ума...
+Now that I finished finding the missing people,	Теперь, когда я нашёл пропавших людей,
+I should report back to the Village Chief.	нужно доложить старосте деревни.
+The reason there are more monsters,	Причина, почему монстров становится больше,
+at Baryo Mahiwaga Field.	на поле Baryo Mahiwaga.
+Hurry.	Поторопись.
+If the moon completely disappears,	Если луна совсем исчезнет,
+there will be a great disaster.	случится великое бедствие.
+I think I can start the ritual now.	Думаю, теперь я могу начать ритуал.
+There are some items that we need, please go to	Нам нужны некоторые предметы, пожалуйста, сходи
+the Village Chief for help.	к старосте деревни за помощью.
+Go and set up the trap together.	Идите и поставьте ловушку вместе.
+bang bang bang!	бах бах бах!
+Village Chief told me to	Староста деревни велел мне
+Village Chief told me to wait for you here.	Староста деревни велел мне ждать тебя здесь.
+Just go up the path and you will find	Просто поднимись по тропе, и найдёшь
+Sentimental Worker.	Сентиментального рабочего.
+throw throw!	бросай бросай!
+Here goes the rope!	Вот и верёвка!
+I think it'll be a good idea to ask her.	Думаю, будет хорошо её спросить.
+I have an idea.	У меня есть идея.
+How about we stick that one over the one we saw on the 2nd floor door?	Как насчёт того, чтобы налепить этот поверх того, что мы видели на двери 2-го этажа?
+Maybe it will block the bad energy it's giving out.	Может, это заблокирует плохую энергию, которую он излучает.
+Enter the hospital.	Войти в больницу.
+- You are carrying too many items. -	- У тебя слишком много предметов. -
+Go outside.	Выйти наружу.
+Tsk...	Тц...
+There's a nurse outside the hospital holding a large bag.	У больницы стоит медсестра с большой сумкой.
+I don't think I can help her.	Не думаю, что могу ей помочь.
+About the hospital	О больнице
+This hospital is the only one in town.	Эта больница — единственная в городе.
+And it's going to be my new job.	И здесь будет моя новая работа.
+I heard it was just built, but it seems so creepy....	Я слышала, что её только что построили, но она кажется такой жуткой....
+I was surprised when I got here too.	Я тоже удивилась, когда сюда пришла.
+It says 'closed' all around it!	Вокруг повсюду написано «закрыто»!
+I was told that they needed nurses in this town,	Мне сказали, что в этом городе нужны медсёстры,
+so I came here after turning down numerous proposals.	так что я приехала сюда, отказавшись от многочисленных предложений.
+I'd heard they were really cautious of outsiders...	Я слышала, что здесь очень настороженно относятся к чужакам...
+Not even a soul to welcome me, let alone a party!	Никто даже не встретил, не говоря уже о вечеринке!
+Shocking!	Ужас!
+What's more, I made it here after being lost and now I'm facing a creepy and locked hospital!	А ещё я добралась сюда, заблудившись, а теперь стою перед жуткой запертой больницей!
+Yes, you must be busy.	Да, ты, наверное, занят.
+I'll let you be on your way.	Не буду тебя задерживать.
+Don't mind me. *Sob*	Не обращай на меня внимания. *Всхлип*
+Could you get something to wrap my feet? I can't put my shoes on because I've got blisters.	Не достанешь что-нибудь, чтобы обмотать ноги? Не могу обуться, потому что натёрла мозоли.
+Okay!!!!!!	Ладно!!!!!!
+I don't know if it's locked or stuck, let's try pushing it together!	Не знаю, заперто или заклинило, попробуем толкнуть вместе!
+Hmmm!	Хм-м-м!
+Could you ask the townsfolk about the hospital while I contact HQ?	Не расспросишь ли горожан о больнице, пока я связываюсь со штабом?
+Hey, why don't you start with that girl over there?	Эй, почему бы не начать с той девушки?
+Perhaps she'll tell you something.	Может, она что-то расскажет.
+I'll contact HQ again for more info.	Я ещё раз свяжусь со штабом за информацией.
+Hey, why not ask that man over there?	Эй, почему бы не спросить того мужчину?
+I'm sure he'll know something.	Уверена, он что-то знает.
+Ummm......	Э-э-э......
+I don't think I can move anymore because of my feet. Could you go to the inn for me?	Кажется, из-за ног я больше не могу двигаться. Не сходишь ли в гостиницу вместо меня?
+I can't carry my bags around so I'll stay here and watch over them while I treat my feet.	Не могу носить сумки, так что останусь здесь и буду стеречь их, пока лечу ноги.
+I have to be back here again anyway.	Мне всё равно нужно будет сюда вернуться.
+Keys?	Ключи?
+Well this is one step closer to my goals!	Что ж, это шаг ближе к моей цели!
+Let's open the door right now!	Откроем дверь прямо сейчас!
+About entering the hospital.	О входе в больницу.
+A few days ago, the old lady who lives near us went around the hospital sticking some kind of sticks into the ground.	Несколько дней назад бабушка, которая живёт рядом с нами, ходила вокруг больницы и втыкала в землю какие-то палочки.
+She was mumbling and looking around a lot.	Она бормотала и много оглядывалась.
+I was well hidden here because I wasn't supposed to be here.	Я хорошо спрятался здесь, потому что мне нельзя было здесь быть.
+My mom once told me.	Мама когда-то говорила мне.
+The old lady's daughter was hospitalized here.	Дочь той бабушки лежала здесь в больнице.
+She never got out of it though...	Но так и не вышла...
+She wasn't the only one. There were many strange things going on at the hospital.	Она была не одна. В больнице происходило много странного.
+That's why my mom doesn't want me coming around here.	Поэтому мама и не хочет, чтобы я сюда приходил.
+No way Jose!	Ни за что!
+I got a spanking last time I was caught around here!	В прошлый раз меня отшлёпали, когда поймали здесь!
+If I'm caught again, it won't end with a spanking....	Если поймают снова, шлепками не обойдётся....
+So scary.	Так страшно.
+Humph!!	Хмпф!!
+The voice seems to be coming from the bushes near the entrance of the hospital.	Голос, кажется, доносится из кустов у входа в больницу.
+Okay, off you go.	Ладно, иди.
+I think she lives on the west side of town.	Кажется, она живёт в западной части города.
+Go on.	Иди.
+Hey you in the bushes, I'll tell on you if you don't go home now!	Эй, ты, в кустах, я на тебя пожалуюсь, если сейчас не пойдёшь домой!
+Anyway, the first floor door is open, so let's go inside.	Как бы то ни было, дверь первого этажа открыта, так что заходим.
+Everything would be meaningless if the second floor door is not opened.	Всё будет бесполезно, если дверь второго этажа не откроется.
+Could you check the 2nd floor door again in case I missed something?	Не проверишь ли ещё раз дверь 2-го этажа, вдруг я что-то пропустила?
+There's a talisman similar to the ones outside the hospital.	Здесь оберег, похожий на те, что у больницы.
+Let's look around for something else.	Поищем что-нибудь ещё.
+Pushed hard on the door, but it won't open.	Изо всех сил толкнул дверь, но она не открывается.
+It doesn't feel like it's locked or stuck, but encased by a layer of something.	Не похоже, что она заперта или заклинила, — скорее покрыта слоем чего-то.
+Put the key inside the lock of the hospital door...	Вставил ключ в замок двери больницы...
+But it's not locked as expected.	Но, как и следовало ожидать, она не заперта.
+Then why is the door not opening?	Тогда почему дверь не открывается?
+Oh~Are you an adventurer?	О~ Ты искатель приключений?
+It seems like we have a lot of them in town lately.	Похоже, в последнее время в городе их много.
+I was born here and never went far away from here, so I always feel like going on my adventures when I hear the stories they bring.	Я здесь родился и никогда далеко не уезжал, так что каждый раз, как слышу их истории, мне хочется отправиться в приключения.
+Ask about the nurse.	Спросить о медсестре.
+The new nurse?	Новая медсестра?
+I haven't given it a thought.	Я об этом не думал.
+It is strange to have a new nurse coming to a closed hospital.	Странно, что в закрытую больницу приходит новая медсестра.
+An adventurer, are you?	Ты искатель приключений?
+When you have time, come and take a look around my pineapple farm.	Когда будет время, приходи посмотреть мою ананасовую ферму.
+Just a little bit~	Совсем немного~
+far from the village, but I'll give you all the pineapple you want in exchange for a good story of yours!	далеко от деревни, но я дам тебе сколько угодно ананасов в обмен на хорошую историю!
+Now I have to spread the good news! Could you bring her to the inn at the center of town?	Теперь нужно распространить хорошую новость! Не отведёшь ли её в гостиницу в центре города?
+That's where the doctor is staying.	Там остановился врач.
+He's been there ever since the hospital was closed.	Он там с тех пор, как больницу закрыли.
+Whoopeee!	Ура-а-а!
+Aha~	Ага~
+I can't leave right now because I have patients to look after. Why don't you go over and hand over this key?	Я не могу сейчас уйти, потому что должен присматривать за пациентами. Почему бы тебе не пойти и не передать этот ключ?
+And give her a message with the key saying, 'I'll leave it to your own discretion'.	И передай ей вместе с ключом: «Оставляю на твоё усмотрение».
+I'll be there as soon as I'm done here.	Я приду, как только закончу здесь.
+Don't come any closer!	Не подходи ближе!
+How'd you know I was here?	Откуда ты знал, что я здесь?
+I'm not old.	Я не старая.
+I couldn't see what she was doing from here, but I found some sticks there after she'd left.	Отсюда я не видел, что она делала, но после того, как она ушла, нашёл там палочки.
+Ma'am, excuse me, but can I ask you a question?	Госпожа, простите, можно вас кое о чём спросить?
+Ma'am!!!!!!!!!	Госпожа!!!!!!!!!
+Who? What?	Кто? Что?
+Excuse me, but can I ask you something?	Простите, можно кое-что спросить?
+What? I can't hear you.	Что? Не слышу.
+Speak up!	Громче!
+Nurse Las may be in danger, standing alone in front of the hospital.	Медсестра Лас, возможно, в опасности, стоя одна перед больницей.
+If I don't return quickly...	Если я быстро не вернусь...
+Values can be adjusted between 0 to 1000.	Значения можно менять от 0 до 1000.
+He he... I'm slow with numbers. I get lost when it's over 50. How many will you give me?	Хе-хе... Я плохо считаю. Путаюсь, когда больше 50. Сколько ты мне дашь?
+Bangungot Agimat Tattoo	Bangungot Agimat Tattoo
+Buwaya Agimat Tattoo	Buwaya Agimat Tattoo
+Bakonawa Agimat Tattoo	Bakonawa Agimat Tattoo
+Hope you enjoy the '^7A96E0Pintados Festival^000000'.	Надеюсь, тебе понравится '^7A96E0Фестиваль Пинтадос^000000'.
+The Tattooist ripped up the drawing irritably.	Татуировщик раздражённо разорвал рисунок.
+I can't continue like this. Maybe another time. You can take back the remaining materials.	Так я не могу продолжать. Может, в другой раз. Можешь забрать остальные материалы.
+ba-dum-TSH- ba-dum-TSH-	ба-дум-ТСС- ба-дум-ТСС-
+- A person with a white gown -	- Человек в белом халате -
+- is pulling at his hair. -	- рвёт на себе волосы. -
+Aaaarrrggghh!!!	А-а-а-ар-р-р!!!
+Darn it!!!!	Чёрт!!!!!!
+I'm finished!!!	Мне конец!!!
+How am I supposed to submit a report that's so bad!!! A 5-year-old could do better!!!	Как я сдам такой плохой отчёт!!! Пятилетний ребёнок сделал бы лучше!!!
+Noooo!!!	Не-е-ет!!!
+- Wait until he calms down -	- Подожди, пока он успокоится, -
+- and try speaking to him again. -	- и попробуй заговорить снова. -
+They may run away if you try to speak to them, so pay close attention when you find one.	Они могут убежать, если попробуешь заговорить, так что будь внимателен, когда найдёшь одного.
+The Laphines are such a rowdy crew, and it's very unsettling to see how quiet they've been - almost like a period of calm before a giant thunderstorm.	Лафины такой шумный народ, и очень тревожно видеть, как тихо они себя ведут — будто затишье перед большой грозой.
+They may have left a clue, can you please look around the area?	Может, они оставили подсказку, не осмотришь ли местность?
+If they were looking through the bushes, they may have been looking for something they've lost.	Если они рылись в кустах, то, может, искали что-то потерянное.
+Or they may have left something behind.	Или что-то оставили.
+Oh yeah!!!!	О да!!!!
+ - Hang on there !! -	 - Стой !! -
+ - Please lighten your load - 	 - Пожалуйста, облегчи груз -
+ - and try again. - 	 - и попробуй снова. -
+Go see if she has lost her pouch.	Иди посмотри, не потеряла ли она мешочек.
+Ahh!!	А-а!!
+My pouch!!!!!	Мой мешочек!!!!
+It's not a special road or anythingg.	Это не какая-то особая дорога-а.
+Just an old roadd.	Просто старая дорога-а.
+Some say it connects different continents. It also connects the Splendide Basecamp and Alfheim through the backk.	Говорят, она соединяет разные континенты. А ещё соединяет Базовый лагерь Splendide и Alfheim через тыл-л.
+If you're headed that way, please go see that all's okayy.	Если идёшь туда, пожалуйста, проверь, всё ли в порядке-е.
+If you happen to go through Bifrost, please figure out what's going onn.	Если случайно пойдёшь через Bifrost, пожалуйста, выясни, что происходит-т.
+In the middle of Bifrost is a small village called 'Mora.' All the supplies from the mainland come through that villagee.	Посреди Bifrost есть маленькая деревня под названием «Mora». Все припасы с материка идут через эту деревню-ю.
+If you go to the warehouse in Mora Village, the manager will tell you moree.	Если пойдёшь на склад в деревне Mora, заведующий расскажет больше-е.
+Also, on the way back, will you check to see that my friend Rondo is in Mora Villagee?	И на обратном пути не проверишь ли, в деревне ли Mora мой друг Рондо-о?
+The supply route comes through Bifrost, and you can get to it from the back of the Splendide Basecamp.	Путь снабжения идёт через Bifrost, и на него можно попасть с тыла Базового лагеря Splendide.
+That is why we set up the basecamp here.	Поэтому мы и поставили здесь базовый лагерь.
+The origin of the route is unclear, but it has been known for a long time to be a bridge that connects continents.	Происхождение пути неизвестно, но давно известно, что это мост, который соединяет континенты.
+If you happen to venture there, please ask a guard what things are like there.	Если случайно туда отправишься, пожалуйста, спроси стражника, как там дела.
+If you speak to the Warehouse Manager of Mora Village, you'd be able to get more information.	Если поговоришь с заведующим складом деревни Mora, сможешь узнать больше.
+If you're willing, will you go to Bifrost's 'Mora' Village and meet the Warehouse Manager?	Если хочешь, не пойдёшь ли в деревню «Mora» в Bifrost и не встретишься ли с заведующим складом?
+A giant road leads away from the back of Splendide.	От тыла Splendide ведёт огромная дорога.
+I don't know if it's related to legends and what not, but I've heard that the road's been there forever.	Не знаю, связано ли это с легендами и прочим, но слышал, что дорога была там всегда.
+Oh! The guard there might know something.	О! Стражник там может что-то знать.
+If you're headed that way, please go find out what's up.	Если идёшь туда, пожалуйста, выясни, что творится.
+If you can, would you go to 'Mora' Village in Bifrost and figure out what's going on?	Если можешь, не пойдёшь ли в деревню «Mora» в Bifrost и не выяснишь ли, что происходит?
+The supplies from the mainland come through the Village. If you go speak to the Warehouse Manager, he'll be able to tell you something.	Припасы с материка идут через деревню. Если поговоришь с заведующим складом, он что-то тебе расскажет.
+Also, please pay a visit to my friend Humming.	А ещё, пожалуйста, навести мою подругу Напевание.
+We are quite worried too because the crevice in Bifrost has made it impossible to deliver these goods.	Мы тоже очень обеспокоены, потому что из-за разлома в Bifrost доставить эти товары невозможно.
+If you plan to go back to Splendide, pay a visit to Jones at the Inn.	Если собираешься вернуться в Splendide, зайди к Джонсу в гостинице.
+He has something that needs to be urgently delivered to the army of Splendide.	У него есть что-то, что срочно нужно доставить армии Splendide.
+Please take good care of it.	Пожалуйста, береги это.
+It's for Daphrer in Splendide.	Это для Дафрера в Splendide.
+Hehe, I see potential in you as a delivery man.	Хе-хе, вижу в тебе задатки курьера.
+Interested in the career of delivery?	Интересует карьера курьера?
+Oh....	О....
+- You have too many items to do this quest. -	- У тебя слишком много предметов для этого квеста. -
+Looking closely, you find a box with a small piece of paper stuck to it.	Присмотревшись, ты находишь ящик с приклеенной бумажкой.
+Now, leave this place before the Laphines grow suspicious.	А теперь уходи отсюда, пока Лафины не заподозрили.
+I guess I have no choice.	Наверное, у меня нет выбора.
+It's about time.	Самое время.
+You hear a quiet singing voice.	Ты слышишь тихое пение.
+that Lope is alive.	что Лоуп жив.
+near the entrance to the Hazy Forest.	у входа в Туманный лес.
+The traveler says he looked creepy standing there staring blankly,	Путешественник говорит, что тот жутко стоял, тупо глядя,
+but he couldn't see clearly	но он не мог рассмотреть
+because of the thick fog.	из-за густого тумана.
+I think it's worth investigating.	Думаю, это стоит расследовать.
+This is all because of	Это всё из-за
+the stupid guide!	того глупого проводника!
+I hate Laphines!	Ненавижу Лафинов!
+Deformed as I am now,	Теперь, когда я такой изуродованный,
+I'm not her love any more.	я ей больше не возлюбленный.
+Go back, and tell her that Lope turned to dust	Возвращайся и скажи ей, что Лоуп давно обратился в прах
+on the ground of the Hazy Forest long ago.	на земле Туманного леса.
+This is my last request as a Laphine called Lope...	Это моя последняя просьба как Лафина по имени Лоуп...
+^FF0000- Warning message -	^FF0000- Предупреждение -
+- Hang on there!! -	- Стой!! -
+- to receive any more items. -	- получить ещё предметы. -
+- and try again. -^000000	- и попробуй снова. -^000000
+It must've been hard work to retrieve the tools.	Наверное, трудно было вернуть инструменты.
+Why don't you take this and go to the inn	Почему бы тебе не взять это и не пойти в гостиницу
+and rest up? There's nothing for you to do right now.	отдохнуть? Сейчас тебе нечего делать.
+You can draw on his face,	Можешь нарисовать ему на лице,
+Look around the bath water,	Осмотри воду в купальне,
+and you will find an area emitting a distinct aura.	и найдёшь место, которое излучает особую ауру.
+You can collect the samples	Образцы можно собрать
+from that area.	в том месте.
+I can't give you the sample tube.	Я не могу дать тебе пробирку для образцов.
+Why don't you lighten your load and come back?	Почему бы тебе не облегчить груз и не вернуться?
+The DNA analysis takes about 6 hours.	Анализ ДНК занимает около 6 часов.
+and collect a sample.	и собери образец.
+Great job, but it's no time to rest -	Отличная работа, но отдыхать некогда —
+the research is almost done.	исследование почти завершено.
+from the village.	от деревни.
+Get me a sample from the puddle from the south.	Принеси мне образец из лужи на юге.
+You know what I'm going to say?	Знаешь, что я скажу?
+I suppose it's time for your reward	Полагаю, пора для твоей награды
+for helping me out so much.	за то, что ты так мне помог.
+Did I talk to you about the reward before the experiment?	Я говорил тебе о награде перед экспериментом?
+That you won't be sorry that you helped out...	Что ты не пожалеешь, что помог...
+if you want to look at the results again.	если захочешь ещё раз посмотреть результаты.
+You're always welcome here.	Здесь тебе всегда рады.
+combine and result in	сочетаются и дают
+[Unidentified creature]	[Неизвестное существо]
+I know thank you. Fish.	Я знаю спасибо. Рыба.
+You get scared of the unidentified creature, and attempt to run.	Ты пугаешься неизвестного существа и пытаешься убежать.
+The creature slams you with its tail. It's so painful that a tear rolls out of your eyes. ^FF000010^000000 damaged received.	Существо бьёт тебя хвостом. Так больно, что из глаз катится слеза. Получено ^FF000010^000000 урона.
+The creature wakes up and disappears into the dark hole.	Существо просыпается и исчезает в тёмной норе.
+[ Current Progress ]	[ Текущий прогресс ]
+The unidentified creature runs at you with its teeth bared, but you dodge the attack sneering.	Неизвестное существо бежит на тебя с оскаленными зубами, но ты, ухмыляясь, уклоняешься от атаки.
+You will not need additional samples.	Дополнительные образцы не понадобятся.
+You should look for the unidentified creature's family.	Тебе стоит поискать семью неизвестного существа.
+Fish~ Fish~	Рыба~ Рыба~
+Yes... Human give son news.	Да... Человек дать сыну новости.
+Thanks. Son,	Спасибо. Сын,
+We okay. Happy. Here. You tell son.	Мы в порядке. Счастливы. Здесь. Ты сказать сыну.
+How about this one?	Как насчёт этого?
+The amount is not enough...	Количества недостаточно...
+[Order of the Knights Chief]	[Глава Ордена рыцарей]
+[Other Leaders]	[Другие предводители]
+You have a lot of things with you!	У тебя много вещей!
+Why not dump some of them in my pocket?	Почему бы не скинуть часть в мой карман?
+Have you heard the news about the new continent?	Слышал новости о новом континенте?
+My company, Pink Rose, stumbled across it while looking for new markets.	Моя компания, Pink Rose, наткнулась на него, ища новые рынки.
+Now there's a city named ^4d4dffRock Ridge^000000,	Теперь там есть город ^4d4dffRock Ridge^000000,
+and many people already have flocked there, wanting a share of gold that the new land has to offer.	и много людей уже съехалось туда, желая доли золота, которое предлагает новая земля.
+You look like a capable adventurer.	Ты похож на способного искателя приключений.
+Rock Ridge is having a tiny bit of a problem,	У Rock Ridge небольшая проблема,
+and it's not something the citizens can handle.	и горожане с ней не справятся.
+Recently, a group of ^4d4dffbandits have decided that they want the mine^000000.	Недавно ^4d4dffбанда грабителей решила, что хочет шахту^000000.
+You can find out more about it if you talk to Mr. ^4d4dffCostello^000000, the mayor of Rock Ridge.	Подробнее узнаешь, поговорив с господином ^4d4dffКостелло^000000, мэром Rock Ridge.
+I don't know much, except that the city needs help from capable adventurers.	Я знаю немного, разве что городу нужна помощь способных искателей приключений.
+Then let's go.	Тогда пошли.
+Follow the main road in the village east, and you'll see the sheriff's office.	Иди по главной дороге деревни на восток, и увидишь офис шерифа.
+Hah hah hah!	Ха-ха-ха!
+Why are you looking at me like that?	Чего ты так на меня смотришь?
+You could listen to what they have to say,	Можешь выслушать, что они скажут,
+and tell them you'd have to talk to the Headquarters first.	и сказать, что сначала должен поговорить со Штабом.
+...Anyway, Wyatt and you can attend the meeting without me.	...Как бы то ни было, вы с Уайаттом можете пойти на совещание без меня.
+You do that.	Так и сделай.
+Then what are you waiting for?	Тогда чего ты ждёшь?
+The entrance to the second floor of the mine is ^4d4dfffarther south from the main entrance of the mine^000000.	Вход на второй этаж шахты ^4d4dffдальше к югу от главного входа в шахту^000000.
+I need to make some arrangements. I'll meet you there.	Мне нужно кое-что устроить. Встретимся там.
+You're good. I'd love to work with you again.	Ты молодец. С удовольствием поработаю с тобой снова.
+Alright, take your time.	Ладно, не спеши.
+Let me tell you a little bit about this village. It's built above the remains of a city that sank into the sea.	Расскажу тебе немного об этой деревне. Она построена на руинах города, который ушёл под воду.
+We can't completely fill up the basement because it's where our desalination system is.	Мы не можем полностью засыпать подвал, потому что там наша опреснительная система.
+My name is Donovan,	Меня зовут Донован,
+sewer system manager.	я заведую канализацией.
+But come back if you change your mind.	Но возвращайся, если передумаешь.
+Nice to meet you!	Рад знакомству!
+Would you be so kind	Не будешь ли так любезен
+go down to the basement	спуститься в подвал
+He'll let you	Он позволит тебе
+- He looks more like a coyote than a dog. -	- Он больше похож на койота, чем на собаку. -
+[Central Road Sign]	[Указатель центральной дороги]
+[Plaza Sign]	[Указатель площади]
+[Edith Richie]	[Эдит Ричи]
+[Elsie]	[Элси]
+[Delbert Lake]	[Делберт Лейк]
+[Roland Burts]	[Роланд Бертс]
+[Eloise McCurdy]	[Элоиза Маккерди]
+[Jader]	[Джейдер]
+[Rosco Richie]	[Роско Ричи]
+*Snort*	*Фыркает*
+[Hilliard]	[Хиллиард]
+Looks like you need more time to decide.	Похоже, тебе нужно больше времени, чтобы решить.
+Make sure that ^ff0000you have the correct ingredients and equipment at hand^000000.	Убедись, что ^ff0000у тебя под рукой правильные ингредиенты и снаряжение^000000.
+Combine.	Совместить.
+- Hold on!! -	- Стой!! -
+- You cannot receive items -	- Ты не можешь получить предметы, -
+- because you carry too much. -	- потому что несёшь слишком много. -
+- after lightening your burden. -	- облегчив груз. -
+Think carefully~~	Хорошо подумай~~
+Required Level 110, Ninja Type Only	Нужен уровень 110, только для Ниндзя
+[ Chen Lee ]	[ Чень Ли ]
+[ Brimhemsen ]	[ Бримхемсен ]
+[ Mysterious Voice ]	[ Таинственный голос ]
+^ff0000You have already invested twice today, and that's the limit.^000000 I'm expecting to see our riches grow at a high level.	^ff0000Сегодня ты уже инвестировал дважды, и это предел.^000000 Я надеюсь, наши богатства вырастут очень высоко.
+You can invest up to two times a day, but the second time costs more	Инвестировать можно до двух раз в день, но во второй раз дороже
+Would you like to invest?	Желаешь инвестировать?
+You have invested successfully.	Ты успешно инвестировал.
+Nyahahaha,	Ня-ха-ха-ха,
+...Nya?	...Ня?
+...Meow?	...Мяу?
+^4D4DFF5 Grasshopper Legs^000000,	^4D4DFF5 Grasshopper Legs^000000,
+^4D4DFF1 Cooking Oil^000000, and	^4D4DFF1 Cooking Oil^000000, and
+Ah, I've got it!	А, понял!
+^4D4DFF3 Grapes^000000, and	^4D4DFF3 Grapes^000000, and
+^4D4DFF1 Honey^000000,	^4D4DFF1 Honey^000000,
+^4D4DFF2 Grapes^000000, and	^4D4DFF2 Grapes^000000, and
+^4D4DFF1 Red Potion^000000.	^4D4DFF1 Red Potion^000000.
+^4D4DFF1 Bag of Grain^000000,	^4D4DFF1 Bag of Grain^000000,
+^4D4DFF10 Spawns^000000, and	^4D4DFF10 Spawns^000000, and
+We'll need	Нам понадобится
+^4D4DFF10 Green Herbs^000000,	^4D4DFF10 Green Herbs^000000,
+^4D4DFF10 Nippers^000000, and	^4D4DFF10 Nippers^000000, and
+^4D4DFF1 Frying Pan^000000,	^4D4DFF1 Frying Pan^000000,
+^4D4DFF5 Yoyo Tails^000000, and	^4D4DFF5 Yoyo Tails^000000, and
+the ingredients to make	ингредиенты, чтобы сделать
+(Meow, meow~)	(Мяу, мяу~)
+You should have	Тебе следовало иметь
+Wise and benevolent	Мудрый и милосердный
+Rune-Midgarts Kingdom	Королевство Rune-Midgarts
+So you changed your mind?	Так ты передумал?
+It would be a good idea to	Наверное, будет хорошо
+study the recipes that you	изучить рецепты, которые у тебя
+have right now before trying	уже есть, прежде чем пробовать
+something new, I suppose.	что-то новое.
+There must be some	Наверное, есть какие-то
+Ohh...	О-о...
+I need some Cooking Kits.	Мне нужны Cooking Kit.
+Sure, which kind	Конечно, какой именно
+of Cooking Kits	Cooking Kit
+Please come back and	Пожалуйста, возвращайся и
+let me know if you need	скажи мне, если нужно
+to purchase any Cooking	купить Cooking
+Kits, alright? See you later~	Kit, ладно? До встречи~
+You should be able to	Ты должен суметь
+mentioned something about	упоминал что-то о
+Error occurred.	Произошла ошибка.
+to buy a Rice Cake?	купить рисовый пирожок?
+It's only 200 zeny, but	Всего 200 zeny, но
+it's oh-so-delicious~	до чего же вкусный~
+Sure, I'll buy one!	Конечно, куплю один!
+money to buy a Rice Cake...	денег на рисовый пирожок...
+Still, it should be easy to	Впрочем, собрать 200 zeny
+raise 200 zeny, right?	должно быть легко, да?
+Thank you very	Огромное
+much! I hope you	спасибо! Надеюсь,
+enjoy your Rice Cake~	тебе понравится пирожок~
+Are you sure about	Ты в этом
+that? You won't get	уверен? Нигде больше
+the chance to have a	не выпадет случая попробовать
+Rice Cake this delicious	такой вкусный рисовый пирожок.
+anywhere else. Oh well,	Ну что ж,
+that means more for me~	мне больше достанется~
+Actually, Madeleine	На самом деле Мадлен
+sent me here to find	послала меня найти
+you. She said that you'd	тебя. Она говорила, что ты
+be willing to taste test	охотно попробуешь
+the food in this bundle...	еду из этого свёртка...
+Thank you for bringing	Спасибо, что принёс
+Where did I put	Куда же я положил
+[Louitz]	[Луиц]
+Ask about research	Спросить об исследовании
+What do you want now?	Чего тебе теперь?
+... Let me check... Oh... Oh...... Ahhhh..... Hmmm.....	... Дай проверю... О... О...... А-а-ах..... Хм.....
+Oh.... As I recall I need....:	О.... Насколько помню, мне нужно....:
+^5533FF1 Alcohol	^5533FF1 Alcohol
+Make	Сделать
+OhOhOhOh...... Heheheheheh...... Fine... Like this..... Fine... Keep... More........ Heheheheheh	О-о-о-о...... Хе-хе-хе-хе-хе...... Ладно... Вот так..... Ладно... Дальше... Ещё........ Хе-хе-хе-хе-хе
+.... Ahhhh.... ..... OhOh.... OhOh!..... OhOhOhOhOhOh!!!...!!!!!!	.... А-а-ах.... ..... О-о.... О-о!..... О-о-о-о-о-о!!!...!!!!!!
+.... Hmmm......	.... Хм......
+Remember that blacksmith	Помнишь того кузнеца,
+I told you about last time? It	о котором я говорил в прошлый раз?
+seems that his weapons were	Кажется, на его оружие был
+in such great demand because	такой большой спрос, потому что
+he would enchant them with 	он зачаровывал его
+tremendously powerful magic.	 невероятно мощной магией.
+However, the man was forced	Однако того мужчину заставили
+by the power hungry and the	властолюбцы и угнетатели
+oppressive to create weapons	ковать оружие
+for selfish and immoral ends.	для эгоистичных и безнравственных целей.
+It's no surprise that he went	Неудивительно, что в итоге он
+into hiding in the end...	скрылся...
+It's sad, really.	Грустно, правда.
+That smith used to be	Тот кузнец когда-то был
+a pretty easy going guy	довольно лёгким в общении,
+until he was forced to work	пока его не заставили работать
+against his will. Slowly, he^FFFFFF ^000000 became gloomy and intimidating...	против воли. Постепенно он^FFFFFF ^000000 стал мрачным и грозным...
+But I suppose blacksmiths	Но, наверное, кузнецы
+can never really give up the	никогда не могут бросить
+hammer. If you can manage to	молот. Если сможешь его
+find him, perhaps you can ask	найти, может, попросишь
+him to forge something for you?	выковать что-то для тебя?
+I... I...	Я... Я...
+Nothing, huh?	Ничего, а?
+Mysteltainn.	Mysteltainn.
+Grimtooth.	Grimtooth.
+Executioner.	Executioner.
+I ch-changed my mind!	Я п-передумал!
+that sword?	тот меч?
+Don't speak its	Не произноси его
+name so lightly!	имя так легкомысленно!
+Do you understand the curse	Ты понимаешь, какое проклятие
+on that sword? The Mysteltainn	лежит на том мече? Mysteltainn
+derives its dark power from the	черпает свою тёмную силу из
+twig that was used to kill Baldur, god of light. Let me relate the	веточки, которой убили Бальдура, бога света. Позволь пересказать
+story as briefly as I can...	эту историю как можно короче...
+In the era of the gods,	В эпоху богов
+the beautiful, pure and	прекрасного, чистого и
+joyful Baldur was loved by	радостного Бальдура любили
+all living creatures, save for	все живые существа, кроме
+one: Loki, the god of trickery.	одного: Локи, бога коварства.
+When Loki, out of jealousy,	Когда Локи из зависти
+decided to kill Baldur, the	решил убить Бальдура,
+goddess Freyja had a dream	богине Фрейе приснился сон
+about Baldur's death. Fearing	о смерти Бальдура. Боясь,
+the realization of her dream,	что сон сбудется,
+she counseled with the gods.	она посоветовалась с богами.
+To protect Baldur, the gods	Чтобы защитить Бальдура, боги
+decided to extract an oath	решили взять клятву
+to never harm Baldur from	никогда не вредить Бальдуру
+every creature, object and	с каждого существа, вещи и
+natural force. All who were	силы природы. Все, кого
+asked agreed to make this oath.	просили, согласились дать эту клятву.
+Of all the beings and objects	Среди всех существ и вещей
+in the universe, Freya only	во вселенной Фрейя не попросила
+neglected to ask one tree to	дать клятву лишь одно дерево:
+make this oath: the Mysteltainn. Freyja believed it was far too	Mysteltainn. Фрейя считала его слишком
+small and insignificant to ask.	маленьким и ничтожным, чтобы просить.
+Believing that everything	Веря, что всё
+in the universe had sworn	во вселенной поклялось
+not to harm Baldur, the gods	не вредить Бальдуру, боги
+made it their new pastime to	нашли себе новое развлечение:
+throw daggers and knives at	бросать кинжалы и ножи в
+the now nigh invincible god.	теперь почти неуязвимого бога.
+However, Loki was determined	Однако Локи твёрдо решил
+to kill Baldur and, disguising	убить Бальдура и, переодевшись,
+himself, politely asked Freyja	вежливо спросил Фрейю,
+if there was any object in the	есть ли в мире вещь,
+world that did not take the	которая не дала клятвы не
+oath to not harm Baldur.	вредить Бальдуру.
+Freyja suspected nothing and	Фрейя ничего не заподозрила и
+told Loki about the secret of	рассказала Локи тайну
+Mysteltainn. The next time the^FFFFFF ^000000 gods played their game of throwing	Mysteltainn. В следующий раз, когда^FFFFFF ^000000 боги играли в бросание
+objects at Baldur, Loki was there with a small Mysteltainn twig.	вещей в Бальдура, Локи был там с маленькой веточкой Mysteltainn.
+Then, to compound his	А потом, чтобы довершить
+treachery, Loki tricked	своё предательство, Локи обманул
+Hod, Baldur's blind twin	Хёда, слепого брата-близнеца
+brother, into throwing the	Бальдура, и тот бросил
+twig into Baldur's heart. And	веточку Бальдуру в сердце. И так
+so, the god of light was slain.	бог света был убит.
+Over the years,	С годами
+Mysteltainn has been	из Mysteltainn
+fashioned into the sword	сделали меч,
+that you may be familiar	который ты, возможно, знаешь
+with today. Its power is	сегодня. Его сила
+strictly forbidden by the gods.	строго запрещена богами.
+However, if you're willing	Однако если ты готов
+to risk that sword's curse	рискнуть проклятием того меча
+for the sake of its power,	ради его силы,
+I will forge it for you if you	я выкую его для тебя, если
+can bring me the following	принесёшь мне такие
+items. They'll make sense...	предметы. Они имеют смысл...
+I'm not asking for much.	Я прошу немного.
+You are only bringing the raw	Ты лишь принесёшь сырьё,
+materials to forge the sword,	чтобы выковать меч,
+and an Emperium to prove your	и Emperium, чтобы доказать мне, что ты
+worthiness to me. I will wait	достоин. Я буду ждать
+for your return, adventurer.	твоего возвращения, искатель приключений.
+Ah, yes. You must be	А, да. Ты, наверное,
+wondering how such a small	удивляешься, как такой маленький
+dagger can contain such power.	кинжал может обладать такой силой.
