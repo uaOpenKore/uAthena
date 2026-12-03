@@ -54371,3 +54371,303 @@ If you change your mind you can come to me again.	Якщо передумаєш, можеш знову п
 You shouldn't talk about	Не варто нікому розповідати
 what you heard now to anyone	те, що ти щойно почув
 It's kind of embarrassing...	Це трохи соромно...
+Oh! You are the savior	О! Ти справді рятівник
+of our tribe indeed.	нашого племені.
+On behalf of the tribe, I offer you my thanks.	Від імені племені дякую тобі.
+Well, what we need is this.	Що ж, нам потрібно ось що.
+It's all you can get from near here.	Усе це можна дістати десь поблизу.
+Note down well.	Добре запам'ятай.
+^ff0000 20 Hearts of Mermaids	^ff0000 20 Heart of Mermaid
+10 Leopard Claws	10 Leopard Claw
+3 Ancient Lips^000000	3 Ancient Lips^000000
+are the only ones that are needed as the materials.	— це єдині потрібні матеріали.
+When you get those, I will make you a potion that purifies evil spirits using a secret formula handed down to the tribe.	Коли дістанеш їх, я зроблю тобі зілля, що очищує від злих духів, за таємним рецептом, переданим у племені.
+I hope you move quickly.	Сподіваюся, ти діятимеш швидко.
+Even at this moment, the village men are being seduced and slipping way...	Навіть зараз чоловіків села спокушають, і вони зникають...
+Should I use a Purification Potion?	Скористатися Очисним Зіллям?
+[Iara]	[Іара]
+Ah...this light is...	А...це світло...
+It's like getting cleansed of evil thoughts	Наче очищаюся від лихих думок
+from deep within my heart.	у глибині серця.
+At last I can forget the curse that I placed on myself when I drowned in the water.	Нарешті я можу забути прокляття, яке наклала на себе, коли потонула у воді.
+Do you think I can be born again as a kind water nymph?	Думаєш, я можу переродитися доброю водяною німфою?
+Ah... Thank you for helping me recover my consciousness for a while.	А... Дякую, що допоміг мені ненадовго опритомніти.
+But... I think that the curse has been with me too long.	Але... здається, прокляття було зі мною надто довго.
+Get away from me quickly.	Швидше відійди від мене.
+Ahhh~...	А-а-ах~...
+The curse is too strong for me to keep contained.	Прокляття надто сильне, щоб я могла його стримати.
+Leave now while you are safe.	Іди, поки ти в безпеці.
+(I guess I should ignore her.)	(Мабуть, краще не зважати на неї.)
+Aaaaaaaaaaaaaaaaaaaaaah.	А-а-а-а-а-а-а-а-а-а-а-а-а-а-а-а-а-а-ах.
+Eeeeeeeeeeeeeeeeeeeh.	І-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-іх.
+Oooooooooooooooooh.	О-о-о-о-о-о-о-о-о-о-о-о-о-о-о-о-о-ох.
+Ugh! What's this strange voice?	Тьху! Що це за дивний голос?
+[Native Warrior]	[Воїн тубільців]
+Ah...the face I would never forget even in my dreams.	А...обличчя, якого я не забуду навіть уві сні.
+When will she come out of the waterfall again...?	Коли ж вона знову вийде з водоспаду...?
+(Wh...what's this guy?)	(Щ...що це з ним?)
+(This guy will never	(Цей хлопець ніколи
+get ocer Iara's curse...)	не позбудеться прокляття Іари...)
+[Hair Ornament Girl]	[Дівчина з прикрасами для волосся]
+Oh, hello!	О, привіт!
+Would you like to order a hairband? They're great presents to give to your girlfriend, and show that you're thinking of her.	Хочеш замовити обруч для волосся? Це чудовий подарунок для дівчини, що показує, що ти про неї думаєш.
+I think one of these will suit a pretty girl like you very well. Would you like to order a hairband?	Думаю, один із них дуже личитиме такій гарній дівчині, як ти. Хочеш замовити обруч?
+If you give me a few simple items then I can make a gorgeous Hair Band. If you have any questions, go ahead and have a look.	Якщо даси мені кілька простих речей, я зроблю розкішний Hair Band. Якщо маєш запитання, роздивляйся.
+Stripe Hairband	Stripe Hairband
+You've chosen the Cross Hat?	Ти обрав Cross Hat?
+If you brought all the required items, I will make it for you~	Якщо приніс усі потрібні речі, я зроблю його для тебе~
+But before I can make it, can you check that the items are right?	Але перш ніж я його зроблю, перевір, чи речі правильні?
+If it is a forged, upgraded item or has monster cards in it, then those cards and upgrades will be lost.	Якщо річ викувана, заточена або має карти монстрів, ці карти й заточення буде втрачено.
+It's better to bring just to keep the requested items in your inventory. Did you check? Then let's make it, okay?	Краще мати в інвентарі лише потрібні речі. Перевірив? Тоді робимо, гаразд?
+Ah, alright. I guess you should put all your other things into Kafra Storage first. Okay then, see you soon.	А, гаразд. Мабуть, спершу поклади всі інші речі у сховище Kafra. Що ж, до зустрічі.
+See you soon~	До зустрічі~
+^3355FFSwish swish snip snip^000000	^3355FFШурх-шурх чик-чик^000000
+Look at this! Well done~	Поглянь! Готово~
+Please come again~ hoooo!	Приходь ще~ хо-о-о!
+Oh, you've chosen Cross Hat?	О, ти обрав Cross Hat?
+There are some items needed to make this headband.	Щоб зробити цей обруч, потрібні деякі речі.
+I'll need...	Мені знадобиться...
+^3355FF1 Rosary^000000	^3355FF1 Rosary^000000
+^3355FF500 Destroyed Armor^000000	^3355FF500 Destroyed Armor^000000
+If you bring all the items then I will make it for you right away.	Якщо принесеш усі речі, я одразу зроблю.
+See you then~	До зустрічі~
+You've chosen Bulb band?	Ти обрав Bulb Band?
+Oh, you've chosen Bulb Band?	О, ти обрав Bulb Band?
+There are some required items needed to make this headband.	Щоб зробити цей обруч, потрібні деякі речі.
+^3355FF1 Slotted Circlet^000000	^3355FF1 Slotted Circlet^000000
+^3355FF20 Glass Bead^000000	^3355FF20 Glass Bead^000000
+You've chosen Stripe band?	Ти обрав Stripe Band?
+You want me to make it now?	Хочеш, щоб я зробила зараз?
+See you later then~	Тоді до зустрічі~
+Please come again~	Приходь ще~
+Oh, you've chosen the Stripe band? There are some required items needed to make this headband.	О, ти обрав Stripe Band? Щоб зробити цей обруч, потрібні деякі речі.
+^3355FF1500 Worn-out Prison Uniform^000000	^3355FF1500 Worn-out Prison Uniform^000000
+You've chosen Blue Hairband?	Ти обрав Blue Hairband?
+Look, at this! Well done!	Поглянь! Готово!
+Please come again~ 	Приходь ще~
+Oh, you've chosen Blue Hairband?	О, ти обрав Blue Hairband?
+^3355FF1 Bandana^000000	^3355FF1 Bandana^000000
+^3355FF1 Cobaltblue Dyestuffs^000000	^3355FF1 Cobaltblue Dyestuffs^000000
+^3355FF300 Anolian Skin^000000	^3355FF300 Anolian Skin^000000
+[Isac Mari]	[Ісак Марі]
+I travel around the world, and collect many interesting stories from people. Sometimes they teach me how to make special items.	Я мандрую світом і збираю в людей багато цікавих історій. Іноді вони вчать мене робити особливі речі.
+I know how to make all sorts of worldly hats. But right now, I can't make these since I don't have the right items.	Я вмію робити всілякі капелюхи з усього світу. Але зараз не можу, бо не маю потрібних речей.
+Mine Helmet	Mine Helmet
+Mine Helmet was designed for the miners in the coal mines to have light in the dark. If you brought all the required items, I will go ahead and make it for you~	Mine Helmet створили для шахтарів на вугільних копальнях, щоб мати світло в темряві. Якщо приніс усі потрібні речі, я зроблю його для тебе~
+But can you check that the items in your inventory aren't upgraded or have cards compounded into them? If any of the required items have forged upgrades or cards, those will be lost once I create the Mine Hat.	Але перевір, чи речі в інвентарі не заточені й не мають вставлених карт? Якщо якась із потрібних речей має заточення чи карти, їх буде втрачено, коли я створю Mine Hat.
+It's better to keep only the items used to make the Mine Hat in your inventory. Did you check? If so, let's get started.	Краще мати в інвентарі лише речі для Mine Hat. Перевірив? Якщо так, почнімо.
+Give me a minute~!	Хвилинку~!
+Let's make the Mine Hat.	Зробімо Mine Hat.
+Alright. Please check your items again. It's much better to be safe than sorry.	Гаразд. Будь ласка, перевір речі ще раз. Краще перестрахуватися.
+^3355FF*Thook Thook*	^3355FF*Тук-тук*
+*Pop!*^000000	*Пах!*^000000
+Whew! This is pretty hard!	Фух! Це досить важко!
+I'm not quite sure if this is the right one, but it looks about right. Ha ha~	Не зовсім певен, чи це те, що треба, але виглядає приблизно так. Ха-ха~
+I hear Mine Helmets are used in the mines near Geffen. As you know, it's not possible to work without light, even though it attracts monsters in the caves.	Чув, що Mine Helmet використовують у копальнях біля Geffen. Як ти знаєш, без світла працювати неможливо, хоча воно й приваблює монстрів у печерах.
+One day, a miner remodeled his own Safety Helmet so that he could work with both hands. Since then, it's been called the Mine Helm.	Одного дня шахтар переробив свою Safety Helmet, щоб працювати обома руками. Відтоді її називають Mine Helm.
+If you want to make Mine Helmet,	Якщо хочеш зробити Mine Helmet,
+^3355FF1 Safety Helmet^000000	^3355FF1 Safety Helmet^000000
+^3355FF1 Candle^000000 	^3355FF1 Candle^000000 
+^3355FF1 Crystal Mirror^000000	^3355FF1 Crystal Mirror^000000
+^3355FF25 Steel^000000	^3355FF25 Steel^000000
+is needed to create it.	потрібно, щоб її створити.
+If you bring all the items then I will make it for you right away. See you later~	Якщо принесеш усі речі, я одразу зроблю. До зустрічі~
+Parcel Hat seems to be useful for business people to carry around their products. If you brought everything I need, I will make it for you.	Parcel Hat, схоже, зручний для ділових людей, щоб носити свої товари. Якщо приніс усе потрібне, я зроблю його для тебе.
+But can you check that the items in your inventory aren't upgraded or have cards compounded into them? If any of the required items have forged upgrades or cards, those will be lost once I create the Parcel Hat.	Але перевір, чи речі в інвентарі не заточені й не мають вставлених карт? Якщо якась із потрібних речей має заточення чи карти, їх буде втрачено, коли я створю Parcel Hat.
+It's better to keep only the items used to make the Parcel Hat in your inventory. Did you check? If so, let's get started.	Краще мати в інвентарі лише речі для Parcel Hat. Перевірив? Якщо так, почнімо.
+Let's make the Parcel Hat.	Зробімо Parcel Hat.
+I think I messed up!	Здається, я схибив!
+No, wait, I think I can fix this...	Ні, стривай, думаю, я можу це виправити...
+Um, it looks like a Parcel Hat. So that's good enough for me! Ha ha~	Гм, схоже на Parcel Hat. Тож мені цього досить! Ха-ха~
+I heard that around Alberta, Merchants are always selling goods from their carts in the middle of the streets.	Я чув, що біля Alberta Торговці завжди продають товари з візків просто посеред вулиць.
+But in the East side of the country, they use a different way to transfer goods.	Але на Сході країни товари переносять інакше.
+Goods would be packed into a bundle and placed on top of the head so you wouldn't need to carry things by hand. But it's hard to keep your balance.	Товари пакують у клунок і кладуть на голову, щоб не нести в руках. Але важко тримати рівновагу.
+^3355FF150 Fabric^000000	^3355FF150 Fabric^000000
+^3355FF100 Resin^000000 and	^3355FF100 Resin^000000 and
+to make a Parcel Hat.	щоб зробити Parcel Hat.
+If you bring all the items then I will make it for you right away. See you later~!	Якщо принесеш усі речі, я одразу зроблю. До зустрічі~!
+Grief for Greed...	Grief for Greed...
+If you brought all the required items, I'll go ahead and make it for you~	Якщо приніс усі потрібні речі, я зроблю його для тебе~
+But can you check that the items in your inventory aren't upgraded or have cards compounded into them? If any of the required items have forged upgrades or cards, those will be lost once I create the Money Loser's Grief.	Але перевір, чи речі в інвентарі не заточені й не мають вставлених карт? Якщо якась із потрібних речей має заточення чи карти, їх буде втрачено, коли я створю Money Loser's Grief.
+It's better to keep only the items used to make the Grief for Greed in your inventory. Did you check? If so, let's get started.	Краще мати в інвентарі лише речі для Grief for Greed. Перевірив? Якщо так, почнімо.
+Let's make the Grief for Greed.	Зробімо Grief for Greed.
+I might have made a few mistakes, but it looks good enough. Here you go, your own Grief for Greed hat!	Може, я трохи помилився, але виглядає досить добре. Ось, твій власний капелюх Grief for Greed!
+There's a tale of an honest Merchant that lived in Morroc long ago who had a quarrel with a bad guild.	Є переказ про чесного Торговця, що давно жив у Morroc і посварився з поганою гільдією.
+Because the honest Merchant was not cheating people by his prices, his street stall was attacked by the bad guild and all his goods were taken.	Оскільки чесний Торговець не обдурював людей цінами, погана гільдія напала на його лоток і забрала всі товари.
+So, the honest Merchant lost everything except some broken items. To express his sadness, he took these broken items and created this magnificent hat, the Grief for Greed.	Тож чесний Торговець утратив усе, крім кількох зламаних речей. Щоб висловити смуток, він узяв ці зламані речі й створив цей чудовий капелюх, Grief for Greed.
+This special hat appeals to people's sympathies, making them buy more goods to support the inner goodness of honest Merchants.	Цей особливий капелюх викликає в людей співчуття, змушуючи їх купувати більше товарів, щоб підтримати внутрішню доброту чесних Торговців.
+For this hat, I'll need...	Для цього капелюха мені знадобиться...
+^3355FF1 Gold^000000	^3355FF1 Gold^000000
+^3355FF20 Steel^000000	^3355FF20 Steel^000000
+^3355FF80 Feather^000000	^3355FF80 Feather^000000
+^3355FF800 Sticky Mucus^000000	^3355FF800 Sticky Mucus^000000
+Opera Phantom Mask...	Opera Phantom Mask...
+Frightening, but also tragic and romantic. If you brought all the required items, I will make it for you~	Моторошна, але водночас трагічна й романтична. Якщо приніс усі потрібні речі, я зроблю її для тебе~
+But can you check that the items in your inventory aren't upgraded or have cards compounded into them? If any of the required items have forged upgrades or cards, those will be lost once I create the Opera Masque.	Але перевір, чи речі в інвентарі не заточені й не мають вставлених карт? Якщо якась із потрібних речей має заточення чи карти, їх буде втрачено, коли я створю Opera Masque.
+Let's make the Opera Masque.	Зробімо Opera Masque.
+I'm not quite sure if this is the right one.	Не зовсім певен, чи це те, що треба.
+But it looks fine. Ha ha	Але виглядає добре. Ха-ха
+Behind this mask is a story about a man's love and personal tragedy.	За цією маскою — історія про чоловіче кохання й особисту трагедію.
+You may know him as the Phantom of the Opera. He was a musical genius that brought terror to the stage, because his scarred face forced him to live outside of society.	Ти, може, знаєш його як Привида Опери. Він був музичним генієм, що наводив жах на сцену, бо через шрами на обличчі мусив жити поза суспільством.
+However, he fell in love with a beautiful singer and used his talents to propel her to new heights of fame. He finally revealed himself to her.	Проте він закохався в прекрасну співачку й завдяки своєму таланту підніс її до нових висот слави. Зрештою він відкрився їй.
+In the end...	Зрештою...
+She deeply cared for him, but was in love with another singer. The Phantom disappeared, perhaps to haunt some other place, and all that was left of him was his mask...	Вона глибоко дбала про нього, але кохала іншого співака. Привид зник, може, щоб блукати деінде, і від нього лишилася тільки маска...
+The mask that he was wearing is differently shaped that other opera masks, and was made to cover his particular facial scarring.	Маска, яку він носив, має іншу форму, ніж інші оперні маски, і була зроблена, щоб приховати його особливі шрами.
+If you want to make Phantom of Opera. You will need:	Якщо хочеш зробити Phantom of Opera, тобі знадобиться:
+^3355FF1 Opera Masque^000000	^3355FF1 Opera Masque^000000
+^3355FF50 Horrendous Hair^000000	^3355FF50 Horrendous Hair^000000
+[Rochito]	[Рочіто]
+Bread, fruits, vegetables...	Хліб, фрукти, овочі...
+Bleh. All that other food is	Тьху. Уся інша їжа
+nothing compared to the 	ніщо порівняно із
+hearty flavor of meat. Yeap,	ситним смаком м'яса. Ага,
+BBQ camping in Comodo is	кемпінг-барбекю в Comodo —
+heaven to a meat lover like me~	рай для такого м'ясоїда, як я~
+BBQ Camping...?	Кемпінг-барбекю...?
+Yeah man... You can eat	Так, друже... На кемпінгу-барбекю
+Komodoru meat all day when	можна цілий день їсти м'ясо
+you go BBQ camping. Komodoru	Komodoru. Komodoru —
+is an animal native to Comodo	тварина, що живе в Comodo,
+and every part of it is delicious. Every. Single. Morsel.	і кожна її частина смачна. Кожен. Окремий. Шматочок.
+What makes this meat even	А ще смачнішим це м'ясо
+more delicious is the special	робить особлива
+Koserahserah seasoning they	приправа Koserahserah, яку
+use. That stuff is almost...	використовують. Вона майже...
+addictive. Without it, we	викликає звикання. Без неї
+can't start our barbeque!	ми не можемо почати барбекю!
+If we settled on anything	Якби ми погодилися на щось
+less than the very best BBQ,	гірше за найкраще барбекю,
+then our comrades that died	то нашим товаришам, що загинули,
+to help ^FF0000banish that witch^000000 would	допомагаючи ^FF0000вигнати ту відьму^000000,
+surely be ashamed of us!	напевно, було б за нас соромно!
+Say, would you do us a favor?	Слухай, зробиш нам послугу?
+The Chief of Comodo was going	Староста Comodo мав
+to bring the Koserahserah and	принести Koserahserah й
+join us for our barbeque, but	приєднатися до нашого барбекю, але
+we're guessing he's got to	ми підозрюємо, що він мусить
+cancel because of his duties.	скасувати через свої обов'язки.
+Let's see, our Chief lives to	Подивимося, наш Староста живе
+the west of these campgrounds.	на захід від цього табору.
+Would you visit him and see	Чи не навідаєш його й не з'ясуєш,
+what's taking him so long	що його так затримує,
+to get over here?	щоб сюди прийти?
+You know, people gather	Знаєш, люди збираються
+on these campgrounds in	в цьому таборі,
+memory and respect of those	вшановуючи пам'ять тих,
+that have fallen in battle	хто поліг у битві
+against the witch of Comodo.	з відьмою Comodo.
+Long before Comodo was	Задовго до того, як Comodo
+built inside this huge cave,	збудували в цій величезній печері,
+this witch used to live in here.^FFFFFF ^000000 A lot of people died trying to	тут жила ця відьма.^FFFFFF ^000000 Багато людей загинуло, намагаючись
+get rid of her, but there're^FFFFFF ^000000 rumors that she's still around...	позбутися її, але ходять^FFFFFF ^000000 чутки, що вона досі тут...
+Komodoru meat is especially	М'ясо Komodoru особливо
+great when it's seasoned with	смачне, коли приправлене
+Koserahserah. That flavoring	Koserahserah. Ця приправа
+is one of Comodo's claims to	— одна з гордостей
+fame! You should try some~	Comodo! Тобі варто скуштувати~
+Speaking of which, our Chief	До речі, наш Староста
+still hasn't come and brought	досі не прийшов і не приніс
+the Koserahserah! Would you	Koserahserah! Чи не з'ясуєш,
+see what's taking him so long?	що його так затримує?
+His house is located west of	Його дім на захід
+these campgrounds.	від цього табору.
+Oh, hey, you're back.	О, гей, ти повернувся.
+Did you speak to our	Ти говорив із нашим
+Chief? Don't tell me	Старостою? Тільки не кажи,
+he had to cancel--we've	що він скасував, — ми
+been planning this outing	так довго планували цю
+with him for a quite a while...	вилазку з ним...
+^3355FFYou give Rochito the	^3355FFТи віддаєш Рочіто
+Koserahserah seasoning,	приправу Koserahserah
+and explain why the Chief	й пояснюєш, чому Староста
+cannot attend the barbeque.^000000	не може прийти на барбекю.^000000
+Awww, nuts. I guess he's	Ох, шкода. Розумію, у нього
+got responsbilities, but it's	обов'язки, але все одно
+still a little disappointing.	трохи прикро.
+He's a buddy, after all. Well,	Він же друзяка. Що ж,
+at least he was kind enough	принаймні він був такий добрий,
+to send the Koserahserah.	що прислав Koserahserah.
+It's really too bad that	Справді шкода, що
+he can't join us. Ah, I've got	він не може приєднатися. А, маю
+an idea! Would you please bring	ідею! Чи не віднесеш
+this bottle to Tausupa, er, our	цю пляшку Таусупі, тобто нашому
+Chief? It's Mureuchieligu, a	Старості? Це Mureuchieligu,
+special vintage wine~	особливе вино з витримкою~
+^3355FFYou've received a bottle	^3355FFТи отримав пляшку
+of Mureuchieligu wine to	вина Mureuchieligu, щоб
+deliver to the Comodo Chief.^000000	доставити Старості Comodo.^000000
+I know that I should be	Знаю, мені слід було б
+delivering that bottle of	самому віднести ту пляшку
+wine to the Chief myself,	вина Старості,
+but I've got to tend to this	але мушу стежити за цим
+barbeque. I hope you 	барбекю. Сподіваюся, ти
+understand...	розумієш...
+Anyway, you'd be doing	Хай там як, ти зробиш
+me a huge favor if you	мені величезну послугу, якщо
+spoke to the Chief, and gave	поговориш зі Старостою, передаси
+him my thanks, along with	йому мою подяку разом із
+that bottle of Mureuchieligu.	тією пляшкою Mureuchieligu.
+Oh, hey there~	О, привіт~
+Thanks for helping us	Дякую, що допоміг нам
+out earlier. I wish the	раніше. Хотів би я, щоб
+Chief would join us in our	Староста приєднався до нашого
+barbeque, but I understand	барбекю, але розумію,
+that he has to protect Comodo.	що він мусить захищати Comodo.
+Hey, you know what?	Гей, знаєш що?
+I can't exactly repay you	Я не можу віддячити тобі,
+with, you know, actual stuff,	ну, справжніми речами,
+but I can give you a hot tip.	але можу дати гарячу підказку.
+There's some guy at the local	У місцевому Пабі є один тип
+Pub with some precious info.	із цінними відомостями.
+Yeah, supposedly, this	Так, кажуть, цей
+guy knows more about the	тип знає більше про
+cave that Comodo was built	печеру, в якій збудовано
+in... Anyway, I really get the	Comodo... Хай там як, у мене
+feeling that it just might	таке відчуття, що це може
+lead to something, you know?	до чогось привести, розумієш?
+[Rockha]	[Рокха]
+I'm so excited!	Я так хвилююся!
+My buddies and I've	Ми з друзями
+been planning to get	так довго планували
+together for this barbeque	зібратися на це барбекю
+for such a long time~	стільки часу~
+Buddies...?	Друзями...?
+Yeah, some of us know	Так, дехто з нас знайомий
+each other when we fought	з того часу, як ми разом
+together in the War of the	билися у Війні з
+Witch. In fact, one of them	Відьмою. Власне, один із них
+is the Chief of this village!	— Староста цього села!
+Huh, why isn't he here yet?	Га, чому його досі немає?
+Anyway, even though	Хай там як, хоча
+our stations in life have	наше становище в житті
+changed, thankfully we're	змінилося, на щастя, ми
+still friends. It's kinda weird, though, being on a first name	досі друзі. Хоча якось дивно бути на «ти»
+basis with a village chief.	зі старостою села.
+Makes me feel...	Почуваюся...
+Important. I'm hobnobbing	Важливим. Я ж воджуся
+with a major political figure,	з великим політичним діячем,
+after all. Amazing where your	зрештою. Дивовижно, ким
+friends can end up in life...	можуть стати твої друзі...
+I've almost forgotten	Я майже забув,
+how much I love hanging	як люблю проводити час
+out with these guys. We	із цими хлопцями. Нам
+should have barbeques	слід постійно влаштовувати
+together all the time~	барбекю разом~
+Wha--? Tausupa can't come,	Що--? Таусупа не може прийти,
+but he still sent us all of this Koserahserah? What a guy...	але все одно прислав нам усю цю Koserahserah? Оце так хлопець...
+I guess... That gives us	Мабуть... Це привід
+a reason to hold another	скоро влаштувати тут ще одне
+barbeque here soon, right?	барбекю, правда?
+Hey, when you deliver	Гей, коли віднесеш
+that wine to Tausupa, the	те вино Таусупі,
+Village Chief, would you let	Старості Села, передай
+him know that we miss the guy?	йому, що ми за ним сумуємо.
+He may be busy, but he'll always^FFFFFF ^000000 be our irreplaceable buddy.	Хай він і зайнятий, але завжди^FFFFFF ^000000 буде нашим незамінним другом.
+Oh hey, you spoke	О, гей, ти говорив
+to Tausupa? Ah, it's	із Таусупою? Ах, шкода,
+too bad that he's busy,	що він зайнятий,
+but it's great to hear that	але чудово чути, що
+he'll enjoy our gift. Okay~	йому сподобається наш подарунок. Гаразд~
+I believe it's time to eat!	Гадаю, час їсти!
+But before that, let's	Але спершу
+make a toast... to Tausupa!	підніймімо тост... за Таусупу!
