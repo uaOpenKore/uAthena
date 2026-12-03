@@ -69071,3 +69071,603 @@ look exhausted: did you run	выглядишь измотанным: ты снова
 into those thugs again?	наткнулся на тех бандитов?
 Why don't you take a rest?	Почему бы тебе не отдохнуть?
 Kazien...	Казиен...
+While I was fighting	Пока я дрался
+those thugs, one of the	с теми бандитами, одна из
+packages was accidentally	посылок случайно
+opened, and I saw what was	открылась, и я увидел, что
+inside of those packages.	внутри тех посылок.
+Wh-why are you supplying	З-зачем ты поставляешь
+those things? If we let those	такие вещи? Если мы позволим, чтобы эти
+packages get imported by	посылки попали в
+other countries, it can	другие страны, это может
+cause a lot of trouble...!	наделать много бед...!
+Stop. Please.	Прекрати. Пожалуйста.
+J-just stop it.	П-просто прекрати.
+I don't want to	Я не хочу
+hear anymore.	больше ничего слышать.
+Hold it, I deserve an	Погоди, я заслуживаю
+answer! How can you turn	ответа! Как ты можешь закрывать
+a blind eye and provide just	глаза и поставлять кому угодно
+anyone with ^FF0000hi-tech weapons	^FF0000высокотехнологичное оружие
+and guardians^000000? It's like you're	и guardian^000000? Ты будто
+promoting war and violence!	разжигаешь войну и насилие!
+And what about your little	А как же твой младший
+brother Lyozien? He has	брат Лиозиен? Он
+no idea what he's doing!	понятия не имеет, что делает!
+Don't we have a responsibility	Разве мы не отвечаем
+to the world to make sure these	перед миром за то, чтобы это
+weapons aren't distributed?	оружие не распространялось?
+Shut up! You don't	Заткнись! Ты ничего
+know anything! Just	не знаешь! Просто
+shut up! I'm doing this	заткнись! Я делаю это
+for the sake of my family!	ради своей семьи!
+You don't know what it's like	Ты не знаешь, каково это —
+to live in Lighthalzen's slums!	жить в трущобах Lighthalzen!
+There'd be days when my	Бывали дни, когда нам с
+brother and I'd have nothing	братом было
+to eat. So when I heard about	нечего есть. Так что когда я услышал об
+this job, I took it. What good	этой работе, я взялся. Зачем
+is world peace if I'm not even	мир во всём мире, если я даже не
+alive to enjoy it, huh?	доживу, чтобы им насладиться, а?
+Now, my brother Lyozien is	А мой брат Лиозиен —
+a gentle soul, has nothing	добрая душа, у него нет ничего,
+but love for everybody. So, of	кроме любви ко всем. Так что,
+course I can't tell him what	конечно, я не могу сказать ему, что
+I'm really doing--he'd never	на самом деле делаю — он бы ни за что
+agree to it, believe me.	не согласился, поверь.
+I hate this job and what	Я ненавижу эту работу и то,
+I'm doing and I want to quit.	что делаю, и хочу уйти.
+But then what? Go back to the	Но что тогда? Вернуться в
+slums? Forget it. As long as	трущобы? Забудь. Пока
+Lyozien is happy, I don't mind if I have to do the devil's work.	Лиозиен счастлив, мне всё равно, придётся ли делать работу дьявола.
+At least this way, keeping	По крайней мере так, держа
+it all secret, I can protect	всё в тайне, я могу защитить
+Lyozien from the ugly nature	Лиозиена от уродливой сути
+of this job, even if I'm dirtying my hands, making money	этой работы, даже если пачкаю руки, зарабатывая деньги
+off of other people's deaths.	на чужих смертях.
+But that still isn't right.	Но это всё равно неправильно.
+You're selling weapons so	Ты продаёшь оружие, чтобы
+that people can kill each other! Even if it's for the sake of	люди убивали друг друга! Даже если это ради того, чтобы
+providing for your family...	содержать семью...
+Look man, this is what	Слушай, мужик, это то, что
+I decided. I don't care	я решил. Мне всё равно,
+what other people'll think.	что подумают другие.
+I might go to hell when	Может, я попаду в ад, когда
+I die, but that's my problem.	умру, но это моя проблема.
+Besides, you adventurers	К тому же вы, искатели приключений,
+are always running around	всегда бегаете
+with your swords and magic spells... Isn't that just as bad?	со своими мечами и чарами... Разве это не так же плохо?
+It's not the weapons or the power that's bad: it's how they're used.	Плохо не оружие или сила: плохо то, как их используют.
+Granted, most of my clients	Признаю, большинство моих клиентов
+are pretty questionable, and	довольно сомнительные, а
+you adventurers usually use	вы, искатели приключений, обычно используете
+your powers for good, but...	свою силу во благо, но...
+Damn it! Just... Don't come	Чёрт! Просто... Не
+back. I can't work like this...	приходи больше. Я так не могу работать...
+Look, I can't have	Слушай, я не могу
+you working with me	позволить тебе дальше работать со мной
+and Lyozien anymore.	и Лиозиеном.
+Sorry, but it's for Lyozien's	Прости, но это для блага
+own good. That, and you	Лиозиена. К тому же из-за тебя
+make me feel guilty...	я чувствую себя виноватым...
+Hey now, you better	Эй, тебе лучше
+get a move on. You gotta	поторопиться. Ты должен
+assist another delivery to	помочь с ещё одной доставкой в
+Ah, I heard from Lyozien	А, я слышал от Лиозиена,
+that you guys finished your	что вы закончили
+delivery. You're probably	доставку. Ты, наверное,
+the best part-timer that I've	лучший подработчик, который у меня
+had in a long, long while.	был за очень-очень долгое время.
+Anyway, we've got yet	Как бы то ни было, у нас ещё
+another delivery for the	одна доставка в
+Rune-Midgarts Kingdom. It's	Королевство Rune-Midgarts. Странно,
+weird that we're getting more	что оттуда поступает всё больше
+orders from there, but orders from other countries are decreasing.	заказов, а заказов из других стран становится меньше.
+Eh, I don't have the time	Э, у меня нет времени
+to wonder about stuff like	думать о таком.
+that. Lyozien's waiting for	Лиозиен ждёт
+you, so get to it, okay?	тебя, так что берись за дело, ладно?
+W-wait! During the last	П-погоди! Во время последней
+delivery, I was attacked	доставки на меня напала
+by a group of thugs that	группа бандитов, которые
+wanted to destroy the	хотели уничтожить
+packages? Why would	посылки? Зачем
+they want to do that?	им это делать?
+Look... You're better	Слушай... Тебе лучше
+off not knowing. Or are	не знать. Или
+you asking me to pay you	ты просишь меня заплатить тебе
+more for this job since	больше за эту работу, потому что
+you're risking your life?	рискуешь жизнью?
+I understand that the	Я понимаю, что
+customer's confidentiality	конфиденциальность клиентов
+is important, but I'd feel a	важна, но мне было бы
+lot better if I knew what was	гораздо спокойнее, если бы я знал, что
+in those packages, and why me	в тех посылках и почему на меня
+and Lyozien are being attacked.	и Лиозиена нападают.
+Listen, I'm not obligated--	Слушай, я не обязан--
+I can't tell you. Heck, I can't	Я не могу тебе сказать. Чёрт, я даже
+even tell my own brother what's	собственному брату не могу сказать, что
+in those packages. You can see	в тех посылках. Ты ведь видишь
+that, can't you? Anyway, you	это, правда? Как бы то ни было, ты ведь
+can handle those thugs, right?	справишься с теми бандитами, да?
+Right. Now get back to	Да. А теперь возвращайся на
+the Airship and talk to	воздушный корабль и поговори с
+Lyozien again. Don't give	Лиозиеном снова. Не доставляй
+him any trouble and make	ему хлопот и обязательно
+sure you protect him.	защити его.
+What are you doing	Чего ты здесь
+waiting around here	торчишь?
+for? You've got a job to	У тебя есть работа,
+do, so hurry up and do it~	так что поторопись и сделай её~
+Hey, you're back. I got a	Эй, ты вернулся. Я получил
+message from Rune-Midgarts,	сообщение из Rune-Midgarts,
+telling us they received their	что они получили свой
+order. Good work! So how do	заказ. Хорошая работа! Так как
+you like working with Lyozien?	тебе работается с Лиозиеном?
+He's one of my best men.	Он один из моих лучших людей.
+Wait, aren't you and	Погоди, разве вы с
+Lyozien supposed	Лиозиеном не
+to be brothers?	братья?
+Whoa, he told you that?	Ого, он тебе это сказал?
+I guess he feels that he	Наверное, он считает, что
+can trust you enough with	может доверить тебе
+that kind of personal talk...	такие личные вещи...
+Yeah, he's my little brother.	Да, он мой младший брат.
+And a better man than me...	И лучше меня...
+I've gotten my hands	Я изрядно запачкал
+pretty dirty doing this...	руки этим делом...
+Oh, forget it. You came 	О, забудь. Ты пришёл
+here for a job, right?	сюда за работой, да?
+Luckily, I got another	К счастью, у меня есть ещё
+delivery for you to work on...	одна доставка для тебя...
+Actually, Kazien...	Вообще-то, Казиен...
+I was curious. What	Мне было интересно. Что
+exactly are we delivering?	именно мы доставляем?
+I mean, not even Lyozien	То есть даже Лиозиен
+doesn't know exactly what	не знает точно, что
+is in those packages.	в тех посылках.
+Huh... Does that mean	Хм... Это значит, что
+you can't work with us if	ты не можешь работать с нами, если
+you don't know exactly what	не знаешь точно, что
+you're doing?	делаешь?
+ Come on, I told	Да ладно, я ведь говорил
+you before--absolute secrecy.	тебе раньше — абсолютная секретность.
+It goes both ways, you know.	Она действует в обе стороны, знаешь.
+Look, for your own good,	Слушай, ради твоего же блага
+quit asking. Knowing what	перестань спрашивать. Знание того, что
+you're delivering wouldn't	ты доставляешь, ничего бы
+change a thing. Trust me.	не изменило. Поверь.
+Anyway, this next job is	Как бы то ни было, следующая работа
+more of the same. Meet	такая же. Встреться
+Lyozien in the international	с Лиозиеном на воздушном корабле
+flight Airship and protect	международных рейсов и защити
+another package destined	ещё одну посылку, предназначенную
+for the Rune-Midgarts Kingdom.	для Королевства Rune-Midgarts.
+Alright, I'll see you	Ладно, увидимся
+later. The important	позже. Главное,
+thing is that you do the	чтобы ты сделал работу
+best job that you can.	как можно лучше.
+And don't give Lyozien	И не доставляй Лиозиену
+any trouble: that's my job!	хлопот: это моя работа!
+Lyozien is waiting for	Лиозиен ждёт тебя
+you on the international	на воздушном корабле международных
+flight Airship, so go and	рейсов, так что иди и
+meet him there as soon	встреться с ним как можно скорее.
+as you can. Alright then,	Ладно, тогда,
+Hey, you're back~	Эй, ты вернулся~
+Great, I guess that means	Отлично, наверное, это значит,
+that you've decided to work	что ты решил работать
+for us! Alright, let me tell you about your first real job. As	на нас! Ладно, расскажу тебе о твоей первой настоящей работе. Как
+always: ^FF0000keep it on the down-low^000000.	всегда: ^FF0000держи это в тайне^000000.
+Go to the Airship for the	Иди на воздушный корабль
+international flights, not	международных рейсов, не
+the domestic ones, and meet	внутренних, и найди там
+a man named ^FF0000Lyozien^000000 inside.	мужчину по имени ^FF0000Лиозиен^000000.
+He's our courier that'll provide you with further instructions.	Он наш курьер, который даст тебе дальнейшие указания.
+Oh. You can talk to Lyozien	О. Ты можешь говорить с Лиозиеном
+about the job, but definitely	о работе, но точно
+not to anybody else. Anyway,	ни с кем другим. Как бы то ни было,
+when you're done with what	когда сделаешь то, что
+he asks you to do, come back	он просит, возвращайся
+to me for another job, okay?	ко мне за другой работой, ладно?
+Don't forget...	Не забудь...
+Talk to ^FF0000Lyozien^000000, our	Поговори с ^FF0000Лиозиеном^000000, нашим
+courier, on the Airship	курьером, на воздушном корабле
+for the international flights.	международных рейсов.
+Oh, hey, it's you again.	О, эй, это снова ты.
+Wait. No. You only remind	Погоди. Нет. Ты лишь напоминаешь
+me of someone I've met. Um,	мне кого-то, кого я встречал. Э-э,
+have we met before? I don't	мы уже виделись? Я совсем
+remember at all. Oooh, I hate	не помню. О-ох, ненавижу
+being this busy, I can't focus!	быть таким занятым, не могу сосредоточиться!
+Arrgh, this is not good.	А-аргх, это нехорошо.
+We are this busy but we don't have enough people,	Мы так заняты, а людей не хватает,
+yet it is not that extrememly bad	но всё же не настолько
+to a point that we need to hire more people.	плохо, чтобы нанимать ещё людей.
+Will you step back? You are hindering my vision.	Отойди, пожалуйста. Ты загораживаешь мне обзор.
+Listen, you didn't come here	Слушай, ты ведь не пришёл
+looking for a part time job,	искать подработку,
+did you? I already told you	правда? Я уже говорил тебе,
+that I can't bring myself	что не могу заставить себя
+to trust you, you know?	тебе доверять, знаешь?
+Look, you're not a bad guy,	Слушай, ты не плохой парень,
+so I'm sure you'd be perfect	так что уверен, ты отлично подойдёшь
+for some other employer.	какому-то другому работодателю.
+Don't feel bad... Um, what	Не расстраивайся... Э-э, как
+was your name again? Wait,	тебя звали? Погоди,
+did you even give it to me...?	ты вообще мне говорил...?
+So, were you able to	Так что, тебе удалось
+contact Garins? Or did	связаться с Гаринсом? Или
+you encounter any problems?	возникли какие-то проблемы?
+Well, I came back to	Ну, я вернулся, чтобы
+let you know that I haven't	сказать тебе, что мне не
+been able to find a way inside	удалось попасть внутрь
+the Einbroch Laboratory. There	Лаборатории Einbroch. Там
+was the guard, but I couldn't	был стражник, но я не мог
+really tell him anything.	ничего ему сказать.
+Whaaaat~?	Что-о-о~?
+I'm sure he would	Я уверен, он бы
+have let you in if you	тебя пропустил, если бы ты
+told him that you had	сказал ему, что тебе
+to talk to Garins, right?	нужно поговорить с Гаринсом, да?
+I thought you said	Я думал, ты говорил,
+I'm not supposed to	что мне нельзя
+tell anyone the details	никому рассказывать подробности
+of my assignment?	моего задания?
+Heh... Yeah.	Хе... Да.
+Heh heh heh! Hahahaha!	Хе-хе-хе! Ха-ха-ха-ха!
+Great! I'm happy to say,	Отлично! Рад сообщить,
+buddy, you passed the test!	приятель, ты прошёл проверку!
+H-huh? But I never	А-а? Но я так и не
+even got to see Garins...	увидел Гаринса...
+I didn't finish the task	Я не выполнил задание,
+that you assigned to me.	которое ты мне дал.
+Garins is just some	Гаринс — это просто
+cool name I made up.	крутое имя, которое я придумал.
+He doesn't really exist.	Его на самом деле не существует.
+I just wanted to test your	Я просто хотел проверить, можно ли
+trustworthiness, is all.	тебе доверять, вот и всё.
+Now do you understand?	Теперь понимаешь?
+I... I guess.	Я... Наверное.
+Still, you just tricked	И всё же ты только что обманул
+me! How am I supposed	меня! Как мне теперь
+to trust you now?	тебе доверять?
+Oh... You...	О... Ты...
+You got a point, there.	Тут ты прав.
+Huh, now isn't that ironic? I'm sorry, pal, let me apologize.	Ха, разве это не иронично? Прости, приятель, позволь извиниться.
+Take some time, consider working for me, and then come back, okay?	Не торопись, подумай о работе на меня, а потом возвращайся, ладно?
+Well, I wasn't able to	Ну, мне не удалось
+find him. In fact, I don't	его найти. Собственно, я не
+think that Garins even works	думаю, что Гаринс вообще работает
+at the Einbroch Laboratory.	в Лаборатории Einbroch.
+That can't be true.	Не может быть.
+Well, how'd you	Ну, и как ты
+find that out?	это выяснил?
+I happened to ask the	Я случайно спросил
+Laboratory Guard, but	стражника Лаборатории, но
+he wouldn't even let me in.	он даже не пустил меня внутрь.
+I'm sorry, pal, but	Прости, приятель, но
+you failed the test.	ты не прошёл проверку.
+H-huh? What?	А-а? Что?
+What do you mean?	Что ты имеешь в виду?
+You told that to the guard,	Ты сказал это стражнику,
+but you weren't supposed	а тебе нельзя было
+to let anyone know any detail	никому рассказывать никаких подробностей
+about your assignment. Yeah...	о своём задании. Да...
+Garins is just a name I made	Гаринс — просто имя, которое я
+up. He doesn't really exist.	придумал. Его на самом деле не существует.
+I know you meant well,	Я знаю, ты хотел как лучше,
+you know, doing whatever	ну, знаешь, делал всё, что
+you can to finish whatever	можешь, чтобы достичь любой
+goal you have, but you can't	цели, но нельзя
+forget the details. Anyway,	забывать о подробностях. Как бы то ни было,
+sorry, but we can't use you...	прости, но ты нам не подходишь...
+Remember, visit ^FF0000Garins^000000	Помни, навести ^FF0000Гаринса^000000
+in the ^FF0000Einbroch Laboratory^000000	в ^FF0000Лаборатории Einbroch^000000
+and ^FF0000confirm that he received	и ^FF0000убедись, что он получил
+his order^000000. We pride ourselves	свой заказ^000000. Мы гордимся
+in our clients' confidentiality,^FFFFFF  ^000000 so keep it secret, got it?	конфиденциальностью наших клиентов,^FFFFFF  ^000000 так что держи это в тайне, ясно?
+I'll just be waiting	Я просто буду ждать
+around over here, so	где-то здесь, так что
+once you're done with	когда закончишь
+that, come back to me.	с этим, возвращайся ко мне.
+Okay, I got it! Your first	Ладно, понял! Твоё первое
+assignment for us is pretty	задание для нас довольно
+simple, but think of it as	простое, но считай его
+something of a trial run.	чем-то вроде пробного запуска.
+You know, for us to see	Ну, чтобы мы увидели,
+how reliable you are.	насколько ты надёжен.
+All you gotta do is head	Тебе нужно лишь отправиться
+to Einbroch, find the Lab	в Einbroch, найти там
+there, and find a researcher	Лабораторию и найти исследователя
+named Garins. You need to	по имени Гаринс. Ты должен
+confirm whether he safely	убедиться, что он благополучно
+received his order from us.	получил свой заказ от нас.
+Simple stuff, yeah?	Просто, да?
+Now, you can't let anyone	Но ты не можешь никому
+know about your assignment.	рассказывать о своём задании.
+Otherwise, we can't trust you	Иначе мы не сможем доверить тебе
+for more important stuff. And	более важные дела. А
+I really wanna trust you.	я очень хочу тебе доверять.
+in our clients' confidentiality, so keep it secret, got it?	конфиденциальностью наших клиентов, так что держи это в тайне, ясно?
+We're so busy, we barely	Мы так заняты, что еле
+have enough people to cover	имеем достаточно людей, чтобы справиться
+our workload right now. Still,	с работой сейчас. Впрочем,
+it's not so bad that we gotta	не настолько всё плохо, чтобы
+invest in some new hires.	нанимать новых людей.
+Oh hey, sorry buddy,	О, эй, прости, приятель,
+but you mind stepping	не мог бы ты отойти
+back? It's just that you're	назад? Просто ты
+blocking my view is all.	загораживаешь мне обзор, вот и всё.
+Wait, did you just say	Погоди, ты только что сказал,
+that you need help?	что тебе нужна помощь?
+I'd like to help solve	Я хотел бы помочь решить
+your problem, er, for	твою проблему, э-э, за
+a nominal fee or some	символическую плату или какую-то
+kind of reward. You know...	награду. Ну, ты понимаешь...
+Hey, alright~	Эй, ладно~
+I could use an extra	Мне пригодилась бы лишняя
+hand if you're willing	пара рук, если ты готов
+to work part time. Plus,	работать на подработке. К тому же
+you're a straight shooter.	ты прямолинеен.
+I like that. Let's see now...	Мне это нравится. Посмотрим...
+Awww, I'm sorry, pal.	О-ох, прости, приятель.
+I know you mean well, but	Я знаю, ты хочешь как лучше, но,
+to put it bluntly, you're not	говоря прямо, ты
+not strong enough for this	недостаточно силён для такой
+kinda work. Hey, but if you put on	работы. Но, эй, если нарастишь
+some muscle, ask me again, okay?	мышцы, спроси меня снова, ладно?
+Yeah, okay. You look like	Да, ладно. Похоже, ты
+you can handle this. But	с этим справишься. Но
+are you the type of person	тот ли ты человек,
+I can trust? Hey, you can	которому я могу доверять? Эй, ты ведь можешь
+keep confidential information	хранить конфиденциальную информацию,
+without telling anyone, right?	никому не рассказывая, да?
+Yes, of course.	Да, конечно.
+Nope, I love giving away secrets.	Нет, я обожаю разбалтывать секреты.
+I guess we can just	Наверное, тогда можем
+get down to business,	перейти к делу.
+then. Let me think. First,	Дай подумать. Сначала
+I should give you something	мне стоит дать тебе что-то
+easy to do to test you out...	лёгкое, чтобы тебя проверить...
+Awww, man.	О-ох, мужик.
+I can't hire you	Я не могу нанять тебя,
+if you're gonna blab	если ты будешь болтать.
+your mouth. Sorry buddy,	Прости, приятель,
+but I can't afford to take	но я не могу себе позволить
+any risks. You understand...	никакого риска. Ты понимаешь...
+Lately, Kazien seems	В последнее время Казиену,
+to be having a hard time	похоже, трудно
+managing his business.	вести своё дело.
+Always complaining that	Постоянно жалуется, что
+he lacks the manpower...	ему не хватает людей...
+I don't know what kind of	Не знаю, какое именно
+business he's conducting,	дело он ведёт,
+but why don't you help him	но почему бы тебе ему не
+out? I don't believe that any	помочь? Не думаю, что для
+particularly special skills are	некоторых должностей нужны какие-то
+required for some positions.	особые навыки.
+Well, if you're interested,	Что ж, если тебе интересно,
+you can find Kazien inside	ты найдёшь Казиена в
+the corporation building.	здании корпорации.
+Young people like him should	Такие молодые люди, как он,
+never be too proud to ask for help. He still needs to learn...	никогда не должны быть слишком гордыми, чтобы просить помощи. Ему ещё нужно научиться...
+[Laboratory Guard]	[Стражник Лаборатории]
+Hold it! This is	Стой! Это
+a restricted area to	зона, закрытая для
+the public! Unless you	посторонних! Если у вас нет
+have some special business,	какого-то особого дела,
+you'll have to leave right now.	вам придётся уйти немедленно.
+Actually, I do have business here.	Вообще-то, у меня здесь дело.
+Whoa, I'm leaving!	Ого, я ухожу!
+Yes? State the nature	Да? Назовите суть
+of your business here,	вашего дела здесь,
+as well as any person that	а также человека, с которым
+you wish to contact inside	хотите связаться в
+of this laboratory facility.	этой лаборатории.
+I need to see Mr. Garins...	Мне нужно увидеть господина Гаринса...
+I'll... come back later.	Я... вернусь позже.
+I need to see Mr. Garins	Мне нужно увидеть господина Гаринса
+and confirm that he received	и убедиться, что он получил
+a package that was sent to him.	посылку, которую ему отправили.
+Garins, eh?	Гаринс, говорите?
+Alright, let me check	Ладно, дайте проверить
+the employee list. Hmm...	список сотрудников. Хм...
+Garins... Garins... Eh?	Гаринс... Гаринс... А?
+He's not here. Maybe you	Его здесь нет. Может, вы
+came to the wrong place?	пришли не туда?
+Sorry, but it looks like	Простите, но похоже,
+you've wasted your time.	вы зря потратили время.
+We don't have a Garins	У нас нет никакого Гаринса,
+working here. Anyway,	который здесь работает. Как бы то ни было,
+I still can't allow you to	я всё равно не могу пустить вас
+enter the laboratory.	в лабораторию.
+(^333333I better speak to Kazien	(^333333Мне лучше поговорить с Казиеном
+and let him know I'm having	и сказать ему, что у меня
+trouble getting past this	проблемы с тем, чтобы пройти мимо этого
+guard. Otherwise, I might	стражника. Иначе я, наверное,
+never finish this job!^000000)	никогда не закончу эту работу!^000000)
+to the public. Unless you	для посторонних. Если у вас нет
+have some kind of special	какого-то особого
+authorization, I'm going	разрешения, мне придётся
+to have to ask you to leave.	попросить вас уйти.
+[Lyozien]	[Лиозиен]
+Hey, I hear from my	Эй, я слышал от своего
+brother that you can't work	брата, что ты больше не можешь работать
+with us anymore because	с нами из-за
+of some scheduling conflict.	каких-то проблем с расписанием.
+I'm sorry to hear that: it was	Жаль это слышать: было
+really good working with you...	очень хорошо работать с тобой...
+Oh good, you're back.	О, хорошо, ты вернулся.
+Mr. Ahman just left and	Господин Ахман только что ушёл и
+picked up his goods. We're	забрал свои товары. Мы
+done here, so you have to	здесь закончили, так что тебе
+do now is report to my	осталось доложить моему
+brother in Lighthalzen.	брату в Lighthalzen.
+You sure you're alright?	Ты уверен, что с тобой всё в порядке?
+You seem kind of upset.	Ты какой-то расстроенный.
+Do you need to take a	Может, тебе нужно
+break or something?	отдохнуть или что-то такое?
+Heya, keep up the	Эй, так держать.
+good work. Once you	Как только ты
+talk to Mr. Ahman inside	поговоришь с господином Ахманом в
+Izlude Airport, we'll be	Аэропорту Izlude, мы
+done with this delivery.	закончим эту доставку.
+Whoa, you were great!	Ого, ты был великолепен!
+There were more of them	В этот раз их было больше,
+this time, but you easily	но ты легко
+dispatched them. Great job!	с ними расправился. Отличная работа!
+Thanks, but...	Спасибо, но...
+Now I'm really worried	Теперь меня правда беспокоит,
+about what could be in	что может быть в
+those packages. Are you	тех посылках. Ты
+sure you don't know, Lyozien?	уверен, что не знаешь, Лиозиен?
+You don't know when to	Ты не знаешь, когда
+stop, do you? Nah, I don't	остановиться, а? Нет, я совсем
+know at all. Besides, so long	не знаю. К тому же, пока
+as my brother says it's a bad	брат говорит, что это плохая
+idea, then I don't wanna find	идея, я не хочу
+out for myself. Oh, hey...	узнавать сам. О, эй...
+Here's a little	Вот немного
+something to refresh	чего-то, чтобы освежиться
+yourself after that fight.	после боя.
+Keep up the good work, okay?	Так держать, ладно?
+Then, we'll be done once you	Тогда мы закончим, как только ты
+contact Mr. Ahman in Izlude.	свяжешься с господином Ахманом в Izlude.
+Okay, just like before, we	Ладно, как и раньше, нам
+gotta get these packages to	нужно доставить эти посылки
+Mr. Ahmam. When we arrive	господину Ахману. Когда прибудем
+in Izlude, find Mr. Ahman in	в Izlude, найди господина Ахмана в
+the Airport and tell him that	Аэропорту и скажи ему, что
+his packages have arrived.	его посылки прибыли.
+Did you hear that?	Ты слышал?
+I heard--I think it's them.	Я слышал-- кажется, это они.
+Those thugs are back! Don't	Эти бандиты вернулись! Не
+let them damage the packages!	дай им повредить посылки!
+I heard that you upset	Я слышал, что ты немного расстроил
+Kyozien a little bit with	Казиена своими
+your questions. I mean,	вопросами. То есть
+I totally understand, but	я вполне понимаю, но
+you gotta remember that	нужно помнить, что
+we've got obligations.	у нас есть обязательства.
+I know that these packages	Я знаю, что эти посылки
+might be putting us in danger,	могут подвергать нас опасности,
+but I trust my brother. If he says those thugs are bad guys, then	но я доверяю брату. Если он говорит, что эти бандиты — плохие парни, то
+they're definitely bad guys.	они точно плохие парни.
+Yeah, ever since we were	Да, ещё с
+kids, Kyozien has always	детства Казиен всегда
+been right. Even though	был прав. Хотя
+I'd like to know what's in the	я бы хотел знать, что в
+boxes, I don't ever wanna	коробках, я никогда не хочу
+disappoint him, you know?	его разочаровывать, понимаешь?
+Anyway, that's	Как бы то ни было,
+enough chit-chat	хватит болтовни
+for now. Let's get	пока что. Вернёмся
+back to work, shall we?	к работе, ладно?
+I'm lucky that you're	Мне повезло, что ты
+around to keep those	рядом и отгоняешь этих
+thugs off our backs, eh?	бандитов от нас, а?
+Hey, when you're ready for	Эй, когда будешь готов к
+another job, just talk to	следующей работе, просто поговори с
+my brother Kazien, okay?	моим братом Казиеном, ладно?
+So you spoke to	Так ты уже поговорил
+Mr. Ahman already?	с господином Ахманом?
+Good, good. Now we can	Хорошо, хорошо. Теперь мы можем
+go back to the Schwaltzvalt	вернуться в Республику
+Republic for our next job.	Schwartzvald за следующей работой.
+Just talk to my brother	Просто поговори с моим братом
+Kazien and he should give	Казиеном, и он даст
+you any details you need	тебе все нужные подробности.
+to know. Man, it's good	Мужик, как хорошо,
+that you're working for us.	что ты работаешь на нас.
+Those thugs frighten me...	Эти бандиты меня пугают...
+Now that those thugs are	Теперь, когда этих бандитов
+gone, let's concentrate on	нет, сосредоточимся на
+our task. Like before, just	нашей задаче. Как и раньше, просто
+get off at Izlude and then tell	сойди в Izlude и скажи
+Mr. Ahman that his packages	господину Ахману, что его посылки
+have arrived. See you later~	прибыли. До встречи~
+You saved my life!	Ты спас мне жизнь!
+As you can tell, I'm	Как видишь, я
+not much of a fighter...	не слишком умелый боец...
+I just ran and hid when	Я просто убежал и спрятался, когда
+those thugs appeared.	появились эти бандиты.
+That's one reason why	Это одна из причин, почему
+my brother has been hiring	мой брат нанимает
+you adventurers-- we need	вас, искателей приключений: нам нужно беречь
+packages from those hoodlums.	посылки от этих хулиганов.
+They're always after us...	Они всегда за нами охотятся...
+Every time I see them,	Каждый раз, когда я их вижу,
+they're yelling things like	они кричат что-то вроде
+we're the servants of evil,	того, что мы слуги зла,
+or that the packages must	или что посылки надо
+be destroyed. Boy, I sure	уничтожить. Ох, как же я
+am glad that you're here!	рад, что ты здесь!
+Hey, we already have another	Эй, у нас уже ещё одна
+package to deliver all the way	посылка, которую нужно доставить аж
+to the Rune-Midgarts Kingdom	в Королевство Rune-Midgarts
+again. Can you believe it? We	снова. Представляешь? Мы,
+seem to be doing a lot of	похоже, в последнее время ведём много
+business around there lately.	дел в тех краях.
+It's so far away from	Это так далеко от
+home, but a job's a job.	дома, но работа есть работа.
+We're obliged to do what	Мы обязаны делать то,
+we're been assigned to do	что нам поручили,
+until we qui--whoa. You	пока не уй--ого. Ты
+hear that? Wh-what was...?	слышишь? Ч-что это было...?
+Awwww, nuts!	О-ох, блин!
+It's those thugs!	Это эти бандиты!
+I'll explain later, but	Я объясню позже, но
+for now, please protect	пока что, пожалуйста, защити
+the packages and make	посылки и не дай
+sure they don't get them!	им их забрать!
+Hey, would you go see	Эй, не сходишь ли ты к
+my brother Kazien to see	моему брату Казиену узнать,
+if he's got another job for	нет ли у него ещё работы для
+us to do? I'll just be over	нас? Я просто буду ждать
+here waiting when you need	здесь, когда тебе нужно будет
+to find me. See you later~	меня найти. До встречи~
+Good work, Mr. Ahman just	Хорошая работа, господин Ахман только что
+arrived and picked up his	прибыл и забрал свои
+packages. It looks like we're	посылки. Похоже, на сегодня мы
+done for today. When you're	закончили. Когда будешь
+ready for another job, just	готов к следующей работе, просто
+ask to my brother Kazien, okay?	спроси моего брата Казиена, ладно?
+Lyozien, do you know	Лиозиен, ты знаешь,
+what kinds of things	какие именно вещи
+we're delivering?	мы доставляем?
+No clue. I've been	Понятия не имею. Мне и самому
+a little curious myself,	немного интересно,
+but my brother warned me	но брат предупредил меня
+not to ask. Besides, I don't	не спрашивать. К тому же я не
+think it makes a difference	думаю, что это что-то меняет
+to what we gotta do, right?	в том, что нам нужно делать, правда?
+Anyway, it oughta be	Как бы то ни было, всё должно быть
+fine. I mean, our clients	в порядке. То есть наши клиенты
+are entitled to their privacy	имеют право на приватность
+anyway. You've been in that	всё равно. Ты ведь бывал в такой
+sort of situation, right? You	ситуации, да? Ну,
+know, embarassing orders...	знаешь, постыдные заказы...
+No? Eh, just meet up with	Нет? Э, просто встреться с
+my brother to see if he's	моим братом и узнай, нет ли
+got another job for us, okay?	у него ещё работы для нас, ладно?
+If you wanna find me again,	Если захочешь снова меня найти,
+I'll be waiting right here.	я буду ждать прямо здесь.
+Alright, when this Airship	Ладно, когда этот воздушный корабль
+arrives in Izlude, get off and	прибудет в Izlude, сойди и
+enter the Airport to meet with	зайди в Аэропорт, чтобы встретиться с
+a man named Mr. Ahman.	мужчиной по имени господин Ахман.
+Let him know his order has	Скажи ему, что его заказ
+already arrived, okay?	уже прибыл, ладно?
+Um, would you mind	Э-э, ты не против
+treading lightly around	ступать осторожно
+this area, and kind of go	здесь и, ну, обходить
+around the piles? Yeah,	кучи? Да,
+these are all pretty fragile.	они все довольно хрупкие.
+are you Lyozien?	ты Лиозиен?
+Hey, are you the one that	Эй, это тебя прислал
+my brother Kazien sent?	мой брат Казиен?
+Nice, I've been waiting	Отлично, я тебя ждал.
+for you. As you can see,	Как видишь,
+I'm having trouble handling	мне трудно справиться
+all of these packages here.	со всеми этими посылками.

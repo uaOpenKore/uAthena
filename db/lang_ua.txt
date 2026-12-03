@@ -69071,3 +69071,603 @@ look exhausted: did you run	виглядаєш виснаженим: ти знову
 into those thugs again?	натрапив на тих бандитів?
 Why don't you take a rest?	Чому б тобі не відпочити?
 Kazien...	Казієне...
+While I was fighting	Поки я бився
+those thugs, one of the	з тими бандитами, один із
+packages was accidentally	пакунків випадково
+opened, and I saw what was	відкрився, і я побачив, що
+inside of those packages.	всередині тих пакунків.
+Wh-why are you supplying	Н-навіщо ти постачаєш
+those things? If we let those	такі речі? Якщо ми дозволимо, щоб ці
+packages get imported by	пакунки потрапили до
+other countries, it can	інших країн, це може
+cause a lot of trouble...!	наробити багато лиха...!
+Stop. Please.	Припини. Будь ласка.
+J-just stop it.	П-просто припини.
+I don't want to	Я не хочу
+hear anymore.	більше нічого чути.
+Hold it, I deserve an	Стривай, я заслуговую на
+answer! How can you turn	відповідь! Як ти можеш заплющувати
+a blind eye and provide just	очі й постачати будь-кому
+anyone with ^FF0000hi-tech weapons	^FF0000високотехнологічну зброю
+and guardians^000000? It's like you're	й guardian^000000? Ти ж наче
+promoting war and violence!	розпалюєш війну й насильство!
+And what about your little	А як же твій молодший
+brother Lyozien? He has	брат Ліозієн? Він
+no idea what he's doing!	гадки не має, що робить!
+Don't we have a responsibility	Хіба ми не відповідаємо
+to the world to make sure these	перед світом за те, щоб ця
+weapons aren't distributed?	зброя не розповсюджувалася?
+Shut up! You don't	Замовкни! Ти нічого
+know anything! Just	не знаєш! Просто
+shut up! I'm doing this	замовкни! Я роблю це
+for the sake of my family!	заради своєї родини!
+You don't know what it's like	Ти не знаєш, як це —
+to live in Lighthalzen's slums!	жити в нетрях Lighthalzen!
+There'd be days when my	Бували дні, коли нам із
+brother and I'd have nothing	братом не було
+to eat. So when I heard about	чого їсти. Тож коли я почув про
+this job, I took it. What good	цю роботу, я взявся. Навіщо
+is world peace if I'm not even	мир у всьому світі, якщо я навіть не
+alive to enjoy it, huh?	доживу, щоб ним насолодитися, га?
+Now, my brother Lyozien is	А мій брат Ліозієн —
+a gentle soul, has nothing	лагідна душа, у нього немає нічого,
+but love for everybody. So, of	крім любові до всіх. Тож,
+course I can't tell him what	звісно, я не можу сказати йому, що
+I'm really doing--he'd never	насправді роблю — він би нізащо
+agree to it, believe me.	не погодився, повір.
+I hate this job and what	Я ненавиджу цю роботу й те,
+I'm doing and I want to quit.	що роблю, і хочу піти.
+But then what? Go back to the	Але що тоді? Повернутися в
+slums? Forget it. As long as	нетрі? Забудь. Поки
+Lyozien is happy, I don't mind if I have to do the devil's work.	Ліозієн щасливий, мені байдуже, чи доведеться робити роботу диявола.
+At least this way, keeping	Принаймні так, тримаючи
+it all secret, I can protect	все в таємниці, я можу захистити
+Lyozien from the ugly nature	Ліозієна від потворної суті
+of this job, even if I'm dirtying my hands, making money	цієї роботи, навіть якщо бруджу руки, заробляючи гроші
+off of other people's deaths.	на чужих смертях.
+But that still isn't right.	Але це все одно неправильно.
+You're selling weapons so	Ти продаєш зброю, щоб
+that people can kill each other! Even if it's for the sake of	люди вбивали одне одного! Навіть якщо це заради того, щоб
+providing for your family...	утримувати родину...
+Look man, this is what	Слухай, чоловіче, це те, що
+I decided. I don't care	я вирішив. Мені байдуже,
+what other people'll think.	що подумають інші.
+I might go to hell when	Може, я потраплю в пекло, коли
+I die, but that's my problem.	помру, але це моя проблема.
+Besides, you adventurers	До того ж ви, шукачі пригод,
+are always running around	завжди бігаєте
+with your swords and magic spells... Isn't that just as bad?	зі своїми мечами й чарами... Хіба це не так само погано?
+It's not the weapons or the power that's bad: it's how they're used.	Погана не зброя чи сила: погано те, як їх використовують.
+Granted, most of my clients	Визнаю, більшість моїх клієнтів
+are pretty questionable, and	досить сумнівні, а
+you adventurers usually use	ви, шукачі пригод, зазвичай використовуєте
+your powers for good, but...	свою силу на добро, але...
+Damn it! Just... Don't come	Чорт! Просто... Не
+back. I can't work like this...	приходь більше. Я так не можу працювати...
+Look, I can't have	Слухай, я не можу
+you working with me	дозволити тобі далі працювати зі мною
+and Lyozien anymore.	й Ліозієном.
+Sorry, but it's for Lyozien's	Вибач, але це для блага
+own good. That, and you	Ліозієна. До того ж через тебе
+make me feel guilty...	я почуваюся винним...
+Hey now, you better	Гей, тобі краще
+get a move on. You gotta	поквапитися. Ти маєш
+assist another delivery to	допомогти з ще однією доставкою до
+Ah, I heard from Lyozien	А, я чув від Ліозієна,
+that you guys finished your	що ви закінчили
+delivery. You're probably	доставку. Ти, мабуть,
+the best part-timer that I've	найкращий підробітник, якого я
+had in a long, long while.	мав за дуже-дуже довгий час.
+Anyway, we've got yet	Хай там як, у нас ще
+another delivery for the	одна доставка до
+Rune-Midgarts Kingdom. It's	Королівства Rune-Midgarts. Дивно,
+weird that we're getting more	що звідти надходить дедалі більше
+orders from there, but orders from other countries are decreasing.	замовлень, а замовлень з інших країн стає менше.
+Eh, I don't have the time	Е, у мене немає часу
+to wonder about stuff like	думати про таке.
+that. Lyozien's waiting for	Ліозієн чекає на
+you, so get to it, okay?	тебе, тож берися до справи, гаразд?
+W-wait! During the last	С-стривай! Під час останньої
+delivery, I was attacked	доставки на мене напала
+by a group of thugs that	група бандитів, які
+wanted to destroy the	хотіли знищити
+packages? Why would	пакунки? Навіщо
+they want to do that?	їм це робити?
+Look... You're better	Слухай... Тобі краще
+off not knowing. Or are	не знати. Чи
+you asking me to pay you	ти просиш мене заплатити тобі
+more for this job since	більше за цю роботу, бо
+you're risking your life?	ризикуєш життям?
+I understand that the	Я розумію, що
+customer's confidentiality	конфіденційність клієнтів
+is important, but I'd feel a	важлива, але мені було б
+lot better if I knew what was	набагато спокійніше, якби я знав, що
+in those packages, and why me	в тих пакунках і чому на мене
+and Lyozien are being attacked.	й Ліозієна нападають.
+Listen, I'm not obligated--	Слухай, я не зобов'язаний--
+I can't tell you. Heck, I can't	Я не можу тобі сказати. Чорт, я навіть
+even tell my own brother what's	власному братові не можу сказати, що
+in those packages. You can see	в тих пакунках. Ти ж бачиш
+that, can't you? Anyway, you	це, правда? Хай там як, ти ж
+can handle those thugs, right?	упораєшся з тими бандитами, так?
+Right. Now get back to	Так. А тепер повертайся на
+the Airship and talk to	повітряний корабель і поговори з
+Lyozien again. Don't give	Ліозієном знову. Не завдавай
+him any trouble and make	йому клопоту й обов'язково
+sure you protect him.	захисти його.
+What are you doing	Чого ти тут
+waiting around here	стовбичиш?
+for? You've got a job to	У тебе є робота,
+do, so hurry up and do it~	тож поквапся й зроби її~
+Hey, you're back. I got a	Гей, ти повернувся. Я отримав
+message from Rune-Midgarts,	повідомлення з Rune-Midgarts,
+telling us they received their	що вони отримали своє
+order. Good work! So how do	замовлення. Гарна робота! То як
+you like working with Lyozien?	тобі працюється з Ліозієном?
+He's one of my best men.	Він один із моїх найкращих людей.
+Wait, aren't you and	Стривай, хіба ви з
+Lyozien supposed	Ліозієном не
+to be brothers?	брати?
+Whoa, he told you that?	Ого, він тобі це сказав?
+I guess he feels that he	Мабуть, він вважає, що
+can trust you enough with	може довірити тобі
+that kind of personal talk...	такі особисті речі...
+Yeah, he's my little brother.	Так, він мій молодший брат.
+And a better man than me...	І кращий за мене...
+I've gotten my hands	Я добряче забруднив
+pretty dirty doing this...	руки цією справою...
+Oh, forget it. You came 	О, забудь. Ти прийшов
+here for a job, right?	сюди по роботу, так?
+Luckily, I got another	На щастя, у мене є ще
+delivery for you to work on...	одна доставка для тебе...
+Actually, Kazien...	Власне, Казієне...
+I was curious. What	Мені було цікаво. Що
+exactly are we delivering?	саме ми доставляємо?
+I mean, not even Lyozien	Тобто навіть Ліозієн
+doesn't know exactly what	не знає точно, що
+is in those packages.	в тих пакунках.
+Huh... Does that mean	Га... Це означає, що
+you can't work with us if	ти не можеш працювати з нами, якщо
+you don't know exactly what	не знаєш точно, що
+you're doing?	робиш?
+ Come on, I told	 Та годі, я ж казав
+you before--absolute secrecy.	тобі раніше — абсолютна таємність.
+It goes both ways, you know.	Вона діє в обидва боки, знаєш.
+Look, for your own good,	Слухай, заради твого ж блага
+quit asking. Knowing what	перестань питати. Знання того, що
+you're delivering wouldn't	ти доставляєш, нічого б
+change a thing. Trust me.	не змінило. Повір.
+Anyway, this next job is	Хай там як, наступна робота
+more of the same. Meet	така сама. Зустрінься
+Lyozien in the international	з Ліозієном на повітряному кораблі
+flight Airship and protect	міжнародних рейсів і захисти
+another package destined	ще один пакунок, призначений
+for the Rune-Midgarts Kingdom.	для Королівства Rune-Midgarts.
+Alright, I'll see you	Гаразд, побачимося
+later. The important	пізніше. Головне,
+thing is that you do the	щоб ти зробив роботу
+best job that you can.	якнайкраще.
+And don't give Lyozien	І не завдавай Ліозієну
+any trouble: that's my job!	клопоту: це моя робота!
+Lyozien is waiting for	Ліозієн чекає на тебе
+you on the international	на повітряному кораблі міжнародних
+flight Airship, so go and	рейсів, тож іди й
+meet him there as soon	зустрінься з ним якнайшвидше.
+as you can. Alright then,	Гаразд, тоді,
+Hey, you're back~	Гей, ти повернувся~
+Great, I guess that means	Чудово, мабуть, це означає,
+that you've decided to work	що ти вирішив працювати
+for us! Alright, let me tell you about your first real job. As	на нас! Гаразд, розповім тобі про твою першу справжню роботу. Як
+always: ^FF0000keep it on the down-low^000000.	завжди: ^FF0000тримай це в таємниці^000000.
+Go to the Airship for the	Іди на повітряний корабель
+international flights, not	міжнародних рейсів, не
+the domestic ones, and meet	внутрішніх, і знайди там
+a man named ^FF0000Lyozien^000000 inside.	чоловіка на ім'я ^FF0000Ліозієн^000000.
+He's our courier that'll provide you with further instructions.	Він наш кур'єр, який дасть тобі подальші вказівки.
+Oh. You can talk to Lyozien	О. Ти можеш говорити з Ліозієном
+about the job, but definitely	про роботу, але точно
+not to anybody else. Anyway,	ні з ким іншим. Хай там як,
+when you're done with what	коли зробиш те, що
+he asks you to do, come back	він просить, повертайся
+to me for another job, okay?	до мене по іншу роботу, гаразд?
+Don't forget...	Не забудь...
+Talk to ^FF0000Lyozien^000000, our	Поговори з ^FF0000Ліозієном^000000, нашим
+courier, on the Airship	кур'єром, на повітряному кораблі
+for the international flights.	міжнародних рейсів.
+Oh, hey, it's you again.	О, гей, це знову ти.
+Wait. No. You only remind	Стривай. Ні. Ти лише нагадуєш
+me of someone I've met. Um,	мені когось, кого я зустрічав. Е-е,
+have we met before? I don't	ми вже бачилися? Я зовсім
+remember at all. Oooh, I hate	не пам'ятаю. О-ох, ненавиджу
+being this busy, I can't focus!	бути таким зайнятим, не можу зосередитися!
+Arrgh, this is not good.	А-аргх, це недобре.
+We are this busy but we don't have enough people,	Ми такі зайняті, а людей не вистачає,
+yet it is not that extrememly bad	та все ж не настільки
+to a point that we need to hire more people.	погано, щоб наймати ще людей.
+Will you step back? You are hindering my vision.	Відійди, будь ласка. Ти затуляєш мені огляд.
+Listen, you didn't come here	Слухай, ти ж не прийшов
+looking for a part time job,	шукати підробіток,
+did you? I already told you	правда? Я вже казав тобі,
+that I can't bring myself	що не можу змусити себе
+to trust you, you know?	тобі довіряти, знаєш?
+Look, you're not a bad guy,	Слухай, ти не поганий хлопець,
+so I'm sure you'd be perfect	тож певен, ти чудово підійдеш
+for some other employer.	якомусь іншому роботодавцю.
+Don't feel bad... Um, what	Не засмучуйся... Е-е, як
+was your name again? Wait,	тебе звали? Стривай,
+did you even give it to me...?	ти взагалі мені казав...?
+So, were you able to	То що, тобі вдалося
+contact Garins? Or did	зв'язатися з Гарінсом? Чи
+you encounter any problems?	виникли якісь проблеми?
+Well, I came back to	Ну, я повернувся, щоб
+let you know that I haven't	сказати тобі, що мені не
+been able to find a way inside	вдалося потрапити всередину
+the Einbroch Laboratory. There	Лабораторії Einbroch. Там
+was the guard, but I couldn't	був вартовий, але я не міг
+really tell him anything.	нічого йому сказати.
+Whaaaat~?	Що-о-о~?
+I'm sure he would	Я певен, він би
+have let you in if you	тебе пропустив, якби ти
+told him that you had	сказав йому, що тобі
+to talk to Garins, right?	треба поговорити з Гарінсом, так?
+I thought you said	Я думав, ти казав,
+I'm not supposed to	що мені не можна
+tell anyone the details	нікому розповідати подробиці
+of my assignment?	мого завдання?
+Heh... Yeah.	Хе... Так.
+Heh heh heh! Hahahaha!	Хе-хе-хе! Ха-ха-ха-ха!
+Great! I'm happy to say,	Чудово! Радий повідомити,
+buddy, you passed the test!	друже, ти пройшов перевірку!
+H-huh? But I never	Г-га? Але я так і не
+even got to see Garins...	побачив Гарінса...
+I didn't finish the task	Я не виконав завдання,
+that you assigned to me.	яке ти мені дав.
+Garins is just some	Гарінс — це просто
+cool name I made up.	круте ім'я, яке я вигадав.
+He doesn't really exist.	Його насправді не існує.
+I just wanted to test your	Я просто хотів перевірити, чи можна
+trustworthiness, is all.	тобі довіряти, от і все.
+Now do you understand?	Тепер розумієш?
+I... I guess.	Я... Мабуть.
+Still, you just tricked	І все ж ти щойно обдурив
+me! How am I supposed	мене! Як мені тепер
+to trust you now?	тобі довіряти?
+Oh... You...	О... Ти...
+You got a point, there.	Тут ти маєш рацію.
+Huh, now isn't that ironic? I'm sorry, pal, let me apologize.	Ха, хіба це не іронічно? Вибач, друже, дозволь вибачитися.
+Take some time, consider working for me, and then come back, okay?	Не поспішай, подумай про роботу на мене, а потім повертайся, гаразд?
+Well, I wasn't able to	Ну, мені не вдалося
+find him. In fact, I don't	його знайти. Власне, я не
+think that Garins even works	думаю, що Гарінс узагалі працює
+at the Einbroch Laboratory.	в Лабораторії Einbroch.
+That can't be true.	Не може бути.
+Well, how'd you	Ну, і як ти
+find that out?	це з'ясував?
+I happened to ask the	Я випадково спитав
+Laboratory Guard, but	вартового Лабораторії, але
+he wouldn't even let me in.	він навіть не пустив мене всередину.
+I'm sorry, pal, but	Вибач, друже, але
+you failed the test.	ти не пройшов перевірку.
+H-huh? What?	Г-га? Що?
+What do you mean?	Що ти маєш на увазі?
+You told that to the guard,	Ти сказав це вартовому,
+but you weren't supposed	а тобі не можна було
+to let anyone know any detail	нікому розповідати жодних подробиць
+about your assignment. Yeah...	про своє завдання. Так...
+Garins is just a name I made	Гарінс — просто ім'я, яке я
+up. He doesn't really exist.	вигадав. Його насправді не існує.
+I know you meant well,	Я знаю, ти хотів як краще,
+you know, doing whatever	ну, знаєш, робив усе, що
+you can to finish whatever	можеш, щоб досягти будь-якої
+goal you have, but you can't	мети, але не можна
+forget the details. Anyway,	забувати про подробиці. Хай там як,
+sorry, but we can't use you...	вибач, але ти нам не підходиш...
+Remember, visit ^FF0000Garins^000000	Пам'ятай, відвідай ^FF0000Гарінса^000000
+in the ^FF0000Einbroch Laboratory^000000	в ^FF0000Лабораторії Einbroch^000000
+and ^FF0000confirm that he received	і ^FF0000переконайся, що він отримав
+his order^000000. We pride ourselves	своє замовлення^000000. Ми пишаємося
+in our clients' confidentiality,^FFFFFF  ^000000 so keep it secret, got it?	конфіденційністю наших клієнтів,^FFFFFF  ^000000 тож тримай це в таємниці, ясно?
+I'll just be waiting	Я просто чекатиму
+around over here, so	десь тут, тож
+once you're done with	коли закінчиш
+that, come back to me.	з цим, повертайся до мене.
+Okay, I got it! Your first	Гаразд, зрозумів! Твоє перше
+assignment for us is pretty	завдання для нас досить
+simple, but think of it as	просте, але вважай його
+something of a trial run.	чимось на кшталт пробного запуску.
+You know, for us to see	Ну, щоб ми побачили,
+how reliable you are.	наскільки ти надійний.
+All you gotta do is head	Тобі треба лише вирушити
+to Einbroch, find the Lab	до Einbroch, знайти там
+there, and find a researcher	Лабораторію й знайти дослідника
+named Garins. You need to	на ім'я Гарінс. Ти маєш
+confirm whether he safely	переконатися, що він благополучно
+received his order from us.	отримав своє замовлення від нас.
+Simple stuff, yeah?	Просто, так?
+Now, you can't let anyone	Але ти не можеш нікому
+know about your assignment.	розповідати про своє завдання.
+Otherwise, we can't trust you	Інакше ми не зможемо довірити тобі
+for more important stuff. And	важливіші справи. А
+I really wanna trust you.	я дуже хочу тобі довіряти.
+in our clients' confidentiality, so keep it secret, got it?	конфіденційністю наших клієнтів, тож тримай це в таємниці, ясно?
+We're so busy, we barely	Ми такі зайняті, що ледве
+have enough people to cover	маємо досить людей, щоб упоратися
+our workload right now. Still,	з роботою зараз. Утім,
+it's not so bad that we gotta	не настільки все погано, щоб
+invest in some new hires.	наймати нових людей.
+Oh hey, sorry buddy,	О, гей, вибач, друже,
+but you mind stepping	не міг би ти відступити
+back? It's just that you're	назад? Просто ти
+blocking my view is all.	затуляєш мені огляд, от і все.
+Wait, did you just say	Стривай, ти щойно сказав,
+that you need help?	що тобі потрібна допомога?
+I'd like to help solve	Я хотів би допомогти розв'язати
+your problem, er, for	твою проблему, е-е, за
+a nominal fee or some	символічну плату чи якусь
+kind of reward. You know...	винагороду. Ну, ти розумієш...
+Hey, alright~	Гей, гаразд~
+I could use an extra	Мені знадобилася б зайва
+hand if you're willing	пара рук, якщо ти готовий
+to work part time. Plus,	працювати на підробітку. До того ж
+you're a straight shooter.	ти прямолінійний.
+I like that. Let's see now...	Мені це подобається. Подивимося...
+Awww, I'm sorry, pal.	О-ох, вибач, друже.
+I know you mean well, but	Я знаю, ти хочеш як краще, але,
+to put it bluntly, you're not	кажучи прямо, ти
+not strong enough for this	недостатньо сильний для такої
+kinda work. Hey, but if you put on	роботи. Але, гей, якщо наростиш
+some muscle, ask me again, okay?	м'язи, спитай мене знову, гаразд?
+Yeah, okay. You look like	Так, гаразд. Схоже, ти
+you can handle this. But	з цим упораєшся. Але
+are you the type of person	чи ти та людина,
+I can trust? Hey, you can	якій я можу довіряти? Гей, ти ж можеш
+keep confidential information	зберігати конфіденційну інформацію,
+without telling anyone, right?	нікому не розповідаючи, так?
+Yes, of course.	Так, звісно.
+Nope, I love giving away secrets.	Ні, я обожнюю розбовкувати таємниці.
+I guess we can just	Мабуть, тоді можемо
+get down to business,	перейти до справи.
+then. Let me think. First,	Дай подумати. Спершу
+I should give you something	мені варто дати тобі щось
+easy to do to test you out...	легке, щоб тебе перевірити...
+Awww, man.	О-ох, чоловіче.
+I can't hire you	Я не можу найняти тебе,
+if you're gonna blab	якщо ти розбовкуватимеш.
+your mouth. Sorry buddy,	Вибач, друже,
+but I can't afford to take	але я не можу собі дозволити
+any risks. You understand...	жодного ризику. Ти розумієш...
+Lately, Kazien seems	Останнім часом Казієну,
+to be having a hard time	схоже, важко
+managing his business.	вести свою справу.
+Always complaining that	Постійно скаржиться, що
+he lacks the manpower...	йому бракує людей...
+I don't know what kind of	Не знаю, яку саме
+business he's conducting,	справу він веде,
+but why don't you help him	але чому б тобі йому не
+out? I don't believe that any	допомогти? Не думаю, що для
+particularly special skills are	деяких посад потрібні якісь
+required for some positions.	особливі навички.
+Well, if you're interested,	Що ж, якщо тобі цікаво,
+you can find Kazien inside	ти знайдеш Казієна в
+the corporation building.	будівлі корпорації.
+Young people like him should	Такі молоді люди, як він,
+never be too proud to ask for help. He still needs to learn...	ніколи не мають бути надто гордими, щоб просити допомоги. Йому ще треба навчитися...
+[Laboratory Guard]	[Вартовий Лабораторії]
+Hold it! This is	Стій! Це
+a restricted area to	зона, закрита для
+the public! Unless you	сторонніх! Якщо у вас немає
+have some special business,	якоїсь особливої справи,
+you'll have to leave right now.	вам доведеться піти негайно.
+Actually, I do have business here.	Власне, у мене тут справа.
+Whoa, I'm leaving!	Ого, я йду!
+Yes? State the nature	Так? Назвіть суть
+of your business here,	вашої справи тут,
+as well as any person that	а також людину, з якою
+you wish to contact inside	хочете зв'язатися в
+of this laboratory facility.	цій лабораторії.
+I need to see Mr. Garins...	Мені треба побачити пана Гарінса...
+I'll... come back later.	Я... повернуся пізніше.
+I need to see Mr. Garins	Мені треба побачити пана Гарінса
+and confirm that he received	й переконатися, що він отримав
+a package that was sent to him.	пакунок, який йому надіслали.
+Garins, eh?	Гарінс, кажете?
+Alright, let me check	Гаразд, дайте перевірити
+the employee list. Hmm...	список працівників. Гм...
+Garins... Garins... Eh?	Гарінс... Гарінс... Га?
+He's not here. Maybe you	Його тут немає. Може, ви
+came to the wrong place?	прийшли не туди?
+Sorry, but it looks like	Вибачте, але схоже,
+you've wasted your time.	ви змарнували час.
+We don't have a Garins	У нас немає жодного Гарінса,
+working here. Anyway,	який тут працює. Хай там як,
+I still can't allow you to	я все одно не можу пустити вас
+enter the laboratory.	до лабораторії.
+(^333333I better speak to Kazien	(^333333Мені краще поговорити з Казієном
+and let him know I'm having	й сказати йому, що в мене
+trouble getting past this	проблеми з тим, щоб пройти повз цього
+guard. Otherwise, I might	вартового. Інакше я, мабуть,
+never finish this job!^000000)	ніколи не закінчу цю роботу!^000000)
+to the public. Unless you	для сторонніх. Якщо у вас немає
+have some kind of special	якогось особливого
+authorization, I'm going	дозволу, мені доведеться
+to have to ask you to leave.	попросити вас піти.
+[Lyozien]	[Ліозієн]
+Hey, I hear from my	Гей, я чув від свого
+brother that you can't work	брата, що ти більше не можеш працювати
+with us anymore because	з нами через
+of some scheduling conflict.	якісь проблеми з розкладом.
+I'm sorry to hear that: it was	Шкода це чути: було
+really good working with you...	дуже добре працювати з тобою...
+Oh good, you're back.	О, добре, ти повернувся.
+Mr. Ahman just left and	Пан Ахман щойно пішов і
+picked up his goods. We're	забрав свої товари. Ми
+done here, so you have to	тут закінчили, тож тобі
+do now is report to my	лишилося доповісти моєму
+brother in Lighthalzen.	братові в Lighthalzen.
+You sure you're alright?	Ти певен, що з тобою все гаразд?
+You seem kind of upset.	Ти якийсь засмучений.
+Do you need to take a	Може, тобі треба
+break or something?	відпочити чи щось таке?
+Heya, keep up the	Гей, так тримати.
+good work. Once you	Щойно ти
+talk to Mr. Ahman inside	поговориш із паном Ахманом в
+Izlude Airport, we'll be	Аеропорту Izlude, ми
+done with this delivery.	закінчимо цю доставку.
+Whoa, you were great!	Ого, ти був чудовий!
+There were more of them	Цього разу їх було більше,
+this time, but you easily	але ти легко
+dispatched them. Great job!	з ними розправився. Чудова робота!
+Thanks, but...	Дякую, але...
+Now I'm really worried	Тепер мене справді турбує,
+about what could be in	що може бути в
+those packages. Are you	тих пакунках. Ти
+sure you don't know, Lyozien?	певен, що не знаєш, Ліозієне?
+You don't know when to	Ти не знаєш, коли
+stop, do you? Nah, I don't	зупинитися, га? Ні, я зовсім
+know at all. Besides, so long	не знаю. До того ж, поки
+as my brother says it's a bad	брат каже, що це погана
+idea, then I don't wanna find	ідея, я не хочу
+out for myself. Oh, hey...	дізнаватися сам. О, гей...
+Here's a little	Ось трохи
+something to refresh	чогось, щоб освіжитися
+yourself after that fight.	після бою.
+Keep up the good work, okay?	Так тримати, гаразд?
+Then, we'll be done once you	Тоді ми закінчимо, щойно ти
+contact Mr. Ahman in Izlude.	зв'яжешся з паном Ахманом в Izlude.
+Okay, just like before, we	Гаразд, як і раніше, нам
+gotta get these packages to	треба доставити ці пакунки
+Mr. Ahmam. When we arrive	панові Ахману. Коли прибудемо
+in Izlude, find Mr. Ahman in	до Izlude, знайди пана Ахмана в
+the Airport and tell him that	Аеропорту й скажи йому, що
+his packages have arrived.	його пакунки прибули.
+Did you hear that?	Ти чув?
+I heard--I think it's them.	Я чув-- здається, це вони.
+Those thugs are back! Don't	Ті бандити повернулися! Не
+let them damage the packages!	дай їм пошкодити пакунки!
+I heard that you upset	Я чув, що ти трохи засмутив
+Kyozien a little bit with	Казієна своїми
+your questions. I mean,	питаннями. Тобто
+I totally understand, but	я цілком розумію, але
+you gotta remember that	треба пам'ятати, що
+we've got obligations.	в нас є зобов'язання.
+I know that these packages	Я знаю, що ці пакунки
+might be putting us in danger,	можуть наражати нас на небезпеку,
+but I trust my brother. If he says those thugs are bad guys, then	але я довіряю братові. Якщо він каже, що ті бандити — погані хлопці, то
+they're definitely bad guys.	вони точно погані хлопці.
+Yeah, ever since we were	Так, ще з
+kids, Kyozien has always	дитинства Казієн завжди
+been right. Even though	мав рацію. Хоча
+I'd like to know what's in the	я б хотів знати, що в
+boxes, I don't ever wanna	коробках, я ніколи не хочу
+disappoint him, you know?	його розчаровувати, розумієш?
+Anyway, that's	Хай там як,
+enough chit-chat	досить балачок
+for now. Let's get	поки що. Повернімося
+back to work, shall we?	до роботи, гаразд?
+I'm lucky that you're	Мені пощастило, що ти
+around to keep those	поруч і відганяєш тих
+thugs off our backs, eh?	бандитів від нас, еге ж?
+Hey, when you're ready for	Гей, коли будеш готовий до
+another job, just talk to	наступної роботи, просто поговори з
+my brother Kazien, okay?	моїм братом Казієном, гаразд?
+So you spoke to	То ти вже поговорив
+Mr. Ahman already?	із паном Ахманом?
+Good, good. Now we can	Добре, добре. Тепер ми можемо
+go back to the Schwaltzvalt	повернутися до Республіки
+Republic for our next job.	Schwartzvald по наступну роботу.
+Just talk to my brother	Просто поговори з моїм братом
+Kazien and he should give	Казієном, і він дасть
+you any details you need	тобі всі потрібні подробиці.
+to know. Man, it's good	Чоловіче, як добре,
+that you're working for us.	що ти працюєш на нас.
+Those thugs frighten me...	Ті бандити мене лякають...
+Now that those thugs are	Тепер, коли тих бандитів
+gone, let's concentrate on	немає, зосередьмося на
+our task. Like before, just	нашому завданні. Як і раніше, просто
+get off at Izlude and then tell	зійди в Izlude і скажи
+Mr. Ahman that his packages	панові Ахману, що його пакунки
+have arrived. See you later~	прибули. До зустрічі~
+You saved my life!	Ти врятував мені життя!
+As you can tell, I'm	Як бачиш, я
+not much of a fighter...	не надто вправний боєць...
+I just ran and hid when	Я просто втік і сховався, коли
+those thugs appeared.	з'явилися ті бандити.
+That's one reason why	Це одна з причин, чому
+my brother has been hiring	мій брат наймає
+you adventurers-- we need	вас, шукачів пригод: нам треба берегти
+packages from those hoodlums.	пакунки від тих хуліганів.
+They're always after us...	Вони завжди за нами полюють...
+Every time I see them,	Щоразу, коли я їх бачу,
+they're yelling things like	вони кричать щось на кшталт
+we're the servants of evil,	того, що ми слуги зла,
+or that the packages must	чи що пакунки треба
+be destroyed. Boy, I sure	знищити. Ох, як же я
+am glad that you're here!	радий, що ти тут!
+Hey, we already have another	Гей, у нас уже ще один
+package to deliver all the way	пакунок, який треба доставити аж
+to the Rune-Midgarts Kingdom	до Королівства Rune-Midgarts
+again. Can you believe it? We	знову. Уявляєш? Ми,
+seem to be doing a lot of	схоже, останнім часом ведемо багато
+business around there lately.	справ у тих краях.
+It's so far away from	Це так далеко від
+home, but a job's a job.	дому, але робота є робота.
+We're obliged to do what	Ми зобов'язані робити те,
+we're been assigned to do	що нам доручили,
+until we qui--whoa. You	поки не пі--ого. Ти
+hear that? Wh-what was...?	чуєш? Щ-що це було...?
+Awwww, nuts!	О-ох, трясця!
+It's those thugs!	Це ті бандити!
+I'll explain later, but	Я поясню пізніше, але
+for now, please protect	поки що, будь ласка, захисти
+the packages and make	пакунки й не дай
+sure they don't get them!	їм їх забрати!
+Hey, would you go see	Гей, чи не сходиш ти до
+my brother Kazien to see	мого брата Казієна дізнатися,
+if he's got another job for	чи немає в нього ще роботи для
+us to do? I'll just be over	нас? Я просто чекатиму
+here waiting when you need	тут, коли тобі треба буде
+to find me. See you later~	мене знайти. До зустрічі~
+Good work, Mr. Ahman just	Гарна робота, пан Ахман щойно
+arrived and picked up his	прибув і забрав свої
+packages. It looks like we're	пакунки. Схоже, на сьогодні ми
+done for today. When you're	закінчили. Коли будеш
+ready for another job, just	готовий до наступної роботи, просто
+ask to my brother Kazien, okay?	спитай мого брата Казієна, гаразд?
+Lyozien, do you know	Ліозієне, ти знаєш,
+what kinds of things	які саме речі
+we're delivering?	ми доставляємо?
+No clue. I've been	Гадки не маю. Мені й самому
+a little curious myself,	трохи цікаво,
+but my brother warned me	але брат попередив мене
+not to ask. Besides, I don't	не питати. До того ж я не
+think it makes a difference	думаю, що це щось змінює
+to what we gotta do, right?	в тому, що нам треба робити, правда?
+Anyway, it oughta be	Хай там як, усе має бути
+fine. I mean, our clients	гаразд. Тобто наші клієнти
+are entitled to their privacy	мають право на приватність
+anyway. You've been in that	все одно. Ти ж бував у такій
+sort of situation, right? You	ситуації, так? Ну,
+know, embarassing orders...	знаєш, соромні замовлення...
+No? Eh, just meet up with	Ні? Е, просто зустрінься з
+my brother to see if he's	моїм братом і дізнайся, чи
+got another job for us, okay?	в нього ще роботи для нас, гаразд?
+If you wanna find me again,	Якщо захочеш знову мене знайти,
+I'll be waiting right here.	я чекатиму просто тут.
+Alright, when this Airship	Гаразд, коли цей повітряний корабель
+arrives in Izlude, get off and	прибуде до Izlude, зійди й
+enter the Airport to meet with	зайди в Аеропорт, щоб зустрітися з
+a man named Mr. Ahman.	чоловіком на ім'я пан Ахман.
+Let him know his order has	Скажи йому, що його замовлення
+already arrived, okay?	вже прибуло, гаразд?
+Um, would you mind	Е-е, ти не проти
+treading lightly around	ступати обережно
+this area, and kind of go	тут і, ну, обходити
+around the piles? Yeah,	купи? Так,
+these are all pretty fragile.	вони всі досить крихкі.
+are you Lyozien?	ти Ліозієн?
+Hey, are you the one that	Гей, це тебе прислав
+my brother Kazien sent?	мій брат Казієн?
+Nice, I've been waiting	Чудово, я на тебе чекав.
+for you. As you can see,	Як бачиш,
+I'm having trouble handling	мені важко впоратися
+all of these packages here.	з усіма цими пакунками.
