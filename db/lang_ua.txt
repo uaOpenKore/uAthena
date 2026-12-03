@@ -126657,3 +126657,303 @@ How come...	Як же так...
 Have you volunteered for monster subjugation? Would you like to start the mission now?	Ти зголосився на приборкання монстрів? Хочеш почати місію зараз?
 I need more time.	Мені треба більше часу.
 We're you're ready,	Коли будеш готовий,
+come and stand in	підійди й стань
+front of me.	переді мною.
+No problem, just come back when your preparations are completed.	Без проблем, просто повертайся, коли підготуєшся.
+This must be the place where everything happened two years ago. Good, good...	Мабуть, саме тут усе й сталося два роки тому. Добре, добре...
+Shshh...	Ш-ш-ш...
+This is just a reflection of the past. Here, you'll see what happened at the time for yourself.	Це лише відображення минулого. Тут ти на власні очі побачиш, що тоді сталося.
+It wasn't any	Спуститися сюди було
+trouble getting down here. But... We've got problems now.	неважко. Але... Тепер у нас проблеми.
+Doppelganger?!	Doppelganger?!
+Did you really fight with that creature? H-hey! Answer me!	Ти справді билася з тією істотою? Г-гей! Відповідай!
+Yes, this was the place...	Так, це було тут...
+The commendant gave us the order...	Командир віддав нам наказ...
+And then..? And then what happened to me..?	А тоді..? Що тоді сталося зі мною..?
+Everyone, get into your positions! Front line, block its movement! Rear line, support the defense!^000000	Усі на позиції! Передня лінія, блокуйте його рухи! Задня лінія, підтримуйте оборону!^000000
+N-no!	Н-ні!
+I'm not running away!	Я не тікаю!
+^3355FFYou're filled with a great anxiety, and you experience for yourself the fear and pressure Lowen felt during those very moments.^000000	^3355FFВас охоплює велика тривога, і ви самі відчуваєте страх і тиск, що відчувала Lowen у ті самі миті.^000000
+Go, Lowen!	Уперед, Lowen!
+Cast Grand Cross, now!^000000	Застосуй Grand Cross, негайно!^000000
+Isn't that...	Хіба це не...
+What's Hermite	Що тут робить
+doing here?!	Hermite?!
+No, no, no!	Ні, ні, ні!
+Lowen don't it!	Lowen, не роби цього!
+He's gonna kill you!	Він тебе вб'є!
+Using that's committing suicide! Lowen, don't do it!	Використати це — самогубство! Lowen, не роби цього!
+Don't do that, Lowen!	Не роби цього, Lowen!
+Where did he go?	Куди він подівся?
+Was... Was that	Це... Це було
+from his mind?	з його спогадів?
+I see now.	Тепер я бачу.
+I know...	Я знаю...
+What happened...	Що сталося...
+I was a fool.	Я була дурепою.
+Now I remember Hermite. He must have been the one who rescued me. But when I came to my senses, no one was there.	Тепер я згадала Hermite. Мабуть, це він мене врятував. Але коли я прийшла до тями, нікого не було.
+I blamed myself for surviving alone. I should have died there with my friends. I felt so useless.	Я звинувачувала себе в тому, що вижила сама. Мені слід було загинути там разом із друзями. Я почувалася такою нікчемною.
+Now I realize that there were many people who loved me. But at the time, I felt only guilt.	Тепер я розумію, що мене любило багато людей. Але тоді я відчувала лише провину.
+I returned 3 days later to my commander. It was stupid, but at the moment I couldn't think of anything else.	Через 3 дні я повернулася до командира. Це було безглуздо, але тоді я не могла думати ні про що інше.
+The higher ups and the politicians were looking for a scapegoat for the failure of the mission.	Начальство й політики шукали цапа-відбувайла за провал місії.
+So I was the one who was blamed. Then, they took away everything I had. My status, the holy power granted to me...	Тож звинуватили мене. А тоді забрали все, що я мала. Мій статус, даровану мені святу силу...
+I thought I deserved that punishment. After all, why should I have survived when all my comrades died?	Я думала, що заслужила цю кару. Зрештою, чому я мала вижити, коли всі мої товариші загинули?
+It was then that I decided to avenge my friends, and salvage what was left of my sense of honor.	Тоді я й вирішила помститися за друзів і врятувати рештки своєї честі.
+I went back to that place. I fought and I fought, trying to make penance for what I had done wrong...	Я повернулася туди. Я билася й билася, намагаючись спокутувати те, що зробила не так...
+That voice...	Цей голос...
+Isn't this...?	Хіба це не...?
+Are you giving me another chance? But I no longer have a body to fight monsters any longer...	Ви даєте мені ще один шанс? Але в мене вже немає тіла, щоб битися з монстрами...
+Don't worry,	Не хвилюйся,
+I'm with you!	я з тобою!
+You have passed the test, Lowen. I don't have much talk to speak.	Ти пройшла випробування, Lowen. Мені нема що багато казати.
+Have you found the strength to release yourself from the guilt and the pain? I have been waiting for you. Will you accept my invitation to Valhalla?	Ти знайшла сили звільнитися від провини й болю? Я чекала на тебе. Чи приймеш ти моє запрошення до Valhalla?
+Yes, I will follow you.	Так, я піду за вами.
+Um... I'm not Lowen.	Е-е... Я не Lowen.
+^4d4dff We lost our hearts	^4d4dff Ми віддали серця
+to that golden hair	тому золотому волоссю
+and those dazzling eyes.^000000	й тим сліпучим очам.^000000
+It has been	Давно
+a while since	смертний не
+a mortal has	смішив мене
+made me laugh.	так.
+I am speaking to the spirit of the girl that rests within you, the girl to whom you lent your body so that she may learn the truth of the past.	Я звертаюся до духу дівчини, що спочиває в тобі, дівчини, якій ти позичив своє тіло, щоб вона дізналася правду про минуле.
+^4d4dffThe beauty of the stars	^4d4dffКраса зірок
+And those dazzling eyes.^000000	І ті сліпучі очі.^000000
+^3355FFA lot of snow	^3355FFТут на землі
+is heavily piled	лежить багато
+here on the ground.^000000	снігу.^000000
+^3355FFA lot of snow is heavily piled here on the ground.^000000	^3355FFТут на землі лежить багато снігу.^000000
+^3355FFHowever, this particular mound strikes you as curious for some reason.^000000	^3355FFПроте ця купа чомусь здається вам дивною.^000000
+Sweep the snow away with your hand.	Змести сніг рукою.
+Poke the snow with your finger.	Тицьнути в сніг пальцем.
+^3355FFAs you sweep the snow with the palm of your hand, some of the snow melts, revealing a strange puzzle cube. It's multi-faceted, but you can read that each facet is inscribed with a lyric.^000000	^3355FFКоли ви змітаєте сніг долонею, частина снігу тане, відкриваючи дивний кубик-головоломку. Він багатогранний, і на кожній грані викарбувано рядок пісні.^000000
+Adjust the puzzle.	Скласти головоломку.
+Okay, um...	Гаразд, е-е...
+I guess I should	Мабуть, треба
+choose a lyric...	вибрати рядок...
+Wanes in comparison	Блякне порівняно
+To that beautiful hair	З тим гарним волоссям
+All of our hearts	Усі свої серця
+we gave...	ми віддали...
+[Old dwarf]	[Старий гном]
+And why the hell	І якого біса
+did you wake me up?	ти мене розбудив?
+Nothing happened.	Нічого не сталося.
+Did I do something wrong, or is this just a completely ordinary puzzle cube?	Я щось зробив не так, чи це просто звичайний кубик-головоломка?
+This better not	Хоч би це не був
+be just some regular	звичайнісінький
+puzzle cube that someone	кубик-головоломка, що хтось
+just dropped in the snow!	просто впустив у сніг!
+^3355FFYou use your finger to poke the pile of snow. However, you hurt your finger a little bit after hitting something really solid.^000000	^3355FFВи тицяєте пальцем у купу снігу. Проте трохи забиваєте палець об щось дуже тверде.^000000
+- There was a pile of snow under a tree. -	- Під деревом була купа снігу. -
+I've got nothing more to say! Now get out of here! I don't want to be found!	Мені більше нема чого сказати! А тепер забирайся! Я не хочу, щоб мене знайшли!
+What's up, human?	Що таке, людино?
+All of us have awakened.	Ми всі прокинулися.
+I just wanted to say hello.	Я просто хотів привітатися.
+What are materials for Brisingamen?	Які матеріали для Brisingamen?
+Your gesture is appreciated, but I'd rather hide than socialize. I don't want to be found by the crows of Odin!	Ціную твій жест, але я радше сховаюся, ніж спілкуватимуся. Не хочу, щоб мене знайшли ворони Odin!
+Materials for Brisingamen? For the human imitation, the materials are pretty easy to gather...	Матеріали для Brisingamen? Для людської копії матеріали досить легко зібрати...
+The power of weapons used by gods, when they battled demons a thousand years ago, and everything detached from Brisingamen. That's basically what you need.	Сила зброї, якою боги билися з демонами тисячу років тому, і все, що відокремилося від Brisingamen. Ось, власне, що тобі потрібно.
+If you want to create a Brisingamen you will need.....	Якщо хочеш створити Brisingamen, тобі знадобляться.....
+^4d4dffFreya's Jewel	^4d4dffFreya's Jewel
+Drifting Air^000000	Drifting Air^000000
+You might need some gems, like Saphire, Peal, Opal, Curse Ruby, and maybe even some Gold to decorate the necklace.	Можуть знадобитися й самоцвіти, як-от Saphire, Peal, Opal, Curse Ruby, а може, й трохи Gold, щоб прикрасити намисто.
+Although I give freely of my advice, we four dwarves will no longer do smithing work unless it be Freya's command.	Хоч я й щедро даю поради, ми, четверо гномів, більше не куватимемо, хіба що з наказу Freya.
+But I can promise you one thing. Since the four of us have awakened, humans will obtain the Brisingamen for sure.	Але одне можу пообіцяти. Оскільки ми четверо прокинулися, люди неодмінно отримають Brisingamen.
+Leave me	Дай мені
+in peace.	спокій.
+It's been a long time since I've seen the sun! W-wait! You're not...	Я так давно не бачив сонця! С-стривай! Ти ж не...
+Who sent you?!	Хто тебе послав?!
+Loki? Heimdall?	Loki? Heimdall?
+Or was it Freya?	Чи це була Freya?
+No one, it was an accident!	Ніхто, це випадковість!
+It was Valkyrie.	Це була Валькірія.
+Don't even think of lying to me, human! There's no way you could have awoken me without knowing the password! Now, speak!	Навіть не думай мені брехати, людино! Ти ніяк не міг мене розбудити, не знаючи пароля! А тепер кажи!
+Valkyrie told me.	Мені сказала Валькірія.
+It was a coincidence!	Це був збіг!
+Valkyrie...?	Валькірія...?
+Odin's warmonger? What could Odin want, I haven't done anything wrong!	Палійка війни Odin? Чого Odin може хотіти, я ж нічого поганого не зробив!
+^3355FFYou explained everything to Alfrik, who seems to worry about being targeted by Odin.^000000	^3355FFВи все пояснили Alfrik, який, схоже, боїться, що став мішенню Odin.^000000
+So that's it.	Отже, ось у чому річ.
+Seeking out our masterpiece? You humans must desire the power of the gods. Interesting.	Шукаєте наш шедевр? Ви, люди, мабуть, жадаєте сили богів. Цікаво.
+The time for us to revive may actually have come! Alright then, I Alfrik shall cooperate with you humans.	Можливо, справді настав час нам відродитися! Гаразд, я, Alfrik, співпрацюватиму з вами, людьми.
+After all, getting on Odin's good side like this is much better than being tortured by Loki.	Зрештою, здобути так прихильність Odin набагато краще, ніж терпіти катування Loki.
+Now, about the masterpiece we made for Freya. There can only be one in the world.	Тепер про шедевр, який ми зробили для Freya. У світі може бути лише один такий.
+However, that doesn't mean an imitation, with the same power as that godly item, can't be made. Isn't it tempting, the power of a god?	Проте це не означає, що не можна зробити копію з такою ж силою, як у того божественного предмета. Хіба не спокусливо — сила бога?
+First things first. If you want to make the necklace, you must awaken all four of us. Because of Loki's threat, we all hid ourselves in different places.	Насамперед: якщо хочеш зробити намисто, маєш розбудити всіх нас чотирьох. Через загрозу Loki ми всі сховалися в різних місцях.
+Go wake my brothers! Let's see if the Brisingamen can be made once again!	Іди розбуди моїх братів! Подивимося, чи можна знову зробити Brisingamen!
+Now go and wake Dvalin, before the gods and giants can find out!	А тепер іди розбуди Dvalin, поки боги й велетні не дізналися!
+Coincidence?	Збіг?
+Impossible! How dare you lie! Don't ever come back, or the gods will find me!	Неможливо! Як ти смієш брехати! Не повертайся більше, бо боги мене знайдуть!
+...did you just speak of Valkyrie!	...ти щойно сказав про Валькірію!
+That Odin's maiden...that war monger..	Та діва Odin...та палійка війни..
+...I see, Odin must want me.	...Зрозуміло, Odin, мабуть, хоче мене.
+...but...but I haven't done anything wrong.	...але...але я нічого поганого не зробив.
+I haven't!	Не зробив!
+- You explained everything to Alfrik who seemed to fear Odin. -	- Ви все пояснили Alfrik, який, схоже, боїться Odin. -
+Errr...? Was that it?	Е-е...? Тільки й того?
+Do humans desire the power of God?	Люди жадають сили Бога?
+..heheheh....	..хе-хе-хе....
+It's interesting.	Цікаво.
+Besides, you're looking for a thing	До того ж ти шукаєш річ,
+that was made by me and my brothers long time ago.	яку давно зробили я та мої брати.
+....giggle...giggle...giggle...	....хі-хі...хі-хі...хі-хі...
+It may be the time for revive!	Можливо, настав час відродитися!
+...giggle giggle...okay. Good.	...хі-хі...гаразд. Добре.
+I, Alfrik shall cooperate with you humans.	Я, Alfrik, співпрацюватиму з вами, людьми.
+After all, it will be way better than being tortured by Loki or Heimdall.	Зрештою, це буде набагато краще, ніж терпіти катування Loki чи Heimdall.
+Giggle...giggle...giggle...oh by the way...	Хі-хі...хі-хі...хі-хі...о, до речі...
+I don't think that Freya will like my idea...?	Не думаю, що Freya сподобається моя ідея...?
+Giggle...giggle....	Хі-хі...хі-хі....
+Aren't you curious about the Freya's Necklace?	Тобі не цікаве намисто Freya?
+Of course only one Brisingamen exists in the world.	Звісно, у світі існує лише один Brisingamen.
+However, you can create a similar thing	Проте можна створити схожу річ
+...which has the same power as the godly item.	...яка має ту ж силу, що й божественний предмет.
+The power of god...isn't it tempting?	Сила бога...хіба не спокусливо?
+If you want to make the necklace,	Якщо хочеш зробити намисто,
+you must wake up all of us.	маєш розбудити всіх нас.
+....I hate Loki and Odin...	....Я ненавиджу Loki й Odin...
+My brothers were put into sleep	Моїх братів приспали
+in seperate places.	в різних місцях.
+Freaking Heimdall...	Клятий Heimdall...
+We could not win over the smart and fast guy.	Ми не могли здолати того розумного й швидкого типа.
+Go wake my brothers!	Іди розбуди моїх братів!
+Let's see if we can bring up the Brisingamen	Подивимося, чи зможемо ми знову
+once again!	створити Brisingamen!
+Now, before gods and giants get to know about it, go wake Dvalin!	А тепер, поки боги й велетні не дізналися, іди розбуди Dvalin!
+I told you go wake Dvalin!	Я ж казав тобі йти будити Dvalin!
+Where is he?	Де він?
+Tell me more about Brisingamen.	Розкажи більше про Brisingamen.
+Ah. Right.	А. Точно.
+I forgot to tell you. Poor Dvalin. Now, where was it?	Я забув тобі сказати. Бідолашний Dvalin. То де ж це було?
+We were afraid that Odin and Heimdall would punish us because, well, in their eyes we disgraced the goddess.	Ми боялися, що Odin і Heimdall покарають нас, бо, ну, на їхню думку, ми зганьбили богиню.
+Oh course, they never would have been angered if it weren't for Loki's trickery.	Звісно, вони б ніколи не розгнівалися, якби не підступи Loki.
+We loved Freya so much that we decided to hide ourselves beneath the path that she walked. To be as close to any trace of her as we could.	Ми так любили Freya, що вирішили сховатися під стежкою, якою вона ходила. Щоб бути якомога ближче до будь-якого її сліду.
+Brisingamen is our masterpiece, a necklace we forged for Freya. Even if we tried making it again, I doubt it would be as good.	Brisingamen — наш шедевр, намисто, яке ми викували для Freya. Навіть якби ми спробували зробити його знову, сумніваюся, що вийшло б так само добре.
+It looked perfect on Freya. Very difficult to create jewelry that actually enhances the attractiveness of the goddess of beauty.	На Freya воно виглядало ідеально. Дуже важко створити прикрасу, що справді підкреслює чари богині краси.
+Perhaps our greatest reward was that beautiful smile of satisfaction she gave us when that we gave her that necklace. We loved her so.	Мабуть, найбільшою нашою нагородою була та прекрасна задоволена усмішка, яку вона подарувала нам, коли ми віддали їй намисто. Ми так її любили.
+Is it that wrong for dwarves to love a goddess? Perhaps we were punished because the gods, even Odin, loved her as well.	Хіба так погано, що гноми люблять богиню? Може, нас покарали, бо боги, навіть Odin, теж її любили.
+In any case, we've never seen the true Brisingamen again. But something very similar to it can be created...	Хай там як, справжнього Brisingamen ми більше не бачили. Але можна створити щось дуже схоже...
+You'll need materials that have been graced by the goddess' presense. Traces of the goddess in the earth, water and the wind.	Тобі знадобляться матеріали, яких торкнулася присутність богині. Сліди богині в землі, воді й вітрі.
+And if the Brisingamen is recreated, the power of a god will be in the hands of a human. That human could be you!	І якщо Brisingamen відтворять, сила бога опиниться в руках людини. Тією людиною можеш бути ти!
+Will you please!	Будь ласка!
+Get lost before Loki and Heimdall find out I've awakened! Now hurry, find Dvalin, and wake him up!	Забирайся, поки Loki й Heimdall не дізналися, що я прокинувся! А тепер мерщій знайди Dvalin і розбуди його!
+Oh, finally all of us have awakened! Now, the power of the goddess can be retrieved from the earth, water and the wind!	О, нарешті ми всі прокинулися! Тепер силу богині можна повернути із землі, води й вітру!
+This should be interesting!	Це має бути цікаво!
+I've got no business with you.	У мене з тобою немає справ.
+^3355FFIt's just an ordinary rock.^000000	^3355FFЦе просто звичайний камінь.^000000
+^3355FFIt's just an ordinary rock underneath the shadow of a tree. But on closer inspection, you notice that the moss on top of the rock looks perfectly flat.^000000	^3355FFЦе просто звичайний камінь у тіні дерева. Але, придивившись, ви помічаєте, що мох на камені ідеально рівний.^000000
+Step on it.	Наступити на нього.
+Sweep the surface.	Змести з поверхні.
+Scratch the surface.	Пошкрябати поверхню.
+Kick it.	Копнути його.
+^3355FFYou gingerly place your foot on the top of the stone. The entire rock suddenly swings downward into the ground, and you fall downward...^000000	^3355FFВи обережно ставите ногу на верх каменя. Увесь камінь раптом провалюється в землю, і ви падаєте вниз...^000000
+^3355FFAs you sweep away the moss with your hand, you scratch your palm from the sharp edges of the rock.^000000	^3355FFЗмітаючи мох рукою, ви дряпаєте долоню об гострі краї каменя.^000000
+I'm bleeding!	У мене кров!
+But why didn't anything else happen?!	Але чому більше нічого не сталося?!
+This rock had	Хоч би цей камінь
+better be one of	виявився одним із
+those secret rocks!	тих таємних каменів!
+Or else...!	Бо інакше...!
+^3355FFYou scratch away at the moss, and feel that the surface of the rock has even recesses.	^3355FFВи зішкрябуєте мох і відчуваєте, що поверхня каменя має рівні заглибини.
+^3355FFAfter peeling off the moss, a series of tiles, etched with faint words, are revealed on top of the rock.^000000	^3355FFЗнявши мох, ви бачите на камені ряд плиток із ледь помітними словами.^000000
+^3355FFThese tiles could be moved around, like in a puzzle.^000000	^3355FFЦі плитки можна пересувати, як у головоломці.^000000
+Another puzzle?	Ще одна головоломка?
+This was just like when I had to give Alfrik's password. Okay, let me see...	Це як тоді, коли треба було назвати пароль Alfrik. Гаразд, подивімося...
+[Dvalin]	[Dvalin]
+Alfrik?	Alfrik?
+Is that you?	Це ти?
+Aaaack!	А-а-а-ах!
+^3355FFJust a normal rock, covered in moss.^000000	^3355FFПросто звичайний камінь, укритий мохом.^000000
+A human?	Людина?
+You woke me up?	Це ти мене розбудив?
+Hmm... And you'd be acting pretty pushy right about now if you were acting on behalf of a god. What could you want...?	Хм... А ти поводився б досить нахабно, якби діяв від імені бога. Чого ж ти можеш хотіти...?
+It makes sense that you want a replica of Brisingamen for its power. But remember, we originally made Brisingamen as a necklace fit for a goddess.	Зрозуміло, що ти хочеш копію Brisingamen заради її сили. Але пам'ятай: спершу ми зробили Brisingamen як намисто, гідне богині.
+Some might say that we seduced Freya with the necklace, but we really loved her with all of our hearts.	Дехто скаже, що ми спокусили Freya намистом, але ми справді любили її всім серцем.
+Wah, it's not Alfrik?	Ой, це не Alfrik?
+Who are you to wake Dvalin?	Хто ти такий, щоб будити Dvalin?
+Tell me right now, or I am gonna kick your ass!	Кажи негайно, бо надаю тобі стусанів!
+Help!	Рятуйте!
+Alfrik sent me to wake you up!	Мене прислав Alfrik, щоб тебе розбудити!
+I don't know what the hell you're doing here, but leave!	Не знаю, якого біса ти тут робиш, але йди геть!
+Did you just say Alfrik sent you? How do you know my brother?!	Ти сказав, тебе прислав Alfrik? Звідки ти знаєш мого брата?!
+Brisingamen?! Then, that means we could meet Freya again?!	Brisingamen?! Отже, ми могли б знову зустріти Freya?!
+I'm afraid not. Or, at least, that's not why I'm here.	Боюся, що ні. Принаймні я тут не через це.
+Okay. I understand. Sorry, I was just hoping you were a herald of Freya.	Гаразд. Розумію. Вибач, я просто сподівався, що ти вісник Freya.
+So, an imitation of Brisingamen. Even if it's not the original, I'm sure it can possess power comparable to the original. Yes...	Отже, копія Brisingamen. Хоч це й не оригінал, певен, вона може мати силу, порівнянну з оригіналом. Так...
+It's no use trying to predict the future, but I can't help but wonder what would mankind do with the power of the gods?	Марно намагатися передбачити майбутнє, але я не можу не думати, що людство робитиме із силою богів?
+If my brother Alfrik already approved of you, then I'll help you out. I'll tell you how to wake my brother Berling.	Якщо мій брат Alfrik уже тебе схвалив, я допоможу. Розповім, як розбудити мого брата Berling.
+We hid ourselves near traces of Freya. The path where I am staying is one that my goddess has walked through.	Ми сховалися біля слідів Freya. Стежка, де я перебуваю, — та, якою пройшла моя богиня.
+The air that quietly drifts here holds her fragrant scent. You can use this wind to borrow her power.	Повітря, що тихо віє тут, зберігає її пахощі. Цим вітром можна запозичити її силу.
+Aside from Freya, I have no special love for the gods or giants. But I am intrigued by you humans. Your race is one of both love and hatred, life and destruction.	Окрім Freya, я не маю особливої любові ні до богів, ні до велетнів. Але ви, люди, мене інтригуєте. Ваш рід — це і любов, і ненависть, і життя, і руйнування.
+Go now and seek Berling. He is sleeping near a river connect to Mount Mjolnir. Travel West to find the river were Freya's Teardrops have fallen.	Іди тепер і шукай Berling. Він спить біля річки, пов'язаної з горою Mjolnir. Іди на захід, щоб знайти річку, куди впали сльози Freya.
+If the phantom of water gives you a question, answer it. The answer is the punishment that Odin gave to our goddess.	Якщо водяний фантом поставить тобі питання, відповідай. Відповідь — кара, яку Odin дав нашій богині.
+Until thousands of Valkyries filled up Valhala, they had to repeatedly live, die, then be reborn the next day only to die again.	Доки тисячі Валькірій не заповнили Valhala, їм доводилося знову й знову жити, гинути, а потім відроджуватися наступного дня, щоб знову загинути.
+Think about who they were. That's all I can tell you.	Подумай, ким вони були. Більше нічого сказати не можу.
+Somehow, I know you are the one who can answer the question. Hahahaha!	Чомусь я знаю, що саме ти зможеш відповісти на питання. Ха-ха-ха-ха!
+Why do you keep calling me? I did everything I can do for you. I even gave you the key of the question.	Чого ти мене все кличеш? Я зробив для тебе все, що міг. Я навіть дав тобі ключ до питання.
+From now on, it's all up to you. Now, go wake Berling...	Відтепер усе залежить від тебе. А тепер іди розбуди Berling...
+Alfrik: confirmed.	Alfrik: підтверджено.
+Dvalin: confirmed.	Dvalin: підтверджено.
+Odin punished beautiful Freya, and made her curse humans with her powers.	Odin покарав прекрасну Freya й змусив її проклясти людей своєю силою.
+Freya cursed many human beings to repeatedly die and be reborn in an eternal battle.	Freya прокляла багатьох людей знову й знову гинути й відроджуватися у вічній битві.
+How many are they?	Скільки їх?
+Failed.	Невдача.
+...Confirmed.	...Підтверджено.
+Shutting down barrier. Initiating summoning.	Вимкнення бар'єра. Початок виклику.
+^333333*Gasp--!*^000000	^333333*Хап--!*^000000
+Thought I was gonna drown to death! Who woke me up?	Думав, що потону! Хто мене розбудив?
+You're the one that's awakened us? Hahaha, perhaps that's a sign we may see Freya again! Hahahaha!	Це ти нас розбудив? Ха-ха-ха, може, це знак, що ми знову побачимо Freya! Ха-ха-ха-ха!
+We are indebted to you for reviving us. Okay, I know what you want, and will help you obtain the power of the gods.	Ми в боргу перед тобою за те, що ти нас відродив. Гаразд, я знаю, чого ти хочеш, і допоможу тобі здобути силу богів.
+What the...? It's a human?! What do you want? Wh-who are you?	Що за...? Це людина?! Чого тобі треба? Х-хто ти?
+Dvalin wants you to wake up!	Dvalin хоче, щоб ти прокинувся!
+Tell me who you are first!	Спершу скажи, хто ти!
+Dvalin?! You mean my brother! But he can only be revived if Alfrik is revived. What happened?	Dvalin?! Мій брат! Але його можна відродити, лише якщо відродили Alfrik. Що сталося?
+Umm... Let me explain...	Е-е... Дай поясню...
+...So if I guess I need to wake up all four of you dwarves so that Brisingamen, which holds Freya's power, can be made again.	...Отже, мені треба розбудити всіх вас чотирьох гномів, щоб знову зробити Brisingamen, що містить силу Freya.
+Oh! Say that name once again! Freya, the goddess who took my body and soul! Did you just say you want to make her necklace?	О! Скажи це ім'я ще раз! Freya, богиня, що забрала моє тіло й душу! Ти щойно сказав, що хочеш зробити її намисто?
+Hahahaha, stop joking around. The Brisingamen is a one of a kind masterpiece!	Ха-ха-ха-ха, годі жартувати. Brisingamen — єдиний у своєму роді шедевр!
+I don't mean the original one, but...	Я не про оригінал, а...
+Ah, now I see! You want a replica that has roughly the same power. A Brisingamen used by humans!	А, тепер зрозумів! Ти хочеш копію з приблизно такою ж силою. Brisingamen для людей!
+I, on the other hand, do not desire power. If would be happy to own but a strand of her hair.	А я, навпаки, не жадаю сили. Я був би щасливий мати хоч пасмо її волосся.
+Oh Freya... The more of her beauty exists in this world, the happier I'll be. I'm more than willing to help you recreate this memento of Freya.	О Freya... Що більше її краси у світі, то щасливіший я буду. Я більш ніж охоче допоможу тобі відтворити цю пам'ятку про Freya.
+Now, please go and find the last one of my brothers! Poor Grer, perhaps he is still digging silver in that mine for her...	А тепер, будь ласка, іди знайди останнього з моїх братів! Бідолашний Grer, може, він досі видобуває срібло для неї в тій шахті...
+Go and find Grer. I will give you Freya's golden teardrop, but he might have revived on his own...	Іди знайди Grer. Я дам тобі золоту сльозу Freya, але він, можливо, уже відродився сам...
+If he doesn't trust you, sing this song. You must remember each and every word...	Якщо він тобі не повірить, заспівай цю пісню. Ти маєш запам'ятати кожне слово...
+Memorize all five lines of this song exactly. Now take this golden teardrop and please seek out Grer.	Запам'ятай точно всі п'ять рядків цієї пісні. А тепер візьми цю золоту сльозу й, будь ласка, знайди Grer.
+Where the hell did you come from? I am Berling the greatest dwarf in ages! I regret to tell you this, but I do not have a name to introduce to such an ill-bred lad like you!	Звідки ти, в біса, узявся? Я Berling, найвеличніший гном століть! Шкода казати, але для такого невихованого хлопця, як ти, у мене немає імені!
+Heh, you just said you're Berling...	Хе, ти щойно сказав, що ти Berling...
+Baaaaahhh! Quiet you! Mind your own business!	Ба-а-а-ах! Мовчи! Не пхай носа не у свою справу!
+Did you already forget the lyrics? Let me tell them to you again, so don't forget this time.	Ти вже забув слова? Скажу їх тобі ще раз, тож цього разу не забувай.
+Bah, no way out.	Ба, виходу немає.
+What!	Що!
+- A charcoal was dropped from the sky' -	- З неба впав вуглик' -
+- with a voice, 'Show me!'. -	- з голосом: 'Покажи!'. -
+- Let's scribble...-	- Нашкрябаймо...-
+Let's see. Um, that song. What was the first line...?	Подивімося. Е-е, та пісня. Який там був перший рядок...?
+Then...ummm.. The second line?	Тоді...е-е.. Другий рядок?
+Now, what was the third line...?	А який був третій рядок...?
+Now, the fourth line after that...	Тепер четвертий рядок після нього...
+Alright, now for the last line...	Гаразд, тепер останній рядок...
+Alright, let's give it a try.	Гаразд, спробуймо.
+Wha--? Berling did send you!	Що--? Тебе таки прислав Berling!
+Bah! I knew it! I can't trust you!	Ба! Я так і знав! Тобі не можна вірити!
+^3355FFYou found a hole filled with some clod and a lump of coal.^000000	^3355FFВи знайшли яму, повну грудок землі й шматка вугілля.^000000
+Beh, no way out.	Бе, виходу немає.
+[Male Voice] Don't come any closer! How the hell do I feel Freya's presense on you? Tell me who you are!	[Чоловічий голос] Не підходь ближче! Чому, в біса, я відчуваю від тебе присутність Freya? Кажи, хто ти!
+I am sent by Berling.	Мене прислав Berling.
+Wah, you freaked me out!	Ой, ти мене налякав!
+[Male Voice] Lies! Lies! Prove it! Prove yourself!	[Чоловічий голос] Брехня! Брехня! Доведи! Доведи себе!
+[Male Voice] Get out of here!	[Чоловічий голос] Забирайся звідси!
+[Male Voice] Prove it! Otherwise, leave me alone and let me mine silver. Silver...! Heh heh heh...	[Чоловічий голос] Доведи! Інакше дай мені спокій і дай добувати срібло. Срібло...! Хе-хе-хе...
+As we promised, Brisingamen will appear in front of human's eyes. But until then, I shall make jewelry of silver. Mwahahaha~	Як ми й обіцяли, Brisingamen з'явиться людським очам. Але доти я робитиму прикраси зі срібла. Муа-ха-ха-ха~
+My name is Grer. I should have been the last one to be awakened. Now I see that I haven't mined as much silver as I may need.	Мене звати Grer. Мене мали розбудити останнім. Тепер бачу, що я добув не стільки срібла, скільки може знадобитися.
+You might think gold would better suit a goddess, but no. Silver is what makes her golden hair more beautiful.	Ти, може, думаєш, що богині краще пасує золото, але ні. Саме срібло робить її золоте волосся ще гарнішим.
+Human, you must planned something fun. Hmm? You didn't plan anything at all? No matter.	Людино, ти, мабуть, задумав щось цікаве. Хм? Нічого не задумував? Байдуже.
+Now that we're revived, there's a good chance that we may see her again. I don't really mind anything else.	Тепер, коли ми відродилися, є добрий шанс, що ми знову її побачимо. Решта мені байдужа.
+I want her spirit and scent to fill this world. I don't want Odin or Heimdall to know our plan.	Я хочу, щоб її дух і пахощі сповнили цей світ. Не хочу, щоб Odin чи Heimdall дізналися про наш план.
+Now, this doesn't mean that I prefer humans over gods or giants, but if it's for Freya, I'll do anything.	Це не означає, що я віддаю перевагу людям над богами чи велетнями, але заради Freya я зроблю будь-що.
+Anyway, now my brothers have been revived. For that, I give you my thanks. Someday, you will have the power to challenge the gods.	Хай там як, тепер мої брати відродилися. За це я тобі дякую. Колись у тебе буде сила кинути виклик богам.
+Now, I need to go back to my business. You'll need a silver ornament for the necklace, so I'll continue to mine silver.	А тепер мені треба повертатися до справ. Для намиста тобі знадобиться срібна прикраса, тож я далі добуватиму срібло.
+I shall be working hard to make the most beautiful ornament in the world.	Я старанно працюватиму, щоб зробити найкрасивішу прикрасу у світі.
+Okay, you may go back now! Farewell.	Гаразд, тепер можеш іти! Прощавай.
