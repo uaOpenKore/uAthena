@@ -91557,3 +91557,303 @@ Guild may have killed the	міг убити
 princes. Just in case, I'm	принців. Про всяк випадок я
 going to send a spy. Keep	пошлю шпигуна. Тримай
 that information secret.	цю інформацію в таємниці.
+So yes. You didn't learn	Тож так. Ти нічого від нас
+or hear anything from us,	не дізнавався й не чув,
+and you don't know anything	і нічого не знаєш
+about the royal family's curse.	про прокляття королівської родини.
+From here on, Father Bamph	Відтепер отець Бамф
+and I will handle this issue.	і я займемося цією справою.
+I've never seen Father	Я ніколи не бачив отця
+Bamph this way before, but	Бамфа таким, але
+I can understand how he feels.	розумію, що він відчуває.
+As one of the leaders of this	Як один із керівників цієї
+church, he feels responsible	церкви, він відчуває відповідальність
+for these princes' deaths.	за смерть цих принців.
+I'm sure he'll feel	Певен, за кілька днів
+better in a few days,	йому покращає,
+but right now, he's in no	але зараз він не
+condition to compile the	в змозі впорядкувати
+valuable info that you've	цінну інформацію, яку ти
+provided, so I'll do it.	надав, тож це зроблю я.
+Personally, I feel that	Особисто я вважаю, що
+what happened was tragic,	те, що сталося, трагічно,
+but it should be avenged.	але за це слід помститися.
+Perhaps that why I've held	Можливо, тому я й тримав
+a grudge against Imbullea	зло на Імбуллею
+for all this time. Anyway...	весь цей час. Хай там як...
+Although we can't	Хоча ми не можемо
+acknowledge it publicly,	визнати це публічно,
+on behalf of the Prontera	від імені Церкви
+Church, I want to thank	Prontera я хочу подякувати
+No one can know light	Ніхто не пізнає світла,
+without experiencing	не зазнавши
+darkness. Peace has	темряви. Мир не має
+no meaning until it is	сенсу, доки його
+contrasted with chaos.	не протиставлено хаосу.
+Religion becomes even	Релігія стає ще
+more important during times	важливішою в часи
+of chaos, and times of need.	хаосу й скрути.
+I must remain calm, especially	Я мушу зберігати спокій, особливо
+when Father Bamph feels so bad about this whole incident...	коли отцю Бамфу так тяжко через усю цю подію...
+Please observe	Будь ласка, дотримуйтеся
+silence within the	тиші в
+Priest Room. Thank	Кімнаті жерців. Дякуємо
+you for cooperating.	за співпрацю.
+head back upstairs?	повернутися нагору?
+and investigate this as	і розслідуй це
+thoroughly as you can.	якомога ретельніше.
+There are the bodies	Ось тіла
+of the Gaebolg princes	принців Gaebolg,
+that were killed during	що загинули під час
+the exorcism. Please take	екзорцизму. Будь ласка,
+a look at the body to the left.	огляньте тіло ліворуч.
+Please take a look	Будь ласка, огляньте
+at the body to the	тіло
+far left, the first prince.	крайнє ліворуч, першого принца.
+That weird mark looked	Та дивна позначка схожа
+just like snake scales.	на зміїну луску.
+Is... Is that the mark left	Це... Це слід,
+behind by Jormungand's curse?	залишений прокляттям Йормунганда?
+Now, let's examine the	Тепер огляньмо
+body of the second prince,	тіло другого принца,
+located in the middle.	що посередині.
+Now we should	Тепер нам слід
+examine the third prince.	оглянути третього принца.
+Do you have a ^3131FFYellow	У тебе є ^3131FFYellow
+Gemstone^000000 and ^3131FFGreen Potion^000000	Gemstone^000000 і ^3131FFGreen Potion^000000
+ready? If so, you should begin	напоготові? Якщо так, почни
+testing on the body of the third prince before the others.	перевірку з тіла третього принца, а потім інших.
+The mark disappeared?	Позначка зникла?
+Oh, this is just horrible!	О, це просто жахливо!
+That would mean that poison	Це означає, що отруту
+was used to murder the other	використали, щоб убити інших
+princes! I almost... can't...	принців! Я майже... не можу...
+I... I need some time	Мені... Мені треба трохи часу,
+to recover from the shock	щоб оговтатися від шоку
+and to think about all of	й ретельно все
+this carefully. For now,	обміркувати. Поки що
+let's go back upstairs.	повернімося нагору.
+We've disturbed the	Ми досить потривожили
+bodies of these poor	тіла цих бідних
+souls enough. We should	душ. Нам слід
+go back upstairs now...	повернутися нагору...
+This is the body of	Це тіло
+the king's first son, the	першого сина короля,
+crown prince. Just as it has	кронпринца. Як і
+happened for generations,	бувало поколіннями,
+the curse took the life of	прокляття забрало життя
+the first born prince...	первістка-принца...
+^3355FFBeneath one of the	^3355FFПід одним із
+prince's sleeves, you	рукавів принца ти
+notice a dark mark. Upon	помічаєш темну позначку.
+pulling up the sleeve, you	Піднявши рукав, ти
+note that the mark resembles	бачиш, що позначка нагадує
+the scales of a serpent.^000000	зміїну луску.^000000
+^3355FFYou poured a little bit	^3355FFТи налив трохи
+of the solution made from	розчину з
+Yellow Gemstone and Green	Yellow Gemstone і Green
+Potion on the mark on the skin.	Potion на позначку на шкірі.
+You waited a while, but there was no reaction from the solution.^000000	Ти почекав, але розчин ніяк не зреагував.^000000
+This is the body of the	Це тіло
+second prince. The curse	другого принца. Прокляття
+is only supposed to kill	мало вбивати лише
+the firstborn prince, but	первістка-принца, але
+all three princes of this	загинули всі три принци цього
+generation were killed...	покоління...
+Despite our great efforts	Попри всі наші зусилля
+to exorcise this powerful	вигнати це могутнє
+curse, we all failed. Those	прокляття, ми зазнали невдачі. Причетні
+involved have begun to believe	почали вірити,
+that Odin may have abandoned us... 	що Одін, можливо, нас покинув... 
+^3355FFYou examine the body of	^3355FFТи оглядаєш тіло
+the second prince and notice	другого принца й помічаєш,
+that the scale marks on his	що лускаті позначки на його
+skin are fainter, and slightly	шкірі блідіші й трохи
+different in color, than the	іншого кольору, ніж
+marks on the first prince.^000000	позначки на першому принці.^000000
+Father Bamph...!	Отче Бамф...!
+Look, these marks are	Гляньте, ці позначки
+different on the second	на другому принці інші,
+prince than on the first	ніж на першому!
+prince! See? They're different	Бачите? Вони відрізняються
+in darkness and coloration.	темністю й кольором.
+Goodness, you're right!	Боже, твоя правда!
+How did we overlook this?	Як ми це пропустили?
+Hm, this supports the idea	Гм, це підтверджує думку,
+that a conspiracy may be	що тут може бути
+involved. Let's go check	змова. Ходімо оглянемо
+the body of the third prince.	тіло третього принца.
+^3355FFYou poured a little of the	^3355FFТи налив трохи
+solution made from Green	розчину з Green
+Potion and Yellow Gemstone	Potion і Yellow Gemstone
+on the body's scale marks. The	на лускаті позначки на тілі.
+scale marks grow fainter and	Позначки блякнуть,
+the solution bubbles on contact. 	а розчин піниться від дотику. 
+^3355FFYou and Father Bamph	^3355FFТи й отець Бамф
+hurriedly inspect the third	квапливо оглядаєте тіло третього
+prince's body and find that the	принца й бачите, що
+scale marks on his skin are	лускаті позначки на його шкірі
+a little darker than the marks	трохи темніші за позначки
+on the second prince's skin.^000000	на шкірі другого принца.^000000
+This is very suspicious...	Це дуже підозріло...
+The deaths of the second and	Смерті другого й
+third princes might have been	третього принців могли бути
+caused by murder, rather than	спричинені вбивством, а не
+the curse. However, what could	прокляттям. Однак чим
+possibly be used to kill them?	їх могли вбити?
+A weapon!	Зброєю!
+Poison!	Отрутою!
+Hmm... But none of the	Гм... Але на жодному
+bodies had any wounds	тілі не було ран
+or scarring. If that were the	чи шрамів. Якби так
+case, I'm sure the king would	було, певен, король
+have declared war on someone.	уже б комусь оголосив війну.
+It couldn't have been a weapon.	Це не могла бути зброя.
+Poison...?	Отрута...?
+Oh dear! No one in the	Ох, леле! Ніхто в
+Prontera Church would know	Церкві Prontera не знає
+the first thing about that. But	про це й найпростішого. Але
+maybe poison was used.	можливо, отруту таки використали.
+How can we find out for sure?	Як нам дізнатися напевно?
+I say, you go straight to	Кажу вам, ідіть просто до
+the experts. Someone in the	фахівців. Хтось у
+^FF0000Assassin Guild in Morroc^000000	^FF0000Гільдії Assassin у Morroc^000000
+ought to know. I hear they	має знати. Кажуть, вони
+can make poison that can kill	можуть зробити отруту, що вбиває
+a man with just one drop!	людину однією краплею!
+Ah, that's a good idea!	А, добра думка!
+Hmm, but first, let's go	Гм, але спершу ходімо
+continue this conversation	продовжимо цю розмову
+outside, shall we? I'd prefer	надворі, гаразд? Не хотів би
+not to disturb these bodies...	тривожити ці тіла...
+^3355FFYou open a bottle of	^3355FFТи відкорковуєш пляшку
+Green Potion and insert a	Green Potion і кидаєш туди
+Yellow Gemstone. The gem	Yellow Gemstone. Камінь
+quickly dissolves, conveniently	швидко розчиняється, утворюючи
+forming a solution to test for the presense of poison. You pour	розчин для перевірки на отруту. Ти виливаєш
+it on the prince's scale marks.^000000	його на лускаті позначки принца.^000000
+^3355FF*Pssssssssh*^000000	^3355FF*Пш-ш-ш-ш-ш-ш*^000000
+^3355FFThe solution bubbles	^3355FFРозчин піниться,
+once it touches the skin,	щойно торкається шкіри,
+and the serpent scale marks	а зміїні лускаті позначки
+on the prince's body slowly	на тілі принца поволі
+fade until they disappear.^000000	блякнуть, доки не зникають.^000000
+^3355FFYou'll need to have	^3355FFТобі знадобляться
+a Green Potion and	Green Potion і
+a Yellow Gemstone in	Yellow Gemstone,
+order to test and confirm	щоб перевірити й підтвердити,
+whether poison killed the	чи вбила отрута
+second and third princes.^000000	другого й третього принців.^000000
+^3355FFThe serpent scale marks	^3355FFЗміїні лускаті позначки
+on this prince's body have	на тілі цього принца
+vanished after you applied	зникли після того, як ти наніс
+the Green Potion and Yellow	розчин Green Potion і Yellow
+Gemstone solution to the skin.^000000	Gemstone на шкіру.^000000
+a poison specialist.	фахівець з отрут.
+I'm investigating	Я розслідую
+something for the	дещо для
+Prontera Church,	Церкви Prontera,
+possibly a murder.	можливо, вбивство.
+[Assassin Guildsman	[Член Гільдії Assassin
+I will only tell this	Скажу тобі це
+to you one time.	лише раз.
+There is an	На 7 годину
+Assassin's Private Pub	від центру Morroc
+in the 7 o'clock direction	є Приватний паб Assassin.
+in Morroc. Go find someone	Знайди всередині
+named ^3131FFMarjana^000000 inside.	когось на ім'я ^3131FFМарджана^000000.
+No. That look in	Ні. Цей погляд
+your eyes. I'm sure	у твоїх очах. Певен,
+there is a reason that	є причина, з якої
+you have come here...	ти прийшов сюди...
+It's very dry and	Сьогодні дуже сухо й
+windy today. I like this	вітряно. Мені подобається така
+weather. It feels like it	погода. Здається, вона
+perfectly matches the soul	ідеально пасує до душі
+of a true Assassin, the loner	справжнього Assassin, самітника,
+that hides in the shadows.	що ховається в тіні.
+What business brings	Яка справа привела
+you here? I'm giving	тебе сюди? Даю
+you 4 minutes to speak	тобі 4 хвилини на розмову
+with me, so be direct.	зі мною, тож кажи прямо.
+I want to learn	Я хочу дізнатися
+more about poison	більше про отрути
+and confirm if it was	й підтвердити, чи її
+used to kill someone.	використали, щоб когось убити.
+Poison? You've come	Отрута? Ти прийшов
+to just the right person.	саме до того, хто потрібен.
+If I don't know the answer,	Якщо я не знаю відповіді,
+I doubt you'll find anyone	сумніваюся, що знайдеш когось
+else that would. Ask away.	іншого, хто знає. Питай.
+Is it true that an	Це правда, що
+Assassin's poison	отрута Assassin
+can be so powerful,	може бути така сильна,
+that just one drop	що одна крапля
+can kill a person?	вбиває людину?
+It's true that such powerful	Так, така сильна отрута
+poison exists, but such deadly	існує, але такою смертельною
+poison is usually only used by	отрутою зазвичай користуються лише
+Assassin Crosses. Generally,	Assassin Cross. Загалом
+normal Assassins use poisons	звичайні Assassin використовують отрути,
+that are much less potent.	значно слабші.
+Alright. Can you make	Гаразд. Чи можете ви зробити
+a poison that leaves a	отруту, що залишає
+specific mark on the body?	певну позначку на тілі?
+Sure. There's all kinds of	Звісно. Існує безліч
+poisons that exist that I'm	отрут, яких ти,
+sure you can't even imagine.	певно, навіть уявити не можеш.
+However, poisons that leave	Однак отрутами, що залишають
+specific marks are difficult to	певні позначки, важко
+use, and few can handle them.	користуватися, і мало хто з ними впорається.
+The types of marks	Вид позначок,
+that are left behind all	що залишаються, повністю
+depend on the materials	залежить від матеріалів,
+used to create the poison.	з яких зроблено отруту.
+Since some materials are	Оскільки деякі матеріали
+exclusive to certain areas...	бувають лише в певних місцях...
+Well, the type of mark	Що ж, вид позначки,
+that was left behind could	що залишилася, може
+actually serve as some kind	стати своєрідною
+of clue. What was the mark	зачіпкою. Яка була позначка
+on the victim's body?	на тілі жертви?
+We're not sure if	Ми ще не певні,
+poison was used yet,	чи використали отруту,
+but there are marks that	але на тілах
+look like snake scales	є позначки, схожі
+left on the bodies.	на зміїну луску.
+Hmm. You know, if I had	Гм. Знаєш, якби мені
+to guess, I would say that	довелося вгадувати, я б сказала, що
+poison was probably used.	отруту, мабуть, використали.
+But the poison would have	Але отрута мала б
+to originate from outside of	походити з-за меж
+the Rune-Midgarts Kingdom...	Королівства Rune-Midgarts...
+The materials used to	Матеріалів, з яких
+make those snake scale	роблять такі зміїні
+marks... Some of them can't	позначки... Деяких навіть
+even be found here on the	не знайти тут, на
+We're running out of time.	Час спливає.
+Listen, you can confirm whether	Слухай, підтвердити, чи
+poison was used to kill someone	когось убили отрутою, можна,
+by mixing a Yellow Gemstone with a Green Potion, and sprinkling	змішавши Yellow Gemstone із Green Potion і побризкавши
+the solution on the body.	розчином тіло.
+If poison was used, the	Якщо використали отруту,
+solution with react with	розчин зреагує з
+the body. But this method	тілом. Але цей спосіб
+won't work if too much time	не спрацює, якщо від убивства
+has passed after the murder.	минуло надто багато часу.
+You better try this soon...	Краще спробуй це якнайшвидше...
+Hm. I'd better review	Гм. Краще переглянути
+the facts I've learned so	факти, які я дізнався,
+that I can better focus on	щоб краще зосередитися на
+this investigation. Let's see~	цьому розслідуванні. Подивимося~
+Long ago, the giant serpent	Давним-давно велетенський змій
+Jormungand threatened mankind.	Йормунганд загрожував людству.
+7 warriors defeated Jormungand, led by Tristram III of the Gaebolg	7 воїнів на чолі з Трістрамом III із родини Gaebolg перемогли Йормунганда,
+family, but Jormungand cursed the Gaebolg bloodline in its defeat.	але Йормунганд, зазнавши поразки, прокляв рід Gaebolg.
+Ever since, the curse kills	Відтоді прокляття вбиває
+the first born prince of the	первістка-принца
+Gaebolg family at an early age.	родини Gaebolg замолоду.
+However, all of the princes of	Однак усі принци
+this generation were killed.	цього покоління загинули.
+According to what I've	Згідно з тим, що я
+learned from that assassin,	дізнався від тієї асасинки,
