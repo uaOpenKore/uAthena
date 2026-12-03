@@ -84957,3 +84957,303 @@ and learning new things.	й пізнаючи нове.
 -^ff0000 anything 500 weight or more into^000000-	-^ff0000 нічого вагою 500 і більше,^000000-
 -^ff0000 your invenory and^000000-	-^ff0000 і повертайся^000000-
 -^ff0000 return to me.^000000-	-^ff0000 до мене.^000000-
+I'll teach you all I know for:	Я навчу тебе всього, що знаю, за:
+Work hard, because world	Працюй старанно, бо світ
+is not to be underestimated.	не можна недооцінювати.
+Trying and pushing to your	Пробувати й випробовувати свої
+limits is never a bad thing.	межі — ніколи не погано.
+Back when I was your age,	Коли я був у твоєму віці,
+I dived and threw myself	я кидався й ринувся
+in face of danger.	назустріч небезпеці.
+Then use it well.	Тоді користуйся на здоров'я.
+[Soarer]	[Ширяльник]
+^5533FF 3 Glass Beads,	^5533FF 3 Glass Beads,
+ 1 One Carat Diamond,	 1 One Carat Diamond,
+ 5 Shells,^000000	 5 Shells,^000000
+ and ^5533FF1 Solid shell^000000.	 and ^5533FF1 Solid shell^000000.
+~ several hours later ~	~ кілька годин по тому ~
+- ^3355FF7 Pearls,	- ^3355FF7 Pearls,
+- 1 Banana juice,	- 1 Banana juice,
+- 50 Mushroom spores^000000.	- 50 Mushroom spores^000000.
+[Charlon]	[Шарлон]
+^3355FF50 Trunks,	^3355FF50 Trunks,
+20 Animal Skin,	20 Animal Skin,
+10 Iron^000000.	10 Iron^000000.
+Things you must do,	Те, що мусиш робити,
+things you are responsible of,	те, за що відповідаєш,
+consider them carefully!	обміркуй ретельно!
+Fighting is not everything,	Битва — це ще не все,
+Hoorawr!!!!!	Ур-р-ра!!!!
+Done! Now your body	Готово! Тепер твоє тіло
+will automatically use it.	автоматично цим користуватиметься.
+Since your body remembers it,	Оскільки твоє тіло це пам'ятає,
+you can't teach it to	ти не можеш навчити цього
+anyone... but it's important	нікого... але важливо,
+that you yourself can, I guess.	що можеш ти сам, мабуть.
+Then farewell. SHould you	Тоді прощавай. Якщо
+find a way to convince that idiot	знайдеш спосіб переконати того дурня,
+while travelling, feel free to	поки мандруєш, не соромся
+return and tell me.	повернутися й розповісти мені.
+Ridding the path of annoying,	Очищення шляху від набридливих,
+horrific plants can be seen	жахливих рослин можна вважати
+to prove that you are sacrificing	доказом того, що ти жертвуєш
+yourself to make other	собою, щоб іншим
+travelers' path smooth and even.	мандрівникам було рівно й гладко.
+Well, I guess that's it!	Що ж, гадаю, це все!
+In other words, I want you	Іншими словами, я хочу, щоб ти
+to bring ^FF0000twenty 20 Stems^000000 and	приніс мені ^FF0000двадцять 20 Stem^000000 і
+^FF0000three 3 Shoots^000000 to me	^FF0000три 3 Shoot^000000,
+and you're good.	і все буде добре.
+^5555FF200 Empty Bottles^000000,	^5555FF200 Empty Bottles^000000,
+^5555FF1 Padded Armour^000000,	^5555FF1 Padded Armour^000000,
+and ^5555FF1 Moth Wings^000000.	and ^5555FF1 Moth Wings^000000.
+In order to learn this skill you will need to bring me the following items:	Щоб вивчити цю навичку, тобі треба принести такі предмети:
+^5555FF35 Powder of Butterfly,	^5555FF35 Powder of Butterfly,
+10 Horrendous Mouth,	10 Horrendous Mouth,
+10 Decayed Nail^000000,	10 Decayed Nail^000000,
+and ^5555FF10 Honeys^000000!	and ^5555FF10 Honeys^000000!
+You can find the Leather Bag of Infinity by talking to a merchant by the name of ^5533FFRuRumuni^000000.	Leather Bag of Infinity можна знайти, поговоривши з торговцем на ім'я ^5533FFРуРумуні^000000.
+He can be found in the ^009500West end of Payon^000000.	Його можна знайти в ^009500західному кінці Payon^000000.
+The more experienced and better skilled members of our guild are quite handy.	Досвідченіші й вправніші члени нашої гільдії дуже вмілі.
+They can turn something as common as a rock on the ground into a very effective weapon.	Вони можуть перетворити навіть звичайний камінь із землі на дуже дієву зброю.
+They can throw it so powerfully that sometimes an enemy will become stunned by it.	Вони кидають його так сильно, що ворог іноді непритомніє.
+But you don't seem to	Але, схоже, у тебе
+have enough zeny. Oh well,	бракує zeny. Ну що ж,
+just come back again later~	просто приходь пізніше~
+Please come back later...	Будь ласка, приходьте пізніше...
+Very well. Please come	Дуже добре. Будь ласка,
+and visit us again here	відвідайте нас знову тут,
+in Thanatos Tower.	у Вежі Thanatos.
+how may I help you today?	чим можу допомогти сьогодні?
+here in Thanatos Tower.	тут, у Вежі Thanatos.
+Maybe next time	Може, наступного разу
+Don't Sign	Не підписувати
+more information about	більше інформації про
+Ah, hello~	А, привіт~
+Enter the 3rd Floor	Увійти на 3-й поверх
+Gate Information	Інформація про браму
+^3355FFYou decide to leave	^3355FFТи вирішуєш не чіпати
+the machine alone.^000000	машину.^000000
+Correct number	Правильне число
+^3355FFYou are inexplicably drawn	^3355FFТебе незбагненно тягне
+to this mechanical device.	до цього механічного пристрою.
+Aside from the green screen	Окрім зеленого екрана
+in the middle, there are no	посередині, на ньому немає
+buttons and switches.^000000	ні кнопок, ні перемикачів.^000000
+but nothing happened.	але нічого не сталося.
+What is this card?	Що це за карта?
+Hmmm, I think it is the Poring Card!	Гм, думаю, це Poring Card!
+Hmmm, I think it is the Angeling Card!	Гм, думаю, це Angeling Card!
+Hmmm, I think it is the Ghostring Card!	Гм, думаю, це Ghostring Card!
+You are better than I thought.	Ти кращий, ніж я думав.
+I was not thinking correctly! Let's do it again!	Я помилився! Зіграймо ще раз!
+Huhu, ok. Let's do it again?	Ху-ху, гаразд. Зіграємо ще раз?
+Ah, it was fun. It has been a long time since I've been able to play a game like that.	А, було весело. Давно я так не грав.
+As promised, I will be quiet now. Thank you for playing with me.	Як і обіцяв, тепер я сидітиму тихо. Дякую, що пограв зі мною.
+Oh and by the way, I have a present for you!	О, до речі, у мене для тебе подарунок!
+You said you like milk. Here, take this.	Ти казав, що любиш молоко. Ось, візьми.
+You said you like milk. Here, take.. Eh?	Ти казав, що любиш молоко. Ось, візь.. Е?
+W, where is this? Wait here. I will bring it soon!!	Д-де ж воно? Чекай тут. Я зараз принесу!!
+Ah, wow!! Can I have this?	А, ого!! Можна мені це?
+A broom from Payon is best!	Мітла з Payon — найкраща!
+I want to buy a broom.	Я хочу купити мітлу.
+Oh, you are a guest. Yes, you need a broom?	О, гість. Так, тобі потрібна мітла?
+But, I have no broom. Ghosts stole all my newly made brooms. I was pleased because they were nice even for ghosts. But...	Але в мене немає мітел. Привиди вкрали всі мої нові мітли. Я тішилася, бо вони сподобалися навіть привидам. Але...
+There are ghosts inside the dungeon of Payon. There is a tree there where the ghosts is hiding.	У підземеллі Payon є привиди. Там є дерево, де ховаються привиди.
+Ah, you have taken them back. You are a great adventurer.	А, ти їх повернув. Ти чудовий шукач пригод.
+You can have that broom. I believe it is its destiny.	Можеш узяти ту мітлу. Вірю, що це її доля.
+Errr, a human? What are you doing here? Do you want to play with me?	Е-е, людина? Що ти тут робиш? Хочеш погратися зі мною?
+Return the broom.	Поверни мітлу.
+Kuhuhuhu, if you want it, you must give me the correct answers to my questions!	Ку-ху-ху-ху, якщо хочеш її, мусиш правильно відповісти на мої питання!
+Ok, ask me!	Гаразд, питай!
+No, just give it to me!	Ні, просто віддай!
+What!? You are rude to ask for what you want by doing nothing!	Що!? Нечемно просити, чого хочеш, нічого не роблячи!
+Get away! You must be punished!	Геть! Тебе треба покарати!
+Kuhuhu, you a cool kid?!	Ку-ху-ху, ти крутий малий?!
+I like a person confident as talented. Let's begin the test!	Мені подобаються впевнені люди, як і талановиті. Почнімо випробування!
+Eh.. Let's see. This will be a good start! Let's get started if you are ready!	Е.. Подивимося. Це буде добрий початок! Почнімо, якщо готовий!
+First question. Listen to me carefully and answer the question!	Перше питання. Уважно слухай і відповідай!
+Kafra sisters had a race. Listen to what they say and guess their ranking in the race. Understand?	Сестри Kafra влаштували перегони. Послухай, що вони кажуть, і вгадай, хто на якому місці. Зрозумів?
+Ok, then, listen to them.	Гаразд, тоді слухай їх.
+I am not good at running but Jasmine won over me and I won over Blossom.	Я погано бігаю, але Jasmine мене обігнала, а я обігнала Blossom.
+I think that the smaller you are, the less the air disturbs you. Curly Sue was so fast that I couldn't follow her.	Думаю, що менший ти, то менше заважає повітря. Curly Sue була така швидка, що я не встигала за нею.
+I won over Pavianne, but not Curly Sue. Huhu.	Я обігнала Pavianne, але не Curly Sue. Ху-ху.
+Wohuhu, it was difficult to race with the fast runners. Anyway, I am pleased to win over Roxie!	Во-ху-ху, важко було бігти з такими швидкими. Хай там як, я рада, що обігнала Roxie!
+...I wasn't the last one even though Roxie won over me...	...Я не була останньою, хоч Roxie мене й обігнала...
+Ok then, who was the first?!	Гаразд, хто був першим?! (введи ім'я англійською)
+Who was the second?	Хто був другим?
+Who was the third?	Хто був третім?
+And then who was the forth?	А хто тоді був четвертим?
+And who was the last?!	А хто був останнім?!
+Ho, you are good!	О, а ти молодець!
+Ah, you are wrong, wrong!	А, неправильно, неправильно!
+Do you really think that you can take the brooms back?	Ти справді думаєш, що зможеш повернути мітли?
+I was not thinking correctly! I will try it again!	Я помилився! Спробую ще раз!
+Kuhuhu, ok. Let's do it again. Try your best.	Ку-ху-ху, гаразд. Спробуймо ще раз. Постарайся.
+Ok, let's see if you are good next time.	Гаразд, подивимося, чи впораєшся наступного разу.
+Gear yourself up!	Збирайся з духом!
+The second question. Listen carefully and answer!	Друге питання. Уважно слухай і відповідай!
+Eh? I didn't...	Е? Я не...
+Shut up! Listen to me!	Замовкни! Слухай мене!
+While Aragam, Antonio, Hermanthorn, and Holgren, 4 blacksmiths, upgraded the 'Hat of the Sun God' in turn, it was broken!	Поки Aragam, Antonio, Hermanthorn і Holgren, 4 ковалі, по черзі покращували «Hat of the Sun God», він зламався!
+The stauts of 'Hat of the Sun God' was +7. Here, you guess who broke it!	«Hat of the Sun God» був +7. А тепер угадай, хто його зламав!
+[Aragam]	[Aragam]
+I heard that Holgren upraded it up to +7. It was overpace.	Я чув, що Holgren покращив його до +7. Це було занадто.
+[Antonio]	[Antonio]
+...We upgraded it twice for each...	...Ми покращували його по двічі кожен...
+[Hermanthorn]	[Hermanthorn]
+Hogren worked after me.	Holgren працював після мене.
+[Holgren]	[Holgren]
+I did it after Aragam!	Я працював після Aragam!
+Have you heard all of them? Who broke the 'Hat of the Sun God'?!	Ти всіх вислухав? Хто зламав «Hat of the Sun God»?! (введи ім'я англійською)
+You are wrong, wrong!	Неправильно, неправильно!
+Look at this. In this way, it will take you a million years to take them back!	Глянь. Так ти повертатимеш їх мільйон років!
+I was not thinking correctly!!!	Я помилився!!!
+Again, again!	Ще, ще!
+Kuhuhu, Ok then. You should do better next time!	Ку-ху-ху, гаразд. Наступного разу постарайся краще!
+Good! Well done. The last one is to cast a dice with me! If you win over me, I will give you what you want!	Добре! Молодець. Останнє — кинути зі мною кубик! Якщо переможеш, я дам тобі, чого хочеш!
+Gear yourself up and come to me again!	Збирайся з духом і приходь знову!
+Kuhuhu, you did good until now. If you win over me, I will give the brooms as promisied.	Ку-ху-ху, досі ти добре справлявся. Якщо переможеш мене, віддам мітли, як обіцяв.
+The game is simple. Your number must be more than mine.	Гра проста. Твоє число має бути більшим за моє.
+Cast 3 times if you win once, I will give you what you want.	Кидаємо 3 рази: якщо виграєш хоч раз, дам тобі, чого хочеш.
+Ok! I will do it!	Гаразд! Зроблю це!
+I cast first.	Я кидаю першим.
+- Ghost Tree casts a dice. The dice falls down, rotates and stops there-	- Дерево-привид кидає кубик. Кубик падає, крутиться й зупиняється-
+I've got ^0000ffNumber 1^000000.	Мені випало ^0000ffчисло 1^000000.
+I've got ^0000ffNumber 2^000000.	Мені випало ^0000ffчисло 2^000000.
+I've got ^0000ffNumber 3^000000.	Мені випало ^0000ffчисло 3^000000.
+I've got ^0000ffNumber 4^000000.	Мені випало ^0000ffчисло 4^000000.
+I've got ^0000ffNumber 5^000000.	Мені випало ^0000ffчисло 5^000000.
+I've got ^0000ffNumber 6^000000.	Мені випало ^0000ffчисло 6^000000.
+Ok, it is my turn?	Гаразд, моя черга?
+-You cast a dice. The dice falls down, rotates and stops there-	-Ти кидаєш кубик. Кубик падає, крутиться й зупиняється-
+Let's see... Wow, I got it! I've got ^0000ffNumber 1^000000!	Подивимося... Ого, вийшло! Мені випало ^0000ffчисло 1^000000!
+Let's see................... It is ^0000ff 1 ^000000...	Подивимося................... Це ^0000ff 1 ^000000...
+Let's see... Wow, I got it! I've got ^0000ffNumber 2^000000!	Подивимося... Ого, вийшло! Мені випало ^0000ffчисло 2^000000!
+Let's see................... It is ^0000ff 2 ^000000...	Подивимося................... Це ^0000ff 2 ^000000...
+Let's see... Wow, I got it! I've got ^0000ffNumber 3^000000!	Подивимося... Ого, вийшло! Мені випало ^0000ffчисло 3^000000!
+Let's see................... It is ^0000ff 3 ^000000...	Подивимося................... Це ^0000ff 3 ^000000...
+Let's see... Wow, I got it! I've got ^0000ffNumber 4^000000!	Подивимося... Ого, вийшло! Мені випало ^0000ffчисло 4^000000!
+Let's see................... It is ^0000ff 4 ^000000...	Подивимося................... Це ^0000ff 4 ^000000...
+Let's see... Wow, I got it! I've got ^0000ffNumber 5^000000!	Подивимося... Ого, вийшло! Мені випало ^0000ffчисло 5^000000!
+Let's see................... It is ^0000ff 5 ^000000...	Подивимося................... Це ^0000ff 5 ^000000...
+Let's see... Wow, I got it! I've got ^0000ffNumber 6^000000!	Подивимося... Ого, вийшло! Мені випало ^0000ffчисло 6^000000!
+Let's see................... It is ^0000ff 6 ^000000...	Подивимося................... Це ^0000ff 6 ^000000...
+You seem lucky...	Здається, тобі щастить...
+Ah. I lost, but it was fun.	А. Я програв, але було весело.
+For the fun play, I will give the broom to you as promised.	За веселу гру я віддам тобі мітлу, як обіцяв.
+I can say that you are fun. If possible, play with me again. And take them.	Можу сказати, що з тобою весело. Якщо можна, пограй зі мною ще. І бери їх.
+- ^0000ff You receive the best broom from Payon !!^000000 - 	- ^0000ff Ти отримуєш найкращу мітлу з Payon !!^000000 - 
+Kuhuhu, nobody is worse than you. Remember that you have to win over me to get what you want	Ку-ху-ху, гіршого за тебе немає. Пам'ятай, що маєш перемогти мене, щоб отримати, чого хочеш
+I was not what I am! Let's do it again!	Я був не в собі! Зіграймо ще раз!
+Ok, let's play again. If prepared, try again?	Гаразд, зіграймо знову. Якщо готовий, спробуєш ще раз?
+Kuhuhu, I can say that you are fun. If possible, play with me again.	Ку-ху-ху, можу сказати, що з тобою весело. Якщо можна, пограй зі мною ще.
+^6B8E23Priest Bamph^000000 is expecting	^6B8E23Священник Бамф^000000 чекає
+your arrival at ^6B8E23Prontera	на тебе в ^6B8E23церкві
+Church^000000. Please visit him	Prontera^000000. Будь ласка, відвідай його
+Damn it, I lost again!	Чорт, знову програв!
+This game is rigged!	Ця гра підлаштована!
+No matter what I try,	Хоч що я пробую,
+I can never seem to win!	ніяк не можу виграти!
+But Comodo Hold 'Em	Але Comodo Hold 'Em
+is so... It's so addicting!	така... Вона так затягує!
+Argh, I lost at this game	Ар-р, я програв у цій грі
+completely lost track!	зовсім збився з ліку!
+I've got to win sometime...	Колись же я маю виграти...
+Oh! Uh... Hmm...	О! Е... Гм...
+^6B8E23Priest Bamph^000000 sent me.	Мене послав ^6B8E23священник Бамф^000000.
+Oh, I see. I apologize	О, зрозуміло. Вибач,
+if my screaming and yelling	якщо мої крики й галас
+made you a bit uncomfortable.	тебе трохи бентежили.
+I'm just here to kill some	Я тут просто вбиваю
+time... I now see firsthand	час... Тепер я на власні очі бачу,
+that gambling is truly evil!	що азартні ігри — справжнє зло!
+Er, would you come	Е, чи не підійдеш
+over this way? I don't	сюди? Не хочу,
+want anyone else to	щоб хтось іще
+overhear us talking.	нас підслухав.
+What?! I lost again?	Що?! Знову програв?
+How does... How does	Як... Як узагалі
+this game even work?!	працює ця гра?!
+This isn't good at all.	Це зовсім погано.
+Good, no one should be	Добре, звідси нас ніхто
+able to hear us from here.	не має почути.
+After I sent a message to	Після того як я надіслав повідомлення до
+the place, I found some	того місця, я знайшов
+new information that should	нову інформацію, яка має
+really help my investigation.	дуже допомогти моєму розслідуванню.
+I learned that two details	Я дізнався дві подробиці
+about the night when that	про ту ніч, коли зник той
+high ranking man vanished.	високопоставлений чоловік.
+Firstly, he left the guards for	По-перше, він на хвилину покинув вартових,
+a bit to meet a woman. It's	щоб зустрітися з жінкою. Завжди
+always a woman, isn't it?	жінка, хіба ні?
+Secondly, after he left to	По-друге, після того як він пішов
+meet that woman, some other	до тієї жінки, прийшли якісь
+people came in, and then they	інші люди, а потім вони
+carried some really large	винесли якийсь дуже великий
+baggage with them when	вантаж, коли
+they left to the west.	пішли на захід.
+Those bags were so big,	Ті мішки були такі великі,
+it's suspicious. It seems	що це підозріло. Схоже,
+like some organization has	якась організація
+kidnapped him, and wants to	його викрала й хоче
+bring him west for some reason.	чомусь відвезти на захід.
+Why to the west?	Чому на захід?
+This is just a guess, but	Це лише здогадка, але
+I think whoever kidnapped	думаю, ті, хто його викрав,
+him are from ^2F4F2FArunafeltz^000000.	з ^2F4F2FArunafeltz^000000.
+I'm prohibited from entering	Мені заборонено в'їзд до
+Arunafeltz so I wasn't able	Arunafeltz, тож я не зміг
+to investigate any further.	розслідувати далі.
+I gambled away	Я програв
+this much money?	стільки грошей?
+How am I gonna pay	Як я тепер віддам
+off all of this debt?!	увесь цей борг?!
+Rachel's Palate, one	«Смак Rachel», один
+of Rachel's finest and	із найкращих і
+most exquisite restraunts.	найвишуканіших ресторанів Rachel.
+to order? Or... If I'm	замовити? Чи... Якщо я
+not mistaken, you're	не помиляюся, ти
+here for something else?	тут з іншої причини?
+I'd like to order.	Я хотів би замовити.
+Yes, I've come for another reason.	Так, я прийшов з іншої причини.
+Did you come alone?	Ти прийшов сам?
+Right this way.	Сюди, будь ласка.
+Hm, okay. Well, whatever	Гм, гаразд. Що ж, хай там як,
+it is, I hope you enjoy your	сподіваюся, тобі сподобається
+stay at Rachel's Palate.	у «Смаку Rachel».
+The food in this	Їжа в цьому
+restaurant is the	ресторані —
+best in Rachel--no,	найкраща в Rachel — ні,
+it is the best in all	найкраща в усьому
+of Arunafeltz!	Arunafeltz!
+[Normal-Looking Man]	[Звичайний на вигляд чоловік]
+Mmm-Mmm!	М-м-м!
+I love the food in	Я обожнюю їжу в
+this restaurant!	цьому ресторані!
+They don't serve	Ніде більше не подають
+anything this this	нічого такого
+good anywhere else!	смачного!
+[Common-Looking Man]	[Звичайнісінький чоловік]
+The food here isn't bad,	Їжа тут непогана,
+but my favorite restaurants	але мої улюблені ресторани
+are over in Hugel. The food	в Hugel. Там їжа
+over there is definitely best.	точно найкраща.
+Each dish has its own	Кожна страва має свій
+unique taste that you must	неповторний смак, яким треба
+learn to relish. Of course,	навчитися насолоджуватися. Звісно,
+unhealthy junk food is the	шкідливий фастфуд —
+exception to this rule.	виняток із цього правила.
+What would you like to order?	Що бажаєте замовити?
+Our special today is Fried	Наша сьогоднішня страва — смажена
+Veins Stripe Stickleback	смугаста колючка з Veins,
+since we received some	бо ми отримали
+high quality fish from Veins	високоякісну рибу з Veins
+just this morning.	саме сьогодні вранці.
+...Yes, that sounds good.	...Так, звучить добре.
+Excellent choice.	Чудовий вибір.
+Just to let you know,	До відома:
+that dish is ^9932CD3,000 zeny^000000.	ця страва коштує ^9932CD3,000 zeny^000000.
+I'll be right back.	Зараз повернуся.
+^3355FFThe waiter took your	^3355FFОфіціант узяв твоє
