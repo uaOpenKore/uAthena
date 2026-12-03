@@ -54371,3 +54371,303 @@ If you change your mind you can come to me again.	Если передумаешь, можешь снова
 You shouldn't talk about	Не стоит никому рассказывать
 what you heard now to anyone	то, что ты только что услышал
 It's kind of embarrassing...	Это немного стыдно...
+Oh! You are the savior	О! Ты правда спаситель
+of our tribe indeed.	нашего племени.
+On behalf of the tribe, I offer you my thanks.	От имени племени благодарю тебя.
+Well, what we need is this.	Что ж, нам нужно вот что.
+It's all you can get from near here.	Всё это можно достать где-то поблизости.
+Note down well.	Хорошо запомни.
+^ff0000 20 Hearts of Mermaids	^ff0000 20 Heart of Mermaid
+10 Leopard Claws	10 Leopard Claw
+3 Ancient Lips^000000	3 Ancient Lips^000000
+are the only ones that are needed as the materials.	— это единственные нужные материалы.
+When you get those, I will make you a potion that purifies evil spirits using a secret formula handed down to the tribe.	Когда достанешь их, я сделаю тебе зелье, очищающее от злых духов, по тайному рецепту, переданному в племени.
+I hope you move quickly.	Надеюсь, ты будешь действовать быстро.
+Even at this moment, the village men are being seduced and slipping way...	Даже сейчас мужчин деревни соблазняют, и они исчезают...
+Should I use a Purification Potion?	Воспользоваться Очищающим Зельем?
+[Iara]	[Иара]
+Ah...this light is...	А...этот свет...
+It's like getting cleansed of evil thoughts	Будто очищаюсь от злых мыслей
+from deep within my heart.	в глубине сердца.
+At last I can forget the curse that I placed on myself when I drowned in the water.	Наконец я могу забыть проклятие, которое наложила на себя, когда утонула в воде.
+Do you think I can be born again as a kind water nymph?	Думаешь, я могу переродиться доброй водяной нимфой?
+Ah... Thank you for helping me recover my consciousness for a while.	А... Спасибо, что помог мне ненадолго прийти в себя.
+But... I think that the curse has been with me too long.	Но... кажется, проклятие было со мной слишком долго.
+Get away from me quickly.	Скорее отойди от меня.
+Ahhh~...	А-а-ах~...
+The curse is too strong for me to keep contained.	Проклятие слишком сильное, чтобы я могла его сдержать.
+Leave now while you are safe.	Уходи, пока ты в безопасности.
+(I guess I should ignore her.)	(Наверное, лучше не обращать на неё внимания.)
+Aaaaaaaaaaaaaaaaaaaaaah.	А-а-а-а-а-а-а-а-а-а-а-а-а-а-а-а-а-а-ах.
+Eeeeeeeeeeeeeeeeeeeh.	И-и-и-и-и-и-и-и-и-и-и-и-и-и-и-и-и-и-их.
+Oooooooooooooooooh.	О-о-о-о-о-о-о-о-о-о-о-о-о-о-о-о-о-ох.
+Ugh! What's this strange voice?	Тьфу! Что это за странный голос?
+[Native Warrior]	[Туземный воин]
+Ah...the face I would never forget even in my dreams.	А...лицо, которое я не забуду даже во сне.
+When will she come out of the waterfall again...?	Когда же она снова выйдет из водопада...?
+(Wh...what's this guy?)	(Ч...что это с ним?)
+(This guy will never	(Этот парень никогда
+get ocer Iara's curse...)	не избавится от проклятия Иары...)
+[Hair Ornament Girl]	[Девушка с украшениями для волос]
+Oh, hello!	О, привет!
+Would you like to order a hairband? They're great presents to give to your girlfriend, and show that you're thinking of her.	Хочешь заказать ободок для волос? Это отличный подарок для девушки, показывающий, что ты о ней думаешь.
+I think one of these will suit a pretty girl like you very well. Would you like to order a hairband?	Думаю, один из них очень пойдёт такой красивой девушке, как ты. Хочешь заказать ободок?
+If you give me a few simple items then I can make a gorgeous Hair Band. If you have any questions, go ahead and have a look.	Если дашь мне несколько простых вещей, я сделаю роскошный Hair Band. Если есть вопросы, смотри.
+Stripe Hairband	Stripe Hairband
+You've chosen the Cross Hat?	Ты выбрал Cross Hat?
+If you brought all the required items, I will make it for you~	Если принёс все нужные вещи, я сделаю его для тебя~
+But before I can make it, can you check that the items are right?	Но прежде чем я его сделаю, проверь, правильные ли вещи?
+If it is a forged, upgraded item or has monster cards in it, then those cards and upgrades will be lost.	Если вещь кованая, заточенная или с картами монстров, эти карты и заточка будут потеряны.
+It's better to bring just to keep the requested items in your inventory. Did you check? Then let's make it, okay?	Лучше иметь в инвентаре только нужные вещи. Проверил? Тогда делаем, ладно?
+Ah, alright. I guess you should put all your other things into Kafra Storage first. Okay then, see you soon.	А, ладно. Наверное, сначала положи все остальные вещи в хранилище Kafra. Что ж, до встречи.
+See you soon~	До встречи~
+^3355FFSwish swish snip snip^000000	^3355FFШурх-шурх чик-чик^000000
+Look at this! Well done~	Взгляни! Готово~
+Please come again~ hoooo!	Приходи ещё~ хо-о-о!
+Oh, you've chosen Cross Hat?	О, ты выбрал Cross Hat?
+There are some items needed to make this headband.	Чтобы сделать этот ободок, нужны некоторые вещи.
+I'll need...	Мне понадобится...
+^3355FF1 Rosary^000000	^3355FF1 Rosary^000000
+^3355FF500 Destroyed Armor^000000	^3355FF500 Destroyed Armor^000000
+If you bring all the items then I will make it for you right away.	Если принесёшь все вещи, я сразу сделаю.
+See you then~	До встречи~
+You've chosen Bulb band?	Ты выбрал Bulb Band?
+Oh, you've chosen Bulb Band?	О, ты выбрал Bulb Band?
+There are some required items needed to make this headband.	Чтобы сделать этот ободок, нужны некоторые вещи.
+^3355FF1 Slotted Circlet^000000	^3355FF1 Slotted Circlet^000000
+^3355FF20 Glass Bead^000000	^3355FF20 Glass Bead^000000
+You've chosen Stripe band?	Ты выбрал Stripe Band?
+You want me to make it now?	Хочешь, чтобы я сделала сейчас?
+See you later then~	Тогда до встречи~
+Please come again~	Приходи ещё~
+Oh, you've chosen the Stripe band? There are some required items needed to make this headband.	О, ты выбрал Stripe Band? Чтобы сделать этот ободок, нужны некоторые вещи.
+^3355FF1500 Worn-out Prison Uniform^000000	^3355FF1500 Worn-out Prison Uniform^000000
+You've chosen Blue Hairband?	Ты выбрал Blue Hairband?
+Look, at this! Well done!	Взгляни! Готово!
+Please come again~ 	Приходи ещё~
+Oh, you've chosen Blue Hairband?	О, ты выбрал Blue Hairband?
+^3355FF1 Bandana^000000	^3355FF1 Bandana^000000
+^3355FF1 Cobaltblue Dyestuffs^000000	^3355FF1 Cobaltblue Dyestuffs^000000
+^3355FF300 Anolian Skin^000000	^3355FF300 Anolian Skin^000000
+[Isac Mari]	[Исак Мари]
+I travel around the world, and collect many interesting stories from people. Sometimes they teach me how to make special items.	Я путешествую по миру и собираю у людей много интересных историй. Иногда они учат меня делать особые вещи.
+I know how to make all sorts of worldly hats. But right now, I can't make these since I don't have the right items.	Я умею делать всевозможные шляпы со всего мира. Но сейчас не могу, потому что у меня нет нужных вещей.
+Mine Helmet	Mine Helmet
+Mine Helmet was designed for the miners in the coal mines to have light in the dark. If you brought all the required items, I will go ahead and make it for you~	Mine Helmet создали для шахтёров на угольных копях, чтобы иметь свет в темноте. Если принёс все нужные вещи, я сделаю его для тебя~
+But can you check that the items in your inventory aren't upgraded or have cards compounded into them? If any of the required items have forged upgrades or cards, those will be lost once I create the Mine Hat.	Но проверь, не заточены ли вещи в инвентаре и нет ли в них вставленных карт? Если какая-то из нужных вещей имеет заточку или карты, они будут потеряны, когда я создам Mine Hat.
+It's better to keep only the items used to make the Mine Hat in your inventory. Did you check? If so, let's get started.	Лучше иметь в инвентаре только вещи для Mine Hat. Проверил? Если да, начнём.
+Give me a minute~!	Минутку~!
+Let's make the Mine Hat.	Сделаем Mine Hat.
+Alright. Please check your items again. It's much better to be safe than sorry.	Ладно. Пожалуйста, проверь вещи ещё раз. Лучше перестраховаться.
+^3355FF*Thook Thook*	^3355FF*Тук-тук*
+*Pop!*^000000	*Пах!*^000000
+Whew! This is pretty hard!	Фух! Это довольно трудно!
+I'm not quite sure if this is the right one, but it looks about right. Ha ha~	Не совсем уверен, то ли это, что нужно, но выглядит примерно так. Ха-ха~
+I hear Mine Helmets are used in the mines near Geffen. As you know, it's not possible to work without light, even though it attracts monsters in the caves.	Слышал, что Mine Helmet используют в шахтах возле Geffen. Как ты знаешь, без света работать невозможно, хотя он и привлекает монстров в пещерах.
+One day, a miner remodeled his own Safety Helmet so that he could work with both hands. Since then, it's been called the Mine Helm.	Однажды шахтёр переделал свою Safety Helmet, чтобы работать обеими руками. С тех пор её называют Mine Helm.
+If you want to make Mine Helmet,	Если хочешь сделать Mine Helmet,
+^3355FF1 Safety Helmet^000000	^3355FF1 Safety Helmet^000000
+^3355FF1 Candle^000000 	^3355FF1 Candle^000000 
+^3355FF1 Crystal Mirror^000000	^3355FF1 Crystal Mirror^000000
+^3355FF25 Steel^000000	^3355FF25 Steel^000000
+is needed to create it.	нужно, чтобы её создать.
+If you bring all the items then I will make it for you right away. See you later~	Если принесёшь все вещи, я сразу сделаю. До встречи~
+Parcel Hat seems to be useful for business people to carry around their products. If you brought everything I need, I will make it for you.	Parcel Hat, похоже, удобна для деловых людей, чтобы носить свои товары. Если принёс всё нужное, я сделаю её для тебя.
+But can you check that the items in your inventory aren't upgraded or have cards compounded into them? If any of the required items have forged upgrades or cards, those will be lost once I create the Parcel Hat.	Но проверь, не заточены ли вещи в инвентаре и нет ли в них вставленных карт? Если какая-то из нужных вещей имеет заточку или карты, они будут потеряны, когда я создам Parcel Hat.
+It's better to keep only the items used to make the Parcel Hat in your inventory. Did you check? If so, let's get started.	Лучше иметь в инвентаре только вещи для Parcel Hat. Проверил? Если да, начнём.
+Let's make the Parcel Hat.	Сделаем Parcel Hat.
+I think I messed up!	Кажется, я ошибся!
+No, wait, I think I can fix this...	Нет, погоди, думаю, я могу это исправить...
+Um, it looks like a Parcel Hat. So that's good enough for me! Ha ha~	Хм, похоже на Parcel Hat. Так что мне этого достаточно! Ха-ха~
+I heard that around Alberta, Merchants are always selling goods from their carts in the middle of the streets.	Я слышал, что возле Alberta Торговцы всегда продают товары с тележек прямо посреди улиц.
+But in the East side of the country, they use a different way to transfer goods.	Но на Востоке страны товары переносят иначе.
+Goods would be packed into a bundle and placed on top of the head so you wouldn't need to carry things by hand. But it's hard to keep your balance.	Товары упаковывают в узел и кладут на голову, чтобы не нести в руках. Но трудно держать равновесие.
+^3355FF150 Fabric^000000	^3355FF150 Fabric^000000
+^3355FF100 Resin^000000 and	^3355FF100 Resin^000000 and
+to make a Parcel Hat.	чтобы сделать Parcel Hat.
+If you bring all the items then I will make it for you right away. See you later~!	Если принесёшь все вещи, я сразу сделаю. До встречи~!
+Grief for Greed...	Grief for Greed...
+If you brought all the required items, I'll go ahead and make it for you~	Если принёс все нужные вещи, я сделаю его для тебя~
+But can you check that the items in your inventory aren't upgraded or have cards compounded into them? If any of the required items have forged upgrades or cards, those will be lost once I create the Money Loser's Grief.	Но проверь, не заточены ли вещи в инвентаре и нет ли в них вставленных карт? Если какая-то из нужных вещей имеет заточку или карты, они будут потеряны, когда я создам Money Loser's Grief.
+It's better to keep only the items used to make the Grief for Greed in your inventory. Did you check? If so, let's get started.	Лучше иметь в инвентаре только вещи для Grief for Greed. Проверил? Если да, начнём.
+Let's make the Grief for Greed.	Сделаем Grief for Greed.
+I might have made a few mistakes, but it looks good enough. Here you go, your own Grief for Greed hat!	Может, я немного ошибся, но выглядит достаточно хорошо. Вот, твоя собственная шляпа Grief for Greed!
+There's a tale of an honest Merchant that lived in Morroc long ago who had a quarrel with a bad guild.	Есть предание о честном Торговце, который давно жил в Morroc и поссорился с плохой гильдией.
+Because the honest Merchant was not cheating people by his prices, his street stall was attacked by the bad guild and all his goods were taken.	Поскольку честный Торговец не обманывал людей ценами, плохая гильдия напала на его лоток и забрала все товары.
+So, the honest Merchant lost everything except some broken items. To express his sadness, he took these broken items and created this magnificent hat, the Grief for Greed.	Так что честный Торговец потерял всё, кроме нескольких сломанных вещей. Чтобы выразить печаль, он взял эти сломанные вещи и создал эту великолепную шляпу, Grief for Greed.
+This special hat appeals to people's sympathies, making them buy more goods to support the inner goodness of honest Merchants.	Эта особая шляпа вызывает у людей сочувствие, заставляя их покупать больше товаров, чтобы поддержать внутреннюю доброту честных Торговцев.
+For this hat, I'll need...	Для этой шляпы мне понадобится...
+^3355FF1 Gold^000000	^3355FF1 Gold^000000
+^3355FF20 Steel^000000	^3355FF20 Steel^000000
+^3355FF80 Feather^000000	^3355FF80 Feather^000000
+^3355FF800 Sticky Mucus^000000	^3355FF800 Sticky Mucus^000000
+Opera Phantom Mask...	Opera Phantom Mask...
+Frightening, but also tragic and romantic. If you brought all the required items, I will make it for you~	Жуткая, но в то же время трагичная и романтичная. Если принёс все нужные вещи, я сделаю её для тебя~
+But can you check that the items in your inventory aren't upgraded or have cards compounded into them? If any of the required items have forged upgrades or cards, those will be lost once I create the Opera Masque.	Но проверь, не заточены ли вещи в инвентаре и нет ли в них вставленных карт? Если какая-то из нужных вещей имеет заточку или карты, они будут потеряны, когда я создам Opera Masque.
+Let's make the Opera Masque.	Сделаем Opera Masque.
+I'm not quite sure if this is the right one.	Не совсем уверен, то ли это, что нужно.
+But it looks fine. Ha ha	Но выглядит хорошо. Ха-ха
+Behind this mask is a story about a man's love and personal tragedy.	За этой маской — история о мужской любви и личной трагедии.
+You may know him as the Phantom of the Opera. He was a musical genius that brought terror to the stage, because his scarred face forced him to live outside of society.	Ты, может, знаешь его как Призрака Оперы. Он был музыкальным гением, наводившим ужас на сцену, потому что из-за шрамов на лице вынужден был жить вне общества.
+However, he fell in love with a beautiful singer and used his talents to propel her to new heights of fame. He finally revealed himself to her.	Однако он влюбился в прекрасную певицу и благодаря своему таланту вознёс её к новым высотам славы. В конце концов он открылся ей.
+In the end...	В итоге...
+She deeply cared for him, but was in love with another singer. The Phantom disappeared, perhaps to haunt some other place, and all that was left of him was his mask...	Она глубоко заботилась о нём, но любила другого певца. Призрак исчез, может, чтобы бродить где-то ещё, и от него осталась только маска...
+The mask that he was wearing is differently shaped that other opera masks, and was made to cover his particular facial scarring.	Маска, которую он носил, имеет другую форму, чем другие оперные маски, и была сделана, чтобы скрыть его особые шрамы.
+If you want to make Phantom of Opera. You will need:	Если хочешь сделать Phantom of Opera, тебе понадобится:
+^3355FF1 Opera Masque^000000	^3355FF1 Opera Masque^000000
+^3355FF50 Horrendous Hair^000000	^3355FF50 Horrendous Hair^000000
+[Rochito]	[Рочито]
+Bread, fruits, vegetables...	Хлеб, фрукты, овощи...
+Bleh. All that other food is	Тьфу. Вся другая еда
+nothing compared to the 	ничто по сравнению с
+hearty flavor of meat. Yeap,	сытным вкусом мяса. Ага,
+BBQ camping in Comodo is	кемпинг-барбекю в Comodo —
+heaven to a meat lover like me~	рай для такого мясоеда, как я~
+BBQ Camping...?	Кемпинг-барбекю...?
+Yeah man... You can eat	Да, дружище... На кемпинге-барбекю
+Komodoru meat all day when	можно целый день есть мясо
+you go BBQ camping. Komodoru	Komodoru. Komodoru —
+is an animal native to Comodo	животное, живущее в Comodo,
+and every part of it is delicious. Every. Single. Morsel.	и каждая его часть вкусная. Каждый. Отдельный. Кусочек.
+What makes this meat even	А ещё вкуснее это мясо
+more delicious is the special	делает особая
+Koserahserah seasoning they	приправа Koserahserah, которую
+use. That stuff is almost...	используют. Она почти...
+addictive. Without it, we	вызывает привыкание. Без неё
+can't start our barbeque!	мы не можем начать барбекю!
+If we settled on anything	Если бы мы согласились на что-то
+less than the very best BBQ,	хуже лучшего барбекю,
+then our comrades that died	то нашим товарищам, погибшим,
+to help ^FF0000banish that witch^000000 would	помогая ^FF0000изгнать ту ведьму^000000,
+surely be ashamed of us!	наверняка было бы за нас стыдно!
+Say, would you do us a favor?	Слушай, сделаешь нам одолжение?
+The Chief of Comodo was going	Староста Comodo должен был
+to bring the Koserahserah and	принести Koserahserah и
+join us for our barbeque, but	присоединиться к нашему барбекю, но
+we're guessing he's got to	мы подозреваем, что он вынужден
+cancel because of his duties.	отменить из-за своих обязанностей.
+Let's see, our Chief lives to	Посмотрим, наш Староста живёт
+the west of these campgrounds.	к западу от этого лагеря.
+Would you visit him and see	Не навестишь ли его и не выяснишь,
+what's taking him so long	что его так задерживает,
+to get over here?	чтобы сюда прийти?
+You know, people gather	Знаешь, люди собираются
+on these campgrounds in	в этом лагере,
+memory and respect of those	чтя память тех,
+that have fallen in battle	кто пал в битве
+against the witch of Comodo.	с ведьмой Comodo.
+Long before Comodo was	Задолго до того, как Comodo
+built inside this huge cave,	построили в этой огромной пещере,
+this witch used to live in here.^FFFFFF ^000000 A lot of people died trying to	здесь жила эта ведьма.^FFFFFF ^000000 Много людей погибло, пытаясь
+get rid of her, but there're^FFFFFF ^000000 rumors that she's still around...	избавиться от неё, но ходят^FFFFFF ^000000 слухи, что она всё ещё здесь...
+Komodoru meat is especially	Мясо Komodoru особенно
+great when it's seasoned with	вкусное, когда приправлено
+Koserahserah. That flavoring	Koserahserah. Эта приправа
+is one of Comodo's claims to	— одна из гордостей
+fame! You should try some~	Comodo! Тебе стоит попробовать~
+Speaking of which, our Chief	Кстати, наш Староста
+still hasn't come and brought	всё ещё не пришёл и не принёс
+the Koserahserah! Would you	Koserahserah! Не выяснишь ли,
+see what's taking him so long?	что его так задерживает?
+His house is located west of	Его дом к западу
+these campgrounds.	от этого лагеря.
+Oh, hey, you're back.	О, эй, ты вернулся.
+Did you speak to our	Ты говорил с нашим
+Chief? Don't tell me	Старостой? Только не говори,
+he had to cancel--we've	что он отменил, — мы
+been planning this outing	так долго планировали эту
+with him for a quite a while...	вылазку с ним...
+^3355FFYou give Rochito the	^3355FFТы отдаёшь Рочито
+Koserahserah seasoning,	приправу Koserahserah
+and explain why the Chief	и объясняешь, почему Староста
+cannot attend the barbeque.^000000	не может прийти на барбекю.^000000
+Awww, nuts. I guess he's	Ох, жаль. Понимаю, у него
+got responsbilities, but it's	обязанности, но всё равно
+still a little disappointing.	немного обидно.
+He's a buddy, after all. Well,	Он же дружище. Что ж,
+at least he was kind enough	по крайней мере он был так добр,
+to send the Koserahserah.	что прислал Koserahserah.
+It's really too bad that	Правда жаль, что
+he can't join us. Ah, I've got	он не может присоединиться. А, есть
+an idea! Would you please bring	идея! Не отнесёшь ли
+this bottle to Tausupa, er, our	эту бутылку Таусупе, то есть нашему
+Chief? It's Mureuchieligu, a	Старосте? Это Mureuchieligu,
+special vintage wine~	особое выдержанное вино~
+^3355FFYou've received a bottle	^3355FFТы получил бутылку
+of Mureuchieligu wine to	вина Mureuchieligu, чтобы
+deliver to the Comodo Chief.^000000	доставить Старосте Comodo.^000000
+I know that I should be	Знаю, мне следовало бы
+delivering that bottle of	самому отнести ту бутылку
+wine to the Chief myself,	вина Старосте,
+but I've got to tend to this	но должен следить за этим
+barbeque. I hope you 	барбекю. Надеюсь, ты
+understand...	понимаешь...
+Anyway, you'd be doing	Как бы то ни было, ты окажешь
+me a huge favor if you	мне огромную услугу, если
+spoke to the Chief, and gave	поговоришь со Старостой, передашь
+him my thanks, along with	ему мою благодарность вместе с
+that bottle of Mureuchieligu.	той бутылкой Mureuchieligu.
+Oh, hey there~	О, привет~
+Thanks for helping us	Спасибо, что помог нам
+out earlier. I wish the	раньше. Хотел бы я, чтобы
+Chief would join us in our	Староста присоединился к нашему
+barbeque, but I understand	барбекю, но понимаю,
+that he has to protect Comodo.	что он должен защищать Comodo.
+Hey, you know what?	Эй, знаешь что?
+I can't exactly repay you	Я не могу отблагодарить тебя,
+with, you know, actual stuff,	ну, настоящими вещами,
+but I can give you a hot tip.	но могу дать горячую подсказку.
+There's some guy at the local	В местном Пабе есть один тип
+Pub with some precious info.	с ценными сведениями.
+Yeah, supposedly, this	Да, говорят, этот
+guy knows more about the	тип знает больше о
+cave that Comodo was built	пещере, в которой построен
+in... Anyway, I really get the	Comodo... Как бы то ни было, у меня
+feeling that it just might	такое чувство, что это может
+lead to something, you know?	к чему-то привести, понимаешь?
+[Rockha]	[Рокха]
+I'm so excited!	Я так волнуюсь!
+My buddies and I've	Мы с друзьями
+been planning to get	так долго планировали
+together for this barbeque	собраться на это барбекю
+for such a long time~	столько времени~
+Buddies...?	Друзьями...?
+Yeah, some of us know	Да, некоторые из нас знакомы
+each other when we fought	с тех пор, как мы вместе
+together in the War of the	сражались в Войне с
+Witch. In fact, one of them	Ведьмой. Собственно, один из них
+is the Chief of this village!	— Староста этой деревни!
+Huh, why isn't he here yet?	А, почему его всё ещё нет?
+Anyway, even though	Как бы то ни было, хотя
+our stations in life have	наше положение в жизни
+changed, thankfully we're	изменилось, к счастью, мы
+still friends. It's kinda weird, though, being on a first name	всё ещё друзья. Хотя как-то странно быть на «ты»
+basis with a village chief.	со старостой деревни.
+Makes me feel...	Чувствую себя...
+Important. I'm hobnobbing	Важным. Я ведь вожусь
+with a major political figure,	с крупным политическим деятелем,
+after all. Amazing where your	в конце концов. Удивительно, кем
+friends can end up in life...	могут стать твои друзья...
+I've almost forgotten	Я почти забыл,
+how much I love hanging	как люблю проводить время
+out with these guys. We	с этими ребятами. Нам
+should have barbeques	стоит постоянно устраивать
+together all the time~	барбекю вместе~
+Wha--? Tausupa can't come,	Что--? Таусупа не может прийти,
+but he still sent us all of this Koserahserah? What a guy...	но всё равно прислал нам всю эту Koserahserah? Вот это парень...
+I guess... That gives us	Наверное... Это повод
+a reason to hold another	скоро устроить здесь ещё одно
+barbeque here soon, right?	барбекю, правда?
+Hey, when you deliver	Эй, когда отнесёшь
+that wine to Tausupa, the	то вино Таусупе,
+Village Chief, would you let	Старосте Деревни, передай
+him know that we miss the guy?	ему, что мы по нему скучаем.
+He may be busy, but he'll always^FFFFFF ^000000 be our irreplaceable buddy.	Пусть он и занят, но всегда^FFFFFF ^000000 будет нашим незаменимым другом.
+Oh hey, you spoke	О, эй, ты говорил
+to Tausupa? Ah, it's	с Таусупой? Ах, жаль,
+too bad that he's busy,	что он занят,
+but it's great to hear that	но здорово слышать, что
+he'll enjoy our gift. Okay~	ему понравится наш подарок. Ладно~
+I believe it's time to eat!	Думаю, пора есть!
+But before that, let's	Но сначала
+make a toast... to Tausupa!	поднимем тост... за Таусупу!
