@@ -78057,3 +78057,603 @@ Your name is %s, right?	Тебе звуть %s, так?
 It is good to see you again, Brother %s. Once again, God's grace has caused our paths to cross.	Радий знову тебе бачити, брате %s. Знову Божа благодать звела наші шляхи.
 It is good to see you once again, Sister %s. The grace of God has brought you once more before me.	Радий знову тебе бачити, сестро %s. Божа благодать знову привела тебе до мене.
 Now I will explain the Three Trials of Priesthood. These tribulations will bring you much suffering, but I hope you can complete them, Brother %s.	Тепер я поясню Три випробування священства. Ці випробування принесуть тобі багато страждань, але сподіваюся, ти їх пройдеш, брате %s.
+Now I will explain the Three Trials of Priesthood. These tribulations will bring you much suffering, but I hope you can complete them, Sister %s.	Тепер я поясню Три випробування священства. Ці випробування принесуть тобі багато страждань, але сподіваюся, ти їх пройдеш, сестро %s.
+Brother %s...	Брате %s...
+Sister %s...	Сестро %s...
+Brother %s,	Брате %s,
+Sister %s,	Сестро %s,
+Brother %s!	Брате %s!
+Sister %s!	Сестро %s!
+Your name is...%s, isn't it? I am not sure if I pronounced it correctly?	Тебе звуть...%s, так? Не певен, чи правильно я вимовив?
+Your score is... %spoints.....	Твій результат... %s балів.....
+Your score is... %s points!	Твій результат... %s балів!
+You got %s points.	Ти набрав %s балів.
+:+:%s:+:, right? No wait, just %s. Yeah, how's it goin'?	:+:%s:+:, так? Ні, стривай, просто %s. Так, як справи?
+Job level %s...	Рівень професії %s...
+Wait, Job level %s?! I can see you've been training pretty hard! My bosses will like this~	Стривай, рівень професії %s?! Бачу, ти добряче тренувався! Моїм босам це сподобається~
+Let's see... Job Level %s...	Подивимося... Рівень професії %s...
+Ho? Job Level %s?! You must have been training really hard. The bosses will like that for sure...	О? Рівень професії %s?! Ти, мабуть, дуже старанно тренувався. Босам це точно сподобається...
+%s percent...	%s відсотків...
+Those involved with the testing of %s, please gather before me.	Ті, хто брав участь у випробуванні %s, будь ласка, зберіться переді мною.
+I would like to listen to your opinion of %s for the job change test.	Я хотів би почути вашу думку про %s щодо випробування зміни професії.
+Although %s looks too mellow and gentle, kind of like a pussycat, %s has the stuff.	Хоча %s виглядає надто м'яким і лагідним, наче котик, %s має хист.
+It seems we are all in agreement. Good. I don't have any problem with %s as well...	Схоже, ми всі згодні. Добре. Я теж не маю нічого проти %s...
+You, %s, have chosen to live as an Assassin. May you learn our ways and be an honorable example to others.	Ти, %s, обрав жити як Асасин. Хай ти вивчиш наші шляхи й будеш гідним прикладом для інших.
+%s points.	%s балів.
+What the f#@k you looking at...? %s? That's your name!?	На що ти, в біса, витріщаєшся...? %s? Це твоє ім'я!?
+^FF0000%s^000000 and	^FF0000%s^000000 і
+Okay, we've got the application fee, ^FF000010,000 zeny^000000, %s %s, %s %s, %s %s and %s %s...	Гаразд, внесок за заяву ^FF000010,000 zeny^000000, %s %s, %s %s, %s %s і %s %s отримано...
+Welcome, %s.	Ласкаво просимо, %s.
+^551A8B%s %ss^000000.	^551A8B%s %s^000000.
+Your name is ... %s. It's a very nice name.	Тебе звуть ... %s. Дуже гарне ім'я.
+Your name is ... %s. It sounds very sagacious.	Тебе звуть ... %s. Звучить дуже мудро.
+Your name is ... %s. Interesting name.	Тебе звуть ... %s. Цікаве ім'я.
+Let's see, your name is %s...	Подивимося, тебе звуть %s...
+Welcome, %s. I am glad to meet you.	Ласкаво просимо, %s. Радий з тобою познайомитися.
+Wrong. %s, you got - 10 points.	Неправильно. %s, у тебе - 10 балів.
+By the way, %s, you just got - 10 points for lying and for being wrong.	До речі, %s, ти щойно отримав - 10 балів за брехню й помилку.
+So, I must give you - 10 points, %s.	Тож я мушу дати тобі - 10 балів, %s.
+...%s, have you lost your mind?	...%s, ти з глузду з'їхав?
+ %s's score	 Результат %s
+is %s points...	— %s балів...
+Hmm... %s is your name?	Гм... Тебе звуть %s?
+Okay, and your job level is %s correct?	Гаразд, і твій рівень професії %s, правильно?
+%s, your turn.	%s, твоя черга.
+Is your name %s?	Тебе звуть %s?
+%s...q.q..q. .quit! ...the marathon!! Y...you do not have what it takes to be a m... monk!	%s...з..з..з. .зійшов! ...з марафону!! Т...тобі бракує того, що потрібно, щоб стати м... монахом!
+^CD6889%s %s^000000 and	^CD6889%s %s^000000 і
+Allow me to send you, %s to Amatsu.	Дозволь відправити тебе, %s, до Amatsu.
+sometime, %s.	якось, %s.
+I am %s...	Я %s...
+Hey, %s	Гей, %s
+Hey. %s 	Гей. %s 
+Who? ..A, %s?	Хто? ..А, %s?
+ %s, you will	 %s, ти
+Telling by %s's face	Судячи з обличчя %s
+%s is listed as low	%s у списку як низький
+I am here to follow ^5533FF%s^000000's command! Hey! Your not even a part of the guild!!	Я тут, щоб виконувати накази ^5533FF%s^000000! Гей! Ти навіть не член гільдії!!
+You're not ^5533FF%s^000000! I am here to follow ^5533FF%s^000000's command only	Ти не ^5533FF%s^000000! Я тут, щоб виконувати накази лише ^5533FF%s^000000
+Welcome Master ^5533FF%s^000000 ! I will assist you in any way I can!	Ласкаво просимо, Майстре ^5533FF%s^000000 ! Я допоможу всім, чим зможу!
+Current Commerce Investment is : ^FF3322%s^000000 points.	Поточні інвестиції в торгівлю : ^FF3322%s^000000 балів.
+^0000ff - You have invested %s times today.^000000	^0000ff - Сьогодні ти інвестував %s разів.^000000
+Current Defence Investment is : ^FF3322%s^000000 points.	Поточні інвестиції в оборону : ^FF3322%s^000000 балів.
+^0000ff- You have invested %s times today.^000000	^0000ff- Сьогодні ти інвестував %s разів.^000000
+The needed investment amount is ^5533FF%s^000000 zeny.	Потрібна сума інвестиції — ^5533FF%s^000000 zeny.
+You've already invested once today, but you can invest again at ^5533FF%s^000000 Zeny.	Сьогодні ти вже інвестував один раз, але можеш інвестувати знову за ^5533FF%s^000000 Zeny.
+[ Edict of the Divine Rune Midgard Kingdom of %s ]	[ Едикт Божественного Королівства Rune-Midgard %s ]
+1. Honoring the ordinance of the Divine Rune Midgard Kingdom of %s, this guild base has not been taken by any guild yet	1. Згідно з постановою Божественного Королівства Rune-Midgard %s, цю базу гільдії ще не захопила жодна гільдія
+%s, we approve that this	%s, ми затверджуємо, що ця
+of the ^ff0000%s^000000 guild.	гільдії ^ff0000%s^000000.
+^ff0000%s^000000 guild, is ^0000FF%s^000000.	гільдії ^ff0000%s^000000 — ^0000FF%s^000000.
+I am here to serve only ^5533FF%s^000000 members. Please use different Kafra Service. Thank you.	Я тут, щоб обслуговувати лише членів ^5533FF%s^000000. Будь ласка, скористайся іншою службою Kafra. Дякую.
+Greetings, %s.	Вітаю, %s.
+the one and only ^FF0000%s^000000.	єдиний і неповторний ^FF0000%s^000000.
+Ah, Master ^FF0000%s^000000...	А, Майстре ^FF0000%s^000000...
+Level of the stronghold is ^0000ff%s.	Рівень твердині — ^0000ff%s.
+Commercial Growth %s.	Торговельне зростання %s.
+safeguard level is %s.	рівень захисту — %s.
+in defense %s times.	в оборону %s разів.
+You must pay ^FF0000%s^000000 zeny	Ти маєш заплатити ^FF0000%s^000000 zeny
+You must pay ^FF0000%s^000000	Ти маєш заплатити ^FF0000%s^000000
+We need ^FF0000%s^000000	Нам потрібно ^FF0000%s^000000
+of the ^FF0000%s^000000 Guild!	гільдії ^FF0000%s^000000!
+^FF0000%s^000000 Guild.	Гільдія ^FF0000%s^000000.
+by the ^FF0000%s^000000 Guild.	гільдією ^FF0000%s^000000.
+^FF0000%s^000000 is	^FF0000%s^000000 —
+Guild Master of ^FF0000%s^000000.	Майстер гільдії ^FF0000%s^000000.
+You must be %s, I just talked to your partner %s, they mentioned you want to adopt baby.	Ти, мабуть, %s, я щойно говорив із твоїм партнером %s, він казав, що ви хочете всиновити дитину.
+Do you agree with %s, do you want to adopt?	Ти згоден із %s, хочеш усиновити?
+You must be %s, its very nice to meet you.	Ти, мабуть, %s, дуже приємно познайомитися.
+Some very nice people, %s and %s, have asked to adopt you.	Дуже приємні люди, %s і %s, попросили всиновити тебе.
+Now can you be a good %s and go with these nice people?	Ну що, будеш хорошим %s і підеш із цими приємними людьми?
+Nice to talk to you again %s	Приємно знову з тобою поговорити, %s
+You can only ever adopt once, so if you adopt %s, you can never adopt any one else ever	Усиновити можна лише раз, тож якщо всиновиш %s, більше ніколи нікого не зможеш усиновити
+You can only ever be adopted once, so if you are adopted by %s and %s, you can never be adopted again	Усиновленим можна бути лише раз, тож якщо тебе всиновлять %s і %s, тебе вже ніколи не всиновлять знову
+^0055FF%s z^000000	^0055FF%s z^000000
+%sBack	%sНазад
+This item has %s card compounded on it. To perform my magic, I will need 225000 zeny, a ^0000FFStar Crumb^000000, and a ^0000FFYellow Gemstone^000000.	На цей предмет вставлено %s карту. Для мого чаклунства мені потрібні 225000 zeny, ^0000FFStar Crumb^000000 і ^0000FFYellow Gemstone^000000.
+This item has %s cards compounded on it. To perform my magic, I will need %s zeny, a ^0000FFStar Crumb^000000, and a ^0000FFYellow Gemstone^000000.	На цей предмет вставлено %s карт. Для мого чаклунства мені потрібні %s zeny, ^0000FFStar Crumb^000000 і ^0000FFYellow Gemstone^000000.
+You want me to sign your %s...	Ти хочеш, щоб я підписав твій %s...
+It has been refined %s times... Adding ^FF00005000z^000000 per time.	Його заточували %s разів... Додаю ^FF00005000z^000000 за кожен раз.
+and ^FF0000%sz^000000.	і ^FF0000%sz^000000.
+Where is... %s?	Де... %s?
+Oh and don't forget there is a %s Zeny charge on all transactions.	І не забудь, що за кожну операцію стягується %s Zeny.
+You currently have %s Zeny in your account.	Зараз на твоєму рахунку %s Zeny.
+Resets left at the normal price: skills ^0000FF%s^000000 of 10, stats ^0000FF%s^000000 of 10.	Скидань за звичайною ціною лишилося: навички ^0000FF%s^000000 з 10, характеристики ^0000FF%s^000000 з 10.
+Price: ^FF0000%sz^000000.	Ціна: ^FF0000%sz^000000.
+After this you will have left at the normal price: skills %s of 10, stats %s of 10.	Після цього за звичайною ціною лишиться: навички %s з 10, характеристики %s з 10.
+Are you sure you want to change to %s?	Ти впевнений, що хочеш змінити на %s?
+This is Pallete Number^FF9009 %s ^000000!	Це палітра номер^FF9009 %s ^000000!
+Mr. Prisoner #%s,	Пане в'язню №%s,
+Ms. Prisoner #%s,	Пані в'язню №%s,
+OK, we could release you for ^FF0000%sz^000000.	Гаразд, ми можемо відпустити тебе за ^FF0000%sz^000000.
+Alas, there's your bank account info... ^FF0000%sz^000000... in the case. It's not enough.	На жаль, ось дані твого рахунку... ^FF0000%sz^000000... у справі. Цього недостатньо.
+I want you to gather ^FF0000%s Orange Net Mushroom^000000.	Я хочу, щоб ти зібрав ^FF0000%s Orange Net Mushroom^000000.
+Let me see... %s of almost eadible ones...	Подивимося... %s майже їстівних...
+And %s useless deadly ones.	І %s непотрібних смертельних.
+OK, you must bring me ^FF0000%s^000000 edible ^FF0000Orange Net Mushroom^000000 toadstoo.. shrooms.	Гаразд, ти маєш принести мені ^FF0000%s^000000 їстівних ^FF0000Orange Net Mushroom^000000 поганок.. грибів.
+%s from %s:00 till %s:00	%s з %s:00 до %s:00
+From %s %s:00 till %s %s:00	З %s %s:00 до %s %s:00
+Ahh welcome fellow Treasure Hunter %s.	А, ласкаво просимо, колего-шукачу скарбів %s.
+%s don't you have something better you could be doing? Like a quest.	%s, хіба тобі нема чим краще зайнятися? Наприклад, квестом.
+Well %s if you want to be a Treasure Hunter first you must.	Що ж, %s, якщо хочеш стати Шукачем скарбів, спершу ти маєш.
+Hmmm you don't seem to have ^FF000025,000z^000000 %s. Please come back when you do.	Гм, схоже, у тебе немає ^FF000025,000z^000000, %s. Будь ласка, повертайся, коли будуть.
+Well %s if you wish to take a quest go talk to the fellow Treasure Hunter in the other room there.	Що ж, %s, якщо хочеш узяти квест, іди поговори з колегою-шукачем скарбів у тій кімнаті.
+Yes %s I will take you to our shop right away!	Так, %s, я одразу відведу тебе до нашої крамниці!
+Welcome to the Treasure Hunters Guild %s.	Ласкаво просимо до Гільдії шукачів скарбів, %s.
+Look %s, you can only 1 quest at a time, you should finish the quest unless you have given up.	Слухай, %s, можна мати лише 1 квест за раз, тобі слід завершити квест, якщо ти не здався.
+You currently have ^FF0000%s^000000 treasure tokens!!!	Зараз у тебе ^FF0000%s^000000 жетонів скарбів!!!
+Alright maybe next time %s.	Гаразд, може, наступного разу, %s.
+Call in %s hours later.	Звернися через %s годин.
+I'm so happy to see one of these Emperiums! Thank you %s.	Я така рада бачити один із цих Emperium! Дякую, %s.
+Hello mister %s.	Привіт, пане %s.
+Hello %s welcome to Alberta.	Привіт, %s, ласкаво просимо до Alberta.
+Hello %s welcome to the Mage Guild.	Привіт, %s, ласкаво просимо до Гільдії магів.
+Hello %s, Where is my box of Toad Tounges?.	Привіт, %s, де моя коробка жаб'ячих язиків?.
+Hello %s welcome to Morroc.	Привіт, %s, ласкаво просимо до Morroc.
+Ahh, %s! Welcome to the Offical Treasure Hunter's Guild Shop.	А, %s! Ласкаво просимо до офіційної крамниці Гільдії шукачів скарбів.
+%s The Hero!	%s Герой!
+Kill %s more Seals and return.	Убий ще %s Seal і повертайся.
+Kill %s more Poporings and come back.	Убий ще %s Poporing і повертайся.
+Well... %s	Що ж... %s
+You haven't spoken to all the elders yet (%s/3).	Ти ще не поговорив з усіма старійшинами (%s/3).
+The masters in Comodo haven't finished training you (%s/3).	Майстри в Comodo ще не завершили твоє навчання (%s/3).
+(Already collected: ^0000FF%s^000000 / 10000)	(Уже зібрано: ^0000FF%s^000000 / 10000)
+Thank you! I took %s pcs. Now I have %s out of 10,000.	Дякую! Я взяв %s шт. Тепер у мене %s із 10,000.
+Remaining to bring: **%s** pcs.	Лишилося принести: **%s** шт.
+Excellent! I took **%s** pcs of Meat and fed it to the warriors.	Чудово! Я взяв **%s** шт. м'яса й нагодував воїнів.
+Still need **%s** pcs more. I am waiting.	Ще потрібно **%s** шт. Я чекаю.
+You don't have enough water! I need exactly **10 pieces**. Currently, you only have %s. Return when you have them all.	Тобі бракує води! Мені потрібно рівно **10 штук**. Зараз у тебе лише %s. Повертайся, коли матимеш усе.
+Wolf Claws delivered: [ %s / 1500 ]	Здано Wolf Claw: [ %s / 1500 ]
+Skeleton Bones delivered: [ %s / 1500 ]	Здано Skeleton Bone: [ %s / 1500 ]
+Greetings. I can alter the visual appearance of your ^00FF00%s^000000, so no one will know who you truly are.	Вітаю. Я можу змінити зовнішній вигляд твого ^00FF00%s^000000, тож ніхто не дізнається, хто ти насправді.
+New style for ^00FF00%s^000000 has been successfully bound to your essence!	Новий стиль для ^00FF00%s^000000 успішно прив'язано до твоєї сутності!
+[Slot %s/3]	[Слот %s/3]
+Current weight: ^0000FF%s.%s^000000 / 2000.0	Поточна вага: ^0000FF%s.%s^000000 / 2000.0
+Zeny: ^00AA00%s^000000	Zeny: ^00AA00%s^000000
+If you give me ^FF0000%s^000000 of any cards,	Якщо даси мені ^FF0000%s^000000 будь-яких карт,
+I found only ^FF0000%s^000000 cards.	Я знайшов лише ^FF0000%s^000000 карт.
+Please come back when you have at least %s.	Будь ласка, повертайся, коли матимеш щонайменше %s.
+Destroy ^FF0000%s^000000?	Знищити ^FF0000%s^000000?
+Amount: %s	Кількість: %s
+Your client is in %s: NPC dialogs in it will come later, English until then.	Your client is in %s: NPC dialogs in it will come later, English until then.
+%sClose	%sClose
+The language is %s now.	The language is %s now.
+[Shorty]	[Коротун]
+[Dwarf Grunburti]	[Гном Грюнбурті]
+[High Priest Zhed]	[Первосвященик Зед]
+[Mingmin]	[Мінмін]
+[Agent]	[Агент]
+[Nelliorde]	[Нелліорд]
+[Kardui]	[Кардуї]
+[Raffle Researcher]	[Дослідник Раффлів]
+[Cat Gamers Director]	[Директор Cat Gamers]
+[Orc Warrior]	[Орк-воїн]
+[Hermite Charles]	[Відлюдник Шарль]
+[Gelkah]	[Гелька]
+[Mysterious Blacksmith]	[Таємничий коваль]
+[Shay]	[Шей]
+[Hisie]	[Хісі]
+[Clever]	[Клевер]
+[Enrico Kaili]	[Енріко Кайлі]
+[Shenime]	[Шеніме]
+[Gatti]	[Гатті]
+[Father Bamph]	[Отець Бамф]
+[Pisruik]	[Пісруїк]
+[Boya]	[Боя]
+[Wuhari]	[Вухарі]
+[Rebarev Doug]	[Ребарев Даг]
+[Vestri]	[Вестрі]
+[Mojo]	[Моджо]
+[Austri]	[Аустрі]
+[Nurse Las]	[Медсестра Лас]
+[Hiel]	[Хіель]
+[Librarian Jekan]	[Бібліотекар Джекан]
+[Etran]	[Етран]
+[Ser]	[Сер]
+[Grimm]	[Грімм]
+[Biscuit]	[Бісквіт]
+[Memo]	[Мемо]
+[Paa]	[Паа]
+[Madeleine Chu]	[Мадлен Чу]
+[Lania]	[Ланія]
+[Cheshire]	[Чешир]
+[Frede]	[Фреде]
+[New Oz]	[Новий Оз]
+[Melody-Jack]	[Мелоді-Джек]
+[Master Velofos]	[Майстер Велофос]
+[KungKung]	[КунгКунг]
+[High Priestess Niren]	[Верховна жриця Нірен]
+[Ragi]	[Рагі]
+[HesLanta]	[ХесЛанта]
+[Boshuu]	[Бошуу]
+[Tribal Chief Paiko]	[Вождь племені Пайко]
+[Daughter Luen]	[Донька Луен]
+[N. A]	[N. A]
+[Basshu]	[Басшу]
+[Milla]	[Мілла]
+[Dorian]	[Доріан]
+[Ibrahim]	[Ібрагім]
+[Kuka]	[Кука]
+[Sir Chilias'Tyus]	[Сер Хіліас'Тіус]
+[BK]	[БК]
+[Du Lian]	[Ду Лянь]
+[Han Garam]	[Хан Гарам]
+[Moonho Ahn]	[Мунхо Ан]
+[Robert]	[Роберт]
+[Akki]	[Аккі]
+[Cleanyang]	[Кліньян]
+[Morris]	[Морріс]
+[Rican]	[Рікан]
+[Theore]	[Теоре]
+[Lero]	[Леро]
+[Tattooist]	[Татуювальник]
+[Librarian]	[Бібліотекар]
+[Katinshuell]	[Катіншуель]
+[Instructor Ur]	[Інструктор Ур]
+[Imelda]	[Імельда]
+[Ghenirhemin]	[Генірхемін]
+[Man]	[Чоловік]
+[Steel Vigilante]	[Сталевий вартовий]
+[Lowen Ellenen]	[Ловен Елленен]
+[Nordri]	[Нордрі]
+[Investment Cat Helper]	[Кіт-помічник з інвестицій]
+[Pedro the Sailor]	[Моряк Педро]
+[Bayani]	[Баяні]
+[Alcouskou]	[Алькуску]
+[Doha]	[Доха]
+[Phong in Mumbaki]	[Фонг у Мумбакі]
+[Recruiter]	[Вербувальник]
+[Homnya]	[Хомня]
+[Manager Cat]	[Менеджер Кіт]
+[Totoy]	[Тотой]
+[Tialfi]	[Тіальфі]
+[Merry Badger]	[Веселий борсук]
+[Hooksha]	[Хукша]
+[Mike]	[Майк]
+[Sudri]	[Судрі]
+[Shaman]	[Шаман]
+[Linguist Devore]	[Лінгвіст Девор]
+[Tikbalang Expert]	[Знавець Тікбаланга]
+[Priestess Nemma]	[Жриця Немма]
+[Yklah]	[Іклах]
+[Mother Rosa]	[Мати Роза]
+[Chef Nyas]	[Шеф-кухар Ньяс]
+[Charo]	[Чаро]
+[Pandoi]	[Пандой]
+[Garrison]	[Гарнізон]
+[Marybell]	[Мерібель]
+[Ghost Tree]	[Дерево-привид]
+[Larjes]	[Лар'єс]
+[Michael]	[Майкл]
+[Costello]	[Костелло]
+[Priestess Panno]	[Жриця Панно]
+[Puchuchartan]	[Пучухартан]
+[Colonel Vito]	[Полковник Віто]
+[Antoine]	[Антуан]
+[Cecilia]	[Сесілія]
+[Karkatan]	[Каркатан]
+[Historian]	[Історик]
+[Leader]	[Ватажок]
+[Habir Moah]	[Хабір Моа]
+[Muff]	[Мафф]
+[Scholar]	[Учений]
+[Locksmith Lockenlock]	[Слюсар Локенлок]
+[Lime Evenor]	[Лайм Евенор]
+[Father Dames]	[Отець Дамес]
+[Geologist Mali]	[Геолог Малі]
+[Master of Hunting]	[Майстер полювання]
+[Kaibara]	[Кайбара]
+[Cukure]	[Кукуре]
+[Mr. McPhy]	[Пан Макфі]
+[Ikusa]	[Ікуса]
+[Pope]	[Папа]
+[Terrian]	[Терріан]
+[Gem]	[Джем]
+[Dashia]	[Дашія]
+[Talking Dog]	[Пес, що говорить]
+What words go in the empty spaces of []?	Які слова пропущено в []?
+[Leo]	[Лео]
+[Monster Tamer YuU]	[Приборкувач монстрів ЮЮ]
+[Aadin]	[Аадін]
+[Vitre]	[Вітре]
+[Glaces]	[Гласес]
+[Wuhuru]	[Вухуру]
+[Cruyan]	[Круян]
+[Mrs. McPhy]	[Пані Макфі]
+[The Wanderer]	[Мандрівник]
+[Elysia]	[Елізія]
+[Ahat]	[Ахат]
+[Vincent]	[Вінсент]
+[Poby]	[Побі]
+[Clerk Rhawyne]	[Писар Рейвін]
+[Isco]	[Іско]
+I will need...	Мені знадобиться...
+too many things with you.	забагато речей із собою.
+[Welshyun]	[Велшюн]
+[Historian Rodafrian]	[Історик Родафріан]
+[Commander Joel]	[Командир Джоел]
+[ Muyeon ]	[ Муйон ]
+[Tomas, Village Chief]	[Томас, староста селища]
+[Bent Old Lady]	[Згорблена бабуся]
+[Kusmi]	[Кусмі]
+[Food Distributer]	[Роздавач їжі]
+[Desalination Facility Manager]	[Керівник опріснювальної установки]
+[Vanessa]	[Ванесса]
+[Dancer]	[Танцівниця]
+[Manager]	[Менеджер]
+[Bain]	[Бейн]
+[Galfos]	[Галфос]
+[Map Expert]	[Знавець мап]
+[Vyhannus]	[Вайханнус]
+[Yube]	[Юбе]
+[Nyangson]	[Ньянсон]
+[Village Chief]	[Староста селища]
+I understand.	Я розумію.
+[Radimir]	[Радимир]
+[Timid Cat]	[Боязкий кіт]
+[Party Recruiting Expert]	[Знавець набору в групи]
+[Battleground Expert]	[Знавець полів битв]
+[Memorial Dungeon Expert]	[Знавець меморіальних підземель]
+[Chungwolmang]	[Чунволман]
+[Tetsu]	[Тецу]
+[Kid Karyn]	[Малий Карін]
+[Camel Farm Owner Saraman]	[Власник верблюжої ферми Сараман]
+[Rohtert]	[Ротерт]
+[Siege Expert]	[Знавець облог]
+[Oliver]	[Олівер]
+[Giranni]	[Жиранні]
+[Fili]	[Філі]
+[Roku]	[Року]
+[Old Man Nardo]	[Старий Нардо]
+[Pauchon]	[Пошон]
+[Karam Pucci]	[Карам Пуччі]
+[Phendark]	[Фендарк]
+[Hallandaute]	[Халландоте]
+[Wola]	[Вола]
+[Girocker]	[Жирокер]
+[Moltuka]	[Молтука]
+[Aesop]	[Езоп]
+[Esklah]	[Ескла]
+[Minuel]	[Мінуель]
+[Woeon]	[Воеон]
+[Old Legend Teller]	[Старий оповідач легенд]
+[Niren]	[Нірен]
+[Retired Soldier]	[Відставний солдат]
+[Busy-Looking Boy]	[Заклопотаний хлопчик]
+[Zabaroo]	[Забару]
+[Lasda]	[Ласда]
+[ Chunghae ]	[ Чунхе ]
+Take the request.	Узяти завдання.
+[Pura]	[Пура]
+[Mark Esha]	[Марк Еша]
+[Bourbon]	[Бурбон]
+[Professor Worm]	[Професор Черв'як]
+[Diwata]	[Діавата]
+[Huey]	[Х'юї]
+[Achiha]	[Ачіха]
+[Investigator]	[Слідчий]
+[Chief Officer]	[Начальник]
+[Ragged Man]	[Обірванець]
+[Fairy Carpenter]	[Фея-тесля]
+[Eirinn]	[Ейрінн]
+[Walker]	[Вокер]
+[Clanux Heffron]	[Кланукс Хеффрон]
+[Grout'he]	[Гру'те]
+[F. Harrison]	[Ф. Гаррісон]
+How can I help you?	Чим можу допомогти?
+[Erious]	[Еріус]
+[Syklah]	[Сікла]
+[Sage Kasyapa]	[Мудрець Кашьяпа]
+[Laponte]	[Лапонте]
+[Bouy]	[Буй]
+[Pipielle]	[Піпієль]
+[Guard Leader]	[Начальник варти]
+Good luck.	Щасти.
+[Kurdt]	[Курдт]
+[Exhausted-Looking Woman]	[Виснажена жінка]
+[Mr. Shendar]	[Пан Шендар]
+[Maheo]	[Махео]
+[Tragis]	[Трагіс]
+[Tyler]	[Тайлер]
+[Fome]	[Фоме]
+[President of Meeting]	[Голова зборів]
+[Rato]	[Рато]
+[Budidai]	[Будідай]
+[Nurse]	[Медсестра]
+[Shawn McCurdy]	[Шон Маккерді]
+[Gomer]	[Гомер]
+[Goodday]	[Гуддей]
+Well, that was	Що ж, це було
+[Wagan]	[Ваган]
+[ Young Scholar ]	[ Молодий учений ]
+[Callandiva]	[Калландіва]
+[Gobonge]	[Гобонге]
+[Chemist Morgenstein]	[Хімік Моргенштайн]
+[Morf]	[Морф]
+[Arjen]	[Арьєн]
+[Neris]	[Неріс]
+[Leblo]	[Лебло]
+[Hianna]	[Хіанна]
+[Romeo]	[Ромео]
+[Shelby]	[Шелбі]
+[Ingrid]	[Інгрід]
+[Al Hamad]	[Аль Хамад]
+[Feylin]	[Фейлін]
+Teleport to a nearby city.	Телепортуватися до найближчого міста.
+[Lea]	[Лея]
+[Curious Sapha]	[Допитливий Сафа]
+Stop reading.	Припинити читати.
+[Roy]	[Рой]
+[Eff]	[Ефф]
+[Fallen Angel]	[Занепалий ангел]
+[Dhong the Guard]	[Вартовий Донг]
+[Human]	[Людина]
+[Bulma]	[Бульма]
+[Foreign Merchant]	[Іноземний торговець]
+[Archeologist]	[Археолог]
+[ Junghee ]	[ Чонхі ]
+[Thorn]	[Торн]
+[Hound]	[Гончак]
+[Agent Geck]	[Агент Гек]
+[Stew]	[Стю]
+[Euridi]	[Еврідіка]
+[Chulsoo]	[Чолсу]
+Ignore	Ігнорувати
+[Monster Tamer Iwado]	[Приборкувач монстрів Івадо]
+[Monster Tamer Shogo]	[Приборкувач монстрів Сьоґо]
+[Kasis]	[Касіс]
+[Suspicious Man]	[Підозрілий чоловік]
+[Guildsman]	[Член гільдії]
+[Geologist Gio]	[Геолог Джо]
+[Metto]	[Метто]
+[Brian]	[Браян]
+[Svery]	[Свері]
+Keep reading.	Читати далі.
+[Brie]	[Брі]
+[Bob]	[Боб]
+[Malaya Immigrant]	[Переселенець у Malaya]
+[Fishee]	[Фіші]
+Dismiss	Відпустити
+[Zealotus]	[Зелот]
+[Royal Myst]	[Королівська Міст]
+5 Yellow Gemstones	5 Yellow Gemstones
+[Gershuan]	[Гершуан]
+[Ditze]	[Діце]
+[Man in Hiding]	[Чоловік у схованці]
+[Father Biscuss]	[Отець Біскус]
+[Urstialla]	[Урстіалла]
+[Absar]	[Абсар]
+[Naomi]	[Наомі]
+[Kalipo]	[Каліпо]
+[Carpenter Fon]	[Тесля Фон]
+[Goatie]	[Козлик]
+[Pompe]	[Помпе]
+[Ketchup]	[Кетчуп]
+[Rodel the Guard]	[Вартовий Родел]
+[Pitt]	[Пітт]
+[Elephantine]	[Слонятко]
+[Bow-wow]	[Гав-гав]
+[Woof-grrr]	[Гав-гррр]
+Oh...?	О...?
+Umm...	Гм...
+20 Gold	20 Gold
+What do you want?	Чого ти хочеш?
+[Bonnie Imbullea]	[Бонні Імбуллеа]
+[Organic Soap Maker Ivory]	[Миловарка Айворі]
+The Juno Monster Society is in the process of subjugation quests. But you still seem a little weak to carry out the quests.	Товариство монстрів Juno зараз видає квести на винищення. Але ти поки що здаєшся трохи слабким для таких квестів.
+[Marina]	[Марина]
+[Aigu]	[Айгу]
+[Tutorial Goal]	[Мета навчання]
+[Papyrus]	[Папірус]
+[Lash]	[Леш]
+[Moreng]	[Моренг]
+[Balumin]	[Балумін]
+[Prison Guard]	[Тюремний наглядач]
+[Eryu]	[Ерю]
+[Port Malaya Villager]	[Мешканець порту Malaya]
+[Nurse Maenne]	[Медсестра Маенне]
+[Nan Hyang]	[Нан Хян]
+And...	І...
+What are you doing here?	Що ти тут робиш?
+[Rosa Ellenen]	[Роза Елленен]
+[Zan.Huadoku]	[Зан.Хуадоку]
+[Leon]	[Леон]
+[Burled]	[Бурлед]
+[Jhonnita]	[Джоніта]
+[Louis]	[Луї]
+[Young man]	[Юнак]
+[Lachellen]	[Лашеллен]
+[Knit]	[Ніт]
+[Awfully Suspious Dealer]	[Вкрай підозрілий торговець]
+[Romel]	[Ромель]
+[Kiko in Mumbaki]	[Кіко в Мумбакі]
+Guardian has been installed, guardian will protect our guild base against enemies.	Страж встановлено, страж захищатиме нашу базу гільдії від ворогів.
+[Toshu]	[Тошу]
+No thanks.	Ні, дякую.
+Yes, sir!	Так, пане!
+[Pavel]	[Павло]
+[Ishmael]	[Ізмаїл]
+[Rogue Guild Agent]	[Агент Гільдії розбійників]
+Leave	Піти
+[Dieshin Man]	[Чоловік із Дієшина]
+[Kiren]	[Кірен]
+[Calyon]	[Каліон]
+[Rose]	[Роза]
+[Alp Ocart]	[Альп Окарт]
+[Chiba]	[Чіба]
+Stop.	Стоп.
+[Donovan]	[Донован]
+[Cute Pet Manager]	[Доглядач милих улюбленців]
+[Wickebine]	[Вікебайн]
+[Mysterious Man]	[Таємничий чоловік]
+Wait, wait...	Стривай, стривай...
+What is it?	Що таке?
+[Jack O]	[Джек О]
+Okay.	Гаразд.
+^3355FF*Whiz Whiz*^000000	^3355FF*Вжух-вжух*^000000
+[Kimeunbang]	[Кимин Бан]
+[Teacher]	[Учитель]
+[Hamion]	[Хаміон]
+[Jesse]	[Джессі]
+[Little Curdie]	[Малий Керді]
+[Vigilante]	[Вартовий порядку]
+It seems like there are too many types of items. Let's try again after reducing the number of types.	Здається, у тебе забагато типів предметів. Спробуймо ще раз, коли зменшиш кількість типів.
+[Maries]	[Марі]
+[Old Man in Dilemma]	[Старий у скруті]
+[Tired-looking Fairy]	[Втомлена фея]
+[Gyo]	[Ґьо]
+[Ki]	[Кі]
+[Munak's Grandma]	[Бабуся Мунак]
+[Muscle Man]	[Силач]
+Remember these needed materials, and come back after you're positive you have them all.	Запам'ятай ці потрібні матеріали й повертайся, коли будеш певен, що маєш усе.
+However, the time has not come yet. So wait until then. Muhahaha!	Однак час ще не настав. Тож чекай до того часу. Му-ха-ха-ха!
+Okay...then.	Гаразд... тоді.
+....however, you seem to be slower than other human...	....однак ти, здається, повільніший за інших людей...
+I start to wonder if you can have the godly item this time or not. Anyways, go for it!	Починаю сумніватися, чи отримаєш ти цього разу божественний предмет. Хай там як, уперед!
+Yes?	Так?
+[Kellasus]	[Келласус]
+[Gatei]	[Гатеї]
+[Broom Grandma]	[Бабуся з мітлами]
+[Historian Mondo]	[Історик Мондо]
+[Idle Merchant]	[Бездіяльний торговець]
+[Sahedi]	[Сахеді]
+Receive a subjugation quest.	Отримати квест на винищення.
+[Sponiac]	[Споніак]
+[Zoologist]	[Зоолог]
+[Entomologist]	[Ентомолог]
+[Biologist]	[Біолог]
+[Johan]	[Йохан]
+[Avalanche]	[Лавина]
+[Litrip]	[Літріп]
+[Village Man]	[Мешканець селища]
+[Dr. Boon]	[Доктор Бун]
+[Euridi's Friend]	[Подруга Еврідіки]
+[Order of the Knights Head]	[Глава Ордену лицарів]
+Sorry.	Вибач.
+[Juicer Marx Hansen]	[Соковар Маркс Гансен]
+[Ses]	[Сес]
+[Orc Hero]	[Орк-герой]
+What are you talking about?	Про що ти говориш?
+[Emma Searth]	[Емма Серт]
+[Juan]	[Хуан]
+[Gooho Ahn]	[Гухо Ан]
+[Bajin]	[Баджин]
+[ Jagyeom ]	[ Джагьом ]
+Please inform me when you've cleared this request.	Будь ласка, повідом мене, коли виконаєш це завдання.
+[Gatekeeper of Krakatau Volcano]	[Брамник вулкана Krakatau]
+[Diel Guard]	[Вартовий Diel]
+[Kareka]	[Карека]
+[Golie]	[Голі]
+[Maggi Steen]	[Маггі Стін]
+It seems like my possessions are too heavy. Let's try again after lightening the load.	Здається, мої речі надто важкі. Спробуймо ще раз, коли полегшиш вантаж.
+[Child with Cat]	[Дитина з котом]
+Oh!	О!
+Would you like me	Хочеш, щоб я
+[Sakjul]	[Сакджул]
+Hmm.. You brought plenty of materials, but you're short on zeny.	Гм.. Матеріалів ти приніс досить, але тобі бракує zeny.
+[Cuaque Donon]	[Куаке Донон]
+[Bahed]	[Бахед]
+[Stangckle]	[Стангкл]
+[CiCi]	[СіСі]
+That's why we're dispatching Map Examiners to various places to subdue monsters.	Тому ми й розсилаємо Дослідників мап у різні місця, щоб приборкувати монстрів.
