@@ -114657,3 +114657,303 @@ To exclude just because someone's an outsider doesn't seem like a good idea anym
 So, changed your mind about sharing your spirit?	Так что, передумал делиться своим духом?
 Hand over the prepared items.	Отдать подготовленные вещи.
 Ahh... Thank you.	А-а... Спасибо.
+Now I can be at peace for some time...	Теперь я какое-то время буду спокоен...
+...Peace is always good. Yes.	...Покой — это всегда хорошо. Да.
+- Gave Holy Water and Blue Gemstone to Old Man Nardo.-	- Отданы Holy Water и Blue Gemstone старику Nardo.-
+-With the Old Man as last, enough Holy Artifacts have been given out.-	-Старик был последним, святых артефактов роздано достаточно.-
+When you have the time, could you help me out with something?	Когда будет время, поможешь мне с одним делом?
+I'm fine now... I mean later.	Сейчас мне нормально... То есть позже.
+Ah, you again? Thanks for the help back then.	А, снова ты? Спасибо за помощь тогда.
+Speak.	Говори.
+The Old Man and the Cast Iron Cauldron	Старик и Cast Iron Cauldron
+Port Malaya is a beautiful city.	Port Malaya — красивый город.
+The old and new are in perfect harmony.	Старое и новое здесь в совершенной гармонии.
+Of course there's the recent problem with ghosts wondering about...	Конечно, недавно появилась проблема с призраками, которые бродят...
+It relieves me that you and other young people are working hard on it.	Мне спокойнее, что ты и другая молодёжь усердно над этим работаете.
+^4d4dffThere's no Spiritual Protection to give to the Old Man.^000000	^4d4dffНет духовного оберега, чтобы дать старику.^000000
+Is this a new Spiritual Protection made from traditional methods?	Это новый духовный оберег, сделанный по традиционному методу?
+I am grateful that you'd replace mine with a new one.	Я благодарен, что ты заменишь мой на новый.
+I am always in your and Imelda's debt.	Я всегда в долгу перед тобой и Imelda.
+-Delivered the Spiritual Protection to Old Man Nardo.-	-Духовный оберег доставлен старику Nardo.-
+- With the Old Man as last, all Spiritual Protections have been delivered. Head back to Imelda.-	- Старик был последним, все духовные обереги доставлены. Возвращайся к Imelda.-
+What? A new Spiritual Protection?	Что? Новый духовный оберег?
+I'm okay. I still have the one you gave me before.	Мне и так хорошо. У меня ещё тот, что ты дал раньше.
+Could you give me a new one when this one wears out?	Дашь мне новый, когда этот износится?
+Hmm... You don't look strong enough to travel to Baryo.	Хм... Ты не кажешься достаточно сильным, чтобы дойти до Baryo.
+I'm sorry but I can't let you carry the precious Cast Iron Cauldron.	Извини, но я не могу поручить тебе драгоценный Cast Iron Cauldron.
+You've delivered the Cast Iron Cauldron to Baryo, so that's enough for today.	Ты доставил Cast Iron Cauldron в Baryo, так что на сегодня достаточно.
+No matter how strong a cauldron is, even with the toughest cast iron, it only lasts a day.	Каким бы прочным ни был котёл, даже из самого твёрдого чугуна, он служит лишь день.
+Help me out again tomorrow if you can.	Помоги мне снова завтра, если сможешь.
+So, are you well and well fed?	Так что, ты здоров и сыт?
+Come back again when you have the time.	Приходи снова, когда будет время.
+It's about the Cast Iron Cauldron, but it can wait for after your current errand.	Это насчёт Cast Iron Cauldron, но может подождать, пока выполнишь текущее поручение.
+Did you deliver the cauldron in one piece?	Ты доставил котёл целым?
+Kiko in Mumbaki should have given you a Spiritual Protection. Do you have it?	Kiko in Mumbaki должен был дать тебе духовный оберег. Он у тебя?
+You must have left it somewhere. Go fetch it please.	Наверное, ты его где-то оставил. Пожалуйста, сходи возьми.
+Good. It's the Spiritual Protection promised by Kiko in Mumbaki in return.	Хорошо. Это духовный оберег, который Kiko in Mumbaki обещал взамен.
+I know Imelda makes them and you bring them every day, but more the Spiritual Protections, the better.	Знаю, что Imelda их делает, а ты каждый день приносишь, но чем больше духовных оберегов, тем лучше.
+Please stop by again.	Пожалуйста, заходи ещё.
+I always prepare the Cast Iron Cauldron needed at Baryo.	Я всегда готовлю Cast Iron Cauldron, нужный в Baryo.
+This should help against the Bakonawa troubles.	Это должно помочь против бед с Bakonawa.
+Yes, the Cast Iron Cauldron.	Да, Cast Iron Cauldron.
+I'd like you to do it for me...	Я хотел бы, чтобы ты сделал это для меня...
+Cast Iron Cauldron??	Cast Iron Cauldron??
+I'm busy right now.	Я сейчас занят.
+It's because of the Bakonawa.	Это из-за Bakonawa.
+Beat the cauldron and the surprised Bakonawa spits back out the moon.	Бьёшь в котёл — и испуганная Bakonawa выплёвывает луну обратно.
+Baryo Mahiwaga is close to where Bakonawa lives, so they are always prepared for trouble.	Baryo Mahiwaga рядом с тем местом, где живёт Bakonawa, так что там всегда готовы к беде.
+Enough Cast Iron Cauldrons must be prepared for beating.	Нужно подготовить достаточно Cast Iron Cauldron, чтобы в них бить.
+But the forge is better here.	Но кузница лучше здесь.
+So I deliver them every day.	Так что я доставляю их каждый день.
+This is the Cast Iron Cauldron. They have fine blacksmiths in Malaya.	Это Cast Iron Cauldron. В Malaya отличные кузнецы.
+Deliver this to Kiko in Mumbaki at the nearby town of Baryo Mahiwaga.	Доставь это Kiko in Mumbaki в соседний городок Baryo Mahiwaga.
+I'm sorry, you must be very busy.	Извини, ты, наверное, очень занят.
+(He evades your gaze and ignores you.)	(Он избегает твоего взгляда и игнорирует тебя.)
+....So cold-hearted.	....Такой бессердечный.
+And here we are, always trembling in anxiety...	А мы здесь всегда дрожим от тревоги...
+Not even allowed the peace of mind...	Даже душевного покоя не позволено...
+... You..	... Ты..
+But... you must be the one they're talking about...	Но... ты, наверное, тот, о ком все говорят...
+Are you the one who fends off the ghosts?	Это ты отгоняешь призраков?
+If it's okay with you, can I have one of your belongings or some hair?	Если ты не против, можно мне какую-нибудь твою вещь или волосок?
+I want to carry it... Like a charm of sort.	Я хочу носить её с собой... Как оберег или что-то такое.
+Romel looks in your way with a sad look.	Romel грустно смотрит на тебя.
+He'll surely take a hair or pull a sleeve if he had his way!	Будь его воля, он непременно выдернул бы волосок или оторвал бы рукав!
+Frankly speaking, it's for the peace of mind.	Честно говоря, это для душевного покоя.
+With it, I could face them with more boldness.	С ней я мог бы смелее им противостоять.
+I mean, I'm relying on such items,	То есть я полагаюсь на такие вещи,
+but I am braver with them.	но с ними я смелее.
+Hand him the prepared items	Отдать ему подготовленные вещи
+Oh... Thank you.	О... Спасибо.
+I can feel your spirit.	Я чувствую твой дух.
+This will keep me safe.	Это убережёт меня.
+Hey... Could you give some for my daughter as well?	Эй... А можно и для моей дочери?
+- Gave Romel the prepared Holy Water and Blue Gemstone.-	- Отданы Romel подготовленные Holy Water и Blue Gemstone.-
+-With Romel as last, I think enough Holy Artifacts have been given.-	-Romel был последним, кажется, святых артефактов роздано достаточно.-
+The Holy Artifact is in good hands.	Святой артефакт в надёжных руках.
+Same with my daughter.	И у моей дочери тоже.
+The people of the neighboring Baryo Mahiwaga are so strong. Even their children play in the forest. I can't imagine myself doing that.	Люди из соседнего Baryo Mahiwaga такие сильные. Даже их дети играют в лесу. Не представляю себя на их месте.
+Give Spiritual Protection	Дать духовный оберег
+How are things?	Как дела?
+I am at peace these days.	Нынче я спокоен.
+A new Spiritual Protection?	Новый духовный оберег?
+The one you gave me before still works fine.	Тот, что ты дал раньше, до сих пор хорошо работает.
+^4d4dffThere are no Spiritual Protections to give to Romel.^000000	^4d4dffНет духовного оберега, чтобы дать Romel.^000000
+A new Spiritual Protection.	Новый духовный оберег.
+I was thinking this one had worn out... Thanks for coming.	Я как раз думал, что этот износился... Спасибо, что пришёл.
+This Spiritual Protection will also protect us.	Этот духовный оберег тоже нас защитит.
+- Delivered Romel his Spiritual Protection.-	- Romel доставлен духовный оберег.-
+- With Romel as last, all Spiritual Protections have been delivered. Head back to Imelda.-	- Romel был последним, все духовные обереги доставлены. Возвращайся к Imelda.-
+..........gasp!	..........ах!
+(When your eyes met with hers, she ran and hid behind her father.)	(Как только ваши взгляды встретились, она побежала и спряталась за отца.)
+Talah might be taken away tonight.	Talah могут забрать этой ночью.
+Scary kids might come to Talah.	К Talah могут прийти страшные дети.
+When Talah tugs at Romel's shirt, Romel looks at you with a sad gaze.	Когда Talah дёргает Romel за рубашку, Romel грустно смотрит на тебя.
+Better do something before they take a button from you...	Лучше что-то сделать, прежде чем у тебя заберут пуговицу...
+....I..umm... that.....	....Я..э-э... тот.....
+.........oh... Daddy....	.........ох... Папа....
+Hey, could you give my daughter a button or some hair of yours?	Эй, не дал бы ты моей дочери пуговицу или волосок?
+She has trouble sleeping at night .......	Ей трудно спать ночью .......
+Wouldn't she be able to sleep well if she had something from you as a lucky charm?	Разве она не будет спать лучше, если у неё будет что-то от тебя как талисман?
+Talah looks from you to her father with inquisitive eyes.	Talah любопытно переводит взгляд с тебя на отца.
+I dont know for sure	Я не знаю наверняка,
+but I get a warm feel from them.	но от них мне тепло.
+Daddy's braver now and that makes Talah stronger too.	Папа теперь смелее, и от этого Talah тоже сильнее.
+.... Can I say hello?	.... Можно поздороваться?
+Hello... there...	Привет... тебе...
+Pretty blue stones...!	Красивые синие камушки...!
+Oooooh~ They're beautiful!	О-о-о~ Какие красивые!
+Is this stone going to keep Talah safe?	Этот камушек убережёт Talah?
+- Delivered the Holy Water and Blue Gemstone to Talah. -	- Holy Water и Blue Gemstone доставлены Talah. -
+-With Talah as last, I think enough Holy Artifacts have been given.-	-Talah была последней, кажется, святых артефактов роздано достаточно.-
+Daddy told me to hold on to the Holy Artifact really tight.	Папа сказал крепко держать святой артефакт.
+So it keeps away bad ghosts...	Чтобы он отгонял плохих призраков...
+Hello...	Привет...
+Hi there?	Привет?
+...Hey...Thank you.	...Эй...Спасибо.
+You're keeping us safe aren't you?	Ты же нас оберегаешь, правда?
+^4d4dffThere is no Spiritual Protection to give to Talah.^000000	^4d4dffНет духовного оберега, чтобы дать Talah.^000000
+Is this a new Spiritual Protection?	Это новый духовный оберег?
+Talah can sleep well now with the Spiritual Protection.	С духовным оберегом Talah теперь хорошо спит.
+Daddy likes it too.	Папе он тоже нравится.
+- Delivered new Spiritual Protection to Talah.-	- Talah доставлен новый духовный оберег.-
+- With Talah as last, all Spiritual Protections have been delivered. Head back to Imelda. -	- Talah была последней, все духовные обереги доставлены. Возвращайся к Imelda. -
+The one you gave before still keeps Talah safe.	Тот, что ты дал раньше, до сих пор оберегает Talah.
+A device to evaporate sea water is buried in the sand...	В песок закопано устройство для выпаривания морской воды...
+There's enough salt.	Соли достаточно.
+A device to evaporate sea water is installed in the Sand Trap.	В Sand Trap установлено устройство для выпаривания морской воды.
+Salt can be scraped off the dried leaves	Соль можно соскрести с сухих листьев,
+someone scattered on the sea water.	которые кто-то разбросал на морской воде.
+There's a short and black bamboo tree.	Здесь низкий чёрный бамбук.
+There's enough Sharpened Bamboos...	Sharpened Bamboo достаточно...
+There's bamboo here with black cane and leaves.	Здесь бамбук с чёрным стеблем и листьями.
+If some of it is cut off and sharpened, I think it will suffice for the Sharpened Bamboo Imelda wanted.	Если срезать часть и заострить, думаю, этого хватит на Sharpened Bamboo, которые хотела Imelda.
+I knew I could do this!	Я знал, что смогу!
+Urghh... Urgh... I got a headache...	У-у-ух... У-у... Голова болит...
+My headache must have been brought to me by you from out of town!	Мою головную боль, наверное, принёс ты из-за города!
+Go away. Shoo, leave!	Уходи. Кыш, прочь!
+Now, look here my friend...	Слушай-ка, друг...
+This can all be solved by giving me a button.	Всё это можно решить, дав мне пуговицу.
+It doesn't look so expensive either.	Она ведь не кажется такой уж дорогой.
+Aha! You're the one they're all talking about!	Ага! Ты тот, о ком все говорят!
+I was kinda rude right? Forget about it!	Я немного нагрубил, да? Забудь!
+Yes, do forget...	Да, забудь...
+If you're in dire need, I could get you a job around here you know..	Если тебе очень нужно, я могу найти тебе здесь работу, знаешь..
+.... Could you give me some of your things?	.... Можешь дать мне что-нибудь из твоих вещей?
+I heard the rumors about you shooing away the ghosts!	Я слышал слухи, что ты отгоняешь призраков!
+Can't you see my shaking hands from fear of them ghosts?	Разве не видишь, как у меня трясутся руки от страха перед теми призраками?
+I'll feel much better if you could just give me a button off your sleeve...	Мне станет гораздо лучше, если дашь мне хотя бы пуговицу с рукава...
+Sigh... Life is so tough these days.	Эх... Нынче так тяжело живётся.
+Why won't you give me one of your belongings so I could keep as a charm?	Почему бы тебе не дать мне какую-нибудь свою вещь, чтобы я держал её как талисман?
+Come on, one sock could save a man's life, you know.	Ну же, один носок может спасти человеку жизнь, знаешь.
+Cold hearted son of a...	Бессердечный сукин...
+Hmm. Look at my hands.	Хм. Глянь на мои руки.
+Less shaky, eh?	Меньше трясутся, а?
+Isn't that so?	Разве нет?
+Humph! What do you want?	Хмф! Чего тебе?
+Oh dear... Forget about the thing back there.	Ох... Забудь о том, что было.
+You see, I was haunted by another ghost after you left...	Понимаешь, после того как ты ушёл, меня преследовал ещё один призрак...
+No hard feelings..	Без обид..
+Is this the source of your spirit?	Это источник твоего духа?
+It feels kinda cool!	Ощущается довольно круто!
+Perhaps this will fend off some of them...	Может, это будет отгонять кого-то из них...
+Anyway, thanks a lot.	Как бы там ни было, большое спасибо.
+I'll call for you first when a job opens up for you.	Я первым позову тебя, когда появится для тебя работа.
+- Gave Woeon the Holy Water and Blue Gemstone.-	- Отданы Woeon Holy Water и Blue Gemstone.-
+-With Woeon as last, I think enough Holy Artifacts have been given.-	-Woeon был последним, кажется, святых артефактов роздано достаточно.-
+Now... Let's get back to business.	Теперь... Вернёмся к делам.
+Thanks to you, I don't see any of those darn ghosts.	Благодаря тебе я не вижу ни одного из тех проклятых призраков.
+Ha ha ha ha ha	Ха-ха-ха-ха-ха
+Oh, hi there!	О, привет!
+The Dealer and his Collection	Торговец и его коллекция
+^4d4dffThere is no Spiritual Protection to give to Woeon.^000000	^4d4dffНет духовного оберега, чтобы дать Woeon.^000000
+Phew~ A new Spiritual Protection?	Фух~ Новый духовный оберег?
+Is it an officially made protective charm? Imelda does some fine work.	Это официально сделанный защитный талисман? Imelda хорошо работает.
+I'm thankful to you as well, of course.	И тебе я, конечно, тоже благодарен.
+-Delivered Spiritual Protection to Woeon.-	-Духовный оберег доставлен Woeon.-
+-With Woeon as last, all Spiritual Protections have been delivered.-	-Woeon был последним, все духовные обереги доставлены.-
+Spiritual Protection?	Духовный оберег?
+Mine still works fine.	Мой до сих пор хорошо работает.
+Very effective indeed.	Правда действенный.
+Yes, I collect various by-products from monsters.	Да, я собираю разные трофеи с монстров.
+In fact, I'm collecting Jejellopys here...	В частности, я здесь собираю Jejellopy...
+It's too much for you.	Для тебя это слишком.
+Things can get pretty ugly around here, you see.	Здесь, знаешь, может стать довольно опасно.
+I'll let you have at it once you're stronger, my friend!	Дам тебе взяться, когда станешь сильнее, друг!
+Oh, the Jejellopy collecting?	О, сбор Jejellopy?
+I have enough for today.	На сегодня мне достаточно.
+Come back again tomorrow.	Приходи снова завтра.
+Oh, yes yes.	О, да-да.
+You're going to collect Jejellopy today as well?	Сегодня тоже будешь собирать Jejellopy?
+I know it's a difficult job... But you do it so well.	Знаю, это тяжёлая работа... Но ты так хорошо с ней справляешься.
+I'm too busy today.	Сегодня я слишком занят.
+Is that so? So it is then.	Вот как? Ну что ж.
+Come stop by when you need some work.	Заходи, когда понадобится работа.
+As usual, bring me 30 Jejellopys, please.	Как всегда, принеси мне 30 Jejellopy, пожалуйста.
+You can get them from the Jejelings.	Их можно добыть с Jejeling.
+Hmm? I don't think you have enough.	Хм? Кажется, у тебя их слишком мало.
+I asked you for 30 Jejellopys. Business is business I'm afraid.	Я просил 30 Jejellopy. Дело есть дело, боюсь.
+Oh, you have the requested numbers?	О, у тебя нужное количество?
+I'll take them from here.	Здесь я их заберу.
+You have no need for them, right?	Тебе ведь они не нужны, да?
+So I have all the Jejellopys...	Значит, у меня все Jejellopy...
+Come back again!	Приходи ещё!
+As you can see, I'm a Collection Dealer.	Как видишь, я торговец коллекциями.
+I trade all kinds of monster or animal by-products.	Я торгую всевозможными трофеями с монстров и животных.
+They're used as materials for manufactured goods.	Их используют как материалы для изделий.
+Of course, the most preferred in Port Malaya is from the monster Jejeling..	Конечно, в Port Malaya больше всего ценятся трофеи с монстра Jejeling..
+Jejellopy can be acquired from the Jejeling.	Jejellopy можно добыть с Jejeling.
+Can you get me 30 Jejellopys?	Можешь достать мне 30 Jejellopy?
+Yeah, sure.	Да, конечно.
+Is that so. Such a shame.	Вот как. Жаль.
+Come back when you need some work.	Приходи, когда понадобится работа.
+Good, I trust you can do it.	Хорошо, верю, что ты справишься.
+Remember, 30 Jejellopys.	Помни, 30 Jejellopy.
+...Gasp!	...Ах!
+Go... Go away!	Уходи... Уходи прочь!
+Please..	Пожалуйста..
+Now look here.	Слушай-ка.
+Please give me just a peek..	Пожалуйста, дай хоть взглянуть..
+It's just a button...	Это ведь лишь пуговица...
+I've heard of your prestige.	Я слышал о твоей славе.
+I was wondering if I could receive something to prove that I've met you in person...	Я думал, нельзя ли получить что-нибудь, что докажет, что я встречался с тобой лично...
+Oh... You're surprised because I'm suddenly so nice to you.	О... Ты удивлён, потому что я вдруг такой приветливый.
+I heard the news you fought off the ghosts.	Я слышал новость, что ты отбился от призраков.
+That's brilliant!	Это блестяще!
+With an item of your spirit, it would scare away the ghosts, wouldn't it?	С вещью, в которой твой дух, призраки ведь разбегутся, правда?
+Please, be generous, I beg you...	Пожалуйста, будь щедр, умоляю...
+Phew... Life is so tough these days.	Фух... Нынче так тяжело живётся.
+Now that I have confidence, the only thing left for me to do is charge to the hospital or field for material!	Теперь, когда я уверен, остаётся лишь кинуться в больницу или в поле за материалами!
+Bu... But, I'm too scared...	Н... Но мне слишком страшно...
+Wh, what, you've finally decided to help me?!	Ч, что, ты наконец решил мне помочь?!
+You're going to give Pandoi a gift of peace?!	Ты подаришь Pandoi покой?!
+Great! I knew you'd come back!	Отлично! Я знал, что ты вернёшься!
+Yes... Now that I have some of your spirit, I can rest well at night.	Да... Теперь, когда у меня есть частица твоего духа, я смогу спокойно спать ночью.
+- Gave Pandoi the Holy Water and Blue Gemstone.-	- Отданы Pandoi Holy Water и Blue Gemstone.-
+-With Pandoi as last, I think I've given enough Holy Artifacts.-	-Pandoi был последним, кажется, я раздал достаточно святых артефактов.-
+Sil... Silver. I need silver, please.	Сереб... Серебро. Мне нужно серебро, пожалуйста.
+I thought I could get the silver once the ghosts are gone, but I can't...	Я думал, что достану серебро, как только призраки исчезнут, но не могу...
+Hello there?!	Привет?!
+Silver Blade.	Silver Blade.
+Silver Cross	Silver Cross
+I appreciate you taking care of the expiration dates of my Spiritual Protection.	Спасибо, что следишь за сроком действия моего духовного оберега.
+I think mine's good for now. 	Думаю, мой пока что в порядке.
+When it wear's out, I'll ask you for another one!	Когда износится, попрошу у тебя другой!
+^4d4dffThere is no Spiritual Protection to give to Pandoi.^000000	^4d4dffНет духовного оберега, чтобы дать Pandoi.^000000
+Good. A new Spiritual Protection.	Хорошо. Новый духовный оберег.
+It's always good to know that you won't see those black things again!	Всегда приятно знать, что больше не увидишь тех чёрных тварей!
+-Delivered Spiritual Protection to Pandoi.-	-Духовный оберег доставлен Pandoi.-
+-With Pandoi as last, all Spiritual Protections have been delivered.-	-Pandoi был последним, все духовные обереги доставлены.-
+Hmm... To make a Silver Blade, you need silver.	Хм... Чтобы сделать Silver Blade, нужно серебро.
+I could melt Silver Bracelets to get silver.	Я мог бы переплавить Silver Bracelet, чтобы получить серебро.
+Silver Bracelets can be acquired at the hospital.	Silver Bracelet можно добыть в больнице.
+However, I don't think you can make it right now. I'm sorry, it's just too much for you!	Однако, думаю, сейчас тебе это не под силу. Извини, для тебя это слишком сложно!
+If you go in there like that... You'll never make it out alive!	Если пойдёшь туда таким... Живым не выйдешь!
+Where are the Silver Bracelets?	Где Silver Bracelet?
+I know you're invincible...	Знаю, ты непобедим...
+But I must have a Silver Bracelet to make a Silver Blade.	Но чтобы сделать Silver Blade, мне нужен Silver Bracelet.
+10 Silver Bracelets!	10 Silver Bracelet!
+Regardless of how many of them you hinder, I need 10 Silver Bracelets!!	Скольких бы из них ты ни остановил, мне нужно 10 Silver Bracelet!!
+Now it is in your hands!	Теперь всё в твоих руках!
+Respect, all the way!	Уважение, полное уважение!
+You fought them off and brought the Silver Bracelets as well.	Ты отбился от них и ещё и принёс Silver Bracelet.
+From this day on, I shall try to smelt a new silver weapon..!!	Отныне я попробую выковать новое серебряное оружие..!!
+I will pound and beat at them until I am left with a fine silver blade in my hands...!!	Я буду бить и бить, пока в моих руках не окажется хороший серебряный клинок...!!
+It's not much, but here's something for the troubles you went through to get the Silver Bracelets.	Это немного, но вот кое-что за хлопоты с Silver Bracelet.
+If I fail... I'll ask of you the task again!	Если не выйдет... снова попрошу тебя об этом!
+The village hospital holds the most hideous things inside.	В деревенской больнице прячутся самые отвратительные вещи.
+I'm not sure what exactly... Whatever's in there, I'm not willing to go near it...	Не знаю, что именно... Что бы там ни было, я к этому и близко не подойду...
+Please get rid of those rumored monsters and get those Silver Bracelets.	Пожалуйста, избавься от тех монстров, о которых ходят слухи, и добудь те Silver Bracelet.
+You're the only one I can trust!	Ты единственный, кому я могу доверять!
+I still have some silver to smelt.	У меня ещё есть немного серебра на переплавку.
+I'll request more if I fail again.	Если снова не выйдет, попрошу ещё.
+Oh... what am I to do?	Ох... что же мне делать?
+I've wasted the precious materials you brought back for me...	Я погубил драгоценные материалы, которые ты мне принёс...
+Maybe I'm not supposed to be a blacksmith!	Может, мне не суждено быть кузнецом!
+I'm good with crafting silver, though!	Хотя с серебром я работаю хорошо!
+I'll get you the materials. Cheer up.	Я достану тебе материалы. Не грусти.
+Give up. It's a lot easier when you do.	Сдайся. Так гораздо легче.
+I'll never be able to make a Silver Blade...	Я никогда не смогу сделать Silver Blade...
+Give up... I thought you'd cheer me up.. I'm a little disappointed in you.	Сдаться... Я думал, ты меня подбодришь.. Я в тебе немного разочарован.
+10 Silver Bracelets, please.	10 Silver Bracelet, пожалуйста.
+Silver Blade!	Silver Blade!
+It's great. Wonderful! The holy blade to carve all evil with one stroke...!	Отлично. Прекрасно! Святой клинок, что одним ударом разрубит всё зло...!
+I want to be a noted blacksmith by making a Silver Blade.	Я хочу стать известным кузнецом, сделав Silver Blade.
+However, I cannot get the materials.	Однако я не могу достать материалы.
+I heard that they wore silver bracelets as recognition at the hospital.	Я слышал, что в больнице носили серебряные браслеты как знак отличия.
+But when I got there, it was not the hospital that I used to know.	Но когда я пришёл туда, это уже была не та больница, которую я знал.
+Could you slay the horrible creepers and get me the Silver Bracelets?	Можешь перебить тех ужасных ползучих и достать мне Silver Bracelet?
+Indeed!	Конечно!
+No. Way.	Нет. Ни за что.
+I'll never make a Silver Blade...	Я никогда не сделаю Silver Blade...
+Such plain expression of disgust. You know what? I hate the idea now.	Такое откровенное выражение отвращения. Знаешь что? Теперь эта идея мне противна.
+I knew it!	Я так и знал!
+Teach those things at the hospital some manners...	Научи тех тварей в больнице манерам...
+And bring back 10 Silver Bracelets, please.	И принеси 10 Silver Bracelet, пожалуйста.
+You need Silver Crosses?	Тебе нужны Silver Cross?
+Pandoi will make them for you!	Pandoi их тебе сделает!
+Still, I cannot create something out of the blue, so I'll be needing some silver.	Однако я не могу создать что-то из ничего, так что мне понадобится серебро.
+I could make one Silver Cross for ^4d4dff2 Silver Bracelets^000000 the monsters hold there...	Я мог бы сделать один Silver Cross за ^4d4dff2 Silver Bracelet^000000, которые носят тамошние монстры...
+If you have Silver Bracelets, I could make Silver Crosses with them.	Если у тебя есть Silver Bracelet, я могу сделать из них Silver Cross.
+Make 1 Silver Cross	Сделать 1 Silver Cross
+Make 6 Silver Crosses	Сделать 6 Silver Cross
