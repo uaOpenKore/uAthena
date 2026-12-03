@@ -105657,3 +105657,303 @@ We are very advanced in science technology but we lack knowledge in the medical 
 A medicine was completed only after we lost many lives but it isn't enough to completely cure the sickness.	Лекарство создали только тогда, когда мы потеряли много жизней, но его недостаточно, чтобы полностью вылечить болезнь.
 As long as I don't forget to take my Bradium, I can keep from getting any worse.	Пока я не забываю принимать Bradium, мне не становится хуже.
 I recently did some ^f57d7drepair work in the cave next to the village^000000, but I forgot to take Bradium while I was working.	Недавно я делал ^f57d7dремонт в пещере у деревни^000000, но во время работы забыл принять Bradium.
+I usually carry extra Bradium with me when I go outside of town for work but you can easily lose sense of time in a cave.	Когда я иду работать за город, обычно беру с собой запасной Bradium, но в пещере легко потерять чувство времени.
+......umm......	......э-э......
+Oh no!!!!!!!!!!!!!!!!	Ой нет!!!!!!!!!!!!!!!!
+Come... to think of it....	Если... подумать....
+My friends!!!!!!!!!!	Мои друзья!!!!!!!!!!
+I haven't seen my friends who I worked with in the cave.	Я давно не видел друзей, с которыми работал в пещере.
+They have to return to the village once every few days to replenish their Bradium.	Они должны раз в несколько дней возвращаться в деревню, чтобы пополнить Bradium.
+Maybe......they forgot?	Может......они забыли?
+Will do..	Сделаю..
+Ask ^f57d7dBouy at the building located northwest of the village^000000 and he will give you some refined Bradium.	Спроси ^f57d7dBouy в здании на северо-западе деревни^000000, и он даст тебе очищенный Bradium.
+You can find them in the cave nearby the village with repair work going on.	Найдёшь их в пещере у деревни, где идёт ремонт.
+I hope they are all doing well.	Надеюсь, с ними всё в порядке.
+Please get back to me once you meet my friends.	Пожалуйста, возвращайся ко мне, когда встретишь моих друзей.
+Ask the ^f57d7dBouy at the building located northwest of the village^000000 and he will give you some refined Bradium.	Спроси ^f57d7dBouy в здании на северо-западе деревни^000000, и он даст тебе очищенный Bradium.
+Will they need to wait till other Piom or Galtens return?	Неужели им придётся ждать, пока вернутся другие Piom или Galten?
+Will they need to wait till other Piom or Galtens return?.	Неужели им придётся ждать, пока вернутся другие Piom или Galten?.
+You have too many kinds of items.	У тебя слишком много видов предметов.
+Please return after reducing the number of items.	Пожалуйста, возвращайся, уменьшив количество предметов.
+Please return after reducing the weight of your items.	Пожалуйста, возвращайся, уменьшив вес предметов.
+I just came back after meeting my friends!	Я только что вернулся от друзей!
+Tyler needs some medical treatment but everyone else is safe.	Tyler нуждается в лечении, но остальные в безопасности.
+I don't want to lose any more friends.	Я не хочу потерять больше друзей.
+Please take this as a token of my gratitude and friendship.	Пожалуйста, прими это в знак моей благодарности и дружбы.
+It's nothing much but I want you to have it.	Это немного, но я хочу, чтобы это было у тебя.
+We may be from different races but we can be great friends.	Мы, может, и разных рас, но можем быть хорошими друзьями.
+Please give this Bradium to my friends.	Пожалуйста, отдай этот Bradium моим друзьям.
+They must take this or else they may get sick.	Они должны его принять, иначе могут заболеть.
+Make sure you clear your schedule.	Не забудь освободить своё расписание.
+Hmm. But what brings an outsider here?	Хм. Но что привело сюда чужака?
+Oh, you are here for Frede?	О, ты здесь из-за Frede?
+How is he doing?	Как он?
+I saw him a few days ago but I'm always worried about my old friend.	Я видел его несколько дней назад, но всегда волнуюсь за своего старого друга.
+I hope he is getting used to his new work.	Надеюсь, он привыкает к новой работе.
+I shouldn't be worried because he is very hardworking but...	Не стоит волноваться, ведь он очень трудолюбивый, но...
+He got sick by overworking himself already. But you don't have to tell him I said this.	Он уже заболел от переработки. Но не говори ему, что я это сказал.
+I just hope his condition doesn't get worse.	Надеюсь лишь, что ему не станет хуже.
+haha.	ха-ха.
+What brings you here this time?	Что тебя привело на этот раз?
+You give Bradium to Brian.	Ты даёшь Bradium Brian.
+Come to think of it, I do feel a bit heavy.	Если подумать, я правда чувствую какую-то тяжесть.
+I've been standing here all day and I could have stiffened up without knowing it.	Я весь день здесь стою и мог окаменеть, сам того не заметив.
+Ha ha..	Ха-ха..
+You saved me from the inevitable.	Ты спас меня от неизбежного.
+If I didn't take Bradium then, I would have been frozen and gradually died.	Если бы я тогда не принял Bradium, я бы застыл и постепенно умер.
+I am able to work now after I recovered while I was in the village.	Восстановившись в деревне, я теперь могу работать.
+Hahahahaha!!!!!	Ха-ха-ха-ха-ха!!!!!
+Ha ha ha ha ha!!!!!	Ха-ха-ха-ха-ха!!!!!
+Huh?! Who are you?	А?! Ты кто?
+Why is an outsider here?	Что здесь делает чужак?
+You came because of Frede?	Ты пришёл из-за Frede?
+I can't believe him.	Не могу в него поверить.
+He should take care of himself.	Ему следует заботиться о себе.
+We two go way back.	Мы с ним давние знакомые.
+He has always been the diligent one.	Он всегда был старательным.
+We used to work together in a snack bar before.	Когда-то мы вместе работали в закусочной.
+He always said he wanted to do something related to ^f57d7dstone^000000 or ^f57d7dheavy metal^000000.	Он всегда говорил, что хочет заниматься чем-то, связанным с ^f57d7dкамнем^000000 или ^f57d7dтяжёлым металлом^000000.
+But Pioms are not really good at brainwork so he was looking someplace else.	Но Piom не слишком сильны в умственном труде, так что он искал другое место.
+All of our friends applied for this job because we could do something related with stones and metal by working in a tunnel.	Все наши друзья подались на эту работу, потому что в туннеле можно заниматься чем-то, связанным с камнями и металлом.
+He may be categorizing stones in the village now, but I'm sure he is happy with his work.	Он, может, сейчас сортирует камни в деревне, но я уверен, что он доволен своей работой.
+We meet again!	Мы снова встретились!
+I've been waiting for you!	Я тебя ждал!
+Scratch my back please~	Почеши мне спину, пожалуйста~
+It felt so good the last time you scratched it for me.	В прошлый раз было так приятно, когда ты чесал.
+You give Bradium to Tyler.	Ты даёшь Bradium Tyler.
+I visited the village afterwards.	Потом я наведался в деревню.
+But the itch on my back wasn't a bug bite.	Но зуд на спине был не от укуса насекомого.
+Something terrible might have happened if it was too late.	Если бы было слишком поздно, могло случиться что-то ужасное.
+I must visit the village often just so that my friends don't worry.	Нужно чаще наведываться в деревню, чтобы друзья не волновались.
+Wh..Who is it?	К..Кто там?
+Oh, are you a friend of Frede's?	О, ты друг Frede?
+You give Bradium to John.	Ты даёшь Bradium John.
+I'm... okay now...	Мне... уже лучше...
+Thanks...	Спасибо...
+You can never hide beauty. Please try not to stare intensely at me. I know I'm beautiful.	Красоту не спрячешь. Пожалуйста, не пялься на меня так. Я знаю, что я красивая.
+What? You came on behalf of Frede?	Что? Ты пришёл от Frede?
+You mean you're not my admirer?	То есть ты не мой поклонник?
+Tsk....	Тц....
+So you came back because you missed me?	Так ты вернулся, потому что скучал по мне?
+Don't have to be shy.	Не стесняйся.
+If you really have feelings, race differences shouldn't be a problem.	Если чувства настоящие, разница рас не должна быть помехой.
+Aww... you shouldn't have.	Ой... не стоило.
+My ^f57d7dheartbeat^000000 skipped.	Моё ^f57d7dсердце^000000 ёкнуло.
+You are already taking care of me.	Ты уже заботишься обо мне.
+He he he	Хе-хе-хе
+Just in time when I was about to return to the village because I missed you.	Как раз вовремя: я уже собиралась вернуться в деревню, потому что скучала по тебе.
+We must be connected?	Между нами, наверное, связь?
+What is it? Do you have any questions?	Что такое? Есть вопросы?
+Frede asked you to come?	Frede попросил тебя прийти?
+Give Bradium.	Дать Bradium.
+We meet again.	Мы снова встретились.
+I wouldn't have had the chance to return to the village if you didn't give me the Bradium before.	Если бы ты тогда не дал мне Bradium, у меня не было бы возможности вернуться в деревню.
+I am forever grateful.	Я навеки благодарен.
+I'm willing to teach you how to erect a pillar anytime you want.	Я в любое время готов научить тебя ставить столб.
+I don't teach these things to just anyone!!	Я не учу этому кого попало!!
+Aren't you excited about it?	Разве тебя это не воодушевляет?
+But what is your business here?	Но какое у тебя здесь дело?
+You want to share the labor and sweat?	Хочешь разделить труд и пот?
+Oh, you are Frede's messenger?	О, ты посланец Frede?
+To bad.	Жаль.
+I thought you were like me judging from your forearm.	Судя по твоему предплечью, я думал, ты такой, как я.
+Is... this what they call fatigue!	Это... то, что зовут усталостью!
+Never knew I would feel this. Sob.	Никогда не думал, что такое почувствую. Всхлип.
+You give Bradium to Lash.	Ты даёшь Bradium Lash.
+You are my savior!	Ты мой спаситель!
+Our friendship will last forever regardless of race!	Наша дружба будет длиться вечно, независимо от расы!
+I came on behalf of Frede.	Я пришёл от имени Frede.
+I didn't know. Excuse me.	Я не знал. Извини.
+What did he ask you to do?	Что он попросил тебя сделать?
+He asked me to deliver Bradium to his friends working in the cave outside the village.	Он попросил доставить Bradium его друзьям, которые работают в пещере за деревней.
+Oh no. I don't have any portable Bradium because of insufficient supplies.	Ой нет. Из-за нехватки запасов у меня нет переносного Bradium.
+I will only be able to get the Bradium that is being refined now in a few days. We let Pioms returning from outside work stay and rest in the village.	Bradium, который сейчас очищается, я получу только через несколько дней. Piom, которые возвращаются с работы снаружи, мы оставляем отдыхать в деревне.
+But I see they haven't returned yet.	Но вижу, они ещё не вернулись.
+They must be out of Bradium by now.	У них, наверное, уже закончился Bradium.
+Worst case, they wouldn't come back to the village at all.	В худшем случае они вообще не вернутся в деревню.
+Is there another way?	Есть другой способ?
+It takes a lot of time to refine a large Bradium mineral but small pieces of Bradium will be quick.	Очистка большого минерала Bradium занимает много времени, а мелкие куски Bradium — быстро.
+You've brought back the Bradium.	Ты принёс Bradium.
+I've been waiting for the Galtens to return because I'm not accustomed to battle since I'm Venknick. Thank you very much.	Я ждал возвращения Galten, потому что как Venknick не привык к боям. Большое спасибо.
+Handwork is much faster to refine pieces of Bradium instead of using a machine. I will only need two hours to finish.	Куски Bradium гораздо быстрее очищать вручную, чем машиной. Мне хватит двух часов.
+Please go rest while I get to work.	Пожалуйста, отдохни, пока я работаю.
+I was a bit nervous because it has been a long time since I did manual work but I think I did a good job.	Я немного волновался, потому что давно не работал руками, но, кажется, хорошо справился.
+Please take these to them.	Пожалуйста, отнеси это им.
+I'm still working on it so please rest a little more.	Я ещё работаю, так что отдохни ещё немного.
+Saphas cannot live unless we consume Bradium continuously.	Sapha не могут жить, если постоянно не принимают Bradium.
+That is why we needed spaces for us to inject Bradium all over the village.	Поэтому по всей деревне нам нужны места, где можно принимать Bradium.
+But those working outside of the village cannot return often to refill their Bradium so we provide Bradium that is portable.	Но те, кто работает за деревней, не могут часто возвращаться пополнить Bradium, так что мы даём переносной Bradium.
+But there was a problem with the Bradium mining in the Manuk area recently and we have a shortage of supplies. We don't have enough to give out.	Но недавно с добычей Bradium в местности Manuk возникла проблема, и нам не хватает запасов. Раздавать нечего.
+That is why many Pioms working in the outskirts of the village return for more supplies,	Поэтому многие Piom, работающие на окраинах деревни, возвращаются за запасами,
+and the time spent on transportation is what is slowing down work.	и время на дорогу замедляет работу.
+To tell you the truth, transportation time doesn't make much difference but it adds up in the end.	Честно говоря, время на дорогу не слишком влияет, но в итоге всё складывается.
+We call this the ^f57d7dCreamy Effect^000000.	Мы называем это ^f57d7dСливочным эффектом^000000.
+But I do think the Sapha race is overly kind, almost unnaturally.	Но, думаю, раса Sapha чрезмерно, почти неестественно добрая.
+Guess it'll be fine.	Думаю, всё будет в порядке.
+There is nothing strange!	Ничего странного!
+I'd love to be like you and respected by many people.	Хотел бы я быть как ты и иметь уважение многих людей.
+I can also visit the Sapha if I work well here, can't I?	Если я здесь хорошо буду работать, тоже смогу наведаться к Sapha, правда?
+Hmm. Hey, Maha,	Хм. Эй, Maha,
+Why do you think he is here?	как думаешь, зачем он здесь?
+Don't know. Not interested.	Не знаю. Не интересно.
+Don't you find that guy strange?	Тебе не кажется тот парень странным?
+I've never seen his race before I joined the expedition.	До вступления в экспедицию я никогда не видел его расы.
+Ah. Really?	А. Правда?
+Then it's only you.	Тогда это только ты.
+There must be a reason why he is here.	Наверное, есть причина, почему он здесь.
+Oh no you don't...	Ой, только не это...
+They may make an announcement soon.	Возможно, скоро будет объявление.
+All we need to do is wait for the announcement.	Нам нужно лишь дождаться объявления.
+It will give us the answers.	Оно даст нам ответы.
+Stay silent and listen.	Молчи и слушай.
+That can be true but aren't you thinking too much?	Может, и так, но ты не слишком много думаешь?
+I don't like to get into trouble.	Я не люблю влезать в неприятности.
+I only follow orders.	Я лишь выполняю приказы.
+Besides, there is nothing out of the ordinary.	К тому же ничего необычного нет.
+From what I can tell	Насколько я вижу,
+That tree-like giant race called Sapha are kind.	та деревоподобная великанская раса Sapha добрая.
+There won't be any trouble. Relax.	Никаких проблем не будет. Расслабься.
+Huh? Did you hear us?	А? Ты нас слышал?
+Nothing really or maybe something...	Ничего особенного, а может, что-то...
+Research members dispatched to Manuk just came back.	Исследователи, отправленные в Manuk, только что вернулись.
+Well... they came back with a Manuk messenger!	Ну... они вернулись с посланцем Manuk!
+...Sapha of Manuk.	...Sapha из Manuk.
+Where is he?!	Где он?!
+Is this top secret information?!	Это совершенно секретная информация?!
+He's in the command center right now.	Он сейчас в командном центре.
+We should go there.	Нужно идти туда.
+There was no order to restrict or keep it a secret.	Приказа ограничивать или держать это в тайне не было.
+And it looks like they are making an official visit.	И, похоже, это официальный визит.
+We might be able to know something if we go to the command center now	Если сейчас пойти в командный центр, возможно, что-то узнаем
+Try seeing ^4d4dffAello^000000.	Попробуй встретиться с ^4d4dffAello^000000.
+Ah, you. Good timing.	А, ты. Как раз вовремя.
+I have something urgent to tell you.	Мне нужно срочно тебе кое-что сказать.
+Do you happen to know that a messenger from Manuk is here?	Ты, случайно, не знаешь, что здесь посланец из Manuk?
+Not a big secret but..	Не большой секрет, но..
+The Sapha from Manuk wants to talk to you.	Sapha из Manuk хочет с тобой поговорить.
+Agiff says anyone of from the expedition can meet him but..	Agiff говорит, что с ним может встретиться кто угодно из экспедиции, но..
+I think someone with more experience should go.	думаю, должен пойти кто-то более опытный.
+I know your abilities	Я знаю твои способности
+and trust you.	и доверяю тебе.
+The delegation is in the room at the right on the second floor.	Делегация в комнате справа на втором этаже.
+There will be a guard standing in front	Перед ней будет стоять страж,
+just tell him you got authorization.	просто скажи ему, что у тебя есть разрешение.
+He is interested in humans, so try to be courteous while talking to him.	Он интересуется людьми, так что старайся говорить с ним вежливо.
+It's the room at the right on the second floor.	Это комната справа на втором этаже.
+There is a guard in front of the room.	Перед комнатой стоит страж.
+He'll let you pass if you tell him you have authorization.	Он пропустит тебя, если скажешь, что у тебя есть разрешение.
+Try not to give unnecessary information	Старайся не давать лишней информации
+and only do small talk.	и лишь поддерживай светскую беседу.
+You're activities will help us tremendously in expanding our territory.	Твоя деятельность очень поможет нам расширить нашу территорию.
+I am only interested in the most skillful	Меня интересует лишь самый умелый
+and trustworthy person among the Ash-Vacuum expedition.	и самый надёжный человек из экспедиции Ash-Vacuum.
+But.. you are a new face around here.	Но.. ты здесь новое лицо.
+Hmm... sorry but you won't do.	Хм... извини, но ты не подходишь.
+You'll have to get yourself familiar with this camp first.	Сначала тебе нужно освоиться в этом лагере.
+Sorry, but this room is currently restricted from visitors.	Извините, но сейчас посетителям в эту комнату нельзя.
+I have authorization.	У меня есть разрешение.
+You do?	Правда?
+What is your name.	Как тебя зовут.
+You may go in now.	Можешь входить.
+You mustn't enter without Aello's permission.	Без разрешения Aello входить нельзя.
+No exceptions.	Никаких исключений.
+You're back.	Ты вернулся.
+Are you acquainted with the Sapha messenger now?	Ты уже познакомился с посланцем Sapha?
+We have high expectations from you.	Мы возлагаем на тебя большие надежды.
+This room is restricted from visitors.	Посетителям в эту комнату нельзя.
+Let's continue..	Продолжим..
+Although the details are already settled.	Хотя подробности уже согласованы.
+Where was I?	На чём я остановился?
+El Dicastes!	El Dicastes!
+El Dicastes is the capital city of Sapha.	El Dicastes — столица Sapha.
+A city like a sparkling jewel in white snow.	Город, словно драгоценность, сверкающая в белом снегу.
+Manuk was originally a village created to mine Bradium.	Manuk изначально был деревней, созданной для добычи Bradium.
+El Dicastes has now grown to be the Sapha home ground.	Теперь El Dicastes вырос в родную землю Sapha.
+Ravail holds all authority in El Dicastes	Вся власть в El Dicastes принадлежит Ravail,
+and makes decisions on reports from Manuk.	и он принимает решения по отчётам из Manuk.
+Kind race born from a world other than ours	Добрая раса, рождённая в мире, ином, чем наш,
+we are grateful for your kindness	мы благодарны за вашу доброту,
+in helping and cooperating with us.	за помощь и сотрудничество с нами.
+Ravail, representative of Sapha	Ravail, представитель Sapha,
+would like to invite humans to El Dicastes,	хочет пригласить людей в El Dicastes,
+Sapha's capital city.	столицу Sapha.
+Invite? Visit? City?!	Пригласить? Посетить? Город?!
+What is that suppose to mean, Hound?	Что это значит, Hound?
+Just as he said.	Именно то, что он сказал.
+Our expedition team has helped the Saphas for some time.	Наша экспедиция уже какое-то время помогает Sapha.
+Collect Bradium for their survival or	Собирать Bradium для их выживания или
+Eliminate vicious beasts that threaten them.	уничтожать свирепых зверей, которые им угрожают.
+So they have given us an official invitation to visit their capital city in return.	Так что взамен они дали нам официальное приглашение посетить их столицу.
+That is why I've been selecting expedition members to send to El Dicastes, the capital city of Sapha.	Поэтому я и отбираю членов экспедиции, чтобы отправить в El Dicastes, столицу Sapha.
+..You mean..	..То есть..
+That is what he meant.	Именно это он и имел в виду.
+Agiff also approved before he left.	Agiff тоже одобрил перед отъездом.
+You are kind and respect others	Ты добрый и уважаешь других,
+polite and trustworthy and most of all, fun in character.	вежливый и надёжный, а главное — весёлого нрава.
+You are perfect. Ravail will approve too.	Ты идеально подходишь. Ravail тоже одобрит.
+That is why I'm here.	Поэтому я здесь.
+I invite you to El Dicastes, our capital city.	Приглашаю тебя в El Dicastes, нашу столицу.
+Never would have imagined.	Никогда бы не подумал.
+Shouldn't you already be used to the unexpected by now?	Разве ты ещё не привык к неожиданностям?
+Come on... you're not a rookie.. haha.	Ну же... ты же не новичок.. ха-ха.
+If you are going to leave, better be now.	Если собираешься отправляться, то лучше сейчас.
+Come back to me once you are ready to leave.	Возвращайся ко мне, когда будешь готов отправляться.
+I will let you know your mission.	Я расскажу тебе о твоей миссии.
+First go to Manuk and meet General Guard Avalanche.	Сначала иди в Manuk и встреться с Генералом стражи Avalanche.
+Avalanche will be heavily armed because he is Galten.	Avalanche будет тяжело вооружён, потому что он Galten.
+You can't miss him.	Не пропустишь.
+Once you tell Avalanche that you are a guest of the city, he will let you pass the path to El Dicastes.	Как только скажешь Avalanche, что ты гость города, он пропустит тебя по дороге в El Dicastes.
+You cannot go pass without his approval so make sure you get his permission.	Без его одобрения не пройдёшь, так что обязательно получи разрешение.
+He will let you pass with my recommendations.	С моей рекомендацией он тебя пропустит.
+I'm a little excited.	Мне немного интересно,
+on what our meeting will bring in the future.	к чему приведёт наша встреча в будущем.
+Only hope it won't be like a blizzard in the middle of the night.	Надеюсь лишь, что не к метели посреди ночи.
+My name is Hound.	Меня зовут Hound.
+Are you here by Aello's request?	Ты здесь по просьбе Aello?
+Yes. He told me to meet the Sapha.	Да. Он сказал встретиться с Sapha.
+Okay. You should be able to talk to him, right?	Ладно. Ты же сможешь с ним поговорить, да?
+Shall we start with introducing ourselves?	Начнём со знакомства?
+My name is Vyhannus.	Меня зовут Vyhannus.
+Glad to meet you.	Рад знакомству.
+Same here.	Взаимно.
+A tree monster!	Древесный монстр!
+Like with Hound, that ring you humans made...	Как и у Hound, то кольцо, что вы, люди, сделали...
+is like a ring of wisdom.	похоже на кольцо мудрости.
+That was rude!	Это было грубо!
+Oh. Monster?	О. Монстр?
+That is something new.	Это что-то новое.
+Hound. I'm fine. You humans are amusing.	Hound. Всё в порядке. Вы, люди, забавные.
+Shall we skip to the point?	Перейдём к сути?
+The reason why I am here...	Причина, по которой я здесь...
+[Someone's voice]	[Чей-то голос]
+Excuse me, hold on a second.	Прошу прощения, минутку.
+Commander!	Командир!
+You've come at such short notice.	Вы пришли так внезапно.
+Is there a situation?	Что-то случилось?
+Huh? Nothing.	А? Ничего.
+Was there anything.	Что-то было?
+You said you wanted to send a trustworthy person, right?	Ты же говорил, что хочешь отправить надёжного человека, да?
+I wanted to see the person Aello chosen to send.	Я хотел увидеть, кого Aello выбрал отправить.
+Hm... Ah.	Хм... А.
+Is it you?	Это ты?
+I see, just as Aello explained.	Вижу, именно как и объяснял Aello.
+Well, I think we are in good hands if it is you.	Что ж, думаю, если это ты, мы в надёжных руках.
+What are you implying?	На что ты намекаешь?
+So... It's like this.	Итак... Дело такое.
+Both Saphas and humans had many differences in the past.	Между Sapha и людьми в прошлом было много разногласий.
+We've worried about becoming enemies with your race after you've suddenly appeared	Мы волновались, что станем врагами вашей расы, когда вы вдруг появились,
+and were afraid of your abilities.	и боялись ваших способностей.
+But you have respected us Saphas	Но вы уважали нас, Sapha,
+and helped Manuk with many deeds.	и сделали для Manuk много добрых дел.
+We've come to recognize humans as good people.	Мы признали людей хорошими.
+Yes, we made efforts.	Да, мы приложили усилия.
+We also tried to keep a neutral attitude.	Мы также старались держаться нейтрально.
+Because it is always better to strengthen amnity as a third party then taking sides in a conflict.	Потому что всегда лучше укреплять дружбу как третья сторона, чем вставать на чью-то сторону в конфликте.
+Well..	Что ж..
+Not totally wrong, I guess...	Наверное, не совсем неверно...
+(Vyhannus smiles)	(Vyhannus улыбается)
+We have told Ravail about you humans.	Мы рассказали Ravail о вас, людях.
+Ravail is the highest elder of glorious ^4d4dffEl Dicastes^000000.	Ravail — высший старейшина славного ^4d4dffEl Dicastes^000000.
+El Dicastes?	El Dicastes?
+Ravail?	Ravail?
+Ah, sorry for interrupting.	А, извини, что перебил.
