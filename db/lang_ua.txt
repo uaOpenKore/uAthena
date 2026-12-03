@@ -106257,3 +106257,303 @@ Now you are Geck's personal slav... sponsor.	Тепер ти особистий раб... спонсор G
 Don't ask why you aren't Merchant sponsor.	Не питай, чому ти не спонсор торговців.
 A good human does not poke around where they are not supposed to.	Хороша людина не пхає носа туди, куди не слід.
 Now since you've signed, all we need to do is leave for the other world.	Тепер, коли ти підписався, залишилося лише вирушити в інший світ.
+I heard humans call it Ash-Vacuum.	Я чув, люди називають це Ash-Vacuum.
+Nobody explained to Geck why it was called that.	Ніхто не пояснив Geck, чому так називається.
+But human.	Але, людино.
+You will need to pay to get to the Ash-Vacuum.	Щоб потрапити в Ash-Vacuum, доведеться заплатити.
+There wouldn't be any expense for Geck to send you there myself but we must ask for help from other agents.	Якби Geck відправляв тебе сам, витрат не було б, але нам треба просити допомоги в інших агентів.
+So you will need some money to buy fish for agents who help you.	Тож тобі знадобляться гроші, щоб купити рибу агентам, які тобі допоможуть.
+I will introduce you to an agent who will send you to the other world with no questions asked for only 50,000 zeny.	Я познайомлю тебе з агентом, який без зайвих питань відправить тебе в інший світ лише за 50,000 zeny.
+Pay 50,000 zeny.	Заплатити 50,000 zeny.
+Geck learned not to deal with people who can't pay.	Geck навчився не мати справ із тими, хто не може заплатити.
+With this, our contract is now complete.	На цьому наша угода укладена.
+Geck will help you to get to Ash-Vacuum in one piece.	Geck допоможе тобі дістатися Ash-Vacuum цілим.
+Don't forget, human. The reason why Geck is helping you is to help the Cat Paw Merchant working hard in the other world.	Не забувай, людино. Geck допомагає тобі, щоб допомогти Cat Paw Merchant, які старанно працюють в іншому світі.
+Now, I will transport you. Go meet our agent in the right corner.	Зараз я тебе перенесу. Іди до нашого агента в правому куті.
+Geck doesn't force humans.	Geck людей не змушує.
+But I think you will change your mind.	Але, гадаю, ти передумаєш.
+But our Cat Paw Merchant will overcome any obstacle!	Але наш Cat Paw Merchant подолає будь-яку перешкоду!
+Send me back	Відправ мене назад
+I'm busy	Я зайнятий
+There is no time to waste, human!	Нема часу гаяти, людино!
+I'll send you back right away!	Я одразу відправлю тебе назад!
+Hey, human! Didn't you say you will help the Cat Paw Merchant!	Агов, людино! Хіба ти не казав, що допоможеш Cat Paw Merchant!
+[Cat]	[Кіт]
+A small Cat Paw Agent looks at you and nods its head towards the back.	Маленький Cat Paw Agent дивиться на тебе й киває на свою спину.
+Looks like it wants you to step up on its back to climb over the wall.	Схоже, він хоче, щоб ти став йому на спину й переліз через стіну.
+But you are so cute...	Але ти такий милий...
+The small Cat Paw Agent has small black patterns as if it were stamped on it's white fur.	У маленького Cat Paw Agent на білому хутрі дрібні чорні цятки, наче проштамповані.
+The small body isn't as tall as your ankle and its small but thick paws look like little cushions. The ears that bent backwards when it looked at how big you were stirred up your protective instinct.	Маленьке тільце не вище за твою щиколотку, а маленькі, але товсті лапки схожі на подушечки. Вуха, що притулилися назад, коли він побачив, який ти великий, пробудили в тобі бажання захищати.
+You don't seem to have the nerve to step on the Cat Paw Agent.	Схоже, тобі не вистачає духу стати на Cat Paw Agent.
+You look at the Cat Paw Agent's small back and climb over the wall as quick as possible so that it wouldn't notice your weight.	Ти дивишся на маленьку спинку Cat Paw Agent і якомога швидше перелазиш через стіну, щоб він не відчув твоєї ваги.
+This place as no meaning for us.	Для нас це місце нічого не означає.
+Heard from Geck.	Чув від Geck.
+I'm the Cat Paw Merchant's rising star, Tat.	Я висхідна зірка Cat Paw Merchant, Tat.
+I heard you are offering high-quality fish to pay for our passage.	Я чув, ти пропонуєш за прохід високоякісну рибу.
+I also heard the fish is very fresh and has shiny golden scales.	А ще чув, що риба дуже свіжа й має блискучу золоту луску.
+I usually only allow our Cat Paw Merchant agents to go through but since you are here on Geck's behalf and seeing you are reliable, I'll let you through.	Зазвичай я пропускаю лише агентів Cat Paw Merchant, але оскільки ти тут від Geck і виглядаєш надійним, пропущу.
+To the other world!	В інший світ!
+I need some time.	Мені треба трохи часу.
+Don't forget you are in debt to the Cat Paw Merchant, human!	Не забувай, що ти в боргу перед Cat Paw Merchant, людино!
+Aren't you suppose to be done getting ready before you come here?	Хіба ти не мав приготуватися, перш ніж прийти сюди?
+What a nice day, isn't it!	Який чудовий день, правда!
+Welcome to Cat Merchant Group. We do anything to please our customers. We would even lie on our back if you want!	Ласкаво просимо до Cat Merchant Group. Ми робимо все, щоб догодити клієнтам. Навіть ляжемо на спину, якщо захочете!
+We provide teleport service between various regions based on our accumulated knowledge. We accept Malangdo Canned Specialties or Zeny, so you can pay however you like it~	Ми надаємо послугу телепортації між різними регіонами на основі накопичених знань. Приймаємо Malangdo Canned Specialties або Zeny, тож платіть, як зручно~
+Please wait a minute.	Будь ласка, зачекайте хвилинку.
+All first-time visitors to Eclage must fill out the necessary forms before entering.	Усі, хто вперше відвідує Eclage, мають заповнити потрібні форми перед входом.
+All first-time visitors to Eclage must fill out the necessary forms here before entering.	Усі, хто вперше відвідує Eclage, мають заповнити потрібні форми тут перед входом.
+Please understand because of a recent increase in the influx of people from Midgard through Bifrost, we had to create this process.	Будь ласка, зрозумійте: через нещодавній наплив людей із Midgard через Bifrost нам довелося запровадити цю процедуру.
+Of course, the documents will be secured away after their use in access regulations, so you don't have to worry.	Звісно, після використання для контролю доступу документи надійно зберігатимуться, тож не хвилюйтеся.
+Fill out the forms.	Заповнити форми.
+Please note that you would not be able to enter the city without filling out the forms.	Зверніть увагу: без заповнення форм у місто не пустять.
+Please fill out your name, occupation, and level here.	Будь ласка, вкажіть тут ім'я, професію й рівень.
+Write your name.	Вписати ім'я.
+Write your occupation.	Вписати професію.
+Write your level.	Вписати рівень.
+If you completed your forms, please submit them to the administrator over there.	Заповнивши форми, будь ласка, здайте їх он тому адміністраторові.
+Please submit your forms to the administrator over there after writing in your name, occupation, and level.	Будь ласка, вписавши ім'я, професію й рівень, здайте форми он тому адміністраторові.
+Great, you completed the forms.	Чудово, ви заповнили форми.
+As you can see, I'm really busy here, so unless you need something, please don't bother me.	Як бачите, я тут дуже зайнятий, тож якщо вам нічого не треба, будь ласка, не турбуйте мене.
+There's still a lot of people before you. Could you please wait until your turn?	Перед вами ще багато людей. Можете дочекатися своєї черги?
+It won't be too long.	Це недовго.
+Whew! I'm sorry to have kept you waiting.	Фух! Вибачте, що змусив чекати.
+There are just too many visitors.	Просто забагато відвідувачів.
+So if you will place your forms here...	Тож якщо покладете форми сюди...
+Here!! These are my completed forms!!	Ось!! Мої заповнені форми!!
+This time it's all good, right?	Цього разу все гаразд, так?
+Let me through quick!	Пропустіть мене швидше!
+I'm taking care of visitors in the order they arrived, so please wait for your turn.	Я приймаю відвідувачів у порядку прибуття, тож, будь ласка, чекайте своєї черги.
+What are you talking about!	Що ви таке кажете!
+I was waaaay before all of these guys!	Я був на-а-абагато раніше за всіх цих!
+Well, your turn was delayed because you had to fill out your forms, so you have to wait until later.	Ну, ваша черга відсунулася, бо вам довелося заповнювати форми, тож доведеться чекати.
+What?! You just said you take care of visitors in the order they arrived!!!	Що?! Ви ж щойно сказали, що приймаєте в порядку прибуття!!!
+Yes, I did say that but...	Так, я казав, але...
+- SMACK!!! -	- БАЦ!!! -
+OW!! Why did you hit me?	ОЙ!! За що ти мене вдарив?
+My stupid friend here is causing trouble.	Мій дурний друг тут бешкетує.
+Who are you calling stupid?!	Кого це ти назвав дурним?!
+If you hadn't filled out my name incorrectly in the first place, we wouldn't be waiting like this!	Якби ти від самого початку правильно вписав моє ім'я, ми б так не чекали!
+Mark Esha or Madrid, they're all the same!	Mark Esha чи Madrid — однаково!
+They're not at all the same!	Зовсім не однаково!
+And what's more, how can you not know the name of your friend of 15 years?	До того ж як можна не знати імені друга, з яким дружиш 15 років?
+It's not that I didn't know- I did it on purpose!!	Не те що не знав — я навмисно!!
+Madrid is just fine! Madrid!	Madrid — цілком нормально! Madrid!
+- SMACK -	- БАЦ -
+Hu... I am so sorry that my friend is this stupid.	Ху... Мені так соромно, що мій друг такий дурний.
+Please don't mind us and do what you need to do.	Будь ласка, не зважайте на нас і робіть свою справу.
+AHHHH!!!	А-А-А-А!!!
+LET ME IN!!!!	ПУСТІТЬ МЕНЕ!!!!
+How long do I have to wait out here!!!	Скільки мені ще тут чекати!!!
+Would you stay put just for a second?!!!	Можеш хоч секунду постояти спокійно?!!!
+Sorry. So sorry.	Вибачте. Дуже вибачте.
+Shuffle, shuffle	Шурх, шурх
+And Mr. Deu Lean, please take your group and enter. It's just way too noisy.	І пане Deu Lean, будь ласка, беріть свою групу й заходьте. Від вас забагато галасу.
+Mwahah!!	Муа-ха!!
+SEE THAT?!	БАЧИВ?!
+Thanks to me, we got through faster!	Завдяки мені ми пройшли швидше!
+You mean slower...	Ти хотів сказати, повільніше...
+A real man does not get bogged down by the past!!	Справжній чоловік не загрузає в минулому!!
+I may have been slow with the documentation but I will be the one to enter Eclage first!	Може, з документами я й забарився, але в Eclage першим увійду я!
+Mwahah!	Муа-ха!
+......Whew	......Фух
+I'm so sorry for everything.	Мені дуже прикро за все.
+Well......	Що ж......
+Mr. Mark, Mr. Du is already gone.	Пане Mark, пан Du вже пішов.
+Oh.............	О.............
+Oh......................	О......................
+My goodness......	Божечки......
+Alright, next person in line please!	Гаразд, наступний у черзі, будь ласка!
+Next!	Наступний!
+Next person!	Наступна людина!
+Ack...	Ох...
+I don't think it's all for the best to have so many visitors.	Не думаю, що стільки відвідувачів — це на краще.
+I can't believe I have to wait this long......	Не можу повірити, що доводиться так довго чекати......
+When is it going to be my turn?	Коли ж настане моя черга?
+I'm actually done with my documentation, but I'm just sticking around to appreciate all of these flowers.	Насправді я вже оформив документи, але просто стою тут, милуючись усіма цими квітами.
+I'm just getting through the night with my sleeping bag!	Я просто перебуваю ніч у спальнику!
+It's alright as long as you can withstand the security guard's annoyance with you.	Нічого, якщо витримаєш роздратування вартового.
+I wonder how beautiful of a city Eclage would be.	Цікаво, яке ж гарне місто Eclage.
+It just makes my heart beat thinking about it.	Від самої думки серце калатає.
+No, I'm not a visitor. I'm an Eclage citizen!	Ні, я не відвідувач. Я громадянин Eclage!
+I can't believe I can't even enter because of all these tourists!	Не можу повірити, що не можу навіть увійти через усіх цих туристів!
+I hear their acorns are delicious without a hint of bitterness.	Кажуть, їхні жолуді смачні, без жодної гіркоти.
+You could probably make the world's best acorn jello.	З них, мабуть, вийшло б найкраще у світі жолудеве желе.
+It's important to keep your belongings light when traveling.	У подорожі важливо мати легку поклажу.
+It's going to increase as you go along anyways.	Вона ж однаково дорогою збільшиться.
+Perhaps you could consider it as the weight of life?	Може, вважати це вагою життя?
+Cool cool.	Класно-класно.
+Snorrrreee....Erhem....	Хр-р-р-р....Кхм....
+Err.... No.....	Е-е.... Ні.....
+Curry.... Curry rice.... Snorrreeeee	Карі.... Рис із карі.... Хр-р-р-р
+Oh! Are you also from Midgard?	О! Ти теж із Midgard?
+It's encouraging to see so many Midgard people nowadays.	Як підбадьорює, що нині стільки людей із Midgard.
+Ow.... My legs...	Ой.... Мої ноги...
+You're saying I have to wait after all this traveling through Bifrost?!	Тобто після всієї подорожі через Bifrost я ще маю чекати?!
+Why are there so many people...?	Чому тут стільки людей...?
+I want to be alone......Sniff!	Хочу побути на самоті......Хлип!
+Hey!!!!!!!	Агов!!!!!!!
+Be careful over there!!	Обережно там!!
+- The bridge is broken. There should be some kind of a solution. -	- Міст зламаний. Має бути якесь рішення. -
+Wait!!!!!	Стій!!!!!
+That's an unregistered visitor!!!!!!!	Це незареєстрований відвідувач!!!!!!!
+Security!!! Security!!!	Охорона!!! Охорона!!!
+Did you talk to the security guard before coming into the city?	Ти говорив із вартовим, перш ніж зайти в місто?
+The bridge is kind of broken so please be careful.	Міст трохи зламаний, тож, будь ласка, обережно.
+This area is kind of broken, so be careful.	Ця частина трохи зламана, тож обережно.
+Otherwise, you'll fall aaaaaall the way down.	Інакше впадеш аж-аж донизу.
+The work being done right now	Робота, що зараз ведеться
+The reason for the bridge being broken	Чому міст зламаний
+As you can see, I'm doing some carpentry work.	Як бачиш, я тут теслярую.
+There are more visitors to Eclage nowadays, so I'm primarily working on building bridges.	Нині в Eclage більше відвідувачів, тож я переважно будую мости.
+In fact, Laphines can fly around so bridges are technically not necessary, but we are building them since there are many visitors who have been getting hurt by falling while climbing trees.	Насправді Laphine вміють літати, тож мости, по суті, не потрібні, але ми їх будуємо, бо багато відвідувачів поранилися, падаючи, коли лізли на дерева.
+Oh, just a minute ago, there was a human being who took a misstep and broke a tree branch while falling.	О, щойно тут одна людина оступилася й, падаючи, зламала гілку.
+Being close to the entrance and all, this really needs to be fixed soon.	Це біля самого входу, тож треба швидше полагодити.
+I'm trying to decide whether I should put up a warning sign, gather the necessary materials for repair, or call a friend to help.	Я вирішую, чи поставити попереджувальний знак, чи зібрати матеріали для ремонту, чи покликати друга на допомогу.
+Give help.	Допомогти.
+Don't give help.	Не допомагати.
+You are going to help me?!	Ти мені допоможеш?!
+So... so kind...	Яка... яка доброта...
+I can't believe there's still this kind of kindness left in the world... Hmm, sweaty eyes...	Не можу повірити, що у світі ще лишилася така доброта... Хм, очі пітніють...
+Would you then bring me a new bridge to use for repair?	Тоді можеш принести мені новий міст для ремонту?
+Since other people can get hurt, I'll use my magic to maintain this bridge in the meantime.	Щоб інші не поранилися, я поки підтримуватиму цей міст магією.
+What if you use magic to repair it?	А якщо полагодити магією?
+Hmm, it's not impossible, but magic that deals with creation of life requires much magic power and shouldn't be used so freely.	Хм, це можливо, але магія створення життя потребує багато магічної сили, і нею не можна користуватися так вільно.
+If I were to describe how stupid that would be... Well, it's like turning a deliciously baked chocolate cake back into flour.	Якщо пояснити, наскільки це було б безглуздо... Ну, це як перетворити смачно спечений шоколадний торт назад на борошно.
+Since the broken part is about 19 meters from here...	Оскільки зламана частина приблизно за 19 метрів звідси...
+Ahh! Now that I remember, before we used to be able to order the exact necessary length, but because they are mass-producing them nowadays, they only provide preset lengths.	А! Тепер пригадую: раніше можна було замовити точно потрібну довжину, але тепер їх виготовляють масово, тож дають лише стандартні довжини.
+To maximize the stability, it's better to avoid connecting multiple bridge pieces together,	Для найбільшої стійкості краще не з'єднувати багато шматків мосту,
+and this broken bridge... from here to there it's about 19 meters and the prepieces come in 3 meters = 5 meters, and 10 meters......	а цей зламаний міст... звідси дотуди близько 19 метрів, а готові шматки бувають по 3 метри, 5 метрів і 10 метрів......
+......Hmm.........	......Хм.........
+- It's probably just my imagination that smoke is coming out of his head, right? -	- Мені ж лише здається, що з його голови йде дим, правда? -
+Oh ho!	О-хо!
+To make a bridge of 19 meters in length with the fewest number of pieces possible, how many of each 3, 5, or 10 meter length pieces would I need?	Щоб зробити міст завдовжки 19 метрів із якомога меншої кількості шматків, скільки шматків кожної довжини — 3, 5 чи 10 метрів — мені знадобиться?
+Please write the number of pieces necessary for each length. If no pieces for that length are necessary, please write 0.	Будь ласка, впиши кількість шматків для кожної довжини. Якщо шматки якоїсь довжини не потрібні, впиши 0.
+Hmm that's kind of....	Хм, це якось....
+Would there be a better way?	Чи є кращий спосіб?
+Yeah, that sounds good, right?	Так, звучить добре, правда?
+Especially since there wouldn't be a need to make them so straight.	Тим паче що не треба робити їх такими прямими.
+Okay, if you talk to [Golie] who works outside the city near the tower, he will give you the new bridge pieces.	Гаразд, якщо поговориш із [Golie], що працює за містом біля вежі, він дасть тобі нові шматки мосту.
+Oh man, he's still worried about that kind of thing.	Ох, він досі переймається такими речами.
+He's too serious for no reason.	Він без причини надто серйозний.
+Whoa! This isn't the time to be doing this. I should repair the bridge quickly and help out all the people who fell through.	Ого! Зараз не час для цього. Треба швидко полагодити міст і допомогти всім, хто впав.
+I would have been toast if it weren't for that tree branch.	Якби не та гілка, мені був би кінець.
+I told you to be careful!	Я ж казав тобі бути обережним!
+Exactly how much trouble do you want to cause?	Скільки ще клопоту ти хочеш накоїти?
+They're those guys from earlier!	Це ті хлопці, що були раніше!
+Oy!	Ох!
+I thought I got rid of them, but it looks like they aren't going to be that easy.	Я думав, що позбувся їх, але, схоже, це буде не так просто.
+We just have not been our best ever since we met.	Відколи ми зустрілися, у нас усе йде не найкраще.
+Well, I'm going to let it pass this time around, but if you break the bridge again, I'm going to put you in jail!	Що ж, цього разу я пропущу, але якщо знову зламаєте міст, я посаджу вас у в'язницю!
+You should know that I am pretty busy myself.	Знайте, що я й сам досить зайнятий.
+I'll take special caution, so please don't worry.	Я буду особливо обережним, тож не хвилюйтеся.
+But for a bridge to break so easily after running a bit, isn't it just too weak?	Але якщо міст так легко ламається, коли трохи пробігтися, хіба він не надто слабкий?
+Giants couldn't even visit Eclage in this wa...	Так велетні навіть не змогли б відвідати Eclage...
+- SNAP -	- ТРІСЬ -
+Oh dear....	Ой лишенько....
+Wait! No, it's really a mistake this time!	Стривай! Ні, цього разу це справді випадково!
+Look!	Дивись!
+Even this warning sign tells you that you have to grab onto the hand rails since the bridge is so dangerous.	Навіть цей знак попереджає, що треба триматися за поручні, бо міст дуже небезпечний.
+All I did was just place my hand on it!	Я лише поклав на нього руку!
+I really didn't do anything!	Я справді нічого не робив!
+Shoot.................................	Тьху.................................
+Get out of here you troublemaker!!!!	Забирайся звідси, бешкетнику!!!!
+I am so sorry.	Мені дуже прикро.
+I will come by to help out later even if it's by tying this guy up to a pole.	Я прийду допомогти пізніше, навіть якщо доведеться прив'язати цього хлопця до стовпа.
+Don't come back!	Не повертайся!
+Don't EVER come back!!!	НІКОЛИ не повертайся!!!
+Oy........	Ох........
+I thought today I might be able to see my friends after finishing up my work.....	Я думав, що сьогодні, закінчивши роботу, зможу побачитися з друзями.....
+Looks like a long night again.	Схоже, знову довга ніч.
+Since it's not a big fix, I'm sure I can take care of this somehow.	Ремонт невеликий, тож певен, якось упораюся.
+You just need to follow this path to the northern part of the city.	Просто йди цією стежкою до північної частини міста.
+You'll find the main plaza as soon as you enter Eclage, and I'm sure you'll have easy time getting information from all the people there.	Щойно увійдеш в Eclage, знайдеш головну площу, і певен, там легко дізнаєшся все від людей.
+But where are the materials.	Але де ж матеріали.
+I need to start repairing soon...	Треба швидше братися до ремонту...
+I wanna see my friends real soon.	Я так хочу швидше побачити друзів.
+- There are just too many types that -	- Просто забагато різновидів, що -
+They say that life is nature's greatest invention and death is just a scheme to obtain more life.	Кажуть, життя — найбільший винахід природи, а смерть — лише спосіб отримати більше життя.
+However, how about these sprouts that were born by magic- do they have life or not?	Але як щодо цих паростків, народжених магією — живі вони чи ні?
+Would a bridge born by magic be considered dead or not?	Чи вважати міст, народжений магією, мертвим?
+Because I spend so much time nurturing a bridge from a seed, it hurts me to see so many getting broken and replaced.	Я стільки часу вирощую міст із насінини, що мені боляче бачити, як стільки їх ламається й замінюється.
+Would this be how the times are changing...? That must be why I am creating these objects of tragic destinies.	Чи так змінюються часи...? Мабуть, тому я й створюю ці речі з трагічною долею.
+This seed is named [Goliath] after my name, and it's a plant used as a bridge for its strange ability to grow into two stems and one leaf.	Цю насінину названо [Goliath] на моє ім'я, і це рослина, яку використовують як міст за її дивну здатність виростати двома стеблами й одним листком.
+Thanks to Goliath, the dire need for bridges has been resolved, but I cannot shake the concern that one day, there are going to be fearsome consequences for utilizing magic to ignore the rules of nature.	Завдяки Goliath гостру потребу в мостах задоволено, але мене не полишає тривога, що колись використання магії всупереч законам природи матиме страшні наслідки.
+I am recently finding encouragement bit by bit as I work with the great Fili who stands next to me here, but one day, I assure you that all of this will be fixed.	Останнім часом я потроху знаходжу підтримку, працюючи з великим Fili, що стоїть тут поруч, але колись, запевняю, усе це буде виправлено.
+Whenever you are disheartened and discouraged, try approaching Fili with your concerns. You will probably find new insights. 	Коли зневіришся й занепадеш духом, спробуй звернутися зі своїми тривогами до Fili. Мабуть, знайдеш нові думки. 
+And... Mm... the bridge was done while we were just jibber-jabbering.	І... Мм... поки ми теревенили, міст готовий.
+You lost the materials?	Ти загубив матеріали?
+I will give you another since you are busy, but please take care.	Дам тобі ще, бо ти зайнятий, але будь обережний.
+To grow Elder Willow trees,	Щоб виростити Elder Willow,
+since Spring, Peco Peco	з весни Peco Peco,
+must have cried as such.	мабуть, так кричали.
+To grow Elder Willow trees	Щоб виростити Elder Willow,
+the alarm in the clock tower	дзвін на годинниковій вежі
+again must have cried as such.	знову, мабуть, так кричав.
+It's a song given to me by a bard from Midgard. The lyrical and nature-oriented words really resonated with me.	Цю пісню дав мені бард із Midgard. Ліричні слова про природу дуже мені відгукнулися.
+I would love to hear any songs that you might know also.	Я б залюбки послухав і пісні, які знаєш ти.
+I can only imagine that they would be busy just looking at the number of people visiting Eclage nowadays but...	Дивлячись, скільки людей нині відвідує Eclage, можу лише уявити, які всі зайняті, але...
+Why... why do I have so much time at hand...?	Чому... чому в мене стільки вільного часу...?
+Am I the only one with so much free time?	Невже лише в мене стільки вільного часу?
+Am I really the only one?	Невже справді лише в мене?
+Oh...Well...	О...Що ж...
+Um... This is sort of awkward for me...	Е-е... Мені якось ніяково...
+No, that's not what I mean...	Ні, я не це мала на увазі...
+You see, I have a boyfriend already.	Розумієш, у мене вже є хлопець.
+This is why I don't like to be kept waiting for long. My popularity just doesn't let me go anywhere without being noticed.	Ось чому я не люблю довго чекати. Через мою популярність мене всюди помічають.
+No, I mean... Mr. Fon told me to let you know that he won't be able to make it because of his work...	Ні, тобто... Пан Fon просив передати, що не зможе прийти через роботу...
+Yeah, I feel like I should hide somewhere.	Так, мені хочеться кудись сховатися.
+Anyways, Fon can't make it?	Хай там як, Fon не прийде?
+Moreng's birthday is not long from now, and without being able to meet all this time, it might turn out to be a terrible party.	Скоро день народження Moreng, а без зустрічей увесь цей час свято може вийти жахливим.
+Yube even flew here from Splendide for Moreng's birthday...	Yube навіть прилетів зі Splendide на день народження Moreng...
+Speaking of which, where did that guy go?!	До речі, куди подівся той хлопець?!
+He was the one who suggested that we should meet at his own place.	Це ж він запропонував зустрітися в нього вдома.
+The least he could do is opening the door before disappearing!	Міг би хоч двері відчинити, перш ніж зникати!
+Great!!!	Чудово!!!
+That	Цю
+favor!	послугу!
+I will take care of it!	Я візьму на себе!
+Hey! I told you not to interfere in other people's conversations!	Агов! Я ж казав не втручатися в чужі розмови!
+It's the job of a warrior to go wherever help is needed!	Справа воїна — іти туди, де потрібна допомога!
+And you!	А ти!
+There must be some kind of destiny here running into you over and over again!	Мабуть, це якась доля — раз у раз натрапляти на тебе!
+I made up my mind!	Я вирішив!
+I don't usually recognize others like this, but I'll let you be my rival!	Зазвичай я так нікого не визнаю, але дозволю тобі бути моїм суперником!
+And as for the competition-!!	А щодо змагання-!!
+It is to help this girl fairy Graces!	Це допомогти цій дівчинці-феї Graces!
+Who are you calling a girl? You got my name wrong too!	Кого це ти назвав дівчинкою? І ім'я моє переплутав!
+Heh heh, don't you worry, baby girl.	Хе-хе, не хвилюйся, крихітко.
+I'll take care of you!!	Я про тебе подбаю!!
+Well!	Ну!
+I'm off to find that tangerine stem!!!	Я пішов шукати ту мандаринову гілочку!!!
+Hmm... I think we are apart by about 30 years...	Хм... Гадаю, між нами років 30 різниці...
+Then what's Glaces' age?	Тоді скільки років Glaces?
+Shul lives in the eastern part of the city.	Shul живе у східній частині міста.
+I'm guessing he's near his place?	Гадаю, він біля свого дому?
+Tato is in the western part of the city.	Tato — у західній частині міста.
+A king lives in Eclage.	В Eclage живе король.
+He is super good looking.	Він страшенно вродливий.
+To think of it, I should probably visit Fon and Golie as well...	Якщо подумати, мабуть, варто навідати й Fon і Golie...
+I guess I'll visit later.	Мабуть, зайду пізніше.
+Mm.. Something's missing... Mm, I couldn't tell you exactly...	Мм.. Чогось бракує... Мм, точно не скажу...
+You should go see Yube.	Тобі варто зайти до Yube.
+We would need an enormous cake to fit all these candles...	Щоб умістити всі ці свічки, знадобиться величезний торт...
+Hmm... Since everyone seems so busy, I'm going to give up meeting them today and just go to bake a cake big enough to fit the candles.	Хм... Оскільки всі такі зайняті, я відмовлюся сьогодні від зустрічі з ними й піду спечу торт, досить великий для свічок.
+Baby girl!	Крихітко!
+I brought the guy named Yube!	Я привів хлопця на ім'я Yube!
+What, who is this fool?	Що, хто цей дурень?
+Do you mind not treating my friend like a piece of luggage?	Можеш не поводитися з моїм другом як із валізою?
+And it's too late anyways!	І однаково вже запізно!
+But there are two of them!	Але їх двоє!
+I have the disadvantage!	Я в невигідному становищі!
+There are four of us.	Нас четверо.
+Two?	Двоє?
+We had that kid following us ever since we entered the city.	Той малий ходив за нами, відколи ми увійшли в місто.
+Sure, he's kind of cute too, but we have our cutest Maggi to beat them all!!!	Він, звісно, теж милий, але в нас є наша наймиліша Maggi, що переможе всіх!!!
+Your clothes stick out like a sore thumb.	Твій одяг стирчить, як більмо на оці.
+Where are you from really?	Звідки ти насправді?
+Ey~~	Е-е~~
+I thought you weren't able to see me but I guess not?	Я думав, ти мене не бачиш, а виходить, бачиш?
+How could I not see you?	Як я могла тебе не бачити?
+Unless you were cloaking yourself like our Alp here!	Хіба що ти маскувався б, як наш Alp!
+Maybe it's because he is a Guillotine Cross, but he just seems so transparent even without using any skills.	Може, тому що він Guillotine Cross, але він здається таким прозорим, навіть без умінь.
+Maybe it's because he doesn't have much presence to begin with.	Може, тому, що він від природи не надто помітний.
