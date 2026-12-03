@@ -3712,7 +3712,11 @@ bra_in01,149,184,3	script	Door#bra	844,{
 							specialeffect2 EF_VENOMDUST;
 							mes "Faint laughing can be heard off in the direction of the toilet.";
 							set brazil_ghost,3;
-							changequest 2208,60351;
+							// the next step can already be in the quest log (the ghost var lagged behind it): no error, no dupe
+							if (checkquest(60351) == -1) {
+								if (checkquest(2208) != -1) changequest 2208,60351;
+								else setquest 60351;
+							}
 							close;
 						}
 						else {
@@ -3803,7 +3807,11 @@ bra_in01,144,187,3	script	Toilet#bra	844,{
 							specialeffect2 EF_VENOMDUST;
 							mes "Faint laughing can be heard off in the direction of the faucet.";
 							set brazil_ghost,4;
-							changequest 60351,60352;
+							// the next step can already be in the quest log (the ghost var lagged behind it): no error, no dupe
+							if (checkquest(60352) == -1) {
+								if (checkquest(60351) != -1) changequest 60351,60352;
+								else setquest 60352;
+							}
 							close;
 						}
 						else {
