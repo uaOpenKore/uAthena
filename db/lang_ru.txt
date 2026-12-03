@@ -69671,3 +69671,603 @@ Nice, I've been waiting	Отлично, я тебя ждал.
 for you. As you can see,	Как видишь,
 I'm having trouble handling	мне трудно справиться
 all of these packages here.	со всеми этими посылками.
+Wait, Kazien is	Погоди, Казиен —
+your brother? That's	твой брат? Странно,
+weird, you figure he	думаешь, он бы
+would mention that.	это упомянул.
+Oh, yeah, he's been like	О, да, он такой
+that ever since we lived	с тех пор, как мы жили
+in Lighthalzen's slums.	в трущобах Lighthalzen.
+Luckily, he joined the	К счастью, он пошёл в
+corporation and helped	корпорацию и помог
+us improve our lots in life...	нам улучшить нашу жизнь...
+That's why I appreciate the	Поэтому я ценю то,
+fact that he lets me work for	что он позволяет мне работать на
+him. I can't let him down.	него. Я не могу его подвести.
+Anyway, back to business: we	Как бы то ни было, к делу: мы
+gotta deliver these goods to	должны доставить эти товары в
+I have to ensure that these	Я должен позаботиться, чтобы эти
+packages aren't damaged or	посылки не повредили и
+stolen by thieves. Your job is	не украли воры. Твоё задание —
+to go to Izlude, find Mr. Ahman	отправиться в Izlude, найти господина Ахмана
+at the Airport, and tell him that his orders have safely arrived.	в Аэропорту и сказать ему, что его заказы благополучно прибыли.
+Once you tell Mr. Ahman	Как только ты передашь господину Ахману
+that message, he'll take	это сообщение, он сам
+care of picking up his own	позаботится о том, чтобы забрать свои
+packages. But yeah, I need	посылки. А мне тем временем нужно
+to stay behind to guard these	остаться и охранять эти
+products in the meantime.	товары.
+[Ahman]	[Ахман]
+Oh, hello. I've heard	О, здравствуйте. Я слышал,
+that you had to quit.	что вам пришлось уйти.
+It's quite a pity, really.	Правда жаль.
+If it weren't for you, some	Если бы не вы, некоторые
+of my packages would have	из моих посылок
+been destroyed by those thugs.	уничтожили бы эти бандиты.
+taking a break? Besides,	отдыхаете? К тому же
+Lyozien is still waiting for	Лиозиен всё ещё ждёт
+you the Airship, isn't he?	вас на воздушном корабле, разве нет?
+Oh, have my packages	О, мои посылки
+arrived? Good, good.	прибыли? Хорошо, хорошо.
+I appreciate all of your	Я ценю всю вашу
+hard work. I'm surprised	тяжёлую работу. Удивляюсь, что
+they haven't hired you	вас до сих пор не взяли
+full time by now.	на полную ставку.
+You seem really pale. Oh	Вы очень бледны. Ну
+well, you'll have plenty of	что ж, у вас будет вдоволь
+time to relax on the Airship.	времени отдохнуть на воздушном корабле.
+Oh, and don't worry, I'll	О, и не волнуйтесь, я
+take care of the packages.	позабочусь о посылках.
+Oh, hello. I'm not	О, здравствуйте. Я сейчас
+expecting any packages	не жду никаких
+at this moment, although	посылок, хотя
+I'm aware that there are a	знаю, что есть
+few deliveries in queue, but shouldn't you be in Lighthalzen?	несколько доставок в очереди, но разве вы не должны быть в Lighthalzen?
+Shouldn't you be on	Разве вам не следует
+your way and report to	отправляться и доложить
+Lyozien? You should hurry	Лиозиену? Поторопитесь,
+before the Airship takes off.	пока воздушный корабль не улетел.
+Ah, it's you again.	А, это снова вы.
+I assume that means that	Полагаю, это значит, что
+my packages have arrived	мои посылки прибыли
+safely. Is that right?	благополучно. Так?
+Actually, this time we 	Вообще-то, в этот раз на нас
+were attacked by a group	напала группа
+of thugs, so I was wondering	бандитов, так что мне было интересно,
+if you knew anything about it... 	знаете ли вы что-нибудь об этом...
+They attacked again?	Они снова напали?
+Oh, that isn't good.	О, это нехорошо.
+Well, I have no idea	Что ж, я понятия не имею,
+what's going on. I wish	что происходит. Хотел бы
+I had some idea of what	я знать, что
+they were up to, really.	они задумали, правда.
+For now, you should	Пока что вам следует
+go and report to Lyozien.	пойти и доложить Лиозиену.
+I assume that you protected	Полагаю, вы защитили
+my packages, so thank you	мои посылки, так что спасибо
+for your diligent work. Now, I shall pick up what I ordered...	за добросовестную работу. А теперь я заберу свой заказ...
+Shouldn't you be getting	Разве вам не следует сесть
+on the Airship and heading	на воздушный корабль и отправиться
+back to the Schwaltzvalt	обратно в Республику
+Republic? There are more	Schwartzvald? Там ещё
+deliveries in queue, you know.	доставки в очереди, знаете.
+Thank you for letting me	Спасибо, что сообщили,
+know that my order has arrived.	что мой заказ прибыл.
+You should go back to Lyozien	Вам следует вернуться к Лиозиену,
+now so you can finish your job.	чтобы закончить работу.
+Perhaps I'll see you again	Возможно, ещё увидимся
+sometime, adventurer.	когда-нибудь, искатель приключений.
+Hmm, can you really	Хм, можно ли правда
+call this place an Airport?	назвать это место Аэропортом?
+It's far too small, wouldn't	Оно слишком маленькое, разве
+you agree? Still, I kind of	нет? Впрочем, мне даже
+enjoy sitting around here.	нравится здесь посидеть.
+Excuse me, but do	Простите, вы
+you know where I can	не знаете, где я могу
+find a man named Ahman?	найти мужчину по имени Ахман?
+I have a message for him.	У меня для него сообщение.
+I'm Ahman, how can--	Я Ахман, чем мо--
+Oh! You must be here to	О! Вы, наверное, пришли
+tell me that my packages	сказать, что мои посылки
+have arrived. Am I correct?	прибыли. Я прав?
+Y-yes. That's right.	Д-да. Именно так.
+Your packages have	Ваши посылки
+arrived and they're	прибыли, и их
+being guarded until	охраняют, пока
+you come to pick them up.	вы не придёте их забрать.
+Ah, that's very good to	А, очень хорошо это
+know. Say, are you a new	знать. Скажите, вы новый
+worker for Lyozien and Kazien?	работник Лиозиена и Казиена?
+I don't believe I've seen you	Кажется, я вас здесь раньше не
+around before. Have they finally started hiring part timers?	видел. Они наконец начали нанимать подработчиков?
+Actually, I'm working for	Вообще-то, я работаю на
+them part time. I heard	них на подработке. Я слышал,
+they were really busy, so	что они очень заняты, так что
+I sort of volunteered my time.	я как бы вызвался помочь.
+I suppose that you	Полагаю, вы
+also don't know what's	тоже не знаете, что
+being delivered in these	доставляют в этих
+packages, just like Lyozien.	посылках, как и Лиозиен.
+Well, it's all confidential	Что ж, это всё равно конфиденциальная
+information anyway, so don't	информация, так что не
+worry about it. Thank you for	беспокойтесь. Спасибо, что
+notifying me about the delivery.^FFFFFF  ^000000 Now, you should go back and 	сообщили о доставке.^FFFFFF  ^000000 А теперь вам следует вернуться и
+tell Lyozien. Take care now~	сказать Лиозиену. Берегите себя~
+[Bully]	[Хулиган]
+Damn it! N-next time...	Чёрт! В-в следующий раз...
+Next time we'll g-get rid	В следующий раз мы и-избавимся
+of those damned packages!	от этих чёртовых посылок!
+^333333*Cough cough*^000000 For now, we	^333333*Кхе кхе*^000000 А пока что мы
+retreat and fight another day!	отступаем, чтобы сражаться в другой день!
+^3355FFHey-- there's a slit	^3355FFЭй-- на обёртке одной
+in the wrapping on one	из посылок есть
+of the packages. It was	разрез. Наверное, она
+probably ripped a little	немного порвалась,
+while you were fighting.^000000	пока ты дрался.^000000
+^3355FFYou peek through the	^3355FFТы заглядываешь в
+slit in the wrapping	разрез в обёртке,
+that is covering one	которая покрывает одну
+of the packages.^000000	из посылок.^000000
+Oh... my God!	О... Боже мой!
+These are... These are	Это... Это
+weapons of mass destruction.	оружие массового уничтожения.
+There's even parts for assembling guardians, the kinds that usually	Здесь даже детали для сборки guardian, таких, которые обычно
+defend those Guild Castles...	защищают Замки гильдий...
+-Don't you have anything to protect, huh?- 	-Разве тебе нечего защищать, а?-
+-Are you sure that you're always doing the right thing?-	-Ты уверен, что всегда поступаешь правильно?-
+Answer me! Answer me! Answer meee!	Отвечай мне! Отвечай! Отвеча-а-ай!
+.............Damn it.	.............Чёрт.
+[Chang Pai]	[Чан Пай]
+We are ready to serve you~!	Мы рады вам служить~!
+Now, go ahead and go upstairs~!	А теперь прошу, поднимитесь наверх~!
+^666666*Yawn...*^000000	^666666*Зевок...*^000000
+Wait, who are you?!	Погодите, кто вы?!
+Put that down and get	Положите это и
+of out here right now!	убирайтесь отсюда немедленно!
+^3131FFYou have failed^000000	^3131FFТебе не удалось^000000
+^3131FFto steal the pot.^000000	^3131FFукрасть горшок.^000000
+Sleepy...	Хочется спать...
+Who are you!?	Кто вы!?
+Hey, I got a thief here!	Эй, у меня тут вор!
+[Huang Jia Xian]	[Хуан Цзя Сянь]
+Sorry for making you wait. If you wish to rest, please go upstairs.	Простите, что заставила ждать. Если желаете отдохнуть, прошу наверх.
+Recently, many tourists are visiting Louyang and although business is great, we're now	В последнее время Louyang посещает много туристов, и хотя дела идут отлично, мы теперь
+busier than ever.	заняты как никогда.
+I don't even	У меня даже
+have time to eat.	нет времени поесть.
+I'm starving...!	Я так голодна...!
+Ehhhh...	Э-э-э...
+Forgive me...	Простите...
+...Zzzzz...Zzzz...	...Хррр...Хррр...
+Hey, what	Эй, что
+are you doing?	вы делаете?
+*Yawn...*	*Зевок...*
+So very tired...	Так устала...
+Hey, what are you	Эй, что вы
+doing here? Are you	здесь делаете? Вы
+a Thief?! Somebody help!	вор?! Помогите!
+There's a Thief!	Здесь вор!
+[Ya Hua]	[Я Хуа]
+We have many rooms	У нас много свободных
+available! Why don't	комнат! Почему бы вам
+you go upstairs?	не подняться наверх?
+Oh, if by any chance you came to try the Dragon Soup, I'm sorry, but it's no longer availalbe.	О, если вы случайно пришли попробовать Драконий суп, простите, но его больше нет.
+But don't be too disappointed, we serve many other delicious foods that you can choose from!	Но не расстраивайтесь слишком, мы подаём много других вкусных блюд на выбор!
+you're doing here?!	что вы здесь делаете?!
+Put that down and	Положите это и
+leave right now!	немедленно уходите!
+Eyelids...	Веки...
+Getting...	Становятся...
+Heavier...	Тяжелее...
+Are you a Thief?!	Вы вор?!
+Get out of here!!	Вон отсюда!!
+[Wang Shi Long]	[Ван Ши Лун]
+Hm? Aren't you a customer? I am Wang Shi Long, the chef of this restaurant.	Хм? Вы не посетитель? Я Ван Ши Лун, повар этого ресторана.
+My family has served food to Lord Bai Long for a long time. This restaurant is own by my family and I am the successor.	Моя семья давно готовит еду для Владыки Бай Луна. Этот ресторан принадлежит моей семье, и я — наследник.
+Every dish my family cooks is counted among the most delicious food in Louyang.	Каждое блюдо, которое готовит моя семья, считается одним из самых вкусных в Louyang.
+Our Dragon Soup won especially high praise from our Lord Bai Long.	Наш Драконий суп особенно высоко оценил наш Владыка Бай Лун.
+I'm also proud to tell you that my family only uses the freshest, highest quality ingredients for our dishes.	Я также с гордостью скажу, что моя семья использует для блюд лишь самые свежие, самые качественные ингредиенты.
+We have been popular in Louyang for hundreds and hundreds of years because of the quality of our gourmet food.	Мы популярны в Louyang сотни и сотни лет благодаря качеству нашей изысканной еды.
+Recently, though, I've had a bad feeling that someone is trying to take over our restaurant...	В последнее время, однако, у меня плохое предчувствие, что кто-то пытается захватить наш ресторан...
+Oh, well. Maybe I'm in a different mood because of some other reason. It's probably nothing.	Ну что ж. Может, я просто не в настроении по какой-то другой причине. Наверное, ничего страшного.
+^666666*Moans and Cries*^000000	^666666*Стоны и плач*^000000
+I guess this is it...!	Наверное, это конец...!
+The end of my family's glory.	Конец славы моей семьи.
+Someone stole the base broth	Кто-то украл основу бульона
+of my Dragon Soup!	моего Драконьего супа!
+What should I do, now?	Что мне теперь делать?
+Without Dragon Soup, my family's restaurant will now just be like all the others...	Без Драконьего супа ресторан моей семьи станет таким, как все остальные...
+Hello, are you	Здравствуйте, вы
+one of our customers?	наш посетитель?
+I am Wang Shi Long,	Я Ван Ши Лун,
+the chef of this	повар этого
+restaurant.	ресторана.
+My family has served food	Моя семья давно готовит еду
+to Lord Bai Long for a long time. This restaurant has been handed down the family line, and I am the successor~	для Владыки Бай Луна. Этот ресторан передаётся в семье из поколения в поколение, и я — наследник~
+Our specialty dish, Dragon Soup, won especially high praise from Lord Bai Long, who is known for	Наше фирменное блюдо, Драконий суп, особенно высоко оценил Владыка Бай Лун, известный
+his extremely discerning sense of taste.	своим чрезвычайно взыскательным вкусом.
+I'm also proud to say that we cook with only the freshest and highest quality ingredients.	Я также с гордостью скажу, что мы готовим лишь из самых свежих и качественных ингредиентов.
+We've always been popular in Louyang for hundreds and hundreds of years because of our high quality gourmet cuisine.	Мы всегда были популярны в Louyang сотни и сотни лет благодаря нашей качественной изысканной кухне.
+In this dry and hot weather,	В эту сухую и жаркую погоду
+Dragon Soup is the best food for any appetite. I suggest that you try a bowl. You'll be quite pleased!	Драконий суп — лучшее блюдо для любого аппетита. Советую попробовать миску. Вы будете очень довольны!
+Hey, what do you	Эй, что вы
+think you're doing?!	себе думаете?!
+Let go of that, and	Отпустите это и
+get outta here!	убирайтесь отсюда!
+What are you doing?!	Что вы делаете?!
+G-Get out of here!	П-пошли вон!
+[Jiu Lian Bu]	[Цзю Лянь Бу]
+Hey~	Эй~
+What's up?	Как дела?
+I don't like hanging around too many people, so I came here. Listening to this stream really puts my mind at ease.	Я не люблю находиться среди многих людей, так что пришёл сюда. Слушать этот ручей очень успокаивает.
+No offense, but I'm upset	Без обид, но меня раздражает
+at the sheer number of tourists coming over to Louyang. Sure, I can understand that our town is attractive and has beautiful sights.	огромное количество туристов, приезжающих в Louyang. Конечно, я понимаю, что наш город привлекателен и у него красивые виды.
+But I just can't stand crowds of people. People gather like sheep	Но я просто не выношу толп. Люди сбегаются, как овцы,
+to any place that they hear is popular, and that really bugs me!	в любое место, о котором слышат, что оно популярно, и это меня правда бесит!
+Speaking of which, there's even	Кстати, в Louyang есть даже
+a place in Louyang that's just like that. Man, I hate that restaurant!	такое место. Блин, ненавижу тот ресторан!
+What restaurant?	Какой ресторан?
+West of Louyang, there's	На западе Louyang есть
+a restaurant built on a pond. It's been around for a long time, selling food for ridiculous prices!	ресторан, построенный на пруду. Он существует давно и продаёт еду по безумным ценам!
+Oh sure, the food and flavors	О, конечно, тамошняя еда и вкусы
+there have a long history, but I don't think that justifies how they charge their patrons!	имеют давнюю историю, но не думаю, что это оправдывает то, сколько они берут с посетителей!
+As a young man	Как молодой человек,
+who loves his town,	который любит свой город,
+I can't let them manipulate my people like that!	я не могу позволить им так манипулировать моими людьми!
+But everyone here already knows who I am, so I can't do anything! I've already had one too many, shall we say, 'incidents' with the people living here already.	Но здесь все уже знают, кто я, так что я ничего не могу поделать! У меня уже было слишком много, скажем так, «инцидентов» с местными жителями.
+I've been caught for tagging walls, shoplifting, scamming, stealing a few girlfriends... So yeah, I'm not exactly known as a sterling citizen.	Меня ловили на граффити, кражах в лавках, мошенничестве, отбивании нескольких девушек... Так что да, я не слишком образцовый гражданин.
+Say, wait a minute. The local people around here aren't too familiar with you. Hmmm...	Погоди-ка. Местные тебя не очень знают. Хм-м...
+Would you sneak into that restaurant and steal the	Не проберёшься ли ты в тот ресторан и не украдёшь ли
+^3131FFDragon Soup Broth^000000 for me?	для меня ^3131FFDragon Soup Broth^000000?
+The Dragon Soup Broth is the backbone for the restaurant	Dragon Soup Broth — основа тайного рецепта
+owner's secret recipe.	владельца ресторана.
+But they've been cheating their customers by watering that broth down and selling it for a ridiculous price! Serves them right if their secrets were stolen!	Но они обманывают посетителей, разбавляя этот бульон и продавая его по безумной цене! Так им и надо, если их тайны украдут!
+If you can steal some of the broth, I'll pay you back. So whaddya say?	Если сможешь украсть немного бульона, я тебе заплачу. Так что скажешь?
+I'll do it!	Я это сделаю!
+No, stealing is wrong.	Нет, воровать плохо.
+Grrrrreat!	Отли-и-ично!
+I knew you'd	Я знал, что ты
+see things my way!	меня поймёшь!
+Okay, the restaurant is at the West side of Louyang. But you gotta be careful. The workers there watch over that broth like freakin' hawks!	Ладно, ресторан на западной стороне Louyang. Но будь осторожен. Работники там стерегут тот бульон, как чёртовы ястребы!
+When you finally steal the broth, make sure you bring it without spilling any. Okay? Good luck~	Когда наконец украдёшь бульон, принеси его, не пролив ни капли. Ладно? Удачи~
+Stealing?	Воровать?
+You may have	Может, ты и
+a point there.	прав.
+But then, that restaurant has been doing that to their customers for years! So, technically, we'd just be stealing back.	Но тот ресторан годами так поступает со своими посетителями! Так что, технически, мы бы просто крали обратно.
+That joint isn't even that great. I mean, it's so obvious that they rip off their customers! Dragon Soup?! More like... Dragon Crap Soup!	Это заведение даже не такое уж хорошее. То есть очевидно же, что они обдирают посетителей! Драконий суп?! Скорее... Драконий суп из дерьма!
+Whoa, I thought you were on your way to the restaurant. You better get a move on.	Ого, я думал, ты уже идёшь в ресторан. Лучше поторопись.
+Alright then, pal. Make sure the guys who work there don't catch you. Good luck~	Ладно, дружище. Смотри, чтобы работники тебя не поймали. Удачи~
+Wow! You made it!	Ого! У тебя получилось!
+^3355FFJiu Lian Bu takes	^3355FFЦзю Лянь Бу делает
+a hearty sip of the	хороший глоток
+broth you've managed	бульона, который тебе удалось
+to steal for him.^000000	для него украсть.^000000
+Ohhhh man....	О-о-ох, блин....
+This is soooo not Dragon Soup Broth. Sorry, but would you go	Это совсем не Dragon Soup Broth. Прости, но не сходишь ли
+and try to get it again?	попробовать ещё раз?
+You made it!	У тебя получилось!
+Ooooh. Ooh yeah.	О-о-ох. О да.
+This is the stuff.	Это то, что надо.
+Muhahahahahaha~!	Муа-ха-ха-ха-ха-ха~!
+This'll put the chef	Теперь повар ещё долго
+in agony for a while!	будет мучиться!
+Good job, chum! Heh heh heh, because you risked your neck for me, I'm gonna show you an awesome place! Just follow me~	Хорошая работа, приятель! Хе-хе-хе, раз ты рисковал ради меня головой, я покажу тебе одно отличное место! Просто иди за мной~
+So how ya been, ya smooth criminal? You wanna visit that place again?	Так как дела, ловкий преступник? Хочешь снова посетить то место?
+Sure, let's go~	Конечно, пошли~
+Nah, maybe next time.	Нет, может, в следующий раз.
+Let's get	Ну что,
+a groove on.	погнали.
+Not in the mood, eh?	Не в настроении, а?
+No prob. But feel free	Без проблем. Но не стесняйся
+to come see me whenever	приходить ко мне, когда
+you want.	захочешь.
+Wha...?	Что...?
+Hey, who are you? If you don't got anything to say to me, then get lost!	Эй, кто ты? Если тебе нечего мне сказать, то проваливай!
+Prettiest place	Самое красивое место
+in Louyang, isn't it?	в Louyang, правда?
+Whenever I'm depressed	Каждый раз, когда мне грустно
+or need to relax, I just sit here in enjoy the breeze. It helps me forget all my worries.	или нужно расслабиться, я просто сижу здесь и наслаждаюсь ветерком. Это помогает забыть все заботы.
+Heh heh, the best part is, this place is far away from my older sister. Man, that woman can nag, nag, nag, all day long.	Хе-хе, лучше всего то, что это место далеко от моей старшей сестры. Блин, эта женщина умеет пилить, пилить, пилить весь день.
+Why don't you sit down and close your eyes, and feel that soothing wind. It's pretty refreshing...	Почему бы тебе не сесть, не закрыть глаза и не почувствовать этот успокаивающий ветер. Он очень освежает...
+Also...	А ещё...
+I'm a little	Я немного
+embarrassed to	стесняюсь
+say this but...	это говорить, но...
+I'm the kind of guy who speaks his mind. If there's something you just wanna say, but can't, it's kind of like poison in your mind.	Я из тех, кто говорит что думает. Если есть что-то, что тебе хочется сказать, но не можешь, это как яд в голове.
+You know what I'm talking about, right? If you bottle something up inside of you, it just causes you anxiety you don't need.	Ты ведь понимаешь, о чём я? Если держишь что-то в себе, это лишь вызывает ненужную тревогу.
+This is what you do.	Вот что нужно делать.
+Clench your fist, take	Сожми кулак, сделай
+a deep breath.	глубокий вдох.
+And just yell	И просто кричи
+whatever you want!	всё, что хочешь!
+If you don't know	Если не знаешь
+the words, just	слов, просто
+screaming will do.	покричи.
+Let everything out!	Выпусти всё наружу!
+Ready~!	Готов~!
+Say it out loud!	Скажи это вслух!
+So, how do you feel?	Ну, как себя чувствуешь?
+Don't you feel better now? Hahaha~	Разве тебе не легче? Ха-ха-ха~
+So from now on, whenever you	Так что отныне, каждый раз, когда
+wanna relieve yourself of stress, come see me and we'll come back to this place. Call it my way of saying thanks.	захочешь снять стресс, приходи ко мне, и мы вернёмся сюда. Считай это моей благодарностью.
+Whaddya wanna do?	Что хочешь делать?
+Shout.	Кричать.
+Leave.	Уйти.
+So, how do you feel? Don't you feel better now?	Ну, как себя чувствуешь? Разве тебе не легче?
+Ahhh...	А-а-ах...
+Alright, let's	Ладно,
+get a groove on.	погнали.
+Hey, pal~! This is my turf! Whaddya think you're doin' here?!	Эй, приятель~! Это моя территория! Что ты, по-твоему, здесь делаешь?!
+outta here.	проваливай отсюда.
+^3131FFBeneath the shadows,	^3131FFВ тени
+you find a large pot filled with dark, red liquid. What do you	ты находишь большой горшок, полный тёмной красной жидкости. Что ты
+want to do?^000000 	хочешь сделать?^000000
+Take the pot.	Взять горшок.
+Look for another pot.	Поискать другой горшок.
+^3131FFYou take a careful look around.	^3131FFТы внимательно осматриваешься.
+It wouldn't be wise to steal this now if anyone is watching.^000000	Не стоит красть это сейчас, если кто-то смотрит.^000000
+^3131FFThe restaurant doesn't seem busy right now, so there's only a few employees and customers.^000000	^3131FFВ ресторане сейчас, похоже, немноголюдно, так что здесь лишь несколько работников и посетителей.^000000
+^3131FFOnly the restaurant	^3131FFЗдесь только
+employees are around,	работники ресторана,
+and they busy chatting	и они увлечённо болтают
+amongst each other.^000000	между собой.^000000
+^3131FFThe restaurant is filled	^3131FFРесторан полон
+with customers, and the	посетителей и
+hustle and bustle of the	суеты работников
+restaurant employees.^000000	ресторана.^000000
+^3131FFEveryone seems so busy	^3131FFВсе, похоже, так заняты
+and preoccupied that they don't	и озабочены, что не
+notice you approach the pot.^000000	замечают, как ты подходишь к горшку.^000000
+^3131FFSince the restaurant	^3131FFПоскольку ресторан
+is closed, the whole place	закрыт, здесь
+is completely quiet. The	полная тишина.
+employees are all asleep.^000000	Работники все спят.^000000
+^3131FFYou carefully lift the pot, and although it's heavy, you think	^3131FFТы осторожно поднимаешь горшок, и хотя он тяжёлый, думаешь,
+you can carry it.^000000	что сможешь его нести.^000000
+^3131FFAll you have	^3131FFТеперь тебе осталось
+to do now is get	только
+away from this restaurant	выбраться из ресторана
+without getting caught...^000000	так, чтобы тебя не поймали...^000000
+^3131FFYou decide to^000000	^3131FFТы решаешь^000000
+^3131FFlook for another pot.^000000	^3131FFпоискать другой горшок.^000000
+^3131FFYou found a pot.^000000	^3131FFТы нашёл горшок.^000000
+^3131FFHowever, it's empty.^000000	^3131FFОднако он пуст.^000000
+[Chef]	[Повар]
+Please, do not	Пожалуйста, не
+touch the pots!	трогайте горшки!
+you find a large pot filled with dark, red liquid.^000000 	ты находишь большой горшок, полный тёмной красной жидкости.^000000
+want to do?^000000	хочешь сделать?^000000
+^3131FFYou decided to^000000	^3131FFТы решил^000000
+^3131FFYou found	^3131FFТы нашёл
+an empty pot.^000000	пустой горшок.^000000
+you find a large pot filled with dark, red liquid.^000000	ты находишь большой горшок, полный тёмной красной жидкости.^000000
+[Jin Wei Ling]	[Цзинь Вэй Лин]
+I used to be	Когда-то я был
+an enthusiastic	увлечённым
+martial artist.	мастером боевых искусств.
+Although I became an	Хотя я стал
+assistant chef for a living, I always think of myself as a martial artist first.	помощником повара, чтобы зарабатывать на жизнь, я всегда считаю себя прежде всего мастером боевых искусств.
+So, I decided to reflect the spirit of the martial arts into my cooking. We are often very busy when there are many customers.	Так что я решил вложить дух боевых искусств в свою стряпню. Мы часто очень заняты, когда много посетителей.
+When we're busy, I can use my martial arts to cook cuisine much more quickly! Hahaha~ Martial arts can be very practical!	Когда мы заняты, я могу с помощью боевых искусств готовить блюда гораздо быстрее! Ха-ха-ха~ Боевые искусства могут быть очень практичными!
+Waaa-!!!!	Ва-а-а-!!!!
+Waaa Taaah-!!!!!	Ва-а-а Та-а-ах-!!!!!
+Waaa...	Ва-а-а...
+^3355FF* Chop chop chop chop chop *^000000	^3355FF* Шинк шинк шинк шинк шинк *^000000
+Hahahaha! Look these perfect vergetable slices! Muhahahaha!!	Ха-ха-ха-ха! Посмотрите на эти идеальные ломтики овощей! Муа-ха-ха-ха-ха!!
+I will continue to hone my martial arts through cooking!	Я и дальше буду совершенствовать свои боевые искусства через стряпню!
+Wait! Who are you!	Стой! Кто ты!
+Put that pot down	Поставь тот горшок
+and get out of	и убирайся
+here right now!	отсюда немедленно!
+[Li Min]	[Ли Минь]
+^666666*Sigh*^000000 I am so disappointed. I came all the way down here to taste the food! I can't believe they don't sell it anymore!	^666666*Вздох*^000000 Я так разочарована. Я приехала аж сюда, чтобы попробовать это блюдо! Не могу поверить, что его больше не продают!
+The worst part is that I'm already addicted to the taste! ^666666*Sob...*^000000	Хуже всего то, что я уже зависима от этого вкуса! ^666666*Всхлип...*^000000
+Well, I don't really	Ну, я на самом деле не
+live here in Louyang.	живу здесь, в Louyang.
+Still, I come here often	Но приезжаю сюда достаточно
+enough to visit.	часто.
+I just returned	Я только что вернулась,
+because I've got	потому что мне ужасно
+a huge craving for the	захотелось
+food I tasted here	еды, которую я здесь пробовала
+a while ago.	какое-то время назад.
+For some reason, I can't forget it. I can't get it out of my mind!	Почему-то я не могу её забыть. Не могу выкинуть её из головы!
+The taste, the texture.	Вкус, текстура.
+The sweetness, melting down into my mouth, and its tempting scent lingering on my lips...	Сладость, которая тает во рту, и её соблазнительный аромат, остающийся на губах...
+Ummmmm...	М-м-м-м-м...
+Royal Jelly!	Royal Jelly!
+It makes my	У меня аж
+mouth water~	слюнки текут~
+[Liu Jia Lim]	[Лю Цзя Лим]
+Do you know what was this restaurant's best dish throughout all of its history? Dragon Soup!	Знаете, какое блюдо было лучшим в этом ресторане за всю его историю? Драконий суп!
+Its delicate taste comes from	Его тонкий вкус происходит от
+a broth extracted from pure meat that does not contain any fat. So it's also a very popular diet food for the ladies.	бульона, сваренного из чистого мяса без всякого жира. Так что это ещё и очень популярное диетическое блюдо среди женщин.
+I'm not sure what happened,	Не знаю, что случилось,
+but people say this restaurant no longer sells Dragon Soup.	но говорят, что этот ресторан больше не продаёт Драконий суп.
+Was it because of the price...?	Может, из-за цены...?
+Do you know what's the best dish at this restaurant? It's Dragon Soup! They've been selling it here for as long as this restaurant has been around.	Знаете, какое лучшее блюдо в этом ресторане? Драконий суп! Его здесь продают с тех пор, как существует этот ресторан.
+It's tasty and really good for your health. Why don't you order a bowl? I've never known anyone to taste Dragon Soup and not love it!	Он вкусный и очень полезный для здоровья. Почему бы вам не заказать миску? Я ещё не знал никого, кому бы не понравился Драконий суп!
+[Chi Wu Ping]	[Чи У Пин]
+I don't feel good...	Мне нехорошо...
+So... Totally out of it...	Так... Совсем разбитый...
+Oh, my aching body!	Ох, моё ноющее тело!
+All my muscles are sore...	Все мышцы болят...
+There's only one thing that could cure all of this agonizing... pain...	Есть лишь одно, что могло бы вылечить всю эту невыносимую... боль...
+Hey kid~!	Эй, малыш~!
+You don't look like a local!	Ты не похож на местного!
+Why don't you follow the road ahead and check out the big restaurant?	Почему бы тебе не пройти дальше по дороге и не заглянуть в большой ресторан?
+The soup that they sell there is probably the healthiest food you can ever find.	Суп, который там продают, — наверное, самая полезная еда, какую только можно найти.
+I guess you could eat	Думаю, тебе стоит съесть
+some of that soup	немного того супа
+for your health.	для здоровья.
+You seem to need	Похоже, тебе нужен
+that soup to ease	тот суп, чтобы снять
+the fatigue of your	усталость с тела
+body and mind.	и разума.
+[Jiu Chi Ling]	[Цзю Чи Лин]
+There's a strange rumor going around that the restaurant is no longer selling Dragon Soup...	Ходят странные слухи, что ресторан больше не продаёт Драконий суп...
+my brother did	мой брат снова что-то
+something bad again!?	натворил!?
+I hope not! If he did...	Надеюсь, нет! Если так...
+What am I supposed to do?!	Что мне тогда делать?!
+I'm worried about my brother.	Я волнуюсь за брата.
+He's young, rebellious and doesn't listen to anybody...	Он молодой, бунтарь и никого не слушает...
+He just left the	Он только что ушёл
+house while he was	из дома,
+complaining about	жалуясь на
+that restaurant...	тот ресторан...
+^666666*Sigh~~*^000000	^666666*Вздо-о-ох~~*^000000
+I'm not gonna let him	В этот раз я не дам ему
+get away this time!	выйти сухим из воды!
+^3355FFWait a minute! Right now, you're over weight, so you cannot receive more items. Please store some of your things in Kafra Storage and try again.^000000	^3355FFМинутку! Сейчас у тебя перегруз, так что ты не можешь получить больше предметов. Пожалуйста, положи часть вещей в Kafra Storage и попробуй снова.^000000
+[Hua Tuo]	[Хуа То]
+There are many pressure points on the human body. Ever since ancient times, it has been believed that each pressure point was limited	На человеческом теле много точек воздействия. С древних времён считалось, что каждая точка ограничена
+to its role and functions.	своей ролью и функциями.
+However, as I studied and experimented with every pressure point, I came to the conclusion that the use of pressure points, depending on the circumstances,	Однако, изучая и экспериментируя с каждой точкой, я пришёл к выводу, что использование точек в зависимости от обстоятельств
+can produce different results.	может давать разные результаты.
+Few pressure points tend to show the same symptoms, regardless of the problem. Most of the time, the effects of pressure points will differ depending on the body's health or the time of day.	Немногие точки дают одни и те же симптомы независимо от проблемы. Чаще всего действие точек зависит от здоровья тела или времени суток.
+For instance, the pressure point located on the upper side of navel is the most vulnerable point.	Например, точка над пупком — самая уязвимая.
+If pressed the wrong way, it can cause death. But between 5:15 am and 7:15 am, it's just a weak point.	Если нажать неправильно, это может вызвать смерть. Но между 5:15 и 7:15 утра это лишь слабое место.
+Being strong as a person is not defined as mere physical strength.	Сила человека определяется не только физической силой.
+Factors such as intelligence, experience and knowledge are	Такие факторы, как ум, опыт и знания,
+also considered when judging one's strength.	также учитывают, когда оценивают чью-то силу.
+Let's say you're very strong and given the most powerful weapon.	Скажем, ты очень силён и получил самое мощное оружие.
+If you don't know how to use the weapon's power, you will not be strong... You will be weak.	Если ты не знаешь, как использовать силу этого оружия, ты не будешь сильным... Ты будешь слабым.
+When the tools or weapons	Когда орудия или оружие
+overwhelm your capabilities,	превосходят твои возможности,
+the worst situations result.	это приводит к худшим ситуациям.
+I'm in trouble...	У меня беда...
+I cannot do anything without my medicine. But one my patients	Без своих лекарств я ничего не могу поделать. Но одному из моих пациентов
+needs immediate treatment and	нужно немедленное лечение, и
+I can't leave the office...	я не могу покинуть кабинет...
+What a shame!	Какая досада!
+Are...	Вы...
+This won't take much effort, but it may be too much to ask this of you, especially since we have just met.	Это не потребует много усилий, но, возможно, слишком просить вас о таком, особенно когда мы только что познакомились.
+If you feel burdened...	Если вам это в тягость...
+I don't mind, I'd be glad to help.	Я не против, охотно помогу.
+Thank you so	Огромное спасибо,
+much for saying that.	что вы это сказали.
+I feel very uncomfortable asking a favor of someone I have only just met.	Мне очень неловко просить об услуге человека, с которым я только что познакомился.
+However, I will ask you	Однако я попрошу вас,
+if we meet another time.	если мы встретимся в другой раз.
+Now, if you'll excuse me...	А теперь, простите...
+Well then, let me	Что ж, тогда позвольте
+ask a favor of you.	попросить вас об услуге.
+As you heard earlier, I need	Как вы уже слышали, мне нужно
+a special medicine to treat this patient. However, I'm running out of the medicine I need.	особое лекарство, чтобы лечить этого пациента. Однако у меня заканчивается нужное лекарство.
+I will need you to get it for me since I cannot leave the patients that are waiting for me right now.	Мне нужно, чтобы вы достали его для меня, потому что я не могу покинуть пациентов, которые сейчас меня ждут.
+Misfortunes always seem	Несчастья всегда, кажется,
+to occur one after another, don't they? My staff is currently too busy doing other errands.	случаются одно за другим, правда? Мои помощники сейчас слишком заняты другими делами.
+Tool Shop in town and bring me	Лавку инструментов в городе и принесите мне
+the medicine that I need. Master will understand if you tell him you've been sent by me.	нужное лекарство. Мастер поймёт, если вы скажете ему, что вас прислал я.
+I am sorry for causing you	Простите, что доставляю вам
+so much trouble, but if you'll excuse me, I have other patients waiting. Please hurry back with	столько хлопот, но, с вашего позволения, меня ждут другие пациенты. Пожалуйста, скорее возвращайтесь с
+the medicine!	лекарством!
+^666666*Sigh*^000000 For some reason, I never seem to have enough medicine in stock. Is there no one I can ask to help me?	^666666*Вздох*^000000 Почему-то мне всегда не хватает лекарств. Неужели некого попросить о помощи?
+You haven't gotten	Вы ещё не достали
+the medicine yet...?	лекарство...?
+I hope you can get it	Надеюсь, вы достанете его
+as soon as you can...	как можно скорее...
+In order to prescribe medicine	Чтобы назначить лекарства
+and apply acupuncture suited to	и акупунктуру, подходящие
+a patient, I must first consider many different factors related to health.	пациенту, я должен сначала учесть много разных факторов, связанных со здоровьем.
+I must be especially careful if the patient is in critical condition or is exhibiting unusual symptoms.	Я должен быть особенно осторожен, если пациент в критическом состоянии или у него необычные симптомы.
+I can understand if you	Я понимаю, если вы
+take your time to bring the item. There's no need to rush.	не будете торопиться с этим предметом. Не нужно спешить.
+Everybody has their own	У каждого свои
+worries, and I understand if your own problems must take priority.	заботы, и я понимаю, если ваши собственные проблемы важнее.
+Still, it's good	И всё же хорошо
+to put yourself in someone	иногда ставить себя
+else's shoes sometimes.	на место другого.
+take your time in bringing what I need. There's no rush.	не торопитесь с тем, что мне нужно. Спешить не нужно.
+You've finally	Вы наконец
+brought it to me!	мне это принесли!
+Thank you so much,	Огромное спасибо,
+I feel much more relieved...	мне гораздо полегчало...
+I apologize	Заранее
+in advance,	прошу прощения,
+but may I ask	но можно ли попросить
+another favor of you?	вас об ещё одной услуге?
+I am asking you once more	Прошу вас ещё раз,
+as now I see that you are trustworthy. Of course, I will compensate you for your trouble.	потому что теперь вижу, что вам можно доверять. Конечно, я вознагражу вас за хлопоты.
+I'm sorry, I can't help you.	Простите, я не могу вам помочь.
+But let me thank you	Но позвольте поблагодарить
+for helping me out.	за помощь.
+Please take this...	Пожалуйста, возьмите это...
+This medicine is not that	Это лекарство не такое уж
+great, but it's an old family secret. I hope it will be useful to you if you find yourself in great danger.	замечательное, но это давний семейный секрет. Надеюсь, оно пригодится вам, если окажетесь в большой опасности.
+I will see	Ещё
+you around.	увидимся.
+Once again, thank	Ещё раз спасибо
+you for your help.	за вашу помощь.
+thank you so much!	огромное спасибо!
+I just ran out of some other medicines again, and I hope that you can assist me once more.	У меня снова закончились некоторые другие лекарства, и я надеюсь, что вы ещё раз мне поможете.
+I hope that I am not causing	Надеюсь, я не доставляю
+you too much trouble. Um, so the medicines I'll need are...	вам слишком много хлопот. Э-э, итак, мне понадобятся такие лекарства...
+^0000ff2 Leopard Claw^000000 which strengthen bones, ^0000ff10 Solid Peach^000000 which strengthens muscle, ^0000ff5 Poisonous Toad Skin^000000 which replenishes the skin...	^0000ff2 Leopard Claw^000000, которые укрепляют кости, ^0000ff10 Solid Peach^000000, которые укрепляют мышцы, ^0000ff5 Poisonous Toad Skin^000000, которые восстанавливают кожу...
+^0000ff20 Brown Root^000000 which regulates the heart, ^0000ff10 Sprout^000000 which eases the abdomen and ^0000ff5 Honey Pot^000000 which provides nutrition.	^0000ff20 Brown Root^000000, которые регулируют сердце, ^0000ff10 Sprout^000000, которые успокаивают живот, и ^0000ff5 Honey Pot^000000, которые дают питание.
+I hope you were	Надеюсь, вы
+able to memorize all	смогли всё запомнить.
+of that. Once again, that's...	Ещё раз, это...
+^3355FF2 Leopard Claw^000000,	^3355FF2 Leopard Claw^000000,
+^3355FF10 Solid Peach^000000,	^3355FF10 Solid Peach^000000,
+^3355FF5 Poisonous Toad Skin^000000,	^3355FF5 Poisonous Toad Skin^000000,
+^3355FF20 Brown Root^000000,	^3355FF20 Brown Root^000000,
+^3355FF10 Sprout^000000 and	^3355FF10 Sprout^000000 и
+^3355FF5 Honey Pot^000000.	^3355FF5 Honey Pot^000000.
+Did you just say you're going to gather all the items soon? Oh, thank you for your kindness.	Вы сказали, что скоро соберёте все предметы? О, спасибо за вашу доброту.
+I appreciate your effort	Я ценю ваши усилия
+on my behalf.	ради меня.
+I understand even	Я понимаю, даже
+if you can't bring	если вы не сможете принести
+the medicine right away.	лекарства сразу.
+It's okay for now,	Пока что всё в порядке,
+so don't rush yourself.	так что не торопите себя.
+Everybody has their own problems, so I can understand if your own troubles must take priority.	У каждого свои проблемы, так что я понимаю, если ваши собственные заботы важнее.
+Still, it's good to see that you're understanding of the troubles other people are having.	И всё же приятно видеть, что вы понимаете заботы других людей.
+Ah, finally...	А, наконец...
+You've brought what I need. Thank you so much, it's such a relief to have this medicine onhand again.	Вы принесли то, что мне нужно. Огромное спасибо, такое облегчение снова иметь это лекарство под рукой.
+I apologize in advance,	Заранее прошу прощения,
+but may I ask you another favor?	но можно ли попросить вас об ещё одной услуге?
+I am asking for your help once more, since I know I can depend on you. Of course, I will compensate you for your trouble.	Прошу вашей помощи ещё раз, потому что знаю, что могу на вас положиться. Конечно, я вознагражу вас за хлопоты.
+But thank you for	Но спасибо, что
+helping me out.	помогли мне.
+It's not much, but this medicine	Это немного, но это лекарство —
+is an old family secret. I hope that it will be of use to you in dangerous situations.	давний семейный секрет. Надеюсь, оно пригодится вам в опасных ситуациях.
+Well then, I will see you around. Once again, I'd like to thank you for your help.	Что ж, ещё увидимся. Ещё раз хочу поблагодарить вас за помощь.
+Thank you, thank you so much!	Спасибо, огромное спасибо!
+I've just run out of other medicines that my patients will be needing. I don't need too much, but you would be doing me a great favor.	У меня только что закончились другие лекарства, которые понадобятся моим пациентам. Мне нужно немного, но вы окажете мне большую услугу.
+The medicines I need are ^0000ff2 Leopard Claw^000000 which supports the bones, ^0000ff10 Solid Peach^000000 which strengthens the muscle, ^0000ff5 Poisonous Toad Skin^000000 which replenishes the skin...	Мне нужны такие лекарства: ^0000ff2 Leopard Claw^000000, которые поддерживают кости, ^0000ff10 Solid Peach^000000, которые укрепляют мышцы, ^0000ff5 Poisonous Toad Skin^000000, которые восстанавливают кожу...
+I hope you've	Надеюсь, вы
+memorized it all.	всё запомнили.
+Once again, that's...	Ещё раз, это...
+Hm? Ah, you have returned.	Хм? А, вы вернулись.
+Sorry, I was taking care of my other patients. Have you already gathered the medicines I'll need?	Простите, я занимался другими пациентами. Вы уже собрали лекарства, которые мне понадобятся?
+Oh, you've brought them all.	О, вы принесли всё.
+Thank you so much for your	Огромное спасибо за вашу
+generous help. It's such a relief to have these medicines available again...	щедрую помощь. Такое облегчение снова иметь эти лекарства...
+Please take this as a token of my appreciation. It's not much, but this medicine is an old family secret. I hope it will be helpful to you in dangerous situations.	Пожалуйста, примите это в знак моей благодарности. Это немного, но это лекарство — давний семейный секрет. Надеюсь, оно поможет вам в опасных ситуациях.
+However, please remember not to take more than the recommended dosage for the pills I have given you. Even medicine, in the wrong doses, can become poison to the body.	Однако, пожалуйста, помните: не принимайте таблеток, которые я вам дал, больше рекомендованной дозы. Даже лекарство в неправильных дозах может стать для тела ядом.
+Unfortunately, you haven't collected everything that I need yet. Once again, please gather...	К сожалению, вы ещё не собрали всё, что мне нужно. Ещё раз, пожалуйста, соберите...
+Your health is affected by	На ваше здоровье влияет
+many factors. Nutricious food and medicine alone cannot guarantee	много факторов. Питательная еда и лекарства сами по себе не гарантируют
+a healthy lifestyle.	здорового образа жизни.
+Seemingly little things like your everyday mood and behavior, your thoughts and words also contribute to states of illness or well-being.	Даже вроде бы мелочи, такие как ежедневное настроение и поведение, мысли и слова, тоже влияют на болезнь или здоровье.
+Everyone needs time to quiet	Каждому нужно время, чтобы успокоить
+their thoughts and relax. If you can maintain a calm mood throughout your daily life, your body will greatly benefit.	мысли и расслабиться. Если вы сможете сохранять спокойствие в повседневной жизни, ваше тело очень от этого выиграет.
+your visit here	вашего пребывания
+in Louyang.	в Louyang.
+Awwww.....	А-а-ах.....
+Ummm....	Э-э-э....
+^666666*Cough...cough...*^000000	^666666*Кхе...кхе...*^000000
+^666666*Cough cough...*^000000	^666666*Кхе кхе...*^000000
+Aww......www...	А-а......а-а...
+Aww...wwww..	А-а...а-а-а..
+Zzzzzzz	Хрррррр
+Zzzzz.....	Хрррр.....
+[Wang Chuiyi]	[Ван Чуйи]
+My business hasn't been doing	В последнее время дела у меня идут
+well recently. And what is wrong with this weather? I don't know what's going on with the world...	не слишком хорошо. И что с этой погодой? Не знаю, что творится в мире...
+Darn it!	Чёрт!
+I hate this	Ненавижу эту
+weather...!	погоду...!
