@@ -46871,3 +46871,603 @@ But don't forget to tell him that I need the expedition reports on time from now
 Why are you back? You've delivered the report to me already. Are you suffering from amnesia or something?	Чого ти повернувся? Ти вже доправив мені звіт. У тебе що, амнезія?
 You should leave and go back to your work.	Тобі краще йти й повертатися до роботи.
 I'm Laur, the aide of the Home Minister of the Rune Midgarts Kingdom. Do you have any business with me?	Я Лаур, помічник міністра внутрішніх справ Королівства Rune Midgarts. У тебе до мене справа?
+Can you sense the great disorder occuring on the Midgard Continent and the Rune-Midgart's Kingdom?	Ти відчуваєш великий безлад, що панує на континенті Мідгард і в Королівстві Rune-Midgart?
+Still, there always a silver lining, no matter how dangerous this world may become.	Та все ж нема лиха без добра, хоч яким небезпечним стає цей світ.
+There is hope and opportunity beyond the chaos, and I see the world beyond the time-space gap as a source of new hope.	За хаосом є надія й можливості, і світ за часопросторовим розривом я бачу як джерело нової надії.
+[Nuria]	[Нурія]
+Welcome, stranger. How can I help you?	Ласкаво просимо, чужинцю. Чим можу допомогти?
+Oh, I see. You've brought me a report from the expedition beyond the time-space gap.	О, бачу. Ти приніс мені звіт експедиції з-за часопросторового розриву.
+I regret admitting that you've brought it much later than I expected, but... I'm glad it is here safely. Please give it to me.	Шкода визнавати, що ти приніс його значно пізніше, ніж я чекала, але... я рада, що він дійшов цілим. Будь ласка, дай його мені.
+I'm happy to see that they've made good progress so far. Please tell the commander to keep up the good work.	Рада бачити, що вони добре просунулися. Будь ласка, передай командиру, хай так і тримає.
+Excuse me, but it's time to pray now. Please be safe on your travels.	Вибач, але настав час молитви. Будь обережний у дорозі.
+Oh, right, I already received the report from you. Don't worry, you didn't forget.	О, точно, я вже отримала від тебе звіт. Не хвилюйся, ти нічого не забув.
+Please be safe on your way back to the expedition camp.	Будь обережний на зворотному шляху до табору експедиції.
+Good day, stranger. May Freya bless you.	Добрий день, чужинцю. Хай благословить тебе Фрея.
+[Gerhart]	[Ґергарт]
+Oh, who am I? Let's say... That you can make ends meet because of me.	О, хто я? Скажімо так... Ти зводиш кінці з кінцями завдяки мені.
+Make sense?	Зрозуміло?
+Do you know how long I waited for this report? *Sigh* ...Fine, just give it to me.	Знаєш, скільки я чекав на цей звіт? *Зітхає* ...Гаразд, давай сюди.
+Hmmm... This report is a clear demonstration of Commander Hibba Agip's competence... Well, that's great.	Гммм... Цей звіт ясно показує компетентність командира Хібби Аґіпа... Що ж, чудово.
+Thank you for bringing the report.	Дякую, що приніс звіт.
+Please tell the commander to keep up the good work.	Будь ласка, передай командиру, хай так і тримає.
+Now excuse me, I must go back to work.	А тепер вибач, мені треба повертатися до роботи.
+What is it? Do you still have business with me?	Що таке? У тебе ще є до мене справа?
+I've received the report safely.	Я отримав звіт у цілості.
+Please go back to the commander, and tell him to keep up the good work.	Будь ласка, повертайся до командира й передай, хай так і тримає.
+What is it? I don't have time for chitchat.	Що таке? У мене немає часу на балачки.
+If you have business with me. please talk to my secretary and schedule an appointment. My office is on the second floor.	Якщо в тебе до мене справа, будь ласка, звернися до мого секретаря й запишися на прийом. Мій кабінет на другому поверсі.
+- You cannot proceed with the quest when you're carrying too many items with you. -	- Не можна продовжити квест, коли несеш забагато речей. -
+[Echinacea]	[Ехінацея]
+Oh adventurer, you've come at the perfect time.	О, шукачу пригод, ти прийшов саме вчасно.
+Since you and I both know that we can't waste time on idle chitchat,	Оскільки ми обоє знаємо, що не можемо гаяти час на пусті балачки,
+I'll cut to the chase.	перейду одразу до суті.
+Most expeditions come to this area to explore the Ash Vacuum,	Більшість експедицій приходить сюди досліджувати Ash Vacuum,
+but we've come here for a different reason.	але ми тут з іншої причини.
+You know about this space gap that was caused by Satan Morocc, don't you?	Ти ж знаєш про цей просторовий розрив, який спричинив Satan Morroc?
+Our job is to pursue Satan Morocc and figure out how this all happened.	Наше завдання — переслідувати Satan Morroc і з'ясувати, як усе це сталося.
+Your job is to assist us, and prove that you can be a good member of our expedition.	Твоє завдання — допомагати нам і довести, що ти можеш бути гідним членом нашої експедиції.
+... Umm... So, you'll have to.. Let me think which job would be perfect for you.	... Е-е... Тож тобі доведеться.. Дай подумаю, яка робота тобі найкраще підійде.
+Umm.. I remember someone said that he needed assistance...	Е-е.. Пам'ятаю, хтось казав, що йому потрібна допомога...
+Hey, excuse me.	Гей, перепрошую.
+Ah, I know what you can do!	А, я знаю, що ти можеш зробити!
+There's a guy conducting an investigation near the space gap. You can go help him.	Біля просторового розриву хлопець веде розслідування. Можеш йому допомогти.
+Just do what he asks you to do, alright?	Просто роби, що він попросить, гаразд?
+Now go!	А тепер іди!
+By the way, adventurer,	До речі, шукачу пригод,
+Ah, you are	А, ти
+Good, everything's done on this end. I just needed to get your name on record.	Добре, тут усе готово. Мені просто треба було записати твоє ім'я.
+What are you still doing here?	Що ти ще тут робиш?
+Please go help him, will you?	Будь ласка, іди йому допоможи, гаразд?
+Only authorized personnel can enter this area.	Сюди можна лише уповноваженому персоналу.
+Go back to the mainland as quickly as possible.	Якомога швидше повертайся на материк.
+Your job is to assist Mr. Kidd who's standing near the space gap, otherwise known as the gate.	Твоє завдання — допомагати панові Кідду, який стоїть біля просторового розриву, тобто брами.
+Please go help him, okay?	Будь ласка, іди йому допоможи, гаразд?
+Why are you back?	Чому ти повернувся?
+You're irresponsible. How could you abandon such an important duty?	Ти безвідповідальний. Як можна кинути такий важливий обов'язок?
+If you don't want to work, why did you even come here to the Ash Vacuum in the first place?	Якщо не хочеш працювати, навіщо взагалі прийшов в Ash Vacuum?
+Alas! There's no one I can trust!	Леле! Нема кому довіряти!
+You know, when I was working at the palace, I was.. *Blah Blah*...	Знаєш, коли я працювала в палаці, я.. *Бла-бла*...
+- Her rant doesn't seem to be ending any time soon. You'd better go back and help Mr. Kidd, even if your heart's not in it. -	- Схоже, її тиради скоро не скінчаться. Краще повертайся й допоможи панові Кідду, навіть якщо душа не лежить. -
+Hm? Where are you going? I'm not finished!	Га? Куди ти? Я ще не закінчила!
+Mr. Kidd is such a great young man.	Пан Кідд — такий чудовий юнак.
+You should be thankful that I've assigned you to help him. Don't be lazy by neglecting your duties.	Будь вдячний, що я доручила тобі допомагати йому. Не лінуйся, нехтуючи обов'язками.
+Oh, welcome back!	О, з поверненням!
+I knew you would successfully complete your duties.	Я знала, що ти успішно виконаєш свої обов'язки.
+So, tell me; how can I help you?	Отже, скажи: чим можу допомогти?
+A scholar who is familiar with magic?	Учений, що знається на магії?
+What about that old man over there? If you couldn't tell, he comes from a distant country.	Як щодо того старого он там? Якщо ти не помітив, він із далекої країни.
+Why are you looking for a scholar, anyway?	А навіщо тобі вчений?
+Did Mr. Kidd ask you to find one?	Пан Кідд попросив когось знайти?
+I see. He's probably looking for a solution for the spell scroll.	Зрозуміло. Він, мабуть, шукає спосіб розібратися із сувоєм заклинання.
+Then yes, that old man would be the perfect person to ask.	Тоді так, той старий — саме той, кого варто спитати.
+He's from Arunafeltz, and has extensive knowledge in magic as well as sacred power.	Він з Arunafeltz і має глибокі знання і в магії, і в священній силі.
+I'm sure he'll be able to help you.	Певна, він зможе допомогти.
+Who?	Хто?
+Do you see an old man over there? He's trying to make a fire with wet firewood to roast a sweet potato.	Бачиш того старого он там? Він намагається розпалити вогонь вологими дровами, щоб спекти солодку картоплю.
+His name is Mr. ^4d4dffDefaria^000000.	Його звуть пан ^4d4dffДефарія^000000.
+Why don't you go show it to him? He might be able to help Mr. Kidd with what he is trying to do.	Чому б тобі не показати йому? Може, він допоможе панові Кідду з тим, що той намагається зробити.
+If you're seeking advice about the spell scroll, you should go talk to Mr. Defaria.	Якщо шукаєш поради щодо сувою заклинання, поговори з паном Дефарією.
+I don't practice magic, so I wouldn't know anything about it.	Я не займаюся магією, тож нічого про це не знаю.
+Oh.. You've brought the journal..	О.. Ти приніс журнал..
+I see..	Зрозуміло..
+.. Basically it all comes down to Rayan.	.. По суті все зводиться до Раяна.
+He's been abducted by Satan Morocc.	Його викрав Satan Morroc.
+If we find Rayan using this location-tracing spell.	Якщо ми знайдемо Раяна за допомогою цього заклинання пошуку місця,
+We'll find Satan Morocc too!	то знайдемо й Satan Morroc!
+But it'll work only if Satan Morocc actually abducted Rayan.	Але це спрацює, лише якщо Satan Morroc справді викрав Раяна.
+Say, what's the tracing pattern number?	Скажи, який номер шаблону пошуку?
+...Ah, there it is.	...А, ось він.
+This location-tracing spell uses a pair of magic stones of the same wavelength..	Це заклинання пошуку місця використовує пару магічних каменів з однаковою довжиною хвилі..
+We can use the spell with one stone to find the other stone with the matching wavelength.	За допомогою заклинання й одного каменя можна знайти інший камінь із такою самою хвилею.
+We'll analyze this pattern number and detect the wavelength.	Ми проаналізуємо цей номер шаблону й визначимо довжину хвилі.
+It'll take some time before we get the results.	На результати доведеться трохи почекати.
+It's not working for some reason.	Чомусь не працює.
+I can't find a magic stone that has the same wavelength as yours.	Не можу знайти магічний камінь із такою самою хвилею, як у твого.
+I can't find a magic stone that has the same wavelength as your pattern number.	Не можу знайти магічний камінь із хвилею, що відповідає твоєму номеру шаблону.
+Go check the number again.	Перевір номер ще раз.
+Hey, did you find the tracing pattern number?	Гей, ти знайшов номер шаблону пошуку?
+I hope they've been able to trace the wavelength by now.	Сподіваюся, вони вже відстежили хвилю.
+How'd you like to go check the results?	Як щодо того, щоб піти перевірити результати?
+To the south of this camp, you'll see a building with a mana detector attached to it.	На південь від цього табору є будівля з прикріпленим детектором мани.
+Go ask the building manager about the trace results.	Спитай коменданта будівлі про результати пошуку.
+Tracing magic wavelength is not easy as you think.	Відстежувати магічні хвилі не так просто, як ти думаєш.
+Please be patient: the results will arrive soon enough.	Будь ласка, наберися терпіння: результати скоро будуть.
+I'm in charge of tracing the wavelength from the Rune Midgard Continent,	Я відповідаю за пошук хвилі з континенту Rune Midgard,
+and the south camp is tracing it in this area.	а південний табір шукає її в цій місцевості.
+I asked them to assign top priority to this task, so with any luck, they've finished it by now.	Я попросила дати цьому завданню найвищий пріоритет, тож, якщо пощастить, вони вже закінчили.
+..What are you doing? I said, go ask the building manager about the trace results.	..Що ти робиш? Я ж сказала, спитай коменданта будівлі про результати пошуку.
+How are the results?	Які результати?
+- You told her exactly what you were told by the soldier managing the building. -	- Ти слово в слово переказав їй те, що сказав солдат, який керує будівлею. -
+Oh, is that the case? I see.	О, он як? Зрозуміло.
+That means.. The man called Rayan isn't on the Rune Midgard Continent or in this Ash Vacuum.	Це означає.. Людини на ім'я Раян немає ні на континенті Rune Midgard, ні в цьому Ash Vacuum.
+He must be somewhere else.	Він, мабуть, деінде.
+As I suspected, he must be with Satan Morocc.	Як я й підозрювала, він, мабуть, із Satan Morroc.
+Pursuing Satan Morocc was supposed to be our last resort..	Переслідування Satan Morroc мало бути нашим останнім засобом..
+..I guess we have no choice now..	..Схоже, тепер у нас немає вибору..
+..I should log a report entry into this journal.	..Треба внести запис звіту в цей журнал.
+Our pursuit of Satan Morocc is at an end for now.	Наше переслідування Satan Morroc поки що завершено.
+You did a great job helping us, and went above and beyond my expectations.	Ти чудово нам допоміг і перевершив мої очікування.
+Here, this is a reward for your help.	Ось нагорода за твою допомогу.
+Keep up the good work assisting the explorers in this camp.	Так само допомагай дослідникам у цьому таборі.
+Hmm..	Гм..
+.. Grr..!	.. Гррр..!
+What?! What do you want?	Що?! Чого тобі треба?
+Why do you keep giving me that dirty look?!	Чому ти весь час так злісно на мене дивишся?!
+Something is bothering me...	Мене дещо турбує...
+Argh..!	Аргх..!
+Are you annoying me on purpose?	Ти навмисно мене дратуєш?
+Go and find something else to do!	Іди знайди собі інше заняття!
+I'm stressed out and I've got a headache writing this report. I don't have the time to deal with you right now.	У мене стрес і болить голова від цього звіту. Мені зараз ніколи з тобою возитися.
+What is it that worries you?	Що тебе турбує?
+Please, I've got enough worries already.	Будь ласка, мені й так вистачає турбот.
+So, tell me; what is it?	Отже, кажи: що таке?
+, you've done a great job helping us..	, ти чудово нам допоміг..
+Oh, you must have questions about that last case, is that right?	О, у тебе, мабуть, запитання про той останній випадок, так?
+..Wait, are you worried because of him?	..Стривай, ти хвилюєшся через нього?
+..I see, you're worried about him being supported by the country.	..Зрозуміло, ти хвилюєшся, що його підтримує держава.
+This isn't a good time to disclose the truth. It'll cause more confusion.	Зараз не час розкривати правду. Це спричинить ще більшу плутанину.
+I believe the diplomats and presidents of both countries are responsible for those national matters.	Гадаю, за такі державні справи відповідають дипломати й президенти обох країн.
+This is out of your hands, adventurer.	Це не в твоїх руках, шукачу пригод.
+So stop worrying about it. Alright?	Тож годі про це хвилюватися. Гаразд?
+No country wants to start a war, especially when we have a greater common enemy.	Жодна країна не хоче війни, особливо коли в нас є більший спільний ворог.
+Just focus on what you can do to help us.	Просто зосередься на тому, чим можеш нам допомогти.
+We've stopped pursuing Satan Morocc, so you may go help the other explorers now.	Ми припинили переслідувати Satan Morroc, тож тепер можеш іти допомагати іншим дослідникам.
+I've already rewarded you for your services.	Я вже винагородила тебе за службу.
+Remember; don't open your mouth about this to anyone.	Пам'ятай: нікому про це ані слова.
+What is it? I thought you've been discharged from my service.	Що таке? Я думала, тебе вже звільнено зі служби в мене.
+..What are these sweet potatoes?	..Що це за солодка картопля?
+Did that old man send these?	Це той старий надіслав?
+No way..! Are you..?	Не може бути..! Ти що..?
+What do you not understand?	Чого ти не розумієш?
+Nothing good can come out of this if it's released to the public.	Нічого доброго не вийде, якщо це стане відомо всім.
+Arunafeltz has replaced their leaders with the moderates just recently.	Arunafeltz щойно замінив своїх лідерів на поміркованих.
+Shoving the remnants of the radicals in front of them is extremely dangerous.	Тицяти їм у вічі рештки радикалів надзвичайно небезпечно.
+We've finally made a truce with them.	Ми нарешті уклали з ними перемир'я.
+Their sins will not be forgiven, but we won't make a stupid attempt to get revenge and end up shedding more blood!	Їхні гріхи не пробачать, але ми не зробимо дурної спроби помститися й не проллємо ще більше крові!
+Let the politicians do their job.	Хай політики роблять свою справу.
+I assure you they won't lead us to the worst case scenario. That's what you're worried about, right?	Запевняю, вони не доведуть нас до найгіршого. Тебе ж це турбує, так?
+No, wait.. Do you..?	Ні, стривай.. Ти що..?
+Do you want us to wage war against Arunafeltz over this?!	Ти хочеш, щоб ми через це почали війну з Arunafeltz?!
+Let me ask you to forget the past and focus on the present.	Прошу тебе забути минуле й зосередитися на теперішньому.
+For everyone's sake, please just look toward the future and move forward.	Заради всіх, будь ласка, просто дивися в майбутнє й іди вперед.
+We won't do anything that you'd morally oppose.	Ми не зробимо нічого, проти чого ти виступав би з моральних міркувань.
+You believe in peace, don't you?	Ти ж віриш у мир, правда?
+Tell him that I'm grateful for these sweet potatoes, anyway..	Хай там як, передай йому, що я вдячна за цю солодку картоплю..
+Err? I don't have two Nice Sweet Potatoes..	Е? У мене немає двох Nice Sweet Potato..
+Where can I get those?	Де їх можна дістати?
+Let us take care of the rest.	Решту залиш нам.
+I'm not suggesting that we should pretend as if the past never happened. All I'm saying is that we should work towards achieving a greater cause.	Я не пропоную вдавати, ніби минулого не було. Я лише кажу, що ми маємо працювати заради більшої мети.
+You're doing a great job.	Ти чудово працюєш.
+I suppose I have an eye for people after all.	Схоже, я таки розуміюся на людях.
+Yes, that must be right.	Так, мабуть, так і є.
+Keep up the good work, will you?	Так само продовжуй, гаразд?
+Everything's okay so far!	Поки що все гаразд!
+Did Captain Echinacea send you?	Тебе прислала капітан Ехінацея?
+I have something to report to you.	Маю тобі дещо доповісти.
+The magic wavelength of the requested pattern number has not been detected in this area.	Магічної хвилі запитаного номера шаблону в цій місцевості не виявлено.
+It's not possible to trace the number around this area, but..	Відстежити номер у цій місцевості неможливо, але..
+But?	Але?
+I can tell this magic pattern is supposed to be used to trace a human being.	Я бачу, що цей магічний шаблон призначений для пошуку людини.
+You know tracing magic stones always come in pairs, don't you?	Ти ж знаєш, що магічні камені для пошуку завжди бувають у парі?
+Now, magic stones specifically used to trace humans have a special feature.	Так от, магічні камені саме для пошуку людей мають особливість.
+When the target of the trace dies, the pair of stones are automatically destroyed.	Коли ціль пошуку помирає, пара каменів автоматично руйнується.
+Since this patterned magic stone is still intact..	Оскільки цей камінь із шаблоном досі цілий..
+Well, this magic stone serves as proof that the target of the trace is still alive somewhere in the world.	Що ж, цей магічний камінь доводить, що ціль пошуку досі десь живе.
+I'll keep watching.	Я й далі спостерігатиму.
+Hopefully, we'll detect the same wavelength.	Сподіваюся, ми виявимо ту саму хвилю.
+That's all for today.	На сьогодні все.
+Please report this to Captain Echinacea;	Будь ласка, доповідай капітанові Ехінацеї:
+We've failed to trace the location of the target,	нам не вдалося визначити місце цілі,
+but he's still alive somewhere.	але вона досі десь жива.
+This device detects mana and magic wavelengths around this area. identifying what enemies we're dealing with.	Цей пристрій виявляє ману й магічні хвилі в цій місцевості, визначаючи, з якими ворогами ми маємо справу.
+It can be used to trace the wavelengths of location-tracing spells.	Ним можна відстежувати хвилі заклинань пошуку місця.
+It's a fantastic product made from a combination of magic and science.	Це чудовий виріб, що поєднує магію й науку.
+The Ash Vacuum hasn't been fully explored, and we don't know what kind of dangers to expect in this area.	Ash Vacuum ще не повністю досліджено, і ми не знаємо, яких небезпек тут чекати.
+By using this device, we can check the change and flow of mana around this area,	За допомогою цього пристрою ми можемо стежити за змінами й потоками мани в цій місцевості
+and prepare for any possible threats.	і готуватися до можливих загроз.
+[Mr. Kidd]	[Пан Кідд]
+Don't get too close to anything except the gate.	Не підходь близько ні до чого, крім брами.
+It's too dangerous.	Це надто небезпечно.
+......Do you have any business here?	......У тебе тут якась справа?
+Echinacea...	Ехінацея...
+An assistant? I don't think I need one, but...	Помічник? Не думаю, що мені потрібен, але...
+I guess I should give you something to do.	Мабуть, доведеться дати тобі якесь заняття.
+Do you mind if I entrust you with a chore?	Ти не проти, якщо я доручу тобі одну справу?
+No, I don't mind at all.	Ні, зовсім не проти.
+Then why did you come all this way?	Тоді навіщо ти прийшов аж сюди?
+I didn't really need any help to begin with. If you don't want to work, then stop bothering me.	Мені й не потрібна була допомога. Якщо не хочеш працювати, то не заважай мені.
+If you don't want to help us out then go back to Echinacea and let her know yourself!	Якщо не хочеш нам допомагати, повертайся до Ехінацеї й сам їй скажи!
+I don't know if Echinacea told you this already, but we are here	Не знаю, чи Ехінацея вже тобі казала, але ми тут,
+to follow the traces of Satan Morocc.	щоб іти слідами Satan Morroc.
+Some of us are here in the Ash Vacuum, and the rest are on the Rune Midgard Continent.	Частина з нас тут, в Ash Vacuum, а решта — на континенті Rune Midgard.
+We exchange information with our colleagues in Morroc on a regular basis, but we haven't heard from them for a while.	Ми регулярно обмінюємося інформацією з колегами в Morroc, але давно не маємо від них звісток.
+How'd you like to go gather some information for me?	Як щодо того, щоб зібрати для мене трохи інформації?
+It should be simple, so you I hope you'll be able to handle this.	Це має бути просто, тож сподіваюся, ти впораєшся.
+At Southwest Morroc, you'll find an underground tavern.	На південному заході Morroc є підземна таверна.
+Go find ^4d4dffRin^000000.	Знайди ^4d4dffРін^000000.
+Tell her I've sent you, and she'll take care of you.	Скажи їй, що тебе прислав я, і вона все влаштує.
+If you don't have any business here, then step aside. It's too dangerous.	Якщо в тебе тут немає справ, відійди. Тут надто небезпечно.
+You might not be able to return to this world if you enter a route that hasn't been properly identified.	Якщо ввійдеш у маршрут, який не встановлено як слід, можеш не повернутися в цей світ.
+I guess she forced you to do this, huh? Don't worry; you're not the first victim of her bossiness.	Гадаю, вона тебе змусила, так? Не хвилюйся, ти не перша жертва її командирських замашок.
+You should tell her if you really don't want to work for me.	Скажи їй, якщо справді не хочеш на мене працювати.
+I can tell you aren't so happy with this, huh?	Бачу, ти цим не надто задоволений, так?
+While you're here, why don't you help us out and see where it goes?	Раз уже ти тут, чому б не допомогти нам і не подивитися, що з цього вийде?
+Don't worry, I won't give you a hard time...	Не хвилюйся, я не буду тобі ускладнювати життя...
+I don't know if Echinacea told you this already, but we are here to follow the traces of Satan Morocc.	Не знаю, чи Ехінацея вже тобі казала, але ми тут, щоб іти слідами Satan Morroc.
+Let me explain one more time.	Поясню ще раз.
+Go speak to Rin in an underground tavern at Southwest Morroc.	Іди поговори з Рін у підземній таверні на південному заході Morroc.
+You won't miss the tavern if you look for a boy named Jack standing out the front.	Не проминеш таверну, якщо шукатимеш хлопчика на ім'я Джек, що стоїть біля входу.
+Are you helping Rin?	Ти допомагаєш Рін?
+..I see.	..Зрозуміло.
+I heard Rin is wounded and bedridden...	Я чув, Рін поранена й лежить у ліжку...
+- Instead of an answer, you gave him Rin's journal and the bloody crystal.-	- Замість відповіді ти віддав йому журнал Рін і закривавлений кристал.-
+...A journal? I see. Hopefully this'll help me understand the situation..	...Журнал? Зрозуміло. Сподіваюся, це допоможе мені зрозуміти ситуацію..
+*Sigh*..	*Зітхає*..
+So Rayan has finally been located, huh?	Отже, Раяна нарешті знайдено, так?
+There was a skirmish at the mountain, and.. a raid...	У горах була сутичка, і.. напад...
+..So, how is she?	..То як вона?
+I mean Rin. How is she?	Я про Рін. Як вона?
+Is she seriously wounded?	Вона тяжко поранена?
+She needs to spend some time in bed,	Їй треба полежати в ліжку,
+but she's conscious and still in one piece.	але вона притомна й ціла.
+She seems to have no problem taking care of herself,	Схоже, вона без проблем дбає про себе,
+but I'm worried because sometimes she looks extremely exhausted. She mentioned that her vision blurs when she's very tired..	але я хвилююся, бо іноді вона виглядає вкрай виснаженою. Вона казала, що коли дуже втомлюється, у неї розпливається в очах..
+Don't worry; I don't think it's serious because she still had the strength to yell while writing that journal.	Не хвилюйся, гадаю, нічого серйозного, бо в неї ще вистачало сил кричати, поки писала той журнал.
+..Wh.. Who said I'm worried?	..Х.. Хто сказав, що я хвилююся?
+I asked about her because I don't want her injury to interfere with our schedule.	Я спитав про неї, бо не хочу, щоб її поранення зірвало наш розклад.
+As for you, I want you to come back later.	А ти повертайся пізніше.
+You're my assistant, remember?	Ти ж мій помічник, пам'ятаєш?
+I need you to substitute for Rin until she recovers..	Мені треба, щоб ти замінив Рін, поки вона не одужає..
+Is that understood?	Зрозуміло?
+Hm, thanks for all your help.	Гм, дякую за всю допомогу.
+Now, would you leave me alone for a while? I need to write a report based on the findings in this journal.	А тепер залиш мене на якийсь час, гаразд? Мені треба написати звіт на основі знахідок із цього журналу.
+Now where did I put Rin's journal and the bloody crystal...	Отже, куди ж я поклав журнал Рін і закривавлений кристал...
+Kidd is standing at the side of the space gap, leafing through the journal's pages and taking notes.	Кідд стоїть біля просторового розриву, гортає сторінки журналу й робить нотатки.
+The 'Bloody Crystal of Darkness' is sitting aside, and remains untouched.	«Bloody Crystal of Darkness» лежить осторонь, ніхто його не чіпає.
+I feel the crystal resonating with the space gap.	Я відчуваю, як кристал резонує з просторовим розривом.
+I suddenly have the urge to touch the crystal...	Мене раптом тягне торкнутися кристала...
+Err? What are you trying to do?	Е? Що ти робиш?
+No, nothing.	Ні, нічого.
+I'm sorry if I bothered you while you were writing your report.	Вибач, якщо завадив тобі писати звіт.
+- Kidd stopped you from touching the crystal, but somehow, it still captivates you. -	- Кідд не дав тобі торкнутися кристала, але він чомусь досі тебе манить. -
+..Are.. Are you alright?	..Ти.. Ти в порядку?
+What just happened?	Що щойно сталося?
+Err.. Huh?!	Е.. Га?!
+..Err?	..Е?
+..Kidd? Someone was calling my name...	..Кідд? Хтось кликав мене на ім'я...
+Rin! Where's Rin? What about Rayan?	Рін! Де Рін? А Раян?
+Rin? Rayan?	Рін? Раян?
+Where the hell have you been?	Де тебе в біса носило?
+What do you mean..	Що ти маєш на увазі..
+Where I've been?	Де я був?
+..Oh yeah, I saw Rin fighting Rayan.	..А, так, я бачив, як Рін билася з Раяном.
+She was defeated by magic, and then disappeared...	Її здолала магія, а потім вона зникла...
+Ah?! Ah! Right!	А?! А! Точно!
+I heard your voice once I found a strange scroll.	Я почув твій голос, щойно знайшов дивний сувій.
+The scroll!	Сувій!
+- Ignoring the confused look on Mr. Kidd's face, you searched your pockets, and found the mysterious scroll. -	- Не зважаючи на спантеличений вираз обличчя пана Кідда, ти обшукав кишені й знайшов загадковий сувій. -
+- It wasn't a dream after all... What you saw actually happened. -	- Це все ж не був сон... Те, що ти бачив, справді сталося. -
+- You show Kidd the scroll and tell him what happened. -	- Ти показуєш Кідду сувій і розповідаєш, що сталося. -
+.. Basically,	.. Отже,
+you found this from a member of Rayan's gang?	ти знайшов це в когось із банди Раяна?
+I know what this is:	Я знаю, що це:
+it's a scroll containing a magic spell that can be used by anyone, even if they aren't trained as mages.	це сувій із магічним заклинанням, яким може скористатися будь-хто, навіть не навчений магії.
+Hmm, this scroll is sealed and needs some kind of pass code to use it.	Гм, цей сувій запечатаний, і щоб ним скористатися, потрібен якийсь пароль.
+I'll consult with the camp scholars about this scroll later.	Пізніше я порадюся щодо цього сувою з ученими табору.
+By the way, I saw you touch this 'Bloody Crystal of Darkness.'	До речі, я бачив, як ти торкнувся цього «Bloody Crystal of Darkness».
+There was a bright flash of light around you, and then you were suddenly drawn into the space gap.	Навколо тебе спалахнуло яскраве світло, а потім тебе раптом затягло в просторовий розрив.
+I thought I was just seeing things, but it's obvious now that it really happened.	Я думав, мені привиділося, але тепер ясно, що це справді сталося.
+You were actually in the past for a little while there.	Ти справді на якийсь час опинився в минулому.
+I'm afraid this space gap hides bigger secrets than we thought.	Боюся, цей просторовий розрив приховує більші таємниці, ніж ми думали.
+..It not only warps space, but also time ...	..Він викривлює не тільки простір, а й час ...
+It warps space and time?	Викривлює простір і час?
+Forget it. I was just thinking out loud.	Забудь. Я просто думав уголос.
+From now on, we should be extra careful about letting anything into this space gap. I need to report this incident to upper management.	Відтепер треба бути особливо обережними з усім, що потрапляє в цей просторовий розрив. Я мушу доповісти про цей випадок вищому керівництву.
+I'm sorry, but can you ask a scholar about this spell scroll?	Вибач, але можеш спитати вченого про цей сувій заклинання?
+If you don't know which scholar you should consult, then you'd better ^4d4dffask Echinacea^000000	Якщо не знаєш, до якого вченого звернутися, краще ^4d4dffспитай Ехінацею^000000
+Did you find a scholar to ask about the scroll?	Ти знайшов ученого, якого можна спитати про сувій?
+Huh? Not yet?	Га? Ще ні?
+If you don't know which scholar to consult, then you'd better ask Echinacea.	Якщо не знаєш, до якого вченого звернутися, краще спитай Ехінацею.
+So this scroll is from Arunafeltz, huh?	Отже, цей сувій з Arunafeltz, так?
+Is that why you're gathering items to unseal the scroll?	Тому ти збираєш речі, щоб розпечатати сувій?
+- Kidd is lost in thought. -	- Кідд глибоко замислився. -
+- Let's bring Defaria the items to unseal the spell scroll. -	- Віднесімо Дефарії речі, щоб розпечатати сувій заклинання. -
+Keep up the good work, adventurer.	Так тримати, шукачу пригод.
+This must be the spell scroll, huh?	Це, мабуть, і є сувій заклинання, так?
+It contains a teleportation spell	У ньому заклинання телепортації,
+that will send the user to a specific location.. Hmm...	що переносить користувача в певне місце.. Гм...
+You said you've heard Rayan ordering others to come to a certain place.	Ти казав, що чув, як Раян наказував іншим прийти в певне місце.
+If the spell of this scroll leads to that place..	Якщо заклинання цього сувою веде туди..
+.... . No, it's too dangerous.	.... . Ні, надто небезпечно.
+Then again.. Somebody will have to go there eventually..	Хоча.. Комусь однаково доведеться туди піти..
+Why are you looking at me?!	Чого ти на мене дивишся?!
+You're my assistant, aren't you?	Ти ж мій помічник, хіба ні?
+.Alright, then. Would you rather capture reincarnations of Morroc and collect their remnants?	.Гаразд. Чи волієш ловити втілення Morroc і збирати їхні рештки?
+Scholars suspect the recent space-time phenomenon has been caused by the 'Bloody Crystals of the Darkness,'	Учені підозрюють, що недавнє часопросторове явище спричинили «Bloody Crystal of Darkness»,
+so they want to study the crystals, which they believe are remnants of the of Morroc's reincarnations.	тож вони хочуть вивчити ці кристали, які, на їхню думку, є рештками втілень Morroc.
+That sounds way more dangerous, doesn't it? Go check that place out instead.	Це звучить набагато небезпечніше, правда? Краще піди огляди те місце.
+Both those missions are dangerous, but I think you'll be risking your life less by checking out that place.	Обидві місії небезпечні, але, гадаю, оглядаючи те місце, ти менше ризикуватимеш життям.
+Now, listen. Use the spell scroll to teleport there, and then investigate the area. Find some clues.	А тепер слухай. Скористайся сувоєм, щоб телепортуватися туди, і розвідай місцевість. Знайди якісь підказки.
+Don't fight them.	Не бийся з ними.
+Don't put yourself in danger, and retreat when things get too dangerous.	Не наражайся на небезпеку й відступай, коли стане надто небезпечно.
+By the time you come back,	Поки ти повернешся,
+we should have figured out the cause of the strange phenomenon near this space gap.	ми маємо з'ясувати причину дивного явища біля цього просторового розриву.
+We'll think about everything else after you come back, alright?	Про все інше подумаємо, коли повернешся, гаразд?
+Where's the scroll? Did you use it?	Де сувій? Ти ним скористався?
+That scroll contains a teleportation spell.	У цьому сувої заклинання телепортації.
+Using it will lead you to a place that has something to do with them.	Він переносить у місце, пов'язане з ними.
+You're supposed to gather some clues once you're there.	Там тобі треба зібрати якісь підказки.
+..I guess you haven't found any clues.	..Схоже, ти не знайшов жодних підказок.
+Do you remember the location of that place?	Пам'ятаєш, де те місце?
+Why don't you go it check out again?	Чому б тобі не піти перевірити ще раз?
+I'm sure you'll find something.	Певен, ти щось знайдеш.
+Yes, there must be some sort of clue there.	Так, там неодмінно має бути якась підказка.
+If you lost the scroll, I expect you to find that place at any cost.	Якщо загубив сувій, я чекаю, що ти будь-що знайдеш те місце.
+Is that clear?	Зрозуміло?
+Did you find any clues?	Ти знайшов якісь підказки?
+What did you find over there?	Що ти там знайшов?
+- You interrupted Mr. Kidd, and told him what you heard from the basement in the empty house near the national border. -	- Ти перебив пана Кідда й розповів йому, що почув у підвалі порожнього будинку біля державного кордону. -
+..Are you sure?	..Ти певен?
+And the location is.. Okay, I got it.	А місце.. Гаразд, зрозумів.
+Can you go back and spy on them a bit more?	Можеш повернутися й ще трохи за ними пошпигувати?
+I'll follow you as soon as I report these findings to the higher-ups.	Я піду за тобою, щойно доповім про ці знахідки начальству.
+They must be having a serious internal dispute,	У них, мабуть, серйозні внутрішні суперечки,
+meaning it's the perfect time for us to raid them.	а отже, саме час на них напасти.
+Keep monitoring them for me, alright?	Стеж за ними для мене, гаразд?
+..Phew, now I've seen everything.	..Фух, тепер я бачив усе.
+Oh, hey!	О, гей!
+Where's Rayan?	Де Раян?
+He's locked up in the basement, and Rin is interrogating him.	Він замкнений у підвалі, а Рін його допитує.
+You know, she's the best interrogator we've got. There'll be no escape for that guy ..	Знаєш, вона в нас найкраща в допитах. Тому хлопцеві не втекти ..
+..Wait, what if the same thing happens..?	..Стривай, а що як станеться те саме..?
+No way, that's not possible..	Ні, не може бути..
+The crystal no longer resonates with the space gap.	Кристал більше не резонує з просторовим розривом.
+Now it's exactly the same as a regular Crystal of Darkness.	Тепер він точнісінько як звичайний Crystal of Darkness.
+That means, the phenomenon that you've experienced with the 'Bloody Crystal of Darkness' can't be..	Отже, явище, яке ти пережив із «Bloody Crystal of Darkness», не можна..
+Can't be explained?	Пояснити?
+..I guess not. It might have resonated to your mana or wavelength.	..Мабуть, ні. Можливо, він резонував із твоєю маною чи хвилею.
+Why don't you carry it with you? Let me know if you experience any strange phenomenon again.	Чому б тобі не носити його із собою? Скажи мені, якщо знову трапиться щось дивне.
+Oh, and please bring ^4d4dffthis journal to Rin^000000.	О, і, будь ласка, віднеси ^4d4dffцей журнал Рін^000000.
+This will be your last assignment from me.	Це буде твоє останнє доручення від мене.
+..Do you have any questions?	..Є запитання?
+Is this an exchange journal?	Це журнал для обміну?
+Why should I carry the crystal?	Навіщо мені носити кристал?
+What is this last assignment?	Що це за останнє доручення?
+..No, not at all.	..Ні, зовсім ні.
+We're just using one journal to record each other's work.	Ми просто записуємо роботу одне одного в один журнал.
+Why can't you use separate journals and then combine them later?	Чому не вести окремі журнали, а потім не поєднати?
+Ask Echinacea. I'm just doing what the boss tells me to do.	Спитай Ехінацею. Я просто роблю, що каже бос.
+Using one set journal is a good way to keep in contact and accumulate a history of work in chronological order.	Один спільний журнал — добрий спосіб тримати зв'язок і накопичувати історію роботи в хронологічному порядку.
+We came up with the idea to share our experiences	Ми придумали так ділитися досвідом
+and understand any relation between incidents	і розуміти будь-який зв'язок між подіями
+as quickly and easily as possible..	якомога швидше й простіше..
+I know it's a little bit counterproductive, but I'm satisfied with the quality of information shared between us.	Знаю, це трохи непродуктивно, але я задоволений якістю інформації, якою ми обмінюємося.
+The notes that Rin has absent-mindedly written down can turn out to be great clues for me..	Нотатки, які Рін неуважно записує, можуть виявитися для мене чудовими підказками..
+Yeah, I agree that the journal looks pretty disorganized.	Так, згоден, журнал виглядає досить безладно.
+... Intuition... I guess?	... Інтуїція... мабуть?
+... These kind of things.	... Такі речі.
+Rayan has already been caught, so the task to locate him and Rin is already done.	Раяна вже впіймали, тож завдання знайти його й Рін виконано.
+You were just an assistant to start with.	Ти з самого початку був лише помічником.
+Anyways, please deliver the journal to her safely.	Хай там як, будь ласка, доправ їй журнал у цілості.
+I'm still not done yet; Echinacea already has another task for me..	Я ще не закінчив; Ехінацея вже має для мене нове завдання..
+..*Sigh*..	..*Зітхає*..
+I asked you to deliver the journal to Rin.	Я просив тебе доправити журнал Рін.
+You didn't forget it, did you?	Ти ж не забув, правда?
+By the way, I'm still not convinced that we've captured the real Rayan.	До речі, я досі не певен, що ми впіймали справжнього Раяна.
+Will you tell Rin to write down the results of her interrogation in the journal?	Передаси Рін, щоб записала результати допиту в журнал?
+Of course, I'm pretty sure she'll do it without me reminding her.	Звісно, я певен, що вона й без нагадування це зробить.
+You don't have to report everything to me.	Не треба мені про все доповідати.
+I can check the journal later.	Я можу переглянути журнал пізніше.
+Why don't you go assist Rin for now?	Чому б тобі поки не допомогти Рін?
+..Things didn't turn out exactly as we hoped, but there's nothing we can do for now.	..Все склалося не зовсім так, як ми сподівалися, але зараз нічого не вдієш.
+Thank you for your service;	Дякую за службу;
+you've been of great help to us.	ти нам дуже допоміг.
+I told you that I won't have any more work available for you. Well, for a good while, anyway..	Я казав, що більше не матиму для тебе роботи. Принаймні досить довго..
+Want a snack?	Хочеш перекусити?
+Mr. Defaria has sent me.	Мене прислав пан Дефарія.
+..I guess he's finally made a fire, huh?	..Схоже, він нарешті розпалив вогонь, так?
+Tell him thanks for these sweet potatoes.	Передай йому дякую за цю солодку картоплю.
+Ask about Dandelion.	Спитати про «Кульбабу».
+Ask about Arunafeltz.	Спитати про Arunafeltz.
+I'm indebted to them, but they all died before I had a chance to pay them back.	Я в боргу перед ними, але вони всі загинули, перш ніж я встиг віддячити.
+If you're asking about my political opinion, I'm not going to answer.	Якщо питаєш про мою політичну думку, я не відповідатиму.
+This isn't something with which I can interfere.	У це я не можу втручатися.
+My personal opinion?	Мою особисту думку?
+Let me tell you that, from their point of view; their one last chance was destroyed.	Скажу так: з їхнього погляду, їхній останній шанс знищено.
+They're probably too ashamed to even talk about it.	Їм, мабуть, навіть соромно про це говорити.
+Let our diplomats use that fact to their advantage, alright?	Хай наші дипломати скористаються цим на свою користь, гаразд?
+I have no comments.	Без коментарів.
+No conflicts have arisen recently, either.	Останнім часом і конфліктів не було.
+Besides, nationality isn't important to us.	До того ж національність для нас не важлива.
+What's important is whether or not they're our enemies, and whether or not they're the target of our missions.	Важливо, вороги вони нам чи ні, і чи є вони ціллю наших місій.
+Don't try to understand everything.	Не намагайся зрозуміти все.
+A mission is just a mission.	Місія — це просто місія.
+Don't get too emotional or curious about it.	Не будь надто емоційним чи цікавим щодо неї.
+...You'd better not approach the space gap off the official route.	...Краще не підходь до просторового розриву поза офіційним маршрутом.
+If you're not authorized, then turn away. This thing is too dangerous for capricious exploration.	Якщо ти не уповноважений, то повертай назад. Ця штука надто небезпечна для забаганкових досліджень.
+Wake up!	Прокинься!
+[Defaria]	[Дефарія]
+Please step aside.	Будь ласка, відійди.
+I'm experiencing a turning point in my life right now.	Зараз у моєму житті переломний момент.
+- The fire sparked, but then it immediatly blew out. -	- Вогонь спалахнув, але одразу згас. -
+You know, that was my ninety-third attempt to make a fire with wet firewood.	Знаєш, це була моя дев'яносто третя спроба розпалити вогонь вологими дровами.
+Wait, was that the ninty fourth ot ninety fifth?	Стривай, чи дев'яносто четверта, чи дев'яносто п'ята?
+..I've.. I've lost count.	..Я.. Я збився з рахунку.
+- The fire sparked, but then it immediately blew out.-	- Вогонь спалахнув, але одразу згас.-
+Are you also here...............	Ти теж прийшов...............
+to make fun of my stupid attempt to roast these sweet potatoes with wet firewood?	посміятися з моєї дурної спроби спекти солодку картоплю на вологих дровах?
+...No.	...Ні.
+..No? Then what brings you here?	..Ні? Тоді що тебе сюди привело?
+..Huh?	..Га?
+A spell scroll? May I see?	Сувій заклинання? Можна глянути?
+..Isn't.. Isn't this?!	..Хіба.. Хіба це не?!
+..Hmm..	..Гм..
+Eek..So Echinacea referred you to me, huh?	Ой..Отже, Ехінацея направила тебе до мене, так?
+...Does that means she knows everything...?	...Це означає, що вона все знає...?
+..Alright then, I'll tell you.	..Гаразд, розповім.
+As you can see, this scroll is sealed.	Як бачиш, цей сувій запечатаний.
+It can only be unsealed by a secret method.	Розпечатати його можна лише таємним способом.
+..And..	..І..
+..It is from...	..Він із...
+..Arunafeltz.	..Arunafeltz.
+The way it's sealed is the same method used by the temple...	Його запечатано тим самим способом, що використовує храм...
+I don't know how you've gotten this scroll,	Не знаю, як ти дістав цей сувій,
+..but I'll try to help you on behalf of the respectable scholars of Arunafeltz.	..але я спробую допомогти тобі від імені шанованих учених Arunafeltz.
+But remember; I'm not doing this officially. Please don't make me disgrace my country by helping you. Do you understand what I'm saying?	Але пам'ятай: я роблю це неофіційно. Будь ласка, не змушуй мене ганьбити свою країну через допомогу тобі. Розумієш, про що я?
+Got it.	Зрозумів.
+Good. Then I expect you to help me by gathering the items I need to unseal the scroll:	Добре. Тоді чекаю, що ти допоможеш мені, зібравши речі, потрібні, щоб розпечатати сувій:
+^4d4dff30 Holy Waters, Runes of Darkness, and Bloody Runes^000000.	^4d4dff30 Holy Water, Rune of Darkness і Bloody Rune^000000.
+I'll be waiting for your return.	Чекатиму на твоє повернення.
+At first, you looked like someone who is reliable and understands the difference between official and private matters.	Спершу ти здався мені надійною людиною, що розуміє різницю між офіційними й приватними справами.
+Your answer just proved me wrong.	Твоя відповідь довела, що я помилявся.
+Echinacea must be getting desperate if she's asking people like you for help.	Ехінацея, мабуть, у розпачі, якщо просить допомоги в таких, як ти.
+Oh, you've brought everything!	О, ти приніс усе!
+Good, it wasn't hard, was it?	Добре, це ж не було важко, правда?
+Okay, can you come back in a little bit?	Гаразд, можеш прийти трохи згодом?
+To unseal the scroll,	Щоб розпечатати сувій,
+I need ^4d4dff30 Holy Waters, Runes of the Darkness, and Bloody Runes^000000.	мені потрібно ^4d4dff30 Holy Water, Rune of Darkness і Bloody Rune^000000.
+Don't forget to bring the spell scroll along with them.	Не забудь принести разом із ними й сувій заклинання.
+While you're gathering the items, I'll be roasting my sweet potatoes.	Поки ти збираєш речі, я пектиму свою солодку картоплю.
+If I could only make this fire work...	Якби ж мені вдалося розпалити цей вогонь...
+Welcome back; you came at the perfect time.	З поверненням; ти прийшов саме вчасно.
+First, this spell scroll contains a teleportation spell.	По-перше, у цьому сувої заклинання телепортації.
+You know what teleportation is, don't you?	Ти ж знаєш, що таке телепортація?
+You know,	Знаєш,
+it's a spell that instantly moves you to a different location.	це заклинання, що миттєво переносить тебе в інше місце.
+That's the spell contained in this scroll.	Саме таке заклинання в цьому сувої.
+The only difference is..	Єдина різниця..
+This scroll will teleport you to a specific location.	Цей сувій перенесе тебе в певне місце.
+Such scrolls are generally used by ^4d4dfforganizations to gather their members^000000.	Такими сувоями зазвичай користуються ^4d4dffорганізації, щоб збирати своїх членів^000000.
+I don't know where this scroll will lead you..	Не знаю, куди тебе приведе цей сувій..
+You'll be the one using this scroll. Am I right?	Користуватися ним будеш ти. Так?
+Here, please take this.	Ось, будь ласка, візьми.
+'To gather members..?'	«Щоб збирати членів..?»
+..Right! I remember	..Точно! Я пам'ятаю,
+Rayan mentioned a gathering somewhere!	Раян згадував якесь зібрання!
+So this scroll will take me to that meeting?	Отже, цей сувій перенесе мене на те зібрання?
+Um, do you mind? Would you stop talking to yourself and just leave already?	Е-е, перепрошую? Може, годі говорити самому із собою й уже підеш?
+I'm sorry, but this old man needs some rest, alright?	Вибач, але цьому старому треба відпочити, гаразд?
+Don't be so impatient.	Не будь таким нетерплячим.
+You can come back later.	Можеш прийти пізніше.
+It'll take some time.	Це забере трохи часу.
+What are you so worried about?	Чого ти так хвилюєшся?
+You'll see how it works as soon as you use it.	Побачиш, як він працює, щойно скористаєшся.
+..Huh? What do you want?	..Га? Чого тобі?
+..I know they're involved in this case, but	..Знаю, вони причетні до цієї справи, але
+we shouldn't talk about them.	нам не варто про них говорити.
+Just tell me what you know.	Просто розкажи, що знаєш.
+Alright..	Гаразд..
+Why should I go through all that trouble?	Чого я маю так морочитися?
+You can go and ask Echinaea.	Можеш піти спитати Ехінацею.
+This old man needs some rest, alright?	Цьому старому треба відпочити, гаразд?
+I'll do anything for you.	Я зроблю для вас що завгодно.
+Anything?	Що завгодно?
+Haha, got you!	Ха-ха, попався!
+What th--! How dare you fool an old man!	Що за--! Як ти смієш дурити старого!
+You little punk!	Шибенику!
+I may be old,	Може, я й старий,
+but I'm a representative of great Arunafeltz's scholars!	але я представник великих учених Arunafeltz!
+It's a mistake to trifle with me like that!	Помилка так зі мною жартувати!
+Did you think I'm stupid just because I was trying to make a fire with wet firewood?!	Думав, я дурний, раз намагався розпалити вогонь вологими дровами?!
+..*Pant Pant*.. Phew, even yelling tires me out..	..*Хекає*.. Фух, навіть кричати мене втомлює..
+..Umm.. Can you bring me some Logs?	..Е-е.. Можеш принести мені Log?
+..And some sweet potatoes too, if you don't mind.	..І солодкої картоплі, якщо не проти.
+Sure thing. How many?	Звісно. Скільки?
+..Let's see..	..Подивімося..
+I need sweet potatoes for me, Mr. Kidd, and Echi.. Umm..	Мені потрібна солодка картопля для мене, пана Кідда й Ехі.. Е-е..
+..And then I need.. Yes!	..А потім мені треба.. Так!
+Please bring me ^4d4dff20 Sweet Potatoes and 30 Logs^000000.	Будь ласка, принеси мені ^4d4dff20 Sweet Potato і 30 Log^000000.
+You seem to give up really easily.	Ти, схоже, дуже легко здаєшся.
+I don't blame you. Sometimes giving up is the best decision,	Я тебе не звинувачую. Іноді здатися — найкраще рішення,
+not to mention that it takes a certain kind of courage.	не кажучи вже про те, що для цього потрібна певна сміливість.
+For example, Tarous that know when to abandon their hopes of getting cheese, you know, the bait in traps, are the hardest ones to catch. You know?	Наприклад, Tarou, які знають, коли відмовитися від надії на сир — ну, приманку в пастках, — найважче впіймати. Розумієш?
+..Hahaha!	..Ха-ха-ха!
+.. Arunafeltz..?	.. Arunafeltz..?
+Yes, I'm from Arunafeltz..	Так, я з Arunafeltz..
+Be more specific about your question,	Став запитання конкретніше
+and stop being so ambiguous.	й годі говорити так туманно.
+Oh, you've really brought what I wanted!	О, ти справді приніс те, що я хотів!
+Please give them to me..	Будь ласка, дай мені..
+No, wait, can you pile them on the firewood over there?	Ні, стривай, можеш скласти їх на дрова он там?
+Make it a nice, neat pile, please.	Акуратною купкою, будь ласка.
+..Oh, you forgot to put the sweet potatoes on top.	..О, ти забув покласти солодку картоплю зверху.
+Yes, good. That's perfect.	Так, добре. Ідеально.
+..Hopefully I can make a fire with your nice logs....	..Сподіваюся, на твоїх гарних колодах вогонь розгориться....
+Oh, this is as great as I'd hoped!	О, це так чудово, як я й сподівався!
+I guess my magic hasn't gotten that rusty after all..	Схоже, моя магія не так уже й заіржавіла..
+If you want me to do you a favor, then	Якщо хочеш, щоб я зробив тобі послугу,
+you should bring me ^4d4dff20 Sweet Potatoes and 30 Logs^000000 in return.	то натомість принеси мені ^4d4dff20 Sweet Potato і 30 Log^000000.
+- Defaria is blowing on a roast sweet potato, peeling off it's skin. -	- Дефарія дмухає на печену солодку картоплю, знімаючи шкірку. -
+Excuse me, sir...	Перепрошую, пане...
+What..?	Що..?
+Didn't you forget something?	Ви нічого не забули?
+.. Dandelion? I wanted you to tell me what you knew.	.. «Кульбаба»? Я хотів, щоб ви розповіли, що знаєте.
+I was hoping you'd remember something about Dandelion.	Я сподівався, ви щось пригадаєте про «Кульбабу».
+..So,	..Тож,
+do you want me to confirm	ти хочеш, щоб я підтвердив,
+if Dandelion is really supported by Arunafeltz?	чи справді «Кульбабу» підтримує Arunafeltz?
+Umm.. I don't know what to say.. I don't feel comfortable talking about politics.	Е-е.. Не знаю, що сказати.. Мені незручно говорити про політику.
+..Do you mind delivering these to Mr. Kidd?	..Можеш доправити це панові Кідду?
+- Defaria has given you 2 Nice Sweet Potatoes. -	- Дефарія дав тобі 2 Nice Sweet Potato. -
+Um, I just told you to deliver those sweet potatoes to Mr. Kidd.	Е-е, я ж щойно сказав доправити ту солодку картоплю панові Кідду.
+Say, did he like them?	Скажи, йому сподобалося?
+Hahaha..	Ха-ха-ха..
+Dandelion was like a ghost.	«Кульбаба» була як привид.
+There are many different types of people in this world.	У цьому світі багато різних людей.
+Some people want war while others are against it.	Одні хочуть війни, інші — проти неї.
+The Dandelions were the former case.	«Кульбаба» належала до перших.
+Those right-ists believed in a distorted patriotism. They thought shedding blood was the only way to make peace.	Ці праві вірили у викривлений патріотизм. Вони думали, що пролиття крові — єдиний шлях до миру.
+They organized Dandelion,	Вони створили «Кульбабу»
+and they happened to ally themselves with the warmongers in the government.	і так сталося, що об'єдналися з паліями війни в уряді.
+That's how they grew so strong.	Ось як вони так посилилися.
+At first, their purpose was limited to gathering intel and spying on other countries.	Спершу їхня мета обмежувалася збиранням розвідданих і шпигунством за іншими країнами.
+This is just what I think, but the right information can cause chaos in a country.	Це лише моя думка, але правильна інформація може посіяти хаос у країні.
+Then what..?	І що тоді..?
+Can't you see it by now? Isn't it obvious?	Хіба ти досі не бачиш? Хіба не очевидно?
+Well, if you can't take care of your own problems,	Що ж, якщо не можеш упоратися з власними проблемами,
+then you won't be able to handle your enemies.	то не впораєшся й із ворогами.
+So Arunafeltz planned all this!	Отже, це все спланував Arunafeltz!
+No, it isn't that simple. The world isn't just black and white, you know?	Ні, усе не так просто. Світ не лише чорно-білий, розумієш?
+Just bring these to Echinacea, will you?	Просто віднеси це Ехінацеї, гаразд?
+They're cooked very well.	Вони добре спеклися.
+- You have received 2 steaming hot Nice Sweet Potatoes. -	- Ти отримав 2 гарячі, паруючі Nice Sweet Potato. -
+I told you to deliver those cooked sweet potatoes to Echinacea.	Я ж казав доправити ту печену солодку картоплю Ехінацеї.
+Don't eat them, alright?	Не з'їж її, гаразд?
+Did Echinacea really say that?	Ехінацея справді так сказала?
+She's an executive of the Rune-Midgarts army.	Вона — посадова особа армії Rune-Midgarts.
+I can tell that what she said came from the bottom of her heart.	Я бачу, що вона сказала це від щирого серця.
+I'm relieved that things turned out this way.	Мені полегшало, що все так обернулося.
+After all, they're the reason why the three countries decided to cooperate.	Зрештою, саме через них три країни вирішили співпрацювати.
+Of course, it's too early to say if the cooperation will last long.	Звісно, ще зарано казати, чи надовго ця співпраця.
+I just hope that the three countries will use this chance to form lasting, friendly relationships. Wouldn't that be great for the sake of everyone in the world?	Я лише сподіваюся, що три країни скористаються цим шансом, щоб налагодити міцні дружні стосунки. Хіба це не було б чудово для всіх у світі?
+Hrrm, but I'm not holding my breath for world peace.	Гм, але я не дуже вірю в мир у всьому світі.
+I'm just a mere human who can't foresee the future, you know?	Я ж лише людина, що не бачить майбутнього, розумієш?
+..Hahaha..	..Ха-ха-ха..
+Ah, your sweet potatoes are now roasted very well.	А, твоя солодка картопля вже чудово спеклася.
+Here, enjoy them.	Ось, смачного.
+Thank you for trying so hard to please this whimsical old man.	Дякую, що так старався догодити цьому примхливому старому.
+- Defaria is lost in thought, standing with a poker in one hand	- Дефарія замислився, тримаючи в одній руці кочергу
+and a sweet potato in the other. -	а в другій — солодку картоплю. -
+- Sometimes, he looks to the sky, sighs, and then says, 'I'm envious of young people these days ..'	- Іноді він дивиться на небо, зітхає й каже: «Заздрю я нинішній молоді ..»
+or something like 'I don't care anymore, no matter what happens.' -	чи щось на кшталт «Мені вже байдуже, хай що станеться». -
+- It sounds like he's having some pretty deep moments, so let's not disturb him. -	- Схоже, у нього досить глибокі хвилини, тож не заважаймо йому. -
+Please leave me alone unless you have extremely important business with me.	Будь ласка, залиш мене в спокої, якщо в тебе немає до мене надзвичайно важливої справи.
+I have so many things that I want to do...	У мене стільки всього, що я хочу зробити...
+You've found some half-burnt logs of high quality.	Ти знайшов кілька напівобгорілих колод високої якості.
+It seems somebody already roasted sweet potatoes with these logs.	Схоже, на цих колодах уже хтось пік солодку картоплю.
+You've found camp firewood that is too wet to make a fire.	Ти знайшов дрова табору, надто вологі, щоб розпалити вогонь.
+It seems somebody has been futilely attempting to make a fire with them.	Схоже, хтось марно намагався ними розпалити вогонь.
+The room is also sealed with a security magic spell, meow.	Кімнату також запечатано охоронним заклинанням, няв.
+You have ^4d4dff4 minutes^000000	У тебе ^4d4dff4 хвилини^000000,
+to finish your quest, meow.	щоб завершити квест, няв.
+We already have a guest inside.	Усередині вже є гість.
+You can wait or come back later, meow.	Можеш почекати або прийти пізніше, няв.
+This is the patient's room, meow.	Це палата пацієнта, няв.
+Why don't you leave the patient alone to rest?	Чому б тобі не дати пацієнтові відпочити?
+[Rin]	[Рін]
+It's been a long time. What's going on?	Давно не бачились. Що сталося?
+Who are you? Only authorized personnel can enter this area.	Хто ти? Сюди можна лише уповноваженому персоналу.
+Mr. Kidd sent me.	Мене прислав пан Кідд.
+Just passing by.	Просто проходжу повз.
+...Ah.. Ahh, I see.	...А.. А-а, зрозуміло.
+I haven't contacted him for a while, and so he's sent you to me...	Я давно з ним не зв'язувалася, тож він прислав тебе до мене...
