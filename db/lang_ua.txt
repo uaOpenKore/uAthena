@@ -53171,3 +53171,603 @@ I still think my village	я досі вважаю своє село
 is magnificient and beautiful.	величним і гарним.
 Wouldn't you agree with me?	Хіба ти не згоден?
 [Mali the Spicy]	[Малі Гостра]
+Hello, there!	Привіт!
+I am called Mali the Spicy.	Мене звуть Малі Гостра.
+All of my dishes always amaze	Усі мої страви завжди дивують
+my customers with their tempting scents and deep flavors.	клієнтів спокусливим ароматом і глибоким смаком.
+I am especially proud of my	Особливо я пишаюся своїм
+^3131FFTom Yum Goong^000000, which is the	^3131FFТом Ям Кунг^000000, найкращим
+best in the village. I suppose	у селі. Мабуть, моя
+it's my fate to cook the greatest Tom Yum Goong ever.	доля — готувати найкращий Том Ям Кунг на світі.
+You want me to cook	Хочеш, щоб я приготувала
+Tom Yum Goong for you,	тобі Том Ям Кунг,
+Honestly, I've been really	Чесно кажучи, я дуже
+busy ever since I opened this restaurant. If you really wish to taste my Tom Yum Goong, would	зайнята, відколи відкрила цей ресторан. Якщо справді хочеш скуштувати мій Том Ям Кунг, чи не
+you do something for me?	зробиш дещо для мене?
+Eh... I dunno.	Е... Не знаю.
+First, would you get	Спершу, чи не принесеш
+Tom Yum Goong for me? I'll need some ^CE0000Shrimps^000000, ^CE0000Chiles^000000 and ^CE0000Lemons^000000.	продуктів для Том Ям Кунг? Мені знадобляться ^CE0000Shrimp^000000, ^CE0000Chile^000000 і ^CE0000Lemon^000000.
+Remember, Shrimp is the main ingredient of this dish. So, the fresher the Shrimp, the tastier your food will be.	Пам'ятай, креветки — головний інгредієнт цієї страви. Тож що свіжіші креветки, то смачніша страва.
+Where can I find them?	Де їх знайти?
+I expected you	Я так і знала, що ти
+to ask me that.	це спитаєш.
+For Shrimps, look around	Креветок пошукай
+the beach. You should see	на пляжі. Там їх
+a lot of them there.	має бути багато.
+However, you might have a hard time finding them since you haven't done that before. So just buy some Shrimp from the guy who sells	Проте тобі може бути важко їх знайти, бо ти раніше цього не робив. Тож просто купи креветок у хлопця, що продає
+the freshest Shrimp around.	найсвіжіші креветки в окрузі.
+If you mention	Якщо згадаєш
+my name, that guy	моє ім'я, той хлопець,
+might give you a discount.	може, дасть знижку.
+His name is ^3131FFThongpool^000000.	Його звуть ^3131FFТхонгпул^000000.
+He will be somewhere around the village selling Shrimps. Go and ask him to give you 20 Shrimps to cook Tom Yum Goong.	Він десь у селі продає креветки. Іди й попроси в нього 20 креветок для Том Ям Кунг.
+I understand this might be difficult to do, but it's worth	Розумію, це може бути складно, але варто
+a try if you really want to taste the best Tom Yum Goong.	спробувати, якщо справді хочеш скуштувати найкращий Том Ям Кунг.
+What's wrong with these Shrimp?	Що з цими креветками?
+They all have these scratches and rips in them! I can't believe Thongpool sold such bad Shrimp	Усі в подряпинах і розривах! Не віриться, що Тхонгпул продав такі погані креветки
+to his customers!	своїм клієнтам!
+I'm so sorry, but	Мені дуже шкода, але
+I can't cook the best	я не можу приготувати найкращий
+Tom Yum Goong with	Том Ям Кунг із
+these Shrimp.	цих креветок.
+I know it's an inconvenience, but would you go back to Thongpool	Знаю, це незручно, але чи не повернешся до Тхонгпула
+and ask him to give you the freshest Shrimp to cook the best	й не попросиш найсвіжіших креветок, щоб приготувати найкращий
+Tom Yum Goong?	Том Ям Кунг?
+Ah, you came back!	А, ти повернувся!
+Now, let me see what	Тепер подивимося, що
+you've brought. Hmm...	ти приніс. Гм...
+These are...	Це...
+The freshest Shrimp that	Найсвіжіші креветки, які
+I've been looking for! Well done~	я шукала! Молодець~
+With these big and fresh Shrimp,	З цими великими й свіжими креветками
+I can cook the best Tom Yum Goong for you! Thank you so much!	я зможу приготувати тобі найкращий Том Ям Кунг! Щиро дякую!
+It will be a perfect food with the natural sweetness of the Shrimp, the sourness of Lemons and a little bit of fish sauce!	Це буде ідеальна страва з природною солодкістю креветок, кислинкою лимонів і краплею рибного соусу!
+Oh... Right.	О... Точно.
+But we only have Shrimp.	Але в нас лише креветки.
+Now, I want you to bring	Тепер я хочу, щоб ти приніс
+me some ^CE0000Lemons^000000.	мені ^CE0000Lemon^000000.
+Where can I find Lemons?	Де знайти лимони?
+I hate sour food. I'd better quit!	Ненавиджу кисле. Краще кину це!
+A few days ago, I saw a good	Кілька днів тому, гуляючи, я бачила
+Lemon tree while taking a walk.	гарне лимонне дерево.
+But this tree belongs to an ordinary man who's not a Fruit Merchant.	Але те дерево належить звичайній людині, а не Торговцю Фруктами.
+I'm not sure whether	Не певна, чи
+or not he'd sell Lemons	продасть він тобі
+to you, but you can try,	лимони, але спробувати можна,
+What a stupid...!	Який дурний...!
+If you quit just because you really hate sour flavors, you must not be that eager to have my Tom Yum Goong!	Якщо ти кидаєш лише тому, що ненавидиш кисле, тобі, мабуть, не так уже й хочеться мого Том Ям Кунг!
+Once you taste my	Щойно скуштуєш мій
+Tom Yum Goong, you'll	Том Ям Кунг, ти
+regret what you just said!	пошкодуєш про сказане!
+What did you do	Що ти зробив
+with the Shrimps?	із креветками?
+You didn't eat them	Ти ж не з'їв їх
+on the way here, did you?	дорогою сюди, правда?
+Make sure you ask	Обов'язково попроси
+Mr. Thongpool to give	пана Тхонгпула дати
+you 20 Shrimps.	тобі 20 креветок.
+Now hurry~	А тепер швидше~
+You think these are	Думаєш, це
+the best quality Lemons?	лимони найкращої якості?
+Take a closer look!	Придивися уважніше!
+The skin of these	Шкірці цих
+Lemons lack luster	лимонів бракує блиску,
+and they don't even smell	і вони навіть не пахнуть
+fresh! They're just	свіжістю! Це просто
+common Lemons!	звичайні лимони!
+Welcome back!	З поверненням!
+Wow, you came back	Ого, ти повернувся
+really fast! Okay, let me	дуже швидко! Гаразд, дай
+see the Lemons	подивитися на лимони,
+you brought?	які ти приніс?
+Wow, great!	Ого, чудово!
+These are really fresh Lemons!	Це справді свіжі лимони!
+How could you bring all of these by yourself? Thanks for your trouble~	Як ти сам усе це приніс? Дякую за клопіт~
+Now, you should go buy	Тепер тобі треба купити
+some ^CE0000Chiles^000000 and some	^CE0000Chile^000000 й деякі
+other materials in the Market.	інші продукти на Ринку.
+When you talk	Коли заговориш
+to the Merchants	з Торговцями
+in the Market, they	на Ринку, вони
+will know what you want.	зрозуміють, що тобі треба.
+Okay, I'll be right back.	Гаразд, я скоро повернуся.
+Ah, I'm tired now. Let me take a rest first...	Ох, я втомився. Спершу відпочину...
+See you in a bit~	До зустрічі~
+It's your call.	Як знаєш.
+But remember...	Але пам'ятай...
+The Shrimps might go bad	Креветки можуть зіпсуватися,
+while you're taking a rest.	поки ти відпочиваєш.
+What did you	Що ти зробив
+do with Lemons?	з лимонами?
+all on the way here, did you?	усі дорогою сюди, правда?
+I'm counting on you	Я розраховую, що ти
+to get the best Lemons	дістанеш найкращі лимони
+from the guy that owns that tree.	в хазяїна того дерева.
+Somehow, you've got	Так чи інакше, ти маєш
+to get those high quality	дістати ті якісні
+Lemons so that I can make	лимони, щоб я могла приготувати
+some Tom Yum Goong!	Том Ям Кунг!
+I don't understand...	Не розумію...
+Where did you get these	Де ти взяв ці
+bad ingredients?! Didn't	погані продукти?! Хіба
+I tell you that my	я не казала, що моєму
+requires the best?!	потрібно найкраще?!
+I know you've been working hard to do me this favor. I hope you'll put forth that last little bit of effort to finish this.	Знаю, ти старанно працював, щоб зробити мені цю послугу. Сподіваюся, ти докладеш ще трохи зусиль, щоб завершити.
+[Malli the Spicy]	[Малі Гостра]
+Please go take a look in the Market. I don't doubt that it will be a good experience. After all, my fantastic Tom Yum Goong is waiting for you!	Будь ласка, зазирни на Ринок. Не сумніваюся, це буде цікавий досвід. Зрештою, на тебе чекає мій фантастичний Том Ям Кунг!
+Everything is all set!	Усе готово!
+Before we start, let me	Перш ніж почати, дай
+check the materials.	перевірю продукти.
+^CE0000Shrimp^000000, ^CE0000Chiles^000000, ^CE0000Lemons^000000...	^CE0000Shrimp^000000, ^CE0000Chile^000000, ^CE0000Lemon^000000...
+Fish sauce and other little things...	Рибний соус та інші дрібниці...
+Perfect!	Ідеально!
+^FF0000*Tuk*^000000	^FF0000*Тук*^000000
+^9C009C*Tup*^000000	^9C009C*Туп*^000000
+^009C00*Puk*^000000	^009C00*Пук*^000000
+^FF0031*Chop chop*^000000	^FF0031*Чик-чик*^000000
+^FF9C00*Tup tup tup*^000000	^FF9C00*Туп-туп-туп*^000000
+^639CFF*Pu pu^000000 -	^639CFF*Пу-пу^000000 -
+- ^9C6300Tup tup^000000 ^006363chook^000000	- ^9C6300Туп-туп^000000 ^006363чук^000000
+^316363Chop chop^000000	^316363Чик-чик^000000
+^FF0000Tup tup tup^000000 ^009C00Pu pu^000000 -	^FF0000Туп-туп-туп^000000 ^009C00Пу-пу^000000 -
+Wah^00009Cah^0000FFahhhh^0063FFaaaahhh^000000!	Ва^00009Cа^0000FFа-а-ах^0063FFа-а-а-ах^000000!
+Here's your	Ось твій
+Tom Yum Goong!	Том Ям Кунг!
+Ah~ This taste,	Ах~ Цей смак,
+this scent... Yeah.	цей аромат... Так.
+I know I did a good job.	Знаю, я добре впоралася.
+Do you know what is the secret of Tom Yum Goong? It isn't simply just food. This has the power to heal you, and help you get into better shape.	Знаєш, у чому секрет Том Ям Кунг? Це не просто їжа. Він має силу зцілювати тебе й допомагати бути в кращій формі.
+Because...	Бо...
+It contains the	Він містить
+power of God.	силу Бога.
+I'm giving you	Даю тобі
+10 Tom Yum Goong	10 Том Ям Кунг
+free of charge~	безкоштовно~
+Thank you for all the trouble that you have been though to get these ingredients. It would make me happy if you shared Tom Yum Goong with your friends.	Дякую за всі клопоти, через які ти пройшов, щоб дістати ці продукти. Я буду рада, якщо ти поділишся Том Ям Кунг із друзями.
+Share the flavor of Ayotaya, and let them know how beautiful our land is. It was good to see you, take care now~	Поділися смаком Ayothaya й розкажи їм, яка прекрасна наша земля. Рада була бачити, бережи себе~
+Huh? What did you do with the Chiles? You didn't eat them all on the way here, did you?	Га? Що ти зробив із перцем чилі? Ти ж не з'їв його весь дорогою сюди, правда?
+You seem to be carrying too many things. Why don't you free up some space in your inventory first, and then come back?	Схоже, ти несеш забагато речей. Чому б тобі спершу не звільнити місце в інвентарі, а потім повернутися?
+So busy, so busy!	Стільки роботи, стільки роботи!
+My customers never get tired of	Мої клієнти ніколи не втомлюються від
+the taste of my Tom Yum Goong!	смаку мого Том Ям Кунг!
+Heh heh heh~!	Хе-хе-хе~!
+- Please enlighten your weight -	- Будь ласка, зменш вагу -
+[Thongpool]	[Тхонгпул]
+Come adventurers,	Підходьте, шукачі пригод,
+take a look! I have	погляньте! У мене
+plenty of Shrimp!	повно креветок!
+You're looking for Shrimp,	Ти шукаєш креветки,
+aren't you? How many Shrimp	так? Скільки креветок
+do you need? Twenty? Forty?	тобі треба? Двадцять? Сорок?
+I need Shrimp for Tom Yum Goong.	Мені потрібні креветки для Том Ям Кунг.
+Err, they look expensive.	Е-е, вони здаються дорогими.
+Ah! I guess Ms. Mali the Spicy recommended me to you. I guess	А! Мабуть, тебе порадила пані Малі Гостра. Мабуть,
+that also means you want to buy them in bulk?	це також означає, що ти хочеш купити гуртом?
+After all,	Зрештою,
+you'll need a larger	щоб приготувати Том Ям Кунг,
+amount of Shrimp to	тобі знадобиться більше
+cook Tom Yum Goong.	креветок.
+Oh yes, you will need 20 Shrimps for Ms. Mali's Tom Yum Goong.	А, так, для Том Ям Кунг пані Малі тобі знадобиться 20 креветок.
+I'll even give you a discount:	Я навіть дам знижку:
+11,000 zeny for 20 shrimps.	11,000 zeny за 20 креветок.
+I will take them.	Беру.
+I could get 100 Jellopies for that much!	За стільки я міг би купити 100 Jellopy!
+Good, now you have the	Добре, тепер у тебе
+freshest Shrimp in this village! It's time for you to go back and ask Ms. Mali to cook them for you.	найсвіжіші креветки в цьому селі! Час повернутися й попросити пані Малі їх тобі приготувати.
+You're carrying too much stuff with you. I don't think you can carry more than what you have right now.	У тебе забагато речей. Не думаю, що ти зможеш нести більше, ніж маєш зараз.
+Well well well...	Ну-ну-ну...
+You might fill your hungry stomach with that many Jellopies but they wouldn't taste as good as my Shrimp!	Може, ти й наповниш голодний шлунок стількома Jellopy, але вони не будуть такими смачними, як мої креветки!
+Do you think	Думаєш,
+it's expensive?	це дорого?
+But the fantastic taste	Але фантастичний смак
+of Tom Yum Goong	Том Ям Кунг
+is priceless!	безцінний!
+Mmm...?	М-м-м...?
+Did you need	Тобі потрібно
+more Shrimps?	ще креветок?
+to buy more?	купити ще?
+The freshest Shrimp you can ever get in this village, and maybe even the world!	Найсвіжіші креветки, які тільки можна дістати в цьому селі, а може, й у світі!
+Good, now you have gotten the freshest shrimps in this village!	Добре, тепер у тебе найсвіжіші креветки в цьому селі!
+It's time for you to go back and ask Ms. Mali to cook for you.	Час повернутися й попросити пані Малі тобі приготувати.
+Welcome, welcome!	Вітаю, вітаю!
+I've got the best Shrimp caught in the cleanest waters in the world~!	У мене найкращі креветки, виловлені в найчистіших водах світу~!
+[Mr. Jun]	[Пан Джун]
+You don't need	Тобі ж не потрібно
+more Lemons	знову лимонів,
+again, do you?	правда?
+Give me Lemons, old man!	Дай лимонів, старий!
+Can I have some more Lemons, please?	Можна мені ще лимонів, будь ласка?
+Then why don't you taste	Тоді чому б не скуштувати
+the Lemons I gave you last time? They're really sour, but also very delicious!	лимони, які я дав тобі минулого разу? Вони дуже кислі, але й дуже смачні!
+What...!?	Що...!?
+What's wrong with you, kid?	Що з тобою, малий?
+What have you done with the	Що ти зробив із
+Lemons I gave you last time?	лимонами, які я дав тобі минулого разу?
+Oh, I am sorry....recently my lemon storage	О, вибач....нещодавно на мою лимонну комору
+was attacked by ^3131FF'Leaf Cats'^000000 that are roaming around the Shrine.	напали ^3131FF«Leaf Cat»^000000, що блукають біля Святилища.
+I wish that I could help you,	Хотів би я тобі допомогти,
+but I don't even have enough lemons for my business.	але мені самому бракує лимонів для справи.
+If you need lemons, why don't you go hunt them?	Якщо тобі потрібні лимони, чому б не піти на них полювати?
+Hello, there?	Привіт?
+some help...?	допомога...?
+I need some Lemons.	Мені потрібні лимони.
+Lemons?	Лимони?
+As you see, I have plenty	Як бачиш, на моєму дереві
+of Lemons on my tree.	повно лимонів.
+Do you really need some?	Тобі справді треба?
+Yes, I will pay you.	Так, я заплачу.
+I started growing this Lemon tree as a hobby, but I didn't expect to have such a good harvest of sweet,	Я почав вирощувати це лимонне дерево для розваги, але не чекав такого доброго врожаю солодких,
+succulent Lemons.	соковитих лимонів.
+Did you just say you were	Ти щойно сказав, що
+going to pay me for the Lemons?	заплатиш мені за лимони?
+Oh, you've got me wrong. I don't intend to sell these.	О, ти мене неправильно зрозумів. Я не збираюся їх продавати.
+[Mr. Jun[	[Пан Джун]
+I'm more than willing	Я охоче поділюся
+to share some of them with	ними з тобою,
+you, but only if you can...	але тільки якщо ти...
+Play a small game with me!	Зіграєш зі мною в маленьку гру!
+How about that? I've been so bored to death. Even an old man like me needs to enjoy himself!	Як тобі? Мені так нудно до смерті. Навіть такому старому, як я, треба розважатися!
+Hahahaha~!	Ха-ха-ха-ха~!
+Would you like to try?	Хочеш спробувати?
+Sure, why not!	Звісно, чом би й ні!
+The game I want us	Гра, в яку я хочу
+to play is an easy	зіграти, — проста
+children's game.	дитяча гра.
+^660000Rock,	^660000Камінь,
+Paper, Scissors!^000000	Папір, Ножиці!^000000
+Perhaps you've heard	Може, ти чув
+of it in your land.	про неї у своєму краї.
+Nuh-uh, don't look at me like that. I'm an old man, and I want to play this game and re-live my youth	Ні-ні, не дивись на мене так. Я старий, і хочу зіграти в цю гру й трохи пережити молодість
+a little bit. You'll understand when you're my age.	знову. Зрозумієш, коли будеш мого віку.
+Alright, if you win	Гаразд, якщо виграєш
+^3131FF3^000000 out of ^3131FF5^000000 matches,	^3131FF3^000000 з ^3131FF5^000000 партій,
+The Lemons are yours.	лимони твої.
+As you kids say,	Як кажете ви, молодь,
+^990000Let's get eXtreme!^000000	^990000Запалимо по-екстремальному!^000000
+Rock!	Камінь!
+Paper!	Папір!
+Scissors!	Ножиці!
+Hmpf.	Хмпф.
+It's a draw.	Нічия.
+One more time!	Ще раз!
+Rock! Paper!	Камінь! Папір!
+Yes...!	Так...!
+Oh my God, yes!	Боже мій, так!
+Bah.. !	Ба.. !
+No...!	Ні...!
+Sacrilege!	Святотатство!
+Bwahahaha!	Бва-ха-ха-ха!
+You lose, kid!	Ти програв, малий!
+Noooo...!	Ні-і-і...!
+This cannot be!	Не може бути!
+You... won.	Ти... виграв.
+I'm so exhausted.	Я так утомився.
+I guess I can't compete	Мабуть, я вже не можу змагатися
+with you youngsters	з вами, молоддю.
+anymore. Ha ha ha!	Ха-ха-ха!
+As promised,	Як і обіцяв,
+I shall share some	я поділюся
+of my Lemons with you.	з тобою лимонами.
+Grab as many as you want!	Бери скільки хочеш!
+^3355FFYou have plucked	^3355FFТи зірвав
+10 Lemons from the tree.^000000	10 лимонів із дерева.^000000
+Looks like you need a lot of them. Oh well, that's fine with me. I had a good time with you.	Схоже, тобі їх треба багато. Ну що ж, я не проти. Я гарно провів із тобою час.
+Don't forget this though:	Але не забувай:
+Don't be selfish, and always share what you have with others. That's one of the most important values for human beings.	Не будь егоїстом і завжди ділися тим, що маєш, з іншими. Це одна з найважливіших цінностей людини.
+Victory is mine!	Перемога моя!
+Looks like you won't be getting	Схоже, лимонів ти поки не
+any Lemons for now! But feel free to challenge me anytime!	отримаєш! Але кидай мені виклик будь-коли!
+Afraid are we?	Боїшся, еге ж?
+There's no fooling you:	Тебе не обдуриш:
+I'm one of the best at games!	я один із найкращих у іграх!
+Now what can	Що ж мені
+I possibly do	робити з усіма
+with all these	цими
+ask me for help	звертайся до мене по допомогу
+any time, okay?	будь-коли, гаразд?
+[Merchant Thongdum]	[Торговець Тхонгдум]
+Hello, there~	Привіт~
+ingredients to make	продукти, щоб приготувати
+I'm selling chiles,	Я продаю перець чилі,
+fish sauce, and some	рибний соус і деякі
+spices and flavorings	спеції та приправи
+you'll need. I'll sell	тобі знадобиться. Продам
+it all to you for 2,000 zeny.	усе за 2,000 zeny.
+Thanks, I'll take it.	Дякую, беру.
+It's a rip-off, man!	Це грабіж, чоловіче!
+I hope you will enjoy	Сподіваюся, тобі сподобається
+your Tom Yum Goong~	твій Том Ям Кунг~
+you're carrying	у тебе зараз
+too much stuff	забагато
+right now.	речей.
+I can't give you	Я не можу нічого
+anything if you don't	тобі дати, якщо в тебе
+have the room to hold it!	немає місця!
+Right now, it looks	Зараз, схоже,
+like you don't have the	у тебе бракує
+money to buy what you	грошей, щоб купити в мене
+need from me.	потрібне.
+Don't say that.	Не кажи так.
+My prices are always	Мої ціни завжди
+reasonable. I want you to know	розумні. Знай,
+that I'm a respectable Merchant.	що я поважний Торговець.
+I thought I provided you	Я думав, що дав тобі
+with enough ingredients, but	досить продуктів, але
+now that I think about it, I don't	тепер, як подумати, я не
+know how much Tom Yum Goong	знаю, скільки Том Ям Кунг
+you're making.	ти готуєш.
+buy some more Chilis?	купиш ще перцю чилі?
+Fare well~	Бувай~
+come again!	приходь ще!
+Ever try a Chili before?	Куштував колись перець чилі?
+[Merchant Thongdom]	[Торговець Тхонгдом]
+Despite its tiny appearance,	Попри крихітний вигляд,
+it has a very strong flavor. It's also hot and spicy, so you should be careful when you eat one.	він має дуже сильний смак. А ще він гострий і пекучий, тож будь обережний, коли їси.
+The people of Ayotaya enjoy sensational food with distinct, spicy flavors. In Ayotayan cuisine, we use things like Chilis, garlic, ginger and cilantro.	Люди Ayothaya люблять яскраву їжу з виразним гострим смаком. В айотайській кухні ми використовуємо перець чилі, часник, імбир і кінзу.
+I'm selling Chilis,	Я продаю перець чилі,
+so if you need any,	тож якщо треба,
+please come to me~	приходь до мене~
+[Angelo]	[Анджело]
+Pets went out the village~!!	Улюбленці втекли із села~!!
+Gosh... what can I do... ?	Боже... що ж мені робити... ?
+The day is not finished yet.	День ще не скінчився.
+You can only help once a day. Hehe.	Допомагати можна лише раз на день. Хе-хе.
+My pets are in the field outside of the village.	Мої улюбленці в полі за селом.
+Why did they leave? Please find them.	Чому вони пішли? Будь ласка, знайди їх.
+Oh, thank you. You found all of 3 puppies.	О, дякую. Ти знайшов усіх 3 цуценят.
+Thanks a lot.	Щиро дякую.
+I hope this is useful to you. hoho.	Сподіваюся, тобі це знадобиться. Хо-хо.
+Are you an adventurer? You came here right on time.	Ти шукач пригод? Ти прийшов саме вчасно.
+Puppies have been disappearing.	Цуценята зникають.
+And someone said that they saw them out on the field just outside the village....	І хтось казав, що бачив їх у полі прямо за селом....
+It's pretty difficult and dangerous to find 'em.	Знайти їх досить важко й небезпечно.
+You have to find ^0000FF3 puppies^000000.	Тобі треба знайти ^0000FF3 цуценят^000000.
+[Puppy]	[Цуценя]
+bow wow bow wow!!	гав-гав гав-гав!!
+Good. I found all 3 puppies.	Добре. Я знайшов усіх 3 цуценят.
+Now I need to go tell Angelo.	Тепер треба сказати Анджело.
+Ah... who's a good puppy?	Ах... хто тут хороший песик?
+Ok, where are the others?	Гаразд, а де інші?
+bow! wow wow!	гав! гав-гав!
+[Lucia]	[Люсія]
+I'm worried about ^FF0000Strange Hydra^000000's on	Я хвилююся через ^FF0000Strange Hydra^000000 на
+the south beach.	південному пляжі.
+I hope some experienced adventurers	Сподіваюся, прийдуть допомогти
+will come to help.	досвідчені шукачі пригод.
+Have you come here to hunt ^FF0000Strange Hydra^000000s?	Ти прийшов полювати на ^FF0000Strange Hydra^000000?
+^006400What is happening here?^000000	^006400Що тут відбувається?^000000
+Here, take this ^006400Hydra Ball^000000.	Ось, візьми цей ^006400Hydra Ball^000000.
+Use it to capture a ^FF0000Strange Hydra^8B4513.^000000	Скористайся ним, щоб упіймати ^FF0000Strange Hydra^8B4513.^000000
+I hope you can do it~!	Сподіваюся, тобі вдасться~!
+Ah, I misunderstood.	А, я неправильно зрозуміла.
+See you then.	Тоді до зустрічі.
+One day ^FF0000Strange Hydra^000000s	Одного дня сюди прийшли ^FF0000Strange Hydra^000000
+came here and surrounded the town.	й оточили місто.
+We're not sure what attracted them but some say that it's because of you adventurers.	Ми не знаємо, що їх привабило, але дехто каже, що це через вас, шукачів пригод.
+In any case, to contain the ^FF0000Strange Hydra^000000s,	Хай там як, щоб стримати ^FF0000Strange Hydra^000000,
+you have to use this specially designed tool a.k.a. a ^8B4513Hydra Ball^000000	треба скористатися цим спеціальним пристроєм, тобто ^8B4513Hydra Ball^000000
+If you still have the ^006400Hydra Ball^000000,	Якщо в тебе ще є ^006400Hydra Ball^000000,
+please use it on the ^FF0000Strange Hydra^000000s that	будь ласка, застосуй його до ^FF0000Strange Hydra^000000, яких
+you can find at the beach.	можна знайти на пляжі.
+If you are lucky, the tool will work perfectly.	Якщо пощастить, пристрій спрацює бездоганно.
+I hope many adventurers	Сподіваюся, за цю справу візьметься
+volunteer for this job.	багато шукачів пригод.
+I really hate Hydra!	Я справді ненавиджу Hydra!
+Hello, you really did it!	Привіт, тобі справді вдалося!
+I hope you will come	Сподіваюся, ти ще прийдеш
+again to help me.	мені допомогти.
+Have a nice day~!	Гарного дня~!
+I'd like to reward you,	Я хотіла б тебе винагородити,
+however your bags are full.	але твої сумки повні.
+Please make room and come back!	Будь ласка, звільни місце й повертайся!
+Did you need another ^006400Hydra Ball^000000?	Тобі потрібен ще один ^006400Hydra Ball^000000?
+I will give you one more.	Я дам тобі ще один.
+Any problems?	Якісь проблеми?
+^006400Tell me again what happened^000000	^006400Розкажи ще раз, що сталося^000000
+Ok, please do me a favor.	Гаразд, будь ласка, зроби мені послугу.
+I'm so grateful for your help.	Я така вдячна за твою допомогу.
+Each ^006400Hydra Ball^000000 is provided ^006400every 24 hours^000000	Кожен ^006400Hydra Ball^000000 видається ^006400раз на 24 години^000000
+Please come at the appropriate time.	Будь ласка, приходь у відповідний час.
+Did you come here to hunt ^FF0000Strange Hydra^000000s?	Ти прийшов полювати на ^FF0000Strange Hydra^000000?
+- You can't start the quest. Please reduce the weight in your inventory. -	- Не можна почати квест. Будь ласка, зменш вагу в інвентарі. -
+[Candy Maker]	[Цукерник]
+Yo, do you know a berry called ^FF0000Guarana^000000?	Йо, ти знаєш ягоду під назвою ^FF0000Гуарана^000000?
+Guarana is a really special berry raised in a specific area, it relieves physical fatigue, and gives power to the body. It even detoxes waste from the body.	Гуарана — справді особлива ягода, що росте в певній місцевості, знімає фізичну втому й дає тілу силу. Вона навіть виводить шлаки з тіла.
+I used to sell the candy made of it back in the day.	Колись я продавав цукерки з неї.
+I got a prize sometimes every year in the <annual best product contest>. Those were the good 'ol days.	Іноді щороку отримував приз на <щорічному конкурсі найкращого продукту>. То були добрі часи.
+Since then, the output of that fruit has reduced and the price has gone up so now candy ingredients were changed to coconuts or other tropical fruits instead. I miss the guarana candy.	Відтоді врожай цього плоду зменшився, а ціна зросла, тож інгредієнти цукерок замінили на кокоси чи інші тропічні фрукти. Сумую за цукерками з гуарани.
+How can I taste this guarana candy?	Як мені скуштувати цукерку з гуарани?
+Hmm? I already sold out of all my old supply.	Гм? Я вже розпродав усі старі запаси.
+But if you can find some guarana, I can make it for you.	Але якщо знайдеш гуарану, я можу тобі зробити.
+How do I find guarana?	Як знайти гуарану?
+Will you find the guarana?? Hoooooh~	Ти знайдеш гуарану?? Ху-у-у-ух~
+Can you find it?	Зможеш знайти?
+It's probably very expensive.	Вона, мабуть, дуже дорога.
+Trading isn't my thing. Let me think.	Торгівля — не моє. Дай подумати.
+Let me introduce you to someone with whom I used to do guarana business with.	Познайомлю тебе з тим, із ким я колись торгував гуараною.
+He might still be dealing it.	Може, він досі нею торгує.
+His name is Cherto.	Його звуть Черто.
+If you can't find him in the city, go to museum.	Якщо не знайдеш його в місті, іди до музею.
+He's a vain person so he likes to act big.	Він марнославний, тож любить хизуватися.
+He's probably wandering in the museum trying to show off to someone for sure.	Мабуть, тиняється в музеї й неодмінно перед кимось хизується.
+Don't you want to try the guarana candy?	Хіба не хочеш скуштувати цукерку з гуарани?
+Those were the good 'ole days...	То були добрі часи...
+If you want to get the guarana, find Cherto.	Якщо хочеш дістати гуарану, знайди Черто.
+Maybe he will be in the museum.	Може, він у музеї.
+- The guarana that I had has disappeared. -	- Гуарана, що була в мене, зникла. -
+Did you get the guarana?	Ти дістав гуарану?
+- You give the guarana to him. -	- Ти віддаєш йому гуарану. -
+Wow! You have special talent.	Ого! У тебе особливий талант.
+It's the best thing I have ever seen so far. Cool~!	Це найкраще, що я досі бачив. Круто~!
+Good, let's make the candy~!	Добре, робимо цукерки~!
+Long time no see my wonderful guarana candy...	Давно не бачилися, моя чудова цукерко з гуарани...
+- hash hash hash hash hash hash -	- шурх-шурх-шурх-шурх-шурх-шурх -
+Look! It's the popular guarana candy.	Дивись! Це популярна цукерка з гуарани.
+Try to savor its amazing taste hey~ take it easy. hahaha!!	Спробуй посмакувати її дивовижний смак, гей~ не поспішай. Ха-ха-ха!!
+Guarana candy. That was the most unique masterpiece in my life for sure!	Цукерка з гуарани. Це, безперечно, був найунікальніший шедевр мого життя!
+Since you helped me, guarana supply has been steadily rising.	Відколи ти мені допоміг, постачання гуарани постійно зростає.
+So, naturally I'm back to making guarana candy.	Тож, звісно, я знову роблю цукерки з гуарани.
+What about it? Wanna buy some?	То як? Хочеш купити?
+It's 4000 zeny each.	4000 zeny за штуку.
+Buy a Guarana Candy.	Купити Guarana Candy.
+Here is a delicious guarana candy.	Ось смачна цукерка з гуарани.
+What? You should say before if you don't have money!	Що? Треба було одразу сказати, що в тебе немає грошей!
+Even if you are poor, I can't give this away for free.	Навіть якщо ти бідний, я не можу віддати це безкоштовно.
+Sometimes some people don't like it due to it's arousal effect.	Іноді комусь вона не подобається через збудливу дію.
+[Cherto]	[Черто]
+Hmm... hey man, you are from outside, aren't you?	Гм... гей, чоловіче, ти ж нетутешній, так?
+Cherto can figure it out even if it's the first time. You can't trick Cherto.	Черто розпізнає навіть з першого разу. Черто не обдуриш.
+Cherto has sharp eyes like an eagle! Hahaha!	У Черто гострі очі, як в орла! Ха-ха-ха!
+Ok, ok. Yes, yes. I see!	Гаразд, гаразд. Так, так. Зрозуміло!
+Anyway, you arrived in Brasilis but don't know what to do?	Хай там як, ти прибув у Brasilis, але не знаєш, що робити?
+You don't know how fortunate you are to have found a really proper helper as myself.	Ти й не знаєш, як тобі пощастило знайти такого справжнього помічника, як я.
+Cherto takes it by your expression that you want to say, ''You are a master!'' Right?	Черто бачить із виразу твого обличчя, що ти хочеш сказати: «Ти майстер!» Так?
+Cherto, I can read and figure out all at once! That is written in your face!	Черто, я можу прочитати й зрозуміти все одразу! Це в тебе на обличчі написано!
+Cherto would love to stay here and explain everything to you but he is a busy man.	Черто з радістю залишився б тут і все тобі пояснив, але він зайнята людина.
+If you have a curious thing to ask to Cherto. Cherto will be kind enough to answer.	Якщо хочеш щось спитати в Черто, Черто люб'язно відповість.
+Guarana?	Гуарана?
+What? Do you want to find a guarana?	Що? Ти хочеш знайти гуарану?
+Guarana is only raised in this area, it has a soft inside and is coverd with a light fur.	Гуарана росте лише в цій місцевості, вона м'яка всередині й укрита легким пушком.
+It seems a little bit weird but the flower is really big and smells beautiful.	Вона виглядає трохи дивно, але квітка дуже велика й чудово пахне.
+A long time ago, guarana was used to relieve desease and thirst. But recently it's getting popular to revitalize body power and increase blood circulation.	Давно гуарану використовували, щоб полегшити хвороби й спрагу. Але останнім часом вона стає популярною, щоб відновити сили тіла й поліпшити кровообіг.
+Although it has such great effects, Cherto is sorry to inform you that we can't get it anymore.	Хоч вона й має таку чудову дію, Черто з жалем повідомляє, що дістати її вже неможливо.
+Whaaaat??	Щоо-о-о??
+For a while now, guarana berries haven't been growing here.	Уже якийсь час ягоди гуарани тут не ростуть.
+Even if Cherto managed to find one, it will rot quickly.	Навіть якщо Черто вдасться знайти одну, вона швидко згниє.
+If only it didn't happen!	Якби ж того не сталося!
+Quiet!!!!!!!!!!!!!!!!	Тихо!!!!!!!!!!!!!!!!
+This story has been forbidden! Someone might be listening to our conversation...	Ця історія заборонена! Хтось може підслуховувати нашу розмову...
+If Cherto tells you, you might get us into trouble. But you look like you really wanna know so let me give you a tip.	Якщо Черто тобі розповість, ти можеш накликати на нас біду. Але ти, схоже, дуже хочеш знати, тож дам підказку.
+Come closer. Cherto will whisper so nobody can listen in.	Підійди ближче. Черто прошепоче, щоб ніхто не почув.
+A Guarana boy was born.	Народився хлопчик гуарани.
+Guarana kid?	Дитя гуарани?
+There was woman who was an expert botanist.	Була жінка, вправна ботанікиня.
+The woman was really popular to all living creatures.	Ту жінку дуже любили всі живі істоти.
+At around the time her baby was born, she started a guarana farm. For some reason, her brothers were jealous so they destroyed the farm and disappeared.	Приблизно тоді, коли народилася її дитина, вона заснувала ферму гуарани. Чомусь її брати заздрили, тож знищили ферму й зникли.
+That kind of story...	Ось така історія...
+We can't be sure that baby was born in the world but since that time, all guarana in Brasilis disappeared.	Ми не можемо бути певні, що та дитина народилася на світ, але відтоді вся гуарана в Brasilis зникла.
+Who is the guarana kid?	Хто це дитя гуарани?
+Pedro who is famous as a greedy man?	Педро, відомий як жадібна людина?
+Meto who can't endure about all the fruits?	Мето, що не може встояти перед фруктами?
+Hovenue who is gloomy?	Ховенуе, який похмурий?
+They might know~!	Вони можуть знати~!
+What about you?	А ти?
+Will you figure out it? hohohhhhh~	Ти розгадаєш це? Хо-хо-хо-о-о~
+Can you find the guarana kid?	Зможеш знайти дитя гуарани?
+Maybe yes? Maybe no?	Може, так? Може, ні?
+Did you find guarana kid?	Ти знайшов дитя гуарани?
+- I tell Cherto about the kid making animal-like sounds. -	- Я розповідаю Черто про дитину, що видає звуки, як тварини. -
+Hoooh. That's unbelivable.	Ху-ух. Неймовірно.
+That kid might be a guarana kid. Sure...	Ця дитина може бути дитям гуарани. Певно...
+According to the story the kid can have conversations with animals.	За переказом, дитя може розмовляти з тваринами.
+If he can make crying sounds of animals, they might be able to converse!	Якщо воно видає звуки тварин, вони, можливо, можуть розмовляти!
+Now, what can I do?	Що ж мені тепер робити?
+If he is the kid from the legend, is there any way to raise the guarana again?	Якщо це дитя з легенди, чи є спосіб знову виростити гуарану?
+Haha!! What'd Cherto say?	Ха-ха!! Що Черто казав?
+Cherto knows all~!!	Черто знає все~!!
+Cherto's already thought	Черто вже обміркував
+of the next step.	наступний крок.
+In Brasilis there is an expert Mage.	У Brasilis є вправний Маг.
+His name is Paje.	Його звуть Паже.
+Take this note over to him.	Віднеси йому цю записку.
+He will show the solution for you and the kid.	Він покаже рішення тобі й дитині.
+hoho tickle~tickle~~~~!!!	хо-хо, лоскіт~лоскіт~~~~!!!
+[Strange Kid]	[Дивна дитина]
+Try to talk.	Спробувати заговорити.
+Pretend to pass by.	Вдати, що проходиш повз.
+What can I say to him?	Що мені йому сказати?
+How old are you?	Скільки тобі років?
+Kaaaaaaao~	Ка-а-а-а-о~
+Grrrrrrrrr - kaaan-	Гррррррр - ка-а-ан-
+Booooowoooooo-	Бу-у-у-у-ву-у-у-
+Booooowoooooo- -	Бу-у-у-у-ву-у-у- -
+chamber pot braeee chamber pot brae chamber pot brae -	chamber pot braeee chamber pot brae chamber pot brae -
+Bbeeeebbeee -	Бе-е-е-бе-е-е -
+He makes strange sound like an animals.	Він видає дивні звуки, як тварини.
+Should I ask advice from Cherto?	Може, спитати поради в Черто?
+He makes strange sounds like an animal.	Він видає дивні звуки, як тварина.
+Ah...? ah.....?	А...? а.....?
+ah... ahah.....	а... а-а.....
+I don't have a story but there are lots of friends waiting outside.	У мене немає історії, але надворі на тебе чекає багато друзів.
+- You give the feather, fresh meat and branch of grapes to the kid -	- Ти даєш дитині перо, свіже м'ясо й гілку винограду -
+Ah.............	А.............
+Un, uhh....	Ем, е-е....
+mooo... mommy.....	ма-а... мамо.....
+Ah..........	А..........
+bird....	пташка....
+mon, mon, mon...key......	ма, ма, ма...впа......
+boo, booow...........	гав, га-ав...........
+Dog?!	Песик?!
+kkk yes. Lots of friends want to meet you.	Хі-хі, так. Багато друзів хочуть із тобою познайомитися.
+Don't be lonely anymore and be happy with your friends.	Більше не будь самотнім і будь щасливим із друзями.
+ah....he...hehe....	а....хі...хі-хі....
+- He starts to smile lightly and laughs. -	- Він починає легенько всміхатися й сміятися. -
+Ye......yes.......	Т......так.......
+tha... than......thank......yo.........you.	дя... дя......дя-ку......ю.........тобі.
+Alright such a cute smile!	Гаразд, яка мила усмішка!
+Be a happy kid as always.	Будь завжди щасливою дитиною.
+Uh......	Е-е......
+what?	що?
+hey..........	гей..........
+Do you want to say anything?	Хочеш щось сказати?
+- You get closer and pretend to take caution. -	- Ти підходиш ближче й обережно прислухаєшся. -
+(kiss~)	(цьом~)
+- The kid laughs again lightly then puts something in your hand. -	- Дитина знову легенько сміється й кладе щось тобі в руку. -
+- It's a fresh berry that's colored red and hard. -	- Це свіжа ягода, червона й тверда. -
+ga...ra..........na...	гу...ара..........на...
+Oops, guarana berry?	Ой, ягода гуарани?
+Ah! Thank you very much!	А! Щиро дякую!
+If I have this, I can make a guarana candy.	З нею я зможу зробити цукерку з гуарани.
+I better find that Candy Maker!	Треба знайти того Цукерника!
+He.........	Хі.........
+- The kid is smiling. -	- Дитина всміхається. -
+[Mage Paje]	[Маг Паже]
+Abracadabra~	Абракадабра~
+Ohoooh~!	О-хо-о-ох~!
+I have a guest.	У мене гість.
+Good to see you.	Радий бачити.
+I am the Mage Paje.	Я Маг Паже.
+Hello. Mr. Cherto told me to find you.	Привіт. Пан Черто сказав мені знайти вас.
+Um.. Mr. Cherto? What's happened?	Ем.. Пан Черто? Що сталося?
+Have you come here to ask about lots of weird rumors?	Ти прийшов спитати про купу дивних чуток?
+- You give the note to Paje-	- Ти віддаєш записку Паже-
+Ohoooh~	О-хо-о-ох~
+Hmm gosh.. that's what happened.	Гм, ох.. ось що сталося.
+I can't help you directly.	Я не можу допомогти тобі напряму.
+But I will give you simple magic so you can figure it out by yourself.	Але дам тобі просту магію, щоб ти сам усе з'ясував.
+What kind of magic?	Яку магію?
+It's a magic that will make you appear as an animal to other animals. Pretty cool huh?	Це магія, завдяки якій інші тварини бачитимуть у тобі тварину. Досить круто, еге ж?
+Ok~ I will give you the magic.	Гаразд~ Я дам тобі магію.
+Most animals are really sensitive so they might be aware of it. Find a Toucan in the field that's oblivious to the spell. You'll know when you talk to it.	Більшість тварин дуже чутливі, тож можуть це помітити. Знайди в полі Тукана, що не помічає чар. Ти зрозумієш, коли з ним заговориш.
+Good luck~!	Щасти~!
+Abrakatabra~	Абракатабра~
+[Toucan]	[Тукан]
+Baaeecc!	Ба-а-ек!
+I've never seen you before.	Я тебе ніколи не бачив.
+Baaeec!	Ба-а-ек!
+It's the middle of the new and old continent... I know I've never seen you before but you seem familiar, like a woman dancing a samba. 	Це посередині між новим і старим континентом... Знаю, що ніколи тебе не бачив, але ти здаєшся знайомим, як жінка, що танцює самбу.
+I can feel some similar power like guarana kid. bbaaaeeeccc!	Я відчуваю силу, схожу на силу дитяти гуарани. ббаа-а-ек!
+That kid has had a really lonely time, baaecc! Perhaps you are a friend of him? Baaeec!!	Тому дитяті було дуже самотньо, ба-а-ек! Може, ти його друг? Ба-а-ек!!
+Not yet... but I want to be a friend.	Ще ні... але я хочу стати другом.
+The kid who received care from guarana woman is also a friend of animals. Bbaaeecc!	Дитя, про яке дбала жінка гуарани, — теж друг тварин. Ббаа-ек!
+I'd like to give the symbol of a toucan representative for the kid. Bbaaeecc!	Я хотів би передати дитяті символ від тукана. Ббаа-ек!
+If you want to relieve his loneliness, can you help me?	Якщо хочеш розвіяти його самотність, допоможеш мені?
+Absolutely!	Неодмінно!
+It's my feather.	Це моє перо.
+Send it to the kid.	Передай його дитяті.
+We will keep our promise of friendship between guarana kid and Toucan forever. Bbaaeecc!	Ми вічно дотримуватимемося обіцянки дружби між дитям гуарани й Туканом. Ббаа-ек!
+- You take a feather from Toucan. - 	- Ти береш перо в Тукана. -
+There have to be others around here like me.	Тут мають бути й інші, як я.
+Why don't you find a jaguar Bbaaeecc!	Чому б тобі не знайти ягуара, Ббаа-ек!
+I will give a blessing from Toucan to you.	Я дам тобі благословення Тукана.
+Fly fly far away. bbaaaeeeccckkk--!	Лети, лети далеко. ббаа-а-ек-к-к--!
+Bbbaaeec~! Baaeec~!	Ббба-а-ек~! Ба-а-ек~!
+[Jaguar]	[Ягуар]
+Hhooww..hhooww.....	Хху-у..хху-у.....
+Smelling! This smell is from a human!	Нюх! Цей запах — людський!
+Somewhere, a human!	Десь людина!
+I got it. You are!!!	Я зрозумів. Це ти!!!
+Don't be afraid human.	Не бійся, людино.
+I don't have enough power to hunt humans, just waiting time to end my lifetime in this jungle.	У мене не досить сили полювати на людей, я лише чекаю кінця свого життя в цих джунглях.
+Anyway you can talk with me, are you a guarana kid?	Хай там як, ти можеш зі мною говорити, ти дитя гуарани?
+Yes? N...o......actually....	Так? Н...і......насправді....
