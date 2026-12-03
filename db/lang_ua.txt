@@ -82557,3 +82557,603 @@ The sweat, heavy breathing, and continuous tiredness proves that I'm a true Saph
 And I actually enjoy it. Ha ha ha ha.	І мені це насправді подобається. Ха-ха-ха-ха.
 Wow!!!!	Ого!!!!
 You've saved me!	Ти мене врятував!
+I would have perished into ashes here if it weren't for you!	Якби не ти, я б тут обернувся на попіл!
+Outsiders are prohibited here.	Стороннім тут вхід заборонено.
+If you have come here by mistake, please find your way out now.	Якщо ти потрапив сюди помилково, будь ласка, негайно знайди вихід.
+Bradium mineral can be collected anywhere in this area but the effectiveness of refined pieces is low.	Мінерал Bradium можна збирати будь-де в цій місцевості, але очищені шматки малоефективні.
+You can easily collect ^f57d7dpieces of Bradium from monsters nearby^000000.	^f57d7dШматки Bradium легко добути з навколишніх монстрів^000000.
+About ^f57d7d30 pieces of Bradium^000000 will be enough to share with 6 people.	Приблизно ^f57d7d30 шматків Bradium^000000 вистачить, щоб поділити на 6 осіб.
+Sorry but will you leave now?	Вибач, але чи не підеш зараз?
+You don't seem to have authorization from the captain or Aello?	Схоже, у тебе немає дозволу від капітана чи Аелло?
+[Sapha]	[Сафа]
+Oh, the tunnel?	О, тунель?
+I've just returned from Manuk from a long term dispatch	Я щойно повернувся з тривалого відрядження в Manuk
+and haven't gotten any rest yet.	і ще не встиг відпочити.
+El Dicastes.. I will find the time to visit once your advance party settles in.	El Dicastes.. Я знайду час відвідати, щойно ваш передовий загін облаштується.
+I have to take care of Vyhannus here.	Мені треба подбати тут про Вайханнуса.
+We might see the day when Saphas like Vyhannus will be living with us on our continent.	Може, ми ще побачимо день, коли Сафа, як-от Вайханнус, житимуть із нами на нашому континенті.
+The path to the capital city was previously a mine.	Шлях до столиці раніше був копальнею.
+so we have reports of wild monsters appearing although the tunnel is well maintained.	тож є повідомлення про появу диких монстрів, хоч тунель і добре доглянутий.
+Always take care of yourself at all times.	Завжди бережи себе.
+Do you want to register as an adventurer?	Хочеш зареєструватися як шукач пригод?
+What are you curious about today?	Що тебе цікавить сьогодні?
+Please feel free to ask questions when you need help.	Будь ласка, не соромся питати, коли потрібна допомога.
+Please explain.	Будь ласка, поясни.
+You say you want me to explain about upgrade?	Кажеш, хочеш, щоб я пояснив про покращення?
+third step of upgrade.	третій етап покращення.
+Hey, human! Did you come to make a request, too? When will it be my turn?	Гей, людино! Ти теж прийшов зробити замовлення? Коли ж моя черга?
+Our Cat Paw Merchant group really needs any help it can get. But by the looks of all those requests that Ebenor is holding in his hand, Cat Paw Merchant will be closed by the time my request is put up on the board!	Нашій групі торговців Котяча Лапа дуже потрібна будь-яка допомога. Але судячи з усіх тих замовлень, що тримає в руці Ебенор, Котяча Лапа закриється, поки моє замовлення з'явиться на дошці!
+It breaks my heart to think my colleagues will be shivering in the blizzard. I hope I don't get into trouble since I can't do anything about it, right?	Серце крається від думки, що мої колеги тремтять у заметілі. Сподіваюся, мені не перепаде, бо я нічого не можу з цим вдіяти, правда?
+Did you meet the Cat Paw Merchant in Ash-Vacuum, human?	Ти зустрів торговця Котячої Лапи в Ash-Vacuum, людино?
+I'm afraid it's not enough. Sorry, but it can't be done for free~	Боюся, цього недостатньо. Вибач, але задарма не вийде~
+There may be some waiting time, so take your time.	Може, доведеться почекати, тож не поспішай.
+Welcome to Eclage, the capital of the Laphines.	Ласкаво просимо до Eclage, столиці Лафінів.
+Since Eclage is under the influence of Bifrost, there is fluent communication among the races.	Оскільки Eclage під впливом Bifrost, між расами вільне спілкування.
+There would be no need for any separate translation, and there are enough bridges for on-foot races, so I hope you have a comfortable visit.	Окремий переклад не потрібен, а для пішохідних рас досить мостів, тож сподіваюся, тобі буде затишно.
+Oh wow, this is just so crazy.	Ого, це просто божевілля.
+You may enter the city when you go talk to the security guard.	Увійти до міста можна, поговоривши з охоронцем.
+You can't get past here until it's repaired, so please be careful.	Тут не пройти, поки не полагодять, тож, будь ласка, обережно.
+If you talk to [Golie] who works outside the city near the tower, he will give you the new bridge pieces.	Якщо поговориш із [Голі], який працює за містом біля вежі, він дасть тобі нові частини мосту.
+And on your way, do you mind letting my friend Glasses that I won't make it today?	І дорогою чи не скажеш моєму другові Гласесу, що я сьогодні не встигну?
+I really ask you this favor because I'm supposed to meet with my friends to discuss a birthday coming up, but I can't just keep them waiting.	Я дуже прошу тебе про цю послугу, бо маю зустрітися з друзями обговорити майбутній день народження, а не можу змушувати їх чекати.
+Alright, you may now deliver this to Fon. Also, while I know that it is difficult in these busy times, would you also tell him that I said, 'please take more precious care of them?'	Гаразд, тепер можеш доставити це Фону. І хоч я знаю, що в ці зайняті часи важко, чи не скажеш йому, що я просив «дбайливіше з ними поводитися»?
+Surely, I am busy nowadays helping with Fili's work but it also seems that the bridges are breaking too often.	Звісно, я тепер зайнятий, допомагаючи Філі з роботою, але й мости, здається, ламаються надто часто.
+Hm......	Гм......
+The guys are late.	Хлопці запізнюються.
+Well, I can't leave this place since others might arrive, so if you see a fairy with a yellow, tangerine-stem-like head, please tell him Glaces is looking for him.	Що ж, я не можу піти звідси, бо можуть прийти інші, тож якщо побачиш фею з жовтою головою, схожою на мандаринову плодоніжку, скажи йому, будь ласка, що Гласес його шукає.
+And also please tell him that if he doesn't get back right away, I will pluck off that stem.	І ще скажи, будь ласка, що якщо він негайно не повернеться, я висмикну ту плодоніжку.
+How dare you ask a lady's age!!!	Як ти смієш питати вік дами!!!
+We aren't exactly the same age, but since Murah is also 30 years apart from Moreng, ask Murah.	Ми не зовсім однолітки, але оскільки Мура теж на 30 років різниться з Моренгом, спитай Муру.
+Murah is probably at the Eclage plaza.	Мура, мабуть, на площі Eclage.
+Hehe	Хе-хе
+Where did it go?	Куди воно поділося?
+Oh you're back.	О, ти повернувся.
+If he really seems like he might leave soon, we should grab him before he leaves and at least throw him a farewell party.	Якщо він справді збирається скоро піти, треба зловити його до того й хоча б улаштувати прощальну вечірку.
+So sudden...	Так раптово...
+I'm going to try to talk with Moreng, so would you ask Yube for me?	Я спробую поговорити з Моренгом, тож чи не спитаєш Юбе за мене?
+He went inside to look for something, so I'm sure he's still inside.	Він пішов усередину щось шукати, тож певен, що він досі там.
+- Shuffle shuffle -	- Шурх-шурх -
+In any case, how old is Moreng now?	Хай там як, скільки зараз Моренгові років?
+I think he was younger than me, but I'm not remembering it very well...	Здається, він був молодший за мене, але я не дуже пам'ятаю...
+Would you mind asking Glaces about his age for me?	Чи не спитаєш Гласеса про його вік?
+And also...	А ще...
+If you aren't too busy, could you bring me a clump of dust to make some candles with?	Якщо ти не надто зайнятий, чи не принесеш мені грудку пилу, щоб зробити свічки?
+I have to make as many candles as Moreng's age, so if you could bring me that much clump of dust, that would be good.	Мені треба зробити стільки свічок, скільки Моренгові років, тож якщо принесеш стільки грудок пилу, буде добре.
+- The weight is just too much that -	- Вага просто надто велика, тож -
+Shul's house is at the east end of the city, so he should be around there.	Дім Шула в східному кінці міста, тож він має бути десь там.
+In any case, isn't it crazy how they were friends even before I was born?	Хай там як, хіба не дивовижно, що вони дружили ще до мого народження?
+Tato lives in the western part of the town, so try asking him there.	Тато живе в західній частині міста, тож спробуй спитати його там.
+- Although the exact information regarding Moreng's age is still unknown, let's return to Yube first.	- Хоч точний вік Моренга досі невідомий, повернімося спершу до Юбе.
+Eclage is a really nice place to live	Eclage — справді чудове місце для життя
+The flowers are always in full bloom and the weather is always comfortable.	Квіти завжди в розквіті, а погода завжди приємна.
+If there were a beautiful Yai of my own, it would truly be a paradise!	Якби в мене було гарне власне Яй, це був би справжній рай!
+Yai actually signifies an egg.	Яй насправді означає яйце.
+And to Laphines, Yai could even signify what is beyond a home...	А для Лафінів Яй може означати навіть те, що за межами дому...
+Yes, it looks like there are no other ways than to meet the old man!	Так, схоже, іншого шляху, крім як зустрітися зі стариком, немає!
+What can I say?	Що я можу сказати?
+Looks like there are a lot of interesting visitors nowadays...	Схоже, останнім часом багато цікавих гостей...
+When I was young, you had to put your life on the line to go into the foreign lands.	Коли я був молодий, щоб вирушити в чужі краї, треба було ризикувати життям.
+And with the warps and flying to all these places, where's all the romance in adventures anymore?	А з усіма цими телепортами й польотами куди поділася вся романтика пригод?
+Young people nowadays probably don't even know how frog eggs taste like.	Нинішня молодь, мабуть, навіть не знає, яка на смак жаб'яча ікра.
+Oh, you came to ask me about the feather, too?	О, ти теж прийшов спитати про перо?
+It's just a plain old decoration, but everyone really likes to bother me about it.	Це просто стара прикраса, але всі люблять мене нею допікати.
+If you are thinking about selling it, you should just give up.	Якщо думаєш її купити, краще облиш.
+I have no wishes to sell it no matter how much you beg.	Я не маю жодного бажання продавати, хоч як благатимеш.
+Hey you guys, you can get into Eclage, right?	Гей, ви можете потрапити до Eclage, так?
+That guy just stole my money and...	Той тип щойно вкрав мої гроші й...
+Please catch the cat before others also lose their money!	Будь ласка, зловіть кота, поки й інші не втратили гроші!
+At least hold him until I can get into Eclage!	Хоча б затримайте його, поки я не потраплю до Eclage!
+I ask you!	Благаю вас!
+Helloeow~	Приві-няв~
+I have a treasure from a place very, very fareow~	У мене є скарб з дуже-дуже далекого місця-няв~
+Take a lookeow~	Подивися-няв~
+I'll give you a good priceow~	Дам гарну ціну-няв~
+Anyways, that was important to know, so we better let Moreng know.	Хай там як, це важливо було знати, тож краще повідомити Моренга.
+Now that I'm done with work that Master wanted, I should get going to help out with the party.	Тепер, коли я закінчив роботу, якої хотів Майстер, треба йти допомагати з вечіркою.
+I will be on my way so I'll catch you later~	Я пішов, тож побачимося пізніше~
+Be safe now~	Бережи себе~
+Hmm, now what do we do?	Гм, і що тепер робити?
+Hey Mark, do we have some kind of schedule or whatever?	Гей, Марку, у нас є якийсь розклад чи щось таке?
+Aren't you even a bit tired after all that?	Ти хоч трохи не втомився після всього цього?
+Let's rest up a bit.	Відпочиньмо трохи.
+I'm hungry.	Я голодний.
+Acorns!	Жолуді!
+I saw many acorns just outside the city!	Я бачив багато жолудів просто за містом!
+I want them!	Хочу їх!
+Acorns?!	Жолуді?!
+Are they any good?	А вони смачні?
+Alright then, shall we get some acorns?	Гаразд, тоді назбираймо жолудів?
+I'll bring a bunch back!	Я принесу цілу купу!
+I told you not to pull on my cheeks!!	Я ж казав не смикати мене за щоки!!
+Seriously, you just don't get tired huh...	Серйозно, ти просто не втомлюєшся, га...
+Ok, I'm going to rest here with the others, so do what you need to do.	Гаразд, я відпочину тут з іншими, тож роби, що треба.
+Greeeeat!	Чудо-о-ово!
+It's probably best to ask the ^0000cdpeople in the village first^000000.	Мабуть, краще спершу спитати ^0000cdлюдей у селищі^000000.
+Did you find that high-level Laphine?	Ти знайшов того високопоставленого Лафіна?
+What were they again?	Які вони були?
+Please, I ask you.	Будь ласка, благаю тебе.
+Yes, here it is.	Так, ось воно.
+It's my wife's big wish to visit the palace.	Велика мрія моєї дружини — побувати в палаці.
+I want to grant that wish for her, but how could that ever be possible.	Я хочу здійснити її мрію, але як це взагалі можливо.
+Especially given our situation...	Особливо в нашому становищі...
+I saw it!	Я бачив!
+Did you find something?	Ти щось знайшов?
+[Mijani]	[Міджані]
+Sparkle sparkle~ Sparkle sparkle~	Блись-блись~ Блись-блись~
+[A blushing girl]	[Дівчина, що зашарілася]
+Aaa~~~~~	А-а-а~~~~~
+Is there something wrong?	Щось не так?
+What did you say?	Що ти сказав?
+The stolen necklace was	Вкрадене намисто було
+- Let's examine Poppy first -	- Спершу оглянемо Поппі -
+- Let's examine the	- Оглянемо
+Who's the first person to find me?	Хто перший мене знайшов?
+I think... I was the 	Здається... я був
+first one to discover you...	першим, хто тебе знайшов...
+When I first found you,	Коли я вперше тебе знайшов,
+you were lying in	ти лежав
+front of the house unconscious.	перед будинком непритомний.
+I was shocked thinking	Я злякався, подумавши,
+that it was a dead corpse,	що це мертве тіло,
+but thankfully you were breathing.	але, на щастя, ти дихав.
+So I was hastily trying	Тож я поспіхом намагався
+to bring you inside the house,	занести тебе в будинок,
+but I was shocked again seeing	але знову злякався, побачивши
+the house in so much disarray.	у будинку такий безлад.
+But inside the house, my mom	Але в будинку вже була
+was already there.	моя мама.
+I mean, if a person is lying in front of the house	Тобто якщо людина лежить перед будинком
+unconscious, how could she just	непритомна, як вона могла просто
+go inside the house without doing anything?	зайти в будинок і нічого не зробити?
+So I guess if I were to answer	Тож, мабуть, якби мені відповідати
+No, I didn't see the person again	Ні, я більше не бачив тієї людини,
+but on my way back home,	але дорогою додому
+I saw my dad's friend	я бачив друга мого тата,
+Balumin passing by	Балуміна, який проходив повз
+I saw him far away	Я бачив його здалеку,
+so I didn't see in much detail	тож не роздивився докладно,
+but he was sweating	але він тоді дуже
+a whole lot at the time.	сильно пітнів.
+I couldn't talk to him,	Я не зміг з ним заговорити,
+but he seemed very	але він здавався дуже
+preoccupied with something.	чимось заклопотаним.
+Come to think of it,	Як подумати,
+I hope that was helpful 	Сподіваюся, це хоч трохи 
+at least somewhat.	допомогло.
+I hope we can catch the robber.	Сподіваюся, ми зловимо грабіжника.
+Did you say you are going to do a field examination?	Ти казав, що проведеш польове обстеження?
+I can help with?	Я можу допомогти?
+Get out of the house right now!!	Геть із будинку негайно!!
+Thanks again.	Ще раз дякую.
+Aside from that,	Окрім цього,
+Thanks again and	Ще раз дякую, і
+I hope that all your work	сподіваюся, що вся твоя робота
+in the future will go well.	в майбутньому буде вдалою.
+I am just	Я просто
+speechless.	не маю слів.
+I have a few questions to ask and I would appreciate your cooperation.	У мене є кілька питань, і я був би вдячний за співпрацю.
+the necklace!	намисто!
+So we are done with these questions, right?	Отже, з цими питаннями ми закінчили, так?
+From now on, I won't depend on these dumb ploys.	Відтепер я не покладатимуся на ці дурні хитрощі.
+I will face Luen's mom straight on and do my best.	Я прямо постану перед мамою Луен і зроблю все можливе.
+I will find that necklace	Я знайду те намисто
+no matter what and	хоч би що й
+bring it to mother.	принесу його матері.
+I hope that your	Сподіваюся, що твоє
+future will be full	майбутнє буде сповнене
+of blessings.	благословень.
+I'm kind of busy right now.	Я зараз трохи зайнятий.
+I'm in the middle of hunting monsters...	Я саме полюю на монстрів...
+- Upon getting closer,	- Підійшовши ближче,
+I smell a terrible	я відчуваю жахливий
+stench of alcohol -	сморід алкоголю -
+Fraud!!! How dare you! Hiccup~...	Шахрайство!!! Як ти смієш! Ік~...
+This thing is so violent	Ця тварина така агресивна
+toward strangers...	до чужих...
+How could the thief 	Як злодій міг
+be okay?	лишитися цілим?
+Grrrrrrr.... Bow Wow!!	Грррррр.... Гав Гав!!
+Grrrrr!!!!	Гррррр!!!!
+There may be some evidence here.	Тут можуть бути докази.
+- Mom keeps going against my relationship with my boyfriend.	- Мама весь час проти моїх стосунків із хлопцем.
+And we're even thinking about getting married together... -	А ми навіть думаємо одружитися... -
+- It must be that my boyfriend didn't earn Mom's trust.	- Мабуть, мій хлопець не заслужив маминої довіри.
+Is there any way? -	Чи є якийсь спосіб? -
+Hmm, I should also investigate the daughter's boyfriend.	Гм, слід також розслідувати хлопця доньки.
+I should examine it again....	Треба ще раз це оглянути....
+Let's think about it simply.	Подумаймо просто.
+The book seems too	Книжку, здається, надто
+artificially damaged.	штучно пошкоджено.
+It's almost as if	Наче хтось
+somebody wanted it	хотів, щоб це виглядало
+to seem like a robber's doing.	як справа рук грабіжника.
+Of course, this is merely	Звісно, це лише
+one possibility. Hmm...	одна з можливостей. Гм...
+Hmm........?	Гм........?
+Should I check this?	Перевірити це?
+In this container,	У цьому контейнері
+there are a total of	загалом
+1..2..3..4.. 13 bottles..	1..2..3..4.. 13 пляшок..
+The thief must like alcohol.	Злодій, мабуть, любить алкоголь.
+I wonder if these alcoholic	Цікаво, чи ці алкогольні
+I should examine it	Треба оглянути це
+again later.	ще раз пізніше.
+Should I	Чи слід мені
+doesn't seem all that	не здається таким уже
+unique...	особливим...
+Why did they just take the necklace?	Чому забрали лише намисто?
+It couldn'tve been for the money. The necklace had to have been the target.	Не через гроші. Метою мало бути саме намисто.
+Taking all of this together!	Зводячи все докупи!
+Now~ would you show everyone the necklace and confess?	А тепер~ покажеш усім намисто й зізнаєшся?
+It's definitely not me!!	Це точно не я!!
+Now~ would you show everyone	А тепер~ покажеш усім
+the necklace and confess?	намисто й зізнаєшся?
+Hmm... I don't think so, but...	Гм... Не думаю, але...
+hunting in the land	полюючи в землі
+That's not fair!!	Це нечесно!!
+I'm innocent!!	Я невинний!!
+Why don't you find	Чому б вам тепер не знайти
+the real culprit now?	справжнього винуватця?
+about it?	про це?
+I haven't really eaten anything unusual these days but why am I getting stomach aches so often!	Останнім часом я не їв нічого незвичайного, то чому в мене так часто болить живіт!
+Cecilia is so random	Сесілія така непередбачувана
+She already knows that I like books...	Вона ж знає, що я люблю книжки...
+I should look for someone else...	Пошукаю когось іншого...
+If he finds random weeds growing near the bookshelves he'll be so mad, right?	Якщо він знайде біля книжкових полиць бур'яни, він так розлютиться, правда?
+Come on, it's no fun if you take too much time.	Ну ж бо, не весело, якщо так довго тягнеш.
+Let's go and do this thing!	Ходімо зробимо це!
+How strange. I've been losing my stuff recently like things I put in my pocket or even the things I put away properly.	Як дивно. Останнім часом я гублю речі, навіть те, що кладу в кишеню чи акуратно ховаю.
+You'll see them right outside the door so I don't have to tell you the exact location right?	Ти побачиш їх одразу за дверима, тож мені не треба казати точне місце, так?
+Good luck, then.	Тоді щасти.
+How strange...	Як дивно...
+It doesn't seem like a perfect place to live but it definitely sounds like a fun place.	Не схоже на ідеальне місце для життя, але звучить як веселе місце.
+I'm soooo excited.	Я та-а-ак схвильований.
+What are you doing? Go!	Що ти робиш? Іди!
+I hope he learned that I'm a step above him when it's comes to pranking, so that he won't try to mess with me again.	Сподіваюся, він зрозумів, що в розіграшах я на крок попереду, і більше не намагатиметься мене зачепити.
+Could you go ask Eirinn and Bourbon about reading books?	Чи не спитаєш Ейрінн і Бурбона про читання книжок?
+Ask them if they have borrowed or read any books recently.	Спитай, чи брали вони чи читали якісь книжки останнім часом.
+Eirinn, Bourbon, and I have one thing in common.	Ейрінн, Бурбон і я маємо одну спільну рису.
+That is, we all read books recently.	А саме: ми всі нещодавно читали книжки.
+But I don't understand why that brought bad luck to all three of us.	Але я не розумію, чому це принесло нещастя всім трьом.
+I have a feeling that Dominic might know something.	Мені здається, Домінік може щось знати.
+He might know...or...	Він може знати...або...
+Bah, tell them if you want to!	Ба, кажи їм, якщо хочеш!
+I'm not scared at all.	Мені анітрохи не страшно.
+They should know how scary I can be.	Хай знають, який я можу бути страшний.
+- I saw a book and stretched my hand out to reach for it. I think it's about cities in Rune-Midgarts. -	- Я побачив книжку й простягнув до неї руку. Здається, вона про міста Rune-Midgarts. -
+Near the south of the village were some docks. I researched a long time to see how these docks were being used, but I just couldn't find the answer.	Біля півдня селища були доки. Я довго досліджував, як ними користувалися, але так і не знайшов відповіді.
+But soon, I discovered the destination from those docks by following adventurers who secretly utilized them.	Але невдовзі я з'ясував, куди вели ті доки, стежачи за шукачами пригод, які таємно ними користувалися.
+As scary as it was, what I saw there was truly shocking.	Хоч як страшно було, те, що я там побачив, справді приголомшило.
+It is only right for an adventurer to record all that was seen, but because it is a politically sensitive material to be revealed, I will leave it at that.	Шукач пригод має записувати все побачене, але оскільки це політично делікатний матеріал, на цьому зупинюся.
+Hey Guard~ I think the humidity here is too high. My skin is gonna be ruined. Is that ok? Huh?	Гей, Вартовий~ Здається, тут надто висока вологість. Моя шкіра зіпсується. Це нормально? Га?
+Don't you look elsewhere~ Don't you talk with other prisoners~ Look at me, only me~~ Be good to me when I'm with you~~	Не дивись деінде~ Не говори з іншими в'язнями~ Дивись на мене, лише на мене~~ Будь добрим до мене, коли ти зі мною~~
+Please, I ask you. Please shut Mr. Clever's mouth. I've been listening to him for a year now and it's driving me insane. I can't beat a prisoner either...	Будь ласка, благаю. Будь ласка, заткни рота панові Клеверу. Я слухаю його вже рік, і це зводить мене з розуму. А в'язня ж і побити не можна...
+^000099Upon receiving the blessings to home tree, you gained experience points and job experience points.^000000	^000099Отримавши благословення рідного дерева, ти здобув очки досвіду й досвіду професії.^000000
+A story about the Seneth King's father	Історія про батька Короля Сенета
+A story about Seneth King's arsony	Історія про підпал Короля Сенета
+The assistant chief of staff's real name	Справжнє ім'я заступника начальника штабу
+A dimensional rift in nearby regions	Вимірний розлом у сусідніх краях
+Hold on, the prison guard is looking this way. Let's see how he's doing and change the subject for a minute.	Стривай, тюремний наглядач дивиться сюди. Подивимося, як він, і на хвилинку змінімо тему.
+I ask that you would use Hiel's rift tool to meet with the past's Etran and Laphines.	Прошу тебе скористатися інструментом розлому Хіеля, щоб зустрітися з Етраном і Лафінами з минулого.
+And it's fine if they're trivial. I just ask that you would record them all in detail and get back to me.	І нічого, якщо це дрібниці. Прошу лише докладно все записати й повернутися до мене.
+^000099As soon as the Dark Debris was placed in the middle of Hiel's arrangement, everything went dark and a strange voice appeared out of nowhere.^000000	^000099Щойно Dark Debris поклали в центр конструкції Хіеля, усе потемніло, і нізвідки пролунав дивний голос.^000000
+Looks like whatever I do won't let it react. Do you want to give it a try yourself?	Схоже, хоч що я роблю, воно не реагує. Хочеш спробувати сам?
+Hmm	Гм
+If you want cat merchant service, you should look for the agent, not me.	Якщо потрібна послуга котячого торговця, шукай агента, а не мене.
+^000099Tendery Brand Canned Foods^000000, which are used as salaries, are not being released. Ford is sad. ^000099Shelby^000000 over there also seem depressed~.	^000099Консерви марки Tendery^000000, які видають як зарплату, не випускають. Форд сумує. ^000099Шелбі^000000 он там теж, здається, пригнічена~.
+Shut up Ford!!	Замовкни, Форде!!
+^000099(There are many ink stains that seem to purposely block out the writing here.)^000000	^000099(Тут багато чорнильних плям, що ніби навмисно закривають написане.)^000000
+I said I'm sorry. I'm sorry.	Я ж сказав, вибач. Вибач.
+^000099The reactor was activated but... For some reason, I'm getting annoyed.^000000	^000099Реактор запрацював, але... Чомусь мене це дратує.^000000
+3..8..12..33...31..The last number is erased...	3..8..12..33...31..Останню цифру стерто...
+^000099How intriguing...^000000	^000099Як цікаво...^000000
+Baby, you don't know why I'm upset, do you?	Крихітко, ти ж не знаєш, чому я засмучена, так?
+^000099It looks like Hiel's preliminary rift reactor. It seems like it could be operated upon touching it.^000000	^000099Схоже, це попередній реактор розлому Хіеля. Здається, його можна запустити дотиком.^000000
+It's a misunderstanding!	Це непорозуміння!
+Really really?	Справді-справді?
+[Etran's Notice]	[Оголошення Етрана]
+I do Hip Hop dancing moves whenever I feel sad. Huh? Oh, it's a dance style. It's very elegant and it makes your heart ache.	Коли мені сумно, я танцюю хіп-хоп. Га? О, це стиль танцю. Дуже витончений, і від нього щемить серце.
+You might think smiling to the earth always is nothing, but it's not that easy actually. I mean, it's hard to be cute like me in the first place~	Може, ти думаєш, що завжди всміхатися землі — дрібниця, але насправді це нелегко. Тобто бути таким милим, як я, — це взагалі важко~
+Explain the situation	Пояснити ситуацію
+Don't worry about me. I'll be a great adventurer!	Не хвилюйся за мене. Я стану чудовим шукачем пригод!
+This tower is mysterious. It's an interesting place.	Ця вежа таємнича. Цікаве місце.
+I don't see anything.	Я нічого не бачу.
+Initialization	Ініціалізація
+Are you a monster that I created?	Ти монстр, якого я створив?
+Among the many books on the shelves in this room my portrait is bookmarked inside somewhere. Please find it!	Серед багатьох книжок на полицях цієї кімнати десь закладено мій портрет. Будь ласка, знайди його!
+But nothing is still all that clear.	Але досі нічого не ясно.
+I'm so curious, that it angers me, but I don't have any more Diary Frogs to throw...	Мені так цікаво, що аж злість бере, але в мене більше немає Жаб-щоденників, щоб кидати...
+Found it!	Знайшов!
+How could this be!	Як таке можливо!
+Professor Worm threw me out here.	Професор Черв'як викинув мене сюди.
+He used to chuck us out anytime he was furious.	Він завжди нас викидав, коли лютував.
+I'll let you listen to it like the real thing.	Я дам тобі послухати, як справжній.
+[Realistic diary recording by Frog No. 3]	[Правдивий запис щоденника Жаби № 3]
+...He really feared Bifrost!	...Він справді боявся Bifrost!
+He said that she needs to be eliminated because one day she will endanger him.	Він казав, що її треба знищити, бо одного дня вона стане для нього загрозою.
+He sure said it, that person! Ahhhh~ I can't remember him- that person!	Він точно це казав, та людина! А-а-ах~ Не можу згадати його — ту людину!
+You look fine.	Ти виглядаєш нормально.
+Please calm down and let me hear the diary.	Будь ласка, заспокойся й дай послухати щоденник.
+If you return to me after getting rid of 15 ^FF0000Lichtern(blue)^000000	Якщо повернешся до мене, позбувшись 15 ^FF0000Lichtern(blue)^000000,
+I'll let you listen to Professor Worm's diary as you wish.	я дам тобі послухати щоденник професора Черв'яка, скільки захочеш.
+Let's put Bifrost to sleep.	Приспімо Bifrost.
+He told me to remain here and control her sleep.	Він велів мені лишатися тут і стежити за її сном.
+If she awakes, it would be my fault.	Якщо вона прокинеться, це буде моя провина.
+It has already been many decades.	Минуло вже багато десятиліть.
+It enrages me! How irritating!	Це мене бісить! Як дратує!
+I want to just awaken her!	Хочу просто її розбудити!
+Wait... Who do I need to awaken again?	Стривай... Кого мені знову треба розбудити?
+A frog? What is this?	Жаба? Що це таке?
+Do I have to wake you up?	Мені треба тебе розбудити?
+Oh whatever, I'm going to throw you out!	А, байдуже, я тебе викину!
+Another Diary Frog would be outside the tower somewhere.	Ще одна Жаба-щоденник має бути десь за вежею.
+If nothing took it away, you'll probably find it without much difficulty.	Якщо її ніхто не забрав, ти, мабуть, легко її знайдеш.
+I'll let you listen to Professor Worm's diary with a well composed voice.	Я дам тобі послухати щоденник професора Черв'яка добре поставленим голосом.
+Let me first shape my throat here...	Дай-но спершу налаштую горло...
+Erhem.... Prrhaaha!	Кхм.... Пр-р-ха-ха!
+This tower possesses amazing secrets!	Ця вежа таїть дивовижні секрети!
+How incredible, oh so incredible!	Як неймовірно, о, як неймовірно!
+After hundreds of years, I finally figured it all out! How could this be!	За сотні років я нарешті все з'ясував! Як таке можливо!
+It is so shocking that I forgot everything that I ever knew!	Це так приголомшливо, що я забув усе, що колись знав!
+This damned frog!	Клята жаба!
+I'm so mad, I ought'a throw this out!	Я так розлючений, що треба її викинути!
+It seems that a continued search for diary recordings would be meaningless. I should go back to Professor Worm.	Схоже, далі шукати записи щоденника безглуздо. Слід повернутися до професора Черв'яка.
+As you can see, I am a broken Diary Frog.	Як бачиш, я зламана Жаба-щоденник.
+Professor Worm threw me out really hard all the way out here.	Професор Черв'як щосили викинув мене аж сюди.
+I didn't even do anything wrong!	А я ж нічого поганого не зробила!
+Sure. Let's go.	Звісно. Ходімо.
+I don't have time for it right now...	Зараз у мене немає на це часу...
+But in reality, the majority of Laphines feel uneasy, distrustful, and doubtful about him.	Але насправді більшість Лафінів почуваються ніяково, не довіряють йому й сумніваються в ньому.
+He will guide you.	Він тебе проведе.
+Well, I understand.	Що ж, розумію.
+You are here already!	Ти вже тут!
+Let me check the items.	Дай перевірю предмети.
+Mm...	М-м...
+If they are scratched fittingly, they will look even wilder. 	Якщо їх відповідно подряпати, вони виглядатимуть ще дикіше. 
+Come to think of it, you've done a lot of work for other Laphines as well. 	Як подумати, ти багато зробив і для інших Лафінів. 
+This is enough. Now, you should go see him.	Цього досить. Тепер тобі слід піти до нього.
+My job is to deliver his will at the right time.	Моя робота — передати його волю в слушний час.
+And I think now is the time. 	І, думаю, час настав. 
+I think I've grown attached to you since I was seeing you very often.	Здається, я прив'язався до тебе, бо дуже часто тебе бачив.
+Well, I'm just saying how I feel.	Ну, я просто кажу, що відчуваю.
+Follow me, please.	Іди за мною, будь ласка.
+That's too bad.	Шкода.
+[Chief of Staff]	[Начальник штабу]
+Hold his hand.	Узяти його за руку.
+When you held Shenime's hand, you felt a sharp pain in your hand.	Коли ти взяв Шеніме за руку, ти відчув гострий біль у руці.
+You took your hand off quickly and examined it, but nothing was there.	Ти швидко відсмикнув руку й оглянув її, але нічого не було.
+Is it just imagination...?	Невже це лише уява...?
+Now, this is the place you should watch carefully.	А тепер це місце, за яким слід уважно стежити.
+You can find them inside the tower.	Їх можна знайти у вежі.
+Avant?	Авант?
+You must be busy.	Ти, мабуть, зайнятий.
+It's about Yggdrasil!	Це про Yggdrasil!
+Long time no see.	Давно не бачилися.
+It's been a while	Давненько
+Hehehe...	Хе-хе-хе...
+Oh...right.	О...так.
+You understand?	Розумієш?
+According to my brother, ^4d4dffyou will be able to find clues somewhere in Bifrost.^000000	За словами мого брата, ^4d4dffпідказки можна знайти десь у Bifrost.^000000
+I need 3 jars of Pinguicula's pickled fruits and another 3 jars of Luciola's honey jam~	Мені потрібні 3 банки маринованих плодів Pinguicula й ще 3 банки медового джему Luciola~
+Now, go for it!	А тепер уперед!
+Hmm...Are you and Mayor Jun involved in some kind of conspiracy?	Гм...Ви з мером Джуном замішані в якійсь змові?
+The more I think about it, I feel like there is something going on.	Що більше я про це думаю, то більше здається, що щось відбувається.
+I don't feel like it today.	Сьогодні мені не хочеться.
+I don't want to.	Не хочу.
+Go to Splendide and meet the contact officer!	Іди до Splendide й зустрінься з офіцером зв'язку!
+Collect mails that are not confidential and could be a love letter to someone!	Збери листи, які не секретні й можуть бути чиїмось любовним листом!
+and bring them to me, please.	і принеси їх мені, будь ласка.
+Isn't that easy?	Хіба не легко?
+Please, help us out.	Будь ласка, допоможи нам.
+...Hmm.	...Гм.
+What Laphines said is interesting.	Те, що казали Лафіни, цікаво.
+You're not supposed to be here.	Тобі не можна тут бути.
+Now, let's move!	А тепер рушаймо!
+I'm thinking about going into Eclage without anyone noticing me.	Думаю пробратися до Eclage так, щоб ніхто не помітив.
+Meet me at the forked road before entering the plaza of Eclage.	Зустрінемося на розвилці перед входом на площу Eclage.
+Hurry up	Поквапся
+It's a Yai connecting to the scholar of magics' secret research lab.	Це Яй, що веде до таємної дослідницької лабораторії вченого-мага.
+Other parts of the desk should be examined.	Слід оглянути інші частини столу.
+There are various hinged devices on top of the desk.	На столі різні пристрої на шарнірах.
+Look at other parts of the desk.	Оглянути інші частини столу.
+It's a Laphine's corpse.	Це труп Лафіна.
+Ohh!	О-о!
+smell... smell...	нюх... нюх...
+Ah?!	А?!
+Please invest next time~	Будь ласка, інвестуй наступного разу~
+Thank you for your help~	Дякую за допомогу~
+The can donation can range from a minimum of 20 to a maximum of 10,000.	Пожертва консервами може бути від 20 до 10,000.
+Samuel!	Самуеле!
+Sea cucumbers, sea squirts, sea anemones to the right. Seaweed and kelp downstairs. Anchovies and drums to the gathering place. Let the rest stack assortatively in the corner.	Трепанги, асцидії, актинії праворуч. Морські водорості й ламінарію вниз. Анчоуси й горбилів на місце збору. Решту складіть по сортах у кутку.
+Yes!!	Так!!
+Sorry for that.	Вибач за це.
+You!!	Ти!!
+Hmm, hmm...	Гм, гм...
+Well... what are you still doing here?	Ну... що ти досі тут робиш?
+Go to the regular meeting being held now at the end of the corridor.	Іди на чергові збори, що зараз проходять у кінці коридору.
+Ahem....	Кхм....
+In time, Samuel brought Seaweed and tuna here.	Згодом Самуель приніс сюди водорості й тунця.
+Hoo...	Ху...
+Wooaaa wooaaa ahhh!!!!	Уа-а-а уа-а-а а-а-ах!!!!
+Why are they here and what do they want!	Навіщо вони тут і чого хочуть!
+I'd be good enough if I could just know it!	Мені б досить було хоч це знати!
+Ah, and I really want to tell this happy news to our chief, Tomas.	А, і я дуже хочу розповісти цю радісну новину нашому старості, Томасу.
+Please!!	Будь ласка!!
+Soft and sticky feeling like this...	Таке м'яке й липке на дотик...
+Haha~ it gets you addicted to it...	Ха-ха~ від цього звикаєш...
+Khhh!!!	Кх-х-х!!!
+What a beatiful young person in this hard world!!!	Яка прекрасна молода людина в цьому важкому світі!!!
+Whenever I come across a person like you, I feel this life is still good to live, mew~	Щоразу, як зустрічаю таку людину, як ти, я відчуваю, що жити ще варто, няв~
+Don't overdo yourself, mew~	Не перепрацьовуй, няв~
+It'd be bad if your health gets worse, mew~	Буде погано, якщо здоров'я погіршиться, няв~
+Ah! Bob complimented you so much on your great job, mew~	А! Боб так тебе хвалив за чудову роботу, няв~
+Please help us next time again when you can, mew~	Будь ласка, допоможи нам наступного разу, коли зможеш, няв~
+I will stop.	Я припиню.
+Ummm... be lightened with your mind and body when doing voluntary service!	Е-е-е... будь легким тілом і душею, коли робиш волонтерську справу!
+Impressed!!!	Вражає!!!
+Repairing the cracks is rather simple.	Лагодити тріщини досить просто.
+Anyone can do it easily with just this ^0000FFFix Kit^000000!	Будь-хто легко впорається лише з цим ^0000FFFix Kit^000000!
+Fill in the part with this mixture of gray and white clay, and fix the cracks with a stapler.	Заповни ділянку сумішшю сірої й білої глини й закріпи тріщини степлером.
+And I'll skip explaining how to use the other tools, since you know already.	А як користуватися іншими інструментами, пояснювати не буду, ти ж уже знаєш.
+^0000ffYou may fall into the gap of the crack, unfortunately, so please watch out.^000000	^0000ffНа жаль, можна впасти в щілину тріщини, тож, будь ласка, обережно.^000000
+- for the cracked gap.-	- щілину тріщини.-
+Anyhow, I don't know very much about it, since I've just started this. If you want to ask about the Yggdrasil Berry, go to my house in the ^6666ccwest of Malangdo^000000.	Хай там як, я мало про це знаю, бо щойно почав. Якщо хочеш спитати про Yggdrasil Berry, іди до мого дому ^6666ccна заході Malangdo^000000.
+My father will be staying there saying he's really bored today again...	Мій батько буде там і знову казатиме, що сьогодні йому дуже нудно...
+Woo waa hoohoo...	Ву-ва-а ху-ху...
+Woowaa ahhh ahh ahh...	Ву-ва-а а-а-ах а-ах а-ах...
+I'm impatient... to stay home like this!!	Мені не терпиться... так сидіти вдома!!
+All I can do is press the button all day long~	Усе, що я можу, — цілий день натискати кнопку~
+This is not exciting at all~	Це зовсім не захопливо~
+I'm not willing to do anything more and more~ Doobie dooba~	Мені дедалі менше хочеться щось робити~ Дубі-дуба~
+I won't.	Не буду.
+You can get it on Malangdo Island easily. Bring me about 30.	Їх легко дістати на острові Malangdo. Принеси мені штук 30.
+Oh, oh!!	О, о!!
+This fresh smell!!!	Цей свіжий запах!!!
+Haaa~ How fresh, good job!	Ха-а~ Яке свіже, молодець!
+You're good at harvesting Yggdrasil Berry?	Ти вмієш збирати Yggdrasil Berry?
+Then would you put it in the machine in front of me?	Тоді чи не покладеш їх у машину переді мною?
+He seems to have visited Dr. Mali more often since my legs got injured.	Здається, він частіше ходить до доктора Малі відтоді, як я пошкодив ноги.
+The study will get longer if he does so...	Якщо так, навчання затягнеться...
+If you see my son, please tell him to get back soon~	Якщо побачиш мого сина, скажи йому, будь ласка, скоріше повертатися~
+You need exactly 30 to get a set!	Щоб отримати набір, потрібно рівно 30!
+- As I put my hand in the sand -	- Коли я засовую руку в пісок -
+Star Candy sacrifices herself like this, but those fellows are setting the pillars around her for themselves only.	Зоряна цукерка ось так жертвує собою, а ті типи ставлять стовпи довкола неї лише для себе.
+Hewww!!!	Фу-у-у!!!
+They talk to her, but ignore me when I talk to her.	З нею вони говорять, а мене ігнорують, коли я з нею говорю.
+I don't like them at all!!!	Вони мені зовсім не подобаються!!!
+- Unlike the words of Dr. Devore, Biscuit appears fluent in speaking. -	- Всупереч словам доктора Девора, Бісквіт, здається, вільно говорить. -
+- I think it's better to let Dr. Devore know this soon. -	- Думаю, краще скоріше повідомити доктора Девора. -
+I cannot hear anything.	Я нічого не чую.
+You can get the jellies around here.	Желе можна дістати десь тут.
+It's not that difficult, and you should come back before Star Candy's meal time!	Це не так уже й важко, і повертайся до обіду Зоряної цукерки!
+Now you can wash the dry skin in the counter-clockwise direction!	Тепер можна мити суху шкіру проти годинникової стрілки!
+Right, then from her left leg...!	Так, тоді з її лівої ноги...!
+I'll stop.	Я припиню.
+Please give the cleaning tool back to any merchant.	Будь ласка, поверни інструмент для прибирання будь-якому торговцеві.
+Don't go.	Не йди.
+Where are you going without canned food...?	Куди ти йдеш без консервів...?
+Morocc	Morocc
+Is he?	Справді?
+- Can't go next step due to having too many items. -	- Неможливо перейти до наступного кроку, бо в тебе забагато предметів. -
+Hmm, investigation is not enough.	Гм, розслідування недостатньо.
+We need go back to basic point.	Треба повернутися до вихідної точки.
+The enemy must be near the dock	Ворог, мабуть, біля доку,
+where we got the bundle.	де ми знайшли пакунок.
+We should get them to help	Треба змусити їх допомогти
+our cats' well-being!	благополуччю наших котів!
+You deserve a reward!	Ти заслуговуєш на нагороду!
+[Gosigee]	[Госіджі]
+You still hear a suspicious conversation.	Ти досі чуєш підозрілу розмову.
+Relax!	Розслабся!
+You searched the lounge of ship Navi?	Ти обшукав кают-компанію корабля Navi?
+Let's bring this to a guy who	Віднесімо це хлопцеві, що
+is in Awfully Suspious Dealer in deck.	Вкрай підозрілий торговець на палубі.
+I will scold you as Patrol Leader!	Я вилаю тебе як Командир патруля!
+Sailor cat is crying sadly.	Кіт-моряк гірко плаче.
+My service to you today.	Моя послуга тобі на сьогодні.
+Someone think that good angel took them all as I collected and threw away.	Хтось думає, що добрий ангел забрав їх усі, коли я збирав і викидав.
+He still hide them that place.	Він досі ховає їх у тому місці.
+Lots of junk are piled up in a corner of captain's room.	У кутку каюти капітана навалено купу мотлоху.
+[Admiral Thomas]	[Адмірал Томас]
+I don't have any business here.	У мене тут немає справ.
+The place where the dark shadow just passed, I don't how long been it is left.	Місце, де щойно пройшла темна тінь, не знаю, скільки часу воно так лишається.
+Many weeds are growing in rest area near cat tower.	На місці відпочинку біля котячої вежі росте багато бур'янів.
+Dust is piled up because there is gap between the foothold and ground.	Між опорою й землею є щілина, тож там накопичився пил.
+This cat tower is for playing and resting in Malangdo.	Ця котяча вежа для ігор і відпочинку на Malangdo.
+I'm a unique chef in entire fleet.	Я єдиний такий кухар на весь флот.
+That ingredient is needed to make cat's ship biscuit.	Цей інгредієнт потрібен, щоб зробити котячий корабельний сухар.
+There is no wheat on this island, so I need to get your help.	На цьому острові немає пшениці, тож мені потрібна твоя допомога.
+Anything is possible to grind flour and knead dough.	Підійде будь-що, з чого можна змолоти борошно й замісити тісто.
+Please bring that kind of ^4d4dff10 Grain^000000 and ^4d4dff 1 Plain Sauce^000000.	Будь ласка, принеси таке: ^4d4dff10 Grain^000000 і ^4d4dff 1 Plain Sauce^000000.
+The youngest one is Charo, with gold fur.	Наймолодший — Чаро, із золотим хутром.
+Roku has black fur, and Rosy has white fur.	У Року чорне хутро, а в Розі — біле.
+There are cats who seem younger than the other crew.	Є коти, що здаються молодшими за решту екіпажу.
+They are having a serious conversation about the weird machine in front of them.	Вони серйозно обговорюють дивну машину перед собою.
+The game will start if you scratch Adventure Card to the Beginning Compass!	Гра почнеться, якщо провести Карткою шукача пригод по Початковому компасу!
+The Beginning Compass will let you know where you should go.	Початковий компас підкаже, куди йти.
+^4d4dffIf you go through all the compasses, you will see Meowbell from the ship Navi at last!	^4d4dffЯкщо пройдеш усі компаси, наприкінці побачиш Няв-дзвоник із корабля Navi!
+Ring the New bell!^000000	Подзвони в Новий дзвоник!^000000
+Sob~	Схлип~
+You have great capabilities as an adventurer!	У тебе чудові здібності шукача пригод!
+Please help detective and his friend who got in trouble and also save this island!	Будь ласка, допоможи детективові та його другові, що потрапили в біду, і врятуй цей острів!
+But be sure this should be done undercover!	Але обов'язково роби це таємно!
+Therefore you need to take this certification.	Тому тобі треба взяти це посвідчення.
+It shouldn't happen that the detective misunderstands you as an enemy!	Не можна, щоб детектив помилково прийняв тебе за ворога!
+- Changed Adventure Card A into Adventure Card B. -	- Картку шукача пригод A змінено на Картку шукача пригод B. -
+The great detective and his friend will be around the ship Navi.	Великий детектив і його друг будуть біля корабля Navi.
+Good idea.	Гарна ідея.
+Stop it.	Припини.
+You have it already?	Вона вже в тебе?
+Beginning Compass, start!	Початковий компас, старт!
+Okay, come again tomorrow.	Гаразд, приходь завтра.
+Do you want to try again?	Хочеш спробувати ще раз?
+Buy Adventure Card.	Купити Картку шукача пригод.
+The game has started already!	Гра вже почалася!
+You should run for the next destination.	Біжи до наступного пункту.
+[Friend of Detective]	[Друг детектива]
+Yes. Yes.	Так. Так.
+Stop this noisy machine!	Зупиніть цю галасливу машину!
+Hey, there is good news for you.	Гей, для тебе гарна новина.
+I received pretty good news while you struggled with that machine.	Поки ти боровся з тією машиною, я отримав непогану новину.
+Hello, capable friend, what did you find?	Привіт, здібний друже, що ти знайшов?
+Is this something like hidden treasure?	Це щось на кшталт схованого скарбу?
+Hidden treasure?	Схований скарб?
+Very similar!	Дуже схоже!
+It will be hidden in serveral places inside the cabin.	Він схований у кількох місцях усередині каюти.
+You should find them!	Ти маєш їх знайти!
+I feel tired of it now.	Мені вже набридло.
+If you feel tired then it's okay.	Якщо набридло, то нічого.
+Please come again, if you want.	Будь ласка, приходь знову, якщо захочеш.
+Please come again~.	Будь ласка, приходь знову~.
+I knew you would do this!	Я знав, що ти це зробиш!
+I have the right eye for people.	Я добре розбираюся в людях.
+The place is inside of the ship Navi.	Місце — усередині корабля Navi.
+It will be fine because it isn't really a large place.	Усе буде добре, бо це не надто велике місце.
+I look forward to your active work!	Чекаю на твою активну роботу!
+Ah... Hey... You can't do that!	А... Гей... Так не можна!
+Hey, don't go!	Гей, не йди!
+Please stop this, Nyangson!	Будь ласка, припини це, Ньянсоне!
+This and that one are all noisy!	І це, і те — усе галасливе!
+It has a Red, Blue, Yellow, and Green luminous body with buttons to react,	У неї світне тіло червоного, синього, жовтого й зеленого кольорів із кнопками, що реагують,
+while spinning with noisy sounds.	і вона крутиться з гучними звуками.
+It looks more unstable as it spins faster.	Що швидше крутиться, то нестабільніша здається.
+Luminous	Світне
+There are a lot of furs from cats.	Тут багато котячої шерсті.
+[Picky Crew]	[Перебірливий член екіпажу]
+There are windows for ventilation on the floor.	На підлозі є вікна для провітрювання.
+Why are ventilation windows set up on the floor?	Чому вікна для провітрювання на підлозі?
+A gentle looking cat is whispering to himself.	Лагідний на вигляд кіт шепоче сам до себе.
+The Manager Cat must be around here somewhere~	Менеджер Кіт має бути десь тут~
+Cat Gamers Director seems to be in shock. Let's give him some time to calm down.	Директор Cat Gamers, здається, у шоці. Дамо йому час заспокоїтися.
+Their names are Eryu, Stew, Ketchup, and Eff.	Їх звуть Ерю, Стю, Кетчуп і Ефф.
+They've got to be somewhere around here.	Вони мають бути десь тут.
+Please find them all~	Будь ласка, знайди їх усіх~
+But, don't ask too directly! Ok?	Але не питай надто прямо! Гаразд?
+Just ask them gentle questions~	Просто став їм делікатні питання~
+Ok? Be! Gentle!	Гаразд? Будь! Делікатним!
+~Reading~	~Читаю~
+Heh~ I see.	Хе~ Зрозуміло.
+Meow~ Meo~ Ow Ow~ Meow Meo~ Eow Eow~	Няв~ Ня~ Яв Яв~ Няв Ня~ Яв Яв~
+The Manager Cat is playing with the foxtail you gave him.	Менеджер Кіт грається лисохвостом, якого ти йому дав.
+He seems to be liking it...	Здається, йому подобається...
+Huh... Who is that..?	Га... Хто це..?
+Dirty 'Cat Gamers'!	Брудні «Cat Gamers»!
+Stew seems to recognize you. Let's get away.	Стю, здається, тебе впізнав. Ходімо звідси.
+Ketchup recognized you and ran away.	Кетчуп упізнав тебе й утік.
+You are--!!	Ти--!!
+Huh? Who...?	Га? Хто...?
+Eff seems to recognize you, so let's get away.	Ефф, здається, тебе впізнав, тож ходімо звідси.
+Say hi.	Привітатися.
+Rock! Paper! Scissors!	Камінь! Ножиці! Папір!
+Are you the practice partner? You are late. Let's start right away.	Ти партнер для тренування? Ти запізнився. Почнімо одразу.
+Choose back: ^FF0000You win if the cat shows the back of its paw.^000000	Обрати тильний бік: ^FF0000Ти виграєш, якщо кіт покаже тильний бік лапи.^000000
+Choose palm: ^FF0000You win if the cat shows the palm of its paw.^000000	Обрати долоню: ^FF0000Ти виграєш, якщо кіт покаже подушечки лапи.^000000
+Palm	Долоня
+Attack was successful.	Атака вдалася.
+You have slapped the back of KungKung's paw.	Ти ляснув КунгКунга по тильному боці лапи.
+Attack has failed.	Атака не вдалася.
+KungKung starts attack now.	КунгКунг починає атаку.
+Defending has failed.	Захист не вдався.
+KungKung attacks the back of your hand with its sharp claw.	КунгКунг б'є гострим кігтем по тильному боці твоєї руки.
+Defending was successful.	Захист вдався.
+You can start attack now.	Тепер можеш починати атаку.
