@@ -85356,35 +85356,35 @@ you're from around here.	местного.
 Listen, I appreciate your	Слушай, я ценю твою
 concern, but I'm really not	заботу, но мне правда
 comfortable talking to complete	неудобно говорить о своих
-strangers about my problems.	проблемах с совершенно
-Unless you've got special	незнакомыми людьми.
-business here, you're not	Если у тебя нет особого
-allowed to enter this place.	дела, сюда
-We're here to keep the public	нельзя заходить.
-peace, and letting anyone	Мы здесь охраняем общественный
-in here will cause trouble.	порядок, а пускать сюда кого угодно —
-I thought I told you	это проблемы.
-that you weren't allowed	Я ведь говорил тебе,
-to come in here. Why do	что сюда нельзя
-you keep coming back?	заходить. Почему ты
-I want to know about the smugglers.	постоянно возвращаешься?
-It's fine. Just leave,	Я хочу узнать о контрабандистах.
-and don't come back	Ничего. Просто уходи
-unless you've got a	и не возвращайся,
-really good reason.	если не будет
-Hey, how'd you find out	правда веской причины.
-about the smugglers? Did	Эй, откуда ты узнал
-word spread around town?	о контрабандистах? Слухи
-Well, I'm sorry, but I can't	пошли по городу?
-disclose any details about	Что ж, извини, но я не могу
-an ongoing investigation.	разглашать подробности
-bring me a written order	больше, тебе придётся
-asking anyone else, so behave.	А, и тебе запрещено
-I don't blame you for	расспрашивать кого-либо ещё, так что веди себя прилично.
-being curious, but getting	Я не виню тебя в
-involved when you're not	любопытстве, но вмешиваться,
-supposed to will just cause	когда не следует, —
-trouble. Be careful, got it?	это лишь проблемы. Осторожно, понял?
+strangers about my problems.	проблемах с совершенно незнакомыми людьми.
+Unless you've got special	Если у тебя нет особого
+business here, you're not	дела, сюда
+allowed to enter this place.	нельзя заходить.
+We're here to keep the public	Мы здесь охраняем общественный
+peace, and letting anyone	порядок, а пускать сюда кого угодно —
+in here will cause trouble.	это проблемы.
+I thought I told you	Я ведь говорил тебе,
+that you weren't allowed	что сюда нельзя
+to come in here. Why do	заходить. Почему ты
+you keep coming back?	постоянно возвращаешься?
+I want to know about the smugglers.	Я хочу узнать о контрабандистах.
+It's fine. Just leave,	Ничего. Просто уходи
+and don't come back	и не возвращайся,
+unless you've got a	если не будет
+really good reason.	правда веской причины.
+Hey, how'd you find out	Эй, откуда ты узнал
+about the smugglers? Did	о контрабандистах? Слухи
+word spread around town?	пошли по городу?
+Well, I'm sorry, but I can't	Что ж, извини, но я не могу
+disclose any details about	разглашать подробности
+an ongoing investigation.	текущего расследования.
+bring me a written order	принести мне письменный приказ
+asking anyone else, so behave.	расспрашивать кого-либо ещё, так что веди себя прилично.
+I don't blame you for	Я не виню тебя
+being curious, but getting	за любопытство, но вмешиваться,
+involved when you're not	когда не следует, —
+supposed to will just cause	это лишь
+trouble. Be careful, got it?	проблемы. Осторожно, понял?
 Huh, that's weird. You're not	Хм, странно. Ты даже не
 even a citizen of Arunafeltz,	гражданин Arunafeltz,
 but somehow you know such	а как-то знаешь такого
@@ -85553,3 +85553,7 @@ there, and if that high ranking	случилось, и жив ли ещё тот
 official from Rune-Midgarts is	высокопоставленный чиновник
 still alive. I doubt it, but...	из Rune-Midgarts. Сомневаюсь, но...
 The investigators we employ	Следователи, которых мы нанимаем,
+^9370DBIf you insist on learning	^9370DBЕсли настаиваешь, чтобы узнать
+more, then you'd need to	больше, тебе придётся
+from a higher ranking officer.^000000	от старшего по званию офицера.^000000
+Oh, and you're prohibited	А, и тебе запрещено
