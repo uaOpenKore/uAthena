@@ -106857,3 +106857,303 @@ It has a total of 3 volumes.	Загалом 3 томи.
 Wow, how many are you carrying with you...	Ого, скільки ж ти їх носиш...
 Why are you bringing all of them around...	Навіщо ти носиш їх усі з собою...
 Everybody calm down!!!	Усі заспокойтеся!!!
+This has to be some kind of a dream!	Це, мабуть, якийсь сон!
+Why are you hitting me, calling it a dream and all!	Чого ти мене б'єш, називаючи це сном!
+Ahhhh maybe it really isn't a dream after all!!!	А-а-а, може, це справді зовсім не сон!!!
+...A...A...Aaaaahhhhhhhhh!!!!!	...А...А...А-а-а-а-а-а-а!!!!!
+Don't cry, Maggi~	Не плач, Maggi~
+Why didn't I remember this...?	Чому я цього не згадав...?
+I... I should have.. I should have gotten his autograph!!!	Я... Треба було.. Треба було взяти в нього автограф!!!
+Ah... Is there anyone with more experience with this...	Ох... Чи є тут хтось досвідченіший...
+I haven't seen your face before... You aren't from around here?	Я не бачив тебе раніше... Ти не тутешній?
+If you are a person who has enough courage and wisdom to go to a foreign land all alone, I'm sure you have a lot of experience as well.	Якщо ти людина, якій вистачає мужності й мудрості самій вирушити в чужий край, то певен, у тебе й досвіду багато.
+I would like to learn the name of a great adventurer like you, so that I can talk about you elsewhere.	Я хотів би дізнатися ім'я такого великого шукача пригод, щоб розповідати про тебе всюди.
+Wow! The name sure sounds like it has defeated many in the mountains, seas, and skies! It's amazing!	Ого! Таке ім'я, мабуть, перемогло багатьох у горах, морях і небесах! Дивовижно!
+It's not much.	Нічого особливого.
+I am not really all that great.	Я не такий уже й великий.
+Could I please ask you a favor?	Можна попросити тебе про послугу?
+I'm kind of busy right now...	Я зараз трохи зайнятий...
+Really? Oh well...	Справді? Ну що ж...
+For me, I have a ^0000cd big brother^000000.	У мене є ^0000cdстарший брат^000000.
+My brother is... not an extremely well-known scholar.	Мій брат... не надто відомий учений.
+Although his fame lost a bit of flare these recent years because he was stuck at home getting too fond of housework. 	Хоча останніми роками його слава трохи згасла, бо він засидівся вдома, надто захопившись хатніми справами. 
+It's been long since the last time I saw his face because I was all over the place for a while. 	Я давно не бачив його, бо довго мотався світом. 
+I don't mean to brag, but I am also a distinguished intellectual myself, so I'm sought after by many, haha.	Не хочу хвалитися, але я й сам відомий інтелектуал, тож багато хто мене шукає, ха-ха.
+Anyways, we wrote letters to each other regularly, but with a sudden drop in contact, I hurriedly came to see him to find out that ^0000cdhe was taken to jail^000000.	Хай там як, ми регулярно листувалися, але зв'язок раптом обірвався, тож я поспіхом приїхав до нього й дізнався, що ^0000cdйого кинули до в'язниці^000000.
+They said something about his research but I don't know the details myself. I would like to find out more, but I am not in a situation to make my way there. 	Казали щось про його дослідження, але я сам подробиць не знаю. Хотів би дізнатися більше, але не можу туди потрапити. 
+I would like to help you but...	Хотів би допомогти, але...
+I would really lke to help you, but...	Я б дуже хотів допомогти, але...
+Yeah, I would like to help, but...	Так, я хотів би допомогти, але...
+I can't really express my desire to help any other way...	Я не можу інакше висловити своє бажання допомогти...
+But, I'm really sorry. I can't.	Але мені дуже шкода. Не можу.
+Oh, no, no. I am sure you are really busy. I'm sorry to have asked such a favor.	Ой, ні-ні. Певен, ти дуже зайнятий. Вибач, що попросив про таке.
+Sure. It's not a big deal.	Звісно. Це дрібниця.
+Really? Thank you so much.	Справді? Щиро дякую.
+It seems that a person with so much experience like you has a wonderful heart as well.	Схоже, у такої досвідченої людини, як ти, ще й чудове серце.
+I thought you were busy...	Я думав, ти зайнятий...
+I wanted to help you.	Я хотів тобі допомогти.
+Just because.	Просто так.
+I was just wondering how things are coming along.	Мені просто цікаво, як просуваються справи.
+Nothing... Nothing really happened yet...	Нічого... Нічого ще не сталося...
+I can't do anything in my own strength... Nothing at all...	Своїми силами я нічого не можу зробити... Зовсім нічого...
+I just couldn't pass by without doing something about it.	Я просто не міг пройти повз, нічого не зробивши.
+Does that mean you would meet up with my brother?	Отже, ти зустрінешся з моїм братом?
+The prison is inside the palace, but to find it, it might be a bit difficult.	В'язниця всередині палацу, але знайти її може бути трохи складно.
+By the way, my brother ^0000cddoesn't talk very well to strangers.^000000	До речі, мій брат ^0000cdнедуже говорить із незнайомцями.^000000
+He's typically very shy and introverted.	Зазвичай він дуже сором'язливий і замкнений.
+So you might have to be a bit patient with him. Please give this ^0000cdletter^000000 to him.	Тож, може, доведеться бути з ним терплячим. Будь ласка, передай йому цей ^0000cdлист^000000.
+Well, you must have a long way to go, so please be on your way.	Що ж, тобі, мабуть, далеко йти, тож, будь ласка, рушай.
+Have you met my brother yet?	Ти вже зустрівся з моїм братом?
+I lost the letter.	Я загубив лист.
+I know I'm the one asking a favor, but could you please hurry?	Знаю, це я прошу про послугу, але чи можеш поквапитися?
+I am really concerned about him.	Я дуже за нього хвилююся.
+Your brother seems to be doing well.	З твоїм братом, схоже, усе гаразд.
+Compared to how he was when I first met him, he surprisingly had... lots to say...	Порівняно з тим, яким він був, коли я вперше його зустрів, він на диво мав... багато що сказати...
+Yeah... He's pretty talkative, isn't he?	Так... Він досить балакучий, правда?
+- Wuhari is told about Wuhuru -	- Wuhari розповідають про Wuhuru -
+Why did he do such a thing...	Навіщо він таке зробив...
+Well, I guess he always had a negative self-image of his physical self.	Що ж, мабуть, він завжди мав погану думку про свою зовнішність.
+He thought that he would be able to do anything if he was big and beautiful.	Він думав, що зможе все, якби був великим і гарним.
+Do you have any complaints?	У тебе є якісь скарги?
+No, I don't have any complaints at all.	Ні, жодних скарг у мене немає.
+He always told me that since we are disadvantaged physically, we need to at least be smart and taught me very diligently.	Він завжди казав, що раз ми фізично в невигідному становищі, то маємо бути хоча б розумними, і дуже старанно мене навчав.
+For that, I am now able to support myself well, and my relationship with him is really strong.	Завдяки цьому я тепер добре себе забезпечую, і стосунки з ним у мене дуже міцні.
+And since my physique is so small, many people adore me even when I age.	А оскільки я такий маленький, багато хто мене обожнює, навіть коли я старію.
+Thanks to that, many gave us lots of good things to eat, heh heh.	Завдяки цьому нам дарували багато смачного, хе-хе.
+Your brother asked me to figure out a way for him to recover his body.	Твій брат попросив мене знайти спосіб повернути йому тіло.
+Yes, that's not even a question. We need to not only recover his body but also rescue him from imprisonment.	Так, навіть питання немає. Треба не лише повернути йому тіло, а й визволити з ув'язнення.
+With regards to that, I actually have another ^0000cdfavor^000000 to ask.	Щодо цього в мене є ще одне ^0000cdпрохання^000000.
+I would like to, but...	Я хотів би, але...
+Yes, of course, you would be very busy. I am grateful for even letting me know about my brother.	Так, звісно, ти дуже зайнятий. Я вдячний уже за те, що ти розповів мені про брата.
+Oh man, even the people we found are so apathetic... What could I possibly do now...?	Ох, навіть ті, кого ми знайшли, такі байдужі... Що ж мені тепер робити...?
+Well, I can help you.	Що ж, я можу тобі допомогти.
+Oh dear~ Is there anyone who can help~~ This world is so ruthless~	Ой лишенько~ Чи є хтось, хто допоможе~~ Цей світ такий безжальний~
+Are you doing this because I look so sad?	Ти робиш це, бо я такий сумний на вигляд?
+Whatever it is, I thank you so much!	Хай там як, щиро дякую!
+First, if we were to figure out how to recover his body, we have to know exactly what happened at that moment.	Спершу, щоб з'ясувати, як повернути йому тіло, треба точно знати, що сталося тієї миті.
+It would be helpful to know on what basis he carried out his research. But, I don't really know despite listening to his story.	Було б корисно знати, на чому ґрунтувалися його дослідження. Але я так і не зрозумів, хоч і вислухав його історію.
+It looks like we don't have ways to figure that out right now. To explore it on my own, it just seems too difficult...	Схоже, зараз у нас немає способу це з'ясувати. Самому розбиратися — надто складно...
+It is probably best to ask the ^0000cdpeople who may be familiar with what happened then^000000.	Мабуть, найкраще спитати ^0000cdтих, хто може знати, що тоді сталося^000000.
+Please, I ask you. In the meantime, I'll carefully think about what my brother has said.	Прошу тебе. А я тим часом ретельно обміркую, що сказав брат.
+I'm still looking into things.	Я ще з'ясовую.
+I see... I ask you, please take care of it.	Зрозуміло... Прошу тебе, подбай про це.
+What happened? Did you find out anything?	Що сталося? Ти щось дізнався?
+They told me to give this to you.	Мені сказали передати це тобі.
+This is... ^0000cda research report^000000. My brother, he must have seen this and...	Це... ^0000cdдослідницький звіт^000000. Мій брат, мабуть, побачив його і...
+But hmm... this is... Were there any other reports?	Але хм... це... Були ще якісь звіти?
+No, that was the only one I was given.	Ні, мені дали лише цей.
+Oh... That's too bad...	О... Шкода...
+Well, I'll have to analyze this in more depth. I would need some ^0000cdtime^000000.	Що ж, доведеться проаналізувати це глибше. Мені потрібен ^0000cdчас^000000.
+Umm... What is it that you brought?	Е-е... Що це ти приніс?
+Huh! What the...!?	Га! Що за...!?
+I must have dropped it on the way here.	Мабуть, я впустив його дорогою сюди.
+I'll bring it to you.	Я принесу тобі.
+I'm still in the process of looking through the report. It's very complex, so I'll need more time.	Я ще переглядаю звіт. Він дуже складний, тож мені треба більше часу.
+Great, you got here at the right time.	Чудово, ти прийшов саме вчасно.
+I looked into this report, but I still don't really understand what it is telling.	Я вивчив цей звіт, але досі не розумію, про що він.
+The ingredients are written here but they were difficult to gather and the application methods are a bit hard to understand...	Тут записано інгредієнти, але їх важко було зібрати, а способи застосування трохи незрозумілі...
+Why would they use a piece of a high-level Laphine's wings and hair from a Sapha?	Навіщо їм шматок крила Laphine високого рівня й волосся Sapha?
+It's not only difficult to obtain them, but the ways you would have to obtain them are brutal...	Їх не лише важко дістати — способи, якими їх довелося б дістати, жорстокі...
+Your brother's physique was...	Статура твого брата була...
+What do you mean exactly by that?	Що саме ти маєш на увазі?
+His body was bigger and glowing blue like a Sapha, and his wings were much bigger than that of a normal Laphine.	Його тіло було більшим і світилося блакитним, як у Sapha, а крила були набагато більші, ніж у звичайного Laphine.
+I wonder if it's ^0000cda method to merge the unique characteristics of both races^000000...	Цікаво, чи це ^0000cdспосіб поєднати унікальні риси обох рас^000000...
+But even for his own experiments, my brother would have needed someone's wing and someone's hair... Would he really...	Але навіть для власних дослідів моєму братові знадобилися б чиєсь крило й чиєсь волосся... Невже він справді...
+According to your brother, he received the ingredients from a high-level Laphine.	За словами твого брата, інгредієнти він отримав від Laphine високого рівня.
+The more I look at it, the stranger it gets... To think of this in the first place...	Що більше дивлюся, то дивніше... Узагалі до такого додуматися...
+Regardless, to figure out a way to recover my brother's body, I would have to study this.	Хай там як, щоб знайти спосіб повернути братові тіло, мені треба це вивчити.
+I wish the instructions were more detailed.	Якби ж інструкції були докладнішими.
+Then should I go and ask your brother again?	Тоді, може, мені знову піти спитати твого брата?
+That's probably no use. My brother also must have used these instructions to experiment, but he must have become that way because he failed.	Мабуть, марно. Мій брат теж, мабуть, експериментував за цими інструкціями, але став таким, бо зазнав невдачі.
+To understand these instructions accurately, we have to ^0000cdfind the Laphine who provided this report^000000.	Щоб точно зрозуміти ці інструкції, треба ^0000cdзнайти Laphine, що дав цей звіт^000000.
+That's seems too uncertain.	Це здається надто непевним.
+Shall I look for that Laphine?	Може, мені пошукати того Laphine?
+But I guess it's still too much.	Але, мабуть, це все ж занадто.
+It must be too much...	Мабуть, це занадто...
+That's exactly my request!	Саме про це я й прошу!
+Wow, your veteran sensibilities are truly amazing.	Ого, твоє чуття ветерана справді дивовижне.
+In any case, thanks so much!	Хай там як, щиро дякую!
+It looks like I'll have to depend on you again! Thank you!	Схоже, знову доведеться покластися на тебе! Дякую!
+First, please go find that Laphine and ask how to return his body back. And also please ask why the report was given to my brother in the first place.	Спершу, будь ласка, знайди того Laphine й спитай, як повернути йому тіло. А ще спитай, чому звіт узагалі дали моєму братові.
+It's important to help others.	Важливо допомагати іншим.
+No, I'm just passing by.	Ні, я просто проходжу повз.
+Awesome! The world hasn't let me down just yet! I know it was too big of a favor..	Чудово! Світ мене ще не підвів! Я знаю, що прохання було завеликим..
+Please go find that Laphine and ask how to return his body back. And also please ask why the report was given to my brother in the first place.	Будь ласка, знайди того Laphine й спитай, як повернути йому тіло. А ще спитай, чому звіт узагалі дали моєму братові.
+But I'm a little busy right now.	Але я зараз трохи зайнятий.
+Well... That Laphine ^0000cdwas already dead.^000000	Що ж... Той Laphine ^0000cdуже був мертвий.^000000
+What? He was dead?	Що? Він був мертвий?
+- It's probably better not to tell him Wuhuru's story -	- Мабуть, краще не розповідати йому історію Wuhuru -
+You see, when I went to the field where he was last seen, he was already dead.	Розумієш, коли я пішов у поле, де його бачили востаннє, він уже був мертвий.
+Could it be that the palace noticed how a risky research was being done and sent a person to take care of things?	Невже палац помітив, що ведуться ризиковані дослідження, і послав когось розібратися?
+Possibly...	Можливо...
+But why of all people did they entrust my brother with that research?	Але чому з усіх саме моєму братові доручили ці дослідження?
+It might be that they took advantage of his inferiority complex toward his physique and his superb intellect.	Можливо, вони скористалися його комплексом через статуру й чудовим розумом.
+If he succeeded, they might have involved lower-level Laphines into the matter for less than desirable purposes.	Якби він досяг успіху, вони, можливо, втягнули б Laphine низького рівня в цю справу з недобрими намірами.
+Ahh, how terrible..	Ах, як жахливо..
+It could have been better off for your brother to have failed.	Можливо, для твого брата краще, що він зазнав невдачі.
+Even though it's unfortunate for him.	Хоч для нього це й прикро.
+Could it mean that my brother is...	Невже це означає, що мій брат...
+No, I'm sure there is some way.	Ні, певен, є якийсь спосіб.
+I'll recover his body no matter what even if I were to do it by myself.	Я поверну йому тіло хай там що, навіть якщо доведеться робити це самому.
+Is there anything I can do to help?	Чи можу я чимось допомогти?
+You already helped me so much... If so, I'll ask you for even another favor. It's probably going to be the last one.	Ти вже так мені допоміг... Якщо так, попрошу тебе ще про одну послугу. Мабуть, останню.
+Ingredients I need are ^0000CDone of each of the following: Laphine's Wing Fragment, Hair of Sapha, Karvodailnirol, Purified Bradium, Rune of Darkness, Rune of Blood^000000.	Мені потрібні інгредієнти ^0000CDпо одному з таких: Laphine's Wing Fragment, Hair of Sapha, Karvodailnirol, Purified Bradium, Rune of Darkness, Rune of Blood^000000.
+Did you bring all the ingredients?	Ти приніс усі інгредієнти?
+I brought them all.	Я приніс усе.
+Ingredients I need are ^0000cdone of each of the following: Laphine's Wing Fragment, Hair of Sapha, Karvodailnirol, Purified Bradium, Rune of Darkness, Rune of Blood ^000000.	Мені потрібні інгредієнти ^0000cdпо одному з таких: Laphine's Wing Fragment, Hair of Sapha, Karvodailnirol, Purified Bradium, Rune of Darkness, Rune of Blood ^000000.
+I couldn't work without them.	Без них я не зміг би працювати.
+It must have been really difficult! Thank you so much!	Мабуть, це було дуже важко! Щиро дякую!
+I'll try to continue the research with these.	Спробую продовжити дослідження з цим.
+Thank you for helping me through all of this.	Дякую, що допоміг мені пройти через усе це.
+This is nothing, but it's just a token of my appreciation.	Це дрібниця, але це знак моєї вдячності.
+The research is still ongoing. If I had a thread of hope, I would hang on it, but I can't seem to find it just yet.	Дослідження ще триває. Якби була хоч ниточка надії, я б за неї вхопився, але поки не можу її знайти.
+Um... Excuse me.	Е-е... Перепрошую.
+I'm looking for someone.	Я когось шукаю.
+EXCUSE ME!	ПЕРЕПРОШУЮ!
+Who is this guy?	Хто це такий?
+Excuse me. You can hear me, right?	Перепрошую. Ти ж мене чуєш?
+I'm not a bad person. I'm just looking for someone in this prison.	Я не погана людина. Я просто шукаю когось у цій в'язниці.
+Ahhh! How irritating!!!	А-а-а! Як дратує!!!
+- The suspicious man doesn't seem to want to talk at all -	- Підозрілий чоловік, схоже, зовсім не хоче розмовляти -
+Hey, if you are asked something, would you at least respond?!	Агов, якщо тебе щось питають, хоч відповідай?!
+All I am trying to do is just deliver this to him!	Я лише хочу передати йому оце!
+This right here! This thing!	Оце! Ось цю штуку!
+Right? Can you see this? This thing!!!	Так? Бачиш? Оцю штуку!!!
+What did you say you have?	Що, кажеш, у тебе є?
+- The letter was nowhere to be found -	- Листа ніде немає -
+A... letter...?	Л... лист...?
+Yes! A letter! I'm trying to deliver this to him!	Так! Лист! Я хочу передати його йому!
+Would you know who Wuhuru is?	Ти, часом, не знаєш, хто такий Wuhuru?
+Wu...huru...? That's...	Wu...huru...? Це...
+It looks like ^0000cdyou are Wuhuru^000000. Your little brother wanted me to deliver this ^0000cdletter^000000 to you.	Схоже, ^0000cdти і є Wuhuru^000000. Твій молодший брат попросив передати тобі цей ^0000cdлист^000000.
+Although I didn't expect the delivery to be this way.	Хоча я не думав, що доставка буде такою.
+Thank...you.	Дя...кую.
+- You leave Wuhuru alone to read through the letter -	- Ти залишаєш Wuhuru самого, щоб він прочитав лист -
+I, I can't believe I did this to my little bro... Is Wuhari alright?	Я... не можу повірити, що вчинив так із молодшим братом... Як там Wuhari?
+Ah.. What have I done...?	Ах.. Що я накоїв...?
+If you have met Wuhari, as you can see, I didn't look like this originally. My brother and I had ^0000cdparticular small physiques.^000000 even among the lower-level Laphines.	Якщо ти зустрічався з Wuhari, то бачиш, що спочатку я так не виглядав. Ми з братом мали ^0000cdособливо малу статуру^000000 навіть серед Laphine низького рівня.
+So among Laphines, who value aesthetics so much, we couldn't help but always feel inferior.	Тож серед Laphine, які так цінують красу, ми завжди почувалися неповноцінними.
+Being physically disadvantaged relative to others, we always studied at home. Thanks to that, we were able to become much smarter than others.	Будучи фізично слабшими за інших, ми завжди навчалися вдома. Завдяки цьому стали набагато розумнішими за інших.
+One day, a high-level Laphine named ^0000cdMwaridica^000000 came to visit me.	Одного дня до мене прийшов Laphine високого рівня на ім'я ^0000cdMwaridica^000000.
+He said that he is a member of a research facility, and that he wanted my help in a secret research project they were working on.	Він сказав, що він член дослідницького закладу й хоче, щоб я допоміг у таємному проєкті, над яким вони працюють.
+And that's when he gave me a research report that had some instructions and necessary ingredients.	І тоді він дав мені дослідницький звіт з інструкціями й потрібними інгредієнтами.
+It was a research project to ^0000cdstrengthen one's physique to make the Laphines stronger and more beautiful^000000.	Це був дослідницький проєкт ^0000cdзі зміцнення статури, щоб зробити Laphine сильнішими й гарнішими^000000.
+I immediately said yes. For me, it was clearly a way of being recognized. There was no reason for hesitation.	Я одразу погодився. Для мене це був явний спосіб здобути визнання. Не було причин вагатися.
+And also, if I were to find the means to make myself bigger...	А ще якби я знайшов спосіб стати більшим...
+He requested that I wouldn't share any of this information. So I complied with all of his requests.	Він попросив нікому про це не розповідати. Тож я виконав усі його прохання.
+I didn't even share it with my brother who I trust so much.	Я не сказав навіть братові, якому так довіряю.
+I don't know if that was good or bad...	Не знаю, добре це було чи погано...
+In any case, through much research, I finally had the results right before me.	Хай там як, після довгих досліджень результати нарешті були переді мною.
+But we had no experimental subjects at hand.	Але піддослідних у нас не було.
+So I let myself become one.	Тож я сам став піддослідним.
+And as you can see, the consequence was...	І, як бачиш, наслідок був...
+As soon as the experiment failed, that Laphine just withdrew himself right away.	Щойно експеримент провалився, той Laphine одразу ж усунувся.
+I tried to take care of things on my own, but I ultimately ended up here.	Я намагався розібратися сам, але зрештою опинився тут.
+After obtaining this body, I realize that I'd rather have my small body back.	Отримавши це тіло, я зрозумів, що краще б мені повернули моє маленьке тіло.
+As it is now, I am a monster.	Тепер я монстр.
+I didn't want this for myself... My greed was excessive.	Я не хотів цього для себе... Моя жадібність була надмірною.
+Only if I had known earlier...	Якби ж я знав раніше...
+I'm sorry, I talked too much.	Вибач, я забагато говорю.
+Regardless, I think it's over for me to get out of here.	Хай там як, гадаю, мені звідси вже не вибратися.
+If you can make it out of here, could you please let my brother know to figure out a way for me to return to my original self.	Якщо ти зможеш вибратися звідси, будь ласка, скажи братові, щоб знайшов спосіб повернути мені колишній вигляд.
+My brother, he is smaller than I, but has always been the smarter one.	Мій брат менший за мене, але завжди був розумнішим.
+Have you met Wuhari? What a relief.	Ти зустрівся з Wuhari? Яке полегшення.
+I can finally relax a little bit even in this prison.	Тепер я можу хоч трохи розслабитися навіть у цій в'язниці.
+This jail cell feels particularly warm today.	Сьогодні в камері якось особливо тепло.
+Any good news?	Є добрі новини?
+I saw a dead corpse of a Laphine in the field.	Я бачив у полі мертве тіло Laphine.
+...A dead Laphine corpse?	...Мертве тіло Laphine?
+^0000cdIt was a dead corpse of a high-level Laphine.^000000 The way he seemed was suggestive of the Laphine who requested the research from you.	^0000cdЦе було мертве тіло Laphine високого рівня.^000000 На вигляд він був схожий на Laphine, що замовив тобі дослідження.
+And I also met someone who witnessed another bigger Laphine chasing after that Laphine before you were imprisoned here.	А ще я зустрів свідка, який бачив, як інший, більший Laphine гнався за тим Laphine перед тим, як тебе ув'язнили.
+And then he was murdered.	А потім його вбили.
+Are you telling me that I am a murderer?	Ти хочеш сказати, що я вбивця?
+Did you murder him out of anger?	Ти вбив його зі злості?
+What does it matter even if I were to... Reveal that I am a murderer...?	Яке це має значення, навіть якщо я... Визнаю, що я вбивця...?
+I am trapped in this body no matter what...	Я однаково замкнений у цьому тілі...
+He tricked me, you see!	Розумієш, він мене обдурив!
+He convinced me that the goal of the research was to beautify and strengthen the Laphines and even set me up as the experimental subject!	Він переконав мене, що мета дослідження — зробити Laphine гарнішими й сильнішими, і навіть підставив мене як піддослідного!
+And as soon as the experiment failed, he ran away!	А щойно експеримент провалився, він утік!
+He told me the truth only right before his death.	Правду він сказав лише перед самою смертю.
+His true goal was to prove to his authorities that ^0000cdhis skills as a researcher was for real^000000.	Його справжньою метою було довести начальству, що ^0000cdйого вміння дослідника справжні^000000.
+He said that he didn't even examine the content of the experment or the ingredients themselves.	Він сказав, що навіть не перевіряв зміст експерименту чи самі інгредієнти.
+And he also used dirty means to obtain the hair of a Sapha!	А ще він брудними способами дістав волосся Sapha!
+The palace then discovered the means of this research, chased us down, and captured me for participating in the project.	Потім палац дізнався про способи цього дослідження, вистежив нас і схопив мене за участь у проєкті.
+What exactly did I do wrong?	Що ж я зробив не так?
+I was only a pawn in his ambitious schemes.	Я був лише пішаком у його амбітних задумах.
+It looks like his goals to engage in the study were similar to your own goals to participate.	Схоже, його мета в дослідженні була схожа на твою мету участі в ньому.
+While you are a victim of his schemes, it is hard to justify what you have done... But	Хоч ти й жертва його задумів, важко виправдати те, що ти зробив... Але
+the way you are imprisoned here seems like you are paying for your actions.	те, що тебе ув'язнено тут, схоже на розплату за твої вчинки.
+Please... don't share this story with Wuhari.	Будь ласка... не розповідай цю історію Wuhari.
+I implore you.	Благаю тебе.
+Alright, I will act as though I have never made it here.	Гаразд, поводитимусь так, ніби ніколи сюди не приходив.
+Thank you... I am indebted to you...	Дякую... Я твій боржник...
+Whoa! Hey!	Ого! Агов!
+Would you please stop appearing out of nowhere?	Можеш перестати з'являтися нізвідки?
+I'm a fragile, sensitive being!	Я тендітна, чутлива істота!
+What's going on! You shocked me!	Що відбувається! Ти мене налякав!
+What are you trying to do to me?	Що ти намагаєшся зі мною зробити?
+Um, about Wuhuru...	Е-е, про Wuhuru...
+Oh, I was shocked for no reason.	О, я злякалася даремно.
+About Wuhuru... Well, I don't really know the messy details...	Про Wuhuru... Що ж, я не знаю всіх брудних подробиць...
+I don't know how a guy who lived so peacefully all his life became like that.	Не знаю, як хлопець, що все життя прожив так мирно, став таким.
+Come to think of it, on the day that it happened, I heard a ^0000cdreally loud scream^000000...	Якщо подумати, того дня, коли це сталося, я чула ^0000cdдуже гучний крик^000000...
+Many in the village were too scared to go out for awhile after hearing that.	Почувши його, багато хто в селищі якийсь час боявся виходити надвір.
+And not too long after, many people from the palace came over and took Wuhuru away.	А невдовзі прийшло багато людей із палацу й забрали Wuhuru.
+For me, it was the first time I got out of the house in a while so all I saw was Wuhuru being captured.	Я тоді вперше за довгий час вийшла з дому, тож бачила лише, як Wuhuru схопили.
+But Wuhuru's appearance at the time... his appearance...	Але вигляд Wuhuru тоді... його вигляд...
+Anyways, ^0000cdGoatie^000000 was also there with me, so ask him too.	Хай там як, ^0000cdGoatie^000000 теж був зі мною, тож спитай і його.
+He's really sharp with these kind of things so he might remember more.	Він дуже кмітливий у таких речах, тож, може, пам'ятає більше.
+I came after talking with Masione...	Я прийшов після розмови з Masione...
+Masione sent you? What's the problem?	Тебе прислала Masione? Що сталося?
+I wanted to ask you about Wuhuru.	Я хотів спитати тебе про Wuhuru.
+Oh, you came for Wuhuru. But I don't know much either...	О, ти прийшов через Wuhuru. Але я теж небагато знаю...
+Ah! I just remembered seeing Wuhuru right before that happened!	А! Я щойно згадав, що бачив Wuhuru просто перед тим, як це сталося!
+He came by with some ^0000cdstranger^000000...	Він приходив із якимось ^0000cdнезнайомцем^000000...
+At any rate, in all my days knowing Wuhuru, it's the first time I've seen him so happy.	Хай там як, за всі дні, що я знаю Wuhuru, я вперше бачив його таким щасливим.
+When I asked him why he was so happy, he showed me some ^0000cdpieces of paper^000000 and told me that he was going to look great soon...	Коли я спитав, чого він такий щасливий, він показав мені якісь ^0000cdпапірці^000000 і сказав, що скоро чудово виглядатиме...
+And the guy next to him would hint at him to keep quiet...	А хлопець поруч натякав йому мовчати...
+Well, I was a bit concerned, but seeing him so happy, I couldn't say anything.	Що ж, я трохи хвилювався, але, бачачи його таким щасливим, нічого не міг сказати.
+And it was after that when the big accident occurred.	А після цього сталася велика біда.
+What was the piece of paper?	Що то був за папірець?
+That thing? Hmm, I don't know. I was too far to tell...	Той? Хм, не знаю. Я був надто далеко, щоб розгледіти...
+That's right, why don't you go see my ^0000cdhusband^000000. He was pretty close to Wuhuru so he might know more.	Точно, чому б тобі не піти до мого ^0000cdчоловіка^000000. Він був досить близький із Wuhuru, тож, може, знає більше.
+Did you want to know about something else?	Ти хотів дізнатися ще щось?
+I want to hear about the high-level Laphine who Wuhuru was working with.	Хочу почути про Laphine високого рівня, з яким працював Wuhuru.
+Oh the high-level Laphine...? Yes~ I remember!	О, Laphine високого рівня...? Так~ пам'ятаю!
+The stranger who came by with Wuhuru was a high-level Laphine. Are you talking about him?	Незнайомець, що приходив із Wuhuru, був Laphine високого рівня. Ти про нього?
+If you are talking about him, he quietly left the place after staying with Wuhuru for a bit.	Якщо про нього, то він, трохи побувши з Wuhuru, тихенько пішов.
+After that, Wuhuru would just spend his days in his Yai.	Після цього Wuhuru цілими днями сидів у своєму Yai.
+But that Laphine, ^0000cdhe did have impressive, beautiful wings that made him seem very elegant, but his gaze and something about him made him very suspicious^000000.	Але той Laphine, ^0000cdу нього справді були вражаючі гарні крила, що робили його дуже елегантним, але погляд і щось у ньому було дуже підозріле^000000.
+Do you remember anything else?	Пам'ятаєш ще щось?
+Hmm, come to think of it, ^0000cdPompe told me one day that he saw a terrible thing happening to a high-level Laphine in the land of blooming flowers^000000.	Хм, якщо подумати, ^0000cdPompe якось розповідав, що бачив, як із Laphine високого рівня сталося щось жахливе в краю квітучих квітів^000000.
+He did say that the Laphine that he saw at the time also had ^0000cdparticularly large and beautiful wings...^000000.	Він казав, що Laphine, якого він тоді бачив, теж мав ^0000cdособливо великі й гарні крила...^000000.
+Go see Pompe and check with him.	Іди до Pompe й перевір у нього.
+Have you ever been to the palace?	Ти колись бував у палаці?
+They say that it is so much more beautiful than our Yai's could ever be.	Кажуть, він набагато гарніший, ніж будь-коли могли б бути наші Yai.
+I guess people who have nothing can only dream.	Мабуть, ті, хто нічого не має, можуть лише мріяти.
+Do you need something from me?	Тобі щось від мене треба?
+I was wondering about the paper that Wuhuru was holding.	Мені цікаво про папірець, що тримав Wuhuru.
+Yeah, that's right. My wife told me that he was holding something like that, but I have no idea what that was.	Так, точно. Дружина казала, що він тримав щось таке, але я гадки не маю, що то було.
+But who would you be to look for such a thing?	Але хто ти такий, щоб таке шукати?
+Wuhari asked me a favor.	Мене попросив Wuhari.
+Oh really? Come to think of it, I forgot to tell this to Wuhari.	Справді? Якщо подумати, я забув сказати це Wuhari.
+Before Wuhuru was caputured away, Wuhuru's ^0000cdletter^000000 was placed on our window.	Перш ніж Wuhuru схопили, на нашому вікні лежав ^0000cdлист^000000 Wuhuru.
+He must have written it in preparation for his fate.	Мабуть, він написав його, готуючись до своєї долі.
+He asked me to deliver a sealed ^0000cddocument^000000 to his brother.	Він попросив передати братові запечатаний ^0000cdдокумент^000000.
+However!	Однак!
+We were so busy that we couldn't meet up with Wuhari even when we heard that he came back around here.	Ми були такі зайняті, що не зустрілися з Wuhari, навіть коли почули, що він повернувся сюди.
+Hmm, I wonder if that sealed document is the paper that my wife was talking about?	Хм, цікаво, чи той запечатаний документ — це папірець, про який казала дружина?
+Whatever is it, give this to Wuhari.	Хай там що, віддай це Wuhari.
+Let me see... Where did I put it...	Дай-но гляну... Куди ж я його поклав...
+I told myself that I'll keep it really safe, and that's why it's like this.	Я сказав собі, що берегтиму дуже надійно, ось тому так і вийшло.
+It's a bit wrinkled and stained, but it should be just fine to read.	Трохи пом'ятий і заплямований, але прочитати можна.
+Please help those poor kids.	Будь ласка, допоможи цим бідолашним дітям.
+I don't know how nice kids like them became like that...	Не знаю, як такі добрі діти стали такими...
+I know why you are here!	Я знаю, чого ти тут!
+You dropped this, didn't you?	Ти ж це впустив, так?
+Tsk tsk. How could a young one like you be so forgetful.	Тц-тц. Як такий молодий може бути таким забудькуватим.
+Do you need something else from me?	Тобі ще щось від мене треба?
+Who's the high-level Laphine?	Хто той Laphine високого рівня?
+A high-level laphine? Hmm? I'm not sure who that was.	Laphine високого рівня? Хм? Не певен, хто то був.
+I never saw him before. And that was also the last time I saw him.	Я ніколи раніше його не бачив. І більше теж не бачив.
+Why don't you go see my wife? She was with me.	Чому б тобі не піти до моєї дружини? Вона була зі мною.
