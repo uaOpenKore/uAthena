@@ -62171,3 +62171,903 @@ Eukran in Hugel, and ask	Эукрана в Hugel и спросите
 him where my Thierry might be.	его, где может быть мой Тьерри.
 Thank you again for your kindness. ^FFFFFF ^000000	Ещё раз спасибо за вашу доброту. ^FFFFFF ^000000
 ^3355FFEuslan is waiting for	^3355FFЭуслан ждёт
+you to bring her news from	вестей от её жениха
+her fiancee Thierry. You better	Тьерри. Тебе лучше вернуться
+go back to Hugel to find him.	в Hugel и найти его.
+Oh, you've returned!	О, вы вернулись!
+^333333*Cough*^000000 Were you able to	^333333*Кхе*^000000 Удалось ли вам
+speak to my brother and	поговорить с моим братом и
+find my fiancee Thierry?	найти моего жениха Тьерри?
+^333333You tell Euslan that you	^333333Ты рассказываешь Эуслан, что
+were able to find Thierry,	тебе удалось найти Тьерри
+and that he has managed to	и что он сумел
+procure some medicine for	достать для неё лекарство.
+her. You give Euslan the	Ты отдаёшь Эуслан
+medicine as Thierry requested.^000000	лекарство, как просил Тьерри.^000000
+*Sniff* I don't deserve	*Шмыг* Я не заслуживаю
+such a wonderful man. Why	такого замечательного мужчину. Зачем
+did that silly fool go through	этот дурачок пошёл на
+so much trouble for a useless	столько трудностей ради никчёмной
+woman like me. *Cough* I still^FFFFFF ^000000 don't understand it... I don't...	женщины, как я. *Кхе* Я до сих пор^FFFFFF ^000000 не понимаю... Не понимаю...
+Thank you so much for	Огромное спасибо за
+your help, adventurer, and	вашу помощь, искатель приключений, и
+for bringing me this medicine.	за то, что принесли это лекарство.
+I'll be waiting for Thierry to	Я буду ждать, пока Тьерри
+come back home, and do my	вернётся домой, и изо всех сил
+best to get better. ^333333*Cough*^000000	буду стараться поправиться. ^333333*Кхе*^000000
+I'll never forget what	Я никогда не забуду, что
+you've done for Thierry and	вы сделали для Тьерри и
+me. I'll always be praying for	для меня. Я всегда буду молиться за
+your safety in your adventures.	вашу безопасность в приключениях.
+^3355FFEuslan is still waiting	^3355FFЭуслан всё ещё ждёт,
+for her fiancee to return	пока жених вернётся
+home, but she appears	домой, но выглядит
+much more relieved and	гораздо спокойнее и
+relaxed than she used to be.^000000	расслабленнее, чем раньше.^000000
+play a game?	сыграть в игру?
+I want to meet the game coordinator.	Я хочу встретиться с ведущим игры.
+I'm sorry, but if he's on	Простите, но если он на
+duty, we can't really let you	дежурстве, мы не можем позволить вам
+meet him unless you come	встретиться с ним, если вы не придёте
+here to play a game. Our	сюда сыграть. Наши
+game coordinators tend	ведущие обычно
+to be pretty busy...	очень заняты...
+[Eukran]	[Эукран]
+Oh, weren't you just	О, разве вы только что
+in the bingo room?	не были в зале бинго?
+I hope you enjoyed	Надеюсь, вам понравилась
+the game. Now, can	игра. Чем могу
+I help you with anything?	вам помочь?
+Talk about Euslan	Поговорить об Эуслан
+^3355FFYou tell Eukran about his	^3355FFТы рассказываешь Эукрану о
+sister's illness, and that	болезни его сестры и о том, что
+she has sent you to search	она послала тебя искать
+for her fiancee Thierry.^000000	её жениха Тьерри.^000000
+*Sob* I had no idea	*Всхлип* Я понятия не имел,
+that my sister Euslan	что моя сестра Эуслан
+was so sick! No wonder	так тяжело больна! Неудивительно,
+Thierry looked so depressed	что Тьерри был такой подавленный,
+the last time I saw him. Why	когда я видел его в последний раз. Почему
+didn't he tell me anything?	он мне ничего не сказал?
+You see, Thierry passed by	Понимаете, Тьерри проходил
+here about a month ago, and	здесь примерно месяц назад и
+told me that he had to visit	сказал, что должен посетить
+the Odin Shrine. I wasn't	Odin Shrine. Тогда я не был
+sure then, but now I think	уверен, но теперь думаю, что
+he's trying to help my sister.	он пытается помочь моей сестре.
+there that can help my	там, что может помочь моей
+sister recover. Why else	сестре поправиться. Иначе зачем
+would Thierry go to such a	Тьерри идти в такое
+dangerous place? No one goes^FFFFFF ^000000 to the Odin Shrine for no reason.	опасное место? Никто не ходит^FFFFFF ^000000 в Odin Shrine без причины.
+^3355FFYou can hear two	^3355FFТы слышишь, как двое
+people talking to	людей разговаривают
+each other a short	между собой
+distance away.^000000	неподалёку.^000000
+You sure your research	Ты уверен, что твоё исследование
+is progressing? I haven't	продвигается? Я не видел
+seen anything that even	ничего, что хоть немного
+resembles real results!	походило бы на настоящие результаты!
+I'm telling you, this isn't	Говорю тебе, это не
+like the last project. There's	как прошлый проект. Иначе
+no other way around it, it's	никак, на это
+going to take some time.	понадобится время.
+You just have to be patient...	Тебе просто нужно потерпеть...
+Fine. That's fine by me.	Ладно. Меня это устраивает.
+But what about your fiancee?	А как же твоя невеста?
+I know she's near death's door:	Я знаю, что она на пороге смерти:
+can you really afford to wait	можешь ли ты правда позволить себе
+this long? Think about it.	так долго ждать? Подумай об этом.
+Just finish this as	Просто закончи это
+soon as you can. For	как можно скорее. Ради
+your fiancee's sake.	твоей невесты.
+And your own sake.	И ради себя самого.
+Catch my meaning?	Понимаешь, о чём я?
+...I understand.	...Понимаю.
+^3355FFYou hear the sound of	^3355FFТы слышишь звук
+footsteps steadily becoming	шагов, которые становятся всё
+fainter and fainter. One of the	тише и тише. Один из
+men must be walking away.^000000	мужчин, наверное, уходит.^000000
+Hm? Oh, an adventurer.	Хм? О, искатель приключений.
+There's more and more	Всё больше вас
+of you coming to visit this	приходит в этот
+Odin Shrine nowadays.	Odin Shrine в последнее время.
+Mr. Thierry?	Господин Тьерри?
+[Thierry]	[Тьерри]
+H-how do you	О-откуда вы
+Do I know you	Мы где-то
+from somewhere?	встречались?
+Tell him about Euslan	Рассказать ему об Эуслан
+Oh, Euslan sent you to me?	О, вас прислала ко мне Эуслан?
+I'm so sorry that you had to	Мне так жаль, что вам пришлось
+go through so much trouble.	пройти через столько трудностей.
+Still, I'm glad to hear from her. Please let her know that I'm	И всё же я рад весточке от неё. Пожалуйста, передайте ей, что я
+coming home soon, would you?	скоро вернусь домой, ладно?
+Well, um, I'm sorry.	Ну, э-э, простите.
+I can't really go into the	Я не могу рассказывать
+details, but I'm doing this	подробностей, но я делаю эту
+work to find a cure for	работу, чтобы найти лекарство от
+Euslan's disease. It's not	болезни Эуслан. Её не
+curable by modern medicine...	лечит современная медицина...
+I can't tell you more	Больше я не могу
+than that. Please just	вам сказать. Пожалуйста, просто
+trust me on this. In the	поверьте мне. А тем
+meantime, would you tell	временем не скажете ли
+Euslan that I should be	Эуслан, что я должен
+coming home very soon?	очень скоро вернуться домой?
+Oh, I thought you	О, я думал, вы
+already left Odin Shrine.	уже ушли из Odin Shrine.
+You don't have anything 	Вам ведь больше нечего
+else to tell me, do you?	мне сказать, правда?
+Warn Thierry about Suspicious Men	Предупредить Тьерри о подозрительных мужчинах
+What?! It's just what	Что?! Именно так, как
+I thought! They were just	я и думал! Они всё это время
+using me this whole time...!	меня использовали...!
+Still, I can't leave this	И всё же я пока не могу уйти
+place just yet... I can't...	отсюда... Не могу...
+I guess it all started when	Наверное, всё началось, когда
+Euslan contracted that weird	Эуслан подхватила ту странную
+disease. None of the doctors	болезнь. Ни один врач
+knew what it was, none of them	не знал, что это, ни один
+could do anything about it.	не мог ничего поделать.
+It was totally devastating...	Это было страшным ударом...
+Finally, I took her to see	В конце концов я отвёз её к
+Mawong, who told us that he	Мавонгу, который сказал нам, что
+actually met someone that had	правда встречал человека с
+that disease, and that there	этой болезнью и что есть
+was a way for me to cure it.	способ её вылечить.
+I had to take my chances...	Я должен был рискнуть...
+Mawong told me that the cure	Мавонг сказал мне, что лекарство
+was somewhere near the Odin	где-то поблизости от Odin
+Shrine in Hugel. As you already	Shrine в Hugel. Как вы уже
+know, this place is incredibly	знаете, это место невероятно
+dangerous. But I don't care.	опасное. Но мне всё равно.
+I'll do anything for Euslan.	Я сделаю для Эуслан что угодно.
+Of course, I only told Euslan	Конечно, Эуслан я сказал лишь,
+that I'd be looking around the	что буду искать в
+Schwaltzvalt Republic... If she	Республике Schwartzvald... Если бы она
+knew I was at the Odin Shrine,	знала, что я в Odin Shrine,
+she'd worry too much about me.	то слишком бы за меня волновалась.
+Once I got here, I didn't	Когда я прибыл сюда, то не
+know what to do, or what I was	знал, что делать и что я
+even looking for. Then, I ran	вообще ищу. А потом я
+into these strange men, and	наткнулся на этих странных мужчин и
+told them my story out of my	от отчаяния рассказал им
+frustration over my situation.	свою историю.
+It seemed like a miracle	Это казалось чудом,
+when they said that they knew	когда они сказали, что знают,
+how to cure Euslan. They told	как вылечить Эуслан. Они сказали,
+me that they were a research	что они исследовательская
+team working on a project	группа, которая работает над проектом,
+related to my dilemna.	связанным с моей бедой.
+I didn't even think twice	Я даже не задумался
+about it: I immediately	над этим: я сразу
+accepted their offer to	принял их предложение
+join them. I did whatever	присоединиться. Я проводил все
+research they asked while	исследования, которые они просили,
+I searched for Euslan's cure...	пока искал лекарство для Эуслан...
+Later, I overheard them	Позже я подслушал их
+talking, and I learned that	разговор и узнал, что
+they were really Rekenber	на самом деле они агенты Корпорации
+Corporation agents. Their	Rekenber. Их
+project had nothing to do	проект не имел ничего общего
+with medicine or my Euslan...	ни с медициной, ни с моей Эуслан...
+Their true goal is to improve	Их настоящая цель — усовершенствовать
+their guardian technology by	технологию guardian,
+finding the remains of some	найдя останки какого-то
+giant beneath the Odin Shrine.	великана под Odin Shrine.
+Still, working with them gave	И всё же работа с ними дала
+me access to so many resources.	мне доступ к стольким ресурсам.
+I've actually been able to	Мне правда удалось
+find a cure for Euslan's	найти лекарство от болезни Эуслан
+illness through my research	благодаря исследованиям
+with those men, so I can't	с теми людьми, так что я не могу
+quit now. I still need to make	бросить сейчас. Мне ещё нужно сделать
+that medicine for Euslan!	то лекарство для Эуслан!
+So, behind their backs, I've	Так что втайне от них я
+been using their guardians to	использовал их guardian, чтобы
+gather the ingredients needed	собирать ингредиенты, нужные
+for my fiancee's medicine. But	для лекарства моей невесты. Но
+if they're planning to get rid of^FFFFFF ^000000 me, I've just run out of time.	если они собираются от меня избавиться,^FFFFFF ^000000 моё время только что истекло.
+It doesn't matter what	Неважно, что
+happens to me, but I must	случится со мной, но я должен
+save Euslan. I only need	спасти Эуслан. Мне нужны лишь
+^FF00005 Runes of the Darkness^000000 to	^FF00005 Rune of the Darkness^000000, чтобы
+finish that medicine. Please	закончить то лекарство. Пожалуйста,
+help me get them, adventurer...	помогите мне их достать, искатель приключений...
+You're the only one I can	Вы единственный, кому я могу
+trust to save Euslan. In the	доверить спасение Эуслан. А тем
+meantime, I'll be hiding from	временем я буду прятаться от
+those men right over here.	тех людей вот здесь.
+If they get me, I'll never be	Если они меня схватят, я никогда не
+able to make the medicine!	смогу сделать лекарство!
+I understand that gathering	Я понимаю, что собирать
+materials here in the Odin	материалы здесь, в Odin
+Shrine is difficult, but try to	Shrine, трудно, но постарайтесь
+get me ^3355FF5 Runes of the Darkness^000000	достать мне ^3355FF5 Rune of the Darkness^000000
+as soon as you can. My Euslan	как можно скорее. Моей Эуслан
+really needs that medicine...	очень нужно это лекарство...
+Oh! You really brought me	О! Вы правда принесли мне
+the Runes of the Darkness!	Rune of the Darkness!
+I can finally make the medicine	Наконец я могу сделать лекарство,
+that will save my dear Euslan.	которое спасёт мою милую Эуслан.
+I... I can't thank you enough	Я... Я не могу отблагодарить вас
+for this. I'm so happy...	за это. Я так счастлив...
+Please give me a moment:	Пожалуйста, дайте мне минутку:
+I want to make this right	я хочу сделать это
+away. Let's see, ah, here	немедленно. Так, ага, вот
+are my research notes...	мои исследовательские заметки...
+It's finally done. This	Наконец готово. Это
+medicine will cure Euslan.	лекарство вылечит Эуслан.
+If you'd do one last thing	Если сделаете для меня
+for me, please bring this to	последнее, пожалуйста, отнесите это
+her. I've got to sneak away	ей. Мне придётся сбежать
+later after things calm down.	позже, когда всё утихнет.
+I want to see her as soon	Я хочу увидеть её
+as I can, but I have to wait	как можно скорее, но должен ждать,
+until those Rekenber agents	пока агенты Rekenber
+stop searching for me. And let	не перестанут меня искать. И
+Eslan know I'll come home soon.	передайте Эуслан, что я скоро вернусь.
+^3355FFYou received the	^3355FFТы получил
+medicine that Thierry	лекарство, которое Тьерри
+has made to give to Euslan.^000000	сделал для Эуслан.^000000
+Please give that	Пожалуйста, отдайте это
+medicine to Euslan as	лекарство Эуслан
+soon as you can: her life	как можно скорее: от него зависит её
+depends on it. Please let	жизнь. Пожалуйста,
+her know that I'm coming	передайте ей, что я вернусь
+home as soon as I can.	домой, как только смогу.
+I'm sorry, Euslan...	Прости, Эуслан...
+Please just wait for	Пожалуйста, подожди
+me a little while longer.	меня ещё немного.
+I swear I'll come home to you!	Клянусь, я вернусь к тебе!
+^3355FFYou hear the voice of	^3355FFТы слышишь голос
+the suspicious man that	подозрительного мужчины, который
+was speaking to Thierry	разговаривал с Тьерри
+a little while ago. You	немного раньше. Ты
+carefully listen to what	внимательно слушаешь, что
+he is saying...^000000	он говорит...^000000
+Thierry seems to have	Похоже, Тьерри
+caught on to what we're	догадался, чем мы
+really up to. I think that's why^FFFFFF ^000000 he's slowing down on his	на самом деле занимаемся. Думаю, поэтому^FFFFFF ^000000 он и тормозит
+research. We better get rid	исследования. Лучше избавиться
+of him before it's too late.	от него, пока не поздно.
+[Very Suspicious Man]	[Очень подозрительный мужчина]
+Sure. Just let me	Конечно. Просто дай
+know when you	знать, когда ты
+want him dead.	захочешь его смерти.
+Then I'll kill him.	Тогда я его убью.
+^3355FFThis isn't good!	^3355FFЭто плохо!
+Thierry's in danger, so	Тьерри в опасности, так что
+you better go tell him	тебе лучше немедленно
+about this right now!^000000	ему об этом рассказать!^000000
+[Kurupe]	[Куруп]
+Could Burupu be hiding	Неужели Бурупу снова
+from me again? He's been	от меня прячется? Он всё
+wanting to ditch work more	чаще хочет прогулять работу,
+and more ever since he wanted	с тех пор как захотел
+to become a Swordman. If only	стать Swordman. Если бы только
+I could hire someone else...	я могла нанять кого-то другого...
+Unfortunately, he's the	К сожалению, он
+only one I can find that	единственный, кого я нашла,
+can actually milk my cow,	кто правда умеет доить мою корову
+Booboo! If you can find	Бубу! Если найдёте
+Burupu for me, I'll be sure	мне Бурупу, я непременно
+to pay you for your effort.	заплачу вам за старания.
+Thank you, you're a	Спасибо, вы меня
+lifesaver! I need to get the	спасаете! Мне нужно доставить
+milk delivered by tomorrow,	молоко к завтрашнему дню,
+so I really need Burupu back!	так что мне очень нужен Бурупу!
+You should be able to find him	Вы должны найти его
+somewhere just outside of town.	где-то прямо за городом.
+If I can't find	Если я не найду
+Burupu, then there's no	Бурупу, то никак
+way I'd be able to deliver	не смогу доставить
+the milk orders by tomorrow!	заказы молока к завтрашнему дню!
+Great, what am I gonna do?	Отлично, и что мне делать?
+Burupu, I need you	Бурупу, мне нужно,
+to come to work! Maybe	чтобы ты пришёл на работу! Может,
+you can find him practicing	вы найдёте, как он тренируется
+with his sword right outside	с мечом прямо за
+of town. I hope you can find	городом. Надеюсь, вы найдёте
+that lazy guy for me...	мне этого лентяя...
+Burupu is making demands?!	Бурупу выдвигает требования?!
+I guess I don't have a choice.	Похоже, выбора у меня нет.
+You wouldn't happen to know	Вы, случайно, не знаете,
+how much Rapiers cost, do you?	сколько стоят Rapier?
+Why does Burupu want to become	Почему Бурупу так хочет стать
+a Swordman so much, huh?	Swordman, а?
+Oh, you're going to	О, вы поможете
+help me milk the cow?	мне подоить корову?
+Great, great, thanks so	Отлично, отлично, огромное
+much! Please milk Booboo	спасибо! Пожалуйста, подоите Бубу
+right away, and get me	немедленно и принесите мне
+some delicious milk~	вкусного молока~
+Hmm, how about this?	Хм, а как насчёт такого?
+If you can actually milk	Если вам правда удастся подоить
+Booboo the cow, then I'll	корову Бубу, я
+give you some food. Does	дам вам еды. Это
+that sound fair? Anyway,	справедливо? Как бы то ни было,
+please get to work soon~	пожалуйста, принимайтесь за работу~
+Great! Now that you've	Отлично! Теперь, когда вы
+milked Booboo, I can go	подоили Бубу, я могу
+and make my deliveries	завтра развезти
+tomorrow! Here's a little	заказы! Вот немного
+something to eat as my way	еды в знак того,
+of saying, ''Thanks a lot~''	что я говорю: «Огромное спасибо~»
+Wait a minute!	Минутку!
+Currently you are carrying	Сейчас вы несёте
+Please come back again	Пожалуйста, вернитесь
+after you store some items into kafra storage.	после того, как положите часть вещей в хранилище Kafra.
+I always need	Мне всегда нужен
+someone to help me	кто-то, кто поможет
+milk Booboo, especially	доить Бубу, особенно
+when Burupu doesn't feel	когда Бурупу не хочет
+like doing it, so please come	этого делать, так что заходите
+by and help me when you can~	и помогайте, когда сможете~
+Oh, it's you again!	О, это снова вы!
+Did you want to help me	Хотели мне помочь
+out by milking Booboo the	и подоить корову
+cow? I can always use a	Бубу? Мне всегда пригодится
+dependable person like you.	такой надёжный человек, как вы.
+Sure, I'll milk Booboo.	Конечно, я подою Бубу.
+What'll pay me this time?	Что вы заплатите в этот раз?
+Nah, just dropping by.	Нет, просто зашёл.
+Great, great! If you want	Отлично, отлично! Если хотите
+to milk Booboo, first tell	подоить Бубу, сначала скажите
+Burupu that he doesn't need	Бурупу, что ему не нужно
+to come in today, and then	сегодня приходить, а потом
+come back to me. Then, I'll	вернитесь ко мне. Тогда я
+let you milk Booboo the cow.	позволю вам подоить корову Бубу.
+Milk Booboo for me this	Подоите мне Бубу в этот
+time, and I'll randomly	раз, и я случайно
+choose one of the following	выберу один из этих
+sets of rewards to give you.	наборов наград.
+1 set of 5 Milk,	1 набор из 5 Milk,
+1 set of 3 Honey,	1 набор из 3 Honey,
+1 set of 5 Orange Potions,	1 набор из 5 Orange Potion,
+1 set of Yellow Potions, or	1 набор Yellow Potion или
+1 Bundle of Food. Hmmm...	1 Bundle of Food. Хм...
+That sounds fair, right?	Это ведь справедливо, правда?
+Ahahahah, it's good	Ха-ха-ха, рада
+to see you! Now, don't	вас видеть! Так что не
+be a stranger, alright?	пропадайте, ладно?
+Burupu could learn a	Бурупу мог бы кое-чему
+couple things from you...	у вас научиться...
+For now, go talk	А пока что поговорите
+to Burupu and let him	с Бурупу и скажите
+know that he doesn't need	ему, что сегодня не нужно
+to come into work today~	приходить на работу~
+Ah, you spoke to	А, вы уже поговорили с
+Burupu already? Good,	Бурупу? Хорошо,
+now would you please	а теперь не подоите ли
+milk Booboo the cow?	корову Бубу?
+Thanks once again~	Ещё раз спасибо~
+Please go and milk	Пожалуйста, идите и подоите
+Booboo the cow as	корову Бубу
+soon as you can, okay?	как можно скорее, ладно?
+Ah, you've done a good	А, вы хорошо
+job of milking Booboo the	справились с дойкой коровы
+cow for me. Let's see, let's	Бубу. Так, посмотрим,
+see, what would be good to	посмотрим, что бы вам
+give you as payment. Hmm...	дать в награду. Хм...
+some Milk? It's only	Немного Milk? Это вполне
+fitting, after all. Besides,	уместно. К тому же
+it's really good for you!	это очень полезно!
+Thanks again for your help~	Ещё раз спасибо за помощь~
+You like Orange Potions,	Вы ведь любите Orange Potion,
+right? Come on, you looove	правда? Да ладно, вы обожаете
+Orange Potions! Here, you can	Orange Potion! Вот,
+have a bunch as my way of saying thanks for milking Booboo the cow~	возьмите целую кучу в знак благодарности за дойку коровы Бубу~
+Oooh, I could give you	О-о, я могла бы дать вам
+some Yellow Potions, Yes,	немного Yellow Potion. Да,
+that's a good idea. Please	это хорошая идея. Пожалуйста,
+take these Yellow Potions	возьмите эти Yellow Potion
+as a token of my gratitude	в знак моей благодарности
+for milking old Booboo.	за дойку старой Бубу.
+Hey, why don't you	Эй, почему бы вам не
+take some fresh Honey?	взять свежего Honey?
+Yes, it's sweet, delicious,	Да, он сладкий, вкусный,
+it's everything you could	это всё, чего только
+ever want! Thanks for	можно желать! Спасибо, что
+milking Booboo for me~	подоили мне Бубу~
+Here, why don't you	Вот, почему бы вам не
+have some of this really	взять этой очень
+delicious food? I don't	вкусной еды? Я не
+remember what I packed in	помню, что я сюда положила,
+here, but I'm sure it tastes	но уверена, что оно вкусное
+good, and it's good for you~	и полезное~
+Aww, nuts...!	Ох, чёрт...!
+I've got so many	У меня столько
+Milk deliveries to do	доставок Milk
+tomorrow, but what can	завтра, но что я
+I do without any Milk?!	могу сделать без Milk?!
+Oh no, what am I gonna	Ой, нет, что же мне
+do?! I need to deliver the	делать?! Мне завтра нужно доставить
+milk tomorrow, but Burupu	молоко, а Бурупу
+still hasn't arrived yet!	до сих пор не пришёл!
+When is he coming	Когда же он придёт
+to work? Burupu,	на работу? Бурупу,
+where are you?!	где ты?!
+Why hasn't Burupu	Почему Бурупу
+arrived yet? If he	до сих пор не пришёл? Если он
+doesn't come soon,	не придёт в ближайшее время,
+how will I get the milk	как я доставлю молоко
+delivered by tomorrow?	к завтрашнему дню?
+[Burupu]	[Бурупу]
+What? Kurupe wants me	Что? Куруп снова хочет,
+to come in to work again?	чтобы я пришёл на работу?
+Man, does it look like I want	Слушай, разве похоже, что я хочу
+to milk Booboo all my life?	доить Бубу всю жизнь?
+Forget that, I'm gonna be	Да ну его, я стану
+a Swordman! Tally-hoooe!	Swordman! Вперё-ё-ёд!
+Yeah, ever since that	Да, с тех пор как тот
+Airship landed in our	воздушный корабль приземлился в
+town, and I saw all those	нашем городке и я увидел всех тех
+Swordmen, I knew it'd be	Swordman, я знал, что это
+my destiny! Forget ranching,^FFFFFF ^000000 I'm gonna wield a frickin' sword!	моя судьба! Долой ферму,^FFFFFF ^000000 я буду орудовать чёртовым мечом!
+Hey, that equipment of	Эй, это твоё снаряжение
+yours looks plenty expensive.	выглядит очень дорогим.
+I think I'll need something	Думаю, мне понадобится что-то
+like that if I wanna become	такое, если я хочу стать
+a Swordman. Hey, I know	Swordman. Эй, я знаю,
+how we can help each other~	как мы можем помочь друг другу~
+I'll help you with milking	Я помогу тебе с дойкой
+Booboo the cow if you can get	коровы Бубу, если достанешь
+me some proper Swordman	мне настоящее снаряжение
+equipment. Let's see... Why not	Swordman. Посмотрим... Может,
+give me 1 Rapier with 2 Slots?^FFFFFF ^000000 That's not too much to ask, right?	дашь мне 1 Rapier с 2 слотами?^FFFFFF ^000000 Это ведь не слишком много, правда?
+Whoa, that's too much!	Ого, это уже слишком!
+I'm glad you agree~	Рад, что ты согласен~
+Okay then, try to bring	Ладно, тогда постарайся
+me a Rapier with 2 Slots	принести мне Rapier с 2 слотами
+as soon as you can! I can't	как можно скорее! Не могу
+wait to start training with it!	дождаться, когда начну с ним тренироваться!
+You think so...?	Ты так думаешь...?
+Well, it's the only	Что ж, это единственная
+thing I can think of	вещь, которую я могу придумать,
+that I really want...	которую я правда хочу...
+Hey, weren't you	Эй, разве ты не
+supposed to bring me	должен был принести мне
+a Rapier with 2 Slots?	Rapier с 2 слотами?
+If you want me to milk	Если хочешь, чтобы я доил
+Booboo the cow, then keep	корову Бубу, то выполняй
+your end of our bargain~	свою часть уговора~
+Oh, wow...!	О, ого...!
+That's such a beautiful	Какой красивый
+Rapier! Look, it's got	Rapier! Смотри, у него
+2 Slots and everything!	2 слота и всё такое!
+I'm gonna start training	Я начну тренироваться
+with it right now!	с ним прямо сейчас!
+Screw milking that dumb cow!	К чёрту дойку этой глупой коровы!
+Still, a Swordman is supposed	Хотя Swordman должен
+to keep his promises, huh?	держать обещания, а?
+Okay then, how about this?	Ладно, а как насчёт такого?
+I hid my secret instructions	Я спрятал свою тайную инструкцию
+for milking Booboo the cow	по дойке коровы Бубу
+under the ground just northeast	в земле прямо к северо-востоку
+of her. Read them carefully, and^FFFFFF ^000000 you should be able to milk her	от неё. Внимательно прочитай её, и^FFFFFF ^000000 ты сможешь подоить её
+yourself. You can do it, right?	сам. Ты ведь справишься, правда?
+Anyway, don't forget	Как бы то ни было, не забудь
+to find and read those	найти и прочитать ту
+instructions. Oh, and	инструкцию. О, и
+thanks again for the Rapier~	ещё раз спасибо за Rapier~
+Hmm? You wanna milk	Хм? Хочешь подоить
+Booboo today? Great,	Бубу сегодня? Отлично,
+that means I've got more	значит, у меня больше
+time to work on my fencing.	времени на фехтование.
+All right, now I can focus	Ладно, теперь я могу
+completely on my training!	полностью сосредоточиться на тренировках!
+I'm gonna become the	Я стану
+best Swordman in the	лучшим Swordman
+world! But first, I gotta	в мире! Но сначала нужно
+learn how to use this thing!	научиться пользоваться этой штукой!
+Heeeeee-YAH! How's that? That^FFFFFF ^000000 was almost a Magnum Break, right?	Хе-е-е-е-ЭЙ! Ну как? Это^FFFFFF ^000000 был почти Magnum Break, правда?
+Heeeyah!	Хе-е-ей!
+Yaaaaaaaah!	Я-а-а-а-а-а-а!
+Wh-whooooooosh!	Ш-ш-ш-у-у-ух!
+Crap! Why do I have	Чёрт! Почему у меня
+to have such a crappy	такой паршивый
+sword?! I mean, I'm getting	меч?! Мне уже
+tired of making all my own	надоело самому делать все
+whooshing sounds and effects.	эти свисты и эффекты.
+Yeeeeeeeyoooop!	И-и-и-и-и-йо-о-оп!
+^3355FFYou've found a small^000000	^3355FFТы нашёл на земле^000000
+^3355FFnotebook on the ground.^000000	^3355FFмаленькую записную книжку.^000000
+^804000This small notebook^000000	^804000Эта маленькая записная книжка^000000
+^804000contains Burupu's detailed^000000	^804000содержит подробную инструкцию^000000
+^804000instructions for milking^000000	^804000Бурупу по дойке^000000
+^804000Booboo the cow. Although^000000	^804000коровы Бубу. Хотя^000000
+^804000it is written by hand, it^000000	^804000она написана от руки, она^000000
+^804000is very well organized.^000000	^804000очень хорошо упорядочена.^000000
+[Table of Contents]	[Содержание]
+Chapter 1: How to Milk Booboo	Глава 1: Как доить Бубу
+Chapter 2: How to Treat Booboo	Глава 2: Как обращаться с Бубу
+Chapter 3: Before You Begin	Глава 3: Прежде чем начать
+Chapter 1	Глава 1
+Chapter 2	Глава 2
+Chapter 3	Глава 3
+[Chapter 1]	[Глава 1]
+Booboo is a very emotionally	Бубу — очень эмоционально
+sensitive cow that expresses	чувствительная корова, которая выражает
+herself through the power of	себя силой
+song. You must listen to her	песни. Ты должен слушать её
+song, determine how she feels,	песню, определить, как она себя чувствует,
+and then comb her just right.	а потом расчесать её как следует.
+Basically, depending on	В общем, в зависимости от
+how Booboo feels, you must	того, как чувствует себя Бубу, ты должен
+give her the number of brush	провести щёткой столько
+strokes that correspond to	раз, сколько соответствует
+her song. I'll explain more	её песне. Подробнее об этом
+about that in Chapter 2.	в Главе 2.
+[Chapter 2 Contents]	[Содержание Главы 2]
+Part 1: How to Respond to	Часть 1: Как реагировать на
+Booboo the Cow's Feelings	чувства коровы Бубу
+Part 2: Booboo's Songs	Часть 2: Песни Бубу
+Part 1	Часть 1
+Part 2	Часть 2
+[Chapter 2, Part 1]	[Глава 2, Часть 1]
+Booboo the Cow usually	Корова Бубу обычно
+expresses five different	выражает пять разных
+feelings through her songs:	чувств в своих песнях:
+these are joy, sadness, anger,	это радость, грусть, гнев,
+love, and neutral contentment.	любовь и спокойное довольство.
+^800080She is so happy^000000!	^800080Она так счастлива^000000!
+When Booboo the Cow	Когда корова Бубу
+feels joy, then you go	радуется, тогда
+ahead and brush her	расчеши ей
+hair 3 times before	шерсть 3 раза, прежде чем
+you can milk her.	её доить.
+^800080 3 times^000000.	^800080 3 раза^000000.
+^800080She is as usual^000000.	^800080Она как обычно^000000.
+When she feels so-so, you need to	Когда ей так себе, тебе нужно
+comb her hair ^800080 5 times^000000.	расчесать ей шерсть ^800080 5 раз^000000.
+If Booboo the cow feels	Если корове Бубу
+sad, then you need to make	грустно, нужно, чтобы
+her feel more loved. How	она почувствовала больше любви. Как
+do you do this? Just brush	это сделать? Просто расчеши
+her hair at least 10 times.	ей шерсть не меньше 10 раз.
+Now, remember that when	А теперь помни, что когда
+Booboo the cow is angry,	корова Бубу сердится,
+you shouldn't touch her	её нельзя трогать
+at all. Just say, ''No!'' to	вообще. Просто скажи «Нет!»
+brushing her hair, okay?	расчёсыванию, ладно?
+If you happen to see	Если вдруг увидишь,
+Booboo the cow in love,	что корова Бубу влюблена,
+then just brush her hair	то просто расчеши её
+once. Just look for the	один раз. Просто ищи
+hearts, and you'll know	сердечки, и будешь знать,
+that she's in love, okay?	что она влюблена, ладно?
+Whenever Booboo the	Каждый раз, когда корова
+cow is just feeling	Бубу просто испытывает
+neutral contentment,	спокойное довольство,
+then just brush her	просто расчеши её
+5 times. That's all~	5 раз. Вот и всё~
+[Chapter 2, Part 2]	[Глава 2, Часть 2]
+Booboo the cow will	Корова Бубу
+always sing this song.	всегда поёт эту песню.
+Keep these sounds in	Запомни эти звуки,
+mind when she sings them...	когда она их поёт...
+^ff0000Brr~ Brrbrr~ Boobooboo~^000000	^ff0000Brr~ Brrbrr~ Boobooboo~^000000
+^0000ffBrrrrrr~ Booboo~ Boorrboo~^000000	^0000ffBrrrrrr~ Booboo~ Boorrboo~^000000
+^ff0000Booruboorubrr~ Rrrrboo~^000000	^ff0000Booruboorubrr~ Rrrrboo~^000000
+^0000ffRrrr~ Booboorrrr~ Boobooru~^000000	^0000ffRrrr~ Booboorrrr~ Boobooru~^000000
+^ff0000Boobooboo~ Rururu~ Booruboorub~^000000	^ff0000Boobooboo~ Rururu~ Booruboorub~^000000
+^0000ffBoo! B! Boo~^000000	^0000ffBoo! B! Boo~^000000
+When you try to milk	Когда попробуешь подоить
+Booboo, she will sing this	Бубу, она споёт эту
+song with a slight difference.	песню немного иначе.
+Look for the difference in	Найди отличие в
+Booboo's song, and then	песне Бубу, а потом
+hum the correvt word to her.	напой ей правильное слово.
+[Chapter 3]	[Глава 3]
+If you want to milk	Если хочешь подоить
+Booboo the cow, you	корову Бубу, ты
+must first get permission	должен сначала получить разрешение
+from Kurupe. You will also	от Куруп. Тебе также
+need 3 Concentration Potions	понадобятся 3 Concentration Potion,
+to insert into Booboo's comb.	чтобы вставить их в гребень Бубу.
+[Booboo]	[Бубу]
+Boop boop boo~	Boop boop boo~
+Booboo Boop boo!	Booboo Boop boo!
+^804000It seems that	^804000Похоже, что
+Booboo the cow	корова Бубу
+has something that	хочет что-то
+she wants to tell you.^000000	тебе сказать.^000000
+Attempt to Milk Booboo	Попробовать подоить Бубу
+It's not the right time!	Сейчас не время!
+^3355FFTo use this comb to	^3355FFЧтобы расчесать этим гребнем
+brush Booboo the cow,	корову Бубу,
+you will need to insert	нужно вставить
+3 Concentration Potions.	3 Concentration Potion.
+You can only brush Booboo	Расчёсывать Бубу можно только
+with this luxurious magic comb.^000000	этим роскошным магическим гребнем.^000000
+^3355FFMaybe you should learn more	^3355FFВозможно, тебе стоит больше узнать
+about Booboo the cow, and	о корове Бубу и
+get more information before	собрать больше сведений, прежде чем
+you can attempt to milk her.^000000	пытаться её доить.^000000
+Booo~Boooo!!	Booo~Boooo!!
+Boobooboo Booo~~~	Boobooboo Booo~~~
+Booboo Boop~	Booboo Boop~
+^3355FFThis giant magic comb was	^3355FFЭтот огромный магический гребень
+specially ordered from Geffen's	специально заказали в
+Magic Academy. It is designed	Магической Академии Geffen. Он работает,
+to operate after inserting	когда в его специальные гнёзда
+3 Concentration Potions	вставлены 3 Concentration
+into its special slots.^000000	Potion.^000000
+^3355FFOnce you place your	^3355FFКак только ты вставляешь
+into the comb, it begins	в гребень, он начинает
+to chime, and Booboo the	звенеть, и корова
+cow beings to express her^FFFFFF ^3355FF feelings in the center of Hugel.^000000	Бубу начинает выражать свои^FFFFFF ^3355FF чувства в центре Hugel.^000000
+^3355FFNow it's time for you	^3355FFТеперь пора
+to brush Booboo the cow.	расчесать корову Бубу.
+Depending on her mood,	В зависимости от её настроения,
+you need to brush her a	тебе нужно расчесать её
+certain number of times.^000000	определённое количество раз.^000000
+^3355FFAwwww...	^3355FFО-о-ох...
+Booboo the cow looks	Корова Бубу выглядит
+so disappointed. She	такой разочарованной. Похоже,
+looks like she wants	она хочет
+to close herself off	закрыться
+from the rest of the world...^000000	от всего мира...^000000
+^3355FFBooboo the cow	^3355FFКорова Бубу
+seems fairly content,	кажется вполне довольной
+and is singing a serenade.^000000	и поёт серенаду.^000000
+[Mrs. Booboo]	[Госпожа Бубу]
+^ff0000Brr~ Brrboo~ Boobooboo~^000000	^ff0000Brr~ Brrboo~ Boobooboo~^000000
+^0000ffBoo! B! Boo~~~^000000	^0000ffBoo! B! Boo~~~^000000
+^0000ffRrrururu~ Booboo~ Boorrboo~^000000	^0000ffRrrururu~ Booboo~ Boorrboo~^000000
+^ff0000Booruboorubrr~ Rurub~^000000	^ff0000Booruboorubrr~ Rurub~^000000
+^0000ffRrrr~ Booboorrrr~ Bbrrrr~^000000	^0000ffRrrr~ Booboorrrr~ Bbrrrr~^000000
+^ff0000Bbb~ Rururu~ Booruboorub~^000000	^ff0000Bbb~ Rururu~ Booruboorub~^000000
+^0000ffBoo! Boo! Boo~^000000	^0000ffBoo! Boo! Boo~^000000
+^3355FFHurry, respond to Booboo's song! Look for the word that is slightly	^3355FFБыстрее, ответь на песню Бубу! Ищи слово, которое немного
+different than Booboo's normal	отличается от обычной песни Бубу
+song in Burupu's notes, and then tell her the correct world without	в заметках Бурупу, а потом скажи ей правильное слово без
+the tilde character (''~'').^000000	символа тильды (''~'').^000000
+^3355FFSuccess!	^3355FFУспех!
+is quite happy, and	очень счастлива, и
+you were able to milk	тебе удалось её
+her. Now, you should	подоить. Теперь тебе следует
+report to Kurupe.^000000	доложить Куруп.^000000
+Booboo the cow is starting	Корова Бубу начинает
+to snort violently! She seems	яростно фыркать! Похоже, она
+pretty angry with you, so you	изрядно на тебя рассердилась, так что
+better get away for now...^000000	лучше пока что отойди...^000000
+**Recruitment Notice**	**Объявление о наборе**
+We are now hiring recruits	Мы набираем новобранцев
+for the Odin Shrine Expedition.	в Экспедицию в Odin Shrine.
+- Shrine Expedition Dept.	- Отдел Экспедиции в Святилище
+Join our magician	Присоединяйтесь к нашему сообществу
+community, and make	магов, и пусть
+all your days a festival!	каждый ваш день будет праздником!
+- Hugel Magician Community	- Сообщество магов Hugel
+[Alex]	[Алекс]
+Whatever you're	Что бы ты там
+trying to sell me,	ни пытался мне продать,
+Now get out of here!	а теперь убирайся отсюда!
+I saw the recruitment notice and...	Я увидел объявление о наборе и...
+Oh, so you saw the	О, так ты увидел
+recruitment notice for the	объявление о наборе в
+Odin Shrine Expedition, eh?	Экспедицию в Odin Shrine, а?
+Hmmm... Alright, you look	Хм... Ладно, ты выглядишь
+like you're strong enough.	достаточно сильным.
+Yeah, I think you qualify.	Да, думаю, ты подходишь.
+Well, I dunno. I think that	Ну, не знаю. Думаю, такая
+kind of expedition would	экспедиция тебя
+eat you alive. No offense...	заживо съест. Без обид...
+Look, I'll reconsider	Слушай, я пересмотрю,
+whether you qualify after	подходишь ли ты, после того,
+you get train a little more,	как ты ещё немного потренируешься,
+develop your skills, you know,	разовьёшь навыки, ну, знаешь,
+get stronger. For now, though,	станешь сильнее. Но пока что
+I don't think we can use you.	не думаю, что ты нам пригодишься.
+I'm Alex Helmut, and I'm	Я Алекс Хельмут, и я
+in charge of the expedition.	руковожу экспедицией.
+See that guy over there? That's	Видишь вон того парня? Это
+my younger brother Julian who's	мой младший брат Юлиан, который
+also working on the excavation.	тоже работает на раскопках.
+Our main goal in this	Наша главная цель на этих
+excavation is to retrieve	раскопках — достать
+some extremely valuable	одну чрезвычайно ценную
+item inside the shrine. However,^FFFFFF ^000000 it's too dangerous to go in there	вещь из святилища. Однако^FFFFFF ^000000 туда слишком опасно идти,
+if you're not strong enough.	если ты недостаточно силён.
+Anyway, if you'd like to	Как бы то ни было, если хочешь
+help us, please take a look	нам помочь, пожалуйста, осмотри
+around the shrine and see	святилище и подумай,
+if you'd want to work for us.	хочешь ли на нас работать.
+Please talk to the Boatman	Пожалуйста, поговори с Лодочником,
+to travel to the shrine, okay?	чтобы добраться до святилища, ладно?
+You really oughtta	Тебе правда стоит
+check out the shrine	сначала самому осмотреть
+for yourself first. Just talk	святилище. Просто поговори
+to the Boatman so that	с Лодочником, чтобы
+he take you over there.	он тебя туда отвёз.
+Oh, so you've gone	О, так ты уже
+and seen the shrine	побывал в святилище.
+already. So will you help	Так ты поможешь
+us in our expedition?	нам с экспедицией?
+Who are the people in the next room?	Кто эти люди в соседней комнате?
+Oh... Them.	О... Эти.
+They're officially my	Официально они мои
+co-workers, but quite	коллеги, но, честно
+frankly, they were forced	говоря, их мне навязало
+upon me by the Rune-Midgarts	Королевство Rune-Midgarts.
+Kingdom. It can't be helped...	Ничего не поделаешь...
+Anyway, I have to accept	Как бы то ни было, я должен принять
+them to help international	их ради международных
+relations or something silly	отношений или какой-то подобной
+like that. They say they're here^FFFFFF ^000000 to research religious relics,	ерунды. Говорят, они здесь,^FFFFFF ^000000 чтобы исследовать религиозные реликвии,
+but I just don't trust them.	но я им просто не доверяю.
+In fact, I think it's	Собственно, думаю,
+obvious that they're here	очевидно, что они здесь
+for something else, though	ради чего-то другого, хотя
+And that gray haired lady...	А та седовласая дама...
+She totally creeps me out!	От неё у меня просто мороз по коже!
+Yeah, well, I know	Да, что ж, я знаю,
+it might be a tough	это может быть трудное
+decision to make. Well,	решение. Что ж,
+take your time. I understand	не торопись. Я понимаю,
+that you have to weigh the	что нужно взвесить
+risks and everything.	риски и всё такое.
+Great! In that case, your	Отлично! В таком случае твоё
+first assignment is to bring	первое задание — принести
+me ^3355FF5 Runes of the Darkness^000000	мне ^3355FF5 Rune of the Darkness^000000
+from the shrine. Don't worry,	из святилища. Не волнуйся,
+I'll make sure that you're	я позабочусь, чтобы ты получил
+rewarded for your efforts.	награду за старания.
+This is your chance	Это твой шанс
+to show me that your	показать мне свою
+dependability and sense	надёжность и чувство
+of responsibility. Then,	ответственности. Тогда
+we can move on to the	мы сможем перейти к
+more important stuff.	более важным делам.
+doing here? Shouldn't	делаешь здесь? Разве ты не
+you be headed to the	должен уже идти в
+shrine already?	святилище?
+What was I supposed to gather?	Что я должен был собрать?
+I'm leaving, I'm leaving!	Ухожу, ухожу!
+already? I asked you	уже? Я просил тебя
+to bring me ^3355FF5 Runes	принести мне ^3355FF5 Rune
+of the Darkness^000000. Okay,	of the Darkness^000000. Ладно,
+now hurry up and get to it.	а теперь поторопись и берись за дело.
+Just keep in mind that	Просто помни, что
+we're running behind	мы отстаём от
+schedule. If only that	графика. Если бы та
+grey haired crone wasn't	седовласая карга не была
+here... We'd be done by now!	здесь... Мы бы уже закончили!
+Well, it's about	Ну, самое время
+time you came back.	тебе вернуться.
+So did you bring me	Так ты принёс мне
+^3355FF5 Runes of the Darkness^000000?	^3355FF5 Rune of the Darkness^000000?
+Er, not yet...	Э-э, ещё нет...
+You came here just to	Ты пришёл сюда лишь, чтобы
+tell me that? Come back	сказать мне это? Возвращайся,
+when you're done and	когда закончишь, и
+don't waste my time!	не трать моё время!
+[Julian]	[Юлиан]
+Hey, you know what,	Эй, знаешь что,
+Alex? You can't push	Алекс? Нельзя так
+people around like that.	помыкать людьми.
+Besides, this adventurer	К тому же этот искатель приключений
+isn't a pushover, you know?	не из тех, кем можно помыкать, знаешь?
+Are you trying to	Ты что, хочешь
+make me mad, Julian?	меня разозлить, Юлиан?
+All I'm saying is that	Я лишь говорю, что
+most adventurers know that	большинство искателей приключений знает, что
+you can't pay them what they're	ты не можешь заплатить им столько, сколько
+worth. That's why so many of	они стоят. Поэтому столько
+them are going in and out	из них и ходит туда-сюда
+of the other room, you know.	в соседнюю комнату, знаешь.
+That... grey... haired...!	Эта... седовласая...!
+N-no... Calm down, Alex...	Н-нет... Спокойно, Алекс...
+Lose your head, you lose	Потеряешь голову — потеряешь
+everything... D-don't stoop	всё... Н-не опускайся
+down to her level.	до её уровня.
+Alright, I'm not in any	Ладно, я не в
+position to make demands	положении что-то от тебя
+of you... But I would really	требовать... Но я был бы очень
+appreciate it if you would	благодарен, если бы ты
+bring me 5 Runes of the	принёс мне 5 Rune of the
+Darkness as soon as possible.	Darkness как можно скорее.
+Oh! Thank you	О! Огромное
+so much, I'm sure	спасибо, я уверен,
+these Runes will help	эти Rune помогут
+us in our research. I know	нам в исследованиях. Знаю,
+this isn't much, but please	это немного, но, пожалуйста,
+accept this Old Blue Box.	прими этот Old Blue Box.
+Research?	Исследованиях?
+Since when did	С каких пор ты
+you do research?	занимаешься исследованиями?
+Gosh, Julian,	Боже, Юлиан,
+will you just	может, ты просто
+shut up for a bit?	немного помолчишь?
+Why? I'm the one who	А что? Это ведь я
+does all the grunt work	делаю всю чёрную работу
+and actual research.	и настоящие исследования.
+You think you're so	Ты считаешь себя таким
+big just ''supervising...''	важным, потому что лишь «надзираешь...»
+J-Julian!	Ю-Юлиан!
+Right, right, we've	Да, да, у нас
+got a visitor. Yeah,	гость. Да,
+okay, sorry about that.	ладно, прости.
+I'm sorry about all	Прости за всё
+this. If you don't mind,	это. Если ты не против,
+we'll continue our research	мы продолжим исследования
+and hopefully finish our	и, надеюсь, скоро закончим
+project soon. Thanks once	проект. Ещё раз спасибо
+again for all of your help.	за всю твою помощь.
+Hm? Oh, this isn't	Хм? О, этого
+enough Runes of the	не хватает Rune of the
+Darkness. I asked you	Darkness. Я просил тебя
+to bring me 5 of them...	принести мне 5 штук...
+...Darn it! I think I might	...Чёрт! Кажется, я
+have miscalculated. Maybe	просчитался. Может, мне
+I really do need more of	правда нужно больше
+these. What am I gonna do?	их. Что же мне делать?
+And what is that grey haired	И что задумала эта седовласая
+crone thinking? Hmmmm...	карга? Хм-м-м...
+O-Oh! I had no idea that	О-О! Я и не знал, что
+you were there! Y-you	ты здесь! Т-ты
+didn't hear anything	не слышал ничего
+s-strange, did you?	с-странного, правда?
+The grey haired crone	Седовласая карга
+offered you a part time	предложила тебе
+job, but won't pay you?	подработку, но не заплатит?
+She's really shameless!	Какая же она бессовестная!
+We don't have much to pay	У нас немного денег для
+volunteers, but we should	добровольцев, но мы должны
+at least give them something!	хотя бы что-то им давать!
+How can she do this?! Oh, er,	Как она может такое делать?! О, э-э,
+let me introduce myself first.	позволь сначала представиться.
+As supervisor of this	Как руководителю этой
+operation, I'm ashamed to	операции, мне стыдно
+say that the excavation is	говорить, что раскопки
+proceeding behind schedule.	отстают от графика.
+If only that grey haired crone	Если бы только той седовласой карги
+in the next room weren't here!	в соседней комнате здесь не было!
+I can't work with	Я совсем не могу работать
+her at all! She's	с ней! Она
+manipulative, greedy,	манипуляторша, жадная,
+selfish, and two faced!	эгоистичная и двуличная!
+There's got to be another	Должна быть какая-то другая
+reason why she's here...!	причина, почему она здесь...!
+something? I'm sorry,	что-то? Прости,
+but I can't help you	но я не могу тебе помочь
+right now. I'm pretty	сейчас. Я очень
+busy, so I just want to	занят, так что хочу, чтобы
+be left alone for a while.	меня на какое-то время оставили в покое.
+[Laura]	[Лаура]
+Hm? What are you doing	Хм? Что ты здесь
+here? Ashe, Ashe! Get	делаешь? Эш, Эш! Выведи
+this person out of here!	этого человека отсюда!
+Hm? Oh, you must be	Хм? О, ты, наверное,
+here in response to our	пришёл по нашему
+recruitment notice, yes?	объявлению о наборе, да?
+Let me take a look at you...	Дай-ка я на тебя посмотрю...
+Oh, you're all skin and bone!	Ох, да ты кожа да кости!
+I can't use someone like you.	Мне такие не нужны.
+I'm Laura Laurence, the	Я Лаура Лоренс,
+Rune-Midgarts Kingdom rep	представительница Королевства Rune-Midgarts
+My assistant, Ashe	Мой помощник, Эш
+Milton, is right over	Милтон, вон там.
+there. Say, 'Hello,' Ashe.	Скажи «Привет», Эш.
+[Ashe]	[Эш]
+As you may already know,	Как ты, наверное, уже знаешь,
+we're here to uncover relics	мы здесь, чтобы откопать реликвии
+from the Odin Shrine. However,	из Odin Shrine. Однако
+the shrine is infested with	святилище кишит
+powerful creatures that a weak	могущественными существами, которых слабая
+woman like me can never defeat.	женщина, как я, никогда не победит.
+Would you let a poor	Неужели ты отпустишь бедную
+fragile woman like me go	хрупкую женщину, как я, туда
+in there alone? Someone like	одну? Кто-то такой, как
+you must go in there for me.	ты, должен пойти туда вместо меня.
+Hence, the recruitment notice.	Отсюда и объявление о наборе.
+Now, we can't actually pay	Впрочем, мы не можем заплатить
+you for your work. In fact,	тебе за работу. Собственно,
+we have absolutely nothing to	нам абсолютно нечего
+give you. But you'd be doing	тебе дать. Но ты окажешь
+a great service your country,	великую услугу своей стране,
+the Rune-Midgart's Kingdom.	Королевству Rune-Midgarts.
+Think about it!	Подумай только!
+You'd be making a great	Ты сделаешь большой

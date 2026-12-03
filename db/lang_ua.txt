@@ -62171,3 +62171,903 @@ Eukran in Hugel, and ask	Еукрана в Hugel і спитайте
 him where my Thierry might be.	його, де може бути мій Тьєррі.
 Thank you again for your kindness. ^FFFFFF ^000000	Ще раз дякую за вашу доброту. ^FFFFFF ^000000
 ^3355FFEuslan is waiting for	^3355FFЕуслан чекає на
+you to bring her news from	звістки від її нареченого
+her fiancee Thierry. You better	Тьєррі. Тобі краще повернутися
+go back to Hugel to find him.	до Hugel і знайти його.
+Oh, you've returned!	О, ви повернулися!
+^333333*Cough*^000000 Were you able to	^333333*Кхе*^000000 Чи вдалося вам
+speak to my brother and	поговорити з моїм братом і
+find my fiancee Thierry?	знайти мого нареченого Тьєррі?
+^333333You tell Euslan that you	^333333Ти розповідаєш Еуслан, що
+were able to find Thierry,	тобі вдалося знайти Тьєррі
+and that he has managed to	і що він зумів
+procure some medicine for	дістати для неї ліки.
+her. You give Euslan the	Ти віддаєш Еуслан
+medicine as Thierry requested.^000000	ліки, як просив Тьєррі.^000000
+*Sniff* I don't deserve	*Шмиг* Я не заслуговую
+such a wonderful man. Why	на такого чудового чоловіка. Навіщо
+did that silly fool go through	той дурник пішов на
+so much trouble for a useless	стільки труднощів заради нікчемної
+woman like me. *Cough* I still^FFFFFF ^000000 don't understand it... I don't...	жінки, як я. *Кхе* Я досі^FFFFFF ^000000 не розумію... Не розумію...
+Thank you so much for	Щиро дякую за
+your help, adventurer, and	вашу допомогу, шукачу пригод, і
+for bringing me this medicine.	за те, що принесли ці ліки.
+I'll be waiting for Thierry to	Я чекатиму, поки Тьєррі
+come back home, and do my	повернеться додому, і щосили
+best to get better. ^333333*Cough*^000000	намагатимуся одужати. ^333333*Кхе*^000000
+I'll never forget what	Я ніколи не забуду, що
+you've done for Thierry and	ви зробили для Тьєррі й
+me. I'll always be praying for	для мене. Я завжди молитимуся за
+your safety in your adventures.	вашу безпеку в пригодах.
+^3355FFEuslan is still waiting	^3355FFЕуслан досі чекає,
+for her fiancee to return	поки наречений повернеться
+home, but she appears	додому, але виглядає
+much more relieved and	набагато спокійнішою й
+relaxed than she used to be.^000000	розслабленішою, ніж раніше.^000000
+play a game?	зіграти в гру?
+I want to meet the game coordinator.	Я хочу зустрітися з ведучим гри.
+I'm sorry, but if he's on	Вибачте, але якщо він на
+duty, we can't really let you	чергуванні, ми не можемо дозволити вам
+meet him unless you come	зустрітися з ним, якщо ви не прийдете
+here to play a game. Our	сюди зіграти. Наші
+game coordinators tend	ведучі зазвичай
+to be pretty busy...	дуже зайняті...
+[Eukran]	[Еукран]
+Oh, weren't you just	О, хіба ви щойно
+in the bingo room?	не були в залі бінго?
+I hope you enjoyed	Сподіваюся, вам сподобалася
+the game. Now, can	гра. Чим можу
+I help you with anything?	вам допомогти?
+Talk about Euslan	Поговорити про Еуслан
+^3355FFYou tell Eukran about his	^3355FFТи розповідаєш Еукранові про
+sister's illness, and that	хворобу його сестри і про те, що
+she has sent you to search	вона послала тебе шукати
+for her fiancee Thierry.^000000	її нареченого Тьєррі.^000000
+*Sob* I had no idea	*Схлип* Я й гадки не мав,
+that my sister Euslan	що моя сестра Еуслан
+was so sick! No wonder	так тяжко хвора! Не дивно,
+Thierry looked so depressed	що Тьєррі був такий пригнічений,
+the last time I saw him. Why	коли я бачив його востаннє. Чому
+didn't he tell me anything?	він мені нічого не сказав?
+You see, Thierry passed by	Розумієте, Тьєррі проходив
+here about a month ago, and	тут приблизно місяць тому й
+told me that he had to visit	сказав, що мусить відвідати
+the Odin Shrine. I wasn't	Odin Shrine. Тоді я не був
+sure then, but now I think	певен, але тепер думаю, що
+he's trying to help my sister.	він намагається допомогти моїй сестрі.
+there that can help my	там, що може допомогти моїй
+sister recover. Why else	сестрі одужати. Інакше навіщо
+would Thierry go to such a	Тьєррі йти в таке
+dangerous place? No one goes^FFFFFF ^000000 to the Odin Shrine for no reason.	небезпечне місце? Ніхто не ходить^FFFFFF ^000000 до Odin Shrine без причини.
+^3355FFYou can hear two	^3355FFТи чуєш, як двоє
+people talking to	людей розмовляють
+each other a short	між собою
+distance away.^000000	неподалік.^000000
+You sure your research	Ти певен, що твоє дослідження
+is progressing? I haven't	просувається? Я не бачив
+seen anything that even	нічого, що хоч трохи
+resembles real results!	скидалося б на справжні результати!
+I'm telling you, this isn't	Кажу тобі, це не
+like the last project. There's	як минулий проєкт. Інакше
+no other way around it, it's	ніяк, на це
+going to take some time.	знадобиться час.
+You just have to be patient...	Тобі просто треба потерпіти...
+Fine. That's fine by me.	Гаразд. Мене це влаштовує.
+But what about your fiancee?	А як же твоя наречена?
+I know she's near death's door:	Я знаю, що вона на порозі смерті:
+can you really afford to wait	чи можеш ти справді дозволити собі
+this long? Think about it.	так довго чекати? Подумай про це.
+Just finish this as	Просто закінчи це
+soon as you can. For	якнайшвидше. Заради
+your fiancee's sake.	твоєї нареченої.
+And your own sake.	І заради себе самого.
+Catch my meaning?	Розумієш, про що я?
+...I understand.	...Розумію.
+^3355FFYou hear the sound of	^3355FFТи чуєш звук
+footsteps steadily becoming	кроків, що стають дедалі
+fainter and fainter. One of the	тихішими й тихішими. Один із
+men must be walking away.^000000	чоловіків, мабуть, іде геть.^000000
+Hm? Oh, an adventurer.	Гм? О, шукач пригод.
+There's more and more	Дедалі більше вас
+of you coming to visit this	приходить до цього
+Odin Shrine nowadays.	Odin Shrine останнім часом.
+Mr. Thierry?	Пан Тьєррі?
+[Thierry]	[Тьєррі]
+H-how do you	З-звідки ви
+Do I know you	Ми десь
+from somewhere?	зустрічалися?
+Tell him about Euslan	Розповісти йому про Еуслан
+Oh, Euslan sent you to me?	О, вас прислала до мене Еуслан?
+I'm so sorry that you had to	Мені так шкода, що вам довелося
+go through so much trouble.	пройти через стільки труднощів.
+Still, I'm glad to hear from her. Please let her know that I'm	І все ж я радий звістці від неї. Будь ласка, передайте їй, що я
+coming home soon, would you?	скоро повернуся додому, гаразд?
+Well, um, I'm sorry.	Ну, е-е, вибачте.
+I can't really go into the	Я не можу розповідати
+details, but I'm doing this	подробиць, але я роблю цю
+work to find a cure for	роботу, щоб знайти ліки від
+Euslan's disease. It's not	хвороби Еуслан. Її не
+curable by modern medicine...	лікує сучасна медицина...
+I can't tell you more	Більше я не можу
+than that. Please just	вам сказати. Будь ласка, просто
+trust me on this. In the	повірте мені. А тим
+meantime, would you tell	часом чи не скажете
+Euslan that I should be	Еуслан, що я маю
+coming home very soon?	дуже скоро повернутися додому?
+Oh, I thought you	О, я думав, ви
+already left Odin Shrine.	вже пішли з Odin Shrine.
+You don't have anything 	Вам же більше нічого
+else to tell me, do you?	мені сказати, правда?
+Warn Thierry about Suspicious Men	Попередити Тьєррі про підозрілих чоловіків
+What?! It's just what	Що?! Саме так, як
+I thought! They were just	я й думав! Вони весь цей час
+using me this whole time...!	мене використовували...!
+Still, I can't leave this	І все ж я поки не можу піти
+place just yet... I can't...	звідси... Не можу...
+I guess it all started when	Мабуть, усе почалося, коли
+Euslan contracted that weird	Еуслан підхопила ту дивну
+disease. None of the doctors	хворобу. Жоден лікар
+knew what it was, none of them	не знав, що це, жоден
+could do anything about it.	не міг нічого вдіяти.
+It was totally devastating...	Це було страшним ударом...
+Finally, I took her to see	Зрештою я повіз її до
+Mawong, who told us that he	Мавонга, який сказав нам, що
+actually met someone that had	справді зустрічав людину з
+that disease, and that there	цією хворобою і що є
+was a way for me to cure it.	спосіб її вилікувати.
+I had to take my chances...	Я мусив ризикнути...
+Mawong told me that the cure	Мавонг сказав мені, що ліки
+was somewhere near the Odin	десь поблизу Odin
+Shrine in Hugel. As you already	Shrine у Hugel. Як ви вже
+know, this place is incredibly	знаєте, це місце неймовірно
+dangerous. But I don't care.	небезпечне. Але мені байдуже.
+I'll do anything for Euslan.	Я зроблю для Еуслан що завгодно.
+Of course, I only told Euslan	Звісно, Еуслан я сказав лише,
+that I'd be looking around the	що шукатиму в
+Schwaltzvalt Republic... If she	Республіці Schwartzvald... Якби вона
+knew I was at the Odin Shrine,	знала, що я в Odin Shrine,
+she'd worry too much about me.	то надто б за мене хвилювалася.
+Once I got here, I didn't	Коли я прибув сюди, то не
+know what to do, or what I was	знав, що робити й що я
+even looking for. Then, I ran	взагалі шукаю. А потім я
+into these strange men, and	натрапив на цих дивних чоловіків і
+told them my story out of my	з відчаю розповів їм
+frustration over my situation.	свою історію.
+It seemed like a miracle	Це здавалося дивом,
+when they said that they knew	коли вони сказали, що знають,
+how to cure Euslan. They told	як вилікувати Еуслан. Вони сказали,
+me that they were a research	що вони дослідницька
+team working on a project	група, яка працює над проєктом,
+related to my dilemna.	пов'язаним із моєю бідою.
+I didn't even think twice	Я навіть не замислився
+about it: I immediately	над цим: я одразу
+accepted their offer to	прийняв їхню пропозицію
+join them. I did whatever	приєднатися. Я робив усі
+research they asked while	дослідження, які вони просили,
+I searched for Euslan's cure...	поки шукав ліки для Еуслан...
+Later, I overheard them	Пізніше я підслухав їхню
+talking, and I learned that	розмову й дізнався, що
+they were really Rekenber	насправді вони агенти Корпорації
+Corporation agents. Their	Rekenber. Їхній
+project had nothing to do	проєкт не мав нічого спільного
+with medicine or my Euslan...	ні з медициною, ні з моєю Еуслан...
+Their true goal is to improve	Їхня справжня мета — вдосконалити
+their guardian technology by	технологію guardian,
+finding the remains of some	знайшовши рештки якогось
+giant beneath the Odin Shrine.	велетня під Odin Shrine.
+Still, working with them gave	І все ж робота з ними дала
+me access to so many resources.	мені доступ до стількох ресурсів.
+I've actually been able to	Мені справді вдалося
+find a cure for Euslan's	знайти ліки від хвороби Еуслан
+illness through my research	завдяки дослідженням
+with those men, so I can't	з тими людьми, тож я не можу
+quit now. I still need to make	кинути зараз. Мені ще треба зробити
+that medicine for Euslan!	те ліки для Еуслан!
+So, behind their backs, I've	Тож потай від них я
+been using their guardians to	використовував їхніх guardian, щоб
+gather the ingredients needed	збирати інгредієнти, потрібні
+for my fiancee's medicine. But	для ліків моєї нареченої. Але
+if they're planning to get rid of^FFFFFF ^000000 me, I've just run out of time.	якщо вони збираються мене позбутися,^FFFFFF ^000000 мій час щойно скінчився.
+It doesn't matter what	Неважливо, що
+happens to me, but I must	станеться зі мною, але я мушу
+save Euslan. I only need	врятувати Еуслан. Мені потрібні лише
+^FF00005 Runes of the Darkness^000000 to	^FF00005 Rune of the Darkness^000000, щоб
+finish that medicine. Please	закінчити ті ліки. Будь ласка,
+help me get them, adventurer...	допоможіть мені їх дістати, шукачу пригод...
+You're the only one I can	Ви єдиний, кому я можу
+trust to save Euslan. In the	довірити порятунок Еуслан. А тим
+meantime, I'll be hiding from	часом я ховатимуся від
+those men right over here.	тих людей отут.
+If they get me, I'll never be	Якщо вони мене схоплять, я ніколи не
+able to make the medicine!	зможу зробити ліки!
+I understand that gathering	Я розумію, що збирати
+materials here in the Odin	матеріали тут, в Odin
+Shrine is difficult, but try to	Shrine, важко, але постарайтеся
+get me ^3355FF5 Runes of the Darkness^000000	дістати мені ^3355FF5 Rune of the Darkness^000000
+as soon as you can. My Euslan	якнайшвидше. Моїй Еуслан
+really needs that medicine...	дуже потрібні ці ліки...
+Oh! You really brought me	О! Ви справді принесли мені
+the Runes of the Darkness!	Rune of the Darkness!
+I can finally make the medicine	Нарешті я можу зробити ліки,
+that will save my dear Euslan.	що врятують мою любу Еуслан.
+I... I can't thank you enough	Я... Я не можу віддячити вам
+for this. I'm so happy...	за це. Я такий щасливий...
+Please give me a moment:	Будь ласка, дайте мені хвилинку:
+I want to make this right	я хочу зробити це
+away. Let's see, ah, here	негайно. Так, ага, ось
+are my research notes...	мої дослідницькі нотатки...
+It's finally done. This	Нарешті готово. Ці
+medicine will cure Euslan.	ліки вилікують Еуслан.
+If you'd do one last thing	Якщо зробите для мене
+for me, please bring this to	останнє, будь ласка, віднесіть це
+her. I've got to sneak away	їй. Мені доведеться втекти
+later after things calm down.	пізніше, коли все вщухне.
+I want to see her as soon	Я хочу побачити її
+as I can, but I have to wait	якнайшвидше, але мушу чекати,
+until those Rekenber agents	поки агенти Rekenber
+stop searching for me. And let	не перестануть мене шукати. І
+Eslan know I'll come home soon.	передайте Еуслан, що я скоро повернуся.
+^3355FFYou received the	^3355FFТи отримав
+medicine that Thierry	ліки, які Тьєррі
+has made to give to Euslan.^000000	зробив для Еуслан.^000000
+Please give that	Будь ласка, віддайте ці
+medicine to Euslan as	ліки Еуслан
+soon as you can: her life	якнайшвидше: від них залежить її
+depends on it. Please let	життя. Будь ласка,
+her know that I'm coming	передайте їй, що я повернуся
+home as soon as I can.	додому, щойно зможу.
+I'm sorry, Euslan...	Пробач, Еуслан...
+Please just wait for	Будь ласка, почекай на
+me a little while longer.	мене ще трохи.
+I swear I'll come home to you!	Клянуся, я повернуся до тебе!
+^3355FFYou hear the voice of	^3355FFТи чуєш голос
+the suspicious man that	підозрілого чоловіка, що
+was speaking to Thierry	розмовляв із Тьєррі
+a little while ago. You	трохи раніше. Ти
+carefully listen to what	уважно слухаєш, що
+he is saying...^000000	він каже...^000000
+Thierry seems to have	Схоже, Тьєррі
+caught on to what we're	здогадався, чим ми
+really up to. I think that's why^FFFFFF ^000000 he's slowing down on his	насправді займаємося. Думаю, тому^FFFFFF ^000000 він і гальмує
+research. We better get rid	дослідження. Краще позбутися
+of him before it's too late.	його, поки не пізно.
+[Very Suspicious Man]	[Дуже підозрілий чоловік]
+Sure. Just let me	Звісно. Просто дай
+know when you	знати, коли ти
+want him dead.	захочеш його смерті.
+Then I'll kill him.	Тоді я його вб'ю.
+^3355FFThis isn't good!	^3355FFЦе погано!
+Thierry's in danger, so	Тьєррі в небезпеці, тож
+you better go tell him	тобі краще негайно
+about this right now!^000000	йому про це розповісти!^000000
+[Kurupe]	[Куруп]
+Could Burupu be hiding	Невже Бурупу знову
+from me again? He's been	від мене ховається? Він дедалі
+wanting to ditch work more	частіше хоче прогуляти роботу,
+and more ever since he wanted	відколи захотів
+to become a Swordman. If only	стати Swordman. Якби ж
+I could hire someone else...	я могла найняти когось іншого...
+Unfortunately, he's the	На жаль, він
+only one I can find that	єдиний, кого я знайшла,
+can actually milk my cow,	хто справді вміє доїти мою корову
+Booboo! If you can find	Бубу! Якщо знайдете
+Burupu for me, I'll be sure	мені Бурупу, я неодмінно
+to pay you for your effort.	заплачу вам за старання.
+Thank you, you're a	Дякую, ви мене
+lifesaver! I need to get the	рятуєте! Мені треба доставити
+milk delivered by tomorrow,	молоко до завтра,
+so I really need Burupu back!	тож мені дуже потрібен Бурупу!
+You should be able to find him	Ви маєте знайти його
+somewhere just outside of town.	десь просто за містом.
+If I can't find	Якщо я не знайду
+Burupu, then there's no	Бурупу, то ніяк
+way I'd be able to deliver	не зможу доставити
+the milk orders by tomorrow!	замовлення молока до завтра!
+Great, what am I gonna do?	Чудово, і що мені робити?
+Burupu, I need you	Бурупу, мені треба,
+to come to work! Maybe	щоб ти прийшов на роботу! Може,
+you can find him practicing	ви знайдете, як він тренується
+with his sword right outside	з мечем просто за
+of town. I hope you can find	містом. Сподіваюся, ви знайдете
+that lazy guy for me...	мені того ледаря...
+Burupu is making demands?!	Бурупу висуває вимоги?!
+I guess I don't have a choice.	Схоже, вибору в мене немає.
+You wouldn't happen to know	Ви, бува, не знаєте,
+how much Rapiers cost, do you?	скільки коштують Rapier?
+Why does Burupu want to become	Чому Бурупу так хоче стати
+a Swordman so much, huh?	Swordman, га?
+Oh, you're going to	О, ви допоможете
+help me milk the cow?	мені подоїти корову?
+Great, great, thanks so	Чудово, чудово, щиро
+much! Please milk Booboo	дякую! Будь ласка, подоїть Бубу
+right away, and get me	негайно й принесіть мені
+some delicious milk~	смачного молока~
+Hmm, how about this?	Гм, а як щодо такого?
+If you can actually milk	Якщо вам справді вдасться подоїти
+Booboo the cow, then I'll	корову Бубу, я
+give you some food. Does	дам вам їжі. Це
+that sound fair? Anyway,	справедливо? Хай там як,
+please get to work soon~	будь ласка, беріться до роботи~
+Great! Now that you've	Чудово! Тепер, коли ви
+milked Booboo, I can go	подоїли Бубу, я можу
+and make my deliveries	завтра розвезти
+tomorrow! Here's a little	замовлення! Ось трохи
+something to eat as my way	їжі на знак того,
+of saying, ''Thanks a lot~''	що я кажу: «Щиро дякую~»
+Wait a minute!	Хвилинку!
+Currently you are carrying	Зараз ви несете
+Please come back again	Будь ласка, поверніться
+after you store some items into kafra storage.	після того, як покладете частину речей у сховище Kafra.
+I always need	Мені завжди потрібен
+someone to help me	хтось, хто допоможе
+milk Booboo, especially	доїти Бубу, особливо
+when Burupu doesn't feel	коли Бурупу не хоче
+like doing it, so please come	цього робити, тож заходьте
+by and help me when you can~	й допомагайте, коли зможете~
+Oh, it's you again!	О, це знову ви!
+Did you want to help me	Хотіли мені допомогти
+out by milking Booboo the	й подоїти корову
+cow? I can always use a	Бубу? Мені завжди знадобиться
+dependable person like you.	така надійна людина, як ви.
+Sure, I'll milk Booboo.	Звісно, я подою Бубу.
+What'll pay me this time?	Що ви заплатите цього разу?
+Nah, just dropping by.	Ні, просто зайшов.
+Great, great! If you want	Чудово, чудово! Якщо хочете
+to milk Booboo, first tell	подоїти Бубу, спершу скажіть
+Burupu that he doesn't need	Бурупу, що йому не треба
+to come in today, and then	сьогодні приходити, а потім
+come back to me. Then, I'll	поверніться до мене. Тоді я
+let you milk Booboo the cow.	дозволю вам подоїти корову Бубу.
+Milk Booboo for me this	Подоїть мені Бубу цього
+time, and I'll randomly	разу, і я випадково
+choose one of the following	виберу один із цих
+sets of rewards to give you.	наборів нагород.
+1 set of 5 Milk,	1 набір із 5 Milk,
+1 set of 3 Honey,	1 набір із 3 Honey,
+1 set of 5 Orange Potions,	1 набір із 5 Orange Potion,
+1 set of Yellow Potions, or	1 набір Yellow Potion або
+1 Bundle of Food. Hmmm...	1 Bundle of Food. Гм...
+That sounds fair, right?	Це ж справедливо, правда?
+Ahahahah, it's good	Ха-ха-ха, рада
+to see you! Now, don't	вас бачити! Тож не
+be a stranger, alright?	зникайте, гаразд?
+Burupu could learn a	Бурупу міг би дечого
+couple things from you...	у вас навчитися...
+For now, go talk	А поки що поговоріть
+to Burupu and let him	з Бурупу й скажіть
+know that he doesn't need	йому, що сьогодні не треба
+to come into work today~	приходити на роботу~
+Ah, you spoke to	А, ви вже поговорили з
+Burupu already? Good,	Бурупу? Добре,
+now would you please	а тепер чи не подоїте
+milk Booboo the cow?	корову Бубу?
+Thanks once again~	Ще раз дякую~
+Please go and milk	Будь ласка, підіть і подоїть
+Booboo the cow as	корову Бубу
+soon as you can, okay?	якнайшвидше, гаразд?
+Ah, you've done a good	А, ви добре
+job of milking Booboo the	впоралися з доїнням корови
+cow for me. Let's see, let's	Бубу. Так, подивимося,
+see, what would be good to	подивимося, що б вам
+give you as payment. Hmm...	дати в нагороду. Гм...
+some Milk? It's only	Трохи Milk? Це цілком
+fitting, after all. Besides,	доречно. До того ж
+it's really good for you!	це дуже корисно!
+Thanks again for your help~	Ще раз дякую за допомогу~
+You like Orange Potions,	Ви ж любите Orange Potion,
+right? Come on, you looove	правда? Та годі, ви обожнюєте
+Orange Potions! Here, you can	Orange Potion! Ось,
+have a bunch as my way of saying thanks for milking Booboo the cow~	візьміть цілу купу на знак подяки за доїння корови Бубу~
+Oooh, I could give you	О-о, я могла б дати вам
+some Yellow Potions, Yes,	трохи Yellow Potion. Так,
+that's a good idea. Please	це добра ідея. Будь ласка,
+take these Yellow Potions	візьміть ці Yellow Potion
+as a token of my gratitude	на знак моєї вдячності
+for milking old Booboo.	за доїння старої Бубу.
+Hey, why don't you	Гей, чому б вам не
+take some fresh Honey?	взяти свіжого Honey?
+Yes, it's sweet, delicious,	Так, він солодкий, смачний,
+it's everything you could	це все, чого тільки
+ever want! Thanks for	можна бажати! Дякую, що
+milking Booboo for me~	подоїли мені Бубу~
+Here, why don't you	Ось, чому б вам не
+have some of this really	взяти цієї дуже
+delicious food? I don't	смачної їжі? Я не
+remember what I packed in	пам'ятаю, що я сюди поклала,
+here, but I'm sure it tastes	але певна, що воно смачне
+good, and it's good for you~	й корисне~
+Aww, nuts...!	Ох, трясця...!
+I've got so many	У мене стільки
+Milk deliveries to do	доставок Milk
+tomorrow, but what can	завтра, але що я
+I do without any Milk?!	можу зробити без Milk?!
+Oh no, what am I gonna	Ой, ні, що ж мені
+do?! I need to deliver the	робити?! Мені завтра треба доставити
+milk tomorrow, but Burupu	молоко, а Бурупу
+still hasn't arrived yet!	досі не прийшов!
+When is he coming	Коли ж він прийде
+to work? Burupu,	на роботу? Бурупу,
+where are you?!	де ти?!
+Why hasn't Burupu	Чому Бурупу
+arrived yet? If he	досі не прийшов? Якщо він
+doesn't come soon,	не прийде найближчим часом,
+how will I get the milk	як я доставлю молоко
+delivered by tomorrow?	до завтра?
+[Burupu]	[Бурупу]
+What? Kurupe wants me	Що? Куруп знову хоче,
+to come in to work again?	щоб я прийшов на роботу?
+Man, does it look like I want	Слухай, хіба схоже, що я хочу
+to milk Booboo all my life?	доїти Бубу все життя?
+Forget that, I'm gonna be	Та ну його, я стану
+a Swordman! Tally-hoooe!	Swordman! Вперед-д-д!
+Yeah, ever since that	Так, відтоді як той
+Airship landed in our	повітряний корабель приземлився в
+town, and I saw all those	нашому містечку і я побачив усіх тих
+Swordmen, I knew it'd be	Swordman, я знав, що це
+my destiny! Forget ranching,^FFFFFF ^000000 I'm gonna wield a frickin' sword!	моя доля! Геть ферму,^FFFFFF ^000000 я орудуватиму клятим мечем!
+Hey, that equipment of	Гей, це твоє спорядження
+yours looks plenty expensive.	виглядає дуже дорогим.
+I think I'll need something	Думаю, мені знадобиться щось
+like that if I wanna become	таке, якщо я хочу стати
+a Swordman. Hey, I know	Swordman. Гей, я знаю,
+how we can help each other~	як ми можемо допомогти одне одному~
+I'll help you with milking	Я допоможу тобі з доїнням
+Booboo the cow if you can get	корови Бубу, якщо дістанеш
+me some proper Swordman	мені справжнє спорядження
+equipment. Let's see... Why not	Swordman. Подивимося... Може,
+give me 1 Rapier with 2 Slots?^FFFFFF ^000000 That's not too much to ask, right?	даси мені 1 Rapier із 2 слотами?^FFFFFF ^000000 Це ж не забагато, правда?
+Whoa, that's too much!	Ого, це вже занадто!
+I'm glad you agree~	Радий, що ти згоден~
+Okay then, try to bring	Гаразд, тоді постарайся
+me a Rapier with 2 Slots	принести мені Rapier із 2 слотами
+as soon as you can! I can't	якнайшвидше! Не можу
+wait to start training with it!	дочекатися, коли почну з ним тренуватися!
+You think so...?	Ти так думаєш...?
+Well, it's the only	Що ж, це єдина
+thing I can think of	річ, яку я можу придумати,
+that I really want...	яку я справді хочу...
+Hey, weren't you	Гей, хіба ти не
+supposed to bring me	мав принести мені
+a Rapier with 2 Slots?	Rapier із 2 слотами?
+If you want me to milk	Якщо хочеш, щоб я доїв
+Booboo the cow, then keep	корову Бубу, то виконуй
+your end of our bargain~	свою частину угоди~
+Oh, wow...!	О, ого...!
+That's such a beautiful	Який гарний
+Rapier! Look, it's got	Rapier! Дивись, у нього
+2 Slots and everything!	2 слоти й усе таке!
+I'm gonna start training	Я почну тренуватися
+with it right now!	з ним просто зараз!
+Screw milking that dumb cow!	До біса доїння тієї дурної корови!
+Still, a Swordman is supposed	Хоча Swordman має
+to keep his promises, huh?	дотримувати обіцянок, га?
+Okay then, how about this?	Гаразд, а як щодо такого?
+I hid my secret instructions	Я заховав свою таємну інструкцію
+for milking Booboo the cow	з доїння корови Бубу
+under the ground just northeast	в землі просто на північний схід
+of her. Read them carefully, and^FFFFFF ^000000 you should be able to milk her	від неї. Уважно прочитай її, і^FFFFFF ^000000 ти зможеш подоїти її
+yourself. You can do it, right?	сам. Ти ж упораєшся, правда?
+Anyway, don't forget	Хай там як, не забудь
+to find and read those	знайти й прочитати ту
+instructions. Oh, and	інструкцію. О, і
+thanks again for the Rapier~	ще раз дякую за Rapier~
+Hmm? You wanna milk	Гм? Хочеш подоїти
+Booboo today? Great,	Бубу сьогодні? Чудово,
+that means I've got more	значить, у мене більше
+time to work on my fencing.	часу на фехтування.
+All right, now I can focus	Гаразд, тепер я можу
+completely on my training!	повністю зосередитися на тренуваннях!
+I'm gonna become the	Я стану
+best Swordman in the	найкращим Swordman
+world! But first, I gotta	у світі! Але спершу треба
+learn how to use this thing!	навчитися користуватися цією штукою!
+Heeeeee-YAH! How's that? That^FFFFFF ^000000 was almost a Magnum Break, right?	Ге-е-е-е-ЄЙ! Ну як? Це^FFFFFF ^000000 був майже Magnum Break, правда?
+Heeeyah!	Ге-е-ей!
+Yaaaaaaaah!	Я-а-а-а-а-а-а!
+Wh-whooooooosh!	Ш-ш-ш-у-у-ух!
+Crap! Why do I have	Чорт! Чому в мене
+to have such a crappy	такий паршивий
+sword?! I mean, I'm getting	меч?! Мені вже
+tired of making all my own	набридло самому робити всі
+whooshing sounds and effects.	ці свисти й ефекти.
+Yeeeeeeeyoooop!	Ї-ї-ї-ї-ї-йо-о-оп!
+^3355FFYou've found a small^000000	^3355FFТи знайшов на землі^000000
+^3355FFnotebook on the ground.^000000	^3355FFмаленький записник.^000000
+^804000This small notebook^000000	^804000Цей маленький записник^000000
+^804000contains Burupu's detailed^000000	^804000містить докладну інструкцію^000000
+^804000instructions for milking^000000	^804000Бурупу з доїння^000000
+^804000Booboo the cow. Although^000000	^804000корови Бубу. Хоча^000000
+^804000it is written by hand, it^000000	^804000вона написана від руки, вона^000000
+^804000is very well organized.^000000	^804000дуже добре впорядкована.^000000
+[Table of Contents]	[Зміст]
+Chapter 1: How to Milk Booboo	Розділ 1: Як доїти Бубу
+Chapter 2: How to Treat Booboo	Розділ 2: Як поводитися з Бубу
+Chapter 3: Before You Begin	Розділ 3: Перш ніж почати
+Chapter 1	Розділ 1
+Chapter 2	Розділ 2
+Chapter 3	Розділ 3
+[Chapter 1]	[Розділ 1]
+Booboo is a very emotionally	Бубу — дуже емоційно
+sensitive cow that expresses	чутлива корова, що виражає
+herself through the power of	себе силою
+song. You must listen to her	пісні. Ти маєш слухати її
+song, determine how she feels,	пісню, визначити, як вона почувається,
+and then comb her just right.	а потім розчесати її як слід.
+Basically, depending on	Загалом, залежно від
+how Booboo feels, you must	того, як почувається Бубу, ти маєш
+give her the number of brush	провести щіткою стільки
+strokes that correspond to	разів, скільки відповідає
+her song. I'll explain more	її пісні. Докладніше про це
+about that in Chapter 2.	в Розділі 2.
+[Chapter 2 Contents]	[Зміст Розділу 2]
+Part 1: How to Respond to	Частина 1: Як реагувати на
+Booboo the Cow's Feelings	почуття корови Бубу
+Part 2: Booboo's Songs	Частина 2: Пісні Бубу
+Part 1	Частина 1
+Part 2	Частина 2
+[Chapter 2, Part 1]	[Розділ 2, Частина 1]
+Booboo the Cow usually	Корова Бубу зазвичай
+expresses five different	виражає п'ять різних
+feelings through her songs:	почуттів у своїх піснях:
+these are joy, sadness, anger,	це радість, сум, гнів,
+love, and neutral contentment.	любов і спокійне задоволення.
+^800080She is so happy^000000!	^800080Вона така щаслива^000000!
+When Booboo the Cow	Коли корова Бубу
+feels joy, then you go	радіє, тоді
+ahead and brush her	розчеши їй
+hair 3 times before	шерсть 3 рази, перш ніж
+you can milk her.	її доїти.
+^800080 3 times^000000.	^800080 3 рази^000000.
+^800080She is as usual^000000.	^800080Вона як завжди^000000.
+When she feels so-so, you need to	Коли їй так собі, тобі треба
+comb her hair ^800080 5 times^000000.	розчесати їй шерсть ^800080 5 разів^000000.
+If Booboo the cow feels	Якщо корові Бубу
+sad, then you need to make	сумно, треба, щоб
+her feel more loved. How	вона відчула більше любові. Як
+do you do this? Just brush	це зробити? Просто розчеши
+her hair at least 10 times.	їй шерсть щонайменше 10 разів.
+Now, remember that when	А тепер пам'ятай, що коли
+Booboo the cow is angry,	корова Бубу сердиться,
+you shouldn't touch her	її не можна чіпати
+at all. Just say, ''No!'' to	взагалі. Просто скажи «Ні!»
+brushing her hair, okay?	розчісуванню, гаразд?
+If you happen to see	Якщо раптом побачиш,
+Booboo the cow in love,	що корова Бубу закохана,
+then just brush her hair	то просто розчеши її
+once. Just look for the	один раз. Просто шукай
+hearts, and you'll know	сердечка, і знатимеш,
+that she's in love, okay?	що вона закохана, гаразд?
+Whenever Booboo the	Щоразу, коли корова
+cow is just feeling	Бубу просто відчуває
+neutral contentment,	спокійне задоволення,
+then just brush her	просто розчеши її
+5 times. That's all~	5 разів. От і все~
+[Chapter 2, Part 2]	[Розділ 2, Частина 2]
+Booboo the cow will	Корова Бубу
+always sing this song.	завжди співає цю пісню.
+Keep these sounds in	Запам'ятай ці звуки,
+mind when she sings them...	коли вона їх співає...
+^ff0000Brr~ Brrbrr~ Boobooboo~^000000	^ff0000Brr~ Brrbrr~ Boobooboo~^000000
+^0000ffBrrrrrr~ Booboo~ Boorrboo~^000000	^0000ffBrrrrrr~ Booboo~ Boorrboo~^000000
+^ff0000Booruboorubrr~ Rrrrboo~^000000	^ff0000Booruboorubrr~ Rrrrboo~^000000
+^0000ffRrrr~ Booboorrrr~ Boobooru~^000000	^0000ffRrrr~ Booboorrrr~ Boobooru~^000000
+^ff0000Boobooboo~ Rururu~ Booruboorub~^000000	^ff0000Boobooboo~ Rururu~ Booruboorub~^000000
+^0000ffBoo! B! Boo~^000000	^0000ffBoo! B! Boo~^000000
+When you try to milk	Коли спробуєш подоїти
+Booboo, she will sing this	Бубу, вона заспіває цю
+song with a slight difference.	пісню трохи інакше.
+Look for the difference in	Знайди відмінність у
+Booboo's song, and then	пісні Бубу, а потім
+hum the correvt word to her.	намугикай їй правильне слово.
+[Chapter 3]	[Розділ 3]
+If you want to milk	Якщо хочеш подоїти
+Booboo the cow, you	корову Бубу, ти
+must first get permission	мусиш спершу отримати дозвіл
+from Kurupe. You will also	від Куруп. Тобі також
+need 3 Concentration Potions	знадобляться 3 Concentration Potion,
+to insert into Booboo's comb.	щоб вставити їх у гребінець Бубу.
+[Booboo]	[Бубу]
+Boop boop boo~	Boop boop boo~
+Booboo Boop boo!	Booboo Boop boo!
+^804000It seems that	^804000Схоже, що
+Booboo the cow	корова Бубу
+has something that	хоче щось
+she wants to tell you.^000000	тобі сказати.^000000
+Attempt to Milk Booboo	Спробувати подоїти Бубу
+It's not the right time!	Зараз не час!
+^3355FFTo use this comb to	^3355FFЩоб розчесати цим гребінцем
+brush Booboo the cow,	корову Бубу,
+you will need to insert	треба вставити
+3 Concentration Potions.	3 Concentration Potion.
+You can only brush Booboo	Розчісувати Бубу можна лише
+with this luxurious magic comb.^000000	цим розкішним магічним гребінцем.^000000
+^3355FFMaybe you should learn more	^3355FFМожливо, тобі варто більше дізнатися
+about Booboo the cow, and	про корову Бубу й
+get more information before	зібрати більше відомостей, перш ніж
+you can attempt to milk her.^000000	пробувати її доїти.^000000
+Booo~Boooo!!	Booo~Boooo!!
+Boobooboo Booo~~~	Boobooboo Booo~~~
+Booboo Boop~	Booboo Boop~
+^3355FFThis giant magic comb was	^3355FFЦей велетенський магічний гребінець
+specially ordered from Geffen's	спеціально замовили в
+Magic Academy. It is designed	Магічній Академії Geffen. Він працює,
+to operate after inserting	коли в його спеціальні гнізда
+3 Concentration Potions	вставити 3 Concentration
+into its special slots.^000000	Potion.^000000
+^3355FFOnce you place your	^3355FFЩойно ти вставляєш
+into the comb, it begins	у гребінець, він починає
+to chime, and Booboo the	дзвеніти, і корова
+cow beings to express her^FFFFFF ^3355FF feelings in the center of Hugel.^000000	Бубу починає виражати свої^FFFFFF ^3355FF почуття в центрі Hugel.^000000
+^3355FFNow it's time for you	^3355FFТепер час
+to brush Booboo the cow.	розчесати корову Бубу.
+Depending on her mood,	Залежно від її настрою,
+you need to brush her a	тобі треба розчесати її
+certain number of times.^000000	певну кількість разів.^000000
+^3355FFAwwww...	^3355FFО-о-ох...
+Booboo the cow looks	Корова Бубу виглядає
+so disappointed. She	такою розчарованою. Схоже,
+looks like she wants	вона хоче
+to close herself off	закритися
+from the rest of the world...^000000	від усього світу...^000000
+^3355FFBooboo the cow	^3355FFКорова Бубу
+seems fairly content,	здається цілком задоволеною
+and is singing a serenade.^000000	й співає серенаду.^000000
+[Mrs. Booboo]	[Пані Бубу]
+^ff0000Brr~ Brrboo~ Boobooboo~^000000	^ff0000Brr~ Brrboo~ Boobooboo~^000000
+^0000ffBoo! B! Boo~~~^000000	^0000ffBoo! B! Boo~~~^000000
+^0000ffRrrururu~ Booboo~ Boorrboo~^000000	^0000ffRrrururu~ Booboo~ Boorrboo~^000000
+^ff0000Booruboorubrr~ Rurub~^000000	^ff0000Booruboorubrr~ Rurub~^000000
+^0000ffRrrr~ Booboorrrr~ Bbrrrr~^000000	^0000ffRrrr~ Booboorrrr~ Bbrrrr~^000000
+^ff0000Bbb~ Rururu~ Booruboorub~^000000	^ff0000Bbb~ Rururu~ Booruboorub~^000000
+^0000ffBoo! Boo! Boo~^000000	^0000ffBoo! Boo! Boo~^000000
+^3355FFHurry, respond to Booboo's song! Look for the word that is slightly	^3355FFШвидше, відповідай на пісню Бубу! Шукай слово, яке трохи
+different than Booboo's normal	відрізняється від звичайної пісні Бубу
+song in Burupu's notes, and then tell her the correct world without	в нотатках Бурупу, а потім скажи їй правильне слово без
+the tilde character (''~'').^000000	символу тильди (''~'').^000000
+^3355FFSuccess!	^3355FFУспіх!
+is quite happy, and	дуже щаслива, і
+you were able to milk	тобі вдалося її
+her. Now, you should	подоїти. Тепер тобі слід
+report to Kurupe.^000000	доповісти Куруп.^000000
+Booboo the cow is starting	Корова Бубу починає
+to snort violently! She seems	люто пирхати! Схоже, вона
+pretty angry with you, so you	неабияк на тебе розсердилася, тож
+better get away for now...^000000	краще поки що відійди...^000000
+**Recruitment Notice**	**Оголошення про набір**
+We are now hiring recruits	Ми набираємо новобранців
+for the Odin Shrine Expedition.	до Експедиції в Odin Shrine.
+- Shrine Expedition Dept.	- Відділ Експедиції до Святилища
+Join our magician	Приєднуйтеся до нашої спільноти
+community, and make	магів, і нехай
+all your days a festival!	кожен ваш день буде святом!
+- Hugel Magician Community	- Спільнота магів Hugel
+[Alex]	[Алекс]
+Whatever you're	Що б ти там
+trying to sell me,	не намагався мені продати,
+Now get out of here!	а тепер забирайся звідси!
+I saw the recruitment notice and...	Я побачив оголошення про набір і...
+Oh, so you saw the	О, то ти побачив
+recruitment notice for the	оголошення про набір до
+Odin Shrine Expedition, eh?	Експедиції в Odin Shrine, еге ж?
+Hmmm... Alright, you look	Гм... Гаразд, ти виглядаєш
+like you're strong enough.	досить сильним.
+Yeah, I think you qualify.	Так, думаю, ти підходиш.
+Well, I dunno. I think that	Ну, не знаю. Думаю, така
+kind of expedition would	експедиція тебе
+eat you alive. No offense...	живцем з'їсть. Без образ...
+Look, I'll reconsider	Слухай, я перегляну,
+whether you qualify after	чи ти підходиш, після того,
+you get train a little more,	як ти ще трохи потренуєшся,
+develop your skills, you know,	розвинеш навички, ну, знаєш,
+get stronger. For now, though,	станеш сильнішим. Але поки що
+I don't think we can use you.	не думаю, що ти нам згодишся.
+I'm Alex Helmut, and I'm	Я Алекс Гельмут, і я
+in charge of the expedition.	керую експедицією.
+See that guy over there? That's	Бачиш он того хлопця? Це
+my younger brother Julian who's	мій молодший брат Юліан, який
+also working on the excavation.	теж працює на розкопках.
+Our main goal in this	Наша головна мета на цих
+excavation is to retrieve	розкопках — дістати
+some extremely valuable	одну надзвичайно цінну
+item inside the shrine. However,^FFFFFF ^000000 it's too dangerous to go in there	річ зі святилища. Однак^FFFFFF ^000000 туди надто небезпечно йти,
+if you're not strong enough.	якщо ти недостатньо сильний.
+Anyway, if you'd like to	Хай там як, якщо хочеш
+help us, please take a look	нам допомогти, будь ласка, огляни
+around the shrine and see	святилище й подумай,
+if you'd want to work for us.	чи хочеш на нас працювати.
+Please talk to the Boatman	Будь ласка, поговори з Човнярем,
+to travel to the shrine, okay?	щоб дістатися до святилища, гаразд?
+You really oughtta	Тобі справді варто
+check out the shrine	спершу самому оглянути
+for yourself first. Just talk	святилище. Просто поговори
+to the Boatman so that	з Човнярем, щоб
+he take you over there.	він тебе туди відвіз.
+Oh, so you've gone	О, то ти вже
+and seen the shrine	побував у святилищі.
+already. So will you help	То ти допоможеш
+us in our expedition?	нам з експедицією?
+Who are the people in the next room?	Хто ці люди в сусідній кімнаті?
+Oh... Them.	О... Ці.
+They're officially my	Офіційно вони мої
+co-workers, but quite	колеги, але, чесно
+frankly, they were forced	кажучи, їх мені нав'язало
+upon me by the Rune-Midgarts	Королівство Rune-Midgarts.
+Kingdom. It can't be helped...	Нічого не вдієш...
+Anyway, I have to accept	Хай там як, я мушу прийняти
+them to help international	їх заради міжнародних
+relations or something silly	відносин чи якоїсь подібної
+like that. They say they're here^FFFFFF ^000000 to research religious relics,	дурниці. Кажуть, вони тут,^FFFFFF ^000000 щоб досліджувати релігійні реліквії,
+but I just don't trust them.	але я їм просто не довіряю.
+In fact, I think it's	Власне, думаю,
+obvious that they're here	очевидно, що вони тут
+for something else, though	заради чогось іншого, хоча
+And that gray haired lady...	А та сивоволоса пані...
+She totally creeps me out!	Від неї в мене просто мороз по шкірі!
+Yeah, well, I know	Так, що ж, я знаю,
+it might be a tough	це може бути важке
+decision to make. Well,	рішення. Що ж,
+take your time. I understand	не поспішай. Я розумію,
+that you have to weigh the	що треба зважити
+risks and everything.	ризики й усе таке.
+Great! In that case, your	Чудово! У такому разі твоє
+first assignment is to bring	перше завдання — принести
+me ^3355FF5 Runes of the Darkness^000000	мені ^3355FF5 Rune of the Darkness^000000
+from the shrine. Don't worry,	зі святилища. Не хвилюйся,
+I'll make sure that you're	я подбаю, щоб ти отримав
+rewarded for your efforts.	винагороду за старання.
+This is your chance	Це твій шанс
+to show me that your	показати мені свою
+dependability and sense	надійність і почуття
+of responsibility. Then,	відповідальності. Тоді
+we can move on to the	ми зможемо перейти до
+more important stuff.	важливіших справ.
+doing here? Shouldn't	робиш тут? Хіба ти не
+you be headed to the	маєш уже йти до
+shrine already?	святилища?
+What was I supposed to gather?	Що я мав зібрати?
+I'm leaving, I'm leaving!	Іду, іду!
+already? I asked you	уже? Я просив тебе
+to bring me ^3355FF5 Runes	принести мені ^3355FF5 Rune
+of the Darkness^000000. Okay,	of the Darkness^000000. Гаразд,
+now hurry up and get to it.	а тепер поквапся й берися до справи.
+Just keep in mind that	Просто пам'ятай, що
+we're running behind	ми відстаємо від
+schedule. If only that	графіка. Якби та
+grey haired crone wasn't	сивоволоса карга не була
+here... We'd be done by now!	тут... Ми б уже закінчили!
+Well, it's about	Ну, саме час
+time you came back.	тобі повернутися.
+So did you bring me	То ти приніс мені
+^3355FF5 Runes of the Darkness^000000?	^3355FF5 Rune of the Darkness^000000?
+Er, not yet...	Е-е, ще ні...
+You came here just to	Ти прийшов сюди лише, щоб
+tell me that? Come back	сказати мені це? Повертайся,
+when you're done and	коли закінчиш, і
+don't waste my time!	не марнуй мій час!
+[Julian]	[Юліан]
+Hey, you know what,	Гей, знаєш що,
+Alex? You can't push	Алексе? Не можна так
+people around like that.	помикати людьми.
+Besides, this adventurer	До того ж цей шукач пригод
+isn't a pushover, you know?	не з тих, ким можна помикати, знаєш?
+Are you trying to	Ти що, хочеш
+make me mad, Julian?	мене розлютити, Юліане?
+All I'm saying is that	Я лише кажу, що
+most adventurers know that	більшість шукачів пригод знає, що
+you can't pay them what they're	ти не можеш заплатити їм стільки, скільки
+worth. That's why so many of	вони варті. Тому стільки
+them are going in and out	з них і ходить туди-сюди
+of the other room, you know.	до сусідньої кімнати, знаєш.
+That... grey... haired...!	Та... сивоволоса...!
+N-no... Calm down, Alex...	Н-ні... Спокійно, Алексе...
+Lose your head, you lose	Втратиш голову — втратиш
+everything... D-don't stoop	усе... Н-не опускайся
+down to her level.	до її рівня.
+Alright, I'm not in any	Гаразд, я не в
+position to make demands	становищі чогось від тебе
+of you... But I would really	вимагати... Але я був би дуже
+appreciate it if you would	вдячний, якби ти
+bring me 5 Runes of the	приніс мені 5 Rune of the
+Darkness as soon as possible.	Darkness якнайшвидше.
+Oh! Thank you	О! Щиро
+so much, I'm sure	дякую, я певен,
+these Runes will help	ці Rune допоможуть
+us in our research. I know	нам у дослідженнях. Знаю,
+this isn't much, but please	це небагато, але, будь ласка,
+accept this Old Blue Box.	прийми цей Old Blue Box.
+Research?	Дослідженнях?
+Since when did	Відколи це ти
+you do research?	займаєшся дослідженнями?
+Gosh, Julian,	Боже, Юліане,
+will you just	може, ти просто
+shut up for a bit?	трохи помовчиш?
+Why? I'm the one who	А що? Це ж я
+does all the grunt work	роблю всю чорну роботу
+and actual research.	й справжні дослідження.
+You think you're so	Ти вважаєш себе таким
+big just ''supervising...''	важливим, бо лише «наглядаєш...»
+J-Julian!	Ю-Юліане!
+Right, right, we've	Так, так, у нас
+got a visitor. Yeah,	гість. Так,
+okay, sorry about that.	гаразд, вибач.
+I'm sorry about all	Вибач за все
+this. If you don't mind,	це. Якщо ти не проти,
+we'll continue our research	ми продовжимо дослідження
+and hopefully finish our	й, сподіваюся, скоро закінчимо
+project soon. Thanks once	проєкт. Ще раз дякую
+again for all of your help.	за всю твою допомогу.
+Hm? Oh, this isn't	Гм? О, цього
+enough Runes of the	не вистачає Rune of the
+Darkness. I asked you	Darkness. Я просив тебе
+to bring me 5 of them...	принести мені 5 штук...
+...Darn it! I think I might	...Чорт! Здається, я
+have miscalculated. Maybe	прорахувався. Може, мені
+I really do need more of	справді потрібно більше
+these. What am I gonna do?	їх. Що ж мені робити?
+And what is that grey haired	І що задумала та сивоволоса
+crone thinking? Hmmmm...	карга? Гм-м-м...
+O-Oh! I had no idea that	О-О! Я й не знав, що
+you were there! Y-you	ти тут! Т-ти
+didn't hear anything	не чув нічого
+s-strange, did you?	д-дивного, правда?
+The grey haired crone	Сивоволоса карга
+offered you a part time	запропонувала тобі
+job, but won't pay you?	підробіток, але не заплатить?
+She's really shameless!	Яка ж вона безсоромна!
+We don't have much to pay	У нас небагато грошей для
+volunteers, but we should	добровольців, але ми мусимо
+at least give them something!	хоча б щось їм давати!
+How can she do this?! Oh, er,	Як вона може таке робити?! О, е-е,
+let me introduce myself first.	дозволь спершу представитися.
+As supervisor of this	Як керівникові цієї
+operation, I'm ashamed to	операції, мені соромно
+say that the excavation is	казати, що розкопки
+proceeding behind schedule.	відстають від графіка.
+If only that grey haired crone	Якби ж тієї сивоволосої карги
+in the next room weren't here!	в сусідній кімнаті тут не було!
+I can't work with	Я зовсім не можу працювати
+her at all! She's	з нею! Вона
+manipulative, greedy,	маніпуляторка, жадібна,
+selfish, and two faced!	егоїстична й дволика!
+There's got to be another	Має бути якась інша
+reason why she's here...!	причина, чому вона тут...!
+something? I'm sorry,	щось? Вибач,
+but I can't help you	але я не можу тобі допомогти
+right now. I'm pretty	зараз. Я дуже
+busy, so I just want to	зайнятий, тож хочу, щоб
+be left alone for a while.	мене на якийсь час залишили в спокої.
+[Laura]	[Лаура]
+Hm? What are you doing	Гм? Що ти тут
+here? Ashe, Ashe! Get	робиш? Еш, Еш! Виведи
+this person out of here!	цю людину звідси!
+Hm? Oh, you must be	Гм? О, ти, мабуть,
+here in response to our	прийшов за нашим
+recruitment notice, yes?	оголошенням про набір, так?
+Let me take a look at you...	Дай-но я на тебе подивлюся...
+Oh, you're all skin and bone!	Ох, та ти шкіра та кістки!
+I can't use someone like you.	Мені такі не потрібні.
+I'm Laura Laurence, the	Я Лаура Лоренс,
+Rune-Midgarts Kingdom rep	представниця Королівства Rune-Midgarts
+My assistant, Ashe	Мій помічник, Еш
+Milton, is right over	Мілтон, он там.
+there. Say, 'Hello,' Ashe.	Скажи «Привіт», Еше.
+[Ashe]	[Еш]
+As you may already know,	Як ти, мабуть, уже знаєш,
+we're here to uncover relics	ми тут, щоб відкопати реліквії
+from the Odin Shrine. However,	з Odin Shrine. Однак
+the shrine is infested with	святилище кишить
+powerful creatures that a weak	могутніми істотами, яких слабка
+woman like me can never defeat.	жінка, як я, ніколи не переможе.
+Would you let a poor	Невже ти відпустиш бідну
+fragile woman like me go	тендітну жінку, як я, туди
+in there alone? Someone like	саму? Хтось такий, як
+you must go in there for me.	ти, мусить піти туди замість мене.
+Hence, the recruitment notice.	Звідси й оголошення про набір.
+Now, we can't actually pay	Утім, ми не можемо заплатити
+you for your work. In fact,	тобі за роботу. Власне,
+we have absolutely nothing to	нам абсолютно нічого
+give you. But you'd be doing	тобі дати. Але ти зробиш
+a great service your country,	велику послугу своїй країні,
+the Rune-Midgart's Kingdom.	Королівству Rune-Midgarts.
+Think about it!	Подумай лишень!
+You'd be making a great	Ти зробиш великий
