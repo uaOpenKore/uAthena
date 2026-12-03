@@ -104757,3 +104757,303 @@ I must go back to the expedition camp to report to Doha!	Треба повертатися до та
 First the report culprit was..	Спершу, викрадачем звіту був..
 Cheshire	Cheshire
 BK	BK
+It was Cheshire	Це був Cheshire
+Cheshire is a feline.	Cheshire — котячий.
+and the bandana was to hid his ears.	а бандана — щоб приховати вуха.
+Ahat? It can't be him.	Ahat? Не може бути.
+Ahat doesn't fit the witness information.	Ahat не відповідає свідченням.
+BK?	BK?
+Nonsense	Нісенітниця
+Why would Cheshire try to steal the report?	Навіщо Cheshire красти звіт?
+No idea.	Гадки не маю.
+To make the conflict between 3 countries worse	Щоб загострити конфлікт між 3 країнами
+We don't know the actual reason at this point.	Справжньої причини ми поки не знаємо.
+But what will Cheshire gain out of this?	Але що Cheshire з цього матиме?
+To bring conflict between the three countries?	Посіяти конфлікт між трьома країнами?
+What will Cheshire gain out of this?	Що Cheshire з цього матиме?
+Cheshire's master is Ahat.	Господар Cheshire — Ahat.
+So all his actions are to..	Отже, усі його дії — щоб..
+Cheshire is plotting on his own.	Cheshire змовляється сам.
+Ahat must be ordering him.	Мабуть, це наказ Ahat.
+Cheshire arbitrary?	Cheshire діє самовільно?
+Yes. Ahat must have order him.	Так. Мабуть, це наказ Ahat.
+But why would Ahat do that?	Але навіщо Ahat це робити?
+Conflict between three countries? Or the report content?	Конфлікт між трьома країнами? Чи зміст звіту?
+Let's think Ahat over.	Обміркуймо Ahat.
+Ahat came from the crack.	Ahat прийшов із тріщини
+and has no records before that.	й не має записів до того.
+And tries to erase all traces found near the crack.	І намагається стерти всі сліди біля тріщини.
+And Ahat wants to eliminate...	А Ahat хоче знищити...
+Ahat himself.	Самого Ahat.
+Morocc because of the crack?	Morocc через тріщину?
+Yes, Ahat might be a trace of himself.	Так, Ahat, можливо, і є слідом самого себе.
+Saphas want to hide something that is why they hired me	Sapha хочуть щось приховати, тому й найняли мене
+that doesn't belong to any influence can be used as a puppet to do his dirty work.	того, хто не належить до жодного впливу, можна використати як маріонетку для брудної роботи.
+A bit dramatic but we cannot rule out the evil lord Morocc.	Трохи драматично, але злого володаря Morocc відкидати не можна.
+Because the crack was created by the evil lord Morocc himself.	Бо тріщину створив сам злий володар Morocc.
+Ahat and the crack and then Morocc..	Ahat і тріщина, а тоді Morocc..
+I can tell there is a relationship between them but I can't pinpoint it.	Я відчуваю, що між ними є зв'язок, але не можу його вловити.
+And in the expedition's report...	А в звіті експедиції...
+Content of conflict between three countries.. 	Зміст про конфлікт між трьома країнами.. 
+Content about evil lord Morocc..	Зміст про злого володаря Morocc..
+There was something about the conflict between three countries..	Там було щось про конфлікт між трьома країнами..
+But.. I don't think it all adds up?	Але.. гадаю, усе не сходиться?
+Yes. There is a report from the tracking team led by Echinacea.	Так. Є звіт від команди переслідування на чолі з Echinacea.
+It was about the evil lord Morocc.	Він про злого володаря Morocc.
+Oh no. I don't know.	Ой ні. Я не знаю.
+You made a decision.	Ти ухвалив рішення.
+If possible, please help Ahat and keep a close eye on him.	Якщо можна, допомагай Ahat і пильно за ним стеж.
+I will prepare myself to confront him whenever he becomes a threat.	Я підготуюся протистояти йому, щойно він стане загрозою.
+This is the best I can do now.	Це найкраще, що я зараз можу.
+I only hope nothing sad will happen.	Лише сподіваюся, що нічого сумного не станеться.
+I'm sorry to take your time. I will send you out now.	Вибач, що забрала твій час. Зараз я тебе випущу.
+It was great to talk with you today.	Сьогодні було чудово з тобою поговорити.
+Me too.	Мені теж.
+Let's keep our meeting a secret, alright?	Тримаймо нашу зустріч у таємниці, гаразд?
+I'm very tired because I had too much work today.	Я дуже втомилася, бо сьогодні було забагато роботи.
+Ravail can only favor Ahat because he does this all by himself.	Ravail може віддавати перевагу лише Ahat, бо той усе робить сам.
+I must do my best too.	Я теж маю старатися.
+I don't want to do less than Ahat.	Не хочу робити менше за Ahat.
+I meant in many aspects.	Я мала на увазі в багатьох сенсах.
+Ahat takes a walk with Cheshire sometimes.	Ahat іноді гуляє з Cheshire.
+They don't go far but often to the Jorhi Forest around dawn.	Вони не ходять далеко, але часто бувають у Jorhi Forest на світанку.
+You get to see him walking if you are lucky.	Якщо пощастить, побачиш, як він гуляє.
+Cheshire wears convenient clothes when walking, if that satisfies your curiosity.	На прогулянках Cheshire вдягає зручний одяг, якщо це вгамує твою цікавість.
+You are always up and about.	Ти завжди на ногах.
+I'm always watching Ahat.	Я завжди стежу за Ahat.
+Do you think I'm overdoing it?	Думаєш, я перегинаю?
+No, I wish I was wrong.	Ні, хотіла б я помилятися.
+But this unknown anxiety makes me more suspicious about Ahat.	Але ця незрозуміла тривога робить мене ще підозріливішою щодо Ahat.
+It is very tragic and sad to become suspicious of someone.	Підозрювати когось дуже трагічно й сумно.
+It is more worse if you can never share the sadness with anyone.	Ще гірше, якщо цим смутком ні з ким не можна поділитися.
+You are fine.	Ти молодець.
+Then give up now.	Тоді здайся зараз.
+I feel a lot better.	Мені набагато краще.
+This is called pampering, right?	Це називається розпещувати, так?
+I must have taken much of your time.	Я, мабуть, забрала багато твого часу.
+I must become more stronger.	Мені треба стати сильнішою.
+Calculate your request activities with the ^800080Transport Dept. 1 Manager^000000 at Operations and then come back.	Підрахуй свої замовлення з ^800080Начальником Транспортного відділу 1^000000 в Операційному центрі, тоді повертайся.
+We're done for the day. You can report back to the ^800080Transport Dept. 1 Manager^000000 at Operations. Good luck.	На сьогодні все. Можеш доповісти ^800080Начальникові Транспортного відділу 1^000000 в Операційному центрі. Удачі.
+The Transport Dept. 1 and 2	Транспортні відділи 1 і 2
+brings in rare items	привозять рідкісні предмети,
+that are not available	яких немає
+It is one of the	Це один із
+key departments that	ключових відділів, що
+obtains the rich supplies	добуває багаті запаси
+mostly from the Midgard Continent.	переважно з континенту Midgard.
+Finally, I have a request for you. It is an important one so I need you to be focused.	Нарешті, маю для тебе замовлення. Важливе, тож будь зосереджений.
+The high minister is looking for the Midgard product, Witherless Roses these days.	Вищий міністр останнім часом шукає товар із Midgard — Witherless Rose.
+Not sure if it's a good gift but some have seen him with it on his head and showing it off.	Не знаю, чи це добрий подарунок, але дехто бачив, як він носить її на голові й хизується.
+So... I know this is difficult to ask for but please bring me 1 Witherless Rose. This is just between you and me.	Тож... знаю, прохати важко, але, будь ласка, принеси мені 1 Witherless Rose. Це лише між нами.
+You have received a request named ^800080Respect for Taste^000000.	Ти отримав замовлення ^800080Повага до смаку^000000.
+The industrial research center researches ways of refining Bradium efficiently but they are always short on test materials.	Промисловий дослідницький центр досліджує способи ефективної очистки Bradium, але їм завжди бракує матеріалів для дослідів.
+I heard there is a merchant in the adventurer's city who sells Glass Tubes. I will need 4 of them.	Я чув, що в місті шукачів пригод є торговець, який продає Glass Tube. Мені потрібно 4.
+You have received a request named ^800080Tools for Experiment^000000.	Ти отримав замовлення ^800080Інструменти для досліду^000000.
+The pub owner said he wants to give a gift to all his regular Sapha customers.	Власник пабу сказав, що хоче подарувати подарунок усім своїм постійним клієнтам-Sapha.
+But doesn't know what to give. If you see any interesting gifts in Midgard, can bring back 5 of them?	Але не знає, що подарувати. Якщо побачиш у Midgard цікаві подарунки, принесеш 5?
+You have received a request named ^800080Fine Gift Samples^000000.	Ти отримав замовлення ^800080Зразки гарних подарунків^000000.
+A request from the pub owner. He says he can't use disposable leaf plates for regular customers.	Замовлення від власника пабу. Каже, що не може подавати постійним клієнтам на одноразових листових тарілках.
+He is asking for 15 solid, white chinas from Midgard.	Він просить 15 міцних білих порцелянових тарілок із Midgard.
+You have received a request named ^800080Courtesy for Regular^000000.	Ти отримав замовлення ^800080Повага до постійних^000000.
+I have a personal request. I heard there is a round transparent handicraft in Midgard.	У мене особисте замовлення. Я чув, що в Midgard є кругла прозора ремісницька річ.
+I think they are called Glass Beads.	Здається, вона зветься Glass Bead.
+We have similar manufactured items here but nothing compared to the elaborate sphere there.	У нас є схожі вироби, але ніщо не зрівняється з тамтешньою витонченою кулею.
+Please get me 10 of them.	Будь ласка, дістань мені 10 штук.
+You have received a request named ^800080Special Package^000000.	Ти отримав замовлення ^800080Особлива посилка^000000.
+Hmm... I don't know how to start. The high minister is requesting for puppets from Midgard.	Хм... Не знаю, з чого почати. Вищий міністр просить ляльок із Midgard.
+I don't know what it is but since the high minister is asking for it, it must be used for a very important purpose.	Не знаю, що це, але раз просить вищий міністр, мабуть, для дуже важливої мети.
+Please bring 15 of them.	Будь ласка, принеси 15 штук.
+You have received a request named ^800080Dangerous Request^000000.	Ти отримав замовлення ^800080Небезпечне замовлення^000000.
+I heard there is a trend among many of my colleagues here about a musical accessory made from a Bill of Birds from Midgard.	Я чув, що серед багатьох моїх колег тут модна музична прикраса з Bill of Birds із Midgard.
+I'm thinking of distributing them within the Operations building.	Думаю роздати їх в Операційному центрі.
+Can you buy and bring back 50 of them?	Можеш купити й принести 50 штук?
+You have received a request named ^800080Strange Trend^000000.	Ти отримав замовлення ^800080Дивна мода^000000.
+The pub owner said he wanted to decorate the pub with something called Clam Shells.	Власник пабу сказав, що хоче прикрасити паб чимось під назвою Clam Shell.
+Please bring back about 50 of them.	Будь ласка, принеси близько 50 штук.
+I have no idea how he will use them but I think he has a very unique taste after being acquainted with many adventurers.	Гадки не маю, як він їх використає, але, здається, після знайомства з багатьма шукачами пригод у нього дуже своєрідний смак.
+You have received a request named ^800080Unknown Usage^000000.	Ти отримав замовлення ^800080Невідоме призначення^000000.
+We don't have cuisine for ourselves but many adventurers seem to enjoy the art of eating.	Власної кухні в нас немає, але багато шукачів пригод, схоже, насолоджуються мистецтвом їжі.
+So the pub owner needs a plate for his new cuisine.	Тож власникові пабу потрібна тарілка для нової страви.
+He asked for 20 Crab Shells.	Він попросив 20 Crab Shell.
+I have no idea where you can get them but... good luck.	Гадки не маю, де їх дістати, але... удачі.
+You have received a request named ^800080Other World Cuisine^000000.	Ти отримав замовлення ^800080Кухня іншого світу^000000.
+I think the most useful Midgard item is Scells.	Гадаю, найкорисніший предмет Midgard — Scell.
+Use Scells to fill any crack or holes in a building and then mix and plaster grinded Garlet to it and the building is maintained quick and simple.	Заповнюєш Scell тріщини чи дірки в будівлі, тоді змішуєш і замазуєш розтертим Garlet — і будівлю відремонтовано швидко й просто.
+Can you bring back 30 of them?	Можеш принести 30 штук?
+You have received a request named ^800080Filling in Cracks^000000.	Ти отримав замовлення ^800080Заповнення тріщин^000000.
+Garlets are an element in building maintenance.	Garlet — складник для ремонту будівель.
+It is one of the most important materials in buildings.	Це один із найважливіших будівельних матеріалів.
+Before Garlets were available, we crushed and used Zargons but they have become difficult to come by.	До появи Garlet ми товкли й використовували Zargon, але їх стало важко дістати.
+Please bring back 40 of them.	Будь ласка, принеси 40 штук.
+You have received a request named ^800080Adhesive Material^000000.	Ти отримав замовлення ^800080Клейкий матеріал^000000.
+You can check details of the request and who to report back to by opening the ^800080Quest Window^000000.	Подробиці замовлення й те, кому доповідати, можна переглянути у ^800080Вікні завдань^000000.
+Have you met the ^990099Transport Dept. 2 Manager^000000 at Operations? I will give you a new request after you clear your request history.	Ти зустрівся з ^990099Начальником Транспортного відділу 2^000000 в Операційному центрі? Я дам тобі нове замовлення, коли очистиш історію замовлень.
+I don't have any requests for you now. Report back to the ^990099Transport Dept. 2 Manager^000000 at Operations after you complete all requests.	Зараз у мене немає для тебе замовлень. Виконавши всі замовлення, доповідай ^990099Начальникові Транспортного відділу 2^000000 в Операційному центрі.
+You'd rather go to see Calyon for him to explain you about Transport 1,2 Department.	Краще сходи до Calyon, хай він пояснить тобі про Транспортні відділи 1 і 2.
+Since I am not good at speaking.	Бо говорити я не мастак.
+Request...Yeah, there is some. Wait a second.	Замовлення... Так, є дещо. Зачекай секунду.
+........ (rummaging)	........ (нишпорить)
+..............(rustling sound)	..............(шурхіт)
+Those Tatachos are so quick if we want to catch them which is pretty hard.	Ці Tatacho такі прудкі, що зловити їх досить важко.
+So the galtens here lure them with Monster's Feed. It's said that there is an expert who does that job, please get 100 Monster's feed.	Тож тутешні galten заманюють їх Monster's Feed. Кажуть, є фахівець, що цим займається, будь ласка, дістань 100 Monster's Feed.
+I got you a request named ^880088Bait for Tatacho Hunting^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Принада для полювання на Tatacho^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+The pub owner wants some apple to learn how to cook well.	Власник пабу хоче яблук, щоб навчитися добре готувати.
+But I never heard of any adventurers from Midgard who were fond of his food. Anyway he says that he will try, so get 100 apples for him.	Але я ніколи не чув, щоб шукачам пригод із Midgard подобалася його їжа. Хай там як, каже, що спробує, тож дістань йому 100 яблук.
+I got you a request named ^880088Swordmanship Practice^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Тренування майстерності меча^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+This is a request from the pub owner. He wants some reddish vegetable in order to have a colorful dish.	Це замовлення від власника пабу. Він хоче червонуватого овоча, щоб страва була барвистою.
+Well..... Carrot, is it? Anyway it's being called with that name in your land... I don't really have any expectation. Sorry. I just was talking myself before. Please do prepare 100 of them.	Ну..... Морква, так? Хай там як, у вашій землі її так називають... Я нічого особливо не чекаю. Вибач. Це я сам до себе. Будь ласка, приготуй 100 штук.
+I got you a request named ^880088Pretty reddish vegetable^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Гарний червонуватий овоч^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+It's said that there had been an explosion in the pub. People say it was because of some vegetable named Pumpkin which was being thoroughly roasted on the fire.	Кажуть, у пабі стався вибух. Кажуть, через якийсь овоч на ім'я гарбуз, який ретельно смажили на вогні.
+for this incident, no pumpkin left. So it will be appreciated if you can find 100 pumpkins.	через цей випадок гарбузів не лишилося. Тож буду вдячний, якщо знайдеш 100 гарбузів.
+I got you a request named ^880088Tenacity of the pub owner^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Завзятість власника пабу^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+The pub owner has requested that.... He misses sweet potato which he used to eat when he was young. He wants 50 sweet potatos.	Власник пабу просить.... Він сумує за бататом, який їв у дитинстві. Хоче 50 батату.
+I can understand him since he is away from home for long time. By chance you visit Midgard, please try to get them.	Я можу його зрозуміти, бо він давно далеко від дому. Якщо випадково будеш у Midgard, спробуй дістати.
+I got you a request named ^880088Taste like home cooking^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Смак домашньої кухні^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+The pub owner wants to cook something strange. He said it will be Roasted Banana but I reckon he's cooked something similar before... 	Власник пабу хоче приготувати щось дивне. Каже, буде Смажений банан, але, здається, щось схоже він уже готував... 
+Well, I can't remember much. Anyway... You need to get 100 Bananas.	Ну, я мало що пам'ятаю. Хай там як... Тобі треба дістати 100 бананів.
+I got you a request named ^880088Harzardous plant when burnt^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Рослина, небезпечна при горінні^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+This request is from the pub owner. He wants some meat.	Це замовлення від власника пабу. Він хоче м'яса.
+Nothing else in his request direction. It will be enough with 50 chunks. I wonder if he really is running his business...	Більше нічого в замовленні немає. Вистачить 50 шматків. Цікаво, чи він справді веде справу...
+I got you a request named ^880088Unexpectedly Normal^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Несподівано звичайне^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+I'd like to give a present to the pub owner. This is a personal request so you don't have to get stressed for this. Few days ago, I saw the pub owner frustrated with all broken ladles.	Я хотів би зробити подарунок власникові пабу. Це особисте замовлення, тож не напружуйся. Кілька днів тому я бачив, як власник пабу засмучувався через поламані черпаки.
+It seemed that he made it himself by I felt pitiful for him, so I want you to get 20 black ladles which can be purchased in Midgard.	Схоже, він робив їх сам, і мені стало його шкода, тож хочу, щоб ти дістав 20 чорних черпаків, які можна купити в Midgard.
+I got you a request named ^880088Gift with heart^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Подарунок від серця^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+The high minister wanted mirrors made from Midgard crystal. There are many Manukan mirrors but he seems to prefer to Midgard ones.	Вищий міністр захотів дзеркал із кришталю Midgard. Дзеркал Manuk багато, але він, схоже, віддає перевагу мідгардським.
+I am actually a bit worried but there must be a reason for our 'wise' high minister.	Мене це трохи непокоїть, але в нашого «мудрого» вищого міністра має бути причина.
+I got you a request named ^880088Respect for Taste 2^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Повага до смаку 2^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+The pub owner is requesting something this time. He wants 2 Pineapples and wants you to know that...	Цього разу щось просить власник пабу. Хоче 2 ананаси й просить передати, що...
+I got you a request named ^880088Resolution of the pub owner^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Рішучість власника пабу^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+Again....The pub owner's request. He wants 2 Melons and wants you to know that...	Знову.... Замовлення власника пабу. Хоче 2 дині й просить передати, що...
+I got you a request named ^880088Rage of the pub owner^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Лють власника пабу^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+previous requests with the ^990099Hunting Dept. 2 Manager^000000.	попередні замовлення з ^990099Начальником Мисливського відділу 2^000000.
+I do not have any additional requests. Please report to the ^990099Hunting Dept. 2 Manager^000000 at Operations to report request completion.	У мене немає додаткових замовлень. Щоб здати виконане, доповідай ^990099Начальникові Мисливського відділу 2^000000 в Операційному центрі.
+As you know better	Як ти краще знаєш
+and Laponte explained to you	і як уже пояснив тобі
+already	Laponte,
+I just can offer you	я можу запропонувати тобі
+one single request a day.	лише одне замовлення на день.
+For sure	Певна річ,
+you will get more interesting	цікавіші замовлення
+request, after	ти отримаєш, коли
+you raise your levels	піднімеш рівні,
+don't feel bad with	не засмучуйся через
+the simple request at first	прості замовлення спочатку
+Our scout who went to Rapine is being attacked by cute child looking monsters.	На нашого розвідника, що пішов у Rapine, нападають милі монстри, схожі на дітей.
+So we need to hunt them inevitably, and you are the one for hunting them since you are not from Rapine.	Тож нам неминуче треба на них полювати, і ти саме той, хто вполює їх, бо ти не з Rapine.
+I got you a request named ^990099A child on the flower^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^990099Дитя на квітці^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+Are you aware of the child looking flower, Pinguicula? People say there has been a mutant of that flower.	Ти знаєш схожу на дитину квітку Pinguicula? Кажуть, з'явився її мутант.
+They are very violent and aggressive so the troops from Rapine have been sent to slay them. Please go to check up and treat it before they are spread all over the area.	Вони дуже буйні й агресивні, тож на їх знищення послали війська з Rapine. Будь ласка, піди перевір і розберися, поки вони не поширилися всюди.
+I got you a request named ^990099Twisted Love^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^990099Викривлене кохання^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+Some mineral collectors are missing, and it seems to be done by nepenthes for sure.	Кілька збирачів мінералів зникли, і це точно справа nepenthes.
+Nepenthes is similar to Mandragora. We gotta do something in order to protect people from more damage.	Nepenthes схожі на Mandragora. Треба щось робити, щоб захистити людей від подальшої шкоди.
+I got you a request named ^990099Dangerous Plant Removal^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^990099Знищення небезпечних рослин^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+They've discovered the centipede larva habitat. We can remove them now so there will be less mom centipedes.	Знайдено місце проживання личинок сороканіжок. Тепер ми можемо їх прибрати, і сороканіжок-матерів поменшає.
+Would you find them and kill them? You will have to be careful with the mom centipedes around them.	Знайдеш їх і вб'єш? Остерігайся сороканіжок-матерів поруч із ними.
+I got you a request named ^990099Larva Extermination^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^990099Знищення личинок^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+Miners heading to Nidhogg's nest, it's been reported that the miners were attacked by a strange thing.	Повідомляють, що на шахтарів, які йшли до гнізда Nidhogg, напало щось дивне.
+It's said that it was human looking water, but it must be an evil thing which is not water spirit. Perhaps the Nidhogg Dungeon is the origin so please visit there to check up.	Кажуть, це була вода, схожа на людину, але це, мабуть, щось зле, а не дух води. Може, джерело — Nidhogg Dungeon, тож, будь ласка, сходи перевір.
+I got you a request named ^990099Demon of Water^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^990099Водяний демон^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+Tatachos were originally beautiful birds, and they could fly. But since they settled here where there is no natural enemy, they started to be fat and lazy,	Tatacho колись були гарними птахами й уміли літати. Але оселившись тут, де немає природних ворогів, вони стали товстими й лінивими,
+And finally they became like now, so ugly birds. You will be a good natural enemy for them.	і зрештою стали такими, як тепер, — потворними птахами. Ти будеш для них добрим природним ворогом.
+I got you a request named ^990099Bird with ugly face^000000 You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^990099Птах із потворним обличчям^000000 Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+I do not have any additional requests. Please report to the ^990099Hunting Dept. 1 Manager^000000 at Operations to report request completion.	У мене немає додаткових замовлень. Щоб здати виконане, доповідай ^990099Начальникові Мисливського відділу 1^000000 в Операційному центрі.
+previous requests with the ^990099Hunting Dept. 1 Manager^000000.	попередні замовлення з ^990099Начальником Мисливського відділу 1^000000.
+I'm responsible of allocating	Я відповідаю за розподіл
+requests from other departments	замовлень від інших відділів,
+related to hunting	пов'язаних із полюванням
+monsters to	на монстрів, між
+adventurers.	шукачами пригод.
+Each adventurer is randomly assigned	Кожному шукачеві пригод випадково видається
+to one request each day	одне замовлення на день,
+and the range of the request	а діапазон замовлень,
+assigned is limited to	які видаються, обмежено
+the adventurer's training level.	рівнем тренування шукача пригод.
+Advanced jobs are assigned	Складніші роботи даються
+to adventurers who	шукачам пригод, які
+advance in their battle skills	вдосконалюють бойові вміння,
+so no need to be upset if	тож не засмучуйся, якщо
+your first few requests are small.	перші замовлення невеликі.
+This is a very small request. Baby dragons that hatch near Yggdrasilberry roots are reported to be hatching nearby.	Це зовсім невелике замовлення. Повідомляють, що біля коренів Yggdrasilberry вилуплюються драконячі малята.
+Eliminating the baby dragon is important but we mustn't ignore that removing the root cause will prevent this request from coming up again in the future.	Знищити драконячих малят важливо, але не можна забувати, що усунення першопричини запобіжить появі цього замовлення в майбутньому.
+I got you a request named ^880088Remove Root Cause^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Усунути першопричину^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+Received reports of sightings of an unknown huge winged insect near the Rapine camp recently.	Останнім часом надходять повідомлення про невідому величезну крилату комаху біля табору Rapine.
+We don't know how far the infestation of this insect may spread so please exterminate as many as you spot.	Ми не знаємо, наскільки може поширитися ця комаха, тож, будь ласка, винищуй усіх, кого побачиш.
+I got you a request named ^880088Violent Winged Insect^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Буйна крилата комаха^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+This just came in from colleagues working in the mine.	Це щойно надійшло від колег, що працюють у шахті.
+The baby dragons living near Yggdrasilberry roots are destroying the grounds near the mines. It will get dangerous if we don't take care of it.	Драконячі малята, що живуть біля коренів Yggdrasilberry, руйнують землю біля шахт. Якщо з цим не розібратися, стане небезпечно.
+Please wipe out the baby dragons near Yggdrasilberry.	Будь ласка, знищ драконячих малят біля Yggdrasilberry.
+I got you a request named ^880088Work Interference^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Перешкода роботі^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+A new race called Naga was found inhabiting the swamp near the Rapine camp.	У болоті біля табору Rapine знайшли нову расу — Naga.
+The problem is that they are primitive intellectuals and are violent.	Біда в тому, що вони примітивно розумні й агресивні.
+We will have many conflicts with them in the future if they expand their colony. Please go eliminate the adult Nagas.	Якщо вони розширять колонію, у майбутньому в нас буде з ними багато конфліктів. Будь ласка, знищ дорослих Naga.
+I got you a request named ^880088Intelligent Snakes^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Розумні змії^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+We get continuous reports of sightings of a legendary winged white horse near by the Rapine base.	Постійно надходять повідомлення, що біля бази Rapine бачили легендарного крилатого білого коня.
+Can you go there in person and take a look? ... 	Можеш піти туди особисто й поглянути? ... 
+It could be a hallucination so please make sure to touch it with your bare hand to make sure it is a living creature.	Це може бути галюцинація, тож обов'язково доторкнися до нього голою рукою, щоб переконатися, що це жива істота.
+I got you a request named ^880088Legendary Creature^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Легендарна істота^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+Centipede's reproduction is another problem but also their appetite is threatening own survival.	Розмноження сороканіжок — ще одна проблема, але їхній апетит загрожує й нашому виживанню.
+They absorb Bradium minerals and damage our mining grounds	Вони поглинають мінерали Bradium і руйнують наші копальні
+Many of our Sapha colleagues have lost their lives to the Centipedes. Please exterminate them.	Багато наших колег-Sapha загинули від сороканіжок. Будь ласка, винищ їх.
+I got you a request named ^880088Insects with an Appetite^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Комахи з апетитом^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+Got a report that Bradium raw minerals in the mines are alive.	Надійшло повідомлення, що сирі мінерали Bradium у шахтах ожили.
+Looks like Bradium raw minerals were turned into Golems by an ancient spell and now we may need to close down our mines because of them. Can you please go and eliminate them? 	Схоже, давнє закляття перетворило сирі мінерали Bradium на големів, і тепер через них, можливо, доведеться закрити шахти. Можеш піти й знищити їх? 
+I got you a request named ^880088Moving Rocks^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Рухоме каміння^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+That's okay.	Нічого страшного.
+We are not that unfortunate to receive help from you.	Ми не настільки нещасні, щоб приймати допомогу від тебе.
+Have you already met the ^990099Supply Dept. 1 Manager^000000 at Operations? I will give you a new request after you clear your request history.	Ти вже зустрівся з ^990099Начальником Відділу постачання 1^000000 в Операційному центрі? Я дам тобі нове замовлення, коли очистиш історію замовлень.
+I don't have any requests for you now. Report back to the ^990099Supply Dept. 1 Manager^000000 at Operations after you complete all requests.	Зараз у мене немає для тебе замовлень. Виконавши всі замовлення, доповідай ^990099Начальникові Відділу постачання 1^000000 в Операційному центрі.
+Adventurers help me	Шукачі пригод допомагають мені
+deliver various items	доставляти різні предмети,
+produced here to	вироблені тут,
+other parts of the	в інші частини
+area.	місцевості.
+There is no restrictions	Обмежень на роботу
+to the job but	немає, але
+some jobs are difficult than others.	деякі роботи складніші за інші.
+They say that this area was a wetland very long ago. But for some reason the environment has changed gradually over the years.	Кажуть, дуже давно тут були болота. Але чомусь довкілля з роками поступово змінилося.
+There is a patch of land nearby the Rapine camp that is still preserved. Can you bring back a Withered Flower sample? It will be a good sample to research on environmental changes.	Біля табору Rapine є ділянка землі, що досі збереглася. Можеш принести зразок Withered Flower? Це буде добрий зразок для дослідження змін довкілля.
+I got you a request named ^880088Withered Flower^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Зів'яла квітка^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+The Bradium refine machinery is broken and now we are short supplying refined Bradium to our colleagues working at the mine.	Машина для очищення Bradium зламалася, і тепер ми не можемо постачати очищений Bradium колегам, що працюють у шахті.
+So we are using all our adventurers to help collect refined Bradium. Please bring back 3 refined Bradiums from the Bradium Golem.	Тож ми залучаємо всіх шукачів пригод до збору очищеного Bradium. Будь ласка, принеси 3 очищені Bradium із Bradium Golem.
+I got you a request named ^880088Welcomed Mineral^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Бажаний мінерал^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+I have a request to bring in 16 Dragon's Manes.	У мене замовлення принести 16 Dragon's Mane.
+Dragon's Mane is only dropped in small volumes by the Dracos and is very valuable. It is used in our indigenous designs in our flags, clothes and field equipment.	Dragon's Mane випадає з Draco лише в малій кількості й дуже цінна. Її використовують у наших самобутніх візерунках на прапорах, одязі й польовому спорядженні.
+I got you a request named ^880088Valuable Textile^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Цінна тканина^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+This is a request from the pub for the food of people from other worlds. They want Dragon Tails to use as a cooking ingredient for field food that can be stored extensively.	Це замовлення з пабу на їжу для людей з інших світів. Їм потрібні Dragon Tail як інгредієнт для польової їжі, що довго зберігається.
+So humans like this. Please bring back 6 of them.	Отже, людям таке подобається. Будь ласка, принеси 6 штук.
+I got you a request named ^880088Curious Meat^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Цікаве м'ясо^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+The path that goes out of the city is now a hazardous icy road because of the snow we've been getting.	Через сніг дорога з міста тепер небезпечна й крижана.
+Spreading Pieces of Egg Shells will help and we need a lot of them. Around 26 or so will do.	Допоможе, якщо розсипати Piece of Egg Shell, і їх потрібно багато. Десь 26 вистачить.
+I got you a request named ^880088Materials to Clear Snow^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Матеріали для розчищення снігу^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+The Bradium Processing Machinery emits tremendous heat when used and cannot be stabilized with any kind of water.	Машина для обробки Bradium під час роботи виділяє величезний жар, і жодна вода її не охолоджує.
+So we mix Crystalized Teardrops obtained from Aqua Elementals from melted snow. This is a material we need daily so please bring back 6 of them.	Тож ми змішуємо Crystalized Teardrop, отримані з Aqua Elemental, із розталим снігом. Цей матеріал потрібен щодня, тож, будь ласка, принеси 6 штук.
+I got you a request named ^880088Best Cooler Material^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Найкращий охолоджувач^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+The Supply Manager has urgently requested paint to use on building maintenance throughout the city.	Начальник постачання терміново попросив фарбу для ремонту будівель по всьому місту.
+He can make enough paint by using the Fluorescent Liquid obtained from Aqua Elementals. Please bring back 26 containers of it.	Він може зробити досить фарби з Fluorescent Liquid, отриманої з Aqua Elemental. Будь ласка, принеси 26 ємностей.
+I got you a request named ^880088Best Paint^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Найкраща фарба^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+The valuable interior water bottle in the minister's room is broken. They won't be able to find who did it because there are so many visitors every day.	Цінна декоративна пляшка для води в кабінеті міністра розбилася. Хто це зробив, не знайдуть, бо щодня там так багато відвідувачів.
+Can you please bring me this valuable item from Aqua Elemental? I only need 1.	Можеш принести мені цей цінний предмет з Aqua Elemental? Потрібен лише 1.
+I got you a request named ^880088Rare Valuable^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Рідкісна цінність^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+Lining supplies for armor for the Guards are all out.	Матеріали для підкладки броні варти скінчилися.
+The scale shell from Naga are perfect lining material. Please bring back 18 of them.	Луска Naga — ідеальний матеріал для підкладки. Будь ласка, принеси 18 штук.
+I got you a request named ^880088Armory Material^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Матеріал для арсеналу^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+I got you a request named lining material for armor supplied to the guard commanders. They are different from ordinary lining.	Я дав тобі замовлення на матеріал для підкладки броні командирів варти. Він не такий, як звичайна підкладка.
+Please bring me 11 shining scales of Naga. I don't think it will be much trouble for you.	Будь ласка, принеси мені 11 блискучих лусок Naga. Гадаю, тобі це не завдасть клопоту.
+I got you a request named ^880088Advanced Armory Material^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Покращений матеріал для арсеналу^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+It is pretty embarassing that you are looking for a request with your level, you know that?	Досить соромно шукати замовлення з твоїм рівнем, знаєш?
+Calculate your request activities with the ^990099Supply Dept. 2 Manager^000000 at Operations and then come back.	Підрахуй свої замовлення з ^990099Начальником Відділу постачання 2^000000 в Операційному центрі, тоді повертайся.
+I don't have any requests for you now. Report back to the ^990099Supply Dept. 2 Manager^000000 at Operations after you complete all requests.	Зараз у мене немає для тебе замовлень. Виконавши всі замовлення, доповідай ^990099Начальникові Відділу постачання 2^000000 в Операційному центрі.
+Pura will explain the detail about the supply job. I'm soooo busy as you can see.	Pura пояснить подробиці про роботу з постачання. Я ж та-а-ак зайнятий, як бачиш.
+I just got a request. It's good that none of us wasted time.	Я щойно отримав замовлення. Добре, що ніхто з нас не марнував часу.
+It's time to repair the trumpets for Mine supervisors.	Час лагодити сурми для наглядачів шахти.
+Because those trumpets are necessary to control the miners. The mystic horn from Cornus is the perfect trumpet material, please get 5 pieces of them.	Бо ці сурми потрібні, щоб керувати шахтарями. Mystic Horn із Cornus — ідеальний матеріал для сурми, будь ласка, дістань 5 штук.
+I got you a request named ^880088Supervisor's Tool^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Інструмент наглядача^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+It seems that there isn't enough amount of fur which is for the adventurers.	Схоже, хутра для шукачів пригод не вистачає.
+It will be necessary to get some fur from Tatacho. 21 lumps will be enough.	Доведеться дістати хутро з Tatacho. Вистачить 21 жмута.
+I got you a request named ^880088Preparation for Heating^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Підготовка до опалення^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+There was a request from the pub to collect 27 bug legs.	З пабу надійшло замовлення зібрати 27 лапок комах.
+They don't wanna reveal the reason why they need them. Anyway, thank you.	Навіщо вони їм, не кажуть. Хай там як, дякую.
+I got you a request named ^880088Suspicious Food^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Підозріла їжа^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+Zargon is very popular among the residents here. It's a beautiful, round shaped ball and can be used as a adhesive when its powder is mixed with water.	Zargon дуже популярний серед тутешніх мешканців. Це гарна кругла кулька, а її порошок, змішаний із водою, можна використовувати як клей.
+Heard that it's very common material from the adventurers' land. Would you get some? It will be enough with 26 Zargons.	Чув, що в землі шукачів пригод це дуже поширений матеріал. Дістанеш трохи? Вистачить 26 Zargon.
+I got you a request named ^880088Useful Material^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Корисний матеріал^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.

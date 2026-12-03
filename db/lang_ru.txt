@@ -104757,3 +104757,303 @@ I must go back to the expedition camp to report to Doha!	Нужно возвращаться в ла
 First the report culprit was..	Сначала, похитителем отчёта был..
 Cheshire	Cheshire
 BK	BK
+It was Cheshire	Это был Cheshire
+Cheshire is a feline.	Cheshire — кошачий.
+and the bandana was to hid his ears.	а бандана — чтобы скрыть уши.
+Ahat? It can't be him.	Ahat? Не может быть.
+Ahat doesn't fit the witness information.	Ahat не соответствует показаниям.
+BK?	BK?
+Nonsense	Чепуха
+Why would Cheshire try to steal the report?	Зачем Cheshire красть отчёт?
+No idea.	Понятия не имею.
+To make the conflict between 3 countries worse	Чтобы обострить конфликт между 3 странами
+We don't know the actual reason at this point.	Настоящей причины мы пока не знаем.
+But what will Cheshire gain out of this?	Но что Cheshire с этого получит?
+To bring conflict between the three countries?	Посеять конфликт между тремя странами?
+What will Cheshire gain out of this?	Что Cheshire с этого получит?
+Cheshire's master is Ahat.	Хозяин Cheshire — Ahat.
+So all his actions are to..	Значит, все его действия — чтобы..
+Cheshire is plotting on his own.	Cheshire сговаривается сам.
+Ahat must be ordering him.	Наверное, это приказ Ahat.
+Cheshire arbitrary?	Cheshire действует самовольно?
+Yes. Ahat must have order him.	Да. Наверное, это приказ Ahat.
+But why would Ahat do that?	Но зачем Ahat это делать?
+Conflict between three countries? Or the report content?	Конфликт между тремя странами? Или содержание отчёта?
+Let's think Ahat over.	Обдумаем Ahat.
+Ahat came from the crack.	Ahat пришёл из трещины
+and has no records before that.	и не имеет записей до этого.
+And tries to erase all traces found near the crack.	И пытается стереть все следы у трещины.
+And Ahat wants to eliminate...	А Ahat хочет уничтожить...
+Ahat himself.	Самого Ahat.
+Morocc because of the crack?	Morocc из-за трещины?
+Yes, Ahat might be a trace of himself.	Да, Ahat, возможно, и есть след самого себя.
+Saphas want to hide something that is why they hired me	Sapha хотят что-то скрыть, поэтому и наняли меня
+that doesn't belong to any influence can be used as a puppet to do his dirty work.	того, кто не принадлежит ни к какому влиянию, можно использовать как марионетку для грязной работы.
+A bit dramatic but we cannot rule out the evil lord Morocc.	Немного драматично, но злого владыку Morocc исключать нельзя.
+Because the crack was created by the evil lord Morocc himself.	Потому что трещину создал сам злой владыка Morocc.
+Ahat and the crack and then Morocc..	Ahat и трещина, а потом Morocc..
+I can tell there is a relationship between them but I can't pinpoint it.	Я чувствую, что между ними есть связь, но не могу её уловить.
+And in the expedition's report...	А в отчёте экспедиции...
+Content of conflict between three countries.. 	Содержание о конфликте между тремя странами..
+Content about evil lord Morocc..	Содержание о злом владыке Morocc..
+There was something about the conflict between three countries..	Там было что-то о конфликте между тремя странами..
+But.. I don't think it all adds up?	Но.. думаю, всё не сходится?
+Yes. There is a report from the tracking team led by Echinacea.	Да. Есть отчёт от команды преследования во главе с Echinacea.
+It was about the evil lord Morocc.	Он о злом владыке Morocc.
+Oh no. I don't know.	Ой нет. Я не знаю.
+You made a decision.	Ты принял решение.
+If possible, please help Ahat and keep a close eye on him.	Если можно, помогай Ahat и пристально за ним следи.
+I will prepare myself to confront him whenever he becomes a threat.	Я подготовлюсь противостоять ему, как только он станет угрозой.
+This is the best I can do now.	Это лучшее, что я сейчас могу.
+I only hope nothing sad will happen.	Лишь надеюсь, что ничего грустного не случится.
+I'm sorry to take your time. I will send you out now.	Извини, что отняла твоё время. Сейчас я тебя выпущу.
+It was great to talk with you today.	Сегодня было отлично с тобой поговорить.
+Me too.	Мне тоже.
+Let's keep our meeting a secret, alright?	Сохраним нашу встречу в тайне, ладно?
+I'm very tired because I had too much work today.	Я очень устала, потому что сегодня было слишком много работы.
+Ravail can only favor Ahat because he does this all by himself.	Ravail может отдавать предпочтение только Ahat, потому что тот всё делает сам.
+I must do my best too.	Я тоже должна стараться.
+I don't want to do less than Ahat.	Не хочу делать меньше, чем Ahat.
+I meant in many aspects.	Я имела в виду во многих смыслах.
+Ahat takes a walk with Cheshire sometimes.	Ahat иногда гуляет с Cheshire.
+They don't go far but often to the Jorhi Forest around dawn.	Они не ходят далеко, но часто бывают в Jorhi Forest на рассвете.
+You get to see him walking if you are lucky.	Если повезёт, увидишь, как он гуляет.
+Cheshire wears convenient clothes when walking, if that satisfies your curiosity.	На прогулках Cheshire надевает удобную одежду, если это утолит твоё любопытство.
+You are always up and about.	Ты всегда на ногах.
+I'm always watching Ahat.	Я всегда слежу за Ahat.
+Do you think I'm overdoing it?	Думаешь, я перегибаю?
+No, I wish I was wrong.	Нет, хотела бы я ошибаться.
+But this unknown anxiety makes me more suspicious about Ahat.	Но эта непонятная тревога делает меня ещё подозрительнее насчёт Ahat.
+It is very tragic and sad to become suspicious of someone.	Подозревать кого-то очень трагично и грустно.
+It is more worse if you can never share the sadness with anyone.	Ещё хуже, если этой грустью ни с кем нельзя поделиться.
+You are fine.	Ты молодец.
+Then give up now.	Тогда сдайся сейчас.
+I feel a lot better.	Мне гораздо лучше.
+This is called pampering, right?	Это называется баловать, да?
+I must have taken much of your time.	Я, наверное, отняла много твоего времени.
+I must become more stronger.	Мне нужно стать сильнее.
+Calculate your request activities with the ^800080Transport Dept. 1 Manager^000000 at Operations and then come back.	Подсчитай свои заказы с ^800080Начальником Транспортного отдела 1^000000 в Операционном центре, потом возвращайся.
+We're done for the day. You can report back to the ^800080Transport Dept. 1 Manager^000000 at Operations. Good luck.	На сегодня всё. Можешь доложить ^800080Начальнику Транспортного отдела 1^000000 в Операционном центре. Удачи.
+The Transport Dept. 1 and 2	Транспортные отделы 1 и 2
+brings in rare items	привозят редкие предметы,
+that are not available	которых нет
+It is one of the	Это один из
+key departments that	ключевых отделов, которые
+obtains the rich supplies	добывают богатые запасы
+mostly from the Midgard Continent.	в основном с континента Midgard.
+Finally, I have a request for you. It is an important one so I need you to be focused.	Наконец, у меня есть для тебя заказ. Важный, так что будь сосредоточен.
+The high minister is looking for the Midgard product, Witherless Roses these days.	Высший министр в последнее время ищет товар из Midgard — Witherless Rose.
+Not sure if it's a good gift but some have seen him with it on his head and showing it off.	Не знаю, хороший ли это подарок, но кое-кто видел, как он носит её на голове и красуется.
+So... I know this is difficult to ask for but please bring me 1 Witherless Rose. This is just between you and me.	Так что... знаю, просить трудно, но, пожалуйста, принеси мне 1 Witherless Rose. Это только между нами.
+You have received a request named ^800080Respect for Taste^000000.	Ты получил заказ ^800080Уважение к вкусу^000000.
+The industrial research center researches ways of refining Bradium efficiently but they are always short on test materials.	Промышленный исследовательский центр исследует способы эффективной очистки Bradium, но им всегда не хватает материалов для опытов.
+I heard there is a merchant in the adventurer's city who sells Glass Tubes. I will need 4 of them.	Я слышал, что в городе искателей приключений есть торговец, который продаёт Glass Tube. Мне нужно 4.
+You have received a request named ^800080Tools for Experiment^000000.	Ты получил заказ ^800080Инструменты для опыта^000000.
+The pub owner said he wants to give a gift to all his regular Sapha customers.	Владелец паба сказал, что хочет подарить подарок всем своим постоянным клиентам-Sapha.
+But doesn't know what to give. If you see any interesting gifts in Midgard, can bring back 5 of them?	Но не знает, что подарить. Если увидишь в Midgard интересные подарки, принесёшь 5?
+You have received a request named ^800080Fine Gift Samples^000000.	Ты получил заказ ^800080Образцы хороших подарков^000000.
+A request from the pub owner. He says he can't use disposable leaf plates for regular customers.	Заказ от владельца паба. Говорит, что не может подавать постоянным клиентам на одноразовых листовых тарелках.
+He is asking for 15 solid, white chinas from Midgard.	Он просит 15 прочных белых фарфоровых тарелок из Midgard.
+You have received a request named ^800080Courtesy for Regular^000000.	Ты получил заказ ^800080Уважение к постоянным^000000.
+I have a personal request. I heard there is a round transparent handicraft in Midgard.	У меня личный заказ. Я слышал, что в Midgard есть круглая прозрачная ремесленная вещь.
+I think they are called Glass Beads.	Кажется, она называется Glass Bead.
+We have similar manufactured items here but nothing compared to the elaborate sphere there.	У нас есть похожие изделия, но ничто не сравнится с тамошним изящным шаром.
+Please get me 10 of them.	Пожалуйста, достань мне 10 штук.
+You have received a request named ^800080Special Package^000000.	Ты получил заказ ^800080Особая посылка^000000.
+Hmm... I don't know how to start. The high minister is requesting for puppets from Midgard.	Хм... Не знаю, с чего начать. Высший министр просит кукол из Midgard.
+I don't know what it is but since the high minister is asking for it, it must be used for a very important purpose.	Не знаю, что это, но раз просит высший министр, наверное, для очень важной цели.
+Please bring 15 of them.	Пожалуйста, принеси 15 штук.
+You have received a request named ^800080Dangerous Request^000000.	Ты получил заказ ^800080Опасный заказ^000000.
+I heard there is a trend among many of my colleagues here about a musical accessory made from a Bill of Birds from Midgard.	Я слышал, что среди многих моих коллег здесь модное музыкальное украшение из Bill of Birds из Midgard.
+I'm thinking of distributing them within the Operations building.	Думаю раздать их в Операционном центре.
+Can you buy and bring back 50 of them?	Можешь купить и принести 50 штук?
+You have received a request named ^800080Strange Trend^000000.	Ты получил заказ ^800080Странная мода^000000.
+The pub owner said he wanted to decorate the pub with something called Clam Shells.	Владелец паба сказал, что хочет украсить паб чем-то под названием Clam Shell.
+Please bring back about 50 of them.	Пожалуйста, принеси около 50 штук.
+I have no idea how he will use them but I think he has a very unique taste after being acquainted with many adventurers.	Понятия не имею, как он их использует, но, кажется, после знакомства с многими искателями приключений у него очень своеобразный вкус.
+You have received a request named ^800080Unknown Usage^000000.	Ты получил заказ ^800080Неизвестное назначение^000000.
+We don't have cuisine for ourselves but many adventurers seem to enjoy the art of eating.	Своей кухни у нас нет, но многие искатели приключений, похоже, наслаждаются искусством еды.
+So the pub owner needs a plate for his new cuisine.	Так что владельцу паба нужна тарелка для нового блюда.
+He asked for 20 Crab Shells.	Он попросил 20 Crab Shell.
+I have no idea where you can get them but... good luck.	Понятия не имею, где их достать, но... удачи.
+You have received a request named ^800080Other World Cuisine^000000.	Ты получил заказ ^800080Кухня иного мира^000000.
+I think the most useful Midgard item is Scells.	Думаю, самый полезный предмет Midgard — Scell.
+Use Scells to fill any crack or holes in a building and then mix and plaster grinded Garlet to it and the building is maintained quick and simple.	Заполняешь Scell трещины или дыры в здании, потом смешиваешь и замазываешь растёртым Garlet — и здание отремонтировано быстро и просто.
+Can you bring back 30 of them?	Можешь принести 30 штук?
+You have received a request named ^800080Filling in Cracks^000000.	Ты получил заказ ^800080Заполнение трещин^000000.
+Garlets are an element in building maintenance.	Garlet — компонент для ремонта зданий.
+It is one of the most important materials in buildings.	Это один из важнейших строительных материалов.
+Before Garlets were available, we crushed and used Zargons but they have become difficult to come by.	До появления Garlet мы толкли и использовали Zargon, но их стало трудно достать.
+Please bring back 40 of them.	Пожалуйста, принеси 40 штук.
+You have received a request named ^800080Adhesive Material^000000.	Ты получил заказ ^800080Клейкий материал^000000.
+You can check details of the request and who to report back to by opening the ^800080Quest Window^000000.	Подробности заказа и то, кому докладывать, можно посмотреть в ^800080Окне заданий^000000.
+Have you met the ^990099Transport Dept. 2 Manager^000000 at Operations? I will give you a new request after you clear your request history.	Ты встретился с ^990099Начальником Транспортного отдела 2^000000 в Операционном центре? Я дам тебе новый заказ, когда очистишь историю заказов.
+I don't have any requests for you now. Report back to the ^990099Transport Dept. 2 Manager^000000 at Operations after you complete all requests.	Сейчас у меня нет для тебя заказов. Выполнив все заказы, доложи ^990099Начальнику Транспортного отдела 2^000000 в Операционном центре.
+You'd rather go to see Calyon for him to explain you about Transport 1,2 Department.	Лучше сходи к Calyon, пусть он объяснит тебе о Транспортных отделах 1 и 2.
+Since I am not good at speaking.	Потому что говорить я не мастер.
+Request...Yeah, there is some. Wait a second.	Заказ... Да, есть кое-что. Подожди секунду.
+........ (rummaging)	........ (роется)
+..............(rustling sound)	..............(шорох)
+Those Tatachos are so quick if we want to catch them which is pretty hard.	Эти Tatacho такие шустрые, что поймать их довольно трудно.
+So the galtens here lure them with Monster's Feed. It's said that there is an expert who does that job, please get 100 Monster's feed.	Так что здешние galten заманивают их Monster's Feed. Говорят, есть специалист, который этим занимается, пожалуйста, достань 100 Monster's Feed.
+I got you a request named ^880088Bait for Tatacho Hunting^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Приманка для охоты на Tatacho^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+The pub owner wants some apple to learn how to cook well.	Владелец паба хочет яблок, чтобы научиться хорошо готовить.
+But I never heard of any adventurers from Midgard who were fond of his food. Anyway he says that he will try, so get 100 apples for him.	Но я никогда не слышал, чтобы искателям приключений из Midgard нравилась его еда. Как бы там ни было, говорит, что попробует, так что достань ему 100 яблок.
+I got you a request named ^880088Swordmanship Practice^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Тренировка мастерства меча^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+This is a request from the pub owner. He wants some reddish vegetable in order to have a colorful dish.	Это заказ от владельца паба. Он хочет красноватый овощ, чтобы блюдо было красочным.
+Well..... Carrot, is it? Anyway it's being called with that name in your land... I don't really have any expectation. Sorry. I just was talking myself before. Please do prepare 100 of them.	Ну..... Морковь, да? Как бы там ни было, в вашей земле её так называют... Я ничего особо не жду. Извини. Это я сам с собой. Пожалуйста, приготовь 100 штук.
+I got you a request named ^880088Pretty reddish vegetable^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Красивый красноватый овощ^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+It's said that there had been an explosion in the pub. People say it was because of some vegetable named Pumpkin which was being thoroughly roasted on the fire.	Говорят, в пабе случился взрыв. Говорят, из-за какого-то овоща по имени тыква, которую тщательно жарили на огне.
+for this incident, no pumpkin left. So it will be appreciated if you can find 100 pumpkins.	из-за этого случая тыкв не осталось. Так что буду благодарен, если найдёшь 100 тыкв.
+I got you a request named ^880088Tenacity of the pub owner^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Упорство владельца паба^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+The pub owner has requested that.... He misses sweet potato which he used to eat when he was young. He wants 50 sweet potatos.	Владелец паба просит.... Он скучает по батату, который ел в детстве. Хочет 50 батата.
+I can understand him since he is away from home for long time. By chance you visit Midgard, please try to get them.	Я могу его понять, ведь он давно далеко от дома. Если случайно будешь в Midgard, попробуй достать.
+I got you a request named ^880088Taste like home cooking^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Вкус домашней кухни^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+The pub owner wants to cook something strange. He said it will be Roasted Banana but I reckon he's cooked something similar before... 	Владелец паба хочет приготовить что-то странное. Говорит, будет Жареный банан, но, кажется, что-то похожее он уже готовил...
+Well, I can't remember much. Anyway... You need to get 100 Bananas.	Ну, я мало что помню. Как бы там ни было... Тебе нужно достать 100 бананов.
+I got you a request named ^880088Harzardous plant when burnt^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Растение, опасное при горении^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+This request is from the pub owner. He wants some meat.	Это заказ от владельца паба. Он хочет мяса.
+Nothing else in his request direction. It will be enough with 50 chunks. I wonder if he really is running his business...	Больше ничего в заказе нет. Хватит 50 кусков. Интересно, правда ли он ведёт дело...
+I got you a request named ^880088Unexpectedly Normal^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Неожиданно обычное^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+I'd like to give a present to the pub owner. This is a personal request so you don't have to get stressed for this. Few days ago, I saw the pub owner frustrated with all broken ladles.	Я хотел бы сделать подарок владельцу паба. Это личный заказ, так что не напрягайся. Несколько дней назад я видел, как владелец паба расстраивался из-за сломанных половников.
+It seemed that he made it himself by I felt pitiful for him, so I want you to get 20 black ladles which can be purchased in Midgard.	Похоже, он делал их сам, и мне стало его жаль, так что хочу, чтобы ты достал 20 чёрных половников, которые можно купить в Midgard.
+I got you a request named ^880088Gift with heart^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Подарок от сердца^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+The high minister wanted mirrors made from Midgard crystal. There are many Manukan mirrors but he seems to prefer to Midgard ones.	Высший министр захотел зеркал из хрусталя Midgard. Зеркал Manuk много, но он, похоже, предпочитает мидгардские.
+I am actually a bit worried but there must be a reason for our 'wise' high minister.	Меня это немного беспокоит, но у нашего «мудрого» высшего министра должна быть причина.
+I got you a request named ^880088Respect for Taste 2^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Уважение к вкусу 2^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+The pub owner is requesting something this time. He wants 2 Pineapples and wants you to know that...	В этот раз что-то просит владелец паба. Хочет 2 ананаса и просит передать, что...
+I got you a request named ^880088Resolution of the pub owner^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Решимость владельца паба^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+Again....The pub owner's request. He wants 2 Melons and wants you to know that...	Опять.... Заказ владельца паба. Хочет 2 дыни и просит передать, что...
+I got you a request named ^880088Rage of the pub owner^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Ярость владельца паба^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+previous requests with the ^990099Hunting Dept. 2 Manager^000000.	предыдущие заказы с ^990099Начальником Охотничьего отдела 2^000000.
+I do not have any additional requests. Please report to the ^990099Hunting Dept. 2 Manager^000000 at Operations to report request completion.	У меня нет дополнительных заказов. Чтобы сдать выполненное, доложи ^990099Начальнику Охотничьего отдела 2^000000 в Операционном центре.
+As you know better	Как ты лучше знаешь
+and Laponte explained to you	и как уже объяснил тебе
+already	Laponte,
+I just can offer you	я могу предложить тебе
+one single request a day.	только один заказ в день.
+For sure	Конечно,
+you will get more interesting	более интересные заказы
+request, after	ты получишь, когда
+you raise your levels	поднимешь уровни,
+don't feel bad with	не расстраивайся из-за
+the simple request at first	простых заказов сначала
+Our scout who went to Rapine is being attacked by cute child looking monsters.	На нашего разведчика, который ушёл в Rapine, нападают милые монстры, похожие на детей.
+So we need to hunt them inevitably, and you are the one for hunting them since you are not from Rapine.	Так что нам неизбежно нужно на них охотиться, и ты как раз тот, кто их добудет, потому что ты не из Rapine.
+I got you a request named ^990099A child on the flower^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^990099Дитя на цветке^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+Are you aware of the child looking flower, Pinguicula? People say there has been a mutant of that flower.	Ты знаешь похожий на ребёнка цветок Pinguicula? Говорят, появился его мутант.
+They are very violent and aggressive so the troops from Rapine have been sent to slay them. Please go to check up and treat it before they are spread all over the area.	Они очень буйные и агрессивные, так что на их уничтожение послали войска из Rapine. Пожалуйста, сходи проверь и разберись, пока они не распространились повсюду.
+I got you a request named ^990099Twisted Love^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^990099Искажённая любовь^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+Some mineral collectors are missing, and it seems to be done by nepenthes for sure.	Несколько собирателей минералов пропали, и это точно дело nepenthes.
+Nepenthes is similar to Mandragora. We gotta do something in order to protect people from more damage.	Nepenthes похожи на Mandragora. Нужно что-то делать, чтобы защитить людей от дальнейшего вреда.
+I got you a request named ^990099Dangerous Plant Removal^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^990099Уничтожение опасных растений^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+They've discovered the centipede larva habitat. We can remove them now so there will be less mom centipedes.	Найдено место обитания личинок многоножек. Теперь мы можем их убрать, и многоножек-матерей станет меньше.
+Would you find them and kill them? You will have to be careful with the mom centipedes around them.	Найдёшь их и убьёшь? Остерегайся многоножек-матерей рядом с ними.
+I got you a request named ^990099Larva Extermination^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^990099Уничтожение личинок^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+Miners heading to Nidhogg's nest, it's been reported that the miners were attacked by a strange thing.	Сообщают, что на шахтёров, которые шли к гнезду Nidhogg, напало что-то странное.
+It's said that it was human looking water, but it must be an evil thing which is not water spirit. Perhaps the Nidhogg Dungeon is the origin so please visit there to check up.	Говорят, это была вода, похожая на человека, но это, наверное, что-то злое, а не дух воды. Может, источник — Nidhogg Dungeon, так что, пожалуйста, сходи проверь.
+I got you a request named ^990099Demon of Water^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^990099Водяной демон^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+Tatachos were originally beautiful birds, and they could fly. But since they settled here where there is no natural enemy, they started to be fat and lazy,	Tatacho когда-то были красивыми птицами и умели летать. Но поселившись здесь, где нет естественных врагов, они стали толстыми и ленивыми,
+And finally they became like now, so ugly birds. You will be a good natural enemy for them.	и в итоге стали такими, как сейчас, — уродливыми птицами. Ты будешь для них хорошим естественным врагом.
+I got you a request named ^990099Bird with ugly face^000000 You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^990099Птица с уродливым лицом^000000 Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+I do not have any additional requests. Please report to the ^990099Hunting Dept. 1 Manager^000000 at Operations to report request completion.	У меня нет дополнительных заказов. Чтобы сдать выполненное, доложи ^990099Начальнику Охотничьего отдела 1^000000 в Операционном центре.
+previous requests with the ^990099Hunting Dept. 1 Manager^000000.	предыдущие заказы с ^990099Начальником Охотничьего отдела 1^000000.
+I'm responsible of allocating	Я отвечаю за распределение
+requests from other departments	заказов от других отделов,
+related to hunting	связанных с охотой
+monsters to	на монстров, между
+adventurers.	искателями приключений.
+Each adventurer is randomly assigned	Каждому искателю приключений случайно выдаётся
+to one request each day	один заказ в день,
+and the range of the request	а диапазон заказов,
+assigned is limited to	которые выдаются, ограничен
+the adventurer's training level.	уровнем тренировки искателя приключений.
+Advanced jobs are assigned	Более сложные работы даются
+to adventurers who	искателям приключений, которые
+advance in their battle skills	совершенствуют боевые умения,
+so no need to be upset if	так что не расстраивайся, если
+your first few requests are small.	первые заказы небольшие.
+This is a very small request. Baby dragons that hatch near Yggdrasilberry roots are reported to be hatching nearby.	Это совсем небольшой заказ. Сообщают, что у корней Yggdrasilberry вылупляются драконьи детёныши.
+Eliminating the baby dragon is important but we mustn't ignore that removing the root cause will prevent this request from coming up again in the future.	Уничтожить драконьих детёнышей важно, но нельзя забывать, что устранение первопричины предотвратит появление этого заказа в будущем.
+I got you a request named ^880088Remove Root Cause^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Устранить первопричину^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+Received reports of sightings of an unknown huge winged insect near the Rapine camp recently.	В последнее время поступают сообщения о неизвестном огромном крылатом насекомом у лагеря Rapine.
+We don't know how far the infestation of this insect may spread so please exterminate as many as you spot.	Мы не знаем, насколько может распространиться это насекомое, так что, пожалуйста, истребляй всех, кого увидишь.
+I got you a request named ^880088Violent Winged Insect^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Буйное крылатое насекомое^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+This just came in from colleagues working in the mine.	Это только что поступило от коллег, работающих в шахте.
+The baby dragons living near Yggdrasilberry roots are destroying the grounds near the mines. It will get dangerous if we don't take care of it.	Драконьи детёныши, живущие у корней Yggdrasilberry, разрушают землю у шахт. Если с этим не разобраться, станет опасно.
+Please wipe out the baby dragons near Yggdrasilberry.	Пожалуйста, уничтожь драконьих детёнышей у Yggdrasilberry.
+I got you a request named ^880088Work Interference^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Помеха работе^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+A new race called Naga was found inhabiting the swamp near the Rapine camp.	В болоте у лагеря Rapine нашли новую расу — Naga.
+The problem is that they are primitive intellectuals and are violent.	Беда в том, что они примитивно разумны и агрессивны.
+We will have many conflicts with them in the future if they expand their colony. Please go eliminate the adult Nagas.	Если они расширят колонию, в будущем у нас будет с ними много конфликтов. Пожалуйста, уничтожь взрослых Naga.
+I got you a request named ^880088Intelligent Snakes^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Разумные змеи^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+We get continuous reports of sightings of a legendary winged white horse near by the Rapine base.	Постоянно поступают сообщения, что у базы Rapine видели легендарного крылатого белого коня.
+Can you go there in person and take a look? ... 	Можешь пойти туда лично и взглянуть? ...
+It could be a hallucination so please make sure to touch it with your bare hand to make sure it is a living creature.	Это может быть галлюцинация, так что обязательно прикоснись к нему голой рукой, чтобы убедиться, что это живое существо.
+I got you a request named ^880088Legendary Creature^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Легендарное существо^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+Centipede's reproduction is another problem but also their appetite is threatening own survival.	Размножение многоножек — ещё одна проблема, но их аппетит угрожает и нашему выживанию.
+They absorb Bradium minerals and damage our mining grounds	Они поглощают минералы Bradium и разрушают наши рудники
+Many of our Sapha colleagues have lost their lives to the Centipedes. Please exterminate them.	Многие наши коллеги-Sapha погибли от многоножек. Пожалуйста, истреби их.
+I got you a request named ^880088Insects with an Appetite^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Насекомые с аппетитом^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+Got a report that Bradium raw minerals in the mines are alive.	Поступило сообщение, что сырые минералы Bradium в шахтах ожили.
+Looks like Bradium raw minerals were turned into Golems by an ancient spell and now we may need to close down our mines because of them. Can you please go and eliminate them? 	Похоже, древнее заклинание превратило сырые минералы Bradium в големов, и теперь из-за них, возможно, придётся закрыть шахты. Можешь пойти и уничтожить их?
+I got you a request named ^880088Moving Rocks^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Движущиеся камни^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+That's okay.	Ничего страшного.
+We are not that unfortunate to receive help from you.	Мы не настолько несчастны, чтобы принимать помощь от тебя.
+Have you already met the ^990099Supply Dept. 1 Manager^000000 at Operations? I will give you a new request after you clear your request history.	Ты уже встретился с ^990099Начальником Отдела снабжения 1^000000 в Операционном центре? Я дам тебе новый заказ, когда очистишь историю заказов.
+I don't have any requests for you now. Report back to the ^990099Supply Dept. 1 Manager^000000 at Operations after you complete all requests.	Сейчас у меня нет для тебя заказов. Выполнив все заказы, доложи ^990099Начальнику Отдела снабжения 1^000000 в Операционном центре.
+Adventurers help me	Искатели приключений помогают мне
+deliver various items	доставлять разные предметы,
+produced here to	произведённые здесь,
+other parts of the	в другие части
+area.	местности.
+There is no restrictions	Ограничений на работу
+to the job but	нет, но
+some jobs are difficult than others.	некоторые работы сложнее других.
+They say that this area was a wetland very long ago. But for some reason the environment has changed gradually over the years.	Говорят, очень давно здесь были болота. Но почему-то природа с годами постепенно изменилась.
+There is a patch of land nearby the Rapine camp that is still preserved. Can you bring back a Withered Flower sample? It will be a good sample to research on environmental changes.	У лагеря Rapine есть участок земли, который до сих пор сохранился. Можешь принести образец Withered Flower? Это будет хороший образец для исследования изменений природы.
+I got you a request named ^880088Withered Flower^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Увядший цветок^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+The Bradium refine machinery is broken and now we are short supplying refined Bradium to our colleagues working at the mine.	Машина для очистки Bradium сломалась, и теперь мы не можем поставлять очищенный Bradium коллегам, работающим в шахте.
+So we are using all our adventurers to help collect refined Bradium. Please bring back 3 refined Bradiums from the Bradium Golem.	Так что мы привлекаем всех искателей приключений к сбору очищенного Bradium. Пожалуйста, принеси 3 очищенных Bradium с Bradium Golem.
+I got you a request named ^880088Welcomed Mineral^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Желанный минерал^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+I have a request to bring in 16 Dragon's Manes.	У меня заказ принести 16 Dragon's Mane.
+Dragon's Mane is only dropped in small volumes by the Dracos and is very valuable. It is used in our indigenous designs in our flags, clothes and field equipment.	Dragon's Mane выпадает с Draco лишь в малом количестве и очень ценна. Её используют в наших самобытных узорах на флагах, одежде и полевом снаряжении.
+I got you a request named ^880088Valuable Textile^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Ценная ткань^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+This is a request from the pub for the food of people from other worlds. They want Dragon Tails to use as a cooking ingredient for field food that can be stored extensively.	Это заказ из паба на еду для людей из других миров. Им нужны Dragon Tail как ингредиент для полевой еды, которая долго хранится.
+So humans like this. Please bring back 6 of them.	Значит, людям такое нравится. Пожалуйста, принеси 6 штук.
+I got you a request named ^880088Curious Meat^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Любопытное мясо^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+The path that goes out of the city is now a hazardous icy road because of the snow we've been getting.	Из-за снега дорога из города теперь опасная и обледенелая.
+Spreading Pieces of Egg Shells will help and we need a lot of them. Around 26 or so will do.	Поможет, если рассыпать Piece of Egg Shell, и их нужно много. Где-то 26 хватит.
+I got you a request named ^880088Materials to Clear Snow^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Материалы для расчистки снега^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+The Bradium Processing Machinery emits tremendous heat when used and cannot be stabilized with any kind of water.	Машина для обработки Bradium во время работы выделяет огромный жар, и никакая вода её не охлаждает.
+So we mix Crystalized Teardrops obtained from Aqua Elementals from melted snow. This is a material we need daily so please bring back 6 of them.	Так что мы смешиваем Crystalized Teardrop, полученные с Aqua Elemental, с растаявшим снегом. Этот материал нужен ежедневно, так что, пожалуйста, принеси 6 штук.
+I got you a request named ^880088Best Cooler Material^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Лучший охладитель^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+The Supply Manager has urgently requested paint to use on building maintenance throughout the city.	Начальник снабжения срочно попросил краску для ремонта зданий по всему городу.
+He can make enough paint by using the Fluorescent Liquid obtained from Aqua Elementals. Please bring back 26 containers of it.	Он может сделать достаточно краски из Fluorescent Liquid, полученной с Aqua Elemental. Пожалуйста, принеси 26 ёмкостей.
+I got you a request named ^880088Best Paint^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Лучшая краска^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+The valuable interior water bottle in the minister's room is broken. They won't be able to find who did it because there are so many visitors every day.	Ценная декоративная бутылка для воды в кабинете министра разбилась. Кто это сделал, не найдут, потому что каждый день там так много посетителей.
+Can you please bring me this valuable item from Aqua Elemental? I only need 1.	Можешь принести мне этот ценный предмет с Aqua Elemental? Нужен только 1.
+I got you a request named ^880088Rare Valuable^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Редкая ценность^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+Lining supplies for armor for the Guards are all out.	Материалы для подкладки брони стражи закончились.
+The scale shell from Naga are perfect lining material. Please bring back 18 of them.	Чешуя Naga — идеальный материал для подкладки. Пожалуйста, принеси 18 штук.
+I got you a request named ^880088Armory Material^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Материал для арсенала^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+I got you a request named lining material for armor supplied to the guard commanders. They are different from ordinary lining.	Я дал тебе заказ на материал для подкладки брони командиров стражи. Он не такой, как обычная подкладка.
+Please bring me 11 shining scales of Naga. I don't think it will be much trouble for you.	Пожалуйста, принеси мне 11 блестящих чешуек Naga. Думаю, тебе это не доставит хлопот.
+I got you a request named ^880088Advanced Armory Material^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Улучшенный материал для арсенала^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+It is pretty embarassing that you are looking for a request with your level, you know that?	Довольно стыдно искать заказ с твоим уровнем, знаешь?
+Calculate your request activities with the ^990099Supply Dept. 2 Manager^000000 at Operations and then come back.	Подсчитай свои заказы с ^990099Начальником Отдела снабжения 2^000000 в Операционном центре, потом возвращайся.
+I don't have any requests for you now. Report back to the ^990099Supply Dept. 2 Manager^000000 at Operations after you complete all requests.	Сейчас у меня нет для тебя заказов. Выполнив все заказы, доложи ^990099Начальнику Отдела снабжения 2^000000 в Операционном центре.
+Pura will explain the detail about the supply job. I'm soooo busy as you can see.	Pura объяснит подробности о работе по снабжению. Я ведь та-а-ак занят, как видишь.
+I just got a request. It's good that none of us wasted time.	Я только что получил заказ. Хорошо, что никто из нас не тратил время.
+It's time to repair the trumpets for Mine supervisors.	Пора чинить трубы для надзирателей шахты.
+Because those trumpets are necessary to control the miners. The mystic horn from Cornus is the perfect trumpet material, please get 5 pieces of them.	Потому что эти трубы нужны, чтобы управлять шахтёрами. Mystic Horn с Cornus — идеальный материал для трубы, пожалуйста, достань 5 штук.
+I got you a request named ^880088Supervisor's Tool^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Инструмент надзирателя^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+It seems that there isn't enough amount of fur which is for the adventurers.	Похоже, меха для искателей приключений не хватает.
+It will be necessary to get some fur from Tatacho. 21 lumps will be enough.	Придётся добыть мех с Tatacho. Хватит 21 клока.
+I got you a request named ^880088Preparation for Heating^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Подготовка к отоплению^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+There was a request from the pub to collect 27 bug legs.	Из паба поступил заказ собрать 27 лапок насекомых.
+They don't wanna reveal the reason why they need them. Anyway, thank you.	Зачем они им, не говорят. Как бы там ни было, спасибо.
+I got you a request named ^880088Suspicious Food^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Подозрительная еда^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+Zargon is very popular among the residents here. It's a beautiful, round shaped ball and can be used as a adhesive when its powder is mixed with water.	Zargon очень популярен среди здешних жителей. Это красивый круглый шарик, а его порошок, смешанный с водой, можно использовать как клей.
+Heard that it's very common material from the adventurers' land. Would you get some? It will be enough with 26 Zargons.	Слышал, что в земле искателей приключений это очень распространённый материал. Достанешь немного? Хватит 26 Zargon.
+I got you a request named ^880088Useful Material^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Полезный материал^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
