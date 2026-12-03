@@ -100257,3 +100257,303 @@ I'll leave the ^0000FFAngry Soldiers^000000 to you.	Залишаю ^0000FFAngry Soldier
 Please send them to heaven.	Будь ласка, відправ їх на небеса.
 Adventurer?	Шукачу пригод?
 Are you with the subjugation party?	Ти із загону приборкання?
+Why can't you just leave us alone?	Чому ви просто не залишите нас у спокої?
+We don't worship monsters.	Ми не поклоняємося монстрам.
+We're not enthralled by monsters!	Монстри нас не зачарували!
+The light... The magic... Please stop that magic...	Світло... Магія... Будь ласка, припиніть цю магію...
+Are you here to subjugate us?!	Ви прийшли нас приборкати?!
+We've done nothing wrong!	Ми нічого поганого не зробили!
+Can't you tell from the sacred creatures!	Хіба не видно зі священних істот!
+Ah... The fox lady...	А... Пані-лисиця...
+Who's that strange mage?	Хто цей дивний маг?
+Why do you...?	Чому ти...?
+You! You're no better than them!	Ти! Ти нічим не кращий за них!
+What have we done to you?	Що ми тобі зробили?
+Mm, you're an adventurer. What brings you to me? I'm sorry, I'm kind of busy. Could you talk to the priest over there instead?	Мм, ти шукач пригод. Що привело тебе до мене? Вибач, я трохи зайнята. Може, поговориш он з тим священником?
+The notebook... I want to see the notebook... If you want to enter the notebook, then you should talk to Father Grimm. If you want, I can go with you.	Записник... Я хочу побачити записник... Якщо хочеш увійти в записник, поговори з отцем Grimm. Якщо хочеш, я можу піти з тобою.
+Hello, Adventurer.	Вітаю, шукачу пригод.
+Oh, I'm sorry, but I can't talk right now. I'm too busy examining the things you brought to me.	О, вибач, але зараз я не можу говорити. Я надто зайнята вивченням речей, які ти мені приніс.
+Could you come back after dawn?	Можеш повернутися після світанку?
+Hello, Adventurer. How are you?	Вітаю, шукачу пригод. Як ти?
+Whew, I stayed up all night examining the Dried Yggdrasil Leaves and the Suspicious Pentacles. I wouldn't have to, if Father Grimm left me alone.	Фух, я всю ніч не спала, вивчаючи Dried Yggdrasil Leaf і Suspicious Pentacle. Не довелося б, якби отець Grimm дав мені спокій.
+Anyway they're so old and poorly preserved that they easily crumble to dust. I couldn't finish my research.	Хай там як, вони такі старі й погано збережені, що легко розсипаються на порох. Я не змогла завершити дослідження.
+So I'm thinking... Could you bring me some more today? I need ^0000cd10 Dried Yggdrasil Leaves and 10 Suspicious Pentacles^000000.	Тож я думаю... Можеш принести мені ще сьогодні? Мені потрібно ^0000cd10 Dried Yggdrasil Leaf і 10 Suspicious Pentacle^000000.
+Also, please hunt 5 zombies of each kind for that nagging priest.	А ще, будь ласка, вполюй по 5 зомбі кожного виду для того буркотливого священника.
+In the meantime I'll catch some Z's.	А я поки трохи подрімаю.
+Adventurer, how did you feel when you touched the notebook? How do you think it works?	Шукачу пригод, що ти відчув, коли торкнувся записника? Як думаєш, як він працює?
+I've got so many questions, but that mean priest wouldn't let me touch it.	У мене стільки питань, але той злий священник не дає мені його торкнутися.
+Adventurer, could you take me with you the next time you enter the notebook? I swear I'm not going to steal the notebook. I'm just really curious about it.	Шукачу пригод, можеш узяти мене з собою наступного разу, коли входитимеш у записник? Присягаюся, я не вкраду його. Мені просто дуже цікаво.
+I can hear you. Give up your obsession with it. That would be best for you.	Я тебе чую. Облиш цю одержимість. Так буде краще для тебе.
+Who says I'm obsessed with it?	Хто сказав, що я одержима?
+Adventurer, please? Don't I look pitiful?	Шукачу пригод, ну будь ласка? Хіба я не жалюгідно виглядаю?
+What do you want to know the most?	Що ти хочеш знати найбільше?
+I don't want to get between you two.	Я не хочу ставати між вами.
+Sorry, but I don't want to get between you two. You both have a point, and I can't side with either one of you.	Вибачте, але я не хочу ставати між вами. Ви обоє маєте рацію, і я не можу стати на чийсь бік.
+Hmpf, alright, but if you ever feel pity for me, then come back and help me. Promise?	Хм, гаразд, але якщо колись тобі стане мене шкода, повертайся й допоможи. Обіцяєш?
+About those walking corpses, of course!	Про тих ходячих мерців, звісно!
+I really want to know what keeps them moving, what kind of experiments my predecessors did on them, and what kind of state they're in.	Я дуже хочу знати, що змушує їх рухатися, які експерименти над ними проводили мої попередники і в якому вони стані.
+Such experiments are prohibited now, and all the old records were destroyed.	Такі експерименти тепер заборонені, а всі старі записи знищено.
+They were destroyed for good reason. So stop wondering about them.	Їх знищили недарма. Тож годі про них думати.
+Oh, that's right! Adventurer, could you capture a zombie for me? Alive, that is.	О, точно! Шукачу пригод, можеш зловити для мене зомбі? Живим, тобто.
+No. Don't even think about it. Mojo, you're so close to crossing the line.	Ні. Навіть не думай. Mojo, ти от-от переступиш межу.
+I wasn't asking you! Unless you're going to let me touch the notebook, stay out of my hair!	Я не тебе питала! Якщо не даси мені торкнутися записника, не лізь не в своє!
+You just asked this adventurer to capture a zombie alive.	Ти щойно попросила цього шукача пригод зловити зомбі живим.
+You're not thinking about what kind of danger it might pose when it arrives here. You just want it because you're curious about it.	Ти не думаєш, яку небезпеку він може становити, коли опиниться тут. Ти хочеш його просто з цікавості.
+Did you forget why Brother Jojo wanted you to stay here and stay away from the notebook?	Ти забула, чому брат Jojo хотів, щоб ти лишалася тут і трималася подалі від записника?
+So I'm asking this adventurer. You keep telling me don't do this, don't do that. Is there anything I can do without you saying no?	Тож я й питаю цього шукача пригод. Ти тільки й кажеш: не роби цього, не роби того. Хоч щось я можу зробити без твого «ні»?
+You can't bring anything from the world inside the book. If you do, I'll get rid of them.	Зі світу всередині книги нічого не можна виносити. Якщо винесеш, я це знищу.
+If you really want to experiment on those blasphemous creatures, then I suggest you talk with Brother Jojo and the others first.	Якщо справді хочеш експериментувати над цими блюзнірськими створіннями, спершу поговори з братом Jojo та іншими.
+When are they coming back?	Коли вони повернуться?
+Beats me.	Гадки не маю.
+Adventurer, I read in the notebook that the owner used some materials to experiment on zombies. I think they're Yggdrasil leaves and some drawings.	Шукачу пригод, я прочитала в записнику, що власниця використовувала для експериментів над зомбі якісь матеріали. Здається, це листя Yggdrasil і якісь малюнки.
+You mean dried Yggdrasil leaves and some pentacles.	Тобто сушене листя Yggdrasil і якісь пентаклі.
+Yes. Could you at least procure them for me?	Так. Можеш хоча б їх для мене дістати?
+Maybe I can use them to figure out the experiment she did and the force that reanimates the dead.	Може, з їхньою допомогою я з'ясую, який експеримент вона проводила і яка сила оживляє мерців.
+Why are you obsessed with this? Do you really want to let these unholy creature loose on the continent? Do you not understand why the Tower has banned the experiments?	Чого ти так на цьому зациклилася? Ти справді хочеш випустити цих нечестивих створінь на континент? Ти не розумієш, чому Вежа заборонила експерименти?
+Look, I'm not going to experiment on the zombies. I just want to take a look at the materials she used.	Слухай, я не збираюся експериментувати над зомбі. Я лише хочу подивитися на матеріали, якими вона користувалася.
+And who knows? I might find out a way to exterminate these zombies at once.	І хто знає? Може, я знайду спосіб знищити цих зомбі одним махом.
+You agreed that our enthusiasm for magic has contributed to the development of our country.	Ти ж погодився, що наше захоплення магією сприяло розвитку нашої країни.
+I promise I'm not going to do anything dangerous. I'll just take a look at the materials.	Обіцяю, нічого небезпечного я не робитиму. Просто подивлюся на матеріали.
+I'm going to watch you.	Я стежитиму за тобою.
+Sure, be my guest.	Звісно, будь ласка.
+And you will stop asking me for this notebook, yes?	І ти перестанеш просити в мене цей записник, так?
+Huh? But that's... I'd love to take a look at it.	Га? Але ж... Я б із радістю на нього глянула.
+So have you come to an agreement?	То ви домовилися?
+Yes, we have. Please bring me some dried Yggdrasil leaves and pentacles. 10 for each sounds good.	Так, домовилися. Будь ласка, принеси мені сушеного листя Yggdrasil і пентаклів. По 10 кожного, гадаю, вистачить.
+Are you sure that's enough?	Ти певна, що цього досить?
+Mm, I'm not sure yet. Do you mind if I ask you for more later? Okay, then please bring me ^0000cd10 Dried Yggdrasil Leaves and 10 Suspicious Pentacles^000000.	Мм, ще не знаю. Не заперечуєш, якщо згодом попрошу ще? Гаразд, тоді, будь ласка, принеси мені ^0000cd10 Dried Yggdrasil Leaf і 10 Suspicious Pentacle^000000.
+Oh, and while you're at it, could you hunt some zombies for that scowling priest as well? Just 5 of each kind. I don't want to burden you.	О, і заразом можеш вполювати кількох зомбі для того похмурого священника? Лише по 5 кожного виду. Не хочу тебе обтяжувати.
+Adventurer, thank you for doing this for us.	Шукачу пригод, дякую, що робиш це для нас.
+Wow, these are so old and fragile, I'm afraid they might crumble in my hands.	Ого, вони такі старі й крихкі, боюся, розсипляться в руках.
+Are you happy now? They don't look any different from the ones you're using, though.	Тепер ти задоволена? Хоча вони нічим не відрізняються від тих, якими ти користуєшся.
+You priests are the least curious kind I know. I asked for these because I wanted to compare them to the ones I have, and it takes a keen eye to catch minute differences.	Ви, священники, найменш допитливі люди, яких я знаю. Я попросила їх, бо хотіла порівняти з тими, що в мене є, а щоб помітити дрібні відмінності, потрібне гостре око.
+Adventurer, could you bring me some more tomorrow? I'm worried I might end up damaging all these you brought today. Even if I don't, I can always use more samples.	Шукачу пригод, можеш принести мені ще завтра? Боюся, що зіпсую все, що ти приніс сьогодні. А навіть якщо ні — зразків багато не буває.
+Thank you so much. See you tomorrow!	Щиро дякую. До завтра!
+Mm, this isn't enough. Please bring me ^0000cd10 Dried Yggdrasil Leaves and 10 Suspicious Pentacles^000000.	Мм, цього замало. Будь ласка, принеси мені ^0000cd10 Dried Yggdrasil Leaf і 10 Suspicious Pentacle^000000.
+Also, could you hunt 5 zombies of each kind for that scowling priest over there? Thanks!	А ще можеш вполювати по 5 зомбі кожного виду для он того похмурого священника? Дякую!
+This place is too dangerous for you. Pleae come back when you're stronger.	Тут для тебе надто небезпечно. Будь ласка, повертайся, коли станеш сильнішим.
+Just let me read it. I'll go bring them out afterward. Please?	Просто дай мені його прочитати. Потім я піду й виведу їх. Будь ласка?
+Just leave me alone! I know you're going to run away with it if I give it to you.	Дай мені спокій! Я знаю, що ти втечеш із ним, якщо я тобі його дам.
+I swear I'll give it back to you. Just for one minute. How about thirty seconds? Ten seconds, then?	Присягаюся, я поверну. Лише на хвилинку. А як щодо тридцяти секунд? Тоді десять секунд?
+No! I'm not even going to let you touch it!	Ні! Я навіть торкнутися не дам!
+Come on, it's me, Mojo. Don't you trust me?	Ну ж бо, це я, Mojo. Ти мені не довіряєш?
+No, I don't. I may trust Mojo, my sister in faith, but not Mojo, the mage.	Ні, не довіряю. Я, може, й довіряю Mojo, моїй сестрі у вірі, але не Mojo-магу.
+Oh, come on! You're a priest? You're supposed to have faith in everyone! Why are you treating me like a thief?	Ой, та годі! Ти ж священник? Ти мав би вірити всім! Чого ти поводишся зі мною як зі злодійкою?
+I only have faith in Him, and He's telling me not to trust you.	Я вірю лише Йому, а Він каже мені не довіряти тобі.
+I'm not hearing anything!	Я нічого не чую!
+Of course not. Only His servants can hear him.	Звісно, ні. Лише Його слуги можуть Його чути.
+Would you be so kind as to heal me?	Будь ласкавий, полікуй мене.
+Thank you. I'm sorry, but I've heard you fighting, even from that far corner of this dungeon.	Дякую. Вибачте, але я чув, як ви сварилися, навіть з того далекого кутка підземелля.
+You have? We must have been really loud. I suppose that wasn't very smart of us.	Справді? Мабуть, ми були дуже гучні. Певно, це було не надто розумно з нашого боку.
+Oh, this is great! Instead of fighting, why don't we ask this adventurer who is right?	О, чудово! Замість сварки, чому б не спитати цього шукача пригод, хто має рацію?
+Adventurer, if you're not busy, would you hear us out?	Шукачу пригод, якщо ти не зайнятий, вислухаєш нас?
+I have to leave.	Мені треба йти.
+I see. It's a shame that you can't seize on such a great opportunity.	Зрозуміло. Шкода, що ти не можеш скористатися такою чудовою нагодою.
+Please feel free to come back if you change your mind.	Якщо передумаєш, приходь знову.
+Okay, this is going to be a long story. Let me have some water first.	Гаразд, це буде довга історія. Дай мені спершу попити води.
+Adventurer, did you know these catacombs under Geffen once were quiet and filled with special energy instead of monsters?	Шукачу пригод, ти знав, що ці катакомби під Geffen колись були тихими й сповненими особливої енергії замість монстрів?
+Back then, only a couple of monsters showed up once every decade or so.	Тоді лише пара монстрів з'являлася приблизно раз на десятиліття.
+What changed that?	Що це змінило?
+*Glances at Mojo*	*Зиркає на Mojo*
+Why are you looking at me?	Чого ти на мене дивишся?
+Some mages decided to erect an ivory tower of their own. They searched everywhere in the continent and settled on the ground above these catacombs.	Деякі маги вирішили звести власну вежу зі слонової кістки. Вони шукали по всьому континенту й зупинилися на землі над цими катакомбами.
+That was the beginning of the tragedy.	Це був початок трагедії.
+It's been said all mammals have curiosity that rivals their appetite, but mages... are the worst. 	Кажуть, у всіх ссавців цікавість не поступається апетиту, але маги... найгірші. 
+Anyway, these mages, after they built the Geffen Tower, took notice of the blasphemous creatures that sometimes appeared in the catacombs.	Хай там як, ці маги, збудувавши Geffen Tower, звернули увагу на блюзнірських створінь, що іноді з'являлися в катакомбах.
+They conducted various experiments to understand the special energy that reanimated the dead.	Вони проводили різні експерименти, щоб зрозуміти особливу енергію, що оживляла мерців.
+And as if that wasn't enough, those mages used their magic and replicated the reanimating process.	І наче цього було мало, ці маги своєю магією відтворили процес оживлення.
+That went horribly wrong. The special energy that surrounded the catacombs exploded, bringing back all the dead buried in them.	Усе пішло жахливо шкереберть. Особлива енергія, що оточувала катакомби, вибухнула й повернула до життя всіх похованих там мерців.
+Those arrogant mages crossed the line! They tried to play God!	Ці зарозумілі маги переступили межу! Вони намагалися грати в Бога!
+Hey, I'm one of them, and I'm not going to let you talk bad about my predecessors like that!	Гей, я одна з них, і я не дозволю тобі так погано говорити про моїх попередників!
+How am I defaming them when I'm only telling the truth?	Хіба я їх ганьблю, коли кажу лише правду?
+What do you think, Adventurer? Would you trust someone so reckless with important tasks?	Що скажеш, шукачу пригод? Ти довірив би важливі справи комусь такому безрозсудному?
+But wait, Adventurer. You haven't heard my side of the story.	Але стривай, шукачу пригод. Ти ще не вислухав мого боку.
+We understand the things that we want to study can be dangerous, so we try our best to be careful.	Ми розуміємо, що те, що ми хочемо вивчати, може бути небезпечним, тож щосили намагаємося бути обережними.
+My predecessors may have been too enthusiastic to study what's underneath their tower, but it was that enthusiasm that made Geffen grow into the city of magic that it is.	Мої попередники, може, й надто захопилися вивченням того, що під їхньою вежею, але саме завдяки цьому запалу Geffen і виріс у місто магії, яким він є.
+Rune-Midgarts is flanked by Arunafeltz and Schwarzwald, the two strongest nations of the continent, and its magic power is what keeps them at bay.	Rune-Midgarts затиснуте між Arunafeltz і Schwarzwald, двома найсильнішими державами континенту, і саме його магічна сила тримає їх на відстані.
+And that's the only reason that kept the Church from further pressing this matter,	І це єдина причина, чому Церква не тиснула далі в цій справі,
+even though it doesn't change the fact that you woke the dead.	хоч це й не змінює того, що ви розбудили мерців.
+Curiosity is what fuels our life. It's the seed of development. Adventurer, would you hesitate to go to a new world because it's dangerous?	Цікавість — це те, що живить наше життя. Це зерно розвитку. Шукачу пригод, ти вагався б іти в новий світ через те, що це небезпечно?
+I wouldn't be an adventurer if I did.	Якби вагався, я б не був шукачем пригод.
+We mages are just like you adventurers in that sense. I knew you'd understand me.	У цьому сенсі ми, маги, такі самі, як ви, шукачі пригод. Я знала, що ти мене зрозумієш.
+You heard that, Father Grimm. Now show me the notebook.	Ти чув, отче Grimm. Тепер покажи мені записник.
+No. Adventurer, you agreed with me that she's not trustworthy.	Ні. Шукачу пригод, ти погодився зі мною, що їй не можна довіряти.
+You also agreed with me on the value of curiosity.	А ще ти погодився зі мною щодо цінності цікавості.
+So, what is this about?	То про що це все?
+I've heard both of you, but neither of you told me what you were fighting for.	Я вислухав вас обох, але ніхто з вас не сказав, через що ви сваритеся.
+Oh, I'm sorry. The Church of Rune-Midgarts periodically sends its priests out to these catacombs to maintain peace.	О, вибач. Церква Rune-Midgarts час від часу відправляє своїх священників у ці катакомби, щоб підтримувати спокій.
+I'm one of them, and I happened to pick up a ^0000cdnotebook^000000 just before you found us.	Я один із них, і я підібрав ^0000cdзаписник^000000 якраз перед тим, як ти нас знайшов.
+A notebook?	Записник?
+Yes. It looks like it belongs to one of the Geffen Tower mages. It has ^0000cdBomi^000000 written on its cover, which I think is the name of its owner.	Так. Схоже, він належить одному з магів Geffen Tower. На обкладинці написано ^0000cdBomi^000000, гадаю, це ім'я власниці.
+But none of my guildsmen has such a name. I read the book, and she did sound like she was one of us. ^0000cdNot anymore^000000, though.	Але в моїй гільдії немає нікого з таким ім'ям. Я прочитала книгу, і вона справді була схожа на одну з нас. ^0000cdАле вже ні^000000.
+Not anymore?	Уже ні?
+You're pretty sharp, Adventurer. That's right. I checked with my guild and found out there was someone named Bomi. She just disappeared one day, though.	Ти досить кмітливий, шукачу пригод. Саме так. Я перепитала в гільдії й з'ясувала, що там була така Bomi. Але одного дня вона просто зникла.
+Do you think this notebook belongs to her? But why was it here?	Думаєш, цей записник належить їй? Але чому він опинився тут?
+That was the same question we asked at first. That didn't matter anymore once we read what was written in the book.	Спершу ми питали те саме. Але це вже не мало значення, коли ми прочитали, що написано в книзі.
+What's written in it is unsettling, but what's more serious is? You'll have to read it yourself. Just don't open the ^0000cdlast page^000000.	Написане в ньому бентежить, але що серйозніше? Доведеться прочитати самому. Тільки не відкривай ^0000cdостанню сторінку^000000.
+So you're okay with this adventurer reading it, but not me.	Отже, цьому шукачеві пригод читати можна, а мені — ні.
+Please take a look.	Будь ласка, поглянь.
+I placed my hand on the book Father Grimm was holding. Suddenly I felt dizzy as the air around me shimmered. Carefully, I opened the notebook.	Я поклав руку на книгу, яку тримав отець Grimm. Раптом у мене запаморочилося в голові, а повітря довкола замерехтіло. Обережно я відкрив записник.
+I fainted in the middle of learning a new spell, again.	Я знову знепритомніла посеред вивчення нового закляття.
+My low stamina and insufficient mana are always the problem. I thought I could make up for my weak constitution with magic. Of course, even that required some minimal stamina, but I didn't have even that.	Моя слабка витривалість і брак мани — вічна проблема. Я думала, що зможу компенсувати слабке здоров'я магією. Звісно, навіть для цього потрібна мінімальна витривалість, але в мене не було навіть її.
+I'm too tired...	Я надто втомлена...
+I saw Sophia drinking a mana potion. Maybe potions are the answer to my never-ending search for physical support. 	Я бачила, як Sophia п'є зілля мани. Може, зілля — відповідь на мої нескінченні пошуки фізичної підтримки. 
+I wonder if there are special potions that could improve me physically. Then, I could become stronger at last.	Цікаво, чи є особливі зілля, що могли б зміцнити мене фізично. Тоді я нарешті стала б сильнішою.
+All the potions I found didn't help improve my weak constitution. All they do is boost strength that's already there.	Жодне зі знайдених зіль не допомогло зміцнити моє слабке здоров'я. Вони лише посилюють ту силу, що вже є.
+Maybe I should try to formulate stamina and mana potions on my own.	Може, варто самій спробувати створити зілля витривалості й мани.
+I learned about the catacombs under the Geffen Tower while I was in the library, reading about the tower's history.	Я дізналася про катакомби під Geffen Tower, коли читала в бібліотеці про історію вежі.
+How are the dead reanimated? What kind of vital force keeps them moving?	Як оживають мерці? Яка життєва сила змушує їх рухатися?
+I need permission to enter the catacombs. I'm going to check them tomorrow.	Мені потрібен дозвіл, щоб увійти в катакомби. Завтра піду перевірю.
+The dead don't talk. There's nothing I can find out from them.	Мерці не говорять. Від них нічого не дізнаєшся.
+I've found traces of experiments everywhere. Some of my peers must have been here before I have.	Я всюди знаходжу сліди експериментів. Мабуть, хтось із моїх колег побував тут раніше за мене.
+I'm especially tired today. I'm going to bed early tonight.	Сьогодні я особливо втомлена. Ляжу спати рано.
+The bats in the catacombs drink blood from the zombies, probably because there's nothing else to eat.	Кажани в катакомбах п'ють кров зомбі, мабуть, тому, що більше нема чого їсти.
+Every day, I spend most of my energy keeping the bloodthirsty bats at bay. I'd get killed if I didn't stay near the exit.	Щодня я витрачаю більшість сил, щоб відганяти кровожерних кажанів. Мене б убили, якби я не трималася біля виходу.
+I'm tired.	Я втомилася.
+Today, I heard some strange noise in the catacombs. The zombies and bats were strangely quiet.	Сьогодні я чула в катакомбах дивний звук. Зомбі й кажани були дивно тихі.
+Maybe I should explore deeper into the catacombs tomorrow, while the monsters hide from whatever that noise is.	Може, завтра варто зайти глибше в катакомби, поки монстри ховаються від того звуку.
+That was the last entry. I took my hand off the notebook. Father Grimm closed the notebook.	Це був останній запис. Я прибрав руку з записника. Отець Grimm закрив записник.
+This is notebook is both ^0000cda diary and research journal^000000.	Цей записник — водночас ^0000cdщоденник і дослідницький журнал^000000.
+Indeed. It shows how its owner studied those blasphemous creatures to ^0000cdcreate stamina and mana enhancers^000000.	Саме так. Він показує, як його власниця вивчала цих блюзнірських створінь, щоб ^0000cdстворити підсилювачі витривалості й мани^000000.
+Yes, it is. My guild would love to study this notebook. Most records from the same era have been lost.	Так, саме так. Моя гільдія залюбки вивчила б цей записник. Більшість записів тієї доби втрачено.
+The content of this notebook isn't what causes me alarm. Didn't you detect some ^0000cdstrange energy^000000 when you touch it?	Мене непокоїть не зміст записника. Хіба ти не відчув ^0000cdдивної енергії^000000, коли торкнувся його?
+This book is sustained with its owner's spiritual energy, and it's pulling those who gaze upon it into ^0000cdthe world inside it^000000.	Ця книга тримається на духовній енергії власниці й затягує тих, хто в неї вдивляється, у ^0000cdсвіт усередині неї^000000.
+And that's why I want to see the notebook so badly. I want to know how it contains a world inside it and why it was only discovered now.	І саме тому я так хочу побачити записник. Хочу знати, як у ньому вміщається цілий світ і чому його виявили лише тепер.
+Mage, you stay out of this! This notebook is taking people to some place we don't know. And the gateway is in the last page.	Магу, не втручайся! Цей записник забирає людей у якесь невідоме нам місце. А брама — на останній сторінці.
+I scanned it for any malicious intent, but I didn't sense any. I think its owner just ^0000cdneeds help with some unfinished business^000000.	Я перевірив її на злі наміри, але нічого не відчув. Гадаю, її власниці просто ^0000cdпотрібна допомога з якоюсь незавершеною справою^000000.
+So were you arguing about which one of you should go to that place?	То ви сперечалися, хто з вас має піти в те місце?
+No. The other members of my group and two mages are already there. They just haven't returned.	Ні. Інші члени моєї групи й двоє магів уже там. Вони просто не повернулися.
+How about I go?	Може, піду я?
+You? Well, you're more reliable than this sister here, but are you sure?	Ти? Що ж, ти надійніший за цю сестру, але ти певен?
+I want to repay you for healing me. Also, after listening to you both, I think it's better I go. Do you want me to go bring back your colleagues?	Хочу віддячити тобі за лікування. До того ж, вислухавши вас обох, гадаю, краще піти мені. Хочеш, щоб я повернув твоїх колег?
+No. I just want you to ^0000cdfind them^000000 and make sure they're okay. If they need help, please provide it to them. If they have a message for me, then please let me know.	Ні. Я лише хочу, щоб ти ^0000cdзнайшов їх^000000 і переконався, що з ними все гаразд. Якщо їм потрібна допомога, будь ласка, допоможи. Якщо вони щось мені передадуть, будь ласка, скажи мені.
+I wish I could go with you, but my group needs me here.	Хотів би я піти з тобою, але я потрібен своїй групі тут.
+I can't trust her with the notebook. If something happens to it, the people inside it might not be able to come back.	Я не можу довірити їй записник. Якщо з ним щось станеться, люди всередині можуть не повернутися.
+This does it! Father Grimm, put that book down. Let's fight!	Ну все! Отче Grimm, поклади книгу. Будемо битися!
+Then I'm going to go with the Adventurer!	Тоді я піду з шукачем пригод!
+No. You're staying with me. Don't you dare touch the book.	Ні. Ти залишаєшся зі мною. Не смій торкатися книги.
+Why are you doing this to me? What have I done to you?	Навіщо ти так зі мною? Що я тобі зробила?
+Brother Jojo asked me to never let you touch the book. Do you not remember that?	Брат Jojo просив мене ніколи не давати тобі торкатися книги. Хіба ти не пам'ятаєш?
+No, I don't remember. When Sister Gem returns, I'm going to tell on you!	Ні, не пам'ятаю. Коли повернеться сестра Gem, я на тебе поскаржуся!
+Now, Adventurer. Let me know when you're ready.	Отже, шукачу пригод. Скажи, коли будеш готовий.
+Do you want to enter the notebook? Are you ready?	Хочеш увійти в записник? Ти готовий?
+Yes. Send me there.	Так. Відправ мене туди.
+Then, let me open it.	Тоді я його відкрию.
+I placed my hand on the notebook, and Father Grimm opened it to the last page. Suddenly, my vision got blurry as I felt my body being transported to some place.	Я поклав руку на записник, і отець Grimm відкрив його на останній сторінці. Раптом у мене потемніло в очах, і я відчув, як моє тіло кудись переноситься.
+Listen to me, or you can always go back to the Tower.	Слухай мене, або завжди можеш повернутися до Вежі.
+Are you two still fighting?	Ви двоє досі сваритеся?
+Ah, there you are! How was that place?	А, ось і ти! Ну як там?
+I'm glad you came back safely. Is everyone in there okay?	Я радий, що ти повернувся неушкодженим. Усі там гаразд?
+I relayed what happened in the notebook to Father Grimm and Mojo, and told them that the others decided to stay to keep an eye on the vampires.	Я переказав отцю Grimm і Mojo, що сталося в записнику, і сказав, що інші вирішили залишитися, щоб наглядати за вампірами.
+Wow, the same place in another plane of existence! I've never heard of this before! How does it work? This notebook has got to have something to do with it.	Ого, те саме місце в іншому плані буття! Я ніколи про таке не чула! Як це працює? Цей записник точно має до цього стосунок.
+And vampires who understand humans? My goodness!	І вампіри, які розуміють людей? Боже мій!
+I can't stay here. Father Grimm, I have to go in there. Let me go, please!	Я не можу тут залишатися. Отче Grimm, мені треба туди. Пусти мене, будь ласка!
+No. Never. Keep your hands to yourself.	Ні. Ніколи. Тримай руки при собі.
+Adventurer, thank you for venturing into that mysterious place for us. It'll be greatly appreciated if you visit my colleagues there and bring news from them to me sometimes.	Шукачу пригод, дякую, що вирушив у те таємниче місце заради нас. Буду дуже вдячний, якщо часом навідуватимеш моїх колег там і приноситимеш мені від них новини.
+I can do that too, you know. You just have to give me a chance!	Я теж так можу, знаєш. Просто дай мені шанс!
+Adventurer, thank you. Feel free to come to me if you want to ^0000cdenter the notebook again^000000.	Шукачу пригод, дякую. Звертайся до мене, якщо захочеш ^0000cdзнову увійти в записник^000000.
+Adventurer, do you want to enter the notebook?	Шукачу пригод, хочеш увійти в записник?
+Do you want to leave?	Хочеш піти?
+I see. Just let me know when you want to leave.	Зрозуміло. Просто скажи, коли захочеш піти.
+So, you're in a hurry to leave. Did something happen?	Отже, ти поспішаєш піти. Щось сталося?
+Sister Gem, please listen to me!	Сестро Gem, будь ласка, вислухай мене!
+I'm worried about those two. They should be fine, right?	Я хвилююся за тих двох. З ними ж має бути все гаразд, правда?
+Have you found Jojo? Where is he? Jubilee has left to treat his wounds.	Ти знайшов Jojo? Де він? Jubilee пішов лікувати його рани.
+This place has so many things I want to study, I don't know where to begin. Oh my, look at that Nightmare!	Тут стільки всього, що я хочу вивчити, не знаю, з чого почати. Ох, поглянь на того Nightmare!
+Adventurer, I don't want you to strain yourself. Why don't you go get some rest?	Шукачу пригод, не хочу, щоб ти перенапружувався. Чому б тобі не піти відпочити?
+Have a good night's sleep, and come back after dawn.	Добре виспися й повертайся після світанку.
+Adventurer. Did you have good dreams last night? I had nightmares, probably from looking at those manes all day.	Шукачу пригод. Тобі снилися гарні сни вночі? Мені снилися жахіття, мабуть, через те, що цілий день дивилася на ці гриви.
+But I'm not about to give up!	Але я не збираюся здаватися!
+Please bring me ^0000cd20 Wavy Manes^000000 as usual.	Будь ласка, принеси мені, як завжди, ^0000cd20 Wavy Mane^000000.
+Adventurer, can I talk to you for a second? I want your opinion on something.	Шукачу пригод, можна тебе на хвилинку? Хочу знати твою думку дещо.
+I'm kind of busy.	Я трохи зайнятий.
+Oh, are you? No problem. I can wait until you have some time for me.	О, справді? Нічого страшного. Я почекаю, поки в тебе знайдеться для мене час.
+You've seen those Nightmares and Drainliars, right? Did you notice how they look different from the kinds outside this place? Why do you think that is?	Ти бачив тих Nightmare і Drainliar, так? Помітив, що вони не такі, як ті, що за межами цього місця? Як думаєш, чому?
+Everything in this place is interesting. Especially those Sweet Nightmares. They're full of contradictions.	Усе в цьому місці цікаве. Особливо ті Sweet Nightmare. Вони сповнені суперечностей.
+Have you taken a look at their wavy mane? Look at it long enough, and you'll see flashes of images, which I believe are from other people's dreams.	Ти придивлявся до їхньої хвилястої гриви? Дивися на неї досить довго — і побачиш спалахи образів, гадаю, з чужих снів.
+Sweet Nightmares... Even their name is a contradiction. Maybe their mane is the source of all nightmares.	Sweet Nightmare... Навіть їхня назва — суперечність. Може, їхня грива — джерело всіх жахіть.
+Or it could just reflect the dreams of the dead.	А може, вона просто відбиває сни мерців.
+Those two ladies may not agree, but I don't have to stay here. I'm only staying because of ^0000cdSweet Nightmares^000000.	Ті дві пані, може, й не погодяться, але мені не обов'язково тут лишатися. Я лишаюся лише через ^0000cdSweet Nightmare^000000.
+I want to get rid of their manes and see if it affects our dreams.	Я хочу позбутися їхніх грив і подивитися, чи вплине це на наші сни.
+And I want to do that without having to leave my colleagues to fend for themselves. Do you know what I mean?	І хочу зробити це, не залишаючи колег напризволяще. Розумієш, про що я?
+Do you want me to ^0000cdget their manes for you^000000?	Хочеш, щоб я ^0000cdдістав для тебе їхні гриви^000000?
+Yes, please! ^0000cd20^000000 should suffice!	Так, будь ласка! ^0000cd20^000000 має вистачити!
+And while you're at it, please hunt ^0000cd10 Sweet Nightmares^000000 as well. I want to know how that affects dreams.	А заразом, будь ласка, вполюй ще ^0000cd10 Sweet Nightmare^000000. Хочу знати, як це впливає на сни.
+I'll do that.	Я це зроблю.
+Thank you. In return, I'll give you some stones I've picked up from this place.	Дякую. Натомість я дам тобі камені, які підібрав у цьому місці.
+I don't know if they have any purpose, but they sure look beautiful and mysterious. Maybe someone outside this place can recognize its value.	Не знаю, чи мають вони якесь призначення, але вони точно гарні й таємничі. Може, хтось за межами цього місця розпізнає їхню цінність.
+Anyway, thank you for doing this for me!	Хай там як, дякую, що робиш це для мене!
+You brought all of them. I hope I can find something out from them.	Ти приніс усі. Сподіваюся, я щось із них з'ясую.
+These are found only inside this place. Please bring them to me whenever you can. Dreams disappear when you wake up, you know.	Їх можна знайти лише в цьому місці. Будь ласка, приноси їх мені, коли можеш. Сни ж зникають, коли прокидаєшся.
+Thank you so much. You should get some rest now.	Щиро дякую. Тепер тобі варто відпочити.
+Um, you haven't found it, I see.	Е-е, бачу, ти їх не знайшов.
+Please bring me ^0000cd20 Wavy Manes^000000 from ^0000cdSweet Nightmares^000000.	Будь ласка, принеси мені ^0000cd20 Wavy Mane^000000 від ^0000cdSweet Nightmare^000000.
+Brother Antoine, you stay here. Sister Marina and I will go. Do either of you have a problem with that?	Брате Antoine, ти залишайся тут. Ми із сестрою Marina підемо. Хтось із вас проти?
+Brother Antoine and I will go. We're trained to fight. You are not.	Ми з братом Antoine підемо. Ми навчені битися. Ти — ні.
+Marina, why don't you stay? Sister Gem and I will go. I think that'd be best, considering our abilities.	Marina, може, ти залишишся? Ми із сестрою Gem підемо. Гадаю, з огляду на наші здібності так буде найкраще.
+No. This place is overrun with unholy creatures. It's better if two servants of God look for them.	Ні. Це місце кишить нечестивими створіннями. Краще, щоб їх шукали двоє слуг Божих.
+What's that supposed to mean? Are you saying that I can't fight zombies because I'm not a servant of God?	Що це означає? Ти хочеш сказати, що я не можу битися із зомбі, бо я не слуга Божа?
+How about two of us stay and one goes?	А як щодо того, щоб двоє залишилися, а один пішов?
+No. It has to be two, so they can look out for each other.	Ні. Має бути двоє, щоб вони пильнували одне одного.
+What about the person left behind? They have no one to look out for them.	А той, хто залишиться? Йому нема кому допомогти.
+Excuse me. I came here on behalf of Father Grimm.	Перепрошую. Я прийшов від отця Grimm.
+Did you come to help us?	Ти прийшов нам допомогти?
+He's worried that you haven't come out. He asked me to help you if you need it. Did something happen?	Він хвилюється, що ви не вийшли. Він попросив мене допомогти вам, якщо треба. Щось сталося?
+We need to find some people.	Нам треба знайти кількох людей.
+You can't just tell him that. Adventurer, you know what kind of place this is, don't you? We're in a hurry, so let me explain the situation to you quickly.	Ти не можеш просто так йому сказати. Шукачу пригод, ти ж знаєш, що це за місце, так? Ми поспішаємо, тож дозволь швидко пояснити тобі ситуацію.
+This place is the spitting image of the Geffen catacombs, and it probably exists inside the notebook's owner's memory.	Це місце — точна копія катакомб Geffen, і воно, мабуть, існує в пам'яті власниці записника.
+We came here to find out how and why this place was created.	Ми прийшли сюди з'ясувати, як і чому це місце створено.
+We didn't find anything peculiar about this place. We want to leave, but a couple of us, ^0000cda priest and a wizard^000000 hasn't returned to join us.	Нічого особливого тут ми не знайшли. Ми хочемо піти, але двоє з нас, ^0000cdсвященник і чарівник^000000, не повернулися до нас.
+We've searched around, but the notebook's owner's memory of this place is rather hazy and inconsistent. Illusions of different wizards keep appearing, frequently and in masses.	Ми шукали навколо, але спогади власниці записника про це місце досить туманні й непослідовні. Ілюзії різних чарівників з'являються постійно й цілими юрбами.
+We thought it'd take forever to find them, so we decided to split up. We were discussing how we'd go about doing it when you showed up.	Ми подумали, що шукатимемо їх вічність, тож вирішили розділитися. Ми якраз обговорювали, як це зробити, коли з'явився ти.
+I can't say how glad I am to have you here. Now that there are four of us, ^0000cdtwo of us can stay while the other two look^000000.	Не передати, як я рада, що ти тут. Тепер, коли нас четверо, ^0000cdдвоє можуть залишитися, а двоє — шукати^000000.
+What do the missing members look like?	Як виглядають зниклі?
+The missing priest is called ^0000cdJubilee^000000 and the wizard is ^0000cdJojo^000000. They're the typical priest and wizard. You won't miss them.	Зниклого священника звати ^0000cdJubilee^000000, а чарівника — ^0000cdJojo^000000. Це типові священник і чарівник. Не пропустиш.
+Adventurer, let's go!	Шукачу пригод, ходімо!
+Let me pray for you before you leave. Dear God, please watch over your children...	Дозволь помолитися за тебе, перш ніж ти підеш. Боже, бережи своїх дітей...
+I hope Brother Jubilee and Brother Jojo are safe.	Сподіваюся, брат Jubilee і брат Jojo в безпеці.
+Brother Jubilee has left to treat his wounds, but Brother Jojo hasn't returned. I really hope he's safe.	Брат Jubilee пішов лікувати рани, але брат Jojo не повернувся. Дуже сподіваюся, що він у безпеці.
+I really hope Brother Jojo is safe.	Дуже сподіваюся, що брат Jojo в безпеці.
+Adventurer, are you leaving now?	Шукачу пригод, ти вже йдеш?
+Father Grimm must be getting anxious by now.	Отець Grimm, мабуть, уже непокоїться.
+Yes. Now that I know you're safe, it's time I return to Father Grimm.	Так. Тепер, коли я знаю, що ви в безпеці, час повертатися до отця Grimm.
+According to our assessment, what happens inside this place doesn't seem to ^0000cdaffect^000000 the outside world.	За нашою оцінкою, те, що відбувається в цьому місці, схоже, не ^0000cdвпливає^000000 на зовнішній світ.
+That's good, but someone still has to stay here to keep an eye on them. You understand us, right? Please let Brother Grimm know.	Це добре, але хтось усе одно має залишитися тут і наглядати за ними. Ти ж нас розумієш? Будь ласка, передай братові Grimm.
+I was surprised.	Я був здивований.
+You're from the Church. I didn't think you'd let those vampires live.	Ви з Церкви. Не думав, що ви залишите тих вампірів живими.
+If we play by the rules, then we shouldn't allow them to live.	Якщо діяти за правилами, то не слід дозволяти їм жити.
+She's right. We shouldn't. But looking at them... I wasn't sure if they deserved to die.	Вона має рацію. Не слід. Але дивлячись на них... я не був певен, що вони заслуговують на смерть.
+It's something we need to think about.	Про це треба подумати.
+But if they make even the slightest mistake, we'll get rid of them!	Але якщо вони схиблять хоч трохи, ми їх знищимо!
+If that happens, I'll let you take care of them by yourself.	Якщо таке станеться, я дозволю тобі розібратися з ними самій.
+Please tell Brother Grimm that we've decided to stay to keep an eye on them.	Будь ласка, передай братові Grimm, що ми вирішили залишитися й наглядати за ними.
+I will. Stay safe.	Передам. Бережіть себе.
+Please tell Brother Grimm that we've decided to stay	Будь ласка, передай братові Grimm, що ми вирішили залишитися
+If you want to leave, ask Sister Marina to let you out.	Якщо хочеш піти, попроси сестру Marina тебе випустити.
+Adventurer, not enough time has passed since you hunted last time. You need rest.	Шукачу пригод, з твого останнього полювання минуло замало часу. Тобі треба відпочити.
+Please come back ^0000cdafter dawn^000000 tomorrow.	Будь ласка, повертайся завтра ^0000cdпісля світанку^000000.
+Adventurer, welcome back.	Шукачу пригод, з поверненням.
+As usual, I'd like you to exterminate ^0000cdRestless Deads^000000. There are ^0000cdthree different kinds: Small, Fast, and Big. Please exterminate 10 each.^000000.	Як завжди, я хотіла б, щоб ти знищив ^0000cdRestless Dead^000000. Їх ^0000cdтри різновиди: Small, Fast і Big. Будь ласка, знищ по 10 кожного.^000000.
+Adventurer, are you busy?	Шукачу пригод, ти зайнятий?
+Even if you are busy, please spare me a moment of your time.	Навіть якщо зайнятий, будь ласка, приділи мені хвилинку.
+But I'm too busy.	Але я дуже зайнятий.
+Okay, then I'll wait until you have some time for me.	Гаразд, тоді я почекаю, поки в тебе знайдеться для мене час.
+As you know, we're here to keep an eye on them.	Як ти знаєш, ми тут, щоб наглядати за ними.
+Now, that's interfering with our original mission, which is to keep this place clear of the unholy.	Тепер це заважає нашій первісній місії — очищати це місце від нечестивих.
+We've been trying to do both, and it's hard to do that between just the three of us.	Ми намагаємося робити і те, і те, а втрьох це важко.
+The dead belong in the ground. We are here to ^0000cdput the undead back to eternal sleep^000000.	Мертвим місце в землі. Ми тут, щоб ^0000cdповернути нежить у вічний сон^000000.
+You mean you need help.	Тобто вам потрібна допомога.
+Yes, we do.	Так, потрібна.
+What kinds of monsters do you want me to take care of?	З якими монстрами мені розібратися?
+Please exterminate ^0000cdRestless Dead^000000. There are ^0000cdthree different kinds: Small, Fast, and Big. Please exterminate 10 each.^000000.	Будь ласка, знищ ^0000cdRestless Dead^000000. Їх ^0000cdтри різновиди: Small, Fast і Big. Будь ласка, знищ по 10 кожного.^000000.
+Got it. I was thinking, now that I'm  here, I might as well help you while I can. I'm glad that I can. I'll be back.	Зрозумів. Я подумав, раз уже я тут, то можу допомогти вам, поки є змога. Радий, що можу. Я повернуся.
+Adventurer, did you take care of what I asked?	Шукачу пригод, ти виконав моє прохання?
+Or did you forget what I asked you to do?	Чи ти забув, про що я тебе просила?
+Please exterminate ^0000cdRestless Deads^000000. There are ^0000cdthree different kinds: Small, Fast, and Big. Please exterminate 10 each.^000000.	Будь ласка, знищ ^0000cdRestless Dead^000000. Їх ^0000cdтри різновиди: Small, Fast і Big. Будь ласка, знищ по 10 кожного.^000000.
+All the dead must return to the earth.	Усі мертві мають повернутися в землю.
+Adventurer, you took care of them all. Thank you. They will also thank you from Heaven.	Шукачу пригод, ти з усіма впорався. Дякую. Вони теж дякуватимуть тобі з Небес.
+Why don't you go get some rest and come back after dawn?	Чому б тобі не піти відпочити й не повернутися після світанку?
+What do I do? I can't walk because of my leg. I can't teleport because I don't have enough energy left.	Що мені робити? Я не можу йти через ногу. Не можу телепортуватися, бо не лишилося енергії.
+*Gasp* Am I going to die? Am I? I can't believe I'm going to die in a place like this!	*Охає* Я помру? Помру? Не можу повірити, що помру в такому місці!
+YELP! Not again! Help!	ОЙ! Знову! Рятуйте!
+Typical priest... Wait, is that him?	Типовий священник... Стривай, це він?
