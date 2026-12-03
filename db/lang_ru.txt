@@ -98757,3 +98757,303 @@ As you already possess the Stamp of Muriniel, I am more than willing to help you
 A genius you say? How can you say that in a city full of wise men? That's nothing special.	Гений, говоришь? Как можно такое говорить в городе, полном мудрецов? Ничего особенного.
 Plus, if you're a colleague, I think I would remember you. I don't tend to forget people that I've met at least once.	К тому же, будь ты коллегой, я бы тебя запомнил. Я не забываю людей, с которыми виделся хоть раз.
 GM?	GM?
+I don't understand what you're talking about. But there's an ancient Juno song about this GM you speak of...	Не понимаю, о чём ты. Но есть древняя песня Juno об этом GM, о котором ты говоришь...
+'^FF3355Impersonating GMs is punishable with a permanent account block^000000.' But what could it possibly mean?	'^FF3355За выдачу себя за GM аккаунт блокируют навсегда^000000.' Но что бы это могло значить?
+^3355FFHow depressing!^000000	^3355FFКак удручающе!^000000
+Hmm! Good job, you brought all of the items. Try inserting them in the grooves.	Хм! Молодец, ты принёс все предметы. Попробуй вставить их в пазы.
+To be honest, I thought about it before, but this is the first time that I'll actually try this experiment. Go ahead, I want to see what happens!	Честно говоря, я думал об этом и раньше, но впервые действительно попробую этот эксперимент. Давай, хочу увидеть, что произойдёт!
+^3355FFYou inserted items	^3355FFТы вставил предметы
+in the grooves .^000000	в пазы.^000000
+^3355FF*Crank Crank*^000000	^3355FF*Крак-крак*^000000
+^3355FFYou hear a strange sound come from inside the statue.^000000	^3355FFИзнутри статуи доносится странный звук.^000000
+^3355FF*Click*	^3355FF*Щёлк*
+*Click Click*^000000	*Щёлк-щёлк*^000000
+^3355FFA small hole opened near the foot of the statue, and a ^9999FF Stamp of Muriniel^3355FF came out of the hole.^000000	^3355FFУ подножия статуи открылось небольшое отверстие, и из него выпала ^9999FF Stamp of Muriniel^3355FF.^000000
+^3355FFYou got ^9999FFA piece from the Stamp of Muriniel^3355FF.^000000	^3355FFТы получаешь ^9999FFчасть Stamp of Muriniel^3355FF.^000000
+Huh?! That piece seems to fit to the stamp you have. Why don't you try joining them together?	А?! Кажется, эта часть подходит к твоей печати. Почему бы не попробовать соединить их?
+^3355FFYou join the two stamps together.^000000	^3355FFТы соединяешь две печати.^000000
+^3355FFYou got the	^3355FFТы получаешь
+True Stamp of Muriniel.^000000	True Stamp of Muriniel.^000000
+Oh? This pattern is...!! Ah, now I see how it works. Now, please listen...	О? Этот узор...!! А, теперь я вижу, как это работает. Теперь, пожалуйста, слушай...
+I'd like you to bring the slate to Snotora, the island of knowledge, that is a part of Juno. You will find a Statue of the Goddess Snotora somewhere on the island.	Отнеси плиту на Snotora, остров знаний, который является частью Juno. Где-то на острове найдёшь Статую богини Snotora.
+Near the statue, you will find ^3355FFSyklah^000000, one of well-known 3 sages in Juno. Speak to him, he will tell you something about the pattern on the slate.	У статуи найдёшь ^3355FFSyklah^000000, одного из 3 известных мудрецов Juno. Поговори с ним, он расскажет тебе кое-что об узоре на плите.
+light your way...	осветит твой путь...
+Let me tell you everything I know about the doomed sword. There's an old song about the legendary doomed sword...	Расскажу тебе всё, что знаю об обречённом мече. Есть старая песня о легендарном обречённом мече...
+^3355FFYou, the one with sincere faith, who humbly accepts the prosperity of Mineta, the knowledge of Snotora and the honor of Solomon...^000000	^3355FFТы, с искренней верой, что смиренно принимаешь процветание Mineta, знание Snotora и честь Solomon...^000000
+^3355FFI hereby grant you this column of light. The Three Sages of Juno will be your guide^000000.	^3355FFСим дарую тебе этот столп света. Три Мудреца Juno будут твоими проводниками^000000.
+Well, if you already know a little bit about Juno, you'd know that Juno consists of 3 islands that represent propsperity, knowledge and honor.	Что ж, если ты немного знаешь о Juno, то знаешь, что Juno состоит из 3 островов, олицетворяющих процветание, знание и честь.
+The 3 sages described in the song represent each island. By now, you've probably guessed that I am one of them.	3 мудреца из песни олицетворяют каждый остров. Ты уже, наверное, догадался, что я один из них.
+There is a Juno tradition in which the three best Sages are chosen to represent each of Juno's islands.	В Juno есть традиция: трёх лучших Мудрецов выбирают представлять каждый из островов Juno.
+As one of the three, I will serve as one of your guides in this part of your journey for the doomed sword.	Как один из трёх, я буду одним из твоих проводников на этом отрезке поисков обречённого меча.
+^3355FFYklah pointed at a pole of the statue with his finger, and you see that there is a strange pattern engraved on the pole.^000000	^3355FFYklah указал пальцем на столб статуи, и ты видишь, что на столбе выгравирован странный узор.^000000
+Now, look at this. This statue was erected to pay tribute to one of the first 3 sages. When you look into the bottom of the pole, you will see several small grooves.	А теперь посмотри сюда. Эту статую воздвигли в честь одного из первых 3 мудрецов. Если взглянуть на низ столба, увидишь несколько маленьких пазов.
+If you insert some items in the grooves, we may get some more clues relating to the doomed sword.	Если вставить в пазы некоторые предметы, мы, возможно, получим ещё подсказки насчёт обречённого меча.
+^3355FFJuphero^000000...	^3355FFJuphero^000000...
+That was the name of the city that once existed in ancient times.	Так назывался город, который когда-то существовал в древности.
+The most intelligent and talented people of that time lived there, harnessing the pieces of Ymir's heart to power their civilization.	Там жили самые умные и талантливые люди того времени, питавшие свою цивилизацию частями сердца Ymir.
+Unfortunately, they happened to abuse that great power and somehow destroyed themselves.	К сожалению, они злоупотребляли этой великой силой и каким-то образом уничтожили самих себя.
+If you long to acquire God's knowledge, you must first be humble. Otherwise...	Если стремишься обрести знание богов, сперва будь смиренным. Иначе...
+What's that?!	Что это?!
+Can it be the Stamp of Muriniel?	Неужели это Stamp of Muriniel?
+Now, we shall battle to the death to see if you are worthy of possessing this item. Prepare yourself!	А теперь мы будем биться насмерть, чтобы проверить, достоин ли ты владеть этим предметом. Готовься!
+Muhahahahaha!!! Don't worry, I was only messing with you. Yklah told me that you might be coming.	Муха-ха-ха-ха!!! Не бойся, я лишь шутил. Yklah говорил, что ты, возможно, придёшь.
+It is said that The Stamp of Muriniel chooses its owner by its own will, and will not appear otherwise.	Говорят, Stamp of Muriniel сама выбирает себе владельца и не появляется иначе.
+Even though I am one of the three great Sages of Juno, I've never even seen this item before.	Хоть я и один из трёх великих Мудрецов Juno, я никогда даже не видел этого предмета.
+Yklah gave me an idea about the Stamp of Muriniel you've brought, so we'll try it out as well.	Yklah подсказал мне кое-что о Stamp of Muriniel, которую ты принёс, так что мы тоже это попробуем.
+The pattern engraved on the Stamp of Muriniel has shapes that are similar to the pattern engraved on this^3355FFStatue of the Goddess Snotora^000000.	Узор на Stamp of Muriniel имеет фигуры, похожие на узор, выгравированный на этой ^3355FFСтатуе богини Snotora^000000.
+^3355FFYou see for yourself that, indeed, the pattern on the statue of the Goddess Snotora matches that on the Stamp of Muriniel.^000000	^3355FFТы и сам видишь, что узор на статуе богини Snotora действительно совпадает с узором на Stamp of Muriniel.^000000
+When I was young, I learned about a legendary stamp ink related to this statue. But at the time, it made no sense to me. Just how legendary can stamp ink be?	В молодости я узнал о легендарных чернилах для печати, связанных с этой статуей. Но тогда это не имело для меня смысла. Насколько легендарными могут быть чернила для печати?
+But now I believe that this stamping ink can be used with this Stamp of Muriniel.	Но теперь я верю, что эти чернила можно использовать с этой Stamp of Muriniel.
+But even though I've learned how to make this special stamping ink, it is too difficult for me to collect the materials that are necessary to create it.	Но хоть я и узнал, как сделать эти особые чернила, мне слишком трудно собрать нужные для них материалы.
+Okay, if you're ready, please bring me the following items. I feel like making legendary red ink, so bring me...	Ладно, если ты готов, принеси мне следующие предметы. Мне хочется сделать легендарные красные чернила, так что принеси...
+The Stone Heart will be used as a bottle to hold this special ink.	Stone Heart будет флаконом для этих особых чернил.
+I think that's all I need. Anyway, I believe that gathering these items shouldn't be a difficult task for you. Good luck to you.	Думаю, это всё, что мне нужно. Как бы там ни было, думаю, собрать эти предметы тебе будет нетрудно. Удачи.
+So you've already gathered the items I've asked for. Good, good. Let's get started...	Значит, ты уже собрал предметы, которые я просил. Хорошо, хорошо. Начнём...
+^3355FFSage Syklah grinded the stones and stone heart and molded them into a strange shape.^000000	^3355FFМудрец Syklah растёр камни и каменное сердце и вылепил из них странную форму.^000000
+^3355FFHe then ground the red herbs and placed them into the stone mold.^000000	^3355FFЗатем он растёр красные травы и положил их в каменную форму.^000000
+^3355FFAfterwards, he then took a strangely shaped capsule from his pocket, sprinkled some liquid from it, and began to chant a spell...^000000	^3355FFЗатем он достал из кармана капсулу странной формы, побрызгал из неё какой-то жидкостью и начал произносить заклинание...^000000
+Haooooh...	Ха-о-о-о-ох...
+Doo de doo de~ Dah dah dah Dan dan dan Dah dah dah! Nu ha nu ha nu hahaha... Moo hee moo hee moo hee~	Ду-де-ду-де~ Да-да-да Дан-дан-дан Да-да-да! Ну-ха ну-ха ну-ха-ха-ха... Му-хи му-хи му-хи~
+- Pah ahhhh !! -	- Па-а-а-ах !! -
+^3355FFThe Stamping Ink of Muriniel has been created, and has been given to you by the sage Syklah.^000000	^3355FFStamping Ink of Muriniel создано, и мудрец Syklah передал его тебе.^000000
+Now, with this stamping ink, you are able to use the Stamp of Muriniel.	Теперь с этими чернилами ты можешь пользоваться Stamp of Muriniel.
+Now, I don't think you can use the stamp just anywhere. After all, it is a legendary item.	Но, думаю, печать нельзя ставить где угодно. В конце концов, это легендарный предмет.
+Please visit the Third Sage ^3355FFEsklah^000000 who stays on Solomon, the island of prosperity, here in Juno.	Пожалуйста, посети Третьего Мудреца ^3355FFEsklah^000000, который живёт на Solomon, острове процветания, здесь, в Juno.
+He will be able to tell you more about where to use this stamp. However, be careful. He is the most fastidious sage among all of us.	Он сможет рассказать больше о том, где использовать эту печать. Но будь осторожен. Он самый придирчивый мудрец из всех нас.
+I hope you will bring me what I need to make the 'Stamp of Muriniel' ink soon.	Надеюсь, ты скоро принесёшь мне то, что нужно для чернил 'Stamp of Muriniel'.
+Please visit ^3355FFEsklah^000000 on the island of prosperity, Solomon. But be careful. He is the most exacting Sage out of all of us.	Пожалуйста, посети ^3355FFEsklah^000000 на острове процветания, Solomon. Но будь осторожен. Он самый требовательный Мудрец из всех нас.
+The people here keep talking of some suspicious man living in Juno.	Здешние люди всё говорят о каком-то подозрительном человеке, живущем в Juno.
+Supposedly, he's pretty dangerous, and is always immersing himself in some kind of research.	Говорят, он довольно опасен и всегда погружён в какие-то исследования.
+People already consider him a 'Mad Scientist,' wasting his time studying impractical things beyond the understanding of normal people.	Люди уже считают его 'Безумным учёным', тратящим время на непрактичные вещи, непостижимые для обычных людей.
+It's rumored that this scientist is responsible for creating 'Blazer,' a monster made of magic flame.	Ходят слухи, что именно этот учёный создал 'Blazer', монстра из магического пламени.
+It's a dangerous and fearsome monster that casts spells like Fire Bolt and Fire Ball that lives outside of Juno.	Это опасный и страшный монстр, живущий за пределами Juno и бросающий заклинания вроде Fire Bolt и Fire Ball.
+You must be the one who holds the Stamp of Muriniel...	Должно быть, ты тот, кто владеет Stamp of Muriniel...
+Heh, you don't look like much. But even though you're ordinary looking, you possess the legendary item!	Хе, с виду ничего особенного. Но хоть ты и обычный с виду, у тебя легендарный предмет!
+Only a few people in Rune-Midgard's history have been chosen to use the ^3355FFStamp of Muriniel.^000000	Лишь немногие в истории Rune-Midgard были избраны пользоваться ^3355FFStamp of Muriniel.^000000
+However, it's my job to test whether or not you are truly qualified to possess it.	Однако моё дело — проверить, действительно ли ты достоин ею владеть.
+Let me tell you about the stamp craftman ^3355FFMuriniel^000000.	Расскажу тебе о мастере печатей ^3355FFMuriniel^000000.
+This man lived long ago, somewhere in Mt. Mjornir. He was eager in his studies, and wanted to recreate every pattern that existed in the world.	Этот человек жил давно, где-то на горе Mjornir. Он усердно учился и хотел воссоздать каждый узор, существовавший в мире.
+Believing that people were obstacles to his study of patterns, he lived in seclusion, studying alone.	Считая людей помехой для изучения узоров, он жил отшельником и учился один.
+While studying patterns one day, he happened to find a magic circle that connected this world to another world.	Однажды, изучая узоры, он случайно нашёл магический круг, соединявший этот мир с другим.
+That circle was totally different from ones used by Mages, Wizards or sages. This pattern had the power to summon an evil creature from the other world.	Этот круг был совсем не похож на те, которыми пользуются Mage, Wizard или мудрецы. Этот узор обладал силой призывать злое существо из другого мира.
+In order to summon the creature, the pattern must be created in the perfect location. Muriniel began to explore various places and finally found the spot he was looking for.	Чтобы призвать существо, узор нужно создать в идеальном месте. Muriniel начал исследовать разные места и наконец нашёл то, что искал.
+The place he found is now ^3355FFMuriniel's Cottage^000000. But to see that place, you will first need the ^3355FFCompass of Muriniel^000000.	Найденное им место теперь называется ^3355FFMuriniel's Cottage^000000. Но чтобы увидеть его, сперва тебе понадобится ^3355FFCompass of Muriniel^000000.
+Heh heh. That's right, making the Compass of Muriniel will be my test for you.	Хе-хе. Именно так, изготовление Compass of Muriniel и будет моим испытанием для тебя.
+Now listen carefully, I won't tell you more than once. I will need you to collect some items to make the ^3355FFCompass of Muriniel^000000.	Теперь слушай внимательно, дважды не повторю. Мне нужно, чтобы ты собрал кое-какие предметы для ^3355FFCompass of Muriniel^000000.
+^3355FF10 Acorn^000000 and	^3355FF10 Acorn^000000 и
+For someone seeking the doomed sword, this should be a relatively simple task. Now go, and bring me what I have asked.	Для того, кто ищет обречённый меч, это должно быть сравнительно простое задание. А теперь иди и принеси то, что я просил.
+2 Iron Ore...	2 Iron Ore...
+10 Acorn...	10 Acorn...
+5 Decayed Nail...	5 Decayed Nail...
+Good, that's everything!	Хорошо, это всё!
+Good work. Now, while I make the body of the compass, you can go and bring me the rest of the items I'll need.	Хорошая работа. Пока я делаю корпус компаса, принеси мне остальные нужные предметы.
+Muhahahaha! What's with that look? You know how this kind of business gets done!	Муха-ха-ха-ха! Что это за взгляд? Ты же знаешь, как такие дела делаются!
+Now stop whining	Хватит ныть,
+and go bring...	иди и принеси...
+^3355FF1 Phracon^000000.	^3355FF1 Phracon^000000.
+Now isn't that simple?	Разве не просто?
+Muhahahaha!!	Муха-ха-ха-ха!!
+Now listen carefully. I won't tell you more than once. I need some items to create the ^3355FFCompass of Muriniel^000000.	Теперь слушай внимательно. Дважды не повторю. Мне нужны кое-какие предметы, чтобы создать ^3355FFCompass of Muriniel^000000.
+^3355FF10 Acorn^000000, and	^3355FF10 Acorn^000000 и
+Show me	Покажи,
+what you brought.	что ты принёс.
+That's 2 Brigan and...	Это 2 Brigan и...
+1 Phracon. Hmm. Very good.	1 Phracon. Хм. Очень хорошо.
+Now let me get to work.	Теперь дай мне взяться за работу.
+There, it's finished.	Вот, готово.
+^3355FFSage Esklah handed you the ^3355FFCompass of Muriniel^000000.	^3355FFМудрец Esklah вручил тебе ^3355FFCompass of Muriniel^000000.
+^3355FFIn the direction the compass is pointing, some words are engraved...^000000	^3355FFВ направлении, куда указывает компас, выгравированы какие-то слова...^000000
+Look at the middle of compass carefully to find the place you must use the stamp. I wish you the best of luck in your journey.	Внимательно посмотри на середину компаса, чтобы найти место, где нужно использовать печать. Желаю тебе удачи в путешествии.
+Listen carefully!	Слушай внимательно!
+I want you to bring...	Мне нужно, чтобы ты принёс...
+^3355FF1 Phracon^000000	^3355FF1 Phracon^000000
+Isn't that simple and easy?	Разве не просто и легко?
+Muhahaha! Now, get a move on!	Муха-ха-ха! А теперь пошевеливайся!
+^3355FFYou look into the compass of Muriniel and take note of the engraving...^000000	^3355FFТы заглядываешь в Compass of Muriniel и запоминаешь надпись...^000000
+I remember watching a harmless	Помню, как смотрел на безобидный
+piece of paper floating	лист бумаги, летевший
+through the air...	по воздуху...
+As I was thinking of how wonderfully poetic that image was, that paper suddenly attacked me! Me, one of Juno's greatest Sages!	Пока я думал, как поэтичен этот образ, та бумага вдруг напала на меня! На меня, одного из величайших Мудрецов Juno!
+I tried defending myself with my trusty sword, but being paper-thin, that monster managed to dodge all of my blows. I had to cast magic in order to destroy it.	Я пытался защититься своим верным мечом, но тонкий, как бумага, монстр уклонялся от всех моих ударов. Пришлось применить магию, чтобы уничтожить его.
+Later, I learned that monster is known as ^3355FFThe Paper^000000.	Позже я узнал, что этот монстр называется ^3355FFThe Paper^000000.
+It used to be a part of an old book that contained a lot of ancient knowledge about Juno, but somehow, became a monster. Isn't that peculiar?	Когда-то он был частью старой книги, содержавшей много древних знаний о Juno, но как-то стал монстром. Разве не странно?
+^3355FFMuriniel's pattern is carved into the wooden floor.^000000	^3355FFУзор Muriniel вырезан на деревянном полу.^000000
+^3355FFUsing the ^9999FFStamp of Muriniel^3355FF and the ^9999FFStamping Ink of Muriniel^3355FF, you fit the stamp into the pattern on the floor.^000000	^3355FFИспользуя ^9999FFStamp of Muriniel^3355FF и ^9999FFStamping Ink of Muriniel^3355FF, ты прикладываешь печать к узору на полу.^000000
+^3355FF*Woon Woon*^000000	^3355FF*Ву-ун ву-ун*^000000
+^3355FFYou can faintly hear someone's voice softly in the distance.^000000	^3355FFИздалека еле слышно доносится чей-то тихий голос.^000000
+You, who are in the future, let me introduce myself.	Ты, живущий в будущем, позволь мне представиться.
+My name is Muriniel, the stamp craftman living in your past. I appreciate that you have overcome many obstacles to reach this place.	Меня зовут Muriniel, я мастер печатей, живущий в твоём прошлом. Я ценю, что ты преодолел много препятствий, чтобы добраться сюда.
+However, you must first prove that you are qualified to wield the great power of the doomed sword.	Однако сперва ты должен доказать, что достоин владеть великой силой обречённого меча.
+The great Sages in Juno have helped me to install this magical system in my cottage to leave my message to you, adventurer in the future.	Великие Мудрецы Juno помогли мне установить эту магическую систему в моей хижине, чтобы оставить тебе послание, искатель приключений из будущего.
+I know that you seek more power by obtaining a doomed sword. But not just anyone can handle the might of a doomed sword.	Я знаю, что ты стремишься к большей силе, добыв обречённый меч. Но не каждый может совладать с мощью обречённого меча.
+And I shudder to think what would happen if such power were to fall into evil hands. The test I have prepared cannot begin until Autumn follows a hot summer.	И меня бросает в дрожь от мысли, что случится, если такая сила попадёт в злые руки. Испытание, которое я подготовил, не начнётся, пока за жарким летом не придёт Осень.
+I shall give you an item that promises you of the quest I will give you in the future. Return to this place when the trees begin to shed their leaves...	Я дам тебе предмет, обещающий тебе задание, которое я дам в будущем. Вернись сюда, когда деревья начнут сбрасывать листву...
+Until that time comes, prepare yourself. And stay alive.	Пока это время не настанет, готовься. И оставайся в живых.
+^3355FF*Bzzzt!*	^3355FF*Бзззт!*
+*Bzzzzzzt--*^000000	*Бззззззт--*^000000
+^3355FFSuddenly, the Stamp of Muriniel and the Compass of Muriniel break open to reveal a small, shining object.^000000	^3355FFВдруг Stamp of Muriniel и Compass of Muriniel раскрываются, и из них появляется маленький блестящий предмет.^000000
+^3355FFYou have received the ^9999FFDignity of Muriniel^000000.	^3355FFТы получаешь ^9999FFDignity of Muriniel^000000.
+^3355FFYou can faintly hear someone's voice coming from somewhere...^000000	^3355FFОткуда-то еле слышно доносится чей-то голос...^000000
+Please remember to return to this place when the trees begin to shed their leaves. Until then, prepare yourself and stay alive.	Пожалуйста, не забудь вернуться сюда, когда деревья начнут сбрасывать листву. А до тех пор готовься и оставайся в живых.
+'Muriniel's Cottage'	'Muriniel's Cottage'
+^3355FFFor some reason, that message is written in this place. But what could be so significant about a cottage like this?^000000	^3355FFПочему-то это послание написано именно здесь. Но что такого особенного может быть в такой хижине?^000000
+Take me! You have to take responsibility for me for making eye contact!	Возьми меня! Ты должен отвечать за меня, раз мы встретились взглядами!
+If you take me, ^0000cdI'll help too^000000. I'll really help you in many ways! I'll teach you ^0000cda lot of things^000000!!	Если возьмёшь меня, ^0000cdя тоже буду помогать^000000. Я правда во многом тебе помогу! Я научу тебя ^0000cdмногим вещам^000000!!
+^EE0000If you choose to accompany Shorty, the item ^0000cd<Help Me Shorty>^EE0000 will be automatically placed in your inventory.	^EE0000Если решишь взять Shorty с собой, предмет ^0000cd<Help Me Shorty>^EE0000 автоматически появится в твоём инвентаре.
+If you use the <Help Me Shorty> item in your ^EE0000inventory, you can summon Shorty and get ^0000cdhelp and advice^EE0000 from it.	Если использовать предмет <Help Me Shorty> из своего ^EE0000инвентаря, можно призвать Shorty и получить от него ^0000cdпомощь и советы^EE0000.
+^EE0000When you reach level 31 or higher, you can receive a quest that takes you to Shorty. Completing this quest will send you away and receive a reward at the same time.	^EE0000Когда достигнешь уровня 31 или выше, сможешь взять задание, которое приведёт тебя к Shorty. Выполнив его, ты отпустишь Shorty и одновременно получишь награду.
+^EE0000Before reaching level 31, you can send Shorty away at any time via the ^0000cd<Let's Break Up>^EE0000 menu, but you will never be able to make Shorty your ally again after that.	^EE0000До уровня 31 можно в любой момент отпустить Shorty через меню ^0000cd<Let's Break Up>^EE0000, но после этого ты уже никогда не сможешь снова сделать Shorty своим союзником.
+Well, let's go together.	Ладно, пойдём вместе.
+I don't want to go together.	Я не хочу идти вместе.
+Can you do this without my help? You will surely not be able to walk ten steps and think of me. Isn't life about helping each other? It can't be like this.	Ты справишься без моей помощи? Ты же и десяти шагов не пройдёшь, чтобы не вспомнить обо мне. Разве жизнь не в том, чтобы помогать друг другу? Так нельзя.
+Phew- I'm glad. Are we friends now?	Фух- Я рад. Мы теперь друзья?
+By the way, what's with those eyes...? Are you afraid of me? I was doing this to stand out, wait a minute...	Кстати, что это за взгляд...? Ты меня боишься? Я это делал, чтобы выделяться, погоди-ка...
+Is this enough?	Так хватит?
+My name is Shorty!!	Меня зовут Shorty!!
+It's an easy name to say. Do you have a bag? That's the one you wear around your waist. It's just the right size for me to fit in.	Имя легко произнести. У тебя есть сумка? Та, что носишь на поясе. Она как раз мне по размеру, чтобы залезть.
+You want to go in the bag?	Ты хочешь в сумку?
+I can fit in your bag. What are you so surprised about? It won't be long. I'll be leaving soon.	Я помещусь в твою сумку. Чего ты так удивляешься? Это ненадолго. Я скоро уйду.
+Press ^0000cdALT+E^000000 to see the inside of the bag, press the consumption tab and I will be right there.	Нажми ^0000cdALT+E^000000, чтобы заглянуть в сумку, открой вкладку расходуемых предметов — и я буду там.
+When you want to call me, press ^0000cd<Help Me Shorty>^000000 twice quickly and I'll come out of your bag and help you. How about it? Isn't it great?	Когда захочешь позвать меня, дважды быстро нажми ^0000cd<Help Me Shorty>^000000, и я вылезу из сумки и помогу. Ну как? Здорово же?
+If you don't like me in the bag, take me to ^0000cdSalty^000000. That's my destination, so when the time comes, I will leave ^0000cdyour bag^000000.	Если тебе не нравится, что я в сумке, отведи меня к ^0000cdSalty^000000. Это моя цель, так что когда придёт время, я покину ^0000cdтвою сумку^000000.
+Where is that person?	Где этот человек?
+I'll tell you later. I want to rest for now.	Расскажу позже. Сейчас хочу отдохнуть.
+Good luck in the future!	Удачи в будущем!
+Salty! Salty~ I'm here~ Did you wait? Did you wait a long time?	Salty! Salty~ Я здесь~ Ты ждала? Долго ждала?
+[In the inn]	[В трактире]
+Salty, Salty? Salty? Where have you been Salty?	Salty, Salty? Salty? Где ты была, Salty?
+Who are you talking about?	О ком ты говоришь?
+I came to find Salty.. I came, but there is no Salty.	Я пришёл найти Salty.. Пришёл, а Salty нет.
+Salty? Ah, you're talking about the woman who is staying in the room. I sent her on an errand.	Salty? А, ты о женщине, которая остановилась в комнате. Я отправил её с поручением.
+Errands? Why?	С поручением? Зачем?
+I'm bored. I sent her to get some jelly and acorns.	Мне скучно. Я послал её за желе и желудями.
+Hey! Where are you coming from? We came to see Salty, why did you send Salty away~	Эй! Ты что себе думаешь? Мы пришли повидать Salty, зачем ты её отослал~
+I didn't force anyone to come, and I pulled Zug's head and rolled it over. So I sent him out.	Я никого не заставлял приходить, и я дёрнул Zug за голову и перевернул её. Так что я отправил его прочь.
+Then can I wait here?	Тогда можно я подожду здесь?
+If you're in a hurry, you can help. You can find the	Если торопишься, можешь помочь. Можешь найти
+<NAVI>[Coco's nest]<INFO>prt_fild10,318,191,0,101,0</INFO></NAVI> in the south-southwest of Prontera. You can get a bunch of acorns from Coco.	<NAVI>[Гнездо Coco]<INFO>prt_fild10,318,191,0,101,0</INFO></NAVI> к юго-юго-западу от Prontera. У Coco можно набрать кучу желудей.
+Hm.. Alright. Master, let's go too. To the Coco's nest.	Хм.. Ладно. Хозяин, пойдём и мы. К гнезду Coco.
+Are you here?	Ты здесь?
+I miss Salty. Let's go see Salty.	Я скучаю по Salty. Пойдём к Salty.
+Well then, let's go!!!	Что ж, пойдём!!!
+I need to pick some acorn and jelly today.	Сегодня мне нужно набрать желудей и желе.
+Alas! Acorns! Muk-muk, acorn jelly! What do you do with acorns? You eat acorn jelly~	Ох! Жёлуди! Мук-мук, желудёвое желе! Что делать с желудями? Есть желудёвое желе~
+You look excited, Salty. Were you happy without me?	Ты такая радостная, Salty. Тебе было хорошо без меня?
+Huh? Uh-huh??? Shorty!!!!!!!!!!	А? Ага??? Shorty!!!!!!!!!!
+Did you have fun without me? Did you have fun without me...	Тебе было весело без меня? Тебе было весело без меня...
+Shorty, why are you here? One day I received a letter saying you were leaving!!!	Shorty, почему ты здесь? Однажды я получила письмо, что ты уходишь!!!
+There are a number of circumstances. This situation will be explained by my master here.	Тут немало обстоятельств. Всё объяснит мой хозяин.
+What? You kidnapped our Shorty??	Что? Ты похитил нашего Shorty??
+No, that's not it...	Нет, дело не в этом...
+Oh yeah? But Shorty! What's going on here?	Да неужели? Но Shorty! Что здесь происходит?
+I went to Payon and came here because the grandmother who cooks muk said you went here.	Я ходил в Payon и пришёл сюда, потому что бабушка, которая варит мук, сказала, что ты ушла сюда.
+Okay! I'm on the verge of going too, but let's stop at Prontera for a while and then go to Payon. Let's go pack up some stuff and travel the continent!	Ладно! Я и сама собиралась уходить, но заглянем ненадолго в Prontera, а потом в Payon. Соберём вещи и отправимся путешествовать по континенту!
+Yeah! Master, the adventures we had together were fun!	Да! Хозяин, наши совместные приключения были весёлыми!
+I have to say thank you. It looks like you were carrying Shorty in that little bag.	Должна поблагодарить. Похоже, ты носил Shorty в той маленькой сумке.
+Master, thank you so much.	Хозяин, большое спасибо.
+Our relationship will not end here. Remember that you met me. Salty, is there anything else? Something to remember.	Наши отношения на этом не закончатся. Помни, что встретил меня. Salty, есть ещё что-нибудь? Что-нибудь на память.
+Uh-huh, something like that.	Ага, что-то такое.
+Is this all? Penguin? Penguin? Do you like penguins better than me?	Это всё? Пингвин? Пингвин? Тебе пингвины нравятся больше меня?
+No, it's not... Originally I bought it in Paros to remember you, but now that I think about it, you're not a penguin, so I just kept it. Isn't it cute?	Нет, не так... Вообще я купила его в Paros на память о тебе, но как подумала, ты же не пингвин, так что просто оставила себе. Разве не милый?
+Cute.	Милый.
+I'll give this to you. Thanks for taking care of Shorty! Shorty, let's go!	Отдам это тебе. Спасибо, что заботился о Shorty! Shorty, пойдём!
+Master, even if a lot of time passes, don't forget me and become a great adventurer who makes a name for yourself on the continent!	Хозяин, сколько бы времени ни прошло, не забывай меня и стань великим искателем приключений, который прославится на весь континент!
+Good job. If you need my help in the future, you can call me like this.	Молодец. Если в будущем тебе понадобится моя помощь, можешь позвать меня вот так.
+How can you help me?	Как ты можешь мне помочь?
+After arriving here for the first time you didn't know anything, right? I'll teach you everything I know. ^0000cdAsk me anything!^000000	Когда ты впервые сюда прибыл, ничего не знал, так? Я научу тебя всему, что знаю. ^0000cdСпрашивай о чём угодно!^000000
+And I'll provide you with various good ^0000cdservices^000000 to help you with hunting.	А ещё я буду оказывать тебе разные полезные ^0000cdуслуги^000000, чтобы помочь в охоте.
+The only thing I can do is ^0000cdincrease agility^000000 to move quickly, and ^0000cdblessing^000000 to increase strength, dexterity and intelligence, but it will definitely help, right?	Я умею только ^0000cdповышать ловкость^000000, чтобы быстро двигаться, и ^0000cdблагословлять^000000, чтобы повысить силу, меткость и интеллект, но это точно поможет, правда?
+Yeah! If you call me and don't say anything for a minute, I'll go back into the bag.	Да! Если позовёшь меня и минуту ничего не скажешь, я вернусь в сумку.
+And when the business is over, just leave me be. I'll look around for you and go in the bag. I follow along very well.	А когда дело закончено, просто оставь меня. Я поищу тебя и залезу в сумку. Я очень хорошо хожу следом.
+When are you going to find someone named Salty?	Когда ты пойдёшь искать кого-то по имени Salty?
+Not now, master. This Shorty, from the Galapagos knows grace. When you can take off your starter tee and start the adventure on your own, Shorty then goes away.	Не сейчас, хозяин. Этот Shorty с Galapagos знает приличия. Когда сможешь снять футболку новичка и начать приключения самостоятельно, тогда Shorty и уйдёт.
+At that time, even if you hold on to me and cry, I will leave you. Before that, you have to increase your level to about ^0000cdlevel 31^000000. Until then, let's do our best in the future.	Тогда, даже если вцепишься в меня и будешь плакать, я тебя покину. А до этого тебе нужно поднять уровень примерно до ^0000cdуровня 31^000000. А до тех пор постараемся вместе.
+You has grown wonderfully. So now I want to meet Salty. She'll be worried about me.	Ты замечательно вырос. Так что теперь я хочу встретиться с Salty. Она, наверное, волнуется за меня.
+Now did you get that idea?	Ну что, понял?
+The last letter from Salty said it was from ^0000cdPayon's inn^000000.	Последнее письмо от Salty было из ^0000cdтрактира Payon^000000.
+Let's go	Пойдём
+find the <NAVI>[Inn]<INFO>payon_in01,193,23,0,101,0</INFO></NAVI> in Payon.	найдём <NAVI>[Трактир]<INFO>payon_in01,193,23,0,101,0</INFO></NAVI> в Payon.
+Who are you? Who are you talking to me? I don't like people I don't know talking to or touching me.	Кто ты? Кто ты такой, чтобы со мной говорить? Не люблю, когда незнакомые люди говорят со мной или трогают меня.
+Open the item window and you will see ^0000cdfour tabs^000000. Can you see it?	Открой окно предметов, и увидишь ^0000cdчетыре вкладки^000000. Видишь?
+If you drag and drop items that are not used frequently or should not be sold to NPCs, put them in the ^0000cd<Personal tab>, and press the trade lock button^000000 at the bottom, you will not accidentally sell these items.	Если перетащить предметы, которыми пользуешься редко или которые не следует продавать NPC, в ^0000cd<Personal tab> и нажать кнопку блокировки торговли^000000 внизу, ты не продашь их случайно.
+Master, have you ever pressed the ^0000cdF12 key^000000? Small white squares will float around.	Хозяин, ты когда-нибудь нажимал ^0000cdклавишу F12^000000? Появятся маленькие белые квадратики.
+Drag the skill icon or item there. If you release it, you can use skills and icons quickly and easily by simply pressing the ^0000cdshortcut button^000000. It's really convenient.	Перетащи туда значок умения или предмет. Отпустишь — и сможешь быстро и легко использовать умения и предметы, просто нажимая ^0000cdкнопку быстрого доступа^000000. Это очень удобно.
+He said that if you don't need the hats or clothes you got at the academy, you can exchange them for useful stuff at the ^0000cdvending machine at the job change office for each job^000000.	Говорят, если тебе не нужны шляпы или одежда из академии, их можно обменять на полезные вещи в ^0000cdторговом автомате в офисе смены профессии для каждой профессии^000000.
+Salty also used it very well. I would like clams if possible.	Salty тоже им хорошо пользовалась. Мне бы ракушек, если можно.
+Let's leave after checking where the hunt was. There may be monster cards left.	Пойдём, только сперва проверим место охоты. Там могли остаться карты монстров.
+This is a valuable tip that Salty taught me~ Do you have a monster card?	Это ценный совет, которому меня научила Salty~ У тебя есть карта монстра?
+Master, did you know that besides the Midgard continent known to us, you can go to new and mysterious places by boat? Mainly Al... Al... Allegro?	Хозяин, ты знал, что, кроме известного нам континента Midgard, на лодке можно добраться до новых и таинственных мест? В основном Al... Al... Allegro?
+^0000cdAh! You can go by boat from Alberta^000000! Let's go later! Master! It's a new adventure!	^0000cdА! Из Alberta можно отплыть на лодке^000000! Поедем как-нибудь! Хозяин! Это новое приключение!
+I heard that there are quite a few dungeons that even a young adventurer like yourself can go too.	Я слышал, что есть немало подземелий, куда может пойти даже юный искатель приключений, как ты.
+Why am I so stupid!	Почему я такой глупый!
+Master, what you're saying? Anyway, underground waterways, Payon's caves, ant dungeons, and shipwrecks. Don't you want to become the ruler of the dungeon, master?	Хозяин, что ты говоришь? Как бы там ни было, подземные водостоки, пещеры Payon, муравьиные подземелья и разбитые корабли. Разве ты не хочешь стать властелином подземелья, хозяин?
+If you fight for me.	Если будешь сражаться за меня.
+Master, you should save your body because you only have one life.	Хозяин, береги себя, ведь жизнь у тебя одна.
+Is master ready? I really want to go!	Хозяин готов? Я так хочу пойти!
+What is it? Where is it?	Что это? Где это?
+You don't know Ohiso, Boiso, Saiso, ^0000cdParamarket^000000? What would master do without me, really?	Ты не знаешь Ohiso, Boiso, Saiso, ^0000cdParamarket^000000? Что бы ты без меня делал, хозяин, правда?
+Paramarket is a place that sells items that are hard to find in the market or street stalls in limited quantities and for a limited time. It is a very good place to do business.	Paramarket — это место, где ограниченно и ограниченное время продают предметы, которые трудно найти на рынке или в лавках. Очень выгодное место для торговли.
+How do I get there?	Как туда попасть?
+Talk to the Paramarket Windman in ^0000cdParadise Corridor^000000 and he will send you there.	Поговори с Paramarket Windman в ^0000cdParadise Corridor^000000, и он тебя туда отправит.
+Master, sometimes when you want to buy something from a street vendor, you may wonder if they are selling it now and who is selling it.	Хозяин, бывает, хочешь что-то купить у уличного торговца и думаешь, продают ли это сейчас и кто продаёт.
+That's right. I can't even look through all the stalls.	Именно так. Я даже не могу просмотреть все лавки.
+In that case, you can use the ^0000cdcatalog^000000. Currently, it is said that ^0000cdvending machines in Paradise or Alberta's merchant^000000 are selling it.	Тогда можно воспользоваться ^0000cdкаталогом^000000. Сейчас, говорят, его продают ^0000cdторговые автоматы в Paradise или торговец в Alberta^000000.
+I want to go shopping today too.	Я и сегодня хочу по магазинам.
+Do you need more help from me?	Тебе ещё нужна моя помощь?
+Master, I'll give you the help I promised you before. Increased agility and blessing.	Хозяин, я дам тебе помощь, которую обещал раньше. Повышение ловкости и благословение.
+But I learned this over the shoulder, and once I do it, my soul gets tired, so I can't give it indefinitely. Although it can take me half an hour to refresh myself.	Но я научился этому, подглядывая, и каждый раз после этого моя душа устаёт, так что не могу давать бесконечно. Хотя мне хватает получаса, чтобы восстановиться.
+If you want to know when you can get it again, open the quest window with ALT+U and check the time displayed at the bottom.	Если хочешь знать, когда сможешь получить это снова, открой окно заданий ALT+U и посмотри на время внизу.
+Master, it hasn't even been 30 minutes yet. I'm still struggling. I'll give you more strength if you get up, so please wait.	Хозяин, ещё и 30 минут не прошло. Я ещё не оправился. Дам тебе больше силы, когда восстановлюсь, так что подожди, пожалуйста.
+What would you like to learn about master?	О чём хозяин хочет узнать?
+The path of a novice adventurer!	Путь искателя приключений-новичка!
+I want to help people around me.	Я хочу помогать людям вокруг.
+I don't like the set path.	Не люблю заранее заданный путь.
+There is no place I want to go.	Нет места, куда я хотел бы пойти.
+I think I saw one ^0000cd<Thinking Archer>^000000 teacher near the entrance to Izlude, but he seemed to have a lot of thoughts. Why don't you go and ask what's going on? Let's go, let's go~	Кажется, я видел одного учителя ^0000cd<Thinking Archer>^000000 у входа в Izlude, но он, похоже, был в глубоких раздумьях. Почему бы не пойти и не спросить, что случилось? Пойдём, пойдём~
+Why don't you meet Paul and Anne at the outside ^0000cdProntera's West Gate ^000000? As I was passing by, I heard that they needed help.	Может, встретишься с Paul и Anne за ^0000cdЗападными воротами Prontera ^000000? Проходя мимо, я слышал, что им нужна помощь.
+Or why not listen to the anxious middle-aged man in ^0000cdPayon^000000?	Или почему бы не выслушать встревоженного мужчину средних лет в ^0000cdPayon^000000?
+Pressing ^0000cdCtrl+`^000000 will open the map.	Нажми ^0000cdCtrl+`^000000, чтобы открыть карту.
+Do you see a box for selecting a region in the upper left corner?	Видишь в верхнем левом углу поле для выбора региона?
+After selecting the area you want to see, check the ^0000cdmonster tab^000000 in the upper right corner or press the ^0000cdTab key^000000, you will see the name and level of the monster most distributed in that area.	Выбери местность, которую хочешь посмотреть, затем открой ^0000cdвкладку монстров^000000 в верхнем правом углу или нажми ^0000cdклавишу Tab^000000 — и увидишь названия и уровни монстров, которых в этой местности больше всего.
+It would be better to go on an adventure to a place that matches the level of master. If there is ^0000cda lot of level difference with monsters^000000, you can't get 100% of the experience. You have to calculate the level difference as well, right?	Лучше отправляться туда, что соответствует уровню хозяина. Если ^0000cdразница в уровне с монстрами большая^000000, не получишь 100% опыта. Надо и разницу уровней учитывать, так?
+Master, are you bored? Then you can chat with the people around you.	Хозяин, тебе скучно? Тогда можно пообщаться с людьми вокруг.
+Other than that, it would be okay to try ^0000cdParadise's quest^000000. Do you want to go to Paradise? They say they will give you a weapon if you go.	Кроме того, можно попробовать ^0000cdзадания Paradise^000000. Хочешь пойти в Paradise? Говорят, там дадут оружие, если пойдёшь.
+Where do you want to go? Write ^0000cd/place^000000 in the chat window and compare your current location with the map that appears by pressing the ^0000cdCtrl+` keys^000000.	Куда хочешь пойти? Напиши ^0000cd/place^000000 в окне чата и сравни своё текущее место с картой, которая открывается клавишами ^0000cdCtrl+`^000000.
+Go and register with Lime Ivenor first, then check the bulletin board next to it.	Сначала пойди и зарегистрируйся у Lime Ivenor, а потом посмотри доску объявлений рядом.
+It would be nice to go around towns and fields to find and help people in need. Those who need help will find it easier to find with a <!> sign above their heads.	Хорошо бы обойти города и поля, чтобы найти людей, которым нужна помощь, и помочь им. Тех, кому нужна помощь, легче найти по знаку <!> над головой.
+You didn't join the Paradise Club?	Ты не вступил в Paradise Club?
+Do you want to go to ^0000cdParadise^000000? They say that if you go to Paradise, they will give you weapons.	Хочешь пойти в ^0000cdParadise^000000? Говорят, если пойдёшь в Paradise, тебе дадут оружие.
+Where do you want to go? Write /place in the chat window and compare your current location with the map that appears by pressing the ^0000cdCtrl+` keys^^000000. Where is the nearest?	Куда хочешь пойти? Напиши /place в окне чата и сравни своё текущее место с картой, которая открывается клавишами ^0000cdCtrl+`^^000000. Что ближе всего?
+^0000cdGo and register with Lime Ivenor first^000000, and then talk to the Boyana Ur and Paradise Logistics staff on either side.	^0000cdСначала пойди и зарегистрируйся у Lime Ivenor^000000, а потом поговори с Boyana Ur и сотрудниками Paradise Logistics с обеих сторон.
+After some quests and training, they gave me equipment.	После нескольких заданий и тренировок мне дали снаряжение.
+What are you curious about with status and skills?	Что тебя интересует насчёт характеристик и умений?
+I'm curious about skills.	Меня интересуют умения.
+I'm curious about statuses.	Меня интересуют характеристики.
+I'm not interested anymore.	Меня это больше не интересует.
+Press the ^0000cdAlt+S keys^000000 to bring up the skill list window.	Нажми ^0000cdAlt+S^000000, чтобы открыть окно списка умений.
+If you check the item ^0000cd<View skill description> in the upper right corner^000000, you can view the description of the skill when you hover the mouse over the skill icon.	Если отметить пункт ^0000cd<View skill description> в верхнем правом углу^000000, увидишь описание умения, когда наведёшь мышь на его значок.
+You can learn this skill by consuming ^0000cd<Skill Points>^000000 that can be obtained whenever your job level increases. You can check the skill points you have in the lower left corner of this window.	Умение можно изучить, потратив ^0000cd<Skill Points>^000000, которые даются каждый раз, когда растёт уровень профессии. Сколько у тебя очков умений, видно в нижнем левом углу этого окна.
+Does master know about the skill tree? If master hovers the mouse over the skill they want to learn, the skills and skill levels to learn first will appear.	Хозяин знает о дереве умений? Если навести мышь на умение, которое хочешь изучить, появятся умения и их уровни, которые нужно изучить сначала.
+That's the skill tree. However, the skill points consumed when learning a skill are limited, so you can't learn all the skills.	Это и есть дерево умений. Однако очков умений, которые тратятся на обучение, ограниченное количество, так что всех умений не выучишь.
+There are a total of 49 skill points that can be used for learning before master changes to a higher job. This condition is called stagnation.	До смены на высшую профессию хозяин может потратить на обучение всего 49 очков умений. Это состояние называют застоем.
+^0000cdIf your job level is 40 you can change your job to a secondary job^000000, but it is recommended that you change jobs when you reach level 50.	^0000cdНа 40 уровне профессии можно сменить профессию на вторую^000000, но советуют менять профессию на уровне 50.
+Because it simplifies the transfer process. What greater reason could there be than this?	Потому что так проще переход. Какая ещё причина может быть весомее?
+Don't worry too much if you think you've raised your skills incorrectly.	Не переживай слишком, если кажется, что ты неправильно развил умения.
+Let's see, master...	Посмотрим, хозяин...
+I heard that for Taekwon, you should raise mainly Str, Agi, and Dex. For more information,	Я слышал, что для Taekwon нужно поднимать в основном Str, Agi и Dex. Подробнее
+please visit <NAVI>[Payon: Ahri]<INFO>payon,245,295,0,101,0</INFO></NAVI>.	узнаешь у <NAVI>[Payon: Ahri]<INFO>payon,245,295,0,101,0</INFO></NAVI>.
+Don't worry too much if you think you've raised your status incorrectly.	Не переживай слишком, если кажется, что ты неправильно распределил характеристики.
+Call me anytime if you have any questions. I'll look around a bit and get back into the bag.	Зови меня в любое время, если есть вопросы. Я немного осмотрюсь и вернусь в сумку.
+Basic Operation	Основы управления
+Shortcut Guide	Справка о клавишах
+Move and Attack	Движение и атака
+Talk with NPC	Разговор с NPC
+Check Quest	Проверка заданий
+Check Status and Skills	Характеристики и умения
+Unequip Equipment	Снятие снаряжения
+^0000cd<Move>^000000 - Click the place you want to go ^0000cdwith the mouse^000000.	^0000cd<Движение>^000000 - Щёлкни ^0000cdмышью^000000 по месту, куда хочешь пойти.
+^0000cd<Attack>^000000 - Click the target ^0000cdto attack with the mouse^000000.	^0000cd<Атака>^000000 - Щёлкни ^0000cdмышью по цели^000000, чтобы атаковать.
+How is it? Simple, right? You can also move the viewpoint by holding down the right mouse button and rotating it.	Ну как? Просто, правда? Ещё можно поворачивать обзор, удерживая правую кнопку мыши.
+<Conversation> - Click the target ^0000cdto chat with the mouse^000000.	<Разговор> - Щёлкни ^0000cdмышью по цели^000000, чтобы поговорить.
+Sometimes you have to get close to talk to someone.	Иногда, чтобы поговорить, нужно подойти ближе.
+Click the ^0000cdquest icon in the main menu located in the upper left corner.	Щёлкни ^0000cdзначок заданий в главном меню в верхнем левом углу.
