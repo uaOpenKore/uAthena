@@ -117057,3 +117057,303 @@ The leaves are always fresh here. And, the stress about languages just disappear
 You're here because Pauchon sent you?	Ти тут, бо тебе прислав Pauchon?
 It must've been hard for you to get here. I'm impressed.	Тобі, мабуть, було важко сюди дістатися. Я вражений.
 The Maze of the Hazy Forest~ It fuels my adventurous spirit!	Maze of the Hazy Forest~ Він розпалює мій пригодницький дух!
+If you reach Splendide before me, please tell Pauchon	Якщо дістанешся Splendide раніше за мене, будь ласка, перекажи Pauchon,
+that I'm going through the Maze of the Hazy Forest.	що я йду через Maze of the Hazy Forest.
+I heard that a crevice crept in between Jotunheim and Midgard, so I wanted to check it out. But I got stuck here.	Я чув, що між Jotunheim і Midgard утворився розлом, тож хотів перевірити. Але застряг тут.
+I was looking forward to seeing a new place.	Я так чекав побачити нове місце.
+Are you from Midgard?	Ти з Midgard?
+What is it like there?	Як там?
+I've always wanted to see a creature called Poring.	Я завжди хотів побачити створіння на ім'я Poring.
+Oh.... Darn.......	Ох.... Трясця.......
+I can't go down, and I can't go back. My credibility that I've worked so hard on is just crumbling into dust.	Я не можу ні спуститися, ні повернутися. Моя репутація, над якою я так старанно працював, розсипається на порох.
+Ah, are you the traveler who came through the Maze of the Hazy Forest from Splendide?	А, ти той мандрівник, що прийшов зі Splendide через Maze of the Hazy Forest?
+If you plan to go back, can you please deliver this to the Splendide army?	Якщо збираєшся назад, можеш, будь ласка, доставити це армії Splendide?
+A person high up requested it, but I can't cross Bifrost.	Про це просив хтось високопоставлений, але я не можу перетнути Bifrost.
+Deliveries to other places have all stopped also. Ah, my credibility is suffering....	Доставки в інші місця теж зупинилися. Ах, моя репутація страждає....
+I'm a bit embarrassed to ask this of a stranger...... Ha ha!	Трохи ніяково просити про таке незнайомця...... Ха-ха!
+You have too many kinds of items. Please lighten your load and come back.	У тебе забагато видів предметів. Будь ласка, полегши ношу й повертайся.
+You are carrying too much weight. Please lighten your load and come back.	У тебе завелика вага. Будь ласка, полегши ношу й повертайся.
+Thanks to you, the job is well done.	Завдяки тобі роботу добре виконано.
+DRHSfhsdfGSDH FGkkmvoifk DFG DFHshfeksmn fgg FDbbd fjnnvk n skncki dfgd F FHdfkdfjkmv	DRHSfhsdfGSDH FGkkmvoifk DFG DFHshfeksmn fgg FDbbd fjnnvk n skncki dfgd F FHdfkdfjkmv
+This was urgently needed so thank you for bringing it here, I hope I haven't caused you too much trouble..	Це було терміново потрібно, тож дякую, що приніс, сподіваюся, я не завдав тобі надто багато клопоту..
+This is probably too small to be a reward, but please accept this as a sign of my gratitude.	Це, мабуть, замала винагорода, але, будь ласка, прийми це на знак моєї вдячності.
+So you lost the item on the way.	Отже, ти загубив річ дорогою.
+I knew that it was probably a stretch......	Я знав, що це, мабуть, занадто......
+Perhaps I've been unrealistic.	Може, я був нереалістичним.
+But I thank you for your trouble anyway. Please accept this as a sign of my gratitude.	Але однаково дякую за клопіт. Будь ласка, прийми це на знак моєї вдячності.
+For me, a drop of water to make a flower blossom is more important than a sword for war.	Для мене крапля води, щоб розквітла квітка, важливіша за меч для війни.
+Set0	Set0
+Set33	Set33
+Set2_0	Set2_0
+Oh, wait!	О, стривай!
+There's another thing I'd like you to do.	Є ще дещо, що я хотів би, щоб ти зробив.
+There's not enough time to go into details...	Немає часу на подробиці...
+- Cheshire glanced at the guard standing close to you, and leaned close and whispered into your ear.-	- Cheshire зиркнув на вартового поруч із тобою, нахилився й прошепотів тобі на вухо.-
+You'll find cat caravans in the middle of ^4d4dffKamidal Tunnel^000000.	Посеред ^4d4dffKamidal Tunnel^000000 знайдеш котячі каравани.
+There is ^4d4dffa marked box among the caravans' goods to the west of the entrance to the Scaraba Hole^000000.	Серед товарів караванів ^4d4dffна захід від входу до Scaraba Hole є позначена скринька^000000.
+I'd like you to bring it to me.	Я хочу, щоб ти приніс її мені.
+You'll see where you should bring it by looking at the box.	Куди нести, побачиш на скриньці.
+This is an important matter.	Це важлива справа.
+I have something to get done in advance...	Мені треба дещо зробити заздалегідь...
+The marked box Cheshire was talking about doesn't seem to be here yet.	Позначеної скриньки, про яку казав Cheshire, тут, схоже, ще немає.
+You've found the box of goods Cheshire was talking about.	Ти знайшов скриньку з товаром, про яку казав Cheshire.
+Move the box.	Перенести скриньку.
+You promised to take the box of Bradium to Cheshire, who will be waiting for you near the Crevice of Bifrost.	Ти пообіцяв віднести скриньку з Bradium до Cheshire, який чекатиме біля Розлому Bifrost.
+You decided to give up delivering the box.	Ти вирішив відмовитися від доставки скриньки.
+You left the box as it is.	Ти залишив скриньку як є.
+The piece of paper is marked with some mysterious symbol, and below it is written ^4d4dffTo: The Crevice of Bifrost^000000 in small letters.	На папірці якийсь таємничий символ, а під ним дрібними літерами написано ^4d4dffКому: Розлом Bifrost^000000.
+This must the box Cheshire was talking about.	Це, мабуть, та скринька, про яку казав Cheshire.
+You decide to take it to the location shown on the piece of paper.	Ти вирішуєш віднести її туди, куди вказано на папірці.
+You've already obtained the box Cheshire was talking about.	Ти вже маєш скриньку, про яку казав Cheshire.
+Now you only have to take it to the Crevice of Bifrost.	Тепер треба лише віднести її до Розлому Bifrost.
+Bring me 20 pieces of refined Bradium.	Принеси мені 20 шматків очищеного Bradium.
+In exchange for the box, which you carelessly and irresponsibly sold to somebody.	Натомість за скриньку, яку ти недбало й безвідповідально комусь продав.
+Have I made myself clear?!	Я ясно висловився?!
+So you've brought it?	Отже, приніс?
+The amount is less than it was, but I guess I can't help it.	Кількість менша, ніж була, але, мабуть, нічого не вдієш.
+Next time, you must bring the box to me intact.	Наступного разу неодмінно принеси скриньку цілою.
+- Cheshire threw the Bradium into the Crevice. -	- Cheshire кинув Bradium у Розлом. -
+You made a mistake of losing the box, you have to be content with this.	Ти помилився, загубивши скриньку, тож задовольняйся цим.
+And starting tomorrow, get the box here intact.	А з завтрашнього дня приноси скриньку сюди цілою.
+Every day.	Щодня.
+You've come at just the right time.	Ти саме вчасно.
+And I see the box is intact!	І бачу, скринька ціла!
+Well, I'll be counting on you, tomorrow as well.	Що ж, розраховую на тебе й завтра.
+Get it?	Зрозумів?
+...Hmm? Huh?	...Хм? Га?
+Huh? Cheshire?	Га? Cheshire?
+What makes you so surprised?	Чого ти так здивувався?
+Does it surprise you to see me here?	Тебе дивує, що я тут?
+Nothing, it's just the hood...	Нічого, просто каптур...
+Oh... This. Because it's bothersome.	А... Це. Бо він заважає.
+And here, I don't have to mind others.	А тут мені не треба зважати на інших.
+Oh, and well met!	О, і вдала зустріч!
+I was going to put you to work when you came to Diel.	Я збирався дати тобі роботу, коли прийдеш до Diel.
+.......What? Why are you staring at me like that?	.......Що? Чого ти так на мене дивишся?
+his is all for Ahat's good.	Це все заради блага Ahat.
+I have a lot of things to do!	У мене купа справ!
+(He will be suspicious if I refuse to do it... I guess I should play along for now.)	(Він запідозрить, якщо я відмовлюся... Мабуть, поки що варто підіграти.)
+I'll do anything for Ahat's pleasure.	Я зроблю все заради втіхи Ahat.
+So, what do you need me for?	То для чого я тобі потрібен?
+Things to do?	Справи?
+This is one of the things you must do.	Це одна зі справ, які ти мусиш зробити.
+Don't forget you're are loyal to Ahat.	Не забувай, що ти вірний Ahat.
+Great! Now I will tell you what to do.	Чудово! Тепер скажу, що робити.
+You know there is an entrance to Scaraba Hole in the middle of Kamidal Tunnel?	Знаєш, що посеред Kamidal Tunnel є вхід до Scaraba Hole?
+You will find cat caravans around there who sell supplies and some simple tools.	Там поблизу знайдеш котячі каравани, що продають припаси й прості інструменти.
+There is a marked box among the goods stacked there.	Серед складених там товарів є позначена скринька.
+I'd like you to bring the box to me.	Я хочу, щоб ти приніс мені ту скриньку.
+It's a simple job of picking up and delivering a box.	Проста робота — забрати й доставити скриньку.
+Do it ^4d4dff quickly and quietly, without being noticed^000000.	Зроби це ^4d4dff швидко й тихо, непомітно^000000.
+Now, move!	А тепер рушай!
+Bring the box from Kamidal Tunnel.	Принеси скриньку з Kamidal Tunnel.
+Quickly and quietly!	Швидко й тихо!
+No, get a move on!	Ні, ворушися!
+........That box!	........Та скринька!
+Oh, yes. It's the right one!	О, так. Це те, що треба!
+You've done a good job.	Ти добре впорався.
+This is very important.	Це дуже важливо.
+Ahat will be pleased.	Ahat буде задоволений.
+The boxes will be at the same place every day.	Скриньки щодня будуть на тому самому місці.
+I'll leave the job to you.	Доручаю цю роботу тобі.
+Why don't you do it yourself?	Чому б тобі не зробити це самому?
+........ Hmm...	........ Хм...
+It's only you humans that have free access to any place.	Лише ви, люди, маєте вільний доступ будь-куди.
+Plus, this place is Laphine territory.	До того ж це територія Laphine.
+I don't attract their attention much, looking like this,	З таким виглядом я не надто привертаю їхню увагу,
+but what would Saphas think?	але що подумають Sapha?
+To see Ahat's man in a Laphine territory?	Побачивши людину Ahat на території Laphine?
+They will grow suspicious.	Вони стануть підозріливими.
+But you humans are free from such troubles, so that's why you're the right one for the job.	А у вас, людей, таких проблем немає, тож саме ти підходиш для цієї роботи.
+(... I don't buy his story, but he believes I'm on his side, so I guess I should play along.)	(... Я не вірю його історії, але він думає, що я на його боці, тож, мабуть, варто підіграти.)
+What happens to this Bradium, then?	А що тоді буде з цим Bradium?
+That thing?	З цим?
+Hand it to me.	Дай мені.
+- Cheshire opened the box, checked the Bradium in it, threw them into the Crevice,	- Cheshire відкрив скриньку, перевірив Bradium у ній, кинув його в Розлом
+and looked back, dusting his hands off, and with a triumphant look on his face. -	і озирнувся, обтрушуючи руки, з тріумфальним виглядом. -
+This is what happens.	Ось що з ним буде.
+*laugh* Beyond the Crevice lies a path unknown to you.	*сміється* За Розломом лежить шлях, тобі невідомий.
+Well, I'll leave the matter to you.	Що ж, доручаю це тобі.
+Try to bring the box to me every day.	Намагайся приносити мені скриньку щодня.
+In compensation for your efforts, I'll give you an Exploit Certification of Sapha and a little cash.	За твої старання я даватиму тобі Exploit Certification of Sapha й трохи грошей.
+Huh? What's up?	Га? Що таке?
+You haven't brought the box today?	Ти сьогодні не приніс скриньку?
+Hmm, this is unexpected...	Хм, несподівано...
+Well, I have no choice then.	Що ж, вибору немає.
+I'll have another guy do it today.	Сьогодні доручу це іншому.
+But you must do it starting tomorrow, okay?	Але з завтрашнього дня ти мусиш це робити, гаразд?
+... Huh? I think I've seen you somewhere...	... Га? Здається, я тебе десь бачив...
+..........Oh!	..........О!
+You say you've forgotten what to do?	Кажеш, забув, що робити?
+You're supposed to be at the crevice to the south of Dicastes.	Ти маєш бути біля розлому на південь від Dicastes.
+Whoa.	Ого.
+What was Ahat thinking when he sent such an idiot to me?	Про що думав Ahat, посилаючи мені такого бовдура?
+Now, get a move on and do your job.	А тепер ворушися й роби свою роботу.
+...Why isn't this fellow showing up?	...Чому цей тип не з'являється?
+Should be here by now...	Мав би вже бути тут...
+Lost the way back perhaps...?	Може, заблукав дорогою назад...?
+....? Eh? Who, who are you? How long have you been standing here?	....? Е? Х-хто ти? Як довго ти тут стоїш?
+A cat?!	Кіт?!
+Who... who's a cat?!	Хто... хто тут кіт?!
+Oh, have you been there?	О, ти був там?
+What happened to the box?	Що зі скринькою?
+Why are you empty-handed?	Чому в тебе порожні руки?
+I'll look for it again!	Я пошукаю її ще раз!
+I lost it...	Я її загубив...
+Make sure you do a good job!	Гляди мені, зроби все як слід!
+And keep looking for it.	І шукай далі.
+You must not lose it.	Не смій її губити.
+Which merchant did you sell it to?	Якому торговцеві ти її продав?
+Can't you distinguish between what to sell and what not to sell?	Ти не відрізняєш, що можна продавати, а що ні?
+Were you asleep when you made the deal?	Ти спав, коли укладав угоду?
+This is utterly ridiculous.	Це цілковито безглуздо.
+Make up for what you lost!	Відшкодуй утрачене!
+^4d4dff20 pieces of refined Bradium^000000!!!	^4d4dff20 шматків очищеного Bradium^000000!!!
+Each day, one of these boxes is sent to Kamidal Tunnel.	Щодня одну таку скриньку відправляють до Kamidal Tunnel.
+It's smuggled in among other items.	Її провозять контрабандою серед інших речей.
+Sneak into the place on time, and bring the box to me. The boxes will be at the same place every day.	Прокрадися туди вчасно й принеси мені скриньку. Скриньки щодня будуть на тому самому місці.
+You'll be doing it every day.	Ти робитимеш це щодня.
+Now go get the box.	А тепер іди по скриньку.
+It should be lying near the entrance to Scaraba Hole in the Kamidal Tunnel.	Вона має лежати біля входу до Scaraba Hole у Kamidal Tunnel.
+You've done this before, so you must be familiar with it?	Ти вже це робив, тож маєш знати?
+You sense someone moving around.	Ти відчуваєш, що хтось рухається.
+There must be someone down there.	Там унизу, мабуть, хтось є.
+...Eh?	...Е?
+What a surprise. What are you doing here?	Яка несподіванка. Що ти тут робиш?
+And what are YOU doing here?	А ТИ що тут робиш?
+Those ears...?	Ці вуха...?
+Out for a walk?	Вийшов прогулятися?
+I came out with Ahat, but he went back in to take care of an urgent matter.	Я вийшов з Ahat, але він повернувся всередину через термінову справу.
+Wha... What a pretty tree.	Я... Яке гарне дерево.
+This tree... it's white, transparent, and shiny.	Це дерево... біле, прозоре й блискуче.
+It's a Sapha's body.	Це тіло Sapha.
+You know Saphas slowly turn to stone throughout their lives.	Знаєш, Sapha за життя поступово кам'яніють.
+So when they die, they turn to stony trees.	Тож коли вмирають, перетворюються на кам'яні дерева.
+This forest is... their cemetery, so to speak.	Цей ліс... так би мовити, їхнє кладовище.
+....... Look closely, and you can make out his arms and legs.	....... Придивися — і розгледиш його руки й ноги.
+Interesting, isn't it?	Цікаво, правда?
+Oh, this is so annoying.	Ох, як це дратує.
+I'm off!	Я пішов!
+- Cheshire stormed off... -	- Cheshire сердито пішов геть... -
+What? The ears?	Що? Вуха?
+Well, it's no wonder because I'm a beastman.	Ну, нічого дивного, я ж звіролюд.
+... Why... Why are you staring me like that?	... Чо... Чого ти так на мене дивишся?
+Are you responsible for the report?!	Це ти відповідаєш за звіт?!
+I don't know such a thing!	Я нічого такого не знаю!
+- Cheshire ran away... -	- Cheshire утік... -
+A boy dressed in unusual clothing is standing, with a fierce look in his eyes.	Тут стоїть хлопець у незвичному вбранні з лютим поглядом.
+You guess you'd better leave him alone.	Мабуть, краще його не чіпати.
+You are very delicate.	Ти дуже тендітний.
+It's true that I need help,	Правда, мені потрібна допомога,
+but I don't think you can help.	але не думаю, що ти можеш допомогти.
+I hear you passed through the Hazy Forest.	Я чула, ти пройшов Hazy Forest.
+Did you happen to see	Ти, часом, не бачив
+Lope, my fiance, there?	там Lope, мого нареченого?
+No, I didn't.	Ні, не бачив.
+Are you sure? Where did you see him?	Ти певен? Де ти його бачив?
+Take me there, quick!	Веди мене туди, мерщій!
+You're kidding...?	Ти жартуєш...?
+How could you?	Як ти міг?
+Please find my Lope.	Будь ласка, знайди мого Lope.
+I came here to the Village of Mora	Я прийшла сюди, до села Mora,
+after asking all around,	розпитавши всіх довкола,
+but there is nothing more I can do.	але більше нічого не можу вдіяти.
+My heart aches at the thought of Lope...	Серце болить від думки про Lope...
+He will be desperately looking for me...	Він, мабуть, відчайдушно мене шукає...
+Sorry, I'm busy!	Вибач, я зайнятий!
+I'll help you!	Я допоможу!
+How heartless!	Який безсердечний!
+I heard that he had gone into the Hazy Forest,	Я чула, що він пішов до Hazy Forest,
+while guiding tourists around the village.	показуючи туристам село.
+One of the tourists who went with Lope	Один із туристів, що ходили з Lope,
+must still be at the inn.	мабуть, досі в заїжджому дворі.
+He wouldn't see me and locked himself in the room.	Він не захотів мене бачити й замкнувся в кімнаті.
+But he might be willing to see you, because you've been to the Hazy Forest.	Але тебе, може, захоче побачити, бо ти бував у Hazy Forest.
+The tourist is at the inn,	Турист у заїжджому дворі,
+not in front of me!	а не переді мною!
+So you've seen Pitt!	Отже, ти бачився з Pitt!
+I knew he would be willing to see you.	Я знала, що тебе він захоче побачити.
+...No way....!	...Не може бути....!
+That is utter nonsense.	Це цілковита нісенітниця.
+To blame Lope for it!	Звинувачувати в цьому Lope!
+I found this piece of paper	Я знайшла цей папірець
+near the Hazy Forest.	біля Hazy Forest.
+I'm sure it's Lope's.	Певна, він належить Lope.
+If you find the rest of ^0000FFLope's Clues^000000,	Якщо знайдеш решту ^0000FFLope's Clue^000000,
+you'll be able to find out	то зможеш з'ясувати,
+where he is.	де він.
+If you come across a ^0000FFLope's Clue^000000, please show it to Pitt.	Якщо натрапиш на ^0000FFLope's Clue^000000, будь ласка, покажи його Pitt.
+I hope he will tell the truth soon.	Сподіваюся, він скоро скаже правду.
+I don't understand it.	Я цього не розумію.
+I'm now suspicious of his motives.	Тепер я підозрюю його мотиви.
+Why is he trying so hard to accuse Lope?	Чому він так старається звинуватити Lope?
+Wait... those clues...	Стривай... ці зачіпки...
+Those seem to be more than simple notes.	Здається, це більше, ніж прості записки.
+Can I have a look at them?	Можна мені на них поглянути?
+These fit together like a puzzle.	Вони складаються, як пазл.
+... Oh!... This is...	... О!... Це ж...
+...We've been wandering around the Forest for days.	...Ми вже кілька днів блукаємо Лісом.
+...So we're not protecting the tourists,	...Тож ми не захищаємо туристів,
+I got sick from deadly poison, and became a burden to everyone.	Мене отруїла смертельна отрута, і я став тягарем для всіх.
+How pathetic...	Як жалюгідно...
+No wonder I was kicked out of	Не дивно, що мене вигнали
+the Splendide Expedition.	з Splendide Expedition.
+...But I managed to protect at least one tourist.	...Але я зумів захистити хоча б одного туриста.
+He will deliver this letter and the ring to you.	Він передасть тобі цього листа й каблучку.
+...I wanted to propose to you	...Я хотів освідчитися тобі
+as a proud member of the Expedition.	як гордий член Експедиції.
+I'm sorry, Euridi.	Вибач, Euridi.
+See you soon.	До скорої зустрічі.
+Having read the letter,	Прочитавши листа,
+Euridi is standing staring blankly like someone who wasn't all there.	Euridi стоїть і безтямно дивиться, наче сама не своя.
+Let's go show the letter to Pitt.	Покажімо листа Pitt.
+No, Lope must be safe.	Ні, Lope має бути живий.
+He will come back no matter what...	Він повернеться, хай там що...
+You hear a song coming from the girl who is hanging her head low.	Ти чуєш пісню дівчини, що низько схилила голову.
+Her friend seems to have something to say.	Її подруга, схоже, хоче щось сказати.
+You can't make the words out.	Ти не можеш розібрати слів.
+Have you found Lope?	Ти знайшов Lope?
+Is he safe?	Він живий?
+Tell her you can't possibly find him.	Сказати їй, що знайти його неможливо.
+Tell her he is dead.	Сказати їй, що він мертвий.
+I'll go look for him myself.	Я сама піду його шукати.
+Hopefully... it's not too late, yet.	Сподіваюся... ще не пізно.
+Let me go, there's no time to lose!	Пусти мене, не можна гаяти часу!
+I don't believe it.	Я не вірю.
+He told me he would come back soon...	Він казав, що скоро повернеться...
+He told me to hang on.	Казав мені триматися.
+It can't be... It just can't be...	Не може бути... Просто не може бути...
+You hand her Lope's Ring, which Pitt gave you.	Ти віддаєш їй Lope's Ring, яку тобі дав Pitt.
+With the ring in her hand, Euridi bursts into tears.	З каблучкою в руці Euridi вибухає слізьми.
+She starts to sing in a strained voice, still crying.	Вона починає співати надтріснутим голосом, досі плачучи.
+You stand frozen.	Ти завмираєш.
+Please stop Euridi.	Будь ласка, зупини Euridi.
+She is desperate to find her missing fiance.	Вона відчайдушно шукає зниклого нареченого.
+Pitt is definitely suspicious.	Pitt точно підозрілий.
+I think he is avoiding Euridi...	Здається, він уникає Euridi...
+He must be hiding something.	Він, мабуть, щось приховує.
+To tell the truth, I don't think	Правду кажучи, не думаю,
+I'm just worried about Euridi.	Я просто хвилююся за Euridi.
+Aaarrrggghhh!!!!!!!!	А-а-а-р-р-р-г-г-г!!!!!!!!
+To tell the truth, I really believe	Правду кажучи, я справді вірю,
+How's Pitt doing?	Як там Pitt?
+I think I should go visit him	Мабуть, мені варто його провідати
+and make him feel worse!	і зробити йому ще гірше!
+He's so disgusting!	Він такий огидний!
+Go to Pitt, quick.	Мерщій іди до Pitt.
+Euridi is singing a song of healing	Euridi співає пісню зцілення,
+to protect her weakened body and mind.	щоб захистити своє ослаблене тіло й розум.
+At this rate, something's going to happen to her too.	Такими темпами з нею теж щось станеться.
+Oh, I remember a traveler telling me	О, я пам'ятаю, мандрівник казав мені,
+that he had seen a suspicious man	що бачив підозрілого чоловіка
+I hear that a suspicious man was seen	Я чую, що бачили підозрілого чоловіка
+Your face is dark.	У тебе похмуре обличчя.
+Bad news?	Погані новини?
+There is a Laphine saying that	Є приказка Laphine, що
+desperation invites disaster.	відчай кличе біду.
+Maybe we're responsible	Може, ми винні
+for what happened.	в тому, що сталося.
+Can you throw out some of them?	Можеш викинути частину з них?
+Lope will be able to rest in peace now.	Тепер Lope зможе спочивати з миром.
+Thank you. I won't forget what you've done for me.	Дякую. Я не забуду, що ти для мене зробив.
+Thank you. I won't forget your help.	Дякую. Я не забуду твоєї допомоги.
