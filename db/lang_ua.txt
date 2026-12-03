@@ -99657,3 +99657,303 @@ I hope you can come and help me tomorrow too...!	Сподіваюся, ти прийдеш і допомо
 Hello!! You're here again! I'm Dove, an Map Examiner dispatched from the Juno Monster Society!	Вітаю!! Ти знову тут! Я Dove, інспектор карти, відправлена Товариством монстрів Juno!
 Today, you're done.	На сьогодні ти все.
 Please come back tomorrow.	Будь ласка, приходь завтра.
+Um... I'm thirsty... is it okay to drink this?	Е-е... Мені хочеться пити... можна це випити?
+Clap.	Плесь.
+Ummm... I feel weird...!	Ммм... Мені якось дивно...!
+[Map Examiner Lucia]	[Інспектор карти Lucia]
+Um... did you come to receive a request? Did you receive it...?	Е-е... ти прийшов по замовлення? Ти його отримав...?
+I'm a bit dazed right now, so please wait for a while and talk to me.	Я зараз трохи приголомшена, тож почекай трохи й заговори зі мною.
+See you again, this is Lucia from the Juno Monster Society.	До зустрічі, це Lucia з Товариства монстрів Juno.
+I was desperate for a helping hand.	Мені відчайдушно потрібна була допомога.
+I hope you come back unharmed.	Сподіваюся, ти повернешся неушкодженим.
+Rachel is the closest.	Найближче — Rachel.
+Tell me back when you need it.	Скажи мені, коли знадобиться.
+Then please prepare.	Тоді, будь ласка, готуйся.
+Someday... It's been quite some time since I left the monsters increasing in number little by little.	Колись... Відтоді, як я залишила монстрів потроху множитися, минуло чимало часу.
+Now we have reached a critical level.	Тепер ми досягли критичного рівня.
+I had no choice but to move at the Juno Monster Society.	Товариству монстрів Juno не лишалося нічого іншого, як діяти.
+This is how we dispatched Map Examiners to each area in need of subjugation.	Тож ми відправили інспекторів карт у кожну місцевість, яку треба приборкати.
+Please come back to me when it's all over.	Будь ласка, повертайся до мене, коли все скінчиться.
+I'm glad you came back unharmed.	Я рада, що ти повернувся неушкодженим.
+I think it will be fine for a while.	Гадаю, якийсь час усе буде гаразд.
+I hope you can come tomorrow as well.	Сподіваюся, ти прийдеш і завтра.
+Today's request is closed.	Сьогоднішнє замовлення закрито.
+I'll take it again tomorrow, so I'll see you then.	Завтра візьму знову, тож побачимося тоді.
+Um? What is this? I'll drink it first.	Га? Що це? Спершу вип'ю.
+Woooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo~~~	У-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у~~~
+Hmm!!! It's a strange taste, but this is... er...	Хм!!! Дивний смак, але це... е-е...
+I'm sorry, I fell asleep for a while. I think I'll be able to come to my senses soon, so please wait for a while.	Вибач, я трохи задрімав. Гадаю, скоро отямлюся, тож почекай трохи.
+Nice to meet you, I'm Shevko, Map Examiner of the Juno Monster Society.	Радий знайомству, я Shevko, інспектор карти Товариства монстрів Juno.
+Would you like to receive a subjugation quest?	Хочеш отримати завдання на приборкання?
+You just need to kill 80 monsters in this field where we are currently located.	Треба лише вбити 80 монстрів у цьому полі, де ми зараз перебуваємо.
+Then I wish you good luck.	Тоді бажаю удачі.
+The nearest city to this is Veins.	Найближче звідси місто — Veins.
+If you need anything, please let me know.	Якщо щось знадобиться, скажи мені.
+Okay then, let's go.	Гаразд, тоді рушаймо.
+At some point the number of monsters inhabiting each field started to increase.	Колись кількість монстрів у кожному полі почала зростати.
+I knew that the number of monsters was gradually increasing, but it was a result of not taking it seriously.	Я знав, що монстрів поступово більшає, але це наслідок того, що до цього не поставилися серйозно.
+In order to restore it back to its former state, the Juno Monster Society has dispatched Map Examiners to various places.	Щоб повернути все до колишнього стану, Товариство монстрів Juno відправило інспекторів карт у різні місця.
+I am one of those Map Examiners, and I am waiting for the subjugation of the brave adventurers.	Я один із цих інспекторів карт і чекаю, коли відважні шукачі пригод приборкають монстрів.
+Have a nice day	Гарного дня
+After subjugation, please do not forget and let me know.	Після приборкання, будь ласка, не забудь і скажи мені.
+You came back unscathed... You must have been a great person.	Ти повернувся неушкодженим... Мабуть, ти видатна людина.
+Thanks to you, I was able to successfully achieve today's subjugation goal, thank you.	Завдяки тобі я успішно досягнув сьогоднішньої мети приборкання, дякую.
+I hope to see you again tomorrow if possible.	Сподіваюся, по змозі побачимося й завтра.
+Juno MonsterThe Society is in the process of subjugation quests. But you still look a little weak to carry out the quest.	Товариство монстрів Juno проводить завдання на приборкання. Але ти ще трохи заслабкий, щоб його виконати.
+Ah, adventurer! I'm requesting a monster subjugation investigation, how about it?	А, шукачу пригод! Я пропоную дослідження з приборкання монстрів, як щодо цього?
+Iida Plain, if you kill 80 monsters within this field that I can see, our society will recognize your achievements and give you experience points.	Iida Plain: якщо вб'єш 80 монстрів у цьому полі, яке я бачу, наше товариство визнає твої заслуги й дасть тобі досвід.
+If it can't be done...	Якщо це неможливо...
+It's the saddest thing to be here.	Найсумніше — бути тут.
+It's really good. We're asking adventurers who pass by here to investigate monster subjugation, how about it?	Справді добре. Ми просимо шукачів пригод, що проходять тут, узятися за дослідження з приборкання монстрів, як щодо цього?
+Oh... Then what can I do?no.	О... Тоді що я можу вдіяти?ні.
+Hello!! My name is Irun Seo, an Map Examiner dispatched from the Juno Monster Society!	Вітаю!! Мене звати Irun Seo, я інспектор карти, відправлений Товариством монстрів Juno!
+Hello. This is Ranya from the Juno Monster Society.	Вітаю. Це Ranya з Товариства монстрів Juno.
+Hello. You're here today!	Вітаю. Ти сьогодні тут!
+I'm requesting monster subjugation investigations from adventurers passing by here. How is it?	Я пропоную шукачам пригод, що проходять тут, дослідження з приборкання монстрів. Як тобі?
+I think the reason is that there are fewer people than before...	Гадаю, причина в тому, що людей стало менше, ніж раніше...
+Good. I'll wait here.	Добре. Я чекатиму тут.
+Ah, adventurer. I'm taking a monster subjugation investigation request today, how is it?	А, шукачу пригод. Сьогодні я приймаю замовлення на дослідження з приборкання монстрів, як тобі?
+Or, if you are nearby, we will support you with a teleportation service.	Або, якщо ти поблизу, ми допоможемо послугою телепортації.
+This Porto Luna, if you kill 80 monsters within this field that I can see, our society will recognize your achievements and give you experience points.	Porto Luna: якщо вб'єш 80 монстрів у цьому полі, яке я бачу, наше товариство визнає твої заслуги й дасть тобі досвід.
+Ah... can you help us?	А... можеш нам допомогти?
+Yes, I have registered!	Так, я зареєстрував!
+I'm going to check if the population is throttled here.	Я перевірю, чи стримується тут популяція.
+Ah... Please help us...	А... Будь ласка, допоможи нам...
+I'm checking to see if the population is being controlled here.	Я перевіряю, чи контролюється тут популяція.
+The nearest place here is ^0033FF Veins^000000,	Найближче місце звідси — ^0033FF Veins^000000,
+Ha ha, are you also seeking new knowledge?	Ха-ха, ти теж шукаєш нових знань?
+I'm sorry, but my knowledge doesn't concern you.	Вибач, але мої знання тебе не стосуються.
+Well, you've met all the qualifications except one: you need the Release spell.	Що ж, ти відповідаєш усім вимогам, крім однієї: тобі потрібне закляття Release.
+Learn the spell first. I've got so many things to tell you.	Спершу вивчи закляття. Мені стільки треба тобі розповісти.
+Welcome, my friend.	Ласкаво просимо, друже.
+Congratulations on entering a brand new world of magic.	Вітаю зі вступом у цілком новий світ магії.
+We magic practitioners are always thirsty for new knowledge and power.	Ми, практики магії, завжди прагнемо нових знань і сили.
+We endure great hardship and pain to achieve what we want. When we finally do, the sense of accomplishment defies description. That's why both you and I have chosen the way of magic.	Ми зносимо великі труднощі й біль, щоб досягти бажаного. А коли нарешті досягаємо, відчуття звершення неможливо описати. Тому ми з тобою й обрали шлях магії.
+By the way, what brings you to me today?	До речі, що привело тебе до мене сьогодні?
+Do you know the Reading Spell Book?	Ти знаєш Reading Spell Book?
+What's the Freezing Spell?	Що таке Freezing Spell?
+Can I have a Magic Book?	Можна мені Магічну книгу?
+Can I use the Reading Spell Book without the Freezing Spell?	Чи можна користуватися Reading Spell Book без Freezing Spell?
+About the Ultimate Magic Book	Про Ultimate Magic Book
+Hah! You're silly.	Ха! Ти кумедний.
+Reading Spell Book literally means 'read a spell book.' Do you know how to use Magic Books?	Reading Spell Book буквально означає 'читати книгу заклять'. Ти знаєш, як користуватися Магічними книгами?
+Well then, you don't need an additional lecture.	Що ж, тоді додаткова лекція тобі не потрібна.
+Magic Books are an advanced type of magic scroll. While spells on scrolls disappear after one use, the ones in Magic Books can be cast multiple times.	Магічні книги — це вдосконалений різновид магічних сувоїв. Закляття на сувоях зникають після одного використання, а закляття з Магічних книг можна застосовувати багато разів.
+Let's compare a spell on a scroll to a wire. When the wire is used to open a door or do something else, it's bent and crushed, losing its original shape. A spell from a Magic Book is more like a shape memory alloy.	Порівняймо закляття на сувої з дротом. Коли дротом відмикають двері чи роблять щось інше, він гнеться й мнеться, втрачаючи початкову форму. А закляття з Магічної книги більше схоже на сплав із пам'яттю форми.
+Huh, don't you now what shape memory alloy is? Eh, just remember this: a wire made from shape memory alloy restores its shape over time.	Га, ти не знаєш, що таке сплав із пам'яттю форми? Е, просто запам'ятай: дріт зі сплаву з пам'яттю форми з часом відновлює свою форму.
+Like the alloy, a spell on a Magic Book remains after a use, although reusing the spell has a downtime for its restoration.	Як і цей сплав, закляття в Магічній книзі залишається після використання, хоча для повторного використання йому потрібен час на відновлення.
+...Oh, I didn't mean to talk for too long. Anyways, you can use Magic Books to cast spells that you've learned. Its concept is different from normal spells.	...Ой, я не хотів так довго говорити. Хай там як, Магічними книгами можна застосовувати вивчені закляття. Їхня суть відрізняється від звичайних заклять.
+What's the difference?	Яка різниця?
+Why do you have to write your existing spells in Magic Books, you asked?	Ти питаєш, навіщо записувати вже відомі закляття в Магічні книги?
+That's a good question. It's related to Magic Binding.	Гарне питання. Це пов'язано з Магічним зв'язуванням.
+You already learned Release, which allows you to hold the energy of the four different elements before the actual casting. Magic Binding is similar to Release.	Ти вже вивчив Release, що дозволяє утримувати енергію чотирьох різних стихій до самого застосування. Магічне зв'язування схоже на Release.
+Since you've learned Release, you're capable of using Magic Binding as well. Well, let's talk about that later.	Оскільки ти вивчив Release, ти здатен використовувати й Магічне зв'язування. Що ж, поговорімо про це пізніше.
+You know how to hold an existing spell, and then cast it at a desired timing via Release.	Ти вмієш утримувати наявне закляття, а потім застосовувати його в потрібний момент через Release.
+Carrying the globes of the four elements is also related to Magic Binding.	Носіння сфер чотирьох стихій теж пов'язане з Магічним зв'язуванням.
+As you know, the four elements are Fire, Water, Wind, and Earth. Being able to employ them freely is the essential principle of magic.	Як ти знаєш, чотири стихії — це Вогонь, Вода, Вітер і Земля. Уміння вільно ними керувати — основний принцип магії.
+We Humans use torches to keep fire, fans to blow wind, and bowls to hold water. We also use clay to make earthenware.	Ми, люди, тримаємо вогонь у смолоскипах, здіймаємо вітер віялами й тримаємо воду в мисках. Ще ми ліпимо з глини посуд.
+Those activities may differ from magic, but both are the same in the sense of employing the four elements.	Ці заняття можуть відрізнятися від магії, але і те, і те — використання чотирьох стихій.
+When you use complex magic spells to summon a storm, drop lightning, or burn an area, that consumes a lot of your energy, both physically and mentally.	Коли використовуєш складні закляття, щоб викликати бурю, звести блискавку чи спалити місцевість, це забирає багато сил — і фізичних, і душевних.
+When you fail to bind such powerful magic spells or fail to control them, you can receive irreparable damage to your mind and body.	Якщо не вдасться зв'язати такі потужні закляття чи втримати їх під контролем, можна завдати непоправної шкоди розуму й тілу.
+That's why we use Magic Books to reduce that burden. It helps summon pre-cast spells while you're focusing on binding their magic power.	Тому ми й використовуємо Магічні книги, щоб зменшити це навантаження. Вони допомагають викликати заздалегідь підготовлені закляття, поки ти зосереджуєшся на зв'язуванні їхньої магічної сили.
+There's one downside though: Magic Books cannot be used for spells that you haven't learned.	Але є одна вада: Магічні книги не можна використовувати для заклять, яких ти не вивчив.
+As I said earlier, spells in Magic Books tend to go back to what they are.	Як я вже казав, закляття в Магічних книгах схильні повертатися до початкового стану.
+That said, as a Circler, you cannot change or create spells in Magic Books.	Тож ти, як Circler, не можеш змінювати чи створювати закляття в Магічних книгах.
+Even if you create one, its power will be beyond your capacity.	Навіть якщо створиш, їхня сила перевищить твої можливості.
+In order to use the Reading Spell Book, you must learn the Freezing Spell to bind magic.	Щоб користуватися Reading Spell Book, треба вивчити Freezing Spell для зв'язування магії.
+The Freezing Spell is used for Magic Binding. It helps you to insert a magic spell to a circle.	Freezing Spell використовують для Магічного зв'язування. Він допомагає вкласти закляття в коло.
+Circles of magic work organically with each other. When you use the Freezing Spell to bind a spell, the spell won't activate until you cast the release spell.	Кола магії органічно взаємодіють одне з одним. Коли зв'язуєш закляття за допомогою Freezing Spell, воно не спрацює, доки не застосуєш закляття вивільнення.
+Of course, binding a spell continuously consumes your mana, but it consumes less mana than conventional magic spells.	Звісно, зв'язане закляття постійно витрачає ману, але менше, ніж звичайні закляття.
+Magic Binding becomes more difficult when you use more powerful magic spells.	Що потужніші закляття, то складніше Магічне зв'язування.
+For weak spells, you can bind two to three of them with your circle. For more powerful spells, maybe one or two is possible.	Слабких заклять можна зв'язати своїм колом два-три. Потужніших — мабуть, одне-два.
+That all depends on your ability to control your spells. You'll have to try and experience Magic Binding after you first learn it to really understand.	Усе залежить від твого вміння керувати закляттями. Щоб справді зрозуміти, доведеться спробувати Магічне зв'язування, спершу вивчивши його.
+I'm sorry, but I only have Magic Books for beginners, but they're obviously not suitable for you. Do you still want one?	Вибач, але в мене є лише Магічні книги для новачків, а вони тобі явно не підходять. Усе одно хочеш одну?
+Where can I find advanced books?	Де знайти книги вищого рівня?
+Please go talk to [Lea] in the Archive. Tell her that you need one of the Magic Books that I've stored in there.	Будь ласка, поговори з [Lea] в Архіві. Скажи їй, що тобі потрібна одна з Магічних книг, які я там зберігаю.
+For your information, she won't give it to you without anything in return. Expect her to ask you for something!	До твого відома: вона не віддасть її просто так. Чекай, що вона щось у тебе попросить!
+I'm sorry, but our management has recently decided to limit the availability of Magic Books for Multi Circlers. It's because their numbers are increasing more quickly than we expected.	Вибач, але наше керівництво нещодавно вирішило обмежити доступ Multi Circler до Магічних книг. Їх стає більше швидше, ніж ми очікували.
+You could find one if you try hard, but I don't have any with me.	Якщо постаратися, можна знайти, але в мене з собою немає.
+If our management releases the restriction, you'll be the first one to know. Don't worry.	Якщо керівництво зніме обмеження, ти дізнаєшся першим. Не хвилюйся.
+Nothing will happen when you try to bind magic without using Magic Binding because you have nothing to hold magic.	Якщо пробуєш зв'язати магію без Магічного зв'язування, нічого не станеться, бо тобі нема чим її утримати.
+It's like water that needs a bowl to stay in place.	Це як вода, якій потрібна миска, щоб не розлитися.
+The problem is when you try to forcefully cast a spell that you haven't learned. It'll definitely backfire on you.	Проблема — коли силоміць намагаєшся застосувати невивчене закляття. Воно неодмінно вдарить по тобі.
+Of course, the damage won't be severe: you'll fall asleep or be thrown into confusion. This is all because there's a conflict between your Magic Book and the force of Magic Binding when you're trying to summon and hold a unlearned spell.	Звісно, шкода не буде серйозною: ти заснеш або впадеш у сум'яття. Усе через конфлікт між Магічною книгою й силою Магічного зв'язування, коли намагаєшся викликати й утримати невивчене закляття.
+Don't try it out just to see what happens for yourself! Falling asleep while casting a spell? There's nothing more humiliating than that to magic practitioners like us.	Не пробуй просто подивитися, що станеться! Заснути, промовляючи закляття? Для практиків магії, як ми, немає нічого принизливішого.
+I'm sorry, but could you ask someone else? I'm kind of busy right now.	Вибач, можеш спитати когось іншого? Я зараз трохи зайнятий.
+Huh, are you looking for the Ultimate Magic Book? Who sent you?	Га, ти шукаєш Ultimate Magic Book? Хто тебе послав?
+Ms. Lea.	Пані Lea.
+I'm sorry, but there's not much information left about the Ultimate Magic Book.	Вибач, але про Ultimate Magic Book збереглося небагато відомостей.
+A few scholars in the Midgard Continent once tried to collect ancient Magic Books and reproduce that book, but...	Кілька вчених континенту Midgard колись намагалися зібрати давні Магічні книги й відтворити ту книгу, але...
+But what?	Але що?
+Oh yes, perhaps he might know something.	О так, можливо, він щось знає.
+Yes, I knew this was coming!	Так, я знав, що до цього дійде!
+My brother is just like you. He's very interested in recreating the Ultimate Magic Book.	Мій брат такий самий, як ти. Його дуже цікавить відтворення Ultimate Magic Book.
+His name is Galfos.	Його звати Galfos.
+He's been taking a great interest in the ancient Magic Books.	Він дуже зацікавився давніми Магічними книгами.
+I didn't support him or give him any advice for his research since I thought he'd give on it pretty quickly, but...	Я не підтримував його й не давав порад щодо досліджень, бо думав, що він швидко кине, але...
+If he's discovered anything useful, maybe it can helpful to you.	Якщо він знайшов щось корисне, можливо, це тобі знадобиться.
+Where's Galfos now?	Де зараз Galfos?
+I've heard that he's near the Expedition Camp beyond the Dimensional Rift to seek information about the ancient Magic Books.	Я чув, що він біля Табору експедиції за Вимірним розломом, шукає відомості про давні Магічні книги.
+Galfos is near the Expedition Camp beyond the Dimensional Rift.	Galfos біля Табору експедиції за Вимірним розломом.
+Ha ha, I'm sorry, but you should focus on strengthening your body rather than creating Magic Books.	Ха-ха, вибач, але тобі краще зосередитися на зміцненні тіла, а не на створенні Магічних книг.
+Master Velofos asked me to bring his Magic Book.	Майстер Velofos попросив мене принести його Магічну книгу.
+Are you borrowing a book?	Позичаєш книгу?
+I want the Intermediate Magic Books.	Мені потрібні Магічні книги середнього рівня.
+I want the Superior Magic Books.	Мені потрібні Магічні книги вищого рівня.
+I want the Ultimate Magic Books.	Мені потрібні Ultimate Magic Book.
+Ah, so you want the Intermediate Magic Books. If you pay a ^4d4dffloan deposit of 100,000z^000000, we will lend you an Intermediate Magic Books.	А, тобі потрібні Магічні книги середнього рівня. Якщо внесеш ^4d4dffзаставу 100,000z^000000, ми позичимо тобі Магічну книгу середнього рівня.
+Magic Book (Storm Gust)	Magic Book (Storm Gust)
+Magic Book (Lord of Vermillion)	Magic Book (Lord of Vermillion)
+Magic Book (Meteor Storm)	Magic Book (Meteor Storm)
+The ^4d4dffloan deposit is 100,000z^000000. The deposit has adjusted as the Magic Book has changed.	^4d4dffЗастава — 100,000z^000000. Заставу змінено, бо змінилася Магічна книга.
+Oh, do you want the Superior Magic Books? The policy has been changed to accept loan deposits unconditionally, instead of the existing demanding loan conditions.	О, тобі потрібні Магічні книги вищого рівня? Правила змінили: тепер замість колишніх суворих умов позики просто приймають заставу.
+The Superior Magic Book ^4d4dffloan deposit is 500,000z^000000.	^4d4dffЗастава за Магічну книгу вищого рівня — 500,000z^000000.
+Magic Book (Drain Life)	Magic Book (Drain Life)
+Magic Book (Jack Frost)	Magic Book (Jack Frost)
+Magic Book (Earth Strain)	Magic Book (Earth Strain)
+Magic Book (Crimson Rock)	Magic Book (Crimson Rock)
+Magic Book (Chain Lightning)	Magic Book (Chain Lightning)
+The ^4d4dffloan deposit is 500,000z^000000. The deposit has adjusted as the Magic Book has changed.	^4d4dffЗастава — 500,000z^000000. Заставу змінено, бо змінилася Магічна книга.
+Did... Did you just say the Ultimate Magic Book?	Ти... Ти щойно сказав Ultimate Magic Book?
+Oh, my....	Ох, боже...
+I can't believe someone actually wants that book.	Не можу повірити, що комусь справді потрібна ця книга.
+Please don't say that you don't have it.	Тільки не кажи, що її немає.
+Frankly, I've never even seen the Ultimate Magic Book.	Чесно кажучи, я ніколи навіть не бачила Ultimate Magic Book.
+You should ask Master Velofos if you want to know more about that book.	Якщо хочеш дізнатися більше про цю книгу, спитай Майстра Velofos.
+I'm sorry that I can't help you more than that.	Шкода, що не можу допомогти більше.
+You should ask Master Velofos for some information about that book.	Спитай Майстра Velofos про цю книгу.
+Well... why don't you practice a little longer before that?	Що ж... може, спершу ще трохи потренуєшся?
+In order to obtain the Ultimate Magic Book, you must reach Level 140 and learn Tetera Bolt and Comet.	Щоб отримати Ultimate Magic Book, треба досягти рівня 140 і вивчити Tetera Bolt і Comet.
+That book can't be used by just anyone, you know?	Цією книгою може користуватися не кожен, розумієш?
+Welcome to the Magic Archive. You can read and borrow books from here under certain conditions.	Ласкаво просимо до Магічного архіву. Тут можна читати й позичати книги на певних умовах.
+My right arm feels hot while my left arm feels cold. I can never get used to this weird weather!	Права рука горить, а ліва мерзне. Ніколи не звикну до цієї дивної погоди!
+Ah, I'll get myself in trouble if I stay here any longer. Maybe I'm already in...	Ох, якщо залишуся тут ще, нарвуся на неприємності. А може, вже нарвався...
+I'm sorry, but I don't talk to people that aren't even ready for this.	Вибач, але я не говорю з тими, хто до цього навіть не готовий.
+You look strong, but you don't seem to have any business with me.	На вигляд ти сильний, але, схоже, справ до мене не маєш.
+What brings you to me?	Що привело тебе до мене?
+I heard that you've studied the Ultimate Magic Book.	Я чув, ти вивчав Ultimate Magic Book.
+Why, are you interested too?	А що, тебе теж цікавить?
+I didn't know someone would actually take an interest in that book. Yes, I'm studying that magic book. How did you find that out?	Не думав, що когось справді зацікавить ця книга. Так, я вивчаю цю магічну книгу. Як ти дізнався?
+You're Velof's brother, right?	Ти брат Velof, так?
+Yes, I'm Galfos, and Velofos is my brother.	Так, я Galfos, а Velofos — мій брат.
+Wait a minute,	Стривай-но,
+did the old man recommend me to you?	це старий порадив тобі мене?
+This is surprising. He never took my research very seriously. I'm glad that he finally changed his mind.	Оце несподіванка. Він ніколи не сприймав мої дослідження всерйоз. Радий, що він нарешті передумав.
+Heh! Your timing couldn't be better: I was looking for a test object.	Хе! Ти прийшов дуже вчасно: я якраз шукав піддослідного.
+A test object?	Піддослідного?
+Frankly, I'm only interested in creating the Ultimate Magic Book.	Чесно кажучи, мене цікавить лише створення Ultimate Magic Book.
+I'm not good at using magic, not to mention that I prefer fists in fighting. Nevertheless, I find Magic Books to be incredibly intriguing.	Я не мастак у магії, до того ж у бою віддаю перевагу кулакам. Проте Магічні книги здаються мені неймовірно захопливими.
+The problem is that I can't use the Ultimate Magic Book, even if I made one. That's why I can't really test it on my own.	Біда в тому, що я не можу користуватися Ultimate Magic Book, навіть якщо зроблю її. Тому я не можу випробувати її сам.
+That's why I've been waiting for a true magic practitioner like you that can help me test my Ultimate Magic Book.	Тому я й чекав на справжнього практика магії, як ти, що допоможе випробувати мою Ultimate Magic Book.
+(What is he talking about?)	(Про що він говорить?)
+My research is almost done,	Мої дослідження майже завершено,
+and I need to solve one last problem to create the Magic Book.	і щоб створити Магічну книгу, лишилося розв'язати одну останню проблему.
+To make the ancient Ultimate Magic Book, I need an artifact and some spells to fuse into it.	Щоб зробити давню Ultimate Magic Book, мені потрібен артефакт і закляття, які треба з ним сплавити.
+I've perfectly restored the spells based on the ancient documents, but I still have no information about the necessary artifact.	Закляття я ідеально відновив за давніми документами, але про потрібний артефакт досі нічого не знаю.
+Ah, but there's a silver lining!	А, але є й промінь надії!
+(Now we're getting somewhere!)	(Ну нарешті щось путнє!)
+There's a great archive in El Dicastes, the Capital City of the Evil Giants, where all knowledge in this world is stored.	В El Dicastes, Столиці Злих Велетнів, є великий архів, де зберігаються всі знання цього світу.
+Maybe that's the place to find some information about the artifact for this Ultimate Magic Book.	Можливо, саме там можна знайти відомості про артефакт для цієї Ultimate Magic Book.
+Oh, did you find	О, ти знайшов
+anything useful?	щось корисне?
+I've discovered everything about Comet.	Я дізнався все про Comet.
+I've mastered the zenith of Tetra Vortex.	Я опанував вершину Tetra Vortex.
+Are you kidding me? You already have the book!	Ти жартуєш? У тебе вже є книга!
+Oh my, I sense incredible energy coming from you. This is great! Now we're ready to make the Ultimate Magic Book.	Ох, я відчуваю від тебе неймовірну енергію. Чудово! Тепер ми готові зробити Ultimate Magic Book.
+There's one problem, though: I'm so broke that I don't even have enough money to buy the tools to make the book.	Є, щоправда, одна проблема: я такий злидар, що мені навіть на інструменти для книги грошей не вистачає.
+I need at least ^0000aa500,000 zeny^000000 to buy all the necessary tools. Do you have the money?	Щоб купити всі потрібні інструменти, мені треба щонайменше ^0000aa500,000 zeny^000000. У тебе є гроші?
+Wh-what? No!	Щ-що? Ні!
+Aw, you don't? It's disappointing, but there's nothing I can do. Come back when you have enough money, okay?	Ох, немає? Прикро, але нічого не вдієш. Повертайся, коли матимеш досить грошей, гаразд?
+Alright then, let's get started!	Гаразд, тоді почнімо!
+Man, I almost lost my control to the incredible magic energy! Here's your Magic Book.	Ох, я ледь не втратив контроль над цією неймовірною магічною енергією! Ось твоя Магічна книга.
+Thank you for making my dream come true. Feel free to come back if you need another one of these books.	Дякую, що здійснив мою мрію. Приходь знову, якщо знадобиться ще одна така книга.
+Hey, what did I tell you? I can't buy the tools to make the book without money!	Гей, що я тобі казав? Без грошей я не можу купити інструменти для книги!
+Are you sure that you've found something? It doesn't seem like you've learned what we need...	Ти певен, що щось знайшов? Не схоже, що ти дізнався те, що нам потрібно...
+Is there anything else you need?	Тобі ще щось потрібно?
+I better not forget to equip my ring.	Краще не забути надягти каблучку.
+When you approach the documents, an Evil Giant that looks like the archive manager tries to call Guard Galton. You should get out of here quickly.	Коли ти підходиш до документів, Злий Велетень, схожий на хранителя архіву, намагається покликати Варту Galton. Треба швидко забиратися звідси.
+The documents are making you feel nauseous. You should come back later after your stomach settles.	Від документів тебе нудить. Повертайся пізніше, коли шлунок заспокоїться.
+You don't feel as nauseous anymore. It should be safe to proceed now.	Тебе вже не так нудить. Тепер можна продовжувати.
+The documents in this container aren't legible. It's no use trying to read them.	Документи в цьому контейнері неможливо прочитати. Нема сенсу намагатися.
+You have discovered records about magic, acceleration, and particle waves.	Ти знайшов записи про магію, прискорення й хвилі частинок.
+You have discovered records about magic, acceleration, and particle waves. These documents must be the ones that Galfos is looking for.	Ти знайшов записи про магію, прискорення й хвилі частинок. Мабуть, саме ці документи шукає Galfos.
+^660066In order to create the essence of lava, you must refine 40 Burning Hearts at the hottest place on the 2nd floor of the Thor's Volcano Dungeon.^000000	^660066Щоб створити есенцію лави, треба переплавити 40 Burning Heart у найгарячішому місці на 2-му поверсі Thor's Volcano Dungeon.^000000
+^660066You must do this by using the greatest power in that place. The Humans have used this method to study the acceleration of magic particles since ancient times.^000000	^660066Зробити це треба за допомогою найбільшої сили того місця. Люди з давніх-давен вивчали цим способом прискорення магічних частинок.^000000
+You have discovered the ^990099Lava Essence Creation Method^000000. Please check your Quest window for more details.	Ти дізнався ^990099Спосіб створення есенції лави^000000. Подробиці — у вікні завдань.
+^660066The essence of flame can be refined on stable ground on the 1st floor of the Thor's Volcano Dungeon. 10 Love Coals are necessary to refine the essence.^000000	^660066Есенцію полум'я можна переплавити на стійкому ґрунті на 1-му поверсі Thor's Volcano Dungeon. Для цього потрібно 10 Love Coal.^000000
+^660066According to Humans' information, this essence constitutes one of the four natural elements.^000000	^660066За відомостями людей, ця есенція — одна з чотирьох природних стихій.^000000
+You have discovered the ^990099Flame Essence Creation Method^000000. Please check your Quest window for more details.	Ти дізнався ^990099Спосіб створення есенції полум'я^000000. Подробиці — у вікні завдань.
+^660066I succeeded in refining the essence of glacier deep inside the 3rd floor of the Ice Cave. If you'd like to try, prepare 10 Ice Hearts and go to the following location.^000000	^660066Мені вдалося переплавити есенцію льодовика глибоко на 3-му поверсі Ice Cave. Якщо хочеш спробувати, приготуй 10 Ice Heart і йди за вказаним місцем.^000000
+You have discovered the ^990099Glacier Essence Creation Method^000000. Please check your Quest window for more details.	Ти дізнався ^990099Спосіб створення есенції льодовика^000000. Подробиці — у вікні завдань.
+^660066I was able to refine the essence of fossil from old rocks on the 2nd floor of the Mine Dungeon. So far, that place is the most stable among all the testing grounds.	^660066Мені вдалося переплавити есенцію скам'янілості зі старих скель на 2-му поверсі Mine Dungeon. Поки що це місце найстабільніше з усіх випробувальних майданчиків.
+If you'd like to try, prepare 10 Jubilees and go to the dungeon. Good luck.^000000	Якщо хочеш спробувати, приготуй 10 Jubilee й іди в підземелля. Удачі.^000000
+You have discovered the ^990099Fossil Essence Creation Method^000000. Please check your Quest window for more details.	Ти дізнався ^990099Спосіб створення есенції скам'янілості^000000. Подробиці — у вікні завдань.
+^660066In order to refine the essence of storm, I visited the Hermit's Checkerboard in Kunlun where the spirit of the wind resides.	^660066Щоб переплавити есенцію бурі, я вирушив до Hermit's Checkerboard у Kunlun, де живе дух вітру.
+The refining process was easy, but I had a hard time finding the catalyst, Dragon Teeth.^000000	Переплавлення було легким, але я довго шукав каталізатор — Dragon Teeth.^000000
+You have discovered the ^990099Storm Essence Creation Method^000000. Please check your Quest window for more details.	Ти дізнався ^990099Спосіб створення есенції бурі^000000. Подробиці — у вікні завдань.
+You suddenly feel sick, and this nausea won't go away easily. You should try finding the documents you need later.	Тобі раптом стає зле, і нудота не минає. Спробуй пошукати потрібні документи пізніше.
+Nothing here looks special.	Тут немає нічого особливого.
+You no longer need to search this place.	Тут більше шукати не треба.
+Please lighten your bag.	Будь ласка, полегши сумку.
+Someone already used this area.	Цим місцем уже хтось скористався.
+I would like to do more research, but if my life is really in danger...	Я хотів би провести ще дослідження, але якщо моє життя справді в небезпеці...
+I have no choice but to hire a strong and sincere adventurer. Hmm...	Нічого не вдієш, доведеться найняти сильного й сумлінного шукача пригод. Хм...
+I think level 200 would be enough... It's easy to say, but that is not the type of person who can be easily found.	Гадаю, рівня 200 вистачить... Легко сказати, але таку людину нелегко знайти.
+Oh, oh my, my gosh. The strong and sincere adventurer I've been looking for has appeared here.	О, ох, боже мій. Сильний і сумлінний шукач пригод, якого я шукав, з'явився тут.
+Would you like to help me with my research?	Допоможеш мені з дослідженнями?
+Listen to the request	Вислухати прохання
+Suspicious...	Підозріло...
+Even if I look at you with my eyes I recognize your skills at a glance, please do something...!	Навіть одного погляду досить, щоб побачити твою майстерність, будь ласка, зроби щось...!
+What? Will you help me?	Що? Ти мені допоможеш?
+No, that's it... Everyone refused, so the hanging words got stuck in my mouth.	Ні, просто... Усі відмовлялися, тож слова застрягли в горлі.
+You're still cooperating...	Ти все ж погоджуєшся...
+Come on, that's it. Of course someone as talented as you can go to Niflheim.	Ну ж бо, ось і все. Звісно, такий талановитий, як ти, може піти в Niflheim.
+Of course I don't have many days left and it's not the right time for me to go and I can't come back in time.	Звісно, мені лишилося небагато днів, і мені не час іти, бо я не встигну повернутися.
+According to recent sources... Deep in the darkness of Niflheim, the dead hold a banquet,	За останніми відомостями... У глибокій темряві Niflheim мерці влаштовують бенкет,
+in a form we cannot imagine.	у формі, якої ми й уявити не можемо.
+But there is nowhere to hear more about it.	Але більше про це ніде не почути.
+You'll find out soon anyway, but I'm curious now.	Ти й так скоро дізнаєшся, але мені цікаво вже зараз.
+Can you take a look? I'll give you plenty of examples.	Можеш поглянути? Я щедро віддячу.
+That's enough. Can I come back?	Досить. Можна повернутися?
+What if I can't come back?	А якщо я не зможу повернутися?
+You wouldn't even think that you wouldn't be able to come back at your level...	З твоїм рівнем ти й думати не мав би, що не зможеш повернутися...
+If you're still that careful, okay. Come back when you're ready.	Якщо ти й досі такий обережний, гаразд. Повертайся, коли будеш готовий.
+Thank you. Turns out I forgot to introduce myself.	Дякую. Виявляється, я забув відрекомендуватися.
+My name is Garim Springfield.	Мене звати Garim Springfield.
+I worked at Sage Castle for a long time... Now that I'm retired, I want to spend some leisure time here and also put in requests...	Я довго працював у Sage Castle... Тепер, на пенсії, хочу провести тут дозвілля, а заразом і давати доручення...
+Relax...	Спокійно...
+Okay. It's worth it.	Гаразд. Воно того варте.
+Grant an idle old man a wish.	Здійсни бажання старого бездільника.
+Then I'll wait for the good news.	Тоді чекатиму на добрі новини.
+What are you doing? Go fast.	Що ти робиш? Іди швидше.
+Huh? Did you really visit the banquet hall deep in Niflheim?	Га? Ти справді побував у бенкетній залі глибоко в Niflheim?
+You came back alive?	Ти повернувся живим?
+Okay then, tell me your story.	Гаразд, тоді розповідай.
+Hmm hmm... I see!	Хм-хм... Зрозуміло!
+I am prepared like this, so I won't be afraid if I go later!	Я так підготувався, що не боятимуся, коли піду туди згодом!
+The research will last forever...!	Дослідження триватимуть вічно...!
+I felt like I could do research even after dying, so I felt better.	Я відчув, що зможу досліджувати навіть після смерті, і мені полегшало.
+I can't sleep	Не можу заснути
+What's the fuss that you can't sleep even after you're dead?	Що за гамір, що не можна заснути навіть після смерті?
+Let's get some sleep...	Поспати б...
+I'm going to die because of the noise.	Я помру через цей шум.
+Huh? What? I don't deal with peddlers.	Га? Що? Я з коробейниками справ не маю.
+You have a bad complexion	У тебе поганий вигляд
+Go back quietly	Іди собі тихенько
+Oh, I did mean to ask you if you had sleeping pills... But I'm dead... You won't hear me... Hmm.	О, я якраз хотів спитати, чи нема в тебе снодійного... Але я мертвий... Ти мене не почуєш... Хм.
+Uh, how did you know?	Е-е, як ти дізнався?
+My complexion must look real bad...	Мабуть, у мене справді жахливий вигляд...
+Do you have a sleeping pill?	У тебе є снодійне?
+I'm not a junkie	Я не наркоман
+Ah... I'm sorry. I misunderstood. All the people who have come this far were weird kids or people who sold drugs, so I kicked them out.	А... Вибач. Я неправильно зрозумів. Усі, хто доходив сюди, були дивними дітлахами чи торговцями зіллям, тож я їх виганяв.
+By the way... how did you know that I am tired? Does my complexion look that bad?	До речі... як ти дізнався, що я втомлений? Невже в мене такий поганий вигляд?
+Actually, I've been dead for a while, but I've only recently come to Niflheim. So I decided to sleep here in this house...	Насправді я давно помер, але в Niflheim потрапив лише нещодавно. Тож вирішив спати тут, у цьому будинку...
+I can't sleep at night because it's so noisy next door.	Уночі не можу заснути, бо по сусідству такий галас.
+No, it's the pain of not being able to sleep because the next door is noisy even though I'm already dead..	Ні, це мука — не могти заснути через галас у сусідів, хоч я вже й мертвий..
+Oh, not next door. They all ran away.	О, не по сусідству. Вони всі втекли.
+There's a reason why it is so cheap...	Недарма тут так дешево...
+Yes, <NAVI>[there]<INFO>niflheim,148,124,0,101,0</INFO></NAVI>	Так, <NAVI>[там]<INFO>niflheim,148,124,0,101,0</INFO></NAVI>
+The crazy villagers over there... they have a banquet every day.	Божевільні селяни он там... щодня влаштовують бенкет.
+I'm in there every day, every day!!	Я там щодня, щодня!!
+Ha... I know, even if it's every day, there's a set time.	Ха... Знаю, хоч і щодня, але є певний час.
+By the way... If you were a drinker, who would have gone home on time, while you were alive, would you do that even in death?	До речі... Якби ти за життя був любителем випити, що вчасно повертався додому, ти б і після смерті так робив?
