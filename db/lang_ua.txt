@@ -125757,3 +125757,303 @@ If you're interested, take a look at my goods while you decide what you want.	Як
 Ashura[3]	Ashura[3]
 Hmm~ I see you've picked the Gokurin.	Хм~ Бачу, ви вибрали Gokurin.
 Gokurin is made with various materials, one of them being Dragon's Scale.	Gokurin зроблено з різних матеріалів, зокрема з Dragon's Scale.
+The required material for this sword is 400 Dragon Scales,	Для цього меча потрібні 400 Dragon Scale,
+5 Oridecons, and 30 Dragon Skins.	5 Oridecon і 30 Dragon Skin.
+and 200,000 Zeny.	і 200,000 Zeny.
+It looks like there are not enough ingredients for me to make you a Gokurin.	Схоже, інгредієнтів недостатньо, щоб я зробив вам Gokurin.
+I require ^ff0000 400 Dragon's Scale,^000000	Мені потрібні ^ff0000 400 Dragon's Scale,^000000
+and ^ff0000200000 Zeny^000000.	і ^ff0000200000 Zeny^000000.
+Hmm, it looks like you have enough materials, but you're short on Zeny.	Хм, схоже, матеріалів у вас досить, але бракує Zeny.
+I require ^ff0000 400 Dragon Scales,^000000	Мені потрібні ^ff0000 400 Dragon Scale,^000000
+and ^ff0000200,000 Zeny^000000.	і ^ff0000200,000 Zeny^000000.
+Hmm, looks good.	Хм, виглядає добре.
+Here is your completed Gokurin.	Ось ваш готовий Gokurin.
+Hmm~ You've picked the ^ff0000Jitte^000000.	Хм~ Ви вибрали ^ff0000Jitte^000000.
+This sword has a legend that the more enemies you slay with it, the stronger it gets.	Про цей меч є легенда: що більше ворогів ним уб'єш, то сильнішим він стає.
+The required materials are 30 Steel, one Old Hilt	Потрібні матеріали — 30 Steel, один Old Hilt
+It looks like you need more materials before I can make you a Jitte.	Схоже, вам потрібно більше матеріалів, щоб я зробив вам Jitte.
+In order to create a Jitte, I require	Щоб створити Jitte, мені потрібні
+In order to create the Jitte, I require	Щоб створити Jitte, мені потрібні
+^ff000030 Steel,^000000	^ff000030 Steel,^000000
+Here is your completed Jitte.	Ось ваш готовий Jitte.
+Hmm~ You've chose the ^ff0000Ashura[3]^000000.	Хм~ Ви вибрали ^ff0000Ashura[3]^000000.
+In order to create an Ashura[3], I require 	Щоб створити Ashura[3], мені потрібні
+25 Steel, 5 Worn-out Magic Scrolls	25 Steel, 5 Worn-out Magic Scroll
+And 32,000 Zeny.	і 32,000 Zeny.
+It looks like you don't have all the materials I need to create an Ashura[3] for you.	Схоже, у вас немає всіх матеріалів, щоб я створив вам Ashura[3].
+I require ^ff000025 Steel,^000000	Мені потрібні ^ff000025 Steel,^000000
+^ff0000Five Worn-out Magic Scrolls,^000000	^ff0000П'ять Worn-out Magic Scroll,^000000
+and ^ff0000 32,000 Zeny^000000 in order to create an Ashura[3].	і ^ff0000 32,000 Zeny^000000, щоб створити Ashura[3].
+In order to create an Ashura[3], I require the following materials - 	Щоб створити Ashura[3], мені потрібні такі матеріали —
+^ff000025 Steel,^000000	^ff000025 Steel,^000000
+^ff00005 Worn-out Magic Scrolls^000000,	^ff00005 Worn-out Magic Scrolls^000000,
+and ^ff0000 32,000 Zeny^000000	і ^ff0000 32,000 Zeny^000000
+Here is your completed Ashura[3].	Ось ваш готовий Ashura[3].
+Hmm~ You've chose the ^ff0000Murasame^000000.	Хм~ Ви вибрали ^ff0000Murasame^000000.
+To create the Murasame, I require	Щоб створити Murasame, мені потрібні
+30 Steel, 10 Aquamarines	30 Steel, 10 Aquamarine
+And 48,000 Zeny.	і 48,000 Zeny.
+It looks like your short on materials for me to create you a Murasame.	Схоже, вам бракує матеріалів, щоб я створив вам Murasame.
+I require ^ff000030 Steel^000000, 	Мені потрібні ^ff000030 Steel^000000,
+and ^ff000048,000 Zeny^000000	і ^ff000048,000 Zeny^000000,
+in order to create a Murasame.	щоб створити Murasame.
+In order to create a Murasame, I require..	Щоб створити Murasame, мені потрібні..
+and ^ff000048,000 Zeny^000000.	і ^ff000048,000 Zeny^000000.
+Here is your completed Murasame.	Ось ваш готовий Murasame.
+Hmm~ You've chose the ^ff0000Hakujin^000000.	Хм~ Ви вибрали ^ff0000Hakujin^000000.
+It looks like you're short on raw materials for me to be able to make you a Hakujin.	Схоже, вам бракує сировини, щоб я зміг зробити вам Hakujin.
+I've double checked the materials and Zeny you've brought.	Я ще раз перевірив принесені матеріали й Zeny.
+Here is your completed Hakujin.	Ось ваш готовий Hakujin.
+Hmm, Very well.	Хм, дуже добре.
+Come and look for me again.	Приходьте до мене знову.
+I'm The Craftman of Fuuma Ninjas called Tetsu.	Я майстер ніндзя Fuuma, мене звуть Tetsu.
+My living is getting tough because of my gambling, so I've started to make weapons part time.	Через азартні ігри жити мені стає важко, тож я почав підробляти виготовленням зброї.
+However, it looks like you're not a ninja.	Проте ви, схоже, не ніндзя.
+There's no point of me explaining any further then.	Тоді нема сенсу пояснювати далі.
+Perhaps when I have some money to spare, we could play a game of Mah-jong together.	Може, коли в мене будуть зайві гроші, зіграємо разом у маджонг.
+I am the Craftman of the Fuuma Ninja. I am called Tetsu.	Я майстер ніндзя Fuuma. Мене звуть Tetsu.
+Things have become tough for me due to my habit of gambling... So, here I am making weapons again, at long last.	Через мою пристрасть до азартних ігор мені стало скрутно... Тож ось я нарешті знову роблю зброю.
+I may not look it, but if it's about any items related to Fuuma, there's none who come close to my craftsmenship.	Може, з вигляду й не скажеш, але в усьому, що стосується Fuuma, ніхто не зрівняється з моєю майстерністю.
+Well, look around, look around.	Що ж, роздивляйтеся, роздивляйтеся.
+Hmm~ You've chose the ^ff0000Fuuma Beneki^000000.	Хм~ Ви вибрали ^ff0000Fuuma Beneki^000000.
+In order to make the Fuuma Beneki, I need	Щоб зробити Fuuma Beneki, мені потрібні
+50 Steel, 20 Harpy Feather	50 Steel, 20 Harpy Feather
+5 Oridecon, and 90,000 Zeny.	5 Oridecon і 90,000 Zeny.
+It looks like you haven't brought me enough materials to make you a Fuuma Shuriken Beneki.	Схоже, ви принесли недостатньо матеріалів, щоб я зробив вам Fuuma Shuriken Beneki.
+In order to create a Fuuma shuriken Beneki, I require...	Щоб створити Fuuma shuriken Beneki, мені потрібні...
+In order to create a Fuuma Shuriken Beneki, I require...	Щоб створити Fuuma Shuriken Beneki, мені потрібні...
+Here is your completed Fuuma Shuriken Beneki	Ось ваш готовий Fuuma Shuriken Beneki
+Hmm~ I see you've chose the ^ff0000Fuuma Shuriken Daisharin^000000.	Хм~ Бачу, ви вибрали ^ff0000Fuuma Shuriken Daisharin^000000.
+Fuuma Shuriken Daisharin In order to create Fuuma Shuriken Daisharin, I require...	Fuuma Shuriken Daisharin Щоб створити Fuuma Shuriken Daisharin, мені потрібні...
+30 Steel, 100 Tassels	30 Steel, 100 Tassel
+2 Oridecons, and 40,000 Zeny.	2 Oridecon і 40,000 Zeny.
+It looks like you haven't brought me enough materials to make you a Fuuma Shuriken Daisharin.	Схоже, ви принесли недостатньо матеріалів, щоб я зробив вам Fuuma Shuriken Daisharin.
+Here is your completed Fuuma Shuriken Daisharin	Ось ваш готовий Fuuma Shuriken Daisharin
+Hmm~ I see you've chose the ^ff0000Fuuma Shuriken Daisharin[4]^000000.	Хм~ Бачу, ви вибрали ^ff0000Fuuma Shuriken Daisharin[4]^000000.
+In order to create Fuuma Shuriken Daisharin[4], I require...	Щоб створити Fuuma Shuriken Daisharin[4], мені потрібні...
+20 Cracked Diamonds, 1 Fuuma Shuriken Daisharin	20 Cracked Diamond, 1 Fuuma Shuriken Daisharin
+3 Oridecons, and 40,000 Zeny.	3 Oridecon і 40,000 Zeny.
+And in case you don't know...	І якщо ви не знаєте...
+In the process of slotting a weapon, your weapon will lose any refine points and slotted cards, if any.	Під час додавання слота у зброю вона втратить усі очки заточки й вставлені карти, якщо вони є.
+Think this over with caution, and then decide if you really want to do this or not.	Обміркуйте це обережно, а потім вирішіть, чи справді хочете цього.
+No thanks.. It's a little pricey..	Ні, дякую.. Трохи задорого..
+It looks like you haven't brought me enough materials to make you a Fuuma Shuriken Daisharin[4].	Схоже, ви принесли недостатньо матеріалів, щоб я зробив вам Fuuma Shuriken Daisharin[4].
+Here is your completed Fuuma Shuriken Daisharin[4].	Ось ваш готовий Fuuma Shuriken Daisharin[4].
+Hmm~ I see you've chose the ^ff0000Fuuma Shuriken Rekka^000000.	Хм~ Бачу, ви вибрали ^ff0000Fuuma Shuriken Rekka^000000.
+In order to create a Fuuma Shuriken Rekka, I require	Щоб створити Fuuma Shuriken Rekka, мені потрібні
+50 Steel, 100 Live Coal	50 Steel, 100 Live Coal
+100 Burning Hearts, 50 Burning Stones	100 Burning Heart, 50 Burning Stone
+and 78,000 Zeny.	і 78,000 Zeny.
+Well .. erm .. it's kind of pricey	Ну .. е-е .. трохи задорого
+It looks like you haven't brought me enough materials to make you a Fuuma Shuriken Rekka.	Схоже, ви принесли недостатньо матеріалів, щоб я зробив вам Fuuma Shuriken Rekka.
+Here is your completed Fuuma Shuriken Rekka.	Ось ваш готовий Fuuma Shuriken Rekka.
+Hmm. The cost to create this item is kind of expensive...	Хм. Виготовлення цього предмета досить дороге...
+All right. If you do gather all the required materials one day, come back and see me.	Гаразд. Якщо колись зберете всі потрібні матеріали, приходьте до мене.
+I wanted to show you the weapons I put my heart and soul into making them.	Я хотів показати вам зброю, у яку вклав душу й серце.
+If you ever have second thoughts, it's never too late to come back and ask.	Якщо колись передумаєте, ніколи не пізно повернутися й попросити.
+Oh, I guess you found what you wanted, huh? So how's it been going lately?	О, схоже, ви знайшли, що шукали, га? То як справи останнім часом?
+Recently I've been feeling strange, like something might happen soon. Aaah, forget, it's no big deal. Maybe I'm just being jumpy.	Останнім часом я почуваюся дивно, ніби от-от щось станеться. А-ах, забудьте, нічого страшного. Може, я просто нервую.
+Right, right, let me play a song for you. Would you care to listen?	Гаразд, гаразд, дайте я зіграю вам пісню. Бажаєте послухати?
+Sure, why not~	Звісно, чому б ні~
+How about some news?	А як щодо новин?
+So, which song	Отже, яку пісню
+would you like to hear?	ви хотіли б почути?
+Go ahead, pick one~	Ну ж бо, вибирайте~
+Der Ring des Nibelungen	Der Ring des Nibelungen
+I must say this song	Мушу сказати, ця пісня
+represents the heart	відображає серце
+of a poet!	поета!
+Eternal Chaos...	Eternal Chaos...
+Sounds too chaotic.	Звучить надто хаотично.
+By the way, I wonder	До речі, цікаво,
+what the title really	що насправді означає
+means. Is it the chaos	назва. Це хаос
+of hell or our own reality?	пекла чи нашої власної реальності?
+Assassin in	Assassin in
+the Sunset!	the Sunset!
+Yes, no one looks cooler than an Assassin, the bringer of death, standing alone in the sunset! Heh heh~	Так, ніхто не виглядає крутіше за Assassin, вісника смерті, що самотньо стоїть на тлі заходу сонця! Хе-хе~
+Der Ring des Nibelungen.....	Der Ring des Nibelungen.....
+Okay, are you ready to listen?	Гаразд, готові слухати?
+Hum hum hum....	Хм-хм-хм....
+^4D4DFFRheingold...	^4D4DFFRheingold...
+^4D4DFFProtected by a spell	^4D4DFFЗахищену чарами
+^4D4DFFGiants built beautiful Valhalla	^4D4DFFВелетні збудували прекрасну Valhalla
+^4D4DFFThe gods would	^4D4DFFБоги мали б
+^4D4DFFBut Alberich cursed his ring	^4D4DFFАле Alberich прокляв свою каблучку
+^4D4DFFThe ring was given to the giants	^4D4DFFКаблучку віддали велетням
+Huh? Okay then, talk to you later. May Bragi bless you on your journeys.	Га? Що ж, тоді поговоримо згодом. Хай Bragi благословить ваші мандри.
+So, have you met Mr. Kaili? Please do your best. After all, I especially recommended you~	То ви зустрілися з паном Kaili? Будь ласка, постарайтеся. Зрештою, я ж особисто вас рекомендував~
+Say...	Кажу...
+Hmm? Never? Well...	Хм? Ніколи? Що ж...
+That's rather odd.	Це досить дивно.
+I seem to recall that you've asked me to give you some information if I ever have any. Well, now I have and shall share it with you~	Здається, ви просили мене поділитися відомостями, якщо вони в мене з'являться. Що ж, тепер вони є, і я ними поділюся~
+The usefulness of this information all depends on you. Now, have you heard of the ^3333CCMonster Research Organization^000000?	Користь від цих відомостей залежить від вас. Отже, ви чули про ^3333CCДослідницьку організацію монстрів^000000?
+I happened to get this information from its headquarters in Juno. So how does that sound?	Я дізнався це в її штабі в Juno. Ну як вам?
+Wee~ I want to hear!	Ух~ Хочу почути!
+Booooring~	Нудно-о-о~
+Well...!	Що ж...!
+very excited about	мене так захоплює
+this new tidbit of	ця нова дрібка
+knowledge I have~	знань~
+Alas, this information doesn't seem to be very valuable to someone such as yourself.	На жаль, для такої людини, як ви, ці відомості, схоже, не дуже цінні.
+I'm so very sorry to have excited you, but only people that are strong enough to handle grueling work can benefit from this.	Мені дуже шкода, що я вас розхвилював, але користь із цього матимуть лише ті, хто досить сильний для виснажливої роботи.
+Why don't you travel around and gain more experiences? I will let you know when you're ready, you know~	Чому б вам не помандрувати й не набратися досвіду? Я дам вам знати, коли будете готові~
+And you look	І ви, схоже,
+like you can handle	впораєтеся з такими
+this kind of information.	відомостями.
+I'll share everything I know!	Я розповім усе, що знаю!
+One day, an adventurer discovered a strange, mysterious object. Unable to figure out what it could do, he visited the Monster Organization.	Одного дня шукач пригод знайшов дивний таємничий предмет. Не зрозумівши, що він робить, він звернувся до Організації монстрів.
+There, it was entrusted to a scholar by the name of Mr. Kaili. He still hasn't uncovered the truth about that item and wishes for assistance in his investigation.	Там його доручили вченому на ім'я пан Kaili. Він досі не розкрив правди про цей предмет і хоче допомоги в дослідженні.
+Mr. Kaili suspects that the item might be part of an undiscovered ancient relic. Fortunately, he is also researching ancient relics as a project assigned by the royal court.	Пан Kaili підозрює, що предмет може бути частиною невідкритої давньої реліквії. На щастя, він також досліджує давні реліквії в межах проєкту, доручення королівського двору.
+So what do you think? Isn't that interesting? Of course, you'd better speak to Mr. Kaili if you wish to learn more. If you'd like, I shall write you a letter or recommendation.	То що скажете? Цікаво ж? Звісно, якщо хочете дізнатися більше, краще поговоріть із паном Kaili. Якщо хочете, я напишу вам рекомендаційного листа.
+Sure! Sounds good.	Звісно! Звучить добре.
+Sorry, I am not that interested.	Вибачте, мені це не дуже цікаво.
+Excellent..!	Чудово..!
+So you name is...	Отже, вас звати...
+Alright, I shall contact him, right away! Oh, and you can find the Monster Organization west of Juno's central plaza. It shouldn't be hard to find. Good luck!	Гаразд, я зараз же з ним зв'яжуся! О, а Організацію монстрів можна знайти на захід від центральної площі Juno. Знайти неважко. Щасти!
+Ah, it's disappointing to hear that. I thought that you'd be perfect to help out Mr. Kaili. Oh well, talk to you later~	А, прикро це чути. Я думав, ви ідеально підійдете, щоб допомогти панові Kaili. Ну що ж, поговоримо згодом~
+Boring, you say?	Нудно, кажете?
+Perhaps, but not as	Можливо, але не так
+boring as an adventurer	нудно, як шукач пригод,
+that passes up a chance	що відмовляється від нагоди
+for an adventure, yes?	пригоди, правда ж?
+Isn't it such	Хіба не чудовий
+a glorious day?	сьогодні день?
+You know of me,	Ви ж мене знаєте,
+do you not?	правда?
+Hahahaha, forgive my rudeness, but I fail to remember your name, although your face does seem rather familiar.	Ха-ха-ха-ха, вибачте за грубість, але я не пам'ятаю вашого імені, хоч обличчя здається досить знайомим.
+Oh well well...	О, ну-ну...
+How could I ever	Як я міг би
+forget the lovely	забути чарівного
+Whatever, hahahaha!	Байдуже, ха-ха-ха-ха!
+So, aren't you curious about me? Feel free to ask me whatever you like! I'm the vagabond that will wander the earth till the end of his days, your friend who loves to sing under the moonlight~	То вам не цікаво про мене? Питайте що завгодно! Я — мандрівник, що блукатиме світом до кінця днів, ваш друг, що любить співати при місячному світлі~
+What's new?	Що нового?
+Can you sing?	Ви вмієте співати?
+Why, I am Nelliorde, the Bard. In truth, my real name is Elliorde.	Я Nelliorde, бард. Насправді моє справжнє ім'я — Elliorde.
+However, while I was singing at a Tavern, as per usual, a man with long blonde hair angrily demanded that I change my name!	Проте коли я, як завжди, співав у таверні, чоловік із довгим світлим волоссям сердито зажадав, щоб я змінив ім'я!
+Never before have I seen such a flailing and a fuss over someone coincidentally sharing the same name!	Ніколи ще я не бачив такого шарварку через те, що хтось випадково має таке саме ім'я!
+And so, that little altercation was settled with me being named Nelliorde.	І так та невеличка сварка скінчилася тим, що мене назвали Nelliorde.
+I don't sound like a coward to you, do I? Do you believe I should have fought for the right to keep my original name?	Я ж не здаюся вам боягузом? Як думаєте, мені варто було боротися за право зберегти своє ім'я?
+If so, you're wrong! I just don't believe that violence can solve anything as the romantic Bard that cherishes peace...	Якщо так, ви помиляєтеся! Я, романтичний бард, що цінує мир, просто не вірю, що насильство може щось вирішити...
+^3355FFSeeing as it's not worth	^3355FFВирішивши, що брехню Nelliorde
+listening to Nelliorde's lies, you decide to simply tune him out.^000000	слухати не варто, ви просто перестаєте його слухати.^000000
+And that's how I convinced wise and benevolent King Tristram III to build a paradise where married lovers could enjo- Hm? Are you even listening?!	Ось так я переконав мудрого й доброго короля Tristram III збудувати рай, де закохані подружжя могли б насолод- Хм? Ви взагалі слухаєте?!
+Can I sing, you ask? Certainly, and if I may say so, pleasureably. Which song would you care to hear?	Чи вмію я співати, питаєте? Звісно, і, дозволю собі сказати, приємно. Яку пісню бажаєте почути?
+I must say this song represents the heart of a poet!	Мушу сказати, ця пісня відображає серце поета!
+You must like robust and energetic music, eh? As you wish~	Ви, мабуть, любите бадьору й енергійну музику, еге ж? Як забажаєте~
+Somehow, the image of the setting sun fits well with Assassins. Don't you agree?	Чомусь образ призахідного сонця дуже пасує Assassin. Хіба ні?
+The highest quality Red Potion ever...	Найякісніший Red Potion у світі...
+If only I could figure a way to balance the consistency of the ground Red Herbs mixed with the water. That part is most crucial...	Якби ж я знайшов спосіб збалансувати консистенцію товчених Red Herb із водою. Ця частина найважливіша...
+you've returned.	ви повернулися.
+Learning about Brisingamen was truly fascinating. But since we've hit a plateau for now, I've started a new research project.	Вивчати Brisingamen було справді захопливо. Але оскільки ми поки застрягли, я почав новий дослідницький проєкт.
+I'm sorry, but I cannot tell you about it for now, since it's confidential. But once I get a chance, I'll ask you for help.	Вибачте, але поки не можу про нього розповісти, бо це конфіденційно. Але коли буде нагода, попрошу вас про допомогу.
+Ah, I see. So it's true that Berling sealed himself in the ripple where the goddess' tear fell into the waters.	А, зрозуміло. Отже, це правда, що Berling запечатав себе в брижах, де сльоза богині впала у воду.
+Oh! I'm so excited! I don't know what to do first! Should I report to His Majesty or publish my findings or...	О! Я такий схвильований! Не знаю, що робити спершу! Доповісти його величності, опублікувати свої відкриття чи...
+^333333*Ahem!*^000000 My reward!	^333333*Кхм!*^000000 Моя винагорода!
+Oh, right.	О, точно.
+Thank you for all the trouble you have endured for my sake. You are truly one of the best researchers I've ever met.	Дякую за всі труднощі, які ви витерпіли заради мене. Ви справді один із найкращих дослідників, яких я зустрічав.
+Then as promised...	Тож, як і обіцяв...
+I will give you something from my precious collection! Now, let me see what we have here...	Я дам вам щось із моєї дорогоцінної колекції! Тепер подивімося, що тут у нас...
+Take this	Візьміть це
+Fabre Card.	Fabre Card.
+Pupa Card.	Pupa Card.
+Lunatic Card.	Lunatic Card.
+Peco Peco Egg Card.	Peco Peco Egg Card.
+Picky Card.	Picky Card.
+Chonchon Card.	Chonchon Card.
+Willow Card.	Willow Card.
+Thief Bug Egg Card.	Thief Bug Egg Card.
+Andre Egg Card.	Andre Egg Card.
+Roda Frog Card.	Roda Frog Card.
+Condor Card.	Condor Card.
+Thief Bug Card.	Thief Bug Card.
+Savage Bebe Card.	Savage Bebe Card.
+Rocker Card.	Rocker Card.
+Spore Card.	Spore Card.
+Baby Desert Wolf Card.	Baby Desert Wolf Card.
+Plankton Card.	Plankton Card.
+Skeleton Card.	Skeleton Card.
+Female Thief Bug Card.	Female Thief Bug Card.
+Kukre Card.	Kukre Card.
+Tarou Card.	Tarou Card.
+Wolf Card.	Wolf Card.
+Mandragora Card.	Mandragora Card.
+Peco Peco Card.	Peco Peco Card.
+Ambernite Card.	Ambernite Card.
+Poporing Card.	Poporing Card.
+Worm Tail Card.	Worm Tail Card.
+Hydra Card.	Hydra Card.
+Muka Card.	Muka Card.
+Snake Card.	Snake Card.
+Zombie Card.	Zombie Card.
+Stainer Card.	Stainer Card.
+Creamy Card.	Creamy Card.
+Coco Card.	Coco Card.
+Steel Chonchon Card.	Steel Chonchon Card.
+Smokie Card.	Smokie Card.
+Horn Card.	Horn Card.
+Martin Card.	Martin Card.
+Poison Spore Card.	Poison Spore Card.
+Vadon Card.	Vadon Card.
+Male Thief Bug Card.	Male Thief Bug Card.
+Yoyo Card.	Yoyo Card.
+Elder Willow Card.	Elder Willow Card.
+Vitata Card.	Vitata Card.
+Dustiness Card.	Dustiness Card.
+Metaller Card.	Metaller Card.
+Thara Frog Card.	Thara Frog Card.
+Goblin Card.	Goblin Card.
+Cornutus Card.	Cornutus Card.
+Anacondaq Card.	Anacondaq Card.
+Caramel Card.	Caramel Card.
+Zerom Card.	Zerom Card.
+Kaho Card.	Kaho Card.
+Orc Warrior Card.	Orc Warrior Card.
+Megalodon Card.	Megalodon Card.
+Scorpion Card.	Scorpion Card.
+Drainliar Card.	Drainliar Card.
+Orc Zombie Card.	Orc Zombie Card.
+Golem Card.	Golem Card.
+Pirate Skel Card.	Pirate Skel Card.
+Bigfoot Card.	Bigfoot Card.
+Argos Card.	Argos Card.
+Magnolia Card.	Magnolia Card.
+Phen Card.	Phen Card.
+Mantis Card.	Mantis Card.
+Flora Card.	Flora Card.
+Hode Card.	Hode Card.
+Desert Wolf Card.	Desert Wolf Card.
+Rafflesia Card.	Rafflesia Card.
+Marine Sphere Card.	Marine Sphere Card.
+Orc Skeleton Card.	Orc Skeleton Card.
+Soldier Skeleton Card.	Soldier Skeleton Card.
+Giearth Card.	Giearth Card.
+Frilldora Card.	Frilldora Card.
+Swordfish Card.	Swordfish Card.
+Munak Card.	Munak Card.
+Kobold Card.	Kobold Card.
+Skel Worker Card.	Skel Worker Card.
+Obeaune Card.	Obeaune Card.
+Archer Skeleton Card.	Archer Skeleton Card.
+Marse Card.	Marse Card.
+Zenorc Card.	Zenorc Card.
+Matyr Card.	Matyr Card.
+Dokebi Card.	Dokebi Card.
+Pasana Card.	Pasana Card.
+Sohee Card.	Sohee Card.
+Sandman Card.	Sandman Card.
+Whisper Card.	Whisper Card.
+Horong Card.	Horong Card.
+Requiem Card.	Requiem Card.
+Marc Card.	Marc Card.
+Verit Card.	Verit Card.
+Myst Card.	Myst Card.
+Jakk Card.	Jakk Card.
+Ghoul Card.	Ghoul Card.
+Strouf Card.	Strouf Card.
+Marduk Card.	Marduk Card.
+Marionette Card.	Marionette Card.
+Here is an Argiope Card.	Ось Argiope Card.
+Hunter Fly Card.	Hunter Fly Card.
+Here is an Isis Card.	Ось Isis Card.
+Sidewinder Card.	Sidewinder Card.
