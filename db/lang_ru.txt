@@ -120357,3 +120357,303 @@ be fully prepared for any of	любым
 the consequences...	последствиям...
 Hmpf. You don't really	Хмф. Ты на самом деле не
 know what you're asking	понимаешь, о чём просишь
+for, do you? I won't create	хочешь, правда? Я не создам
+that kind of weapon for any	такого оружия ни для какого
+ignorant fool. Learn more about	невежды. Узнай больше о
+Grimtooth before you ask again!	Grimtooth, прежде чем спрашивать снова!
+Do you even know what	Ты хоть знаешь,
+you are asking of me...?	о чём меня просишь...?
+Fool! Go and learn more	Дурак! Иди и узнай больше
+about the Executioner! Then,	об Executioner! Тогда,
+maybe you'll understand how	может, поймёшь, насколько
+dangerous that sword truly is!	этот меч на самом деле опасен!
+Have you brought	Ты принёс
+the required items?	нужные предметы?
+Or did you forget what	Или забыл, что
+you needed to bring to me?	должен был мне принести?
+Er, what were the items again?	Э-э, какие там были предметы?
+Yes, I brought all the required items.	Да, я принёс все нужные предметы.
+Oh! Um, never mind!	О! Э-э, ничего!
+Hmpf. I thought so.	Хмф. Так я и думал.
+Now, which sword did	Так какой меч ты
+you want me to forge?	хотел, чтобы я выковал?
+Wait! I just remembered!	Погодите! Я только что вспомнил!
+Hmm. You don't understand	Хм. Ты знаешь о Mysteltainn
+enough about Mysteltainn for	недостаточно, чтобы я
+me to risk forging that sword	рискнул ковать этот меч
+for you. Think again: which	для тебя. Подумай ещё: какой
+sword did you ask me to create?	меч ты просил меня создать?
+Hmm. You don't know enough	Хм. Ты знаешь недостаточно
+about the Grimtooth for me to	о Grimtooth, чтобы я
+risk forging it for you. Learn	рискнул ковать его для тебя. Узнай
+more about that dagger if you	больше об этом кинжале, если
+really want to possess it...	правда хочешь им владеть...
+You don't know anything	Ты ничего не знаешь
+about the Executioner. Learn	об Executioner. Узнай
+more about that sword before	больше об этом мече, прежде чем
+you consider asking me to	думать просить меня
+forge that monstrocity.	выковать это чудовище.
+Then bring all	Тогда принеси все
+the items I require	нужные мне предметы,
+when you are ready.	когда будешь готов.
+So you think you're	Значит, ты считаешь, что
+ready. Now, which sword	готов. Так какой меч
+did you want me to craft?	ты хотел, чтобы я сделал?
+Mysteltainn. Hm.	Mysteltainn. Хм.
+Let me make sure	Дай проверю,
+that you brought	принёс ли ты
+create this sword...	создать этот меч...
+Well, well.	Ну-ну.
+to bring ^0099FF1 Young Twig^000000,	принести ^0099FF1 Young Twig^000000,
+the embodiment of the	воплощение той
+Mysteltainn twig used to^FFFFFF ^000000 kill Baldur. Hurry and bring it...	веточки Mysteltainn, которой^FFFFFF ^000000 убили Baldur. Скорее неси...
+Hm. You forgot to bring	Хм. Ты забыл принести
+^0099FF1 Loki's Whispers^000000. We need	^0099FF1 Loki's Whispers^000000. Он нужен,
+that to imbue the sword with	чтобы наполнить меч
+immense, evil power. Go and	огромной злой силой. Иди
+find that as quickly as you can! ^FFFFFF ^000000	найди его как можно скорее! ^FFFFFF ^000000
+bring ^0099FF1 Mother's Nightmare^000000	принести ^0099FF1 Mother's Nightmare^000000,
+to instill the power of misery	чтобы вложить в клинок силу горя
+and grave portent to this blade... ^FFFFFF ^000000	и зловещего предзнаменования... ^FFFFFF ^000000
+bring ^0099FF1 Foolishness	принести ^0099FF1 Foolishness
+of the Blind^000000 to instill the	of the Blind^000000, чтобы вложить
+energy of tragic regret into	энергию трагического раскаяния в
+the curse imbued into the blade... ^FFFFFF ^000000	проклятие клинка... ^FFFFFF ^000000
+You have everything	У тебя есть всё,
+I require to forge the	что мне нужно, чтобы выковать
+Mysteltainn, but you must	Mysteltainn, но ты должен
+still prove yourself capable	ещё доказать, что способен
+of wielding it. Bring ^0099FF1 Emperium^000000 and I will recognize your worth.	им владеть. Принеси ^0099FF1 Emperium^000000 — и я признаю твоё достоинство.
+Well done, adventurer.	Молодец, искатель приключений.
+All seems to be in readiness.	Кажется, всё готово.
+Give me a minute to summon	Дай мне минутку, чтобы призвать
+the dark power to forge the	тёмную силу и выковать
+forbidden sword, Mysteltainn.	запретный меч Mysteltainn.
+I... I never thought	Я... Я никогда не думал,
+I would ever see this	что снова увижу этот
+sword again. Take it,	меч. Бери его,
+quickly! I d-don't want	быстрее! Я н-не хочу
+to touch it if I can avoid it.	к нему прикасаться без нужды.
+Be very careful.	Будь очень осторожен.
+Don't let yourself	Не дай
+be consumed by the	силе этого меча
+power of that sword!	поглотить тебя!
+By all means, resist	Что бы ни случилось, сопротивляйся
+Mysteltainn's tragic curse!	трагическому проклятию Mysteltainn!
+Hm. If you truly want	Хм. Если правда хочешь
+Mysteltainn, I advise you	Mysteltainn, советую
+to learn more about it. You	узнать о нём больше. Ты
+must know the risks involved	должен знать риски, которые несёт
+in wielding that sort of power... ^FFFFFF ^000000	обладание такой силой... ^FFFFFF ^000000
+You want to me	Ты хочешь, чтобы я
+to forge Grimtooth.	выковал Grimtooth.
+First, let me check	Сначала проверю,
+if you brought all	принёс ли ты все
+the items I require.	нужные мне предметы.
+^0099FF100 Ogre Teeth^000000 to	^0099FF100 Ogre Tooth^000000, чтобы
+create a blade that can	создать клинок, способный
+withstand the might of the	выдержать мощь
+Grimtooth's curse magic.	магии проклятия Grimtooth.
+Go and bring them soon.	Иди и скорее принеси их.
+In order to place	Чтобы наложить
+the curse that grants	проклятие, которое даёт
+the Grimtooth its immense	Grimtooth его огромную
+power, I need you to bring	силу, мне нужно, чтобы ты принёс
+^0099FF5 Cursed Rubies^000000. Hurry	^0099FF5 Cursed Ruby^000000. Поторопись
+and bring them to me soon.	и скорее принеси их мне.
+^0099FF10 Blades of Darkness^000000	^0099FF10 Blade of Darkness^000000,
+in order to for me to forge	чтобы я мог выковать
+the Grimtooth. Bring those	Grimtooth. Принеси их
+here as soon as you can.	сюда как можно скорее.
+Hm. You almost have	Хм. У тебя почти
+everything ready, but	всё готово, но
+I'll need ^0099FF1 Broken Sword	мне понадобится ^0099FF1 Broken Sword
+Handle^000000 in order to forge	Handle^000000, чтобы выковать
+the Grimtooth. Hurry and	Grimtooth. Скорее
+bring me one of those...	принеси мне один...
+to create the sword, but I won't forge it until you prove that you	чтобы создать меч, но я не выкую его, пока ты не докажешь, что
+are capable of controlling its	способен управлять его
+power. Bring me 1 Emperium	силой. Принеси мне 1 Emperium
+as proof of your worthiness.	как доказательство своего достоинства.
+come fully prepared.	пришёл полностью подготовленным.
+Perhaps you have grave	Возможно, тебе крайне
+need of Grimtooth's power.	нужна сила Grimtooth.
+Give me a moment as I forge	Дай мне миг, пока я кую
+this accursed sword for you...	для тебя этот проклятый меч...
+There, it's finished!	Вот, готово!
+Now hurry and take it!	А теперь скорее забирай!
+I, I don't want to handle	Я, я не хочу держать
+the Grimtooth longer than	Grimtooth дольше, чем
+I have to! You'll understand	нужно! Ты поймёшь
+soon enough once you use it...	достаточно скоро, когда им воспользуешься...
+I know that you might	Знаю, возможно,
+have good intentions for	у тебя добрые намерения насчёт
+Grimtooth's power, but do	силы Grimtooth, но
+not overestimate yourself!	не переоценивай себя!
+Always be wary of Grimtooth,	Всегда остерегайся Grimtooth
+and don't let it eat your soul!	и не дай ему съесть твою душу!
+Hm. I can't even consider	Хм. Я даже не могу думать
+forging Grimtooth for you	о том, чтобы ковать тебе Grimtooth,
+when you know so very little	когда ты так мало о нём
+about it. You better learn more	знаешь. Лучше узнай больше
+about that sword before you	об этом мече, прежде чем
+ask me about it again.	спрашивать меня снова.
+The Executioner sword.	Меч Executioner.
+Let me see if you've come	Посмотрим, пришёл ли ты
+prepared to wield that blade	готовым владеть этим клинком
+with your own two hands...	собственными руками...
+Hm. In order for me	Хм. Чтобы я
+to forge the Executioner,	выковал Executioner,
+I need you to bring me	тебе нужно принести мне
+^0099FF2 Executioner's Gloves^000000.	^0099FF2 Executioner's Gloves^000000.
+In order to craft the	Чтобы сделать
+blade, I need at least	клинок, мне нужно как минимум
+^0099FF10 Bloody Edges^000000. Find	^0099FF10 Bloody Edge^000000. Найди
+those as quickly as you	их как можно скорее
+can and bring them to me.	и принеси мне.
+In order to enchant	Чтобы зачаровать
+the Executioner with	Executioner его
+its dark power, I will	тёмной силой, мне
+need you to bring me	нужно, чтобы ты принёс
+Go, hurry and get them!	Иди, скорее достань их!
+Hm. You've forgotten to	Хм. Ты забыл
+bring me ^0099FF50 Amulets^000000. I need	принести ^0099FF50 Amulet^000000. Они нужны,
+those in order to imbue the	чтобы вложить
+incredible energies that	невероятную энергию, которая
+give the Executioner its	даёт Executioner его
+monstrous strength...	чудовищную силу...
+to forge the Executioner, but	чтобы выковать Executioner, но
+I'm still unsure of whether you	я всё ещё не уверен, способен ли ты
+are capable of handling its	справиться с его
+power. My fears will be allayed	силой. Мои опасения развеются,
+if you bring ^0099FF1 Emperium^000000.	если принесёшь ^0099FF1 Emperium^000000.
+Great, I see that you've	Отлично, вижу, ты
+prepared everything that	подготовил всё, что
+I asked. Give me a moment	я просил. Дай мне миг,
+while I summon the dark	пока я призову тёмные
+forces required to forge	силы, нужные, чтобы выковать
+the Executioner...	Executioner...
+since I've seen this	с тех пор как я видел этот
+terrifying sword. Now	ужасный меч. А теперь
+take it! Be wary, and don't	бери его! Остерегайся и не
+let its bloodlust consume you!	дай его жажде крови тебя поглотить!
+Hmpf. I don't think	Хмф. Не думаю, что
+you understand enough	ты достаточно понимаешь
+about the Executioner to	Executioner, чтобы
+ask me to forge it. You better	просить меня выковать его. Лучше
+learn more about that accursed	узнай больше об этом проклятом
+sword if you really want it...	мече, если правда его хочешь...
+Well then, come	Что ж, тогда
+back when you know	возвращайся, когда будешь знать,
+exactly what you want	чего именно хочешь
+from me, adventurer.	от меня, искатель приключений.
+receive visitors. Why don't	принимаю гостей. Почему бы
+you relax and chat for a while?	тебе не отдохнуть и не поговорить немного?
+What are you doing out	Что вы делаете здесь,
+here in this secluded	в этой уединённой
+area? You don't have	местности? Вам же
+to work here, do you?	не нужно здесь работать?
+Well, just managing this	Ну, одного ухода за этим
+summer house gets me	летним домом мне
+enough income to get by.	хватает, чтобы жить.
+Ah, I also craft various	А, ещё я делаю разные
+things as sort of a hobby.	вещи, так сказать, для души.
+Yeap, when I was younger,	Ага, в молодости
+I had my own forge in town.	у меня была своя кузница в городе.
+It was a good family business,	Это было хорошее семейное дело,
+and all of my siblings ended up	и все мои братья в итоге
+making wares for town lords	делали изделия для городских господ
+and even the royal family.	и даже для королевской семьи.
+But then, the accident	Но потом случился
+happened, and we had	тот несчастный случай, и нам
+to close shop. Well, that's	пришлось закрыть дело. Что ж,
+my story. Not a very happy	вот моя история. Не очень счастливая,
+one, I gu ess, but otherwise	наверное, но в целом
+I've lived a long, good life.	я прожил долгую, хорошую жизнь.
+Now what exactly	А что именно
+Are you just exploring	Вы просто путешествуете
+the land, or are you	по краю, или
+hunting monsters, or...?	охотитесь на монстров, или...?
+I was led here by	Меня привела сюда
+this thing. It's called	эта вещь. Она называется
+the Seal of Muriniel.	Seal of Muriniel.
+Oh... Oh my.	О... Ох.
+Let me see that.	Дайте-ка взгляну.
+Oh, yes. This is the	О, да. Это
+real thing. So... It's	настоящая вещь. Значит... Она
+finally found me. Well,	наконец меня нашла. Что ж,
+I guess I'm at your service.	полагаю, я к вашим услугам.
+My name is Walker, and	Меня зовут Walker, и
+my brothers and I were the 3	мы с братьями были 3
+most talented blacksmiths	самыми талантливыми кузнецами
+in Juno. Seeing as you've	в Juno. Раз вас
+been chosen by fate, we'll all	избрала судьба, мы все
+help you obtain a doomed sword.	поможем вам добыть проклятый меч.
+First of all, the doomed	Прежде всего, проклятые
+swords are sealed in magic	мечи запечатаны в магических
+scrolls as pentagrams. When	свитках в виде пентаграмм. Когда
+their true owners appear, they	появляются их истинные владельцы, их
+can be released by using	можно освободить с помощью
+Muriniel's Seal.	Muriniel's Seal.
+Now, for my part in unsealing	Чтобы выполнить свою часть снятия печати
+the doomed swords, I'll need	с проклятых мечей, мне понадобятся
+the highest quality materials.	материалы высочайшего качества.
+Give me a few minutes and	Дайте мне несколько минут, и
+I'll let you know what you	я скажу, что вам
+need to bring to me.	нужно мне принести.
+Now, I should let you	Должен вас предупредить,
+know that I can only form	что я могу образовать
+a portion of the pentagram	лишь часть
+that will release one of the	пентаграммы, которая освободит
+doomed swords. You need my	один из проклятых мечей. Вам нужна
+brothers' help to complete it.	помощь моих братьев, чтобы её завершить.
+Once the pentagram	Когда пентаграмма
+is complete and activated,	будет завершена и активирована,
+you will unseal the doomed	вы освободите проклятый
+sword that is best suited to	меч, который лучше всего вам
+you. I'm sorry, but I have no	подходит. Извините, но я никак
+way to predict what it may be.	не могу предсказать, какой именно.
+For now, you must take	Пока что вы должны сделать
+the first step and bring	первый шаг и принести
+me the following items.	мне следующие предметы.
+Make sure to take note	Непременно запомните,
+of what I will require...	что мне понадобится...
+Ah, very good.	А, очень хорошо.
+everything I need.	всё, что мне нужно.
+Now, please wait for	А теперь, пожалуйста, подождите
+a moment while I finish	немного, пока я закончу
+the preparations...	приготовления...
+Hmm...? You still	Хм...? Вы всё ещё
+haven't brought me	не принесли мне
+begin the doomed sword	начать пентаграмму
+pentagram. Let me remind you	проклятого меча. Напомню,
+which materials to get for me.	какие материалы мне достать.
+I managed to finish this	Я справился с этим
+sooner than I expected since	быстрее, чем ожидал, потому что
+you gave me materials of	вы дали мне материалы
+exceptionally good quality.	исключительного качества.
+Back when I was 15, my other	Когда мне было 15, моих двух
+two brothers were taught by	братьев и меня научили
+Dwarves to create the pentragram that will release a doomed sword.	гномы создавать пентаграмму, которая освобождает проклятый меч.
+However, they taught each of us different parts of the pentagram.	Однако каждого из нас они научили разным частям пентаграммы.
+I guess the Dwarves split	Думаю, гномы разделили
+up our knowledge because	наши знания, потому что
+they wanted to prolong the	хотели оттянуть
+return of the Executioner	возвращение меча Executioner
+sword within our generation.	при нашем поколении.
+Originally, Executioner	Изначально Executioner
+was one of three swords	был одним из трёх мечей,
+that the Dwarves were	которые гномам
+ordered to forge for an evil	приказали выковать для злой
+organization in exchange	организации в обмен
+for their village's safety.	на безопасность их деревни.
+Despite their incredible	Несмотря на своё невероятное
+forging skills, the Dwarves	кузнечное мастерство, гномы
+had difficulty procuring the	с трудом добывали
+rare materials required to	редкие материалы, нужные, чтобы
+forge the weapons within	выковать оружие в течение
+the 15 day deadline.	15 дней.
+Desperate for help, the	В отчаянии
+Dwarves traveled to meet	гномы отправились к
+my father, a renown smith	моему отцу, известному в то время кузнецу
+and adventurer at the time. He	и искателю приключений. Он
