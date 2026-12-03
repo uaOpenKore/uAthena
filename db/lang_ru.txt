@@ -100857,3 +100857,303 @@ Because I am a little sensitive girl, how can I possibly get those things by mys
 So, please help me. Just bring 40 Huge Leafs to me, that will be enough to complete my special medicine!	Так что, пожалуйста, помоги мне. Просто принеси мне 40 Huge Leaf, этого хватит, чтобы завершить мои особые лекарства!
 Please bring it as soon as possible, people need my medicine.	Пожалуйста, принеси как можно скорее, людям нужны мои лекарства.
 -- Wallah --	-- Wallah --
+This mission is assigned by puppet master Woonute from Geffen.	Это задание от кукловода Woonute из Geffen.
+You know being a puppet master is kind of a hard job to satisfy people.	Знаешь, быть кукловодом — тяжёлая работа, людям сложно угодить.
+People can search and see so many different things on their own thesedays.	Нынче люди могут сами искать и видеть столько всего разного.
+Their expectations are getting high, I can't satisfy them anymore.	Их ожидания всё выше, я уже не могу им угодить.
+But if I can make new toy concepts, like living toys, it will be ground breaking.	Но если я придумаю новые игрушки, например живые, это будет прорыв.
+I heard that there are live dolls called Marionettes. Can you hunt 30 Marionettes for me? And also bring 30 Golden Hair, those will be great materials for the new toys.	Я слышал, что есть живые куклы — Marionette. Можешь добыть для меня 30 Marionette? А ещё принеси 30 Golden Hair, это будут отличные материалы для новых игрушек.
+-- Puppet Master Woonute --	-- Кукловод Woonute --
+This mission is assigned by an exterminator from Prontera.	Это задание от дезинсектора из Prontera.
+As the weather gets warmer, insects multiply more and more. It is already out of control.	Чем теплее погода, тем больше размножаются насекомые. Это уже вышло из-под контроля.
+People in Prontera cannot sleep because of all the bugs in their house.	Люди в Prontera не могут спать из-за всех этих насекомых в доме.
+So, please help us, hunt 30 Hunter Flies. Then the flies can be reduced slowly.	Так что, пожалуйста, помогите нам, добудьте 30 Hunter Fly. Тогда мух постепенно станет меньше.
+-- The Prontera exterminator --	-- Дезинсектор из Prontera --
+This mission is assigned by Cheese Dongja from Payon.	Это задание от Cheese Dongja из Payon.
+Have you heard about Munak?	Ты слышал о Munak?
+The ugly monster Munak is threatening people in Payon.	Уродливый монстр Munak угрожает людям в Payon.
+So we need brave adventurers like you!	Так что нам нужны храбрые искатели приключений, как ты!
+Please hunt 30 Munaks then Payon will be in peace.	Пожалуйста, добудь 30 Munak, и в Payon воцарится покой.
+- Payon Cheese Dongja -	- Payon, Cheese Dongja -
+This mission is assigned by a gem dealer, Ibraham from Morocc.	Это задание от торговца самоцветами Ibraham из Morocc.
+A small beautiful flower in the barren desert... What an incredible scene it would be!	Маленький красивый цветок посреди бесплодной пустыни... Какое невероятное было бы зрелище!
+Planting flowers can make the world green and it will be so pretty everywhere.	Посадка цветов делает мир зелёным, и везде станет так красиво.
+I plan to plant strong flowers in the Morocc desert so the soil gets better.	Я планирую посадить выносливые цветы в пустыне Morocc, чтобы почва стала лучше.
+I need 40 Maneater Blossom from Flora, I know Maneater Blossom is an ugly flower, but still it is a plant.	Мне нужно 40 Maneater Blossom с Flora. Знаю, Maneater Blossom — уродливый цветок, но всё же растение.
+I hope you can hunt Flora and get me 40 Maneater Blossoms. You are making the world green! Be proud!	Надеюсь, ты добудешь Flora и принесёшь мне 40 Maneater Blossom. Ты делаешь мир зелёным! Гордись!
+-- Morocc Ibraham --	-- Ibraham из Morocc --
+This mission is assigned by the Payon blacksmith Antonio.	Это задание от кузнеца из Payon по имени Antonio.
+Magic wand! Have you heard about it? It is an incredible wand!	Волшебная палочка! Слышал о такой? Невероятная палочка!
+If you say the magic words and swing the wand, it will make your wishes come true.	Если произнести волшебные слова и взмахнуть палочкой, она исполнит твои желания.
+So, I decided to make it by myself. Then I will be rich and powerful~! Haha!!	Так что я решил сделать её сам. Тогда я стану богатым и могущественным~! Ха-ха!!
+To make the wand, I need some special materials.	Чтобы сделать палочку, мне нужны особые материалы.
+Please bring me 30 Dokebi Horns and 30 Trunks. If you do so, I will lend you my magic wand once. Haha, good deal?	Пожалуйста, принеси мне 30 Dokebi Horn и 30 Trunk. Если принесёшь, я один раз одолжу тебе свою волшебную палочку. Ха-ха, выгодная сделка?
+-- Payon blacksmith Antonio --	-- Кузнец из Payon Antonio --
+- Eden Group can read -	- Eden Group может читать -
+- Since the client has moved -	- Поскольку заказчик переехал -
+- to another place, -	- в другое место, -
+- the application form has been removed. -	- заявка снята. -
+You have quests in progress.	У тебя есть незавершённые задания.
+Do you want to turn them in?	Хочешь их сдать?
+- Choose where you -	- Выбери, где хочешь -
+- would like to hunt. -	- охотиться. -
+Sphinx Dungeon	Sphinx Dungeon
+Glast Heim	Glast Heim
+Juno Area	Окрестности Juno
+Localized Islands	Отдалённые острова
+- related to the Sphinx Dungeon -	- по Sphinx Dungeon -
+Hunt Requiem	Охотиться на Requiem
+Hunt Marduk	Охотиться на Marduk
+Hunt Pasana	Охотиться на Pasana
+- related to Glast Heim -	- по Glast Heim -
+Hunt Dark Frame	Охотиться на Dark Frame
+Hunt Evil Druid	Охотиться на Evil Druid
+Hunt Wraith	Охотиться на Wraith
+Hunt Raydric Archer	Охотиться на Raydric Archer
+- related to the area -	- по местности -
+- around Juno. -	- вокруг Juno. -
+Hunt Grand Peco	Охотиться на Grand Peco
+Hunt Sleeper	Охотиться на Sleeper
+Hunt Goat	Охотиться на Goat
+Hunt Harpy	Охотиться на Harpy
+- related to the Clock Tower -	- по Clock Tower -
+Hunt Clock	Охотиться на Clock
+Hunt Punk	Охотиться на Punk
+Hunt Rideword	Охотиться на Rideword
+- related to the Localized Islands -	- по Отдалённым островам -
+Hunt Kikimora	Охотиться на Kikimora
+Hunt Miyabi Doll	Охотиться на Miyabi Doll
+Hunt Mi Gao	Охотиться на Mi Gao
+Hunt Headless Mule	Охотиться на Headless Mule
+Hunt Tamruan	Охотиться на Tamruan
+Gather Festival Masks for the Festival	Собрать праздничные маски для праздника
+Return here when you've finished the quest.	Возвращайся сюда, когда выполнишь задание.
+You have completed the quest.	Ты выполнил задание.
+Do you want to accept the quest?	Берёшь задание?
+You must be within level 86-90 to accept these missions.	Чтобы взять эти задания, твой уровень должен быть 86-90.
+^8B4513Clock Tower Dungeon^000000	^8B4513Подземелье Clock Tower^000000
+^8B4513Expansion Towns^000000	^8B4513Новые города^000000
+^8B4513Other Regions^000000	^8B4513Другие регионы^000000
+^0000FFDragon Tail^000000	^0000FFDragon Tail^000000
+^0000FFSpring Rabbit^000000	^0000FFSpring Rabbit^000000
+^0000FFPest^000000	^0000FFPest^000000
+^8B4513Clock Tower Dungeon^000000.	^8B4513Подземелье Clock Tower^000000.
+^0000FFBathory^000000	^0000FFBathory^000000
+^0000FFAlarm^000000	^0000FFAlarm^000000
+^0000FFBaba Yaga^000000	^0000FFBaba Yaga^000000
+^0000FFYao Jun^000000	^0000FFYao Jun^000000
+^0000FFFirelock Soldier^000000	^0000FFFirelock Soldier^000000
+^0000FFZipper Bear^000000	^0000FFZipper Bear^000000
+Here is a list of random requests to hunt monsters in other regions of Midgard.	Вот список случайных заказов на охоту на монстров в других регионах Midgard.
+^0000FFGround Petite^000000	^0000FFGround Petite^000000
+^0000FFRafflesia^000000	^0000FFRafflesia^000000
+^0000FFVenomous^000000	^0000FFVenomous^000000
+^0000FFPitman^000000	^0000FFPitman^000000
+^0000FFYellow Novus^000000	^0000FFYellow Novus^000000
+You must be within level 91-99 to accept these missions.	Чтобы взять эти задания, твой уровень должен быть 91-99.
+^8B4513Glast Heim^000000	^8B4513Glast Heim^000000
+^8B4513Rachel / Veins^000000	^8B4513Rachel / Veins^000000
+^8B4513Other regions^000000	^8B4513Другие регионы^000000
+^0000FFSolider^000000	^0000FFSolider^000000
+^0000FFFreezer^000000	^0000FFFreezer^000000
+^0000FFHeater^000000	^0000FFHeater^000000
+^8B4513Glast Heim^000000.	^8B4513Glast Heim^000000.
+^0000FFInjustice^000000	^0000FFInjustice^000000
+^0000FFRybio^000000	^0000FFRybio^000000
+^0000FFDark Priest^000000	^0000FFDark Priest^000000
+^8B4513Rachel / Veins^000000.	^8B4513Rachel / Veins^000000.
+^0000FFStapo^000000	^0000FFStapo^000000
+^0000FFRoween^000000	^0000FFRoween^000000
+^0000FFSiroma^000000	^0000FFSiroma^000000
+^8B4513Expansion Cities^000000.	^8B4513Новые города^000000.
+^0000FFShinobi^000000	^0000FFShinobi^000000
+^0000FFEvil Nymph^000000	^0000FFEvil Nymph^000000
+Other Regions.	Другие регионы.
+^0000FFDeviruchi^000000	^0000FFDeviruchi^000000
+^0000FFMineral^000000	^0000FFMineral^000000
+^0000FFKaho^000000	^0000FFKaho^000000
+^0000FFNeraid^000000	^0000FFNeraid^000000
+^0000FFDisguise^000000	^0000FFDisguise^000000
+^FF0000-Warning Message-	^FF0000-Предупреждение-
+- Wait for a minute !! -	- Подожди минутку !! -
+- Not able to receive items. -	- Невозможно получить предметы. -
+- Reduce the weight of body -	- Уменьши вес ноши -
+- Please try again. -^000000	- Попробуй ещё раз. -^000000
+Show me proof that you're part of the Eden Group or I have no business with you.	Покажи доказательство, что ты из Eden Group, или мне с тобой не о чем говорить.
+I'm giving requests to base level ^FF0000100 - 110^000000 adventurers.	Я даю заказы искателям приключений базового уровня ^FF0000100 - 110^000000.
+You're not a mature enough adventurer. You should be at least base level 99 (job 70). So basically at least a third class.	Ты ещё недостаточно зрелый искатель приключений. Нужен как минимум базовый уровень 99 (профессия 70). То есть как минимум третья профессия.
+The request is from ^FF0000somewhere else^000000 other than Midgard.	Заказ поступил ^FF0000откуда-то^000000 за пределами Midgard.
+Adventurers!	Искатели приключений!
+I've recently received several requests from clients that need the help of Adventurers just like yourself.	Недавно я получил несколько заказов от клиентов, которым нужна помощь таких искателей приключений, как ты.
+I like requests!	Я люблю заказы!
+A boring quest... No thanks!	Скучное задание... Нет, спасибо!
+You know that harder requests yield better rewards right?	Ты же знаешь, что более сложные заказы дают лучшие награды, да?
+Actually, I can't just accept just any schmo off the street. My Master hates indecisive people.	На самом деле я не могу брать любого олуха с улицы. Мой Мастер ненавидит нерешительных.
+Who's your master?	Кто твой мастер?
+I am not indecisive!	Я не нерешительный!
+That person standing next to me is my master... He came back after long journey of practice.	Тот, кто стоит рядом со мной, — мой мастер... Он вернулся из долгого путешествия для тренировок.
+I understand you might\twonder why a Sura wants an Archbishop as a teacher...	Я понимаю, ты, возможно,
+You think you're a veteran just because you've become a third class...	Думаешь, что стал ветераном только потому, что достиг третьей профессии...
+I know you're not exactly a novice but my Master thinks you're no different from one. In my opinion, You are a great adventurer!	Знаю, ты не совсем новичок, но мой Мастер думает, что ты ничем от него не отличаешься. По-моему, ты отличный искатель приключений!
+We need adventurers that are willing to help. Will you help us?	Нам нужны искатели приключений, готовые помочь. Ты поможешь нам?
+Ok, I'll help.	Ладно, помогу.
+I have no interest in helping you.	Меня не интересует помогать вам.
+How do you know without doing it.	Откуда знать, не попробовав.
+That is what an Adventurer does!	Именно так и поступает искатель приключений!
+I would like to know if you are capable of doing a request. Let me see...	Хочу узнать, способен ли ты выполнить заказ. Посмотрим...
+Collect 50 ^ff0000Brigan.^000000 It is a simple and complicated test.	Собери 50 ^ff0000Brigan.^000000 Это простое и одновременно сложное испытание.
+It is easy to find from monsters at Turtle Island or at Glastheim.	Их легко добыть с монстров на Turtle Island или в Glastheim.
+Lets do the real request after clearing the simple one.	Настоящим заказом займёмся, когда справишься с простым.
+Did you bring all the Brigans I asked for?	Ты принёс все Brigan, которые я просил?
+I do not need to count one by one. This request is for selecting the best adventurer.	Считать по одному не нужно. Этот заказ для отбора лучшего искателя приключений.
+Don't be upset because Master is ultimately responsible if an Adventurer gets injured during a request.	Не расстраивайся: в конце концов Мастер отвечает, если искатель приключений получит ранения во время заказа.
+Master decided that adventurer's safety is important because lots of new requests are dangerous.	Мастер решил, что безопасность искателя приключений важна, потому что многие новые заказы опасны.
+I hope you didn't peek. The Assessment for your capability of standard requests is almost done.	Надеюсь, ты не подглядывал. Оценка твоей способности к стандартным заказам почти завершена.
+No time to make ^ff0000The badge of advanced Eden Group.^000000	Нет времени делать ^ff0000Значок высшей Eden Group.^000000
+^ff0000Time is money novice!^000000	^ff0000Время — деньги, новичок!^000000
+I think that's what a true master would sound like right?	Думаю, именно так должен звучать настоящий мастер, правда?
+Haven't found 50 Brigan yet? Master says that it's such a simple task...	Ещё не нашёл 50 Brigan? Мастер говорит, что это такое простое задание...
+Please hurry up! We need a real adventurer to perform the request.	Пожалуйста, поторопись! Нам нужен настоящий искатель приключений для заказа.
+Wait a minute. I am making a request list. I just do not know which one I have to give to you. I am a good man.	Подожди минутку. Я составляю список заказов. Просто не знаю, какой тебе дать. Я хороший человек.
+The request list is ready. Do you want to start?	Список заказов готов. Хочешь начать?
+Inquire regards	Расспросить о заказах
+Show kindness pass	Пропуск доброты
+You don't need to take all requests at once. Choose a request area that suits your particular skills. One that enables you to perform the request and enjoy the trip at the same time.	Не нужно брать все заказы сразу. Выбери направление, которое подходит к твоим умениям, чтобы и выполнить заказ, и насладиться путешествием.
+Glastheim related request	Заказы по Glastheim
+Ash Vacuum related request	Заказы по Ash Vacuum
+Ice Dungeon related request	Заказы по Ice Dungeon
+Magma Dungeon related request	Заказы по Magma Dungeon
+Other requests	Другие заказы
+Here are the requests from the Glastheim area.	Вот заказы из местности Glastheim.
+Carat Hunting	Охота на Carat
+Arclouse Hunting	Охота на Arclouse
+Anolian Hunting	Охота на Anolian
+Sting Hunting	Охота на Sting
+Majoruros Hunting	Охота на Majoruros
+You just finished a request. It is important that you rest for a while. There will always be a requests waiting for you.	Ты только что выполнил заказ. Важно немного отдохнуть. Заказы тебя всегда будут ждать.
+This request is to clear ^0000FF30^000000 ^FF0000Carat^000000 inside of Glastheim castle's first floor.	Этот заказ — уничтожить ^0000FF30^000000 ^FF0000Carat^000000 на первом этаже замка Glastheim.
+Please inform me when you've completed the request.	Пожалуйста, сообщи мне, когда выполнишь заказ.
+Visiting to scary old castle must be tough. I am sure it would be a good experience for me someday.	Ходить в страшный старый замок, наверное, тяжело. Уверен, когда-нибудь и мне это будет полезным опытом.
+This request is from a merchant from Morocc who is somehow losing business from these monsters in Glastheim.	Этот заказ от торговца из Morocc, который почему-то теряет прибыль из-за этих монстров в Glastheim.
+Eden Group is aware that this is not a great reason but a request is a request. So please clear ^FF000030 Carat^000000 monsters inside of Glastheim castle.	Eden Group понимает, что причина так себе, но заказ есть заказ. Так что, пожалуйста, уничтожь ^FF000030 Carat^000000 в замке Glastheim.
+You just finished a request. Please take a rest. There will always be a request for you.	Ты только что выполнил заказ. Пожалуйста, отдохни. Заказ для тебя всегда найдётся.
+Do you know there are beans used as food here in Midgard? When an Arclouse rolls, it resembles a bean.	Ты знаешь, что в Midgard едят бобы? Когда Arclouse катится, он похож на боб.
+Eden Group Headquarters wants to investigate the Arclouse as a possible mascot.	Штаб Eden Group хочет рассмотреть Arclouse как возможный талисман.
+That is too bad. It was an interesting request.	Жаль. Это был интересный заказ.
+A monk is on a pilgrimage and seeks protection against some alligator-like creatures.	Монах в паломничестве ищет защиты от каких-то похожих на аллигаторов существ.
+Anyways, this request is to clear out Anolians in underground waterway to make way for a safe pilgrimage.	Как бы там ни было, этот заказ — уничтожить Anolian в подземных водостоках, чтобы паломничество было безопасным.
+You fared well with this request.	Ты хорошо справился с этим заказом.
+Glastheim seems to be a good sacred place not only to adventurers but also to monks. I have no idea what really attracts them there.	Похоже, Glastheim — хорошее святое место не только для искателей приключений, но и для монахов. Понятия не имею, что их туда на самом деле влечёт.
+A Pilgrimage from the monastery to the underground waterway is a journey. The request is to clear ^FF000030 Anolian^000000 in the Glastheim sewer for a safe pilgrimage.	Паломничество из монастыря к подземным водостокам — целое путешествие. Заказ — уничтожить ^FF000030 Anolian^000000 в канализации Glastheim для безопасного паломничества.
+There are many Sting monsters in the underground waterway and underground cave so it will be easy to clear.	В подземных водостоках и подземной пещере много монстров Sting, так что уничтожить их будет легко.
+The request is to clear ^FF000030 Sting^000000 in underground waterway and underground cave for a safe pilgrimage.	Заказ — уничтожить ^FF000030 Sting^000000 в подземных водостоках и подземной пещере для безопасного паломничества.
+Visiting to filthy and smelly underground must be tough. It would be a good experience for you.	Ходить по грязному и вонючему подземелью, наверное, тяжело. Это будет тебе полезным опытом.
+Have you heard about a monk's pilgrimage? There are so many Stings in the underground waterway and cave so they disturb the peaceful monks.	Ты слышал о паломничестве монахов? В подземных водостоках и пещере столько Sting, что они мешают мирным монахам.
+Master accepted this request because he respects those monks. The request is to clear ^FF000030 Sting^000000 monsters in underground waterway for a safe pilgrimage.	Мастер взял этот заказ, потому что уважает этих монахов. Заказ — уничтожить ^FF000030 Sting^000000 в подземных водостоках для безопасного паломничества.
+You just finished a request. Adventure is important but taking a rest is important too. Pilgrimage will be continued so there will be another request again.	Ты только что выполнил заказ. Приключения важны, но и отдых тоже. Паломничество продолжится, так что будет и новый заказ.
+I wonder what the reason is behind these monk pilgrimages and why they keep doing it... There must be a hidden reason.	Интересно, в чём причина этих монашеских паломничеств и почему они их не прекращают... Наверное, есть скрытая причина.
+I used to take care of the request but I am worried. The request is to clear ^FF000030 Majoruros^000000 from the 2nd floor of the underground cave.	Раньше я сам брался за заказы, но я волнуюсь. Заказ — уничтожить ^FF000030 Majoruros^000000 на 2-м этаже подземной пещеры.
+Visiting for a long pilgrimage must be tiring.	Долгое паломничество, наверное, изматывает.
+The monk's pilgrimage destination is on the 2nd floor of the Glastheim castle underground cave. It is not an easy journey but will be a good experience.	Цель паломничества монахов — 2-й этаж подземной пещеры замка Glastheim. Путь нелёгкий, но будет полезным опытом.
+Majoururos is not easy to hunt so be careful. The request is to clear ^FF000030 Majoruros^000000 in the underground cave second floor.	На Majoururos нелегко охотиться, так что осторожно. Заказ — уничтожить ^FF000030 Majoruros^000000 на втором этаже подземной пещеры.
+There are many requests coming through from the Midgard Expedition.	От Экспедиции Midgard поступает много заказов.
+Trauma	Травма
+You just finished a request. Adventure is important but taking a rest is important too. Please take a rest. There will always be a request for you.	Ты только что выполнил заказ. Приключения важны, но и отдых тоже. Пожалуйста, отдохни. Заказ для тебя всегда найдётся.
+Outbound space is mysterious.. Monsters are unique.	Внешнее пространство таинственно.. Монстры там необычные.
+This is an unusual request. Please clear ^FF000030 Pinguicula^000000.	Это необычный заказ. Пожалуйста, уничтожь ^FF000030 Pinguicula^000000.
+Visiting the Ash Vacuum must be tough.	Ходить в Ash Vacuum, наверное, тяжело.
+Pinguicula is one of the first monsters that adventurers encounter when they step into the Ash Vacuum. They expect us to reduce monsters around the Expedition Camp.	Pinguicula — один из первых монстров, которых встречают искатели приключений, ступив в Ash Vacuum. От нас ждут, что мы уменьшим количество монстров вокруг Лагеря экспедиции.
+It is natural to have more accidents with new monsters. It is a common request. Please clear ^FF000030 Pinguicula^000000.	С новыми монстрами несчастных случаев естественно больше. Это обычный заказ. Пожалуйста, уничтожь ^FF000030 Pinguicula^000000.
+You just finished a request. Adventure is important but taking a rest is important too. Please take a rest. This request is not worth working so hard.	Ты только что выполнил заказ. Приключения важны, но и отдых тоже. Пожалуйста, отдохни. Этот заказ не стоит того, чтобы так стараться.
+This is a strange request and a strange reason but we should accept it anyway.	Это странный заказ со странной причиной, но мы всё равно должны его взять.
+Please clear ^FF000030 Luciola Vespa^000000.	Пожалуйста, уничтожь ^FF000030 Luciola Vespa^000000.
+It must be very tough to do such a strange request.	Выполнять такой странный заказ, наверное, очень тяжело.
+This is a very personal request. It is unusual but this request is from an adventurer who is friendly with Rohtert.. It is requested by Pretty Boy. Why did he write this?	Это очень личный заказ. Необычный, но он от искателя приключений, который дружит с Rohtert.. Заказал Pretty Boy. Зачем он это написал?
+It is too personal that he got stung by a bee when he was young. It traumatized him so he can't travel to Ash Vacuum.	Слишком личное: в детстве его ужалила пчела. Это его травмировало, так что он не может путешествовать в Ash Vacuum.
+Gelkah is staring at Rohtert.	Gelkah пялится на Rohtert.
+This seems to be a request for increased travelers to the new world. Please clear ^FF000030 Luciola Vespa^000000.	Похоже, это заказ, чтобы больше путешественников шли в новый мир. Пожалуйста, уничтожь ^FF000030 Luciola Vespa^000000.
+There are many request near or in the Ice Dungeon in Rachel.	Много заказов у Ice Dungeon в Rachel или в нём самом.
+Desert Wolf Hunting	Охота на Desert Wolf
+Snowier Hunting	Охота на Snowier
+Ice Titans...	Ice Titan...
+Have you read old books? That is about an adventurer who was fighting with big wolves and it ended up with a friendship. It's called Samba's with Wolves.	Ты читал старые книги? Там про искателя приключений, который сражался с большими волками, а закончилось всё дружбой. Называется «Самба с волками».
+A novel is a novel. Please clear ^FF000030 Desert Wolf^000000 near the entrance to the Ice dungeon in Rachel.	Роман есть роман. Пожалуйста, уничтожь ^FF000030 Desert Wolf^000000 у входа в Ice dungeon в Rachel.
+Wasn't that cute?	Разве не мило?
+The Ice cave is directly north of Rachel. The problem is that the Wolves frighten tourists when they are heading to see the Ice cave.	Ледяная пещера — прямо к северу от Rachel. Беда в том, что волки пугают туристов, которые идут посмотреть на Ледяную пещеру.
+It would be fun if we can talk and samba with wolves! Please clear ^FF000030 Desert Wolf^000000 near Ice dungeon.	Было бы весело говорить и танцевать самбу с волками! Пожалуйста, уничтожь ^FF000030 Desert Wolf^000000 у Ice dungeon.
+Rough breath, insecure eyes, freezing cold.. It is not easy request so get yourself warm.	Тяжёлое дыхание, тревожные глаза, лютый холод.. Заказ нелёгкий, так что согрейся.
+Visiting the freezing ice dungeon must be tough.	Ходить в морозное Ice dungeon, наверное, тяжело.
+People who have been to ice dungeon say there are noisy monsters disturbing their visits. Please clear them if you can put up with it.	Те, кто бывал в Ice dungeon, говорят, что там шумные монстры мешают посетителям. Пожалуйста, уничтожь их, если сможешь это вытерпеть.
+Please clear ^FF000030 Ice Titan^000000 at the Ice cave.	Пожалуйста, уничтожь ^FF000030 Ice Titan^000000 в Ледяной пещере.
+Visiting that cold dark cave must be tough.	Ходить в ту холодную тёмную пещеру, наверное, тяжело.
+Have you been to Ice cave north of Rachel? There are monsters called as Ice Titans deep in the dungeon. Scholars want to determine if they are golems or not.	Ты бывал в Ледяной пещере к северу от Rachel? Глубоко в подземелье есть монстры, которых называют Ice Titan. Учёные хотят выяснить, големы ли это.
+The request is to reduce the number of them for the scholar's safety. Please clear ^FF000030 Ice Titan^000000 at the Ice cave.	Заказ — уменьшить их количество ради безопасности учёных. Пожалуйста, уничтожь ^FF000030 Ice Titan^000000 в Ледяной пещере.
+There is a request for monster hunts in Magma Dungeon. ^DA26DAPretty girl wanderer^000000 is requesting this from Comodo.	Есть заказ на охоту на монстров в Magma Dungeon. Его присылает из Comodo ^DA26DAКрасивая девушка-странница^000000.
+Nightmare Terror Hunting	Охота на Nightmare Terror
+Deleter Hunting	Охота на Deleter
+You just finished a request. Thanks for keeping memory.. but You should take a rest.	Ты только что выполнил заказ. Спасибо, что бережёшь воспоминания.. но тебе следует отдохнуть.
+The memory of a girl is important ! Please clear ^FF000030 Nightmare Terror^000000.	Воспоминания девушки важны! Пожалуйста, уничтожь ^FF000030 Nightmare Terror^000000.
+Consider the memory of others. There is stil abeauty in the world. It would be a good experience for you.	Считайся с воспоминаниями других. В мире ещё есть красота. Это будет тебе полезным опытом.
+This request is from a client that is sad because the magma dungeon is full of monsters when she came back to return after breaking up with her lover. Apparently, she spent a lot of time with him there and wants some peace.	Этот заказ от клиентки, которая расстроена, потому что Magma Dungeon переполнено монстрами, когда она вернулась туда после расставания с возлюбленным. Похоже, она провела там с ним много времени и хочет немного покоя.
+The memory of a girl is important! Please clear ^FF000030 Nightmare Terror^000000.	Воспоминания девушки важны! Пожалуйста, уничтожь ^FF000030 Nightmare Terror^000000.
+You just finished a request. Did you take enough time to cool down? Take enough rest.	Ты только что выполнил заказ. Ты успел остыть? Как следует отдохни.
+Eden Group protects love, justice and Midgard! hurrah!	Eden Group защищает любовь, справедливость и Midgard! Ура!
+It would be a good memory.	Это будет хорошее воспоминание.
+Here is a list of other requests from all over Midgard.	Вот список других заказов со всего Midgard.
+Loli Ruri Hunting - Niflheim	Охота на Loli Ruri - Niflheim
+Medusa Hunting - Comodo	Охота на Medusa - Comodo
+Anubis Hunting - Sphinx	Охота на Anubis - Sphinx
+I think you should rest a bit. Even adventurers need their rest right?	Думаю, тебе стоит немного отдохнуть. Даже искателям приключений нужен отдых, правда?
+Eden Group is planning to send a notice that unmature adventurers are not sent to night time requests because it is too dangerous.	Eden Group планирует разослать уведомление, что неопытных искателей приключений не будут отправлять на ночные заказы, потому что это слишком опасно.
+I wonder why they are scheming this kind of ^FF0000nonsense^000000... makes me wonder if they even know anything about adventuring.	Интересно, зачем они выдумывают такую ^FF0000чепуху^000000... аж сомневаюсь, знают ли они вообще что-то о приключениях.
+We should accept this simple request before we start getting even more nonsense ones. Please clear ^FF000030 Loli Ruri^000000 in Niflheim.	Возьмём этот простой заказ, пока не начались ещё более бессмысленные. Пожалуйста, уничтожь ^FF000030 Loli Ruri^000000 в Niflheim.
+Are you mentally wounded? I am happy that you're back safely.	Ты ранен духом? Я рад, что ты вернулся невредимым.
+A secret society requested the protection of the Eden Group from the Loli Ruris because they believe that they have mental powers.	Тайное общество попросило Eden Group защитить его от Loli Ruri, потому что считает, что у тех есть ментальные силы.
+They said that they would heal Eden Group adventurers who are exhausted in exchange for the request but we're not sure they'll follow through.	Они сказали, что взамен будут лечить измождённых искателей приключений Eden Group, но мы не уверены, что они сдержат слово.
+We should accept the simple request anyways. Please clear ^FF000030 Loli Ruri^000000 in Niflheim.	Как бы там ни было, возьмём простой заказ. Пожалуйста, уничтожь ^FF000030 Loli Ruri^000000 в Niflheim.
+Adventure is important but taking a rest is important too.	Приключения важны, но и отдых тоже.
+I do not know why master likes this kind of request. He also used to say any request is a good request for an adventurer...	Не знаю, почему мастеру нравятся такие заказы. Он ещё говорил, что для искателя приключений любой заказ — хороший...
+Please clear ^FF000030 Medusa^000000 in the western cave of Comodo.	Пожалуйста, уничтожь ^FF000030 Medusa^000000 в западной пещере Comodo.
+How is Comodo beach? Take a look around instead of paying too much attention to the request.	Как тебе пляж Comodo? Осмотрись, вместо того чтобы слишком сосредотачиваться на заказе.
+It will be a good experience for sure.	Это точно будет полезным опытом.
+This is a request from a hair designer in Alberta. He wants to know if the snakes on the Medusa's head are really snakes or fancy hair...	Это заказ от парикмахера из Alberta. Он хочет знать, змеи на голове Medusa — правда змеи или это причудливая причёска...
+Obviously they're snakes but who are we to stamp on this crazy guy's dreams right?	Очевидно, это змеи, но кто мы такие, чтобы топтать мечты этого безумца, правда?
+My master accepted this request simply because it was insane. Please clear ^FF000030 Medusa^000000 monster in the west cave of Comodo.	Мой мастер взял этот заказ просто потому, что он безумный. Пожалуйста, уничтожь ^FF000030 Medusa^000000 в западной пещере Comodo.
+The request from Sphinx is done. Please take a rest.	Заказ от Sphinx выполнен. Пожалуйста, отдохни.
+I shoud investigate about the client by myself but for now please clear ^FF000020 Anubis^000000 on the 4th floor of Sphinx dungeon.	Мне стоит самому разузнать о заказчике, а пока, пожалуйста, уничтожь ^FF000020 Anubis^000000 на 4-м этаже Sphinx dungeon.
+Sphinx dungeon is such a maze.	Sphinx dungeon — настоящий лабиринт.
+An anonymous client sent a request to help clear monsters in Sphinx dungeon because adventurers hardly visit Morocc anymore. The monsters seem to be running rampant there.	Анонимный заказчик попросил помочь уничтожить монстров в Sphinx dungeon, потому что искатели приключений почти не наведываются в Morocc. Похоже, монстры там разгулялись.
+Please clear ^FF000020 Anubis^000000 on the 4th floor of Sphinx dungeon.	Пожалуйста, уничтожь ^FF000020 Anubis^000000 на 4-м этаже Sphinx dungeon.
+We are so busy taking requests that need to be taken care of. It is my first time handling so much pressure.	Мы так заняты заказами, которыми нужно заниматься. Впервые я под таким давлением.
+I thought Eden Group was busy but I could not imagine it is this much. I should do more as an adventurer!	Я думал, что Eden Group занята, но не представлял, что настолько. Мне как искателю приключений нужно делать больше!
+I wish I could have a glass of fresh fruit juice...	Хотел бы я стакан свежего фруктового сока...
+Adventurers sometimes bring special things or trophies from where they visited for a request. It is very good!	Искатели приключений иногда приносят особые вещи или трофеи оттуда, где выполняли заказ. Это очень хорошо!
+Handling documents must be difficult. It's so much easier to just be out in the field.	Наверное, тяжело иметь дело с документами. Гораздо проще быть в поле.
+I will let you know if there is something good.	Я скажу тебе, если будет что-то хорошее.
+Are you get used to the requests? It is weird that I am guiding adventurers instead of taking requests myself.	Ты привыкаешь к заказам? Странно, что я наставляю искателей приключений, вместо того чтобы самому брать заказы.
+It will be good if you clear one at a time after receiving all the requests from Glastheim.	Будет хорошо, если, получив все заказы из Glastheim, будешь выполнять их по одному.
+Oops I ate all? Okay just one left. Please drop by later!	Ой, я всё съел? Ладно, остался один. Пожалуйста, заходи позже!
+There are a lot of presents coming in whenever the requests are done efficiently. Here, take this as a prize.	Каждый раз, когда заказы выполняют исправно, приходит много подарков. Вот, возьми как приз.
+I hate that hot-tempered fool.	Ненавижу этого вспыльчивого дурака.
+I want you to be the master.	Я хочу, чтобы ты был мастером.
+I would follow you to any battle.	Я пойду за тобой в любую битву.
+I understand you. I got into a fight when I first met master in Mora village.	Я тебя понимаю. Я тоже подрался, когда впервые встретил мастера в деревне Mora.
+He was almost crying when I first met him. It was difficult to pretend to lose to him. Please keep it a secret.	Он чуть не плакал, когда я впервые его встретил. Трудно было притворяться, что проигрываю ему. Пожалуйста, держи это в тайне.
+I'm not sure if I'm cut out for that job. Besides...	Не уверен, что я для этого гожусь. К тому же...
+I am sorry to say this but I am the only pupil of master now and forever... He said ^FF0000I don't need an ugly female pupil^000000 but I still stick to him.	Жаль говорить, но я единственная ученица мастера теперь и навсегда... Он сказал ^FF0000мне не нужна уродливая ученица^000000, но я всё равно держусь за него.
+Oh no... Please don't do that. I am sorry please keep it as a secret to a master. I was careless.	Ой нет... Пожалуйста, не делай этого. Извини, пожалуйста, держи это в тайне от мастера. Я была неосторожна.
+Good luck on the remained requests.	Удачи с остальными заказами.
+Good luck on the remained request. ^FF0000Master says he has something to say to you.^000000	Удачи с остальными заказами. ^FF0000Мастер говорит, что хочет тебе что-то сказать.^000000
+I am sorry but I am a little bit busy. Can we talk later?	Извини, но я немного занят. Можем поговорить позже?
+Did you bring the kindness pass?	Ты принёс пропуск доброты?
+The ^FF0000kindness pass^000000?	^FF0000Пропуск доброты^000000?
+Exchange pass for prizes.	Обменять пропуск на призы.
+I know it sounds childish. Right? The shape is just like the card we used to play when we were kids.	Знаю, звучит по-детски. Правда? По форме он точь-в-точь как карточки, которыми мы играли в детстве.
+A card? What is it?	Карточки? Что это?
+Uh, yeah those were fun...	Э-э, да, это было весело...
+I am sorry... It must be popular only in our village. Throw, heat and let it fly it.	Извини... Наверное, это было популярно только в нашей деревне. Бросаешь, бьёшь — и она летит.
+As you see, master made it himself and put his picture on it. He used to travel aroung for looking for the paper material to make the card.	Как видишь, мастер сделал его сам и вклеил свою фотографию. Он путешествовал, ища бумагу для карточек.
+If they were not filed properly, the request of looking for a paper will be included to the request list.	Если бы их неправильно оформили, в список заказов попал бы заказ на поиск бумаги.
+He is very kind even though he doesn't look like it. Master used it to give something to adventurers for their devotion.	Он очень добрый, хоть с виду и не скажешь. Мастер использовал это, чтобы что-то дарить искателям приключений за их преданность.
+Give the story about adventure or trophy by using 1,10,20 and 30 cards.	Расскажи историю о приключении или трофее, использовав 1, 10, 20 и 30 карточек.
+It will be agood experience if you listen to the story of adventurer. There are so much adventure that we heard from a master.	Будет полезным опытом выслушать историю искателя приключений. Мы слышали от мастера столько приключений.
