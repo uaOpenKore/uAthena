@@ -11,7 +11,9 @@ lang_be.txt (cp1251) and lang_de.txt (UTF-8), and removes them at the end.
    still says "Hello!"
  3 BornRok with UTF-8 (BRK bit 2): German is offered too; choosing it sets #lang 7 and the dialog is in German (UTF-8)
  4 the same account on the original client: German cannot be shown there, so the dialog stays English
- 5 choosing Ukrainian: #lang 2 and the legacy #gl_lang 1 (the scripts' own Ukrainian branches)"""
+ 5 choosing Ukrainian: #lang 2 and the legacy #gl_lang 1 (the scripts' own Ukrainian branches)
+ 6 Uzbek (S. 2026-12-03, one of ms fil sw uz added in plain Latin = cp1251): offered on the original client, #lang 38,
+   the dialog is in Uzbek"""
 import os, struct, subprocess, sys, time
 SCR = "/tmp/claude-0/-root-uaroClient/f1b47459-6a36-42ec-9fb0-528e8a9c2531/scratchpad"
 sys.path.insert(0, SCR + "/c1/e2e")
@@ -29,7 +31,8 @@ def check(n, c, d=""):
 L = load_lengths()
 U, N, PW = "langc1", "LangClient1", "lcpw01"
 DICTS = {os.path.join(run, "db", "lang_be.txt"): "Hello!\tПрывітанне!\n".encode("cp1251"),
-         os.path.join(run, "db", "lang_de.txt"): "Hello!\tHallo, Grüße!\n".encode("utf-8")}
+         os.path.join(run, "db", "lang_de.txt"): "Hello!\tHallo, Grüße!\n".encode("utf-8"),
+         os.path.join(run, "db", "lang_uz.txt"): "Hello!\tSalom, do'stim!\n".encode("cp1251")}
 def clean():
     sql("DELETE r FROM global_reg_value r JOIN login l ON r.account_id=l.account_id WHERE l.userid='%s'" % U)
     sql("DELETE r FROM global_reg_value r JOIN `char` c USING(char_id) JOIN login l ON c.account_id=l.account_id WHERE l.userid='%s'" % U)
@@ -76,15 +79,15 @@ try:
     srv("start"); time.sleep(15)
     t, m = talk(4)
     check("1 original client: English/Ukrainian/Russian/Belarusian, no German",
-          m[:1] == ["English:Ukrainian:Russian:Belarusian:Close"], (t, m))
+          m[:1] == ["English:Ukrainian:Russian:Belarusian:Uzbek:Close"], (t, m))
     check("2 Belarusian chosen: #lang 32, legacy regs 0", reg("#lang") == "32" and reg("#gl_lang") == "0" and reg("#gl_ru") == "0",
           (reg("#lang"), reg("#gl_lang"), reg("#gl_ru")))
     t, m = talk(1, npc=b"LangProbe")
     check("2 the next dialog is in Belarusian", "Прывітанне!".encode("cp1251") in t, t)
-    t, m = talk(5)  # Close
+    t, m = talk(6)  # Close
     check("2 the Sorceress still talks English", b"Hello!" in t and "Прывітанне!".encode("cp1251") not in t, t)
     t, m = talk(4, **BRK_UTF8)  # the menu is in list order: German (7) before Belarusian (32)
-    check("3 BornRok with UTF-8: German offered", m[:1] == ["English:Ukrainian:Russian:German (client language):Belarusian:Close"], m)
+    check("3 BornRok with UTF-8: German offered", m[:1] == ["English:Ukrainian:Russian:German (client language):Belarusian:Uzbek:Close"], m)
     check("3 German chosen: #lang 7", reg("#lang") == "7", reg("#lang"))
     t, m = talk(1, npc=b"LangProbe", **BRK_UTF8)
     check("3 the dialog is in German, UTF-8", "Hallo, Grüße!".encode("utf-8") in t, t)
@@ -93,6 +96,10 @@ try:
     t, m = talk(2)
     check("5 Ukrainian chosen: #lang 2, #gl_lang 1", reg("#lang") == "2" and reg("#gl_lang") == "1" and reg("#gl_ru") == "0",
           (reg("#lang"), reg("#gl_lang"), reg("#gl_ru")))
+    t, m = talk(5)  # English Ukrainian Russian Belarusian Uzbek
+    check("6 Uzbek offered on the original client and chosen: #lang 38", reg("#lang") == "38", (reg("#lang"), m))
+    t, m = talk(1, npc=b"LangProbe")
+    check("6 the dialog is in Uzbek", b"Salom, do'stim!" in t, t)
 finally:
     srv("stop"); clean()
     for p in DICTS:
