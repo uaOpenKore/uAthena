@@ -109557,3 +109557,303 @@ And we're trying to stop travelers going into the tower since there are monsters
 But you know, travelers...they want to go even more if it's dangerous.	Но знаешь, странники... чем опаснее, тем больше им хочется пойти.
 ^FF0000three adventurers^000000went into the tower recently. I'm not sure if they're still alive...	Недавно в башню ушли ^FF0000трое искателей приключений^000000. Не уверена, живы ли они ещё...
 I should have tried harder to stop them...Could you go check if they're safe and sound?	Нужно было сильнее их отговаривать... Можешь пойти проверить, целы ли они и невредимы?
+I'll do it! I'm an adventurer, too!	Я сделаю это! Я тоже искатель приключений!
+Sorry, I can't do it right now.	Извини, сейчас не могу.
+Good. There are three adventurers in the tower right now.	Хорошо. Сейчас в башне трое искателей приключений.
+The first adventurer went inside just now. He's pretty young and I gave him a good scolding. You'll find him in just a few minutes.	Первый искатель приключений только что зашёл. Он довольно молод, и я его хорошенько отчитал. Найдёшь его через несколько минут.
+The second adventurer seemed like an uptight lady. I wonder how she's doing.	Второй искатель приключений — похоже, строгая дама. Интересно, как она.
+The third adventurer is the problem here...I don't know what he's doing but he's been inside for about a month now.	Третий искатель приключений — вот в чём проблема... Не знаю, что он делает, но он там уже около месяца.
+He said proudly that he'll be out in a second and took his instrument to make a song inside the tower. But I haven't heard from him since then. Please look for him.	Он гордо сказал, что выйдет через миг, и взял инструмент, чтобы сочинить в башне песню. Но с тех пор от него ни слуху ни духу. Пожалуйста, найди его.
+It's nothing urgent, but I'm worried about the adventurers.	Ничего срочного, но я волнуюсь за искателей приключений.
+Four Laphines are preparing to work today. Make sure you tell every one of them.	Сегодня четверо Laphine готовятся к работе. Обязательно скажи каждому из них.
+They're all preparing somewhere in the field.	Они все готовятся где-то в поле.
+Ahng!? I think they already started the work. The field is breathing again. There are many stories to this field, you know.	Анг!? Кажется, они уже начали работу. Поле снова дышит. Знаешь, с этим полем связано много историй.
+You'll be able to hear its story from somewhere if you love flower, trees, and Laphines.	Если любишь цветы, деревья и Laphine, когда-нибудь где-нибудь услышишь его историю.
+I think their work for the field is finished for the day. By the way, ^FF0000there's another work. Ask about it if you're interested.^000000	Кажется, их работа в поле на сегодня закончилась. Кстати, ^FF0000есть ещё одна работа. Спроси, если интересно.^000000
+Now that I see...you're a traveler, right? Sorry, I can't really notice anything unless I'm interested.	Теперь вижу... ты странник, да? Извини, я ничего не замечаю, если мне не интересно.
+I'll introduce myself first. My name is Fili and I'm a Laphine. I do a variety of work in Eclage. You can tell from these muscles, ahng?	Сначала представлюсь. Меня зовут Fili, я Laphine. Я делаю в Eclage разную работу. Видно по этим мышцам, анг?
+What's up with that 'ahng' sound you make?	Что это за «анг», который ты издаёшь?
+It's just a habit, don't mind. Anyway, it's time to start the work for the day...you're a traveler, right? Can you help me?	Просто привычка, не обращай внимания. Как бы там ни было, пора начинать работу на сегодня... ты же странник, да? Поможешь мне?
+See what kind of work it is.	Посмотреть, что за работа.
+Tell him you're busy.	Сказать, что занят.
+Ahng? It's simple. Tell Laphines that are scattered all over the field to start today's work.	Анг? Всё просто. Скажи Laphine, разбросанным по всему полю, начинать сегодняшнюю работу.
+Laphines love this field, and in their own ways, they're sharing their energy with trees, grasses, winds, and the earth.	Laphine любят это поле и по-своему делятся энергией с деревьями, травами, ветрами и землёй.
+We're not sure how much it actually helps. They're mysterious creatures, you know.	Мы не уверены, насколько это на самом деле помогает. Знаешь, это загадочные создания.
+But we want to try anything that might help.	Но мы хотим попробовать всё, что может помочь.
+It's something that I've been doing by myself usually. But now that my shoulder is injured, I can't really leave this place anymore. Help me, please.	Обычно я делаю это сам. Но теперь, когда у меня травмировано плечо, я не могу отсюда отлучиться. Помоги, пожалуйста.
+Ahng? Well, too bad. But if you have time later, please drop by. I could use a little help here.	Анг? Что ж, жаль. Но если потом будет время, загляни. Мне тут не помешала бы помощь.
+Look at this beautiful field filled with little blades of grass and twigs breathing!	Взгляни на это чудесное поле, где дышат травинки и веточки!
+But for some reason, I feel like I can't hear them breathing anymore. So, little Laphines water and sing to cheer them up.	Но почему-то мне кажется, что я больше не слышу их дыхания. Поэтому маленькие Laphine поливают и поют, чтобы их подбодрить.
+I think it's time for Laphines to start today's work.	Кажется, Laphine пора начинать сегодняшнюю работу.
+Take a look at this beautiful field. It feels like you can hear each twig and blade of grass singing, right?	Взгляни на это чудесное поле. Кажется, слышишь, как поёт каждая веточка и травинка, правда?
+[Singing Laphine]	[Поющий Laphine]
+Can you...hear the voice of the earth? It sounds very sad right now.	Ты... слышишь голос земли? Сейчас он звучит очень грустно.
+Whew, did I sing too much? I'm so thirsty. A glass of rice wine sounds great, hah~	Фух, я слишком много пел? Так хочется пить. Стакан рисового вина — то, что нужно, ха~
+Did the great Fili send you? Man, he's got skills for sure! I shall start singing then!?	Тебя прислал великий Fili? Ну, он точно умеет! Тогда начну петь!?
+I suppose you came to tell me to start working? Don't worry, my voice will touch the earth~	Наверное, ты пришёл сказать мне начинать работу? Не волнуйся, мой голос коснётся земли~
+As soon as the Laphine started singing, it began to warm my heart.	Как только Laphine запел, на сердце потеплело.
+I'm singing for flowers and the earth.	Я пою для цветов и земли.
+I think it's time to start singing...	Кажется, пора начинать петь...
+It feels great to sing for the earth.	Как чудесно петь для земли.
+[Watering Laphine]	[Laphine-поливальщик]
+I think the earth is running dry.	Кажется, земля пересыхает.
+I think this is enough for the day. I have to take a break and draw water, too. Hehe~!	Кажется, на сегодня достаточно. Мне тоже нужно передохнуть и набрать воды. Хе-хе~!
+I'll water these dying flowers and grasses again. This brings them back to life! Hehe~!	Я снова полью эти вянущие цветы и травы. Это возвращает их к жизни! Хе-хе~!
+I'm watering here and there. You look so tired! Should I water you, too?	Я поливаю то тут, то там. Ты такой уставший! Может, и тебя полить?
+I'm sure Eclage needs a Laphine like me! Hehe~!	Уверен, Eclage нужен такой Laphine, как я! Хе-хе~!
+Oh, they started working? I'll start watering the earth then. I mean, sometimes we Laphines can be practical, too!	О, они начали работу? Тогда начну поливать землю. То есть порой мы, Laphine, тоже бываем практичными!
+Do you hear the sound of grasses and flowers coming alive again? It's all because I watered them diligently! Hehe~!	Слышишь, как травы и цветы снова оживают? Это всё потому, что я усердно их поливал! Хе-хе~!
+Hehe~! Now that I'm done watering, I should wait for the great Fili.	Хе-хе~! Теперь, когда я закончил поливать, надо дождаться великого Fili.
+It's my job to water the earth.	Моя работа — поливать землю.
+It's important to warm up like this before you start dancing. One, two, three, four....	Перед танцем важно вот так разогреться. Раз, два, три, четыре....
+I would love to see the great Fili next time...	Я бы так хотела в следующий раз увидеть великого Fili...
+Ah, it's you again! You're so insensitive. Anyway, you're here to tell me to start working, right? I see, I see. You can go now.	А, опять ты! Ты такой бесчувственный. Как бы там ни было, ты здесь, чтобы сказать мне начинать работу, да? Понятно, понятно. Можешь идти.
+I can't dance well when adventurers like you are watching! Don't worry and just go~ I won't slack off on the job, okay?	Я не могу хорошо танцевать, когда на меня смотрят такие искатели приключений, как ты! Не волнуйся и иди~ Я не буду бездельничать, ладно?
+You mean the great Fili said to start the work? But why would he ask you to tell us?	То есть великий Fili сказал начинать работу? Но почему он попросил передать это тебя?
+I could've showed Fili my new moves!	Я могла бы показать Fili свои новые движения!
+Oh well, I'll just do the moves I was doing earlier today. You know, Fili should be the first one to see my new moves, so...	Ну что ж, просто выполню движения, которые делала сегодня раньше. Знаешь, Fili должен первым увидеть мои новые движения, так что...
+So, how does dancing help the earth exactly...?	Так как именно танцы помогают земле...?
+Look at you, a cold-hearted adventurer! All the Laphines living in this area can feel it. We hear the sounds of the earth and creatures.	Ох ты ж, чёрствый искатель приключений! Все Laphine, живущие в этих краях, это чувствуют. Мы слышим звуки земли и созданий.
+You'll see as you continue your adventure. Anyway, I'll start working now.	Увидишь, когда продолжишь приключения. Как бы там ни было, теперь я начинаю работу.
+I would really love to see the great Fili next time.	Я бы очень хотела в следующий раз увидеть великого Fili.
+When the grasses sway in the wind, doesn't it look like they're actually dancing?	Когда травы колышутся на ветру, разве не кажется, что они танцуют?
+Is this the first time that you're seeing a blooming field? It's so beautiful, just like me.	Ты впервые видишь цветущее поле? Оно такое красивое, как и я.
+It takes a cute person like me to bring joy to the earth...Too bad that you'll never be able to do so!	Чтобы приносить земле радость, нужен кто-то милый, как я... Жаль, что тебе это никогда не удастся!
+You're new, right? Tell him I'll start the work.	Ты новенький, да? Скажи ему, что я начну работу.
+I hope someday the flowers, trees, grasses, and little creatures on this earth will smile with joy.	Надеюсь, когда-нибудь цветы, деревья, травы и маленькие создания на этой земле будут улыбаться от радости.
+I'm here at Fili's request.	Я здесь по просьбе Fili.
+You mean you were asked a favor from the great Fili? Are you a new worker then?	То есть тебя об услуге попросил великий Fili? Так ты новый работник?
+No, I'm an adventurer	Нет, я искатель приключений
+Don't be shy. I started working just recently, too. But since I was here first, I'm your boss, okay?!	Не стесняйся. Я тоже недавно начал работать. Но я здесь был первым, так что я твой начальник, ладно?!
+So, what's your specialty?	Так в чём твоя специализация?
+We all love the earth, but we express it in different ways. Like, thorugh dancing or singing.	Мы все любим землю, но выражаем это по-разному. Например, танцем или пением.
+Looks like...you're not really good at anything!	Похоже... ты ни в чём не мастер!
+Well, what do you do then?	А ты тогда что делаешь?
+Oh come on~You're insensitive, too? Look at me, so cute and nice!	Ну вот~ Ты тоже бесчувственный? Взгляни на меня, такого милого и хорошего!
+My job is to share my smile with the earth. If I smile like this, I'm sure the earth will feel so much better!	Моя работа — делиться с землёй улыбкой. Если я вот так улыбнусь, уверен, земле станет гораздо лучше!
+Anyway, you should find some work for the earth as well. Tell Fili that I'll start working.	Как бы там ни было, тебе тоже стоит найти какую-нибудь работу для земли. Скажи Fili, что я начну работу.
+As soon as he finished talking, he put on a bright smile.	Едва договорив, он засиял яркой улыбкой.
+Don't you always smile when you remember good memories of the past?	Разве ты не улыбаешься каждый раз, вспоминая хорошие воспоминания прошлого?
+I need to get a scoop. Something that will catch the eyes of adventurers!	Мне нужна сенсация. Что-то, что привлечёт внимание искателей приключений!
+Anyway, this isn't an ordinary place. This place, it's filled with newsworthy stories!	Как бы там ни было, это необычное место. Оно полно историй, достойных новостей!
+It's you again! Oh, is it because I'm a woman? Let me make it clear here. I'm going nowhere until I get a news item.	Опять ты! О, это потому, что я женщина? Скажу прямо. Я никуда не уйду, пока не найду новость.
+Oh my gosh! You scared me! What are you doing here?	Боже мой! Ты меня напугал! Что ты здесь делаешь?
+I see...I didn't know they're worried about me. But I can't go back now. I'm a journalist.	Понятно... Я не знала, что они за меня волнуются. Но сейчас я не могу вернуться. Я журналистка.
+I write news articles for adventurers for a magazaine called Monthly Brigan.	Я пишу статьи для искателей приключений в журнал «Ежемесячник Brigan».
+I had a hard time coming here, and I feel like I'll get an exclusive scoop here any minute! But it's just not happening yet...	Я с трудом сюда добралась, и мне кажется, что вот-вот получу эксклюзивную сенсацию! Но пока ничего...
+Anyway, I'm doing well. Tell him not to worry about me.	Как бы там ни было, у меня всё хорошо. Скажи ему, чтобы не волновался за меня.
+This tower is very quiet yet mysterious. It's definitely something that adventurers would love, right?	Эта башня очень тихая, но загадочная. Искателям приключений это точно понравится, правда?
+Gosh, you're just bugging me. Don't worry, I can take care of myself just fine!	Боже, ты мне только мешаешь. Не волнуйся, я прекрасно о себе позабочусь!
+Don't worry, I'll get the biggest scoop of the year!	Не волнуйся, я добуду самую большую сенсацию года!
+I'm exploring every inch of the tower. I'll write about it in my memoirs later.	Я исследую каждый уголок башни. Потом напишу об этом в мемуарах.
+Don't take me lightly just because I'm young. I've already been to every part of Midgard continent. I'm a real adventurer, you know.	Не воспринимай меня несерьёзно только потому, что я молод. Я уже побывал в каждой части континента Midgard. Я настоящий искатель приключений, знаешь.
+You really shouldn't worry about me. I'll go out when I'm done exploring...Tell him I'm doing okay.	Тебе правда не стоит за меня волноваться. Выйду, когда закончу исследовать... Скажи ему, что у меня всё в порядке.
+I shall leave to explore different parts now.	Теперь я пойду исследовать другие части.
+Are you an adventurer, too? Don't you dare cut in here. I was here first.	Ты тоже искатель приключений? Не смей лезть вперёд меня. Я здесь был первым.
+What do you mean? I didn't cut in!	Что ты имеешь в виду? Я никуда не лез!
+Well, I was exploring here first. So you should come back later. I'll be a great adventurer!	Ну, я исследовал здесь первым. Так что возвращайся позже. Я стану великим искателем приключений!
+Hah, that Laphine must be very idle, worrying about an adventurer. He shouldn't worry about a guy who's going to be the king of adventurers!	Ха, тот Laphine, наверное, очень скучает, раз волнуется за искателя приключений. Не стоит волноваться за того, кто станет королём искателей приключений!
+King of adventurers?	Королём искателей приключений?
+I'll leave my footprints in every part of the world, find all kinds of treasures and hide them somewhere. Every adventurer will try to follow my path then!	Я оставлю свои следы в каждой части света, найду всевозможные сокровища и где-нибудь их спрячу. Тогда каждый искатель приключений будет пытаться идти по моему пути!
+If you get an autograph from me now, you might be able to feed three generations of your family in the future. How does it sound, you want one?	Если возьмёшь у меня автограф сейчас, то в будущем, может, прокормишь три поколения своей семьи. Как тебе, хочешь?
+Never mind, young boy.	Не надо, мальчик.
+You certainly are a poor judge of character! Anyway, tell him not to worry about me. I'll be the king of adventurers! I shall go explore more then.	Ты совсем не разбираешься в людях! Как бы там ни было, скажи ему, чтобы не волновался за меня. Я стану королём искателей приключений! Тогда пойду исследовать дальше.
+You want my autograph? If not, please don't interrupt.	Хочешь мой автограф? Если нет, пожалуйста, не мешай.
+No need to worry about me! ^FF0000I'll definitely go home this time!^000000 Thanks for everything! I'll take you out for a nice meal next time!	Не надо за меня волноваться! ^FF0000В этот раз я непременно пойду домой!^000000 Спасибо за всё! В следующий раз угощу тебя хорошим ужином!
+Ah...What a relief...I'm so glad you're here. I was about to leave this tower alone! But I think I'm lost.	А... Какое облегчение... Как я рад, что ты здесь. Я как раз собирался сам выбраться из этой башни! Но, кажется, я заблудился.
+I'm hungry again from walking around so much...I'm so hungry that I can't walk anymore.	Я снова проголодался, столько находившись... Такой голодный, что уже не могу идти.
+Did I walk too much? I'm covered with dust again. It keeps covering my eyes.	Я слишком много ходил? Я снова весь в пыли. Она постоянно лезет в глаза.
+Whew, I guess I was walking around really hard...somehow, I lost all the souvenirs they collected for me...	Фух, наверное, я очень усердно бродил... как-то я потерял все сувениры, которые для меня собрали...
+Good to see you again, my friend!	Рад снова тебя видеть, друг!
+I'm here to see if you're still alive.	Я здесь проверить, жив ли ты ещё.
+Give him food	Дать ему еды
+Brush off the dust	Стряхнуть пыль
+Gifts for friend	Подарки для друга
+It's from that muscular Laphine, right? He's a good guy. Tell him not to worry about me.	Это от того мускулистого Laphine, да? Он хороший парень. Скажи ему, чтобы не волновался за меня.
+I guess I'll have no problem finding my way out of this tower now. I'm full...and I just need to get a few more souvenirs...	Наверное, теперь я без проблем найду выход из этой башни. Я сыт... и осталось только раздобыть ещё несколько сувениров...
+I'll be fine if only I could get rid of those in my way, haha...We're almost out, right?	Всё будет в порядке, если бы только избавиться от тех, кто мешает, ха-ха... Мы ведь почти выбрались, да?
+I'm starving to death though... Could you please help me, my friend?	Но я умираю с голоду... Друг, поможешь мне, пожалуйста?
+I really liked the meat you brought. Except that it wasn't really well seasoned and the texture was a little crumbly...but...it was still eatable, haha...	Мясо, которое ты принёс, мне очень понравилось. Разве что оно было не очень хорошо приправлено и немного рассыпчатое... но... всё же съедобное, ха-ха...
+Ah, how long has it been since the last time I saw food! Yummm! Thank goodness it's meat! I think it's a little tough...and not warm enough...but still, it's meat!!	А, сколько же времени прошло с тех пор, как я в последний раз видел еду! Вкуснятина! Слава богу, это мясо! Жестковато... и недостаточно тёплое... но всё же мясо!!
+Thank you so much!! Yum yum. You're such a good friend! Munch munch.	Огромное спасибо!! Ням-ням. Ты такой хороший друг! Хрум-хрум.
+I should get a hustle on and find a way out now! I feel like I can get out of here this time!	Теперь нужно поторопиться и найти выход! Кажется, в этот раз я отсюда выберусь!
+Food...I need food...It seems as if the sky is falling...	Еда... Мне нужна еда... Кажется, небо падает...
+Cough! Cough! Meat...Cough! Meat...meat...	Кхе! Кхе! Мясо... Кхе! Мясо... мясо...
+Seeing his eyes and hearing him coughing constantly, I can tell he needs something to eat, like meat.	По его глазам и непрерывному кашлю ясно, что ему нужно что-то поесть, например, мяса.
+As you can see...I couldn't find a way out of this tower again. And I'm so hungry that I feel like I might pass out...	Как видишь... я снова не нашёл выхода из этой башни. И я такой голодный, что, кажется, потеряю сознание...
+Ah...I'm so glad that I met a good friend like you.	А... Я так рад, что встретил такого хорошего друга, как ты.
+I thought I was so close to getting out of this tower. But when I looked around, I was at the same place again.	Я думал, что вот-вот выберусь из этой башни. Но огляделся — и снова на том же месте.
+Maybe this tower is under a curse.	Может, на эту башню наложено проклятие.
+Or maybe it's just that you have a poor sense of direction?	А может, ты просто плохо ориентируешься?
+...I wouldn't really deny that. But anyway, could you get me something to eat? I'm starving...	...Не то чтобы я это отрицал. Но как бы там ни было, можешь принести мне что-нибудь поесть? Я умираю с голоду...
+Alright! I'll be back in a second!	Ладно! Я мигом вернусь!
+Do it yourself!	Сам делай!
+Thanks. I prefer meat, if possible...I really liked what you gave me last time, and I think acorns go well with meat. Hahaha.	Спасибо. Если можно, я бы предпочёл мясо... Мне очень понравилось то, что ты дал в прошлый раз, а ещё, кажется, жёлуди хорошо подходят к мясу. Ха-ха-ха.
+Why don't you just eat whatever I get you!	Почему бы тебе просто не есть то, что я принесу!
+As long as I'm getting something to eat, I was just hoping for a good one. I'm sorry, but do me a favor please. I couldn't forget the taste of the meat.	Раз уж я что-то буду есть, хотелось чего-то хорошего. Извини, но сделай одолжение. Я не могу забыть вкус того мяса.
+Okay...I see. I'll try to find another way then. If you meet that muscular Laphine on your way out, tell him I won't be able to see him again...	Ладно... Понятно. Тогда попробую найти другой способ. Если на выходе встретишь того мускулистого Laphine, скажи ему, что я больше не смогу с ним увидеться...
+Ahaha, no need to worry about me! I can do this by myself!	А-ха-ха, не надо за меня волноваться! Я сам справлюсь!
+Hey, you really are a good adventurer! I'm actually starting to like you even more.	Эй, ты правда хороший искатель приключений! Ты мне нравишься всё больше.
+I'll take care of the rest. I can't just keep bothering you, right? Hahaha.	Остальное я сделаю сам. Нельзя же постоянно тебя беспокоить, правда? Ха-ха-ха.
+These guys are not really visible and they're so annoying. Ah...I asked you to clean up, but it's not because I'm lazy or anything. Hahaha...	Этих типов почти не видно, и они такие надоедливые. А... Я попросил тебя прибраться, но не потому, что ленюсь или что-то такое. Ха-ха-ха...
+Eek! I was going to get out on my own while you were gone. But then I found something interesting...so I guess I was wandering around a little...	Ой! Я собирался выбраться сам, пока тебя не было. Но нашёл что-то интересное... так что, наверное, немного побродил...
+And then these guys piled up again!	А потом эти типы снова скопились!
+Of course I can do it on my own~ But if I do it alone, then I'll end up using too much of my energy, and then I'll get hungry again...	Конечно, я могу и сам~ Но если делать самому, потрачу слишком много сил и снова проголодаюсь...
+So you want me to help you brushing off the dust?	То есть ты хочешь, чтобы я помог стряхнуть пыль?
+Do it yourself then!	Тогда делай сам!
+How did you know? I think we're really clicking! If I have a chance, I'll let you join my guild later.	Как ты догадался? Кажется, мы правда нашли общий язык! Если будет возможность, возьму тебя потом в свою гильдию.
+Fight off some Cherenes then. You don't have to eliminate that many because I'll start fighting soon, too! Haha.	Тогда отбейся от нескольких Cherenes. Много уничтожать не нужно, потому что я тоже скоро начну драться! Ха-ха.
+I see. Just don't feel too guilty if you find me dead next time you're here. It's not your fault.	Понятно. Только не чувствуй себя слишком виноватым, если в следующий раз найдёшь меня мёртвым. Это не твоя вина.
+I think I have enough souvenirs! They'll be surprised to see these souvenirs with lots of memories!	Кажется, сувениров у меня достаточно! Они удивятся, увидев эти сувениры, полные воспоминаний!
+Thanks! Man, you're awesome! What a desirable and talented individual you are!	Спасибо! Ну ты и молодец! Какая же ты желанная и талантливая личность!
+I hope to see you again in Midgard! We should team up and begin a great adventure together!	Надеюсь увидеться с тобой снова в Midgard! Нужно объединиться и вместе отправиться в большое приключение!
+I'll make sure to give my friends all the souvenirs you collected for me, and I'll tell them about you, too!	Я непременно отдам друзьям все сувениры, которые ты для меня собрал, и расскажу им о тебе!
+I don't need that many. Maybe one for each of them?	Мне столько не нужно. Может, по одному каждому?
+Oh, come to think of it, I lost the bookmarks you collected for me...I mean the ones made of fallen leaves...I should collect them again...	О, если подумать, я потерял закладки, которые ты для меня собрал... те, что из опавших листьев... Нужно снова их собрать...
+Would you mind helping me with that? What are friends for! Hahaha! Thanks!!	Поможешь мне с этим? Для чего же друзья! Ха-ха-ха! Спасибо!!
+When I came to myself, I realized that everything you brought me was gone! I thought I put it right here!	Когда я опомнился, то понял, что всё, что ты принёс, пропало! Я ведь думал, что положил это именно сюда!
+I'm really really sorry, but could you help me again? Just the thought of seeing my friends makes me cry like this. Please~?	Мне ужасно стыдно, но поможешь мне ещё раз? От одной мысли о встрече с друзьями я вот так плачу. Пожалуйста~?
+What a poor guy! I'll help him.	Бедняга! Я ему помогу.
+Bookmarks made of fallen leaves...Ah, they bring so many memories back and make my eyes teary. I'm sure my friends will love it!	Закладки из опавших листьев... Ах, они навевают столько воспоминаний, что аж слёзы на глазах. Уверен, друзьям понравится!
+I see...It's my fault. I'll probably end my life here, collecting souvenirs...but it's none of your business...	Понятно... Это моя вина. Наверное, я закончу здесь жизнь, собирая сувениры... но это не твоё дело...
+You're done collecting the bookmarks!? Full of reminiscences as expected. Everyone would love it!	Ты собрал закладки!? Как и следовало ожидать, полные воспоминаний. Всем понравится!
+I just finished writing a song. Do you want to listen?	Я только что дописал песню. Хочешь послушать?
+^D96E26On that path again~I was wandering for a while~^000000	^D96E26Вновь на той тропинке~ я блуждал немало~^000000
+^D96E26Familiar dungeon~full of monsters~and hunger in a maze~^000000	^D96E26Знакомое подземелье~ полно монстров~ и голод в лабиринте~^000000
+^D96E26when I was trying to run away~thankfully no monster was there~^000000	^D96E26когда я убегал~ к счастью, монстров не было~^000000
+^D96E26but I couldn't make it~that far~I was faint with hunger.^000000	^D96E26но далеко~ не ушёл~ упал от голода без чувств.^000000
+So far so good, right? If you think it's similar to another song, it's just your imagination!	Пока что хорошо, правда? Если кажется, что похоже на какую-то другую песню, — это лишь твоё воображение!
+I think it's excellent.	По-моему, отлично.
+I think I've heard this before.	Кажется, я уже это слышал.
+Thanks! If I have a chance, I'll make a song about how you helped me, too!	Спасибо! Если будет возможность, сочиню песню и о том, как ты мне помог!
+Ahaha...really? You might be right...? Oh well, I'll make another one, don't worry...	А-ха-ха... правда? Может, ты и прав...? Ну что ж, сочиню другую, не волнуйся...
+I should really get going now. I've been to most parts of the tower and I'm pretty full, too.	Мне правда пора идти. Я обошёл большую часть башни и вполне сыт.
+Thanks again, my friend! I hope to see you again somewhere. I can find a way out on my own.	Ещё раз спасибо, друг! Надеюсь, ещё где-нибудь увидимся. Выход я найду сам.
+Don't worry. I'm pretty much done writing a song. I'm almost done with the lyrics as well as the melody.	Не волнуйся. Песню я почти дописал. Почти готовы и слова, и мелодия.
+^FF0000By the time you're done collecting souvenirs,^000000 I'll probably be done. Thanks again, my friend.	^FF0000Пока ты соберёшь сувениры,^000000 я, наверное, закончу. Ещё раз спасибо, друг.
+I've been thinking about it...and I think they would love ^FF0000bookmarks made of fallen leaves!^000000 It's full of reminiscences of the past! I'm sure!	Я подумал... и, думаю, им понравятся ^FF0000закладки из опавших листьев!^000000 Они полны воспоминаний о прошлом! Уверен!
+If you look at the books scattered all over the tower, there are bookmarks inside. I think it'll be a great gift for my friends even though it has someone else's memories.	Если просмотреть книги, разбросанные по башне, в них есть закладки. Думаю, это будет отличный подарок для друзей, хоть в них и чужие воспоминания.
+^FF0000A good melody^000000 just came across my mind, and I think I should start writing a song now. You should collect souvenirs for me in the meantime.	Мне только что пришла в голову ^FF0000хорошая мелодия^000000, так что, думаю, нужно уже писать песню. А ты тем временем собери для меня сувениры.
+Good job! Now, let's enjoy the rest of...No! I mean, let's find a way out!	Молодец! Теперь насладимся остатком... Нет! То есть ищем выход!
+...but then, I feel like something's missing. I should bring some souvenirs since I'll probably never come here again, right?	...но всё же кажется, что чего-то не хватает. Нужно взять какие-нибудь сувениры, ведь я, наверное, больше никогда сюда не приду, правда?
+Actually...I feel like my friends would just get mad at me if I go back empty-handed.	На самом деле... кажется, друзья просто рассердятся, если я вернусь с пустыми руками.
+I should bring some souvenirs to make them feel better. Is there anything I could use?	Нужно принести сувениры, чтобы их задобрить. Есть ли что-то, что мне подойдёт?
+Jellopies are good collectables...but I think it's a little too common. Is there anything else?	Jellopy — хороший трофей... но, кажется, слишком обычный. Есть ещё что-нибудь?
+Hey... but it's not something we can get around here.	Эй... но ведь здесь такого не достать.
+Hmm? What's that for? I guess new items came out while I was travelling.	Хм? А это для чего? Наверное, пока я путешествовал, вышли новые предметы.
+I can't get them unless I know what they are. Is there anything else?	Я не могу их взять, пока не знаю, что это. Есть ещё что-нибудь?
+Card Album... I can't give my friends something that might be come up with nothing! Anything else?	Card Album... Я не могу дать друзьям то, из чего может ничего не выпасть! Ещё что-нибудь?
+Loots from local monsters...hmm, that sounds interesting!	Трофеи с местных монстров... хм, звучит интересно!
+I'm sure they haven't made it here yet. So it's something new for them, too! Right?	Уверен, они здесь ещё не бывали. Так что и для них это что-то новое! Правда?
+And it tells them where I've been to so far.	И это покажет, где я до сих пор побывал.
+That's a good idea. Let's think about what to collect then.	Хорошая идея. Тогда подумаем, что собрать.
+Are you done yet? Well, I'm still working on the lyrics, too...but you have to hurry up. It's time to get out of here.	Ещё не закончил? Ну, я тоже всё ещё работаю над словами... но тебе нужно поторопиться. Пора отсюда выбираться.
+Of course I'm lost because I have a poor sense of direction...but there's another reason to it, too!	Конечно, я заблудился, потому что плохо ориентируюсь... но есть и другая причина!
+You see those guys over there? I think they're stopping me from finding a way out for some reason.	Видишь тех типов вон там? Кажется, они почему-то мешают мне найти выход.
+No, you have to see them carefully. Those Dustballs over there are covering my eyes, and when I can't see clearly, I get sleepy and hungry...	Нет, присмотрись внимательно. Те Dustball вон там застилают мне глаза, а когда я плохо вижу, меня клонит в сон и я голодаю...
+I think it's just your imagination!	Думаю, это лишь твоё воображение!
+No, no. I'm sure they're stopping me. Get rid of them, please. Maybe just a couple of them? I have some lyrics coming into my mind just now...so I should write them down...	Нет, нет. Уверен, они мне мешают. Избавься от них, пожалуйста. Может, только от нескольких? Мне только что пришли в голову слова... нужно их записать...
+Yey it's meat! I loooove meat!	Ура, мясо! Я обо-о-ожаю мясо!
+Yum yum. Munch munch. Yum yum!	Ням-ням. Хрум-хрум. Ням-ням!
+Munch munch. Yum yum yum. Munch munch	Хрум-хрум. Ням-ням-ням. Хрум-хрум
+Man, it's so good! This is it! Yum yum.	Ох, как вкусно! Вот оно! Ням-ням.
+If I find a way out, I should make a song for that muscular Laphine. Yum yum.	Если найду выход, нужно сочинить песню для того мускулистого Laphine. Ням-ням.
+I'm not...sure when that would be though...munch munch.	Хотя я не... уверен, когда это будет... хрум-хрум.
+Oh, it's nothing. Don't worry. I came into this tower by accident and I got lost. Yum yum.	О, ничего. Не волнуйся. Я случайно зашёл в эту башню и заблудился. Ням-ням.
+To tell you the truth, I got lost somewhere about 2 years ago and I traveled around to wherever. Yum yum.	По правде говоря, я заблудился где-то 2 года назад и странствовал куда глаза глядят. Ням-ням.
+and then I found this tower and came inside because I thought it'd be fun. But I haven't found a way out since then.	а потом нашёл эту башню и зашёл, потому что думал, что будет весело. Но с тех пор не нашёл выхода.
+I feel so much better now. Thanks, my friend! This must be a destiny! Would you help me?	Мне гораздо лучше. Спасибо, друг! Это, наверное, судьба! Поможешь мне?
+Ah...I guess this is the fear of death...memories of the past are going through my mind like a flash...like happy moments we had at the south gate of Prontera...	А... Наверное, это страх смерти... воспоминания прошлого проносятся перед глазами... как счастливые мгновения у южных ворот Prontera...
+I guess this is it for me...I had such a good life...	Наверное, для меня это конец... У меня была такая хорошая жизнь...
+It's kind of sad that I'm actually starving to death...but I had a good time, my beloved guild members...	Немного грустно, что я на самом деле умираю с голоду... но мне было хорошо, мои дорогие соратники по гильдии...
+I brought some meat from Fili!	Я принёс мясо от Fili!
+Oh, I loooove meat! But...is there any vegetable?	О, я обо-о-ожаю мясо! Но... а овощи есть?
+Like...garnishes for meat, you know. I could get tired of eating just meat...Could you get me some? 	Ну... гарнир к мясу, понимаешь. Одним мясом можно и переесть... Принесёшь мне немного?
+I mean something like acorns! I saw a pile of acorns just outside the tower.	То есть что-то вроде желудей! Я видел кучу желудей прямо у башни.
+Are you a...human? Cough cough.	Ты... человек? Кхе-кхе.
+I'm here to see if you're doing okay.	Я здесь проверить, всё ли с тобой в порядке.
+I don't know if I should say I'm okay...or not...	Не знаю, сказать, что всё в порядке... или нет...
+I haven't eaten anything for days...I feel like I'm going to pass out any minute.	Я несколько дней ничего не ел... кажется, вот-вот потеряю сознание.
+But for now, I'm ^FF0000still^000000 alive...but no one knows until when...ah, I'm getting sleepy again...	Но пока что я ^FF0000всё ещё^000000 жив... хотя никто не знает, до каких пор... а, меня снова клонит в сон...
+You know that Laphine outside...yes, that muscular Laphine...tell him to bring me some food before I die.	Знаешь того Laphine снаружи... да, того мускулистого Laphine... скажи ему принести мне еды, пока я не умер.
+It doesn't have to be delicious...just give me any food...I feel so weak that I can't even walk.	Не обязательно вкусной... просто дай любой еды... Я такой слабый, что даже ходить не могу.
+Ah, I felt so dizzy that my head was spinning before, and now I can't see anything at all! Is it night or day? I'm so hungry...	А, раньше у меня так кружилась голова, что всё плыло, а теперь я вообще ничего не вижу! Ночь или день? Я такой голодный...
+A glass of red potion for breakfast~another glass of red potion for lunch~you're already addicted~ Ah, I'm too hungry to sing...	Стакан красного зелья на завтрак~ ещё стакан красного зелья на обед~ ты уже зависим~ А, я слишком голоден, чтобы петь...
+You are not wearing the correct equipment	На тебе неправильное снаряжение
+Where is your shield?	Где твой щит?
+Set Item	Сетовый предмет
+Quest	Квест
+Confirm Image	Проверить изображение
+Which set item?	Какой сетовый предмет?
+Nine	Nine
+Mushroom	Mushroom
+I don't want it	Не хочу
+Start the Quest(5)	Начать квест(5)
+Before receiving Mushroom's	Перед получением Mushroom
+Mushroom's 5	Mushroom 5
+Delete all quests	Удалить все квесты
+You're here to confirm images?	Ты здесь, чтобы проверить изображения?
+What you see right now is a regular expression.	То, что ты сейчас видишь, — обычное выражение.
+and this is smiling.	а это улыбка.
+You want a little more smile?	Хочешь чуть больше улыбки?
+This is a hungry expression...	Это голодное выражение...
+Confirm and report, okay?	Проверь и доложи, ладно?
+EEK!	ОЙ!
+[Briquet toothpick]	[Зубочистка Briquet]
+Tell me all that you want!	Расскажи мне всё, что хочешь!
+Quest Initialization	Сброс квеста
+20 Star Shape Mushrooms	20 Star Shape Mushrooms
+Right before doodle research	Перед исследованием каракулей
+Right before final compensation	Перед финальной наградой
+[Operation Briquet]	[Операция Briquet]
+- You have too many items to proceed with the conversation	- У тебя слишком много предметов, чтобы продолжить разговор
+How did you get up here?	Как ты сюда поднялся?
+You couldn't seem more frail!	Слабее тебя и представить нельзя!
+I have a job for you, so strengthen yourself to the level of an incubus and then return to me!	У меня есть для тебя работа, так что укрепись до уровня Incubus и возвращайся ко мне!
+Busy, busy, busy! Monsters, I have to create more monsters!	Занят, занят, занят! Монстры, нужно создать ещё монстров!
+Danger! I don't know when attack will come!	Опасность! Не знаю, когда будет нападение!
+It's coming! It's all coming!	Приближается! Всё приближается!
+Like a tsunami!!	Как цунами!!
+What's coming?	Что приближается?
+Please tell me about Bifrost.	Пожалуйста, расскажи мне о Bifrost.
+EEEK!	О-О-ОЙ!
+How did you get up here? I kept many monsters around the tower!	Как ты сюда поднялся? Я же расставил вокруг башни много монстров!
+There's no way anyone could have invaded it! That means, you... you are!	Никто не мог сюда вторгнуться! Значит, ты... ты — это!
+You have to be!	Это должен быть ты!
+I want to know about the tower.	Я хочу узнать о башне.
+It's a talking worm!	Это говорящий червяк!
+A tower? What tower?	Башня? Какая башня?
+This was a tower?	Это была башня?
+Why am I in a tower?	Почему я в башне?
+It's been so long that I forgot everything!	Прошло столько времени, что я всё забыл!
+Why am I a bug?	Почему я насекомое?
+You monster!	Ах ты монстр!
+Just because I made you without much effort are your eyes just that much deficient?!	Неужели только потому, что я создал тебя без особых усилий, твои глаза такие уж никудышные?!
+Professor Worm probes his own face and becomes shocked. He sees his own face through the silver plate and is really shocked.	Профессор Червяк ощупывает собственное лицо и шокирован. Он видит своё лицо в серебряной тарелке и ужасно потрясён.
+When did my handsome face become like this? My name is...	Когда моё красивое лицо стало таким? Меня зовут...
+Professor Worm!	Профессор Червяк!
+Wait, no that's not it..	Погоди, нет, не то..
+My goodness, I even forgot the name!	Боже мой, я даже имя забыл!
+Don't just stand there please go and find my portrait!	Не стой так, пожалуйста, пойди найди мой портрет!
+I'm busy!	Я занят!
+Why should I!	С чего бы это!
+You came all the way up here in your free time and you are telling me you're busy?!	Ты в свободное время пришёл аж сюда, а теперь говоришь, что занят?!
+Well, you have to be curious.	Ну, тебе же должно быть интересно.
+While my memory got worse my intuition improved so much!	Память у меня ухудшилась, зато интуиция очень улучшилась!
+If you want to hear what you want to hear help me get my memory back!	Если хочешь услышать то, что хочешь, помоги мне вернуть память!
+That's a difficult question.	Сложный вопрос.
+I definitely knew it even until a few hundred years back but I forgot it clearly now.	Ещё несколько сотен лет назад я точно это знал, а теперь начисто забыл.
+I can't do anything but what I do best now.	Теперь я могу делать только то, что умею лучше всего.
+Creating monsters and letting them loose.	Создавать монстров и выпускать их.
+Bifrost? It's sleeping.	Bifrost? Он спит.
+It's in a deep sleep.	Он спит глубоким сном.
+I might also be sleeping a lot later..	Может, и я потом буду много спать..
+It's going to be my turn next!	Следующим буду я!
+No, no! I can't just be the one to take it.	Нет, нет! Нельзя, чтобы всё досталось именно мне.
+Monsters, I have to let more monsters loose!	Монстры, нужно выпустить ещё монстров!
+This is my portrait?	Это мой портрет?
+This is how I used to look?	Вот каким я когда-то был?
+Oh yeah, it is me!	О да, это я!
+But how did I become like this?	Но как я стал таким?
+I am remembering something vaguely...	Что-то смутно вспоминаю...
+The weather, the landscape at the time...	Погода, пейзаж того времени...
