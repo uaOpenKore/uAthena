@@ -85857,3 +85857,303 @@ Man, I feel great! Hah hah!	Ох, як мені добре! Ха-ха!
 Hey, gimme one more drink!	Гей, налий мені ще!
 So--*Hic* What I was...	Тож--*Ік* Що я там...
 Oog, dizzy... I say sayin',	Ох, голова паморочиться... Кажу ж,
+that guy that ^32CD32snuck out to	того типа, що ^32CD32потай вийшов у
+sea on a boat^000000? You know	море на човні^000000? Знаєш,
+*Hic* why he came back	*Ік* чому він повернувся
+so early? You won't believe it!	так рано? Не повіриш!
+Hah hah! He--*Hic*	Ха-ха! Він--*Ік*
+He thought he saw a ^DBDB70ghost^000000!	Йому здалося, що він бачив ^DBDB70привида^000000!
+Bwah hah hah! Oooog... Hey...	Бва-ха-ха! У-у-у... Гей...
+Maybe I should check	Може, варто навідатися
+on ^32CD32Kurdi's father since	до ^32CD32батька Курді, адже
+he's a fisherman^000000	він рибалка^000000
+Umm... Zzz...	Е-е... Хр-р...
+Why?! Why can't I take	Чому?! Чому мені не можна
+my boat out to sea? I hafta	виходити в море на човні? Я мушу
+catch fish to make a living!	ловити рибу, щоб заробляти на життя!
+What, they expect me to starve	Що, вони хочуть, щоб я помер
+to death or something?! Huh?!	з голоду чи що?! Га?!
+^3355FFThis boat seems to 	^3355FFЦей човен, здається, 
+be in decent condition.	у пристойному стані.
+Who could its owner be?^000000	Хто ж її власник?^000000
+^3355FFThis must be the boat that	^3355FFЦе, мабуть, той човен,
+Karyn was talking about.	про який казала Карін.
+It seems to be in pretty	Здається, він у
+good shape. Now, the	доброму стані. Тепер
+monastery should be	монастир має бути
+southwest from here...^000000	на південному заході звідси...^000000
+Long time no see,	Давно не бачилися,
+Larjes!	Ларьесе!
+I had a tough time following	Мені було важко стежити
+you, you know? I actually	за тобою, знаєш? Я навіть
+almost lost you once. You	раз ледь тебе не загубив. Ти,
+must be wondering why	мабуть, гадаєш, чому
+I'm here. If you'll listen,	я тут. Якщо вислухаєш,
+I'll explain everything.	я все поясню.
+According to our investigation, Arunafeltz is definitely involved	За нашим розслідуванням, Arunafeltz точно причетний
+in this case. We've been watching you since you're somehow related	до цієї справи. Ми стежили за тобою, бо ти якось пов'язаний
+to that high ranked official from Arunafeltz. I apologize for that.	з тим високопоставленим урядовцем з Arunafeltz. Перепрошую за це.
+This is an international	Це міжнародний
+incident, so to prevent any	інцидент, тож щоб запобігти
+intel leaks to Arunafeltz,	витоку даних до Arunafeltz,
+we've had to be much stricter	нам довелося набагато суворіше
+with securing and protecting	берегти й захищати
+all information for this case.	всю інформацію щодо цієї справи.
+Anyway, I've decided to	Хай там як, я вирішив
+reveal myself to you since	відкритися тобі, бо
+I'm the only one that can help	лише я можу допомогти
+you right now. You're thinking	тобі зараз. Ти ж думаєш
+of using that boat, aren't you?	скористатися тим човном, так?
+If you don't have the skills,	Якщо в тебе немає вмінь,
+knowledge, and preparation	знань і підготовки,
+to sail those waters ahead,	щоб пройти ті води,
+you'll probably wreck the	ти, мабуть, розіб'єш
+boat. You'll make it if you're lucky but... That's a lot of luck.	човен. Якщо пощастить, доберешся, але... Це багато везіння.
+I'll help you sail this	Я допоможу тобі довести
+boat to get where you're	цей човен туди, куди ти
+going. But if you fail, there's	прямуєш. Але якщо зазнаєш невдачі, можливо,
+a chance you might have to	доведеться
+sail this boat on your own if I'm not here. So, you ready to go?	вести човен самому, якщо мене не буде поруч. То що, готовий вирушати?
+Are you ready to go	Готовий підніматися
+aboard? I'll help you	на борт? Я допоможу тобі
+sail to that monastery,	доплисти до того монастиря,
+but if you fail while you're	але якщо там зазнаєш
+there, I might not be here	невдачі, мене може не бути
+when you come back.	тут, коли повернешся.
+I don't like this place.	Мені не подобається це місце.
+You'd be better be careful	Будь тут обережнішим,
+around here with those weird	тут бігають якісь
+creatures running around.	дивні істоти.
+Good, you're back	Добре, ти повернувся
+I know that there's still	Я знаю, що на цьому острові
+things on this island that	ще є речі, які
+you want to investigate,	ти хочеш дослідити,
+but did you want to leave	але чи не хочеш покинути
+this place for a while?	це місце на якийсь час?
+Alight, let's go.	Гаразд, рушаймо.
+Did you still want to	Ти все ще хочеш
+Alright, but be careful.	Гаразд, але будь обережний.
+^3355FFThe village is totally	^3355FFУ селі цілковита
+silent, as if all life had	тиша, наче все живе
+abandoned it. You look	його покинуло. Ти
+around and see that something	озираєшся й бачиш, що щось
+was here a few hours ago, but	було тут кілька годин тому, але
+it's somewhere else now.^000000	зараз воно деінде.^000000
+^3355FFWhatever it was,	^3355FFЩо б це не було,
+it definitely wasn't	це точно була не
+human. What kind of	людина. Що ж це за
+creature could it be?^000000	істота?^000000
+^3355FFThere are traces of	^3355FFТут є сліди
+humans around here,	людей, а також
+along with some kind	якоїсь істоти, яку
+of creature that you	ти не можеш точно
+can't clearly identify.^000000	розпізнати.^000000
+^3355FFA strange scent strikes	^3355FFДивний запах б'є
+you as you enter this field of	тобі в ніс, щойно ти заходиш у
+grass. A few ^32CD32animal corpses^3355FF	трави. Кілька ^32CD32трупів тварин^3355FF
+are strewn around the ground.^000000	розкидано по землі.^000000
+^3355FFThere is a dead crow on the ground.	^3355FFНа землі лежить мертва ворона.
+^3355FFThe sight of this ^32CD32dead	^3355FFВигляд цієї ^32CD32мертвої
+crow^3355FF makes you feel	ворони^3355FF чомусь
+uneasy for some reason.^000000	тебе бентежить.^000000
+^3355FFYou decide not to touch	^3355FFТи вирішуєш не чіпати
+the animal's carcass.^000000	тушу тварини.^000000
+^3355FFYou notice some grass sap	^3355FFТи помічаєш на дзьобі ворони
+on the crow's beak, so it	трав'яний сік, тож вона,
+must have been nibbling on	мабуть, клювала
+some grass. Some feathers	траву. Частини пір'я
+are missing, revealing	бракує, і під ним видно
+scaly, snake-like skin.^000000	луската, зміїна шкіра.^000000
+Did this grass...?	Невже ця трава...?
+^3355FFThis grass must be the	^3355FFЦя трава, мабуть, —
+main ingredient of the	головний інгредієнт
+poison used to kill the	отрути, якою вбили
+Gaebolg family princes.^000000	принців родини Gaebolg.^000000
+Looks like I just hit	Схоже, я щойно зірвав
+the jackpot. Huh?	джекпот. Га?
+Someone behi--	Хтось позаду--
+^3355FFA sharp, throbbing pain	^3355FFГострий, пульсівний біль
+assails the back of your	пронизує твою
+head as you fall into	потилицю, і ти
+unconsciousness...^000000	втрачаєш свідомість...^000000
+^3355FFThe door won't budge:	^3355FFДвері не піддаються:
+you can't go through.^000000	пройти не можна.^000000
+^3355FFThe pressure on your	^3355FFТиск на
+stomach and the blood	живіт і кров, що
+rushing to your head tells	приливає до голови, підказують
+you someone is carrying you	тобі, що хтось несе тебе
+over his shoulder. He stops,	на плечі. Він зупиняється,
+and you hear a faint voice.^000000	і ти чуєш слабкий голос.^000000
+^3355FFThe faint voice steadily	^3355FFСлабкий голос поступово
+grows stronger and more	стає сильнішим і
+distinct--someone's calling	чіткішим — хтось кличе
+your name. You feel cold water	тебе на ім'я. Ти відчуваєш, як холодна вода
+trickle through your lips, and	стікає крізь губи, а
+then you regain your senses.^000000	тоді приходиш до тями.^000000
+That was too close.	Це було надто близько.
+For a second there,	На мить
+I thought I lost you.	я подумав, що втратив тебе.
+Larjes...? What...	Ларьесе...? Що...
+Ugh, my head...	Ох, моя голова...
+Try not to move for a while.	Постарайся якийсь час не рухатися.
+I had a bad feeling waiting	У мене було погане передчуття, поки я
+for you on the boat. Lucky	чекав на тебе в човні. На
+thing. When I found you,	щастя. Коли я тебе знайшов,
+these strange creatures	ці дивні істоти
+were savagely attacking you!	люто на тебе нападали!
+You saved me?	Ти мене врятував?
+Thank you. Do you	Дякую. Ти,
+happen to know what	часом, не знаєш, що
+those creatures were?	то були за істоти?
+No clue. They looked	Гадки не маю. Вони були схожі
+like humans, but... They	на людей, але... Вони
+definitely weren't. Once	точно ними не були. Щойно
+I killed them, they all	я їх убив, вони всі
+turned into sand.	перетворилися на пісок.
+Isn't... Isn't that...?	Хіба... Хіба це не...?
+It seems it's just like the	Схоже, він такий самий, як ті
+creatures that kidnapped	істоти, що викрали
+you, but... I wonder why	тебе, але... Цікаво, чому
+he's not attacking us.	він на нас не нападає.
+I guess you'll have to go	Мабуть, доведеться підійти
+right up to him and ask.	прямо до нього й спитати.
+Be careful. That guy	Обережно. Цей тип
+looks pretty dangerous.	виглядає досить небезпечним.
+Grrr~!!!	Гр-р-р~!!!
+What the hell...!?	Що за чорт...!?
+So... This is the	Отже... Ось справжня
+island's true nature.	природа цього острова.
+Someone like me won't	Такі, як я, довго не
+survive long in a place	протягнуть у такому
+like this. I'm going to wait	місці. Я чекатиму
+for you in the boat. Learn	тебе в човні. Дізнайся
+what you need to learn, and	все, що треба, і
+That guy was Tristam III?!	Той тип був Тристамом III?!
+This explains a lot, I suppose.	Що ж, це багато що пояснює.
+I'll report this along with the	Я доповім про це разом із
+voucher. So Arunafeltz was	посвідченням. Отже, Arunafeltz
+behind that poison grass too.	стояв і за тією отруйною травою.
+I'm shocked over this	Я приголомшений усім
+whole debacle. I'm sure	цим безладом. Певен,
+the Rune-Midgarts royal family	королівська родина Rune-Midgarts
+will be in an uproar over this.	здійме через це бучу.
+To think that we're involved	Подумати лише, що ми втягнуті
+in something this huge...	в щось таке величезне...
+Anyway, we better get...	Хай там як, нам краще...
+This is huge!	Це величезна справа!
+“Did you still want to	“Ти все ще хочеш
+yes	так
+^3355FFIt's just a bunch	^3355FFЦе просто купа
+of old, moldy books.^000000	старих запліснявілих книжок.^000000
+^3355FFThere's a book stained	^3355FFТут є книжка, заплямована
+with blood amongst all	кров'ю, серед усіх
+these old, moldy books.^000000	цих старих запліснявілих книжок.^000000
+^3355FFThat book was probably	^3355FFТа книжка, мабуть,
+worthless to you anyway.^000000	усе одно була тобі ні до чого.^000000
+^3355FFThere are old books	^3355FFТут усюди розкидані
+scattered all over here.^000000	старі книжки.^000000
+^3355FFHe's dead.^000000	^3355FFВін мертвий.^000000
+^3355FFYou bring your ears more	^3355FFТи нахиляєшся вухом
+closely to his mouth: it	ближче до його рота:
+seems that he really is	здається, він справді
+still barely alive.^000000	ледь-ледь живий.^000000
+Touch Him	Торкнутися його
+This man...	Цей чоловік...
+He's so familiar	Він такий знайомий
+^3355FFAs you touch him, the	^3355FFЩойно ти торкаєшся його,
+man suddenly jumps	чоловік раптом схоплюється
+up with a crazed yowl.^000000	з божевільним виттям.^000000
+^3355FFYou don't feel	^3355FFТобі не досить
+comfortable enough	зручно, щоб
+to touch this man.^000000	торкатися цього чоловіка.^000000
+^3355FFHe's dead... Now...^000000	^3355FFВін мертвий... Тепер...^000000
+^3355FFYou have no idea why	^3355FFТи гадки не маєш, чому
+this dead man is moving	цей мрець рухається,
+around, so you decided to	тож вирішуєш
+examine him. In his jacket,	оглянути його. У його куртці
+you find a shining medal...^000000	ти знаходиш блискучу медаль...^000000
+This medal...	Ця медаль...
+This means that	Це означає, що
+this man is...!	цей чоловік...!
+Now I finally have some	Нарешті в мене є трохи
+time to take a break.	часу перепочити.
+Too many followers are	Забагато послідовників
+crowding High Priestess	юрмиться біля верховної жриці
+Niren, and they're giving	Нірен, і через них
+me so much work to do!	у мене стільки роботи!
+a friend of our pope?	друг нашої Папи?
+I think I saw you talk	Здається, я бачила, як ти
+to her a while ago...	нещодавно з нею говорив...
+I don't understand why	Не розумію, чому
+High Priestess Niren wants	верховна жриця Нірен хоче
+to go to war. I actually think	війни. Насправді я думаю,
+that in her heart, she doesn't	що в душі вона її не
+want it. She's sweet and kind	хоче. Вона мила й добра,
+once you get to know her.	коли пізнаєш її ближче.
+She loves children...	Вона любить дітей...
+She's like a mother to	Вона як мати для
+all the kids in Arunafeltz.	всіх дітей Arunafeltz.
+She even brought our pope to	Вона навіть привезла нашу Папу до
+Rachel when she was a baby,	Rachel ще немовлям
+raising her like her own child.	і виховала як рідну дитину.
+If you didn't know she	Якби ти не знав, що вона
+was our pope, it'd be easy	наша Папа, її легко було б
+to mistake her for High	прийняти за доньку верховної
+Priestess Niren's daughter.	жриці Нірен.
+I heard that I could make	Я чув, що в Morroc можна
+a killing in Morroc, which is	добре заробити, тому
+why I moved my business here.	я й переніс сюди свою справу.
+But it looks like the weather	Але, схоже, погода
+is going to kill me first!	вб'є мене раніше!
+How did you hear of Morroc?	Як ти почув про Morroc?
+I... I just told you.	Я... Я ж щойно тобі сказав.
+I heard that Morroc is	Я чув, що в Morroc
+full customers willing to	повно покупців, готових
+buy things at premium prices.	купувати за завищеними цінами.
+Ugh, but it's a burning hell!	Ох, але це ж пекло!
+I don't even care about making	Мені вже байдуже на
+money anymore! I just want to	заробіток! Я просто хочу
+be somewhere cool, drinking	бути десь у прохолоді й пити
+a nice, frosty drink! You know,	приємний крижаний напій! Знаєш,
+I might just leave this town	я, може, просто поїду з цього міста
+tomorrow. Forget this desert!	завтра. До біса цю пустелю!
+Ah, that's right. Don't they	А, точно. Хіба тут не
+sell some sweet, heavenly	продають солодкий, райський
+drink around here? You know,	напій? Знаєш,
+near the pond in the middle	біля ставка посеред
+of Morroc? Before I leave,	Morroc? Перш ніж поїхати,
+I want to taste that drink...	я хочу скуштувати той напій...
+Say, isn't there a wandering	Слухай, хіба біля ставка
+drink merchant near the pond	посеред Morroc немає мандрівного
+in the middle of Morroc. Oh,	торговця напоями? Ох,
+what I would do to have that	чого б я не дав за той
+delicious drink he's selling...	смачний напій, що він продає...
+Oh, the heat's getting to me...	Ох, ця спека мене доконає...
+And I'm running out of sweat	І піт у мене
+to sweat... I think I'm going	вже закінчується... Здається, я
+to faint soon! I need a drink!	скоро знепритомнію! Мені треба випити!
+*Sweat*	*Піт*
+Give Fruit Wine	Дати Fruit Wine
+Quietly Watch Him	Мовчки спостерігати
+Oh, thank you! This	О, дякую! Як
+smells so heavenly...	райськи пахне...
+Is this that famous drink	Це той славетний напій,
+that I keep hearing about?	про який я стільки чую?
+Ahhh! That hit the spot!	А-а-ах! Саме те, що треба!
+It's so refreshing and so	Такий освіжальний і такий
+exotic, like... Like... Those	екзотичний, наче... Наче... Ті
+dancers in Comodo! Ahhhh!	танцівниці в Comodo! А-а-ах!
+Thank you so much, friend!	Щиро дякую, друже!
+way I can repay you.	спосіб тобі віддячити.
+Ah, here we go. Take it.	А, ось. Візьми.
+What th--?	Що за--?
+^3355FFThe merchant giggled,	^3355FFТорговець захихотів,
+note from under his sleeve.	записку з-під рукава.
+You open the note, and	Ти розгортаєш записку й
+read its message.^000000	читаєш послання.^000000
+The time for us to act	Знову настав час
+has come once again.	нам діяти.
+Please come see me	Будь ласка, прийди до мене,
+once you get the chance.	щойно матимеш нагоду.
+ - Bekento^000000	 - Бекенто^000000
+So... This means...	Отже... Це означає...
