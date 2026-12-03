@@ -85857,3 +85857,303 @@ Man, I feel great! Hah hah!	Ох, как мне хорошо! Ха-ха!
 Hey, gimme one more drink!	Эй, налей мне ещё!
 So--*Hic* What I was...	Так--*Ик* Что я там...
 Oog, dizzy... I say sayin',	Ох, голова кружится... Говорю же,
+that guy that ^32CD32snuck out to	того типа, что ^32CD32тайком вышел в
+sea on a boat^000000? You know	море на лодке^000000? Знаешь,
+*Hic* why he came back	*Ик* почему он вернулся
+so early? You won't believe it!	так рано? Не поверишь!
+Hah hah! He--*Hic*	Ха-ха! Он--*Ик*
+He thought he saw a ^DBDB70ghost^000000!	Ему показалось, что он видел ^DBDB70призрака^000000!
+Bwah hah hah! Oooog... Hey...	Бва-ха-ха! У-у-у... Эй...
+Maybe I should check	Может, стоит наведаться
+on ^32CD32Kurdi's father since	к ^32CD32отцу Курди, ведь
+he's a fisherman^000000	он рыбак^000000
+Umm... Zzz...	Э-э... Хр-р...
+Why?! Why can't I take	Почему?! Почему мне нельзя
+my boat out to sea? I hafta	выходить в море на лодке? Я должен
+catch fish to make a living!	ловить рыбу, чтобы зарабатывать на жизнь!
+What, they expect me to starve	Что, они хотят, чтобы я умер
+to death or something?! Huh?!	с голоду или что?! А?!
+^3355FFThis boat seems to 	^3355FFЭта лодка, кажется,
+be in decent condition.	в приличном состоянии.
+Who could its owner be?^000000	Кто же её владелец?^000000
+^3355FFThis must be the boat that	^3355FFЭто, наверное, та лодка,
+Karyn was talking about.	о которой говорила Карин.
+It seems to be in pretty	Кажется, она в
+good shape. Now, the	хорошем состоянии. Теперь
+monastery should be	монастырь должен быть
+southwest from here...^000000	к юго-западу отсюда...^000000
+Long time no see,	Давно не виделись,
+Larjes!	Ларьес!
+I had a tough time following	Мне было трудно следить
+you, you know? I actually	за тобой, знаешь? Я даже
+almost lost you once. You	раз чуть тебя не потерял. Ты,
+must be wondering why	наверное, гадаешь, почему
+I'm here. If you'll listen,	я здесь. Если выслушаешь,
+I'll explain everything.	я всё объясню.
+According to our investigation, Arunafeltz is definitely involved	По нашему расследованию, Arunafeltz точно причастен
+in this case. We've been watching you since you're somehow related	к этому делу. Мы следили за тобой, потому что ты как-то связан
+to that high ranked official from Arunafeltz. I apologize for that.	с тем высокопоставленным чиновником из Arunafeltz. Прошу за это прощения.
+This is an international	Это международный
+incident, so to prevent any	инцидент, так что, чтобы предотвратить
+intel leaks to Arunafeltz,	утечку данных в Arunafeltz,
+we've had to be much stricter	нам пришлось гораздо строже
+with securing and protecting	беречь и защищать
+all information for this case.	всю информацию по этому делу.
+Anyway, I've decided to	Как бы то ни было, я решил
+reveal myself to you since	открыться тебе, потому что
+I'm the only one that can help	только я могу помочь
+you right now. You're thinking	тебе сейчас. Ты ведь думаешь
+of using that boat, aren't you?	воспользоваться той лодкой, да?
+If you don't have the skills,	Если у тебя нет умений,
+knowledge, and preparation	знаний и подготовки,
+to sail those waters ahead,	чтобы пройти те воды,
+you'll probably wreck the	ты, наверное, разобьёшь
+boat. You'll make it if you're lucky but... That's a lot of luck.	лодку. Если повезёт, доберёшься, но... Это много везения.
+I'll help you sail this	Я помогу тебе довести
+boat to get where you're	эту лодку туда, куда ты
+going. But if you fail, there's	направляешься. Но если потерпишь неудачу, возможно,
+a chance you might have to	придётся
+sail this boat on your own if I'm not here. So, you ready to go?	вести лодку самому, если меня не будет рядом. Ну что, готов отправляться?
+Are you ready to go	Готов подниматься
+aboard? I'll help you	на борт? Я помогу тебе
+sail to that monastery,	доплыть до того монастыря,
+but if you fail while you're	но если там потерпишь
+there, I might not be here	неудачу, меня может не быть
+when you come back.	здесь, когда вернёшься.
+I don't like this place.	Мне не нравится это место.
+You'd be better be careful	Будь здесь осторожнее,
+around here with those weird	тут бегают какие-то
+creatures running around.	странные существа.
+Good, you're back	Хорошо, ты вернулся
+I know that there's still	Я знаю, что на этом острове
+things on this island that	ещё есть вещи, которые
+you want to investigate,	ты хочешь исследовать,
+but did you want to leave	но не хочешь ли покинуть
+this place for a while?	это место на какое-то время?
+Alight, let's go.	Ладно, отправляемся.
+Did you still want to	Ты всё ещё хочешь
+Alright, but be careful.	Ладно, но будь осторожен.
+^3355FFThe village is totally	^3355FFВ деревне полная
+silent, as if all life had	тишина, будто всё живое
+abandoned it. You look	её покинуло. Ты
+around and see that something	оглядываешься и видишь, что что-то
+was here a few hours ago, but	было здесь несколько часов назад, но
+it's somewhere else now.^000000	сейчас оно в другом месте.^000000
+^3355FFWhatever it was,	^3355FFЧто бы это ни было,
+it definitely wasn't	это точно был не
+human. What kind of	человек. Что же это за
+creature could it be?^000000	существо?^000000
+^3355FFThere are traces of	^3355FFЗдесь есть следы
+humans around here,	людей, а также
+along with some kind	какого-то существа, которое
+of creature that you	ты не можешь точно
+can't clearly identify.^000000	опознать.^000000
+^3355FFA strange scent strikes	^3355FFСтранный запах бьёт
+you as you enter this field of	тебе в нос, как только ты входишь в
+grass. A few ^32CD32animal corpses^3355FF	траву. Несколько ^32CD32трупов животных^3355FF
+are strewn around the ground.^000000	разбросано по земле.^000000
+^3355FFThere is a dead crow on the ground.	^3355FFНа земле лежит мёртвая ворона.
+^3355FFThe sight of this ^32CD32dead	^3355FFВид этой ^32CD32мёртвой
+crow^3355FF makes you feel	вороны^3355FF почему-то
+uneasy for some reason.^000000	тебя тревожит.^000000
+^3355FFYou decide not to touch	^3355FFТы решаешь не трогать
+the animal's carcass.^000000	тушу животного.^000000
+^3355FFYou notice some grass sap	^3355FFТы замечаешь на клюве вороны
+on the crow's beak, so it	травяной сок, так что она,
+must have been nibbling on	наверное, клевала
+some grass. Some feathers	траву. Части перьев
+are missing, revealing	не хватает, и под ними видна
+scaly, snake-like skin.^000000	чешуйчатая, змеиная кожа.^000000
+Did this grass...?	Неужели эта трава...?
+^3355FFThis grass must be the	^3355FFЭта трава, наверное, —
+main ingredient of the	главный ингредиент
+poison used to kill the	яда, которым убили
+Gaebolg family princes.^000000	принцев семьи Gaebolg.^000000
+Looks like I just hit	Похоже, я только что сорвал
+the jackpot. Huh?	джекпот. А?
+Someone behi--	Кто-то сзади--
+^3355FFA sharp, throbbing pain	^3355FFОстрая, пульсирующая боль
+assails the back of your	пронзает твой
+head as you fall into	затылок, и ты
+unconsciousness...^000000	теряешь сознание...^000000
+^3355FFThe door won't budge:	^3355FFДверь не поддаётся:
+you can't go through.^000000	пройти нельзя.^000000
+^3355FFThe pressure on your	^3355FFДавление на
+stomach and the blood	живот и кровь, которая
+rushing to your head tells	приливает к голове, подсказывают
+you someone is carrying you	тебе, что кто-то несёт тебя
+over his shoulder. He stops,	на плече. Он останавливается,
+and you hear a faint voice.^000000	и ты слышишь слабый голос.^000000
+^3355FFThe faint voice steadily	^3355FFСлабый голос постепенно
+grows stronger and more	становится сильнее и
+distinct--someone's calling	отчётливее — кто-то зовёт
+your name. You feel cold water	тебя по имени. Ты чувствуешь, как холодная вода
+trickle through your lips, and	стекает сквозь губы, а
+then you regain your senses.^000000	потом приходишь в себя.^000000
+That was too close.	Это было слишком близко.
+For a second there,	На мгновение
+I thought I lost you.	я подумал, что потерял тебя.
+Larjes...? What...	Ларьес...? Что...
+Ugh, my head...	Ох, моя голова...
+Try not to move for a while.	Постарайся какое-то время не двигаться.
+I had a bad feeling waiting	У меня было плохое предчувствие, пока я
+for you on the boat. Lucky	ждал тебя в лодке. К
+thing. When I found you,	счастью. Когда я тебя нашёл,
+these strange creatures	эти странные существа
+were savagely attacking you!	яростно на тебя нападали!
+You saved me?	Ты меня спас?
+Thank you. Do you	Спасибо. Ты,
+happen to know what	случайно, не знаешь, что
+those creatures were?	это были за существа?
+No clue. They looked	Понятия не имею. Они были похожи
+like humans, but... They	на людей, но... Они
+definitely weren't. Once	точно ими не были. Как только
+I killed them, they all	я их убил, они все
+turned into sand.	превратились в песок.
+Isn't... Isn't that...?	Разве... Разве это не...?
+It seems it's just like the	Похоже, он такой же, как те
+creatures that kidnapped	существа, которые похитили
+you, but... I wonder why	тебя, но... Интересно, почему
+he's not attacking us.	он на нас не нападает.
+I guess you'll have to go	Наверное, придётся подойти
+right up to him and ask.	прямо к нему и спросить.
+Be careful. That guy	Осторожно. Этот тип
+looks pretty dangerous.	выглядит довольно опасным.
+Grrr~!!!	Гр-р-р~!!!
+What the hell...!?	Что за чёрт...!?
+So... This is the	Значит... Вот истинная
+island's true nature.	природа этого острова.
+Someone like me won't	Такие, как я, долго не
+survive long in a place	протянут в таком
+like this. I'm going to wait	месте. Я буду ждать
+for you in the boat. Learn	тебя в лодке. Узнай
+what you need to learn, and	всё, что нужно, и
+That guy was Tristam III?!	Тот тип был Тристамом III?!
+This explains a lot, I suppose.	Что ж, это многое объясняет.
+I'll report this along with the	Я доложу об этом вместе с
+voucher. So Arunafeltz was	удостоверением. Значит, Arunafeltz
+behind that poison grass too.	стоял и за той ядовитой травой.
+I'm shocked over this	Я потрясён всей
+whole debacle. I'm sure	этой катастрофой. Уверен,
+the Rune-Midgarts royal family	королевская семья Rune-Midgarts
+will be in an uproar over this.	поднимет из-за этого шум.
+To think that we're involved	Подумать только, что мы втянуты
+in something this huge...	во что-то настолько огромное...
+Anyway, we better get...	Как бы то ни было, нам лучше...
+This is huge!	Это огромное дело!
+“Did you still want to	“Ты всё ещё хочешь
+yes	да
+^3355FFIt's just a bunch	^3355FFЭто просто куча
+of old, moldy books.^000000	старых заплесневелых книг.^000000
+^3355FFThere's a book stained	^3355FFЗдесь есть книга, запятнанная
+with blood amongst all	кровью, среди всех
+these old, moldy books.^000000	этих старых заплесневелых книг.^000000
+^3355FFThat book was probably	^3355FFТа книга, наверное,
+worthless to you anyway.^000000	всё равно была тебе ни к чему.^000000
+^3355FFThere are old books	^3355FFЗдесь повсюду разбросаны
+scattered all over here.^000000	старые книги.^000000
+^3355FFHe's dead.^000000	^3355FFОн мёртв.^000000
+^3355FFYou bring your ears more	^3355FFТы наклоняешься ухом
+closely to his mouth: it	ближе к его рту:
+seems that he really is	кажется, он правда
+still barely alive.^000000	едва-едва жив.^000000
+Touch Him	Прикоснуться к нему
+This man...	Этот мужчина...
+He's so familiar	Он такой знакомый
+^3355FFAs you touch him, the	^3355FFКак только ты касаешься его,
+man suddenly jumps	мужчина вдруг вскакивает
+up with a crazed yowl.^000000	с безумным воем.^000000
+^3355FFYou don't feel	^3355FFТебе не настолько
+comfortable enough	удобно, чтобы
+to touch this man.^000000	трогать этого мужчину.^000000
+^3355FFHe's dead... Now...^000000	^3355FFОн мёртв... Теперь...^000000
+^3355FFYou have no idea why	^3355FFТы понятия не имеешь, почему
+this dead man is moving	этот мертвец двигается,
+around, so you decided to	так что решаешь
+examine him. In his jacket,	осмотреть его. В его куртке
+you find a shining medal...^000000	ты находишь блестящую медаль...^000000
+This medal...	Эта медаль...
+This means that	Это значит, что
+this man is...!	этот мужчина...!
+Now I finally have some	Наконец у меня есть немного
+time to take a break.	времени передохнуть.
+Too many followers are	Слишком много последователей
+crowding High Priestess	толпится возле верховной жрицы
+Niren, and they're giving	Нирен, и из-за них
+me so much work to do!	у меня столько работы!
+a friend of our pope?	друг нашей Папы?
+I think I saw you talk	Кажется, я видела, как ты
+to her a while ago...	недавно с ней говорил...
+I don't understand why	Не понимаю, почему
+High Priestess Niren wants	верховная жрица Нирен хочет
+to go to war. I actually think	войны. На самом деле я думаю,
+that in her heart, she doesn't	что в душе она её не
+want it. She's sweet and kind	хочет. Она милая и добрая,
+once you get to know her.	когда узнаешь её поближе.
+She loves children...	Она любит детей...
+She's like a mother to	Она как мать для
+all the kids in Arunafeltz.	всех детей Arunafeltz.
+She even brought our pope to	Она даже привезла нашу Папу в
+Rachel when she was a baby,	Rachel ещё младенцем
+raising her like her own child.	и вырастила как родного ребёнка.
+If you didn't know she	Если бы ты не знал, что она
+was our pope, it'd be easy	наша Папа, её легко было бы
+to mistake her for High	принять за дочь верховной
+Priestess Niren's daughter.	жрицы Нирен.
+I heard that I could make	Я слышал, что в Morroc можно
+a killing in Morroc, which is	хорошо заработать, поэтому
+why I moved my business here.	я и перенёс сюда своё дело.
+But it looks like the weather	Но, похоже, погода
+is going to kill me first!	убьёт меня раньше!
+How did you hear of Morroc?	Как ты услышал о Morroc?
+I... I just told you.	Я... Я же только что тебе сказал.
+I heard that Morroc is	Я слышал, что в Morroc
+full customers willing to	полно покупателей, готовых
+buy things at premium prices.	покупать по завышенным ценам.
+Ugh, but it's a burning hell!	Ох, но это же пекло!
+I don't even care about making	Мне уже плевать на
+money anymore! I just want to	заработок! Я просто хочу
+be somewhere cool, drinking	быть где-нибудь в прохладе и пить
+a nice, frosty drink! You know,	приятный ледяной напиток! Знаешь,
+I might just leave this town	я, может, просто уеду из этого города
+tomorrow. Forget this desert!	завтра. К чёрту эту пустыню!
+Ah, that's right. Don't they	А, точно. Разве здесь не
+sell some sweet, heavenly	продают сладкий, райский
+drink around here? You know,	напиток? Знаешь,
+near the pond in the middle	у пруда посреди
+of Morroc? Before I leave,	Morroc? Прежде чем уехать,
+I want to taste that drink...	я хочу попробовать тот напиток...
+Say, isn't there a wandering	Слушай, разве у пруда
+drink merchant near the pond	посреди Morroc нет странствующего
+in the middle of Morroc. Oh,	торговца напитками? Ох,
+what I would do to have that	чего бы я не отдал за тот
+delicious drink he's selling...	вкусный напиток, что он продаёт...
+Oh, the heat's getting to me...	Ох, эта жара меня доконает...
+And I'm running out of sweat	И пот у меня
+to sweat... I think I'm going	уже заканчивается... Кажется, я
+to faint soon! I need a drink!	скоро упаду в обморок! Мне нужно выпить!
+*Sweat*	*Пот*
+Give Fruit Wine	Дать Fruit Wine
+Quietly Watch Him	Молча наблюдать
+Oh, thank you! This	О, спасибо! Как
+smells so heavenly...	райски пахнет...
+Is this that famous drink	Это тот знаменитый напиток,
+that I keep hearing about?	о котором я столько слышу?
+Ahhh! That hit the spot!	А-а-ах! То, что надо!
+It's so refreshing and so	Такой освежающий и такой
+exotic, like... Like... Those	экзотичный, будто... Будто... Те
+dancers in Comodo! Ahhhh!	танцовщицы в Comodo! А-а-ах!
+Thank you so much, friend!	Огромное спасибо, друг!
+way I can repay you.	способ тебя отблагодарить.
+Ah, here we go. Take it.	А, вот. Возьми.
+What th--?	Что за--?
+^3355FFThe merchant giggled,	^3355FFТорговец захихикал,
+note from under his sleeve.	записку из-под рукава.
+You open the note, and	Ты разворачиваешь записку и
+read its message.^000000	читаешь послание.^000000
+The time for us to act	Снова настало время
+has come once again.	нам действовать.
+Please come see me	Пожалуйста, приди ко мне,
+once you get the chance.	как только будет возможность.
+ - Bekento^000000	 - Бекенто^000000
+So... This means...	Значит... Это означает...
