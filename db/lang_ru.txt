@@ -80757,3 +80757,603 @@ Find ^0000FFJhonnita^000000 in Alberta,	Найди ^0000FFДжониту^000000 в Alberta,
 ^0000FFLeblo^000000 in Geffen. They wanted 	^0000FFЛебло^000000 в Geffen. Они тоже
 that diamond badly too, so	очень хотели тот алмаз, так что
 they'll remember if they	они запомнят, если
+heard any clues about it.	слышали какие-то зацепки о нём.
+Please don't let them	Пожалуйста, не говори им,
+know I've hired you to	что я нанял тебя
+investigate that diamond.	расследовать тот алмаз.
+They won't speak to you	Они не будут говорить с тобой,
+if they figure out that	если поймут, что
+I've sent you to them.	это я тебя к ним послал.
+Is it really true?	Это правда так?
+the Unlucky Emerald?	Unlucky Emerald?
+I don't feel like opening	В ближайшее время мне не хочется
+my shop any time soon, but	открывать магазин, но
+you can always come back later.	ты всегда можешь прийти позже.
+I have a jewel to sell.	У меня есть самоцвет на продажу.
+to bring it with you?	принести его с собой?
+the Diamond of Destruction.	Diamond of Destruction.
+Oh, yeah? Well, that's	О, да? Что ж, это
+Now that I think about it...	Если подумать...
+You should talk with one	Тебе стоит поговорить с одним
+of the investigators of the	из следователей
+Rogue Guild if you want to	Гильдии разбойников, если хочешь
+learn more about the Z Gang.	больше узнать о банде Z.
+Pretty useful info, huh?	Полезная информация, а?
+Take care, my friend.	Береги себя, друг.
+Oh. I'm sorry, but I just	О. Извини, но я просто
+can't buy this. I hate to	не могу это купить. Жаль тебя
+break it to you, but I hear	огорчать, но я слышал,
+that thing has an awful curse.	что на этой вещи ужасное проклятие.
+See what you can do about that!	Посмотри, что можно с этим сделать!
+I'm sorry that you're	Мне жаль, что ты
+I... I don't know	Я... Я не знаю
+Hurry and get	Поторопись и достань
+^0000FF20 Fine Sands^000000,	^0000FF20 Fine Sands^000000,
+^0000FF5 Empty Bottles^000000,	^0000FF5 Empty Bottles^000000,
+^0000FF10 Brigans^000000, and	^0000FF10 Brigans^000000, and
+^0000FF10 Soft Blades of Grass^000000.	^0000FF10 Soft Blades of Grass^000000.
+You... You got it.	Ты... Ты достал.
+Will you go out with me?	Пойдёшь со мной на свидание?
+Leblo's back medicine?	Лекарство для спины Лебло?
+^666666*Blush*^000000 But it's too	^666666*Краснеет*^000000 Но ещё
+early for us to just go	рано нам просто идти
+on a date. I'm sorry, it's...	на свидание. Извини, это...
+I have someone in mind.	У меня есть кое-кто на уме.
+Still, I'm flattered that	Однако мне льстит, что
+you think of me that way.	ты так обо мне думаешь.
+Wow, I can't believe	Ого, не могу поверить,
+I'm turning you down--	что отказываю тебе--
+a little surprised,	немного странно,
+actually. But yes.	на самом деле. Но да.
+I have someone I like.	Мне нравится другой.
+And it's not really you. Sorry.	И это не совсем ты. Извини.
+Leblo... Oh, that	Лебло... А, тот
+man in Geffen? Finally...	мужчина в Geffen? Наконец...
+He has the sense to send	Ему хватило ума послать
+someone to get his meds.	кого-то за лекарством.
+I already prepared it.	Я уже их приготовила.
+Where did I put it now?	Куда же я их положила?
+I want to double check	Хочу ещё раз проверить
+his medicine first so	его лекарство, так что
+please tell him that I'll	скажи ему, пожалуйста, что я
+have it delivered to him	скоро его ему
+shortly. In a while, maybe?	доставлю. Попозже, может?
+Um, you're not mad or	Э, ты не сердишься или
+anything? I gathered that	что-то такое? Я понял,
+you didn't like him much...	что он тебе не очень нравится...
+What are saying?	Что ты говоришь?
+I'm a doctor: we're duty	Я врач: мы обязаны
+bound to heal everyone we can!	лечить всех, кого можем!
+That's not to say that some	Это не значит, что некоторые
+patients suffer longer and	пациенты страдают дольше и
+more painful treatment...	лечатся болезненнее...
+(^666666She hates him!	(^666666Она его ненавидит!
+But I guess Leblo's life	Но, наверное, жизни Лебло
+should be okay in her hands.^000000)	в её руках ничего не грозит.^000000)
+Alright, just let Leblo	Ладно, просто скажи Лебло,
+know that I'm taking care	что я о нём позабочусь,
+of him, that his life should	что в моих руках его жизни
+be okay in my hands. I need	ничего не грозит. Мне нужно
+to get back to work: please	возвращаться к работе: пожалуйста,
+take care of yourself!	береги себя!
+So what brings you here?	Так что привело тебя сюда?
+Sounds good!	Звучит хорошо!
+Forget it...	Забудь...
+Right on, right on.	Именно так, именно так.
+^3355FFThere is a tiny	^3355FFНа земле есть крошечный
+switch on the ground	переключатель
+Was this here before?	Он здесь был раньше?
+What happens if I press	Что будет, если нажать
+this teeny little switch?	этот крошечный переключатель?
+^3355FF*Click Click*^000000	^3355FF*Щёлк Щёлк*^000000
+That sound...!	Этот звук...!
+Something happened,	Что-то случилось,
+but what could it be?	но что именно?
+Please report any information	Пожалуйста, сообщайте любую информацию
+regarding these criminals to	об этих преступниках в
+Homeland Security Office.	Управление внутренней безопасности.
+^0000ffLouis Von Silokens^000000 - Human Male	^0000ffЛуи фон Силокенс^000000 - человек, мужчина
+^0000ffMartha Hertizan^000000 - Human Female	^0000ffМарта Гертизан^000000 - человек, женщина
+^0000ffCatfoii^000000 - Pet Cat	^0000ffКатфой^000000 - домашний кот
+These infamous members	Этих печально известных членов
+of the Z Gang are suspected	банды Z подозревают
+of stealing national treasure,	в краже национального сокровища,
+committing fraud, forgery,	мошенничестве, подделках
+and promoting overall	и распространении всеобщей
+depravity and immorality.	распущенности и безнравственности.
+Anyone that captures	Каждый, кто схватит
+the listed criminals will	названных преступников,
+be rewarded with the Book	получит в награду Книгу
+of Forbidden Mystery, one	Запретной тайны, одно
+of the kingdom's treasures.	из сокровищ королевства.
+That's all I know about	Это всё, что я знаю о
+Out of all their crimes,	Из всех их преступлений
+their theft of the Book of	кража Книги
+Forbidden Mystery poses the	Запретной тайны представляет
+greatest danger to the kingdom.	наибольшую опасность для королевства.
+If they misuse that book, it	Если они злоупотребят этой книгой,
+will cause grave disaster.	это вызовет страшное бедствие.
+I came to ask you	Я пришёл спросить тебя
+Ask About Z Gang	Спросить о банде Z
+Password	Пароль
+Let me test you out.	Дай я тебя проверю.
+Go to Payon, find an old	Иди в Payon, найди старика
+guy named Moonho Ahn. He's	по имени Мунхо Ан. Он
+a legendary gambler better	легендарный игрок, более
+known as the White Meteor.	известный как Белый Метеор.
+If he trusts you, I trust you.	Если он тебе доверится, доверюсь и я.
+Oh, and one more thing...	А, и ещё одно...
+I hear that they're trying	Я слышал, что они пытаются
+to secretly recruit more	тайно вербовать новых
+gang members in Morroc.	членов банды в Morroc.
+Tell you what. We'll each go	Знаешь что. Каждый из нас
+hunt them down separately, and	будет выслеживать их отдельно, и
+whoever finds 'em first gets	кто найдёт первым, тот
+dibs on beating them up!	имеет право их отлупить!
+I think you are... Are you?	Кажется, ты... Это ты?
+This is basically	По сути, это
+a guessing game played	игра в угадывание, которая
+in rounds, best 2 out of 3.	идёт раундами, до 2 побед из 3.
+One of us will be the coin	Один из нас трясёт
+shaker, and the other will	монеты, а другой
+be the guesser.	угадывает.
+The coin shaker begins	Тот, кто трясёт, начинает
+the round by grabbing	раунд: берёт
+a random amount of coins,	случайное количество монет,
+shaking them in his closed	трясёт их в сжатых
+hands, and then stopping,	руках, а потом останавливается,
+keeping the coins concealed.	пряча монеты.
+The other person, the	Другой, тот, кто
+guesser, will then declare	угадывает, называет
+a guess on whether the total	свою догадку: общая
+value of the coins is ^0000FFOdd^000000 or	сумма монет ^0000FFOdd^000000 (нечёт) или
+^0000FFEven^000000. Afterwards, the coin	^0000FFEven^000000 (чёт). Потом тот, кто
+shaker reveals the coins...	трясёт, показывает монеты...
+If the guesser is right,	Если угадывающий прав,
+then he wins the round.	он выигрывает раунд.
+However, if he guessed	Однако если он
+wrong, then it's a victory	не угадал, победа
+for the coin shaker. 	достаётся тому, кто трясёт.
+[Moohno Ahn]	[Мунхо Ан]
+We each take turns,	Мы ходим по очереди,
+switching roles.	меняясь ролями.
+If it's your turn to	Когда твоя очередь
+guess, remember to	угадывать, не забудь
+call out ^0000FFOdd^000000 or ^0000FFEven^000000.	ввести ^0000FFOdd^000000 или ^0000FFEven^000000 (по-английски).
+Lastly, I'm the house,	И напоследок, я здесь хозяин,
+so I'll charge a game	так что беру плату за
+participation fee. It's	участие в игре. Это
+not much, just 500 zeny.	немного, всего 500 zeny.
+We're only playing for fun,	Мы играем только для развлечения,
+not to break the bank.	а не чтобы сорвать банк.
+Okay, you won.	Ладно, ты выиграл.
+You can only declare	Отвечать можно только
+your guess as ^0000FFOdd^000000 or ^0000FFEven^000000.	^0000FFOdd^000000 или ^0000FFEven^000000 (по-английски).
+Please try entering it again.	Пожалуйста, попробуй ввести ещё раз.
+Looks like I won!	Похоже, я выиграл!
+Nice job. I didn't	Отлично. Я не
+expect for you to	ожидал, что ты
+really beat me...	правда меня победишь...
+Hahahahahahah~	Ха-ха-ха-ха-ха-ха-ха~
+You really are amazing!	Ты правда удивительный!
+It's time that the title of	Пора передать титул
+White Meteor be passed	Белого Метеора
+onto someone more worthy...	кому-то более достойному...
+You are the new White Meteor!	Ты — новый Белый Метеор!
+Really? Uh, can I get	Правда? Э, можно это
+that in writing please?	письменно, пожалуйста?
+It'd mean so much to me!	Это так много для меня значит!
+Ah, you want a letter	А, ты хочешь рекомендательное
+of recommendation or	письмо или
+my seal of approval, right?	мою печать одобрения, да?
+Heh, you must be very proud.	Хе, ты, наверное, очень гордишься.
+Hold still for a second.	Не двигайся секунду.
+What does this	Что означает
+scribble on my	эта закорючка на моём
+wrist mean?	запястье?
+That is the sign of	Это знак
+the White Meteor.	Белого Метеора.
+Everyone that knows	Все, кто знает
+me will recognize it	меня, узнают его
+and its authenticity.	и его подлинность.
+for the fun game!	за весёлую игру!
+I better get going now,	Мне уже пора идти,
+but maybe we can play	но, может, мы ещё сыграем
+again sometime~	как-нибудь~
+Hahahaa!	Ха-ха-ха!
+After so long, it	После стольких лет
+feels good to have	приятно было
+played with a worthy	сыграть с достойным
+opponent. Thank you~	соперником. Спасибо~
+I'm sorry, but I've won	Извини, но игру
+the game. I had a really	выиграл я. Я отлично
+great time, and I could	провёл время, и могу
+tell that it was really close.	сказать, что было правда близко.
+It's been a while since I've	Давно я так
+had this much fun gambling~	не развлекался в азартных играх~
+Oh, did you want to	О, хочешь
+play again? I can tell	сыграть ещё? Вижу,
+that you're a bit eager to	тебе не терпится
+beat me so you're welcome	меня победить, так что
+to play me again anytime.	играй со мной когда угодно.
+I'll be right here, hahaha~	Я буду здесь, ха-ха-ха~
+^0000FF20 Live Coals^000000,	^0000FF20 Live Coals^000000,
+^0000FF1 Matchstick^000000,	^0000FF1 Matchstick^000000,
+^0000FF2 Alcohol^000000, and	^0000FF2 Alcohol^000000, and
+^0000FF10 Burning Hearts^000000.	^0000FF10 Burning Hearts^000000.
+Once I have the things	Как только у меня будут
+I need, I should be able	нужные вещи, я смогу
+to decrypt the rest of	расшифровать остальную часть
+this secret Z Gang letter.	этого тайного письма банды Z.
+Something's not quite	Что-то здесь не
+right. I should come back	так. Нужно вернуться
+and investigate this area	и исследовать эту местность
+later when there are fewer	позже, когда будет меньше
+people watching...	людей вокруг...
+Nuts! I was supposed	Тьфу! Я же должен был
+to try to do this secretly!	сделать это тайно!
+I better try to investigate	Лучше попробовать исследовать
+this area again when no	эту местность ещё раз, когда
+one is around here.	никого не будет рядом.
+Eeek...!	Ой...!
+Haha! Got you!	Ха-ха! Попался!
+You're an informer for	Ты информатор
+the Z Gang, aren't you?	банды Z, да?
+I... I... d-don't	Я... Я... н-не
+know what you're	знаю, о чём
+talking about!	ты говоришь!
+I'm innocent!	Я невиновен!
+Then you're telling	То есть хочешь сказать,
+me this note didn't	что эта записка не
+just fall out of your	выпала из твоего
+pocket? What's this	кармана? А что это здесь
+about trying to kill me?	о попытке меня убить?
+Th-that's...	Э-это...
+I'm not--That...!	Я не--Это...!
+You better confess, or	Лучше признайся, а то
+I'll drag you over to the	я оттащу тебя к
+Prontera Knightage or the	Рыцарям Prontera или в
+Rogue Guild to take care	Гильдию разбойников, пусть
+of you. In fact, let's just	разберутся с тобой. Вообще-то, пошли
+head over to Prontera...	сразу в Prontera...
+N-no! I'll tell you	Н-нет! Я всё тебе
+everything! Please!	расскажу! Пожалуйста!
+My mother's old! I've	Моя мать старая! У меня
+got kids to feed!	дети, которых нужно кормить!
+I... I can't go to jail!	Я... Мне нельзя в тюрьму!
+Let's start by you	Начнём с того, что ты
+telling me where	скажешь, где
+I can find the Z Gang.	найти банду Z.
+I... I really don't	Я... Я правда не
+know where to find them.	знаю, где их найти.
+I'm at the bottom of the	Я в самом низу
+food chain, I just follow	цепочки, я просто выполняю
+their written instructions.	их письменные указания.
+Never mind. I'm won't	Ладно. Я не отдам
+take you to be jailed by	тебя Рыцарям Prontera
+the Prontera Knights.	в тюрьму.
+I'll drop you off	Я сдам тебя
+at the Rogues.	разбойникам.
+Their secret hideout is in	Их тайное убежище в
+South Morroc, and you can't	Южном Morroc, и туда
+enter the place without the	не войти без
+secret password.	тайного пароля.
+Nice. Now, you better	Хорошо. А теперь лучше
+stop running with the	перестань водиться с
+Z Gang. Otherwise, I'm	бандой Z. Иначе я
+not going to be so merciful	не буду таким милосердным,
+the next time I see you.	когда в следующий раз тебя увижу.
+Anything you want!	Что угодно!
+J-just let me liiive!	Т-только дай мне жи-и-ить!
+I should head back to	Нужно вернуться к
+Marybell, and see if she's	Мейбел и узнать, не
+learned any new information.	узнала ли она что-то новое.
+Whoa, leave me alone!	Ого, оставь меня в покое!
+I'm just standing here	Я просто стою здесь
+on the road, I didn't	на дороге, я ничего
+do anything wrong!	плохого не сделал!
+[Former Z Gang Informer]	[Бывший информатор банды Z]
+worry about me anymore.	больше не волноваться за меня.
+I've turned over a new	Я начал новую
+leaf, got a real job,	жизнь, нашёл настоящую работу,
+that sort of deal.	такое вот.
+I think...	Думаю...
+around here?	где-то здесь?
+What should we do?	Что нам делать?
+Remember that hidden	Помнишь тот спрятанный
+treasure I was looking for?	клад, который я искал?
+There's a rumor that it's	Говорят, что его
+location has finally been	местонахождение наконец
+confirmed. Why don't you	подтвердили. Почему бы тебе
+try finding it for yourself?	не попробовать найти его самому?
+I'd rather that it end up in	Пусть уж лучше он достанется
+you than a rival treasure	тебе, чем охотнику за сокровищами-
+hunter. This hunter that	сопернику. Этот охотник,
+stays north in town apparently^FFFFFF ^000000 confirmed the treasure's location.	который живёт на севере города, якобы^FFFFFF ^000000 подтвердил, где клад.
+Now, I hear that this guy	Теперь я слышал, что этот тип
+hasn't returned home yet,	ещё не вернулся домой
+and he still hasn't found	и всё ещё не нашёл
+the treasure. He's probably	клада. Наверное, он
+I doubt that he'll let you	Вряд ли он тебе
+know the treasure's location	легко скажет, где клад,
+easily, but who knows? Maybe	но кто знает? Может,
+he might slip, and accidentally	он проговорится и случайно
+give you some kind of clue.	даст тебе какую-то подсказку.
+Let me lay it out for you.	Дай я тебе всё объясню.
+I've been hired to find this	Меня наняли найти этот
+treasure by some people:	клад одни люди:
+they said I can take whatever	сказали, что я могу забрать всё,
+I find, but they specifically	что найду, но им нужна
+want one item for themselves.	одна конкретная вещь.
+They pay me on delivery	Платят после доставки,
+so I haven't seen a dime yet.	так что я ещё и гроша не видел.
+Now, my agreement with them	Впрочем, моё соглашение с ними
+is conditional. I can't dig	условное. Я не могу выкопать
+up the treasure so they'll	клад, так что они поймут,
+understand if I say I failed.	если скажу, что не справился.
+But if you dig it up, you can	Но если выкопаешь его ты,
+keep everything. Sound good?	заберёшь всё себе. Договорились?
+All I want is some stuff from	Я хочу только немного вещей от
+you to make all my efforts up	тебя, чтобы все мои усилия до сих пор
+till now worth my while.	были не напрасны.
+In other words,	Иными словами,
+if you bring me,	если принесёшь мне
+^FF00002 Zargons^000000, we can talk	^FF00002 Zargon^000000, мы сможем поговорить
+Hey, I might be losing out	Эй, может, я и проиграю,
+by giving up my share of that	отдавая свою долю того
+treasure, but hey, a bird in	клада, но лучше синица
+the hand's always worth more.	в руках, чем журавль в небе.
+looking for the treasure?	ищешь клад?
+I already found it, but...	Я уже нашёл его, но...
+Oh, yeah. They gave me	А, да. Они дали мне
+this weird document labeled	этот странный документ с надписью
+to use it at all, though.	хоть как-то его использовать.
+^3355FFThe torn document	^3355FFПорванный документ
+Why are you hiding here?	Почему ты здесь прячешься?
+''^FF0000Treasure]^000000.''	''^FF0000Клад]^000000.''
+Good luck finding that	Удачи найти тот
+Aren't you going to	Разве ты не собираешься
+dig up that treasure?	выкопать тот клад?
+You have both parts of	У тебя обе части
+the spell that you need:	заклинания, которые нужны:
+I already gave you the	Я уже дал тебе
+Anyway, now that the	Как бы то ни было, теперь, когда
+Z Gang is captured,	банду Z схватили,
+it might be safe enough	может, уже достаточно безопасно
+Would you do me a favor,	Сделай мне одолжение
+and just get out of here	и просто уходи отсюда,
+before someone finds	пока кто-нибудь не нашёл
+my hiding place?	моё укрытие.
+^3355FFThere's something	^3355FFЗдесь что-то
+Hello, how may	Привет, чем
+Bring me	Принеси мне
+^FF00001 Holy Water^000000,	^FF00001 Holy Water^000000,
+^FF00001 Red Blood^000000,	^FF00001 Red Blood^000000,
+^FF00001 Witherless Rose^000000,	^FF00001 Witherless Rose^000000,
+^FF00001 Crystal Blue^000000, and	^FF00001 Crystal Blue^000000, and
+The archaeologist said...	Археолог говорил...
+Go yonder to the town	Иди туда, в город
+of Geffen, head west, and	Geffen, иди на запад и
+seek the high ground that	ищи возвышенность, что
+is over the bridge. You know...	за мостом. Знаешь...
+Leave Geffen through the west	Выйди из Geffen через западные
+gate and find a high place.	ворота и найди высокое место.
+Trust me. You'll find	Поверь мне. Ты найдёшь
+something there that will	там что-то, что
+react to the power of that	откликнется на силу того
+emerald you possess.	изумруда, который у тебя есть.
+You don't have the	У тебя нет
+That reminds me...	Кстати...
+Strange, isn't it?	Странно, правда?
+If there's anything	Если чему-то из всего этого
+you learn from all this,	и можно научиться,
+it's that you should never	то это никогда не
+succumb to your desperation.	поддаваться отчаянию.
+Rage gives you nothing:	Ярость ничего не даёт:
+its power is an illusion.	её сила — иллюзия.
+You killed your comrades!	Ты убил своих товарищей!
+Do you remember your last moment?	Ты помнишь своё последнее мгновение?
+Did I...? Ha. Haha!	Я...? Ха. Ха-ха!
+adventurer, but that sounds	искатель приключений, но это звучит
+like something from a trashy	как что-то из бульварного
+novel. Hah hah hah hah!	романа. Ха-ха-ха-ха!
+It's a little hazy...	Память немного туманна...
+I... We tried to kill as	Я... Мы пытались убить
+many Cobolds as we 	как можно больше Kobold
+could... Everyone was...	... Все были...
+Everyone was dead.	Все были мертвы.
+Everyone but me.	Все, кроме меня.
+I was all alone.	Я остался один.
+We killed all the	Мы убили всех
+Cobolds, but I was...	Kobold, но я...
+Then... The next thing...	А потом... Следующее...
+I was covered in blood.	Я был весь в крови.
+Then, something appeared?	А потом что-то появилось?
+No, it can't have been.	Нет, не может быть.
+A human soldier like me?	Человеческий солдат, как я?
+I was killed... No, wait.	Меня убили... Нет, погоди.
+I survived the battle with	Я пережил бой с
+the Cobolds. Then, some	Kobold. А потом какой-то
+coward killed me from	трус убил меня
+behind, and stole my	со спины и украл мой
+emerald. That must be it!	изумруд. Так и есть!
+This must be the place	Наверное, это то место,
+that shaman was talking	о котором говорил тот
+about. Let's see now...	шаман. Посмотрим...
+Hey, uh...	Эй, э-э...
+Hey, I don't think	Эй, не думаю, что
+Can I help?	Можно помочь?
+What's this, a report	Что это, отчёт
+Listen, I wanna thank	Слушай, хочу поблагодарить,
+you for pitching in and	что подсобил и
+helping out. It's a small	помог. Это небольшой
+gift, but maybe you'll	подарок, но, может, тебе
+like it. If not, don't	понравится. Если нет, не
+lemme know. Got it?	говори мне. Понял?
+They sent you to help me?	Тебя прислали мне помочь?
+Eh, thanks for comin' so	Э, спасибо, что пришёл так
+far. I've been collecting	далеко. Я собираю
+intel here in Al De Baran.	сведения здесь, в Al De Baran.
+get this report over	отнести этот отчёт
+the agent in Geffen?	агенту в Geffen?
+Thanks, I'd appreciate it.	Спасибо, буду признателен.
+^3355FFYou received a	^3355FFТы получил
+tightly folded note.^000000	плотно сложенную записку.^000000
+Would you please get	Пожалуйста, отнеси
+my report over to the	мой отчёт к
+The Z Gang's been	Банда Z
+spreading rumors about	распускает слухи о
+ghosts pouring out of	призраках, которые высыпают из
+Geffen Tower. Just to be	Башни Geffen. На всякий
+sure, I want you to check	случай проверь это.
+it out. Will you do that?	Сделаешь?
+I asked you to bring	Я просил тебя принести
+Let's see,	Посмотрим,
+the note says...	в записке сказано...
+Cooperate with this adventurer.	Сотрудничай с этим искателем приключений.
+So... We're partners?	Значит... Мы партнёры?
+Cool. Nice to meetcha.	Круто. Рад знакомству.
+I'm the Payon agent.	Я агент в Payon.
+I guess we gotta work	Наверное, теперь нам
+together from now on.	работать вместе.
+You can't read either?	Ты тоже не умеешь читать?
+Hahaha! Right on, right on.	Ха-ха-ха! Именно так, именно так.
+Well, I'm pretty sure they	Что ж, я почти уверен, что тебя
+sent you to work with me.	прислали работать со мной.
+When you're ready to get	Когда будешь готов
+to business, come back	к делу, возвращайся,
+and we'll talk, okay?	и поговорим, ладно?
+You're much quicker	Ты гораздо быстрее,
+that I thought you'd be~	чем я думал~
+Err?	Э?
+Where's that	Где та
+Green Herb?	Green Herb?
+What about it?	А что с ним?
+Everything's ready	Всё готово,
+except for the Alcohol.	кроме Alcohol.
+Did you bring it?	Ты принёс?
+Great, now all we	Отлично, теперь нам осталось
+have to do is wait.	только ждать.
+Nice work, partner.	Хорошая работа, партнёр.
+You don't have it?	У тебя нет?
+You didn't drink	Ты ведь не выпил
+the alcohol, did you?	алкоголь, правда?
+Make sure to take	Обязательно отнеси
+this to the guy in	это тому парню в
+^3355FFYou received a note that	^3355FFТы получил записку,
+communicates solely	которая состоит только
+through doodles.^000000	из каракулей.^000000
+Be sure that the	Позаботься, чтобы
+Rogue agent over	агент-разбойник в
+my report, okay?	мой отчёт, ладно?
+Hmmm... Mmmhmmm...	Хм-м... Хм-хм-хм...
+Thanks to you,	Благодаря тебе,
+Don't you have	Разве у тебя нет
+God, I want a drink.	Боже, как хочется выпить.
+Listen, would you just	Слушай, не мог бы ты просто
+go report to the Rogue	пойти доложить в Гильдию
+Guild for me? I know it's	разбойников за меня? Знаю, это
+my responsibility, but...	моя ответственность, но...
+It's something for you to do.	Тебе ведь будет чем заняться.
+Heh! Keep up	Хе! Так держать
+*Hiccup*	*Ик*
+What are you?	Что ты такое?
+why I can't make any	почему я не могу заработать
+money with this store...	денег в этом магазине...
+Even when I was alive	Даже при жизни
+I could never make any	я никогда не зарабатывал
+money with my businesses...	денег на своих делах...
+*mumble mumble*	*бормочет бормочет*
+^3355FFYou found something	^3355FFТы нашёл что-то
+half-buried near a grave.	наполовину закопанное у могилы.
+It looks very well-shaped.^000000	У него очень красивая форма.^000000
+^3355FFWould you like to pick it up?^000000	^3355FFПоднять это?^000000
+[Kirkena]	[Киркена]
+Comfort him.	Утешить его.
+as a token of my gratitute.	в знак моей благодарности.
+I wish you luck and safety	Желаю тебе удачи и безопасности
+I have something to give you,	У меня есть кое-что для тебя,
+but you're carrying too much	но у тебя слишком много
+stuff for me to give it to	вещей, чтобы я мог дать это
+right now. Why don't you	прямо сейчас. Почему бы тебе не
+store your items somewhere?	положить вещи куда-нибудь?
+Ora Ora!	Ора Ора!
+...What is it?	...Что такое?
+That's all I require.	Это всё, что мне нужно.
+Wait! Just so you know, I don't care if the items in your inventory have been upgraded, or have cards attached.	Погоди! Чтобы ты знал: мне всё равно, улучшены ли предметы в твоём инвентаре или с картами.
+I mean, any cards or upgrades in the items I will use to make something for you will be lost once I make the item. So be careful when you hand stuff over to me.	То есть все карты и улучшения в предметах, из которых я что-то для тебя сделаю, будут потеряны, как только я сделаю предмет. Так что будь осторожен, когда что-то мне отдаёшь.
+Did you gather the items? Then hand them over.	Ты собрал предметы? Тогда отдавай.
+Do as you wish...	Делай как знаешь...
+Volunteer.	Вызваться.
+I will now warp you	Сейчас я телепортирую тебя
+Aw nuts...	Эх, вот незадача...
+I have to deliver these	Мне нужно доставить эти
+books, but... I... Oh man,	книги, но... я... Ох,
+I can't get scared now!	мне сейчас нельзя испугаться!
+Don't even think	Даже не думай
+Oh, thanks for	О, спасибо, что
+helping me out here.	помогаешь мне.
+Are these all yours?	Это всё твоё?
+These? Oh, I'm supposed	Это? О, я должен
+to deliver these for my job.	доставить их по работе.
+I need to take these to Juno	Мне нужно отнести их в Juno
+from the Prontera Library	из библиотеки Prontera
+for a client. However, um...	для клиента. Однако, э-э...
+I get motion sick really	Меня очень легко укачивает,
+easily, so it scares me to	так что мне до смерти
+death to ride the Airship	страшно лететь на дирижабле
+all the way to Juno.	до самого Juno.
+Now I'm in trouble!	Теперь у меня проблемы!
+I'm never late, but this	Я никогда не опаздываю, но
+time I just can't help it.	в этот раз ничего не поделаешь.
+There's nothing I can do!	Я ничего не могу сделать!
+Oh, I'm gonna lose this job!	Ох, я потеряю эту работу!
+Wait... You adventurers	Погоди... Вы, искатели приключений,
+do a lot of traveling, right?	много путешествуете, да?
+If you're traveling to Juno,	Если будешь в Juno,
+would you please deliver this	не доставишь ли это
+for me? I'll be in real trouble	за меня? У меня будут настоящие проблемы,
+if I don't send these books...	если я не отправлю эти книги...
+I-I understand.	П-понимаю.
+It's none of your 	Это не твоё
+business, I know, but	дело, знаю, но
+I'm just so desperate...	я в таком отчаянии...
+Oh, please deliver	О, пожалуйста, доставьте
+those books I gave	те книги, что я дал
+you to ^FF0000Mr. Karlomoff^000000, who	вам, ^FF0000господину Карломоффу^000000, который
+should be waiting around	должен ждать у
+the Juno Library. Thanks	библиотеки Juno. Ещё раз
+again for your help~	спасибо за помощь~
+Ack! Would you leave	Ой! Оставь меня в покое
+me alone and let me work?	и дай работать!
+I've got something important	У меня важное дело!
+to do! When I finish arranging	Когда закончу упорядочивать
+[Busy Looking Boy]	[Озабоченный мальчик]
+^FF0000*Then the eagle built its nest.*^000000	^FF0000*Then the eagle built its nest.*^000000
+^FF0000*A nest upon the swallowed sea.*^000000	^FF0000*A nest upon the swallowed sea.*^000000
+End conversation	Закончить разговор
+Rekenber Historical Research	Историческое исследование Rekenber
+No, sorry.	Нет, извини.
+Really? That makes	Правда? Это имеет
+sense, but those lyrics	смысл, но эти строки
+sound different than the	звучат иначе, чем
+ones I had heard. Hmmmm...	те, что слышал я. Хм-м-м...
+If you don't mind, would you	Если не возражаешь,
+please tell me your name?	скажи, пожалуйста, своё имя?
+*The great serpent*	*The great serpent*
+*swallowed the sea.*	*swallowed the sea.*
+*The eagle of the rainbow*	*The eagle of the rainbow*
+*swallowed the serpent.*	*swallowed the serpent.*
+^FF0000*Then snake scales grew on*^000000	^FF0000*Then snake scales grew on*^000000
+^FF0000*the eagle, and it slowly died.*^000000	^FF0000*the eagle, and it slowly died.*^000000
+^3355FFRodafrian seemed very	^3355FFРодафриан, казалось, очень
+happy and began to read	обрадовался и начал читать
+through Karlomoff's report.	отчёт Карломоффа.
+For now, it would be best	Пока что лучше всего
+to return to Father Bamph.^000000	вернуться к отцу Бамфу.^000000
+Karlomoff and gave him	Карломоффу и высказал
+a piece of my mind! I think...	ему всё, что думаю! Кажется...
+I think I put him in his place.	Кажется, я поставил его на место.
+But I can never really tell	Но с этим хитрым типом
+with that sneaky guy...	никогда не скажешь наверняка...
+Will you please stop	Пожалуйста, перестань

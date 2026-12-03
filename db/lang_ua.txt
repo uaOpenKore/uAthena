@@ -80757,3 +80757,603 @@ Find ^0000FFJhonnita^000000 in Alberta,	Знайди ^0000FFДжоніту^000000 в Alberta,
 ^0000FFLeblo^000000 in Geffen. They wanted 	^0000FFЛебло^000000 в Geffen. Вони теж 
 that diamond badly too, so	дуже хотіли той діамант, тож
 they'll remember if they	вони пам'ятатимуть, якщо
+heard any clues about it.	чули якісь зачіпки про нього.
+Please don't let them	Будь ласка, не кажи їм,
+know I've hired you to	що я найняв тебе
+investigate that diamond.	розслідувати той діамант.
+They won't speak to you	Вони не говоритимуть із тобою,
+if they figure out that	якщо зрозуміють, що
+I've sent you to them.	це я тебе до них послав.
+Is it really true?	Це справді правда?
+the Unlucky Emerald?	Unlucky Emerald?
+I don't feel like opening	Найближчим часом мені не хочеться
+my shop any time soon, but	відчиняти крамницю, але
+you can always come back later.	ти завжди можеш прийти пізніше.
+I have a jewel to sell.	Я маю самоцвіт на продаж.
+to bring it with you?	принести його з собою?
+the Diamond of Destruction.	Diamond of Destruction.
+Oh, yeah? Well, that's	О, так? Що ж, це
+Now that I think about it...	Як подумати...
+You should talk with one	Тобі варто поговорити з одним
+of the investigators of the	зі слідчих
+Rogue Guild if you want to	Гільдії розбійників, якщо хочеш
+learn more about the Z Gang.	більше дізнатися про банду Z.
+Pretty useful info, huh?	Корисна інформація, га?
+Take care, my friend.	Бережи себе, друже.
+Oh. I'm sorry, but I just	О. Вибач, але я просто
+can't buy this. I hate to	не можу це купити. Шкода тебе
+break it to you, but I hear	засмучувати, але я чув,
+that thing has an awful curse.	що на цій речі жахливе прокляття.
+See what you can do about that!	Подивися, що можна з цим зробити!
+I'm sorry that you're	Мені шкода, що ти
+I... I don't know	Я... Я не знаю
+Hurry and get	Поквапся й дістань
+^0000FF20 Fine Sands^000000,	^0000FF20 Fine Sands^000000,
+^0000FF5 Empty Bottles^000000,	^0000FF5 Empty Bottles^000000,
+^0000FF10 Brigans^000000, and	^0000FF10 Brigans^000000, and
+^0000FF10 Soft Blades of Grass^000000.	^0000FF10 Soft Blades of Grass^000000.
+You... You got it.	Ти... Ти дістав.
+Will you go out with me?	Підеш зі мною на побачення?
+Leblo's back medicine?	Ліки для спини Лебло?
+^666666*Blush*^000000 But it's too	^666666*Червоніє*^000000 Але ще
+early for us to just go	зарано нам просто йти
+on a date. I'm sorry, it's...	на побачення. Вибач, це...
+I have someone in mind.	У мене є хтось на думці.
+Still, I'm flattered that	Однак мені лестить, що
+you think of me that way.	ти так про мене думаєш.
+Wow, I can't believe	Ого, не можу повірити,
+I'm turning you down--	що відмовляю тобі--
+a little surprised,	трохи дивно,
+actually. But yes.	насправді. Але так.
+I have someone I like.	Мені подобається інший.
+And it's not really you. Sorry.	І це не зовсім ти. Вибач.
+Leblo... Oh, that	Лебло... А, той
+man in Geffen? Finally...	чоловік у Geffen? Нарешті...
+He has the sense to send	Йому стало розуму послати
+someone to get his meds.	когось по ліки.
+I already prepared it.	Я вже їх приготувала.
+Where did I put it now?	Куди ж я їх поклала?
+I want to double check	Хочу ще раз перевірити
+his medicine first so	його ліки, тож
+please tell him that I'll	скажи йому, будь ласка, що я
+have it delivered to him	незабаром їх йому
+shortly. In a while, maybe?	доставлю. Згодом, може?
+Um, you're not mad or	Е, ти не сердишся чи
+anything? I gathered that	щось таке? Я зрозумів,
+you didn't like him much...	що він тобі не дуже подобається...
+What are saying?	Що ти кажеш?
+I'm a doctor: we're duty	Я лікар: ми зобов'язані
+bound to heal everyone we can!	лікувати всіх, кого можемо!
+That's not to say that some	Це не означає, що деякі
+patients suffer longer and	пацієнти страждають довше й
+more painful treatment...	лікуються болючіше...
+(^666666She hates him!	(^666666Вона його ненавидить!
+But I guess Leblo's life	Але, мабуть, життю Лебло
+should be okay in her hands.^000000)	в її руках нічого не загрожує.^000000)
+Alright, just let Leblo	Гаразд, просто скажи Лебло,
+know that I'm taking care	що я про нього подбаю,
+of him, that his life should	що в моїх руках його життю
+be okay in my hands. I need	нічого не загрожує. Мені треба
+to get back to work: please	повертатися до роботи: будь ласка,
+take care of yourself!	бережи себе!
+So what brings you here?	То що привело тебе сюди?
+Sounds good!	Звучить добре!
+Forget it...	Забудь...
+Right on, right on.	Саме так, саме так.
+^3355FFThere is a tiny	^3355FFНа землі є крихітний
+switch on the ground	перемикач
+Was this here before?	Він тут був раніше?
+What happens if I press	Що буде, якщо натиснути
+this teeny little switch?	цей крихітний перемикач?
+^3355FF*Click Click*^000000	^3355FF*Клац Клац*^000000
+That sound...!	Цей звук...!
+Something happened,	Щось сталося,
+but what could it be?	але що саме?
+Please report any information	Будь ласка, повідомляйте будь-яку інформацію
+regarding these criminals to	про цих злочинців до
+Homeland Security Office.	Управління внутрішньої безпеки.
+^0000ffLouis Von Silokens^000000 - Human Male	^0000ffЛуї фон Сілокенс^000000 - людина, чоловік
+^0000ffMartha Hertizan^000000 - Human Female	^0000ffМарта Гертізан^000000 - людина, жінка
+^0000ffCatfoii^000000 - Pet Cat	^0000ffКатфой^000000 - домашній кіт
+These infamous members	Цих сумнозвісних членів
+of the Z Gang are suspected	банди Z підозрюють
+of stealing national treasure,	у крадіжці національного скарбу,
+committing fraud, forgery,	шахрайстві, підробках
+and promoting overall	і поширенні загальної
+depravity and immorality.	розпусти й аморальності.
+Anyone that captures	Кожен, хто схопить
+the listed criminals will	названих злочинців,
+be rewarded with the Book	отримає в нагороду Книгу
+of Forbidden Mystery, one	Забороненої таємниці, один
+of the kingdom's treasures.	зі скарбів королівства.
+That's all I know about	Це все, що я знаю про
+Out of all their crimes,	З-поміж усіх їхніх злочинів
+their theft of the Book of	крадіжка Книги
+Forbidden Mystery poses the	Забороненої таємниці становить
+greatest danger to the kingdom.	найбільшу небезпеку для королівства.
+If they misuse that book, it	Якщо вони зловживатимуть цією книгою,
+will cause grave disaster.	це спричинить страшне лихо.
+I came to ask you	Я прийшов спитати тебе
+Ask About Z Gang	Спитати про банду Z
+Password	Пароль
+Let me test you out.	Дай я тебе перевірю.
+Go to Payon, find an old	Іди до Payon, знайди старого
+guy named Moonho Ahn. He's	на ім'я Мунхо Ан. Він
+a legendary gambler better	легендарний гравець, більш
+known as the White Meteor.	відомий як Білий Метеор.
+If he trusts you, I trust you.	Якщо він тобі довірятиме, довірятиму й я.
+Oh, and one more thing...	А, і ще одне...
+I hear that they're trying	Я чув, що вони намагаються
+to secretly recruit more	таємно вербувати нових
+gang members in Morroc.	членів банди в Morroc.
+Tell you what. We'll each go	Знаєш що. Кожен із нас
+hunt them down separately, and	вистежуватиме їх окремо, і
+whoever finds 'em first gets	хто знайде першим, той
+dibs on beating them up!	має право їх відлупцювати!
+I think you are... Are you?	Здається, ти... Це ти?
+This is basically	По суті, це
+a guessing game played	гра у вгадування, що
+in rounds, best 2 out of 3.	йде раундами, до 2 перемог із 3.
+One of us will be the coin	Один із нас трясе
+shaker, and the other will	монети, а інший
+be the guesser.	вгадує.
+The coin shaker begins	Той, хто трясе, починає
+the round by grabbing	раунд: бере
+a random amount of coins,	випадкову кількість монет,
+shaking them in his closed	трясе їх у стиснутих
+hands, and then stopping,	руках, а потім зупиняється,
+keeping the coins concealed.	приховуючи монети.
+The other person, the	Інший, той, хто
+guesser, will then declare	вгадує, називає
+a guess on whether the total	свою здогадку: загальна
+value of the coins is ^0000FFOdd^000000 or	сума монет ^0000FFOdd^000000 (непарна) чи
+^0000FFEven^000000. Afterwards, the coin	^0000FFEven^000000 (парна). Потім той, хто
+shaker reveals the coins...	трясе, показує монети...
+If the guesser is right,	Якщо той, хто вгадує, має рацію,
+then he wins the round.	він виграє раунд.
+However, if he guessed	Однак якщо він
+wrong, then it's a victory	не вгадав, перемога
+for the coin shaker. 	дістається тому, хто трясе. 
+[Moohno Ahn]	[Мунхо Ан]
+We each take turns,	Ми ходимо по черзі,
+switching roles.	міняючись ролями.
+If it's your turn to	Коли твоя черга
+guess, remember to	вгадувати, не забудь
+call out ^0000FFOdd^000000 or ^0000FFEven^000000.	ввести ^0000FFOdd^000000 або ^0000FFEven^000000 (англійською).
+Lastly, I'm the house,	І наостанок, я тут господар,
+so I'll charge a game	тож беру плату за
+participation fee. It's	участь у грі. Це
+not much, just 500 zeny.	небагато, лише 500 zeny.
+We're only playing for fun,	Ми граємо лише для розваги,
+not to break the bank.	а не щоб зірвати банк.
+Okay, you won.	Гаразд, ти виграв.
+You can only declare	Відповідати можна лише
+your guess as ^0000FFOdd^000000 or ^0000FFEven^000000.	^0000FFOdd^000000 або ^0000FFEven^000000 (англійською).
+Please try entering it again.	Будь ласка, спробуй ввести ще раз.
+Looks like I won!	Схоже, я виграв!
+Nice job. I didn't	Чудово. Я не
+expect for you to	очікував, що ти
+really beat me...	справді мене переможеш...
+Hahahahahahah~	Ха-ха-ха-ха-ха-ха-ха~
+You really are amazing!	Ти справді дивовижний!
+It's time that the title of	Час передати титул
+White Meteor be passed	Білого Метеора
+onto someone more worthy...	комусь гіднішому...
+You are the new White Meteor!	Ти — новий Білий Метеор!
+Really? Uh, can I get	Справді? Е, можна це
+that in writing please?	письмово, будь ласка?
+It'd mean so much to me!	Це так багато для мене означає!
+Ah, you want a letter	А, ти хочеш рекомендаційного
+of recommendation or	листа чи
+my seal of approval, right?	мою печатку схвалення, так?
+Heh, you must be very proud.	Хе, ти, мабуть, дуже пишаєшся.
+Hold still for a second.	Не рухайся секунду.
+What does this	Що означає
+scribble on my	ця закарлючка на моєму
+wrist mean?	зап'ясті?
+That is the sign of	Це знак
+the White Meteor.	Білого Метеора.
+Everyone that knows	Усі, хто знає
+me will recognize it	мене, впізнають його
+and its authenticity.	і його справжність.
+for the fun game!	за веселу гру!
+I better get going now,	Мені вже час іти,
+but maybe we can play	але, може, ми ще зіграємо
+again sometime~	якось~
+Hahahaa!	Ха-ха-ха!
+After so long, it	Після стількох років
+feels good to have	приємно було
+played with a worthy	зіграти з гідним
+opponent. Thank you~	суперником. Дякую~
+I'm sorry, but I've won	Вибач, але гру
+the game. I had a really	виграв я. Я чудово
+great time, and I could	провів час, і можу
+tell that it was really close.	сказати, що було справді близько.
+It's been a while since I've	Давно я так
+had this much fun gambling~	не розважався в азартних іграх~
+Oh, did you want to	О, хочеш
+play again? I can tell	зіграти ще? Бачу,
+that you're a bit eager to	тобі не терпиться
+beat me so you're welcome	мене перемогти, тож
+to play me again anytime.	грай зі мною будь-коли.
+I'll be right here, hahaha~	Я буду тут, ха-ха-ха~
+^0000FF20 Live Coals^000000,	^0000FF20 Live Coals^000000,
+^0000FF1 Matchstick^000000,	^0000FF1 Matchstick^000000,
+^0000FF2 Alcohol^000000, and	^0000FF2 Alcohol^000000, and
+^0000FF10 Burning Hearts^000000.	^0000FF10 Burning Hearts^000000.
+Once I have the things	Щойно матиму
+I need, I should be able	потрібні речі, я зможу
+to decrypt the rest of	розшифрувати решту
+this secret Z Gang letter.	цього таємного листа банди Z.
+Something's not quite	Щось тут не
+right. I should come back	так. Треба повернутися
+and investigate this area	й дослідити цю місцевість
+later when there are fewer	пізніше, коли буде менше
+people watching...	людей довкола...
+Nuts! I was supposed	Тьху! Я ж мав
+to try to do this secretly!	зробити це таємно!
+I better try to investigate	Краще спробувати дослідити
+this area again when no	цю місцевість ще раз, коли
+one is around here.	нікого не буде поруч.
+Eeek...!	Ой...!
+Haha! Got you!	Ха-ха! Попався!
+You're an informer for	Ти інформатор
+the Z Gang, aren't you?	банди Z, так?
+I... I... d-don't	Я... Я... н-не
+know what you're	знаю, про що
+talking about!	ти говориш!
+I'm innocent!	Я невинний!
+Then you're telling	Тобто хочеш сказати,
+me this note didn't	що ця записка не
+just fall out of your	випала з твоєї
+pocket? What's this	кишені? А що це тут
+about trying to kill me?	про спробу мене вбити?
+Th-that's...	Ц-це...
+I'm not--That...!	Я не--Це...!
+You better confess, or	Краще зізнайся, бо
+I'll drag you over to the	я відтягну тебе до
+Prontera Knightage or the	Лицарів Prontera чи до
+Rogue Guild to take care	Гільдії розбійників, хай
+of you. In fact, let's just	розберуться з тобою. Власне, ходімо
+head over to Prontera...	одразу до Prontera...
+N-no! I'll tell you	Н-ні! Я все тобі
+everything! Please!	розповім! Будь ласка!
+My mother's old! I've	Моя мати стара! У мене
+got kids to feed!	діти, яких треба годувати!
+I... I can't go to jail!	Я... Мені не можна до в'язниці!
+Let's start by you	Почнімо з того, що ти
+telling me where	скажеш, де
+I can find the Z Gang.	знайти банду Z.
+I... I really don't	Я... Я справді не
+know where to find them.	знаю, де їх знайти.
+I'm at the bottom of the	Я в самому низу
+food chain, I just follow	ланцюжка, я просто виконую
+their written instructions.	їхні письмові вказівки.
+Never mind. I'm won't	Гаразд. Я не віддам
+take you to be jailed by	тебе Лицарям Prontera
+the Prontera Knights.	до в'язниці.
+I'll drop you off	Я здам тебе
+at the Rogues.	розбійникам.
+Their secret hideout is in	Їхня таємна схованка в
+South Morroc, and you can't	Південному Morroc, і туди
+enter the place without the	не ввійти без
+secret password.	таємного пароля.
+Nice. Now, you better	Добре. А тепер краще
+stop running with the	перестань водитися з
+Z Gang. Otherwise, I'm	бандою Z. Інакше я
+not going to be so merciful	не буду таким милосердним,
+the next time I see you.	коли наступного разу тебе побачу.
+Anything you want!	Що завгодно!
+J-just let me liiive!	Т-тільки дай мені жи-и-ити!
+I should head back to	Треба повернутися до
+Marybell, and see if she's	Мейбел і дізнатися, чи
+learned any new information.	вона дізналася щось нове.
+Whoa, leave me alone!	Ого, дай мені спокій!
+I'm just standing here	Я просто стою тут
+on the road, I didn't	на дорозі, я нічого
+do anything wrong!	поганого не зробив!
+[Former Z Gang Informer]	[Колишній інформатор банди Z]
+worry about me anymore.	більше не хвилюватися за мене.
+I've turned over a new	Я почав нове
+leaf, got a real job,	життя, знайшов справжню роботу,
+that sort of deal.	таке от.
+I think...	Гадаю...
+around here?	десь тут?
+What should we do?	Що нам робити?
+Remember that hidden	Пам'ятаєш той схований
+treasure I was looking for?	скарб, який я шукав?
+There's a rumor that it's	Кажуть, що його
+location has finally been	місцезнаходження нарешті
+confirmed. Why don't you	підтвердили. Чому б тобі
+try finding it for yourself?	не спробувати знайти його самому?
+I'd rather that it end up in	Краще вже він дістанеться
+you than a rival treasure	тобі, ніж мисливцеві за скарбами-
+hunter. This hunter that	супернику. Цей мисливець,
+stays north in town apparently^FFFFFF ^000000 confirmed the treasure's location.	що живе на півночі міста, нібито^FFFFFF ^000000 підтвердив, де скарб.
+Now, I hear that this guy	Тепер я чув, що цей тип
+hasn't returned home yet,	ще не повернувся додому
+and he still hasn't found	й досі не знайшов
+the treasure. He's probably	скарбу. Мабуть, він
+I doubt that he'll let you	Навряд чи він тобі
+know the treasure's location	легко скаже, де скарб,
+easily, but who knows? Maybe	але хтозна? Може,
+he might slip, and accidentally	він проговориться й випадково
+give you some kind of clue.	дасть тобі якусь підказку.
+Let me lay it out for you.	Дай я тобі все поясню.
+I've been hired to find this	Мене найняли знайти цей
+treasure by some people:	скарб одні люди:
+they said I can take whatever	сказали, що я можу забрати все,
+I find, but they specifically	що знайду, але їм потрібна
+want one item for themselves.	одна конкретна річ.
+They pay me on delivery	Платять після доставки,
+so I haven't seen a dime yet.	тож я ще й копійки не бачив.
+Now, my agreement with them	Утім, моя угода з ними
+is conditional. I can't dig	умовна. Я не можу викопати
+up the treasure so they'll	скарб, тож вони зрозуміють,
+understand if I say I failed.	якщо скажу, що не впорався.
+But if you dig it up, you can	Але якщо викопаєш його ти,
+keep everything. Sound good?	забереш усе собі. Згода?
+All I want is some stuff from	Я хочу лише трохи речей від
+you to make all my efforts up	тебе, щоб усі мої зусилля досі
+till now worth my while.	були не марні.
+In other words,	Іншими словами,
+if you bring me,	якщо принесеш мені
+^FF00002 Zargons^000000, we can talk	^FF00002 Zargon^000000, ми зможемо поговорити
+Hey, I might be losing out	Гей, може, я й програю,
+by giving up my share of that	віддаючи свою частку того
+treasure, but hey, a bird in	скарбу, але краще синиця
+the hand's always worth more.	в жмені, ніж журавель у небі.
+looking for the treasure?	шукаєш скарб?
+I already found it, but...	Я вже знайшов його, але...
+Oh, yeah. They gave me	А, так. Вони дали мені
+this weird document labeled	цей дивний документ із написом
+to use it at all, though.	хоч якось його використати.
+^3355FFThe torn document	^3355FFПорваний документ
+Why are you hiding here?	Чому ти тут ховаєшся?
+''^FF0000Treasure]^000000.''	''^FF0000Скарб]^000000.''
+Good luck finding that	Щасти знайти той
+Aren't you going to	Хіба ти не збираєшся
+dig up that treasure?	викопати той скарб?
+You have both parts of	У тебе обидві частини
+the spell that you need:	закляття, які потрібні:
+I already gave you the	Я вже дав тобі
+Anyway, now that the	Хай там як, тепер, коли
+Z Gang is captured,	банду Z схоплено,
+it might be safe enough	може, вже досить безпечно
+Would you do me a favor,	Зроби мені послугу
+and just get out of here	і просто йди звідси,
+before someone finds	поки хтось не знайшов
+my hiding place?	мою схованку.
+^3355FFThere's something	^3355FFТут щось
+Hello, how may	Привіт, чим
+Bring me	Принеси мені
+^FF00001 Holy Water^000000,	^FF00001 Holy Water^000000,
+^FF00001 Red Blood^000000,	^FF00001 Red Blood^000000,
+^FF00001 Witherless Rose^000000,	^FF00001 Witherless Rose^000000,
+^FF00001 Crystal Blue^000000, and	^FF00001 Crystal Blue^000000, and
+The archaeologist said...	Археолог казав...
+Go yonder to the town	Іди туди, до міста
+of Geffen, head west, and	Geffen, прямуй на захід і
+seek the high ground that	шукай пагорб, що
+is over the bridge. You know...	за мостом. Знаєш...
+Leave Geffen through the west	Вийди з Geffen через західну
+gate and find a high place.	браму й знайди високе місце.
+Trust me. You'll find	Повір мені. Ти знайдеш
+something there that will	там щось, що
+react to the power of that	відгукнеться на силу того
+emerald you possess.	смарагда, який у тебе є.
+You don't have the	У тебе немає
+That reminds me...	До речі...
+Strange, isn't it?	Дивно, правда?
+If there's anything	Якщо чогось із цього всього
+you learn from all this,	і можна навчитися,
+it's that you should never	то це ніколи не
+succumb to your desperation.	піддаватися відчаю.
+Rage gives you nothing:	Лють нічого не дає:
+its power is an illusion.	її сила — ілюзія.
+You killed your comrades!	Ти вбив своїх товаришів!
+Do you remember your last moment?	Ти пам'ятаєш свою останню мить?
+Did I...? Ha. Haha!	Я...? Ха. Ха-ха!
+adventurer, but that sounds	шукачу пригод, але це звучить
+like something from a trashy	як щось із бульварного
+novel. Hah hah hah hah!	роману. Ха-ха-ха-ха!
+It's a little hazy...	Пам'ять трохи туманна...
+I... We tried to kill as	Я... Ми намагалися вбити
+many Cobolds as we 	якомога більше Kobold
+could... Everyone was...	... Усі були...
+Everyone was dead.	Усі були мертві.
+Everyone but me.	Усі, крім мене.
+I was all alone.	Я лишився сам.
+We killed all the	Ми вбили всіх
+Cobolds, but I was...	Kobold, але я...
+Then... The next thing...	А потім... Наступне...
+I was covered in blood.	Я був увесь у крові.
+Then, something appeared?	А тоді щось з'явилося?
+No, it can't have been.	Ні, не може бути.
+A human soldier like me?	Людський солдат, як я?
+I was killed... No, wait.	Мене вбили... Ні, стривай.
+I survived the battle with	Я пережив бій із
+the Cobolds. Then, some	Kobold. А потім якийсь
+coward killed me from	боягуз убив мене
+behind, and stole my	зі спини й украв мій
+emerald. That must be it!	смарагд. Так і є!
+This must be the place	Мабуть, це те місце,
+that shaman was talking	про яке говорив той
+about. Let's see now...	шаман. Подивимося...
+Hey, uh...	Гей, е-е...
+Hey, I don't think	Гей, не думаю, що
+Can I help?	Можна допомогти?
+What's this, a report	Що це, звіт
+Listen, I wanna thank	Слухай, хочу подякувати,
+you for pitching in and	що підсобив і
+helping out. It's a small	допоміг. Це невеликий
+gift, but maybe you'll	подарунок, але, може, тобі
+like it. If not, don't	сподобається. Якщо ні, не
+lemme know. Got it?	кажи мені. Зрозумів?
+They sent you to help me?	Тебе прислали мені допомогти?
+Eh, thanks for comin' so	Е, дякую, що прийшов так
+far. I've been collecting	далеко. Я збираю
+intel here in Al De Baran.	відомості тут, в Al De Baran.
+get this report over	віднести цей звіт
+the agent in Geffen?	агентові в Geffen?
+Thanks, I'd appreciate it.	Дякую, буду вдячний.
+^3355FFYou received a	^3355FFТи отримав
+tightly folded note.^000000	щільно складену записку.^000000
+Would you please get	Будь ласка, віднеси
+my report over to the	мій звіт до
+The Z Gang's been	Банда Z
+spreading rumors about	поширює чутки про
+ghosts pouring out of	привидів, що висипають із
+Geffen Tower. Just to be	Вежі Geffen. Про всяк
+sure, I want you to check	випадок перевір це.
+it out. Will you do that?	Зробиш?
+I asked you to bring	Я просив тебе принести
+Let's see,	Подивимося,
+the note says...	у записці сказано...
+Cooperate with this adventurer.	Співпрацюй із цим шукачем пригод.
+So... We're partners?	Отже... Ми партнери?
+Cool. Nice to meetcha.	Круто. Радий знайомству.
+I'm the Payon agent.	Я агент у Payon.
+I guess we gotta work	Мабуть, відтепер нам
+together from now on.	працювати разом.
+You can't read either?	Ти теж не вмієш читати?
+Hahaha! Right on, right on.	Ха-ха-ха! Саме так, саме так.
+Well, I'm pretty sure they	Що ж, я майже певен, що тебе
+sent you to work with me.	прислали працювати зі мною.
+When you're ready to get	Коли будеш готовий
+to business, come back	до справи, повертайся,
+and we'll talk, okay?	і поговоримо, гаразд?
+You're much quicker	Ти набагато швидший,
+that I thought you'd be~	ніж я думав~
+Err?	Е?
+Where's that	Де той
+Green Herb?	Green Herb?
+What about it?	А що з ним?
+Everything's ready	Усе готово,
+except for the Alcohol.	крім Alcohol.
+Did you bring it?	Ти приніс?
+Great, now all we	Чудово, тепер нам лишилося
+have to do is wait.	тільки чекати.
+Nice work, partner.	Добра робота, партнере.
+You don't have it?	У тебе немає?
+You didn't drink	Ти ж не випив
+the alcohol, did you?	алкоголь, правда?
+Make sure to take	Обов'язково віднеси
+this to the guy in	це тому хлопцеві в
+^3355FFYou received a note that	^3355FFТи отримав записку,
+communicates solely	що складається лише
+through doodles.^000000	з каракулів.^000000
+Be sure that the	Подбай, щоб
+Rogue agent over	агент-розбійник у
+my report, okay?	мій звіт, гаразд?
+Hmmm... Mmmhmmm...	Хм-м... Хм-хм-хм...
+Thanks to you,	Дякуючи тобі,
+Don't you have	Хіба в тебе немає
+God, I want a drink.	Боже, як хочеться випити.
+Listen, would you just	Слухай, чи не міг би ти просто
+go report to the Rogue	піти доповісти до Гільдії
+Guild for me? I know it's	розбійників за мене? Знаю, це
+my responsibility, but...	моя відповідальність, але...
+It's something for you to do.	Тобі ж буде чим зайнятися.
+Heh! Keep up	Хе! Так тримати
+*Hiccup*	*Гик*
+What are you?	Що ти таке?
+why I can't make any	чому я не можу заробити
+money with this store...	грошей у цій крамниці...
+Even when I was alive	Навіть за життя
+I could never make any	я ніколи не заробляв
+money with my businesses...	грошей на своїх справах...
+*mumble mumble*	*бурмоче бурмоче*
+^3355FFYou found something	^3355FFТи знайшов щось
+half-buried near a grave.	напівзакопане біля могили.
+It looks very well-shaped.^000000	Воно має дуже гарну форму.^000000
+^3355FFWould you like to pick it up?^000000	^3355FFПідняти це?^000000
+[Kirkena]	[Кіркена]
+Comfort him.	Утішити його.
+as a token of my gratitute.	на знак моєї вдячності.
+I wish you luck and safety	Бажаю тобі удачі й безпеки
+I have something to give you,	Я маю дещо тобі дати,
+but you're carrying too much	але в тебе забагато
+stuff for me to give it to	речей, щоб я міг дати це
+right now. Why don't you	просто зараз. Чому б тобі не
+store your items somewhere?	покласти речі кудись?
+Ora Ora!	Ора Ора!
+...What is it?	...Що таке?
+That's all I require.	Це все, що мені потрібно.
+Wait! Just so you know, I don't care if the items in your inventory have been upgraded, or have cards attached.	Стривай! Щоб ти знав: мені байдуже, чи предмети у твоєму інвентарі покращені чи з картами.
+I mean, any cards or upgrades in the items I will use to make something for you will be lost once I make the item. So be careful when you hand stuff over to me.	Тобто всі карти й покращення в предметах, з яких я щось для тебе зроблю, буде втрачено, щойно я зроблю предмет. Тож будь обережний, коли щось мені віддаєш.
+Did you gather the items? Then hand them over.	Ти зібрав предмети? Тоді віддавай.
+Do as you wish...	Роби як знаєш...
+Volunteer.	Зголоситися.
+I will now warp you	Зараз я телепортую тебе
+Aw nuts...	Ет, лишенько...
+I have to deliver these	Мені треба доставити ці
+books, but... I... Oh man,	книжки, але... я... Ох,
+I can't get scared now!	мені зараз не можна злякатися!
+Don't even think	Навіть не думай
+Oh, thanks for	О, дякую, що
+helping me out here.	допомагаєш мені.
+Are these all yours?	Це все твоє?
+These? Oh, I'm supposed	Це? О, я маю
+to deliver these for my job.	доставити їх по роботі.
+I need to take these to Juno	Мені треба віднести їх до Juno
+from the Prontera Library	з бібліотеки Prontera
+for a client. However, um...	для клієнта. Однак, е-е...
+I get motion sick really	Мене дуже легко заколисує,
+easily, so it scares me to	тож мені до смерті
+death to ride the Airship	страшно летіти дирижаблем
+all the way to Juno.	аж до Juno.
+Now I'm in trouble!	Тепер у мене проблеми!
+I'm never late, but this	Я ніколи не запізнююся, але
+time I just can't help it.	цього разу нічого не вдієш.
+There's nothing I can do!	Я нічого не можу зробити!
+Oh, I'm gonna lose this job!	Ох, я втрачу цю роботу!
+Wait... You adventurers	Стривай... Ви, шукачі пригод,
+do a lot of traveling, right?	багато подорожуєте, так?
+If you're traveling to Juno,	Якщо будеш у Juno,
+would you please deliver this	чи не доставиш це
+for me? I'll be in real trouble	за мене? У мене будуть справжні проблеми,
+if I don't send these books...	якщо я не відправлю ці книжки...
+I-I understand.	Р-розумію.
+It's none of your 	Це не твоя 
+business, I know, but	справа, знаю, але
+I'm just so desperate...	я в такому відчаї...
+Oh, please deliver	О, будь ласка, доставте
+those books I gave	ті книжки, що я дав
+you to ^FF0000Mr. Karlomoff^000000, who	вам, ^FF0000панові Карломоффу^000000, який
+should be waiting around	має чекати біля
+the Juno Library. Thanks	бібліотеки Juno. Ще раз
+again for your help~	дякую за допомогу~
+Ack! Would you leave	Ой! Дай мені спокій
+me alone and let me work?	і дай працювати!
+I've got something important	У мене важлива справа!
+to do! When I finish arranging	Коли закінчу впорядковувати
+[Busy Looking Boy]	[Заклопотаний хлопчик]
+^FF0000*Then the eagle built its nest.*^000000	^FF0000*Then the eagle built its nest.*^000000
+^FF0000*A nest upon the swallowed sea.*^000000	^FF0000*A nest upon the swallowed sea.*^000000
+End conversation	Закінчити розмову
+Rekenber Historical Research	Історичне дослідження Rekenber
+No, sorry.	Ні, вибач.
+Really? That makes	Справді? Це має
+sense, but those lyrics	сенс, але ці рядки
+sound different than the	звучать інакше, ніж
+ones I had heard. Hmmmm...	ті, що чув я. Гм-м-м...
+If you don't mind, would you	Якщо не заперечуєш,
+please tell me your name?	скажи, будь ласка, своє ім'я?
+*The great serpent*	*The great serpent*
+*swallowed the sea.*	*swallowed the sea.*
+*The eagle of the rainbow*	*The eagle of the rainbow*
+*swallowed the serpent.*	*swallowed the serpent.*
+^FF0000*Then snake scales grew on*^000000	^FF0000*Then snake scales grew on*^000000
+^FF0000*the eagle, and it slowly died.*^000000	^FF0000*the eagle, and it slowly died.*^000000
+^3355FFRodafrian seemed very	^3355FFРодафріан, здавалося, дуже
+happy and began to read	зрадів і почав читати
+through Karlomoff's report.	звіт Карломоффа.
+For now, it would be best	Наразі найкраще
+to return to Father Bamph.^000000	повернутися до отця Бамфа.^000000
+Karlomoff and gave him	Карломоффу й висловив
+a piece of my mind! I think...	йому все, що думаю! Здається...
+I think I put him in his place.	Здається, я поставив його на місце.
+But I can never really tell	Але з цим хитрим типом
+with that sneaky guy...	ніколи не скажеш напевно...
+Will you please stop	Будь ласка, перестань
