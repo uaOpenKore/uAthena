@@ -113457,3 +113457,303 @@ This can be one of them.	Ось може бути одна з них.
 ^DD2234Giving up so many points!^000000	^DD2234Пропускаємо надто багато очок!^000000
 That's right. No matter how much you score,	Саме так. Хоч скільки ми забиваємо,
 we will still lose if we give up so many points.	ми все одно програємо, якщо пропускаємо стільки очок.
+For the other reason. Hmm!	Інша причина. Хм!
+This could be related with the previous reason.	Це може бути пов'язано з попередньою причиною.
+No ^DD2234aggresive point betting^000000 at all.	Зовсім немає ^DD2234агресивних ставок на очки^000000.
+Other teams bet on games that they think will win, and bet low when they are not confident.	Інші команди ставлять на ігри, які, на їхню думку, виграють, і ставлять мало, коли не впевнені.
+I guess we didn't know that.	Мабуть, ми цього не знали.
+Hmm, can this be a reason?	Хм, невже це причина?
+For some reason there were ^DD2234players disappearing right before the match up^000000 and I guess this could have effected our game spirit.	Чомусь ^DD2234гравці зникали просто перед матчем^000000, і, мабуть, це вплинуло на наш бойовий дух.
+Hmm... So the reason of our losing streak will be,	Хм... Отже, причини нашої смуги поразок:
+giving up too many points;	пропускаємо надто багато очок;
+aggressive point betting;	агресивні ставки на очки;
+and players disappearing?	і гравці, що зникають?
+It seems like the gentle looking cat has finished thinking. Let's interrupt the conversion.	Схоже, лагідний на вигляд кіт закінчив роздуми. Втрутимося в розмову.
+Now that I know the reason,	Тепер, коли я знаю причину,
+there should be a solution to that.	має бути й рішення.
+Umm... Mr. Cat...	Е-е... Пане Коте...
+Who's there? Human? You are a human?	Хто там? Людина? Ти людина?
+Oh! Yes! Right!	О! Так! Точно!
+I remember hearing that	Пам'ятаю, я чув, що
+humans have started passing through here recently.	останнім часом тут почали проходити люди.
+So good to see you!!	Як добре тебе бачити!!
+What is your name by the way?	До речі, як тебе звати?
+Actually I wanted to help you out since I heard that you've lost 10 games in a row...	Насправді я хотів вам допомогти, бо чув, що ви програли 10 ігор поспіль...
+Well, you didn't really have to point it out like that...	Ну, не обов'язково було так прямо про це казати...
+A weakness is no longer a weakness when you say it out loud.	Слабкість перестає бути слабкістю, коли кажеш про неї вголос.
+Hahahaha I like that phrase.	Ха-ха-ха-ха, мені подобається цей вислів.
+I should remember it and	Треба запам'ятати його й
+tell it to my kids. Heh~	розповісти дітям. Хе~
+Guess I was wrong about you~	Схоже, я помилявся щодо тебе~
+How can a person call themself stupid.	Як можна називати себе дурнем.
+Now I can see how stupid you are.	Тепер бачу, який ти дурний.
+Good bye~	Бувай~
+Please meet the hard working Manager Cat and ask about our team's attitude these days.	Будь ласка, зустрінься з працьовитим Котом-менеджером і розпитай про настрій нашої команди останнім часом.
+Please meet the hard working	Будь ласка, зустрінься з працьовитим
+Manager Cat, and ask about our team's attitude these days.	Котом-менеджером і розпитай про настрій нашої команди останнім часом.
+Ok Ok. So what did the manager cat say about the atmosphere these days?~	Гаразд, гаразд. То що кіт-менеджер сказав про атмосферу останнім часом?~
+You tell him exactly what the Manager Cat said.	Ти переказуєш йому точно те, що сказав Кіт-менеджер.
+The manager cat said...	Кіт-менеджер сказав...
+Do not hesitate... Just tell me everything~	Не вагайся... Просто розкажи мені все~
+Umm... the player cats are afraid of you...	Е-е... коти-гравці тебе бояться...
+What... What did you say?	Що... Що ти сказав?
+That is impossible!	Не може бути!
+There is no other cat that's nicer than I am!	Немає кота, добрішого за мене!
+Am I really that scary?	Невже я справді такий страшний?
+Are those players who bailed on the practice afraid of me too?	Ті гравці, що втекли з тренування, теж мене бояться?
+It can't be, right? ehehehehe~	Не може бути, правда? хе-хе-хе-хе~
+- He laughs nervously. -	- Він нервово сміється. -
+Is that the truth?	Це правда?
+There are 4 players who ran away from practice saying they were too tired.	Є 4 гравці, що втекли з тренування, мовляв, надто втомилися.
+Could you check if they ran away because of me? ehehehe~	Можеш перевірити, чи вони втекли через мене? хе-хе-хе~
+Heh~ It seems some humans are scamming cats around this town.	Хе~ Схоже, якісь люди в цьому місті ошукують котів.
+What good is it to scam innocent cats?~	Яка користь ошукувати невинних котів?~
+Yes, I think that you're right.	Так, гадаю, ти правий.
+Oh, so you met Eryu, Stew, Ketchup, and Eff.	О, отже, ти зустрівся з Eryu, Stew, Ketchup і Eff.
+It is so good to see you again. Heh~	Як добре знову тебе бачити. Хе~
+Thank you very much for your effort~. Heh~	Щиро дякую за старання~. Хе~
+So what did they say?	То що вони сказали?
+They really think I am scary?	Вони справді вважають мене страшним?
+You tell the Cat Gamers Director what Eryu, Stew, Ketchup, and Eff said.	Ти переказуєш Директорові котів-гравців, що сказали Eryu, Stew, Ketchup і Eff.
+They think you push them too much through the practices. So they are scared.	Вони думають, що ти надто їх ганяєш на тренуваннях. Тож вони бояться.
+What? Really?	Що? Справді?
+The Cat Gamers Director seems to be shocked once again. Better give him more time to calm down.	Директор котів-гравців, схоже, знову шокований. Краще дати йому більше часу заспокоїтися.
+Cat Gamers Director seems to be in shock once again. Better give more time to calm down.	Директор котів-гравців, схоже, знову в шоці. Краще дати більше часу заспокоїтися.
+Ok, I understand.	Гаразд, я розумію.
+I was a scary cat after all.	Я таки був страшним котом.
+This can't be right!! Heh~	Так не можна!! Хе~
+I need to change my scary cat image. Heh~	Мені треба змінити свій образ страшного кота. Хе~
+This is my mission now,	Тепер це моя місія,
+so our team can improve	щоб наша команда покращила
+game performance. Heh~	результати в іграх. Хе~
+Please go meet our manager cat,	Будь ласка, піди до нашого кота-менеджера
+and find out how can I change	й дізнайся, як мені змінити
+this scary cat image of mine. Heh~	цей мій образ страшного кота. Хе~
+Please ask our manager cat how can I change this scary cat image.	Будь ласка, спитай нашого кота-менеджера, як мені змінити цей образ страшного кота.
+Heh~ Please help me out,	Хе~ Будь ласка, допоможи мені,
+You came back!! Heh~	Ти повернувся!! Хе~
+So, what did our manager cat say?	То що сказав наш кіт-менеджер?
+Manager cat asked to prepare a box.	Кіт-менеджер попросив підготувати скриньку.
+A box? Heh~ Sure, why not?	Скриньку? Хе~ Звісно, чом би й ні?
+Are you going to ask me what is it for?	Ти спитаєш, навіщо вона?
+Now I need to check with our players, see how they really feel.	Тепер мені треба перевірити наших гравців, дізнатися, що вони насправді відчувають.
+Heh~ Why don't you come back tomorrow?	Хе~ Чому б тобі не прийти завтра?
+Heh~ Let me decide what to do after checking their honest petition letters. Heh~	Хе~ Дай я вирішу, що робити, переглянувши їхні щирі петиції. Хе~
+Still receiving petition letters. Heh~	Досі отримую петиції. Хе~
+I wonder what they really want to say~ Heh~	Цікаво, що вони насправді хочуть сказати~ Хе~
+Heh~ All done with collecting petition letters~	Хе~ Петиції зібрано~
+Heh~ Let's see what they wrote here?	Хе~ Подивімося, що тут написали?
+Heh~ Let me see... 'Stupid Cat lea...de...'	Хе~ Подивімося... «Дурний Кіт ке...рів...»
+- Crumpling the paper -	- Жмакає папір -
+Cat Gamers Director has crumpled the paper and thrown it away.	Директор котів-гравців зіжмакав папірця й викинув.
+Heh~ Wrong paper.	Хе~ Не той папірець.
+Let's read another one... Heh~	Прочитаймо інший... Хе~
+Heh~ Here we go.	Хе~ Ось.
+'I don't like playing with the same team members over and over.	«Мені не подобається знову й знову грати з тими самими товаришами по команді.
+Please pick new team members,	Будь ласка, підберіть нових товаришів
+or get me a practicing partner.'	або дайте мені спаринг-партнера.»
+I can take this positively.	Це я можу сприйняти позитивно.
+Heh~ Let's move on to another one.	Хе~ Переходимо до наступного.
+'We need more snacks~ Get us some more snacks~'	«Нам треба більше смаколиків~ Дайте нам ще смаколиків~»
+Heh~ This one also sounds productive.	Хе~ Це теж звучить конструктивно.
+Heh~ Petition letters are good, I guess... Heh~	Хе~ Петиції — непогана річ, мабуть... Хе~
+'Elders are bullying me. Help me...'	«Старші знущаються з мене. Допоможіть...»
+Heh~ Our team is absolutely	Хе~ Наша команда тут цілком
+like a family here~ Someone is	як родина~ Хтось тут
+playing here, you know. Heh~	жартує, знаєш. Хе~
+Heh~ There are only 4 letters!	Хе~ Лише 4 листи!
+Including a prank one...	Разом із жартівливим...
+Everyone seems to have a satisfied team life~ Heh~	Схоже, всі задоволені життям у команді~ Хе~
+Not... Really...	Не... зовсім...
+There are tons of letters piled in the back of the box, but Cat Gamers Director doesn't want to admit the problem.	У глибині скриньки купа листів, але Директор котів-гравців не хоче визнавати проблему.
+Nothing! Please carry on.	Нічого! Продовжуй, будь ласка.
+Heh~ Because of what these players want,	Хе~ Через те, чого хочуть ці гравці,
+Will you be our players' practicing partner?	станеш спаринг-партнером наших гравців?
+No thanks, buddy!	Ні, дякую, друже!
+Ok, I'll do it!	Гаразд, зроблю!
+Heh~ Are you rejecting me? Heh~	Хе~ Ти мені відмовляєш? Хе~
+I'm sad. Sad~ Heh~	Мені сумно. Сумно~ Хе~
+But still, here's some coins for you~	Але однаково ось тобі монети~
+Heh~ Please come back if you change your mind.	Хе~ Повертайся, якщо передумаєш.
+Heh~ Good choice.	Хе~ Гарний вибір.
+I knew you would help us Cat Gamers... Heh~	Я знав, що ти допоможеш нам, котам-гравцям... Хе~
+Heh~ Thank you for your help.	Хе~ Дякую за допомогу.
+Heh~ Here are some coins as a small gift... Heh~	Хе~ Ось трохи монет як невеличкий подарунок... Хе~
+Get yourself some goodies. Heh~	Купи собі щось смачненьке. Хе~
+Since you will be our team's practicing partner, please come back in an hour.	Оскільки ти будеш спаринг-партнером нашої команди, будь ласка, повертайся за годину.
+Then I will give you our '^0000FFCat Gamers Certificate^000000'.	Тоді я дам тобі наш '^0000FFCat Gamers Certificate^000000'.
+Have you changed your mind yet?	Ти вже передумав?
+Are you willing to be our team's practicing partner?	Хочеш бути спаринг-партнером нашої команди?
+No, I'm just passing through.	Ні, я просто проходжу повз.
+I accept your offer.	Приймаю твою пропозицію.
+You are always welcome to be one of our 'Cat Gamers Honorable Members'.	Ти завжди можеш стати одним із наших «Почесних членів котів-гравців».
+Heh~ At last!!	Хе~ Нарешті!!
+I shall make a '^0000FFCat Gamers Certificate^000000' right away. Heh~	Зараз же зроблю '^0000FFCat Gamers Certificate^000000'. Хе~
+Come back in an hour and I will get you a '^0000FFCat Gamers Certificate^000000'.	Повертайся за годину, і я дам тобі '^0000FFCat Gamers Certificate^000000'.
+Heh~ You want to get the '^0000FFCat Gamers Certificate^000000' faster. Heh~ It's not really easy to get such a certificate easily.	Хе~ Хочеш отримати '^0000FFCat Gamers Certificate^000000' швидше. Хе~ Такий сертифікат не так просто отримати.
+So, it's a bit tricky... Heh~ Please come later. Heh~	Тож це трохи складно... Хе~ Будь ласка, приходь пізніше. Хе~
+Heh~ I got a message from the workshop that their work on the certificate is done. Heh~	Хе~ З майстерні повідомили, що сертифікат готовий. Хе~
+This is not some ordinary certificate. Heh~	Це не якийсь звичайний сертифікат. Хе~
+Heh~ This is...	Хе~ Це...
+The Cat Gamers Director's eyes are shining with pride.	Очі Директора котів-гравців сяють від гордості.
+Heh~ The pure essence of the 'Cat Gamers' tech team's effort!!	Хе~ Чиста суть зусиль технічної команди «Котів-гравців»!!
+Heh~ Equip this item, then all of your game playing records will be saved. Heh~	Хе~ Вдягни цей предмет, і всі твої ігрові результати зберігатимуться. Хе~
+Heh~ Take this and show us what you've got.	Хе~ Візьми це й покажи, на що здатен.
+Heh~ I may be worrying too much... But, please wear this '^0000FFCat Gamers Certificate^000000', and play the game. Heh~	Хе~ Може, я надто хвилююся... Але, будь ласка, вдягни цей '^0000FFCat Gamers Certificate^000000' і грай. Хе~
+How are the players doing?	Як там гравці?
+Just stopped by to say hi~	Просто зайшов привітатися~
+Here's the current status...	Ось поточний стан...
+Rock Paper Scissors players	Гравці в камінь-ножиці-папір
+ChamChamCham players	Гравці в ChamChamCham
+KongNyangKong players	Гравці в KongNyangKong
+Flag Game players	Гравці в гру з прапорцями
+Heh~ Rock Paper Scissors players are missing practices occasionally, but they are still getting better. Heh~	Хе~ Гравці в камінь-ножиці-папір іноді пропускають тренування, але все одно покращуються. Хе~
+ChamChamCham players are actually complaining about the practice because you are doing so well with them, very hard to remember the winner. Heh~	Гравці в ChamChamCham насправді скаржаться на тренування, бо ти так добре з ними граєш, що дуже важко запам'ятати переможця. Хе~
+Heh~ KongNyangKong players are so happy with the practice. Heh~	Хе~ Гравці в KongNyangKong дуже задоволені тренуваннями. Хе~
+Heh~ Flag Game players are always nervous since you make them work so much. Heh~ But, they are really getting better. Heh~	Хе~ Гравці в гру з прапорцями завжди нервують, бо ти змушуєш їх багато працювати. Хе~ Але вони справді покращуються. Хе~
+Heh~ These days, there are so many cats and humans without proper manners. Heh~	Хе~ Нині стільки котів і людей без належних манер. Хе~
+We also have some of thme in our 'Cat Gamers'. They are so arrogant every time we win the game... Heh~	У наших «Котах-гравцях» теж такі є. Щоразу, як ми виграємо, вони такі зарозумілі... Хе~
+Keep up the good work~ Heh~	Так тримати~ Хе~
+Heh~ I saw players puting notes in the 'Petition box'. Heh~ Guess that was your work. Let me see...	Хе~ Я бачив, як гравці кидали записки в «скриньку петицій». Хе~ Мабуть, це твоя робота. Подивімося...
+Heh~ It says in the note to bring 30 Phens and 10 Fish Tails. Heh~ Maybe you didn't catch enough Phens, or forgot some Fish Tails? Heh~	Хе~ У записці сказано принести 30 Phen і 10 Fish Tail. Хе~ Може, ти зловив замало Phen чи забув кілька Fish Tail? Хе~
+Heh~ Hmm, 50 Marses, and 30 Milk Bottles... Heh~	Хе~ Хм, 50 Marse й 30 Milk Bottle... Хе~
+Heh~ But, where are 50 Marses and 30 Milk Bottles? Heh~ Please see if you haven't missed them...	Хе~ Але де 50 Marse й 30 Milk Bottle? Хе~ Будь ласка, перевір, чи ти їх не пропустив...
+Heh~ Our team must have some grudge over Team 'Dog n Waltz', enough to ask you for this kind of favor...	Хе~ Наша команда, мабуть, має якусь образу на команду 'Dog n Waltz', раз просить тебе про таку послугу...
+Heh~ It says on the note, harass 30 Kobold Archers. Heh~ Please check if you have harassed 30 of them already.	Хе~ У записці сказано: дошкулити 30 Kobold Archer. Хе~ Будь ласка, перевір, чи ти вже дошкулив 30 із них.
+Heh~ Ah, quickness training. It's good to see our players trying their best on training.	Хе~ А, тренування спритності. Приємно бачити, що наші гравці викладаються на тренуваннях.
+Heh~ Yes, nothing is better than mouse catching for improving quickness.	Хе~ Так, для спритності немає нічого кращого за ловлю мишей.
+Heh? Where are those 10 Cramps you promised? Heh~ You didn't eat them... did you?	Хе? Де ті 10 Cramp, які ти обіцяв? Хе~ Ти ж їх не з'їв... правда?
+Heh~ '50 Peco Peco please!! Let's party.' Hmm... Heh~ 50 Pecos can feed all of our neighbors.	Хе~ «50 Peco Peco, будь ласка!! Влаштуймо вечірку.» Хм... Хе~ 50 Peco можна нагодувати всіх сусідів.
+Heh~ Where are those Peco Pecos? Still not ready? Heh~	Хе~ Де ті Peco Peco? Ще не готові? Хе~
+Heh~ Hmm... let me see... Heh~ That's right, I was worrying about our team getting so nervous before the actual game... But, they won't even talk to me about it.	Хе~ Хм... подивімося... Хе~ Точно, я хвилювався, що наша команда так нервує перед справжньою грою... Але вони навіть не говорять зі мною про це.
+Heh~ Where are those 20 yarns? It says 20 on the note, right...? Please check if you have lost them somewhere.	Хе~ Де ті 20 мотків пряжі? У записці ж написано 20, так...? Будь ласка, перевір, чи ти їх десь не загубив.
+Heh~ The note says, get me 30 Rat Tails for a snack.	Хе~ У записці сказано: дістань мені 30 Rat Tail на перекус.
+Heh~ Where are those 30 Rat Tails? Please check and come back later.	Хе~ Де ті 30 Rat Tail? Будь ласка, перевір і повертайся пізніше.
+Heh~ It says 5 on the note... 5 of what? What?! Lemons?	Хе~ У записці написано 5... 5 чого? Що?! Lemon?
+Heh~ Let's just get 5 Lemons for them, will you? Heh~ I am still not sure where they want to use them...	Хе~ Просто дістаньмо їм 5 Lemon, гаразд? Хе~ Досі не певен, навіщо вони їм...
+Heh~ Give us 10 Ice Pieces or 10 Ice Creams!! Heh~ I personally prefer Ice Cream, just so you know.	Хе~ Дайте нам 10 Ice Piece або 10 Ice Cream!! Хе~ Особисто я волію Ice Cream, щоб ти знав.
+Heh~ Where are the Ice Pieces or Ice Creams? You should get them before they melt...	Хе~ Де Ice Piece чи Ice Cream? Треба дістати їх, поки не розтанули...
+Heh~ It says 'We will meet Eryu together.'. Heh~ Have you met Eryu already? I don't think so... Heh~	Хе~ Тут написано: «Ми разом зустрінемося з Eryu.» Хе~ Ти вже зустрівся з Eryu? Гадаю, ні... Хе~
+Heh~ It says 'We will meet Stew together.'. Heh~ Have you met Stew already? I don't think so... Heh~	Хе~ Тут написано: «Ми разом зустрінемося зі Stew.» Хе~ Ти вже зустрівся зі Stew? Гадаю, ні... Хе~
+Heh~ It says 'We will meet Ketchup together.'. Heh~ Have you met Ketchup already? I don't think so... Heh~	Хе~ Тут написано: «Ми разом зустрінемося з Ketchup.» Хе~ Ти вже зустрівся з Ketchup? Гадаю, ні... Хе~
+Heh~ It says 'We will meet Eff together.'. Heh~ Have you met Eff already? I don't think so... Heh~	Хе~ Тут написано: «Ми разом зустрінемося з Eff.» Хе~ Ти вже зустрівся з Eff? Гадаю, ні... Хе~
+[Strange Cat]	[Дивний кіт]
+Some strange cat is here.	Тут якийсь дивний кіт.
+Ask about the team's attitude...	Спитати про настрій команди...
+Do not lie to me! How can I trust you and reveal our team secret? Aren't you a spy from the doggy team?	Не бреши мені! Як я можу тобі довіряти й розкривати таємниці команди? Ти ж не шпигун від собачої команди?
+Aww, come on...	Ой, та годі...
+You play with a foxtail nearby and then ask again.	Ти граєшся поруч із лисохвостом і питаєш знову.
+Cat Gamers Director says...	Директор котів-гравців каже...
+The Manager Cat seems to be interested in the foxtail and starts answering.	Кіт-менеджер, схоже, зацікавився лисохвостом і починає відповідати.
+Players are afraid of the Cat Gamers Director. When they see Cat Gamers Director at the game, they get nervous.	Гравці бояться Директора котів-гравців. Побачивши його на грі, вони нервують.
+Can you give me that?	Можеш дати мені це?
+You hand the foxtail to the Manager Cat. Go back to the Cat Gamers Director.	Ти віддаєш лисохвіст Котові-менеджеру. Повертайся до Директора котів-гравців.
+Don't lie to me!	Не бреши мені!
+Why should I trust you,	Чого б я мав тобі довіряти
+and give our team information?	й видавати відомості про команду?
+Aren't you a spy from doggy team...?	Ти ж не шпигун від собачої команди...?
+Go away.	Іди геть.
+This cat might hit you.	Цей кіт може тебе вдарити.
+Help~ Fire~	Рятуйте~ Пожежа~
+Hey~!	Агов~!
+Do you want to hear something?	Хочеш щось почути?
+Don't lie~ We don't use fire that much~	Не бреши~ Ми не так уже й часто користуємося вогнем~
+The Manager Cat ignores you, and keeps on playing with the foxtail.	Кіт-менеджер не зважає на тебе й далі грається з лисохвостом.
+Meow~ I want to tell you a story~ Follow me meow~ Let talk over there, meow~	Няв~ Хочу розповісти тобі історію~ Іди за мною, няв~ Поговорімо он там, няв~
+Haha, I was just kidding. I actually need to tell you that the Cat Gamers Director has an issue...	Ха-ха, я лише жартував. Насправді мушу сказати, що в Директора котів-гравців є проблема...
+You explain the story to the Manager Cat.	Ти пояснюєш історію Котові-менеджеру.
+Scary image... Meow, I understand... Cat Gamers Director should feel peace by giving up things.	Страшний образ... Няв, розумію... Директорові котів-гравців варто знайти спокій, від дечого відмовившись.
+Meow! Go tell him this, meow~ Prepare a box, meow~	Няв! Іди скажи йому так, няв~ Хай підготує скриньку, няв~
+A box?	Скриньку?
+Petition it is, meow!! There is some place where humans do such things, I think it will help us~	Петиції, саме так, няв!! Є місце, де люди так роблять, гадаю, це нам допоможе~
+Ok, I will go tell it to the Games Director~	Гаразд, піду скажу Директорові ігор~
+You tell the Cat Gamers Director to prepare a Box for sure!~ I will tell this to my team, meow.	Неодмінно скажи Директорові котів-гравців підготувати скриньку!~ А я скажу своїй команді, няв.
+The players are excited and writing a bunch of things for the petition box... I wonder what they are writing.	Гравці схвильовані й пишуть купу всього для скриньки петицій... Цікаво, що вони пишуть.
+You won't help practice? If you help, the Cat Gamers Director will give you food cans... Please reconsider!	Не допоможеш із тренуванням? Якщо допоможеш, Директор котів-гравців дасть тобі консерви... Будь ласка, передумай!
+When practicing, you must equip the '^0000FFCat Gamers Certificate^000000' item~ Don't forget, meow~	На тренуванні треба вдягати предмет '^0000FFCat Gamers Certificate^000000'~ Не забудь, няв~
+What do you want meow?	Чого тобі, няв?
+Hi.	Привіт.
+Any news?	Є новини?
+Help me with playing.	Допоможи мені пограти.
+Oh, hi meow~	О, привіт, няв~
+I tell you this meow~ You don't know Cat Gamers Director's feeling meow~.	Скажу тобі ось що, няв~ Ти не знаєш почуттів Директора котів-гравців, няв~.
+lol? >> Curious, Admire	lol? >> Цікавість, захват
+Heh~ >> Normal	Хе~ >> Звичайний
+lol Heh~ >> Happy	lol Хе~ >> Щасливий
+lol lol Heh~ >> Crazy meow	lol lol Хе~ >> Божевільний, няв
+But, why are you asking me meow? Strange meow...	Але чому ти питаєш мене, няв? Дивно, няв...
+Some cats use 'meow meow' like me when talking, but some don't.	Деякі коти кажуть «няв-няв», як я, а деякі — ні.
+Cats don't have an honorific phrase, so don't get us wrong as looking down on you meow.~	У котів немає ввічливих форм, тож не думай, що ми дивимося на тебе зверхньо, няв.~
+You should walk around many places and ask for information meow... But, don't bother me please meow~	Тобі варто походити різними місцями й порозпитувати, няв... Але не турбуй мене, будь ласка, няв~
+No easy way for that... I just breathe meow...	Легкого шляху немає... Я просто дихаю, няв...
+What game do you want to play?	У яку гру хочеш пограти?
+'Cat Gamers' has players for 4 types of games meow~	У «Котах-гравцях» є гравці в 4 види ігор, няв~
+The Cat Gamers Director said he will challenge other games later~	Директор котів-гравців сказав, що згодом візьметься й за інші ігри~
+Rock Paper Scissors	Камінь-ножиці-папір
+KongNyangKong	KongNyangKong
+ChamChamCham	ChamChamCham
+Flag Game	Гра з прапорцями
+Rock Paper Scissors meow? Nothing special...	Камінь-ножиці-папір, няв? Нічого особливого...
+Scissor beats Paper, meow.	Ножиці б'ють папір, няв.
+Rock beats Scissors, meow.	Камінь б'є ножиці, няв.
+Paper beats Rock, meow.	Папір б'є камінь, няв.
+These are basic rules.	Це основні правила.
+You play 5 Rock Paper Scissors games with player cats meow.	Ти граєш 5 партій у камінь-ножиці-папір із котами-гравцями, няв.
+You play again when you are even meow.	За нічиєї граєш знову, няв.
+You can get a present after 3 times of winning meow.	Після 3 перемог можна отримати подарунок, няв.
+And you get a big present when you win all 5 matches, meow!!	А якщо виграєш усі 5 партій, отримаєш великий подарунок, няв!!
+Find Paa or Ser if you want to play the Rock Paper Scissors game.	Знайди Paa чи Ser, якщо хочеш пограти в камінь-ножиці-папір.
+KongNyangKong is not an easy game meow.	KongNyangKong — непроста гра, няв.
+When attacking, face your hand the same direction as the opponent meow.	В атаці поверни руку в той самий бік, що й суперник, няв.
+When defending, you should face your hand the opposite direction from the opponent meow.	У захисті повертай руку в протилежний від суперника бік, няв.
+If the attack is a success, you can keep on attacking.	Якщо атака вдала, можеш атакувати далі.
+But, if you fail, you have to defend meow.	Але якщо не вдасться, доведеться захищатися, няв.
+If you be careful, you can win without getting hit at all meow.	Якщо бути обережним, можна виграти, жодного разу не отримавши удару, няв.
+Once you make your opponent's HP 0, you win meow.	Щойно HP суперника стане 0, ти виграєш, няв.
+Of course there will be a present meow.	Звісно, буде подарунок, няв.
+Good luck meow.	Щасти, няв.
+Oh~ right meow~!! Find KungKung if you want to play KongNyangKong.	О~ точно, няв~!! Знайди KungKung, якщо хочеш пограти в KongNyangKong.
+ChamChamCham is a high level mind game meow.	ChamChamCham — гра розуму високого рівня, няв.
+The rules are simple, but you need to think a lot meow.	Правила прості, але треба багато думати, няв.
+You should direct your hand to where the cat turns its face meow.	Треба спрямувати руку туди, куди кіт поверне голову, няв.
+A present is given for 3 wins in a row meow.	За 3 перемоги поспіль дають подарунок, няв.
+The more wins, the more presents meow.	Що більше перемог, то більше подарунків, няв.
+Kuka is smart, and remembers players with many wins meow.	Kuka розумний і запам'ятовує гравців із багатьма перемогами, няв.
+There will be more presents when you take 1st place meow.	Якщо посядеш 1-ше місце, подарунків буде більше, няв.
+Flag Game is way harder than ChamChamCham game meow.	Гра з прапорцями набагато складніша за ChamChamCham, няв.
+Really~ Really~ Really~	Справді~ Справді~ Справді~
+hard mind game meow.	складна гра розуму, няв.
+It's 1,000 times harder meow.	У 1,000 разів складніша, няв.
+You get 5 Flag Point when starting meow.	На старті отримуєш 5 очок прапорця, няв.
+1 point goes away when you wave the flag once meow.	За кожен помах прапорцем зникає 1 очко, няв.
+You win the game when no other cats are waving flags meow.	Ти виграєш, коли жоден інший кіт не махає прапорцем, няв.
+You can predict if other cats will wave their flags or not meow.	Можна передбачити, чи махатимуть інші коти прапорцями,
+By looking at their actions meow.	спостерігаючи за їхніми діями, няв.
+You must win to get presents meow.	Щоб отримати подарунки, треба виграти, няв.
+You will get more presents since this is hard game meow~	Гра складна, тож і подарунків отримаєш більше, няв~
+If you want to play Flag Game meow~	Якщо хочеш пограти в гру з прапорцями, няв~
+Go find the other manager cat who is trying to get the Referee Certificate meow.	знайди іншого кота-менеджера, що намагається отримати Сертифікат судді, няв.
+You found Eryu the cat, and start talking.	Ти знайшов кота Eryu й починаєш розмову.
+Umm... Who are you?	Е-е... Ти хто?
+The Games Director sent me.	Мене прислав Директор ігор.
+I am a writer for the 'Human' magazine.	Я автор журналу «Людина».
+Arrgg. Go away...	А-а-ргх. Іди геть...
+I don't know who you're talking about.	Не знаю, про кого ти.
+Umm? 'Human' magazine?	Е? Журнал «Людина»?
+Is there such a thing?	Хіба такий існує?
+We've been publishing for 10 years.	Ми видаємося вже 10 років.
+But, I guess it is possible for cats to not know who we are.	Але, мабуть, коти можуть і не знати, хто ми.
+We are a really famous magazine throughout the World!	Ми справді відомий журнал на весь Світ!
+Don't you believe me?	Не віриш?
+Hmm... ok. But, what can I do for you?	Хм... гаразд. Але чим я можу допомогти?
+I am in the middle of writing an article named 'Game Playing Cats'...'	Я зараз пишу статтю під назвою «Коти, що грають в ігри»...
+It is a special piece for me.	Для мене це особливий матеріал.
+And some team named umm... do... umm... wal... not sure...	А якась команда, е-е... до... е-е... вол... не певен...
+'Dog n Waltz'?	'Dog n Waltz'?
+Oh! Yes!	О! Так!
+One of players there 'Dog n Waltz' has recommended Eryu for an interview.	Один із гравців 'Dog n Waltz' порадив мені взяти інтерв'ю в Eryu.
+He says you are a really good player who can help me with the article.	Він каже, що ти дуже добрий гравець, який допоможе мені зі статтею.
+I don't remember anyone from 'Dog n Waltz' that much.	Я не надто пам'ятаю когось із 'Dog n Waltz'.
+The person isn't important.	Хто це — не важливо.
+Just answer a few questions for me, ok?	Просто дай відповідь на кілька питань, гаразд?
+Be yourself and you'll do just fine.	Будь собою — і все вийде.
