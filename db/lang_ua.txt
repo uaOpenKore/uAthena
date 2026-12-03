@@ -121257,3 +121257,303 @@ Yes, that's true.	Так, це правда.
 Chilias has been waiting	Chilias чекав
 his whole life to seal this	усе життя, щоб запечатати цей
 gem. Plus, who knows what	камінь. До того ж хтозна, що
+may happen while it is in	може статися, поки він
+your possession?	у вас?
+Well, I'm almost certain	Що ж, я майже певен,
+this map will lead you to	що ця мапа приведе вас до
+Hellion Revenant. Let me	Hellion Revenant. Дозвольте
+warp you to the location	перенести вас у місце,
+marked on the tablet's map...	позначене на мапі таблички...
+with light as if in response	світлом, ніби у відповідь
+this map?! I can't	цю мапу?! Я не можу
+find a blasted thing	знайти на ній ані
+on it! How can finding	біса! Як може пошук
+something be so hard?	був таким важким?
+Oh hey, it's you.	О, гей, це ти.
+Listen I got this number	Слухай, у мене вискочила оця
+pad to pop out of that old	цифрова панель із того старого
+machine in the Tool Shop,	механізму в крамниці інструментів,
+I still don't know what the	а я досі не знаю, який
+password for it might be.	до неї може бути пароль.
+If I couldn't figure	Якщо вже я не зміг
+it out, and I understand	розгадати, і я розумію,
+if you couldn't figure this	якщо ти не зміг цього
+out, then this puzzle must	розгадати, то ця головоломка, мабуть,
+be freakin' impossible!	просто, трясця, нерозв'язна!
+you Clanux Heffron?	ти Clanux Heffron?
+Why, who are you	А хто ти такий
+and what the heck	і якого біса
+do you want? Oh...	тобі треба? О...
+Sent by Chilias, eh?	Тебе прислав Chilias, га?
+What does he want?	Чого він хоче?
+He wants me to help you	Він хоче, щоб я тобі допоміг
+He wants you to help me.	Він хоче, щоб ти допоміг мені.
+Help you...? What, with	Допоміг тобі...? Що, з
+clues to the location of	підказками, де шукати
+the Hellion's gem? Screw	камінь Hellion? Та к бісу
+that, pal! Why should I help	це, друже! Навіщо мені тобі допомагати,
+you if we're gonna compete	якщо ми змагатимемося
+for the same prize?!	за ту саму нагороду?!
+Hey, why do you keep	Гей, чого ти весь час
+botherin' me?! Go and	до мене чіпляєшся?! Іди
+find your own clues for the	шукай свої підказки до
+Hellion's gem on your own,	каменя Hellion сам,
+jerkface! Now getouttahere!	дурню! А тепер забирайся!
+W-what! Let's work together!	Щ-що! Працюймо разом!
+Fine. I don't need your help!	Гаразд. Мені твоя допомога не потрібна!
+I don't need	Мені не потрібна
+your help!	твоя допомога!
+Yeah right!	Ага, авжеж!
+You'll be back!	Ти ще повернешся!
+...They always	...Вони завжди
+Work together, eh? You	Працювати разом, га? Знаєш,
+know, normally I'd tell you	зазвичай я сказав би тобі
+to make like a moonwalker	піти місячною ходою
+and just beat it, but I gotta	і накивати п'ятами, але мушу
+admit that I ain't doin' so	визнати, що сам я
+good on my own on this...	не дуже даю собі раду...
+Alright, fine.	Гаразд, добре.
+First, look through the	Спершу пошукай на
+old Swordman Training	старому тренувальному майданчику Swordman
+Grounds here in Prontera.	тут, у Prontera.
+There might be some clues	Там могли лишитися
+left over there for you to	якісь підказки, які ти
+find.	знайдеш.
+So he sent me an	Отже, він прислав мені
+assistant, huh? Well...	помічника, га? Що ж...
+Seeing as he gave me this	Зважаючи на те, що він дав мені цю
+clue and I've taken so long	підказку, а я стільки часу вожуся
+and still don't have anything	і досі нічого не можу
+to show for it, I don't blame him.	показати, я його не звинувачую.
+Well, if he sent you to	Що ж, якщо він прислав тебе
+help me out, I guess I can	мені на допомогу, мабуть, можу
+tell you everything. For the	розповісти тобі все. З
+clues he had me look for,	підказок, які він доручив мені шукати,
+I've only found two so far.	я поки знайшов лише дві.
+But I can't figure them out...	Але не можу їх розгадати...
+Let's see, there's this	Отже, ось цей
+broken sword and this	зламаний меч і ось це
+strange lookin' cogwheel.	дивне на вигляд зубчасте колесо.
+What do these clues mean?!	Що означають ці підказки?!
+Did the old man give you	Старий не давав тобі
+any hints to help me out?	якихось натяків, щоб мені допомогти?
+Where did you find these?	Де ти їх знайшов?
+No I'm sorry.	Ні, вибач.
+I found them next to a	Я знайшов їх біля
+broken training dummy	зламаного тренувального опудала
+in the old Swordman	на старому тренувальному
+Training Grounds here	майданчику Swordman тут,
+in Prontera.	у Prontera.
+Why don't you go search	Чому б тобі не пошукати
+the old Swordman Training	підказки на старому тренувальному
+Grounds for clues? I might	майданчику Swordman? Я міг
+have missed something...	щось пропустити...
+Not that I think so, but	Не те щоб я так думав, але
+just in case!	про всяк випадок!
+Wha--? Then why are	Що--? Тоді навіщо
+you even here to help	ти взагалі прийшов мені
+me then? Huh. That old	допомагати? Хм. Той старий
+coot must not trust me	пень, мабуть, мені не надто
+enough, but I can't exactly	довіряє, але я його й не
+blame him. Alright then...	звинувачую. Гаразд...
+If you're gonna help me,	Якщо хочеш мені допомогти,
+go search the old Swordman	іди пошукай на старому тренувальному
+Training Grounds over here in	майданчику Swordman тут, у
+Prontera. I doubt it, but there's	Prontera. Сумніваюся, але є
+a chance I mighta missed	шанс, що я там дещо
+something there. Get to it!	пропустив. До справи!
+Look pal, I found this broken	Слухай, друже, я знайшов цей зламаний
+sword, a bonafide clue if I	меч, справжнісіньку підказку, якщо такі
+ever saw one, in the old	взагалі бувають, на старому
+Swordman Training Grounds in	тренувальному майданчику Swordman у
+Prontera. You should be able to	Prontera. Ти, мабуть, зможеш
+find something else there, maybe.	знайти там ще щось.
+Hey, you're done	Гей, ти закінчив
+searching? Were you	шукати? Тобі вдалося
+able to find anything?	щось знайти?
+In fact, I found this.	Власне, я знайшов оце.
+Wha--? I had no idea	Що--? Я й гадки не мав,
+that sort of thing could	що таке можна
+be hidden in that training	сховати на тому тренувальному
+ground. I missed it. Oh,	майданчику. Я це пропустив. О,
+so the Veggie Lady gave you a	то Veggie Lady дала тобі
+password and all?	пароль і все таке?
+Huh, I can't make heads	Хм, я нічого не можу втямити
+or tails of that password.	в цьому паролі.
+I guess I have no choice but	Мабуть, мені нічого не лишається, як
+to give you this, the	віддати тобі ось це —
+cogwheel clue I found	зубчасте колесо, яке я знайшов
+from the Tool Shop.	у крамниці інструментів.
+I mean, you've been lucky	Тобто тобі досі
+enough till now, so you'll	щастило, тож ти,
+probably be able to stumble	мабуть, натрапиш
+upon the answer behind this	на відповідь на цю
+weird, weird riddle. But you	дивну-предивну загадку. Але ти
+gotta tell me the answer too!	маєш сказати відповідь і мені!
+Alright, now take your	Гаразд, а тепер бери своє
+cogwheel and get outta	колесо й забирайся
+here. The sooner you get	звідси. Що швидше ти дістанеш
+that clue, the sooner I'll	ту підказку, то швидше я
+get that Hellion's gem.	отримаю той камінь Hellion.
+^111111(This guy's a real punk!	^111111(Цей тип — справжній шмаркач!
+I better not share any new	Краще не ділитися новою
+information I've found, just	інформацією, яку я знайшов,
+in case he doesn't already	раптом він про неї ще
+know about it.)	не знає.)
+I... I wasn't able to	Я... Я не зміг
+find anything that looked	знайти нічого, що скидалося б
+like a clue. I'm sorry, but	на підказку. Вибач, але
+I let you down big time...	я тебе страшенно підвів...
+Aw nuts! Alright, if you	Ех, трясця! Гаразд, якщо
+go back to the old man, let	повернешся до старого,
+him know that I found a broken	скажи йому, що я знайшов зламаний
+sword from the old Swordman	меч на старому тренувальному
+Training Grounds and this	майданчику Swordman і це
+cogwheel from the Tool Shop.	зубчасте колесо в крамниці інструментів.
+The clues I've found so	Підказки, які я поки
+far don't make any sense!	знайшов, не мають жодного сенсу!
+So if you can, convince him to	Тож якщо зможеш, умов його
+drop me a couple more hints.	підкинути мені ще кілька натяків.
+And give this to the old guy	І віддай це старому,
+to prove I found it, will you?	щоб довести, що я це знайшов, гаразд?
+That's all I know.	Ось і все, що я знаю.
+At this point you're	Зараз тобі, мабуть,
+probably better off	краще шукати ці
+searching for these	підказки
+clues on your own...	самому...
+Hey... Didn't I tell	Гей... Хіба я не казав
+you to check out the	тобі перевірити
+Tool Shop in case there	крамницю інструментів, раптом там
+was anything I missed?	є щось, що я пропустив?
+Now go! That's an order!	А тепер іди! Це наказ!
+Hey, so you have	Гей, маєш
+anything new to report?	щось нове?
+Oh, and did you learn	О, і ти дізнався
+anything from that weird	щось від того дивного
+maching in the Tool Shop?	механізму в крамниці інструментів?
+Tell him just a little bit.	Сказати йому лише трохи.
+Don't tell him	Не казати йому
+Well, I put that cogwheel	Ну, я вставив те колесо
+into that weird machine in	в той дивний механізм у
+the Tool Shop and some kind	крамниці інструментів, і звідти
+of number pad came out. Then...	вискочила якась цифрова панель. А тоді...
+^111111(Wait, I can't trust this	^111111(Стривай, цьому типові не можна
+guy!)^000000 I put in every single	довіряти!)^000000 Я ввів усі
+password that I could think	паролі, які тільки
+of, but nothing happened!	спали на думку, але нічого не сталося!
+I think I'm stuck...	Здається, я застряг...
+Oh yeah? Hah! Well, now	Та невже? Ха! Що ж, тепер,
+that the easy part is	коли легка частина
+done, I'll just figure out	позаду, я сам розгадаю
+that secret password	той таємний пароль!
+myself! Hahahah! That Hellion's	Ха-ха-ха-ха! Той камінь
+gem is as good as mine!	Hellion уже майже мій!
+that was used to hone the	яким гартували
+skills of new Swordmen...	вміння нових Swordman...
+But the Swordman Training	Але тренувальний майданчик Swordman
+Grounds have moved to Izlude.	переїхав до Izlude.
+with a gash in its body	з розрізом на тілі,
+that looks like it was made	схожим на слід удару
+by the thrust of a sharp sword.	гострим мечем.
+Didn't Clanux mention that he	Хіба Clanux не казав, що
+found a broken sword around	знайшов зламаний меч десь
+here? Maybe this was exactly	тут? Може, саме тут
+where he found it. Let's see...	він його й знайшов. Подивімося...
+Inspect the dummy's gash	Оглянути розріз опудала
+^3151FFInside of the dummy's body is	^3151FFУсередині тіла опудала —
+a steel bearing with a roughly	сталевий підшипник із грубо
+etched message that reads:	видряпаним повідомленням:
+^7151FF"Veggie Lady N9 W3 BINGO."	^7151FF"Veggie Lady N9 W3 BINGO."
+What the heck does this	Що це в біса
+even mean? A Veggie Lady?	означає? Veggie Lady?
+Does Clanux know anything	Чи знає Clanux хоч щось
+at all about this clue...?	про цю підказку...?
+^3151FFIt's some sort of	^3151FFЦе якийсь
+strange looking machine	дивний на вигляд механізм
+with a mysterious purpose.	із таємничим призначенням.
+^3151FFIt's a weird looking	^3151FFЦе дивний на вигляд
+machine that looks like	механізм, яким, схоже,
+it hasn't been used in a	давно не
+while. It looks like the	користувалися. Здається,
+cogwheel that you have	зубчасте колесо, яке у вас є,
+would fit perfectly in it...	ідеально в нього підійде...
+Insert Cogwheel	Вставити колесо
+I just know this	Я точно знаю, що це
+cogwheel will fit	колесо підійде
+into this machine!	до цього механізму!
+What I don't know is	Чого я не знаю, то це
+what will happen once	що станеться, коли
+this machine works...	цей механізм запрацює...
+^3151FF*Click...!*	^3151FF*Клац...!*
+Once the cogwheel is	Щойно колесо
+fit into the machine and	вставлено в механізм і
+turned, the device hums	повернуто, пристрій оживає
+to life and a panel opens,	з гудінням і відкривається панель,
+I guess that I've got	Мабуть, мені треба
+to input some kind of	ввести якийсь
+numeric password...	цифровий пароль...
+Ah, right, the numbers	А, точно, цифри,
+that Veggie Lady gave me!	які дала мені Veggie Lady!
+the password with a pleasant	пароль приємним
+chime, confirming that you've	дзвоном, підтверджуючи, що ви
+input the correct numbers.	ввели правильні цифри.
+The keypad slides open to	Клавіатура відсувається,
+reveal a piece of a tablet.	відкриваючи уламок таблички.
+^3151FFThe message engraved on	^3151FFНапис, вигравіюваний на
+this table reads: "This is for	цій табличці, говорить: "Це для
+Christopher, my dear friend who	Christopher, мого дорогого друга, якого
+I met in Prontera. To the one	я зустрів у Prontera. Тому,
+who finds this, please seek	хто це знайде: будь ласка, шукай
+out the next piece of this tablet	наступний уламок цієї таблички
+in the city of thickest forest."	в місті найгустішого лісу."
+^3151FFThe message is signed	^3151FFПідпис під повідомленням
+by someone named Tyus.	— хтось на ім'я Tyus.
+It would be best to bring	Найкраще віднести
+this back to Sir Chilia'Tyus	це серу Chilia'Tyus
+and confirm that this was	й підтвердити, що це
+made by his grandfater...	зробив його дід...
+Okay, let me see	Гаразд, подивімося,
+if I can enter the	чи зможу я цього разу ввести
+right number this time...	правильне число...
+the passwords with an abrupt,	паролі різким,
+screeching beep and the entire	пронизливим писком, і весь
+machine shuts down. You'll	механізм вимикається. Вам
+have to try entering the	доведеться ввести
+password again.	пароль ще раз.
+Hmm, I can't find the	Хм, не можу знайти
+cogwheel, now where did	колесо, куди ж
+I put it?	я його поклав?
+Well, according to the	Що ж, згідно з
+message in that old training	повідомленням у старому тренувальному
+dummy, this is where I'm	опудалі, мені сюди
+supposed to go. Nine steps	й треба. Дев'ять кроків
+north, 3 steps west. And now...	на північ, 3 кроки на захід. А тепер...
+Veggie Lady. Okay, okay...	Veggie Lady. Гаразд, гаразд...
+Huh. That's creepy.	Хм. Моторошно.
+There's one right there	Он одна стоїть просто там
+staring at me. But after	і витріщається на мене. Але після
+the words "Veggie Lady"	слів "Veggie Lady"
+all the message says is, um,	у повідомленні лише, е-е,
+what was that last word again?	яке там було останнє слово?
+"BINGO!" But	"BINGO!" Але
+I don't see a hall	я не бачу тут залу,
+full of old people	повної старих людей,
+around here, I--	я--
+Finall, you say it.	Нарешті ви це сказали.
+Yessh, I thought I was	Ага, я думала, що
+going to wait forever for	чекатиму вічно, поки
+somebody to say that	хтось скаже цей
+password. Okay, here's	пароль. Гаразд, ось
+the code number you want...	потрібний вам код...
+C-code number?	К-код?
+Wait, wh-what...?	Стривайте, щ-що...?
+Awww...I don't know!	О-ох... Я не знаю!
+I'm only gonna say it	Скажу лише раз,
+now: ^7151FF16754213^000000. One	зараз: ^7151FF16754213^000000. Ще
+more time, in case you	раз, раптом ви
+didn't get it: ^7151FF16754213^000000.	не розчули: ^7151FF16754213^000000.
+Don't forget it, adventurer.	Не забудьте, шукачу пригод.
+Wait... What does	Стривайте... Що це все
+this all mean? Won't	означає? Ви не
+you tell me more?	розкажете більше?
+No. I've been given	Ні. Мені дали
