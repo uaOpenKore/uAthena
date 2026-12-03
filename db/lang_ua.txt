@@ -58871,3 +58871,603 @@ Hey there...uhm..	Гей...е-е..
 Didn't I tell you to go to ^FF0000Geffen^000000?	Хіба я не казав тобі йти до ^FF0000Geffen^000000?
 You'll find a famous blacksmith	Там знайдеш відомого коваля,
 that can repair the sword for you.	що полагодить тобі меч.
+That's all the information I can	Це все, що я справді можу
+give you, really.	тобі сказати.
+It's up to you to make good use of it.	Тепер тобі вирішувати, як цим скористатися.
+Helping people in trouble is	Допомагати людям у біді —
+such a nice thing to do.	така добра справа.
+You are doing the right thing.	Ти чиниш правильно.
+[Aumgarl]	[Аумгарл]
+*Sob*..*sob*....	*Схлип*..*схлип*....
+My poor baby Lyroo..	Моя бідна крихітка Ліру..
+*Sniff*...	*Шмиг*...
+Sir...?	Пане...?
+Hmm...Who are you?	Гм...Хто ви?
+If not, please leave...	Якщо ні, будь ласка, підіть...
+I came to repair this sword.	Я прийшов полагодити цей меч.
+I heard you are a famous blacksmith...	Я чув, що ви відомий коваль...
+I'm sorry, but we're closed.	Вибачте, але ми зачинені.
+Come again another time.	Приходьте іншим разом.
+Yes, I am a blacksmith,	Так, я коваль,
+but I don't think I'm famous.	але не думаю, що відомий.
+And unfortunately, we're closed right now.	І, на жаль, ми зараз зачинені.
+If you have nothing to say to me,	Якщо вам нема що мені сказати,
+then please leave me alone.	то, будь ласка, дайте мені спокій.
+Like I said, we're closed!	Як я казав, ми зачинені!
+Come back later.	Приходьте пізніше.
+Didn't you hear me?! Sheesh!	Ви що, не чули?! Ох!
+You're a persistent one!!	Ви наполегливий!!
+What is it that you want?	Чого ви хочете?
+I want to marry your granddaughter.	Я хочу одружитися з вашою онукою.
+Your granddaughter is such a pretty girl.	Ваша онука така гарна дівчинка.
+I came to repair the sword.	Я прийшов полагодити меч.
+Who the heck are you?	Хто ви, в біса, такий?
+What do you want with my	Чого вам раптом треба від моєї
+granddaughter all of a sudden!?	онуки!?
+Don't ever come back here again!	Ніколи більше сюди не приходьте!
+You're darn right~	Ваша правда~
+My granddaughter is soo~ pretty.	Моя онука та-а-ака гарна.
+Hahaha...ah....hah...	Ха-ха-ха...а....ха...
+.....*Sob, sob*....	.....*Схлип, схлип*....
+I want to marry her...	Я хочу з нею одружитися...
+Anything wrong?	Щось не так?
+Get out of here you pervert!	Геть звідси, збоченцю!
+A sword?	Меч?
+I don't remember when the last	Я вже й не пам'ятаю, коли
+time I worked with steel was.	востаннє працював зі сталлю.
+May I see the sword?	Можна глянути на меч?
+Hmmmm......	Гм-м-м......
+^0000FFHe intently studied the pieces of the sword for a while.^000000	^0000FFВін якийсь час пильно роздивлявся уламки меча.^000000
+So this is the one, huh?	То ось він який, га?
+Well...I am sorry, but this sword	Що ж...Вибачте, але цей меч
+is not something I can repair	я полагодити не можу
+Why don't you go find	Чому б вам не пошукати
+another blacksmith?	іншого коваля?
+I am truly sorry.	Мені справді шкода.
+Um..well...	Е-е..ну...
+This is not something I normally	Зазвичай я не розповідаю
+tell strangers, but....	такого незнайомцям, але....
+My granddaughter Lyroo has	Моя онука Ліру має
+an incurable disease...	невиліковну хворобу...
+Not long after she was born,	Невдовзі після її народження
+her parents died from an accident.	її батьки загинули в аварії.
+Since that day, I have been taking care of her...	Відтоді я дбаю про неї...
+But that wasn't the end of it...	Але на цьому все не скінчилося...
+Soon after, she started to suffer	Невдовзі вона почала страждати
+from a serious illness. I've met	від тяжкої хвороби. Я зустрічався
+doctors from all around	з лікарями з усього
+Rune-Midgard...	Rune-Midgard...
+But not one of them could	Але жоден із них не зміг
+diagnose her sickness...	поставити їй діагноз...
+I am sorry to hear that.	Мені шкода це чути.
+I'll make her happy.	Я зроблю її щасливою.
+I want to cure her.	Я хочу її вилікувати.
+*Sigh*...	*Зітхає*...
+I'll just have to accept it	Мені доведеться просто змиритися
+as her fate. I just feel	з її долею. Мені просто
+so sorry for Lyroo.	так шкода Ліру.
+What do you mean...?	Що ви маєте на увазі...?
+'Make her happy?'	«Зробити її щасливою»?
+You're not making any sense...	Ви кажете нісенітниці...
+I'm confused...	Я розгублений...
+I'll make her happy all the time.	Я завжди робитиму її щасливою.
+I want to take her with me.	Я хочу забрати її з собою.
+I will cure her.	Я її вилікую.
+Make her happy all the time?	Завжди робити її щасливою?
+She is dying even at	Вона помирає навіть
+this moment.	зараз.
+I think you're out of	Думаю, ви з глузду
+your mind, sicko!	з'їхали, збоченцю!
+Get out of here!	Геть звідси!
+...What do you mean?	...Що ви маєте на увазі?
+You want to take her to where?	Ви хочете забрати її куди?
+What are you gonna do?	Що ви збираєтеся робити?
+I am sorry.	Мені шкода.
+It's useless talking about	Немає сенсу більше про це
+it any longer. I don't think	говорити. Не думаю, що
+there is anyone who can	є хтось, хто може
+cure my granddaughter.	вилікувати мою онуку.
+I'm not blaming you.	Я вас не звинувачую.
+It's not your fault anyway.	Це ж не ваша провина.
+...*Sigh*...	...*Зітхає*...
+I'll pray for her recovery.	Я молитимуся за її одужання.
+Err..	Е-е..
+I am sorry to ask you this...	Вибачте, що прошу вас про це...
+But would you do me a favor?	Але чи не зробите мені послугу?
+Err...	Е-е...
+Alright, I won't bother you..	Гаразд, я не турбуватиму вас..
+Goodbye...	До побачення...
+It won't be easy, but	Це буде нелегко, але
+would you help me to find	чи не допоможете мені знайти
+a doctor...No, anybody	лікаря...Ні, будь-кого,
+who can cure Lyroo...	хто може вилікувати Ліру...
+Anyone who has any information about her illness?? Please...	Будь-кого, хто має відомості про її хворобу?? Будь ласка...
+...*Sob*...	...*Схлип*...
+Yes, Sir.	Так, пане.
+If Lyroo can get her health back,	Якщо Ліру одужає,
+I'll never forget your help.	я ніколи не забуду вашої допомоги.
+Well...thank you.	Що ж...дякую.
+I'm going to try my best to	Я щосили намагатимуся
+make her happy until the	робити її щасливою до
+very end..	самого кінця..
+Please come by sometime	Будь ласка, заходьте колись
+to say hi to Lyroo.	привітатися з Ліру.
+How're you going to cure	Як ви збираєтеся вилікувати
+my granddaughter?	мою онуку?
+a doctor to me.	лікаря до мене.
+I am a doctor.	Я лікар.
+I know a famous doctor.	Я знаю відомого лікаря.
+I'll cure her no matter what.	Я вилікую її хай там що.
+Ehm...	Е-е...
+Do I look like a fool to you?	Я вам здаюся дурнем?
+I hate people who lie like that. Get out of my sight.	Ненавиджу людей, які так брешуть. Геть з очей.
+Get out of my sight.	Геть з очей.
+A famous doctor?	Відомого лікаря?
+I've met all kinds of	Я зустрічав усяких
+famous doctors. I've	відомих лікарів. Я,
+probably met whoever	мабуть, уже зустрічав того,
+you may know already.	кого ви знаєте.
+You want to cure her	Ви хочете вилікувати її
+no matter what?	хай там що?
+How're going to do that?	Як ви це зробите?
+What if it turns worse,	А якщо їй стане гірше,
+I'm tired of your bragging.	Мені набридли ваші хвастощі.
+Please just leave us alone.	Будь ласка, просто дайте нам спокій.
+Thanks for your concern...	Дякую за турботу...
+but you're a stranger to us.	але ви для нас чужа людина.
+I can't let you do that.	Я не можу вам цього дозволити.
+Thanks anyways.	Однаково дякую.
+I'm sorry, but I am	Вибачте, але я
+very tired right now.	дуже втомився.
+Can't help you...	Не можу допомогти...
+Why don't you try looking	Чому б вам не пошукати
+someplace that's always	там, де завжди
+crowded with people. I'm	людно. Я
+sure there must be someone	певен, має бути хтось,
+out there who knows...	хто знає...
+Lyroo is upstairs...	Ліру нагорі...
+Bue she's in pain.	Але їй боляче.
+Try not to talk to her	Намагайтеся не говорити з нею
+for too long.	надто довго.
+I never thought you'd	Я й не думав, що ви
+really help me.	справді мені допоможете.
+Go ahead and see Lyroo.	Ідіть, навідайте Ліру.
+Without your help...	Без вашої допомоги...
+it would have been hopeless.	усе було б безнадійно.
+Is there anything I can	Чи можу я щось
+do for you? I want to	для вас зробити? Я хочу
+return your favor somehow.	якось віддячити.
+No...I don't need anything.	Ні...мені нічого не треба.
+Would you repair the sword for me?	Чи не полагодите мені меч?
+Whenever you have a favor to ask,	Коли вам знадобиться послуга,
+come and find me. I'll do	приходьте до мене. Я щосили
+my best to help you.	постараюся допомогти.
+Show me this sword.	Покажіть мені цей меч.
+I need to take a look at it first	Мені треба спершу на нього поглянути,
+to find out whether I can repair it or not.	щоб зрозуміти, чи можу я його полагодити.
+^0000FFYou Show the pieces of the	^0000FFТи показуєш уламки
+broken sword to Aumgarl.	зламаного меча Аумгарлу.
+Aumgarl took a careful look	Аумгарл якийсь час уважно
+at the pieces for awhile...^000000	роздивлявся уламки...^000000
+It's not possible to start work	Одразу почати роботу
+immediately. I'll need	не можна. Мені знадобляться
+some materials.	деякі матеріали.
+To repair this sword, I need	Щоб полагодити цей меч, мені треба
+to restock my supplies.	поповнити запаси.
+Since Lyroo is upstairs in pain,	Оскільки Ліру нагорі страждає,
+I don't think I can leave the house.	не думаю, що можу вийти з дому.
+So...could you get the	Тож...чи не дістанете ви
+materials for me?	матеріали для мене?
+I am sorry I am asking	Вибачте, що й про це
+you to do this, as well.	вас прошу.
+Umm...let's do it next time.	Е-е...зробімо це наступного разу.
+Alright, I'll go get them.	Гаразд, я піду їх дістану.
+Umm.....	Е-е.....
+I am sorry I can't	Вибачте, що не можу
+help you right away.	одразу вам допомогти.
+Come back here when	Приходьте сюди, коли
+you need my help then.	вам знадобиться моя допомога.
+Oh~~ really?	О~~ справді?
+I'm sure I can repair it for you.	Певен, я зможу його полагодити.
+Now, listen carefully,	А тепер слухайте уважно,
+this is what I will need-	ось що мені знадобиться-
+^FF00FF One Anvil	^FF00FF One Anvil
+2 Rough Oridecons	2 Rough Oridecons
+5 Broken Swords	5 Broken Swords
+2 Steels	2 Steels
+1 Hammer of Blacksmith	1 Hammer of Blacksmith
+2 Star Crumbs	2 Star Crumbs
+5 Live Coals^000000	5 Live Coals^000000
+It's quite a lot, huh?	Досить багато, так?
+But these are the necessary	Але це необхідні
+supplies we need to repair the sword.	припаси, щоб полагодити меч.
+I'll go find some other materials.	Я піду знайду інші матеріали.
+Oh~ It's you.	О~ Це ви.
+Got any favors to ask?	Маєте якесь прохання?
+I'll do my best	Я щосили
+to help you.	постараюся допомогти.
+Maybe next time...	Може, наступного разу...
+Please repair this sword for me.	Будь ласка, полагодьте мені цей меч.
+If you ever have a favor to	Якщо колись матимете прохання,
+ask, come and find me.	приходьте до мене.
+^0000FFYou show the pieces of the	^0000FFТи показуєш уламки
+at the pieces for a while...^000000	роздивлявся уламки...^000000
+immediately.	одразу.
+I need some materials.	Мені потрібні деякі матеріали.
+Umm..let's do it next time.	Е-е..зробімо це наступного разу.
+It's quite alot, huh?	Досить багато, так?
+These are necessary supplies.	Це необхідні припаси.
+We need them to repair the sword.	Вони потрібні, щоб полагодити меч.
+Oh, good! You got them all.	О, добре! Ви все дістали.
+Alright, come back later,	Гаразд, приходьте пізніше,
+and I'll have it repaired.	і він буде полагоджений.
+Haven't found everything yet?	Ще не все знайшли?
+Here's the list again-	Ось список ще раз-
+^FF00FF 1 Anvil	^FF00FF 1 Anvil
+Wrote them down?	Записали?
+I've almost found the other materials.	Я майже знайшов інші матеріали.
+Hey, you're back.	Гей, ви повернулися.
+Here it is! This sword	Ось він! Цей меч
+is a great one, for	справді чудовий, це
+sure. I noticed that at	я помітив із
+first sight.	першого погляду.
+Indeed...	Справді...
+I haven't seen quality	Я не бачив
+of this magnitude in a	такої якості
+in a long time.	вже давно.
+I envy you...	Я вам заздрю...
+Hehehe......	Хе-хе-хе......
+'You received repaired	«Ви отримали полагоджений
+'^FF0000SaYumMoon's sword^000000'.	«^FF0000SaYumMoon's sword^000000».
+Umm... it's not done yet.	Е-е... ще не готово.
+Would you give me a little	Чи не дасте мені ще трохи
+bit more time? It's taking	часу? Це триває
+longer than I thought. Sorry.	довше, ніж я думав. Вибачте.
+You've been a great help	Ви дуже нам
+to us. I hope my work	допомогли. Сподіваюся, моя робота
+has been of some use to you.	вам знадобилася.
+[Lyroo]	[Ліру]
+Ah...Ah....	А...А....
+Ah...Hi.......	А...Привіт.......
+^0000FFThis girl seems to be in serious pain...^000000	^0000FFЦій дівчинці, схоже, дуже боляче...^000000
+Aaa....Aaa....	А-а-а....А-а-а....
+you...you....	ти...ти....
+you are the....one...	ти той....хто...
+who will....cure....	мене....вилікує....
+...me? Aa....	...? А-а....
+..tha... thank you....	..дя... дякую....
+^0000FFBetter stop talking to her and	^0000FFКраще не говорити з нею
+hurry and find a cure.^000000	й швидше знайти ліки.^000000
+Ahh...ahh....	А-а...а-а....
+It's ..you.. pretty...sister..	Це ..ти.. гарна...сестричко..
+It's ..you.. handsome...brother..	Це ..ти.. гарний...братику..
+Ahh...heh heh...	А-а...хе-хе...
+Ask about her health condition.	Спитати про її здоров'я.
+Talk to her for a while.	Трохи поговорити з нею.
+Uh....umm...?	Е....е-е...?
+Umm... I...	Е-е... Я...
+I can't talk...too long..	Я не можу...довго...говорити..
+So...listen....	Тож...слухай....
+carefully..please...	уважно..будь ласка...
+^0030FFMy body...repeatedly turns cold and	^0030FFМоє тіло...то холоне, то
+hot... I'm not sweating at all...	палає... Я зовсім не пітнію...
+....But I'm paralyzed...often	....Але мене часто...паралізує...
+often..and...my heart beats...	часто..і...моє серце б'ється...
+...irregularly.^000000	...нерівно.^000000
+Ahh...hah~	А-а...ха~
+^0000FFShe seems to have fallen asleep.^000000	^0000FFЗдається, вона заснула.^000000
+I...am...so...	Я...так...
+...tired.	...втомилася.
+Ahh........	А-а-а........
+I..want to ...talk to...you..	Я..хочу...поговорити...з тобою..
+but.... sorry....	але.... вибач....
+uh...umm?	е....е-е?
+Ah....It's you, pretty sister...	А....Це ти, гарна сестричко...
+Ah....It's you, handsome brother...	А....Це ти, гарний братику...
+Uhm? what is that you have?	Е-е? що це в тебе?
+It's nothing.	Нічого.
+It's your medicine.	Це твої ліки.
+^0000FFYou really should be giving her the medicine.^000000	^0000FFТобі справді слід дати їй ліки.^000000
+Ah!	А!
+You found the medicine~!	Ти знайшов ліки~!
+I'm...so relieved...	Мені...так полегшало...
+^0000FFYou gave her the medicine you	^0000FFТи дав їй ліки, які
+received from Cylrnel.	отримав від Сілрнел.
+After taking the medicine, Lyroo	Прийнявши ліки, Ліру
+fell asleep.^000000	заснула.^000000
+Heehehe...	Хі-хі-хі...
+Thank you my pretty sister.	Дякую, моя гарна сестричко.
+Thank you handsome brother~	Дякую, гарний братику~
+I'll get my health back	Я одужаю
+and be a strong girl!	й стану сильною дівчинкою!
+[Neil]	[Ніл]
+Oh man, it feels so good	Ох, як же добре
+to be out of the hospital...	вийти з лікарні...
+I thought I was going to be	Я думав, що застрягну
+there forever~!	там назавжди~!
+Listen guy, appreciate	Слухай, друже, бережи
+your health, 'cuz almost	здоров'я, бо майже
+nothing is worse than	ніщо не гірше, ніж
+being really really sick...	дуже-дуже тяжко хворіти...
+Not long ago, I was in the	Нещодавно я лежав
+hospital, stuck lying in bed...	у лікарні, прикутий до ліжка...
+No one knew what was wrong	Ніхто не знав, що зі мною
+with me...but I grew weaker	не так...а я щодня
+everyday...	слабшав...
+But then, this ^FF5000doctor from Juno^000000	Але потім приїхала ця ^FF5000лікарка з Juno^000000,
+arrived, and she helped me	і вона допомогла мені
+recover in no time!	одужати вмить!
+Though...I still can't walk so well.	Хоча...я досі погано ходжу.
+All the other doctors had said	Усі інші лікарі казали,
+my case was hopeless, and that	що мій випадок безнадійний і що
+I'd never recover. Luckily,	я ніколи не одужаю. На щастя,
+this Juno doctor was able to	ця лікарка з Juno змогла
+find a cure...	знайти ліки...
+It was a miracle!	Це було диво!
+I'm so happy to be alive!	Я такий щасливий, що живий!
+[Hisa]	[Хіса]
+This town is so boring.	Це місто таке нудне.
+No events, no festivals...	Жодних подій, жодних свят...
+All people do all day is stay at	Люди цілими днями сидять
+at home and study. How dull!	вдома й учаться. Як нудно!
+There's one person in Juno that	Є одна людина в Juno, яку
+I still respect. Her name is ^FF5500Cylrnel^000000.	я досі поважаю. Її звуть ^FF5500Сілрнел^000000.
+She's an expert in medical	Вона знавець
+treatment. Whenever someone falls	медицини. Щойно хтось
+ill in this town, she comes to	захворіє в цьому місті, вона одразу приходить
+cure that person right away...	вилікувати ту людину...
+She also tells me lots of	А ще вона розповідає мені багато
+interesting stories about	цікавих історій про
+her experiences. She's even	свої пригоди. Вона навіть
+made a journey around the	мандрувала довкола
+world... It's so interesting!	світу... Це так цікаво!
+She's probably at home after	Мабуть, вона вдома,
+coming back from some trip.	повернувшись із якоїсь подорожі.
+Haha~	Ха-ха~
+Oh right~!	О, точно~!
+She's also known to be a fickle	Ще вона відома як примхлива
+and forgetful woman. So you'd better watch out, hehe~	й забудькувата жінка. Тож краще будь обережний, хе-хе~
+I don't believe we've met	Не думаю, що ми раніше
+before, but would you mind	зустрічалися, але чи не прийдеш
+coming back later? I've got a lot of work to do at the moment.	пізніше? У мене зараз багато роботи.
+[Cylrnel]	[Сілрнел]
+Hello, can I help you?	Привіт, чим можу допомогти?
+If it's not urgent,	Якщо не терміново,
+please come back later.	будь ласка, приходьте пізніше.
+Hmm...you look like you	Гм...схоже, ви
+want to ask me something?	хочете мене щось спитати?
+You're so beautiful.	Ви така гарна.
+Do you like traveling?	Ви любите подорожувати?
+...excuse me?	...перепрошую?
+Ah ha ha~	А-ха-ха~
+You're a funny guy.	Ви кумедний.
+Trying to hit on me?	Намагаєтеся до мене залицятися?
+Ah ha ha ha.	А-ха-ха-ха.
+Yes, I fell in love at first sight.	Так, я закохався з першого погляду.
+I have a favor to ask.	У мене до вас прохання.
+HAHAHAHHAHAHAHAH!	ХА-ХА-ХА-ХА-ХА-ХА-ХА!
+Ah...I'm sorry..	А...вибачте..
+I haven't seen a guy like you	Я давно не бачила таких,
+for a long time.	як ви.
+You make me laugh...	Ви мене смішите...
+But guess what?	Але знаєте що?
+I already know you're not	Я вже знаю, що ви прийшли
+here to hit on me.	не залицятися.
+So what did you really want?	То чого ви насправді хотіли?
+Well, actually...	Що ж, власне...
+^FF0000You Tell Cylrnel about Lyroo,	^FF0000Ти розповідаєш Сілрнел про Ліру
+and about the favor for Aumgarl the blacksmith.^000000	й про прохання коваля Аумгарла.^000000
+So that's what happened...	Ось що сталося...
+Well, I need to know the	Що ж, мені треба знати
+exact symptoms...go and	точні симптоми...ідіть і
+find out for me and then	з'ясуйте їх для мене, а потім
+come back afterwards.	повертайтеся.
+Without the exact symptoms, I can't make an accurate diagnosis.	Без точних симптомів я не можу поставити точний діагноз.
+Well now...	Що ж...
+That's quite a long story.	Це досить довга історія.
+I have no idea why you're	Я не уявляю, чому ви
+trying to help these people,	намагаєтеся допомогти цим людям,
+so it's a bit hard to believe	тож мені трохи важко вам
+you...	повірити...
+Oh brother!	Ох, Боже!
+I never thought someone	Я й не думала, що такі, як ви,
+like you could still exist.	ще існують.
+really not my type.	зовсім не в моєму смаку.
+Is that so?	Он як?
+well then,	що ж, тоді,
+Let me hear your story.	Розкажіть мені свою історію.
+Well, it's like this...	Що ж, справа ось у чому...
+and about the favor of Aumgarl the blacksmith.^000000	й про прохання коваля Аумгарла.^000000
+While I'd like to help,	Хоча я хотіла б допомогти,
+You're a stranger, and the	ви незнайомець, а
+residents need my help.	мешканцям потрібна моя допомога.
+I don't have any extra time	У мене немає зайвого часу,
+to help you. Please leave.	щоб вам допомагати. Будь ласка, підіть.
+Ahahaha..	А-ха-ха-ха..
+But, that won't	Але на мене це
+work on me!	не подіє!
+Err...well, I do, but...	Е-е...ну, маю, але...
+If you don't have any	Якщо у вас немає
+favors to ask, please leave.	прохань, будь ласка, підіть.
+I'm very busy right now.	Я зараз дуже зайнята.
+I'm sorry, but I don't have	Вибачте, але в мене зараз
+any time for you right now.	немає на вас часу.
+Oh, you're back...	О, ви повернулися...
+Did you figure out the symptoms?	Ви з'ясували симптоми?
+I wanted to go with you, but	Я хотіла піти з вами, але
+I've been really busy.	була дуже зайнята.
+Not yet...	Ще ні...
+Yes, Here.	Так, ось.
+What! Why not!?	Що! Чому ні!?
+Hurry to her house!	Швидше до неї додому!
+She's in serious pain!	Їй дуже боляче!
+Her body could be paralyzed	Її тіло може паралізувати
+at any moment!	будь-якої миті!
+What a relief...	Яке полегшення...
+You're earlier than I thought.	Ви раніше, ніж я думала.
+I'll ask you some questions about	Я поставлю вам кілька запитань про
+her condition. Answer correctly.	її стан. Відповідайте правильно.
+First, how was her body temperature?	Спершу, яка в неї температура тіла?
+Very hot.	Дуже висока.
+Very cold.	Дуже низька.
+Normal.	Нормальна.
+Turns hot and cold repeatedly.	То піднімається, то падає.
+Now, about physiological condition.	Тепер щодо фізіологічного стану.
+No sweating at all.	Зовсім не пітніє.
+Sweating all over the body.	Пітніє всім тілом.
+Runny nose.	Нежить.
+No tears, sweats at all.	Жодних сліз, жодного поту.
+Next, tell me about	Далі розкажіть мені про
+her physical condition.	її фізичний стан.
+Nothing in particular.	Нічого особливого.
+Becomes paralyzed often.	Часто паралізує.
+Muscles became soft.	М'язи стали м'якими.
+Muscles became hard.	М'язи стали твердими.
+How about internal organs?	А внутрішні органи?
+Stomach hurts like it's been stabbed by a knife.	Живіт болить, наче проткнутий ножем.
+Head hurts like it's been smashed by a hammer.	Голова болить, наче розбита молотом.
+Heart beats irregularly.	Серце б'ється нерівно.
+Has difficulty in breathing.	Важко дихати.
+Hmm.. alright.	Гм.. гаразд.
+Let me check this.	Дайте перевірю.
+so the symptoms are	отже, симптоми
+right?	правильні?
+No..not exactly..	Ні..не зовсім..
+Yes, I am sure.	Так, я певен.
+Then go back to her and	Тоді поверніться до неї й
+find the exact symptoms	негайно з'ясуйте точні
+right away~!!	симптоми~!!
+You're sure about this, right?	Ви в цьому певні, так?
+If they're the wrong symptoms,	Якщо симптоми неправильні,
+I can't be responsible.	я не можу відповідати.
+Err..let me go and double check.	Е-е..піду ще раз перевірю.
+I'm sure.	Я певен.
+Then, go back to her and	Тоді поверніться до неї й
+Aright. I'll trust you.	Гаразд. Я вам довіряю.
+Now, go get these ingredients.	А тепер дістаньте ці інгредієнти.
+Get them as fast as possible.	Дістаньте їх якнайшвидше.
+Alright?	Гаразд?
+^FF00002 Yggdrasil Seeds	^FF00002 Yggdrasil Seeds
+3 Aloes	3 Aloes
+1 Witherless Rose	1 Witherless Rose
+10 Witch Starsands	10 Witch Starsands
+5 Burning Hearts	5 Burning Hearts
+5 Ice Cubics	5 Ice Cubics
+I'll tell you once again.	Скажу ще раз.
+We need...	Нам потрібно...
+^FF00001 Yggdrasil Seed	^FF00001 Yggdrasil Seed
+1 Aloe	1 Aloe
+5 Witch Starsands	5 Witch Starsands
+3 Burning Hearts	3 Burning Hearts
+3 Ice Cubics	3 Ice Cubics
+There isn't much time for Lyroo.	У Ліру мало часу.
+Good, you got them all.	Добре, ви все дістали.
+Let me see now...	Подивимося...
+^FF0000Cylrnel began to mix	^FF0000Сілрнел почала змішувати
+the ingredients.	інгредієнти.
+What the?!?!	Що за?!?!
+Hey you...	Гей, ви...
+You gave me the wrong information!	Ви дали мені неправильні відомості!
+I've chosen the ingredients	Я обирала інгредієнти
+according to the symptoms	за симптомами,
+you've described...	які ви описали...
+But this isn't medicine!!	Але це не ліки!!
+Now go and find out her exact symptoms!	А тепер ідіть і з'ясуйте її точні симптоми!
+Hey~ you don't have all	Гей~ у вас ще не всі
+the ingredients yet.	інгредієнти.
+Go get them all right away.	Негайно дістаньте всі.
+^FF00001 Seed of Yggdrasil	^FF00001 Seed of Yggdrasil
+Now, hurry up!	А тепер поспішіть!
+Let me see..	Подивимося..
+Here~! It's done...	Ось~! Готово...
+I don't think this medicine will	Не думаю, що ці ліки
+cure her disease completely.	повністю вилікують її хворобу.
+However, it will greatly alleviate her pain.	Проте вони значно полегшать її біль.
+It wasn't easy to make this	Зробити ці ліки було нелегко.
+medicine. Take care, bring	Бережіть себе, віднесіть
+this to Lyroo and give her my regards...	це Ліру й передайте від мене вітання...
+Hey~ You don't have all	Гей~ У вас ще не всі
+Go get them all right away!	Негайно дістаньте всі!
+Go get them as fast as possible.	Дістаньте їх якнайшвидше.
+Hey there...	Привіт...
+How is she doing?	Як вона?
+Getting better?	Їй краще?
+By taking that medicine,	Приймаючи ті ліки,
+she'll recover fast.	вона швидко одужає.
+Tell her to come to me	Скажіть їй колись прийти до мене
+sometime to get medical	на лікування.
+treatment. Walking from her	Пройтися від її
+house to here would be good	дому сюди буде добрим
+exercise too.	тренуванням.
+The name of her disease is	Її хвороба
+called '^FF0000Amarhade^000000'.	називається «^FF0000Амархаде^000000».
+It's a rare, relatively	Це рідкісна, маловідома
+unknown illness, so an exact	хвороба, тож точного
+treatment hasn't been found yet.	лікування ще не знайдено.
+But I found a treatment...	Але я знайшла спосіб лікування...
+And...it's..a...secret! Haha~!	І...він..це...таємниця! Ха-ха~!
+^FF0000What are you doing here?	^FF0000Що ви тут робите?
+Get out of here!^000000	Геть звідси!^000000
+I am very busy right now. Please leave.	Я зараз дуже зайнята. Будь ласка, підіть.
+[Han Ran Jiao]	[Хань Жань Цзяо]
+Oh no! What will I do?!	Ой ні! Що ж мені робити?!
+I can't believe I dropped	Не віриться, що я впустив
+my irreplaceable knife! Ahhhhhh!	свій незамінний ніж! А-а-а-а-а!
+I need to go down to get it	Мені треба спуститися по нього,
+but...the monsters...	але...монстри...
+I'm so scared... What should I do?!	Мені так страшно... Що ж мені робити?!
+Oh no! What will I do?	Ой ні! Що ж мені робити?
+Ehhhh... what should I do...	Е-е-ех... що ж мені робити...
+Oh~! I didn't notice you there.	О~! Я вас не помітив.
+Can I help you with anything?	Можу чимось допомогти?
+Hmm?	Гм?
+That...that knife!	Цей...цей ніж!
+That's my ancestor's sacred knife	Це священний ніж мого предка,
+that I accidentally dropped from	який я випадково впустив
+here! Where did you get it!?	звідси! Де ви його взяли!?
+I dropped that knife from being	Я впустив цей ніж через
+careless. It belongs to one of my	неуважність. Він належав одному з моїх
+ancestors. I know it looks like	предків. Знаю, він схожий на
+a cheap knife...	дешевий ніж...
+But it has been in the	Але він дуже довго
+family for a very long time.	в нашій родині.
+Would you please return that	Чи не повернете мені
+knife to me?	той ніж?
+Return the knife.	Повернути ніж.
+Refuse.	Відмовити.
+Please take these potions.	Будь ласка, візьміть ці зілля.
+They may not be much, but they	Це, може, й небагато, але це
+are the best I can give you.	найкраще, що я можу вам дати.
+You kept my family heirloom safe!	Ви зберегли мою родинну реліквію!
+I give you my deepest gratitude	Висловлюю вам найглибшу вдячність
+for returning this.	за те, що ви її повернули.
+No~! My family heirloom!!	Ні~! Моя родинна реліквія!!
+You scoundrel! May the spirits	Ах ти ж негідник! Хай духи
+forever haunt you! My curse shall be upon your head!	вічно тебе переслідують! Моє прокляття на твою голову!
+My neighbor seemed looked pretty bothered about something...	Мій сусід, здається, чимось досить стривожений...
+Oh well, I have better things to worry about than his fancy tea.	Ну що ж, у мене є важливіші турботи, ніж його вишуканий чай.
+^3355FFHm? What's this?	^3355FFГм? Що це?
+Something was hidden beneath the leaves...^000000	Під листям щось сховано...^000000
+- You have found an old knife -	- Ти знайшов старий ніж -
+[Allen]	[Аллен]
+*Groooooan~*	*Сто-о-огне~*
+Arrrgh, my back hurts...	А-а-ах, моя спина болить...
+And my stomach... Why do	І живіт... Чому
+I have to suffer like this	я мушу так страждати, поки
+while other people get to	інші люди живуть щасливо
+live happy, luxurious lives?	й розкішно?
+My son is the only family	Мій син — єдина рідна людина,
+I've got. He used to be such	що в мене є. Колись він був таким
+a good obedient kid, but now	слухняним хлопчиком, а тепер
+I doubt whether he cares about	я сумніваюся, чи він дбає про
+his father! I told that lazy kid^FFFFFF ^000000 to hurry and bring me my meds...	свого батька! Я сказав тому ледачому хлопцеві^FFFFFF ^000000 швидше принести мені ліки...
+But does he worry about	Але чи хвилюють його
+his father's suffering?! No!	страждання батька?! Ні!
+I bet you he's hanging out with	Б'юся об заклад, він вештається з
+his no good hoodlum friends!	своїми нікчемними друзями-хуліганами!
+Argh! The pain is getting worse!^FFFFFF ^000000 I... I need my medication!	А-а-ах! Біль посилюється!^FFFFFF ^000000 Мені... Мені потрібні ліки!
+Oh! I can definitely feel	О! Я точно відчуваю,
+it getting worse! Please,	що стає гірше! Будь ласка,
+adventurer, would you help	шукачу пригод, чи не допоможете
+a sick man? I need you to	хворому? Мені треба, щоб ви
+find my son Postell and to	знайшли мого сина Постелла й
