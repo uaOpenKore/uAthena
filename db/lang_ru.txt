@@ -125757,3 +125757,303 @@ If you're interested, take a look at my goods while you decide what you want.	Ес
 Ashura[3]	Ashura[3]
 Hmm~ I see you've picked the Gokurin.	Хм~ Вижу, вы выбрали Gokurin.
 Gokurin is made with various materials, one of them being Dragon's Scale.	Gokurin сделан из разных материалов, в том числе из Dragon's Scale.
+The required material for this sword is 400 Dragon Scales,	Для этого меча нужны 400 Dragon Scale,
+5 Oridecons, and 30 Dragon Skins.	5 Oridecon и 30 Dragon Skin.
+and 200,000 Zeny.	и 200,000 Zeny.
+It looks like there are not enough ingredients for me to make you a Gokurin.	Похоже, ингредиентов недостаточно, чтобы я сделал вам Gokurin.
+I require ^ff0000 400 Dragon's Scale,^000000	Мне нужны ^ff0000 400 Dragon's Scale,^000000
+and ^ff0000200000 Zeny^000000.	и ^ff0000200000 Zeny^000000.
+Hmm, it looks like you have enough materials, but you're short on Zeny.	Хм, похоже, материалов у вас достаточно, но не хватает Zeny.
+I require ^ff0000 400 Dragon Scales,^000000	Мне нужны ^ff0000 400 Dragon Scale,^000000
+and ^ff0000200,000 Zeny^000000.	и ^ff0000200,000 Zeny^000000.
+Hmm, looks good.	Хм, выглядит хорошо.
+Here is your completed Gokurin.	Вот ваш готовый Gokurin.
+Hmm~ You've picked the ^ff0000Jitte^000000.	Хм~ Вы выбрали ^ff0000Jitte^000000.
+This sword has a legend that the more enemies you slay with it, the stronger it gets.	Об этом мече есть легенда: чем больше врагов им убьёшь, тем сильнее он становится.
+The required materials are 30 Steel, one Old Hilt	Нужные материалы — 30 Steel, один Old Hilt
+It looks like you need more materials before I can make you a Jitte.	Похоже, вам нужно больше материалов, чтобы я сделал вам Jitte.
+In order to create a Jitte, I require	Чтобы создать Jitte, мне нужны
+In order to create the Jitte, I require	Чтобы создать Jitte, мне нужны
+^ff000030 Steel,^000000	^ff000030 Steel,^000000
+Here is your completed Jitte.	Вот ваш готовый Jitte.
+Hmm~ You've chose the ^ff0000Ashura[3]^000000.	Хм~ Вы выбрали ^ff0000Ashura[3]^000000.
+In order to create an Ashura[3], I require 	Чтобы создать Ashura[3], мне нужны
+25 Steel, 5 Worn-out Magic Scrolls	25 Steel, 5 Worn-out Magic Scroll
+And 32,000 Zeny.	и 32,000 Zeny.
+It looks like you don't have all the materials I need to create an Ashura[3] for you.	Похоже, у вас нет всех материалов, чтобы я создал вам Ashura[3].
+I require ^ff000025 Steel,^000000	Мне нужны ^ff000025 Steel,^000000
+^ff0000Five Worn-out Magic Scrolls,^000000	^ff0000Пять Worn-out Magic Scroll,^000000
+and ^ff0000 32,000 Zeny^000000 in order to create an Ashura[3].	и ^ff0000 32,000 Zeny^000000, чтобы создать Ashura[3].
+In order to create an Ashura[3], I require the following materials - 	Чтобы создать Ashura[3], мне нужны такие материалы —
+^ff000025 Steel,^000000	^ff000025 Steel,^000000
+^ff00005 Worn-out Magic Scrolls^000000,	^ff00005 Worn-out Magic Scrolls^000000,
+and ^ff0000 32,000 Zeny^000000	и ^ff0000 32,000 Zeny^000000
+Here is your completed Ashura[3].	Вот ваш готовый Ashura[3].
+Hmm~ You've chose the ^ff0000Murasame^000000.	Хм~ Вы выбрали ^ff0000Murasame^000000.
+To create the Murasame, I require	Чтобы создать Murasame, мне нужны
+30 Steel, 10 Aquamarines	30 Steel, 10 Aquamarine
+And 48,000 Zeny.	и 48,000 Zeny.
+It looks like your short on materials for me to create you a Murasame.	Похоже, вам не хватает материалов, чтобы я создал вам Murasame.
+I require ^ff000030 Steel^000000, 	Мне нужны ^ff000030 Steel^000000,
+and ^ff000048,000 Zeny^000000	и ^ff000048,000 Zeny^000000,
+in order to create a Murasame.	чтобы создать Murasame.
+In order to create a Murasame, I require..	Чтобы создать Murasame, мне нужны..
+and ^ff000048,000 Zeny^000000.	и ^ff000048,000 Zeny^000000.
+Here is your completed Murasame.	Вот ваш готовый Murasame.
+Hmm~ You've chose the ^ff0000Hakujin^000000.	Хм~ Вы выбрали ^ff0000Hakujin^000000.
+It looks like you're short on raw materials for me to be able to make you a Hakujin.	Похоже, вам не хватает сырья, чтобы я смог сделать вам Hakujin.
+I've double checked the materials and Zeny you've brought.	Я ещё раз проверил принесённые материалы и Zeny.
+Here is your completed Hakujin.	Вот ваш готовый Hakujin.
+Hmm, Very well.	Хм, очень хорошо.
+Come and look for me again.	Приходите ко мне снова.
+I'm The Craftman of Fuuma Ninjas called Tetsu.	Я мастер ниндзя Fuuma, меня зовут Tetsu.
+My living is getting tough because of my gambling, so I've started to make weapons part time.	Из-за азартных игр жить мне становится трудно, так что я начал подрабатывать изготовлением оружия.
+However, it looks like you're not a ninja.	Однако вы, похоже, не ниндзя.
+There's no point of me explaining any further then.	Тогда нет смысла объяснять дальше.
+Perhaps when I have some money to spare, we could play a game of Mah-jong together.	Может, когда у меня будут лишние деньги, сыграем вместе в маджонг.
+I am the Craftman of the Fuuma Ninja. I am called Tetsu.	Я мастер ниндзя Fuuma. Меня зовут Tetsu.
+Things have become tough for me due to my habit of gambling... So, here I am making weapons again, at long last.	Из-за моей страсти к азартным играм мне стало туго... Так что вот я наконец снова делаю оружие.
+I may not look it, but if it's about any items related to Fuuma, there's none who come close to my craftsmenship.	Может, по виду и не скажешь, но во всём, что касается Fuuma, никто не сравнится с моим мастерством.
+Well, look around, look around.	Что ж, смотрите, смотрите.
+Hmm~ You've chose the ^ff0000Fuuma Beneki^000000.	Хм~ Вы выбрали ^ff0000Fuuma Beneki^000000.
+In order to make the Fuuma Beneki, I need	Чтобы сделать Fuuma Beneki, мне нужны
+50 Steel, 20 Harpy Feather	50 Steel, 20 Harpy Feather
+5 Oridecon, and 90,000 Zeny.	5 Oridecon и 90,000 Zeny.
+It looks like you haven't brought me enough materials to make you a Fuuma Shuriken Beneki.	Похоже, вы принесли недостаточно материалов, чтобы я сделал вам Fuuma Shuriken Beneki.
+In order to create a Fuuma shuriken Beneki, I require...	Чтобы создать Fuuma shuriken Beneki, мне нужны...
+In order to create a Fuuma Shuriken Beneki, I require...	Чтобы создать Fuuma Shuriken Beneki, мне нужны...
+Here is your completed Fuuma Shuriken Beneki	Вот ваш готовый Fuuma Shuriken Beneki
+Hmm~ I see you've chose the ^ff0000Fuuma Shuriken Daisharin^000000.	Хм~ Вижу, вы выбрали ^ff0000Fuuma Shuriken Daisharin^000000.
+Fuuma Shuriken Daisharin In order to create Fuuma Shuriken Daisharin, I require...	Fuuma Shuriken Daisharin Чтобы создать Fuuma Shuriken Daisharin, мне нужны...
+30 Steel, 100 Tassels	30 Steel, 100 Tassel
+2 Oridecons, and 40,000 Zeny.	2 Oridecon и 40,000 Zeny.
+It looks like you haven't brought me enough materials to make you a Fuuma Shuriken Daisharin.	Похоже, вы принесли недостаточно материалов, чтобы я сделал вам Fuuma Shuriken Daisharin.
+Here is your completed Fuuma Shuriken Daisharin	Вот ваш готовый Fuuma Shuriken Daisharin
+Hmm~ I see you've chose the ^ff0000Fuuma Shuriken Daisharin[4]^000000.	Хм~ Вижу, вы выбрали ^ff0000Fuuma Shuriken Daisharin[4]^000000.
+In order to create Fuuma Shuriken Daisharin[4], I require...	Чтобы создать Fuuma Shuriken Daisharin[4], мне нужны...
+20 Cracked Diamonds, 1 Fuuma Shuriken Daisharin	20 Cracked Diamond, 1 Fuuma Shuriken Daisharin
+3 Oridecons, and 40,000 Zeny.	3 Oridecon и 40,000 Zeny.
+And in case you don't know...	И если вы не знаете...
+In the process of slotting a weapon, your weapon will lose any refine points and slotted cards, if any.	При добавлении слота в оружие оно потеряет все очки заточки и вставленные карты, если они есть.
+Think this over with caution, and then decide if you really want to do this or not.	Обдумайте это осторожно, а потом решите, правда ли хотите этого.
+No thanks.. It's a little pricey..	Нет, спасибо.. Немного дороговато..
+It looks like you haven't brought me enough materials to make you a Fuuma Shuriken Daisharin[4].	Похоже, вы принесли недостаточно материалов, чтобы я сделал вам Fuuma Shuriken Daisharin[4].
+Here is your completed Fuuma Shuriken Daisharin[4].	Вот ваш готовый Fuuma Shuriken Daisharin[4].
+Hmm~ I see you've chose the ^ff0000Fuuma Shuriken Rekka^000000.	Хм~ Вижу, вы выбрали ^ff0000Fuuma Shuriken Rekka^000000.
+In order to create a Fuuma Shuriken Rekka, I require	Чтобы создать Fuuma Shuriken Rekka, мне нужны
+50 Steel, 100 Live Coal	50 Steel, 100 Live Coal
+100 Burning Hearts, 50 Burning Stones	100 Burning Heart, 50 Burning Stone
+and 78,000 Zeny.	и 78,000 Zeny.
+Well .. erm .. it's kind of pricey	Ну .. э-э .. немного дороговато
+It looks like you haven't brought me enough materials to make you a Fuuma Shuriken Rekka.	Похоже, вы принесли недостаточно материалов, чтобы я сделал вам Fuuma Shuriken Rekka.
+Here is your completed Fuuma Shuriken Rekka.	Вот ваш готовый Fuuma Shuriken Rekka.
+Hmm. The cost to create this item is kind of expensive...	Хм. Изготовление этого предмета довольно дорогое...
+All right. If you do gather all the required materials one day, come back and see me.	Ладно. Если когда-нибудь соберёте все нужные материалы, приходите ко мне.
+I wanted to show you the weapons I put my heart and soul into making them.	Я хотел показать вам оружие, в которое вложил душу и сердце.
+If you ever have second thoughts, it's never too late to come back and ask.	Если когда-нибудь передумаете, никогда не поздно вернуться и попросить.
+Oh, I guess you found what you wanted, huh? So how's it been going lately?	О, похоже, вы нашли, что искали, а? Так как дела в последнее время?
+Recently I've been feeling strange, like something might happen soon. Aaah, forget, it's no big deal. Maybe I'm just being jumpy.	В последнее время я чувствую себя странно, будто вот-вот что-то случится. А-ах, забудьте, ничего страшного. Может, я просто нервничаю.
+Right, right, let me play a song for you. Would you care to listen?	Ладно, ладно, давайте я сыграю вам песню. Хотите послушать?
+Sure, why not~	Конечно, почему бы нет~
+How about some news?	А как насчёт новостей?
+So, which song	Итак, какую песню
+would you like to hear?	вы хотели бы услышать?
+Go ahead, pick one~	Ну же, выбирайте~
+Der Ring des Nibelungen	Der Ring des Nibelungen
+I must say this song	Должен сказать, эта песня
+represents the heart	отражает сердце
+of a poet!	поэта!
+Eternal Chaos...	Eternal Chaos...
+Sounds too chaotic.	Звучит слишком хаотично.
+By the way, I wonder	Кстати, интересно,
+what the title really	что на самом деле означает
+means. Is it the chaos	название. Это хаос
+of hell or our own reality?	ада или нашей собственной реальности?
+Assassin in	Assassin in
+the Sunset!	the Sunset!
+Yes, no one looks cooler than an Assassin, the bringer of death, standing alone in the sunset! Heh heh~	Да, никто не выглядит круче, чем Assassin, вестник смерти, одиноко стоящий на фоне заката! Хе-хе~
+Der Ring des Nibelungen.....	Der Ring des Nibelungen.....
+Okay, are you ready to listen?	Ладно, готовы слушать?
+Hum hum hum....	Хм-хм-хм....
+^4D4DFFRheingold...	^4D4DFFRheingold...
+^4D4DFFProtected by a spell	^4D4DFFЗащищённую чарами
+^4D4DFFGiants built beautiful Valhalla	^4D4DFFВеликаны построили прекрасную Valhalla
+^4D4DFFThe gods would	^4D4DFFБоги должны были бы
+^4D4DFFBut Alberich cursed his ring	^4D4DFFНо Alberich проклял своё кольцо
+^4D4DFFThe ring was given to the giants	^4D4DFFКольцо отдали великанам
+Huh? Okay then, talk to you later. May Bragi bless you on your journeys.	А? Что ж, тогда поговорим позже. Да благословит Bragi ваши странствия.
+So, have you met Mr. Kaili? Please do your best. After all, I especially recommended you~	Так вы встретились с господином Kaili? Пожалуйста, постарайтесь. В конце концов, я ведь лично вас рекомендовал~
+Say...	Говорю...
+Hmm? Never? Well...	Хм? Никогда? Что ж...
+That's rather odd.	Это довольно странно.
+I seem to recall that you've asked me to give you some information if I ever have any. Well, now I have and shall share it with you~	Кажется, вы просили меня поделиться сведениями, если они у меня появятся. Что ж, теперь они есть, и я ими поделюсь~
+The usefulness of this information all depends on you. Now, have you heard of the ^3333CCMonster Research Organization^000000?	Польза от этих сведений зависит от вас. Итак, вы слышали об ^3333CCИсследовательской организации монстров^000000?
+I happened to get this information from its headquarters in Juno. So how does that sound?	Я узнал это в её штабе в Juno. Ну как вам?
+Wee~ I want to hear!	Ух~ Хочу услышать!
+Booooring~	Ску-у-учно~
+Well...!	Что ж...!
+very excited about	меня так увлекает
+this new tidbit of	эта новая крупица
+knowledge I have~	знаний~
+Alas, this information doesn't seem to be very valuable to someone such as yourself.	Увы, для такого человека, как вы, эти сведения, похоже, не очень ценны.
+I'm so very sorry to have excited you, but only people that are strong enough to handle grueling work can benefit from this.	Мне очень жаль, что я вас взволновал, но пользу из этого извлекут только те, кто достаточно силён для изнурительной работы.
+Why don't you travel around and gain more experiences? I will let you know when you're ready, you know~	Почему бы вам не попутешествовать и не набраться опыта? Я дам вам знать, когда будете готовы~
+And you look	И вы, похоже,
+like you can handle	справитесь с такими
+this kind of information.	сведениями.
+I'll share everything I know!	Я расскажу всё, что знаю!
+One day, an adventurer discovered a strange, mysterious object. Unable to figure out what it could do, he visited the Monster Organization.	Однажды искатель приключений нашёл странный таинственный предмет. Не поняв, что он делает, он обратился в Организацию монстров.
+There, it was entrusted to a scholar by the name of Mr. Kaili. He still hasn't uncovered the truth about that item and wishes for assistance in his investigation.	Там его поручили учёному по имени господин Kaili. Он до сих пор не раскрыл правду об этом предмете и хочет помощи в исследовании.
+Mr. Kaili suspects that the item might be part of an undiscovered ancient relic. Fortunately, he is also researching ancient relics as a project assigned by the royal court.	Господин Kaili подозревает, что предмет может быть частью неоткрытой древней реликвии. К счастью, он также исследует древние реликвии в рамках проекта, порученного королевским двором.
+So what do you think? Isn't that interesting? Of course, you'd better speak to Mr. Kaili if you wish to learn more. If you'd like, I shall write you a letter or recommendation.	Так что скажете? Интересно ведь? Конечно, если хотите узнать больше, лучше поговорите с господином Kaili. Если хотите, я напишу вам рекомендательное письмо.
+Sure! Sounds good.	Конечно! Звучит хорошо.
+Sorry, I am not that interested.	Извините, мне это не очень интересно.
+Excellent..!	Отлично..!
+So you name is...	Итак, вас зовут...
+Alright, I shall contact him, right away! Oh, and you can find the Monster Organization west of Juno's central plaza. It shouldn't be hard to find. Good luck!	Ладно, я сейчас же с ним свяжусь! О, а Организацию монстров можно найти к западу от центральной площади Juno. Найти несложно. Удачи!
+Ah, it's disappointing to hear that. I thought that you'd be perfect to help out Mr. Kaili. Oh well, talk to you later~	А, жаль это слышать. Я думал, вы идеально подойдёте, чтобы помочь господину Kaili. Ну что ж, поговорим позже~
+Boring, you say?	Скучно, говорите?
+Perhaps, but not as	Возможно, но не так
+boring as an adventurer	скучно, как искатель приключений,
+that passes up a chance	который отказывается от возможности
+for an adventure, yes?	приключения, не так ли?
+Isn't it such	Разве не чудесный
+a glorious day?	сегодня день?
+You know of me,	Вы же меня знаете,
+do you not?	правда?
+Hahahaha, forgive my rudeness, but I fail to remember your name, although your face does seem rather familiar.	Ха-ха-ха-ха, простите за грубость, но я не помню вашего имени, хотя лицо кажется довольно знакомым.
+Oh well well...	О, ну-ну...
+How could I ever	Как я мог бы
+forget the lovely	забыть очаровательного
+Whatever, hahahaha!	Неважно, ха-ха-ха-ха!
+So, aren't you curious about me? Feel free to ask me whatever you like! I'm the vagabond that will wander the earth till the end of his days, your friend who loves to sing under the moonlight~	Так вам не интересно обо мне? Спрашивайте что угодно! Я — странник, который будет бродить по миру до конца дней, ваш друг, любящий петь при лунном свете~
+What's new?	Что нового?
+Can you sing?	Вы умеете петь?
+Why, I am Nelliorde, the Bard. In truth, my real name is Elliorde.	Я Nelliorde, бард. На самом деле моё настоящее имя — Elliorde.
+However, while I was singing at a Tavern, as per usual, a man with long blonde hair angrily demanded that I change my name!	Однако когда я, как обычно, пел в таверне, мужчина с длинными светлыми волосами сердито потребовал, чтобы я сменил имя!
+Never before have I seen such a flailing and a fuss over someone coincidentally sharing the same name!	Никогда ещё я не видел такого переполоха из-за того, что у кого-то случайно такое же имя!
+And so, that little altercation was settled with me being named Nelliorde.	И так та небольшая ссора закончилась тем, что меня назвали Nelliorde.
+I don't sound like a coward to you, do I? Do you believe I should have fought for the right to keep my original name?	Я ведь не кажусь вам трусом? Как думаете, мне стоило бороться за право сохранить своё имя?
+If so, you're wrong! I just don't believe that violence can solve anything as the romantic Bard that cherishes peace...	Если так, вы ошибаетесь! Я, романтичный бард, ценящий мир, просто не верю, что насилие может что-то решить...
+^3355FFSeeing as it's not worth	^3355FFРешив, что ложь Nelliorde
+listening to Nelliorde's lies, you decide to simply tune him out.^000000	слушать не стоит, вы просто перестаёте его слушать.^000000
+And that's how I convinced wise and benevolent King Tristram III to build a paradise where married lovers could enjo- Hm? Are you even listening?!	Вот так я убедил мудрого и доброго короля Tristram III построить рай, где влюблённые супруги могли бы наслажд- Хм? Вы вообще слушаете?!
+Can I sing, you ask? Certainly, and if I may say so, pleasureably. Which song would you care to hear?	Умею ли я петь, спрашиваете? Конечно, и, позволю себе сказать, приятно. Какую песню желаете услышать?
+I must say this song represents the heart of a poet!	Должен сказать, эта песня отражает сердце поэта!
+You must like robust and energetic music, eh? As you wish~	Вы, наверное, любите бодрую и энергичную музыку, а? Как пожелаете~
+Somehow, the image of the setting sun fits well with Assassins. Don't you agree?	Почему-то образ заходящего солнца очень подходит Assassin. Разве нет?
+The highest quality Red Potion ever...	Самый качественный Red Potion в мире...
+If only I could figure a way to balance the consistency of the ground Red Herbs mixed with the water. That part is most crucial...	Если бы я нашёл способ сбалансировать консистенцию толчёных Red Herb с водой. Эта часть самая важная...
+you've returned.	вы вернулись.
+Learning about Brisingamen was truly fascinating. But since we've hit a plateau for now, I've started a new research project.	Изучать Brisingamen было правда увлекательно. Но поскольку мы пока застряли, я начал новый исследовательский проект.
+I'm sorry, but I cannot tell you about it for now, since it's confidential. But once I get a chance, I'll ask you for help.	Извините, но пока не могу о нём рассказать, потому что это конфиденциально. Но когда будет возможность, попрошу вас о помощи.
+Ah, I see. So it's true that Berling sealed himself in the ripple where the goddess' tear fell into the waters.	А, понятно. Значит, это правда, что Berling запечатал себя в ряби, где слеза богини упала в воду.
+Oh! I'm so excited! I don't know what to do first! Should I report to His Majesty or publish my findings or...	О! Я так взволнован! Не знаю, что делать сначала! Доложить его величеству, опубликовать свои открытия или...
+^333333*Ahem!*^000000 My reward!	^333333*Кхм!*^000000 Моя награда!
+Oh, right.	О, точно.
+Thank you for all the trouble you have endured for my sake. You are truly one of the best researchers I've ever met.	Спасибо за все трудности, которые вы вытерпели ради меня. Вы правда один из лучших исследователей, которых я встречал.
+Then as promised...	Так что, как и обещал...
+I will give you something from my precious collection! Now, let me see what we have here...	Я дам вам что-то из моей драгоценной коллекции! Теперь посмотрим, что тут у нас...
+Take this	Возьмите это
+Fabre Card.	Fabre Card.
+Pupa Card.	Pupa Card.
+Lunatic Card.	Lunatic Card.
+Peco Peco Egg Card.	Peco Peco Egg Card.
+Picky Card.	Picky Card.
+Chonchon Card.	Chonchon Card.
+Willow Card.	Willow Card.
+Thief Bug Egg Card.	Thief Bug Egg Card.
+Andre Egg Card.	Andre Egg Card.
+Roda Frog Card.	Roda Frog Card.
+Condor Card.	Condor Card.
+Thief Bug Card.	Thief Bug Card.
+Savage Bebe Card.	Savage Bebe Card.
+Rocker Card.	Rocker Card.
+Spore Card.	Spore Card.
+Baby Desert Wolf Card.	Baby Desert Wolf Card.
+Plankton Card.	Plankton Card.
+Skeleton Card.	Skeleton Card.
+Female Thief Bug Card.	Female Thief Bug Card.
+Kukre Card.	Kukre Card.
+Tarou Card.	Tarou Card.
+Wolf Card.	Wolf Card.
+Mandragora Card.	Mandragora Card.
+Peco Peco Card.	Peco Peco Card.
+Ambernite Card.	Ambernite Card.
+Poporing Card.	Poporing Card.
+Worm Tail Card.	Worm Tail Card.
+Hydra Card.	Hydra Card.
+Muka Card.	Muka Card.
+Snake Card.	Snake Card.
+Zombie Card.	Zombie Card.
+Stainer Card.	Stainer Card.
+Creamy Card.	Creamy Card.
+Coco Card.	Coco Card.
+Steel Chonchon Card.	Steel Chonchon Card.
+Smokie Card.	Smokie Card.
+Horn Card.	Horn Card.
+Martin Card.	Martin Card.
+Poison Spore Card.	Poison Spore Card.
+Vadon Card.	Vadon Card.
+Male Thief Bug Card.	Male Thief Bug Card.
+Yoyo Card.	Yoyo Card.
+Elder Willow Card.	Elder Willow Card.
+Vitata Card.	Vitata Card.
+Dustiness Card.	Dustiness Card.
+Metaller Card.	Metaller Card.
+Thara Frog Card.	Thara Frog Card.
+Goblin Card.	Goblin Card.
+Cornutus Card.	Cornutus Card.
+Anacondaq Card.	Anacondaq Card.
+Caramel Card.	Caramel Card.
+Zerom Card.	Zerom Card.
+Kaho Card.	Kaho Card.
+Orc Warrior Card.	Orc Warrior Card.
+Megalodon Card.	Megalodon Card.
+Scorpion Card.	Scorpion Card.
+Drainliar Card.	Drainliar Card.
+Orc Zombie Card.	Orc Zombie Card.
+Golem Card.	Golem Card.
+Pirate Skel Card.	Pirate Skel Card.
+Bigfoot Card.	Bigfoot Card.
+Argos Card.	Argos Card.
+Magnolia Card.	Magnolia Card.
+Phen Card.	Phen Card.
+Mantis Card.	Mantis Card.
+Flora Card.	Flora Card.
+Hode Card.	Hode Card.
+Desert Wolf Card.	Desert Wolf Card.
+Rafflesia Card.	Rafflesia Card.
+Marine Sphere Card.	Marine Sphere Card.
+Orc Skeleton Card.	Orc Skeleton Card.
+Soldier Skeleton Card.	Soldier Skeleton Card.
+Giearth Card.	Giearth Card.
+Frilldora Card.	Frilldora Card.
+Swordfish Card.	Swordfish Card.
+Munak Card.	Munak Card.
+Kobold Card.	Kobold Card.
+Skel Worker Card.	Skel Worker Card.
+Obeaune Card.	Obeaune Card.
+Archer Skeleton Card.	Archer Skeleton Card.
+Marse Card.	Marse Card.
+Zenorc Card.	Zenorc Card.
+Matyr Card.	Matyr Card.
+Dokebi Card.	Dokebi Card.
+Pasana Card.	Pasana Card.
+Sohee Card.	Sohee Card.
+Sandman Card.	Sandman Card.
+Whisper Card.	Whisper Card.
+Horong Card.	Horong Card.
+Requiem Card.	Requiem Card.
+Marc Card.	Marc Card.
+Verit Card.	Verit Card.
+Myst Card.	Myst Card.
+Jakk Card.	Jakk Card.
+Ghoul Card.	Ghoul Card.
+Strouf Card.	Strouf Card.
+Marduk Card.	Marduk Card.
+Marionette Card.	Marionette Card.
+Here is an Argiope Card.	Вот Argiope Card.
+Hunter Fly Card.	Hunter Fly Card.
+Here is an Isis Card.	Вот Isis Card.
+Sidewinder Card.	Sidewinder Card.
