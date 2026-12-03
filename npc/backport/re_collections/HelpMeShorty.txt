@@ -14,7 +14,7 @@
 //============================================================
 
 // Starter
-izlude,173,210,3	script	Black Shadow#fgtg01	4_CENERE,5,5,{
+izlude,178,195,3	script	Black Shadow#fgtg01	4_CENERE,5,5,{	// [warpfix] the Renewal 173,210 is a wall on our Izlude
 	if (0 == 0 && BaseLevel < 31) {
 		mes "[Black Shadow]";
 		mes "Take me! You have to take responsibility for me for making eye contact!";
