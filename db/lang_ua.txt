@@ -93057,3 +93057,303 @@ more and can release your	більше й легше відпускаєш
 regrets more easily. I wasted	жалі. Я змарнував
 much of my youth in needless	більшу частину юності на марні
 worry when I could've relaxed.	тривоги, хоч міг відпочивати.
+Oh, back again, eh?	О, знову ти, га?
+I guess you must really	Мабуть, тобі теж дуже
+like coming to this place	подобається сюди приходити.
+too. Hm, that reminds me...	Гм, це мені нагадало...
+See the edge of the spring?	Бачиш край джерела?
+The same young man frequently	Той самий юнак часто
+comes to that spot, and stares	приходить на те місце й дивиться
+into the water, just dripping with sadness. Someone so young	у воду, сповнений смутку. Такий молодий
+shouldn't be feeling like that.	не мав би так почуватися.
+You're supposed to come	Сюди слід приходити,
+here to relax and enjoy	щоб відпочити й насолодитися
+the surrounding beauty,	красою довкола,
+not wallow in your sorrow.	а не впиватися горем.
+I guess that boy doesn't	Мабуть, той хлопець
+agree with me on that.	зі мною не згоден.
+You should be able	Варто вміти
+to let go of whatever's	відпустити те, що
+bothering you, and just	тебе турбує, і просто
+enjoy life as it is now.	радіти життю таким, яке воно є.
+I love this place,	Я люблю це місце,
+its beautiful scenary	його гарні краєвиди
+and serene atmosphere.	й безтурботну атмосферу.
+It's so heavenly peaceful.	Тут так райськи спокійно.
+It brings my heart joy to see	Моє серце радіє, коли я бачу,
+young couples can coming	як молоді пари
+here and relaxing together.	приходять сюди й відпочивають разом.
+Isn't love a grand thing?	Хіба кохання не чудова річ?
+This smell...	Цей запах...
+It smells so nice!	Він такий приємний!
+Like rose petals riding	Наче пелюстки троянд, що линуть
+on a gentle breeze...	на лагідному вітерці...
+Wait, could this be	Стривай, невже це
+the scent that Bruspetti's	той запах, про який
+father mentioned earlier?	згадував батько Bruspetti?
+Just looking at this	Лише дивлячись на це
+spring makes me think	джерело, я думаю
+of Bruspetti. What really	про Bruspetti. Що насправді
+happened to her? I get	з нею сталося? У мене
+the feeling that she	таке відчуття, що вона
+caved in to despair.	піддалася відчаю.
+The water's not that	Вода не така вже
+cold, or very deep...	холодна й не дуже глибока...
+And Katinshuell mentioned	А Катиншуель казав,
+that her body went limp...	що її тіло обм'якло...
+But she was still looking	Але вона все ще дивилася
+at him. It's haunting...	на нього. Це моторошно...
+I suppose she was torn...	Мабуть, її розривало...
+She loved him, but couldn't	Вона кохала його, але не могла
+bear to live with his secret.	жити з його таємницею.
+In the end, it's all so very	Зрештою, усе це дуже
+tragic. Katinshuell isn't	трагічно. Катиншуель
+really a bad person...	насправді не погана людина...
+He was forced to	Його змусили
+commit a heinous crime,	скоїти страшний злочин,
+and kept making mistakes,	і він раз у раз помилявся,
+running from his guilt. Is	тікаючи від провини. Чи
+anyone accountable for this?	є тут хтось винний?
+Who would be to blame?	Кого слід звинувачувати?
+Somehow, I wish that	Якось мені хочеться, щоб
+Katinshuell had the	у Катиншуеля вистачило
+strength to face his	сили визнати свою
+guilt, and then to	провину, а потім
+forgive himself.	пробачити собі.
+This must be where	Мабуть, саме тут
+Bruspetti drowned...	утопилася Bruspetti...
+Oh! Excuse me,	О! Перепрошую,
+young adventurer,	юний шукачу пригод,
+but you mustn't stand	але не можна там
+there! It's very slippery.	стояти! Там дуже слизько.
+What if you fall into the	А якщо впадеш у
+spring? It's dangerous.	джерело? Це небезпечно.
+Oh... Er, thank you.	О... Е, дякую.
+Yes, I wouldn't want	Так, не хотілося б
+to get myself drowned.	утопитися.
+Drowned...? I just	Утопитися...? Я просто
+wouldn't want you to	не хотіла б, щоб ти
+get your clothes wet.	намочив одяг.
+The water isn't that deep...	Вода не така вже й глибока...
+Even if you can't swim, you	Навіть якщо не вмієш плавати,
+can climb out, you know.	можна вибратися, знаєш.
+That old woman told	Та бабуся сказала
+be to be careful not to	мені бути обережним, щоб не
+slip and fall into the water	посковзнутися й не впасти у воду
+around here, so I'd better	тут, тож краще
+make sure I tread carefully.	ступати обережно.
+Oh, be very careful!	О, будь дуже обережний!
+You don't want to get	Не підходь надто
+too close to the water.	близько до води.
+What if you slip and fall?	А якщо посковзнешся й упадеш?
+Oh, I'm sorry if	О, вибач, якщо
+I startled you, but the	налякала тебе, але
+ground that you're standing	земля, на якій ти стоїш,
+on is very slippery, you know.	дуже слизька, знаєш.
+found Bruspetti's diary.	знайшов щоденник Bruspetti.
+Perhaps you should take	Можливо, варто взяти
+it with you the next time	його з собою наступного разу,
+you talk to Katinshuell.^000000	коли говоритимеш із Катиншуелем.^000000
+You now have permission	Тепер тобі дозволено
+to take it with you so that	взяти його з собою, щоб
+you can figure out if she and	з'ясувати, чи пов'язані вона
+Katinshuell are connected...^000000	й Катиншуель...^000000
+But... reading it	Але... читати його
+would make you feel	було б як
+like a real creep.	справжній збоченець.
+So don't touch it.^000000	Тож не чіпай його.^000000
+Oh, are you an adventurer	О, ти шукач пригод
+from the outside? Praise be	іззовні? Слава
+to Freya! Her love and grace	Фреї! Її любов і благодать
+reaches all over the world,	сягають усього світу,
+touching even the hearts of	торкаючись навіть сердець
+foreigners, leading them here!	чужинців і ведучи їх сюди!
+Freya? I'd like to know more.	Фрея? Я хотів би дізнатися більше.
+That's crazy talk!	Це божевілля!
+The day is coming when	Настане день, коли
+Freya will resurrect and	Фрея воскресне й
+lead all of her faithful to	поведе всіх своїх вірних до
+Valhalla. Now she is in a	Валгалли. Зараз вона в
+deep sleep, but even then,	глибокому сні, але навіть так
+she watches over all of us.	вона пильнує всіх нас.
+You see, Freya used up	Розумієш, Фрея витратила
+all of her power fighting the	всю свою силу, борючись із
+most fearsome of demons	найжахливішими демонами
+in the Thousand Year War.	у Тисячолітній війні.
+Now she rests and recovers	Тепер вона спочиває й відновлюється
+in a pure and sacred place.	в чистому й священному місці.
+know that all of	знаєте, що все
+this happened?	це сталося?
+These are truths that all	Це істини, які знають усі
+of Freya's worshippers know.	шанувальники Фреї.
+Freya delivers her messages to	Фрея передає нам свої послання
+us through her mortal vessel,	через свою смертну посудину,
+our beautiful pope that shines	нашу прекрасну Папу, що сяє
+with brilliant white light.	яскравим білим світлом.
+Unfortunately, even the most	На жаль, навіть найвірніші
+faithful experience lapses in	іноді помиляються
+judgment. It shames me to	в судженнях. Мені соромно
+admit that my son Egapeo	визнати, що мій син Егапео
+is... is guilty of sin.	... згрішив.
+Sin? What did he	Згрішив? Що він
+do, if you don't	зробив, якщо можна
+mind me asking?	спитати?
+I don't know, but Egapeo	Не знаю, але Егапео
+has been sick for a while	вже давно
+now. I'm convinced that he	хворіє. Я переконана, що він
+did something to anger Freya	чимось розгнівав Фрею.
+Although he may deserve it,	Хоч він, може, на це й заслуговує,
+I'm doing my best to help him.	я роблю все, щоб йому допомогти.
+...Wait. What?!	...Стривайте. Що?!
+I know that if I pray hard	Я знаю, що якщо молитимуся
+enough and please Freya,	досить старанно й догоджу Фреї,
+she will forgive my son and	вона пробачить мого сина й
+heal him of his illness.	зцілить його від хвороби.
+But sometimes prayer isn't	Але іноді молитви
+enough... I need to pay tribute.	недостатньо... Треба принести дар.
+I managed to acquire a	Мені вдалося дістати в
+necklace of incomparable	гномів намисто
+beauty from the dwarves.	незрівнянної краси.
+However, the gems have dulled	Однак самоцвіти потьмяніли
+with age and need to be shined	від часу, і їх треба відполірувати,
+before I can offer them to Freya.	перш ніж я піднесу їх Фреї.
+However, not just anyone can	Однак не будь-хто може
+shine this special necklace	відполірувати це особливе намисто,
+forged by the Dwarves. I need	викуване гномами. Мені потрібен
+someone that knows arcane magic	хтось, хто знає таємну магію,
+to help me. I think there's only	щоб допомогти. Думаю, є лише
+one mage that can polish this...	один маг, який може його відполірувати...
+Maheo, the renown mage with	Махео, славетний маг, якому
+access to the most powerful	підвладні наймогутніші
+magic spells in the world,	закляття у світі,
+must be able to clean this	напевно зможе очистити
+necklace's gems! However	самоцвіти цього намиста! Однак
+There's no way I can reach him.	до нього мені ніяк не дістатися.
+You see, Maheo left on a	Розумієте, Махео вирушив у
+journey to subjugate the	похід, щоб приборкати
+ice monsters in the ice cave	крижаних монстрів у крижаній печері
+to the north, and he hasn't	на півночі, і досі
+returned yet. That place is too	не повернувся. Те місце надто
+dangerous for people like me.	небезпечне для таких, як я.
+I know that you adventurers	Я знаю, що ви, шукачі пригод,
+regularly travel through those	постійно мандруєте такими
+kinds of areas, so would you	місцями, тож чи не
+please look for Maheo and ask	знайдете Махео й не попросите
+him to clean this necklace on	його очистити це намисто
+my behalf? Please, for my son...	від мого імені? Будь ласка, заради мого сина...
+But that's none of my business!	Але це не моя справа!
+I thought that Freya	Я думала, що Фрея
+had led you to me, but	привела вас до мене, але,
+maybe my prayers haven't	можливо, мої молитви ще не
+been answered yet. Perhaps	почуто. Можливо,
+I need to pray more fervently?.	мені треба молитися палкіше?.
+Please, take care of this	Будь ласка, бережіть це
+necklace and ask Maheo	намисто й попросіть Махео
+to restore its luster. Then,	повернути йому блиск. Тоді
+it'll be a fitting tribute to	воно стане гідним даром
+our loving goddess Freya.	нашій люблячій богині Фреї.
+that you don't believe?	що ви не віруєте?
+Repent, and may your	Покайтеся, і нехай ваше
+heart be opened to Freya!	серце відкриється Фреї!
+Please find Maheo the	Будь ласка, знайдіть мага
+Mage and ask him to restore	Махео й попросіть його повернути
+the beauty of the necklace	красу намиста,
+I gave you. He should be	яке я вам дала. Він має
+fighting monsters in the	битися з монстрами в
+ice cave to the north.	крижаній печері на півночі.
+Oh! My necklace! Thank you!	О! Моє намисто! Дякую!
+It's so beautiful! It will	Яке ж воно гарне! Воно
+make a wonderful tribute to	стане чудовим даром для
+Freya! I am certain with this,	Фреї! Я певна, що з ним
+my son will get better!	мій син одужає!
+Here, I know it's not much,	Ось, знаю, це небагато,
+but please accept this as a	але, будь ласка, прийміть це як
+token of my appreication for	знак моєї вдячності
+ what you have done for me.	 за те, що ви для мене зробили.
+Oh, let's just say it was	О, скажімо так, це був
+a worthwhile experience	вартий досвід
+May Freya always protect and	Нехай Фрея завжди захищає й
+guide you and forgive you for	веде вас і пробачить вам
+that horrible joke.	той жахливий жарт.
+Oh, no! The necklace has disappeared!	О ні! Намисто зникло!
+May Freya always	Нехай Фрея завжди
+protect and guide you	захищає й веде вас
+with her everflowing	своєю невичерпною
+grace and wisdom..	благодаттю й мудрістю..
+H-hello?	Г-гей?
+Hey! Hey, you!	Гей! Гей, ти!
+Help me break this	Допоможи розбити цей
+ice! I need to get	лід! Мені треба
+How did you get	Як ти
+stuck in there?	тут застряг?
+I'll explain everything	Я все поясню
+later! Just... Just get	потім! Просто... Просто зніми
+this ice off of me!.	з мене цей лід!.
+^3355FFYou cast Fire Bolt at	^3355FFТи застосовуєш Fire Bolt до
+the ice..^000000	льоду..^000000
+^3355FFYou hammer at the	^3355FFТи щосили б'єш
+ice with all your might.^000000	по льоду.^000000
+I can't even scratch it	Я не можу його навіть подряпати
+This is so humiliating...	Яке приниження...
+Me, the greatest mage	Я, найвеличніший маг
+of our age, Maheo, stuck	нашої доби, Махео, застряг
+in this pillar of ice.	у цьому стовпі льоду.
+You're Maheo?	Ти Махео?
+It's true. You're speaking to	Так і є. Ти говориш із
+Maheo, the greatest mage,	Махео, найвеличнішим магом
+and master of arcane spells.	і майстром таємних заклять.
+I know magic that even High	Я знаю магію, яку навіть High
+Wizards can never hope to	Wizard ніколи не
+learn in their lifetimes!	вивчать за все життя!
+Despite my greatness,	Попри свою велич,
+I'm a humble man. See?	я скромна людина. Бачиш?
+That's why I always wear	Тому я завжди ношу
+this Mage uniform...	цю форму Mage...
+To remind myself of	Щоб нагадувати собі
+the value of humility.	про цінність скромності.
+So how did you get	То як ти
+stuck in all of this ice?	опинився в цьому льоду?
+Actually, this happened	Власне, це сталося
+because I was too humble	через мою надмірну скромність
+You see, I underestimated	Розумієш, я недооцінив
+myself, and the devastating	себе й нищівну
+force of my own magic.	силу власної магії.
+Yes, this wouldn't have	Так, цього б не
+happened if I wasn't so	сталося, якби я не був такий
+humble... Humble and kind.	скромний... Скромний і добрий.
+It all started when I thought	Усе почалося, коли я подумав
+of this cave and how people	про цю печеру й про те, як люди
+sometimes come here to get ice.	іноді приходять сюди по лід.
+I then decided that	І тоді я вирішив, що
+I would exterminate these	винищу цих
+evil monsters for the good	лихих монстрів на благо
+of the people! The citizens	людей! Громадяни
+would feel protected, and	почувалися б захищеними, а
+I'd be recognized as a hero!	мене визнали б героєм!
+Okay... I suppose	Гаразд... Гадаю,
+that sounds normal	це звучить досить
+enough. Go on.	нормально. Продовжуй.
+I valiantly battled	Я хоробро бився
+the Snowiers. They were	зі Snowier. Вони були
+no match for my magic!	не рівня моїй магії!
+And so, I decided to just	І тоді я вирішив просто
+destroy all of them with	знищити їх усіх
+one cast of a magic spell.	одним закляттям.
+You know Meteor Storm?	Знаєш Meteor Storm?
+I know another spell like	Я знаю інше закляття,
+that... But it's two hundred	схоже на нього... Але в двісті
+times more powerful! Yes...	разів потужніше! Так...
+It has the power of a million	У ньому сила мільйона
+exploding suns! But then...	вибухаючих сонць! Але тоді...
+It was too powerful!	Воно виявилося надто потужним!
+There were tremors, and	Почалися поштовхи,
+flying shards of ice, and	полетіли уламки льоду,
+all the flame caused my	і від усього того полум'я
+clothes to catch on fire!	загорівся мій одяг!
+you set fire	ти підпалив
+to your clothes	свій одяг
+Yes, but not to worry.	Так, але не хвилюйся.
+I quickly extinguished	Я швидко загасив
+those flames with my	те полум'я своїм
+powerful Frost Diver spell!	могутнім закляттям Frost Diver!
+In hindsight...	Якщо подумати...
