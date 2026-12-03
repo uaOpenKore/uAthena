@@ -79146,7 +79146,7 @@ Huuu...	Ху-у-у...
 ^3355FF*Clang...!*^000000	^3355FF*Дзень...!*^000000
 It looks like you	Схоже, ти
 ^3355FF*Shake Shake*	^3355FF*Трусь-трусь*
-Odd or Even?^000000	Парне чи непарне?^000000
+Odd or Even?^000000	Odd чи Even? (введи англійською)^000000
 ^FF0000*Creak Creak*	^FF0000*Рип-рип*
 Something has gone	Щось пішло
 terribly wrong, hasn't	жахливо не так, хіба ні
@@ -79257,3 +79257,603 @@ lend another cookbook to you.	позичити тобі іншу кулінарну книгу.
 [Nain]	[Наїн]
 Please understand that	Будь ласка, зрозумій, що
 Please bring me	Будь ласка, принеси мені
+No thanks~	Ні, дякую~
+Did something happen?	Щось сталося?
+What...	Що...
+Hehe~	Хе-хе~
+Oh my...	Ох...
+Please wait for a while.	Будь ласка, зачекай трохи.
+You've brought all the materials...	Ти приніс усі матеріали...
+Hmmmhmmmhmmm....	Хм-хм-хм....
+I will always be around....	Я завжди буду поруч....
+So come back only after you have collected them!	Тож повертайся, лише коли збереш їх!
+Ah....	А....
+Well,	Що ж,
+Sorry...	Вибач...
+^0000FF10 Magnifiers^000000,	^0000FF10 Magnifiers^000000,
+^0000FF1887 Tassels^000000,	^0000FF1887 Tassels^000000,
+^0000FF1 Slotted Bucket Hat^000000	^0000FF1 Slotted Bucket Hat^000000
+Slotted Bucket Hat. Got it.	Slotted Bucket Hat. Є.
+Help him.	Допомогти йому.
+What's your name?	Як тебе звати?
+Bang Clang ~Bang Clang ~	Бах Дзень ~Бах Дзень ~
+Whew...	Фух...
+No thanks. It's too expensive.	Ні, дякую. Це надто дорого.
+Yes! I want one!	Так! Я хочу один!
+Hrm. I understand. These are materials that are difficult to attain...	Гм. Розумію. Ці матеріали важко дістати...
+If you ever happen to gather all these materials one day, feel free to come back.	Якщо колись збереш усі ці матеріали, приходь знову.
+Who would dare	Хто б посмів
+Hello there!	Привіт!
+Sorry, I can't.	Вибач, не можу.
+She is a crusader.	Вона хрестоносиця.
+That was the last time...	То був останній раз...
+I beg you.	Благаю тебе.
+[Male Voice]	[Чоловічий голос]
+Although it is very humiliating to present my valuable skills to a human being...	Хоч як принизливо показувати свої цінні вміння людині...
+I will do a favor for you this time.	Цього разу я зроблю тобі послугу.
+The godly item has been created already.	Божественний предмет уже створено.
+You have found ^0000FF- The 3rd company personnel in&out record crews -^000000!	Ти знайшов ^0000FF- Журнал входу й виходу персоналу 3-ї роти -^000000!
+Zzzz Zzzz Zzzz...	Хрр Хрр Хрр...
+Let me think...	Дай подумаю...
+....whgks ^ff00ffdirdnl^000000sjs wkrdjswhgks whdtnfb	....whgks ^ff00ffdirdnl^000000sjs wkrdjswhgks whdtnfb
+^ff00ffghswka^000000gks ........fusjs tmld.........	^ff00ffghswka^000000gks ........fusjs tmld.........
+[Jason]	[Джейсон]
+[Albest]	[Альбест]
+That's great!	Чудово!
+Keep up the good work.	Так тримати.
+Investigate Monitor Storage	Оглянути сховище моніторів
+and pushes your hand away.^000000	і відштовхує твою руку.^000000
+and pushes your hand away.	і відштовхує твою руку.
+There's no way I can break this seal!	Цю печатку мені ніяк не зламати!
+key and bring it towards	ключ і підносиш його до
+the seal. Strangely, your	печатки. Дивно, але твою
+hand isn't pushed away this	руку цього разу не відштовхує,
+time, and the seal begins to	а печатка починає
+emit a mysterious light.^000000	випромінювати таємниче світло.^000000
+^3355FFYou find a small keyhole	^3355FFТи знаходиш маленьку замкову щілину
+key, and slowly turn it. The	ключ і повільно повертаєш його. Сяйво
+seal's light fades, revealing a	печатки згасає, відкриваючи
+Charm Stone. Once you grasp	Charm Stone. Щойно ти береш
+the stone, someone's memory	камінь, чиїсь спогади
+is injected into your mind.^000000	вливаються у твій розум.^000000
+^3355FFThe images faded from	^3355FFОбрази зникли з
+your mind as quickly as	твого розуму так само швидко, як
+they appeared. What could	і з'явилися. Що могло
+have happened in the past?^000000	статися в минулому?^000000
+^3355FFYou'll need to try	^3355FFТобі доведеться спробувати
+something else in 	щось інше,
+order to break this	щоб зламати цю
+seal. What could	печатку. Що ж тобі
+you possibly need?^000000	може знадобитися?^000000
+^3355FFYou stepped away from	^3355FFТи відступив від
+the seal, unwilling to deal	печатки, не бажаючи мати справу
+with the power that keeps	із силою, що раз у раз
+repulsing your advance.^000000	відштовхує тебе.^000000
+^3355FFYou've found a 	^3355FFТи знайшов 
+stone statue with	кам'яну статую з
+a conspicuous hole	помітним отвором
+in the chest area.^000000	у грудях.^000000
+^3355FFAs you approach the statue,	^3355FFКоли ти наближаєшся до статуї,
+Insert Charm Stone into Statue	Вставити Charm Stone у статую
+^3355FFOnce you insert the	^3355FFЩойно ти вставляєш
+statue glows even brighter	статуя сяє ще яскравіше
+with a mysterious light.^000000	таємничим світлом.^000000
+^3355FFYou decided not to	^3355FFТи вирішив не
+insert the Charm Stone,	вставляти Charm Stone,
+opting to investigate this	а ще трохи
+area a little further.^000000	дослідити місцевість.^000000
+^3355FFThe statue is emanating an	^3355FFСтатуя випромінює
+intense light, making it so hot	сильне світло, і вона така гаряча,
+that you cannot approach it.^000000	що ти не можеш до неї підійти.^000000
+^3355FFThis statue is glowing	^3355FFЦя статуя сяє
+with a mysterious light.	таємничим світлом.
+Some strange force keeps	Якась дивна сила не дає
+you from approaching it.^000000	тобі наблизитися до неї.^000000
+Alright, let's go.	Гаразд, ходімо.
+^3355FF*Scribble*	^3355FF*Шкряб*
+*Scribble*^000000	*Шкряб*^000000
+^3355FF*Krrrr-Krrrrr*^000000	^3355FF*Кррр-Кррррр*^000000
+Red Switch	Червоний перемикач
+Blue Switch	Синій перемикач
+Yellow Switch	Жовтий перемикач
+Green Switch	Зелений перемикач
+^3355FFThe machine's	^3355FFВібрації
+vibrations have	машини
+grown stronger.	посилилися.
+chose the right switch.^000000	обрав правильний перемикач.^000000
+No, not really.	Ні, не дуже.
+I know you've	Я знаю, що ти
+been pursuing us!	переслідуєш нас!
+Grrrr... DIE NOW!	Гррр... ПОМРИ!
+Y-you're stronger	Т-ти сильніший,
+than I thought!	ніж я думав!
+Run awaaaaay!	Тікаю-у-у!
+Huh? That man must	Га? Той чоловік, мабуть,
+have dropped this	загубив цю
+note in his haste	записку, поспішаючи
+to get away from here.	втекти звідси.
+Let's see what it says...	Подивимося, що там написано...
+That arrogant do-gooder	Той зарозумілий добродійник
+is looking into us too much.	надто цікавиться нами.
+Fail to kill him, and death	Не вб'єш його — і смерть
+will be too good for you, meow.^000000	буде для тебе надто доброю, няв.^000000
+That must have been	Мабуть, це був
+an informer for the Z Gang.	інформатор банди Z.
+He can't have gotten too far:	Далеко він піти не міг:
+I have a chance to catch him!	у мене є шанс його спіймати!
+What? Get lost!	Що? Забирайся!
+Listen, you don't	Слухай, тобі не
+want to mess with	варто зі мною
+me. Just. Don't.	зв'язуватися. Просто. Не треба.
+^666666*Pzzzzz*^000000	^666666*Пззззз*^000000
+it? Let me go baaaack~! 	так? Відпусти мене-е-е~! 
+I don't think	Не думаю, що
+Awwww, man!	О-о-о, ну от!
+Oh, thank you!	О, дякую!
+^3355FFYou received a torn	^3355FFТи отримав порваний
+document that reads	документ, у якому написано
+[Alreg]	[Алрег]
+[Kuzkahina]	[Кузкахіна]
+Thank you for everything.	Дякую за все.
+When you have	Коли матимеш
+- Date: OOXO -	- Дата: OOXO -
+^3355FFThe flames in this fire	^3355FFПолум'я цього вогняного
+barrier crackle with magic	бар'єра тріщить від магічної
+power. There's no way that	сили. Звичайними засобами
+you can put this fire out	цей вогонь ніяк
+with conventional means.^000000	не загасити.^000000
+Use Freezing Snow Powder.	Використати Freezing Snow Powder.
+^3355FFYou sprinkle the Freezing Snow	^3355FFТи посипаєш полум'я Freezing Snow
+Powder onto the flame. It	Powder. Воно
+flickers before extinguising.^000000	мерехтить і гасне.^000000
+Use Ice Scale.	Використати Ice Scale.
+^3355FFYou throw the Ice Scale into	^3355FFТи кидаєш Ice Scale
+the flame, it crackles before	у полум'я, воно тріщить, а потім
+extinguising.^000000	гасне.^000000
+objects that are filled with	предмети, наповнені
+you're ready.	будеш готовий.
+Leave it.	Облиш.
+Thanks for your help.	Дякую за допомогу.
+[Suden]	[Суден]
+la la la la la la la la la la	ля-ля-ля-ля-ля-ля-ля-ля-ля-ля
+*Sob*	*Схлип*
+I need to bring	Мені треба принести
+5 lumps of camel dung.	5 грудочок верблюжого посліду.
+I'd better find Mr. Saraman's	Краще знайду загубленого
+lost camel, feed it camel	верблюда пана Сарамана, нагодую його
+appetite stimulants, and	стимулятором апетиту для верблюдів, а
+then get the soap ingredient	потім дістану інгредієнт для мила
+and 5 lumps of camel dung	і 5 грудочок верблюжого посліду,
+if I want to free Curdie.	якщо хочу визволити Керді.
+Well... I found the	Що ж... Я знайшов
+camel. Now I need to get	верблюда. Тепер треба дістати
+all the soap ingredients.	всі інгредієнти для мила.
+The sooner I do that, the	Що швидше я це зроблю, то
+sooner I can help Curdie.	швидше зможу допомогти Керді.
+^3355FFCurdie is lying	^3355FFКерді безсило
+feebly on the ground.^000000	лежить на землі.^000000
+^3355FFYou already found the	^3355FFТи вже знайшов
+camel, so you need to collect	верблюда, тож треба зібрати
+the soap ingredients if you	інгредієнти для мила, якщо
+want to free Curdie.^000000	хочеш визволити Керді.^000000
+ingredients: 5 of those	інгредієнти: 5 тих
+[Lamir]	[Ламір]
+^3355FFThere's a lot of	^3355FFНа цій книжковій
+scattered books and	полиці багато
+notebooks lying on	розкиданих книжок і
+this bookshelf.^000000	зошитів.^000000
+I'm sorry to hear that.	Шкода це чути.
+^FF00001 Mixture^000000, ^FF00005 Mini-Furnace^000000,	^FF00001 Mixture^000000, ^FF00005 Mini-Furnace^000000,
+^FF00005 Burnt Tree^000000 , ^FF00005 Coal^000000,	^FF00005 Burnt Tree^000000 , ^FF00005 Coal^000000,
+^FF00005 Fine Sand^000000, ^FF00003 Rough Elunium^000000,	^FF00005 Fine Sand^000000, ^FF00003 Rough Elunium^000000,
+^FF00003 Rough Oridecon^000000^000000.	^FF00003 Rough Oridecon^000000^000000.
+[Shorty Notice]	[Оголошення Коротуна]
+[Member Zenian]	[Член Зеніан]
+[Member link]	[Посилання на члена]
+Kill 100 monsters of any type.	Убий 100 будь-яких монстрів.
+You're back safely!	Ти повернувся цілим!
+Ah, that's enough for today's subjugation!	А, на сьогодні винищення досить!
+I would appreciate it if you come again tomorrow and help subdue monsters!!	Буду вдячний, якщо прийдеш завтра й допоможеш приборкувати монстрів!!
+Sometimes ago, the phenomenon of monster colonies expanding was discovered.	Якось було виявлено явище розростання колоній монстрів.
+At one time, subjugation was actively carried out, but these days, it can be seen as a result of a little neglect.	Колись винищення велося активно, але останнім часом, видно, через деяку недбалість.
+If this phenomenon continues, it is dangerous, so the Juno Monster Society has decided to carry out a full-scale subjugation.	Якщо це явище триватиме, це небезпечно, тож Товариство монстрів Juno вирішило провести повномасштабне винищення.
+This means that subjugation is proceeding by placing Map Examiners in each area that needs subjugation!	Тобто винищення ведеться, розставляючи Дослідників мап у кожній місцевості, де воно потрібне!
+Ah, where are you going?	А, куди ти йдеш?
+Ah! Adventurer!	А! Шукачу пригод!
+I like it, I like it.	Мені подобається, подобається.
+I'm going to check to see if there is enough population control here.	Перевірю, чи досить тут контролюють чисельність.
+I am asking adventurers to investigate monster subjugation, how do you feel?	Я прошу шукачів пригод дослідити винищення монстрів, як ти на це?
+and make them holy for a day.	і освятити їх на день.
+[Lana]	[Лана]
+[Something]	[Щось]
+Are you sure you can carry all that stuff? Why don't you lighten your bag?	Ти впевнений, що донесеш усе це? Чому б не полегшити сумку?
+ - Manager : Spike - 	 - Керівник : Спайк - 
+- on this mission Board. -	- на цій дошці місій. -
+[Contract]	[Контракт]
+[Eden Teleport Officer]	[Офіцер телепортації Eden]
+[Eden's Chief]	[Голова Eden]
+[Eden's Intern]	[Стажер Eden]
+[Primo d'Buffer]	[Прімо д'Баффер]
+I'll be here if you ever want to exchange for Eden Merit Badges!	Я буду тут, якщо захочеш обміняти на Eden Merit Badge!
+I understand, lets see if you'd like something different!	Розумію, подивимося, чи захочеш ти чогось іншого!
+[Toma]	[Тома]
+[Bathory]	[Баторі]
+We serve trainees with equipment and armor after passing the second step of training.	Після проходження другого етапу навчання ми видаємо стажистам спорядження й обладунки.
+Go to the storage and meet the person in charge there.	Іди на склад і зустрінься з відповідальним там.
+To find the storage pass the blue gate next to the mission board then at the end of the hallway to the right side.	Щоб знайти склад, пройди через синю браму біля дошки місій, а потім у кінці коридору праворуч.
+One of our dispatched members is waiting in the building near the Kafra Employee.	Один із наших відряджених членів чекає в будівлі біля Працівниці Kafra.
+The Blacksmith BK said he'll reinforce your weapon.	Коваль БК сказав, що посилить твою зброю.
+You know where the Blacksmith is at right??	Ти ж знаєш, де Коваль??
+Go out through the blue door, to the end of the hallway.	Вийди через сині двері, до кінця коридору.
+BK is a great blacksmith, he'll make your weapon stronger.	БК — чудовий коваль, він зробить твою зброю сильнішою.
+On to the quiz!	До вікторини!
+Explain again please?	Поясни ще раз, будь ласка?
+SKILL	НАВИЧКА
+MAP	МАПА
+^8B4513Krakatau Volcano^000000 is	^8B4513Вулкан Krakatau^000000 —
+[Entrance Manager]	[Розпорядник входу]
+[Ringing Voice]	[Дзвінкий голос]
+This is one of them.	Це один із них.
+Wow!!!	Ого!!!
+Moreng's age?	Вік Моренга?
+- You have too many items -	- У тебе забагато предметів -
+[Tato]	[Тато]
+[Delivery Man]	[Кур'єр]
+Aaa~~~	А-а-а~~~
+Thank you for your honest answers.	Дякую за чесні відповіді.
+Hiccup~...	Ік~...
+Hmm..........	Гм..........
+The reason being~!!	А причина~!!
+Stay away from the bookshelves.	Триматися подалі від книжкових полиць.
+Check out the bookshelves.	Оглянути книжкові полиці.
+I shouldn't read it.	Мені не слід це читати.
+- Clank! Clank! Clank! Shatter!! -	- Дзень! Дзень! Дзень! Трісь!! -
+[Hollgrehen]: Uoooohhhhhhh!!!	[Холлгрехен]: У-о-о-о-ох!!!
+Set Item+1	Set Item+1
+There it is!	Ось він!
+The wall is filled with Professor Worm's notes. 	Стіна вкрита нотатками професора Черв'яка. 
+[Diary Frog No.3]	[Жаба-щоденник № 3]
+I have to imitate Professor's Worm's voice so I have to shape my throat first...	Мені треба імітувати голос професора Черв'яка, тож спершу налаштую горло...
+Erhem Erm... Keerhm Cough Cough!	Кхм Кхм... Кхе-кхем Кхе Кхе!
+[Realistic diary recording by Frog No. 6]	[Правдивий запис щоденника Жаби № 6]
+[Diary recording by No. 30]	[Запис щоденника № 30]
+Let's stop worrying and ask Kardui instead!	Годі хвилюватися, краще спитаймо Кардуї!
+Do you know why?	Знаєш чому?
+[Nydhog]	[Нідхог]
+Get out of here and visit the ^6666cca room on your right^000000, mew~	Іди звідси й зазирни до ^6666ccкімнати праворуч^000000, няв~
+I'll help.	Я допоможу.
+[Crime Prevention Staff]	[Працівник із запобігання злочинам]
+Meow!	Няв!
+Find a cat's ship biscuit.	Знайди котячий корабельний сухар.
+It used to be habitat of insects because someone left cat's ship biscuit.	Колись тут водилися комахи, бо хтось залишив котячий корабельний сухар.
+I think it's ok now due to we removed all of them.	Думаю, тепер усе гаразд, бо ми все прибрали.
+- You have too many items to proceed in this quest. -	- У тебе забагато предметів, щоб продовжити цей квест. -
+Here is your Adventure Card.	Ось твоя Картка шукача пригод.
+There is a strange machine.	Тут дивна машина.
+After inserting the card and pressing the button, characters appear on the screen.	Після того як вставиш картку й натиснеш кнопку, на екрані з'являються символи.
+Heh~ Here, I found the note from our team. Heh~	Хе~ Ось, я знайшов записку від нашої команди. Хе~
+This cat might hit you. Let's get away.	Цей кіт може тебе вдарити. Ходімо звідси.
+Can... 'Cans for Kittens'?	Ба... «Банки для кошенят»?
+Play the game.	Зіграти.
+Ask about the game rules.	Спитати про правила гри.
+I can see that you also need some rest. Feel free to relax for a while. How about taking a walk around the village? I insist~!	Бачу, тобі теж потрібен відпочинок. Можеш трохи розслабитися. Як щодо прогулянки селищем? Наполягаю~!
+Oh! And when you meet the cat, make sure to say 'Come back'. That is the password. And don't forget to tell our Director I was with you all the time!!	О! І коли зустрінеш кота, обов'язково скажи 'Come back' (введи англійською). Це пароль. І не забудь сказати нашому Директорові, що я весь час був із тобою!!
+I can see that you also need some rest meow. Feel free to relax for a while meow. How about taking a walk around the village meow? I insist meow~!	Бачу, тобі теж потрібен відпочинок, няв. Можеш трохи розслабитися, няв. Як щодо прогулянки селищем, няв? Наполягаю, няв~!
+Oh! And when you meet the cat, make sure to say 'Come back' meow. That is the password meow. And don't forget to tell our Director I was with you all the time meow!!	О! І коли зустрінеш кота, обов'язково скажи 'Come back' (введи англійською), няв. Це пароль, няв. І не забудь сказати нашому Директорові, що я весь час був із тобою, няв!!
+Our Cat Gamers Director asked this. I should make you do this errand.	Наш Директор Cat Gamers попросив про це. Я маю доручити тобі це завдання.
+Afterwards, you can report to our Cat Gamers Director. Off you go!!	Після цього можеш доповісти нашому Директорові Cat Gamers. Уперед!!
+Cannot proceed because you have too many items in your possession.	Неможливо продовжити, бо в тебе забагато предметів.
+Ha ha ha ha ha!	Ха-ха-ха-ха-ха!
+- Wriggling, wiggling. -	- Звивається, ворушиться. -
+[Old Fortune Teller]	[Стара ворожка]
+[Old Man's Granddaughter]	[Онука старого]
+[Missing Person's Son]	[Син зниклої людини]
+The trap has been set up here.	Тут поставлено пастку.
+- Wait !! -	- Стривай !! -
+- Cannot receive item. -	- Неможливо отримати предмет. -
+- Please lighten your bag -	- Будь ласка, полегш сумку -
+Strange.	Дивно.
+Ma'am?	Пані?
+Show the pouch.	Показати мішечок.
+Boxes with all kinds of goods in them are stacked to the ceiling.	Скрині з усілякими товарами складено до самої стелі.
+[Lope's Letter]	[Лист Лоупа]
+but you are carrying too many things.	але в тебе забагато речей.
+You still haven't gone to collect the puddle sample?	Ти досі не ходив по зразок із калюжі?
+[Attack of the unidentified creature]	[Атака невідомої істоти]
+What kind of tasks do you have for me?	Які завдання ти маєш для мене?
+Tell me about today's task.	Розкажи про сьогоднішнє завдання.
+[Rubina Adler]	[Рубіна Адлер]
+[Maybell]	[Мейбел]
+[Constance]	[Констанс]
+[Loretta]	[Лоретта]
+[Dolores]	[Долорес]
+[Cordell]	[Корделл]
+[Loading Dock Foreman]	[Бригадир вантажного доку]
+[Herman Farland]	[Герман Фарланд]
+[Nahari]	[Нахарі]
+[Gunslinger Posh]	[Стрілець Пош]
+[Carola Firth]	[Карола Ферт]
+[Joyce Leslie]	[Джойс Леслі]
+[Cita]	[Сіта]
+[ Kafra Service ]	[ Служба Kafra ]
+Oh, I'm sorry, but	О, вибач, але
+[Veeyop]	[Віоп]
+Well...?	Ну...?
+are you looking at?	ти дивишся?
+^0099FF3 Necklaces of Oblivion^000000.	^0099FF3 Necklaces of Oblivion^000000.
+I will need	Мені знадобиться
+Ah, you're back.	А, ти повернувся.
+Excuse me, but are	Перепрошую, а ти
+come back.	повертайся.
+What do you do?	Чим ти займаєшся?
+What are you looking for?	Що ти шукаєш?
+I will help you.	Я тобі допоможу.
+What's the matter?	Що сталося?
+You!!!	Ти!!!
+Yeah!	Так!
+Here...	Ось...
+Ignore him	Не зважати на нього
+and you want to change it to the item now,	і ти хочеш зараз змінити його на предмет,
+you will lose the card and refined level.	ти втратиш карту й рівень заточки.
+My name is	Мене звуть
+However,	Однак,
+All these items really cost something.	Усі ці предмети справді чогось варті.
+I will help you make one fine accesory.	Я допоможу тобі зробити чудовий аксесуар.
+Before I produce the item, let me remind you.	Перш ніж виготовити предмет, нагадаю.
+I don't care about	Мені байдуже
+the level of refining for the item.	до рівня заточки предмета.
+If you have worries,	Якщо тебе щось турбує,
+I guess you better tidy up your items.	краще впорядкуй свої предмети.
+I do not hope that you will blame me,	Сподіваюся, ти не звинувачуватимеш мене,
+if I fail to make that item.	якщо мені не вдасться зробити предмет.
+So, let's do it!	Отже, почнімо!
+With my skills,	З моїм умінням
+the great creation of me, Habir Moah,	велике творіння мене, Хабіра Моа,
+is completed!	завершено!
+Here it is,	Ось воно,
+everyone will you.	усі будуть тобі.
+If you're interested in it in future,	Якщо згодом зацікавишся,
+do come and find me.	приходь і знайди мене.
+Ah, what a soothing breeze.	А, який заспокійливий вітерець.
+Please take it.	Будь ласка, візьми.
+Wait, before I start the production, let's confirm this.	Стривай, перш ніж почну виготовлення, уточнимо.
+it had been refined or slotted with cards.	чи був він заточений або з картами.
+So you better just prepare the items required,	Тож краще приготуй лише потрібні предмети,
+and put the others in the storage.	а інші поклади на склад.
+do you want me to make it for you right now?	хочеш, щоб я зробив його просто зараз?
+These are what I need.	Ось що мені потрібно.
+So don't forget to collect the material, ok?	Тож не забудь зібрати матеріали, гаразд?
+SiwuSiwu...	СівуСіву...
+I can make that for you,	Я можу зробити це для тебе,
+I heard that it is not easy to find the materials.	Я чув, що матеріали знайти нелегко.
+[Rich Girl]	[Багата дівчина]
+I've been waiting for you.	Я на тебе чекав.
+^0000FF50,000 zeny^000000. Come back	^0000FF50,000 zeny^000000. Повертайся,
+when you're ready, okay?	коли будеш готовий, гаразд?
+likes	любить
+- Bzzz Bzzz Click Click -	- Бз-з-з Бз-з-з Клац Клац -
+- Fumble Fumble Fumble Fumble -	- Нишпорить Нишпорить Нишпорить Нишпорить -
+Bring the exact amount of materials, then I will give you the mask right away.	Принеси точну кількість матеріалів, і я одразу дам тобі маску.
+^FF0000300 Shining Scale^000000, ^FF00005 Cracked Diamond^000000,	^FF0000300 Shining Scale^000000, ^FF00005 Cracked Diamond^000000,
+Ok	Гаразд
+If you ever make up your mind	Якщо колись наважишся
+Very Well.	Дуже добре.
+and 20,000 Zeny.	і 20,000 Zeny.
+Shall we begin?	Почнімо?
+Sweep Sweep~ Saw Saw~	Ших Ших~ Вжик Вжик~
+I've checked your ingredients and fees.	Я перевірив твої інгредієнти й плату.
+^ff000030 Steel^000000, 	^ff000030 Steel^000000, 
+Yes! Make it for me!	Так! Зроби це для мене!
+Looks like you've brought me the correct amount of materials and Zeny	Схоже, ти приніс мені правильну кількість матеріалів і Zeny
+Tell me a story.	Розкажи мені історію.
+Oh my God...	О Боже...
+Excellent choice!	Чудовий вибір!
+Why are you still here?	Чому ти досі тут?
+in advance.	заздалегідь.
+Errr...	Е-е-е...
+That's great.	Це чудово.
+[Praying Man]	[Чоловік, що молиться]
+Last time I saw her deep inside of the Geffen dungeon.	Востаннє я бачив її глибоко в підземеллі Geffen.
+Long time ago, crusaders went on	Давно хрестоносці вирушили
+a monster subjugation to the Geffen dungeon.	винищувати монстрів у підземелля Geffen.
+Please find anything that once used to belong to her...	Будь ласка, знайди хоч щось, що колись їй належало...
+I'm so sorry.	Мені так шкода.
+^333333*Cough*^000000	^333333*Кашляє*^000000
+^3355FFIt's just an old,	^3355FFЦе просто старий
+dry piece of wood.^000000	сухий шматок дерева.^000000
+You came back.	Ти повернувся.
+Please be careful.	Будь ласка, обережно.
+[Lowen]	[Ловен]
+Still lingers in the wind.	Досі лунає на вітрі.
+We surrendered our hearts	Ми віддали свої серця
+To those tender teardrops	Тим ніжним сльозам
+What would you like to	На що хочеш
+change it to? (Enter	змінити? (Введи
+101 to cancel)	101, щоб скасувати)
+Hmmhah! What brought you here, human!	Хм-ха! Що привело тебе сюди, людино!
+Living in Midgard and away from my home town is painful enough, let alone facing a whiney human. Leave me alone!	Жити в Midgard далеко від рідного краю й так боляче, а тут ще й плаксива людина. Дай мені спокій!
+Ah, what an annoying human! What do you want to know about us, huh?	Ах, яка набридлива людина! Що ти хочеш дізнатися про нас, га?
+We are the toughest race that have bare to live in the barren land. Feeble-minded midgardians can not imagine how sterile our land is!	Ми найвитриваліша раса, що змогла вижити на безплідній землі. Слабкодухі мідгардці й уявити не можуть, яка наша земля неродюча!
+All the knowledge and skills that you are proud of were used to be ours.	Усі знання й уміння, якими ви так пишаєтеся, колись були нашими.
+Even weapons used by ancient Gods were made by our ancestors. Do you know that?	Навіть зброю давніх Богів робили наші предки. Ти це знаєш?
+We have the greatest knowlege and skills yet we have taken our fate to live in the barren land of Giants, that's who we are!	Ми маємо найбільші знання й уміння, проте прийняли долю жити на безплідній землі Велетнів — ось хто ми!
+Did you just ask what I am doing here?	Ти щойно спитав, що я тут роблю?
+Muhahahaha....I was waiting for the time to kick your ass!	Му-ха-ха-ха-ха....Я чекав нагоди надерти тобі зад!
+Heheheheh, don't you worry. In fact, I will only humiliate myself by fighting with such a weakling like you.	Хе-хе-хе-хе, не хвилюйся. Насправді я лише принижу себе, б'ючись із таким слабаком, як ти.
+Humans are so weak yet are too arrogant and love power struggling each other. You are just helpless...	Люди такі слабкі, проте надто зарозумілі й люблять боротися між собою за владу. Ви просто безпорадні...
+My home town....I will never be able to go back...from this Midgard.	Мій рідний край....Я ніколи не зможу повернутися...з цього Midgard.
+Because Yggdrasil tree, the only way to my home town have dissappeared during the war in 1000 years ago.	Бо дерево Yggdrasil, єдиний шлях до мого рідного краю, зникло під час війни 1000 років тому.
+That is why I have been staying in Midgard!	Тому я й лишаюся в Midgard!
+At least I am lucky because I found this cave where the environment is similar as my home town...	Принаймні мені пощастило, бо я знайшов цю печеру, де умови схожі на мій рідний край...
+Hmm...I need some materials to make a weapon.	Гм...Мені потрібні матеріали, щоб зробити зброю.
+Which weapon do you want to have?	Яку зброю ти хочеш мати?
+We, dwarves have too high pride to share own skills with such a low race like human!	Ми, гноми, надто горді, щоб ділитися своїми вміннями з такою нижчою расою, як люди!
+Stop interrupting me and leave immediately! Go play with monsters, your favorite toys!	Годі мені заважати, негайно йди! Іди гратися з монстрами, своїми улюбленими іграшками!
+since you are from a guild and all the seals have been released, I think I can give you a chance to look at.	оскільки ти з гільдії й усі печатки знято, думаю, можу дати тобі шанс подивитися.
+First of all, I shall confirm if you have brought all the necessary materials to forge a godly item or not!	Насамперед я перевірю, чи приніс ти всі потрібні матеріали, щоб викувати божественний предмет!
+I hate to see humans wandering about my home without any purpose!	Ненавиджу, коли люди безцільно вештаються моїм домом!
+Hmm, I guess you want to have ^0000FFBrisingamen^000000!	Гм, гадаю, ти хочеш ^0000FFBrisingamen^000000!
+Hmm, I guess you want to have ^0000FFMegingjard^000000!	Гм, гадаю, ти хочеш ^0000FFMegingjard^000000!
+Hmm, I guess you want to have ^0000FFSleipnir^000000!	Гм, гадаю, ти хочеш ^0000FFSleipnir^000000!
+Hmm, I guess you want to have ^0000FFMjolnir^000000!	Гм, гадаю, ти хочеш ^0000FFMjolnir^000000!
+?! You have not brought all the necessary materials!	?! Ти приніс не всі потрібні матеріали!
+...did you forget what you need?	...ти забув, що тобі потрібно?
+Listen carefully this time!	Цього разу слухай уважно!
+I cannot start to work in here. Come to ^0000FFthe underground laboratory^000000.	Тут я не можу почати роботу. Приходь до ^0000FFпідземної лабораторії^000000.
+Now, you must hurry up! ^0000FFOnly one of each godly item^000000 will be given to humans ^FF0000right after all the seals are released^000000!	Тепер мусиш поквапитися! ^0000FFЛише по одному кожного божественного предмета^000000 буде видано людям ^FF0000одразу після зняття всіх печаток^000000!
+Go grow up first!	Спершу підрости!
+How dare an insignificant man to own such a precious treasure!	Як сміє нікчемна людина володіти таким цінним скарбом!
+Once again, I need following materials in order to reproduce the godly item.	Ще раз: щоб відтворити божественний предмет, мені потрібні такі матеріали.
+Bah! You idiotic human being! You have not brought all the necessary materials! Go hurry up, be quick!	Ба! Ти, дурна людино! Ти приніс не всі потрібні матеріали! Поквапся, швидше!
+Muhahahaha~ somehow I figured that!	Му-ха-ха-ха~ я якось так і думав!
+What's this?	Що це?
+Something happened and the fight has stopped!	Щось сталося, і бій зупинився!
+Muhahahaha!	Му-ха-ха-ха!
+What's happening?	Що відбувається?
+You're funny, leave me alone.	Ти кумедний, дай мені спокій.
+Wait...!	Стривай...!
+[Keshibien]	[Кешибієн]
+[Kiltin]	[Кілтін]
+[Timid man]	[Боязкий чоловік]
+[Chanel]	[Шанель]
+[Charlron]	[Шарлрон]
+[Newbie Assistant]	[Помічник новачків]
+[Hyzaragrack]	[Хізаракрак]
+Oh, I'm sorry...	О, вибач...
+the good work~	гарну роботу~
+Retreat	Відступити
+Read the Screen's Text	Прочитати текст на екрані
+^3355FFYou've finished	^3355FFТи закінчив
+^3355FFYou cannot approach	^3355FFТи не можеш наблизитися
+the crest because it is	до герба, бо він
+generating intense heat.^000000	пашить сильним жаром.^000000
+^3355FFThere is a strangely	^3355FFУ гербі є отвір
+shaped hole in the	дивної форми
+^3355FFIt seems like a Fragment	^3355FFСхоже, Фрагмент
+if you placed it inside.^000000	якби ти поклав його всередину.^000000
+into the crest, causing	у герб, і його
+its glow to intensify.^000000	сяйво посилюється.^000000
+^3355FFThat action had no	^3355FFЦя дія не мала
+effect. You'll have to	жодного ефекту. Доведеться
+try something else.^000000	спробувати щось інше.^000000
+Ok, time to find out!	Гаразд, час дізнатися!
+One! Two! Three!!	Раз! Два! Три!!
+You got it right. You are good.	Ти вгадав. Молодець.
+Can you do it next time?	Зможеш наступного разу?
+Better luck next time!	Пощастить наступного разу!
+It is so good that even ghosts want only a Payon broom.	Вона така добра, що навіть привиди хочуть лише мітлу з Payon.
+[Average Male Voice]	[Звичайний чоловічий голос]
+^3355FFIt doesn't look like	^3355FFНе схоже, що
+I already told you	Я ж уже казав тобі
+whenever you're ready.	коли будеш готовий.
+Those creatures almost	Ті створіння ледь
+got you once, you know.	тебе не схопили, знаєш.
+Oh, no...	О, ні...
+I work really hard to keep	Я дуже стараюся тримати
+this room clean and cozy so	цю кімнату чистою й затишною,
+that the High Priestess can	щоб Верховна жриця могла
+rest and refresh herself in	відпочити й набратися сил
+comfort. Take a deep breath:	у комфорті. Глибоко вдихни:
+smell that relaxing aroma?	відчуваєш цей заспокійливий аромат?
+Bye!	Бувай!
+Please let me know	Будь ласка, повідом мене
+Did you already forget	Ти вже забув
+Diamond of Destruction?	Diamond of Destruction?
+Excuse me, but do you	Перепрошую, а ти
+Good, you're back.	Добре, ти повернувся.
+Ask About the Z Gang	Спитати про банду Z
+Oh, yeah, we're investigating	О, так, ми розслідуємо
+those guys. We actually found	цих типів. Ми навіть знайшли
+their hideout, but then they	їхню схованку, але вони
+escaped before we could even	втекли, перш ніж ми встигли
+catch them. Wily bastards...	їх схопити. Хитрі покидьки...
+I think they were tipped off!	Думаю, їх попередили!
+A few of our Rogue agents	Кілька наших агентів-розбійників
+are investigating the hideout,	обшукують схованку,
+but I doubt they can find	але навряд чи знайдуть
+anything useful there.	там щось корисне.
+Where's the hideout?	Де схованка?
+may I help you?	чим можу допомогти?
+Hahaha! I'm sorry, but	Ха-ха-ха! Вибач, але
+I won. I guess I still got it!	я виграв. Ще не розучився!
+I need	Мені потрібно
+^0000ffWeii arr prowd Z G gna^000000	^0000ffWeii arr prowd Z G gna^000000
+^0000ffAynoen hwo sspotp uys^000000	^0000ffAynoen hwo sspotp uys^000000
+^0000ffwlil eb kckide on htier ssa!^000000	^0000ffwlil eb kckide on htier ssa!^000000
+Please hurry!	Будь ласка, поквапся!
+Etner sspawrod.^000000	Etner sspawrod.^000000
+*Creak Creak*	*Рип-рип*
+Huh? This talking slab	Га? Ця плита, що говорить,
+thing isn't working now.	тепер не працює.
+Hello? What happened to you?	Агов? Що з тобою сталося?
+Hey! Talk to me, will you?	Гей! Поговори зі мною, га?
+The big guns were	Важка артилерія мала
+supposed to come out!	вийти!
+Why aren't we invisible	Чому ми більше не
+anymore? What happened?	невидимі? Що сталося?
+You pushed the button	Ти натиснув кнопку,
+to turn off the invisibility,	що вимикає невидимість,
+meow! Did you really have	няв! Тобі справді треба
+to ask?! It's your fault!	було питати?! Це твоя провина!
+Argh! I should never	Ар-р-р! Не слід було
+have trusted that fool!	довіряти тому дурневі!
+So... Z Gang...	Отже... банда Z...
+And cat. It's time	І кіт. Час
+to turn you in.	здати вас.
+I... I can't accept	Я... я не можу визнати
+our defeat! The Z Gang	нашої поразки! Банду Z
+won't go down so easily!	так легко не здолати!
+Come forth, my demon	З'явіться, мої демонічні
+spawn minions of doom!	прислужники загибелі!
+they're coming.	вони йдуть.
+We surrender. Argh, but	Ми здаємося. Ар-р-р, а ми ж
+we were so close to	були так близько до
+conquering the world!	завоювання світу!
+Now if you'll just	Тепер, якщо ти просто
+hand over the Book	віддаси Книгу
+of Forbidden Mystery...	Забороненої таємниці...
+Louis, meow!	Луї, няв!
+Don't do it!	Не роби цього!
+Let's just surrender,	Просто здамося,
+Louis. It looks like	Луї. Схоже,
+the Z Gang is finished.	банді Z кінець.
+Anyway, the Rogue Guild	Хай там як, Гільдія розбійників
+is on its way to come get	уже йде, щоб забрати
+you guys. You won't be able	вас. Цього разу вам
+to escape this time.	не втекти.
+Fine, take the stupid	Гаразд, бери цю дурну
+ol' book. I couldn't	стару книжку. Я однаково
+use it that good anyway.	не вмів нею добре користуватися.
+Catfoii, would you	Катфой, чи не
+lead this adventurer guy	проведеш цього шукача пригод
+to the exit? I can't bear	до виходу? Не можу
+to look at the face that's	дивитися на обличчя, що
+caused my tragic downfall...	спричинило мій трагічний крах...
+Fine, meow.	Гаразд, няв.
+But how did we lose?!	Але як ми програли?!
+for me to go back home.	мені повернутися додому.
+^FF000020 Mementos^000000,	^FF000020 Mementos^000000,
+^FF00002 Pearls^000000, and	^FF00002 Pearls^000000, and
+business further. Got it?	справами далі. Зрозумів?
+So did you bring	То ти приніс
+What are you still doing	Що ти досі тут
+here? Shouldn't you be	робиш? Хіба тобі не слід
+Whoa, don't get so close!	Ого, не підходь так близько!
+I... I see.	Я... зрозуміло.
+Oh, it's you again.	О, знову ти.
+If you're so worried	Якщо ти так хвилюєшся
+about a curse, why don't	через прокляття, чому б не
+you leave that jewel with me?	залишити той самоцвіт мені?
+Don't worry, I'll make sure	Не хвилюйся, я обов'язково
+to compensate you for it.	компенсую тобі його.
+I'd rather keep it to myself,	Я краще залишу його собі,
+rather than risk it messing	ніж ризикувати, що він
+around with other people.	нашкодить іншим людям.
+I know my will's tough enough	Я знаю, що моєї волі досить,
+to resist its curse, you know,	щоб опиратися його прокляттю, знаєш,
+if it actually exists.	якщо воно справді існує.
+How did your comrades die?	Як загинули твої товариші?
+The Cobolds killed them!	Їх убили Kobold!
+I was too weak to protect	Я був надто слабким, щоб захистити
+my comrades. Too weak...	своїх товаришів. Надто слабким...
+When I came back to my	Коли я повернувся до
