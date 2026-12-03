@@ -96357,3 +96357,303 @@ you in the dark, but it was	вас у невіданні, але це було
 essential to the plan. We	необхідно для плану. Ми
 couldn't have done it without	не впоралися б без
 your help. Please take this	вашої допомоги. Будь ласка, візьміть це
+reward with our sincere thanks.	нагороду з нашою щирою подякою.
+We're having too many	Останнім часом у нас забагато
+cases involving spies	справ зі шпигунами
+like Vitre lately. This	на кшталт Вітре. Це
+might be a sign that	може бути ознакою того, що
+Arunafeltz is planning	Arunafeltz планує
+to move against us...	виступити проти нас...
+personnel can enter	персонал може входити до
+this prison. You need	цієї в'язниці. Тобі потрібна
+a permit if you want	перепустка, якщо хочеш
+to be able to enter.	увійти.
+What? You want to meet	Що? Ти хочеш побачити
+the prisoner? I'm sorry,	в'язня? Вибач,
+but he's not allowed to	але йому не дозволено
+see anyone since he was	ні з ким бачитися, бо його
+arrested on suspicion	заарештували за підозрою
+of espionage.	в шпигунстві.
+Huh. You're awfully	Гм. Ти страшенно
+persistent. Alright,	наполегливий. Гаразд,
+if you can do me a favor,	якщо зробиш мені послугу,
+I'll let you in. Bring me	я тебе пущу. Принеси мені
+1 dish of ^FF0000Fried Monkey Tails^000000	1 страву ^FF0000Fried Monkey Tails^000000
+Of course, I can only let	Звісно, я можу лише впустити
+you inside. Whether they'll	тебе всередину. Чи дозволять тобі
+actually let you meet the	справді зустрітися з
+prisoner is another matter.	в'язнем — інше питання.
+So do we have a deal?	То домовилися?
+Ah, that's the stuff!	А, ось воно!
+Thanks for the Fried	Дякую за Fried
+Monkey Tails~ Alright,	Monkey Tails~ Гаразд,
+go talk to ^FF0000Sir Krieg^000000 in	іди поговори з ^FF0000паном Крігом^000000 у
+Morroc Castle. Get his	Замку Morroc. Отримай його
+approval, and I'll let you in.	дозвіл, і я тебе пущу.
+Bring me a plate of	Принеси мені тарілку
+^FF0000Fried Monkey Tails^000000.	^FF0000Fried Monkey Tails^000000.
+Do it, or I won't help	Зроби це, інакше я тобі
+you out. I mean, I know	не допоможу. Тобто я знаю,
+you mean well, but I'm	що ти маєш добрі наміри, але я
+risking my job here...	ризикую тут роботою...
+You didn't get approval	Ти ще не отримав дозволу
+from Sir Krieg yet? You'd	від пана Кріга? Краще
+better do it, or there's no	отримай, інакше немає
+point in entering this prison.	сенсу заходити до цієї в'язниці.
+You can't just sneak around	Тут не можна просто так
+inside this place, you know?	никати, знаєш?
+Did you really get	Ти справді отримав
+Sir Krieg's approval?	дозвіл пана Кріга?
+Alright, you may enter now.	Гаразд, тепер можеш увійти.
+Do you want to enter?	Хочеш увійти?
+Be careful when you talk	Будь обережний, коли говоритимеш
+to that guy: he's a smooth	з тим типом: він спритний
+talker, and almost charmed	балакун і мало не
+a lot of the guards into	вмовив багатьох вартових
+letting him go free.	його відпустити.
+If you're not mentally	Якщо ти морально не
+prepared, then it's not	готовий, то краще
+a good idea to talk	не говорити
+to the prisoner.	з в'язнем.
+Argh, I'm in trouble.	Ар-р, у мене проблеми.
+The prisoner escaped.	В'язень утік.
+How could I let this...	Як я міг допустити...
+happen?! Damn, I need to	щоб таке сталося?! Чорт, треба
+report this to Mr. Krieg	доповісти про це пану Крігу
+What a relief! They	Яке полегшення! Вони
+really set it up so that	справді влаштували так, щоб
+the prisoner could escape?	в'язень зміг утекти?
+Well, I thought I was going	Ну, я думав, що мене
+to get fired for all that.	звільнять за все це.
+I'm in charge of public	Я відповідаю за громадську
+security here in Morroc.	безпеку тут, у Morroc.
+Lately, there have been	Останнім часом стало
+more incidents disturbing	більше випадків порушення
+the public peace and	громадського спокою й
+many unsettling rumors...	багато тривожних чуток...
+Hello, adventurer.	Вітаю, шукачу пригод.
+I'd like to see a prisoner, Mr. Vitre.	Я хотів би побачити в'язня, пана Вітре.
+Vitre? I'm sorry, but	Вітре? Вибач, але
+I can't approve of that.	я не можу цього дозволити.
+I'd allow visitors for normal	Я дозволяю відвідини звичайних
+prisoners, but not for people	в'язнів, але не тих,
+suspected of espionage.	кого підозрюють у шпигунстві.
+That's why he's in jail.	Саме тому він у в'язниці.
+If I knew you personally,	Якби я знав тебе особисто
+or if someone I trust can	або хтось, кому я довіряю,
+vouch for you, then I'd	поручився за тебе, я б
+reconsider letting you	передумав і дозволив тобі
+meet Vitre. Otherwise,	зустрітися з Вітре. Інакше
+I just can't do it.	я просто не можу.
+Here's a letter from Lasda.	Ось лист від Ласди.
+Lasda? Now there's a	Ласда? Ось людина,
+man I hold in high regard.	яку я дуже поважаю.
+Please let me read what	Дай-но прочитаю, що
+he has to say. Hmmm...	він пише. Гм-м-м...
+Alright, I'll let you visit	Гаразд, я дозволю тобі відвідати
+Vitre. I'll send a message	Вітре. Я надішлю повідомлення
+to the prison ward so that	наглядачеві в'язниці, щоб
+he'll let you talk to him.	він дозволив тобі з ним поговорити.
+Hmm... This is almost too	Гм... Мені майже надто
+difficult for me to handle.	важко з цим упоратися.
+I understand that you were	Я розумію, що ти
+instrumental in solving a	зіграв ключову роль у розв'язанні
+problem regarding public	проблеми з громадською
+safety. I'd just like to thank	безпекою. Я лише хочу подякувати
+you, and apologize for any	тобі й вибачитися за будь-які
+trouble I might have caused.	клопоти, яких я міг завдати.
+Damn, what should I do?	Чорт, що ж мені робити?
+Hm? I'm Vitre Bizlita.	Гм? Я Вітре Бізліта.
+As you can see, I'm not in	Як бачиш, я не в
+any real position to help	тому становищі, щоб допомагати
+you. Still, did you want	тобі. Утім, ти хотів
+to ask me something?	щось у мене спитати?
+I'm here on behalf of Mr. Lasda.	Я тут від імені пана Ласди.
+It's nice to	Приємно
+receive visitors.	мати відвідувачів.
+Jail can be lonely....	У в'язниці буває самотньо....
+Oh, good. Lasda finally	О, добре. Ласда нарешті
+got my letter, eh? I don't	отримав мого листа, га? Я не
+know what the hell's going	знаю, що в біса
+on. I mean, all I remember	відбувається. Тобто я пам'ятаю лише,
+is that these strange men	що прийшли якісь дивні люди
+came and brought me here.	й привели мене сюди.
+I... I don't think	Я... Не думаю,
+they'll let me out	що мене звідси
+of here. I mean, they	випустять. Тобто вони
+jailed me and there's no	посадили мене, хоча немає
+proof I did anything wrong.	доказів, що я зробив щось погане.
+My life is in danger as	Моє життя в небезпеці, поки
+long as I'm here, so I have	я тут, тож мені треба
+to get out as soon as I can.	вибратися якнайшвидше.
+Luckily, I figured out that	На щастя, я збагнув, що
+I can open these doors if	можу відчинити ці двері, якщо
+I just had 2 things.	матиму лише 2 речі.
+I just need a ^FF0000Megaphone^000000	Мені потрібні лише ^FF0000Megaphone^000000
+and a ^FF0000Violin^000000. Luckily, they're	і ^FF0000Violin^000000. На щастя, це
+pretty mundane objects, so no	досить буденні речі, тож ніхто
+one would suspect anything if	нічого не запідозрить, якщо
+you brought them here. Um...	ти принесеш їх сюди. Е-е...
+You will help me, won't you?	Ти ж мені допоможеш, правда?
+I understand if you have any	Розумію, якщо в тебе є
+doubts about my innocence.	сумніви щодо моєї невинуватості.
+But think about it: wouldn't	Але подумай: хіба тобі не
+you want to see what I do	хочеться побачити, що я зроблю
+with a Megaphone and Violin?	з Megaphone і Violin?
+Sounds pretty cool, huh?	Звучить круто, так?
+^3355FFYou can hear someone	^3355FFТи чуєш, як хтось
+mumbling from the cell	бурмоче в камері
+next to Vitre's.^000000	поруч із камерою Вітре.^000000
+I wonder how the lady	Цікаво, як там зараз пані
+in the Dancer Job Change	з місця зміни професії
+place is doing by now...	на Dancer...
+Didn't you bring the	Ти не приніс
+The longer I sit here,	Що довше я тут сиджу,
+the more likely it is	то імовірніше,
+that they'll kill me!	що мене вб'ють!
+You brought me a	Ти приніс мені
+Perfect! Now, step aside	Чудово! А тепер відійди
+Can't have you getting hurt.	Не хочу, щоб ти постраждав.
+^3355FFVitre drew in a deep	^3355FFВітре глибоко
+breath, and then smashed	вдихнув, а тоді вдарив
+the steel bars of his cell	по сталевих ґратах камери
+with the Violin. Surprisingly,	скрипкою. Напрочуд,
+the door swings open with	двері відчиняються з
+a very loud noise.^000000	дуже гучним звуком.^000000
+Heh! That was a little	Хе! Це було трохи
+harder than I thought,	важче, ніж я думав,
+but it looks like I'm free~	але, схоже, я вільний~
+Alright, let's get a move on.	Гаразд, рушаймо.
+What?! What's this noise?!	Що?! Що це за шум?!
+Hey! How did you	Гей! Як ти
+get out of your cell?!	вибрався з камери?!
+Get back in there, NOW!	Повертайся туди, НЕГАЙНО!
+If you were me, would	Якби ти був на моєму місці,
+you go back in your cell	ти повернувся б у камеру
+just because someone's	лише тому, що хтось
+yelling at you? Forget it~	на тебе кричить? Забудь~
+^3355FFVitre raised the Megaphone	^3355FFВітре підніс Megaphone
+to his mouth, and drew in	до рота й знову глибоко
+another deep breath.^000000	вдихнув.^000000
+Oh Lord...!	О Господи...!
+M-my ears...	М-мої вуха...
+Didn't you bring	Ти не приніс
+a Megaphone and	Megaphone і
+a Violin? Please	Violin? Будь ласка,
+hurry, I don't have	поквапся, у мене небагато
+much time left!	часу!
+Where I can find that Megaphone?	Де я можу знайти той Megaphone?
+Huh? Why would you	Га? Навіщо тобі
+want to know that?	це знати?
+I really need one!	Мені дуже треба!
+Uh, you can get one from	Е-е, можна дістати в
+that Dancer Job Change	місці зміни професії на Dancer
+place in Comodo. They're	в Comodo. Їх
+really hard to get, though,	дуже важко дістати,
+if not impossible. Knock	якщо взагалі можливо. Ну,
+yourself out, buddy.	бажаю успіху, друже.
+Nobody knows what	Ніхто не знає, що
+will happen tomorrow.	буде завтра.
+I mean, this is a world of	Тобто цей світ сповнений
+miracles and tragedies.	див і трагедій.
+Death, or real love...	Смерть чи справжнє кохання...
+You will never know what will happen.	Ніколи не знаєш, що станеться.
+Keep up the good work,	Так тримати,
+everyone! There's only	усі! Лишилося лише
+a few days left until the	кілька днів до
+big performance! Hey...	великого виступу! Гей...
+You! Can't you do it right?	Ти! Хіба не можеш правильно?
+Turn your waist quicker!	Крути стегнами швидше!
+Hey, who are you?	Гей, хто ти?
+We already have enough	У нас і так
+problems with too many	проблем із забагатьма
+pervs ogling the Dancers.	збоченцями, що витріщаються на танцівниць.
+I'd prefer it if you didn't	Я волів би, щоб ти не
+come to watch us practice.	приходив дивитися наші репетиції.
+I want a Megaphone.	Я хочу Megaphone.
+Eeek...	Ой...
+watch us dance, come to	подивитися, як ми танцюємо, приходь
+the show and buy a ticket.	на виступ і купи квиток.
+Watching for free isn't	Дивитися безкоштовно — не
+exactly supporting the arts.	надто підтримувати мистецтво.
+You want a Megaphone?	Хочеш Megaphone?
+Well, I'm sorry, but it's	Що ж, вибач, але це
+not just something I can	не те, що я можу
+lend to anybody. Then again	позичити кому завгодно. Утім,
+it's not like you can find one	його й більше ніде
+anywhere else, either.	не знайдеш.
+Please! I'll do anything!	Будь ласка! Я зроблю що завгодно!
+Later.	Пізніше.
+I can't help you.	Я не можу вам допомогти.
+Anything, huh?	Що завгодно, кажеш?
+Well, you just said	Що ж, ти щойно сказав
+the magic word. Listen	чарівне слово. Слухай
+carefully to what I want	уважно, що я хочу,
+you to do for me.	щоб ти для мене зробив.
+Reconsider	Передумати
+First, I want a little	Спершу я хочу трохи
+cash. Consider it a rental	грошей. Вважай це платою за
+fee. 500,000 zeny should be	оренду. 500,000 zeny має
+just about enough. Then,	якраз вистачити. Потім
+I want you to do me a favor.	я хочу, щоб ти зробив мені послугу.
+The Schwaltzvalt Republic	Республіка Schwaltzvalt
+requested me to send some	попросила мене надіслати кількох
+Dancers for some party, but	танцівниць на якусь вечірку, але
+I don't have enough guards	в мене бракує охоронців,
+to protect them on their	щоб захищати їх
+way over there.	дорогою туди.
+If you act as bodyguard	Якщо будеш охоронцем
+to my Dancers on the way	моїх танцівниць дорогою
+to the Schwaltzvalt Republic,	до Республіки Schwaltzvalt,
+I'll lend you my Megaphone	я позичу тобі свій Megaphone,
+once you come back. So...	коли повернешся. Отже...
+Like a ripoff.	Схоже на здирство.
+Okay, the Dancers are	Гаразд, танцівниці
+waiting are the entrance,	чекають біля входу,
+so bring them over to the	тож доправ їх до
+Schwaltzvalt Republic as	Республіки Schwaltzvalt,
+soon as you're ready.	щойно будеш готовий.
+So... I guess you	Отже... Схоже, тобі
+didn't need that	не так уже й потрібен
+Megaphone as	був той
+badly as I thought.	Megaphone, як я думав.
+Alright, take your	Гаразд, не поспішай.
+time. I'm in no rush.	Я нікуди не поспішаю.
+escorting the Dancers to	супроводжувати танцівниць до
+the Schwaltvalt Republic	Республіки Schwaltvalt
+already? Get a move on~	уже? Ворушися~
+Thanks for all your	Дякую за всю
+hard work. The Dancers	твою важку працю. Танцівниці
+told me that you did a good	сказали мені, що ти добре
+job escorting them. Now...	впорався з охороною. Тепер...
+Do you have the money?	У тебе є гроші?
+What's this? Hmm...	Що це? Гм...
+I think you made a mistake.	Здається, ти помилився.
+This isn't enough money.	Цього не вистачає.
+Remember, 500,000 zeny~	Пам'ятай, 500,000 zeny~
+Perfect. Well, here's	Чудово. Що ж, ось
+your Megaphone. Thanks	твій Megaphone. Дякую
+for everything, and I'll see	за все, і ще
+you around, adventurer~	побачимося, шукачу пригод~
+I can't have you breaking	Я не можу дозволити тобі порушувати
+your promises, so I won't	обіцянки, тож не
+give you the Megaphone	віддам тобі Megaphone,
+until you pay me the	доки не заплатиш мені
+500,000 zeny that you	500,000 zeny, як
+said that you would.	ти й обіцяв.
+Thanks for escorting	Дякую, що супроводив
+my Dancers over to the	моїх танцівниць до
+Anything I can help	Чим можу тобі
+you with today?	сьогодні допомогти?
+I'd like another Megaphone.	Я хотів би ще один Megaphone.
+Well, I guess I can let	Що ж, гадаю, можу дати
+you have another one if	тобі ще один, якщо
+you pay me 500,000 zeny.	заплатиш мені 500,000 zeny.
+You sure you want to pay	Ти певен, що хочеш заплатити
+the money for a Megaphone?	гроші за Megaphone?
+I'm sorry, but this	Вибач, але цього
+isn't enough money for	не вистачить на
+a Megaphone. Be sure	Megaphone. Не забудь
+to bring me 500,000 zeny.	принести мені 500,000 zeny.
+Here you are. The fact is...	Ось, тримай. Річ у тім...
+These Megaphones are	Ці Megaphone
