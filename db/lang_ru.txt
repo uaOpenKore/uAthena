@@ -96357,3 +96357,303 @@ you in the dark, but it was	вас в неведении, но это было
 essential to the plan. We	необходимо для плана. Мы
 couldn't have done it without	не справились бы без
 your help. Please take this	вашей помощи. Пожалуйста, возьмите это
+reward with our sincere thanks.	награду с нашей искренней благодарностью.
+We're having too many	В последнее время у нас слишком много
+cases involving spies	дел со шпионами
+like Vitre lately. This	вроде Витре. Это
+might be a sign that	может быть признаком того, что
+Arunafeltz is planning	Arunafeltz планирует
+to move against us...	выступить против нас...
+personnel can enter	персонал может входить в
+this prison. You need	эту тюрьму. Тебе нужен
+a permit if you want	пропуск, если хочешь
+to be able to enter.	войти.
+What? You want to meet	Что? Ты хочешь увидеть
+the prisoner? I'm sorry,	заключённого? Извини,
+but he's not allowed to	но ему не разрешено
+see anyone since he was	ни с кем видеться, потому что его
+arrested on suspicion	арестовали по подозрению
+of espionage.	в шпионаже.
+Huh. You're awfully	Хм. Ты ужасно
+persistent. Alright,	настойчив. Ладно,
+if you can do me a favor,	если сделаешь мне одолжение,
+I'll let you in. Bring me	я тебя пущу. Принеси мне
+1 dish of ^FF0000Fried Monkey Tails^000000	1 блюдо ^FF0000Fried Monkey Tails^000000
+Of course, I can only let	Конечно, я могу лишь впустить
+you inside. Whether they'll	тебя внутрь. Позволят ли тебе
+actually let you meet the	правда встретиться с
+prisoner is another matter.	заключённым — другой вопрос.
+So do we have a deal?	Так договорились?
+Ah, that's the stuff!	А, вот оно!
+Thanks for the Fried	Спасибо за Fried
+Monkey Tails~ Alright,	Monkey Tails~ Ладно,
+go talk to ^FF0000Sir Krieg^000000 in	иди поговори с ^FF0000господином Кригом^000000 в
+Morroc Castle. Get his	Замке Morroc. Получи его
+approval, and I'll let you in.	разрешение, и я тебя пущу.
+Bring me a plate of	Принеси мне тарелку
+^FF0000Fried Monkey Tails^000000.	^FF0000Fried Monkey Tails^000000.
+Do it, or I won't help	Сделай это, иначе я тебе
+you out. I mean, I know	не помогу. То есть я знаю,
+you mean well, but I'm	что у тебя добрые намерения, но я
+risking my job here...	рискую здесь работой...
+You didn't get approval	Ты ещё не получил разрешения
+from Sir Krieg yet? You'd	от господина Крига? Лучше
+better do it, or there's no	получи, иначе нет
+point in entering this prison.	смысла заходить в эту тюрьму.
+You can't just sneak around	Здесь нельзя просто так
+inside this place, you know?	шастать, знаешь?
+Did you really get	Ты правда получил
+Sir Krieg's approval?	разрешение господина Крига?
+Alright, you may enter now.	Ладно, теперь можешь войти.
+Do you want to enter?	Хочешь войти?
+Be careful when you talk	Будь осторожен, когда будешь говорить
+to that guy: he's a smooth	с тем типом: он ловкий
+talker, and almost charmed	болтун и чуть не
+a lot of the guards into	уговорил многих стражников
+letting him go free.	его отпустить.
+If you're not mentally	Если ты морально не
+prepared, then it's not	готов, то лучше
+a good idea to talk	не разговаривать
+to the prisoner.	с заключённым.
+Argh, I'm in trouble.	Ар-р, у меня проблемы.
+The prisoner escaped.	Заключённый сбежал.
+How could I let this...	Как я мог допустить...
+happen?! Damn, I need to	чтобы такое случилось?! Чёрт, нужно
+report this to Mr. Krieg	доложить об этом господину Кригу
+What a relief! They	Какое облегчение! Они
+really set it up so that	правда устроили так, чтобы
+the prisoner could escape?	заключённый смог сбежать?
+Well, I thought I was going	Ну, я думал, что меня
+to get fired for all that.	уволят за всё это.
+I'm in charge of public	Я отвечаю за общественную
+security here in Morroc.	безопасность здесь, в Morroc.
+Lately, there have been	В последнее время стало
+more incidents disturbing	больше случаев нарушения
+the public peace and	общественного порядка и
+many unsettling rumors...	много тревожных слухов...
+Hello, adventurer.	Приветствую, искатель приключений.
+I'd like to see a prisoner, Mr. Vitre.	Я хотел бы увидеть заключённого, господина Витре.
+Vitre? I'm sorry, but	Витре? Извини, но
+I can't approve of that.	я не могу этого разрешить.
+I'd allow visitors for normal	Я разрешаю посещения обычных
+prisoners, but not for people	заключённых, но не тех,
+suspected of espionage.	кого подозревают в шпионаже.
+That's why he's in jail.	Именно поэтому он в тюрьме.
+If I knew you personally,	Если бы я знал тебя лично
+or if someone I trust can	или кто-то, кому я доверяю,
+vouch for you, then I'd	поручился за тебя, я бы
+reconsider letting you	передумал и позволил тебе
+meet Vitre. Otherwise,	встретиться с Витре. Иначе
+I just can't do it.	я просто не могу.
+Here's a letter from Lasda.	Вот письмо от Ласды.
+Lasda? Now there's a	Ласда? Вот человек,
+man I hold in high regard.	которого я очень уважаю.
+Please let me read what	Дай-ка прочитаю, что
+he has to say. Hmmm...	он пишет. Хм-м-м...
+Alright, I'll let you visit	Ладно, я позволю тебе навестить
+Vitre. I'll send a message	Витре. Я отправлю сообщение
+to the prison ward so that	надзирателю тюрьмы, чтобы
+he'll let you talk to him.	он позволил тебе с ним поговорить.
+Hmm... This is almost too	Хм... Мне почти слишком
+difficult for me to handle.	трудно с этим справиться.
+I understand that you were	Я понимаю, что ты
+instrumental in solving a	сыграл ключевую роль в решении
+problem regarding public	проблемы с общественной
+safety. I'd just like to thank	безопасностью. Я лишь хочу поблагодарить
+you, and apologize for any	тебя и извиниться за любые
+trouble I might have caused.	хлопоты, которые я мог доставить.
+Damn, what should I do?	Чёрт, что же мне делать?
+Hm? I'm Vitre Bizlita.	Хм? Я Витре Бизлита.
+As you can see, I'm not in	Как видишь, я не в
+any real position to help	том положении, чтобы помогать
+you. Still, did you want	тебе. Впрочем, ты хотел
+to ask me something?	что-то у меня спросить?
+I'm here on behalf of Mr. Lasda.	Я здесь от имени господина Ласды.
+It's nice to	Приятно
+receive visitors.	принимать посетителей.
+Jail can be lonely....	В тюрьме бывает одиноко....
+Oh, good. Lasda finally	О, хорошо. Ласда наконец
+got my letter, eh? I don't	получил моё письмо, а? Я не
+know what the hell's going	знаю, что, чёрт возьми,
+on. I mean, all I remember	происходит. То есть я помню лишь,
+is that these strange men	что пришли какие-то странные люди
+came and brought me here.	и привели меня сюда.
+I... I don't think	Я... Не думаю,
+they'll let me out	что меня отсюда
+of here. I mean, they	выпустят. То есть они
+jailed me and there's no	посадили меня, хотя нет
+proof I did anything wrong.	доказательств, что я сделал что-то плохое.
+My life is in danger as	Моя жизнь в опасности, пока
+long as I'm here, so I have	я здесь, так что мне нужно
+to get out as soon as I can.	выбраться как можно скорее.
+Luckily, I figured out that	К счастью, я понял, что
+I can open these doors if	могу открыть эту дверь, если
+I just had 2 things.	будут лишь 2 вещи.
+I just need a ^FF0000Megaphone^000000	Мне нужны лишь ^FF0000Megaphone^000000
+and a ^FF0000Violin^000000. Luckily, they're	и ^FF0000Violin^000000. К счастью, это
+pretty mundane objects, so no	довольно обыденные вещи, так что никто
+one would suspect anything if	ничего не заподозрит, если
+you brought them here. Um...	ты принесёшь их сюда. Э-э...
+You will help me, won't you?	Ты ведь мне поможешь, правда?
+I understand if you have any	Понимаю, если у тебя есть
+doubts about my innocence.	сомнения в моей невиновности.
+But think about it: wouldn't	Но подумай: разве тебе не
+you want to see what I do	хочется увидеть, что я сделаю
+with a Megaphone and Violin?	с Megaphone и Violin?
+Sounds pretty cool, huh?	Звучит круто, да?
+^3355FFYou can hear someone	^3355FFТы слышишь, как кто-то
+mumbling from the cell	бормочет в камере
+next to Vitre's.^000000	рядом с камерой Витре.^000000
+I wonder how the lady	Интересно, как там сейчас дама
+in the Dancer Job Change	с места смены профессии
+place is doing by now...	на Dancer...
+Didn't you bring the	Ты не принёс
+The longer I sit here,	Чем дольше я здесь сижу,
+the more likely it is	тем вероятнее,
+that they'll kill me!	что меня убьют!
+You brought me a	Ты принёс мне
+Perfect! Now, step aside	Отлично! А теперь отойди
+Can't have you getting hurt.	Не хочу, чтобы ты пострадал.
+^3355FFVitre drew in a deep	^3355FFВитре глубоко
+breath, and then smashed	вдохнул, а потом ударил
+the steel bars of his cell	по стальным решёткам камеры
+with the Violin. Surprisingly,	скрипкой. На удивление,
+the door swings open with	дверь открывается с
+a very loud noise.^000000	очень громким звуком.^000000
+Heh! That was a little	Хе! Это было немного
+harder than I thought,	тяжелее, чем я думал,
+but it looks like I'm free~	но, похоже, я свободен~
+Alright, let's get a move on.	Ладно, двигаем.
+What?! What's this noise?!	Что?! Что это за шум?!
+Hey! How did you	Эй! Как ты
+get out of your cell?!	выбрался из камеры?!
+Get back in there, NOW!	Возвращайся туда, НЕМЕДЛЕННО!
+If you were me, would	Если бы ты был на моём месте,
+you go back in your cell	ты вернулся бы в камеру
+just because someone's	лишь потому, что кто-то
+yelling at you? Forget it~	на тебя кричит? Забудь~
+^3355FFVitre raised the Megaphone	^3355FFВитре поднёс Megaphone
+to his mouth, and drew in	ко рту и снова глубоко
+another deep breath.^000000	вдохнул.^000000
+Oh Lord...!	О Господи...!
+M-my ears...	М-мои уши...
+Didn't you bring	Ты не принёс
+a Megaphone and	Megaphone и
+a Violin? Please	Violin? Пожалуйста,
+hurry, I don't have	поторопись, у меня немного
+much time left!	времени!
+Where I can find that Megaphone?	Где я могу найти тот Megaphone?
+Huh? Why would you	А? Зачем тебе
+want to know that?	это знать?
+I really need one!	Мне очень нужно!
+Uh, you can get one from	Э-э, можно достать в
+that Dancer Job Change	месте смены профессии на Dancer
+place in Comodo. They're	в Comodo. Их
+really hard to get, though,	очень трудно достать,
+if not impossible. Knock	если вообще возможно. Ну,
+yourself out, buddy.	желаю удачи, приятель.
+Nobody knows what	Никто не знает, что
+will happen tomorrow.	будет завтра.
+I mean, this is a world of	То есть этот мир полон
+miracles and tragedies.	чудес и трагедий.
+Death, or real love...	Смерть или настоящая любовь...
+You will never know what will happen.	Никогда не знаешь, что случится.
+Keep up the good work,	Так держать,
+everyone! There's only	все! Осталось всего
+a few days left until the	несколько дней до
+big performance! Hey...	большого выступления! Эй...
+You! Can't you do it right?	Ты! Разве не можешь правильно?
+Turn your waist quicker!	Крути бёдрами быстрее!
+Hey, who are you?	Эй, кто ты?
+We already have enough	У нас и так
+problems with too many	проблем со слишком многими
+pervs ogling the Dancers.	извращенцами, что пялятся на танцовщиц.
+I'd prefer it if you didn't	Я бы предпочёл, чтобы ты не
+come to watch us practice.	приходил смотреть наши репетиции.
+I want a Megaphone.	Я хочу Megaphone.
+Eeek...	Ой...
+watch us dance, come to	посмотреть, как мы танцуем, приходи
+the show and buy a ticket.	на выступление и купи билет.
+Watching for free isn't	Смотреть бесплатно — не
+exactly supporting the arts.	очень-то поддерживать искусство.
+You want a Megaphone?	Хочешь Megaphone?
+Well, I'm sorry, but it's	Что ж, извини, но это
+not just something I can	не то, что я могу
+lend to anybody. Then again	одолжить кому угодно. Впрочем,
+it's not like you can find one	его и больше нигде
+anywhere else, either.	не найдёшь.
+Please! I'll do anything!	Пожалуйста! Я сделаю что угодно!
+Later.	Позже.
+I can't help you.	Я не могу вам помочь.
+Anything, huh?	Что угодно, говоришь?
+Well, you just said	Что ж, ты только что сказал
+the magic word. Listen	волшебное слово. Слушай
+carefully to what I want	внимательно, что я хочу,
+you to do for me.	чтобы ты для меня сделал.
+Reconsider	Передумать
+First, I want a little	Сначала я хочу немного
+cash. Consider it a rental	денег. Считай это платой за
+fee. 500,000 zeny should be	аренду. 500,000 zeny должно
+just about enough. Then,	как раз хватить. Потом
+I want you to do me a favor.	я хочу, чтобы ты оказал мне услугу.
+The Schwaltzvalt Republic	Республика Schwaltzvalt
+requested me to send some	попросила меня прислать нескольких
+Dancers for some party, but	танцовщиц на какую-то вечеринку, но
+I don't have enough guards	у меня не хватает охранников,
+to protect them on their	чтобы защищать их
+way over there.	по дороге туда.
+If you act as bodyguard	Если будешь охранником
+to my Dancers on the way	моих танцовщиц по дороге
+to the Schwaltzvalt Republic,	в Республику Schwaltzvalt,
+I'll lend you my Megaphone	я одолжу тебе свой Megaphone,
+once you come back. So...	когда вернёшься. Итак...
+Like a ripoff.	Похоже на грабёж.
+Okay, the Dancers are	Ладно, танцовщицы
+waiting are the entrance,	ждут у входа,
+so bring them over to the	так что доставь их в
+Schwaltzvalt Republic as	Республику Schwaltzvalt,
+soon as you're ready.	как только будешь готов.
+So... I guess you	Итак... Похоже, тебе
+didn't need that	не так уж и нужен
+Megaphone as	был тот
+badly as I thought.	Megaphone, как я думал.
+Alright, take your	Ладно, не торопись.
+time. I'm in no rush.	Я никуда не спешу.
+escorting the Dancers to	сопровождать танцовщиц в
+the Schwaltvalt Republic	Республику Schwaltvalt
+already? Get a move on~	уже? Пошевеливайся~
+Thanks for all your	Спасибо за всю
+hard work. The Dancers	твою тяжёлую работу. Танцовщицы
+told me that you did a good	сказали мне, что ты хорошо
+job escorting them. Now...	справился с охраной. Теперь...
+Do you have the money?	У тебя есть деньги?
+What's this? Hmm...	Что это? Хм...
+I think you made a mistake.	Кажется, ты ошибся.
+This isn't enough money.	Этого не хватает.
+Remember, 500,000 zeny~	Помни, 500,000 zeny~
+Perfect. Well, here's	Отлично. Что ж, вот
+your Megaphone. Thanks	твой Megaphone. Спасибо
+for everything, and I'll see	за всё, и ещё
+you around, adventurer~	увидимся, искатель приключений~
+I can't have you breaking	Я не могу позволить тебе нарушать
+your promises, so I won't	обещания, так что не
+give you the Megaphone	отдам тебе Megaphone,
+until you pay me the	пока не заплатишь мне
+500,000 zeny that you	500,000 zeny, как
+said that you would.	ты и обещал.
+Thanks for escorting	Спасибо, что сопроводил
+my Dancers over to the	моих танцовщиц в
+Anything I can help	Чем могу тебе
+you with today?	сегодня помочь?
+I'd like another Megaphone.	Я хотел бы ещё один Megaphone.
+Well, I guess I can let	Что ж, полагаю, могу дать
+you have another one if	тебе ещё один, если
+you pay me 500,000 zeny.	заплатишь мне 500,000 zeny.
+You sure you want to pay	Ты уверен, что хочешь заплатить
+the money for a Megaphone?	деньги за Megaphone?
+I'm sorry, but this	Извини, но этого
+isn't enough money for	не хватит на
+a Megaphone. Be sure	Megaphone. Не забудь
+to bring me 500,000 zeny.	принести мне 500,000 zeny.
+Here you are. The fact is...	Вот, держи. Дело в том...
+These Megaphones are	Эти Megaphone
