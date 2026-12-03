@@ -85356,35 +85356,35 @@ you're from around here.	місцевого.
 Listen, I appreciate your	Слухай, я ціную твою
 concern, but I'm really not	турботу, але мені справді
 comfortable talking to complete	не зручно говорити про свої
-strangers about my problems.	проблеми з геть
-Unless you've got special	незнайомими людьми.
-business here, you're not	Якщо в тебе немає особливої
-allowed to enter this place.	справи, сюди
-We're here to keep the public	не можна заходити.
-peace, and letting anyone	Ми тут охороняємо громадський
-in here will cause trouble.	спокій, а пускати сюди будь-кого —
-I thought I told you	це проблеми.
-that you weren't allowed	Я ж казав тобі,
-to come in here. Why do	що сюди не можна
-you keep coming back?	заходити. Чому ти
-I want to know about the smugglers.	постійно повертаєшся?
-It's fine. Just leave,	Я хочу знати про контрабандистів.
-and don't come back	Нічого. Просто йди
-unless you've got a	й не повертайся,
-really good reason.	якщо не матимеш
-Hey, how'd you find out	справді вагомої причини.
-about the smugglers? Did	Гей, звідки ти дізнався
-word spread around town?	про контрабандистів? Чутки
-Well, I'm sorry, but I can't	пішли містом?
-disclose any details about	Що ж, вибач, але я не можу
-an ongoing investigation.	розголошувати подробиці
-bring me a written order	більше, тобі доведеться
-asking anyone else, so behave.	А, і тобі заборонено
-I don't blame you for	розпитувати будь-кого іншого, тож поводься пристойно.
-being curious, but getting	Я не звинувачую тебе в
-involved when you're not	цікавості, але втручатися,
-supposed to will just cause	коли не слід, —
-trouble. Be careful, got it?	це лише проблеми. Обережно, зрозумів?
+strangers about my problems.	проблеми з геть незнайомими людьми.
+Unless you've got special	Якщо в тебе немає особливої
+business here, you're not	справи, сюди
+allowed to enter this place.	не можна заходити.
+We're here to keep the public	Ми тут охороняємо громадський
+peace, and letting anyone	спокій, а пускати сюди будь-кого —
+in here will cause trouble.	це проблеми.
+I thought I told you	Я ж казав тобі,
+that you weren't allowed	що сюди не можна
+to come in here. Why do	заходити. Чому ти
+you keep coming back?	постійно повертаєшся?
+I want to know about the smugglers.	Я хочу знати про контрабандистів.
+It's fine. Just leave,	Нічого. Просто йди
+and don't come back	й не повертайся,
+unless you've got a	якщо не матимеш
+really good reason.	справді вагомої причини.
+Hey, how'd you find out	Гей, звідки ти дізнався
+about the smugglers? Did	про контрабандистів? Чутки
+word spread around town?	пішли містом?
+Well, I'm sorry, but I can't	Що ж, вибач, але я не можу
+disclose any details about	розголошувати подробиці
+an ongoing investigation.	поточного розслідування.
+bring me a written order	принести мені письмовий наказ
+asking anyone else, so behave.	розпитувати будь-кого іншого, тож поводься пристойно.
+I don't blame you for	Я не звинувачую тебе
+being curious, but getting	за цікавість, але втручатися,
+involved when you're not	коли не слід, —
+supposed to will just cause	це лише
+trouble. Be careful, got it?	проблеми. Обережно, зрозумів?
 Huh, that's weird. You're not	Гм, дивно. Ти навіть не
 even a citizen of Arunafeltz,	громадянин Arunafeltz,
 but somehow you know such	а якось знаєш такого
@@ -85553,3 +85553,7 @@ there, and if that high ranking	сталося, і чи живий ще той
 official from Rune-Midgarts is	високопоставлений урядовець
 still alive. I doubt it, but...	з Rune-Midgarts. Сумніваюся, але...
 The investigators we employ	Слідчі, яких ми наймаємо,
+^9370DBIf you insist on learning	^9370DBЯкщо наполягаєш, щоб дізнатися
+more, then you'd need to	більше, тобі доведеться
+from a higher ranking officer.^000000	від вищого за званням офіцера.^000000
+Oh, and you're prohibited	А, і тобі заборонено
