@@ -1,0 +1,9 @@
+// tmplmes_e2e.py: NPC lines built from pieces, translated through dictionary templates ("...%s...")
+new_zone01.gat,62,113,4	script	TmplProbe	719,{
+	set .@n, 20;
+	mes "If you give me ^FF0000" + .@n + "^000000 of any cards,";
+	mes "Plain line without an entry.";
+	next;
+	select("I have " + .@n + " cards to trade.:No, thanks.");
+	close;
+}
