@@ -91557,3 +91557,303 @@ Guild may have killed the	мог убить
 princes. Just in case, I'm	принцев. На всякий случай я
 going to send a spy. Keep	пошлю шпиона. Держи
 that information secret.	эту информацию в тайне.
+So yes. You didn't learn	Так что да. Ты ничего от нас
+or hear anything from us,	не узнавал и не слышал,
+and you don't know anything	и ничего не знаешь
+about the royal family's curse.	о проклятии королевской семьи.
+From here on, Father Bamph	Отныне отец Бамф
+and I will handle this issue.	и я займёмся этим делом.
+I've never seen Father	Я никогда не видел отца
+Bamph this way before, but	Бамфа таким, но
+I can understand how he feels.	понимаю, что он чувствует.
+As one of the leaders of this	Как один из руководителей этой
+church, he feels responsible	церкви, он чувствует ответственность
+for these princes' deaths.	за смерть этих принцев.
+I'm sure he'll feel	Уверен, через несколько дней
+better in a few days,	ему станет лучше,
+but right now, he's in no	но сейчас он не
+condition to compile the	в состоянии упорядочить
+valuable info that you've	ценную информацию, которую ты
+provided, so I'll do it.	предоставил, так что это сделаю я.
+Personally, I feel that	Лично я считаю, что
+what happened was tragic,	то, что случилось, трагично,
+but it should be avenged.	но за это следует отомстить.
+Perhaps that why I've held	Возможно, поэтому я и держал
+a grudge against Imbullea	зло на Имбуллею
+for all this time. Anyway...	всё это время. Как бы то ни было...
+Although we can't	Хотя мы не можем
+acknowledge it publicly,	признать это публично,
+on behalf of the Prontera	от имени Церкви
+Church, I want to thank	Prontera я хочу поблагодарить
+No one can know light	Никто не познает света,
+without experiencing	не испытав
+darkness. Peace has	тьмы. Мир не имеет
+no meaning until it is	смысла, пока его
+contrasted with chaos.	не противопоставили хаосу.
+Religion becomes even	Религия становится ещё
+more important during times	важнее во времена
+of chaos, and times of need.	хаоса и нужды.
+I must remain calm, especially	Я должен сохранять спокойствие, особенно
+when Father Bamph feels so bad about this whole incident...	когда отцу Бамфу так тяжело из-за всего этого происшествия...
+Please observe	Пожалуйста, соблюдайте
+silence within the	тишину в
+Priest Room. Thank	Комнате жрецов. Спасибо
+you for cooperating.	за сотрудничество.
+head back upstairs?	вернуться наверх?
+and investigate this as	и расследуй это
+thoroughly as you can.	как можно тщательнее.
+There are the bodies	Вот тела
+of the Gaebolg princes	принцев Gaebolg,
+that were killed during	погибших во время
+the exorcism. Please take	экзорцизма. Пожалуйста,
+a look at the body to the left.	осмотрите тело слева.
+Please take a look	Пожалуйста, осмотрите
+at the body to the	тело
+far left, the first prince.	крайнее слева, первого принца.
+That weird mark looked	Та странная отметина похожа
+just like snake scales.	на змеиную чешую.
+Is... Is that the mark left	Это... Это след,
+behind by Jormungand's curse?	оставленный проклятием Ёрмунганда?
+Now, let's examine the	Теперь осмотрим
+body of the second prince,	тело второго принца,
+located in the middle.	что посередине.
+Now we should	Теперь нам следует
+examine the third prince.	осмотреть третьего принца.
+Do you have a ^3131FFYellow	У тебя есть ^3131FFYellow
+Gemstone^000000 and ^3131FFGreen Potion^000000	Gemstone^000000 и ^3131FFGreen Potion^000000
+ready? If so, you should begin	наготове? Если так, начни
+testing on the body of the third prince before the others.	проверку с тела третьего принца, а потом остальных.
+The mark disappeared?	Отметина исчезла?
+Oh, this is just horrible!	О, это просто ужасно!
+That would mean that poison	Это значит, что ядом
+was used to murder the other	воспользовались, чтобы убить других
+princes! I almost... can't...	принцев! Я почти... не могу...
+I... I need some time	Мне... Мне нужно немного времени,
+to recover from the shock	чтобы оправиться от шока
+and to think about all of	и тщательно всё
+this carefully. For now,	обдумать. Пока что
+let's go back upstairs.	вернёмся наверх.
+We've disturbed the	Мы достаточно потревожили
+bodies of these poor	тела этих бедных
+souls enough. We should	душ. Нам следует
+go back upstairs now...	вернуться наверх...
+This is the body of	Это тело
+the king's first son, the	первого сына короля,
+crown prince. Just as it has	кронпринца. Как и
+happened for generations,	бывало поколениями,
+the curse took the life of	проклятие забрало жизнь
+the first born prince...	первенца-принца...
+^3355FFBeneath one of the	^3355FFПод одним из
+prince's sleeves, you	рукавов принца ты
+notice a dark mark. Upon	замечаешь тёмную отметину.
+pulling up the sleeve, you	Подняв рукав, ты
+note that the mark resembles	видишь, что отметина напоминает
+the scales of a serpent.^000000	змеиную чешую.^000000
+^3355FFYou poured a little bit	^3355FFТы налил немного
+of the solution made from	раствора из
+Yellow Gemstone and Green	Yellow Gemstone и Green
+Potion on the mark on the skin.	Potion на отметину на коже.
+You waited a while, but there was no reaction from the solution.^000000	Ты подождал, но раствор никак не отреагировал.^000000
+This is the body of the	Это тело
+second prince. The curse	второго принца. Проклятие
+is only supposed to kill	должно было убивать только
+the firstborn prince, but	первенца-принца, но
+all three princes of this	погибли все три принца этого
+generation were killed...	поколения...
+Despite our great efforts	Несмотря на все наши усилия
+to exorcise this powerful	изгнать это могущественное
+curse, we all failed. Those	проклятие, мы потерпели неудачу. Причастные
+involved have begun to believe	начали верить,
+that Odin may have abandoned us... 	что Один, возможно, нас покинул...
+^3355FFYou examine the body of	^3355FFТы осматриваешь тело
+the second prince and notice	второго принца и замечаешь,
+that the scale marks on his	что чешуйчатые отметины на его
+skin are fainter, and slightly	коже бледнее и немного
+different in color, than the	другого цвета, чем
+marks on the first prince.^000000	отметины на первом принце.^000000
+Father Bamph...!	Отец Бамф...!
+Look, these marks are	Взгляните, эти отметины
+different on the second	на втором принце другие,
+prince than on the first	чем на первом!
+prince! See? They're different	Видите? Они отличаются
+in darkness and coloration.	темнотой и цветом.
+Goodness, you're right!	Боже, ты прав!
+How did we overlook this?	Как мы это упустили?
+Hm, this supports the idea	Хм, это подтверждает мысль,
+that a conspiracy may be	что здесь может быть
+involved. Let's go check	заговор. Пойдём осмотрим
+the body of the third prince.	тело третьего принца.
+^3355FFYou poured a little of the	^3355FFТы налил немного
+solution made from Green	раствора из Green
+Potion and Yellow Gemstone	Potion и Yellow Gemstone
+on the body's scale marks. The	на чешуйчатые отметины на теле.
+scale marks grow fainter and	Отметины бледнеют,
+the solution bubbles on contact. 	а раствор пенится от касания.
+^3355FFYou and Father Bamph	^3355FFТы и отец Бамф
+hurriedly inspect the third	торопливо осматриваете тело третьего
+prince's body and find that the	принца и видите, что
+scale marks on his skin are	чешуйчатые отметины на его коже
+a little darker than the marks	немного темнее отметин
+on the second prince's skin.^000000	на коже второго принца.^000000
+This is very suspicious...	Это очень подозрительно...
+The deaths of the second and	Смерти второго и
+third princes might have been	третьего принцев могли быть
+caused by murder, rather than	вызваны убийством, а не
+the curse. However, what could	проклятием. Однако чем
+possibly be used to kill them?	их могли убить?
+A weapon!	Оружием!
+Poison!	Ядом!
+Hmm... But none of the	Хм... Но ни на одном
+bodies had any wounds	теле не было ран
+or scarring. If that were the	или шрамов. Если бы так
+case, I'm sure the king would	было, уверен, король
+have declared war on someone.	уже кому-нибудь объявил бы войну.
+It couldn't have been a weapon.	Это не могло быть оружие.
+Poison...?	Яд...?
+Oh dear! No one in the	Ох, батюшки! Никто в
+Prontera Church would know	Церкви Prontera не знает
+the first thing about that. But	об этом и самого простого. Но
+maybe poison was used.	возможно, яд всё-таки использовали.
+How can we find out for sure?	Как нам узнать наверняка?
+I say, you go straight to	Говорю вам, идите прямо к
+the experts. Someone in the	специалистам. Кто-то в
+^FF0000Assassin Guild in Morroc^000000	^FF0000Гильдии Assassin в Morroc^000000
+ought to know. I hear they	должен знать. Говорят, они
+can make poison that can kill	могут сделать яд, который убивает
+a man with just one drop!	человека одной каплей!
+Ah, that's a good idea!	А, хорошая мысль!
+Hmm, but first, let's go	Хм, но сначала пойдём
+continue this conversation	продолжим этот разговор
+outside, shall we? I'd prefer	снаружи, хорошо? Не хотел бы
+not to disturb these bodies...	тревожить эти тела...
+^3355FFYou open a bottle of	^3355FFТы откупориваешь бутылку
+Green Potion and insert a	Green Potion и бросаешь туда
+Yellow Gemstone. The gem	Yellow Gemstone. Камень
+quickly dissolves, conveniently	быстро растворяется, образуя
+forming a solution to test for the presense of poison. You pour	раствор для проверки на яд. Ты выливаешь
+it on the prince's scale marks.^000000	его на чешуйчатые отметины принца.^000000
+^3355FF*Pssssssssh*^000000	^3355FF*Пш-ш-ш-ш-ш-ш*^000000
+^3355FFThe solution bubbles	^3355FFРаствор пенится,
+once it touches the skin,	едва касается кожи,
+and the serpent scale marks	а змеиные чешуйчатые отметины
+on the prince's body slowly	на теле принца медленно
+fade until they disappear.^000000	бледнеют, пока не исчезают.^000000
+^3355FFYou'll need to have	^3355FFТебе понадобятся
+a Green Potion and	Green Potion и
+a Yellow Gemstone in	Yellow Gemstone,
+order to test and confirm	чтобы проверить и подтвердить,
+whether poison killed the	убил ли яд
+second and third princes.^000000	второго и третьего принцев.^000000
+^3355FFThe serpent scale marks	^3355FFЗмеиные чешуйчатые отметины
+on this prince's body have	на теле этого принца
+vanished after you applied	исчезли после того, как ты нанёс
+the Green Potion and Yellow	раствор Green Potion и Yellow
+Gemstone solution to the skin.^000000	Gemstone на кожу.^000000
+a poison specialist.	специалист по ядам.
+I'm investigating	Я расследую
+something for the	кое-что для
+Prontera Church,	Церкви Prontera,
+possibly a murder.	возможно, убийство.
+[Assassin Guildsman	[Член Гильдии Assassin
+I will only tell this	Скажу тебе это
+to you one time.	только раз.
+There is an	На 7 часов
+Assassin's Private Pub	от центра Morroc
+in the 7 o'clock direction	есть Частный паб Assassin.
+in Morroc. Go find someone	Найди внутри
+named ^3131FFMarjana^000000 inside.	кого-то по имени ^3131FFМарджана^000000.
+No. That look in	Нет. Этот взгляд
+your eyes. I'm sure	в твоих глазах. Уверен,
+there is a reason that	есть причина, по которой
+you have come here...	ты пришёл сюда...
+It's very dry and	Сегодня очень сухо и
+windy today. I like this	ветрено. Мне нравится такая
+weather. It feels like it	погода. Кажется, она
+perfectly matches the soul	идеально подходит к душе
+of a true Assassin, the loner	настоящего Assassin, одиночки,
+that hides in the shadows.	прячущегося в тени.
+What business brings	Какое дело привело
+you here? I'm giving	тебя сюда? Даю
+you 4 minutes to speak	тебе 4 минуты на разговор
+with me, so be direct.	со мной, так что говори прямо.
+I want to learn	Я хочу узнать
+more about poison	больше о ядах
+and confirm if it was	и подтвердить, использовали ли его,
+used to kill someone.	чтобы кого-то убить.
+Poison? You've come	Яд? Ты пришёл
+to just the right person.	как раз к тому, кто нужен.
+If I don't know the answer,	Если я не знаю ответа,
+I doubt you'll find anyone	сомневаюсь, что найдёшь кого-то
+else that would. Ask away.	другого, кто знает. Спрашивай.
+Is it true that an	Это правда, что
+Assassin's poison	яд Assassin
+can be so powerful,	может быть настолько сильным,
+that just one drop	что одна капля
+can kill a person?	убивает человека?
+It's true that such powerful	Да, такой сильный яд
+poison exists, but such deadly	существует, но таким смертельным
+poison is usually only used by	ядом обычно пользуются только
+Assassin Crosses. Generally,	Assassin Cross. В целом
+normal Assassins use poisons	обычные Assassin используют яды
+that are much less potent.	гораздо слабее.
+Alright. Can you make	Ладно. Можете ли вы сделать
+a poison that leaves a	яд, который оставляет
+specific mark on the body?	определённую отметину на теле?
+Sure. There's all kinds of	Конечно. Существует множество
+poisons that exist that I'm	ядов, которых ты,
+sure you can't even imagine.	наверное, даже представить не можешь.
+However, poisons that leave	Однако ядами, которые оставляют
+specific marks are difficult to	определённые отметины, трудно
+use, and few can handle them.	пользоваться, и мало кто с ними справится.
+The types of marks	Вид отметин,
+that are left behind all	которые остаются, полностью
+depend on the materials	зависит от материалов,
+used to create the poison.	из которых сделан яд.
+Since some materials are	Поскольку некоторые материалы
+exclusive to certain areas...	бывают только в определённых местах...
+Well, the type of mark	Что ж, вид отметины,
+that was left behind could	что осталась, может
+actually serve as some kind	стать своего рода
+of clue. What was the mark	зацепкой. Какая была отметина
+on the victim's body?	на теле жертвы?
+We're not sure if	Мы ещё не уверены,
+poison was used yet,	использовали ли яд,
+but there are marks that	но на телах
+look like snake scales	есть отметины, похожие
+left on the bodies.	на змеиную чешую.
+Hmm. You know, if I had	Хм. Знаешь, если бы мне
+to guess, I would say that	пришлось угадывать, я бы сказала, что
+poison was probably used.	яд, наверное, использовали.
+But the poison would have	Но яд должен был бы
+to originate from outside of	происходить из-за пределов
+the Rune-Midgarts Kingdom...	Королевства Rune-Midgarts...
+The materials used to	Материалов, из которых
+make those snake scale	делают такие змеиные
+marks... Some of them can't	отметины... Некоторых даже
+even be found here on the	не найти здесь, на
+We're running out of time.	Время истекает.
+Listen, you can confirm whether	Слушай, подтвердить, был ли
+poison was used to kill someone	кто-то убит ядом, можно,
+by mixing a Yellow Gemstone with a Green Potion, and sprinkling	смешав Yellow Gemstone с Green Potion и побрызгав
+the solution on the body.	раствором тело.
+If poison was used, the	Если использовали яд,
+solution with react with	раствор отреагирует с
+the body. But this method	телом. Но этот способ
+won't work if too much time	не сработает, если от убийства
+has passed after the murder.	прошло слишком много времени.
+You better try this soon...	Лучше попробуй это как можно скорее...
+Hm. I'd better review	Хм. Лучше пересмотреть
+the facts I've learned so	факты, которые я узнал,
+that I can better focus on	чтобы лучше сосредоточиться на
+this investigation. Let's see~	этом расследовании. Посмотрим~
+Long ago, the giant serpent	Давным-давно гигантский змей
+Jormungand threatened mankind.	Ёрмунганд угрожал человечеству.
+7 warriors defeated Jormungand, led by Tristram III of the Gaebolg	7 воинов во главе с Тристрамом III из семьи Gaebolg победили Ёрмунганда,
+family, but Jormungand cursed the Gaebolg bloodline in its defeat.	но Ёрмунганд, потерпев поражение, проклял род Gaebolg.
+Ever since, the curse kills	С тех пор проклятие убивает
+the first born prince of the	первенца-принца
+Gaebolg family at an early age.	семьи Gaebolg в юности.
+However, all of the princes of	Однако все принцы
+this generation were killed.	этого поколения погибли.
+According to what I've	Согласно тому, что я
+learned from that assassin,	узнал от той ассасинши,
