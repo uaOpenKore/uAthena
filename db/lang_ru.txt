@@ -93357,3 +93357,303 @@ I quickly extinguished	Я быстро потушил
 those flames with my	то пламя своим
 powerful Frost Diver spell!	могущественным заклинанием Frost Diver!
 In hindsight...	Если подумать...
+That may have	Возможно, это
+been a mistake...	было ошибкой...
+Enough about myself.	Хватит обо мне.
+What noble pursuit brings	Какая благородная цель привела
+you to this place, adventurer?	тебя сюда, искатель приключений?
+I heard that you can	Я слышал, что ты можешь
+polish the gems on this	отполировать самоцветы этого
+necklace with your magic,	ожерелья своей магией,
+so I came here to find you.	так что пришёл тебя искать.
+Verily, I can shine	Воистину, я могу отполировать
+those gems so that they	эти самоцветы так, что они
+shine as brightly as a	засияют ярко, как
+million exploding suns!	миллион взрывающихся солнц!
+That is, as soon	То есть как только
+as I can get out	я выберусь
+of this ice. Hmm...	из этого льда. Хм...
+But I doubt normal	Но сомневаюсь, что обычная
+magic will be able	магия сможет
+to melt all of this.	растопить всё это.
+Then how are we	Так как же нам
+supposed to get	тебя оттуда
+you out of there?	вытащить?
+Fear not. I'm sure	Не бойся. Уверен,
+that my master will know	мой учитель будет знать
+of a way to free me from	способ освободить меня из
+this prison of ice. He can	этой ледяной тюрьмы. Его можно
+be found near Freya's Spring:	найти у Freya's Spring:
+beseech him on my behalf!	умоляй его от моего имени!
+So did my master have	Так у моего учителя были
+any ideas on breaking	какие-то идеи, как разбить
+this cold prison of ice?	эту холодную ледяную тюрьму?
+Oh, shoot! I left the necklace in the city! I will be right back!	О, чёрт! Я оставил ожерелье в городе! Сейчас вернусь!
+Hey, hey! Can't you just release me first?	Эй, эй! Может, сначала освободишь меня?
+Well, he made this	Ну, он сделал этот
+magic hammer which is	волшебный молот, который
+supposed to be able to	должен разбить этот
+break this magic ice.	волшебный лёд.
+Why didn't I think of	Почему я сам до этого
+that? Great, now get	не додумался? Отлично, а теперь
+me out of here please!	вытащи меня отсюда, пожалуйста!
+^3355FFYou tightly gripped	^3355FFТы крепко сжал
+the Wind Hammer, and	Wind Hammer и
+swung it down at the ice	изо всех сил ударил
+with all of your strength.^000000	по льду.^000000
+^3355FF*Pzzzzz*	^3355FF*Пз-з-з-з-з*
+*CRASH!*^000000	*ТРЕСЬ!*^000000
+Finally...!	Наконец...!
+After all of this	После стольких
+time! I'm free!	мучений! Я свободен!
+Now, all of the monsters	Теперь все монстры
+in this cave will taste the	в этой пещере отведают
+wrath of the greatest mage in	гнева величайшего мага в
+the world! I'll have my revenge,	мире! Я отомщу
+and give those beasts double	и причиню этим зверям двойную
+the pain that they gave me!	боль, чем они причинили мне!
+Muhahahahahahahaha!	Му-ха-ха-ха-ха-ха-ха-ха!
+Er, but first, I need to	Э, но сначала мне нужно
+use my magic to clean	своей магией очистить
+that necklace of yours.	твоё ожерелье.
+Oh! This was made by	О! Это же сделали
+the Dwarves, wasn't it?	гномы, да?
+It looks like they've made	Похоже, они создали
+yet another masterpiece.	ещё один шедевр.
+Shame that this is so	Жаль, что оно такое
+tarnished, though.	потускневшее.
+Let's see, now...	Итак, посмотрим...
+^3355FF*Ting*^000000	^3355FF*Дзинь*^000000
+Well, I suppose this	Что ж, полагаю, здесь
+is where we part ways.	наши пути расходятся.
+Here, take this as a gift...	Вот, возьми это в подарок...
+And please don't mention	И, пожалуйста, никому не говори
+the fact that I trapped myself	о том, что я сам
+in ice to anyone else, okay?	вмёрз в лёд, хорошо?
+Um, would you know	Э-э, вы не знаете
+a mage by the name	мага по имени
+of Maheo? I'm supposed	Махео? Я должен
+to go look for his master	найти его учителя
+Well, you've found him	Что ж, ты его нашёл,
+because that would be me.	потому что это я.
+What happened to Maheo?	Что случилось с Махео?
+He froze himself?!	Он сам себя заморозил?!
+Hahahaha! Some genius!	Ха-ха-ха! Вот гений!
+Oh, well, I suppose he still	О, что ж, наверное, ему ещё
+has plenty to learn about	многому нужно научиться
+character, if not magic.	в характере, если не в магии.
+This book ought to have	В этой книге должен быть
+the answer. Mmm... Ah!	ответ. М-м... А!
+Page 42! I need to construct	Страница 42! Мне нужно создать
+an artifact in order to break	артефакт, чтобы разбить
+that mystical ice. Mmm.	тот мистический лёд. М-м.
+me? I need to get	мне? Мне нужно
+I need to create	Мне нужно создать
+a magical artifact	магический артефакт,
+to break the ice that's	чтобы разбить лёд, в котором
+trapping Maheo. Would you	застрял Махео. Не
+please help me? There's no	поможешь ли мне? Я никак
+way I can get the items myself!	не могу достать предметы сам!
+I need to get	Мне нужно
+Great, you have everything	Отлично, у тебя есть всё,
+I need! But first, would you	что нужно! Но сначала не
+make sure that you only have	убедишься ли, что у тебя
+1 Hammer in your inventory?	только 1 Hammer в инвентаре?
+If you have more than one,	Если их больше одного,
+I might take the wrong Hammer.	я могу взять не тот Hammer.
+Don't worry, I checked.	Не волнуйтесь, я проверил.
+Alright, it's always	Ладно, всегда
+better to be safe than	лучше перестраховаться!
+sorry! If only Maheo was	Если бы Махео был
+a little more careful, more	чуть осторожнее, как
+like you are, then maybe this	ты, то, может, этого
+wouldn't have happened.	бы и не случилось.
+Okay, I'll take your	Ладно, поверю тебе на
+word for it. Now, let's	слово. Теперь начнём
+bring the artifact forging	процесс ковки артефакта.
+process. Hmmm... Let me	Хм-м... Дай-ка просмотрю это
+review it here on page 45.	здесь, на странице 45.
+Here we go...!	Ну вот...!
+^3355FF*Pzzzz*^000000	^3355FF*Пз-з-з-з*^000000
+...Aaaand now it's done.	...И-и-и готово.
+Here, take this Wind Hammer	Вот, возьми этот Wind Hammer
+and use it to free Maheo.	и освободи им Махео.
+This hammer will only work	Этот молот сработает только
+once, so make sure that you	раз, так что постарайся
+smash that ice properly!	как следует разбить тот лёд!
+There are always	Здесь всегда
+singing birds and	поют птицы и
+flitting butterflies	порхают бабочки
+all over this place	по всему этому месту
+It's so relaxing, and	Здесь так спокойно, и
+such a great place to read.	такое чудесное место для чтения.
+I work at the bar around	Я работаю в баре неподалёку,
+here, and I've heard good	и слышал о тебе
+things about you. Some of	хорошее. Кое-кто из
+the customers've heard that	клиентов слышал, что
+you helped Urstialla by going	ты помог Урстиалле, пойдя
+into that dangerous Ice Cave.	в ту опасную Ледяную пещеру.
+Now, are you really capable	Так ты правда способен
+of regularly defeating the	регулярно побеждать
+snow monsters inside there?	снежных монстров там?
+If you are, I've got a bit of a	Если так, у меня есть
+business proposition for you.	деловое предложение для тебя.
+The weather around here	Погода здесь
+is naturally hot and humid,	от природы жаркая и влажная,
+so we need ice to make cold,	так что нам нужен лёд для холодных
+refreshing drinks at the pub.	освежающих напитков в пабе.
+And the Ice Cave is the best	А Ледяная пещера — лучшее
+place to get that ice, right?	место, чтобы добыть этот лёд, да?
+If you bring me Ice Pieces	Если принесёшь мне Ice Piece
+from the Ice Cave, I'll buy	из Ледяной пещеры, я куплю
+them from you at 375 zeny	их у тебя по 375 zeny
+each. Think of it as kind of a	за штуку. Считай это
+freelance job. I mean, if you	подработкой. То есть если
+can bring me ice, I'll buy it!.	принесёшь мне лёд, я его куплю!.
+You can make some good	Ты сможешь хорошо
+money, my customers can	заработать, мои клиенты
+enjoy ice cold drinks, and	будут пить ледяные напитки, а
+my business will definitely	моё дело точно
+benefit. We'd kill three birds	выиграет. Мы убьём трёх зайцев
+with one stone! What do you say?	одним выстрелом! Что скажешь?
+Aww, how disappointing.	Эх, как досадно.
+I was really sure that this	Я был так уверен, что это
+would be a great deal for	будет отличная сделка для
+both of us. Well, if you're	нас обоих. Что ж, если ты
+willing to change your mind	передумаешь,
+then we can be partners!	то мы можем стать партнёрами!
+Great! Now, the ice that	Отлично! Итак, лёд,
+I need comes from Glacial	который мне нужен, — это Glacial
+Hearts. You can obtain those	Heart. Их можно добыть,
+by hunting the snow monsters	охотясь на снежных монстров
+in the Ice Cave. Remember, I'll	в Ледяной пещере. Помни, я
+pay you 375 zeny for each one!	заплачу 375 zeny за каждый!
+Bring me some Glacial	Принеси мне Glacial
+Hearts from the Ice Cave,	Heart из Ледяной пещеры,
+and I'll be sure to compensate	и я обязательно вознагражу
+you with some zeny. This is a	тебя zeny. Это
+really good deal for the two	правда выгодная сделка для нас
+of us when you think about it.	обоих, если подумать.
+Perfect, you brought me	Отлично, ты принёс мне
+some Glacial Hearts! I can	Glacial Heart! Я никак
+never get used to the beauty	не привыкну к красоте
+and purity of these ice crystals.	и чистоте этих ледяных кристаллов.
+Yes, I think I might	Да, думаю, я даже
+even be able to use these	смогу использовать их,
+to make Arunafeltz Glacial	чтобы сделать Ледяное вино
+Wine. Anyway, let me see	Arunafeltz. Как бы то ни было, дай-ка гляну,
+how many you've brought me.	сколько ты принёс.
+at 375 zeny each...	по 375 zeny за штуку...
+Looks like I owe you	Похоже, я должен тебе
+It's always a pleasure	Всегда приятно
+doing business with you~	иметь с тобой дело~
+Welcome to--	Добро пожаловать в--
+Er? Hello?	Э? Здравствуйте?
+^3355FFThe temple's	^3355FFВход в храм
+entrance is locked.^000000	заперт.^000000
+Kick Door.	Выбить дверь ногой.
+Smash Door with Weapon.	Разбить дверь оружием.
+Please don't do that!	Пожалуйста, не надо!
+Good day, adventurer.	Добрый день, искатель приключений.
+May I ask what brings	Можно спросить, что привело
+you to the temple today?	тебя сегодня в храм?
+I came to pray.	Я пришёл помолиться.
+I guess most foreigners	Наверное, большинство чужеземцев
+aren't familiar with our	не знакомы с нашей
+faith, so I suppose they	верой, так что, полагаю, они
+wouldn't come here to pray...	не приходили бы сюда молиться...
+Well, I hope you enjoy your	Что ж, надеюсь, тебе здесь
+time here, adventurer.	понравится, искатель приключений.
+Oh! I'm glad to see that	О! Я рада видеть, что
+our kind of spirituality is	нашу духовность
+practiced in other countries~	исповедуют и в других странах~
+You know, we at the Temple of	Знаешь, мы в Храме
+Cheshrumnir will be hosting a	Cheshrumnir будем проводить
+festival here at the temple.	праздник здесь, в храме.
+We're accepting donations	Мы принимаем пожертвования
+for the festival, so we'd be	на праздник, так что будем
+grateful if you could make	благодарны, если ты сделаешь
+a contribution. Regardless,	вклад. Как бы то ни было,
+we invite you to celebrate the	приглашаем тебя праздновать
+grace of the goddess with us.	благодать богини вместе с нами.
+There's one High Priest that	Есть один верховный жрец, который
+disagrees with collecting money	не согласен собирать деньги
+from the temple's patrons, but	с прихожан храма, но
+it's up to you if you want to	тебе решать, давать
+give or not. If you donate, you	или нет. Если пожертвуешь, ты
+might be able to win a prize!	можешь выиграть приз!
+You can use our Lottery Tickets	Ты можешь воспользоваться нашими Lottery Ticket,
+to win something nice from our	чтобы выиграть что-то хорошее из нашего
+Temple Storage. However, you	Хранилища храма. Однако ты
+donate the 50,000 zeny for each	жертвуешь 50,000 zeny за каждый
+Lottery Ticket, which also happens to be the minimum donation amount.	Lottery Ticket, и это также минимальная сумма пожертвования.
+The prizes that are given to	Призы, которые получают
+donators are also randomly	жертвователи, также выбираются
+chosen, so I have no way of	случайно, так что я не могу
+telling you what you'd get.	сказать, что ты получишь.
+Would you be interested	Желаешь
+in making a donation?	сделать пожертвование?
+I understand. Well,	Понимаю. Что ж,
+maybe some other time.	может, в другой раз.
+May Freya bless you on	Да благословит тебя Фрейя на
+all your journeys. May the	всех твоих путях. Да
+grace of the goddess always	благодать богини всегда
+support us in all that we do~	поддерживает нас во всём, что мы делаем~
+Great! How much would you	Отлично! Сколько ты
+like to donate? We can only	хочешь пожертвовать? Мы принимаем
+accept donations in increments	пожертвования только кратно
+of 50,000 zeny, and we can only	50,000 zeny и можем
+accept up to 150,000 zeny at once. It's a bit complicated, I know...	принять до 150,000 zeny за раз. Немного сложно, знаю...
+Welcome back! I remember	С возвращением! Помню,
+that you donated just a little	ты делал пожертвование совсем
+while ago. So what brings you	недавно. Так что привело тебя
+to the temple today, hmm?	сегодня в храм, а?
+I've come to donate again.	Я пришёл снова пожертвовать.
+I came to attend the service.	Я пришёл на службу.
+I just wanted to see you again.	Я просто хотел снова тебя увидеть.
+You've come to make another	Ты пришёл сделать ещё одно
+donation? Splendid! How much	пожертвование? Отлично! Сколько
+would you like to donate this	хочешь пожертвовать на этот
+time? Remember that we can only	раз? Помни, что мы принимаем
+accept donations in increments of	пожертвования только кратно
+50,000 zeny up to 150,000 zeny.	50,000 zeny, до 150,000 zeny.
+Oh! If you'd like some	О! Если хочешь немного
+information about our temple,	информации о нашем храме,
+why don't you ask Priestess	почему бы не спросить жрицу
+Pano at the Help Desk inside?	Пано в справочном бюро внутри?
+Penno will also redeem	Пенно также обменяет
+your Lottery Tickets for	твои Lottery Ticket на
+prizes, although she doesn't	призы, хотя ей, похоже,
+really seem to enjoy that job.	не очень нравится эта работа.
+Well, anyway, she'll help	Как бы то ни было, она тебе
+you out. See you later!	поможет. До встречи!
+You're here for the	Ты пришёл на
+service? That's great~	службу? Отлично~
+I hope you find the sense	Надеюсь, ты найдёшь то
+of calm that you can only	спокойствие, которое даёт
+get from goddess Freya~	только богиня Фрейя~
+Oh, how sweet of you~	О, как мило с твоей стороны~
+Um, for some reason, the	Э-э, почему-то
+temple gate hasn't opened yet	ворота храма ещё не открылись
+But it should be open now. Well	Но уже должны быть открыты. Ну,
+this happens sometimes so...	такое иногда бывает, так что...
+See, there's this auto locking	Понимаешь, есть такая система
+system that was added to the	автоматического замка, которую
+gate when this temple was	поставили на ворота, когда
+built, but now it's more of	строили этот храм, но теперь она
+an annoyance than security.	больше раздражает, чем защищает.
+Every time someone messes	Каждый раз, когда кто-то ковыряет
+with the lock, or if it breaks,	замок или он ломается,
+we have to wait until it auto	приходится ждать, пока он сам
+resets itself before it works	сбросится, прежде чем заработает
+again. No one can fix it	снова. Никто не может быстро
+really quickly, you know...	его починить, знаешь...
+^333333*Sniff*^000000 What should I do?	^333333*Всхлип*^000000 Что же мне делать?
+The auto reset never takes	Автосброс никогда не длится
+this long, and I really need	так долго, а мне очень нужно
+to go inside. ^333333*Sob*^000000 P-Panno!	внутрь. ^333333*Плач*^000000 П-Панно!
+Panno, I neeeed heeeeelp~!	Панно, мне ну-у-ужна помо-о-ощь~!
+If the gate's locked, then	Если ворота заперты, то
+I've just got to find that	мне просто нужно найти тот
+secret entrance. Some kids	тайный вход. Говорят, им
+supposedly use it to enter	пользуются дети, чтобы попасть

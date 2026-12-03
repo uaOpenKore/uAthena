@@ -93357,3 +93357,303 @@ I quickly extinguished	Я швидко загасив
 those flames with my	те полум'я своїм
 powerful Frost Diver spell!	могутнім закляттям Frost Diver!
 In hindsight...	Якщо подумати...
+That may have	Можливо, це
+been a mistake...	була помилка...
+Enough about myself.	Годі про мене.
+What noble pursuit brings	Яка шляхетна мета привела
+you to this place, adventurer?	тебе сюди, шукачу пригод?
+I heard that you can	Я чув, що ти можеш
+polish the gems on this	відполірувати самоцвіти цього
+necklace with your magic,	намиста своєю магією,
+so I came here to find you.	тож прийшов тебе шукати.
+Verily, I can shine	Воістину, я можу відполірувати
+those gems so that they	ці самоцвіти так, що вони
+shine as brightly as a	сяятимуть яскраво, як
+million exploding suns!	мільйон вибухаючих сонць!
+That is, as soon	Тобто щойно
+as I can get out	я виберуся
+of this ice. Hmm...	з цього льоду. Гм...
+But I doubt normal	Але сумніваюся, що звичайна
+magic will be able	магія зможе
+to melt all of this.	розтопити все це.
+Then how are we	То як же нам
+supposed to get	тебе звідти
+you out of there?	витягти?
+Fear not. I'm sure	Не бійся. Певен,
+that my master will know	мій учитель знатиме
+of a way to free me from	спосіб звільнити мене з
+this prison of ice. He can	цієї крижаної в'язниці. Його можна
+be found near Freya's Spring:	знайти біля Freya's Spring:
+beseech him on my behalf!	благай його від мого імені!
+So did my master have	То мій учитель мав
+any ideas on breaking	якісь ідеї, як розбити
+this cold prison of ice?	цю холодну крижану в'язницю?
+Oh, shoot! I left the necklace in the city! I will be right back!	О, чорт! Я залишив намисто в місті! Зараз повернуся!
+Hey, hey! Can't you just release me first?	Гей, гей! Може, спершу звільниш мене?
+Well, he made this	Ну, він зробив цей
+magic hammer which is	чарівний молот, який
+supposed to be able to	має розбити цей
+break this magic ice.	чарівний лід.
+Why didn't I think of	Чому я сам до цього
+that? Great, now get	не додумався? Чудово, а тепер
+me out of here please!	витягни мене звідси, будь ласка!
+^3355FFYou tightly gripped	^3355FFТи міцно стиснув
+the Wind Hammer, and	Wind Hammer і
+swung it down at the ice	щосили вдарив
+with all of your strength.^000000	по льоду.^000000
+^3355FF*Pzzzzz*	^3355FF*Пз-з-з-з-з*
+*CRASH!*^000000	*ТРІСЬ!*^000000
+Finally...!	Нарешті...!
+After all of this	Після стількох
+time! I'm free!	мук! Я вільний!
+Now, all of the monsters	Тепер усі монстри
+in this cave will taste the	в цій печері скуштують
+wrath of the greatest mage in	гніву найвеличнішого мага в
+the world! I'll have my revenge,	світі! Я помщуся
+and give those beasts double	й завдам тим звірам подвійного
+the pain that they gave me!	болю, ніж вони завдали мені!
+Muhahahahahahahaha!	Му-ха-ха-ха-ха-ха-ха-ха!
+Er, but first, I need to	Е, але спершу мені треба
+use my magic to clean	своєю магією очистити
+that necklace of yours.	твоє намисто.
+Oh! This was made by	О! Це ж зробили
+the Dwarves, wasn't it?	гноми, так?
+It looks like they've made	Схоже, вони створили
+yet another masterpiece.	ще один шедевр.
+Shame that this is so	Шкода, що воно таке
+tarnished, though.	потьмяніле.
+Let's see, now...	Отже, подивимося...
+^3355FF*Ting*^000000	^3355FF*Дзень*^000000
+Well, I suppose this	Що ж, гадаю, тут
+is where we part ways.	наші шляхи розходяться.
+Here, take this as a gift...	Ось, візьми це в подарунок...
+And please don't mention	І, будь ласка, нікому не кажи
+the fact that I trapped myself	про те, що я сам
+in ice to anyone else, okay?	вмерз у лід, гаразд?
+Um, would you know	Е-е, ви не знаєте
+a mage by the name	мага на ім'я
+of Maheo? I'm supposed	Махео? Я маю
+to go look for his master	знайти його вчителя
+Well, you've found him	Що ж, ти його знайшов,
+because that would be me.	бо це я.
+What happened to Maheo?	Що сталося з Махео?
+He froze himself?!	Він сам себе заморозив?!
+Hahahaha! Some genius!	Ха-ха-ха! Ото геній!
+Oh, well, I suppose he still	О, що ж, мабуть, йому ще
+has plenty to learn about	багато чого треба навчитися
+character, if not magic.	щодо характеру, як не магії.
+This book ought to have	У цій книжці має бути
+the answer. Mmm... Ah!	відповідь. М-м... А!
+Page 42! I need to construct	Сторінка 42! Мені треба створити
+an artifact in order to break	артефакт, щоб розбити
+that mystical ice. Mmm.	той містичний лід. М-м.
+me? I need to get	мені? Мені треба
+I need to create	Мені треба створити
+a magical artifact	магічний артефакт,
+to break the ice that's	щоб розбити лід, у якому
+trapping Maheo. Would you	застряг Махео. Чи не
+please help me? There's no	допоможеш мені? Я ніяк
+way I can get the items myself!	не можу дістати предмети сам!
+I need to get	Мені треба
+Great, you have everything	Чудово, у тебе є все,
+I need! But first, would you	що треба! Але спершу чи не
+make sure that you only have	переконаєшся, що в тебе
+1 Hammer in your inventory?	лише 1 Hammer в інвентарі?
+If you have more than one,	Якщо їх більше одного,
+I might take the wrong Hammer.	я можу взяти не той Hammer.
+Don't worry, I checked.	Не хвилюйтеся, я перевірив.
+Alright, it's always	Гаразд, завжди
+better to be safe than	краще перестрахуватися!
+sorry! If only Maheo was	Якби ж Махео був
+a little more careful, more	трохи обережнішим, як
+like you are, then maybe this	ти, то, може, цього
+wouldn't have happened.	б і не сталося.
+Okay, I'll take your	Гаразд, повірю тобі на
+word for it. Now, let's	слово. Тепер почнімо
+bring the artifact forging	процес кування артефакту.
+process. Hmmm... Let me	Гм-м... Дай-но перегляну це
+review it here on page 45.	тут, на сторінці 45.
+Here we go...!	Ну ось...!
+^3355FF*Pzzzz*^000000	^3355FF*Пз-з-з-з*^000000
+...Aaaand now it's done.	...І-і-і готово.
+Here, take this Wind Hammer	Ось, візьми цей Wind Hammer
+and use it to free Maheo.	і звільни ним Махео.
+This hammer will only work	Цей молот спрацює лише
+once, so make sure that you	раз, тож постарайся,
+smash that ice properly!	як слід розбити той лід!
+There are always	Тут завжди
+singing birds and	співають птахи й
+flitting butterflies	пурхають метелики
+all over this place	по всьому цьому місці
+It's so relaxing, and	Тут так спокійно, і
+such a great place to read.	таке чудове місце для читання.
+I work at the bar around	Я працюю в барі неподалік,
+here, and I've heard good	і чув про тебе
+things about you. Some of	добре. Дехто з
+the customers've heard that	клієнтів чув, що
+you helped Urstialla by going	ти допоміг Урстіаллі, пішовши
+into that dangerous Ice Cave.	до тієї небезпечної Крижаної печери.
+Now, are you really capable	То ти справді здатен
+of regularly defeating the	регулярно перемагати
+snow monsters inside there?	снігових монстрів там?
+If you are, I've got a bit of a	Якщо так, у мене є
+business proposition for you.	ділова пропозиція для тебе.
+The weather around here	Погода тут
+is naturally hot and humid,	від природи спекотна й волога,
+so we need ice to make cold,	тож нам потрібен лід для холодних
+refreshing drinks at the pub.	освіжальних напоїв у пабі.
+And the Ice Cave is the best	А Крижана печера — найкраще
+place to get that ice, right?	місце, щоб добути той лід, так?
+If you bring me Ice Pieces	Якщо принесеш мені Ice Piece
+from the Ice Cave, I'll buy	з Крижаної печери, я куплю
+them from you at 375 zeny	їх у тебе по 375 zeny
+each. Think of it as kind of a	за штуку. Вважай це
+freelance job. I mean, if you	підробітком. Тобто якщо
+can bring me ice, I'll buy it!.	принесеш мені лід, я його куплю!.
+You can make some good	Ти зможеш добре
+money, my customers can	заробити, мої клієнти
+enjoy ice cold drinks, and	питимуть крижані напої, а
+my business will definitely	мій бізнес точно
+benefit. We'd kill three birds	виграє. Ми вб'ємо трьох зайців
+with one stone! What do you say?	одним пострілом! Що скажеш?
+Aww, how disappointing.	Ох, як прикро.
+I was really sure that this	Я був так певен, що це
+would be a great deal for	буде чудова угода для
+both of us. Well, if you're	нас обох. Що ж, якщо ти
+willing to change your mind	передумаєш,
+then we can be partners!	то ми можемо стати партнерами!
+Great! Now, the ice that	Чудово! Отже, лід,
+I need comes from Glacial	який мені потрібен, — це Glacial
+Hearts. You can obtain those	Heart. Їх можна здобути,
+by hunting the snow monsters	полюючи на снігових монстрів
+in the Ice Cave. Remember, I'll	у Крижаній печері. Пам'ятай, я
+pay you 375 zeny for each one!	заплачу 375 zeny за кожен!
+Bring me some Glacial	Принеси мені Glacial
+Hearts from the Ice Cave,	Heart із Крижаної печери,
+and I'll be sure to compensate	і я неодмінно винагороджу
+you with some zeny. This is a	тебе zeny. Це
+really good deal for the two	справді вигідна угода для нас
+of us when you think about it.	обох, якщо подумати.
+Perfect, you brought me	Чудово, ти приніс мені
+some Glacial Hearts! I can	Glacial Heart! Я ніяк
+never get used to the beauty	не звикну до краси
+and purity of these ice crystals.	й чистоти цих крижаних кристалів.
+Yes, I think I might	Так, думаю, я навіть
+even be able to use these	зможу використати їх,
+to make Arunafeltz Glacial	щоб зробити Крижане вино
+Wine. Anyway, let me see	Arunafeltz. Хай там як, дай-но гляну,
+how many you've brought me.	скільки ти приніс.
+at 375 zeny each...	по 375 zeny за штуку...
+Looks like I owe you	Схоже, я винен тобі
+It's always a pleasure	Завжди приємно
+doing business with you~	мати з тобою справу~
+Welcome to--	Ласкаво просимо до--
+Er? Hello?	Е? Привіт?
+^3355FFThe temple's	^3355FFВхід до храму
+entrance is locked.^000000	замкнено.^000000
+Kick Door.	Вибити двері ногою.
+Smash Door with Weapon.	Розбити двері зброєю.
+Please don't do that!	Будь ласка, не треба!
+Good day, adventurer.	Добрий день, шукачу пригод.
+May I ask what brings	Можна спитати, що привело
+you to the temple today?	тебе сьогодні до храму?
+I came to pray.	Я прийшов помолитися.
+I guess most foreigners	Мабуть, більшість чужинців
+aren't familiar with our	не знайомі з нашою
+faith, so I suppose they	вірою, тож, гадаю, вони
+wouldn't come here to pray...	не приходили б сюди молитися...
+Well, I hope you enjoy your	Що ж, сподіваюся, тобі тут
+time here, adventurer.	сподобається, шукачу пригод.
+Oh! I'm glad to see that	О! Я рада бачити, що
+our kind of spirituality is	нашу духовність
+practiced in other countries~	сповідують і в інших країнах~
+You know, we at the Temple of	Знаєш, ми в Храмі
+Cheshrumnir will be hosting a	Cheshrumnir проводитимемо
+festival here at the temple.	свято тут, у храмі.
+We're accepting donations	Ми приймаємо пожертви
+for the festival, so we'd be	на свято, тож будемо
+grateful if you could make	вдячні, якщо ти зробиш
+a contribution. Regardless,	внесок. Хай там як,
+we invite you to celebrate the	запрошуємо тебе святкувати
+grace of the goddess with us.	благодать богині разом із нами.
+There's one High Priest that	Є один верховний жрець, який
+disagrees with collecting money	не згоден збирати гроші
+from the temple's patrons, but	з парафіян храму, але
+it's up to you if you want to	тобі вирішувати, давати
+give or not. If you donate, you	чи ні. Якщо пожертвуєш, ти
+might be able to win a prize!	можеш виграти приз!
+You can use our Lottery Tickets	Ти можеш скористатися нашими Lottery Ticket,
+to win something nice from our	щоб виграти щось гарне з нашого
+Temple Storage. However, you	Сховища храму. Однак ти
+donate the 50,000 zeny for each	жертвуєш 50,000 zeny за кожен
+Lottery Ticket, which also happens to be the minimum donation amount.	Lottery Ticket, і це також мінімальна сума пожертви.
+The prizes that are given to	Призи, які отримують
+donators are also randomly	жертводавці, також обираються
+chosen, so I have no way of	випадково, тож я не можу
+telling you what you'd get.	сказати, що ти отримаєш.
+Would you be interested	Бажаєш
+in making a donation?	зробити пожертву?
+I understand. Well,	Розумію. Що ж,
+maybe some other time.	може, іншим разом.
+May Freya bless you on	Хай Фрея благословить тебе на
+all your journeys. May the	всіх твоїх шляхах. Хай
+grace of the goddess always	благодать богині завжди
+support us in all that we do~	підтримує нас у всьому, що ми робимо~
+Great! How much would you	Чудово! Скільки ти
+like to donate? We can only	хочеш пожертвувати? Ми приймаємо
+accept donations in increments	пожертви лише кратно
+of 50,000 zeny, and we can only	50,000 zeny і можемо
+accept up to 150,000 zeny at once. It's a bit complicated, I know...	прийняти до 150,000 zeny за раз. Трохи складно, знаю...
+Welcome back! I remember	З поверненням! Пам'ятаю,
+that you donated just a little	ти робив пожертву зовсім
+while ago. So what brings you	недавно. То що привело тебе
+to the temple today, hmm?	сьогодні до храму, га?
+I've come to donate again.	Я прийшов знову пожертвувати.
+I came to attend the service.	Я прийшов на службу.
+I just wanted to see you again.	Я просто хотів знову тебе побачити.
+You've come to make another	Ти прийшов зробити ще одну
+donation? Splendid! How much	пожертву? Чудово! Скільки
+would you like to donate this	хочеш пожертвувати цього
+time? Remember that we can only	разу? Пам'ятай, що ми приймаємо
+accept donations in increments of	пожертви лише кратно
+50,000 zeny up to 150,000 zeny.	50,000 zeny, до 150,000 zeny.
+Oh! If you'd like some	О! Якщо хочеш трохи
+information about our temple,	інформації про наш храм,
+why don't you ask Priestess	чому б не спитати жрицю
+Pano at the Help Desk inside?	Пано в довідковому бюро всередині?
+Penno will also redeem	Пенно також обміняє
+your Lottery Tickets for	твої Lottery Ticket на
+prizes, although she doesn't	призи, хоча їй, схоже,
+really seem to enjoy that job.	не дуже подобається ця робота.
+Well, anyway, she'll help	Хай там як, вона тобі
+you out. See you later!	допоможе. До зустрічі!
+You're here for the	Ти прийшов на
+service? That's great~	службу? Чудово~
+I hope you find the sense	Сподіваюся, ти знайдеш той
+of calm that you can only	спокій, що його дає
+get from goddess Freya~	лише богиня Фрея~
+Oh, how sweet of you~	О, як мило з твого боку~
+Um, for some reason, the	Е-е, чомусь
+temple gate hasn't opened yet	брама храму ще не відчинилася
+But it should be open now. Well	Але вже мала б бути відчинена. Ну,
+this happens sometimes so...	таке іноді буває, тож...
+See, there's this auto locking	Розумієш, є така система
+system that was added to the	автоматичного замка, яку
+gate when this temple was	поставили на браму, коли
+built, but now it's more of	будували цей храм, але тепер вона
+an annoyance than security.	більше дратує, ніж захищає.
+Every time someone messes	Щоразу, коли хтось колупає
+with the lock, or if it breaks,	замок або він ламається,
+we have to wait until it auto	доводиться чекати, поки він сам
+resets itself before it works	скинеться, перш ніж запрацює
+again. No one can fix it	знову. Ніхто не може швидко
+really quickly, you know...	його полагодити, знаєш...
+^333333*Sniff*^000000 What should I do?	^333333*Схлип*^000000 Що ж мені робити?
+The auto reset never takes	Автоскидання ніколи не триває
+this long, and I really need	так довго, а мені дуже треба
+to go inside. ^333333*Sob*^000000 P-Panno!	всередину. ^333333*Плач*^000000 П-Панно!
+Panno, I neeeed heeeeelp~!	Панно, мені потрі-і-ібна допомо-о-ога~!
+If the gate's locked, then	Якщо брама замкнена, то
+I've just got to find that	мені просто треба знайти той
+secret entrance. Some kids	таємний вхід. Кажуть, ним
+supposedly use it to enter	користуються діти, щоб потрапити
