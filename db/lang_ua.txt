@@ -118257,3 +118257,303 @@ Mm, and...	Мм, і...
 What was that strange look on your face?	Що то був за дивний вираз у вас на обличчі?
 I hear that there are more ^0000FFLope's Clues^000000	Чув, що ще ^0000FFLope's Clue^000000 є
 in the Hazy Forest.	в Hazy Forest.
+Now, excuse me. I'd better find a place to hide...	А тепер вибачте. Мені краще знайти, де сховатися...
+^4d4dffCostello is looking around him and babbling anxiously.	^4d4dffCostello озирається довкола й тривожно белькоче.
+I should go tell Wyatt that Costello wants to hear what the bandits have to say.^000000	Треба піти сказати Wyatt, що Costello хоче почути, що скажуть бандити.^000000
+I-I'll be counting on you, Adventurer.	Я-я розраховую на вас, шукачу пригод.
+I'll be here somewhere in case you need me.	Я буду десь тут, якщо знадоблюся.
+I've heard the news.	Я чув новини.
+You've caught Johnny James, the infamous leader of the Buffalo Bandits.	Ви спіймали Johnny James, сумнозвісного ватажка Buffalo Bandits.
+This means we have a bargaining chip now.	Отже, тепер у нас є козир для торгу.
+What bargain? Maybe we could just extract the location of the ores out of him.	Який торг? Може, просто вибити з нього, де руда.
+I'll let Sheriff Warp take care of this.	Нехай цим займеться шериф Warp.
+Mm, how about we just pay them ^4d4dffa million Zeny or so^000000 for the ores?	Мм, а може, просто заплатимо їм ^4d4dffмільйон Zeny чи десь так^000000 за руду?
+That'll make things easier for both parties.	Так буде простіше обом сторонам.
+Do you have that kind of money?	У вас є такі гроші?
+Of course, not.	Звісно, ні.
+But I'm pretty sure you do.	Але я майже певен, що у вас є.
+Justice can be so costly sometimes...	Справедливість часом така дорога...
+I'm sorry I said that. That was thoughtless.	Вибачте, що я це сказав. Це було необачно.
+You and the Sheriff take care of it. I'll stay out of it.	Займіться цим ви із шерифом. Я втручатися не буду.
+I've heard you're still bargaining with them.	Я чув, ви досі з ними торгуєтеся.
+I've also heard a strange rumor,	А ще я чув дивну чутку,
+but you should know that I don't hold a grudge against you.	але знайте, що я на вас не ображаюся.
+I'm safe as long as you're acting mayor.	Я в безпеці, поки ви виконуєте обов'язки мера.
+Sheriff Warp only smiles at me.	Шериф Warp лише всміхається мені.
+And why am I hearing that you'd be the next mayor?	І чому я чую, що ви будете наступним мером?
+What on earth is going on?	Що, врешті-решт, відбувається?
+It's a secret.	Це секрет.
+You should pack and leave.	Пакуйте речі й їдьте.
+Why, is this some sort of secret operation?	Чому, це якась таємна операція?
+This has to do with your pretending to be mayor for the meeting with the bandits.	Це пов'язано з тим, що я вдаю мера на зустрічі з бандитами.
+I'm okay, as long as you don't want to be mayor.	Мені все одно, аби ви не хотіли стати мером.
+All I have to do is just wait.	Мені лишається тільки чекати.
+I'm messing with you. Breathe.	Я з вас кепкую. Видихніть.
+You're mean, do you know that?	Ви злий, знаєте?
+I'm at the dock for personal safety issues,	Я на пристані з міркувань особистої безпеки,
+and that's not enough reason to be dismissed from office.	і це не привід знімати мене з посади.
+If that was a joke, it wasn't funny.	Якщо це був жарт, то не смішний.
+I'm going to talk to Sheriff Warp about you.	Я поговорю про вас із шерифом Warp.
+If only we didn't have to worry about those Buffalo Bandits...!	Якби ж не треба було хвилюватися через тих Buffalo Bandits...!
+I'd like to thank you on behalf of Rock Ridge and my company.	Хочу подякувати вам від імені Rock Ridge і моєї компанії.
+I'm really grateful for everything you've done, and... and...	Я справді вдячний за все, що ви зробили, і... і...
+Mm, I don't know what else to say.	Мм, не знаю, що ще сказати.
+By the way, you've declared war against Albert Ford.	До речі, ви оголосили війну Albert Ford.
+I guess I'll have to stay at the dock for a little longer.	Мабуть, мені доведеться ще трохи побути на пристані.
+To, you know, recruit more adventurers and all.	Ну, щоб набирати більше шукачів пригод і все таке.
+Ah, I'm busy, and I wouldn't mind being busier!	Ах, я зайнятий, і не проти бути ще зайнятішим!
+I'm worried we miners might not be able to work for a long time,	Боюся, ми, шахтарі, довго не зможемо працювати,
+and we can't afford that.	а ми не можемо собі цього дозволити.
+This is because of the bandits, right?	Це через бандитів, так?
+Oh, are you the adventurer who I've heard might become our new mayor?	О, ви той шукач пригод, що, кажуть, може стати нашим новим мером?
+Nice to meet you! My name's Shawn McCurdy, and I'm a foreman at the mine.	Радий знайомству! Мене звати Shawn McCurdy, я бригадир на шахті.
+You can call me Shawn.	Можете звати мене Shawn.
+Sheriff Warp told you everything, right?	Шериф Warp усе вам розповів, так?
+I've heard you've been busy because of the negotiation with the bandits.	Я чув, ви були зайняті переговорами з бандитами.
+It also has to do with the mine, doesn't it?	Це ж стосується й шахти, правда?
+I might have a weapon you could use against one of them, Albert Ford.	Можливо, в мене є зброя, яку можна використати проти одного з них, Albert Ford.
+What would that be?	Що ж це?
+Unprocessed ores. Just like the ones that the bandits stole from us.	Необроблена руда. Така сама, яку бандити в нас украли.
+These ores are worthless unless they're processed,	Ця руда нічого не варта без обробки,
+just like diamonds.	як і діаманти.
+In other words, the ores have no use for the bandits.	Іншими словами, бандитам руда ні до чого.
+The ores that they stole equal three months worth of work.	Руда, яку вони вкрали, — це три місяці роботи.
+And that's not a lot, contrary to what most people think.	І це небагато, хоч більшість думає інакше.
+There was only one floor inside the mine,	У шахті був лише один поверх,
+but recently, we've drilled another floor below it.	але нещодавно ми прокопали під ним ще один.
+There are a lot of ores buried in that floor, so we've been producing several times the amount we did on the first floor.	На тому поверсі багато руди, тож ми видобували в кілька разів більше, ніж на першому.
+If necessary, we could produce a few weeks worth of ores in a matter of days.	Якщо треба, ми могли б за кілька днів видобути руди на кілька тижнів.
+We just can't work because of the bandits squatting in the mine.	Ми просто не можемо працювати, бо бандити засіли в шахті.
+So the mine is useless at the moment.	Тож шахта зараз марна.
+No. Because there's a way to get to the second floor of the mine.	Ні. Бо є шлях на другий поверх шахти.
+And that's the weapon I was talking about.	Це й є та зброя, про яку я казав.
+The bandits are only on the first floor. We could sneak into the second floor and continue to mine.	Бандити лише на першому поверсі. Ми могли б прокрастися на другий і далі добувати.
+And that'll show those bandits they've been wasting their time squatting in the mine.	І це покаже тим бандитам, що вони марно сидять у шахті.
+Now, this is the problem.	Але от у чому проблема.
+When we first opened the second floor, there was no elevator,	Коли ми вперше відкрили другий поверх, ліфта не було,
+so we had to drill the vents and the workers' passage directly from the ground level.	тож довелося бурити вентиляцію й прохід для робітників прямо з поверхні.
+Since the elevator started operating, we stopped using the passage,	Відколи запрацював ліфт, ми тим проходом не користуємося,
+but it's not blocked. We can still use it.	але він не завалений. Ним ще можна пройти.
+And I don't think the bandits know about it.	І, гадаю, бандити про нього не знають.
+That temporary passage is connected to the farthest corner on the second floor,	Той тимчасовий прохід веде в найдальший куток другого поверху,
+and the bandits didn't bother checking so deep.	а бандити не завдали собі клопоту перевірити так глибоко.
+I can tell because no bandit is there around the opening.	Я знаю, бо біля входу немає жодного бандита.
+So I'm thinking we should sneak into the second floor and gather ores.	Тож я думаю, що нам варто прокрастися на другий поверх і зібрати руду.
+Since the bandits set up shop in the mine, most of the experienced miners left.	Відколи бандити влаштувалися в шахті, більшість досвідчених шахтарів пішли.
+And the temporary passage isn't safe, not since it was re-drilled.	А тимчасовий прохід небезпечний, відколи його перебурили.
+Only people as strong as you could go in and out of it without getting hurt.	Лише такі сильні, як ви, можуть ходити ним, не покалічившись.
+You have to go to the mine for the negotiation with Albert, anyway.	Вам однаково йти до шахти на переговори з Albert.
+You could pick up a few ores on your way to the meeting place and show them to him.	Можете дорогою до місця зустрічі прихопити трохи руди й показати йому.
+The temporary passage drilled for development purposes will stay useful.	Тимчасовий прохід, прокладений для розробки, ще знадобиться.
+For adventurers like you, and for Rock Ridge, of course.	Таким шукачам пригод, як ви, і, звісно, Rock Ridge.
+So I've heard.	Я так і чув.
+I've made all the necessary arrangements.	Я все необхідне підготував.
+Who knew they'd be hidden right under our nose?	Хто б міг подумати, що вони сховані просто в нас під носом?
+This explains why the bandits have been standing guard around the mine.	Ось чому бандити вартували довкола шахти.
+Now it all clicks into place.	Тепер усе стає на свої місця.
+We know another passage leads to the second floor of the mine.	Ми знаємо, що на другий поверх шахти веде інший прохід.
+Soon, I'm going to take a few miners who recovered enough to work on the second floor of the mine.	Незабаром я поведу кількох шахтарів, що одужали, працювати на другий поверх шахти.
+We'll have to be careful, of course, since the bandits are still inside the mine.	Звісно, доведеться бути обережними, бо бандити досі в шахті.
+They're on the first floor, so we're just going to block the elevator.	Вони на першому поверсі, тож ми просто заблокуємо ліфт.
+There are many things to do.	Справ багато.
+Oh, I close today. Come back tomorrow.	О, сьогодні я зачиняюся. Приходьте завтра.
+I'm Abraham Iven Hudin. I'm originally from different country.	Я Abraham Iven Hudin. Я родом з інша країна.
+So you have things that I might have interest in on buying?	То у вас є речі, які я міг би цікавитися купити?
+What kinds of things?	Які саме речі?
+I'm not selling anything!	Я нічого не продаю!
+Whoa, whoa! Adventurer is violent. I not do business with barbarians.	Ой-ой! Шукач пригод жорстокий. Я не вести справи з варварами.
+I travels the world and bought valuable things. This time I collecting specialty products of this new continent.	Я подорожує світом і купував цінні речі. Цього разу я збирати особливі товари цього нового континенту.
+(I can barely understand his English.)	(Я ледве розумію, що він каже.)
+Mm? What have you said?	Мм? Що ви сказали?
+Nothing. Go on.	Нічого. Продовжуйте.
+I said I can't understand what you're saying.	Я сказав, що не розумію, що ви кажете.
+Adventurer have a cold heart!	Шукач пригод мати холодне серце!
+Anyway, I looking for things that can only find in this place. If you found them, gimme them.	Хай там як, я шукати речі, які можна знайти лише тут. Якщо знайшли, давайте їх мені.
+I'll pay you good. You welcomes all the time.	Я добре заплатити. Вам завжди раді.
+What have you brought my today?	Що ви принести мені сьогодні?
+Mm, do you want your things back?	Мм, ви хочете назад свої речі?
+Mm? Where are they? The things you said will give me.	Мм? Де вони? Речі, що ви казали дати мені.
+It good business. These I didn't see anywhere else. I like them very much!	Це добра угода. Таких я ніде більше не бачити. Вони мені дуже подобатися!
+What? I don't have enough food for you!	Що? Для тебе в мене їжі не вистачить!
+Hey, don't you see the line over there? I don't care who you are? go stand in line if you want to eat.	Гей, ти що, не бачиш черги он там? Мені байдуже, хто ти. Хочеш їсти — ставай у чергу.
+I'm not here to eat.	Я тут не щоб їсти.
+I'll stand in line.	Я стану в чергу.
+*Snort* You'd better.	*Пирхає* Отож бо.
+You're not here to eat. Err, is that...? Ah, my apologies.	Ти не щоб їсти. Е-е, це що...? А, перепрошую.
+Wait, then why are you bothering me? Can't you see I'm upset because of the missing shipment?	Стривай, тоді чого ти мені докучаєш? Не бачиш, я засмучений через зниклу поставку?
+What missing shipment?	Яку зниклу поставку?
+That's your business.	Це твої справи.
+Look at that. Those people have been waiting for their food for hours. How can I tell them that I don't have enough ingredients to cook for them?	Поглянь. Ці люди годинами чекають на їжу. Як я скажу їм, що мені нема з чого готувати?
+The food ingredients that were supposed to come from Midgard didn't arrive, and I can't keep these people waiting.	Продукти, що мали прийти з Midgard, не прибули, а я не можу змушувати цих людей чекати.
+Why don't you procure some ingredients from the outside?	Чому б не дістати продукти деінде?
+I'm sorry to hear that. Good luck.	Шкода це чути. Щасти.
+I thought about it. I was desperate enough to try anything.	Я думав про це. Я був у такому відчаї, що готовий був на все.
+But there are only sand and rocks out there, and nothing edible. I can't believe I thought I could run a kitchen in a place like this.	Але там лише пісок і каміння, нічого їстівного. Не віриться, що я думав, ніби зможу тримати кухню в такому місці.
+[Hungry Laborer]	[Голодний робітник]
+^990000Wait, did you just say you have no ingredients? You ran out of them?^000000	^990000Стривай, ти щойно сказав, що продуктів немає? Вони закінчилися?^000000
+^990000No, I didn't say that! It's just taking a little longer to cook today. Stop panicking!^000000	^990000Ні, я такого не казав! Просто сьогодні готується трохи довше. Не панікуй!^000000
+I can help.	Я можу допомогти.
+You can help. How?	Ти можеш допомогти? Як?
+You need food ingredients, don't you?	Тобі ж потрібні продукти?
+That depends on you.	Це залежить від тебе.
+Alright, then let's do this. I'll jot down everything I need. Can you bring them from Midgard?	Гаразд, тоді зробімо так. Я запишу все, що мені треба. Зможеш привезти це з Midgard?
+It'd be a waste of my time if I say no now.	Якщо зараз відмовлюся, виходить, я змарнував час.
+Good! We've made a deal. I need some time to take inventory. Talk to me again later.	Добре! Домовилися. Мені треба трохи часу на облік. Поговори зі мною пізніше.
+This should be enough for the day today.	На сьогодні цього має вистачити.
+Aww, here's the list of ingredients I need. Bring them quickly, will you?	Ох, ось список потрібних продуктів. Принеси їх швидше, гаразд?
+Oh, come on. Help me out here. People are starving.	Ой, та годі. Допоможи мені. Люди голодують.
+Sweet potato croquettes are on the menu today, and I can't make them because I didn't get the regular shipment from the mainland.	Сьогодні в меню крокети з батату, а я не можу їх зробити, бо не отримав звичайної поставки з материка.
+There are so many mouths to feed, and yet I've got no meat? This is disaster!	Стільки ротів годувати, а в мене немає м'яса? Це катастрофа!
+What? I could always feed them veggies, you say? Sure, but all they want is meat.	Що? Кажеш, можна нагодувати їх овочами? Звісно, але всі хочуть лише м'яса.
+Have you seen the carrots growing in the garden in the back?	Бачив моркву, що росте на городі позаду?
+They're as thin as fingers, and once I almost put my fingers into a stew instead of them.	Вона тонка, як пальці, і одного разу я ледь не поклав у рагу пальці замість неї.
+I shouldn't have put that banana bread on the menu. Who knew they wouldn't arrive in time?	Не треба було вносити той банановий хліб у меню. Хто знав, що продукти не прибудуть вчасно?
+I have to cook a pumpkin stew, but I don't have pumpkins. This is the equivalent of making toast without bread.	Мені треба зварити гарбузове рагу, а гарбузів немає. Це як робити тост без хліба.
+The only thing I can cook with the ingredients I have is mushroom soup, but I don't have the main ingredient: mushrooms.	З того, що є, я можу зварити лише грибний суп, але немає головного — грибів.
+Whew, thank you. This should be enough for the day today.	Фух, дякую. На сьогодні цього має вистачити.
+Sorry, but we need someone stronger than you.	Вибач, але нам потрібен хтось сильніший за тебе.
+Hey, buddy. You look pretty strong. You're here to work, right?	Гей, друже. Ти здаєшся досить сильним. Ти ж тут працювати, так?
+No. I'm just a tourist.	Ні. Я просто турист.
+Come on, don't be so heartless. I'm trying to strike up a conversation here. I've got a proposition that you might be interested. What do you say?	Та годі, не будь таким безсердечним. Я тут намагаюся зав'язати розмову. У мене є пропозиція, яка може тебе зацікавити. Що скажеш?
+Alright, let me hear it.	Гаразд, розповідай.
+Oh, you don't. *Smacks his lips* How disappointing!	О, не цікаво. *Цмокає губами* Яке розчарування!
+Ah, so you're not as snobbish as I thought.	А, то ти не такий зарозумілий, як я думав.
+For Rock Ridge to become a transport hub, the monsters that live around it have got to go, but we can't find the right people for the job.	Щоб Rock Ridge став транспортним вузлом, треба позбутися монстрів довкола, але ми не можемо знайти відповідних людей.
+What about all these people?	А всі ці люди?
+*Snort* These? Yeah, we thought they were good enough until we realized how strong the monsters out there were.	*Пирхає* Ці? Так, ми думали, що вони годяться, поки не зрозуміли, які сильні там монстри.
+None of these guys would come back alive, let alone earn their keep. And then we'd have to go out there to collect their remains, which is doubly bad for us.	Жоден із них не повернувся б живим, не кажучи вже про те, щоб заробити на хліб. А потім нам ще довелося б іти збирати їхні рештки — подвійна шкода.
+Then I saw you, and you stood out like a wolf among sheep. That is, you've passed! Congratulations!	А тоді я побачив тебе, і ти вирізнявся, як вовк серед овець. Тобто ти пройшов! Вітаю!
+I never said I wanted to work with you.	Я ніколи не казав, що хочу з вами працювати.
+Ah, come on, don't be like that. Help this poor man out here.	Ах, та годі, не будь таким. Допоможи бідоласі.
+Okay, okay, I understand if you're busy. But I'm offering you benefits both of us.	Гаразд, гаразд, розумію, якщо ти зайнятий. Але я пропоную вигоду нам обом.
+How about I show you the list of things you could do for us? If you're interested, come back later. I promise I'll pay you generously.	Може, я покажу тобі список того, що ти міг би для нас зробити? Якщо зацікавить, приходь пізніше. Обіцяю, заплачу щедро.
+The worst is over. I'll need your help again. Save your energy until then, alright?	Найгірше позаду. Мені ще знадобиться твоя допомога. Бережи сили до того часу, гаразд?
+We want to set an example and keep them in check. Get rid of ^0000ff15 Buffalo Bandits with rifles^000000.	Ми хочемо показати приклад і тримати їх у шорах. Знищ ^0000ff15 Buffalo Bandits із рушницями^000000.
+We want to set an example and keep them in check. Get rid of ^0000ff15 Buffalo Bandits wearing red masks^000000.	Ми хочемо показати приклад і тримати їх у шорах. Знищ ^0000ff15 Buffalo Bandits у червоних масках^000000.
+We want to set an example and keep them in check. Get rid of ^0000ff15 Buffalo Bandits wearing an eye patch^000000.	Ми хочемо показати приклад і тримати їх у шорах. Знищ ^0000ff15 Buffalo Bandits із пов'язкою на оці^000000.
+The Cacti and the members of this village are on good terms, and recently more coyotes have been seen along the road that leads to their village.	Cacti й мешканці цього села в добрих стосунках, а останнім часом на дорозі до їхнього села все частіше бачать койотів.
+Coyotes aren't aggressive, but they still keep the Cacti from coming in and out of their village freely.	Койоти не агресивні, але однаково заважають Cacti вільно входити й виходити із села.
+Please hunt ^0000ff20 Coyotes^000000 and help our friends.	Будь ласка, вполюй ^0000ff20 Coyote^000000 і допоможи нашим друзям.
+The workers who were sent down to the basement of the village went missing one after another, so we investigated. We believe they were killed by monsters.	Робітники, яких посилали в підвал села, зникали один за одним, тож ми розслідували. Вважаємо, що їх убили монстри.
+Swamp Arclouzes are fast, carnivorous insects living down there, and their number has been increasing at such an alarming rate that workers now refuse to go in there to work.	Swamp Arclouze — швидкі хижі комахи, що живуть унизу, і їх стає так загрозливо багато, що робітники вже відмовляються там працювати.
+If you have business down there, please exterminate 10 ^0000ffSwamp Arclouzes^000000.	Якщо маєш справи внизу, будь ласка, знищ 10 ^0000ffSwamp Arclouze^000000.
+The bodies of the workers who went missing in the basement have been found. They were mangled so badly that even their families had a hard time recognizing them.	Тіла робітників, що зникли в підвалі, знайдено. Їх так понівечено, що навіть рідні ледве впізнали.
+I think they were killed by brown rats that thrive in the basement. Rumor has it they even attack living people, and if it holds true, that's serious.	Гадаю, їх убили бурі щури, що розплодилися в підвалі. Кажуть, вони нападають навіть на живих людей, і якщо це правда, то справа серйозна.
+If you have business in the basement, please exterminate 10 ^0000ffBrown Rats^000000.	Якщо маєш справи в підвалі, будь ласка, знищ 10 ^0000ffBrown Rat^000000.
+You're amazing? I didn't know you could really do this! Thanks!	Ти неймовірний! Не знав, що ти справді на таке здатний! Дякую!
+Hah hah, thank you for your interest, but we're not desperate enough to need help from little kids like you.	Ха-ха, дякую за інтерес, але ми не в такому відчаї, щоб просити допомоги в малечі на кшталт тебе.
+^0000ffYou must be Level 99 (job 70) or above to receive this quest.^000000	^0000ffЩоб отримати це завдання, потрібен рівень 99 (job 70) або вище.^000000
+Mm? You're not one of us. If you need a job, then you should look elsewhere.	Мм? Ти не з наших. Якщо шукаєш роботу, шукай деінде.
+You're pretty strong. Can you handle something tough?	Ти досить сильний. Упораєшся з чимось складним?
+You've dealt with the buffaloes with rifles before, haven't you? Then you must have seen those with ^0000ffglowing blue eyes^000000.	Ти вже мав справу з буйволами з рушницями, так? Тоді ти, мабуть, бачив тих, що з ^0000ffсиніми сяйливими очима^000000.
+They're the middle-ranking officers of rifle buffaloes. I want you to get rid of 10 ^0000ffrifle Buffalo Bandits with glowing blue eyes^000000.	Це середні командири буйволів із рушницями. Я хочу, щоб ти знищив 10 ^0000ffBuffalo Bandits із рушницями й синіми сяйливими очима^000000.
+You've dealt with the masked buffaloes before, haven't you? Then you must have seen those wearing ^0000ffgreen masks^000000.	Ти вже мав справу з буйволами в масках, так? Тоді ти, мабуть, бачив тих, що в ^0000ffзелених масках^000000.
+They're the middle-ranking officers of masked buffaloes. I want you to get rid of 10 ^0000ffBuffalo Bandits wearing green masks^000000.	Це середні командири буйволів у масках. Я хочу, щоб ти знищив 10 ^0000ffBuffalo Bandits у зелених масках^000000.
+You've dealt with the buffaloes with an eye patch before, haven't you? Then you must have seen those wearing ^0000ffpale green vests^000000.	Ти вже мав справу з буйволами з пов'язкою на оці, так? Тоді ти, мабуть, бачив тих, що в ^0000ffблідо-зелених жилетах^000000.
+They're the middle-ranking officers of sword buffaloes. I want you to get rid of 10 ^0000ffBuffalo Bandits wearing an eye patch and a pale green vest^000000.	Це середні командири буйволів із мечами. Я хочу, щоб ти знищив 10 ^0000ffBuffalo Bandits із пов'язкою на оці й у блідо-зеленому жилеті^000000.
+Some miners have reported to us about gas-like monsters that spread a neurotoxin.	Кілька шахтарів повідомили нам про газоподібних монстрів, що поширюють нейротоксин.
+They're purple monsters named Gasters. They don't attack unless they're provoked, but they still pose a threat.	Це фіолетові монстри на ім'я Gaster. Вони не нападають, якщо їх не зачіпати, але однаково становлять загрозу.
+Please hunt 10 ^0000ffGasters^000000 in the mine outside the village.	Будь ласка, вполюй 10 ^0000ffGaster^000000 у шахті за селом.
+What are you doing here? You're not good enough to earn your keep. Out!	Що ти тут робиш? Ти не настільки добрий, щоб заробити на хліб. Геть!
+My office is filled with thieves. Everyone expects to be paid? Without doing their job!	Моя контора повна злодіїв. Усі хочуть грошей? Не виконуючи роботи!
+And you. How much were you going to ask me for? Just so you know, we don't allow payroll advances.	А ти. Скільки ти збирався в мене попросити? Щоб ти знав, авансів ми не даємо.
+I'm just a passersby.	Я просто перехожий.
+I want 100 million Zeny in advance.	Я хочу 100 мільйонів Zeny авансом.
+You're out of your mind.	Ти з глузду з'їхав.
+Mm? But you look too strong to be a simple passersby.	Мм? Але ти здаєшся надто сильним для простого перехожого.
+Well, I don't have any business here. I should go.	Що ж, у мене тут немає справ. Я піду.
+WAIT!	СТРИВАЙ!
+Wait. Yes.	Стривай. Так.
+Hey, Jamie! How many more workers did you say we need in the culvert?	Гей, Jamie! Скільки ще робітників, ти казав, нам потрібно в колекторі?
+^000077Since 2 more disappeared yesterday, 15. No one wants to go down there.^000000	^000077Відколи вчора зникли ще 2, то 15. Ніхто не хоче туди спускатися.^000000
+Hear that? Our office is severely understaffed.	Чуєш? У нашій конторі страшенно бракує людей.
+But what about all these people who are eager to work?	А як же всі ці люди, що рвуться працювати?
+Not my business.	Не моя справа.
+Hey, come on! I'm not finished!	Гей, та стривай! Я ще не закінчив!
+They're eager, all right, but none of them is strong enough to be useful.	Рвуться, авжеж, але жоден не досить сильний, щоб бути корисним.
+We need a lot of people at a construction site. It's... a little bit dangerous down there, but you look like you know how to deal with danger.	Нам потрібно багато людей на будові. Там унизу... трохи небезпечно, але ти, схоже, знаєш, як поводитися з небезпекою.
+Say, how'd you like to work for me? I'll pay you generously.	Слухай, як щодо роботи на мене? Я щедро заплачу.
+Tell me what this job entails.	Розкажіть, у чому полягає робота.
+You don't have to think! This benefits both of us!	Тут нема чого думати! Це вигідно нам обом!
+Can't you get water elsewhere?	А хіба не можна брати воду деінде?
+This area is a desert. Desalinating is cheaper than importing water.	Ця місцевість — пустеля. Опріснювати дешевше, ніж завозити воду.
+Anyway, the desalination system itself is in good order, but the cobweb of pipes that forms the system is prone to erosion and breakage. They need constant maintenance.	Хай там як, сама система опріснення справна, але павутиння труб, з якого вона складається, схильне до корозії й поломок. Їх треба постійно обслуговувати.
+Then some time ago, monsters started showing up in the basement, and now our workers are too scared to work. That's the situation we're in right now.	А якийсь час тому в підвалі почали з'являтися монстри, і тепер робітники бояться працювати. Ось у якому ми становищі.
+What happens if I say no?	А що буде, якщо я відмовлюся?
+This village will run out of drinking water. Someone has to do this. Believe it or not, I'm doing doing this entirely for profit.	У цьому селі закінчиться питна вода. Хтось має це зробити. Хочете вірте, хочете ні, я роблю це цілком заради прибутку.
+Say, is that good enough motivation for you? If you still don't want to help us, I won't force you.	Ну як, досить тобі мотивації? Якщо однаково не хочеш допомагати, я не змушуватиму.
+^000077Mr. Chairman, I've just got a call from the basement. Five more workers have been attacked by monsters.^000000	^000077Пане голово, щойно дзвонили з підвалу. На ще п'ятьох робітників напали монстри.^000000
+Uh-oh, I'd better go take care of that situation. Come back if you change your mind.	Ой-ой, краще піду розберуся. Повертайся, якщо передумаєш.
+Aren't you tired? The pipes don't need cleaning at this moment. Why don't you go take care of whatever else you have to do?	Ти не втомився? Труби зараз не треба чистити. Чому б тобі не зайнятися іншими справами?
+Does this mean you're willing to go downstairs?	Отже, ти готовий спуститися?
+Good. Let me tell you what to do. Take a look at the door at the bottom of the water storage to the left side of me. It's connected to the basement.	Добре. Скажу, що робити. Поглянь на двері внизу резервуара з водою ліворуч від мене. Вони ведуть у підвал.
+Do you mean the door that looks like a portal?	Ти про двері, схожі на портал?
+Yes. Usually it's closed, and only those who have business in the basement can use it,	Так. Зазвичай вони зачинені, і користуватися ними можуть лише ті, хто має справи в підвалі,
+You know, people who help the Vigilantes, clean the sewer, and maintain the desalination pipes, like you.	Ну, ті, хто допомагає Vigilantes, чистить каналізацію й обслуговує опріснювальні труби, як ти.
+Your job is to find four different types of pipes and fasten their bolts to prevent leakage.	Твоє завдання — знайти чотири різні типи труб і затягнути на них болти, щоб не протікали.
+The pipes that need maintenance are colored differently for easy recognition. When you're ready, enter the door on the left side.	Труби, що потребують обслуговування, пофарбовано інакше, щоб їх легко було впізнати. Коли будеш готовий, заходь у двері ліворуч.
+You haven't finished cleaning the pipes. We'll run out of water soon. Could you hurry up?	Ти ще не закінчив чистити труби. Скоро закінчиться вода. Можеш поквапитися?
+Good job. The villagers can enjoy clean water for the rest of the day, and it's all because of you.	Чудова робота. Селяни до кінця дня матимуть чисту воду, і все завдяки тобі.
+Could you stop hitting on me? I'm the Chairman's personal secretary.	Можеш перестати до мене чіплятися? Я особиста секретарка голови.
+You're one of the adventurers from the mainland, right?	Ти ж один із шукачів пригод із материка?
+There are so many problems	Стільки проблем
+the Buffalo Bandits, the mine, just to name a couple?	Buffalo Bandits, шахта, якщо назвати лише кілька?
+that no one else cares about their own sewer system right now.	що нікому зараз немає діла до власної каналізації.
+The Buffalo Bandits	Buffalo Bandits
+need to be taken care of first.	треба приборкати насамперед.
+The pipes are	Труби зараз
+clear of sea anemones at this moment.	очищені від актиній.
+come back later?	повертайся пізніше?
+I've been thinking	Я тут думав,
+it's time to	що настав час
+get rid of sea anemones again.	знову позбутися актиній.
+I can do that.	Я можу це зробити.
+You know how to enter the basement, right?	Ти ж знаєш, як потрапити в підвал?
+Oh, so you're	О, то ти
+the adventurer who took care of the Buffalo Bandits!	той шукач пригод, що впорався з Buffalo Bandits!
+So, you're strong enough to	Отже, ти досить сильний, щоб
+take care of the bandits.	впоратися з бандитами.
+as to help me with something?	щоб допомогти мені з однією справою?
+- Alright, what can I do for you?	- Гаразд, чим можу допомогти?
+I manage the underground water pump	Я відповідаю за підземний водяний насос
+and sewage system.	і каналізацію.
+Groundwater keeps welling up	Ґрунтові води постійно підступають
+from the basement of the village,	з підвалу села,
+and it has to be pumped out into the sea	і їх треба відкачувати в море,
+to prevent flooding.	щоб не було затоплення.
+My job is to make sure	Моя робота — стежити, щоб
+the pumps and sewage system are	насоси й каналізація були
+in working order	у робочому стані
+at all times,	постійно,
+and it's not a job for just one man.	і це робота не для однієї людини.
+There are so many things to do	Справ так багато,
+that I need help.	що мені потрібна допомога.
+The work itself isn't complicated.	Сама робота нескладна.
+Could you help me?	Можеш мені допомогти?
+Wow, thank you!	Ого, дякую!
+All you have to do is	Тобі треба лише
+and get rid of sea anemones	й позбутися актиній
+on the pipes and water pump.	на трубах і водяному насосі.
+You can go down to the basement	Спуститися в підвал можна,
+by talking to	поговоривши з
+Joe, who's a bit east of here.	Joe, що трохи на схід звідси.
+go down to the basement.	спуститися в підвал.
+We call him Quiet Joe.	Ми звемо його Тихий Joe.
+Go east,	Іди на схід,
+and you'll see Joe.	і побачиш Joe.
+if you tell him I sent you.	якщо скажеш, що тебе прислав я.
+Ah, Adventurer, welcome back.	А, шукачу пригод, з поверненням.
+How was it, getting rid of sea anemones?	Ну як, позбувся актиній?
+It wasn't too difficult, was it?	Це було не надто важко, правда?
+- No, it wasn't.	- Ні, не важко.
+- It was boring, though.	- Хоча нудно.
+Hah hah, it's a boring job, sure.	Ха-ха, робота нудна, звісно.
+But it must not be boring to those sea anemones	Але тим актиніям, мабуть, не нудно,
+because they spring up every day,	бо вони з'являються щодня,
+no matter how hard I try	хоч як я намагаюся
+to keep them in check.	тримати їх під контролем.
+Getting rid of them	Позбуватися їх
+takes up a lot of my time.	забирає багато мого часу.
+I could always use help getting rid of sea anemones.	Мені завжди знадобиться допомога з актиніями.
+Hello. Are you new to this place? You should be ^FF0000at least Level 99 (job 70)^000000 to stay here comfortably?	Привіт. Ти тут новенький? Щоб тут комфортно жилося, тобі варто мати ^FF0000щонайменше рівень 99 (job 70)^000000?
+Wait, what is my husband feeding that dog? Honey! That was our dinner!	Стривай, чим мій чоловік годує того пса? Любий! Це ж була наша вечеря!
