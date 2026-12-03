@@ -89757,3 +89757,303 @@ I guess I did. Eh, no	Мабуть, сказав. Е,
 biggie. Hey, bring me	дрібниця. Гей, принеси мені
 a Green Herb, will you?	Green Herb, а?
 That's the one I wanted.	Саме його я й хотів.
+The well water is still	Вода в криниці досі
+black. That means...	чорна. Це означає...
+If the herb we used is	Якщо трава, яку ми використали,
+good... Then it's just	справна... То воду просто
+dyed black to scare people.	пофарбували в чорне, щоб налякати людей.
+So to clean up the	Отже, щоб очистити
+water, we gotta use	воду, нам треба
+a Counteragent, right?	використати Counteragent, так?
+Will you help me out?	Допоможеш мені?
+I got a Karvodailnirol...	У мене є Karvodailnirol...
+So if you bring me	Тож якщо принесеш мені
+^0000FF1 Alcohol^000000, we should	^0000FF1 Alcohol^000000, ми точно
+be totally good to	зможемо
+make a Counteragent.	зробити Counteragent.
+Wait, Karvodailnirol?!	Стривай, Karvodailnirol?!
+Yeah. Karvodailnirol.	Так. Karvodailnirol.
+You need Detrimindexta	Для Counteragent потрібен
+to make a Counteragent,	Detrimindexta,
+not Karvodailnirol.	а не Karvodailnirol.
+Oh, really? Heh!	О, справді? Хе!
+You're a lifesaver!	Ти мене рятуєш!
+Detrimindexta, huh?	Detrimindexta, кажеш?
+Don't worry, I got	Не хвилюйся, у мене
+that one too! All you	і такий є! Тобі лише
+gotta do is bring Alcohol~	треба принести Alcohol~
+Alright, just bring	Гаразд, просто принеси
+me an Alcohol, and	мені Alcohol, а
+I'll take care of the rest.	решту я зроблю сам.
+Um, I made a mistake	Е-е, я помилився,
+making the Counteragent...	роблячи Counteragent...
+I was supposed to use this	Я мав використати цей
+Detrimindexta, not the other	Detrimindexta, а не ту
+thing, Karvodailnirol, to	іншу штуку, Karvodailnirol, щоб
+make the Counteragent.	зробити Counteragent.
+Sorry, they both look	Вибач, для мене вони обидва
+the same to me. And, well,	однакові. Та й, ну,
+so do all the letters of	усі літери абетки
+the alphabet. You mind	теж. Ти не проти
+trying this out again?	спробувати ще раз?
+Just 1 more Alcohol...	Лише ще 1 Alcohol...
+Hey, I promise!	Гей, обіцяю!
+I won't screw it up	Цього разу я не
+this time. We'll	схиблю. Ми
+do this for sure~	точно це зробимо~
+Heh heh! Looks like	Хе-хе! Схоже,
+we solved the case!	справу розкрито!
+The water wasn't really	Воду насправді не
+poisoned... Just colored	отруїли... Лише пофарбували,
+to look suspicious. See?	щоб здавалася підозрілою. Бачиш?
+Completely safe to drink.	Цілком безпечно пити.
+Anyway, looks like	Хай там як, схоже,
+we're done here. You	тут ми закінчили. Ти
+mind taking my report over	не проти віднести мій звіт
+to the next Rogue agent?	наступному агентові розбійників?
+Comodo, okay?	Comodo, гаразд?
+Al De Baran, okay?	Al De Baran, гаразд?
+in Al De Baran gets	в Al De Baran отримає
+Huh, the guy in	Гм, тип в
+Al De Baran wouldn't	Al De Baran не
+take it? Oh! That's why!	взяв його? О! Ось чому!
+I meant Comodo! You gotta	Я мав на увазі Comodo! Тобі треба
+go to Comodo! Heh, my bad~	йти до Comodo! Хе, моя помилка~
+in Comodo gets	в Comodo отримає
+Hey, partner, how's	Гей, напарнику, як
+it going? I'm sorry	справи? Вибач,
+if I'm a bit of a hassle	якщо зі мною трохи
+to work with. I might lack	важко працювати. Може, мені
+book smarts, but I make	бракує книжних знань, але я
+up for it some with my saavy.	надолужую кмітливістю.
+You've got too many	У тебе забагато
+things on you. Why	речей. Чому б
+don't you put some	не покласти частину
+of it in Kafra Storage	до Kafra Storage
+before talking to me, eh?	перед розмовою зі мною, га?
+You're the one	Це ти
+that helped take	допоміг
+down the Z Gang?	здолати банду Z?
+Heh! Good work~	Хе! Добра робота~
+Who are you? Hm.	Хто ти? Гм.
+You know, Rogues are	Знаєш, розбійники
+tricky and hard to catch,	хитрі й невловимі,
+so I'm gonna teach you to	тож я навчу тебе
+carry yourself through some	тримати себе в руках через
+self-discipline. Got it?	самодисципліну. Зрозумів?
+Discipline! You need it!	Дисципліна! Вона тобі потрібна!
+From here on out,	Відтепер
+I want you to yell	я хочу, щоб ти кричав
+''Yes, sir!'' when you	«Так точно!», коли
+acknowledge my instructions.	підтверджуєш мої вказівки.
+You got that! Loud and clear!	Зрозумів! Гучно й чітко!
+Hm. Let's try that again...	Гм. Спробуймо ще раз...
+Let me hear you say it louder!	Хочу почути це голосніше!
+Nice!	Чудово!
+Okay, now for your	Гаразд, тепер твої
+training instructions...	тренувальні вказівки...
+There's a rumor that a monster	Ходять чутки, що монстр
+has invaded the village, but	вдерся в село, але
+I'm sure it's just someone	певен, це просто хтось
+trying to scare the public.	намагається налякати людей.
+I'm pretty sure the, uh,	Я цілком певен, що, е-е,
+perp is wearing a mask to	злочинець носить маску, щоб
+fool people into thinkin'	змусити людей думати,
+fhe's monster. This means...	що він монстр. Отже...
+Your mission is to bring	Твоє завдання — принести
+me some monsters masks.	мені кілька масок монстрів.
+What's your mission?!	Яке твоє завдання?!
+Bring monster masks!	Принести маски монстрів!
+Groove.	Клас.
+Alright, bring me	Гаразд, принеси мені
+^FF00002 scary lookin'	^FF00002 страшні
+monster masks^000000.	маски монстрів^000000.
+Just 2, and make	Лише 2, і
+sure they're scary.	щоб вони були страшні.
+you're doin'? I'm	що ти робиш? Мене
+pretty insulted, seeing	це неабияк ображає, коли
+as you're all defiant like	ти отак зухвало
+this. How do you expect	поводишся. Як ти збираєшся
+to become a good Rogue?!	стати добрим розбійником?!
+So... You bring	Отже... Ти приніс
+the masks like	маски, як
+a good little soldier?	слухняний маленький солдат?
+Uh huh.	Ага.
+Hey, remember our	Гей, пам'ятаєш наше
+little rule? I even	маленьке правило? Я навіть
+clued you off when	підказав тобі, коли
+I said ''soldier!'' Heh~	сказав «солдат!» Хе~
+Look, I know I gave you	Слухай, знаю, я тобі
+a hard time. And don't worry,	добряче дошкуляв. І не хвилюйся,
+I'm not gonna take your masks.	я не заберу твої маски.
+I just wanted to train you	Я просто хотів вишколити тебе,
+to be the best Rogue that	щоб ти став найкращим розбійником,
+you can be. Understand?	яким можеш бути. Розумієш?
+Eh? So what's this	Е? А що це за
+note you keep carrying	записка, яку ти постійно
+around in your hand?	тримаєш у руці?
+Hmmm... Mmmhmmm... Oh!	Гм-м... М-м-гм... О!
+Aw, nuts! Why didn't	Ох, чорт! Чому ж ти
+you say something?	нічого не сказав?
+I thought you were	Я думав, ти
+here to take the Job	прийшов складати
+change test for Rogues!	іспит на зміну професії на розбійника!
+Aw man, you came all this	Ох, ти пройшов увесь цей
+way to help me out, and	шлях, щоб мені допомогти, а
+I thought I--I'm really,	я подумав--Мені справді,
+really sorry! It's just	справді шкода! Просто
+that I got you mixed up	я сплутав тебе
+with a trainee I'm expecting...	з учнем, якого чекаю...
+not tell anyone, yeah?	нікому не кажи, гаразд?
+Consider this... I dunno,	Вважай це... Не знаю,
+an insider look into the	поглядом зсередини на
+Rogue world if you would.	світ розбійників, якщо хочеш.
+I won't tell anyone.	Я нікому не скажу.
+Whoa! Whoa!	Ого! Ого!
+You can knock	Можеш уже
+that off now.	перестати.
+Thanks, I really	Дякую, я дуже
+appreciate it.	ціную це.
+Thanks. I knew I could	Дякую. Я знав, що якось
+trust you somehow!	можу тобі довіряти!
+Anyway, you've got one	Хай там як, тобі лишилося
+last place to go, Morroc.	останнє місце — Morroc.
+Check in with the Rogue	Зайди до агента розбійників
+agent over there, will you?	там, гаразд?
+Oh, and take this food	О, і візьми цю їжу
+with my apologies, 'kay?	з моїми вибаченнями, лади?
+Wait, something	Стривай, щось
+isn't quite right. You	не так. Ти
+mind coming back	не проти прийти
+a little later?	трохи пізніше?
+Hey, be safe on your	Гей, бережи себе
+way to Morroc, alright?	дорогою до Morroc, гаразд?
+Rogue agent over there.	агента розбійників там.
+Oh, and mum's the word	О, і про мою маленьку помилку —
+on my little mistake~	ні слова~
+Hey, didja even bother	Гей, ти взагалі
+to bring the masks?	приніс маски?
+Go back and find them!	Повертайся й знайди їх!
+Oh, hey, you're back?	О, гей, ти повернувся?
+Weren't you already on	Хіба ти вже не
+your way to Morroc?	прямував до Morroc?
+Heh, looks like we	Хе, схоже, ми
+solved this case~	розкрили цю справу~
+we don't have to	нам не треба
+worry about that	хвилюватися через ту
+crummy ol' Z Gang.	жалюгідну стару банду Z.
+Until the world is	Поки світ не
+free of evil and all	звільниться від зла й усього
+that, the Rogues'll	такого, у розбійників
+always have work to do.	завжди буде робота.
+Why are you still	Чому ти досі
+sticking around?	тут крутишся?
+something more	якісь важливіші
+important to do?	справи?
+A case? What are you...?	Справа? Що ти...?
+Ask somebody else. I don't	Спитай когось іншого. Я не
+know what you're saying.	розумію, про що ти.
+Leave me alone, and	Дай мені спокій і
+just let me relax~	дай відпочити~
+Ahhh, what'd I do	А-а-ах, чого б я не віддав
+for a nice jug of	за гарний глечик
+frosty beer now~	холодного пива~
+Oh, yeah, I'm almost	О, так, я майже
+done with my investigation.	закінчив своє розслідування.
+The Z Gang has been	Банда Z
+causing trouble everywhere.	бешкетує всюди.
+It's just mischief, but...	Це лише пустощі, але...
+If I got my hands on them...	Якби я до них дістався...
+Anyway, that gang is	Хай там як, ця банда
+drawing a lot of flak	накликає чимало осуду
+to Morroc. I mean, they	на Morroc. Тобто вони
+kind of live here, so...	наче тут живуть, тож...
+I don't know who these	Не знаю, хто ці
+pranksters are, but once	шибеники, але щойно
+I get my hands on them...	я до них доберуся...
+I'm gonna--! I'm gonna--!	Я їм--! Я їм--!
+Hurry up, and report	Поквапся й віднеси
+for me to the Rogue	мій звіт до Гільдії
+Guild. While you do that,	розбійників. А поки ти це робиш,
+I think I'll enjoy a drink~	я, мабуть, вип'ю~
+Ahahaha,	А-ха-ха,
+this feels good!	як добре!
+Good ol' beeeer~	Старе добре пи-и-иво~
+Me like meat, muheh.	Моя любить м'ясо, му-хе.
+You! Look tempting.	Ти! Виглядати смачно.
+Me want to taste you.	Моя хотіти тебе скуштувати.
+^FF3355*Crunch* Crunch*^000000	^FF3355*Хрум* Хрум*^000000
+NooOOoOOoOoO~!	Ні-і-і-і-і-і~!
+It long time since I had meat	Давно моя не їсти м'ясо
+so... so good. You taste	таке... таке смачне. Ти
+good. Alreg give you this	смачний. Алрег дати тобі це
+for payback. Present!	у відплату. Подарунок!
+*Burrrp*	*Ги-и-ик*
+Ow~! What are you	Ой~! Що ти
+trying to do, kill me?!	робиш, хочеш мене вбити?!
+Hm? Oh, no no no.	Гм? О, ні-ні-ні.
+Me am trying to eat you.	Моя намагатися тебе з'їсти.
+Living one...	Живий...
+Listen to this song...	Послухай цю пісню...
+It's been sung by many for a	Її співали багато хто й
+long time, but nobody knows	довго, але ніхто не знає,
+when it was made or who wrote it.	коли її склали і хто її написав.
+^FF00001. Mountain sunset to the west	^FF00001. Mountain sunset to the west
+^FF00002. Where the purple dusk falls 	^FF00002. Where the purple dusk falls 
+^FF00003. Surrounded by beautiful melody	^FF00003. Surrounded by beautiful melody
+^FF00004. You become the key that ignores its master^000000	^FF00004. You become the key that ignores its master^000000
+Okay, wait! Here's a test for you!	Гаразд, стривай! Ось тобі випробування!
+Write down the first line of the song.	Напиши перший рядок пісні. (англійською)
+Write down the second line of the song.	Напиши другий рядок пісні. (англійською)
+Write down the third line of the song.	Напиши третій рядок пісні. (англійською)
+Write down the fourth line of the song.	Напиши четвертий рядок пісні. (англійською)
+Excellent...!	Чудово...!
+So you've been listening~!	Отже, ти слухав~!
+That makes you one of my	Тож ти один із моїх
+favorite guests. Here's a	улюблених гостей. Ось
+little reward for you.	маленька нагорода для тебе.
+Lastly, I hope you will show your	Насамкінець, сподіваюся, ти виявлятимеш
+respect to other Bards, just as	повагу до інших бардів, так само як
+you have done for me.	виявив її до мене.
+*Sigh*... If you had only	*Зітхання*... Якби ти тільки
+listened to me, it would	мене слухав, відповісти
+have been easy to answer.	було б легко.
+Try to remember the line	Спробуй згадати рядок
+and try again!	і спробуй ще раз!
+I wonder what the lyrics mean...	Цікаво, що означають слова...
+They seem quite profound...	Вони здаються дуже глибокими...
+I have the feeling that this song	У мене таке відчуття, що ця пісня
+carries some secret.	приховує якусь таємницю.
+Hey you! Make yourself useful	Гей ти! Стань у пригоді
+and throw this away when you leave.	й викинь це, коли підеш.
+Gosh, what's with this store?	Ох, що з цією крамницею?
+How did I end up hiring such useless employees...?	Як я примудрився найняти таких нікчемних працівників...?
+^3355FFYou see a big, heavy piano.	^3355FFТи бачиш велике важке піаніно.
+You get the feeling that	Тобі здається, що
+its music would sound magnificient.^000000	його музика звучала б чудово.^000000
+^3355FFAs you examine the piano,	^3355FFОглядаючи піаніно,
+you find that 7 keys	ти помічаєш, що 7 клавіш
+are missing in the	бракує посередині
+middle of the keyboard.	клавіатури.
+If you had all the keys,	Якби в тебе були всі клавіші,
+you could play music...^000000	ти міг би грати музику...^000000
+^3355FFYou took the keys you've found	^3355FFТи взяв знайдені клавіші
+and inserted them into	й вставив їх
+each empty space.^000000	у кожне порожнє місце.^000000
+^3355FFBut then you realize	^3355FFАле тут ти розумієш,
+that you're missing the last	що бракує останньої
+key for the space on the far	клавіші для місця крайнього
+left of the keyboard...^000000	зліва на клавіатурі...^000000
+^3355FFAs you bend towards	^3355FFКоли ти нахиляєшся до
+the final empty key space	останнього порожнього місця,
+to take a better look at it...^000000	щоб краще його роздивитися...^000000
+^3355FFYou begin to feel dizzy and	^3355FFУ тебе починає паморочитися в голові,
+your body feels as if it were	а тіло наче
+floating in air. Then, your	ширяє в повітрі. Тоді
+vision starts to blur...^000000	в очах починає розпливатися...^000000
+Huh? ...You're alive, aren't you?	Га? ...Ти ж живий, правда?
+I'm not sure how more of you are	Не знаю, як вас стільки
+able to get here and I don't	сюди потрапляє, і не
+know your reasons for coming,	знаю, навіщо ви приходите,
+but this place is dangerous for	але це місце небезпечне для
+I am sending you back	Я відправляю тебе назад

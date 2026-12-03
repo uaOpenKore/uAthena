@@ -89757,3 +89757,303 @@ I guess I did. Eh, no	Наверное, сказал. Э,
 biggie. Hey, bring me	мелочь. Эй, принеси мне
 a Green Herb, will you?	Green Herb, а?
 That's the one I wanted.	Именно её я и хотел.
+The well water is still	Вода в колодце всё ещё
+black. That means...	чёрная. Это значит...
+If the herb we used is	Если трава, которую мы использовали,
+good... Then it's just	годная... То воду просто
+dyed black to scare people.	покрасили в чёрный, чтобы напугать людей.
+So to clean up the	Значит, чтобы очистить
+water, we gotta use	воду, нам нужно
+a Counteragent, right?	использовать Counteragent, так?
+Will you help me out?	Поможешь мне?
+I got a Karvodailnirol...	У меня есть Karvodailnirol...
+So if you bring me	Так что если принесёшь мне
+^0000FF1 Alcohol^000000, we should	^0000FF1 Alcohol^000000, мы точно
+be totally good to	сможем
+make a Counteragent.	сделать Counteragent.
+Wait, Karvodailnirol?!	Постой, Karvodailnirol?!
+Yeah. Karvodailnirol.	Да. Karvodailnirol.
+You need Detrimindexta	Для Counteragent нужен
+to make a Counteragent,	Detrimindexta,
+not Karvodailnirol.	а не Karvodailnirol.
+Oh, really? Heh!	О, правда? Хе!
+You're a lifesaver!	Ты меня спасаешь!
+Detrimindexta, huh?	Detrimindexta, говоришь?
+Don't worry, I got	Не волнуйся, у меня
+that one too! All you	и такой есть! Тебе только
+gotta do is bring Alcohol~	нужно принести Alcohol~
+Alright, just bring	Ладно, просто принеси
+me an Alcohol, and	мне Alcohol, а
+I'll take care of the rest.	остальное я сделаю сам.
+Um, I made a mistake	Э-э, я ошибся,
+making the Counteragent...	делая Counteragent...
+I was supposed to use this	Я должен был использовать этот
+Detrimindexta, not the other	Detrimindexta, а не ту
+thing, Karvodailnirol, to	другую штуку, Karvodailnirol, чтобы
+make the Counteragent.	сделать Counteragent.
+Sorry, they both look	Извини, для меня они оба
+the same to me. And, well,	одинаковые. Да и, ну,
+so do all the letters of	все буквы алфавита
+the alphabet. You mind	тоже. Ты не против
+trying this out again?	попробовать ещё раз?
+Just 1 more Alcohol...	Всего ещё 1 Alcohol...
+Hey, I promise!	Эй, обещаю!
+I won't screw it up	В этот раз я не
+this time. We'll	облажаюсь. Мы
+do this for sure~	точно это сделаем~
+Heh heh! Looks like	Хе-хе! Похоже,
+we solved the case!	дело раскрыто!
+The water wasn't really	Воду на самом деле не
+poisoned... Just colored	отравили... Только покрасили,
+to look suspicious. See?	чтобы казалась подозрительной. Видишь?
+Completely safe to drink.	Совершенно безопасно пить.
+Anyway, looks like	Как бы то ни было, похоже,
+we're done here. You	здесь мы закончили. Ты
+mind taking my report over	не против отнести мой отчёт
+to the next Rogue agent?	следующему агенту разбойников?
+Comodo, okay?	Comodo, хорошо?
+Al De Baran, okay?	Al De Baran, хорошо?
+in Al De Baran gets	в Al De Baran получит
+Huh, the guy in	Хм, тип в
+Al De Baran wouldn't	Al De Baran не
+take it? Oh! That's why!	взял его? О! Вот почему!
+I meant Comodo! You gotta	Я имел в виду Comodo! Тебе нужно
+go to Comodo! Heh, my bad~	идти в Comodo! Хе, моя ошибка~
+in Comodo gets	в Comodo получит
+Hey, partner, how's	Эй, напарник, как
+it going? I'm sorry	дела? Извини,
+if I'm a bit of a hassle	если со мной немного
+to work with. I might lack	трудно работать. Может, мне
+book smarts, but I make	не хватает книжных знаний, но я
+up for it some with my saavy.	возмещаю смекалкой.
+You've got too many	У тебя слишком много
+things on you. Why	вещей. Почему бы
+don't you put some	не положить часть
+of it in Kafra Storage	в Kafra Storage
+before talking to me, eh?	перед разговором со мной, а?
+You're the one	Это ты
+that helped take	помог
+down the Z Gang?	одолеть банду Z?
+Heh! Good work~	Хе! Хорошая работа~
+Who are you? Hm.	Кто ты? Хм.
+You know, Rogues are	Знаешь, разбойники
+tricky and hard to catch,	хитрые и неуловимые,
+so I'm gonna teach you to	так что я научу тебя
+carry yourself through some	держать себя в руках через
+self-discipline. Got it?	самодисциплину. Понял?
+Discipline! You need it!	Дисциплина! Она тебе нужна!
+From here on out,	Отныне
+I want you to yell	я хочу, чтобы ты кричал
+''Yes, sir!'' when you	«Так точно!», когда
+acknowledge my instructions.	подтверждаешь мои указания.
+You got that! Loud and clear!	Понял! Громко и чётко!
+Hm. Let's try that again...	Хм. Попробуем ещё раз...
+Let me hear you say it louder!	Хочу услышать это громче!
+Nice!	Отлично!
+Okay, now for your	Ладно, теперь твои
+training instructions...	тренировочные указания...
+There's a rumor that a monster	Ходят слухи, что монстр
+has invaded the village, but	вторгся в деревню, но
+I'm sure it's just someone	уверен, это просто кто-то
+trying to scare the public.	пытается напугать людей.
+I'm pretty sure the, uh,	Я вполне уверен, что, э-э,
+perp is wearing a mask to	преступник носит маску, чтобы
+fool people into thinkin'	заставить людей думать,
+fhe's monster. This means...	что он монстр. Значит...
+Your mission is to bring	Твоё задание — принести
+me some monsters masks.	мне несколько масок монстров.
+What's your mission?!	Какое твоё задание?!
+Bring monster masks!	Принести маски монстров!
+Groove.	Класс.
+Alright, bring me	Ладно, принеси мне
+^FF00002 scary lookin'	^FF00002 страшные
+monster masks^000000.	маски монстров^000000.
+Just 2, and make	Всего 2, и
+sure they're scary.	чтобы они были страшные.
+you're doin'? I'm	что ты делаешь? Меня
+pretty insulted, seeing	это очень оскорбляет, когда
+as you're all defiant like	ты вот так дерзко
+this. How do you expect	себя ведёшь. Как ты собираешься
+to become a good Rogue?!	стать хорошим разбойником?!
+So... You bring	Итак... Ты принёс
+the masks like	маски, как
+a good little soldier?	послушный маленький солдат?
+Uh huh.	Ага.
+Hey, remember our	Эй, помнишь наше
+little rule? I even	маленькое правило? Я даже
+clued you off when	подсказал тебе, когда
+I said ''soldier!'' Heh~	сказал «солдат!» Хе~
+Look, I know I gave you	Слушай, знаю, я тебе
+a hard time. And don't worry,	изрядно досаждал. И не волнуйся,
+I'm not gonna take your masks.	я не заберу твои маски.
+I just wanted to train you	Я просто хотел вымуштровать тебя,
+to be the best Rogue that	чтобы ты стал лучшим разбойником,
+you can be. Understand?	каким можешь быть. Понимаешь?
+Eh? So what's this	Э? А что это за
+note you keep carrying	записка, которую ты постоянно
+around in your hand?	держишь в руке?
+Hmmm... Mmmhmmm... Oh!	Хм-м... М-м-хм... О!
+Aw, nuts! Why didn't	Эх, чёрт! Почему же ты
+you say something?	ничего не сказал?
+I thought you were	Я думал, ты
+here to take the Job	пришёл сдавать
+change test for Rogues!	экзамен на смену профессии на разбойника!
+Aw man, you came all this	Эх, ты проделал весь этот
+way to help me out, and	путь, чтобы мне помочь, а
+I thought I--I'm really,	я подумал--Мне правда,
+really sorry! It's just	правда жаль! Просто
+that I got you mixed up	я перепутал тебя
+with a trainee I'm expecting...	с учеником, которого жду...
+not tell anyone, yeah?	никому не говори, ладно?
+Consider this... I dunno,	Считай это... Не знаю,
+an insider look into the	взглядом изнутри на
+Rogue world if you would.	мир разбойников, если хочешь.
+I won't tell anyone.	Я никому не скажу.
+Whoa! Whoa!	Ого! Ого!
+You can knock	Можешь уже
+that off now.	перестать.
+Thanks, I really	Спасибо, я очень
+appreciate it.	ценю это.
+Thanks. I knew I could	Спасибо. Я знал, что как-то
+trust you somehow!	могу тебе доверять!
+Anyway, you've got one	Как бы то ни было, тебе осталось
+last place to go, Morroc.	последнее место — Morroc.
+Check in with the Rogue	Зайди к агенту разбойников
+agent over there, will you?	там, хорошо?
+Oh, and take this food	О, и возьми эту еду
+with my apologies, 'kay?	с моими извинениями, лады?
+Wait, something	Постой, что-то
+isn't quite right. You	не так. Ты
+mind coming back	не против прийти
+a little later?	немного позже?
+Hey, be safe on your	Эй, береги себя
+way to Morroc, alright?	по дороге в Morroc, хорошо?
+Rogue agent over there.	агента разбойников там.
+Oh, and mum's the word	О, и о моей маленькой ошибке —
+on my little mistake~	ни слова~
+Hey, didja even bother	Эй, ты вообще
+to bring the masks?	принёс маски?
+Go back and find them!	Возвращайся и найди их!
+Oh, hey, you're back?	О, эй, ты вернулся?
+Weren't you already on	Разве ты уже не
+your way to Morroc?	направлялся в Morroc?
+Heh, looks like we	Хе, похоже, мы
+solved this case~	раскрыли это дело~
+we don't have to	нам не нужно
+worry about that	волноваться из-за этой
+crummy ol' Z Gang.	жалкой старой банды Z.
+Until the world is	Пока мир не
+free of evil and all	избавится от зла и всего
+that, the Rogues'll	такого, у разбойников
+always have work to do.	всегда будет работа.
+Why are you still	Почему ты всё ещё
+sticking around?	тут крутишься?
+something more	какие-то более важные
+important to do?	дела?
+A case? What are you...?	Дело? Что ты...?
+Ask somebody else. I don't	Спроси кого-нибудь другого. Я не
+know what you're saying.	понимаю, о чём ты.
+Leave me alone, and	Оставь меня в покое и
+just let me relax~	дай отдохнуть~
+Ahhh, what'd I do	А-а-ах, чего бы я не отдал
+for a nice jug of	за хороший кувшин
+frosty beer now~	холодного пива~
+Oh, yeah, I'm almost	О, да, я почти
+done with my investigation.	закончил своё расследование.
+The Z Gang has been	Банда Z
+causing trouble everywhere.	бесчинствует повсюду.
+It's just mischief, but...	Это лишь шалости, но...
+If I got my hands on them...	Если бы я до них добрался...
+Anyway, that gang is	Как бы то ни было, эта банда
+drawing a lot of flak	навлекает немало осуждения
+to Morroc. I mean, they	на Morroc. То есть они
+kind of live here, so...	вроде как здесь живут, так что...
+I don't know who these	Не знаю, кто эти
+pranksters are, but once	шутники, но как только
+I get my hands on them...	я до них доберусь...
+I'm gonna--! I'm gonna--!	Я им--! Я им--!
+Hurry up, and report	Поторопись и отнеси
+for me to the Rogue	мой отчёт в Гильдию
+Guild. While you do that,	разбойников. А пока ты это делаешь,
+I think I'll enjoy a drink~	я, пожалуй, выпью~
+Ahahaha,	А-ха-ха,
+this feels good!	как хорошо!
+Good ol' beeeer~	Старое доброе пи-и-иво~
+Me like meat, muheh.	Моя любить мясо, му-хе.
+You! Look tempting.	Ты! Выглядеть вкусно.
+Me want to taste you.	Моя хотеть тебя попробовать.
+^FF3355*Crunch* Crunch*^000000	^FF3355*Хрум* Хрум*^000000
+NooOOoOOoOoO~!	Не-е-е-е-е-ет~!
+It long time since I had meat	Давно моя не есть мясо
+so... so good. You taste	такое... такое вкусное. Ты
+good. Alreg give you this	вкусный. Алрег дать тебе это
+for payback. Present!	в отплату. Подарок!
+*Burrrp*	*Ры-ы-ык*
+Ow~! What are you	Ой~! Что ты
+trying to do, kill me?!	делаешь, хочешь меня убить?!
+Hm? Oh, no no no.	Хм? О, нет-нет-нет.
+Me am trying to eat you.	Моя пытаться тебя съесть.
+Living one...	Живой...
+Listen to this song...	Послушай эту песню...
+It's been sung by many for a	Её пели многие и
+long time, but nobody knows	долго, но никто не знает,
+when it was made or who wrote it.	когда её сложили и кто её написал.
+^FF00001. Mountain sunset to the west	^FF00001. Mountain sunset to the west
+^FF00002. Where the purple dusk falls 	^FF00002. Where the purple dusk falls 
+^FF00003. Surrounded by beautiful melody	^FF00003. Surrounded by beautiful melody
+^FF00004. You become the key that ignores its master^000000	^FF00004. You become the key that ignores its master^000000
+Okay, wait! Here's a test for you!	Ладно, постой! Вот тебе испытание!
+Write down the first line of the song.	Напиши первую строку песни. (по-английски)
+Write down the second line of the song.	Напиши вторую строку песни. (по-английски)
+Write down the third line of the song.	Напиши третью строку песни. (по-английски)
+Write down the fourth line of the song.	Напиши четвёртую строку песни. (по-английски)
+Excellent...!	Превосходно...!
+So you've been listening~!	Значит, ты слушал~!
+That makes you one of my	Значит, ты один из моих
+favorite guests. Here's a	любимых гостей. Вот
+little reward for you.	маленькая награда для тебя.
+Lastly, I hope you will show your	Напоследок, надеюсь, ты будешь проявлять
+respect to other Bards, just as	уважение к другим бардам, так же как
+you have done for me.	проявил его ко мне.
+*Sigh*... If you had only	*Вздох*... Если бы ты только
+listened to me, it would	меня слушал, ответить
+have been easy to answer.	было бы легко.
+Try to remember the line	Попробуй вспомнить строку
+and try again!	и попробуй ещё раз!
+I wonder what the lyrics mean...	Интересно, что означают слова...
+They seem quite profound...	Они кажутся очень глубокими...
+I have the feeling that this song	У меня такое чувство, что эта песня
+carries some secret.	скрывает какую-то тайну.
+Hey you! Make yourself useful	Эй ты! Сделай что-нибудь полезное
+and throw this away when you leave.	и выброси это, когда уйдёшь.
+Gosh, what's with this store?	Ох, что с этим магазином?
+How did I end up hiring such useless employees...?	Как я умудрился нанять таких бесполезных работников...?
+^3355FFYou see a big, heavy piano.	^3355FFТы видишь большое тяжёлое пианино.
+You get the feeling that	Тебе кажется, что
+its music would sound magnificient.^000000	его музыка звучала бы великолепно.^000000
+^3355FFAs you examine the piano,	^3355FFОсматривая пианино,
+you find that 7 keys	ты замечаешь, что 7 клавиш
+are missing in the	не хватает в середине
+middle of the keyboard.	клавиатуры.
+If you had all the keys,	Если бы у тебя были все клавиши,
+you could play music...^000000	ты мог бы играть музыку...^000000
+^3355FFYou took the keys you've found	^3355FFТы взял найденные клавиши
+and inserted them into	и вставил их
+each empty space.^000000	в каждое пустое место.^000000
+^3355FFBut then you realize	^3355FFНо тут ты понимаешь,
+that you're missing the last	что не хватает последней
+key for the space on the far	клавиши для места крайнего
+left of the keyboard...^000000	слева на клавиатуре...^000000
+^3355FFAs you bend towards	^3355FFКогда ты наклоняешься к
+the final empty key space	последнему пустому месту,
+to take a better look at it...^000000	чтобы лучше его рассмотреть...^000000
+^3355FFYou begin to feel dizzy and	^3355FFУ тебя начинает кружиться голова,
+your body feels as if it were	а тело будто
+floating in air. Then, your	парит в воздухе. Потом
+vision starts to blur...^000000	в глазах начинает расплываться...^000000
+Huh? ...You're alive, aren't you?	А? ...Ты ведь живой, правда?
+I'm not sure how more of you are	Не знаю, как вас столько
+able to get here and I don't	сюда попадает, и не
+know your reasons for coming,	знаю, зачем вы приходите,
+but this place is dangerous for	но это место опасно для
+I am sending you back	Я отправляю тебя обратно
