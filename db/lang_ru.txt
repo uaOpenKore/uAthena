@@ -85557,3 +85557,303 @@ The investigators we employ	Следователи, которых мы нанимаем,
 more, then you'd need to	больше, тебе придётся
 from a higher ranking officer.^000000	от старшего по званию офицера.^000000
 Oh, and you're prohibited	А, и тебе запрещено
+in our temple usually pale	из нашего храма обычно меркнут
+in comparison to you foreign	по сравнению с вами, иноземными
+adventurers, so I have faith	искателями приключений, так что я верю,
+that you can do it. Still,	что ты справишься. Впрочем,
+it'll be quite dangerous.	это будет довольно опасно.
+If you can do this, I'll	Если справишься, я
+tell you the location of	скажу тебе, где
+that place: we usually call	то место: мы обычно зовём
+it the monastery. It used to	его монастырём. Когда-то это был
+be an actual monastery, but we	настоящий монастырь, но теперь мы
+use it to hold captives now.	держим там пленников.
+I'm sorry, but I can't tell	Извини, но больше ничего
+you anything else about that	не могу сказать о том
+old place. It's located to the	старом месте. Оно к
+southwest of Veins across the	юго-западу от Veins, за
+sea. You should be able to find	морем. Лодку можно найти
+a boat at South Veins Beach.	на пляже South Veins.
+However... Never mind.	Впрочем... Неважно.
+I'd like to help you more,	Я хотел бы помочь больше,
+but I'd be compromising my	но это подставило бы
+position. I'm sorry. Please	меня. Извини. Пожалуйста,
+come back and tell me if	вернись и расскажи, если
+you learn anything there.	что-то там узнаешь.
+I'll send a message to the	Я отправлю сообщение
+magistrate of Veins. If you	магистрату Veins. Если
+talk to him, he'll provide you	поговоришь с ним, он даст
+with some useful information	тебе полезную информацию
+for your journey. Good luck.	в дорогу. Удачи.
+Going to the monastery	Добраться до монастыря —
+isn't the problem: coming	не проблема: вернуться
+back here alive will probably	сюда живым — вот что, наверное,
+be the real challenge for you.	будет для тебя настоящим испытанием.
+We can't send any troops	Мы не можем послать туда войска,
+there until we understand	пока не поймём, с чем
+what they'd be confronting	они там столкнутся.
+there. That's why we need	Поэтому нам и нужно, чтобы ты
+you to investigate the area.	разведал ту местность.
+You found this journal	Ты нашёл этот дневник
+in the monastery? Perfect.	в монастыре? Отлично.
+Let me read it, and see	Дай-ка прочитаю, посмотрим,
+what we can learn...	что мы можем узнать...
+Hmm, this sounds really	Хм, звучит очень
+bad. This is tragic, especially	плохо. Это трагедия, особенно
+we kept so many important	раз мы держали там столько важных
+people over there. I'll request	людей. Я попрошу
+to dispatch troops there right	немедленно отправить туда войска.
+away. Something must be done.	Нужно что-то делать.
+There are too many problems	Сейчас нам приходится иметь дело
+we have to confront now, but	со слишком многими проблемами, но
+this monastery issue needs	это дело с монастырём должно
+top priority. We won't be able	иметь высший приоритет. Мы не справимся,
+to handle it if another threat	если оттуда придёт
+comes from that place.	ещё одна угроза.
+I suppose that Arunafeltz	Полагаю, Arunafeltz
+and Rune-Midgarts will be too	и Rune-Midgarts будут слишком
+busy with their own internal	заняты своими внутренними
+issues to commit to war.	делами, чтобы воевать.
+High Priest Zhed will be	Верховный жрец Зед
+glad to know about this.	будет рад об этом узнать.
+You wanted to ask me about	Ты хотел спросить меня о
+Beken--High Priest Zhed?	Бекен-- верховном жреце Зеде?
+I can't do anything for him.	Я ничем не могу ему помочь.
+He dug his own grave by	Он сам себе вырыл яму,
+allowing you into the	пустив тебя на
+holy ground, didn't he?	святую землю, разве нет?
+I thought I warned you	Я ведь предупреждала тебя
+before to stay out of trouble.	держаться подальше от неприятностей.
+I'm not here to discuss	Я здесь не для того, чтобы
+that. But I happened to	это обсуждать. Но я случайно
+hear that you're the only	услышал, что ты единственная,
+person that can help him now.	кто может ему сейчас помочь.
+It's true that Zhed and	Правда, когда-то мы с Зедом
+I used to work well together,	хорошо работали вместе,
+but we no longer share the	но мы больше не разделяем
+same dream. You'd better find	одну мечту. Лучше найди
+someone else. Unlike him,	кого-то другого. В отличие от него,
+I actually want a war.	я правда хочу войны.
+Weren't you guys friends?	Разве вы не были друзьями?
+Besides, you don't seem as	К тому же ты не кажешься такой же
+aggressive as those other	агрессивной, как другие
+hard liner priests.	жрецы-радикалы.
+Aggressive? Hmpf. If you	Агрессивной? Пф. Если
+take a good look at those	хорошо присмотришься к тем
+moderates, you'll see that	умеренным, увидишь, что
+they oppose war, but they're	они против войны, но
+also totally corrupt. In fact, they committed worse atrocities!	ещё и насквозь коррумпированы. На самом деле они творили худшие злодеяния!
+The moderates conducted	Умеренные проводили
+inhumane testing on living	бесчеловечные опыты на живых
+creatures, even humans!	существах, даже на людях!
+And Zhed and I... Could do	А мы с Зедом... Могли
+nothing but pray to Freya.	лишь молиться Фрейе.
+Only war can this this chaos!	Лишь война положит конец этому хаосу!
+We need to start all	Нам нужно начать всё
+over again. I can't help	сначала. Я не могу помочь
+Zhed. Please leave...	Зеду. Пожалуйста, уходи...
+you can change High	ты сможешь переубедить верховную
+Priestess Niren's mind.	жрицу Нирен.
+For now, you'd better talk	Пока что лучше поговори
+to High Priest Zhed.^000000	с верховным жрецом Зедом.^000000
+Fine. If you're so sure	Ладно. Если ты так уверен
+of yourself, then you won't	в себе, то не будешь возражать
+mind reading this letter	прочитать это письмо
+from High Priest Zhed.	от верховного жреца Зеда.
+^3355FFNiren angrily grabbed the	^3355FFНирен сердито выхватила
+letter, ripped the envelope	письмо, разорвала конверт
+open, and began to read his	и начала читать его
+message. Her stern face slowly	послание. Её суровое лицо постепенно
+softened as she slowly scanned	смягчалось, пока она медленно читала,
+what Zhed had to tell her.^000000	что хотел сказать ей Зед.^000000
+That Zhed... He always	Этот Зед... Он всегда
+did have a way with words.	умел подобрать слова.
+I suppose the old saying is	Наверное, старая поговорка
+true: the pen truly is mightier	верна: перо правда сильнее
+than the sword. *Sigh...*	меча. *Вздох...*
+High Priestess	Верховная жрица
+Niren? Are you okay?	Нирен? С вами всё в порядке?
+thank you. I guess	спасибо. Наверное,
+I'm just a little tired.	я просто немного устала.
+I have to admit, there's truth	Должна признать, в словах Зеда есть
+in what Zhed's saying. We	правда. Мы
+have a duty to protect our	обязаны защищать наш
+people, the pope, our holy	народ, Папу, нашу святую
+ground. But I need to think...	землю. Но мне нужно подумать...
+Would you give me some	Не оставишь меня ненадолго
+time to myself? I'll let you	одну? Я сообщу тебе,
+know once I've made a decision.	как только приму решение.
+High Priestess Niren,	Верховная жрица Нирен,
+you must be really tired.	вы, наверное, очень устали.
+You look pale for some reason.	Вы почему-то бледны.
+I do feel rather drained.	Я правда чувствую себя опустошённой.
+I don't know why I've been	Не знаю, почему я так долго
+holding on to this hatred for	держалась за эту ненависть.
+so long. I guess I can finally	Наверное, наконец могу
+just cast it to the winds...	просто развеять её по ветру...
+What was your name?	Как тебя зовут?
+You had the chance to talk	Когда-то у тебя была возможность поговорить
+with our pope once, but I doubt	с нашей Папой, но сомневаюсь,
+you'll be able to do so again	что удастся ещё раз
+^3311FFin private^000000. You'll definitely	^3311FFнаедине^000000. Для этого тебе точно
+need our help for that end.	понадобится наша помощь.
+Does this mean that	Значит ли это, что
+you've decided to work	вы решили снова работать
+with Zhed again?	с Зедом?
+^3355FFNiren quietly nodded	^3355FFНирен молча кивнула
+her head, and then	головой, а потом
+resumed talking.^000000	продолжила.^000000
+I'm still not sure if	Я ещё не уверена, смогу ли
+I can join him in the long	быть с ним до конца.
+run. I mean, talking to the	То есть разговор с
+pope might not result in	Папой может ничего
+anything, actually. But	и не дать. Но
+it's still worth a try.	попробовать всё равно стоит.
+However, I've never	Впрочем, я никогда не
+doubted Zhed's dedication	сомневалась в преданности Зеда
+to Arunafeltz. He deserves	Arunafeltz. Он заслуживает
+another chance from me.	ещё одного шанса от меня.
+Our pope is always surrounded 	Нашу Папу всегда окружают
+by priests and followers sent	жрецы и последователи, которых присылает
+by High Priest Vildt. He always	верховный жрец Вильдт. Он всегда
+manages to keep his eyes and	умудряется держать возле неё свои глаза и
+ears on her. We need to get	уши. Нам нужно как-то избавиться
+those spies away somehow...	от этих шпионов...
+What can we do	Что же нам тогда
+about them, then?	с ними делать?
+For now, just approach	Пока что просто подойди
+the pope as if you just	к Папе, будто просто
+wanted to leisurely chat.	хочешь непринуждённо поговорить.
+While you're doing that,	А тем временем
+try to gather information	попробуй собрать информацию
+from the priests around her.	у жрецов вокруг неё.
+Sure thing. You	Конечно. Можете
+can count on me!	на меня положиться!
+Ugh, this is giving me	Ох, у меня от этого
+a headache. There's	голова болит. Слишком много
+too much to consider...	всего нужно учесть...
+Too much at stake here...	Слишком много на кону...
+Just approach the pope	Просто подойди к Папе
+for a chat, and see what	поговорить и посмотри, что
+you can learn from the	можно узнать от
+other priests around her.	других жрецов вокруг неё.
+How is the pope?	Как Папа?
+I haven't had the chance	Я давно не имела возможности
+to meet her recently, so...	с ней встретиться, так что...
+Well, she doesn't seem	Что ж, она, кажется,
+very well, just like the	не очень хорошо, как и
+last time I saw her. I didn't	в прошлый раз. Обо всех тех
+learn anything about all those	жрецах я ничего не узнал.
+priests. Just that they've been	Только то, что они без остановки
+working in the temple non-stop.	работают в храме.
+Yes, they've been by her	Да, они возле неё
+side twenty-fours a day.	двадцать четыре часа в сутки.
+It's been like that for years.	Так уже много лет.
+Oh, High Priestess Niren,	О, верховная жрица Нирен,
+I love working for you, but	я люблю работать на вас, но
+sometimes I wish I could leave	иногда хочу уйти
+just to see my family. Even	просто повидать родных. Хотя бы
+just once a year would be nice.	раз в год было бы хорошо.
+You're absolutely right.	Ты абсолютно права.
+That gives me an idea.	Это навело меня на мысль.
+You all need a vacation.	Вам всем нужен отпуск.
+I should reward everyone	Стоит наградить всех
+in the Sky Garden for their	в Небесном саду за их
+contribution. However,	вклад. Однако
+they were hired by Vildt,	их нанял Вильдт,
+so I can't directly give them	так что я не могу прямо дать им
+leave for vacation. Hmm...	отпуск. Хм...
+Sippie...	Сиппи...
+I'll need a pen	Мне понадобятся перо
+and some paper.	и бумага.
+Yes, ma'am.	Да, госпожа.
+I administered a blessing	Я благословила
+for a child from a native	ребёнка из коренной
+family, and they were very	семьи, и они были очень
+grateful since most of the	благодарны, ведь большинство
+priests shun the natives.	жрецов чураются коренных.
+It turns out that this	Оказалось, что этот
+child is gifted at forgery.	ребёнок одарён в подделках.
+She doesn't like being too	Она не любит быть слишком
+close to other people, but	близко к другим людям,
+that's beside the point.	но это не важно.
+Here, take this letter.	Вот, возьми это письмо.
+Ah, and take this file that	А, и возьми эту папку, в которой
+contains a sample of Vildt's	есть образец почерка
+handwriting. Bring them to	Вильдта. Отнеси их
+a girl named Ishmael in a	девушке по имени Ишмаэль в
+village in North Rachel.	деревне в Северном Rachel.
+I hope she'll help us...	Надеюсь, она нам поможет...
+Please deliver my letter	Пожалуйста, доставь моё письмо
+and that file to Ishmael in	и ту папку Ишмаэль в
+North Rachel. Hopefully,	Северный Rachel. Надеюсь,
+she can use her talents	она сможет применить свой дар,
+to help us out.	чтобы нам помочь.
+Have you met with Ishmael?	Ты встретился с Ишмаэль?
+^3355FFYou handed Niren the	^3355FFТы передал Нирен
+file forged by Ishmael.^000000	папку, подделанную Ишмаэль.^000000
+Perfect! This forgery is	Отлично! Эта подделка
+so well done, I'm sure	такая удачная, что я уверена,
+that even Vildt won't be	даже Вильдт не
+know if he wrote it or not.	поймёт, писал он это или нет.
+I'm going to use this to	Я воспользуюсь этим, чтобы
+send the priests and followers	отправить жрецов и последователей
+on vacation. Then me and Zhed	в отпуск. Тогда мы с Зедом
+can talk to the pope without	сможем поговорить с Папой без
+any unecessary interruptions.	лишних помех.
+I really don't want to burden	Я правда не хочу обременять
+our pope with what Zhed and I	нашу Папу тем, что мы с Зедом
+have to say... But that's much	должны сказать... Но это
+preferable to doing nothing	куда лучше, чем ничего не делать
+and experiencing the downfall	и увидеть упадок
+of our beloved Arunafeltz.	нашего любимого Arunafeltz.
+Sippie, please	Сиппи, пожалуйста,
+deliver this vacation	доставь это разрешение на
+approval to the priests and	отпуск жрецам и
+followers in the Sky Garden.	последователям в Небесном саду.
+Yes, ma'am!	Да, госпожа!
+please go back to Zhed,	пожалуйста, возвращайся к Зеду
+and let him know everything	и скажи ему, что всё
+is ready. Then I want you to	готово. Потом я хочу, чтобы ты
+meet us in the ^3131FFSky Garden^000000.	встретился с нами в ^3131FFНебесном саду^000000.
+We need to hurry and	Нужно поторопиться и
+do this before High	сделать это, пока верховный
+Priest Vildt realizes	жрец Вильдт не понял,
+what we are doing.	что мы делаем.
+^3131FFYou seem to have	^3131FFПохоже, ты
+misplaced Ishmael's file.^000000	потерял папку Ишмаэль.^000000
+Please hurry back	Пожалуйста, поторопись обратно
+to High Priest Zhed.	к верховному жрецу Зеду.
+I'm so proud of our pope!	Я так горжусь нашей Папой!
+Did you hear her wonderful	Ты слышал её чудесную
+speech? Well, I should say	речь? Ну, следует сказать,
+those are the words of Freya,	это слова Фрейи,
+but... Well, you know. Hohoho!	но... Ну, ты понимаешь. Хо-хо-хо!
+Our priests may have acted	Наши жрецы, возможно, действовали
+selfishly, but they are still	эгоистично, но они всё же
+committed to Arunafeltz's	преданы благополучию
+welfare. Things should	Arunafeltz. Теперь всё
+change for the better now.	должно измениться к лучшему.
+I'm ashamed that I strayed	Мне стыдно, что я сошла
+from the path of peace and	с пути мира и
+almost endangered my country.	чуть не подвергла страну опасности.
+I'm glad Zhed brought me back	Я рада, что Зед вернул мне
+my senses. From now on, I'll	рассудок. Отныне я
+repent for my sins with Zhed.	буду искупать грехи вместе с Зедом.
+I hope the goddess can	Надеюсь, богиня
+forgive me. Ah, and you	простит меня. А, и ты
+should know that Zhed is	должен знать, что Зед
+waiting for you. Why don't	ждёт тебя. Почему бы
+you go see him now?	тебе не пойти к нему сейчас?
+^3355FFNiren softly smiles	^3355FFНирен мягко улыбается
+at you, and you realize	тебе, и ты понимаешь,
+that it's the first time	что впервые
+that you've seen that	видишь такое
+expression on her face.^000000	выражение на её лице.^000000
+Thanks to you and	Благодаря тебе и
+Bekento, I think I've	Бекенто, кажется, я
+finally found my way.	наконец нашла свой путь.
+Man, I feel great! Hah hah!	Ох, как мне хорошо! Ха-ха!
+Hey, gimme one more drink!	Эй, налей мне ещё!
+So--*Hic* What I was...	Так--*Ик* Что я там...
+Oog, dizzy... I say sayin',	Ох, голова кружится... Говорю же,
