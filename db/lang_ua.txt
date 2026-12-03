@@ -108057,3 +108057,303 @@ Um, that's probably right...	Е-е, мабуть, так...
 the ^006400Wandering Merchant^000000!!	^006400Мандрівний торговець^000000!!
 Hey!! Before... hiccup..	Агов!! Перш... ік..
 you called me a fraud	ти назвав мене шахраєм
+and now you call me a thief?	а тепер називаєш злодієм?
+I might dupe some people	Я, може, когось і ошукую,
+but I never stole a thing!	але ніколи нічого не крав!
+The Wandering Merchant	Мандрівний торговець
+is definitely the robber!!	точно злодій!!
+Your hair color!!	Твій колір волосся!!
+According to Luen's statements, an unfamiliar person with short, red hair was hurriedly running somewhere.	За свідченнями Luen, незнайома особа з коротким рудим волоссям кудись поспіхом бігла.
+This kind of robbery is rare in this neighborhood.	Такі пограбування в цьому районі рідкість.
+In other words, it's very likely that a stranger to this area would be responsible.	Інакше кажучи, дуже ймовірно, що винен чужак.
+More importantly, smell of alcohol wreaks from you right now!!	А головне — від тебе зараз тхне спиртним!!
+Among the stolen items were two bottles of alcohol as well!	Серед украденого було й дві пляшки спиртного!
+Wandering Merchant!	Мандрівний торговцю!
+Since your business was suffering, you broke into the house and stole things.	Оскільки твоя торгівля занепадала, ти вдерся в дім і вкрав речі.
+All the while, you took	А заразом ти взяв
+2 bottles of alcohol and	2 пляшки спиртного й
+drank them!!	випив їх!!
+This is unfair!!	Це несправедливо!!
+I'll tell you the money I make every day.	Я скажу тобі, скільки заробляю щодня.
+My business is going really well!!	Моя торгівля йде дуже добре!!
+I have no reason to rob houses!	Мені нема чого грабувати будинки!
+But, the alcohol stench...	Але цей сморід спиртного...
+I didn't steal any alcohol.	Я не крав жодного спиртного.
+I just drank the ones I bought	Я лише випив те, що купив
+with my own money!!	за власні гроші!!
+Hmm, But...	Хм, але...
+Just because I am a stranger you think you can accuse me without reason?	Лише тому, що я чужинець, можна мене безпідставно звинувачувати?
+How could you treat someone like this solely based on the fact that he's a stranger?	Як можна так поводитися з кимось лише тому, що він чужинець?
+I'm... I'm sorry...	Я... Вибачте...
+^006400Dames^000000!!	^006400Dames^000000!!
+Dames is definitely the one!!	Це точно Dames!!
+Because his wife nags all the time.	Бо дружина постійно пиляє його.
+During interrogation, Dames said he was getting tired of the constant fighting and was getting exhuasted from his wife asking him to buy him this and that all the time.	На допиті Dames сказав, що втомився від постійних сварок і виснажився від того, що дружина весь час просить купити то одне, то інше.
+Dames said he was fighting more often and that their marriage was suffering.	Dames сказав, що вони дедалі частіше сваряться і що їхній шлюб страждає.
+Dames! I could sense that	Dames! Я відчув, що
+you wanted to release	ти хотів скинути
+the stress you got from	напругу, яку тобі завдала
+your wife.	дружина.
+That's why	Тому
+you wanted to take revenge on	ти хотів помститися
+your wife, hid the necklace,	дружині, сховав кулон
+and acted like the house	і вдав, що дім
+was robbed.	пограбували.
+This is totally unfair!!	Це зовсім несправедливо!!
+Even if I was	Навіть якби я був
+stressed out,	у стресі,
+what is the point of	навіщо мені
+hiding the necklace that	ховати кулон, який
+I bought for her?	я сам їй купив?
+That's... probably for revenge...	Це... мабуть, для помсти...
+For revenge?!	Для помсти?!
+Don't even say such a word!	Навіть не кажи такого слова!
+We lived as husband and wife	Ми прожили як чоловік і дружина
+for decades and you think	десятки років, а ти думаєш,
+a little bit of stress will	що трохи стресу
+ruin everything?	все зруйнує?
+That's such ludicrous logic!!	Яка безглузда логіка!!
+Why are you blaming my husband?	Чому ти звинувачуєш мого чоловіка?
+Why don't you think straight?!	Чому ти не думаєш як слід?!
+^006400Balumin^000000!!	^006400Balumin^000000!!
+I'm the robber??	Я злодій??
+No way!!	Не може бути!!
+Balumin is	Balumin
+definitely the robber!!	точно злодій!!
+Because Dames wouldn't lend him money...	Бо Dames не позичив йому грошей...
+He said that he met with Dames	Він сказав, що зустрічався з Dames
+and that his financial state 	і що його фінансове становище
+is unstable recently.	останнім часом нестабільне.
+And I heard that you secretly	І я чув, що ти потай
+asked to borrow some money.	просив позичити грошей.
+But I know that Dames didn't	Але я знаю, що Dames
+lend you money.	не позичив тобі грошей.
+And I'm sure that made you	І певен, через це ти
+feel disappointed and upset.	почувався розчарованим і засмученим.
+With the financial need,	Через фінансову скруту
+you ultimately decided	ти зрештою вирішив
+to rob the house!!!!	пограбувати дім!!!!
+This is just unfair!	Це просто несправедливо!
+As you saw earlier,	Як ти бачив раніше,
+all I did today was	сьогодні я лише
+of blooming flowers..	в краю квітучих квітів..
+How could I go and	Як я міг піти
+rob the house, too?	й ще й пограбувати дім?
+That's because....	Бо....
+Besides, Dames and I	До того ж ми з Dames
+are friends of 20 years.	друзі вже 20 років.
+Do you think I'll do	Думаєш, я зроблю
+something like that just	таке лише
+for some money?	заради грошей?
+That's right.. There's no way	Саме так.. Мій друг ніяк
+my friend would do such a thing!!	не міг такого зробити!!
+Even if he did so,	Навіть якби він таке зробив,
+I won't hold him responsible!	я не вважав би його винним!
+It would probably be my fault that	Мабуть, це була б моя провина,
+I didn't understand him better.	що я не зрозумів його краще.
+^006400Cruyan^000000!!	^006400Cruyan^000000!!
+I'm th... the robber?	Я з... злодій?
+Cruyan is definitely the robber!	Cruyan точно злодій!
+Revenge on Luen's parents	Помста батькам Luen
+To prepare for his personal expenses	Щоб роздобути гроші на свої витрати
+To gain permission to date Luen	Щоб отримати дозвіл зустрічатися з Luen
+He must have stolen the 	Він, мабуть, украв
+necklace to take revenge on 	кулон, щоб помститися
+the opposition he faced from	Rosa за те, що вона
+Rosa regarding his relationship with Luen!	була проти його стосунків із Luen!
+As you saw earlier, Rosa would	Як ти бачив раніше, Rosa
+frequently yell at Cruyan, and	часто кричала на Cruyan, а
+anyone who received that kind of 	в будь-кого, з ким так
+treatment will begin developing	поводяться, з'являється
+some kind of vindictiveness.	якась мстивість.
+I'm... I'm not the robber!!	Я... Я не злодій!!
+Prove it!!	Доведи!!
+I love Luen!!	Я кохаю Luen!!
+If I committed such a crime,	Якби я скоїв такий злочин,
+I might never be able	я, можливо, більше ніколи
+to meet Luen again.	не зміг би бачитися з Luen.
+Why would I do such 	Навіщо мені робити
+a crazy thing?	таке божевілля?
+Well, that's because...	Ну, бо...
+Besides, if I did such a thing, Luen probably wouldn't like me anymore.	До того ж, якби я таке зробив, я б, мабуть, більше не подобався Luen.
+Who would like a guy	Кому сподобається хлопець,
+that is vindictive against	що мститься
+her own mother?	її власній матері?
+I want to earn her trust and become a worthy son-in-law.	Я хочу завоювати її довіру й стати гідним зятем.
+Why would I do such a reckless thing?	Навіщо мені такий безрозсудний вчинок?
+Since you ran out of your	Оскільки в тебе скінчилися
+personal money, you	власні гроші, ти
+decided to rob the necklace	вирішив украсти кулон
+of your girlfriend's mother!!	матері своєї дівчини!!
+He didn't end just there.	Він на цьому не зупинився.
+He also stole two	Він ще й украв дві
+bottles of alcohol as well.	пляшки спиртного.
+The Wandering Merchant was 	Мандрівний торговець був
+drunk and you may think he could	п'яний, і можна подумати, що це
+have been the culprit, but 	він винуватець, але
+I'm sure it was Cruyan who traded	я певен, що це Cruyan обміняв
+the alcohol for more gambling	спиртне на нові ставки,
+as he ran out of money.	коли в нього скінчилися гроші.
+And the main reason for	А головна причина,
+his relationship with Luen	чому його стосункам із Luen
+being opposed is probably that	противляться, мабуть, у тому,
+he likes such things as gambling	що він любить азартні ігри
+and alcohol. He must have	й спиртне. Він, мабуть,
+instinctively commited the crime!!	інстинктивно скоїв злочин!!
+It's true that I like alcohol 	Правда, я люблю спиртне
+and gambling, but since	й азартні ігри, але оскільки
+Luen's mother doesn't like that,	мамі Luen це не подобається,
+I've been living a clean life	я жив чесно,
+to earn her trust!	щоб заслужити її довіру!
+Why would I believe that?	Чого б я мав у це вірити?
+While that wandering merchant	Від того мандрівного торговця
+smells of alcohol, I don't have the	тхне спиртним, а від мене
+slightest hint of alcohol smell do I!?	навіть не пахне, правда ж!?
+And I have never seen that merchant before!	І я ніколи раніше не бачив того торговця!
+Should I ask him?	Спитати його?
+Whether I gambled	Чи грав я з ним
+with him or not?	в азартні ігри?
+I remember all of my	Я пам'ятаю всіх своїх
+customers, but	клієнтів, але
+Hmm, I don't think I've	Хм, здається,
+seen Cruyan.	Cruyan я не бачив.
+I'm sure of it~ Hiccup~	Я певен~ Ік~
+He committed such a crime	Він скоїв такий злочин,
+to earn the approval for	щоб отримати схвалення
+his relationship with Luen!	своїх стосунків із Luen!
+What... What in the 	Що... Що ти в біса
+world do you mean?	маєш на увазі?
+Heh... Let's first	Хе... Спершу
+hear him out.	вислухаймо його.
+From the beginning,	Від самого початку
+Cruyan who likes gambling and alcohol was never liked by Rosa. 	Cruyan, що любить азартні ігри й спиртне, ніколи не подобався Rosa. 
+He tried to change himself in a variety of ways, but...	Він намагався змінитися різними способами, але...
+it's never easy to change anyone's first impression.	змінити чиєсь перше враження ніколи не просто.
+Thus, he stole the necklace first and wanted to earn Rosa's trust by acting like he found it again.	Тож він спершу вкрав кулон і хотів завоювати довіру Rosa, удавши, що знайшов його.
+Haha... What on earth are you talking about? Huh?	Ха-ха... Що ти в біса кажеш? Га?
+I was hunting in the land of blooming flowers during the time of crime.	Під час злочину я полював у краю квітучих квітів.
+The Concentration Potion is the proof.	Concentration Potion — доказ.
+I see... Hmm...	Зрозуміло... Хм...
+I'm afraid that's not true.	Боюся, це неправда.
+What about it is not true?	Що в цьому неправда?
+According to Luen's statements...	За свідченнями Luen...
+According to Balumin's statements...	За свідченнями Balumin...
+Luen said she definitely	Luen сказала, що точно
+didn't see you before	не бачила тебе, перш ніж
+you came over.	ти прийшов.
+However, if you were really	Однак якби ти справді був
+of blooming flowers,	в краю квітучих квітів,
+would it have been possible	чи міг би ти
+for you to get from there	дістатися звідти до дому
+to the house in such a short time?	за такий короткий час?
+I'm a Laphine!!	Я Laphine!!
+Maybe you aren't familiar,	Може, ти не знаєш,
+but I have wings and	але в мене є крила, і я
+can fly that kind of distance	можу пролетіти таку відстань
+in no time!!	миттю!!
+Oh, I didn't know you could.	О, я не знав, що ти так можеш.
+Balumin said	Balumin сказав,
+that even though he hunted 	що хоч полював
+in the land of blooming flowers	у краю квітучих квітів,
+where you presumably were	де ти нібито теж
+hunting also, he never caught	полював, ні разу
+a sight of you.	тебе не бачив.
+Furthermore, the Concentration Potion you gave me as a proof of your alibi is not something you can obtain in the land of the blooming flowers.	До того ж Concentration Potion, який ти дав мені як доказ алібі, неможливо дістати в краю квітучих квітів.
+It was confirmed that you can get it from the Wandering Merchant.	Підтвердилося, що її можна отримати в Мандрівного торговця.
+Even... Even if that were true,	Навіть... Навіть якщо це правда,
+I don't have the necklace!!	кулона в мене немає!!
+It's true!!	Це правда!!
+Look through his possessions.	Обшукати його речі.
+Explain it without looking.	Пояснити, не обшукуючи.
+Ok, look through it all you want.	Гаразд, обшукуй скільки хочеш.
+I really don't have the necklace!!	Кулона в мене справді немає!!
+- You search through Cruyan's possessions -	- Ти обшукуєш речі Cruyan -
+- You find nothing -	- Нічого не знаходиш -
+No... No way?	Ні... Не може бути?
+Did I make a mistake?	Невже я помилився?
+There's no way!	Не може бути!
+Let's think about it again.	Подумаймо ще раз.
+That's because when you	Бо коли ти
+were about to steal the	збирався вкрасти
+necklace, you were caught	кулон, тебе спіймала
+by Luen.	Luen.
+Although Luen 	Хоча Luen
+was shocked to see her	була приголомшена, побачивши, як її
+boyfriend trying to rob and 	хлопець намагається грабувати й
+going through the house,	нишпорить у домі,
+she got to hear his side of	вона вислухала
+the story.	його пояснення.
+She must have sympathized	Вона, мабуть, співчувала
+with how you felt, but probably	тому, що ти відчував, але, мабуть,
+disagreed with you. She must 	не погоджувалася. Вона, мабуть,
+have physically resisted you 	фізично опиралася тому, як ти
+trying to steal the necklace, and	намагався вкрасти кулон, і
+in the process, the necklace was lost...	в цій метушні кулон загубився...
+And that's when I was coming in	І саме тоді я заходив
+from outside. And since you	ззовні. А оскільки ти
+didn't want to be caught,	не хотів, щоб тебе спіймали,
+you knocked me out...	ти мене вирубив...
+You were both afraid of	Ви обоє боялися,
+what might have happened to me..	що могло статися зі мною..
+The necklace was lost in the process..	У цій метушні кулон загубився..
+And since your parents were about	А оскільки батьки ось-ось
+to return home, you hurriedly	мали повернутися, ви поспіхом
+left the house.	покинули дім.
+You tried to do something	Ти намагався щось зробити
+with me, but Rosa was	зі мною, але Rosa
+already on her way back at	тоді вже поверталася,
+the time, so you couldn't do anything.	тож ти нічого не встиг.
+And Cruyan, as soon as you	А ти, Cruyan, щойно
+got to the house, you said	прийшов у дім, сказав,
+that the necklace was stolen.	що кулон украли.
+How did you know that when	Звідки ти це знав, коли
+nobody had told you	ніхто тобі не казав
+Strangely chaotic furnitures,	Дивно розкидані меблі,
+Poppy who didn't bark at the robber, and Luen and Cruyan who made up an ill-prepared story at the shock of it all, and if you follow these leads...	Poppy, що не гавкав на злодія, і Luen із Cruyan, які від шоку склали непродуману історію, — якщо піти за цими зачіпками...
+Stop... Please stop...	Годі... Будь ласка, годі...
+I don't want to be even more miserable	Я не хочу бути ще жалюгіднішим,
+than I already am...	ніж я вже є...
+Yes... I am the thief...	Так... Я злодій...
+I won't try to 	Я не намагатимусь
+justify that.	це виправдати.
+As for Luen... my girlfriend	А Luen... моя дівчина
+did nothing wrong..	нічого поганого не зробила..
+It's all my fault..	Це все моя провина..
+The rest of this,	Решту
+I'll confess and explain everything..	я сам визнаю й поясню..
+And I'll make my apologies...	І я перепрошу...
+I ask you...	Прошу тебе...
+Please don't involve yourself any further...	Будь ласка, не втручайся далі...
+I'll continue my explanations	Я продовжу пояснення,
+after I think through things	коли ще трохи
+a bit more...	все обміркую...
+I... I guess	Я... Мабуть,
+I'll think about it more and figure out who the robber is...	я ще подумаю й з'ясую, хто злодій...
+I'll think about it more	Я ще подумаю
+and continue my explanations again.	й продовжу пояснення.
+Who is the Thief?	Хто злодій?
+This is complicated.	Це складно.
+Thank you for lightening 	Дякую, що полегшив
+our burdens...	наш тягар...
+Cruyan and I will resolve	Решту ми з Cruyan
+the rest of this issue.	владнаємо самі.
+Would you please go outside now?	Можеш тепер вийти надвір?
+Leave the house.	Вийти з дому.
+Leave after a bit.	Вийти трохи згодом.
+Please let us know	Будь ласка, скажи нам,
+when you're leaving.	коли йтимеш.
+- It's floating in mid-air	- Воно ширяє в повітрі,
+but it feels like I could	але здається, що туди можна
+enter it -	увійти -
+Don't enter the residence.	Не входити в житло.
+Enter the residence.	Увійти в житло.
+- Let's check it out later -	- Перевіримо пізніше -
+Don't exit the residence.	Не виходити з житла.
+Exit the residence.	Вийти з житла.
+- Let's leave a bit later -	- Вийдемо трохи згодом -
+Are you still there?	Ти ще тут?
+Good, you came at just the right moment.	Добре, ти прийшов саме вчасно.
+I was going to get a perscription for my stomachache but, they don't have herbs for it in the warehouse anymore.	Я збирався взяти ліки від болю в шлунку, але на складі вже немає потрібних трав.
+Just like an old saying,	Як у старому прислів'ї:
+'Even green herbs are difficult to find when you need them.'	'Навіть зелену траву важко знайти, коли вона потрібна.'
+Could you go out and find herbs and things like that?	Можеш піти знайти трави й таке інше?
