@@ -116157,3 +116157,303 @@ and deliver them to ^0000FFMissing Person's Son^000000	и доставь их ^0000FFСыну 
 and deliver them to ^0000FFMissing Person's Mother^000000	и доставь их ^0000FFМатери пропавшего^000000
 So it's clear that all the missing people	Значит, ясно, что всех пропавших людей
 have been killed by Bakonawa.	убила Bakonawa.
+Kill Bakonawa!	Убейте Bakonawa!
+Let's get rid of the monster ourselves!	Избавимся от монстра сами!
+It seems we would no longer be able to	Похоже, мы больше не сможем
+hold rituals to calm Bakonawa.	проводить обряды, чтобы успокоить Bakonawa.
+I know that terrible things happened	Я знаю, что давно, когда исчезла луна,
+long time ago when the moon disappeared.	случились ужасные вещи.
+I hope the moon recovers its strength	Надеюсь, благодаря твоим преданным усилиям
+with your devoted effort.	луна восстановит силы.
+I will tell the	Я скажу
+Young Fortune Teller to help you.	Молодой гадалке тебе помочь.
+But before that, there is	Но перед этим есть
+something you must do immediately.	кое-что, что нужно сделать немедленно.
+We never know when Bakonawa will attack	Мы не знаем, когда Bakonawa нападёт
+the village so we must set traps near the village	на деревню, так что должны поставить ловушки у
+entrance and near the cave.	входа в деревню и у пещеры.
+I would be grateful if you help us.	Я буду благодарен, если ты нам поможешь.
+I have dispatched workers	Я отправил рабочих
+near where traps will be set up,	туда, где будут ставить ловушки,
+so you just have to visit about 5 places.	так что тебе нужно лишь обойти около 5 мест.
+Sounds like too much work.	Звучит как слишком много работы.
+This operation means life and death to us	Для нас эта операция — вопрос жизни и смерти,
+yet you refuse it easily as if	а ты легко отказываешься, будто
+it was some kind of a chore...	это какое-то мелкое дело...
+What a hero!	Вот герой!
+The second trap will be set up	Вторая ловушка будет
+near a place where it connects from	у места, соединяющего
+Baryo Mahiwaga Field to Bakonawa Lake.	Baryo Mahiwaga Field с Bakonawa Lake.
+^0000FFGrumpy Worker^000000	^0000FFВорчливый рабочий^000000
+The third trap will be set up	Третья ловушка будет
+near Bakonawa Lake Entrance.	у Bakonawa Lake Entrance.
+^0000FFCowardly Worker^000000	^0000FFТрусливый рабочий^000000
+The fourth trap will be set up	Четвёртая ловушка тоже будет
+near the entrance of Bakonawa Lake as well.	у входа в Bakonawa Lake.
+^0000FFGloomy Worker^000000 will be waiting for you.	Тебя будет ждать ^0000FFМрачный рабочий^000000.
+He will be very helpful.	Он очень поможет.
+The fifth trap will be set up	Пятая ловушка тоже будет
+near the entrance of Bakonawa Lake too.	у входа в Bakonawa Lake.
+^0000FFSentimental Worker^000000	^0000FFСентиментальный рабочий^000000
+It looks like the traps are all set up.	Похоже, все ловушки установлены.
+We just finished our village meeting on	Мы только что закончили деревенское собрание о том,
+what to do about Bakonawa.	что делать с Bakonawa.
+We have concluded that	Мы пришли к выводу,
+we will fight against Bakonawa.	что будем сражаться с Bakonawa.
+Please help us by	Пожалуйста, помоги нам,
+attacking his lair.	напав на его логово.
+Would you visit ^0000FFOld Legend Teller^000000	Не наведаешься ли к ^0000FFСтарому сказителю легенд^000000,
+when you have a chance?	когда будет возможность?
+I think you would be able to help him.	Думаю, ты сможешь ему помочь.
+Please think of the countless victims	Пожалуйста, подумай о бесчисленных жертвах
+and defeat Bakonawa	и победи Bakonawa
+for their sake.	ради них.
+Please find our	Пожалуйста, найди
+child.	нашего ребёнка.
+Bakonawa would have not harmed our child.	Bakonawa не тронула бы нашего ребёнка.
+He must be around here somewhere.	Он, наверное, где-то здесь.
+You are looking for two of his ^FF0000Lost Belongings^000000?	Ты ищешь два его ^FF0000Lost Belongings^000000?
+Are you confident that	Ты уверен, что
+he already died?	он уже погиб?
+This... is our child's ^FF0000Lost Belongings^000000	Это... точно ^FF0000Lost Belongings^000000
+for sure.	нашего ребёнка.
+The monster got to him after all....	Монстр всё-таки до него добрался....
+Let's retrieve them from Tiyanak that roams Baryo Mahiwaga Field,	Заберём у Tiyanak, бродящих по Baryo Mahiwaga Field,
+seven ^FF0000Lost Belongings^000000	семь ^FF0000Lost Belongings^000000
+Retrieve seven ^FF0000Lost Belongings^000000 from Tiyanak	Забери у Tiyanak семь ^FF0000Lost Belongings^000000
+my friend.	моего друга.
+We were playing ball together	Мы играли в мяч,
+and suddenly my friend disappeared.	и вдруг мой друг исчез.
+I'm sure he is alive and well	Уверен, он жив и здоров
+somewhere.	где-то.
+You are looking for seven ^FF0000Lost Belongings^000000	Ты ищешь семь ^FF0000Lost Belongings^000000
+of my friend?	моего друга?
+My friend is not dead!	Мой друг не мёртв!
+These are marbles and toys I gave him...	Это шарики и игрушки, которые я ему дал...
+These are clearly ^FF0000Lost Belongings^000000	Это точно ^FF0000Lost Belongings^000000
+of my friend... Where is my friend?	моего друга... Где мой друг?
+Bring him here, bring him here now!	Приведи его сюда, приведи немедленно!
+Bring back my friend!	Верни моего друга!
+Bring back my friend now!	Верни моего друга немедленно!
+My friend is alive,	Мой друг жив,
+It's all a lie, sob~	Это всё ложь, всхлип~
+Leaving behind the crying boy,	Оставив плачущего мальчика,
+let's continue to find the lost belongings of the missing people.	продолжим искать потерянные вещи пропавших людей.
+and deliver them to ^0000FFMissing Person's Son^000000.	и доставь их ^0000FFСыну пропавшего^000000.
+Bakonawa has hurt my father?	Bakonawa тронула моего отца?
+Please find my father!	Пожалуйста, найди моего отца!
+You are looking for three ^FF0000Lost Belongings^000000	Ты ищешь три ^FF0000Lost Belongings^000000
+of my father? Why lost belongings and not my father?	моего отца? Почему потерянные вещи, а не мой отец?
+No, that can't be it. He is alive somewhere!	Нет, не может быть. Он где-то жив!
+These are clearly his clothes and shoes...	Это точно его одежда и обувь...
+These are ^FF0000Lost Belongings^000000 of my father.	Это ^FF0000Lost Belongings^000000 моего отца.
+Oh dear lord... father!	О Боже... папа!
+Why did such a thing happen....	Почему такое случилось....
+Man crying in agony.	Мужчина рыдает в муках.
+and deliver them to ^0000FFMissing Person's Mother^000000.	и доставь их ^0000FFМатери пропавшего^000000.
+Please find my child.	Пожалуйста, найди моего ребёнка.
+I sent her out to do a chore	Я послала её с поручением,
+and she still isn't back.	а она до сих пор не вернулась.
+You are looking for five ^FF0000Lost Belongings^000000 of my child?	Ты ищешь пять ^FF0000Lost Belongings^000000 моего ребёнка?
+What does this mean?	Что это значит?
+Are you saying my child is dead?	Ты говоришь, что мой ребёнок мёртв?
+This is my child's hair comb.	Это гребешок моего ребёнка.
+Why do you have five ^FF0000Lost Belongings^000000 of my child?	Почему у тебя пять ^FF0000Lost Belongings^000000 моего ребёнка?
+Why...? She's... dead?	Почему...? Она... мертва?
+No wait... I think I hear her voice.	Нет, погоди... Кажется, я слышу её голос.
+She's going to be home soon. I should go home now.	Она скоро будет дома. Мне нужно идти домой.
+I should prepare a dinner for her. She must be starving.	Нужно приготовить ей ужин. Она, наверное, проголодалась.
+Ha ha ha... I can hear my child's voice,	Ха-ха-ха... Я слышу голос своего ребёнка,
+just listen closely.	только прислушайся.
+Can't you hear her calling her mother?	Разве не слышишь, как она зовёт маму?
+The energy of the moon grew weak.	Энергия луны ослабла.
+and the reason there are more victims,	и причина, почему жертв становится больше,
+is all because of this.	— именно в этом.
+The energy of the moon grew weak for a couple of days.	Несколько дней энергия луны ослабевала.
+and the reason there are more victims, is all because of this.	и причина, почему жертв становится больше, — именно в этом.
+I'm trying to hold a ritual	Я пытаюсь провести обряд,
+that will restore the moon's energy by sacrificing monsters' blood,	который восстановит энергию луны, принеся в жертву кровь монстров,
+so I need you to hunt fifteen ^FF0000Tikbalang^000000	так что мне нужно, чтобы ты выследил пятнадцать ^FF0000Tikbalang^000000
+It's none of my business.	Это не моё дело.
+You can count on me.	Можешь на меня рассчитывать.
+You are so selfish!	Какой ты эгоист!
+During the ritual,	Во время обряда
+I will pray for your bad luck too.	я помолюсь и о твоей неудаче.
+It looks like you took care of ^FF0000Tikbalang^000000	Похоже, ты справился с ^FF0000Tikbalang^000000
+well enough.	вполне хорошо.
+I need you to hunt fifteen ^FF0000Tikbalang^000000	Мне нужно, чтобы ты выследил пятнадцать ^FF0000Tikbalang^000000
+On the day when the moon fully disappears,	В день, когда луна совсем исчезнет,
+the dragon will attack the village.	дракон нападёт на деревню.
+No one will be safe.	Никто не будет в безопасности.
+The Village Chief told me to	Староста деревни сказал мне
+The trap will be set right in front.	Ловушку поставят прямо впереди.
+Walk forward a little.	Пройди немного вперёд.
+Are you trying to advertise that	Ты пытаешься всем показать, что
+there is a trap here? Step aside.	здесь ловушка? Отойди.
+Using the tools like this	Вот так пользуясь инструментами
+This trap is not meant to capture you,	Эта ловушка не для того, чтобы поймать тебя,
+so move.	так что отойди.
+Go there to him.	Иди туда, к нему.
+Sooo boring!	Так скучно!
+A hole needs to be dug up in front of here?	Здесь впереди нужно вырыть яму?
+I have to dig too?	Мне тоже копать?
+Says who?	Кто сказал?
+I set up the trap	Я ставлю ловушку,
+and you are advertising that it's here.	а ты всем показываешь, что она здесь.
+Scram!	Проваливай!
+I really don't like it here!	Мне здесь совсем не нравится!
+With this pickax,	Этой киркой
+Are you trying to test	Ты хочешь своим телом
+with your body if the trap works?	проверить, работает ли ловушка?
+Move aside!	Отойди!
+Why me? I have a bad feeling about this....	Почему я? У меня плохое предчувствие....
+set up a trap in front of here?	поставить ловушку здесь впереди?
+Village Chief said I have to help too?	Староста деревни сказал, что я тоже должен помогать?
+Can you please do it by yourself?	Можешь, пожалуйста, сделать это сам?
+Go! You scare me.	Иди! Ты меня пугаешь.
+You look like you are going to beat me up.	Кажется, ты сейчас меня побьёшь.
+What if Bakonawa	А вдруг из-за тебя
+appears because of you?	появится Bakonawa?
+I'm scared to death!	Мне страшно до смерти!
+There is nothing weird	Здесь ведь не закопано
+buried here right?	ничего странного, правда?
+Using the shovel, dig dig dig!	Лопатой — коп-коп-коп!
+Step aside immediately!	Немедленно отойди!
+Bakonawa might find out this is a trap	Bakonawa может догадаться, что это ловушка,
+and come for us.	и прийти за нами.
+He must want me to do something.	Он, наверное, хочет, чтобы я что-то сделал.
+set up a trap on the left side?	поставить ловушку с левой стороны?
+I don't think it will be much use...	Не думаю, что от неё будет много пользы...
+Whew, I should've moved away or something...	Фух, надо было отойти или что...
+We are all gonna die anyway by Bakonawa.	Нас всё равно всех убьёт Bakonawa.
+This is pointless.	Это бессмысленно.
+Bakonawa is going to attack us anyway.	Bakonawa всё равно на нас нападёт.
+What pointless work...	Какая бессмысленная работа...
+Just catch this net,	Просто поймай эту сеть,
+Though I doubt it will be much help.	Хотя сомневаюсь, что она поможет.
+The trap is meaningless.	Ловушка бессмысленна.
+See? It doesn't even work.	Видишь? Она даже не работает.
+Is there a some kind of surprise event?	Будет какой-то сюрприз?
+My heart is beating faster~	Сердце колотится чаще~
+Wow! So we are going to work together	Ого! Так мы вместе
+to set up a trap behind this place?	поставим ловушку за этим местом?
+This is sooo cool!	Это так кру-у-уто!
+This is the coolest thing in the world!	Это самое крутое на свете!
+Now that the trap is set,	Теперь, когда ловушка поставлена,
+Are we going to report back to Village Chief?	мы пойдём доложить старосте деревни?
+Oh what fun!	О, как весело!
+It sounds so exiting!	Звучит так захватывающе!
+More I think about it, more exited I get.	Чем больше думаю, тем больше волнуюсь.
+I'm secretly guarding the trap!	Я тайно охраняю ловушку!
+I want to hear out loud.	Хочу услышать вслух.
+I have a trap in front of me! Ha ha ha ha~	Передо мной ловушка! Ха-ха-ха-ха~
+Wow! This really is a perfect place	Ого! Это правда идеальное место,
+to set up a trap.	чтобы поставить ловушку.
+I'm going to throw the rope!	Бросаю верёвку!
+Let's go to the Village Chief	Пойдём к старосте деревни,
+now that the trap is set.	теперь, когда ловушка поставлена.
+The trap is set here.	Ловушка поставлена здесь.
+Try out the trap first!	Сначала испытай ловушку!
+I'm so curious	Мне так интересно,
+what would happen!	что случится!
+It's going to be so much fun!	Будет так весело!
+Seafood and Black Bean Sauce Noodle!	Лапша с морепродуктами в соусе из чёрных бобов!
+Just boldly tell me	Просто смело говори,
+what is it that you want!	чего ты хочешь!
+Reset all quests	Сбросить все квесты
+Just before the end of first quest	Прямо перед концом первого квеста
+Reset secondary quest	Сбросить второй квест
+Distribution of lost belongings	Раздача потерянных вещей
+Just after hunting	Сразу после охоты
+A talisman?	Талисман?
+I think you should search for something else.	Думаю, тебе стоит искать что-то другое.
+A talisman and a person?	Талисман и человек?
+I did see the talisman but I didn't go near it because I got a bad feeling about it.	Я видел талисман, но не подходил к нему, потому что было плохое предчувствие.
+Speaking of talismans, wouldn't that old lady know about them, since she put some around the village?	Кстати о талисманах, разве та старушка о них не знает, раз расставила их по деревне?
+Speaking of talismans, wouldn't that old lady know about them, since she put some around the hospital?	Кстати о талисманах, разве та старушка о них не знает, раз расставила их по больнице?
+A shaman... Best if we met her.	Шаманка... Лучше всего с ней встретиться.
+You must have met her.	Ты, наверное, с ней встречался.
+I feel something strong...	Я чувствую что-то сильное...
+Tell her about the talisman.	Рассказать ей о талисмане.
+I thought it strange when you were standing behind me....	Мне показалось странным, когда ты стоял позади меня....
+I didn't think you'd do something like this.	Я не думала, что ты такое сделаешь.
+We were just about to enter Bangungot's room, before we were thrown out...	Мы как раз собирались войти в комнату Bangungot, когда нас выбросило...
+Bangungot?	Bangungot?
+Nurse Maenne?	Медсестра Maenne?
+Nurse Maenne	Медсестра Maenne
+It's a vicious monster roaming this hospital.	Это свирепый монстр, который бродит по этой больнице.
+It's not exactly a monster....	Не совсем монстр....
+More like a curse or disease...	Скорее проклятие или болезнь...
+There's a story saying that it used to be a wood fairy.	Есть история, что когда-то она была лесной феей.
+Anyway, it doesnt change the fact that she killed the patients of this hospital and turned them into monsters.	Как бы там ни было, это не меняет того, что она убивала пациентов этой больницы и превращала их в монстров.
+As you can see, I'm the new nurse here.	Как видишь, я здесь новая медсестра.
+I'm a nurse who specializes in 'this' kind of work, instead of looking after patients.	Я медсестра, которая специализируется на работе «такого» рода, а не на уходе за пациентами.
+The Bangungot pretended to be me?	Bangungot притворялась мной?
+Seeing how much it rattled you.	Судя по тому, как она тебя смутила,
+It's a rather smart one.	она довольно умна.
+Simply said, I cure unnatural phenomenon around hospitals.	Проще говоря, я лечу неестественные явления вокруг больниц.
+Many things happen in the world.	В мире много чего случается.
+She may have rooted here deeper than I thought.	Возможно, она пустила здесь корни глубже, чем я думала.
+I can still feel her presence.	Я всё ещё чувствую её присутствие.
+What you killed was a part of her...	То, что ты убил, было частью её...
+But, it was a big help since you confused and damaged her at the same time.	Но это очень помогло, потому что ты одновременно запутал и ранил её.
+It makes things a lot easier.	Так всё гораздо легче.
+It would've been easier if she was apart from her body, but now that she returned to her room, this is going to be a little tricky.	Было бы легче, если бы она была отделена от тела, но теперь, когда она вернулась в свою комнату, будет немного сложнее.
+Of course, don't you dare walk away from this, since you disturbed my job and led her to her room.	Конечно, не смей от этого убегать, ведь ты помешал моей работе и привёл её в комнату.
+If you make it to the 2nd floor door, I'll open a small door to her room for you.	Если доберёшься до двери на 2-м этаже, я открою тебе маленькую дверь в её комнату.
+After that, she's all yours.	А дальше она вся твоя.
+People of this town are too cautious of outsiders.	Люди этого города слишком насторожены по отношению к чужакам.
+I'm sure they have their reasons, but I wish they'd tell me how to get closer...	Уверена, у них свои причины, но хотелось бы, чтобы мне подсказали, как сблизиться...
+Hey, hold on.	Эй, погоди.
+Are you planning on going inside?	Ты собираешься внутрь?
+I'm so glad!	Я так рада!
+I was literally waiting all day for someone to some by.	Я буквально весь день ждала, что кто-то придёт.
+Reason for stalling me	Почему ты меня задерживаешь
+Reason for stalling me.	Почему ты меня задерживаешь.
+Now that you say it... If you're going inside, could you take me with you?	Раз уж на то пошло... Если ты идёшь внутрь, возьмёшь меня с собой?
+Doors are locked!	Дверь заперта!
+My bags are heavy!	Сумки тяжёлые!
+And my legs are killing me.	И ноги у меня просто отваливаются.
+If I knew this was going to happen, I would've worn ER night-shift shoes instead of first-day shoes... *sniff*	Если бы я знала, что так будет, надела бы ночные туфли для скорой, а не туфли для первого дня... *всхлип*
+I guess this world is still worth living in.	Наверное, в этом мире ещё стоит жить.
+You are too kind.	Ты слишком добр.
+I'm 'Las', who's supposed to work in this hospital.	Я 'Las', должна работать в этой больнице.
+By the looks of it, though, I may become jobless...	Хотя, судя по всему, могу остаться без работы...
+Let's start by getting inside.	Начнём с того, чтобы попасть внутрь.
+Before that....	Перед этим....
+2 Rotten Bandages should do to wrap both my feet. They may look dirty, but they have special liquid on them that have amazing effects.	2 Rotten Bandage хватит, чтобы обмотать обе ноги. Они, может, и грязные на вид, но на них особая жидкость с удивительным действием.
+I know they're effective but... Not so tempting.	Знаю, что они действенные, но... Не слишком соблазнительно.
+Rotten Bandages... A fit name for something that seems to have been cut fresh from a mummy.	Rotten Bandage... Меткое название для чего-то, что будто только что срезали с мумии.
+I'm having second thoughts looking at them, but as I am to be a professional nurse!!	Глядя на них, я колеблюсь, но я же профессиональная медсестра!!
+Here goes nothing!!!	Была не была!!!
+Ewwww!!	Фу-у-у!!
+*Squish*	*Хлюп*
+*Squelch*	*Чвак*
+Before that...	Перед этим...
+2 Rotten Bandages should do to wrap both my feet. They may look dirty, but they have special liquid on that have with amazing effects.	2 Rotten Bandage хватит, чтобы обмотать обе ноги. Они, может, и грязные на вид, но на них особая жидкость с удивительным действием.
+My feet feel a lot better now, but it smells funny.	Ногам гораздо лучше, но пахнет странно.
+Oh...... the smell......	О...... этот запах......
+My new shoes will be ruined...	Мои новые туфли испортятся...
+We pushed and pulled, but it won't budge.	Мы толкали и тянули, но она не поддаётся.
+Strange~	Странно~
+They wouldn't have sent me to a closed down hospital.	Меня бы не послали в закрытую больницу.
+Tell her what she said.	Передать ей, что она сказала.
+HQ confirmed that I am assigned here.	Штаб подтвердил, что меня назначили сюда.
+Maybe that girl doesn't know about this place?	Может, та девочка не знает об этом месте?
+HQ couldn't have sent me here and be lying about it. Could you ask someone else in town?	Штаб не мог послать меня сюда и соврать. Можешь спросить кого-то ещё в городе?
+An inn?	Постоялый двор?
+Good gracious!	Боже милостивый!
+If they'd have told me earlier I wouldn't have had to stand out here for so long!	Если бы мне сказали раньше, не пришлось бы столько стоять здесь!
+Hey... you know what...	Эй... знаешь что...
+Hand over the key and message.	Отдать ключ и сообщение.
+That's weird~!	Странно~!
+The door's not locked?	Дверь не заперта?
+How can this be?????	Как такое может быть?????
+Oh no!!!	О нет!!!
+Everything's falling apart.	Всё разваливается.
+Maybe we should wait for the doctor to come.....	Может, нам стоит подождать врача.....
+You're not getting in the hospital.	Ты не попадёшь в больницу.
+That's a secret~	Это секрет~
+My mom will kill me if she knew I was here!	Мама меня убьёт, если узнает, что я здесь!
+About it's mom.	О её маме.
+About ???	О ???
