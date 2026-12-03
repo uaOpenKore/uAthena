@@ -76271,3 +76271,603 @@ I don't like her cause she doesn't give me candies or cookies. Although she is b
 Ah, do you have candies or cookies?	А, у тебя есть конфеты или печенье?
 Give some	Дать немного
 Don't give	Не давать
+Hm! Hmph! Pish! !	Хм! Хмпф! Тьфу! !
+You are the same as Sister Ryubaba!	Ты такой же, как сестра Рюбаба!
+Wow, really?	Ого, правда?
+That is very kind of you!	Ты такой добрый!
+Ah, I will inform you of something!	А, я тебе кое-что скажу!
+Sister Ryubaba likes presents! Especially flowers such as roses. She believes that they resemble her.	Сестра Рюбаба любит подарки! Особенно цветы вроде роз. Она считает, что они на неё похожи.
+Sister Ryubaba likes.. eh?	Сестра Рюбаба любит.. э?
+Don't you have candies or cookies? Don't you want to give them to me?	У тебя нет конфет или печенья? Не хочешь дать их мне?
+I love candy and cookies most.	Я больше всего люблю конфеты и печенье.
+[Shepherdess]	[Пастушка]
+Haaaa, boring, boring! Herding sheep is really boring!	Ха-а-а, скучно, скучно! Пасти овец так скучно!
+I wish that I could listen to music all the time.	Хотела бы я всё время слушать музыку.
+Excuse me... Have you seen a girl named, Mashenka?	Прошу прощения... Вы не видели девушку по имени Машенька?
+She was last seen walking towards the marsh.	Её в последний раз видели, когда она шла к болоту.
+Hm, I think I might have heard something about her but I don't remember...	Хм, кажется, я что-то о ней слышала, но не помню...
+You should check around the marsh yourself to see if you find something.	Вам стоит самому осмотреть болото, может, что-то найдёте.
+Ah, right! While you're searching, can you gather some Pointed Branches for me? Could you please get me ^0000ff25 Pointed Branches^000000?	А, точно! Пока будете искать, не наберёте ли мне Pointed Branch? Не принесёте ли мне ^0000ff25 Pointed Branch^000000?
+I am an excellent flute player! If you get me enough Pointed Branches, I will make a flute from them and play beautiful music for you. Please~!	Я отлично играю на дудочке! Если принесёте достаточно Pointed Branch, я сделаю из них дудочку и сыграю вам красивую музыку. Пожалуйста~!
+Wow, did you get the Pointed Branches!?	Ого, вы добыли Pointed Branch!?
+Ok! I will make a flute and play you the most beautiful music you've ever heard!	Ладно! Я сделаю дудочку и сыграю вам самую красивую музыку, какую вы когда-либо слышали!
+- She begins to cut and trim -	- Она начинает резать и обстругивать -
+- the Pointed Branches and -	- Pointed Branch и -
+- finally makes a good flute! -	- наконец делает хорошую дудочку! -
+Ok, good! Let me play it to test its sound!	Ладно, хорошо! Сыграю, чтобы проверить звучание!
+- She closes her eyes -	- Она закрывает глаза -
+- and plays the flute -	- и играет на дудочке -
+W, what is this? Horrible! Why did this flute play a voice?	Ч-что это? Ужасно! Почему эта дудочка заиграла голосом?
+I've never seen this before! This doesn't feel right! You! Take this away!	Я такого ещё никогда не видела! Что-то здесь не так! Вы! Заберите это!
+- ^0000ffShepherdess gives me the^000000 -	- ^0000ffПастушка даёт мне^000000 -
+- ^0000ff'Pointed Wooden Flute'!!^000000 -	- ^0000ff«Pointed Wooden Flute»!!^000000 -
+Ah, right! While you're searching, can you gather some Pointed Branches for me? Could you please get me ^0000ff50 Pointed Branches^000000?	А, точно! Пока будете искать, не наберёте ли мне Pointed Branch? Не принесёте ли мне ^0000ff50 Pointed Branch^000000?
+I will never play a flute made from the Pointed Branches around the marsh ever again!	Я больше никогда не буду играть на дудочке из Pointed Branch, которые растут у болота!
+- I avoid the thorns and -	- Я обхожу колючки и -
+- cut off a branch!! -	- срезаю ветку!! -
+- My hand is pricked by thorns! -	- Я уколол руку колючками! -
+[Worried Mother]	[Встревоженная мать]
+Where is she...	Где же она...
+Have you heard of the bridge who drowned to death just before her wedding and became Lusalka, an aqua nymph?	Вы слышали о невесте, которая утонула перед самой свадьбой и стала Лусалкой, водяной нимфой?
+My daughter disappeared some days ago and now i'm really worried. I hope nothing happened to her...	Моя дочь пропала несколько дней назад, и теперь я очень волнуюсь. Надеюсь, с ней ничего не случилось...
+Did you go to the marsh in the Moscovia field? Did you see my daughter? I don't care even if she became Lusalka. I just want to know where she is.	Вы ходили к болоту на поле Moscovia? Вы видели мою дочь? Мне всё равно, даже если она стала Лусалкой. Я просто хочу знать, где она.
+Calm her down.	Успокоить её.
+I will find her.	Я её найду.
+She should be ok.	С ней должно быть всё в порядке.
+She will be back soon.	Она скоро вернётся.
+Will she? I really hope so.	Правда? Очень на это надеюсь.
+Ah, will you?	А, правда найдёте?
+I tried to find her but, I couldn't approach the marsh due to all of the monsters.	Я пыталась её найти, но не могла подойти к болоту из-за монстров.
+Please, please find my daughter.	Пожалуйста, пожалуйста, найдите мою дочь.
+Ah, there are some things that you have to know.	А, есть кое-что, что вам нужно знать.
+If my daughter has became the water nymph Lusalka you need to listen to what I know about her.	Если моя дочь стала водяной нимфой Лусалкой, вам нужно выслушать, что я о ней знаю.
+Lusalka is a good aqua nymph but is not completely harmless. Her stare will seriously hurt anyone who makes eye contact with her.	Лусалка — добрая водяная нимфа, но не совсем безобидная. Её взгляд тяжело ранит каждого, кто встретится с ней глазами.
+You must have something to protect yourself from Lusalka. '^0000ffHoly Water^000000' will protect you from Lusalka'a gaze.	Вам нужно что-то, что защитит вас от Лусалки. ^0000ffHoly Water^000000 защитит вас от взгляда Лусалки.
+And Lusalka is noctournal. You should be able to find here from ^ff00005 pm to 6 am PST^000000.	А ещё Лусалка ночная. Вы сможете найти её с ^ff00005 pm до 6 am PST^000000.
+Don't forget. You have to bring '^0000ffHoly Water^000000' with you, and find her from ^ff00005 pm to 6 am PST^000000.	Не забудьте. Вы должны взять с собой ^0000ffHoly Water^000000 и искать её с ^ff00005 pm до 6 am PST^000000.
+I'm not sure where she would be but it has to be somewhere near water. Please, find where my daughter is. I beg of you.	Не знаю, где она может быть, но это должно быть где-то у воды. Пожалуйста, найдите, где моя дочь. Умоляю вас.
+I am able to do nothing recently.	В последнее время я ничего не могу делать.
+It seems that I lost something, but I don't know what it is...	Кажется, я что-то потеряла, но не знаю что...
+ WARNING !! 	ВНИМАНИЕ !!
+No Swimming	Купаться запрещено
+- Splash !! -	- Плюх !! -
+- You hear a splashing sound -	- Ты слышишь плеск -
+- and see something gleaming -	- и видишь, как что-то блестит -
+- You hear a splashing as -	- Ты слышишь плеск, и -
+- something gleaming -	- что-то блестит, -
+- seems to stare at you!! -	- будто смотрит на тебя!! -
+[Lusalka's Voice]	[Голос Лусалки]
+His name is 'Igor'.. He has gone to the capital of Rune Midgarts. Give him my golden earrings.	Его зовут «Igor».. Он уехал в столицу Rune-Midgarts. Отдайте ему мои золотые серёжки.
+And please, tell him to stop suffering and to be happy. This is my request.	И, пожалуйста, скажите ему перестать страдать и быть счастливым. Это моя просьба.
+-You hear splashing sound and see something gleaming-	-Ты слышишь плеск и видишь, как что-то блестит-
+-You seem to hear the splash but something gleaming raids on you!!-	-Тебе слышится плеск, но что-то блестит и набрасывается на тебя!!-
+Why am I here?	Почему я здесь?
+- After standing up, you see -	- Поднявшись, ты видишь -
+- the wet hair in front of you -	- перед собой мокрые волосы -
+...This.. is Lusalka's hair?	...Это.. волосы Лусалки?
+Ah, right.. I came here to get her hair.	А, точно.. Я пришёл сюда за её волосами.
+- You pick up the hair -	- Ты поднимаешь волосы -
+- As soon as you touch the -	- Как только ты касаешься -
+- cool damp hair, you seem -	- холодных влажных волос, ты будто -
+- the feel the sadness within -	- чувствуешь в них печаль -
+- You feel that someone -	- Ты чувствуешь, что кто-то -
+- is watching you -	- на тебя смотрит -
+Who's there? Anybody here?	Кто там? Здесь кто-то есть?
+- The splashing sound -	- Плеск -
+- fades away, but you -	- затихает, но ты -
+- still feel the sadness -	- всё ещё чувствуешь печаль -
+[Lusalka]	[Лусалка]
+...Your alive...	...Ты жив...
+My stare didn't...	Мой взгляд не...
+What are you doing here...?	Что ты здесь делаешь...?
+Nighttime for the aqua nymph.	Ночь — время водяной нимфы.
+Haven't you heard that Lusalka's stare can kill people. If you didn't have the 'Holy Water', you would surely have died.	Разве ты не слышал, что взгляд Лусалки может убивать людей? Если бы не Holy Water, ты непременно погиб бы.
+I am an adventurer and...	Я искатель приключений и...
+...An adventurer...?	...Искатель приключений...?
+If so, you came here from another continent, not Moscovia...?	Если так, ты пришёл сюда с другого континента, не из Moscovia...?
+I'm from Rune Midgarts.	Я из Rune-Midgarts.
+...Rune... Midgarts...	...Rune... Midgarts...
+A few days ago, my lover left for Rune Midgarts.. Can you find him for me? I want to talk with him...	Несколько дней назад мой возлюбленный уехал в Rune-Midgarts.. Не найдёшь ли его для меня? Я хочу с ним поговорить...
+...I don't know why but, I can't remember how I became Lusalka. When I woke up, I was lying down on the bottom of the river.	...Не знаю почему, но не помню, как стала Лусалкой. Когда я проснулась, то лежала на дне реки.
+I forgot everything, but not him. His smile and warm hand. I remember everything about him.	Я забыла всё, но не его. Его улыбку и тёплую руку. Я помню о нём всё.
+I watched him from the bottom of the river sitting randomly around the river and staring into the marsh. With very sad eyes.	Я смотрела со дна реки, как он сидит где попало у реки и смотрит на болото. Такими грустными глазами.
+I suffered seeing him grieve, but wasn't able to meet him. Ordinary people are killed immediately when they see Lusalka's stare...	Мне было больно видеть, как он горюет, но я не могла с ним встретиться. Обычные люди сразу погибают, увидев взгляд Лусалки...
+I saw him coming to the marsh everyday and heard him mourning. And his assurance to go to Rune Midgarts.	Я видела, как он каждый день приходит к болоту, и слышала, как он тоскует. И его решимость уехать в Rune-Midgarts.
+Adventurer, can you find him for me? I can't leave this marsh. Please, find him for me?	Искатель приключений, ты найдёшь его для меня? Я не могу покинуть это болото. Пожалуйста, найди его для меня?
+I don't want him to come back or to meet me again. But, Please tell him that I hope he'll stop suffering and to be happy.	Я не хочу, чтобы он возвращался или снова встречался со мной. Но, пожалуйста, скажи ему, что я надеюсь, что он перестанет страдать и будет счастлив.
+I became Lusalka, but it is ok. I'm not sad. But, I can feel his sadness around this river that surrounds me. I feel sorry about it.	Я стала Лусалкой, но это ничего. Мне не грустно. Но я чувствую его печаль вокруг этой реки, которая меня окружает. Мне жаль из-за этого.
+Please, find him and tell him that I am ok and to stop suffering...	Пожалуйста, найди его и скажи, что со мной всё в порядке и чтобы он перестал страдать...
+Where can I find him?	Где мне его найти?
+The night when he left, he said that he would go to the capital of Rune Midgarts. I am not sure if he is still there...	В ту ночь, когда он уехал, он сказал, что поедет в столицу Rune-Midgarts. Не знаю, там ли он ещё...
+Ok, I will do it	Ладно, сделаю это
+I don't think I can do it...	Не думаю, что справлюсь...
+Rune Midgarts is large! I don't think I can do it.	Rune-Midgarts большой! Не думаю, что справлюсь.
+There's nothing we can do. Just give it up.	Ничего не поделаешь. Просто брось это.
+Ah... but...	А... но...
+Ah! Thank you so much! His name is '^0000ffIgor^000000'. Ah, give these earrings to him. He gave them to me as a present.	А! Огромное спасибо! Его зовут «^0000ffIgor^000000». А, отдай ему эти серёжки. Он подарил их мне.
+- ^0000ffI recieve the^000000 -	- ^0000ffЯ получаю^000000 -
+- ^0000ffgolden earrings^000000 -	- ^0000ffзолотые серёжки^000000 -
+- ^0000fffrom Lusalka!^000000 -	- ^0000ffот Лусалки!^000000 -
+Have you seen him? How was he?	Ты его видел? Как он?
+This is a message from Igor.	Это сообщение от Igor.
+He said that he remembers every moment with you and still loves you.	Он сказал, что помнит каждое мгновение с тобой и до сих пор тебя любит.
+And he would come back to Moscovia until the full moon and wanted you to meet him. He told me that he will be strong enough not to make you suffer.	И что он вернётся в Moscovia до полнолуния и хочет, чтобы ты с ним встретилась. Он сказал мне, что станет достаточно сильным, чтобы не причинять тебе страданий.
+Igor...	Igor...
+Thank you very much. I really appreciate it.	Огромное спасибо. Я очень благодарна.
+How can I thank you? Let me know what I can do for you.	Как мне тебя отблагодарить? Скажи, что я могу для тебя сделать.
+Can I ask a favor of you?	Можно попросить тебя об услуге?
+If I can, I will do it.	Если смогу, сделаю.
+If so!!	Если так!!
+....I need some of your hair.	....Мне нужно немного твоих волос.
+...Eh, hair? Is that all?	...Э, волосы? И всё?
+Actually it's not all.	Вообще-то, не всё.
+I need 2 lockes!	Мне нужно 2 пряди!
+Ah, hahaha.	А, ха-ха-ха.
+Is that what you wanted? Huhu, sure take what you want.	Вот чего ты хотел? Ху-ху, конечно, бери сколько нужно.
+- Lusalka cuts some -	- Лусалка отрезает немного -
+- of her hair with her -	- своих волос острыми -
+- sharp nails -	- ногтями -
+Here, my hair...?!	Вот, мои волосы...?!
+Aaaaaaaah!??!?!	А-а-а-а-а-а-ах!??!?
+W, what was that!?	Ч-что это было!?
+Who's there?!	Кто там?!
+[Voice unidentified]	[Неизвестный голос]
+Don't think that you've succeeded in keeping me sealed in this prison you fool!	Не думай, что тебе удалось держать меня запечатанным в этой темнице, дурак!
+You will never stop me!!!	Ты никогда меня не остановишь!!!
+hahahaha!!!	ха-ха-ха-ха!!!
+W, who are you!? Ahkkk!!	К-кто ты!? А-а-акх!!
+...?! What are you? The marsh ghost?	...?! Что ты такое? Болотный призрак?
+- The green thing seems to open its mouth to say something but closes it soon after and watches you with its sad eyes-	- Зелёное создание будто открывает рот, чтобы что-то сказать, но сразу закрывает его и смотрит на тебя грустными глазами-
+-When Lusalka watches you, you are blacked out-	-Когда Лусалка смотрит на тебя, ты теряешь сознание-
+[A Wanderer from a strange land]	[Странник из странного края]
+Hey, there are so many adventurers around here. I can see why this is the capital of the Rune Midgarts Kingdom!	Эй, здесь так много искателей приключений. Я понимаю, почему это столица Королевства Rune-Midgarts!
+In your free time, come to see me! The weather here is even more favorable than our the best summer back home.	В свободное время заходи ко мне! Погода здесь даже приятнее, чем наше лучшее лето дома.
+Back home?	Дома?
+Excuse me for asking, but are you from Moscovia?	Прошу прощения, но вы из Moscovia?
+Ho, how did you know that?	Ого, как ты узнал?
+Have you been there before?	Ты там бывал?
+Ah, yes. I have been there...	А, да. Я там бывал...
+By the way, the important thing is.. are you.....	Кстати, главное.. ты.....
+Hmm, no.	Хм, нет.
+I have never heard that name.	Я никогда не слышал этого имени.
+Hmm, no. But, that name is familiar.	Хм, нет. Но это имя знакомо.
+Ah, oh yes! How could I forget?	А, о да! Как я мог забыть?
+We came here from Moscovia together. He called himself Igg. I came here with him but parted with him quite a while ago. He was sad because he couldn't forget about his lost lover.	Мы приехали сюда из Moscovia вместе. Он называл себя Игг. Я приехал сюда с ним, но мы довольно давно расстались. Он был грустный, потому что не мог забыть свою потерянную возлюбленную.
+Ah, yes that must be Igor.	А, да, это, наверное, Igor.
+I am looking for him!	Я его ищу!
+Do you know where he is now?	Ты знаешь, где он сейчас?
+Hmm, I don't know	Хм, точно не знаю,
+exactly where he is.	где он.
+Though, he did tell	Хотя он говорил
+me that he wanted	мне, что хочет
+to travel to a desert.	отправиться в пустыню.
+He called himself Igg. I came here with him but parted with him quite a while ago. He was sad because he couldn't forget about his lost lover.	Он называл себя Игг. Я приехал сюда с ним, но мы довольно давно расстались. Он был грустный, потому что не мог забыть свою потерянную возлюбленную.
+Is there anywhere I should go? Where have you been with him?	Куда мне стоит пойти? Где вы с ним бывали?
+Let me know somewhere.	Скажите хоть какое-то место.
+[Morroc Villager]	[Житель Morroc]
+Huh, more and more adventurers are settling here recently, so it's hard to tell who is a villager or an adventurer.	Ха, в последнее время здесь поселяется всё больше искателей приключений, так что трудно понять, кто местный, а кто искатель приключений.
+But natives, like me, can tell the difference.	Но коренные, как я, могут отличить.
+As I was saying, I like this village. The desert is hot and Kafra staff is even hotter!!! *hack* *cough*!!	Как я говорил, мне нравится эта деревня. Пустыня жаркая, а работницы Kafra ещё жарче!!! *кхе* *кхе*!!
+Ah, but don't get me wrong! I'm not coughing because of the Kafra Staffers. It's uhh the heat, it's getting to me... ya...	А, но не поймите неправильно! Я кашляю не из-за работниц Kafra. Это, э-э, жара, она меня донимает... да...
+The hell you talking about..? I'm looking for someone.	О чём вы, чёрт возьми, говорите..? Я кое-кого ищу.
+I see so many adventurers around here, how can I remember everybody? Got any descriptions of this someone..? Or traits..? anything to help me remember.	Я вижу здесь столько искателей приключений, как мне всех запомнить? Есть какие-то приметы этого человека..? Черты..? Хоть что-то, что поможет вспомнить.
+Hmm... I don't know how he looks like but he is from a land called Moscovia.	Хм... Не знаю, как он выглядит, но он из края под названием Moscovia.
+Ah, are you talking about a guy that's always sad and dresses funny? I figured his accent wasn't from around here...	А, вы о парне, который всегда грустный и странно одевается? Я так и думал, что его выговор не здешний...
+He was here a coupla days ago but he left to see the Pyramid. I never saw him after that. I said it would be dangerous but he went anyways.	Он был здесь несколько дней назад, но ушёл посмотреть на Пирамиду. С тех пор я его не видел. Я говорил, что это опасно, но он всё равно пошёл.
+Yep that's gotta be who you're looking for. I can see his gloomy face right now... that poor sad man.	Да, это, наверное, тот, кого вы ищете. Я и сейчас вижу его мрачное лицо... бедняга.
+Many travellers in the village and I feel fun to see them. Even though I am here, I feel like that I travel all around the world?	В деревне много путешественников, и мне весело на них смотреть. Хоть я и здесь, мне кажется, что путешествую по всему миру?
+[A gloomy looking soldier]	[Мрачный на вид солдат]
+...I don't know who you are. Just get outta my face. I don't want to talk...	...Не знаю, кто ты. Просто исчезни с моих глаз. Не хочу говорить...
+It's pretty dangerous here. There are fierce monsters all over the place.	Здесь довольно опасно. Повсюду свирепые монстры.
+... Good. Let them come. I want to die here alone.	... Хорошо. Пусть приходят. Я хочу умереть здесь в одиночестве.
+A-Are you Igor? What're you talking about? Have you gone nuts?	Т-ты Igor? Что ты говоришь? Ты с ума сошёл?
+Do you have any idea how much your lover is suffering?	Ты хоть представляешь, как страдает твоя возлюбленная?
+My... lover...?	Моя... возлюбленная...?
+I brought a message from her. She says not to suffer anymore and to just be happy...	Я принёс от неё сообщение. Она просит больше не страдать и просто быть счастливым...
+The more you suffer, the deeper she sinks into sadness. Don't think that you're the only one that's suffering...	Чем больше ты страдаешь, тем глубже она погружается в печаль. Не думай, что страдаешь только ты...
+...Svetlana?!	...Светлана?!
+Wait, how could you...? She... how do I know that she really spoke to you?!	Погоди, как ты мог...? Она... откуда мне знать, что она правда с тобой говорила?!
+-^0000ff Without a word, ^000000-	-^0000ff Молча ^000000-
+-^0000ff you give him Lusalka's ^000000-	-^0000ff ты отдаёшь ему золотые ^000000-
+-^0000ff golden earrings ^000000-	-^0000ff серёжки Лусалки ^000000-
+T, this is Svetlana's...?!	Э-это же Светланины...?!
+H, how did you!?	К-как ты!?
+I met her by accident. She became Lusalka in the marsh of Moscovia.	Я встретил её случайно. Она стала Лусалкой на болоте в Moscovia.
+She told me that you wouldn't believe me so she gave me these earrings as proof... The present that you gave to her.	Она сказала мне, что ты не поверишь, так что дала эти серёжки как доказательство... Подарок, который ты ей сделал.
+Is that true?	Это правда?
+Did she really become Lusalka?	Она правда стала Лусалкой?
+It was near the end of the harsh Moscovia winter... She... didn't realize that the ice on the marsh was already melting...	Это было в конце суровой зимы в Moscovia... Она... не поняла, что лёд на болоте уже тает...
+By then, it was too late the ice cracked where she was and she fell into the freezing cold marsh.	Когда она поняла, было поздно: лёд под ней треснул, и она упала в ледяное болото.
+She wasn't able to swim. I tried to get her out but it was impossible.	Она не умела плавать. Я пытался её вытащить, но это было невозможно.
+She sunk quickly into the marsh. I was able to reach her hand but, she realized that it would kill both of us and she released my hand... I regret that moment every single day.	Она быстро пошла на дно болота. Я смог дотянуться до её руки, но она поняла, что это убьёт нас обоих, и отпустила мою руку... Я каждый день жалею о том мгновении.
+My last memory of her was of her smiling, as she sunk into the cold, wet marsh. As if to say, 'You will be ok.'	Моё последнее воспоминание о ней — как она улыбалась, погружаясь в холодное мокрое болото. Будто хотела сказать: «С тобой всё будет хорошо».
+I, I was a coward. I was too afraid of drowning to pull her out of the marsh. Too afraid of....	Я, я был трусом. Я слишком боялся утонуть, чтобы вытащить её из болота. Слишком боялся....
+Oh... Svetlana!!!	Ох... Светлана!!!
+I knew that she had become the cursed nymph Lusalka. But, I still went every night... to find her. I just wanted to see her and talk to her.	Я знал, что она стала проклятой нимфой Лусалкой. Но всё равно ходил каждую ночь... искать её. Я просто хотел её увидеть и поговорить с ней.
+She told me that she also wanted to see you. But, she was afraid that Lusalka's curse would kill you if you saw her.	Она сказала мне, что тоже хотела тебя увидеть. Но боялась, что проклятие Лусалки убьёт тебя, если ты её увидишь.
+And so she hid...	Так что она пряталась...
+How could she think of me...	Как она могла думать обо мне...
+...I, how should I.. Should I...	...Я, как мне.. Мне следует...
+Don't be sad. She still loves you. Your suffering is her suffering.	Не грусти. Она всё ещё тебя любит. Твои страдания — её страдания.
+................................................She is? Thank you. You've encouraged me.	................................................Правда? Спасибо. Ты меня подбодрил.
+I will go back to Moscovia. But, I'm not well enough at the moment to go back.	Я вернусь в Moscovia. Но сейчас я ещё недостаточно оправился, чтобы возвращаться.
+Could you please go to her and tell her my message?	Не мог бы ты пойти к ней и передать моё сообщение?
+I remember every moment I've had with her and... I still love her.	Я помню каждое мгновение, проведённое с ней, и... я всё ещё её люблю.
+Before the full moon, I will be back to Moscovia and meet her. I will come back so strong and happy that when I go to see her she will not suffer anymore.	До полнолуния я вернусь в Moscovia и встречусь с ней. Я вернусь таким сильным и счастливым, что когда приду к ней, она больше не будет страдать.
+... I feel like I lost something precious.	... Мне кажется, я потерял что-то драгоценное.
+- He looks down at the golden earrings and rubs it carefully -	- Он смотрит на золотые серёжки и осторожно их поглаживает -
+Who dares to come into my cave!	Кто смеет входить в мою пещеру!
+Are you Marozka? Maria sent me! I need your 'Golden Thread' to make a 'Golden Key' to release her from the wall!	Вы Морозко? Меня прислала Марья! Мне нужна ваша «Golden Thread», чтобы сделать «Golden Key» и освободить её из стены!
+...To make a 'Golden Key'?	...Чтобы сделать «Golden Key»?
+Do you think that you are right for this job?	Думаешь, ты годишься для этого дела?
+You must be fighting against 'Koshei' if you are asking about the 'Golden Key' and Maria! Do you think that you are strong enough to fight against him?	Ты, наверное, сражаешься с «Кощеем», если спрашиваешь о «Golden Key» и Марье! Думаешь, ты достаточно силён, чтобы сражаться с ним?
+Of course I'm strong enough!	Конечно, достаточно силён!
+You are very confident.	Ты очень уверен.
+But, I need to test you to see if you truly are capable.	Но мне нужно тебя испытать, чтобы увидеть, правда ли ты способен.
+In this cave, there is a 'Stone Furnace' and an 'Apple Tree'.	В этой пещере есть «Каменная печь» и «Яблоня».
+You can escape from the cave with ^0000ff100 Well Baked Cookies^000000 from the Stone Furnace and ^0000ff100 Apples^000000 from the Apple Tree.	Ты сможешь выбраться из пещеры со ^0000ff100 Well Baked Cookie^000000 из Каменной печи и ^0000ff100 Apple^000000 с Яблони.
+It won't be easy. Monsters are wandering around the Stone Furnace and the Apple Tree.	Это будет нелегко. Вокруг Каменной печи и Яблони бродят монстры.
+Show me what you can do.	Покажи, на что ты способен.
+- You can see the -	- Ты видишь -
+- well baked cookies. -	- хорошо пропечённое печенье. -
+- Be careful and -	- Осторожно, -
+- don't get burned -	- не обожгись -
+- You quickly stretch out -	- Ты быстро протягиваешь -
+- your hand and pick up -	- руку и берёшь -
+- the well baked cookies! -	- хорошо пропечённое печенье! -
+- ^0000ffYou got 100^000000 -	- ^0000ffТы получил 100^000000 -
+- ^0000ffWell Baked Cookies!!^000000 -	- ^0000ffWell Baked Cookie!!^000000 -
+Oops, it's hot, hot!!!	Ой, горячо, горячо!!!
+[Marozka's Guard]	[Страж Морозко]
+How did this rat get inside the cave?!	Как эта крыса попала в пещеру?!
+- There are Ripe Apples -	- Здесь гроздьями растут -
+- growing in clusters. -	- спелые яблоки. -
+- But they are higher than -	- Но они выше, чем -
+- you expected them to be -	- ты ожидал -
+- You hit the tree firmly, -	- Ты сильно бьёшь по дереву, -
+- and the apples fall down! -	- и яблоки падают! -
+- worms fall down! -	- падают черви! -
+Ahhhhhhhh!!!	А-а-а-а-а-ах!!!
+- ^0000ff You get 100 Apples !!^000000 -	- ^0000ff Ты получил 100 Apple !!^000000 -
+[Marozka]	[Морозко]
+.....................you came.	.....................ты пришёл.
+Are you Marozka? Here, I've proven to you my strength now can you make me the 'Golden Thread'?	Вы Морозко? Вот, я доказал вам свою силу, теперь вы сделаете мне «Golden Thread»?
+I need it to get Maria out of that wall.	Она нужна мне, чтобы освободить Марью из той стены.
+- You put the cookies and -	- Ты кладёшь печенье и -
+- apples in front of him -	- яблоки перед ним, -
+- and he slowly utters -	- и он медленно произносит -
+As you've heard, to make the 'Golden Thread' is very difficult and takes a very long time.	Как ты слышал, сделать «Golden Thread» очень трудно, и это занимает очень много времени.
+I will begin making it now... let me see... Could you please come back to me in an hour?	Я сейчас начну её делать... посмотрим... Не вернёшься ли ко мне через час?
+Ah, just in time.	А, как раз вовремя.
+I have finally finished making the 'Golden Thread'. Just wait one more second and it'll be ready.	Я наконец закончил делать «Golden Thread». Подожди ещё секунду, и она будет готова.
+As promised, here's the 'Golden Thread'.	Как и обещал, вот «Golden Thread».
+So, you are really going to fight Koshei the Immportal, eh?	Значит, ты правда собираешься сражаться с Кощеем Бессмертным, а?
+I don't know but I promised to get Maria out of there.	Не знаю, но я обещал освободить Марью оттуда.
+Huh, Koshei is not your average adversary. Strength alone cannot beat him. You will need wisdom and an unfaltering spirit in order to win.	Ха, Кощей — не обычный противник. Одной силой его не одолеть. Чтобы победить, тебе понадобятся мудрость и несгибаемый дух.
+Koshei will be extremely hostile to you because you are helping Maria.	Кощей будет крайне враждебен к тебе, потому что ты помогаешь Марье.
+Do you still want the Golden Thread? Ok, I will give it to you! But, there is one more test.	Ты всё ещё хочешь Golden Thread? Ладно, я тебе её дам! Но есть ещё одно испытание.
+One more test?	Ещё одно испытание?
+Didn't I already prove my worth?	Разве я уже не доказал, на что способен?
+That was a test of your strength. Now you must pass the test of mind and wisdom.	Это было испытание силы. Теперь ты должен пройти испытание ума и мудрости.
+...So? Have you decided?	...Так что? Ты решил?
+I need more time...	Мне нужно больше времени...
+I will take it!	Возьму!
+Ok then. Come back when you are ready.	Ладно. Возвращайся, когда будешь готов.
+You will... Ok, let's get to it. You must answer all of these questions correctly in order to pass the test.	Возьмёшь... Ладно, начнём. Чтобы пройти испытание, ты должен правильно ответить на все эти вопросы.
+What is deaf, dumb, and blind and always tells the truth?	Что глухое, немое и слепое и всегда говорит правду?
+A Poring	Poring
+A Picky	Picky
+A Mirror	Зеркало
+A Tree	Дерево
+If 4 cats can catch 4 mice every 4 minutes, what is the minimum number of cats needed to get 10 mice in 10 minutes?	Если 4 кошки ловят 4 мышей за 4 минуты, какое наименьшее количество кошек нужно, чтобы поймать 10 мышей за 10 минут?
+Which of these gets shorter during winter and longer during summer?	Что из этого зимой укорачивается, а летом удлиняется?
+Day	День
+Waves	Волны
+Doris Etticoat, wears a petticoat and has a red nose; the longer she stands, the shorter she grows. What is she?	Дорис Эттикоут носит юбку и у неё красный нос; чем дольше она стоит, тем ниже становится. Кто она?
+A Star	Звезда
+A Candle	Свеча
+A Sword	Меч
+The Moon	Луна
+My top and bottom are twins of a kind. The middle of me makes one body combined. If I stand tall and still, run faster I will. What am I?	Мой верх и низ — близнецы одного рода. Моя середина соединяет их в одно тело. Если я стою ровно и неподвижно, я бегу быстрее. Что я?
+A Woman	Женщина
+An Hourglass	Песочные часы
+Now let's see how you did.	А теперь посмотрим, как ты справился.
+You got all of them correct.	Ты ответил правильно на все.
+I told you before that I wouldn't give you the Golden Thread until you got all questions correct.	Я уже говорил, что не дам тебе Golden Thread, пока ты не ответишь правильно на все вопросы.
+It is not too late to try again. With wisdom comes patience.	Ещё не поздно попробовать снова. С мудростью приходит терпение.
+I know that a quiz is a strange way of evaluating a person's wisdom. But, it is my way of knowing if you are truly committed to fighting Koshei.	Я знаю, что викторина — странный способ оценить мудрость человека. Но так я узнаю, правда ли ты настроен сражаться с Кощеем.
+I hope you help Maria with your strength and kindness.	Надеюсь, ты поможешь Марье своей силой и добротой.
+- He closes his eyes -	- Он закрывает глаза -
+- and stands still -	- и стоит неподвижно -
+[Baba Yaga]	[Баба-Яга]
+If you lotter around here any longer, I will make myself some tasty human soup! Hehehehehe.	Если будешь здесь ещё дольше слоняться, я сварю себе вкусной похлёбки из человека! Хе-хе-хе-хе-хе.
+Why are you here, you yummy looking human? If you lotter around here any longer, I will make myself some tasty human soup! Hehehehehe	Чего ты здесь, вкусненький человек? Если будешь здесь ещё дольше слоняться, я сварю себе вкусной похлёбки из человека! Хе-хе-хе-хе-хе
+I, ah, I.. Gold.. golden...	Я, э, я.. Золо.. золотой...
+What are you babbling about?	Что ты там лепечешь?
+Do you want me to transform you into a savage beast?!	Хочешь, чтобы я превратила тебя в дикого зверя?!
+'Presto Change-o!!'	«Фокус-покус!!»
+'Turn into a pig!!'	«Стань свиньёй!!»
+Hmm? You are protected by a Protection Spell?	Хм? Тебя защищает Защитное заклятие?
+But, it was weake. My spell destroyed it.	Но оно было слабое. Моё заклятие его разрушило.
+Leave now, or I will curse you again! 'Presto...'	Уходи, или я снова тебя прокляну! «Фокус...»
+Eh, eh.. I mean.. I say.. spell...	Э, э.. То есть.. Я говорю.. заклятие...
+What are you planning to do with that weak spell!?	Что ты собираешься делать с таким слабым заклятием!?
+Get away, child!	Прочь, дитя!
+Ho, you are protected by a Protection Spell. You are no ordinary kid.	О, тебя защищает Защитное заклятие. Ты не обычное дитя.
+I heard that you are able to make the 'Golden Key' and that's why I am here!	Я слышал, что вы умеете делать «Golden Key», поэтому я и здесь!
+'Golden Key'? Why do you need it?	«Golden Key»? Зачем он тебе?
+I need it to release Maria Mobrena from her dark wall prison.	Он нужен мне, чтобы освободить Марью Моревну из её тёмной стены-темницы.
+...Maria Morebna...	...Марья Моревна...
+Are you fighting against Koshei?	Ты сражаешься с Кощеем?
+If he gets in my way of keeping my promise to her, I guess that I will fight him.	Если он помешает мне сдержать обещание, данное ей, полагаю, я буду с ним сражаться.
+Ho, kiheeheheheheheh. Ehehehehehehe.	О, ки-хи-хи-хи-хи-хи-хе. Э-хе-хе-хе-хе-хе.
+You are interesting. You don't seem to be scared of Koshei.	Ты интересный. Похоже, ты не боишься Кощея.
+Ok, the materials for the key are...	Ладно, материалы для ключа такие...
+You have already gatered all the materials?	Ты уже собрал все материалы?
+What? I cannot make you the 'Golden Key' without the materials.	Что? Я не могу сделать тебе «Golden Key» без материалов.
+Go and find ^0000ff2 Cursed Ruby, 3 Gold, 1 Red Ring, 2 Lusalka's Hair, 10 Golden Thread^000000!	Иди и найди ^0000ff2 Cursed Ruby, 3 Gold, 1 Red Ring, 2 Lusalka's Hair, 10 Golden Thread^000000!
+Ok, let's begin. Ah, before that... Wait here!	Ладно, начнём. А, перед этим... Жди здесь!
+You come here!	Ты, иди сюда!
+- Baba Yaga looks -	- Баба-Яга внимательно -
+- at you carefully -	- тебя разглядывает -
+Hmmm, you look energetic and strong. Ok, while I make the 'Golden Key', you must first do a favor for me!	Хм-м, ты энергичный и сильный. Ладно, пока я делаю «Golden Key», ты сначала должен оказать мне услугу!
+My cow has run away. Find her and cast a Return Spell on her. The spell is '^ff0000Good feed is orange-flavored^000000'. You sould remember it.	Моя корова сбежала. Найди её и наложи на неё Заклятие возвращения. Заклятие: '^ff0000Good feed is orange-flavored^000000'. Запомни его.
+Ok! Move, move! You better be quick or I will find a way to punish you. Ehehehehehe.	Ладно! Шевелись, шевелись! Лучше поторопись, а то я найду, как тебя наказать. Э-хе-хе-хе-хе.
+Behind my house, there is noisy coffin. It has been so nosiy recently that I can't sleep. Silence it.	За моей избой есть шумный гроб. В последнее время он такой громкий, что я не могу спать. Утихомирь его.
+Please find my silver spoons. Those bad pirates stole them. I can feel them around the wrecked ship. Bring them to me.	Пожалуйста, найди мои серебряные ложки. Их украли те плохие пираты. Я чувствую их у разбитого корабля. Принеси их мне.
+Buy me a magic book. It is published by Momotaro in Amatsu. Go there and buy it for me.	Купи мне волшебную книгу. Её издаёт Momotaro в Amatsu. Иди туда и купи её для меня.
+Can you see a jar next to the cabin? There is a House ghost living in there. Drive him out of there. He irritates me a lot.	Видишь кувшин у избушки? Там живёт Домовой. Выгони его оттуда. Он меня очень раздражает.
+Go to the Broom Grandmother in Payon and buy me a broom. It is best for cleaning but I don't have time to go there.	Иди к Бабушке с мётлами в Payon и купи мне метлу. Она лучшая для уборки, но у меня нет времени туда ходить.
+Ho, did you buy the magic book? Give it to me. I will try it out.	О, ты купил волшебную книгу? Дай её мне. Я её испытаю.
+- Baba Yaga takes the book, -	- Баба-Яга берёт книгу, -
+reads one of the pages, -	читает одну из страниц, -
+and casts something -	и что-то наколдовывает -
+Ok.. Let's do this.	Ладно.. Сделаем это.
+'Keep off the grass!!!'	«По газонам не ходить!!!»
+W, what is this, suddenly?!	Ч-что это вдруг?!
+Ho.. this is for a beautiful garden. This is better than I expected. Ok then, let's do this.	О.. это для красивого сада. Лучше, чем я ожидала. Ладно, тогда сделаем это.
+Hey, are you listening to me?	Эй, вы меня слушаете?
+'There is an order for you to open your eyes!!!'	«Приказываю тебе открыть глаза!!!»
+What are you doing!!	Что вы делаете!!
+Hmm, this one makes people deligent and doesn't look effective. Ok then, next is a House Ghost...	Хм, это делает людей прилежными и не кажется действенным. Ладно, дальше Домовой...
+Hey, I am talking...	Эй, я же говорю...
+'In the corner...'	«В угол...»
+What, child? Do you feel bad?	Что, дитя? Тебе плохо?
+When will you give me the key?!	Когда вы дадите мне ключ?!
+Huh, I can make it for you right now. You have a violent temper.	Ха, я могу сделать его тебе прямо сейчас. Ну и горячий у тебя нрав.
+I have done your favor! I got the cow!	Я выполнил вашу просьбу! Я вернул корову!
+Oh, great. I just finished making the 'Golden Key'!	О, отлично. Я как раз закончила делать «Golden Key»!
+Here, help Maria with this key and watch out for Koshei. He is very dangerous. Kehehehehehe.	Вот, помоги Марье этим ключом и остерегайся Кощея. Он очень опасен. Ке-хе-хе-хе-хе-хе.
+I have done your favor! The coffin is now silenced!	Я выполнил вашу просьбу! Гроб теперь молчит!
+Oh, yes. I can sleep at night now. Kehehehehe.	О, да. Теперь я смогу спать ночью. Ке-хе-хе-хе.
+You are on time. I just finished making the 'Golden Key'!	Ты вовремя. Я как раз закончила делать «Golden Key»!
+I have done your favor! I found and got the silver spoons!	Я выполнил вашу просьбу! Я нашёл и забрал серебряные ложки!
+Oh, yes. They are expensive ones. Those bad pirates.. Kehehehehe.	О, да. Они дорогие. Те плохие пираты.. Ке-хе-хе-хе.
+Oh, yes, yes. Give them to me.	О, да, да. Дай их мне.
+Here they.. They..?!	Вот он.. Они..?!
+You fool! Where did you sell my spoons!? Get them for me right now!	Дурак! Куда ты продал мои ложки!? Принеси их мне немедленно!
+I have done your favor. Give me the key!	Я выполнил вашу просьбу. Дайте мне ключ!
+Oh, yes, you violent tempered child. I just finished making the 'Golden Key'.	О, да, дитя с горячим нравом. Я как раз закончила делать «Golden Key».
+I have done your favor! The House ghost is now quiet!	Я выполнил вашу просьбу! Домовой теперь затих!
+Oh, yes. That irritating ghost is gone. Kehehehehe.	О, да. Этот надоедливый призрак исчез. Ке-хе-хе-хе.
+I have done your favor! Here, the best broom from Payon!	Я выполнил вашу просьбу! Вот лучшая метла из Payon!
+Ooh, yes. Well done. My flying broom was getting old. Kehehehehe.	О-о, да. Хорошая работа. Моя летающая метла уже старела. Ке-хе-хе-хе.
+You got the key and went to Maria immedately, right?	Ты получил ключ и сразу пошёл к Марье, да?
+Take care of yourself. When you release her, Koshei will come out and bring destruction.	Береги себя. Когда ты её освободишь, Кощей выйдет и принесёт разрушения.
+What are you doing here? Kehehehe.	Что ты здесь делаешь? Ке-хе-хе.
+Koshei... suddenly appeared.. and Maria.. Wolf... killed...	Кощей... вдруг появился.. и Марья.. Волк... убиты...
+Calm down and speak slowly. I cannot hear you at all. Drink some water.	Успокойся и говори медленно. Я ничего не понимаю. Выпей воды.
+- You drink some water and -	- Ты пьёшь воду и -
+- tell her the story slowly -	- медленно рассказываешь ей историю -
+You beat Koshei? Did you?	Ты победил Кощея? Правда?
+Kehehe, you are no ordinary kid.	Ке-хе-хе, ты не обычное дитя.
+Water to enliven Maria...	Вода, чтобы оживить Марью...
+'Living Water'... I just need the ingredients.  I need ^0000ff1 Holy Water^000000 and ^0000ff2 Yggdrasil Leaves^000000.	«Живая вода»... Мне лишь нужны ингредиенты. Нужны ^0000ff1 Holy Water^000000 и ^0000ff2 Yggdrasil Leaf^000000.
+And 'Dead Water'.. I need ^0000ff1 Cursed Water^000000 and ^0000ff10 Hinalle Leaflets^000000.	А для «Мёртвой воды».. нужны ^0000ff1 Cursed Water^000000 и ^0000ff10 Hinalle Leaflet^000000.
+Bring them to me quickly! Time is running out!	Принеси их мне быстро! Время уходит!
+Kehe, you are very quick.	Ке-хе, а ты очень быстрый.
+Ok, let's make the 'Living Water' first...	Ладно, сначала сделаем «Живую воду»...
+- Baba Yaga brings a big pot, -	- Баба-Яга приносит большой котёл, -
+- pours the Holy Water in it, -	- наливает в него Holy Water, -
+- puts the Yggdrasil Leaves -	- кладёт в него Yggdrasil Leaf -
+- in it and stirs them up -	- и помешивает, -
+- as it casts strange spells -	- произнося странные заклинания -
+Yg~ Yg~ Yggdrasil~ Yggdrasil has lots of iron~	Иг~ Иг~ Иггдрасиль~ В Иггдрасиле много железа~
+Here, I made the 'Living Water' so now let's make the 'Dead Water'...	Вот, «Живую воду» я сделала, так что теперь сделаем «Мёртвую воду»...
+- Baba Yaga pours the cursed -	- Баба-Яга наливает проклятую -
+- water in another pot, then -	- воду в другой котёл, потом -
+- pounds the Hinalle leaflets, -	- толчёт листочки Hinalle, -
+- puts their juice in the pot -	- добавляет их сок в котёл -
+- and stirs them together -	- и всё перемешивает -
+Hi~ hi~ hi~ hi~ na~ lle~ Stir with right hand~ Stir with left hand~ Both hands will be ok~	Хи~ хи~ хи~ хи~ на~ лле~ Мешай правой рукой~ Мешай левой рукой~ Можно и обеими~
+Here, it's done.	Вот, готово.
+Take this and help Maria. Kehehehehehe.	Возьми это и помоги Марье. Ке-хе-хе-хе-хе-хе.
+First, pour the 'Dead Water' to remove the wound and curse on her and then pour the 'Living Water' to enliven her.	Сначала вылей «Мёртвую воду», чтобы снять с неё раны и проклятие, а потом вылей «Живую воду», чтобы её оживить.
+Go there right now! Kehehehehe	Иди туда немедленно! Ке-хе-хе-хе
+- ^0000ffYou get the 'Living Water'^000000 -	- ^0000ffТы получаешь «Живую воду»^000000 -
+- ^0000ffand the 'Dead Water' !!^000000 -	- ^0000ffи «Мёртвую воду» !!^000000 -
+Go to Maria to help her.	Иди к Марье, помоги ей.
+You are more useful than I thought, kid.	Ты полезнее, чем я думала, дитя.
+I thank you for helping Maria. To tell the truth, it was me that connected her with Koshei. In order to seal Koshei, I needed a sacrfice...	Спасибо, что помог Марье. По правде говоря, это я связала её с Кощеем. Чтобы запечатать Кощея, мне нужна была жертва...
+I succeeded in sealing Koshei away by using a girl who was magically strong. Sadly the girl also had to remain in the same condition as Koshei in order to maintain the seal.	Мне удалось запечатать Кощея с помощью девушки с сильной магией. К сожалению, девушка тоже должна была оставаться в том же состоянии, что и Кощей, чтобы печать держалась.
+However, after so many years it was impossible to keep him sealed with Maria's power alone.	Однако спустя столько лет удерживать его одной лишь силой Марьи стало невозможно.
+So that's when I decided that if you could subdue Koshei, it would be the only way to release Maria instead of using her to maintain the seal.	Тогда я и решила: если ты сможешь усмирить Кощея, это будет единственный способ освободить Марью вместо того, чтобы держать ею печать.
+So, that is why I helped you out by making the 'Golden Key'.	Вот почему я помогла тебе, сделав «Golden Key».
+Koshei is still alive, but he is weaker than before. So I don't need to use Maria anymore to seal Koshei.	Кощей всё ещё жив, но слабее, чем раньше. Так что мне больше не нужна Марья, чтобы держать Кощея запечатанным.
+Thank you so much for helping Maria...	Огромное спасибо, что помог Марье...
+I want to give anything helpful for you.	Я хочу дать тебе что-то полезное.
+Whenever you come to me, I will make you potions with just a few materials and a small fee. I hope that this will be of help to you. Kehehehehehe.	Каждый раз, как придёшь ко мне, я сварю тебе зелье из нескольких материалов за небольшую плату. Надеюсь, это тебе поможет. Ке-хе-хе-хе-хе-хе.
+Oh, you are back. What can I do for you?	О, ты вернулся. Что я могу для тебя сделать?
+To make Condensed Red Potions, I need ^0000ff1 Red Potion, 1 Empty Test Tube, 1 Medicine Bowl, 5 Apples and 20 Zeny^000000.	Чтобы сделать Condensed Red Potion, мне нужны ^0000ff1 Red Potion, 1 Empty Test Tube, 1 Medicine Bowl, 5 Apple и 20 Zeny^000000.
+How many do you want me to make? I can only make 100 at a time. If you don't want any, then just say '0'. Kehehehehe.	Сколько тебе сделать? Я могу сделать только 100 за раз. Если ничего не хочешь, просто скажи «0». Ке-хе-хе-хе.
+You don't want it?	Не хочешь?
+I don't understand you. What do you want? Kehehehehe.	Я тебя не понимаю. Чего ты хочешь? Ке-хе-хе-хе.
+I said no more then 100 at a time. Kehehehehe.	Я же сказала, не больше 100 за раз. Ке-хе-хе-хе.
+Where are the materials?	Где материалы?
+They are not enough! Check them and come back again! Kehehehehe.	Их недостаточно! Проверь и приходи снова! Ке-хе-хе-хе.
+- Baba Yaga grinds the Apples -	- Баба-Яга растирает Apple -
+- and pours the Red Potion -	- и наливает Red Potion -
+- into the Medicine Bowl, -	- в Medicine Bowl, -
+- boils and cools it down -	- кипятит, остужает -
+- and puts it in the Test Tube -	- и переливает в пробирку -
+Here, done!	Вот, готово!
+Whenever you want more, come to me.	Когда захочешь ещё, приходи ко мне.
+To make Condensed Yellow Potions, I need ^0000ff1 Yellow Potion, 1 Test Tube, 1 Medicine_Bowl, 10 Bananas and 50 Zeny^000000.	Чтобы сделать Condensed Yellow Potion, мне нужны ^0000ff1 Yellow Potion, 1 Test Tube, 1 Medicine_Bowl, 10 Banana и 50 Zeny^000000.
+How many do you want me to make? Tell me the number less than 100. If you don't want, tell me zero. Kehehehehe.	Сколько тебе сделать? Назови число меньше 100. Если не хочешь, скажи ноль. Ке-хе-хе-хе.
+- Baba Yaga grinds the Banannas -	- Баба-Яга растирает Banana -
+- and pours the Yellow Potion -	- и наливает Yellow Potion -
+You don't want anything?	Ничего не хочешь?
+I don't understand you. What do you want? kehehehehe.	Я тебя не понимаю. Чего ты хочешь? ке-хе-хе-хе.
+What are you, human child.	Что ты такое, человеческое дитя.
+[Cow]	[Корова]
+Mooo...	Му-у-у...
+Moo..	Му-у..
+Hah, t, that is Baba Yaga's cow?!	Ха, э-это корова Бабы-Яги?!
+Y, you...	Т-ты...
+- You approach to the cow carefully and hold its nape -	- Ты осторожно подходишь к корове и хватаешь её за загривок -
+You! Go home now!	Ты! Иди домой немедленно!
+- The cow seems surprised, jumps and tries to attack you !! -	- Корова, кажется, испугалась, подпрыгивает и пытается тебя атаковать !! -
+- You almost get hit and dodge its attack and cast the spell !! -	- Тебя чуть не ударили, ты уклоняешься от атаки и накладываешь заклятие !! -
+- You cast the spell in a hurry and the cow is surronded by the light and disappears !! -	- Ты второпях накладываешь заклятие, корову окружает свет, и она исчезает !! -
+...Moo...	...Му-у...
+- The cow, seems to gibe at you, looks at you quickly and runs to bushes !! -	- Корова, будто насмехаясь над тобой, быстро смотрит на тебя и убегает в кусты !! -
+Akkkk?! Eh!? The s-spell...	А-а-ак?! Э!? З-заклятие...
+- You hesitate, the cow, seems to gibe at you, passes by you and runs to bushes !! -	- Ты колеблешься, а корова, будто насмехаясь над тобой, пробегает мимо и убегает в кусты !! -
+What a surprise. The cow is bad like its owner.	Вот так неожиданность. Корова такая же вредная, как её хозяйка.
+Ok, then. Let's get back to Baba Yaga...	Ладно, тогда. Вернёмся к Бабе-Яге...
+Moo...	Му-у...
+- The cow is tied around its neck and eats grass comfortably -	- Корова привязана за шею и спокойно ест траву -
+I must return to Baba Yaga...	Мне нужно вернуться к Бабе-Яге...
+[Noisy Coffin]	[Шумный гроб]
+Isn't it good to be alive? Isn't it good to live?	Разве не хорошо быть живым? Разве не хорошо жить?
+Don't you want to exchange lives with me? Exchange with me, exchange!	Не хочешь поменяться со мной жизнями? Поменяться со мной, поменяться!
+Isn't it good to be alive? Isn't it to live?	Разве не хорошо быть живым? Разве не жить?
+Ehh, that's one noisy coffin.	Э-э, вот это шумный гроб.
+I was alive! I was alive!	Я был жив! Я был жив!
+What is different between you and me? Why are you still alive? Why didn't you die? Why did I die?	Чем ты отличаешься от меня? Почему ты всё ещё жив? Почему ты не умер? Почему умер я?
+... How can I silence him...	... Как его утихомирить...
+Pray	Помолиться
+Sing a hymn	Спеть гимн
+Pour Holy Water on him	Полить его Holy Water
+Kick him	Пнуть его
+...I'll pray.	...Помолюсь.
+Heaven, earth, and wind belong to God, there is no place for evil.	Небо, земля и ветер принадлежат Богу, злу здесь нет места.
+Heek, heeee! Heeeeeek!	Хи-ик, хи-и-и! Хи-и-и-ик!
+What was that? What was that for? Was it fun?	Что это было? Зачем это? Было весело?
+Hmm, hmm! I'll sing a hymn. The first phrase 'Holy god against evils'!!	Хм, хм! Спою гимн. Первая строка: «Святой Боже против зла»!!
+- The covetous, the perverse -	- Жадные, развратные -
+- All the evils hateful -	- Всё ненавистное зло -
+- Will be droven off this land -	- Будет изгнано с этой земли -
+Hmm, hmm! I'll sing a hymn. The first phrase 'Good looks down at us'!!	Хм, хм! Спою гимн. Первая строка: «Добро смотрит на нас свыше»!!
+Perverse! The perverse!! Drive away!! What was that song?! Was it fun?!	Развратные! Развратные!! Изгнать!! Что это за песня?! Было весело?!
+If you don't shut up, I will pour Holy Water on you!	Если не замолчишь, я полью тебя Holy Water!
+- You open the bottle of Holy Water and pour it around the coffin carefully !! -	- Ты открываешь бутылку Holy Water и осторожно поливаешь вокруг гроба !! -
+Ah, cold! No, it's cool! Was it fun? Was it fun?!	Ах, холодно! Нет, прохладно! Было весело? Было весело?!
+Yeah, where's the Holy water?	Да, а где Holy Water?
+...... I don't have any...	...... У меня её нет...
+...If you don't shut up...	...Если не замолчишь...
+......I will kick you!!	......я тебя пну!!
+- You close your eyes, take a deep breathe and kick the coffin with the might of God !! -	- Ты закрываешь глаза, глубоко вдыхаешь и с Божьей мощью пинаешь гроб !! -
+Heeeek! Heeeeeee!!!! I am scared! Stop it!!	Хи-и-и-ик! Хи-и-и-и-и!!!! Мне страшно! Прекрати!!
+Slam! Slam! I like noise! Do it more, more, more!	Бах! Бах! Я люблю шум! Ещё, ещё, ещё!
+... Not effective...	... Не действует...
+.............If you make noise once more, you will see more than you imagine...	.............Если ещё раз зашумишь, увидишь больше, чем можешь представить...
+Hu, the job has been done.	Ху, дело сделано.
+Let's get back to Baba Yaga.	Вернёмся к Бабе-Яге.
+You are carrying too much!	Ты несёшь слишком много!
+Lose some weight and try again.	Уменьши вес и попробуй снова.
+- It is locked -	- Заперто -
+- Around the locked box, a women having snakes on her head is engraved -	- На запертом сундуке вырезана женщина со змеями на голове -
+Does this work...	Сработает ли это...
+Insert the key into the lock	Вставить ключ в замок
+- As soon as you insert the key into the lock, the eyes of the woman moves and she looks at you -	- Как только ты вставляешь ключ в замок, глаза женщины двигаются, и она смотрит на тебя -
+- Her eyes are made from jewels !! -	- Её глаза из драгоценных камней !! -
+Arrrrrk? What is this!!	А-а-а-ак? Что это!!
+- You wave your arms and cover your eyes. The mirror inside your bag reflects the light from her eyes accidentally !! -	- Ты машешь руками и закрываешь глаза. Зеркало в твоей сумке случайно отражает свет из её глаз !! -
+- The light reflected goes to the woman shape and fumes comes from the box and it opens !! -	- Отражённый свет падает на фигуру женщины, из сундука идёт дым, и он открывается !! -
+- ^0000ff You find Baba Yaga's spoon !!^000000 -	- ^0000ff Ты находишь ложку Бабы-Яги !!^000000 -
+- The treasure box where you found the silver spoons -	- Сундук с сокровищами, где ты нашёл серебряные ложки -
+- An old bed covered with dust and must -	- Старая кровать, покрытая пылью и плесенью -
+On the bed	На кровати
+Under the bed	Под кроватью
+Bed sheet	Простыня
+- Mushrooms grow on the bed -	- На кровати растут грибы -
+...Life......	...Жизнь......
+- You look at the under the bed -	- Ты заглядываешь под кровать -
+Ouch?!	Ай?!
+- Something unidentified bites your hand !! -	- Что-то неизвестное кусает тебя за руку !! -
+- You raise the dirty sheet that has many holes -	- Ты поднимаешь грязную дырявую простыню -
+...?! What is this?	...?! Что это?
+- There is a scar on the sheet that seems to have the location !! -	- На простыне есть царапина, которая будто указывает место !! -
+...This may be?!	...Неужели это?!
+Who is there!?	Кто там!?
+Eek, it would be best to run away now!	Ой, лучше поскорее бежать!
+- While running in a hurry, the sheet is a bit torn -	- Пока ты второпях убегаешь, простыня немного рвётся -
+- Something is engraved on the wall -	- На стене что-то вырезано -
+- ^ff0000Her... careful.. Mermaid's song.. sleeping.. the eyes.. protect your.. mirror^000000 -	- ^ff0000Её... осторожно.. Песня русалки.. спят.. глаза.. защити своё.. зеркало^000000 -
+...What is this talking about...?	...О чём это...?
+- Something is glimmering inside of the box -	- В ящике что-то блестит -
+Put hand inside the box	Засунуть руку в ящик
+- You take out something glimmering from the box -	- Ты достаёшь из ящика что-то блестящее -
+- ^0000ffYou find the handle of a broken key !!^000000 -	- ^0000ffТы находишь рукоять сломанного ключа !!^000000 -
+- You try to put your hand inside it but the gap is too small to do it -	- Ты пытаешься засунуть туда руку, но щель слишком узкая -
+- You ruin the box a little -	- Ты немного портишь ящик -
+- The old box that contained the handle of a broken key -	- Старый ящик, где лежала рукоять сломанного ключа -
+- You open the box, junk is in it -	- Ты открываешь ящик, в нём хлам -
+... Should I search this...?	... Мне это обыскивать...?
+- You sigh and stretch your hand into the box -	- Ты вздыхаешь и протягиваешь руку в ящик -
+...!? What is this?!	...!? Что это?!
+- ^0000ffYou find the handle of a broken key in the junk !!^000000 -	- ^0000ffТы находишь в хламе рукоять сломанного ключа !!^000000 -
+- You find the cuticle of Kukre !! -	- Ты находишь панцирь Kukre !! -
+W, what is this!?	Ч-что это!?
+- You find the egg of a Theif Bug !! -	- Ты находишь яйцо Thief Bug !! -
+- You find something that seems to be a banana before !! -	- Ты находишь что-то, что когда-то, кажется, было бананом !! -
+- You find the tentacles of a Jelly Fish !! -	- Ты находишь щупальца медузы !! -
+- You find pieces of cloth with must on it !! -	- Ты находишь лоскуты ткани с плесенью !! -
+- You find a bone !! -	- Ты находишь кость !! -
+Eh, this may be...	Э, это может быть...
+- You adjust the piece of the broken key with the its handle and they make a sound and become a key !!-	- Ты прикладываешь обломок сломанного ключа к рукояти, они щёлкают и становятся ключом !!-
+- The junk box containig the piece of the broken key -	- Ящик с хламом, где лежал обломок сломанного ключа -
+[Momotoro Publisher]	[Издательство Momotaro]
+Did you order a book?	Вы заказывали книгу?
+Someone ordered a book but did not pick it up.	Кто-то заказал книгу, но не забрал её.
+Ah, I.. a magic book...	А, я.. волшебную книгу...
+What? Ah, did you come here to pick up the book? Please, let me know your name?	Что? А, вы пришли забрать книгу? Пожалуйста, назовите своё имя?
+Are these the right ones? 'Magic to destroy time', 'The story of the house ghost around the world', 'Strange and weird world of Herbs	Это они? «Магия, разрушающая время», «История домовых со всего мира», «Странный и чудной мир трав
+Hmm, the price for all is 5,000 Zeny.	Хм, за всё 5,000 Zeny.
+Eh, yep this is 5,000 Zeny.	Э, да, вот 5,000 Zeny.
+You don't have enough money?	Вам не хватает денег?
+Check it again and come to me, please	Проверьте ещё раз и приходите, пожалуйста
+Thank you for buying our books. If you need more books, contact us please.	Спасибо за покупку наших книг. Если вам понадобятся ещё книги, обращайтесь к нам.
+... Is it in here..? Hey, hey...	... Он здесь..? Эй, эй...
+- You tap the jar -	- Ты стучишь по кувшину -
+- with your hand -	- рукой -
+- A voice laughs in the jar as -	- В кувшине смеётся голос, -
+- it shakes from right to left -	- и кувшин качается из стороны в сторону -
+You! No more games! Come out of there!	Ты! Хватит игр! Вылезай оттуда!
+- You kick the jar -	- Ты пинаешь кувшин, -
+- it rolls to the floor -	- он катится по полу, -
+- as bugs come out!! -	- и из него вылезают жуки!! -
+Ehh.. you, what are you doing!!	Э-э.. ты, что ты делаешь!!
+- As you plan to kick the jar -	- Когда ты собираешься пнуть кувшин -
+- again, something scared -	- снова, что-то испуганное -
+- utters in a shaky voice -	- говорит дрожащим голосом -
+[House Ghost]	[Домовой]
+No! Please stop it! I was wrong!	Нет! Пожалуйста, перестань! Я был неправ!
+I have been bored. After dying, I've had nothing to do and no friends to play with..	Мне было скучно. После смерти мне нечем заняться и нет друзей, с которыми играть..
+When I was alive, I always stayed still, but now it's too boring...	При жизни я всегда сидел тихо, а теперь слишком скучно...
+I can't even drink my favorite milk... Being a ghost is too inconvenient.	Я даже не могу пить своё любимое молоко... Быть призраком слишком неудобно.
+Can I play with you?	Можно с тобой поиграть?
+So what can I do for you?	Так что мне для тебя сделать?
+Ehhh, are you sure?	Э-э-э, ты уверен?
+Hmm, can you do something for me? It won't take much time.	Хм, можешь кое-что для меня сделать? Это не займёт много времени.
+What about a card game? I was good at those games! Ah, where are my cards? Wait here! I'll find them!	Как насчёт игры в карты? Я был хорош в таких играх! А, где мои карты? Жди здесь! Я их найду!
+Hehe, what about a card game? I have an Angeling, Ghostring and a Poring Card.	Хе-хе, как насчёт игры в карты? У меня есть Angeling, Ghostring и Poring Card.
+All you have to do is just guess which card I pick up!	Тебе нужно только угадать, какую карту я возьму!
+Let's play best out of 5. So if you win 3 games, I promise to stay quiet!	Играем до 3 побед из 5. Если выиграешь 3 игры, обещаю сидеть тихо!
+Ok! It will be fun. Let's do it.	Ладно! Будет весело. Играем.
+Ok, first let me shuffle these cards around.	Ладно, сначала перетасую эти карты.
+One!	Раз!
+One! Two!	Раз! Два!
+One! Two! Three!	Раз! Два! Три!
+Ok! I will pick one of them up!	Ладно! Я беру одну из них!
