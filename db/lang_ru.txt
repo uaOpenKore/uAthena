@@ -81357,3 +81357,303 @@ I think I put him in his place.	Кажется, я поставил его на место.
 But I can never really tell	Но с этим хитрым типом
 with that sneaky guy...	никогда не скажешь наверняка...
 Will you please stop	Пожалуйста, перестань
+singing that song?	петь эту песню?
+^3355FFThe little boy quietly	^3355FFМаленький мальчик молча
+stared at the woman for a	посмотрел на женщину,
+little bit, and then crouched	а потом присел
+down and began petting a	и начал гладить
+dog sitting next to him.^000000	собаку, сидевшую рядом.^000000
+What did you just sing?	Что ты только что пел?
+Ignore them	Не обращать на них внимания
+Woof-woof, have you	Гав-гав, ты
+heard this song? Mommy	слышал эту песню? Мама
+taught me to sing it, you	научила меня её петь,
+know. She says it was sung	знаешь. Говорит, её пели
+by people for a long time~	люди очень давно~
+^3355FFThe boy continued speaking	^3355FFМальчик продолжал говорить
+to the dog like an old friend,	с собакой, как со старым другом,
+ignoring your presence and	не обращая на тебя внимания и
+acting as if you didn't exist.^000000	ведя себя так, будто тебя нет.^000000
+Kaanu...	Каану...
+What did I tell	Что я тебе говорила
+you about ignoring	о том, что нельзя игнорировать
+people's questions!	вопросы людей!
+Uh oh, Woof-woof.	Ой-ой, Гав-гав.
+Mommy seems upset	Мама, кажется, расстроилась
+I'm sorry, my kid is...	Простите, мой ребёнок...
+Look, did you want to know	Слушайте, вы хотели узнать
+more about that song? Try	больше о той песне? Не
+not to worry about it: it's just an old children's tune.	беспокойтесь: это просто старая детская песенка.
+May I hear the song again?	Можно услышать песню ещё раз?
+^3355FFThe woman's lip tightens	^3355FFЖенщина пристыженно
+with shame. It's obvious	поджимает губы. Очевидно,
+that this topic makes her	что эта тема
+feel very uncomfortable.^000000	ей очень неприятна.^000000
+Woof-woof, do you know	Гав-гав, ты знаешь,
+why Mommy is always	почему мама всегда
+so sad? I wish I knew	такая грустная? Хотел бы я знать,
+why Mommy never smiles...	почему мама никогда не улыбается...
+Okay. I can do this	Ладно. Я могу сделать для вас
+simple thing for you.	эту простую вещь.
+Let me recite this song...	Я прочитаю эту песню...
+^3355FFThe little boy still	^3355FFМаленький мальчик всё ещё
+secret ceremonial grounds	тайное обрядовое место
+^3355FFYou relate all of the	^3355FFТы пересказываешь все
+If poison was used, then	Если использовали яд, то
+the second and third princes	второго и третьего принцев
+were murdered! Unbelievable...	убили! Невероятно...
+How can anyone kill children?	Как можно убивать детей?
+At the very least, we now	По крайней мере теперь мы
+know that their deaths were	знаем, что их смерть
+not Bonnie Imbullea's fault.	не вина Бонни Имбуллеа.
+Now I must discuss with Father	Теперь я должен обсудить с отцом
+Biscuss and decide how to tell	Бискусом и решить, как сообщить
+the royal family about this...	королевской семье об этом...
+Once again, let me remind	Ещё раз напомню,
+you that everything that has	что всё, что здесь
+transpired here must be kept	произошло, должно остаться
+secret. The public cannot know	тайной. Народ не должен узнать
+of Jormungand's curse! It would cause political turmoil and chaos!	о проклятии Jormungand! Это вызовет политическую смуту и хаос!
+Still, that does not mean	Впрочем, это не значит,
+that I cannot personally thank	что я не могу лично поблагодарить
+you for all of your help. I'm very grateful for what you have done,	тебя за всю помощь. Я очень благодарен за то, что ты сделал,
+adventurer. May safety accompany you on all of your journeys.	искатель приключений. Пусть безопасность сопровождает тебя во всех странствиях.
+Gemstone^000000 and ^3131FF1 Green Potion^000000	Gemstone^000000 и ^3131FF1 Green Potion^000000
+Have you spoken to	Ты говорил с
+Land to the west?	Земля на западе?
+From what I can tell,	Насколько я могу судить,
+Thank you for bring us such	Спасибо, что принесли нам такую
+important information. With	важную информацию. Благодаря
+your help, we were able to	вашей помощи мы смогли
+clear a few unsolved cases.	раскрыть несколько нераскрытых дел.
+We expected something like	Мы ожидали чего-то такого,
+this, but not this soon.	но не так скоро.
+I fear that the Royal Court	Боюсь, Королевский двор
+has been bickering over their	ссорился из-за своих
+own selfish needs. I pray that	эгоистичных нужд. Молюсь, чтобы
+it does not grow worse, devolve	не стало хуже, чтобы всё не скатилось
+into chaos. ^666666*Sigh*^000000 We'll see...	в хаос. ^666666*Вздыхает*^000000 Посмотрим...
+Are you ready to	Ты готов
+Let's go upstairs where we	Пойдём наверх, где
+can continue this conversation.	сможем продолжить разговор.
+Ah, you might want to ask	А, можешь попросить
+Father Biscuss to lead you.	отца Бискуса проводить тебя.
+Poison	Яд
+Ah, here you are.	А, вот ты где.
+Being a librarian can	Быть библиотекарем
+be pretty rough. People	довольно тяжело. Люди
+just leave the books all	просто оставляют книги
+scattered, but expect them	разбросанными, а ожидают, что
+to be organized. Ooh, books	они будут упорядочены. Ох, книги
+are always getting lost too...	ещё и постоянно теряются...
+to clean up their	убирать за ними
+messes, you get to	беспорядок, то
+realize how sloppy	понимаешь, какими неряшливыми
+people can really be.	бывают люди.
+The gem is very special...	Этот самоцвет очень особенный...
+Our pope commanded my	Наш Папа приказал моему
+master to keep the jewel	мастеру беречь
+safely, as it has the power	самоцвет, потому что он обладает силой
+to save Arunafeltz and Rachel	спасти Arunafeltz и Rachel,
+when the time comes.	когда придёт время.
+The gem is really that	Самоцвет правда такой
+important, huh? Well, you	важный, а? Ну, ты
+almost had me killed, but	меня чуть не убил, но
+since I'm still alive, I guess	раз я ещё жив, наверное,
+I can overlook it, you know?	могу не обращать на это внимания, понимаешь?
+You won't get in trouble	Тебе ничего не будет,
+if I can find the jewel and	если я найду самоцвет и
+Phobe before Sir Zhed	Фобе до того, как сэр Зед
+returns, so I'll try to find	вернётся, так что я постараюсь найти
+them for you as soon as I can.	их для тебя как можно скорее.
+You're willing to	Ты готов
+do that for me? ^333333*Sob*^000000	сделать это для меня? ^333333*Всхлип*^000000
+Even after what I've put	Даже после того, что я тебе
+you through? ^333333*Sniff*^000000	причинил? ^333333*Шмыг*^000000
+Eh, I went through all	Э, я уже прошёл через
+this trouble already, so	все эти хлопоты, так что
+I might as well finish the	могу и закончить
+job. Besides, Phobe is	дело. К тому же Фобе
+just a kid, so he's probably	всего лишь ребёнок, так что он, наверное,
+what you've done for me.	то, что ты для меня сделал.
+jewel, would you please	самоцвет, не скажешь ли, пожалуйста,
+tell my wife Jenny that our	моей жене Дженни, что наш
+boy is okay? She's been	мальчик в порядке? Она
+very worried about him, so...	очень за него волновалась, так что...
+You want me to tell	Хочешь, чтобы я рассказал
+Jenny about Phobe?	Дженни о Фобе?
+Sure, sure, I'll do that.	Конечно, конечно, расскажу.
+Thank you for everything	Спасибо за всё
+You know, if you want to	Знаешь, если хочешь
+know more about that kid,	больше узнать о том парне,
+you should talk to Jenny.	тебе стоит поговорить с Дженни.
+She's working in the garden	Она сейчас работает в саду,
+now, and she'd appreciate	и будет благодарна
+your help in finding Phobe.	за помощь в поисках Фобе.
+Please find Phobe,	Пожалуйста, найди Фобе
+and bring him back	и верни его
+safely as soon as you	целым как можно
+can! I can't help but worry	скорее! Не могу не волноваться
+about that boy, you know?	за того мальчика, понимаешь?
+Oh! You're back!	О! Ты вернулся!
+some guy asked me to tell	какой-то тип попросил меня сказать
+anyone looking for this guy	каждому, кто ищет парня
+named Phobe to give you	по имени Фобе, передать тебе
+a message. Basically, he wants	сообщение. Короче, он хочет,
+you to come to the ''ice cave.''	чтобы ты пришёл в «ледяную пещеру».
+Who asked you to tell	Кто попросил тебя сказать
+me that? How did he know	мне это? Откуда он знал,
+that I'd come over here?	что я приду сюда?
+Does he know where Phobe	Он знает, где Фобе?
+is? I-Is Phobe alright?	С-с Фобе всё в порядке?
+No clue. I told you all	Понятия не имею. Я сказал тебе всё,
+I know. Let's see, his	что знаю. Так, его
+name was... Nogan?	звали... Ноган?
+Rogan? Something	Роган? Что-то
+like that. That's	такое. Это всё,
+all I know, honest.	что я знаю, честно.
+So the kid's missing,	Значит, малой пропал,
+huh? Good luck finding	а? Удачи тебе найти
+him. Oh, and be careful	его. О, и осторожно
+in that ice cave. That place	в той ледяной пещере. Там
+can be plenty dangerous.	бывает очень опасно.
+Are you the one that	Это ты тот, кто
+It looks like he set	Похоже, он нас подставил,
+us up, dude. That's...	чувак. Это...
+That's really low. Sorry,	Это правда подло. Извини,
+if I had known, I wouldn't	если бы я знал, я бы
+have done it. Why would	этого не сделал. Зачем
+he manipulate us like that?	он так нами манипулировал?
+I'm going to talk	Я поговорю
+to Vincent and make	с Винсентом и заставлю
+him explain everything.	его всё объяснить.
+Yeah?	Да?
+So what?	И что?
+you can force Phobe to	ты можешь заставить Фобе
+return home for now, so	пока что вернуться домой, так что
+you should bring this red	тебе следует отнести этот красный
+jewel back to Vincent.^000000	самоцвет обратно Винсенту.^000000
+I don't deserve this!	Я этого не заслуживаю!
+Why do you keep hounding	Почему ты меня всё время
+me with these questions?	донимаешь этими вопросами?
+Did... Did something	Не... Не случилось ли
+happen when Bruspetti	чего, когда Бруспетти
+confronted you at Freya's	встретила тебя у Freya's
+Spring? What did exactly	Spring? Что именно
+did she learn about	она узнала о
+you in Lighthalzen?	тебе в Lighthalzen?
+I... I don't have	Я... Я не обязан
+to tell you anything!	тебе ничего говорить!
+- Date: OOXX -	- Дата: OOXX -
+Ha ha ha...	Ха-ха-ха...
+Mr. Shendar's House	Дом господина Шендара
+Lighthalzen	Lighthalzen
+in Lighthalzen, you snuck	в Lighthalzen ты прокрался
+in Mr. Shendar's house and--	в дом господина Шендара и--
+Y-yes! Yes, that's right!	Д-да! Да, именно так!
+It's because I was so worried	Это потому, что я так волновался
+about her! I had no idea that	за неё! Я понятия не имел, что
+she went all the way over to	она уехала аж в
+Lighthalzen! Ha ha! Ha ha!	Lighthalzen! Ха-ха! Ха-ха!
+When you're busy, you're	Когда ты занят, ты
+distracted. But even if I'm	рассеян. Но даже если я
+my precious daughter has	моя драгоценная дочь
+been going out with someone.	с кем-то встречается.
+She went to some other town	Она уехала в какой-то другой город
+heard a word from her since!	с тех пор не слышал от неё ни слова!
+I don't know anything	Я ничего не знаю
+When you get to be my	Когда доживёшь до моего
+^3355FFThis must be	^3355FFЭто, наверное,
+Bruspetti's diary!	дневник Бруспетти!
+My master may not have	Мой мастер, может, и не обладает
+my sheer talent, but he	моим невероятным талантом, но он
+is very knowledgable in	очень сведущ
+the ways of magic. Please...	в магии. Пожалуйста...
+Ask him for help. He should	Попроси его о помощи. Он должен
+be reading near Freya's Spring.	читать у Freya's Spring.
+something? If it's not too	что-то? Если это не слишком
+important, then I'd like to	важно, я хотел бы
+get back to reading my book.	вернуться к своей книге.
+^4D4DFF5 Rough Winds^000000,	^4D4DFF5 Rough Winds^000000,
+^4D4DFF1 Hammer^000000, and	^4D4DFF1 Hammer^000000, and
+^4D4DFF1 Blank Scroll^000000	^4D4DFF1 Blank Scroll^000000
+You can get Blank Scrolls	Blank Scroll можно достать
+in the Sage Academy in Juno.	в Академии мудрецов в Juno.
+Ah, and the Hammer is a weapon,	А, и Hammer — это оружие,
+not one of those smithing tools.	а не кузнечный инструмент.
+I'd help you if I could, but...	Я бы помог, если бы мог, но...
+I'm just smart, not strong.	Я просто умный, а не сильный.
+Let me check.	Дай проверю.
+Just sight-seeing.	Просто осматриваю достопримечательности.
+50,000z - 1 Lottery Ticket	50,000z - 1 лотерейный билет
+100,000z - 2 Lottery Ticket	100,000z - 2 лотерейных билета
+150,000z - 3 Lottery Ticket	150,000z - 3 лотерейных билета
+I understand that it takes	Понимаю, что нужно подумать,
+some thought to part with an	прежде чем расстаться с такой
+amount of money like 50,000	суммой, как 50,000
+zeny. Even so, Freya is always	zeny. Впрочем, Freya всегда
+protecting you, wherever you go~	оберегает тебя, куда бы ты ни пошёл~
+Welcome to our temple!	Добро пожаловать в наш храм!
+This isn't enough	Этого недостаточно
+they always leave one	они всегда оставляют одно
+of the windows to the temple	из окон храма
+unlocked? You spy on the	незапертым? Ты подглядываешь за
+priests inside. They're always	священниками внутри. Они постоянно
+fighting! Isn't that bad?	ссорятся! Разве это не плохо?
+Oh well, they're adults,	Ну, они взрослые,
+so I dunno. Maybe they...	так что не знаю. Может, они...
+Mm. Well, I remember that	М-м. Ну, я помню, что
+See?	Видишь?
+Okay, okay.	Ладно, ладно.
+^3355FFYou decide that your	^3355FFТы решаешь, что твоё
+time would be better spent	время лучше потратить на
+investigating something else.^000000	исследование чего-то другого.^000000
+I appreciate that you've	Я ценю, что ты
+Yes, sure.	Да, конечно.
+worships the goddess Freya.	поклоняется богине Freya.
+Let me guess...	Дай угадаю...
+you saw in the Holy Ground.	ты видел на Святой земле.
+An imitation of Ymir's	Имитация Имира
+the camp at Thor Volcano.	лагерь у вулкана Thor.
+Welcome, adventurer.	Добро пожаловать, искатель приключений.
+Ah, I've been	А, я уже
+waiting for you.	тебя жду.
+May Freya bless you	Да благословит тебя Freya
+Ugh...!	Ох...!
+Redeem Lottery Tickets	Обменять лотерейные билеты
+Temple Information	Сведения о храме
+Fine. You really	Ладно. Ты правда
+want to exchange your	хочешь обменять свои
+Lottery Tickets? It's my job	лотерейные билеты? Моя работа —
+to ask and make sure, you	спросить и убедиться,
+know, in case you were saving	знаешь, вдруг ты берёг
+them for some weird reason.	их по какой-то странной причине.
+You can redeem your	Обменять лотерейные
+Lottery Tickets at any	билеты можно когда угодно,
+time, so please visit	так что заходи ко мне,
+me at your leisure.	когда удобно.
+Go with Freya.	Иди с Freya.
+The Chapel is located	Часовня расположена
+Our pope's office and chambers	Кабинет и покои нашего Папы
+are upstairs. You can only go	наверху. Туда можно пройти,
+there if you have special	только если у тебя есть особый
+authorization.	допуск.
+You come to a temple	В храм приходят
+to pray, not to look	молиться, а не
+around. Or chit-chat	глазеть по сторонам. Или болтать
+with the priestesses	с жрицами вроде
+like me. Don't forget it.	меня. Не забывай об этом.
+The offices for the High	Кабинеты Первосвященников
+Priests are located on each	расположены с обеих
+side of the hallway. However,	сторон коридора. Однако
+you can only enter if you've	войти можно, только если тебе
+been permitted beforehand.	заранее разрешили.
+I'm sorry, but the pope	Извини, но Папа
+is officiating a service	сейчас проводит службу.
+now. Please come back	Пожалуйста, приходи
+after the service is ended.	после окончания службы.
+Thank you for asking.	Спасибо, что спросил.
+I... I'm sorry.	Я... Извини.
+High Priest Zhed	Первосвященник Зед
+would like to see	хотел бы увидеть
+May ask why?	Можно спросить почему?
