@@ -126357,3 +126357,303 @@ But if you don't help me, then Kaili won't get the help he needs...	Но если вы м
 You don't understand!	Вы не понимаете!
 If I weren't this much of a coward, I would already have gone out to find out what I could for myself.	Если бы я не был таким трусом, я бы уже сам пошёл узнавать, что смогу.
 I am not afraid of monsters or dying. It's the fact that she might hate me now. That's what I fear: Lowen's reproach.	Я не боюсь монстров или смерти. Я боюсь того, что она, может, теперь меня ненавидит. Вот чего я боюсь: упрёка Lowen.
+I have no idea how she has been and how she would react upon seeing me once more. Go ahead and laugh if you want.	Я понятия не имею, как она жила и как отреагирует, снова меня увидев. Смейтесь, если хотите.
+All I can do for her is just earnestly pray. I had no idea it'd be so horrible not to be able to see her anymore...	Всё, что я могу для неё сделать, — искренне молиться. Я и не подозревал, что будет так ужасно больше её не видеть...
+The last time I saw her was deep inside the Geffen Dungeon.	В последний раз я видел её глубоко в Geffen Dungeon.
+Although it was created by humans, that dungeon is now cursed and inhabited with horrific monsters.	Хотя его и создали люди, теперь это подземелье проклято и населено ужасными монстрами.
+I'm guessing the Crusaders saw that it was necessary to exterminate the monsters there to keep it from getting even worse.	Думаю, Crusader решили, что монстров там нужно уничтожить, чтобы не стало ещё хуже.
+Lowen accompanied a group of other Crusaders for the good of the people, but I haven't heard from anything about her since...	Lowen отправилась с группой других Crusader ради людей, но с тех пор я ничего о ней не слышал...
+Please find out anything you can about her...	Пожалуйста, узнайте о ней всё, что сможете...
+I misunderstood you.	Я вас неправильно понял.
+I should have realized that people never really listen unless it's of some benefit to them.	Мне следовало понять, что люди никогда по-настоящему не слушают, если им от этого нет пользы.
+I won't waste any more of your time. I'll accept Kaili's letter and wait until I find someone who'll listen to my story and help me.	Не буду больше отнимать ваше время. Я приму письмо Kaili и буду ждать, пока не найду того, кто выслушает мою историю и поможет.
+I'm so sorry, Lowen.	Мне так жаль, Lowen.
+It was all my fault...	Это всё моя вина...
+want from me?	вам от меня нужно?
+Were you sent by	Вас прислала
+the Rogue Guild?	Rogue Guild?
+Tell them	Скажите им,
+I quit already.	что я уже ушёл.
+Give him Kaila's Letter.	Отдать ему письмо Kaila.
+^3355FFYou're not sure why he's so upset, but it doesn't seem to be the best time to try to speak with him. Perhaps later would be better...^000000	^3355FFВы не понимаете, почему он так расстроен, но, похоже, сейчас не лучшее время с ним говорить. Может, лучше позже...^000000
+Enrico Kaili.	Enrico Kaili.
+Yeah, I remember	Да, я его
+him. So what..?	помню. И что..?
+^3355FFHermite nonchalantly tosses the letter back to you.^000000	^3355FFHermite небрежно бросает письмо вам обратно.^000000
+listen to my story?	выслушаете мою историю?
+I'm busy, actually.	На самом деле я занят.
+Let's not waste our previous time any longer.	Не будем больше тратить наше драгоценное время.
+I am so	Мне так
+sorry, Lowen.	жаль, Lowen.
+It's all fault...	Это всё моя вина...
+I am looking	Я ищу
+for someone named...	кого-то по имени...
+Hermite?	Hermite?
+Hermite? That's me.	Hermite? Это я.
+But if you don't mind,	Но если не возражаете,
+I want to be alone...	я хочу побыть один...
+Give him Kaili's Letter.	Отдать ему письмо Kaili.
+- You were unsure why he's upset - 	- Вы не поняли, почему он расстроен, -
+- but it didn't seem to be a right time to speak to him. -	- но, похоже, это было не лучшее время с ним говорить. -
+- Let's come back later. -	- Вернёмся позже. -
+.......huh....?!	.......а....?!
+Ah, I remember him.	А, я его помню.
+So what..?	И что..?
+- Hermite gave you the letter back - 	- Hermite вернул вам письмо, -
+- as though he didn't care about it. -	- будто ему было всё равно. -
+ .. .. ..*sigh*...	 .. .. ..*вздыхает*...
+ ....... you..	 ....... вы..
+Would you like to listen to my story?	Хотите выслушать мою историю?
+No, I am busy.	Нет, я занят.
+Let's not waste our precious time any longer.	Не будем больше тратить наше драгоценное время.
+It's all my fault.	Это всё моя вина.
+Please be okay...	Пожалуйста, будь в безопасности...
+Don't touch anything, please!	Пожалуйста, ничего не трогайте!
+I should read this from the point where I left off...	Нужно читать с того места, где я остановился...
+What's this mark	Что это за пометка
+here at the bottom?	здесь внизу?
+A secret?	Секретно?
+No wonder the librarian seemed to hesitate before saying anything. Now let's see...	Неудивительно, что библиотекарь колебался, прежде чем что-то сказать. Посмотрим...
+...(omitted) Lowen, of the 2nd squad, returned to her detachment 3 days after the incident.	...(пропущено) Lowen из 2-го отряда вернулась в своё подразделение через 3 дня после инцидента.
+A trial was held, and she was judged guilty of fleeing when ordered to fight. Despite the severity of this offense, she was only discharged from the Crusaders and the holy power granted to her was removed...	Состоялся суд, и её признали виновной в том, что она сбежала, когда ей приказали сражаться. Несмотря на тяжесть проступка, её лишь изгнали из Crusader и лишили дарованной ей святой силы...
+She was forced to leave the Crusaders?! That's ridiculous!	Её заставили покинуть Crusader?! Это нелепо!
+Did they want to sentence her to death or what? That's almost too cruel. She must have been humiliated...	Они что, хотели приговорить её к смерти? Это почти слишком жестоко. Её, наверное, унизили...
+2 years later after the incident, an expedition team found rusty armor shards, a broken sword and some effects belonging to Lowen Ellenen.	Через 2 года после инцидента экспедиция нашла ржавые обломки доспеха, сломанный меч и некоторые вещи, принадлежавшие Lowen Ellenen.
+However, this information is classified. Officially, Lowen Ellenen died during the mission.	Однако эти сведения засекречены. Официально Lowen Ellenen погибла во время миссии.
+They thought she brought disgrace to the Crusaders? This sounds messy. Should I try to meet her again?	Они считали, что она опозорила Crusader? Звучит запутанно. Может, попробовать снова с ней встретиться?
+^3355FFYou took the book from the shelf while the librarian was dozing. According to the Crusader Personnel Records, there's only one recruit that was named Lowen Ellenen.	^3355FFВы взяли книгу с полки, пока библиотекарь дремал. Согласно Crusader Personnel Records, есть лишь один новобранец по имени Lowen Ellenen.
+Lowen Ellenen...	Lowen Ellenen...
+Member of the	Член
+2nd squad...	2-го отряда...
+Age 22...	Возраст 22...
+Female...	Женщина...
+Became a fugitive?	Стала беглянкой?
+Announced death?	Объявлена мёртвой?
+This is the same information the soldier told me.	Это те же сведения, что мне сказал солдат.
+...umm let's read again from the page that I read last time.	...хм, прочитаем снова со страницы, где я остановился в прошлый раз.
+Umm? What is this mark on the bottom?	Хм? Что это за пометка внизу?
+A secret? Ah...now I see why the librarian was hesitating to say something.	Секретно? А...теперь понятно, почему библиотекарь колебался что-то говорить.
+...(omitted) Lowen in the second squad	...(пропущено) Lowen из второго отряда
+was sent back to her detachment in 3 days after the accident.	вернули в её подразделение через 3 дня после инцидента.
+In order to interrogate her responsibility on the absence	Чтобы выяснить её ответственность за отсутствие
+during the mission, a trial was hold.	во время миссии, состоялся суд.
+She was supposed to be severely punished	Её должны были сурово наказать,
+however, with a power of the commandant,	однако властью коменданта
+she was order to be discharged from service.	ей приказали уволиться со службы.
+...what?! She was taken her ability and forced to be discharged?	...что?! У неё отняли способности и заставили уволиться?
+It was ridiculous.	Это нелепо.
+Was she sentenced to death on the trial or what?	Её что, приговорили к смерти или как?
+Jesus christ, that was so mean.	Господи, это так жестоко.
+...she must feel humiliated when it happened...	...ей, наверное, было так унизительно...
+...2 years later after the accident,	...через 2 года после инцидента
+an expedition team found rusty armors, a broken sword and some belongings	экспедиция нашла ржавые доспехи, сломанный меч и некоторые вещи,
+which were suspected to he Lowen Ellenen's.	которые, вероятно, принадлежали Lowen Ellenen.
+However, this information was realsed to only members in charge.	Однако эти сведения сообщили только ответственным лицам.
+Officially she died during the mission.	Официально она погибла во время миссии.
+........ .... did they think she disgraced crusaders?	........ .... они считали, что она опозорила crusader?
+....sounds confusing and messy...	....звучит запутанно и грязно...
+Now...what should I do...	Итак...что мне делать...
+Should I go ahead and meet her again?	Может, пойти и снова с ней встретиться?
+(Nuts...!	(Чёрт...!
+I didn't get	Я не успел
+to finish reading!)	дочитать!)
+Don't touch anything. please!	Пожалуйста, ничего не трогайте!
+...........Zzzzz..	...........Хр-р-р..
+Zzzz....Zzzzz...	Хр-р-р....Хр-р-р...
+^3355FFThis librarian seems to be deeply asleep. It'd be smarter not to wake him if you want to check the Crusader Personnel Records.^000000	^3355FFЭтот библиотекарь, похоже, крепко спит. Если хотите просмотреть Crusader Personnel Records, разумнее его не будить.^000000
+Did you say that you need to find a person? Please give me that person's name, as well as your relationship with that person.	Вы сказали, что вам нужно найти человека? Пожалуйста, назовите имя этого человека и кем он вам приходится.
+Lowen, Sibling	Lowen, родня
+Lowen, Spouse	Lowen, супруги
+Lowen, Enemy	Lowen, враг
+Lowen, a Friend	Lowen, друг
+How dare you lie to the royal librarian!	Как вы смеете лгать королевскому библиотекарю!
+It says here in the records that Lowen did not have any male siblings!	Здесь в записях сказано, что у Lowen не было братьев!
+^333333(Crap! I just disclosed ^666666classified^000000 ^333333info!)^000000.	^333333(Чёрт! Я только что раскрыл ^666666секретные^000000 ^333333сведения!)^000000.
+The Royal Library won't	Королевская библиотека не
+tolerate identity fraud!	терпит подделки личности!
+You're related to Miss Lowen? How have you not received any news about her before?	Вы родственник госпожи Lowen? Как же вы до сих пор не получили о ней никаких новостей?
+Separated at birth,	Разлучены с рождения,
+that's truly tragic.	это поистине трагично.
+I feel terrible telling you this, but it's too late to find Lowe Ellenen, according to the records.	Мне ужасно это говорить, но, согласно записям, найти Lowe Ellenen уже слишком поздно.
+During the monster subjugation mission in Geffen dungeon she reportedly disappeared and... um, later pronounced dead.	Во время миссии по усмирению монстров в Geffen dungeon она, по сообщениям, пропала и... э-э, позже её объявили мёртвой.
+that's all I know.	это всё, что я знаю.
+Spouse...?	Супруги...?
+Well, I guess you look like a husband. Heh, I've got a girlfriend myself. Well, at least I think so. Anyway...	Что ж, вы и правда похожи на мужа. Хе, у меня и самого есть девушка. Ну, по крайней мере мне так кажется. Как бы там ни было...
+right, give me	ладно, дайте мне
+a minute.	минутку.
+the Crusader, right?	Crusader, да?
+I'm so... sorry.	Мне так... жаль.
+You might want	Вам, наверное,
+to have a seat.	лучше присесть.
+Please listen to me. During the monster subjugation in Geffen Dungeon, she reportedly disappeared. And later, she was pronounced dead.	Пожалуйста, выслушайте. Во время усмирения монстров в Geffen Dungeon она, по сообщениям, пропала. А позже её объявили мёртвой.
+That's all the information I have, sir. I'm truly sorry for your loss.	Это все сведения, что у меня есть, господин. Искренне соболезную вашей утрате.
+Spouse?	Супруги?
+Or ^333333*Ahem*^000000	Или ^333333*Кхм*^000000
+cohabitational partners?	сожители?
+^3355FFThe librarian	^3355FFБиблиотекарь
+now seems awfully	теперь кажется ужасно
+distracted, as if	рассеянным, будто
+he were lost in	погрузился в
+vivid daydream...^000000	яркие грёзы...^000000
+I'm looking	Я ищу
+for Ellenen.	Ellenen.
+Lowen Ellenen.	Lowen Ellenen.
+My sworn arch-enemy.	Моего заклятого врага.
+Arch-enemy...?	Заклятого врага...?
+Um, uh ^666666*Ahem!*^000000	Э-э, гм ^666666*Кхм!*^000000
+All I can tell you is that there was a Crusader by that name.	Могу сказать лишь, что был Crusader с таким именем.
+I can't tell you	Больше я
+more than that.	сказать не могу.
+^666666Nutcase!^000000	^666666Псих!^000000
+A friend...?	Друг...?
+Well, we have record of someone named Lohen Phelica.	Что ж, у нас есть запись о ком-то по имени Lohen Phelica.
+He retired from the service a few years ago. I'd like to give you his address, but we don't have any of that information.	Он ушёл со службы несколько лет назад. Я бы дал вам его адрес, но таких сведений у нас нет.
+Now, may	А теперь,
+I excuse myself?	можно мне отойти?
+Are you the one who visited me before? Ah, of course.	Вы тот, кто приходил ко мне раньше? А, конечно.
+I'm not sure how to tell you this, but... This is Lowen's grave. Thank you.	Не знаю, как вам это сказать, но... Это могила Lowen. Спасибо.
+Ah....I am not sure how I can tell you this...	А....не знаю, как вам это сказать...
+talking about?	вы говорите?
+A message from Lowen?	Послание от Lowen?
+Why hasn't she	Почему она ещё
+gone to heaven yet?	не ушла на небеса?
+I hope you remember everything I'm going to tell you. She should go to heaven now! I still don't understand...	Надеюсь, вы запомните всё, что я скажу. Она должна уйти на небеса! Я всё ещё не понимаю...
+And please tell that praying fool that he shouldn't waste his time blaming himself. ^333333*Sigh*^000000 I still don't know why she chose to speak to you.	И, пожалуйста, скажите тому молельщику, чтобы не тратил время, обвиняя себя. ^333333*Вздыхает*^000000 Всё ещё не знаю, почему она решила говорить именно с вами.
+Let me tell you something. Lowen was fencing prodigy. However, she always had trouble enduring the rigorous training and bearing the weight of armor...	Позвольте вам кое-что рассказать. Lowen была вундеркиндом в фехтовании. Однако ей всегда было трудно выдерживать изнурительные тренировки и вес доспехов...
+But she loved fencing and always tried twice as hard to develop her physical strength so that she could serve God in battle.	Но она любила фехтование и всегда старалась вдвое больше, чтобы развить физическую силу и служить Богу в бою.
+Finally, she became a Crusader. For a while things were great. But then she suddenly disappeared while on a mission to Geffen Dungeon.	Наконец она стала Crusader. Какое-то время всё было прекрасно. Но потом она вдруг пропала во время миссии в Geffen Dungeon.
+Two years later, she was buried in this grave after her body was found by some adventurers. I was given the broken shards of armor and a blood stained ribbon she left behind.	Через два года, когда искатели приключений нашли её тело, её похоронили в этой могиле. Мне отдали обломки доспеха и окровавленную ленту, что от неё остались.
+I never really learned what exactly happened. And Hermite was always following her like she was his real sister. Ever since she died, he's changed. I hope he doesn't hurt himself...	Я так и не узнал, что именно случилось. А Hermite всегда ходил за ней, будто она была его родной сестрой. С тех пор как она умерла, он изменился. Надеюсь, он ничего с собой не сделает...
+But something suspicious seems to have happened in the military, but they won't even talk to me about it.	Но, похоже, в армии случилось что-то подозрительное, только со мной об этом даже не говорят.
+In the end, I gave up trying to find the truth. After all, nothing can bring her back...	В конце концов я перестала искать правду. В конце концов, ничто её не вернёт...
+If you meet her again,	Если снова её встретите,
+please tell her I'm fine and that I hope her soul passes from this realm into heaven.	пожалуйста, скажите ей, что со мной всё в порядке и я надеюсь, что её душа уйдёт из этого мира на небеса.
+This is my little	Это могила моей
+sister's grave...	младшей сестры...
+Her name was Lowen.	Её звали Lowen.
+Are you a friend of Lowen's? Hm? The man in the Sanctuary? That must be Hermite.	Вы друг Lowen? Хм? Мужчина в Святилище? Наверное, это Hermite.
+He was shocked when Lowen died, but he doesn't have to blame himself for her death. I don't want him to suffer from the guilt.	Он был потрясён, когда Lowen умерла, но ему не нужно обвинять себя в её смерти. Не хочу, чтобы он страдал от вины.
+Anyway, thank you for visiting my little sister. It's good to know she has friends, even after she's passed on.	Как бы там ни было, спасибо, что навестили мою младшую сестру. Приятно знать, что у неё есть друзья, даже после смерти.
+Oh hello...	О, здравствуйте...
+to pay your respects	вы тоже пришли почтить
+to someone here as well?	кого-то здесь?
+ XXXX. XX. XX.	 XXXX. XX. XX.
+ Her noble spirit	 Её благородный дух
+was sent to the holy place	 был отправлен в святое место
+ by will of the Valkyrie.	 по воле Валькирии.
+^3355FFYou couldn't read the rest of the epitaph since the tombstone has been eroded.^000000	^3355FFОстальную часть эпитафии прочитать не удалось, потому что надгробие выветрилось.^000000
+^3355FFIt's just an	^3355FFЭто просто
+ordinary gravestone.^000000	обычное надгробие.^000000
+^3355FFNothing really	^3355FFНичто особо
+sets it apart from the rest of the tombstones here in the Prontera cemetary.^000000	не выделяет его среди других надгробий на кладбище Prontera.^000000
+Will you	Призвать
+summon her? 	её?
+^6E7B8B...Y-you're...	^6E7B8B...Т-ты...
+I-I can't stay long,	Я-я не могу долго оставаться,
+I'm feeling too weak.	я слишком слаба.
+Come closer, I want	Подойди ближе, я хочу
+to show you something...^000000	тебе кое-что показать...^000000
+^3355FFHer voice grew	^3355FFЕё голос становился
+softer and softer	всё тише,
+until you could no	пока вы уже не
+longer hear her.^000000	могли его услышать.^000000
+^6E7B8BPlease tell Rosa	^6E7B8BПожалуйста, скажи Rosa,
+not to worry about me anymore. You might be able to find her beside my grave. I don't want her to suffer anymore...^000000	чтобы больше за меня не волновалась. Можешь найти её у моей могилы. Не хочу, чтобы она и дальше страдала...^000000
+^6E7B8BYou've come back.	^6E7B8BТы вернулся.
+Have you met Rosa?	Ты встретился с Rosa?
+Hm, yes, it sounds like she'd say that. But thank you for sending her my message.^000000	Хм, да, похоже на неё. Но спасибо, что передал ей моё послание.^000000
+^6E7B8BAh, it's too dangero--	^6E7B8BА, здесь слишком опас--
+This place is too dangerous for you. I hate myself for not being able to help protect you from these evil creatures. Please be careful...^000000	Здесь слишком опасно для тебя. Я ненавижу себя за то, что не могу защитить тебя от этих злых созданий. Пожалуйста, будь осторожен...^000000
+^6E7B8BMy spirit is	^6E7B8BМой дух
+growing weaker...	слабеет...
+Please be careful...	Пожалуйста, будь осторожен...
+This place is too dangerous.^000000	Здесь слишком опасно.^000000
+^6E7B8BI-It's dangerous...	^6E7B8BО-опасно...
+Be careful...^000000	Будь осторожен...^000000
+^6E7B8B...No way...	^6E7B8B...Не может быть...
+You can hear me?	Ты меня слышишь?
+It's impossible. But if you don't mind, may I talk to you...?^000000	Это невозможно. Но если не возражаешь, можно с тобой поговорить...?^000000
+Holy...! Run!	Святые...! Беги!
+^6E7B8BI...	^6E7B8BЯ...
+I don't have my body anymore, so... I think I'm a ghost. Yes, I've been wandering in this place ever since I got here.^000000	У меня больше нет тела, так что... думаю, я призрак. Да, я брожу здесь с тех пор, как сюда попала.^000000
+^6E7B8BI'm still not sure why I'm bound to this realm. If you don't mind, would you visit my sister for me?	^6E7B8BЯ всё ещё не знаю, почему привязана к этому миру. Если не возражаешь, не навестишь ли ты вместо меня мою сестру?
+^6E7B8BPlease tell her...	^6E7B8BПожалуйста, скажи ей...
+Please tell her that her little sister Lowen is fine.^000000	Пожалуйста, скажи ей, что её младшая сестра Lowen в порядке.^000000
+^6E7B8BUm...	^6E7B8BЭ-э...
+If you want to meet me again, just say my name out loud. '^000000Lowen^6E7B8B.'^000000	Если захочешь снова со мной встретиться, просто произнеси моё имя вслух. '^000000Lowen^6E7B8B.'^000000
+^3355FFYou find a piece of twisted, dry wood. Looking at it seems to bring out a feeling of sadness within you for some reason.^000000	^3355FFВы находите кусок искривлённого сухого дерева. Почему-то, глядя на него, вы чувствуете грусть.^000000
+like to summon her? 	призвать её?
+^6E7B8BYou came back!	^6E7B8BТы вернулся!
+You'll be with me	Ты будешь со мной
+...Won't you?^000000	...Да?^000000
+Sorry, I don't think I can...	Извини, не думаю, что смогу...
+^6E7B8BThank you,	^6E7B8BСпасибо,
+thank you so much...^000000	огромное спасибо...^000000
+^6E7B8BI understand.	^6E7B8BПонимаю.
+care of yourself...^000000	береги себя...^000000
+^6E7B8BAh yes. This is it.	^6E7B8BА, да. Вот оно.
+You look very curious about me, yet I am amazed that you can hear my voice. Please let me tell you an old story.^000000	Тебе, вижу, очень интересно обо мне, а я удивляюсь, что ты слышишь мой голос. Позволь рассказать тебе старую историю.^000000
+....have you met Rosa?	....ты встретился с Rosa?
+...yes...I expected her to say so.....	...да...я и ожидала, что она так скажет.....
+Thank you for sending my message to her.	Спасибо, что передал ей моё послание.
+....I wish I could do what she wants me to do...	....хотела бы я сделать то, чего она от меня хочет...
+Ah...it's too danger.	А...здесь опасно.
+This place is too dangerous for you.	Здесь слишком опасно для тебя.
+I hate myself for not protecting you from evil creatures.	Я ненавижу себя за то, что не защитила тебя от злых созданий.
+I hope you will not summon me for fun.	Надеюсь, ты не будешь призывать меня ради забавы.
+And please be careful...this place is too dangerous for you.	И, пожалуйста, будь осторожен...здесь слишком опасно для тебя.
+...it's dangerous...be careful.	...опасно...будь осторожен.
+.... no way........are you...?	.... не может быть........ты...?
+...I can't...believe this..	...Не могу...поверить..
+I can't belive this...but if you don't mind	Не могу поверить...но если не возражаешь
+Sorry, I am busy!	Извини, я занят!
+Ah, no need to be surprised.	А, не нужно удивляться.
+Actually I am the one who was surprised.	На самом деле это я удивилась.
+Ah...ah...I don't have a physical form...	А...а...у меня нет физического облика...
+Err...technically I am a ghost.....	Э-э...формально я призрак.....
+Yes, I think I am a ghost.	Да, думаю, я призрак.
+Since when I have been wandering around here.	С тех пор я и брожу здесь.
+I don't know why I haven't gone beyond the realm.	Не знаю, почему я до сих пор не ушла за грань мира.
+If you don't mind...I hope you can go visit my sister.	Если не возражаешь...надеюсь, ты навестишь мою сестру.
+And please tell her that I am fine.	И, пожалуйста, скажи ей, что со мной всё в порядке.
+....tell her that Lowen, her little sister is fine...	....скажи ей, что Lowen, её младшая сестра, в порядке...
+If you want to meet me again,	Если захочешь снова со мной встретиться,
+please call my name out loud.	пожалуйста, назови моё имя вслух.
+- You found a twisted and dry wood. -	- Вы нашли искривлённое сухое дерево. -
+- It looked dismal but sad at the same time. -	- Оно выглядело мрачно и в то же время грустно. -
+Can you see me now?	Теперь ты меня видишь?
+You must be surprised.	Ты, наверное, удивлён.
+This is the story I will share with you.	Вот история, которой я с тобой поделюсь.
+Recognize it?	Узнаёшь?
+We're still in the same place, except now we're in my past.	Мы всё ещё в том же месте, только теперь в моём прошлом.
+All of us came here to Geffen to cleanse this area of evil spirits. You asked for the reason I stayed here?	Мы все пришли сюда, в Geffen, чтобы очистить эту местность от злых духов. Ты спрашивал, почему я осталась здесь?
+I couldn't forgive myself for what I've done to my comrades. They were killed because of me.	Я не могла простить себе того, что сделала с товарищами. Они погибли из-за меня.
+You were cursed...?	Тебя прокляли...?
+You still have something to do.	Тебе ещё есть что сделать.
+You're saying...	Ты говоришь...
+The anger of your	Гнев твоих
+comrades manifested	товарищей воплотился
+into a curse?	в проклятие?
+Cursed by my fallen comrades... Yes, that's what I thought at first. So I tried to redeem myself as well as avenge their deaths.	Прокляли меня павшие товарищи... Да, сначала я так и думала. Так что я пыталась искупить вину и отомстить за их смерть.
+I have been trying my best to comfort their spirits for 2 years.	2 года я изо всех сил пыталась утешить их души.
+Ever since you guys failed on a mission, you've spent two years here killing monsters?	С тех пор как ваша миссия провалилась, ты два года убивала здесь монстров?
+I thought it would bring comfort to the spirits of my comrades.	Я думала, это утешит души моих товарищей.
+But once I died, I met all of my old friends in Nifflheim, the town of the dead. You've heard of it, haven't you?	Но когда я умерла, то встретила всех старых друзей в Nifflheim, городе мёртвых. Ты ведь слышал о нём?
+No one seemed to blame me for what had happened. In fact, they all seemed worried about me.	Никто, кажется, не винил меня в том, что случилось. Наоборот, все, кажется, за меня волновались.
+They waited for me in Nifflheim for two years, since they didn't want me to misunderstand them. They never blamed me for what happened.	Они два года ждали меня в Nifflheim, потому что не хотели, чтобы я их неправильно поняла. Они никогда не винили меня в том, что случилось.
+But I still feel like something is wrong. Out of all of us, I'm the only one unable to rest in peace. Everyone else was selected to go to Valhalla.	Но я всё ещё чувствую, что что-то не так. Из всех нас только я не могу упокоиться с миром. Всех остальных избрали в Valhalla.
+But Valhalla is where all honorable Crusaders are supposed to go. What have I done wrong?	Но ведь в Valhalla должны идти все достойные Crusader. Что я сделала не так?
+I don't think I have any unfinished business. But who knows, maybe there is something I have to do.	Не думаю, что у меня остались незавершённые дела. Но кто знает, может, есть что-то, что я должна сделать.
+All of my late comrades that I met in Nifflheim were selected by Valkyrie and sent to Valhalla. That's how honorable Crusaders spend the afterlife. But it looks like I don't deserve it...	Всех моих павших товарищей, которых я встретила в Nifflheim, избрала Валькирия и отправила в Valhalla. Так достойные Crusader проводят загробную жизнь. Но, похоже, я этого не заслуживаю...
+I can help you!	Я могу тебе помочь!
+You can	Ты можешь
+help me?	мне помочь?
+How...?	Как...?
+You said this is the place where the subjugation mission happened, right? I'll fight with you!	Ты же говорила, что здесь проходила миссия по усмирению? Я буду сражаться с тобой!
+Now come on, you deserve to feel guilty like this. Let's think about how we're gonna fight these monsters!	Ну же, ты не заслуживаешь того, чтобы так чувствовать себя виноватой. Подумаем, как будем сражаться с этими монстрами!
+shall we go in?	заходим?
+Walk down the stairs ahead. From this point on, I can only travel with you in your mind...	Спускайся по лестнице впереди. Отныне я могу путешествовать с тобой только в твоих мыслях...
+How come...	Как же так...
+Have you volunteered for monster subjugation? Would you like to start the mission now?	Ты вызвался на усмирение монстров? Хочешь начать миссию сейчас?
+I need more time.	Мне нужно больше времени.
+We're you're ready,	Когда будешь готов,
