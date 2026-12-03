@@ -485,3 +485,24 @@ gld_dun03,42,30,0	warp	gldd_004	1,1,prt_gld,63,66
 gld_dun03,238,274,0	warp	gldd_005	1,1,prt_gld,252,247
 gld_dun04,37,230,0	warp	gldd_006	1,1,gef_fild13,42,331
 gld_dun04,110,20,0	warp	gldd_007	1,1,gef_fild13,373,62
+
+// Episode 12: WoE:SE -- Schwarzwald Guild (S. 2026-12-03: the castles were loaded but nothing led to sch_gld).
+// From rAthena npc/warps/guildcastles.txt; the Juno end moved to our pre-renewal Juno's west edge (x 22: 13,126 is
+// a wall here). Every arrival cell checked on /GRF/data .gat; the Aruna side is in npc/warps/backport/guild.
+yuno,22,126,0	warp	schg001	1,1,sch_gld,351,89
+sch_gld,354,89,0	warp	schg002	1,1,yuno,26,126
+schg_cas01,119,4,0	warp	schg101	1,1,sch_gld,293,100
+sch_gld,293,90,0	warp	schg102	1,1,schg_cas01,119,8
+schg_cas01,275,240,0	warp	schg103	1,1,schg_cas01,120,7
+schg_cas02,339,73,0	warp	schg201	1,1,sch_gld,288,252
+sch_gld,288,258,0	warp	schg202	1,1,schg_cas02,339,78
+schg_cas02,101,301,0	warp	schg203	1,1,schg_cas02,340,78
+schg_cas03,337,336,0	warp	schg301	1,1,sch_gld,97,196
+sch_gld,97,183,0	warp	schg302	1,1,schg_cas03,337,330
+schg_cas03,57,9,0	warp	schg303	1,1,schg_cas03,337,330
+schg_cas04,119,4,0	warp	schg401	1,1,sch_gld,137,90
+sch_gld,137,98,0	warp	schg402	1,1,schg_cas04,119,8
+schg_cas04,275,240,0	warp	schg403	1,1,schg_cas04,120,7
+schg_cas05,119,4,0	warp	schg501	1,1,sch_gld,71,315
+sch_gld,65,315,0	warp	schg502	1,1,schg_cas05,119,8
+schg_cas05,275,240,0	warp	schg503	1,1,schg_cas05,120,7
