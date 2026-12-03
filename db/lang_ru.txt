@@ -79146,7 +79146,7 @@ Huuu...	Ху-у-у...
 ^3355FF*Clang...!*^000000	^3355FF*Дзынь...!*^000000
 It looks like you	Похоже, ты
 ^3355FF*Shake Shake*	^3355FF*Трясь-трясь*
-Odd or Even?^000000	Чёт или нечет?^000000
+Odd or Even?^000000	Odd или Even? (введи по-английски)^000000
 ^FF0000*Creak Creak*	^FF0000*Скрип-скрип*
 Something has gone	Что-то пошло
 terribly wrong, hasn't	ужасно не так, разве нет
@@ -79257,3 +79257,603 @@ lend another cookbook to you.	одолжить тебе другую кулинарную книгу.
 [Nain]	[Наин]
 Please understand that	Пожалуйста, пойми, что
 Please bring me	Пожалуйста, принеси мне
+No thanks~	Нет, спасибо~
+Did something happen?	Что-то случилось?
+What...	Что...
+Hehe~	Хе-хе~
+Oh my...	Ох...
+Please wait for a while.	Пожалуйста, подожди немного.
+You've brought all the materials...	Ты принёс все материалы...
+Hmmmhmmmhmmm....	Хм-хм-хм....
+I will always be around....	Я всегда буду рядом....
+So come back only after you have collected them!	Так что возвращайся, только когда соберёшь их!
+Ah....	А....
+Well,	Что ж,
+Sorry...	Извини...
+^0000FF10 Magnifiers^000000,	^0000FF10 Magnifiers^000000,
+^0000FF1887 Tassels^000000,	^0000FF1887 Tassels^000000,
+^0000FF1 Slotted Bucket Hat^000000	^0000FF1 Slotted Bucket Hat^000000
+Slotted Bucket Hat. Got it.	Slotted Bucket Hat. Есть.
+Help him.	Помочь ему.
+What's your name?	Как тебя зовут?
+Bang Clang ~Bang Clang ~	Бах Дзынь ~Бах Дзынь ~
+Whew...	Фух...
+No thanks. It's too expensive.	Нет, спасибо. Это слишком дорого.
+Yes! I want one!	Да! Я хочу один!
+Hrm. I understand. These are materials that are difficult to attain...	Хм. Понимаю. Эти материалы трудно достать...
+If you ever happen to gather all these materials one day, feel free to come back.	Если когда-нибудь соберёшь все эти материалы, приходи снова.
+Who would dare	Кто бы посмел
+Hello there!	Привет!
+Sorry, I can't.	Извини, не могу.
+She is a crusader.	Она крестоносец.
+That was the last time...	То был последний раз...
+I beg you.	Умоляю тебя.
+[Male Voice]	[Мужской голос]
+Although it is very humiliating to present my valuable skills to a human being...	Как ни унизительно показывать свои ценные умения человеку...
+I will do a favor for you this time.	В этот раз я окажу тебе услугу.
+The godly item has been created already.	Божественный предмет уже создан.
+You have found ^0000FF- The 3rd company personnel in&out record crews -^000000!	Ты нашёл ^0000FF- Журнал входа и выхода персонала 3-й роты -^000000!
+Zzzz Zzzz Zzzz...	Хрр Хрр Хрр...
+Let me think...	Дай подумаю...
+....whgks ^ff00ffdirdnl^000000sjs wkrdjswhgks whdtnfb	....whgks ^ff00ffdirdnl^000000sjs wkrdjswhgks whdtnfb
+^ff00ffghswka^000000gks ........fusjs tmld.........	^ff00ffghswka^000000gks ........fusjs tmld.........
+[Jason]	[Джейсон]
+[Albest]	[Альбест]
+That's great!	Отлично!
+Keep up the good work.	Так держать.
+Investigate Monitor Storage	Осмотреть хранилище мониторов
+and pushes your hand away.^000000	и отталкивает твою руку.^000000
+and pushes your hand away.	и отталкивает твою руку.
+There's no way I can break this seal!	Эту печать мне никак не сломать!
+key and bring it towards	ключ и подносишь его к
+the seal. Strangely, your	печати. Странно, но твою
+hand isn't pushed away this	руку в этот раз не отталкивает,
+time, and the seal begins to	а печать начинает
+emit a mysterious light.^000000	излучать таинственный свет.^000000
+^3355FFYou find a small keyhole	^3355FFТы находишь маленькую замочную скважину
+key, and slowly turn it. The	ключ и медленно поворачиваешь его. Сияние
+seal's light fades, revealing a	печати угасает, открывая
+Charm Stone. Once you grasp	Charm Stone. Как только ты берёшь
+the stone, someone's memory	камень, чьи-то воспоминания
+is injected into your mind.^000000	вливаются в твой разум.^000000
+^3355FFThe images faded from	^3355FFОбразы исчезли из
+your mind as quickly as	твоего разума так же быстро, как
+they appeared. What could	и появились. Что могло
+have happened in the past?^000000	случиться в прошлом?^000000
+^3355FFYou'll need to try	^3355FFТебе придётся попробовать
+something else in 	что-то другое,
+order to break this	чтобы сломать эту
+seal. What could	печать. Что же тебе
+you possibly need?^000000	может понадобиться?^000000
+^3355FFYou stepped away from	^3355FFТы отступил от
+the seal, unwilling to deal	печати, не желая иметь дело
+with the power that keeps	с силой, которая раз за разом
+repulsing your advance.^000000	отталкивает тебя.^000000
+^3355FFYou've found a 	^3355FFТы нашёл
+stone statue with	каменную статую с
+a conspicuous hole	заметным отверстием
+in the chest area.^000000	в груди.^000000
+^3355FFAs you approach the statue,	^3355FFКогда ты приближаешься к статуе,
+Insert Charm Stone into Statue	Вставить Charm Stone в статую
+^3355FFOnce you insert the	^3355FFКак только ты вставляешь
+statue glows even brighter	статуя сияет ещё ярче
+with a mysterious light.^000000	таинственным светом.^000000
+^3355FFYou decided not to	^3355FFТы решил не
+insert the Charm Stone,	вставлять Charm Stone,
+opting to investigate this	а ещё немного
+area a little further.^000000	исследовать местность.^000000
+^3355FFThe statue is emanating an	^3355FFСтатуя излучает
+intense light, making it so hot	сильный свет, и она такая горячая,
+that you cannot approach it.^000000	что ты не можешь к ней подойти.^000000
+^3355FFThis statue is glowing	^3355FFЭта статуя сияет
+with a mysterious light.	таинственным светом.
+Some strange force keeps	Какая-то странная сила не даёт
+you from approaching it.^000000	тебе приблизиться к ней.^000000
+Alright, let's go.	Ладно, пошли.
+^3355FF*Scribble*	^3355FF*Чирк*
+*Scribble*^000000	*Чирк*^000000
+^3355FF*Krrrr-Krrrrr*^000000	^3355FF*Кррр-Кррррр*^000000
+Red Switch	Красный переключатель
+Blue Switch	Синий переключатель
+Yellow Switch	Жёлтый переключатель
+Green Switch	Зелёный переключатель
+^3355FFThe machine's	^3355FFВибрации
+vibrations have	машины
+grown stronger.	усилились.
+chose the right switch.^000000	выбрал правильный переключатель.^000000
+No, not really.	Нет, не очень.
+I know you've	Я знаю, что ты
+been pursuing us!	преследуешь нас!
+Grrrr... DIE NOW!	Гррр... УМРИ!
+Y-you're stronger	Т-ты сильнее,
+than I thought!	чем я думал!
+Run awaaaaay!	Бегу-у-у!
+Huh? That man must	А? Тот мужчина, наверное,
+have dropped this	обронил эту
+note in his haste	записку, спеша
+to get away from here.	сбежать отсюда.
+Let's see what it says...	Посмотрим, что там написано...
+That arrogant do-gooder	Тот заносчивый добродетель
+is looking into us too much.	слишком интересуется нами.
+Fail to kill him, and death	Не убьёшь его — и смерть
+will be too good for you, meow.^000000	будет для тебя слишком доброй, мяу.^000000
+That must have been	Наверное, это был
+an informer for the Z Gang.	информатор банды Z.
+He can't have gotten too far:	Далеко он уйти не мог:
+I have a chance to catch him!	у меня есть шанс его поймать!
+What? Get lost!	Что? Проваливай!
+Listen, you don't	Слушай, тебе не
+want to mess with	стоит со мной
+me. Just. Don't.	связываться. Просто. Не надо.
+^666666*Pzzzzz*^000000	^666666*Пззззз*^000000
+it? Let me go baaaack~! 	да? Отпусти меня-а-а~!
+I don't think	Не думаю, что
+Awwww, man!	О-о-о, ну вот!
+Oh, thank you!	О, спасибо!
+^3355FFYou received a torn	^3355FFТы получил порванный
+document that reads	документ, в котором написано
+[Alreg]	[Алрег]
+[Kuzkahina]	[Кузкахина]
+Thank you for everything.	Спасибо за всё.
+When you have	Когда будет
+- Date: OOXO -	- Дата: OOXO -
+^3355FFThe flames in this fire	^3355FFПламя этого огненного
+barrier crackle with magic	барьера трещит от магической
+power. There's no way that	силы. Обычными средствами
+you can put this fire out	этот огонь никак
+with conventional means.^000000	не потушить.^000000
+Use Freezing Snow Powder.	Использовать Freezing Snow Powder.
+^3355FFYou sprinkle the Freezing Snow	^3355FFТы посыпаешь пламя Freezing Snow
+Powder onto the flame. It	Powder. Оно
+flickers before extinguising.^000000	мерцает и гаснет.^000000
+Use Ice Scale.	Использовать Ice Scale.
+^3355FFYou throw the Ice Scale into	^3355FFТы бросаешь Ice Scale
+the flame, it crackles before	в пламя, оно трещит, а потом
+extinguising.^000000	гаснет.^000000
+objects that are filled with	предметы, наполненные
+you're ready.	будешь готов.
+Leave it.	Оставь.
+Thanks for your help.	Спасибо за помощь.
+[Suden]	[Суден]
+la la la la la la la la la la	ля-ля-ля-ля-ля-ля-ля-ля-ля-ля
+*Sob*	*Всхлип*
+I need to bring	Мне нужно принести
+5 lumps of camel dung.	5 комочков верблюжьего помёта.
+I'd better find Mr. Saraman's	Лучше найду пропавшего
+lost camel, feed it camel	верблюда господина Сарамана, накормлю его
+appetite stimulants, and	стимулятором аппетита для верблюдов, а
+then get the soap ingredient	потом достану ингредиент для мыла
+and 5 lumps of camel dung	и 5 комочков верблюжьего помёта,
+if I want to free Curdie.	если хочу освободить Керди.
+Well... I found the	Что ж... Я нашёл
+camel. Now I need to get	верблюда. Теперь нужно достать
+all the soap ingredients.	все ингредиенты для мыла.
+The sooner I do that, the	Чем быстрее я это сделаю, тем
+sooner I can help Curdie.	быстрее смогу помочь Керди.
+^3355FFCurdie is lying	^3355FFКерди бессильно
+feebly on the ground.^000000	лежит на земле.^000000
+^3355FFYou already found the	^3355FFТы уже нашёл
+camel, so you need to collect	верблюда, так что нужно собрать
+the soap ingredients if you	ингредиенты для мыла, если
+want to free Curdie.^000000	хочешь освободить Керди.^000000
+ingredients: 5 of those	ингредиенты: 5 тех
+[Lamir]	[Ламир]
+^3355FFThere's a lot of	^3355FFНа этой книжной
+scattered books and	полке много
+notebooks lying on	разбросанных книг и
+this bookshelf.^000000	тетрадей.^000000
+I'm sorry to hear that.	Жаль это слышать.
+^FF00001 Mixture^000000, ^FF00005 Mini-Furnace^000000,	^FF00001 Mixture^000000, ^FF00005 Mini-Furnace^000000,
+^FF00005 Burnt Tree^000000 , ^FF00005 Coal^000000,	^FF00005 Burnt Tree^000000 , ^FF00005 Coal^000000,
+^FF00005 Fine Sand^000000, ^FF00003 Rough Elunium^000000,	^FF00005 Fine Sand^000000, ^FF00003 Rough Elunium^000000,
+^FF00003 Rough Oridecon^000000^000000.	^FF00003 Rough Oridecon^000000^000000.
+[Shorty Notice]	[Объявление Коротышки]
+[Member Zenian]	[Член Зениан]
+[Member link]	[Ссылка на члена]
+Kill 100 monsters of any type.	Убей 100 любых монстров.
+You're back safely!	Ты вернулся целым!
+Ah, that's enough for today's subjugation!	А, на сегодня истребления хватит!
+I would appreciate it if you come again tomorrow and help subdue monsters!!	Буду благодарен, если придёшь завтра и поможешь усмирять монстров!!
+Sometimes ago, the phenomenon of monster colonies expanding was discovered.	Как-то было обнаружено явление разрастания колоний монстров.
+At one time, subjugation was actively carried out, but these days, it can be seen as a result of a little neglect.	Когда-то истребление велось активно, но в последнее время, видно, из-за некоторой небрежности.
+If this phenomenon continues, it is dangerous, so the Juno Monster Society has decided to carry out a full-scale subjugation.	Если это явление продолжится, это опасно, так что Общество монстров Juno решило провести полномасштабное истребление.
+This means that subjugation is proceeding by placing Map Examiners in each area that needs subjugation!	То есть истребление ведётся, расставляя Исследователей карт в каждой местности, где оно нужно!
+Ah, where are you going?	А, куда ты идёшь?
+Ah! Adventurer!	А! Искатель приключений!
+I like it, I like it.	Мне нравится, нравится.
+I'm going to check to see if there is enough population control here.	Проверю, достаточно ли здесь контролируют численность.
+I am asking adventurers to investigate monster subjugation, how do you feel?	Я прошу искателей приключений исследовать истребление монстров, как ты на это?
+and make them holy for a day.	и освятить их на день.
+[Lana]	[Лана]
+[Something]	[Нечто]
+Are you sure you can carry all that stuff? Why don't you lighten your bag?	Ты уверен, что донесёшь всё это? Почему бы не облегчить сумку?
+ - Manager : Spike - 	 - Руководитель : Спайк -
+- on this mission Board. -	- на этой доске миссий. -
+[Contract]	[Контракт]
+[Eden Teleport Officer]	[Офицер телепортации Eden]
+[Eden's Chief]	[Глава Eden]
+[Eden's Intern]	[Стажёр Eden]
+[Primo d'Buffer]	[Примо д'Баффер]
+I'll be here if you ever want to exchange for Eden Merit Badges!	Я буду здесь, если захочешь обменять на Eden Merit Badge!
+I understand, lets see if you'd like something different!	Понимаю, посмотрим, захочешь ли ты чего-то другого!
+[Toma]	[Тома]
+[Bathory]	[Батори]
+We serve trainees with equipment and armor after passing the second step of training.	После прохождения второго этапа обучения мы выдаём стажёрам снаряжение и доспехи.
+Go to the storage and meet the person in charge there.	Иди на склад и встреться с ответственным там.
+To find the storage pass the blue gate next to the mission board then at the end of the hallway to the right side.	Чтобы найти склад, пройди через синие ворота у доски миссий, а потом в конце коридора направо.
+One of our dispatched members is waiting in the building near the Kafra Employee.	Один из наших командированных членов ждёт в здании у Работницы Kafra.
+The Blacksmith BK said he'll reinforce your weapon.	Кузнец БК сказал, что усилит твоё оружие.
+You know where the Blacksmith is at right??	Ты ведь знаешь, где Кузнец??
+Go out through the blue door, to the end of the hallway.	Выйди через синюю дверь, до конца коридора.
+BK is a great blacksmith, he'll make your weapon stronger.	БК — отличный кузнец, он сделает твоё оружие сильнее.
+On to the quiz!	К викторине!
+Explain again please?	Объясни ещё раз, пожалуйста?
+SKILL	НАВЫК
+MAP	КАРТА
+^8B4513Krakatau Volcano^000000 is	^8B4513Вулкан Krakatau^000000 —
+[Entrance Manager]	[Распорядитель входа]
+[Ringing Voice]	[Звонкий голос]
+This is one of them.	Это один из них.
+Wow!!!	Ого!!!
+Moreng's age?	Возраст Моренга?
+- You have too many items -	- У тебя слишком много предметов -
+[Tato]	[Тато]
+[Delivery Man]	[Курьер]
+Aaa~~~	А-а-а~~~
+Thank you for your honest answers.	Спасибо за честные ответы.
+Hiccup~...	Ик~...
+Hmm..........	Хм..........
+The reason being~!!	А причина~!!
+Stay away from the bookshelves.	Держаться подальше от книжных полок.
+Check out the bookshelves.	Осмотреть книжные полки.
+I shouldn't read it.	Мне не следует это читать.
+- Clank! Clank! Clank! Shatter!! -	- Дзынь! Дзынь! Дзынь! Трах!! -
+[Hollgrehen]: Uoooohhhhhhh!!!	[Холлгрехен]: У-о-о-о-ох!!!
+Set Item+1	Set Item+1
+There it is!	Вот он!
+The wall is filled with Professor Worm's notes. 	Стена покрыта заметками профессора Червяка.
+[Diary Frog No.3]	[Лягушка-дневник № 3]
+I have to imitate Professor's Worm's voice so I have to shape my throat first...	Мне нужно имитировать голос профессора Червяка, так что сначала настрою горло...
+Erhem Erm... Keerhm Cough Cough!	Кхм Кхм... Кхе-кхем Кхе Кхе!
+[Realistic diary recording by Frog No. 6]	[Правдивая запись дневника Лягушки № 6]
+[Diary recording by No. 30]	[Запись дневника № 30]
+Let's stop worrying and ask Kardui instead!	Хватит волноваться, лучше спросим Кардуи!
+Do you know why?	Знаешь почему?
+[Nydhog]	[Нидхёгг]
+Get out of here and visit the ^6666cca room on your right^000000, mew~	Иди отсюда и загляни в ^6666ccкомнату справа^000000, мяу~
+I'll help.	Я помогу.
+[Crime Prevention Staff]	[Сотрудник по предотвращению преступлений]
+Meow!	Мяу!
+Find a cat's ship biscuit.	Найди кошачий корабельный сухарь.
+It used to be habitat of insects because someone left cat's ship biscuit.	Когда-то здесь водились насекомые, потому что кто-то оставил кошачий корабельный сухарь.
+I think it's ok now due to we removed all of them.	Думаю, теперь всё в порядке, потому что мы всё убрали.
+- You have too many items to proceed in this quest. -	- У тебя слишком много предметов, чтобы продолжить этот квест. -
+Here is your Adventure Card.	Вот твоя Карточка искателя приключений.
+There is a strange machine.	Здесь странная машина.
+After inserting the card and pressing the button, characters appear on the screen.	После того как вставишь карточку и нажмёшь кнопку, на экране появляются символы.
+Heh~ Here, I found the note from our team. Heh~	Хе~ Вот, я нашёл записку от нашей команды. Хе~
+This cat might hit you. Let's get away.	Этот кот может тебя ударить. Пошли отсюда.
+Can... 'Cans for Kittens'?	Ба... «Банки для котят»?
+Play the game.	Сыграть.
+Ask about the game rules.	Спросить о правилах игры.
+I can see that you also need some rest. Feel free to relax for a while. How about taking a walk around the village? I insist~!	Вижу, тебе тоже нужен отдых. Можешь немного расслабиться. Как насчёт прогулки по деревне? Настаиваю~!
+Oh! And when you meet the cat, make sure to say 'Come back'. That is the password. And don't forget to tell our Director I was with you all the time!!	О! И когда встретишь кота, обязательно скажи 'Come back' (введи по-английски). Это пароль. И не забудь сказать нашему Директору, что я всё время был с тобой!!
+I can see that you also need some rest meow. Feel free to relax for a while meow. How about taking a walk around the village meow? I insist meow~!	Вижу, тебе тоже нужен отдых, мяу. Можешь немного расслабиться, мяу. Как насчёт прогулки по деревне, мяу? Настаиваю, мяу~!
+Oh! And when you meet the cat, make sure to say 'Come back' meow. That is the password meow. And don't forget to tell our Director I was with you all the time meow!!	О! И когда встретишь кота, обязательно скажи 'Come back' (введи по-английски), мяу. Это пароль, мяу. И не забудь сказать нашему Директору, что я всё время был с тобой, мяу!!
+Our Cat Gamers Director asked this. I should make you do this errand.	Наш Директор Cat Gamers попросил об этом. Я должен поручить тебе это задание.
+Afterwards, you can report to our Cat Gamers Director. Off you go!!	После этого можешь доложить нашему Директору Cat Gamers. Вперёд!!
+Cannot proceed because you have too many items in your possession.	Невозможно продолжить, потому что у тебя слишком много предметов.
+Ha ha ha ha ha!	Ха-ха-ха-ха-ха!
+- Wriggling, wiggling. -	- Извивается, шевелится. -
+[Old Fortune Teller]	[Старая гадалка]
+[Old Man's Granddaughter]	[Внучка старика]
+[Missing Person's Son]	[Сын пропавшего]
+The trap has been set up here.	Здесь поставлена ловушка.
+- Wait !! -	- Стой !! -
+- Cannot receive item. -	- Невозможно получить предмет. -
+- Please lighten your bag -	- Пожалуйста, облегчи сумку -
+Strange.	Странно.
+Ma'am?	Госпожа?
+Show the pouch.	Показать мешочек.
+Boxes with all kinds of goods in them are stacked to the ceiling.	Ящики со всякими товарами сложены до самого потолка.
+[Lope's Letter]	[Письмо Лоупа]
+but you are carrying too many things.	но у тебя слишком много вещей.
+You still haven't gone to collect the puddle sample?	Ты всё ещё не ходил за образцом из лужи?
+[Attack of the unidentified creature]	[Атака неизвестного существа]
+What kind of tasks do you have for me?	Какие задания у тебя есть для меня?
+Tell me about today's task.	Расскажи о сегодняшнем задании.
+[Rubina Adler]	[Рубина Адлер]
+[Maybell]	[Мейбел]
+[Constance]	[Констанс]
+[Loretta]	[Лоретта]
+[Dolores]	[Долорес]
+[Cordell]	[Корделл]
+[Loading Dock Foreman]	[Бригадир грузового дока]
+[Herman Farland]	[Герман Фарланд]
+[Nahari]	[Нахари]
+[Gunslinger Posh]	[Стрелок Пош]
+[Carola Firth]	[Карола Ферт]
+[Joyce Leslie]	[Джойс Лесли]
+[Cita]	[Сита]
+[ Kafra Service ]	[ Служба Kafra ]
+Oh, I'm sorry, but	О, извини, но
+[Veeyop]	[Виоп]
+Well...?	Ну...?
+are you looking at?	ты смотришь?
+^0099FF3 Necklaces of Oblivion^000000.	^0099FF3 Necklaces of Oblivion^000000.
+I will need	Мне понадобится
+Ah, you're back.	А, ты вернулся.
+Excuse me, but are	Прошу прощения, а ты
+come back.	возвращайся.
+What do you do?	Чем ты занимаешься?
+What are you looking for?	Что ты ищешь?
+I will help you.	Я тебе помогу.
+What's the matter?	Что случилось?
+You!!!	Ты!!!
+Yeah!	Да!
+Here...	Вот...
+Ignore him	Не обращать на него внимания
+and you want to change it to the item now,	и ты хочешь сейчас сменить его на предмет,
+you will lose the card and refined level.	ты потеряешь карту и уровень заточки.
+My name is	Меня зовут
+However,	Однако,
+All these items really cost something.	Все эти предметы правда чего-то стоят.
+I will help you make one fine accesory.	Я помогу тебе сделать отличный аксессуар.
+Before I produce the item, let me remind you.	Прежде чем изготовить предмет, напомню.
+I don't care about	Мне всё равно
+the level of refining for the item.	до уровня заточки предмета.
+If you have worries,	Если тебя что-то беспокоит,
+I guess you better tidy up your items.	лучше упорядочь свои предметы.
+I do not hope that you will blame me,	Надеюсь, ты не будешь винить меня,
+if I fail to make that item.	если мне не удастся сделать предмет.
+So, let's do it!	Итак, начнём!
+With my skills,	С моим умением
+the great creation of me, Habir Moah,	великое творение меня, Хабира Моа,
+is completed!	завершено!
+Here it is,	Вот оно,
+everyone will you.	все будут тебе.
+If you're interested in it in future,	Если потом заинтересуешься,
+do come and find me.	приходи и найди меня.
+Ah, what a soothing breeze.	А, какой успокаивающий ветерок.
+Please take it.	Пожалуйста, возьми.
+Wait, before I start the production, let's confirm this.	Погоди, прежде чем начну изготовление, уточним.
+it had been refined or slotted with cards.	был ли он заточен или с картами.
+So you better just prepare the items required,	Так что лучше приготовь только нужные предметы,
+and put the others in the storage.	а остальные положи на склад.
+do you want me to make it for you right now?	хочешь, чтобы я сделал его прямо сейчас?
+These are what I need.	Вот что мне нужно.
+So don't forget to collect the material, ok?	Так что не забудь собрать материалы, ладно?
+SiwuSiwu...	СивуСиву...
+I can make that for you,	Я могу сделать это для тебя,
+I heard that it is not easy to find the materials.	Я слышал, что материалы найти нелегко.
+[Rich Girl]	[Богатая девушка]
+I've been waiting for you.	Я тебя ждал.
+^0000FF50,000 zeny^000000. Come back	^0000FF50,000 zeny^000000. Возвращайся,
+when you're ready, okay?	когда будешь готов, ладно?
+likes	любит
+- Bzzz Bzzz Click Click -	- Бз-з-з Бз-з-з Щёлк Щёлк -
+- Fumble Fumble Fumble Fumble -	- Шарит Шарит Шарит Шарит -
+Bring the exact amount of materials, then I will give you the mask right away.	Принеси точное количество материалов, и я сразу дам тебе маску.
+^FF0000300 Shining Scale^000000, ^FF00005 Cracked Diamond^000000,	^FF0000300 Shining Scale^000000, ^FF00005 Cracked Diamond^000000,
+Ok	Ладно
+If you ever make up your mind	Если когда-нибудь решишься
+Very Well.	Очень хорошо.
+and 20,000 Zeny.	и 20,000 Zeny.
+Shall we begin?	Начнём?
+Sweep Sweep~ Saw Saw~	Шорх Шорх~ Вжик Вжик~
+I've checked your ingredients and fees.	Я проверил твои ингредиенты и плату.
+^ff000030 Steel^000000, 	^ff000030 Steel^000000, 
+Yes! Make it for me!	Да! Сделай это для меня!
+Looks like you've brought me the correct amount of materials and Zeny	Похоже, ты принёс мне правильное количество материалов и Zeny
+Tell me a story.	Расскажи мне историю.
+Oh my God...	О Боже...
+Excellent choice!	Отличный выбор!
+Why are you still here?	Почему ты всё ещё здесь?
+in advance.	заранее.
+Errr...	Э-э-э...
+That's great.	Это здорово.
+[Praying Man]	[Молящийся мужчина]
+Last time I saw her deep inside of the Geffen dungeon.	В последний раз я видел её глубоко в подземелье Geffen.
+Long time ago, crusaders went on	Давно крестоносцы отправились
+a monster subjugation to the Geffen dungeon.	истреблять монстров в подземелье Geffen.
+Please find anything that once used to belong to her...	Пожалуйста, найди хоть что-то, что когда-то ей принадлежало...
+I'm so sorry.	Мне так жаль.
+^333333*Cough*^000000	^333333*Кашляет*^000000
+^3355FFIt's just an old,	^3355FFЭто просто старый
+dry piece of wood.^000000	сухой кусок дерева.^000000
+You came back.	Ты вернулся.
+Please be careful.	Пожалуйста, осторожнее.
+[Lowen]	[Ловен]
+Still lingers in the wind.	До сих пор звучит на ветру.
+We surrendered our hearts	Мы отдали свои сердца
+To those tender teardrops	Тем нежным слезам
+What would you like to	На что хочешь
+change it to? (Enter	сменить? (Введи
+101 to cancel)	101, чтобы отменить)
+Hmmhah! What brought you here, human!	Хм-ха! Что привело тебя сюда, человек!
+Living in Midgard and away from my home town is painful enough, let alone facing a whiney human. Leave me alone!	Жить в Midgard вдали от родного края и так больно, а тут ещё и плаксивый человек. Оставь меня в покое!
+Ah, what an annoying human! What do you want to know about us, huh?	Ах, какой надоедливый человек! Что ты хочешь узнать о нас, а?
+We are the toughest race that have bare to live in the barren land. Feeble-minded midgardians can not imagine how sterile our land is!	Мы самая выносливая раса, которая смогла выжить на бесплодной земле. Слабодушные мидгардцы и представить не могут, как бесплодна наша земля!
+All the knowledge and skills that you are proud of were used to be ours.	Все знания и умения, которыми вы так гордитесь, когда-то были нашими.
+Even weapons used by ancient Gods were made by our ancestors. Do you know that?	Даже оружие древних Богов делали наши предки. Ты это знаешь?
+We have the greatest knowlege and skills yet we have taken our fate to live in the barren land of Giants, that's who we are!	У нас величайшие знания и умения, но мы приняли судьбу жить на бесплодной земле Великанов — вот кто мы!
+Did you just ask what I am doing here?	Ты только что спросил, что я здесь делаю?
+Muhahahaha....I was waiting for the time to kick your ass!	Му-ха-ха-ха-ха....Я ждал случая надрать тебе зад!
+Heheheheh, don't you worry. In fact, I will only humiliate myself by fighting with such a weakling like you.	Хе-хе-хе-хе, не волнуйся. На самом деле я лишь унижу себя, сражаясь с таким слабаком, как ты.
+Humans are so weak yet are too arrogant and love power struggling each other. You are just helpless...	Люди такие слабые, но слишком заносчивые и любят бороться друг с другом за власть. Вы просто беспомощны...
+My home town....I will never be able to go back...from this Midgard.	Мой родной край....Я никогда не смогу вернуться...из этого Midgard.
+Because Yggdrasil tree, the only way to my home town have dissappeared during the war in 1000 years ago.	Потому что древо Yggdrasil, единственный путь в мой родной край, исчезло во время войны 1000 лет назад.
+That is why I have been staying in Midgard!	Поэтому я и остаюсь в Midgard!
+At least I am lucky because I found this cave where the environment is similar as my home town...	По крайней мере мне повезло, потому что я нашёл эту пещеру, где условия похожи на мой родной край...
+Hmm...I need some materials to make a weapon.	Хм...Мне нужны материалы, чтобы сделать оружие.
+Which weapon do you want to have?	Какое оружие ты хочешь иметь?
+We, dwarves have too high pride to share own skills with such a low race like human!	Мы, гномы, слишком горды, чтобы делиться своими умениями с такой низшей расой, как люди!
+Stop interrupting me and leave immediately! Go play with monsters, your favorite toys!	Хватит мне мешать, немедленно уходи! Иди играть с монстрами, своими любимыми игрушками!
+since you are from a guild and all the seals have been released, I think I can give you a chance to look at.	поскольку ты из гильдии и все печати сняты, думаю, могу дать тебе шанс взглянуть.
+First of all, I shall confirm if you have brought all the necessary materials to forge a godly item or not!	Прежде всего я проверю, принёс ли ты все нужные материалы, чтобы выковать божественный предмет!
+I hate to see humans wandering about my home without any purpose!	Ненавижу, когда люди бесцельно слоняются по моему дому!
+Hmm, I guess you want to have ^0000FFBrisingamen^000000!	Хм, полагаю, ты хочешь ^0000FFBrisingamen^000000!
+Hmm, I guess you want to have ^0000FFMegingjard^000000!	Хм, полагаю, ты хочешь ^0000FFMegingjard^000000!
+Hmm, I guess you want to have ^0000FFSleipnir^000000!	Хм, полагаю, ты хочешь ^0000FFSleipnir^000000!
+Hmm, I guess you want to have ^0000FFMjolnir^000000!	Хм, полагаю, ты хочешь ^0000FFMjolnir^000000!
+?! You have not brought all the necessary materials!	?! Ты принёс не все нужные материалы!
+...did you forget what you need?	...ты забыл, что тебе нужно?
+Listen carefully this time!	В этот раз слушай внимательно!
+I cannot start to work in here. Come to ^0000FFthe underground laboratory^000000.	Здесь я не могу начать работу. Приходи в ^0000FFподземную лабораторию^000000.
+Now, you must hurry up! ^0000FFOnly one of each godly item^000000 will be given to humans ^FF0000right after all the seals are released^000000!	Теперь ты должен поторопиться! ^0000FFТолько по одному каждого божественного предмета^000000 будет выдано людям ^FF0000сразу после снятия всех печатей^000000!
+Go grow up first!	Сначала подрасти!
+How dare an insignificant man to own such a precious treasure!	Как смеет ничтожный человек владеть таким ценным сокровищем!
+Once again, I need following materials in order to reproduce the godly item.	Ещё раз: чтобы воссоздать божественный предмет, мне нужны такие материалы.
+Bah! You idiotic human being! You have not brought all the necessary materials! Go hurry up, be quick!	Ба! Ты, глупый человек! Ты принёс не все нужные материалы! Поторопись, быстрее!
+Muhahahaha~ somehow I figured that!	Му-ха-ха-ха~ я как-то так и думал!
+What's this?	Что это?
+Something happened and the fight has stopped!	Что-то случилось, и бой остановился!
+Muhahahaha!	Му-ха-ха-ха!
+What's happening?	Что происходит?
+You're funny, leave me alone.	Ты забавный, оставь меня в покое.
+Wait...!	Погоди...!
+[Keshibien]	[Кешибиен]
+[Kiltin]	[Килтин]
+[Timid man]	[Робкий мужчина]
+[Chanel]	[Шанель]
+[Charlron]	[Шарлрон]
+[Newbie Assistant]	[Помощник новичков]
+[Hyzaragrack]	[Хизаракрак]
+Oh, I'm sorry...	О, извини...
+the good work~	хорошую работу~
+Retreat	Отступить
+Read the Screen's Text	Прочитать текст на экране
+^3355FFYou've finished	^3355FFТы закончил
+^3355FFYou cannot approach	^3355FFТы не можешь приблизиться
+the crest because it is	к гербу, потому что он
+generating intense heat.^000000	пышет сильным жаром.^000000
+^3355FFThere is a strangely	^3355FFВ гербе есть отверстие
+shaped hole in the	странной формы
+^3355FFIt seems like a Fragment	^3355FFПохоже, Фрагмент
+if you placed it inside.^000000	если бы ты положил его внутрь.^000000
+into the crest, causing	в герб, и его
+its glow to intensify.^000000	сияние усиливается.^000000
+^3355FFThat action had no	^3355FFЭто действие не имело
+effect. You'll have to	никакого эффекта. Придётся
+try something else.^000000	попробовать что-то другое.^000000
+Ok, time to find out!	Ладно, пора узнать!
+One! Two! Three!!	Раз! Два! Три!!
+You got it right. You are good.	Ты угадал. Молодец.
+Can you do it next time?	Сможешь в следующий раз?
+Better luck next time!	Повезёт в следующий раз!
+It is so good that even ghosts want only a Payon broom.	Она такая хорошая, что даже призраки хотят только метлу из Payon.
+[Average Male Voice]	[Обычный мужской голос]
+^3355FFIt doesn't look like	^3355FFНе похоже, что
+I already told you	Я же уже говорил тебе
+whenever you're ready.	когда будешь готов.
+Those creatures almost	Те существа чуть
+got you once, you know.	тебя не схватили, знаешь.
+Oh, no...	О, нет...
+I work really hard to keep	Я очень стараюсь держать
+this room clean and cozy so	эту комнату чистой и уютной,
+that the High Priestess can	чтобы Верховная жрица могла
+rest and refresh herself in	отдохнуть и набраться сил
+comfort. Take a deep breath:	в комфорте. Глубоко вдохни:
+smell that relaxing aroma?	чувствуешь этот успокаивающий аромат?
+Bye!	Пока!
+Please let me know	Пожалуйста, сообщи мне
+Did you already forget	Ты уже забыл
+Diamond of Destruction?	Diamond of Destruction?
+Excuse me, but do you	Прошу прощения, а ты
+Good, you're back.	Хорошо, ты вернулся.
+Ask About the Z Gang	Спросить о банде Z
+Oh, yeah, we're investigating	О, да, мы расследуем
+those guys. We actually found	этих типов. Мы даже нашли
+their hideout, but then they	их убежище, но они
+escaped before we could even	сбежали, прежде чем мы успели
+catch them. Wily bastards...	их схватить. Хитрые мерзавцы...
+I think they were tipped off!	Думаю, их предупредили!
+A few of our Rogue agents	Несколько наших агентов-разбойников
+are investigating the hideout,	обыскивают убежище,
+but I doubt they can find	но вряд ли найдут
+anything useful there.	там что-то полезное.
+Where's the hideout?	Где убежище?
+may I help you?	чем могу помочь?
+Hahaha! I'm sorry, but	Ха-ха-ха! Извини, но
+I won. I guess I still got it!	я выиграл. Ещё не разучился!
+I need	Мне нужно
+^0000ffWeii arr prowd Z G gna^000000	^0000ffWeii arr prowd Z G gna^000000
+^0000ffAynoen hwo sspotp uys^000000	^0000ffAynoen hwo sspotp uys^000000
+^0000ffwlil eb kckide on htier ssa!^000000	^0000ffwlil eb kckide on htier ssa!^000000
+Please hurry!	Пожалуйста, поторопись!
+Etner sspawrod.^000000	Etner sspawrod.^000000
+*Creak Creak*	*Скрип-скрип*
+Huh? This talking slab	А? Эта говорящая плита
+thing isn't working now.	теперь не работает.
+Hello? What happened to you?	Алло? Что с тобой случилось?
+Hey! Talk to me, will you?	Эй! Поговори со мной, а?
+The big guns were	Тяжёлая артиллерия должна была
+supposed to come out!	выйти!
+Why aren't we invisible	Почему мы больше не
+anymore? What happened?	невидимы? Что случилось?
+You pushed the button	Ты нажал кнопку,
+to turn off the invisibility,	которая выключает невидимость,
+meow! Did you really have	мяу! Тебе правда нужно
+to ask?! It's your fault!	было спрашивать?! Это твоя вина!
+Argh! I should never	Ар-р-р! Не надо было
+have trusted that fool!	доверять тому дураку!
+So... Z Gang...	Итак... банда Z...
+And cat. It's time	И кот. Пора
+to turn you in.	сдать вас.
+I... I can't accept	Я... я не могу признать
+our defeat! The Z Gang	нашего поражения! Банду Z
+won't go down so easily!	так легко не одолеть!
+Come forth, my demon	Явитесь, мои демонические
+spawn minions of doom!	прислужники погибели!
+they're coming.	они идут.
+We surrender. Argh, but	Мы сдаёмся. Ар-р-р, а мы ведь
+we were so close to	были так близки к
+conquering the world!	завоеванию мира!
+Now if you'll just	Теперь, если ты просто
+hand over the Book	отдашь Книгу
+of Forbidden Mystery...	Запретной тайны...
+Louis, meow!	Луи, мяу!
+Don't do it!	Не делай этого!
+Let's just surrender,	Просто сдадимся,
+Louis. It looks like	Луи. Похоже,
+the Z Gang is finished.	банде Z конец.
+Anyway, the Rogue Guild	Как бы то ни было, Гильдия разбойников
+is on its way to come get	уже идёт, чтобы забрать
+you guys. You won't be able	вас. В этот раз вам
+to escape this time.	не сбежать.
+Fine, take the stupid	Ладно, бери эту дурацкую
+ol' book. I couldn't	старую книжку. Я всё равно
+use it that good anyway.	не умел ею хорошо пользоваться.
+Catfoii, would you	Катфой, не
+lead this adventurer guy	проводишь этого искателя приключений
+to the exit? I can't bear	к выходу? Не могу
+to look at the face that's	смотреть на лицо, которое
+caused my tragic downfall...	привело к моему трагическому краху...
+Fine, meow.	Ладно, мяу.
+But how did we lose?!	Но как мы проиграли?!
+for me to go back home.	мне вернуться домой.
+^FF000020 Mementos^000000,	^FF000020 Mementos^000000,
+^FF00002 Pearls^000000, and	^FF00002 Pearls^000000, and
+business further. Got it?	делами дальше. Понял?
+So did you bring	Так ты принёс
+What are you still doing	Что ты всё ещё здесь
+here? Shouldn't you be	делаешь? Разве тебе не следует
+Whoa, don't get so close!	Ого, не подходи так близко!
+I... I see.	Я... понятно.
+Oh, it's you again.	О, снова ты.
+If you're so worried	Если ты так волнуешься
+about a curse, why don't	из-за проклятия, почему бы не
+you leave that jewel with me?	оставить тот самоцвет мне?
+Don't worry, I'll make sure	Не волнуйся, я обязательно
+to compensate you for it.	компенсирую тебе его.
+I'd rather keep it to myself,	Я лучше оставлю его себе,
+rather than risk it messing	чем рисковать, что он
+around with other people.	навредит другим людям.
+I know my will's tough enough	Я знаю, что моей воли хватит,
+to resist its curse, you know,	чтобы сопротивляться его проклятию, знаешь,
+if it actually exists.	если оно правда существует.
+How did your comrades die?	Как погибли твои товарищи?
+The Cobolds killed them!	Их убили Kobold!
+I was too weak to protect	Я был слишком слаб, чтобы защитить
+my comrades. Too weak...	своих товарищей. Слишком слаб...
+When I came back to my	Когда я вернулся в
