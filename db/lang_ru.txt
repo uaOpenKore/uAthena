@@ -57671,3 +57671,603 @@ I give the massage. It	я делаю массаж. Сначала
 might hurt a bit at first...	может немного болеть...
 ^3355FF*Rub Rub Rub*	^3355FF*Трёт-трёт-трёт*
 *Knead Knead Knead*	*Мнёт-мнёт-мнёт*
+*Crrack C-c-c--c-crack*	*Хрусь Х-х-х--х-хрусь*
+*Crack Crack Crrrrrrack*	*Хрусь Хрусь Хрррррусь*
+*Rub Crrraaaaaaaaaack*^000000	*Трёт Хрррррррррррусь*^000000
+Ooooooooh...	О-о-о-о-о-ох...
+I feel sooo	Мне так
+sore and yet	больно и в то же время
+soooooo good.	та-а-ак хорошо.
+Wait. Now I just	Погоди. Теперь мне
+feel goooood~	просто хоро-о-ошо~
+So how was it?	Ну как?
+I hope it was refreshing.	Надеюсь, взбодрило.
+it's the best thing I can	это лучшее, что я могу
+give you to show my gratitude.	дать в знак благодарности.
+thank you so	так спасибо
+I'll always pray for	Я всегда буду молиться за
+your safety on your	твою безопасность в
+your adventures~	твоих приключениях~
+You've spoken	Ты говорил
+with Clitzer? How	с Клитцером? Как
+is he? What did he say?	он? Что он сказал?
+He asked you to	Он попросил тебя
+deliver this flower	передать мне этот цветок?
+to me? How sweet~	Как мило~
+Thank you very much,	Огромное спасибо,
+kind adventurer~	добрый искатель приключений~
+Ah, I'm so rude!	Ах, как я невежлива!
+I've been calling you	Я всё время звала тебя
+''adventurer'' this whole	«искателем приключений», пока
+time you've been helping	ты мне помогал!
+me! Would you please	Скажи, пожалуйста,
+tell me your name?	своё имя?
+Such a lovely name~	Какое красивое имя~
+I promise that I won't ever	Обещаю, что никогда его
+forget it. Oh, and if you pass by Einbech, would you thank Clitzer for the flower for me please?	не забуду. О, и если будешь проходить через Einbech, поблагодари, пожалуйста, Клитцера за цветок от меня?
+A-and... And...	И-и... И...
+I really miss him a lot.	Я очень по нему скучаю.
+^333333*Sob Sob...*^000000	^333333*Всхлип Всхлип...*^000000
+I didn't catch that.	Я не расслышала.
+Would you please tell	Скажи, пожалуйста,
+me your name again?	своё имя ещё раз?
+you ran into my father!	ты наткнулся на моего отца!
+By all means,	Что бы ни было,
+try to avoid my dad!	избегай моего папу!
+He doesn't trust anyone	Он не доверяет никому,
+who's not considered part	кто не принадлежит
+of the upper class, even	к высшему классу, даже
+adventurers like you!	таким искателям приключений, как ты!
+take this Violin and	возьми эту Скрипку и
+try to make it to Clitzer	попробуй в этот раз добраться до Клитцера?
+this time? Thank you	Спасибо за
+for your help~	помощь~
+Oh, please send my	О, пожалуйста, передай от меня
+regards to Clitzer for me.	привет Клитцеру.
+I wish I could comfort	Хотела бы я утешить
+him in person, but this	его лично, но пока
+is the best I can do for now.	что это лучшее, что я могу.
+from before, aren't you?	с прошлого раза, правда?
+Sadly, there isn't much	К сожалению, здесь мало
+to do around here. This	чем заняться. Это
+place is basically like	место для меня как
+a prison to me...	тюрьма...
+Oh, you've met Clitzer?	О, ты встретил Клитцера?
+Isn't he so kind, such	Разве он не такой добрый,
+a perfect gentleman?	настоящий джентльмен?
+I really wish I could	Я так хотела бы
+see him, but it's almost	его увидеть, но это почти
+impossible. My parents think	невозможно. Родители считают,
+he's not good enough for me,	что он меня недостоин,
+but they're wrong! What am	но они ошибаются! Что же
+I going to do? Oh, Clitzer...	мне делать? Ох, Клитцер...
+Well, maybe I can't see	Что ж, может, я не могу
+him, but would you give	его увидеть, но не передашь ли
+my violin to Clitzer for me?	мою скрипку Клитцеру?
+I used to play this for him	Я когда-то постоянно играла
+all the time...	на ней для него...
+I'm sorry to trouble you,	Прости, что беспокою,
+but please understand	но, пожалуйста, пойми,
+that I want to comfort my	что я хочу утешить моего
+Clitzer in any way that	Клитцера любым
+I possibly can. Thank	возможным способом. Огромное
+you so much, adventurer...	спасибо, искатель приключений...
+[Clitzer]	[Клитцер]
+Look out, world!	Держись, мир!
+I'm gonna become	Я стану
+worthy of Calla's love!	достойным любви Каллы!
+Someday, maybe even her	Когда-нибудь, может, даже её
+parents will approve me!	родители меня примут!
+What should I wear?!	Что же мне надеть?!
+I can't for the life of me	Хоть убей, не могу
+figure this out! Something,	понять! Что-то,
+um, formal? I've never worn	э-э, официальное? Я никогда
+anything like that before!	ничего такого не надевал!
+What's that you've got	Что это у тебя
+there? I've seen something	такое? Я уже видел что-то
+like that before. It's called	подобное. Это называется
+a Tuxedo, right? Something	Tuxedo, да? Что-то такое
+like that would be perfect!	было бы идеально!
+Give it to him.	Отдать ему.
+I can have this?	Можно мне это?
+Finally, I have something	Наконец у меня есть что-то
+nice enough to wear to meet	достаточно приличное, чтобы пойти на встречу
+Calla's mom! What a relief!	с мамой Каллы! Какое облегчение!
+You've been helping me all	Ты всё это время мне помогал,
+this time and I haven't properly expressed my gratitude. I'm sorry	а я так и не поблагодарил как следует. Прости,
+if I've been too absorbed in my own problems. I may be poor, but I need to repay you somehow...	если я слишком погрузился в собственные проблемы. Может, я и беден, но должен как-то тебя отблагодарить...
+Why don't you have this	Почему бы тебе не взять эту
+ore? I don't know how	руду? Не знаю, насколько она
+valuable it is, but I know	ценная, но знаю,
+that it's pretty rare. It may	что довольно редкая. Может,
+even be useful to you later~	она тебе потом пригодится~
+you've really opened	ты правда открыл
+my eyes. From now on,	мне глаза. Отныне
+I'll do my best to earn the	я изо всех сил постараюсь заслужить
+approval of Calla's parents and	одобрение родителей Каллы и
+become worthy of Calla's love.	стать достойным её любви.
+But how can I get	Но где же достать
+a Tuxedo? Ooh, I hope	Tuxedo? Ох, надеюсь,
+it doesn't cost too much	это не слишком дорого,
+zeny or I won't be able to	а то иначе я нескоро
+get one of those soon...	его достану...
+Noooooo!	Не-е-е-ет!
+I've got to find	Мне нужно найти
+the perfect thing	идеальный наряд,
+to wear or Calla's	а то мама Каллы
+mother might ^FF0000hate^000000 me!	меня ^FF0000возненавидит^000000!
+What am I gonna do?!	Что же мне делать?!
+Okay, nothing too flashy	Ладно, ничего слишком яркого
+or revealing. Can't let her	или откровенного. Нельзя, чтобы она
+think I'm wild, immature or	подумала, что я буйный, незрелый
+unpredictable. Should I	или непредсказуемый. Что мне
+wear suspenders or a belt?!	надеть: подтяжки или ремень?!
+Think, Clitzer, think!	Думай, Клитцер, думай!
+Okay, no fun colors.	Ладно, никаких весёлых цветов.
+I don't want her to	Не хочу, чтобы она
+think I'm not serious	подумала, что я несерьёзно
+about Calla. Stripes	отношусь к Калле. Полоски
+might be bad too...	тоже могут быть плохим выбором...
+You did something for	Ты что-то сделал для
+the Kapellthaines?	Капельтайнов?
+that Calla's mother	что мама Каллы
+wants me to have tea	хочет выпить со мной
+with her? Holy moley...!	чаю? Вот это да...!
+I-I I'll need something	М-мне ведь понадобится что-то
+nice to wear, right? Oh.	красивое, чтобы надеть, да? О.
+Wow. This is so sudden!	Ого. Так внезапно!
+W-what should I do?	Ч-что же мне делать?
+This monkey suit	Этот костюм,
+that I've got on just	что на мне,
+won't do! Arrrgh! But I've	не подойдёт! А-а-ах! Но из всей
+already outgrown all of my	приличной одежды я уже
+nice clothes already. Boy,	вырос. Ох,
+am I in a pickle...	ну я и влип...
+What can I do to	Что мне сделать, чтобы
+get Calla's parents	родители Каллы приняли
+to accept me as her	меня как её
+boyfriend? I can't	парня? Ничего не
+think of anything...	могу придумать...
+You've given her	Ты отдал ей
+the flower? That's	цветок? Это
+great! Thank you,	чудесно! Спасибо,
+thank you so mu--	огромное спаси--
+Gosh! I was thinking so	Боже! Я так много думал
+much about myself that	о себе, что
+I forgot to ask you for your	забыл спросить твоё
+name! I'm sorry for being	имя! Прости, что я
+so knuckle-headed...	такой балбес...
+That's very nice. Thank you,	Очень красивое. Спасибо,
+I'm really grateful for your help. Although I can't see Calla in	я правда благодарен за твою помощь. Хоть я и не могу увидеть Каллу
+person, I can at least send	лично, по крайней мере могу передать
+my regards if you help me.	ей привет, если ты поможешь.
+I feel so much	Мне намного
+better now. Oh!	лучше. О!
+When you have the	Когда будет
+time, why don't you talk	время, почему бы не поговорить
+to my mother? She always	с моей мамой? Она всегда
+likes meeting my friends.	любит знакомиться с моими друзьями.
+Oh, don't be	О, не
+so nervous~	волнуйся так~
+But would you please	Но скажи, пожалуйста,
+tell me your name again?	своё имя ещё раз?
+I couldn't hear you...	Я не расслышал...
+Have you left to	Ты уже пошёл
+see Calla for me yet?	к Калле?
+I'm sorry if I sound	Прости, если я кажусь
+pretty demanding...	слишком требовательным...
+Anyway, please	Как бы то ни было, пожалуйста,
+remember to bring	не забудь принести
+Calla ^FF00001 Flower^000000 for me.	Калле ^FF00001 Flower^000000 от меня.
+It doesn't need to be	Не обязательно что-то
+fancy, an ordinary one	изысканное, обычный
+should be just fine.	подойдёт.
+Aren't you tired of hearing	Разве тебе не надоело слушать,
+me moan and whine about	как я стону и ною о
+lost love? ^333333*Siiiiigh...*^000000	потерянной любви? ^333333*Взды-ы-ыхает...*^000000
+Hey, this violin...	Эй, эта скрипка...
+Calla used to play	Калла когда-то играла
+such beautiful music	мне на ней такую
+on this for me. Did	чудесную музыку. Это
+she give this to you?	она тебе её дала?
+I see. Calla must have	Понятно. Калла, наверное,
+known that I'm all broken up	знала, что я сейчас
+right now. She's too good to	совсем разбит. Она так
+to me. How can she consider	добра ко мне. Как она может считаться
+my feelings before thinking	с моими чувствами, прежде чем думать
+about herself?	о себе?
+I know I'm being	Знаю, я наглый,
+shameless, but I have	но у меня есть
+a favor to ask. Adventurer,	просьба. Искатель приключений,
+would you please send	не отправишь ли
+Calla a present for me?	Калле подарок от меня?
+just give her ^FF00001 Flower^000000.	просто отдай ей ^FF00001 Flower^000000.
+I don't have the zeny and	У меня нет zeny, и
+I don't think I'm welcome	не думаю, что мне рады
+at Kapellthaine Manor.	в Поместье Капельтайнов.
+Here, in return, I'll	Вот, взамен я
+give you this health	сделаю тебе оздоровительный
+massage. It's not a	массаж. Это не
+big deal, but when I'm	бог весть что, но когда я
+done, your mind and body	закончу, твой разум и тело
+will be refreshed. Here goes!	посвежеют. Начнём!
+^3355FF*Knead Knead*	^3355FF*Мну Мну*
+*Press Press Press*	*Жму Жму Жму*
+*C-c-c-c-c-c-crack!*	*Х-х-х-х-х-х-хрусь!*
+Oh--	О--
+Hell yeah!	Ох ты ж!
+That's the stuff!	Вот это то, что надо!
+1 Flower to Calla for me?	1 Flower Калле от меня?
+I'm sorry for troubling you... 	Прости, что беспокою...
+I really appreciate your	Я правда ценю твоё
+sympathy, but I'm merely	сочувствие, но я лишь
+a coward and a fool.	трус и дурак.
+I'm a coward for doing	Трус, потому что ничего не делаю
+nothing about my feelings	со своими чувствами,
+and an idiot for falling in love with such a high class girl in	и дурак, потому что вообще влюбился в девушку из такого высокого класса
+the first place... Oh, Calla...	с самого начала... Ох, Калла...
+That faintly sweet	Этот слегка сладкий
+and pleasant scent...	и приятный аромат...
+It's just like the fragrance	Совсем как благовония,
+they use in Calla's house.	которые используют в доме Каллы.
+Ah, so you visited	А, так ты навестил
+Calla in Einbroch?	Каллу в Einbroch?
+I miss her sooo much!	Я та-а-ак по ней скучаю!
+Is she doing alright?	У неё всё хорошо?
+Calla's so beautiful.	Калла такая красивая.
+And she's so lovely.	И такая милая.
+Every time I close my	Каждый раз, когда закрываю
+eyes, I can still see	глаза, я всё ещё вижу
+her lovely smile.	её очаровательную улыбку.
+silly, but I can't help	глупо, но ничего
+it. I know I'm acting like	не могу поделать. Знаю, я веду себя как
+a complete idiot. But I'd	полный идиот. Но я
+give anything to see her...	отдал бы всё, чтобы её увидеть...
+Just don't listen	Просто не слушай
+to anything I say.	ничего, что я говорю.
+I'm just a poor fool	Я просто бедный дурак,
+in love with the wrong	влюблённый не в того
+person. That has to be it...	человека. Наверное, так и есть...
+that you really want	чего правда хочешь
+in life, but it's just	в жизни, но оно
+beyond your grasp?	вне досягаемости?
+I wish I were more	Хотел бы я быть больше
+like you adventurers.	похожим на вас, искателей приключений.
+People like you never	Такие, как вы, никогда,
+seem to give up, no matter	кажется, не сдаются, какими бы
+what the obstacles may be.	ни были препятствия.
+But I'm so helpless...	А я такой беспомощный...
+I can't even see	Я даже не могу увидеть
+the one person that	единственного человека, которого
+I love. We've just so	люблю. Мы такие
+different that it's not	разные, что это уже
+even possible anymore...	даже невозможно...
+[Megass]	[Мегас]
+want from me?!	хочешь от меня?!
+Guards...!	Стража...!
+Sweep the driveway with	Подметите дорожку
+this guy's face and keep	лицом этого парня и бейте
+punching the stomach	его в живот,
+until there's nothing	пока ничего не
+left to throw up!	останется для рвоты!
+That's my	Это
+daughter's Violin.	Скрипка моей дочери.
+I gave that to her	Я подарил её ей
+for her sweet sixteen...	на шестнадцатилетие...
+It's bad enough to	Мало того, что
+intrude into my house,	вломился в мой дом,
+but to steal from my Calla?!	так ещё и обокрал мою Каллу?!
+You've crossed the line, punk!	Ты перешёл черту, сопляк!
+Guards! Get over here!	Стража! Сюда!
+Men, I want you to	Ребята, я хочу, чтобы вы
+knock the wind out	выбили дух
+of this fool and anything	из этого дурака и всё, что ещё
+else that might be inside!	в нём есть!
+Make sure that if this punk	Позаботьтесь, чтобы если этот сопляк
+wakes up, it won't be today!	очнётся, то не сегодня!
+A vagabond like	Такой бродяга, как
+you setting foot	ты, ступил
+into my home!?	в мой дом!?
+Unthinkable!	Немыслимо!
+Leave immediately	Немедленно убирайся,
+before I report you	пока я не доложил на тебя
+to the authorities	властям за
+for trespassing!	незаконное проникновение!
+[Satra]	[Сатра]
+home is extravagantly	дом роскошно
+splendid and to approach	великолепен, и приблизиться
+any Kappelthaine is an	к кому-либо из Капельтайнов —
+honor to most commoners.	честь для большинства простолюдинов.
+However, Clitzer	Однако Клитцеру
+has no reason to feel so	незачем так
+intimidated. Tell the poor	робеть. Скажи бедному
+boy that he's earned the	мальчику, что он заслужил
+honor of speaking with me.	честь говорить со мной.
+Ho ho ho ho~	Хо-хо-хо-хо~
+Welcome adventurer,	Добро пожаловать, искатель приключений,
+I so enjoy our little chats.	я так люблю наши маленькие беседы.
+Hors d'oeuvre?	Закуску?
+Oh! You can't enjoy	О! В таком состоянии
+any food in that state!	едой не насладишься!
+Your hands are atrociously	Твои руки ужасно
+grimy! May I ask why?	грязные! Можно спросить почему?
+In my excitement,	В восторге я
+I nearly forgot that	чуть не забыла, что ты
+Coals to me again!	снова принёс мне Coal!
+My apologies~	Прошу прощения~
+You've brought so much Coal	Ты принёс мне столько Coal,
+to me, I'm convinced that you're much more diligent than those	что я убеждена: ты гораздо старательнее тех
+languid peasants in Einbech.	вялых крестьян из Einbech.
+I appreciate that you've labored so much to win my favor.	Ценю, что ты так трудился, чтобы заслужить моё расположение.
+Hm, what was that?	Хм, что-что?
+Someone else provided	Этот Coal собрал кто-то
+these Coals and you were	другой, а ты лишь
+only delivering them? Then	доставлял? Тогда
+who actually gathered these?	кто же его на самом деле собрал?
+Ah, Clitzer?	А, Клитцер?
+I must say, that's	Должна сказать, это
+a very humble name.	очень скромное имя.
+Yet it's so familiar...	Но оно такое знакомое...
+Ah, I recall there	А, припоминаю, был
+was a hooligan that	один хулиган, который
+has been pestering my	докучал моей
+daughter named Clitzer.	дочери, по имени Клитцер.
+Perhaps they are one	Возможно, это один
+and the same. Hmm...	и тот же. Хм...
+I remember that he was	Помню, что он был
+rather shabby looking and	довольно потрёпанным и
+lacked any semblance of	не имел никакого представления об
+etiquette whatsoever. Clearly,	этикете. Очевидно,
+he is a fool and a coward, but now I see that he is sincere.	он дурак и трус, но теперь я вижу, что он искренен.
+It might not be possible	Возможно, не получится
+to let him go out with my	сразу позволить ему встречаться с моей
+daughter straight away, but	дочерью, но
+I will invite him for a spot of	я приглашу его на чашечку
+tea. And if Calla likes him,	чая. А если он нравится Калле,
+well, he must be special.	что ж, он, наверное, особенный.
+For a humble peasant,	Для скромного крестьянина
+this must be like a dream	это, наверное, как сбывшаяся
+come true! And to have tea	мечта! А пить чай
+with Clitzer. Oh, what would	с Клитцером. Ох, что бы
+the girls say? Ah, but I did	сказали девушки? Ах, но я ведь
+marry that oafish Megass~	вышла за того неотёсанного Мегаса~
+Anyway, when you next	Как бы то ни было, когда в следующий раз
+meet Clitzer, please tell	встретишь Клитцера, скажи
+him to pay me a visit soon.	ему скоро ко мне наведаться.
+Oh, and remind him to dress	О, и напомни ему одеться
+appropriately for this special	подобающе для этого особого
+occasion. Ho ho ho ho ho~	случая. Хо-хо-хо-хо-хо~
+I beg your pardon?	Прошу прощения?
+I believe I may have	Кажется, я
+misheard you. Ho ho ho ho~	ослышалась. Хо-хо-хо-хо~
+It seems you've	Похоже, ты
+forgotten your ^FF0000Coals^000000.	забыл свой ^FF0000Coal^000000.
+A silly mistake, but one	Глупая ошибка, но
+I'm willing to overlook.	я готова её простить.
+Why hello~	Ну здравствуй~
+Your visits have	Твои визиты в последнее
+recently been quite	время довольно
+delightful, fair adventurer.	приятны, милый искатель приключений.
+Continue to show	Продолжай проявлять
+your appreciation	свою признательность
+and dedication to me	и преданность мне,
+and you'll soon be known	и скоро тебя будут знать
+to be my most favored	как моего любимейшего
+commoner. Ho ho ho ho~	простолюдина. Хо-хо-хо-хо~
+I'm sure you've noticed	Уверена, ты уже заметил
+the strained relationship	натянутые отношения
+between Einbroch and Einbech	между Einbroch и Einbech.
+by now. It's a shame, really.	Правда жаль.
+As Einbroch grew wealthier	Чем богаче становился Einbroch
+and Einbech became more	и чем беднее — Einbech,
+destitude, the affluent began	тем больше состоятельные начали
+despising the impoverished.	презирать бедных.
+I suppose it follows that the poor started to resent the rich.	Наверное, и бедные начали ненавидеть богатых.
+It might be said that	Можно сказать, что
+both towns have been	оба города
+trying to take advantage	пытались использовать
+of each other, but it's	друг друга, но
+clear that Einbroch has	ясно, что Einbroch
+always had the upper hand.	всегда имел преимущество.
+In fact, because of	Собственно, из-за
+this rift between our	этого раскола между нашими
+cities, our families are	городами наши семьи
+taught not to associate	учат не водиться
+with the people of Einbech.	с людьми из Einbech.
+Now, I believe that most	Что ж, я считаю, что большинство
+people who live in Einbech	людей, живущих в Einbech, —
+are peons, but that does not	чернорабочие, но это не
+mean I will not give them a	значит, что я не дам им
+chance to prove their worth.	шанса доказать свою ценность.
+Why should I deprive	Зачем мне лишать
+the lowly of my gracious	низших моего милостивого
+presense if they prove	присутствия, если они докажут,
+themselves meritable?	что его заслуживают?
+Oh, that was scrumptious!	О, это было восхитительно!
+If you wish to pay me another	Если захочешь ещё раз меня
+visit, don't forget to bring some Coal with you. Tah tah~	навестить, не забудь принести немного Coal. Пока-пока~
+Oh, my apologies!	О, прошу прощения!
+I suppose you're just	Думаю, ты просто
+here for sight seeing,	осматриваешь достопримечательности
+or perhaps you're running	или, может, выполняешь
+some sort of adventurer's	какое-то поручение
+errand. Am I right?	искателя приключений. Я права?
+I know you well enough	Я достаточно хорошо тебя знаю,
+to know that you wouldn't	чтобы знать, что ты не был бы
+be so rude as to stop by	таким невежливым, чтобы зайти
+and chat without bringing	поболтать, не принеся
+any ^FF0000Coal^000000. Ho ho ho ho~	немного ^FF0000Coal^000000. Хо-хо-хо-хо~
+^333333*Titter~*^000000	^333333*Хихикает~*^000000
+Why, if it isn't my	Ну разве это не мой
+intrepid adventurer.	бесстрашный искатель приключений.
+My word!	Боже мой!
+all of that dirty Coal	весь тот грязный Coal
+with you? You poor,	с собой? Бедное,
+impoverished thing.	нищее создание.
+Oh! Dear me,	О! Батюшки,
+I've nearly forgotten~	я чуть не забыла~
+How divinely silly of me!	Как божественно глупо с моей стороны!
+Once again, I graciously	Снова я милостиво
+accept your small gift on	принимаю твой маленький подарок
+behalf of the Kappellthaines.	от имени Капельтайнов.
+Let me share a little	Позволь рассказать немного
+bit of history concerning	из истории
+our lovely Einbroch. At one	нашего чудесного Einbroch. Когда-то
+time, there was only Einbech,	был лишь Einbech,
+the mining village. You can	шахтёрская деревня. Можешь
+imagine how long ago that was.	представить, как давно это было.
+However, the minerals	Однако минералы
+and ores mined in Einbech	и руду, добытые в Einbech,
+need to be processed and	нужно обрабатывать и
+refined in factories that were	очищать на фабриках, которые
+all built in a nearby industrial complex which became Einbroch.	все построили в соседнем промышленном комплексе, ставшем Einbroch.
+Now every citizen in	Теперь каждый житель
+Einbroch is wealthy and	Einbroch состоятелен, и
+it's well known that there	общеизвестно, что
+is a higher standard of	уровень жизни здесь выше,
+living here than in Einbech.	чем в Einbech.
+Goodness, I believe	Боже, кажется,
+it's time for a spot of tea~	пора для чашечки чая~
+The next time you wish to have	В следующий раз, когда захочешь
+an audience with me, it would	аудиенции со мной, тебе
+behoove you to bring another	подобало бы принести ещё один
+gift of Coal. Toodles~	подарок из Coal. Пока-пока~
+My apologies, but you	Прошу прощения, но ты
+must first prove to me	сначала должен доказать,
+that you are worthy of	что достоин
+conversation. Why don't	беседы. Почему бы тебе
+you deliver more of those	не принести ещё того
+^FF0000Coals^000000, mmm?	^FF0000Coal^000000, м-м?
+After all, I have no other	В конце концов, у меня нет другого
+means of knowing whether	способа узнать,
+or not you appreciate the time	ценишь ли ты время,
+I sacrifice by socializing with	которым я жертвую, общаясь с
+someone of your status.	кем-то твоего положения.
+My, you've already	О, ты уже
+brought the Coal?	принёс Coal?
+How charmingly	Как очаровательно
+prompt you are~	вовремя~
+On behalf of the	От имени
+Kappellthaine family,	семьи Капельтайнов
+I shall ignore your lowly	я не буду обращать внимания на твоё низкое
+status and graciously	положение и милостиво
+accept your small gift.	приму твой маленький подарок.
+Do you hail from	Ты родом из
+Einbech, adventurer?	Einbech, искатель приключений?
+Ah, the Rune-Midgarts	А, королевство
+kingdom! I've visited your	Rune-Midgarts! Я бывала в вашей
+country. It's quite quaint	стране. Она довольно милая,
+and Jawaii is very lovely.	а Jawaii просто очаровательный.
+Well, I shall try to	Что ж, я попробую
+find some use for these.	найти этому применение.
+I'm afraid the gift I've asked	Боюсь, подарок, который я прошу
+from you isn't very practical.	у тебя, не слишком практичный.
+How is Coal usually used?	Как обычно используют Coal?
+Ah, I have a novel idea!	А, у меня чудесная идея!
+intoxicatingly wild if	опьяняюще дерзко, если бы
+Megass were to hold one	Мегас устроил одно
+of those social functions that	из тех светских развлечений, которые
+the lower classes are so fond	так любят низшие классы?
+of? A 'barbeque,' yes?	«Барбекю», да?
+In any case, if you	Как бы то ни было, если
+bring me more of that	принесёшь мне ещё того
+Coal, you would be even	Coal, ты будешь ещё
+more favored by me and	больше у меня в почёте и
+you'll become a recipient	получишь моё
+of my good graces. Ho ho~	расположение. Хо-хо~
+A wandering adventurer...?	Странствующий искатель приключений...?
+How ravishingly delightful!	Как восхитительно очаровательно!
+You must have risked life and	Ты, наверное, рисковал жизнью и
+limb to sneak past my husband	здоровьем, чтобы пробраться мимо моего мужа
+to enjoy the captivating sights	и насладиться очаровательными видами
+of my home. Ho ho ho ho~	моего дома. Хо-хо-хо-хо~
+Since you're a very	Поскольку ты очень
+unique guest, I shall	необычный гость, я
+give you a unique honor	дарую тебе необычную честь
+and deign to converse	и соизволю поговорить
+with you, adventurer.	с тобой, искатель приключений.
+Einbech exists to provide	Einbech существует, чтобы обеспечивать
+my family with coal and	мою семью углём и
+materials from their mines.	материалами из своих шахт.
+It's a natural law: workers	Это закон природы: рабочими
+must be led by a chosen few.	должны руководить избранные.
+It's delightfully	Очаровательно
+ludicrous to see those	смешно видеть, как те
+workers aspire to reach	рабочие стремятся достичь
+our heights of social	наших высот общественного
+prestige. Ho ho ho ho~	престижа. Хо-хо-хо-хо~
+Oh, I haven't spoken to	О, я целую вечность не говорила
+someone from a lower	с кем-то из низшего
+class in ages! It feels	класса! Это так
+so forbiddenly exciting!	запретно волнующе!
+Well adventurer, that's 	Что ж, искатель приключений, на этом
+the end of our informal	наша неформальная
+chat. I'll even grant you	беседа окончена. Я даже позволяю
+full permission to boast	тебе хвастаться
+of the fact that you've	тем, что ты
+spoken to Lady Satra.	говорил с Леди Сатрой.
+If you do wish for	Если захочешь, чтобы
+me to share words with	я ещё раз удостоила тебя
+you once more, prove to	словом, докажи
+me that you're worthier	мне, что ты достойнее
+than the other peons of	других чернорабочих
+my graceful presense.	моего милостивого присутствия.
+Oh, I have a marvelous	О, у меня чудесная
+idea! Why don't you bring	идея! Почему бы тебе не принести
+me ^990000Coals^000000? It's not impossible	мне ^990000Coal^000000? Это не невозможно
+for someone like yourself, but	для такого, как ты, но
+this kind of task will require	такое задание потребует
+some effort on your part.	от тебя определённых усилий.
+Tah tah,	Пока-пока,
+A wandering	Странствующий
+adventurer...?	искатель приключений...?
+How sinfully	Как греховно
+intriguing!	интригующе!
+Oh, do not worry.	О, не волнуйся.
+I'm sure the beauty of	Уверена, красота
+my home has captured your	моего дома разожгла твоё
+curiosity. My brutish excuse	любопытство. Мой грубый, с позволения сказать,
+for a husband would have you	муж побил бы тебя,
+beat if he found you...	если бы нашёл...
+But I'm far more genteel	Но я гораздо благороднее
+than Megass. You're more	Мегаса. Ты можешь
+than welcome to enjoy the	свободно любоваться
+furnishings. Ho ho ho ho~	обстановкой. Хо-хо-хо-хо~
+[Kaijeta]	[Кайджета]
+My son learned	Мой сын многому
+an awful lot from	научился на
+your good example.	твоём хорошем примере.
+As a mother, I really	Как мать, я правда
+appreciate everything	благодарна за всё, что
+you've done for him.	ты для него сделал.
+Well, adventurer,	Что ж, искатель приключений,
+I will be praying for	я буду молиться за
+your safety wherever	твою безопасность, куда бы
+your journeys may	ни завели тебя
+take you.	странствия.
+Thank you for helping	Спасибо, что помогаешь
+my son Clitzer. Sadly, the	моему сыну Клитцеру. К сожалению,
+little fool doesn't have any	мой дурачок не имеет ни
+clue when it comes to certain	малейшего представления о некоторых
+things like choosing clothing.	вещах, вроде выбора одежды.
+He gets so nervous about it!	Он так из-за этого нервничает!
+A man should wear nice	Мужчина должен носить хорошую
+clothes, like a Formal Suit	одежду, как Formal Suit
+or a Tuxedo, for important	или Tuxedo, на важные
+meetings and special occasions.	встречи и особые случаи.
+Hopefully, he'll learn that soon.	Надеюсь, он скоро этому научится.
+I can't bear to see the	Не могу смотреть, как
+petty hatred between our	мелочная ненависть между нашими
+two towns stop my son from	двумя городами мешает сыну
+seeing the woman he loves...	видеться с женщиной, которую он любит...
+Thank you for helping my	Спасибо, что помогаешь моему
+son. He may look like a fool	сыну. Он может казаться дураком,
+for falling in love with someone from Einbroch, but he's an honest	потому что влюбился в девушку из Einbroch, но он честный,
+hard working man.	трудолюбивый человек.
+Then again, it was bound to	Впрочем, рано или поздно это должно было
+happen sometime. Einbech is	случиться. Einbech —
+a very poor town while Einbroch	очень бедный город, а Einbroch —
+is a very rich town. I'd understand if you don't agree, but opposites attract sooner or later.	очень богатый. Пойму, если ты не согласен, но противоположности рано или поздно притягиваются.
+If my son and Calla can	Если мой сын и Калла смогут
+work things out, maybe it	всё уладить, может, это
+would improve relations	улучшит отношения
