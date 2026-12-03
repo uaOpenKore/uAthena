@@ -2215,7 +2215,8 @@ int clif_scriptmes(struct map_session_data *sd, int npcid, const char *mes)
 {
 	int fd = sd->fd;
 	int slen;
-	mes = script_lang_text(sd, mes);	// [lang]
+	if (!sd->lang_off_npc || sd->lang_off_npc != npcid)
+		mes = script_lang_text(sd, mes);	// [lang]
 	slen = strlen(mes) + 9;
 	WFIFOHEAD(fd, slen);
 	WFIFOW(fd,0)=0xb4;
@@ -2292,7 +2293,8 @@ int clif_scriptmenu(struct map_session_data* sd, int npcid, const char* mes)
 	struct block_list *bl = NULL;
 	char tr[16384];
 
-	mes = script_lang_menu(sd, mes, tr, sizeof(tr));	// [lang] option by option
+	if (!sd->lang_off_npc || sd->lang_off_npc != npcid)
+		mes = script_lang_menu(sd, mes, tr, sizeof(tr));	// [lang] option by option
 	slen = strlen(mes) + 8;
 
 	if (!sd->state.using_fake_npc && (npcid == fake_nd->bl.id || ((bl = map_id2bl(npcid)) && (bl->m!=sd->bl.m ||

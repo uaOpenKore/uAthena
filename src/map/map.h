@@ -690,6 +690,7 @@ struct map_session_data {
 	t_tick storage_fee_tick; // [storagefee] when the command asked for it
 	unsigned short bornrok_build; // [client] N of BornRok 0.0.N.0 (map login bytes 2-3); 0 = before 0.0.64 or not BornRok
 	unsigned short uok_rev; // [client] uOK210's map login revision (bytes 2-3 after its UOK mark)
+	int lang_off_npc; // [lang] this NPC's dialogs are never translated (script command nolang; the Sorceress)
 	unsigned char client_lang; // [lang] BornRok's UI language (map login byte 8): 1-based index into the fixed
 	                          // append-only list in npc/custom/plague/sorceress.txt; 0 = not sent (uaRO.exe, older BornRok)
 	t_tick play_login_tick; // [playlimit] minutes on the map-server count from here (status.play_minutes before it)

@@ -12,44 +12,20 @@ function	script	F_ClientLangName	{
 	return .@n$[getarg(0)];
 }
 
-// A language's name in itself where cp1251 can write it, else in English.
-function	script	F_LangNative	{
-	switch(getarg(0)) {
-	case 1: return "English";
-	case 2: return "Українська";
-	case 3: return "Русский";
-	case 15: return "Bahasa Indonesia";
-	case 25: return "Српски";
-	case 32: return "Беларуская";
-	case 33: return "Български";
-	case 34: return "Македонски";
-	}
-	return callfunc("F_ClientLangName", getarg(0));
-}
-
 // callfunc "F_Sorceress";           the Sorceress NPCs
-// callfunc "F_Sorceress", <lang>;   a new character's first login: asks in every translated language and marks the
-//                                   client's language (<lang> = @client_lang, 0 when the client did not send one)
+// callfunc "F_Sorceress", <lang>;   a new character's first login: asks and marks the client's language
+//                                   (<lang> = @client_lang, 0 when the client did not send one)
+// The whole dialog stays English, whatever language is chosen (S. 2026-12-03): nolang keeps the dictionaries off it.
 function	script	F_Sorceress	{
+	nolang;
 	set .@first, getargcount() > 0;
 	set .@cl, getarg(0, @client_lang);
+	mes "[Sorceress]";
 	if (.@first) {
-		mes "[Sorceress]";
 		mes "Choose the language of NPC dialogs.";
-		mes "Оберіть мову діалогів NPC.";
-		mes "Выберите язык диалогов NPC.";
 		if (.@cl > 1 && !langok(.@cl))
 			mes "Your client is in " + callfunc("F_ClientLangName", .@cl) + ": NPC dialogs in it will come later, English until then.";
-	} else if (#gl_lang == 1) {
-		mes "[Чарівниця]";
-		mes "Привіт!";
-		mes "Обери мову, якою з тобою спілкуватимуться у світі.";
-	} else if (#gl_ru == 1) {
-		mes "[Волшебница]";
-		mes "Привет!";
-		mes "Выбери язык, на котором с тобой будут говорить в этом мире.";
 	} else {
-		mes "[Sorceress]";
 		mes "Hello!";
 		mes "Choose the language the world will speak to you in.";
 	}
@@ -58,12 +34,8 @@ function	script	F_Sorceress	{
 	set .@menu$, "";
 	for (set .@i, 1; .@i <= 40; set .@i, .@i + 1) {
 		if (langok(.@i)) {
-			set .@name$, callfunc("F_LangNative", .@i);
-			if (.@i == .@cl) {
-				if (.@i == 2) set .@name$, .@name$ + " (мова клієнта)";
-				else if (.@i == 3) set .@name$, .@name$ + " (язык клиента)";
-				else set .@name$, .@name$ + " (client language)";
-			}
+			set .@name$, callfunc("F_ClientLangName", .@i);
+			if (.@i == .@cl) set .@name$, .@name$ + " (client language)";
 			set .@menu$, .@menu$ + .@name$ + ":";
 			set .@lid[.@k], .@i;
 			set .@k, .@k + 1;
@@ -73,20 +45,9 @@ function	script	F_Sorceress	{
 	if (.@c < 0 || .@c >= .@k) close;
 	set .@l, .@lid[.@c];
 	setlang .@l;
-	if (.@l == 2) {
-		mes "[Чарівниця]";
-		mes "Встановлено українську мову.";
-		mes "Слава Україні!";
-	} else if (.@l == 3) {
-		mes "[Волшебница]";
-		mes "Установлен русский язык.";
-		mes "До встречи!";
-	} else {
-		// English, translated by the new language's dictionary when it has these lines
-		mes "[Sorceress]";
-		mes "The language is " + callfunc("F_ClientLangName", .@l) + " now.";
-		mes "Goodbye!";
-	}
+	mes "[Sorceress]";
+	mes "The language is " + callfunc("F_ClientLangName", .@l) + " now.";
+	mes "Goodbye!";
 	close;
 	return;
 }
