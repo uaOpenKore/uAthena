@@ -108357,3 +108357,303 @@ I was going to get a perscription for my stomachache but, they don't have herbs 
 Just like an old saying,	Як у старому прислів'ї:
 'Even green herbs are difficult to find when you need them.'	'Навіть зелену траву важко знайти, коли вона потрібна.'
 Could you go out and find herbs and things like that?	Можеш піти знайти трави й таке інше?
+Fine, then don't bother me	Гаразд, тоді не заважай мені
+and go away.	й іди геть.
+^ff000010 Green Herbs^000000	^ff000010 Green Herbs^000000
+I hope you hurry before Eclage is filled with the sounds of my groaning.	Сподіваюся, ти поквапишся, поки Eclage не наповнився моїми стогонами.
+Aren't Green Herbs so common?	Хіба Green Herb не така вже звичайна?
+I can't believe they're not in stock!	Не можу повірити, що їх немає на складі!
+Give Herbs	Віддати трави
+Go somewhere else.	Піти деінде.
+Didn't your kindergarten teacher tell you?	Хіба вихователька в садочку тобі не казала?
+'Lying is bad!'	'Брехати погано!'
+I wonder if she said something about helping those in need, too.	Цікаво, чи казала вона щось і про допомогу тим, хто в біді.
+Ah, thank you so much!	Ах, щиро дякую!
+I'll prepare my medicine then.	Тоді я приготую ліки.
+I hope it helps...	Сподіваюся, допоможе...
+By the way, I was looking through the warehouse and I found some herbs. They're not for stomachaches so, I'll give you some to repay your kindness.	До речі, я переглядала склад і знайшла трави. Вони не від болю в шлунку, тож дам тобі трохи на знак вдячності за доброту.
+You can usually find them around here but it's really effective, so a lot of the adventurers like them.	Зазвичай їх можна знайти тут неподалік, але вони дуже дієві, тож багато шукачів пригод їх люблять.
+Hmm...I'm sure I took the right medicine...	Хм... Я ж точно випила правильні ліки...
+but why isn't it getting better?	але чому не стає краще?
+Maybe it's not just a stomachache?	Може, це не просто біль у шлунку?
+Could it be that I have...	Невже в мене...
+Something serious? Like, something untreatable??	Щось серйозне? Щось невиліковне??
+Am I going to be like the leading actress who plays a tragic role in a soap opera?	Невже я стану як головна героїня, що грає трагічну роль у мильній опері?
+If you remember any other stories, tell me again.	Якщо пригадаєш ще якісь історії, розкажи мені знову.
+and if you remember, ask Cecilia why she asked such a question.	а якщо пригадаєш, спитай Cecilia, чому вона поставила таке питання.
+Did I read any books recently?	Чи читала я останнім часом якісь книги?
+Umm...yea, I read a lot usually.	Е-е... так, зазвичай я багато читаю.
+I don't have anything else to do at the clinic.	У клініці мені більше нічого робити.
+Ah, before I had this stomach ache,	А, перш ніж у мене заболів шлунок,
+I borrowed a book.	я позичила книгу.
+It was about where you came from and it was really interesting. But why?	Вона була про ті краї, звідки ти прийшов, і дуже цікава. А що?
+Anyway, tell her I said so.	Хай там як, перекажи їй мої слова.
+Is Cecilia investing something?	Cecilia щось розслідує?
+Right? Isn't she? Am I right? Right?	Так? Хіба ні? Я права? Так?
+Should I start punishing Dominic for giving a stomachache to this beautiful lady!!	Може, почати карати Dominic за те, що в цієї красуні заболів шлунок!!
+Wing for wing, feeler for feeler, and trick for trick!	Крило за крило, вусик за вусик, витівка за витівку!
+This is our law.	Такий наш закон.
+Since Dominic takes good care of the bookshelves, should I make a mess around that area to annoy him?	Оскільки Dominic дбайливо доглядає книжкові полиці, може, влаштувати там безлад, щоб його подратувати?
+Okay, I've decided.	Гаразд, я вирішила.
+Let me ask you another favor, please?	Можна попросити тебе ще про одну послугу?
+Could you bring me a plant stem and Green Herb, one each?	Можеш принести мені стебло рослини й Green Herb, по одному?
+I'm going to do some magic here.	Я тут трохи почаклую.
+Umm...I guess I can't help it if you don't want to.	Е-е... Мабуть, нічого не вдієш, якщо ти не хочеш.
+It's very simple, so it shouldn't take that long, right?	Це дуже просто, тож довго не триватиме, правда?
+I'll be preparing here, so hurry and make a quick trip!	Я тут готуватимуся, тож мерщій збігай!
+Are you done yet?	Ще не закінчив?
+I'm tired of waiting~	Я втомилася чекати~
+Let's hurry it up a little more.	Поквапмося ще трохи.
+Pranks are not fun if you think about it too much.	Витівки не смішні, якщо надто багато над ними думати.
+What I need is a stem of the plant and Green Herb, one each.	Мені потрібні стебло рослини й Green Herb, по одному.
+I'm all ready here.	У мене тут усе готово.
+Now, I mix what you brought like this, and...	Тепер я змішую те, що ти приніс, ось так, і...
+Ta-da~	Та-да~
+A simple summoning tool: sprout is finished!	Простий інструмент виклику: паросток готовий!
+It's available for everyone~	Доступний для всіх~
+Scripts written by Eirinn!	Сценарій від Eirinn!
+The villain's role played by Dominic	Роль лиходія грає Dominic
+We're all here and the props are ready!	Усі на місці, реквізит готовий!
+Now if we plant this secretly around the bookshelves that Dominic is taking care of, our mission is completed!	Тепер якщо потай посадити це біля книжкових полиць, які доглядає Dominic, наша місія виконана!
+Hmm? It's weird.	Хм? Дивно.
+There's something weird about you.	З тобою щось дивне.
+Now, take this again and don't forget to plant it secretly around Dominic's bookshelves.	Ось, візьми це знову й не забудь потай посадити біля полиць Dominic.
+Have we...have we succeeded at last?!	Невже... невже нам нарешті вдалося?!
+Now, go plant this secretly around Dominic's bookshelves.	Тепер іди потай посади це біля полиць Dominic.
+Kekeke, I could hear Dominic screaming from here.	Ке-ке-ке, я звідси чула, як Dominic верещить.
+Is he really upset now?	Він справді засмутився?
+Too bad I couldn't see for myself how he was creating a scene there.	Шкода, що я не бачила на власні очі, яку сцену він там влаштував.
+I should try it again later.	Треба буде повторити пізніше.
+Poor little Dominic he won't dare mess with me again.	Бідолашний Dominic більше не насмілиться зі мною зв'язуватися.
+Right, I'm sure the little pranksters outside are doing this to me.	Так, певен, це малі пустуни надворі так зі мною чинять.
+They must have taken my stuff while I wasn't here.	Вони, мабуть, забрали мої речі, поки мене не було.
+I would like to teach them a lesson but I have a work to do and I can't go anywhere.	Я б їх провчив, але маю роботу й нікуди не можу піти.
+And if I leave for personal reasons like this I'll get in trouble.	А якщо піду з особистих причин, як-от ця, мені влетить.
+So, you're here just in time!	Тож ти саме вчасно!
+Could you teach the little gangsters outside, a lesson on my behalf?	Можеш провчити малих бешкетників надворі замість мене?
+How does that sound, will you?	Як тобі таке, візьмешся?
+Hmm, I guess I can't force you.	Хм, мабуть, я не можу тебе змушувати.
+Good, you promised.	Добре, ти пообіцяв.
+Go outside and give 20 fairies what they deserve.	Вийди надвір і дай 20 феям те, на що вони заслуговують.
+Then I'll feel much better.	Тоді мені стане набагато краще.
+Uh oh, you... didn't you promise	Ой-ой, ти... хіба ти не обіцяв
+to give a good spanking to the little guys outside?	гарненько відшльопати малих надворі?
+I think something went wrong here.	Здається, тут щось пішло не так.
+Could you talk to me again?	Можеш заговорити зі мною ще раз?
+Give the 20 fairies outside what they deserve and come back, please~	Дай 20 феям надворі те, на що вони заслуговують, і повертайся, будь ласка~
+Hmm? You're done already?	Хм? Ти вже закінчив?
+Puhahahah!	Пу-ха-ха-ха!
+You need to brush off your clothes.	Тобі треба обтрусити одяг.
+You have feathers all over.	Ти весь у пір'ї.
+Would it have been that hard...?	Невже було так важко...?
+Hmm, it seems like you've suffered badly. Let me give you a reward.	Хм, схоже, тобі добряче дісталося. Дам тобі винагороду.
+Anyway, thanks.	Хай там як, дякую.
+But I feel like somebody took my pen while you were gone...who could it be...?	Але здається, поки тебе не було, хтось забрав мою ручку... хто б це міг бути...?
+I can't find my pen anywhere.	Ніде не можу знайти ручку.
+I've been using it pretty often...	Я ж нею досить часто користуюся...
+Who would have done this to me...	Хто ж це мені так зробив...
+All of a sudden, people from Midgard started to visit Eclage more and more.	Раптом люди з Midgard почали дедалі частіше навідуватися в Eclage.
+So, we're getting information about Midgard as well and I'm interested, too.	Тож ми теж отримуємо відомості про Midgard, і мені цікаво.
+I wonder if there's any new book that came out...	Цікаво, чи вийшли якісь нові книги...
+I should go check.	Треба піти перевірити.
+Books? Well, I like books a lot.	Книги? Що ж, я дуже люблю книги.
+There are many books on Midgard that just came out recently so I read them myself.	Нещодавно вийшло багато книг про Midgard, тож я сам їх читав.
+I was interested seeing how there's a sudden influx of visitors from your village into Eclage.	Мені було цікаво, чому раптом у Eclage так багато гостей із вашого краю.
+Hmm...I smell it...	Хм... Я це чую...
+I smell something fun going on here...	Чую, що тут затівається щось кумедне...
+A real gentleman should give what he has received!	Справжній джентльмен має віддячити тим самим!
+I will not tolerate this.	Я цього не стерплю.
+Let's see what Dominic hates the most...	Подивімося, що Dominic ненавидить найбільше...
+Ahah~I'm all fired up.	Ага~ Я весь палаю.
+My name is Bourbon a real prankster from birth.	Мене звати Bourbon, я природжений пустун.
+I'm sure he said he hates something small, swift, and with a long tail.	Певен, він казав, що ненавидить щось маленьке, спритне й з довгим хвостом.
+The more I think about doesn't it sound like a...rat?	Що більше думаю, то більше схоже на... щура?
+Right, it's a rat. Nothing's going to stop me now.	Так, це щур. Тепер мене ніщо не зупинить.
+I shall release some rats then!	Тоді я випущу щурів!
+...but come to think of it there are no rats here, right?	...але якщо подумати, тут же немає щурів, правда?
+Let me ask you another favor.	Дозволь попросити тебе ще про одну послугу.
+This is a matter of my pride. Will you help me?	Це питання моєї гордості. Допоможеш?
+I'd rather not...	Краще не треба...
+What? How could you!	Що? Як ти можеш!
+Can't you hear my heart beating like a drum?	Хіба ти не чуєш, як моє серце б'ється, наче барабан?
+It's not reasonable if you pretend not to see and turn your back on me.	Нечесно вдавати, що не бачиш, і повертатися до мене спиною.
+Now that's the spirit!	Оце я розумію!
+You're just like me a cheeky little monkey!	Ти такий самий, як я, — зухвала мавпочка!
+I'll fill you in on the details once we're done preparing and what we need right now is 2 rat tails	Подробиці розповім, коли ми все підготуємо, а зараз нам потрібні 2 щурячі хвости
+Obviously we don't have rats here so it might take you sometime to find one.	Ясна річ, щурів тут немає, тож пошуки можуть забрати трохи часу.
+Thanks, my friend.	Дякую, друже.
+We're already in the same camp.	Ми вже в одному таборі.
+Wooo, I'm on fire!!	У-у-у, я палаю!!
+My whole body is filled with the spirit of pranks!	Усе моє тіло сповнене духу витівок!
+...umm?	...е-е?
+You couldn't find any rat tails yet?	Ти ще не знайшов щурячих хвостів?
+I know it's pretty hard but I'm counting on you, my friend!	Знаю, це досить важко, але я на тебе розраховую, друже!
+I'm ready as well.	Я теж готовий.
+Let's see...it's been a while since the last time I used a material conversion spell.	Подивімося... давненько я не користувався заклинанням перетворення матеріалу.
+You see, this is just a small tail right now but it'll be a great...	Бачиш, зараз це лише маленький хвостик, але він стане великим...
+well, it's just a rat and not a 'great' rat after all but still, with a mysterious power	ну, зрештою, це просто щур, а не «великий» щур, але все ж із таємничою силою
+Shazam! The spell is now done.	Шазам! Заклинання готове.
+Throw what you received next to Dominic!	Кинь те, що отримав, біля Dominic!
+This completes our 'mission'!	На цьому наша «місія» завершена!
+hehehe...	хе-хе-хе...
+No, something's weird here.	Ні, тут щось дивне.
+I feel like there's something wrong.	Здається, щось не так.
+Ah, whatever! Take this anyway.	А, байдуже! Однаково візьми це.
+I don't want to think about it.	Не хочу про це думати.
+Throw this in front of Dominic.	Кинь це перед Dominic.
+Throw what you received in front of Dominic.	Кинь те, що отримав, перед Dominic.
+hehehe....	хе-хе-хе....
+Ahah~by the way,	Ага~ до речі,
+What could Dominic have done about the rat?	Що Dominic міг зробити зі щуром?
+It wouldn't come back at me like a boomerang, would it?	Це ж не повернеться до мене, як бумеранг, правда?
+I'm sure Dominic couldn't have movednot even a finger.	Певен, Dominic навіть пальцем не міг поворухнути.
+Mm...mm... what should I do...	М-м... м-м... що ж робити...
+- She seems too busy to talk to you. -	- Здається, вона надто зайнята, щоб із тобою говорити. -
+Mm...mm...	М-м... м-м...
+No matter how many times I check some items are missing...	Хоч скільки разів перевіряю, деяких речей бракує...
+Is it because of the wanderers randomly showing up in town nowadays?	Чи не через мандрівників, що нині абияк з'являються в місті?
+Hey~ hey~ listen!	Агов~ агов~ послухай!
+Hey you, what are you doing over there?	Агов, ти, що ти там робиш?
+You heard everything I said just now didn't you?	Ти ж щойно все чув, що я сказала, так?
+It can't be that we have thieves in Eclage.	Не може бути, щоб в Eclage були злодії.
+The more I think about it seems like an outsider is responsible for this.	Що більше думаю, то більше схоже, що винен чужинець.
+For that reason you, who knows that our supplies are missing and who happens to be an outsider as well.	Отже, ти, хто знає, що в нас бракує припасів, і хто до того ж чужинець...
+Must be a thief!	Напевно злодій!
+You have the right to have an attorney present and... no, never mind.	Ти маєш право на присутність адвоката й... ні, забудь.
+Let's hear what you have to say after putting you in prison first.	Спершу посадимо тебе за ґрати, а тоді послухаємо, що скажеш.
+Here, you're accused of stealing how do you feel now?	Ось, тебе звинувачують у крадіжці, як почуваєшся?
+You see, we suffer an unforeseen misfortune in life sometimes.	Бачиш, у житті іноді трапляються непередбачені нещастя.
+We're all like that.	Ми всі такі.
+Here's your last chance!	Ось твій останній шанс!
+It's something that could save both of us.	Це те, що могло б урятувати нас обох.
+You want to hear about it?	Хочеш почути?
+Oh, you want to exercise your right and just remain silent?	О, хочеш скористатися правом зберігати мовчання?
+Let's see how long you can hold your tongue!	Подивимося, скільки ти протримаєшся!
+I have an idea. Do you want to hear about it?	У мене є ідея. Хочеш почути?
+I don't want to!	Не хочу!
+Oh, well!	Ну що ж!
+Then I'll have to hand you over to prove my innocence.	Тоді доведеться здати тебе, щоб довести свою невинність.
+(What kind of a fairy is this, so immoral?!)	(Що це за фея така безсоромна?!)
+Now, should I start to plant evidence on you?	Ну що, почати підкидати на тебе докази?
+You just need three fairies to make up anything even if it's the Yggdrasil Tree.	Трьом феям досить, щоб вигадати будь-що, навіть дерево Yggdrasil.
+(Maybe I should just run away.)	(Може, просто втекти.)
+There's a simple and ordinary solution for this.	Є просте й звичайне рішення.
+That is you finding what's missing and refilling the shelves.	Ти знаходиш те, чого бракує, і заповнюєш полиці.
+I can't go anywhere because I have to look after the warehouse.	Я не можу нікуди піти, бо мушу стерегти склад.
+It's better to take some trouble than being accused of stealing, isn't it?	Краще трохи потрудитися, ніж бути звинуваченим у крадіжці, правда?
+Let me tell you what you need to find.	Скажу тобі, що треба знайти.
+First of all, ^66000010 Piles of Acorns^000000, ^66000010 Worn Out Pages^000000, and lastly, ^66000010 Mould Powders^000000.	Насамперед ^66000010 Piles of Acorns^000000, ^66000010 Worn Out Pages^000000 і, нарешті, ^66000010 Mould Powders^000000.
+It's strange how 10 of each item are missing exactly...	Дивно, що бракує саме по 10 кожного предмета...
+We're in the same boatnow.	Тепер ми в одному човні.
+Technically, we call it 'accomplices'.	Формально це називається «спільники».
+Now, good luck!	Ну, щасти!
+You'll be able to find them easily around here.	Ти легко знайдеш їх тут неподалік.
+You didn't get caught, right?	Тебе ж не спіймали, правда?
+Let's see what you have then...	Подивімося, що в тебе є...
+It's still not enough...	Ще не вистачає...
+You didn't forget what I asked for, did you?	Ти ж не забув, що я просила?
+You need to find Piles of Acorns, Worn Out Pages, and Mould Powders, 10 of each.	Треба знайти Piles of Acorns, Worn Out Pages і Mould Powders, по 10 кожного.
+Don't forget this time.	Цього разу не забудь.
+When you come back again you'd better be bringing everything we need.	Коли повернешся, краще принеси все, що треба.
+If they find out that some items are missing, then...	Якщо дізнаються, що деяких речей бракує, то...
+No, I don't want to think about it.	Ні, не хочу про це думати.
+You're more skilled than I thought.	Ти вправніший, ніж я думала.
+Everything is as written in the books now.	Тепер усе так, як записано в книгах.
+So, we're both safe.	Отже, ми обоє в безпеці.
+We're in this together so I don't have to thank you, right?	Ми в цьому разом, тож дякувати тобі не обов'язково, правда?
+I'll go check if there's anything else missing as well.	Піду перевірю, чи не бракує ще чогось.
+It's so strange how these missing items were all very trivial.	Дивно, що всі зниклі речі були зовсім дрібницями.
+Besides, exactly 10 of each item were stolen.	До того ж украли рівно по 10 кожного предмета.
+I feel like this is more than just a theft.	Здається, це щось більше, ніж просто крадіжка.
+I'm sure I organized everything but why is it so messy here.	Я ж точно все впорядкував, але чому тут такий безлад.
+Could it be that someone really hates me...?	Невже хтось мене справді ненавидить...?
+Oh, by the way,	О, до речі,
+I heard you met Eirinn and Bourbon.	я чула, ти зустрів Eirinn і Bourbon.
+I heard Eirinn has a stomachache and I also heard that you helped Bourbon find lost items.	Я чула, в Eirinn болить шлунок, а ще чула, що ти допоміг Bourbon знайти загублені речі.
+- Cecilia seems to be lost in deep thought -	- Cecilia, схоже, поринула в глибокі роздуми -
+If things that have never happened before happened, then there's something new going on.	Якщо стається те, чого ніколи раніше не було, значить, відбувається щось нове.
+Now, shall we go find out what it is?	Ну що, підемо з'ясуємо, що це?
+This time, it's not a theft, of course.	Цього разу це, звісно, не крадіжка.
+I met both of them.	Я зустрів їх обох.
+^000088You tellCecilia what Eirinn and Bourbon said.^000000	^000088Ти переказуєш Cecilia, що сказали Eirinn і Bourbon.^000000
+Mmm, I see.	М-м, зрозуміло.
+So, they have recently borrowed and read books, too?	Отже, вони теж нещодавно позичали й читали книги?
+Good, this solves the mystery!	Добре, загадку розгадано!
+I borrowed some books as well to learn about people from Midgard since there are so many visitors coming from that area lately.	Я теж позичала книги, щоб дізнатися про людей із Midgard, бо останнім часом звідти приходить стільки гостей.
+Oh, did you visit Dominic by any chance?	О, ти, часом, не навідувався до Dominic?
+Dominic takes care of the bookshelves and I feel like he might know something.	Dominic доглядає книжкові полиці, і мені здається, що він може щось знати.
+Tell Cecilia about Dominic.	Розповісти Cecilia про Dominic.
+So I was right.	Отже, я мала рацію.
+It was somebody's prank.	Це була чиясь витівка.
+Dominic has always been like that so petty and strange.	Dominic завжди був такий — дріб'язковий і дивний.
+I hope you don't misunderstand us.	Сподіваюся, ти не зрозумієш нас неправильно.
+Most of the residents in Eclage;	Більшість мешканців Eclage;
+No, an absolute majority of the residents here are never against outsiders.	Ні, абсолютна більшість тутешніх мешканців аж ніяк не проти чужинців.
+It's just Dominic who's acting very weirdly so I hope you don't have a prejudice against us.	Це лише Dominic поводиться дуже дивно, тож сподіваюся, ти не матимеш упередження щодо нас.
+Anyway, now that I found out about it,	Хай там як, тепер, коли я про це дізналася,
+I shouldn't just sit silently!	не можна просто сидіти мовчки!
+Let's start planning for revenge, shall we?	Почнімо планувати помсту, га?
+I'll give Eirinn and Bourbon notice in advance.	Я заздалегідь попереджу Eirinn і Bourbon.
+You should go talk to them.	Тобі варто поговорити з ними.
+Oh, and as the manager of the warehouse let me give you something in return.	О, і як завідувачка складу дозволь дати тобі дещо навзаєм.
+You found lost items and helped here and there...so, think of it as a reward.	Ти знаходив загублені речі й допомагав то тут, то там... тож вважай це винагородою.
+I'll get permission from above so that you can read any books from the bookshelves that Dominic is in charge of.	Я отримаю дозвіл згори, щоб ти міг читати будь-які книги з полиць, за які відповідає Dominic.
+It's about where you came from and I'm sure you'll like it.	Вони про ті краї, звідки ти прийшов, і певна, тобі сподобається.
+If your perspective on something changes, the way you evaluate that object changes as well.	Якщо змінюється погляд на щось, змінюється й те, як ти це оцінюєш.
+Explore Midgard from our perspective~!	Досліджуй Midgard з нашого погляду~!
+You'll be able to read as many books as you want from the bookshelves in the plaza.	Ти зможеш читати скільки завгодно книг із полиць на площі.
+Hope you have a good time in Eclage.	Гарного тобі часу в Eclage.
+I have to take inventory now,	Мені зараз треба робити інвентаризацію,
+so I can't talk to you anymore, sorry~	тож я більше не можу з тобою говорити, вибач~
+Mmm...what do you want?	М-м... чого тобі?
+I won't stop you from walking around in Eclage but I hope you don't bother me.	Я не заважатиму тобі ходити по Eclage, але сподіваюся, ти не заважатимеш мені.
+Cecilia says...	Cecilia каже...
+Cecilia told me that someone's fooling around with people who borrowed books recently.	Cecilia сказала мені, що хтось знущається з тих, хто нещодавно позичав книги.
+Huh? Kekeke.	Га? Ке-ке-ке.
+In principle, people living here in the capital of Eclage are not supposed to discriminate against outsiders, but not everyone is like that.	У принципі, мешканці столиці Eclage не мають зневажати чужинців, але не всі такі.
+I hate it so much when people in Eclage are talking about Midgard.	Я страшенно не люблю, коли в Eclage говорять про Midgard.
+Why are they so fascinated about foreign areas when this place is perfect and peaceful.	Чому їх так захоплюють чужі краї, коли тут усе досконало й мирно.
+I don't like fairies here writing about Midgard nowadays and I hate how those books are distributed far and wide.	Мені не подобається, що тутешні феї нині пишуть про Midgard, і я ненавиджу, як ці книги розходяться всюди.
+So, I decided to play a little trick on them.	Тож я вирішив трохи з ними пожартувати.
+I won't stop you from walking around in Eclage but, don't bother me you outsider!	Я не заважатиму тобі ходити по Eclage, але не чіпай мене, чужинцю!
+I feel...something's not right.	Відчуваю... щось не так.
+I feel like something bad is going to happen any minute...	Відчуваю, що будь-якої миті станеться щось погане...
+- Do you want to throw the rat tail? -	- Кинути щурячий хвіст? -
+- The rat tail became a rat even before hitting the ground. -	- Щурячий хвіст перетворився на щура, ще не торкнувшись землі. -
+What, where did it come from out of the blue!	Що, звідки він узявся ні з того ні з сього!
+I'm sure people from Midgard brought it here!	Певен, це люди з Midgard його сюди принесли!
+You little filthy thing, ah!	Ах ти ж бридота, ах!
+(His reaction is not that fun.)	(Його реакція не така вже й кумедна.)
+- You were told to plant weeds. -	- Тобі сказали посадити бур'ян. -
+- Plant weeds secretly . -	- Потай посадити бур'ян. -
+Hey, what are you doing over there?	Агов, що ти там робиш?
+You'd better not be doing anything weird.	Краще не роби нічого дивного.
+Mmm...what the...	М-м... що за...
+Why are weeds growing here?	Чому тут росте бур'ян?
+Well, I don't care.	Ну, мені байдуже.
+I guess there's no such thing as 'weeds.' Every plant is special in its own way.	Мабуть, «бур'янів» не буває. Кожна рослина по-своєму особлива.
+(What's up with his reaction?)	(Що це з його реакцією?)
+- I saw a book and stretched my hand out to reach for it. I think it's about Midgard. -	- Я побачив книгу й простягнув до неї руку. Здається, вона про Midgard. -
+Hey, outsider who said you can touch my books?	Агов, чужинцю, хто дозволив тобі чіпати мої книги?
+Stay away from my bookshelves!	Тримайся подалі від моїх полиць!
+Prontera, the capital of Rune-Midgarts, is filled with beautiful buildings that were thoroughly designed.	Prontera, столиця Rune-Midgarts, сповнена гарних, ретельно спроєктованих будівель.
+Here, they have a leader called 'king,' who used to arrange marriages.	Тут є вождь, якого звуть «король», і він колись влаштовував шлюби.
+There are many arenas, in which warriors race and wrestle to compete with each other.	Тут багато арен, де воїни змагаються в бігу та боротьбі.
+The group of winners are supposedly to get some kind of rewards, but seems like it lost its popularity nowadays.	Переможці нібито отримують якусь винагороду, але, схоже, нині це втратило популярність.
+You need to be careful because there are some people in Prontera with superhuman powers.	Треба бути обережним, бо в Prontera є люди з надлюдською силою.
+They're able to destroy any type of weapons or armors with a few punches, and what they use for that is just a small hammer.	Вони можуть кількома ударами знищити будь-яку зброю чи обладунок, і для цього їм досить маленького молотка.
+I don't understand why adventurers keep laying tools at their feet. Could it be that they're priests and people are offering a tribute to them?	Не розумію, чому шукачі пригод раз у раз кладуть інструменти до їхніх ніг. Може, вони жерці, а люди приносять їм данину?
+There's a village called Payon in the forest. It has a place called 'Palace' as well, although its purpose is unclear.	У лісі є село Payon. Там є й місце під назвою «Палац», хоч його призначення незрозуміле.
+Maybe it's a place used before Prontera became the capital of Rune-Midgarts...	Може, це місце, яким користувалися, перш ніж Prontera стала столицею Rune-Midgarts...
+Humans, too, establish border towns close to the boundary of their residential area, and the city of Aldebaran is one of them.	Люди теж засновують прикордонні міста біля меж свого житла, і місто Aldebaran — одне з них.
+In the middle of the village, there are clock-shaped monsters living in a clock tower. Further investigation is needed to find out why monsters appear in the middle of the village.	Посеред села в годинниковій вежі живуть монстри у формі годинників. Треба ще з'ясувати, чому монстри з'являються посеред села.
+Although it's called a clock tower, there are more monsters inside than clocks. I personally count them my self, I really did!	Хоч вона й зветься годинниковою вежею, монстрів там більше, ніж годинників. Я сам їх особисто рахував, справді!
+Geffen, a city built by great wizards, is characterized by Tower of Wizards in the middle of the city.	Geffen, місто, збудоване великими чарівниками, вирізняється Вежею Чарівників у центрі.
+Come to think of it, there's a fountain in the center of Prontera, a clock tower in Aldebaran, and a tower in Geffen as well.	Якщо подумати, у центрі Prontera фонтан, в Aldebaran — годинникова вежа, а в Geffen — теж вежа.
+Maybe human's urban planning is based on symmetry or circular placement. I think it's less sophisticated.	Може, міське планування людей ґрунтується на симетрії чи круговому розташуванні. Як на мене, це не надто витончено.
+Izlude is a port city and is the gateway to Prontera. Since humans can't fly, they travel in big boxes.	Izlude — портове місто й ворота до Prontera. Люди не вміють літати, тож подорожують у великих коробках.
+I'm sure they think that big boxes made a great contribution to their civilization...but is it true?	Певен, вони думають, що великі коробки зробили величезний внесок у їхню цивілізацію... але чи це так?
+Alberta is a place that people of Rune-Midgarts visit when they need to travel to other countries.	Alberta — місце, куди люди Rune-Midgarts приходять, коли їм треба вирушити в інші країни.
+There are many ships--a moving box that floats on water--ready and people travel on them.	Там напоготові багато кораблів — рухомих коробок, що пливуть по воді, — і люди на них подорожують.
+Seriously, human capability is...so disappointing. If they're wise enough, they'll use Warp-portal.	Серйозно, здібності людей... такі розчаровують. Якби вони були мудрі, користувалися б Warp-portal.
+Morocc Village is known to be a place where Morocc, the king of demons, rests.	Село Morocc відоме як місце, де спочиває Morocc, король демонів.
