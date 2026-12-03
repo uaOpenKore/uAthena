@@ -95457,3 +95457,303 @@ your face, Utans will be	обличчя, Утан
 intimidated... Since we do	лякаються... Оскільки ми
 not show our faces to others,	не показуємо обличчя іншим,
 we are actually very	ми насправді дуже
+vulnerable to facial expression.	вразливі до виразів облич.
+Go explore the village a little	Іди ще трохи досліди
+longer. You can come back	село. Можеш повернутися
+anytime when you think you're ready.	будь-коли, коли вважатимеш, що готовий.
+In any case, what do you think	Хай там як, що ти думаєш
+about my mask? It's the current	про мою маску? Це остання
+trend among us Utans...don't you	мода серед нас, Утан... хіба ти не
+think it's awesome?	думаєш, що вона чудова?
+Haha~ When you're just imitating	Ха-ха~ Коли ти лише наслідуєш
+the sound, you won't make any	звуки, у них немає жодного
+sense. Language is a mutual system	сенсу. Мова — спільна система
+for the communication of thoughts and feelings.	для передавання думок і почуттів.
+I regret to say that it seems that	На жаль, схоже, що
+nowadays, all peoples are no	нині всі народи вже не
+longer sensitive to other cultures	чутливі до інших культур
+in that respect.	у цьому сенсі.
+I see people that despise or	Я бачу людей, які зневажають чи
+ridicule others that do not	висміюють тих, хто
+understand them. It's really	їх не розуміє. Справді
+sad that such bigotry still exists...	сумно, що такий фанатизм досі існує...
+If you are interested in Utan	Якщо тебе цікавить мова
+language, try to understand our	Утан, спробуй краще зрозуміти нашу
+culture better and come back	культуру й повертайся,
+when you're ready. I will	коли будеш готовий. Я
+teach you the meanings of those sounds you are using.	навчу тебе значень тих звуків, які ти вимовляєш.
+Sometimes it's good to wander	Іноді добре блукати
+without purpose. But it's	без мети. Але
+better to set a goal for	краще мати мету
+a journey if you want to	в подорожі, якщо хочеш
+learn something out of	чогось навчитися з
+the experience.	цього досвіду.
+Okay, I guess we're good to go.	Гаразд, гадаю, можна починати.
+Let's get the lesson started.	Почнімо урок.
+I hope you will communicate better	Сподіваюся, після цього ти краще
+with Utans when we are done.	спілкуватимешся з Утан.
+Alright, that's all. Just forget	Гаразд, це все. Просто забудь
+about how you've felt about Utans	про те, що ти відчував до Утан,
+before you learned the language.	до того, як вивчив мову.
+Now go try to talk to Utans.	А тепер спробуй поговорити з Утан.
+Conversation is a very important method in understanding others.	Розмова — дуже важливий спосіб зрозуміти інших.
+Okay, if you have any business	Гаразд, якщо матимеш справи
+in our village later, feel free	в нашому селі пізніше, не соромся
+to talk to me. I will try to help	звертатися до мене. Я постараюся
+you as much as I can.	допомогти тобі, чим зможу.
+I guess you are not ready yet...	Гадаю, ти ще не готовий...
+Did you forget what items you	Ти забув, які предмети
+need? I will let you know	потрібні? Я скажу
+again, so please bring them	ще раз, тож, будь ласка, принеси їх,
+so that we can start the lesson.	щоб ми могли почати урок.
+^3377FF10 Oil Paper^000000,	^3377FF10 Oil Paper^000000,
+^3377FF5 Slick Paper^000000,	^3377FF5 Slick Paper^000000,
+^3377FF1 Squid Ink^000000,	^3377FF1 Squid Ink^000000,
+When you bring all of these,	Коли принесеш усе це,
+I will teach you our language.	я навчу тебе нашої мови.
+Puchuchartan must have sent you to	Тебе, мабуть, прислала Пучучартан
+me. I need to check whether or not	до мене. Мені треба перевірити, чи
+you are qualified to request	ти гідний просити
+her help...We Utans do not want	її допомоги... Ми, Утан, не хочемо
+to help evil people.	допомагати лихим людям.
+Hmmmm....	Гм-м-м-м....
+It would be good to have a mask	Було б добре мати маску,
+that was made in Rune-Midgard...	зроблену в Rune-Midgard...
+I wish to have ^3377FF1 Mr. Smile^000000.	Я хотів би мати ^3377FF1 Mr. Smile^000000.
+To Utans, receiving a mask as a	Для Утан отримати маску в
+present is considered an	подарунок вважається
+honor. Maybe Puchuchartan	честю. Можливо, Пучучартан
+wants you to show us your respect by doing so.	хоче, щоб ти так виявив нам повагу.
+Oh, you brought it! Yes, I've	О, ти її приніс! Так, я
+always wished that I could have	завжди мріяв мати
+this mask! This is truly an	цю маску! Це справжня
+honor! Thank you, adventurer	честь! Дякую, шукачу пригод
+I will tell Puchuchartan that I	Я скажу Пучучартан, що
+confirmed your qualification.	підтвердив твою гідність.
+Go and speak to her. Though I	Іди й поговори з нею. Хоча
+am not sure what help she can give	не знаю, якою допомогою вона може
+you, I hope we will be able to return this favor.	бути, сподіваюся, ми зможемо віддячити за цю послугу.
+Did I tell you that you need	Я казав тобі, що потрібна
+^3377FF1 Mr. Smile^000000?	^3377FF1 Mr. Smile^000000?
+Please bring that as proof	Будь ласка, принеси її як доказ
+of your goodwill, as well	твоїх добрих намірів, а також
+as your sense of honor.	твого почуття честі.
+I wish I could guide you around	Хотів би я показати тобі
+the village, but I cannot neglect	село, але не можу нехтувати
+my duty as tribal chief.	своїм обов'язком вождя племені.
+Leading a tribe is not as easy	Керувати племенем не так легко,
+as it looks. You would understand	як здається. Ти б зрозумів,
+if you were in the same position	якби був на моєму місці.
+as me. Anyway, I hope you will enjoy your time in our village.	Хай там як, сподіваюся, тобі сподобається в нашому селі.
+Umbah umbah umbabah Utan umbah	Umbah umbah umbabah Utan umbah
+Umbah mookala umbabah..	Umbah mookala umbabah..
+Umbabahumbah umbabah	Umbabahumbah umbabah
+Umbabah umbaba umbaumbah umbah	Umbabah umbaba umbaumbah umbah
+Hum umbah umbah.	Hum umbah umbah.
+I did not expect that even	Я не очікувала, що ще
+more of you Rune-Midgardians	більше вас, жителів Rune-Midgard,
+would find my village. I am	знайдуть моє село. Боюся,
+afraid that Mother Earth may	що Мати-Земля може
+be caused suffering because	страждати через
+of this...	це...
+You Rune-Midgardians are a very	Ви, жителі Rune-Midgard, — дуже
+evil tribe...always accomplishing	лихе плем'я... завжди досягаєте
+your goals whether the means are	своїх цілей хоч чесними, хоч
+foul or fair, never hesitating to	нечесними засобами, ніколи не вагаючись
+ruin the property of others to get	руйнувати чуже майно, щоб отримати
+what you want.	те, що хочете.
+I am worried how continuing	Мене турбує, як постійні
+contact with the outside world	контакти із зовнішнім світом
+will affect our future...	вплинуть на наше майбутнє...
+No one from Rune-Midgard has 	Жоден житель Rune-Midgard не 
+visited me without some purpose	відвідував мене без якоїсь мети,
+and I do not think that you	і не думаю, що ти
+are an exception.	виняток.
+I only use my power for the	Я використовую свою силу лише
+service of my tribe, and do not	на службі своєму племені й не
+give my aid to strangers. If you	допомагаю чужинцям. Якщо тобі
+really need my help, go ask for	справді потрібна моя допомога, попроси
+the chief's permission.	дозволу вождя.
+Also, I do not approve of	Крім того, я не схвалюю, коли
+outsiders talking to the tribe	чужинці говорять із племенем
+more than they have to...	більше, ніж треба...
+We want to live a peaceful life, so do not disturb us.	Ми хочемо жити мирно, тож не турбуй нас.
+I already told you to get the	Я вже казала тобі дістати
+chief's approval. There is also	схвалення вождя. Крім того,
+the matter of my own business to take care of.	у мене є й власні справи.
+I know that you have gone through	Я знаю, що ти пройшов
+many difficulties to come here,	через багато труднощів, щоб прийти сюди,
+but you have to leave now.	але тепер тобі треба піти.
+I've heard from the chief that he	Я чула від вождя, що він
+has given you his approval...	дав тобі своє схвалення...
+Although I do not like this, I	Хоча мені це не подобається, я
+will keep my promise. But it's	дотримаю обіцянки. Але
+your call if you really need my help or not.	тобі вирішувати, чи справді потрібна моя допомога.
+pure enchanted stone into rough	чистий зачарований камінь на
+ones. So I may be able to help	необроблені. Тож я, можливо, зможу допомогти
+you in this way.	тобі в цьому.
+So come and speak to me when	Тож приходь і поговори зі мною, коли
+you think my power may be	вважатимеш, що моя сила може
+of service to you.	стати тобі в пригоді.
+I don't know whether my talents	Не знаю, чи будуть мої вміння
+will be useful to you, but I'll	корисні тобі, але я
+help you anyway.	допоможу все одно.
+I can create elemental essence from natural objects,	Я можу створювати стихійну есенцію з природних предметів,
+or, dismantle elemental stones into their component essences.	або розкладати стихійні камені на складові есенції.
+Rune-Midgardian who has asked for	Житель Rune-Midgard, що попросив
+my help...Although I am not sure	моєї допомоги... Хоча я не певна,
+if you really need my power, I	чи справді тобі потрібна моя сила, я
+will try to provide my assistance.	спробую допомогти.
+Wait--!	Стривай--!
+something in your possession	щось із твоїх речей
+is disturbing my peace of	тривожить мій душевний
+mind. This will not do...	спокій. Так не годиться...
+Go leave your belongings	Залиш свої речі
+elsewhere, and only bring the	деінде й неси лише ті
+items that you need right now.	предмети, які потрібні тобі зараз.
+If you refuse to do so,	Якщо відмовишся,
+I cannot do anything for you.	я нічого не зможу для тебе зробити.
+Get yourself ready and then	Підготуйся, а тоді
+Now, what do you wish to do?	Тож чого ти бажаєш?
+Create rough enchanted stones	Створити необроблені зачаровані камені
+Divide a pure enchanted stone	Розкласти чистий зачарований камінь
+Do you wish to create rough	Бажаєш створити необроблені
+enchanted stones? Which	зачаровані камені? Яку
+property do you wish to create?	стихію ти хочеш створити?
+Earth, Water, Fire, Wind...	Земля, Вода, Вогонь, Вітер...
+...choose one.	...обери одну.
+I will try to amplify the hidden	Я спробую посилити приховану
+power of natural objects in	силу природних предметів, щоб
+order to create rough enchanted	створити необроблені зачаровані
+stones. Choose one number from	камені. Обери одне число від
+'1' to '9.' If you wish to cancel	«1» до «9». Якщо хочеш скасувати
+this request, enter '0.'	це прохання, введи «0».
+Remember to choose a number	Пам'ятай, треба обрати число
+from 1 to 9.	від 1 до 9.
+I am putting these tails into a	Я кладу ці хвости в
+I am putting these horns into a	Я кладу ці роги в
+boiling pot, and casting a	киплячий казан і промовляю
+sacred incantation. Remember	священне заклинання. Запам'ятай
+the number you entered.	число, яке ти ввів.
+Amba Omba Zatumba! Umba! Ti!	Amba Omba Zatumba! Umba! Ti!
+Umputaun Eulukaba! Umba! Ha!	Umputaun Eulukaba! Umba! Ha!
+Julu Humba Rulala! Umba! La!	Julu Humba Rulala! Umba! La!
+Datuha Ombabalaka! Umba! Si!	Datuha Ombabalaka! Umba! Si!
+Sunutaba Abulumba! Umba! Si!	Sunutaba Abulumba! Umba! Si!
+I guess my power was not enough.	Мабуть, моєї сили не вистачило.
+The natural power I gathered with	Природна сила, яку я зібрала
+my spell lost focus and was scattered...	закляттям, утратила фокус і розсіялася...
+It seems the spirits of nature	Схоже, духи природи
+were not in harmony at the moment.	зараз не були в гармонії.
+However, if you come back later,	Однак якщо прийдеш пізніше,
+I will try to help you. Of course,	я спробую тобі допомогти. Звісно,
+there will still be the same possibility that I may fail.	імовірність, що я схиблю, залишиться та сама.
+Here's the enchanted stone you	Ось зачарований камінь, який ти
+wished to have. I created this	хотів. Я створила його
+with a lot of effort, so make	з великими зусиллями, тож
+good use of it.	використай його з розумом.
+Fire property...	Стихія вогню...
+the spirit of fire.	дух вогню.
+Scorpion which endures the	Scorpion, що витримує
+blazing heat of the desert	пекучу спеку пустелі,
+is brimming with fire energy.	сповнений енергії вогню.
+I need ^3377FF20 Scorpion Tails^000000.	Мені потрібно ^3377FF20 Scorpion Tail^000000.
+Water property...	Стихія води...
+the spirit of water.	дух води.
+Ambernite...the spirit of	Ambernite... дух
+water is contained within its	води прихований у його
+protective shell...	захисній мушлі...
+I will need ^3377FF20 Snail's Shell.^000000	Мені знадобиться ^3377FF20 Snail's Shell.^000000
+Wind property...	Стихія вітру...
+the spirit of wind.	дух вітру.
+Stainer...the beetle	Stainer... жук,
+that flies through the sky	що літає небом,
+has the wind's spirit.	має дух вітру.
+I need ^3377FF25 Rainbow Shells^000000.	Мені потрібно ^3377FF25 Rainbow Shell^000000.
+Earth property...I need natural	Стихія землі... Мені потрібен природний
+the spirit of the Earth.	дух Землі.
+Horn...that dwells in the forest	Horn... що живе в лісі,
+is filled with the spirits of	сповнений духів
+earth and wood...Horn...	землі й дерева... Horn...
+I need ^3377FF15 Horn^000000 from Horns.	Мені потрібно ^3377FF15 Horn^000000 з Horn.
+Do you wish to divide a pure	Бажаєш розкласти чистий
+enchanted stone into rough ones?	зачарований камінь на необроблені?
+Which property do you want to	Яку стихію ти хочеш
+divide? Earth, Water, Fire, Wind... 	розкласти? Земля, Вода, Вогонь, Вітер... 
+Choose one.	Обери одну.
+Please enter the	Будь ласка, введи
+number of enchanted	кількість зачарованих
+stones that you wish	каменів, які хочеш
+to divide. I can only	розкласти. Я можу
+divide up to 10 at a time.	розкласти до 10 за раз.
+many items right now.	багато речей зараз.
+Put some of your stuff	Поклади частину речей
+in Kafra Storage, and then	до Kafra Storage, а тоді
+come back to me, okay?	повертайся до мене, гаразд?
+I'll try to revert these	Я спробую повернути ці
+enchanted stones to their	зачаровані камені до їхнього
+rough forms. Enter a number	необробленого вигляду. Введи число
+from 1 to 9, or enter 0 if	від 1 до 9 або введи 0, якщо
+you decide to cancel.	вирішиш скасувати.
+You want to cancel?	Хочеш скасувати?
+Well, if you change your	Що ж, якщо ти
+mind, feel free to come	передумаєш, не соромся
+ask me to help at any time.	просити моєї допомоги будь-коли.
+a number from 1 to 9.	число від 1 до 9.
+I will now chant the	Тепер я промовлю
+sacred words. Remember	священні слова. Запам'ятай
+the number you entered!	число, яке ти ввів!
+Umba Umba Kalapum! Umba! Ta!	Umba Umba Kalapum! Umba! Ta!
+Lukura Ukulele Um! Umba! Ka!	Lukura Ukulele Um! Umba! Ka!
+Abulaka Tabulakan! Umba! La!	Abulaka Tabulakan! Umba! La!
+Ombaludu Zan Kunu! Umba! Ku!	Ombaludu Zan Kunu! Umba! Ku!
+Kum Tum Lakulakun! Umba! Ha!	Kum Tum Lakulakun! Umba! Ha!
+Here's the rough enchanted stones	Ось необроблені зачаровані камені,
+you wished to have. I created this	які ти хотів. Я створила їх
+with a lot of effort, so make good	з великими зусиллями, тож використай
+use of them.	їх з розумом.
+So, you wish to have rough	Отже, ти хочеш необроблені
+fire stones? Then I will need	камені вогню? Тоді мені знадобиться
+water stones? Then I'll need	камені води? Тоді мені знадобиться
+wind stones? Then I will need	камені вітру? Тоді мені знадобиться
+earth stones? Then I'll need	камені землі? Тоді мені знадобиться
+a number from 1 to 10.	число від 1 до 10.
+^3355FFA human skull disturbingly	^3355FFБіля дверей моторошно
+hangs beside the door. The door is	висить людський череп. Двері
+locked tight, so you can't get in.	міцно замкнені, тож увійти не можна.
+As you peer through the keyhole,	Зазирнувши в замкову щілину,
+you can see somebody moving inside the room.^000000	ти бачиш, що в кімнаті хтось рухається.^000000
+Examine the skull.	Оглянути череп.
+^3355FFYou see that the eye sockets	^3355FFТи бачиш, що очні западини
+of the skull are empty.	черепа порожні.
+How peculiar...	Як дивно...
+It seems that Gemstones	Схоже, Gemstone
+would fit perfectly inside of	ідеально пасуватимуть до
+them.^000000	них.^000000
+^3355FFYou see the left eye socket of the	^3355FFТи бачиш ліву очну западину
+skull. What do you want to do?^000000	черепа. Що ти хочеш зробити?^000000
+^3355FFYou see the right eye socket of	^3355FFТи бачиш праву очну западину
+the skull. What do you want to do?^000000	черепа. Що ти хочеш зробити?^000000
+^3355FF..............................^000000	^3355FF..............................^000000
+You have the feeling that the	Тобі здається, що
+skull is grinning at you. But...	череп тобі шкірить зуби. Але...
+It's probably just a trick of the light.^000000	Мабуть, це просто гра світла.^000000
+^3355FFSuddenly, a clicking sound comes	^3355FFРаптом з очних западин черепа
+from the skull's eye sockets and	лунає клацання, і
+the door opens. Before you know	двері відчиняються. Не встигнеш
+it, you walk inside as if guided	отямитися, як заходиш усередину, наче тебе
+by an unseen force...^000000	веде невидима сила...^000000
+^3355FFYou decided to pass by the door.	^3355FFТи вирішив пройти повз двері.
+It looks like it might be too hard to open.^000000	Схоже, відчинити їх може бути надто важко.^000000
+I am so sick and tired of	Як же мені набрид
+my husband!! It's like he	мій чоловік!! Він наче
+flirts with every girl	фліртує з кожною дівчиною
+in the village!	в селі!
+If I see him flirting with	Якщо я знову побачу, як він
+women again...I swear...	фліртує з жінками... присягаюся...
+I will show him hell!!	я влаштую йому пекло!!
+Umba~ umbaumbah!	Umba~ umbaumbah!
+Umbah woomumum!	Umbah woomumum!
+Umbah woomum umbabah!	Umbah woomum umbabah!
+Umbaumbah wooga wooga	Umbaumbah wooga wooga
+Umbaumbabah babababah!	Umbaumbabah babababah!
