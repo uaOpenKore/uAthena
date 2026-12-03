@@ -56471,3 +56471,603 @@ someplace safe!	безпечне місце!
 We've got a big problem	У нас тут велика
 here! I appreciate that you've	проблема! Дякую, що ти
 been gathering the materials,	збирав матеріали,
+but the machines have been	але машини надто довго
+broken for too long!	були зламані!
+Right when I tried to	Щойно я спробував їх
+fix it, a huge shortout	полагодити, сталося потужне
+occurred. Our town is	коротке замикання. Наше місто,
+probably filled with	мабуть, зараз повне
+toxic fog right now!	отруйного туману!
+I'll try my best to fix	Я щосили спробую це
+this, but we really should	виправити, але нам справді слід
+have allocated some funds	було раніше виділити гроші
+to fix this machine earlier!	на ремонт цієї машини!
+The most important	Найважливіше —
+thing is that you get	щоб ти вибрався
+out of here and find	звідси й знайшов
+shelter! Right now!	укриття! Негайно!
+We'll be putting good	Ми добре використаємо
+use to the materials you	матеріали, які ти
+gave me. With your help,	мені дав. Завдяки тобі
+our factory will operate	наша фабрика працюватиме
+safely. At least, for just	безпечно. Принаймні ще
+a little while longer.	трохи.
+It's shameful letting	Соромно, що інші
+other people know about	люди дізнаються про
+our miserable situation...	наше жалюгідне становище...
+There's nothing	Тут немає нічого,
+worth seeing here,	на що варто дивитися,
+so there really isn't	тож немає сенсу тобі
+a point in you coming to	сюди більше
+visit this place anymore.	приходити.
+Give him materials.	Віддати йому матеріали.
+Aren't these the	Хіба це не ті
+materials we need	матеріали, що потрібні нам
+to make repairs in	для ремонту
+the factory? How did	фабрики? Як
+you find all of these?	ти все це знайшов?
+I don't know how	Не знаю, як я можу
+I can possibly pay you	віддячити тобі
+back for this great favor.	за таку велику послугу.
+stepped forward to help us.	Ти зголосився нам допомогти.
+In my years of managing,	За роки керування
+I've learned the ultimate	я опанував найдієвіші
+motivation techniques. Let	прийоми мотивації. Дозволь
+me enhance your motivation	мені посилити твою мотивацію
+to show you my gratitude.	на знак моєї вдячності.
+Just open your mind	Просто відкрий свій розум
+and listen to my words	і слухай мої слова
+of encouragement	підбадьорення
+and inspiration...	й натхнення...
+^236B8EWhen the going	^236B8EКоли стає
+gets rough, you've	важко, ти маєш
+gotta get rougher!	ставати ще твердішим!
+You gotta climb that	Ти мусиш підкорити цю
+mountain 'cause no one's	гору, бо ніхто
+gonna climb it for you!^000000	не підкорить її за тебе!^000000
+^236B8EDon't give it up!	^236B8EНе здавайся!
+Go for broke!	Іди ва-банк!
+Losers are quitters	Невдахи здаються,
+and quitters are losers!	а хто здається — той невдаха!
+I haven't given that much	Я давно не давав
+inspriration in a while, but	стільки натхнення, але
+your help was well worth it.	твоя допомога була того варта.
+I'm going to start the repairs, but once again, I'd like to thank you.	Я почну ремонт, але ще раз хочу тобі подякувати.
+I'm really worried	Я справді хвилююся
+about this factory's	за майбутнє цієї
+future. What is our	фабрики. Про що думає
+superintendant thinking...?	наш директор...?
+We need	Нам потрібно
+at least	щонайменше
+20 ^FF0000Flexible Tubes^000000,	20 ^FF0000Flexible Tube^000000,
+10 ^FF0000Rusty Screw^000000 and	10 ^FF0000Rusty Screw^000000 і
+10 ^FF0000Used Iron Plate^000000	10 ^FF0000Used Iron Plate^000000,
+to repair this factory.	щоб відремонтувати цю фабрику.
+But there's no way	Але ми ніяк не
+we can get all of those	зможемо дістати все
+things. Our budget isn't	це. Нашого бюджету
+big enough to cover it...	не вистачить...
+My proposal was rejected	Мою пропозицію відхилив
+by our superintendant. But	наш директор. Але
+maintainance and repairs	обслуговування й ремонт
+are crucial for peak operating	вкрай важливі для найвищої
+efficiency and worker safety!	ефективності й безпеки працівників!
+I'm frustrated and worried.	Я засмучений і стривожений.
+Maybe nothing will happen	Може, поки що нічого й не станеться,
+for now, but we've got to	але ми маємо
+safeguard our future by	убезпечити своє майбутнє,
+regularly maintaining	регулярно обслуговуючи
+all of these machines.	всі ці машини.
+Even possible threats	Навіть можливі загрози
+to the safety of our workers	безпеці наших працівників
+can't be ignored. Isn't there	не можна ігнорувати. Невже
+something I can do? ^333333*Sigh*^000000	я нічого не можу зробити? ^333333*Зітхає*^000000
+If we can	Якби ми
+just get	лише дістали
+20 ^FF0000Flexible Tube^000000,	20 ^FF0000Flexible Tube^000000,
+10 ^FF0000Used Iron Plate^000000,	10 ^FF0000Used Iron Plate^000000,
+we could make those repairs.	ми змогли б провести ремонт.
+But without funds, there's	Але без грошей ми
+no way we can purchase	ніяк не можемо купити
+those items. If something	ці речі. Якщо щось
+happens, who's going to	станеться, хто
+be responsible?	відповідатиме?
+I've got to report this	Мушу доповісти про це
+to our superintendant	нашому директорові
+With any luck, he'll approve	Якщо пощастить, він схвалить
+a budget increase so that we	збільшення бюджету, щоб ми
+can get all of the materials	змогли дістати всі матеріали,
+needed for the repairs.	потрібні для ремонту.
+Well, I figured that both	Що ж, я так і думав, що обидва
+conveyors would have	конвеєри матимуть
+similar problems. We	схожі проблеми. Ми
+can fix them at the	можемо полагодити їх
+same time, but it'll	одночасно, але це
+be a hassle.	буде морока.
+your help. Without you,	твою допомогу. Без тебе,
+I'm pretty sure we wouldn't	певен, ми б не
+know about these problems	дізналися про ці проблеми,
+until it was too late.	поки не стало б надто пізно.
+Now, I've got to make sure	Тепер мені треба переконатися,
+we have enough materials	що в нас досить матеріалів
+to make the repairs so that	для ремонту, щоб
+the machines will be safely	машини знову безпечно
+functioning again.	працювали.
+First, I better	Спершу мені краще
+hurry and request	поспішити й попросити
+an increase for the	збільшити
+Factory Repair budget	бюджет на Ремонт Фабрики
+from our superintendant.	в нашого директора.
+The machine which	Машина, яку
+you are supposed to	тобі треба
+inspect right now	оглянути зараз, —
+is a large conveyor.	великий конвеєр.
+Remember that we	Пам'ятай, що в нас
+also have a small sized	є й малий
+conveyor, so make sure	конвеєр, тож переконайся,
+that you examine the	що оглядаєш
+larger one, alright?	великий, гаразд?
+This is	Це
+worse than	гірше, ніж
+I imagined...	я уявляв...
+We've got to start	Нам треба якнайшвидше
+repairs as soon as we	почати ремонт! Сподіваюся,
+can! Hopefully, we can	ми встигнемо
+resolve this before any	розв'язати це до
+serious problems happen...	серйозних проблем...
+thing that you need to	річ, яку тобі треба
+inspect is a ^FF0000large converyor^000000.	оглянути, — ^FF0000великий конвеєр^000000.
+It's similar to the one you	Він схожий на той, що ти
+inspected before, but it's	оглядав раніше, але
+bigger and more powerful.	більший і потужніший.
+We have only one of these	У нас лише одна така
+machines and it's usually	машина, і її зазвичай
+moved around a lot since	часто переносять, бо
+a lot of people in the factory	нею користується багато людей
+use it. I really don't know	на фабриці. Я справді не знаю,
+where it could be now.	де вона може бути зараз.
+Still, I'm sure that	Та я певен, що
+it's inside the building,	вона всередині будівлі,
+so you should be able to	тож ти маєш змогти
+find it. I hope you can inspect	її знайти. Сподіваюся, ти скоро
+that conveyor for me soon.	оглянеш для мене той конвеєр.
+This time, you need	Цього разу тобі треба
+to inspect an outdoor	оглянути зовнішню
+pipe that is located far	трубу, що розташована далеко
+outside of the factory.	за межами фабрики.
+Since there aren't any	Оскільки інших
+other machines in that	машин у тій
+area, that pipe shouldn't	місцевості немає, ту трубу не має бути
+I'm suprised to hear	Я здивований це
+that. ^333333*Sigh*^000000 There's just	чути. ^333333*Зітхає*^000000 Просто
+too many things that need	стільки всього треба
+fixing. This is terrible...	лагодити. Це жахливо...
+Well, let me worry	Що ж, поки що дай я сам
+about that for now. Please	про це потурбуюся. Будь ласка,
+focus on continuing to inspect	продовжуй оглядати
+some of the other machines.	інші машини.
+Now, there's a pipe inside	Тепер є труба всередині
+this factory that I want you	цієї фабрики, яку я хочу, щоб ти
+to look at. Many of our pipes	оглянув. Багато наших труб
+aren't in the best condition,	не в найкращому стані,
+but this particular one might	але ця, можливо,
+be severely damaged.	тяжко пошкоджена.
+Now, the pipe I want	Отже, труба, яку я хочу,
+you to inspect is located	щоб ти оглянув, розташована
+near those large caultrons	біля тих великих котлів
+of molten metal. You should	із розплавленим металом. Ти маєш
+be able to find it pretty easily.	досить легко її знайти.
+Thanks again	Ще раз дякую
+for your help,	за допомогу,
+I want you to inspect	Цього разу я хочу, щоб ти оглянув
+this time is a small	малий
+sized conveyor.	конвеєр.
+Be sure that you	Переконайся, що
+inspect the small	оглядаєш малий,
+one, since we also	бо в нас
+have a large conveyor	на фабриці є й
+in the factory as well.	великий конвеєр.
+It's most likely that	Найімовірніше,
+there was a short	сталося коротке
+circuit and most	замикання, і більшість
+of the internal devices	внутрішніх пристроїв
+were burnt out...	згоріло...
+Thanks for checking	Дякую, що перевірив
+that out for me. Now,	це для мене. Тепер
+the next machine I need	наступна машина, яку тобі треба
+you to inspect is different	оглянути, відрізняється
+than the others I've had	від інших, які я просив
+you examine.	тебе оглянути.
+It's a mechanical	Це механічна
+hand that transports	рука, що переносить
+small objects. We didn't	дрібні предмети. Ми
+really give it a name, but	так і не дали їй назви, але
+you should be able to find it.	ти маєш змогти її знайти.
+Recently, it seems	Останнім часом, схоже,
+that there have been	виникали
+problems in operating	проблеми в роботі
+that machine. If something's	цієї машини. Якщо щось
+broken, we need to know	зламалося, нам треба знати
+and fix it right away.	й негайно полагодити.
+I'd like you to inspect	Я хотів би, щоб ти оглянув
+the control panel. It's	пульт керування. Він
+fairly large and can be	досить великий і
+found in the middle of the	стоїть посеред
+factory. You shouldn't have	фабрики. Тобі не має бути
+too much trouble finding it.	надто важко його знайти.
+This is worse	Це гірше,
+than I expected. But	ніж я чекав. Але
+it's good that we know	добре, що ми знаємо
+about these problems	про ці проблеми
+Don't you worry,	Не хвилюйся,
+we'll take care of	ми про це
+this. In the meantime,	подбаємо. А тим часом
+the next machine for me.	наступну машину для мене.
+I want you to check	Я хочу, щоб ти перевірив
+a ^FF0000control panel^000000. It's the	^FF0000пульт керування^000000. Він такий
+same kind as the one	самий, як той,
+you just inspected, but	що ти щойно оглянув, але
+bigger in size.	більший.
+It's located in the	Він стоїть
+middle of the factory,	посеред фабрики,
+so you should be able	тож ти маєш змогти
+to find it. It may be in bad	його знайти. Він може бути в поганому
+condition, even though it's	стані, хоча
+operating fine for now...	поки що працює добре...
+We need to ensure that	Нам треба переконатися, що
+it's stable, reliable and	він стабільний, надійний і
+doesn't pose a threat to	не загрожує
+our workforce. Thanks	нашим працівникам. Ще раз
+again, adventurer.	дякую, шукачу пригод.
+You need to inspect	Тобі треба оглянути
+an automatic pressure	автоматичний регулятор
+governor. It looks fine,	тиску. Він здається справним,
+but sometimes it makes	але іноді видає
+strange noises.	дивні звуки.
+It probably will	Мабуть, буде
+be a good idea to	добре цього разу
+check that machine	перевірити ту машину
+more carefully this	ретельніше, про
+time, just in case.	всяк випадок.
+for helping us,	за допомогу нам,
+Huh, I see.	Га, зрозуміло.
+We must do something	Нам треба щось із цим зробити
+about that as soon as	якнайшвидше. А тепер дай
+we can. Now, let me tell	скажу тобі, що
+you what to check next.	перевірити далі.
+There are 3 automatic	Є 3 автоматичні
+pressure governors which	регулятори тиску, що
+hammer the bent iron plates	б'ють згори по зігнутих залізних листах,
+from above to flatten them. It	щоб їх вирівняти. Схоже,
+seems that one of them may	з одним із них може бути
+have some kind of problem.	якась проблема.
+Please inspect the ^FF0000automatic pressure governors^000000. Even if the	Будь ласка, оглянь ^FF0000автоматичні регулятори тиску^000000. Навіть якщо
+problem seems small, please	проблема здається дрібною, будь ласка,
+report it to me. I know it might seem fine now, but I want to prevent an accident if I can.	доповідай мені. Знаю, зараз може здаватися, що все гаразд, але я хочу запобігти аварії, якщо зможу.
+If you would,	Якщо можна,
+please inspect the	будь ласка, оглянь
+2nd control panel that	2-й пульт керування, що,
+seems to have been	схоже, уже якийсь час
+broken for a while...	зламаний...
+Ah, you must be a visitor.	А, ти, мабуть, відвідувач.
+I'm Zelmeto Abellov, the	Я Зельмето Абеллов,
+field overseer. Have you	наглядач цеху. Ти
+been in this facility before?	бував у цьому закладі раніше?
+This factory plays an	Ця фабрика відіграє
+important role in our city	важливу роль у нашому місті
+and generates a lot of income.	й дає великий прибуток.
+However, our employees suffer	Проте наші працівники страждають
+from a poor work environment.	від поганих умов праці.
+Our superintendant makes a lot	Наш директор заробляє купу
+of money and seems content with	грошей і, схоже, задоволений
+the current situation. However, the rest of the workforce doesn't enjoy all of the benefits he receives...	нинішнім станом справ. Проте решта працівників не мають усіх тих благ, що має він...
+Many people have already	Багато людей уже
+quit and there are only a few	звільнилися, і лише кілька
+people who continue to work	людей досі працюють
+here. So now we're understaffed	тут. Тож тепер нам бракує людей,
+and I'm in quite a bind...	і я в скрутному становищі...
+There are some urgent	Є кілька термінових
+tasks I need done, but	завдань, які треба виконати, але
+there's no way for me	я ніяк не можу
+to recruit new workers.	найняти нових працівників.
+Ah, I'm sorry, I've spoken too	А, вибач, я наговорив
+freely about my own problems...	відверто про свої проблеми...
+You're understaffed?	Вам бракує людей?
+Yes, we are!	Так, бракує!
+people to inspect the	людей, щоб оглядати
+factory machines and	машини фабрики й
+determine what kinds	визначати, які в нас
+of problems we have.	проблеми.
+It's a time consuming	Це забирає багато часу,
+task I'd rather do on my	і я волів би робити це
+own. However, between that	сам. Але між цим
+and managing the workforce,	і керуванням працівниками
+I don't have enough time...	мені бракує часу...
+Keep up the good job.	Так тримати.
+You can help me?	Ти можеш мені допомогти?
+I know something like	Знаю, просити про
+this is too much to ask,	таке — забагато,
+but I'll accept any help	але я прийму будь-яку допомогу,
+anyone offers me. I'm	яку мені запропонують. Я
+that desperate.	у такому відчаї.
+Alright, I'll have you	Гаразд, я доручу тобі
+inspect the machines	оглянути машини
+in the factory one by one.	на фабриці одну за одною.
+It's imperative that we know	Нам конче треба знати,
+what needs to be repaired	що треба ремонтувати,
+and what's working fine.	а що працює добре.
+First, find the ^FF00002nd control	Спершу знайди ^FF00002-й пульт
+panel^000000 and determine its	керування^000000 й визнач його
+status. I'm fairly certain that	стан. Я майже певен, що
+it broke a long time ago, but	він зламався давно, але
+it wouldn't hurt to make sure.	перевірити не завадить.
+You should find it easily.	Ти маєш легко його знайти.
+When you finish your	Коли закінчиш
+inspection, report back	огляд, доповідай
+to me so I can tell you	мені, щоб я сказав,
+which machine to check	яку машину перевірити
+next. Thanks again for	далі. Ще раз дякую, що
+offering to help.	запропонував допомогу.
+Well, it's a living.	Що ж, на хліб заробляти треба.
+^333333*Sigh*^000000 I can put up with	^333333*Зітхає*^000000 Я можу це
+this, but I hope the higher	терпіти, але сподіваюся, що начальство
+ups will consider improving	подумає про поліпшення
+the work environment here...	умов праці тут...
+your kindness.	твою доброту.
+And please don't	І, будь ласка, нікому
+let anyone know about	не розповідай
+anything I just told you.	те, що я тобі щойно сказав.
+^3355FFIt's the 2nd control panel	^3355FFЦе 2-й пульт керування,
+Zelmeto asked you to inspect.	який Зельмето просив тебе оглянути.
+It looks totally broken: screws	Він виглядає повністю зламаним: гвинтів
+are missing, and the iron cover	бракує, а залізну кришку
+has been bent open, revealing	відігнуто, і видно
+a tangled mess of wires inside.^000000	заплутана купа дротів усередині.^000000
+^3355FFAt first glance, this	^3355FFНа перший погляд цей
+pressure governor looks	регулятор тиску здається
+perfectly fine. But after you	цілком справним. Але
+check it more carefully, you	придивившись уважніше, ти
+find that it's making strange	помічаєш, що він видає дивний
+grinding noises and a few of	скрегіт, а кілька
+the surface screws are loose.	зовнішніх гвинтів розхиталися.
+^3355FFThe main control panel	^3355FFГоловний пульт керування
+doesn't look like it has	не схожий на
+any problems. But after	несправний. Але
+tapping on its surface,	постукавши по ньому,
+you hear a disheartening	ти чуєш невтішний
+hollow sound. It looks like	порожній звук. Схоже,
+it's missing some parts...^000000	в ньому бракує деталей...^000000
+^3355FFThe conveyor's movements	^3355FFКонвеєр рухається
+look jittery and clumsy. The	смикано й незграбно.
+mechanical arm also doesn't	Механічна рука теж не здається
+look powerful enough to bear	досить сильною, щоб витримати
+the loads that it's carrying. The screws in the conveyor look	вантажі, які несе. Гвинти конвеєра
+loose and rusted over.^000000	розхитані й заіржавілі.^000000
+^3355FFThe inspection of this	^3355FFОгляд цієї
+pipe didn't take very long.	труби тривав недовго.
+It's bloated and worn out	Вона роздута й зношена
+from long durations of 	від тривалих
+being overloaded with	перевантажень
+pressure. It's a wonder	тиском. Дивно, що
+it hasn't exploded yet.	вона досі не вибухнула.
+^3355FFThis conveyor seems	^3355FFЦей конвеєр, схоже,
+to have similar problems	має ті самі проблеми,
+as its smaller version. Its	що й менший. Його
+movements are awkward,	рухи незграбні,
+erratic and weak, and almost	хаотичні й слабкі, і майже
+all of its screws are rusted.^000000	всі гвинти заіржавілі.^000000
+[Test1]	[Тест1]
+Boo~ya.	Бу~я.
+to cancel~?	скасувати~?
+The current value	Поточне значення
+of the global variable	глобальної змінної
+for the Factory Quest	для Квесту Фабрики
+You wanna change?	Хочеш змінити?
+Invade	Вторгнутися
+It's been	Значення
+changed to ''0.''	змінено на «0».
+[Test2]	[Тест2]
+changed to ''10.''	змінено на «10».
+That is	Це
+sooo wrong!	та-а-ак неправильно!
+[Buender Hikeman]	[Буендер Гайкман]
+......You...	......Ти...
+......Stop it...	......Припини...
+...You ^FF0000bastard^000000!	...Ти, ^FF0000покидьку^000000!
+RaaaaAAAARGHHH!!	Р-Р-Р-А-А-А-А-А-А!!
+^3355FFThe old man seems	^3355FFСтарого, схоже,
+slightly irked at seeing	трохи дратує твій вигляд.
+you. Unfortunately, his	На жаль, його
+screaming and rambling	крики й бурмотіння
+is totally incoherent.^000000	зовсім незв'язні.^000000
+It ^FF0000IS^000000 you!	Це ^FF0000ТИ^000000!
+You're responsible!	Ти винен!
+You've taken everything	Ти відібрав у мене
+away from me!!	все!!
+'What are you talking about?'	«Про що ви говорите?»
+Ignore Him.	Не зважати на нього.
+How dare you...	Як ти смієш...
+How dare you treat 	Як ти смієш так поводитися
+after destroying all the	після того, як знищив усе
+happiness in my life!	щастя мого життя!
+Damn you...	Будь ти проклятий...
+How can you have	Як тобі вистачає
+the audacity to pretend	нахабства вдавати,
+as if nothing happened?!	наче нічого не сталося?!
+^333333*C-cough Cough...*^000000	^333333*Кх-кхе-кхе...*^000000
+W...wait!	С...стривай!
+I said wait!	Я сказав, стривай!
+^333333*Cough!*^000000	^333333*Кхе!*^000000
+Are you so evil to	Невже ти такий злий, щоб
+just shallowly forget	просто легковажно забути,
+what you've done to our	що зробив із нашими
+lives? Did you already	життями? Ти вже
+forget what you did	забув, що накоїв
+here in Einbech?!	тут, в Einbech?!
+It was such a long	Це було так давно,
+time ago, but I'll never	але я ніколи не
+forget. This town was	забуду. Це містечко було
+small, but full of folk	маленьким, але повним людей
+with warm hearts...	із теплими серцями...
+Me, Khartophe, Anuto,	Я, Картоф, Ануто,
+Maskharundt... All of	Маскгарундт... Усі
+us were friends hired	ми були друзями, яких найняв
+by that big businessman	той великий ділок,
+to dig up ores in the mine.	щоб видобувати руду в шахті.
+And then there	А потім
+was you! All of us	був ти! Усі ми
+put together made the	разом були
+greatest mining team!	найкращою командою шахтарів!
+That was, until, we	Аж поки ми
+discovered ^FF0000it^000000.	не знайшли ^FF0000це^000000.
+The mysterious ore	Загадкову руду,
+that dazzled with a	що сліпила
+magnificent light.	чудовим сяйвом.
+But we should have known	Але нам слід було знати,
+that the ^3131FFUngoliant^000000 would	що ^3131FFUngoliant^000000 буде
+be around that ore. We	біля тієї руди. Нам
+should have realized	слід було усвідомити
+the danger...	небезпеку...
+We reported our findings	Ми доповіли про знахідку
+to our employer, and then	нашому наймачеві, і тоді
+the ore just disappeared. He	руда просто зникла. Він,
+must have sent it somewhere,	мабуть, кудись її відправив,
+it was none of our business.	це було не наше діло.
+Then life was back	Потім життя ненадовго
+to normal for a while.	повернулося в звичне русло.
+But one day you yelled	Але одного дня ти гукнув
+to us that you had found	нам, що знайшов
+another special, mysterious	ще одну особливу, загадкову
+ore in the mines.	руду в шахті.
+But when we came	Але коли ми підійшли
+over to check the hole	перевірити яму,
+you dug up, you know	яку ти викопав, знаєш,
+what we found...?!	що ми знайшли...?!
+Ungoliant?	Ungoliant?
+A mysterious ore, right?	Загадкову руду, так?
+what happened? What	що сталося? Що
+you did to us at that time?!	ти зробив із нами тоді?!
+There was nothing	У ямі нічого
+inside the hole!	не було!
+Then you pointed to	Тоді ти показав на
+the wall behind us and	стіну позаду нас і
+screamed that Ungoliant	закричав, що наближається
+was coming! In our panic	Ungoliant! У паніці
+we started to dig our way out!	ми почали прокопувати собі вихід!
+I remember that the expression on your face seemed so strange. I had thought you looked sad, but now I'm sure you were consumed by greed! We trusted you and you betrayed us! ^FFFFFFspace^000000	Пам'ятаю, вираз твого обличчя здавався таким дивним. Я думав, що ти сумний, але тепер я певен, що тебе поглинула жадібність! Ми тобі довіряли, а ти нас зрадив! ^FFFFFFspace^000000
+When we finally smashed	Коли ми нарешті розбили
+down that last wall, everything	ту останню стіну, усе
+starting to fall around us. We	почало валитися навколо нас. Лише ми
+were the only two to survive	двоє вижили
+that tunnel collapse.	під час того обвалу.
+Then I learned...	Тоді я дізнався...
+You planned it all along.	Ти все це спланував.
+Bastard!	Покидьок!
+I'm sick of	Мені набридла
+your lies!	твоя брехня!
+I'm not who you think!	Я не той, за кого ви мене маєте!
+How did you survive the accident?	Як ви вижили в аварії?
+Ha...!	Ха...!
+I'd so easily	Хіба я так легко
+forget the face	забуду обличчя
+of the person who	людини, що
+shattered my life?!	зруйнувала моє життя?!
+When I came to,	Коли я отямився,
+I was lying on my	я лежав на
+stomach in the ruins	животі в руїнах
+of that dark tunnel.	того темного тунелю.
+And I found...	І я знайшов...
+You know what I found.	Ти знаєш, що я знайшов.
+The corpses of my friends!	Тіла моїх друзів!
+Khartophe, Anuto, Maskharundt!	Картоф, Ануто, Маскгарундт!
+Great men and my best friends.	Великі люди й мої найкращі друзі.
+But where were you?!	А де був ти?!
+Your body was nowhere	Твого тіла ніде
+to be found. I searched	не було. Я обшукав
+the tunnel and finally	тунель і зрештою
+climbed outside where	вибрався назовні, де
+I was found unconscious.	мене знайшли непритомним.
+I was so stupid.	Я був таким дурнем.
+It was because of	Це все через
+that ore! You killed our	ту руду! Ти вбив наших
+friends and destroyed	друзів і зруйнував
+my life for that thing!	моє життя заради неї!
+And now...	А тепер...
+You come out of	Ти виходиш із
+hiding and show up.	схованки й з'являєшся.
+What do you want of	Чого ти від мене
+me? What more can	хочеш? Що ще ти можеш
+you possibly take away?!	у мене забрати?!
+I'm not who you think I am!	Я не той, за кого ви мене маєте!
+I'd like to apologize.	Я хотів би вибачитися.
+Quit lying!	Годі брехати!
+You've stirred up	Ти розбурхав
+my hatred by showing	мою ненависть,
+up again! I've never	знову з'явившись! Я ніколи
+forgotten that day!	не забував того дня!
+Ha ha...	Ха-ха...
+Apologize?	Вибачитися?
+The harm is	Шкоду
+already done...	вже завдано...
+It's too late	Тепер для тебе
+for you now. For	надто пізно. Заради
+the sake of my friends,	моїх друзів
+I'll have my vengeance!	я помщуся!
+Prepare to die!	Готуйся до смерті!
+^3131FFShinokas^000000!!!!	^3131FFШинокасе^000000!!!!
+^333333*Cough! Cough!*^000000	^333333*Кхе! Кхе!*^000000
+Noooo! N-not now...	Ні-і-і! Н-не зараз...
+I better	Краще мені
+get away	піти від
+from him!	нього!
+^3355FFYou ran away from Hikeman	^3355FFТи втік від Гайкмана,
+as he collapsed on the ground.	коли той упав на землю.
+It wouldn't be a good idea to	Не варто більше
+provoke the old man anymore,	провокувати старого,
+intentionally or not.^000000	навмисно чи ні.^000000
+^3355FFIt'd be best	^3355FFКраще поки
+to avoid aggravating	не дратувати
+the old man for now.^000000	старого.^000000
+^3355FFHikeman is dozing	^3355FFГайкман дрімає
+off in his chair. Judging	у кріслі. Судячи
+from the look of discomfort	з болісного виразу
+on his face, he seems to be	обличчя, йому, схоже,
+having a nightmare.	сниться жахіття.
+Come back for	Повернувся по
+your beating,	свою прочуханку,
+eh, Shinokas?!	га, Шинокасе?!
+Look...!	Слухайте...!
+I'm not Shinokas,	Я не Шинокас,
+okay? How can you	ясно? Як можна
+forget what he looks	забути, який він на вигляд
+like or how old he is?	чи скільки йому років?
+I'm way younger!	Я набагато молодший!
+Uhhhh......	Е-е-е......
+I'm a cute girl!	Я мила дівчина!
+Shinokas is male	Шинокас — чоловік,
+and kind of...	і до того ж...
+IMPOSSIBLE!	НЕМОЖЛИВО!
+It seems...	Схоже...
+I've made a	я припустився
+huge mistake.	величезної помилки.
+Ever since the accident, people have said that I haven't been the same. Maybe they're right.	Відколи сталася аварія, люди кажуть, що я вже не той. Може, вони мають рацію.
+I keep making the same	Я постійно роблю ті самі
+mistakes, so maybe they're	помилки, тож, може, вони
+right about me getting senile.	й праві, що я вижив із розуму.
+Did you come just to clear	Ти прийшов лише, щоб прояснити
+up this misunderstanding?	це непорозуміння?
+Actually...	Насправді...
+Tell Hikeman about Shinokas's death.	Розповісти Гайкману про смерть Шинокаса.
+Don't notify Hikeman.	Не повідомляти Гайкмана.
+Shinokas died	Шинокас помер
+a while ago in	якийсь час тому в
+Einbroch.	Einbroch.
+Shinokas was killed by	Шинокаса вбили
+some men. He thinks they	якісь люди. Він вважав, що це
+may have been the ones	могли бути ті, хто
+who hired you guys. In the	найняв вас. Зрештою
+end, he was betrayed too...	його теж зрадили...
+Shinokas may have	Шинокас, можливо,
+gotten some money,	і отримав гроші,
+but he spent the rest	але решту життя
+of his life in hiding,	провів у переховуванні,

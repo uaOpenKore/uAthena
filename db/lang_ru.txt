@@ -56471,3 +56471,603 @@ someplace safe!	безопасное место!
 We've got a big problem	У нас тут большая
 here! I appreciate that you've	проблема! Спасибо, что ты
 been gathering the materials,	собирал материалы,
+but the machines have been	но машины слишком долго
+broken for too long!	были сломаны!
+Right when I tried to	Как только я попытался их
+fix it, a huge shortout	починить, произошло мощное
+occurred. Our town is	короткое замыкание. Наш город,
+probably filled with	наверное, сейчас полон
+toxic fog right now!	ядовитого тумана!
+I'll try my best to fix	Я изо всех сил постараюсь это
+this, but we really should	исправить, но нам правда следовало
+have allocated some funds	раньше выделить деньги
+to fix this machine earlier!	на ремонт этой машины!
+The most important	Самое важное —
+thing is that you get	чтобы ты выбрался
+out of here and find	отсюда и нашёл
+shelter! Right now!	укрытие! Немедленно!
+We'll be putting good	Мы хорошо используем
+use to the materials you	материалы, которые ты
+gave me. With your help,	мне дал. Благодаря тебе
+our factory will operate	наша фабрика будет работать
+safely. At least, for just	безопасно. По крайней мере ещё
+a little while longer.	немного.
+It's shameful letting	Стыдно, что другие
+other people know about	люди узнают о
+our miserable situation...	нашем жалком положении...
+There's nothing	Здесь нет ничего,
+worth seeing here,	на что стоит смотреть,
+so there really isn't	так что нет смысла тебе
+a point in you coming to	сюда больше
+visit this place anymore.	приходить.
+Give him materials.	Отдать ему материалы.
+Aren't these the	Разве это не те
+materials we need	материалы, которые нужны нам
+to make repairs in	для ремонта
+the factory? How did	фабрики? Как
+you find all of these?	ты всё это нашёл?
+I don't know how	Не знаю, как я могу
+I can possibly pay you	отблагодарить тебя
+back for this great favor.	за такую большую услугу.
+stepped forward to help us.	Ты вызвался нам помочь.
+In my years of managing,	За годы руководства
+I've learned the ultimate	я освоил самые действенные
+motivation techniques. Let	приёмы мотивации. Позволь
+me enhance your motivation	мне усилить твою мотивацию
+to show you my gratitude.	в знак моей благодарности.
+Just open your mind	Просто открой свой разум
+and listen to my words	и слушай мои слова
+of encouragement	ободрения
+and inspiration...	и вдохновения...
+^236B8EWhen the going	^236B8EКогда становится
+gets rough, you've	тяжело, ты должен
+gotta get rougher!	становиться ещё твёрже!
+You gotta climb that	Ты должен покорить эту
+mountain 'cause no one's	гору, потому что никто
+gonna climb it for you!^000000	не покорит её за тебя!^000000
+^236B8EDon't give it up!	^236B8EНе сдавайся!
+Go for broke!	Иди ва-банк!
+Losers are quitters	Неудачники сдаются,
+and quitters are losers!	а кто сдаётся — тот неудачник!
+I haven't given that much	Я давно не давал
+inspriration in a while, but	столько вдохновения, но
+your help was well worth it.	твоя помощь того стоила.
+I'm going to start the repairs, but once again, I'd like to thank you.	Я начну ремонт, но ещё раз хочу тебя поблагодарить.
+I'm really worried	Я правда волнуюсь
+about this factory's	за будущее этой
+future. What is our	фабрики. О чём думает
+superintendant thinking...?	наш директор...?
+We need	Нам нужно
+at least	как минимум
+20 ^FF0000Flexible Tubes^000000,	20 ^FF0000Flexible Tube^000000,
+10 ^FF0000Rusty Screw^000000 and	10 ^FF0000Rusty Screw^000000 и
+10 ^FF0000Used Iron Plate^000000	10 ^FF0000Used Iron Plate^000000,
+to repair this factory.	чтобы отремонтировать эту фабрику.
+But there's no way	Но мы никак не
+we can get all of those	сможем достать всё
+things. Our budget isn't	это. Нашего бюджета
+big enough to cover it...	не хватит...
+My proposal was rejected	Моё предложение отклонил
+by our superintendant. But	наш директор. Но
+maintainance and repairs	обслуживание и ремонт
+are crucial for peak operating	крайне важны для наивысшей
+efficiency and worker safety!	эффективности и безопасности работников!
+I'm frustrated and worried.	Я расстроен и встревожен.
+Maybe nothing will happen	Может, пока что ничего и не случится,
+for now, but we've got to	но мы должны
+safeguard our future by	обезопасить своё будущее,
+regularly maintaining	регулярно обслуживая
+all of these machines.	все эти машины.
+Even possible threats	Даже возможные угрозы
+to the safety of our workers	безопасности наших работников
+can't be ignored. Isn't there	нельзя игнорировать. Неужели
+something I can do? ^333333*Sigh*^000000	я ничего не могу сделать? ^333333*Вздыхает*^000000
+If we can	Если бы мы
+just get	только достали
+20 ^FF0000Flexible Tube^000000,	20 ^FF0000Flexible Tube^000000,
+10 ^FF0000Used Iron Plate^000000,	10 ^FF0000Used Iron Plate^000000,
+we could make those repairs.	мы смогли бы провести ремонт.
+But without funds, there's	Но без денег мы
+no way we can purchase	никак не можем купить
+those items. If something	эти вещи. Если что-то
+happens, who's going to	случится, кто
+be responsible?	будет отвечать?
+I've got to report this	Должен доложить об этом
+to our superintendant	нашему директору
+With any luck, he'll approve	Если повезёт, он одобрит
+a budget increase so that we	увеличение бюджета, чтобы мы
+can get all of the materials	смогли достать все материалы,
+needed for the repairs.	нужные для ремонта.
+Well, I figured that both	Что ж, я так и думал, что у обоих
+conveyors would have	конвейеров будут
+similar problems. We	похожие проблемы. Мы
+can fix them at the	можем починить их
+same time, but it'll	одновременно, но это
+be a hassle.	будет морока.
+your help. Without you,	твою помощь. Без тебя,
+I'm pretty sure we wouldn't	уверен, мы бы не
+know about these problems	узнали об этих проблемах,
+until it was too late.	пока не стало бы слишком поздно.
+Now, I've got to make sure	Теперь мне нужно убедиться,
+we have enough materials	что у нас достаточно материалов
+to make the repairs so that	для ремонта, чтобы
+the machines will be safely	машины снова безопасно
+functioning again.	работали.
+First, I better	Сначала мне лучше
+hurry and request	поторопиться и попросить
+an increase for the	увеличить
+Factory Repair budget	бюджет на Ремонт Фабрики
+from our superintendant.	у нашего директора.
+The machine which	Машина, которую
+you are supposed to	тебе нужно
+inspect right now	осмотреть сейчас, —
+is a large conveyor.	большой конвейер.
+Remember that we	Помни, что у нас
+also have a small sized	есть и малый
+conveyor, so make sure	конвейер, так что убедись,
+that you examine the	что осматриваешь
+larger one, alright?	большой, ладно?
+This is	Это
+worse than	хуже, чем
+I imagined...	я представлял...
+We've got to start	Нам нужно как можно скорее
+repairs as soon as we	начать ремонт! Надеюсь,
+can! Hopefully, we can	мы успеем
+resolve this before any	решить это до
+serious problems happen...	серьёзных проблем...
+thing that you need to	вещь, которую тебе нужно
+inspect is a ^FF0000large converyor^000000.	осмотреть, — ^FF0000большой конвейер^000000.
+It's similar to the one you	Он похож на тот, что ты
+inspected before, but it's	осматривал раньше, но
+bigger and more powerful.	больше и мощнее.
+We have only one of these	У нас лишь одна такая
+machines and it's usually	машина, и её обычно
+moved around a lot since	часто переносят, потому что
+a lot of people in the factory	ею пользуется много людей
+use it. I really don't know	на фабрике. Я правда не знаю,
+where it could be now.	где она может быть сейчас.
+Still, I'm sure that	Но я уверен, что
+it's inside the building,	она внутри здания,
+so you should be able to	так что ты должен суметь
+find it. I hope you can inspect	её найти. Надеюсь, ты скоро
+that conveyor for me soon.	осмотришь для меня тот конвейер.
+This time, you need	В этот раз тебе нужно
+to inspect an outdoor	осмотреть наружную
+pipe that is located far	трубу, которая расположена далеко
+outside of the factory.	за пределами фабрики.
+Since there aren't any	Поскольку других
+other machines in that	машин в той
+area, that pipe shouldn't	местности нет, ту трубу не должно быть
+I'm suprised to hear	Я удивлён это
+that. ^333333*Sigh*^000000 There's just	слышать. ^333333*Вздыхает*^000000 Просто
+too many things that need	столько всего нужно
+fixing. This is terrible...	чинить. Это ужасно...
+Well, let me worry	Что ж, пока что дай я сам
+about that for now. Please	об этом побеспокоюсь. Пожалуйста,
+focus on continuing to inspect	продолжай осматривать
+some of the other machines.	другие машины.
+Now, there's a pipe inside	Теперь есть труба внутри
+this factory that I want you	этой фабрики, которую я хочу, чтобы ты
+to look at. Many of our pipes	осмотрел. Многие наши трубы
+aren't in the best condition,	не в лучшем состоянии,
+but this particular one might	но эта, возможно,
+be severely damaged.	серьёзно повреждена.
+Now, the pipe I want	Итак, труба, которую я хочу,
+you to inspect is located	чтобы ты осмотрел, расположена
+near those large caultrons	возле тех больших котлов
+of molten metal. You should	с расплавленным металлом. Ты должен
+be able to find it pretty easily.	довольно легко её найти.
+Thanks again	Ещё раз спасибо
+for your help,	за помощь,
+I want you to inspect	В этот раз я хочу, чтобы ты осмотрел
+this time is a small	малый
+sized conveyor.	конвейер.
+Be sure that you	Убедись, что
+inspect the small	осматриваешь малый,
+one, since we also	потому что у нас
+have a large conveyor	на фабрике есть и
+in the factory as well.	большой конвейер.
+It's most likely that	Скорее всего,
+there was a short	произошло короткое
+circuit and most	замыкание, и большинство
+of the internal devices	внутренних устройств
+were burnt out...	сгорело...
+Thanks for checking	Спасибо, что проверил
+that out for me. Now,	это для меня. Теперь
+the next machine I need	следующая машина, которую тебе нужно
+you to inspect is different	осмотреть, отличается
+than the others I've had	от других, которые я просил
+you examine.	тебя осмотреть.
+It's a mechanical	Это механическая
+hand that transports	рука, переносящая
+small objects. We didn't	мелкие предметы. Мы
+really give it a name, but	так и не дали ей названия, но
+you should be able to find it.	ты должен суметь её найти.
+Recently, it seems	В последнее время, похоже,
+that there have been	возникали
+problems in operating	проблемы в работе
+that machine. If something's	этой машины. Если что-то
+broken, we need to know	сломалось, нам нужно знать
+and fix it right away.	и немедленно починить.
+I'd like you to inspect	Я хотел бы, чтобы ты осмотрел
+the control panel. It's	пульт управления. Он
+fairly large and can be	довольно большой и
+found in the middle of the	стоит посреди
+factory. You shouldn't have	фабрики. Тебе не должно быть
+too much trouble finding it.	слишком трудно его найти.
+This is worse	Это хуже,
+than I expected. But	чем я ожидал. Но
+it's good that we know	хорошо, что мы знаем
+about these problems	об этих проблемах
+Don't you worry,	Не волнуйся,
+we'll take care of	мы об этом
+this. In the meantime,	позаботимся. А тем временем
+the next machine for me.	следующую машину для меня.
+I want you to check	Я хочу, чтобы ты проверил
+a ^FF0000control panel^000000. It's the	^FF0000пульт управления^000000. Он такой
+same kind as the one	же, как тот,
+you just inspected, but	что ты только что осмотрел, но
+bigger in size.	больше.
+It's located in the	Он стоит
+middle of the factory,	посреди фабрики,
+so you should be able	так что ты должен суметь
+to find it. It may be in bad	его найти. Он может быть в плохом
+condition, even though it's	состоянии, хотя
+operating fine for now...	пока что работает хорошо...
+We need to ensure that	Нам нужно убедиться, что
+it's stable, reliable and	он стабилен, надёжен и
+doesn't pose a threat to	не угрожает
+our workforce. Thanks	нашим работникам. Ещё раз
+again, adventurer.	спасибо, искатель приключений.
+You need to inspect	Тебе нужно осмотреть
+an automatic pressure	автоматический регулятор
+governor. It looks fine,	давления. Он кажется исправным,
+but sometimes it makes	но иногда издаёт
+strange noises.	странные звуки.
+It probably will	Наверное, будет
+be a good idea to	хорошо в этот раз
+check that machine	проверить ту машину
+more carefully this	тщательнее, на
+time, just in case.	всякий случай.
+for helping us,	за помощь нам,
+Huh, I see.	А, понятно.
+We must do something	Нам нужно что-то с этим сделать
+about that as soon as	как можно скорее. А теперь дай
+we can. Now, let me tell	скажу тебе, что
+you what to check next.	проверить дальше.
+There are 3 automatic	Есть 3 автоматических
+pressure governors which	регулятора давления, которые
+hammer the bent iron plates	бьют сверху по погнутым железным листам,
+from above to flatten them. It	чтобы их выровнять. Похоже,
+seems that one of them may	с одним из них может быть
+have some kind of problem.	какая-то проблема.
+Please inspect the ^FF0000automatic pressure governors^000000. Even if the	Пожалуйста, осмотри ^FF0000автоматические регуляторы давления^000000. Даже если
+problem seems small, please	проблема кажется мелкой, пожалуйста,
+report it to me. I know it might seem fine now, but I want to prevent an accident if I can.	докладывай мне. Знаю, сейчас может казаться, что всё в порядке, но я хочу предотвратить аварию, если смогу.
+If you would,	Если можно,
+please inspect the	пожалуйста, осмотри
+2nd control panel that	2-й пульт управления, который,
+seems to have been	похоже, уже какое-то время
+broken for a while...	сломан...
+Ah, you must be a visitor.	А, ты, наверное, посетитель.
+I'm Zelmeto Abellov, the	Я Зельмето Абеллов,
+field overseer. Have you	начальник цеха. Ты
+been in this facility before?	бывал на этом предприятии раньше?
+This factory plays an	Эта фабрика играет
+important role in our city	важную роль в нашем городе
+and generates a lot of income.	и приносит большой доход.
+However, our employees suffer	Однако наши работники страдают
+from a poor work environment.	от плохих условий труда.
+Our superintendant makes a lot	Наш директор зарабатывает кучу
+of money and seems content with	денег и, похоже, доволен
+the current situation. However, the rest of the workforce doesn't enjoy all of the benefits he receives...	нынешним положением дел. Однако остальные работники не имеют всех тех благ, что есть у него...
+Many people have already	Многие люди уже
+quit and there are only a few	уволились, и лишь несколько
+people who continue to work	людей всё ещё работают
+here. So now we're understaffed	здесь. Так что теперь нам не хватает людей,
+and I'm in quite a bind...	и я в затруднительном положении...
+There are some urgent	Есть несколько срочных
+tasks I need done, but	задач, которые нужно выполнить, но
+there's no way for me	я никак не могу
+to recruit new workers.	нанять новых работников.
+Ah, I'm sorry, I've spoken too	А, прости, я наговорил
+freely about my own problems...	откровенно о своих проблемах...
+You're understaffed?	Вам не хватает людей?
+Yes, we are!	Да, не хватает!
+people to inspect the	людей, чтобы осматривать
+factory machines and	машины фабрики и
+determine what kinds	определять, какие у нас
+of problems we have.	проблемы.
+It's a time consuming	Это отнимает много времени,
+task I'd rather do on my	и я предпочёл бы делать это
+own. However, between that	сам. Но между этим
+and managing the workforce,	и управлением работниками
+I don't have enough time...	мне не хватает времени...
+Keep up the good job.	Так держать.
+You can help me?	Ты можешь мне помочь?
+I know something like	Знаю, просить о
+this is too much to ask,	таком — слишком,
+but I'll accept any help	но я приму любую помощь,
+anyone offers me. I'm	которую мне предложат. Я
+that desperate.	в таком отчаянии.
+Alright, I'll have you	Ладно, я поручу тебе
+inspect the machines	осмотреть машины
+in the factory one by one.	на фабрике одну за другой.
+It's imperative that we know	Нам непременно нужно знать,
+what needs to be repaired	что нужно ремонтировать,
+and what's working fine.	а что работает хорошо.
+First, find the ^FF00002nd control	Сначала найди ^FF00002-й пульт
+panel^000000 and determine its	управления^000000 и определи его
+status. I'm fairly certain that	состояние. Я почти уверен, что
+it broke a long time ago, but	он сломался давно, но
+it wouldn't hurt to make sure.	проверить не помешает.
+You should find it easily.	Ты должен легко его найти.
+When you finish your	Когда закончишь
+inspection, report back	осмотр, доложи
+to me so I can tell you	мне, чтобы я сказал,
+which machine to check	какую машину проверить
+next. Thanks again for	дальше. Ещё раз спасибо, что
+offering to help.	предложил помощь.
+Well, it's a living.	Что ж, на хлеб зарабатывать надо.
+^333333*Sigh*^000000 I can put up with	^333333*Вздыхает*^000000 Я могу это
+this, but I hope the higher	терпеть, но надеюсь, что начальство
+ups will consider improving	подумает об улучшении
+the work environment here...	условий труда здесь...
+your kindness.	твою доброту.
+And please don't	И, пожалуйста, никому
+let anyone know about	не рассказывай
+anything I just told you.	то, что я тебе только что сказал.
+^3355FFIt's the 2nd control panel	^3355FFЭто 2-й пульт управления,
+Zelmeto asked you to inspect.	который Зельмето просил тебя осмотреть.
+It looks totally broken: screws	Он выглядит полностью сломанным: винтов
+are missing, and the iron cover	не хватает, а железная крышка
+has been bent open, revealing	отогнута, и видна
+a tangled mess of wires inside.^000000	запутанная куча проводов внутри.^000000
+^3355FFAt first glance, this	^3355FFНа первый взгляд этот
+pressure governor looks	регулятор давления кажется
+perfectly fine. But after you	вполне исправным. Но
+check it more carefully, you	присмотревшись внимательнее, ты
+find that it's making strange	замечаешь, что он издаёт странный
+grinding noises and a few of	скрежет, а несколько
+the surface screws are loose.	внешних винтов расшатались.
+^3355FFThe main control panel	^3355FFГлавный пульт управления
+doesn't look like it has	не похож на
+any problems. But after	неисправный. Но
+tapping on its surface,	постучав по нему,
+you hear a disheartening	ты слышишь удручающий
+hollow sound. It looks like	пустой звук. Похоже,
+it's missing some parts...^000000	в нём не хватает деталей...^000000
+^3355FFThe conveyor's movements	^3355FFКонвейер двигается
+look jittery and clumsy. The	дёргано и неуклюже.
+mechanical arm also doesn't	Механическая рука тоже не кажется
+look powerful enough to bear	достаточно сильной, чтобы выдержать
+the loads that it's carrying. The screws in the conveyor look	грузы, которые несёт. Винты конвейера
+loose and rusted over.^000000	расшатаны и заржавели.^000000
+^3355FFThe inspection of this	^3355FFОсмотр этой
+pipe didn't take very long.	трубы длился недолго.
+It's bloated and worn out	Она раздута и изношена
+from long durations of 	от долгих
+being overloaded with	перегрузок
+pressure. It's a wonder	давлением. Удивительно, что
+it hasn't exploded yet.	она до сих пор не взорвалась.
+^3355FFThis conveyor seems	^3355FFЭтот конвейер, похоже,
+to have similar problems	имеет те же проблемы,
+as its smaller version. Its	что и меньший. Его
+movements are awkward,	движения неуклюжие,
+erratic and weak, and almost	хаотичные и слабые, и почти
+all of its screws are rusted.^000000	все винты заржавели.^000000
+[Test1]	[Тест1]
+Boo~ya.	Бу~я.
+to cancel~?	отменить~?
+The current value	Текущее значение
+of the global variable	глобальной переменной
+for the Factory Quest	для Квеста Фабрики
+You wanna change?	Хочешь изменить?
+Invade	Вторгнуться
+It's been	Значение
+changed to ''0.''	изменено на «0».
+[Test2]	[Тест2]
+changed to ''10.''	изменено на «10».
+That is	Это
+sooo wrong!	та-а-ак неправильно!
+[Buender Hikeman]	[Буендер Хайкман]
+......You...	......Ты...
+......Stop it...	......Прекрати...
+...You ^FF0000bastard^000000!	...Ты, ^FF0000мерзавец^000000!
+RaaaaAAAARGHHH!!	Р-Р-Р-А-А-А-А-А-А!!
+^3355FFThe old man seems	^3355FFСтарика, похоже,
+slightly irked at seeing	немного раздражает твой вид.
+you. Unfortunately, his	К сожалению, его
+screaming and rambling	крики и бормотание
+is totally incoherent.^000000	совсем бессвязны.^000000
+It ^FF0000IS^000000 you!	Это ^FF0000ТЫ^000000!
+You're responsible!	Ты виноват!
+You've taken everything	Ты отнял у меня
+away from me!!	всё!!
+'What are you talking about?'	«О чём вы говорите?»
+Ignore Him.	Не обращать на него внимания.
+How dare you...	Как ты смеешь...
+How dare you treat 	Как ты смеешь так обращаться
+after destroying all the	после того, как уничтожил всё
+happiness in my life!	счастье моей жизни!
+Damn you...	Будь ты проклят...
+How can you have	Как тебе хватает
+the audacity to pretend	наглости делать вид,
+as if nothing happened?!	будто ничего не случилось?!
+^333333*C-cough Cough...*^000000	^333333*Кх-кхе-кхе...*^000000
+W...wait!	П...погоди!
+I said wait!	Я сказал, погоди!
+^333333*Cough!*^000000	^333333*Кхе!*^000000
+Are you so evil to	Неужели ты так зол, чтобы
+just shallowly forget	просто легкомысленно забыть,
+what you've done to our	что сделал с нашими
+lives? Did you already	жизнями? Ты уже
+forget what you did	забыл, что натворил
+here in Einbech?!	здесь, в Einbech?!
+It was such a long	Это было так давно,
+time ago, but I'll never	но я никогда не
+forget. This town was	забуду. Этот городок был
+small, but full of folk	маленьким, но полным людей
+with warm hearts...	с тёплыми сердцами...
+Me, Khartophe, Anuto,	Я, Картоф, Ануто,
+Maskharundt... All of	Масхарундт... Все
+us were friends hired	мы были друзьями, которых нанял
+by that big businessman	тот крупный делец,
+to dig up ores in the mine.	чтобы добывать руду в шахте.
+And then there	А потом
+was you! All of us	был ты! Все мы
+put together made the	вместе были
+greatest mining team!	лучшей командой шахтёров!
+That was, until, we	Пока мы
+discovered ^FF0000it^000000.	не нашли ^FF0000это^000000.
+The mysterious ore	Загадочную руду,
+that dazzled with a	которая ослепляла
+magnificent light.	великолепным сиянием.
+But we should have known	Но нам следовало знать,
+that the ^3131FFUngoliant^000000 would	что ^3131FFUngoliant^000000 будет
+be around that ore. We	возле той руды. Нам
+should have realized	следовало осознать
+the danger...	опасность...
+We reported our findings	Мы доложили о находке
+to our employer, and then	нашему нанимателю, и тогда
+the ore just disappeared. He	руда просто исчезла. Он,
+must have sent it somewhere,	наверное, куда-то её отправил,
+it was none of our business.	это было не наше дело.
+Then life was back	Потом жизнь ненадолго
+to normal for a while.	вернулась в привычное русло.
+But one day you yelled	Но однажды ты крикнул
+to us that you had found	нам, что нашёл
+another special, mysterious	ещё одну особую, загадочную
+ore in the mines.	руду в шахте.
+But when we came	Но когда мы подошли
+over to check the hole	проверить яму,
+you dug up, you know	которую ты выкопал, знаешь,
+what we found...?!	что мы нашли...?!
+Ungoliant?	Ungoliant?
+A mysterious ore, right?	Загадочную руду, да?
+what happened? What	что случилось? Что
+you did to us at that time?!	ты сделал с нами тогда?!
+There was nothing	В яме ничего
+inside the hole!	не было!
+Then you pointed to	Тогда ты указал на
+the wall behind us and	стену позади нас и
+screamed that Ungoliant	закричал, что приближается
+was coming! In our panic	Ungoliant! В панике
+we started to dig our way out!	мы начали прокапывать себе выход!
+I remember that the expression on your face seemed so strange. I had thought you looked sad, but now I'm sure you were consumed by greed! We trusted you and you betrayed us! ^FFFFFFspace^000000	Помню, выражение твоего лица казалось таким странным. Я думал, что ты грустишь, но теперь я уверен, что тебя поглотила жадность! Мы тебе доверяли, а ты нас предал! ^FFFFFFspace^000000
+When we finally smashed	Когда мы наконец разбили
+down that last wall, everything	ту последнюю стену, всё
+starting to fall around us. We	начало рушиться вокруг нас. Только мы
+were the only two to survive	двое выжили
+that tunnel collapse.	при том обвале.
+Then I learned...	Тогда я узнал...
+You planned it all along.	Ты всё это спланировал.
+Bastard!	Мерзавец!
+I'm sick of	Мне надоела
+your lies!	твоя ложь!
+I'm not who you think!	Я не тот, за кого вы меня принимаете!
+How did you survive the accident?	Как вы выжили в аварии?
+Ha...!	Ха...!
+I'd so easily	Разве я так легко
+forget the face	забуду лицо
+of the person who	человека, который
+shattered my life?!	разрушил мою жизнь?!
+When I came to,	Когда я очнулся,
+I was lying on my	я лежал на
+stomach in the ruins	животе в руинах
+of that dark tunnel.	того тёмного тоннеля.
+And I found...	И я нашёл...
+You know what I found.	Ты знаешь, что я нашёл.
+The corpses of my friends!	Тела моих друзей!
+Khartophe, Anuto, Maskharundt!	Картоф, Ануто, Масхарундт!
+Great men and my best friends.	Великие люди и мои лучшие друзья.
+But where were you?!	А где был ты?!
+Your body was nowhere	Твоего тела нигде
+to be found. I searched	не было. Я обыскал
+the tunnel and finally	тоннель и в итоге
+climbed outside where	выбрался наружу, где
+I was found unconscious.	меня нашли без сознания.
+I was so stupid.	Я был таким глупцом.
+It was because of	Это всё из-за
+that ore! You killed our	той руды! Ты убил наших
+friends and destroyed	друзей и разрушил
+my life for that thing!	мою жизнь ради неё!
+And now...	А теперь...
+You come out of	Ты выходишь из
+hiding and show up.	укрытия и появляешься.
+What do you want of	Чего ты от меня
+me? What more can	хочешь? Что ещё ты можешь
+you possibly take away?!	у меня забрать?!
+I'm not who you think I am!	Я не тот, за кого вы меня принимаете!
+I'd like to apologize.	Я хотел бы извиниться.
+Quit lying!	Хватит врать!
+You've stirred up	Ты разбередил
+my hatred by showing	мою ненависть,
+up again! I've never	снова появившись! Я никогда
+forgotten that day!	не забывал того дня!
+Ha ha...	Ха-ха...
+Apologize?	Извиниться?
+The harm is	Вред
+already done...	уже нанесён...
+It's too late	Теперь для тебя
+for you now. For	слишком поздно. Ради
+the sake of my friends,	моих друзей
+I'll have my vengeance!	я отомщу!
+Prepare to die!	Готовься к смерти!
+^3131FFShinokas^000000!!!!	^3131FFШинокас^000000!!!!
+^333333*Cough! Cough!*^000000	^333333*Кхе! Кхе!*^000000
+Noooo! N-not now...	Не-е-ет! Н-не сейчас...
+I better	Лучше мне
+get away	уйти от
+from him!	него!
+^3355FFYou ran away from Hikeman	^3355FFТы убежал от Хайкмана,
+as he collapsed on the ground.	когда тот упал на землю.
+It wouldn't be a good idea to	Не стоит больше
+provoke the old man anymore,	провоцировать старика,
+intentionally or not.^000000	нарочно или нет.^000000
+^3355FFIt'd be best	^3355FFЛучше пока
+to avoid aggravating	не раздражать
+the old man for now.^000000	старика.^000000
+^3355FFHikeman is dozing	^3355FFХайкман дремлет
+off in his chair. Judging	в кресле. Судя
+from the look of discomfort	по страдальческому выражению
+on his face, he seems to be	лица, ему, похоже,
+having a nightmare.	снится кошмар.
+Come back for	Вернулся за
+your beating,	своей взбучкой,
+eh, Shinokas?!	а, Шинокас?!
+Look...!	Послушайте...!
+I'm not Shinokas,	Я не Шинокас,
+okay? How can you	ясно? Как можно
+forget what he looks	забыть, как он выглядит
+like or how old he is?	или сколько ему лет?
+I'm way younger!	Я намного моложе!
+Uhhhh......	Э-э-э......
+I'm a cute girl!	Я милая девушка!
+Shinokas is male	Шинокас — мужчина,
+and kind of...	и к тому же...
+IMPOSSIBLE!	НЕВОЗМОЖНО!
+It seems...	Похоже...
+I've made a	я совершил
+huge mistake.	огромную ошибку.
+Ever since the accident, people have said that I haven't been the same. Maybe they're right.	С тех пор как случилась авария, люди говорят, что я уже не тот. Может, они правы.
+I keep making the same	Я постоянно совершаю те же
+mistakes, so maybe they're	ошибки, так что, может, они
+right about me getting senile.	и правы, что я выжил из ума.
+Did you come just to clear	Ты пришёл лишь, чтобы прояснить
+up this misunderstanding?	это недоразумение?
+Actually...	На самом деле...
+Tell Hikeman about Shinokas's death.	Рассказать Хайкману о смерти Шинокаса.
+Don't notify Hikeman.	Не сообщать Хайкману.
+Shinokas died	Шинокас умер
+a while ago in	некоторое время назад в
+Einbroch.	Einbroch.
+Shinokas was killed by	Шинокаса убили
+some men. He thinks they	какие-то люди. Он считал, что это
+may have been the ones	могли быть те, кто
+who hired you guys. In the	нанял вас. В итоге
+end, he was betrayed too...	его тоже предали...
+Shinokas may have	Шинокас, возможно,
+gotten some money,	и получил деньги,
+but he spent the rest	но остаток жизни
+of his life in hiding,	провёл, скрываясь,
