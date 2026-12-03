@@ -51371,3 +51371,603 @@ Our weapon and armor budget is always gone after Takuyaka visits a buffet... Why
 [Nysurea]	[Нісурея]
 Hm? I'm surprised that someone around here is still alive.	Гм? Дивно, що тут хтось іще живий.
 I'm beginning to think all my comrades have been killed by the monsters here...	Я вже починаю думати, що всіх моїх товаришів повбивали тутешні монстри...
+Having a	Тобі
+tough time?	важко?
+Even though you're pretty strong, sooner or later you might need a reprieve. I can send you back to Alberta right now if you want.	Хоч ти й досить сильний, рано чи пізно тобі може знадобитися перепочинок. Якщо хочеш, я можу відправити тебе назад до Alberta просто зараз.
+Yes, Help me.	Так, допоможи мені.
+Okay then, let me activate this teleport thingee donated to us by Kafra Corporation...	Гаразд, зараз увімкну цю телепортувальну штуковину, яку нам подарувала Kafra Corporation...
+Ah, that's the spirit! You should be careful though. And if you see any other of my comrades, let them know I'm here, would you?	А, оце дух! Але будь обережний. І якщо побачиш когось іще з моїх товаришів, скажи їм, що я тут, гаразд?
+Well, good luck!	Що ж, щасти!
+You look lost! If you stick around here, well, the monsters will probably get the best of you sooner or later.	Ти здаєшся загубленим! Якщо залишишся тут, ну, монстри рано чи пізно тебе здолають.
+[Nyusurea]	[Нісурея]
+You'll need it!	Вона тобі знадобиться!
+You look calm and collected. If all our soldiers were as strong as you, we probably would not have been scattered.	Ти здаєшся спокійним і зібраним. Якби всі наші солдати були такі сильні, як ти, нас би, мабуть, не розкидало.
+I have dreams of becoming a great knight, but since our 'leader' is all plump and no brains, we're stuck in this predicament.	Я мрію стати великим лицарем, але оскільки наш «командир» самий жир і жодних мізків, ми застрягли в цій халепі.
+Anyway, be careful in this third level of Turtle Island. A lot of our men were annihilated when they went to explore the East and North sides, so be careful!	Хай там як, будь обережний на цьому третьому рівні Turtle Island. Багато наших людей загинуло, коли пішли досліджувати Східний і Північний боки, тож обережно!
+[Iromo]	[Іромо]
+But... this world is...	Але... цей світ...
+What a big world... Not just humans...	Який великий світ... Не лише люди...
+Other lifeforms just like us...	Інші форми життя, такі як ми...
+Where could they be?...	Де ж вони можуть бути?...
+...Their lives.. and...	...Їхні життя.. і...
+Their kingdom... and land...	Їхнє королівство... і земля...
+Where could they be...	Де ж вони можуть бути...
+If they exist, that'd be great...	Якщо вони існують, було б чудово...
+No... they must exist...	Ні... вони мають існувати...
+I wish one day... one day I can go there...	Хотів би я колись... колись туди потрапити...
+If it's too painful...	Якщо це надто боляче...
+It's better if I don't...	Краще я не буду...
+-Silent pause-	-Мовчазна пауза-
+-And tells him of the journeys-	-І розповідаєш йому про мандри-
+-Adventures, joy, sorrow, and loss-	-Пригоди, радість, смуток і втрати-
+-One by one to the boy-	-Одне за одним хлопчикові-
+-Fighting monsters, and winning-	-Бої з монстрами й перемоги-
+-Coming across many people, and-	-Зустрічі з багатьма людьми й-
+-leaving them, and tells of many other things-	-розлуки з ними, і розповідаєш багато іншого-
+-As much as possible, to the boy.-	-Якомога більше, хлопчикові.-
+-Much has happened, and-	-Багато чого сталося, і-
+-There were many dangers, but in the end-	-Було багато небезпек, але зрештою-
+-Happy things outweighs the bad,-	-Щасливого більше, ніж поганого,-
+-What I have received is more than what I have lost.-	-Отримав я більше, ніж утратив.-
+-I try hard to convey this message to Iromo.-	-Я щосили намагаюся донести це до Іромо.-
+...So in the end...	...Отже, зрештою...
+You just want me... to go outside...	Ти просто хочеш... щоб я вийшов назовні...
+Am I right...	Правда ж...
+It's true, you'll get more than you pay.	Це правда, отримаєш більше, ніж віддаси.
+...But now... I am not going outside.	...Але зараз... я не вийду.
+I am still afraid...	Мені досі страшно...
+Even if I don't go out right now,	Хоч я й не вийду просто зараз,
+I will still... make an effort to do so.	я все ж... постараюся це зробити.
+One day, I will surely become...	Колись я неодмінно стану...
+..An adventurer... and do many, many things.	..Шукачем пригод... і зроблю багато-багато всього.
+The world is big, there are many things...	Світ великий, там багато всього...
+I have not seen yet. Yes... I want to...	чого я ще не бачив. Так... Я хочу...
+...see them all.	...побачити все.
+To go on an adventure with my friends,	Вирушити в пригоду з друзями,
+I would still rather stay here.	Я все ж краще залишуся тут.
+I would still rather stay here quietly and safely.	Я все ж краще залишуся тут тихо й безпечно.
+Alright...go away. I know...	Гаразд...іди. Я знаю...
+I know what you want to say...what an annoyance...	Я знаю, що ти хочеш сказати...як набридливо...
+-You don't give up, and continue to-	-Ти не здаєшся й продовжуєш-
+-tell of the stories-	-розповідати історії,-
+-shared with friends.-	-пережиті з друзями.-
+-You tell of the truth.-	-Ти розповідаєш правду.-
+-Someone met long ago,-	-Хтось, кого зустрів давно,-
+-Suddenly leaves,-	-Раптом іде,-
+-and finally reunited, but-	-і нарешті ви знову разом, але-
+-because of the cruel fate-	-через жорстоку долю-
+-he dies in this tragedy.-	-він гине в цій трагедії.-
+-In the end, it's all a tragedy...-	-Зрештою, це все трагедія...-
+-But you emphasize -	-Але ти наголошуєш-
+-Even though the ending is tragic,-	-Хоч кінець і трагічний,-
+-A beautiful friendship-	-Прекрасна дружба-
+-Will not disappear because of that.-	-Через це не зникне.-
+...Thank you for telling me...	...Дякую, що розповів...
+They are great friends...	Вони чудові друзі...
+...And? ...What do you...	...І? ...Що ти...
+Want to say to me this time...	Хочеш мені сказати цього разу...
+You've told me many stories...	Ти розповів мені багато історій...
+...How about one of your own?	...А як щодо твоєї власної?
+Friendship cannot be forgotten.	Дружбу не можна забути.
+To have that kind of friends and that kind of friendship...	Мати таких друзів і таку дружбу...
+You need to get out of your house and see the world.	Тобі треба вийти з дому й побачити світ.
+Though you changed a story... but...	Хоч ти й змінив історію... але...
+You're still talking about this...	Ти все одно про це...
+To be honest, the other kids miss you.	Чесно кажучи, інші діти за тобою сумують.
+...Him? ...Miss me? That's...	...Він? ...Сумує за мною? Це...
+Something from a long time ago...	Щось давно минуле...
+There are many things you don't know yet.	Є багато того, чого ти ще не знаєш.
+Don't you think it's a waste to stay home?	Хіба не шкода сидіти вдома?
+In order to find safety, you would give up fun adventures?	Заради безпеки ти відмовишся від веселих пригод?
+That's too bad. Change is a very fun thing.	Шкода. Зміни — це дуже весело.
+...Change...	...Зміни...
+Is fun...?	Це весело...?
+Outside this city and this kingdom, there is a bigger world.	За межами цього міста й цього королівства є більший світ.
+Since it's so big, there are many fun things.	Оскільки він такий великий, там багато цікавого.
+Really...? Other than Alberta, and Rune-Midgarts...?	Справді...? Крім Alberta й Rune-Midgarts...?
+There are other places...?	Є й інші місця...?
+But... there will also be many troubles...	Але... там буде й багато негараздів...
+Isn't that true... I can't relax...	Хіба ні... Я не зможу розслабитися...
+I... don't like those...	Я... такого не люблю...
+Alright... go away. I know...	Гаразд... іди. Я знаю...
+I know what you want to say... what an annoyance...	Я знаю, що ти хочеш сказати... як набридливо...
+...You really are annoying...	...Ти справді набридливий...
+What exactly do you want from me...?	Чого саме ти від мене хочеш...?
+A long time ago... I had a friend just like you.	Колись давно... у мене був друг, зовсім як ти.
+I met him when I went out to play...	Я зустрів його, коли вийшов погратися...
+He must've forgotten all about me...	Він, мабуть, геть про мене забув...
+Nevermind... it's not unexpected...	Байдуже... це не дивно...
+...What... Right now, I...	...Що... Зараз я...
+I don't want to... hear anything...	Я не хочу... нічого чути...
+Go away...	Іди...
+...What is it... this time...?	...Що... цього разу...?
+A story about a pair of siblings.	Історія про брата й брата.
+-Tell him about Kazien and Lyozien.-	-Розкажи йому про Казієна й Ліозієна.-
+-Because of ill fate,-	-Через лиху долю-
+-They were born to do illegal tasks-	-Вони народилися, щоб виконувати незаконні справи-
+-But the innocent Lyozien-	-Але невинний Ліозієн-
+-Trusted his brother...-	-Довіряв своєму братові...-
+-And even though Kazien has become-	-І хоч Казієн став-
+-a criminal, but as an older brother-	-злочинцем, але як старший брат-
+-He hopes to take good care of his younger brother.-	-Він сподівається добре дбати про молодшого брата.-
+-This is a story from far away,-	-Це історія з далеких країв,-
+-But because you have seen it with your own eyes,-	-Але оскільки ти бачив її на власні очі,-
+-You can clearly express-	-Ти можеш ясно передати-
+-Your feelings.-	-Свої почуття.-
+-This story must be able to-	-Ця історія неодмінно-
+-Stir up the interest of-	-Розбудить цікавість-
+-Iromo, who has always wanted a brother.-	-Іромо, який завжди хотів мати брата.-
+I see...They were great siblings...	Зрозуміло...Вони були чудові брати...
+Tragic...but also beautiful.	Трагічно...але й прекрасно.
+If only...I can be the protagonist...	Якби ж...я міг бути героєм...
+..in such a story...	..такої історії...
+...But...I'm an only child...	...Але...я єдина дитина...
+...So there's nothing I can do...	...Тож нічого не вдієш...
+You don't need to be related by blood to be brothers.	Щоб бути братами, не обов'язково бути рідними по крові.
+You can find make of these brothers outside.	Таких братів можна знайти надворі.
+...Outside?...	...Надворі?...
+But if you stay at home, nothing will change.	Але якщо сидіти вдома, нічого не зміниться.
+...What... So it's all my fault...	...Що... Отже, це все моя вина...
+What you want to say...	Те, що ти хочеш сказати...
+...is always the same...	...завжди однакове...
+Get out... I'm not in the mood...	Іди геть... Я не в настрої...
+...I'm not in a good mood, get out...	...Я не в гуморі, іди геть...
+You never give up, don't you?	Ти ніколи не здаєшся, так?
+What are you trying to say?	Що ти намагаєшся сказати?
+It is frustrating. But...	Це прикро. Але...
+Why do you care about me so much?	Чому ти так за мене переймаєшся?
+Really, its not that bad...	Правда, не все так погано...
+I wish I could have a sister like you.	Хотів би я мати таку сестру, як ти.
+I wish I could have a brother like you.	Хотів би я мати такого брата, як ти.
+Do you have any stories about siblings?	У тебе є історії про братів і сестер?
+What? Anything to say?	Що? Маєш що сказати?
+Seriously!	Серйозно!
+Just leave me alone.	Просто дай мені спокій.
+Thank you for caring...	Дякую за турботу...
+But that is ok...No thanks...	Але не треба...Ні, дякую...
+Oh, you made the furious cat	О, ти прогнав лютого кота
+go away from the village?	із села?
+...Oh, you did..Thanks!	...О, прогнав..Дякую!
+But, I am still scared of	Але я досі боюся
+being outside.	бути надворі.
+I would rather stay at home.	Я краще посиджу вдома.
+Thank you for being helpful.	Дякую, що допомагаєш.
+But, no thanks.	Але ні, дякую.
+If I go out, I will see the scary cat.	Якщо я вийду, то побачу страшного кота.
+He will bite me..and	Він мене вкусить..і
+scratch me again.	знову подряпає.
+I should stay at home.	Мені краще сидіти вдома.
+...Huh? This smell...	...Га? Цей запах...
+This is the one I like the most.	Це те, що я люблю найбільше.
+Ha Ha!	Ха-ха!
+But..my mom is beside me.	Але..мама поруч.
+(Wink, Wink)	(Підморг, підморг)
+...Thanks! I need to hide this.	...Дякую! Мені треба це сховати.
+Anyway, thank you!	Хай там як, дякую!
+It smells so good.	Так смачно пахне.
+Huh?? If I go out,	Га?? Якщо я вийду,
+then can I get these things?	то зможу отримати ці речі?
+But... I'm scared...	Але... Мені страшно...
+I am scared. If I go out...	Мені страшно. Якщо я вийду...
+No, I don't want to get hurt again.	Ні, я не хочу знову постраждати.
+Again?	Знову?
+...there is a weird cat that can walk on two feet.	...є дивний кіт, що ходить на двох лапах.
+I like cats so I approached him.	Я люблю котів, тож підійшов до нього.
+Then suddenly he scratched and bit me.	А він раптом подряпав і вкусив мене.
+I don't want to see the cat again.	Я не хочу знову бачити того кота.
+If I go out, I will see him. It is scary.	Якщо я вийду, то побачу його. Це страшно.
+... I don't like being outside of the village.	... Я не люблю бувати за межами села.
+Being inside of the house is the best.	Найкраще — сидіти вдома.
+Mother told me that	Мама казала, що
+I should go out and play	мені треба виходити гратися
+with friends. But I don't	з друзями. Але я не
+want to go out with them.	хочу з ними гуляти.
+It is little bit inconvenient that	Трохи незручно, що
+I can't get delicious food	я не можу дістати смачної їжі,
+that grows outside of the village.	що росте за межами села.
+I can stand it.	Я це витримаю.
+But, I can have other food	Але я можу їсти іншу їжу
+instead of the outside food.	замість тієї, що надворі.
+That way I don't have to go out.	Так мені не доведеться виходити.
+I like my house and my room.	Я люблю свій дім і свою кімнату.
+I don't want to go out.	Я не хочу виходити.
+[Mother]	[Мама]
+Thank you for helping my son.	Дякую, що допомагаєте моєму синові.
+But I think we can't do anything	Але, думаю, ми вже нічого не можемо
+about him anymore.	з ним вдіяти.
+Iromo was really active and	Іромо був дуже активним і
+curious about the world.	допитливим до світу.
+He wanted to see all the	Він хотів побачити всі
+sights of the world.	дива світу.
+But look at him now.	А погляньте на нього тепер.
+He doesn't go out anymore.	Він більше не виходить.
+He is just stuck inside of his room.	Просто сидить у своїй кімнаті.
+He became a timid person.	Він став боязким.
+If he has an argument with me,	Якщо ми посваримося,
+he doesn't talk to me for a week.	він тиждень зі мною не розмовляє.
+You might have	Можливо, ви змусите
+Iromo to talk to you.	Іромо з вами поговорити.
+Oh, I remember	О, я пригадую,
+what happened last time...	що сталося минулого разу...
+One day, Iromo came home	Одного дня Іромо прийшов додому
+with tears in his eyes	зі сльозами на очах
+And he seemed hurt.	І, здавалося, був поранений.
+It was not a big injury.	Рана була несерйозна.
+I was worried about him so much.	Я так за нього хвилювалася.
+But, he never tells me what happened that day.	Але він так і не розповів, що сталося того дня.
+After that day, he hasn't talked to people much and doesn't go out at all.	Після того дня він мало з ким говорить і зовсім не виходить.
+I hope he tells me what happened that day.	Сподіваюся, він розповість, що сталося того дня.
+Iromo was such a good boy...	Іромо був таким хорошим хлопчиком...
+Hum.. Iromo's favorite?	Гм.. Що любить Іромо?
+Actually he likes all kinds of food.	Взагалі він любить будь-яку їжу.
+He is not picky about food.	Він не перебірливий у їжі.
+When he went out with friends,	Коли він гуляв із друзями,
+he spent all his pocket money,	то витрачав усі кишенькові гроші,
+but I don't know what he has been eating.	але я не знаю, що він їв.
+Oh, why don't you ask Iromo's friend?	О, чому б вам не спитати друга Іромо?
+I think he would know about his favorite food.	Думаю, він знає його улюблену їжу.
+This little boy is my son, Iromo.	Цей хлопчик — мій син, Іромо.
+He used to go out all the time.	Раніше він постійно гуляв.
+He loved playing outside with friends.	Він любив гратися надворі з друзями.
+But, somehow...	Але чомусь...
+he doesn't go out anymore.	він більше не виходить.
+I am so worried about him...	Я так за нього хвилююся...
+What happened to him..?	Що з ним сталося..?
+[Little Boy]	[Хлопчик]
+Iromo? He used to like ^FF0000Monster's Feed^000000 and ^FF0000Red Potion^000000.	Іромо? Раніше він любив ^FF0000Monster's Feed^000000 і ^FF0000Red Potion^000000.
+Oh ya and one more thing~!	А, так, і ще одне~!
+I like Bananas. Haha.	Я люблю Банани. Ха-ха.
+Yummy! Banana is always delicious!	Смакота! Банан завжди смачний!
+Bananas are the best fruits ever!	Банани — найкращі фрукти на світі!
+Thanks for the Banana...	Дякую за Банан...
+Now I can think about	Тепер я можу подумати,
+what Iromo likes to eat.	що любить їсти Іромо.
+He used to like junk food.	Він любив усяку шкідливу їжу.
+You know, cheap and weird tasting snacks...	Ну, знаєш, дешеві й дивні на смак закуски...
+So he had to hide when he had them.	Тож мусив ховатися, коли їх їв.
+His mother wouldn't let him	Мама не дозволяла йому
+have those kind of snacks...	їсти такі закуски...
+So he hid them from her.	Тож він ховав їх від неї.
+I don't know why he liked	Не знаю, чому він узагалі любив
+those junk foods anyways.	ту шкідливу їжу.
+He usually enjoyed having	Зазвичай він залюбки їв
+Monster's Feed.	Monster's Feed.
+He said it is good	Казав, що вона смачна
+with Red Potion soup.	з супом із Red Potion.
+He always had a Red Potion and Monster's Feed for his lunch.	На обід у нього завжди були Red Potion і Monster's Feed.
+He's got a weird appetite.	У нього дивні смаки.
+I can't understand why he liked	Не розумію, чому він любив
+those foods. He was odd...	ту їжу. Він був дивакуватий...
+Anyway, I already told you	Хай там як, я вже розповів тобі,
+what I know about him.	що про нього знаю.
+So, I am done now.	Тож я все.
+Let me know if you have more Bananas. Haha.	Скажи, якщо в тебе ще будуть Банани. Ха-ха.
+I love Bananas~~!	Я обожнюю Банани~~!
+Huh? What a delicious smell!	Га? Який смачний запах!
+You brought me Bananas!	Ти приніс мені Банани!
+Oh, thanks so much!	О, щиро дякую!
+Let me have them first.	Дай я спершу їх з'їм.
+Chew, chew...	Хрум, хрум...
+Yum Yum...	Ням-ням...
+Wait. Wait...	Стривай. Стривай...
+***Gulp***	***Ковть***
+just a second...	секундочку...
+Wait.	Стривай.
+Banana~banana~	Банан~банан~
+I love bananas~	Я люблю банани~
+They don't sell bananas in this village...	У цьому селі не продають бананів...
+I am eager to have bananas.	Я так хочу бананів.
+Oh~ you promised!	О~ ти обіцяв!
+Bring bananas for me~!! I will wait for you!	Принеси мені бананів~!! Я чекатиму!
+I am hugry. We don't have	Я голодний. У цьому селі
+much snack bar in this village.	мало закусочних.
+Huh? Iromo?	Га? Іромо?
+Oh, I haven't seen him for a long time...	О, я давно його не бачив...
+Hum.. Where is he?	Гм.. Де він?
+Did he move out?	Він переїхав?
+Huh? His favorite food?.	Га? Його улюблена їжа?.
+Hum.. What was it..?	Гм.. Що ж це було..?
+If I can remember it can you buy me a banana?	Якщо я згадаю, купиш мені банан?
+Oh, you will buy me a banana?	О, ти купиш мені банан?
+I'll try to remember what Iromo's favorite food is for sure if you bring it to me.	Я неодмінно спробую згадати, яка улюблена їжа Іромо, якщо ти мені його принесеш.
+I hope they sell bananas	Сподіваюся, тут продають банани
+in this village.	у цьому селі.
+Like other nice villages.	Як в інших гарних селах.
+This village is so boring...	Це село таке нудне...
+What a small village.	Яке маленьке село.
+[Trader]	[Торговець]
+Who is this mysterious man?	Хто цей загадковий чоловік?
+I, the enigmatic and debonair 'Trader?'	Я, загадковий і елегантний «Торговець»?
+Traveling about the Rune-Midgard Continent, with all of his wonderful hats? Nobody knows...	Що мандрує Континентом Rune-Midgard з усіма своїми чудовими капелюхами? Ніхто не знає...
+For what purpose do I collect and trade these hats from all around the world? Choose a hat, get closer to unraveling the mystery...	Навіщо я збираю й обмінюю ці капелюхи з усього світу? Обери капелюх — і наблизишся до розгадки...
+ (1) ^3355FFDoctor Band^000000:	 (1) ^3355FFDoctor Band^000000:
+1 Red Bandana + 50 Irons + 1 Cracked Diamond + 3500 Zeny	1 Red Bandana + 50 Irons + 1 Cracked Diamond + 3500 Zeny
+ (2)^3355FFFeather Bonnet^000000:	 (2)^3355FFFeather Bonnet^000000:
+1 Romantic Gent + 300 Feather of Birds + 500 Zeny	1 Romantic Gent + 300 Feather of Birds + 500 Zeny
+ (3) ^3355FFPhantom of Opera^000000:	 (3) ^3355FFPhantom of Opera^000000:
+20 Iron + 1 Singing Plant + 5000 Zeny 	20 Iron + 1 Singing Plant + 5000 Zeny 
+ (4) ^3355FFSakkat^000000:	 (4) ^3355FFSakkat^000000:
+120 Trunks + 10000 Zeny 	120 Trunks + 10000 Zeny 
+ Doctor Band 	 Doctor Band 
+ Feather Bonnet 	 Feather Bonnet 
+ Phantom of Opera 	 Phantom of Opera 
+ Sakkat 	 Sakkat 
+Hm! You don't have a medical license, do you? It's alright, I've heard about a rogue, unlicensed physician who performed medical miracles! But... That might have been a comic book.	Гм! У тебе ж немає медичної ліцензії? Нічого, я чув про одного зухвалого лікаря без ліцензії, що творив медичні дива! Але... Може, це було в коміксі.
+Oh whatever. Just don't get caught.	Та байдуже. Тільки не попадися.
+You guy~	Ну ти даєш~
+Check the requirements again.	Перевір вимоги ще раз.
+You don't look like an idiot though. So c'mon man, get real.	Ти ж не схожий на дурня. Тож годі, будь серйозним.
+Ooh~! You have good fashion sense. I know you've had a hard time collecting this stuff, but this hat is worth it. Take it. All you need now is a fur coat and a cane!	О-о~! У тебе гарний смак. Знаю, тобі було важко все це зібрати, але цей капелюх того вартий. Бери. Тепер тобі бракує лише шуби й тростини!
+Go check my requirements again. You don't look like an idiot though. C'mon man, get real.	Перевір мої вимоги ще раз. Ти ж не схожий на дурня. Годі, будь серйозним.
+This one? It's a little bit scary, though it has some sort of romantic quality. What do you think? You like it? Alright, take it, it's yours!	Цей? Він трохи моторошний, хоча в ньому є щось романтичне. Як гадаєш? Подобається? Гаразд, бери, він твій!
+Buffoon. Go check the requirements again. ^3355FFPhantom of Opera^000000 isn't easy to come by. So c'mon man, get real.	Бевзь. Перевір вимоги ще раз. ^3355FFPhantom of Opera^000000 нелегко дістати. Тож годі, будь серйозним.
+If you have a chance to visit the Uplander Village, Payon, please go and meet the Sakkat Craftsman.	Якщо випаде нагода побувати в Селищі Горян, Payon, будь ласка, зайди до Майстра Sakkat.
+He's never sold Sakkat to Traders other than me, since only I can recognize its quality. Due to its rarity, Sakkat has become a very unique and exceptional product. Okay! Take it, it's yours!	Він ніколи не продавав Sakkat іншим Торговцям, крім мене, бо лише я можу оцінити його якість. Через рідкісність Sakkat став дуже унікальним і винятковим товаром. Гаразд! Бери, він твій!
+MORON~ Check my requirements again. C'mon man, you don't look like an idiot, so get real~	БОВДУР~ Перевір мої вимоги ще раз. Годі, ти ж не схожий на дурня, будь серйозним~
+- Wait a moment!! -	- Хвилинку!! -
+- Currently you are carrying -	- Зараз у тебе з собою -
+- Please store some items into your Kafra storage -	- Будь ласка, поклади частину речей у сховище Kafra -
+[Publisher]	[Видавчиня]
+Hello~!!	Вітаю~!!
+Our ^009CFFScroll Publishing Company^000000	Наша ^009CFFВидавнича Компанія Сувоїв^000000
+is professionally publishing	професійно видає
+tales.	казки.
+We established	Ми заснували
+^3163FFMomotaro Field Trip^000000	^3163FFЕкскурсію Момотаро^000000,
+to celebrate ^009CFF<Momotaro Story>^000000 selling over a million copies.	щоб відсвяткувати мільйонний наклад ^009CFF<Казки про Момотаро>^000000.
+Become Momotaro and eliminate	Станьте Момотаро й знищуйте
+Dokebis, just like in the story!	Dokebi, зовсім як у казці!
+There will also be rewards.	Будуть і нагороди.
+What is Momotaro Story?	Що таке Казка про Момотаро?
+I want to try!	Хочу спробувати!
+I'm busy right now...	Я зараз зайнятий...
+Eh~!? How can you not know about	Е~!? Як можна не знати
+Momotaro? Don't they have this	Момотаро? Хіба в Rune-Midgard немає
+tale in Rune-Midgard?? Well...	цієї казки?? Що ж...
+Let me tell you the story.	Дозвольте розповісти.
+Long ago, there lived an old married couple. They were happy, but didn't have any children.	Давним-давно жила-була літня подружня пара. Вони були щасливі, але дітей не мали.
+One day, while old lady was doing the laundy, she found a humongous	Одного дня, коли бабуся прала, вона знайшла величезний
+peach. She cut it in half and...	персик. Вона розрізала його навпіл і...
+'Poof!' There was a baby inside!	«Пуф!» Усередині була дитина!
+The old man and lady were shocked.	Дідусь і бабуся були приголомшені.
+They decided to adopt that baby,	Вони вирішили всиновити дитину
+and give him their love...	й дарувати їй свою любов...
+That baby grew so fast, like that beanstalk from 'Jack and Beanstalk,' and became a strong boy in only a few days.	Дитина росла так швидко, як та квасоля з «Джека й бобового стебла», і за кілька днів стала сильним хлопцем.
+That boy's name was...	Того хлопця звали...
+<Momotaro>!!!	<Момотаро>!!!
+Momotaro traveled to eliminate	Момотаро вирушив знищувати
+dokebis that were harassing	Dokebi, що кривдили
+the towners.	містян.
+He became friends with	Він подружився з
+^3163FFYoyo, Picky, and Desert Wolf^000000	^3163FFYoyo, Picky й Desert Wolf^000000
+and eliminated all of the Dokebis. Then he lived happily ever after with the old couple.	і знищив усіх Dokebi. А потім довго й щасливо жив із дідусем і бабусею.
+How was it?	Ну як?
+Great, right?	Чудово, правда?
+I mean, this story sold a million copies!	Тобто ця казка розійшлася мільйонним накладом!
+Yay-! You look excited!	Ура-! Ви, бачу, у захваті!
+You'll be ready to go soon.	Скоро будете готові вирушати.
+Please fill out this registration card.	Будь ласка, заповніть цю реєстраційну картку.
+......Mm.....Let's see.....	......М-м.....Подивимося.....
+.............Good!	.............Добре!
+Let it begin~~~!!!!!!!!!	Хай почнеться~~~!!!!!!!!!
+<Momotaro Field Trip>~!	<Екскурсія Момотаро>~!
+Hmm~	Гм~
+Why don't you train yourself more	Чому б вам ще не потренуватися
+and come back?	й не повернутися?
+...But there are sweet rewards waiting...	...А на вас чекають солодкі нагороди...
+Ah~ What nice weather!	Ах~ Яка гарна погода!
+This is the perfect weather to do some reading.	Ідеальна погода, щоб почитати.
+How was it? Did you have fun?	Ну як? Було весело?
+I hope you had a good time	Сподіваюся, ви гарно провели час
+during the field trip.	на екскурсії.
+This is your reward for you.	Ось ваша нагорода.
+Please continue to enjoy stories~	Будь ласка, і далі насолоджуйтеся казками~
+[Satoshi]	[Сатоші]
+Welcome to <Momotaro Field Trip>	Ласкаво просимо на <Екскурсію Момотаро>
+I'm Satoshi who is in charge of the waiting room in <Momotaro Field Trip>.	Я Сатоші, відповідаю за кімнату очікування <Екскурсії Момотаро>.
+Originally, I was working for the publishing company, but we lacked workers for the Field Trip...	Взагалі я працював у видавництві, але на Екскурсію бракувало працівників...
+But working here is much better!	Але тут працювати набагато краще!
+Now I just watch people trying to accomplish the mission. Heh hehe~	Тепер я лише дивлюся, як люди намагаються виконати місію. Хе-хе-хе~
+Just kidding	Жартую
+*Wipes away sweat*	*Витирає піт*
+Well, let me explain	Що ж, дозвольте пояснити
+about the rules in the Field Trip.	правила Екскурсії.
+First of all...Did you hear	Насамперед...Ви чули
+about the story from the publisher?	казку від видавчині?
+Hehe...Good.	Хе-хе...Добре.
+Momotaro Story is our	Казка про Момотаро — наша
+pride. It's the best story EVER.	гордість. Найкраща казка В СВІТІ.
+Hahahah!!!	Ха-ха-ха!!!
+...Hmmhmm.	...Кхм-кхм.
+The Field Trip is simple.	Екскурсія проста.
+Go inside and eliminate	Заходьте всередину й хоробро
+Dokebis bravely!!!	знищуйте Dokebi!!!
+Just like Momotaro!!!	Зовсім як Момотаро!!!
+Understand? Bravely!!!	Зрозуміло? Хоробро!!!
+In addition, there are three	Крім того, є три
+things you need to know.	речі, які вам треба знати.
+First....	Перша....
+You can't come back once you clear the field trip. Keep that in mind.	Пройшовши екскурсію, повернутися не можна. Пам'ятайте про це.
+Secondly....	Друга....
+Q-pet is prohibited	Q-pet заборонені
+inside of the field trip.	на екскурсії.
+If you are with a pet,	Якщо ви з улюбленцем,
+please change it to egg status.	будь ласка, поверніть його в яйце.
+And finally...	І нарешті...
+One person can be on the	Одна людина може бути на
+field trip for 6 minutes.	екскурсії 6 хвилин.
+Well then, please	Що ж, будь ласка,
+wait your turn	дочекайтеся своєї черги
+in the waiting room.	в кімнаті очікування.
+Good luck in fighting!!	Успіхів у бою!!
+[Assistant]	[Помічник]
+Eh? You can't just	Е? Не можна просто так
+skip the story	пропустити казку,
+when you enter field trip!!	заходячи на екскурсію!!
+I can't allow you to do that	Як фанат Момотаро,
+as Momotaro's fan!!!	я не можу цього дозволити!!!
+Please listen to the story	Будь ласка, послухайте казку
+from the publisher.	від видавчині.
+Bye~~	Бувайте~~
+Oh my...Are you alright?	Ой лишенько...Ви в порядку?
+I thought it was entertaining but maybe it was too hard for you?	Я думав, це весело, але, може, для вас було надто важко?
+Now what are you going to do?	Що ви тепер робитимете?
+Do you want to go in again?	Хочете зайти ще раз?
+No, I want to go back	Ні, я хочу повернутися
+The more effort you put into this, the sweeter victory will taste.	Що більше зусиль докладете, то солодшою буде перемога.
+Good luck in fighting!	Успіхів у бою!
+Well, I guess the reality of the situation is that you just can't fulfill the role of Momotaro...	Що ж, схоже, правда в тому, що ви просто не тягнете на роль Момотаро...
+Still, don't be depressed.	Та не сумуйте.
+I think you've gained enough experience from the field trip.	Думаю, ви отримали на екскурсії досить досвіду.
+If you hear a good story,	Якщо почуєте гарну казку,
+Please, contact our	будь ласка, зверніться до нашого
+publishing company.	видавництва.
+Bye-	Бувайте-
+Woohoo~ Congratulations!!	Ух-ху~ Вітаю!!
+You were so great!	Ви були чудові!
+It is time to say good bye.	Час прощатися.
+You were so great!!	Ви були чудові!!
+Even though your finish was kind of weak...	Хоч фініш і був трохи слабуватий...
+[Hanako chan]	[Ханако-тян]
+.......Eeeeheeheehee	.......Е-хе-хе-хе
+..Eeeeheeheeheeheeheehee	..Е-хе-хе-хе-хе-хе-хе
+...Want red toilet paper....	...Хочеш червоного туалетного паперу....
+.....or bl-ue toilet paper.... 	.....чи си-нього туалетного паперу....
+Arrrk!!!	А-а-а!!!
+Honey!! Someone hacked my account and stole my equipment!! 	Любий!! Хтось зламав мій акаунт і вкрав моє спорядження!!
+[Grandpa]	[Дідусь]
+Hmm. The Chief said Dokebi earned 20 million zeny by hacking others' accounts...	Гм. Староста казав, що Dokebi заробив 20 мільйонів zeny, зламуючи чужі акаунти...
+Dohhhhhhh!!!! 	Тю-у-у-у!!!!
+....Huh I've heard that somewhere.. ..... 	....Га, я це десь чув.. .....
+Anyway, Momotaro...	Хай там як, Момотаро...
+As you know, since we towners spend our time sitting and chatting,	Як ти знаєш, ми, містяни, проводимо час, сидячи й балакаючи,
+we can't kill Dokebis because we're low level, so...Please do it for us. 	і не можемо вбити Dokebi, бо в нас низький рівень, тож...Будь ласка, зроби це за нас.
+Momotaro...	Момотаро...
+I really wanted to give you	Я дуже хотіла дати тобі
+a handmade ^3163FFYummiest Red Potion in the whole world^000000 ...but...	власноруч зроблений ^3163FFНайсмачніший у світі Red Potion^000000 ...але...
+.....I failed to make them ....	.....Мені не вдалося його зробити ....
+...I'm sorry. I should have been leveling up before...*Sob*	...Вибач. Треба було раніше качати рівень...*Схлип*
+[Grandma & Grandpa]	[Бабуся й Дідусь]
+So...Do me this favor, kid~	Тож...Зроби нам цю послугу, малий~
+[Coach]	[Тренер]
+Hoho~ Good.	Хо-хо~ Добре.
+I've been watching you in the VIP room. You were really something.	Я спостерігав за тобою з VIP-кімнати. Ти був щось із чимось.
+I was truly amazed.	Я справді вражений.
+I thought you were really	Я думав, ти справжній
+Momotaro in the story!	Момотаро з казки!
+Hohohoho...	Хо-хо-хо-хо...
+Well, well. It is nothing~	Та що там. Пусте~
+It was boring.	Було нудно.
+...Hohoho..	...Хо-хо-хо..
+Don't be so proud of yourself.	Не будь таким гордим.
+When I was young like you,	Коли я був молодий, як ти,
+I squashed Dokebi with	то давив Dokebi
+my little finger. Hohoho~	мізинцем. Хо-хо-хо~
+...Don't give me that look.	...Не дивись на мене так.
+I was just joking. Hmmhmm.	Я просто жартую. Кхм-кхм.
+Now, the Momotaro story is over.	Отже, казку про Момотаро завершено.
+You can get your reward when you talk to the Publisher lady you saw first.	Нагороду можна отримати, поговоривши з видавчинею, яку ти бачив першою.
+Don't lose your high self-esteem	Не втрачай високої самооцінки
+in the future. Farewell.	надалі. Прощавай.
+....Hohohoho..	....Хо-хо-хо-хо..
+You're pretty funny.	Ти досить кумедний.
+Alright, hot stuff.	Гаразд, крутий.
+Do you want to listen to my proposal?	Хочеш вислухати мою пропозицію?
+At this point I'm supposed to send you back...BUT!	На цьому етапі я маю тебе відправити назад...АЛЕ!
+I really want to know	Я дуже хочу дізнатися,
+what you are capable of. Hehe~	на що ти здатен. Хе-хе~
+Hohoho~	Хо-хо-хо~
+So, I will give you a chance.	Тож дам тобі шанс.
+But if you fail,	Але якщо програєш,
+^3163FFyou can't take this challenge.^000000	^3163FFне зможеш узятися за це випробування.^000000
+Also, this mission will be pretty hard.	До того ж ця місія буде досить важкою.
+Nah.. I'm good.	Ні.. Мені досить.
+Bring it on, foo'!	Давай, дядьку!
+Hoho~I understand...	Хо-хо~Розумію...
+You must be exhausted from the previous battle. It would have been a grand battle, though...	Ти, мабуть, виснажений попереднім боєм. Хоча це був би грандіозний бій...
+You can get your reward	Нагороду можна отримати,
+when you talk to	поговоривши з
+the Publisher lady you first spoke to.	видавчинею, з якою ти говорив першою.
+Hohoho~ I like your attitude.	Хо-хо-хо~ Мені подобається твій настрій.
+Now, this is the last battle!	Отже, це останній бій!
+Show me what you got.	Покажи, на що здатен.
+Boom bam Boooom!!!	Бум-бам-бу-у-ум!!!
+Tada~~~ !	Та-да~~~ !
+( Clap- Clap- Clap- )	( Плесь- Плесь- Плесь- )
+Hohoho~ You are really something.	Хо-хо-хо~ Ти справді щось із чимось.
+You've got the moves, kiddo.	У тебе є хватка, малий.
+I'll give you that.	Цього в тебе не відбереш.
+Well, time's up so...	Що ж, час вийшов, тож...
+Let me show you the exit.	Дозволь показати тобі вихід.
+I had a great time...	Я чудово провів час...
+Don't forget to get your reward~	Не забудь отримати нагороду~
+[Magumagu]	[Маґумаґу]
+Hey. You look really heavy.	Гей. Ти виглядаєш дуже навантаженим.
+Don't you have trouble walking?	Тобі не важко ходити?
+I'm sorry, but there is no space	Вибач, але в моїй крамниці немає місця,
+to put down your stuff in my shop.	щоб покласти твої речі.
+Put some of your stuff away somewhere.	Прибери частину речей кудись.
+Why are you carrying so much...?	Навіщо ти стільки носиш...?
+Training to slice raw fish	Щоденне тренування в нарізанні сирої риби
+daily will make you a master sushi chef.	зробить тебе майстром суші.
+So don't waste your time in here, and learn what you are good at.	Тож не марнуй тут часу й вчися тому, що вмієш добре.
+Oh! I really appreciate it.	О! Я дуже вдячний.
+Right on time!	Саме вчасно!
+I really need them to make a dessert.	Мені це дуже потрібно для десерту.
+Thanks. It's nothing, but	Дякую. Це дрібниця, але
+I will give you my shop's special cuisine, Fish Slice, in return.	навзамін дам тобі фірмову страву своєї крамниці, Fish Slice.
+Here's 15 fish slices.	Ось 15 fish slice.
+Please enjoy this food with your friends.	Будь ласка, поласуй цим із друзями.
+And come back whenever you miss the flavor of Amatsu cuisine.	І повертайся, коли скучиш за смаком кухні Amatsu.
+Oh man, you didn't prepare	Ох, ти не приготував
+what I asked for...	того, що я просив...
+Do not forget what I asked.	Не забувай, що я просив.
+10 ^0000FFCandy^000000	10 ^0000FFCandy^000000
+You didn't forget it, right?	Ти ж не забув, правда?
+Bring me these supplies, please.	Будь ласка, принеси мені ці продукти.
+I need them to make a sauce.	Мені вони потрібні для соусу.
+Thanks. It is nothing, but	Дякую. Це дрібниця, але
+I will give you two sets of Sushi in return.	навзамін дам тобі два набори Суші.
+Share it with your friends	Поділися ними з друзями
+and family members.	й рідними.
+10 ^0000FFCrab Shells^000000...	10 ^0000FFCrab Shells^000000...
+I was preparing appetizers...	Я готував закуски...
+Thanks. It is nothing but	Дякую. Це дрібниця, але
+I will give you several sets of Sushi in return.	навзамін дам тобі кілька наборів Суші.
+These are for three people,	Вони на трьох,
+so share them with your friends.	тож поділися з друзями.
+Come back again if you feel like helping out some more.	Повертайся, якщо захочеш ще допомогти.
+10 ^0000FFConches^000000	10 ^0000FFConches^000000
+I was decorating a platter.	Я прикрашав тацю.
+I will give you a large amount of food in return.	Навзамін дам тобі багато їжі.
+You can feed your guild	Можеш нагодувати нею
+with this food.	свою гільдію.
+Come back with a friend.	Повертайся з другом.
+10 ^0000FFFish Tails^000000	10 ^0000FFFish Tails^000000
+I didn't have a white platter.	У мене не було білої таці.
+I need a white platter:	Мені потрібна біла таця:
+1 ^0000FFChina^000000	1 ^0000FFChina^000000
+Bring it to me, okay?	Принеси мені її, гаразд?
+You are a really kind person.	Ти справді добра людина.
+You have brought everything	Ти приніс усе,
+that I've asked you...	що я в тебе просив...
+You are not the first foreigner	Ти не перший чужоземець,
+I have encountered. Amatsu is getting more and more tourists.	якого я зустрічаю. До Amatsu приїжджає дедалі більше туристів.
+I just wanted to test you.	Я просто хотів тебе випробувати.
+Your job was just errands but	Твоя робота була просто дорученнями, але
+I wanted to know...	я хотів дізнатися...
+how you devote yourself,	наскільки ти віддаєшся справі,
+how serious you are about completing your job and not giving up.	наскільки серйозно ставишся до виконання роботи й чи не здаєшся.
+I was thinking,	Я думав:
+'If there is a person like that,	«Якщо знайдеться така людина,
+I would give that person everything about cooking that I have mastered	я передам їй усе кулінарне мистецтво, яким опанував».
+And.....	І.....
+You are the one.	Це ти.
+I'm old now. No one knows how long I can hold this knife. You have been chosen to inherit my culinary art...	Я вже старий. Ніхто не знає, скільки ще я триматиму цей ніж. Тебе обрано успадкувати моє кулінарне мистецтво...
+Here, take my knife.	Ось, візьми мій ніж.
+From now on, make fine cuisine with that knife.	Відтепер готуй цим ножем вишукані страви.
+...Learn how to slice a fish.	...Вчися нарізати рибу.
+From now on, I will no longer ask you favors and give you fish slices in return....	Відтепер я більше не проситиму тебе про послуги й не даватиму навзамін fish slice....
+Practice your skill with that knife and teach mainlanders the pleasure of fine cuisine...	Відточуй майстерність цим ножем і навчи материковців насолоді вишуканої кухні...
+Wow...these are real hearts of	Ого...це справжні серця
+mermaid. The legends saying	русалки. Легенди кажуть
