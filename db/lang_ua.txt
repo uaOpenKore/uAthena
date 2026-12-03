@@ -100557,3 +100557,303 @@ What do I do? I can't walk because of my leg. I can't teleport because I don't h
 *Gasp* Am I going to die? Am I? I can't believe I'm going to die in a place like this!	*Охає* Я помру? Помру? Не можу повірити, що помру в такому місці!
 YELP! Not again! Help!	ОЙ! Знову! Рятуйте!
 Typical priest... Wait, is that him?	Типовий священник... Стривай, це він?
+Could he be Father Jubilee?	Може, це отець Jubilee?
+Marina, I think we've found him!	Marina, здається, ми його знайшли!
+Brother Jubilee?	Брате Jubilee?
+Ah, Sister Marina! Help! You've got to help me if you don't want to feel guilt over my death later!	А, сестро Marina! Рятуй! Ти мусиш мені допомогти, якщо не хочеш потім мучитися виною за мою смерть!
+The dead shall return to the earth!	Мертві мають повернутися в землю!
+What happened? Where's Brother Jojo?	Що сталося? Де брат Jojo?
+He and I were checking this place when we found some fluorescent mushrooms. Brother Jojo's eyes gleamed and...	Ми з ним оглядали це місце, коли знайшли якісь світні гриби. Очі брата Jojo заблищали, і...
+He touched one of the mushrooms, and it exploded.	Він торкнувся одного гриба, і той вибухнув.
+When I came back to my senses, he was gone and I couldn't move my leg.	Коли я отямився, його вже не було, а ногою я не міг поворухнути.
+Oh no, were you hit by the shrapnel?	Ой ні, тебе зачепило уламками?
+Sister Marina, have you seen the mushrooms in this place? They're not like the mushrooms we know. They're miniature bombs that blow up when touched.	Сестро Marina, ти бачила гриби в цьому місці? Вони не такі, як знайомі нам гриби. Це мініатюрні бомби, що вибухають від дотику.
+I'm glad they only grow here.	Добре, що вони ростуть лише тут.
+Brother Jubilee, do you think you can move?	Брате Jubilee, ти можеш рухатися?
+If I could, I would've found my way back to you already.	Якби міг, я б уже сам знайшов дорогу до вас.
+I thought priests could heal themselves.	Я думав, священники вміють лікувати себе.
+We take basic training to be servants of God, but what each one of us can do depends on our natural ability.	Ми проходимо базову підготовку, щоб стати слугами Божими, але що кожен із нас уміє, залежить від природних здібностей.
+I specialize in singing. It's my purpose in life. I feel my greatest joy when I sing Odin's praises.	Я спеціалізуюся на співі. Це сенс мого життя. Найбільшу радість я відчуваю, коли співаю хвалу Odin.
+Don't be surprised. His singing voice really inspires courage and gives strength. He's here with us for a reason.	Не дивуйся. Його спів справді надихає на відвагу й дає силу. Він із нами недарма.
+Adventurer, I'm going to take Brother Jubilee to Sister Gem. Could you take a look around this place? I'll be back as soon as I can.	Шукачу пригод, я відведу брата Jubilee до сестри Gem. Можеш оглянути це місце? Я повернуся, щойно зможу.
+Watch for illusions. The notebook's owner's memories manifest themselves sporadically around here.	Стережися ілюзій. Спогади власниці записника тут час від часу втілюються.
+Also, I've sensed an evil presence. Please be careful.	А ще я відчула злу присутність. Будь ласка, будь обережний.
+- You need to have an -	- Потрібна -
+- ^4d4dff'Eden Group Mark'^000000 -	- ^4d4dff'Eden Group Mark'^000000, -
+- to receive these missions. -	- щоб отримати ці завдання. -
+ - You must collect your - 	 - Перш ніж почати нове -
+ - reward before starting - 	 - завдання, треба забрати -
+ - a new mission. - 	 - нагороду за попереднє. -
+ - You can only request - 	 - Можна взяти лише -
+ - one mission at a time. - 	 - одне завдання за раз. -
+ - There are no tasks - 	 - Зараз для тебе -
+ - open for you right now. - 	 - немає завдань. -
+ - These missions are too - 	 - Ці завдання надто -
+ - easy for your caliber - 	 - легкі для твого рівня, -
+ - search for a more level - 	 - пошукай завдання, що більше -
+ - appropriate mission. - 	 - відповідає твоєму рівню. -
+ - Mission bulletin board -	 - Дошка завдань - 
+ - for beginners. -	 - для новачків. -
+ - Manager : Spike -	 - Відповідальний: Spike -
+Hornet Hunting	Полювання на Hornet
+Condor Hunting	Полювання на Condor
+Worm Tail Hunting	Полювання на Worm Tail
+Spore Hunting	Полювання на Spore
+Pest Control	Боротьба зі шкідниками
+Muka Hunting	Полювання на Muka
+Familiar Hunting	Полювання на Familiar
+Collect Feathers	Збір пір'я
+Collect Poison Spores	Збір отруйних спор
+ - Stop reading the bulletin board. - 	 - Припинити читати дошку. - 
+ - is already finished for today. - 	 - на сьогодні вже виконано. -
+I will do this mission.	Я візьмуся за це завдання.
+Look for other missions.	Пошукати інші завдання.
+ - Let's search for -	 - Пошукаймо -
+ - other missions. - 	 - інші завдання. - 
+You haven't finished your mission yet.	Ти ще не виконав своє завдання.
+Keep up the good work. You are almost done.	Так тримати. Ти майже впорався.
+Are you looking for a job?	Шукаєш роботу?
+We always have lots of work to do.	У нас завжди багато роботи.
+Why don't you look around and find some interesting tasks?	Чому б тобі не роззирнутися й не знайти цікаві завдання?
+Hmm... let me see~	Хм... дай-но гляну~
+Good work~!!	Добра робота~!!
+Our client is so happy with your work. He will appreciate what you have done.	Наш клієнт дуже задоволений твоєю роботою. Він оцінить, що ти зробив.
+Please help us again. Thanks!	Будь ласка, допоможи нам ще. Дякую!
+You are not a qualified member. You can not use the bulletin board.	Ти не маєш права цим користуватися. Дошка тобі недоступна.
+[26 ~ 40 Lv. Mission Board]	[Дошка завдань Lv. 26 ~ 40]
+- Many missions are -	- На дошці багато -
+- on the bulletin board. -	- завдань. -
+Your level is not qualified. You can not use the bulletin board.	Твій рівень не підходить. Дошка тобі недоступна.
+Hunting Mission	Мисливське завдання
+Delivery Mission	Завдання з доставки
+Gathering Mission	Завдання зі збору
+Escort Mission	Завдання з супроводу
+[Hunting Mission Board]	[Дошка мисливських завдань]
+- Hunting Mission details -	- Подробиці мисливських завдань -
+Hunting Elder Willow(Above Lv.30)	Полювання на Elder Willow (від Lv.30)
+Hunting Coco(Above Lv.35)	Полювання на Coco (від Lv.35)
+Hunting Thara Frog(Above Lv.38)	Полювання на Thara Frog (від Lv.38)
+[Delivery Mission Board]	[Дошка завдань з доставки]
+- Delivery Mission details -	- Подробиці завдань з доставки -
+Deliver an Insecticide	Доставити інсектицид
+Deliver Honey	Доставити мед
+Deliver Blanket(Above Lv.35)	Доставити ковдри (від Lv.35)
+[Gathering Mission Board]	[Дошка завдань зі збору]
+- Gathering Mission details -	- Подробиці завдань зі збору -
+Gather Animal Skins	Зібрати шкури тварин
+Gather Peelings(Above Lv.30)	Зібрати лушпиння (від Lv.30)
+Gather Tails(Above Lv.32)	Зібрати хвости (від Lv.32)
+Gather Cookies(Above Lv.35)	Зібрати печиво (від Lv.35)
+Gather Mustaches(Above Lv.35)	Зібрати вуса (від Lv.35)
+[Escort Mission Board]	[Дошка завдань з супроводу]
+There are currently no Escort Missions registered on the board.	Зараз на дошці немає завдань із супроводу.
+Will you accept this mission?	Береш це завдання?
+No, I won't accept it.	Ні, не беру.
+Yes, I will accept it.	Так, беру.
+You are already doing this mission.	Ти вже виконуєш це завдання.
+You can get a reward from the client after you finish the mission.	Виконавши завдання, можеш отримати нагороду від замовника.
+For more details, please press 'Alt + U', to get more information from the Quest Window.	Докладніше — натисни 'Alt + U' і подивись у вікні завдань.
+Lu~lu~lu~lu~	Лу~лу~лу~лу~
+Lu~ Huh?	Лу~ Га?
+Wow, you must be a beginner, right?	Ого, ти, мабуть, новачок, так?
+What an innocent face! Ha~ hahaha.	Яке невинне личко! Ха~ ха-ха-ха.
+Why don't you do some hunting outside instead of walking around and wasting your time?	Чому б тобі не піти полювати назовні, замість тинятися й марнувати час?
+I am about to leave now.	Я якраз іду.
+I've got a Hunting Mission.	У мене мисливське завдання.
+Oh, well. Then, go figure.	Ну що ж. Тоді розбирайся сам.
+Bye~ bye.	Бувай~ бувай.
+Hunting Elder Willow	Полювання на Elder Willow
+Hunting Coco	Полювання на Coco
+Hunting Thara Frog	Полювання на Thara Frog
+Wow, I didn't expect you would do that mission. I was just about to give up. But you did good job. I appreciate it!	Ого, не думав, що ти візьмешся за це завдання. Я вже збирався здатися. Але ти добре впорався. Дякую!
+Well, I requested the mission and you did an excellent job.	Що ж, я замовив завдання, і ти чудово його виконав.
+I will give you a reward as I promised.	Я дам тобі нагороду, як і обіцяв.
+Here it is. Thank you very much. God bless you!	Ось вона. Щиро дякую. Хай тебе береже бог!
+Oh, you are right.	О, твоя правда.
+But, you haven't done the mission yet. Why did you come to me now? You haven't completed the mission!	Але ти ще не виконав завдання. Чого ти прийшов до мене зараз? Ти не завершив завдання!
+I will give you a reward if you complete the mission. Ok? Are we good?	Я дам тобі нагороду, коли виконаєш завдання. Гаразд? Домовилися?
+You can check the world map by pressing 'ctrl + ~' key.	Карту світу можна переглянути клавішами 'ctrl + ~'.
+Hu hu~~ we are delivery men~	Ху-ху~~ ми кур'єри~
+We are faster than any flight~!	Ми швидші за будь-який політ~!
+Welcome~ welcome!	Ласкаво просимо~ ласкаво просимо!
+We are the fastest delivery company, Dieshin Corperation.	Ми — найшвидша служба доставки, Dieshin Corperation.
+I don't need help.	Мені не потрібна допомога.
+I've got a Delivery Mission.	У мене завдання з доставки.
+Oh, well. Then, go figure. Bye~!	Ну що ж. Тоді розбирайся сам. Бувай~!
+Deliver an Insecticide.	Доставити інсектицид.
+Deliver Honey.	Доставити мед.
+Deliver Blankets.	Доставити ковдри.
+Wait, but you already have a delivery box.	Стривай, але в тебе вже є коробка для доставки.
+We can't allow you to deliver two boxes at once. So, please finish your delivery first.	Ми не дозволяємо доставляти дві коробки одночасно. Тож спершу заверши свою доставку.
+If you forgot where to deliver, then please check Quest Window by pressing 'alt + u'.	Якщо забув, куди доставити, подивись у вікні завдань, натиснувши 'alt + u'.
+The insecticide? It must be the Zoologist on the southeast of Payon who ordered the Insecticide.	Інсектицид? Його, мабуть, замовив Зоолог на південному сході від Payon.
+Honey? It must be the Entomologist at the west of St. Capitolina Abbey, wich is northeast of Prontera who ordered the Honey.	Мед? Його, мабуть, замовив Ентомолог на захід від St. Capitolina Abbey, що на північному сході від Prontera.
+Oh, Right!	О, точно!
+The blankets! It must be the biologist in the south of Lutie field who ordered the blankets.	Ковдри! Їх, мабуть, замовив біолог на півдні поля Lutie.
+You can can go to Lutie by asking Mr. Claus in the northeastern part of Al De Baran.	До Lutie можна дістатися, звернувшись до пана Claus на північному сході Al De Baran.
+Dieshin's cooperation motive is to give the fastest and credited delivery. So please deliver it now without any delay.	Девіз Dieshin — найшвидша й надійна доставка. Тож, будь ласка, доставляй негайно, без зволікань.
+If you forgot where to make the delivery, then please check the Quest Window by pressing 'alt + u'.	Якщо забув, куди доставити, подивись у вікні завдань, натиснувши 'alt + u'.
+Have you heard of a monster named Bigfoot?	Ти чув про монстра на ім'я Bigfoot?
+It looks like a bear with red fur and has a 'X' shape scar on his shoulder.	Він схожий на ведмедя з рудою шерстю й має на плечі шрам у формі 'X'.
+According to the recent research, flies and Bigfoot monsters have a symbiotic relationship.	За останніми дослідженнями, мухи й монстри Bigfoot живуть у симбіозі.
+I am currently studying about it and try to prove the theory. So I plan to kill the flies around Bigfoot and observe his reaction.	Я зараз це вивчаю й намагаюся довести теорію. Тож планую перебити мух навколо Bigfoot і поспостерігати за його реакцією.
+Here is the Insecticide.	Ось інсектицид.
+Oh, I need an Insecticide to continue the study.	О, мені потрібен інсектицид, щоб продовжити дослідження.
+That is the Insecticide that I ordered! You were sent by Dieshin right?	Це інсектицид, який я замовляв! Тебе прислали з Dieshin, так?
+Have you heard about the Horn monster?	Ти чув про монстра Horn?
+It's shaped like an insect with black sleek skin and it has a giant horn it's head.	Він схожий на комаху з чорною гладенькою шкірою й велетенським рогом на голові.
+Recent research came out and showed that this monster can be tamed and trained by Honey.	Нещодавні дослідження показали, що цього монстра можна приручити й видресирувати медом.
+I am currently studying about it and trying to prove the theory. So I plan to set a Honey trap on the places he usually passes and observe his reaction.	Я зараз це вивчаю й намагаюся довести теорію. Тож планую поставити медову пастку там, де він зазвичай ходить, і поспостерігати за його реакцією.
+Here is the Honey.	Ось мед.
+Oh, I need Honey to continue the study.	О, мені потрібен мед, щоб продовжити дослідження.
+That is the Honey that I ordered! You were sent by Dieshin right?	Це мед, який я замовляв! Тебе прислали з Dieshin, так?
+Have you heard about the Marin monster?	Ти чув про монстра Marin?
+It does look like the usual poring, but it has unique characteristic.	Він схожий на звичайного poring, але має унікальну особливість.
+Porings steal items if they see them on the ground. However, Marin has no interest in dropped items. So I was wondering, how come Marin doesn't pay attention to gathering items even though they are the same kind of monster as Porings.	Poring крадуть предмети, якщо бачать їх на землі. А Marin упущені предмети не цікавлять. Тож мені цікаво, чому Marin не звертає уваги на збирання предметів, хоч і того самого виду, що й Poring.
+But, this place is freaking cold.	Але тут до біса холодно.
+Here are the blankets.	Ось ковдри.
+Huh, whatever. But be careful! It's very slippery here.	Га, байдуже. Але обережно! Тут дуже слизько.
+Those are the Blankets that I ordered! You were sent by Dieshin right?	Це ковдри, які я замовляв! Тебе прислали з Dieshin, так?
+It arrived much faster than I thought. I want to test them right away!	Прибули набагато швидше, ніж я думав. Хочу негайно їх випробувати!
+Here is some hair~ a broken clock~!	Ось трохи волосся~ зламаний годинник~!
+Broken clock..? Hu hu..	Зламаний годинник..? Ху-ху..
+Hey~! Dude! You look like a very rich adventurer.	Гей~! Друже! Ти схожий на дуже багатого шукача пригод.
+I am a poor adventurer.	Я бідний шукач пригод.
+I have a gathering mission.	У мене завдання зі збору.
+Really? Hmm, oh right. You don't look sophisticated.	Справді? Хм, а, точно. На вишуканого ти не схожий.
+You are a poor adventurer~! Good luck!	Ти бідний шукач пригод~! Удачі!
+Gather Animal Skin	Зібрати Animal Skin
+Gather Peelings	Зібрати лушпиння
+Gather Tails	Зібрати хвости
+Gather Cookies	Зібрати печиво
+Gather Mustaches	Зібрати вуса
+But, where are the Skel-Bones?	Але де Skel-Bone?
+You don't have enough 'Skel-Bones'... You can find it when you hunt Skeletons.	У тебе не вистачає 'Skel-Bone'... Їх можна знайти, полюючи на Skeleton.
+To find Skeletons, you better check Payon Dungeon 1F, which is located in Archer Village, north of Payon.	Щоб знайти Skeleton, краще зазирни на 1-й поверх Payon Dungeon, що в Селищі лучників на північ від Payon.
+But, where is the Bear's Footskins and Animal Skins?	Але де Bear's Footskin і Animal Skin?
+You have to bring 10 Bear's Footskins' and '5 Animal Skins!	Треба принести 10 Bear's Footskin і 5 Animal Skin!
+You can find Bear's Footskin from Bigfoot and Animal Skin from Animals.	Bear's Footskin можна дістати з Bigfoot, а Animal Skin — із тварин.
+Bigfoot is around the north of Geffen field or the southeast of Payon field.	Bigfoot водиться на півночі поля Geffen або на південному сході поля Payon.
+But, where are the Worm Peelings and Garlets?	Але де Worm Peeling і Garlet?
+You have to bring '20 Worm Peelings' and '20 Garlets' to complete the mission.	Щоб виконати завдання, треба принести '20 Worm Peeling' і '20 Garlet'.
+You can get those items from 'Piere', 'Andre', 'Deniro', 'Vitata', 'Thief Bug', 'Female Thief Bug' and 'Male Thief Bug'.	Ці предмети можна дістати з 'Piere', 'Andre', 'Deniro', 'Vitata', 'Thief Bug', 'Female Thief Bug' і 'Male Thief Bug'.
+'Piere', 'Andre', 'Deniro' and 'Vitata' are in Ant Hell which is located near the Saint Darmain Fortress soutwest of Morocc.	'Piere', 'Andre', 'Deniro' і 'Vitata' водяться в Ant Hell біля фортеці Saint Darmain на південному заході від Morocc.
+'Thief Bug', 'Female Thief Bug' and 'Male Thief Bug' are int he Prontere Culvert. To get there, you need to be a volunteer of the Prontera Culvert's punitive force.	'Thief Bug', 'Female Thief Bug' і 'Male Thief Bug' — у Prontera Culvert. Щоб потрапити туди, треба записатися добровольцем до каральних сил Prontera Culvert.
+But, where are the Yoyo Tails, Acorns and Raccoon Leafs?	Але де Yoyo Tail, Acorn і Raccoon Leaf?
+You have to bring '10 Yoyo Tails,' '10 Acorns' and '10 Raccoon Leafs' to complete the mission.	Щоб виконати завдання, треба принести '10 Yoyo Tail', '10 Acorn' і '10 Raccoon Leaf'.
+You can get Yoyo Tails from 'Yoyo's', Acorn from 'Coco's' and Raccoon Leaf from 'Smokies'.	Yoyo Tail можна дістати з 'Yoyo', Acorn — із 'Coco', а Raccoon Leaf — зі 'Smokie'.
+You can find them easily around fields, but the field east of Ayothaya is the best spot for hunting all 3 monsters.	Їх легко знайти в полях, але найкраще місце для полювання на всіх 3 монстрів — поле на схід від Ayothaya.
+To get to Ayothaya, you better go to 'Aibakthing' in Alberta and pay his fare.	Щоб дістатися Ayothaya, краще звернися до 'Aibakthing' в Alberta й заплати йому за проїзд.
+But, where are the Well-baked Cookies and the Piece of Cake?	Але де Well-baked Cookie і Piece of Cake?
+You have to bring '5 Well-baked Cookies' and '1 Piece of Cake' to complete the mission.	Щоб виконати завдання, треба принести '5 Well-baked Cookie' і '1 Piece of Cake'.
+You can get Well-baked Cookie from 'Cookies' who wears red or green shirts.	Well-baked Cookie можна дістати з 'Cookie' в червоних чи зелених сорочках.
+For getting Piece of Cake, you should look for 'Mystcases'.	Щоб дістати Piece of Cake, шукай 'Mystcase'.
+Both monsters canbe found in the Toy Factory Warehouse or Toy Monitoring Room. To get there, ask Mr. Claus in the northeastern part of Al De Baran.	Обох монстрів можна знайти в Toy Factory Warehouse або Toy Monitoring Room. Щоб потрапити туди, звернися до пана Claus на північному сході Al De Baran.
+But, where are the Mole Whiskerss and Mole Claws??	Але де Mole Whiskers і Mole Claw??
+You have to bring '5 Mole Whiskers' and '3 Mole Claws' to complete the mission.	Щоб виконати завдання, треба принести '5 Mole Whiskers' і '3 Mole Claw'.
+You can get those items from 'Martins'.	Ці предмети можна дістати з 'Martin'.
+Martins can be found in the Mjolnir Dead Pit, but the second floor is dangerous, so be careful!	Martin водяться в Mjolnir Dead Pit, але другий поверх небезпечний, тож обережно!
+To get there, ask a Kafra Employee in Geffen, they can warp you there.	Щоб потрапити туди, звернися до працівниці Kafra в Geffen, вона може тебе туди перенести.
+Wow~ you did an excellent job!	Ого~ ти чудово впорався!
+Thank you very much. God bless you!	Щиро дякую. Хай тебе береже бог!
+Ha~! Ha~!	Ха~! Ха~!
+I will give you a reward as promised.	Я дам тобі нагороду, як і обіцяв.
+You are not an Eden group member. You are not qualified to access the bulletin board.	Ти не член Eden Group. Дошка тобі недоступна.
+^008800Wait a sec!!	^008800Стривай!!
+You cannot receive any more items because you're carrying too many items. Please try again after you lighten up.^000000	Ти не можеш отримати більше предметів, бо несеш забагато. Спробуй знову, коли полегшиш ношу.^000000
+Mission bulletin board for Lv41~55 adventurers.	Дошка завдань для шукачів пригод Lv41~55.
+Mission bulletin board.	Дошка завдань.
+Check the Missions.	Переглянути завдання.
+^000077Ok. Let's check the missions next time.^000000.	^000077Гаразд. Подивимося завдання наступного разу.^000000.
+Thara Frog Hunting	Полювання на Thara Frog
+Cruiser Hunting	Полювання на Cruiser
+Kukre Hunting	Полювання на Kukre
+Orc Baby Hunting	Полювання на Orc Baby
+Orc Warrior Hunting	Полювання на Orc Warrior
+Vadon Hunting	Полювання на Vadon
+Megalodon Hunting	Полювання на Megalodon
+Marse Hunting	Полювання на Marse
+Cornutus Hunting	Полювання на Cornutus
+Myst Hunting	Полювання на Myst
+Shellfish Hunting	Полювання на Shellfish
+Marine Sphere Hunting	Полювання на Marine Sphere
+You have completed the mission.	Ти виконав завдання.
+Here is your reward.	Ось твоя нагорода.
+You may now view the bulletin board.	Тепер можеш переглянути дошку.
+There is nothing special to do.	Нічого особливого робити не треба.
+[Mission Board Memo]	[Записка на дошці завдань]
+You have accepted the mission. For more details, please press 'alt + u' keys, you can get information from the Quest Window.	Ти взяв завдання. Докладніше — натисни 'alt + u' і подивись у вікні завдань.
+To get these missions, I need to Join the Eden Group first. I must find Secretary Lime Evenor and become a member.	Щоб отримати ці завдання, спершу треба вступити до Eden Group. Треба знайти секретаря Lime Evenor і стати членом.
+Here is the list of various adventures for level 56~70 adventurers.	Ось список різних пригод для шукачів пригод рівня 56~70.
+Lots of missions such as a Monster Hunting, Delivery Goods, Finding People.	Багато завдань: полювання на монстрів, доставка вантажів, пошук людей.
+Mission Numbers 1~5	Завдання № 1~5
+Mission Numbers 6~10	Завдання № 6~10
+Mission Numbers 11~15	Завдання № 11~15
+What is this Bandage?	Що це за бинт?
+Dangerous Alligators.	Небезпечні алігатори.
+That wasn't a mermaid...	Це була не русалка...
+My country is calling me!	Мене кличе батьківщина!
+Hunt Wild Boar	Полювання на диких кабанів
+Preparing the Summer	Підготовка до літа
+A Woman's Grudge	Жіноча образа
+Special ingredients	Особливі інгредієнти
+Puppet Master's Agony	Мука ляльковода
+Tiresome Flies	Набридливі мухи
+Dangerous Munak	Небезпечний Munak
+Make the World green	Зробімо світ зеленим
+Magic Wand	Чарівна паличка
+This mission is assigned by the Rekenber corporation from Lighthalzen. Below are the details.	Це завдання від корпорації Rekenber з Lighthalzen. Нижче подробиці.
+Rekenber corporation is about to launch a new project called 'Green Medical Center'. For the first product of the project, we are preparing well-being Bandages.	Корпорація Rekenber запускає новий проєкт 'Green Medical Center'. Як перший продукт проєкту ми готуємо оздоровчі бинти.
+Regarding the project, we need to research monster's reactions when they are wrapped with Rotten Bandages.	У межах проєкту нам треба дослідити реакцію монстрів, обмотаних Rotten Bandage.
+If you are interested, please hunt 30 Mummies and bring 30 Rotten Bandages. You can find them in the Pyramid West of Morocc.	Якщо цікаво, вполюй 30 Mummy й принеси 30 Rotten Bandage. Знайдеш їх у Pyramid на захід від Morocc.
+- Rekenber corporation chief director 'Julie E Delph' -	- Головна директорка корпорації Rekenber 'Julie E Delph' -
+This mission is assigned by the Comodo cooperative society. Below are the details.	Це завдання від кооперативного товариства Comodo. Нижче подробиці.
+Alligators have gone wild these days, they attack women and drunken people who hang out near the beach.	Останнім часом алігатори здичавіли й нападають на жінок і п'яних, що вештаються біля пляжу.
+This is a very shameful situation for us, the most wonderful vacation spot in Rune-Midgarts.	Це дуже ганебна ситуація для нас, найчудовішого курорту Rune-Midgarts.
+So, it would be very helpful if you hunt 30 Alligators to clean out this situation.	Тож дуже допоможе, якщо ти вполюєш 30 Alligator, щоб виправити ситуацію.
+This mission is assigned by an unknown client from Izlude.	Це завдання від невідомого замовника з Izlude.
+I have admired the beach of Izlude, ever since I was born.	Я захоплювався пляжем Izlude з самого народження.
+When I was young, I found a mysterious creature in the Izlude dungeon, I had never seen something like that before...	Замолоду я знайшов у підземеллі Izlude таємничу істоту, якої ніколи раніше не бачив...
+I instantly thought it was a mermaid. I was so supprised, I have studied about mermaids in whole my life.	Я одразу вирішив, що це русалка. Я так здивувався, що все життя вивчав русалок.
+But, as I studied harder, I found that the creature was not a mermaid... yes, It wasn't beautiful at all like other mermaids...	Але що більше я вивчав, то ясніше бачив, що це була не русалка... так, вона зовсім не була гарною, як інші русалки...
+I finally tracked down the fact that it was a Merman, not a Mermaid!	Нарешті я з'ясував, що це був Merman, а не русалка!
+Merman... I have wasted my life studying this monster! So please hunt 30 Mermans to make me feel better.	Merman... Я змарнував життя на вивчення цього монстра! Тож, будь ласка, вполюй 30 Merman, щоб мені полегшало.
+-- Izlude 'The Lost dream mermaid' --	-- Izlude, 'Втрачена мрія про русалку' --
+This mission is assigned by the government officer of the Rune-Midgarts Kingdom.	Це завдання від урядовця Королівства Rune-Midgarts.
+To prevent a flood in Prontera, we decided to build a huge dam to regulate the water supply.	Щоб запобігти повені в Prontera, ми вирішили збудувати величезну дамбу для регулювання води.
+But, we are shorthanded on supplies and we need to collect Fine Sand and Grit.	Але нам бракує матеріалів, і треба зібрати Fine Sand і Grit.
+So, we would like to ask for help. People, please bring us 10 Fine Sand and 30 Grit each so we can build the dam.	Тож ми просимо допомоги. Люди, принесіть нам 10 Fine Sand і 30 Grit, щоб ми могли збудувати дамбу.
+You can get those materials from Sand Man, I wish you good luck!	Ці матеріали можна дістати з Sand Man, бажаю удачі!
+-- Government officer of the Rune-Midgarts Kingdom, Dufre Kent --	-- Урядовець Королівства Rune-Midgarts, Dufre Kent --
+This mission is assigned by the Payon town hall.	Це завдання від ратуші Payon.
+Wild animals are always annoyances to farmers.	Дикі тварини завжди дошкуляють фермерам.
+They attack our farm and ruin whole crops!! We can't stand it anymore!	Вони нападають на наші ферми й нищать увесь урожай!! Ми більше не можемо цього терпіти!
+So, we would like to ask for the help from brave adventurers.	Тож ми просимо допомоги в хоробрих шукачів пригод.
+Please, hunt 30 Savages to save our crops!	Будь ласка, вполюйте 30 Savage, щоб урятувати наш урожай!
+You can easily find those monsters around our town and field.	Цих монстрів легко знайти довкола нашого міста й у полі.
+-- Payon town hall members --	-- Члени ратуші Payon --
+This mission is assigned by the Morocc blacksmith Aragham.	Це завдання від коваля з Morocc на ім'я Aragham.
+Hello~~~~, Adventurers! This is Aragham, the hottest blacksmith in Morocc!	Віта-а-аю, шукачі пригод! Це Aragham, найгарячіший коваль у Morocc!
+Anyway, I have a son named Aragam Junior, the cute one. Haha.	Хай там як, у мене є син Aragam Junior, такий милий. Ха-ха.
+He will be attending summer camp this summer, but he doesn't know how to swim.	Цього літа він їде в літній табір, але не вміє плавати.
+I want to teach him, but as you know I am a blacksmith, a far cry from swimming! Hehe.	Я хочу його навчити, але ж, як знаєте, я коваль, а не плавець! Хе-хе.
+But, I figured that if I make swim fins, it will be great for his confidence~!	Але я подумав, що якщо зроблю ласти, це додасть йому впевненості~!
+To make it, I need 30 Sticky Webfoots from a Roda Frog. Can you bring them to me?	Для цього мені потрібно 30 Sticky Webfoot від Roda Frog. Можете мені їх принести?
+PS. Do not compare me with Hollgrehenn or Antonio!!!!	P.S. Не порівнюйте мене з Hollgrehenn чи Antonio!!!!
+-- The hottest blacksmith, Morocc blacksmith Aragham --	-- Найгарячіший коваль, коваль із Morocc Aragham --
+This mission is assigned by an inventor Dorian from Izlude.	Це завдання від винахідника Dorian з Izlude.
+Have you heard the story that if women have a grudge on their mind, it will bring natural disasters.	Ти чув історію, що коли жінки тримають образу, це спричиняє стихійні лиха?
+Wow, so guys must watch out for those sensitive women! Make sure they don't have any grudges on you.	Ого, тож чоловікам треба стерегтися цих чутливих жінок! Стежте, щоб вони на вас не ображалися.
+Women can bring strange phenomenons with them!	Жінки можуть приносити з собою дивні явища!
+I am so intrigued with that story that I'm trying to prove that it can be true.	Мене так заінтригувала ця історія, що я намагаюся довести, що вона може бути правдою.
+So I need to make women upset! Haha, I know what a mean idea, right?	Тож мені треба засмутити жінок! Ха-ха, знаю, яка підла ідея, правда?
+But this is seriously just for studying... So please hunt 30 Sohee's who seems to be revived from victimized souls.	Але це справді лише для дослідження... Тож, будь ласка, вполюй 30 Sohee, що, здається, відродилися з душ жертв.
+So I can keep observing the case.	Щоб я міг і далі спостерігати за цим випадком.
+-- Elegance inventor Dorian --	-- Елегантний винахідник Dorian --
+This mission is assigned by Wallah from Payon.	Це завдання від Wallah з Payon.
+Hello, adventurer. How are you? How is your health?	Вітаю, шукачу пригод. Як ти? Як здоров'я?
+I am a pharmacist and I am having a hard time getting special ingredients lately.	Я фармацевтка, і останнім часом мені важко дістати особливі інгредієнти.
+Because I am a little sensitive girl, how can I possibly get those things by myself.	Я ж трохи чутлива дівчина, як я можу сама таке дістати.
+So, please help me. Just bring 40 Huge Leafs to me, that will be enough to complete my special medicine!	Тож, будь ласка, допоможи мені. Просто принеси мені 40 Huge Leaf, цього вистачить, щоб завершити мої особливі ліки!
+Please bring it as soon as possible, people need my medicine.	Будь ласка, принеси якомога швидше, людям потрібні мої ліки.
+-- Wallah --	-- Wallah --
