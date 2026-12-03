@@ -57671,3 +57671,603 @@ I give the massage. It	я роблю масаж. Спершу
 might hurt a bit at first...	може трохи боліти...
 ^3355FF*Rub Rub Rub*	^3355FF*Тре-тре-тре*
 *Knead Knead Knead*	*Мну-мну-мну*
+*Crrack C-c-c--c-crack*	*Хрусь Х-х-х--х-хрусь*
+*Crack Crack Crrrrrrack*	*Хрусь Хрусь Хрррррусь*
+*Rub Crrraaaaaaaaaack*^000000	*Тре Хрррррррррррусь*^000000
+Ooooooooh...	О-о-о-о-о-ох...
+I feel sooo	Мені так
+sore and yet	боляче й водночас
+soooooo good.	та-а-ак добре.
+Wait. Now I just	Стривай. Тепер мені
+feel goooood~	просто до-о-обре~
+So how was it?	То як?
+I hope it was refreshing.	Сподіваюся, підбадьорило.
+it's the best thing I can	це найкраще, що я можу
+give you to show my gratitude.	дати на знак вдячності.
+thank you so	так дякую
+I'll always pray for	Я завжди молитимуся за
+your safety on your	твою безпеку в
+your adventures~	твоїх пригодах~
+You've spoken	Ти говорив
+with Clitzer? How	із Кліцером? Як
+is he? What did he say?	він? Що він сказав?
+He asked you to	Він попросив тебе
+deliver this flower	передати мені цю квітку?
+to me? How sweet~	Як мило~
+Thank you very much,	Щиро дякую,
+kind adventurer~	добрий шукачу пригод~
+Ah, I'm so rude!	Ах, як я нечемна!
+I've been calling you	Я весь час звала тебе
+''adventurer'' this whole	«шукачем пригод», поки
+time you've been helping	ти мені допомагав!
+me! Would you please	Скажи, будь ласка,
+tell me your name?	своє ім'я?
+Such a lovely name~	Яке гарне ім'я~
+I promise that I won't ever	Обіцяю, що ніколи його
+forget it. Oh, and if you pass by Einbech, would you thank Clitzer for the flower for me please?	не забуду. О, і якщо будеш проходити через Einbech, подякуй, будь ласка, Кліцеру за квітку від мене?
+A-and... And...	І-і... І...
+I really miss him a lot.	Я дуже за ним сумую.
+^333333*Sob Sob...*^000000	^333333*Схлип Схлип...*^000000
+I didn't catch that.	Я не розчула.
+Would you please tell	Скажи, будь ласка,
+me your name again?	своє ім'я ще раз?
+you ran into my father!	ти натрапив на мого батька!
+By all means,	Хай що буде,
+try to avoid my dad!	уникай мого тата!
+He doesn't trust anyone	Він не довіряє нікому,
+who's not considered part	хто не належить
+of the upper class, even	до вищого класу, навіть
+adventurers like you!	таким шукачам пригод, як ти!
+take this Violin and	візьми цю Скрипку й
+try to make it to Clitzer	спробуй цього разу дістатися до Кліцера?
+this time? Thank you	Дякую за
+for your help~	допомогу~
+Oh, please send my	О, будь ласка, передай від мене
+regards to Clitzer for me.	вітання Кліцеру.
+I wish I could comfort	Хотіла б я втішити
+him in person, but this	його особисто, але поки
+is the best I can do for now.	що це найкраще, що я можу.
+from before, aren't you?	з минулого разу, правда?
+Sadly, there isn't much	На жаль, тут мало
+to do around here. This	чим зайнятися. Це
+place is basically like	місце для мене як
+a prison to me...	в'язниця...
+Oh, you've met Clitzer?	О, ти зустрів Кліцера?
+Isn't he so kind, such	Хіба він не такий добрий,
+a perfect gentleman?	справжній джентльмен?
+I really wish I could	Я так хотіла б
+see him, but it's almost	його побачити, але це майже
+impossible. My parents think	неможливо. Батьки вважають,
+he's not good enough for me,	що він мене не вартий,
+but they're wrong! What am	але вони помиляються! Що ж
+I going to do? Oh, Clitzer...	мені робити? Ох, Кліцере...
+Well, maybe I can't see	Що ж, може, я не можу
+him, but would you give	його побачити, але чи не передаси
+my violin to Clitzer for me?	мою скрипку Кліцеру?
+I used to play this for him	Я колись постійно грала
+all the time...	на ній для нього...
+I'm sorry to trouble you,	Вибач, що турбую,
+but please understand	але, будь ласка, зрозумій,
+that I want to comfort my	що я хочу втішити мого
+Clitzer in any way that	Кліцера будь-яким
+I possibly can. Thank	можливим способом. Щиро
+you so much, adventurer...	дякую, шукачу пригод...
+[Clitzer]	[Кліцер]
+Look out, world!	Тримайся, світе!
+I'm gonna become	Я стану
+worthy of Calla's love!	гідним кохання Калли!
+Someday, maybe even her	Колись, може, навіть її
+parents will approve me!	батьки мене приймуть!
+What should I wear?!	Що ж мені вдягти?!
+I can't for the life of me	Хоч убий, не можу
+figure this out! Something,	зрозуміти! Щось,
+um, formal? I've never worn	е-е, офіційне? Я ніколи
+anything like that before!	нічого такого не вдягав!
+What's that you've got	Що це в тебе
+there? I've seen something	таке? Я вже бачив щось
+like that before. It's called	подібне. Це називається
+a Tuxedo, right? Something	Tuxedo, так? Щось таке
+like that would be perfect!	було б ідеально!
+Give it to him.	Віддати йому.
+I can have this?	Можна мені це?
+Finally, I have something	Нарешті в мене є щось
+nice enough to wear to meet	досить гарне, щоб піти на зустріч
+Calla's mom! What a relief!	з мамою Калли! Яке полегшення!
+You've been helping me all	Ти весь цей час мені допомагав,
+this time and I haven't properly expressed my gratitude. I'm sorry	а я так і не подякував як слід. Вибач,
+if I've been too absorbed in my own problems. I may be poor, but I need to repay you somehow...	якщо я надто заглибився у власні проблеми. Може, я й бідний, але мушу якось тобі віддячити...
+Why don't you have this	Чому б тобі не взяти цю
+ore? I don't know how	руду? Не знаю, наскільки вона
+valuable it is, but I know	цінна, але знаю,
+that it's pretty rare. It may	що досить рідкісна. Може,
+even be useful to you later~	вона тобі згодом знадобиться~
+you've really opened	ти справді відкрив
+my eyes. From now on,	мені очі. Відтепер
+I'll do my best to earn the	я щосили намагатимуся заслужити
+approval of Calla's parents and	схвалення батьків Калли й
+become worthy of Calla's love.	стати гідним її кохання.
+But how can I get	Але де ж дістати
+a Tuxedo? Ooh, I hope	Tuxedo? Ох, сподіваюся,
+it doesn't cost too much	це не надто дорого,
+zeny or I won't be able to	бо інакше я нескоро
+get one of those soon...	його дістану...
+Noooooo!	Ні-і-і-і!
+I've got to find	Мені треба знайти
+the perfect thing	ідеальне вбрання,
+to wear or Calla's	бо мама Калли
+mother might ^FF0000hate^000000 me!	мене ^FF0000зненавидить^000000!
+What am I gonna do?!	Що ж мені робити?!
+Okay, nothing too flashy	Гаразд, нічого надто яскравого
+or revealing. Can't let her	чи відвертого. Не можна, щоб вона
+think I'm wild, immature or	подумала, що я шалений, незрілий
+unpredictable. Should I	чи непередбачуваний. Що мені
+wear suspenders or a belt?!	вдягти: підтяжки чи пасок?!
+Think, Clitzer, think!	Думай, Кліцере, думай!
+Okay, no fun colors.	Гаразд, жодних веселих кольорів.
+I don't want her to	Не хочу, щоб вона
+think I'm not serious	подумала, що я несерйозно
+about Calla. Stripes	ставлюся до Калли. Смужки
+might be bad too...	теж можуть бути поганим вибором...
+You did something for	Ти щось зробив для
+the Kapellthaines?	Капельтайнів?
+that Calla's mother	що мама Калли
+wants me to have tea	хоче випити зі мною
+with her? Holy moley...!	чаю? Оце так...!
+I-I I'll need something	М-мені ж знадобиться щось
+nice to wear, right? Oh.	гарне, щоб удягти, так? О.
+Wow. This is so sudden!	Ого. Так раптово!
+W-what should I do?	Щ-що ж мені робити?
+This monkey suit	Цей костюм,
+that I've got on just	що на мені,
+won't do! Arrrgh! But I've	не підійде! А-а-ах! Але з усього
+already outgrown all of my	гарного одягу я вже
+nice clothes already. Boy,	виріс. Ох,
+am I in a pickle...	ну я й ускочив...
+What can I do to	Що мені зробити, щоб
+get Calla's parents	батьки Калли прийняли
+to accept me as her	мене як її
+boyfriend? I can't	хлопця? Нічого не
+think of anything...	можу вигадати...
+You've given her	Ти віддав їй
+the flower? That's	квітку? Це
+great! Thank you,	чудово! Дякую,
+thank you so mu--	щиро дяку--
+Gosh! I was thinking so	Боже! Я так багато думав
+much about myself that	про себе, що
+I forgot to ask you for your	забув спитати твоє
+name! I'm sorry for being	ім'я! Вибач, що я
+so knuckle-headed...	такий бовдур...
+That's very nice. Thank you,	Дуже гарне. Дякую,
+I'm really grateful for your help. Although I can't see Calla in	я справді вдячний за твою допомогу. Хоч я й не можу побачити Каллу
+person, I can at least send	особисто, принаймні можу передати
+my regards if you help me.	їй вітання, якщо ти допоможеш.
+I feel so much	Мені набагато
+better now. Oh!	краще. О!
+When you have the	Коли матимеш
+time, why don't you talk	час, чому б не поговорити
+to my mother? She always	з моєю мамою? Вона завжди
+likes meeting my friends.	любить знайомитися з моїми друзями.
+Oh, don't be	О, не
+so nervous~	хвилюйся так~
+But would you please	Але скажи, будь ласка,
+tell me your name again?	своє ім'я ще раз?
+I couldn't hear you...	Я не розчув...
+Have you left to	Ти вже пішов
+see Calla for me yet?	до Калли?
+I'm sorry if I sound	Вибач, якщо я здаюся
+pretty demanding...	надто вимогливим...
+Anyway, please	Хай там як, будь ласка,
+remember to bring	не забудь принести
+Calla ^FF00001 Flower^000000 for me.	Каллі ^FF00001 Flower^000000 від мене.
+It doesn't need to be	Не обов'язково щось
+fancy, an ordinary one	вишукане, звичайна
+should be just fine.	підійде.
+Aren't you tired of hearing	Хіба тобі не набридло слухати,
+me moan and whine about	як я стогну й скиглю про
+lost love? ^333333*Siiiiigh...*^000000	втрачене кохання? ^333333*Зі-і-і-ітхає...*^000000
+Hey, this violin...	Гей, ця скрипка...
+Calla used to play	Калла колись грала
+such beautiful music	мені на ній таку
+on this for me. Did	чудову музику. Це
+she give this to you?	вона тобі її дала?
+I see. Calla must have	Зрозуміло. Калла, мабуть,
+known that I'm all broken up	знала, що я зараз
+right now. She's too good to	зовсім розбитий. Вона така
+to me. How can she consider	добра до мене. Як вона може зважати
+my feelings before thinking	на мої почуття, перш ніж думати
+about herself?	про себе?
+I know I'm being	Знаю, я нахабний,
+shameless, but I have	але маю
+a favor to ask. Adventurer,	прохання. Шукачу пригод,
+would you please send	чи не надішлеш
+Calla a present for me?	Каллі подарунок від мене?
+just give her ^FF00001 Flower^000000.	просто віддай їй ^FF00001 Flower^000000.
+I don't have the zeny and	У мене немає zeny, і
+I don't think I'm welcome	не думаю, що мені раді
+at Kapellthaine Manor.	в Маєтку Капельтайнів.
+Here, in return, I'll	Ось, навзамін я
+give you this health	зроблю тобі оздоровчий
+massage. It's not a	масаж. Це не
+big deal, but when I'm	бозна-що, але коли я
+done, your mind and body	закінчу, твій розум і тіло
+will be refreshed. Here goes!	посвіжішають. Почнімо!
+^3355FF*Knead Knead*	^3355FF*М'ну М'ну*
+*Press Press Press*	*Тисну Тисну Тисну*
+*C-c-c-c-c-c-crack!*	*Х-х-х-х-х-х-хрусь!*
+Oh--	О--
+Hell yeah!	Ох ти ж!
+That's the stuff!	Оце те, що треба!
+1 Flower to Calla for me?	1 Flower Каллі від мене?
+I'm sorry for troubling you... 	Вибач, що турбую...
+I really appreciate your	Я справді ціную твоє
+sympathy, but I'm merely	співчуття, але я лише
+a coward and a fool.	боягуз і дурень.
+I'm a coward for doing	Боягуз, бо нічого не роблю
+nothing about my feelings	зі своїми почуттями,
+and an idiot for falling in love with such a high class girl in	і дурень, бо взагалі закохався в дівчину з такого вищого класу
+the first place... Oh, Calla...	з самого початку... Ох, Калло...
+That faintly sweet	Цей ледь солодкий
+and pleasant scent...	і приємний аромат...
+It's just like the fragrance	Зовсім як пахощі,
+they use in Calla's house.	які використовують у домі Калли.
+Ah, so you visited	А, то ти навідав
+Calla in Einbroch?	Каллу в Einbroch?
+I miss her sooo much!	Я та-а-ак за нею сумую!
+Is she doing alright?	У неї все гаразд?
+Calla's so beautiful.	Калла така гарна.
+And she's so lovely.	І така мила.
+Every time I close my	Щоразу, як заплющую
+eyes, I can still see	очі, я досі бачу
+her lovely smile.	її чарівну усмішку.
+silly, but I can't help	безглуздо, але нічого
+it. I know I'm acting like	не можу вдіяти. Знаю, я поводжуся як
+a complete idiot. But I'd	повний ідіот. Але я
+give anything to see her...	віддав би все, щоб її побачити...
+Just don't listen	Просто не слухай
+to anything I say.	нічого, що я кажу.
+I'm just a poor fool	Я просто бідний дурень,
+in love with the wrong	закоханий не в ту
+person. That has to be it...	людину. Мабуть, так і є...
+that you really want	чого справді хочеш
+in life, but it's just	у житті, але воно
+beyond your grasp?	поза досяжністю?
+I wish I were more	Хотів би я бути більше
+like you adventurers.	схожим на вас, шукачів пригод.
+People like you never	Такі, як ви, ніколи,
+seem to give up, no matter	здається, не здаються, хоч які
+what the obstacles may be.	не були перешкоди.
+But I'm so helpless...	А я такий безпорадний...
+I can't even see	Я навіть не можу побачити
+the one person that	єдину людину, яку
+I love. We've just so	кохаю. Ми такі
+different that it's not	різні, що це вже
+even possible anymore...	навіть неможливо...
+[Megass]	[Мегас]
+want from me?!	хочеш від мене?!
+Guards...!	Варта...!
+Sweep the driveway with	Підметіть доріжку
+this guy's face and keep	обличчям цього хлопця й бийте
+punching the stomach	його в живіт,
+until there's nothing	поки нічого не
+left to throw up!	залишиться для блювання!
+That's my	Це
+daughter's Violin.	Скрипка моєї доньки.
+I gave that to her	Я подарував її їй
+for her sweet sixteen...	на шістнадцятиліття...
+It's bad enough to	Мало того, що
+intrude into my house,	вдерся в мій дім,
+but to steal from my Calla?!	то ще й обікрав мою Каллу?!
+You've crossed the line, punk!	Ти перейшов межу, шмаркачу!
+Guards! Get over here!	Варта! Сюди!
+Men, I want you to	Хлопці, я хочу, щоб ви
+knock the wind out	вибили дух
+of this fool and anything	із цього дурня й усе, що ще
+else that might be inside!	в ньому є!
+Make sure that if this punk	Подбайте, щоб якщо цей шмаркач
+wakes up, it won't be today!	прийде до тями, то не сьогодні!
+A vagabond like	Такий волоцюга, як
+you setting foot	ти, ступив
+into my home!?	у мій дім!?
+Unthinkable!	Немислимо!
+Leave immediately	Негайно забирайся,
+before I report you	поки я не доповів на тебе
+to the authorities	властям за
+for trespassing!	незаконне проникнення!
+[Satra]	[Сатра]
+home is extravagantly	дім розкішно
+splendid and to approach	пишний, і наблизитися
+any Kappelthaine is an	до будь-кого з Капельтайнів —
+honor to most commoners.	честь для більшості простолюдинів.
+However, Clitzer	Проте Кліцерові
+has no reason to feel so	нема чого так
+intimidated. Tell the poor	боятися. Скажи бідному
+boy that he's earned the	хлопцеві, що він заслужив
+honor of speaking with me.	честь говорити зі мною.
+Ho ho ho ho~	Хо-хо-хо-хо~
+Welcome adventurer,	Ласкаво просимо, шукачу пригод,
+I so enjoy our little chats.	я так люблю наші маленькі бесіди.
+Hors d'oeuvre?	Закуску?
+Oh! You can't enjoy	О! У такому стані
+any food in that state!	їжею не насолодишся!
+Your hands are atrociously	Твої руки жахливо
+grimy! May I ask why?	брудні! Можна спитати чому?
+In my excitement,	У захваті я
+I nearly forgot that	ледь не забула, що ти
+Coals to me again!	знову приніс мені Coal!
+My apologies~	Перепрошую~
+You've brought so much Coal	Ти приніс мені стільки Coal,
+to me, I'm convinced that you're much more diligent than those	що я переконана: ти набагато старанніший за тих
+languid peasants in Einbech.	млявих селюків з Einbech.
+I appreciate that you've labored so much to win my favor.	Ціную, що ти так трудився, аби здобути мою прихильність.
+Hm, what was that?	Гм, що-що?
+Someone else provided	Ці Coal зібрав хтось
+these Coals and you were	інший, а ти лише
+only delivering them? Then	доставляв? Тоді
+who actually gathered these?	хто ж їх насправді зібрав?
+Ah, Clitzer?	А, Кліцер?
+I must say, that's	Мушу сказати, це
+a very humble name.	дуже скромне ім'я.
+Yet it's so familiar...	Та воно таке знайоме...
+Ah, I recall there	А, пригадую, був
+was a hooligan that	один хуліган, що
+has been pestering my	докучав моїй
+daughter named Clitzer.	доньці, на ім'я Кліцер.
+Perhaps they are one	Можливо, це один
+and the same. Hmm...	і той самий. Гм...
+I remember that he was	Пам'ятаю, що він був
+rather shabby looking and	досить обшарпаний і
+lacked any semblance of	не мав жодного уявлення про
+etiquette whatsoever. Clearly,	етикет. Очевидно,
+he is a fool and a coward, but now I see that he is sincere.	він дурень і боягуз, але тепер я бачу, що він щирий.
+It might not be possible	Можливо, не вийде
+to let him go out with my	одразу дозволити йому зустрічатися з моєю
+daughter straight away, but	донькою, але
+I will invite him for a spot of	я запрошу його на чашечку
+tea. And if Calla likes him,	чаю. А якщо він подобається Каллі,
+well, he must be special.	що ж, він, мабуть, особливий.
+For a humble peasant,	Для скромного селюка
+this must be like a dream	це, мабуть, як здійснена
+come true! And to have tea	мрія! А пити чай
+with Clitzer. Oh, what would	із Кліцером. Ох, що б
+the girls say? Ah, but I did	сказали дівчата? Ах, та я ж
+marry that oafish Megass~	вийшла за того неотесаного Мегаса~
+Anyway, when you next	Хай там як, коли наступного разу
+meet Clitzer, please tell	зустрінеш Кліцера, скажи
+him to pay me a visit soon.	йому скоро до мене навідатися.
+Oh, and remind him to dress	О, і нагадай йому вдягтися
+appropriately for this special	належно для цієї особливої
+occasion. Ho ho ho ho ho~	нагоди. Хо-хо-хо-хо-хо~
+I beg your pardon?	Перепрошую?
+I believe I may have	Здається, я
+misheard you. Ho ho ho ho~	недочула. Хо-хо-хо-хо~
+It seems you've	Схоже, ти
+forgotten your ^FF0000Coals^000000.	забув свої ^FF0000Coal^000000.
+A silly mistake, but one	Безглузда помилка, але
+I'm willing to overlook.	я готова її пробачити.
+Why hello~	Ну привіт~
+Your visits have	Твої візити останнім
+recently been quite	часом досить
+delightful, fair adventurer.	приємні, любий шукачу пригод.
+Continue to show	Продовжуй виявляти
+your appreciation	свою вдячність
+and dedication to me	і відданість мені,
+and you'll soon be known	і скоро тебе знатимуть
+to be my most favored	як мого найулюбленішого
+commoner. Ho ho ho ho~	простолюдина. Хо-хо-хо-хо~
+I'm sure you've noticed	Певна, ти вже помітив
+the strained relationship	напружені стосунки
+between Einbroch and Einbech	між Einbroch та Einbech.
+by now. It's a shame, really.	Справді шкода.
+As Einbroch grew wealthier	Що багатшим ставав Einbroch
+and Einbech became more	і що біднішим — Einbech,
+destitude, the affluent began	то більше заможні почали
+despising the impoverished.	зневажати бідних.
+I suppose it follows that the poor started to resent the rich.	Мабуть, і бідні почали ненавидіти багатих.
+It might be said that	Можна сказати, що
+both towns have been	обидва міста
+trying to take advantage	намагалися використати
+of each other, but it's	одне одного, але
+clear that Einbroch has	ясно, що Einbroch
+always had the upper hand.	завжди мав перевагу.
+In fact, because of	Власне, через
+this rift between our	цей розлам між нашими
+cities, our families are	містами наші родини
+taught not to associate	вчать не водитися
+with the people of Einbech.	з людьми з Einbech.
+Now, I believe that most	Що ж, я вважаю, що більшість
+people who live in Einbech	людей, які живуть в Einbech, —
+are peons, but that does not	чорноробочі, але це не
+mean I will not give them a	означає, що я не дам їм
+chance to prove their worth.	шансу довести свою цінність.
+Why should I deprive	Навіщо мені позбавляти
+the lowly of my gracious	низьких моєї милостивої
+presense if they prove	присутності, якщо вони доведуть,
+themselves meritable?	що на неї заслуговують?
+Oh, that was scrumptious!	О, це було чудово!
+If you wish to pay me another	Якщо захочеш ще раз мене
+visit, don't forget to bring some Coal with you. Tah tah~	навідати, не забудь принести трохи Coal. Бувай~
+Oh, my apologies!	О, перепрошую!
+I suppose you're just	Гадаю, ти просто
+here for sight seeing,	оглядаєш визначні місця
+or perhaps you're running	чи, може, виконуєш
+some sort of adventurer's	якесь доручення
+errand. Am I right?	шукача пригод. Я права?
+I know you well enough	Я досить добре тебе знаю,
+to know that you wouldn't	щоб знати, що ти не був би
+be so rude as to stop by	таким нечемним, щоб зайти
+and chat without bringing	поговорити, не принісши
+any ^FF0000Coal^000000. Ho ho ho ho~	трохи ^FF0000Coal^000000. Хо-хо-хо-хо~
+^333333*Titter~*^000000	^333333*Хихикає~*^000000
+Why, if it isn't my	Ну хіба ж це не мій
+intrepid adventurer.	безстрашний шукач пригод.
+My word!	Боже мій!
+all of that dirty Coal	увесь той брудний Coal
+with you? You poor,	із собою? Бідолашне,
+impoverished thing.	злиденне створіння.
+Oh! Dear me,	О! Леле,
+I've nearly forgotten~	я ледь не забула~
+How divinely silly of me!	Як божественно безглуздо з мого боку!
+Once again, I graciously	Знову я милостиво
+accept your small gift on	приймаю твій маленький подарунок
+behalf of the Kappellthaines.	від імені Капельтайнів.
+Let me share a little	Дозволь розповісти трохи
+bit of history concerning	з історії
+our lovely Einbroch. At one	нашого чудового Einbroch. Колись
+time, there was only Einbech,	був лише Einbech,
+the mining village. You can	шахтарське селище. Можеш
+imagine how long ago that was.	уявити, як давно це було.
+However, the minerals	Проте мінерали
+and ores mined in Einbech	й руду, видобуті в Einbech,
+need to be processed and	треба обробляти й
+refined in factories that were	очищати на фабриках, які
+all built in a nearby industrial complex which became Einbroch.	всі збудували в сусідньому промисловому комплексі, що став Einbroch.
+Now every citizen in	Тепер кожен мешканець
+Einbroch is wealthy and	Einbroch заможний, і
+it's well known that there	загальновідомо, що
+is a higher standard of	рівень життя тут вищий,
+living here than in Einbech.	ніж в Einbech.
+Goodness, I believe	Боже, здається,
+it's time for a spot of tea~	час для чашечки чаю~
+The next time you wish to have	Наступного разу, коли захочеш
+an audience with me, it would	аудієнції зі мною, тобі
+behoove you to bring another	годилося б принести ще один
+gift of Coal. Toodles~	подарунок із Coal. Бувай~
+My apologies, but you	Перепрошую, але ти
+must first prove to me	спершу мусиш довести,
+that you are worthy of	що гідний
+conversation. Why don't	розмови. Чому б тобі
+you deliver more of those	не принести ще тих
+^FF0000Coals^000000, mmm?	^FF0000Coal^000000, м-м?
+After all, I have no other	Зрештою, в мене немає іншого
+means of knowing whether	способу дізнатися, чи
+or not you appreciate the time	цінуєш ти час,
+I sacrifice by socializing with	яким я жертвую, спілкуючись із
+someone of your status.	кимось твого становища.
+My, you've already	О, ти вже
+brought the Coal?	приніс Coal?
+How charmingly	Як чарівно
+prompt you are~	вчасно~
+On behalf of the	Від імені
+Kappellthaine family,	родини Капельтайнів
+I shall ignore your lowly	я не зважатиму на твоє низьке
+status and graciously	становище й милостиво
+accept your small gift.	прийму твій маленький подарунок.
+Do you hail from	Ти родом з
+Einbech, adventurer?	Einbech, шукачу пригод?
+Ah, the Rune-Midgarts	А, королівство
+kingdom! I've visited your	Rune-Midgarts! Я бувала у вашій
+country. It's quite quaint	країні. Вона досить мила,
+and Jawaii is very lovely.	а Jawaii просто чарівний.
+Well, I shall try to	Що ж, я спробую
+find some use for these.	знайти цьому застосування.
+I'm afraid the gift I've asked	Боюся, подарунок, який я прошу
+from you isn't very practical.	в тебе, не надто практичний.
+How is Coal usually used?	Як зазвичай використовують Coal?
+Ah, I have a novel idea!	А, у мене чудова ідея!
+intoxicatingly wild if	п'янко зухвало, якби
+Megass were to hold one	Мегас влаштував одну
+of those social functions that	з тих світських розваг, які
+the lower classes are so fond	так люблять нижчі класи?
+of? A 'barbeque,' yes?	«Барбекю», так?
+In any case, if you	Хай там як, якщо
+bring me more of that	принесеш мені ще того
+Coal, you would be even	Coal, ти будеш ще
+more favored by me and	більше в мене в пошані й
+you'll become a recipient	отримаєш мою
+of my good graces. Ho ho~	прихильність. Хо-хо~
+A wandering adventurer...?	Мандрівний шукач пригод...?
+How ravishingly delightful!	Як захопливо чарівно!
+You must have risked life and	Ти, мабуть, ризикував життям і
+limb to sneak past my husband	здоров'ям, щоб прокрастися повз мого чоловіка
+to enjoy the captivating sights	й насолодитися чарівними видами
+of my home. Ho ho ho ho~	мого дому. Хо-хо-хо-хо~
+Since you're a very	Оскільки ти дуже
+unique guest, I shall	незвичайний гість, я
+give you a unique honor	дарую тобі незвичайну честь
+and deign to converse	і зволю поговорити
+with you, adventurer.	з тобою, шукачу пригод.
+Einbech exists to provide	Einbech існує, щоб забезпечувати
+my family with coal and	мою родину вугіллям і
+materials from their mines.	матеріалами зі своїх шахт.
+It's a natural law: workers	Це закон природи: робітників
+must be led by a chosen few.	мають вести обрані.
+It's delightfully	Чарівно
+ludicrous to see those	смішно бачити, як ті
+workers aspire to reach	робітники прагнуть досягти
+our heights of social	наших висот суспільного
+prestige. Ho ho ho ho~	престижу. Хо-хо-хо-хо~
+Oh, I haven't spoken to	О, я цілу вічність не говорила
+someone from a lower	з кимось із нижчого
+class in ages! It feels	класу! Це так
+so forbiddenly exciting!	заборонено захопливо!
+Well adventurer, that's 	Що ж, шукачу пригод, на цьому
+the end of our informal	наша неформальна
+chat. I'll even grant you	бесіда закінчена. Я навіть дозволяю
+full permission to boast	тобі хвалитися
+of the fact that you've	тим, що ти
+spoken to Lady Satra.	говорив із Леді Сатрою.
+If you do wish for	Якщо захочеш, щоб
+me to share words with	я ще раз удостоїла тебе
+you once more, prove to	словом, доведи
+me that you're worthier	мені, що ти гідніший
+than the other peons of	за інших чорноробочих
+my graceful presense.	моєї милостивої присутності.
+Oh, I have a marvelous	О, у мене чудова
+idea! Why don't you bring	ідея! Чому б тобі не принести
+me ^990000Coals^000000? It's not impossible	мені ^990000Coal^000000? Це не неможливо
+for someone like yourself, but	для такого, як ти, але
+this kind of task will require	таке завдання вимагатиме
+some effort on your part.	від тебе певних зусиль.
+Tah tah,	Бувай,
+A wandering	Мандрівний
+adventurer...?	шукач пригод...?
+How sinfully	Як гріховно
+intriguing!	інтригуюче!
+Oh, do not worry.	О, не хвилюйся.
+I'm sure the beauty of	Певна, краса
+my home has captured your	мого дому розпалила твою
+curiosity. My brutish excuse	цікавість. Мій грубий, з дозволу сказати,
+for a husband would have you	чоловік побив би тебе,
+beat if he found you...	якби знайшов...
+But I'm far more genteel	Але я набагато шляхетніша
+than Megass. You're more	за Мегаса. Ти можеш
+than welcome to enjoy the	вільно милуватися
+furnishings. Ho ho ho ho~	обстановкою. Хо-хо-хо-хо~
+[Kaijeta]	[Кайджета]
+My son learned	Мій син багато
+an awful lot from	навчився з
+your good example.	твого доброго прикладу.
+As a mother, I really	Як мати, я справді
+appreciate everything	вдячна за все, що
+you've done for him.	ти для нього зробив.
+Well, adventurer,	Що ж, шукачу пригод,
+I will be praying for	я молитимуся за
+your safety wherever	твою безпеку, хоч куди
+your journeys may	заведуть тебе
+take you.	мандри.
+Thank you for helping	Дякую, що допомагаєш
+my son Clitzer. Sadly, the	моєму синові Кліцеру. На жаль,
+little fool doesn't have any	мій дурник не має ані
+clue when it comes to certain	найменшого уявлення про деякі
+things like choosing clothing.	речі, як-от вибір одягу.
+He gets so nervous about it!	Він так через це нервує!
+A man should wear nice	Чоловік має носити гарний
+clothes, like a Formal Suit	одяг, як Formal Suit
+or a Tuxedo, for important	чи Tuxedo, на важливі
+meetings and special occasions.	зустрічі й особливі нагоди.
+Hopefully, he'll learn that soon.	Сподіваюся, він скоро цього навчиться.
+I can't bear to see the	Не можу дивитися, як
+petty hatred between our	дріб'язкова ненависть між нашими
+two towns stop my son from	двома містами заважає синові
+seeing the woman he loves...	бачитися з жінкою, яку він кохає...
+Thank you for helping my	Дякую, що допомагаєш моєму
+son. He may look like a fool	синові. Він може здаватися дурнем,
+for falling in love with someone from Einbroch, but he's an honest	бо закохався в дівчину з Einbroch, але він чесний,
+hard working man.	працьовитий чоловік.
+Then again, it was bound to	Утім, рано чи пізно це мало
+happen sometime. Einbech is	статися. Einbech —
+a very poor town while Einbroch	дуже бідне місто, а Einbroch —
+is a very rich town. I'd understand if you don't agree, but opposites attract sooner or later.	дуже багате. Зрозумію, якщо ти не згоден, але протилежності рано чи пізно притягуються.
+If my son and Calla can	Якщо мій син і Калла зможуть
+work things out, maybe it	усе владнати, може, це
+would improve relations	покращить стосунки
