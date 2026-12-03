@@ -83157,3 +83157,603 @@ Defending has failed.	Захист не вдався.
 KungKung attacks the back of your hand with its sharp claw.	КунгКунг б'є гострим кігтем по тильному боці твоєї руки.
 Defending was successful.	Захист вдався.
 You can start attack now.	Тепер можеш починати атаку.
+Do you want to challege?	Хочеш кинути виклик?
+You have used all your Flag Points.	Ти використав усі бали прапорця.
+Let's move on to the next game.	Переходьмо до наступної гри.
+- ~ B 1 ~ -	- ~ П 1 ~ -
+Rock Paper Scissors practice room	Кімната тренувань «Камінь, ножиці, папір»
+ChamChamCham practice room	Кімната тренувань ЧамЧамЧам
+[Interview Cat]	[Кіт-інтерв'юер]
+[Waiting Cat]	[Кіт, що чекає]
+I can't do it if you can't pay!	Не можу, якщо не заплатиш!
+Let me consider...	Дай подумати...
+Ok! Take your time to consider!	Гаразд! Думай скільки треба!
+The Archangel Wing has been taken out!	Archangel Wing дістали!
+Take it!	Бери.
+Not bad.	Непогано.
+Aha... a stone that disappears after absorbing the curse or magical affect instead of the holder.	Ага... камінь, що зникає, поглинувши прокляття чи магічну дію замість власника.
+Used in holy magic?	Використовують у святій магії?
+6 Salt Bags. Silver Crosses and Sharpened Bamboos, please.	6 мішків солі. Silver Cross і загострений бамбук, будь ласка.
+Not today.	Не сьогодні.
+Why not take a stroll in Malaya today?	Чому б не прогулятися сьогодні Malaya?
+Of course, you'll still encounter ghosts here and there.	Звісно, тут і там ти все одно зустрічатимеш привидів.
+Come back when you've given them all out.	Повертайся, коли все роздаси.
+Thanks for your concern, but I couldn't make any because I ran out of materials.	Дякую за турботу, але я не зміг нічого зробити, бо закінчилися матеріали.
+Shame, is it not?	Шкода, правда?
+I do hope there's somebody willing to get them for me.	Сподіваюся, знайдеться хтось, хто захоче їх для мене дістати.
+To be honest, I do not believe that this Holy Artifact has any abilities.	Чесно кажучи, я не вірю, що цей Святий артефакт має якісь здібності.
+It's just for the peace of mind.	Він просто для душевного спокою.
+I'm sorry I ignored you.	Вибач, що я тебе ігнорував.
+Go to Kiko in Mumbaki at Baryo Mahiwaga and deliver the Cast Iron Cauldron.	Іди до Кіко в Мумбакі в Baryo Mahiwaga й доставте Cast Iron Cauldron.
+I'll do it.	Я зроблю.
+Is that so.	Он як.
+- The troubled villagers desire your belongings because you fend off the ghosts. -	- Стривожені селяни хочуть твої речі, бо ти відганяєш привидів. -
+- So many have already asked you for this. Perhaps it will be better to speak with Phong in Mumbaki. -	- Тебе вже стільки разів про це просили. Можливо, краще поговорити з Фонгом у Мумбакі. -
+Why did ghosts come along to bother me so.	Чому привиди прийшли докучати саме мені.
+I wish I had a lucky charm or something...	Хотів би я якийсь оберіг абощо...
+Couldn't you help a guy out here, just for the sake of it?	Чи не допоможеш хлопцеві просто так?
+Do you really think ignoring me is the best option?!	Ти справді думаєш, що ігнорувати мене — найкращий вибір?!
+... You're right...	... Твоя правда...
+I knew I could count on you!	Я знав, що можу на тебе розраховувати!
+Pandoi will always smile at you~	Пандой завжди тобі всміхатиметься~
+*Grin*	*Широко всміхається*
+- Pedro the Sailor seems to have given up, but he can't take his gaze off of me.-	- Моряк Педро, здається, здався, але не може відвести від мене погляду.-
+Anyway, now that I have what they hate...	Хай там як, тепер, коли в мене є те, чого вони ненавидять...
+Now's the time to charge into my ship...!	Час увірватися на мій корабель...!
+- A creepy Little Girl is standing.	- Стоїть моторошна маленька дівчинка.
+As our eyes meet, a chill runs down my spine with goose bumps all over. -	Щойно наші погляди зустрічаються, у мене холоне спина й шкіра вкривається сиротами. -
+Are you here to bully Diwata too?	Ти теж прийшов кривдити Діавату?
+I won't have it!	Я цього не допущу!
+The flowers you bring makes me calm down.	Квіти, які ти приносиш, мене заспокоюють.
+.. It's not because I miss people or I like the flowers. Don't take it the wrong way.	.. Це не тому, що я сумую за людьми чи люблю квіти. Не зрозумій неправильно.
+-I was tossed out with Diwata's thunderous cry.-	-Мене викинуло громовим криком Діавати.-
+Although the shirt is inside-out, it miraculously brings them back to where they should be.	Хоч сорочка й навиворіт, вона дивом повертає їх туди, де вони мають бути.
+The Inside-out Shirts...	Сорочки навиворіт...
+You can probably get them from the demons, since they ran away with them.	Їх, мабуть, можна відібрати в демонів, бо ті з ними втекли.
+You interested in that fiend, my friend?	Тебе цікавить той лиходій, друже?
+It's just a bully of the forest!	Це просто лісовий забіяка!
+It picks on my animal friends!	Він ображає моїх друзів-тварин!
+Sadly, singing is all that Budidai is skilled at.	На жаль, Будідай уміє лише співати.
+I can't do anything about the scary gaze and the flailing club.	Я нічого не можу вдіяти проти страшного погляду й палиці, якою той розмахує.
+Bongisungisu! I get the chills just by being in the same forest with it...	Bongisungisu! Мене морозить, навіть коли я в одному лісі з ним...
+But Budidai is weak.	Але Будідай слабкий.
+Hope you win the fight with the demon.	Сподіваюся, ти переможеш демона.
+Bakonawa Scale Armor	Bakonawa Scale Armor
+Kalasag	Kalasag
+Buwaya Sack Cloth	Buwaya Sack Cloth
+Bangungot Boots of Nightmare	Bangungot Boots of Nightmare
+^0000FFEquipping the Kalasag, Buwaya Sack Cloth, Bakonawa Scale Armor, and Bangungot Boots of Nightmare all at once will lose the ^FF0000Set Effects^0000FF.^000000	^0000FFЯкщо вдягнути Kalasag, Buwaya Sack Cloth, Bakonawa Scale Armor і Bangungot Boots of Nightmare одночасно, ^FF0000ефекти набору^0000FF буде втрачено.^000000
+What? You didn't know this? Then, read through my instructions and come back again.	Що? Ти цього не знав? Тоді прочитай мої інструкції й повертайся.
+- Look at you warily while whispering to each other. -	- Насторожено дивляться на тебе й перешіптуються. -
+- See someone shaky with dopey eyes. -	- Бачиш когось, хто тремтить, із затуманеними очима. -
+Can't talk long. I need to heal my eyes first.	Не можу довго говорити. Спершу треба вилікувати очі.
+Poor Ed. I miss Ed. Wail!!!!	Бідолашний Ед. Я сумую за Едом. А-а-а!!!!
+Oh! Really? Bring proof if you really think the kid is telling the truth.	О! Справді? Принеси доказ, якщо справді думаєш, що малий каже правду.
+Every living thing leaves some kind of trace behind. You also leave behind traces and scents wherever you go. Especially in private places, I mean. He he!	Усе живе лишає якісь сліди. Ти теж лишаєш сліди й запахи, куди б не пішов. Особливо в укромних місцях, я маю на увазі. Хе-хе!
+Try collecting 10 Animal Samples from where the kid saw the monster. I will look for traces of that monster from the samples.	Спробуй зібрати 10 Animal Sample там, де малий бачив монстра. Я пошукаю в зразках сліди того монстра.
+- Sway, swag. -	- Гойдається, похитується. -
+I knew I could count on you.	Я знав, що можу на тебе розраховувати.
+^3131FFShoot a smoke bomb^000000 once you reach the area.	^3131FFВистріли димовою шашкою^000000, щойно дістанешся місця.
+Then we will run to where the smoke bomb was shot.	Тоді ми побіжимо туди, де вистрілила димова шашка.
+Buwaya is known to be a very dangerous monster.	Buwaya відомий як дуже небезпечний монстр.
+There is no shame in rejecting this request.	Немає нічого ганебного у відмові від цього замовлення.
+Keep this in mind and be cautious at all times.	Пам'ятай про це й будь завжди обережний.
+I recommend asking trustful colleagues for help.	Раджу попросити про допомогу надійних товаришів.
+Bark bark!	Гав-гав!
+[Frightened Boy]	[Наляканий хлопчик]
+to match Incubus.	щоб відповідати Incubus.
+Calm Bakonawa?	Заспокоїти Bakonawa?
+Down along this path	Униз цією стежкою
+you will meet my granddaughter near the port.	ти зустрінеш мою онуку біля порту.
+Get the Slate Piece from there.	Візьми в неї Slate Piece.
+you will see a person.	побачиш людину.
+Good luck to you... for our sake...	Щасти тобі... заради нас...
+Baryo Mahiwaga?	Baryo Mahiwaga?
+It seems all the villagers up until now	Здається, усі селяни досі
+Please get rid of this monster for us.	Будь ласка, позбав нас цього монстра.
+You must have a brave heart	Мабуть, у тебе хоробре серце,
+to come to such a remote place.	раз ти прийшов у таке віддалене місце.
+How is Port Malaya these days?	Як там Порт Malaya нині?
+I heard the monster that lives at the lake, Baknoawa	Я чув, що монстр, який живе в озері, Bakonawa,
+is threatening the villagers.	погрожує селянам.
+I am in the dark about what is going on because I'm here all the time.	Я не знаю, що відбувається, бо весь час тут.
+^0000FFA wounded man who I had never seen before^000000	^0000FFПоранений чоловік, якого я ніколи раніше не бачив,^000000
+^0000FFcame to my house and asked for help.^000000	^0000FFприйшов до мого дому й попросив допомоги.^000000
+From Baryo Mahiwaga village, using keyword ^0000FFMalaya^000000,	Із селища Baryo Mahiwaga за ключовим словом ^0000FFMalaya^000000
+or ^0000FFBakonawa^000000,	чи ^0000FFBakonawa^000000,
+maybe I could find out the identity and whereabouts	може, я зміг би з'ясувати, хто такий і де
+of the traveling merchant.	мандрівний торговець.
+on the monster but in return	на монстра, але натомість
+Let's go to the	Ходімо до
+^FF0000Old Legend Teller^000000	^FF0000Старого оповідача легенд^000000,
+now that I have the Slate Piece.	тепер, коли в мене є Slate Piece.
+Retrieve three ^FF0000Lost Belongings^000000 from Tiyanak	Поверни три ^FF0000Загублені речі^000000 від Tiyanak
+Retrieve five ^FF0000Lost Belongings^000000 from Tiyanak	Поверни п'ять ^FF0000Загублених речей^000000 від Tiyanak
+Young Fortune Teller is looking for your help	Юна ворожка просить твоєї допомоги,
+saying that the energy of the moon seems strange.	кажучи, що енергія місяця здається дивною.
+The first trap will be set up at	Першу пастку поставлять на
+Baryo Mahiwaga Field	поле Baryo Mahiwaga
+near the village entrance. ^0000FFGruffy Worker^000000	біля входу до селища. ^0000FFГрубуватий робітник^000000
+The man is unable to continue as he tries to hold back his tears.	Чоловік не може продовжити, намагаючись стримати сльози.
+and deliver them to ^0000FFMissing Person's Friend^000000.	і доставте їх ^0000FFДругові зниклої людини^000000.
+My baby... my poor baby...	Моя дитинко... моя бідна дитинко...
+A mother that has gone mad...	Мати, що збожеволіла...
+Now that I finished finding the missing people,	Тепер, коли я знайшов зниклих людей,
+I should report back to the Village Chief.	треба доповісти старості селища.
+The reason there are more monsters,	Причина, чому монстрів більшає,
+at Baryo Mahiwaga Field.	на полі Baryo Mahiwaga.
+Hurry.	Поквапся.
+If the moon completely disappears,	Якщо місяць зовсім зникне,
+there will be a great disaster.	станеться велике лихо.
+I think I can start the ritual now.	Думаю, тепер я можу почати ритуал.
+There are some items that we need, please go to	Нам потрібні деякі предмети, будь ласка, піди
+the Village Chief for help.	до старости селища по допомогу.
+Go and set up the trap together.	Ідіть і поставте пастку разом.
+bang bang bang!	бах бах бах!
+Village Chief told me to	Староста селища велів мені
+Village Chief told me to wait for you here.	Староста селища велів мені чекати на тебе тут.
+Just go up the path and you will find	Просто піднімися стежкою, і знайдеш
+Sentimental Worker.	Сентиментального робітника.
+throw throw!	кидай кидай!
+Here goes the rope!	Ось і мотузка!
+I think it'll be a good idea to ask her.	Думаю, буде добре її спитати.
+I have an idea.	У мене є ідея.
+How about we stick that one over the one we saw on the 2nd floor door?	Як щодо того, щоб приліпити цей поверх того, що ми бачили на дверях 2-го поверху?
+Maybe it will block the bad energy it's giving out.	Може, це заблокує погану енергію, яку він випромінює.
+Enter the hospital.	Увійти до лікарні.
+- You are carrying too many items. -	- У тебе забагато предметів. -
+Go outside.	Вийти надвір.
+Tsk...	Тц...
+There's a nurse outside the hospital holding a large bag.	Біля лікарні стоїть медсестра з великою сумкою.
+I don't think I can help her.	Не думаю, що можу їй допомогти.
+About the hospital	Про лікарню
+This hospital is the only one in town.	Ця лікарня — єдина в місті.
+And it's going to be my new job.	І тут буде моя нова робота.
+I heard it was just built, but it seems so creepy....	Я чула, що її щойно збудували, але вона здається такою моторошною....
+I was surprised when I got here too.	Я теж здивувалася, коли сюди прийшла.
+It says 'closed' all around it!	Довкола всюди написано «зачинено»!
+I was told that they needed nurses in this town,	Мені сказали, що в цьому місті потрібні медсестри,
+so I came here after turning down numerous proposals.	тож я приїхала сюди, відмовившись від численних пропозицій.
+I'd heard they were really cautious of outsiders...	Я чула, що тут дуже насторожено ставляться до чужинців...
+Not even a soul to welcome me, let alone a party!	Ніхто навіть не зустрів, не кажучи вже про вечірку!
+Shocking!	Жах!
+What's more, I made it here after being lost and now I'm facing a creepy and locked hospital!	А ще я дісталася сюди, заблукавши, а тепер стою перед моторошною замкненою лікарнею!
+Yes, you must be busy.	Так, ти, мабуть, зайнятий.
+I'll let you be on your way.	Не затримуватиму тебе.
+Don't mind me. *Sob*	Не зважай на мене. *Схлип*
+Could you get something to wrap my feet? I can't put my shoes on because I've got blisters.	Чи не дістанеш щось, щоб обмотати ноги? Не можу взутися, бо натерла пухирі.
+Okay!!!!!!	Гаразд!!!!!!
+I don't know if it's locked or stuck, let's try pushing it together!	Не знаю, замкнено чи заклинило, спробуймо штовхнути разом!
+Hmmm!	Хм-м-м!
+Could you ask the townsfolk about the hospital while I contact HQ?	Чи не розпитаєш містян про лікарню, поки я зв'язуюся зі штабом?
+Hey, why don't you start with that girl over there?	Гей, чому б не почати з тієї дівчини?
+Perhaps she'll tell you something.	Може, вона щось розповість.
+I'll contact HQ again for more info.	Я ще раз зв'яжуся зі штабом по інформацію.
+Hey, why not ask that man over there?	Гей, чому б не спитати того чоловіка?
+I'm sure he'll know something.	Певна, він щось знає.
+Ummm......	Е-е-е......
+I don't think I can move anymore because of my feet. Could you go to the inn for me?	Здається, через ноги я більше не можу рухатися. Чи не сходиш до готелю замість мене?
+I can't carry my bags around so I'll stay here and watch over them while I treat my feet.	Не можу носити сумки, тож лишуся тут і стерегтиму їх, поки лікую ноги.
+I have to be back here again anyway.	Мені однаково треба буде сюди повернутися.
+Keys?	Ключі?
+Well this is one step closer to my goals!	Що ж, це крок ближче до моєї мети!
+Let's open the door right now!	Відчинімо двері просто зараз!
+About entering the hospital.	Про вхід до лікарні.
+A few days ago, the old lady who lives near us went around the hospital sticking some kind of sticks into the ground.	Кілька днів тому бабуся, що живе біля нас, ходила довкола лікарні й встромляла в землю якісь палички.
+She was mumbling and looking around a lot.	Вона бурмотіла й багато озиралася.
+I was well hidden here because I wasn't supposed to be here.	Я добре сховався тут, бо мені не можна було тут бути.
+My mom once told me.	Мама колись казала мені.
+The old lady's daughter was hospitalized here.	Донька тієї бабусі лежала тут у лікарні.
+She never got out of it though...	Але так і не вийшла...
+She wasn't the only one. There were many strange things going on at the hospital.	Вона була не одна. У лікарні відбувалося багато дивного.
+That's why my mom doesn't want me coming around here.	Тому мама й не хоче, щоб я сюди приходив.
+No way Jose!	Нізащо!
+I got a spanking last time I was caught around here!	Минулого разу мене відлупцювали, коли спіймали тут!
+If I'm caught again, it won't end with a spanking....	Якщо спіймають знову, лупцюванням не обійдеться....
+So scary.	Так страшно.
+Humph!!	Хмпф!!
+The voice seems to be coming from the bushes near the entrance of the hospital.	Голос, здається, долинає з кущів біля входу до лікарні.
+Okay, off you go.	Гаразд, іди.
+I think she lives on the west side of town.	Здається, вона живе в західній частині міста.
+Go on.	Іди.
+Hey you in the bushes, I'll tell on you if you don't go home now!	Гей, ти, у кущах, я на тебе поскаржуся, якщо зараз не підеш додому!
+Anyway, the first floor door is open, so let's go inside.	Хай там як, двері першого поверху відчинені, тож заходьмо.
+Everything would be meaningless if the second floor door is not opened.	Усе буде марно, якщо двері другого поверху не відчиняться.
+Could you check the 2nd floor door again in case I missed something?	Чи не перевіриш ще раз двері 2-го поверху, раптом я щось пропустила?
+There's a talisman similar to the ones outside the hospital.	Тут оберіг, схожий на ті, що біля лікарні.
+Let's look around for something else.	Пошукаймо ще щось.
+Pushed hard on the door, but it won't open.	Щосили штовхнув двері, але вони не відчиняються.
+It doesn't feel like it's locked or stuck, but encased by a layer of something.	Не схоже, що вони замкнені чи заклинили, — радше вкриті шаром чогось.
+Put the key inside the lock of the hospital door...	Вставив ключ у замок дверей лікарні...
+But it's not locked as expected.	Але, як і слід було чекати, вони не замкнені.
+Then why is the door not opening?	Тоді чому двері не відчиняються?
+Oh~Are you an adventurer?	О~ Ти шукач пригод?
+It seems like we have a lot of them in town lately.	Схоже, останнім часом у місті їх багато.
+I was born here and never went far away from here, so I always feel like going on my adventures when I hear the stories they bring.	Я тут народився й ніколи далеко не їздив, тож щоразу, як чую їхні історії, мені хочеться вирушити в пригоди.
+Ask about the nurse.	Спитати про медсестру.
+The new nurse?	Нова медсестра?
+I haven't given it a thought.	Я про це не думав.
+It is strange to have a new nurse coming to a closed hospital.	Дивно, що до зачиненої лікарні приходить нова медсестра.
+An adventurer, are you?	Ти шукач пригод?
+When you have time, come and take a look around my pineapple farm.	Коли матимеш час, приходь подивитися мою ананасову ферму.
+Just a little bit~	Лише трішки~
+far from the village, but I'll give you all the pineapple you want in exchange for a good story of yours!	далеко від селища, але я дам тобі скільки завгодно ананасів в обмін на гарну історію!
+Now I have to spread the good news! Could you bring her to the inn at the center of town?	Тепер треба поширити гарну новину! Чи не відведеш її до готелю в центрі міста?
+That's where the doctor is staying.	Там зупинився лікар.
+He's been there ever since the hospital was closed.	Він там відтоді, як лікарню зачинили.
+Whoopeee!	Ура-а-а!
+Aha~	Ага~
+I can't leave right now because I have patients to look after. Why don't you go over and hand over this key?	Я не можу зараз піти, бо маю доглядати пацієнтів. Чому б тобі не піти й не передати цей ключ?
+And give her a message with the key saying, 'I'll leave it to your own discretion'.	І передай їй разом із ключем: «Залишаю на твій розсуд».
+I'll be there as soon as I'm done here.	Я прийду, щойно закінчу тут.
+Don't come any closer!	Не підходь ближче!
+How'd you know I was here?	Звідки ти знав, що я тут?
+I'm not old.	Я не стара.
+I couldn't see what she was doing from here, but I found some sticks there after she'd left.	Звідси я не бачив, що вона робила, але після того, як вона пішла, знайшов там палички.
+Ma'am, excuse me, but can I ask you a question?	Пані, перепрошую, можна вас дещо спитати?
+Ma'am!!!!!!!!!	Пані!!!!!!!!!
+Who? What?	Хто? Що?
+Excuse me, but can I ask you something?	Перепрошую, можна дещо спитати?
+What? I can't hear you.	Що? Не чую.
+Speak up!	Голосніше!
+Nurse Las may be in danger, standing alone in front of the hospital.	Медсестра Лас, можливо, у небезпеці, стоячи сама перед лікарнею.
+If I don't return quickly...	Якщо я швидко не повернуся...
+Values can be adjusted between 0 to 1000.	Значення можна змінювати від 0 до 1000.
+He he... I'm slow with numbers. I get lost when it's over 50. How many will you give me?	Хе-хе... Я погано лічу. Плутаюся, коли більше 50. Скільки ти мені даси?
+Bangungot Agimat Tattoo	Bangungot Agimat Tattoo
+Buwaya Agimat Tattoo	Buwaya Agimat Tattoo
+Bakonawa Agimat Tattoo	Bakonawa Agimat Tattoo
+Hope you enjoy the '^7A96E0Pintados Festival^000000'.	Сподіваюся, тобі сподобається '^7A96E0Фестиваль Пінтадос^000000'.
+The Tattooist ripped up the drawing irritably.	Татуювальник роздратовано розірвав малюнок.
+I can't continue like this. Maybe another time. You can take back the remaining materials.	Так я не можу продовжувати. Може, іншим разом. Можеш забрати решту матеріалів.
+ba-dum-TSH- ba-dum-TSH-	ба-дум-ТСС- ба-дум-ТСС-
+- A person with a white gown -	- Людина в білому халаті -
+- is pulling at his hair. -	- рве на собі волосся. -
+Aaaarrrggghh!!!	А-а-а-ар-р-р!!!
+Darn it!!!!	Чорт!!!!!!
+I'm finished!!!	Мені кінець!!!
+How am I supposed to submit a report that's so bad!!! A 5-year-old could do better!!!	Як я здам такий поганий звіт!!! П'ятирічна дитина зробила б краще!!!
+Noooo!!!	Ні-і-і-і!!!
+- Wait until he calms down -	- Зачекай, поки він заспокоїться, -
+- and try speaking to him again. -	- і спробуй заговорити знову. -
+They may run away if you try to speak to them, so pay close attention when you find one.	Вони можуть утекти, якщо спробуєш заговорити, тож будь уважний, коли знайдеш одного.
+The Laphines are such a rowdy crew, and it's very unsettling to see how quiet they've been - almost like a period of calm before a giant thunderstorm.	Лафіни такий галасливий народ, і дуже тривожно бачити, як тихо вони поводяться — наче затишшя перед великою грозою.
+They may have left a clue, can you please look around the area?	Може, вони залишили підказку, чи не оглянеш місцевість?
+If they were looking through the bushes, they may have been looking for something they've lost.	Якщо вони нишпорили в кущах, то, може, шукали щось загублене.
+Or they may have left something behind.	Або щось залишили.
+Oh yeah!!!!	О так!!!!
+ - Hang on there !! -	 - Стривай !! -
+ - Please lighten your load - 	 - Будь ласка, полегш вантаж - 
+ - and try again. - 	 - і спробуй знову. - 
+Go see if she has lost her pouch.	Іди подивися, чи не загубила вона мішечок.
+Ahh!!	А-а!!
+My pouch!!!!!	Мій мішечок!!!!
+It's not a special road or anythingg.	Це не якась особлива дорога-а.
+Just an old roadd.	Просто стара дорога-а.
+Some say it connects different continents. It also connects the Splendide Basecamp and Alfheim through the backk.	Кажуть, вона з'єднує різні континенти. А ще з'єднує Базовий табір Splendide й Alfheim через тил-л.
+If you're headed that way, please go see that all's okayy.	Якщо йдеш туди, будь ласка, перевір, чи все гаразд-д.
+If you happen to go through Bifrost, please figure out what's going onn.	Якщо випадково підеш через Bifrost, будь ласка, з'ясуй, що відбувається-а.
+In the middle of Bifrost is a small village called 'Mora.' All the supplies from the mainland come through that villagee.	Посеред Bifrost є маленьке селище під назвою «Mora». Усі припаси з материка йдуть через це селище-е.
+If you go to the warehouse in Mora Village, the manager will tell you moree.	Якщо підеш на склад у селищі Mora, завідувач розповість більше-е.
+Also, on the way back, will you check to see that my friend Rondo is in Mora Villagee?	І дорогою назад чи не перевіриш, чи мій друг Рондо в селищі Mora-а?
+The supply route comes through Bifrost, and you can get to it from the back of the Splendide Basecamp.	Шлях постачання йде через Bifrost, і на нього можна потрапити з тилу Базового табору Splendide.
+That is why we set up the basecamp here.	Тому ми й поставили тут базовий табір.
+The origin of the route is unclear, but it has been known for a long time to be a bridge that connects continents.	Походження шляху невідоме, але здавна відомо, що це міст, який з'єднує континенти.
+If you happen to venture there, please ask a guard what things are like there.	Якщо випадково туди вирушиш, будь ласка, спитай вартового, як там справи.
+If you speak to the Warehouse Manager of Mora Village, you'd be able to get more information.	Якщо поговориш із завідувачем складу селища Mora, зможеш дізнатися більше.
+If you're willing, will you go to Bifrost's 'Mora' Village and meet the Warehouse Manager?	Якщо хочеш, чи не підеш до селища «Mora» в Bifrost і не зустрінешся із завідувачем складу?
+A giant road leads away from the back of Splendide.	Від тилу Splendide веде величезна дорога.
+I don't know if it's related to legends and what not, but I've heard that the road's been there forever.	Не знаю, чи пов'язано це з легендами й таке інше, але чув, що дорога була там завжди.
+Oh! The guard there might know something.	О! Вартовий там може щось знати.
+If you're headed that way, please go find out what's up.	Якщо йдеш туди, будь ласка, з'ясуй, що діється.
+If you can, would you go to 'Mora' Village in Bifrost and figure out what's going on?	Якщо можеш, чи не підеш до селища «Mora» в Bifrost і не з'ясуєш, що відбувається?
+The supplies from the mainland come through the Village. If you go speak to the Warehouse Manager, he'll be able to tell you something.	Припаси з материка йдуть через селище. Якщо поговориш із завідувачем складу, він щось тобі розповість.
+Also, please pay a visit to my friend Humming.	А ще, будь ласка, провідай мою подругу Наспівування.
+We are quite worried too because the crevice in Bifrost has made it impossible to deliver these goods.	Ми теж дуже стурбовані, бо через розлом у Bifrost доставити ці товари неможливо.
+If you plan to go back to Splendide, pay a visit to Jones at the Inn.	Якщо збираєшся повернутися до Splendide, зайди до Джонса в готелі.
+He has something that needs to be urgently delivered to the army of Splendide.	У нього є щось, що терміново треба доставити армії Splendide.
+Please take good care of it.	Будь ласка, бережи це.
+It's for Daphrer in Splendide.	Це для Дафрера в Splendide.
+Hehe, I see potential in you as a delivery man.	Хе-хе, бачу в тобі задатки кур'єра.
+Interested in the career of delivery?	Цікавить кар'єра кур'єра?
+Oh....	О....
+- You have too many items to do this quest. -	- У тебе забагато предметів для цього квесту. -
+Looking closely, you find a box with a small piece of paper stuck to it.	Придивившись, ти знаходиш скриньку з приліпленим папірцем.
+Now, leave this place before the Laphines grow suspicious.	А тепер іди звідси, поки Лафіни не запідозрили.
+I guess I have no choice.	Мабуть, у мене немає вибору.
+It's about time.	Саме час.
+You hear a quiet singing voice.	Ти чуєш тихий спів.
+that Lope is alive.	що Лоуп живий.
+near the entrance to the Hazy Forest.	біля входу до Туманного лісу.
+The traveler says he looked creepy standing there staring blankly,	Мандрівник каже, що той моторошно стояв, тупо дивлячись,
+but he couldn't see clearly	але він не міг роздивитися
+because of the thick fog.	через густий туман.
+I think it's worth investigating.	Думаю, це варто розслідувати.
+This is all because of	Це все через
+the stupid guide!	того дурного провідника!
+I hate Laphines!	Ненавиджу Лафінів!
+Deformed as I am now,	Тепер, коли я такий спотворений,
+I'm not her love any more.	я їй більше не коханий.
+Go back, and tell her that Lope turned to dust	Повертайся й скажи їй, що Лоуп давно обернувся на порох
+on the ground of the Hazy Forest long ago.	на землі Туманного лісу.
+This is my last request as a Laphine called Lope...	Це моє останнє прохання як Лафіна на ім'я Лоуп...
+^FF0000- Warning message -	^FF0000- Попередження -
+- Hang on there!! -	- Стривай!! -
+- to receive any more items. -	- отримати ще предмети. -
+- and try again. -^000000	- і спробуй знову. -^000000
+It must've been hard work to retrieve the tools.	Мабуть, важко було повернути інструменти.
+Why don't you take this and go to the inn	Чому б тобі не взяти це й не піти до готелю
+and rest up? There's nothing for you to do right now.	відпочити? Зараз тобі нічого робити.
+You can draw on his face,	Можеш намалювати йому на обличчі,
+Look around the bath water,	Оглянь воду в купальні,
+and you will find an area emitting a distinct aura.	і знайдеш місце, що випромінює особливу ауру.
+You can collect the samples	Зразки можна зібрати
+from that area.	в тому місці.
+I can't give you the sample tube.	Я не можу дати тобі пробірку для зразків.
+Why don't you lighten your load and come back?	Чому б тобі не полегшити вантаж і не повернутися?
+The DNA analysis takes about 6 hours.	Аналіз ДНК займає близько 6 годин.
+and collect a sample.	і збери зразок.
+Great job, but it's no time to rest -	Чудова робота, але відпочивати ніколи —
+the research is almost done.	дослідження майже завершене.
+from the village.	від селища.
+Get me a sample from the puddle from the south.	Принеси мені зразок із калюжі на півдні.
+You know what I'm going to say?	Знаєш, що я скажу?
+I suppose it's time for your reward	Гадаю, час для твоєї нагороди
+for helping me out so much.	за те, що ти так мені допоміг.
+Did I talk to you about the reward before the experiment?	Я говорив тобі про нагороду перед експериментом?
+That you won't be sorry that you helped out...	Що ти не пошкодуєш, що допоміг...
+if you want to look at the results again.	якщо захочеш ще раз подивитися результати.
+You're always welcome here.	Тут тобі завжди раді.
+combine and result in	поєднуються й дають
+[Unidentified creature]	[Невідома істота]
+I know thank you. Fish.	Я знаю дякую. Риба.
+You get scared of the unidentified creature, and attempt to run.	Ти лякаєшся невідомої істоти й намагаєшся втекти.
+The creature slams you with its tail. It's so painful that a tear rolls out of your eyes. ^FF000010^000000 damaged received.	Істота б'є тебе хвостом. Так боляче, що з очей котиться сльоза. Отримано ^FF000010^000000 шкоди.
+The creature wakes up and disappears into the dark hole.	Істота прокидається й зникає в темній норі.
+[ Current Progress ]	[ Поточний прогрес ]
+The unidentified creature runs at you with its teeth bared, but you dodge the attack sneering.	Невідома істота біжить на тебе з вищиреними зубами, але ти, посміхаючись, ухиляєшся від атаки.
+You will not need additional samples.	Додаткові зразки не знадобляться.
+You should look for the unidentified creature's family.	Тобі варто пошукати родину невідомої істоти.
+Fish~ Fish~	Риба~ Риба~
+Yes... Human give son news.	Так... Людина дати синові новини.
+Thanks. Son,	Дякую. Сину,
+We okay. Happy. Here. You tell son.	Ми гаразд. Щасливі. Тут. Ти сказати синові.
+How about this one?	Як щодо цього?
+The amount is not enough...	Кількості недостатньо...
+[Order of the Knights Chief]	[Голова Ордену лицарів]
+[Other Leaders]	[Інші ватажки]
+You have a lot of things with you!	У тебе багато речей!
+Why not dump some of them in my pocket?	Чому б не скинути частину в мою кишеню?
+Have you heard the news about the new continent?	Чув новини про новий континент?
+My company, Pink Rose, stumbled across it while looking for new markets.	Моя компанія, Pink Rose, натрапила на нього, шукаючи нові ринки.
+Now there's a city named ^4d4dffRock Ridge^000000,	Тепер там є місто ^4d4dffRock Ridge^000000,
+and many people already have flocked there, wanting a share of gold that the new land has to offer.	і багато людей уже з'їхалося туди, бажаючи частки золота, яке пропонує нова земля.
+You look like a capable adventurer.	Ти схожий на здібного шукача пригод.
+Rock Ridge is having a tiny bit of a problem,	У Rock Ridge невеличка проблема,
+and it's not something the citizens can handle.	і містяни з нею не впораються.
+Recently, a group of ^4d4dffbandits have decided that they want the mine^000000.	Нещодавно ^4d4dffбанда грабіжників вирішила, що хоче копальню^000000.
+You can find out more about it if you talk to Mr. ^4d4dffCostello^000000, the mayor of Rock Ridge.	Докладніше дізнаєшся, поговоривши з паном ^4d4dffКостелло^000000, мером Rock Ridge.
+I don't know much, except that the city needs help from capable adventurers.	Я знаю небагато, хіба що місту потрібна допомога здібних шукачів пригод.
+Then let's go.	Тоді ходімо.
+Follow the main road in the village east, and you'll see the sheriff's office.	Іди головною дорогою селища на схід, і побачиш офіс шерифа.
+Hah hah hah!	Ха-ха-ха!
+Why are you looking at me like that?	Чого ти так на мене дивишся?
+You could listen to what they have to say,	Можеш вислухати, що вони скажуть,
+and tell them you'd have to talk to the Headquarters first.	і сказати, що спершу маєш поговорити зі Штабом.
+...Anyway, Wyatt and you can attend the meeting without me.	...Хай там як, ви з Ваяттом можете піти на нараду без мене.
+You do that.	Так і зроби.
+Then what are you waiting for?	Тоді чого ти чекаєш?
+The entrance to the second floor of the mine is ^4d4dfffarther south from the main entrance of the mine^000000.	Вхід на другий поверх копальні ^4d4dffдалі на південь від головного входу до копальні^000000.
+I need to make some arrangements. I'll meet you there.	Мені треба дещо влаштувати. Зустрінемося там.
+You're good. I'd love to work with you again.	Ти молодець. Із задоволенням попрацюю з тобою знову.
+Alright, take your time.	Гаразд, не поспішай.
+Let me tell you a little bit about this village. It's built above the remains of a city that sank into the sea.	Розповім тобі трохи про це селище. Його збудовано на руїнах міста, що пішло під воду.
+We can't completely fill up the basement because it's where our desalination system is.	Ми не можемо повністю засипати підвал, бо там наша опріснювальна система.
+My name is Donovan,	Мене звуть Донован,
+sewer system manager.	я завідую каналізацією.
+But come back if you change your mind.	Але повертайся, якщо передумаєш.
+Nice to meet you!	Радий знайомству!
+Would you be so kind	Чи не будеш такий ласкавий
+go down to the basement	спуститися в підвал
+He'll let you	Він дозволить тобі
+- He looks more like a coyote than a dog. -	- Він більше схожий на койота, ніж на собаку. -
+[Central Road Sign]	[Покажчик центральної дороги]
+[Plaza Sign]	[Покажчик площі]
+[Edith Richie]	[Едіт Річі]
+[Elsie]	[Елсі]
+[Delbert Lake]	[Делберт Лейк]
+[Roland Burts]	[Роланд Бертс]
+[Eloise McCurdy]	[Елоїза Маккерді]
+[Jader]	[Джейдер]
+[Rosco Richie]	[Роско Річі]
+*Snort*	*Пирхає*
+[Hilliard]	[Гілліард]
+Looks like you need more time to decide.	Схоже, тобі потрібно більше часу, щоб вирішити.
+Make sure that ^ff0000you have the correct ingredients and equipment at hand^000000.	Переконайся, що ^ff0000маєш під рукою правильні інгредієнти й спорядження^000000.
+Combine.	Поєднати.
+- Hold on!! -	- Стривай!! -
+- You cannot receive items -	- Ти не можеш отримати предмети, -
+- because you carry too much. -	- бо несеш забагато. -
+- after lightening your burden. -	- полегшивши вантаж. -
+Think carefully~~	Добре подумай~~
+Required Level 110, Ninja Type Only	Потрібен рівень 110, лише для Ніндзя
+[ Chen Lee ]	[ Чень Лі ]
+[ Brimhemsen ]	[ Брімгемсен ]
+[ Mysterious Voice ]	[ Таємничий голос ]
+^ff0000You have already invested twice today, and that's the limit.^000000 I'm expecting to see our riches grow at a high level.	^ff0000Сьогодні ти вже інвестував двічі, і це межа.^000000 Я сподіваюся, наші статки зростуть дуже високо.
+You can invest up to two times a day, but the second time costs more	Інвестувати можна до двох разів на день, але вдруге дорожче
+Would you like to invest?	Бажаєш інвестувати?
+You have invested successfully.	Ти успішно інвестував.
+Nyahahaha,	Ня-ха-ха-ха,
+...Nya?	...Ня?
+...Meow?	...Няв?
+^4D4DFF5 Grasshopper Legs^000000,	^4D4DFF5 Grasshopper Legs^000000,
+^4D4DFF1 Cooking Oil^000000, and	^4D4DFF1 Cooking Oil^000000, and
+Ah, I've got it!	А, зрозумів!
+^4D4DFF3 Grapes^000000, and	^4D4DFF3 Grapes^000000, and
+^4D4DFF1 Honey^000000,	^4D4DFF1 Honey^000000,
+^4D4DFF2 Grapes^000000, and	^4D4DFF2 Grapes^000000, and
+^4D4DFF1 Red Potion^000000.	^4D4DFF1 Red Potion^000000.
+^4D4DFF1 Bag of Grain^000000,	^4D4DFF1 Bag of Grain^000000,
+^4D4DFF10 Spawns^000000, and	^4D4DFF10 Spawns^000000, and
+We'll need	Нам знадобиться
+^4D4DFF10 Green Herbs^000000,	^4D4DFF10 Green Herbs^000000,
+^4D4DFF10 Nippers^000000, and	^4D4DFF10 Nippers^000000, and
+^4D4DFF1 Frying Pan^000000,	^4D4DFF1 Frying Pan^000000,
+^4D4DFF5 Yoyo Tails^000000, and	^4D4DFF5 Yoyo Tails^000000, and
+the ingredients to make	інгредієнти, щоб зробити
+(Meow, meow~)	(Няв, няв~)
+You should have	Тобі слід було мати
+Wise and benevolent	Мудрий і милосердний
+Rune-Midgarts Kingdom	Королівство Rune-Midgarts
+So you changed your mind?	То ти передумав?
+It would be a good idea to	Мабуть, буде добре
+study the recipes that you	вивчити рецепти, які в тебе
+have right now before trying	вже є, перш ніж пробувати
+something new, I suppose.	щось нове.
+There must be some	Мабуть, є якісь
+Ohh...	О-о...
+I need some Cooking Kits.	Мені потрібні Cooking Kit.
+Sure, which kind	Звісно, який саме
+of Cooking Kits	Cooking Kit
+Please come back and	Будь ласка, повертайся й
+let me know if you need	скажи мені, якщо треба
+to purchase any Cooking	купити Cooking
+Kits, alright? See you later~	Kit, гаразд? До зустрічі~
+You should be able to	Ти маєш змогти
+mentioned something about	згадував щось про
+Error occurred.	Сталася помилка.
+to buy a Rice Cake?	купити рисовий пиріжок?
+It's only 200 zeny, but	Лише 200 zeny, але
+it's oh-so-delicious~	до чого ж смачний~
+Sure, I'll buy one!	Звісно, куплю один!
+money to buy a Rice Cake...	грошей на рисовий пиріжок...
+Still, it should be easy to	Утім, зібрати 200 zeny
+raise 200 zeny, right?	має бути легко, так?
+Thank you very	Щиро
+much! I hope you	дякую! Сподіваюся,
+enjoy your Rice Cake~	тобі сподобається пиріжок~
+Are you sure about	Ти в цьому
+that? You won't get	певен? Ніде більше
+the chance to have a	не випаде нагода скуштувати
+Rice Cake this delicious	такий смачний рисовий пиріжок.
+anywhere else. Oh well,	Ну що ж,
+that means more for me~	мені більше дістанеться~
+Actually, Madeleine	Насправді Мадлен
+sent me here to find	послала мене знайти
+you. She said that you'd	тебе. Вона казала, що ти
+be willing to taste test	охоче скуштуєш
+the food in this bundle...	їжу з цього клунка...
+Thank you for bringing	Дякую, що приніс
+Where did I put	Куди ж я поклав
+[Louitz]	[Луїц]
+Ask about research	Спитати про дослідження
+What do you want now?	Чого тобі тепер?
+... Let me check... Oh... Oh...... Ahhhh..... Hmmm.....	... Дай перевірю... О... О...... А-а-ах..... Гм.....
+Oh.... As I recall I need....:	О.... Наскільки пам'ятаю, мені потрібно....:
+^5533FF1 Alcohol	^5533FF1 Alcohol
+Make	Зробити
+OhOhOhOh...... Heheheheheh...... Fine... Like this..... Fine... Keep... More........ Heheheheheh	О-о-о-о...... Хе-хе-хе-хе-хе...... Гаразд... Отак..... Гаразд... Далі... Ще........ Хе-хе-хе-хе-хе
+.... Ahhhh.... ..... OhOh.... OhOh!..... OhOhOhOhOhOh!!!...!!!!!!	.... А-а-ах.... ..... О-о.... О-о!..... О-о-о-о-о-о!!!...!!!!!!
+.... Hmmm......	.... Гм......
+Remember that blacksmith	Пам'ятаєш того коваля,
+I told you about last time? It	про якого я казав минулого разу?
+seems that his weapons were	Здається, на його зброю був
+in such great demand because	такий великий попит, бо
+he would enchant them with 	він зачаровував її
+tremendously powerful magic.	неймовірно потужною магією.
+However, the man was forced	Однак того чоловіка змусили
+by the power hungry and the	владолюбні й гнобителі
+oppressive to create weapons	кувати зброю
+for selfish and immoral ends.	для егоїстичних і аморальних цілей.
+It's no surprise that he went	Не дивно, що зрештою він
+into hiding in the end...	сховався...
+It's sad, really.	Сумно, справді.
+That smith used to be	Той коваль колись був
+a pretty easy going guy	досить легким у спілкуванні,
+until he was forced to work	поки його не змусили працювати
+against his will. Slowly, he^FFFFFF ^000000 became gloomy and intimidating...	проти волі. Поступово він^FFFFFF ^000000 став похмурим і грізним...
+But I suppose blacksmiths	Але, мабуть, ковалі
+can never really give up the	ніколи не можуть кинути
+hammer. If you can manage to	молот. Якщо зможеш його
+find him, perhaps you can ask	знайти, може, попросиш
+him to forge something for you?	викувати щось для тебе?
+I... I...	Я... Я...
+Nothing, huh?	Нічого, га?
+Mysteltainn.	Mysteltainn.
+Grimtooth.	Grimtooth.
+Executioner.	Executioner.
+I ch-changed my mind!	Я п-передумав!
+that sword?	той меч?
+Don't speak its	Не вимовляй його
+name so lightly!	ім'я так легковажно!
+Do you understand the curse	Ти розумієш, яке прокляття
+on that sword? The Mysteltainn	лежить на тому мечі? Mysteltainn
+derives its dark power from the	черпає свою темну силу з
+twig that was used to kill Baldur, god of light. Let me relate the	гілочки, якою вбили Бальдура, бога світла. Дозволь переказати
+story as briefly as I can...	цю історію якомога коротше...
+In the era of the gods,	В еру богів
+the beautiful, pure and	прекрасного, чистого й
+joyful Baldur was loved by	радісного Бальдура любили
+all living creatures, save for	всі живі істоти, крім
+one: Loki, the god of trickery.	одного: Локі, бога підступу.
+When Loki, out of jealousy,	Коли Локі із заздрощів
+decided to kill Baldur, the	вирішив убити Бальдура,
+goddess Freyja had a dream	богині Фреї наснився сон
+about Baldur's death. Fearing	про смерть Бальдура. Боячись,
+the realization of her dream,	що сон збудеться,
+she counseled with the gods.	вона порадилася з богами.
+To protect Baldur, the gods	Щоб захистити Бальдура, боги
+decided to extract an oath	вирішили взяти клятву
+to never harm Baldur from	ніколи не шкодити Бальдурові
+every creature, object and	з кожної істоти, речі й
+natural force. All who were	сили природи. Усі, кого
+asked agreed to make this oath.	просили, погодилися дати цю клятву.
+Of all the beings and objects	Серед усіх істот і речей
+in the universe, Freya only	у всесвіті Фрея не попросила
+neglected to ask one tree to	дати клятву лише одне дерево:
+make this oath: the Mysteltainn. Freyja believed it was far too	Mysteltainn. Фрея вважала його надто
+small and insignificant to ask.	малим і нікчемним, щоб просити.
+Believing that everything	Вірячи, що все
+in the universe had sworn	у всесвіті поклялося
+not to harm Baldur, the gods	не шкодити Бальдурові, боги
+made it their new pastime to	знайшли собі нову розвагу:
+throw daggers and knives at	кидати кинджали й ножі в
+the now nigh invincible god.	тепер майже невразливого бога.
+However, Loki was determined	Однак Локі твердо вирішив
+to kill Baldur and, disguising	убити Бальдура й, перевдягнувшись,
+himself, politely asked Freyja	чемно спитав Фрею,
+if there was any object in the	чи є у світі річ,
+world that did not take the	що не дала клятви не
+oath to not harm Baldur.	шкодити Бальдурові.
+Freyja suspected nothing and	Фрея нічого не запідозрила й
+told Loki about the secret of	розповіла Локі таємницю
+Mysteltainn. The next time the^FFFFFF ^000000 gods played their game of throwing	Mysteltainn. Наступного разу, коли^FFFFFF ^000000 боги грали в кидання
+objects at Baldur, Loki was there with a small Mysteltainn twig.	речей у Бальдура, Локі був там із маленькою гілочкою Mysteltainn.
+Then, to compound his	А тоді, щоб довершити
+treachery, Loki tricked	свою зраду, Локі обдурив
+Hod, Baldur's blind twin	Года, сліпого брата-близнюка
+brother, into throwing the	Бальдура, і той кинув
+twig into Baldur's heart. And	гілочку Бальдурові в серце. І так
+so, the god of light was slain.	бога світла було вбито.
+Over the years,	З роками
+Mysteltainn has been	з Mysteltainn
+fashioned into the sword	зробили меч,
+that you may be familiar	який ти, можливо, знаєш
+with today. Its power is	сьогодні. Його сила
+strictly forbidden by the gods.	суворо заборонена богами.
+However, if you're willing	Однак якщо ти готовий
+to risk that sword's curse	ризикнути прокляттям того меча
+for the sake of its power,	заради його сили,
+I will forge it for you if you	я викую його для тебе, якщо
+can bring me the following	принесеш мені такі
+items. They'll make sense...	предмети. Вони мають сенс...
+I'm not asking for much.	Я прошу небагато.
+You are only bringing the raw	Ти лише принесеш сировину,
+materials to forge the sword,	щоб викувати меч,
+and an Emperium to prove your	і Emperium, щоб довести мені, що ти
+worthiness to me. I will wait	гідний. Я чекатиму
+for your return, adventurer.	на твоє повернення, шукачу пригод.
+Ah, yes. You must be	А, так. Ти, мабуть,
+wondering how such a small	дивуєшся, як такий маленький
+dagger can contain such power.	кинджал може мати таку силу.
