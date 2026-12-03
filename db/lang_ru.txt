@@ -58271,3 +58271,603 @@ is a very rich town. I'd understand if you don't agree, but opposites attract so
 If my son and Calla can	Если мой сын и Калла смогут
 work things out, maybe it	всё уладить, может, это
 would improve relations	улучшит отношения
+between our two towns.	между нашими двумя городами.
+I certainly hope so...	Я очень на это надеюсь...
+Still, I'm quite baffled!	Но я всё же озадачена!
+I raised my son to have more	Я воспитала сына так, чтобы у него было больше
+guts than to wallow in misery	духа, чем впадать в отчаяние,
+when his heart's broken. And	когда разбито сердце. И
+I still have no idea how he got together with such a rich woman.	до сих пор не представляю, как он сошёлся с такой богатой девушкой.
+Do you have any idea	У тебя есть какая-то идея,
+how we can put an end	как положить конец
+to the hate between our	ненависти между нашими
+two towns? I don't want to	двумя городами? Не хочу
+see this couple separated	видеть, как эту пару разлучают
+because of such pettiness.	из-за такой мелочности.
+Welcome to my humble	Добро пожаловать в мою скромную
+abode, adventurer. I'm	обитель, искатель приключений.
+sorry if I'm a poor host.	Прости, если я плохая хозяйка.
+As you can see, we have	Как видишь, нам приходится
+to share this house with	делить этот дом с
+other families so we don't	другими семьями, так что у нас
+have much open space or	мало свободного места и
+privacy. I'm afraid we can't	уединения. Боюсь, мы не можем
+afford even basic comfort.	позволить себе даже элементарных удобств.
+For now, this is the best	Пока что это лучшее,
+we can do. We don't have	что мы можем. У нас нет
+the zeny to buy a house or	zeny, чтобы купить дом или
+land, so we have no choice	землю, так что нам ничего не остаётся,
+but to endure through this...	кроме как терпеть...
+[Keneshiotz]	[Кенешиоц]
+This city is full of sky	Этот город полон
+high smokestacks and	заоблачных труб и
+the droning hum of machines.	монотонного гула машин.
+Sure, the air is polluted,	Конечно, воздух загрязнён,
+but I think it's a fair price	но, думаю, это справедливая цена
+to pay for wealth and a	за богатство и
+modern life of comfort.	современную комфортную жизнь.
+Screw the environment!	К чёрту окружающую среду!
+I'd much rather live like	Я лучше буду жить
+this than end up like those	так, чем стану как те
+backwards vagrants in that	отсталые бродяги из того
+filthy Einbech. Don't they	грязного Einbech. Разве они
+know that money makes	не знают, что деньги
+the world go 'round?	правят миром?
+[Kesunboss]	[Кесунбосс]
+Lady Calla is the	Леди Калла —
+epitome of elegance,	воплощение элегантности,
+a veritable goddess	настоящая богиня
+of Einbroch.	Einbroch.
+Her gentle voice,	Её нежный голос,
+that angelic smile, her	та ангельская улыбка, её
+kindness and warmth	доброта и теплота
+towards other people	к другим людям
+and above all...	и, самое главное...
+Calla's family	Семья Каллы
+is wealthy beyond	невообразимо
+imagination! She's	богата! Она
+perfect! I don't know who	идеальна! Не знаю, за кого
+she'll marry, but he'd be	она выйдет, но уверен,
+a lucky gentleman, I'm sure.	ему повезёт.
+Lady Calla lives in a magnificent mansion that makes other houses	Леди Калла живёт в роскошном особняке, рядом с которым другие дома
+look like shacks in comparison.	кажутся лачугами.
+Head north and then west from	Иди отсюда на север, а потом на запад,
+here if you wish to marvel in its	если хочешь полюбоваться его
+beauty and elegance.	красотой и элегантностью.
+[Blacksmith]	[Кузнец]
+You've never heard of me? Why, I'm the Veteran Blacksmith of this land. I've spent 30 years in this hot and bloody hellfire, bending steel to my iron will!	Ты обо мне не слышал? Да я же Ветеран-Кузнец этих земель! Я провёл 30 лет в этом горячем кровавом пекле, сгибая сталь своей железной волей!
+I am growing older and my prowess begins to fade with age. So I've invented something for young, hot, upcoming Blacksmiths, in hopes that they too will master my craft...	Я старею, и моё мастерство с возрастом слабеет. Так что я изобрёл кое-что для молодых, горячих Кузнецов-начинающих, надеясь, что и они овладеют моим ремеслом...
+We Blacksmiths must always manipulate steel under extreme heat, and the hot air and melted metals are more than most people can stand.	Мы, Кузнецы, всегда обрабатываем сталь в страшном жару, а горячий воздух и расплавленный металл — больше, чем может выдержать большинство людей.
+For the sake of our craft, our beautiful, yet masculine faces are put at risk...	Ради нашего ремесла наши прекрасные, но мужественные лица подвергаются опасности...
+But with this wonder of technology, there's no need to worry! Behold, the ^3355FFWelding Mask^000000 !!	Но с этим чудом техники не о чем беспокоиться! Вот, смотрите, ^3355FFWelding Mask^000000 !!
+It works by covering your face with a fat metal plate. Truly, it's an item that everyone should want! If not yourself, it'd be a good idea to give this to a friend who is studying smithing.	Она закрывает лицо толстой металлической пластиной. Правда, это вещь, которую должен хотеть каждый! Если не себе, то стоит подарить её другу, который учится кузнечному делу.
+So how about it ? If you give me ^2244FF50 Steel^000000 and ^4422FFonly 2000 Zeny^000000, I will make it for you right away~!!	Ну как? Если дашь мне ^2244FF50 Steel^000000 и ^4422FFвсего 2000 Zeny^000000, я сразу её сделаю~!!
+Hm... Not bad. Alright.	Хм... Неплохо. Ладно.
+How does it work again?	Как она работает, ещё раз?
+Ah, I see that you appreciate a Blacksmith's work! Alright, I'll do it right away !!	А, вижу, ты ценишь работу Кузнеца! Ладно, сделаю немедленно!!
+Hahaha~! Make good use of that!	Ха-ха-ха~! Пользуйся на здоровье!
+You do not have the items I require.	У тебя нет нужных мне вещей.
+A common Blacksmith would interpret this as a sign of disrepect, but I will forgive you. Just don't forget what I need if you want me to make you this mask.	Обычный Кузнец воспринял бы это как знак неуважения, но я тебя прощу. Только не забывай, что мне нужно, если хочешь, чтобы я сделал тебе эту маску.
+The ^3355FFWelding Mask^000000 protects your face by covering it with a fat metal plate. This invention is the result of 30 years of endless toil at the hammer and anvil.	^3355FFWelding Mask^000000 защищает лицо, закрывая его толстой металлической пластиной. Это изобретение — результат 30 лет бесконечного труда молотом и наковальней.
+I guess this is the first time you've met a Blacksmith as great as me, and you're just speechless with awe. Please, take your time and speak up when you are ready.	Думаю, ты впервые встретил такого великого Кузнеца, как я, и просто онемел от восторга. Пожалуйста, не торопись и говори, когда будешь готов.
+^3355FFThis guy seems	^3355FFЭтот тип, похоже,
+a little full	немного
+of himself.^000000	самовлюблён.^000000
+[Eric]	[Эрик]
+Please listen	Пожалуйста, выслушайте
+to my story	мою историю
+of my blessed	о моём покойном
+grandfather.	дедушке.
+Ask about Items needed	Спросить о нужных Вещах
+Manufacture	Изготовление
+My Grandfather, who passed away a few years ago, was special to me. He always stayed with me, and took care of me. He was much better than my old man, who was always busy working.	Мой Дедушка, который умер несколько лет назад, был для меня особенным. Он всегда был рядом и заботился обо мне. Он был намного лучше моего старика, который вечно был занят работой.
+To me, Grandfather's library was always like a fantasy land where I could escape. I spent most of my time there.	Для меня Дедушкина библиотека всегда была сказочной страной, куда я мог сбежать. Я проводил там большую часть времени.
+I learned a lot of things from his books in the Library. Grandfather was interested in Alchemy and Music, and his Library was filled with many mysterious old books.	Я многому научился из его книг в Библиотеке. Дедушку интересовали Алхимия и Музыка, и его Библиотека была полна загадочных старых книг.
+As usual, I went to the Library and discovered an interesting schematic.	Как всегда, я пошёл в Библиотеку и нашёл интересный чертёж.
+It showed some instrument which looked like Ear Muffs that, when worn on the head, could transmit music or whispers to the ears through a thin wire.	На нём было устройство, похожее на Наушники, которые, если надеть их на голову, передают музыку или шёпот в уши по тонкому проводу.
+It is my grand father's unfinished work. I met a few Alchemists and asked them to produce it, but they rejected my offer...	Это незавершённая работа моего дедушки. Я встречался с несколькими Алхимиками и просил их это сделать, но они отказали...
+In the end, I thought 'I've gotta make it myself.' So I researched for a few years, and now I fully understand how to make that thing. But, I could never gather the materials to make it!	В итоге я подумал: «Должен сделать это сам». Так что я несколько лет исследовал, и теперь полностью понимаю, как это сделать. Но я так и не смог собрать материалы!
+If I can get those articles, I would build it right away. If you are interested in my idea, would you bring them for me?	Если бы я достал эти вещи, я сразу бы его сделал. Если вас интересует моя идея, не принесёте ли их мне?
+All I wanna do is build this thing in honor of my grandfather and finish the work he started. If you ask me to keep it, I wouldn't mind.	Я лишь хочу сделать эту вещь в честь дедушки и завершить начатую им работу. Если попросите оставить её себе, я не против.
+40 ^3355FFSteel^000000	40 ^3355FFSteel^000000
+1 ^3355FFOridecon^000000	1 ^3355FFOridecon^000000
+1 ^3355FFAlcohol^000000	1 ^3355FFAlcohol^000000
+1 ^3355FFCoal^000000	1 ^3355FFCoal^000000
+These are the things I need for Grandfather's masterpiece.	Вот что мне нужно для дедушкиного шедевра.
+*Tap! Tap! Tap!*	*Тук! Тук! Тук!*
+Because of you, I could accomplish my grandfather's wish. He would be happy if he looked down on me from Heaven.	Благодаря вам я смог исполнить желание дедушки. Он был бы счастлив, глядя на меня с Небес.
+As I said, please take this. I am just proud that I can make this by myself.	Как я и говорил, пожалуйста, возьмите это. Я просто горжусь, что смог сделать это сам.
+Thank you for trying to help me, but you didn't bring all the items I need. I think you will find them all soon though.	Спасибо, что пытаетесь помочь, но вы принесли не все нужные вещи. Думаю, вы скоро их найдёте.
+N-no?	Н-нет?
+You have your own	Наверное, у вас свои
+worries, I suppose.	заботы.
+Farewell.	Прощайте.
+[Shi Yan Wen]	[Ши Янь Вэнь]
+Oh, hello there~	О, здравствуйте~
+I am Shi Yan Wen, the chief of	Я Ши Янь Вэнь, староста
+this village. Allow me to personally welcome you to Kunlun.	этой деревни. Позвольте лично приветствовать вас в Kunlun.
+Although our village hasn't	Хотя наша деревня не слишком
+associated with other towns very	общалась с другими городами,
+much, we have recently begun	недавно мы начали
+to allow visitors coming from Alberta.	пускать гостей из Alberta.
+I feel that this town has been	Мне кажется, что этот город слишком долго
+isolated for too long. Because	был изолирован. Из-за
+of that, people in this town aren't too friendly with visitors yet.	этого люди здесь ещё не слишком приветливы к гостям.
+Moreover, we've been having a recent problem with thieves	К тому же в последнее время у нас проблема с ворами,
+that have been enjoying themselves far too much in Kunlun...	которые слишком уж разгулялись в Kunlun...
+Well, you've come to visit here	Что ж, вы пришли в гости,
+so I hope you enjoy your stay.	так что надеюсь, вам здесь понравится.
+Oh, it's you~	О, это вы~
+How do you like it here so far?	Как вам здесь пока что?
+As you've probably noticed,	Как вы, наверное, заметили,
+the village isn't that peaceful, huh?	в деревне не слишком спокойно, да?
+It's alright.	Всё в порядке.
+I heard that something was stolen...	Я слышал, что что-то украли...
+Well, I'm glad you don't mind.	Что ж, я рад, что вы не против.
+Just watch out for robbers,	Просто остерегайтесь грабителей
+and try not to act suspicious	и старайтесь не вести себя подозрительно
+in the village.	в деревне.
+Hmm...you've heard of it?	Хм...вы об этом слышали?
+It was just last night when the	Ограбление случилось лишь
+robbery occurred. The rumors	прошлой ночью. Слухи
+are true. Sadly, there are lots of thieves out there in the village...	правдивы. К сожалению, в деревне полно воров...
+What was stolen?	Что украли?
+Was anyone hurt?	Кто-то пострадал?
+I can't believe it really	Не могу поверить, что это правда
+happened... Well, if you see	случилось... Что ж, если увидите
+any suspicious characters around,	кого-то подозрительного
+or find what was stolen, please let me know.	или найдёте украденное, пожалуйста, скажите мне.
+Erm...it was...	Э-э...это был...
+...just an ordinary sword.	...просто обычный меч.
+But to us, it's been a family treasure for many generations.	Но для нас это семейная реликвия, передающаяся много поколений.
+I must find this sword	Я должен найти этот меч
+no matter what!	любой ценой!
+...but I can't go find it just	...но я не могу искать его
+by myself. I'm just too busy.	сам. Я слишком занят.
+You know how busy it is to be the	Вы же знаете, как занят
+chief of a village. This is very troubling...*Sigh*	староста деревни. Это очень тревожно...*Вздыхает*
+Hope you find it soon.	Надеюсь, вы скоро его найдёте.
+Can I find it for you?	Можно я найду его для вас?
+um..Thank you.	э-э..Спасибо.
+If you somehow come across it,	Если вдруг на него наткнётесь,
+Oh!~ Are you serious??	О!~ Вы серьёзно??
+...The people in the village are	...Люди в деревне
+very fearful these days because	сейчас очень боятся из-за
+of the thieves. It is so difficult	воров. Так трудно
+to ask them for help...	просить их о помощи...
+If you would help me find the sword, I will surely repay you for your efforts.	Если поможете найти меч, я непременно вознагражу вас за усилия.
+Fortunately, no one was hurt.	К счастью, никто не пострадал.
+However, the thieves took a	Однако воры забрали
+valuable family treasure	ценную семейную реликвию,
+which has been passed down from	которая передавалась из
+generation to generation.	поколения в поколение.
+...But I can't go find it just	...Но я не могу искать его
+Um..Thank you.	Э-э..Спасибо.
+Haven't found it yet?	Ещё не нашли?
+There's no rush, take it easy.	Не торопитесь, не беспокойтесь.
+You have to take care of	Вы должны сначала позаботиться
+youself first before	о себе, а уже потом
+doing favors for others.	делать одолжения другим.
+Oh, you found a clue?	О, вы нашли зацепку?
+So far, it looks like	Пока что похоже,
+you're doing good work.	что вы хорошо справляетесь.
+Take this old family medicine, it might be of use sometime soon.	Возьмите это старое семейное лекарство, оно может скоро пригодиться.
+It might be helpful for you to	Возможно, вам пригодится
+know that the thief sustained	знать, что вор
+an injury, so he is probably not very far from here.	ранен, так что, наверное, он недалеко отсюда.
+My sword has been broken!?	Мой меч сломан!?
+Unbelievable~!!	Невероятно~!!
+How could this happen??	Как такое могло случиться??
+First it's stolen, and now	Сначала его украли, а теперь
+it's in pieces... *Sob*	он в обломках... *Всхлип*
+Would you please search	Не поищете ли, пожалуйста,
+for the rest of my sword?	остаток моего меча?
+It means so much to my family...	Он так много значит для моей семьи...
+...my sword... in pieces...	...мой меч... в обломках...
+I beg of you, please find them	Умоляю вас, пожалуйста, найдите их
+for me. I will give you something in return.	для меня. Я что-нибудь дам вам взамен.
+Oh!~	О!~
+You've found the pieces for me~	Вы нашли для меня обломки~
+I knew you could do it.	Я знал, что вы сможете.
+But the sword is still shattered.	Но меч всё ещё разбит.
+What shall I do...?	Что же мне делать...?
+If it's okay with you,	Если вы не против,
+would you repair my sword for me?	не почините ли мой меч?
+I'll repay you for your help.	Я отблагодарю вас за помощь.
+Well, I see...you've been such a	Что ж, понятно...вы такой
+nice person. I truly appreciate	добрый человек. Я искренне ценю
+your hard work. It would be	ваш старательный труд. Было бы
+wonderful if you could help	чудесно, если бы вы помогли
+me repair the sword, but I	мне починить меч, но я
+will not force you.	не буду вас заставлять.
+I'll find some way to repair	Я найду какой-нибудь способ
+it. Without your help, I 	его починить. Без вашей помощи
+would have never found it.	я бы его никогда не нашёл.
+Please accept this as a	Пожалуйста, примите это в
+token of my gratitude...	знак моей благодарности...
+If you find any information	Если найдёте какие-нибудь сведения
+or clues about that cursed	или зацепки о том проклятом
+thief, please let me know.	воре, пожалуйста, скажите мне.
+I have my sword back but	Я вернул свой меч, но
+there's no way I can forgive	никак не могу простить
+this affront to my ancestors...	этого оскорбления предков...
+Such generosity...	Такая щедрость...
+I'm truly indebted to you...	Я правда вам обязан...
+I have no idea how this sword	Впрочем, я не представляю, как этот меч
+broke into pieces, though.	разлетелся на обломки.
+You will probably need to find a	Вам, наверное, нужно найти
+famous blacksmith to repair it.	известного кузнеца, чтобы его починить.
+As I already mentioned, this is	Как я уже говорил, это
+an important family treasure...	важная семейная реликвия...
+Oh! I just remembered--	О! Я только что вспомнил--
+There's a guy named ^555555Zuo Hei^000000	В деревне есть мужчина по имени ^555555Цзо Хэй^000000.
+in the village. He has been to	Он побывал
+many places around the world.	во многих местах мира.
+He may know of such a weaponsmith. Please seek this man out.	Он может знать такого оружейника. Пожалуйста, найдите этого человека.
+Oh, one last thing. This is	О, и последнее. Это
+but a trinket, but please	лишь безделушка, но, пожалуйста,
+accept this gift from me.	примите этот подарок от меня.
+The village is not in a good	В деревне сейчас не очень
+mood these days, but there are	хорошее настроение, но
+still lots of things to see in Kunlun.	в Kunlun ещё много чего можно увидеть.
+Hmm.. no traces? No clues?	Хм.. никаких следов? Никаких зацепок?
+... Nothing? Well, that's	... Ничего? Что ж,
+alright. Thank you for	ничего. Спасибо, что
+trying to help.	пытались помочь.
+Here...take this.	Вот...возьмите это.
+Have a good time in Kunlun~	Хорошо проведите время в Kunlun~
+Is everything going well?	Всё идёт хорошо?
+The village has not been	В деревне в последнее время
+in a good mood, lately.	не очень хорошее настроение.
+Still, please try to	И всё же, пожалуйста, старайтесь
+enjoy yourself.	развлекаться.
+I really appreciate what you are	Я правда ценю то, что вы
+doing. It's a big relief that	делаете. Большое облегчение,
+something is finally being done	что с этими кражами наконец
+about these thefts.	что-то делают.
+Perhaps now, peace will finally	Может, теперь в деревню наконец
+come to the village, just like in the old days...	вернётся мир, как в старые времена...
+I appreciate what you are doing,	Я ценю то, что вы делаете,
+and your help has been	и ваша помощь для меня
+a relief to me. The Village	облегчение. Деревня
+seems less tense, much like	кажется менее напряжённой, как
+it was in the old days.	в старые времена.
+Although I hope you'll be	Хотя я надеюсь, что вы
+be able to repair my	скоро сможете починить мой
+sword soon, you've	меч, вы
+already done so much for	уже столько для меня
+me. I feel sorry for	сделали. Мне неловко
+asking you to do more.	просить вас о большем.
+Hm.....	Хм.....
+Not finished yet, huh?	Ещё не закончили, да?
+Still, it's good to know	И всё же хорошо знать,
+it's being repaired...	что его чинят...
+I'll be waiting, then.	Тогда я буду ждать.
+Oh, it's you~ Hello.	О, это вы~ Здравствуйте.
+Is that my sword?	Это мой меч?
+Wow, you've done it!	Ого, у вас получилось!
+Good work!	Отличная работа!
+This is a small gift for you.	Вот вам небольшой подарок.
+Please take it as thanks for a job well done!	Пожалуйста, примите его как благодарность за хорошо сделанное дело!
+Thank you for all of your efforts.	Спасибо за все ваши усилия.
+With this sword repaired, I no	Теперь, когда меч починен, я больше
+longer feel that I am shaming	не чувствую, что позорю
+my ancestors...	своих предков...
+Have a good time in Kunlun.	Хорошо проведите время в Kunlun.
+Once again, I'd like to thank	Ещё раз хочу поблагодарить
+you for all of your help.	вас за всю помощь.
+Enjoy your stay in our village.	Наслаждайтесь пребыванием в нашей деревне.
+[Mei Yen Fang]	[Мэй Ен Фан]
+Oh...you're new here, right?	О...вы здесь новенький, да?
+Came from out of town?	Приехали из другого города?
+It's common to see lots of	В последнее время здесь часто
+foreigners these days.	бывают иностранцы.
+It made people in the village busy.	Из-за этого в деревне все заняты.
+Oh, what am I saying...	Ой, что это я говорю...
+Want some wine?	Хотите вина?
+Yes, please	Да, пожалуйста
+No, it's okay.	Нет, не надо.
+Oooops~! Oh no...	Ой-ой~! О нет...
+A lot of customers came by earlier,	Раньше было много клиентов,
+so now we're out of wine...	так что теперь у нас кончилось вино...
+It's getting difficult to keep up with the increasing number of customers...	Всё труднее поспевать за ростом количества клиентов...
+Well, have fun in the village.	Что ж, развлекайтесь в деревне.
+Stop by again sometime.	Заходите ещё когда-нибудь.
+The chief's house was robbed	Дом старосты ограбили
+last night. I can't believe	прошлой ночью. Не верится,
+this happened...I guess this is the work of those thieves...	что это случилось...Наверное, это работа тех воров...
+How worrisome it all is...	Как это всё тревожно...
+It could even happen to me!	Это может случиться и со мной!
+I better watch out...	Лучше мне остерегаться...
+Oh, what am I saying?	Ой, что это я говорю?
+Enjoy your time in my shop...hehe~	Приятно проведите время в моей лавке...хе-хе~
+Oh, it's you again~	О, это снова вы~
+I heard that you've decided	Я слышала, что вы решили
+to help our chief.	помочь нашему старосте.
+Please do your best for him!	Пожалуйста, постарайтесь ради него!
+Everyone in the village has	Все в деревне
+been on edge...	на нервах...
+Do you see that guy over there	Видите вон того мужчину,
+leaning on the table?	который облокотился на стол?
+He seems to know about what	Похоже, он что-то знает о том, что
+happened last night, but...	случилось прошлой ночью, но...
+He's been drinking all night long.	Он пьянствовал всю ночь.
+Feeling tension in the village,	Чувствуете напряжение в деревне,
+huh? It's all because of those	да? Это всё из-за тех
+thieves... 	воров...
+They're also making things hard for my business...	Они и моему делу вредят...
+*Sigh*	*Вздыхает*
+huh? I Hope the thief will get caught soon.	а? Надеюсь, вора скоро поймают.
+You caught him?!	Вы его поймали?!
+Wow, you're very brave.	Ого, вы очень храбрый.
+I should get ready to run the	Мне нужно снова готовиться
+shop again. But I'll need to	открывать лавку. Но сначала
+order some wine first.	нужно заказать вина.
+Xue Bong drank all the wine in the	Сюэ Бон выпил всё вино в
+shop, and I didn't restock any	лавке, а я не пополняла запасы,
+since everyone has been scared	потому что всех напугали
+off by the thefts...	кражи...
+But stop by next time.	Но заходите в следующий раз.
+I'll have some wine ready.	У меня будет вино.
+[Xue Bong]	[Сюэ Бон]
+Ahhh.. my stomach.. my head..	А-а-ах.. мой живот.. моя голова..
+I shouldn't drink so much..	Не надо было столько пить..
+Ehhhh....	Э-э-эх....
+*Urk!* I feel sick...	*Ик!* Меня тошнит...
+Can somebody bring me a potion?	Кто-нибудь может принести мне зелье?
+*Groan*....	*Стонет*....
+Ohhh...my stomach...	О-ох...мой живот...
+I need something...	Мне нужно что-то...
+Moan~ Uh, hey you!	О-ох~ Э, эй, ты!
+Could you give me one	Не дашь ли мне одно
+of your ^00FF00Green_Potion^000000s?	своё ^00FF00Green_Potion^000000?
+I think I'm going to barf...	Кажется, меня сейчас стошнит...
+Here, drink this!	Вот, выпей!
+Uhh...	Э-э...
+Sorry, I don't have any.	Прости, у меня нет.
+Here, you can have it!	Вот, бери!
+C'mon, man...	Ну хватит, мужик...
+I...I'm in freakin' pain here...	Мне...мне чертовски больно...
+Oh man...thanks.	О, мужик...спасибо.
+I thought you were teasing me.	Я думал, ты надо мной издеваешься.
+I feel much better now.	Мне намного лучше.
+So...uh, what brings you here?	Так...э-э, что тебя сюда привело?
+Heard about the thief?	Слышал о воре?
+Ah, a thief~	А, вор~
+Hmm...let me see..	Хм...дай подумать..
+I went out for walk in the middle	Посреди ночи я вышел прогуляться,
+of the night while I was drinking.	пока пил.
+And I heard a noise.	И услышал шум.
+I looked around and found that the	Я огляделся и увидел, что
+area near the chief's house was	место возле дома старосты
+brighter than any other area...	светлее всех остальных...
+It was odd...	Это было странно...
+So I kept watching it and	Так что я смотрел туда, и
+all of a sudden, I saw something	вдруг увидел, как что-то
+moving on the rooftops...	движется по крышам...
+It disappeared in a second.	Оно исчезло в мгновение.
+I was drunk, and it was dark	Я был пьян, а на улице
+outside. I have no idea	было темно. Понятия не имею,
+whether it was a man,	был ли это человек,
+a poring, or if I had just	poring, или я просто
+drank too much..eheh.	перебрал..хе-хе.
+Okay then, thanks again.	Что ж, ещё раз спасибо.
+Don't be a drinker like me,	Не будь таким пьяницей, как я,
+unless you want to suffer from	если не хочешь мучиться от
+serious hangovers. See you later~	ужасного похмелья. Пока~
+Whew, Thanks!	Фух, спасибо!
+Hmm...you seem new around here.	Хм...ты, кажется, здесь новенький.
+Anything you wanna know?	Хочешь что-то узнать?
+About a thief...	О воре...
+How much have you been drinking?	Сколько ты выпил?
+Nothing~	Ничего~
+Ah, a thief, eh? Let's see...	А, вор, а? Посмотрим...
+All of a sudden, I heard a strange noise...	Вдруг я услышал странный шум...
+brighter than any other area. It was odd...	светлее всех остальных. Это было странно...
+So I kept watching it and,	Так что я смотрел туда, и
+all of a sudden, I saw something moving on the rooftops...	вдруг увидел, как что-то движется по крышам...
+Where to?	Куда?
+Probably a Wild Rose.	Наверное, Wild Rose.
+Umm?	Хм?
+Well..let me see..	Ну..дай подумать..
+It came from... and head to...um...	Оно пришло оттуда... и направилось к...э-э...
+murmur..	бормочет..
+^3355FFHe started mumbling for a bit^000000	^3355FFОн немного побормотал^000000
+Ah ha!! Right...	А-га!! Точно...
+A shrine, yeah, the thief was	К святилищу, да, вор
+heading to a shrine and	направлялся к святилищу и
+disappeared. I'm not	исчез. Не
+sure if it was a human or an	уверен, человек это был или
+animal...	животное...
+Anything else I can help you with?	Ещё чем-нибудь помочь?
+I appreciate the potion.	Спасибо за зелье.
+Thanks for the information.	Спасибо за сведения.
+Stop drinking so much.	Хватит уже так пить.
+Okay, bye	Ладно, пока
+I'll see you later then.	Тогда до встречи.
+I'm always be here drinking..eheh.	Я всегда здесь пью..хе-хе.
+Ehh..Don't mind me.	Э-э..Не обращай на меня внимания.
+I'm a social drinker...	Я пью за компанию...
+It's just I don't got nobody to be social with.	Просто компании у меня нет.
+Come again whenever you have	Приходи ещё, когда будут
+any other questions.	ещё какие-нибудь вопросы.
+Yeah..maybe.	Ага..может.
+It was so dark outside and I was	На улице было так темно, а я был
+drunk so I don't remember	пьян, так что не помню
+clearly. I'm pretty sure it was bigger than that, though.	чётко. Но я почти уверен, что оно было больше.
+Ah..um....I..I don't remember.	А..э-э....я..я не помню.
+When I woke up, There were tons of	Когда я проснулся, вокруг меня
+empty bottles around me.	была куча пустых бутылок.
+^3355FF.......	^3355FF.......
+For some reason, you can't discern his testimony's reliability...^000000	Почему-то ты не можешь определить, насколько можно верить его показаниям...^000000
+Alrighty then.	Ну ладно.
+Hope you don't ever drink like me	Надеюсь, ты никогда не будешь пить, как я.
+in the future. You'll suffer	А то будешь
+for a long time if you do.	долго мучиться.
+You know what a hangover is, right?	Знаешь, что такое похмелье, да?
+Oh, it's you. Hey.	О, это ты. Привет.
+Thanks for the potion last time.	Спасибо за зелье в прошлый раз.
+What are you up to?	Что ты задумал?
+Got any questions for me?	Есть ко мне вопросы?
+About a thief last night...	О воре прошлой ночью...
+Nope, just passing by..	Нет, просто прохожу мимо..
+Ah~ a thief...?	А~ вор...?
+Hmm...let me see...	Хм...дай подумать...
+whether it was a man, a poring,	был ли это человек, poring,
+or if I just had too much to drink...heheh~	или я просто перебрал...хе-хе~
+Okay, then, thanks again.	Что ж, ещё раз спасибо.
+Well, hopefully you can find	Что ж, надеюсь, ты найдёшь
+those thieves. To keep the	тех воров. Чтобы сохранить
+peace in our village, we need to help out our chief...	мир в нашей деревне, нужно помочь нашему старосте...
+ughh....	у-у-ух....
+Enhhhh..go away.	Э-э-эх..уходи.
+You're merciless...	Ты безжалостный...
+How could you turn a	Как можно закрывать
+blind eye to a	глаза на
+boozer's suffering?	страдания пьяницы?
+Urk...!	Ик...!
+Enhhhh...go away.	Э-э-эх...уходи.
+You're so coldhearted...	Ты такой бессердечный...
+How could you turn away	Как можно отвернуться
+a drunk in need...?	от пьяницы в беде...?
+*Groan*...	*Стонет*...
+So you found the chief's	Так ты нашёл вещи
+belongings?! I knew it!	старосты?! Я так и знал!
+I knew you could do it!	Я знал, что ты сможешь!
+You're brave enough	Ты достаточно храбр,
+to do anything!	чтобы сделать что угодно!
+Good job!	Молодец!
+You found a ^FF0000piece of blade^000000.	Ты нашёл ^FF0000обломок клинка^000000.
+Seems like it's a part of the sword you've been looking for.	Похоже, это часть меча, который ты ищешь.
+You put all the pieces on the	Ты кладёшь все обломки на
+ground and assembled them.	землю и складываешь их.
+It looks like you've found all of the pieces of the blade.	Похоже, ты нашёл все обломки клинка.
+[Shang Hua Yen]	[Шан Хуа Ен]
+Ho, ho, ho~	Хо-хо-хо~
+Who might this be?	Кто бы это мог быть?
+A visitor from out of town~	Гость из другого города~
+Hello, Madam~	Здравствуйте, госпожа~
+Where's the chief?	Где староста?
+Hello, darling~	Привет, дорогуша~
+Hoho~ he's upstairs.	Хо-хо~ он наверху.
+My, are you such a pretty lady~	Ох, какая же ты красивая барышня~
+Just don't be too enraptured by my husband, alright?	Только не увлекайся слишком моим мужем, ладно?
+Oh, he's upstairs...	О, он наверху...
+My~! Aren't you a darling young	Ох~! Ну разве ты не очаровательный юноша.
+man. But still, not nearly as handsome as my husband~	Но всё же далеко не такой красивый, как мой муж~
+Here's a decomposing corpse.	Здесь разлагающийся труп.
+It seems like monsters devoured it.	Похоже, его съели монстры.
+There's a written message between the bones of the corpse.	Между костями трупа есть написанное послание.
+of the corpse.	трупа.
+Take a look?	Взглянуть?
+Eew, no!	Фу, нет!
+^3355FFThe paper is old and fading,	^3355FFБумага старая и выцветшая,
+but there are words on it.	но на ней есть слова.
+It's written in blood.	Написано кровью.
+The letters are faded and it's almost impossible to read...^000000 	Буквы выцвели, и прочитать их почти невозможно...^000000
+^FF0000Damn I can't.. believe.. failed..	^FF0000Чёрт не могу.. поверить.. провалился..
+Sayum... I should've..	Саюм... Надо было..
+watchout.. ehhh.. but.. break	остерегаться.. э-эх.. но.. разбить
+..pieces.. and seperate..	..на обломки.. и разделить..
+I.. with	Я.. с
+this...^000000	этим...^000000
+^3355FFThe rest was indecipherable...	^3355FFОстальное не разобрать...
+He probably couldn't take it any longer...^000000	Наверное, он больше не выдержал...^000000
+Yucky yucky YUCKY!	Гадость гадость ГАДОСТЬ!
+^3355FFYou feel like there's something important here...	^3355FFТы чувствуешь, что здесь что-то важное...
+But the rotting carcass has a	Но гниющий труп источает
+foul odor that makes you feel nauseated.^000000	отвратительный смрад, от которого тошнит.^000000
+^3355FFIt's a rotting human corpse...	^3355FFЭто гниющий человеческий труп...
+I should just pass by.^000000	Лучше пройти мимо.^000000
+^3355FFA skeleton chewed up by	^3355FFСкелет, обглоданный
+monsters...I feel sorry for	монстрами...Мне его
+him, but start getting this	жаль, но после того, как я на него долго смотрю,
+really creepy feeling after staring at it for a while.^000000	меня охватывает по-настоящему жуткое ощущение.^000000
+[Shi Ying Xiao]	[Ши Ин Сяо]
+I was happy meeting visitors	Я радовался встрече с гостями
+from outside the village,	из-за пределов деревни,
+but because of the thief, I feel terrible now...	но из-за вора мне теперь ужасно...
+Hehe...	Хе-хе...
+I am so happy now~	Я теперь такой счастливый~
+Lots of visitors are coming to our	В нашу деревню сейчас приезжает много
+village now. But most of all,	гостей. Но самое главное,
+Someone found my father's heirloom~	кто-то нашёл реликвию моего отца~
+I'm glad you're relieved.	Я рад, что тебе полегчало.
+That would be me!	Это был я!
+Yes, the mood of the entire	Да, настроение всей
+village seems to have calmed...	деревни, кажется, успокоилось...
+I'm sure whoever found my father's sword is a great person.	Уверен, тот, кто нашёл меч моего отца, — великий человек.
+I AM YOUR HERO!	Я ТВОЙ ГЕРОЙ!
+Thank you so much for bringing hope to our village, hero~	Огромное спасибо, что подарил нашей деревне надежду, герой~
+[Zuo Hei]	[Цзо Хэй]
+I'm pretty busy right now, come back later.	Я сейчас довольно занят, приходи позже.
+I don't like to be bothered.	Не люблю, когда меня беспокоят.
+Ask about the blacksmith.	Спросить о кузнеце.
+Why are you being so mean?	Чего ты такой злой?
+Ahh..	А-а..
+So you're the one who found	Так это ты нашёл
+the sword, eh?	меч, а?
+Did you also get asked to repair it?	Тебя тоже попросили его починить?
+Exactly.	Именно так.
+No..I'm just...	Нет..я просто...
+If you want some information from	Если хочешь от меня каких-то сведений,
+me, come back after helping the	возвращайся, когда поможешь
+person in the village who's in	человеку в деревне, который сейчас
+trouble right now.	в беде.
+It's another heirloom	Это снова проблема с
+problem, but I want to	реликвией, но я хочу
+see for myself that	сам убедиться, что
+you're really interested	ты правда хочешь
+in helping others.	помогать другим.
+Hmm, I didn't think so...	Хм, я так и думал...
+Now, don't bother me anymore.	А теперь не беспокой меня больше.
+I've got a bunch of things to do.	У меня куча дел.
+Grr...	Гррр...
+Why should you care about the	Тебе какое дело до
+someone else's personality?	чужого характера?
+That's none of your business.	Это не твоё дело.
+Take a look in the mirror first	Сначала посмотри в зеркало,
+before you say things like that.	прежде чем такое говорить.
+You're in the middle of helping	Я слышал, ты сейчас помогаешь
+someone now, I hear.	кому-то.
+Why don't you go and take care of them first.	Почему бы тебе сначала не позаботиться о нём.
+Once you start to help someone,	Взявшись кому-то помогать,
+you can't just quit halfway.	нельзя бросать на полпути.
+What do you want??	Чего тебе??
+So you are the one who found	Так это ты нашёл
+the sword, eh? I assume you were also asked to repair it...	меч, а? Думаю, тебя тоже попросили его починить...
+No...I'm just...	Нет...я просто...
+Since it's been shattered,	Поскольку он разбит,
+you'll need a very skilled smith.	тебе понадобится очень умелый кузнец.
+Go to ^FF0000Geffen^000000, you'll find someone	Иди в ^FF0000Geffen^000000, там найдёшь того,
+who can help you.	кто сможет тебе помочь.
+Guess I was wasting my time.	Похоже, я зря тратил время.
+If you make a promise to someone,	Если кому-то что-то обещаешь,
+it's your responsibility to	ты отвечаешь за то, чтобы
+follow through with it to completion.	выполнить это до конца.
+I don't like people who fail to	Не люблю людей, которые не
+keep the promises they make.	держат обещаний.
+You'll not get any information from me.	От меня ты ничего не узнаешь.
+Don't ever bother me again.	Никогда больше меня не беспокой.
+Sorry, I'm busy right now.	Прости, я сейчас занят.
+Why don't you come back later.	Почему бы тебе не прийти позже.
+Hmm......	Хм......
+You're not done with the	Ты ещё не выполнил
+requirement I've given you...	моё требование...
+I can't give you any information	Я не могу дать тебе сведений,
+until you finish your job.	пока ты не закончишь работу.
+the sword eh?	меч, а?
+No, i'm just...	Нет, я просто...
+Oh, I suppose not.	О, думаю, нет.
+Why are you asking me, then?	Так чего же ты меня спрашиваешь?
+Don't bother me anymore.	Не беспокой меня больше.
+If you make a promise to	Если кому-то что-то
+someone, it's your	обещаешь, ты
+responsibility to	отвечаешь за то, чтобы
+I don't like people who fail	Не люблю людей, которые не
+to keep their promises.	держат обещаний.
+You'll not get any information from me. Don't ever bother me again.	От меня ты ничего не узнаешь. Никогда больше меня не беспокой.
+Hey there...uhm..	Эй...э-э..
+Didn't I tell you to go to ^FF0000Geffen^000000?	Разве я не говорил тебе идти в ^FF0000Geffen^000000?
+You'll find a famous blacksmith	Там найдёшь известного кузнеца,
+that can repair the sword for you.	который починит тебе меч.
