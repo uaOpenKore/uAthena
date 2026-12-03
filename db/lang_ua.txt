@@ -116157,3 +116157,303 @@ and deliver them to ^0000FFMissing Person's Son^000000	і доправ їх ^0000FFСинові
 and deliver them to ^0000FFMissing Person's Mother^000000	і доправ їх ^0000FFМатері зниклого^000000
 So it's clear that all the missing people	Отже, ясно, що всіх зниклих людей
 have been killed by Bakonawa.	убила Bakonawa.
+Kill Bakonawa!	Убийте Bakonawa!
+Let's get rid of the monster ourselves!	Позбудьмося монстра самі!
+It seems we would no longer be able to	Схоже, ми більше не зможемо
+hold rituals to calm Bakonawa.	проводити обряди, щоб заспокоїти Bakonawa.
+I know that terrible things happened	Я знаю, що давно, коли зник місяць,
+long time ago when the moon disappeared.	сталися жахливі речі.
+I hope the moon recovers its strength	Сподіваюся, завдяки твоїм відданим зусиллям
+with your devoted effort.	місяць відновить сили.
+I will tell the	Я скажу
+Young Fortune Teller to help you.	Молодій ворожці тобі допомогти.
+But before that, there is	Але перед тим є
+something you must do immediately.	дещо, що треба зробити негайно.
+We never know when Bakonawa will attack	Ми не знаємо, коли Bakonawa нападе
+the village so we must set traps near the village	на село, тож мусимо поставити пастки біля
+entrance and near the cave.	входу в село й біля печери.
+I would be grateful if you help us.	Я буду вдячний, якщо ти нам допоможеш.
+I have dispatched workers	Я відправив робітників
+near where traps will be set up,	туди, де ставитимуть пастки,
+so you just have to visit about 5 places.	тож тобі треба лише обійти близько 5 місць.
+Sounds like too much work.	Звучить як забагато роботи.
+This operation means life and death to us	Для нас ця операція — питання життя й смерті,
+yet you refuse it easily as if	а ти легко відмовляєшся, ніби
+it was some kind of a chore...	це якась дрібна справа...
+What a hero!	Ото герой!
+The second trap will be set up	Друга пастка буде
+near a place where it connects from	біля місця, що з'єднує
+Baryo Mahiwaga Field to Bakonawa Lake.	Baryo Mahiwaga Field із Bakonawa Lake.
+^0000FFGrumpy Worker^000000	^0000FFБуркотливий робітник^000000
+The third trap will be set up	Третя пастка буде
+near Bakonawa Lake Entrance.	біля Bakonawa Lake Entrance.
+^0000FFCowardly Worker^000000	^0000FFБоягузливий робітник^000000
+The fourth trap will be set up	Четверта пастка теж буде
+near the entrance of Bakonawa Lake as well.	біля входу до Bakonawa Lake.
+^0000FFGloomy Worker^000000 will be waiting for you.	На тебе чекатиме ^0000FFПохмурий робітник^000000.
+He will be very helpful.	Він дуже допоможе.
+The fifth trap will be set up	П'ята пастка теж буде
+near the entrance of Bakonawa Lake too.	біля входу до Bakonawa Lake.
+^0000FFSentimental Worker^000000	^0000FFСентиментальний робітник^000000
+It looks like the traps are all set up.	Схоже, всі пастки встановлено.
+We just finished our village meeting on	Ми щойно закінчили сільські збори щодо того,
+what to do about Bakonawa.	що робити з Bakonawa.
+We have concluded that	Ми дійшли висновку,
+we will fight against Bakonawa.	що битимемося з Bakonawa.
+Please help us by	Будь ласка, допоможи нам,
+attacking his lair.	напавши на його лігво.
+Would you visit ^0000FFOld Legend Teller^000000	Чи не навідаєшся до ^0000FFСтарого оповідача легенд^000000,
+when you have a chance?	коли матимеш нагоду?
+I think you would be able to help him.	Гадаю, ти зможеш йому допомогти.
+Please think of the countless victims	Будь ласка, подумай про незліченних жертв
+and defeat Bakonawa	і переможи Bakonawa
+for their sake.	заради них.
+Please find our	Будь ласка, знайди
+child.	нашу дитину.
+Bakonawa would have not harmed our child.	Bakonawa не скривдила б нашу дитину.
+He must be around here somewhere.	Він, мабуть, десь тут.
+You are looking for two of his ^FF0000Lost Belongings^000000?	Ти шукаєш два його ^FF0000Lost Belongings^000000?
+Are you confident that	Ти впевнений, що
+he already died?	він уже загинув?
+This... is our child's ^FF0000Lost Belongings^000000	Це... точно ^FF0000Lost Belongings^000000
+for sure.	нашої дитини.
+The monster got to him after all....	Монстр таки до нього дістався....
+Let's retrieve them from Tiyanak that roams Baryo Mahiwaga Field,	Заберімо в Tiyanak, що бродять Baryo Mahiwaga Field,
+seven ^FF0000Lost Belongings^000000	сім ^FF0000Lost Belongings^000000
+Retrieve seven ^FF0000Lost Belongings^000000 from Tiyanak	Забери в Tiyanak сім ^FF0000Lost Belongings^000000
+my friend.	мого друга.
+We were playing ball together	Ми гралися в м'яча,
+and suddenly my friend disappeared.	і раптом мій друг зник.
+I'm sure he is alive and well	Певен, він живий і здоровий
+somewhere.	десь.
+You are looking for seven ^FF0000Lost Belongings^000000	Ти шукаєш сім ^FF0000Lost Belongings^000000
+of my friend?	мого друга?
+My friend is not dead!	Мій друг не мертвий!
+These are marbles and toys I gave him...	Це кульки й іграшки, які я йому дав...
+These are clearly ^FF0000Lost Belongings^000000	Це точно ^FF0000Lost Belongings^000000
+of my friend... Where is my friend?	мого друга... Де мій друг?
+Bring him here, bring him here now!	Приведи його сюди, приведи негайно!
+Bring back my friend!	Поверни мого друга!
+Bring back my friend now!	Поверни мого друга негайно!
+My friend is alive,	Мій друг живий,
+It's all a lie, sob~	Це все брехня, хлип~
+Leaving behind the crying boy,	Залишивши хлопчика, що плаче,
+let's continue to find the lost belongings of the missing people.	шукаймо далі загублені речі зниклих людей.
+and deliver them to ^0000FFMissing Person's Son^000000.	і доправ їх ^0000FFСинові зниклого^000000.
+Bakonawa has hurt my father?	Bakonawa скривдила мого батька?
+Please find my father!	Будь ласка, знайди мого батька!
+You are looking for three ^FF0000Lost Belongings^000000	Ти шукаєш три ^FF0000Lost Belongings^000000
+of my father? Why lost belongings and not my father?	мого батька? Чому загублені речі, а не мій батько?
+No, that can't be it. He is alive somewhere!	Ні, не може бути. Він десь живий!
+These are clearly his clothes and shoes...	Це точно його одяг і взуття...
+These are ^FF0000Lost Belongings^000000 of my father.	Це ^FF0000Lost Belongings^000000 мого батька.
+Oh dear lord... father!	О Боже... тату!
+Why did such a thing happen....	Чому таке сталося....
+Man crying in agony.	Чоловік ридає в муках.
+and deliver them to ^0000FFMissing Person's Mother^000000.	і доправ їх ^0000FFМатері зниклого^000000.
+Please find my child.	Будь ласка, знайди мою дитину.
+I sent her out to do a chore	Я послала її з дорученням,
+and she still isn't back.	а вона досі не повернулася.
+You are looking for five ^FF0000Lost Belongings^000000 of my child?	Ти шукаєш п'ять ^FF0000Lost Belongings^000000 моєї дитини?
+What does this mean?	Що це означає?
+Are you saying my child is dead?	Ти кажеш, що моя дитина мертва?
+This is my child's hair comb.	Це гребінець моєї дитини.
+Why do you have five ^FF0000Lost Belongings^000000 of my child?	Чому в тебе п'ять ^FF0000Lost Belongings^000000 моєї дитини?
+Why...? She's... dead?	Чому...? Вона... мертва?
+No wait... I think I hear her voice.	Ні, стривай... Здається, я чую її голос.
+She's going to be home soon. I should go home now.	Вона скоро буде вдома. Мені треба йти додому.
+I should prepare a dinner for her. She must be starving.	Треба приготувати їй вечерю. Вона, мабуть, зголодніла.
+Ha ha ha... I can hear my child's voice,	Ха-ха-ха... Я чую голос своєї дитини,
+just listen closely.	лише прислухайся.
+Can't you hear her calling her mother?	Хіба не чуєш, як вона кличе маму?
+The energy of the moon grew weak.	Енергія місяця ослабла.
+and the reason there are more victims,	і причина, чому жертв більшає,
+is all because of this.	— саме в цьому.
+The energy of the moon grew weak for a couple of days.	Кілька днів енергія місяця слабшала.
+and the reason there are more victims, is all because of this.	і причина, чому жертв більшає, — саме в цьому.
+I'm trying to hold a ritual	Я намагаюся провести обряд,
+that will restore the moon's energy by sacrificing monsters' blood,	що відновить енергію місяця, принісши в жертву кров монстрів,
+so I need you to hunt fifteen ^FF0000Tikbalang^000000	тож мені треба, щоб ти вполював п'ятнадцять ^FF0000Tikbalang^000000
+It's none of my business.	Це не моя справа.
+You can count on me.	Можеш на мене розраховувати.
+You are so selfish!	Який ти егоїст!
+During the ritual,	Під час обряду
+I will pray for your bad luck too.	я помолюся й про твою невдачу.
+It looks like you took care of ^FF0000Tikbalang^000000	Схоже, ти впорався з ^FF0000Tikbalang^000000
+well enough.	цілком добре.
+I need you to hunt fifteen ^FF0000Tikbalang^000000	Мені треба, щоб ти вполював п'ятнадцять ^FF0000Tikbalang^000000
+On the day when the moon fully disappears,	У день, коли місяць зовсім зникне,
+the dragon will attack the village.	дракон нападе на село.
+No one will be safe.	Ніхто не буде в безпеці.
+The Village Chief told me to	Староста села сказав мені
+The trap will be set right in front.	Пастку поставлять просто попереду.
+Walk forward a little.	Пройди трохи вперед.
+Are you trying to advertise that	Ти намагаєшся всім показати, що
+there is a trap here? Step aside.	тут пастка? Відійди.
+Using the tools like this	Ось так користуючись інструментами
+This trap is not meant to capture you,	Ця пастка не для того, щоб упіймати тебе,
+so move.	тож відійди.
+Go there to him.	Іди туди, до нього.
+Sooo boring!	Так нудно!
+A hole needs to be dug up in front of here?	Тут попереду треба вирити яму?
+I have to dig too?	Мені теж копати?
+Says who?	Хто сказав?
+I set up the trap	Я ставлю пастку,
+and you are advertising that it's here.	а ти всім показуєш, що вона тут.
+Scram!	Забирайся!
+I really don't like it here!	Мені тут зовсім не подобається!
+With this pickax,	Цим кайлом
+Are you trying to test	Ти хочеш власним тілом
+with your body if the trap works?	перевірити, чи працює пастка?
+Move aside!	Відійди!
+Why me? I have a bad feeling about this....	Чому я? У мене погане передчуття....
+set up a trap in front of here?	поставити пастку тут попереду?
+Village Chief said I have to help too?	Староста села сказав, що я теж маю допомагати?
+Can you please do it by yourself?	Можеш, будь ласка, зробити це сам?
+Go! You scare me.	Іди! Ти мене лякаєш.
+You look like you are going to beat me up.	Здається, ти зараз мене поб'єш.
+What if Bakonawa	А раптом через тебе
+appears because of you?	з'явиться Bakonawa?
+I'm scared to death!	Мені страшно до смерті!
+There is nothing weird	Тут же не закопано
+buried here right?	нічого дивного, правда?
+Using the shovel, dig dig dig!	Лопатою — коп-коп-коп!
+Step aside immediately!	Негайно відійди!
+Bakonawa might find out this is a trap	Bakonawa може здогадатися, що це пастка,
+and come for us.	і прийти по нас.
+He must want me to do something.	Він, мабуть, хоче, щоб я щось зробив.
+set up a trap on the left side?	поставити пастку з лівого боку?
+I don't think it will be much use...	Не думаю, що від неї буде багато користі...
+Whew, I should've moved away or something...	Фух, треба було відійти чи що...
+We are all gonna die anyway by Bakonawa.	Нас однаково всіх уб'є Bakonawa.
+This is pointless.	Це марно.
+Bakonawa is going to attack us anyway.	Bakonawa однаково на нас нападе.
+What pointless work...	Яка марна робота...
+Just catch this net,	Просто злови цю сітку,
+Though I doubt it will be much help.	Хоча сумніваюся, що вона допоможе.
+The trap is meaningless.	Пастка безглузда.
+See? It doesn't even work.	Бачиш? Вона навіть не працює.
+Is there a some kind of surprise event?	Буде якась несподіванка?
+My heart is beating faster~	Серце калатає частіше~
+Wow! So we are going to work together	Ого! Тож ми разом
+to set up a trap behind this place?	поставимо пастку за цим місцем?
+This is sooo cool!	Це так кру-у-уто!
+This is the coolest thing in the world!	Це найкрутіше на світі!
+Now that the trap is set,	Тепер, коли пастку поставлено,
+Are we going to report back to Village Chief?	ми підемо доповісти старості села?
+Oh what fun!	О, як весело!
+It sounds so exiting!	Звучить так захопливо!
+More I think about it, more exited I get.	Що більше думаю, то більше хвилююся.
+I'm secretly guarding the trap!	Я таємно охороняю пастку!
+I want to hear out loud.	Хочу почути вголос.
+I have a trap in front of me! Ha ha ha ha~	Переді мною пастка! Ха-ха-ха-ха~
+Wow! This really is a perfect place	Ого! Це справді ідеальне місце,
+to set up a trap.	щоб поставити пастку.
+I'm going to throw the rope!	Кидаю мотузку!
+Let's go to the Village Chief	Ходімо до старости села,
+now that the trap is set.	тепер, коли пастку поставлено.
+The trap is set here.	Пастку поставлено тут.
+Try out the trap first!	Спершу випробуй пастку!
+I'm so curious	Мені так цікаво,
+what would happen!	що станеться!
+It's going to be so much fun!	Буде так весело!
+Seafood and Black Bean Sauce Noodle!	Локшина з морепродуктами в соусі з чорних бобів!
+Just boldly tell me	Просто сміливо кажи,
+what is it that you want!	чого ти хочеш!
+Reset all quests	Скинути всі квести
+Just before the end of first quest	Просто перед кінцем першого квесту
+Reset secondary quest	Скинути другий квест
+Distribution of lost belongings	Роздача загублених речей
+Just after hunting	Одразу після полювання
+A talisman?	Талісман?
+I think you should search for something else.	Гадаю, тобі варто шукати щось інше.
+A talisman and a person?	Талісман і людина?
+I did see the talisman but I didn't go near it because I got a bad feeling about it.	Я бачив талісман, але не підходив до нього, бо мав погане передчуття.
+Speaking of talismans, wouldn't that old lady know about them, since she put some around the village?	До речі про талісмани, хіба та старенька про них не знає, раз розставила їх по селу?
+Speaking of talismans, wouldn't that old lady know about them, since she put some around the hospital?	До речі про талісмани, хіба та старенька про них не знає, раз розставила їх по лікарні?
+A shaman... Best if we met her.	Шаманка... Найкраще з нею зустрітися.
+You must have met her.	Ти, мабуть, із нею зустрічався.
+I feel something strong...	Я відчуваю щось сильне...
+Tell her about the talisman.	Розповісти їй про талісман.
+I thought it strange when you were standing behind me....	Мені здалося дивним, коли ти стояв позаду мене....
+I didn't think you'd do something like this.	Я не думала, що ти таке зробиш.
+We were just about to enter Bangungot's room, before we were thrown out...	Ми саме збиралися увійти до кімнати Bangungot, коли нас викинуло...
+Bangungot?	Bangungot?
+Nurse Maenne?	Медсестра Maenne?
+Nurse Maenne	Медсестра Maenne
+It's a vicious monster roaming this hospital.	Це лютий монстр, що блукає цією лікарнею.
+It's not exactly a monster....	Не зовсім монстр....
+More like a curse or disease...	Радше прокляття чи хвороба...
+There's a story saying that it used to be a wood fairy.	Є історія, що колись вона була лісовою феєю.
+Anyway, it doesnt change the fact that she killed the patients of this hospital and turned them into monsters.	Хай там як, це не змінює того, що вона вбивала пацієнтів цієї лікарні й перетворювала їх на монстрів.
+As you can see, I'm the new nurse here.	Як бачиш, я тут нова медсестра.
+I'm a nurse who specializes in 'this' kind of work, instead of looking after patients.	Я медсестра, що спеціалізується на роботі «такого» роду, а не на догляді за пацієнтами.
+The Bangungot pretended to be me?	Bangungot удавала мене?
+Seeing how much it rattled you.	Судячи з того, як вона тебе збентежила,
+It's a rather smart one.	вона досить розумна.
+Simply said, I cure unnatural phenomenon around hospitals.	Простіше кажучи, я лікую неприродні явища довкола лікарень.
+Many things happen in the world.	У світі багато чого стається.
+She may have rooted here deeper than I thought.	Можливо, вона пустила тут коріння глибше, ніж я думала.
+I can still feel her presence.	Я досі відчуваю її присутність.
+What you killed was a part of her...	Те, що ти вбив, було частиною її...
+But, it was a big help since you confused and damaged her at the same time.	Але це дуже допомогло, бо ти водночас заплутав і поранив її.
+It makes things a lot easier.	Так усе набагато легше.
+It would've been easier if she was apart from her body, but now that she returned to her room, this is going to be a little tricky.	Було б легше, якби вона була відокремлена від тіла, але тепер, коли вона повернулася до своєї кімнати, буде трохи складніше.
+Of course, don't you dare walk away from this, since you disturbed my job and led her to her room.	Звісно, не смій від цього тікати, бо ти завадив моїй роботі й привів її до кімнати.
+If you make it to the 2nd floor door, I'll open a small door to her room for you.	Якщо дістанешся дверей на 2-му поверсі, я відчиню тобі маленькі двері до її кімнати.
+After that, she's all yours.	А далі вона вся твоя.
+People of this town are too cautious of outsiders.	Люди цього міста надто насторожені щодо чужинців.
+I'm sure they have their reasons, but I wish they'd tell me how to get closer...	Певна, у них свої причини, але хотілося б, щоб мені підказали, як зблизитися...
+Hey, hold on.	Агов, стривай.
+Are you planning on going inside?	Ти збираєшся всередину?
+I'm so glad!	Я така рада!
+I was literally waiting all day for someone to some by.	Я буквально цілий день чекала, що хтось прийде.
+Reason for stalling me	Чому ти мене затримуєш
+Reason for stalling me.	Чому ти мене затримуєш.
+Now that you say it... If you're going inside, could you take me with you?	Якщо вже на те пішло... Якщо ти йдеш усередину, візьмеш мене з собою?
+Doors are locked!	Двері замкнені!
+My bags are heavy!	Сумки важкі!
+And my legs are killing me.	І ноги в мене просто відвалюються.
+If I knew this was going to happen, I would've worn ER night-shift shoes instead of first-day shoes... *sniff*	Якби я знала, що так буде, взула б нічні туфлі для швидкої, а не туфлі для першого дня... *хлип*
+I guess this world is still worth living in.	Мабуть, у цьому світі ще варто жити.
+You are too kind.	Ти надто добрий.
+I'm 'Las', who's supposed to work in this hospital.	Я 'Las', маю працювати в цій лікарні.
+By the looks of it, though, I may become jobless...	Хоча, судячи з усього, можу лишитися без роботи...
+Let's start by getting inside.	Почнімо з того, щоб потрапити всередину.
+Before that....	Перед тим....
+2 Rotten Bandages should do to wrap both my feet. They may look dirty, but they have special liquid on them that have amazing effects.	2 Rotten Bandage вистачить, щоб обмотати обидві ноги. Вони, може, й брудні на вигляд, але на них особлива рідина з дивовижною дією.
+I know they're effective but... Not so tempting.	Знаю, що вони дієві, але... Не надто спокусливо.
+Rotten Bandages... A fit name for something that seems to have been cut fresh from a mummy.	Rotten Bandage... Влучна назва для чогось, що ніби щойно зрізали з мумії.
+I'm having second thoughts looking at them, but as I am to be a professional nurse!!	Дивлячись на них, я вагаюся, але я ж професійна медсестра!!
+Here goes nothing!!!	Була не була!!!
+Ewwww!!	Фу-у-у!!
+*Squish*	*Хлюп*
+*Squelch*	*Чвак*
+Before that...	Перед тим...
+2 Rotten Bandages should do to wrap both my feet. They may look dirty, but they have special liquid on that have with amazing effects.	2 Rotten Bandage вистачить, щоб обмотати обидві ноги. Вони, може, й брудні на вигляд, але на них особлива рідина з дивовижною дією.
+My feet feel a lot better now, but it smells funny.	Ногам набагато краще, але пахне дивно.
+Oh...... the smell......	О...... цей запах......
+My new shoes will be ruined...	Мої нові туфлі зіпсуються...
+We pushed and pulled, but it won't budge.	Ми штовхали й тягли, але вони не піддаються.
+Strange~	Дивно~
+They wouldn't have sent me to a closed down hospital.	Мене б не послали до закритої лікарні.
+Tell her what she said.	Переказати їй, що вона сказала.
+HQ confirmed that I am assigned here.	Штаб підтвердив, що мене призначено сюди.
+Maybe that girl doesn't know about this place?	Може, та дівчинка не знає про це місце?
+HQ couldn't have sent me here and be lying about it. Could you ask someone else in town?	Штаб не міг послати мене сюди й збрехати. Можеш спитати когось іще в місті?
+An inn?	Заїжджий двір?
+Good gracious!	Боже милостивий!
+If they'd have told me earlier I wouldn't have had to stand out here for so long!	Якби мені сказали раніше, не довелося б стільки стояти тут!
+Hey... you know what...	Агов... знаєш що...
+Hand over the key and message.	Віддати ключ і повідомлення.
+That's weird~!	Дивно~!
+The door's not locked?	Двері не замкнені?
+How can this be?????	Як таке може бути?????
+Oh no!!!	О ні!!!
+Everything's falling apart.	Усе розвалюється.
+Maybe we should wait for the doctor to come.....	Може, нам варто зачекати на лікаря.....
+You're not getting in the hospital.	Ти не потрапиш до лікарні.
+That's a secret~	Це таємниця~
+My mom will kill me if she knew I was here!	Мама мене вб'є, якщо дізнається, що я тут!
+About it's mom.	Про її маму.
+About ???	Про ???
