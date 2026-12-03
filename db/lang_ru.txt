@@ -97857,3 +97857,303 @@ Hmm... I know what I'll say...	Хм... Знаю, что скажу...
 but are you Karlum?	вы Карлум?
 I've got a message for you.	У меня для вас послание.
 A message for me?	Послание для меня?
+Is that why you're still	Поэтому ты всё ещё
+loitering around? Well,	тут болтаешься? Ну,
+spit it out. I can't waste	говори уже. Я не могу тратить
+too much time on the job...	слишком много времени на службе...
+You know ^3131FFLamir^000000, right?	Ты ведь знаешь ^3131FFLamir^000000, да?
+Lamir? Oh... My.	Lamir? О... Боже.
+Oh no! Did something	О нет! С ней что-то
+bad happen to her?	плохое случилось?
+Quick, tell me!	Быстрее, говори!
+No, nothing like that.	Нет, ничего такого.
+She just told me that she	Она просто сказала, что
+had something important to	ей нужно сказать вам что-то
+tell you, and that you had to	важное и что вы должны
+come see her when you're free.	прийти к ней, когда будете свободны.
+I tried to ask her	Я пытался расспросить её
+more, but she just kept	подробнее, но она лишь
+blushing and turning away.	краснела и отворачивалась.
+Is there something going	Между вами что-то
+on between you too?	есть?
+...I don't believe it.	...Не могу поверить.
+Finally. After all these	Наконец. После стольких
+years. She feels the same	лет. Она чувствует то же,
+way I feel for her! My midnight	что и я к ней! Моя полуночная
+serenade a few days ago	серенада несколько дней назад,
+must've touched her heart.	наверное, тронула её сердце.
+Screw this stupid job!	К чёрту эту дурацкую работу!
+I've made my choice, and	Я сделал выбор, и
+I choose true love! I can't	выбираю настоящую любовь! Я не могу
+keep Lamir waiting any longer!	заставлять Lamir ждать дольше!
+Hey! Lamir told me that	Эй! Lamir сказала мне,
+she didn't want to see	что совсем не хочет
+me at all! What's your	меня видеть! Что за
+game, huh? Do you think	игра, а? Думаешь,
+I'm that easy to trick?	меня так легко обмануть?
+What? Is that what	Что? Так всё
+happened? I could've	и было? Я мог бы
+sworn th--Oooh. I get it now.	поклясться, что-- О-о. Теперь ясно.
+She must be playing hard to	Она, наверное, набивает себе
+get. That must mean that	цену. Это значит, что
+she's reeeeally into you.	вы ей о-о-очень нравитесь.
+Ah! That makes perfect	А! Это вполне
+sense! No wonder she treated	логично! Неудивительно, что она так
+me that way! Hahaha! I should	со мной обошлась! Ха-ха-ха! Надо было
+have figured it out sooner!	раньше догадаться!
+Well then, I should go see	Что ж, тогда пойду
+her and play hard to get too!	к ней и тоже буду набивать себе цену!
+Destroy Vase	Разбить вазу
+Don't Destroy Vase	Не разбивать вазу
+^3355FFYou grasp the flower	^3355FFТы хватаешь вазу
+vase with both hands, and	с цветами обеими руками и
+then hurl it to the ground.^000000	швыряешь её на пол.^000000
+^3355FF*Crash!*^000000	^3355FF*Дзынь!*^000000
+A lot of loving care	В композицию этих цветов
+was put into arranging	вложили столько любви
+these flowers.. I can't	и заботы... Я не могу
+bear to disturb their beauty.	нарушить их красоту.
+^3355FFAnd so you just	^3355FFИ ты просто
+stood there, looking	стоишь, выглядя
+a bit pitiable, but not	немного жалко, но
+really all that pathetic.^000000	не так уж и беспомощно.^000000
+^333333*Sigh*^000000 High Priest Vildt	^333333*Вздох*^000000 Верховный жрец Вильдт
+left over so much food after	оставил столько еды после
+eating. Didn't he learn to	обеда. Разве его не учили
+finish all of his food?	доедать всё?
+You know, my mother used	Знаешь, моя мама
+to threaten that she'd force	грозилась, что выдаст
+me to marry Karlum if I didn't	меня за Карлума, если я не
+finish all my food when I was	доем всё, когда я была
+a kid. I learned never to	ребёнком. Так я научилась никогда
+leave any leftovers that way~	не оставлять объедков~
+Who's Karlum?	Кто такой Карлум?
+Karlum? Oh, he's been	Карлум? О, он бегает
+chasing me ever since we	за мной ещё с тех пор, как мы
+were kids, declaring his	были детьми, признаваясь
+love and all that. Even	в любви и всё такое. Даже
+after we grew up, he's still	когда мы выросли, он всё ещё
+stubborn about that point.	упрямо стоит на своём.
+Ugh! Even today, he	Эх! Даже сегодня он
+still gets on my nerves!	меня раздражает!
+I mean, it's great that he's	То есть здорово, что он
+a guard at High Priest Vildt's	стражник у кабинета верховного
+office, but come on! Why can't	жреца Вильдта, но ну же! Почему бы
+he bother another girl?	ему не приставать к другой девушке?
+What's with this vase?	Что с этой вазой?
+They always send me out	Меня всегда посылают
+here to clean up this mess!	сюда убирать этот беспорядок!
+I mean, it happens so often,	То есть это случается так часто,
+I don't think it's accidental.	что вряд ли случайно.
+You think it's vandals?	Думаешь, это вандалы?
+^3355FFThere are some neatly	^3355FFВ этих ящиках
+printed and organized	аккуратно напечатанные
+documents inside	и упорядоченные
+these drawers.^000000	документы.^000000
+Check the Reports	Просмотреть отчёты
+Well, it might not to	Что ж, это, может, не
+the most moral thing,	самый нравственный поступок,
+but I get the feeling	но мне кажется,
+that I should at least	что стоит хотя бы
+check some of these out.	просмотреть некоторые из них.
+^3355FFYou started shuffling	^3355FFТы начал перебирать
+through the documents,	документы, просматривая несколько,
+glancing at a few that	которые привлекли
+catch your interest.^000000	твоё внимание.^000000
+This might be	Это, возможно,
+what I'm looking for.	то, что я ищу.
+^3355FFYou take the thick report	^3355FFТы берёшь толстый отчёт
+labeled ''Veins Geological	с надписью «Геологический
+Research Institute'' on	исследовательский институт Veins» на
+the cover, and then you	обложке, а потом
+close the drawer.^000000	закрываешь ящик.^000000
+I didn't get permission	Мне не разрешали
+to look through these files.	просматривать эти документы.
+Oh! Here's another	О! Вот ещё один
+copy of that report	экземпляр того отчёта,
+I wanted! Pretty lucky~	который я хотел! Повезло~
+^3355FFIt's a statue of Freya,	^3355FFЭто статуя Фрейи,
+a goddess revered for her	богини, почитаемой за её
+clemency and wisdom.^000000	милосердие и мудрость.^000000
+Wait, I can use this	Постой, я могу воспользоваться этой
+ladder to sneak out of	лестницей, чтобы выбраться
+here! I snuck inside so	отсюда! Я пробрался сюда, так что
+I'd get caught if I just	меня поймают, если я просто
+passed the guards...	пройду мимо стражников...
+Climb Ladder	Залезть по лестнице
+^3355FFYou climbed the	^3355FFТы залез
+ladder over the	по лестнице через
+wall and snuck out.^000000	стену и выбрался.^000000
+^3355FFYou decided not to climb	^3355FFТы решил пока не лезть
+up the ladder for now.^000000	по лестнице.^000000
+^3355FFOne particular piece	^3355FFОдин лист бумаги
+of paper catches your	привлекает твоё
+attention. You pick it	внимание. Ты берёшь его
+up and give it a read.^000000	и читаешь.^000000
+[Paper]	[Бумага]
+''^333333The regularly scheduled	«^333333Плановое
+geological survey had been	геологическое обследование
+postponed for over a week.	отложено уже больше недели.
+Please submit your report	Пожалуйста, пришлите нам отчёт
+to us as soon as possible.^000000''	как можно скорее.^000000»
+Although the sender's	Хотя имени отправителя
+name isn't on this letter,	в этом письме нет,
+I can guess who wrote it. 	я могу догадаться, кто его написал.
+Where's the geologist?	Где геолог?
+The small office on the	Маленький кабинет на
+2nd floor of this weapon	2-м этаже этой оружейной
+shop is occupied by a	лавки занимает
+geologist. At least, he's	геолог. По крайней мере, он
+supposed to be one...	должен им быть...
+The guy might be a quack:	Этот тип, может, шарлатан:
+all he does is drink and	он только пьёт и
+flirt with skanky women	флиртует с распутными женщинами
+all day. I thought scholars	целыми днями. Я думал, учёные
+are supposed to read and study	должны читать, учиться
+and discover things, you know?	и делать открытия, знаешь?
+you the executive director	вы исполнительный директор
+of the Veins Geological Team?	Геологической группы Veins?
+Yeah, sure! Executive	Да, конечно! Исполнительный
+director, deputy director,	директор, заместитель директора,
+director, researcher, CEO,	директор, исследователь, генеральный директор,
+no... No, wait, that last one	нет... Нет, постой, последнее
+doesn't sound right. Hah!	звучит не так. Ха!
+I'm all of those~	Я всё это сразу~
+I'm the executive director...	Я исполнительный директор...
+I'm the only one that works	На самом деле я единственный, кто работает
+at the institute, really.	в институте.
+Why, what do you want?	А что, чего ты хочешь?
+Uhh... There are some	Э-э... В вашем кабинете
+official notices for you	лежат официальные
+at your office. I guess you	уведомления для вас. Кажется,
+need to get some surveys	вам нужно провести какие-то
+done? They sound like	обследования? Похоже,
+they're pretty important.	они довольно важные.
+Maybe even ^FF0000urgent^000000.	Возможно, даже ^FF0000срочные^000000.
+Wha--? Hey, what day	Что--? Эй, какой сегодня
+is it today? Damn it!	день? Чёрт!
+Fine, fine, time to get	Ладно, ладно, пора
+to work. Just when I was	за работу. Как раз когда я
+really enjoying myself too!	так хорошо развлекался!
+Argh, I never wanna be sober!	Ар-р, я никогда не хочу трезветь!
+But... Working is the	Но... Работа — это
+only way for me to afford	единственный способ позволить себе
+all this drinking... Such	всю эту выпивку... Такова
+is life. Such is life.	жизнь. Такова жизнь.
+Where are you going?	Куда вы?
+Can't you stay a bit	Разве не можете побыть
+longer and talk with	ещё немного и поговорить
+us? Pleeeeeease?	с нами? Ну пожа-а-алуйста?
+Sorry, ladies,	Простите, дамы,
+but duty calls.	но долг зовёт.
+Hahahahahahha~	Ха-ха-ха-ха-ха-ха~
+Please don't go~	Пожалуйста, не уходите~
+Ahem!	Кхм!
+Let's see now.	Посмотрим.
+What'd be best...?	Что будет лучше всего...?
+........................Right!	........................Точно!
+I hereby promote you as	Настоящим я назначаю тебя
+chief researcher of the	главным исследователем
+Institute. Congratulations!	института. Поздравляю!
+Welcome to the team, friend!	Добро пожаловать в команду, друг!
+what you're talking about!	о чём вы говорите!
+Heh! You should be grateful	Хе! Будь благодарен,
+that I'm accepting you as my	что я беру тебя в
+student! Everyone'd be proud	ученики! Каждый гордился бы тем,
+to study under me, Gio, the	что учится у меня, Джио,
+world's greatest geologist!	величайшего геолога мира!
+(Well, maybe.)	(Ну, возможно.)
+Hey, I never--	Эй, я никогда--
+Ah-ah! Now that you're	А-а! Теперь, когда ты
+my student, I expect you	мой ученик, я жду, что ты
+to work hard if you're going	будешь усердно работать, если хочешь
+to learn anything. First thing	чему-то научиться. Первым делом
+first--go to my office and	иди в мой кабинет и
+clear up my belated business.	разберись с моими отложенными делами.
+Here, take this ^FF0000reference	Вот, возьми этот ^FF0000справочный
+guide^000000 with you to my office.	справочник^000000 в мой кабинет.
+When you check my desk, you'll	Когда проверишь мой стол, ты
+find a ^FF0000pyrometer^000000 and a ^FF0000report	найдёшь ^FF0000пирометр^000000 и ^FF0000бланк
+form^000000. You'll need to bring all	отчёта^000000. Тебе нужно отнести всё
+that stuff to Thor Volcano.	это к Вулкану Тора.
+When you get to Thor Volcano,	Когда доберёшься до Вулкана Тора,
+use the pryometer to check the	измерь пирометром
+volcano's temperature, and	температуру вулкана и
+fill out the report form.	заполни бланк отчёта.
+Take the filled report	Отнеси заполненный бланк
+form to the geology camp	отчёта в геологический лагерь,
+that's deep inside the volcano	что глубоко в вулкане,
+so that they can stamp their	чтобы там поставили на нём печать
+confirmation on it. That's	подтверждения. Это ведь
+not so hard now, is it?	не так трудно, правда?
+Ahh, I've also decided	А-а, я также решил
+to take these lovely ladies	взять этих очаровательных дам
+on as my students as well~	в свои ученицы~
+I should stay here and	Мне следует остаться здесь и
+entreat them to a lecture.	угостить их лекцией.
+Oh~! You'll really	О~! Вы правда
+teach us geology?	научите нас геологии?
+Oh, right! When they	О, точно! Когда в
+ask you about the volcano's	геологическом лагере
+temperature when you submit	спросят о температуре вулкана,
+the report at the geological	когда будешь сдавать отчёт,
+camp, make something up.	придумай что-нибудь.
+Make sure it sounds bad!	Пусть звучит плохо!
+Words like ''explosion,''	Слова вроде «взрыв»,
+''disaster,'' and ''collatoral	«катастрофа» и «сопутствующий
+damage'' would be perfect.	ущерб» будут идеальны.
+Just do your part, and I'll	Просто сделай свою часть, а я
+take care of the rest. Okay~	позабочусь об остальном. Ладно~
+Come back soon, my pupil!	Возвращайся скорее, мой ученик!
+^3355FFWell, this isn't what	^3355FFЧто ж, это не то, чего
+you expected, but you get	ты ожидал, но тебе
+the feeling that this will	кажется, что всё
+all turn out in your favor.	обернётся в твою пользу.
+You know that feeling, right?^000000	Знаешь это чувство, правда?^000000
+Hey, you'd better hurry	Эй, лучше поторопись.
+it up. I mean, you're the	То есть это ведь ты
+one that found that notice	нашёл то уведомление
+in my office, didn't you?	в моём кабинете, да?
+You know how important	Ты знаешь, насколько важна
+this work is to us!	для нас эта работа!
+Get the pyrometer,	Возьми пирометр
+and go to Thor Volcano	и иди к Вулкану Тора,
+to fill out the report	чтобы заполнить бланк
+form and submit it to	отчёта и сдать его
+the geological camp!	в геологический лагерь!
+Well, those are	Что ж, красивые
+nice legs, but they're	ножки, но не
+not the best pair I've see--	лучшая пара, что я вид--
+I'm back.	Я вернулся.
+*Ahem* And that's how	*Кхм* И вот так работает
+erosion... Works. Tomorrow,	эрозия... Завтра
+I'll teach you ladies all	я расскажу вам, дамы,
+about rocks. All of them.	о камнях. Обо всех камнях.
+Welcome back! So,	С возвращением! Так
+how was the volcanic	как там отчёт о
+temperature report?	температуре вулкана?
+Well, I did what you	Ну, я сделал, как вы
+told me. Hey, are you	сказали. Эй, вы
+sure you wanted me to	уверены, что хотели, чтобы я
+exaggerate the temperature?	преувеличил температуру?
+What about the camp?	А как же лагерь?
+the temperature. It's	температура. Она
+supposed to go up.	должна расти.
+maybe the pryometer	возможно, пирометр
+might be broken.	сломан.
+Heh! You're right~	Хе! Ты прав~
+I broke it on purpose.	Я сломал его нарочно.
+You know, it's hard for	Знаешь, таким учёным, как я,
+scholars like me to make	трудно прилично
+a decent living. Hell, I was	зарабатывать. Чёрт, мне
+lucky enough to get that	повезло получить ту
+temperature measuring job	работу по измерению температуры
+from the geological camp.	от геологического лагеря.
+Those guys've been trying	Эти типы пытаются
+to fire me ever since they	уволить меня с тех пор, как
+realized the volcano became	поняли, что вулкан уснул.
+dormant. But... They can't	Но... Они не могут
+fire me if there's proof that	уволить меня, если есть доказательство,
+it might go off anytime!	что он может взорваться в любой момент!
+Then, when they're all	А потом, когда они все
+panicked, I calmly and	в панике, я спокойно и

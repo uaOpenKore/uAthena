@@ -97857,3 +97857,303 @@ Hmm... I know what I'll say...	Гм... Знаю, що скажу...
 but are you Karlum?	ви Карлум?
 I've got a message for you.	У мене для вас послання.
 A message for me?	Послання для мене?
+Is that why you're still	Тому ти досі
+loitering around? Well,	тут вештаєшся? Ну,
+spit it out. I can't waste	кажи вже. Я не можу гаяти
+too much time on the job...	забагато часу на службі...
+You know ^3131FFLamir^000000, right?	Ти ж знаєш ^3131FFLamir^000000, так?
+Lamir? Oh... My.	Lamir? О... Боже.
+Oh no! Did something	О ні! З нею щось
+bad happen to her?	погане сталося?
+Quick, tell me!	Швидше, кажи!
+No, nothing like that.	Ні, нічого такого.
+She just told me that she	Вона просто сказала, що
+had something important to	має сказати вам щось
+tell you, and that you had to	важливе і що ви маєте
+come see her when you're free.	прийти до неї, коли будете вільні.
+I tried to ask her	Я намагався розпитати її
+more, but she just kept	більше, але вона лише
+blushing and turning away.	червоніла й відверталася.
+Is there something going	Між вами щось
+on between you too?	є?
+...I don't believe it.	...Не можу повірити.
+Finally. After all these	Нарешті. Після стількох
+years. She feels the same	років. Вона відчуває те саме,
+way I feel for her! My midnight	що й я до неї! Моя опівнічна
+serenade a few days ago	серенада кілька днів тому,
+must've touched her heart.	мабуть, зворушила її серце.
+Screw this stupid job!	До біса цю дурну роботу!
+I've made my choice, and	Я зробив вибір, і
+I choose true love! I can't	обираю справжнє кохання! Я не можу
+keep Lamir waiting any longer!	змушувати Lamir чекати довше!
+Hey! Lamir told me that	Гей! Lamir сказала мені,
+she didn't want to see	що зовсім не хоче
+me at all! What's your	мене бачити! Що за
+game, huh? Do you think	гра, га? Думаєш,
+I'm that easy to trick?	мене так легко обдурити?
+What? Is that what	Що? Так усе
+happened? I could've	й було? Я міг би
+sworn th--Oooh. I get it now.	присягтися, що-- О-о. Тепер ясно.
+She must be playing hard to	Вона, мабуть, набиває собі
+get. That must mean that	ціну. Це означає, що
+she's reeeeally into you.	ви їй ду-у-уже подобаєтеся.
+Ah! That makes perfect	А! Це цілком
+sense! No wonder she treated	логічно! Не дивно, що вона так
+me that way! Hahaha! I should	зі мною поводилася! Ха-ха-ха! Треба було
+have figured it out sooner!	раніше здогадатися!
+Well then, I should go see	Що ж, тоді піду
+her and play hard to get too!	до неї й теж набиватиму собі ціну!
+Destroy Vase	Розбити вазу
+Don't Destroy Vase	Не розбивати вазу
+^3355FFYou grasp the flower	^3355FFТи хапаєш вазу
+vase with both hands, and	з квітами обома руками й
+then hurl it to the ground.^000000	жбурляєш її на підлогу.^000000
+^3355FF*Crash!*^000000	^3355FF*Дзень!*^000000
+A lot of loving care	У композицію цих квітів
+was put into arranging	вклали стільки любові
+these flowers.. I can't	й турботи... Я не можу
+bear to disturb their beauty.	порушити їхню красу.
+^3355FFAnd so you just	^3355FFІ ти просто
+stood there, looking	стоїш, виглядаючи
+a bit pitiable, but not	трохи жалюгідно, але
+really all that pathetic.^000000	не так уже й безпорадно.^000000
+^333333*Sigh*^000000 High Priest Vildt	^333333*Зітхання*^000000 Верховний жрець Вільдт
+left over so much food after	залишив стільки їжі після
+eating. Didn't he learn to	обіду. Хіба його не вчили
+finish all of his food?	доїдати все?
+You know, my mother used	Знаєш, моя мама
+to threaten that she'd force	погрожувала, що віддасть
+me to marry Karlum if I didn't	мене за Карлума, якщо я не
+finish all my food when I was	доїм усе, коли я була
+a kid. I learned never to	дитиною. Так я навчилася ніколи
+leave any leftovers that way~	не залишати недоїдків~
+Who's Karlum?	Хто такий Карлум?
+Karlum? Oh, he's been	Карлум? О, він бігає
+chasing me ever since we	за мною ще відколи ми
+were kids, declaring his	були дітьми, освідчуючись
+love and all that. Even	у коханні й таке інше. Навіть
+after we grew up, he's still	коли ми виросли, він досі
+stubborn about that point.	вперто стоїть на своєму.
+Ugh! Even today, he	Ох! Навіть сьогодні він
+still gets on my nerves!	мене дратує!
+I mean, it's great that he's	Тобто чудово, що він
+a guard at High Priest Vildt's	вартовий у кабінеті верховного
+office, but come on! Why can't	жерця Вільдта, але ну ж бо! Чому б
+he bother another girl?	йому не чіплятися до іншої дівчини?
+What's with this vase?	Що з цією вазою?
+They always send me out	Мене завжди посилають
+here to clean up this mess!	сюди прибирати цей безлад!
+I mean, it happens so often,	Тобто це стається так часто,
+I don't think it's accidental.	що навряд чи випадково.
+You think it's vandals?	Думаєш, це вандали?
+^3355FFThere are some neatly	^3355FFУ цих шухлядах
+printed and organized	акуратно надруковані
+documents inside	й упорядковані
+these drawers.^000000	документи.^000000
+Check the Reports	Переглянути звіти
+Well, it might not to	Що ж, це, може, не
+the most moral thing,	найморальніший вчинок,
+but I get the feeling	але мені здається,
+that I should at least	що слід хоча б
+check some of these out.	переглянути деякі з них.
+^3355FFYou started shuffling	^3355FFТи почав перебирати
+through the documents,	документи, проглядаючи кілька,
+glancing at a few that	що привернули
+catch your interest.^000000	твою увагу.^000000
+This might be	Це, можливо,
+what I'm looking for.	те, що я шукаю.
+^3355FFYou take the thick report	^3355FFТи береш товстий звіт
+labeled ''Veins Geological	із написом «Геологічний
+Research Institute'' on	дослідницький інститут Veins» на
+the cover, and then you	обкладинці, а потім
+close the drawer.^000000	зачиняєш шухляду.^000000
+I didn't get permission	Мені не дозволяли
+to look through these files.	переглядати ці документи.
+Oh! Here's another	О! Ось іще один
+copy of that report	примірник того звіту,
+I wanted! Pretty lucky~	який я хотів! Пощастило~
+^3355FFIt's a statue of Freya,	^3355FFЦе статуя Фреї,
+a goddess revered for her	богині, шанованої за її
+clemency and wisdom.^000000	милосердя й мудрість.^000000
+Wait, I can use this	Стривай, я можу скористатися цією
+ladder to sneak out of	драбиною, щоб вибратися
+here! I snuck inside so	звідси! Я прокрався сюди, тож
+I'd get caught if I just	мене спіймають, якщо я просто
+passed the guards...	пройду повз вартових...
+Climb Ladder	Вилізти драбиною
+^3355FFYou climbed the	^3355FFТи виліз
+ladder over the	драбиною через
+wall and snuck out.^000000	стіну й вибрався.^000000
+^3355FFYou decided not to climb	^3355FFТи вирішив поки що не лізти
+up the ladder for now.^000000	драбиною.^000000
+^3355FFOne particular piece	^3355FFОдин аркуш паперу
+of paper catches your	привертає твою
+attention. You pick it	увагу. Ти береш його
+up and give it a read.^000000	й читаєш.^000000
+[Paper]	[Папір]
+''^333333The regularly scheduled	«^333333Планове
+geological survey had been	геологічне обстеження
+postponed for over a week.	відкладено вже понад тиждень.
+Please submit your report	Будь ласка, надішліть нам звіт
+to us as soon as possible.^000000''	якнайшвидше.^000000»
+Although the sender's	Хоча імені відправника
+name isn't on this letter,	в цьому листі немає,
+I can guess who wrote it. 	я можу здогадатися, хто його написав. 
+Where's the geologist?	Де геолог?
+The small office on the	Маленький кабінет на
+2nd floor of this weapon	2-му поверсі цієї збройової
+shop is occupied by a	крамниці займає
+geologist. At least, he's	геолог. Принаймні він
+supposed to be one...	має ним бути...
+The guy might be a quack:	Той тип, може, шарлатан:
+all he does is drink and	він лише п'є й
+flirt with skanky women	фліртує з розпусними жінками
+all day. I thought scholars	цілими днями. Я думав, науковці
+are supposed to read and study	мають читати, вчитися
+and discover things, you know?	й робити відкриття, знаєш?
+you the executive director	ви виконавчий директор
+of the Veins Geological Team?	Геологічної групи Veins?
+Yeah, sure! Executive	Так, звісно! Виконавчий
+director, deputy director,	директор, заступник директора,
+director, researcher, CEO,	директор, дослідник, генеральний директор,
+no... No, wait, that last one	ні... Ні, стривай, останнє
+doesn't sound right. Hah!	звучить не так. Ха!
+I'm all of those~	Я все це одразу~
+I'm the executive director...	Я виконавчий директор...
+I'm the only one that works	Насправді я єдиний, хто працює
+at the institute, really.	в інституті.
+Why, what do you want?	А що, чого ти хочеш?
+Uhh... There are some	Е-е... У вашому кабінеті
+official notices for you	лежать офіційні
+at your office. I guess you	повідомлення для вас. Здається,
+need to get some surveys	вам треба провести якісь
+done? They sound like	обстеження? Схоже,
+they're pretty important.	вони досить важливі.
+Maybe even ^FF0000urgent^000000.	Можливо, навіть ^FF0000термінові^000000.
+Wha--? Hey, what day	Що--? Гей, який сьогодні
+is it today? Damn it!	день? Чорт!
+Fine, fine, time to get	Гаразд, гаразд, час
+to work. Just when I was	до роботи. Саме коли я
+really enjoying myself too!	так добре розважався!
+Argh, I never wanna be sober!	Ар-р, я ніколи не хочу тверезіти!
+But... Working is the	Але... Робота — це
+only way for me to afford	єдиний спосіб дозволити собі
+all this drinking... Such	всю цю випивку... Таке
+is life. Such is life.	життя. Таке життя.
+Where are you going?	Куди ви?
+Can't you stay a bit	Хіба не можете побути
+longer and talk with	ще трохи й поговорити
+us? Pleeeeeease?	з нами? Будь ла-а-аска?
+Sorry, ladies,	Вибачте, панянки,
+but duty calls.	але обов'язок кличе.
+Hahahahahahha~	Ха-ха-ха-ха-ха-ха~
+Please don't go~	Будь ласка, не йдіть~
+Ahem!	Кхм!
+Let's see now.	Подивимося.
+What'd be best...?	Що буде найкраще...?
+........................Right!	........................Точно!
+I hereby promote you as	Цим я призначаю тебе
+chief researcher of the	головним дослідником
+Institute. Congratulations!	інституту. Вітаю!
+Welcome to the team, friend!	Ласкаво просимо в команду, друже!
+what you're talking about!	про що ви говорите!
+Heh! You should be grateful	Хе! Будь вдячний,
+that I'm accepting you as my	що я беру тебе в
+student! Everyone'd be proud	учні! Кожен пишався б тим,
+to study under me, Gio, the	що вчиться в мене, Джіо,
+world's greatest geologist!	найвеличнішого геолога світу!
+(Well, maybe.)	(Ну, можливо.)
+Hey, I never--	Гей, я ніколи--
+Ah-ah! Now that you're	А-а! Тепер, коли ти
+my student, I expect you	мій учень, я чекаю, що ти
+to work hard if you're going	старанно працюватимеш, якщо хочеш
+to learn anything. First thing	чогось навчитися. Насамперед
+first--go to my office and	іди до мого кабінету й
+clear up my belated business.	розберися з моїми відкладеними справами.
+Here, take this ^FF0000reference	Ось, візьми цей ^FF0000довідковий
+guide^000000 with you to my office.	посібник^000000 до мого кабінету.
+When you check my desk, you'll	Коли перевіриш мій стіл, ти
+find a ^FF0000pyrometer^000000 and a ^FF0000report	знайдеш ^FF0000пірометр^000000 і ^FF0000бланк
+form^000000. You'll need to bring all	звіту^000000. Тобі треба віднести все
+that stuff to Thor Volcano.	це до Вулкана Тора.
+When you get to Thor Volcano,	Коли дістанешся Вулкана Тора,
+use the pryometer to check the	виміряй пірометром
+volcano's temperature, and	температуру вулкана й
+fill out the report form.	заповни бланк звіту.
+Take the filled report	Віднеси заповнений бланк
+form to the geology camp	звіту до геологічного табору,
+that's deep inside the volcano	що глибоко у вулкані,
+so that they can stamp their	щоб там поставили на ньому печатку
+confirmation on it. That's	підтвердження. Це ж
+not so hard now, is it?	не так важко, правда?
+Ahh, I've also decided	А-а, я також вирішив
+to take these lovely ladies	узяти цих чарівних панянок
+on as my students as well~	у свої учениці~
+I should stay here and	Мені слід залишитися тут і
+entreat them to a lecture.	почастувати їх лекцією.
+Oh~! You'll really	О~! Ви справді
+teach us geology?	навчите нас геології?
+Oh, right! When they	О, точно! Коли в
+ask you about the volcano's	геологічному таборі
+temperature when you submit	спитають про температуру вулкана,
+the report at the geological	коли здаватимеш звіт,
+camp, make something up.	вигадай щось.
+Make sure it sounds bad!	Нехай звучить погано!
+Words like ''explosion,''	Слова на кшталт «вибух»,
+''disaster,'' and ''collatoral	«катастрофа» й «супутні
+damage'' would be perfect.	збитки» будуть ідеальні.
+Just do your part, and I'll	Просто зроби свою частину, а я
+take care of the rest. Okay~	подбаю про решту. Гаразд~
+Come back soon, my pupil!	Повертайся швидше, мій учню!
+^3355FFWell, this isn't what	^3355FFЩо ж, це не те, чого
+you expected, but you get	ти очікував, але тобі
+the feeling that this will	здається, що все
+all turn out in your favor.	обернеться на твою користь.
+You know that feeling, right?^000000	Знаєш це відчуття, правда?^000000
+Hey, you'd better hurry	Гей, краще поквапся.
+it up. I mean, you're the	Тобто це ж ти
+one that found that notice	знайшов те повідомлення
+in my office, didn't you?	в моєму кабінеті, так?
+You know how important	Ти знаєш, наскільки важлива
+this work is to us!	для нас ця робота!
+Get the pyrometer,	Візьми пірометр
+and go to Thor Volcano	й іди до Вулкана Тора,
+to fill out the report	щоб заповнити бланк
+form and submit it to	звіту й здати його
+the geological camp!	в геологічний табір!
+Well, those are	Що ж, гарні
+nice legs, but they're	ніжки, але не
+not the best pair I've see--	найкраща пара, яку я бач--
+I'm back.	Я повернувся.
+*Ahem* And that's how	*Кхм* І ось так працює
+erosion... Works. Tomorrow,	ерозія... Завтра
+I'll teach you ladies all	я розповім вам, панянки,
+about rocks. All of them.	про каміння. Про все каміння.
+Welcome back! So,	З поверненням! То
+how was the volcanic	як там звіт про
+temperature report?	температуру вулкана?
+Well, I did what you	Ну, я зробив, як ви
+told me. Hey, are you	сказали. Гей, ви
+sure you wanted me to	певні, що хотіли, щоб я
+exaggerate the temperature?	перебільшив температуру?
+What about the camp?	А як же табір?
+the temperature. It's	температура. Вона
+supposed to go up.	має зростати.
+maybe the pryometer	можливо, пірометр
+might be broken.	зламаний.
+Heh! You're right~	Хе! Твоя правда~
+I broke it on purpose.	Я зламав його навмисно.
+You know, it's hard for	Знаєш, таким науковцям, як я,
+scholars like me to make	важко пристойно
+a decent living. Hell, I was	заробляти. Чорт, мені
+lucky enough to get that	пощастило отримати ту
+temperature measuring job	роботу з вимірювання температури
+from the geological camp.	від геологічного табору.
+Those guys've been trying	Ці типи намагаються
+to fire me ever since they	звільнити мене, відколи
+realized the volcano became	зрозуміли, що вулкан заснув.
+dormant. But... They can't	Але... Вони не можуть
+fire me if there's proof that	звільнити мене, якщо є доказ,
+it might go off anytime!	що він може вибухнути будь-коли!
+Then, when they're all	А тоді, коли вони всі
+panicked, I calmly and	в паніці, я спокійно й
