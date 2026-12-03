@@ -46871,3 +46871,603 @@ But don't forget to tell him that I need the expedition reports on time from now
 Why are you back? You've delivered the report to me already. Are you suffering from amnesia or something?	Зачем ты вернулся? Ты уже доставил мне отчёт. У тебя что, амнезия?
 You should leave and go back to your work.	Тебе лучше уйти и вернуться к работе.
 I'm Laur, the aide of the Home Minister of the Rune Midgarts Kingdom. Do you have any business with me?	Я Лаур, помощник министра внутренних дел Королевства Rune Midgarts. У тебя ко мне дело?
+Can you sense the great disorder occuring on the Midgard Continent and the Rune-Midgart's Kingdom?	Ты чувствуешь великий беспорядок, царящий на континенте Мидгард и в Королевстве Rune-Midgart?
+Still, there always a silver lining, no matter how dangerous this world may become.	И всё же нет худа без добра, каким бы опасным ни становился этот мир.
+There is hope and opportunity beyond the chaos, and I see the world beyond the time-space gap as a source of new hope.	За хаосом есть надежда и возможности, и мир за пространственно-временным разрывом я вижу как источник новой надежды.
+[Nuria]	[Нурия]
+Welcome, stranger. How can I help you?	Добро пожаловать, чужестранец. Чем могу помочь?
+Oh, I see. You've brought me a report from the expedition beyond the time-space gap.	О, вижу. Ты принёс мне отчёт экспедиции из-за пространственно-временного разрыва.
+I regret admitting that you've brought it much later than I expected, but... I'm glad it is here safely. Please give it to me.	Жаль признавать, что ты принёс его значительно позже, чем я ожидала, но... я рада, что он дошёл в целости. Пожалуйста, дай его мне.
+I'm happy to see that they've made good progress so far. Please tell the commander to keep up the good work.	Рада видеть, что они хорошо продвинулись. Пожалуйста, передай командиру, пусть так и держит.
+Excuse me, but it's time to pray now. Please be safe on your travels.	Прости, но настало время молитвы. Будь осторожен в пути.
+Oh, right, I already received the report from you. Don't worry, you didn't forget.	О, точно, я уже получила от тебя отчёт. Не волнуйся, ты ничего не забыл.
+Please be safe on your way back to the expedition camp.	Будь осторожен на обратном пути в лагерь экспедиции.
+Good day, stranger. May Freya bless you.	Добрый день, чужестранец. Да благословит тебя Фрея.
+[Gerhart]	[Герхарт]
+Oh, who am I? Let's say... That you can make ends meet because of me.	О, кто я? Скажем так... Ты сводишь концы с концами благодаря мне.
+Make sense?	Понятно?
+Do you know how long I waited for this report? *Sigh* ...Fine, just give it to me.	Знаешь, сколько я ждал этот отчёт? *Вздыхает* ...Ладно, давай сюда.
+Hmmm... This report is a clear demonstration of Commander Hibba Agip's competence... Well, that's great.	Хммм... Этот отчёт ясно показывает компетентность командира Хиббы Агипа... Что ж, отлично.
+Thank you for bringing the report.	Спасибо, что принёс отчёт.
+Please tell the commander to keep up the good work.	Пожалуйста, передай командиру, пусть так и держит.
+Now excuse me, I must go back to work.	А теперь прости, мне нужно возвращаться к работе.
+What is it? Do you still have business with me?	Что такое? У тебя ещё есть ко мне дело?
+I've received the report safely.	Я получил отчёт в целости.
+Please go back to the commander, and tell him to keep up the good work.	Пожалуйста, возвращайся к командиру и передай, пусть так и держит.
+What is it? I don't have time for chitchat.	Что такое? У меня нет времени на болтовню.
+If you have business with me. please talk to my secretary and schedule an appointment. My office is on the second floor.	Если у тебя ко мне дело, пожалуйста, обратись к моему секретарю и запишись на приём. Мой кабинет на втором этаже.
+- You cannot proceed with the quest when you're carrying too many items with you. -	- Нельзя продолжить квест, когда несёшь слишком много вещей. -
+[Echinacea]	[Эхинацея]
+Oh adventurer, you've come at the perfect time.	О, искатель приключений, ты пришёл как раз вовремя.
+Since you and I both know that we can't waste time on idle chitchat,	Поскольку мы оба знаем, что не можем тратить время на пустую болтовню,
+I'll cut to the chase.	перейду сразу к сути.
+Most expeditions come to this area to explore the Ash Vacuum,	Большинство экспедиций приходит сюда исследовать Ash Vacuum,
+but we've come here for a different reason.	но мы здесь по другой причине.
+You know about this space gap that was caused by Satan Morocc, don't you?	Ты ведь знаешь об этом пространственном разрыве, который вызвал Satan Morroc?
+Our job is to pursue Satan Morocc and figure out how this all happened.	Наша задача — преследовать Satan Morroc и выяснить, как всё это случилось.
+Your job is to assist us, and prove that you can be a good member of our expedition.	Твоя задача — помогать нам и доказать, что ты можешь быть достойным членом нашей экспедиции.
+... Umm... So, you'll have to.. Let me think which job would be perfect for you.	... Э-э... Так что тебе придётся.. Дай подумаю, какая работа тебе лучше всего подойдёт.
+Umm.. I remember someone said that he needed assistance...	Э-э.. Помню, кто-то говорил, что ему нужна помощь...
+Hey, excuse me.	Эй, простите.
+Ah, I know what you can do!	А, я знаю, что ты можешь сделать!
+There's a guy conducting an investigation near the space gap. You can go help him.	У пространственного разрыва парень ведёт расследование. Можешь ему помочь.
+Just do what he asks you to do, alright?	Просто делай, что он попросит, ладно?
+Now go!	А теперь иди!
+By the way, adventurer,	Кстати, искатель приключений,
+Ah, you are	А, ты
+Good, everything's done on this end. I just needed to get your name on record.	Хорошо, здесь всё готово. Мне просто нужно было записать твоё имя.
+What are you still doing here?	Что ты ещё здесь делаешь?
+Please go help him, will you?	Пожалуйста, иди помоги ему, ладно?
+Only authorized personnel can enter this area.	Сюда можно только уполномоченному персоналу.
+Go back to the mainland as quickly as possible.	Как можно скорее возвращайся на материк.
+Your job is to assist Mr. Kidd who's standing near the space gap, otherwise known as the gate.	Твоя задача — помогать господину Кидду, который стоит у пространственного разрыва, то есть врат.
+Please go help him, okay?	Пожалуйста, иди помоги ему, ладно?
+Why are you back?	Почему ты вернулся?
+You're irresponsible. How could you abandon such an important duty?	Ты безответственный. Как можно бросить такую важную обязанность?
+If you don't want to work, why did you even come here to the Ash Vacuum in the first place?	Если не хочешь работать, зачем вообще пришёл в Ash Vacuum?
+Alas! There's no one I can trust!	Увы! Некому доверять!
+You know, when I was working at the palace, I was.. *Blah Blah*...	Знаешь, когда я работала во дворце, я.. *Бла-бла*...
+- Her rant doesn't seem to be ending any time soon. You'd better go back and help Mr. Kidd, even if your heart's not in it. -	- Похоже, её тирада скоро не закончится. Лучше возвращайся и помоги господину Кидду, даже если душа не лежит. -
+Hm? Where are you going? I'm not finished!	А? Куда ты? Я ещё не закончила!
+Mr. Kidd is such a great young man.	Господин Кидд — такой замечательный юноша.
+You should be thankful that I've assigned you to help him. Don't be lazy by neglecting your duties.	Будь благодарен, что я поручила тебе помогать ему. Не ленись, пренебрегая обязанностями.
+Oh, welcome back!	О, с возвращением!
+I knew you would successfully complete your duties.	Я знала, что ты успешно выполнишь свои обязанности.
+So, tell me; how can I help you?	Итак, скажи: чем могу помочь?
+A scholar who is familiar with magic?	Учёный, разбирающийся в магии?
+What about that old man over there? If you couldn't tell, he comes from a distant country.	Как насчёт того старика вон там? Если ты не заметил, он из далёкой страны.
+Why are you looking for a scholar, anyway?	А зачем тебе учёный?
+Did Mr. Kidd ask you to find one?	Господин Кидд попросил кого-то найти?
+I see. He's probably looking for a solution for the spell scroll.	Понятно. Он, наверное, ищет способ разобраться со свитком заклинания.
+Then yes, that old man would be the perfect person to ask.	Тогда да, тот старик — именно тот, кого стоит спросить.
+He's from Arunafeltz, and has extensive knowledge in magic as well as sacred power.	Он из Arunafeltz и обладает глубокими знаниями и в магии, и в священной силе.
+I'm sure he'll be able to help you.	Уверена, он сможет помочь.
+Who?	Кто?
+Do you see an old man over there? He's trying to make a fire with wet firewood to roast a sweet potato.	Видишь того старика вон там? Он пытается развести огонь сырыми дровами, чтобы испечь сладкую картошку.
+His name is Mr. ^4d4dffDefaria^000000.	Его зовут господин ^4d4dffДефария^000000.
+Why don't you go show it to him? He might be able to help Mr. Kidd with what he is trying to do.	Почему бы тебе не показать ему? Может, он поможет господину Кидду с тем, что тот пытается сделать.
+If you're seeking advice about the spell scroll, you should go talk to Mr. Defaria.	Если ищешь совета насчёт свитка заклинания, поговори с господином Дефарией.
+I don't practice magic, so I wouldn't know anything about it.	Я не занимаюсь магией, так что ничего об этом не знаю.
+Oh.. You've brought the journal..	О.. Ты принёс журнал..
+I see..	Понятно..
+.. Basically it all comes down to Rayan.	.. По сути всё сводится к Раяну.
+He's been abducted by Satan Morocc.	Его похитил Satan Morroc.
+If we find Rayan using this location-tracing spell.	Если мы найдём Раяна с помощью этого заклинания поиска места,
+We'll find Satan Morocc too!	то найдём и Satan Morroc!
+But it'll work only if Satan Morocc actually abducted Rayan.	Но это сработает, только если Satan Morroc действительно похитил Раяна.
+Say, what's the tracing pattern number?	Скажи, какой номер шаблона поиска?
+...Ah, there it is.	...А, вот он.
+This location-tracing spell uses a pair of magic stones of the same wavelength..	Это заклинание поиска места использует пару магических камней с одинаковой длиной волны..
+We can use the spell with one stone to find the other stone with the matching wavelength.	С помощью заклинания и одного камня можно найти другой камень с такой же волной.
+We'll analyze this pattern number and detect the wavelength.	Мы проанализируем этот номер шаблона и определим длину волны.
+It'll take some time before we get the results.	Результатов придётся немного подождать.
+It's not working for some reason.	Почему-то не работает.
+I can't find a magic stone that has the same wavelength as yours.	Не могу найти магический камень с такой же волной, как у твоего.
+I can't find a magic stone that has the same wavelength as your pattern number.	Не могу найти магический камень с волной, соответствующей твоему номеру шаблона.
+Go check the number again.	Проверь номер ещё раз.
+Hey, did you find the tracing pattern number?	Эй, ты нашёл номер шаблона поиска?
+I hope they've been able to trace the wavelength by now.	Надеюсь, они уже отследили волну.
+How'd you like to go check the results?	Как насчёт того, чтобы пойти проверить результаты?
+To the south of this camp, you'll see a building with a mana detector attached to it.	К югу от этого лагеря есть здание с прикреплённым детектором маны.
+Go ask the building manager about the trace results.	Спроси коменданта здания о результатах поиска.
+Tracing magic wavelength is not easy as you think.	Отслеживать магические волны не так просто, как ты думаешь.
+Please be patient: the results will arrive soon enough.	Пожалуйста, наберись терпения: результаты скоро будут.
+I'm in charge of tracing the wavelength from the Rune Midgard Continent,	Я отвечаю за поиск волны с континента Rune Midgard,
+and the south camp is tracing it in this area.	а южный лагерь ищет её в этой местности.
+I asked them to assign top priority to this task, so with any luck, they've finished it by now.	Я попросила дать этой задаче наивысший приоритет, так что, если повезёт, они уже закончили.
+..What are you doing? I said, go ask the building manager about the trace results.	..Что ты делаешь? Я же сказала, спроси коменданта здания о результатах поиска.
+How are the results?	Какие результаты?
+- You told her exactly what you were told by the soldier managing the building. -	- Ты слово в слово пересказал ей то, что сказал солдат, управляющий зданием. -
+Oh, is that the case? I see.	О, вот как? Понятно.
+That means.. The man called Rayan isn't on the Rune Midgard Continent or in this Ash Vacuum.	Это значит.. Человека по имени Раян нет ни на континенте Rune Midgard, ни в этом Ash Vacuum.
+He must be somewhere else.	Он, наверное, где-то ещё.
+As I suspected, he must be with Satan Morocc.	Как я и подозревала, он, наверное, с Satan Morroc.
+Pursuing Satan Morocc was supposed to be our last resort..	Преследование Satan Morroc должно было быть нашим последним средством..
+..I guess we have no choice now..	..Похоже, теперь у нас нет выбора..
+..I should log a report entry into this journal.	..Нужно внести запись отчёта в этот журнал.
+Our pursuit of Satan Morocc is at an end for now.	Наше преследование Satan Morroc пока что завершено.
+You did a great job helping us, and went above and beyond my expectations.	Ты отлично нам помог и превзошёл мои ожидания.
+Here, this is a reward for your help.	Вот награда за твою помощь.
+Keep up the good work assisting the explorers in this camp.	Так же помогай исследователям в этом лагере.
+Hmm..	Хм..
+.. Grr..!	.. Гррр..!
+What?! What do you want?	Что?! Чего тебе нужно?
+Why do you keep giving me that dirty look?!	Почему ты всё время так злобно на меня смотришь?!
+Something is bothering me...	Меня кое-что беспокоит...
+Argh..!	Аргх..!
+Are you annoying me on purpose?	Ты нарочно меня раздражаешь?
+Go and find something else to do!	Иди найди себе другое занятие!
+I'm stressed out and I've got a headache writing this report. I don't have the time to deal with you right now.	У меня стресс и болит голова от этого отчёта. Мне сейчас некогда с тобой возиться.
+What is it that worries you?	Что тебя беспокоит?
+Please, I've got enough worries already.	Пожалуйста, мне и так хватает забот.
+So, tell me; what is it?	Итак, говори: что такое?
+, you've done a great job helping us..	, ты отлично нам помог..
+Oh, you must have questions about that last case, is that right?	О, у тебя, наверное, вопросы о том последнем случае, так?
+..Wait, are you worried because of him?	..Погоди, ты волнуешься из-за него?
+..I see, you're worried about him being supported by the country.	..Понятно, ты волнуешься, что его поддерживает государство.
+This isn't a good time to disclose the truth. It'll cause more confusion.	Сейчас не время раскрывать правду. Это вызовет ещё большую путаницу.
+I believe the diplomats and presidents of both countries are responsible for those national matters.	Думаю, за такие государственные дела отвечают дипломаты и президенты обеих стран.
+This is out of your hands, adventurer.	Это не в твоих руках, искатель приключений.
+So stop worrying about it. Alright?	Так что хватит об этом волноваться. Ладно?
+No country wants to start a war, especially when we have a greater common enemy.	Ни одна страна не хочет войны, особенно когда у нас есть больший общий враг.
+Just focus on what you can do to help us.	Просто сосредоточься на том, чем можешь нам помочь.
+We've stopped pursuing Satan Morocc, so you may go help the other explorers now.	Мы прекратили преследовать Satan Morroc, так что теперь можешь идти помогать другим исследователям.
+I've already rewarded you for your services.	Я уже наградила тебя за службу.
+Remember; don't open your mouth about this to anyone.	Помни: никому об этом ни слова.
+What is it? I thought you've been discharged from my service.	Что такое? Я думала, тебя уже освободили от службы у меня.
+..What are these sweet potatoes?	..Что это за сладкая картошка?
+Did that old man send these?	Это тот старик прислал?
+No way..! Are you..?	Не может быть..! Ты что..?
+What do you not understand?	Чего ты не понимаешь?
+Nothing good can come out of this if it's released to the public.	Ничего хорошего не выйдет, если это станет известно всем.
+Arunafeltz has replaced their leaders with the moderates just recently.	Arunafeltz только что заменил своих лидеров на умеренных.
+Shoving the remnants of the radicals in front of them is extremely dangerous.	Тыкать им в глаза остатки радикалов крайне опасно.
+We've finally made a truce with them.	Мы наконец заключили с ними перемирие.
+Their sins will not be forgiven, but we won't make a stupid attempt to get revenge and end up shedding more blood!	Их грехи не простят, но мы не совершим глупой попытки отомстить и не прольём ещё больше крови!
+Let the politicians do their job.	Пусть политики делают своё дело.
+I assure you they won't lead us to the worst case scenario. That's what you're worried about, right?	Уверяю, они не доведут нас до худшего. Тебя ведь это беспокоит, да?
+No, wait.. Do you..?	Нет, погоди.. Ты что..?
+Do you want us to wage war against Arunafeltz over this?!	Ты хочешь, чтобы мы из-за этого начали войну с Arunafeltz?!
+Let me ask you to forget the past and focus on the present.	Прошу тебя забыть прошлое и сосредоточиться на настоящем.
+For everyone's sake, please just look toward the future and move forward.	Ради всех, пожалуйста, просто смотри в будущее и иди вперёд.
+We won't do anything that you'd morally oppose.	Мы не сделаем ничего, против чего ты выступал бы из моральных соображений.
+You believe in peace, don't you?	Ты ведь веришь в мир, правда?
+Tell him that I'm grateful for these sweet potatoes, anyway..	Как бы то ни было, передай ему, что я благодарна за эту сладкую картошку..
+Err? I don't have two Nice Sweet Potatoes..	Э? У меня нет двух Nice Sweet Potato..
+Where can I get those?	Где их можно достать?
+Let us take care of the rest.	Остальное оставь нам.
+I'm not suggesting that we should pretend as if the past never happened. All I'm saying is that we should work towards achieving a greater cause.	Я не предлагаю делать вид, будто прошлого не было. Я лишь говорю, что мы должны работать ради большей цели.
+You're doing a great job.	Ты отлично работаешь.
+I suppose I have an eye for people after all.	Похоже, я всё-таки разбираюсь в людях.
+Yes, that must be right.	Да, наверное, так и есть.
+Keep up the good work, will you?	Так же продолжай, ладно?
+Everything's okay so far!	Пока что всё в порядке!
+Did Captain Echinacea send you?	Тебя прислала капитан Эхинацея?
+I have something to report to you.	Должен тебе кое-что доложить.
+The magic wavelength of the requested pattern number has not been detected in this area.	Магической волны запрошенного номера шаблона в этой местности не обнаружено.
+It's not possible to trace the number around this area, but..	Отследить номер в этой местности невозможно, но..
+But?	Но?
+I can tell this magic pattern is supposed to be used to trace a human being.	Я вижу, что этот магический шаблон предназначен для поиска человека.
+You know tracing magic stones always come in pairs, don't you?	Ты ведь знаешь, что магические камни для поиска всегда бывают в паре?
+Now, magic stones specifically used to trace humans have a special feature.	Так вот, магические камни именно для поиска людей имеют особенность.
+When the target of the trace dies, the pair of stones are automatically destroyed.	Когда цель поиска умирает, пара камней автоматически разрушается.
+Since this patterned magic stone is still intact..	Поскольку этот камень с шаблоном всё ещё цел..
+Well, this magic stone serves as proof that the target of the trace is still alive somewhere in the world.	Что ж, этот магический камень доказывает, что цель поиска всё ещё где-то жива.
+I'll keep watching.	Я и дальше буду наблюдать.
+Hopefully, we'll detect the same wavelength.	Надеюсь, мы обнаружим ту же волну.
+That's all for today.	На сегодня всё.
+Please report this to Captain Echinacea;	Пожалуйста, доложи капитану Эхинацее:
+We've failed to trace the location of the target,	нам не удалось определить место цели,
+but he's still alive somewhere.	но она всё ещё где-то жива.
+This device detects mana and magic wavelengths around this area. identifying what enemies we're dealing with.	Это устройство обнаруживает ману и магические волны в этой местности, определяя, с какими врагами мы имеем дело.
+It can be used to trace the wavelengths of location-tracing spells.	Им можно отслеживать волны заклинаний поиска места.
+It's a fantastic product made from a combination of magic and science.	Это замечательное изделие, сочетающее магию и науку.
+The Ash Vacuum hasn't been fully explored, and we don't know what kind of dangers to expect in this area.	Ash Vacuum ещё не полностью исследован, и мы не знаем, каких опасностей здесь ждать.
+By using this device, we can check the change and flow of mana around this area,	С помощью этого устройства мы можем следить за изменениями и потоками маны в этой местности
+and prepare for any possible threats.	и готовиться к возможным угрозам.
+[Mr. Kidd]	[Господин Кидд]
+Don't get too close to anything except the gate.	Не подходи близко ни к чему, кроме врат.
+It's too dangerous.	Это слишком опасно.
+......Do you have any business here?	......У тебя здесь какое-то дело?
+Echinacea...	Эхинацея...
+An assistant? I don't think I need one, but...	Помощник? Не думаю, что мне нужен, но...
+I guess I should give you something to do.	Наверное, придётся дать тебе какое-то занятие.
+Do you mind if I entrust you with a chore?	Ты не против, если я поручу тебе одно дело?
+No, I don't mind at all.	Нет, совсем не против.
+Then why did you come all this way?	Тогда зачем ты пришёл сюда?
+I didn't really need any help to begin with. If you don't want to work, then stop bothering me.	Мне и не нужна была помощь. Если не хочешь работать, то не мешай мне.
+If you don't want to help us out then go back to Echinacea and let her know yourself!	Если не хочешь нам помогать, возвращайся к Эхинацее и сам ей скажи!
+I don't know if Echinacea told you this already, but we are here	Не знаю, говорила ли тебе уже Эхинацея, но мы здесь,
+to follow the traces of Satan Morocc.	чтобы идти по следам Satan Morroc.
+Some of us are here in the Ash Vacuum, and the rest are on the Rune Midgard Continent.	Часть из нас здесь, в Ash Vacuum, а остальные — на континенте Rune Midgard.
+We exchange information with our colleagues in Morroc on a regular basis, but we haven't heard from them for a while.	Мы регулярно обмениваемся информацией с коллегами в Morroc, но давно не имеем от них вестей.
+How'd you like to go gather some information for me?	Как насчёт того, чтобы собрать для меня немного информации?
+It should be simple, so you I hope you'll be able to handle this.	Это должно быть просто, так что надеюсь, ты справишься.
+At Southwest Morroc, you'll find an underground tavern.	На юго-западе Morroc есть подземная таверна.
+Go find ^4d4dffRin^000000.	Найди ^4d4dffРин^000000.
+Tell her I've sent you, and she'll take care of you.	Скажи ей, что тебя прислал я, и она всё устроит.
+If you don't have any business here, then step aside. It's too dangerous.	Если у тебя здесь нет дел, отойди. Здесь слишком опасно.
+You might not be able to return to this world if you enter a route that hasn't been properly identified.	Если войдёшь в маршрут, который не установлен как следует, можешь не вернуться в этот мир.
+I guess she forced you to do this, huh? Don't worry; you're not the first victim of her bossiness.	Думаю, она тебя заставила, да? Не волнуйся, ты не первая жертва её командирских замашек.
+You should tell her if you really don't want to work for me.	Скажи ей, если правда не хочешь на меня работать.
+I can tell you aren't so happy with this, huh?	Вижу, ты этим не очень доволен, да?
+While you're here, why don't you help us out and see where it goes?	Раз уж ты здесь, почему бы не помочь нам и не посмотреть, что из этого выйдет?
+Don't worry, I won't give you a hard time...	Не волнуйся, я не буду тебе усложнять жизнь...
+I don't know if Echinacea told you this already, but we are here to follow the traces of Satan Morocc.	Не знаю, говорила ли тебе уже Эхинацея, но мы здесь, чтобы идти по следам Satan Morroc.
+Let me explain one more time.	Объясню ещё раз.
+Go speak to Rin in an underground tavern at Southwest Morroc.	Иди поговори с Рин в подземной таверне на юго-западе Morroc.
+You won't miss the tavern if you look for a boy named Jack standing out the front.	Не пропустишь таверну, если будешь искать мальчика по имени Джек, стоящего у входа.
+Are you helping Rin?	Ты помогаешь Рин?
+..I see.	..Понятно.
+I heard Rin is wounded and bedridden...	Я слышал, Рин ранена и лежит в постели...
+- Instead of an answer, you gave him Rin's journal and the bloody crystal.-	- Вместо ответа ты отдал ему журнал Рин и окровавленный кристалл.-
+...A journal? I see. Hopefully this'll help me understand the situation..	...Журнал? Понятно. Надеюсь, это поможет мне понять ситуацию..
+*Sigh*..	*Вздыхает*..
+So Rayan has finally been located, huh?	Значит, Раяна наконец нашли, так?
+There was a skirmish at the mountain, and.. a raid...	В горах была стычка, и.. нападение...
+..So, how is she?	..Так как она?
+I mean Rin. How is she?	Я про Рин. Как она?
+Is she seriously wounded?	Она тяжело ранена?
+She needs to spend some time in bed,	Ей нужно полежать в постели,
+but she's conscious and still in one piece.	но она в сознании и цела.
+She seems to have no problem taking care of herself,	Похоже, она без проблем заботится о себе,
+but I'm worried because sometimes she looks extremely exhausted. She mentioned that her vision blurs when she's very tired..	но я волнуюсь, потому что иногда она выглядит крайне измученной. Она говорила, что когда очень устаёт, у неё расплывается в глазах..
+Don't worry; I don't think it's serious because she still had the strength to yell while writing that journal.	Не волнуйся, думаю, ничего серьёзного, потому что у неё ещё хватало сил кричать, пока писала тот журнал.
+..Wh.. Who said I'm worried?	..К.. Кто сказал, что я волнуюсь?
+I asked about her because I don't want her injury to interfere with our schedule.	Я спросил о ней, потому что не хочу, чтобы её ранение сорвало наше расписание.
+As for you, I want you to come back later.	А ты возвращайся позже.
+You're my assistant, remember?	Ты ведь мой помощник, помнишь?
+I need you to substitute for Rin until she recovers..	Мне нужно, чтобы ты заменил Рин, пока она не поправится..
+Is that understood?	Понятно?
+Hm, thanks for all your help.	Хм, спасибо за всю помощь.
+Now, would you leave me alone for a while? I need to write a report based on the findings in this journal.	А теперь оставь меня на какое-то время, ладно? Мне нужно написать отчёт на основе находок из этого журнала.
+Now where did I put Rin's journal and the bloody crystal...	Итак, куда же я положил журнал Рин и окровавленный кристалл...
+Kidd is standing at the side of the space gap, leafing through the journal's pages and taking notes.	Кидд стоит у пространственного разрыва, листает страницы журнала и делает заметки.
+The 'Bloody Crystal of Darkness' is sitting aside, and remains untouched.	«Bloody Crystal of Darkness» лежит в стороне, никто его не трогает.
+I feel the crystal resonating with the space gap.	Я чувствую, как кристалл резонирует с пространственным разрывом.
+I suddenly have the urge to touch the crystal...	Меня вдруг тянет коснуться кристалла...
+Err? What are you trying to do?	Э? Что ты делаешь?
+No, nothing.	Нет, ничего.
+I'm sorry if I bothered you while you were writing your report.	Прости, если помешал тебе писать отчёт.
+- Kidd stopped you from touching the crystal, but somehow, it still captivates you. -	- Кидд не дал тебе коснуться кристалла, но он почему-то всё ещё тебя манит. -
+..Are.. Are you alright?	..Ты.. Ты в порядке?
+What just happened?	Что сейчас произошло?
+Err.. Huh?!	Э.. А?!
+..Err?	..Э?
+..Kidd? Someone was calling my name...	..Кидд? Кто-то звал меня по имени...
+Rin! Where's Rin? What about Rayan?	Рин! Где Рин? А Раян?
+Rin? Rayan?	Рин? Раян?
+Where the hell have you been?	Где тебя чёрт носил?
+What do you mean..	Что ты имеешь в виду..
+Where I've been?	Где я был?
+..Oh yeah, I saw Rin fighting Rayan.	..А, да, я видел, как Рин сражалась с Раяном.
+She was defeated by magic, and then disappeared...	Её одолела магия, а потом она исчезла...
+Ah?! Ah! Right!	А?! А! Точно!
+I heard your voice once I found a strange scroll.	Я услышал твой голос, как только нашёл странный свиток.
+The scroll!	Свиток!
+- Ignoring the confused look on Mr. Kidd's face, you searched your pockets, and found the mysterious scroll. -	- Не обращая внимания на озадаченное лицо господина Кидда, ты обыскал карманы и нашёл загадочный свиток. -
+- It wasn't a dream after all... What you saw actually happened. -	- Это всё же не был сон... То, что ты видел, действительно случилось. -
+- You show Kidd the scroll and tell him what happened. -	- Ты показываешь Кидду свиток и рассказываешь, что случилось. -
+.. Basically,	.. Итак,
+you found this from a member of Rayan's gang?	ты нашёл это у кого-то из банды Раяна?
+I know what this is:	Я знаю, что это:
+it's a scroll containing a magic spell that can be used by anyone, even if they aren't trained as mages.	это свиток с магическим заклинанием, которым может воспользоваться кто угодно, даже не обученный магии.
+Hmm, this scroll is sealed and needs some kind of pass code to use it.	Хм, этот свиток запечатан, и чтобы им воспользоваться, нужен какой-то пароль.
+I'll consult with the camp scholars about this scroll later.	Позже я посоветуюсь насчёт этого свитка с учёными лагеря.
+By the way, I saw you touch this 'Bloody Crystal of Darkness.'	Кстати, я видел, как ты коснулся этого «Bloody Crystal of Darkness».
+There was a bright flash of light around you, and then you were suddenly drawn into the space gap.	Вокруг тебя вспыхнул яркий свет, а потом тебя вдруг затянуло в пространственный разрыв.
+I thought I was just seeing things, but it's obvious now that it really happened.	Я думал, мне привиделось, но теперь ясно, что это действительно случилось.
+You were actually in the past for a little while there.	Ты действительно на какое-то время оказался в прошлом.
+I'm afraid this space gap hides bigger secrets than we thought.	Боюсь, этот пространственный разрыв скрывает большие тайны, чем мы думали.
+..It not only warps space, but also time ...	..Он искривляет не только пространство, но и время ...
+It warps space and time?	Искривляет пространство и время?
+Forget it. I was just thinking out loud.	Забудь. Я просто думал вслух.
+From now on, we should be extra careful about letting anything into this space gap. I need to report this incident to upper management.	Отныне нужно быть особенно осторожными со всем, что попадает в этот пространственный разрыв. Я должен доложить об этом случае высшему руководству.
+I'm sorry, but can you ask a scholar about this spell scroll?	Прости, но можешь спросить учёного об этом свитке заклинания?
+If you don't know which scholar you should consult, then you'd better ^4d4dffask Echinacea^000000	Если не знаешь, к какому учёному обратиться, лучше ^4d4dffспроси Эхинацею^000000
+Did you find a scholar to ask about the scroll?	Ты нашёл учёного, которого можно спросить о свитке?
+Huh? Not yet?	А? Ещё нет?
+If you don't know which scholar to consult, then you'd better ask Echinacea.	Если не знаешь, к какому учёному обратиться, лучше спроси Эхинацею.
+So this scroll is from Arunafeltz, huh?	Значит, этот свиток из Arunafeltz, так?
+Is that why you're gathering items to unseal the scroll?	Поэтому ты собираешь вещи, чтобы распечатать свиток?
+- Kidd is lost in thought. -	- Кидд глубоко задумался. -
+- Let's bring Defaria the items to unseal the spell scroll. -	- Отнесём Дефарии вещи, чтобы распечатать свиток заклинания. -
+Keep up the good work, adventurer.	Так держать, искатель приключений.
+This must be the spell scroll, huh?	Это, наверное, и есть свиток заклинания, так?
+It contains a teleportation spell	В нём заклинание телепортации,
+that will send the user to a specific location.. Hmm...	которое переносит пользователя в определённое место.. Хм...
+You said you've heard Rayan ordering others to come to a certain place.	Ты говорил, что слышал, как Раян приказывал другим прийти в определённое место.
+If the spell of this scroll leads to that place..	Если заклинание этого свитка ведёт туда..
+.... . No, it's too dangerous.	.... . Нет, слишком опасно.
+Then again.. Somebody will have to go there eventually..	Хотя.. Кому-то всё равно придётся туда пойти..
+Why are you looking at me?!	Чего ты на меня смотришь?!
+You're my assistant, aren't you?	Ты ведь мой помощник, разве нет?
+.Alright, then. Would you rather capture reincarnations of Morroc and collect their remnants?	.Ладно. Или предпочтёшь ловить воплощения Morroc и собирать их останки?
+Scholars suspect the recent space-time phenomenon has been caused by the 'Bloody Crystals of the Darkness,'	Учёные подозревают, что недавнее пространственно-временное явление вызвали «Bloody Crystal of Darkness»,
+so they want to study the crystals, which they believe are remnants of the of Morroc's reincarnations.	так что они хотят изучить эти кристаллы, которые, по их мнению, являются останками воплощений Morroc.
+That sounds way more dangerous, doesn't it? Go check that place out instead.	Это звучит гораздо опаснее, правда? Лучше сходи осмотри то место.
+Both those missions are dangerous, but I think you'll be risking your life less by checking out that place.	Обе миссии опасны, но, думаю, осматривая то место, ты меньше будешь рисковать жизнью.
+Now, listen. Use the spell scroll to teleport there, and then investigate the area. Find some clues.	А теперь слушай. Воспользуйся свитком, чтобы телепортироваться туда, и разведай местность. Найди какие-нибудь подсказки.
+Don't fight them.	Не сражайся с ними.
+Don't put yourself in danger, and retreat when things get too dangerous.	Не подвергай себя опасности и отступай, когда станет слишком опасно.
+By the time you come back,	К тому времени, как ты вернёшься,
+we should have figured out the cause of the strange phenomenon near this space gap.	мы должны выяснить причину странного явления у этого пространственного разрыва.
+We'll think about everything else after you come back, alright?	Обо всём остальном подумаем, когда вернёшься, ладно?
+Where's the scroll? Did you use it?	Где свиток? Ты им воспользовался?
+That scroll contains a teleportation spell.	В этом свитке заклинание телепортации.
+Using it will lead you to a place that has something to do with them.	Он переносит в место, связанное с ними.
+You're supposed to gather some clues once you're there.	Там тебе нужно собрать какие-то подсказки.
+..I guess you haven't found any clues.	..Похоже, ты не нашёл никаких подсказок.
+Do you remember the location of that place?	Помнишь, где то место?
+Why don't you go it check out again?	Почему бы тебе не пойти проверить ещё раз?
+I'm sure you'll find something.	Уверен, ты что-нибудь найдёшь.
+Yes, there must be some sort of clue there.	Да, там непременно должна быть какая-то подсказка.
+If you lost the scroll, I expect you to find that place at any cost.	Если потерял свиток, я жду, что ты любой ценой найдёшь то место.
+Is that clear?	Понятно?
+Did you find any clues?	Ты нашёл какие-нибудь подсказки?
+What did you find over there?	Что ты там нашёл?
+- You interrupted Mr. Kidd, and told him what you heard from the basement in the empty house near the national border. -	- Ты перебил господина Кидда и рассказал ему, что услышал в подвале пустого дома у государственной границы. -
+..Are you sure?	..Ты уверен?
+And the location is.. Okay, I got it.	А место.. Ладно, понял.
+Can you go back and spy on them a bit more?	Можешь вернуться и ещё немного за ними пошпионить?
+I'll follow you as soon as I report these findings to the higher-ups.	Я пойду за тобой, как только доложу об этих находках начальству.
+They must be having a serious internal dispute,	У них, наверное, серьёзные внутренние споры,
+meaning it's the perfect time for us to raid them.	а значит, самое время на них напасть.
+Keep monitoring them for me, alright?	Следи за ними для меня, ладно?
+..Phew, now I've seen everything.	..Фух, теперь я видел всё.
+Oh, hey!	О, эй!
+Where's Rayan?	Где Раян?
+He's locked up in the basement, and Rin is interrogating him.	Он заперт в подвале, а Рин его допрашивает.
+You know, she's the best interrogator we've got. There'll be no escape for that guy ..	Знаешь, она у нас лучшая в допросах. Тому парню не сбежать ..
+..Wait, what if the same thing happens..?	..Погоди, а что если случится то же самое..?
+No way, that's not possible..	Нет, не может быть..
+The crystal no longer resonates with the space gap.	Кристалл больше не резонирует с пространственным разрывом.
+Now it's exactly the same as a regular Crystal of Darkness.	Теперь он в точности как обычный Crystal of Darkness.
+That means, the phenomenon that you've experienced with the 'Bloody Crystal of Darkness' can't be..	Значит, явление, которое ты пережил с «Bloody Crystal of Darkness», нельзя..
+Can't be explained?	Объяснить?
+..I guess not. It might have resonated to your mana or wavelength.	..Наверное, нет. Возможно, он резонировал с твоей маной или волной.
+Why don't you carry it with you? Let me know if you experience any strange phenomenon again.	Почему бы тебе не носить его с собой? Скажи мне, если снова случится что-то странное.
+Oh, and please bring ^4d4dffthis journal to Rin^000000.	О, и, пожалуйста, отнеси ^4d4dffэтот журнал Рин^000000.
+This will be your last assignment from me.	Это будет твоё последнее поручение от меня.
+..Do you have any questions?	..Есть вопросы?
+Is this an exchange journal?	Это журнал для обмена?
+Why should I carry the crystal?	Зачем мне носить кристалл?
+What is this last assignment?	Что это за последнее поручение?
+..No, not at all.	..Нет, совсем нет.
+We're just using one journal to record each other's work.	Мы просто записываем работу друг друга в один журнал.
+Why can't you use separate journals and then combine them later?	Почему не вести отдельные журналы, а потом не объединить?
+Ask Echinacea. I'm just doing what the boss tells me to do.	Спроси Эхинацею. Я просто делаю, что говорит босс.
+Using one set journal is a good way to keep in contact and accumulate a history of work in chronological order.	Один общий журнал — хороший способ держать связь и накапливать историю работы в хронологическом порядке.
+We came up with the idea to share our experiences	Мы придумали так делиться опытом
+and understand any relation between incidents	и понимать любую связь между событиями
+as quickly and easily as possible..	как можно быстрее и проще..
+I know it's a little bit counterproductive, but I'm satisfied with the quality of information shared between us.	Знаю, это немного непродуктивно, но я доволен качеством информации, которой мы обмениваемся.
+The notes that Rin has absent-mindedly written down can turn out to be great clues for me..	Заметки, которые Рин рассеянно записывает, могут оказаться для меня отличными подсказками..
+Yeah, I agree that the journal looks pretty disorganized.	Да, согласен, журнал выглядит довольно беспорядочно.
+... Intuition... I guess?	... Интуиция... наверное?
+... These kind of things.	... Такие вещи.
+Rayan has already been caught, so the task to locate him and Rin is already done.	Раяна уже поймали, так что задание найти его и Рин выполнено.
+You were just an assistant to start with.	Ты с самого начала был всего лишь помощником.
+Anyways, please deliver the journal to her safely.	Как бы то ни было, пожалуйста, доставь ей журнал в целости.
+I'm still not done yet; Echinacea already has another task for me..	Я ещё не закончил; у Эхинацеи уже есть для меня новое задание..
+..*Sigh*..	..*Вздыхает*..
+I asked you to deliver the journal to Rin.	Я просил тебя доставить журнал Рин.
+You didn't forget it, did you?	Ты ведь не забыл, правда?
+By the way, I'm still not convinced that we've captured the real Rayan.	Кстати, я всё ещё не уверен, что мы поймали настоящего Раяна.
+Will you tell Rin to write down the results of her interrogation in the journal?	Передашь Рин, чтобы записала результаты допроса в журнал?
+Of course, I'm pretty sure she'll do it without me reminding her.	Конечно, я уверен, что она и без напоминания это сделает.
+You don't have to report everything to me.	Не нужно мне обо всём докладывать.
+I can check the journal later.	Я могу просмотреть журнал позже.
+Why don't you go assist Rin for now?	Почему бы тебе пока не помочь Рин?
+..Things didn't turn out exactly as we hoped, but there's nothing we can do for now.	..Всё сложилось не совсем так, как мы надеялись, но сейчас ничего не поделаешь.
+Thank you for your service;	Спасибо за службу;
+you've been of great help to us.	ты нам очень помог.
+I told you that I won't have any more work available for you. Well, for a good while, anyway..	Я говорил, что больше не буду иметь для тебя работы. По крайней мере довольно долго..
+Want a snack?	Хочешь перекусить?
+Mr. Defaria has sent me.	Меня прислал господин Дефария.
+..I guess he's finally made a fire, huh?	..Похоже, он наконец развёл огонь, так?
+Tell him thanks for these sweet potatoes.	Передай ему спасибо за эту сладкую картошку.
+Ask about Dandelion.	Спросить про «Одуванчик».
+Ask about Arunafeltz.	Спросить про Arunafeltz.
+I'm indebted to them, but they all died before I had a chance to pay them back.	Я в долгу перед ними, но они все погибли, прежде чем я успел отблагодарить.
+If you're asking about my political opinion, I'm not going to answer.	Если спрашиваешь о моём политическом мнении, я не буду отвечать.
+This isn't something with which I can interfere.	В это я не могу вмешиваться.
+My personal opinion?	Моё личное мнение?
+Let me tell you that, from their point of view; their one last chance was destroyed.	Скажу так: с их точки зрения, их последний шанс уничтожен.
+They're probably too ashamed to even talk about it.	Им, наверное, даже стыдно об этом говорить.
+Let our diplomats use that fact to their advantage, alright?	Пусть наши дипломаты воспользуются этим в свою пользу, ладно?
+I have no comments.	Без комментариев.
+No conflicts have arisen recently, either.	В последнее время и конфликтов не было.
+Besides, nationality isn't important to us.	К тому же национальность для нас не важна.
+What's important is whether or not they're our enemies, and whether or not they're the target of our missions.	Важно, враги они нам или нет, и являются ли они целью наших миссий.
+Don't try to understand everything.	Не пытайся понять всё.
+A mission is just a mission.	Миссия — это просто миссия.
+Don't get too emotional or curious about it.	Не будь слишком эмоциональным или любопытным насчёт неё.
+...You'd better not approach the space gap off the official route.	...Лучше не подходи к пространственному разрыву вне официального маршрута.
+If you're not authorized, then turn away. This thing is too dangerous for capricious exploration.	Если ты не уполномочен, то поворачивай назад. Эта штука слишком опасна для прихотливых исследований.
+Wake up!	Проснись!
+[Defaria]	[Дефария]
+Please step aside.	Пожалуйста, отойди.
+I'm experiencing a turning point in my life right now.	Сейчас в моей жизни переломный момент.
+- The fire sparked, but then it immediatly blew out. -	- Огонь вспыхнул, но сразу погас. -
+You know, that was my ninety-third attempt to make a fire with wet firewood.	Знаешь, это была моя девяносто третья попытка развести огонь сырыми дровами.
+Wait, was that the ninty fourth ot ninety fifth?	Погоди, или девяносто четвёртая, или девяносто пятая?
+..I've.. I've lost count.	..Я.. Я сбился со счёта.
+- The fire sparked, but then it immediately blew out.-	- Огонь вспыхнул, но сразу погас.-
+Are you also here...............	Ты тоже пришёл...............
+to make fun of my stupid attempt to roast these sweet potatoes with wet firewood?	посмеяться над моей глупой попыткой испечь сладкую картошку на сырых дровах?
+...No.	...Нет.
+..No? Then what brings you here?	..Нет? Тогда что тебя сюда привело?
+..Huh?	..А?
+A spell scroll? May I see?	Свиток заклинания? Можно посмотреть?
+..Isn't.. Isn't this?!	..Разве.. Разве это не?!
+..Hmm..	..Хм..
+Eek..So Echinacea referred you to me, huh?	Ой..Значит, Эхинацея направила тебя ко мне, так?
+...Does that means she knows everything...?	...Это значит, что она всё знает...?
+..Alright then, I'll tell you.	..Ладно, расскажу.
+As you can see, this scroll is sealed.	Как видишь, этот свиток запечатан.
+It can only be unsealed by a secret method.	Распечатать его можно только тайным способом.
+..And..	..И..
+..It is from...	..Он из...
+..Arunafeltz.	..Arunafeltz.
+The way it's sealed is the same method used by the temple...	Он запечатан тем же способом, что использует храм...
+I don't know how you've gotten this scroll,	Не знаю, как ты достал этот свиток,
+..but I'll try to help you on behalf of the respectable scholars of Arunafeltz.	..но я попробую помочь тебе от имени уважаемых учёных Arunafeltz.
+But remember; I'm not doing this officially. Please don't make me disgrace my country by helping you. Do you understand what I'm saying?	Но помни: я делаю это неофициально. Пожалуйста, не заставляй меня позорить свою страну из-за помощи тебе. Понимаешь, о чём я?
+Got it.	Понял.
+Good. Then I expect you to help me by gathering the items I need to unseal the scroll:	Хорошо. Тогда жду, что ты поможешь мне, собрав вещи, нужные, чтобы распечатать свиток:
+^4d4dff30 Holy Waters, Runes of Darkness, and Bloody Runes^000000.	^4d4dff30 Holy Water, Rune of Darkness и Bloody Rune^000000.
+I'll be waiting for your return.	Буду ждать твоего возвращения.
+At first, you looked like someone who is reliable and understands the difference between official and private matters.	Сначала ты показался мне надёжным человеком, понимающим разницу между официальными и частными делами.
+Your answer just proved me wrong.	Твой ответ доказал, что я ошибался.
+Echinacea must be getting desperate if she's asking people like you for help.	Эхинацея, наверное, в отчаянии, если просит помощи у таких, как ты.
+Oh, you've brought everything!	О, ты принёс всё!
+Good, it wasn't hard, was it?	Хорошо, это ведь было не трудно, правда?
+Okay, can you come back in a little bit?	Ладно, можешь прийти чуть позже?
+To unseal the scroll,	Чтобы распечатать свиток,
+I need ^4d4dff30 Holy Waters, Runes of the Darkness, and Bloody Runes^000000.	мне нужно ^4d4dff30 Holy Water, Rune of Darkness и Bloody Rune^000000.
+Don't forget to bring the spell scroll along with them.	Не забудь принести вместе с ними и свиток заклинания.
+While you're gathering the items, I'll be roasting my sweet potatoes.	Пока ты собираешь вещи, я буду печь свою сладкую картошку.
+If I could only make this fire work...	Если бы мне только удалось развести этот огонь...
+Welcome back; you came at the perfect time.	С возвращением; ты пришёл как раз вовремя.
+First, this spell scroll contains a teleportation spell.	Во-первых, в этом свитке заклинание телепортации.
+You know what teleportation is, don't you?	Ты ведь знаешь, что такое телепортация?
+You know,	Знаешь,
+it's a spell that instantly moves you to a different location.	это заклинание, которое мгновенно переносит тебя в другое место.
+That's the spell contained in this scroll.	Именно такое заклинание в этом свитке.
+The only difference is..	Единственная разница..
+This scroll will teleport you to a specific location.	Этот свиток перенесёт тебя в определённое место.
+Such scrolls are generally used by ^4d4dfforganizations to gather their members^000000.	Такими свитками обычно пользуются ^4d4dffорганизации, чтобы собирать своих членов^000000.
+I don't know where this scroll will lead you..	Не знаю, куда тебя приведёт этот свиток..
+You'll be the one using this scroll. Am I right?	Пользоваться им будешь ты. Так?
+Here, please take this.	Вот, пожалуйста, возьми.
+'To gather members..?'	«Чтобы собирать членов..?»
+..Right! I remember	..Точно! Я помню,
+Rayan mentioned a gathering somewhere!	Раян упоминал какое-то собрание!
+So this scroll will take me to that meeting?	Значит, этот свиток перенесёт меня на то собрание?
+Um, do you mind? Would you stop talking to yourself and just leave already?	Э-э, простите? Может, хватит говорить самому с собой и уже уйдёшь?
+I'm sorry, but this old man needs some rest, alright?	Прости, но этому старику нужно отдохнуть, ладно?
+Don't be so impatient.	Не будь таким нетерпеливым.
+You can come back later.	Можешь прийти позже.
+It'll take some time.	Это займёт немного времени.
+What are you so worried about?	Чего ты так волнуешься?
+You'll see how it works as soon as you use it.	Увидишь, как он работает, как только воспользуешься.
+..Huh? What do you want?	..А? Чего тебе?
+..I know they're involved in this case, but	..Знаю, они причастны к этому делу, но
+we shouldn't talk about them.	нам не стоит о них говорить.
+Just tell me what you know.	Просто расскажи, что знаешь.
+Alright..	Ладно..
+Why should I go through all that trouble?	Зачем мне так морочиться?
+You can go and ask Echinaea.	Можешь пойти спросить Эхинацею.
+This old man needs some rest, alright?	Этому старику нужно отдохнуть, ладно?
+I'll do anything for you.	Я сделаю для вас что угодно.
+Anything?	Что угодно?
+Haha, got you!	Ха-ха, попался!
+What th--! How dare you fool an old man!	Что за--! Как ты смеешь дурачить старика!
+You little punk!	Сорванец!
+I may be old,	Может, я и стар,
+but I'm a representative of great Arunafeltz's scholars!	но я представитель великих учёных Arunafeltz!
+It's a mistake to trifle with me like that!	Ошибка так со мной шутить!
+Did you think I'm stupid just because I was trying to make a fire with wet firewood?!	Думал, я глупый, раз пытался развести огонь сырыми дровами?!
+..*Pant Pant*.. Phew, even yelling tires me out..	..*Пыхтит*.. Фух, даже кричать меня утомляет..
+..Umm.. Can you bring me some Logs?	..Э-э.. Можешь принести мне Log?
+..And some sweet potatoes too, if you don't mind.	..И сладкой картошки, если не против.
+Sure thing. How many?	Конечно. Сколько?
+..Let's see..	..Посмотрим..
+I need sweet potatoes for me, Mr. Kidd, and Echi.. Umm..	Мне нужна сладкая картошка для меня, господина Кидда и Эхи.. Э-э..
+..And then I need.. Yes!	..А потом мне нужно.. Да!
+Please bring me ^4d4dff20 Sweet Potatoes and 30 Logs^000000.	Пожалуйста, принеси мне ^4d4dff20 Sweet Potato и 30 Log^000000.
+You seem to give up really easily.	Ты, похоже, очень легко сдаёшься.
+I don't blame you. Sometimes giving up is the best decision,	Я тебя не виню. Иногда сдаться — лучшее решение,
+not to mention that it takes a certain kind of courage.	не говоря уже о том, что для этого нужна определённая смелость.
+For example, Tarous that know when to abandon their hopes of getting cheese, you know, the bait in traps, are the hardest ones to catch. You know?	Например, Tarou, которые знают, когда отказаться от надежды на сыр — ну, приманку в ловушках, — труднее всего поймать. Понимаешь?
+..Hahaha!	..Ха-ха-ха!
+.. Arunafeltz..?	.. Arunafeltz..?
+Yes, I'm from Arunafeltz..	Да, я из Arunafeltz..
+Be more specific about your question,	Задавай вопрос конкретнее
+and stop being so ambiguous.	и хватит говорить так туманно.
+Oh, you've really brought what I wanted!	О, ты правда принёс то, что я хотел!
+Please give them to me..	Пожалуйста, дай мне..
+No, wait, can you pile them on the firewood over there?	Нет, погоди, можешь сложить их на дрова вон там?
+Make it a nice, neat pile, please.	Аккуратной кучкой, пожалуйста.
+..Oh, you forgot to put the sweet potatoes on top.	..О, ты забыл положить сладкую картошку сверху.
+Yes, good. That's perfect.	Да, хорошо. Идеально.
+..Hopefully I can make a fire with your nice logs....	..Надеюсь, на твоих хороших брёвнах огонь разгорится....
+Oh, this is as great as I'd hoped!	О, это так замечательно, как я и надеялся!
+I guess my magic hasn't gotten that rusty after all..	Похоже, моя магия не так уж и заржавела..
+If you want me to do you a favor, then	Если хочешь, чтобы я оказал тебе услугу,
+you should bring me ^4d4dff20 Sweet Potatoes and 30 Logs^000000 in return.	то взамен принеси мне ^4d4dff20 Sweet Potato и 30 Log^000000.
+- Defaria is blowing on a roast sweet potato, peeling off it's skin. -	- Дефария дует на печёную сладкую картошку, снимая кожуру. -
+Excuse me, sir...	Простите, господин...
+What..?	Что..?
+Didn't you forget something?	Вы ничего не забыли?
+.. Dandelion? I wanted you to tell me what you knew.	.. «Одуванчик»? Я хотел, чтобы вы рассказали, что знаете.
+I was hoping you'd remember something about Dandelion.	Я надеялся, вы что-нибудь вспомните про «Одуванчик».
+..So,	..Так,
+do you want me to confirm	ты хочешь, чтобы я подтвердил,
+if Dandelion is really supported by Arunafeltz?	действительно ли «Одуванчик» поддерживает Arunafeltz?
+Umm.. I don't know what to say.. I don't feel comfortable talking about politics.	Э-э.. Не знаю, что сказать.. Мне неудобно говорить о политике.
+..Do you mind delivering these to Mr. Kidd?	..Можешь доставить это господину Кидду?
+- Defaria has given you 2 Nice Sweet Potatoes. -	- Дефария дал тебе 2 Nice Sweet Potato. -
+Um, I just told you to deliver those sweet potatoes to Mr. Kidd.	Э-э, я ведь только что сказал доставить ту сладкую картошку господину Кидду.
+Say, did he like them?	Скажи, ему понравилось?
+Hahaha..	Ха-ха-ха..
+Dandelion was like a ghost.	«Одуванчик» был как призрак.
+There are many different types of people in this world.	В этом мире много разных людей.
+Some people want war while others are against it.	Одни хотят войны, другие — против неё.
+The Dandelions were the former case.	«Одуванчик» относился к первым.
+Those right-ists believed in a distorted patriotism. They thought shedding blood was the only way to make peace.	Эти правые верили в искажённый патриотизм. Они думали, что пролитие крови — единственный путь к миру.
+They organized Dandelion,	Они создали «Одуванчик»
+and they happened to ally themselves with the warmongers in the government.	и так случилось, что объединились с поджигателями войны в правительстве.
+That's how they grew so strong.	Вот как они так усилились.
+At first, their purpose was limited to gathering intel and spying on other countries.	Сначала их цель ограничивалась сбором разведданных и шпионажем за другими странами.
+This is just what I think, but the right information can cause chaos in a country.	Это лишь моё мнение, но правильная информация может посеять хаос в стране.
+Then what..?	И что тогда..?
+Can't you see it by now? Isn't it obvious?	Разве ты всё ещё не видишь? Разве не очевидно?
+Well, if you can't take care of your own problems,	Что ж, если не можешь справиться с собственными проблемами,
+then you won't be able to handle your enemies.	то не справишься и с врагами.
+So Arunafeltz planned all this!	Значит, это всё спланировал Arunafeltz!
+No, it isn't that simple. The world isn't just black and white, you know?	Нет, всё не так просто. Мир не только чёрно-белый, понимаешь?
+Just bring these to Echinacea, will you?	Просто отнеси это Эхинацее, ладно?
+They're cooked very well.	Они хорошо испеклись.
+- You have received 2 steaming hot Nice Sweet Potatoes. -	- Ты получил 2 горячие, дымящиеся Nice Sweet Potato. -
+I told you to deliver those cooked sweet potatoes to Echinacea.	Я ведь говорил доставить ту печёную сладкую картошку Эхинацее.
+Don't eat them, alright?	Не съешь её, ладно?
+Did Echinacea really say that?	Эхинацея правда так сказала?
+She's an executive of the Rune-Midgarts army.	Она — должностное лицо армии Rune-Midgarts.
+I can tell that what she said came from the bottom of her heart.	Я вижу, что она сказала это от чистого сердца.
+I'm relieved that things turned out this way.	Мне полегчало, что всё так обернулось.
+After all, they're the reason why the three countries decided to cooperate.	В конце концов, именно из-за них три страны решили сотрудничать.
+Of course, it's too early to say if the cooperation will last long.	Конечно, ещё рано говорить, надолго ли это сотрудничество.
+I just hope that the three countries will use this chance to form lasting, friendly relationships. Wouldn't that be great for the sake of everyone in the world?	Я лишь надеюсь, что три страны воспользуются этим шансом, чтобы наладить прочные дружеские отношения. Разве это не было бы замечательно для всех в мире?
+Hrrm, but I'm not holding my breath for world peace.	Хм, но я не очень верю в мир во всём мире.
+I'm just a mere human who can't foresee the future, you know?	Я ведь всего лишь человек, который не видит будущего, понимаешь?
+..Hahaha..	..Ха-ха-ха..
+Ah, your sweet potatoes are now roasted very well.	А, твоя сладкая картошка уже отлично испеклась.
+Here, enjoy them.	Вот, приятного аппетита.
+Thank you for trying so hard to please this whimsical old man.	Спасибо, что так старался угодить этому капризному старику.
+- Defaria is lost in thought, standing with a poker in one hand	- Дефария задумался, держа в одной руке кочергу
+and a sweet potato in the other. -	а в другой — сладкую картошку. -
+- Sometimes, he looks to the sky, sighs, and then says, 'I'm envious of young people these days ..'	- Иногда он смотрит на небо, вздыхает и говорит: «Завидую я нынешней молодёжи ..»
+or something like 'I don't care anymore, no matter what happens.' -	или что-то вроде «Мне уже всё равно, что бы ни случилось». -
+- It sounds like he's having some pretty deep moments, so let's not disturb him. -	- Похоже, у него довольно глубокие минуты, так что не будем ему мешать. -
+Please leave me alone unless you have extremely important business with me.	Пожалуйста, оставь меня в покое, если у тебя нет ко мне чрезвычайно важного дела.
+I have so many things that I want to do...	У меня столько всего, что я хочу сделать...
+You've found some half-burnt logs of high quality.	Ты нашёл несколько полуобгоревших брёвен высокого качества.
+It seems somebody already roasted sweet potatoes with these logs.	Похоже, на этих брёвнах уже кто-то пёк сладкую картошку.
+You've found camp firewood that is too wet to make a fire.	Ты нашёл дрова лагеря, слишком сырые, чтобы развести огонь.
+It seems somebody has been futilely attempting to make a fire with them.	Похоже, кто-то тщетно пытался ими развести огонь.
+The room is also sealed with a security magic spell, meow.	Комната также запечатана охранным заклинанием, мяу.
+You have ^4d4dff4 minutes^000000	У тебя ^4d4dff4 минуты^000000,
+to finish your quest, meow.	чтобы завершить квест, мяу.
+We already have a guest inside.	Внутри уже есть гость.
+You can wait or come back later, meow.	Можешь подождать или прийти позже, мяу.
+This is the patient's room, meow.	Это палата пациента, мяу.
+Why don't you leave the patient alone to rest?	Почему бы тебе не дать пациенту отдохнуть?
+[Rin]	[Рин]
+It's been a long time. What's going on?	Давно не виделись. Что случилось?
+Who are you? Only authorized personnel can enter this area.	Кто ты? Сюда можно только уполномоченному персоналу.
+Mr. Kidd sent me.	Меня прислал господин Кидд.
+Just passing by.	Просто прохожу мимо.
+...Ah.. Ahh, I see.	...А.. А-а, понятно.
+I haven't contacted him for a while, and so he's sent you to me...	Я давно с ним не связывалась, так что он прислал тебя ко мне...
