@@ -103257,3 +103257,303 @@ I need 20 Iron Ore, and 10 Iron.	Мне нужно 20 Iron Ore и 10 Iron.
 Bring 20 Used Iron Plate.	Принеси 20 Used Iron Plate.
 It shouldn't be hard to get these can you bring them right away?	Достать это должно быть несложно, принесёшь сразу?
 I appreciate it.	Я благодарен.
+So take your time and I'll be waiting.	Так что не спеши, я буду ждать.
+Guess you're too busy to help me.	Похоже, ты слишком занят, чтобы мне помочь.
+You've brought me the best quality materials.	Ты принёс мне материалы высшего качества.
+I can always use more Iron materials.	Железные материалы мне всегда пригодятся.
+Instead of a normal reward I'll give you an advanced equipment.	Вместо обычной награды дам тебе улучшенное снаряжение.
+If at any time you think you have equipment that you need to strengthen come by me again.	Если когда-нибудь решишь, что снаряжение нужно усилить, приходи ко мне снова.
+I'm pretty sure that it isn't that difficult to do.	Уверен, это не так уж и сложно.
+Now, that's it.	Вот и всё.
+That's enough for today.	На сегодня достаточно.
+For now, ask me to strengthen your equipment and I'll do it for you.	Пока что попроси меня усилить снаряжение, и я сделаю это для тебя.
+If you have one of these bring them to me.	Если у тебя есть что-то из этого, принеси мне.
+Eden Group Manteau II, Eden Group Armor IV, Eden Group Boots IV.	Eden Group Manteau II, Eden Group Armor IV, Eden Group Boots IV.
+You have to wait for some time first.	Сначала нужно немного подождать.
+Uh-huh...	Ага...
+What are we going to... oh don't worry.	Что мы будем... о, не волнуйся.
+Come to me later.	Приходи ко мне позже.
+I'm not permitted to do this by Instructor Ur.	Инструктор Ur не разрешает мне этого делать.
+Don't mess with me.	Не шути со мной.
+Okay, I'll give you equipment.	Ладно, я дам тебе снаряжение.
+I'll give you good armor and equipment that you'll be proud of.	Я дам тебе хорошую броню и снаряжение, которыми ты будешь гордиться.
+So now, ^4d4dffmake sure that you have enough free inventory space.^000000	Так что теперь ^4d4dffубедись, что в инвентаре достаточно свободного места.^000000
+Let me organize my inventory.	Дай-ка наведу порядок в инвентаре.
+I have free space.	У меня есть свободное место.
+Free up your inventory so that you can get the weapons, boots, and all the other equipment.	Освободи инвентарь, чтобы получить оружие, ботинки и всё остальное снаряжение.
+Hmm, you are eligible to receive equipment.	Хм, ты имеешь право получить снаряжение.
+Yeah I understand that.	Да, я это понимаю.
+Hmm something went wrong though. I'm not sure what...	Хм, но что-то пошло не так. Не уверен, что именно...
+Here's your equipment.	Вот твоё снаряжение.
+I'll also give you the other gear that comes along with this set.	Я также дам тебе другое снаряжение, которое идёт в комплекте.
+You can strengthen the equipment that I gave you.	Снаряжение, которое я тебе дал, можно усилить.
+Weapons Expert BK is at Eden Group Headquarters and he can do that for you.	Знаток оружия BK в штабе Eden Group может сделать это для тебя.
+So go to him and he can make your equipment stronger.	Так что иди к нему, и он сделает твоё снаряжение сильнее.
+Have you gotten your gear yet?	Ты уже получил снаряжение?
+I can give you the gear but I can't strengthen it for you.	Я могу дать снаряжение, но усилить его не могу.
+Your armor can be strengthened by someone else.	Твою броню может усилить кто-то другой.
+I wish I could but I can't.	Хотел бы, но не могу.
+Choose a weapon.	Выбери оружие.
+Choose from the following.	Выбери из следующих.
+[Toren]	[Toren]
+Remember the stats that are enhanced will be random.	Помни, что усиленные характеристики будут случайными.
+You sure you want me to enhance this?	Ты уверен, что хочешь, чтобы я это усилил?
+Yes, enhance it.	Да, усиль.
+You sure you don't want to enhance it?	Ты уверен, что не хочешь усиливать?
+It's your choice.	Выбор за тобой.
+Let's begin the enhancement.	Начнём усиление.
+Ok, seems that the enhancement went well.	Хорошо, похоже, усиление удалось.
+If you don't like the result then you can come back again tomorrow.	Если результат не нравится, можешь прийти снова завтра.
+I don't think you have it with you.	Думаю, у тебя его с собой нет.
+No way?!	Не может быть?!
+Enhancing weapons.	Усиление оружия.
+Are you asking me what I know?	Ты спрашиваешь, что я знаю?
+Ah, you're here to enhance your gear.	А, ты пришёл усилить снаряжение.
+Okay, shall we?	Ладно, начнём?
+You have to have the equipment first in order for me to do anything.	Чтобы я что-то сделал, сначала нужно иметь снаряжение.
+Didn't you get anything from Thorn yet?	Ты ещё ничего не получил от Thorn?
+I don't have permission from Instructor Ur.	Инструктор Ur мне этого не разрешил.
+You have to finish your training.	Тебе нужно завершить тренировку.
+Once you do that I can help you.	Как только завершишь, я смогу помочь.
+Until then I won't talk to you.	А до тех пор я с тобой разговаривать не буду.
+Okay, what weapon do you want to enhance?	Ладно, какое оружие хочешь усилить?
+Ok for the first reinforcement.	Ладно, первое усиление.
+ATK + 3% or MATK + 3%?	ATK + 3% или MATK + 3%?
+I'll give you the option to grant this effect on the selected gear.	Я дам тебе выбрать, какой эффект придать выбранному снаряжению.
+You can't change your mind after so choose wisely.	Потом передумать не получится, так что выбирай мудро.
+ATK +3%	ATK +3%
+MATK +3%	MATK +3%
+Would you look at that. Your weapon will now be stronger.	Ты только посмотри. Теперь твоё оружие сильнее.
+Are you kidding me?	Ты шутишь?
+You don't seem to have that weapon in your possession.	Похоже, такого оружия у тебя нет.
+Hmm, I'm not sure you're ready.	Хм, не уверен, что ты готов.
+All 3 steps of Instructor Ur's missions have to be completed first.	Сначала нужно выполнить все 3 этапа миссий инструктора Ur.
+You get what I'm saying?	Понимаешь, о чём я?
+Finish the third mission from Instructor Ur.	Выполни третью миссию от инструктора Ur.
+Good. So you previously received an addition to Atk or Matk.	Хорошо. Значит, раньше ты получил прибавку к Atk или Matk.
+For this option you can choose from Brute, Plant, Fish, Dragon, Increased Heal.	Здесь можно выбрать Brute, Plant, Fish, Dragon или усиленное лечение.
+Once you've chosen you can't change your mind again.	Выбрав, передумать уже не сможешь.
+But your weapon will increase damage to the type of enhancement you pick.	Но твоё оружие будет наносить больше урона тому типу, который ты выберешь.
+Basically I will add a random monster card with the property type that you choose.	В общем, я добавлю случайную карту монстра с выбранным типом.
+Brute Type	Тип Brute
+Plant Type	Тип Plant
+Insect Type	Тип Insect
+Fish Type	Тип Fish
+Dragon Type	Тип Dragon
+Increased Heal	Усиленное лечение
+Good. Your weapon will now increase Heal effectiveness.	Хорошо. Теперь твоё оружие усиливает эффективность лечения.
+Sorry, but it doesn't seem like you have a weapon that can be enhanced.	Извини, но, похоже, у тебя нет оружия, которое можно усилить.
+How did this happen?	Как так получилось?
+Instructor Ur has a lot of training missions doesn't he?	У инструктора Ur много тренировочных миссий, правда?
+There's only one more stage.	Остался ещё один этап.
+Reach the final stage of training.	Дойди до последнего этапа тренировки.
+Okay, this is the last step.	Ладно, это последний шаг.
+I will make your weapon even more enhanced.	Я усилю твоё оружие ещё больше.
+The card added from the previous step will be doubled.	Карта, добавленная на предыдущем шаге, будет удвоена.
+And if you have a healing weapon it will increase it's healing efficiency.	А если у тебя лечебное оружие, его эффективность лечения возрастёт.
+Ok what weapon did you have now?	Ладно, какое у тебя сейчас оружие?
+Doubling the strength of your bonus stat.	Удваиваю силу твоего бонуса.
+Hey, you think I'm joking?	Эй, думаешь, я шучу?
+Do you have the weapons or not?	У тебя есть оружие или нет?
+How do you like your enhanced weapon?	Как тебе усиленное оружие?
+Hopefully it has helped you.	Надеюсь, оно тебе помогло.
+I've given you the peak of your weapon's efficiency.	Я довёл твоё оружие до вершины эффективности.
+Weapons aren't the only things that need strength, though, don't you agree?	Но сила нужна не только оружию, согласись?
+Come on admit it.	Ну же, признай.
+Thorn gave inspiration and I intend on providing strong equipment, that's how to live life.	Thorn вдохновил, а я собираюсь давать крепкое снаряжение — вот как надо жить.
+Please select the variable you want to modify.	Пожалуйста, выбери переменную, которую хочешь изменить.
+para_suv01	para_suv01
+para_suv02	para_suv02
+Enter the modified value	Введи изменённое значение
+......meow wee.	......мяу-ви.
+It is a Goods Storage Cabinet.	Это Шкаф для товаров.
+A message is written on a piece of paper.	На бумажке написано сообщение.
++ Cabinet is exclusively +	+ Шкаф только +
++ for the Eden group +	+ для Eden group +
+If you want to use this	Если хочешь пользоваться
+cabinet please check	этим шкафом, проверь
+the following:	следующее:
+1.Are you a member	1.Ты член
+   of Eden group?	   Eden group?
+2.Have you learned	2.Выучил ли ты
+   enough basic skills?	   достаточно базовых умений?
+3.Cabinet fee is	 3.Плата за шкаф —
+  ^4d4dff500 zeny^000000!	  ^4d4dff500 zeny^000000!
+You need to insert zeny to use the cabinet.	Чтобы пользоваться шкафом, нужно вбросить zeny.
+Cost : 500 Zeny 	Стоимость: 500 Zeny
+Would you like to use it?	Хочешь воспользоваться?
+Use the Cabinet.	Воспользоваться шкафом.
+The cabinet is not working for me.	Шкаф для меня не работает.
+Maybe I am not yet qualified to use Cabinet.	Может, я ещё не имею права пользоваться шкафом.
+I don't have enough zeny.	У меня не хватает zeny.
+I need at least 500 zeny to use the Cabinet.	Чтобы воспользоваться шкафом, мне нужно как минимум 500 zeny.
+I will use it next time.	Воспользуюсь в следующий раз.
+I need an Eden Group Mark to use this Cabinet.	Чтобы пользоваться этим шкафом, мне нужен Eden Group Mark.
+You seem to be overweight with items. Go put some stuff away then come back.	Похоже, у тебя слишком большой вес. Иди сложи что-нибудь, потом возвращайся.
+You have too many items on you. Go put some stuff away then come back.	У тебя слишком много предметов. Иди сложи что-нибудь, потом возвращайся.
+Well~ We gotta go challenge the experts right?	Ну~ Нам же нужно бросить вызов знатокам, да?
+Let's start off by finding the ^006400Siege Expert^000000!	Начнём с поиска ^006400Знатока осад^000000!
+You've passed the ^006400Siege Expert^000000's test! Congrats!	Ты сдал экзамен ^006400Знатока осад^000000! Поздравляю!
+Now, go find the ^006400Party Recruiting Expert^000000!	А теперь найди ^006400Знатока поиска групп^000000!
+Oh! You've passed the ^006400Party Recruiting Expert^000000's test! Congrats!	О! Ты сдал экзамен ^006400Знатока поиска групп^000000! Поздравляю!
+Now, go find the ^006400Battleground Expert^000000!	А теперь найди ^006400Знатока полей сражений^000000!
+Yay! You passed the test from the ^006400Battleground Expert^000000! Congrats!	Ура! Ты сдал экзамен ^006400Знатока полей сражений^000000! Поздравляю!
+Next, go and find the ^006400Memorial Dungeon Expert^000000!	Дальше найди ^006400Знатока подземелий-воспоминаний^000000!
+You passed the test from ^006400Memorial Dungeon Expert^000000! That's great!	Ты сдал экзамен ^006400Знатока подземелий-воспоминаний^000000! Отлично!
+Try finding the ^006400Map Expert^000000!	Попробуй найти ^006400Знатока карт^000000!
+You passed ^006400Map Expert^000000's test! Congrats!	Ты сдал экзамен ^006400Знатока карт^000000! Поздравляю!
+I'm so glad that you were to pass all the Experts' tests! You're better than I expected!!	Я так рада, что ты сдал экзамены всех знатоков! Ты лучше, чем я ожидала!!
+Thank you so much for your hard work. As promised, here is a small little reward for you.	Большое спасибо за старания. Как и обещала, вот небольшая награда для тебя.
+I think it'll be useful to you during your adventures. I wish you luck on your future adventures~	Думаю, она пригодится тебе в приключениях. Желаю удачи в будущих приключениях~
+Thank you so much for your hard work.	Большое спасибо за старания.
+I hope that your future adventures are filled with good luck.	Надеюсь, твои будущие приключения будут полны удачи.
+Hmm, I wonder if there is any adventurer that is smart enough to challenge our Experts...	Хм, интересно, есть ли искатель приключений, достаточно умный, чтобы бросить вызов нашим знатокам...
+Hey you! You look like an adventurer... Though you look a little dull...	Эй, ты! Ты похож на искателя приключений... Хотя вид у тебя немного туповатый...
+What'd you say? I'm smart!	Что ты сказала? Я умный!
+Yeah... I'm dull.	Да... я туповатый.
+Serious? Though I don't know if I can believe that. Look at the expert who is in front of me! He took up only one area of study for 16 years and now he is as dignified as can be!	Серьёзно? Хотя не знаю, можно ли в это поверить. Посмотри на знатока передо мной! Он 16 лет изучал только одну область, и теперь он само достоинство!
+Well, if you manage to pass all their tests then I will believe in your abilities.	Что ж, если сдашь все их экзамены, я поверю в твои способности.
+And I will apologize for calling you dull. How about it, Dull Expert?! Do you want to challenge them?	И извинюсь, что назвала тебя туповатым. Ну как, Знаток тупости?! Бросишь им вызов?
+Ch... Challenge!!	Вы... Вызов!!
+Um... I think I'll just give up now...	Э-э... Думаю, я просто сдамся...
+You're braver than you look. You can't go back now that you've decided to challenge!	Ты смелее, чем выглядишь. Решив бросить вызов, ты уже не можешь отступить!
+Okay~ Start by talking to the ^006400Siege Expert^000000 who's right there in front.	Ладно~ Начни с разговора со ^006400Знатоком осад^000000, который стоит прямо впереди.
+Well, don't get discouraged... If you change your mind and want to do the challenge, come find me.	Что ж, не падай духом... Если передумаешь и захочешь бросить вызов, найди меня.
+Since you've come again, I assume you're curious about ^006400Siege^000000?	Раз ты пришёл снова, думаю, тебя интересует ^006400Осада^000000?
+Now that you've gone through all of this with an expert, isn't it easy to understand? If you want to go over anything, just come talk to me.	Теперь, когда ты прошёл всё это со знатоком, разве не легко понять? Если хочешь что-то повторить, просто поговори со мной.
+If you want to go over anything, just come talk to me.	Если хочешь что-то повторить, просто поговори со мной.
+I am someone who has studied War of Emperium for 16 years! So that makes me an expert! Since you came to find me, I assume you want to learn more about ^006400Siege^000000.	Я 16 лет изучал War of Emperium! Так что я знаток! Раз ты пришёл ко мне, думаю, хочешь больше узнать об ^006400Осаде^000000.
+You have great desire and enthusiasm. As the Expert of ^006400Siege^000000, you have motivated me! All the other Experts are waiting for you! Go get'em!	У тебя большое желание и рвение. Как Знатока ^006400Осад^000000, ты меня вдохновил! Все остальные знатоки тебя ждут! Вперёд!
+If I told you that there was a great prize for being able to pass all the Experts' tests~ would you go for the challenge?	Если бы я сказал, что за сдачу экзаменов всех знатоков есть отличный приз~ ты бы бросил вызов?
+As the first Expert, I can teach you about ^006400Siege^000000. How about it? Did you wanna learn about ^006400Siege^000000s?	Как первый знаток, я могу рассказать тебе об ^006400Осаде^000000. Ну как? Хочешь узнать об ^006400Осадах^000000?
+Challenge me!	Бросаю тебе вызов!
+Listen Again	Послушать ещё раз
+A Siege is done in order to take over a [].	Осаду проводят, чтобы захватить [].
+It's a war that happens between a [] and another [].	Это война между [] и другой [].
+Castle, User, Guild	Замок, Пользователь, Гильдия
+Castle, Guild, Guild	Замок, Гильдия, Гильдия
+Town, Guild, Guild	Город, Гильдия, Гильдия
+Town, User, User	Город, Пользователь, Пользователь
+What is the wrong Siege time?	Какое время осады неправильное?
+WoE 1 Tues 9-11	WoE 1 Вт 9-11
+WoE 1 Sat 4-6	WoE 1 Сб 4-6
+WoE 1 Thurs 8-10	WoE 1 Чт 8-10
+Industrial Development	Промышленное развитие
+There are 2 types of Siege.	Есть 2 типа осады.
+There is the normal War of Emperium	Есть обычная War of Emperium,
+and then there is [].	а ещё есть [].
+War of Emperium MO	War of Emperium MO
+War of Emperium NE	War of Emperium NE
+War of Emperium SK	War of Emperium SK
+War of Emperium SE	War of Emperium SE
+As the guild that owns a castle, you must protect the [].	Как гильдия, владеющая замком, ты должен защищать [].
+Emperial	Emperial
+Emperiom	Emperiom
+Imperial	Imperial
+Access to Guild Dungeon	Доступ в Подземелье гильдии
+Getting Weapons everyday at midnight.	Каждый день в полночь получать оружие.
+Access to Guild Field	Доступ на Поле гильдии
+Treasure Box daily at midnight	Сундук с сокровищами каждый день в полночь
+How many hours does a siege last?	Сколько часов длится осада?
+1 Hour	1 час
+2 Hours	2 часа
+3 Hours	3 часа
+4 Hours	4 часа
+Industry Development	Развитие промышленности
+Wow! You got all 3 questions correct! So, you feel pretty good about ^006400Siege^000000s? Right?	Ого! Ты правильно ответил на все 3 вопроса! Так теперь чувствуешь себя уверенно насчёт ^006400Осад^000000? Да?
+If you ever want to learn about ^006400Siege^000000, come find me.	Если когда-нибудь захочешь узнать об ^006400Осаде^000000, найди меня.
+Now, go and find the ^0000FFParty Recruiting Expert^000000. He's waiting for you.	А теперь иди найди ^0000FFЗнатока поиска групп^000000. Он тебя ждёт.
+But when I look at you I know you have potential. Did you want to try to tackle it again?	Но, глядя на тебя, я знаю, что у тебя есть потенциал. Хочешь попробовать ещё раз?
+Bah! You're no fun... you give up too easy! If you change your mind, come find me.	Ба! С тобой неинтересно... ты слишком легко сдаёшься! Если передумаешь, найди меня.
+Are you giving up? If you change your mind, come find me.	Сдаёшься? Если передумаешь, найди меня.
+If you want to learn something from me, go meet ^006400Tutorial Goal^000000 first.	Если хочешь чему-то у меня научиться, сначала встреться с ^006400Tutorial Goal^000000.
+A ^006400Siege^000000 is a ^0000FFGuild vs. Guild^000000 war in hope to occupy a castle!	^006400Осада^000000 — это война ^0000FFГильдия против Гильдии^000000 за захват замка!
+There are 2 different types of ^006400Siege^000000.	Есть 2 разных типа ^006400Осады^000000.
+There is the standard ^006400War of Emperium^000000 and one that is slightly different which is known as ^006400War of Emperium 2^000000.	Есть стандартная ^006400War of Emperium^000000 и немного другая, известная как ^006400War of Emperium 2^000000.
+So during this time, there are two sides of the war.	Так что в это время в войне две стороны.
+The ^0000FFGuild That Owns a Castle^000000 tries to protect the ^006400Emperium^000000 and the ^0000FFGuild That Attacks a Castle^000000 tries to break the ^006400Emperium^000000.	^0000FFГильдия, владеющая замком^000000, пытается защитить ^006400Emperium^000000, а ^0000FFГильдия, атакующая замок^000000, пытается разбить ^006400Emperium^000000.
+You can find ^006400Siege^000000 times on our website.	Время ^006400Осады^000000 можно найти на нашем сайте.
+And guilds that win also get a special something-something.	А гильдии-победительницы получают ещё кое-что особенное.
+Guilds that win during the Siege	Гильдии, победившие в осаде,
+get access to a ^006400Guild Dungeon^000000	получают доступ в ^006400Подземелье гильдии^000000,
+and the Guild Master gets to open ^006400Treasure Box^000000es at ^0000FFMidnight each day^000000.	а мастер гильдии может открывать ^006400Сундуки с сокровищами^000000 ^0000FFкаждый день в полночь^000000.
+Isn't that a great benefit?	Разве не отличное преимущество?
+Another thing you have to do when you win a castle is called ^006400Commerce Development^000000. The more you do it, the better the benefits.	Ещё одно, что нужно делать, когда завоюешь замок, — это ^006400Развитие торговли^000000. Чем больше его делаешь, тем лучше преимущества.
+Since you've come and found me, it seems you're curious about ^006400Party Recruiting^000000?	Раз ты пришёл ко мне, похоже, тебя интересует ^006400Поиск групп^000000?
+This expert's explanation was pretty great, huh? If you need a refresher, come find me again.	Объяснения этого знатока были довольно отличные, а? Если нужно освежить, найди меня снова.
+Well, if you have any questions, come find me.	Что ж, если есть вопросы, найди меня.
+I am the ^006400Party Recruiting^000000 expert because I did research about Party Recruting for 16 years! It seems that the ^006400Siege Expert^000000 sent you my way since you passed his tests, hmm?	Я знаток ^006400Поиска групп^000000, потому что 16 лет исследовал поиск групп! Похоже, ^006400Знаток осад^000000 прислал тебя ко мне, потому что ты сдал его экзамен, хм?
+You may have already heard but if you pass all the Experts' quizzes, you'll get an awesome prize!	Ты, возможно, уже слышал, но если сдашь викторины всех знатоков, получишь отличный приз!
+As the 2nd expert, I'll tell you all about ^006400Party Recruiting^000000! How about it?	Как второй знаток, я расскажу тебе всё о ^006400Поиске групп^000000! Ну как?
+Guild, Guildmate	Гильдия, Член гильдии
+Paris, Party Members	Paris, Члены группы
+The window that is used to help users look and search for a party is called a [].	Окно, которое помогает пользователям искать группу, называется [].
+Party List	Список групп
+Party Wanted List	Список разыскиваемых групп
+Party Recruiting List	Список поиска групп
+Costume Party List	Список костюмированных групп
+Which of the choices are not listed as a choice to pick when making a party recruit notice?	Что из перечисленного не является вариантом выбора при создании объявления о наборе в группу?
+LEVEL	LEVEL
+JOB	JOB
+There are 2 types of Party Recruiting.	Есть 2 типа поиска групп.
+Registering Party Recruiting is one	Первый — регистрация набора в группу,
+and the 2nd one is [].	а второй — [].
+Search for Parties that are Recruiting	Поиск групп, которые набирают
+Parties that are starting to hunt	Группы, которые начинают охоту
+Party Recruit and Item Distribution	Набор в группу и распределение предметов
+Party Stuff	Групповые штуки
+In order to start Party Recruiting, you have to click the [] button which is located in the info section of the upper left hand side.	Чтобы начать набор в группу, нужно нажать кнопку [] в информационной панели вверху слева.
+guild	guild
+booking	booking
+skill	skill
+If you want to know more about commands for Party Recruiting, you have to press the [] button on the Party Recruting List window.	Если хочешь узнать больше о командах поиска групп, нажми кнопку [] в окне Списка поиска групп.
+Basic Information	Basic Information
+Help	Help
+Confirm	Confirm
+For Party Recruiting, in order to make the	Чтобы при поиске групп
+Party Recruiting Window pop up,	появилось окно поиска групп,
+You type in this command [].	введи команду [].
+/Party Collection Window	/Party Collection Window
+/Party Collection	/Party Collection
+/Party Recruitment Window	/Party Recruitment Window
+/Party Recruitment	/Party Recruitment
+When recruiting for a party, you can set 3 parameters. Those 3 are	При наборе в группу можно задать 3 параметра. Вот они:
+LEVEL, JOB, and [].	LEVEL, JOB и [].
+OPTION	OPTION
+Parry, Party Members	Parry, Члены группы
+Guild, Guild Members	Гильдия, Члены гильдии
+Nice! You got all 3 correct! Now do you feel more confident about ^006400Party Recruiting^000000?	Отлично! Все 3 правильные! Теперь чувствуешь себя увереннее насчёт ^006400Поиска групп^000000?
+If you ever want to hear more about ^006400Party Recruiting^000000, come find me anytime.	Если захочешь ещё послушать о ^006400Поиске групп^000000, найди меня в любое время.
+Well, off you go to the ^0000FFBattleground Expert^000000! He is probably waiting for you.	Что ж, отправляйся к ^0000FFЗнатоку полей сражений^000000! Он, наверное, тебя ждёт.
+But if you want to retake the quiz! Go for it! I think you have potential! Wanna take the quiz again?	Но если хочешь пересдать викторину — вперёд! Думаю, у тебя есть потенциал! Хочешь пройти викторину ещё раз?
+Don't give up! You can do it! If you change your mind, come talk to me again!	Не сдавайся! Ты сможешь! Если передумаешь, поговори со мной снова!
+You're gonna give up without even listening to me? If you change your mind, come talk to me again!	Сдаёшься, даже не выслушав меня? Если передумаешь, поговори со мной снова!
+If you want to learn something from me, talk to the ^006400Siege Master^000000 first.	Если хочешь чему-то у меня научиться, сначала поговори с ^006400Siege Master^000000.
+^006400Party Recruiting^000000 is pretty self explanatory. It helps people find party members and it helps people find parties.	^006400Поиск групп^000000 говорит сам за себя. Он помогает людям находить членов группы, а людям — находить группы.
+There are 2 parts to Party Recruiting.	Поиск групп состоит из 2 частей.
+1st step is ^0000FFRegistering Party Recruiting^000000,	1-й шаг — ^0000FFРегистрация набора в группу^000000,
+and the 2nd step is ^0000FFParty Search^000000.	а 2-й шаг — ^0000FFПоиск группы^000000.
+In order to look up Party Recruiting, in the info window on the upper left, click the button that says ^006400booking^000000. Then the ^006400Party Recruiting List^000000 will come up.	Чтобы посмотреть наборы в группы, в окне информации вверху слева нажми кнопку ^006400booking^000000. Появится ^006400Список поиска групп^000000.
+^006400Party Recruiting List^000000 window shows you the parties that are looking for members that was listed by other users. You can search through it.	Окно ^006400Список поиска групп^000000 показывает группы, ищущие членов, размещённые другими пользователями. Их можно просматривать.
+In the case that you don't want to join a party, but you want to recruit for one, type in the ^0000FF/Party Recruit^000000 command then in the ^006400Party Recruiting^000000 window, you can do some recruiting!	Если не хочешь вступать в группу, а хочешь сам набирать, введи команду ^0000FF/Party Recruit^000000, и в окне ^006400Поиск групп^000000 можно вести набор!
+Once you register your party recruit notice in the ^006400Party Recruiting^000000 window, the users can search out your ^006400Party Recruiting List^000000	Как только зарегистрируешь объявление о наборе в окне ^006400Поиск групп^000000, пользователи смогут найти тебя в ^006400Списке поиска групп^000000
+In the ^006400Party Recruiting List^000000 and	В ^006400Списке поиска групп^000000 и
+^006400Party Recruiting^000000 you can put in basic information of what you're going to be doing, or what you're looking for like 	^006400Поиске групп^000000 можно указать основную информацию о том, чем будешь заниматься или кого ищешь, например
+^006400LEVEL^000000, ^006400MAP^000000, ^006400JOB^000000.	^006400LEVEL^000000, ^006400MAP^000000, ^006400JOB^000000.
+Then the users can search using those parameters and utilizing the ^006400Party Recruitment^000000 system.	Тогда пользователи смогут искать по этим параметрам, используя систему ^006400Набора в группы^000000.
+If you want to learn more commands about ^006400Party Recruiting^000000, click on the ^006400Help^000000 button on the bottom right of the ^006400Party Recruiting list^000000.	Чтобы узнать больше команд ^006400Поиска групп^000000, нажми кнопку ^006400Help^000000 внизу справа в ^006400Списке поиска групп^000000.
+Seeing that you sought me out, I guess you want to learn about ^006400Battleground^000000s, eh?	Раз ты меня искал, думаю, хочешь узнать о ^006400Полях сражений^000000, а?
+There's nothing better than hearing it straight from the expert! If you want to go over it again, just talk to me.	Нет ничего лучше, чем услышать всё от знатока! Если хочешь повторить, просто поговори со мной.
+If you want to go over anything, let me know.	Если хочешь что-то повторить, скажи мне.
+For 16 years, I experienced the intense heat of battle on the ^006400Battleground^000000s... I am the ^006400Battleground^000000 Expert!	16 лет я испытывал жар битвы на ^006400Полях сражений^000000... Я Знаток ^006400Полей сражений^000000!
+It seems that the ^006400Party Recruiting Expert^000000 sent you to me since you passed his quiz.	Похоже, ^006400Знаток поиска групп^000000 прислал тебя ко мне, потому что ты сдал его викторину.
+You may already know but if you get pass all the quizzes from the Experts, you'll get a prize!	Ты, возможно, уже знаешь, но если сдашь все викторины знатоков, получишь приз!
+I will tell you about the ^006400Battleground^000000s! I will tell you everything I know! How about it? Wanna hear about it?	Я расскажу тебе о ^006400Полях сражений^000000! Расскажу всё, что знаю! Ну как? Хочешь послушать?
+For starters, you have to pick either the side of [] Camp or [] Camp in order to participate in Battleground.	Для начала, чтобы участвовать в Поле сражения, нужно выбрать сторону Лагеря [] или Лагеря [].
+Guillaume, Tierra	Guillaume, Tierra
+Rachel, KVM	Rachel, KVM
+Guillaume, Croix	Guillaume, Croix
+Maroll, KVM	Maroll, KVM
+[] can do either 10vs10 and you have to attack the crystals of the opposing team while protecting yours.	В [] можно играть 10 на 10, атакуя кристаллы команды противника и защищая свои.
+When you complete a battle, you may get a reward! From a KVM battle, you get [].	Завершив бой, можно получить награду! За бой в KVM получаешь [].
+For [], it's 10vs10. You also need to attack the enemies supply depot while protecting your own.	В [] игра 10 на 10. Также нужно атаковать склад снабжения врага и защищать свой.

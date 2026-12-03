@@ -103257,3 +103257,303 @@ I need 20 Iron Ore, and 10 Iron.	Мені потрібно 20 Iron Ore і 10 Iron.
 Bring 20 Used Iron Plate.	Принеси 20 Used Iron Plate.
 It shouldn't be hard to get these can you bring them right away?	Дістати це має бути нескладно, принесеш одразу?
 I appreciate it.	Я вдячний.
+So take your time and I'll be waiting.	Тож не поспішай, я чекатиму.
+Guess you're too busy to help me.	Схоже, ти надто зайнятий, щоб мені допомогти.
+You've brought me the best quality materials.	Ти приніс мені матеріали найвищої якості.
+I can always use more Iron materials.	Залізні матеріали мені завжди знадобляться.
+Instead of a normal reward I'll give you an advanced equipment.	Замість звичайної нагороди дам тобі покращене спорядження.
+If at any time you think you have equipment that you need to strengthen come by me again.	Якщо колись вирішиш, що спорядження треба посилити, приходь до мене знову.
+I'm pretty sure that it isn't that difficult to do.	Певен, це не так уже й складно.
+Now, that's it.	Ось і все.
+That's enough for today.	На сьогодні досить.
+For now, ask me to strengthen your equipment and I'll do it for you.	Поки що попроси мене посилити спорядження, і я зроблю це для тебе.
+If you have one of these bring them to me.	Якщо маєш щось із цього, принеси мені.
+Eden Group Manteau II, Eden Group Armor IV, Eden Group Boots IV.	Eden Group Manteau II, Eden Group Armor IV, Eden Group Boots IV.
+You have to wait for some time first.	Спершу треба трохи зачекати.
+Uh-huh...	Ага...
+What are we going to... oh don't worry.	Що ми будемо... о, не хвилюйся.
+Come to me later.	Приходь до мене пізніше.
+I'm not permitted to do this by Instructor Ur.	Інструктор Ur не дозволяє мені цього робити.
+Don't mess with me.	Не жартуй зі мною.
+Okay, I'll give you equipment.	Гаразд, я дам тобі спорядження.
+I'll give you good armor and equipment that you'll be proud of.	Я дам тобі гарну броню й спорядження, якими ти пишатимешся.
+So now, ^4d4dffmake sure that you have enough free inventory space.^000000	Тож тепер ^4d4dffпереконайся, що в інвентарі досить вільного місця.^000000
+Let me organize my inventory.	Дай-но наведу лад в інвентарі.
+I have free space.	У мене є вільне місце.
+Free up your inventory so that you can get the weapons, boots, and all the other equipment.	Звільни інвентар, щоб отримати зброю, черевики й усе інше спорядження.
+Hmm, you are eligible to receive equipment.	Хм, ти маєш право отримати спорядження.
+Yeah I understand that.	Так, я це розумію.
+Hmm something went wrong though. I'm not sure what...	Хм, але щось пішло не так. Не певен, що саме...
+Here's your equipment.	Ось твоє спорядження.
+I'll also give you the other gear that comes along with this set.	Я також дам тобі інше спорядження, що йде в комплекті.
+You can strengthen the equipment that I gave you.	Спорядження, яке я тобі дав, можна посилити.
+Weapons Expert BK is at Eden Group Headquarters and he can do that for you.	Знавець зброї BK у штабі Eden Group може зробити це для тебе.
+So go to him and he can make your equipment stronger.	Тож іди до нього, і він зробить твоє спорядження сильнішим.
+Have you gotten your gear yet?	Ти вже отримав спорядження?
+I can give you the gear but I can't strengthen it for you.	Я можу дати спорядження, але посилити його не можу.
+Your armor can be strengthened by someone else.	Твою броню може посилити хтось інший.
+I wish I could but I can't.	Хотів би, але не можу.
+Choose a weapon.	Вибери зброю.
+Choose from the following.	Вибери з таких.
+[Toren]	[Toren]
+Remember the stats that are enhanced will be random.	Пам'ятай, що посилені характеристики будуть випадковими.
+You sure you want me to enhance this?	Ти певен, що хочеш, щоб я це посилив?
+Yes, enhance it.	Так, посиль.
+You sure you don't want to enhance it?	Ти певен, що не хочеш посилювати?
+It's your choice.	Вибір за тобою.
+Let's begin the enhancement.	Почнімо посилення.
+Ok, seems that the enhancement went well.	Гаразд, схоже, посилення вдалося.
+If you don't like the result then you can come back again tomorrow.	Якщо результат не подобається, можеш прийти знову завтра.
+I don't think you have it with you.	Гадаю, в тебе його з собою немає.
+No way?!	Не може бути?!
+Enhancing weapons.	Посилення зброї.
+Are you asking me what I know?	Ти питаєш, що я знаю?
+Ah, you're here to enhance your gear.	А, ти прийшов посилити спорядження.
+Okay, shall we?	Гаразд, почнімо?
+You have to have the equipment first in order for me to do anything.	Щоб я щось зробив, спершу треба мати спорядження.
+Didn't you get anything from Thorn yet?	Ти ще нічого не отримав від Thorn?
+I don't have permission from Instructor Ur.	Інструктор Ur мені цього не дозволив.
+You have to finish your training.	Тобі треба завершити тренування.
+Once you do that I can help you.	Щойно завершиш, я зможу допомогти.
+Until then I won't talk to you.	А доти я з тобою не розмовлятиму.
+Okay, what weapon do you want to enhance?	Гаразд, яку зброю хочеш посилити?
+Ok for the first reinforcement.	Гаразд, перше посилення.
+ATK + 3% or MATK + 3%?	ATK + 3% чи MATK + 3%?
+I'll give you the option to grant this effect on the selected gear.	Я дам тобі вибрати, який ефект надати вибраному спорядженню.
+You can't change your mind after so choose wisely.	Потім передумати не вийде, тож вибирай мудро.
+ATK +3%	ATK +3%
+MATK +3%	MATK +3%
+Would you look at that. Your weapon will now be stronger.	Ти тільки поглянь. Тепер твоя зброя сильніша.
+Are you kidding me?	Ти жартуєш?
+You don't seem to have that weapon in your possession.	Схоже, такої зброї в тебе немає.
+Hmm, I'm not sure you're ready.	Хм, не певен, що ти готовий.
+All 3 steps of Instructor Ur's missions have to be completed first.	Спершу треба виконати всі 3 етапи місій інструктора Ur.
+You get what I'm saying?	Розумієш, про що я?
+Finish the third mission from Instructor Ur.	Виконай третю місію від інструктора Ur.
+Good. So you previously received an addition to Atk or Matk.	Добре. Отже, раніше ти отримав надбавку до Atk чи Matk.
+For this option you can choose from Brute, Plant, Fish, Dragon, Increased Heal.	Тут можна вибрати Brute, Plant, Fish, Dragon чи посилене лікування.
+Once you've chosen you can't change your mind again.	Вибравши, передумати вже не зможеш.
+But your weapon will increase damage to the type of enhancement you pick.	Але твоя зброя завдаватиме більше шкоди тому типу, який ти вибереш.
+Basically I will add a random monster card with the property type that you choose.	Загалом я додам випадкову карту монстра з вибраним типом.
+Brute Type	Тип Brute
+Plant Type	Тип Plant
+Insect Type	Тип Insect
+Fish Type	Тип Fish
+Dragon Type	Тип Dragon
+Increased Heal	Посилене лікування
+Good. Your weapon will now increase Heal effectiveness.	Добре. Тепер твоя зброя посилює ефективність лікування.
+Sorry, but it doesn't seem like you have a weapon that can be enhanced.	Вибач, але, схоже, у тебе немає зброї, яку можна посилити.
+How did this happen?	Як так сталося?
+Instructor Ur has a lot of training missions doesn't he?	В інструктора Ur багато тренувальних місій, правда?
+There's only one more stage.	Лишився ще один етап.
+Reach the final stage of training.	Дійди до останнього етапу тренування.
+Okay, this is the last step.	Гаразд, це останній крок.
+I will make your weapon even more enhanced.	Я посилю твою зброю ще більше.
+The card added from the previous step will be doubled.	Карту, додану на попередньому кроці, буде подвоєно.
+And if you have a healing weapon it will increase it's healing efficiency.	А якщо в тебе лікувальна зброя, її ефективність лікування зросте.
+Ok what weapon did you have now?	Гаразд, яка в тебе зараз зброя?
+Doubling the strength of your bonus stat.	Подвоюю силу твого бонусу.
+Hey, you think I'm joking?	Гей, думаєш, я жартую?
+Do you have the weapons or not?	У тебе є зброя чи ні?
+How do you like your enhanced weapon?	Як тобі посилена зброя?
+Hopefully it has helped you.	Сподіваюся, вона тобі допомогла.
+I've given you the peak of your weapon's efficiency.	Я довів твою зброю до вершини ефективності.
+Weapons aren't the only things that need strength, though, don't you agree?	Але сила потрібна не лише зброї, погодься?
+Come on admit it.	Ну ж бо, визнай.
+Thorn gave inspiration and I intend on providing strong equipment, that's how to live life.	Thorn надихнув, а я збираюся давати міцне спорядження — ось як треба жити.
+Please select the variable you want to modify.	Будь ласка, вибери змінну, яку хочеш змінити.
+para_suv01	para_suv01
+para_suv02	para_suv02
+Enter the modified value	Введи змінене значення
+......meow wee.	......няв-ві.
+It is a Goods Storage Cabinet.	Це Шафа для товарів.
+A message is written on a piece of paper.	На папірці написано повідомлення.
++ Cabinet is exclusively +	+ Шафа лише +
++ for the Eden group +	+ для Eden group +
+If you want to use this	Якщо хочеш користуватися
+cabinet please check	цією шафою, перевір
+the following:	таке:
+1.Are you a member	1.Чи ти член
+   of Eden group?	   Eden group?
+2.Have you learned	2.Чи вивчив ти
+   enough basic skills?	   досить базових умінь?
+3.Cabinet fee is	3.Плата за шафу —
+  ^4d4dff500 zeny^000000!	  ^4d4dff500 zeny^000000!
+You need to insert zeny to use the cabinet.	Щоб користуватися шафою, треба вкинути zeny.
+Cost : 500 Zeny 	Вартість: 500 Zeny 
+Would you like to use it?	Хочеш скористатися?
+Use the Cabinet.	Скористатися шафою.
+The cabinet is not working for me.	Шафа для мене не працює.
+Maybe I am not yet qualified to use Cabinet.	Може, я ще не маю права користуватися шафою.
+I don't have enough zeny.	У мене не вистачає zeny.
+I need at least 500 zeny to use the Cabinet.	Щоб скористатися шафою, мені потрібно щонайменше 500 zeny.
+I will use it next time.	Скористаюся наступного разу.
+I need an Eden Group Mark to use this Cabinet.	Щоб користуватися цією шафою, мені потрібен Eden Group Mark.
+You seem to be overweight with items. Go put some stuff away then come back.	Схоже, у тебе забагато ваги. Іди склади щось, тоді повертайся.
+You have too many items on you. Go put some stuff away then come back.	У тебе забагато предметів. Іди склади щось, тоді повертайся.
+Well~ We gotta go challenge the experts right?	Ну~ Нам же треба кинути виклик знавцям, так?
+Let's start off by finding the ^006400Siege Expert^000000!	Почнімо з пошуку ^006400Знавця облог^000000!
+You've passed the ^006400Siege Expert^000000's test! Congrats!	Ти склав іспит ^006400Знавця облог^000000! Вітаю!
+Now, go find the ^006400Party Recruiting Expert^000000!	А тепер знайди ^006400Знавця пошуку груп^000000!
+Oh! You've passed the ^006400Party Recruiting Expert^000000's test! Congrats!	О! Ти склав іспит ^006400Знавця пошуку груп^000000! Вітаю!
+Now, go find the ^006400Battleground Expert^000000!	А тепер знайди ^006400Знавця полів битв^000000!
+Yay! You passed the test from the ^006400Battleground Expert^000000! Congrats!	Ура! Ти склав іспит ^006400Знавця полів битв^000000! Вітаю!
+Next, go and find the ^006400Memorial Dungeon Expert^000000!	Далі знайди ^006400Знавця підземель-спогадів^000000!
+You passed the test from ^006400Memorial Dungeon Expert^000000! That's great!	Ти склав іспит ^006400Знавця підземель-спогадів^000000! Чудово!
+Try finding the ^006400Map Expert^000000!	Спробуй знайти ^006400Знавця карт^000000!
+You passed ^006400Map Expert^000000's test! Congrats!	Ти склав іспит ^006400Знавця карт^000000! Вітаю!
+I'm so glad that you were to pass all the Experts' tests! You're better than I expected!!	Я така рада, що ти склав іспити всіх знавців! Ти кращий, ніж я очікувала!!
+Thank you so much for your hard work. As promised, here is a small little reward for you.	Щиро дякую за старання. Як і обіцяла, ось невеличка нагорода для тебе.
+I think it'll be useful to you during your adventures. I wish you luck on your future adventures~	Гадаю, вона знадобиться тобі в пригодах. Бажаю удачі в майбутніх пригодах~
+Thank you so much for your hard work.	Щиро дякую за старання.
+I hope that your future adventures are filled with good luck.	Сподіваюся, твої майбутні пригоди будуть сповнені удачі.
+Hmm, I wonder if there is any adventurer that is smart enough to challenge our Experts...	Хм, цікаво, чи є шукач пригод, досить розумний, щоб кинути виклик нашим знавцям...
+Hey you! You look like an adventurer... Though you look a little dull...	Агов, ти! Ти схожий на шукача пригод... Хоча вигляд у тебе трохи тупуватий...
+What'd you say? I'm smart!	Що ти сказала? Я розумний!
+Yeah... I'm dull.	Так... я тупуватий.
+Serious? Though I don't know if I can believe that. Look at the expert who is in front of me! He took up only one area of study for 16 years and now he is as dignified as can be!	Серйозно? Хоча не знаю, чи можна в це повірити. Поглянь на знавця переді мною! Він 16 років вивчав лише одну галузь, і тепер він сама гідність!
+Well, if you manage to pass all their tests then I will believe in your abilities.	Що ж, якщо складеш усі їхні іспити, я повірю в твої здібності.
+And I will apologize for calling you dull. How about it, Dull Expert?! Do you want to challenge them?	І вибачуся, що назвала тебе тупуватим. Ну як, Знавцю тупості?! Кинеш їм виклик?
+Ch... Challenge!!	Ви... Виклик!!
+Um... I think I'll just give up now...	Е-е... Гадаю, я просто здамся...
+You're braver than you look. You can't go back now that you've decided to challenge!	Ти сміливіший, ніж виглядаєш. Вирішивши кинути виклик, ти вже не можеш відступити!
+Okay~ Start by talking to the ^006400Siege Expert^000000 who's right there in front.	Гаразд~ Почни з розмови зі ^006400Знавцем облог^000000, що стоїть просто попереду.
+Well, don't get discouraged... If you change your mind and want to do the challenge, come find me.	Що ж, не падай духом... Якщо передумаєш і захочеш кинути виклик, знайди мене.
+Since you've come again, I assume you're curious about ^006400Siege^000000?	Раз ти прийшов знову, гадаю, тебе цікавить ^006400Облога^000000?
+Now that you've gone through all of this with an expert, isn't it easy to understand? If you want to go over anything, just come talk to me.	Тепер, коли ти пройшов усе це зі знавцем, хіба не легко зрозуміти? Якщо хочеш щось повторити, просто поговори зі мною.
+If you want to go over anything, just come talk to me.	Якщо хочеш щось повторити, просто поговори зі мною.
+I am someone who has studied War of Emperium for 16 years! So that makes me an expert! Since you came to find me, I assume you want to learn more about ^006400Siege^000000.	Я 16 років вивчав War of Emperium! Тож я знавець! Раз ти прийшов до мене, гадаю, хочеш більше дізнатися про ^006400Облогу^000000.
+You have great desire and enthusiasm. As the Expert of ^006400Siege^000000, you have motivated me! All the other Experts are waiting for you! Go get'em!	У тебе велике бажання й запал. Як Знавця ^006400Облог^000000, ти мене надихнув! Усі інші знавці на тебе чекають! Уперед!
+If I told you that there was a great prize for being able to pass all the Experts' tests~ would you go for the challenge?	Якби я сказав, що за складання іспитів усіх знавців є чудовий приз~ ти б кинув виклик?
+As the first Expert, I can teach you about ^006400Siege^000000. How about it? Did you wanna learn about ^006400Siege^000000s?	Як перший знавець, я можу розповісти тобі про ^006400Облогу^000000. Ну як? Хочеш дізнатися про ^006400Облоги^000000?
+Challenge me!	Кидаю тобі виклик!
+Listen Again	Послухати ще раз
+A Siege is done in order to take over a [].	Облогу проводять, щоб захопити [].
+It's a war that happens between a [] and another [].	Це війна між [] та іншою [].
+Castle, User, Guild	Замок, Користувач, Гільдія
+Castle, Guild, Guild	Замок, Гільдія, Гільдія
+Town, Guild, Guild	Місто, Гільдія, Гільдія
+Town, User, User	Місто, Користувач, Користувач
+What is the wrong Siege time?	Який час облоги неправильний?
+WoE 1 Tues 9-11	WoE 1 Вт 9-11
+WoE 1 Sat 4-6	WoE 1 Сб 4-6
+WoE 1 Thurs 8-10	WoE 1 Чт 8-10
+Industrial Development	Промисловий розвиток
+There are 2 types of Siege.	Є 2 типи облоги.
+There is the normal War of Emperium	Є звичайна War of Emperium,
+and then there is [].	а ще є [].
+War of Emperium MO	War of Emperium MO
+War of Emperium NE	War of Emperium NE
+War of Emperium SK	War of Emperium SK
+War of Emperium SE	War of Emperium SE
+As the guild that owns a castle, you must protect the [].	Як гільдія, що володіє замком, ти маєш захищати [].
+Emperial	Emperial
+Emperiom	Emperiom
+Imperial	Imperial
+Access to Guild Dungeon	Доступ до Підземелля гільдії
+Getting Weapons everyday at midnight.	Щодня опівночі отримувати зброю.
+Access to Guild Field	Доступ до Поля гільдії
+Treasure Box daily at midnight	Скриня зі скарбами щодня опівночі
+How many hours does a siege last?	Скільки годин триває облога?
+1 Hour	1 година
+2 Hours	2 години
+3 Hours	3 години
+4 Hours	4 години
+Industry Development	Розвиток промисловості
+Wow! You got all 3 questions correct! So, you feel pretty good about ^006400Siege^000000s? Right?	Ого! Ти відповів правильно на всі 3 питання! То тепер почуваєшся впевнено щодо ^006400Облог^000000? Так?
+If you ever want to learn about ^006400Siege^000000, come find me.	Якщо колись захочеш дізнатися про ^006400Облогу^000000, знайди мене.
+Now, go and find the ^0000FFParty Recruiting Expert^000000. He's waiting for you.	А тепер іди знайди ^0000FFЗнавця пошуку груп^000000. Він на тебе чекає.
+But when I look at you I know you have potential. Did you want to try to tackle it again?	Але, дивлячись на тебе, я знаю, що в тебе є потенціал. Хочеш спробувати ще раз?
+Bah! You're no fun... you give up too easy! If you change your mind, come find me.	Ба! З тобою нецікаво... ти надто легко здаєшся! Якщо передумаєш, знайди мене.
+Are you giving up? If you change your mind, come find me.	Здаєшся? Якщо передумаєш, знайди мене.
+If you want to learn something from me, go meet ^006400Tutorial Goal^000000 first.	Якщо хочеш чогось від мене навчитися, спершу зустрінься з ^006400Tutorial Goal^000000.
+A ^006400Siege^000000 is a ^0000FFGuild vs. Guild^000000 war in hope to occupy a castle!	^006400Облога^000000 — це війна ^0000FFГільдія проти Гільдії^000000 за захоплення замку!
+There are 2 different types of ^006400Siege^000000.	Є 2 різні типи ^006400Облоги^000000.
+There is the standard ^006400War of Emperium^000000 and one that is slightly different which is known as ^006400War of Emperium 2^000000.	Є стандартна ^006400War of Emperium^000000 і трохи інша, відома як ^006400War of Emperium 2^000000.
+So during this time, there are two sides of the war.	Тож у цей час у війні дві сторони.
+The ^0000FFGuild That Owns a Castle^000000 tries to protect the ^006400Emperium^000000 and the ^0000FFGuild That Attacks a Castle^000000 tries to break the ^006400Emperium^000000.	^0000FFГільдія, що володіє замком^000000, намагається захистити ^006400Emperium^000000, а ^0000FFГільдія, що атакує замок^000000, намагається розбити ^006400Emperium^000000.
+You can find ^006400Siege^000000 times on our website.	Час ^006400Облоги^000000 можна знайти на нашому сайті.
+And guilds that win also get a special something-something.	А гільдії-переможниці отримують ще дещо особливе.
+Guilds that win during the Siege	Гільдії, що перемогли в облозі,
+get access to a ^006400Guild Dungeon^000000	отримують доступ до ^006400Підземелля гільдії^000000,
+and the Guild Master gets to open ^006400Treasure Box^000000es at ^0000FFMidnight each day^000000.	а майстер гільдії може відкривати ^006400Скрині зі скарбами^000000 ^0000FFщодня опівночі^000000.
+Isn't that a great benefit?	Хіба не чудова перевага?
+Another thing you have to do when you win a castle is called ^006400Commerce Development^000000. The more you do it, the better the benefits.	Ще одне, що треба робити, коли здобудеш замок, — це ^006400Розвиток торгівлі^000000. Що більше його робиш, то кращі переваги.
+Since you've come and found me, it seems you're curious about ^006400Party Recruiting^000000?	Раз ти прийшов до мене, схоже, тебе цікавить ^006400Пошук груп^000000?
+This expert's explanation was pretty great, huh? If you need a refresher, come find me again.	Пояснення цього знавця були досить чудові, га? Якщо треба освіжити, знайди мене знову.
+Well, if you have any questions, come find me.	Що ж, якщо маєш питання, знайди мене.
+I am the ^006400Party Recruiting^000000 expert because I did research about Party Recruting for 16 years! It seems that the ^006400Siege Expert^000000 sent you my way since you passed his tests, hmm?	Я знавець ^006400Пошуку груп^000000, бо 16 років досліджував пошук груп! Схоже, ^006400Знавець облог^000000 прислав тебе до мене, бо ти склав його іспит, хм?
+You may have already heard but if you pass all the Experts' quizzes, you'll get an awesome prize!	Ти, можливо, вже чув, але якщо складеш вікторини всіх знавців, отримаєш чудовий приз!
+As the 2nd expert, I'll tell you all about ^006400Party Recruiting^000000! How about it?	Як другий знавець, я розповім тобі все про ^006400Пошук груп^000000! Ну як?
+Guild, Guildmate	Гільдія, Член гільдії
+Paris, Party Members	Paris, Члени групи
+The window that is used to help users look and search for a party is called a [].	Вікно, що допомагає користувачам шукати групу, називається [].
+Party List	Список груп
+Party Wanted List	Список шуканих груп
+Party Recruiting List	Список пошуку груп
+Costume Party List	Список костюмованих груп
+Which of the choices are not listed as a choice to pick when making a party recruit notice?	Що з переліченого не є варіантом вибору під час створення оголошення про набір у групу?
+LEVEL	LEVEL
+JOB	JOB
+There are 2 types of Party Recruiting.	Є 2 типи пошуку груп.
+Registering Party Recruiting is one	Перший — реєстрація набору в групу,
+and the 2nd one is [].	а другий — [].
+Search for Parties that are Recruiting	Пошук груп, що набирають
+Parties that are starting to hunt	Групи, що починають полювання
+Party Recruit and Item Distribution	Набір у групу й розподіл предметів
+Party Stuff	Групові штуки
+In order to start Party Recruiting, you have to click the [] button which is located in the info section of the upper left hand side.	Щоб почати набір у групу, треба натиснути кнопку [] в інформаційній панелі вгорі ліворуч.
+guild	guild
+booking	booking
+skill	skill
+If you want to know more about commands for Party Recruiting, you have to press the [] button on the Party Recruting List window.	Якщо хочеш дізнатися більше про команди пошуку груп, натисни кнопку [] у вікні Списку пошуку груп.
+Basic Information	Basic Information
+Help	Help
+Confirm	Confirm
+For Party Recruiting, in order to make the	Щоб у пошуку груп
+Party Recruiting Window pop up,	з'явилося вікно пошуку груп,
+You type in this command [].	введи команду [].
+/Party Collection Window	/Party Collection Window
+/Party Collection	/Party Collection
+/Party Recruitment Window	/Party Recruitment Window
+/Party Recruitment	/Party Recruitment
+When recruiting for a party, you can set 3 parameters. Those 3 are	Під час набору в групу можна задати 3 параметри. Ось вони:
+LEVEL, JOB, and [].	LEVEL, JOB і [].
+OPTION	OPTION
+Parry, Party Members	Parry, Члени групи
+Guild, Guild Members	Гільдія, Члени гільдії
+Nice! You got all 3 correct! Now do you feel more confident about ^006400Party Recruiting^000000?	Чудово! Усі 3 правильні! Тепер почуваєшся впевненіше щодо ^006400Пошуку груп^000000?
+If you ever want to hear more about ^006400Party Recruiting^000000, come find me anytime.	Якщо захочеш ще почути про ^006400Пошук груп^000000, знайди мене будь-коли.
+Well, off you go to the ^0000FFBattleground Expert^000000! He is probably waiting for you.	Що ж, рушай до ^0000FFЗнавця полів битв^000000! Він, мабуть, на тебе чекає.
+But if you want to retake the quiz! Go for it! I think you have potential! Wanna take the quiz again?	Але якщо хочеш перескласти вікторину — уперед! Гадаю, в тебе є потенціал! Хочеш пройти вікторину ще раз?
+Don't give up! You can do it! If you change your mind, come talk to me again!	Не здавайся! Ти зможеш! Якщо передумаєш, поговори зі мною знову!
+You're gonna give up without even listening to me? If you change your mind, come talk to me again!	Здаєшся, навіть не вислухавши мене? Якщо передумаєш, поговори зі мною знову!
+If you want to learn something from me, talk to the ^006400Siege Master^000000 first.	Якщо хочеш чогось від мене навчитися, спершу поговори з ^006400Siege Master^000000.
+^006400Party Recruiting^000000 is pretty self explanatory. It helps people find party members and it helps people find parties.	^006400Пошук груп^000000 говорить сам за себе. Він допомагає людям знаходити членів групи, а людям — знаходити групи.
+There are 2 parts to Party Recruiting.	Пошук груп складається з 2 частин.
+1st step is ^0000FFRegistering Party Recruiting^000000,	1-й крок — ^0000FFРеєстрація набору в групу^000000,
+and the 2nd step is ^0000FFParty Search^000000.	а 2-й крок — ^0000FFПошук групи^000000.
+In order to look up Party Recruiting, in the info window on the upper left, click the button that says ^006400booking^000000. Then the ^006400Party Recruiting List^000000 will come up.	Щоб переглянути набори в групи, у вікні інформації вгорі ліворуч натисни кнопку ^006400booking^000000. З'явиться ^006400Список пошуку груп^000000.
+^006400Party Recruiting List^000000 window shows you the parties that are looking for members that was listed by other users. You can search through it.	Вікно ^006400Список пошуку груп^000000 показує групи, що шукають членів, розміщені іншими користувачами. Їх можна переглядати.
+In the case that you don't want to join a party, but you want to recruit for one, type in the ^0000FF/Party Recruit^000000 command then in the ^006400Party Recruiting^000000 window, you can do some recruiting!	Якщо не хочеш вступати в групу, а хочеш сам набирати, введи команду ^0000FF/Party Recruit^000000, і у вікні ^006400Пошук груп^000000 можна вести набір!
+Once you register your party recruit notice in the ^006400Party Recruiting^000000 window, the users can search out your ^006400Party Recruiting List^000000	Щойно зареєструєш оголошення про набір у вікні ^006400Пошук груп^000000, користувачі зможуть знайти тебе в ^006400Списку пошуку груп^000000
+In the ^006400Party Recruiting List^000000 and	У ^006400Списку пошуку груп^000000 і
+^006400Party Recruiting^000000 you can put in basic information of what you're going to be doing, or what you're looking for like 	^006400Пошуку груп^000000 можна вказати основну інформацію про те, чим займатимешся чи кого шукаєш, наприклад 
+^006400LEVEL^000000, ^006400MAP^000000, ^006400JOB^000000.	^006400LEVEL^000000, ^006400MAP^000000, ^006400JOB^000000.
+Then the users can search using those parameters and utilizing the ^006400Party Recruitment^000000 system.	Тоді користувачі зможуть шукати за цими параметрами, користуючись системою ^006400Набору в групи^000000.
+If you want to learn more commands about ^006400Party Recruiting^000000, click on the ^006400Help^000000 button on the bottom right of the ^006400Party Recruiting list^000000.	Щоб дізнатися більше команд ^006400Пошуку груп^000000, натисни кнопку ^006400Help^000000 унизу праворуч у ^006400Списку пошуку груп^000000.
+Seeing that you sought me out, I guess you want to learn about ^006400Battleground^000000s, eh?	Раз ти мене шукав, гадаю, хочеш дізнатися про ^006400Поля битв^000000, га?
+There's nothing better than hearing it straight from the expert! If you want to go over it again, just talk to me.	Немає нічого кращого, ніж почути все від знавця! Якщо хочеш повторити, просто поговори зі мною.
+If you want to go over anything, let me know.	Якщо хочеш щось повторити, скажи мені.
+For 16 years, I experienced the intense heat of battle on the ^006400Battleground^000000s... I am the ^006400Battleground^000000 Expert!	16 років я відчував запал битви на ^006400Полях битв^000000... Я Знавець ^006400Полів битв^000000!
+It seems that the ^006400Party Recruiting Expert^000000 sent you to me since you passed his quiz.	Схоже, ^006400Знавець пошуку груп^000000 прислав тебе до мене, бо ти склав його вікторину.
+You may already know but if you get pass all the quizzes from the Experts, you'll get a prize!	Ти, можливо, вже знаєш, але якщо складеш усі вікторини знавців, отримаєш приз!
+I will tell you about the ^006400Battleground^000000s! I will tell you everything I know! How about it? Wanna hear about it?	Я розповім тобі про ^006400Поля битв^000000! Розповім усе, що знаю! Ну як? Хочеш послухати?
+For starters, you have to pick either the side of [] Camp or [] Camp in order to participate in Battleground.	Для початку, щоб брати участь у Полі битви, треба вибрати бік Табору [] чи Табору [].
+Guillaume, Tierra	Guillaume, Tierra
+Rachel, KVM	Rachel, KVM
+Guillaume, Croix	Guillaume, Croix
+Maroll, KVM	Maroll, KVM
+[] can do either 10vs10 and you have to attack the crystals of the opposing team while protecting yours.	У [] можна грати 10 на 10, атакуючи кристали команди супротивника й захищаючи свої.
+When you complete a battle, you may get a reward! From a KVM battle, you get [].	Завершивши бій, можна отримати нагороду! За бій у KVM отримуєш [].
+For [], it's 10vs10. You also need to attack the enemies supply depot while protecting your own.	У [] гра 10 на 10. Також треба атакувати склад постачання ворога й захищати свій.
