@@ -89157,3 +89157,303 @@ one thing at a time!	по очереди!
 Oh, I've heard about you	О, я слышал о тебе
 from that antique appraiser	от того оценщика антиквариата
 in Comodo... You're the one	в Comodo... Это ты
+that dig up the Unlucky	кто выкопал Unlucky
+Emerald, right? Would	Emerald, да? Ты
+you mind if I take a look?	не против, если я взгляну?
+Ah, it's no wonder so	А, неудивительно, что его
+many people want it.	хотят столько людей.
+This emerald is so huge	Этот изумруд такой огромный
+and... It's beautiful! So...	и... Он прекрасен! Итак...
+I'm guessing you needed	Полагаю, тебе нужна
+my help with something?	моя помощь с чем-то?
+Ask About the Jewel's Curse	Спросить о проклятии драгоценности
+Show Off Jewel	Похвастаться драгоценностью
+The jewel's curse?	Проклятие драгоценности?
+Hah! You believe in that	Ха! Ты веришь в это
+old superstition? Oh, so	старое суеверие? О, так
+you wanted to break the	ты хотел снять
+jewel's curse? Mmpf. Hahah!	проклятие с драгоценности? Мпф. Ха-ха!
+You're not dead yet, right?	Ты ведь ещё жив, да?
+It's all a load of bunk!	Это всё чепуха!
+Only one man died while	Лишь один человек умер,
+keeping this jewel in his	держа эту драгоценность у себя:
+possession, that gambler in	тот игрок из
+Comodo that used it to pay	Comodo, который расплатился ею
+off his gambling debts.	за карточные долги.
+This jewel happened to be	Эта драгоценность просто долго
+lost for a long time, and it	считалась потерянной, а теперь
+just reappeared. That's all.	снова появилась. Вот и всё.
+Lots of myths and legends	Немало мифов и легенд
+surround extremely valuable	окружает чрезвычайно ценные
+gems like this one.	самоцветы вроде этого.
+Anyway, there's no curse.	Как бы то ни было, проклятия нет.
+Believe what you want to,	Верь во что хочешь,
+but that happens to be my	но таково моё
+professional opinion,	профессиональное мнение,
+based on my research.	основанное на моих исследованиях.
+That jewel sure	Эта драгоценность правда
+is freakin' huge...	чертовски огромная...
+You lost the jewel?	Ты потерял драгоценность?
+Well, maybe it's not	Ну, может, это не
+all bad. History shows	так уж и плохо. История показывает,
+that many people were	что немало людей
+ruined by suddenly coming	разорились, вдруг наткнувшись
+upon vast fortunes, you know?	на огромные состояния, знаешь?
+The vindictive soul	Мстительная душа
+of a warrior is just	воина просто
+drifting around in the	блуждает в
+world of the living?	мире живых?
+I don't think I want to	Не думаю, что хочу
+believe what you're saying.	верить в то, что ты говоришь.
+I personally feel that	Лично я считаю,
+old shaman's a fraud, but...	что тот старый шаман — мошенник, но...
+You should have the freedom	Ты вправе сам
+to decide what you believe.	решать, во что верить.
+But don't let it bother you.	Но не переживай из-за этого.
+Are you talking about	Ты опять о
+ghosts again? Fine. For	призраках? Ладно. Ради
+the sake of the argument,	спора
+let's say the jewel actually	допустим, что в драгоценности правда
+possesses the soul of	живёт душа
+some fallen warrior.	какого-то павшего воина.
+It's not unfathomable for	Не так уж и невероятно, что
+people with huge debts to	люди с огромными долгами
+kill themselves, or for	кончают с собой, а
+warriors to perish while	воины гибнут,
+fighting Cobolds. Still...	сражаясь с Cobold. И всё же...
+I'll see what I can learn.	Посмотрю, что удастся узнать.
+I've got some records about	У меня есть записи о
+an adventurer group that died	отряде искателей приключений, что погиб
+in the field west of Geffen	в поле к западу от Geffen,
+that you were talking about.	о котором ты говорил.
+Let me see if I can find them.	Дай-ка поищу их.
+Ah, you're back! I found	А, ты вернулся! Я нашёл
+those records I told you	те записи, о которых
+about. It's a witness's	говорил. Это показания
+account of what happened	очевидца о том, что случилось,
+when those people died	когда те люди погибли
+west of Geffen.	к западу от Geffen.
+What's interesting is that	Интересно то, что
+the warrior you keep talking	воина, о котором ты постоянно
+about wasn't killed by Cobolds	говоришь, вовсе не убили Cobold,
+at all, according to what this	если верить тому, что
+guy wrote. Let's see...	написал этот тип. Посмотрим...
+Ah, it's over here.	А, вот оно.
+''^666666When the chief and his	«^666666Когда прибыли командир и его
+soldiers arrived, the battle	солдаты, бой
+was over. Dead bodies lay	уже закончился. Мёртвые тела лежали
+everywhere, but there was	повсюду, но был
+one warrior covered in blood,	один воин, весь в крови,
+half conscious, but living.^000000''	полубессознательный, но живой.^000000»
+This is from a journal	Это из дневника,
+written by a retired soldier	который написал отставной солдат,
+that lives in Prontera now.	что теперь живёт в Prontera.
+It might be a good idea to	Возможно, стоит
+see if you can talk to him.	попробовать с ним поговорить.
+There's a retired soldier	Есть отставной солдат,
+that actually witnessed what	который своими глазами видел, что
+happened in the field west	случилось в поле к западу
+of Geffen. You should try	от Geffen. Попробуй
+to find him in Prontera, and	найти его в Prontera и
+see what you can learn.	узнать, что сможешь.
+Ah, that's... That's	А, это... Это
+very profound. That one	очень глубоко. Тот
+warrior went berserk when	воин впал в безумие, когда
+he realized he was too weak	понял, что слишком слаб,
+to protect his comrades?	чтобы защитить товарищей?
+He lost total control...	Он полностью потерял контроль...
+I better talk to that	Лучше поговорю с тем
+old soldier and get the	старым солдатом и запишу
+full story on record.	всю историю.
+It'll be a really good history	Это будет очень хороший урок
+lesson for Swordmen everywhere.	истории для мечников повсюду.
+Thank you for letting me know.	Спасибо, что рассказал мне.
+I'm so busy! Listen,	Я так занят! Слушай,
+would you mind coming	ты не против прийти
+back later when I'm not	позже, когда я не
+so swamped with work?	буду так завален работой?
+Isn't there a Kafra Storage	Разве нет Kafra Storage
+service for keeping your junk?	для хранения твоего хлама?
+It's strange that so	Странно, что столько
+many people have been	людей почему-то
+wanting to talk to me for	хотят со мной поговорить,
+some reason, but I'll	но, признаю,
+admit that it's kind of nice.	это довольно приятно.
+Ask About Past Battles	Спросить о прошлых битвах
+Ask About Fallen Warrior	Спросить о павшем воине
+Don't get me started.	Лучше не начинай.
+Once I start talking about	Стоит мне начать говорить о
+the old days, I'll go on all	старых временах, не остановлюсь всю
+night. Those were real hard	ночь. Это были очень тяжёлые
+times to live through, but good	времена, но хорошие
+memories to remember...	воспоминания...
+The fallen warrior...?	Павший воин...?
+There's only one that brings	Есть лишь один, от воспоминания о котором
+a chill down my spine whenever	у меня мурашки по спине
+I think of him. He was about	каждый раз. Он был примерно
+your age when it happened...	твоего возраста, когда это случилось...
+We received a report about	Мы получили донесение об
+a Cobold threat, so we were	угрозе от Cobold, так что нас
+dispatched to the fields	отправили в поля
+west of Geffen. But the	к западу от Geffen. Но
+battle was over once we	бой уже закончился, когда мы
+arrived. We were too late.	прибыли. Мы опоздали.
+All the Cobolds were slain,	Все Cobold были убиты,
+but... There was one warrior	но... Остался один воин,
+left, covered in blood. When	весь в крови. Когда
+he saw us, he just started	он увидел нас, то просто начал
+attacking everyone! He	нападать на всех! Он
+had completely lost it.	совсем потерял рассудок.
+We had no choice but to	Нам ничего не оставалось, кроме как
+kill him. It was self defense,	убить его. Это была самооборона,
+but I can't help but pity him.	но я не могу его не жалеть.
+All his comrades had been	Всех его товарищей
+killed: I can't imagine how	убили: не представляю,
+that must have felt.	что он тогда чувствовал.
+We arrived too late to	Мы прибыли слишком поздно, чтобы
+see that battle, but I'm	увидеть ту битву, но я
+pretty sure it was horrific.	уверен, что она была ужасной.
+You must be pretty interested	Тебя, наверное, очень интересует
+in learning about this soldier.	история этого солдата.
+Well, I'm just glad that you	Что ж, я рад, что ты
+were able to know more	смог больше узнать
+about this story. There's	об этой истории. Из чужого
+much you can learn from	опыта можно многому
+other people's experiences.	научиться.
+I don't regret that we	Я не жалею, что нам
+had to kill that warrior.	пришлось убить того воина.
+We did had we had to	В те времена мы делали то,
+back in those days.	что должны были.
+Did you want to ask me	Ты хотел спросить меня
+more about that warrior?	ещё о том воине?
+I'm afraid I already told	Боюсь, я уже рассказал
+you everything I know.	тебе всё, что знаю.
+I met the warrior's spirit.	Я встретил дух того воина.
+What? How is that	Что? Как такое
+even possible?	вообще возможно?
+^3355FFYou explain to the	^3355FFТы рассказываешь
+retired soldier everything	отставному солдату всё,
+that has happened so far.^000000	что произошло до сих пор.^000000
+That's quite a story.	Вот это история.
+Still, I'm surprised that	Однако я удивлён, что
+he didn't want to talk to	он не захотел говорить
+you about what happened.	с тобой о том, что случилось.
+I guess he still harbors	Наверное, он до сих пор держит
+bad feelings about that day...	обиду за тот день...
+Well, I guess it doesn't	Что ж, полагаю, теперь это
+really matter now. Chalk	уже не важно. Считай
+this all up to a really good	всё это очень хорошим
+learning experience.	уроком.
+I feel so sorry for him.	Мне так его жаль.
+Do you believe the jewel is really cursed?	Вы верите, что драгоценность правда проклята?
+I don't know what to tell	Не знаю, что тебе
+you. I mean, you can't really	сказать. То есть тут на самом деле
+put the blame on anybody.	никого нельзя обвинить.
+He just lost his mind...	Он просто сошёл с ума...
+I'm not really sure if the	Не уверен, была ли
+jewel was cursed, if that	драгоценность проклята, или тот
+warrior started the curse,	воин положил начало проклятию,
+or if the jewel isn't cursed	или драгоценность вообще
+at all. I'm just an old,	не проклята. Я просто старый,
+simple soldier.	простой солдат.
+One thing's for sure:	Одно можно сказать наверняка:
+if there was a curse, that	если бы проклятие было, тот
+soldier should have been	солдат должен был бы
+able to overcome it if his will	его преодолеть, будь его воля
+was strong enough. It's harsh	достаточно сильной. Жестоко
+to say it like this, but...	так говорить, но...
+True warriors have the	Настоящие воины имеют
+strength to endure, to	силу выстоять,
+fight temptation, to keep	бороться с искушением, сохранять
+their focus. That guy...	сосредоточенность. Тот парень...
+He wasn't cut out to fight.	Он не был создан для боя.
+Well, you learned all there	Что ж, ты узнал всё,
+is to know about the Unlucky	что можно знать об Unlucky
+Emerald. It's time you forget	Emerald. Пора забыть
+about the curse or whatever,	о проклятии и всём прочем
+and find new adventures.	и искать новых приключений.
+Ah, to be young again...	Ах, снова бы стать молодым...
+Ah, how I long for	Ах, как я скучаю по
+the old days. Being	старым временам. Быть
+retired is just so...	на пенсии просто так...
+It's so boring! I guess	Так скучно! Наверное,
+it's time to find a hobby.	пора найти себе хобби.
+I'm just a wanderer	Я всего лишь странник,
+drifting through this	блуждающий по этому
+world. Please just	миру. Пожалуйста, просто
+leave me in peace.	оставь меня в покое.
+That... That looks	Это... Это похоже
+just like the emerald	на тот изумруд,
+I used to own. Hmmm...	что когда-то принадлежал мне. Хм-м...
+Did you come looking for me?	Ты пришёл искать меня?
+Get rid of that thing right	Избавься от этой вещи прямо
+now. It's an evil jewel that	сейчас. Это злая драгоценность, что
+causes tragedy wherever	приносит трагедии повсюду,
+it goes. I remember... I got	куда попадает. Помню... Я добыл
+that jewel from monsters...	эту драгоценность у монстров...
+I was just a simple man,	Я был простым человеком,
+dreaming of becoming the	мечтавшим стать
+world's greatest warrior.	величайшим воином мира.
+I had that emerald on me	Тот изумруд был при мне,
+when we encountered a huge	когда мы наткнулись на огромную
+group of vicious Cobolds.	стаю свирепых Cobold.
+No matter how many	Сколько бы
+we killed, there was	мы ни убивали, им
+just no end to them...	просто не было конца...
+And then... We... We...	А потом... Мы... Мы...
+I... It hurts too much	Я... Слишком больно
+to recall what happened...	вспоминать, что случилось...
+Why have you summoned me?	Зачем ты меня вызвал?
+I'm just the soul of a fallen	Я всего лишь душа павшего
+warrior, seeking peace.	воина, ищущая покоя.
+Please don't bother me	Пожалуйста, не беспокой меня,
+if you can avoid it.	если можешь.
+You again? Why do you still	Опять ты? Почему ты всё ещё
+hold the jewel?! Didn't I just	держишь драгоценность?! Разве я только что не
+what happened to me and	что случилось со мной и
+my comrades! We all died	моими товарищами! Мы все погибли
+that day, that day the	в тот день, в тот день, когда
+Cobolds overpowered us!	Cobold нас одолели!
+Just let me return	Просто дай мне вернуться
+to my slumber.	к моему сну.
+Why have you called	Зачем ты снова
+me here again? What	позвал меня? Чего
+is it you want from me?	ты от меня хочешь?
+Can't you leave me alone?	Не можешь ли ты оставить меня в покое?
+Were you really killed by Cobolds?	Тебя правда убили Cobold?
+Argh! What is it you're	Ар-р! Что ты
+trying to say?! Leave now!	хочешь сказать?! Уходи!
+Still you pester me.	Ты всё ещё мне докучаешь.
+Unfortunately, the power	К сожалению, сила
+of the jewel compels me	драгоценности вынуждает меня
+to return to this plane...	возвращаться в этот мир...
+You weren't killed by Cobolds, were you?	Тебя ведь не Cobold убили, правда?
+How many times must I tell	Сколько раз мне говорить
+you? Are you saying that	тебе? Ты говоришь, что
+I'm lying about the deaths	я лгу о гибели
+of my comrades? Forget it.	моих товарищей? Забудь.
+The dead shouldn't talk.	Мёртвым не следует говорить.
+It's a waste of my time.	Это пустая трата моего времени.
+Take care, young	Береги себя, юный
+adventurer, and don't	искатель приключений, и не
+reopen the wounds of	береди больше раны
+the past anymore.	прошлого.
+What could you	Что же ты
+possibly have to	можешь мне сказать
+say to me this time?	на этот раз?
+Why you...	Ах ты...
+Shut up! Stop harassing	Замолчи! Перестань
+me! I can't... I don't...!	меня мучить! Я не могу... Я не...!
+Wait. I need that emerald...	Постой. Мне нужен тот изумруд...
+Ah, it's very nice and	Ах, как приятно и
+refreshing to be near this	свежо у этого
+fountain. It's much cooler	фонтана. Здесь гораздо прохладнее,
+here than back in Morroc.	чем в Morroc.
+Nice day today, huh?	Хороший сегодня день, правда?
+How's Morroc lately?	Как там Morroc в последнее время?
+Oh, yes. It's a wonderful	О да. Чудесный
+day! Prontera is so sunny	день! В Prontera так солнечно
+and cool. No wonder so	и прохладно. Неудивительно, что здесь
+many people live over here!	живёт столько людей!
+You're an adventurer, and	Ты искатель приключений и
+you haven't heard the crazy	не слышал безумной

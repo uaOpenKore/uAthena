@@ -89157,3 +89157,303 @@ one thing at a time!	по черзі!
 Oh, I've heard about you	О, я чув про тебе
 from that antique appraiser	від того оцінювача антикваріату
 in Comodo... You're the one	в Comodo... Це ти
+that dig up the Unlucky	хто викопав Unlucky
+Emerald, right? Would	Emerald, так? Ти
+you mind if I take a look?	не проти, якщо я гляну?
+Ah, it's no wonder so	А, не дивно, що його
+many people want it.	хочуть стільки людей.
+This emerald is so huge	Цей смарагд такий величезний
+and... It's beautiful! So...	і... Він прекрасний! Отже...
+I'm guessing you needed	Гадаю, тобі потрібна
+my help with something?	моя допомога з чимось?
+Ask About the Jewel's Curse	Спитати про прокляття коштовності
+Show Off Jewel	Похизуватися коштовністю
+The jewel's curse?	Прокляття коштовності?
+Hah! You believe in that	Ха! Ти віриш у те
+old superstition? Oh, so	старе забобонне? О, то
+you wanted to break the	ти хотів зняти
+jewel's curse? Mmpf. Hahah!	прокляття з коштовності? Мпф. Ха-ха!
+You're not dead yet, right?	Ти ж іще живий, так?
+It's all a load of bunk!	Це все дурниці!
+Only one man died while	Лише одна людина померла,
+keeping this jewel in his	тримаючи цю коштовність у себе:
+possession, that gambler in	той гравець із
+Comodo that used it to pay	Comodo, який розплатився нею
+off his gambling debts.	за картярські борги.
+This jewel happened to be	Ця коштовність просто довго
+lost for a long time, and it	вважалася загубленою, а тепер
+just reappeared. That's all.	знову з'явилася. От і все.
+Lots of myths and legends	Чимало міфів і легенд
+surround extremely valuable	оточує надзвичайно цінні
+gems like this one.	самоцвіти на кшталт цього.
+Anyway, there's no curse.	Хай там як, прокляття немає.
+Believe what you want to,	Вір у що хочеш,
+but that happens to be my	але така моя
+professional opinion,	професійна думка,
+based on my research.	заснована на моїх дослідженнях.
+That jewel sure	Ця коштовність справді
+is freakin' huge...	до біса величезна...
+You lost the jewel?	Ти загубив коштовність?
+Well, maybe it's not	Ну, може, це не
+all bad. History shows	так уже й погано. Історія показує,
+that many people were	що чимало людей
+ruined by suddenly coming	розорилися, раптом натрапивши
+upon vast fortunes, you know?	на величезні статки, знаєш?
+The vindictive soul	Мстива душа
+of a warrior is just	воїна просто
+drifting around in the	блукає у
+world of the living?	світі живих?
+I don't think I want to	Не думаю, що хочу
+believe what you're saying.	вірити в те, що ти кажеш.
+I personally feel that	Особисто я вважаю,
+old shaman's a fraud, but...	що той старий шаман — шахрай, але...
+You should have the freedom	Ти маєш право сам
+to decide what you believe.	вирішувати, у що вірити.
+But don't let it bother you.	Але не переймайся цим.
+Are you talking about	Ти знову про
+ghosts again? Fine. For	привидів? Гаразд. Заради
+the sake of the argument,	суперечки
+let's say the jewel actually	припустімо, що в коштовності справді
+possesses the soul of	живе душа
+some fallen warrior.	якогось полеглого воїна.
+It's not unfathomable for	Не так уже й неймовірно, що
+people with huge debts to	люди з величезними боргами
+kill themselves, or for	накладають на себе руки, а
+warriors to perish while	воїни гинуть,
+fighting Cobolds. Still...	б'ючись із Cobold. І все ж...
+I'll see what I can learn.	Подивлюся, що вдасться дізнатися.
+I've got some records about	У мене є записи про
+an adventurer group that died	загін шукачів пригод, що загинув
+in the field west of Geffen	у полі на захід від Geffen,
+that you were talking about.	про яке ти казав.
+Let me see if I can find them.	Дай-но пошукаю їх.
+Ah, you're back! I found	А, ти повернувся! Я знайшов
+those records I told you	ті записи, про які
+about. It's a witness's	казав. Це свідчення
+account of what happened	очевидця про те, що сталося,
+when those people died	коли ті люди загинули
+west of Geffen.	на захід від Geffen.
+What's interesting is that	Цікаво те, що
+the warrior you keep talking	воїна, про якого ти постійно
+about wasn't killed by Cobolds	говориш, зовсім не вбили Cobold,
+at all, according to what this	якщо вірити тому, що
+guy wrote. Let's see...	написав цей тип. Подивимося...
+Ah, it's over here.	А, ось воно.
+''^666666When the chief and his	«^666666Коли прибули командир і його
+soldiers arrived, the battle	солдати, бій
+was over. Dead bodies lay	уже скінчився. Мертві тіла лежали
+everywhere, but there was	всюди, але був
+one warrior covered in blood,	один воїн, увесь у крові,
+half conscious, but living.^000000''	напівпритомний, але живий.^000000»
+This is from a journal	Це з щоденника,
+written by a retired soldier	який написав відставний солдат,
+that lives in Prontera now.	що тепер живе в Prontera.
+It might be a good idea to	Можливо, варто
+see if you can talk to him.	спробувати з ним поговорити.
+There's a retired soldier	Є відставний солдат,
+that actually witnessed what	який на власні очі бачив, що
+happened in the field west	сталося в полі на захід
+of Geffen. You should try	від Geffen. Спробуй
+to find him in Prontera, and	знайти його в Prontera й
+see what you can learn.	дізнатися, що зможеш.
+Ah, that's... That's	А, це... Це
+very profound. That one	дуже глибоко. Той
+warrior went berserk when	воїн шаленів, коли
+he realized he was too weak	зрозумів, що надто слабкий,
+to protect his comrades?	щоб захистити товаришів?
+He lost total control...	Він цілком утратив контроль...
+I better talk to that	Краще поговорю з тим
+old soldier and get the	старим солдатом і запишу
+full story on record.	всю історію.
+It'll be a really good history	Це буде дуже добрий урок
+lesson for Swordmen everywhere.	історії для мечників усюди.
+Thank you for letting me know.	Дякую, що розповів мені.
+I'm so busy! Listen,	Я такий зайнятий! Слухай,
+would you mind coming	ти не проти прийти
+back later when I'm not	пізніше, коли я не
+so swamped with work?	буду так завалений роботою?
+Isn't there a Kafra Storage	Хіба немає Kafra Storage
+service for keeping your junk?	для зберігання твого мотлоху?
+It's strange that so	Дивно, що стільки
+many people have been	людей чомусь
+wanting to talk to me for	хочуть зі мною поговорити,
+some reason, but I'll	але, визнаю,
+admit that it's kind of nice.	це досить приємно.
+Ask About Past Battles	Спитати про минулі битви
+Ask About Fallen Warrior	Спитати про полеглого воїна
+Don't get me started.	Краще не починай.
+Once I start talking about	Щойно я почну говорити про
+the old days, I'll go on all	старі часи, то не зупинюся всю
+night. Those were real hard	ніч. То були дуже важкі
+times to live through, but good	часи, але добрі
+memories to remember...	спогади...
+The fallen warrior...?	Полеглий воїн...?
+There's only one that brings	Є лише один, від спогаду про якого
+a chill down my spine whenever	в мене мурашки по спині
+I think of him. He was about	щоразу. Він був приблизно
+your age when it happened...	твого віку, коли це сталося...
+We received a report about	Ми отримали донесення про
+a Cobold threat, so we were	загрозу від Cobold, тож нас
+dispatched to the fields	відправили в поля
+west of Geffen. But the	на захід від Geffen. Але
+battle was over once we	бій уже скінчився, коли ми
+arrived. We were too late.	прибули. Ми запізнилися.
+All the Cobolds were slain,	Усі Cobold були вбиті,
+but... There was one warrior	але... Лишився один воїн,
+left, covered in blood. When	увесь у крові. Коли
+he saw us, he just started	він побачив нас, то просто почав
+attacking everyone! He	нападати на всіх! Він
+had completely lost it.	геть утратив розум.
+We had no choice but to	Нам нічого не лишалося, як
+kill him. It was self defense,	убити його. То був самозахист,
+but I can't help but pity him.	але я не можу його не жаліти.
+All his comrades had been	Усіх його товаришів
+killed: I can't imagine how	убили: не уявляю,
+that must have felt.	що він тоді відчував.
+We arrived too late to	Ми прибули надто пізно, щоб
+see that battle, but I'm	побачити ту битву, але я
+pretty sure it was horrific.	певен, що вона була жахливою.
+You must be pretty interested	Тебе, мабуть, дуже цікавить
+in learning about this soldier.	історія цього солдата.
+Well, I'm just glad that you	Що ж, я радий, що ти
+were able to know more	зміг більше дізнатися
+about this story. There's	про цю історію. З чужого
+much you can learn from	досвіду можна багато
+other people's experiences.	чого навчитися.
+I don't regret that we	Я не шкодую, що нам
+had to kill that warrior.	довелося вбити того воїна.
+We did had we had to	У ті часи ми робили те,
+back in those days.	що мусили.
+Did you want to ask me	Ти хотів спитати мене
+more about that warrior?	ще про того воїна?
+I'm afraid I already told	Боюся, я вже розповів
+you everything I know.	тобі все, що знаю.
+I met the warrior's spirit.	Я зустрів дух того воїна.
+What? How is that	Що? Як таке
+even possible?	взагалі можливо?
+^3355FFYou explain to the	^3355FFТи розповідаєш
+retired soldier everything	відставному солдатові все,
+that has happened so far.^000000	що сталося досі.^000000
+That's quite a story.	Оце так історія.
+Still, I'm surprised that	Однак я здивований, що
+he didn't want to talk to	він не захотів говорити
+you about what happened.	з тобою про те, що сталося.
+I guess he still harbors	Мабуть, він досі тримає
+bad feelings about that day...	зло через той день...
+Well, I guess it doesn't	Що ж, гадаю, тепер це
+really matter now. Chalk	вже не важливо. Вважай
+this all up to a really good	усе це дуже добрим
+learning experience.	уроком.
+I feel so sorry for him.	Мені так його шкода.
+Do you believe the jewel is really cursed?	Ви вірите, що коштовність справді проклята?
+I don't know what to tell	Не знаю, що тобі
+you. I mean, you can't really	сказати. Тобто тут насправді
+put the blame on anybody.	нікого не можна звинуватити.
+He just lost his mind...	Він просто збожеволів...
+I'm not really sure if the	Не певен, чи
+jewel was cursed, if that	коштовність проклята, чи той
+warrior started the curse,	воїн започаткував прокляття,
+or if the jewel isn't cursed	чи коштовність узагалі
+at all. I'm just an old,	не проклята. Я просто старий,
+simple soldier.	простий солдат.
+One thing's for sure:	Одне можна сказати напевно:
+if there was a curse, that	якби прокляття було, той
+soldier should have been	солдат мав би
+able to overcome it if his will	його подолати, якби його воля
+was strong enough. It's harsh	була досить сильною. Жорстоко
+to say it like this, but...	так казати, але...
+True warriors have the	Справжні воїни мають
+strength to endure, to	силу витримати,
+fight temptation, to keep	боротися зі спокусою, зберігати
+their focus. That guy...	зосередженість. Той тип...
+He wasn't cut out to fight.	Він не був створений для бою.
+Well, you learned all there	Що ж, ти дізнався все,
+is to know about the Unlucky	що можна знати про Unlucky
+Emerald. It's time you forget	Emerald. Час забути
+about the curse or whatever,	про прокляття й таке інше
+and find new adventures.	й шукати нових пригод.
+Ah, to be young again...	Ах, знову б стати молодим...
+Ah, how I long for	Ах, як я сумую за
+the old days. Being	старими часами. Бути
+retired is just so...	на пенсії просто так...
+It's so boring! I guess	Так нудно! Мабуть,
+it's time to find a hobby.	час знайти собі хобі.
+I'm just a wanderer	Я лише мандрівник,
+drifting through this	що блукає цим
+world. Please just	світом. Будь ласка, просто
+leave me in peace.	залиш мене в спокої.
+That... That looks	Це... Це схоже
+just like the emerald	на той смарагд,
+I used to own. Hmmm...	що колись належав мені. Гм-м...
+Did you come looking for me?	Ти прийшов шукати мене?
+Get rid of that thing right	Позбудься цієї речі просто
+now. It's an evil jewel that	зараз. Це лиха коштовність, що
+causes tragedy wherever	приносить трагедії всюди,
+it goes. I remember... I got	куди потрапляє. Пам'ятаю... Я дістав
+that jewel from monsters...	ту коштовність у монстрів...
+I was just a simple man,	Я був простою людиною,
+dreaming of becoming the	що мріяла стати
+world's greatest warrior.	найвеличнішим воїном світу.
+I had that emerald on me	Той смарагд був при мені,
+when we encountered a huge	коли ми натрапили на величезну
+group of vicious Cobolds.	зграю лютих Cobold.
+No matter how many	Скільки б
+we killed, there was	ми не вбивали, їм
+just no end to them...	просто не було кінця...
+And then... We... We...	А тоді... Ми... Ми...
+I... It hurts too much	Я... Надто боляче
+to recall what happened...	згадувати, що сталося...
+Why have you summoned me?	Навіщо ти мене викликав?
+I'm just the soul of a fallen	Я лише душа полеглого
+warrior, seeking peace.	воїна, що шукає спокою.
+Please don't bother me	Будь ласка, не турбуй мене,
+if you can avoid it.	якщо можеш.
+You again? Why do you still	Знову ти? Чому ти досі
+hold the jewel?! Didn't I just	тримаєш коштовність?! Хіба я щойно не
+what happened to me and	що сталося зі мною й
+my comrades! We all died	моїми товаришами! Ми всі загинули
+that day, that day the	того дня, того дня, коли
+Cobolds overpowered us!	Cobold нас здолали!
+Just let me return	Просто дай мені повернутися
+to my slumber.	до мого сну.
+Why have you called	Навіщо ти знову
+me here again? What	покликав мене? Чого
+is it you want from me?	ти від мене хочеш?
+Can't you leave me alone?	Чи не можеш залишити мене в спокої?
+Were you really killed by Cobolds?	Тебе справді вбили Cobold?
+Argh! What is it you're	Ар-р! Що ти
+trying to say?! Leave now!	хочеш сказати?! Іди геть!
+Still you pester me.	Ти все ще мені докучаєш.
+Unfortunately, the power	На жаль, сила
+of the jewel compels me	коштовності змушує мене
+to return to this plane...	повертатися в цей світ...
+You weren't killed by Cobolds, were you?	Тебе ж не Cobold убили, правда?
+How many times must I tell	Скільки разів мені казати
+you? Are you saying that	тобі? Ти кажеш, що
+I'm lying about the deaths	я брешу про загибель
+of my comrades? Forget it.	моїх товаришів? Забудь.
+The dead shouldn't talk.	Мертвим не слід говорити.
+It's a waste of my time.	Це марна трата мого часу.
+Take care, young	Бережи себе, юний
+adventurer, and don't	шукачу пригод, і не
+reopen the wounds of	роз'ятрюй більше рани
+the past anymore.	минулого.
+What could you	Що ж ти
+possibly have to	можеш мені сказати
+say to me this time?	цього разу?
+Why you...	Ах ти...
+Shut up! Stop harassing	Замовкни! Перестань
+me! I can't... I don't...!	мене мучити! Я не можу... Я не...!
+Wait. I need that emerald...	Стривай. Мені потрібен той смарагд...
+Ah, it's very nice and	Ах, як приємно й
+refreshing to be near this	свіжо біля цього
+fountain. It's much cooler	фонтана. Тут набагато прохолодніше,
+here than back in Morroc.	ніж у Morroc.
+Nice day today, huh?	Гарний сьогодні день, правда?
+How's Morroc lately?	Як там Morroc останнім часом?
+Oh, yes. It's a wonderful	О так. Чудовий
+day! Prontera is so sunny	день! У Prontera так сонячно
+and cool. No wonder so	й прохолодно. Не дивно, що тут
+many people live over here!	живе стільки людей!
+You're an adventurer, and	Ти шукач пригод і
+you haven't heard the crazy	не чув божевільної
