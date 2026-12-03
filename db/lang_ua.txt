@@ -105657,3 +105657,303 @@ We are very advanced in science technology but we lack knowledge in the medical 
 A medicine was completed only after we lost many lives but it isn't enough to completely cure the sickness.	Ліки створили лише тоді, коли ми втратили багато життів, але їх не досить, щоб повністю вилікувати хворобу.
 As long as I don't forget to take my Bradium, I can keep from getting any worse.	Доки я не забуваю приймати Bradium, мені не гіршає.
 I recently did some ^f57d7drepair work in the cave next to the village^000000, but I forgot to take Bradium while I was working.	Нещодавно я робив ^f57d7dремонт у печері біля селища^000000, але під час роботи забув прийняти Bradium.
+I usually carry extra Bradium with me when I go outside of town for work but you can easily lose sense of time in a cave.	Коли я йду працювати за місто, зазвичай беру із собою запасний Bradium, але в печері легко втратити відчуття часу.
+......umm......	......е-е......
+Oh no!!!!!!!!!!!!!!!!	Ой ні!!!!!!!!!!!!!!!!
+Come... to think of it....	Якщо... подумати....
+My friends!!!!!!!!!!	Мої друзі!!!!!!!!!!
+I haven't seen my friends who I worked with in the cave.	Я давно не бачив друзів, з якими працював у печері.
+They have to return to the village once every few days to replenish their Bradium.	Вони мають раз на кілька днів повертатися в селище, щоб поповнити Bradium.
+Maybe......they forgot?	Може......вони забули?
+Will do..	Зроблю..
+Ask ^f57d7dBouy at the building located northwest of the village^000000 and he will give you some refined Bradium.	Спитай ^f57d7dBouy у будівлі на північному заході селища^000000, і він дасть тобі очищений Bradium.
+You can find them in the cave nearby the village with repair work going on.	Знайдеш їх у печері біля селища, де йде ремонт.
+I hope they are all doing well.	Сподіваюся, з ними все гаразд.
+Please get back to me once you meet my friends.	Будь ласка, повертайся до мене, коли зустрінеш моїх друзів.
+Ask the ^f57d7dBouy at the building located northwest of the village^000000 and he will give you some refined Bradium.	Спитай ^f57d7dBouy у будівлі на північному заході селища^000000, і він дасть тобі очищений Bradium.
+Will they need to wait till other Piom or Galtens return?	Невже їм доведеться чекати, поки повернуться інші Piom чи Galten?
+Will they need to wait till other Piom or Galtens return?.	Невже їм доведеться чекати, поки повернуться інші Piom чи Galten?.
+You have too many kinds of items.	У тебе забагато видів предметів.
+Please return after reducing the number of items.	Будь ласка, повертайся, зменшивши кількість предметів.
+Please return after reducing the weight of your items.	Будь ласка, повертайся, зменшивши вагу предметів.
+I just came back after meeting my friends!	Я щойно повернувся від друзів!
+Tyler needs some medical treatment but everyone else is safe.	Tyler потребує лікування, але решта в безпеці.
+I don't want to lose any more friends.	Я не хочу втратити більше друзів.
+Please take this as a token of my gratitude and friendship.	Будь ласка, прийми це на знак моєї вдячності й дружби.
+It's nothing much but I want you to have it.	Це небагато, але я хочу, щоб це було в тебе.
+We may be from different races but we can be great friends.	Ми, може, й різних рас, але можемо бути добрими друзями.
+Please give this Bradium to my friends.	Будь ласка, віддай цей Bradium моїм друзям.
+They must take this or else they may get sick.	Вони мусять його прийняти, інакше можуть захворіти.
+Make sure you clear your schedule.	Не забудь звільнити свій розклад.
+Hmm. But what brings an outsider here?	Хм. Але що привело сюди чужинця?
+Oh, you are here for Frede?	О, ти тут через Frede?
+How is he doing?	Як він?
+I saw him a few days ago but I'm always worried about my old friend.	Я бачив його кілька днів тому, але завжди хвилююся за свого старого друга.
+I hope he is getting used to his new work.	Сподіваюся, він звикає до нової роботи.
+I shouldn't be worried because he is very hardworking but...	Не варто хвилюватися, бо він дуже працьовитий, але...
+He got sick by overworking himself already. But you don't have to tell him I said this.	Він уже захворів від перепрацювання. Але не кажи йому, що я це сказав.
+I just hope his condition doesn't get worse.	Сподіваюся лише, що йому не погіршає.
+haha.	ха-ха.
+What brings you here this time?	Що тебе привело цього разу?
+You give Bradium to Brian.	Ти даєш Bradium Brian.
+Come to think of it, I do feel a bit heavy.	Якщо подумати, я справді відчуваю якусь важкість.
+I've been standing here all day and I could have stiffened up without knowing it.	Я весь день тут стою й міг закам'яніти, сам того не помітивши.
+Ha ha..	Ха-ха..
+You saved me from the inevitable.	Ти врятував мене від неминучого.
+If I didn't take Bradium then, I would have been frozen and gradually died.	Якби я тоді не прийняв Bradium, я б застиг і поступово помер.
+I am able to work now after I recovered while I was in the village.	Відновившись у селищі, я тепер можу працювати.
+Hahahahaha!!!!!	Ха-ха-ха-ха-ха!!!!!
+Ha ha ha ha ha!!!!!	Ха-ха-ха-ха-ха!!!!!
+Huh?! Who are you?	Га?! Ти хто?
+Why is an outsider here?	Чого тут чужинець?
+You came because of Frede?	Ти прийшов через Frede?
+I can't believe him.	Не можу в нього повірити.
+He should take care of himself.	Йому слід дбати про себе.
+We two go way back.	Ми з ним давні знайомі.
+He has always been the diligent one.	Він завжди був старанним.
+We used to work together in a snack bar before.	Колись ми разом працювали в закусочній.
+He always said he wanted to do something related to ^f57d7dstone^000000 or ^f57d7dheavy metal^000000.	Він завжди казав, що хоче займатися чимось, пов'язаним із ^f57d7dкаменем^000000 чи ^f57d7dважким металом^000000.
+But Pioms are not really good at brainwork so he was looking someplace else.	Але Piom не надто сильні в розумовій праці, тож він шукав інше місце.
+All of our friends applied for this job because we could do something related with stones and metal by working in a tunnel.	Усі наші друзі подалися на цю роботу, бо в тунелі можна займатися чимось, пов'язаним із камінням і металом.
+He may be categorizing stones in the village now, but I'm sure he is happy with his work.	Він, може, зараз сортує каміння в селищі, але я певен, що він задоволений своєю роботою.
+We meet again!	Ми знову зустрілися!
+I've been waiting for you!	Я на тебе чекав!
+Scratch my back please~	Почухай мені спину, будь ласка~
+It felt so good the last time you scratched it for me.	Минулого разу було так приємно, коли ти чухав.
+You give Bradium to Tyler.	Ти даєш Bradium Tyler.
+I visited the village afterwards.	Потім я навідався в селище.
+But the itch on my back wasn't a bug bite.	Але свербіж на спині був не від укусу комахи.
+Something terrible might have happened if it was too late.	Якби було надто пізно, могло статися щось жахливе.
+I must visit the village often just so that my friends don't worry.	Треба частіше навідуватися в селище, щоб друзі не хвилювалися.
+Wh..Who is it?	Х..Хто там?
+Oh, are you a friend of Frede's?	О, ти друг Frede?
+You give Bradium to John.	Ти даєш Bradium John.
+I'm... okay now...	Мені... вже краще...
+Thanks...	Дякую...
+You can never hide beauty. Please try not to stare intensely at me. I know I'm beautiful.	Красу не сховаєш. Будь ласка, не витріщайся на мене так. Я знаю, що я гарна.
+What? You came on behalf of Frede?	Що? Ти прийшов від Frede?
+You mean you're not my admirer?	Тобто ти не мій шанувальник?
+Tsk....	Тц....
+So you came back because you missed me?	То ти повернувся, бо скучив за мною?
+Don't have to be shy.	Не соромся.
+If you really have feelings, race differences shouldn't be a problem.	Якщо почуття справжні, різниця рас не має бути перешкодою.
+Aww... you shouldn't have.	Ой... не варто було.
+My ^f57d7dheartbeat^000000 skipped.	Моє ^f57d7dсерце^000000 тьохнуло.
+You are already taking care of me.	Ти вже дбаєш про мене.
+He he he	Хе-хе-хе
+Just in time when I was about to return to the village because I missed you.	Саме вчасно: я вже збиралася повернутися в селище, бо скучила за тобою.
+We must be connected?	Між нами, мабуть, зв'язок?
+What is it? Do you have any questions?	Що таке? Маєш питання?
+Frede asked you to come?	Frede попросив тебе прийти?
+Give Bradium.	Дати Bradium.
+We meet again.	Ми знову зустрілися.
+I wouldn't have had the chance to return to the village if you didn't give me the Bradium before.	Якби ти тоді не дав мені Bradium, у мене не було б нагоди повернутися в селище.
+I am forever grateful.	Я навіки вдячний.
+I'm willing to teach you how to erect a pillar anytime you want.	Я будь-коли готовий навчити тебе ставити стовп.
+I don't teach these things to just anyone!!	Я не вчу цього будь-кого!!
+Aren't you excited about it?	Хіба тебе це не захоплює?
+But what is your business here?	Але яка в тебе тут справа?
+You want to share the labor and sweat?	Хочеш розділити працю й піт?
+Oh, you are Frede's messenger?	О, ти посланець Frede?
+To bad.	Шкода.
+I thought you were like me judging from your forearm.	Судячи з твого передпліччя, я думав, ти такий, як я.
+Is... this what they call fatigue!	Це... те, що звуть утомою!
+Never knew I would feel this. Sob.	Ніколи не думав, що таке відчую. Хлип.
+You give Bradium to Lash.	Ти даєш Bradium Lash.
+You are my savior!	Ти мій рятівник!
+Our friendship will last forever regardless of race!	Наша дружба триватиме вічно, незалежно від раси!
+I came on behalf of Frede.	Я прийшов від імені Frede.
+I didn't know. Excuse me.	Я не знав. Вибач.
+What did he ask you to do?	Що він попросив тебе зробити?
+He asked me to deliver Bradium to his friends working in the cave outside the village.	Він попросив доставити Bradium його друзям, що працюють у печері за селищем.
+Oh no. I don't have any portable Bradium because of insufficient supplies.	Ой ні. Через брак запасів у мене немає переносного Bradium.
+I will only be able to get the Bradium that is being refined now in a few days. We let Pioms returning from outside work stay and rest in the village.	Bradium, який зараз очищається, я отримаю лише за кілька днів. Piom, які повертаються з роботи ззовні, ми лишаємо відпочивати в селищі.
+But I see they haven't returned yet.	Але бачу, вони ще не повернулися.
+They must be out of Bradium by now.	У них, мабуть, уже скінчився Bradium.
+Worst case, they wouldn't come back to the village at all.	У гіршому разі вони взагалі не повернуться в селище.
+Is there another way?	Є інший спосіб?
+It takes a lot of time to refine a large Bradium mineral but small pieces of Bradium will be quick.	Очищення великого мінералу Bradium займає багато часу, а дрібні шматки Bradium — швидко.
+You've brought back the Bradium.	Ти приніс Bradium.
+I've been waiting for the Galtens to return because I'm not accustomed to battle since I'm Venknick. Thank you very much.	Я чекав на повернення Galten, бо як Venknick не звик до боїв. Щиро дякую.
+Handwork is much faster to refine pieces of Bradium instead of using a machine. I will only need two hours to finish.	Шматки Bradium набагато швидше очищати вручну, ніж машиною. Мені вистачить двох годин.
+Please go rest while I get to work.	Будь ласка, відпочинь, поки я працюю.
+I was a bit nervous because it has been a long time since I did manual work but I think I did a good job.	Я трохи хвилювався, бо давно не працював руками, але, здається, добре впорався.
+Please take these to them.	Будь ласка, віднеси це їм.
+I'm still working on it so please rest a little more.	Я ще працюю, тож відпочинь ще трохи.
+Saphas cannot live unless we consume Bradium continuously.	Sapha не можуть жити, якщо постійно не приймають Bradium.
+That is why we needed spaces for us to inject Bradium all over the village.	Тому по всьому селищу нам потрібні місця, де можна приймати Bradium.
+But those working outside of the village cannot return often to refill their Bradium so we provide Bradium that is portable.	Але ті, хто працює за селищем, не можуть часто повертатися поповнити Bradium, тож ми даємо переносний Bradium.
+But there was a problem with the Bradium mining in the Manuk area recently and we have a shortage of supplies. We don't have enough to give out.	Але нещодавно з видобутком Bradium у місцевості Manuk виникла проблема, і нам бракує запасів. Роздавати нема чого.
+That is why many Pioms working in the outskirts of the village return for more supplies,	Тому багато Piom, що працюють на околицях селища, повертаються по запаси,
+and the time spent on transportation is what is slowing down work.	і час на дорогу сповільнює роботу.
+To tell you the truth, transportation time doesn't make much difference but it adds up in the end.	Чесно кажучи, час на дорогу не надто впливає, але врешті все складається.
+We call this the ^f57d7dCreamy Effect^000000.	Ми називаємо це ^f57d7dВершковим ефектом^000000.
+But I do think the Sapha race is overly kind, almost unnaturally.	Але, гадаю, раса Sapha надмірно, майже неприродно добра.
+Guess it'll be fine.	Гадаю, усе буде гаразд.
+There is nothing strange!	Нічого дивного!
+I'd love to be like you and respected by many people.	Хотів би я бути як ти й мати повагу багатьох людей.
+I can also visit the Sapha if I work well here, can't I?	Якщо я тут добре працюватиму, теж зможу навідатися до Sapha, правда?
+Hmm. Hey, Maha,	Хм. Агов, Maha,
+Why do you think he is here?	як думаєш, чого він тут?
+Don't know. Not interested.	Не знаю. Не цікаво.
+Don't you find that guy strange?	Тобі не здається той хлопець дивним?
+I've never seen his race before I joined the expedition.	До вступу в експедицію я ніколи не бачив його раси.
+Ah. Really?	А. Справді?
+Then it's only you.	Тоді це лише ти.
+There must be a reason why he is here.	Мабуть, є причина, чому він тут.
+Oh no you don't...	Ой, тільки не це...
+They may make an announcement soon.	Можливо, скоро буде оголошення.
+All we need to do is wait for the announcement.	Нам треба лише дочекатися оголошення.
+It will give us the answers.	Воно дасть нам відповіді.
+Stay silent and listen.	Мовчи й слухай.
+That can be true but aren't you thinking too much?	Може, й так, але ти не забагато думаєш?
+I don't like to get into trouble.	Я не люблю влазити в халепи.
+I only follow orders.	Я лише виконую накази.
+Besides, there is nothing out of the ordinary.	До того ж нічого незвичайного немає.
+From what I can tell	Наскільки я бачу,
+That tree-like giant race called Sapha are kind.	та деревоподібна велетенська раса Sapha добра.
+There won't be any trouble. Relax.	Ніяких проблем не буде. Розслабся.
+Huh? Did you hear us?	Га? Ти нас чув?
+Nothing really or maybe something...	Нічого особливого, а може, щось...
+Research members dispatched to Manuk just came back.	Дослідники, відправлені в Manuk, щойно повернулися.
+Well... they came back with a Manuk messenger!	Ну... вони повернулися з посланцем Manuk!
+...Sapha of Manuk.	...Sapha з Manuk.
+Where is he?!	Де він?!
+Is this top secret information?!	Це цілком таємна інформація?!
+He's in the command center right now.	Він зараз у командному центрі.
+We should go there.	Треба йти туди.
+There was no order to restrict or keep it a secret.	Наказу обмежувати чи тримати це в таємниці не було.
+And it looks like they are making an official visit.	І, схоже, це офіційний візит.
+We might be able to know something if we go to the command center now	Якщо зараз піти до командного центру, можливо, щось дізнаємося
+Try seeing ^4d4dffAello^000000.	Спробуй зустрітися з ^4d4dffAello^000000.
+Ah, you. Good timing.	А, ти. Саме вчасно.
+I have something urgent to tell you.	Мені треба терміново тобі дещо сказати.
+Do you happen to know that a messenger from Manuk is here?	Ти, часом, не знаєш, що тут посланець із Manuk?
+Not a big secret but..	Не велика таємниця, але..
+The Sapha from Manuk wants to talk to you.	Sapha з Manuk хоче з тобою поговорити.
+Agiff says anyone of from the expedition can meet him but..	Agiff каже, що з ним може зустрітися будь-хто з експедиції, але..
+I think someone with more experience should go.	гадаю, має піти хтось досвідченіший.
+I know your abilities	Я знаю твої здібності
+and trust you.	і довіряю тобі.
+The delegation is in the room at the right on the second floor.	Делегація в кімнаті праворуч на другому поверсі.
+There will be a guard standing in front	Перед нею стоятиме вартовий,
+just tell him you got authorization.	просто скажи йому, що маєш дозвіл.
+He is interested in humans, so try to be courteous while talking to him.	Він цікавиться людьми, тож намагайся говорити з ним чемно.
+It's the room at the right on the second floor.	Це кімната праворуч на другому поверсі.
+There is a guard in front of the room.	Перед кімнатою стоїть вартовий.
+He'll let you pass if you tell him you have authorization.	Він пропустить тебе, якщо скажеш, що маєш дозвіл.
+Try not to give unnecessary information	Намагайся не давати зайвої інформації
+and only do small talk.	й лише підтримуй світську розмову.
+You're activities will help us tremendously in expanding our territory.	Твоя діяльність дуже допоможе нам розширити нашу територію.
+I am only interested in the most skillful	Мене цікавить лише найвправніша
+and trustworthy person among the Ash-Vacuum expedition.	й найнадійніша людина з експедиції Ash-Vacuum.
+But.. you are a new face around here.	Але.. ти тут нове обличчя.
+Hmm... sorry but you won't do.	Хм... вибач, але ти не підходиш.
+You'll have to get yourself familiar with this camp first.	Спершу тобі треба освоїтися в цьому таборі.
+Sorry, but this room is currently restricted from visitors.	Вибачте, але зараз відвідувачам до цієї кімнати не можна.
+I have authorization.	У мене є дозвіл.
+You do?	Справді?
+What is your name.	Як тебе звати.
+You may go in now.	Можеш заходити.
+You mustn't enter without Aello's permission.	Без дозволу Aello заходити не можна.
+No exceptions.	Жодних винятків.
+You're back.	Ти повернувся.
+Are you acquainted with the Sapha messenger now?	Ти вже познайомився з посланцем Sapha?
+We have high expectations from you.	Ми покладаємо на тебе великі надії.
+This room is restricted from visitors.	Відвідувачам до цієї кімнати не можна.
+Let's continue..	Продовжимо..
+Although the details are already settled.	Хоча подробиці вже узгоджено.
+Where was I?	На чому я зупинився?
+El Dicastes!	El Dicastes!
+El Dicastes is the capital city of Sapha.	El Dicastes — столиця Sapha.
+A city like a sparkling jewel in white snow.	Місто, наче коштовність, що виблискує в білому снігу.
+Manuk was originally a village created to mine Bradium.	Manuk спершу був селищем, створеним для видобутку Bradium.
+El Dicastes has now grown to be the Sapha home ground.	Тепер El Dicastes виріс у рідну землю Sapha.
+Ravail holds all authority in El Dicastes	Уся влада в El Dicastes належить Ravail,
+and makes decisions on reports from Manuk.	і він ухвалює рішення за звітами з Manuk.
+Kind race born from a world other than ours	Добра раса, народжена у світі, іншому за наш,
+we are grateful for your kindness	ми вдячні за вашу доброту,
+in helping and cooperating with us.	за допомогу й співпрацю з нами.
+Ravail, representative of Sapha	Ravail, представник Sapha,
+would like to invite humans to El Dicastes,	хоче запросити людей до El Dicastes,
+Sapha's capital city.	столиці Sapha.
+Invite? Visit? City?!	Запросити? Відвідати? Місто?!
+What is that suppose to mean, Hound?	Що це означає, Hound?
+Just as he said.	Саме те, що він сказав.
+Our expedition team has helped the Saphas for some time.	Наша експедиція вже якийсь час допомагає Sapha.
+Collect Bradium for their survival or	Збирати Bradium для їхнього виживання чи
+Eliminate vicious beasts that threaten them.	знищувати лютих звірів, що їм загрожують.
+So they have given us an official invitation to visit their capital city in return.	Тож натомість вони дали нам офіційне запрошення відвідати їхню столицю.
+That is why I've been selecting expedition members to send to El Dicastes, the capital city of Sapha.	Тому я й відбираю членів експедиції, щоб відправити в El Dicastes, столицю Sapha.
+..You mean..	..Тобто..
+That is what he meant.	Саме це він і мав на увазі.
+Agiff also approved before he left.	Agiff теж схвалив перед від'їздом.
+You are kind and respect others	Ти добрий і поважаєш інших,
+polite and trustworthy and most of all, fun in character.	ввічливий і надійний, а головне — веселої вдачі.
+You are perfect. Ravail will approve too.	Ти ідеально підходиш. Ravail теж схвалить.
+That is why I'm here.	Тому я тут.
+I invite you to El Dicastes, our capital city.	Запрошую тебе до El Dicastes, нашої столиці.
+Never would have imagined.	Ніколи б не подумав.
+Shouldn't you already be used to the unexpected by now?	Хіба ти ще не звик до несподіванок?
+Come on... you're not a rookie.. haha.	Ну ж бо... ти ж не новачок.. ха-ха.
+If you are going to leave, better be now.	Якщо збираєшся вирушати, то краще зараз.
+Come back to me once you are ready to leave.	Повертайся до мене, коли будеш готовий вирушати.
+I will let you know your mission.	Я розповім тобі про твою місію.
+First go to Manuk and meet General Guard Avalanche.	Спершу іди в Manuk і зустрінься з Генералом варти Avalanche.
+Avalanche will be heavily armed because he is Galten.	Avalanche буде важко озброєний, бо він Galten.
+You can't miss him.	Не пропустиш.
+Once you tell Avalanche that you are a guest of the city, he will let you pass the path to El Dicastes.	Щойно скажеш Avalanche, що ти гість міста, він пропустить тебе дорогою до El Dicastes.
+You cannot go pass without his approval so make sure you get his permission.	Без його схвалення не пройдеш, тож обов'язково отримай дозвіл.
+He will let you pass with my recommendations.	З моєю рекомендацією він тебе пропустить.
+I'm a little excited.	Мені трохи цікаво,
+on what our meeting will bring in the future.	до чого приведе наша зустріч у майбутньому.
+Only hope it won't be like a blizzard in the middle of the night.	Сподіваюся лише, що не до хуртовини посеред ночі.
+My name is Hound.	Мене звати Hound.
+Are you here by Aello's request?	Ти тут на прохання Aello?
+Yes. He told me to meet the Sapha.	Так. Він сказав зустрітися з Sapha.
+Okay. You should be able to talk to him, right?	Гаразд. Ти ж зможеш з ним поговорити, так?
+Shall we start with introducing ourselves?	Почнімо зі знайомства?
+My name is Vyhannus.	Мене звати Vyhannus.
+Glad to meet you.	Радий знайомству.
+Same here.	Навзаєм.
+A tree monster!	Деревний монстр!
+Like with Hound, that ring you humans made...	Як і в Hound, те кільце, що ви, люди, зробили...
+is like a ring of wisdom.	схоже на кільце мудрості.
+That was rude!	Це було грубо!
+Oh. Monster?	О. Монстр?
+That is something new.	Це щось нове.
+Hound. I'm fine. You humans are amusing.	Hound. Усе гаразд. Ви, люди, кумедні.
+Shall we skip to the point?	Перейдімо до суті?
+The reason why I am here...	Причина, з якої я тут...
+[Someone's voice]	[Чийсь голос]
+Excuse me, hold on a second.	Перепрошую, хвилинку.
+Commander!	Командире!
+You've come at such short notice.	Ви прийшли так раптово.
+Is there a situation?	Щось сталося?
+Huh? Nothing.	Га? Нічого.
+Was there anything.	Щось було?
+You said you wanted to send a trustworthy person, right?	Ти ж казав, що хочеш відправити надійну людину, так?
+I wanted to see the person Aello chosen to send.	Я хотів побачити, кого Aello вибрав відправити.
+Hm... Ah.	Хм... А.
+Is it you?	Це ти?
+I see, just as Aello explained.	Бачу, саме як і пояснював Aello.
+Well, I think we are in good hands if it is you.	Що ж, гадаю, якщо це ти, ми в надійних руках.
+What are you implying?	На що ти натякаєш?
+So... It's like this.	Отже... Справа така.
+Both Saphas and humans had many differences in the past.	Між Sapha й людьми в минулому було багато розбіжностей.
+We've worried about becoming enemies with your race after you've suddenly appeared	Ми хвилювалися, що станемо ворогами вашої раси, коли ви раптом з'явилися,
+and were afraid of your abilities.	і боялися ваших здібностей.
+But you have respected us Saphas	Але ви поважали нас, Sapha,
+and helped Manuk with many deeds.	і зробили для Manuk багато добрих справ.
+We've come to recognize humans as good people.	Ми визнали людей добрими.
+Yes, we made efforts.	Так, ми доклали зусиль.
+We also tried to keep a neutral attitude.	Ми також намагалися триматися нейтрально.
+Because it is always better to strengthen amnity as a third party then taking sides in a conflict.	Бо завжди краще зміцнювати дружбу як третя сторона, ніж ставати на чийсь бік у конфлікті.
+Well..	Що ж..
+Not totally wrong, I guess...	Мабуть, не зовсім хибно...
+(Vyhannus smiles)	(Vyhannus усміхається)
+We have told Ravail about you humans.	Ми розповіли Ravail про вас, людей.
+Ravail is the highest elder of glorious ^4d4dffEl Dicastes^000000.	Ravail — найвищий старійшина славного ^4d4dffEl Dicastes^000000.
+El Dicastes?	El Dicastes?
+Ravail?	Ravail?
+Ah, sorry for interrupting.	А, вибач, що перебив.
