@@ -123657,3 +123657,303 @@ Although I've lost my arm and legs in an alchemy accident, but if I can make thi
 Therfore... I want to ask you	Поэтому... я хочу тебя спросить:
 Do you have the will to help my in this research?	хочешь ли ты помочь мне в этом исследовании?
 The material is not enough. I want the Alarm's ^0000FFClock Hand^000000 and that strange ^0000FFMr. Scream^000000 that is said to look like the mask of Alarm.	Материалов недостаточно. Мне нужны ^0000FFClock Hand^000000 от Alarm и тот странный ^0000FFMr. Scream^000000, который, говорят, похож на маску Alarm.
+It will help a lot if you have those things.	Будет очень полезно, если у тебя есть эти вещи.
+However, when I saw the Alarm in the Clock Tower, I will be fascinated by the great work on the creature's mechanical parts that is so brilliantly designed and manifactured.	Однако когда я увидел Alarm в Clock Tower, меня очаровала великолепная работа над механическими частями этого существа, так блестяще сконструированными и изготовленными.
+I've forgotten everything, including the materials required for the research.	Я забыл всё, даже материалы, нужные для исследования.
+I am telling you this, to give you the opportunity to help me.	Говорю тебе это, чтобы дать возможность мне помочь.
+So how about that? Do you wish to help me? The price is the Mask of Alarm that looks really good! It's a very important thing, you know?	Так как? Хочешь мне помочь? Платой будет Mask of Alarm, которая выглядит правда классно! Это очень важная вещь, знаешь?
+I will help you	Я помогу
+Ohohoh! You agree that Mr. Alarm is beautiful too!	О-хо-хо! Ты тоже согласен, что Mr. Alarm прекрасен!
+Good, good!	Хорошо, хорошо!
+What I want is, ^0000FFClock Hand x3000^000000 and	Мне нужны ^0000FFClock Hand x3000^000000 и
+^0000FFMr. Scream x1 ^000000	^0000FFMr. Scream x1 ^000000
+With these items, I will be able to reasearch the fascinating parts of Mr. Alarm.	С этими предметами я смогу исследовать удивительные части Mr. Alarm.
+I have said before. If you're able to find these things, I will give you Mr. Alarm's Mask.	Я уже говорил. Если сможешь найти эти вещи, я дам тебе маску Mr. Alarm.
+You will have the chance to wear ^0000FFAlarm's Mask^000000!	У тебя будет возможность носить ^0000FFAlarm's Mask^000000!
+Go! Go and find them now!	Иди! Иди и найди их сейчас же!
+Follower of Mr Alarm.	Последователь Mr Alarm.
+The researcher of 'Loui Meato'.	Исследователь 'Loui Meato'.
+He who wants to be Mr. Alarm!	Тот, кто хочет стать Mr. Alarm!
+Ah....So do you have all of it?	А....Так у тебя всё есть?
+What an opportunity for me to show my skill.	Какая возможность показать своё мастерство.
+Please wait for a moment.	Подожди минутку, пожалуйста.
+HuizheHuizhe.....	Хуйже-хуйже.....
+I think I heard some strange noises.	Кажется, я слышу какие-то странные звуки.
+Uhoh, can you wait for a while?	Ой-ой, можешь немного подождать?
+It's almost done.	Почти готово.
+KodeKode...	Коде-коде...
+Ah, finally it is done.	А, наконец готово.
+I have not done this too long.	Я давно этого не делал.
+So it takes a little longer then I expect.	Так что вышло немного дольше, чем я думал.
+Now, here it is.	Вот, держи.
+I rarely feel this happy.	Я редко бываю так счастлив.
+Ah, I will take the claw too.	А, и коготь я тоже заберу.
+Just think of it as ... some process fee.	Считай это... платой за работу.
+Haha....	Ха-ха....
+Claw of the Desert Wolf...	Claw of the Desert Wolf...
+You have this...	У тебя есть это...
+This is the true symbol of Desert.	Это настоящий символ Пустыни.
+It's been a while since I saw this last time.	Давно я этого не видел.
+It really makes me feel reenergized!	Аж силы возвращаются!
+Haha... You have let me see a great thing.	Ха-ха... Ты показал мне замечательную вещь.
+And I am going to pay you back!	И я тебя отблагодарю!
+I have traveled to a lot of places,	Я побывал во многих местах
+and learn to create a lot of things.	и научился делать много вещей.
+May I know what do you want?	Можно узнать, чего ты хочешь?
+Oh yes...	О да...
+If your equipment has been refined	Если твоё снаряжение заточено
+or slotted with cards,	или в нём вставлены карты,
+^FF0000the level of refines and cards will dissapear too.^000000	^FF0000уровень заточки и карты тоже исчезнут.^000000
+So please confirm the item you require.	Так что, пожалуйста, проверь нужный предмет.
+There's nothing that I like.	Мне ничего не нравится.
+Ah, you want the Drooping Cat.	А, ты хочешь Drooping Cat.
+They are..	Это..
+^FF0000One slot circlet^000000 and	^FF0000Circlet с одним слотом^000000 и
+^FF0000Black Dyestuff x1^000000	^FF0000Black Dyestuff x1^000000
+plus ^FF0000Black Cat Doll x 300^000000.	а ещё ^FF0000Black Cat Doll x 300^000000.
+This is all you need.	Это всё, что тебе нужно.
+If you bring them to me, I will make the Cat for you.	Если принесёшь это мне, я сделаю тебе Кота.
+Ah, so you want the Smokie Leaf.	А, так ты хочешь Smokie Leaf.
+This item ..	Для этого предмета ..
+requires ^FF0000Raccoon Leaf x600^000000 	нужно ^FF0000Raccoon Leaf x600^000000
+It might be a lot, but I'm sure you can get it, can't you?	Может, это и много, но ты же справишься, правда?
+Ah, so you want the Lazy Smokie.	А, так ты хочешь Lazy Smokie.
+^FF0000Acorn x1000^000000 and	^FF0000Acorn x1000^000000 и
+^FF0000Sea-Otter Fur x100^000000, as well as ^FF0000Raccoon Leaf x10^000000	^FF0000Sea-Otter Fur x100^000000, а также ^FF0000Raccoon Leaf x10^000000
+Ah, so you want the Fish.	А, так ты хочешь Fish.
+^FF0000Rotten Fish x1	^FF0000Rotten Fish x1
+Stinky Scale x300, Raw Fish x50,	Stinky Scale x300, Raw Fish x50,
+Fish Tail x1^000000 and lastly, it requires at least ^FF0000Sticky Mucus x100^000000	Fish Tail x1^000000 и наконец нужно как минимум ^FF0000Sticky Mucus x100^000000
+Oh.. is that so?	О.. вот как?
+I thought I have the chance to do it again.	Я думал, у меня будет возможность сделать это снова.
+Oh well,	Что ж,
+enjoy your journey then.	тогда приятного тебе путешествия.
+a good day isn't it?	хороший день, правда?
+Hmm... If you don't mind,	Хм... Если не возражаешь,
+can I tell you a little about myself?	можно я немного расскажу о себе?
+I know you're kind of unwilling to do so,	Знаю, тебе не очень хочется,
+but please, do listen for a while, will you?	но, пожалуйста, послушай немного, ладно?
+The city of desert, Morocc	Город пустыни, Morocc,
+has this special attraction.	имеет свою особую прелесть.
+The wind of flame blows during the heat of the day,	Днём дует пламенный ветер,
+but the sunsets dye the hills of sand into a violet screne.	но закат окрашивает песчаные холмы в фиолетовые тона.
+Besides that, the freezing chill of night never stops until morning.	А ещё ледяной холод ночи не стихает до утра.
+All these are the pride of Morocc.	Всё это — гордость Morocc.
+These are not enough to feed the greed of human.	Но этого недостаточно, чтобы накормить человеческую жадность.
+Thay want to take everything	Они хотят забрать себе всё,
+except the desert	кроме пустыни,
+as their belongings.	в свою собственность.
+So, I started to travel,	Так что я начал путешествовать,
+going around this world to experience the adventure.	обходя мир в поисках приключений.
+Some view that can only be found in certain places,	Некоторые виды можно увидеть только в определённых местах,
+at their origin habitat.	там, где они родились.
+Therefore,	Поэтому
+I have decided to create items,	я решил создавать предметы,
+that possesses the special characteristecs of the places.	обладающие особыми чертами этих мест.
+I have gained a few successes,	Кое-что мне удалось,
+but the materials required are too hard to be found.	но нужные материалы слишком трудно найти.
+Therefore, I can't produce too many items.	Поэтому я не могу изготовить много предметов.
+Oh! Uh Oh...	О! Ой-ой...
+I have spoken too much.	Я слишком много наговорил.
+Sorry for taking your time.	Извини, что отнял твоё время.
+There's nothing to do recently...	В последнее время нечем заняться...
+I just hope to see	Я лишь надеюсь увидеть
+some item that is related to the desert....	какой-нибудь предмет, связанный с пустыней....
+Hmmph...Anyway,	Хмф...Как бы там ни было,
+thank you for listening to me.	спасибо, что выслушал.
+Enjoy your journey...	Приятного путешествия...
+Think of the desert, you think of wolves... hahaha.	Думаешь о пустыне — думаешь о волках... ха-ха-ха.
+Kee! KeeKee!	Ки! Ки-ки!
+KeeKeeKee! KeeKee! KeeKee!	Ки-ки-ки! Ки-ки! Ки-ки!
+Shaking your head	Покачать головой
+Nodding	Кивнуть
+KeeKee! Ke! Kee!	Ки-ки! Ке! Ки!
+Uh Oh!! You've brought it, human.	О-о!! Ты принёс это, человек.
+Good...I think you can save yourself with these.	Хорошо...Думаю, этим ты сможешь спастись.
+Give it to him	Отдать ему
+Do not give it to him	Не отдавать ему
+Go now. You have got what you wanted, human. Now leave!	Иди теперь. Ты получил, что хотел, человек. А теперь прочь!
+......Aiyo? Isn't this the appearance of a human boy?	......Айо? Разве это не облик мальчика-человека?
+Has my transfiguration skill gone wrong again... oh... oh well.	Моё умение перевоплощаться снова подвело... ох... ну и пусть.
+Do you know how it feels to be chased everyday? How tough that is? Huh?	Знаешь, каково это — каждый день убегать от преследователей? Как это тяжело? А?
+I just want to live a quiet life with my husband!	Я лишь хочу спокойно жить с мужем!
+But one day, someone intruded into our habitat and tried to catch us.	Но однажды кто-то вторгся в наше жилище и попытался нас поймать.
+Do you know how much that Sohee that lives besides me likes to complain to me everyday? Someone will pull a disgusting face and say 'Haha, Miss Sohee~' and they will chase to rip off her clothes. They are making her crazy!	Знаешь, как та Sohee, что живёт рядом со мной, каждый день мне жалуется? Кто-то скорчит мерзкую рожу и скажет «Ха-ха, госпожа Sohee~», а потом гонится за ней, чтобы сорвать одежду. Они сводят её с ума!
+It is just a flawless body as fine as pine, and as beautiful as the flower. Why can't anyone understand that?	Это же безупречное тело, стройное, как сосна, и красивое, как цветок. Почему никто этого не понимает?
+Hmmm...let me calm down first.	Хм-м...дай-ка я сначала успокоюсь.
+I just want to save my husband and bring him back.	Я лишь хочу спасти мужа и вернуть его.
+I hope you can help me.	Надеюсь, ты поможешь.
+To save my husband,	Чтобы спасти моего мужа,
+please bring along ^FF0000999 ^0000FFNine Tails^000000!	пожалуйста, принеси ^FF0000999 ^0000FFNine Tails^000000!
+What? You said that's too much?	Что? Говоришь, это слишком много?
+Hmmph, it really makes me angry to think of what you've done to us...	Хмф, аж злость берёт, как подумаю, что вы с нами сделали...
+I understand. You human won't do anything without a reward...	Понимаю. Вы, люди, ничего не делаете без награды...
+Hmm, ok. What do you think of the mask I'm wearing? The ^0000FFKitsune Mask^000000. Gather the item I want, and I will give you this.	Хм, ладно. Как тебе маска, которую я ношу? ^0000FFKitsune Mask^000000. Собери то, что я хочу, и я дам её тебе.
+You must gather ^FF0000999 ^0000FFNine Tails^000000!	Ты должен собрать ^FF0000999 ^0000FFNine Tails^000000!
+I don't like humans.	Я не люблю людей.
+All of the Orcish Tribe dislike humans.	Всё племя орков не любит людей.
+Do you know that?	Ты это знаешь?
+I really hate it when you come to find us.	Меня ужасно раздражает, когда вы приходите к нам.
+So if you want to hear more. Prepare another ^FF0000Jellopy x1000^000000	Так что если хочешь услышать больше, подготовь ещё ^FF0000Jellopy x1000^000000
+This means, get out of my sight...!	То есть прочь с глаз...!
+So you really want to have a talk, hahahahahaha!!	Значит, ты правда хочешь поговорить, ха-ха-ха-ха-ха!!
+Do you want to know why we hate humans?	Хочешь знать, почему мы ненавидим людей?
+That's because,	Потому что
+out village is living a quiet life,	наше селение жило спокойно,
+before the rude intrusion of you human.	пока вы, люди, грубо не вторглись.
+Can you just build your city	Разве нельзя просто строить свои города
+and live there quietly?	и тихо там жить?
+Why do you create chaos everywhere...	Зачем вы повсюду сеете хаос...
+I can't understand	Не могу понять
+Go, if you want another conversation, prepare ^FF0000Jellopy x1000^000000 again,	Иди, а если хочешь ещё поговорить, снова подготовь ^FF0000Jellopy x1000^000000,
+If you're statisfied with such kind of converstaion.	если тебя устраивает такой разговор.
+Hahahahaha	Ха-ха-ха-ха-ха
+show your will, humans.	покажи свою волю, человек.
+I don't care, just brought 1000 Jellopy.	Мне всё равно, просто принёс 1000 Jellopy.
+If you compare the achievement, 	Если сравнить достижения,
+we won't lose to you humans.	мы вам, людям, не уступим.
+The same goes to the Goblin in the jungle,	То же самое и с Goblin в джунглях,
+and the Kobold, who are the master of the grassland...	и с Kobold, хозяевами лугов...
+Before you human build cities, 	Ещё до того, как вы, люди, построили города,
+we orc warriors has developed sophisticated tunnel in caves,	мы, воины-орки, проложили в пещерах сложные туннели,
+as well as water way.	а также водные пути.
+We use the things we found in the wild,	Мы использовали то, что находили в дикой природе,
+to create the things we wanted.	чтобы создавать то, что хотели.
+Then we build high tower.	Потом мы построили высокую башню.
+However, the evil forces 	Однако злые силы
+have made the master of the tower betray our tribe...	заставили хозяина башни предать наше племя...
+ And those who fail to escape there,	 А те, кому не удалось оттуда сбежать,
+they're still suffering,	до сих пор страдают
+at that place.	в том месте.
+...Hmm, this,	...Хм, это,
+Why do I tell this to you humans?	Зачем я рассказываю это вам, людям?
+The conversation ends here today.	На сегодня разговор окончен.
+If you want to talk to me	Если хочешь со мной поговорить,
+Show your will, human.	покажи свою волю, человек.
+I don't care, just brought 2000 Jellopy.	Мне всё равно, просто принёс 2000 Jellopy.
+Yes, until that time,	Да, до того времени
+human and the orc warriors	люди и воины-орки
+do lead a peaceful life.	жили мирно.
+But as time goes by, the misunderstanding,	Но со временем недопонимание
+has accumulated and cannot be broken.	накопилось, и его уже не преодолеть.
+The powerless human only wants fame and wealth.	Бессильные люди хотят лишь славы и богатства.
+A true warrior,	Настоящий воин
+will only emphasize on glory and honor...	ценит лишь славу и честь...
+Those who do not care what method they use to achieve their goal,	Те, кому всё равно, какими методами достигать цели,
+will be lead to the path of perdition easily.	легко встают на путь погибели.
+They only care about their safety,	Они заботятся лишь о своей безопасности
+and ignore about others.	и пренебрегают другими.
+They will not let anthing that	Они не дадут жить никому,
+pose a threat to them to live... 	кто представляет для них угрозу...
+No matter it's other tribe,	Будь то другое племя
+or unknown creature, they will kill	или неизвестное существо, они убьют
+even their closest companion if they had to.	даже ближайшего товарища, если придётся.
+...I have talked too much, and there's nothing more to talk about.	...Я слишком много наговорил, и больше не о чем говорить.
+The conversation ends here.	Разговор окончен.
+I don't care, just brought 3000 Jellopy.	Мне всё равно, просто принёс 3000 Jellopy.
+The Orc Warriors think that the best things are	Воины-орки считают, что лучшее —
+battle and victory.	битва и победа.
+It is the greatest honor,	Величайшая честь —
+to fight and beat the enemies face to face.	сражаться и побеждать врагов лицом к лицу.
+The spirit to win will not stop even for death.	Жажда победы не угасает даже со смертью.
+However, some tribesmate that die of trickery,	Однако некоторые соплеменники, погибшие из-за коварства,
+will get up from the grave,	встают из могилы
+wandering to look for a target to fight.	и бродят в поисках противника.
+During the battle,	В битве
+we are different from you.	мы не такие, как вы.
+We don't use tricks, and we don't run away!	Мы не хитрим и не убегаем!
+We will fight till then end, till we are out of energy.	Мы сражаемся до конца, пока не иссякнут силы.
+Even when we're lost in the end, we will still make our last attempt to counter.	Даже проигрывая, мы всё равно делаем последнюю попытку контратаковать.
+Besides that, we don't rely of potions.	А ещё мы не полагаемся на зелья.
+You human are too weak.	Вы, люди, слишком слабы.
+That's why you use potions and herbs.	Поэтому вы и пользуетесь зельями и травами.
+Without potion, you will quit immediately, don't you?	Без зелий вы сразу сдаётесь, разве нет?
+Hmm, I'm not sure whether you are like that too.	Хм, не знаю, такой ли ты тоже.
+I don't care, just brought 4000 Jellopy.	Мне всё равно, просто принёс 4000 Jellopy.
+The warriors of the tribe,	Воинов племени
+are selected among the strongest.	выбирают среди сильнейших.
+When they grow up, we'll send them into the jungle,	Когда они вырастают, мы посылаем их в джунгли,
+to test their qualification to be a real warrior.	чтобы проверить, достойны ли они быть настоящими воинами.
+We will recognize	Мы признаём воином
+the tribesman who come back alive as a warrior.	того соплеменника, кто вернётся живым.
+These strong warriors are known as Orc Warriors.	Этих сильных воинов зовут Orc Warrior.
+For the females that has fighting ability,	Женщин, умеющих сражаться,
+they are known as Orc Lady.	зовут Orc Lady.
+And for those with a dexterous hand and	А тем, у кого ловкие руки
+possess good eyesight,	и острое зрение,
+we'll give them bow and arrow,	мы даём лук и стрелы
+and called them Orc Archer.	и зовём их Orc Archer.
+They will learn and grow in the countless battles.	Они учатся и растут в бесчисленных битвах.
+And there is another trial of fire.	А есть ещё испытание огнём.
+Those who pass the trial,	Те, кто его пройдёт,
+will be protected by fire	получат защиту огня
+and gain greater ability and endurance.	и обретут большую силу и выносливость.
+We called this warriors as High Orc.	Таких воинов мы зовём High Orc.
+Hmm, when human looks at us,	Хм, когда люди смотрят на нас,
+you'll think that we look alike... 	вам кажется, что мы все одинаковые...
+But for use Orc, we can distinguish it easily.	Но мы, орки, легко нас различаем.
+So, when you look at me, 	Так что когда ты смотришь на меня,
+you will feel that I look like	тебе кажется, что я
+no different that the orc warrior outside, isn't it?	ничем не отличаюсь от воина-орка снаружи, да?
+I don't care, just brought 5000 Jellopy.	Мне всё равно, просто принёс 5000 Jellopy.
+We are talking about the Orc Warrior last time...	В прошлый раз мы говорили об Orc Warrior...
+Yes, in the orcish fighters,	Да, среди бойцов-орков
+there are dexterous one with abilities,	есть ловкие и способные,
+that has not pass the trial of fire.	которые не проходили испытание огнём.
+They are the warriors that can take care of	Это воины, которые могут заботиться
+other orc warriors....	о других воинах-орках....
+Such kind of warriors are the true hero.	Такие воины — настоящие герои.
+We call them Orc Heroes.	Мы зовём их Orc Hero.
+They had strength and stamin greater than other orcs.	Они сильнее и выносливее других орков.
+They possess ability to lead too.	А ещё они умеют вести за собой.
+This is the true hero of Orc Warriors.	Это настоящие герои среди воинов-орков.
+They get the Voucher of Orcish Hero,	Они получают Voucher of Orcish Hero
+and is able to wield the sword only a hero can use.	и могут владеть мечом, который дозволен лишь героям.
+When the Orc Hero wields the sword,	Когда Orc Hero поднимает меч,
+the earth shakes...	земля содрогается...
+Orc Hero has his own special headgear too.	У Orc Hero есть и собственный особый головной убор.
+It is a symbol of	Это символ
+the fame and strength of an Orc Hero... Just like you humans.	славы и силы Orc Hero... Как у вас, людей.
+If you want to see it,  you can only feel its power in the battle.	Хочешь увидеть — ощутить его силу можно только в бою.
+I don't care, just brought 6000 Jellopy.	Мне всё равно, просто принёс 6000 Jellopy.
+We talk about the Orc Hero just now.	Мы только что говорили об Orc Hero.
+Some orc does not born with an ability,	Некоторые орки не рождаются с даром,
+like the Orc Heroes do.	как Orc Hero.
+It took them a long time to go through numerous battle to be a warrior.	Им нужно много времени и бесчисленных битв, чтобы стать воином.
+To a Orc Warrior,	Для воина-орка
+age does not means coward.	возраст не означает трусости.
+In fact is represents experience and skills,	На самом деле он означает опыт и умения,
+that makes him more valiant.	которые делают его ещё отважнее.
+They can perform great battle skill,	Они могут показать великое боевое мастерство
+even without weapons.	даже без оружия.
+They can fight for days even without their axe.	Они могут сражаться днями даже без своего топора.
+If they reach that state,	Когда они достигают такого состояния,
+weapon are just useless burdens...	оружие — лишь бесполезная обуза...
+Among such experience elders,	Среди таких опытных старейшин
+we called the most experienced one as 	самого опытного мы зовём
+Orc Lord. And we honor them,	Orc Lord. И мы их почитаем.
+They wear a 3 horn iron helm	Они носят железный шлем с 3 рогами,
+that represents the leadership of Orcish tribe.	символизирующий предводительство племени орков.
+I don't care, just brought 7000 Jellopy.	Мне всё равно, просто принёс 7000 Jellopy.
+I've never seen,	Я ещё не видел
+a human that won't quit like you... So I'll keep my promise	человека, который не сдаётся, как ты... Так что сдержу обещание
+to tell you about our tribe today.	и расскажу тебе сегодня о нашем племени.
+Sometimes, there will be those treacherous ones	Иногда встречаются предатели,
+who run away from the battle.	которые бегут с поля боя.
+We have such kind in out tribe too.	Такие есть и в нашем племени.
+Although it is a disgrace, they are Orcs too.	Хоть это и позор, они тоже орки.
+They only differ in their level of existance.	Отличаются они лишь уровнем своего существования.
+Such kind will be cursed.	Таких постигает проклятие.
+Their body shrinks and the teeth grows.	Их тело уменьшается, а зубы растут.
+And finally, they lose the heart to fight.	И в конце концов они теряют желание сражаться.
+Since they don't want to be found by others, 	Поскольку они не хотят, чтобы их нашли другие,
+they hide themselves.	они прячутся.
+They are originally us.	Когда-то они были нами.
+But their alteration rise suspicions.	Но их изменение вызывает подозрение.
+Such kind with greed,	Таких, полных жадности
+and hatred to us are called...	и ненависти к нам, зовут...
+Zenorc.	Zenorc.
+Unlike us,	В отличие от нас,
+human do not change even their hearts have changed.	люди не меняются внешне, даже когда изменились их сердца.
+Therefore, we need to be more careful.	Поэтому нам нужно быть осторожнее.
+Because we can tell from the appearances,	Потому что мы можем распознать по внешности,
