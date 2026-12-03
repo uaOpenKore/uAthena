@@ -87657,3 +87657,303 @@ Whoa, what are you doin'	Ого, что ты здесь
 here? I've got no beef with	делаешь? Я против тебя ничего
 you, but some Rogues, see,	не имею, но некоторые разбойники, понимаешь,
 some Rogues, have got a 	некоторые разбойники имеют
+lot of beef. Uh, what'd you	на неё большой зуб. Э, чего ты
+want? Not a fight, I hope.	хотел? Надеюсь, не драки.
+Those guys have been	Эти типы всем
+bothering everyone!	досаждают!
+Yeah, I guess you can	Да, пожалуй, можно
+say we're united on this.	сказать, что мы тут заодно.
+Uh, I can't just give	Э, я не могу просто дать
+you that information	тебе эту информацию,
+if you're not a member	если ты не член
+of our guild. But since	нашей гильдии. Но поскольку
+we're together on this,	мы тут заодно,
+I'll just ask for 10,000 zeny.	попрошу лишь 10,000 zeny.
+Alright, I didn't charge	Ладно, я взял с тебя
+you much since the hideout	немного, потому что укрытие —
+is a large warehouse in	большой склад в
+Comodo where I doubt you'll	Comodo, где ты вряд ли
+find anything. But who knows? 	что-то найдёшь. Но кто знает?
+Hey, this isn't enough	Эй, этого не хватает
+money. I thought people	денег. Я думал, люди
+in your job made more	твоей профессии зарабатывают
+zeny than this everyday!	больше zeny каждый день!
+Alright, but I think	Ладно, но, думаю,
+you'll need a little	тебе понадобится немного
+extra help finding that	помощи, чтобы найти то
+place. I mean, Rogues are	место. То есть разбойники —
+hiding experts, and even	мастера прятаться, и даже
+we had some trouble!	нам было непросто!
+Geez, I'm so sleepy...	Ох, как же хочется спать...
+Everyone's out on a mission,	Все на задании,
+and I'm stuck here on guard	а я застрял тут на
+duty. When can I see some	посту. Когда же снова будет
+action again? Ugh! Rogues	какое-то дело? Ох! Разбойники
+hate standing in one place!	ненавидят стоять на месте!
+Hey, pal. You part	Эй, друг. Ты
+of the guild? Nice.	из гильдии? Класс.
+If they sent you to help	Если тебя прислали
+out, well, there's nothing	помочь, то тут нечего
+to do here. This place is	делать. Это место
+pretty much cleaned out.	почти полностью вычищено.
+Oh, your guild musta	О, твоя гильдия, наверное,
+sent you to help out.	прислала тебя помочь.
+Yeah. We investigated.	Да. Мы расследовали.
+Didn't find anything.	Ничего не нашли.
+The Z Gang's long gone.	Банды Z давно здесь нет.
+Feel free to look	Можешь осмотреться,
+around, but if you ask	но, как по
+me, it's a waste of time.	мне, это пустая трата времени.
+Yeesh, I'm stuck here	Эх, я застрял здесь,
+till I receive my new	пока не получу новых
+orders from the guild.	приказов от гильдии.
+They didn't... They didn't	Они ведь не... Они ведь не
+forget about me, did they?	забыли обо мне, правда?
+^3355FFThere is a small	^3355FFВ тени этих ящиков
+safe hidden under the	спрятан небольшой
+shadows of these boxes.^000000	сейф.^000000
+Looks like the Z Gang	Похоже, банда Z
+forgot to take this with	забыла забрать его
+them in their rush to escape.	с собой, спешно убегая.
+Hmmm... How do I open this?	Хм-м... Как же его открыть?
+Is there a key, a switch,	Есть ли ключ, переключатель,
+something I can use?	что-то, чем можно воспользоваться?
+Hey, the safe opened!	Эй, сейф открылся!
+Those switches must have	Наверное, помогли те
+done the trick. Now...	переключатели. Теперь...
+Let's look inside.	Заглянем внутрь.
+Awesome! It's a huge	Отлично! Это огромный
+red diamond! Is this	красный алмаз! Неужели это
+Ibrahim's Diamond	Diamond of Destruction
+of Destruction?	Ибрагима?
+Zzz... Zzz...	Хр-р... Хр-р...
+Lucky for me, this	К счастью, этот
+guy is asleep. I better	тип спит. Лучше
+sneak out of here, and	незаметно выбраться отсюда и
+return this big diamond	как можно скорее вернуть этот большой алмаз
+to Ibrahim as soon as I can.	Ибрагиму.
+There was something here	Здесь что-то было
+fixed to the ground, but now	прикреплено к земле, а теперь
+it looks like something yanked	похоже, что это что-то силой
+it out forcefully. How weird.	вырвали. Как странно.
+Oh well, I don't	Ну что ж, не думаю,
+think it's important.	что это важно.
+near the whiskey barrels.^000000	у бочек с виски.^000000
+under the boxes' shadows.^000000	в тени ящиков.^000000
+Ever since you captured	С тех пор как ты поймал
+the Z Gang, crime has gone	банду Z, преступность
+down to an all time low.	упала до рекордно низкого уровня.
+Thanks for helping us out~	Спасибо за помощь~
+Peace never lasts long...	Мир никогда не длится долго...
+Some other fiends will	Какие-то другие злодеи
+replace the Z Gang soon.	скоро займут место банды Z.
+When that happens, I hope	Когда это случится, надеюсь,
+we can count on you again.	мы снова сможем на тебя рассчитывать.
+You're carrying far too	Ты сейчас несёшь слишком
+much right now. Please	много. Пожалуйста,
+lighten your load by	облегчи ношу,
+placing your items	положив вещи
+in the Kafra Storage.	в Kafra Storage.
+Adventurers, this is	Искатели приключений, это
+your chance to protect	ваш шанс защитить
+and serve your country!	свою страну и послужить ей!
+Please read the National	Пожалуйста, прочитайте Государственное
+Wanted Notice for more details.	объявление о розыске.
+Attention, attention.	Внимание, внимание.
+The Homeland Security Office	Управление внутренней безопасности
+of the Rune-Midgarts Kingdom	Королевства Rune-Midgarts
+is looking for any information	ищет любую информацию
+regarding the Z Gang.	о банде Z.
+There are three members:	В ней трое членов:
+Louis Von Silokens a.k.a.	Луи фон Силокенс, он же
+Louis, Martha Hertizan a.k.a.	Луи, Марта Гертизан, она же
+Martha, and Catfoii a.k.a.	Марта, и Кэтфой, он же
+Catfoii must be captured!	Кэтфой, — их нужно схватить!
+Oh, were you interested	О, тебя интересует
+in pursuing the criminals	преследование преступников
+listed in the Wanted notice?	из объявления о розыске?
+I'm sorry, but you're not	Извини, но ты ещё не
+ready for that kind of task...	готов к такому заданию...
+But I encourge you to train!	Но советую тебе тренироваться!
+Hello, Rune-Midgartian.	Приветствую, гражданин Rune-Midgarts.
+National Wanted Notice	Государственное объявление о розыске
+Z Gang	Банда Z
+What crimes did Z Gang commit?	Какие преступления совершила банда Z?
+Ah, were you interested	А, тебя интересует
+in pursuing the Z Gang?	преследование банды Z?
+Please carefully read the	Пожалуйста, внимательно прочитай
+Wanted notice posted right	объявление о розыске прямо
+next to me. We desperately	рядом со мной. Нам очень
+need help to catch them.	нужна помощь, чтобы их поймать.
+more about the Z Gang,	больше о банде Z,
+I suggest talking to	советую поговорить
+a knight named Valdes.	с рыцарем по имени Вальдес.
+He's fairly familiar with	Он довольно хорошо знает
+their brand of antics.	их выходки.
+Unfortunately, I fear	К сожалению, боюсь,
+that he may be ashamed	ему стыдно, что он
+of his failure to catch	не смог их поймать.
+them. However, I am sure	Однако я уверен,
+that he will be of service	что он пригодится тебе
+in your quest for justice.	в твоём поиске справедливости.
+You wanted to know more	Ты хотел узнать больше
+about the Z Gang members?	о членах банды Z?
+I don'tknow much about them,	Я немного о них знаю,
+but I can divulge what	но могу рассказать то
+little I've heard.	немногое, что слышал.
+Louis	Луи
+Martha	Марта
+Catfoii	Кэтфой
+Book of Forbidden Mystery?	Книга Запретной Тайны?
+Louis Von Silokens was	Луи фон Силокенс был
+the third son of the noble	третьим сыном знатной
+Silokens family which was	семьи Силокенс, которая
+ruined many years ago.	разорилась много лет назад.
+According to record, he failed	Согласно записям, он трижды провалился
+Magic Academy three times.	в Академии магии.
+It is believed that he formed	Считается, что он создал
+the Z Gang as a result of	банду Z из-за
+his personal failure. He	своего личного провала. Он
+also stole the Book of	также украл Книгу
+Forbidden Mystery from	Запретной Тайны из
+the Royal Library.	Королевской библиотеки.
+We must capture him and	Мы должны схватить его и
+retrieve that book before	вернуть книгу, прежде чем
+he can abuse its power.	он злоупотребит её силой.
+We need the help of the	Нам нужна помощь
+people in order to find him	людей, чтобы найти его
+and bring Louis to justice!	и привлечь Луи к ответственности!
+Martha Hertizan is the	Марта Гертизан —
+second daughter of Alberta's	вторая дочь семьи Гертизан
+Hertizan family. No one knows	из Alberta. Никто не знает,
+why she ran away from home	почему она сбежала из дома
+at the age of twenty.	в двадцать лет.
+Martha handles the Z Gang's	Марта отвечает за финансы банды Z.
+finances. It's a shame that	Жаль, что
+such a talented merchant	такая талантливая торговка
+has stooped to thievery. 	опустилась до воровства.
+We initially believed	Сначала мы считали,
+that Catfoii was just	что Кэтфой — просто
+Louis and Martha's pet	кот Луи и Марты...
+cat... But it's actually a	Но на самом деле это
+master criminal. Approach	гениальный преступник. Приближайся
+it with extreme caution!	к нему с крайней осторожностью!
+that animal. The true	это животное. Истинная
+nature of Catfoii is	природа Кэтфоя
+shrouded in mystery.	окутана тайной.
+That damned Z Gang seems	Эта проклятая банда Z, похоже,
+to be in the center of all the	в центре всех
+crime that's happening in	преступлений, что творятся в
+Rune-Midgard. They caused	Rune-Midgard. Они устроили
+a riot in Geffen by spreading	беспорядки в Geffen, распуская
+rumors about ghosts...	слухи о призраках...
+They poisoned the	Они отравили
+drinking water in the	питьевую воду в
+wells of Payon, seized	колодцах Payon, захватили
+countless goods, profited	множество товаров, наживались
+off illegal trade... The list	на незаконной торговле... Список
+just keeps going on and on...	всё не кончается...
+Oh, you were that nice	О, ты тот милый
+adventurer that dropped	искатель приключений, что заходил
+by the other day. How	на днях. Как
+What's that?! You really	Что?! Ты правда
+found the Z Gang's hideout,	нашёл укрытие банды Z,
+captured them, and retrieved	схватил их и вернул
+the forbidden book?	запретную книгу?
+Splendid! Just splendid!	Великолепно! Просто великолепно!
+On behalf of the king,	От имени короля
+let me give you a well	позволь вручить тебе вполне
+deserved reward. Thank	заслуженную награду. Спасибо
+you for your work on	за твою работу
+behalf of our kingdom!	на благо нашего королевства!
+Your bravery and ardent	Твоя храбрость и пылкий
+patriotism will forever	патриотизм навсегда
+be recorded in the annals	останутся в летописях
+of Rune-Midgarts history.	истории Rune-Midgarts.
+Congratulations! 	Поздравляю!
+All those that oppose	Все, кто посягает на
+the peace and safety of	мир и безопасность
+our kingdom will not be	нашего королевства, не избегнут
+spared the fury of our	гнева наших
+righteous swords!	праведных мечей!
+^666666*Urp*^000000 What?	^666666*Ик*^000000 Что?
+You here to... 	Ты здесь, чтобы...
+Um, commiserate	Э-э, посочувствовать
+about failing life too?	из-за неудачной жизни тоже?
+Are you Valdes?	Вы Вальдес?
+for your help...	за вашей помощью...
+^666666*Hiccup*^000000 Why~?	^666666*Ик*^000000 Почему~?
+I'm-I'm no good	Я-я уже никому
+to anybody anymore!	не нужен!
+The chief officer is worried about you.	Главный офицер волнуется за вас.
+That Z Gang...	Эта банда Z...
+Ruined my life!	Разрушила мою жизнь!
+My career, my pension...	Моя карьера, моя пенсия...
+It's all gone because	Всё пропало из-за
+of those damn criminals!	этих проклятых преступников!
+You? Capture them?	Ты? Схватить их?
+Good luck! Just... Just	Удачи! Только... Только
+try not to end up like me.	постарайся не кончить, как я.
+Oh, you want info-information?	О, тебе нужна ин-информация?
+^666666*Hic*^000000 Heh, scratch my back,	^666666*Ик*^000000 Хе, почеши мне спину,
+well, you know the rest.	ну, дальше ты знаешь.
+Heh, I just ran out of wine!	Хе, у меня только что кончилось вино!
+Gimme, um, ^0000FFMorroc Fruit Wine^000000!	Дай мне, э-э, ^0000FFMorocc Fruit Wine^000000!
+5 bottles! Then... Maybe...	5 бутылок! Тогда... Может...
+I'll tell you want you really	Я скажу тебе то, что ты правда
+wanna know. Heh heh~ ^666666*Hic!*^000000	хочешь знать. Хе-хе~ ^666666*Ик!*^000000
+R-really? Well...	П-правда? Ну...
+I don't care! Just	Мне плевать! Просто
+let me drink in peace!	дай мне выпить спокойно!
+Wha--? Who do you think	Что--? С кем ты, по-твоему,
+you're messing with, ^666666*Hic!*^000000	шутишь, ^666666*Ик!*^000000
+just comin' by to say ''bye?!''	заходя только сказать «пока»?!
+I useta be a knight once,	Я когда-то был рыцарем,
+you know that? I could	знаешь? Я бы тебе
+totally kick your--^666666*Urp!*^000000	запросто надавал--^666666*Ик!*^000000
+Heeeey yoooou~	Э-э-эй ты-ы-ы~
+You bring me wine?	Ты принёс мне вина?
+^666666*Sniff*^000000 Yeeesh, that	^666666*Нюх*^000000 Ох, как
+smeells good. This must	хорошо пахнет. Наверное,
+be it. Oh, yeah. Knight's	это оно. О да. Рыцарская
+honor. First I talk, then	честь. Сначала говорю, потом
+I can drink theesh...	могу выпить это...
+Well, maybe...	Ну, может...
+Just one tashte~	Лишь глоточек~
+^666666*Gulp Gulp Gulp*^000000	^666666*Глоть-глоть-глоть*^000000
+You just...	Вы только что...
+That was three bottles!	Это же были три бутылки!
+Ah, delicious!	А, вкуснотища!
+Alright, fellow,	Ладно, друг,
+now I feel better	теперь мне лучше,
+able to speak now~	могу говорить~
+(^666666Whaaaat~?^000000)	(^666666Что-о-о~?^000000)
+I assume you already know	Полагаю, ты уже знаешь
+the basic information about	основное о
+the Z Gang, their members,	банде Z, её членах
+et cetera. I'm not sure why	и прочем. Не уверен, почему
+they've gone on such a brazen	они вдруг так нагло
+crime spree so suddenly.	пустились в преступления.
+Their success is unprecedented:	Их успех беспрецедентен:
+they've even managed to elude	им даже удавалось раз за разом
+the Rogue Guild repeatedly.	ускользать от Гильдии разбойников.
+I investigated them six	Я расследовал их дела шесть
+months ago, but I was	месяцев назад, но меня
+dismissed for my failure.	уволили за провал.
+I am aware that the Z Gang	Я знаю, что у банды Z
+has many informers in their	много информаторов,
+employ, and that the Rogue	а Гильдия разбойников
+Guild are still investigating	до сих пор расследует
+the Z Gang on their own.	дела банды Z сама.
+I suggest meeting one	Советую встретиться с одной
+of the Rogue agents,	из агентов разбойников,
+Marybell, in the Rogue	Мэрибел, в Гильдии
+Guild. The password you	разбойников. Пароль, который
+must give her is ''^0000FFThe	нужно ей сказать: «^0000FFThe
+dawn is yet to come^000000.''	dawn is yet to come^000000.» (введи по-английски)
+That is all I can tell you.	Это всё, что я могу тебе сказать.
+Please give my regards to	Пожалуйста, передай от меня
+Marybell for me, and catch	привет Мэрибел и поймай
+those Z Gang bastards.	этих мерзавцев из банды Z.
+^666666*Sigh*^000000 I think I'll go rest	^666666*Вздох*^000000 Пожалуй, пойду
+a bit now. Good luck!	немного отдохну. Удачи!

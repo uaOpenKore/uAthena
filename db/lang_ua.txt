@@ -87657,3 +87657,303 @@ Whoa, what are you doin'	Ого, що ти тут
 here? I've got no beef with	робиш? Я проти тебе нічого
 you, but some Rogues, see,	не маю, але деякі розбійники, розумієш,
 some Rogues, have got a 	деякі розбійники мають
+lot of beef. Uh, what'd you	на неї великий зуб. Е, чого ти
+want? Not a fight, I hope.	хотів? Сподіваюся, не бійки.
+Those guys have been	Ті типи всім
+bothering everyone!	дошкуляють!
+Yeah, I guess you can	Так, мабуть, можна
+say we're united on this.	сказати, що ми тут заодно.
+Uh, I can't just give	Е, я не можу просто дати
+you that information	тобі цю інформацію,
+if you're not a member	якщо ти не член
+of our guild. But since	нашої гільдії. Але оскільки
+we're together on this,	ми тут заодно,
+I'll just ask for 10,000 zeny.	попрошу лише 10,000 zeny.
+Alright, I didn't charge	Гаразд, я взяв із тебе
+you much since the hideout	небагато, бо схованка —
+is a large warehouse in	великий склад у
+Comodo where I doubt you'll	Comodo, де ти навряд чи
+find anything. But who knows? 	щось знайдеш. Але хто знає? 
+Hey, this isn't enough	Гей, цього не вистачає
+money. I thought people	грошей. Я думав, люди
+in your job made more	твоєї професії заробляють
+zeny than this everyday!	більше zeny щодня!
+Alright, but I think	Гаразд, але, думаю,
+you'll need a little	тобі знадобиться трохи
+extra help finding that	допомоги, щоб знайти те
+place. I mean, Rogues are	місце. Тобто розбійники —
+hiding experts, and even	майстри ховатися, і навіть
+we had some trouble!	нам було непросто!
+Geez, I'm so sleepy...	Ох, як же хочеться спати...
+Everyone's out on a mission,	Усі на завданні,
+and I'm stuck here on guard	а я застряг тут на
+duty. When can I see some	варті. Коли ж знову буде
+action again? Ugh! Rogues	якась дія? Ох! Розбійники
+hate standing in one place!	ненавидять стояти на місці!
+Hey, pal. You part	Гей, друже. Ти
+of the guild? Nice.	з гільдії? Клас.
+If they sent you to help	Якщо тебе прислали
+out, well, there's nothing	допомогти, то тут нічого
+to do here. This place is	робити. Це місце
+pretty much cleaned out.	майже повністю вичищене.
+Oh, your guild musta	О, твоя гільдія, мабуть,
+sent you to help out.	прислала тебе допомогти.
+Yeah. We investigated.	Так. Ми розслідували.
+Didn't find anything.	Нічого не знайшли.
+The Z Gang's long gone.	Банди Z давно тут немає.
+Feel free to look	Можеш роззирнутися,
+around, but if you ask	але, як на
+me, it's a waste of time.	мене, це марна трата часу.
+Yeesh, I'm stuck here	Ох, я застряг тут,
+till I receive my new	поки не отримаю нових
+orders from the guild.	наказів від гільдії.
+They didn't... They didn't	Вони ж не... Вони ж не
+forget about me, did they?	забули про мене, правда?
+^3355FFThere is a small	^3355FFУ тіні цих ящиків
+safe hidden under the	захований невеликий
+shadows of these boxes.^000000	сейф.^000000
+Looks like the Z Gang	Схоже, банда Z
+forgot to take this with	забула забрати його
+them in their rush to escape.	з собою, поспіхом тікаючи.
+Hmmm... How do I open this?	Гм-м... Як же його відкрити?
+Is there a key, a switch,	Чи є ключ, перемикач,
+something I can use?	щось, чим можна скористатися?
+Hey, the safe opened!	Гей, сейф відчинився!
+Those switches must have	Мабуть, допомогли ті
+done the trick. Now...	перемикачі. Тепер...
+Let's look inside.	Зазирнімо всередину.
+Awesome! It's a huge	Чудово! Це величезний
+red diamond! Is this	червоний діамант! Невже це
+Ibrahim's Diamond	Diamond of Destruction
+of Destruction?	Ібрагіма?
+Zzz... Zzz...	Хр-р... Хр-р...
+Lucky for me, this	На щастя, цей
+guy is asleep. I better	тип спить. Краще
+sneak out of here, and	непомітно вибратися звідси й
+return this big diamond	якнайшвидше повернути цей великий діамант
+to Ibrahim as soon as I can.	Ібрагімові.
+There was something here	Тут щось було
+fixed to the ground, but now	прикріплене до землі, а тепер
+it looks like something yanked	схоже, що це щось силою
+it out forcefully. How weird.	вирвали. Як дивно.
+Oh well, I don't	Ну що ж, не думаю,
+think it's important.	що це важливо.
+near the whiskey barrels.^000000	біля бочок із віскі.^000000
+under the boxes' shadows.^000000	у тіні ящиків.^000000
+Ever since you captured	Відколи ти схопив
+the Z Gang, crime has gone	банду Z, злочинність
+down to an all time low.	впала до рекордно низького рівня.
+Thanks for helping us out~	Дякуємо за допомогу~
+Peace never lasts long...	Мир ніколи не триває довго...
+Some other fiends will	Якісь інші негідники
+replace the Z Gang soon.	скоро займуть місце банди Z.
+When that happens, I hope	Коли це станеться, сподіваюся,
+we can count on you again.	ми знову зможемо на тебе розраховувати.
+You're carrying far too	Ти зараз несеш надто
+much right now. Please	багато. Будь ласка,
+lighten your load by	полегши ношу,
+placing your items	поклавши речі
+in the Kafra Storage.	до Kafra Storage.
+Adventurers, this is	Шукачі пригод, це
+your chance to protect	ваш шанс захистити
+and serve your country!	свою країну й послужити їй!
+Please read the National	Будь ласка, прочитайте Державне
+Wanted Notice for more details.	оголошення про розшук.
+Attention, attention.	Увага, увага.
+The Homeland Security Office	Управління внутрішньої безпеки
+of the Rune-Midgarts Kingdom	Королівства Rune-Midgarts
+is looking for any information	шукає будь-яку інформацію
+regarding the Z Gang.	щодо банди Z.
+There are three members:	У ній троє членів:
+Louis Von Silokens a.k.a.	Луї фон Силокенс, він же
+Louis, Martha Hertizan a.k.a.	Луї, Марта Гертизан, вона ж
+Martha, and Catfoii a.k.a.	Марта, і Кетфой, він же
+Catfoii must be captured!	Кетфой, — їх треба схопити!
+Oh, were you interested	О, тебе цікавить
+in pursuing the criminals	переслідування злочинців
+listed in the Wanted notice?	з оголошення про розшук?
+I'm sorry, but you're not	Вибач, але ти ще не
+ready for that kind of task...	готовий до такого завдання...
+But I encourge you to train!	Але раджу тобі тренуватися!
+Hello, Rune-Midgartian.	Вітаю, громадянине Rune-Midgarts.
+National Wanted Notice	Державне оголошення про розшук
+Z Gang	Банда Z
+What crimes did Z Gang commit?	Які злочини скоїла банда Z?
+Ah, were you interested	А, тебе цікавить
+in pursuing the Z Gang?	переслідування банди Z?
+Please carefully read the	Будь ласка, уважно прочитай
+Wanted notice posted right	оголошення про розшук просто
+next to me. We desperately	біля мене. Нам дуже
+need help to catch them.	потрібна допомога, щоб їх спіймати.
+more about the Z Gang,	більше про банду Z,
+I suggest talking to	раджу поговорити
+a knight named Valdes.	з лицарем на ім'я Вальдес.
+He's fairly familiar with	Він досить добре знає
+their brand of antics.	їхні витівки.
+Unfortunately, I fear	На жаль, боюся,
+that he may be ashamed	йому соромно, що він
+of his failure to catch	не зміг їх спіймати.
+them. However, I am sure	Однак я певен,
+that he will be of service	що він стане тобі в пригоді
+in your quest for justice.	у твоєму пошуку справедливості.
+You wanted to know more	Ти хотів дізнатися більше
+about the Z Gang members?	про членів банди Z?
+I don'tknow much about them,	Я небагато про них знаю,
+but I can divulge what	але можу розповісти те
+little I've heard.	трохи, що чув.
+Louis	Луї
+Martha	Марта
+Catfoii	Кетфой
+Book of Forbidden Mystery?	Книга Забороненої Таємниці?
+Louis Von Silokens was	Луї фон Силокенс був
+the third son of the noble	третім сином знатної
+Silokens family which was	родини Силокенс, що
+ruined many years ago.	розорилася багато років тому.
+According to record, he failed	Згідно з записами, він тричі провалився
+Magic Academy three times.	в Академії магії.
+It is believed that he formed	Вважається, що він створив
+the Z Gang as a result of	банду Z через
+his personal failure. He	свій особистий провал. Він
+also stole the Book of	також викрав Книгу
+Forbidden Mystery from	Забороненої Таємниці з
+the Royal Library.	Королівської бібліотеки.
+We must capture him and	Ми мусимо схопити його й
+retrieve that book before	повернути книгу, перш ніж
+he can abuse its power.	він зловживе її силою.
+We need the help of the	Нам потрібна допомога
+people in order to find him	людей, щоб знайти його
+and bring Louis to justice!	й притягнути Луї до відповідальності!
+Martha Hertizan is the	Марта Гертизан —
+second daughter of Alberta's	друга донька родини Гертизан
+Hertizan family. No one knows	з Alberta. Ніхто не знає,
+why she ran away from home	чому вона втекла з дому
+at the age of twenty.	у двадцять років.
+Martha handles the Z Gang's	Марта відповідає за фінанси банди Z.
+finances. It's a shame that	Шкода, що
+such a talented merchant	така талановита торговка
+has stooped to thievery. 	опустилася до злодійства. 
+We initially believed	Спершу ми вважали,
+that Catfoii was just	що Кетфой — просто
+Louis and Martha's pet	кіт Луї й Марти...
+cat... But it's actually a	Але насправді це
+master criminal. Approach	геніальний злочинець. Підходь
+it with extreme caution!	до нього з крайньою обережністю!
+that animal. The true	цю тварину. Справжня
+nature of Catfoii is	природа Кетфоя
+shrouded in mystery.	оповита таємницею.
+That damned Z Gang seems	Ця клята банда Z, схоже,
+to be in the center of all the	в центрі всіх
+crime that's happening in	злочинів, що коїться в
+Rune-Midgard. They caused	Rune-Midgard. Вони влаштували
+a riot in Geffen by spreading	заворушення в Geffen, поширюючи
+rumors about ghosts...	чутки про привидів...
+They poisoned the	Вони отруїли
+drinking water in the	питну воду в
+wells of Payon, seized	криницях Payon, захопили
+countless goods, profited	безліч товарів, наживалися
+off illegal trade... The list	на незаконній торгівлі... Список
+just keeps going on and on...	усе не закінчується...
+Oh, you were that nice	О, ти той милий
+adventurer that dropped	шукач пригод, що заходив
+by the other day. How	днями. Як
+What's that?! You really	Що?! Ти справді
+found the Z Gang's hideout,	знайшов схованку банди Z,
+captured them, and retrieved	схопив їх і повернув
+the forbidden book?	заборонену книгу?
+Splendid! Just splendid!	Чудово! Просто чудово!
+On behalf of the king,	Від імені короля
+let me give you a well	дозволь вручити тобі цілком
+deserved reward. Thank	заслужену нагороду. Дякую
+you for your work on	за твою працю
+behalf of our kingdom!	на благо нашого королівства!
+Your bravery and ardent	Твоя хоробрість і палкий
+patriotism will forever	патріотизм назавжди
+be recorded in the annals	залишаться в літописах
+of Rune-Midgarts history.	історії Rune-Midgarts.
+Congratulations! 	Вітаю! 
+All those that oppose	Усі, хто посягає на
+the peace and safety of	мир і безпеку
+our kingdom will not be	нашого королівства, не уникнуть
+spared the fury of our	гніву наших
+righteous swords!	праведних мечів!
+^666666*Urp*^000000 What?	^666666*Ік*^000000 Що?
+You here to... 	Ти тут, щоб... 
+Um, commiserate	Е-е, поспівчувати
+about failing life too?	через невдале життя теж?
+Are you Valdes?	Ви Вальдес?
+for your help...	по вашу допомогу...
+^666666*Hiccup*^000000 Why~?	^666666*Ік*^000000 Чому~?
+I'm-I'm no good	Я-я вже нікому
+to anybody anymore!	не потрібен!
+The chief officer is worried about you.	Головний офіцер хвилюється за вас.
+That Z Gang...	Та банда Z...
+Ruined my life!	Зруйнувала моє життя!
+My career, my pension...	Моя кар'єра, моя пенсія...
+It's all gone because	Усе пропало через
+of those damn criminals!	тих клятих злочинців!
+You? Capture them?	Ти? Схопити їх?
+Good luck! Just... Just	Щасти! Тільки... Тільки
+try not to end up like me.	постарайся не скінчити, як я.
+Oh, you want info-information?	О, тобі потрібна ін-інформація?
+^666666*Hic*^000000 Heh, scratch my back,	^666666*Ік*^000000 Хе, почухай мені спину,
+well, you know the rest.	ну, далі ти знаєш.
+Heh, I just ran out of wine!	Хе, у мене щойно скінчилося вино!
+Gimme, um, ^0000FFMorroc Fruit Wine^000000!	Дай мені, е-е, ^0000FFMorocc Fruit Wine^000000!
+5 bottles! Then... Maybe...	5 пляшок! Тоді... Може...
+I'll tell you want you really	Я скажу тобі те, що ти справді
+wanna know. Heh heh~ ^666666*Hic!*^000000	хочеш знати. Хе-хе~ ^666666*Ік!*^000000
+R-really? Well...	С-справді? Ну...
+I don't care! Just	Мені байдуже! Просто
+let me drink in peace!	дай мені випити спокійно!
+Wha--? Who do you think	Що--? З ким ти, по-твоєму,
+you're messing with, ^666666*Hic!*^000000	жартуєш, ^666666*Ік!*^000000
+just comin' by to say ''bye?!''	заходячи лише сказати «бувай»?!
+I useta be a knight once,	Я колись був лицарем,
+you know that? I could	знаєш? Я б тобі
+totally kick your--^666666*Urp!*^000000	запросто надавав--^666666*Ік!*^000000
+Heeeey yoooou~	Е-е-ей ти-и-и~
+You bring me wine?	Ти приніс мені вина?
+^666666*Sniff*^000000 Yeeesh, that	^666666*Нюх*^000000 Ох, як
+smeells good. This must	добре пахне. Мабуть,
+be it. Oh, yeah. Knight's	це воно. О так. Лицарська
+honor. First I talk, then	честь. Спершу говорю, потім
+I can drink theesh...	можу випити оце...
+Well, maybe...	Ну, може...
+Just one tashte~	Лише ковточок~
+^666666*Gulp Gulp Gulp*^000000	^666666*Ковть-ковть-ковть*^000000
+You just...	Ви щойно...
+That was three bottles!	Це ж були три пляшки!
+Ah, delicious!	А, смакота!
+Alright, fellow,	Гаразд, друже,
+now I feel better	тепер мені краще,
+able to speak now~	можу говорити~
+(^666666Whaaaat~?^000000)	(^666666Що-о-о~?^000000)
+I assume you already know	Припускаю, ти вже знаєш
+the basic information about	основне про
+the Z Gang, their members,	банду Z, її членів
+et cetera. I'm not sure why	тощо. Не певен, чому
+they've gone on such a brazen	вони раптом так нахабно
+crime spree so suddenly.	пустилися в злочини.
+Their success is unprecedented:	Їхній успіх безпрецедентний:
+they've even managed to elude	їм навіть удавалося раз у раз
+the Rogue Guild repeatedly.	вислизати від Гільдії розбійників.
+I investigated them six	Я розслідував їхні справи шість
+months ago, but I was	місяців тому, але мене
+dismissed for my failure.	звільнили за провал.
+I am aware that the Z Gang	Я знаю, що в банди Z
+has many informers in their	багато інформаторів,
+employ, and that the Rogue	а Гільдія розбійників
+Guild are still investigating	досі розслідує
+the Z Gang on their own.	справи банди Z сама.
+I suggest meeting one	Раджу зустрітися з одною
+of the Rogue agents,	з агенток розбійників,
+Marybell, in the Rogue	Мерібел, у Гільдії
+Guild. The password you	розбійників. Пароль, який
+must give her is ''^0000FFThe	треба їй сказати: «^0000FFThe
+dawn is yet to come^000000.''	dawn is yet to come^000000.» (введи англійською)
+That is all I can tell you.	Це все, що я можу тобі сказати.
+Please give my regards to	Будь ласка, передай від мене
+Marybell for me, and catch	вітання Мерібел і спіймай
+those Z Gang bastards.	тих покидьків із банди Z.
+^666666*Sigh*^000000 I think I'll go rest	^666666*Зітхання*^000000 Мабуть, піду
+a bit now. Good luck!	трохи відпочину. Щасти!
