@@ -98157,3 +98157,303 @@ fire me if there's proof that	уволить меня, если есть доказательство,
 it might go off anytime!	что он может взорваться в любой момент!
 Then, when they're all	А потом, когда они все
 panicked, I calmly and	в панике, я спокойно и
+suavely offer a solution	любезно предложить решение,
+that looks like it works.	которое вроде бы работает.
+Of course, there's never	Конечно, никакой проблемы
+a problem to begin with...	и не было с самого начала...
+You're a con man.	Ты мошенник.
+Awww, don't look at	Ой, не смотри на меня
+me like that. I'm a real	так. Я настоящий
+scientist. Come on...	учёный. Ну хватит...
+Oh, come on...	Ой, да ладно...
+Look, why don't you head	Слушай, возвращайся
+back to my institute and	в мой институт
+check out my bookshelf?	и посмотри на книжную полку.
+I keep a small box there	Там стоит небольшая шкатулка,
+where I keep all sorts	где я храню всякие
+of nifty little goodies.	интересные штучки.
+You can have the very	Можешь забрать самое первое,
+first thing that pops out	что попадётся тебе
+of that box. I wonder if the	в той шкатулке. Интересно,
+goddess will grace you	одарит ли тебя богиня
+with good fortune. You	удачей. Может, достанешь
+might get something good~	что-то хорошее~
+Consider it your	Считай это своей
+payment for a job	платой за хорошо
+well done. Good work!	сделанную работу. Молодец!
+I expected nothing less	Другого я и не ждал
+from my star pupil!	от своего лучшего ученика!
+This guys' actually	Этот тип на самом деле
+pretty boring, but...	довольно скучный, но...
+I get free drinks if	Я пью задаром, если
+I can put up with him~	могу его терпеть~
+This tavern might look	Эта таверна может выглядеть
+luxurious and gorgeous,	роскошно и великолепно,
+but the drinks here stink!	но напитки тут мерзкие!
+I can mix better drinks	Я дома смешаю напитки
+at home, no sweat at all~	получше, без всяких усилий~
+^3355FFYou found the	^3355FFТы находишь
+pyrometer inside	пирометр в
+the closet.^000000	шкафу.^000000
+^3355FFYou find a bundle	^3355FFТы находишь пачку
+of reports carelessly	отчётов, небрежно
+stuck between some	засунутых между
+books on this bookshelf.^000000	книгами на полке.^000000
+^3355FFAfter a quick look,	^3355FFБегло всё осмотрев,
+you notice the grayish	ты замечаешь серовато-
+purple box that Gio was	фиолетовую шкатулку, о которой
+talking about it. You close	говорил Gio. Ты закрываешь
+your eyes, and reach inside	глаза и запускаешь руку в
+Gio's purple box of goodies.^000000	фиолетовую шкатулку Gio.^000000
+^3355FFWell, you've done all	^3355FFЧто ж, ты сделал здесь
+that you could here.	всё, что мог.
+Now would be a good time	Самое время вернуться
+to return to High Priest Zhed.^000000	к первосвященнику Zhed.^000000
+^3131FFCurrent Temperature: 2300 ThT^000000	^3131FFТекущая температура: 2300 ThT^000000
+I should take a few more	Надо сделать ещё несколько
+temperature measurements	замеров температуры,
+before I submit this report,	прежде чем сдавать отчёт,
+just to be absolutely sure.	просто чтобы быть уверенным.
+^3131FFCurrent Temperature: 2270 ThT^000000	^3131FFТекущая температура: 2270 ThT^000000
+^3131FFCurrent Temperature: 2500 ThT^000000	^3131FFТекущая температура: 2500 ThT^000000
+personnel can enter this	персонал может входить в эту
+area. Identify yourself!	зону. Назовись!
+Oh, I see. Well, I'm	А, понятно. Ну, это не я
+not the one that stamps	ставлю печати на отчёты.
+reports. Go inside and	Зайди внутрь и
+ask Sahedi to help you.	попроси Sahedi помочь.
+He's at the airship just	Он у дирижабля, к югу
+south of the train station.	от железнодорожной станции.
+Oh, you're that student	А, ты тот студент
+from the institute. I don't	из института. Кажется, мы
+think we're expecting	не ждём в ближайшее
+any reports soon.	время никаких отчётов.
+Oh, we just found out	О, мы только что выяснили,
+that the instruments we	что приборы, которыми мы
+used were faulty, so we	пользовались, были неисправны,
+had to revise our report.	так что пришлось переделать отчёт.
+Your tools were broken	Ваши инструменты были сломаны
+the first time? Okay, okay,	в первый раз? Ладно, ладно,
+I can understand that.	я могу это понять.
+Alright, you can pass.	Хорошо, можешь проходить.
+think I know you. Only	думаю, что знаю тебя. Только
+authorized personnel is	уполномоченный персонал имеет
+allowed in this area, so	доступ в эту зону, так что
+if you don't have any	если у тебя нет
+reason to be here...	причины тут быть...
+Um, Gio is sick right	Э-э, Gio сейчас болеет,
+now, so that's why he	поэтому он поручил мне
+had me fill out this report	заполнить этот бланк
+form and submit it for him.	отчёта и сдать его за него.
+Ah, so that's why his	А, так вот почему его
+report's late this time.	отчёт в этот раз опоздал.
+And here I thought he was	А я думал, что он
+just wasting his time on	опять тратит время на
+women and alcohol...	женщин и выпивку...
+Oh God! Why is the	Боже! Почему
+temperature so high?!	температура такая высокая?!
+We've had a few reports	У нас уже бывали такие
+like this in the past, but...	отчёты в прошлом, но...
+Is this... How bad is this?	Это... Насколько всё плохо?
+Oh... Oh, no!	О... О, нет!
+Yikes! I guess if it's	Ой! Наверное, если она
+higher than normal...	выше нормы...
+It might be bad?	Это может быть плохо?
+Should I activate	Может, включить
+the alarm? I don't...	тревогу? Я не...
+I don't wanna die!	Я не хочу умирать!
+You might want to calm	Сначала тебе стоит
+down first. I'll take a look	успокоиться. Я осмотрю
+around the camp, so please	лагерь, так что, пожалуйста,
+don't say anything that will	пока не говори ничего, что
+make anyone else panic for now.	может посеять панику.
+Please go ahead, and	Пожалуйста, иди и
+see if this camp will be	посмотри, будет ли этот лагерь
+safe from any disaster.	в безопасности от катастрофы.
+Oh, I'm not finished	О, я ещё не закончил
+investigating yet. Would	осмотр. Можешь
+you please wait a bit longer?	немного подождать?
+Sure, sure. Just make	Конечно, конечно. Только
+sure that you do a real	обязательно очень тщательно
+thorough check of everything	проверь для меня всё
+in the volcano for me, yeah?	в вулкане, ладно?
+I guess I can't hide it	Похоже, от тебя этого
+from you... The recent	не скрыть... В последнее
+activity of this volcano	время активность этого вулкана
+has recently been fairly...	стала довольно...
+disconcerting.	тревожной.
+^3355FFWait... You should take	^3355FFПостой... Стоит
+advantage of this situation.	воспользоваться ситуацией.
+This could be your chance to	Это может быть твой шанс
+intervene in the conflict	вмешаться в конфликт
+between two contries!^000000	между двумя странами!^000000
+^3355FFYou might not be able	^3355FFВозможно, ты не сможешь
+to stop their war, but	остановить их войну, но
+maybe you can distract	можно отвлечь их
+them with the threat	угрозой природной
+of natural disaster...^000000	катастрофы...^000000
+Huh? Are you serious?	А? Ты серьёзно?
+Thor Volcano's gonna	Вулкан Thor
+erupt?! We-we have to	извергнется?! Н-нам надо
+get the hell out of here!	сваливать отсюда к чёрту!
+It'll be a disaster, just	Это будет катастрофа,
+like it happened in the past!	как и когда-то в прошлом!
+Yes, I agree. There's	Да, согласен. Есть
+a good chance of an...	немалый шанс...
+explosion that'll cause	взрыва, который нанесёт
+a lot of collateral damage.	немалый ущерб вокруг.
+What are our chances?	Каковы наши шансы?
+How much time do we	Сколько у нас времени
+have to evacuate?	на эвакуацию?
+Well... Uh...	Ну... Э-э...
+According to my data...	По моим данным...
+Analysis... There's a 75%	Анализ... Есть 75%
+chance of eruption within	вероятность извержения
+the next thirty days.	в течение следующих тридцати дней.
+What?! We must report	Что?! Мы должны доложить
+this to the high priest	об этом первосвященнику
+immediately! Aitra!	немедленно! Aitra!
+This is an emergency.	Это чрезвычайная ситуация.
+Bring this message to	Отнеси это сообщение
+the high priest as soon	первосвященнику как можно
+as possible. And don't	скорее. И не
+forget to pack all your	забудь собрать все свои
+things before you leave.	вещи перед уходом.
+ ...Yes, sir.	 ...Да, сэр.
+Oh, this is a nightmare...	О, это кошмар...
+Will you please take your	Пожалуйста, отнеси свой
+report to your director, Gio?	отчёт своему директору, Gio.
+Hopefully he'll have some	Надеюсь, он посоветует,
+advice for what we can	что мы можем сделать
+do about this disaster...	с этой катастрофой...
+Argh, I'm so busy!	Ох, я так занят!
+I am Colonel Vito,	Я полковник Vito,
+and I'm in charge of	и я командую
+the Arunafeltz camp	лагерем Arunafeltz
+here in Thor Volcano.	здесь, в вулкане Thor.
+What's your name, soldier?	Как твоё имя, солдат?
+Hmpf! That's a weakling's	Хм! Это имя
+name! I can tell that your	слабака! Я вижу, что твой
+mind and body are too weak!	разум и тело слишком слабы!
+That won't do. How will you	Так не годится. Как ты
+be worthy of serving the	будешь достоин служить
+beautiful, graceful Freya?	прекрасной, грациозной Freya?
+You need more training.	Тебе нужно больше тренироваться.
+Take a break first, and	Сначала отдохни и
+prepare yourself. We will	подготовься. Мы начнём,
+begin as soon as you're ready.	как только ты будешь готов.
+First, we need to take	Сначала надо заняться
+care of that weak mind	твоим слабым
+of yours. This first	разумом. Первое
+training exercise will	тренировочное упражнение
+be verbal based.	будет словесным.
+Question one!	Вопрос первый!
+Who do we fight for?	За кого мы сражаемся?
+Who do we live for?	Ради кого мы живём?
+Freya	Freya
+You idiot!	Идиот!
+Right! Freya is not only	Верно! Freya не только
+a goddess of love, but she's	богиня любви, она
+also a goddess of war.	ещё и богиня войны.
+We are on a sacred mission	У нас священная миссия:
+to recover the pieces of	вернуть ей части
+Ymir's Heart for her sake.	Сердца Ymir.
+Freya was greatly wounded	Freya была тяжело ранена
+in the war among gods,	в войне между богами,
+humans, and demons.	людьми и демонами.
+Odin, the leader of the	Odin, вождь
+gods, tried to help her, but	богов, пытался помочь ей,
+even his power wasn't enough.	но даже его силы не хватило.
+Odin did advise her to	Odin посоветовал ей
+obtain Ymir's Heart, as	добыть Сердце Ymir, ведь
+it would fully recover her	оно полностью восстановило бы
+powers. That is why we are	её силы. Вот почему мы
+preparing for war: we must	готовимся к войне: мы должны
+obtain Ymir's Heart for Freya!	добыть Сердце Ymir для Freya!
+DO YOU UNDERSTAND?!	ПОНЯТНО?!
+Now, there's a country	Так вот, есть страна,
+called the Rune-Midgarts	которая называется Королевство
+Kingdom that's full of fools.	Rune-Midgarts, полная дураков.
+Their ancestors branded us	Их предки заклеймили нас
+as heretics and drove us	еретиками и изгнали
+to this deserted land.	на эту пустынную землю.
+We cannot forgive how they	Мы не можем простить, что они
+denied us our freedom to	лишили нас свободы
+worship Freya. Our people	поклоняться Freya. Наш народ
+will have revenge on them.	им отомстит.
+Mark my word, soldier.	Запомни мои слова, солдат.
+Now, repeat after me.	А теперь повторяй за мной.
+^FF0000as a devoted servant	^FF0000as a devoted servant
+of Goddess Freya	of Goddess Freya
+as a devoted servant	как преданный слуга
+of Goddess Freya, the	богини Freya,
+patron saint of the	покровительницы
+great Arunafeltz,^000000	великой Arunafeltz,^000000
+^FF0000I pledge my honor to	^FF0000I pledge my honor to
+overthrow our mortal enemy	overthrow our mortal enemy
+I pledge my honor to	Я клянусь честью
+overthrow our mortal enemy,	свергнуть нашего смертельного врага,
+^FF0000I will show no mercy^000000	^FF0000I will show no mercy^000000
+I will show no mercy.	Я не буду знать пощады.
+Nothing will stay my hand.^000000	Ничто не остановит мою руку.^000000
+^FF0000I shall devote	^FF0000I shall devote
+my entire life^000000	my entire life^000000
+I shall devote my	Я посвящу всю
+entire life to the	свою жизнь
+full recovery of	полному исцелению
+Goddess Freya.^000000	богини Freya.^000000
+^FF0000Down with the	^FF0000Down with the
+Down with the	Down with the
+Good. Now you know the	Хорошо. Теперь ты знаешь,
+kind of attitude that you	какой дух должен иметь
+must have as a holy warrior	святой воин
+in Freya's service. That	на службе Freya. На этом
+is all for the first exercise,	первое упражнение всё,
+but there's one more left.	но осталось ещё одно.
+Before we actually do	Прежде чем мы возьмёмся
+the 2nd training exercise,	за второе тренировочное упражнение,
+I have a duty to assign to	я должен поручить тебе
+you. Find the huge pipe zone	задание. Найди большую зону труб
+to the north of this building	к северу от этого здания
+and find any broken machines.	и найди сломанные машины.
+Inspect the machines	Осмотри машины
+in the pipe zone to the	в зоне труб к
+north of this building.	северу от этого здания.
+Don't dawdle: move out!	Не мешкай: вперёд!
+Good work. Remember	Хорошая работа. Помни,
+that your first priority is to	что твоя первоочередная задача —
+check the control panel.	проверять пульт управления.
+It needs to be regularly	Его нужно регулярно
+inspected since it controls	осматривать, ведь он управляет
+the camp's energy resources.	энергоресурсами лагеря.
+Now it's time for the	Теперь время для
+second training exercise	второго тренировочного упражнения,
+which will strengthen your	которое укрепит твоё
+body. See the dummy in	тело. Видишь чучело
+front of you? Practice by	перед собой? Тренируйся:
+chopping it 10 times. Go!	рубани его 10 раз. Вперёд!
+What do you mean by chop?	Что значит «рубануть»?
+Chop...? It's a hand chop.	Рубануть...? Это удар ребром ладони.
+You strike the enemy with	Бьёшь врага
+the bottom of your hand	ребром ладони,
+like a knife blade. How	словно лезвием ножа. Как
+did you join the army	ты попал в армию,
+without knowing that?	не зная этого?
+The more you train,	Чем больше тренируешься,
+the stronger you become.	тем сильнее становишься.
+As you grow stronger, so	Чем сильнее ты становишься,
+does Freya's holy troops.	тем сильнее святое войско Freya.
+Train everyday, and don't	Тренируйся каждый день и
+you ever slack off!	никогда не ленись!
+That is all for your	На этом твоя
+training. If you have	тренировка всё. Если есть
+any questions about camp	вопросы о жизни
+life, go ask Sahedi right	в лагере, спроси Sahedi прямо
+outside this building.	у этого здания.
+(^333333Well... I think	(^333333Ну... Думаю,
+I will go back to	я вернусь к
+Sahedi. Hopefully,	Sahedi. Надеюсь,
+he'll think of me as	он будет считать меня
+a geological researcher	исследователем-геологом,
+instead of as a soldier.^000000)	а не солдатом.^000000)
+We must be ever	Мы должны всегда

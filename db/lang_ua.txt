@@ -98157,3 +98157,303 @@ fire me if there's proof that	звільнити мене, якщо є доказ,
 it might go off anytime!	що він може вибухнути будь-коли!
 Then, when they're all	А тоді, коли вони всі
 panicked, I calmly and	в паніці, я спокійно й
+suavely offer a solution	люб'язно запропонувати рішення,
+that looks like it works.	яке ніби працює.
+Of course, there's never	Звісно, ніякої проблеми
+a problem to begin with...	й не було від початку...
+You're a con man.	Ти шахрай.
+Awww, don't look at	Ой, не дивись на мене
+me like that. I'm a real	так. Я справжній
+scientist. Come on...	науковець. Ну годі...
+Oh, come on...	Ой, та годі...
+Look, why don't you head	Слухай, повертайся
+back to my institute and	до мого інституту
+check out my bookshelf?	і подивись на книжкову полицю.
+I keep a small box there	Там стоїть невеличка скринька,
+where I keep all sorts	де я тримаю всякі
+of nifty little goodies.	цікаві дрібнички.
+You can have the very	Можеш забрати найперше,
+first thing that pops out	що трапиться тобі
+of that box. I wonder if the	в тій скриньці. Цікаво, чи
+goddess will grace you	обдарує тебе богиня
+with good fortune. You	удачею. Може, дістанеш
+might get something good~	щось хороше~
+Consider it your	Вважай це своєю
+payment for a job	платнею за добре
+well done. Good work!	виконану роботу. Молодець!
+I expected nothing less	Іншого я й не чекав
+from my star pupil!	від свого найкращого учня!
+This guys' actually	Цей тип насправді
+pretty boring, but...	досить нудний, але...
+I get free drinks if	Я п'ю задарма, якщо
+I can put up with him~	можу його терпіти~
+This tavern might look	Ця таверна може виглядати
+luxurious and gorgeous,	розкішно й чудово,
+but the drinks here stink!	але напої тут гидкі!
+I can mix better drinks	Я вдома змішаю кращі
+at home, no sweat at all~	напої, без жодних зусиль~
+^3355FFYou found the	^3355FFТи знаходиш
+pyrometer inside	пірометр у
+the closet.^000000	шафі.^000000
+^3355FFYou find a bundle	^3355FFТи знаходиш пачку
+of reports carelessly	звітів, недбало
+stuck between some	засунутих між
+books on this bookshelf.^000000	книжками на полиці.^000000
+^3355FFAfter a quick look,	^3355FFПобіжно оглянувши все,
+you notice the grayish	ти помічаєш сірувато-
+purple box that Gio was	фіолетову скриньку, про яку
+talking about it. You close	говорив Gio. Ти заплющуєш
+your eyes, and reach inside	очі й сягаєш рукою у
+Gio's purple box of goodies.^000000	фіолетову скриньку Gio.^000000
+^3355FFWell, you've done all	^3355FFЩо ж, ти зробив тут
+that you could here.	усе, що міг.
+Now would be a good time	Саме час повернутися
+to return to High Priest Zhed.^000000	до первосвященика Zhed.^000000
+^3131FFCurrent Temperature: 2300 ThT^000000	^3131FFПоточна температура: 2300 ThT^000000
+I should take a few more	Треба зробити ще кілька
+temperature measurements	замірів температури,
+before I submit this report,	перш ніж здавати звіт,
+just to be absolutely sure.	просто щоб бути певним.
+^3131FFCurrent Temperature: 2270 ThT^000000	^3131FFПоточна температура: 2270 ThT^000000
+^3131FFCurrent Temperature: 2500 ThT^000000	^3131FFПоточна температура: 2500 ThT^000000
+personnel can enter this	персонал може входити в цю
+area. Identify yourself!	зону. Назвися!
+Oh, I see. Well, I'm	А, зрозуміло. Ну, це не я
+not the one that stamps	ставлю печатки на звіти.
+reports. Go inside and	Зайди всередину й
+ask Sahedi to help you.	попроси Sahedi допомогти.
+He's at the airship just	Він біля дирижабля, на південь
+south of the train station.	від залізничної станції.
+Oh, you're that student	А, ти той студент
+from the institute. I don't	з інституту. Здається, ми
+think we're expecting	не чекаємо найближчим
+any reports soon.	часом жодних звітів.
+Oh, we just found out	О, ми щойно з'ясували,
+that the instruments we	що прилади, якими ми
+used were faulty, so we	користувалися, були несправні,
+had to revise our report.	тож довелося переробити звіт.
+Your tools were broken	Ваші інструменти були зламані
+the first time? Okay, okay,	першого разу? Гаразд, гаразд,
+I can understand that.	я можу це зрозуміти.
+Alright, you can pass.	Добре, можеш проходити.
+think I know you. Only	думаю, що знаю тебе. Лише
+authorized personnel is	уповноважений персонал має
+allowed in this area, so	доступ до цієї зони, тож
+if you don't have any	якщо в тебе немає
+reason to be here...	причини тут бути...
+Um, Gio is sick right	Е-е, Gio зараз хворий,
+now, so that's why he	тому він доручив мені
+had me fill out this report	заповнити цей бланк
+form and submit it for him.	звіту й здати його за нього.
+Ah, so that's why his	А, то ось чому його
+report's late this time.	звіт цього разу запізнився.
+And here I thought he was	А я думав, що він
+just wasting his time on	знову марнує час на
+women and alcohol...	жінок і випивку...
+Oh God! Why is the	Боже! Чому
+temperature so high?!	температура така висока?!
+We've had a few reports	У нас уже бували такі
+like this in the past, but...	звіти в минулому, але...
+Is this... How bad is this?	Це... Наскільки все погано?
+Oh... Oh, no!	О... О, ні!
+Yikes! I guess if it's	Ой! Мабуть, якщо вона
+higher than normal...	вища за норму...
+It might be bad?	Це може бути погано?
+Should I activate	Може, увімкнути
+the alarm? I don't...	тривогу? Я не...
+I don't wanna die!	Я не хочу помирати!
+You might want to calm	Спершу тобі варто
+down first. I'll take a look	заспокоїтися. Я огляну
+around the camp, so please	табір, тож, будь ласка,
+don't say anything that will	поки не кажи нічого, що
+make anyone else panic for now.	може посіяти паніку.
+Please go ahead, and	Будь ласка, іди і
+see if this camp will be	подивись, чи буде цей табір
+safe from any disaster.	у безпеці від катастрофи.
+Oh, I'm not finished	О, я ще не закінчив
+investigating yet. Would	огляд. Можеш
+you please wait a bit longer?	трохи зачекати?
+Sure, sure. Just make	Звісно, звісно. Тільки
+sure that you do a real	обов'язково дуже ретельно
+thorough check of everything	перевір для мене все
+in the volcano for me, yeah?	у вулкані, гаразд?
+I guess I can't hide it	Мабуть, від тебе цього
+from you... The recent	не приховати... Останнім
+activity of this volcano	часом активність цього вулкана
+has recently been fairly...	стала досить...
+disconcerting.	тривожною.
+^3355FFWait... You should take	^3355FFСтривай... Варто
+advantage of this situation.	скористатися ситуацією.
+This could be your chance to	Це може бути твій шанс
+intervene in the conflict	втрутитися в конфлікт
+between two contries!^000000	між двома країнами!^000000
+^3355FFYou might not be able	^3355FFМожливо, ти не зможеш
+to stop their war, but	зупинити їхню війну, але
+maybe you can distract	можна відволікти їх
+them with the threat	загрозою природної
+of natural disaster...^000000	катастрофи...^000000
+Huh? Are you serious?	Га? Ти серйозно?
+Thor Volcano's gonna	Вулкан Thor
+erupt?! We-we have to	вибухне?! Н-нам треба
+get the hell out of here!	тікати звідси к бісу!
+It'll be a disaster, just	Це буде катастрофа,
+like it happened in the past!	як і колись у минулому!
+Yes, I agree. There's	Так, згоден. Є
+a good chance of an...	неабиякий шанс...
+explosion that'll cause	вибуху, що завдасть
+a lot of collateral damage.	чималої шкоди довкола.
+What are our chances?	Які наші шанси?
+How much time do we	Скільки в нас часу
+have to evacuate?	на евакуацію?
+Well... Uh...	Ну... Е-е...
+According to my data...	За моїми даними...
+Analysis... There's a 75%	Аналіз... Існує 75%
+chance of eruption within	імовірність виверження
+the next thirty days.	протягом наступних тридцяти днів.
+What?! We must report	Що?! Ми мусимо доповісти
+this to the high priest	про це первосвященику
+immediately! Aitra!	негайно! Aitra!
+This is an emergency.	Це надзвичайна ситуація.
+Bring this message to	Віднеси це повідомлення
+the high priest as soon	первосвященику якомога
+as possible. And don't	швидше. І не
+forget to pack all your	забудь зібрати всі свої
+things before you leave.	речі перед відходом.
+ ...Yes, sir.	 ...Так, пане.
+Oh, this is a nightmare...	О, це жах...
+Will you please take your	Будь ласка, віднеси свій
+report to your director, Gio?	звіт своєму директору, Gio.
+Hopefully he'll have some	Сподіваюся, він порадить,
+advice for what we can	що ми можемо зробити
+do about this disaster...	з цією катастрофою...
+Argh, I'm so busy!	Ох, я такий зайнятий!
+I am Colonel Vito,	Я полковник Vito,
+and I'm in charge of	і я командую
+the Arunafeltz camp	табором Arunafeltz
+here in Thor Volcano.	тут, у вулкані Thor.
+What's your name, soldier?	Як твоє ім'я, солдате?
+Hmpf! That's a weakling's	Хм! Це ім'я
+name! I can tell that your	слабака! Я бачу, що твій
+mind and body are too weak!	розум і тіло надто слабкі!
+That won't do. How will you	Так не годиться. Як ти
+be worthy of serving the	будеш гідним служити
+beautiful, graceful Freya?	прекрасній, граційній Freya?
+You need more training.	Тобі треба більше тренуватися.
+Take a break first, and	Спершу відпочинь і
+prepare yourself. We will	підготуйся. Ми почнемо,
+begin as soon as you're ready.	щойно ти будеш готовий.
+First, we need to take	Спершу треба взятися
+care of that weak mind	за твій слабкий
+of yours. This first	розум. Перша
+training exercise will	тренувальна вправа
+be verbal based.	буде словесною.
+Question one!	Питання перше!
+Who do we fight for?	За кого ми боремося?
+Who do we live for?	Заради кого ми живемо?
+Freya	Freya
+You idiot!	Ідіот!
+Right! Freya is not only	Правильно! Freya не лише
+a goddess of love, but she's	богиня кохання, вона
+also a goddess of war.	ще й богиня війни.
+We are on a sacred mission	У нас священна місія:
+to recover the pieces of	повернути їй частини
+Ymir's Heart for her sake.	Серця Ymir.
+Freya was greatly wounded	Freya була тяжко поранена
+in the war among gods,	у війні між богами,
+humans, and demons.	людьми та демонами.
+Odin, the leader of the	Odin, вождь
+gods, tried to help her, but	богів, намагався допомогти їй,
+even his power wasn't enough.	та навіть його сили не вистачило.
+Odin did advise her to	Odin порадив їй
+obtain Ymir's Heart, as	здобути Серце Ymir, бо
+it would fully recover her	воно повністю відновило б
+powers. That is why we are	її сили. Ось чому ми
+preparing for war: we must	готуємося до війни: ми мусимо
+obtain Ymir's Heart for Freya!	здобути Серце Ymir для Freya!
+DO YOU UNDERSTAND?!	ЗРОЗУМІЛО?!
+Now, there's a country	Так от, є країна,
+called the Rune-Midgarts	що зветься Королівство
+Kingdom that's full of fools.	Rune-Midgarts, повна дурнів.
+Their ancestors branded us	Їхні предки затаврували нас
+as heretics and drove us	єретиками й вигнали
+to this deserted land.	на цю пустельну землю.
+We cannot forgive how they	Ми не можемо пробачити, що вони
+denied us our freedom to	позбавили нас свободи
+worship Freya. Our people	вклонятися Freya. Наш народ
+will have revenge on them.	їм помститься.
+Mark my word, soldier.	Запам'ятай мої слова, солдате.
+Now, repeat after me.	А тепер повторюй за мною.
+^FF0000as a devoted servant	^FF0000as a devoted servant
+of Goddess Freya	of Goddess Freya
+as a devoted servant	як відданий слуга
+of Goddess Freya, the	богині Freya,
+patron saint of the	покровительки
+great Arunafeltz,^000000	великої Arunafeltz,^000000
+^FF0000I pledge my honor to	^FF0000I pledge my honor to
+overthrow our mortal enemy	overthrow our mortal enemy
+I pledge my honor to	Я присягаю честю
+overthrow our mortal enemy,	повалити нашого смертельного ворога,
+^FF0000I will show no mercy^000000	^FF0000I will show no mercy^000000
+I will show no mercy.	Я не знатиму пощади.
+Nothing will stay my hand.^000000	Ніщо не зупинить моєї руки.^000000
+^FF0000I shall devote	^FF0000I shall devote
+my entire life^000000	my entire life^000000
+I shall devote my	Я присвячу все
+entire life to the	своє життя
+full recovery of	повному одужанню
+Goddess Freya.^000000	богині Freya.^000000
+^FF0000Down with the	^FF0000Down with the
+Down with the	Down with the
+Good. Now you know the	Добре. Тепер ти знаєш,
+kind of attitude that you	який дух повинен мати
+must have as a holy warrior	святий воїн
+in Freya's service. That	на службі Freya. На цьому
+is all for the first exercise,	перша вправа все,
+but there's one more left.	але лишилася ще одна.
+Before we actually do	Перш ніж ми візьмемося
+the 2nd training exercise,	за другу тренувальну вправу,
+I have a duty to assign to	маю доручити тобі
+you. Find the huge pipe zone	завдання. Знайди велику зону труб
+to the north of this building	на північ від цієї будівлі
+and find any broken machines.	і знайди зламані машини.
+Inspect the machines	Оглянь машини
+in the pipe zone to the	в зоні труб на
+north of this building.	північ від цієї будівлі.
+Don't dawdle: move out!	Не барися: вперед!
+Good work. Remember	Добра робота. Пам'ятай,
+that your first priority is to	що твоє першочергове завдання —
+check the control panel.	перевіряти пульт керування.
+It needs to be regularly	Його треба регулярно
+inspected since it controls	оглядати, бо він керує
+the camp's energy resources.	енергоресурсами табору.
+Now it's time for the	Тепер час для
+second training exercise	другої тренувальної вправи,
+which will strengthen your	яка зміцнить твоє
+body. See the dummy in	тіло. Бачиш опудало
+front of you? Practice by	перед собою? Тренуйся:
+chopping it 10 times. Go!	рубони його 10 разів. Вперед!
+What do you mean by chop?	Що означає «рубонути»?
+Chop...? It's a hand chop.	Рубонути...? Це удар ребром долоні.
+You strike the enemy with	Б'єш ворога
+the bottom of your hand	ребром долоні,
+like a knife blade. How	мов лезом ножа. Як
+did you join the army	ти потрапив до армії,
+without knowing that?	не знаючи цього?
+The more you train,	Що більше тренуєшся,
+the stronger you become.	то сильнішим стаєш.
+As you grow stronger, so	Що сильнішим ти стаєш,
+does Freya's holy troops.	то сильніше святе військо Freya.
+Train everyday, and don't	Тренуйся щодня і
+you ever slack off!	ніколи не лінуйся!
+That is all for your	На цьому твоє
+training. If you have	тренування все. Якщо маєш
+any questions about camp	питання про життя
+life, go ask Sahedi right	в таборі, спитай Sahedi одразу
+outside this building.	біля цієї будівлі.
+(^333333Well... I think	(^333333Ну... Думаю,
+I will go back to	я повернуся до
+Sahedi. Hopefully,	Sahedi. Сподіваюся,
+he'll think of me as	він вважатиме мене
+a geological researcher	дослідником-геологом,
+instead of as a soldier.^000000)	а не солдатом.^000000)
+We must be ever	Ми мусимо завжди
