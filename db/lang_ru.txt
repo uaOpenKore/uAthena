@@ -83757,3 +83757,603 @@ for your return, adventurer.	твоего возвращения, искатель приключений.
 Ah, yes. You must be	А, да. Ты, наверное,
 wondering how such a small	удивляешься, как такой маленький
 dagger can contain such power.	кинжал может обладать такой силой.
+It's simple. I cast forbidden	Всё просто. Я накладываю запретную
+curse magic to inbue the dagger^FFFFFF ^000000 with its awesome destructiveness.	магию проклятия, чтобы придать кинжалу^FFFFFF ^000000 его ужасную разрушительную силу.
+The curse I cast is so	Проклятие, которое я накладываю, такое
+powerful that if I use it on	мощное, что если применить его к
+a metal dagger, it would	металлическому кинжалу, тот
+immediately melt down. Ogre	сразу расплавится. Клык
+tooth is the only material that	огра — единственный материал, который
+can withstand the curse magic.	выдерживает магию проклятия.
+fair to warn you that	честно предупредить, что
+the power of the curse	сила проклятия
+is such that the more you	такова, что чем больше
+use the Grimtooth, the more^FFFFFF ^000000 it burns away at your very soul...	пользуешься Grimtooth, тем больше^FFFFFF ^000000 он выжигает саму твою душу...
+I am willing to forge	Я готов выковать
+the Grimtooth if you can	Grimtooth, если ты сможешь
+prove worthy to wield its	доказать, что достоин владеть его
+power and provide all of the	силой, и принесёшь все
+materials I need to create it.	материалы, нужные для его создания.
+I don't need the	Мне не нужен
+Emperium to create	Emperium, чтобы создать
+the accursed sword, but I do	проклятый меч, но я
+require you to prove that you	требую, чтобы ты доказал, что
+are worthy of the Grimtooth's	достоин силы Grimtooth.
+power. Can you truly handle it?	Правда ли ты с ней справишься?
+So you're telling me that	То есть ты говоришь, что
+you want a sword that's been	хочешь меч, проклятый
+cursed by all the souls that've	всеми душами, погибшими
+died from the thousands of death sentences it has carried out?	от тысяч смертных приговоров, которые он исполнил?
+Ha ha ha! Very interesting!	Ха-ха-ха! Очень интересно!
+Yes... Each time this	Да... Каждый раз, когда этот
+sword cut down a guilty	меч рубил виновного
+criminal, the blade was	преступника, лезвие
+cursed by the rage and	проклинали ярость и
+regret of the slain.	сожаление казнённых.
+Over time, the Executioner	Со временем Executioner
+accumulated a truly dreadful	накопил поистине ужасную
+power from the hatred of those	силу из ненависти тех,
+it had killed. However, he who	кого он убил. Однако тот, кто
+uses this sword risks becoming consumed by insanity and hatred.	пользуется этим мечом, рискует, что его поглотят безумие и ненависть.
+The last person for whom	Последний человек, для которого
+I created this sword asked	я создал этот меч, попросил
+me to destroy it, fearing that	меня уничтожить его, боясь,
+it would corrupt his mind with	что он испортит его разум
+its bloodlust. But if you think^FFFFFF ^000000 you can endure, I may forge it...	своей жаждой крови. Но если думаешь,^FFFFFF ^000000 что выдержишь, я, может, его выкую...
+Those are the items I need	Вот предметы, которые мне нужны,
+to create a sword imbued with	чтобы создать меч, наполненный
+evil power. As for the Emperium, consider it my test to see if you	злой силой. А Emperium считай моим испытанием, правда ли
+are truly capable of wielding	ты способен владеть
+the accursed Executioner...	проклятым Executioner...
+That a fact?	Правда?
+You've forgotten	Ты забыл
+Hm, you still need to	Хм, тебе ещё нужно
+Hm. I still need	Хм. Мне ещё нужно
+You have everything I need	У тебя есть всё, что мне нужно
+I see that you have	Вижу, у тебя есть
+Hmpf...	Хмпф...
+It's been a while since	Давно никто
+someone has come this	не приходил этим
+way. Not too many people	путём. Здесь немного людей
+pass by here, so I rarely	проходит, так что я редко
+brings you here?	привело тебя сюда?
+Actually, um,	Вообще-то, э-э,
+^FF00001 Emperium^000000,	^FF00001 Emperium^000000,
+^FF00003 Tentacles^000000,	^FF00003 Tentacles^000000,
+^FF000025 Amulets^000000,	^FF000025 Amulets^000000,
+^FF00001 Coal^000000, and	^FF00001 Coal^000000, and
+^FF00001 Necklace of Oblivion^000000.	^FF00001 Necklace of Oblivion^000000.
+You've brought	Ты принёс
+Ah, so you've	А, значит, ты
+already met with	уже встретился с
+Morf? When you get	Морфом? Когда будет
+the chance, please give	возможность, передай, пожалуйста,
+him my regards and let	ему привет и скажи,
+him know that I'm doing well.	что у меня всё хорошо.
+^FF00001 Coal^000000,	^FF00001 Coal^000000,
+^FF00003 Trunks^000000,	^FF00003 Trunks^000000,
+^FF00003 Old Hilts^000000,	^FF00003 Old Hilts^000000,
+^FF000050 Orge Teeth^000000, and	^FF000050 Orge Teeth^000000, and
+^FF00001 Foolishness of the Blind^000000.	^FF00001 Foolishness of the Blind^000000.
+^3355FF*Rub Rub Rub Rub*	^3355FF*Тру-тру-тру-тру*
+*Rub-Rub-Rub-Rub*^000000	*Тру-тру-тру-тру*^000000
+^3355FF*Rub-Rub-Rub-Rub*	^3355FF*Тру-тру-тру-тру*
+*Rub Rub Rub Rub*^000000	*Тру-тру-тру-тру*^000000
+^3355FFMorf has fallen	^3355FFМорф упал
+If you really want to	Если ты правда хочешь
+Excuse me, but...	Простите, но...
+^FF00009 Rubies^000000,	^FF00009 Rubies^000000,
+^FF00006 Blades of Darkness^000000,	^FF00006 Blades of Darkness^000000,
+^FF00009 Bloody Edges^000000, and	^FF00009 Bloody Edges^000000, and
+^FF00001 Loki's Whisper^000000.	^FF00001 Loki's Whisper^000000.
+one of the doomed swords.	один из обречённых мечей.
+Anyway, I really	Как бы то ни было, я правда
+Hold on, you're carrying	Погоди, ты несёшь
+I don't believe it!	Не могу поверить!
+My student in the Geffen	Мой ученик в Башне
+Tower has not reported back to	Geffen не отчитался
+about his research project,	о своём исследовательском проекте,
+so I would like for you to find	так что я хотел бы, чтобы ты нашёл
+him and retrieve the report	его и забрал отчёт
+for me. Not a big deal, right?	для меня. Ничего сложного, да?
+The title of his report	Его отчёт должен называться
+should be, "^7151FFMonster Life	«^7151FFЖизнь монстров
+in the Geffen Area^000000", so	в районе Geffen^000000», так что
+please remember that.	пожалуйста, запомни.
+Ah, and my student's	А, и моего ученика
+name is Enoz.	зовут Эноз.
+I have a favor to ask of you.	У меня к тебе просьба.
+Please bring me the	Пожалуйста, принеси мне
+expression on your face?	у тебя на лице?
+As a matter of fact,	На самом деле,
+^3151FFThe piece of tablet	^3151FFОбломок таблички,
+that you have is shining	который у тебя, сияет
+to something in the area.	на что-то в этой местности.
+Nothing...	Ничего...
+^3151FFIt's a training dummy	^3151FFЭто тренировочный манекен
+revealing a numeric keypad.	открывая цифровую клавиатуру.
+^3151FFThe machine responds to	^3151FFМашина реагирует на
+Hey you!	Эй, ты!
+looking at?!	на что пялишься?!
+You see this here?	Видишь вот это?
+It's where I found the	Здесь я нашёл
+Skirt of Virgin I'm about	Skirt of Virgin, который сейчас
+to give you. So check that	тебе дам. Так что проверь
+spot out and see if you find	это место, может, найдёшь
+anything new and interesting.	что-то новое и интересное.
+Oh hey...	О, эй...
+Oh yeah?	О, да?
+stone statue over in the	каменная статуя в
+Alright, the last	Ладно, последний
+[Stone Engraving]	[Каменная надпись]
+^7151FF"This has been entrusted to	^7151FF«Это доверено
+the care of the compassionate	попечению сострадательного,
+one so that my friends may	чтобы мои друзья могли
+find peace. To he who finds	обрести покой. Тому, кто найдёт
+this, remember that avarice	это, помни, что жадность
+knows no bounds. --Tyus."	не знает границ. --Тиус.»
+You must be...	Ты, наверное...
+kind adventurer.	добрый искатель приключений.
+Now that I think about	Теперь, если подумать
+Please visit the	Пожалуйста, навести
+Ah, would you go back	А, не вернёшься ли
+to Welshyun? I know it's	к Велшюну? Знаю, это
+a hassle, but he is probably	хлопотно, но он, наверное,
+the only one who can combine	единственный, кто может соединить
+the tablet pieces into their	обломки таблички в
+complete form. Thank you...	целую. Спасибо...
+Darkness that writhes,	Тьма, что извивается,
+souls lost in the inferno,	души, потерянные в аду,
+I offer you comfort, I offer	я даю вам утешение, я даю
+you peace. To the despairing	вам покой. Отчаявшимся,
+ones, to the shameless ones,	бесстыдным
+I give guidance to heaven...	я указываю путь на небеса...
+Instead of sadness,	Вместо печали
+let there be joy. Instead	пусть будет радость. Вместо
+of anger, let there be	гнева пусть будет
+love. Souls that are	любовь. Потерянные
+lost will now find	души теперь найдут
+their way...	свой путь...
+Light and hope...	Свет и надежда...
+Heaven and earth...	Небо и земля...
+Cast away the darkness.	Развейте тьму.
+I did it.	У меня получилось.
+After all these	После стольких
+long years I finally did	долгих лет мне наконец
+it. Thanks to you help.	удалось. Благодаря твоей помощи.
+Please take this	Пожалуйста, возьми эту
+Nile Rose, which will	Nile Rose, она
+keep the power of the gem	будет сдерживать силу самоцвета.
+in check. I trust that you will	Я верю, что ты
+keep its secret and protect it	сохранишь его тайну и защитишь его
+from those motivated by greed.	от тех, кем движет жадность.
+Thank you, kind	Спасибо, добрый
+adventurer, for bringing	искатель приключений, что принёс
+peace to my grandfather's	покой душе моего деда
+soul and for working to	и что заботишься
+protect peace in our world.	о мире в нашем мире.
+You are the truest of heroes.	Ты самый настоящий герой.
+^3151FFAmongst the wild bushes	^3151FFСреди диких кустов
+and overgrown grass, you	и буйной травы ты
+see a large rock slab that	видишь большую каменную плиту
+My name is Garrison. I'm a master in crafting guns.	Меня зовут Гаррисон. Я мастер изготовления ружей.
+The gun I make is also called the Garrison. I named it that because I think the Garrison is as cool and perfect as myself.	Ружьё, которое я делаю, тоже зовут Garrison. Я так его назвал, потому что считаю, что Garrison такое же крутое и совершенное, как я.
+10 Steel, 1 Elunium, 10 Emveretarcon, 30 Coal, and 10 Rusty Screws.	10 Steel, 1 Elunium, 10 Emveretarcon, 30 Coal и 10 Rusty Screw.
+You receive the delivery goods from Garrison.	Ты получаешь от Гаррисона товар для доставки.
+Let's deliver them to a person named Ravey, who lives in the slums of Lighthalzen.	Доставим его человеку по имени Рейви, который живёт в трущобах Lighthalzen.
+Go and get your Garrison and then get back to me.	Сходи забери свой Garrison и возвращайся ко мне.
+Here is your modified	Вот твой изменённый
+Garrison.	Garrison.
+To create a Garrison, I need...	Чтобы создать Garrison, мне нужно...
+50 Steel, 3 Eluniums,	50 Steel, 3 Elunium,
+1 Oridecon, 50 Coal,	1 Oridecon, 50 Coal,
+Well, do you want one?.	Ну что, хочешь такое?.
+Yes, make it for me immediately.	Да, сделай мне немедленно.
+You didn't bring enough materials	Ты принёс мало материалов
+Don't forget.	Не забудь.
+There's no room in your inventory	В твоём инвентаре нет места
+for my creation.	для моего творения.
+Make some room	Освободи немного места
+in your inventory, and then	в инвентаре, а потом
+Come and see me.	приходи ко мне.
+Hmm, looks like the correct amount of materials and Zeny.	Хм, похоже, количество материалов и Zeny правильное.
+If you need one again, come and see me~	Если снова понадобится, приходи~
+I'll see you when I see you~	Увидимся, когда увидимся~
+In order to slot a Garrison, I need	Чтобы добавить слот к Garrison, мне нужно
+10 Steel, 1 Elunium,	10 Steel, 1 Elunium,
+10 Emveretarcon, 30 Coal,	10 Emveretarcon, 30 Coal,
+10 Rusty Screws, and	10 Rusty Screw и
+1 Garrison.	1 Garrison.
+[Ravey]	[Рейви]
+- The man called Ravey suddenly attacks, as if he was waiting for the word Gunslinger...-	- Мужчина по имени Рейви вдруг нападает, будто ждал слова «Стрелок»...-
+You nearly died.-	Ты чуть не погиб.-
+Let's hurry back to Garrison.-	Скорее возвращаемся к Гаррисону.-
+How are you!	Как дела!
+To produce an Inferno,	Чтобы изготовить Inferno,
+Ah~ I see.	А~ понятно.
+Ok, well, think about it.	Ладно, подумай.
+Come back when you've made up your mind.	Возвращайся, когда решишь.
+You must bring me the correct number of materials.	Ты должен принести мне правильное количество материалов.
+You've brought plenty of material,	Ты принёс достаточно материалов,
+Mm?	М-м?
+*sob*~	*всхлип*~
+You have to bring me the correct amount of materials.	Ты должен принести мне правильное количество материалов.
+What~ C'mon	Что~ Ну же
+What's there to think about?	О чём тут думать?
+Ok, well, think about it	Ладно, подумай
+and come back...	и возвращайся...
+Okay~ Very well~	Ладно~ Очень хорошо~
+All Checked~	Всё проверено~
+You've got the perfect materials and Zeny~	У тебя идеальные материалы и Zeny~
+If you ever need one again later,	Если когда-нибудь снова понадобится,
+Come and fine me anytime~	находи меня когда угодно~
+Next time I'll cast a different kind of bare hand technique.	В следующий раз я применю другой приём голыми руками.
+Ah, hello?	А, алло?
+I'm the Coordinator of	Я координатор
+Einbroch Weapon Development.	Разработки оружия Einbroch.
+My name is 'Lab Director'.	Меня зовут «Директор лаборатории».
+30 Poison Sphere, 30 Flare Sphere,	30 Poison Sphere, 30 Flare Sphere,
+30 Lightning Sphere, 30 Blind	30 Lightning Sphere, 30 Blind
+Sphere, or 30 Freezing Sphere.	Sphere или 30 Freezing Sphere.
+Find me 30 of each Element.	Найди мне по 30 каждой стихии.
+Mr. F. Harrison is very good.	Господин Ф. Харрисон очень искусен.
+I'm sure he can fix your	Уверен, он починит тебе
+Butcher for you.	Butcher.
+Well, see you later!	Что ж, до встречи!
+Talk to him.	Поговори с ним.
+Ask about the 'Drifter'.	Спросить о «Drifter».
+Aha! You got all the materials	Ага! Ты достал все материалы
+Man, I'm so bored...	Ох, как мне скучно...
+I wonder if there's anything	Интересно, есть ли здесь что-то
+interesting...	интересное...
+Conversation	Разговор
+Ok then.	Ладно тогда.
+These Taming Items are very hard to come by, but Monster Tamer Guild members such as myself can get them to you without any hassle.	Эти предметы для приручения очень трудно достать, но члены Гильдии укротителей монстров вроде меня могут достать их тебе без хлопот.
+^5555FF'Monster Juice'^000000	^5555FF«Monster Juice»^000000
+^5555FF'Singing Flower'^000000	^5555FF«Singing Flower»^000000
+^5555FF'Wild Flower'^000000	^5555FF«Wild Flower»^000000
+^5555FF10 Jellopy^000000	^5555FF10 Jellopy^000000
+^5555FF10 Fluff^000000	^5555FF10 Fluff^000000
+^5555FF10 Clover^000000	^5555FF10 Clover^000000
+[Smile Assistance]	[Помощник Улыбка]
+^5555FF10 Jellopy^000000,	^5555FF10 Jellopy^000000,
+^5555FF10 Fluff^000000,	^5555FF10 Fluff^000000,
+I will come next time.	Я приду в следующий раз.
+Oh well- Then,	Ну что ж- Тогда,
+Ah! Please keep this in mind.	А! Пожалуйста, помни об этом.
+what do you think?	что скажешь?
+Then see you soon.	Тогда до скорого.
+Hmm? You do have really good items, don't you?	Хм? У тебя правда хорошие предметы, да?
+Hmm... however,	Хм... однако,
+do you have the insufficientfeeling?	не чувствуешь ли ты, что чего-то не хватает?
+If you are willing, take out your	Если хочешь, достань свои
+to create a unusual item.	чтобы создать необычный предмет.
+How about that, do you ever though of that?	Как насчёт этого, ты когда-нибудь о таком думал?
+Don't suspect my capability!	Не сомневайся в моих способностях!
+As a Blacksmith	Как кузнеца
+I am considered as one of the most skillful one, if not the most skillful!	меня считают одним из самых искусных, если не самым искусным!
+Through the skill of blacksmith,	Благодаря кузнечному умению
+an ore will become a great steel, that's the rule.	руда становится отличной сталью, таково правило.
+Hmm... I'll think about it.	Хм... Я подумаю.
+Can you help me make it?	Поможешь мне её сделать?
+Hmm, what a pity!	Хм, какая жалость!
+I thought I can show my skill again.	Я думал, что снова покажу своё умение.
+Oh well.	Ну что ж.
+Beautiful sky... So blue.	Красивое небо... Такое голубое.
+Aha, thank you!	Ага, спасибо!
+Let's see the material first, shall we?	Сначала посмотрим материалы, ладно?
+Angel Wing and Elven Ears,	Angel Wing и Elven Ears,
+other miscellaneous stuffs and 20000 zeny.	прочая мелочь и 20000 zeny.
+^4d4dffPlease Reserve the items,	^4d4dffПожалуйста, приготовь предметы,
+that is required for making the headgear^000000	нужные для головного убора^000000
+It's ok, just do it.	Ничего, просто сделай.
+Hmm, I need to think about it.	Хм, мне нужно подумать.
+the Angel Wing Ears.	Angel Wing Ears.
+From now on,	Отныне
+Let's see the materials required, shall we?	Посмотрим, какие нужны материалы, ладно?
+in addition to that, 20,000 zeny.	а ещё 20,000 zeny.
+^4d4dffPlease reserve the items,	^4d4dffПожалуйста, приготовь предметы,
+this is required for making the headgear.^000000	нужные для головного убора.^000000
+It's ok. Let's do it.	Ничего. Сделаем это.
+I need to tidy up first.	Сначала мне нужно прибраться.
+Fromnow on,	Отныне
+I'm sorry. If you have not prepared all the materials,	Извини. Если ты не приготовил всех материалов,
+I won't do that for you.	я этого для тебя не сделаю.
+20000 zeny.	20000 zeny.
+Can you please confirm that you have all of those?	Можешь подтвердить, что у тебя всё это есть?
+Oh yes,	О да,
+Farewell then.	Тогда прощай.
+Wahahahaha~	Ва-ха-ха-ха-ха~
+Please come again if you want more~	Приходи снова, если захочешь ещё~
+Please come again if you need more~	Приходи снова, если понадобится ещё~
+I will use items regardless of wether	Я использую предметы независимо от того,
+So you have brought all the required materials.	Значит, ты принёс все нужные материалы.
+If you want to make anymore of it,	Если захочешь сделать ещё,
+with the materials and zeny required for the production,	с материалами и zeny, нужными для изготовления,
+^3355FF- Dang Dang! Qing Yi Qing Yi! Ding Ding Dang Dang! -	^3355FF- Дзынь Дзынь! Цин И Цин И! Динь Динь Дзынь Дзынь! -
+do come find me again.	приходи ко мне снова.
+Haha	Ха-ха
+ChepoChepo....	ЧепоЧепо....
+HeniHeniHeni...	ХениХениХени...
+but you will have to gather the required materials by yourself.	но материалы придётся собрать самому.
+but you will have to	но тебе придётся
+gather the required materials by yourself.	собрать нужные материалы самому.
+The materials are..	Материалы такие..
+That's all you need.	Это всё, что нужно.
+Good, you have collected it all, haven't you?	Хорошо, ты всё собрал, да?
+Ok, I will talk to you then	Ладно, тогда я с тобой поговорю
+Humans...	Люди...
+Haven't I mentioned? Find ^FF0000Jellopy x1000^000000...	Разве я не говорил? Найди ^FF0000Jellopy x1000^000000...
+Good, you have collect it all, haven't you? 	Хорошо, ты всё собрал, да?
+Ok, I will talk to you until you're fed up then.	Ладно, тогда буду говорить с тобой, пока тебе не надоест.
+You reall have the patience to collect these things.	У тебя правда хватило терпения всё это собрать.
+You really want to talk to me, don't you?... 	Ты правда хочешь со мной поговорить, да?...
+If that's so, I will talk about other things.	Если так, поговорю о другом.
+I can feel you are getting tired and want to quit now.	Я чувствую, что ты устаёшь и хочешь уже бросить.
+But you have keep the promise this time.	Но в этот раз ты сдержал обещание.
+So a promise is a promise, I shall continue to talk to you.	Так что обещание есть обещание, я буду говорить с тобой дальше.
+If you want to understand more about Orcs,	Если хочешь больше узнать об орках,
+Rest here for a while before you leave.	Отдохни здесь немного, прежде чем уйти.
+Although it has no difference compared to others,	Хоть он ничем не отличается от других,
+keep it well.	береги его.
+with this voucher.	с этим ваучером.
+When I am free later,	Когда позже буду свободен,
+I'll fight with you.	я с тобой подерусь.
+Hmm, a human that is recognized a warrior?	Хм, человек, признанный воином?
+Finally, I can treat my	Наконец я могу угостить
+buddies to a wonderful	своих приятелей чудесным
+feast! They'll be so pleased!	пиром! Они так обрадуются!
+Oh, I'd really like to repay you	О, я очень хотел бы тебя как-то
+somehow, but I'm not sure	отблагодарить, но не знаю,
+what I could possibly give...	что бы я мог тебе дать...
+Of course! Why don't	Конечно! Почему бы тебе
+you treat yourself to	не полакомиться
+my specialty, Kasis's	моим фирменным блюдом,
+Crunch Toast? It looks	Хрустящими тостами Касиса? Они
+simple, but it actually	выглядят просто, но на самом деле
+requires great skill to make.	требуют большого мастерства.
+Please enjoy this and always	Пожалуйста, наслаждайся и всегда
+remember that breakfast is the	помни, что завтрак —
+most important meal of the day!	самый важный приём пищи за день!
+Now, I better prepare those	А теперь мне лучше приготовить
+lunches. Goodbye, my friend~	те обеды. Пока, друг~
+Rune-Midgarts Kingdom!	Королевство Rune-Midgarts!
+I've never heard of you.	Я о тебе никогда не слышал.
+I don't get it.	Не понимаю.
+I'm... I'm sorry.	Я... Мне жаль.
+Wah...!	Уа...!
+and ^0000FF1,887 zeny^000000. That's all!	и ^0000FF1,887 zeny^000000. Вот и всё!
+Hurry and bring me	Поторопись и принеси мне
+Remember, make sure	Помни, обязательно
+that you don't bring any	не приноси никаких
+^FF0000slotted Bucket Hats that	^FF0000Slotted Bucket Hat, которые
+have been upgraded or have	улучшены или имеют
+cards compounded to them, or	вставленные карты, иначе
+you'll lose those enhancements^000000.	ты потеряешь эти улучшения^000000.
+Aaaand zeny. Heh heh. Perfect.	И-и-и zeny. Хе-хе. Идеально.
+Alright, scurry off	Ладно, беги
+now and proudly display	теперь и с гордостью показывай
+your new, rakishly stylish	свой новый, залихватски стильный
+to all of your friends!	всем друзьям!
+Hmm, you don't have	Хм, у тебя не хватает
+enough Magnifiers? But	луп? Но ведь это
+those are essential tools	незаменимые инструменты
+for sleuthing. Come now,	для расследований. Ну же,
+hurry back with them!	скорее возвращайся с ними!
+^333333*Whew!*^000000	^333333*Фух!*^000000
+Finally, it's done!	Наконец готово!
+Ahhhhhh~	А-а-а-а-ах~
+White roses with thorns	Белые розы с шипами
+makes my heart beat with	заставляют моё сердце биться
+unceasing trepidation. What	с непрестанным трепетом. А что,
+if I prick my finger and shed	если я уколю палец и пролью
+blood on its snow white petals?	кровь на их белоснежные лепестки?
+^0000FF50,000 zeny^000000.	^0000FF50,000 zeny^000000.
+Indeed.	Именно так.
+What are you talking	О чём ты
+I forgot what I need.	Я забыл, что мне нужно.
+Uh oh.	Ой-ой.
+You forgot	Ты забыл
+a couple things.	пару вещей.
+to remind you what	напомнить тебе, что
+you need to bring?	нужно принести?
+Oh, you brought	О, ты принёс
+everything. That's	всё. Это
+good. Okay, just give	хорошо. Ладно, просто дай
+it to me. Um, let's see.	это мне. Э-э, посмотрим.
+Well, I'm finished.	Что ж, я закончил.
+^333333*Yawn*^000000 And now I'm	^333333*Зевает*^000000 А теперь я
+even more tired. Here,	ещё больше устал. Вот,
+take this Red Bonnet.	возьми этот Red Bonnet.
+I hope you like it~	Надеюсь, тебе понравится~
+I think I'll relax now...	Думаю, теперь отдохну...
+I hope you will enjoy the hat~	Надеюсь, шляпа тебе понравится~
+Oh, you really	О, ты правда
+forgot? Oh dear,	забыл? Ох, батюшки,
+let me try to remember.	дай попробую вспомнить.
+I didn't forget too, did I?	Я ведь тоже не забыл, правда?
+Oh next;, I remember now...	А, вспомнил...
+Oh, I remember you.	О, я тебя помню.
+You're the adventurer	Ты тот искатель приключений,
+Whatever.	Неважно.
+^3131FF1 Cat's Eye^000000,	^3131FF1 Cat's Eye^000000,
+^3131FF1 Forbidden Red Candle^000000 and	^3131FF1 Forbidden Red Candle^000000 and
+^3131FF30 Worn-Out Magic Scrolls^000000.	^3131FF30 Worn-Out Magic Scrolls^000000.
+Then, I can grant you a measure	Тогда я смогу дать тебе часть
+of my power as I've promised.	своей силы, как обещал.
+Thanks to your help,	Благодаря твоей помощи,
+Huh? Oh no!	А? О нет!
+Another h-human?!	Ещё один ч-человек?!
+P-please! S-stay away,	П-пожалуйста! Д-держись подальше,
+don't come near me!	не подходи ко мне!
+^333333*Sniff...*^000000	^333333*Шмыг...*^000000
+^333333*Pant pant*^000000	^333333*Тяжело дышит*^000000
+hates	ненавидит
+Rybio.	Рибио.
+Injustice.	Несправедливость.
+Zealotus.	Зелот.
+something like that!	что-то такое!
+Oh, that doesn't matter.	О, это неважно.
+Zealotus is too good for me.	Зелот слишком хороша для меня.
+I'm not even worthy of tasting	Я даже не достоин вкусить
+the sting of her Love Whip.	жала её Кнута любви.
+Hahahahahahahahaha!	Ха-ха-ха-ха-ха-ха-ха-ха-ха!
+- BOOM -	- БАХ -
+The materials are still being fused.	Материалы ещё сплавляются.
+^FF00001 Sage Worm Card, 1Argiope Card,	^FF00001 Sage Worm Card, 1Argiope Card,
+^FF00001,000 Rune of the Darkness,	^FF00001,000 Rune of the Darkness,
+It surely is a reasonable price considering that 	Цена правда разумная, учитывая, что
+you are about to obtain a godly power, don't you think?	ты вот-вот обретёшь божественную силу, разве нет?
+Let's discuss it later	Обсудим это позже,
+once you prepare the money and the items.	когда приготовишь деньги и предметы.
+Now I am so exhausted	Теперь я так измотан,
+as it has been a while since the last time that I talked this much.	потому что давно так много не говорил.
+Don't you think?	Разве нет?
+Listen.	Слушай.
+Then you need to bring... ^FF000020 Bookclip in Memory^000000,	Тогда тебе нужно принести... ^FF000020 Bookclip in Memory^000000,
+^FF0000100 Cactus Needle^000000, and	^FF0000100 Cactus Needle^000000 и
+^FF0000100 Mane^000000.	^FF0000100 Mane^000000.
+Then you need to bring... ^FF000020 Skirt of Virgin^000000,	Тогда тебе нужно принести... ^FF000020 Skirt of Virgin^000000,
+^FF0000500 Fabric^000000, ^FF00002 Ancient Lips^000000,	^FF0000500 Fabric^000000, ^FF00002 Ancient Lips^000000
+and ^FF0000100 Squid Ink^000000.	и ^FF0000100 Squid Ink^000000.
+Then you need to bring... ^FF0000500 Horrendous Hair^000000,	Тогда тебе нужно принести... ^FF0000500 Horrendous Hair^000000,
+^FF00002 Ancient Tooth^000000, and	^FF00002 Ancient Tooth^000000 и
+^FF00001 Orange Dyestuffs^000000.	^FF00001 Orange Dyestuffs^000000.
+Thanks in advance.	Спасибо заранее.
+- Thud Thud Thud Thud -	- Бух Бух Бух Бух -
+You came back faster than I expected.	Ты вернулся быстрее, чем я ожидал.
+Great, I am also highly motivated for the fact that	Отлично, меня тоже очень вдохновляет то, что
+who are competent and trustworthy.	компетентные и надёжные.
+Okay then, I will make the hat as quickly as I can.	Ладно, тогда я сделаю шляпу как можно быстрее.
+Now, hand me all the materials.	А теперь дай мне все материалы.
+Excellent! I don't have to be mediumized	Отлично! Для этой работы мне не нужно,
+by the Dragon God for this work	чтобы Бог-Дракон вселялся в меня,
+because I can perfectly do it on my own.	потому что я идеально справлюсь сам.
+So, hold it right there, okay?	Так что стой вот здесь, ладно?
+Yes...right...umm hmm.	Да...именно так...хм-м.
+- Han Garam started hammering, -	- Хан Гарам начал ковать -
+- and assembling the materials without a word. -	- и молча собирать материалы. -
+Phew, it was quite difficult,	Фух, было довольно трудно,
+as I had not done this for quite a while.	потому что я давно этого не делал.
+I still feel good that I had a chance	Но мне приятно, что выпала возможность
+to exercise my skills, you know. It was fun, too.	применить свои умения, знаешь. И было весело.
+Please take this Ayam.	Пожалуйста, возьми этот Ayam.
+As I promised, this is my gift for you.	Как я и обещал, это мой подарок тебе.
+Now I need to meet with the Dragon God again,	Теперь мне снова нужно встретиться с Богом-Драконом,
+if I want to make another hat...umm...	если хочу сделать ещё одну шляпу...хм...
+Oh well, somehow I was able to make one this time with your help,	Ну что ж, в этот раз я как-то смог сделать одну с твоей помощью,
+so I guess that it will happen when the time is right.	так что, полагаю, всё случится, когда придёт время.
+Thank you so much! Please take my Ayam with care,	Огромное спасибо! Пожалуйста, береги мой Ayam
+and be proud that you are the owner of Ayam!	и гордись, что ты владелец Ayam!
+...? What? Do you need more time?	...? Что? Тебе нужно больше времени?
+Can't you just give them to me already?	Разве не можешь просто отдать их мне?
+To make Ayam, I need	Чтобы сделать Ayam, мне нужны
+^FF00001 Scarlet Dyestuffs^000000, and	^FF00001 Scarlet Dyestuffs^000000 и
+^FF000050 Soft Silk^000000!	^FF000050 Soft Silk^000000!
+To make Magistrate Hat, I need	Чтобы сделать Magistrate Hat, мне нужны
+^FF00001 Black Dyestuffs^000000, and ^FF00001 Slotted Hat^000000!	^FF00001 Black Dyestuffs^000000 и ^FF00001 Slotted Hat^000000!
+I'm the best craftsman out of what people call the Three Craftsmen of Ninja Tools.	Я лучший мастер среди тех, кого зовут Тремя мастерами инструментов ниндзя.
+They call me Murata Boshuu.	Меня зовут Мурата Бошуу.
+Thanks for everything.	Спасибо за всё.
+Oh~ I see you've come back.	О~ Вижу, ты вернулся.
+Nope, not really.	Нет, не очень.
+Yes, make me another one.	Да, сделай мне ещё один.
+Oh, You've brought me the needed materials.	О, ты принёс нужные материалы.
+Before I begin, let me ask one final time...	Прежде чем начать, спрошу в последний раз...
+If you ever want to ask me to make you more items, feel free to come back anytime.	Если когда-нибудь захочешь, чтобы я сделал тебе ещё предметы, приходи когда угодно.
+I am one of the brothers of the three brothers in charge of crafting shields in the east named Murata Basshu	Я один из трёх братьев, которые отвечают за изготовление щитов на востоке, меня зовут Мурата Басшу
+I'm researching to see if shields can be enchanted with magic.	Я исследую, можно ли зачаровать щиты магией.
+Oh, thank you.	О, спасибо.
+1 Mirror Shield, and	1 Mirror Shield и
+I'm looking forward to this.	Я этого жду.
+In order to create an Improved Arm Guard, I require...	Чтобы создать Improved Arm Guard, мне нужны...
+The proper ingredients	Нужные ингредиенты
+have been gathered.	собраны.
+Will you give me the materials you've gathered	Дашь ли мне собранные материалы
+And 20,000 Zeny.	И 20,000 Zeny.
+I've made you an Improved Arm Guard	Я сделал тебе Improved Arm Guard
+The required materials are 1 Slotted Buckler	Нужные материалы — 1 Slotted Buckler
+You must bring me the right number of materials and Zeny.	Ты должен принести мне правильное количество материалов и Zeny.
+Don't forget that.	Не забудь об этом.
+Aaah!!!	А-а-ах!!!
+Ah.. this	А.. это
+is bad news.	плохая новость.
+Slotting the shield has failed	Добавить слот к щиту не удалось,
+as I feared.	как я и боялся.
+I'm very sorry about this.	Мне очень жаль.
+Eat this and cheer up.	Съешь это и не грусти.
+In order to make the Gokurin,	Чтобы сделать Gokurin,
+^ff00005 Oridecons^000000, ^ff000030 Dragon Skins^000000	^ff00005 Oridecon^000000, ^ff000030 Dragon Skin^000000
+Make sure you have those items when you return to me.	Обязательно имей эти предметы, когда вернёшься ко мне.
+^f00001 Old Hilt^000000,	^f00001 Old Hilt^000000,
+and ^ff000020,000 Zeny^000000.	и ^ff000020,000 Zeny^000000.
+^ff000010 Aquamarines^000000,	^ff000010 Aquamarine^000000,
+Well .. erm .. it's kind of pricey.	Ну.. э-э.. это немного дороговато.
+^ff000050 Steel,^000000	^ff000050 Steel,^000000
+^ff000020 Harpy Feathers^000000,	^ff000020 Harpy Feather^000000,
+^ff00005 Oridecons^000000,	^ff00005 Oridecon^000000
+and ^ff000090,000 Zeny^000000.	и ^ff000090,000 Zeny^000000.
+Fuuma Shuriken Daisharin, I require...	Fuuma Shuriken Daisharin, мне нужны...
+^ff0000100 Tassels^000000,	^ff0000100 Tassel^000000,
+^ff00002 Oridecons^000000,	^ff00002 Oridecon^000000
+and ^ff000040,000 Zeny^000000.	и ^ff000040,000 Zeny^000000.
+In order to create a Fuuma Shuriken Daisharin[4], I require...	Чтобы создать Fuuma Shuriken Daisharin[4], мне нужны...
+^ff000020 Cracked Diamonds^000000,	^ff000020 Cracked Diamond^000000,
+^ff00003 Oridecons^000000,	^ff00003 Oridecon^000000,
+1 Fuuma Shuriken Daisharin, and	1 Fuuma Shuriken Daisharin и
+^ff000040,000 Zeny^000000.	^ff000040,000 Zeny^000000.
+In order to create a Fuuma Shuriken Rekka, I require...	Чтобы создать Fuuma Shuriken Rekka, мне нужны...
+^ff000050 Steel^000000,^ff000050 Burning Stones^000000,	^ff000050 Steel^000000,^ff000050 Burning Stone^000000,
+^ff0000100 Burning Hearts^000000,^ff0000100 Live Coal^000000,	^ff0000100 Burning Heart^000000,^ff0000100 Live Coal^000000,
+and ^ff000078,000 Zeny^000000	и ^ff000078,000 Zeny^000000
+Bragi's Poem	Поэма Браги
+Eternal Chaos	Вечный Хаос
+Assassin in the Sunset	Ассасин на закате
+Bragi's Poem!	Поэма Браги!
+What a good choice!	Отличный выбор!
+Hidden in the Rhein river.	Hidden in the Rhein river.
+If made into a ring,	If made into a ring,
+Could rule the world~^000000	Could rule the world~^000000
+Cursing its thief	Cursing its thief
+To never find love.	To never find love.
+Alberich had known	Alberich had known
+Nonetheless stole it.	Nonetheless stole it.
+Love was forsaken for power.^000000	Love was forsaken for power.^000000
+Matrimony with Freya	Matrimony with Freya
+Goddess of beauty	Goddess of beauty
+Their supposed payment.	Their supposed payment.
+In not receiving it	In not receiving it
+They forcefully took her.^000000	They forcefully took her.^000000
+give Alberich's treasure	give Alberich's treasure
+To the Giants for Freya's return.	To the Giants for Freya's return.
+Loki tricked Alberich,	Loki tricked Alberich,
+Stealing his ring or power.^000000	Stealing his ring or power.^000000
+Before it was returned to him,	Before it was returned to him,
+Envy and death would	Envy and death would
+befall its wearers.^000000	befall its wearers.^000000
+Freya was returned to the gods	Freya was returned to the gods
+The giants killed themselves	The giants killed themselves
+Fighting over the rheingold,	Fighting over the rheingold,
+Victims of	Victims of
+Alberich's curse~^000000	Alberich's curse~^000000
+hear of some news?	услышать какие-нибудь новости?
+What kind of news do	Какие новости ты хочешь
+you wish to know about?	узнать?
+About Prontera!	О Prontera!
+About seaside areas.	О приморских краях.
+Is the desert still hot?	В пустыне всё ещё жарко?
+How about the borderlands?	Как насчёт пограничья?
+What?! Prontera?!	Что?! Prontera?!
+Can you not see that the front gate of Prontera is right before you? You should at least know where you are, adventurer.	Разве ты не видишь, что главные ворота Prontera прямо перед тобой? Мог бы хоть знать, где ты, искатель приключений.
+Anyways, I know one interesting news about Prontera. But, it's a secret. Shh! Are you... Single?	Как бы то ни было, я знаю одну интересную новость о Prontera. Но это секрет. Тс-с! Ты... одинок?
+If so, go visit the tavern. I met a guy there who took me a nice place. Oh yes. He took me 'the place' where singles are forbidden~!	Если так, зайди в таверну. Я встретила там парня, который повёл меня в хорошее место. О да. Он повёл меня в «то место», куда одиноким вход запрещён~!
+Seaside areas?	Приморские края?
+That's a funny question. I mean, there's Alberta and a few other places where you can see the sea.	Забавный вопрос. То есть есть Alberta и ещё несколько мест, где можно увидеть море.
+To the SouthWest there's Kokomo Beach. But, I suppose it's too dangerous just to go there to take a stroll.	На юго-западе есть пляж Kokomo. Но, наверное, слишком опасно идти туда просто прогуляться.
+Kokomo beach is a large expanse of sand. The nearby water is filled with sea animals, so you can enjoy catching Shellfishes.	Пляж Kokomo — широкое пространство песка. Вода рядом полна морских животных, так что можно с удовольствием ловить моллюсков.
+However, there are always bullies in that kind of place. Once, I met a threatening looking hoodlum with red spiky hair.	Однако в таких местах всегда есть задиры. Однажды я встретила угрожающего на вид хулигана с рыжими торчащими волосами.
+He was chewing on something and spat on the ground. He big buffoon managed to intimidate me into giving him all of my Zeny!	Он что-то жевал и плюнул на землю. Этот здоровенный болван запугал меня так, что я отдала ему все свои Zeny!
+This world is too	Этот мир слишком
+dangerous for a young	опасен для юной
+and fragile Bard.	и хрупкой Бардессы.
+By the way, Alberta doesn't seem to have changed. The Sunken Ship looks the same as well, with all of its Skeleton Pirates and whatnot. You know how it is.	Кстати, Alberta, кажется, не изменилась. Затонувший корабль тоже такой же, со всеми своими Скелетами-пиратами и прочим. Ты ведь знаешь, как оно.
