@@ -99057,3 +99057,301 @@ How is it? Simple, right? You can also move the viewpoint by holding down the ri
 <Conversation> - Click the target ^0000cdto chat with the mouse^000000.	<Розмова> - Клацни ^0000cdмишею по цілі^000000, щоб поговорити.
 Sometimes you have to get close to talk to someone.	Іноді, щоб поговорити, треба підійти ближче.
 Click the ^0000cdquest icon in the main menu located in the upper left corner.	Клацни ^0000cdзначок завдань у головному меню у верхньому лівому куті.
+Shortcut: ^0000cdAlt+U^000000	Клавіші: ^0000cdAlt+U^000000
+When master receives a quest, the quest information is briefly displayed on the right side of the screen, so you can check it.	Коли хазяїн отримує завдання, коротка інформація про нього з'являється праворуч на екрані, тож її можна переглянути.
+If there is a quest you do not want to see in the list of quests, place the mouse pointer over the title and press the right mouse button to send it to the pending tab.	Якщо якесь завдання не хочеш бачити у списку, наведи мишу на назву й натисни праву кнопку, щоб перенести його у вкладку відкладених.
+<Check status> - Click the ^0000cdstatus icon in the main menu located at the top left corner^000000.	<Характеристики> - Клацни ^0000cdзначок характеристик у головному меню у верхньому лівому куті^000000.
+Shortcut: ^0000cdAlt+A^000000	Клавіші: ^0000cdAlt+A^000000
+<Check skill> - Click the ^0000cdskill icon in the main menu located at the top left corner^000000.	<Уміння> - Клацни ^0000cdзначок умінь у головному меню у верхньому лівому куті^000000.
+Shortcut: ^0000cdAlt+S^000000	Клавіші: ^0000cdAlt+S^000000
+Don't forget! The skill has to be activated by double clicking the icon you want to use and is casted by pressing the left mouse button once!	Не забувай! Уміння треба активувати подвійним клацанням по значку, а застосовується воно одним натисканням лівої кнопки миші!
+<Equip and unequip equipment> - Click the ^0000cdequipment icon in the main menu located at the top left corner^000000.	<Одягнути й зняти спорядження> - Клацни ^0000cdзначок спорядження у головному меню у верхньому лівому куті^000000.
+Shortcut: ^0000cdAlt+Q^000000	Клавіші: ^0000cdAlt+Q^000000
+Usually, you can equip and disarm by double-clicking the left mouse button in the inventory or equipment window.	Зазвичай одягати й знімати можна подвійним клацанням лівої кнопки миші у вікні інвентаря чи спорядження.
+Arrows and bullets can only be equipped by dragging them from the inventory to the character in the equipment window.	Стріли й кулі можна екіпірувати, лише перетягнувши їх з інвентаря на персонажа у вікні спорядження.
+If master becomes a Merchant, you can pull a cart, which can be borrowed from the Kafra Staff in each town.	Якщо хазяїн стане Merchant, зможе тягати візок, який можна взяти напрокат у Kafra в кожному місті.
+<Store Trade> - Click on the merchant NPC ^0000cdto trade^000000.	<Торгівля в крамниці> - Клацни NPC-торговця, ^0000cdщоб торгувати^000000.
+<User Transaction> - Right-click the player you want to trade with and select ^0000cdTrade^000000.	<Обмін між гравцями> - Клацни правою кнопкою по гравцю, з яким хочеш торгувати, і вибери ^0000cdTrade^000000.
+<Buy and sell stalls> - Click the mouse on the stalls window.	<Купівля й продаж у лавках> - Клацни мишею по вікну лавки.
+Tip of the Day	Порада дня
+Skills and Items Shortcut Window	Вікно швидкого доступу до вмінь і предметів
+Shortcut Key List and Registration	Список клавіш і їх призначення
+Emotion List	Список емоцій
+Type ^0000cd/tip^000000 in the chat window.	Напиши ^0000cd/tip^000000 у вікні чату.
+A lot of life information is contained in this. Whenever I'm bored, I read these.	Тут багато життєвої інформації. Коли мені нудно, я це читаю.
+Type ^0000cd/h^000000 in the chat window.	Напиши ^0000cd/h^000000 у вікні чату.
+You can see the necessary information for Novice adventurers.	Тут потрібна інформація для шукачів пригод-новачків.
+Press the ^0000cdF12 key^000000 to register consumption items, skills, and equipment by dragging them to the shortcut window.	Натисни ^0000cdF12^000000 і перетягни у вікно швидкого доступу витратні предмети, вміння й спорядження.
+Did you know that quick item use and equipment replacement are essential for effective combat?	Ти знав, що швидке використання предметів і зміна спорядження вкрай важливі для ефективного бою?
+Press the ^0000cdAlt+M keys^000000 to register frequently used shortcut commands~	Натисни ^0000cdAlt+M^000000, щоб призначити часто вживані команди~
+I use this function to register frequently used commands.	Я цим користуюся, щоб призначати часто вживані команди.
+Press the ^0000cdAlt+Y keys^000000 to check the command list and turn it ON/OFF.	Натисни ^0000cdAlt+Y^000000, щоб переглянути список команд і вмикати/вимикати їх.
+You can check and turn on/off various options by master's choice.	Хазяїн може переглядати й вмикати/вимикати різні опції на свій розсуд.
+Press the ^0000cdAlt+L keys^000000 to view and use the list of emotions and shortcut commands.	Натисни ^0000cdAlt+L^000000, щоб переглянути й використати список емоцій і команд.
+Master, do you know that conversation isn't just about words? Appropriate use of emotion makes the conversation richer.	Хазяїне, ти знаєш, що розмова — це не лише слова? Доречні емоції роблять розмову багатшою.
+Yes. Call me again if you need me.	Так. Клич мене знову, якщо знадоблюся.
+Master doesn't want to succeed? Salty says she's training hard because she wants to succeed.	Хазяїн не хоче переродитися? Salty каже, що старанно тренується, бо хоче переродитися.
+The tradition is ^0000cdbeing born again in Valhalla and returning to Novice^000000. But it's not a normal Novice, it's called a High Novice.	За традицією треба ^0000cdпереродитися у Valhalla й повернутися до Novice^000000. Але це не звичайний Novice, а High Novice.
+In other words, it's evolution. People who have passed down say that there are many advantages to getting the job of the past again.	Інакше кажучи, це еволюція. Ті, хто переродився, кажуть, що знову пройти колишню професію дуже вигідно.
+There are many statuses, and above all, if you have a secondary job, you can increase your ^0000cdjob level to 70^000000. You will be able to use more skills.	Характеристик більше, а головне — на другій професії можна підняти ^0000cdрівень професії до 70^000000. Зможеш користуватися більшою кількістю вмінь.
+If you want to succeed, find a person named	Якщо хочеш переродитися, знайди людину на ім'я
+<NAVI>[Metheus Sylph]<INFO>yuno_in02,88,164,0,101,0</INFO></NAVI> ^0000cdat Sage Academy in Yuno^000000, and he will guide you.	<NAVI>[Metheus Sylph]<INFO>yuno_in02,88,164,0,101,0</INFO></NAVI> ^0000cdв Sage Academy у Yuno^000000, і він тебе направить.
+If you're not interested in transcending, you can just change jobs. But he said that it's better to pass it on when you think about the future.	Якщо переродження тебе не цікавить, можна просто змінити професію. Але кажуть, що з думкою про майбутнє краще переродитися.
+If you are not interested in changing jobs or transcending...	Якщо тебе не цікавить ні зміна професії, ні переродження...
+I heard that there will be a winter hunting contest hosted by the royal family at the royal palace! I want to do a hunting contest! I want to do it! Fight monsters!!! Let's go to Prontera!!!!	Я чув, що в королівському палаці буде зимове мисливське змагання від королівської родини! Хочу на мисливське змагання! Хочу! Битися з монстрами!!! Ходімо в Prontera!!!!
+Master, I'll tell you the basics, but literally just the basics.	Хазяїне, я розповім основи, але буквально лише основи.
+For more information	Докладніше
+try using	дивись у
+<URL>[Rune Midgarts Library]<INFO>http://ro.gnjoy.com/guide/runemidgarts/,1024,768</INFO></URL>	<URL>[Rune Midgarts Library]<INFO>http://ro.gnjoy.com/guide/runemidgarts/,1024,768</INFO></URL>
+What information are you curious about?	Яка інформація тебе цікавить?
+Location Information	Про місця
+Quest Information	Про завдання
+Hunting Field Information	Про мисливські угіддя
+System Information	Про систему гри
+Where are you curious?	Що тебе цікавить?
+Midgard Continent	Континент Midgard
+Far-Star Continent	Континент Far-Star
+Malangdo	Malangdo
+Local Area	Далекі краї
+Otherworld	Інший світ
+^0000cdMidgard Continent^000000 is said to have the greatest influence of the three kingdoms of Arunafelts, Schwaldzwald, and Rune-Midgarts. Each continent has an airship you can readily use.	Кажуть, на ^0000cdконтиненті Midgard^000000 найбільший вплив мають три королівства: Arunafelts, Schwaldzwald і Rune-Midgarts. У кожному є дирижабль, яким легко скористатися.
+^0000cdRune-Midgarts^000000. A kingdom ruled by seven royal families and the power of magic prevails.	^0000cdRune-Midgarts^000000. Королівство, яким правлять сім королівських родин і де панує сила магії.
+The capital is Prontera, the satellite city of Izlude, Geffen where wizards gather, Payon to the east, Alberta where you can go travel to different regions, Aldebaran with the clock tower, and Morroc.	Столиця — Prontera, місто-супутник Izlude, Geffen, де збираються чарівники, Payon на сході, Alberta, звідки можна вирушити в різні краї, Aldebaran з годинниковою вежею і Morroc.
+We met at Izlude in Rune-Midgarts Kingdom. Remember? Also Payon with Salty, and Paros from where I left. They're all in Rune-Midgats.	Ми зустрілися в Izlude в Королівстві Rune-Midgarts. Пам'ятаєш? А ще Payon із Salty і Paros, звідки я пішов. Усе це в Rune-Midgats.
+^0000cdArunafelz^000000. This is a church that worships a goddess. So, there is a Pope. Of course, you can't meet anyone, but is it possible? Maybe we can meet at least once.	^0000cdArunafelz^000000. Це церква, що поклоняється богині. Тож там є Папа. Звісно, з ним не зустрінешся, але хто знає? Може, хоч раз удасться.
+Arunafelz has a temple capital, Rachel, and a canyon town, Veins.	В Arunafelz є храмова столиця Rachel і місто в каньйоні Veins.
+^0000cdSchwaldzwald^000000 Republic. As the name suggests, there is a president. The capital city, Yuno, is floating in the air, so it's worth a visit. It must be spectacular.	Республіка ^0000cdSchwaldzwald^000000. Як видно з назви, там є президент. Столиця Yuno ширяє в повітрі, тож туди варто навідатися. Це, мабуть, видовищно.
+And there is Lighthalzen, where the headquarters of Rekenberg is located, there is the mining town of Einbroch, the mines of Einbech, and there is also the rural village of Hugel.	А ще є Lighthalzen, де розташована штаб-квартира Rekenberg, шахтарське місто Einbroch, шахти Einbech, а також сільське селище Hugel.
+There are other Utan villages such as Umbala, or Niflheim, the land of the dead. It's a place I've always wanted to visit!	Є й інші селища Utan, як-от Umbala, чи Niflheim, земля мертвих. Я завжди мріяв там побувати!
+Many people thought that there was only the continent of Midgard on this land, but one day, people appeared in the form of ^0000cdcats^000000. No one knew where they came from.	Багато хто думав, що на цій землі є лише континент Midgard, але одного дня з'явилися люди в подобі ^0000cdкотів^000000. Ніхто не знав, звідки вони прийшли.
+These people, called Doram, are from a place far across the sea, the ^0000cdFar-Star Continent^000000. They said that the road was opened for them only recently.	Ці люди, що звуться Doram, прибули з далекого краю за морем, ^0000cdконтиненту Far-Star^000000. Кажуть, шлях для них відкрився лише нещодавно.
+In the Far-Star Continent, the port city ^0000cdLasagna^000000 is the most famous. I want to go there too.	На континенті Far-Star найвідоміше портове місто ^0000cdLasagna^000000. Я теж хочу туди.
+To get here, take the boat from Malangdo or Izlude. Do you remember where we got off?	Щоб потрапити туди, сідай на човен у Malangdo чи Izlude. Пам'ятаєш, де ми зійшли на берег?
+You've seen people in the form of cats, called Dorams, who come and go. They haven't had their first contact with this Midgard continent, but now they have taken root and established themselves everywhere.	Ти бачив людей у подобі котів, яких звуть Doram, що приходять і йдуть. Раніше вони не мали контакту з континентом Midgard, але тепер пустили коріння й осіли всюди.
+It turns out that while sailing in a faraway place called the Far-Star continent, they met a storm and fell to a place called Malangdo. Literally, the ship fell from the sky.	Виявилося, що, пливучи далеким краєм під назвою континент Far-Star, вони потрапили в бурю й упали в місце під назвою Malangdo. Буквально: корабель упав з неба.
+Dorams have a lot of magical talents, so if you go to ^0000cdMalangdo^000000 you will have a good time.	Doram мають багато магічних талантів, тож якщо підеш у ^0000cdMalangdo^000000, добре проведеш час.
+^0000cdYou can take the boat^000000 from Izlude. If you have Canned Malangdo that can be obtained in a special way, you can use it to travel to there.	^0000cdМожна сісти на човен^000000 в Izlude. Якщо маєш Canned Malangdo, який можна дістати особливим способом, можеш з його допомогою вирушити туди.
+If you want to feel the atmosphere of a foreign country, you should go to that ^0000cdlocal region^000000. ^0000cdIf you go to Alberta's dock^000000, you can meet the sailors who send people to each local region.	Якщо хочеш відчути атмосферу чужої країни, вирушай у ті ^0000cdдалекі краї^000000. ^0000cdНа пристані Alberta^000000 можна зустріти моряків, які відправляють людей у кожен край.
+Amatsu, Kunlun, Moscovia, Brasilis, Ayothaya, Dewata, Port Malaya, Rock Ridge, etc. The unknown world is waiting for you.	Amatsu, Kunlun, Moscovia, Brasilis, Ayothaya, Dewata, Port Malaya, Rock Ridge тощо. Невідомий світ чекає на тебе.
+Doesn't it make your heart flutter just by hearing the words? See you later, master.	Хіба серце не тріпоче вже від самих цих слів? До зустрічі, хазяїне.
+Uh, I know, here. If you go through the eastern part of Morroc or talk to Agent Catson in Paradise, they'll send you there.	Е-е, знаю, ось. Якщо пройти через східну частину Morroc або поговорити з Agent Catson у Paradise, тебе туди відправлять.
+You can meet people you've never seen before.	Там можна зустріти людей, яких ти ніколи не бачив.
+From the base of the Expeditionary Forces of the Three Kingdoms, you can go to Splendid, Eclage, Manuk or El Dicastes.	З бази Експедиційних сил Трьох королівств можна вирушити в Splendid, Eclage, Manuk чи El Dicastes.
+What quest are you curious about?	Яке завдання тебе цікавить?
+General Quest	Звичайні завдання
+Monthly Event	Щомісячна подія
+Paradise	Paradise
+^0000cdWhy don't you meet Paul and Anne at^000000 the outside Prontera's West Gate? As I was passing by, I heard that they needed help.	^0000cdМоже, зустрінешся з Paul і Anne^000000 за Західною брамою Prontera? Проходячи повз, я чув, що їм потрібна допомога.
+Or why not listen to the anxious middle-aged man from ^0000cdPayon^000000?	Або чому б не вислухати стривоженого чоловіка середніх літ з ^0000cdPayon^000000?
+For more information on quests	Докладніше про завдання
+see also	дивись також
+<URL>[Rune Midgarts Library]<INFO>http://ro.gnjoy.com/guide/runemidgarts/questlist.asp,1024,768</INFO></URL>	<URL>[Rune Midgarts Library]<INFO>http://ro.gnjoy.com/guide/runemidgarts/questlist.asp,1024,768</INFO></URL>
+You will be able to learn about the flow of this world and know what major events are happening.	Ти зможеш дізнатися, як плине життя цього світу, і знатимеш, які важливі події відбуваються.
+I heard that there will be a winter hunting contest hosted by the royal family at the royal palace! want to do a hunting contest! I want to do it! Fight monsters!!! Let's go to Prontera!!!!	Я чув, що в королівському палаці буде зимове мисливське змагання від королівської родини! Хочу на мисливське змагання! Хочу! Битися з монстрами!!! Ходімо в Prontera!!!!
+^0000cdHave you been to Paradise^000000?	^0000cdТи вже бував у Paradise^000000?
+There are many quests waiting for master. Besides, they also provide equipment for beginners.	На хазяїна там чекає багато завдань. До того ж там видають спорядження для новачків.
+Of course, it's not free, but you have to solve a simple quest from Paradise. Besides, they also rent out shadow equipment.	Звісно, не задарма — треба виконати просте завдання від Paradise. А ще там дають напрокат тіньове спорядження.
+If you have any questions, go to the Paradise Office.	Якщо маєш питання, іди в Paradise Office.
+I wonder where..	Цікаво, куди..
+Field Hunting Guide	Полювання в полях
+Dungeon Guide	Підземелля
+Other Dungeon Guide	Інші підземелля
+Do you see a box for selecting an area at the top left? After selecting the area you want to see, check the ^0000cdmonster tab^000000 in the upper right corner or press the ^0000cdTab key^000000, you will see the name and level of the monster most distributed in that area.	Бачиш угорі ліворуч поле для вибору місцевості? Вибери місцевість, яку хочеш переглянути, тоді відкрий ^0000cdвкладку монстрів^000000 у верхньому правому куті або натисни ^0000cdклавішу Tab^000000 — і побачиш назви й рівні монстрів, яких у цій місцевості найбільше.
+It would be better to go on an adventure to a place that matches the level of master. ^0000cdIf there is a lot of level difference with monsters, you can't get 100% of the experience^000000. You have to calculate the level difference as well, right?	Краще вирушати туди, що відповідає рівню хазяїна. ^0000cdЯкщо різниця в рівні з монстрами велика, не отримаєш 100% досвіду^000000. Треба й різницю рівнів ураховувати, так?
+^0000cdDo you see a box where you can select an area^000000 in the upper left? If you select an area you want to check out then you will see it marked with a red box the map with ^0000cdthe name of the main dungeon^000000 written on it.	^0000cdБачиш поле для вибору місцевості^000000 угорі ліворуч? Якщо вибрати місцевість, на карті червоною рамкою буде позначено ^0000cdназву головного підземелля^000000.
+Then check the ^0000cdmonster tab in the upper right corner or press the Tab key^000000 to display the level of the dungeon.	Тоді відкрий ^0000cdвкладку монстрів у верхньому правому куті або натисни Tab^000000, щоб побачити рівень підземелля.
+Sometimes, some dungeons can only be entered through special quests, so you need to gather information as well, alright?	Іноді в деякі підземелля можна потрапити лише через особливі завдання, тож треба ще й збирати інформацію, гаразд?
+Why don't you try the underground waterway first? The Swordsman Guild is always recruiting, but I heard it's good for beginner adventurers to gain experience.	Може, спершу спробуєш підземні водостоки? Гільдія мечників завжди набирає охочих, і, кажуть, новачкам там добре набиратися досвіду.
+There are a lot of memorial dungeons, nightmare dungeons, illusion dungeons...etc.	Є багато підземель-спогадів, підземель жахіть, підземель ілюзій... тощо.
+^0000cdMemorial Dungeon^000000	^0000cdПідземелля-спогад^000000
+In addition to the regular dungeons, there are also special dungeons. Usually, they say that it is a special place created by an unknown power in this world.	Окрім звичайних підземель, є й особливі. Кажуть, зазвичай це особливі місця, створені невідомою силою в цьому світі.
+A lot of experienced adventurers usually go, but they say there are a few low-level places that can be reached with a little training. Either in Orc Village or Rachel...	Туди зазвичай ходять досвідчені шукачі пригод, але кажуть, є кілька місць для низьких рівнів, куди можна дістатися з невеликою підготовкою. Чи то в Orc Village, чи то в Rachel...
+It is said to be located in villages and general fields, and there are many places called Dimensional Rifts.	Кажуть, вони є в селищах і звичайних полях, і там багато місць, що звуться Вимірними розломами.
+^0000cdNightmare Dungeon^000000	^0000cdПідземелля жахіть^000000
+It is said that it is a dungeon that is much more difficult of a challenge than a normal dungeon. Even the monsters are not like the monsters we know of. When you find the dungeon, if someone suspicious tells you that it will send you to a more difficult place, try it out.	Кажуть, це підземелля набагато складніше за звичайне. Навіть монстри там не такі, як ті, що ми знаємо. Коли знайдеш підземелля і хтось підозрілий скаже, що відправить тебе в складніше місце, спробуй.
+^0000cdIllusion Dungeon^000000	^0000cdПідземелля ілюзій^000000
+No one knows what kind of dungeon these dungeons are. I guess it's something like a dream or a fantasy. There is a special stone that only comes from here, and everyone says that they aim for the stone and fight for it. They say that the stone can be exchanged for powerful weapons. 	Ніхто не знає, що це за підземелля. Мабуть, щось на кшталт сну чи фантазії. Є особливий камінь, що трапляється лише тут, і всі кажуть, що полюють за ним і б'ються за нього. Кажуть, камінь можна обміняти на потужну зброю. 
+So, what basic info do you want to know?	То яку базову інформацію хочеш знати?
+Refer to <URL>[guide]<INFO>http://ro.gnjoy.com/guide/systeminfo/,1024,768</INFO></URL> for the Basic.	Основи дивись у <URL>[guide]<INFO>http://ro.gnjoy.com/guide/systeminfo/,1024,768</INFO></URL>.
+Guilds and Clans	Гільдії та клани
+Smelt	Заточування
+Enchant	Зачарування
+Chat	Чат
+Sometimes you would like to be with your friends, if they fight in dungeons, enjoy adventures together, or sometimes just sit and chat.	Іноді хочеться бути з друзями: битися разом у підземеллях, разом шукати пригод чи просто посидіти й поспілкуватися.
+In that case, make a party and do it together.	Тоді створи групу й дійте разом.
+The party window can be easily opened and with the ^0000cdAlt+Z keys^000000. When evenly distributing experience for hunting, the difference of ^0000cdlevel between party members^000000 can be equal to or less than 15.	Вікно групи легко відкрити клавішами ^0000cdAlt+Z^000000. Щоб досвід за полювання ділився порівну, ^0000cdрізниця в рівні між членами групи^000000 має бути не більше 15.
+If you click the circle on the left in the chat window at the bottom, you can designate a chat partner, and you can send a message only to party members there, so it's useful.	Якщо клацнути кружечок ліворуч у вікні чату внизу, можна вибрати співрозмовника й писати лише членам групи, це зручно.
+Sometimes you will want to belong somewhere and feel a bond with someone. In that case, you just need to belong to a ^0000cdguild or clan^000000.	Іноді хочеться кудись належати й відчувати зв'язок із кимось. Тоді треба вступити до ^0000cdгільдії чи клану^000000.
+The biggest characteristic of a guild is a battle over a hideout. It is also called a siege.	Головна особливість гільдії — битви за твердиню. Це ще називають облогою.
+You can enter a guild that has already been formed by invitation, or you can buy Empelium sold at the office to create a guild.	Можна вступити до вже створеної гільдії за запрошенням або купити Empelium в офісі, щоб створити гільдію.
+In addition to the sense of belonging, the guild can enjoy various benefits such as the guild's own skills and dedicated warehouse.	Крім відчуття належності, гільдія дає різні переваги, як-от власні вміння гільдії та окремий склад.
+For details	Докладніше
+refer to <URL>[Guild Guide]<INFO>http://ro.gnjoy.com/guide/systeminfo/systemGuild1.asp,1024,768</INFO></URL>	дивись у <URL>[Guild Guide]<INFO>http://ro.gnjoy.com/guide/systeminfo/systemGuild1.asp,1024,768</INFO></URL>
+If joining a guild is burdensome, then a ^0000cdclan^000000 would be good. It may be difficult to feel as close to others like in a guild, but the clan also has various benefits.	Якщо вступ до гільдії обтяжує, підійде ^0000cdклан^000000. Там, може, й не відчуєш такої близькості, як у гільдії, але клан теж має різні переваги.
+^0000cdThe building in the lower left corner of Prontera Central Fountain^000000 is the Clan Headquarters, so take a look.	^0000cdБудівля ліворуч унизу від Центрального фонтана Prontera^000000 — це Штаб кланів, зазирни туди.
+Do you want to make the equipment you have stronger? In that case, you can find the ^0000cdsmelter^000000 in each town.	Хочеш зробити своє спорядження сильнішим? Тоді в кожному місті можна знайти ^0000cdзаточувальника^000000.
+Smelting requires special items and zeny. It depends on the type and level of the equipment.	Для заточування потрібні особливі предмети й zeny. Це залежить від типу й рівня спорядження.
+One thing to be aware of is that there is a safe refinement level in smelting, and if you proceed with refining above a certain level, the equipment has a chance to be destroyed. You must have good luck.	Варто пам'ятати, що є безпечний рівень заточування, а якщо точити понад певний рівень, спорядження може зламатися. Тут потрібна удача.
+Oh, besides the smelter in each town, I heard that the^0000cd<Item Mall>^000000 offers a higher success chance of smelting.	О, крім заточувальників у кожному місті, кажуть, ^0000cd<Item Mall>^000000 дає вищий шанс успішного заточування.
+If you are curious, go to ^0000cd<cash sales guide>^000000 in each town. They will guide you there.	Якщо цікаво, підійди до ^0000cd<cash sales guide>^000000 у кожному місті. Тебе туди проведуть.
+If you want to make your equipment stronger or give it a special ability, why not try to ^0000cdenchant^000000 it?	Якщо хочеш зробити спорядження сильнішим чи дати йому особливу властивість, чому б не спробувати ^0000cdзачарувати^000000 його?
+^0000cd<Malangdo>, <Item Mall>^000000, or ^0000cd<Seyablem> and <Leyablem>^000000 which can be found in major towns, are mainly doing this.	Цим переважно займаються ^0000cd<Malangdo>, <Item Mall>^000000 або ^0000cd<Seyablem> і <Leyablem>^000000, яких можна знайти у великих містах.
+Equipment obtained from a specific dungeon or a specific area can only be ^0000cdenchanted^000000 from in that area.	Спорядження з певного підземелля чи певної місцевості можна ^0000cdзачарувати^000000 лише в тій місцевості.
+However, not all equipment can be enchanted, so you should check the conditions carefully.	Однак не все спорядження можна зачарувати, тож уважно перевіряй умови.
+Are you sure you want to be with another person for the rest of your life? Then you can start a ^0000cdfamily^000000.	Ти певен, що хочеш бути з іншою людиною все життя? Тоді можна створити ^0000cdсім'ю^000000.
+^0000cdYou can marry the person you like^000000, or you can adopt a ^0000cdchild^000000. It is also possible for you to be adopted as the child of another couple.	^0000cdМожна одружитися з тим, хто тобі подобається^000000, або всиновити ^0000cdдитину^000000. Тебе також може всиновити інша пара.
+They say that you can gain special marriage skills to use as a family.	Кажуть, у сім'ї можна отримати особливі шлюбні вміння.
+If you are interested in getting married, go to the Church of Prontera or the Wedding Hall of Lasagna. You will need some supplies before you can marry. The Church of Prontera can only marry humans.	Якщо хочеш одружитися, іди до Церкви Prontera або Весільної зали Lasagna. Перед весіллям знадобляться деякі речі. Церква Prontera одружує лише людей.
+Adoption requires a wedded couple's level to be 70 or higher and the child to be adopted is a Novice or a first class.	Для всиновлення рівень подружжя має бути 70 або вище, а дитина має бути Novice чи першою професією.
+The Family Division of the Prontera District Office says that you can purchase items necessary for a wedding or check with family-related matters, so if you need it, go check it out.	У Сімейному відділі управи Prontera кажуть, що там можна купити потрібні для весілля речі чи з'ясувати сімейні питання, тож якщо треба — зазирни туди.
+You can refer to	Докладніше дивись у
+<URL>[Family]<INFO>http://ro.gnjoy.com/guide/systeminfo/systemLovers1.asp,1024,768</INFO></URL> for more details.	<URL>[Family]<INFO>http://ro.gnjoy.com/guide/systeminfo/systemLovers1.asp,1024,768</INFO></URL>.
+Can you see the message window at the bottom? You can chat with other people by entering your message there or you can also send other message types there as well.	Бачиш вікно повідомлень унизу? Там можна спілкуватися з іншими, вводячи повідомлення, а також надсилати повідомлення інших типів.
+If you want to chat with a small number of people who are neither party nor guild members, you can open a chat window.	Якщо хочеш поспілкуватися з кількома людьми, які не є ні групою, ні гільдією, можна відкрити чат-кімнату.
+You can simply open the chat window with the ^0000cdAlt+C keys^000000. You can also set the maximum number of participants and and a password.	Чат-кімнату легко відкрити клавішами ^0000cdAlt+C^000000. Можна також задати максимальну кількість учасників і пароль.
+Aww!!! I'm Shorty! What's my master's name?	Ой!!! Я Shorty! Як звати мого хазяїна?
+Master?	Хазяїна?
+The first person you meet should be called Master.	Першу людину, яку зустрічаєш, треба називати Хазяїном.
+Are you talking about a teacher?	Ти про вчителя?
+Yeah. That's it. I'm Galapago Shorty, I'm a good talker.	Ага. Саме так. Я Galapago Shorty, я вмію гарно балакати.
+Salty! Salty is my friend. I'm here to meet Salty. So you must take me to Salty.	Salty! Salty — мій друг. Я тут, щоб зустрітися з Salty. Тож ти мусиш відвести мене до Salty.
+Well then, let's go!	Що ж, ходімо!
+What...? Master...? What? Let's break up? Here? Now? Are you serious?	Що...? Хазяїне...? Що? Розійтися? Тут? Зараз? Ти серйозно?
+Is there anything you didn't like? Was I not quiet in my bag? Oh, that's what you didn't like, yes... Then there's nothing I can do.	Тобі щось не сподобалося? Я був недостатньо тихим у сумці? О, ось що тобі не подобалося, так... Тоді нічого не вдієш.
+Then you won't take me to ^0000cdSalty^000000? Salty will be grateful of you for taking me there. I'll pay thanks because Salty knows grace.	Тоді ти не відведеш мене до ^0000cdSalty^000000? Salty буде вдячна тобі, що ти мене привів. Я віддячу, бо Salty знає пристойність.
+Let's go our separate ways.	Розійдімося кожен своїм шляхом.
+Let's go together until then.	Ходімо разом до того часу.
+Okay. Well said, master. Even if I get stuck in the bag, I'll get out of it quickly.	Гаразд. Добре сказано, хазяїне. Навіть якщо застрягну в сумці, швидко виберуся.
+Let's help each other a little bit more. Okay?	Допомагаймо одне одному ще трохи. Гаразд?
+Yes. Master has a stone cold heart. Then there is nothing that can be done. I think our relationship ends here.	Так. У хазяїна кам'яне серце. Тоді нічого не вдієш. Гадаю, наші стосунки на цьому закінчуються.
+I don't know how it was with you, but I enjoyed our time together.	Не знаю, як тобі, а мені було добре разом.
+Stay healthy and I bid you well. I hope master will not forget that Galapago was there.	Бережи здоров'я, бажаю тобі всього доброго. Сподіваюся, хазяїн не забуде, що поруч був Galapago.
+Well then, master, goodbye. Goodbye!	Що ж, хазяїне, прощавай. Прощавай!
+:: The ability of the mutated	:: Здібності мутованого
+:: ^0000FFHomunculus^000000 clearly goes	:: ^0000FFHomunculus^000000 явно
+:: beyond the previous state.	:: перевершують колишні.
+:: In addition, its appearance	:: Крім того, його зовнішність
+:: will evolve as well.	:: теж еволюціонує.
+:: based on different species.	:: за різними видами.
+:: Creatures of the same species	:: Істоти одного виду
+:: generally have a similar	:: зазвичай мають схожу
+:: appearance.	:: зовнішність.
+:: The category, appearance and	:: Категорія, зовнішність і
+:: ability of the ^0000FFHomunculus^000000	:: здібності ^0000FFHomunculus^000000
+:: via the Homunculus Mutation	:: за Системою мутації гомункулів
+:: System are as follows:	:: такі:
+:: The first of the five	:: Перший із п'яти
+:: is called ^FF4800Eira^000000.	:: зветься ^FF4800Eira^000000.
+:: Beautiful and graceful.	:: Гарний і граційний.
+:: ^FF4800Eira^000000 uses	:: ^FF4800Eira^000000 використовує
+:: ^006400Wind Element^000000 Magic Attacks and	:: магічні атаки ^006400стихії Вітру^000000 і
+:: It even has the ability	:: Він навіть уміє
+:: to revive its	:: воскрешати свого
+:: fallen master.	:: полеглого хазяїна.
+:: ^FF4800Eira^000000 eats	:: ^FF4800Eira^000000 їсть
+:: ^0000FFSmall Snow Flower^000000.	:: ^0000FFSmall Snow Flower^000000.
+:: Surprising how it survives on	:: Дивно, як він виживає
+:: such a small amount.	:: на такій дрібці.
+:: ^0000FFSmall Snow Flower^000000 can be bought	:: ^0000FFSmall Snow Flower^000000 можна купити
+:: The second of the five	:: Другий із п'яти
+:: is known as ^FF4800Sera^000000.	:: відомий як ^FF4800Sera^000000.
+:: It looks just like ^FF0000Mistress^000000 but	:: Він схожий на ^FF0000Mistress^000000, але
+:: it doesn't run away.	:: не тікає.
+:: ^FF4800Sera^000000	:: ^FF4800Sera^000000
+:: specializes in ^006400Poison Attacks^000000.	:: спеціалізується на ^006400отруйних атаках^000000.
+:: Also, it uses distinct	:: А ще він використовує особливі
+:: Support Skills using poisons.	:: вміння підтримки з отрутами.
+:: ^FF4800Sera^000000 eats	:: ^FF4800Sera^000000 їсть
+:: ^0000FFApple Pudding^000000.	:: ^0000FFApple Pudding^000000.
+:: It prefers sweet food.	:: Любить солодке.
+:: ^0000FFApple Pudding^000000 can be bought	:: ^0000FFApple Pudding^000000 можна купити
+:: The third of the five	:: Третій із п'яти
+:: is ^FF4800Dieter^000000.	:: — ^FF4800Dieter^000000.
+:: It looks unusual but it	:: Виглядає незвично, але
+:: has a good demeanor.	:: має добру вдачу.
+:: ^FF4800Dieter^000000 uses	:: ^FF4800Dieter^000000 використовує
+:: ^FF0000Fire^000000 based Attacks and	:: атаки ^FF0000Вогню^000000 і
+:: It is just as fragile...	:: Він такий само крихкий...
+:: ah, reliable, as it looks.	:: ой, надійний, як і виглядає.
+:: ^FF4800Dieter^000000 eats	:: ^FF4800Dieter^000000 їсть
+:: ^0000FFBig Cell^000000.	:: ^0000FFBig Cell^000000.
+:: ^0000FFBig Cell^000000 can be bought	:: ^0000FFBig Cell^000000 можна купити
+:: The fourth of the five	:: Четвертий із п'яти
+:: is ^FF4800Bayeri^000000.	:: — ^FF4800Bayeri^000000.
+:: Bayeri has the form of a	:: Bayeri має подобу
+:: unicorn.	:: єдинорога.
+:: It has a powerful dash skill	:: Має потужне вміння ривка
+:: and uses ^006400Holy Element^000000 magic.	:: і використовує магію ^006400стихії Святості^000000.
+:: Unfortunately,	:: На жаль,
+:: they won't let you ride them.	:: їздити на них не дадуть.
+:: Not all four-legged creatures	:: Не на всіх чотириногих істотах
+:: can be ridden.	:: можна їздити.
+:: ^FF4800Bayeri^000000 eats	:: ^FF4800Bayeri^000000 їсть
+:: ^0000FFFresh Plant^000000.	:: ^0000FFFresh Plant^000000.
+:: No matter how hungry it	:: Хоч яким голодним буде,
+:: never feeds on rotten greens.	:: гнилої зелені не їсть.
+:: ^0000FFFresh Plant^000000 can be bought	:: ^0000FFFresh Plant^000000 можна купити
+:: The last of the five	:: Останній із п'яти
+:: is ^FF4800Eleanor^000000.	:: — ^FF4800Eleanor^000000.
+:: It has a feminine appearance	:: Має жіночну зовнішність
+:: and outstanding physical skill.	:: і видатну фізичну майстерність.
+:: ^FF4800Eleanor^000000	:: ^FF4800Eleanor^000000
+:: uses ^006400Strike or Grapple Attacks^000000	:: застосовує ^006400удари та захвати^000000
+:: sequentially in battle.	:: послідовно в бою.
+:: Absolutely stunning.	:: Просто приголомшливо.
+:: ^FF4800Eleanor^000000 eats	:: ^FF4800Eleanor^000000 їсть
+:: ^0000FFKid's Dumpling^000000.	:: ^0000FFKid's Dumpling^000000.
+:: Don't confuse it with a normal	:: Не плутай його зі звичайним
+:: dumpling.	:: вареником.
+:: ^0000FFKid's Dumpling^000000 can be bought	:: ^0000FFKid's Dumpling^000000 можна купити
+Hello, what business are you here for?	Вітаю, у якій справі ти тут?
+If you wish to join the Illusion Investigation Corps, you're lacking in skills yet.	Якщо хочеш вступити до Корпусу дослідження ілюзій, тобі ще бракує вмінь.
+Please visit again when you have reached a certain level.	Будь ласка, приходь знову, коли досягнеш певного рівня.
+^4d4dff== You must be level 100 or higher to join. ==^000000	^4d4dff== Для вступу потрібен рівень 100 або вище. ==^000000
+Hello, I'm Joel, the Commander of the Illusion Investigation Corps.	Вітаю, я Joel, командир Корпусу дослідження ілюзій.
+Have you ever heard of or experienced illusions?	Ти колись чув про ілюзії чи бував у них?
+Until now, illusions have been discovered all over the world and are somewhat known to the public.	Досі ілюзії виявляли по всьому світу, і про них дещо відомо загалу.
+It is also used as a hunting ground for many adventurers because it is easy to obtain rare materials.	Їх також використовують як мисливські угіддя багато шукачів пригод, бо там легко дістати рідкісні матеріали.
+Also, the monsters in Illusion are new monsters that have never been discovered before, and the monsters in Illusion are multiplying abnormally.	Крім того, монстри в Ілюзії — нові, ніколи раніше не виявлені, і вони аномально розмножуються.
+Despite many adventurers hunting the monsters that exist in Illusion to obtain materials, the reason for the very rapid recovery of the population has not been identified.	Попри те що багато шукачів пригод полюють на монстрів Ілюзії заради матеріалів, причину дуже швидкого відновлення популяції досі не з'ясовано.
+Our Illusion Investigation Team was organized to uncover the mystery of the Illusion, and first we decided to figure out the ecology of the monsters inside the Illusion.	Наш Корпус дослідження ілюзій створено, щоб розкрити таємницю Ілюзії, і спершу ми вирішили з'ясувати екологію монстрів усередині Ілюзії.
+What we found was that all illusions are affected by dimensional rifts.	Ми з'ясували, що на всі ілюзії впливають вимірні розломи.
+I've been speculating that it might be related to the dimensional rift for a long time, but with the results of this investigation, it's clear.	Я давно припускав, що це може бути пов'язано з вимірним розломом, а результати цього дослідження це підтвердили.
+There are still many adventurers visiting Illusion with a purpose, so the monster population is fortunately maintained.	В Ілюзію досі навідується багато шукачів пригод із певною метою, тож популяція монстрів, на щастя, тримається.
+If no one sets foot there, it's very dangerous because the monsters can go beyond saturation and invade other areas.	Якби туди ніхто не ступав, це було б дуже небезпечно: монстри могли б перевищити межу й вторгнутися в інші місцевості.
+For that reason, the number of individuals is still being investigated, and one investigator is currently assigned to each illusion.	Тому чисельність досі досліджують, і зараз у кожну ілюзію призначено по одному досліднику.
+And we're recruiting members with the ability to control the number of monsters inside Illusion.	А ще ми набираємо членів, здатних контролювати кількість монстрів усередині Ілюзії.
+And if you're an adventurer, you seem to be strong enough for that role...	І якщо ти шукач пригод, ти, схоже, достатньо сильний для цієї ролі...
+Would you like to join the Illusion Investigation Team and join us in investigating illusions?	Хочеш вступити до Корпусу дослідження ілюзій і досліджувати ілюзії разом із нами?
+I'm joining	Вступаю
+I'll think about it	Я подумаю
+It's very meaningful.	Це дуже важлива справа.
+Please think about it before you tell me.	Будь ласка, подумай, перш ніж відповісти.
+Okay, you're welcome!!	Гаразд, ласкаво просимо!!
+The procedure is simple, please fill out the pledge here...	Процедура проста, заповни тут зобов'язання...
+Here... please sign this.	Ось... підпиши, будь ласка.
+Yes, with this you have become a member of the Illusionary Survey Corps, welcome again!	Так, тепер ти член Корпусу дослідження ілюзій, ще раз ласкаво просимо!
+If you have time during your adventure, I would like you to stop by the Illusions located in various places and help me with the investigation.	Якщо матимеш час у подорожі, зазирай в Ілюзії в різних місцях і допомагай мені з дослідженням.
+A dispatched investigator will guide you.	Направлений туди дослідник усе пояснить.
+Then I hope you have a nice day	Тоді гарного тобі дня
+I think the investigation will be much easier thanks to you, adventurer.	Гадаю, завдяки тобі дослідження піде набагато легше, шукачу пригод.
+New illusions will appear again.	Знову з'являться нові ілюзії.
+Every new discovery takes a lot of time for us to adapt to it	До кожного нового відкриття нам треба багато часу, щоб пристосуватися
+This investigation will at least help reduce that time.	Це дослідження хоча б допоможе скоротити цей час.
+Thank you and look forward to many more activities in the future.	Дякуємо й чекаємо на твою подальшу активну участь.
+Hello~~!!	Вітаю~~!!
+The Illusion Investigation Corps is getting bigger little by little.	Корпус дослідження ілюзій потроху зростає.
+The more members, the more things we can do, right?	Що більше членів, то більше ми можемо зробити, так?
+Hello, I'm Zenian, a new member of the team.	Вітаю, я Zenian, новий член загону.
+I've been paying attention to the phenomenon of dimensional rifts for a long time. Clearly, despite many subjugations, monsters are constantly appearing.	Я давно стежу за явищем вимірних розломів. Очевидно, попри численні зачистки, монстри постійно з'являються.
+It has been proven that this phenomenon also occurs in illusions, so I decided to join the Illusion Investigation Team.	Доведено, що це явище трапляється й в ілюзіях, тож я вирішив вступити до Корпусу дослідження ілюзій.
+Good luck in the future!!	Удачі в майбутньому!!
+Nice to meet you, this is the Welcome Survey Team.	Радий знайомству, це Загін дослідження.
+Investigate the ecosystem of monsters in Illusion...	Дослідити екосистему монстрів в Ілюзії...
+Also... I thought it might have something to do with the dimensional rift.	А ще... я подумав, що це може бути пов'язано з вимірним розломом.
+I hope that everyone who is working hard at this time will return safely without any incident.	Сподіваюся, всі, хто зараз старанно працює, повернуться цілими й без пригод.
+Ugh... to really come to a place like this... I wish adventurers would help me too...	Ох... справді прийти в таке місце... Хотів би я, щоб шукачі пригод теж мені допомогли...
+Would you like to investigate the monsters here with me? It will definitely be meaningful!!	Хочеш дослідити тутешніх монстрів зі мною? Це точно буде корисно!!
+Please apply for membership to <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, the investigator in Prontera, and come!!	Будь ласка, подай заявку на членство в <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, дослідника в Prontera, і приходь!!
+Ugh... To come to a place like this...	Ох... Прийти в таке місце...
+I usually pretended to be brave, but I think I was conscious of Elysia, the member I have a crush on.	Зазвичай я вдавав із себе сміливця, але, мабуть, це через Elysia, учасницю загону, в яку я закоханий.
