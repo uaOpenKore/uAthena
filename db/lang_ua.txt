@@ -102957,3 +102957,303 @@ No no.. Not here.	Ні-ні.. Не тут.
 Ah, I see you didn't get lost.	А, бачу, ти не заблукав.
 Your skills at defeating those Stalactic Golems were better than I expected.	Ти здолав тих Stalactic Golem краще, ніж я очікував.
 Just means you've improved that much.	Це лише означає, що ти настільки покращився.
+Now look around here	А тепер роззирнися
+We're in a dense forest now.	Ми зараз у густому лісі.
+There are Dryads and Wootans here...	Тут водяться Dryad і Wootan...
+Next task is to clearing this area of monsters.	Наступне завдання — очистити цю місцевість від монстрів.
+Bring me the following from the monsters.	Принеси мені з монстрів таке.
+This is the last test.	Це останнє випробування.
+I see you didn't get lost.	Бачу, ти не заблукав.
+But you didn't defeat enough Stalactic Golems..	Але ти здолав замало Stalactic Golem..
+Go back and defeat them.	Повертайся й здолай їх.
+You really got these by defeating the monsters?	Ти справді здобув це, перемагаючи монстрів?
+I believe you. I want to get out of here anyways.	Я тобі вірю. Хай там як, я хочу звідси вибратися.
+There are no more training tasks here.	Тут більше немає тренувальних завдань.
+Didn't I already tell you the last task?	Хіба я вже не казав тобі останнє завдання?
+Defeat the monsters in this forest, and bring me the items I asked for.	Здолай монстрів у цьому лісі й принеси мені предмети, які я просив.
+You must bring me those to pass this test.	Щоб пройти це випробування, ти маєш їх принести.
+Ugh, It's way too hot here.	Ух, тут надто спекотно.
+You can leave now.	Тепер можеш іти.
+Ah~ So bored.	Ах~ Як нудно.
+You're not the one Ur sent, are you?	Ти ж не той, кого прислав Ur?
+Oh~ That's okay.	О~ Нічого страшного.
+This is Glast Heim Abbey.	Це Абатство Glast Heim.
+Be careful, there are a lot of lost souls around here.	Обережно, тут багато загублених душ.
+Oh oh!!	Ой-ой!!
+You're finally here!	Ти нарешті тут!
+I asked Ur to send someone to help me here!	Я просив Ur прислати когось мені на допомогу!
+What? I came for training..	Що? Я прийшов тренуватися..
+No no, that's the same thing!	Ні-ні, це одне й те саме!
+Your training mission is to help me clear out this Abbey!	Твоя тренувальна місія — допомогти мені очистити це Абатство!
+Phew... It's been so tough.	Фух... Було так важко.
+I can't run in by myself, but then Gargoyles attack me out here..	Сам я туди вбігти не можу, а тут нападають Gargoyle..
+This abbey is our responsibilty.	Це абатство — наша відповідальність.
+Just like other monasteries, this one has an underground graveryad as well, but..	Як і в інших монастирях, тут теж є підземне кладовище, але..
+As you well know, this castle... is not at a normal state.	Як ти добре знаєш, цей замок... не в нормальному стані.
+I think that's causing these souls from being able to rest in peace.	Гадаю, через це ці душі не можуть упокоїтися.
+Let's defeat the ones around here first, since going underground may be too much for just us.	Спершу здолаймо тих, що тут, бо спускатися під землю вдвох — може бути занадто.
+I'll be testing how skilled you are as well...	Заразом я перевірю, наскільки ти вправний...
+First target are the Wraiths.	Перша ціль — Wraith.
+You can tell them apart by their strange laugh.	Їх можна розпізнати за дивним сміхом.
+They look like demons, but we can't tell for sure...	Вони схожі на демонів, але напевно не скажеш...
+Defeat 20 Wraiths.	Здолай 20 Wraith.
+I'll assist you from here!	Я допомагатиму тобі звідси!
+Oh~ You are pretty strong!	О~ Ти досить сильний!
+I'm so glad that someone strong like you came.	Я так радий, що прийшов хтось такий сильний, як ти.
+I wouldn't have last long here by myself.	Сам я тут довго не протримався б.
+By the way, did you see those other monsters besides the Wraiths?	До речі, ти бачив інших монстрів, окрім Wraith?
+They are the corrupted souls of priests.	Це зіпсовані душі священників.
+They are called 'Evil Druid' as well.	Їх ще звуть 'Evil Druid'.
+Let's take care of these Evil Druids this time.	Цього разу займімося цими Evil Druid.
+10 of them.	10 штук.
+You can do it right?	Ти ж зможеш, так?
+I believe in you!	Я в тебе вірю!
+20 Wraiths!	20 Wraith!
+I'll watch your back!.	Я прикрию тобі спину!.
+... Of.. Course.. I'll fight too!	... Зв... Звісно.. Я теж битимуся!
+...Oh you're back!	...О, ти повернувся!
+(Johan Opens the door and checks)	(Johan відчиняє двері й перевіряє)
+Okay!!	Гаразд!!
+Thank you! I really appreciate it!	Дякую! Я справді вдячний!
+I think I can enter without any worries now!	Гадаю, тепер я можу увійти без жодних тривог!
+I hope those evil souls left it alone..	Сподіваюся, ті злі душі його не чіпали..
+Hehe, I'll put in a good word to Ur!	Хе-хе, я замовлю за тебе слівце перед Ur!
+You're a valient and skilled exorcist!	Ти відважний і вправний екзорцист!
+You can go back to Eden now	Тепер можеш повертатися в Eden
+I'll stay and clean up the rest, hehe	А я залишуся й приберу решту, хе-хе
+10 Evil Druids!	10 Evil Druid!
+I'll watch your back, like last time.	Я прикрию тобі спину, як і минулого разу.
+... Of... Course... I'll fight them too!	... Зв... Звісно... Я теж із ними битимуся!
+That Glast Heim Abbey is clear now.	Абатство Glast Heim тепер очищено.
+I need to stay and look for something... Good bye.	Мені треба залишитися й дещо пошукати... Бувай.
+Ugh, I still haven't found the thing I lost.	Ох, я досі не знайшов те, що загубив.
+Hmm... I may need to wait for the next trainee before I can start looking again... Eep!	Хм... Може, доведеться дочекатися наступного учня, перш ніж знову шукати... Ой!
+Uh... You didn't hear that did you?	Е-е... Ти ж цього не чув, правда?
+Hahahahahahaha!!!	Ха-ха-ха-ха-ха-ха-ха!!!
+You want something from me?	Тобі щось від мене треба?
+Mind your own business, go away..	Займайся своїми справами, іди геть..
+Hmm, Ur sent you?	Хм, тебе прислав Ur?
+Oh, that training mission thing.	А, та штука з тренувальною місією.
+You've came a long way, I won't make you do anything too tough, don't worry.	Ти пройшов довгий шлях, я не змушуватиму тебе робити щось надто важке, не хвилюйся.
+The fields outside of Einbroch isn't too bad.	Поля за межами Einbroch не такі вже й погані.
+And monsters here usually leaves me alone, so I can nap all day.	І тутешні монстри зазвичай мене не чіпають, тож я можу дрімати цілий день.
+But there are some that bother me.	Але деякі мені дошкуляють.
+Do you know Porcellios are?	Знаєш, що таке Porcellio?
+Ugly looking insects... They steal too..	Потворні комахи... Ще й крадуть..
+Let's defeat some of them as a warm up.	Здолаймо кількох для розминки.
+There are plenty of them around here. 30 shouldn't be too hard right?	Їх тут повно. 30 не має бути надто складно, так?
+I'm not holding a grudge just because they ate my lunch.	Я не тримаю зла лише тому, що вони з'їли мій обід.
+I'll be resting here until you're done.	Я відпочиватиму тут, поки ти не закінчиш.
+What, You're done already?	Що, ти вже закінчив?
+I was just about to fall asleep... Oh well..	Я якраз збирався заснути... Ну гаразд..
+It can't be helped, I guess. Let's go to a different spot..	Нічого не вдієш, мабуть. Ходімо в інше місце..
+No, what are you talking about?	Ні, про що ти?
+Go... with you?	Іти... з тобою?
+You can by yourself right?	Ти ж можеш сам, так?
+Okay, next task!	Гаразд, наступне завдання!
+People of Einbroch say that the pollution is really bad in the north.	Жителі Einbroch кажуть, що на півночі дуже сильне забруднення.
+They are worried that pollution will drift into the town.	Вони бояться, що забруднення дійде до міста.
+It's probably all those factories right there...	Мабуть, це все ті фабрики он там...
+I guess I should still look into it.	Гадаю, мені все ж варто в цьому розібратися.
+The cause for the pollution... Find it and destroy it.	Причина забруднення... Знайди її й знищ.
+30 Venomous and 5 Teddy Bears.	30 Venomous і 5 Teddy Bear.
+That should be good enough.	Цього має вистачити.
+I'm sure you'll do fine without me watching.	Певен, ти впораєшся й без мого нагляду.
+To show my support, let me give you some EXP and HP recovery.	На знак підтримки дам тобі трохи досвіду й відновлю HP.
+Okay then, be safe.	Гаразд, бережи себе.
+I'm going to take a nap.	Піду подрімаю.
+So, have you punished those Porcellio's yet?	То що, ти вже покарав тих Porcellio?
+I don't think you're done yet right?	Гадаю, ти ще не закінчив, так?
+If you're hurt I'll heal you a bit.	Якщо поранений, я тебе трохи полікую.
+I'm getting it done.	Я цим займаюся.
+I'm still tired to finish...	Я ще надто втомлений, щоб закінчити...
+Good. Those monsters have been bothering the Einbroch workers.	Добре. Ці монстри дошкуляли робітникам Einbroch.
+That was great..	Це було чудово..
+I have some things to report to Instructor Ur.	Мені треба дещо доповісти інструкторові Ur.
+I've been watching you closely and you've done well. Go back to Ur and deliver this report.	Я пильно за тобою стежив, і ти добре впорався. Повертайся до Ur і передай цей звіт.
+Find the Noxious...	Знайди Noxious...
+Don't try to lie to me that you've finished hunting them.	Не намагайся брехати, що вже вполював їх.
+Yeah, if this is okay?	Так, якщо це гаразд?
+Ugh this is difficult.	Ох, це важко.
+I'll make you feel better though.	Але я тобі покращу самопочуття.
+What serious?	Що, серйозно?
+Have you made your report to Instructor Ur?	Ти вже доповів інструкторові Ur?
+Einbroch has commissioned work out so that means more training.	Einbroch доручив роботу, отже, буде більше тренувань.
+I'm not a thief...	Я не злодій...
+It's a hard living.	Важко жити.
+Nor is there any real ambition.	І немає справжніх амбіцій.
+Come practitioners?	Прийшли учні?
+Make things.	Роби справи.
+How convenient witchinya.	Як зручно, няв.
+Heumnya. I'll sleep in one breath..	Хм-ня. Засну одним подихом..
+It's more than that~	Це ще не все~
+Now where did the time go~	Куди ж подівся час~
+I thought you said you sent me~!	Я думав, ти сказав, що прислав мене~!
+What is it? You'll help me. Is that right?	Що таке? Ти мені допоможеш. Так?
+No, you don't have to do that.	Ні, не треба.
+I'm waiting for someone scheduled to help me.	Я чекаю на когось, хто має мені допомогти.
+And you are?	А ти хто?
+Oh, you were sent here by Ur?	О, тебе прислав Ur?
+I don't know how long I've been waiting here in the snow.	Не знаю, скільки я вже чекаю тут у снігу.
+This is the ice dungeon of the northern plains.	Це крижане підземелля північних рівнин.
+Nothing like a cave that's cold the entire year.	Немає нічого схожого на печеру, де холодно цілий рік.
+So this is where the people of Rachel go for their ice supply.	Тож сюди жителі Rachel приходять по лід.
+But, this area is crawling with dangerous monsters.	Але ця місцевість кишить небезпечними монстрами.
+One of those monsters is known as a Siroma.	Один із них — Siroma.
+They should be a good challenge for you.	Вони мають бути для тебе гарним випробуванням.
+Okay, then go in the cave and find those Siroma.	Гаразд, тоді заходь у печеру й знайди тих Siroma.
+It's cold in there but this job has to be done.	Там холодно, але цю роботу треба зробити.
+OH, sometimes	О, іноді
+You be careful in there.	Будь там обережний.
+Well, good luck~!	Що ж, удачі~!
+Ah... It's over...	А... Скінчилося...
+Your skills have been verified.	Твої вміння перевірено.
+Now, what have I happened to do next.	Отже, що там у мене далі.
+Those Siromas seem to be growing at a faster rate.	Схоже, Siroma розмножуються дедалі швидше.
+As before go and hunt 30 more Siromas and bring me some materials.	Як і раніше, іди вполюй ще 30 Siroma й принеси мені матеріали.
+And get this... Well...	А ще принеси... Ну...
+30 Ice Cubic	30 Ice Cubic
+1 Sweet Sauce	1 Sweet Sauce
+I'm not just doing this for myself you know.	Я роблю це не лише для себе, знаєш.
+I'm doing this for everyone.	Я роблю це для всіх.
+That's the last of it anyways.	Хай там як, це останнє.
+So hunt those Siromas and get the materials.	Тож вполюй тих Siroma й дістань матеріали.
+We understand each other?	Ми одне одного зрозуміли?
+Me? Well of course... I'm going to stand guard here.	Я? Ну звісно... я стоятиму тут на варті.
+I... I'm a busy person!	Я... я зайнята людина!
+Besides this is training so who are you to ask me what about me?	До того ж це тренування, тож хто ти такий, щоб питати, а що ж я?
+Go now!	Іди вже!
+Those Siromas are going to just get rowdier by the minute.	Ці Siroma щохвилини стають дедалі буйнішими.
+The biggest stumbling block is dealing with the Siromas.	Найбільша перешкода — впоратися із Siroma.
+Have you hunted 30 yet?	Ти вже вполював 30?
+Oh, you want help recovering your HP/SP huh?	О, хочеш, щоб я допомогла відновити HP/SP, га?
+You'll get nothing from me~!	Від мене нічого не отримаєш~!
+What challenge would that be if I did that?	Яке ж це було б випробування, якби я так зробила?
+You've brought everything.	Ти приніс усе.
+Okay, so just one last thing...!	Гаразд, лишилася одна річ...!
+...... Look	...... Слухай
+Yes, yes? Why not?	Так, так? Чому б ні?
+Oh, that's right! I'm supposed to give you something.	О, точно! Я ж маю тобі дещо дати.
+You've done enough, I know.	Ти зробив досить, я знаю.
+I'll inform Instructor Ur.	Я повідомлю інструктора Ur.
+A few more stages left to go so don't worry!	Лишилося ще кілька етапів, тож не хвилюйся!
+Oh and congratulations!	О, і вітаю!
+This is the last training stage prepared!	Це останній підготовлений етап тренування!
+I guess I should do some of this myself~	Мабуть, частину цього мені варто зробити самій~
+Muahaha~	Муа-ха-ха~
+Have you finished hunting the 30 Siroma yet?	Ти вже вполював 30 Siroma?
+You've already done it once so this shouldn't be difficult...	Ти вже робив це раз, тож має бути нескладно...
+And don't forget the 30 Ice Cubic, 1 Sweet Sauce, and 1 Milk.	І не забудь 30 Ice Cubic, 1 Sweet Sauce і 1 Milk.
+Were you there yet?	Ти там уже побував?
+Other people have come and go since you've been here last.	Відколи ти був тут останнього разу, інші люди приходили й ішли.
+Now I don't have to get the materials myself.	Тепер мені не треба самій добувати матеріали.
+Report back to Instructor Ur and report that the job is done.	Повертайся до інструктора Ur і доповідай, що роботу виконано.
+Don't procrastinate.	Не зволікай.
+Alas, is there anywhere where the buildup of ice caps is more than here?	Ох, чи є десь місце, де льодові шапки накопичуються більше, ніж тут?
+Oh, sorry.	О, вибач.
+I don't know much about the life of an adventurer.	Я мало знаю про життя шукача пригод.
+I'm just a member of Eden Group...	Я лише член Eden Group...
+The proof that you have there.	Доказ, що в тебе є.
+You're here in paradise.	Ти тут, у раю.
+Instructor Ur sent you?	Тебе прислав інструктор Ur?
+Oh, my mistake.	О, моя помилка.
+How do you do?	Як справи?
+Oh, so you're here for the training from Instructor Ur.	О, то ти тут на тренування від інструктора Ur.
+Ok, I'm in a bit of a situation right now so I asked Instructor Ur to use his missions to help.	Гаразд, у мене зараз невеличка ситуація, тож я попросила інструктора Ur допомогти своїми місіями.
+A situation?	Ситуація?
+Yes, 	Так, 
+Find Mine and do what he asks you.	Знайди Mine й зроби, що він попросить.
+We dispatched him to do something and he hasn't done it yet so I'm guessing he's either chickened out or failed.	Ми відправили його дещо зробити, а він досі не зробив, тож, гадаю, або злякався, або провалився.
+So can you find him out there in Splendide Field?	Можеш знайти його там, у Splendide Field?
+Find him and figure out what the heck he's up to please.	Знайди його й з'ясуй, що він там у біса робить, будь ласка.
+Can you find those two brothers?	Можеш знайти тих двох братів?
+Find out what's up with them.	З'ясуй, що з ними.
+So what's up?!	То що там?!
+- You tell her about Meeru and Mine. -	- Ти розповідаєш їй про Meeru й Mine. -
+Yeah? Oh what?	Так? О, що?
+This is not really...	Це не зовсім...
+Ok I'll go deal with them.	Гаразд, я сама з ними розберуся.
+So why are you here?	То чого ти тут?
+Margaret sent me	Мене прислала Margaret
+Ah, Margaret!	А, Margaret!
+Mine and Margaret are always trying to mess with me because of my win-!	Mine й Margaret завжди намагаються мені дошкулити через мою пере-!
+Gosh...	Ох...
+What do you win?	Що ти виграв?
+It all started with them bickering.	Усе почалося з їхньої сварки.
+Margaret was asked to scout for both of us. It's like what you're doing now.	Margaret попросили розвідати для нас обох. Як ти зараз.
+Mine said that he was strong enough to defeat any monster.	Mine сказав, що досить сильний, щоб здолати будь-якого монстра.
+So I insisted that he go to either East or West of the camp and show me.	Тож я наполіг, щоб він пішов на схід чи захід від табору й показав мені.
+Mine made an idle threat and huffed and puffed but didn't do anything.	Mine нагрозив, набундючився, але нічого не зробив.
+Basically, Margaret didn't believe him and challenged him to kill 1 Nepenthes.	Загалом Margaret йому не повірила й викликала його вбити 1 Nepenthes.
+So anyways now I'm charged with asking people to go and hunt 1 Nepenthes because of that bickering incident.	Тож тепер через ту сварку мені доручили просити людей вполювати 1 Nepenthes.
+It's really not that difficult to hunt 1 so just go to the field East of here and kill one of them.	Вполювати 1 справді нескладно, тож просто піди в поле на схід звідси й убий одного.
+Hmm yes I saw.	Хм, так, я бачив.
+I knew I should've asked you to hunt more than 1.	Знав же, що треба було попросити вполювати більше одного.
+Anyways you've proven that you're stronger than Mine ever made himself out to be.	Хай там як, ти довів, що ти сильніший, ніж Mine себе вихваляв.
+Well anyways here's a small reward.	Що ж, ось невелика нагорода.
+Is hunting the Nepenthes too much for you?	Полювання на Nepenthes для тебе занадто?
+You seem a bit flushed.	Ти якийсь розчервонілий.
+Fine I'll heal you!	Гаразд, полікую тебе!
+Something wrong?	Щось не так?
+Did you have trouble with that Nepenthes...	У тебе були проблеми з тим Nepenthes...
+.........hyuk huk.	.........хюк, хук.
+Oh cruel world.	О жорстокий світе.
+Way to go passing by.	Ото пройшов повз.
+What a fiasco this has turned out to be	Яке фіаско з цього вийшло
+Oh cruel world...	О жорстокий світе...
+Margaret sent me.	Мене прислала Margaret.
+Yeah I'm here...	Так, я тут...
+Eh? Who!	Е? Хто!
+I see. Is it that time already?	Ясно. Уже час?
+This has been difficult.	Це було важко.
+I'm in a crisis here!	У мене тут криза!
+Oh so you're not here by your own will eh?	О, то ти тут не з власної волі, га?
+So why even bother coming?	То навіщо взагалі приходити?
+You didn't want to be here right?	Ти ж не хотів тут бути, так?
+Margaret sent you instead of someone else I bet.	Б'юся об заклад, Margaret прислала тебе замість когось іншого.
+Whatever, anyway I'm in a crisis here!	Байдуже, хай там як, у мене тут криза!
+Ok I don't want to admit it but you gotta help me out here.	Гаразд, не хочу визнавати, але ти маєш мені допомогти.
+Ok just because I was complaining doesn't mean they have to send me here!	Те, що я скаржився, ще не означає, що мене треба було відправляти сюди!
+I mean they've asked for too much of a simple person like myself.	Тобто вони вимагають забагато від такої простої людини, як я.
+Ok here's the deal.	Гаразд, ось у чому справа.
+I'm supposed to hunt those Pinguiculas. Just 5 of 'em.	Я маю вполювати тих Pinguicula. Лише 5.
+But you'll do that for me yeah?	Але ти ж зробиш це за мене, так?
+I promise you I'll give you something good.	Обіцяю, дам тобі щось хороше.
+Now I can go back to the camp and...	Тепер я можу повернутися до табору й...
+I mean, can you tell Margaret that it's all done?	Тобто можеш сказати Margaret, що все зроблено?
+Oh don't worry she won't mind. I'll just go back to doing what I was doing. Here's your reward.	О, не хвилюйся, вона не заперечуватиме. Я просто повернуся до своїх справ. Ось твоя нагорода.
+Come on 5 Pinguicula.	Ну ж бо, 5 Pinguicula.
+Really how did you get here then?	Справді, то як ти сюди потрапив?
+You're not lying about being a real adventurer are you?	Ти ж не брешеш, що ти справжній шукач пригод?
+Margaret gets everything she wants back at the camp.	У таборі Margaret отримує все, що захоче.
+Don't you worry, I'm going back soon.	Не хвилюйся, я скоро повертаюся.
+- You have too many items in your inventory to continue -	- В інвентарі забагато предметів, щоб продовжити -
+Hmm, are you a member of Eden Group?	Хм, ти член Eden Group?
+You need to be one of our members to use my services.	Щоб користуватися моїми послугами, треба бути одним із наших членів.
+Strengthen Equipment	Посилити спорядження
+Personal Request	Особисте прохання
+Give me new equipment.	Дай мені нове спорядження.
+Hmm equipment strengthening.	Хм, посилення спорядження.
+I don't exactly do that for just anyone.	Я роблю це не для будь-кого.
+The first step is at least a higher degree of training so have you done the Eden Group training yet?	Перший крок — щонайменше вищий ступінь тренування, тож ти вже пройшов тренування Eden Group?
+You have not awakened yet.	Ти ще не пробудився.
+First do the missions set forth by Instructor Ur and I'll help you strengthen your equipment.	Спершу виконай місії від інструктора Ur, і я допоможу тобі посилити спорядження.
+I won't help you unless you do that first!	Поки не зробиш цього, я не допомагатиму!
+Strengthen your equipment eh?	Посилити спорядження, га?
+I'll strengthen the new Eden Group equipment for you by giving it a random stat boost.	Я посилю нове спорядження Eden Group, давши йому випадковий бонус до характеристик.
+So what equipment do you want to enhance?	То яке спорядження хочеш посилити?
+Eden Group Manteau II	Eden Group Manteau II
+Eden Group Armor IV	Eden Group Armor IV
+Eden Group Boots IV	Eden Group Boots IV
+I will strengthen your equipment after you've done a personal request of mine.	Я посилю твоє спорядження, коли виконаєш моє особисте прохання.
+I just want to be sure that you're worthy of using my services.	Я просто хочу переконатися, що ти гідний моїх послуг.
+Have you started the request of Instructor Ur?	Ти вже почав виконувати прохання інструктора Ur?
+I'm lending my services to those who are worthy.	Я надаю свої послуги тим, хто гідний.
+Besides, you won't have the equipment that I can enhance until you do those missions.	До того ж, поки не виконаєш ті місії, у тебе не буде спорядження, яке я можу посилити.
+Glad you're here.	Радий, що ти тут.
+As a blacksmith I am in need of Iron materials constantly.	Мені як ковалеві постійно потрібні залізні матеріали.
+Of course there will be a reward eventually...	Звісно, згодом буде нагорода...
+I need 20 Iron Ore, and 10 Iron.	Мені потрібно 20 Iron Ore і 10 Iron.
+Bring 20 Used Iron Plate.	Принеси 20 Used Iron Plate.
+It shouldn't be hard to get these can you bring them right away?	Дістати це має бути нескладно, принесеш одразу?
+I appreciate it.	Я вдячний.

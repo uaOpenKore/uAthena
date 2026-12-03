@@ -102957,3 +102957,303 @@ No no.. Not here.	Нет-нет.. Не здесь.
 Ah, I see you didn't get lost.	А, вижу, ты не заблудился.
 Your skills at defeating those Stalactic Golems were better than I expected.	Ты одолел тех Stalactic Golem лучше, чем я ожидал.
 Just means you've improved that much.	Это лишь значит, что ты настолько улучшился.
+Now look around here	А теперь осмотрись
+We're in a dense forest now.	Мы сейчас в густом лесу.
+There are Dryads and Wootans here...	Здесь водятся Dryad и Wootan...
+Next task is to clearing this area of monsters.	Следующее задание — очистить эту местность от монстров.
+Bring me the following from the monsters.	Принеси мне с монстров следующее.
+This is the last test.	Это последнее испытание.
+I see you didn't get lost.	Вижу, ты не заблудился.
+But you didn't defeat enough Stalactic Golems..	Но ты одолел слишком мало Stalactic Golem..
+Go back and defeat them.	Возвращайся и одолей их.
+You really got these by defeating the monsters?	Ты правда добыл это, побеждая монстров?
+I believe you. I want to get out of here anyways.	Я тебе верю. Как бы там ни было, я хочу отсюда выбраться.
+There are no more training tasks here.	Здесь больше нет тренировочных заданий.
+Didn't I already tell you the last task?	Разве я уже не говорил тебе последнее задание?
+Defeat the monsters in this forest, and bring me the items I asked for.	Одолей монстров в этом лесу и принеси мне предметы, которые я просил.
+You must bring me those to pass this test.	Чтобы пройти это испытание, ты должен их принести.
+Ugh, It's way too hot here.	Ух, здесь слишком жарко.
+You can leave now.	Теперь можешь идти.
+Ah~ So bored.	Ах~ Как скучно.
+You're not the one Ur sent, are you?	Ты же не тот, кого прислал Ur?
+Oh~ That's okay.	О~ Ничего страшного.
+This is Glast Heim Abbey.	Это Аббатство Glast Heim.
+Be careful, there are a lot of lost souls around here.	Осторожно, здесь много потерянных душ.
+Oh oh!!	Ой-ой!!
+You're finally here!	Ты наконец здесь!
+I asked Ur to send someone to help me here!	Я просил Ur прислать кого-нибудь мне на помощь!
+What? I came for training..	Что? Я пришёл тренироваться..
+No no, that's the same thing!	Нет-нет, это одно и то же!
+Your training mission is to help me clear out this Abbey!	Твоя тренировочная миссия — помочь мне очистить это Аббатство!
+Phew... It's been so tough.	Фух... Было так тяжело.
+I can't run in by myself, but then Gargoyles attack me out here..	Сам я туда вбежать не могу, а здесь нападают Gargoyle..
+This abbey is our responsibilty.	Это аббатство — наша ответственность.
+Just like other monasteries, this one has an underground graveryad as well, but..	Как и в других монастырях, здесь тоже есть подземное кладбище, но..
+As you well know, this castle... is not at a normal state.	Как ты хорошо знаешь, этот замок... не в нормальном состоянии.
+I think that's causing these souls from being able to rest in peace.	Думаю, из-за этого эти души не могут упокоиться.
+Let's defeat the ones around here first, since going underground may be too much for just us.	Сначала одолеем тех, что здесь, потому что спускаться под землю вдвоём — может быть слишком.
+I'll be testing how skilled you are as well...	Заодно я проверю, насколько ты умел...
+First target are the Wraiths.	Первая цель — Wraith.
+You can tell them apart by their strange laugh.	Их можно распознать по странному смеху.
+They look like demons, but we can't tell for sure...	Они похожи на демонов, но наверняка не скажешь...
+Defeat 20 Wraiths.	Одолей 20 Wraith.
+I'll assist you from here!	Я буду помогать тебе отсюда!
+Oh~ You are pretty strong!	О~ Ты довольно сильный!
+I'm so glad that someone strong like you came.	Я так рад, что пришёл кто-то такой сильный, как ты.
+I wouldn't have last long here by myself.	Один я бы здесь долго не продержался.
+By the way, did you see those other monsters besides the Wraiths?	Кстати, ты видел других монстров, кроме Wraith?
+They are the corrupted souls of priests.	Это испорченные души священников.
+They are called 'Evil Druid' as well.	Их ещё называют 'Evil Druid'.
+Let's take care of these Evil Druids this time.	В этот раз займёмся этими Evil Druid.
+10 of them.	10 штук.
+You can do it right?	Ты же сможешь, да?
+I believe in you!	Я в тебя верю!
+20 Wraiths!	20 Wraith!
+I'll watch your back!.	Я прикрою тебе спину!.
+... Of.. Course.. I'll fight too!	... Ко... Конечно.. Я тоже буду сражаться!
+...Oh you're back!	...О, ты вернулся!
+(Johan Opens the door and checks)	(Johan открывает дверь и проверяет)
+Okay!!	Ладно!!
+Thank you! I really appreciate it!	Спасибо! Я правда благодарен!
+I think I can enter without any worries now!	Думаю, теперь я могу войти без всяких тревог!
+I hope those evil souls left it alone..	Надеюсь, те злые души его не трогали..
+Hehe, I'll put in a good word to Ur!	Хе-хе, я замолвлю за тебя словечко перед Ur!
+You're a valient and skilled exorcist!	Ты отважный и умелый экзорцист!
+You can go back to Eden now	Теперь можешь возвращаться в Eden
+I'll stay and clean up the rest, hehe	А я останусь и приберу остальное, хе-хе
+10 Evil Druids!	10 Evil Druid!
+I'll watch your back, like last time.	Я прикрою тебе спину, как и в прошлый раз.
+... Of... Course... I'll fight them too!	... Ко... Конечно... Я тоже буду с ними сражаться!
+That Glast Heim Abbey is clear now.	Аббатство Glast Heim теперь очищено.
+I need to stay and look for something... Good bye.	Мне нужно остаться и кое-что поискать... Пока.
+Ugh, I still haven't found the thing I lost.	Ох, я до сих пор не нашёл то, что потерял.
+Hmm... I may need to wait for the next trainee before I can start looking again... Eep!	Хм... Может, придётся дождаться следующего ученика, прежде чем снова искать... Ой!
+Uh... You didn't hear that did you?	Э-э... Ты же этого не слышал, правда?
+Hahahahahahaha!!!	Ха-ха-ха-ха-ха-ха-ха!!!
+You want something from me?	Тебе что-то от меня нужно?
+Mind your own business, go away..	Занимайся своими делами, иди прочь..
+Hmm, Ur sent you?	Хм, тебя прислал Ur?
+Oh, that training mission thing.	А, та штука с тренировочной миссией.
+You've came a long way, I won't make you do anything too tough, don't worry.	Ты прошёл долгий путь, я не буду заставлять тебя делать что-то слишком тяжёлое, не волнуйся.
+The fields outside of Einbroch isn't too bad.	Поля за пределами Einbroch не такие уж и плохие.
+And monsters here usually leaves me alone, so I can nap all day.	И здешние монстры обычно меня не трогают, так что я могу дремать весь день.
+But there are some that bother me.	Но некоторые мне досаждают.
+Do you know Porcellios are?	Знаешь, что такое Porcellio?
+Ugly looking insects... They steal too..	Уродливые насекомые... Ещё и воруют..
+Let's defeat some of them as a warm up.	Одолеем нескольких для разминки.
+There are plenty of them around here. 30 shouldn't be too hard right?	Их здесь полно. 30 не должно быть слишком сложно, да?
+I'm not holding a grudge just because they ate my lunch.	Я не держу зла только потому, что они съели мой обед.
+I'll be resting here until you're done.	Я буду отдыхать здесь, пока ты не закончишь.
+What, You're done already?	Что, ты уже закончил?
+I was just about to fall asleep... Oh well..	Я как раз собирался уснуть... Ну ладно..
+It can't be helped, I guess. Let's go to a different spot..	Ничего не поделаешь, видимо. Пойдём в другое место..
+No, what are you talking about?	Нет, о чём ты?
+Go... with you?	Идти... с тобой?
+You can by yourself right?	Ты же можешь сам, да?
+Okay, next task!	Ладно, следующее задание!
+People of Einbroch say that the pollution is really bad in the north.	Жители Einbroch говорят, что на севере очень сильное загрязнение.
+They are worried that pollution will drift into the town.	Они боятся, что загрязнение дойдёт до города.
+It's probably all those factories right there...	Наверное, это всё те фабрики вон там...
+I guess I should still look into it.	Думаю, мне всё же стоит в этом разобраться.
+The cause for the pollution... Find it and destroy it.	Причина загрязнения... Найди её и уничтожь.
+30 Venomous and 5 Teddy Bears.	30 Venomous и 5 Teddy Bear.
+That should be good enough.	Этого должно хватить.
+I'm sure you'll do fine without me watching.	Уверен, ты справишься и без моего присмотра.
+To show my support, let me give you some EXP and HP recovery.	В знак поддержки дам тебе немного опыта и восстановлю HP.
+Okay then, be safe.	Ладно, береги себя.
+I'm going to take a nap.	Пойду вздремну.
+So, have you punished those Porcellio's yet?	Ну что, ты уже наказал тех Porcellio?
+I don't think you're done yet right?	Думаю, ты ещё не закончил, да?
+If you're hurt I'll heal you a bit.	Если ранен, я тебя немного полечу.
+I'm getting it done.	Я этим занимаюсь.
+I'm still tired to finish...	Я ещё слишком устал, чтобы закончить...
+Good. Those monsters have been bothering the Einbroch workers.	Хорошо. Эти монстры досаждали рабочим Einbroch.
+That was great..	Это было отлично..
+I have some things to report to Instructor Ur.	Мне нужно кое-что доложить инструктору Ur.
+I've been watching you closely and you've done well. Go back to Ur and deliver this report.	Я пристально за тобой следил, и ты хорошо справился. Возвращайся к Ur и передай этот отчёт.
+Find the Noxious...	Найди Noxious...
+Don't try to lie to me that you've finished hunting them.	Не пытайся врать, что уже добыл их.
+Yeah, if this is okay?	Да, если это нормально?
+Ugh this is difficult.	Ох, это трудно.
+I'll make you feel better though.	Но я тебе улучшу самочувствие.
+What serious?	Что, серьёзно?
+Have you made your report to Instructor Ur?	Ты уже доложил инструктору Ur?
+Einbroch has commissioned work out so that means more training.	Einbroch поручил работу, значит, будет больше тренировок.
+I'm not a thief...	Я не вор...
+It's a hard living.	Тяжело жить.
+Nor is there any real ambition.	И нет настоящих амбиций.
+Come practitioners?	Пришли ученики?
+Make things.	Делай дела.
+How convenient witchinya.	Как удобно, мяу.
+Heumnya. I'll sleep in one breath..	Хм-мя. Усну на одном дыхании..
+It's more than that~	Это ещё не всё~
+Now where did the time go~	Куда же подевалось время~
+I thought you said you sent me~!	Я думал, ты сказал, что прислал меня~!
+What is it? You'll help me. Is that right?	Что такое? Ты мне поможешь. Так?
+No, you don't have to do that.	Нет, не нужно.
+I'm waiting for someone scheduled to help me.	Я жду кого-то, кто должен мне помочь.
+And you are?	А ты кто?
+Oh, you were sent here by Ur?	О, тебя прислал Ur?
+I don't know how long I've been waiting here in the snow.	Не знаю, сколько я уже жду здесь в снегу.
+This is the ice dungeon of the northern plains.	Это ледяное подземелье северных равнин.
+Nothing like a cave that's cold the entire year.	Нет ничего похожего на пещеру, где холодно круглый год.
+So this is where the people of Rachel go for their ice supply.	Так что сюда жители Rachel приходят за льдом.
+But, this area is crawling with dangerous monsters.	Но эта местность кишит опасными монстрами.
+One of those monsters is known as a Siroma.	Один из них — Siroma.
+They should be a good challenge for you.	Они должны быть для тебя хорошим испытанием.
+Okay, then go in the cave and find those Siroma.	Ладно, тогда заходи в пещеру и найди тех Siroma.
+It's cold in there but this job has to be done.	Там холодно, но эту работу нужно сделать.
+OH, sometimes	О, иногда
+You be careful in there.	Будь там осторожен.
+Well, good luck~!	Что ж, удачи~!
+Ah... It's over...	А... Закончилось...
+Your skills have been verified.	Твои умения проверены.
+Now, what have I happened to do next.	Итак, что там у меня дальше.
+Those Siromas seem to be growing at a faster rate.	Похоже, Siroma размножаются всё быстрее.
+As before go and hunt 30 more Siromas and bring me some materials.	Как и раньше, иди добудь ещё 30 Siroma и принеси мне материалы.
+And get this... Well...	А ещё принеси... Ну...
+30 Ice Cubic	30 Ice Cubic
+1 Sweet Sauce	1 Sweet Sauce
+I'm not just doing this for myself you know.	Я делаю это не только для себя, знаешь.
+I'm doing this for everyone.	Я делаю это для всех.
+That's the last of it anyways.	Как бы там ни было, это последнее.
+So hunt those Siromas and get the materials.	Так что добудь тех Siroma и достань материалы.
+We understand each other?	Мы друг друга поняли?
+Me? Well of course... I'm going to stand guard here.	Я? Ну конечно... я буду стоять здесь на страже.
+I... I'm a busy person!	Я... я занятой человек!
+Besides this is training so who are you to ask me what about me?	К тому же это тренировка, так что кто ты такой, чтобы спрашивать, а что же я?
+Go now!	Иди уже!
+Those Siromas are going to just get rowdier by the minute.	Эти Siroma с каждой минутой становятся всё буйнее.
+The biggest stumbling block is dealing with the Siromas.	Самое большое препятствие — справиться с Siroma.
+Have you hunted 30 yet?	Ты уже добыл 30?
+Oh, you want help recovering your HP/SP huh?	О, хочешь, чтобы я помогла восстановить HP/SP, а?
+You'll get nothing from me~!	От меня ничего не получишь~!
+What challenge would that be if I did that?	Какое же это было бы испытание, если бы я так сделала?
+You've brought everything.	Ты принёс всё.
+Okay, so just one last thing...!	Ладно, осталась одна вещь...!
+...... Look	...... Слушай
+Yes, yes? Why not?	Да, да? Почему бы нет?
+Oh, that's right! I'm supposed to give you something.	О, точно! Я же должна тебе кое-что дать.
+You've done enough, I know.	Ты сделал достаточно, я знаю.
+I'll inform Instructor Ur.	Я сообщу инструктору Ur.
+A few more stages left to go so don't worry!	Осталось ещё несколько этапов, так что не волнуйся!
+Oh and congratulations!	О, и поздравляю!
+This is the last training stage prepared!	Это последний подготовленный этап тренировки!
+I guess I should do some of this myself~	Наверное, часть этого мне стоит сделать самой~
+Muahaha~	Муа-ха-ха~
+Have you finished hunting the 30 Siroma yet?	Ты уже добыл 30 Siroma?
+You've already done it once so this shouldn't be difficult...	Ты уже делал это раз, так что должно быть несложно...
+And don't forget the 30 Ice Cubic, 1 Sweet Sauce, and 1 Milk.	И не забудь 30 Ice Cubic, 1 Sweet Sauce и 1 Milk.
+Were you there yet?	Ты там уже побывал?
+Other people have come and go since you've been here last.	С тех пор как ты был здесь последний раз, другие люди приходили и уходили.
+Now I don't have to get the materials myself.	Теперь мне не нужно самой добывать материалы.
+Report back to Instructor Ur and report that the job is done.	Возвращайся к инструктору Ur и доложи, что работа выполнена.
+Don't procrastinate.	Не медли.
+Alas, is there anywhere where the buildup of ice caps is more than here?	Ох, есть ли где-то место, где ледяные шапки накапливаются больше, чем здесь?
+Oh, sorry.	О, извини.
+I don't know much about the life of an adventurer.	Я мало знаю о жизни искателя приключений.
+I'm just a member of Eden Group...	Я всего лишь член Eden Group...
+The proof that you have there.	Доказательство, что у тебя есть.
+You're here in paradise.	Ты здесь, в раю.
+Instructor Ur sent you?	Тебя прислал инструктор Ur?
+Oh, my mistake.	О, моя ошибка.
+How do you do?	Как дела?
+Oh, so you're here for the training from Instructor Ur.	О, так ты здесь на тренировку от инструктора Ur.
+Ok, I'm in a bit of a situation right now so I asked Instructor Ur to use his missions to help.	Ладно, у меня сейчас небольшая ситуация, так что я попросила инструктора Ur помочь своими миссиями.
+A situation?	Ситуация?
+Yes, 	Да,
+Find Mine and do what he asks you.	Найди Mine и сделай, что он попросит.
+We dispatched him to do something and he hasn't done it yet so I'm guessing he's either chickened out or failed.	Мы отправили его кое-что сделать, а он до сих пор не сделал, так что, думаю, либо струсил, либо провалился.
+So can you find him out there in Splendide Field?	Можешь найти его там, в Splendide Field?
+Find him and figure out what the heck he's up to please.	Найди его и выясни, что он там, чёрт возьми, делает, пожалуйста.
+Can you find those two brothers?	Можешь найти тех двух братьев?
+Find out what's up with them.	Выясни, что с ними.
+So what's up?!	Так что там?!
+- You tell her about Meeru and Mine. -	- Ты рассказываешь ей о Meeru и Mine. -
+Yeah? Oh what?	Да? О, что?
+This is not really...	Это не совсем...
+Ok I'll go deal with them.	Ладно, я сама с ними разберусь.
+So why are you here?	Так зачем ты здесь?
+Margaret sent me	Меня прислала Margaret
+Ah, Margaret!	А, Margaret!
+Mine and Margaret are always trying to mess with me because of my win-!	Mine и Margaret всегда пытаются мне досадить из-за моей побе-!
+Gosh...	Ох...
+What do you win?	Что ты выиграл?
+It all started with them bickering.	Всё началось с их ссоры.
+Margaret was asked to scout for both of us. It's like what you're doing now.	Margaret попросили разведать для нас обоих. Как ты сейчас.
+Mine said that he was strong enough to defeat any monster.	Mine сказал, что достаточно силён, чтобы одолеть любого монстра.
+So I insisted that he go to either East or West of the camp and show me.	Так что я настоял, чтобы он пошёл на восток или запад от лагеря и показал мне.
+Mine made an idle threat and huffed and puffed but didn't do anything.	Mine пригрозил, надулся, но ничего не сделал.
+Basically, Margaret didn't believe him and challenged him to kill 1 Nepenthes.	В общем, Margaret ему не поверила и вызвала его убить 1 Nepenthes.
+So anyways now I'm charged with asking people to go and hunt 1 Nepenthes because of that bickering incident.	Так что теперь из-за той ссоры мне поручили просить людей добыть 1 Nepenthes.
+It's really not that difficult to hunt 1 so just go to the field East of here and kill one of them.	Добыть 1 правда несложно, так что просто сходи в поле к востоку отсюда и убей одного.
+Hmm yes I saw.	Хм, да, я видел.
+I knew I should've asked you to hunt more than 1.	Знал же, что надо было попросить добыть больше одного.
+Anyways you've proven that you're stronger than Mine ever made himself out to be.	Как бы там ни было, ты доказал, что ты сильнее, чем Mine себя расхваливал.
+Well anyways here's a small reward.	Что ж, вот небольшая награда.
+Is hunting the Nepenthes too much for you?	Охота на Nepenthes для тебя слишком?
+You seem a bit flushed.	Ты какой-то раскрасневшийся.
+Fine I'll heal you!	Ладно, полечу тебя!
+Something wrong?	Что-то не так?
+Did you have trouble with that Nepenthes...	У тебя были проблемы с тем Nepenthes...
+.........hyuk huk.	.........хюк, хук.
+Oh cruel world.	О жестокий мир.
+Way to go passing by.	Вот прошёл мимо.
+What a fiasco this has turned out to be	Какое фиаско из этого вышло
+Oh cruel world...	О жестокий мир...
+Margaret sent me.	Меня прислала Margaret.
+Yeah I'm here...	Да, я здесь...
+Eh? Who!	Э? Кто!
+I see. Is it that time already?	Ясно. Уже время?
+This has been difficult.	Это было тяжело.
+I'm in a crisis here!	У меня тут кризис!
+Oh so you're not here by your own will eh?	О, так ты здесь не по своей воле, а?
+So why even bother coming?	Так зачем вообще приходить?
+You didn't want to be here right?	Ты же не хотел здесь быть, да?
+Margaret sent you instead of someone else I bet.	Держу пари, Margaret прислала тебя вместо кого-то другого.
+Whatever, anyway I'm in a crisis here!	Неважно, как бы там ни было, у меня тут кризис!
+Ok I don't want to admit it but you gotta help me out here.	Ладно, не хочу признавать, но ты должен мне помочь.
+Ok just because I was complaining doesn't mean they have to send me here!	То, что я жаловался, ещё не значит, что меня надо было отправлять сюда!
+I mean they've asked for too much of a simple person like myself.	То есть они требуют слишком многого от такого простого человека, как я.
+Ok here's the deal.	Ладно, вот в чём дело.
+I'm supposed to hunt those Pinguiculas. Just 5 of 'em.	Я должен добыть тех Pinguicula. Всего 5.
+But you'll do that for me yeah?	Но ты же сделаешь это за меня, да?
+I promise you I'll give you something good.	Обещаю, дам тебе что-нибудь хорошее.
+Now I can go back to the camp and...	Теперь я могу вернуться в лагерь и...
+I mean, can you tell Margaret that it's all done?	То есть можешь сказать Margaret, что всё сделано?
+Oh don't worry she won't mind. I'll just go back to doing what I was doing. Here's your reward.	О, не волнуйся, она не будет возражать. Я просто вернусь к своим делам. Вот твоя награда.
+Come on 5 Pinguicula.	Ну же, 5 Pinguicula.
+Really how did you get here then?	Правда, так как ты сюда попал?
+You're not lying about being a real adventurer are you?	Ты же не врёшь, что ты настоящий искатель приключений?
+Margaret gets everything she wants back at the camp.	В лагере Margaret получает всё, что захочет.
+Don't you worry, I'm going back soon.	Не волнуйся, я скоро возвращаюсь.
+- You have too many items in your inventory to continue -	- В инвентаре слишком много предметов, чтобы продолжить -
+Hmm, are you a member of Eden Group?	Хм, ты член Eden Group?
+You need to be one of our members to use my services.	Чтобы пользоваться моими услугами, нужно быть одним из наших членов.
+Strengthen Equipment	Усилить снаряжение
+Personal Request	Личная просьба
+Give me new equipment.	Дай мне новое снаряжение.
+Hmm equipment strengthening.	Хм, усиление снаряжения.
+I don't exactly do that for just anyone.	Я делаю это не для кого попало.
+The first step is at least a higher degree of training so have you done the Eden Group training yet?	Первый шаг — как минимум высшая ступень тренировки, так что ты уже прошёл тренировку Eden Group?
+You have not awakened yet.	Ты ещё не пробудился.
+First do the missions set forth by Instructor Ur and I'll help you strengthen your equipment.	Сначала выполни миссии от инструктора Ur, и я помогу тебе усилить снаряжение.
+I won't help you unless you do that first!	Пока не сделаешь этого, я не буду помогать!
+Strengthen your equipment eh?	Усилить снаряжение, а?
+I'll strengthen the new Eden Group equipment for you by giving it a random stat boost.	Я усилю новое снаряжение Eden Group, дав ему случайный бонус к характеристикам.
+So what equipment do you want to enhance?	Так какое снаряжение хочешь усилить?
+Eden Group Manteau II	Eden Group Manteau II
+Eden Group Armor IV	Eden Group Armor IV
+Eden Group Boots IV	Eden Group Boots IV
+I will strengthen your equipment after you've done a personal request of mine.	Я усилю твоё снаряжение, когда выполнишь мою личную просьбу.
+I just want to be sure that you're worthy of using my services.	Я просто хочу убедиться, что ты достоин моих услуг.
+Have you started the request of Instructor Ur?	Ты уже начал выполнять просьбу инструктора Ur?
+I'm lending my services to those who are worthy.	Я оказываю свои услуги тем, кто достоин.
+Besides, you won't have the equipment that I can enhance until you do those missions.	К тому же, пока не выполнишь те миссии, у тебя не будет снаряжения, которое я могу усилить.
+Glad you're here.	Рад, что ты здесь.
+As a blacksmith I am in need of Iron materials constantly.	Мне как кузнецу постоянно нужны железные материалы.
+Of course there will be a reward eventually...	Конечно, потом будет награда...
+I need 20 Iron Ore, and 10 Iron.	Мне нужно 20 Iron Ore и 10 Iron.
+Bring 20 Used Iron Plate.	Принеси 20 Used Iron Plate.
+It shouldn't be hard to get these can you bring them right away?	Достать это должно быть несложно, принесёшь сразу?
+I appreciate it.	Я благодарен.
