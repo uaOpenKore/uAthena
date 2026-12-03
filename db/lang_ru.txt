@@ -106257,3 +106257,303 @@ Now you are Geck's personal slav... sponsor.	Теперь ты личный раб... спонсор Gec
 Don't ask why you aren't Merchant sponsor.	Не спрашивай, почему ты не спонсор торговцев.
 A good human does not poke around where they are not supposed to.	Хороший человек не суёт нос туда, куда не следует.
 Now since you've signed, all we need to do is leave for the other world.	Теперь, когда ты расписался, осталось лишь отправиться в иной мир.
+I heard humans call it Ash-Vacuum.	Я слышал, люди называют это Ash-Vacuum.
+Nobody explained to Geck why it was called that.	Никто не объяснил Geck, почему так называется.
+But human.	Но, человек.
+You will need to pay to get to the Ash-Vacuum.	Чтобы попасть в Ash-Vacuum, придётся заплатить.
+There wouldn't be any expense for Geck to send you there myself but we must ask for help from other agents.	Если бы Geck отправлял тебя сам, расходов не было бы, но нам нужно просить помощи у других агентов.
+So you will need some money to buy fish for agents who help you.	Так что тебе понадобятся деньги, чтобы купить рыбу агентам, которые тебе помогут.
+I will introduce you to an agent who will send you to the other world with no questions asked for only 50,000 zeny.	Я познакомлю тебя с агентом, который без лишних вопросов отправит тебя в иной мир всего за 50,000 zeny.
+Pay 50,000 zeny.	Заплатить 50,000 zeny.
+Geck learned not to deal with people who can't pay.	Geck научился не иметь дел с теми, кто не может заплатить.
+With this, our contract is now complete.	На этом наш договор заключён.
+Geck will help you to get to Ash-Vacuum in one piece.	Geck поможет тебе добраться до Ash-Vacuum целым.
+Don't forget, human. The reason why Geck is helping you is to help the Cat Paw Merchant working hard in the other world.	Не забывай, человек. Geck помогает тебе, чтобы помочь Cat Paw Merchant, которые усердно работают в ином мире.
+Now, I will transport you. Go meet our agent in the right corner.	Сейчас я тебя перенесу. Иди к нашему агенту в правом углу.
+Geck doesn't force humans.	Geck людей не заставляет.
+But I think you will change your mind.	Но, думаю, ты передумаешь.
+But our Cat Paw Merchant will overcome any obstacle!	Но наш Cat Paw Merchant преодолеет любое препятствие!
+Send me back	Отправь меня назад
+I'm busy	Я занят
+There is no time to waste, human!	Нет времени терять, человек!
+I'll send you back right away!	Я сразу отправлю тебя назад!
+Hey, human! Didn't you say you will help the Cat Paw Merchant!	Эй, человек! Разве ты не говорил, что поможешь Cat Paw Merchant!
+[Cat]	[Кот]
+A small Cat Paw Agent looks at you and nods its head towards the back.	Маленький Cat Paw Agent смотрит на тебя и кивает на свою спину.
+Looks like it wants you to step up on its back to climb over the wall.	Похоже, он хочет, чтобы ты встал ему на спину и перелез через стену.
+But you are so cute...	Но ты такой милый...
+The small Cat Paw Agent has small black patterns as if it were stamped on it's white fur.	У маленького Cat Paw Agent на белом мехе мелкие чёрные пятнышки, будто проштампованные.
+The small body isn't as tall as your ankle and its small but thick paws look like little cushions. The ears that bent backwards when it looked at how big you were stirred up your protective instinct.	Маленькое тельце не выше твоей лодыжки, а маленькие, но толстые лапки похожи на подушечки. Уши, прижавшиеся назад, когда он увидел, какой ты большой, пробудили в тебе желание защищать.
+You don't seem to have the nerve to step on the Cat Paw Agent.	Похоже, тебе не хватает духу встать на Cat Paw Agent.
+You look at the Cat Paw Agent's small back and climb over the wall as quick as possible so that it wouldn't notice your weight.	Ты смотришь на маленькую спинку Cat Paw Agent и как можно быстрее перелезаешь через стену, чтобы он не почувствовал твоего веса.
+This place as no meaning for us.	Для нас это место ничего не значит.
+Heard from Geck.	Слышал от Geck.
+I'm the Cat Paw Merchant's rising star, Tat.	Я восходящая звезда Cat Paw Merchant, Tat.
+I heard you are offering high-quality fish to pay for our passage.	Я слышал, ты предлагаешь за проход высококачественную рыбу.
+I also heard the fish is very fresh and has shiny golden scales.	А ещё слышал, что рыба очень свежая и с блестящей золотой чешуёй.
+I usually only allow our Cat Paw Merchant agents to go through but since you are here on Geck's behalf and seeing you are reliable, I'll let you through.	Обычно я пропускаю только агентов Cat Paw Merchant, но раз ты здесь от Geck и выглядишь надёжным, пропущу.
+To the other world!	В иной мир!
+I need some time.	Мне нужно немного времени.
+Don't forget you are in debt to the Cat Paw Merchant, human!	Не забывай, что ты в долгу перед Cat Paw Merchant, человек!
+Aren't you suppose to be done getting ready before you come here?	Разве ты не должен был подготовиться, прежде чем прийти сюда?
+What a nice day, isn't it!	Какой чудесный день, правда!
+Welcome to Cat Merchant Group. We do anything to please our customers. We would even lie on our back if you want!	Добро пожаловать в Cat Merchant Group. Мы делаем всё, чтобы угодить клиентам. Даже ляжем на спину, если захотите!
+We provide teleport service between various regions based on our accumulated knowledge. We accept Malangdo Canned Specialties or Zeny, so you can pay however you like it~	Мы оказываем услугу телепортации между разными регионами на основе накопленных знаний. Принимаем Malangdo Canned Specialties или Zeny, так что платите, как удобно~
+Please wait a minute.	Пожалуйста, подождите минутку.
+All first-time visitors to Eclage must fill out the necessary forms before entering.	Все, кто впервые посещает Eclage, должны заполнить нужные формы перед входом.
+All first-time visitors to Eclage must fill out the necessary forms here before entering.	Все, кто впервые посещает Eclage, должны заполнить нужные формы здесь перед входом.
+Please understand because of a recent increase in the influx of people from Midgard through Bifrost, we had to create this process.	Пожалуйста, поймите: из-за недавнего наплыва людей из Midgard через Bifrost нам пришлось ввести эту процедуру.
+Of course, the documents will be secured away after their use in access regulations, so you don't have to worry.	Конечно, после использования для контроля доступа документы будут надёжно храниться, так что не волнуйтесь.
+Fill out the forms.	Заполнить формы.
+Please note that you would not be able to enter the city without filling out the forms.	Обратите внимание: без заполнения форм в город не пустят.
+Please fill out your name, occupation, and level here.	Пожалуйста, укажите здесь имя, профессию и уровень.
+Write your name.	Вписать имя.
+Write your occupation.	Вписать профессию.
+Write your level.	Вписать уровень.
+If you completed your forms, please submit them to the administrator over there.	Заполнив формы, пожалуйста, сдайте их вон тому администратору.
+Please submit your forms to the administrator over there after writing in your name, occupation, and level.	Пожалуйста, вписав имя, профессию и уровень, сдайте формы вон тому администратору.
+Great, you completed the forms.	Отлично, вы заполнили формы.
+As you can see, I'm really busy here, so unless you need something, please don't bother me.	Как видите, я здесь очень занят, так что если вам ничего не нужно, пожалуйста, не беспокойте меня.
+There's still a lot of people before you. Could you please wait until your turn?	Перед вами ещё много людей. Можете дождаться своей очереди?
+It won't be too long.	Это недолго.
+Whew! I'm sorry to have kept you waiting.	Фух! Извините, что заставил ждать.
+There are just too many visitors.	Просто слишком много посетителей.
+So if you will place your forms here...	Так что если положите формы сюда...
+Here!! These are my completed forms!!	Вот!! Мои заполненные формы!!
+This time it's all good, right?	В этот раз всё в порядке, да?
+Let me through quick!	Пропустите меня быстрее!
+I'm taking care of visitors in the order they arrived, so please wait for your turn.	Я принимаю посетителей в порядке прибытия, так что, пожалуйста, ждите своей очереди.
+What are you talking about!	Что вы такое говорите!
+I was waaaay before all of these guys!	Я был на-а-амного раньше всех этих!
+Well, your turn was delayed because you had to fill out your forms, so you have to wait until later.	Ну, ваша очередь отодвинулась, потому что вам пришлось заполнять формы, так что придётся ждать.
+What?! You just said you take care of visitors in the order they arrived!!!	Что?! Вы же только что сказали, что принимаете в порядке прибытия!!!
+Yes, I did say that but...	Да, я говорил, но...
+- SMACK!!! -	- БАЦ!!! -
+OW!! Why did you hit me?	ОЙ!! За что ты меня ударил?
+My stupid friend here is causing trouble.	Мой глупый друг тут буянит.
+Who are you calling stupid?!	Кого это ты назвал глупым?!
+If you hadn't filled out my name incorrectly in the first place, we wouldn't be waiting like this!	Если бы ты с самого начала правильно вписал моё имя, мы бы так не ждали!
+Mark Esha or Madrid, they're all the same!	Mark Esha или Madrid — без разницы!
+They're not at all the same!	Совсем не без разницы!
+And what's more, how can you not know the name of your friend of 15 years?	К тому же как можно не знать имени друга, с которым дружишь 15 лет?
+It's not that I didn't know- I did it on purpose!!	Не то что не знал — я нарочно!!
+Madrid is just fine! Madrid!	Madrid — вполне нормально! Madrid!
+- SMACK -	- БАЦ -
+Hu... I am so sorry that my friend is this stupid.	Ху... Мне так стыдно, что мой друг такой глупый.
+Please don't mind us and do what you need to do.	Пожалуйста, не обращайте на нас внимания и делайте своё дело.
+AHHHH!!!	А-А-А-А!!!
+LET ME IN!!!!	ПУСТИТЕ МЕНЯ!!!!
+How long do I have to wait out here!!!	Сколько мне ещё здесь ждать!!!
+Would you stay put just for a second?!!!	Можешь хоть секунду постоять спокойно?!!!
+Sorry. So sorry.	Извините. Очень извините.
+Shuffle, shuffle	Шурх, шурх
+And Mr. Deu Lean, please take your group and enter. It's just way too noisy.	И господин Deu Lean, пожалуйста, берите свою группу и заходите. От вас слишком много шума.
+Mwahah!!	Муа-ха!!
+SEE THAT?!	ВИДЕЛ?!
+Thanks to me, we got through faster!	Благодаря мне мы прошли быстрее!
+You mean slower...	Ты хотел сказать, медленнее...
+A real man does not get bogged down by the past!!	Настоящий мужчина не увязает в прошлом!!
+I may have been slow with the documentation but I will be the one to enter Eclage first!	Может, с документами я и замешкался, но в Eclage первым войду я!
+Mwahah!	Муа-ха!
+......Whew	......Фух
+I'm so sorry for everything.	Мне очень жаль за всё.
+Well......	Что ж......
+Mr. Mark, Mr. Du is already gone.	Господин Mark, господин Du уже ушёл.
+Oh.............	О.............
+Oh......................	О......................
+My goodness......	Боже мой......
+Alright, next person in line please!	Ладно, следующий в очереди, пожалуйста!
+Next!	Следующий!
+Next person!	Следующий человек!
+Ack...	Ох...
+I don't think it's all for the best to have so many visitors.	Не думаю, что столько посетителей — это к лучшему.
+I can't believe I have to wait this long......	Не могу поверить, что приходится так долго ждать......
+When is it going to be my turn?	Когда же настанет моя очередь?
+I'm actually done with my documentation, but I'm just sticking around to appreciate all of these flowers.	На самом деле я уже оформил документы, но просто стою здесь, любуясь всеми этими цветами.
+I'm just getting through the night with my sleeping bag!	Я просто пережидаю ночь в спальнике!
+It's alright as long as you can withstand the security guard's annoyance with you.	Ничего, если выдержишь раздражение стражника.
+I wonder how beautiful of a city Eclage would be.	Интересно, какой же красивый город Eclage.
+It just makes my heart beat thinking about it.	От одной мысли сердце колотится.
+No, I'm not a visitor. I'm an Eclage citizen!	Нет, я не посетитель. Я гражданин Eclage!
+I can't believe I can't even enter because of all these tourists!	Не могу поверить, что не могу даже войти из-за всех этих туристов!
+I hear their acorns are delicious without a hint of bitterness.	Говорят, их жёлуди вкусные, без всякой горечи.
+You could probably make the world's best acorn jello.	Из них, наверное, вышло бы лучшее в мире желудёвое желе.
+It's important to keep your belongings light when traveling.	В путешествии важно иметь лёгкую поклажу.
+It's going to increase as you go along anyways.	Она ведь всё равно по дороге увеличится.
+Perhaps you could consider it as the weight of life?	Может, считать это весом жизни?
+Cool cool.	Классно-классно.
+Snorrrreee....Erhem....	Хр-р-р-р....Кхм....
+Err.... No.....	Э-э.... Нет.....
+Curry.... Curry rice.... Snorrreeeee	Карри.... Рис с карри.... Хр-р-р-р
+Oh! Are you also from Midgard?	О! Ты тоже из Midgard?
+It's encouraging to see so many Midgard people nowadays.	Как ободряет, что нынче столько людей из Midgard.
+Ow.... My legs...	Ой.... Мои ноги...
+You're saying I have to wait after all this traveling through Bifrost?!	То есть после всего путешествия через Bifrost я ещё должен ждать?!
+Why are there so many people...?	Почему здесь столько людей...?
+I want to be alone......Sniff!	Хочу побыть один......Всхлип!
+Hey!!!!!!!	Эй!!!!!!!
+Be careful over there!!	Осторожно там!!
+- The bridge is broken. There should be some kind of a solution. -	- Мост сломан. Должно быть какое-то решение. -
+Wait!!!!!	Стой!!!!!
+That's an unregistered visitor!!!!!!!	Это незарегистрированный посетитель!!!!!!!
+Security!!! Security!!!	Охрана!!! Охрана!!!
+Did you talk to the security guard before coming into the city?	Ты говорил со стражником, прежде чем зайти в город?
+The bridge is kind of broken so please be careful.	Мост немного сломан, так что, пожалуйста, осторожно.
+This area is kind of broken, so be careful.	Эта часть немного сломана, так что осторожно.
+Otherwise, you'll fall aaaaaall the way down.	Иначе упадёшь аж-аж донизу.
+The work being done right now	Работа, которая сейчас ведётся
+The reason for the bridge being broken	Почему мост сломан
+As you can see, I'm doing some carpentry work.	Как видишь, я тут плотничаю.
+There are more visitors to Eclage nowadays, so I'm primarily working on building bridges.	Нынче в Eclage больше посетителей, так что я в основном строю мосты.
+In fact, Laphines can fly around so bridges are technically not necessary, but we are building them since there are many visitors who have been getting hurt by falling while climbing trees.	На самом деле Laphine умеют летать, так что мосты, по сути, не нужны, но мы их строим, потому что многие посетители поранились, падая, когда лезли на деревья.
+Oh, just a minute ago, there was a human being who took a misstep and broke a tree branch while falling.	О, только что здесь один человек оступился и, падая, сломал ветку.
+Being close to the entrance and all, this really needs to be fixed soon.	Это у самого входа, так что нужно быстрее починить.
+I'm trying to decide whether I should put up a warning sign, gather the necessary materials for repair, or call a friend to help.	Я решаю, поставить ли предупреждающий знак, собрать ли материалы для ремонта или позвать друга на помощь.
+Give help.	Помочь.
+Don't give help.	Не помогать.
+You are going to help me?!	Ты мне поможешь?!
+So... so kind...	Какая... какая доброта...
+I can't believe there's still this kind of kindness left in the world... Hmm, sweaty eyes...	Не могу поверить, что в мире ещё осталась такая доброта... Хм, глаза потеют...
+Would you then bring me a new bridge to use for repair?	Тогда можешь принести мне новый мост для ремонта?
+Since other people can get hurt, I'll use my magic to maintain this bridge in the meantime.	Чтобы другие не поранились, я пока буду поддерживать этот мост магией.
+What if you use magic to repair it?	А если починить магией?
+Hmm, it's not impossible, but magic that deals with creation of life requires much magic power and shouldn't be used so freely.	Хм, это возможно, но магия создания жизни требует много магической силы, и ею нельзя пользоваться так свободно.
+If I were to describe how stupid that would be... Well, it's like turning a deliciously baked chocolate cake back into flour.	Если объяснить, насколько это было бы глупо... Ну, это как превратить вкусно испечённый шоколадный торт обратно в муку.
+Since the broken part is about 19 meters from here...	Поскольку сломанная часть примерно в 19 метрах отсюда...
+Ahh! Now that I remember, before we used to be able to order the exact necessary length, but because they are mass-producing them nowadays, they only provide preset lengths.	А! Теперь вспоминаю: раньше можно было заказать точно нужную длину, но теперь их производят массово, так что дают только стандартные длины.
+To maximize the stability, it's better to avoid connecting multiple bridge pieces together,	Для наибольшей устойчивости лучше не соединять много кусков моста,
+and this broken bridge... from here to there it's about 19 meters and the prepieces come in 3 meters = 5 meters, and 10 meters......	а этот сломанный мост... отсюда дотуда около 19 метров, а готовые куски бывают по 3 метра, 5 метров и 10 метров......
+......Hmm.........	......Хм.........
+- It's probably just my imagination that smoke is coming out of his head, right? -	- Мне же только кажется, что из его головы идёт дым, правда? -
+Oh ho!	О-хо!
+To make a bridge of 19 meters in length with the fewest number of pieces possible, how many of each 3, 5, or 10 meter length pieces would I need?	Чтобы сделать мост длиной 19 метров из как можно меньшего количества кусков, сколько кусков каждой длины — 3, 5 или 10 метров — мне понадобится?
+Please write the number of pieces necessary for each length. If no pieces for that length are necessary, please write 0.	Пожалуйста, впиши количество кусков для каждой длины. Если куски какой-то длины не нужны, впиши 0.
+Hmm that's kind of....	Хм, это как-то....
+Would there be a better way?	Есть ли лучший способ?
+Yeah, that sounds good, right?	Да, звучит хорошо, правда?
+Especially since there wouldn't be a need to make them so straight.	Тем более что не нужно делать их такими прямыми.
+Okay, if you talk to [Golie] who works outside the city near the tower, he will give you the new bridge pieces.	Ладно, если поговоришь с [Golie], который работает за городом у башни, он даст тебе новые куски моста.
+Oh man, he's still worried about that kind of thing.	Ох, он до сих пор переживает о таких вещах.
+He's too serious for no reason.	Он без причины слишком серьёзный.
+Whoa! This isn't the time to be doing this. I should repair the bridge quickly and help out all the people who fell through.	Ого! Сейчас не время для этого. Нужно быстро починить мост и помочь всем, кто упал.
+I would have been toast if it weren't for that tree branch.	Если бы не та ветка, мне был бы конец.
+I told you to be careful!	Я же говорил тебе быть осторожным!
+Exactly how much trouble do you want to cause?	Сколько ещё хлопот ты хочешь натворить?
+They're those guys from earlier!	Это те парни, что были раньше!
+Oy!	Ох!
+I thought I got rid of them, but it looks like they aren't going to be that easy.	Я думал, что избавился от них, но, похоже, это будет не так просто.
+We just have not been our best ever since we met.	С тех пор как мы встретились, у нас всё идёт не лучшим образом.
+Well, I'm going to let it pass this time around, but if you break the bridge again, I'm going to put you in jail!	Что ж, в этот раз я пропущу, но если снова сломаете мост, я посажу вас в тюрьму!
+You should know that I am pretty busy myself.	Знайте, что я и сам довольно занят.
+I'll take special caution, so please don't worry.	Я буду особенно осторожен, так что не волнуйтесь.
+But for a bridge to break so easily after running a bit, isn't it just too weak?	Но если мост так легко ломается, когда немного пробежаться, разве он не слишком слабый?
+Giants couldn't even visit Eclage in this wa...	Так великаны даже не смогли бы посетить Eclage...
+- SNAP -	- ТРЕСК -
+Oh dear....	Ой батюшки....
+Wait! No, it's really a mistake this time!	Погоди! Нет, в этот раз это правда случайно!
+Look!	Смотри!
+Even this warning sign tells you that you have to grab onto the hand rails since the bridge is so dangerous.	Даже этот знак предупреждает, что нужно держаться за поручни, потому что мост очень опасен.
+All I did was just place my hand on it!	Я лишь положил на него руку!
+I really didn't do anything!	Я правда ничего не делал!
+Shoot.................................	Тьфу.................................
+Get out of here you troublemaker!!!!	Убирайся отсюда, хулиган!!!!
+I am so sorry.	Мне очень жаль.
+I will come by to help out later even if it's by tying this guy up to a pole.	Я приду помочь позже, даже если придётся привязать этого парня к столбу.
+Don't come back!	Не возвращайся!
+Don't EVER come back!!!	НИКОГДА не возвращайся!!!
+Oy........	Ох........
+I thought today I might be able to see my friends after finishing up my work.....	Я думал, что сегодня, закончив работу, смогу повидаться с друзьями.....
+Looks like a long night again.	Похоже, опять долгая ночь.
+Since it's not a big fix, I'm sure I can take care of this somehow.	Ремонт небольшой, так что уверен, как-нибудь справлюсь.
+You just need to follow this path to the northern part of the city.	Просто иди по этой тропинке в северную часть города.
+You'll find the main plaza as soon as you enter Eclage, and I'm sure you'll have easy time getting information from all the people there.	Как только войдёшь в Eclage, найдёшь главную площадь, и уверен, там легко узнаешь всё от людей.
+But where are the materials.	Но где же материалы.
+I need to start repairing soon...	Нужно быстрее браться за ремонт...
+I wanna see my friends real soon.	Я так хочу скорее увидеть друзей.
+- There are just too many types that -	- Просто слишком много разновидностей, что -
+They say that life is nature's greatest invention and death is just a scheme to obtain more life.	Говорят, жизнь — величайшее изобретение природы, а смерть — лишь способ получить больше жизни.
+However, how about these sprouts that were born by magic- do they have life or not?	Но как насчёт этих ростков, рождённых магией — живые они или нет?
+Would a bridge born by magic be considered dead or not?	Считать ли мост, рождённый магией, мёртвым?
+Because I spend so much time nurturing a bridge from a seed, it hurts me to see so many getting broken and replaced.	Я столько времени выращиваю мост из семечка, что мне больно видеть, как столько их ломается и заменяется.
+Would this be how the times are changing...? That must be why I am creating these objects of tragic destinies.	Так ли меняются времена...? Наверное, поэтому я и создаю эти вещи с трагической судьбой.
+This seed is named [Goliath] after my name, and it's a plant used as a bridge for its strange ability to grow into two stems and one leaf.	Это семечко названо [Goliath] в честь моего имени, и это растение, которое используют как мост за его странную способность вырастать двумя стеблями и одним листом.
+Thanks to Goliath, the dire need for bridges has been resolved, but I cannot shake the concern that one day, there are going to be fearsome consequences for utilizing magic to ignore the rules of nature.	Благодаря Goliath острую нужду в мостах удовлетворили, но меня не покидает тревога, что когда-нибудь использование магии вопреки законам природы будет иметь страшные последствия.
+I am recently finding encouragement bit by bit as I work with the great Fili who stands next to me here, but one day, I assure you that all of this will be fixed.	В последнее время я понемногу нахожу поддержку, работая с великим Fili, который стоит здесь рядом, но когда-нибудь, уверяю, всё это будет исправлено.
+Whenever you are disheartened and discouraged, try approaching Fili with your concerns. You will probably find new insights. 	Когда разуверишься и упадёшь духом, попробуй обратиться со своими тревогами к Fili. Наверное, найдёшь новые мысли.
+And... Mm... the bridge was done while we were just jibber-jabbering.	И... Мм... пока мы болтали, мост готов.
+You lost the materials?	Ты потерял материалы?
+I will give you another since you are busy, but please take care.	Дам тебе ещё, раз ты занят, но будь осторожен.
+To grow Elder Willow trees,	Чтобы вырастить Elder Willow,
+since Spring, Peco Peco	с весны Peco Peco,
+must have cried as such.	наверное, так кричали.
+To grow Elder Willow trees	Чтобы вырастить Elder Willow,
+the alarm in the clock tower	звон на часовой башне
+again must have cried as such.	снова, наверное, так кричал.
+It's a song given to me by a bard from Midgard. The lyrical and nature-oriented words really resonated with me.	Эту песню дал мне бард из Midgard. Лиричные слова о природе очень мне откликнулись.
+I would love to hear any songs that you might know also.	Я бы с удовольствием послушал и песни, которые знаешь ты.
+I can only imagine that they would be busy just looking at the number of people visiting Eclage nowadays but...	Глядя, сколько людей нынче посещает Eclage, могу лишь представить, какие все занятые, но...
+Why... why do I have so much time at hand...?	Почему... почему у меня столько свободного времени...?
+Am I the only one with so much free time?	Неужели только у меня столько свободного времени?
+Am I really the only one?	Неужели правда только у меня?
+Oh...Well...	О...Что ж...
+Um... This is sort of awkward for me...	Э-э... Мне как-то неловко...
+No, that's not what I mean...	Нет, я не это имела в виду...
+You see, I have a boyfriend already.	Понимаешь, у меня уже есть парень.
+This is why I don't like to be kept waiting for long. My popularity just doesn't let me go anywhere without being noticed.	Вот почему я не люблю долго ждать. Из-за моей популярности меня везде замечают.
+No, I mean... Mr. Fon told me to let you know that he won't be able to make it because of his work...	Нет, то есть... Господин Fon просил передать, что не сможет прийти из-за работы...
+Yeah, I feel like I should hide somewhere.	Да, мне хочется куда-нибудь спрятаться.
+Anyways, Fon can't make it?	Как бы там ни было, Fon не придёт?
+Moreng's birthday is not long from now, and without being able to meet all this time, it might turn out to be a terrible party.	Скоро день рождения Moreng, а без встреч всё это время праздник может выйти ужасным.
+Yube even flew here from Splendide for Moreng's birthday...	Yube даже прилетел из Splendide на день рождения Moreng...
+Speaking of which, where did that guy go?!	Кстати, куда подевался тот парень?!
+He was the one who suggested that we should meet at his own place.	Это же он предложил встретиться у него дома.
+The least he could do is opening the door before disappearing!	Мог бы хоть дверь открыть, прежде чем исчезать!
+Great!!!	Отлично!!!
+That	Эту
+favor!	услугу!
+I will take care of it!	Я возьму на себя!
+Hey! I told you not to interfere in other people's conversations!	Эй! Я же говорил не вмешиваться в чужие разговоры!
+It's the job of a warrior to go wherever help is needed!	Дело воина — идти туда, где нужна помощь!
+And you!	А ты!
+There must be some kind of destiny here running into you over and over again!	Наверное, это какая-то судьба — раз за разом натыкаться на тебя!
+I made up my mind!	Я решил!
+I don't usually recognize others like this, but I'll let you be my rival!	Обычно я так никого не признаю, но позволю тебе быть моим соперником!
+And as for the competition-!!	А насчёт состязания-!!
+It is to help this girl fairy Graces!	Это помочь этой девочке-фее Graces!
+Who are you calling a girl? You got my name wrong too!	Кого это ты назвал девочкой? И имя моё перепутал!
+Heh heh, don't you worry, baby girl.	Хе-хе, не волнуйся, малышка.
+I'll take care of you!!	Я о тебе позабочусь!!
+Well!	Ну!
+I'm off to find that tangerine stem!!!	Я пошёл искать ту мандариновую веточку!!!
+Hmm... I think we are apart by about 30 years...	Хм... Думаю, между нами лет 30 разницы...
+Then what's Glaces' age?	Тогда сколько лет Glaces?
+Shul lives in the eastern part of the city.	Shul живёт в восточной части города.
+I'm guessing he's near his place?	Думаю, он у своего дома?
+Tato is in the western part of the city.	Tato — в западной части города.
+A king lives in Eclage.	В Eclage живёт король.
+He is super good looking.	Он ужасно красивый.
+To think of it, I should probably visit Fon and Golie as well...	Если подумать, наверное, стоит навестить и Fon, и Golie...
+I guess I'll visit later.	Пожалуй, зайду позже.
+Mm.. Something's missing... Mm, I couldn't tell you exactly...	Мм.. Чего-то не хватает... Мм, точно не скажу...
+You should go see Yube.	Тебе стоит зайти к Yube.
+We would need an enormous cake to fit all these candles...	Чтобы уместить все эти свечи, понадобится огромный торт...
+Hmm... Since everyone seems so busy, I'm going to give up meeting them today and just go to bake a cake big enough to fit the candles.	Хм... Раз все такие занятые, я откажусь сегодня от встречи с ними и пойду испеку торт, достаточно большой для свечей.
+Baby girl!	Малышка!
+I brought the guy named Yube!	Я привёл парня по имени Yube!
+What, who is this fool?	Что, кто этот дурак?
+Do you mind not treating my friend like a piece of luggage?	Можешь не обращаться с моим другом как с чемоданом?
+And it's too late anyways!	И всё равно уже поздно!
+But there are two of them!	Но их двое!
+I have the disadvantage!	Я в невыгодном положении!
+There are four of us.	Нас четверо.
+Two?	Двое?
+We had that kid following us ever since we entered the city.	Тот малыш ходил за нами, с тех пор как мы вошли в город.
+Sure, he's kind of cute too, but we have our cutest Maggi to beat them all!!!	Он, конечно, тоже милый, но у нас есть наша самая милая Maggi, которая победит всех!!!
+Your clothes stick out like a sore thumb.	Твоя одежда торчит, как бельмо на глазу.
+Where are you from really?	Откуда ты на самом деле?
+Ey~~	Э-э~~
+I thought you weren't able to see me but I guess not?	Я думал, ты меня не видишь, а выходит, видишь?
+How could I not see you?	Как я могла тебя не видеть?
+Unless you were cloaking yourself like our Alp here!	Разве что ты маскировался бы, как наш Alp!
+Maybe it's because he is a Guillotine Cross, but he just seems so transparent even without using any skills.	Может, потому что он Guillotine Cross, но он кажется таким прозрачным, даже без умений.
+Maybe it's because he doesn't have much presence to begin with.	Может, потому что он от природы не слишком заметный.
