@@ -67871,3 +67871,603 @@ to introduce Eridan Keshnaar.	представити Еридана Кешнаара.
 A pleasure to meet you.	Радий знайомству.
 Now, if you would excuse	А тепер, вибачте,
 me, I have some business	у мене є справи,
+to attend to. Good day~	зайнятися. Гарного дня~
+Mr. Keshnaar.	Пан Кешнаар.
+Please wait a moment.	Будь ласка, зачекайте хвилинку.
+Currently, the president	Зараз президент
+is seeing another guest.	приймає іншого гостя.
+Thank you for your patience.	Дякую за терпіння.
+Now you may enter	Тепер можете зайти
+and speak with the	й поговорити з
+president. Thank you	президентом. Дякую,
+for waiting all this time.	що весь цей час чекали.
+Who was that gentleman...?	Хто був той джентльмен...?
+has arrived to see you now.	прибув до вас.
+[Mr. President]	[Пан Президент]
+Oh, you're early!	О, ви рано!
+please wait one minute?	будь ласка, зачекайте хвилинку?
+Yes, sir.	Так, пане.
+My apologies, but would	Перепрошую, але чи не
+you please wait until the	зачекаєте ви, поки
+president is ready?	президент буде готовий?
+Oh, Mr. Keshnaar is the	О, пан Кешнаар —
+government negotiator from	урядовий переговірник від
+He often visits the president	Він часто навідується до президента,
+to discuss various issues.	щоб обговорити різні питання.
+You may enter to	Можете зайти
+see the president.	до президента.
+[Karl]	[Карл]
+How did you get in here?	Як ви сюди потрапили?
+Please leave this place	Будь ласка, негайно покиньте
+immediately! Security...!	це місце! Охорона...!
+Ah, welcome~	А, ласкаво просимо~
+I understand that you	Я розумію, що вам,
+must have had a lot of	мабуть, довелося подолати
+trouble coming here.	чимало труднощів, щоб прийти сюди.
+It's a pleasure to	Радий нарешті
+finally meet you.	з вами познайомитися.
+As I'm sure Ghalstein	Як, певен, вам сказав
+has told you, ''Secret Wing''	Гальштайн, «Secret Wing»
+was formed to overthrow the	створили, щоб повалити
+evil Rekenber Corporation.	злу Корпорацію Rekenber.
+Now, I'm sure that you must	Тепер, певен, у вас
+have some questions for me...	є до мене питання...
+Secret Wing's Background	Передісторія Secret Wing
+Rekenber's Purpose	Мета Rekenber
+Secret Wing's Goal	Мета Secret Wing
+Details about my mission	Подробиці моєї місії
+I'm ready for my mission.	Я готовий до місії.
+Rekenber has been	Rekenber дуже довго
+unopposed for a very long	не мала супротивників. Наш народ
+time. Our nation is unhappy	незадоволений їхнім правлінням, але
+with their rule, but since our	оскільки нашій країні бракує
+country lacks solidarity, the	згуртованості,
+people can do nothing.	люди нічого не можуть вдіяти.
+But one day, I was contacted	Але одного дня зі мною зв'язалися
+by some people who claimed to	люди, які стверджували, що
+share my sentiments against	поділяють мої почуття щодо
+Later, I learned that they were	Пізніше я дізнався, що вони
+from the Kafra Corporation.	з Корпорації Kafra.
+Apparently, they were	Схоже, вони
+facing some aggressive	стикалися з агресивною
+competition from Cool	конкуренцією з боку Cool
+Event Corp, which is	Event Corp, яку
+actually backed by the	насправді підтримує
+We decided to pool our	Ми вирішили об'єднати
+resources to deal with what	ресурси, щоб протистояти тому, що
+we perceived as a common	вважали спільним
+enemy. Before long, we gathered	ворогом. Незабаром ми зібрали
+more devotees to our cause and	більше прихильників нашої справи й
+formed the ''Secret Wing.''	утворили «Secret Wing».
+It may be helpful for	Вам може знадобитися
+you to know that our	знати, що наш
+direct contact to the	прямий контакт у
+Kafra Corporation is the	Корпорації Kafra —
+^FF00003rd Security Team^000000. Oh, did	^FF00003-тя Служба безпеки^000000. О, чи є
+you have any other questions?	у вас інші питання?
+It's true that companies	Правда, компанії
+exist to create money, but	існують, щоб заробляти гроші, але
+the Rekenber Corporation	Корпорація Rekenber
+is much more nefarious.	набагато підступніша.
+They actually want to dominate the entire Rune-Midgard continent.	Вони насправді хочуть панувати над усім континентом Rune-Midgard.
+In fact, the chairman of	Власне, голову правління
+that company is shrouded	цієї компанії оповито
+in mystery. Although I'm	таємницею. Хоча я
+the president, I go through	президент, мені доводиться долати
+many difficulties just to	багато труднощів лише щоб
+send a message to him.	передати йому повідомлення.
+It's disheartening,	Це гнітить,
+but we really have no	але ми справді не маємо
+idea what their true goals	уявлення, які їхні справжні цілі
+and plans might be. Now, did	й плани. Тож, чи
+''Secret Wing's'' only	Єдина мета «Secret Wing» —
+goal is to destroy the	знищити
+Rekenber Corporation in	Корпорацію Rekenber, щоб
+order to break the Schwaltzvalt Republic free from its oppression.	звільнити Республіку Schwartzvald від її гніту.
+Of course, we realize	Звісно, ми розуміємо,
+that it will take time and	що на це знадобиться час
+a lot of sacrifice to make	і багато жертв, щоб
+this a reality. Now, do you	втілити це в життя. Тож, чи
+have anything else to ask?	є у вас ще питання?
+Ah, your next mission.	А, ваша наступна місія.
+I'm ready to give you	Я готовий розповісти вам
+some of the details if	деякі подробиці, якщо
+you no longer have any	у вас більше немає
+questions to ask. Let me	питань. Дайте мені
+know when you are ready.	знати, коли будете готові.
+Your mission will not	Ваша місія не буде
+be too difficult, but it does	надто складною, але вона
+have great urgency so you	дуже термінова, тож ви
+must accomplish it as soon	маєте виконати її якнайшвидше.
+as you can. Understood?	Зрозуміло?
+Wait, I have one more question!	Стривайте, у мене ще одне питання!
+Yes sir, Mr. President.	Так, пане Президенте.
+Hm? I thought you	Гм? Я думав, у вас
+didn't have any more	більше немає
+questions. However, I still	питань. Утім, я ще
+have the luxury to give you	можу дозволити собі розкіш дати вам
+any answers that I can provide.	будь-які відповіді, які знаю.
+Alright, give me a second	Гаразд, дайте мені секунду
+to search for this file before	знайти цю теку, перш ніж
+I explain the mission.	я поясню місію.
+Now, you must first visit	Отже, спершу ви маєте відвідати
+the Kafra Headquarters in	Штаб-квартиру Kafra в
+Al De Baran and meet someone	Al De Baran і зустрітися з
+named ^FF0000Benith^000000. She will tell you	^FF0000Беніт^000000. Вона розповість вам
+all about your next mission.	усе про наступну місію.
+Be careful and do not	Будьте обережні й не
+freely mention anything	згадуйте вільно нічого
+about ''Secret Wing'' or	про «Secret Wing» чи
+your cooperation with us as	вашу співпрацю з нами, бо
+it may jeopardize our goals.	це може зашкодити нашим цілям.
+Hurry, time is of the essence.	Швидше, час не чекає.
+Ah, before I forget,	А, поки не забув,
+please bring this file	будь ласка, віднесіть цю теку
+folder to ^FF0000Ms. Hes O'Neil^000000	^FF0000пані Гес О'Ніл^000000
+for me before you leave.	від мене, перш ніж піти.
+Hurry and complete	Швидше виконайте
+the mission given to	місію, яку дала
+you by Benith, who is	вам Беніт, що
+in the Kafra Headquarters	в Штаб-квартирі Kafra
+in Al De Baran. It is a very	в Al De Baran. Це дуже
+urgent, high priority task...	термінове, першочергове завдання...
+Hm? I was expecting	Гм? Я чекав,
+for you to bring me	що ви принесете мені
+back an important file.	важливу теку.
+Please hurry, our entire	Будь ласка, поспішіть, на кону
+organization is at stake!	вся наша організація!
+Ah, you're here.	А, ви тут.
+Good work, I hear that	Гарна робота, я чув, що
+the mission was a success.	місія була успішною.
+An official success anyway.	Принаймні офіційно.
+Poor, dear sweet	Бідолашний, любий
+Jargeah. Why him?	Джарджеа. Чому він?
+Must fate be so cruel	Невже доля мусить бути такою жорстокою
+and harsh? I still can't	й суворою? Я досі не можу
+believe he's gone. Just	повірити, що його немає. Лише
+last week, we were...	минулого тижня ми...
+I'm sorry. You didn't	Вибачте. Ви не
+know him that well, but	дуже добре його знали, але
+all those who did know	всі, хто його знав,
+him, loved him. And I can	його любили. І я можу
+say that with pride. L-let	сказати це з гордістю. Д-дайте
+me check the files a minute...	мені хвилинку переглянути теки...
+Hm. After completely	Гм. Повністю переглянувши
+reviewing this file, I've	цю теку, я
+found that it offers some	з'ясував, що вона дає
+great leads, but it's still not	чудові зачіпки, але все ж це
+enough hard evidence to	недостатньо вагомі докази, щоб
+really hurt Rekenber.	справді зашкодити Rekenber.
+However, according to	Однак, згідно з
+this, there's a researcher	цим, є дослідник
+from Rekenber named	із Rekenber на ім'я
+Shinokas who vanished all	Шинокас, який зник
+of a sudden. Apparently, he	раптово. Схоже, він
+knew some kind of secret.	знав якусь таємницю.
+Luckily, my men have	На щастя, мої люди
+reported sightings of	повідомили, що бачили
+Shinokas somewhere in	Шинокаса десь в
+Einbroch. He's certainly	Einbroch. Він точно
+out there. But what does	десь там. Але що
+he have to hide?	йому приховувати?
+We must learn his	Ми мусимо дізнатися його
+secret if we hope to	таємницю, якщо сподіваємося
+do any lasting damage to	завдати тривалої шкоди
+Your next mission is to	Ваша наступна місія —
+find Shinokas. Good luck.	знайти Шинокаса. Успіху.
+And please hurry.	І, будь ласка, поспішіть.
+I don't want our enemies	Я не хочу, щоб наші вороги
+to discover Shinokas before	знайшли Шинокаса раніше,
+we can get him to talk.	ніж ми змусимо його говорити.
+I'm sorry, but it's	Вибачте, але
+taking me a long time	мені потрібно багато часу,
+to analyze the information	щоб проаналізувати інформацію
+in this file. A-and Jargeah	в цій теці. І-і Джарджеа
+sacrificed himself to get	пожертвував собою, щоб здобути
+it for us. ^333333*Sigh*^000000 Jargeah...	її для нас. ^333333*Зітх*^000000 Джарджеа...
+Why don't you relax	Чому б вам не відпочити,
+while I peruse this	поки я переглядаю цю
+file? I should be done	теку? Сподіваюся, я скоро
+with this soon, hopefully...	закінчу...
+Ymir's Heart Pieces?	Ymir's Heart Piece?
+Is that what they're	Так ось що вони
+trying to collect?	намагаються зібрати?
+What are they going	Що вони збираються
+to do with something	робити з чимось
+so incredibly dangerous?!	таким неймовірно небезпечним?!
+Huh. This new information	Ха. Ця нова інформація
+raises some new questions.	породжує нові питання.
+Fortunately, we have a new	На щастя, у нас є нова
+lead from the spy who got	зачіпка від шпигуна, який
+us the info on Shinokas.	дістав нам відомості про Шинокаса.
+We've recently learned that	Нещодавно ми дізналися, що
+Shinokas managed to access	Шинокасу вдалося потрапити до
+the Regenschirm Secret Archive, a lab affiliated with Rekenber.	Таємного архіву Regenschirm, лабораторії, пов'язаної з Rekenber.
+That's how Shinokas was able	Так Шинокас і зміг
+to learn so much about them.	стільки про них дізнатися.
+It will be difficult	Потрапити до цього архіву
+and very dangerous to	буде важко й дуже
+access this archive, so	небезпечно, тож
+I want you to meet with	я хочу, щоб ви зустрілися з
+someone from the Kafra	кимось із Корпорації
+Corporation near Lighthalzen.	Kafra поблизу Lighthalzen.
+And don't worry...	І не хвилюйтеся...
+She'll know exactly	Вона точно знатиме,
+who you are and	хто ви і
+how to help you.	як вам допомогти.
+We don't know how	Ми не знаємо, наскільки
+helpful Shinokas's	корисною буде інформація
+information may be for	Шинокаса для
+us, but we must learn	нас, але ми мусимо дізнатися
+anything we can about	все, що можемо, про
+There is so much we	Ми так багато
+don't know about them.	не знаємо про них.
+Their motives, their methods,	Їхні мотиви, їхні методи,
+almost all of the important	майже всі важливі
+details are still in the dark.	подробиці досі в темряві.
+By all means, you	Будь-що, ви
+must find Shinokas and	мусите знайти Шинокаса й
+see what you can learn!	дізнатися, що зможете!
+Your efforts will not go	Ваші зусилля не будуть
+Hm? What's wrong?	Гм? Що сталося?
+it, you reacted as if you	так, ви відреагували, наче
+recognized his name back	впізнали його ім'я,
+when I mentioned Shinokas.	коли я згадав Шинокаса.
+Oh, no. Not really.	О, ні. Не зовсім.
+Actually, Shinokas is...	Власне, Шинокас...
+Then it must be	Тоді це, мабуть,
+my imagination.	моя уява.
+Okay then, go and	Гаразд, тоді йдіть і
+find Shinokas, he	знайдіть Шинокаса, він
+may be in grave	може бути в смертельній
+danger as we speak!	небезпеці просто зараз!
+You've already met	Ви вже зустріли
+Shinokas, did you?	Шинокаса, так?
+You witnessed his 	Ви були свідком його
+death?! This is a very	смерті?! Це дуже
+I see, there must be	Зрозуміло, тепер, мабуть,
+no need to investigate	немає потреби розслідувати
+Shinokas now. And you	справу Шинокаса. І ви
+did learn the secret for	таки дізналися таємницю, через
+which he was hunted...	яку на нього полювали...
+Mr. President,	Пане Президенте,
+Ms. Hes O' Neil has an	пані Гес О'Ніл має
+urgent message for you.	термінове повідомлення для вас.
+let her in.	нехай зайде.
+Sir, I'm sorry	Пане, вибачте,
+for interrupting	що перериваю
+you, but there's	вас, але є
+something I need to	дещо, що я мушу
+show you immediately!	негайно вам показати!
+have it. Let me	маєте це. Дайте
+see those new files.	подивитися на ці нові теки.
+Oh, these are--! Thank	О, це ж--! Дякую,
+you, Ms. O' Neil, you	пані О'Ніл, можете
+may leave now.	йти.
+Thank you sir.	Дякую, пане.
+Once again, let me	Ще раз дозвольте
+apologize for disturbing	вибачитися, що потурбувала
+your private conference.	вашу приватну нараду.
+Alright. Please let me	Гаразд. Будь ласка, дайте мені
+review these documents	переглянути ці документи,
+to see if there are any	щоб побачити, чи є
+new developments in the	нові зрушення в
+investigation involving	розслідуванні щодо
+Shinokas and his secret...	Шинокаса та його таємниці...
+Alright, I just	Гаразд, я щойно
+completed reading	дочитав
+all of these new reports	усі ці нові звіти
+from our field agents.	від наших агентів.
+Thank you for waiting.	Дякую, що зачекали.
+the Regenschirm  Secret Archive,a lab affiliated with Rekenber.	Таємний архів Regenschirm, лабораторію, пов'язану з Rekenber.
+If you keep looking around	Якщо ви й далі шукатимете
+the ^3355FFfields just outside of	на ^3355FFполях просто за
+Lighthalzen^000000, she'll certainly	Lighthalzen^000000, вона точно
+find. I'm sorry that I can't	знайде. Вибачте, що не можу
+tell you more, but we've got	сказати більше, але ми мусимо
+to protect our security...	дбати про безпеку...
+I apologize, but it's	Перепрошую, але
+to go through all of the	мені потрібно переглянути всі
+reports in these files.	звіти в цих теках.
+Please give me a little more	Будь ласка, дайте мені ще трохи
+time to make sense of them.	часу в них розібратися.
+to keep up the good	і далі так
+work, not only for the	само добре працювати, не лише
+sake of the Schwaltzvalt	заради Республіки
+Republic, but for peace	Schwartzvald, а й заради миру
+on all of Rune-Midgard.	на всьому Rune-Midgard.
+Did you find any	Ви вже знайшли якісь
+of that evidence in	із тих доказів у
+the Secret Archive yet?	Таємному архіві?
+Hurry! The movements in	Швидше! Рухи в
+Rekenber Corporation are	Корпорації Rekenber
+making me feel really uneasy.	мене дуже непокоять.
+I've already received a	Я вже отримав
+message from Esuna	повідомлення від Есуни
+about your success.	про ваш успіх.
+If you would, please	Якщо можна, будь ласка,
+let me read the file...	дайте мені прочитати теку...
+Ah, now everything is	А, тепер усе
+clearer. Shinokas and his	ясніше. Шинокаса та його
+friends were killed over	друзів убили через
+that piece of Ymir's Heart.	той уламок Ymir's Heart.
+That's what the Rekenber	Саме цього зрештою
+Corporation ultimately wants.	хоче Корпорація Rekenber.
+But this raises some	Але це породжує
+new questions. What	нові питання. Що
+are they planning to	вони планують
+do with Ymir's Heart?	робити з Ymir's Heart?
+It must be more powerful	Воно, мабуть, могутніше,
+than we had thought...	ніж ми думали...
+We'll need even more	Нам знадобиться ще більше
+information. For now,	інформації. А поки що,
+please go back to Esuna.	будь ласка, поверніться до Есуни.
+It seems that she just	Схоже, вона щойно
+received some critically	отримала надзвичайно
+important intel to give you.	важливі відомості для вас.
+Please hurry and meet	Будь ласка, поспішіть і зустріньтеся
+Esuna just outside of	з Есуною просто за
+Lighthalzen. Perhaps I am	Lighthalzen. Може, я
+getting paranoid, but I keep	стаю параноїком, але мені все
+getting the feeling that	здається, що
+Rekenber is on to us...	Rekenber нас вистежила...
+file? Retrieve it for	теку? Принесіть її
+me as soon as you can.	мені якнайшвидше.
+It's imperative that I read	Мені конче треба прочитати,
+what Esuna has to report!	що повідомляє Есуна!
+Ah, good to see you	А, радий бачити вас
+again. I hear you have	знову. Я чув, у вас є
+some important news for	важливі новини для
+me, something of the utmost	мене, щось надзвичайно
+urgency. But I fear the worst.	термінове. Але я боюся найгіршого.
+Give the file from Esuna.	Віддати теку від Есуни.
+I can't believe this!	Не можу в це повірити!
+How can our security	Як могли так порушити
+be breached like this?!	нашу безпеку?!
+Only someone from	Лише хтось
+really deep inside could...	із самої глибини міг би...
+Would you go and	Чи не підете ви
+speak to Esuna one	поговорити з Есуною ще
+more time? I need to	раз? Мені треба
+know more about how	знати більше про те, як
+all of this happened...	усе це сталося...
+Kurelle? We've	Курель? Ми
+worked together,	працювали разом,
+trusted each other	довіряли одне одному
+for years. No, it's not....	роками. Ні, це не....
+If it's true, then	Якщо це правда, то
+that means I've been	це означає, що я весь цей
+playing into the enemy's	час грав на руку
+hands this whole time.	ворогові.
+I've... I've got to know	Я... Я мушу дізнатися
+and ask Kurelle myself.	й сам спитати Куреля.
+O'Neil!	О'Ніл!
+Bring Kurelle in	Приведіть Куреля
+here, right now!	сюди, негайно!
+...Yes, sir.	...Так, пане.
+Right away.	Негайно.
+Advisor Kurelle	Радник Курель
+is here now.	уже тут.
+Let him in!	Хай зайде!
+Yes, sir...	Так, пане...
+[Kurelle]	[Курель]
+Hello, Mr. President.	Вітаю, пане Президенте.
+What exactly did you	Що саме вам
+need from me today?	від мене сьогодні треба?
+Did you...	Ти...
+Why did you betray us?!	Чому ти зрадив нас?!
+After all this time, why now?	Після стількох років, чому зараз?
+So you know.	То ти знаєш.
+Well, you're smarter	Що ж, ти розумніший,
+than I gave you credit for.	ніж я думав.
+Ha ha ha~	Ха-ха-ха~
+Right, it was me.	Так, це був я.
+Your right hand man.	Твоя права рука.
+I reported everything	Я доповідав про все,
+you were doing to the	що ти робив,
+But why...?	Але чому...?
+I thought we were	Я думав, ми
+working together for	працюємо разом
+the greater good, to	заради вищого блага, щоб
+do the right thing?	чинити правильно?
+Forget that! I'm sick	Забудь! Мені набридло
+of being second place	бути другим
+to you. All our lives, you've	після тебе. Усе життя ти
+always been on top. School,	завжди був першим. Школа,
+athletics, politics. Well, here's my chance to finally beat you!	спорт, політика. Що ж, ось мій шанс нарешті тебе перемогти!
+I can't believe this. All	Не можу в це повірити. Усі
+those years of friendship	ці роки дружби
+were all a lie? We even	були брехнею? Ми навіть
+joined Secret Wing together.	вступили до Secret Wing разом.
+This whole time, you were	Увесь цей час ти
+harboring a silly grudge...	таїв дурну образу...
+Shut up! It's not a	Замовкни! Це не
+silly grudge! ...You there.	дурна образа! ...Ти, там.
+Adventurer. Can't you see	Шукачу пригод. Хіба ти не бачиш,
+this man is finished?! But	що з цією людиною покінчено?! Але
+it's not too late. Join us.	ще не пізно. Приєднуйся до нас.
+Rekenber could use you.	Rekenber знадобився б такий, як ти.
+Now that I've helped	Тепер, коли я допоміг
+the Rekenber Corporation,	Корпорації Rekenber,
+I'll get their support in the	я отримаю їхню підтримку на
+next presidential election.	наступних президентських виборах.
+I'll beat you for sure, Karl!	Я точно тебе переможу, Карле!
+Bwahahahahahaahahahhaah~!	Бва-ха-ха-ха-ха-а-ха-ха-ха-ха-ах~!
+It's all over for	Поки що все
+now. This isn't good	скінчено. Це зовсім
+at all. You're finished	недобре. Для вас тут
+here too. Go and talk to	теж усе скінчено. Ідіть і поговоріть
+^3355FFGhalstein^000000 again. It's time	з ^3355FFГальштайном^000000 ще раз. Час
+we let you loose, adventurer.	нам вас відпустити, шукачу пригод.
+Ah, where did I put the record?	А, куди ж я поклав той запис?
+It's you.....!	Це ви.....!
+It's really been a long time.	Справді давно не бачилися.
+So, are you still having the idea to go against Rekenber?	То ви досі думаєте виступити проти Rekenber?
+I'm not sure.	Я не певен.
+The Secret Wing has been disbanded and I am just another puppet they have, just like the previous presidents.	Secret Wing розпущено, і я лише ще одна їхня маріонетка, як і попередні президенти.
+Not long ago, the scientists of Regenschrim have stolen the research record and destroyed the machines that they used for research purposes.	Нещодавно в учених Regenschirm викрали дослідницький запис і знищили машини, які вони використовували для досліджень.
+Did you do that? 	Це ви зробили?
+I still fail to move on after the incident of my friends' betrayal and the disband of the Secret Wing...	Я досі не можу оговтатися після зради мого друга й розпуску Secret Wing...
+You are really a great friend.	Ви справді чудовий друг.
+Didn't you speak about the research record just now?	Ви щойно говорили про дослідницький запис?
+Oh! Can you give me the record?	О! Можете віддати мені запис?
+It will be a big trouble to them.	Це завдасть їм великих клопотів.
+If you insist to go against them, I will give you the record.	Якщо ви наполягаєте на тому, щоб виступити проти них, я віддам вам запис.
+I am the president of this country.	Я президент цієї країни.
+I have failed before but I won't stop trying when there is still an opportunity.	Колись я зазнав поразки, але не перестану пробувати, поки є шанс.
+You remind me of the day I made up my mind to rebuild this country.	Ви нагадуєте мені день, коли я вирішив відбудувати цю країну.
+How could I forgot such important responsibilities of mine.	Як я міг забути такі важливі свої обов'язки.
+Here's the record.	Ось запис.
+I hope you will make good use of it. 	Сподіваюся, ви добре ним скористаєтеся.
+Oh! That's some interesting information.	О! Це цікава інформація.
+I have another good news. The Secret Wing has not given up yet. They are still working on the project and I hope that you won't be giving up on it too.	У мене є ще одна добра новина. Secret Wing ще не здався. Вони досі працюють над проєктом, і я сподіваюся, що ви теж не здастеся.
+.....I feel so sorry for what I did.	.....Мені так шкода через те, що я зробив.
+Thank you for bringing this great gift. I will stay strong and work hard to achieve my target.	Дякую, що принесли цей чудовий подарунок. Я залишатимуся сильним і старанно працюватиму, щоб досягти своєї мети.
+I will recruit the new batch of members and use them to let the world know about what the corporation had really done.	Я наберу нових членів і з їхньою допомогою покажу світові, що насправді зробила корпорація.
+Thank you so much. 	Щиро дякую.
+You can count on me to right what was wrong.	Можете розраховувати на мене: я виправлю те, що було неправильно.
+I am trying to recruit capable people who can help me to bring down Rekenber Corporation.	Я намагаюся набрати здібних людей, які допоможуть мені повалити Корпорацію Rekenber.
+Thanks to you, I have enough information as a good beginning to nail them now down.	Завдяки вам у мене достатньо інформації, щоб гарно почати їх притискати.
+I have had my men to gather some information and learned that Regenschrim had stopped operating now.	Мої люди зібрали деяку інформацію, і я дізнався, що Regenschirm тепер припинила роботу.
+You have done well for the Schwaltzvalt Republic.	Ви багато зробили для Республіки Schwartzvald.
+^3355FFWhat the...?	^3355FFЩо за...?
+You can hear	Ти чуєш
+whispers coming	шепіт, що долинає
+from the window.^000000	з вікна.^000000
+^333333That's expected...	^333333Цього й слід було чекати...
+But... Why did...	Але... Чому...
+... the president...^000000	... президент...^000000
+^666666.......So...................	^666666.......Отже...................
+...their investigation...	...їхнє розслідування...
+............of course.........	............звісно.........
+...just bait...................^000000	...лише приманка...................^000000
+^333333...Next election.....	^333333...Наступні вибори.....
+....you'll be................	....ти будеш................
+...............Can't stop us.^000000	...............Нас не зупинити.^000000
+^3355FFThe whispers grow	^3355FFШепіт стає дедалі
+lower and lower until	тихішим, аж поки ти
+you can no longer hear	вже нічого не чуєш.
+anything. One of those	Один із тих
+voices seemed so familiar...^000000	голосів здався таким знайомим...^000000
+Kafra Headquarters.	Штаб-квартира Kafra.
+Here in the heart of	Тут, у самому серці
+Kafra's operations, you	діяльності Kafra, вам
+can be provided with special	можуть надати особливі
+services offered nowhere else!	послуги, яких немає більше ніде!
+If you need anything,	Якщо вам щось потрібно,
+please inquire the Kafra	будь ласка, зверніться до працівниць
+Employees inside the building.	Kafra в будівлі.
+Thank you and have a good day~	Дякуємо й гарного дня~
+The Kafra Corporation is	Корпорація Kafra
+always working to ensure	завжди працює, щоб
+our customers' satisfaction.	наші клієнти були задоволені.
+I have a question.	У мене питання.
+I'm fine, thanks.	Дякую, усе гаразд.
+Sure, I'll answer your	Звісно, я відповім на ваше
+question to the best of	питання якнайкраще.
+my ability. However, I may	Однак, можливо, мені доведеться
+need to reference you to	направити вас до
+another employee for	іншої працівниці по
+specialized information.	спеціальну інформацію.
+Do you know where I can find Benith?	Ви не знаєте, де знайти Беніт?
+Oh, Benith? Sure, you	О, Беніт? Звісно, ви
+can find her here inside	знайдете її тут, у
+Kafra Headquarters to the	Штаб-квартирі Kafra, десь
+right somewhere. She wears	праворуч. Вона носить
+a special uniform, so you	особливу уніформу, тож ви
+can spot her easily.	легко її помітите.
+have a good day!	гарного дня!
+Always remember	Завжди пам'ятайте,
+that the Kafra Service	що Kafra Service
+will be on your side~	буде на вашому боці~
+Feel free to ask any	Не соромтеся звертатися до будь-якої
+one of our conveniently	з наших зручно
+located employees if you	розташованих працівниць, якщо
+ever have need of Kafra's	вам знадобляться особливі
+special services. Thank	послуги Kafra. Дякуємо
+you and have a nice day~	й гарного дня~
+What's new with Kafra?	Що нового в Kafra?
+Glad you asked. Right now,	Рада, що ви спитали. Зараз
+we're developing a brand new	ми розробляємо абсолютно нову
+program with Cool Event Corp.	програму з Cool Event Corp.
+This new program will	Ця нова програма
+provide a direct teleport	надаватиме послугу прямої телепортації
+service to dungeons for	до підземель для
+the convenience of our	зручності наших
+valued customers. Is	шановних клієнтів. Хіба
+that not... exciting?	це не... захопливо?
+Kafra Corp and Cool Event	Kafra Corp і Cool Event
+Corp cannot provide teleport	Corp не можуть надавати послуги
+services to the same dungeon,	телепортації до одного підземелля,
+so one common teleport service	тож буде обрано одного спільного
+provider will be selected.	надавача послуги телепортації.
+Therefore, elections will	Тому відбудуться вибори, щоб
+be held to determine which	визначити, яка компанія
+company will provide this	надаватиме цю
+Dungeon Teleport Service.	Послугу телепортації до підземель.
+Please check the eligibility	Будь ласка, перевірте вимоги
+requirements before voting.	щодо права голосу перед голосуванням.
+We'd like to inform	Хочемо повідомити
+you that the customers	вам, що клієнти
+will decide the teleport	визначать надавача послуги
+service provider through	телепортації шляхом
+an election. Your vote will	виборів. Ми дуже цінуватимемо
+be much appreciated.	ваш голос.
+Remember to take part	Не забудьте взяти участь
+in the polls that will be	у голосуванні, яке
+taking place in the cities	проходитиме в містах
+of Prontera and Juno.	Prontera і Juno.
+Happy voting.	Вдалого голосування.
+I can't wait!	Не можу дочекатися!
+Did you have a question?	У вас є питання?
+In all honesty, I don't know	Чесно кажучи, я мало
+very much about the services	знаю про послуги,
+Kafra offers. My work is...	які пропонує Kafra. Моя робота...
+I'm in a different department.	Я в іншому відділі.
+Oh, that's okay then.	О, тоді нічого.
+Are you Benith..?	Ви Беніт..?
+Oh good. Well, if you	О, добре. Що ж, якщо у вас
+do have any questions	таки є питання
+about the Kafra Services,	про послуги Kafra,
+please ask one of the regular	будь ласка, зверніться до звичайних
+Kafra Employees. Thank you.	працівниць Kafra. Дякую.
+[Benith]	[Беніт]
+Yes, that's me.	Так, це я.
+that I can do for you?	що я можу для вас зробити?
+Show Membership Card.	Показати Membership Card.
+Okay, then.	Гаразд, тоді.
+^3355FFWait...	^3355FFСтривай...
+You can't show	Не можна показати
+if you don't have it!^000000	те, чого в тебе немає!^000000
+Oh, I've been waiting	О, я на вас чекала.
+for you. Finally, I can	Нарешті я можу
+drop this promotional	облишити цю рекламну
+pretense and get down	вдаваність, перейти
+to business and tell you	до справи й розповісти вам
+about your mission.	про вашу місію.
+As an experienced	Як досвідчений
+adventurer, your specialty	шукач пригод, ви спеціалізуєтеся
+is in retrieving items and	на пошуку предметів і
+fighting against monsters.	боротьбі з монстрами.
+We have a rescue mission	У нас є рятувальна місія,
+that suits your expertise.	яка відповідає вашому досвіду.
+One of our special	Один із наших спеціальних
+agents got into an	агентів потрапив у
+accident and is stuck	халепу й застряг
+in ^FF0000Grim Reaper's Valley^000000,	у ^FF0000Grim Reaper's Valley^000000,
+located somewhere between	що десь між
+Einbroch and Lighthalzen.	Einbroch і Lighthalzen.
+Our agent, Jargeah,	Наш агент, Джарджеа,
+is reported to be hiding	за повідомленнями, переховується
+near a broken bridge there.	біля зруйнованого мосту там.
+All of our other agents are	Усі інші наші агенти
+assigned on other missions,	призначені на інші місії,
+so you're all he has right now.	тож зараз у нього є лише ви.
+He's seriously wounded,	Він тяжко поранений,
+so please hurry before	тож, будь ласка, поспішіть, поки
+the enemy can get to him...	ворог не дістався до нього...
+That makes one of u--	Це робить одного з на--
+I mean, your participation	Тобто ваша участь
+is very much appreciated.	дуже цінна для нас.
+Remember that Kafra is	Пам'ятайте, що Kafra
+Please hurry and save	Будь ласка, поспішіть і врятуйте
