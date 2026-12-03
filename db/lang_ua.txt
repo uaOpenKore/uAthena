@@ -98457,3 +98457,303 @@ he'll think of me as	він вважатиме мене
 a geological researcher	дослідником-геологом,
 instead of as a soldier.^000000)	а не солдатом.^000000)
 We must be ever	Ми мусимо завжди
+vigilant in our training.	пильними в тренуваннях.
+You can never know when	Ніколи не знаєш, коли
+Freya will call on us to fight!	Freya покличе нас до бою!
+^3355FFThere's a stream of	^3355FFПотік
+magma running down	магми стікає
+through a path under	по жолобу під
+the barbed wires.^000000	колючим дротом.^000000
+^3355FFYou can hear the faint	^3355FFЧути слабкий
+sound of hammering, as if	стукіт молотів, ніби
+iron was being manufactured	глибоко під землею
+from deep underground.^000000	кують залізо.^000000
+^3355FFPeople are carrying	^3355FFЛюди носять
+many heavy wooden boxes	багато важких дерев'яних ящиків
+imprinted with the stamp	з відбитком печатки
+These must contain military	Мабуть, у них військові
+supplies for the camp.^000000	припаси для табору.^000000
+I should go back	Треба повертатися
+to Sahedi now.	до Sahedi.
+Freya, I'm so exhausted!	Freya, я так знесилився!
+I'm starving to death too!	І я помираю з голоду!
+When will we get more rations?	Коли вже буде пайок?
+I hear we'll be eating	Кажуть, сьогодні на вечерю
+chicken salad, fried chicken,	салат із куркою, смажена курка
+and Kunlun style chicken for	і курка по-кунлуньськи!
+dinner tonight! I wonder who	Цікаво, хто такий
+was rich enough to donate	багатий, що пожертвував
+so much chicken to us?	нам стільки курятини?
+Heheh...	Хе-хе...
+I can't wait for dinner!	Не можу дочекатися вечері!
+^3355FFThis control panel	^3355FFЦей пульт керування
+controls the main power	керує головними енерго-
+resources for the Thor	ресурсами табору у вулкані
+Volcano camp, helping it	Thor, допомагаючи йому
+run its operations smoothly	злагоджено працювати
+under the ground.	під землею.
+All these pipes with molten	Усі ці труби, якими тече
+rock flowing through them...	розплавлена порода...
+I guess their heat is what	Мабуть, їхнє тепло й
+powers this camp. That's	живить цей табір. Це
+actually a smart idea~	насправді розумна ідея~
+^3355FFThe control panel emits	^3355FFПульт керування видає
+faint mechanical noises	тихі механічні звуки
+and seems to be running	і, схоже, працює
+pretty smoothly. Everything	цілком справно. Усе
+looks to be in working order.	виглядає робочим.
+No problems here.	Тут проблем немає.
+I guess I can go	Мабуть, можна
+back to that colonel.	повертатися до того полковника.
+^3355FFIt's a training dummy	^3355FFЦе тренувальне опудало,
+that looks like it can	яке, схоже, витримає
+take a beating. Its chest	побиття. На його грудях
+is marked with the emblem	емблема
+of the Rune-Midgarts Kingdom.^000000	Королівства Rune-Midgarts.^000000
+They really hate the	Вони справді ненавидять
+Rune-Midgarts Kingdom...	Королівство Rune-Midgarts...
+(^333333Technically, I shouldn't	(^333333Взагалі-то мені не слід
+be doing this. Isn't this	цього робити. Хіба це
+considered treason?^000000)	не вважається зрадою?^000000)
+I can't hear you,	Не чую тебе,
+soldier! Make your	солдате! Голосніше
+voice loud and clear!	й чіткіше!
+Now... Execute attack!	А тепер... Атакуй!
+Two!	Два!
+Three!!	Три!!
+Four!	Чотири!
+Five!!	П'ять!!
+Six!!	Шість!!
+Seven!!	Сім!!
+Eight!!	Вісім!!
+Nine!	Дев'ять!
+Ten!	Десять!
+^3355FF*THUD*^000000	^3355FF*ГУП*^000000
+Soldier...	Солдате...
+How many times	Скільки разів
+did I order you to	я наказав тобі
+10 times, sir!	10 разів, пане!
+And how many times	А скільки разів
+did you actually	ти насправді
+11 times, sir!	11 разів, пане!
+Unacceptable!	Неприпустимо!
+Listen to your orders	Цього разу слухай
+this time, and do it	накази і зроби
+again properly!	все знову як слід!
+Oh Freya...	О Freya...
+Bless this Old Blue Box	Благослови цю Old Blue Box,
+so that I don't get anything	щоб мені знову не трапився
+lame again. I am so tired	мотлох. Я так утомився
+of getting arrows from these...	отримувати з них стріли...
+Ah, time to	А, час
+go to work.	до роботи.
+What th-?!	Що за...?!
+Something smells	Щось смердить,
+like sweaty socks that	як пітні шкарпетки, які
+haven't been washed!	ніколи не прали!
+Yo-ho! Yo-ho!	Йо-хо! Йо-хо!
+I guess I need to go	Мабуть, мені час
+on Guardian polishing	полірувати вартових.
+duty. Those things are	Ці штуки такі
+so huge, and I gotta	величезні, а мені треба
+clean up about twenty...	почистити штук двадцять...
+^3355FFThere are many guardians	^3355FFТут багато вартових
+here in different stages	на різних стадіях
+of disassembly. It looks	розбирання. Схоже,
+like they're all in the	усіх їх саме
+middle of being repaired.^000000	ремонтують.^000000
+Aren't you the one from	Хіба ти не з
+the geological research	геологічного дослідницького
+center? There's nothing	центру? Тобі тут нічого
+for you here, we're just	робити, ми просто
+performing maintenance	обслуговуємо
+on these guardians.	цих вартових.
+Why am I always	Чому мене завжди
+stationed here?!	ставлять сюди?!
+No one ever comes	Сюди ніхто ніколи
+here! Nobody!	не приходить! Ніхто!
+^3355FFThere is an old man	^3355FFПеред тобою
+in high priest robes	старий у шатах
+in front of you.^000000	первосвященика.^000000
+What now?	Що тепер?
+Let me go out.	Випусти мене.
+Hurry up, and get out!	Швидше, забирайся геть!
+If you're sorry,	Якщо тобі шкода,
+stop bugging me!	то перестань мене діймати!
+[House Owner]	[Господар дому]
+Wh-who the hell	Х-хто ти в біса
+are you? Honey!	такий? Любий!
+There's this...	Тут якась...
+person in our home!	людина в нашому домі!
+^3355FFHubbie never came.	^3355FFЧоловік так і не прийшов.
+Nobody messes with	Ніхто не зв'язується з
+Welcome to our tavern.	Ласкаво просимо до нашої таверни.
+Please, have a seat.	Прошу, сідайте.
+Let me bring you a	Спершу принесу вам
+glass of ice water first.	склянку води з льодом.
+Bartender, aren't any of	Бармене, хіба серед твоїх
+your regulars nice young	завсідників немає милих
+men? You know, I've been	молодих чоловіків? Знаєш, мені
+pretty lonely lately...	останнім часом так самотньо...
+How about... me?	А як щодо... мене?
+Oh, come on!	Ой, та годі!
+I was kidding~	Я пожартувала~
+What about this nice	А як щодо цього милого
+young adventurer here?	молодого шукача пригод?
+Meee?	Мене-е?
+Not my style.	Не мій типаж.
+How can that ugly old	Як за цим потворним
+man have girls hanging	старим дівчата бігають
+off his arms when I just	гуртом, коли мене щойно
+got dumped by my girlfriend	кинула дівчина
+and ditched by all my friends?!	а всі друзі відвернулися?!
+Oh, alcohol...	Ох, алкоголь...
+Right now, you're	Зараз ти
+my only friend in	мій єдиний друг
+all the world...	на всьому світі...
+A toast... To drinking!	Тост... За випивку!
+In the Lab today, in the Lab tomorrow! Everyday is filled with research! Even if it takes my entire life, I will not give up until I have made a new Juno...	Сьогодні в лабораторії, завтра в лабораторії! Щодня самі дослідження! Навіть якщо на це піде все моє життя, я не здамся, доки не створю новий Juno...
+A new Juno in which all will bask in the light of my genius! If I can just harness the power of flight... I know I can do it!	Новий Juno, де всі гріються в сяйві мого генія! Якби ж тільки приборкати силу польоту... Я знаю, що зможу!
+^FF0000Wagan^000000 said that my idea was crazy and impossible. But I am no fool, I won't be swayed by his words of mockery!	^FF0000Wagan^000000 сказав, що моя ідея божевільна й нездійсненна. Але я не дурень, мене не похитнуть його глузливі слова!
+I'm going to ask my colleague ^FF0000Stangckle^000000 to help me. I am sure he will be more than willing to help out an old friend.	Попрошу допомоги в мого колеги ^FF0000Stangckle^000000. Певен, він радо допоможе старому другові.
+If I had that fellow's help, this would be much easier. Pray! Pray to whatever God you believe that we will succeed!	З допомогою цього хлопця все було б набагато легше. Моліться! Моліться будь-якому богу, в якого вірите, щоб у нас вийшло!
+What? That punk Stangckle said he doesn't want to help me?! This is not good. This will slow my research considerably.	Що? Цей шмаркач Stangckle сказав, що не хоче мені допомагати?! Це погано. Це дуже сповільнить мої дослідження.
+What will	Що ж мені
+I do now?!	тепер робити?!
+Luckily, I have a back up plan. I am positive that my friend and colleague ^FF0000Kato^000000 will lend his aid.	На щастя, в мене є запасний план. Я певен, що мій друг і колега ^FF0000Kato^000000 мені допоможе.
+If I can only study his super robot, Great Z, I can continue my research...	Якби я тільки міг вивчити його суперробота Great Z, я б продовжив свої дослідження...
+I guess if Stangckle doesn't want to help me, he can have it his way. I must continue my research, whether or not he helps me.	Що ж, якщо Stangckle не хоче мені допомагати — його справа. Я мушу продовжувати дослідження, допоможе він чи ні.
+Expect great things, young friend. Muahahahha.	Чекай великих звершень, юний друже. Муа-ха-ха-ха.
+What? You mean to tell me that the very thing I need to continue my research, the mighty Great Z, has been destroyed?!!	Що? Ти хочеш сказати, що саме те, що мені потрібно для досліджень, могутній Great Z, знищено?!!
+Nooooo~!! Why? Why would they do that? Are the Gods cursing me?!	Ні-і-і~!! Чому? Навіщо вони це зробили? Невже боги мене проклинають?!
+Wait, I need...	Стривай, мені треба...
+To calm down...	Заспокоїтися...
+If I can just get the help of professor ^FF0000CiCi^000000 with his Riding Engine theory, I might be able to finish my research...	Якби мені тільки допоміг професор ^FF0000CiCi^000000 зі своєю теорією Riding Engine, я, можливо, зміг би завершити дослідження...
+I still	У мене ще
+have hope!	є надія!
+Ha! Ha! Ha!	Ха! Ха! Ха!
+How can this happen 3 times in a row? Its true, the Gods have forsaken me! I'm ruined... RUINED!!!	Як таке може статися 3 рази поспіль? Це правда, боги мене покинули! Я пропав... ПРОПАВ!!!
+What can I do now...? Has the time really come for me to forfeit all my years of research?	Що ж мені тепер робити...? Невже справді настав час відмовитися від усіх років досліджень?
+I know I've disappointed you, but please, forget all about me.	Знаю, що я тебе розчарував, але, будь ласка, забудь про мене.
+Who would do this to me? What kind of malicious person would shatter a man's dreams??	Хто міг так зі мною вчинити? Яка зловмисна людина могла розбити мрії чоловіка??
+I'm tired of this. I think that the time has come for me to give up. It's all over. Please don't be too disappointed...	Я втомився від цього. Гадаю, настав час здатися. Усе скінчено. Будь ласка, не розчаровуйся надто...
+Maybe I should look into a job change. I hear it is a popular decision these days.	Може, мені варто змінити професію. Кажуть, нині це популярне рішення.
+I wonder what I should look into? All I know for sure is that I don't want to be scientist anymore. I'm done with research...	Цікаво, чим би зайнятися? Одне я знаю точно: я більше не хочу бути науковцем. Із дослідженнями покінчено...
+I better get going to check this new thing out. What are you still doing here? I'll be leaving in a bit.	Піду-но я подивлюся на цю нову справу. А ти чого ще тут? Я скоро йду.
+I need to get ready! You go ahead and take off, I'll be going out soon.	Мені треба зібратися! Іди собі, я теж скоро вийду.
+I'm sure that you know our city has been living off our research for many years.	Певно, ти знаєш, що наше місто багато років живе з наших досліджень.
+We owe this quality of life to those who have dedicated their lives to research and study.	Такою якістю життя ми завдячуємо тим, хто присвятив життя дослідженням і науці.
+So we help each other and study together. It is nice to have such solid support around when we are conducting research.	Тож ми допомагаємо одне одному й навчаємося разом. Приємно мати таку надійну підтримку, коли ведеш дослідження.
+But there are those few bad apples that just drive me crazy...	Але є кілька паршивих овець, які просто зводять мене з розуму...
+It's good to try hard, but there are those selfish and crazy mad scientists that make things harder for the rest of us.	Старатися — це добре, але є ці егоїстичні божевільні науковці, які ускладнюють життя решті з нас.
+Out of all those, ^FF0000Metto^000000 must be the worst by far. He's into crazy things...	З усіх них ^FF0000Metto^000000 — безперечно найгірший. Він захоплюється божевільними речами...
+For science, he's destroyed public facilities, has been the cause of noise and air pollution and generally disturbing the peace...	Заради науки він руйнував громадські споруди, спричиняв шум і забруднення повітря й узагалі порушував спокій...
+And he's justifying his behavior under the excuse of research! He's a crazy fellow who's taken it too far!	І він виправдовує свою поведінку дослідженнями! Він божевільний, який зайшов надто далеко!
+I wish there was a way that we could stop him from wrecking it for the rest of us. Some brave, daring soul should be able to do something...	Хотілося б мені, щоб був спосіб не дати йому зіпсувати все для решти з нас. Якась смілива, відважна душа мала б щось зробити...
+Leave it to me.	Залиште це мені.
+I wish your village luck in doing so.	Бажаю вашому селищу в цьому успіху.
+Thanks for the offer, but I don't think this is something that you could do...	Дякую за пропозицію, але, гадаю, це не те, що тобі під силу...
+I think we need someone a bit harsher to help us out. I think it would be a little too much for a Novice.	Думаю, нам потрібен хтось трохи суворіший. Для Novice це, мабуть, занадто.
+offended by this.	образилися на це.
+Oh, are you going to take care of this for us? We would be very grateful.	О, ти візьмешся за це для нас? Ми були б дуже вдячні.
+But how do you plan to go about doing this? I'm guessing it's harder than it sounds...	Але як ти збираєшся це зробити? Гадаю, це складніше, ніж здається...
+Of course I have a plan.	Звісно, в мене є план.
+I guess I need a plan.	Мабуть, мені потрібен план.
+I have faith in you. You should know that he believes in fate. Use that to your advantage.	Я вірю в тебе. Знай, що він вірить у долю. Використай це собі на користь.
+I feel much better knowing you will take care of this little problem...	Мені набагато спокійніше, знаючи, що ти владнаєш цю маленьку проблему...
+Hmmm... I admire your zeal, but how do you expect to accomplish anything without a plan?	Хм... Захоплююся твоїм запалом, але як ти збираєшся чогось досягти без плану?
+You need a ruse to trick him into quitting. Something subtle, like... Hmm...	Потрібна хитрість, щоб змусити його кинути. Щось тонке, на кшталт... Хм...
+...Sabotaging his experiments and making it look like it was his destiny to fail!	...Зірвати його експерименти й подати все так, ніби йому судилося зазнати невдачі!
+He's talkative, so if you approach him, he'll tell you all you need to know.	Він балакучий, тож якщо підійдеш до нього, він розповість усе, що тобі треба знати.
+I've been thinking of this plan for a while...	Я вже давно обмірковую цей план...
+We will have to pray for fate to help us. Now to think of it, Metto is a strong believer in fate.	Доведеться молитися, щоб доля нам допомогла. Якщо подумати, Metto твердо вірить у долю.
+If only we could use that to our advantage...	Якби ж ми могли використати це собі на користь...
+Thank you for your help. Because of your work in ridding us of Metto, we have one less worry.	Дякую за допомогу. Завдяки тому, що ти позбавив нас Metto, у нас на одну турботу менше.
+I'm sure the people of Juno are very thankful. Here is a little token of our appreciation...	Певен, жителі Juno дуже вдячні. Ось невеликий знак нашої вдячності...
+Oh no, it seems that you are carrying too much stuff! Would you make some room?	Ой, схоже, ти несеш забагато речей! Звільниш трохи місця?
+Oh no, it seems that you are carrying too much! Would you make some room?	Ой, схоже, ти несеш забагато! Звільниш трохи місця?
+Things around here seem much more peaceful without that Metto around. Thanks for your help.	Без цього Metto тут стало набагато спокійніше. Дякую за допомогу.
+How goes your work with Metto? Hopefully the plan is going well. I'm sorry to bother you with such a task.	Як просувається справа з Metto? Сподіваюся, план іде добре. Вибач, що потурбував тебе таким завданням.
+What can I do for you? My colleague Metto is coming here soon, so I don't have much time. So what did you say you needed?	Чим можу допомогти? Мій колега Metto скоро прийде, тож часу в мене мало. То що тобі було треба?
+I'm here to stop your research.	Я тут, щоб зупинити ваші дослідження.
+I don't need anything.	Мені нічого не треба.
+Is that true?? Metto doesn't think of me as a colleague, but still wants me to help him?!	Це правда?? Metto не вважає мене колегою, але все одно хоче, щоб я йому допоміг?!
+He only sees me as an assistant and is going to steal all the credit for our discoveries?!	Він бачить у мені лише асистента й збирається привласнити всю славу наших відкриттів?!
+This guy can't be trusted! The rumors were true: he really is mad!	Цьому типові не можна довіряти! Чутки були правдиві: він справді божевільний!
+And to think, I really respected that traitor! I can't even stand to see that guy's face anymore.	Подумати лише, я так поважав цього зрадника! Я більше не можу навіть дивитися на його обличчя.
+I'm glad that an honest, trustworthy person such as yourself had the guts to tell me. Thank you.	Я радий, що чесна, надійна людина, як ти, наважилася мені сказати. Дякую.
+Now if you'll excuse me, I have work to do.	А тепер, вибач, у мене робота.
+What are you doing then? Stop wasting my time.	Тоді що ти робиш? Не марнуй мій час.
+So Metto has become one of those mad scientists. I guess that is the choice he has ultimately made for his life.	Отже, Metto став одним із тих божевільних науковців. Мабуть, такий вибір він зрештою зробив для свого життя.
+I am a scientist researching all sorts of things.	Я науковець, який досліджує все на світі.
+Of course, my research is private and confidential. But is there anything I can do for you?	Звісно, мої дослідження приватні й конфіденційні. Але чи можу я чимось тобі допомогти?
+I want to stop you from making a mistake.	Я хочу вберегти вас від помилки.
+Just saying hello.	Просто вітаюся.
+What? Metto said, my Great Z is inferior to Stangckles research?!	Що? Metto сказав, що мій Great Z гірший за дослідження Stangckle?!
+H-he said I should rename my invention to 'Lame Z?' *Sniff* I... I don't believe it... *Sob*	В-він сказав, що мені слід перейменувати винахід на 'Lame Z?' *Шмиг* Я... Я не вірю... *Схлип*
+I-If my invention is no good, then I guess I should destroy my Great Z... *sigh*	Я-якщо мій винахід нікуди не годиться, то, мабуть, мені слід знищити свій Great Z... *зітхає*
+Thank you for letting me know. I know it wasn't easy to tell me.	Дякую, що сказав мені. Знаю, це було нелегко.
+Um... Hey.	Е-е... Привіт.
+I am interested in researching artificial intelligence. You know, like robots.	Мене цікавить дослідження штучного інтелекту. Ну, знаєш, як у роботів.
+I know it a very difficult feat to accomplish, but where there's a will, there's a way.	Знаю, це дуже важке завдання, але де є воля, там є й шлях.
+If you ever see something really amazing like this, you'll know its my handiwork.	Якщо колись побачиш щось справді дивовижне на кшталт цього — знай, що це моя робота.
+I am a scientist of Artificial Intelligence and Robotics.	Я науковець у галузі штучного інтелекту й робототехніки.
+I don't have a specific project right now, but my latest creation, the 'Great Z,' is truly a product of sheer and utter genius.	Зараз у мене немає конкретного проєкту, але моє останнє творіння, 'Great Z', — справжній витвір чистого генія.
+There are many great scientists in this city, but being in the top three is a true honor. Don't you agree?	У цьому місті багато великих науковців, але бути в першій трійці — справжня честь. Хіба ні?
+Well, I think I've bragged a little too much now, what can I do for you?	Що ж, здається, я трохи захвалився, чим можу допомогти?
+I want to warn you.	Я хочу вас попередити.
+Nothing, just saying Hi.	Нічого, просто вітаюся.
+Hm? Metto said that he doesn't need my Riding Engine theory?! Hmpf, what an ingrate!	Га? Metto сказав, що йому не потрібна моя теорія Riding Engine?! Хм, яка невдячність!
+I have half a mind to teach him a little something about true science and intelligent research.	Мені аж хочеться навчити його дечого про справжню науку й розумні дослідження.
+He thinks that I owe him an apology?! For what? Why should I apologize...?!	Він думає, що я маю перед ним вибачитися?! За що? Чому я маю вибачатися...?!
+Whatever, I really didn't have the necessary parts to help him anyway. I guess, either way, he would not have had a chance.	Та байдуже, в мене все одно не було потрібних деталей, щоб йому допомогти. Мабуть, так чи інакше в нього не було б шансу.
+Let him know I really don't want to be a part of what he is doing. He isn't even doing the type of research that we would be able to publicize.	Передай йому, що я справді не хочу мати нічого спільного з тим, що він робить. Він навіть не займається дослідженнями, які ми могли б оприлюднити.
+What? That's it? I was bored before you came, but you've managed to bore me even more.	Що? Це все? Мені було нудно до твого приходу, а тобі вдалося нагнати ще більшої нудьги.
+There are many great scientists here, but being in the top three is a true honor, wouldn't you agree?	Тут багато великих науковців, але бути в першій трійці — справжня честь, хіба ні?
+I want to improve the Riding Engine in a new way, but I lack the parts I need...	Я хочу по-новому вдосконалити Riding Engine, але мені бракує потрібних деталей...
+What a headache~ And Metto has never offered me any help at all. This will not be easy.	Який головний біль~ А Metto ніколи не пропонував мені жодної допомоги. Буде нелегко.
+Oh ho ho... These are the parts that I needed. Thank you so much.	О-хо-хо... Саме ці деталі мені й були потрібні. Щиро дякую.
+Okay, let's try this out! Hold on for just a second!	Гаразд, спробуймо! Зачекай секунду!
+^3355FF*Vrrrmmmmm*^000000	^3355FF*Врррммммм*^000000
+Really? Such benevolence is rare	Справді? Така доброта рідкість
+in this day and age. We would be	в наш час. Ми будемо
+grateful for your assistance.	вдячні за вашу допомогу.
+minor expenses involved in undertaking this endeavor.	на дрібні витрати, пов'язані з цією справою.
+I wish I could be	Хотів би я бути
+a strong adventurer	таким сильним шукачем пригод,
+like you.	як ти.
+Oh ho ho... These are the parts	О-хо-хо... Саме ці деталі
+that I needed. Thank you so much.	мені й були потрібні. Щиро дякую.
+Okay, let's try this out!	Гаразд, спробуймо!
+Hold on for just a second!	Зачекай секунду!
+^3355FF*Vrrrmrmrmrmrmrmrmrmrmrmmmmm*^000000	^3355FF*Вррррмрмрмрмрмрмрмрмрмрмммммм*^000000
+Oh, you are too kind.	О, ви надто люб'язні.
+We would be grateful for your assistance.	Ми будемо вдячні за вашу допомогу.
+minor expenses in undertaking this endeavor.	на дрібні витрати цієї справи.
+When you go north from Al De Baran, you will arrive at 'Elmeth Plateau,' a place covered with molten rock.	Якщо йти на північ від Al De Baran, прийдеш до 'Elmeth Plateau', місця, вкритого розплавленою породою.
+On the top of a mountain connected to the plateau, you can find a bridge which leads you to this place!, ^3355FFJuno,^000000 the city of Sages.	На вершині гори, пов'язаної з плато, є міст, що веде сюди!, до ^3355FFJuno,^000000 міста Мудреців.
+what is that shining object you're carrying with you? Isn't that...?	що це за блискучий предмет у тебе з собою? Хіба це не...?
+The ^3355FFStamp of Muriniel^000000? What a surprise!	^3355FFStamp of Muriniel^000000? Оце так несподіванка!
+When you go East from the entrance of Juno, you will find the Street of Book Stores. If you have some time, please visit ^3355FFSir Yklah^000000 who is one of 3 well-known sages in Juno.	Якщо від входу в Juno піти на схід, знайдеш Вулицю книгарень. Якщо маєш час, будь ласка, відвідай ^3355FFSir Yklah^000000, одного з 3 відомих мудреців Juno.
+I believe he may take some special interest in the Stamp you are carrying.	Гадаю, його може особливо зацікавити Печатка, яку ти несеш.
+In Juno, you can visit places such as the 'Juphero Plaza,' 'Juno Conference Hall,' 'Schweicherbil Magic Academy', or the 'Monster Museum.' These places are famous around the world!	У Juno можна відвідати такі місця, як 'Juphero Plaza', 'Juno Conference Hall', 'Schweicherbil Magic Academy' чи 'Monster Museum'. Ці місця відомі на весь світ!
+You may also wish to drop by the 'Sage Castle,' where people can change their jobs into 'Sage,' one of the more unique classes.	Можеш також зазирнути до 'Sage Castle', де можна змінити професію на 'Sage', один із найунікальніших класів.
+If you're interested in the Sage class, why don't you go look around the castle?	Якщо тебе цікавить клас Sage, чому б не оглянути замок?
+That item...	Цей предмет...
+That shining item you're carrying, isn't that...? ^3355FFStamp of Muriniel^000000?! Oh! What a surprise!	Цей блискучий предмет у тебе, хіба це не...? ^3355FFStamp of Muriniel^000000?! О! Оце так несподіванка!
+I've heard that it's from a hot and dry land, but I never dreamed I'd be able to see it with my own eyes!	Я чув, що вона з гарячої й сухої землі, але й не мріяв побачити її на власні очі!
+Who are you...? Who are you carrying this legendary item for?	Хто ти...? Для кого ти несеш цей легендарний предмет?
+(Show him the slate)	(Показати йому плиту)
+I'm a genius!	Я геній!
+I'm a GM!	Я GM!
+...I can't believe my eyes! Only a chosen few can possess the Stamp of Muriniel...	...Не можу повірити очам! Лише небагатьом обраним дано володіти Stamp of Muriniel...
+Oh yes. That's right, that's right. As far as I can tell, you don't seem to understand how to use this item...	О так. Саме так, саме так. Наскільки я бачу, ти не розумієш, як користуватися цим предметом...
+There is one old song in Juno, about ^3355FF'The Doomed Sword'^000000 that you may have been looking for.	У Juno є одна стара пісня про ^3355FF'Приречений меч'^000000, який ти, можливо, шукаєш.
+'Even if you're running toward a light on the other side of the mist, you can't reach it.'	'Навіть якщо біжиш до світла по той бік туману, тобі його не досягти.'
+'The chime of the bell from across the valley cannot be held in your hand.'	'Дзвін дзвону з-за долини не втримаєш у руці.'
+Yes, it's sort of a difficult song to understand, but it's supposed to express how Sages in ancient times feel about obtaining the doomed swords.	Так, цю пісню важко зрозуміти, але вона мала б виражати, що відчували давні Мудреці щодо здобуття приречених мечів.
+If you're still set on the idea of obtaining the doomed sword, come and talk to me sometime.	Якщо ти досі налаштований здобути приречений меч, приходь якось поговорити.
+As you already possess the Stamp of Muriniel, I am more than willing to help you.	Оскільки ти вже маєш Stamp of Muriniel, я радо тобі допоможу.
+A genius you say? How can you say that in a city full of wise men? That's nothing special.	Геній, кажеш? Як можна таке казати в місті, повному мудреців? Нічого особливого.
+Plus, if you're a colleague, I think I would remember you. I don't tend to forget people that I've met at least once.	До того ж, якби ти був колегою, я б тебе запам'ятав. Я не забуваю людей, з якими бачився хоч раз.
+GM?	GM?
