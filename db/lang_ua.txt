@@ -88857,3 +88857,303 @@ Cursed Jewels, and have been	Прокляті коштовності, і я
 researching them. You came	їх досліджую. Ти прийшов
 to just the right person if you	саме до того, хто тобі потрібен, якщо
 wanted to learn more about	хотів дізнатися більше про
+the emerald that you found.	смарагд, який ти знайшов.
+Ask About Cursed Jewel	Спитати про Прокляту коштовність
+about a Cursed Jewel.	про Прокляту коштовність.
+Let's see... Ah, did	Подивимося... А, ти
+you come to ask about	прийшов спитати про
+the Diamond of Destruction?	Diamond of Destruction?
+No, it's the Unlucky Emerald.	Ні, про Unlucky Emerald.
+Ah, the Unlucky Emerald?	А, Unlucky Emerald?
+Yes, that was the most recent	Так, це остання знайдена
+Cursed Jewel to be discovered.	Проклята коштовність.
+Let's see, where did I put all	Подивимося, куди ж я поклав усі
+of my notes about that?	свої нотатки про неї?
+Would you mind coming	Чи не міг би ти прийти
+back later? I'm not sure	пізніше? Не певен,
+where I misplaced my notes...	куди я подів свої нотатки...
+Ah, let's see now.	А, подивимося.
+There's a record here	Тут є запис
+entitled, ''The Story of the	під назвою «Історія
+Cursed Jewel.'' According	Проклятої коштовності». Згідно
+to this, no one knows where	з ним, ніхто не знає, де
+these jewels were first found.	ці коштовності вперше знайшли.
+The first incident involving	Перший випадок, пов'язаний
+the jewel involved a Comodo	із коштовністю, стосувався мешканця
+resident that used the jewel	Comodo, який розплатився нею
+to pay a gambling debt. He	за картярський борг. Він
+committed suicide after he	наклав на себе руки, сплативши
+paid his debt, which is a pity.	борг, і це прикро.
+He didn't tell anyone	Він нікому не сказав,
+where he found the jewel	де знайшов коштовність,
+before he died, so we have	перш ніж помер, тож у нас
+no way of determining the	немає способу з'ясувати
+jewel's true origins.	справжнє походження коштовності.
+After it was sold, the	Після продажу
+jewel came into a rich man's	коштовність потрапила до багатія.
+possession. However, he lost	Однак він утратив
+his fortune and was completely	статок і повністю
+ruined after obtaining it. Hence ^FFFFFF ^000000 the moniker, ''Unlucky Emerald.''	розорився, отримавши її. Звідси ^FFFFFF ^000000 й прізвисько «Unlucky Emerald».
+Then the emerald came into	Потім смарагд потрапив
+the hands of a noble lady	до рук знатної пані,
+who mysteriously died at	яка загадково померла
+a young age. The emerald's	молодою. Смарагд
+had thousands of owners	мав тисячі власників,
+who just... Died.	які просто... помирали.
+What's disturbing is that	Тривожить те, що
+the emerald's curse seems	прокляття смарагду, схоже,
+to grow stronger with each	стає сильнішим з кожним
+life it takes away. Um, and	відібраним життям. Е-е, а
+your jewel perfectly matches	твоя коштовність ідеально відповідає
+the descriptions, so, uh...	описам, тож, е-е...
+You are the new owner	Ти — новий власник
+of the Unlucky Emerald.	Unlucky Emerald.
+No one will buy that from	Ніхто не купить його в
+you while it's still cursed.	тебе, поки він проклятий.
+For the sake of your life,	Заради свого життя
+you must break that curse.	ти мусиш зняти це прокляття.
+Now, holy spells won't work	Святі закляття на таке
+on this kind of curse. You'll	прокляття не діють. Тобі
+need to talk to a shaman.	треба поговорити із шаманом.
+I think he lives in... Alberta?	Здається, він живе в... Alberta?
+He can summon the dead	Він може викликати мертвих
+and act as a medium for you.	і бути для тебе медіумом.
+The idea is for you to talk	Ідея в тому, щоб ти поговорив
+to the spirits killed by this	через того шамана з духами,
+emerald through that shaman.	яких убив цей смарагд.
+And I'm sure he'll be pretty	І певен, він неабияк
+excited to see that you have	зрадіє, побачивши, що в тебе
+the Unlucky Emerald with you.	є Unlucky Emerald.
+Please find that shaman	Будь ласка, знайди того шамана
+in Alberta, and ask if he can	в Alberta й спитай, чи може він
+help you break the curse	допомогти тобі зняти прокляття
+on that Unlucky Emerald.	з того Unlucky Emerald.
+Wait, you're telling me	Стривай, ти кажеш,
+that the emerald was cursed	що смарагд прокляв
+by the vindictive spirit of	мстивий дух
+some warrior? Interesting...	якогось воїна? Цікаво...
+I should record this in my	Треба записати це в мої
+research notes. Thank you!	дослідницькі нотатки. Дякую!
+Some jewels are said to	Кажуть, деякими коштовностями
+be possessed by ghosts	володіють привиди
+or evil spirits that will bring	чи злі духи, що приносять
+misfortune to their owners,	нещастя власникам,
+drive them to death or	доводять їх до смерті чи
+insanity, that sort of thing.	божевілля, щось таке.
+The spiritual realm is	Світ духів —
+the source of my sorcery.	джерело мого чаклунства.
+Do not understimate the	Не недооцінюй
+power of the spirits!	силу духів!
+Oh? Heh heh!	О? Хе-хе!
+You're carrying	Ти несеш
+something very	щось дуже
+valuable, aren't you?	цінне, так?
+You! Yes... I can sense	Ти! Так... Я відчуваю
+them... The angry spirits of	їх... Розгнівані духи
+your ancestors! You haven't	твоїх предків! Ти не
+made any offerings to them,	приносив їм жодних пожертв,
+have you? You must appease	так? Ти мусиш їх задобрити,
+them before they torment you!	поки вони тебе не замучили!
+Quickly, now! It is	Швидше! Вкрай
+imperative that you give me	необхідно, щоб ти негайно дав мені
+500,000 zeny immediately	500,000 zeny,
+so that I can comfort their	щоб я заспокоїв їхні
+souls before they wreck	душі, перш ніж вони зруйнують
+havoc on your life!	твоє життя!
+Actually, I have a Cursed Jewel.	Насправді в мене Проклята коштовність.
+Jewel...? Oh, a Cursed	Коштовність...? О, Проклята
+Jewel! Hahaha! So that's	коштовність! Ха-ха-ха! То ось
+what that evil aura was!	що то була за лиха аура!
+My mistake! Say, do you	Моя помилка! Слухай, ти
+mind if I take a look at it?	не проти, якщо я на неї гляну?
+So this bauble's the	То ця дрібничка —
+Unlucky Emerald? Yes,	Unlucky Emerald? Так,
+it's definitely cursed.	вона точно проклята.
+If you don't break the	Якщо скоро не зняти
+curse soon, it'll consume	прокляття, воно поглине
+your soul. Not a good thing.	твою душу. Не дуже добре.
+I need to perform	Мені треба провести
+a ritual to break the	ритуал, щоб зняти
+curse. I'll charge you	прокляття. Я візьму з тебе
+200,000 zeny for the service.	200,000 zeny за послугу.
+It's expensive, but I'm saving	Дорого, але я рятую
+your life and risking mine.	твоє життя й ризикую своїм.
+Hm? Did you forget to	Гм? Ти забув
+bring the jewel? Hurry,	принести коштовність? Швидше,
+You need to break that	Треба зняти те
+curse before the jewel	прокляття, перш ніж коштовність
+can devour your soul!	пожере твою душу!
+Did you bring the money?	Ти приніс гроші?
+We must appease the spirits	Ми мусимо задобрити духів,
+possessing the soul, and to	що володіють душею, а для
+do that, I will need to perform	цього мені треба провести
+a ritual that will be taxing	ритуал, який виснажить
+on my body and spirit.	моє тіло й дух.
+Good, good. I see that	Добре, добре. Бачу,
+you've brought the money.	ти приніс гроші.
+I can now begin the ritual.	Тепер я можу почати ритуал.
+If all goes well, you'll be	Якщо все піде добре, ти
+free of your curse, and I can	звільнишся від прокляття, а я зможу
+buy some Prontera real estate.	купити трохи нерухомості в Prontera.
+Please come back soon	Будь ласка, приходь невдовзі,
+after I've completed the	щойно я закінчу
+preparations for the ritual.	підготовку до ритуалу.
+You... You don't have	У тебе... У тебе немає
+200,000 zeny? I'm sorry,	200,000 zeny? Вибач,
+but I cannot perform the	але я не можу провести
+ritual for free, even if	ритуал безкоштовно, навіть якщо
+your soul is at stake.	на кону твоя душа.
+Hmm... You know the	Гм... Знаєш ті
+money you gave me?	гроші, що ти мені дав?
+Apparently, it wasn't	Схоже, їх
+enough. One of the spirits	не вистачило. Один із духів
+was about to enter me, but...	уже збирався ввійти в мене, але...
+It left in disgust after	Він пішов з огидою,
+it learned that I was trying	дізнавшись, що я намагаюся
+to break the curse for only	зняти прокляття лише за
+200,000 zeny. I think...	200,000 zeny. Думаю...
+I think I need 100,000 zeny	Думаю, мені треба ще 100,000 zeny,
+more for this to be effective.	щоб це подіяло.
+Good, you've returned!	Добре, ти повернувся!
+Did you bring the 100,000	Ти приніс 100,000
+zeny like I asked? It's a small	zeny, як я просив? Це мала
+price considering that I'm	ціна, адже я
+saving your very soul.	рятую саму твою душу.
+Ah, perfect!	А, чудово!
+Hopefully, the	Сподіваюся,
+spirits will be more	цього разу духи будуть
+cooperative this time.	поступливішими.
+Yes, the vindictive	Так, мстивий
+spirit in this jewel	дух у цій коштовності
+will be most impressed	буде вкрай вражений
+by your sincere efforts.	твоїми щирими зусиллями.
+You didn't? Do you know	Ні? Знаєш,
+what it's like to have	як це, коли
+your soul consumed? Let	твою душу поглинають? Скажу
+me tell you, it's a lot	тобі, це куди
+more painful than parting	болючіше, ніж розлучитися
+with a paltry 100,000 zeny!	з якимись жалюгідними 100,000 zeny!
+At long last, the	Нарешті
+spirits and I are one.	ми з духами єдині.
+The ritual may now begin.	Тепер можна починати ритуал.
+Ohhhhhhhhhhhmmmmm... 	О-о-о-о-о-м-м-м-м-м... 
+Hhhkkk... Arrrgh...!	Х-х-х... А-а-ар-р...!
+Th-this emerald!	Ц-цей смарагд!
+So many lives! Money	Стільки життів! Самими лише
+alone won't break this	грошима цього прокляття
+curse! It's time to get	не зняти! Час узятися
+serious and suppress	всерйоз і придушити
+this jewel's power!	силу цієї коштовності!
+Remember the items	Запам'ятай предмети,
+I tell you to bring, and	які я скажу принести, і
+come back with them	повертайся з ними
+as quickly as you can!	якнайшвидше!
+Both of our lives are in	Поки ти цього не зробиш,
+danger until you do!	наші життя в небезпеці!
+^FF00001 Wind of Verdure^000000.	^FF00001 Wind of Verdure^000000.
+Hurry! Although the spirits	Швидше! Хоч духи
+are eternal, they don't like	й вічні, вони не люблять
+to be kept waiting! Don't	чекати! Не
+question this great irony,	сумнівайся в цій великій іронії,
+and get those items now!	а неси ті предмети негайно!
+You brought the items?!	Ти приніс предмети?!
+Quickly! Place them in	Швидше! Поклади їх
+my hands! We can't afford	мені в руки! Ми не можемо
+to waste any more time!	гаяти ні хвилини!
+Thank goodness.	Слава Богу.
+Now... Let me begin...	Тепер... Дай почати...
+Uhhkk... Argh! Wait!	У-у-х... Ар-р! Стривай!
+I... I see someone...	Я... Я бачу когось...
+Covered in blood? Yes...	Увесь у крові? Так...
+He's staring at something.	Він на щось дивиться.
+There's a sword behind it.	Позаду меч.
+He's... He's just been in	Він... Він щойно
+a fight? I can smell...	бився? Я відчуваю...
+His bloodlust. I can't tell	Його жагу крові. Не можу сказати,
+if he cursed the jewel of	чи він прокляв коштовність,
+if he's another victim...	чи він ще одна жертва...
+Damn it! It's not clear	Чорт! Мені це
+to me! We need to figure	не ясно! Треба з'ясувати,
+out if what I'm seeing is	чи те, що я бачу, —
+the root of the curse...	корінь прокляття...
+What can we do to--Right!	Що можна зробити, щоб--Точно!
+I'm not sure how helpful	Не певен, наскільки він
+he'll be, but there is an	допоможе, але є
+archaeologist in Juno that	археолог у Juno, який
+might know more about this	може знати більше про цю
+specific jewel. Hopefully,	конкретну коштовність. Сподіваюся,
+he will have the answer.	у нього буде відповідь.
+For now, the jewel's	Поки що прокляття
+curse is beyond my power.	коштовності мені не під силу.
+However, if you can determine	Однак якщо ти з'ясуєш
+the source of the curse, then	джерело прокляття, тоді
+I will be able to help you.	я зможу тобі допомогти.
+You... Forgot?!	Ти... Забув?!
+Your body and soul are in	Твоє тіло й душа в
+jeopardy and you forgot?!	небезпеці, а ти забув?!
+^FF00001 Wind of Verdure^000000!	^FF00001 Wind of Verdure^000000!
+That antique appraiser...	Той оцінювач антикваріату...
+He wouldn't know anything	Більше нічого він
+more about the jewel, but	про коштовність не знає, але
+that archaeologist in Juno	той археолог у Juno,
+will hopefully have some	сподіваюся, матиме
+new information we can use.	нову корисну інформацію.
+So did you learn	То ти дізнався
+anything new about	щось нове про
+Well, he said that there	Ну, він сказав, що
+is no curse on the jewel.	на коштовності немає прокляття.
+What? How dare he refute	Що? Як він сміє заперечувати
+what I just told you?!	те, що я тобі щойно сказав?!
+Is he calling me a liar?	Він що, називає мене брехуном?
+There was a vindictive	У тому самому смарагді
+warrior's soul inside	була душа мстивого
+that very emerald!	воїна!
+Then again, there's no	Утім, немає
+point fighting someone	сенсу сперечатися з тим,
+that doesn't believe in	хто не вірить у
+the spirit realm. However,	світ духів. Однак
+I wasn't lying. My honor	я не брехав. На кону моя
+as a shaman is at stake!	честь шамана!
+In fact, I'll prove it to you	Насправді я доведу тобі це,
+by reading the message	прочитавши послання
+inside this emerald. Bring	в цьому смарагді. Принеси
+me the jewel, and I'll summon	мені коштовність, і я викличу
+the warrior spirit inside it.	дух воїна, що в ній.
+Just let me rest a bit first.	Тільки дай спершу трохи відпочити.
+Alright. By my pride	Гаразд. Заради своєї гордості
+as a shaman, I'll provide	шамана я зроблю
+this service to you free	тобі цю послугу безкоштовно!
+of charge! Can't have	Не можна, щоб
+anyone thinking I'm	хтось думав, що я
+some kind of quack...	якийсь шарлатан...
+Huh. Well, what do you	Гм. Ну, хто б
+know? There is no curse.	міг подумати? Прокляття немає.
+However, it's not true that	Однак неправда, що
+only Comodo's prodigal son	через цю коштовність загинув лише
+was killed over this jewel.	блудний син із Comodo.
+There are many more...	Їх набагато більше...
+Hmpf! That arrogant	Пф! Той зарозумілий
+archaeologist! He doesn't	археолог! Він сам не
+know what he's talking about!	знає, про що говорить!
+emerald with you?	смарагд із собою?
+I hope you didn't	Сподіваюся, ти його
+lose it somewhere.	ніде не загубив.
+Don't forget to bring	Не забудь принести
+that emerald with you!	той смарагд із собою!
+What did I tell you?	Що я тобі казав?
+That jewel brings very	Ця коштовність приносить дуже
+bad fortune. Though, I'm	велике нещастя. Хоча я
+not sure why the warrior	не певен, чому дух воїна
+spirit inside wouldn't talk	в ній не захотів говорити
+to me. What's with that?	зі мною. Що з ним таке?
+since I've done these	відколи я проводив такі
+rituals. I feel thoroughly	ритуали. Я відчуваю, що геть
+drained of my spiritual energy.	виснажив свою духовну енергію.
+There's so much to do!	Стільки роботи!
+How am I going to handle	Як я впораюся з
+all of this research? Don't	усіма цими дослідженнями? Не
+panic, don't panic, just	панікуй, не панікуй, просто
+one thing at a time!	по черзі!
+Oh, I've heard about you	О, я чув про тебе
+from that antique appraiser	від того оцінювача антикваріату
+in Comodo... You're the one	в Comodo... Це ти
