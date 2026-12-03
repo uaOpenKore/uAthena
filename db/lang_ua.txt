@@ -111057,3 +111057,303 @@ Welcome to Eclage, the capital of Laphines and a gateway to Alpheim.	Ласкаво про
 I hope you enjoy your trip.	Сподіваюся, тобі сподобається подорож.
 How are you, really!	Як ся маєш, справді!
 Does he want something?	Він чогось хоче?
+It's a strange fairy!	Дивна фея!
+Mayor Jun told us	Мер Jun сказав нам,
+that you would do anything for Laphines and Eclage.	що ти зробиш усе для Laphine та Eclage.
+In order to take care of the urgent matter...	Щоб владнати нагальну справу...
+No, I refuse!	Ні, я відмовляюся!
+Although you have all the rights to say no, this is what I get...	Хоч ти й маєш повне право відмовитися, ось що я отримую...
+It's nothing more than a request for Pinguicula's pickled fruits and Luciola's honey jam,	Це лише прохання про мариновані плоди Pinguicula й медовий джем Luciola,
+which are specialties of Splendide...	фірмові смаколики Splendide...
+I know it's something personal...but Hazy Forest is such a huge obstacle...	Знаю, це особисте... але Hazy Forest — така велика перешкода...
+so I couldn't help but...	тож я не міг не...
+You said it's something urgent!!!	Ти ж казав, що це нагальна справа!!!
+I feel like I might die if I don't eat them!!!	Мені здається, я помру, якщо їх не з'їм!!!
+What's more urgent than this?!!?!?	Що може бути нагальніше?!!?!?
+You visit Splendide pretty often anyway!	Ти й так часто буваєш у Splendide!
+On your way back, just carry one under your arm, another in your hand, please~	Дорогою назад просто візьми одне під пахву, а друге в руку, будь ласка~
+I won't ask you anything like this ever again!	Я більше ніколи тебе про таке не проситиму!
+So...is that yes?	То... це «так»?
+They are sold inside the base of Splendide.	Їх продають на базі Splendide.
+You might need Splendide Coins to buy pickled fruits and honey jam.	Щоб купити мариновані плоди й медовий джем, можуть знадобитися Splendide Coins.
+You could earn those coins if you work in Splendide, so...hehe..........	Ці монети можна заробити, працюючи у Splendide, тож... хе-хе..........
+Helping out in Splendide is eventually helping Eclage, too.	Допомагаючи у Splendide, зрештою допомагаєш і Eclage.
+Oh...no. I'm not a weird Laphine.	Ой... ні. Я не дивний Laphine.
+You got me wrong. It's a misunderstanding...	Ти мене не так зрозумів. Це непорозуміння...
+They are specialties of the base of Splendide.	Це фірмові смаколики бази Splendide.
+Ohhhhh look at that!!!	О-о-о-о, погляньте лишень!!!
+Sweet pickled fruits and honey jam that is even sweeter!!!	Солодкі мариновані плоди й медовий джем, ще солодший!!!
+You saved my life.	Ти врятував мені життя.
+I don't know how I managed to live without these sweets!	Не знаю, як я досі жив без цих солодощів!
+I should judge you again.	Треба знову тебе оцінити.
+It seems like Mayor Jun has an eye for character.	Схоже, Мер Jun добре розбирається в людях.
+So he is Mayor after all...	Він таки Мер...
+Well, that's what he said.	Ну, так він сказав.
+It might be inappropriate for me to say this since I'm the one asking the favor,	Може, мені не личить це казати, бо прошу послуги я,
+but I don't understand why Mayor does this.	але не розумію, навіщо Мер так робить.
+Anyway, I'll make sure to report your story to the superior office, and you will hear from them sooner or later. 	Хай там як, я неодмінно доповім про тебе начальству, і рано чи пізно ти отримаєш від них звістку. 
+I don't want to know about what he told you.	Я не хочу знати, що він тобі сказав.
+I'm just guessing that there is some kind of conspiracy between you and Mayor Jun.	Я лише здогадуюся, що між тобою й Мером Jun якась змова.
+The honey jam and pickled fruits were so delicious.	Медовий джем і мариновані плоди були такі смачні.
+Those guys in the base must be feasting on these everyday.	Ті хлопці на базі, мабуть, щодня ласують ними.
+I've already reported about your cooperation to the superior office.	Я вже доповів начальству про твою співпрацю.
+I think I might have to see you again sooner or later.	Здається, рано чи пізно нам доведеться знову побачитися.
+As far as you know, the perception of Kardui among Laphines is somewhat favourable on the outside.	Наскільки тобі відомо, ставлення Laphine до Kardui зовні доволі прихильне.
+Leo doesn't seem to trust Kardui, who is their king.	Leo, схоже, не довіряє Kardui, їхньому королю.
+If you have a chance, you'll be able to listen to other Laphines as well.	Якщо буде нагода, зможеш послухати й інших Laphine.
+By the way, Bifrost Tower must be a generator of monsters.	До речі, Вежа Bifrost, мабуть, породжує монстрів.
+When you eliminate one, there appears another one, and this goes on and on...	Знищиш одного — з'являється інший, і так без кінця...
+It like you're sprinting only to find yourself standing at the starting line again. 	Наче біжиш щодуху лише для того, щоб знову опинитися на старті. 
+Only if your level was higher, I could have guided you to a nice route for a walk...	Якби твій рівень був вищий, я міг би показати тобі гарний маршрут для прогулянки...
+They never get exhasted.	Вони ніколи не виснажуються.
+There has been a stream of complaints regarding safety from travellers. 	Від мандрівників потоком ідуть скарги на безпеку. 
+Seriously...they're so annoying.	Серйозно... вони такі набридливі.
+I ask you to eliminate them when you patrol the area next time.	Прошу тебе знищувати їх, коли наступного разу патрулюватимеш місцевість.
+Since we bear down on them while we're on patrol,	Оскільки ми тиснемо на них під час патрулювання,
+thankfully there's less complaints from travellers.	на щастя, скарг від мандрівників менше.
+If you don't mind, let's go patrol the area again.	Якщо ти не проти, ходімо знову патрулювати.
+You've done a great job again.	Ти знову чудово впорався.
+Here, it's a reward.	Ось, винагорода.
+If you want, please return this time tomorrow.	Якщо хочеш, повертайся завтра в цей час.
+I'll make your position secure. Of course, your job is to patrol in the blooming field.	Я забезпечу тобі місце. Звісно, твоя робота — патрулювати квітуче поле.
+5 bodies of Menblatt and Fetal, each.	По 5 тіл Menblatt і Fetal.
+You know?	Знаєш?
+Honestly, isn't Menblatt pretty?	Чесно кажучи, хіба Menblatt не гарний?
+I wonder how it became that....pretty.	Цікаво, як він став таким.... гарним.
+Laphines? No, they're not Laphines.	Laphine? Ні, вони не Laphine.
+Petal? Petals are so cute, too.	Petal? Petal теж такі милі.
+I would like to have one in my Yai.	Хотів би я мати одного в своєму Yai.
+But...you saw it.	Але... ти ж бачив.
+They trample flower beds!	Вони топчуть клумби!
+That's why they're unacceptable...	Тому вони неприпустимі...
+How's everything today?	Як сьогодні справи?
+I have a work that is somewhat good and beneficial for you.	У мене є робота, досить добра й корисна для тебе.
+It's to eliminate Menblatta and Petals that appear in the blooming field.	Знищити Menblatt і Petal, що з'являються на квітучому полі.
+There have been many complaints from travellers saying that those guys bother travellers for no reason.	Від мандрівників було багато скарг, що ці типи без причини їм докучають.
+Do you want to do it?	Хочеш узятися?
+I'll go! I'll do it! I'll get rid of them!	Я піду! Я зроблю! Я їх позбудуся!
+Don't you want pickled fruits?	Хіба ти не хочеш маринованих плодів?
+Look at your fighting spirit!	Ото бойовий дух!
+Alright, let's go! But of couse! Only you will go!	Гаразд, ходімо! Але звісно! Підеш лише ти!
+Let's go punish Menblatts and Petals that bother travellers and trample flower beds!	Ходімо покараємо Menblatt і Petal, що докучають мандрівникам і топчуть клумби!
+You have to punish 5 Menblatts and 5 Petals.	Тобі треба покарати 5 Menblatt і 5 Petal.
+They will be playing all over the blooming field, in which stands Bifrost Tower in front of Eclage.	Вони бавитимуться по всьому квітучому полю, де перед Eclage стоїть Вежа Bifrost.
+You know already, right?	Ти ж уже знаєш, так?
+Ah...you don't want to?	А... ти не хочеш?
+I'll have to do it alone.	Доведеться робити самому.
+All by myself...	Зовсім самому...
+Ah..pickled fruits.	А.. мариновані плоди.
+I decided not to eat it for some time.	Я вирішив якийсь час їх не їсти.
+I ate so much that I took to my bed with a bad toothache.	Я з'їв стільки, що зліг із жахливим болем зубів.
+.........isn't it depressing.	.........хіба не гнітюче.
+You don't like the king?	Тобі не подобається король?
+No, it's not that I don't like him. I'm rather concerned...or having trouble trusting him...something like that.	Ні, не те щоб він мені не подобався. Я радше стурбований... чи мені важко йому довіряти... щось таке.
+Since he didn't do anything wrong, I don't have any reason to hate him, but..	Він нічого поганого не зробив, тож ненавидіти його нема причин, але..
+there was a precedent	був прецедент,
+and it's a pretty rare case...so I'm just concerned in many ways.	і це досить рідкісний випадок... тож я просто стурбований у багатьох сенсах.
+It should not bother a foreigner like you. 	Чужинця, як ти, це не має турбувати. 
+It's hard.	Важко.
+It really is hard.	Справді важко.
+The more I think about it, I feel like Shenime has a nasty temper.	Що більше думаю, то більше здається, що в Shenime мерзенна вдача.
+You, who appeared in this time of crisis.	Ти, що з'явився в цей час кризи.
+You, who went through Hazy Forest Maze..Are you the guidance of god? Or a blessing from god?	Ти, що пройшов Hazy Forest Maze.. Ти знак бога? Чи благословення бога?
+I guess I have no other choice.	Мабуть, у мене немає вибору.
+They say Laphines are nothing without their pride, but since I value my life over pride,	Кажуть, Laphine без гордості — ніщо, але я ціную життя більше за гордість, тож
+can I ask you a favor?	можна попросити тебе про послугу?
+It's something difficult for Laphines, but for humans, it's very easy.	Для Laphine це важко, а для людей дуже легко.
+That is, brining the news from Splendide!	А саме — принести новини зі Splendide!
+I should take care of it but...	Мені б самому цим зайнятися, але...
+my magical powers are not all that great.	моя магічна сила не така вже й велика.
+...well, you don't need to know the details!	...ну, подробиці тобі знати не треба!
+You just need to collect mails from the contact officer in Splendide.	Треба лише забрати пошту у зв'язкового офіцера у Splendide.
+There's nothing confidential, so you can do it, too.	Нічого секретного там немає, тож ти теж упораєшся.
+Bringing one mail. I'm sure it's easy for you.	Принести одну пошту. Певен, для тебе це легко.
+I'll be standing here and waiting for you to bring me that mail.	Я стоятиму тут і чекатиму, поки ти принесеш пошту.
+What? You're saying no after making me talk all this time?	Що? Ти відмовляєшся, після того як змусив мене стільки говорити?
+....Well, things happen.	....Ну, всяке буває.
+But you'll come back. So I'm not worried.	Але ти повернешся. Тож я не хвилююся.
+Hehe. I knew it.	Хе-хе. Я так і знав.
+From the moment they picked me for this job,	З тієї миті, як мене обрали для цієї роботи,
+everything is in 'the big invisible hand!!'	усе в «великій невидимій руці»!!
+It took you less than a second to say no, how clear is that.	Ти відмовився менш ніж за секунду — як ясно.
+Now, I'll erase the memory of this very moment!	Зараз я зітру спогад про цю мить!
+So that I could ask you again with a renewed mind.	Щоб попросити тебе знову з оновленим розумом.
+Ahahahah...ha...hahha..hahaa..	А-ха-ха-ха... ха... ха-ха.. ха-ха..
+Let me explain again.	Дозволь пояснити ще раз.
+This is right. This is the right box.	Саме так. Це правильна скринька.
+You've done it right.	Ти все зробив правильно.
+See, there's nothing important here.	Бачиш, тут нічого важливого.
+Most of them are just personal letters asking about each other's health. 	Здебільшого це особисті листи, де питають про здоров'я одне одного. 
+Now, I have to go and make a report on these mails. 	Тепер мені треба піти скласти звіт про цю пошту. 
+...Only if we could get that...canned food, too...we wouldn't have to suffer so much like this...	...Якби ж ми могли отримати ще й ті... консерви... нам не довелося б так страждати...
+I can make it to Mora Village.	До села Mora я можу дістатися.
+But how can I go through Hazy Forest? All alone?	Але як пройти Hazy Forest? Зовсім самому?
+...Ah.. I'm just feeling sorry for myself, so just continue on your way.	...А.. я просто жалію себе, тож іди своєю дорогою.
+To recall what the guard that just dropped by said,	Якщо згадати, що сказав вартовий, який щойно заходив,
+Mayor wants to meet you, right?	Мер хоче з тобою зустрітися, так?
+Don't you have to go?	Хіба тобі не треба йти?
+In the end, I'm not a messenger, but a mailman.	Зрештою, я не гонець, а листоноша.
+...That's right. Actually, I'm not even a mailman. Ah....	...Саме так. Насправді я навіть не листоноша. А....
+There are just too many useless letters.	Забагато марних листів.
+What's even worse is that long-distance couples send love letters and...	А найгірше, що пари на відстані надсилають любовні листи й...
+Why a messenger like me has to listen to other people's love stories?	Чому такий гонець, як я, мусить вислуховувати чужі любовні історії?
+...I thought it'd be so nice to become a soldier...	...Я думав, як добре було б стати солдатом...
+So I applied to the advanced base, but I became a messenger and eventually......	Тож я подався на передову базу, але став гонцем, і зрештою......
+...There will be those useless love letters again after some time, right?	...Згодом знову будуть ці марні любовні листи, так?
+You bring them, and I deliver them. You could say we're a couple, too. A delivery couple. 	Ти їх приносиш, а я доставляю. Можна сказати, ми теж пара. Пара доставників. 
+- From the back, Roy seems lonely. -	- Зі спини Roy здається самотнім. -
+It's about time that the mailbox was filled up.	Скринька вже мала б заповнитися.
+...I get more anxious as time goes by.	...Що довше чекаю, то більше тривожуся.
+Collect the mailbox from the contact officer	Забери поштову скриньку у зв'язкового офіцера
+in the advanced base of Splendide.	на передовій базі Splendide.
+Hmm...once again, it's filled with useless letters saying hello	Хм... знову повно марних листів із привітаннями
+and bragging about animal horns.	й хвастощами про роги тварин.
+Since you've done such a good job,	Оскільки ти так добре впорався,
+I'll be in charge of delivering mails in Eclage and	я відповідатиму за доставку пошти в Eclage, і
+...let's work together on a regular basis, please?	...давай працювати разом регулярно, будь ласка?
+Promise me that you will work with me again, please.	Пообіцяй, що знову працюватимеш зі мною, будь ласка.
+This is a little something for you.	Це тобі невеличкий подарунок.
+I'll be looking forward to seeing you!	Чекатиму на тебе!
+Um, I'm sorry,	Е-е, перепрошую,
+but could you go again?	але чи не міг би ти піти ще раз?
+to Splendide, to collect the mails...	у Splendide, по пошту...
+Go to Splendide, meet the contact officer, and collect the mailbox.	Піди у Splendide, зустрінься зі зв'язковим офіцером і забери поштову скриньку.
+Mails from Eclage are sent along with the supplies for the base,	Пошту з Eclage надсилають разом із припасами для бази,
+but they can't send us mails.	але нам пошту вони надіслати не можуть.
+It has to be done on a regular basis, so you've been a great help.	Це треба робити регулярно, тож ти дуже допоміг.
+I'll be waiting for you here.	Я чекатиму на тебе тут.
+Ek!	Ой!
+I didn't know you would say no like that...	Не знав, що ти отак відмовиш...
+You from the camp?	Ти з табору?
+Have you been to Eclage?	Ти був в Eclage?
+If you went as far as Mora, you should visit Eclage as well. 	Якщо дійшов аж до Mora, варто відвідати й Eclage. 
+It's so beautiful there.	Там так гарно.
+Mm...give that box to Roy, please.	М-м... віддай цю скриньку Roy, будь ласка.
+Roy will take care of it.	Roy подбає про неї.
+Someone from the camp?	Хтось із табору?
+You're from Eclage?	Ти з Eclage?
+Hmm? Roy? I see. I've been waiting for so long.	Хм? Roy? Зрозуміло. Я так довго чекав.
+I knew it'd be almost impossible to get here...but I was waiting just to be sure.	Я знав, що сюди майже неможливо дістатися... але чекав про всяк випадок.
+What a relief that you came on Roy's behalf!	Яке полегшення, що ти прийшов замість Roy!
+Give this box to Roy, please.	Віддай цю скриньку Roy, будь ласка.
+Well, most of them are personal letters, so it's more of a mail delivery.	Ну, здебільшого це особисті листи, тож це радше доставка пошти.
+Um, it's too hard for us to go through Hazy Forest, and the roads are blocke because of a rift...	Е-е, нам надто важко пройти Hazy Forest, а дороги перекрито через розлам...
+It's a big problem. I'm getting old because of the stress!	Це велика проблема. Я старію від стресу!
+Thank you for helping us again. 	Дякую, що знову нам допомагаєш. 
+Bring it to Roy and he will know what to do.	Принеси це Roy, і він знатиме, що робити.
+You're here to collect the mails again?	Ти знову по пошту?
+I have one mailbox that is filled up...	У мене є одна заповнена поштова скринька...
+Yes, that's what I'm for.	Так, я для цього й тут.
+No, that's not why I'm here.	Ні, я не по це прийшов.
+Here, take this.	Ось, візьми.
+Everyone in the base is so excited	Усі на базі такі раді,
+that they can send anything they want.	що можуть надсилати все, що хочуть.
+Don't dump anything on the way or throw anything,	Нічого не викидай дорогою й не кидай,
+but deliver them safely, please.	а доправ усе в цілості, будь ласка.
+Huh...really.	Ха... справді.
+That's sad.	Сумно.
+Well.. What can I say.	Ну.. що тут скажеш.
+Mails from Eclage are sent along with the supplies for the base.	Пошту з Eclage надсилають разом із припасами для бази.
+Before, it was hard to send mails from this side to that side. But thanks to you, we no longer have a problem sending mails and we're so happy.	Раніше надсилати пошту звідси туди було важко. Але завдяки тобі з цим більше немає проблем, і ми такі щасливі.
+A female Laphine and a male Laphine are talking about something.	Жінка-Laphine й чоловік-Laphine про щось розмовляють.
+But they stopped talking as soon as they saw me. 	Але, побачивши мене, вони одразу замовкли. 
+I think I've interrupted the conversation.	Здається, я перервав розмову.
+Ahhhh I didn't say anything. I didn't...	А-а-а, я нічого не казала. Не казала...
+It's true that I'm one of the most talkative Laphines in town, but I don't tell everything down to the last detail.	Правда, я одна з найбалакучіших Laphine у місті, але не розповідаю все до найменшої подробиці.
+So, you'd better not try to find out something from me, outsider!	Тож краще не намагайся щось у мене випитати, чужинцю!
+You shouldn't get involved in the matters of other races.	Не варто втручатися в справи інших рас.
+Especially when it's something like family affairs.	Особливо коли це щось на кшталт сімейних справ.
+You're visiting Eclage?	Ти в гостях в Eclage?
+I hope you have a good time here.	Сподіваюся, тобі тут сподобається.
+Honestly, aren't you concerned?	Чесно, хіба ти не хвилюєшся?
+It's been a good while, but	Минуло чимало часу, але
+you can't say it will never happen again.	не можна сказати, що це ніколи не повториться.
+It's true that it goes against common sense.	Правда, це суперечить здоровому глузду.
+But isn't it okay as long as he doesn't tyrannize like Seneth did?	Але хіба не гаразд, якщо він не тиранить, як Seneth?
+That's what I'm concerned about.	Саме це мене й хвилює.
+No one can be sure that he won't do the same.	Ніхто не може бути певен, що він не вчинить так само.
+To be honest, I never experienced it myself. But just listening about the times when Seneth was Mayor is more than enough.	Чесно кажучи, я сама цього не застала. Але й самих розповідей про часи, коли Мером був Seneth, більш ніж досить.
+I'm glad I wasn't there during that time.	Я рада, що мене тоді не було.
+Don't you think Mayor...has to be perfect?	Хіба ти не думаєш, що Мер... має бути досконалим?
+Well, but there's no guarantee that the new Mayor will do the same?	Ну, але немає гарантії, що новий Мер зробить те саме?
+You think having a new Mayor is a good thing, too.	Ти теж думаєш, що новий Мер — це добре.
+That's true. But why does it have to be 'him'....	Це правда. Але чому це має бути саме «він»....
+If it wasn't for that, I wouldn't be concerned like this...	Якби не це, я б так не хвилювалася...
+That foreigner can hear you.	Той чужинець тебе чує.
+Actually, I've already heard you. Could you tell me more about it?	Насправді я вже вас почув. Можете розповісти більше?
+What was it about?	Про що це було?
+No, I don't think we should.	Ні, гадаю, не варто.
+It's about us Laphines, so...	Це про нас, Laphine, тож...
+A foreigner like you doesn't need to know.	Чужинцеві, як ти, знати не треба.
+Stop eavesdropping and mind your own business.	Годі підслуховувати, займайся своїми справами.
+Mayor and tyrant? And what's Seneth?	Мер і тиран? А що таке Seneth?
+Anyway, they seem to be worried about Kardui, the current Mayor.	Хай там як, схоже, вони хвилюються за Kardui, нинішнього Мера.
+A story about a tyrant..should I listen to what other Laphines have to say?	Історія про тирана.. може, послухати, що кажуть інші Laphine?
+Two Laphines from the upper class are talking about something.	Двоє Laphine із вищого стану про щось розмовляють.
+One of them seems to be working and very annoyed. 	Один із них, схоже, працює й дуже роздратований. 
+As if they were aware of my stare, they waved me away with a show of irritation.	Ніби помітивши мій погляд, вони роздратовано відмахнулися від мене.
+It's not appropriate for a foreigner to pay too much attention to our domestic affairs.	Чужинцеві не личить надто цікавитися нашими внутрішніми справами.
+I don't understand why there is a series of bad events in town...	Не розумію, чому в місті одна за одною стаються погані події...
+Mayor was disconnected from Yggdrasil,	Мера відрізало від Yggdrasil,
+he became obsolete because of that,	через це він застарів,
+and there's the rift, too.	а ще й розлам.
+I heard the rift is created by the king of demons, and Saphas are in trouble because of that.	Я чув, що розлам створив король демонів, і через це в Sapha біда.
+What's more, the new Mayor is...kind of...	До того ж новий Мер... як би це...
+Could this be the sign of the end of the world?	Невже це знак кінця світу?
+Didn't we have something like this before?	Хіба в нас не було такого раніше?
+...I'm working. Don't bother me.	...Я працюю. Не заважай.
+My head aches when I think about the rift. There is a big snag in sending supplies to Splendide because of that.	Голова болить, коли думаю про розлам. Через нього постачання припасів у Splendide страшенно буксує.
+Ah, come to think of it, you know humans that came through Hazy Forest.	А, якщо подумати, ти ж знаєш людей, що прийшли через Hazy Forest.
+I don't know what is on Mayor's mind, but he invites them and gives them works.	Не знаю, що в Мера на думці, але він запрошує їх і дає їм роботу.
+The current Mayor is exceptionally young,	Нинішній Мер надзвичайно молодий,
+and 'that'...	і «те»...
+and he tries to meet foreigners...	і він намагається зустрічатися з чужинцями...
+Why is he like that?	Чому він такий?
+You mean a foreigner like the guy over there who's been listening to us?	Ти про чужинця, як он той тип, що нас підслуховує?
+Mayor meets him pretty often nowadays.	Останнім часом Мер досить часто з ним зустрічається.
+Ekk?!	Ой?!
+Since when were you here?!	Відколи ти тут?!
+Don't sneak up like that. You're not supposed to be here.	Не підкрадайся так. Тобі тут не можна бути.
+What is 'that?'	Що таке «те»?
+It's none of your business.	Не твоя справа.
+It's just a small talk between just two of us, so don't think about it.	Це просто балачка між нами двома, тож не зважай.
+Now, all visitors should leave the room.	Тепер усі відвідувачі мають покинути кімнату.
+What is 'that' Laphines are talking about? It seems to be related to Kardui.	Що таке «те», про яке говорять Laphine? Схоже, це пов'язано з Kardui.
+I would like to listen more, but I have to go. Should I listen to what other Laphines have to say?	Хотілося б послухати ще, але мені час іти. Може, послухати, що кажуть інші Laphine?
+Do you have questions about our king?	У тебе є питання про нашого короля?
+However, the king of humans and our Mayor are incomparably different.	Однак король людей і наш Мер незрівнянно різні.
+Don't apply the same concept when thinking about our Mayor.	Не застосовуй те саме поняття, думаючи про нашого Мера.
+I hope you don't show curiosity anymore.	Сподіваюся, ти більше не виявлятимеш цікавості.
+This is the office area designated for official business.	Це службова зона для офіційних справ.
+If you climbed all the way here out of curiosity, you'd better start going down now.	Якщо ти піднявся аж сюди з цікавості, краще починай спускатися.
+Professor has been under the weather nowadays.	Професорові останнім часом нездужається.
+What are you staring at, traveller?	На що ти витріщаєшся, мандрівнику?
+The Laphine standing in front of you is tall and dark-skinned, and he has small wings.	Laphine перед тобою високий і смаглявий, із маленькими крилами.
+He seems to be a mix of Dona, the upper class Laphines, and Papang, the lower class Laphine.	Схоже, він суміш Dona, Laphine вищого стану, і Papang, Laphine нижчого стану.
+Moreover...	До того ж...
+He looks the same!!	Він точнісінько такий самий!!
+You, Laphine?	Ти, Laphine?
+Why do you look exactly the same as Kardui?	Чому ти точнісінько схожий на Kardui?
+Is your job saying random things?	Твоя робота — казати що попало?
+or is it commenting on my looks?	чи коментувати мою зовнішність?
+Who on earth are you?	Хто ти в біса такий?
+Did Kar send you?	Тебе прислав Kar?
+I need to meet Kardui's brother.	Мені треба зустрітися з братом Kardui.
+......I guess Kar didn't tell you about me.	......Мабуть, Kar не розповів тобі про мене.
+You didn't even ask the name of his brother and just came?	Ти навіть не спитав імені його брата й просто прийшов?
+I'm Hisie, Kar's older brother.	Я Hisie, старший брат Kar.
+The reason why we look alike is because we're twins.	Ми схожі, бо ми близнюки.
+You're here to bring me that letter in your hand, right?	Ти прийшов принести мені того листа, що в тебе в руці, так?
+Maybe this is what he meant when he told me that I might have a guest over soon.	Мабуть, це він мав на увазі, коли казав, що до мене скоро може прийти гість.
+I'll read the letter. Just wait over there.	Я прочитаю листа. Зачекай он там.
+It will only take a few minutes. 	Це забере лише кілька хвилин. 
+Not yet, I'm still reading.	Ще ні, я досі читаю.
+Just a minute.	Хвилинку.
+I'm sorry for making you wait.	Вибач, що змусив чекати.
+I read the letter.	Я прочитав листа.
+He said he wanted to introduce his friend, and I guess it's you.	Він написав, що хоче познайомити мене зі своїм другом, і, мабуть, це ти.
+He probably wanted to surprise me.	Він, мабуть, хотів мене здивувати.
+He hasn't changed a bit.	Він анітрохи не змінився.
+I look pretty unique because, as you already know, I'm half Dona and half Papang.	Я маю досить незвичний вигляд, бо, як ти вже знаєш, я наполовину Dona, наполовину Papang.
+It's a long story, but I think you should know.	Це довга історія, але, гадаю, тобі варто знати.
+There was one more thing Kar mentioned in the letter besides introducing you.	Крім знайомства з тобою, Kar у листі згадав ще одне.

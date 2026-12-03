@@ -111057,3 +111057,303 @@ Welcome to Eclage, the capital of Laphines and a gateway to Alpheim.	Добро пожал
 I hope you enjoy your trip.	Надеюсь, тебе понравится путешествие.
 How are you, really!	Как поживаешь, правда!
 Does he want something?	Он чего-то хочет?
+It's a strange fairy!	Странная фея!
+Mayor Jun told us	Мэр Jun сказал нам,
+that you would do anything for Laphines and Eclage.	что ты сделаешь всё для Laphine и Eclage.
+In order to take care of the urgent matter...	Чтобы уладить срочное дело...
+No, I refuse!	Нет, я отказываюсь!
+Although you have all the rights to say no, this is what I get...	Хоть ты и имеешь полное право отказаться, вот что я получаю...
+It's nothing more than a request for Pinguicula's pickled fruits and Luciola's honey jam,	Это лишь просьба о маринованных плодах Pinguicula и медовом джеме Luciola,
+which are specialties of Splendide...	фирменных лакомствах Splendide...
+I know it's something personal...but Hazy Forest is such a huge obstacle...	Знаю, это личное... но Hazy Forest — такое большое препятствие...
+so I couldn't help but...	так что я не мог не...
+You said it's something urgent!!!	Ты же говорил, что это срочное дело!!!
+I feel like I might die if I don't eat them!!!	Мне кажется, я умру, если их не съем!!!
+What's more urgent than this?!!?!?	Что может быть срочнее?!!?!?
+You visit Splendide pretty often anyway!	Ты и так часто бываешь в Splendide!
+On your way back, just carry one under your arm, another in your hand, please~	По дороге назад просто возьми одно под мышку, а другое в руку, пожалуйста~
+I won't ask you anything like this ever again!	Я больше никогда не буду тебя о таком просить!
+So...is that yes?	Так... это «да»?
+They are sold inside the base of Splendide.	Их продают на базе Splendide.
+You might need Splendide Coins to buy pickled fruits and honey jam.	Чтобы купить маринованные плоды и медовый джем, могут понадобиться Splendide Coins.
+You could earn those coins if you work in Splendide, so...hehe..........	Эти монеты можно заработать, работая в Splendide, так что... хе-хе..........
+Helping out in Splendide is eventually helping Eclage, too.	Помогая в Splendide, в итоге помогаешь и Eclage.
+Oh...no. I'm not a weird Laphine.	Ой... нет. Я не странный Laphine.
+You got me wrong. It's a misunderstanding...	Ты меня не так понял. Это недоразумение...
+They are specialties of the base of Splendide.	Это фирменные лакомства базы Splendide.
+Ohhhhh look at that!!!	О-о-о-о, вы только посмотрите!!!
+Sweet pickled fruits and honey jam that is even sweeter!!!	Сладкие маринованные плоды и медовый джем, ещё слаще!!!
+You saved my life.	Ты спас мне жизнь.
+I don't know how I managed to live without these sweets!	Не знаю, как я до сих пор жил без этих сладостей!
+I should judge you again.	Нужно снова тебя оценить.
+It seems like Mayor Jun has an eye for character.	Похоже, Мэр Jun хорошо разбирается в людях.
+So he is Mayor after all...	Он всё-таки Мэр...
+Well, that's what he said.	Ну, так он сказал.
+It might be inappropriate for me to say this since I'm the one asking the favor,	Может, мне не подобает это говорить, ведь прошу об услуге я,
+but I don't understand why Mayor does this.	но не понимаю, зачем Мэр так делает.
+Anyway, I'll make sure to report your story to the superior office, and you will hear from them sooner or later. 	Как бы там ни было, я непременно доложу о тебе начальству, и рано или поздно ты получишь от них весть.
+I don't want to know about what he told you.	Я не хочу знать, что он тебе сказал.
+I'm just guessing that there is some kind of conspiracy between you and Mayor Jun.	Я лишь догадываюсь, что между тобой и Мэром Jun какой-то сговор.
+The honey jam and pickled fruits were so delicious.	Медовый джем и маринованные плоды были такие вкусные.
+Those guys in the base must be feasting on these everyday.	Те ребята на базе, наверное, каждый день лакомятся ими.
+I've already reported about your cooperation to the superior office.	Я уже доложил начальству о твоём сотрудничестве.
+I think I might have to see you again sooner or later.	Кажется, рано или поздно нам придётся снова увидеться.
+As far as you know, the perception of Kardui among Laphines is somewhat favourable on the outside.	Насколько тебе известно, отношение Laphine к Kardui внешне довольно благосклонное.
+Leo doesn't seem to trust Kardui, who is their king.	Leo, похоже, не доверяет Kardui, их королю.
+If you have a chance, you'll be able to listen to other Laphines as well.	Если будет возможность, сможешь послушать и других Laphine.
+By the way, Bifrost Tower must be a generator of monsters.	Кстати, Башня Bifrost, наверное, порождает монстров.
+When you eliminate one, there appears another one, and this goes on and on...	Уничтожишь одного — появляется другой, и так без конца...
+It like you're sprinting only to find yourself standing at the starting line again. 	Словно бежишь изо всех сил только для того, чтобы снова оказаться на старте.
+Only if your level was higher, I could have guided you to a nice route for a walk...	Если бы твой уровень был выше, я мог бы показать тебе хороший маршрут для прогулки...
+They never get exhasted.	Они никогда не истощаются.
+There has been a stream of complaints regarding safety from travellers. 	От странников потоком идут жалобы на безопасность.
+Seriously...they're so annoying.	Серьёзно... они такие надоедливые.
+I ask you to eliminate them when you patrol the area next time.	Прошу тебя уничтожать их, когда в следующий раз будешь патрулировать местность.
+Since we bear down on them while we're on patrol,	Поскольку мы давим на них во время патрулирования,
+thankfully there's less complaints from travellers.	к счастью, жалоб от странников меньше.
+If you don't mind, let's go patrol the area again.	Если ты не против, пойдём снова патрулировать.
+You've done a great job again.	Ты снова отлично справился.
+Here, it's a reward.	Вот, награда.
+If you want, please return this time tomorrow.	Если хочешь, возвращайся завтра в это время.
+I'll make your position secure. Of course, your job is to patrol in the blooming field.	Я обеспечу тебе место. Конечно, твоя работа — патрулировать цветущее поле.
+5 bodies of Menblatt and Fetal, each.	По 5 тел Menblatt и Fetal.
+You know?	Знаешь?
+Honestly, isn't Menblatt pretty?	Честно говоря, разве Menblatt не красивый?
+I wonder how it became that....pretty.	Интересно, как он стал таким.... красивым.
+Laphines? No, they're not Laphines.	Laphine? Нет, они не Laphine.
+Petal? Petals are so cute, too.	Petal? Petal тоже такие милые.
+I would like to have one in my Yai.	Хотел бы я иметь одного в своём Yai.
+But...you saw it.	Но... ты же видел.
+They trample flower beds!	Они топчут клумбы!
+That's why they're unacceptable...	Поэтому они недопустимы...
+How's everything today?	Как сегодня дела?
+I have a work that is somewhat good and beneficial for you.	У меня есть работа, довольно хорошая и полезная для тебя.
+It's to eliminate Menblatta and Petals that appear in the blooming field.	Уничтожить Menblatt и Petal, появляющихся на цветущем поле.
+There have been many complaints from travellers saying that those guys bother travellers for no reason.	От странников было много жалоб, что эти типы без причины им докучают.
+Do you want to do it?	Хочешь взяться?
+I'll go! I'll do it! I'll get rid of them!	Я пойду! Я сделаю! Я от них избавлюсь!
+Don't you want pickled fruits?	Разве ты не хочешь маринованных плодов?
+Look at your fighting spirit!	Вот это боевой дух!
+Alright, let's go! But of couse! Only you will go!	Ладно, пойдём! Но конечно! Пойдёшь только ты!
+Let's go punish Menblatts and Petals that bother travellers and trample flower beds!	Пойдём накажем Menblatt и Petal, которые докучают странникам и топчут клумбы!
+You have to punish 5 Menblatts and 5 Petals.	Тебе нужно наказать 5 Menblatt и 5 Petal.
+They will be playing all over the blooming field, in which stands Bifrost Tower in front of Eclage.	Они будут резвиться по всему цветущему полю, где перед Eclage стоит Башня Bifrost.
+You know already, right?	Ты же уже знаешь, да?
+Ah...you don't want to?	А... ты не хочешь?
+I'll have to do it alone.	Придётся делать самому.
+All by myself...	Совсем одному...
+Ah..pickled fruits.	А.. маринованные плоды.
+I decided not to eat it for some time.	Я решил какое-то время их не есть.
+I ate so much that I took to my bed with a bad toothache.	Я съел столько, что слёг с ужасной зубной болью.
+.........isn't it depressing.	.........разве не удручает.
+You don't like the king?	Тебе не нравится король?
+No, it's not that I don't like him. I'm rather concerned...or having trouble trusting him...something like that.	Нет, не то чтобы он мне не нравился. Я скорее обеспокоен... или мне трудно ему доверять... что-то такое.
+Since he didn't do anything wrong, I don't have any reason to hate him, but..	Он ничего плохого не сделал, так что ненавидеть его нет причин, но..
+there was a precedent	был прецедент,
+and it's a pretty rare case...so I'm just concerned in many ways.	и это довольно редкий случай... так что я просто обеспокоен во многих смыслах.
+It should not bother a foreigner like you. 	Чужака, как ты, это не должно беспокоить.
+It's hard.	Тяжело.
+It really is hard.	Правда тяжело.
+The more I think about it, I feel like Shenime has a nasty temper.	Чем больше думаю, тем больше кажется, что у Shenime мерзкий нрав.
+You, who appeared in this time of crisis.	Ты, кто появился в это время кризиса.
+You, who went through Hazy Forest Maze..Are you the guidance of god? Or a blessing from god?	Ты, кто прошёл Hazy Forest Maze.. Ты знак бога? Или благословение бога?
+I guess I have no other choice.	Наверное, у меня нет выбора.
+They say Laphines are nothing without their pride, but since I value my life over pride,	Говорят, Laphine без гордости — ничто, но я ценю жизнь больше гордости, так что
+can I ask you a favor?	можно попросить тебя об услуге?
+It's something difficult for Laphines, but for humans, it's very easy.	Для Laphine это трудно, а для людей очень легко.
+That is, brining the news from Splendide!	А именно — принести новости из Splendide!
+I should take care of it but...	Мне бы самому этим заняться, но...
+my magical powers are not all that great.	моя магическая сила не так уж велика.
+...well, you don't need to know the details!	...ну, подробности тебе знать не нужно!
+You just need to collect mails from the contact officer in Splendide.	Нужно лишь забрать почту у офицера связи в Splendide.
+There's nothing confidential, so you can do it, too.	Ничего секретного там нет, так что ты тоже справишься.
+Bringing one mail. I'm sure it's easy for you.	Принести одну почту. Уверен, для тебя это легко.
+I'll be standing here and waiting for you to bring me that mail.	Я буду стоять здесь и ждать, пока ты принесёшь почту.
+What? You're saying no after making me talk all this time?	Что? Ты отказываешься, после того как заставил меня столько говорить?
+....Well, things happen.	....Ну, всякое бывает.
+But you'll come back. So I'm not worried.	Но ты вернёшься. Так что я не волнуюсь.
+Hehe. I knew it.	Хе-хе. Я так и знал.
+From the moment they picked me for this job,	С того момента, как меня выбрали для этой работы,
+everything is in 'the big invisible hand!!'	всё в «большой невидимой руке»!!
+It took you less than a second to say no, how clear is that.	Ты отказался меньше чем за секунду — как ясно.
+Now, I'll erase the memory of this very moment!	Сейчас я сотру воспоминание об этом моменте!
+So that I could ask you again with a renewed mind.	Чтобы попросить тебя снова с обновлённым разумом.
+Ahahahah...ha...hahha..hahaa..	А-ха-ха-ха... ха... ха-ха.. ха-ха..
+Let me explain again.	Позволь объяснить ещё раз.
+This is right. This is the right box.	Именно так. Это правильный ящик.
+You've done it right.	Ты всё сделал правильно.
+See, there's nothing important here.	Видишь, здесь ничего важного.
+Most of them are just personal letters asking about each other's health. 	В основном это личные письма, где спрашивают о здоровье друг друга.
+Now, I have to go and make a report on these mails. 	Теперь мне нужно пойти составить отчёт об этой почте.
+...Only if we could get that...canned food, too...we wouldn't have to suffer so much like this...	...Если бы мы могли получить ещё и те... консервы... нам не пришлось бы так страдать...
+I can make it to Mora Village.	До деревни Mora я могу добраться.
+But how can I go through Hazy Forest? All alone?	Но как пройти Hazy Forest? Совсем одному?
+...Ah.. I'm just feeling sorry for myself, so just continue on your way.	...А.. я просто жалею себя, так что иди своей дорогой.
+To recall what the guard that just dropped by said,	Если вспомнить, что сказал стражник, который только что заходил,
+Mayor wants to meet you, right?	Мэр хочет с тобой встретиться, да?
+Don't you have to go?	Разве тебе не нужно идти?
+In the end, I'm not a messenger, but a mailman.	В итоге я не гонец, а почтальон.
+...That's right. Actually, I'm not even a mailman. Ah....	...Именно так. На самом деле я даже не почтальон. А....
+There are just too many useless letters.	Слишком много бесполезных писем.
+What's even worse is that long-distance couples send love letters and...	А хуже всего, что пары на расстоянии присылают любовные письма и...
+Why a messenger like me has to listen to other people's love stories?	Почему такой гонец, как я, должен выслушивать чужие любовные истории?
+...I thought it'd be so nice to become a soldier...	...Я думал, как хорошо было бы стать солдатом...
+So I applied to the advanced base, but I became a messenger and eventually......	Так что я подался на передовую базу, но стал гонцом, и в итоге......
+...There will be those useless love letters again after some time, right?	...Потом снова будут эти бесполезные любовные письма, да?
+You bring them, and I deliver them. You could say we're a couple, too. A delivery couple. 	Ты их приносишь, а я доставляю. Можно сказать, мы тоже пара. Пара доставщиков.
+- From the back, Roy seems lonely. -	- Со спины Roy кажется одиноким. -
+It's about time that the mailbox was filled up.	Ящик уже должен был заполниться.
+...I get more anxious as time goes by.	...Чем дольше жду, тем больше тревожусь.
+Collect the mailbox from the contact officer	Забери почтовый ящик у офицера связи
+in the advanced base of Splendide.	на передовой базе Splendide.
+Hmm...once again, it's filled with useless letters saying hello	Хм... снова полно бесполезных писем с приветствиями
+and bragging about animal horns.	и хвастовством о рогах животных.
+Since you've done such a good job,	Поскольку ты так хорошо справился,
+I'll be in charge of delivering mails in Eclage and	я буду отвечать за доставку почты в Eclage, и
+...let's work together on a regular basis, please?	...давай работать вместе регулярно, пожалуйста?
+Promise me that you will work with me again, please.	Пообещай, что снова будешь работать со мной, пожалуйста.
+This is a little something for you.	Это тебе небольшой подарок.
+I'll be looking forward to seeing you!	Буду тебя ждать!
+Um, I'm sorry,	Э-э, извини,
+but could you go again?	но не мог бы ты сходить ещё раз?
+to Splendide, to collect the mails...	в Splendide, за почтой...
+Go to Splendide, meet the contact officer, and collect the mailbox.	Сходи в Splendide, встреться с офицером связи и забери почтовый ящик.
+Mails from Eclage are sent along with the supplies for the base,	Почту из Eclage отправляют вместе с припасами для базы,
+but they can't send us mails.	но нам почту они отправить не могут.
+It has to be done on a regular basis, so you've been a great help.	Это нужно делать регулярно, так что ты очень помог.
+I'll be waiting for you here.	Я буду ждать тебя здесь.
+Ek!	Ой!
+I didn't know you would say no like that...	Не знал, что ты вот так откажешь...
+You from the camp?	Ты из лагеря?
+Have you been to Eclage?	Ты был в Eclage?
+If you went as far as Mora, you should visit Eclage as well. 	Если дошёл аж до Mora, стоит посетить и Eclage.
+It's so beautiful there.	Там так красиво.
+Mm...give that box to Roy, please.	М-м... отдай этот ящик Roy, пожалуйста.
+Roy will take care of it.	Roy о нём позаботится.
+Someone from the camp?	Кто-то из лагеря?
+You're from Eclage?	Ты из Eclage?
+Hmm? Roy? I see. I've been waiting for so long.	Хм? Roy? Понятно. Я так долго ждал.
+I knew it'd be almost impossible to get here...but I was waiting just to be sure.	Я знал, что сюда почти невозможно добраться... но ждал на всякий случай.
+What a relief that you came on Roy's behalf!	Какое облегчение, что ты пришёл вместо Roy!
+Give this box to Roy, please.	Отдай этот ящик Roy, пожалуйста.
+Well, most of them are personal letters, so it's more of a mail delivery.	Ну, в основном это личные письма, так что это скорее доставка почты.
+Um, it's too hard for us to go through Hazy Forest, and the roads are blocke because of a rift...	Э-э, нам слишком трудно пройти Hazy Forest, а дороги перекрыты из-за разлома...
+It's a big problem. I'm getting old because of the stress!	Это большая проблема. Я старею от стресса!
+Thank you for helping us again. 	Спасибо, что снова нам помогаешь.
+Bring it to Roy and he will know what to do.	Принеси это Roy, и он будет знать, что делать.
+You're here to collect the mails again?	Ты снова за почтой?
+I have one mailbox that is filled up...	У меня есть один заполненный почтовый ящик...
+Yes, that's what I'm for.	Да, я для этого и здесь.
+No, that's not why I'm here.	Нет, я не за этим пришёл.
+Here, take this.	Вот, возьми.
+Everyone in the base is so excited	Все на базе так рады,
+that they can send anything they want.	что могут отправлять всё, что хотят.
+Don't dump anything on the way or throw anything,	Ничего не выбрасывай по дороге и не бросай,
+but deliver them safely, please.	а доставь всё в целости, пожалуйста.
+Huh...really.	Ха... правда.
+That's sad.	Грустно.
+Well.. What can I say.	Ну.. что тут скажешь.
+Mails from Eclage are sent along with the supplies for the base.	Почту из Eclage отправляют вместе с припасами для базы.
+Before, it was hard to send mails from this side to that side. But thanks to you, we no longer have a problem sending mails and we're so happy.	Раньше отправлять почту отсюда туда было трудно. Но благодаря тебе с этим больше нет проблем, и мы так счастливы.
+A female Laphine and a male Laphine are talking about something.	Женщина-Laphine и мужчина-Laphine о чём-то разговаривают.
+But they stopped talking as soon as they saw me. 	Но, увидев меня, они сразу замолчали.
+I think I've interrupted the conversation.	Кажется, я прервал разговор.
+Ahhhh I didn't say anything. I didn't...	А-а-а, я ничего не говорила. Не говорила...
+It's true that I'm one of the most talkative Laphines in town, but I don't tell everything down to the last detail.	Правда, я одна из самых болтливых Laphine в городе, но не рассказываю всё до мельчайших подробностей.
+So, you'd better not try to find out something from me, outsider!	Так что лучше не пытайся что-то у меня выведать, чужак!
+You shouldn't get involved in the matters of other races.	Не стоит вмешиваться в дела других рас.
+Especially when it's something like family affairs.	Особенно когда это что-то вроде семейных дел.
+You're visiting Eclage?	Ты в гостях в Eclage?
+I hope you have a good time here.	Надеюсь, тебе здесь понравится.
+Honestly, aren't you concerned?	Честно, разве ты не волнуешься?
+It's been a good while, but	Прошло немало времени, но
+you can't say it will never happen again.	нельзя сказать, что это никогда не повторится.
+It's true that it goes against common sense.	Правда, это противоречит здравому смыслу.
+But isn't it okay as long as he doesn't tyrannize like Seneth did?	Но разве не ладно, если он не тиранит, как Seneth?
+That's what I'm concerned about.	Именно это меня и волнует.
+No one can be sure that he won't do the same.	Никто не может быть уверен, что он не поступит так же.
+To be honest, I never experienced it myself. But just listening about the times when Seneth was Mayor is more than enough.	Честно говоря, я сама этого не застала. Но и одних рассказов о временах, когда Мэром был Seneth, более чем достаточно.
+I'm glad I wasn't there during that time.	Я рада, что меня тогда не было.
+Don't you think Mayor...has to be perfect?	Разве ты не думаешь, что Мэр... должен быть совершенным?
+Well, but there's no guarantee that the new Mayor will do the same?	Ну, но нет гарантии, что новый Мэр сделает то же самое?
+You think having a new Mayor is a good thing, too.	Ты тоже думаешь, что новый Мэр — это хорошо.
+That's true. But why does it have to be 'him'....	Это правда. Но почему это должен быть именно «он»....
+If it wasn't for that, I wouldn't be concerned like this...	Если бы не это, я бы так не волновалась...
+That foreigner can hear you.	Тот чужак тебя слышит.
+Actually, I've already heard you. Could you tell me more about it?	На самом деле я уже вас услышал. Можете рассказать больше?
+What was it about?	О чём это было?
+No, I don't think we should.	Нет, думаю, не стоит.
+It's about us Laphines, so...	Это о нас, Laphine, так что...
+A foreigner like you doesn't need to know.	Чужаку, как ты, знать не нужно.
+Stop eavesdropping and mind your own business.	Хватит подслушивать, занимайся своими делами.
+Mayor and tyrant? And what's Seneth?	Мэр и тиран? А что такое Seneth?
+Anyway, they seem to be worried about Kardui, the current Mayor.	Как бы там ни было, похоже, они волнуются за Kardui, нынешнего Мэра.
+A story about a tyrant..should I listen to what other Laphines have to say?	История о тиране.. может, послушать, что говорят другие Laphine?
+Two Laphines from the upper class are talking about something.	Двое Laphine из высшего сословия о чём-то разговаривают.
+One of them seems to be working and very annoyed. 	Один из них, похоже, работает и очень раздражён.
+As if they were aware of my stare, they waved me away with a show of irritation.	Будто заметив мой взгляд, они раздражённо отмахнулись от меня.
+It's not appropriate for a foreigner to pay too much attention to our domestic affairs.	Чужаку не подобает слишком интересоваться нашими внутренними делами.
+I don't understand why there is a series of bad events in town...	Не понимаю, почему в городе одно за другим случаются плохие события...
+Mayor was disconnected from Yggdrasil,	Мэра отрезало от Yggdrasil,
+he became obsolete because of that,	из-за этого он устарел,
+and there's the rift, too.	а ещё и разлом.
+I heard the rift is created by the king of demons, and Saphas are in trouble because of that.	Я слышал, что разлом создал король демонов, и из-за этого у Sapha беда.
+What's more, the new Mayor is...kind of...	К тому же новый Мэр... как бы это...
+Could this be the sign of the end of the world?	Неужели это знак конца света?
+Didn't we have something like this before?	Разве у нас не было такого раньше?
+...I'm working. Don't bother me.	...Я работаю. Не мешай.
+My head aches when I think about the rift. There is a big snag in sending supplies to Splendide because of that.	Голова болит, когда думаю о разломе. Из-за него снабжение припасами в Splendide ужасно буксует.
+Ah, come to think of it, you know humans that came through Hazy Forest.	А, если подумать, ты же знаешь людей, которые пришли через Hazy Forest.
+I don't know what is on Mayor's mind, but he invites them and gives them works.	Не знаю, что у Мэра на уме, но он приглашает их и даёт им работу.
+The current Mayor is exceptionally young,	Нынешний Мэр необычайно молод,
+and 'that'...	и «то»...
+and he tries to meet foreigners...	и он пытается встречаться с чужаками...
+Why is he like that?	Почему он такой?
+You mean a foreigner like the guy over there who's been listening to us?	Ты о чужаке, как вон тот тип, который нас подслушивает?
+Mayor meets him pretty often nowadays.	В последнее время Мэр довольно часто с ним встречается.
+Ekk?!	Ой?!
+Since when were you here?!	С каких пор ты здесь?!
+Don't sneak up like that. You're not supposed to be here.	Не подкрадывайся так. Тебе здесь нельзя быть.
+What is 'that?'	Что такое «то»?
+It's none of your business.	Не твоё дело.
+It's just a small talk between just two of us, so don't think about it.	Это просто болтовня между нами двоими, так что не обращай внимания.
+Now, all visitors should leave the room.	Теперь все посетители должны покинуть комнату.
+What is 'that' Laphines are talking about? It seems to be related to Kardui.	Что такое «то», о котором говорят Laphine? Похоже, это связано с Kardui.
+I would like to listen more, but I have to go. Should I listen to what other Laphines have to say?	Хотелось бы послушать ещё, но мне пора идти. Может, послушать, что говорят другие Laphine?
+Do you have questions about our king?	У тебя есть вопросы о нашем короле?
+However, the king of humans and our Mayor are incomparably different.	Однако король людей и наш Мэр несравнимо разные.
+Don't apply the same concept when thinking about our Mayor.	Не применяй то же понятие, думая о нашем Мэре.
+I hope you don't show curiosity anymore.	Надеюсь, ты больше не будешь проявлять любопытство.
+This is the office area designated for official business.	Это служебная зона для официальных дел.
+If you climbed all the way here out of curiosity, you'd better start going down now.	Если ты поднялся аж сюда из любопытства, лучше начинай спускаться.
+Professor has been under the weather nowadays.	Профессору в последнее время нездоровится.
+What are you staring at, traveller?	На что ты уставился, странник?
+The Laphine standing in front of you is tall and dark-skinned, and he has small wings.	Laphine перед тобой высокий и смуглый, с маленькими крыльями.
+He seems to be a mix of Dona, the upper class Laphines, and Papang, the lower class Laphine.	Похоже, он смесь Dona, Laphine высшего сословия, и Papang, Laphine низшего сословия.
+Moreover...	К тому же...
+He looks the same!!	Он точь-в-точь такой же!!
+You, Laphine?	Ты, Laphine?
+Why do you look exactly the same as Kardui?	Почему ты точь-в-точь похож на Kardui?
+Is your job saying random things?	Твоя работа — говорить что попало?
+or is it commenting on my looks?	или комментировать мою внешность?
+Who on earth are you?	Кто ты, чёрт возьми, такой?
+Did Kar send you?	Тебя прислал Kar?
+I need to meet Kardui's brother.	Мне нужно встретиться с братом Kardui.
+......I guess Kar didn't tell you about me.	......Видимо, Kar не рассказал тебе обо мне.
+You didn't even ask the name of his brother and just came?	Ты даже не спросил имени его брата и просто пришёл?
+I'm Hisie, Kar's older brother.	Я Hisie, старший брат Kar.
+The reason why we look alike is because we're twins.	Мы похожи, потому что мы близнецы.
+You're here to bring me that letter in your hand, right?	Ты пришёл принести мне то письмо, что у тебя в руке, да?
+Maybe this is what he meant when he told me that I might have a guest over soon.	Наверное, это он имел в виду, когда говорил, что ко мне скоро может прийти гость.
+I'll read the letter. Just wait over there.	Я прочитаю письмо. Подожди вон там.
+It will only take a few minutes. 	Это займёт лишь несколько минут.
+Not yet, I'm still reading.	Ещё нет, я всё ещё читаю.
+Just a minute.	Минутку.
+I'm sorry for making you wait.	Извини, что заставил ждать.
+I read the letter.	Я прочитал письмо.
+He said he wanted to introduce his friend, and I guess it's you.	Он написал, что хочет познакомить меня со своим другом, и, наверное, это ты.
+He probably wanted to surprise me.	Он, наверное, хотел меня удивить.
+He hasn't changed a bit.	Он ничуть не изменился.
+I look pretty unique because, as you already know, I'm half Dona and half Papang.	Я выгляжу довольно необычно, потому что, как ты уже знаешь, я наполовину Dona, наполовину Papang.
+It's a long story, but I think you should know.	Это длинная история, но, думаю, тебе стоит знать.
+There was one more thing Kar mentioned in the letter besides introducing you.	Кроме знакомства с тобой, Kar в письме упомянул ещё одно.
