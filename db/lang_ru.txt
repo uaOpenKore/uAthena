@@ -122157,3 +122157,303 @@ to prevent the evil power within	чтобы злая сила внутри
 from being released.	не вырвалась наружу.
 ^3151FFOne of the Table Pieces	^3151FFОдин из обломков таблички,
 that you have is beginning to	что у вас есть, начинает
+shine with light, as if it were	светиться, будто на что-то
+responding to something...	откликается...
+resembles a door. As you	похожа на дверь. Подойдя
+come closer, you can see a	ближе, вы видите
+groove on the rock's surface.	углубление на поверхности скалы.
+Insert the Tablet.	Вставить табличку.
+^3151FFYou do nothing.	^3151FFВы ничего не делаете.
+And nothing happens.	И ничего не происходит.
+^3151FFYou insert the tablet into	^3151FFВы вставляете табличку в
+the rock's groove and the	углубление скалы, и
+Hellion's gem begins to hum	камень Hellion начинает гудеть
+and glow. The rock slides open,	и светиться. Скала отодвигается,
+revealing an engraved message	открывая выгравированное сообщение
+on the ground for you to read.	на земле, которое вы можете прочитать.
+^7151FF"To you who have found this	^7151FF"Тебе, нашедшему это
+place, I reveal the truth about	место, я открываю правду о
+the Hellion Revenant. It was	Hellion Revenant. Это никогда
+never a devil, like we	не был дьявол, как мы
+believed, but a human being	верили, а человек,
+slowly corrupted by the	которого постепенно развратила
+darkness of the Hellion's	тьма камня
+gem."	Hellion."
+^7151FF"I learned this horrible	^7151FF"Я узнал эту ужасную
+truth too late. Already,	правду слишком поздно. Я уже
+I can feel the darkness	чувствую, как тьма
+welling up within me.	поднимается во мне.
+It is all I can do to trap	Всё, что я могу, — запереть
+myself in this chamber	себя в этой комнате,
+before I lose all reason."	прежде чем потеряю рассудок."
+^7151FF"I failed an it's too	^7151FF"Я потерпел неудачу, и для меня
+late for me, but I hope	уже слишком поздно, но надеюсь,
+someone in the future	что кто-то в будущем
+can seal the Hellion gem's	сможет запечатать тёмную силу
+dark power. And I hope that	камня Hellion. И надеюсь, что
+someone will grant me the	кто-то подарит мне
+sweet release I crave..."	сладкое освобождение, которого я жажду..."
+^7151FF"Brave hero, I beg of	^7151FF"Храбрый герой, умоляю
+you. Please kill me and	тебя. Пожалуйста, убей меня и
+bring salvation to my soul.	принеси спасение моей душе.
+Please release me so that	Пожалуйста, освободи меня, чтобы
+I can finally join my friends."	я наконец присоединился к друзьям."
+                       -Tyus	                       -Tyus
+resembles a door. But it	похожа на дверь. Но,
+seems it is sealed by a	похоже, её запечатала
+strong force so you're	мощная сила, так что вы
+unable to open it.	не можете её открыть.
+You're not a gunslinger.	Ты не Gunslinger.
+You're distracting me from my work. Go on.	Ты отвлекаешь меня от работы. Иди себе.
+Why don't you commission a Garrison from me?	Почему бы тебе не заказать у меня Garrison?
+Are you here to commission a Garrison from me?	Ты пришёл заказать у меня Garrison?
+Hmm~ What's going on?	Хм~ Что случилось?
+Are you here because you need a weapon?	Ты здесь, потому что тебе нужно оружие?
+I need a Garrison.	Мне нужен Garrison.
+Oh~ Welcome	О~ Добро пожаловать
+Everyone needs me~!	Я всем нужен~!
+It just proves that my gun, the Garrison, is the best of the best.	Это лишь доказывает, что моё ружьё, Garrison, — лучшее из лучших.
+So, are you going to ask me to make one now?	Так попросишь меня сделать один сейчас?
+Hmm~ You look like you're wandering around without a mission.	Хм~ Похоже, ты бродишь без дела.
+If you've got the time, will you do me a favor?	Если есть время, окажешь мне услугу?
+Mmm~ Well, I had actually received a letter recently stating that there are many defective makes of a gun I created called the Six Shooter.	Мм~ Ну, недавно я получил письмо, где сказано, что много Six Shooter, которые я создал, бракованные.
+I'm a perfectionist, but due to my old age, my eyes are growing dark, and I think I may have sold defective Six Shooters.	Я перфекционист, но из-за старости мои глаза тускнеют, и, кажется, я мог продать бракованные Six Shooter.
+So what I'm trying to say is, I'm hoping someone will find me spare parts which I can use to replace defective parts in the detective Six Shooters.	Так что я хочу сказать, что надеюсь, кто-то найдёт мне запчасти, которыми я заменю бракованные детали в Six Shooter.
+If you help me, I'll put a slot in that Garrison you're holding right now.	Если поможешь, я добавлю слот в Garrison, который ты сейчас держишь.
+Just so you know, if I slot your Garrison, any current refine points or slotted cards will disappear. Decide carefully.	Чтобы ты знал: если я добавлю слот в твой Garrison, все текущие очки заточки и вставленные карты исчезнут. Решай осторожно.
+I don't like the sound of this.	Мне это не нравится.
+Ok, I'll try it out.	Ладно, попробую.
+I guess I'll look for a different man.	Наверное, поищу кого-то другого.
+Oh, would you?	О, правда?
+I'm so thankful.	Я так благодарен.
+These are the materials I need to make spare parts...	Вот материалы, нужные мне для запчастей...
+I need this exact amount. Don't forget.	Мне нужно именно такое количество. Не забудь.
+Hmm... Come and see me later.	Хм... Приходи ко мне позже.
+Don't forget -- the amount has to be exact.	Не забывай — количество должно быть точным.
+Oh~ You're back with what I need~	О~ Ты вернулся с тем, что мне нужно~
+I'm so grateful.	Я так благодарен.
+Oh.. there's another favor I need to have done. Err...	О.. мне нужна ещё одна услуга. Э-э...
+I need to deliver the spare parts once I make them to another person, but I've got so much work to do around here.	Когда сделаю запчасти, их нужно доставить другому человеку, но у меня здесь столько работы.
+Sorry to ask, but I was hoping you can deliver what I make out of these materials to the next person.	Извини, что прошу, но я надеялся, что ты доставишь то, что я сделаю из этих материалов, следующему человеку.
+While you are on delivery, I will make preparations to slot your Garrison, as promised.	Пока ты будешь доставлять, я подготовлюсь добавить слот в твой Garrison, как обещал.
+-Hmm, I don't want to do it, but I'll do it anyway.-	-Хм, не хочу, но всё равно сделаю.-
+Oh, thanks a lot.	О, большое спасибо.
+Then deliver this to a person called Ravey. He lives in the slums of Lighthalzen.	Тогда доставь это человеку по имени Ravey. Он живёт в трущобах Lighthalzen.
+Oh~ How was your trip?	О~ Как поездка?
+Gyah~	Гья-а~
+I nearly died!!!	Я чуть не погиб!!!
+That man tried to attack me when he saw me. I barely escaped death!	Тот человек, увидев меня, попытался напасть. Я еле избежал смерти!
+Ahh~ Oh no.	А-ах~ О нет.
+I had no idea the person who sent the letter was actually plotting to assassinate me. He was probably sent by one of our enemy guilds...	Я и понятия не имел, что тот, кто прислал письмо, на самом деле задумал меня убить. Его, наверное, подослала одна из враждебных нам гильдий...
+It looks like I've sent you unintentionally on a very dangerous mission.	Похоже, я ненамеренно отправил тебя на очень опасную миссию.
+You may also know, but there's bad guys plotting to attack the Professor and the Gunslinger Guild all over the place.	Ты, может, и знаешь, но повсюду есть злодеи, замышляющие напасть на Профессора и Гильдию Gunslinger.
+Consider this a part of your training as an Gunslinger.	Считай это частью своего обучения как Gunslinger.
+I'm sorry about what happened.	Мне жаль, что так случилось.
+But, as promised, I will slot your Garrison ...	Но, как и обещал, я добавлю слот в твой Garrison ...
+Huh? Sigh.	А? Эх.
+Did you sell off your gun while you were gone?	Ты продал своё ружьё, пока тебя не было?
+I said I'd slot your gun, but I never said I'd slot a gun that isn't here.	Я говорил, что добавлю слот в твоё ружьё, но никогда не говорил, что добавлю слот в ружьё, которого здесь нет.
+Let's see~	Посмотрим~
+*tonk* *tonk* *thump* *whump*	*дзынь* *дзынь* *бух* *бах*
+Please use it well.	Пожалуйста, пользуйся на здоровье.
+Ah, there it is.	А, вот и он.
+Do use it well.	Пользуйся на здоровье.
+Hmm~ You're back again~	Хм~ Ты снова здесь~
+Did you come back because you need a weapon?	Вернулся, потому что нужно оружие?
+Slot a Garrison	Добавить слот в Garrison
+20 Rusty Screws, and	20 Rusty Screw, и
+there's a fee of 30,000 Zeny.	плата — 30,000 Zeny.
+Hmmm~ I got worked up for nothing~	Хм-м~ Я зря разволновался~
+Think about it. Come see me if you decide.	Подумай. Приходи, когда решишь.
+50 Rusty Screws,	50 Rusty Screw,
+and there's a fee of 30,000 Zeny	и плата — 30,000 Zeny
+You need more Zeny~!	Тебе нужно больше Zeny~!
+More Zeny!!	Больше Zeny!!
+Here's a Garrison~	Вот Garrison~
+You've got me worked up for nothing~	Ты зря меня разволновал~
+Get back to me when you've made up your mind.	Возвращайся, когда решишь.
+Here's a modified Garrison with a slot.	Вот модифицированный Garrison со слотом.
+Excuse me. Hello.	Прошу прощения. Здравствуйте.
+I'm here to give you replacement parts for defective Gunslin...	Я принёс вам запчасти для бракованных Gunslin...
+Huuut~!!	Хууут~!!
+Die!!!	Умри!!!
+You run away without looking back.	Вы убегаете не оглядываясь.
+Err.. Err..	Э-э.. Э-э..
+I've been appointed the new Gunslinger Weapons Creator. The name is Ingrid.	Меня назначили новым создателем оружия Gunslinger. Меня зовут Ingrid.
+However, you don't seem to be a member of the Gunslinger Guild, so I can't help you with anything. Sorry.	Однако ты, похоже, не член Гильдии Gunslinger, так что я ничем не могу помочь. Извини.
+I've been appointed the new Gunslinger	Меня назначили новым создателем
+Weapons Creator. The name is Ingrid.	оружия Gunslinger. Меня зовут Ingrid.
+A pleasure to serve you!	Рада служить!
+It's only been a short while	Я начала работать
+since I've started working,	совсем недавно,
+But I'll try my best to	но буду стараться
+assist you.	вам помочь.
+Ahh ... I feel so anxious.	Ах ... Я так волнуюсь.
+As of now, I'm doing the job of creating a weapon called the Inferno for customers.	Сейчас я изготавливаю для клиентов оружие под названием Inferno.
+The Inferno is the most advanced weapon made in our Guild laboratory.	Inferno — самое совершенное оружие, созданное в лаборатории нашей Гильдии.
+It features incredible power and range, and an ergonomic design so that it can be held well and significantly minimize kickback when fired.	Оно обладает невероятной мощью и дальностью, а эргономичный дизайн позволяет удобно его держать и значительно уменьшает отдачу при выстреле.
+It's a weapon worthy of being called the ultimate weapon for any Gunslinger.	Это оружие, достойное называться лучшим оружием для любого Gunslinger.
+huff huff...	уф, уф...
+You know quite a lot about it	Ты много о нём знаешь
+Ah. Of course~	А. Конечно~
+I am the person who designed this weapon..	Я та, кто сконструировала это оружие..
+Wooow~ That's incredible~	Ого~ Невероятно~
+Ah Oops...	Ах, ой...
+Did I end up bragging?	Я что, хвасталась?
+I'm still nothing compared to Professor Serena.	Мне ещё далеко до профессора Serena.
+Actually, I wanted to become a gunslinger too, but because of my physical shortcomings weak determination, I had to give up.	На самом деле я тоже хотела стать Gunslinger, но из-за физических недостатков и слабой решимости пришлось отказаться.
+While I was applying to become a gunslinger, I was lucky enough to have Professor Serena see my talents, and with her help, I'm where I am now helping with the manufacturing and sales of Gunslinger Weapons	Когда я подавалась в Gunslinger, мне повезло: профессор Serena заметила мой талант, и с её помощью я теперь помогаю изготавливать и продавать оружие Gunslinger
+I'm still remorseful that I wasn't able to become a Gunslinger, but at least my brother, who took the Gunslinger test with me, passed and become one.	Мне до сих пор обидно, что я не смогла стать Gunslinger, но по крайней мере мой брат, сдававший экзамен на Gunslinger вместе со мной, сдал его и стал им.
+I'm glad that even though I fell, my brother was able to fulfill our dream.	Я рада, что хоть я и провалилась, мой брат смог осуществить нашу мечту.
+Haha~ Look at me telling you all these things when you didn't even ask.	Ха-ха~ Посмотрите на меня — рассказываю вам всё это, хотя вы и не спрашивали.
+You may not have become a Gunslinger, but I think you've become a great person.	Может, вы и не стали Gunslinger, но, думаю, стали замечательным человеком.
+Really? Thank you~	Правда? Спасибо~
+I'll try my best.	Я буду стараться.
+I need 100 Used Iron Plates, 10 Oridecons, 50 Old Rusty Screws, 100 Burning Hearts, and 200,000 Zeny.	Мне нужны 100 Used Iron Plate, 10 Oridecon, 50 Old Rusty Screw, 100 Burning Heart и 200,000 Zeny.
+Would you like to produce it for you?	Хотите, чтобы я изготовила его для вас?
+Here are the materials again.	Вот материалы ещё раз.
+[Inferno]	[Inferno]
+I need 100 Used Iron Plates, 10 Oridecons, 50 Rusty Old Screws, 100 Burning Hearts, and 200,000 Zeny.	Мне нужны 100 Used Iron Plate, 10 Oridecon, 50 Rusty Old Screw, 100 Burning Heart и 200,000 Zeny.
+Hello~ You're back~	Здравствуйте~ Вы снова здесь~
+Are you back because you need an Inferno?	Вы вернулись, потому что вам нужен Inferno?
+Nah, I'm back just because..	Нет, просто так зашёл..
+Yes, make me an Inferno.	Да, сделайте мне Inferno.
+Yeah, the required materials are 100 Used Iron Plates, 10 Oridecons, 50 Rusty Old Screws, 100 Burning Hearts, and 200,000 Zeny	Да, нужные материалы — 100 Used Iron Plate, 10 Oridecon, 50 Rusty Old Screw, 100 Burning Heart и 200,000 Zeny
+but did you bring enough Zeny?	но принесли ли вы достаточно Zeny?
+The price of creating an Inferno is 200,000 Zeny.	Изготовление Inferno стоит 200,000 Zeny.
+It looks like you have too many items to carry my creation, so I can't give it to you.	Похоже, у вас слишком много вещей, чтобы нести моё творение, так что я не могу вам его отдать.
+Why don't you come and see me again when you're ready to receive it?	Почему бы вам не прийти снова, когда будете готовы его получить?
+I see you have the proper amount of materials and Zeny.	Вижу, у вас нужное количество материалов и Zeny.
+Here is the Inferno I've created for you.	Вот Inferno, который я для вас создала.
+Hah !Hah !!	Ха! Ха!!
+Ballitude! Commander Sambo!	Вале тудо! Командо самбо!
+Wrestling!, Muye Tai!	Рестлинг! Муай тай!
+Pancracion!,Lucharibre!	Панкратион! Луча либре!
+I'm going to master all the bare hand weapons in this world!!	Я освою всё оружие голыми руками в этом мире!!
+Hmm?!	Хм?!
+Who are you? You're inturrupting my practice!	Кто ты? Ты мешаешь мне тренироваться!
+Ha!Hyaa!!	Ха! Хья-а!!
+Vale Tudo!Commando Sambo!	Вале тудо! Командо самбо!
+Wrestling!,Muay Thai!	Рестлинг! Муай тай!
+Pankration!,Mucho Libre!	Панкратион! Мучо либре!
+I will master all fighting styles	Я освою все боевые стили
+in this world!!	в этом мире!!
+You are a Gunslinger, huh?	Ты Gunslinger, а?
+Why are you disturbing	Почему ты мешаешь
+my exercises and me	моим упражнениям и
+standing beside me?	стоишь рядом со мной?
+It's just watching exercise	Просто смотрю, упражнения
+looks good...	выглядят классно...
+Oh! You like martial arts?	О! Тебе нравятся боевые искусства?
+Come here~ I'll lock	Иди сюда~ Я возьму
+you in an arm-bar~	тебя на болевой на руку~
+N~ No thanks~	Н~ Нет, спасибо~
+it's okay~	не надо~
+What's okay~	Что не надо~
+Come here~!	Иди сюда~!
+-Bam!Bam!-	-Бах! Бах!-
+Aah~Ugh~ Don't do that~	А-а~ Ой~ Не делай так~
+Aa..Aaaahhhh~~!!	А-а..А-а-а-а~~!!
+Argh~	А-ах~
+-Sound of something broken-	-Звук чего-то сломанного-
+Owww~~	О-о-ой~~
+*Sobs*~~	*Всхлипывает*~~
+Hmm...Did I do it too strong.	Хм...Я перестаралась?
+Mm~	Мм~
+Well obviously!	Ну конечно!
+Idiot!Idiot!!	Дура! Дура!!
+*sobs*~	*всхлипывает*~
+Umm~umm~	Э-э~ э-э~
+Sorry~	Прости~
+Okay, okay,	Ладно, ладно,
+Don't cry.	Не плачь.
+Okay~ okay..	Ладно~ ладно..
+Stop! Arrgh!	Хватит! А-аргх!
+Fine, okay.	Хорошо, ладно.
+I'm sorry what happened	Мне жаль, что так случилось
+I'll make a weapon for you	Я сделаю тебе оружие,
+if you gather some	если соберёшь немного
+materials...	материалов...
+I'm Vanessa Louise.	Я Vanessa Louise.
+Originally a Martial Artist Applicant	Когда-то кандидатка в Martial Artist,
+but I took a wrong turn	но я свернула не туда
+and I'm stuck making weapons.	и застряла на изготовлении оружия.
+Oh my god~oh my~ my miserable life~	О боже~ о боже~ моя несчастная жизнь~
+Now onto the subject.	А теперь к делу.
+The weapon I can create is	Оружие, которое я могу создать,
+called the Destroyer.	называется Destroyer.
+I especially named it	Я специально назвала его
+after a technique I used in an arena	в честь приёма, который использовала на арене
+Take this~!Destroyer~	Получай~! Destroyer~
+*sob*~ Please~Stop~	*всхлип*~ Пожалуйста~ Хватит~
+Ah uh..Sorry...	А, э-э..Извини...
+First Destroyer needs	Сначала для Destroyer нужны
+materials before creating it.	материалы, прежде чем его создать.
+A considerable amount of items is needed	Нужно немалое количество предметов,
+so think carefully.	так что хорошо подумай.
+How about it? This kind of	Ну как? Такая
+opportunity is not common.	возможность выпадает нечасто.
+Want to make a request?	Хочешь сделать заказ?
+Mm~ Is that so~	Мм~ Вот как~
+It will be an opportunity for you.	Это будет для тебя возможность.
+You'll regret it~	Ты пожалеешь~
+Then see you next time~	Тогда до следующего раза~
+Bye~Bye~	Пока~ Пока~
+Mm, Okay.	Мм, ладно.
+To make a Destroyer,	Чтобы сделать Destroyer,
+You need 50 Used Iron Plates	нужны 50 Used Iron Plate,
+5 Oridecons, 70 Rusty Old Screws	5 Oridecon, 70 Rusty Old Screw
+and a fee of 100,000 zeny.	и плата 100,000 zeny.
+You must bring me these exact materials. Understood?	Ты должен принести мне именно эти материалы. Понятно?
+Oh~ You're back.?	О~ Ты вернулся.?
+How are you nowadays?	Как поживаешь сейчас?
+There's a new item in the store.	В магазине есть новый товар.
+Go ahead and choose.	Выбирай.
+Slotted Destroyer	Slotted Destroyer
+Yeah, that's nice	Да, это хорошо
+That's a normal Destroyer.	Это обычный Destroyer.
+It takes 50 Used Iron Plates,	На него нужны 50 Used Iron Plate,
+5 Oridecons, 70 Rusty Old Screws,	5 Oridecon, 70 Rusty Old Screw
+and 100,000 Zeny to make it.	и 100,000 Zeny.
+Do you want it?	Хочешь его?
+Oh~ The Slotted Destroyer~	О~ Slotted Destroyer~
+Unlike the normal Destroyer,	В отличие от обычного Destroyer,
+I want you to find me one of the rare items I'm collecting.	я хочу, чтобы ты нашёл мне один из редких предметов, которые я собираю.
+Then I'll give it to you.	Тогда я его тебе отдам.
+I'm looking for a Finger[2].	Я ищу Finger[2].
+I want 5 Oridecons too.	А ещё хочу 5 Oridecon.
+Do you still want a Slotted Destroyer?	Всё ещё хочешь Slotted Destroyer?
+OK! I do!	Да! Хочу!
+Hmm~ Yeah~	Хм~ Да~
+Maybe you'd like to spar with me?	Может, хочешь со мной поспарринговать?
+Yeah, the required materials are 50 Used Iron Plates,	Да, нужные материалы — 50 Used Iron Plate,
+5 Oridecons, 70 Rusty Old Screws, and 100,000 Zeny.	5 Oridecon, 70 Rusty Old Screw и 100,000 Zeny.
+Keep in mind that you have to bring the correct amount.	Помни, что нужно принести точное количество.
+But the fee is 100,000.	Но плата — 100,000.
+Keep that in mind.	Помни об этом.
+It looks like you wouldn't be able to carry my creation with you even if I made it.	Похоже, ты не смог бы нести моё творение, даже если бы я его сделала.
+Go and empty your inventory a bit.	Иди немного освободи инвентарь.
+Here's the Destroyer I made ahead of time for you.	Вот Destroyer, который я заранее для тебя сделала.
+Yeah, the required materials are 1 Finger[2]	Да, нужные материалы — 1 Finger[2]
+and 5 Oridecons.	и 5 Oridecon.
+Keep in mind that the materials need to be exact.	Помни, что материалов должно быть точно столько.
+There's no space in your inventory.	В твоём инвентаре нет места.
+Even if I made you one,	Даже если бы я его сделала,
+You wouldn't be able to carry it	ты не смог бы его нести
+Come back after you've cleared out your inventory.	Возвращайся, когда освободишь инвентарь.
+Here's the Slotted Destroyer I made ahead of time for you.	Вот Slotted Destroyer, который я заранее для тебя сделала.
+Ahh, it's all here! Ahh, and I	А-ах, здесь всё! А-ах, а я
+was worried about that no one	волновалась, что никто
+would be able to handle my ^ff0000Butcher^000000	не справится с моим ^ff0000Butcher^000000,
+when I've finished creating it!	когда я его доделаю!
+Alright, I'll give the ^ff0000Butcher^000000 to you.	Ладно, я отдам тебе ^ff0000Butcher^000000.
+However, we don't do work for	Однако мы не работаем
+free, so we need to charge you	даром, так что должны взять с тебя плату
+for it. Also, you need to obtain	за него. А ещё тебе нужно получить
+permission to use the Butcher from	разрешение на использование Butcher от
+Lady Celena.	леди Celena.
+Once you get the permission, I will	Как только получишь разрешение, я
+give the Butcher to you, after paying	отдам тебе Butcher после оплаты
+the fee of 100000 zeny.	100000 zeny.
+Have you found ^ff00001000 Orc Claw^000000 and ^ff00001000 Skel Bone^000000 yet?	Ты уже нашёл ^ff00001000 Orc Claw^000000 и ^ff00001000 Skel Bone^000000?
+If you think it's too difficult,	Если думаешь, что это слишком трудно,

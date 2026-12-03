@@ -122157,3 +122157,303 @@ to prevent the evil power within	щоб зла сила всередині
 from being released.	не вирвалася назовні.
 ^3151FFOne of the Table Pieces	^3151FFОдин з уламків таблички,
 that you have is beginning to	що у вас є, починає
+shine with light, as if it were	світитися, ніби на щось
+responding to something...	відгукується...
+resembles a door. As you	схожа на двері. Підійшовши
+come closer, you can see a	ближче, ви бачите
+groove on the rock's surface.	заглибину на поверхні скелі.
+Insert the Tablet.	Вставити табличку.
+^3151FFYou do nothing.	^3151FFВи нічого не робите.
+And nothing happens.	І нічого не відбувається.
+^3151FFYou insert the tablet into	^3151FFВи вставляєте табличку в
+the rock's groove and the	заглибину скелі, і
+Hellion's gem begins to hum	камінь Hellion починає гудіти
+and glow. The rock slides open,	й світитися. Скеля відсувається,
+revealing an engraved message	відкриваючи вигравіюване повідомлення
+on the ground for you to read.	на землі, яке ви можете прочитати.
+^7151FF"To you who have found this	^7151FF"Тобі, хто знайшов це
+place, I reveal the truth about	місце, я відкриваю правду про
+the Hellion Revenant. It was	Hellion Revenant. То ніколи
+never a devil, like we	не був диявол, як ми
+believed, but a human being	вірили, а людина,
+slowly corrupted by the	яку поступово розбестила
+darkness of the Hellion's	темрява каменя
+gem."	Hellion."
+^7151FF"I learned this horrible	^7151FF"Я дізнався цю жахливу
+truth too late. Already,	правду надто пізно. Я вже
+I can feel the darkness	відчуваю, як темрява
+welling up within me.	підіймається в мені.
+It is all I can do to trap	Усе, що я можу, — замкнути
+myself in this chamber	себе в цій кімнаті,
+before I lose all reason."	перш ніж утрачу розум."
+^7151FF"I failed an it's too	^7151FF"Я зазнав невдачі, і для мене
+late for me, but I hope	вже надто пізно, але сподіваюся,
+someone in the future	що хтось у майбутньому
+can seal the Hellion gem's	зможе запечатати темну силу
+dark power. And I hope that	каменя Hellion. І сподіваюся, що
+someone will grant me the	хтось подарує мені
+sweet release I crave..."	солодке звільнення, якого я прагну..."
+^7151FF"Brave hero, I beg of	^7151FF"Хоробрий герою, благаю
+you. Please kill me and	тебе. Будь ласка, убий мене й
+bring salvation to my soul.	принеси спасіння моїй душі.
+Please release me so that	Будь ласка, звільни мене, щоб
+I can finally join my friends."	я нарешті приєднався до друзів."
+                       -Tyus	                       -Tyus
+resembles a door. But it	схожа на двері. Але,
+seems it is sealed by a	схоже, її запечатала
+strong force so you're	сильна сила, тож ви
+unable to open it.	не можете її відчинити.
+You're not a gunslinger.	Ти не Gunslinger.
+You're distracting me from my work. Go on.	Ти відволікаєш мене від роботи. Іди собі.
+Why don't you commission a Garrison from me?	Чому б тобі не замовити в мене Garrison?
+Are you here to commission a Garrison from me?	Ти прийшов замовити в мене Garrison?
+Hmm~ What's going on?	Хм~ Що сталося?
+Are you here because you need a weapon?	Ти тут, бо тобі потрібна зброя?
+I need a Garrison.	Мені потрібен Garrison.
+Oh~ Welcome	О~ Ласкаво просимо
+Everyone needs me~!	Я всім потрібен~!
+It just proves that my gun, the Garrison, is the best of the best.	Це лише доводить, що моя рушниця, Garrison, — найкраща з найкращих.
+So, are you going to ask me to make one now?	Тож попросиш мене зробити одну зараз?
+Hmm~ You look like you're wandering around without a mission.	Хм~ Схоже, ти блукаєш без діла.
+If you've got the time, will you do me a favor?	Якщо маєш час, зробиш мені послугу?
+Mmm~ Well, I had actually received a letter recently stating that there are many defective makes of a gun I created called the Six Shooter.	Мм~ Ну, нещодавно я отримав листа, де сказано, що багато Six Shooter, які я створив, бракованих.
+I'm a perfectionist, but due to my old age, my eyes are growing dark, and I think I may have sold defective Six Shooters.	Я перфекціоніст, але через старість мої очі темніють, і, здається, я міг продати браковані Six Shooter.
+So what I'm trying to say is, I'm hoping someone will find me spare parts which I can use to replace defective parts in the detective Six Shooters.	Тож я хочу сказати, що сподіваюся, хтось знайде мені запчастини, якими я заміню браковані деталі в Six Shooter.
+If you help me, I'll put a slot in that Garrison you're holding right now.	Якщо допоможеш, я додам слот у Garrison, який ти зараз тримаєш.
+Just so you know, if I slot your Garrison, any current refine points or slotted cards will disappear. Decide carefully.	Щоб ти знав: якщо я додам слот у твій Garrison, усі поточні очки заточки й вставлені карти зникнуть. Вирішуй обережно.
+I don't like the sound of this.	Мені це не до вподоби.
+Ok, I'll try it out.	Гаразд, спробую.
+I guess I'll look for a different man.	Мабуть, пошукаю когось іншого.
+Oh, would you?	О, справді?
+I'm so thankful.	Я такий вдячний.
+These are the materials I need to make spare parts...	Ось матеріали, потрібні мені для запчастин...
+I need this exact amount. Don't forget.	Мені потрібна саме така кількість. Не забудь.
+Hmm... Come and see me later.	Хм... Приходь до мене пізніше.
+Don't forget -- the amount has to be exact.	Не забувай — кількість має бути точною.
+Oh~ You're back with what I need~	О~ Ти повернувся з тим, що мені треба~
+I'm so grateful.	Я такий вдячний.
+Oh.. there's another favor I need to have done. Err...	О.. мені потрібна ще одна послуга. Е-е...
+I need to deliver the spare parts once I make them to another person, but I've got so much work to do around here.	Коли зроблю запчастини, їх треба доставити іншій людині, але в мене тут стільки роботи.
+Sorry to ask, but I was hoping you can deliver what I make out of these materials to the next person.	Вибач, що прошу, але я сподівався, що ти доставиш те, що я зроблю з цих матеріалів, наступній людині.
+While you are on delivery, I will make preparations to slot your Garrison, as promised.	Поки ти доставлятимеш, я підготуюся додати слот у твій Garrison, як обіцяв.
+-Hmm, I don't want to do it, but I'll do it anyway.-	-Хм, не хочу, але однаково зроблю.-
+Oh, thanks a lot.	О, дуже дякую.
+Then deliver this to a person called Ravey. He lives in the slums of Lighthalzen.	Тоді достав це людині на ім'я Ravey. Він живе в нетрях Lighthalzen.
+Oh~ How was your trip?	О~ Як подорож?
+Gyah~	Г'я-а~
+I nearly died!!!	Я ледь не загинув!!!
+That man tried to attack me when he saw me. I barely escaped death!	Той чоловік, побачивши мене, спробував напасти. Я ледве уникнув смерті!
+Ahh~ Oh no.	А-ах~ О ні.
+I had no idea the person who sent the letter was actually plotting to assassinate me. He was probably sent by one of our enemy guilds...	Я й гадки не мав, що той, хто надіслав листа, насправді задумав мене вбити. Його, мабуть, підіслала одна з ворожих нам гільдій...
+It looks like I've sent you unintentionally on a very dangerous mission.	Схоже, я ненавмисно відправив тебе на дуже небезпечну місію.
+You may also know, but there's bad guys plotting to attack the Professor and the Gunslinger Guild all over the place.	Ти, може, й знаєш, але скрізь є лиходії, що замишляють напасти на Професорку й Гільдію Gunslinger.
+Consider this a part of your training as an Gunslinger.	Вважай це частиною свого навчання як Gunslinger.
+I'm sorry about what happened.	Мені шкода, що так сталося.
+But, as promised, I will slot your Garrison ...	Але, як і обіцяв, я додам слот у твій Garrison ...
+Huh? Sigh.	Га? Ох.
+Did you sell off your gun while you were gone?	Ти продав свою рушницю, поки тебе не було?
+I said I'd slot your gun, but I never said I'd slot a gun that isn't here.	Я казав, що додам слот у твою рушницю, але ніколи не казав, що додам слот у рушницю, якої тут немає.
+Let's see~	Подивімося~
+*tonk* *tonk* *thump* *whump*	*дзинь* *дзинь* *гуп* *бах*
+Please use it well.	Будь ласка, користуйся на здоров'я.
+Ah, there it is.	А, ось і він.
+Do use it well.	Користуйся на здоров'я.
+Hmm~ You're back again~	Хм~ Ти знову тут~
+Did you come back because you need a weapon?	Повернувся, бо потрібна зброя?
+Slot a Garrison	Додати слот у Garrison
+20 Rusty Screws, and	20 Rusty Screw, і
+there's a fee of 30,000 Zeny.	плата — 30,000 Zeny.
+Hmmm~ I got worked up for nothing~	Хм-м~ Я даремно розхвилювався~
+Think about it. Come see me if you decide.	Подумай. Приходь, коли вирішиш.
+50 Rusty Screws,	50 Rusty Screw,
+and there's a fee of 30,000 Zeny	і плата — 30,000 Zeny
+You need more Zeny~!	Тобі треба більше Zeny~!
+More Zeny!!	Більше Zeny!!
+Here's a Garrison~	Ось Garrison~
+You've got me worked up for nothing~	Ти даремно мене розхвилював~
+Get back to me when you've made up your mind.	Повертайся, коли вирішиш.
+Here's a modified Garrison with a slot.	Ось модифікований Garrison зі слотом.
+Excuse me. Hello.	Перепрошую. Вітаю.
+I'm here to give you replacement parts for defective Gunslin...	Я приніс вам запчастини для бракованих Gunslin...
+Huuut~!!	Хууут~!!
+Die!!!	Помри!!!
+You run away without looking back.	Ви тікаєте не озираючись.
+Err.. Err..	Е-е.. Е-е..
+I've been appointed the new Gunslinger Weapons Creator. The name is Ingrid.	Мене призначили новою творчинею зброї Gunslinger. Мене звати Ingrid.
+However, you don't seem to be a member of the Gunslinger Guild, so I can't help you with anything. Sorry.	Однак ти, схоже, не член Гільдії Gunslinger, тож я нічим не можу допомогти. Вибач.
+I've been appointed the new Gunslinger	Мене призначили новою творчинею
+Weapons Creator. The name is Ingrid.	зброї Gunslinger. Мене звати Ingrid.
+A pleasure to serve you!	Рада служити!
+It's only been a short while	Я почала працювати
+since I've started working,	зовсім недавно,
+But I'll try my best to	але старатимусь
+assist you.	вам допомогти.
+Ahh ... I feel so anxious.	Ах ... Я так хвилююся.
+As of now, I'm doing the job of creating a weapon called the Inferno for customers.	Зараз я виготовляю для клієнтів зброю під назвою Inferno.
+The Inferno is the most advanced weapon made in our Guild laboratory.	Inferno — найдосконаліша зброя, створена в лабораторії нашої Гільдії.
+It features incredible power and range, and an ergonomic design so that it can be held well and significantly minimize kickback when fired.	Вона має неймовірну потужність і дальність, а ергономічний дизайн дає змогу зручно її тримати й значно зменшує віддачу під час пострілу.
+It's a weapon worthy of being called the ultimate weapon for any Gunslinger.	Це зброя, гідна називатися найкращою зброєю для будь-якого Gunslinger.
+huff huff...	хух, хух...
+You know quite a lot about it	Ти багато про неї знаєш
+Ah. Of course~	А. Звісно~
+I am the person who designed this weapon..	Я та, хто сконструювала цю зброю..
+Wooow~ That's incredible~	Ого~ Неймовірно~
+Ah Oops...	Ах, ой...
+Did I end up bragging?	Я що, вихвалялася?
+I'm still nothing compared to Professor Serena.	Мені ще далеко до професорки Serena.
+Actually, I wanted to become a gunslinger too, but because of my physical shortcomings weak determination, I had to give up.	Насправді я теж хотіла стати Gunslinger, але через фізичні вади й слабку рішучість мусила відмовитися.
+While I was applying to become a gunslinger, I was lucky enough to have Professor Serena see my talents, and with her help, I'm where I am now helping with the manufacturing and sales of Gunslinger Weapons	Коли я подавалася на Gunslinger, мені пощастило: професорка Serena помітила мій талант, і з її допомогою я тепер допомагаю виготовляти й продавати зброю Gunslinger
+I'm still remorseful that I wasn't able to become a Gunslinger, but at least my brother, who took the Gunslinger test with me, passed and become one.	Мені досі прикро, що я не змогла стати Gunslinger, але принаймні мій брат, що складав іспит на Gunslinger разом зі мною, склав його й став ним.
+I'm glad that even though I fell, my brother was able to fulfill our dream.	Я рада, що хоч я й провалилася, мій брат зміг здійснити нашу мрію.
+Haha~ Look at me telling you all these things when you didn't even ask.	Ха-ха~ Подивіться на мене — розповідаю вам усе це, хоч ви й не питали.
+You may not have become a Gunslinger, but I think you've become a great person.	Може, ви й не стали Gunslinger, але, гадаю, стали чудовою людиною.
+Really? Thank you~	Справді? Дякую~
+I'll try my best.	Я старатимусь.
+I need 100 Used Iron Plates, 10 Oridecons, 50 Old Rusty Screws, 100 Burning Hearts, and 200,000 Zeny.	Мені потрібні 100 Used Iron Plate, 10 Oridecon, 50 Old Rusty Screw, 100 Burning Heart і 200,000 Zeny.
+Would you like to produce it for you?	Бажаєте, щоб я виготовила його для вас?
+Here are the materials again.	Ось матеріали ще раз.
+[Inferno]	[Inferno]
+I need 100 Used Iron Plates, 10 Oridecons, 50 Rusty Old Screws, 100 Burning Hearts, and 200,000 Zeny.	Мені потрібні 100 Used Iron Plate, 10 Oridecon, 50 Rusty Old Screw, 100 Burning Heart і 200,000 Zeny.
+Hello~ You're back~	Вітаю~ Ви знову тут~
+Are you back because you need an Inferno?	Ви повернулися, бо вам потрібен Inferno?
+Nah, I'm back just because..	Ні, просто так зайшов..
+Yes, make me an Inferno.	Так, зробіть мені Inferno.
+Yeah, the required materials are 100 Used Iron Plates, 10 Oridecons, 50 Rusty Old Screws, 100 Burning Hearts, and 200,000 Zeny	Так, потрібні матеріали — 100 Used Iron Plate, 10 Oridecon, 50 Rusty Old Screw, 100 Burning Heart і 200,000 Zeny
+but did you bring enough Zeny?	але чи принесли ви досить Zeny?
+The price of creating an Inferno is 200,000 Zeny.	Виготовлення Inferno коштує 200,000 Zeny.
+It looks like you have too many items to carry my creation, so I can't give it to you.	Схоже, у вас забагато речей, щоб нести моє творіння, тож я не можу вам його віддати.
+Why don't you come and see me again when you're ready to receive it?	Чому б вам не прийти знову, коли будете готові його отримати?
+I see you have the proper amount of materials and Zeny.	Бачу, у вас потрібна кількість матеріалів і Zeny.
+Here is the Inferno I've created for you.	Ось Inferno, який я для вас створила.
+Hah !Hah !!	Ха! Ха!!
+Ballitude! Commander Sambo!	Вале тудо! Командо самбо!
+Wrestling!, Muye Tai!	Реслінг! Муай тай!
+Pancracion!,Lucharibre!	Панкратіон! Луча лібре!
+I'm going to master all the bare hand weapons in this world!!	Я опаную всю зброю без зброї в цьому світі!!
+Hmm?!	Хм?!
+Who are you? You're inturrupting my practice!	Хто ти? Ти заважаєш мені тренуватися!
+Ha!Hyaa!!	Ха! Хья-а!!
+Vale Tudo!Commando Sambo!	Вале тудо! Командо самбо!
+Wrestling!,Muay Thai!	Реслінг! Муай тай!
+Pankration!,Mucho Libre!	Панкратіон! Мучо лібре!
+I will master all fighting styles	Я опаную всі бойові стилі
+in this world!!	в цьому світі!!
+You are a Gunslinger, huh?	Ти Gunslinger, га?
+Why are you disturbing	Чому ти заважаєш
+my exercises and me	моїм вправам і
+standing beside me?	стоїш поруч зі мною?
+It's just watching exercise	Просто дивлюся, вправи
+looks good...	виглядають класно...
+Oh! You like martial arts?	О! Тобі подобаються бойові мистецтва?
+Come here~ I'll lock	Іди сюди~ Я візьму
+you in an arm-bar~	тебе на больовий на руку~
+N~ No thanks~	Н~ Ні, дякую~
+it's okay~	не треба~
+What's okay~	Що не треба~
+Come here~!	Іди сюди~!
+-Bam!Bam!-	-Бах! Бах!-
+Aah~Ugh~ Don't do that~	А-а~ Ой~ Не роби так~
+Aa..Aaaahhhh~~!!	А-а..А-а-а-а~~!!
+Argh~	А-ах~
+-Sound of something broken-	-Звук чогось зламаного-
+Owww~~	О-о-ой~~
+*Sobs*~~	*Схлипує*~~
+Hmm...Did I do it too strong.	Хм...Я перестаралася?
+Mm~	Мм~
+Well obviously!	Ну звісно!
+Idiot!Idiot!!	Дурепа! Дурепа!!
+*sobs*~	*схлипує*~
+Umm~umm~	Е-е~ е-е~
+Sorry~	Вибач~
+Okay, okay,	Гаразд, гаразд,
+Don't cry.	Не плач.
+Okay~ okay..	Гаразд~ гаразд..
+Stop! Arrgh!	Годі! А-аргх!
+Fine, okay.	Добре, гаразд.
+I'm sorry what happened	Мені шкода, що так сталося
+I'll make a weapon for you	Я зроблю тобі зброю,
+if you gather some	якщо збереш трохи
+materials...	матеріалів...
+I'm Vanessa Louise.	Я Vanessa Louise.
+Originally a Martial Artist Applicant	Колись кандидатка в Martial Artist,
+but I took a wrong turn	але я звернула не туди
+and I'm stuck making weapons.	й застрягла на виготовленні зброї.
+Oh my god~oh my~ my miserable life~	О боже~ о боже~ моє нещасне життя~
+Now onto the subject.	А тепер до справи.
+The weapon I can create is	Зброя, яку я можу створити,
+called the Destroyer.	зветься Destroyer.
+I especially named it	Я спеціально назвала її
+after a technique I used in an arena	на честь прийому, який використовувала на арені
+Take this~!Destroyer~	Отримуй~! Destroyer~
+*sob*~ Please~Stop~	*схлип*~ Будь ласка~ Годі~
+Ah uh..Sorry...	А, е-е..Вибач...
+First Destroyer needs	Спершу для Destroyer потрібні
+materials before creating it.	матеріали, перш ніж його створити.
+A considerable amount of items is needed	Потрібна чимала кількість предметів,
+so think carefully.	тож добре подумай.
+How about it? This kind of	Ну як? Така
+opportunity is not common.	нагода трапляється нечасто.
+Want to make a request?	Хочеш зробити замовлення?
+Mm~ Is that so~	Мм~ Он як~
+It will be an opportunity for you.	Це буде для тебе нагода.
+You'll regret it~	Ти пошкодуєш~
+Then see you next time~	Тоді до наступного разу~
+Bye~Bye~	Бувай~ Бувай~
+Mm, Okay.	Мм, гаразд.
+To make a Destroyer,	Щоб зробити Destroyer,
+You need 50 Used Iron Plates	потрібні 50 Used Iron Plate,
+5 Oridecons, 70 Rusty Old Screws	5 Oridecon, 70 Rusty Old Screw
+and a fee of 100,000 zeny.	і плата 100,000 zeny.
+You must bring me these exact materials. Understood?	Ти маєш принести мені саме ці матеріали. Зрозуміло?
+Oh~ You're back.?	О~ Ти повернувся.?
+How are you nowadays?	Як ся маєш нині?
+There's a new item in the store.	У крамниці є новий товар.
+Go ahead and choose.	Вибирай.
+Slotted Destroyer	Slotted Destroyer
+Yeah, that's nice	Так, це добре
+That's a normal Destroyer.	Це звичайний Destroyer.
+It takes 50 Used Iron Plates,	На нього потрібні 50 Used Iron Plate,
+5 Oridecons, 70 Rusty Old Screws,	5 Oridecon, 70 Rusty Old Screw
+and 100,000 Zeny to make it.	і 100,000 Zeny.
+Do you want it?	Хочеш його?
+Oh~ The Slotted Destroyer~	О~ Slotted Destroyer~
+Unlike the normal Destroyer,	На відміну від звичайного Destroyer,
+I want you to find me one of the rare items I'm collecting.	я хочу, щоб ти знайшов мені один із рідкісних предметів, які я збираю.
+Then I'll give it to you.	Тоді я його тобі віддам.
+I'm looking for a Finger[2].	Я шукаю Finger[2].
+I want 5 Oridecons too.	А ще хочу 5 Oridecon.
+Do you still want a Slotted Destroyer?	Досі хочеш Slotted Destroyer?
+OK! I do!	Так! Хочу!
+Hmm~ Yeah~	Хм~ Так~
+Maybe you'd like to spar with me?	Може, хочеш зі мною поспаринґувати?
+Yeah, the required materials are 50 Used Iron Plates,	Так, потрібні матеріали — 50 Used Iron Plate,
+5 Oridecons, 70 Rusty Old Screws, and 100,000 Zeny.	5 Oridecon, 70 Rusty Old Screw і 100,000 Zeny.
+Keep in mind that you have to bring the correct amount.	Пам'ятай, що треба принести точну кількість.
+But the fee is 100,000.	Але плата — 100,000.
+Keep that in mind.	Пам'ятай про це.
+It looks like you wouldn't be able to carry my creation with you even if I made it.	Схоже, ти не зміг би нести моє творіння, навіть якби я його зробила.
+Go and empty your inventory a bit.	Іди трохи звільни інвентар.
+Here's the Destroyer I made ahead of time for you.	Ось Destroyer, який я наперед для тебе зробила.
+Yeah, the required materials are 1 Finger[2]	Так, потрібні матеріали — 1 Finger[2]
+and 5 Oridecons.	і 5 Oridecon.
+Keep in mind that the materials need to be exact.	Пам'ятай, що матеріалів має бути точно стільки.
+There's no space in your inventory.	У твоєму інвентарі немає місця.
+Even if I made you one,	Навіть якби я його зробила,
+You wouldn't be able to carry it	ти не зміг би його нести
+Come back after you've cleared out your inventory.	Повертайся, коли звільниш інвентар.
+Here's the Slotted Destroyer I made ahead of time for you.	Ось Slotted Destroyer, який я наперед для тебе зробила.
+Ahh, it's all here! Ahh, and I	А-ах, тут усе! А-ах, а я
+was worried about that no one	хвилювалася, що ніхто
+would be able to handle my ^ff0000Butcher^000000	не впорається з моїм ^ff0000Butcher^000000,
+when I've finished creating it!	коли я його доробляю!
+Alright, I'll give the ^ff0000Butcher^000000 to you.	Гаразд, я віддам тобі ^ff0000Butcher^000000.
+However, we don't do work for	Проте ми не працюємо
+free, so we need to charge you	задарма, тож мусимо взяти з тебе плату
+for it. Also, you need to obtain	за нього. А ще тобі треба отримати
+permission to use the Butcher from	дозвіл на використання Butcher від
+Lady Celena.	леді Celena.
+Once you get the permission, I will	Щойно отримаєш дозвіл, я
+give the Butcher to you, after paying	віддам тобі Butcher після сплати
+the fee of 100000 zeny.	100000 zeny.
+Have you found ^ff00001000 Orc Claw^000000 and ^ff00001000 Skel Bone^000000 yet?	Ти вже знайшов ^ff00001000 Orc Claw^000000 і ^ff00001000 Skel Bone^000000?
+If you think it's too difficult,	Якщо думаєш, що це надто важко,
