@@ -52571,3 +52571,603 @@ you looking at?	ти дивишся?
 Haven't you ever seen a delicate damsel sigh before? Leave me the hell alone!	Ніколи не бачив, як зітхає ніжна панна? Дай мені, в біса, спокій!
 A blood stain?	Пляма крові?
 I should take a look...	Треба поглянути...
+^3355FFUnder a giant tree,	^3355FFПід величезним деревом
+you find some bushes with	ти знаходиш кущі, на
+blood smudged on some	деяких листках яких
+of the leaves.^000000	розмазана кров.^000000
+^3355FFWithin the bushes, you see	^3355FFУ кущах ти бачиш,
+that the trail of blood continues, almost as if a bleeding animal struggled to find refuge within	що кривавий слід продовжується, наче поранена тварина намагалася сховатися
+the bushes.^000000	в кущах.^000000
+Hmmm....	Гм....
+Scatter the bushes.	Розгорнути кущі.
+Dig up the bushes.	Викопати кущі.
+^666666*Cough cough*^000000	^666666*Кхе-кхе*^000000
+...Awwww	...А-а-ах
+Oh... Oh God...!	О... Боже...!
+I heard something	Я щось почув
+from below! Let's	знизу! Розкопаймо
+dig it up!	це!
+^3355FFYou pull up the bushes,	^3355FFТи висмикуєш кущі,
+^3355FFand beneath the dust and	^3355FFі під пилом і
+^3355FFshrubbery, you find	^3355FFчагарником знаходиш
+a small burrow.^000000	маленьку нору.^000000
+[Haggard Man]	[Виснажений чоловік]
+^666666*Cough cough!*^000000	^666666*Кхе-кхе!*^000000
+Wh...who's there?	Х...хто там?
+Shuda?! If that's you,	Шудо?! Якщо це ти,
+stay back, or I'll kill myself!	не підходь, бо я вб'ю себе!
+I'm not Shuda!	Я не Шуда!
+What are you doi--	Що ти роби--
+^3355FFHe vanished!^000000	^3355FFВін зник!^000000
+I sense kindess, sincerity and a general love for mankind in your voice. Verily, you are not Shuda.	Я чую у твоєму голосі доброту, щирість і загальну любов до людства. Воістину, ти не Шуда.
+You are unfamiliar to me, outsider. I'm unsure of how you found my hiding place, but if you have something to say, make it short!	Ти мені незнайомий, чужинцю. Не знаю, як ти знайшов мою схованку, але якщо маєш що сказати, кажи коротко!
+^3355FFYou dig up the bushes, stirring	^3355FFТи викопуєш кущі, здіймаючи
+up a large, choking cloud of dust.^000000	велику, задушливу хмару пилу.^000000
+What a large,	Яка велика,
+choking cloud	задушлива хмара
+of dust!	пилу!
+^3355FFAs you dig up the bushes, the ground beneath one of the bushes crumbles and you hear a scream	^3355FFКоли ти викопуєш кущі, земля під одним із кущів обвалюється, і ти чуєш крик
+from beneath.^000000	знизу.^000000
+...M-my legs!	...М-мої ноги!
+What was that noise?	Що це був за шум?
+Ugh, it's awfully dusty.	Ох, жахливо пилюжно.
+I better stop digging.	Краще перестати копати.
+^666666*cough cough cough*^000000	^666666*кхе-кхе-кхе*^000000
+^3355FFYou find that the burrow is empty. It seems Annon has found a new hiding place.^000000	^3355FFНора порожня. Схоже, Аннон знайшов нову схованку.^000000
+^3355FFYou find a pile of dead bushes under a large tree. The area around the bushes seems awfully dusty.^000000	^3355FFПід великим деревом ти знаходиш купу сухих кущів. Довкола кущів жахливо пилюжно.^000000
+That looks	Схоже
+like blood!	на кров!
+That's definitely blood.	Це точно кров.
+Strange to see	Дивно бачити
+a blood stain in	пляму крові в
+this kind of place...	такому місці...
+^666666*...Cough cough*^000000	^666666*...Кхе-кхе*^000000
+No...! My hiding place!	Ні...! Моя схованка!
+I'm bleeding?!	Я стікаю кров'ю?!
+Oh, how did this happen?	О, як це сталося?
+My spiritual training wasn't supposed to go like this...!	Моє духовне тренування мало йти зовсім не так...!
+Treat his wound first.	Спершу обробити його рану.
+Is that you, Annon?	Це ти, Анноне?
+Anyway, I think you need to be treated. Let me check if I have some potions.	Хай там як, думаю, тебе треба полікувати. Перевірю, чи є в мене зілля.
+Here we are,	Ось,
+a White Potion.	White Potion.
+You mean the White Potion,	Ти про White Potion,
+the ultimate drink for healing?	найкращий цілющий напій?
+I appreciate you doing me this favor. ^666666*Phew*^000000 Now, I feel much better.	Дякую, що зробив мені цю послугу. ^666666*Фух*^000000 Тепер мені набагато краще.
+[Annon]	[Аннон]
+Ah, my apologies for not introducing myself earlier.	А, вибач, що не представився раніше.
+I am called Annon. You must wondering what I must be doing	Мене звуть Аннон. Тобі, мабуть, цікаво, що я роблю
+here under the ground.	тут, під землею.
+Well, I'm performing a special exercise for my spiritual training. Though, it may be hard to believe.	Що ж, я виконую особливу вправу для духовного тренування. Хоч у це, може, й важко повірити.
+Shuda sent you?! Oh well...	Тебе прислала Шуда?! Ну що ж...
+I thank you for curing me. Now, it's time for me to resume my training.	Дякую, що вилікував мене. Тепер мені час повернутися до тренування.
+Wait, I can't let you go! You don't know how hard it was for me to find you! You can't just leave!	Стривай, я не можу тебе відпустити! Ти не знаєш, як важко мені було тебе знайти! Не можна просто так піти!
+Hm? Then what is it that you want? I implore you, do not tell Shuda that you have found me. No matter what, I am not going back to her!	Гм? То чого ж ти хочеш? Благаю тебе, не кажи Шуді, що знайшов мене. Хай що буде, я до неї не повернуся!
+her ring already?	її перстень уже?
+Ooh, I was hoping it	Ох, я сподівався, що його
+would never be found.	ніколи не знайдуть.
+She probably told you that I ran away out of shame for losing the ring, and that if you got the ring back, I'd be happy to return, right?	Вона, мабуть, сказала тобі, що я втік від сорому, бо загубив перстень, і що коли ти повернеш перстень, я радо повернуся, так?
+I threw away	Я викинув той
+that ring on purpose!	перстень навмисно!
+I'm serious about not	Я серйозно не збираюся
+going back to Shuda.	повертатися до Шуди.
+It looks like you wish to know more. If you promise me that you will not mention my whereabouts	Схоже, ти хочеш знати більше. Якщо пообіцяєш, що не скажеш
+to Shuda, then I'll explain.	Шуді, де я, то я поясню.
+You think the world revolves around you?	Думаєш, світ обертається навколо тебе?
+What do you want me to do?	Що ти хочеш, щоб я зробив?
+You think the world	Думаєш, світ
+revolves around you?	обертається навколо тебе?
+You can't just run away!	Не можна просто втекти!
+Oh, I know, I know!	О, знаю, знаю!
+But you don't understand. Obviously, Shuda is beautiful.	Але ти не розумієш. Звісно, Шуда вродлива.
+But our parents arranged our marriage when we were babies.	Але наші батьки домовилися про наш шлюб, коли ми були немовлятами.
+That kind of arrangement doesn't matter to me, but she obviously cares about it.	Мені така домовленість байдужа, а для неї, вочевидь, важлива.
+In all honesty, she scares me	Чесно кажучи, вона мене до смерті
+to death. Whenever I'm with her,	лякає. Коли я з нею,
+I can't help but break into a cold sweat. And when she's near, I have nightmares about her. ^666666*Brrr...*^000000	мене мимоволі кидає в холодний піт. А коли вона поруч, мені сниться про неї жахіття. ^666666*Бррр...*^000000
+She thinks it's funny to electrocute me. and ties me up in	Вона вважає смішним бити мене струмом, зв'язує мене в
+a darkened room and feeds me only Jellopy whenever I don't listen to her. Now can you see why I crave freedom?	темній кімнаті й годує самим Jellopy, коли я її не слухаю. Тепер розумієш, чому я прагну свободи?
+Of course, if you reveal to her that you've found me, I'll repay your favor. I implore you, just pretend you haven't found me, please?	Звісно, якщо ти не розкажеш їй, що знайшов мене, я віддячу тобі. Благаю, просто вдай, що не знайшов мене, гаразд?
+...Alright, alright.	...Гаразд, гаразд.
+Now, to pay you back, let me use one of the skills I've learned in my spiritual training.	Тепер, щоб віддячити, дозволь застосувати одне з умінь, яких я навчився в духовному тренуванні.
+Let me twist your	Вигну тобі
+arm this way, and	руку ось так і
+apply pressure here...	натисну ось тут...
+Wahhh~!	А-а-а~!
+are you doing!	ти робиш!
+You're hurting me, man!	Мені боляче, чоловіче!
+Oh, this is a special kind of massage. Don't worry, it'll relieve you of fatigue. It's quite heavenly, actually. You'll see~	О, це особливий масаж. Не хвилюйся, він зніме втому. Насправді він просто райський. Побачиш~
+^3355FF*Snap snap snap*	^3355FF*Хрусь-хрусь-хрусь*
+*Snap snap snap*	*Хрусь-хрусь-хрусь*
+*Crack crack crack*	*Хрясь-хрясь-хрясь*
+*Crack crack crack*^000000	*Хрясь-хрясь-хрясь*^000000
+^3355FFYou feel as though Annon	^3355FFЗдається, Аннон
+realigned every bone in your skeleton, placing them in the right spots. Strangely, you feel intense relaxation and refreshment instead of excruciating pain.	вправив кожну кістку твого скелета, поставивши всі на свої місця. Дивно, але замість нестерпного болю ти відчуваєш глибоке розслаблення й бадьорість.
+Whoa...?	Ого...?
+That felt was so great~	Це було так чудово~
+It even feels like my mind	Навіть здається, що мій розум
+has been cleansed too!	теж очистився!
+You've got a deal!	Домовились!
+Thank you, thank you so much.	Дякую, щиро дякую.
+Now I can avoid being tied to Shuda, at least for a little longer.	Тепер я зможу уникати Шуди, принаймні ще трохи.
+Now, if you'll excuse me,	А тепер, з твого дозволу,
+I must make good my escape	мушу втекти,
+before others find me.	поки мене не знайшли інші.
+Good day~!	Гарного дня~!
+Of course, what I want you to do is to keep me a secret from Shuda. Just forget that you've ever met me, and let Shuda know it was impossible to find me.	Звісно, я хочу, щоб ти тримав мене в таємниці від Шуди. Просто забудь, що зустрічав мене, і скажи Шуді, що знайти мене було неможливо.
+Besides, even if you help her, all she'll do is offer to name her kids after you. Now... Do you really want that? I know for sure that she and I won't be having children. There's enough evil in the world.	До того ж, навіть якщо ти їй допоможеш, вона лише запропонує назвати твоїм ім'ям своїх дітей. Ну... Ти справді цього хочеш? Я точно знаю, що дітей у нас із нею не буде. У світі й так досить зла.
+Now, you must be wondering	Тобі, мабуть, цікаво,
+how I would repay you for your silence. Well, let me show you one of the skills I've learned in my spiritual training.	як я віддячу тобі за мовчання. Що ж, дозволь показати одне з умінь, яких я навчився в духовному тренуванні.
+Oh, this is a special kind	О, це особливий
+of massage. Don't worry, it'll	масаж. Не хвилюйся, він
+relieve you of fatigue. It's quite heavenly, actually. You'll see~	зніме втому. Насправді він просто райський. Побачиш~
+No way, no way.	Ні, ні.
+He's too seriously	Він надто тяжко
+wounded to be cured	поранений, щоб вилікувати
+with the normal potions	звичайним зіллям,
+that I have. I'll need	що в мене є. Мені потрібне
+a stronger potion...	сильніше зілля...
+Okay, you stay	Гаразд, побудь
+here for a while.	тут трохи.
+I'll bring you some	Я принесу тобі
+medicine and treat	ліки й обробю
+your wound.	твою рану.
+No, you don't have to...	Ні, не треба...
+^666666*Cough cough cough*^000000	^666666*Кхе-кхе-кхе*^000000
+W-wait, don't push	С-стривай, не штовхай
+me back inside!	мене назад!
+Wahhhhhh~!	А-а-а-а-а~!
+Okay, it's time	Гаразд, час
+for me to play doctor!	погратися в лікаря!
+I don't have much time!	У мене небагато часу!
+My mission: Bring back an	Моя місія: принести
+ultra powerful potion for	надпотужне зілля для
+this poor guy~	цього бідолахи~
+Annon...?	Аннон...?
+Who's that?	Хто це?
+I've never heard of him!	Ніколи про нього не чув!
+I don't know him, okay!	Я його не знаю, ясно!
+Stop disturbing my training!	Не заважай моєму тренуванню!
+Hmm, it doesn't seem like you should be yelling with that kind of wound. You sure you're not Annon?	Гм, із такою раною тобі, мабуть, не варто кричати. Ти певен, що ти не Аннон?
+I told you!	Я ж казав!
+I've never	Я ніколи
+heard of him!	про нього не чув!
+L-leave me alone!	Д-дай мені спокій!
+I have to	Мені треба
+hide from Shuda.	ховатися від Шуди.
+^666666*Cries*^000000	^666666*Плаче*^000000
+Huh? Who are you?	Га? Хто ти?
+This isn't a safe place for a tourists! You should leave right away!	Це не безпечне місце для туристів! Тобі краще негайно піти!
+[Dannai]	[Даннай]
+This place is known to be	Це місце славиться тим, що
+teeming with fish. The fish here tend to eat anything they find,	тут кишить риба. Тутешня риба зазвичай їсть усе, що знайде,
+so it's easy to catch them.	тож її легко ловити.
+We are providing a fishing rod rental service. Every time you fish, you'll need ^3355FF 1 Monster's Feed^000000 to use as bait, and pay	Ми даємо вудки напрокат. Щоразу, коли рибалиш, тобі знадобиться ^3355FF 1 Monster's Feed^000000 як наживка й плата
+a rod rental fee of ^3355FF50 Zeny^000000.	за прокат вудки ^3355FF50 Zeny^000000.
+like to try?	спробувати?
+^3355FFYou cast your	^3355FFТи закидаєш
+fishing line	вудку
+into the water.^000000	у воду.^000000
+^3355FFYou've hooked a Phen!^000000	^3355FFТи впіймав Phen!^000000
+^3355FFWhile cooking the Phen, you	^3355FFГотуючи Phen, ти
+find that it's swallowed a Stone.^000000	виявляєш, що вона проковтнула Stone.^000000
+^3355FFInside of the Phen,	^3355FFУсередині Phen
+you find a Red Potion.^000000	ти знаходиш Red Potion.^000000
+you find a Yellow Potion.^000000	ти знаходиш Yellow Potion.^000000
+^3355FFThere's nothing inside...	^3355FFУсередині нічого немає...
+But now you can eat Sushi!^000000	Зате тепер можна поїсти Суші!^000000
+^3355FFYou find	^3355FFТи знаходиш
+a Flower Ring	Flower Ring
+inside the Phen.^000000	усередині Phen.^000000
+a Diamond Ring	Diamond Ring
+^3355FFYou find a ring	^3355FFТи знаходиш перстень
+with a name engraved	з ім'ям, вигравіюваним
+inside the band.^000000	всередині обідка.^000000
+^3355FFYou take the	^3355FFТи береш
+engagement ring.^000000	заручальний перстень.^000000
+Remember, you need ^3355FF1 Monster's Feed^000000 to use as bait and ^3355FF50 zeny^000000 to rend a rod.	Пам'ятай, тобі потрібен ^3355FF1 Monster's Feed^000000 як наживка й ^3355FF50 zeny^000000 за прокат вудки.
+come back anytime you	повертайся будь-коли, коли
+want. Fishing relaxes	захочеш. Риболовля заспокоює
+the mind and makes you	розум і дарує тобі
+feel at peace...	відчуття спокою...
+The fish here tend	Тутешня риба зазвичай
+to eat anything they find.	їсть усе, що знайде.
+When you gut them, you can	Коли її патраєш, усередині
+often find interesting things inside.	часто можна знайти цікаві речі.
+So when you get a chance,	Тож коли буде нагода,
+why don't you sit down, relax	чому б не присісти, розслабитися
+and enjoy some quiet fishing?	й насолодитися тихою риболовлею?
+Welcome, long time no see!	Вітаю, давно не бачилися!
+It seems people learned that you found some kind of fortune from fishing here. After word got around, I've been getting lots	Схоже, люди дізналися, що ти знайшов тут якийсь скарб на риболовлі. Відколи пішла чутка, у мене стало багато
+of customers.	клієнтів.
+I understand that you want	Розумію, що ти хочеш
+fish, but right now there	рибалити, але зараз
+aren't any fishing spots	немає жодного вільного
+for you at the moment.	місця для тебе.
+Please let other	Будь ласка, дай іншим
+people have their	людям шанс знайти
+chance to find their	своє
+own fortunes.	щастя.
+^3355FFYou find footprints heading to the ^5C3317North^3355FF. It looks like somebody was in quite a hurry, just like the villager said!^000000	^3355FFТи знаходиш сліди, що ведуть на ^5C3317Північ^3355FF. Схоже, хтось дуже поспішав, як і казав той мешканець!^000000
+^3355FFYou find another set of footprints. It seems that somebody was running away from something. These prints are heading to the ^5C3317East^3355FF. You'd better follow them to see what	^3355FFТи знаходиш ще одні сліди. Схоже, хтось від чогось тікав. Ці сліди ведуть на ^5C3317Схід^3355FF. Краще йди за ними, щоб побачити, що
+you can find.^000000	ти знайдеш.^000000
+^3355FFThe footprints end around this area. Whoever was running must	^3355FFСліди обриваються десь тут. Той, хто біг, мабуть,
+have been exhausted and stumbled on something. Perhaps the owner of the footprints is nearby...^000000	знесилився й об щось спіткнувся. Може, власник слідів десь поруч...^000000
+^3355FFAs you follow the footprints,	^3355FFЙдучи слідами,
+you arrive at the '^5C3317Entrance of the Shrine^3355FF.' Whoever this person was, he just ran into the second level.^000000	ти приходиш до «^5C3317Входу до Святилища^3355FF». Хто б це не був, він щойно забіг на другий рівень.^000000
+^3355FFYou find the same footprints	^3355FFТи знаходиш ті самі сліди
+in this place. It seems pretty	й тут. Тут досить
+dangerous, and you wonder why	небезпечно, і ти дивуєшся, чому
+anyone would come here. The	хтось прийшов сюди.
+footprints continue towards	Сліди продовжуються
+the ^5C3317North^3355FF.^000000	на ^5C3317Північ^3355FF.^000000
+^3355FFThe trail of footprints	^3355FFСлід продовжується
+continue here, and seem	тут і здається
+to look more freshly made.^000000.	свіжішим.^000000.
+^3355FFHmm...?	^3355FFГм...?
+There's something here...^000000	Тут щось є...^000000
+Ignore.	Не зважати.
+^5C3317Investigate.^000000	^5C3317Дослідити.^000000
+Well, it's probably nothing. But which way should I go now?	Що ж, мабуть, нічого. Але куди мені тепер іти?
+Why, this is a pack of White Potions. Whoever owned these must have dropped these by accident. Hmm, I could use these for later...	О, це пакунок White Potion. Власник, мабуть, випадково його впустив. Гм, мені це згодиться пізніше...
+There are more	Ще більше
+footprints heading	слідів веде
+toward the ^5C3317East^000000.	на ^5C3317Схід^000000.
+I better look	Краще це
+into this.	розслідувати.
+Why, this is a pack of Yellow Potions. Whoever owned these must have dropped these by accident. Hmm, I could use these for later...	О, це пакунок Yellow Potion. Власник, мабуть, випадково його впустив. Гм, мені це згодиться пізніше...
+[Rat]	[Щур]
+^FF0000Squeak!	^FF0000Пі!
+^FF0000Squeak Squeak!^000000	^FF0000Пі-пі!^000000
+^8C1717Wah^000000!	^8C1717А-а^000000!
+^3355FFIt was just a rat.	^3355FFЦе був лише щур.
+It feels awful silly to be scared by just a little rat, does it not?^000000	Аж соромно злякатися якогось маленького щура, правда?^000000
+^3355FFYou find another trail	^3355FFТи знаходиш ще один слід,
+of footprints that heads	що веде
+towards the ^5C3317East^3355FF.^000000	на ^5C3317Схід^3355FF.^000000
+^3355FFWhere is he...?	^3355FFДе ж він...?
+He seems to have gone	Здається, він пішов
+deep into the dungeon.	глибоко в підземелля.
+Just looking for this	Самі пошуки цього
+guy is exhausting...^000000	типа виснажують...^000000
+^3355FFYou find traces of blood. Whoever was running in this direction may have been wounded. The trail of blood leads to the ^5C3317North^3355FF.^000000	^3355FFТи знаходиш сліди крові. Той, хто біг у цьому напрямку, мабуть, поранений. Кривавий слід веде на ^5C3317Північ^3355FF.^000000
+[Tham]	[Тхам]
+Weird...	Дивно...
+Why was that guy	Чому той хлопець
+running into the	так біг до
+shrine like that?	святилища?
+That really	Мене це дуже
+bothers me...	турбує...
+from Rune-Midgard?	з Rune-Midgard?
+You heard me talking to myself? Well, I didn't see who he was but, some guy ran into the forest which leads to the shrine. He seemed really terrified of something.	Ти чув, як я говорю сам із собою? Ну, я не бачив, хто він, але якийсь хлопець побіг у ліс, що веде до святилища. Він здавався страшенно наляканим.
+He came from out of nowhere, so he scared the crap out of me. Do you think he could be a criminal?	Він з'явився нізвідки, тож налякав мене до смерті. Думаєш, він може бути злочинцем?
+Ah! I think, in his intense fear, he was screaming something about some kind of '^FF0000Shuda^000000,' or whatever. But what could it possibly mean?	А! Здається, у своєму страху він кричав щось про якусь «^FF0000Шуду^000000» чи щось таке. Але що це може означати?
+Oh well, don't worry. All of our villagers aren't like that. Anyway, I hope you enjoy your travels in Ayotaya.	Ну що ж, не хвилюйся. Не всі наші мешканці такі. Хай там як, сподіваюся, тобі сподобається мандрувати Ayothaya.
+Oh hello~	О, привіт~
+I can tell from your clothes that you must be from Rune-Midgard.	З твого одягу видно, що ти з Rune-Midgard.
+Recently, it seems that	Останнім часом, здається,
+our village has been receiving	до нашого села приїжджає
+more tourism, and I can see that	більше туристів, і я бачу, що
+our village is being influenced	наше село змінюється
+in a positive way.	на краще.
+While you're here,	Поки ти тут,
+why don't you taste some	чому б не скуштувати
+authentic Ayotayan cuisine	справжньої айотайської кухні
+for yourself?	самому?
+We're known for our	Ми славимося своїми
+spicy and sweet seafood,	гострими й солодкими морепродуктами,
+and there are some nice	і тут є кілька гарних
+restaurants around here.	ресторанів.
+Anyway, I'm sure that you'll like it. I hope that you come visit Ayotaya as often as you can~	Хай там як, певен, тобі сподобається. Сподіваюся, ти навідуватимешся до Ayothaya якомога частіше~
+Ah~	Ах~
+I've got this craving for Ms. Mali the Spicy's food, especially her 'Tom Yum Goong.'	Мені так хочеться страв пані Малі Гострої, особливо її «Том Ям Кунг».
+I think it's the	Думаю, це
+most delicious dish	найсмачніша страва
+in the entire world!	в усьому світі!
+I hope that you enjoy your stay here, and that you come visit Ayotaya as often as you can~	Сподіваюся, тобі тут сподобається і ти навідуватимешся до Ayothaya якомога частіше~
+[Dusit]	[Дусіт]
+You must be a traveller.	Ти, мабуть, мандрівник.
+I have a tale you may wish to hear if you're interested in listening.	Я знаю одну історію, яку ти, може, захочеш почути, якщо цікаво.
+I know what the story is.	Я знаю цю історію.
+Ayothaya has a long history. Perhaps it looks calm and peaceful now, but in the past our village was terrorized by a terrible creature.	Ayothaya має довгу історію. Може, зараз тут тихо й мирно, але колись наше село тероризувала жахлива істота.
+This beast is known to us as	Цього звіра ми знаємо як
+the ^660000Sa-mhing Tiger^000000, which used	^660000Тигр Са-мхінг^000000, що колись
+to dwell deep in the ancient ruins.	жив глибоко в стародавніх руїнах.
+The Sa-mhing Tiger is addicted	Тигр Са-мхінг пристрастився
+to the taste of human flesh. It has been known to transform into the shape of a person it has eaten in order to lure out his family and friends.	до смаку людської плоті. Відомо, що він перетворюється на людину, яку з'їв, щоб виманити її рідних і друзів.
+The local people are still afraid that the creature might transform into someone they know, and sneak into their homes to eat them.	Місцеві досі бояться, що ця істота може перетворитися на когось знайомого й прокрастися до їхніх домівок, щоб їх з'їсти.
+However, there is one way you can identify the Sa-mhing Tiger from a human being. Since it's a tiger, it cannot do some of the things	Проте є один спосіб відрізнити Тигра Са-мхінг від людини. Оскільки це тигр, він не вміє робити деяких речей,
+humans are taught to do,	яких навчають людей,
+such as light a match.	наприклад, запалити сірник.
+So, if by any chance you see	Тож якщо раптом побачиш,
+a friend acting strangely all	що друг поводиться дивно,
+of a sudden, ask him to strike	попроси його запалити
+a match. Make sure he is not	сірник. Переконайся, що він не
+the Sa-mhing Tiger.	Тигр Са-мхінг.
+I'm not sure if this actually works or not. I guess the best thing to do is just run for your life if you even suspect someone of being	Не знаю, чи це справді діє. Мабуть, найкраще просто тікати щодуху, якщо хоч підозрюєш, що хтось —
+Do you believe	Ти віриш
+in the existance	в існування
+of man-eating tigers?	тигрів-людожерів?
+Well, not really.	Ну, не дуже.
+Yes, I do and I think they're scary!	Так, вірю, і вони страшні!
+Oh well. My late grandfather told me about the Sa-mhing Tiger when	Ну що ж. Мій покійний дідусь розповідав мені про Тигра Са-мхінг, коли
+I was a little kid. Of course,	я був малим. Звісно,
+I haven't seen it.	я його не бачив.
+The closest thing I've seen to the Sa-mhing Tiger was a golden cat with a bell. Somehow, I don't think it ate men.	Найближче до Тигра Са-мхінг, що я бачив, — золотий кіт із дзвіночком. Чомусь не думаю, що він їв людей.
+Run for your life if you ever encounter the Sa-mhing Tiger!	Тікай щодуху, якщо колись зустрінеш Тигра Са-мхінг!
+It'll eat you alive!	Він з'їсть тебе живцем!
+If you're interested in finding	Якщо хочеш дізнатися
+out more about the story, I can introduce you to someone who	більше про цю історію, можу познайомити тебе з тим, хто
+knows that creature more than	знає ту істоту краще за
+anyone else.	будь-кого.
+Why don't you talk to Boonthom? He's a pretty strange person, but there's something about him...	Чому б тобі не поговорити з Бунтхомом? Він досить дивна людина, але в ньому щось є...
+Ah well, you'll see what I'm talking about. I hope he'll help you learn more about that evil creature.	А, сам побачиш, про що я. Сподіваюся, він допоможе тобі більше дізнатися про ту лиху істоту.
+You do now?	Тепер віриш?
+Then be careful!	Тоді будь обережний!
+How are you?	Як справи?
+If you're interested	Якщо тебе цікавить
+in the Sa-mhing Tiger,	Тигр Са-мхінг,
+please go talk to Boonthom.	будь ласка, поговори з Бунтхомом.
+But beware!	Але стережися!
+The Sa-mhing Tiger might be	Тигр Са-мхінг може бути
+closer to you than you expect!	ближче, ніж ти думаєш!
+[Boonthom]	[Бунтхом]
+You...!	Ти...!
+Isn't it....!	Хіба це не....!
+Oooooohhhhhhh!	О-о-о-о-о-о!
+Hah! I've lost my	Ха! Я збився
+train of thought.	з думки.
+So have you come to me to seek help? I can see the fear in your eyes. Let me gaze into your soul, and see what your fear is for myself. Hmmm...	Отже, ти прийшов до мене по допомогу? Я бачу страх у твоїх очах. Дай зазирнути в твою душу й самому побачити, чого ти боїшся. Гм...
+What...!	Що...!
+I see that you dread the Sa-mhing Tiger! I haven't heard any news of that monster for a long time...	Бачу, ти боїшся Тигра Са-мхінг! Я давно не чув жодних звісток про того монстра...
+the Sa-mhing Tiger	Тигр Са-мхінг
+really did roam the village	справді блукав селом
+and ate innocent people.	і їв невинних людей.
+However, its terror	Проте його терору
+was brought to an end when it	настав кінець, коли його
+was finally captured. I was one of those involved in capturing the Sa-mhing Tiger.	нарешті впіймали. Я був одним із тих, хто ловив Тигра Са-мхінг.
+I insisted killing on it, but the other people were too afraid to do so. Instead, the Sa-mhing Tiger	Я наполягав на тому, щоб його вбити, але інші надто боялися. Натомість Тигра Са-мхінг
+was locked in a cave inside of the ancient ruins.	замкнули в печері в стародавніх руїнах.
+I believe that was at least 10 years ago. Perhaps it's already dead by now. However, no one	Гадаю, це було щонайменше 10 років тому. Може, він уже мертвий. Проте ніхто
+knows how powerful the tiger truly	не знає, наскільки насправді сильний той тигр.
+is. It may still be alive.	Він може бути досі живий.
+I don't think we need to worry about it though. It is locked up and there it shall remain.	Не думаю, що варто про це хвилюватися. Він замкнений і там залишиться.
+I want to explore the ancient ruins.	Я хочу дослідити стародавні руїни.
+Locked up! Good! I'm not afraid!	Замкнений! Добре! Я не боюся!
+You are strange.	Ти дивний.
+You want to explore the ancient ruins. Do all adventurers disregard their safety like that?	Ти хочеш дослідити стародавні руїни. Невже всі шукачі пригод так нехтують своєю безпекою?
+It's your choice. But remember, it is very dangerous to go through the path to the center of the building. Usually, I forbid it.	Вибір за тобою. Але пам'ятай, шлях до центру будівлі дуже небезпечний. Зазвичай я це забороняю.
+But if you want to go in,	Але якщо хочеш увійти,
+I can give you some useful tips.	я можу дати кілька корисних порад.
+Would you like to listen?	Хочеш послухати?
+If it's that dangerous, I'd rather not try.	Якщо так небезпечно, краще не пробуватиму.
+You made a good decision.	Ти правильно вирішив.
+You'd better be careful if	Краще будь обережний, якщо
+you want to stay alive.	хочеш залишитися живим.
+Umm, okay.	Е-е, гаразд.
+Since you're	Раз тобі
+that interested...	так цікаво...
+If you wish to enter the ancient building, you must have protection against evil spirits and malice.	Якщо хочеш увійти до стародавньої будівлі, тобі потрібен захист від злих духів і лихих сил.
+Even if you can	Навіть якщо ти
+wield the power of	володієш силою
+holiness, you will still need the spiritual security of our land.	святості, тобі все одно потрібен духовний захист нашої землі.
+There are many ghosts and	У печері багато привидів і
+demons within the cave, and they will attack people who do not possess holy power... Like you.	демонів, і вони нападають на тих, хто не має святої сили... Як ти.
+I can make you an object	Я можу зробити тобі річ,
+containing this holy power if you wish. In order to make it, I will need some materials.	що містить цю святу силу, якщо хочеш. Для цього мені знадобляться матеріали.
+^3366991 Needle Packet^000000,	^3366991 Needle Packet^000000,
+^3366991 Spool^000000,	^3366991 Spool^000000,
+^3366991 Solid Husk^000000 and	^3366991 Solid Husk^000000 і
+^3366991 Holy Water^000000...	^3366991 Holy Water^000000...
+That's all I need.	Це все, що мені потрібно.
+when you prepare all	коли підготуєш усі
+the materials.	матеріали.
+Not afraid	Не боїшся
+of it, are you?	його, так?
+Now you have brought	Ти приніс
+everything I need. Let me make	усе, що мені потрібно. Дозволь зробити
+the thing for you as promised...	тобі річ, як обіцяв...
+Ooooohmmmmm...	О-о-о-ом-м-м-м...
+Hmmmmmm...	Гм-м-м-м-м...
+Hmmmmmmmmm.	Гм-м-м-м-м-м-м-м.
+Pffff pffff...	Пфф-пфф...
+Please take these holy threads.	Будь ласка, візьми ці святі нитки.
+With this, you will be able to enter the ruins with less worry.	З ними ти зможеш увійти до руїн із меншим хвилюванням.
+Even if you lose this, don't worry. Just bring me the materials, and	Навіть якщо загубиш, не хвилюйся. Просто принеси мені матеріали, і
+I will make you another one.	я зроблю тобі ще.
+The ancient building consists	Стародавня будівля має
+of 2 levels. Before you enter the 2nd underground level, please return to me so that I can tell you how to enter that place.	2 рівні. Перш ніж увійти на 2-й підземний рівень, будь ласка, повернися до мене, щоб я розповів, як туди потрапити.
+Did you forget what materials	Ти забув, які матеріали
+you need to create my object of holy power? Please listen	потрібні, щоб створити мою річ святої сили? Будь ласка, слухай
+carefully this time.	уважно цього разу.
+^3366991 Holy Water^000000.	^3366991 Holy Water^000000.
+See you later.	До зустрічі.
+Excellent! Now you have brought everything I need, let me make the thing for you as I promised...	Чудово! Ти приніс усе, що мені потрібно, дозволь зробити тобі річ, як я обіцяв...
+Even if you lose this, don't worry. Just bring me the materials, I can make you another one.	Навіть якщо загубиш, не хвилюйся. Просто принеси мені матеріали, я зроблю тобі ще.
+If you lose the holy threads, don't worry. I can make some more for you. Just gather the following items.	Якщо загубиш святі нитки, не хвилюйся. Я зроблю тобі ще. Просто збери такі речі.
+You finally started seeking the tiger. I hope that you will be safe from harm.	Ти нарешті почав шукати тигра. Сподіваюся, тобі нічого не загрожуватиме.
+Feel free to ask	Звертайся до мене
+me for help at anytime.	по допомогу будь-коли.
+I copied down this	Я переписав це
+message while exploring	послання, досліджуючи
+the dungeon. Would you	підземелля. Не глянеш
+take a look at this?	на нього?
+[Stone Slate]	[Кам'яна Плита]
+^333333Do not enter the	^333333Не входьте на
+2nd underground level	2-й підземний рівень
+...is danger... You wil...	...небезпека... Ви...
+...encounter... tiger...^000000	...зустрінете... тигра...^000000
+^333333You must kill... In order to do... MUST... How to go... the 2nd underground level...	^333333Ви мусите вбити... Щоб зробити... МУСИТЕ... Як пройти... на 2-й підземний рівень...
+You need more... Holy power... in order to... Otherwise, it's impossible...^000000	Вам потрібно більше... Святої сили... щоб... Інакше це неможливо...^000000
+That was written by one of my comrades who entered the ruins,	Це написав один із моїх товаришів, що увійшов до руїн,
+as he regretted letting the tiger live, lest it return.	бо шкодував, що тигра залишили живим, аби той не повернувся.
+If you were able to find this note, you must have strong determination to venture through the ruins.	Якщо ти зміг знайти цей запис, у тебе, мабуть, тверда рішучість пройти руїни.
+As you can guess from the	Як можна здогадатися із
+note, the 2nd underground level is very very dangerous. You will need holy threads that contain even more holy protection.	запису, 2-й підземний рівень дуже-дуже небезпечний. Тобі знадобляться святі нитки з ще сильнішим святим захистом.
+Now, go and gather some materials so that I can create more powerful holy threads for you.	А тепер іди й збери матеріали, щоб я створив тобі сильніші святі нитки.
+^3366992 Holy Water^000000,	^3366992 Holy Water^000000,
+^3366991 Yggdrasil Leaf^000000,	^3366991 Yggdrasil Leaf^000000,
+^3366992 Needle Packet^000000 and	^3366992 Needle Packet^000000 і
+^3366992 Spool^000000.	^3366992 Spool^000000.
+Return to me	Повертайся до мене,
+once you have	щойно все
+gathered everything.	збереш.
+everything. Quite	усе. Який
+the enthusiastic one,	завзятий,
+Didn't I tell you	Хіба я не казав,
+what I need to make	що мені потрібно, щоб зробити
+a more powerful	сильнішу
+holy thread?	святу нитку?
+with those items	з цими речами,
+and I will craft	і я зроблю
+more powerful holy	сильніші святі
+threads for you.	нитки для тебе.
+Those threads	Ці нитки
+will protect you	захистять тебе
+from the spiritual	від духовних
+dangers, but it's up	небезпек, але захищатися
+to you to defend yourself	від нападів монстрів
+from monster attacks, okay?	доведеться самому, гаразд?
+You must have seen something.	Ти, мабуть, щось бачив.
+I can tell by the gloomy look on your face, and the shadow looming over your soul.	Я бачу це з похмурого виразу твого обличчя й тіні, що нависла над твоєю душею.
+I found	Я знайшов
+this old letter	цей старий лист
+in the ruins.	у руїнах.
+[Old Letter]	[Старий лист]
+^333333Dear, Boonthom...I was a fool...There is Sa-mhing Tig'...One who ....my remains... Please take...to Boonthom...	^333333Дорогий Бунтхоме...Я був дурнем...Там Тигр Са-мхі'...Той, хто ....мої рештки... Будь ласка, віднесіть...Бунтхому...
+Oh, my dear	О, мій дорогий
+old friend...	старий друже...
+Thank you for your trouble.	Дякую за клопіт.
+My friend left that box for me.	Мій друг залишив мені ту скриньку.
+But I guess he would wish to give that box to the person who found his remains.	Але, мабуть, він хотів би віддати її тому, хто знайде його рештки.
+If you wish to explore the building again, but you don't have any holy thread, feel free to ask me at anytime.	Якщо захочеш знову дослідити будівлю, а святих ниток у тебе немає, звертайся до мене будь-коли.
+Best of luck on your	Щасти тобі в
+expeditions, brave	експедиціях, хоробрий
+adventurer~	шукачу пригод~
+Lost the	Якось загубив
+holy threads	святі нитки,
+somehow, did you?	так?
+With the items you	З речей, що в тебе
+have, I'll simply	є, я просто
+make more of them.	зроблю ще.
+[Puraim]	[Пураїм]
+I feel it!	Я відчуваю!
+I can feel the	Я відчуваю
+power of holiness!	силу святості!
+It's coming from you!	Вона йде від тебе!
+I guess you can go ahead	Гадаю, ти можеш іти
+into the ruins. So that's	до руїн. То ось
+what you want? To explore	чого ти хочеш? Дослідити
+this area?	цю місцевість?
+I would suggest	Я б не радив
+against coming inside.	заходити всередину.
+Even the local people	Навіть місцеві
+fear this area.	бояться цього місця.
+If the Sa-mhing Tiger wasn't around, there would still be all the evil spirits in this place. Even with the holy thread, this place is still dangerous.	Якби не було Тигра Са-мхінг, тут однаково лишалися б усі злі духи. Навіть зі святою ниткою тут небезпечно.
+So what do you want?	То чого ти хочеш?
+Do you still want to	Ти все ще хочеш
+explore the area,	дослідити місцевість,
+adventurer?	шукачу пригод?
+No! I'm too afraid of the ruins now.	Ні! Тепер я надто боюся руїн.
+It seems you adventurers are tempted by the thrill of danger,	Схоже, вас, шукачів пригод, вабить гострота небезпеки,
+or you've all got some death wish.	або ви всі шукаєте смерті.
+Oh well, that's none of my business. After all, you already	Ну що ж, це не моя справа. Зрештою, у тебе вже
+have a holy spirit. Still, be careful. You might not want to go to the 2nd underground level of the ruins.	є святий дух. І все ж будь обережний. Може, не варто йти на 2-й підземний рівень руїн.
+As you Rune-Midgardians	Як кажуть у вас, у Rune-Midgard,
+say, 'curiousity killed the cat.'	«цікавість кота згубила».
+Anyway, go for it!	Хай там як, уперед!
+^3355FFHe shoved you off the hill	^3355FFВін зіштовхнув тебе з пагорба,
+and you plummet like a rock.^000000	і ти полетів униз, як камінь.^000000
+Good decision!	Правильне рішення!
+As I expected, you're	Як я й думав, ти
+smart enough not to	досить розумний, щоб не
+stupidly jeopardize your life.	ризикувати життям по-дурному.
+If I were you, I wouldn't	На твоєму місці я б
+even dare to approach	навіть не наважився підходити
+the ruins down over there.	до руїн он там унизу.
+Anyone who doesn't have the protection of a holy spirit will be easy game for the evil creatures living there. You'd be killed in	Кожен, хто не має захисту святого духу, стане легкою здобиччю для злих істот, що там живуть. Тебе вб'ють
+no time at all!	миттю!
+Go back, adventurer.	Повертайся, шукачу пригод.
+If you wish to explore	Якщо хочеш дослідити
+this area, you'd better	цю місцевість, краще
+show me some holy spirit.	покажи мені святий дух.
+So, how was your expedition?	То як твоя експедиція?
+I hope that the evil spirits will not follow you outside of the ruins, and haunt your dreams.	Сподіваюся, злі духи не підуть за тобою з руїн і не переслідуватимуть тебе в снах.
+^3355FFHe suddenly grabbed you	^3355FFВін раптом схопив тебе
+and hurled you up into the air!^000000	й підкинув у повітря!^000000
+^3355FFYou look down and see a pool	^3355FFТи дивишся вниз і бачиш вдалині
+of water in the distance. It looks like a long drop to the bottom.^000000	водойму. Схоже, падати до дна довго.^000000
+^3355FFYou are filled	^3355FFТебе охоплює
+with apprehension,	тривога,
+After all, if you fall down,^000000	Зрештою, якщо впадеш,^000000
+^2F2F4Fyou might get killed.^000000	^2F2F4Fможеш загинути.^000000
+with apprehension.	тривога.
+After all, if you fall down,	Зрештою, якщо впадеш,
+^3355FFThe Holy Thread in your pocket suddenly began to glow. You feel that something is near you...^000000	^3355FFСвята Нитка в твоїй кишені раптом засяяла. Ти відчуваєш, що щось поруч...^000000
+^3355FFYou find a piece of a stone slate with letters etched on it. It seems to be the 1st part of the slate.^000000	^3355FFТи знаходиш уламок кам'яної плити з вирізьбленими літерами. Схоже, це 1-ша частина плити.^000000
+^3355FFIt reads '^0000FFDo not enter the 2nd underground level^3355FF.' You are unable to read the rest of the message.^000000	^3355FFТам написано: «^0000FFНе входьте на 2-й підземний рівень^3355FF». Решту послання прочитати неможливо.^000000
+^3355FFYou find a piece of a stone slate with letters etched on it. It seems to be the 2nd part of the slate.^000000	^3355FFТи знаходиш уламок кам'яної плити з вирізьбленими літерами. Схоже, це 2-га частина плити.^000000
+^3355FFIt reads '^0000FF...is danger... You wil...^3355FF.' You are unable to read the rest of the message.^000000	^3355FFТам написано: «^0000FF...небезпека... Ви...^3355FF». Решту послання прочитати неможливо.^000000
+^3355FFYou find a piece of a stone slate with letters etched on it. It seems to be the 3rd part of the slate.^000000	^3355FFТи знаходиш уламок кам'яної плити з вирізьбленими літерами. Схоже, це 3-тя частина плити.^000000
+^3355FFIt reads '^0000FF...encounter... tiger...^3355FF.' You are unable to read the rest of the message.^000000	^3355FFТам написано: «^0000FF...зустрінете... тигра...^3355FF». Решту послання прочитати неможливо.^000000
+^3355FFYou find a piece of a stone slate with letters etched on it. It seems to be the 4th part of the slate.^000000	^3355FFТи знаходиш уламок кам'яної плити з вирізьбленими літерами. Схоже, це 4-та частина плити.^000000
+^3355FFIt reads '^0000FFYou must kill... In order to do... MUST... How to go... the 2nd underground level...^3355FF' You are unable to read the rest of the message.^000000	^3355FFТам написано: «^0000FFВи мусите вбити... Щоб зробити... МУСИТЕ... Як пройти... на 2-й підземний рівень...^3355FF» Решту послання прочитати неможливо.^000000
+^3355FFYou find a piece of a stone slate with letters etched on it. It seems to be the 5th part of the slate.^000000	^3355FFТи знаходиш уламок кам'яної плити з вирізьбленими літерами. Схоже, це 5-та частина плити.^000000
+^3355FFIt reads '^0000FFYou need more... Holy power... in order to...^3355FF' You are unable to read the rest of the message.^000000	^3355FFТам написано: «^0000FFВам потрібно більше... Святої сили... щоб...^3355FF» Решту послання прочитати неможливо.^000000
+^3355FFYou find a piece of a stone slate with letters etched on it. It seems to be the last part of the slate.^000000	^3355FFТи знаходиш уламок кам'яної плити з вирізьбленими літерами. Схоже, це остання частина плити.^000000
+^3355FFIt reads '^0000FFOtherwise, it's impossible...^3355FF' You are unable to read the rest of the message.^000000	^3355FFТам написано: «^0000FFІнакше це неможливо...^3355FF» Решту послання прочитати неможливо.^000000
+^3355FFThe holy threads	^3355FFСвяті нитки
+emanate a powerful sense	випромінюють потужне відчуття
+of safety and security.	безпеки й захищеності.
+With the protection of	Під захистом
+holiness, you begin your	святості ти починаєш
+descent into the 2nd level.^000000.	спуск на 2-й рівень.^000000.
+^3355FFYou find what seems to be the entrance to the 2nd level. However, you are filled with an overwhelming sense of dread. Somehow, you can't bring yourself to go down...^000000	^3355FFТи знаходиш щось схоже на вхід на 2-й рівень. Проте тебе охоплює нездоланний жах. Ти ніяк не можеш змусити себе спуститися...^000000
+^3355FFYou find half of the skeletal remains of a person sticking out from the ground. It seems to be the remains of Boonthom's comrade.^000000	^3355FFТи бачиш половину скелета людини, що стирчить із землі. Схоже, це рештки товариша Бунтхома.^000000
+^3355FFYou find a piece of paper beside the skeleton, as well as a box.^000000	^3355FFБіля скелета ти знаходиш аркуш паперу й скриньку.^000000
+^3355FFYou read what is written on the old sheet of paper. The letters have faded with age, and it is difficult to read.^000000	^3355FFТи читаєш, що написано на старому аркуші. Літери з часом вицвіли, читати важко.^000000
+^333333Dear, Boonthom,	^333333Дорогий Бунтхоме,
+I was a fool. There is 'Sa-mhing Tig'...One who ....my remains... Please take...to Boonthom...	Я був дурнем. Там «Тигр Са-мхі'...Той, хто ....мої рештки... Будь ласка, віднесіть...Бунтхому...
+^3355FFYou pick	^3355FFТи
+up the box.^000000	підбираєш скриньку.^000000
+[Einon]	[Ейнон]
+Do you know what the	Знаєш, яка
+most popular cuisine	найпопулярніша страва
+of this village is?	цього села?
+Ayotaya is world famous	Ayothaya славиться на весь світ
+for its regional cuisine, but	своєю місцевою кухнею, але
+out of all Ayotayan dishes,	з усіх айотайських страв
+'^3131FFTom Yum Goong^000000' is the best.	«^3131FFТом Ям Кунг^000000» — найкраща.
+Tom Yum Goong is a type	Том Ям Кунг — це дуже гострий
+of soup that is very spicy. Try it once, and you will be amazed by its profound taste. Try it twice, and you will be enraptured by its tantalizing aroma.	суп. Скуштуєш раз — і будеш вражений його глибоким смаком. Скуштуєш удруге — і будеш зачарований його спокусливим ароматом.
+It's really one of the most delicious foods in the world!	Це справді одна з найсмачніших страв у світі!
+Everyone in the world would	Кожен у світі хотів би
+want to try this at least once in his lifetime. So, would you like	скуштувати це хоч раз у житті. То хочеш
+to try some?	скуштувати?
+Sure thing.	Звісно.
+No, thanks. I hate spicy food.	Ні, дякую. Ненавиджу гостру їжу.
+Now who would be	Тож хто найкраще
+best for preparing	приготує тобі
+Tom Yum Goong for you?	Том Ям Кунг?
+Everyone in the village	Усі в селі
+knows how to make it, but	вміють його готувати, але
+I recommend that you go	раджу тобі зайти
+visit ^3131FFMali the Spicy^000000.	до ^3131FFМалі Гострої^000000.
+She is the best cook when it	Вона найкраща кухарка, коли
+comes to Tom Yum Goong!	йдеться про Том Ям Кунг!
+Why don't you ask her	Чому б не попросити її
+to cook you some?	приготувати тобі?
+However, when you	Проте якщо
+change your mind,	передумаєш,
+Ah, you wanna know	А, хочеш знати,
+where ^3131FFMali the Spicy^000000 is?	де ^3131FFМалі Гостра^000000?
+Well, there's not too many places	Ну, не так багато місць,
+a cook would stay other than in	де була б кухарка, крім
+a restaurant, right? Hahaha~	ресторану, правда? Ха-ха-ха~
+Golden Ayotaya...	Золота Ayothaya...
+Although I've grown	Хоч я й виріс
+up in this village,	у цьому селі,
+I still think my village	я досі вважаю своє село
+is magnificient and beautiful.	величним і гарним.
+Wouldn't you agree with me?	Хіба ти не згоден?
+[Mali the Spicy]	[Малі Гостра]
