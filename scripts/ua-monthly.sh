@@ -27,7 +27,7 @@ DB_LOG=log
 CNF=$(mktemp)   # the client options in a root-only file: no password on the command line
 trap 'rm -f "$CNF"' EXIT
 chmod 600 "$CNF"
-printf '[client]\nhost=%s\nport=%s\nuser=%s\n' "$DB_HOST" "$DB_PORT" "$DB_USER" > "$CNF"
+printf '[client]\nhost=%s\nport=%s\nuser=%s\nskip-ssl\n' "$DB_HOST" "$DB_PORT" "$DB_USER" > "$CNF"
 [ -n "$DB_PASS" ] && printf 'password="%s"\n' "$DB_PASS" >> "$CNF"
 CNF_MAIN=$CNF; CNF_LOG=$CNF
 if ! mysql --defaults-file="$CNF" -N -e "SHOW DATABASES" | grep -qx "$DB_LOG"; then DB_LOG=""; fi
