@@ -69671,3 +69671,603 @@ Nice, I've been waiting	Чудово, я на тебе чекав.
 for you. As you can see,	Як бачиш,
 I'm having trouble handling	мені важко впоратися
 all of these packages here.	з усіма цими пакунками.
+Wait, Kazien is	Стривай, Казієн —
+your brother? That's	твій брат? Дивно,
+weird, you figure he	думаєш, він би
+would mention that.	це згадав.
+Oh, yeah, he's been like	О, так, він такий
+that ever since we lived	відтоді, як ми жили
+in Lighthalzen's slums.	в нетрях Lighthalzen.
+Luckily, he joined the	На щастя, він пішов до
+corporation and helped	корпорації й допоміг
+us improve our lots in life...	нам покращити наше життя...
+That's why I appreciate the	Тому я ціную те,
+fact that he lets me work for	що він дозволяє мені працювати на
+him. I can't let him down.	нього. Я не можу його підвести.
+Anyway, back to business: we	Хай там як, до справи: ми
+gotta deliver these goods to	маємо доставити ці товари до
+I have to ensure that these	Я маю подбати, щоб ці
+packages aren't damaged or	пакунки не пошкодили й
+stolen by thieves. Your job is	не вкрали злодії. Твоє завдання —
+to go to Izlude, find Mr. Ahman	вирушити до Izlude, знайти пана Ахмана
+at the Airport, and tell him that his orders have safely arrived.	в Аеропорту й сказати йому, що його замовлення благополучно прибули.
+Once you tell Mr. Ahman	Щойно ти передаси панові Ахману
+that message, he'll take	це повідомлення, він сам
+care of picking up his own	подбає про те, щоб забрати свої
+packages. But yeah, I need	пакунки. А мені тим часом треба
+to stay behind to guard these	залишитися й охороняти ці
+products in the meantime.	товари.
+[Ahman]	[Ахман]
+Oh, hello. I've heard	О, вітаю. Я чув,
+that you had to quit.	що вам довелося піти.
+It's quite a pity, really.	Справді шкода.
+If it weren't for you, some	Якби не ви, деякі
+of my packages would have	з моїх пакунків
+been destroyed by those thugs.	знищили б ті бандити.
+taking a break? Besides,	відпочиваєте? До того ж
+Lyozien is still waiting for	Ліозієн досі чекає на
+you the Airship, isn't he?	вас на повітряному кораблі, хіба ні?
+Oh, have my packages	О, мої пакунки
+arrived? Good, good.	прибули? Добре, добре.
+I appreciate all of your	Я ціную всю вашу
+hard work. I'm surprised	тяжку працю. Дивуюся, що
+they haven't hired you	вас досі не взяли
+full time by now.	на повну ставку.
+You seem really pale. Oh	Ви дуже бліді. Ну
+well, you'll have plenty of	що ж, у вас буде вдосталь
+time to relax on the Airship.	часу відпочити на повітряному кораблі.
+Oh, and don't worry, I'll	О, і не хвилюйтеся, я
+take care of the packages.	подбаю про пакунки.
+Oh, hello. I'm not	О, вітаю. Я зараз
+expecting any packages	не чекаю жодних
+at this moment, although	пакунків, хоча
+I'm aware that there are a	знаю, що є
+few deliveries in queue, but shouldn't you be in Lighthalzen?	кілька доставок у черзі, але хіба ви не маєте бути в Lighthalzen?
+Shouldn't you be on	Хіба вам не слід
+your way and report to	вирушати й доповісти
+Lyozien? You should hurry	Ліозієну? Поспішіть,
+before the Airship takes off.	поки повітряний корабель не відлетів.
+Ah, it's you again.	А, це знову ви.
+I assume that means that	Гадаю, це означає, що
+my packages have arrived	мої пакунки прибули
+safely. Is that right?	благополучно. Так?
+Actually, this time we 	Власне, цього разу на нас
+were attacked by a group	напала група
+of thugs, so I was wondering	бандитів, тож мені було цікаво,
+if you knew anything about it... 	чи ви щось про це знаєте...
+They attacked again?	Вони знову напали?
+Oh, that isn't good.	О, це недобре.
+Well, I have no idea	Що ж, я гадки не маю,
+what's going on. I wish	що відбувається. Хотів би
+I had some idea of what	я знати, що
+they were up to, really.	вони задумали, справді.
+For now, you should	Поки що вам слід
+go and report to Lyozien.	піти й доповісти Ліозієну.
+I assume that you protected	Гадаю, ви захистили
+my packages, so thank you	мої пакунки, тож дякую
+for your diligent work. Now, I shall pick up what I ordered...	за сумлінну роботу. А тепер я заберу своє замовлення...
+Shouldn't you be getting	Хіба вам не слід сісти
+on the Airship and heading	на повітряний корабель і вирушити
+back to the Schwaltzvalt	назад до Республіки
+Republic? There are more	Schwartzvald? Там ще
+deliveries in queue, you know.	доставки в черзі, знаєте.
+Thank you for letting me	Дякую, що повідомили,
+know that my order has arrived.	що моє замовлення прибуло.
+You should go back to Lyozien	Вам слід повернутися до Ліозієна,
+now so you can finish your job.	щоб закінчити роботу.
+Perhaps I'll see you again	Можливо, ще побачимося
+sometime, adventurer.	колись, шукачу пригод.
+Hmm, can you really	Гм, чи можна справді
+call this place an Airport?	назвати це місце Аеропортом?
+It's far too small, wouldn't	Воно надто маленьке, хіба
+you agree? Still, I kind of	ні? Утім, мені навіть
+enjoy sitting around here.	подобається тут посидіти.
+Excuse me, but do	Перепрошую, ви
+you know where I can	не знаєте, де я можу
+find a man named Ahman?	знайти чоловіка на ім'я Ахман?
+I have a message for him.	У мене для нього повідомлення.
+I'm Ahman, how can--	Я Ахман, чим мо--
+Oh! You must be here to	О! Ви, мабуть, прийшли
+tell me that my packages	сказати, що мої пакунки
+have arrived. Am I correct?	прибули. Я правий?
+Y-yes. That's right.	Т-так. Саме так.
+Your packages have	Ваші пакунки
+arrived and they're	прибули, і їх
+being guarded until	охороняють, поки
+you come to pick them up.	ви не прийдете їх забрати.
+Ah, that's very good to	А, дуже добре це
+know. Say, are you a new	знати. Скажіть, ви новий
+worker for Lyozien and Kazien?	працівник Ліозієна й Казієна?
+I don't believe I've seen you	Здається, я вас тут раніше не
+around before. Have they finally started hiring part timers?	бачив. Вони нарешті почали наймати підробітників?
+Actually, I'm working for	Власне, я працюю на
+them part time. I heard	них на підробітку. Я чув,
+they were really busy, so	що вони дуже зайняті, тож
+I sort of volunteered my time.	я ніби зголосився допомогти.
+I suppose that you	Гадаю, ви
+also don't know what's	теж не знаєте, що
+being delivered in these	доставляють у цих
+packages, just like Lyozien.	пакунках, як і Ліозієн.
+Well, it's all confidential	Що ж, це все одно конфіденційна
+information anyway, so don't	інформація, тож не
+worry about it. Thank you for	переймайтеся. Дякую, що
+notifying me about the delivery.^FFFFFF  ^000000 Now, you should go back and 	повідомили про доставку.^FFFFFF  ^000000 А тепер вам слід повернутися й
+tell Lyozien. Take care now~	сказати Ліозієну. Бережіть себе~
+[Bully]	[Хуліган]
+Damn it! N-next time...	Чорт! Н-наступного разу...
+Next time we'll g-get rid	Наступного разу ми п-позбудемося
+of those damned packages!	цих клятих пакунків!
+^333333*Cough cough*^000000 For now, we	^333333*Кхе кхе*^000000 А поки що ми
+retreat and fight another day!	відступаємо, щоб битися іншого дня!
+^3355FFHey-- there's a slit	^3355FFГей-- на обгортці одного
+in the wrapping on one	з пакунків є
+of the packages. It was	розріз. Мабуть, вона
+probably ripped a little	трохи порвалася,
+while you were fighting.^000000	поки ти бився.^000000
+^3355FFYou peek through the	^3355FFТи зазираєш у
+slit in the wrapping	розріз в обгортці,
+that is covering one	що вкриває один
+of the packages.^000000	з пакунків.^000000
+Oh... my God!	О... Боже мій!
+These are... These are	Це... Це
+weapons of mass destruction.	зброя масового знищення.
+There's even parts for assembling guardians, the kinds that usually	Тут навіть деталі для складання guardian, таких, що зазвичай
+defend those Guild Castles...	захищають Замки гільдій...
+-Don't you have anything to protect, huh?- 	-Хіба тобі нема чого захищати, га?-
+-Are you sure that you're always doing the right thing?-	-Ти певен, що завжди чиниш правильно?-
+Answer me! Answer me! Answer meee!	Відповідай мені! Відповідай! Відповіда-а-ай!
+.............Damn it.	.............Чорт.
+[Chang Pai]	[Чан Пай]
+We are ready to serve you~!	Ми раді вам служити~!
+Now, go ahead and go upstairs~!	А тепер прошу, підніміться нагору~!
+^666666*Yawn...*^000000	^666666*Позіх...*^000000
+Wait, who are you?!	Стривайте, хто ви?!
+Put that down and get	Покладіть це й
+of out here right now!	забирайтеся звідси негайно!
+^3131FFYou have failed^000000	^3131FFТобі не вдалося^000000
+^3131FFto steal the pot.^000000	^3131FFвкрасти горщик.^000000
+Sleepy...	Хочеться спати...
+Who are you!?	Хто ви!?
+Hey, I got a thief here!	Гей, у мене тут злодій!
+[Huang Jia Xian]	[Хуан Цзя Сянь]
+Sorry for making you wait. If you wish to rest, please go upstairs.	Вибачте, що змусила чекати. Якщо бажаєте відпочити, прошу нагору.
+Recently, many tourists are visiting Louyang and although business is great, we're now	Останнім часом Louyang відвідує багато туристів, і хоча справи йдуть чудово, ми тепер
+busier than ever.	зайняті як ніколи.
+I don't even	У мене навіть
+have time to eat.	немає часу поїсти.
+I'm starving...!	Я така голодна...!
+Ehhhh...	Е-е-е...
+Forgive me...	Пробачте...
+...Zzzzz...Zzzz...	...Хррр...Хррр...
+Hey, what	Гей, що
+are you doing?	ви робите?
+*Yawn...*	*Позіх...*
+So very tired...	Так втомилася...
+Hey, what are you	Гей, що ви
+doing here? Are you	тут робите? Ви
+a Thief?! Somebody help!	злодій?! Допоможіть!
+There's a Thief!	Тут злодій!
+[Ya Hua]	[Я Хуа]
+We have many rooms	У нас багато вільних
+available! Why don't	кімнат! Чому б вам
+you go upstairs?	не піднятися нагору?
+Oh, if by any chance you came to try the Dragon Soup, I'm sorry, but it's no longer availalbe.	О, якщо ви випадково прийшли скуштувати Драконячий суп, вибачте, але його більше немає.
+But don't be too disappointed, we serve many other delicious foods that you can choose from!	Але не засмучуйтеся надто, ми подаємо багато інших смачних страв на вибір!
+you're doing here?!	що ви тут робите?!
+Put that down and	Покладіть це й
+leave right now!	негайно йдіть!
+Eyelids...	Повіки...
+Getting...	Стають...
+Heavier...	Важчими...
+Are you a Thief?!	Ви злодій?!
+Get out of here!!	Геть звідси!!
+[Wang Shi Long]	[Ван Ши Лун]
+Hm? Aren't you a customer? I am Wang Shi Long, the chef of this restaurant.	Гм? Ви не відвідувач? Я Ван Ши Лун, кухар цього ресторану.
+My family has served food to Lord Bai Long for a long time. This restaurant is own by my family and I am the successor.	Моя родина давно готує їжу для Владики Бай Луна. Цей ресторан належить моїй родині, і я — спадкоємець.
+Every dish my family cooks is counted among the most delicious food in Louyang.	Кожна страва, яку готує моя родина, вважається однією з найсмачніших у Louyang.
+Our Dragon Soup won especially high praise from our Lord Bai Long.	Наш Драконячий суп особливо високо оцінив наш Владика Бай Лун.
+I'm also proud to tell you that my family only uses the freshest, highest quality ingredients for our dishes.	Я також із гордістю скажу, що моя родина використовує для страв лише найсвіжіші, найякісніші інгредієнти.
+We have been popular in Louyang for hundreds and hundreds of years because of the quality of our gourmet food.	Ми популярні в Louyang сотні й сотні років завдяки якості нашої вишуканої їжі.
+Recently, though, I've had a bad feeling that someone is trying to take over our restaurant...	Останнім часом, однак, у мене погане передчуття, що хтось намагається захопити наш ресторан...
+Oh, well. Maybe I'm in a different mood because of some other reason. It's probably nothing.	Ну що ж. Може, я просто не в настрої з якоїсь іншої причини. Мабуть, нічого страшного.
+^666666*Moans and Cries*^000000	^666666*Стогони й плач*^000000
+I guess this is it...!	Мабуть, це кінець...!
+The end of my family's glory.	Кінець слави моєї родини.
+Someone stole the base broth	Хтось украв основу бульйону
+of my Dragon Soup!	мого Драконячого супу!
+What should I do, now?	Що мені тепер робити?
+Without Dragon Soup, my family's restaurant will now just be like all the others...	Без Драконячого супу ресторан моєї родини стане таким, як усі інші...
+Hello, are you	Вітаю, ви
+one of our customers?	наш відвідувач?
+I am Wang Shi Long,	Я Ван Ши Лун,
+the chef of this	кухар цього
+restaurant.	ресторану.
+My family has served food	Моя родина давно готує їжу
+to Lord Bai Long for a long time. This restaurant has been handed down the family line, and I am the successor~	для Владики Бай Луна. Цей ресторан передається в родині з покоління в покоління, і я — спадкоємець~
+Our specialty dish, Dragon Soup, won especially high praise from Lord Bai Long, who is known for	Нашу фірмову страву, Драконячий суп, особливо високо оцінив Владика Бай Лун, відомий
+his extremely discerning sense of taste.	своїм надзвичайно вибагливим смаком.
+I'm also proud to say that we cook with only the freshest and highest quality ingredients.	Я також із гордістю скажу, що ми готуємо лише з найсвіжіших і найякісніших інгредієнтів.
+We've always been popular in Louyang for hundreds and hundreds of years because of our high quality gourmet cuisine.	Ми завжди були популярні в Louyang сотні й сотні років завдяки нашій якісній вишуканій кухні.
+In this dry and hot weather,	У цю суху й спекотну погоду
+Dragon Soup is the best food for any appetite. I suggest that you try a bowl. You'll be quite pleased!	Драконячий суп — найкраща страва для будь-якого апетиту. Раджу скуштувати миску. Ви будете дуже задоволені!
+Hey, what do you	Гей, що ви
+think you're doing?!	собі думаєте?!
+Let go of that, and	Відпустіть це й
+get outta here!	забирайтеся звідси!
+What are you doing?!	Що ви робите?!
+G-Get out of here!	Г-геть звідси!
+[Jiu Lian Bu]	[Цзю Лянь Бу]
+Hey~	Гей~
+What's up?	Як справи?
+I don't like hanging around too many people, so I came here. Listening to this stream really puts my mind at ease.	Я не люблю бути серед багатьох людей, тож прийшов сюди. Слухати цей струмок дуже заспокоює.
+No offense, but I'm upset	Без образ, але мене дратує
+at the sheer number of tourists coming over to Louyang. Sure, I can understand that our town is attractive and has beautiful sights.	величезна кількість туристів, що приїжджають до Louyang. Звісно, я розумію, що наше місто привабливе й має гарні краєвиди.
+But I just can't stand crowds of people. People gather like sheep	Але я просто не терплю натовпів. Люди збігаються, як вівці,
+to any place that they hear is popular, and that really bugs me!	до будь-якого місця, про яке чують, що воно популярне, і це мене справді дратує!
+Speaking of which, there's even	До речі, у Louyang є навіть
+a place in Louyang that's just like that. Man, I hate that restaurant!	таке місце. Чоловіче, ненавиджу той ресторан!
+What restaurant?	Який ресторан?
+West of Louyang, there's	На заході Louyang є
+a restaurant built on a pond. It's been around for a long time, selling food for ridiculous prices!	ресторан, збудований на ставку. Він існує давно й продає їжу за шалені ціни!
+Oh sure, the food and flavors	О, звісно, тамтешня їжа й смаки
+there have a long history, but I don't think that justifies how they charge their patrons!	мають давню історію, але не думаю, що це виправдовує те, скільки вони беруть із відвідувачів!
+As a young man	Як молодий чоловік,
+who loves his town,	що любить своє місто,
+I can't let them manipulate my people like that!	я не можу дозволити їм так маніпулювати моїми людьми!
+But everyone here already knows who I am, so I can't do anything! I've already had one too many, shall we say, 'incidents' with the people living here already.	Але тут усі вже знають, хто я, тож я нічого не можу вдіяти! У мене вже було забагато, скажімо так, «інцидентів» із тутешніми мешканцями.
+I've been caught for tagging walls, shoplifting, scamming, stealing a few girlfriends... So yeah, I'm not exactly known as a sterling citizen.	Мене ловили на графіті, крадіжках у крамницях, шахрайстві, відбиванні кількох дівчат... Тож так, я не надто зразковий громадянин.
+Say, wait a minute. The local people around here aren't too familiar with you. Hmmm...	Стривай-но. Місцеві тебе не дуже знають. Гм-м...
+Would you sneak into that restaurant and steal the	Чи не прокрадешся ти до того ресторану й не вкрадеш
+^3131FFDragon Soup Broth^000000 for me?	для мене ^3131FFDragon Soup Broth^000000?
+The Dragon Soup Broth is the backbone for the restaurant	Dragon Soup Broth — основа таємного рецепта
+owner's secret recipe.	власника ресторану.
+But they've been cheating their customers by watering that broth down and selling it for a ridiculous price! Serves them right if their secrets were stolen!	Але вони обдурюють відвідувачів, розбавляючи цей бульйон і продаючи його за шалену ціну! Так їм і треба, якщо їхні таємниці вкрадуть!
+If you can steal some of the broth, I'll pay you back. So whaddya say?	Якщо зможеш украсти трохи бульйону, я тобі заплачу. То що скажеш?
+I'll do it!	Я це зроблю!
+No, stealing is wrong.	Ні, красти погано.
+Grrrrreat!	Чу-у-удово!
+I knew you'd	Я знав, що ти
+see things my way!	мене зрозумієш!
+Okay, the restaurant is at the West side of Louyang. But you gotta be careful. The workers there watch over that broth like freakin' hawks!	Гаразд, ресторан на західному боці Louyang. Але будь обережний. Працівники там стережуть той бульйон, як кляті яструби!
+When you finally steal the broth, make sure you bring it without spilling any. Okay? Good luck~	Коли нарешті вкрадеш бульйон, принеси його, не розливши ні краплі. Гаразд? Щасти~
+Stealing?	Красти?
+You may have	Може, ти й
+a point there.	маєш рацію.
+But then, that restaurant has been doing that to their customers for years! So, technically, we'd just be stealing back.	Але той ресторан роками так чинить зі своїми відвідувачами! Тож, технічно, ми б просто крали назад.
+That joint isn't even that great. I mean, it's so obvious that they rip off their customers! Dragon Soup?! More like... Dragon Crap Soup!	Той заклад навіть не такий уже й гарний. Тобто очевидно ж, що вони обдирають відвідувачів! Драконячий суп?! Радше... Драконячий суп із лайна!
+Whoa, I thought you were on your way to the restaurant. You better get a move on.	Ого, я думав, ти вже йдеш до ресторану. Краще поквапся.
+Alright then, pal. Make sure the guys who work there don't catch you. Good luck~	Гаразд, друже. Дивися, щоб працівники тебе не спіймали. Щасти~
+Wow! You made it!	Ого! Тобі вдалося!
+^3355FFJiu Lian Bu takes	^3355FFЦзю Лянь Бу робить
+a hearty sip of the	добрячий ковток
+broth you've managed	бульйону, який тобі вдалося
+to steal for him.^000000	для нього вкрасти.^000000
+Ohhhh man....	О-о-ох, чоловіче....
+This is soooo not Dragon Soup Broth. Sorry, but would you go	Це зовсім не Dragon Soup Broth. Вибач, але чи не підеш
+and try to get it again?	спробувати ще раз?
+You made it!	Тобі вдалося!
+Ooooh. Ooh yeah.	О-о-ох. О так.
+This is the stuff.	Це те, що треба.
+Muhahahahahaha~!	Муа-ха-ха-ха-ха-ха~!
+This'll put the chef	Тепер кухар ще довго
+in agony for a while!	мучитиметься!
+Good job, chum! Heh heh heh, because you risked your neck for me, I'm gonna show you an awesome place! Just follow me~	Гарна робота, друзяко! Хе-хе-хе, раз ти ризикував заради мене головою, я покажу тобі одне чудове місце! Просто йди за мною~
+So how ya been, ya smooth criminal? You wanna visit that place again?	То як справи, вправний злочинцю? Хочеш знову відвідати те місце?
+Sure, let's go~	Звісно, ходімо~
+Nah, maybe next time.	Ні, може, наступного разу.
+Let's get	Ну що,
+a groove on.	погнали.
+Not in the mood, eh?	Не в настрої, га?
+No prob. But feel free	Без проблем. Але не соромся
+to come see me whenever	приходити до мене, коли
+you want.	захочеш.
+Wha...?	Що...?
+Hey, who are you? If you don't got anything to say to me, then get lost!	Гей, хто ти? Якщо тобі нічого мені сказати, то забирайся!
+Prettiest place	Найгарніше місце
+in Louyang, isn't it?	в Louyang, правда?
+Whenever I'm depressed	Щоразу, коли мені сумно
+or need to relax, I just sit here in enjoy the breeze. It helps me forget all my worries.	чи треба розслабитися, я просто сиджу тут і насолоджуюся вітерцем. Це допомагає забути всі турботи.
+Heh heh, the best part is, this place is far away from my older sister. Man, that woman can nag, nag, nag, all day long.	Хе-хе, найкраще те, що це місце далеко від моєї старшої сестри. Чоловіче, ця жінка вміє пиляти, пиляти, пиляти весь день.
+Why don't you sit down and close your eyes, and feel that soothing wind. It's pretty refreshing...	Чому б тобі не сісти, не заплющити очі й не відчути цей заспокійливий вітер. Він дуже освіжає...
+Also...	А ще...
+I'm a little	Я трохи
+embarrassed to	соромлюся
+say this but...	це казати, але...
+I'm the kind of guy who speaks his mind. If there's something you just wanna say, but can't, it's kind of like poison in your mind.	Я з тих, хто говорить що думає. Якщо є щось, що тобі хочеться сказати, але не можеш, це як отрута в голові.
+You know what I'm talking about, right? If you bottle something up inside of you, it just causes you anxiety you don't need.	Ти ж розумієш, про що я? Якщо тримаєш щось у собі, це лише викликає непотрібну тривогу.
+This is what you do.	Ось що треба робити.
+Clench your fist, take	Стисни кулак, зроби
+a deep breath.	глибокий вдих.
+And just yell	І просто кричи
+whatever you want!	все, що хочеш!
+If you don't know	Якщо не знаєш
+the words, just	слів, просто
+screaming will do.	покричи.
+Let everything out!	Випусти все назовні!
+Ready~!	Готовий~!
+Say it out loud!	Скажи це вголос!
+So, how do you feel?	Ну, як почуваєшся?
+Don't you feel better now? Hahaha~	Хіба тобі не легше? Ха-ха-ха~
+So from now on, whenever you	Тож відтепер, щоразу, коли
+wanna relieve yourself of stress, come see me and we'll come back to this place. Call it my way of saying thanks.	захочеш зняти стрес, приходь до мене, і ми повернемося сюди. Вважай це моєю подякою.
+Whaddya wanna do?	Що хочеш робити?
+Shout.	Кричати.
+Leave.	Піти.
+So, how do you feel? Don't you feel better now?	Ну, як почуваєшся? Хіба тобі не легше?
+Ahhh...	А-а-ах...
+Alright, let's	Гаразд,
+get a groove on.	погнали.
+Hey, pal~! This is my turf! Whaddya think you're doin' here?!	Гей, друже~! Це моя територія! Що ти тут, на твою думку, робиш?!
+outta here.	забирайся звідси.
+^3131FFBeneath the shadows,	^3131FFУ тіні
+you find a large pot filled with dark, red liquid. What do you	ти знаходиш великий горщик, повний темної червоної рідини. Що ти
+want to do?^000000 	хочеш зробити?^000000
+Take the pot.	Взяти горщик.
+Look for another pot.	Пошукати інший горщик.
+^3131FFYou take a careful look around.	^3131FFТи уважно роззираєшся.
+It wouldn't be wise to steal this now if anyone is watching.^000000	Не варто красти це зараз, якщо хтось дивиться.^000000
+^3131FFThe restaurant doesn't seem busy right now, so there's only a few employees and customers.^000000	^3131FFУ ресторані зараз, схоже, не людно, тож тут лише кілька працівників і відвідувачів.^000000
+^3131FFOnly the restaurant	^3131FFТут лише
+employees are around,	працівники ресторану,
+and they busy chatting	і вони заклопотано балакають
+amongst each other.^000000	між собою.^000000
+^3131FFThe restaurant is filled	^3131FFРесторан повний
+with customers, and the	відвідувачів і
+hustle and bustle of the	метушні працівників
+restaurant employees.^000000	ресторану.^000000
+^3131FFEveryone seems so busy	^3131FFУсі, схоже, такі зайняті
+and preoccupied that they don't	й заклопотані, що не
+notice you approach the pot.^000000	помічають, як ти підходиш до горщика.^000000
+^3131FFSince the restaurant	^3131FFОскільки ресторан
+is closed, the whole place	зачинено, тут
+is completely quiet. The	цілковита тиша.
+employees are all asleep.^000000	Працівники всі сплять.^000000
+^3131FFYou carefully lift the pot, and although it's heavy, you think	^3131FFТи обережно піднімаєш горщик, і хоча він важкий, думаєш,
+you can carry it.^000000	що зможеш його нести.^000000
+^3131FFAll you have	^3131FFТепер тобі лишилося
+to do now is get	тільки
+away from this restaurant	вибратися з ресторану
+without getting caught...^000000	так, щоб тебе не спіймали...^000000
+^3131FFYou decide to^000000	^3131FFТи вирішуєш^000000
+^3131FFlook for another pot.^000000	^3131FFпошукати інший горщик.^000000
+^3131FFYou found a pot.^000000	^3131FFТи знайшов горщик.^000000
+^3131FFHowever, it's empty.^000000	^3131FFОднак він порожній.^000000
+[Chef]	[Кухар]
+Please, do not	Будь ласка, не
+touch the pots!	чіпайте горщиків!
+you find a large pot filled with dark, red liquid.^000000 	ти знаходиш великий горщик, повний темної червоної рідини.^000000
+want to do?^000000	хочеш зробити?^000000
+^3131FFYou decided to^000000	^3131FFТи вирішив^000000
+^3131FFYou found	^3131FFТи знайшов
+an empty pot.^000000	порожній горщик.^000000
+you find a large pot filled with dark, red liquid.^000000	ти знаходиш великий горщик, повний темної червоної рідини.^000000
+[Jin Wei Ling]	[Цзінь Вей Лін]
+I used to be	Колись я був
+an enthusiastic	завзятим
+martial artist.	майстром бойових мистецтв.
+Although I became an	Хоча я став
+assistant chef for a living, I always think of myself as a martial artist first.	помічником кухаря, щоб заробляти на життя, я завжди вважаю себе передусім майстром бойових мистецтв.
+So, I decided to reflect the spirit of the martial arts into my cooking. We are often very busy when there are many customers.	Тож я вирішив вкласти дух бойових мистецтв у своє куховарство. Ми часто дуже зайняті, коли багато відвідувачів.
+When we're busy, I can use my martial arts to cook cuisine much more quickly! Hahaha~ Martial arts can be very practical!	Коли ми зайняті, я можу за допомогою бойових мистецтв готувати страви набагато швидше! Ха-ха-ха~ Бойові мистецтва можуть бути дуже практичними!
+Waaa-!!!!	Ва-а-а-!!!!
+Waaa Taaah-!!!!!	Ва-а-а Та-а-ах-!!!!!
+Waaa...	Ва-а-а...
+^3355FF* Chop chop chop chop chop *^000000	^3355FF* Шинк шинк шинк шинк шинк *^000000
+Hahahaha! Look these perfect vergetable slices! Muhahahaha!!	Ха-ха-ха-ха! Подивіться на ці ідеальні скибочки овочів! Муа-ха-ха-ха-ха!!
+I will continue to hone my martial arts through cooking!	Я й далі вдосконалюватиму свої бойові мистецтва через куховарство!
+Wait! Who are you!	Стій! Хто ти!
+Put that pot down	Постав той горщик
+and get out of	і забирайся
+here right now!	звідси негайно!
+[Li Min]	[Лі Мінь]
+^666666*Sigh*^000000 I am so disappointed. I came all the way down here to taste the food! I can't believe they don't sell it anymore!	^666666*Зітх*^000000 Я так розчарована. Я приїхала аж сюди, щоб скуштувати цю страву! Не можу повірити, що її більше не продають!
+The worst part is that I'm already addicted to the taste! ^666666*Sob...*^000000	Найгірше те, що я вже залежна від цього смаку! ^666666*Схлип...*^000000
+Well, I don't really	Ну, я насправді не
+live here in Louyang.	живу тут, у Louyang.
+Still, I come here often	Але навідуюся сюди досить
+enough to visit.	часто.
+I just returned	Я щойно повернулася,
+because I've got	бо мені страшенно
+a huge craving for the	захотілося
+food I tasted here	їжі, яку я тут куштувала
+a while ago.	якийсь час тому.
+For some reason, I can't forget it. I can't get it out of my mind!	Чомусь я не можу її забути. Не можу викинути її з голови!
+The taste, the texture.	Смак, текстура.
+The sweetness, melting down into my mouth, and its tempting scent lingering on my lips...	Солодкість, що тане в роті, і її спокусливий аромат, що лишається на губах...
+Ummmmm...	М-м-м-м-м...
+Royal Jelly!	Royal Jelly!
+It makes my	У мене аж
+mouth water~	слинка тече~
+[Liu Jia Lim]	[Лю Цзя Лім]
+Do you know what was this restaurant's best dish throughout all of its history? Dragon Soup!	Знаєте, яка страва була найкращою в цьому ресторані за всю його історію? Драконячий суп!
+Its delicate taste comes from	Його тонкий смак походить від
+a broth extracted from pure meat that does not contain any fat. So it's also a very popular diet food for the ladies.	бульйону, звареного з чистого м'яса без жодного жиру. Тож це ще й дуже популярна дієтична страва серед жінок.
+I'm not sure what happened,	Не знаю, що сталося,
+but people say this restaurant no longer sells Dragon Soup.	але кажуть, що цей ресторан більше не продає Драконячий суп.
+Was it because of the price...?	Може, через ціну...?
+Do you know what's the best dish at this restaurant? It's Dragon Soup! They've been selling it here for as long as this restaurant has been around.	Знаєте, яка найкраща страва в цьому ресторані? Драконячий суп! Його тут продають відтоді, як існує цей ресторан.
+It's tasty and really good for your health. Why don't you order a bowl? I've never known anyone to taste Dragon Soup and not love it!	Він смачний і дуже корисний для здоров'я. Чому б вам не замовити миску? Я ще не знав нікого, кому б не сподобався Драконячий суп!
+[Chi Wu Ping]	[Чі У Пін]
+I don't feel good...	Мені недобре...
+So... Totally out of it...	Так... Зовсім розбитий...
+Oh, my aching body!	Ох, моє ниюче тіло!
+All my muscles are sore...	Усі м'язи болять...
+There's only one thing that could cure all of this agonizing... pain...	Є лише одне, що могло б вилікувати весь цей нестерпний... біль...
+Hey kid~!	Гей, малий~!
+You don't look like a local!	Ти не схожий на місцевого!
+Why don't you follow the road ahead and check out the big restaurant?	Чому б тобі не пройти далі дорогою й не заглянути до великого ресторану?
+The soup that they sell there is probably the healthiest food you can ever find.	Суп, який там продають, — мабуть, найкорисніша їжа, яку тільки можна знайти.
+I guess you could eat	Гадаю, тобі варто з'їсти
+some of that soup	трохи того супу
+for your health.	для здоров'я.
+You seem to need	Схоже, тобі потрібен
+that soup to ease	той суп, щоб зняти
+the fatigue of your	втому з тіла
+body and mind.	й розуму.
+[Jiu Chi Ling]	[Цзю Чі Лін]
+There's a strange rumor going around that the restaurant is no longer selling Dragon Soup...	Ходять дивні чутки, що ресторан більше не продає Драконячий суп...
+my brother did	мій брат знову щось
+something bad again!?	накоїв!?
+I hope not! If he did...	Сподіваюся, ні! Якщо так...
+What am I supposed to do?!	Що мені тоді робити?!
+I'm worried about my brother.	Я хвилююся за брата.
+He's young, rebellious and doesn't listen to anybody...	Він молодий, бунтівний і нікого не слухає...
+He just left the	Він щойно пішов
+house while he was	з дому,
+complaining about	скаржачись на
+that restaurant...	той ресторан...
+^666666*Sigh~~*^000000	^666666*Зі-і-ітх~~*^000000
+I'm not gonna let him	Цього разу я не дам йому
+get away this time!	вийти сухим із води!
+^3355FFWait a minute! Right now, you're over weight, so you cannot receive more items. Please store some of your things in Kafra Storage and try again.^000000	^3355FFХвилинку! Зараз у тебе перевантаження, тож ти не можеш отримати більше предметів. Будь ласка, поклади частину речей у Kafra Storage і спробуй знову.^000000
+[Hua Tuo]	[Хуа То]
+There are many pressure points on the human body. Ever since ancient times, it has been believed that each pressure point was limited	На людському тілі багато точок впливу. З давніх-давен вважалося, що кожна точка обмежена
+to its role and functions.	своєю роллю та функціями.
+However, as I studied and experimented with every pressure point, I came to the conclusion that the use of pressure points, depending on the circumstances,	Однак, вивчаючи й експериментуючи з кожною точкою, я дійшов висновку, що використання точок залежно від обставин
+can produce different results.	може давати різні результати.
+Few pressure points tend to show the same symptoms, regardless of the problem. Most of the time, the effects of pressure points will differ depending on the body's health or the time of day.	Небагато точок дають ті самі симптоми незалежно від проблеми. Здебільшого дія точок залежить від здоров'я тіла чи часу доби.
+For instance, the pressure point located on the upper side of navel is the most vulnerable point.	Наприклад, точка над пупком — найвразливіша.
+If pressed the wrong way, it can cause death. But between 5:15 am and 7:15 am, it's just a weak point.	Якщо натиснути неправильно, це може спричинити смерть. Але між 5:15 і 7:15 ранку це лише слабке місце.
+Being strong as a person is not defined as mere physical strength.	Сила людини визначається не лише фізичною силою.
+Factors such as intelligence, experience and knowledge are	Такі чинники, як розум, досвід і знання,
+also considered when judging one's strength.	також враховують, коли оцінюють чиюсь силу.
+Let's say you're very strong and given the most powerful weapon.	Скажімо, ти дуже сильний і отримав найпотужнішу зброю.
+If you don't know how to use the weapon's power, you will not be strong... You will be weak.	Якщо ти не знаєш, як використовувати силу цієї зброї, ти не будеш сильним... Ти будеш слабким.
+When the tools or weapons	Коли знаряддя чи зброя
+overwhelm your capabilities,	переважають твої можливості,
+the worst situations result.	це призводить до найгірших ситуацій.
+I'm in trouble...	У мене біда...
+I cannot do anything without my medicine. But one my patients	Без своїх ліків я нічого не можу вдіяти. Але одному з моїх пацієнтів
+needs immediate treatment and	потрібне негайне лікування, і
+I can't leave the office...	я не можу покинути кабінет...
+What a shame!	Яка прикрість!
+Are...	Ви...
+This won't take much effort, but it may be too much to ask this of you, especially since we have just met.	Це не забере багато зусиль, але, можливо, забагато просити вас про таке, особливо коли ми щойно познайомилися.
+If you feel burdened...	Якщо вам це обтяжливо...
+I don't mind, I'd be glad to help.	Я не проти, охоче допоможу.
+Thank you so	Щиро дякую,
+much for saying that.	що ви це сказали.
+I feel very uncomfortable asking a favor of someone I have only just met.	Мені дуже ніяково просити про послугу людину, з якою я щойно познайомився.
+However, I will ask you	Однак я попрошу вас,
+if we meet another time.	якщо ми зустрінемося іншим разом.
+Now, if you'll excuse me...	А тепер, вибачте...
+Well then, let me	Що ж, тоді дозвольте
+ask a favor of you.	попросити вас про послугу.
+As you heard earlier, I need	Як ви вже чули, мені потрібні
+a special medicine to treat this patient. However, I'm running out of the medicine I need.	особливі ліки, щоб лікувати цього пацієнта. Однак у мене закінчуються потрібні ліки.
+I will need you to get it for me since I cannot leave the patients that are waiting for me right now.	Мені треба, щоб ви дістали їх для мене, бо я не можу покинути пацієнтів, які зараз на мене чекають.
+Misfortunes always seem	Нещастя завжди, здається,
+to occur one after another, don't they? My staff is currently too busy doing other errands.	трапляються одне за одним, правда? Мої помічники зараз надто зайняті іншими справами.
+Tool Shop in town and bring me	Крамниці інструментів у місті й принесіть мені
+the medicine that I need. Master will understand if you tell him you've been sent by me.	потрібні ліки. Майстер зрозуміє, якщо ви скажете йому, що вас прислав я.
+I am sorry for causing you	Вибачте, що завдаю вам
+so much trouble, but if you'll excuse me, I have other patients waiting. Please hurry back with	стільки клопоту, але, з вашого дозволу, на мене чекають інші пацієнти. Будь ласка, швидше повертайтеся з
+the medicine!	ліками!
+^666666*Sigh*^000000 For some reason, I never seem to have enough medicine in stock. Is there no one I can ask to help me?	^666666*Зітх*^000000 Чомусь мені завжди бракує ліків. Невже немає кого попросити про допомогу?
+You haven't gotten	Ви ще не дістали
+the medicine yet...?	ліки...?
+I hope you can get it	Сподіваюся, ви дістанете їх
+as soon as you can...	якнайшвидше...
+In order to prescribe medicine	Щоб призначити ліки
+and apply acupuncture suited to	й акупунктуру, що підходять
+a patient, I must first consider many different factors related to health.	пацієнтові, я мушу спершу врахувати багато різних чинників, пов'язаних зі здоров'ям.
+I must be especially careful if the patient is in critical condition or is exhibiting unusual symptoms.	Я маю бути особливо обережним, якщо пацієнт у критичному стані чи має незвичайні симптоми.
+I can understand if you	Я розумію, якщо ви
+take your time to bring the item. There's no need to rush.	не поспішатимете з цим предметом. Не треба квапитися.
+Everybody has their own	У кожного свої
+worries, and I understand if your own problems must take priority.	турботи, і я розумію, якщо ваші власні проблеми важливіші.
+Still, it's good	І все ж добре
+to put yourself in someone	іноді ставити себе
+else's shoes sometimes.	на місце іншого.
+take your time in bringing what I need. There's no rush.	не поспішайте з тим, що мені потрібно. Квапитися не треба.
+You've finally	Ви нарешті
+brought it to me!	мені це принесли!
+Thank you so much,	Щиро дякую,
+I feel much more relieved...	мені набагато полегшало...
+I apologize	Наперед
+in advance,	перепрошую,
+but may I ask	але чи можна попросити
+another favor of you?	вас про ще одну послугу?
+I am asking you once more	Прошу вас ще раз,
+as now I see that you are trustworthy. Of course, I will compensate you for your trouble.	бо тепер бачу, що вам можна довіряти. Звісно, я винагороджу вас за клопіт.
+I'm sorry, I can't help you.	Вибачте, я не можу вам допомогти.
+But let me thank you	Але дозвольте подякувати
+for helping me out.	за допомогу.
+Please take this...	Будь ласка, візьміть це...
+This medicine is not that	Ці ліки не такі вже й
+great, but it's an old family secret. I hope it will be useful to you if you find yourself in great danger.	чудові, але це давній родинний секрет. Сподіваюся, вони знадобляться вам, якщо опинитеся у великій небезпеці.
+I will see	Ще
+you around.	побачимося.
+Once again, thank	Ще раз дякую
+you for your help.	за вашу допомогу.
+thank you so much!	щиро дякую!
+I just ran out of some other medicines again, and I hope that you can assist me once more.	У мене знову закінчилися деякі інші ліки, і я сподіваюся, що ви ще раз мені допоможете.
+I hope that I am not causing	Сподіваюся, я не завдаю
+you too much trouble. Um, so the medicines I'll need are...	вам надто багато клопоту. Е-е, отже, мені знадобляться такі ліки...
+^0000ff2 Leopard Claw^000000 which strengthen bones, ^0000ff10 Solid Peach^000000 which strengthens muscle, ^0000ff5 Poisonous Toad Skin^000000 which replenishes the skin...	^0000ff2 Leopard Claw^000000, що зміцнюють кістки, ^0000ff10 Solid Peach^000000, що зміцнюють м'язи, ^0000ff5 Poisonous Toad Skin^000000, що відновлюють шкіру...
+^0000ff20 Brown Root^000000 which regulates the heart, ^0000ff10 Sprout^000000 which eases the abdomen and ^0000ff5 Honey Pot^000000 which provides nutrition.	^0000ff20 Brown Root^000000, що регулюють серце, ^0000ff10 Sprout^000000, що заспокоюють живіт, і ^0000ff5 Honey Pot^000000, що дають поживу.
+I hope you were	Сподіваюся, ви
+able to memorize all	змогли все запам'ятати.
+of that. Once again, that's...	Ще раз, це...
+^3355FF2 Leopard Claw^000000,	^3355FF2 Leopard Claw^000000,
+^3355FF10 Solid Peach^000000,	^3355FF10 Solid Peach^000000,
+^3355FF5 Poisonous Toad Skin^000000,	^3355FF5 Poisonous Toad Skin^000000,
+^3355FF20 Brown Root^000000,	^3355FF20 Brown Root^000000,
+^3355FF10 Sprout^000000 and	^3355FF10 Sprout^000000 і
+^3355FF5 Honey Pot^000000.	^3355FF5 Honey Pot^000000.
+Did you just say you're going to gather all the items soon? Oh, thank you for your kindness.	Ви сказали, що скоро зберете всі предмети? О, дякую за вашу доброту.
+I appreciate your effort	Я ціную ваші зусилля
+on my behalf.	заради мене.
+I understand even	Я розумію, навіть
+if you can't bring	якщо ви не зможете принести
+the medicine right away.	ліки одразу.
+It's okay for now,	Поки що все гаразд,
+so don't rush yourself.	тож не квапте себе.
+Everybody has their own problems, so I can understand if your own troubles must take priority.	У кожного свої проблеми, тож я розумію, якщо ваші власні турботи важливіші.
+Still, it's good to see that you're understanding of the troubles other people are having.	І все ж приємно бачити, що ви розумієте турботи інших людей.
+Ah, finally...	А, нарешті...
+You've brought what I need. Thank you so much, it's such a relief to have this medicine onhand again.	Ви принесли те, що мені потрібно. Щиро дякую, таке полегшення знову мати ці ліки під рукою.
+I apologize in advance,	Наперед перепрошую,
+but may I ask you another favor?	але чи можна попросити вас про ще одну послугу?
+I am asking for your help once more, since I know I can depend on you. Of course, I will compensate you for your trouble.	Прошу вашої допомоги ще раз, бо знаю, що можу на вас покластися. Звісно, я винагороджу вас за клопіт.
+But thank you for	Але дякую, що
+helping me out.	допомогли мені.
+It's not much, but this medicine	Це небагато, але ці ліки —
+is an old family secret. I hope that it will be of use to you in dangerous situations.	давній родинний секрет. Сподіваюся, вони знадобляться вам у небезпечних ситуаціях.
+Well then, I will see you around. Once again, I'd like to thank you for your help.	Що ж, ще побачимося. Ще раз хочу подякувати вам за допомогу.
+Thank you, thank you so much!	Дякую, щиро дякую!
+I've just run out of other medicines that my patients will be needing. I don't need too much, but you would be doing me a great favor.	У мене щойно закінчилися інші ліки, які знадобляться моїм пацієнтам. Мені треба небагато, але ви зробите мені велику послугу.
+The medicines I need are ^0000ff2 Leopard Claw^000000 which supports the bones, ^0000ff10 Solid Peach^000000 which strengthens the muscle, ^0000ff5 Poisonous Toad Skin^000000 which replenishes the skin...	Мені потрібні такі ліки: ^0000ff2 Leopard Claw^000000, що підтримують кістки, ^0000ff10 Solid Peach^000000, що зміцнюють м'язи, ^0000ff5 Poisonous Toad Skin^000000, що відновлюють шкіру...
+I hope you've	Сподіваюся, ви
+memorized it all.	все запам'ятали.
+Once again, that's...	Ще раз, це...
+Hm? Ah, you have returned.	Гм? А, ви повернулися.
+Sorry, I was taking care of my other patients. Have you already gathered the medicines I'll need?	Вибачте, я доглядав інших пацієнтів. Ви вже зібрали ліки, які мені знадобляться?
+Oh, you've brought them all.	О, ви принесли все.
+Thank you so much for your	Щиро дякую за вашу
+generous help. It's such a relief to have these medicines available again...	щедру допомогу. Таке полегшення знову мати ці ліки...
+Please take this as a token of my appreciation. It's not much, but this medicine is an old family secret. I hope it will be helpful to you in dangerous situations.	Будь ласка, прийміть це на знак моєї вдячності. Це небагато, але ці ліки — давній родинний секрет. Сподіваюся, вони допоможуть вам у небезпечних ситуаціях.
+However, please remember not to take more than the recommended dosage for the pills I have given you. Even medicine, in the wrong doses, can become poison to the body.	Однак, будь ласка, пам'ятайте: не приймайте пігулок, які я вам дав, більше за рекомендовану дозу. Навіть ліки в неправильних дозах можуть стати для тіла отрутою.
+Unfortunately, you haven't collected everything that I need yet. Once again, please gather...	На жаль, ви ще не зібрали все, що мені потрібно. Ще раз, будь ласка, зберіть...
+Your health is affected by	На ваше здоров'я впливає
+many factors. Nutricious food and medicine alone cannot guarantee	багато чинників. Поживна їжа й ліки самі по собі не гарантують
+a healthy lifestyle.	здорового способу життя.
+Seemingly little things like your everyday mood and behavior, your thoughts and words also contribute to states of illness or well-being.	Навіть начебто дрібниці, як-от щоденний настрій і поведінка, думки й слова, теж впливають на хворобу чи здоров'я.
+Everyone needs time to quiet	Кожному потрібен час, щоб заспокоїти
+their thoughts and relax. If you can maintain a calm mood throughout your daily life, your body will greatly benefit.	думки й розслабитися. Якщо ви зможете зберігати спокій у повсякденному житті, ваше тіло дуже від цього виграє.
+your visit here	вашого перебування
+in Louyang.	в Louyang.
+Awwww.....	А-а-ах.....
+Ummm....	Е-е-е....
+^666666*Cough...cough...*^000000	^666666*Кхе...кхе...*^000000
+^666666*Cough cough...*^000000	^666666*Кхе кхе...*^000000
+Aww......www...	А-а......а-а...
+Aww...wwww..	А-а...а-а-а..
+Zzzzzzz	Хрррррр
+Zzzzz.....	Хрррр.....
+[Wang Chuiyi]	[Ван Чуйї]
+My business hasn't been doing	Останнім часом справи в мене йдуть
+well recently. And what is wrong with this weather? I don't know what's going on with the world...	не надто добре. І що з цією погодою? Не знаю, що коїться у світі...
+Darn it!	Чорт!
+I hate this	Ненавиджу цю
+weather...!	погоду...!
