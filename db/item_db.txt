@@ -2963,6 +2963,224 @@
 7887,Dried_Fruit_Box,Dried Fruit Box,3,,10,30,,,,,,,,,,,,,{},{},{}
 7888,Nut_Bag,Nut Bag,3,,10,30,,,,,,,,,,,,,{},{},{}
 7889,Chicken_Feed,Chicken Feed,3,,10,20,,,,,,,,,,,,,{},{},{}
+//===== Random enchant stones (forum tid=254, S./Marky 2026-12-02): npc/merchants/enchanter.txt puts them into the
+//===== card cells above an item's own slots. 3 strengths per bonus: cell 1 / cell 2 / cells 3-4. enchant/ench_pool.py
+8000,Ench_STR1,Ench STR +1,6,20,,10,,,,,,,,0,,,,,{ bonus bStr,1; },{},{}
+8001,Ench_STR2,Ench STR +1,6,20,,10,,,,,,,,0,,,,,{ bonus bStr,1; },{},{}
+8002,Ench_STR3,Ench STR +2,6,20,,10,,,,,,,,0,,,,,{ bonus bStr,2; },{},{}
+8003,Ench_DEX1,Ench DEX +1,6,20,,10,,,,,,,,0,,,,,{ bonus bDex,1; },{},{}
+8004,Ench_DEX2,Ench DEX +1,6,20,,10,,,,,,,,0,,,,,{ bonus bDex,1; },{},{}
+8005,Ench_DEX3,Ench DEX +2,6,20,,10,,,,,,,,0,,,,,{ bonus bDex,2; },{},{}
+8006,Ench_INT1,Ench INT +1,6,20,,10,,,,,,,,0,,,,,{ bonus bInt,1; },{},{}
+8007,Ench_INT2,Ench INT +1,6,20,,10,,,,,,,,0,,,,,{ bonus bInt,1; },{},{}
+8008,Ench_INT3,Ench INT +2,6,20,,10,,,,,,,,0,,,,,{ bonus bInt,2; },{},{}
+8009,Ench_VIT1,Ench VIT +1,6,20,,10,,,,,,,,0,,,,,{ bonus bVit,1; },{},{}
+8010,Ench_VIT2,Ench VIT +1,6,20,,10,,,,,,,,0,,,,,{ bonus bVit,1; },{},{}
+8011,Ench_VIT3,Ench VIT +2,6,20,,10,,,,,,,,0,,,,,{ bonus bVit,2; },{},{}
+8012,Ench_AGI1,Ench AGI +1,6,20,,10,,,,,,,,0,,,,,{ bonus bAgi,1; },{},{}
+8013,Ench_AGI2,Ench AGI +1,6,20,,10,,,,,,,,0,,,,,{ bonus bAgi,1; },{},{}
+8014,Ench_AGI3,Ench AGI +2,6,20,,10,,,,,,,,0,,,,,{ bonus bAgi,2; },{},{}
+8015,Ench_LUK1,Ench LUK +1,6,20,,10,,,,,,,,0,,,,,{ bonus bLuk,1; },{},{}
+8016,Ench_LUK2,Ench LUK +1,6,20,,10,,,,,,,,0,,,,,{ bonus bLuk,1; },{},{}
+8017,Ench_LUK3,Ench LUK +2,6,20,,10,,,,,,,,0,,,,,{ bonus bLuk,2; },{},{}
+8018,Ench_ATKR1,Ench ATK +1%,6,20,,10,,,,,,,,0,,,,,{ bonus bAtkRate,1; },{},{}
+8019,Ench_ATKR2,Ench ATK +1%,6,20,,10,,,,,,,,0,,,,,{ bonus bAtkRate,1; },{},{}
+8020,Ench_ATKR3,Ench ATK +2%,6,20,,10,,,,,,,,0,,,,,{ bonus bAtkRate,2; },{},{}
+8021,Ench_MATKR1,Ench MATK +1%,6,20,,10,,,,,,,,0,,,,,{ bonus bMatkRate,1; },{},{}
+8022,Ench_MATKR2,Ench MATK +1%,6,20,,10,,,,,,,,0,,,,,{ bonus bMatkRate,1; },{},{}
+8023,Ench_MATKR3,Ench MATK +2%,6,20,,10,,,,,,,,0,,,,,{ bonus bMatkRate,2; },{},{}
+8024,Ench_ATK1,Ench ATK +2,6,20,,10,,,,,,,,0,,,,,{ bonus bBaseAtk,2; },{},{}
+8025,Ench_ATK2,Ench ATK +6,6,20,,10,,,,,,,,0,,,,,{ bonus bBaseAtk,6; },{},{}
+8026,Ench_ATK3,Ench ATK +10,6,20,,10,,,,,,,,0,,,,,{ bonus bBaseAtk,10; },{},{}
+8027,Ench_HIT1,Ench HIT +2,6,20,,10,,,,,,,,0,,,,,{ bonus bHit,2; },{},{}
+8028,Ench_HIT2,Ench HIT +3,6,20,,10,,,,,,,,0,,,,,{ bonus bHit,3; },{},{}
+8029,Ench_HIT3,Ench HIT +4,6,20,,10,,,,,,,,0,,,,,{ bonus bHit,4; },{},{}
+8030,Ench_CRI1,Ench CRIT +1,6,20,,10,,,,,,,,0,,,,,{ bonus bCritical,1; },{},{}
+8031,Ench_CRI2,Ench CRIT +2,6,20,,10,,,,,,,,0,,,,,{ bonus bCritical,2; },{},{}
+8032,Ench_CRI3,Ench CRIT +3,6,20,,10,,,,,,,,0,,,,,{ bonus bCritical,3; },{},{}
+8033,Ench_CRID1,Ench Critical damage +2%,6,20,,10,,,,,,,,0,,,,,{ bonus bCritAtkRate,2; },{},{}
+8034,Ench_CRID2,Ench Critical damage +3%,6,20,,10,,,,,,,,0,,,,,{ bonus bCritAtkRate,3; },{},{}
+8035,Ench_CRID3,Ench Critical damage +4%,6,20,,10,,,,,,,,0,,,,,{ bonus bCritAtkRate,4; },{},{}
+8036,Ench_CAST1,Ench Cast time -1%,6,20,,10,,,,,,,,0,,,,,{ bonus bCastrate,-1; },{},{}
+8037,Ench_CAST2,Ench Cast time -1%,6,20,,10,,,,,,,,0,,,,,{ bonus bCastrate,-1; },{},{}
+8038,Ench_CAST3,Ench Cast time -2%,6,20,,10,,,,,,,,0,,,,,{ bonus bCastrate,-2; },{},{}
+8039,Ench_DELAY1,Ench After-cast delay -1%,6,20,,10,,,,,,,,0,,,,,{ bonus bDelayrate,-1; },{},{}
+8040,Ench_DELAY2,Ench After-cast delay -1%,6,20,,10,,,,,,,,0,,,,,{ bonus bDelayrate,-1; },{},{}
+8041,Ench_DELAY3,Ench After-cast delay -2%,6,20,,10,,,,,,,,0,,,,,{ bonus bDelayrate,-2; },{},{}
+8042,Ench_ASPD1,Ench Attack speed +1%,6,20,,10,,,,,,,,0,,,,,{ bonus bAspdRate,1; },{},{}
+8043,Ench_ASPD2,Ench Attack speed +1%,6,20,,10,,,,,,,,0,,,,,{ bonus bAspdRate,1; },{},{}
+8044,Ench_ASPD3,Ench Attack speed +2%,6,20,,10,,,,,,,,0,,,,,{ bonus bAspdRate,2; },{},{}
+8045,Ench_IGNDEF1,Ench Ignores 1% of DEF,6,20,,10,,,,,,,,0,,,,,{ bonus bIgnoreDefRate,1; },{},{}
+8046,Ench_IGNDEF2,Ench Ignores 2% of DEF,6,20,,10,,,,,,,,0,,,,,{ bonus bIgnoreDefRate,2; },{},{}
+8047,Ench_IGNDEF3,Ench Ignores 3% of DEF,6,20,,10,,,,,,,,0,,,,,{ bonus bIgnoreDefRate,3; },{},{}
+8048,Ench_IGNMDEF1,Ench Ignores 1% of MDEF,6,20,,10,,,,,,,,0,,,,,{ bonus bIgnoreMdefRate,1; },{},{}
+8049,Ench_IGNMDEF2,Ench Ignores 2% of MDEF,6,20,,10,,,,,,,,0,,,,,{ bonus bIgnoreMdefRate,2; },{},{}
+8050,Ench_IGNMDEF3,Ench Ignores 3% of MDEF,6,20,,10,,,,,,,,0,,,,,{ bonus bIgnoreMdefRate,3; },{},{}
+8051,Ench_RFormless1,Ench Damage to Formless +1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_Formless,1; },{},{}
+8052,Ench_RFormless2,Ench Damage to Formless +2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_Formless,2; },{},{}
+8053,Ench_RFormless3,Ench Damage to Formless +3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_Formless,3; },{},{}
+8054,Ench_RBrute1,Ench Damage to Brute +1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_Brute,1; },{},{}
+8055,Ench_RBrute2,Ench Damage to Brute +2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_Brute,2; },{},{}
+8056,Ench_RBrute3,Ench Damage to Brute +3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_Brute,3; },{},{}
+8057,Ench_RPlant1,Ench Damage to Plant +1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_Plant,1; },{},{}
+8058,Ench_RPlant2,Ench Damage to Plant +2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_Plant,2; },{},{}
+8059,Ench_RPlant3,Ench Damage to Plant +3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_Plant,3; },{},{}
+8060,Ench_RInsect1,Ench Damage to Insect +1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_Insect,1; },{},{}
+8061,Ench_RInsect2,Ench Damage to Insect +2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_Insect,2; },{},{}
+8062,Ench_RInsect3,Ench Damage to Insect +3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_Insect,3; },{},{}
+8063,Ench_RFish1,Ench Damage to Fish +1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_Fish,1; },{},{}
+8064,Ench_RFish2,Ench Damage to Fish +2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_Fish,2; },{},{}
+8065,Ench_RFish3,Ench Damage to Fish +3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_Fish,3; },{},{}
+8066,Ench_RDemon1,Ench Damage to Demon +1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_Demon,1; },{},{}
+8067,Ench_RDemon2,Ench Damage to Demon +2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_Demon,2; },{},{}
+8068,Ench_RDemon3,Ench Damage to Demon +3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_Demon,3; },{},{}
+8069,Ench_RUndead1,Ench Damage to Undead +1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_Undead,1; },{},{}
+8070,Ench_RUndead2,Ench Damage to Undead +2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_Undead,2; },{},{}
+8071,Ench_RUndead3,Ench Damage to Undead +3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_Undead,3; },{},{}
+8072,Ench_RAngel1,Ench Damage to Angel +1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_Angel,1; },{},{}
+8073,Ench_RAngel2,Ench Damage to Angel +2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_Angel,2; },{},{}
+8074,Ench_RAngel3,Ench Damage to Angel +3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_Angel,3; },{},{}
+8075,Ench_RDragon1,Ench Damage to Dragon +1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_Dragon,1; },{},{}
+8076,Ench_RDragon2,Ench Damage to Dragon +2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_Dragon,2; },{},{}
+8077,Ench_RDragon3,Ench Damage to Dragon +3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_Dragon,3; },{},{}
+8078,Ench_ZSmall1,Ench Damage to Small size +1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddSize,0,1; },{},{}
+8079,Ench_ZSmall2,Ench Damage to Small size +2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddSize,0,2; },{},{}
+8080,Ench_ZSmall3,Ench Damage to Small size +3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddSize,0,3; },{},{}
+8081,Ench_ZMedium1,Ench Damage to Medium size +1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddSize,1,1; },{},{}
+8082,Ench_ZMedium2,Ench Damage to Medium size +2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddSize,1,2; },{},{}
+8083,Ench_ZMedium3,Ench Damage to Medium size +3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddSize,1,3; },{},{}
+8084,Ench_ZLarge1,Ench Damage to Large size +1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddSize,2,1; },{},{}
+8085,Ench_ZLarge2,Ench Damage to Large size +2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddSize,2,2; },{},{}
+8086,Ench_ZLarge3,Ench Damage to Large size +3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddSize,2,3; },{},{}
+8087,Ench_EFire1,Ench Damage to Fire element +1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddEle,Ele_Fire,1; },{},{}
+8088,Ench_EFire2,Ench Damage to Fire element +2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddEle,Ele_Fire,2; },{},{}
+8089,Ench_EFire3,Ench Damage to Fire element +3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddEle,Ele_Fire,3; },{},{}
+8090,Ench_EWater1,Ench Damage to Water element +1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddEle,Ele_Water,1; },{},{}
+8091,Ench_EWater2,Ench Damage to Water element +2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddEle,Ele_Water,2; },{},{}
+8092,Ench_EWater3,Ench Damage to Water element +3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddEle,Ele_Water,3; },{},{}
+8093,Ench_EWind1,Ench Damage to Wind element +1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddEle,Ele_Wind,1; },{},{}
+8094,Ench_EWind2,Ench Damage to Wind element +2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddEle,Ele_Wind,2; },{},{}
+8095,Ench_EWind3,Ench Damage to Wind element +3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddEle,Ele_Wind,3; },{},{}
+8096,Ench_EEarth1,Ench Damage to Earth element +1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddEle,Ele_Earth,1; },{},{}
+8097,Ench_EEarth2,Ench Damage to Earth element +2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddEle,Ele_Earth,2; },{},{}
+8098,Ench_EEarth3,Ench Damage to Earth element +3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddEle,Ele_Earth,3; },{},{}
+8099,Ench_EHoly1,Ench Damage to Holy element +1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddEle,Ele_Holy,1; },{},{}
+8100,Ench_EHoly2,Ench Damage to Holy element +2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddEle,Ele_Holy,2; },{},{}
+8101,Ench_EHoly3,Ench Damage to Holy element +3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddEle,Ele_Holy,3; },{},{}
+8102,Ench_EShadow1,Ench Damage to Shadow element +1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddEle,Ele_Dark,1; },{},{}
+8103,Ench_EShadow2,Ench Damage to Shadow element +2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddEle,Ele_Dark,2; },{},{}
+8104,Ench_EShadow3,Ench Damage to Shadow element +3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddEle,Ele_Dark,3; },{},{}
+8105,Ench_EGhost1,Ench Damage to Ghost element +1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddEle,Ele_Ghost,1; },{},{}
+8106,Ench_EGhost2,Ench Damage to Ghost element +2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddEle,Ele_Ghost,2; },{},{}
+8107,Ench_EGhost3,Ench Damage to Ghost element +3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddEle,Ele_Ghost,3; },{},{}
+8108,Ench_NONBOSS1,Ench Damage to normal monsters +1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_NonBoss,1; },{},{}
+8109,Ench_NONBOSS2,Ench Damage to normal monsters +2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_NonBoss,2; },{},{}
+8110,Ench_NONBOSS3,Ench Damage to normal monsters +3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddRace,RC_NonBoss,3; },{},{}
+8111,Ench_HPR1,Ench Max HP +1%,6,20,,10,,,,,,,,0,,,,,{ bonus bMaxHPrate,1; },{},{}
+8112,Ench_HPR2,Ench Max HP +1%,6,20,,10,,,,,,,,0,,,,,{ bonus bMaxHPrate,1; },{},{}
+8113,Ench_HPR3,Ench Max HP +2%,6,20,,10,,,,,,,,0,,,,,{ bonus bMaxHPrate,2; },{},{}
+8114,Ench_SPR1,Ench Max SP +1%,6,20,,10,,,,,,,,0,,,,,{ bonus bMaxSPrate,1; },{},{}
+8115,Ench_SPR2,Ench Max SP +1%,6,20,,10,,,,,,,,0,,,,,{ bonus bMaxSPrate,1; },{},{}
+8116,Ench_SPR3,Ench Max SP +2%,6,20,,10,,,,,,,,0,,,,,{ bonus bMaxSPrate,2; },{},{}
+8117,Ench_HP1,Ench Max HP +50,6,20,,10,,,,,,,,0,,,,,{ bonus bMaxHP,50; },{},{}
+8118,Ench_HP2,Ench Max HP +150,6,20,,10,,,,,,,,0,,,,,{ bonus bMaxHP,150; },{},{}
+8119,Ench_HP3,Ench Max HP +250,6,20,,10,,,,,,,,0,,,,,{ bonus bMaxHP,250; },{},{}
+8120,Ench_SP1,Ench Max SP +10,6,20,,10,,,,,,,,0,,,,,{ bonus bMaxSP,10; },{},{}
+8121,Ench_SP2,Ench Max SP +30,6,20,,10,,,,,,,,0,,,,,{ bonus bMaxSP,30; },{},{}
+8122,Ench_SP3,Ench Max SP +50,6,20,,10,,,,,,,,0,,,,,{ bonus bMaxSP,50; },{},{}
+8123,Ench_DEF1,Ench DEF +1,6,20,,10,,,,,,,,0,,,,,{ bonus bDef,1; },{},{}
+8124,Ench_DEF2,Ench DEF +1,6,20,,10,,,,,,,,0,,,,,{ bonus bDef,1; },{},{}
+8125,Ench_DEF3,Ench DEF +2,6,20,,10,,,,,,,,0,,,,,{ bonus bDef,2; },{},{}
+8126,Ench_MDEF1,Ench MDEF +1,6,20,,10,,,,,,,,0,,,,,{ bonus bMdef,1; },{},{}
+8127,Ench_MDEF2,Ench MDEF +1,6,20,,10,,,,,,,,0,,,,,{ bonus bMdef,1; },{},{}
+8128,Ench_MDEF3,Ench MDEF +2,6,20,,10,,,,,,,,0,,,,,{ bonus bMdef,2; },{},{}
+8129,Ench_SRFormless1,Ench Damage from Formless -1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubRace,RC_Formless,1; },{},{}
+8130,Ench_SRFormless2,Ench Damage from Formless -2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubRace,RC_Formless,2; },{},{}
+8131,Ench_SRFormless3,Ench Damage from Formless -3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubRace,RC_Formless,3; },{},{}
+8132,Ench_SRBrute1,Ench Damage from Brute -1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubRace,RC_Brute,1; },{},{}
+8133,Ench_SRBrute2,Ench Damage from Brute -2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubRace,RC_Brute,2; },{},{}
+8134,Ench_SRBrute3,Ench Damage from Brute -3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubRace,RC_Brute,3; },{},{}
+8135,Ench_SRPlant1,Ench Damage from Plant -1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubRace,RC_Plant,1; },{},{}
+8136,Ench_SRPlant2,Ench Damage from Plant -2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubRace,RC_Plant,2; },{},{}
+8137,Ench_SRPlant3,Ench Damage from Plant -3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubRace,RC_Plant,3; },{},{}
+8138,Ench_SRInsect1,Ench Damage from Insect -1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubRace,RC_Insect,1; },{},{}
+8139,Ench_SRInsect2,Ench Damage from Insect -2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubRace,RC_Insect,2; },{},{}
+8140,Ench_SRInsect3,Ench Damage from Insect -3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubRace,RC_Insect,3; },{},{}
+8141,Ench_SRFish1,Ench Damage from Fish -1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubRace,RC_Fish,1; },{},{}
+8142,Ench_SRFish2,Ench Damage from Fish -2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubRace,RC_Fish,2; },{},{}
+8143,Ench_SRFish3,Ench Damage from Fish -3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubRace,RC_Fish,3; },{},{}
+8144,Ench_SRDemon1,Ench Damage from Demon -1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubRace,RC_Demon,1; },{},{}
+8145,Ench_SRDemon2,Ench Damage from Demon -2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubRace,RC_Demon,2; },{},{}
+8146,Ench_SRDemon3,Ench Damage from Demon -3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubRace,RC_Demon,3; },{},{}
+8147,Ench_SRUndead1,Ench Damage from Undead -1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubRace,RC_Undead,1; },{},{}
+8148,Ench_SRUndead2,Ench Damage from Undead -2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubRace,RC_Undead,2; },{},{}
+8149,Ench_SRUndead3,Ench Damage from Undead -3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubRace,RC_Undead,3; },{},{}
+8150,Ench_SRAngel1,Ench Damage from Angel -1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubRace,RC_Angel,1; },{},{}
+8151,Ench_SRAngel2,Ench Damage from Angel -2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubRace,RC_Angel,2; },{},{}
+8152,Ench_SRAngel3,Ench Damage from Angel -3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubRace,RC_Angel,3; },{},{}
+8153,Ench_SRDragon1,Ench Damage from Dragon -1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubRace,RC_Dragon,1; },{},{}
+8154,Ench_SRDragon2,Ench Damage from Dragon -2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubRace,RC_Dragon,2; },{},{}
+8155,Ench_SRDragon3,Ench Damage from Dragon -3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubRace,RC_Dragon,3; },{},{}
+8156,Ench_SZSmall1,Ench Damage from Small size -1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubSize,0,1; },{},{}
+8157,Ench_SZSmall2,Ench Damage from Small size -2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubSize,0,2; },{},{}
+8158,Ench_SZSmall3,Ench Damage from Small size -3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubSize,0,3; },{},{}
+8159,Ench_SZMedium1,Ench Damage from Medium size -1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubSize,1,1; },{},{}
+8160,Ench_SZMedium2,Ench Damage from Medium size -2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubSize,1,2; },{},{}
+8161,Ench_SZMedium3,Ench Damage from Medium size -3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubSize,1,3; },{},{}
+8162,Ench_SZLarge1,Ench Damage from Large size -1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubSize,2,1; },{},{}
+8163,Ench_SZLarge2,Ench Damage from Large size -2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubSize,2,2; },{},{}
+8164,Ench_SZLarge3,Ench Damage from Large size -3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubSize,2,3; },{},{}
+8165,Ench_SEFire1,Ench Fire resistance +1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubEle,Ele_Fire,1; },{},{}
+8166,Ench_SEFire2,Ench Fire resistance +2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubEle,Ele_Fire,2; },{},{}
+8167,Ench_SEFire3,Ench Fire resistance +3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubEle,Ele_Fire,3; },{},{}
+8168,Ench_SEWater1,Ench Water resistance +1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubEle,Ele_Water,1; },{},{}
+8169,Ench_SEWater2,Ench Water resistance +2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubEle,Ele_Water,2; },{},{}
+8170,Ench_SEWater3,Ench Water resistance +3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubEle,Ele_Water,3; },{},{}
+8171,Ench_SEWind1,Ench Wind resistance +1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubEle,Ele_Wind,1; },{},{}
+8172,Ench_SEWind2,Ench Wind resistance +2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubEle,Ele_Wind,2; },{},{}
+8173,Ench_SEWind3,Ench Wind resistance +3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubEle,Ele_Wind,3; },{},{}
+8174,Ench_SEEarth1,Ench Earth resistance +1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubEle,Ele_Earth,1; },{},{}
+8175,Ench_SEEarth2,Ench Earth resistance +2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubEle,Ele_Earth,2; },{},{}
+8176,Ench_SEEarth3,Ench Earth resistance +3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubEle,Ele_Earth,3; },{},{}
+8177,Ench_SEHoly1,Ench Holy resistance +1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubEle,Ele_Holy,1; },{},{}
+8178,Ench_SEHoly2,Ench Holy resistance +2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubEle,Ele_Holy,2; },{},{}
+8179,Ench_SEHoly3,Ench Holy resistance +3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubEle,Ele_Holy,3; },{},{}
+8180,Ench_SEShadow1,Ench Shadow resistance +1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubEle,Ele_Dark,1; },{},{}
+8181,Ench_SEShadow2,Ench Shadow resistance +2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubEle,Ele_Dark,2; },{},{}
+8182,Ench_SEShadow3,Ench Shadow resistance +3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubEle,Ele_Dark,3; },{},{}
+8183,Ench_SEGhost1,Ench Ghost resistance +1%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubEle,Ele_Ghost,1; },{},{}
+8184,Ench_SEGhost2,Ench Ghost resistance +2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubEle,Ele_Ghost,2; },{},{}
+8185,Ench_SEGhost3,Ench Ghost resistance +3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bSubEle,Ele_Ghost,3; },{},{}
+8186,Ench_RSStun1,Ench Stun resistance +5%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bResEff,Eff_Stun,500; },{},{}
+8187,Ench_RSStun2,Ench Stun resistance +7%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bResEff,Eff_Stun,700; },{},{}
+8188,Ench_RSStun3,Ench Stun resistance +10%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bResEff,Eff_Stun,1000; },{},{}
+8189,Ench_RSBlind1,Ench Blind resistance +5%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bResEff,Eff_Blind,500; },{},{}
+8190,Ench_RSBlind2,Ench Blind resistance +7%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bResEff,Eff_Blind,700; },{},{}
+8191,Ench_RSBlind3,Ench Blind resistance +10%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bResEff,Eff_Blind,1000; },{},{}
+8192,Ench_RSSleep1,Ench Sleep resistance +5%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bResEff,Eff_Sleep,500; },{},{}
+8193,Ench_RSSleep2,Ench Sleep resistance +7%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bResEff,Eff_Sleep,700; },{},{}
+8194,Ench_RSSleep3,Ench Sleep resistance +10%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bResEff,Eff_Sleep,1000; },{},{}
+8195,Ench_RSSilence1,Ench Silence resistance +5%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bResEff,Eff_Silence,500; },{},{}
+8196,Ench_RSSilence2,Ench Silence resistance +7%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bResEff,Eff_Silence,700; },{},{}
+8197,Ench_RSSilence3,Ench Silence resistance +10%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bResEff,Eff_Silence,1000; },{},{}
+8198,Ench_RSStone1,Ench Stone resistance +5%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bResEff,Eff_Stone,500; },{},{}
+8199,Ench_RSStone2,Ench Stone resistance +7%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bResEff,Eff_Stone,700; },{},{}
+8200,Ench_RSStone3,Ench Stone resistance +10%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bResEff,Eff_Stone,1000; },{},{}
+8201,Ench_HPREG1,Ench HP recovery +3%,6,20,,10,,,,,,,,0,,,,,{ bonus bHPrecovRate,3; },{},{}
+8202,Ench_HPREG2,Ench HP recovery +6%,6,20,,10,,,,,,,,0,,,,,{ bonus bHPrecovRate,6; },{},{}
+8203,Ench_HPREG3,Ench HP recovery +10%,6,20,,10,,,,,,,,0,,,,,{ bonus bHPrecovRate,10; },{},{}
+8204,Ench_SPREG1,Ench SP recovery +3%,6,20,,10,,,,,,,,0,,,,,{ bonus bSPrecovRate,3; },{},{}
+8205,Ench_SPREG2,Ench SP recovery +6%,6,20,,10,,,,,,,,0,,,,,{ bonus bSPrecovRate,6; },{},{}
+8206,Ench_SPREG3,Ench SP recovery +10%,6,20,,10,,,,,,,,0,,,,,{ bonus bSPrecovRate,10; },{},{}
+8207,Ench_HEAL1,Ench Heal effect +2%,6,20,,10,,,,,,,,0,,,,,{ bonus bHealPower,2; },{},{}
+8208,Ench_HEAL2,Ench Heal effect +3%,6,20,,10,,,,,,,,0,,,,,{ bonus bHealPower,3; },{},{}
+8209,Ench_HEAL3,Ench Heal effect +4%,6,20,,10,,,,,,,,0,,,,,{ bonus bHealPower,4; },{},{}
+8210,Ench_POT1,Ench Potion healing +2%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddItemHealRate,IG_Potion,2; },{},{}
+8211,Ench_POT2,Ench Potion healing +3%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddItemHealRate,IG_Potion,3; },{},{}
+8212,Ench_POT3,Ench Potion healing +4%,6,20,,10,,,,,,,,0,,,,,{ bonus2 bAddItemHealRate,IG_Potion,4; },{},{}
+8213,Ench_MOVE1,Ench Move speed +1%,6,20,,10,,,,,,,,0,,,,,{ bonus bSpeedAddRate,1; },{},{}
+8214,Ench_MOVE2,Ench Move speed +2%,6,20,,10,,,,,,,,0,,,,,{ bonus bSpeedAddRate,2; },{},{}
+8215,Ench_MOVE3,Ench Move speed +3%,6,20,,10,,,,,,,,0,,,,,{ bonus bSpeedAddRate,3; },{},{}
 // Pet Eggs
 //===================================================================
 9001,Poring_Egg,Poring Egg,7,,10,0,,,,,,,,,,,,,{},{},{}

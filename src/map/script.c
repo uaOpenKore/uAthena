@@ -4451,6 +4451,7 @@ BUILDIN_FUNC(refine2_chance);
 BUILDIN_FUNC(refine2_breakchance);
 BUILDIN_FUNC(refine2_protchance);
 BUILDIN_FUNC(refine2_do);
+BUILDIN_FUNC(enchant_set);
 // [lang] the player's NPC dialog language
 BUILDIN_FUNC(getlang);
 BUILDIN_FUNC(langok);
@@ -4863,6 +4864,7 @@ struct script_function buildin_func[] = {
 	BUILDIN_DEF(refine2_breakchance,"i"),
 	BUILDIN_DEF(refine2_protchance,""),
 	BUILDIN_DEF(refine2_do,"iiiii"),
+	BUILDIN_DEF(enchant_set,"iii"),
 	// [lang] the player's NPC dialog language
 	BUILDIN_DEF(getlang,""),
 	BUILDIN_DEF(langok,"i"),
@@ -15154,6 +15156,41 @@ static void refine2_update(struct map_session_data* sd, int i, int newref, int f
 	clif_additem(sd, i, 1, 0);
 	if (ep) pc_equipitem(sd, i, ep);
 	clif_misceffect(&sd->bl, failed ? 2 : 3);
+}
+
+/// enchant_set <inventory index>,<card cell 0..3>,<stone id>;  (forum tid=254, S./Marky 2026-12-02)
+/// Puts an enchant stone into a card cell of an item IN PLACE -- worn or in the bag -- so refine, cards and
+/// everything else stay (re-creating the item by delitem2/getitem2 could lose fields). Only the cells above the
+/// item's own card slots (where no card can go); not on rented, forged, named or pet-egg items. The NPC script
+/// takes the zeny and rolls the chance; this only writes the stone. Returns 1 when written, else 0.
+BUILDIN_FUNC(enchant_set)
+{
+	TBL_PC* sd = script_rid2sd(st);
+	int i = script_getnum(st,2), c = script_getnum(st,3), stone = script_getnum(st,4), ep;
+	struct item_data* id;
+	if (!sd || i < 0 || i >= MAX_INVENTORY || sd->status.inventory[i].nameid <= 0 || sd->status.inventory[i].amount <= 0 ||
+		(id = sd->inventory_data[i]) == NULL || (id->type != IT_WEAPON && id->type != IT_ARMOR) || c < id->slot || c < 0 ||
+		c >= MAX_SLOTS || stone <= 0 || stone > SHRT_MAX || !itemdb_exists(stone) ||
+		itemdb_isspecial(sd->status.inventory[i].card[0])) {
+		script_pushint(st, 0);
+		return 0;
+	}
+	if (sd->status.inventory[i].expire_time) {
+		script_pushint(st, 0);
+		return script_rental_refuse(st, sd);
+	}
+	ep = sd->status.inventory[i].equip;
+	if (log_config.enable_logs&0x40)
+		log_pick_pc(sd, "N", sd->status.inventory[i].nameid, -1, &sd->status.inventory[i]);
+	if (ep) pc_unequipitem(sd, i, 2);
+	sd->status.inventory[i].card[c] = stone;
+	clif_delitem(sd, i, 1);
+	if (log_config.enable_logs&0x40)
+		log_pick_pc(sd, "N", sd->status.inventory[i].nameid, 1, &sd->status.inventory[i]);
+	clif_additem(sd, i, 1, 0);
+	if (ep) pc_equipitem(sd, i, ep);
+	script_pushint(st, 1);
+	return 0;
 }
 
 static void refine2_destroy(struct map_session_data* sd, int i)
