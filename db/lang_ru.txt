@@ -44171,3 +44171,1203 @@ Don't forget to bring... ^FF0000300 Jellopy^000000.	Не забудь принести... ^FF000
 Got it? ^FF0000300 Jellopy^000000!	Понял? ^FF0000300 Jellopy^000000!
 Let me know once you got them.	Скажи мне, когда соберёшь.
 We want the adventurers who are super curious and extremely brave. Join us for a wonderful adventure!	Нам нужны очень любопытные и крайне отважные искатели приключений. Присоединяйся к чудесному приключению!
+Hey, you're a well-versed person, right? Are you interested in my story?	Эй, ты ведь знающий человек, да? Интересует моя история?
+I have something for you.	У меня кое-что есть для тебя.
+For me??	Для меня??
+I hate annoying stuff.	Ненавижу надоедливые дела.
+Ahh... I sensed that I would get your request.	А-а... Я так и чувствовал, что получу твою просьбу.
+The recruiter sent you here to get tested?	Тебя прислал вербовщик на проверку?
+Hmm.	Хм.
+Ah! They always push me,	А! Они вечно на меня давят,
+to suffer from so much work	и я страдаю от стольких дел
+I live a hard life!	Тяжёлая у меня жизнь!
+My job is testing if you are strong and brave enough for this adventure.	Моя работа — проверить, достаточно ли ты силён и отважен для этого приключения.
+What a bother!	Какая морока!
+I will accept you if you bring me ^FF0000300 Jellopy^000000.	Я приму тебя, если принесёшь ^FF0000300 Jellopy^000000.
+I believe that you can bring them to me.	Верю, что ты сможешь их принести.
+Just go ahead and hunt monsters, or whatever and collect 300 jellopies.	Просто иди охоться на монстров или что там и собери 300 jellopy.
+Then we can go forward.	Тогда пойдём дальше.
+It's quite challeging, as nobody's ever been to these places.	Это непросто, ведь там ещё никто никогда не бывал.
+I'm not sure that you're strong enough, but you seem brave. How about going to the kingdom receptionist? He should be in the first room of Prontera Castle.	Не уверен, что ты достаточно силён, но ты кажешься отважным. Как насчёт того, чтобы пойти к королевскому секретарю? Он должен быть в первом зале замка Prontera.
+From what I've heard about this place... It's not a new continent.	Насколько я слышал об этом месте... Это не новый континент.
+Anyway, I'm supposed to inform many adventurers about it.	Как бы то ни было, я должен рассказать об этом многим искателям приключений.
+Huh, I thought you were a real adventurer. You're missing a big opportunity. You're definitely not brave. Absolutely not!	Ха, я думал, ты настоящий искатель приключений. Ты упускаешь большой шанс. Ты точно не отважный. Совсем нет!
+Did you take the test?	Ты прошёл проверку?
+Or are you already enjoying your adventure?	Или уже наслаждаешься приключениями?
+You didn't visit ^FF0000Izlude^000000, did you?	Ты ведь не был в ^FF0000Izlude^000000, правда?
+Or do you have any business in Geffen?	Или у тебя дела в Geffen?
+Wow, you brought a genuine Jewel.	Ого, ты принёс настоящий драгоценный камень.
+You are absolutely qualified.	Ты безусловно годишься.
+I can tell these things.	Я в этом разбираюсь.
+Am I exaggerating?	Я преувеличиваю?
+It's true that you're	Это правда, что ты
+considerably strong.	довольно силён.
+Ok! My job is done.	Ладно! Моя работа выполнена.
+Good job!!	Молодец!!
+Next step is Izlude!	Следующий шаг — Izlude!
+You can get tested by the Promotional Staff there.	Там тебя проверит Агитатор.
+Hurry up!	Поспеши!
+The unknown place...	Неизвестное место...
+It is a very dangerous place so you must go through these tests before we can send you....	Это очень опасное место, так что прежде чем мы тебя отправим, ты должен пройти эти проверки....
+We're pretty picky.	Мы довольно придирчивы.
+I hope you can do it!	Надеюсь, ты справишься!
+^FF00001 Ruby!!^000000.	^FF00001 Ruby!!^000000.
+Don't you forget it!	Не забудь!
+Hurry up! Time is zeny!	Поспеши! Время — это зени!
+You brought it so soon!	Ты так быстро принёс!
+You're a real adventurer!	Ты настоящий искатель приключений!
+I will accept this Emerald as evidence.	Я приму этот Emerald как доказательство.
+This isn't something I wanted to keep for myself.	Я не собирался оставлять его себе.
+You know that, right?	Ты ведь понимаешь?
+Next bring me ^FF00001 Ruby^000000.	Теперь принеси мне ^FF00001 Ruby^000000.
+I can't judge you with only one jewel.	По одному камню я не могу тебя оценить.
+So I need one more stone.	Так что мне нужен ещё один.
+Please bring me a Ruby.	Пожалуйста, принеси мне Ruby.
+As I mentioned, this is the second request.	Как я говорил, это вторая просьба.
+I will wait until you bring me a stone again.	Я подожду, пока ты снова принесёшь камень.
+The one you should bring me is	Тебе нужно принести
+^FF0000Emerald^000000. Can you get it?	^FF0000Emerald^000000. Сможешь достать?
+We are recruiting adventurers who are strong and curious. Try your life at something more challenging.	Мы набираем сильных и любопытных искателей приключений. Попробуй себя в чём-то посложнее.
+Hey, you're a knowledgeable person, right? Are you interested in my story?	Эй, ты ведь знающий человек, да? Интересует моя история?
+The Staff in Aldebaran sent me.	Меня прислал Агитатор из Aldebaran.
+Oh he did?	О, правда?
+Ok, I guess that it's time for the second part of your test.	Ладно, думаю, пришло время второй части проверки.
+I need you to gather some stones for me.	Мне нужно, чтобы ты собрал для меня несколько камней.
+I will accept you if you bring ^FF00001 Emerald^000000.	Я приму тебя, если принесёшь ^FF00001 Emerald^000000.
+Just bring me ^ff00001 Emerald^000000.	Просто принеси мне ^ff00001 Emerald^000000.
+That isn't hard for you right?	Это ведь для тебя несложно, да?
+We want adventurers who are super curious and extremely brave. Join us for a wonderful adventure!	Нам нужны очень любопытные и крайне отважные искатели приключений. Присоединяйся к чудесному приключению!
+I bless you for your future! May it be full of happiness!	Благословляю твоё будущее! Пусть оно будет полно счастья!
+The test is done!	Проверка завершена!
+If you have any other business, go to the palace.	Если у тебя другие дела, иди во дворец.
+Wow! You are considerably	Ого! Ты значительно
+stronger than before!	сильнее, чем раньше!
+You look different!	Ты выглядишь иначе!
+Ok, it's done!	Ладно, готово!
+You seemed a sore weak of a soul,	Ты казался хилой душой,
+but now, you're quite stronger than	но теперь ты гораздо сильнее, чем
+before. Great! You will do!!	раньше. Отлично! Ты подходишь!!
+We have quite high expectations to meet.	Наши ожидания довольно высоки.
+Though the new place is dangerous,	Хоть новое место и опасно,
+no need to check thoroughly	тщательно проверять тебя
+anymore.	больше не нужно.
+It's not a hell-hole!	Это не адская дыра!
+Ukk!	Укк!
+Anyway, just go back to the	Как бы то ни было, просто возвращайся к
+Recruiter. I will forward to him	Вербовщику. Я передам ему,
+that you passed all the steps. Good	что ты прошёл все этапы. Хорошая
+job, friend!	работа, друг!
+Bless all of your heart,	Благословляю всем сердцем
+for your great future!	твоё великое будущее!
+You don't look that strong.	Ты не похож на сильного.
+Nothing but skin and bones!	Одна кожа да кости!
+Not reliable.	Ненадёжно.
+You should level up more before	Тебе нужно ещё поднять уровень, прежде чем
+considering this adventure.	думать об этом приключении.
+I don't need adventurers who are	Мне не нужны искатели приключений-
+body-builders... but at least	культуристы... но хотя бы
+someone not so little!!	кто-то не такой маленький!!
+We are recruiting adventurers	Мы набираем искателей приключений,
+who are quite strong and curious.	достаточно сильных и любопытных.
+Hey, you're a knowledgeable adventurer. Are you interested in my story?	Эй, ты ведь знающий искатель приключений. Интересует моя история?
+Um, you're the one sent to be tested, correct? You are in the right place. I'm the Promotional Staff in Izlude.	Э-э, тебя ведь прислали на проверку, да? Ты пришёл куда нужно. Я Агитатор в Izlude.
+I guess you're qualified enough to go... I think no more testing is needed.	Думаю, ты вполне годишься, чтобы идти... Думаю, больше проверок не нужно.
+I think you're good enough!	Думаю, ты достаточно хорош!
+No more testing!!	Больше никаких проверок!!
+Ok! You pass!	Ладно! Ты прошёл!
+no need to check thoroughly right now.	сейчас тщательно проверять не нужно.
+Ukk...	Укк...
+Anyway, just go back to the recruiter.	Как бы то ни было, просто возвращайся к вербовщику.
+I will forward to him that you passed all the steps.	Я передам ему, что ты прошёл все этапы.
+Good job, friend!	Хорошая работа, друг!
+May Freya bless you,	Да благословит тебя Фрея,
+I can't let you pass.	Я не могу тебя пропустить.
+Please level up a little more. I	Пожалуйста, подними ещё немного уровень. Я
+can't accept that you're strong	не могу признать, что ты достаточно
+enough. Sorry.	силён. Прости.
+We want the adventurers who are super curious	Нам нужны очень любопытные
+and extremely brave.	и крайне отважные искатели приключений.
+Hey, you're a well-knowledged person, as I know. Are you interested in my story?	Эй, насколько я знаю, ты знающий человек. Интересует моя история?
+[Guide]	[Гид]
+Welcome! You've arrived at Lighthalzen, which is the base of three kingdoms.	Добро пожаловать! Ты прибыл в Lighthalzen — опору трёх королевств.
+You have to register your name. Go to the 2nd floor in Rekenbereu on the northwest side.	Тебе нужно зарегистрировать своё имя. Иди на 2-й этаж Rekenber на северо-западе.
+Be careful not to lose your way!	Смотри не заблудись!
+-At this spot, it's possible to overhear something. Listen carefully through the wall...-	-Здесь можно кое-что подслушать. Внимательно прислушайся через стену...-
+[Munkenro]	[Мункенро]
+You're a good buddy!	Ты хороший приятель!
+We can't avoid this...	Этого не избежать...
+You know better than I!	Ты знаешь это лучше меня!
+We can't go through this,	Мы не пройдём через это
+in this current status.	в нынешнем состоянии.
+I did all I could do...	Я сделал всё, что мог...
+There's no avoiding it.	Этого не избежать.
+Ok, I need to try.	Ладно, нужно попробовать.
+You are ready to try this...	Ты готов попробовать...
+Oh! My friend...	О! Мой друг...
+Nothing can be controlled anymore... Am I trying this...?	Ничто уже не под контролем... Я что, правда на это иду...?
+Peace for the three kingdoms...?	Мир для трёх королевств...?
+Isn't it impossible...?	Разве это не невозможно...?
+you can do that?	ты можешь это сделать?
+Nothing shall prevent me from doing my duty. Nothing!	Ничто не помешает мне исполнить мой долг. Ничто!
+Sikaiz is a kind and upright person. But he can't be cautious about everything. It could cause serious problems.	Сикайз — добрый и честный человек. Но он не может быть осторожным во всём. Это может вызвать серьёзные проблемы.
+So that's why I am here for him. I always worry about him...	Поэтому я здесь ради него. Я всегда за него переживаю...
+I don't know what I would do if something were to happen...	Не знаю, что делал бы, если бы что-то случилось...
+[Sikaiz]	[Сикайз]
+Please come to me ASAP.	Пожалуйста, приди ко мне как можно скорее.
+I hope you play an active part.	Надеюсь, ты примешь активное участие.
+We all expect you to make the biggest impact.	Мы все ждём, что именно ты внесёшь самый большой вклад.
+Only thing you should do is write down your name and show me your great face	Тебе нужно только записать своё имя и показать своё славное лицо
+I already accept you. Just write down your name here. Go ahead.	Я уже тебя принимаю. Просто запиши здесь своё имя. Давай.
+Don't you know your own name?	Ты не знаешь собственного имени?
+Write it again.	Напиши ещё раз.
+You've become a member of the three kingdoms!	Ты стал членом трёх королевств!
+All done.	Всё готово.
+Go to the field Officer of Schwartzvalt. He should be in the banquet hall of this building downstairs.	Иди к полевому офицеру Schwartzvald. Он должен быть в банкетном зале этого здания, внизу.
+Only thing left for you is to go to the Officer to say that you are leaving now.	Тебе осталось только пойти к офицеру и сказать, что ты уже отправляешься.
+As soon as you tell him,	Как только скажешь ему,
+come back to me again.	возвращайся ко мне.
+You are not the only one expecting this great challenge. I am too.	Не только ты ждёшь это великое испытание. Я тоже.
+I believe you can do it!	Я верю, что ты сможешь!
+It would bear watching you.	За тобой стоит понаблюдать.
+Fast learner!	Быстро учишься!
+I love that you're a member of my alliance.	Мне нравится, что ты член моего альянса.
+Our preparations will soon be complete.	Наши приготовления скоро завершатся.
+We will surely share all our information with the three kingdoms, and study them.	Мы непременно поделимся всей информацией с тремя королевствами и изучим её.
+Definitely, you are the one to face all the trials and tribulations.	Безусловно, именно тебе предстоит пройти все испытания и невзгоды.
+The important thing is that we need to share all the current information relevant to this place.	Важно, что нам нужно делиться всей актуальной информацией об этом месте.
+I advise you,	Советую тебе:
+if you get friendly with	если подружишься
+the creatures in there,	с тамошними созданиями,
+that's a kind source to know.	это хороший источник знаний.
+I'll believe you.	Я тебе поверю.
+Let's conclude.	Подведём итог.
+You need to investigate and report to us as much as possible. That's not that tough.	Тебе нужно как можно больше разведывать и докладывать нам. Это не так уж и тяжело.
+Don't worry so much.	Не волнуйся так.
+We will support you.	Мы тебя поддержим.
+As we can.	Как сможем.
+So I will tell you the last step to becoming a member of the alliance.	Так что я скажу тебе последний шаг, чтобы стать членом альянса.
+In ^FF0000Cheshrumnir in Rachel^000000,	В ^FF0000Cheshrumnir в Rachel^000000
+there is a Manager.	есть Управляющий.
+You already met someone like that from Rune-Midgarts. So no more explanation is needed.	Ты уже встречал такого из Rune-Midgarts. Так что больше объяснений не нужно.
+Ok, so we should talk about	Ладно, так что поговорим о
+the tasks we should go through.	заданиях, которые нам нужно выполнить.
+These are about it...	Вот о чём речь...
+Hey, sorry for interrupting you. I also have information to send to Arunafeltz.	Эй, прости, что перебиваю. Мне тоже нужно передать информацию в Arunafeltz.
+We're in a hurry.	Мы спешим.
+Hey! You hear that? Sorry I'm sure that you've got many things to do. Can I request one more thing? I can't deal with it myself.	Эй! Слышишь? Прости, наверное, у тебя много дел. Можно ещё одну просьбу? Сам я не справлюсь.
+I feel like I am forcing you, but I hope to get your help. Go to the ^FF0000Cheshrumnir Guard^000000 in Rachel and deliver Munkenro's message for me.	Чувствую, что заставляю тебя, но надеюсь на твою помощь. Иди к ^FF0000Страже Cheshrumnir^000000 в Rachel и передай для меня сообщение Мункенро.
+It's the same mission you did for Rune-Midgarts, so it shouldn't be that hard. I hope you can do it.	Это то же задание, что ты выполнил для Rune-Midgarts, так что не должно быть трудно. Надеюсь, ты справишься.
+You did it already?	Ты уже всё сделал?
+You are a quick worker.	Ты быстро работаешь.
+Anyway, I promised to tell you about the three kingdoms... This is kind of a long story, so please listen carefully.	Как бы то ни было, я обещал рассказать тебе о трёх королевствах... История довольно длинная, так что слушай внимательно.
+The adventurers for Ash-vacuum! The alliance for the three kingdoms! Rune-Midgarts, Schwartzvalt, Arunafeltz!	Искатели приключений для Ash Vacuum! Альянс трёх королевств! Rune-Midgarts, Schwartzvald, Arunafeltz!
+Three kingdoms united for one thing!	Три королевства объединились ради одной цели!
+Frankly, there's a Dimensional Rift in the Sograt desert, so they can inspect it themselves, but it's not that good of a place to inspect the rift's magic well.	Честно говоря, в пустыне Sograt есть Пространственный разлом, так что они могут осмотреть его сами, но это не лучшее место, чтобы как следует изучить магию разлома.
+We are a little bit better in magic, but not that much developed in science as compared with Schwartzvalt, and not as wise compared with Arunafeltz.	Мы немного лучше разбираемся в магии, но в науке не так развиты, как Schwartzvald, и не так мудры, как Arunafeltz.
+So we need to get help from other countries, because the Ash-vacuum is quite a profitable place. That is why we made the Alliance to get into the Ash-Vacuum.	Так что нам нужна помощь других стран, ведь Ash Vacuum — довольно выгодное место. Поэтому мы и создали Альянс, чтобы попасть в Ash Vacuum.
+The three kingdoms were enemies before. Fortunately, it's going well now. It's fine.	Когда-то три королевства были врагами. К счастью, теперь всё идёт хорошо. Всё в порядке.
+This alliance is a first step for peace among the three kingdoms. You know they are all for themselves, so this needs harmony. That's the one thing to pursue, as head of an alliance.	Этот альянс — первый шаг к миру между тремя королевствами. Ты ведь знаешь, каждое заботится о себе, так что нужно согласие. Это то, к чему должен стремиться глава альянса.
+Honestly, I am also forced by my kingdom, to further our own interests and not others.	Честно говоря, моё королевство тоже заставляет меня заботиться о наших интересах, а не о чужих.
+But the most valuable thing is the unity. Not each kingdom's interest. If we spoil the greatest plans, it's too regrettable.	Но самое ценное — единство. А не интересы каждого королевства. Если мы испортим величайшие планы, это будет слишком досадно.
+Though I belong to Schwartzvalt, I need to balance the three kingdoms, as a leader... so I can't support my kingdom too much over the others.	Хоть я и из Schwartzvald, как лидер я должен держать баланс между тремя королевствами... так что не могу поддерживать своё королевство больше других.
+Anyway, I believe that my friend can assist me well.	Как бы то ни было, я верю, что мой друг хорошо мне поможет.
+Though he is from another kingdom, he's supported me thus far.	Хоть он и из другого королевства, до сих пор он меня поддерживал.
+He's the man to my left.	Он — тот мужчина слева от меня.
+We call him Munk.	Мы зовём его Мунк.
+His real name is... Munkenro.	Его настоящее имя... Мункенро.
+He is a kind of manager for Schwaltzvald and he is the main contact point of the kingdom's people, since he's quite closely in communication with them.	Он что-то вроде управляющего для Schwartzvald и главный связной с людьми королевства, потому что тесно с ними общается.
+That's enough talk about the three kingdoms. Now, let's move on to the next stories.	Довольно о трёх королевствах. Теперь перейдём к следующим историям.
+Go to Prontera in Rune-Midgarts and find the Manager there. Tell him that the Alliance is doing well and that we are entering the rift.	Иди в Prontera в Rune-Midgarts и найди там Управляющего. Скажи ему, что в Альянсе всё хорошо и что мы входим в разлом.
+So, what do you want to know more of? You already know about the Ash-Vacuum. Is there anything else you'd like me to tell you?	Так что ещё ты хочешь узнать? Про Ash Vacuum ты уже знаешь. Рассказать ещё что-нибудь?
+The three kingdoms...	Три королевства...
+Ah, I need to tell you about the alliance, but first, may I ask something?	А, мне нужно рассказать тебе об альянсе, но сначала — можно кое о чём попросить?
+I need to report its status to the managers in Rune-Midgarts. I can't do it right now. May I ask you a favor?	Мне нужно доложить о положении дел управляющим в Rune-Midgarts. Сейчас я не могу. Можно тебя попросить?
+It's not that difficult. Just tell them to prepare for the trip to the Dimensional Rift. It's quite easy, isn't it?	Это не так уж и сложно. Просто скажи им готовиться к путешествию к Пространственному разлому. Довольно легко, правда?
+We're running out of time, so I will answer you when you come back. Ok?	У нас мало времени, так что я отвечу тебе, когда вернёшься. Ладно?
+Whew......	Фух......
+You come to be registered as an adventurer? Then I'm the one to talk to. I am Sikaiz, the head of the United Midgard Alliance.	Пришёл зарегистрироваться как искатель приключений? Тогда тебе ко мне. Я Сикайз, глава Объединённого альянса Мидгарда.
+You come here from Prontera? Then you have been sent by the Recruiter. Didn't he tell you about the stories? Maybe he thought that I would tell you everything.	Ты пришёл из Prontera? Тогда тебя прислал Вербовщик. Он не рассказывал тебе историю? Наверное, думал, что я всё расскажу.
+I can tell you, but, he's so obstinate. So many kinds of people are living in this world, but quite few are as obstinate as him.	Я могу рассказать, но ведь он такой упрямый. В мире живёт много разных людей, но таких упрямых, как он, — немного.
+The registration is also important now, but I will tell you about our status here. May I begin?	Регистрация сейчас тоже важна, но я расскажу тебе о нашем положении. Можно начать?
+Ok. Let me tell you about the Ash-Vacuum. It's quite a long story. So please bear with me.	Ладно. Расскажу тебе про Ash Vacuum. История довольно длинная. Так что потерпи.
+^FF0000Ash-Vacuum^000000....	^FF0000Ash Vacuum^000000....
+This isn't the world of mortals.	Это не мир смертных.
+Then what is it...	Тогда что же это...
+Now, we only know that there are living beings there, and that they are not approachable by everyone.	Пока мы знаем лишь, что там есть живые существа и что к ним не каждый может подступиться.
+The name, 'Ash-Vacuum', is so we can identify it easily.	Название «Ash Vacuum» — чтобы его легко было обозначать.
+You're probably wondering how we got there...	Ты, наверное, думаешь, как мы туда попали...
+The answer lies with Satan Morroc.	Ответ — Satan Morroc.
+Can you imagine?	Представляешь?
+Why did Satan Morroc	Почему Satan Morroc
+run away from there???	сбежал оттуда???
+That's the important thing.	Вот что важно.
+He made a gate to run away, by himself. It's very unlike him.	Он сам сделал врата, чтобы сбежать. Это совсем на него не похоже.
+But he did make some mistakes. He left an opened gate. Nobody knows if it was intentional... or maybe...	Но он всё же ошибся. Оставил врата открытыми. Никто не знает, намеренно ли... или, может...
+We call the dimensional rift:	Пространственный разлом мы зовём:
+Time-Gap of Dimension.	Временной разрыв измерения.
+Who knows what secrets lie in that world beyond.	Кто знает, какие тайны скрываются в том мире.
+So we've inspected it.	Так что мы его осмотрели.
+And there's not much info to get from it. We can't guess if it's from the past... or the future... Even WE don't know where it is.	И много информации из него не добыть. Не угадать, из прошлого это... или из будущего... Даже МЫ не знаем, где оно.
+That's the place!	Вот это место!
+Ash-Vacuum!	Ash Vacuum!
+We are all in this together!	Мы все в этом вместе!
+Is that enough?	Достаточно?
+Though I am the head of the Alliance, I don't know much else about it. That's why we are all here. To do some research.	Хоть я и глава Альянса, больше я об этом не знаю. Поэтому мы все здесь. Чтобы исследовать.
+Anyway, I told you about Ash-Vacuum. What I know about it all. Though you still don't know much about it, that's all I can tell you.	Как бы то ни было, я рассказал тебе про Ash Vacuum. Всё, что знаю. Хоть ты всё ещё знаешь немного, больше я сказать не могу.
+If you have any other questions, you can still ask me...	Если есть другие вопросы, можешь ещё спросить...
+- The man standing in front -	- Мужчина, стоящий впереди, -
+- is delivering a speech. -	- произносит речь. -
+- Let's listen. -	- Послушаем. -
+I, Sikaiz, make it a point that we should pursue the great development of the Midgard continent with the research of the newly discovered Ash-Vacuum.	Я, Сикайз, подчёркиваю: мы должны стремиться к великому развитию континента Мидгард через исследование новооткрытого Ash Vacuum.
+So we must not fight for own interests, we must not forget the mission. We are all together on this, to go through all the same trials.	Так что мы не должны бороться за собственные интересы, не должны забывать о миссии. Мы в этом вместе, чтобы пройти одни и те же испытания.
+This mission shouldn't be for each kingdom's interest alone. If we are not strongly allied for our mission, we will not succeed in discovering the unknown places of Ash-Vacuum.	Эта миссия не должна быть лишь ради интересов каждого королевства. Если мы не будем крепким союзом ради миссии, нам не удастся открыть неизвестные места Ash Vacuum.
+Now we should think we are all belonging to the Midgard continent. That's home for all of us.	Теперь мы должны думать, что все мы принадлежим континенту Мидгард. Это дом для всех нас.
+We will leave for Ash-Vacuum, through the dimensional rift soon.	Скоро мы отправимся в Ash Vacuum через пространственный разлом.
+You all should be relaxed about completing this mission. If there are more adventurers to register, let them come to me.	Будьте спокойны насчёт выполнения этой миссии. Если есть ещё искатели приключений для регистрации, пусть приходят ко мне.
+-The speech has ended.-	-Речь закончилась.-
+-Let's move on.-	-Пойдём дальше.-
+You're not allowed to enter.	Тебе нельзя входить.
+All of you are instructed to go to the Time-Gap of Dimension on Rune-Midgarts!	Всем приказано идти к Временному разрыву измерения в Rune-Midgarts!
+This is a restricted area.	Это закрытая зона.
+You've come here	Ты пришёл
+to register as a member of the three kingdoms?	зарегистрироваться членом трёх королевств?
+Enter.	Заходи.
+You are not allowed	Тебе нельзя
+Will you go to the dimensional rift right now?	Отправишься к пространственному разлому прямо сейчас?
+If you want,	Если хочешь,
+I can send you to the Time-Gap of Dimension.	я могу отправить тебя к Временному разрыву измерения.
+Send me there.	Отправь меня туда.
+I will go there myself.	Я дойду сам.
+Ok, I will send you to the dimensional rift. Once you get there, just find the head of the alliance.	Ладно, я отправлю тебя к пространственному разлому. Как только попадёшь туда, найди главу альянса.
+You are something of an adventurer... Ok. I got it...	Ты настоящий искатель приключений... Ладно. Понял...
+Once you get there, just find the head of the alliance.	Как только попадёшь туда, найди главу альянса.
+-Munkenro and Sakaiz don't seem to be getting along very well anymore.-	-Похоже, Мункенро и Сикайз уже не очень ладят.-
+Hm, ok!	Хм, ладно!
+-You should probably head over to the dimensional rift next to Morroc and find the Guard there-	-Тебе, наверное, стоит отправиться к пространственному разлому возле Morroc и найти там Стражу-
+The heads of the alliance, Sikaiz and Munkenro...	Главы альянса, Сикайз и Мункенро...
+They have different values,	У них разные ценности,
+so that sometimes causes conflict, but nothing serious has happened so far.	так что иногда бывают ссоры, но пока ничего серьёзного не случилось.
+Friendship is the most valuable in this world.	Дружба — самое ценное в этом мире.
+-You're still here? You're a member of the alliance now so you should head to the dimensional rift next to Morroc and find the Guard there-	-Ты ещё здесь? Теперь ты член альянса, так что отправляйся к пространственному разлому возле Morroc и найди там Стражу-
+I know we are all to go to the dimensional rift. That's why we are allied strongly. But we gather here... so far from there...	Я знаю, что все мы должны идти к пространственному разлому. Поэтому мы и держимся крепким союзом. Но собираемся здесь... так далеко оттуда...
+I think we'd better gather in Prontera on Rune-Midgarts, where I am living.	Думаю, лучше было бы собираться в Prontera в Rune-Midgarts, где я живу.
+Or just warp for commuting.	Или просто телепортироваться туда-сюда.
+I would hope so.	Надеюсь на это.
+-I'm sure they'll settle their little dispute somehow. You should be heading to the dimensional rift next to Morroc and find the Guard there-	-Наверняка они как-нибудь уладят свой спор. Тебе стоит отправиться к пространственному разлому возле Morroc и найти там Стражу-
+Whoosh...	Ш-ш-ш...
+I am concentrating now!!	Я сейчас сосредотачиваюсь!!
+Don't worry!	Не волнуйся!
+-Maybe Munk is a better leader instead of Sakaiz. Anyways you should be heading to the dimensional rift next to Morroc and find the Guard there-	-Может, Мунк — лучший лидер, чем Сикайз. Как бы то ни было, тебе стоит отправиться к пространственному разлому возле Morroc и найти там Стражу-
+The head of the alliance, Sikaiz... doesn't look healthy.	Глава альянса, Сикайз... не выглядит здоровым.
+But his upright eyes	Но его честный взгляд
+are quite reliable.	довольно надёжен.
+Munkenro looks so willing to do anything for success. As well as he also seems flexible...	Мункенро, похоже, готов на всё ради успеха. И при этом кажется гибким...
+-I'm so bored!!! You should be heading to the dimensional rift next to Morroc and find the Guard there. It's probably less boring there than it is here-	-Мне так скучно!!! Тебе стоит отправиться к пространственному разлому возле Morroc и найти там Стражу. Там, наверное, не так скучно, как здесь-
+I am almost dying of boredom!	Я чуть не умираю от скуки!
+So boring!	Как скучно!
+I am not in a good mood.	У меня плохое настроение.
+-We haven't even started and we're already bickering. Just ignore the politics and head to the dimensional rift next to Morroc and find the Guard there-	-Мы ещё даже не начали, а уже спорим. Не обращай внимания на политику и отправляйся к пространственному разлому возле Morroc, найди там Стражу-
+Three kingdoms for world peace...	Три королевства ради мира во всём мире...
+Will it be successful?	Получится ли это?
+-You shouldn't stay around here and listen to all the complaining. You should be heading to the dimensional rift next to Morroc and find the Guard there-	-Не стоит здесь стоять и слушать все эти жалобы. Тебе стоит отправиться к пространственному разлому возле Morroc и найти там Стражу-
+Why is there so much complaining?	Почему здесь столько жалоб?
+I'm going along for the benefit of my country.	Я иду ради блага своей страны.
+I wonder if the managers are all talk.	Интересно, умеют ли управляющие только говорить.
+With blessings from the Goddess Freya! We three kingdoms will know success! It's all we want. ...Khkhkhkh...	С благословения богини Фреи! Три королевства добьются успеха! Это всё, чего мы хотим. ...Кхкхкх...
+What brings you here, if you won't worship Freya? Just go away.	Что тебя сюда привело, если ты не почитаешь Фрею? Просто уходи.
+Hm, you've come here to report the status of the alliance? Ok, let me listen.	Хм, ты пришёл доложить о положении альянса? Ладно, слушаю.
+Hm, everything is going well	Хм, всё идёт хорошо
+and almost prepared for a good start... Hm-hmm...	и почти готово к удачному началу... Хм-хм...
+I hate to meet people from Rune-Midgarts, but I can't avoid it.	Не люблю встречаться с людьми из Rune-Midgarts, но этого не избежать.
+We're all together for this mission now... They would sacrifice for Freya.	Теперь мы все вместе ради этой миссии... Они пожертвуют собой ради Фреи.
+Now you can go back.	Теперь можешь идти назад.
+Just say I received the report of the status well.	Просто скажи, что я хорошо принял доклад о положении дел.
+Goddess Freya, keep us forever!!	Богиня Фрея, храни нас вечно!!
+Ash-Vacuum...	Ash Vacuum...
+It will be mine soon...	Скоро он будет моим...
+Khkhkh!	Кхкхкх!
+[Officer]	[Офицер]
+Why don't you go back there?	Почему бы тебе не вернуться туда?
+Are you afraid to go back?	Боишься возвращаться?
+Just go back to the meeting room.	Просто возвращайся в зал совещаний.
+Your allies are there together.	Твои союзники там вместе.
+Bye.	Пока.
+[Officer A]	[Офицер A]
+So why do you come to me?	Так зачем ты пришёл ко мне?
+[Officer B]	[Офицер B]
+Got any business?	Есть какое-то дело?
+I think not.	Думаю, нет.
+You come to tell me that you're leaving for the mission.	Ты пришёл сказать, что отправляешься на миссию.
+You were sent by Sikaiz...	Тебя прислал Сикайз...
+Ok, I got your report.	Ладно, доклад получил.
+Just go back there.	Просто возвращайся туда.
+Just do your best	Просто сделай всё, что можешь
+...or whatever you do...	...или что ты там делаешь...
+Just return there. Good job.	Просто возвращайся туда. Хорошая работа.
+Sikaiz isn't understandable...	Сикайза не понять...
+I can't help it...	Ничего не поделаешь...
+His voice for peace is	Его голос за мир —
+only his own way.	это лишь его собственный путь.
+Three kingdoms for one mission...	Три королевства ради одной миссии...
+No peace...	Нет мира...
+We even get no advantage.	У нас даже нет никакого преимущества.
+We can't leave them as they are now. Though I am the leader among them, I'm just a figurehead.	Нельзя оставлять их такими, как сейчас. Хоть я и лидер среди них, я всего лишь марионетка.
+Is there any way to change their ways?	Можно ли как-то изменить их порядки?
+If they changed,	Если бы они изменились,
+we wouldn't get in trouble.	у нас не было бы проблем.
+But he is not compromising.	Но он не идёт на компромисс.
+So what??	И что??
+We wouldn't get our interests,	Мы не добьёмся своих интересов
+and just do nothing for ourselves?	и ничего для себя не сделаем?
+There's always Munkenro.	Всегда есть Мункенро.
+So what...?	И что...?
+As honest as Sikaiz...	Такой же честный, как Сикайз...
+As flexible as Sikaiz...	Такой же гибкий, как Сикайз...
+But easy to go over him...	Но его легко обойти...
+We can't cut him out,	Мы не можем его убрать,
+so just take the lead from Munkenro. It's easier!	так что просто перехватим инициативу у Мункенро. Так легче!
+Oh!!	О!!
+That's a good idea.	Хорошая идея.
+Some visitors are coming.	Кто-то идёт.
+Let's talk about it later.	Поговорим об этом позже.
+Um, what's your business?	Э-э, какое у тебя дело?
+For our own interest,	Ради собственных интересов
+we need to abandon other kingdoms.	нам нужно бросить другие королевства.
+The most important things are money and power. If we don't get at least one, we're just like the slummy poor.	Самое важное — деньги и власть. Если нет хотя бы одного, мы не лучше нищих бедняков.
+Ah, you are a member of the alliance that discovered the dimensional rift? Welcome. Everything is prepared. Just enter and find the camp when you pass through the rift.	А, ты член альянса, открывшего пространственный разлом? Добро пожаловать. Всё готово. Просто заходи и найди лагерь, когда пройдёшь через разлом.
+The new head of the alliance, Munkenro, will direct all of us.	Новый глава альянса, Мункенро, будет руководить всеми нами.
+Then you will pass.	Тогда проходи.
+Please wait.	Пожалуйста, подожди.
+Just tell me once you are ready. I will let you pass right away.	Просто скажи, когда будешь готов. Я сразу тебя пропущу.
+You're not allowed to enter here.	Тебе сюда нельзя.
+If you have any business, just ask the guard behind me, or just leave.	Если есть дело, спроси стражу позади меня или просто уходи.
+Are you the new adventurer?	Ты новый искатель приключений?
+If you're going to the other side of the rift, the head of the alliance will guide you there.	Если идёшь на ту сторону разлома, туда тебя проведёт глава альянса.
+He should be near the center of the Gorge. He is stronger than the former one, so be careful with your words.	Он должен быть возле центра Ущелья. Он сильнее прежнего, так что выбирай слова осторожно.
+If you want to run away from here, just let me know, I will guide you.	Если хочешь сбежать отсюда, скажи мне — я тебя выведу.
+Escape.	Сбежать.
+Nah.	Нет.
+Follow me, I will let you out of here.	Иди за мной, я выведу тебя отсюда.
+Ok, just go ahead for yourself.	Ладно, иди сам.
+Are you new here?	Ты здесь новенький?
+You look like you need to find the head of the alliance. You can find him near the center of the dimensional rift.	Похоже, тебе нужно найти главу альянса. Он возле центра пространственного разлома.
+Just right there.	Вон там.
+There's a pillar of stone.	Там каменный столб.
+Very close!	Совсем близко!
+Are you ready to discover Ash-Vacuum?	Готов открывать Ash Vacuum?
+Yes, of course!	Да, конечно!
+Please, wait...	Пожалуйста, подожди...
+I wish you good luck!	Желаю удачи!
+I hope you are successful in your adventures in Ash-Vacuum!	Надеюсь, твои приключения в Ash Vacuum будут успешными!
+(...I just follow your lead!)	(...Я просто иду за тобой!)
+(I remember you're strong-willed.)	(Помню, ты человек волевой.)
+(Though I am guilty,)	(Хоть я и виноват,)
+(I will do my best.)	(я сделаю всё, что смогу.)
+Go prepare.	Иди готовься.
+You're quite shrewd...	Ты довольно хитёр...
+How come you passed the test	Как ты вообще прошёл испытание
+before? I can't believe this.	раньше? Не могу поверить.
+I will give you one more chance.	Дам тебе ещё один шанс.
+Don't make any mistakes again.	Больше не ошибайся.
+Once you get ready,	Как только будешь готов,
+just let me know,	просто скажи мне,
+to start!	и начнём!
+We are testing the other adventurers, so unless you have any business with me, visit me later.	Мы проверяем других искателей приключений, так что если у тебя нет ко мне дела, приходи позже.
+Good! You did a good job!	Хорошо! Ты отлично справился!
+Though we didn't get enough time to test, I think it's almost perfect.	Хоть на проверку и не было достаточно времени, думаю, это почти идеально.
+You can feel I am too strict... I'm just doing what I need to do as head of the Alliance.	Тебе может показаться, что я слишком строг... Я просто делаю то, что должен как глава Альянса.
+If I can't manage the alliance well, I will feel guilty, that I am not doing Sikaiz's job any justice. Anyway, I will do my best.	Если я буду плохо руководить альянсом, мне будет стыдно, что я недостойно выполняю работу Сикайза. Как бы то ни было, я сделаю всё, что смогу.
+Huh? I'm just whining.	А? Я просто ною.
+You don't need to hear this.	Тебе не нужно это слушать.
+Just forget it.	Просто забудь.
+I will let you go there.	Я пропущу тебя туда.
+Let me know once you are ready.	Скажи, когда будешь готов.
+Are you ready??	Ты готов??
+Let's start!	Начнём!
+Ready!!	Готов!!
+Ok, just have a good adventure.	Ладно, хороших тебе приключений.
+If you are too late,	Если слишком опоздаешь,
+it will be considered as a failure, so come back soon.	это будет считаться провалом, так что возвращайся скорее.
+If you hesitate,	Если будешь колебаться,
+it means you fail.	это означает провал.
+I will give you one more chance. Go ahead.	Дам тебе ещё один шанс. Давай.
+I am the head of the Three Kingdoms Alliance. You've come here for the discovery of the dimensional rift. Am I right?	Я глава Альянса трёх королевств. Ты пришёл сюда, чтобы исследовать пространственный разлом. Так?
+Um. You're the one that	Э-э. Ты тот, кто
+did some favors before...	раньше оказывал услуги...
+I remember you.	Я тебя помню.
+Sikaiz retired from his position urgently. I am his replacement.	Сикайз срочно ушёл со своей должности. Я его замена.
+You don't need to know in detail all about it now. That's not important to you. Is it?	Тебе сейчас не нужно знать всех подробностей. Для тебя это не важно. Не так ли?
+You are here for the discovery of the dimensional rift. I can't send you there right away. I know that you've passed your tests, but that's the past. You have not been tested by me. ~	Ты здесь, чтобы исследовать пространственный разлом. Я не могу отправить тебя туда сразу. Знаю, ты прошёл испытания, но это в прошлом. Я тебя ещё не проверял. ~
+So you need to be tested again. I don't have too much time to test you now. So let's just do a short test.	Так что тебя нужно проверить снова. Сейчас у меня немного времени на проверку. Так что сделаем короткую.
+Now the soldiers here will start to attack you... If you survive, I will approve of you. Just do it in good time.	Сейчас солдаты здесь начнут атаковать тебя... Если выживешь, я тебя одобрю. Только не медли.
+This can prove that you're strong enough. That's the minimum test I can perform.	Это докажет, что ты достаточно силён. Это минимальная проверка, которую я могу провести.
+just let me know.	просто скажи мне.
+- Trembling in fear. -	- Дрожит от страха. -
+Honestly, I should keep	Честно говоря, мне следует держаться
+to the dimensional rift,	у пространственного разлома,
+but it's quite scary.	но там довольно страшно.
+I ran away from it.	Я сбежал оттуда.
+Ah?	А?
+You're quite brave!	Ты довольно отважен!
+And not scared about things around you. I envy you...	И не боишься того, что вокруг. Завидую тебе...
+I am a coward but,	Я трус, но
+I can send you through the dimensional rift. That's the only thing I can do for you.	могу отправить тебя через пространственный разлом. Это единственное, что я могу для тебя сделать.
+I send you there easily,	Я легко тебя туда отправлю,
+but don't tell others about me. Ok??	но не говори никому обо мне. Ладно??
+Then, do you want to go through the Time-Space Gap now??	Тогда хочешь пройти через Пространственно-временной разрыв сейчас??
+Ok, then I will send you there. As I already said, don't tell anybody about me. Anyway... good luck!!	Ладно, тогда отправлю тебя туда. Как я уже говорил, никому обо мне не говори. Как бы то ни было... удачи!!
+It's ok.	Ничего.
+Just don't tell anybody about me. Please.	Только никому обо мне не говори. Пожалуйста.
+onestly, I should keep	естно говоря, мне следует держаться
+- Trembling. -	- Дрожит. -
+Please keep the secret	Пожалуйста, сохрани в тайне,
+about me being here.	что я здесь.
+I am so scared!!	Мне так страшно!!
+Please enter a password other then 0.	Пожалуйста, введите пароль, отличный от 0.
+Reset the Allied Attacks.	Сбросить атаки союзников.
+Resetting the allied attacks.	Сбрасываю атаки союзников.
+Nevermind then.	Тогда не надо.
+[Marian]	[Мариан]
+You are carrying too much weight.	Ты несёшь слишком большой груз.
+Please try again after losing some weight.	Попробуй ещё раз, когда облегчишься.
+You must be a stranger here.	Ты, наверное, здесь чужой.
+Is this your first visit here?	Ты здесь впервые?
+As expected~	Так я и думала~
+I'm not lying, but usually	Не вру, но обычно
+I never forget a face.	я никогда не забываю лиц.
+Well, anyway...	Ну, как бы то ни было...
+If this is your first time here,	Если ты здесь впервые,
+you'd better see ^0000FFInstructor Lugen^000000.	тебе лучше пойти к ^0000FFИнструктору Люгену^000000.
+He can help you adjust	Он поможет тебе привыкнуть
+to these surroundings.	к этим местам.
+Go to the right to find	Иди направо, чтобы найти
+^0000FFInstructor Lugen^000000.	^0000FFИнструктора Люгена^000000.
+Well~ It is weird~	Ну~ Странно~
+ - ransacking - 	 - роется -
+ - flap - 	 - хлоп -
+Hmm, you're not	Хм, ты не
+from around here.	здешний.
+Go to the right along this way	Иди направо по этой дороге,
+and you'll find ^0000FFInstructor Lugen^000000.	и найдёшь ^0000FFИнструктора Люгена^000000.
+Talk to him, first.	Сначала поговори с ним.
+I'm sorry but,	Прости, но
+I'm a bit busy now...	я сейчас немного занята...
+Go to the right to see ^0000FFInstructor Lugen^000000.	Иди направо к ^0000FFИнструктору Люгену^000000.
+Wow, good to see you again.	Ого, рада тебя снова видеть.
+Do you feel comfortable around here?	Тебе здесь удобно?
+Hey, how are you?	Эй, как дела?
+The instructor sent me.	Меня прислал инструктор.
+He told me to get supplies from the motherland.	Он сказал забрать припасы с родины.
+Ah, you must be talking about~?	А, ты про~?
+Let me see~~	Сейчас посмотрю~~
+This and that~~	Это и то~~
+Hmm, not this one.	Хм, не это.
+Here they are!	Вот они!
+And this is for you.	А это тебе.
+Go, go~~	Иди, иди~~
+Ha! You misplaced the Supply Box?!	Ха! Ты потерял Коробку с припасами?!
+What the~~?	Что за~~?
+Ok, I have spares.	Ладно, у меня есть запасные.
+Let me give one to you.	Дам тебе одну.
+Don't misplace this one, ok?!	Эту не потеряй, ладно?!
+Do your job, man~	Делай своё дело~
+And please say hello	И, пожалуйста, передай привет
+to the instructor.	инструктору.
+How have you been recently?	Как ты в последнее время?
+I am busy all the time...	Я всё время занята...
+The supplies from the motherland are...	Припасы с родины...
+Nothing, do not care...	Ничего, не обращай внимания...
+Hohoho...	Хохохо...
+[Instructor Lugen]	[Инструктор Люген]
+Huuu, no time to rest.	Ху-у, нет времени отдохнуть.
+When re-enforcements come.	Когда прибудет подкрепление.
+Hi!	Привет!
+Marian sent me to here.	Меня прислала сюда Мариан.
+Are you from the motherland?	Ты с родины?
+I am Lugen Jednic from.	Я Люген Едник из
+the federal survey team,	федеральной исследовательской группы,
+in charge of educating.	отвечаю за обучение
+new employees.	новых сотрудников.
+To join the team,	Чтобы присоединиться к группе,
+you simply need to register.	нужно только зарегистрироваться.
+Once you register, you	Как только зарегистрируешься, тебе
+will be provided with	предоставят
+ccommodations and food.	жильё и питание.
+There will be plenty of	Для тебя будет немало
+missions for you.	заданий.
+Will you join the survey team?	Присоединишься к исследовательской группе?
+Registration is simple.	Регистрация простая.
+Go to the big building.	Иди в большое здание
+in the center and talk	в центре и поговори
+to the receptionist.	с секретарём.
+When you finish the	Когда закончишь
+registration, come back	регистрацию, возвращайся
+to me and I will assign	ко мне, и я выделю
+your accomodations.	тебе жильё.
+You don't want to join?	Не хочешь присоединяться?
+If you change your mind, come back later.	Если передумаешь, приходи позже.
+Ah, you came back.	А, ты вернулся.
+I have been waiting for you.	Я тебя ждал.
+Will ou join the survey team?	Присоединишься к исследовательской группе?
+I will register...	Я зарегистрируюсь...
+To register, Go to the	Чтобы зарегистрироваться, иди в
+big building in the center	большое здание в центре
+and talk to the receptionist.	и поговори с секретарём.
+I got a call from the receptionist.	Мне позвонил секретарь.
+Now take your nameplate and go	Теперь возьми свою табличку с именем и иди
+to your accomodations down	в своё жильё внизу,
+in the barracks.	в казармах.
+So take some rest and I will	Так что отдохни, и увидимся
+see you tomorrow morning.	завтра утром.
+You need to share the barracks	Казармы придётся делить
+with others, so make sure to	с другими, так что обязательно
+talk with them while you're there.	поговори с ними, пока будешь там.
+How was your stay here?	Как тебе здесь?
+It is cold. Warm yourself	Холодно. Согрейся
+and try not to catch a cold.	и постарайся не простудиться.
+It is to distribute supplies	Это чтобы раздать припасы
+from the motherland,	с родины,
+It's not very difficult.	это не очень сложно.
+Just think of it as a way	Считай это поводом
+to meet people here.	познакомиться со здешними.
+Anyway, Go to Marian,	Как бы то ни было, иди к Мариан,
+whom you met when	которую ты встретил, когда
+you first came here and	впервые пришёл сюда, и
+get the supplies from her.	забери у неё припасы.
+Did you recieve the supplies?	Ты получил припасы?
+Can you show them to me, please?	Покажешь их мне, пожалуйста?
+Ok, then, please deliver	Ладно, тогда, пожалуйста, доставь
+them to their receivers.	их адресатам.
+The first box should be sent to	Первую коробку нужно отнести
+Jan, northwest of the camp.	Ян, на северо-западе лагеря.
+She may be around the fence.	Она, наверное, у забора.
+It seems that they	Похоже, их
+are not enough.	недостаточно.
+Can you check them	Проверишь их
+with Marian, please?	у Мариан, пожалуйста?
+So, did you get the	Так ты доставил
+supplies to Jan?	припасы Ян?
+She was waiting	Она ждала их
+for it a month ago.	ещё месяц назад.
+Next, this box is for Gerard.	Дальше эта коробка для Жерара.
+He is investigating across the	Он ведёт разведку за
+west bridge outside the camp.	западным мостом за пределами лагеря.
+Freya be with you.	Да будет с тобой Фрея.
+Well done.	Хорошая работа.
+Is Gerard well?	Жерар в порядке?
+I've been worrying	Я волновался
+about him since he	за него, с тех пор как он
+disappeared after	пропал, когда
+going out for the	отправился
+investigation.	на разведку.
+And the last box is for	А последняя коробка для
+Alberto at the entrance	Альберто у входа
+of the eastern field.	на восточное поле.
+Perhaps, he ordered	Наверное, он заказывал
+the heavy coat.	тёплую шубу.
+It's freezing there so	Там лютый холод, так что
+you'd better hurry.	тебе лучше поспешить.
+Please deliver it to him.	Пожалуйста, доставь её ему.
+It was really good to request	Было очень хорошо попросить
+Your work has been	Твоя работа очень
+a great help to us.	нам помогла.
+You must be tired now,	Ты, наверное, устал,
+please take care of yourself.	береги себя.
+I have more things	У меня ещё куча
+to do now, ha...	дел, ха...
+There must be no	Мне, наверное, совсем
+time to rest for me.	некогда отдыхать.
+Huu...~	Ху-у...~
+What is wrong with you?	Что с тобой?
+Ah, nothing...	А, ничего...
+I'm just talking to myself.	Я просто разговариваю сам с собой.
+I've never seen you sigh.	Никогда не видел, чтобы ты вздыхал.
+If you have something	Если хочешь что-то
+to say please tell me.	сказать, говори.
+It's just a personal thing...	Это просто личное...
+I think I can help you.	Думаю, я могу помочь.
+I-I'm, sorry to tell you but...	Я-я... мне жаль это говорить, но...
+I came here together	Я пришёл сюда вместе
+with my friend but we	с другом, но нам
+aren't allowed to leave,	нельзя уходить со своих мест,
+so I don't know how he is.	так что я не знаю, как он.
+It was rumored that	Ходили слухи, что
+he's gotten worse so	ему стало хуже, так что
+I'm worried about him.	я за него волнуюсь.
+But, I'm so busy working	Но я так занят работой,
+and it makes me...	и из-за этого...
+*sigh*	*вздыхает*
+Help.	Помочь.
+I will help with your problem!	Я помогу с твоей проблемой!
+No, it is ok.	Нет, не нужно.
+Don't say no!	Не отказывайся!
+It's not a problem at all!	Мне это совсем не трудно!
+So, I'll go to him for you	Так что я схожу к нему вместо тебя
+and see if he is ok, alright?!	и посмотрю, в порядке ли он, хорошо?!
+Hey, I really want to help~	Эй, я правда хочу помочь~
+If so, can you please	Если так, можешь, пожалуйста,
+deliver this letter to him?	передать ему это письмо?
+You can count on me!!	Можешь на меня положиться!!
+My friend, Otto, is working	Мой друг Отто работает
+on the barrier in the west.	на барьере на западе.
+Please give it to him.	Пожалуйста, передай ему.
+Ah, ya work is tough.	Ох, у тебя тяжёлая работа.
+Yes.. I really appreciate your listening to me.	Да... Я очень благодарен, что ты меня выслушал.
+It makes me feel better.	Мне полегчало.
+Just pass.	Просто пройти.
+It is not difficult at all!	Это совсем не трудно!
+So, I'm supposed to go to him and see if he's ok, right?	Значит, я должен сходить к нему и посмотреть, в порядке ли он, да?
+If so, can you please deliver this letter to him?	Если так, можешь, пожалуйста, передать ему это письмо?
+You believe me!!	Ты мне веришь!!
+My friend, Otto, is working on the barrier in the west.	Мой друг Отто работает на барьере на западе.
+Ah, did you lose the letter?	А, ты потерял письмо?
+That's ok. It's no big deal.	Ничего страшного.
+I'll write it again.	Напишу ещё раз.
+Instructor! I met Otto!	Инструктор! Я встретил Отто!
+He is doing very well~	У него всё отлично~
+Phew, it's really good to hear.	Фух, как хорошо это слышать.
+I was so worried about him	Я так волновался, что он
+being sick and far away	болен и далеко
+from his homeland.	от родины.
+I have a letter from him, too.	У меня и от него письмо.
+Huh, ehh..?!?!	А, э-э..?!?!
+I am far away from my home	Я далеко от дома,
+the feeling that family and	и чувства, которые дарят мне семья и
+friends give to me are really important.	друзья, правда важны.
+I don't know how to thank you.	Не знаю, как тебя благодарить.
+Hehe, don't mention it.	Хе-хе, не за что.
+And Otto said that he	А ещё Отто сказал, что
+would come to see you.	придёт к тебе.
+Did he?	Правда?
+since we last met.	с тех пор как мы виделись в последний раз.
+Thanks for doing that.	Спасибо, что сделал это.
+My friend wrote me that he	Мой друг написал, что
+would have some spare time.	у него будет немного свободного времени.
+It is good to see you,	Рад тебя видеть,
+enjoy yourself here.	чувствуй себя здесь как дома.
+If you have any troubles,	Если будут проблемы,
+come to see me.	приходи ко мне.
+I so happy that I've	Я так счастлив, что
+met a person like	встретил такого человека, как
+It seems that I nave no time to rest this week.	Похоже, на этой неделе мне некогда отдохнуть.
+Mr. Otto?!	Господин Отто?!
+[Otto]	[Отто]
+Hmm, how can I help you?	Хм, чем могу помочь?
+Instructor Lugen sent me!	Меня прислал инструктор Люген!
+He is worrying about you getting worse.	Он волнуется, что тебе стало хуже.
+Oh, is he...	О, вот как...
+It was just a cold.	Это была просто простуда.
+It was nothing.	Ничего серьёзного.
+He's still overprotective..	Он всё ещё слишком опекает..
+That's good to hear.	Хорошо это слышать.
+Ah, and he wrote this letter for you.	А, и он написал тебе это письмо.
+Eh, where is it...	Э-э, где же оно...
+We are not allowed to leave our posts,	Нам нельзя оставлять свои посты,
+so I am wondering about him, as well.	так что я тоже о нём думаю.
+A letter, I never expected this, huhu.	Письмо — вот уж не ожидал, ху-ху.
+- Otto is reading the letter -	- Отто читает письмо -
+- with the smile on his face. -	- с улыбкой на лице. -
+I am sorry but, can you please	Прости, но не мог бы ты, пожалуйста,
+tell him that I am ok now by	передать ему, что со мной всё в порядке,
+giving him this letter.	и отдать это письмо.
+And I will have a vacation	А ещё скоро у меня будет отпуск,
+in the near future and will	и я использую это время,
+use that time to visit him.	чтобы его навестить.
+You lost the letter?	Ты потерял письмо?
+I was able to meet	Мне удалось встретиться
+him some days ago.	с ним несколько дней назад.
+He, wasn't feeling good, either.	Он тоже чувствовал себя неважно.
+It seems that I will	Похоже, у меня будет
+have more free time,	больше свободного времени,
+so I will take that time	так что я использую его,
+to visit him more often.	чтобы чаще его навещать.
+This place has a totally different environment on both sides.	По обе стороны у этого места совсем разная среда.
+Is it natural,	Это естественное
+or artificial?	или искусственное?
+[Brink]	[Бринк]
+Hmm... Hey...	Хм... Эй...
+...I mean...	...То есть...
+...I would...	...Я бы...
+...What makes...	...Что заставляет...
+Hmmm... Hey...	Хммм... Эй...
+...register...	...регистрация...
+I am here to register.	Я пришёл зарегистрироваться.
+Just stand.	Просто стой.
+Ah... I mean...	А... То есть...
+...Hey...	...Эй...
+What...your name...	Как...имя...
+...Ah...	...А...
+...registered...Hmm...	...зарегистрирован...Хм...
+sign...	подпись...
+and...	и...
+Is it finished?	Всё?
+...Yes...	...Да...
+......This thing...	......Эта штука...
+...Ehh...	...Э-э...
+- I guess I'm registered -	- Кажется, меня зарегистрировали -
+- I'd better go back to Lugen -	- Лучше вернуться к Люгену -
+...Well...nice...	...Ну...хорошо...
+...Life...	...Жизнь...
+...Hmmm...	...Хммм...
+[Diego]	[Диего]
+I'm busy right now!	Я сейчас занят!
+Wow, this is tent is big!	Ого, какая большая палатка!
+Hey, you there, adventurer. Please help me.	Эй, ты, искатель приключений. Помоги мне, пожалуйста.
+Don't help.	Не помогать.
+When I passed by here...	Когда я здесь проходил...
+I kicked the post by mistake	я нечаянно пнул столб,
+and now it's broken.	и теперь он сломан.
+I need to ask others for help	Мне нужно попросить кого-нибудь помочь,
+while I hold this post up.	пока я держу этот столб.
+Well, let me see...	Ну, дай гляну...
+I'm really lucky to see you,	Как мне повезло тебя увидеть,
+Hah!! How did you know my name?!	Ха!! Откуда ты знаешь моё имя?!
+It's on your nameplate.	Оно на твоей табличке.
+So how can I help you.	Так чем тебе помочь?
+While I hold this post up,	Пока я держу этот столб,
+please get materials to fix it.	пожалуйста, принеси материалы, чтобы его починить.
+I need the bar to sustain this	Мне нужна жердь, чтобы подпереть
+post and a rope to tie it.	столб, и верёвка, чтобы её привязать.
+You can find many trees	К западу от лагеря много деревьев,
+west of the camp for branches	с них можно взять ветки,
+that we can use as a post.	которые подойдут как столб.
+And you can find the weird	А на поле к востоку от лагеря
+plant called ^0000FFNepenthes^000000	растёт странное растение ^0000FFNepenthes^000000,
+at the field east of the camp it's vines are very strong.	её лозы очень прочные.
+I think we should be	Думаю, мы сможем
+able to fix this with	починить это с помощью
+^0000FF20 Ordinary Branches and 20 Strong Vine^000000.	^0000FF20 Ordinary Branch и 20 Strong Vine^000000.
+Please bring them to me!!!	Пожалуйста, принеси их мне!!!
+You're too harsh.	Ты слишком жесток.
+Sob...	Всхлип...
+You finally brought	Ты наконец принёс
+the materials!	материалы!
+I'm so grateful!!	Я так благодарен!!
+Ok, so while I hold this post,	Ладно, пока я держу столб,
+please attach the branches	приложи ветки
+and tie it up with the vines.	и обвяжи их лозами.
+Please do the same for the other one.	Пожалуйста, сделай то же самое со вторым.
+I can protect the barracks.	Я могу защитить казармы.
+When I was in trouble,	Когда я попал в беду,
+you came along.	появился ты.
+It's got to be fate.	Это, наверное, судьба.
+No, I just...	Нет, я просто...
+I was assigned to stay	Меня поселили
+in these barracks.	в этих казармах.
+Oh!!!	О!!!
+Then it this really is fate!!!	Тогда это правда судьба!!!
+And this is the special	А это фирменный
+product of this camp,	продукт этого лагеря,
+^0000FFChocolate Pie^000000.	^0000FFChocolate Pie^000000.
+Please come in and	Заходи, пожалуйста, и
+take some rest for the	отдохни перед
+expedition tomorrow!!	завтрашней экспедицией!!
+- It's a neat and tidy bed -	- Аккуратная прибранная кровать -
+- It seems that nobody used it. -	- Похоже, ею никто не пользовался. -
+- It seems that I will use this one. -	- Похоже, эта кровать будет моей. -
+Haaaam~~~~~	Ха-а-ам~~~~~
+what a good night!!	какая хорошая ночь!!
+- I slept well -	- Я хорошо выспался -
+- and feel better. -	- и чувствую себя лучше. -
+- I think I need to go -	- Наверное, нужно пойти -
+- to Instructor Lugen -	- к инструктору Люгену -
+- The bed that I use -	- Кровать, на которой я сплю -
+- It is comfortable. -.	- Удобная. -.
+[Lucas]	[Лукас]
+...Hmm...	...Хм...
+Replacement?	Замена?
+The Federal team's still...	Федеральная группа всё ещё...
+send us people using the	посылает к нам людей
+dangerous way.	опасным путём.
+Dangerous way?	Опасным путём?
+Disregard it.	Не обращай внимания.
+I have been here for a long time.	Я здесь уже давно.
+To breach the dimensional crack, the assassin team was deployed first...	Чтобы прорвать пространственную трещину, первой отправили группу убийц...
+However, most of my men...	Но большинство моих людей...
+No, just ignore what I said.	Нет, просто не обращай внимания на мои слова.
+You seem to live hard all the time...	Похоже, тебе всегда нелегко живётся...
+The motherland constantly	Родина постоянно
+sends us people...	посылает к нам людей...
+Is that passage safe?	Этот проход безопасен?
+[Davi]	[Дави]
+Ahhh, my body...	А-а-а, моё тело...
+I walked too much...	Я слишком много ходил...
+and my body hurts.	и у меня всё болит.
+[Jan]	[Ян]
+Wawa, what is this~	Ва-ва, что это такое~
+Hey, is that for me?	Эй, это для меня?
+Ahhh, it's exciting~	А-а-а, как волнующе~
+I love it.	Обожаю.
+I want to unwrap it right now~	Хочу развернуть прямо сейчас~
+Please tell the Instructor	Пожалуйста, передай инструктору,
+I'm grateful~	что я благодарна~
+Uhuhu.	Ух-ху-ху.
+Why hasn't the product	Почему товар, который я заказала
+that I ordered one month	месяц назад,
+ago come yet?	до сих пор не пришёл?
+I really wanted it.	Я так его хотела.
+I really love it~~	Я так его люблю~~
+What is... it~~?	Что это... такое~~?
+It, it's a secret...	Это, это секрет...
+The more I study around here,	Чем больше я здесь изучаю,
+the more I find strange things.	тем больше нахожу странного.
+It seems to stimulate my	Кажется, это разжигает мою
+passion as a scientist?	страсть учёной?
+Are you Gerard?	Ты Жерар?
+[Gerard]	[Жерар]
+Instructor Lugen sent	Инструктор Люген прислал
+me for an errand.	меня с поручением.
+Ah! Supplies.	А! Припасы.
+The supplies that ran out.	Припасы, которые закончились.
+I am so hungry that	Я такой голодный, что
+I was considering	уже думал
+going back to the camp.	возвращаться в лагерь.
+I really appreciate this.	Я очень благодарен.
+You ran out of supplies, but	У тебя закончились припасы, а ты
+you didn't go back to the camp?	не вернулся в лагерь?
+This place is really interesting	Это место правда интересное,
+and I don't want to leave at all.	и я совсем не хочу уходить.
+Please tell the instructor that	Пожалуйста, передай инструктору, что
+I won't be back for some time.	я какое-то время не вернусь.
+Hhhh, I am starving.	Хх-х, я умираю с голоду.
+When will the supplies come?	Когда же придут припасы?
+It is killing me...	Это меня убивает...
+Hu, I am full now.	Ху, я наелся.
+Time to continue on	Пора продолжать
+with the exploration!!!	исследования!!!
+I was born in a desert	Я родился в пустыне
+and have never seen	и никогда не видел
+a field so green.	такого зелёного поля.
+So, to study here.	Так что исследовать здесь
+is very interesting.	очень интересно.
+By the way... is this a	Кстати... это
+mushroom or a tree?	гриб или дерево?
+[Alberto]	[Альберто]
+Hhh, I am cold...	Хх-х, мне холодно...
+Mr. Alberto, take this.	Господин Альберто, возьмите это.
+The Instructor sent	Инструктор прислал
+me on an errand.	меня с поручением.
+I finally got it.	Наконец я её получил.
+My coat...sniff.	Моя шуба...всхлип.
+It's freezing here.	Здесь лютый холод.
+Sniff...	Всхлип...
+- rustling sound -	- шелест -
+Ah, I am sorry but...	А, прости, но...
+My hands are so cold	Руки так замёрзли,
+that I cannot open it.	что я не могу её открыть.
+Can you open it for me?.	Откроешь для меня?.
+- Opening someone -	- Открывать чужие -
+- else's stuff makes -	- вещи как-то -
+- me feel strange. -	- странно. -
+Hopefully it'll warm you up.	Надеюсь, она тебя согреет.
+Yes I really appreciate it.	Да, я очень благодарен.
+It makes me feel alive.	Я будто оживаю.
+that I am still alive.	что я ещё жив.
+Sniff.	Всхлип.
+It's so cold here~~	Здесь так холодно~~
+the wind chills me to the bones~	ветер пронизывает до костей~
+I am still cold even	Мне холодно даже
+with this heavy coat.	в этой тёплой шубе.
+I need to order more clothes.	Нужно заказать ещё одежды.
+What are these weird	Что это за странные
+structures set up	сооружения
+here and there?	тут и там?
+[Alix]	[Аликс]
+Huu, I made this and	Ху-у, я это сделала, и
+this is really great.	это правда здорово.
+When I am back	Когда вернусь
+to the motherland,	на родину,
+I will open a shop for it!!	открою для этого магазин!!
+Have you had it?	Ты пробовал?
+My chocolate pie!!!	Мой шоколадный пирог!!!
+This food is a real miracle!!	Эта еда — настоящее чудо!!
+[Biolay]	[Биоле]
+Where is she?	Где она?
+I was just wandering	Я просто бродил
+around Morroc and	окрестностями Morroc и
+became faint. then	потерял сознание, а потом
+I found myself here.	оказался здесь.
+I want to go back to my house.	Я хочу домой.
+- You find a branch -	- Ты находишь ветку -
+- Break! -	- Хрусь! -
+- Bomb, bomb~~ -	- Бум, бум~~ -
+- You got the branch. -	- Ты получил ветку. -
+- This branch is decayed. -	- Эта ветка трухлявая. -
+This is useless.	Это не годится.
+I need to find others...	Нужно найти другие...
+- There's nothing useful. -	- Ничего полезного. -
+- The posts of the -	- Столбы -
+- barracks are broken. -	- казарм сломаны. -
+- You'd better go out and -	- Лучше выйти и -
+- find the materials to fix it. -	- найти материалы для ремонта. -
+- There are broken posts. -	- Здесь сломанные столбы. -
+- Unless they are fixed soon, -	- Если их скоро не починить, -
+- the barracks will collapse. -	- казармы обрушатся. -
+Attach the tree bar.	Приложить жердь.
+Tie it with the vines.	Обвязать лозами.
+- You attach the tree bar -	- Ты прикладываешь жердь -
+- to the broken post -	- к сломанному столбу -
+- You tie the broken post -	- Ты обвязываешь сломанный столб -
+- It seems that it's fixed -	- Похоже, починено -
+Oh! Now you need to	О! Теперь нужно
+knot it and finish it.	завязать узел и закончить.
+Knot it.	Завязать узел.
+- You tie a perfect knot -	- Ты завязываешь идеальный узел -
+And this post should be knotted.	И этот столб нужно завязать.
+Then please do it to that post.	Тогда, пожалуйста, сделай это с тем столбом.
+- You decide to leave -	- Ты решаешь уйти -
+- The branches slide down. -	- Ветки соскальзывают. -
+- You failed to fix it. -	- Починить не удалось. -
+Why aren't you helping?	Почему ты не помогаешь?
+- You fix the broken post -	- Ты чинишь сломанный столб -
+- with the vines. -	- лозами. -
+- It seems that you-	- Похоже, тебе-
+- need more branches. -	- нужно больше веток. -
+This post is repaired.	Этот столб починен.
+Please do the same thing	Пожалуйста, сделай то же самое
+on the other posts.	с другими столбами.
+- The post tied by the -	- Столб, обвязанный -
+- vines seems unsteady -	- лозами, вроде шаткий, -
+- but my repair is perfect. -	- но мой ремонт идеален. -
+Oh! Now you need to knot it and	О! Теперь нужно завязать узел и
+finish it.	закончить.
+Ohhh!!!!	О-о-о!!!!
+The broken posts are perfectly fixed!	Сломанные столбы идеально починены!
+[Monster Scholar]	[Учёный-монстролог]
+Who... Who are you?	Кто... Кто ты?
+Are you from the other	Ты с той стороны
+side of the space gap?	пространственного разрыва?
+Say, are you a scholar,	Скажи, ты учёный,
+soldier, or village	солдат или представитель
+representative?	деревни?
+Oh, I'm sorry.	Ой, прости.
+You don't have to tell	Можешь не говорить,
+me if you don't want to...	если не хочешь...
+Please go ahead and do	Пожалуйста, занимайся
+what you have to do.	своими делами.
+Oh, me? Don't worry.	А, я? Не волнуйся.
+I'm fine by myself.	Мне и одному хорошо.
+I'm Rumis Block, and	Я Румис Блок, и
+I'm working here on behalf of	работаю здесь от имени
+the monsternomics academy	академии монстрономики
+from the Schwaltzvalt Republic.	Республики Schwaltzvalt.
+Botanist Terris Block is	Ботаник Террис Блок —
+my older twin brother.	мой старший брат-близнец.
+[Rumis Block]	[Румис Блок]
+This place is freezing. Not only	Здесь лютый холод. И не
+that, it's deserted and too	только: здесь пустынно и слишком
+quiet... Everything around us is	тихо... Всё вокруг
+watching and threatening us.	наблюдает за нами и угрожает.
+You know, I didn't want to	Знаешь, я не хотел
+come here...	сюда ехать...
+In fact, none of us	На самом деле никто из нас
+wanted to come here.	не хотел сюда ехать.
+I mean, no one knows	То есть никто не знает,
+what kind of danger lurks	какие опасности подстерегают
+in this unknown world.	в этом неизвестном мире.
+It was my brother Terris who	Это мой брат Террис
+wanted me to come along.	хотел, чтобы я поехал с ним.
+He was selected first as the	Его первым выбрали
+botanist of the continental	ботаником континентальной
+expedition. He had to drag me	экспедиции. Ему пришлось тащить
+here 'cuz I didn't want to come.	меня сюда, потому что я не хотел ехать.
+I guess he didn't want to be	Наверное, он не хотел быть
+alone in this world far away	один в этом мире, далеко
+from civilization. Instead, he	от цивилизации. Так что он
+decided to drag me here and	решил затащить меня сюда
+force me to join the expedition	и заставить присоединиться к экспедиции,
+so he doesn't feel lonely!	чтобы не чувствовать себя одиноким!
+Why, do I sound like	Что, я звучу как
+someone blaming someone	тот, кто обвиняет кого-то
+else for the misery in his life?	другого в своих бедах?
+I'm telling you, it's the truth.	Говорю тебе, это правда.
+There are people that want 	Есть люди, которые хотят
+to escape the expedition by	сбежать из экспедиции,
+getting themselves sick on purpose.	нарочно заболев.
+I know it's too late to	Знаю, жаловаться уже
+complain now, but...	поздно, но...
+Every day I pray to God to	Каждый день я молюсь Богу, чтобы
+let me go back home safely.	он дал мне благополучно вернуться домой.
+That's the only thing that	Только это меня и
+keeps me going. Everything	держит. Всё
+around here is watching me.	вокруг следит за мной.
+It's suffocating, you know?	Душно, понимаешь?
+When do you go back?	Когда ты возвращаешься?
+That's the problem.	В том-то и проблема.
+We Specialists are required	Мы, специалисты, должны
+to submit our study reports	сдать отчёты об исследованиях
+to the expedition's leaders.	руководителям экспедиции.
+We are here to explore	Мы здесь, чтобы исследовать
+and study this world.	и изучать этот мир.
+I'm sure the management will	Уверен, руководство скажет,
+tell me when to go back, but	когда мне возвращаться, но
+I don't expect it to be any time	не думаю, что это будет
+soon. It'll be at least after	скоро. По крайней мере не раньше, чем
+I submit my report.	я сдам отчёт.
+I must tell you,	Должен тебе сказать:
+I hate this place!	я ненавижу это место!
+It gives me the creeps!	Меня от него аж бросает в дрожь!
+Yes, I'm a monster scholar	Да, я учёный-монстролог
+But I've been afraid of creatures even when I was on the Rune Midgard Continent...	Но я боялся созданий даже на континенте Rune Midgard...
+No, but can't you see?	Нет, ты что, не видишь?
+This place is totally new to me,	Это место для меня совсем новое,
+and everything is so unknown...	и всё здесь такое неизвестное...
+I may be a monster scholar,	Может, я и учёный-монстролог,
+but I'm afraid...	но мне страшно...
+Of many things...	Многого...
+The president of United	Президент Объединённой
+Midgard Corporation has	корпорации Мидгарда
+asked me to find some	попросил меня найти
+monsters that are edible.	съедобных монстров.
+But look outside. Look!	Но посмотри наружу. Посмотри!
+Do you see Mandragoras	Видишь Mandragora,
+hiding in the icy bushes?	которые прячутся в ледяных кустах?
+Those are called ^3131FFNepentheses^000000.	Это ^3131FFNepenthes^000000.
+Aren't they quite savage-	Разве они не выглядят довольно дико
+looking and intimidating?	и угрожающе?
+They look as if they	Они будто
+want to sting me with	хотят ужалить меня
+those sharp thorns!	своими острыми колючками!
+I'd rather starve to	Лучше я умру
+death than study	с голоду, чем буду изучать
+those dangerous and	этих опасных и
+grotesque monsters!	уродливых монстров!
+I'm not going to go	Я не буду выходить
+outside of my tent.	из своей палатки.
+Not ever.	Никогда.
+No one can dare	Никто не осмелится
+venture through	пройти
+such a threatening	через такую угрожающую
+environment!	среду!
+I'm scared of this place.	Я боюсь этого места.
+But I'm not going to ask	Но я не буду просить
+my brother for help	брата о помощи
+He hates me.	Он меня ненавидит.
+If a Nepenthes	Если Nepenthes
+approaches me	подойдёт ко мне
+with a smile and	с улыбкой и
+speaks to me kindly...	ласково заговорит...
+*Sigh* I sound crazy, don't I?	*Вздыхает* Звучит безумно, правда?
+...This is why I didn't want	...Вот почему я не хотел
+to leave my lab...	покидать свою лабораторию...
+Show loot from Nepentheses.	Показать добычу с Nepenthes.
+Scold him.	Отругать его.
+Hey, take a look here...	Эй, посмотри сюда...
+These Nepentheses aren't	Эти Nepenthes не
+any more brutal or grotesque	более жестоки и не уродливее,
+than the ones back home.	чем те, что дома.
+...What's this?	...Что это?
+Isn't this from	Разве это не
+the Nepentheses?	с Nepenthes?
+I took care of them.	Я с ними справился.
+It was easy, haha!	Это было легко, ха-ха!
+I can't believe you really	Не верится, что ты правда
+took care of them! Tell me,	с ними справился! Скажи,
+who are you really?	кто ты на самом деле?
+Are you a soldier?	Ты солдат?
+Captain? Or agent?	Капитан? Или агент?
+No, I'm just a wandering	Нет, я просто странствующий
+adventurer. I've come here	искатель приключений. Я пришёл сюда
+to challenge this new place	бросить вызов этому новому месту
+and to help people out~	и помогать людям~
+I've heard about adventurers	Я слышал об искателях приключений,
+that have made positive	которые хорошо повлияли
+impacts on Rune Midgard.	на Rune Midgard.
+You're one of them, huh?	Ты один из них, да?
+...That's great!	...Отлично!
+I think I've finally found	Кажется, я наконец нашёл
+a silver lining. God has	лучик надежды. Бог
+sent me a savior.	послал мне спасителя.
+And I think that's you!	И, думаю, это ты!
+Please, don't say you	Пожалуйста, не говори, что ты
+don't want to help me.	не хочешь мне помогать.
+Can't you see that.	Разве ты не видишь,
+I'm shivering in fear?	что я дрожу от страха?
+Please help me. Will you?	Пожалуйста, помоги мне. Поможешь?
+As I told you earlier,	Как я уже говорил,
+I have an elder twin	у меня есть старший брат-близнец,
+brother, Terris Block...	Террис Блок...
+He's a botanist. He's	Он ботаник. Он
+extremely strong and	очень сильный и
+extroverted, unlike me.	общительный, в отличие от меня.
+I think he hates me because	Думаю, он ненавидит меня, потому что
+I represent weakness, and	я — слабость, а
+he is the complete opposite.	он — полная противоположность.
+...Oh, that's not what I wanted	...Ой, я не это хотел
+to say. I wanted to show my	сказать. Я хотел показать
+discovery regarding the	брату своё открытие
+Nepentheses to my brother.	о Nepenthes.
+I need a Nepenthes specimen,	Мне нужен образец Nepenthes,
+but I don't have the tools to	но у меня нет инструментов,
+make one, my luggage is still	чтобы его сделать, мой багаж ещё
+on transfer. And it's not like	в пути. Да и не скажу, что
+I've packed enough tools, so...	я взял достаточно инструментов, так что...
+To make my specimen tools,	Чтобы сделать инструменты для образца,
+I need ^3131FF1 Empty Bottle,	мне нужно ^3131FF1 Empty Bottle,
+5 Holy Waters, and	5 Holy Water и
+30 Sticky Mucus^000000.	30 Sticky Mucus^000000.
+You know what I'm.	Ты ведь понимаешь,
+asking here, don't you?	о чём я прошу, да?
+Help me, help me, please.	Помоги мне, помоги, пожалуйста.
+You call yourself a monster	Ты называешь себя учёным-
+scholar, and yet you're afraid	монстрологом, а сам боишься
+of practicing your expertise.	применить свои знания.
+You're nothing but a coward.	Ты просто трус.
+I can take your criticism,	Твою критику я стерплю,
+but I can't hide my true feelings.	но настоящих чувств не скрою.
+Come on, you're a respected	Ну же, ты уважаемый
+monster scholar. You'll find	учёный-монстролог. Ты увидишь,
+that the monsters in this world	что монстры этого мира
+aren't that different from the	не так уж и отличаются от
+ones in Midgard. Why don't	мидгардских. Почему бы тебе
+you see for yourself?	не убедиться самому?
+- Rumis didn't seem -	- Кажется, Румиса -
+- to be convinced. -	- это не убедило. -
+- He shook his head in refusal. -	- Он покачал головой, отказываясь. -
+you've brought the materials.	ты принёс материалы.
+While you were collecting the	Пока ты собирал
+materials, I've sent out soldiers	материалы, я послал солдат
+to catch a few Nepentheses.	поймать несколько Nepenthes.
+Nepenthes looks extremely	Nepenthes очень похож
+similar to Mandragora on	на Mandragora с
+the Midgard Continent.	континента Мидгард.
+Both of them must share the	Наверняка у них общий
+same ancestor, but apparently	предок, но, похоже,
+Nepenthes has evolved to	Nepenthes эволюционировал
+become stronger and more	и стал сильнее и
+aggressive due to this	агрессивнее из-за этой
+barren environment.	суровой среды.
+I wonder how the ancestors	Интересно, как предки
+were scattered over	рассеялись по
+two different worlds...	двум разным мирам...
+Maybe they went through	Может, они прошли через
+the World Tree Yggdrasil?	Мировое дерево Yggdrasil?
+Maybe it came along with	Может, он пришёл вместе
+other creatures such as	с другими созданиями, вроде
+Satan Morroc and traversed	Satan Morroc, и преодолел
+through time and space.	время и пространство.
+The characteristics of this species are...	Особенности этого вида...
+Oh, where are my manners?	Ой, где мои манеры?
+I'm sorry if I bored you by	Прости, если утомил тебя
+talking academic nonsense...	своей научной болтовнёй...
+Let's talk about something	Поговорим о чём-нибудь
+else, shall we?	другом, ладно?
+Do you think...	Как думаешь...
+My brother will be happy to	Мой брат обрадуется,
+see this Nepenthes specimen?	увидев этот образец Nepenthes?
+You know, Nepenthes is a	Знаешь, Nepenthes —
+plant monster, and that's	монстр-растение, а это
+my brother's specialty.	специальность моего брата.
+Please deliver this specimen to Terris Block	Пожалуйста, доставь этот образец Террису Блоку
+He's near the expedition camp.	Он возле лагеря экспедиции.
+No, you won't have to sit through my brother's reaction... If it's bad.	Нет, тебе не придётся выслушивать реакцию брата... Если она плохая.
+- You have received a-	- Ты получил-
+- Nepenthes Specimen -	- Nepenthes Specimen -
+- from Rumis Block. -	- от Румиса Блока. -
+I need ^3131FF1 Empty Bottle, 5 Holy Waters, and 30 Sticky Mucus^000000.	Мне нужно ^3131FF1 Empty Bottle, 5 Holy Water и 30 Sticky Mucus^000000.
+You know what I'm asking here, don't you? Thank you in advance.	Ты ведь понимаешь, о чём я прошу, да? Заранее спасибо.
+Did you deliver the Nepenthes Specimen to my brother Terris?	Ты доставил Nepenthes Specimen моему брату Террису?
+He's at the east of the camp.	Он к востоку от лагеря.
+...Welcome back.	...С возвращением.
+Oh, you don't have to tell me what my brother said,	О, можешь не говорить, что сказал мой брат,
+because someone from his side already came by. His report really impressed management, huh?	потому что кто-то с его стороны уже заходил. Его отчёт правда впечатлил руководство, да?

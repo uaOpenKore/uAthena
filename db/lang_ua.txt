@@ -44171,3 +44171,1203 @@ Don't forget to bring... ^FF0000300 Jellopy^000000.	Не забудь принести... ^FF000
 Got it? ^FF0000300 Jellopy^000000!	Зрозумів? ^FF0000300 Jellopy^000000!
 Let me know once you got them.	Скажи мені, коли збереш.
 We want the adventurers who are super curious and extremely brave. Join us for a wonderful adventure!	Нам потрібні надзвичайно допитливі й дуже відважні шукачі пригод. Приєднуйся до чудової пригоди!
+Hey, you're a well-versed person, right? Are you interested in my story?	Гей, ти ж обізнана людина, так? Цікавить моя історія?
+I have something for you.	У мене дещо є для тебе.
+For me??	Для мене??
+I hate annoying stuff.	Ненавиджу набридливі справи.
+Ahh... I sensed that I would get your request.	А-а... Я так і відчував, що отримаю твоє прохання.
+The recruiter sent you here to get tested?	Тебе прислав вербувальник на перевірку?
+Hmm.	Гм.
+Ah! They always push me,	А! Вони вічно на мене тиснуть,
+to suffer from so much work	і я страждаю від стількох справ
+I live a hard life!	Важке в мене життя!
+My job is testing if you are strong and brave enough for this adventure.	Моя робота — перевірити, чи досить ти сильний і відважний для цієї пригоди.
+What a bother!	Яка морока!
+I will accept you if you bring me ^FF0000300 Jellopy^000000.	Я прийму тебе, якщо принесеш ^FF0000300 Jellopy^000000.
+I believe that you can bring them to me.	Вірю, що ти зможеш їх принести.
+Just go ahead and hunt monsters, or whatever and collect 300 jellopies.	Просто йди полюй на монстрів чи що там і збери 300 jellopy.
+Then we can go forward.	Тоді підемо далі.
+It's quite challeging, as nobody's ever been to these places.	Це непросто, бо там ще ніхто ніколи не бував.
+I'm not sure that you're strong enough, but you seem brave. How about going to the kingdom receptionist? He should be in the first room of Prontera Castle.	Не певен, що ти досить сильний, але ти здаєшся відважним. Як щодо того, щоб піти до королівського секретаря? Він має бути в першій залі замку Prontera.
+From what I've heard about this place... It's not a new continent.	Наскільки я чув про це місце... Це не новий континент.
+Anyway, I'm supposed to inform many adventurers about it.	Хай там як, я маю розповісти про це багатьом шукачам пригод.
+Huh, I thought you were a real adventurer. You're missing a big opportunity. You're definitely not brave. Absolutely not!	Ха, я думав, ти справжній шукач пригод. Ти втрачаєш великий шанс. Ти точно не відважний. Зовсім ні!
+Did you take the test?	Ти пройшов перевірку?
+Or are you already enjoying your adventure?	Чи вже насолоджуєшся пригодами?
+You didn't visit ^FF0000Izlude^000000, did you?	Ти ж не бував у ^FF0000Izlude^000000, правда?
+Or do you have any business in Geffen?	Чи в тебе справи в Geffen?
+Wow, you brought a genuine Jewel.	Ого, ти приніс справжній коштовний камінь.
+You are absolutely qualified.	Ти безперечно годишся.
+I can tell these things.	Я в цьому знаюся.
+Am I exaggerating?	Я перебільшую?
+It's true that you're	Це правда, що ти
+considerably strong.	досить сильний.
+Ok! My job is done.	Гаразд! Моя робота виконана.
+Good job!!	Молодець!!
+Next step is Izlude!	Наступний крок — Izlude!
+You can get tested by the Promotional Staff there.	Там тебе перевірить Агітатор.
+Hurry up!	Поспіши!
+The unknown place...	Невідоме місце...
+It is a very dangerous place so you must go through these tests before we can send you....	Це дуже небезпечне місце, тож перш ніж ми тебе відправимо, ти маєш пройти ці перевірки....
+We're pretty picky.	Ми досить вибагливі.
+I hope you can do it!	Сподіваюся, ти впораєшся!
+^FF00001 Ruby!!^000000.	^FF00001 Ruby!!^000000.
+Don't you forget it!	Не забудь!
+Hurry up! Time is zeny!	Поспіши! Час — це зені!
+You brought it so soon!	Ти так швидко приніс!
+You're a real adventurer!	Ти справжній шукач пригод!
+I will accept this Emerald as evidence.	Я прийму цей Emerald як доказ.
+This isn't something I wanted to keep for myself.	Я не збирався залишати його собі.
+You know that, right?	Ти ж розумієш?
+Next bring me ^FF00001 Ruby^000000.	Тепер принеси мені ^FF00001 Ruby^000000.
+I can't judge you with only one jewel.	За одним каменем я не можу тебе оцінити.
+So I need one more stone.	Тож мені потрібен ще один.
+Please bring me a Ruby.	Будь ласка, принеси мені Ruby.
+As I mentioned, this is the second request.	Як я казав, це друге прохання.
+I will wait until you bring me a stone again.	Я чекатиму, поки знову принесеш камінь.
+The one you should bring me is	Тобі треба принести
+^FF0000Emerald^000000. Can you get it?	^FF0000Emerald^000000. Зможеш дістати?
+We are recruiting adventurers who are strong and curious. Try your life at something more challenging.	Ми набираємо сильних і допитливих шукачів пригод. Спробуй себе в чомусь складнішому.
+Hey, you're a knowledgeable person, right? Are you interested in my story?	Гей, ти ж обізнана людина, так? Цікавить моя історія?
+The Staff in Aldebaran sent me.	Мене прислав Агітатор з Aldebaran.
+Oh he did?	О, справді?
+Ok, I guess that it's time for the second part of your test.	Гаразд, гадаю, настав час другої частини перевірки.
+I need you to gather some stones for me.	Мені треба, щоб ти зібрав для мене кілька каменів.
+I will accept you if you bring ^FF00001 Emerald^000000.	Я прийму тебе, якщо принесеш ^FF00001 Emerald^000000.
+Just bring me ^ff00001 Emerald^000000.	Просто принеси мені ^ff00001 Emerald^000000.
+That isn't hard for you right?	Це ж для тебе неважко, так?
+We want adventurers who are super curious and extremely brave. Join us for a wonderful adventure!	Нам потрібні надзвичайно допитливі й дуже відважні шукачі пригод. Приєднуйся до чудової пригоди!
+I bless you for your future! May it be full of happiness!	Благословляю твоє майбутнє! Хай буде воно сповнене щастя!
+The test is done!	Перевірку завершено!
+If you have any other business, go to the palace.	Якщо в тебе інші справи, іди до палацу.
+Wow! You are considerably	Ого! Ти значно
+stronger than before!	сильніший, ніж раніше!
+You look different!	Ти виглядаєш інакше!
+Ok, it's done!	Гаразд, готово!
+You seemed a sore weak of a soul,	Ти здавався кволою душею,
+but now, you're quite stronger than	але тепер ти набагато сильніший, ніж
+before. Great! You will do!!	раніше. Чудово! Ти підходиш!!
+We have quite high expectations to meet.	Наші очікування досить високі.
+Though the new place is dangerous,	Хоч нове місце й небезпечне,
+no need to check thoroughly	ретельно перевіряти тебе
+anymore.	більше не треба.
+It's not a hell-hole!	Це не пекельна діра!
+Ukk!	Укк!
+Anyway, just go back to the	Хай там як, просто повертайся до
+Recruiter. I will forward to him	Вербувальника. Я передам йому,
+that you passed all the steps. Good	що ти пройшов усі етапи. Добра
+job, friend!	робота, друже!
+Bless all of your heart,	Благословляю всім серцем
+for your great future!	твоє велике майбутнє!
+You don't look that strong.	Ти не схожий на сильного.
+Nothing but skin and bones!	Сама шкіра та кістки!
+Not reliable.	Ненадійно.
+You should level up more before	Тобі треба ще підняти рівень, перш ніж
+considering this adventure.	думати про цю пригоду.
+I don't need adventurers who are	Мені не потрібні шукачі пригод-
+body-builders... but at least	культуристи... але хоча б
+someone not so little!!	хтось не такий маленький!!
+We are recruiting adventurers	Ми набираємо шукачів пригод,
+who are quite strong and curious.	досить сильних і допитливих.
+Hey, you're a knowledgeable adventurer. Are you interested in my story?	Гей, ти ж обізнаний шукач пригод. Цікавить моя історія?
+Um, you're the one sent to be tested, correct? You are in the right place. I'm the Promotional Staff in Izlude.	Е-е, тебе ж прислали на перевірку, так? Ти прийшов куди треба. Я Агітатор в Izlude.
+I guess you're qualified enough to go... I think no more testing is needed.	Гадаю, ти досить годишся, щоб іти... Думаю, більше перевірок не треба.
+I think you're good enough!	Думаю, ти досить добрий!
+No more testing!!	Більше жодних перевірок!!
+Ok! You pass!	Гаразд! Ти пройшов!
+no need to check thoroughly right now.	зараз ретельно перевіряти не треба.
+Ukk...	Укк...
+Anyway, just go back to the recruiter.	Хай там як, просто повертайся до вербувальника.
+I will forward to him that you passed all the steps.	Я передам йому, що ти пройшов усі етапи.
+Good job, friend!	Добра робота, друже!
+May Freya bless you,	Хай благословить тебе Фрея,
+I can't let you pass.	Я не можу тебе пропустити.
+Please level up a little more. I	Будь ласка, підніми ще трохи рівень. Я
+can't accept that you're strong	не можу визнати, що ти досить
+enough. Sorry.	сильний. Вибач.
+We want the adventurers who are super curious	Нам потрібні надзвичайно допитливі
+and extremely brave.	й дуже відважні шукачі пригод.
+Hey, you're a well-knowledged person, as I know. Are you interested in my story?	Гей, наскільки я знаю, ти обізнана людина. Цікавить моя історія?
+[Guide]	[Гід]
+Welcome! You've arrived at Lighthalzen, which is the base of three kingdoms.	Ласкаво просимо! Ти прибув до Lighthalzen — опори трьох королівств.
+You have to register your name. Go to the 2nd floor in Rekenbereu on the northwest side.	Тобі треба зареєструвати своє ім'я. Іди на 2-й поверх Rekenber на північному заході.
+Be careful not to lose your way!	Дивись не заблукай!
+-At this spot, it's possible to overhear something. Listen carefully through the wall...-	-Тут можна дещо підслухати. Уважно прислухайся крізь стіну...-
+[Munkenro]	[Мункенро]
+You're a good buddy!	Ти добрий друзяка!
+We can't avoid this...	Цього не уникнути...
+You know better than I!	Ти знаєш це краще за мене!
+We can't go through this,	Ми не пройдемо через це
+in this current status.	в теперішньому стані.
+I did all I could do...	Я зробив усе, що міг...
+There's no avoiding it.	Цього не уникнути.
+Ok, I need to try.	Гаразд, треба спробувати.
+You are ready to try this...	Ти готовий спробувати...
+Oh! My friend...	О! Мій друже...
+Nothing can be controlled anymore... Am I trying this...?	Ніщо вже не під контролем... Я що, справді на це йду...?
+Peace for the three kingdoms...?	Мир для трьох королівств...?
+Isn't it impossible...?	Хіба це не неможливо...?
+you can do that?	ти можеш це зробити?
+Nothing shall prevent me from doing my duty. Nothing!	Ніщо не завадить мені виконати мій обов'язок. Ніщо!
+Sikaiz is a kind and upright person. But he can't be cautious about everything. It could cause serious problems.	Сікайз — добра й чесна людина. Але він не може бути обережним у всьому. Це може спричинити серйозні проблеми.
+So that's why I am here for him. I always worry about him...	Тому я тут заради нього. Я завжди за нього хвилююся...
+I don't know what I would do if something were to happen...	Не знаю, що робив би, якби щось сталося...
+[Sikaiz]	[Сікайз]
+Please come to me ASAP.	Будь ласка, прийди до мене якнайшвидше.
+I hope you play an active part.	Сподіваюся, ти візьмеш активну участь.
+We all expect you to make the biggest impact.	Ми всі чекаємо, що саме ти зробиш найбільший внесок.
+Only thing you should do is write down your name and show me your great face	Тобі лише треба записати своє ім'я й показати своє гарне обличчя
+I already accept you. Just write down your name here. Go ahead.	Я вже тебе приймаю. Просто запиши тут своє ім'я. Давай.
+Don't you know your own name?	Ти не знаєш власного імені?
+Write it again.	Напиши ще раз.
+You've become a member of the three kingdoms!	Ти став членом трьох королівств!
+All done.	Усе готово.
+Go to the field Officer of Schwartzvalt. He should be in the banquet hall of this building downstairs.	Іди до польового офіцера Schwartzvald. Він має бути в бенкетній залі цієї будівлі, внизу.
+Only thing left for you is to go to the Officer to say that you are leaving now.	Тобі лишилося тільки піти до офіцера й сказати, що ти вже вирушаєш.
+As soon as you tell him,	Щойно скажеш йому,
+come back to me again.	повертайся до мене.
+You are not the only one expecting this great challenge. I am too.	Не лише ти чекаєш на це велике випробування. Я теж.
+I believe you can do it!	Я вірю, що ти зможеш!
+It would bear watching you.	За тобою варто спостерігати.
+Fast learner!	Швидко вчишся!
+I love that you're a member of my alliance.	Мені подобається, що ти член мого альянсу.
+Our preparations will soon be complete.	Наші приготування скоро завершаться.
+We will surely share all our information with the three kingdoms, and study them.	Ми неодмінно поділимося всією інформацією з трьома королівствами й вивчимо її.
+Definitely, you are the one to face all the trials and tribulations.	Безперечно, саме тобі доведеться пройти всі випробування й негаразди.
+The important thing is that we need to share all the current information relevant to this place.	Важливо, що нам треба ділитися всією актуальною інформацією про це місце.
+I advise you,	Раджу тобі:
+if you get friendly with	якщо подружишся
+the creatures in there,	з тамтешніми створіннями,
+that's a kind source to know.	це добре джерело знань.
+I'll believe you.	Я тобі повірю.
+Let's conclude.	Підсумуймо.
+You need to investigate and report to us as much as possible. That's not that tough.	Тобі треба якомога більше розвідувати й доповідати нам. Це не так уже й важко.
+Don't worry so much.	Не хвилюйся так.
+We will support you.	Ми тебе підтримаємо.
+As we can.	Як зможемо.
+So I will tell you the last step to becoming a member of the alliance.	Тож я скажу тобі останній крок, щоб стати членом альянсу.
+In ^FF0000Cheshrumnir in Rachel^000000,	У ^FF0000Cheshrumnir у Rachel^000000
+there is a Manager.	є Управитель.
+You already met someone like that from Rune-Midgarts. So no more explanation is needed.	Ти вже зустрічав такого з Rune-Midgarts. Тож більше пояснень не треба.
+Ok, so we should talk about	Гаразд, тож поговорімо про
+the tasks we should go through.	завдання, які нам треба виконати.
+These are about it...	Ось про що йдеться...
+Hey, sorry for interrupting you. I also have information to send to Arunafeltz.	Гей, вибач, що перебиваю. Мені теж треба передати інформацію до Arunafeltz.
+We're in a hurry.	Ми поспішаємо.
+Hey! You hear that? Sorry I'm sure that you've got many things to do. Can I request one more thing? I can't deal with it myself.	Гей! Чуєш? Вибач, певно, у тебе багато справ. Можна ще одне прохання? Сам я не впораюся.
+I feel like I am forcing you, but I hope to get your help. Go to the ^FF0000Cheshrumnir Guard^000000 in Rachel and deliver Munkenro's message for me.	Відчуваю, що змушую тебе, але сподіваюся на твою допомогу. Іди до ^FF0000Варти Cheshrumnir^000000 у Rachel і передай для мене повідомлення Мункенро.
+It's the same mission you did for Rune-Midgarts, so it shouldn't be that hard. I hope you can do it.	Це те саме завдання, що ти виконав для Rune-Midgarts, тож не має бути важко. Сподіваюся, ти впораєшся.
+You did it already?	Ти вже все зробив?
+You are a quick worker.	Ти швидко працюєш.
+Anyway, I promised to tell you about the three kingdoms... This is kind of a long story, so please listen carefully.	Хай там як, я обіцяв розповісти тобі про три королівства... Історія досить довга, тож слухай уважно.
+The adventurers for Ash-vacuum! The alliance for the three kingdoms! Rune-Midgarts, Schwartzvalt, Arunafeltz!	Шукачі пригод для Ash Vacuum! Альянс трьох королівств! Rune-Midgarts, Schwartzvald, Arunafeltz!
+Three kingdoms united for one thing!	Три королівства об'єдналися заради однієї мети!
+Frankly, there's a Dimensional Rift in the Sograt desert, so they can inspect it themselves, but it's not that good of a place to inspect the rift's magic well.	Чесно кажучи, у пустелі Sograt є Вимірний розлом, тож вони можуть оглянути його самі, але це не найкраще місце, щоб як слід вивчити магію розлому.
+We are a little bit better in magic, but not that much developed in science as compared with Schwartzvalt, and not as wise compared with Arunafeltz.	Ми трохи краще знаємося на магії, але в науці не такі розвинені, як Schwartzvald, і не такі мудрі, як Arunafeltz.
+So we need to get help from other countries, because the Ash-vacuum is quite a profitable place. That is why we made the Alliance to get into the Ash-Vacuum.	Тож нам потрібна допомога інших країн, бо Ash Vacuum — досить вигідне місце. Тому ми й створили Альянс, щоб потрапити в Ash Vacuum.
+The three kingdoms were enemies before. Fortunately, it's going well now. It's fine.	Колись три королівства були ворогами. На щастя, тепер усе йде добре. Усе гаразд.
+This alliance is a first step for peace among the three kingdoms. You know they are all for themselves, so this needs harmony. That's the one thing to pursue, as head of an alliance.	Цей альянс — перший крок до миру між трьома королівствами. Ти ж знаєш, кожне дбає про себе, тож потрібна злагода. Це те, до чого має прагнути голова альянсу.
+Honestly, I am also forced by my kingdom, to further our own interests and not others.	Чесно кажучи, моє королівство теж змушує мене дбати про наші інтереси, а не про чужі.
+But the most valuable thing is the unity. Not each kingdom's interest. If we spoil the greatest plans, it's too regrettable.	Але найцінніше — єдність. А не інтереси кожного королівства. Якщо ми зіпсуємо найвеличніші плани, це буде надто прикро.
+Though I belong to Schwartzvalt, I need to balance the three kingdoms, as a leader... so I can't support my kingdom too much over the others.	Хоч я й із Schwartzvald, як лідер я мушу тримати баланс між трьома королівствами... тож не можу підтримувати своє королівство більше за інші.
+Anyway, I believe that my friend can assist me well.	Хай там як, я вірю, що мій друг добре мені допоможе.
+Though he is from another kingdom, he's supported me thus far.	Хоч він і з іншого королівства, досі він мене підтримував.
+He's the man to my left.	Він — той чоловік ліворуч від мене.
+We call him Munk.	Ми звемо його Мунк.
+His real name is... Munkenro.	Його справжнє ім'я... Мункенро.
+He is a kind of manager for Schwaltzvald and he is the main contact point of the kingdom's people, since he's quite closely in communication with them.	Він щось на кшталт управителя для Schwartzvald і головний зв'язковий із людьми королівства, бо тісно з ними спілкується.
+That's enough talk about the three kingdoms. Now, let's move on to the next stories.	Досить про три королівства. Тепер перейдімо до наступних історій.
+Go to Prontera in Rune-Midgarts and find the Manager there. Tell him that the Alliance is doing well and that we are entering the rift.	Іди до Prontera в Rune-Midgarts і знайди там Управителя. Скажи йому, що в Альянсі все добре і що ми входимо в розлом.
+So, what do you want to know more of? You already know about the Ash-Vacuum. Is there anything else you'd like me to tell you?	То що ще ти хочеш дізнатися? Про Ash Vacuum ти вже знаєш. Розповісти ще щось?
+The three kingdoms...	Три королівства...
+Ah, I need to tell you about the alliance, but first, may I ask something?	А, мені треба розповісти тобі про альянс, але спершу — можна дещо попросити?
+I need to report its status to the managers in Rune-Midgarts. I can't do it right now. May I ask you a favor?	Мені треба доповісти про стан справ управителям у Rune-Midgarts. Зараз я не можу. Можна тебе попросити?
+It's not that difficult. Just tell them to prepare for the trip to the Dimensional Rift. It's quite easy, isn't it?	Це не так уже й складно. Просто скажи їм готуватися до подорожі до Вимірного розлому. Досить легко, правда?
+We're running out of time, so I will answer you when you come back. Ok?	У нас мало часу, тож я відповім тобі, коли повернешся. Гаразд?
+Whew......	Фух......
+You come to be registered as an adventurer? Then I'm the one to talk to. I am Sikaiz, the head of the United Midgard Alliance.	Прийшов зареєструватися як шукач пригод? Тоді тобі до мене. Я Сікайз, голова Об'єднаного альянсу Мідгарду.
+You come here from Prontera? Then you have been sent by the Recruiter. Didn't he tell you about the stories? Maybe he thought that I would tell you everything.	Ти прийшов із Prontera? Тоді тебе прислав Вербувальник. Він не розповідав тобі історію? Мабуть, думав, що я все розповім.
+I can tell you, but, he's so obstinate. So many kinds of people are living in this world, but quite few are as obstinate as him.	Я можу розповісти, але ж він такий упертий. У світі живе багато різних людей, але таких упертих, як він, — небагато.
+The registration is also important now, but I will tell you about our status here. May I begin?	Реєстрація зараз теж важлива, але я розповім тобі про наше становище. Можна почати?
+Ok. Let me tell you about the Ash-Vacuum. It's quite a long story. So please bear with me.	Гаразд. Розповім тобі про Ash Vacuum. Історія досить довга. Тож потерпи.
+^FF0000Ash-Vacuum^000000....	^FF0000Ash Vacuum^000000....
+This isn't the world of mortals.	Це не світ смертних.
+Then what is it...	Тоді що ж це...
+Now, we only know that there are living beings there, and that they are not approachable by everyone.	Поки що ми знаємо лише, що там є живі істоти і що до них не кожен може підступитися.
+The name, 'Ash-Vacuum', is so we can identify it easily.	Назва «Ash Vacuum» — щоб його легко було позначати.
+You're probably wondering how we got there...	Ти, мабуть, думаєш, як ми туди потрапили...
+The answer lies with Satan Morroc.	Відповідь — Satan Morroc.
+Can you imagine?	Уявляєш?
+Why did Satan Morroc	Чому Satan Morroc
+run away from there???	утік звідти???
+That's the important thing.	Ось що важливо.
+He made a gate to run away, by himself. It's very unlike him.	Він сам зробив браму, щоб утекти. Це зовсім на нього не схоже.
+But he did make some mistakes. He left an opened gate. Nobody knows if it was intentional... or maybe...	Але він таки помилився. Залишив браму відчиненою. Ніхто не знає, чи навмисно... чи, може...
+We call the dimensional rift:	Вимірний розлом ми звемо:
+Time-Gap of Dimension.	Часовий розрив виміру.
+Who knows what secrets lie in that world beyond.	Хтозна, які таємниці криються в тому світі.
+So we've inspected it.	Тож ми його оглянули.
+And there's not much info to get from it. We can't guess if it's from the past... or the future... Even WE don't know where it is.	І багато інформації з нього не здобути. Не вгадати, чи це з минулого... чи з майбутнього... Навіть МИ не знаємо, де воно.
+That's the place!	Ось це місце!
+Ash-Vacuum!	Ash Vacuum!
+We are all in this together!	Ми всі в цьому разом!
+Is that enough?	Досить?
+Though I am the head of the Alliance, I don't know much else about it. That's why we are all here. To do some research.	Хоч я й голова Альянсу, більше я про це не знаю. Тому ми всі тут. Щоб дослідити.
+Anyway, I told you about Ash-Vacuum. What I know about it all. Though you still don't know much about it, that's all I can tell you.	Хай там як, я розповів тобі про Ash Vacuum. Усе, що знаю. Хоч ти й досі знаєш небагато, більше я сказати не можу.
+If you have any other questions, you can still ask me...	Якщо маєш інші запитання, можеш іще спитати...
+- The man standing in front -	- Чоловік, що стоїть попереду, -
+- is delivering a speech. -	- виголошує промову. -
+- Let's listen. -	- Послухаймо. -
+I, Sikaiz, make it a point that we should pursue the great development of the Midgard continent with the research of the newly discovered Ash-Vacuum.	Я, Сікайз, наголошую: ми маємо прагнути великого розвитку континенту Мідгард через дослідження нововідкритого Ash Vacuum.
+So we must not fight for own interests, we must not forget the mission. We are all together on this, to go through all the same trials.	Тож ми не мусимо боротися за власні інтереси, не мусимо забувати про місію. Ми в цьому разом, щоб пройти ті самі випробування.
+This mission shouldn't be for each kingdom's interest alone. If we are not strongly allied for our mission, we will not succeed in discovering the unknown places of Ash-Vacuum.	Ця місія не має бути лише заради інтересів кожного королівства. Якщо ми не будемо міцним союзом заради місії, нам не вдасться відкрити невідомі місця Ash Vacuum.
+Now we should think we are all belonging to the Midgard continent. That's home for all of us.	Тепер ми маємо думати, що всі ми належимо до континенту Мідгард. Це дім для всіх нас.
+We will leave for Ash-Vacuum, through the dimensional rift soon.	Незабаром ми вирушимо до Ash Vacuum крізь вимірний розлом.
+You all should be relaxed about completing this mission. If there are more adventurers to register, let them come to me.	Будьте спокійні щодо виконання цієї місії. Якщо є ще шукачі пригод для реєстрації, хай приходять до мене.
+-The speech has ended.-	-Промова закінчилася.-
+-Let's move on.-	-Ходімо далі.-
+You're not allowed to enter.	Тобі не можна входити.
+All of you are instructed to go to the Time-Gap of Dimension on Rune-Midgarts!	Усім наказано йти до Часового розриву виміру в Rune-Midgarts!
+This is a restricted area.	Це закрита зона.
+You've come here	Ти прийшов
+to register as a member of the three kingdoms?	зареєструватися членом трьох королівств?
+Enter.	Заходь.
+You are not allowed	Тобі не можна
+Will you go to the dimensional rift right now?	Вирушиш до вимірного розлому просто зараз?
+If you want,	Якщо хочеш,
+I can send you to the Time-Gap of Dimension.	я можу відправити тебе до Часового розриву виміру.
+Send me there.	Відправ мене туди.
+I will go there myself.	Я дійду сам.
+Ok, I will send you to the dimensional rift. Once you get there, just find the head of the alliance.	Гаразд, я відправлю тебе до вимірного розлому. Щойно потрапиш туди, знайди голову альянсу.
+You are something of an adventurer... Ok. I got it...	Ти справжній шукач пригод... Гаразд. Зрозумів...
+Once you get there, just find the head of the alliance.	Щойно потрапиш туди, знайди голову альянсу.
+-Munkenro and Sakaiz don't seem to be getting along very well anymore.-	-Схоже, Мункенро й Сікайз уже не надто ладнають.-
+Hm, ok!	Гм, гаразд!
+-You should probably head over to the dimensional rift next to Morroc and find the Guard there-	-Тобі, мабуть, варто вирушити до вимірного розлому біля Morroc і знайти там Варту-
+The heads of the alliance, Sikaiz and Munkenro...	Голови альянсу, Сікайз і Мункенро...
+They have different values,	У них різні цінності,
+so that sometimes causes conflict, but nothing serious has happened so far.	тож іноді бувають сварки, але досі нічого серйозного не сталося.
+Friendship is the most valuable in this world.	Дружба — найцінніше в цьому світі.
+-You're still here? You're a member of the alliance now so you should head to the dimensional rift next to Morroc and find the Guard there-	-Ти ще тут? Тепер ти член альянсу, тож вирушай до вимірного розлому біля Morroc і знайди там Варту-
+I know we are all to go to the dimensional rift. That's why we are allied strongly. But we gather here... so far from there...	Я знаю, що всі ми маємо йти до вимірного розлому. Тому ми й тримаємося міцного союзу. Але збираємося тут... так далеко звідти...
+I think we'd better gather in Prontera on Rune-Midgarts, where I am living.	Гадаю, краще було б збиратися в Prontera в Rune-Midgarts, де я живу.
+Or just warp for commuting.	Або просто телепортуватися туди-сюди.
+I would hope so.	Сподіваюся на це.
+-I'm sure they'll settle their little dispute somehow. You should be heading to the dimensional rift next to Morroc and find the Guard there-	-Певно, вони якось залагодять свою суперечку. Тобі варто вирушити до вимірного розлому біля Morroc і знайти там Варту-
+Whoosh...	Ш-ш-ш...
+I am concentrating now!!	Я зараз зосереджуюся!!
+Don't worry!	Не хвилюйся!
+-Maybe Munk is a better leader instead of Sakaiz. Anyways you should be heading to the dimensional rift next to Morroc and find the Guard there-	-Може, Мунк — кращий лідер, ніж Сікайз. Хай там як, тобі варто вирушити до вимірного розлому біля Morroc і знайти там Варту-
+The head of the alliance, Sikaiz... doesn't look healthy.	Голова альянсу, Сікайз... не виглядає здоровим.
+But his upright eyes	Але його чесний погляд
+are quite reliable.	досить надійний.
+Munkenro looks so willing to do anything for success. As well as he also seems flexible...	Мункенро, схоже, готовий на все заради успіху. І водночас здається гнучким...
+-I'm so bored!!! You should be heading to the dimensional rift next to Morroc and find the Guard there. It's probably less boring there than it is here-	-Мені так нудно!!! Тобі варто вирушити до вимірного розлому біля Morroc і знайти там Варту. Там, мабуть, не так нудно, як тут-
+I am almost dying of boredom!	Я ледь не помираю з нудьги!
+So boring!	Як нудно!
+I am not in a good mood.	У мене кепський настрій.
+-We haven't even started and we're already bickering. Just ignore the politics and head to the dimensional rift next to Morroc and find the Guard there-	-Ми ще навіть не почали, а вже сперечаємося. Не зважай на політику й вирушай до вимірного розлому біля Morroc, знайди там Варту-
+Three kingdoms for world peace...	Три королівства заради миру у світі...
+Will it be successful?	Чи вдасться це?
+-You shouldn't stay around here and listen to all the complaining. You should be heading to the dimensional rift next to Morroc and find the Guard there-	-Не варто тут стояти й слухати всі ці скарги. Тобі варто вирушити до вимірного розлому біля Morroc і знайти там Варту-
+Why is there so much complaining?	Чому тут стільки скарг?
+I'm going along for the benefit of my country.	Я йду заради блага своєї країни.
+I wonder if the managers are all talk.	Цікаво, чи управителі тільки й уміють говорити.
+With blessings from the Goddess Freya! We three kingdoms will know success! It's all we want. ...Khkhkhkh...	З благословення богині Фреї! Три королівства досягнуть успіху! Це все, чого ми хочемо. ...Кхкхкх...
+What brings you here, if you won't worship Freya? Just go away.	Що тебе сюди привело, якщо ти не шануєш Фрею? Просто йди геть.
+Hm, you've come here to report the status of the alliance? Ok, let me listen.	Гм, ти прийшов доповісти про стан альянсу? Гаразд, слухаю.
+Hm, everything is going well	Гм, усе йде добре
+and almost prepared for a good start... Hm-hmm...	і майже готове до вдалого початку... Гм-гм...
+I hate to meet people from Rune-Midgarts, but I can't avoid it.	Не люблю зустрічатися з людьми з Rune-Midgarts, але цього не уникнути.
+We're all together for this mission now... They would sacrifice for Freya.	Тепер ми всі разом заради цієї місії... Вони пожертвують собою заради Фреї.
+Now you can go back.	Тепер можеш іти назад.
+Just say I received the report of the status well.	Просто скажи, що я добре прийняв доповідь про стан справ.
+Goddess Freya, keep us forever!!	Богине Фреє, бережи нас вічно!!
+Ash-Vacuum...	Ash Vacuum...
+It will be mine soon...	Скоро він буде моїм...
+Khkhkh!	Кхкхкх!
+[Officer]	[Офіцер]
+Why don't you go back there?	Чому б тобі не повернутися туди?
+Are you afraid to go back?	Боїшся повертатися?
+Just go back to the meeting room.	Просто повертайся до зали нарад.
+Your allies are there together.	Твої союзники там разом.
+Bye.	Бувай.
+[Officer A]	[Офіцер A]
+So why do you come to me?	То чого ти прийшов до мене?
+[Officer B]	[Офіцер B]
+Got any business?	Є якась справа?
+I think not.	Гадаю, ні.
+You come to tell me that you're leaving for the mission.	Ти прийшов сказати, що вирушаєш на місію.
+You were sent by Sikaiz...	Тебе прислав Сікайз...
+Ok, I got your report.	Гаразд, доповідь отримав.
+Just go back there.	Просто повертайся туди.
+Just do your best	Просто зроби все, що можеш
+...or whatever you do...	...чи що ти там робиш...
+Just return there. Good job.	Просто повертайся туди. Добра робота.
+Sikaiz isn't understandable...	Сікайза не зрозуміти...
+I can't help it...	Нічого не вдієш...
+His voice for peace is	Його голос за мир —
+only his own way.	це лише його власний шлях.
+Three kingdoms for one mission...	Три королівства заради однієї місії...
+No peace...	Немає миру...
+We even get no advantage.	Ми навіть не маємо жодної переваги.
+We can't leave them as they are now. Though I am the leader among them, I'm just a figurehead.	Не можна лишати їх такими, як зараз. Хоч я й лідер серед них, я лише маріонетка.
+Is there any way to change their ways?	Чи можна якось змінити їхні звичаї?
+If they changed,	Якби вони змінилися,
+we wouldn't get in trouble.	у нас не було б проблем.
+But he is not compromising.	Але він не йде на компроміс.
+So what??	І що??
+We wouldn't get our interests,	Ми не досягнемо своїх інтересів
+and just do nothing for ourselves?	і нічого для себе не зробимо?
+There's always Munkenro.	Завжди є Мункенро.
+So what...?	І що...?
+As honest as Sikaiz...	Такий же чесний, як Сікайз...
+As flexible as Sikaiz...	Такий же гнучкий, як Сікайз...
+But easy to go over him...	Але його легко обійти...
+We can't cut him out,	Ми не можемо його прибрати,
+so just take the lead from Munkenro. It's easier!	тож просто перехопимо ініціативу в Мункенро. Так легше!
+Oh!!	О!!
+That's a good idea.	Добра ідея.
+Some visitors are coming.	Хтось іде.
+Let's talk about it later.	Поговоримо про це пізніше.
+Um, what's your business?	Е-е, яка в тебе справа?
+For our own interest,	Заради власних інтересів
+we need to abandon other kingdoms.	нам треба кинути інші королівства.
+The most important things are money and power. If we don't get at least one, we're just like the slummy poor.	Найважливіше — гроші й влада. Якщо не маємо хоча б одного, ми не кращі за злиденних бідняків.
+Ah, you are a member of the alliance that discovered the dimensional rift? Welcome. Everything is prepared. Just enter and find the camp when you pass through the rift.	А, ти член альянсу, що відкрив вимірний розлом? Ласкаво просимо. Усе готово. Просто заходь і знайди табір, коли пройдеш крізь розлом.
+The new head of the alliance, Munkenro, will direct all of us.	Новий голова альянсу, Мункенро, керуватиме всіма нами.
+Then you will pass.	Тоді проходь.
+Please wait.	Будь ласка, зачекай.
+Just tell me once you are ready. I will let you pass right away.	Просто скажи, коли будеш готовий. Я одразу тебе пропущу.
+You're not allowed to enter here.	Тобі сюди не можна.
+If you have any business, just ask the guard behind me, or just leave.	Якщо маєш справу, спитай варту позаду мене або просто йди.
+Are you the new adventurer?	Ти новий шукач пригод?
+If you're going to the other side of the rift, the head of the alliance will guide you there.	Якщо йдеш на той бік розлому, туди тебе проведе голова альянсу.
+He should be near the center of the Gorge. He is stronger than the former one, so be careful with your words.	Він має бути біля центру Ущелини. Він сильніший за попереднього, тож обирай слова обережно.
+If you want to run away from here, just let me know, I will guide you.	Якщо хочеш утекти звідси, скажи мені — я тебе виведу.
+Escape.	Утекти.
+Nah.	Ні.
+Follow me, I will let you out of here.	Іди за мною, я виведу тебе звідси.
+Ok, just go ahead for yourself.	Гаразд, іди сам.
+Are you new here?	Ти тут новенький?
+You look like you need to find the head of the alliance. You can find him near the center of the dimensional rift.	Схоже, тобі треба знайти голову альянсу. Він біля центру вимірного розлому.
+Just right there.	Ось там.
+There's a pillar of stone.	Там кам'яний стовп.
+Very close!	Зовсім близько!
+Are you ready to discover Ash-Vacuum?	Готовий відкривати Ash Vacuum?
+Yes, of course!	Так, звісно!
+Please, wait...	Будь ласка, зачекай...
+I wish you good luck!	Бажаю удачі!
+I hope you are successful in your adventures in Ash-Vacuum!	Сподіваюся, твої пригоди в Ash Vacuum будуть успішними!
+(...I just follow your lead!)	(...Я просто йду за тобою!)
+(I remember you're strong-willed.)	(Пам'ятаю, ти людина вольова.)
+(Though I am guilty,)	(Хоч я й винен,)
+(I will do my best.)	(я зроблю все, що зможу.)
+Go prepare.	Іди готуйся.
+You're quite shrewd...	Ти досить хитрий...
+How come you passed the test	Як ти взагалі пройшов випробування
+before? I can't believe this.	раніше? Не можу повірити.
+I will give you one more chance.	Дам тобі ще один шанс.
+Don't make any mistakes again.	Більше не помиляйся.
+Once you get ready,	Щойно будеш готовий,
+just let me know,	просто скажи мені,
+to start!	і почнемо!
+We are testing the other adventurers, so unless you have any business with me, visit me later.	Ми перевіряємо інших шукачів пригод, тож якщо в тебе немає до мене справи, приходь пізніше.
+Good! You did a good job!	Добре! Ти чудово впорався!
+Though we didn't get enough time to test, I think it's almost perfect.	Хоч на перевірку й не було досить часу, гадаю, це майже ідеально.
+You can feel I am too strict... I'm just doing what I need to do as head of the Alliance.	Тобі може здатися, що я надто суворий... Я просто роблю те, що мушу як голова Альянсу.
+If I can't manage the alliance well, I will feel guilty, that I am not doing Sikaiz's job any justice. Anyway, I will do my best.	Якщо я погано керуватиму альянсом, мені буде соромно, що я не гідно виконую роботу Сікайза. Хай там як, я зроблю все, що зможу.
+Huh? I'm just whining.	Га? Я просто скиглю.
+You don't need to hear this.	Тобі не треба цього слухати.
+Just forget it.	Просто забудь.
+I will let you go there.	Я пропущу тебе туди.
+Let me know once you are ready.	Скажи, коли будеш готовий.
+Are you ready??	Ти готовий??
+Let's start!	Почнімо!
+Ready!!	Готовий!!
+Ok, just have a good adventure.	Гаразд, гарних тобі пригод.
+If you are too late,	Якщо надто запізнишся,
+it will be considered as a failure, so come back soon.	це вважатиметься провалом, тож повертайся скоріше.
+If you hesitate,	Якщо вагатимешся,
+it means you fail.	це означає провал.
+I will give you one more chance. Go ahead.	Дам тобі ще один шанс. Давай.
+I am the head of the Three Kingdoms Alliance. You've come here for the discovery of the dimensional rift. Am I right?	Я голова Альянсу трьох королівств. Ти прийшов сюди, щоб дослідити вимірний розлом. Так?
+Um. You're the one that	Е-е. Ти той, хто
+did some favors before...	раніше робив послуги...
+I remember you.	Я тебе пам'ятаю.
+Sikaiz retired from his position urgently. I am his replacement.	Сікайз терміново пішов зі своєї посади. Я його заміна.
+You don't need to know in detail all about it now. That's not important to you. Is it?	Тобі зараз не треба знати всіх подробиць. Для тебе це не важливо. Чи не так?
+You are here for the discovery of the dimensional rift. I can't send you there right away. I know that you've passed your tests, but that's the past. You have not been tested by me. ~	Ти тут, щоб дослідити вимірний розлом. Я не можу відправити тебе туди одразу. Знаю, ти пройшов випробування, але це в минулому. Я тебе ще не перевіряв. ~
+So you need to be tested again. I don't have too much time to test you now. So let's just do a short test.	Тож тебе треба перевірити знову. Зараз у мене небагато часу на перевірку. Тож зробімо коротку.
+Now the soldiers here will start to attack you... If you survive, I will approve of you. Just do it in good time.	Зараз солдати тут почнуть атакувати тебе... Якщо виживеш, я тебе схвалю. Тільки не барися.
+This can prove that you're strong enough. That's the minimum test I can perform.	Це доведе, що ти досить сильний. Це найменша перевірка, яку я можу провести.
+just let me know.	просто скажи мені.
+- Trembling in fear. -	- Тремтить від страху. -
+Honestly, I should keep	Чесно кажучи, мені слід триматися
+to the dimensional rift,	біля вимірного розлому,
+but it's quite scary.	але там досить страшно.
+I ran away from it.	Я втік звідти.
+Ah?	А?
+You're quite brave!	Ти досить відважний!
+And not scared about things around you. I envy you...	І не боїшся того, що навколо. Заздрю тобі...
+I am a coward but,	Я боягуз, але
+I can send you through the dimensional rift. That's the only thing I can do for you.	можу відправити тебе крізь вимірний розлом. Це єдине, що я можу для тебе зробити.
+I send you there easily,	Я легко тебе туди відправлю,
+but don't tell others about me. Ok??	але не кажи нікому про мене. Гаразд??
+Then, do you want to go through the Time-Space Gap now??	Тоді хочеш пройти крізь Часопросторовий розрив зараз??
+Ok, then I will send you there. As I already said, don't tell anybody about me. Anyway... good luck!!	Гаразд, тоді відправлю тебе туди. Як я вже казав, нікому про мене не кажи. Хай там як... удачі!!
+It's ok.	Нічого.
+Just don't tell anybody about me. Please.	Тільки нікому про мене не кажи. Будь ласка.
+onestly, I should keep	есно кажучи, мені слід триматися
+- Trembling. -	- Тремтить. -
+Please keep the secret	Будь ласка, збережи в таємниці
+about me being here.	те, що я тут.
+I am so scared!!	Мені так страшно!!
+Please enter a password other then 0.	Будь ласка, введіть пароль, відмінний від 0.
+Reset the Allied Attacks.	Скинути атаки союзників.
+Resetting the allied attacks.	Скидаю атаки союзників.
+Nevermind then.	Тоді не треба.
+[Marian]	[Маріан]
+You are carrying too much weight.	Ти несеш завеликий вантаж.
+Please try again after losing some weight.	Спробуй ще раз, коли полегшаєш.
+You must be a stranger here.	Ти, мабуть, тут чужий.
+Is this your first visit here?	Ти тут уперше?
+As expected~	Так я і думала~
+I'm not lying, but usually	Не брешу, але зазвичай
+I never forget a face.	я ніколи не забуваю облич.
+Well, anyway...	Ну, хай там як...
+If this is your first time here,	Якщо ти тут уперше,
+you'd better see ^0000FFInstructor Lugen^000000.	тобі краще піти до ^0000FFІнструктора Люґена^000000.
+He can help you adjust	Він допоможе тобі звикнути
+to these surroundings.	до цих місць.
+Go to the right to find	Іди праворуч, щоб знайти
+^0000FFInstructor Lugen^000000.	^0000FFІнструктора Люґена^000000.
+Well~ It is weird~	Ну~ Дивно~
+ - ransacking - 	 - нишпорить -
+ - flap - 	 - плеск -
+Hmm, you're not	Гм, ти не
+from around here.	тутешній.
+Go to the right along this way	Іди праворуч цим шляхом,
+and you'll find ^0000FFInstructor Lugen^000000.	і знайдеш ^0000FFІнструктора Люґена^000000.
+Talk to him, first.	Спершу поговори з ним.
+I'm sorry but,	Вибач, але
+I'm a bit busy now...	я зараз трохи зайнята...
+Go to the right to see ^0000FFInstructor Lugen^000000.	Іди праворуч до ^0000FFІнструктора Люґена^000000.
+Wow, good to see you again.	Ого, рада тебе знову бачити.
+Do you feel comfortable around here?	Тобі тут зручно?
+Hey, how are you?	Гей, як справи?
+The instructor sent me.	Мене прислав інструктор.
+He told me to get supplies from the motherland.	Він сказав забрати припаси з батьківщини.
+Ah, you must be talking about~?	А, ти про~?
+Let me see~~	Зараз подивлюся~~
+This and that~~	Це й те~~
+Hmm, not this one.	Гм, не це.
+Here they are!	Ось вони!
+And this is for you.	А це тобі.
+Go, go~~	Іди, іди~~
+Ha! You misplaced the Supply Box?!	Ха! Ти загубив Коробку з припасами?!
+What the~~?	Що за~~?
+Ok, I have spares.	Гаразд, у мене є запасні.
+Let me give one to you.	Дам тобі одну.
+Don't misplace this one, ok?!	Цю не загуби, гаразд?!
+Do your job, man~	Роби свою справу~
+And please say hello	І, будь ласка, передай вітання
+to the instructor.	інструкторові.
+How have you been recently?	Як ти останнім часом?
+I am busy all the time...	Я весь час зайнята...
+The supplies from the motherland are...	Припаси з батьківщини...
+Nothing, do not care...	Нічого, не зважай...
+Hohoho...	Хохохо...
+[Instructor Lugen]	[Інструктор Люґен]
+Huuu, no time to rest.	Ху-у, немає часу відпочити.
+When re-enforcements come.	Коли прибуде підкріплення.
+Hi!	Привіт!
+Marian sent me to here.	Мене прислала сюди Маріан.
+Are you from the motherland?	Ти з батьківщини?
+I am Lugen Jednic from.	Я Люґен Єднік із
+the federal survey team,	федеральної дослідницької групи,
+in charge of educating.	відповідаю за навчання
+new employees.	нових працівників.
+To join the team,	Щоб приєднатися до групи,
+you simply need to register.	треба лише зареєструватися.
+Once you register, you	Щойно зареєструєшся, тобі
+will be provided with	нададуть
+ccommodations and food.	житло й харчування.
+There will be plenty of	Для тебе буде чимало
+missions for you.	завдань.
+Will you join the survey team?	Приєднаєшся до дослідницької групи?
+Registration is simple.	Реєстрація проста.
+Go to the big building.	Іди до великої будівлі
+in the center and talk	в центрі й поговори
+to the receptionist.	з секретарем.
+When you finish the	Коли завершиш
+registration, come back	реєстрацію, повертайся
+to me and I will assign	до мене, і я виділю
+your accomodations.	тобі житло.
+You don't want to join?	Не хочеш приєднуватися?
+If you change your mind, come back later.	Якщо передумаєш, приходь пізніше.
+Ah, you came back.	А, ти повернувся.
+I have been waiting for you.	Я на тебе чекав.
+Will ou join the survey team?	Приєднаєшся до дослідницької групи?
+I will register...	Я зареєструюся...
+To register, Go to the	Щоб зареєструватися, іди до
+big building in the center	великої будівлі в центрі
+and talk to the receptionist.	й поговори з секретарем.
+I got a call from the receptionist.	Мені подзвонив секретар.
+Now take your nameplate and go	Тепер візьми свою табличку з ім'ям і йди
+to your accomodations down	до свого житла внизу,
+in the barracks.	у казармах.
+So take some rest and I will	Тож відпочинь, і побачимося
+see you tomorrow morning.	завтра вранці.
+You need to share the barracks	Казарми доведеться ділити
+with others, so make sure to	з іншими, тож неодмінно
+talk with them while you're there.	поговори з ними, поки будеш там.
+How was your stay here?	Як тобі тут?
+It is cold. Warm yourself	Холодно. Зігрійся
+and try not to catch a cold.	й намагайся не застудитися.
+It is to distribute supplies	Це щоб роздати припаси
+from the motherland,	з батьківщини,
+It's not very difficult.	це не дуже складно.
+Just think of it as a way	Вважай це нагодою
+to meet people here.	познайомитися з тутешніми.
+Anyway, Go to Marian,	Хай там як, іди до Маріан,
+whom you met when	яку ти зустрів, коли
+you first came here and	вперше прийшов сюди, і
+get the supplies from her.	забери в неї припаси.
+Did you recieve the supplies?	Ти отримав припаси?
+Can you show them to me, please?	Покажеш їх мені, будь ласка?
+Ok, then, please deliver	Гаразд, тоді, будь ласка, доправ
+them to their receivers.	їх адресатам.
+The first box should be sent to	Першу коробку треба віднести
+Jan, northwest of the camp.	Ян, на північному заході табору.
+She may be around the fence.	Вона, мабуть, біля паркану.
+It seems that they	Схоже, їх
+are not enough.	недостатньо.
+Can you check them	Перевіриш їх
+with Marian, please?	у Маріан, будь ласка?
+So, did you get the	То ти доправив
+supplies to Jan?	припаси Ян?
+She was waiting	Вона чекала на них
+for it a month ago.	ще місяць тому.
+Next, this box is for Gerard.	Далі ця коробка для Жерара.
+He is investigating across the	Він веде розвідку за
+west bridge outside the camp.	західним мостом поза табором.
+Freya be with you.	Хай Фрея буде з тобою.
+Well done.	Добра робота.
+Is Gerard well?	Жерар у порядку?
+I've been worrying	Я хвилювався
+about him since he	за нього, відколи він
+disappeared after	зник, коли
+going out for the	вирушив
+investigation.	на розвідку.
+And the last box is for	А остання коробка для
+Alberto at the entrance	Альберто біля входу
+of the eastern field.	на східне поле.
+Perhaps, he ordered	Мабуть, він замовляв
+the heavy coat.	теплу шубу.
+It's freezing there so	Там лютий холод, тож
+you'd better hurry.	тобі краще поспішити.
+Please deliver it to him.	Будь ласка, доправ йому її.
+It was really good to request	Було дуже добре попросити
+Your work has been	Твоя робота дуже
+a great help to us.	нам допомогла.
+You must be tired now,	Ти, мабуть, утомився,
+please take care of yourself.	бережи себе.
+I have more things	У мене ще купа
+to do now, ha...	справ, ха...
+There must be no	Мені, певно, зовсім
+time to rest for me.	ніколи відпочивати.
+Huu...~	Ху-у...~
+What is wrong with you?	Що з тобою?
+Ah, nothing...	А, нічого...
+I'm just talking to myself.	Я просто розмовляю сам із собою.
+I've never seen you sigh.	Ніколи не бачив, щоб ти зітхав.
+If you have something	Якщо хочеш щось
+to say please tell me.	сказати, кажи.
+It's just a personal thing...	Це просто особисте...
+I think I can help you.	Думаю, я можу допомогти.
+I-I'm, sorry to tell you but...	Я-я... мені шкода це казати, але...
+I came here together	Я прийшов сюди разом
+with my friend but we	із другом, але нам
+aren't allowed to leave,	не можна йти зі своїх місць,
+so I don't know how he is.	тож я не знаю, як він.
+It was rumored that	Ходили чутки, що
+he's gotten worse so	йому погіршало, тож
+I'm worried about him.	я за нього хвилююся.
+But, I'm so busy working	Але я так зайнятий роботою,
+and it makes me...	і через це...
+*sigh*	*зітхає*
+Help.	Допомогти.
+I will help with your problem!	Я допоможу з твоєю проблемою!
+No, it is ok.	Ні, не треба.
+Don't say no!	Не відмовляйся!
+It's not a problem at all!	Мені це зовсім не важко!
+So, I'll go to him for you	Тож я піду до нього замість тебе
+and see if he is ok, alright?!	й гляну, чи він у порядку, добре?!
+Hey, I really want to help~	Гей, я справді хочу допомогти~
+If so, can you please	Якщо так, можеш, будь ласка,
+deliver this letter to him?	передати йому цей лист?
+You can count on me!!	Можеш на мене покластися!!
+My friend, Otto, is working	Мій друг Отто працює
+on the barrier in the west.	на бар'єрі на заході.
+Please give it to him.	Будь ласка, передай йому.
+Ah, ya work is tough.	Ох, у тебе важка робота.
+Yes.. I really appreciate your listening to me.	Так... Я дуже вдячний, що ти мене вислухав.
+It makes me feel better.	Мені полегшало.
+Just pass.	Просто пройти.
+It is not difficult at all!	Це зовсім не важко!
+So, I'm supposed to go to him and see if he's ok, right?	Отже, я маю піти до нього й глянути, чи він у порядку, так?
+If so, can you please deliver this letter to him?	Якщо так, можеш, будь ласка, передати йому цей лист?
+You believe me!!	Ти мені віриш!!
+My friend, Otto, is working on the barrier in the west.	Мій друг Отто працює на бар'єрі на заході.
+Ah, did you lose the letter?	А, ти загубив лист?
+That's ok. It's no big deal.	Нічого страшного.
+I'll write it again.	Напишу ще раз.
+Instructor! I met Otto!	Інструкторе! Я зустрів Отто!
+He is doing very well~	У нього все чудово~
+Phew, it's really good to hear.	Фух, як добре це чути.
+I was so worried about him	Я так хвилювався, що він
+being sick and far away	хворий і далеко
+from his homeland.	від батьківщини.
+I have a letter from him, too.	У мене й від нього лист.
+Huh, ehh..?!?!	Га, е-е..?!?!
+I am far away from my home	Я далеко від дому,
+the feeling that family and	і почуття, які дарують мені родина й
+friends give to me are really important.	друзі, справді важливі.
+I don't know how to thank you.	Не знаю, як тобі дякувати.
+Hehe, don't mention it.	Хе-хе, нема за що.
+And Otto said that he	А ще Отто сказав, що
+would come to see you.	прийде до тебе.
+Did he?	Справді?
+since we last met.	відколи ми бачилися востаннє.
+Thanks for doing that.	Дякую, що зробив це.
+My friend wrote me that he	Мій друг написав, що
+would have some spare time.	в нього буде трохи вільного часу.
+It is good to see you,	Радий тебе бачити,
+enjoy yourself here.	почувайся тут як удома.
+If you have any troubles,	Якщо матимеш проблеми,
+come to see me.	приходь до мене.
+I so happy that I've	Я такий щасливий, що
+met a person like	зустрів таку людину, як
+It seems that I nave no time to rest this week.	Схоже, цього тижня мені ніколи відпочити.
+Mr. Otto?!	Пане Отто?!
+[Otto]	[Отто]
+Hmm, how can I help you?	Гм, чим можу допомогти?
+Instructor Lugen sent me!	Мене прислав інструктор Люґен!
+He is worrying about you getting worse.	Він хвилюється, що тобі погіршало.
+Oh, is he...	О, он як...
+It was just a cold.	Це була просто застуда.
+It was nothing.	Нічого серйозного.
+He's still overprotective..	Він і досі надто опікається..
+That's good to hear.	Добре це чути.
+Ah, and he wrote this letter for you.	А, і він написав тобі цей лист.
+Eh, where is it...	Е-е, де ж він...
+We are not allowed to leave our posts,	Нам не можна залишати свої пости,
+so I am wondering about him, as well.	тож я теж про нього думаю.
+A letter, I never expected this, huhu.	Лист — оце вже не чекав, ху-ху.
+- Otto is reading the letter -	- Отто читає лист -
+- with the smile on his face. -	- з усмішкою на обличчі. -
+I am sorry but, can you please	Вибач, але чи можеш ти, будь ласка,
+tell him that I am ok now by	передати йому, що зі мною все гаразд,
+giving him this letter.	і віддати цей лист.
+And I will have a vacation	А ще незабаром у мене буде відпустка,
+in the near future and will	і я використаю цей час,
+use that time to visit him.	щоб його провідати.
+You lost the letter?	Ти загубив лист?
+I was able to meet	Мені вдалося зустрітися
+him some days ago.	з ним кілька днів тому.
+He, wasn't feeling good, either.	Він теж почувався не дуже.
+It seems that I will	Схоже, у мене буде
+have more free time,	більше вільного часу,
+so I will take that time	тож я використаю його,
+to visit him more often.	щоб частіше його провідувати.
+This place has a totally different environment on both sides.	Обабіч у цього місця зовсім різне середовище.
+Is it natural,	Це природне
+or artificial?	чи штучне?
+[Brink]	[Брінк]
+Hmm... Hey...	Гм... Гей...
+...I mean...	...Тобто...
+...I would...	...Я б...
+...What makes...	...Що змушує...
+Hmmm... Hey...	Гммм... Гей...
+...register...	...реєстрація...
+I am here to register.	Я прийшов зареєструватися.
+Just stand.	Просто стій.
+Ah... I mean...	А... Тобто...
+...Hey...	...Гей...
+What...your name...	Як...ім'я...
+...Ah...	...А...
+...registered...Hmm...	...зареєстровано...Гм...
+sign...	підпис...
+and...	і...
+Is it finished?	Усе?
+...Yes...	...Так...
+......This thing...	......Ця штука...
+...Ehh...	...Е-е...
+- I guess I'm registered -	- Здається, мене зареєстрували -
+- I'd better go back to Lugen -	- Краще повернутися до Люґена -
+...Well...nice...	...Ну...гарно...
+...Life...	...Життя...
+...Hmmm...	...Гммм...
+[Diego]	[Дієго]
+I'm busy right now!	Я зараз зайнятий!
+Wow, this is tent is big!	Ого, який великий намет!
+Hey, you there, adventurer. Please help me.	Гей, ти, шукачу пригод. Допоможи мені, будь ласка.
+Don't help.	Не допомагати.
+When I passed by here...	Коли я тут проходив...
+I kicked the post by mistake	я ненароком копнув стовп,
+and now it's broken.	і тепер він зламаний.
+I need to ask others for help	Мені треба попросити когось допомогти,
+while I hold this post up.	поки я тримаю цей стовп.
+Well, let me see...	Ну, дай гляну...
+I'm really lucky to see you,	Як мені пощастило тебе побачити,
+Hah!! How did you know my name?!	Ха!! Звідки ти знаєш моє ім'я?!
+It's on your nameplate.	Воно на твоїй табличці.
+So how can I help you.	То чим тобі допомогти?
+While I hold this post up,	Поки я тримаю цей стовп,
+please get materials to fix it.	будь ласка, принеси матеріали, щоб його полагодити.
+I need the bar to sustain this	Мені потрібна жердина, щоб підперти
+post and a rope to tie it.	стовп, і мотузка, щоб її прив'язати.
+You can find many trees	На захід від табору багато дерев,
+west of the camp for branches	з них можна взяти гілки,
+that we can use as a post.	що підійдуть як стовп.
+And you can find the weird	А на полі на схід від табору
+plant called ^0000FFNepenthes^000000	росте дивна рослина ^0000FFNepenthes^000000,
+at the field east of the camp it's vines are very strong.	її лози дуже міцні.
+I think we should be	Думаю, ми зможемо
+able to fix this with	полагодити це за допомогою
+^0000FF20 Ordinary Branches and 20 Strong Vine^000000.	^0000FF20 Ordinary Branch і 20 Strong Vine^000000.
+Please bring them to me!!!	Будь ласка, принеси їх мені!!!
+You're too harsh.	Ти надто жорстокий.
+Sob...	Схлип...
+You finally brought	Ти нарешті приніс
+the materials!	матеріали!
+I'm so grateful!!	Я такий вдячний!!
+Ok, so while I hold this post,	Гаразд, поки я тримаю стовп,
+please attach the branches	приклади гілки
+and tie it up with the vines.	й обв'яжи їх лозами.
+Please do the same for the other one.	Будь ласка, зроби те саме з другим.
+I can protect the barracks.	Я можу захистити казарми.
+When I was in trouble,	Коли я потрапив у біду,
+you came along.	з'явився ти.
+It's got to be fate.	Це, мабуть, доля.
+No, I just...	Ні, я просто...
+I was assigned to stay	Мене поселили
+in these barracks.	в цих казармах.
+Oh!!!	О!!!
+Then it this really is fate!!!	Тоді це справді доля!!!
+And this is the special	А це фірмовий
+product of this camp,	продукт цього табору,
+^0000FFChocolate Pie^000000.	^0000FFChocolate Pie^000000.
+Please come in and	Заходь, будь ласка, і
+take some rest for the	відпочинь перед
+expedition tomorrow!!	завтрашньою експедицією!!
+- It's a neat and tidy bed -	- Охайне прибране ліжко -
+- It seems that nobody used it. -	- Схоже, ним ніхто не користувався. -
+- It seems that I will use this one. -	- Схоже, це ліжко буде моїм. -
+Haaaam~~~~~	Ха-а-ам~~~~~
+what a good night!!	яка гарна ніч!!
+- I slept well -	- Я добре виспався -
+- and feel better. -	- і почуваюся краще. -
+- I think I need to go -	- Мабуть, треба піти -
+- to Instructor Lugen -	- до інструктора Люґена -
+- The bed that I use -	- Ліжко, на якому я сплю -
+- It is comfortable. -.	- Зручне. -.
+[Lucas]	[Лукас]
+...Hmm...	...Гм...
+Replacement?	Заміна?
+The Federal team's still...	Федеральна група досі...
+send us people using the	посилає до нас людей
+dangerous way.	небезпечним шляхом.
+Dangerous way?	Небезпечним шляхом?
+Disregard it.	Не зважай.
+I have been here for a long time.	Я тут уже давно.
+To breach the dimensional crack, the assassin team was deployed first...	Щоб прорвати вимірну тріщину, першою відправили групу вбивць...
+However, most of my men...	Але більшість моїх людей...
+No, just ignore what I said.	Ні, просто не зважай на мої слова.
+You seem to live hard all the time...	Схоже, тобі завжди нелегко живеться...
+The motherland constantly	Батьківщина постійно
+sends us people...	посилає до нас людей...
+Is that passage safe?	Цей прохід безпечний?
+[Davi]	[Даві]
+Ahhh, my body...	А-а-а, моє тіло...
+I walked too much...	Я забагато ходив...
+and my body hurts.	і в мене все болить.
+[Jan]	[Ян]
+Wawa, what is this~	Ва-ва, що це таке~
+Hey, is that for me?	Гей, це для мене?
+Ahhh, it's exciting~	А-а-а, як захопливо~
+I love it.	Обожнюю.
+I want to unwrap it right now~	Хочу розгорнути просто зараз~
+Please tell the Instructor	Будь ласка, передай інструкторові,
+I'm grateful~	що я вдячна~
+Uhuhu.	Ух-ху-ху.
+Why hasn't the product	Чому товар, який я замовила
+that I ordered one month	місяць тому,
+ago come yet?	досі не прийшов?
+I really wanted it.	Я так його хотіла.
+I really love it~~	Я так його люблю~~
+What is... it~~?	Що це... таке~~?
+It, it's a secret...	Це, це таємниця...
+The more I study around here,	Що більше я тут вивчаю,
+the more I find strange things.	то більше знаходжу дивного.
+It seems to stimulate my	Здається, це розпалює мою
+passion as a scientist?	пристрасть ученої?
+Are you Gerard?	Ти Жерар?
+[Gerard]	[Жерар]
+Instructor Lugen sent	Інструктор Люґен прислав
+me for an errand.	мене з дорученням.
+Ah! Supplies.	А! Припаси.
+The supplies that ran out.	Припаси, що закінчилися.
+I am so hungry that	Я такий голодний, що
+I was considering	вже думав
+going back to the camp.	повертатися до табору.
+I really appreciate this.	Я дуже вдячний.
+You ran out of supplies, but	У тебе скінчилися припаси, а ти
+you didn't go back to the camp?	не повернувся до табору?
+This place is really interesting	Це місце справді цікаве,
+and I don't want to leave at all.	і я зовсім не хочу йти.
+Please tell the instructor that	Будь ласка, передай інструкторові, що
+I won't be back for some time.	я якийсь час не повернуся.
+Hhhh, I am starving.	Хх-х, я помираю з голоду.
+When will the supplies come?	Коли ж прийдуть припаси?
+It is killing me...	Це мене вбиває...
+Hu, I am full now.	Ху, я наївся.
+Time to continue on	Час продовжувати
+with the exploration!!!	дослідження!!!
+I was born in a desert	Я народився в пустелі
+and have never seen	й ніколи не бачив
+a field so green.	такого зеленого поля.
+So, to study here.	Тож досліджувати тут
+is very interesting.	дуже цікаво.
+By the way... is this a	До речі... це
+mushroom or a tree?	гриб чи дерево?
+[Alberto]	[Альберто]
+Hhh, I am cold...	Хх-х, мені холодно...
+Mr. Alberto, take this.	Пане Альберто, візьміть це.
+The Instructor sent	Інструктор прислав
+me on an errand.	мене з дорученням.
+I finally got it.	Нарешті я її отримав.
+My coat...sniff.	Моя шуба...схлип.
+It's freezing here.	Тут лютий холод.
+Sniff...	Схлип...
+- rustling sound -	- шелест -
+Ah, I am sorry but...	А, вибач, але...
+My hands are so cold	Руки так змерзли,
+that I cannot open it.	що я не можу її відкрити.
+Can you open it for me?.	Відкриєш для мене?.
+- Opening someone -	- Відкривати чужі -
+- else's stuff makes -	- речі якось -
+- me feel strange. -	- дивно. -
+Hopefully it'll warm you up.	Сподіваюся, вона тебе зігріє.
+Yes I really appreciate it.	Так, я дуже вдячний.
+It makes me feel alive.	Я ніби оживаю.
+that I am still alive.	що я ще живий.
+Sniff.	Схлип.
+It's so cold here~~	Тут так холодно~~
+the wind chills me to the bones~	вітер пронизує до кісток~
+I am still cold even	Мені холодно навіть
+with this heavy coat.	у цій теплій шубі.
+I need to order more clothes.	Треба замовити ще одягу.
+What are these weird	Що це за дивні
+structures set up	споруди
+here and there?	тут і там?
+[Alix]	[Алікс]
+Huu, I made this and	Ху-у, я це зробила, і
+this is really great.	це справді чудово.
+When I am back	Коли повернуся
+to the motherland,	на батьківщину,
+I will open a shop for it!!	відкрию для цього крамницю!!
+Have you had it?	Ти куштував?
+My chocolate pie!!!	Мій шоколадний пиріг!!!
+This food is a real miracle!!	Ця їжа — справжнє диво!!
+[Biolay]	[Біоле]
+Where is she?	Де вона?
+I was just wandering	Я просто блукав
+around Morroc and	околицями Morroc і
+became faint. then	знепритомнів, а потім
+I found myself here.	опинився тут.
+I want to go back to my house.	Я хочу додому.
+- You find a branch -	- Ти знаходиш гілку -
+- Break! -	- Трісь! -
+- Bomb, bomb~~ -	- Бум, бум~~ -
+- You got the branch. -	- Ти отримав гілку. -
+- This branch is decayed. -	- Ця гілка трухлява. -
+This is useless.	Це не годиться.
+I need to find others...	Треба знайти інші...
+- There's nothing useful. -	- Нічого корисного. -
+- The posts of the -	- Стовпи -
+- barracks are broken. -	- казарм зламані. -
+- You'd better go out and -	- Краще вийти й -
+- find the materials to fix it. -	- знайти матеріали для ремонту. -
+- There are broken posts. -	- Тут зламані стовпи. -
+- Unless they are fixed soon, -	- Якщо їх швидко не полагодити, -
+- the barracks will collapse. -	- казарми завалляться. -
+Attach the tree bar.	Прикласти жердину.
+Tie it with the vines.	Обв'язати лозами.
+- You attach the tree bar -	- Ти прикладаєш жердину -
+- to the broken post -	- до зламаного стовпа -
+- You tie the broken post -	- Ти обв'язуєш зламаний стовп -
+- It seems that it's fixed -	- Схоже, полагоджено -
+Oh! Now you need to	О! Тепер треба
+knot it and finish it.	зав'язати вузол і закінчити.
+Knot it.	Зав'язати вузол.
+- You tie a perfect knot -	- Ти зав'язуєш ідеальний вузол -
+And this post should be knotted.	І цей стовп треба зав'язати.
+Then please do it to that post.	Тоді, будь ласка, зроби це з тим стовпом.
+- You decide to leave -	- Ти вирішуєш піти -
+- The branches slide down. -	- Гілки зісковзують. -
+- You failed to fix it. -	- Полагодити не вдалося. -
+Why aren't you helping?	Чому ти не допомагаєш?
+- You fix the broken post -	- Ти лагодиш зламаний стовп -
+- with the vines. -	- лозами. -
+- It seems that you-	- Схоже, тобі-
+- need more branches. -	- потрібно більше гілок. -
+This post is repaired.	Цей стовп полагоджено.
+Please do the same thing	Будь ласка, зроби те саме
+on the other posts.	з іншими стовпами.
+- The post tied by the -	- Стовп, обв'язаний -
+- vines seems unsteady -	- лозами, наче хиткий, -
+- but my repair is perfect. -	- але мій ремонт ідеальний. -
+Oh! Now you need to knot it and	О! Тепер треба зав'язати вузол і
+finish it.	закінчити.
+Ohhh!!!!	О-о-о!!!!
+The broken posts are perfectly fixed!	Зламані стовпи ідеально полагоджено!
+[Monster Scholar]	[Учений-монстролог]
+Who... Who are you?	Хто... Хто ти?
+Are you from the other	Ти з того боку
+side of the space gap?	просторового розриву?
+Say, are you a scholar,	Скажи, ти вчений,
+soldier, or village	солдат чи представник
+representative?	селища?
+Oh, I'm sorry.	Ой, вибач.
+You don't have to tell	Можеш не казати,
+me if you don't want to...	якщо не хочеш...
+Please go ahead and do	Будь ласка, займайся
+what you have to do.	своїми справами.
+Oh, me? Don't worry.	А, я? Не хвилюйся.
+I'm fine by myself.	Мені й самому добре.
+I'm Rumis Block, and	Я Руміс Блок, і
+I'm working here on behalf of	працюю тут від імені
+the monsternomics academy	академії монстрономіки
+from the Schwaltzvalt Republic.	Республіки Schwaltzvalt.
+Botanist Terris Block is	Ботанік Терріс Блок —
+my older twin brother.	мій старший брат-близнюк.
+[Rumis Block]	[Руміс Блок]
+This place is freezing. Not only	Тут лютий холод. І не
+that, it's deserted and too	тільки: тут пустельно й надто
+quiet... Everything around us is	тихо... Усе довкола
+watching and threatening us.	спостерігає за нами й погрожує.
+You know, I didn't want to	Знаєш, я не хотів
+come here...	сюди їхати...
+In fact, none of us	Насправді ніхто з нас
+wanted to come here.	не хотів сюди їхати.
+I mean, no one knows	Тобто ніхто не знає,
+what kind of danger lurks	які небезпеки чатують
+in this unknown world.	у цьому невідомому світі.
+It was my brother Terris who	Це мій брат Терріс
+wanted me to come along.	хотів, щоб я поїхав із ним.
+He was selected first as the	Його першим обрали
+botanist of the continental	ботаніком континентальної
+expedition. He had to drag me	експедиції. Йому довелося тягти
+here 'cuz I didn't want to come.	мене сюди, бо я не хотів їхати.
+I guess he didn't want to be	Мабуть, він не хотів бути
+alone in this world far away	сам у цьому світі, далеко
+from civilization. Instead, he	від цивілізації. Тож він
+decided to drag me here and	вирішив затягти мене сюди
+force me to join the expedition	й змусити приєднатися до експедиції,
+so he doesn't feel lonely!	щоб не почуватися самотнім!
+Why, do I sound like	Що, я звучу як
+someone blaming someone	той, хто звинувачує когось
+else for the misery in his life?	іншого у своїх бідах?
+I'm telling you, it's the truth.	Кажу тобі, це правда.
+There are people that want 	Є люди, які хочуть
+to escape the expedition by	утекти з експедиції,
+getting themselves sick on purpose.	навмисно захворівши.
+I know it's too late to	Знаю, скаржитися вже
+complain now, but...	запізно, але...
+Every day I pray to God to	Щодня я молюся Богові, щоб
+let me go back home safely.	він дав мені безпечно повернутися додому.
+That's the only thing that	Тільки це мене й
+keeps me going. Everything	тримає. Усе
+around here is watching me.	довкола стежить за мною.
+It's suffocating, you know?	Задушливо, розумієш?
+When do you go back?	Коли ти повертаєшся?
+That's the problem.	У тому й проблема.
+We Specialists are required	Ми, фахівці, маємо
+to submit our study reports	подати звіти про дослідження
+to the expedition's leaders.	керівникам експедиції.
+We are here to explore	Ми тут, щоб досліджувати
+and study this world.	й вивчати цей світ.
+I'm sure the management will	Певен, керівництво скаже,
+tell me when to go back, but	коли мені повертатися, але
+I don't expect it to be any time	не думаю, що це буде
+soon. It'll be at least after	скоро. Принаймні не раніше, ніж
+I submit my report.	я подам звіт.
+I must tell you,	Мушу тобі сказати:
+I hate this place!	я ненавиджу це місце!
+It gives me the creeps!	Мене від нього аж морозить!
+Yes, I'm a monster scholar	Так, я вчений-монстролог
+But I've been afraid of creatures even when I was on the Rune Midgard Continent...	Але я боявся створінь навіть на континенті Rune Midgard...
+No, but can't you see?	Ні, ти що, не бачиш?
+This place is totally new to me,	Це місце для мене зовсім нове,
+and everything is so unknown...	і все тут таке невідоме...
+I may be a monster scholar,	Може, я й учений-монстролог,
+but I'm afraid...	але мені страшно...
+Of many things...	Багато чого...
+The president of United	Президент Об'єднаної
+Midgard Corporation has	корпорації Мідгарду
+asked me to find some	попросив мене знайти
+monsters that are edible.	їстівних монстрів.
+But look outside. Look!	Але подивися надвір. Подивися!
+Do you see Mandragoras	Бачиш Mandragora,
+hiding in the icy bushes?	що ховаються в крижаних кущах?
+Those are called ^3131FFNepentheses^000000.	Це ^3131FFNepenthes^000000.
+Aren't they quite savage-	Хіба вони не мають досить дикого
+looking and intimidating?	й загрозливого вигляду?
+They look as if they	Вони ніби
+want to sting me with	хочуть ужалити мене
+those sharp thorns!	своїми гострими колючками!
+I'd rather starve to	Краще я помру
+death than study	з голоду, ніж вивчатиму
+those dangerous and	цих небезпечних і
+grotesque monsters!	потворних монстрів!
+I'm not going to go	Я не виходитиму
+outside of my tent.	зі свого намету.
+Not ever.	Ніколи.
+No one can dare	Ніхто не насмілиться
+venture through	пройти
+such a threatening	крізь таке загрозливе
+environment!	середовище!
+I'm scared of this place.	Я боюся цього місця.
+But I'm not going to ask	Але я не проситиму
+my brother for help	брата про допомогу
+He hates me.	Він мене ненавидить.
+If a Nepenthes	Якщо Nepenthes
+approaches me	підійде до мене
+with a smile and	з усмішкою і
+speaks to me kindly...	лагідно заговорить...
+*Sigh* I sound crazy, don't I?	*Зітхає* Звучить божевільно, правда?
+...This is why I didn't want	...Ось чому я не хотів
+to leave my lab...	покидати свою лабораторію...
+Show loot from Nepentheses.	Показати здобич із Nepenthes.
+Scold him.	Насварити його.
+Hey, take a look here...	Гей, поглянь сюди...
+These Nepentheses aren't	Ці Nepenthes не
+any more brutal or grotesque	жорстокіші й не потворніші
+than the ones back home.	за тих, що вдома.
+...What's this?	...Що це?
+Isn't this from	Хіба це не
+the Nepentheses?	з Nepenthes?
+I took care of them.	Я з ними впорався.
+It was easy, haha!	Це було легко, ха-ха!
+I can't believe you really	Не віриться, що ти справді
+took care of them! Tell me,	з ними впорався! Скажи,
+who are you really?	хто ти насправді?
+Are you a soldier?	Ти солдат?
+Captain? Or agent?	Капітан? Чи агент?
+No, I'm just a wandering	Ні, я просто мандрівний
+adventurer. I've come here	шукач пригод. Я прийшов сюди
+to challenge this new place	кинути виклик цьому новому місцю
+and to help people out~	й допомагати людям~
+I've heard about adventurers	Я чув про шукачів пригод,
+that have made positive	які добре вплинули
+impacts on Rune Midgard.	на Rune Midgard.
+You're one of them, huh?	Ти один із них, так?
+...That's great!	...Чудово!
+I think I've finally found	Здається, я нарешті знайшов
+a silver lining. God has	промінь надії. Бог
+sent me a savior.	послав мені рятівника.
+And I think that's you!	І, гадаю, це ти!
+Please, don't say you	Будь ласка, не кажи, що ти
+don't want to help me.	не хочеш мені допомагати.
+Can't you see that.	Хіба ти не бачиш,
+I'm shivering in fear?	що я тремчу від страху?
+Please help me. Will you?	Будь ласка, допоможи мені. Допоможеш?
+As I told you earlier,	Як я вже казав,
+I have an elder twin	у мене є старший брат-близнюк,
+brother, Terris Block...	Терріс Блок...
+He's a botanist. He's	Він ботанік. Він
+extremely strong and	надзвичайно сильний і
+extroverted, unlike me.	товариський, на відміну від мене.
+I think he hates me because	Гадаю, він ненавидить мене, бо
+I represent weakness, and	я — слабкість, а
+he is the complete opposite.	він — повна протилежність.
+...Oh, that's not what I wanted	...Ой, я не це хотів
+to say. I wanted to show my	сказати. Я хотів показати
+discovery regarding the	братові своє відкриття
+Nepentheses to my brother.	про Nepenthes.
+I need a Nepenthes specimen,	Мені потрібен зразок Nepenthes,
+but I don't have the tools to	але в мене немає інструментів,
+make one, my luggage is still	щоб його зробити, мій багаж ще
+on transfer. And it's not like	в дорозі. Та й не скажу, що
+I've packed enough tools, so...	я взяв досить інструментів, тож...
+To make my specimen tools,	Щоб зробити інструменти для зразка,
+I need ^3131FF1 Empty Bottle,	мені потрібно ^3131FF1 Empty Bottle,
+5 Holy Waters, and	5 Holy Water і
+30 Sticky Mucus^000000.	30 Sticky Mucus^000000.
+You know what I'm.	Ти ж розумієш,
+asking here, don't you?	про що я прошу, так?
+Help me, help me, please.	Допоможи мені, допоможи, будь ласка.
+You call yourself a monster	Ти звеш себе вченим-
+scholar, and yet you're afraid	монстрологом, а сам боїшся
+of practicing your expertise.	застосувати свої знання.
+You're nothing but a coward.	Ти просто боягуз.
+I can take your criticism,	Твою критику я стерплю,
+but I can't hide my true feelings.	але справжніх почуттів не сховаю.
+Come on, you're a respected	Ну ж бо, ти шанований
+monster scholar. You'll find	учений-монстролог. Ти побачиш,
+that the monsters in this world	що монстри цього світу
+aren't that different from the	не так уже й відрізняються від
+ones in Midgard. Why don't	мідгардських. Чому б тобі
+you see for yourself?	не переконатися самому?
+- Rumis didn't seem -	- Здається, Руміса -
+- to be convinced. -	- це не переконало. -
+- He shook his head in refusal. -	- Він похитав головою, відмовляючись. -
+you've brought the materials.	ти приніс матеріали.
+While you were collecting the	Поки ти збирав
+materials, I've sent out soldiers	матеріали, я послав солдатів
+to catch a few Nepentheses.	спіймати кілька Nepenthes.
+Nepenthes looks extremely	Nepenthes дуже схожий
+similar to Mandragora on	на Mandragora з
+the Midgard Continent.	континенту Мідгард.
+Both of them must share the	Певно, у них спільний
+same ancestor, but apparently	предок, але, схоже,
+Nepenthes has evolved to	Nepenthes еволюціонував
+become stronger and more	і став сильнішим та
+aggressive due to this	агресивнішим через це
+barren environment.	суворе середовище.
+I wonder how the ancestors	Цікаво, як предки
+were scattered over	розсіялися по
+two different worlds...	двох різних світах...
+Maybe they went through	Може, вони пройшли крізь
+the World Tree Yggdrasil?	Світове дерево Yggdrasil?
+Maybe it came along with	Може, він прийшов разом
+other creatures such as	з іншими створіннями, як-от
+Satan Morroc and traversed	Satan Morroc, і подолав
+through time and space.	час і простір.
+The characteristics of this species are...	Особливості цього виду...
+Oh, where are my manners?	Ой, де мої манери?
+I'm sorry if I bored you by	Вибач, якщо втомив тебе
+talking academic nonsense...	своєю науковою балаканиною...
+Let's talk about something	Поговорімо про щось
+else, shall we?	інше, гаразд?
+Do you think...	Як гадаєш...
+My brother will be happy to	Мій брат зрадіє,
+see this Nepenthes specimen?	побачивши цей зразок Nepenthes?
+You know, Nepenthes is a	Знаєш, Nepenthes —
+plant monster, and that's	монстр-рослина, а це
+my brother's specialty.	спеціальність мого брата.
+Please deliver this specimen to Terris Block	Будь ласка, доправ цей зразок Террісу Блоку
+He's near the expedition camp.	Він біля табору експедиції.
+No, you won't have to sit through my brother's reaction... If it's bad.	Ні, тобі не доведеться вислуховувати реакцію брата... Якщо вона погана.
+- You have received a-	- Ти отримав-
+- Nepenthes Specimen -	- Nepenthes Specimen -
+- from Rumis Block. -	- від Руміса Блока. -
+I need ^3131FF1 Empty Bottle, 5 Holy Waters, and 30 Sticky Mucus^000000.	Мені потрібно ^3131FF1 Empty Bottle, 5 Holy Water і 30 Sticky Mucus^000000.
+You know what I'm asking here, don't you? Thank you in advance.	Ти ж розумієш, про що я прошу, так? Наперед дякую.
+Did you deliver the Nepenthes Specimen to my brother Terris?	Ти доправив Nepenthes Specimen моєму братові Террісу?
+He's at the east of the camp.	Він на схід від табору.
+...Welcome back.	...З поверненням.
+Oh, you don't have to tell me what my brother said,	О, можеш не казати, що сказав мій брат,
+because someone from his side already came by. His report really impressed management, huh?	бо хтось із його боку вже заходив. Його звіт справді вразив керівництво, еге ж?
