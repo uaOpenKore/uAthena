@@ -118557,3 +118557,303 @@ takes up a lot of my time.	отнимает много моего времени.
 I could always use help getting rid of sea anemones.	Мне всегда пригодится помощь с актиниями.
 Hello. Are you new to this place? You should be ^FF0000at least Level 99 (job 70)^000000 to stay here comfortably?	Привет. Ты здесь новенький? Чтобы здесь комфортно жилось, тебе стоит иметь ^FF0000как минимум уровень 99 (job 70)^000000?
 Wait, what is my husband feeding that dog? Honey! That was our dinner!	Погоди, чем мой муж кормит ту собаку? Дорогой! Это же был наш ужин!
+S-sweetheart, you shouldn't be outside when it's so windy. Let's go in.	Д-дорогой, не стоит быть на улице, когда такой ветер. Пойдём внутрь.
+Grr, I can't believe you! You're getting only half your dinner tonight!	Гр-р, просто не верится! Сегодня получишь только половину ужина!
+He's an angel when he's in sleep, but... sigh... I already have a headache, just thinking about what he might do when he wakes up ^FF0000after 4:00 a.m.^000000	Во сне он ангел, но... эх... У меня уже голова болит, стоит подумать, что он выкинет, когда проснётся ^FF0000после 4:00 утра^000000
+Adventurer, thank you for coming back. We've checked all the holes Spotty dug inside the village, but we couldn't find what we were looking for. He must have taken it to the wasteland.	Искатель приключений, спасибо, что вернулись. Мы проверили все ямы, что Spotty выкопал в деревне, но не нашли того, что искали. Наверное, он унёс это на пустошь.
+As I told you before, we've got something for you this time: ^0000CD1 Rock Ridge Coin^000000. Say, could you help us?	Как я уже говорила, в этот раз у нас для вас кое-что есть: ^0000CD1 Rock Ridge Coin^000000. Ну как, поможете нам?
+We have no one else to turn to. Please come back if you change your mind.	Нам больше не к кому обратиться. Пожалуйста, возвращайтесь, если передумаете.
+Go outside the village and talk to my husband. He'll tell you where it might be.	Выйдите за деревню и поговорите с моим мужем. Он скажет, где это может быть.
+Spotty would be a perfect dog if he doesn't take things out of the house. Sigh...	Spotty был бы идеальным псом, если бы не выносил вещи из дома. Эх...
+Adventurer, we've found the ring!	Искатель приключений, мы нашли кольцо!
+After all the time we spent searching the village, we've found it inside his house.	После стольких поисков по деревне мы нашли его в его будке.
+By the way, what's that shining thing in your hand?	Кстати, что это блестит у вас в руке?
+Oh, you want to ^FF0000lighten your bag^000000 first before showing it to me. Sure!	О, вы хотите сначала ^FF0000облегчить сумку^000000, а потом показать мне. Конечно!
+Show what's in your hand.	Показать, что в руке.
+This is a Rock Ridge Coin. You can use it like money inside the village. I wasn't comfortable letting you help us for free. I'm glad you can at least have this.	Это Rock Ridge Coin. В деревне ей можно расплачиваться, как деньгами. Мне было неловко, что вы помогаете нам даром. Рада, что хоть это могу вам дать.
+That Rock Ridge Coin is yours. Thank you for helping us.	Эта Rock Ridge Coin ваша. Спасибо, что помогли нам.
+And, mm... Do you mind helping us again tomorrow? Spotty keeps taking things from the house to the wasteland, and we need them back.	И, мм... Не против помочь нам снова завтра? Spotty постоянно выносит вещи из дома на пустошь, и нам нужно их вернуть.
+Spotty tired itself out and fell asleep. Could you come back tomorrow after 4:00 a.m.? We'll have something to give you next time.	Spotty устал и уснул. Можете вернуться завтра после 4:00 утра? В следующий раз у нас будет что вам дать.
+Did you find what we asked? I can't see it because you're carrying too much stuff with you. Could you ^FF0000lighten your bag^000000 first?	Вы нашли то, что мы просили? Я не вижу, потому что вы несёте слишком много вещей. Можете сначала ^FF0000облегчить сумку^000000?
+You've found it! Thank you so much. We've been trying to correct Spotty's behavior, and it's difficult.	Вы нашли! Огромное спасибо. Мы пытаемся исправить поведение Spotty, но это трудно.
+Here's the Rock Ridge Coin we promised. Thank you for searching the wasteland for us.	Вот обещанная Rock Ridge Coin. Спасибо, что обыскали для нас пустошь.
+Could you come back again? If you're not busy, you're welcome anytime after 4:00 a.m each day.	Можете прийти снова? Если не заняты, рады видеть вас когда угодно каждый день после 4:00 утра.
+How many times do I have to tell you to keep your dog away from our things? Do you really want me to send it away on a ship?	Сколько раз тебе говорить держать своего пса подальше от наших вещей? Ты правда хочешь, чтобы я отправила его кораблём прочь?
+Why? What did he do this time?	Почему? Что он на этот раз натворил?
+I can't live like this anymore! Guess what Spotty stole this time? My ring!	Я так больше не могу! Угадай, что Spotty украл на этот раз? Моё кольцо!
+Check what's going on.	Проверить, что происходит.
+HONEY! Are you even listening to me?!	ДОРОГОЙ! Ты вообще меня слушаешь?!
+My mom gave me that ring before I left for this foreign land. I was keeping it for a rainy day, and that mongrel stole it from me!	Мама дала мне это кольцо, прежде чем я уехала в эту чужую страну. Я берегла его на чёрный день, а эта дворняга его украла!
+You mean the gold ring you love? Uh-oh, Spotty is in big trouble.	Ты про то золотое кольцо, которое так любишь? Ой-ой, Spotty влип.
+I tried to be understanding when it took our shoes and laundry and buried them in the ground, but no, not my ring!	Я старалась быть терпеливой, когда он таскал нашу обувь и бельё и закапывал в землю, но нет, только не моё кольцо!
+Sweetheart, please calm down. Is it possible you left it where he could reach it?	Дорогая, пожалуйста, успокойся. Может, ты оставила его там, где он мог достать?
+Are you kidding me? I never take it off except when I do the dishes or laundry,	Ты что, издеваешься? Я никогда его не снимаю, разве что когда мою посуду или стираю,
+and even then I keep it in my pocket. I dropped it just this once, and that mongrel got ahold of it!	и даже тогда держу в кармане. Я уронила его всего раз, и эта дворняга его схватила!
+It's been two months since you quit your job, and instead of helping around the house, you've been spoiling that dog. You're responsible for its misbehavior!	Уже два месяца, как ты бросил работу, и вместо того чтобы помогать по дому, ты балуешь этого пса. Ты отвечаешь за его выходки!
+I saw it run to the wasteland. Go find my ring. You'd better not come back home without it!	Я видела, как он побежал на пустошь. Иди найди моё кольцо. И лучше не возвращайся домой без него!
+What? I'm a miner, not a fighter? I can't go out there! You know I couldn't stay out there long enough to find my hat when it flew away in that direction.	Что? Я шахтёр, а не боец! Я не могу туда идти! Ты же знаешь, я не смог пробыть там достаточно долго, чтобы найти свою шляпу, когда её туда сдуло.
+I don't know, and I don't care!	Не знаю и знать не хочу!
+Join the conversation.	Вмешаться в разговор.
+- That's none of my business. I'm just going to pass. -	- Это не моё дело. Просто пройду мимо. -
+Wah! Geez, who are you?	Ой! Ну и ну, кто вы?
+Ah, you're the adventurer who just arrived in these parts. Hah hah, don't be so surprised. I know because	А, вы тот искатель приключений, что только что прибыл в эти края. Ха-ха, не удивляйтесь так. Я знаю, потому что
+you sit by the dock all day, playing with the dog. Of course, I know everyone who comes and goes.	я целыми днями сижу у пристани, играя с псом. Конечно, я знаю всех, кто приходит и уходит.
+*Clenches his teeth* Sweetheart, let's not start it right now.	*Стискивает зубы* Дорогая, давай не будем начинать сейчас.
+Anyway, what can we do for you?	Как бы там ни было, чем можем вам помочь?
+Say you want to help them find the ring.	Сказать, что хочешь помочь найти кольцо.
+Say hello.	Поздороваться.
+Why, hello to you, too.	И вам привет.
+You're silly.	Вы забавный.
+Huh? You want to help us. Thank you, but no, thanks. We can't pay you.	А? Вы хотите нам помочь. Спасибо, но нет. Нам нечем вам заплатить.
+And I know for a fact that no one offers help for free anymore.	И я точно знаю, что даром никто уже не помогает.
+Wait, honey. You should think again. You and I are too afraid of the Buffalo Bandits to go out to the wasteland.	Погоди, дорогой. Подумай ещё раз. Мы с тобой слишком боимся Buffalo Bandits, чтобы идти на пустошь.
+We have no one else to turn to, and I can't think of a better way than this. Let's take a chance on this adventurer.	Нам больше не к кому обратиться, и лучшего способа я не вижу. Рискнём с этим искателем приключений.
+You're right, but... Sigh...	Ты права, но... Эх...
+Mm, Adventurer, let me take back what I just said. Please help us.	Мм, искатель приключений, беру свои слова назад. Пожалуйста, помогите нам.
+Spotty digs holes and buries things in them every day. If you find holes in the wasteland, please look inside them.	Spotty каждый день копает ямы и закапывает в них вещи. Если найдёте ямы на пустоши, пожалуйста, загляните в них.
+My husband and I will look around the village, just in case. If you find something, please come back here.	Мы с мужем на всякий случай поищем в деревне. Если что-то найдёте, пожалуйста, возвращайтесь сюда.
+I picked up Spotty in the wasteland. Maybe that's why he loves spending time there so much. But he never ventures so far out that he can't make it home before it's mealtime. At least, not yet.	Я подобрал Spotty на пустоши. Может, поэтому он так любит там гулять. Но никогда не забегает так далеко, чтобы не успеть домой к еде. По крайней мере пока.
+Go out to the wasteland, and you'll see the marks that I've left on your map. You don't have to search any places beyond them.	Выйдите на пустошь — и увидите отметки, которые я поставил вам на карте. Дальше них искать не нужно.
+Honey, you should at least follow the adventurer to the gates, so you could tell him where to look.	Дорогой, ты хоть проводи искателя приключений до ворот, чтобы подсказать, где искать.
+S-should I? Uh, mm... Okay.	М-мне? Э-э, мм... Ладно.
+- He's asleep, covered in dirt as if he rolled around in it. I shouldn't wake him up. -	- Он спит, весь в земле, будто в ней катался. Не стоит его будить. -
+- He's shedding a lot of hair. He must be leaving white hair all over the place wherever he goes. -	- Он сильно линяет. Наверное, везде, где ходит, оставляет белую шерсть. -
+Spotty, do you want a treat? Hmm?	Spotty, хочешь вкусняшку? Хм?
+My wife and I decided to check the village separately, but I'm not sure if we'd be done before you're back.	Мы с женой решили обыскать деревню по отдельности, но не уверен, успеем ли до вашего возвращения.
+Adventurer, thank you for checking that dangerous area for my wife's gold ring.	Искатель приключений, спасибо, что обыскали то опасное место ради золотого кольца моей жены.
+I believe the universe has brought you to us as an act of Providence. Do you mind if I ask you one more favor?	Верю, что вас нам послало само Провидение. Можно попросить вас ещё об одной услуге?
+Listen to what he has to say.	Выслушать его.
+I can really repay you this time. Please let me know if you change your mind.	В этот раз я правда могу вас отблагодарить. Пожалуйста, скажите, если передумаете.
+We keep a rifle in the house for self-defense purposes, and the other day I noticed Spotty trembled like a leaf when he saw it.	Мы держим дома ружьё для самозащиты, и на днях я заметил, что Spotty, увидев его, дрожал как осиновый лист.
+I'm glad I was too scared to have it loaded. Spotty wouldn't have come back home if he smelled gunpowder.	Хорошо, что я слишком боялся его заряжать. Spotty не вернулся бы домой, если бы почуял запах пороха.
+I think someone fired a gun near Spotty, but it didn't happen inside the village. We would've heard if it did.	Думаю, кто-то выстрелил рядом со Spotty, но не в деревне. Мы бы услышали.
+I think it happened in the wasteland and that one of the Buffalo Bandits fired at our dog. Could you avenge Spotty on my behalf?	Думаю, это случилось на пустоши, и в нашего пса стрелял кто-то из Buffalo Bandits. Можете отомстить за Spotty вместо меня?
+Since you brought back my wife's gold ring, I've been taking odd jobs to supplement our income. We can afford to repay you now.	С тех пор как вы вернули золотое кольцо моей жены, я берусь за подработки, чтобы пополнить наш доход. Теперь мы можем вас отблагодарить.
+You're not afraid of the bandits, are you?	Вы же не боитесь бандитов?
+Okay, I understand if you can't help us.	Ладно, понимаю, если не можете помочь.
+Since there's no way of knowing exactly who scared Spotty, I'd like you to hunt 3 bandits of each kind: yellow, black, and white mane.	Раз точно не узнать, кто напугал Spotty, я хотел бы, чтобы вы поохотились на 3 бандитов каждого вида: с жёлтой, чёрной и белой гривой.
+Spotty, are you alright? Don't be scared. Daddy's with you.	Spotty, ты в порядке? Не бойся. Папа с тобой.
+Those evil bandits, how could they shoot their guns near puppies?	Эти злые бандиты, как они могут стрелять рядом со щенками?
+Ah, Adventurer. Did you hunt ^FF00003 bandits of each kind: yellow, black, and white mane^000000?	А, искатель приключений. Вы поохотились на ^FF0000по 3 бандита каждого вида: с жёлтой, чёрной и белой гривой^000000?
+Ah, you must have forgotten about your payment. Please go ^FF0000make some room in your bag^000000 for it.	А, вы, наверное, забыли про плату. Пожалуйста, ^FF0000освободите место в сумке^000000 для неё.
+Did you take care of all the darned Buffalo Bandits?	Вы разобрались со всеми проклятыми Buffalo Bandits?
+But there are so many of them that this wouldn't even leave a dent on them. I want to take it further.	Но их так много, что это им даже не навредит. Я хочу пойти дальше.
+We should do this just once a day. They would know something is amiss if we get rid of too many of them at once. Please come back tomorrow after 4:00 a.m.	Будем делать это только раз в день. Они что-то заподозрят, если избавляться от слишком многих сразу. Пожалуйста, приходите завтра после 4:00 утра.
+Oh, right?here's your payment I promised. Thank you.	О, точно — вот обещанная плата. Спасибо.
+Honey! Did Spotty take my watch?	Дорогой! Spotty не брал мои часы?
+Let me see what time it is... It's not past ^FF00004:00 a.m.^000000 yet. Could you come back later?	Сейчас гляну, который час... Ещё не прошло ^FF00004:00 утра^000000. Можете прийти позже?
+Adventurer, I've been waiting for you! You came to avenge Spotty on the Buffalo Bandits, right?	Искатель приключений, я вас ждал! Вы пришли отомстить Buffalo Bandits за Spotty, да?
+As usual, please hunt ^FF00003 bandits of each kind: yellow, black, and white mane^000000.	Как обычно, пожалуйста, поохотьтесь на ^FF0000по 3 бандита каждого вида: с жёлтой, чёрной и белой гривой^000000.
+Oh, poor Spotty. You're itching from losing so much hair. Do you want your daddy to brush you?	Ох, бедный Spotty. У тебя чешется, потому что так линяешь. Хочешь, папа тебя вычешет?
+Follow this road east to get to the inn, the sheriff's office, shops, and the plaza.	Идите по этой дороге на восток — и попадёте к постоялому двору, офису шерифа, магазинам и площади.
+This road also goes outside the village, to the Kiwawa Desert.	Эта дорога также ведёт за деревню, в Kiwawa Desert.
+The Kafra services are available inside the Rock Ridge Plaza.	Услуги Kafra доступны на площади Rock Ridge.
+The sheriff's office and shop buildings are west of this plaza. The inn and the port are farther west.	Офис шерифа и магазины к западу от этой площади. Постоялый двор и порт ещё дальше на запад.
+No problem. I don't mind staying here for a little longer.	Без проблем. Я не против побыть здесь ещё немного.
+In fact, my company would like that too.	Собственно, моя компания тоже была бы не против.
+Then let's go!	Тогда вперёд!
+Mm, mm! Agave juice is the best thing I've tasted in Rock Ridge.	Мм, мм! Сок агавы — лучшее, что я пробовал в Rock Ridge.
+I've heard it's a traditional drink of the Cacti. When I drink it, it feels as if it washes away all the dust clogging up my throat.	Говорят, это традиционный напиток Cacti. Когда пью, будто смывает всю пыль, забившую горло.
+Err, wait. It's not real agave juice. It says agave-flavored juice.	Э-э, погоди. Это не настоящий сок агавы. Здесь написано: сок со вкусом агавы.
+Ack, does it even have agave in it?	Тьфу, там вообще есть агава?
+[Zebedee]	[Zebedee]
+Welcome to Rock Ridge!	Добро пожаловать в Rock Ridge!
+I hope you'll find your opportunity in this land of dreams.	Надеюсь, вы найдёте свой шанс в этой земле мечты.
+[Irene]	[Irene]
+Welcome to Rock Ridge, adventurer!	Добро пожаловать в Rock Ridge, искатель приключений!
+I hope you'll enjoy exploring this wonderful place.	Надеюсь, вам понравится исследовать это чудесное место.
+I'm waiting for my sister. She's supposed to be on the next ship.	Я жду сестру. Она должна прибыть следующим кораблём.
+I came here first and invited her over here.	Я приехала сюда первой и пригласила её.
+She was worried sick when I decided to leave for this continent a year ago.	Она страшно волновалась, когда год назад я решила уехать на этот континент.
+She'll be happy to see me doing well.	Она обрадуется, увидев, что у меня всё хорошо.
+The land of opportunity, that's Rock Ridge.	Земля возможностей — вот что такое Rock Ridge.
+My gramps is the best Cactus I know!	Мой дедушка — лучший Cactus, которого я знаю!
+Sometimes he says things that I can't understand, but it's okay.	Иногда он говорит вещи, которых я не понимаю, но ничего.
+I hope I can understand him better when I grow as tall as he.	Надеюсь, когда вырасту такой высокий, как он, пойму его лучше.
+I want to grow up quickly, so I could ask him to tell me the things he told me again.	Хочу быстрее вырасти, чтобы попросить его снова рассказать то, что он говорил.
+Some Cacti don't like the pioneers, but, Leaf, remember they're also children of Mother Nature.	Некоторые Cacti не любят первопроходцев, но, Leaf, помни, что они тоже дети Матушки-Природы.
+Children? Are they as cute as Leaf?	Дети? Они такие же милые, как Leaf?
+Of course. Everyone even this old man is a child in the eyes of Mother Nature.	Конечно. Все, даже этот старик, — дети в глазах Матушки-Природы.
+Hah hah hah! That doesn't make sense. You're tall and have a mustache. Babies don't have mustaches.	Ха-ха-ха! Это бессмыслица. Ты высокий и с усами. У младенцев усов нет.
+I'm saying you should be nice to them like you are to your friends.	Я говорю, что ты должен быть с ними добрым, как с друзьями.
+Do you understand me, Leaf?	Понимаешь меня, Leaf?
+Yes. Leaf is a good Cactus and he loves his gramps.	Да. Leaf — хороший Cactus, и он любит дедушку.
+Have you just arrived? So have I, two days ago. The wind sounds different here. I love it!	Вы только что прибыли? Я тоже, два дня назад. Ветер здесь звучит иначе. Обожаю!
+All the buildings smell like fresh paint, and I hear the sound of hammering everywhere I go. This village is alive!	Все дома пахнут свежей краской, и куда ни пойди — слышен стук молотков. Эта деревня живёт!
+Just standing here makes me so happy that I can't stop laughing. Hah hah hah!	Просто стою здесь — и так счастлива, что не могу перестать смеяться. Ха-ха-ха!
+My dad works at the train station.	Мой папа работает на железнодорожной станции.
+It's east? mm, wait. West is the left hand side, and...	Это на востоке? Мм, погоди. Запад — слева, а...
+Just look at your map and go straight up. You'll be at the train station.	Просто посмотри на карту и иди прямо вверх. Придёшь к станции.
+My father is so strong, he can carry many boxes at once!	Мой папа такой сильный, он может нести много ящиков за раз!
+*Hiccups* I can drink beer all day long!	*Икает* Я могу пить пиво целый день!
+Let's make money and - hee hee! - eat something delicious!	Заработаем денег и — хи-хи! — съедим чего-нибудь вкусного!
+I want more chicken, nya! And chicken is really easy on my stomach.	Хочу ещё курицы, мяу! А курица очень лёгкая для желудка.
+Cheers for our great village! Cheers!	За нашу чудесную деревню! Будем!
+For the pioneering spirit! Cheers!	За дух первопроходцев! Будем!
+*Hiccups* Cheers! Nya-nya!	*Икает* Будем! Мяу-мяу!
+Rock Ridge is a seaside village. In the beginning?well, even now it's battling with the sea.	Rock Ridge — приморская деревня. Сначала... да и до сих пор она борется с морем.
+Did you know there's one more level underneath this village? That was the original Rock Ridge, and it became uninhabitable because of seawater erosion and groundwater inundation.	Вы знали, что под этой деревней есть ещё один уровень? Это был изначальный Rock Ridge, и он стал непригоден для жизни из-за морской эрозии и затопления грунтовыми водами.
+Mayor Costell's solution was to bury the first level and build a new village on top of it. And now what used to be the first floor is the basement. The second floor is actually the first.	Мэр Costell решил засыпать первый уровень и построить новую деревню поверх него. И теперь бывший первый этаж — подвал. А второй на самом деле первый.
+We still have to pump out water on a daily basis to prevent flooding, but that's just a minor setback?we took one step back to move two steps forward. Rock Ridge will continue to grow.	Нам до сих пор приходится каждый день откачивать воду, чтобы не было затопления, но это мелочь — мы сделали шаг назад, чтобы шагнуть два вперёд. Rock Ridge и дальше будет расти.
+I'm tired of being surrounded by so much water! It's the reason we constantly have to repair the ground and buildings standing on it.	Мне надоело, что вокруг столько воды! Из-за неё нам постоянно приходится чинить землю и дома на ней.
+Did you know we had to bury what used to be the ground level of the village? That was a difficult decision to make, and it still didn't solve all our problems.	Вы знали, что нам пришлось засыпать бывший нижний уровень деревни? Это было тяжёлое решение, и оно всё равно не решило всех наших проблем.
+Most of the buildings were made of wood and prone to rotting. It took a lot of money and effort to fill them thoroughly, so our new ground level wouldn't sink in.	Большинство домов были деревянными и гнили. Понадобилось много денег и усилий, чтобы тщательно их засыпать и новый уровень не просел.
+And the filling work still hasn't been finished. Sigh, I don't know if that was even a good decision anymore.	А засыпку до сих пор не закончили. Эх, я уже и не знаю, было ли это хорошее решение.
+We are the great pioneers of Rock Ridge! Hey, ho!	Мы — великие первопроходцы Rock Ridge! Эй-хо!
+We dig mines, build houses! No seawater or sandstorms can stop us!	Копаем шахты, строим дома! Ни морская вода, ни песчаные бури нас не остановят!
+Nya! Nya-nya! Nya hah hah! Nya-nya!	Мяу! Мяу-мяу! Мяу-ха-ха! Мяу-мяу!
+Whoa, so pretty!	Ого, какая красота!
+It's five million Zeny. How much money is that?	Пять миллионов Zeny. Это сколько денег?
+Ah, that price is for adventurers only.	А, это цена только для искателей приключений.
+Pretty little ladies like you can have it at two hundred Zeny.	Хорошеньким маленьким барышням, как ты, — двести Zeny.
+I'm pretty and little, too.	Я тоже хорошенькая и маленькая.
+...You're either delusional	...Вы или бредите,
+or shameless.	или бесстыжие.
+You're shameless!	Вы бесстыжий!
+Souvenirs! I've got souvenirs!	Сувениры! У меня сувениры!
+Get souvenirs for your family, friends, teachers, and significant other!	Берите сувениры для семьи, друзей, учителей и любимых!
+Ah, adventurer. Would you like to buy some souvenirs?	А, искатель приключений. Не желаете купить сувениров?
+I'll give you a special discount. This feather accessory here is just two million Zeny. This handkerchief here is - oh, wow! - just five million!	Дам особую скидку. Это украшение из перьев — всего два миллиона Zeny. А этот платочек — ого! — всего пять миллионов!
+How exorbitant!	Какая грабительская цена!
+I assume you came all the way here from the mainland for a reason.	Полагаю, вы прибыли сюда аж с материка не просто так.
+When you're done with it and not sure what else to do, well...	Когда закончите со своим делом и не будете знать, что делать дальше, ну...
+I recommend you follow the central road to the eastern gate of the village and move a little bit farther south.	Советую пройти по центральной дороге к восточным воротам деревни и чуть дальше на юг.
+It's in the 3 o'clock direction when you open the map.	Это на 3 часа, если открыть карту.
+There, you can meet people who offer jobs and meals.	Там можно встретить тех, кто предлагает работу и еду.
+And, of course, they're surrounded by others who want the jobs and meals.	И, конечно, вокруг них те, кто хочет работы и еды.
+I'm not going back home until I become a millionaire!	Я не вернусь домой, пока не стану миллионером!
+I was so excited to come here that I got aboard the ship in full mining gear!	Я так радовался, что еду сюда, что сел на корабль в полном шахтёрском снаряжении!
+There's a nice-looking rock! Alley-oop!	Вот хороший камень! Опа!
+Come out, gold, silver, diamonds! You can't hide from Delbert!	Выходите, золото, серебро, алмазы! От Delbert не спрячетесь!
+Hey, are you crazy?!	Эй, ты что, с ума сошёл?!
+That's not a mineral vein, it's a decorative rock! Get that pickax away from it, now!	Это не рудная жила, это декоративный камень! Немедленно убери от него кирку!
+Ah, are you an adventurer? Please, help me stop that madman!	А, вы искатель приключений? Пожалуйста, помогите остановить этого сумасшедшего!
+He got off a ship from the mainland in that heavy mining gear, and then one look at that rock, he turned into a pickax-swinging maniac.	Он сошёл с корабля с материка в этом тяжёлом шахтёрском снаряжении, а едва взглянул на тот камень — превратился в одержимого с киркой.
+It's not a mineral vein but a decorative rock that we villagers moved together. I told him that, but he doesn't care!	Это не рудная жила, а декоративный камень, который мы, жители, вместе перенесли. Я ему это сказал, но ему всё равно!
+He's in full mining gear, but he can't tell a normal rock from a mineral vein. How stupid is that?	Он в полном шахтёрском снаряжении, а не отличает обычный камень от рудной жилы. Разве не глупость?
+Our village is protected by its own group of vigilantes.	Нашу деревню защищает собственная дружина самообороны.
+They keep guard over it under Sheriff Warp's command.	Они охраняют её под командованием шерифа Warp.
+Our biggest threat is undoubtedly the Buffalo Bandits, but we also have problems with some wild animals.	Самая большая угроза для нас, несомненно, Buffalo Bandits, но есть проблемы и с дикими зверями.
+And under the village, there's?*Shudder* let's not go there.	А под деревней есть... *Вздрагивает* не будем об этом.
+Welcome to the city of freedom, Rock Ridge. Odin is with you wherever you go!	Добро пожаловать в город свободы, Rock Ridge. Odin с вами, куда бы вы ни шли!
+Come to us if you want to hear the god's words.	Приходите к нам, если хотите услышать слово бога.
+We don't need a chapel. Odin doesn't come to buildings, he comes to our hearts.	Нам не нужна часовня. Odin приходит не в здания, а в наши сердца.
+Let's pray to him and show him our gratitude.	Помолимся ему и выразим благодарность.
+Sister Loretta, my legs hurt. *Whine*	Сестра Loretta, у меня болят ноги. *Хнычет*
+He may not come to buildings, but I want to go sit in one.	Может, он и не приходит в здания, но я хочу пойти посидеть в каком-нибудь.
+Ah, that's it, Brother Maurice!	Ах, хватит, брат Maurice!
+...Sigh. When the last ship of the day enters the dock, I'll buy you lemonade, limeade, whatever you want.	...Эх. Когда последний на сегодня корабль зайдёт в порт, я куплю тебе лимонада, лаймада, чего захочешь.
+So for now, act like the god's servant that you are.	А пока что веди себя как слуга божий, каким ты и являешься.
+Lemonade! I mean, the god is with you!	Лимонад! То есть бог с вами!
+I agree that our heart is our chapel.	Согласен, что наше сердце — наша часовня.
+But a god can come to cozy bedrooms and a nice-smelling kitchen. We don't have to stand all day in windy ports.	Но бог может приходить и в уютные спальни и на кухню с приятным запахом. Нам не обязательно весь день стоять в продуваемом порту.
+If someone else hears you, they'd think you weren't fed or allowed to sleep for days	Если бы тебя кто-то услышал, подумал бы, что тебя несколько дней не кормили и не давали спать,
+when, in fact, you wake up later than the rest of us, every day.	хотя на самом деле ты каждый день просыпаешься позже всех нас.
+Wh-what can I do? The god visits me in my dreams.	Ч-что я могу поделать? Бог навещает меня во сне.
+I'm not trying to wake up late!	Я ведь не нарочно просыпаюсь поздно!
+As I get older, it's getting more difficult to stand outside all day, spreading his words.	С возрастом мне всё тяжелее целыми днями стоять на улице, неся его слово.
+But I'm as resolved to complete my mission as I was the first day I arrived here.	Но я так же полна решимости выполнить свою миссию, как в первый день, когда сюда прибыла.
+I'm not going to let my physical exhaustion get in the way.	Я не позволю физической усталости стать помехой.
+I'll use every ounce of energy in me to spread his teachings to the people of this new land!	Я до последней капли сил буду нести его учение людям этой новой земли!
+I feel happy just by looking at the train station. It's the symbol of our village, you know.	Я счастлив, просто глядя на железнодорожную станцию. Она ведь символ нашей деревни.
+The mine was pretty far from the village, so transporting ores was a big problem in the beginning.	Шахта была довольно далеко от деревни, так что сначала перевозка руды была большой проблемой.
+The actual development of Rock Ridge began after the train system was finally introduced.	Настоящее развитие Rock Ridge началось, когда наконец запустили железную дорогу.
+Okay, that also aggravated the problem with the Buffalo Bandits, but there's always a dark side to everything.	Ладно, это ещё и обострило проблему с Buffalo Bandits, но у всего есть тёмная сторона.
+But we the people of Rock Ridge are not here to give in, we're here to conquer!	Но мы, люди Rock Ridge, здесь не для того, чтобы сдаваться, а чтобы покорять!
+I pride myself in protecting cargo here.	Я горжусь тем, что охраняю здесь грузы.
+My job is to protect it against rain, wind, and of course thieves.	Моя работа — беречь их от дождя, ветра и, конечно, воров.
+Recently though... Hmpf, my pride has been crushed by those damnable Buffalo Bandits.	Но в последнее время... Хмф, мою гордость растоптали эти проклятые Buffalo Bandits.
+The train brings ores from the mine, and brings supplies for the miners from this dock.	Поезд привозит руду с шахты, а с этого причала везёт припасы для шахтёров.
+That's why this place is always busy. A delay here causes a delay everywhere else in Rock Ridge.	Поэтому здесь всегда людно. Задержка здесь — задержка везде в Rock Ridge.
+Stop whining like wimps. Be proud to be part of the team and work harder!	Хватит ныть, как слабаки. Гордитесь, что вы часть команды, и работайте усерднее!
+Ah, I can't move. I'm aching all over.	Ах, не могу пошевелиться. Всё тело болит.
+It doesn't matter whether or not the train comes often. We're always busy.	Неважно, часто ходит поезд или нет. Мы всегда заняты.
+Hmpf, you're not working hard enough. Tsk, tsk.	Хмф, ты работаешь недостаточно усердно. Ц-ц.
+You should be happy you have a job while many others don't!	Радуйся, что у тебя есть работа, когда у многих её нет!
+*Gasp* H-how long have you been standing there? O-of course, I'm happy to have a job!	*Ахает* Д-давно вы там стоите? К-конечно, я рад, что у меня есть работа!
+I-I love working at this loading dock. It's the best job I've ever had!	М-мне очень нравится работать на этом причале. Это лучшая работа в моей жизни!
+Now that there are more people in the village, there are fewer jobs available. I'm glad I have a job that pays enough to feed my family.	Теперь, когда в деревне больше людей, работы меньше. Я рад, что у меня есть работа, на которую я могу прокормить семью.
+Hah, hah! I can do this for my daughter!	Ха-ха! Ради дочки я смогу!
+I came here because I heard I could become rich quickly, nya.	Я приехал сюда, потому что слышал, что можно быстро разбогатеть, мяу.
+I got on a ship to Rock Ridge as soon as I got off the ship from Pa-sta.	Я сел на корабль в Rock Ridge, едва сошёл с корабля из Pa-sta.
+Now, I don't care about money anymore. I just want to rest. Nya...	Теперь мне уже не до денег. Я просто хочу отдохнуть. Мяу...
+I've been moving cargo every day since I came here, and my back is killing me. *Mewl*	С тех пор как приехал, я каждый день таскаю грузы, и спина меня убивает. *Мяучит*
+At this rate, I'd spend all the Zeny I've earned on paying hospital bills. *Mewl*	Такими темпами я потрачу все заработанные Zeny на больничные счета. *Мяучит*
+I want to go home. We're never going to make a lot of money here.	Хочу домой. Мы здесь никогда много не заработаем.
+No. We just have to stay strong until this is over. There'll be an opportunity for us afterward.	Нет. Нужно просто продержаться, пока это не закончится. Потом у нас появится шанс.
+But this is too much to handle. I don't think I can do this anymore.	Но это слишком. Кажется, я больше не могу.
+Come on, let's be patient for a little longer.	Ну же, потерпим ещё немного.
+Sigh... I miss my mom.	Эх... Я скучаю по маме.
+Why isn't there any metal here? Some must have dropped when the train was attacked.	Почему здесь нет металла? Что-то должно было выпасть, когда напали на поезд.
+If there was, someone else has to have found it by now.	Если и было, кто-то уже давно нашёл.
+Sigh, then there's nothing here we could sell. Where should we go now?	Эх, тогда здесь нечего продать. Куда нам теперь?
+Maybe we should go back to the mainland.	Может, вернуться на материк.
+What? No! I don't want to be a liar! We told our family we'd be back with loads of money.	Что? Нет! Я не хочу быть лжецом! Мы сказали семье, что вернёмся с кучей денег.
+There aren't many people in this restaurant.	В этом ресторане немного людей.
+Who would want to eat such terrible food?	Кто захочет есть такую ужасную еду?
+Oh, do you know where the best eatery in this place is?	О, знаешь, где здесь лучшая столовая?
+The sheriff's office. Those in the underground jail are fed three times a day, and the food is so great that some people actually commit a misdemeanor for it.	Офис шерифа. Тех, кто в подземной тюрьме, кормят трижды в день, и еда такая хорошая, что некоторые нарочно совершают мелкие правонарушения.
+Does that make sense to you? I don't believe there's prison food worth committing a crime for.	Тебе это кажется логичным? Не верю, что бывает тюремная еда, ради которой стоит нарушать закон.
+Why are they staring at us?	Чего они на нас уставились?
+They're begging.	Они попрошайничают.
+Ugh, their staring eyes are making me feel too uncomfortable to eat.	Тьфу, от их взглядов мне так неуютно, что не могу есть.
+Ga-a-ah.	Га-а-а.
+Why do you keep poking at me?	Чего ты всё время меня тычешь?
+...Oops.	...Ой.
+Forget you heard me.	Забудь, что ты меня слышал.
+Ga-a-a-ah.	Га-а-а-а.
+Ah, yes, this is the sheriff's office. Do you have to wait in line, you ask?	А, да, это офис шерифа. Нужно ли стоять в очереди, спрашиваете?
+Mm, you're an adventurer, right? Then just move past that door and go straight ahead.	Мм, вы же искатель приключений? Тогда просто проходите за ту дверь и идите прямо.
+You're here to help the Sheriff, right? We're here to ask him for help, so I understand you have to see him before the rest of us.	Вы пришли помочь шерифу, да? А мы пришли просить его о помощи, так что понимаю, что вам нужно к нему раньше нас.
+Never mind me. I completely understand. Aww, I've been standing on my feet for so long, I can barely move my legs!	Не обращайте на меня внимания. Я всё понимаю. Ох, я так долго стою, что еле ноги переставляю!
+The sheriff's office is understaffed. I've been waiting in line all day, and the line is as long as it was when I first arrived. I've been hearing strange noises from my basement, and I really need someone to come and check them.	В офисе шерифа не хватает людей. Я целый день стою в очереди, а она такая же длинная, как когда я пришёл. В моём подвале раздаются странные звуки, и мне очень нужно, чтобы кто-то пришёл проверить.
+Our sheriff doesn't have legal authority, but still his office is the only place that we could turn to for this kind of thing.	У нашего шерифа нет законных полномочий, но его офис — единственное место, куда можно обратиться с таким.
+I hope things in the village will settle soon, starting with this line.	Надеюсь, дела в деревне скоро наладятся, начиная с этой очереди.
+[Wilfred Sagan]	[Wilfred Sagan]
+The sheriff has been so busy dealing with the Buffalo Bandits that he doesn't have time for anything else. I've been here waiting for him for hours.	Шериф так занят Buffalo Bandits, что ни на что другое у него нет времени. Я жду его уже несколько часов.
+Many people in the village are jobless, and all available jobs are given to adventurers.	Много людей в деревне без работы, а всю доступную работу отдают искателям приключений.
+The only thing that thrives because of this influx of adventurers is the inn.	Единственное, что процветает из-за наплыва искателей приключений, — постоялый двор.
+Maybe I should've opened an inn myself.	Может, стоило самому открыть постоялый двор.
+Welcome to the Lazy Owl's Inn.	Добро пожаловать на постоялый двор Lazy Owl.
+Looking for a place to stay? You came to the right place!	Ищете, где остановиться? Вы пришли куда нужно!
+Would you like a room? It's 5,000 Zeny.	Желаете комнату? Это 5,000 Zeny.
+Save.	Сохраниться.
+Get a room at 5,000 Zeny.	Взять комнату за 5,000 Zeny.
+Saved. Please come again.	Сохранено. Приходите ещё.
+I'm sorry, but it's 5,000 Zeny to get a room.	Извините, но комната стоит 5,000 Zeny.
+If you don't have enough money, then I can't let you stay.	Если у вас недостаточно денег, я не могу вас поселить.
+Enjoy your stay at the Lazy Owl's.	Приятного отдыха в Lazy Owl.
+Boohoo! Where the hell is the sheriff's office? My money! Moneeeyyy!	У-у-у! Где этот проклятый офис шерифа? Мои деньги! Деньги-и-и!
+Everyone said Rock Ridge is the land of opportunity! Why didn't anyone tell me about the scary Buffalo Bandits?	Все говорили, что Rock Ridge — земля возможностей! Почему никто не сказал мне о страшных Buffalo Bandits?
+*Hiccups* They robbed me clean. I don't even have enough money left to have a glass of Kahluna Milk.	*Икает* Они обобрали меня до нитки. У меня не осталось даже на стакан Kahluna Milk.
+Grandpa said we shouldn't follow strangers, or they'd pluck all our thorns. What if he was telling me the truth?	Дедушка говорил, что нельзя ходить за незнакомцами, а то они выдернут все наши колючки. А вдруг он говорил правду?
+Boohoo! Grandma! Boohoo!	У-у-у! Бабушка! У-у-у!
+Don't worry. Your thorns are so sharp, no one would dare touch them.	Не волнуйся. Твои колючки такие острые, что никто не посмеет их тронуть.
+Do I still have the flower on my head?	У меня ещё есть цветок на голове?
+*Sniffle* Yes, it's as pretty as the last time I checked.	*Шмыгает* Да, он такой же красивый, как в прошлый раз.
+Then we're all right. Let's just keep moving, and we'll meet Grandma soon.	Тогда всё в порядке. Пойдём дальше, и скоро встретим бабушку.
+Let's check over there.	Проверим вон там.
+I can't lose all my thorns and have a smooth face. I'll be so ashamed that I'd want to bury myself in the ground.	Нельзя, чтобы я потерял все колючки и остался с гладким лицом. Мне будет так стыдно, что захочется закопаться в землю.
+This place is amazing. Look at these big wooden houses.	Это место удивительное. Посмотри на эти большие деревянные дома.
+There are trees growing on the sea, and they all look alike.	На море растут деревья, и все одинаковые.
+*Whine* Nahari, Grandma is not going to be happy with us.	*Хнычет* Nahari, бабушка не будет нами довольна.
+Let's go back before she gets worried.	Пойдём назад, пока она не заволновалась.
+But we don't even know where we are.	Но мы даже не знаем, где мы.
+Let's look around for a little longer. Look, there are a lot of strangers over there!	Поищем ещё немного. Смотри, вон там много незнакомцев!
+What if we can't go back home?	А если мы не сможем вернуться домой?
+Maybe we should explore beyond the mine, and go deep as far as we can.	Может, исследуем места за шахтой и зайдём как можно глубже.
+What if it's too dangerous? I said we should take a detour and go someplace else.	А если там слишком опасно? Я же говорил, что нужно пойти в обход и куда-нибудь ещё.
+Or we could become the pathfinders of an unknown world!	Или мы могли бы стать первопроходцами неизвестного мира!
+No. The east side is overrun with the Buffalo Bandits. We should wait until the situation with them is resolved.	Нет. Восточная сторона кишит Buffalo Bandits. Нужно подождать, пока с ними не разберутся.
+Those darn Buffalo Bandits!	Проклятые Buffalo Bandits!
+I've decided! I'm going to join the Vigilantes!	Я решил! Я вступаю в Vigilantes!
+Are you sure they'll let you in?	Ты уверен, что тебя примут?
+I don't know, but I'm tired of twiddling my thumbs. This can't be the end of our journey!	Не знаю, но мне надоело сидеть сложа руки. Это не может быть концом нашего путешествия!
+We haven't worked for days. Can you believe that?	Мы уже несколько дней не работаем. Представляешь?
+We can't work, and yet we're not allowed to leave. How unfair is that?	Работать нельзя, а уехать нам не позволяют. Разве это справедливо?
+If this doesn't get solved by tomorrow, then I'm leaving!	Если до завтра это не решится, я уезжаю!
+It seems we wouldn't be working today, just like yesterday and the day before.	Похоже, сегодня мы не будем работать, как вчера и позавчера.
+I'd hate to go back home empty-handed again.	Не хотелось бы снова возвращаться домой с пустыми руками.
+Maybe I should deal with the Buffalo Bandits myself.	Может, мне самому разобраться с Buffalo Bandits.
+When can we start working again?	Когда мы снова сможем работать?
+How long do we have to wait around?	Сколько нам ещё ждать?
