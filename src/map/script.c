@@ -4357,6 +4357,7 @@ BUILDIN_FUNC(enchant_set);
 BUILDIN_FUNC(getlang);
 BUILDIN_FUNC(langok);
 BUILDIN_FUNC(setlang);
+BUILDIN_FUNC(nolang);
 
 
 struct script_function buildin_func[] = {
@@ -4759,6 +4760,7 @@ struct script_function buildin_func[] = {
 	BUILDIN_DEF(getlang,""),
 	BUILDIN_DEF(langok,"i"),
 	BUILDIN_DEF(setlang,"i"),
+	BUILDIN_DEF(nolang,""),
 	BUILDIN_DEF2(progressbar,"progressbar_npc","*"),	// no cast-bar packet here either
 	{NULL,NULL,NULL},
 };
@@ -14580,6 +14582,14 @@ BUILDIN_FUNC(setlang)
 	pc_setaccountreg(sd, "#lang", l);
 	pc_setaccountreg(sd, "#gl_lang", l == LANG_UK);
 	pc_setaccountreg(sd, "#gl_ru", l == LANG_RU);
+	return 0;
+}
+/// nolang; -> the running NPC's dialog (mes, menus) reaches the attached player as written, never translated
+BUILDIN_FUNC(nolang)
+{
+	TBL_PC* sd = script_rid2sd(st);
+	if( sd )
+		sd->lang_off_npc = st->oid;
 	return 0;
 }
 BUILDIN_FUNC(clear) { return 0; }
