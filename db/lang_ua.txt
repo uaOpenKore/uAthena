@@ -45971,3 +45971,903 @@ You can't go around this place as you want. This is a restricted area.	Тут не мо
 ...Meeting Schedule, on the Xth day, from hh:mm to hh:mm...	...Розклад наради, X-го дня, з гг:хх до гг:хх...
 Location... Rune-Midgart's camp...	Місце... табір Rune-Midgart...
 Ha! I knew it. Rune-Midgart's camp again!	Ха! Я так і знав. Знову табір Rune-Midgart!
+Objectives... to report on the researching progress of tracking Satan Morroc and the Ash-Vacuum!	Мета... звіт про хід досліджень у пошуку Satan Morroc та Ash Vacuum!
+Having some time to get to know each other??? Haaaaa!	Час, щоб познайомитися ближче??? Ха-а-а-а!
+Well, thank you for entertaining me. You should tell Ryosen that.	Що ж, дякую, що розважив. Передай це Рьосену.
+Please sign the invitation.	Будь ласка, підпиши запрошення.
+Well, you should also tell him that I think he's very talented in settin up comedy. Hahaha.	Ну, і ще скажи йому, що, на мою думку, він дуже талановито ставить комедії. Ха-ха-ха.
+... Sign this thing???	... Підписати це???
+You mean this meeting's for real???	Тобто ця нарада справжня???
+I have never seen an official invitation to be this stupid-looking!	Ніколи не бачив такого безглуздого офіційного запрошення!
+- Hue got so furious and pressed the pen so hard that the ball point got pushed in. Then he threw the document after signing it. -	- Г'ю так розлютився й так сильно натиснув на ручку, що стрижень провалився. Потім, підписавши, він кинув документ. -
+Well, at least I respect that Ryosen hasn't forgotten the reporting order. So, you're off to Arunafeltz now?	Що ж, принаймні я поважаю те, що Рьосен не забув про порядок звітності. Отже, тепер ти до Arunafeltz?
+You'll experience some hard time talking to Hansenne... It'll be like testing your patience.	З Гансеном тобі буде нелегко говорити... Це буде як випробування терпіння.
+Come on, what's the hurry?	Ну ж бо, куди поспішати?
+Wait a few more minutes, I didn't finish reading it!	Почекай ще кілька хвилин, я не дочитав!
+I'm not sure if everyone from Arunafeltz is like him, but, it'll be like testing your patience to get Hansenne to read this thing.	Не знаю, чи всі з Arunafeltz такі, як він, але змусити Гансена прочитати це буде випробуванням терпіння.
+You can trust me on that one. Good luck.	Можеш мені повірити. Удачі.
+What is this stupid looking pile of documents?	Що це за безглузда купа документів?
+Is this the file Ryosen requested from Hansenne??? The one which is all ruined...?	Це та папка, яку Рьосен запитував у Гансена??? Та, що геть зіпсована...?
+Ha! Tsk,tsk! Is this some kind of joke?! Who'd manage the files like this? I'd never know!	Ха! Тц-тц! Це що, жарт?! Хто так веде справи? Не уявляю!
+Whew... I can't even stand looking at it! Oh just, give it to me!	Фух... Навіть дивитися на це не можу! Ох, давай сюди!
+Too bad I'm not in Schwartzvalt. I could use our document restoring machine back at home... Ugh! Now I gotta do everything manually.	Шкода, що я не в Schwartzvald. Я б скористався нашою машиною для відновлення документів удома... Ох! Тепер доведеться все робити вручну.
+Hmmm. It's completely soaked. I Should dry this thing first and iron these crumples. Then, I should restore the texts.	Гммм. Геть промоклий. Спершу треба його висушити й випрасувати зім'яття. Потім відновити текст.
+I need some materials. You gotta help me on this. I need ^0000ff1 Fan, 1 Old Frying Pan, 1 Flame Stone, 1 Chinese Ink^000000.	Мені потрібні матеріали. Ти маєш мені допомогти. Потрібно ^0000ff1 Fan, 1 Old Frying Pan, 1 Flame Stone, 1 Chinese Ink^000000.
+Hey, hey... don't look at me like that. I know you're not delighted to do these things but think about it, what about me? Why should I restore this garbage?	Гей, гей... не дивись на мене так. Знаю, тобі не в радість таке робити, але подумай, а мені як? Чому я маю відновлювати цей мотлох?
+Listen, sometimes, we've got to do things we don't like in order to get things accomplished.	Слухай, іноді, щоб чогось досягти, доводиться робити те, що не подобається.
+Just don't gorget that the file will be restored as fast as you prepare those things for me.	Тільки не забувай: папку буде відновлено так швидко, як швидко ти принесеш мені ці речі.
+I wonder if the preparation for the meeting's going ok.	Цікаво, чи добре йде підготовка до наради.
+I heard Ryosen say that the file he requested from Hansenne is all ruined. I hope I dont get involved in that trouble.	Я чув, як Рьосен казав, що папка, яку він запитував у Гансена, геть зіпсована. Сподіваюся, мене в цю халепу не втягнуть.
+Impressive. That was fast enough.	Вражає. Досить швидко.
+Give them to me.	Давай сюди.
+I have no time to waste.	Мені ніколи гаяти час.
+Could you please sit there and wait for me while I restore this file?	Можеш, будь ласка, посидіти там і почекати, поки я відновлю папку?
+There!	Ось!
+The binding was too loose, so I re-arranged and bound the file all over again. This is how the true official document should look like. I really think they should learn how to arrange files.	Палітурка була надто слабка, тож я впорядкував і переплів папку наново. Ось як має виглядати справжній офіційний документ. Справді вважаю, що їм варто навчитися впорядковувати папки.
+Please, deliver this file before it's too late. The meeting's gonna begin soon.	Будь ласка, доправ папку, поки не пізно. Нарада скоро почнеться.
+Hey, stop pushing me.	Гей, не підганяй мене.
+I have to be extra careful with this kind of work, ok? Can't you sit quietly over there? Take a nap or something.	З такою роботою треба бути особливо обережним, ясно? Можеш тихо посидіти там? Подрімай чи що.
+Well, finally... It's time for the meeting.	Що ж, нарешті... Час наради.
+Like it or not... I should go in.	Хоч-не-хоч... Треба йти.
+.....Ittt....Is... it still there... ?	.....Во...но... ще... там... ?
+- Looks like he's thinking about something... very seriously. -	- Схоже, він про щось... дуже серйозно думає. -
+I just decided I can't stay like this.	Я щойно вирішив, що не можу так лишатися.
+I couldn't confess the truth when Hansenne said he ruined the cake instead of me.	Я не зміг зізнатися, коли Гансен сказав, що це він, а не я, зіпсував торт.
+I was so bewildered that I lost the chance to say anything... but... I was such a coward to admit that I was the one who caused the trouble.	Я так розгубився, що прогавив нагоду щось сказати... але... я був таким боягузом, що не визнав, що це я все накоїв.
+I must apologize.	Я мушу вибачитися.
+But then...	Але ж...
+Oh, I'm so embarrassed to see him face to face. Or.. how about...	Ох, мені так соромно дивитися йому у вічі. Чи... може...
+Here, this is the Rune-Midgart's report I took with me when everything went messy in the meeting room. Could you please give this to Ryosen?	Ось звіт Rune-Midgart, який я прихопив, коли в залі нарад зчинився безлад. Можеш, будь ласка, віддати це Рьосену?
+I'm sorry to ask you this but...	Вибач, що прошу тебе про таке, але...
+Could you? For this, I'll give you some Schwartzvalt's Pineapple Jubilee.	Зробиш? За це я дам тобі Pineapple Jubilee зі Schwartzvald.
+Please give this report to Ryosen.	Будь ласка, віддай цей звіт Рьосену.
+Could you?	Зробиш?
+Ah, hello!	А, привіт!
+If it weren't for you, we wouldn't be able to get along at all.	Якби не ти, ми б зовсім не порозумілися.
+I don't know how to thank you!	Не знаю, як тобі дякувати!
+Have you ever seen something called, ^0000ffFur^000000 ?	Ти коли-небудь бачив річ під назвою ^0000ffFur^000000 ?
+I hear you can get it from the monsters called 'Tatacho' and 'Hillsrion' in the fields.	Я чув, її можна здобути з монстрів «Tatacho» й «Hillsrion» у полях.
+Could you bring ^0000ffFur^000000 if you get some? I'm not asking it for free.	Можеш принести ^0000ffFur^000000, якщо роздобудеш? Я не прошу задарма.
+I'll give you my Pineapple Jubilee from Schwartzvalt, if you bring me ^0000ff5 Furs^000000.	Я дам тобі свій Pineapple Jubilee зі Schwartzvald, якщо принесеш ^0000ff5 Fur^000000.
+I don't have any, right now.	Зараз у мене немає.
+Oh, I'll give you Fur.	О, я дам тобі Fur.
+Alright, you don't have any.	Гаразд, у тебе немає.
+Please give me some when you get some.	Будь ласка, дай мені, коли роздобудеш.
+Ah, oh my.	Ах, ой-ой.
+You already have the Pineapple Jubilee from Schwartzvalt!	У тебе вже є Pineapple Jubilee зі Schwartzvald!
+I think you should drin that thing fast. Otherwise, all the ice will melt and it'll taste like some kinda medicine!	Гадаю, тобі краще швидше його випити. Інакше весь лід розтане, і він смакуватиме як якісь ліки!
+Ah, are you sure you want to exchange?	А, ти певен, що хочеш обміняти?
+Oh, so it's the thing called, Fur??	О, то це і є Fur??
+Are you sure you want to exchange this for my Pineapple Jubilee?	Ти певен, що хочеш обміняти це на мій Pineapple Jubilee?
+sure.	так.
+Ahhhhh...	А-а-а-а-ах...
+I always needed this because the weather here is colder then I expected. I'm sure this will keep me warm.	Мені це завжди було потрібно, бо погода тут холодніша, ніж я думав. Певен, це мене зігріє.
+Well, I don't think you have any Fur.	Що ж, схоже, Fur у тебе немає.
+Please come back if you find any Fur.	Будь ласка, повертайся, якщо знайдеш Fur.
+Don't walk around this area. It's restricted.	Не ходи тут. Це закрита зона.
+Who's there?	Хто там?
+Who's here?	Хто тут?
+Haha, hahaha, hahahahahahahahaha.	Ха-ха, ха-ха-ха, ха-ха-ха-ха-ха-ха-ха-ха-ха.
+Hmmm? What brings you here?	Гммм? Що тебе сюди привело?
+Of course, your feet brought you here!?!	Звісно, тебе привели сюди ноги!?!
+Come and look at this.	Підійди й поглянь на це.
+What are you looking at?	На що ти дивишся?
+Something I said?	Я щось не те сказав?
+An invitation to the meeting?	Запрошення на нараду?
+Hmm, Ryosen from Rune-Midgarts made it and... Hue from Schwartzvalt agreed to sign it too?	Гм, склав його Рьосен із Rune-Midgarts і... Г'ю зі Schwartzvald теж погодився підписати?
+Hmmm, that's not funny at all.	Гммм, зовсім не смішно.
+They're so boring. They always report to me after making all the decisions. No sense of humor... so stubborn and strict... They're totally not my style.	Вони такі нудні. Завжди повідомляють мені, коли все вже вирішили. Жодного почуття гумору... такі вперті й суворі... Зовсім не мій стиль.
+Anyway, give it to me.	Хай там як, давай сюди.
+I should have a look at least.	Хоч гляну.
+You should take a rest, while I'm reading this. Oh, have some Poring Candy from Rune-Midgarts. It's terribly sour and sometimes salty. Funny taste, huh?	Відпочинь, поки я читаю. О, пригостися Poring Candy з Rune-Midgarts. Страшенно кисла, а часом солона. Кумедний смак, правда?
+Hmmm? Are you from Rune-Midgarts?	Гммм? Ти з Rune-Midgarts?
+Then where's the person from Rude Midgard? Hahahahah, do you get my joke?	Тоді де ж той, хто з Грубого Мідгарду? Ха-ха-ха-ха, зрозумів жарт?
+Mmmmmm~	Мммммм~
+- Hansenne picks up the file -	- Гансен бере папку -
+- and suddenly gets serious -	- і раптом стає серйозним, -
+- while turning the pages... -	- гортаючи сторінки... -
+- Hansenne drops some kind of liquid on the file document, and carefully looks at it. -	- Гансен капає на документ якоюсь рідиною й уважно на нього дивиться. -
+Meeting Schedule... on the Umpth day, from then-o'clock to later-o'clock	Розклад наради... хтозна-якого дня, з тоді-то до потім-то
+Meeting Schedule, shmeating schedule... Beating Schedule!!	Розклад наради, розклад завади... Розклад розправи!!
+Location... Rune-Midgart's camp!	Місце... табір Rune-Midgart!
+Rude-Midgard's camp!?!?	Табір Грубого Мідгарду!?!?
+Are they camping in that place??	Вони що, у поході там стоять??
+Objectives... to report on the researching progress of tracking Satan Morroc and of the Ash-Vacuum!	Мета... звіт про хід досліджень у пошуку Satan Morroc і про Ash Vacuum!
+Ash-Vacuum... what is that, a homemaker's device???	Ash Vacuum... це що, пилосос для господинь???
+...and a very useless one which vacuums only ash!	...причому дуже марний, бо всмоктує лише попіл!
+Ehhhhh? And what's this? Having some time to get to know each other??? ...Pffthahahahaha...	Е-е-е-е? А це що? Час, щоб познайомитися ближче??? ...Пфф-ха-ха-ха-ха...
+Aaahahahahaha.	А-а-ха-ха-ха-ха-ха.
+What's so funny?!	Що тут смішного?!
+Hey, just sign this thing.	Гей, просто підпиши це.
+Haha...get to know each other...	Ха-ха... познайомитися ближче...
+Pffftahahaha.	Пффф-ха-ха-ха.
+Phew! Excuse me!	Фух! Вибачте!
+I can't help it! I can't stand this! What the heck!!! What do we have to know about each other???	Не можу втриматися! Не можу! Що за дурниці!!! Що нам знати одне про одного???
+- Hansenne signs the paper -	- Гансен підписує папір -
+- with a shaking hand -	- тремтячою рукою, -
+- still laughing out loud. -	- досі регочучи. -
+Puhhh-haha, this is unbelievable.	Пу-у-ух-ха-ха, неймовірно.
+Ryosen's avery funny guy. Well, he wouldn't know how funny he is...	Рьосен дуже кумедний хлопець. Ну, сам він не знає, який він кумедний...
+Haha, you should tell him that.	Ха-ха, скажи йому це.
+Ahhh, wait. I didn't finish reading it.	А-а-ах, стривай. Я не дочитав.
+I didn't finish reading it.	Я не дочитав.
+Hush! Please don't talk! We must pray now!	Тихо! Будь ласка, мовчи! Ми маємо молитися!
+- He takes a bow silently, -	- Він мовчки вклоняється -
+- toward the sky, -	- небу, -
+- with his eyes firmly closed. -	- міцно заплющивши очі. -
+I got it, I got it. I should go to the meeting. Ryosen's really a funny guy, if you know what I mean.	Зрозумів, зрозумів. Треба йти на нараду. Рьосен справді кумедний хлопець, якщо розумієш, про що я.
+Please, thank him for entertaining me. Haha, hahaha,	Будь ласка, подякуй йому, що розважив мене. Ха-ха, ха-ха-ха,
+hahahahahahahahaha.	ха-ха-ха-ха-ха-ха-ха-ха-ха.
+Hmmm? You again?	Гммм? Знову ти?
+I missed you.	Я сумував за тобою.
+I came to pick up the requested document.	Я прийшов забрати запитаний документ.
+You what?	Що-що?
+You missed me? Don't expect a kiss!	Ти сумував за мною? Поцілунку не чекай!
+A requested document? Did Ryosen send you?	Запитаний документ? Тебе прислав Рьосен?
+Hmmmmm.	Гмммммм.
+Wait for me here. Now, where did I put it...?	Почекай тут. Отже, куди ж я його поклав...?
+Hmmmmm~?	Гмммммм~?
+Ahhhh!	А-а-а-ах!
+Hmmmmm, right, right!	Гмммммм, точно, точно!
+It's gone!	Його немає!
+I lost it. I think I might have dropped it into the river or something when I played treasure-hunting on a bridge!	Я його загубив. Здається, я впустив його в річку чи кудись, коли грався в пошук скарбів на мосту!
+But you know, the funny thing is... I heard my parents picked me up on a bridge when I was a baby, and now I lost the document on a bridge! What a coincidence! Haha, hahaha, hahahahahahahahaha.	Але знаєш, що смішно... Я чув, батьки знайшли мене немовлям на мосту, а тепер я загубив документ на мосту! Оце збіг! Ха-ха, ха-ха-ха, ха-ха-ха-ха-ха-ха-ха-ха-ха.
+It'll take time to make it all over. Although... Hmm... Should I go fishing and catch that thing~?	Щоб зробити все заново, потрібен час. Хоча... Гм... Може, піти порибалити й упіймати ту штуку~?
+Those pussycats on the South-West can teach us fishing, you know.	Ті котики на південному заході можуть навчити нас рибалити, знаєш.
+Maybe we can catch that document with a fishing rod if we're lucky!	Може, якщо пощастить, ми впіймаємо той документ на вудку!
+Cool, you found it!	Круто, ти його знайшов!
+Mmmm, I'm sure this is the one I made, just by looking at this overall shape.	Мммм, певен, це той, що я зробив, — видно з самої форми.
+Hmmmmm, but then... I'm afraid Ryosen would explode when he sees this! Boom!!!	Гмммммм, але ж... Боюся, Рьосен вибухне, коли це побачить! Бум!!!
+Schwartzvalt people have some talent in restoring things like this... Why don't you ask Hue to restore this?	Люди зі Schwartzvald мають хист до відновлення таких речей... Чому б тобі не попросити Г'ю це відновити?
+He'd scream so hard and the windows might break. But he'll do it.	Він так кричатиме, що, мабуть, вікна полопаються. Але зробить.
+Hmmmmm, it's all screwed up. I'm afraid Ryosen would explode when he sees this! Boom!!!	Гмммммм, усе зіпсовано. Боюся, Рьосен вибухне, коли це побачить! Бум!!!
+Hmmmmm~ It's about time.	Гмммммм~ Уже час.
+I don't wanna get in trouble. I should hurry up.	Не хочу проблем. Треба поспішати.
+Haha, hahaha....	Ха-ха, ха-ха-ха....
+That friend of yours never gets my jokes... My sense of humor is... just... out of his league!! Haha, hahaha, hahahahahahahahaha.	Цей твій друг ніколи не розуміє моїх жартів... Моє почуття гумору... просто... йому не по зубах!! Ха-ха, ха-ха-ха, ха-ха-ха-ха-ха-ха-ха-ха-ха.
+Huh? You again?	Га? Знову ти?
+Why did you do that?	Навіщо ти це зробив?
+Hehhhhh??? What are you talking about? If you wanna blame me for anything, tell me the reason first~	Ге-е-е??? Про що ти? Якщо хочеш мене в чомусь звинуватити, спершу скажи причину~
+I know you're not the one who ruined the cake. I saw it. It was Hue! I saw him clearly when he pressed his hand on the cake when the Thief Bug came out.	Я знаю, що торт зіпсував не ти. Я бачив. Це був Г'ю! Я чітко бачив, як він уперся рукою в торт, коли вискочив Thief Bug.
+Well... Who cares who did it?	Ну... Яка різниця, хто це зробив?
+It was just a mistake. Nothing's gonna change even if we find out who did it. The cake is still ruined, isn't it?	Це була просто помилка. Нічого не зміниться, навіть якщо ми з'ясуємо, хто винен. Торт однаково зіпсований, хіба ні?
+Hmmmmm... or... I don't know. Maybe I'm thanlful that he restored my garbage looking file... ?	Гмммммм... чи... не знаю. Може, я вдячний, що він відновив мою папку, схожу на мотлох... ?
+But... You were blamed for it.	Але... Звинуватили тебе.
+Aren't you feeling bad? It's unfair!	Хіба тобі не прикро? Це несправедливо!
+Ryosen could be very rhough when he gets freaked out, but he will forget about all that soon...	Рьосен може бути дуже різким, коли нервується, але скоро про все забуде...
+I understand. He was upset.	Я розумію. Він засмутився.
+You see, he brought that cake for all of us in there. He wouldn't normally do that, but I guess he wanted to be nice. But then, poof~ the cake was ruined.	Розумієш, він приніс той торт для всіх нас. Зазвичай він так не робить, але, мабуть, хотів бути люб'язним. А тоді — пуф~ торт зіпсований.
+He must've been so upset that we all couldn't share that cake. Isn't it kinda cute?	Мабуть, йому було дуже прикро, що ми всі не змогли поділити той торт. Хіба це не мило?
+Well, it's nothing big. Don't you think?	Що ж, нічого страшного. Як гадаєш?
+He'll be ok soon. He'll get to thinking that it wasn't actually a big deal.	Скоро йому полегшає. Він подумає, що насправді нічого страшного не сталося.
+But the thing is that... the relationship between Ryosen and Hue isn't looking good at all.	Але річ у тім, що... стосунки між Рьосеном і Г'ю зовсім не добрі.
+Why don't you help them get along with each other?	Чому б тобі не допомогти їм порозумітися?
+Sorry for asking these things of you. And... here's Arunageltz's Desert Sandwich. It's nothing special but... tastes pretty good.	Вибач, що прошу тебе про таке. І... ось Desert Sandwich з Arunafeltz. Нічого особливого, але... досить смачний.
+Thank you for doing me a favor.	Дякую, що зробив мені послугу.
+The relationship between Ryosen and Hue isn't looking good at all.	Стосунки між Рьосеном і Г'ю зовсім не добрі.
+Ah, it's you adventurer.	А, це ти, шукачу пригод.
+I heard about you from the Official. Thank you so much for helping us.	Я чув про тебе від Службовця. Щиро дякую, що допомагаєш нам.
+Anyways.. I wonder if you have seen a ^0000ffPeaked Hat^000000. I heard the monster, 'Tatacho' has that hat.	Хай там як.. цікаво, чи бачив ти ^0000ffPeaked Hat^000000. Я чув, такий капелюх має монстр «Tatacho».
+Can you give me a ^0000ffPeaked Hat^000000 if you have any? I'm not asking for free.	Можеш дати мені ^0000ffPeaked Hat^000000, якщо маєш? Я не прошу задарма.
+For ^0000ff5 Peaked Hats^000000, I'll give you my special dessert!	За ^0000ff5 Peaked Hat^000000 я дам тобі свій особливий десерт!
+No way?	Аж ніяк?
+I'd say, yes way?	А я скажу — аж так?
+... Huh?	... Га?
+Oh, it loos like you already have the Arunafeltz's Desert Sandwich.	О, схоже, у тебе вже є Desert Sandwich з Arunafeltz.
+You should eat that up before it gets rotten. Maybe it's gone bad already.	Краще з'їж його, поки не зіпсувався. Може, він уже й зіпсувався.
+Ah!!! You have it?	А!!! У тебе є?
+Oh, you really have those!	О, у тебе справді вони є!
+Are you sure you want to give these to me?	Ти певен, що хочеш віддати їх мені?
+No way. Yes way. This way. That way.	Аж ніяк. Аж так. Отак. Отак-от.
+Ohhhhh, thank you!	О-о-о-ох, дякую!
+Ehhmmm, thank you!	Е-е-ммм, дякую!
+Geeeee, thank you!	Ого-о-о, дякую!
+You haven't got any.	У тебе немає.
+How about getting some?	Як щодо того, щоб роздобути?
+Sasquatch Hydra!!!	Sasquatch Hydra!!!
+Please enter the password	Будь ласка, введіть пароль
+Current Status:	Поточний стан:
+Recruiting.	Набір відкрито.
+Not Recruiting.	Набір закрито.
+Reset the recruiting.	Скинути набір.
+Recruiting has been reset.	Набір скинуто.
+Timer has stopped!	Таймер зупинено!
+Global values have been reset.	Глобальні значення скинуто.
+Timer has started!	Таймер запущено!
+Canceled.	Скасовано.
+Wrong password.	Неправильний пароль.
+[Taab]	[Таб]
+What is this place?	Що це за місце?
+I'm here for a job.	Я прийшов по роботу.
+This is where we keep creatures	Тут ми тримаємо створінь,
+captured here in Ash Vacuum.	спійманих в Ash Vacuum.
+We study them to understand	Ми вивчаємо їх, щоб зрозуміти
+their characteristics and habits.	їхні особливості й звички.
+Of course, scholars and	Звісно, дослідженнями займаються
+specialists perform the studies.	учені й фахівці.
+I'm here to tame and breed	Я тут, щоб приручати й розводити
+dangerous monsters.	небезпечних монстрів.
+...I hope I can carry them	...Сподіваюся, я зможу носити їх
+around as my pets.	із собою як улюбленців.
+Hillstions are so cute.	Hillsrion такі милі.
+You can't find such an	На материку такої
+animal on the mainland,	тварини не знайдеш,
+I'm sorry, but I don't need any assistance right now.	Вибач, але зараз мені допомога не потрібна.
+I'll make an official anouncement if I need help.	Якщо знадобиться допомога, я зроблю офіційне оголошення.
+Please come back then.	Тоді й приходь.
+Your job is simple:	Твоя робота проста:
+help me out by gathering	допоможи мені, збираючи
+the animals' feed or by	корм для тварин або
+cleaning their cages.	прибираючи їхні клітки.
+These are the available jobs.	Ось доступні роботи.
+Please bring me 50 Fresh Fish.	Будь ласка, принеси мені 50 Fresh Fish.
+They're feed for Tatachoes.	Це корм для Tatacho.
+I'm fresh out, and I'll need to restock very soon.	У мене він закінчився, і скоро треба буде поповнити запас.
+You can find them from Tatachoes in the fields.	Їх можна здобути з Tatacho в полях.
+I don't know where they've caught the fish.	Не знаю, де вони наловили риби.
+Please bring me feed for Tatachoes: ^4d4dff50 Fresh Fish^000000.	Будь ласка, принеси корм для Tatacho: ^4d4dff50 Fresh Fish^000000.
+I've just run out of	У мене щойно скінчився
+feed for Cornuses.	корм для Cornus.
+Can you please bring me	Можеш, будь ласка, принести
+^4d4dff30 Great Leaves and 30 Brown Roots^000000?	^4d4dff30 Great Leaf і 30 Brown Root^000000?
+You can find them from	Їх можна здобути з
+Pinguiculas in the fields.	Pinguicula в полях.
+feed for Hillsrions.	корм для Hillsrion.
+Scholars think these	Учені вважають, що ці
+guys are members	хлопці належать
+of the cat family.	до родини котячих.
+I've been trying to feed	Я пробую годувати
+them various things.	їх різним.
+This time... I'd like to	Цього разу... я хотів би
+try Monster's Feed.	спробувати Monster's Feed.
+^4d4dff20 Monster's Feeds and 30 Pet Foods^000000?	^4d4dff20 Monster's Feed і 30 Pet Food^000000?
+Don't forget the	Не забудь:
+20 Monster's Feeds	20 Monster's Feed
+and 30 Pet Foods.	і 30 Pet Food.
+I hope the Hallsrions	Сподіваюся, Hillsrion
+will like them.	сподобається.
+This is perfect because	Це якраз вчасно, бо
+I was going to try some	я збирався спробувати
+new feed for Hillsrions.	новий корм для Hillsrion.
+I tried Monster's Feed,	Я пробував Monster's Feed,
+but I don't know if they	але не знаю, чи він
+liked it or not.	їм сподобався.
+I want to try Meat this time.	Цього разу хочу спробувати Meat.
+^4d4dff50 Meat^000000 and ^4d4dff30 Pet Foods^000000?	^4d4dff50 Meat^000000 і ^4d4dff30 Pet Food^000000?
+^4d4dff50 Meat^000000 and ^4d4dff30 Pet Foods^000000	^4d4dff50 Meat^000000 і ^4d4dff30 Pet Food^000000
+I really hope they'll like the Meat.	Дуже сподіваюся, що Meat їм сподобається.
+I would like to place something on the floor of the cage. Something soft, and fur-like should be good. Something to keep the ground dry.	Хочу постелити щось на підлогу клітки. Щось м'яке, схоже на хутро. Щоб підлога лишалася сухою.
+Would you collect ^4d4dff30 Fur^000000. This should be very simple, right? I've heard Tatacho and Hillsrion fur is quite durable.	Збереш ^4d4dff30 Fur^000000? Це ж має бути дуже просто, так? Я чув, хутро Tatacho й Hillsrion досить міцне.
+Of course, I do not intend to put them into the Hillsrion and Tatacho cage on the ground. I would put them on the ground of the Cornus cage.	Звісно, я не збираюся стелити їх у клітки Hillsrion і Tatacho. Я постелю їх на підлогу клітки Cornus.
+The Cornus seem to like a warmer climate, and the climate is very unusual here... so it hasn't been very easy for them here.	Cornus, схоже, люблять тепліший клімат, а клімат тут дуже незвичний... тож їм тут нелегко.
+^4d4dff30 Fur^000000.	^4d4dff30 Fur^000000.
+Please stay far away from the cages.	Будь ласка, тримайся подалі від кліток.
+Sometimes, the creatures try to escape their cages.	Іноді створіння намагаються втекти з кліток.
+Oh, thanks!	О, дякую!
+You brought them their food!	Ти приніс їм корм!
+Just in time too: they look	Якраз вчасно: схоже,
+like they're ready to chow down.	вони вже готові наїстися.
+The Tatachoes will love these.	Tatacho це сподобається.
+I really want to give you	Я дуже хочу тобі дати
+But I have nothing	Але в мене немає нічого
+material to give you.	матеріального, щоб дати.
+How about a spiritual reward?	Як щодо духовної нагороди?
+^4d4dff You have received 80,000 EXP	^4d4dff Ти отримав 80,000 EXP
+and 30000 JEXP.^000000.	і 30000 JEXP.^000000.
+Please bring me 50 Fresh Fish for Tatachoes.	Будь ласка, принеси мені 50 Fresh Fish для Tatacho.
+You should hurry up because they get impatient when they're hungry.	Поспіши, бо, коли голодні, вони нетерплячі.
+The Cornus will love these.	Cornus це сподобається.
+^4d4dff You have received 90,000 EXP	^4d4dff Ти отримав 90,000 EXP
+and 40000 JEXP.^000000.	і 40000 JEXP.^000000.
+Don't forget the 30 Great	Не забудь 30 Great
+Leaves and 30 Brown Roots.	Leaf і 30 Brown Root.
+I need to stock as much	Мені треба запастися
+of them as possible	ними якомога більше,
+because the Cornuses	бо Cornus
+get hungry quite often.	досить часто голоднішають.
+You brought them their	Ти приніс їм
+food! Just in time too,	корм! Якраз вчасно,
+they look like they're	схоже, вони вже
+ready to chow down.	готові наїстися.
+The Hillsrions will love these.	Hillsrion це сподобається.
+They're for the Hillsrions.	Це для Hillsrion.
+50 Meat and	50 Meat і
+30 Pet Foods.	30 Pet Food.
+You brought me the Furs!	Ти приніс мені Fur!
+Just in time too!	Якраз вчасно!
+30 Furs. They're for the Cornus' cage.	30 Fur. Це для клітки Cornus.
+helping me last time.	що допоміг мені минулого разу.
+We have a constant	У нас постійно є
+flow of part-time work.	підробіток.
+I hope you'll come by	Сподіваюся, ти ще зайдеш
+to help me again.	мені допомогти.
+I've got enough feed	У мене досить корму
+and supplies to last a while.	й припасів на якийсь час.
+help last time.	за допомогу минулого разу.
+I don't think I need	Не думаю, що мені зараз
+any assistance for now...	потрібна допомога...
+why don't you go rest?	чому б тобі не відпочити?
+Please step aside! It's dangerous	Будь ласка, відійди! Небезпечно
+to get too close to those	підходити надто близько до цих
+creatures. You don't look like a	створінь. Ти не схожий на
+member of the expedition.	члена експедиції.
+I guess you're not allowed	Гадаю, тобі сюди не можна.
+to be here. Please leave.	Будь ласка, іди.
+It is hissing in a low voice.	Воно тихо шипить.
+Sometimes it purrs, too.	Іноді воно й муркоче.
+It must be in a happy mood.	Мабуть, у нього гарний настрій.
+Oh, please don't disturb	О, будь ласка, не заважай
+it's sleep. It hates that.	йому спати. Він цього не терпить.
+By the way, doesn't it	До речі, він тобі нічого
+remind you of somehing?	не нагадує?
+I mean, like maybe	Тобто, наприклад,
+a vagrant or a hobo?	бродягу чи волоцюгу?
+Oh, please don't get	О, будь ласка, не підходь
+too close to it or try to	до нього надто близько й не
+feed something strange.	годуй нічим дивним.
+It's pretty sensitive...	Він досить чутливий...
+[Cat Hand Agent]	[Агент Котячої Лапи]
+Welcome to Cat Trading.	Ласкаво просимо до Cat Trading.
+I guess you're a first-time	Ти, мабуть, новий
+customer, huh?	клієнт, так?
+How'd you like to make	Як щодо того, щоб укласти
+a contract with us?	з нами контракт?
+We'll guarantee that you'll	Гарантуємо, що тобі нададуть
+be provided with various	різні зручності під час
+conveniences during your	перебування в цьому таборі
+stay at this expedition camp?	експедиції.
+Tell me more about your services.	Розкажіть більше про ваші послуги.
+No. thanks	Ні, дякую
+Before making a contract with us, youll have to go through a few steps to satisfy our terms and conditions.	Перш ніж укласти з нами контракт, тобі треба пройти кілька кроків, щоб виконати наші умови.
+More clearly, you'll have to provide us something in return for our services.	Якщо точніше, тобі доведеться дати нам дещо натомість за наші послуги.
+You know what I mean, don't you?	Ти ж розумієш, про що я?
+For more information, please speak to Agent Gyaruk standing down there.	Докладніше — у агента Ґ'ярука, що стоїть он там унизу.
+I'm sure you'll find our business proposition to be very reasonable.	Певен, наша ділова пропозиція здасться тобі дуже розумною.
+Well, feel free to come back whenever you change your mind.	Що ж, повертайся будь-коли, якщо передумаєш.
+Thank you for making an official contract with us.	Дякуємо, що уклав із нами офіційний контракт.
+You're now eligable to use our services.	Тепер ти можеш користуватися нашими послугами.
+For our newcomers, we're offering a location-saving service with which you can save this camp as your returning location.	Для новачків ми пропонуємо послугу збереження: можна зберегти цей табір як точку повернення.
+Would you like to save your location?	Зберегти точку повернення?
+Save your location	Зберегти точку повернення
+Your location has been saved.	Точку повернення збережено.
+You can now directly return to this camp.	Тепер ти можеш повертатися просто до цього табору.
+Thank you for using our service.	Дякуємо, що скористався нашою послугою.
+Cat Trading's available services are as followed.	Доступні послуги Cat Trading такі.
+For additional services, please consult Agent Gyaruk.	По додаткові послуги звертайся до агента Ґ'ярука.
+need the Novice's	потрібен Novice
+Basic Skill Level 6 to	Basic Skill рівня 6, щоб
+use the Storage Service.	користуватися сховищем.
+Your storage will	Твоє сховище
+be opened shortly.	зараз відкриється.
+have enough money?	вистачає грошей?
+Cat Trading's storage	Сховище Cat Trading
+service is 60 zeny.	коштує 60 зені.
+It's cheap, isn't it?	Дешево, правда?
+Use Cat Warp (Midgard)	Котячий телепорт (Midgard)
+The warp service is only	Телепорт доступний лише
+available for customers with	клієнтам, що мають
+40 or more Cat Trading Points.	40 або більше очок Cat Trading.
+Please remember, you can't come back easily once you move to Midgard.	Пам'ятай: перебравшись до Midgard, повернутися буде непросто.
+Prontera -> 5500z	Prontera -> 5500z
+Don't play with money.	Не жартуй із грошима.
+Alberta -> 5500z	Alberta -> 5500z
+Alberta -> 5025z	Alberta -> 5025z
+Prontera -> 5025z	Prontera -> 5025z
+Izlude -> 5025z	Izlude -> 5025z
+Geffen -> 5025z	Geffen -> 5025z
+Alberta -> 4765z	Alberta -> 4765z
+Prontera -> 4765z	Prontera -> 4765z
+Izlude -> 4765z	Izlude -> 4765z
+Geffen -> 4765z	Geffen -> 4765z
+Payon -> 4765z	Payon -> 4765z
+Morroc -> 4765z	Morroc -> 4765z
+Alberta -> 4590z	Alberta -> 4590z
+Prontera -> 4590z	Prontera -> 4590z
+Izlude -> 4590z	Izlude -> 4590z
+Geffen -> 4590z	Geffen -> 4590z
+Payon -> 4590z	Payon -> 4590z
+Morroc -> 4590z	Morroc -> 4590z
+Al De Baran -> 4590z	Al De Baran -> 4590z
+I am sorry, but you don't have enough credit points to use the warp service. Please come back when you have more points.	Вибач, але в тебе недостатньо очок, щоб скористатися телепортом. Повертайся, коли їх буде більше.
+Use Cat Warp (Jottunheim)	Котячий телепорт (Jotunheim)
+Alberta -> 4170z	Alberta -> 4170z
+Prontera -> 4170z	Prontera -> 4170z
+Izlude -> 4170z	Izlude -> 4170z
+Geffen -> 4170z	Geffen -> 4170z
+Payon -> 4170z	Payon -> 4170z
+Morroc -> 4170z	Morroc -> 4170z
+Al De Baran -> 4170z	Al De Baran -> 4170z
+Juno -> 4170z	Juno -> 4170z
+Alberta -> 4025z	Alberta -> 4025z
+Prontera -> 4025z	Prontera -> 4025z
+Izlude -> 4025z	Izlude -> 4025z
+Geffen -> 4025z	Geffen -> 4025z
+Payon -> 4025z	Payon -> 4025z
+Morroc -> 4025z	Morroc -> 4025z
+Al De Baran -> 4025z	Al De Baran -> 4025z
+Juno -> 4025z	Juno -> 4025z
+Einbroch -> 4025z	Einbroch -> 4025z
+Alberta -> 3970z	Alberta -> 3970z
+Prontera -> 3970z	Prontera -> 3970z
+Izlude -> 3970z	Izlude -> 3970z
+Geffen -> 3970z	Geffen -> 3970z
+Payon -> 3970z	Payon -> 3970z
+Morroc -> 3970z	Morroc -> 3970z
+Al De Baran -> 3970z	Al De Baran -> 3970z
+Juno -> 3970z	Juno -> 3970z
+Einbroch -> 3970z	Einbroch -> 3970z
+Lighthalzen -> 3970z	Lighthalzen -> 3970z
+Splendide Camp -> 5500z	Splendide Camp -> 5500z
+Manuk Camp -> 5500z	Manuk Camp -> 5500z
+I want to eat fish.	Хочу рибки.
+[Fluffy Gyaruk]	[Пухнастий Ґ'ярук]
+*Sniff Sniff* Can't you smell fish	*Нюх-нюх* Не чуєш запаху риби
+Oh, did the Cat Hand Agent send you?	О, тебе прислав Агент Котячої Лапи?
+Oh, okay...	О, гаразд...
+Well, where should I begin.	Що ж, із чого почати.
+(Mumble Mumble)	(Бурмоче)
+What do you guys do?	Чим ви займаєтеся?
+Oh, sure.	О, звісно.
+I can start from there.	З цього й почну.
+You used Kafra Corporation services on the Midgard Continent, didn't you?	Ти ж користувався послугами Корпорації Кафра на континенті Мідгард?
+Cat Trading is a new trading company based on this undeveloped continent.	Cat Trading — нова торгова компанія на цьому неосвоєному континенті.
+Well, frankly we wanted to join the Midgard Market, but it was too competitive...	Чесно кажучи, ми хотіли вийти на ринок Мідгарду, але там надто висока конкуренція...
+Not only that, they don't have enough fish for all of us either... (Mumble Mumble)	Та й риби там на всіх не вистачає... (Бурмоче)
+What services do you offer?	Які послуги ви пропонуєте?
+*Purr* Oh, our service range is similar to the Kafra's Location Saving, Storage Service, Warp Service, and more.	*Мур* О, наші послуги схожі на кафрівські: збереження, сховище, телепорт і не тільки.
+The only difference is that, our services are limited depending on the customer's credit.	Єдина різниця: наші послуги обмежені залежно від довіри до клієнта.
+Credit?	Довіри?
+As you might know already, we're a considerably small company struggling to make ends meet in this niche market.	Як ти, мабуть, уже знаєш, ми досить маленька компанія, що ледве зводить кінці з кінцями на цьому вузькому ринку.
+We desperately need your support to grow.	Нам дуже потрібна твоя підтримка, щоб рости.
+You can increase your credit by helping us secure our food or by collecting minerals.	Довіру можна збільшити, допомагаючи нам добувати їжу чи збираючи мінерали.
+The more credits you earn, the more services you can use. You can also apply for special events.	Що більше довіри заробиш, то більше послуг зможеш використовувати. Також можна брати участь в особливих подіях.
+Say, how'd you like to make a membership contract with us?	Скажи, як щодо того, щоб укласти з нами членський контракт?
+I need to think it over.	Мені треба подумати.
+Excellent! Thank you for joining the Cat Trading membership service.	Чудово! Дякуємо, що став членом Cat Trading.
+We hope you'll support our exploration of this unknown land.	Сподіваємося, ти підтримаєш наше освоєння цієї невідомої землі.
+Please go speak to the Cat Hand Agent over there to use a basic service.	Щоб скористатися базовою послугою, поговори з Агентом Котячої Лапи он там.
+Oh, and please come back afterwards.	О, і потім повертайся.
+How disappointing!	Як прикро!
+But I understand.	Але я розумію.
+We offer one service to new customers.	Новим клієнтам ми пропонуємо одну послугу.
+If you want to us emore services, you must fo some things for us.	Якщо хочеш більше послуг, мусиш дещо для нас зробити.
+What kind of things?	Що саме?
+For now...	Поки що...
+Please catch the main dish of the Cat Trading employees, fish, and collect minerals once every day.	Будь ласка, щодня лови головну страву працівників Cat Trading — рибу — і збирай мінерали.
+Your credit will increase each day if you do those things.	Якщо робитимеш це, твоя довіра щодня зростатиме.
+Of course, we'll reward you with a reasonable amount of EXP for the services.	Звісно, за ці послуги ми винагородимо тебе розумною кількістю EXP.
+This is a good opportunity to increase your credit and EXP ate the same time.	Це гарна нагода водночас підвищити довіру й EXP.
+Doesn't that sound like a win-win situation?	Хіба це не вигідно обом?
+Would you like to start now?	Хочеш почати зараз?
+I need to go prepare first.	Мені треба спершу підготуватися.
+Excellent.	Чудово.
+For more information about fishing and mining, please speak to the two Cat Agents standing at the river over there.	Докладніше про рибалку й видобуток розпитай двох Котячих агентів, що стоять он там біля річки.
+Please take your time.	Не поспішай.
+How can I increase my points?	Як мені збільшити очки?
+I'm not interested.	Мене це не цікавить.
+You can increase them daily by fishing and mining, you need to submit caught Pieces of Fish to Gorurung and minerals to the Mining Agent.	Їх можна щодня збільшувати рибалкою й видобутком: здавай упіймані Piece of Fish Ґорурунгу, а мінерали — Агенту з видобутку.
+[Ferocious Gorurug]	[Лютий Ґорурунг]
+Grrr....	Гррр....
+A cat purring like a lion	Кіт, що мурчить, як лев,
+is looking into the water.	дивиться у воду.
+I need to catch fish.	Мені треба наловити риби.
+Gyaruk has sent me.	Мене прислав Ґ'ярук.
+Gyaruk sent you?	Тебе прислав Ґ'ярук?
+Oh, you are here to fish? *Purr*	О, ти прийшов порибалити? *Мур*
+You need to catch fish. There are schools of fish in the waters.	Тобі треба наловити риби. У воді плавають косяки риб.
+It's hard to see them but if you use your cursor to click around, you should be able to catch them.	Їх важко побачити, але якщо поклацати курсором довкола, мусиш їх упіймати.
+It's easier to fish in the water outside the town.	У воді за містом рибалити легше.
+If you're not afraid of monsters, you can go fishing over there.	Якщо не боїшся монстрів, можеш піти рибалити туди.
+*Purr*	*Мур*
+Now, let me teach you how to fish.	Тепер навчу тебе рибалити.
+It's simple: bring your cursor to a school of fish, and then click it to grab them.	Усе просто: наведи курсор на косяк риб і клацни, щоб їх схопити.
+You'll have a hard time to catch them at first, but you'll get better.	Спершу буде важко ловити, але потім вийде краще.
+It gets easier with a bit of practice.	Трохи практики — і стане легше.
+You've brough Pieces of Fish!	Ти приніс Piece of Fish!
+GOOD JOB!	МОЛОДЕЦЬ!
+^0000ffYou gain EXP 30,000^000000	^0000ffТи отримуєш 30,000 EXP^000000
+Bring your cursor to a school of fish, then click it to grab them.	Наведи курсор на косяк риб і клацни, щоб схопити.
+Don't move while doing it!	Не рухайся при цьому!
+^0000ffYou gain EXP 15,000^000000	^0000ffТи отримуєш 15,000 EXP^000000
+Do you want to fish again?	Хочеш порибалити ще?
+Don't forget to bring me	Не забудь принести мені
+Pieces of Fish if you catch them.	Piece of Fish, якщо впіймаєш.
+Hey, I've been waiting for you!	Гей, я на тебе чекав!
+Good luck fishing today!	Удалої сьогодні рибалки!
+Gorurug looks happy to see you.	Ґорурунг, схоже, радий тебе бачити.
+What do you want to catch today? *Purr*	Що сьогодні ловитимеш? *Мур*
+Ferocious Gorurug welcomes you gracefully.	Лютий Ґорурунг люб'язно тебе вітає.
+There you are!	Ось і ти!
+What did you catch today?	Що сьогодні впіймав?
+Ferocious Gorurug is asleep.	Лютий Ґорурунг спить.
+*Yawn*	*Позіхає*
+I'm sorry, but I'm off-duty.	Вибач, але я не на зміні.
+I can't accept any fish right now.	Зараз рибу не приймаю.
+Come back tomorrow, alright?	Приходь завтра, гаразд?
+Another day has started, back to work!	Почався новий день, до роботи!
+You can now bring me fish if you catch them.	Тепер можеш приносити мені рибу, якщо впіймаєш.
+Nothing was caught.	Нічого не впіймано.
+Fish are swimming in the water.	У воді плавають риби.
+[Henry Clifford]	[Генрі Кліффорд]
+Congratulations, you've caught a precious Marlin.	Вітаю, ти впіймав цінного Marlin.
+I'll give you 2 Cat Trading Points in exchange for your Marlin.	Я дам тобі 2 очки Cat Trading в обмін на твого Marlin.
+I got them from a black marketer,	Я дістав їх у чорного торговця,
+but I guarantee the authenticity of these points.	але ручаюся, що ці очки справжні.
+Are you interested?	Цікавить?
+Thank you for the Marlin.	Дякую за Marlin.
+I've given you the points in return.	Натомість я дав тобі очки.
+You may go check your points through the Cat Hand Agent.	Очки можна перевірити в Агента Котячої Лапи.
+Alright, if you say so.	Гаразд, як скажеш.
+But feel free to come back if you change your mind.	Але повертайся, якщо передумаєш.
+You may have hear	Ти, мабуть, уже чув
+about this already, but	про це, але
+this river is full of rare fish.	в цій річці повно рідкісної риби.
+I've followed these cats	Я пішов за цими котами,
+to see if the rumor is true.	щоб перевірити, чи правдиві чутки.
+Marlin, the legendary silver	Marlin, легендарна срібна
+fish is the best prey of all.	риба, — найкраща здобич.
+You can also catch precious	А ще в річці можна впіймати
+treasure floating in the river.	цінні скарби, що пливуть.
+If you happen to catch a Marlin,	Якщо раптом упіймаєш Marlin,
+please trade it with me.	будь ласка, обміняй його зі мною.
+I'll give you something	Я дам тобі натомість
+nice in return.	щось гарне.
+[Cat Hand Mining Agent]	[Котяча Лапа: агент із видобутку]
+Oh, wow~	О, ого~
+Thank you for collecting minerals for me.	Дякую, що збираєш для мене мінерали.
+I'm freezing! Take them quickly.	Я замерзаю! Давай їх швидше.
+Yes, yes~ I've received the mineral samples.	Так, так~ Зразки мінералів отримано.
+I'll go ahead and add points to your credit.	Зараз додам очки до твоєї довіри.
+To collect minerals,	Щоб зібрати мінерали,
+we have to go to the	треба йти до
+frozen land to the east.	замерзлої землі на сході.
+But for short-haired cats	Але для короткошерстих котів,
+like me, the weather	як я, така погода
+is unbearable.	нестерпна.
+If the weather	Якщо завтра
+is good tomorrow,	погода буде гарна,
+I might try to go,	може, я й спробую піти,
+but not today.	але не сьогодні.
+It looks freezing to	Тобі, мабуть, теж
+you too, doesn't it?	там холодно, так?
+I hope you'll bring me minerals again tomorrow...	Сподіваюся, ти й завтра принесеш мені мінерали...
+If you can. It's much better to wait for you to do it than go there on my own.	Якщо зможеш. Набагато краще почекати, поки це зробиш ти, ніж іти туди самому.
+Umm... It's time to collect minerals.	Е-е... Час збирати мінерали.
+How'd you like to collect minerals for me?	Як щодо того, щоб зібрати для мене мінерали?
+This rock contains unidentified minerals.	У цій скелі невідомі мінерали.
+It's not possible to mine more than the limit.	Видобути більше за ліміт неможливо.
+[Hibba Agip]	[Хібба Аґіп]
+*Sigh* Look at me, I used to command the desert of Morroc, but I've been deployed to a world that only God knows where...	*Зітхає* Подивіться на мене: колись я командував пустелею Morroc, а тепер мене відправили в світ, де тільки Бог знає...
+[Staff Officer Abidal]	[Штабний офіцер Абідаль]
+Come on'that's not ture. In fact, you used to be an official of a small town, and have been promoted to the commander of the expedition.	Та годі, це неправда. Насправді ви були чиновником у маленькому містечку, а вас підвищили до командира експедиції.
+Your success is almost too good to be true.	Ваш успіх майже неймовірний.
+[Instructor Igrid]	[Інструктор Іґрід]
+Hey, boss. Can we just go through the motions until we get out of here? This so-called Ash-Vacuum is boring. It's heaven for the kingdom's scholars, but it's not for me.	Гей, босе. Може, просто відбудемо номер, доки не виберемося звідси? Цей так званий Ash Vacuum нудний. Рай для королівських учених, але не для мене.
+Geez, do you have to keep calling me boss? It's Commander, alright?	Ох, обов'язково звати мене босом? Командир, зрозуміло?
+Hmpf! So disrespectful.	Гм! Така неповага.
+Can you guys stop complaining?	Може, годі скаржитися?
+Who are you? What business do you have with Commander Agip?	Хто ти? Яка в тебе справа до командира Аґіпа?
+I don't know what you're talking about. Boss, do you know this adventurer?	Не знаю, про що ти. Босе, ти знаєш цього шукача пригод?
+Stop calling me bos! Call me Commander, alright? Hey Abidal, is this adventurer really famous?	Годі звати мене босом! Командир, зрозуміло? Гей, Абідалю, цей шукач пригод справді відомий?
+*Ahem Ahem* I see. I've been too busy to read all the reports. So what brings you here? A reward?	*Кхм-кхм* Зрозуміло. Я був надто зайнятий, щоб читати всі звіти. То що тебе сюди привело? Нагорода?
+This is perfect. I was going to send a messenger to you for an important discussion.	Ідеально. Я якраз збирався послати до тебе гінця для важливої розмови.
+Hey Abidal, he's here to see me, not you. Remember?	Гей, Абідалю, він прийшов до мене, а не до тебе. Пам'ятаєш?
+Why do you want to talk privately?	Чому ти хочеш поговорити наодинці?
+Is it because of me? Grrr... I'll be watching you, Abidal.	Це через мене? Гррр... Я стежитиму за тобою, Абідалю.
+What are you still doing here? Go, go speak to Abidal.	Чого ти досі тут? Іди, іди поговори з Абідалем.
+I'm not the one who has business with you. You should go speak to Staff Officer Abidal.	Справа в тебе не до мене. Поговори зі штабним офіцером Абідалем.
+We're lucky to have you, my friend... I hope you're as good as the stories play you up to be.	Нам пощастило з тобою, друже... Сподіваюся, ти такий добрий, як про тебе розповідають.
+Commander, please!	Командире, будь ласка!
+Alright, alright. gosh will you stop yelling at me?	Гаразд, гаразд. Ох, годі на мене кричати.
+You're not going to live long if you get angry at all the little things.	Довго не проживеш, якщо злитимешся через кожну дрібницю.
+Anyways, I took some time to check your background and reports of your accomplishments.	Хай там як, я встиг переглянути твою біографію й звіти про твої досягнення.
+I must say that I'm quite impressed.	Мушу сказати, я досить вражений.
+As you know by now, I have to send out an expedition report to the national leaders of the Rune Midgard continent, and I need someone that I can trust.	Як ти вже знаєш, я маю надіслати звіт експедиції національним лідерам континенту Rune Midgard, і мені потрібен той, кому можна довіряти.
+I'd go if I could, but my duty is to command, and my instructor over there is too dense. He'll embarrass me by acting stupid in front of the national leaders.	Я б пішов сам, якби міг, але мій обов'язок — командувати, а мій інструктор он там надто тупий. Він осоромить мене, поводячись по-дурному перед національними лідерами.
+Come on, boss... Er, Commander!	Та годі, босе... Е-е, Командире!
+Don't you think you're exaggerating?	Вам не здається, що ви перебільшуєте?
+Hmm... ANyaywas, this is not a difficult mission. All you have to do is deliver this expedition report to officials of three countries of Rune Midgard. Simple right?	Гм... Хай там як, місія нескладна. Тобі лише треба доправити цей звіт експедиції посадовцям трьох країн Rune Midgard. Просто, правда?
+The officials are ^0000FFMinister Laur^000000 of the Rune-Midgart's Kingdom, ^0000FFPriest Nuria^000000 of Arunafeltz, and ^0000FFGerhart^000000 of the Schwatzvalt Republic.	Ці посадовці: ^0000FFМіністр Лаур^000000 з Королівства Rune-Midgart, ^0000FFЖриця Нурія^000000 з Arunafeltz і ^0000FFҐергарт^000000 з Республіки Schwartzvald.
+A messenger, who will inform the official of your arrival, is waiting for you at the time-space gap to RUne Midgard. You'd better find him before you leave.	Гонець, який повідомить посадовця про твоє прибуття, чекає на тебе біля часопросторового розриву до Rune Midgard. Краще знайди його, перш ніж вирушати.
+Since the officials are busy attending to national matters, they won't meet you unless they're informed of your arrival beforehand. I doubt those pretentious guys would even want to see me.	Оскільки посадовці зайняті державними справами, вони не приймуть тебе, якщо їх не повідомлять про твоє прибуття заздалегідь. Сумніваюся, що ці пихаті хлопці взагалі захочуть бачити мене.
+Travel safely, adventurer, and come back in one piece, alright?	Щасливої дороги, шукачу пригод, і повертайся цілим, гаразд?
+Haven't you left yet? It's hard to make ends meet, isn't it?	Ти ще не пішов? Важко зводити кінці з кінцями, правда?
+I mean, if you want to be paid, you'll have to work. Do you still not understand? I'm saying that you better proceed with your mission.	Тобто якщо хочеш, щоб тобі платили, треба працювати. Досі не розумієш? Кажу: краще берися до своєї місії.
+Alright, alright. I know why you've come to see me.	Гаразд, гаразд. Я знаю, чого ти прийшов.
+They haven't gotten the report yet. We should send out soldiers...	Вони ще не отримали звіту. Треба вислати солдатів...
+That's not why I'm concerned. The problem is that the assignee failed to complete the mission and lost the report.	Мене турбує не це. Проблема в тому, що виконавець провалив місію й загубив звіт.
+Anyways... It's alright. You don't have to feel bad. I understand you didn't mean it this way.	Хай там як... Нічого. Не переймайся. Я розумію, що ти не навмисно.
+Commander, who might have done this? I will destroy him myself.	Командире, хто міг це зробити? Я сам його знищу.
+Don't impose. Our troops aren't just from one nation, they are from thre different countries, and are here to pursue their country's own interest.	Не тисни. Наші війська не з однієї країни, вони з трьох різних країн і тут, щоб дбати про інтереси своїх держав.
+Hard to say... who is behind this. If I had to guess, either side could be behind this...	Важко сказати... хто за цим стоїть. Якби мені довелося вгадувати, за цим може стояти будь-яка сторона...
+*Spit* This is why I don't trust politicians. Abidal, resolving this incident is your top priority.	*Плює* Ось чому я не довіряю політикам. Абідалю, розслідування цього випадку — твоє головне завдання.
+Igrid, evaluate the security of this camp and discipline among the soldiers.	Іґріде, перевір безпеку табору й дисципліну серед солдатів.
+Now it's your turn... Abidal disposed reports from various departments after he used them to compile the expedition report.	Тепер твоя черга... Абідаль знищив звіти різних відділів, після того як склав із них звіт експедиції.
+We take the security of our documents seriously. So... There are no extra copies of the expedition report.	Ми серйозно ставимося до безпеки документів. Тож... Додаткових копій звіту експедиції немає.
+I still remember at least 30% of the document. I might be able to rewrite another...	Я пам'ятаю принаймні 30% документа. Може, зможу переписати ще раз...
+I need it to be perfect. What can we do with only 30%?	Мені потрібно, щоб він був ідеальним. Що ми зробимо лише з 30%?
+Hey, you must find the report. If you bring as may pages of the report as you can, then Abidal will use them to fill missing parts.	Гей, ти мусиш знайти звіт. Якщо принесеш якомога більше сторінок звіту, Абідаль заповнить ними прогалини.
+Some of them might have be consumed by monsters, or have found their way to the sea, but I don't care. You'll find the at all costs, and that's my order.	Деякі, може, з'їли монстри чи віднесло в море, але мені байдуже. Ти знайдеш їх будь-що, це наказ.
+I hope you'll do your best. You need to finish what you've started. We'll do our best to help ypu. Am I right, guys? Abidal? Igrid?	Сподіваюся, ти постараєшся. Треба закінчити те, що почав. Ми зробимо все, щоб тобі допомогти. Правда, хлопці? Абідалю? Іґріде?
+Of Course, I'm happy to...	Звісно, я радий...
+Now, search everywhere for the pages of that report. Staff Officer Abidal will bind them into the full report for you.	Тепер шукай сторінки звіту всюди. Штабний офіцер Абідаль зшиє їх для тебе в повний звіт.
+Hmm... and... I received a report, that you surrendered the report to the enemy, right?	Гм... і... Мені доповіли, що ти віддав звіт ворогові, так?
+Hehehehe. How smart of you... Thou feel not safe for you to be my subordinate...	Хе-хе-хе-хе. Як розумно з твого боку... Не надто безпечно тобі бути моїм підлеглим...
+Hey, I said. It is justice as well, injustice as well. But, trust and deal... is very important. Understand? You must remember this.	Гей, кажу ж. Це і справедливість, і несправедливість. Але довіра й угода... дуже важливі. Розумієш? Ти мусиш це запам'ятати.
+I wish you good luck in finding the pages. Try to clean any smudges off them when you find them, alright?	Бажаю удачі в пошуку сторінок. Коли знайдеш, постарайся очистити їх від плям, гаразд?
+Commander, I'll go find those evil scoundrels...	Командире, я піду знайду тих злих негідників...
+I wonder who's behind this. Frankly, I must say that every country is a suspect.	Цікаво, хто за цим стоїть. Чесно кажучи, мушу сказати, що підозрюю кожну країну.
+Ah, and... I've received a report that you fought hard against the enemy to protect the report from them.	А, і... Мені доповіли, що ти завзято бився з ворогом, захищаючи від нього звіт.
+Hahaha, you're fearless and I can make good use of a soldier like you at any time of the day.	Ха-ха-ха, ти безстрашний, і такий солдат мені знадобиться будь-якої пори дня.
+Let me tell you this, loyalty and faithfulness are very, very important. They may cause you hardship sometimes, but those qualities will guarantee you the last laugh.	Скажу тобі так: вірність і відданість дуже, дуже важливі. Часом через них буває нелегко, але саме вони забезпечать, що сміятимешся останнім.
+Talk to my staff officer until you're finisehd finding the pages of the lost report. Right now, I'm swarmed with work.	Поки шукаєш сторінки загубленого звіту, говори з моїм штабним офіцером. Зараз я завалений роботою.
+I'm sure you'll easily find thos eif you keep your eyes open. I must warn you about the monsters around this area though. Who knows? They might love the taste of paper.	Певен, ти легко їх знайдеш, якщо будеш пильним. Але мушу попередити про монстрів у цій місцевості. Хтозна? Може, їм до смаку папір.
+How have you been doing? I've heard Igrid has personaly send out his soldiers to support you guys.	Як справи? Я чув, Іґрід особисто відправив своїх солдатів вам на підмогу.
+Haven't you met them?	Ти їх не зустрічав?
+While searching for the report, look around and meet our soldiers.	Шукаючи звіт, роззирайся й зустрічайся з нашими солдатами.
+They've been sent to help you and Abidal. Ask their help if you think you need it.	Їх послали допомогти тобі й Абідалю. Проси їхньої допомоги, якщо вважаєш за потрібне.
+So, the report has been restored successfully?	Отже, звіт успішно відновлено?
+This was finished more quickly than I though. Let me see...	Це вийшло швидше, ніж я думав. Дай гляну...
+It looks alright. I don't have to read this thoroughly because I trust Abidal.	Наче все гаразд. Мені не треба читати ретельно, бо я довіряю Абідалю.
+Now, let's go back to your original mission. I'd like you to deliver this to the national leaders of the three countries of Rune Midgard.	Тепер повернімося до твоєї первісної місії. Я хочу, щоб ти доправив це національним лідерам трьох країн Rune Midgard.
+Dont worry too much, my friend.	Не хвилюйся надто, друже.
+I've arranged troops in the time-space gap to protect the report.	Я розставив війська біля часопросторового розриву, щоб захистити звіт.
+Of course, you can't see them because they're undercover soldiers under my direct command. Hahaha!	Звісно, ти їх не побачиш, бо це солдати під прикриттям під моїм безпосереднім командуванням. Ха-ха-ха!
+Let me remind you again. The officials are these three people: ^0000FFMinister Laur^000000 of the Rune Midgarts Kingdom, ^0000FFPriest Nuria^000000 of Arunafeltz and ^0000FFGerhart^000000 of the Schwaltzvalt Republic.	Нагадаю ще раз. Посадовці — ці троє: ^0000FFМіністр Лаур^000000 з Королівства Rune Midgarts, ^0000FFЖриця Нурія^000000 з Arunafeltz і ^0000FFҐергарт^000000 з Республіки Schwaltzvalt.
+Make sure to deliver the report to them without fail. Come back in one piece, alright?	Неодмінно доправ їм звіт. Повертайся цілим, гаразд?
+Is something wrong? Alright, we'll write another report for you.	Щось не так? Гаразд, ми напишемо тобі ще один звіт.
+Oh, how was your trip? Hey, you look better than you did when you left. Did you drop by your hometown and enjoy great food or something?	О, як подорож? Гей, ти виглядаєш краще, ніж коли йшов. Заскочив додому й смачно поїв чи що?
+So tell me, did you bring the report to all three national leaders? Good job.	Отже, скажи, ти доправив звіт усім трьом національним лідерам? Молодець.
+I understand there were some unforeseen obstacles we didn't anticipate since we thought this mission was pretty trivial, but you still did your best.	Розумію, були непередбачені перешкоди, яких ми не чекали, бо вважали цю місію досить дрібною, але ти все ж постарався.
+I must warn you, however, this is not the end of these strange events. You're involved in this situation so deeply that you can't get out of it. Hahaha!	Але мушу попередити: на цьому дивні події не закінчаться. Ти так глибоко вплутався в цю історію, що вже не виберешся. Ха-ха-ха!
+Don't worry. I'm not here to fool around. Isn't that right?	Не хвилюйся. Я тут не для того, щоб жартувати. Правда ж?
+Yes, sir. We can't let the same thing happen again.	Так, пане. Ми не можемо допустити, щоб це повторилося.
+I shall find out who's behind this, and destroy him.	Я з'ясую, хто за цим стоїть, і знищу його.
+So... I was hoping that you'll come back and help us once we figure out who's behind this. Will you?	Тож... Я сподівався, що ти повернешся й допоможеш нам, коли ми з'ясуємо, хто за цим стоїть. Допоможеш?
+And please take this small reward.	І, будь ласка, прийми цю невелику нагороду.
+Thank you for your help so far.	Дякую за допомогу.
+Then I'll see you next time. Keep yourself in one piece, alright?	Тоді побачимося наступного разу. Бережи себе, гаразд?
+Hey, how have you been? It's too early to say that we've figured out who's the mastermind.	Гей, як ти? Ще зарано казати, що ми з'ясували, хто ватажок.
+Please be patient, I'll contact you when the time is right.	Будь ласка, наберися терпіння, я зв'яжуся з тобою, коли настане час.
+Wait, have you explored this area yet? I mean the wide tundra and fields around the camp.	Стривай, ти вже дослідив цю місцевість? Тобто широку тундру й поля навколо табору.
+There are many fun things outside. If you are an adventurer, go explore for yourself. Come back after you've explored the areas around the camp.	Надворі багато цікавого. Якщо ти шукач пригод, іди досліди сам. Повертайся, коли розвідаєш околиці табору.
+Ah, it's you again. So, are you accustomed to this area now?	А, це знову ти. Ну що, звик до цих місць?
+What brings you here again? You seem to have something to say to me.	Що тебе знову сюди привело? Схоже, ти хочеш щось мені сказати.
+I just want to say hello.	Я просто хотів привітатися.
+I found a weird portal below the mine cave.	Я знайшов дивний портал під печерою копальні.
+Well hello then...	Ну, тоді привіт...
+Please be patient. I'll contact you when the time is right.	Будь ласка, наберися терпіння. Я зв'яжуся з тобою, коли настане час.
+What portal? I've never heard about it.	Який портал? Ніколи про нього не чув.
+That place must be where both races fight against each other. It might be dangerous there.	Мабуть, це місце, де б'ються обидві раси. Там може бути небезпечно.
+I have no idea of what it is like. It is not in my field of expertise.	Не уявляю, що там. Це не моя галузь.
+There is someone here who can help you. He is a historian from Rune-Midgarts. He may be aware of some relics or something that could help.	Тут є той, хто може тобі допомогти. Це історик із Rune-Midgarts. Може, він знає про якісь реліквії чи щось, що допоможе.
+Find the historian and see if he has any useful information for you.	Знайди історика й дізнайся, чи має він для тебе корисну інформацію.
+He's at his post, you can't find him?	Він на своєму посту, не можеш його знайти?
+His name is Magniffer... look for him.. he's somewhere around here...	Його звуть Маґніффер... шукай його... він десь тут...
+Did you talk with the scholar? Thesedays, I haven't seen him for a while.	Ти поговорив з ученим? Останнім часом я його давно не бачив.
+That's because you don't like talking to him.	Це тому, що ти не любиш із ним говорити.
+Hey, don't judge me like that...the problem is only that I can't see him often.	Гей, не суди мене так... просто я рідко його бачу.
+Whatever. Did something happen because he showed up to me? Tell me more.	Байдуже. Щось сталося через те, що він з'явився до мене? Розкажи більше.
+Tell the story.	Розповісти історію.
+Hmmm... umm... so...	Гммм... е-е... тож...
+So, that's why that happened like that... It's so complicated...	Отже, ось чому все так сталося... Так заплутано...
+And you guys...you just take a task that you start up at first.	А ви... ви просто беретеся за завдання, яке самі ж і почали.
+You sent him to Doctor Magnifer first....	Ти спершу відправив його до доктора Маґніффера....
+I just thought that he needed someone to talk to.	Я просто подумав, що йому треба з кимось поговорити.
+Ah yeah... you're right.	А, так... ти маєш рацію.
+Hmm... for example, you want to investigate a cave that you found, but you got on the Laphine and Sapha's nerves. right?	Гм... наприклад, ти хочеш дослідити знайдену печеру, але допік Лафінам і Сафа, так?
+And that two guys pay attention and stay quiet, but they are doing it for themselves..	А ці двоє уважно стежать і мовчать, але роблять це для себе..
+The most important thing is that this place is the ground that the Yggdrasilberry takes root acording to Magnifer.	Найважливіше те, що, за словами Маґніффера, на цій землі пускає коріння Yggdrasilberry.
+Abidal, do you have anything to say about this?	Абідалю, маєш що сказати про це?
+Our object is to make contact with one tribe and investgate this world and how adaptable it can be.	Наша мета — налагодити контакт з одним племенем і дослідити цей світ і те, наскільки він придатний до життя.
+Actually, we don't have to make this situation bigger than it already is.	Насправді нам не треба роздмухувати ситуацію ще більше.
+Yeah right. I don't want to extend this thing anymore...	Еге ж. Я не хочу це більше затягувати...
+But the two tribes have remained neutral towards us up until now.	Але обидва племена досі лишалися до нас нейтральними.
+We don't really know what attitude they have towards us.	Ми насправді не знаємо, як вони до нас ставляться.
+Yeah.. that makes sense... If they made a general attack, we would probably fail.	Так.. це має сенс... Якби вони пішли в загальний наступ, ми б, мабуть, програли.
+We should map out a strategy. There is a method that uses Laphine and Sapha's together.	Треба розробити стратегію. Є спосіб, що використовує Лафінів і Сафа разом.
+We send this guy to one of the tribes and ask for cooperation in our investgation.	Відправимо цього хлопця до одного з племен і попросимо співпраці в нашому дослідженні.
+Will they help us? They have already said threatening words...	Вони нам допоможуть? Вони вже погрожували...
+Of course they will help us. if they reject our demand, we just say that we'll ask for help from the other tribe.	Звісно, допоможуть. Якщо відмовлять, ми просто скажемо, що попросимо допомоги в іншого племені.
+Right, if we do that, they will have no other choice.	Так, якщо ми так зробимо, у них не буде іншого вибору.
+In this situation, they want to avoid showing that place to the other tribe.	У цій ситуації вони не захочуть показувати те місце іншому племені.
+So, they have to cooperate with us.	Тож їм доведеться з нами співпрацювати.
+Oh, you have a malicious idea.	О, у тебе підступна ідея.
+That's called that Kuhotanrangjigea from east. I didn't make that by myself.	Це називається Kuhotanrangjigea, зі сходу. Не я це вигадав.
+Go to one of the tribes and ask for help officially. I'll send someone to the other tribe.	Іди до одного з племен і офіційно попроси допомоги. Я пошлю когось до іншого племені.
+I'm going to give you a choice. Which tribe do you want to go to?	Я дам тобі вибір. До якого племені хочеш піти?
+Laphine	Лафіни
+Sapha	Сафа
+Okay, then I place responsibility on you. from now on you focus on acquiring a good reputation with the Laphine.	Гаразд, тоді покладаю відповідальність на тебе. Відтепер зосередься на здобутті доброї репутації в Лафінів.
+It won't be easy to get a good impression from the Sapha again.	Знову справити добре враження на Сафа буде непросто.
+So you must earn us a good reputation from the Laphine.	Тож ти мусиш заробити нам добру репутацію в Лафінів.
+Will you choose the Laphine?	Обираєш Лафінів?
+Choose Laphine.	Обрати Лафінів.
+Think again.	Подумати ще.
+Good. You are now responsible with building our relationship with the Laphine tribe.	Добре. Тепер ти відповідаєш за наші стосунки з племенем Лафінів.
+Go to the chief of the Laphine and if he doesn't accept our request, just say that you are going to ask for help from the Sapha.	Іди до вождя Лафінів, і якщо він не прийме наше прохання, просто скажи, що попросиш допомоги в Сафа.
+You have your orders! Now I'm going to look for an adventurer who is willing to be sent to the Sapha.	Наказ отримано! Тепер я шукатиму шукача пригод, який погодиться піти до Сафа.
+Yeah? Then think again and decide.	Так? Тоді подумай ще й виріши.
+Okay, then I place responsibility on you. from now on you focus on acquiring a good reputation with the Sapha.	Гаразд, тоді покладаю відповідальність на тебе. Відтепер зосередься на здобутті доброї репутації в Сафа.
+It won't be easy to get a good impression from the Laphine again.	Знову справити добре враження на Лафінів буде непросто.
+So you must earn us a good reputation from the Sapha.	Тож ти мусиш заробити нам добру репутацію в Сафа.
+Will you choose the Sapha?	Обираєш Сафа?
+Choose Sapha.	Обрати Сафа.
+Good. You are now responsible with building our relationship with the Sapha tribe.	Добре. Тепер ти відповідаєш за наші стосунки з племенем Сафа.
+Go to the chief of the Sapha and if he doesn't accept our request, just say that you are going to ask for help from the Laphine.	Іди до вождя Сафа, і якщо він не прийме наше прохання, просто скажи, що попросиш допомоги в Лафінів.
+You have your orders! Now I'm going to look for an adventurer who is willing to be sent to the Laphine.	Наказ отримано! Тепер я шукатиму шукача пригод, який погодиться піти до Лафінів.
+Yeah? then think again and decide.	Так? Тоді подумай ще й виріши.
+I'm going to look for an adventurer who is willing to be sent to the Sapha.	Я шукатиму шукача пригод, який погодиться піти до Сафа.
+How's the activity in Laphine? They have a stern character.	Як справи в Лафінів? У них суворий характер.
+I'm not cut out for matching with them...ew...	Мені з ними не по дорозі... фу...
+I'm going to send a few able men to the Sapha, you don't have to worry about it.	Я пошлю кількох здібних людей до Сафа, можеш не хвилюватися.
+How's the activity Sapha? They have a stern character.	Як справи в Сафа? У них суворий характер.
+I'm going to send a few able men to the Laphine, you don't have to worry about it.	Я пошлю кількох здібних людей до Лафінів, можеш не хвилюватися.
+You've come back alive? Let us celebrate your immunity!	Ти повернувся живим? Відсвяткуймо твою невразливість!
+Who would have thought that that outsiders would be treated so vulgar by the leaders of the other tribes?	Хто б подумав, що вожді інших племен так грубо поводитимуться з чужинцями?
+I have said before this thing is not the last, and certainly there is something waiting for us.	Я ж казав, що це не останнє, і на нас неодмінно щось чекає.
+It is time for us to head out, is it not, instructor?	Нам час вирушати, хіба ні, інструкторе?
+Right... It's time...	Так... Час...
+I'm ready.	Я готовий.
+I am looking forward to what will happen... Whew...	З нетерпінням чекаю, що буде... Фух...
+Come on, that's not true. In fact, you used to be an official of a small town, and have been promoted to the commander of the expedition. Your success is almost too good to be true.	Та годі, це неправда. Насправді ви були чиновником у маленькому містечку, а вас підвищили до командира експедиції. Ваш успіх майже неймовірний.
+Hey, boss. Can we just go through the motions until we get out of here? This so-called Ash-Vacuum is boring. It's heaven for the kingdom scholars, but it's not for me.	Гей, босе. Може, просто відбудемо номер, доки не виберемося звідси? Цей так званий Ash Vacuum нудний. Рай для королівських учених, але не для мене.
+Geez, do you have to keep calling me boss? I'm the Commander, alright? So disrespectful.	Ох, обов'язково звати мене босом? Я Командир, зрозуміло? Така неповага.
+Can you guys stop complaining? God...	Може, годі скаржитися? Боже...
+What is it? If you have too much time on your hands, you'd better go outside and find something productive to do.	Що таке? Якщо маєш забагато вільного часу, краще вийди й займися чимось корисним.
+Phew, I'm glad the mission is over. Thank you so much for your help.	Фух, як добре, що місію завершено. Щиро дякую за допомогу.
+We'll contact you again when we have another mission for you. I hope we can count on your help again when the time comes.	Ми зв'яжемося з тобою знову, коли буде інша місія. Сподіваюся, тоді знову зможемо розраховувати на твою допомогу.
+I'm Staff Officer Abidal of the Midgard Expedition. How may I help you?	Я штабний офіцер Абідаль з Мідгардської експедиції. Чим можу допомогти?
+Midgard Expedition Introduction	Про Мідгардську експедицію
+Midgard Expedition's Achievement	Досягнення Мідгардської експедиції
+Situation in the Ash-Vacuum	Становище в Ash Vacuum
+The Midgard Expedition is conducted by a group of explorers from the three countries of Rune Midgard and the Mercenary Association. We're here to explore the Ash-Vacuum.	Мідгардську експедицію проводить група дослідників із трьох країн Rune Midgard і Асоціації найманців. Ми тут, щоб досліджувати Ash Vacuum.
+Command Hibba Agip behind me is our commander. He may appear unreliable, but he has extensive knowledge and experience in exploration.	Командир Хібба Аґіп позаду мене — наш командир. Він може здаватися ненадійним, але має великі знання й досвід у дослідженнях.
+We have many aides and scholars to support our expedition.	У нас багато помічників і вчених, що підтримують експедицію.
+Oh, you may know this already, but Commander Agip isn't from any of the three countries. Neither am I or Instructor Igrid.	О, ти, мабуть, уже знаєш, але командир Аґіп не з жодної з трьох країн. Як і я, і інструктор Іґрід.
+There's an obvious power struggle among the three countries to assign their officers to the commander position.	Між трьома країнами точиться явна боротьба за те, щоб поставити на посаду командира свого офіцера.
+As a last resort, they had to select Commander Agip since he's unaffiliated with any of those countries, but is talented enough to lead the expedition.	Зрештою їм довелося обрати командира Аґіпа, бо він не пов'язаний із жодною з цих країн, але досить талановитий, щоб очолити експедицію.
+We, the commander, Igrid, and I aren't used to the the leadership role. We're having trouble taking care of everything that's happening. *Sigh*	Ми — командир, Іґрід і я — не звикли керувати. Нам важко встигати за всім, що відбувається. *Зітхає*
+The members of the Midgard Expedition are conducting various kinds of research about the Ash-Vacuum searching for possible living creatures and studying what might be beneficial for the development of the mainland.	Члени Мідгардської експедиції ведуть різні дослідження Ash Vacuum, шукаючи можливих живих істот і вивчаючи, що може бути корисним для розвитку материка.
+If you look around, you'll find many people in need of your help. Enjoy your stay in the otherworld, and feel free to ask me if you have questions.	Якщо роззирнешся, знайдеш багато людей, яким потрібна твоя допомога. Гарного перебування в іншому світі, і не соромся питати мене, якщо маєш запитання.
+We're still at an early stage of the expedition, so we haven't made any major achievements. That's why we need help from adventurers like you.	Ми ще на ранньому етапі експедиції, тож великих досягнень поки немає. Тому нам потрібна допомога таких шукачів пригод, як ти.
+If you look around this camp, you'll find many opportunities to help us. We always welcome every bit of help.	Якщо роззирнешся в таборі, знайдеш багато нагод нам допомогти. Ми завжди раді будь-якій допомозі.
+So far, only a few truths about the Ash-Vacuum have been revealed.	Поки що про Ash Vacuum з'ясовано лише кілька істин.
+We now know there's a demihuman race in this otherworld, but we're too busy figuring out the true nature of the time-space gap, let alone study the demihuman race in depth.	Тепер ми знаємо, що в цьому іншому світі є раса напівлюдей, але ми надто зайняті з'ясуванням справжньої природи часопросторового розриву, щоб докладно вивчати цю расу.
+My advice for you will be to be careful when you encounter members of that race. Who knows? They might be extremely hostile toward other races.	Моя порада: будь обережний, коли зустрінеш представників цієї раси. Хтозна? Вони можуть бути дуже ворожими до інших рас.
+Oh, and take heed, unidentified creatures appear outside the camp during nighttime. Be careful of them, too.	О, і зважай: уночі за табором з'являються невідомі створіння. Остерігайся і їх.
+Oh, welcome back. I apologize for troubling you like this. I didn't feel to comfortable talking to you back there.	О, з поверненням. Вибач, що так тебе турбую. Мені було не дуже зручно говорити з тобою там.
+In fact, I have a favor to ask of you. From what I know of your accomplishments you're the right person for this.	Насправді в мене до тебе прохання. З того, що я знаю про твої досягнення, ти саме той, хто для цього потрібен.
+On behalf of the expedition, I'd like to give you a mission. Would you like to accept it?	Від імені експедиції я хочу дати тобі місію. Приймеш її?
+Thank you so much. I had a good feeling about you, and I was so sure that you'd be willing to help.	Щиро дякую. У мене було добре передчуття щодо тебе, і я був певен, що ти захочеш допомогти.
+Let's cut to the chase. The mission is simple, deliver our expedition report to the three countries of Rune Midgard.	Перейдімо до суті. Місія проста: доправити звіт нашої експедиції трьом країнам Rune Midgard.
+But I have to tell you... We sent out three adventurers on this mission before you, and they all dissapeared. Please don't disclose this information to anyone.	Але мушу тобі сказати... До тебе ми відправили з цією місією трьох шукачів пригод, і всі вони зникли. Будь ласка, нікому про це не кажи.
+The commander or I cannot leave this camp, even though delivering the report is one of our most important duties. That's why I need someone reliable and trustworthy like you.	Ні командир, ні я не можемо покинути табір, хоча доправлення звіту — один із наших найважливіших обов'язків. Тому мені потрібен надійний і вартий довіри, як ти.
+Phew, I'm so glad that you've accepted this mission. Now, please go receive the report from the commander. He'll officially assign you to the mission.	Фух, як я радий, що ти взявся за цю місію. Тепер, будь ласка, отримай звіт у командира. Він офіційно призначить тебе на місію.
+I'll prepare for your departure.	Я підготую все до твого відбуття.
+Please go speak to the commander.	Будь ласка, поговори з командиром.
+Oh, I see... Then can you help me whenever you have some time?	О, зрозуміло... Тоді допоможеш мені, коли матимеш час?
+This is urgent, please think it over and come back if you change your mind.	Це терміново, будь ласка, подумай і повертайся, якщо передумаєш.
+I've reported to the commander about your decision to help us.	Я доповів командиру про твоє рішення нам допомогти.
+Please go speak to him.	Будь ласка, поговори з ним.
+You've been assinged to the mission officially. Good luck, and I hope you'll come back safely.	Тебе офіційно призначено на місію. Удачі, сподіваюся, ти повернешся цілим.
+I've heard the story. Why don't you go speak to the commander first?	Я чув цю історію. Чому б тобі спершу не поговорити з командиром?
+It's as what the commander said. I still remmeber the contents of the report, even though it might not all be accurate without any references.	Як і сказав командир. Я ще пам'ятаю зміст звіту, хоча без джерел він може бути не зовсім точним.
+If you bring me the pages of the lost report, I'll fill the missing parts and be able to complete the report again.	Якщо принесеш сторінки загубленого звіту, я заповню прогалини й зможу знову скласти звіт.
+Why don't you go check the site of the accident? You might find some clues of their whereabouts. and...	Чому б тобі не оглянути місце події? Може, знайдеш якісь підказки, де вони. і...
+This is my opinion, but otherworldly creatures might have taken an interest in the pages.	Це моя думка, але сторінками могли зацікавитися створіння іншого світу.
+I'm thinking this because the report contains information about the ecology of the otherworldly creatures. It's also made of paper and ink, materials from the mainland that might seem interesting to those creatures.	Я так думаю, бо у звіті є відомості про екологію створінь іншого світу. До того ж він із паперу й чорнила — матеріалів із материка, які можуть здаватися цим створінням цікавими.
+Anyways, please bring the pages of the report in 0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	Хай там як, будь ласка, приноси сторінки звіту 0000FFпорціями по 10^000000, щойно знайдеш. Я спробую їх упорядкувати.
+Anyways, please bring the pages of the report in ^0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	Хай там як, будь ласка, приноси сторінки звіту ^0000FFпорціями по 10^000000, щойно знайдеш. Я спробую їх упорядкувати.
+How have you been doing with finding the report's lost pages?	Як іде пошук загублених сторінок звіту?
+Feel free to tell me whenever you're ready.	Кажи будь-коли, як будеш готовий.
+Submit found pages.	Здати знайдені сторінки.
+Check the report's resoration status.	Перевірити, як іде відновлення звіту.
+Oh, you've collected enough pages...	О, ти зібрав досить сторінок...
+Why don't you check the report's restoration status again?	Чому б тобі ще раз не перевірити, як іде відновлення звіту?
+Have you brought me pages of the lost report? Please bring them to me in increments of 10.	Ти приніс сторінки загубленого звіту? Будь ласка, приноси їх порціями по 10.
+Thank you. Let me try to put them in order.	Дякую. Спробую їх упорядкувати.
+Umm... This page should go here and..	Е-е... Ця сторінка має йти сюди, а...
+Thank you for your hard work. We were able to restore one volume of the report.	Дякую за старанність. Нам вдалося відновити один том звіту.
+This is the first volume of the report. I'm glad that we've restored atleast the first part.	Це перший том звіту. Я радий, що ми відновили хоча б першу частину.
+Keep up the good work on finding the rest of the volumes.	Продовжуй так само шукати решту томів.
+Unfortunately, this is the first volume of the report which we've restored already. I'm sorry, but we need to find pages for the rest of the volumes.	На жаль, це перший том звіту, який ми вже відновили. Вибач, але треба знайти сторінки для решти томів.
+This is the second volume of the report. I'm glad that we've restored atleast the second part.	Це другий том звіту. Я радий, що ми відновили хоча б другу частину.
+Unfortunately, this is the second volume of the report which we've restored already. I'm sorry, but we need to find pages for the rest of the volumes.	На жаль, це другий том звіту, який ми вже відновили. Вибач, але треба знайти сторінки для решти томів.
+This is the third volume of the report. I'm glad that we've restored atleast the third part.	Це третій том звіту. Я радий, що ми відновили хоча б третю частину.
+Unfortunately, this is the third volume of the report which we've restored already. I'm sorry, but we need to find pages for the rest of the volumes.	На жаль, це третій том звіту, який ми вже відновили. Вибач, але треба знайти сторінки для решти томів.
+This is the fourth volume of the report. I'm glad that we've restored atleast the fourth part.	Це четвертий том звіту. Я радий, що ми відновили хоча б четверту частину.
+Unfortunately, this is the fourth volume of the report which we've restored already. I'm sorry, but we need to find pages for the rest of the volumes.	На жаль, це четвертий том звіту, який ми вже відновили. Вибач, але треба знайти сторінки для решти томів.
+I'm sorry, but you've brought pages from different volumes of the report, I was unable to put them in order.	Вибач, але ти приніс сторінки з різних томів звіту, я не зміг їх упорядкувати.
+I'm sorry, but please go try to find pages that can be bound into one volume.	Вибач, але, будь ласка, спробуй знайти сторінки, які можна зшити в один том.
+You didn't bring enough pages, please bring them to me in increments of 10.	Ти приніс замало сторінок, будь ласка, приноси їх порціями по 10.
+Let's see how far we've progressed on the report's restoration.	Подивімося, як далеко ми просунулися з відновленням звіту.
+Oh, great! Every volume of the report has been restored. I'll bind them into one book for you.	О, чудово! Усі томи звіту відновлено. Я зшию їх для тебе в одну книгу.
+I'm glad that we were able to make this again. Please bring this report to the commander.	Я радий, що нам вдалося зробити це знову. Будь ласка, віднеси цей звіт командиру.
+Well, you haven't restored any volumes of the report yet. Please try harder.	Що ж, ти ще не відновив жодного тому звіту. Будь ласка, старайся більше.
+You have restored the first volume of the report. There are 3 volumes left to restore.	Ти відновив перший том звіту. Лишилося відновити 3 томи.
+You have restored the second volume of the report. There are 3 volumes left to restore.	Ти відновив другий том звіту. Лишилося відновити 3 томи.
+You have restored the third volume of the report. There are 3 volumes left to restore.	Ти відновив третій том звіту. Лишилося відновити 3 томи.
+You have restored the fourth volume of the report. There are 3 volumes left to restore.	Ти відновив четвертий том звіту. Лишилося відновити 3 томи.
+You have restored the first and second volume of the report. There are 2 volumes left to restore.	Ти відновив перший і другий томи звіту. Лишилося відновити 2 томи.
+You have restored the first and third volume of the report. There are 2 volumes left to restore.	Ти відновив перший і третій томи звіту. Лишилося відновити 2 томи.
+You have restored the first and fourth volume of the report. There are 2 volumes left to restore.	Ти відновив перший і четвертий томи звіту. Лишилося відновити 2 томи.
+You have restored the second and third volume of the report. There are 2 volumes left to restore.	Ти відновив другий і третій томи звіту. Лишилося відновити 2 томи.
+You have restored the second and fourth volume of the report. There are 2 volumes left to restore.	Ти відновив другий і четвертий томи звіту. Лишилося відновити 2 томи.
+You have restored the third and fourth volume of the report. There are 2 volumes left to restore.	Ти відновив третій і четвертий томи звіту. Лишилося відновити 2 томи.
+You have restored the first, second and third volume of the report. There is 1 volume left to restore.	Ти відновив перший, другий і третій томи звіту. Лишилося відновити 1 том.
+You have restored the second, third and fourth volume of the report. There is 1 volume left to restore.	Ти відновив другий, третій і четвертий томи звіту. Лишилося відновити 1 том.
+Phew, I'm glad we can resume the mission again.	Фух, як добре, що ми можемо знову взятися за місію.
+...Aren't you leaving? I think you should.	...Ти хіба не йдеш? Гадаю, тобі варто.
+I heard that you got a new duty from Commander Agip.	Я чув, що командир Аґіп дав тобі нове доручення.
+Hello, I'm Staff Officer Abidal. Safe travels, Adventurer.	Привіт, я штабний офіцер Абідаль. Щасливої дороги, шукачу пригод.
+Hey, rookies. I guess you were lucky enough to complete the mission.	Гей, новобранці. Схоже, вам пощастило виконати місію.
+This is not the end. Keep yourself in one piece until we need your services again.	Це не кінець. Бережіть себе, доки ваші послуги знову не знадобляться.
+I'm Instructor Igrid of the Midgard Expedition. I'm in charge of training and commanding soldiers.	Я інструктор Іґрід з Мідгардської експедиції. Відповідаю за навчання й командування солдатами.
+You must want to become an official member of our expedition.	Ти, мабуть, хочеш стати офіційним членом нашої експедиції.
+I'm sorry, but you're too weak to endure my intensive training.	Вибач, але ти надто слабкий, щоб витримати мої інтенсивні тренування.
+Give up before you get hurt.	Здайся, поки не постраждав.
+If you have too much time on your hands, look around. There's plenty of chores available for so-called adventurers's like you.	Якщо маєш забагато вільного часу, роззирнися. Тут повно дрібної роботи для так званих шукачів пригод, як ти.
+If you do your best to do them, I might accept you as a trainee on this expedition.	Якщо старанно її виконуватимеш, може, я прийму тебе до експедиції стажером.
+I don't trust you. Hm. Sorry. I don't really have the right to say that if the commander has assigned you to the mission.	Я тобі не довіряю. Гм. Вибач. Я не маю права так казати, якщо тебе на місію призначив командир.
+If you're going to give up, give up now. That'll be better for both of us.	Якщо збираєшся здатися, здавайся зараз. Так буде краще для нас обох.
+I knew you couldn't do it. Didn't I tell you to give up when you had the chance?!	Я знав, що ти не впораєшся. Хіба я не казав тобі здатися, поки була нагода?!
+Do you think I'm doing this for you? No, I'm just using this chance to discipline idle soldiers.	Думаєш, я роблю це для тебе? Ні, я просто користуюся нагодою, щоб приструнчити ледачих солдатів.
+What are you looking at? Go mind your own business!	На що дивишся? Займайся своїми справами!
+I am Expedition Training Instructor Igrid, and the commander responsible for training soldiers. 	Я Інструктор із навчання експедиції Іґрід, командир, відповідальний за навчання солдатів.
+[Expedition Messenger]	[Гонець експедиції]
+Welcome, I've been waiting for you.	Ласкаво просимо, я на тебе чекав.
+Let me check something quicly. You received the report directly from the commander, didn't you? May I see it?	Дай я швидко дещо перевірю. Ти отримав звіт безпосередньо від командира, так? Можна глянути?
+Guys, it's time to go.	Хлопці, час іти.
+You, head to Schwaltzval Republic.	Ти — до Республіки Schwaltzvalt.
+And you, take Arunafeltz. I'll visit Prontera Palace.	А ти бери Arunafeltz. Я навідаюся до палацу Prontera.
+I'll see you guys later.	Побачимося пізніше.
+What's up? Why haven't you left...?	Що таке? Чому ти ще не пішов...?
+Argh... Why are you doing this?!	Аргх... Навіщо ти це робиш?!
+Give me the report.	Віддай мені звіт.
+Give the report.	Віддати звіт.
+Protect the report.	Захистити звіт.
+Wha... What are you doing? You can't give up the report...	Що... Що ти робиш? Не можна віддавати звіт...
+Give it to me, now!	Віддай мені, негайно!
+Argh... You...	Аргх... Ти...
+No... Noooo!	Ні... Ні-і-і-і!
+[Expedition Agent]	[Агент експедиції]
+We lost the report. The pages are blowing away!	Ми загубили звіт. Сторінки розлітаються!
+Haha, I may have failed to take the report, but it's better destroyed than in your hands!	Ха-ха, може, мені й не вдалося забрати звіт, але краще хай він буде знищений, ніж у ваших руках!
+Are you alright? What about the report... ?	Ти в порядку? А звіт... ?
+*Cough* The report is out of our reach now...	*Кашляє* Звіт тепер поза нашою досяжністю...
+If we mobilize all our troops to search this entire area...	Якщо мобілізувати всі наші війська й прочесати всю цю місцевість...
+We must report this to the commander before anything else.	Насамперед треба доповісти про це командиру.
+Yes, please report to the commander...	Так, будь ласка, доповідай командиру...
+Oh, yeah? Then I'll have to use force!	Он як? Тоді доведеться застосувати силу!
+Were you assigned to deliver the expedition report?	Тобі доручили доправити звіт експедиції?
+I'm sorry, but I don't see any report in your hands. Please bring me the report, so I can confirm your identification.	Вибач, але я не бачу в тебе в руках жодного звіту. Будь ласка, принеси звіт, щоб я міг підтвердити твою особу.
+Please hurry up and report this incident to the commander.	Будь ласка, швидше доповідай про цей випадок командиру.
+Good day! I'm here, just waiting for someone. Well, that's my duty.	Добрий день! Я тут, просто чекаю на когось. Ну, це мій обов'язок.
+- When you tried to talk to him, he disappeared into thin air. He looked like someone on a very important mission... -	- Коли ти спробував заговорити з ним, він розтанув у повітрі. Він скидався на людину з дуже важливою місією... -
+[Expedition Scout]	[Розвідник експедиції]
+Good day. I'm from the Third Scout Party under direct command of the commander of the Midgard Expedition.	Добрий день. Я з Третьої розвідгрупи, що підпорядковується безпосередньо командиру Мідгардської експедиції.
+I've been ordered by Instructor Igrid to conduct a search for something.	Інструктор Іґрід наказав мені дещо розшукати.
+Ask about search results.	Спитати про результати пошуку.
+Chitchat.	Побалакати.
+Good news! I've found 5 pieces of paper that appear to be part of the report.	Добрі новини! Я знайшов 5 аркушів, схожих на частину звіту.
+Well then, keep up the good work!	Що ж, так тримати!
+Good news! I've found 2 pieces of paper that appear to be part of the report.	Добрі новини! Я знайшов 2 аркуші, схожі на частину звіту.
+Good news! I've found 3 pieces of paper that appear to be part of the report.	Добрі новини! Я знайшов 3 аркуші, схожі на частину звіту.
+I'm doing my best, but I haven't found any pages yet.	Я стараюся, але поки не знайшов жодної сторінки.
+Searching for lost pages was tougher then I expected. Please come back later when I'm finished making one round.	Шукати загублені сторінки виявилося важче, ніж я думав. Будь ласка, повертайся пізніше, коли я закінчу один обхід.
+Who are you? Why do you want to know about our search results? Are you from the army?	Хто ти? Навіщо тобі знати про результати нашого пошуку? Ти з армії?
+Man, don't you know that you can be arrested for interrupting a military operation?	Слухай, хіба ти не знаєш, що тебе можуть заарештувати за втручання у військову операцію?
+Please leave immediately.	Будь ласка, негайно йди.
+I'm sorry, but I'm on duty. Why don't we talk later when I'm off-duty?	Вибач, але я на службі. Може, поговоримо пізніше, коли зміниться зміна?
+Good news! I've found 2 piece of paper that appear to be part of the report.	Добрі новини! Я знайшов 2 аркуші, схожі на частину звіту.
+[Laur]	[Лаур]
+I'm Laur, the aide of the Home Minister of the Rune-Midgarts Kingdom. Do you have any business with me?	Я Лаур, помічник міністра внутрішніх справ Королівства Rune-Midgarts. У тебе до мене справа?
+Oh, you brought me the report from the Midgard Expedition. What took you so long? I received a message about your departure a long time ago.	О, ти приніс мені звіт Мідгардської експедиції. Чому так довго? Я давно отримав повідомлення про твоє відбуття.
+Well, tell the commander that I'm not happy with your tardiness. Now, give me the report.	Що ж, передай командиру, що я незадоволений твоїм запізненням. А тепер дай мені звіт.
+I knew it was the wrong idea to out a mercenary in the commander position. See, nothing is done on time. Gosh!	Я знав, що ставити найманця на посаду командира — погана ідея. Бач, нічого не зроблено вчасно. Ох!
+*Ahem Ahem* Thank you for bringing me the report. I guess I was wrong about the commander. This report is actually very well done.	*Кхм-кхм* Дякую, що приніс звіт. Схоже, я помилявся щодо командира. Цей звіт насправді дуже добре складений.
+But don't forget to tell him that I need the expedition reports on time from now on. Alright? *Ahem*	Але не забудь сказати йому, що відтепер мені потрібні звіти експедиції вчасно. Гаразд? *Кхм*
+Why are you back? You've delivered the report to me already. Are you suffering from amnesia or something?	Чого ти повернувся? Ти вже доправив мені звіт. У тебе що, амнезія?
+You should leave and go back to your work.	Тобі краще йти й повертатися до роботи.
+I'm Laur, the aide of the Home Minister of the Rune Midgarts Kingdom. Do you have any business with me?	Я Лаур, помічник міністра внутрішніх справ Королівства Rune Midgarts. У тебе до мене справа?
