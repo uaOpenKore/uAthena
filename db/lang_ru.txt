@@ -126957,3 +126957,303 @@ Anyway, now my brothers have been revived. For that, I give you my thanks. Somed
 Now, I need to go back to my business. You'll need a silver ornament for the necklace, so I'll continue to mine silver.	А теперь мне нужно возвращаться к делам. Для ожерелья тебе понадобится серебряное украшение, так что я продолжу добывать серебро.
 I shall be working hard to make the most beautiful ornament in the world.	Я буду усердно работать, чтобы сделать самое красивое украшение в мире.
 Okay, you may go back now! Farewell.	Ладно, теперь можешь идти! Прощай.
+Heh heh... Why are you still here? Your job is done. Now, go back to where you came from!	Хе-хе... Чего ты всё ещё здесь? Твоя работа выполнена. А теперь возвращайся, откуда пришёл!
+Who the hell are you?!	Кто ты, чёрт возьми, такой?!
+Welcome to the God Item Quest	Добро пожаловать в функцию
+Global Variable Management	управления глобальными переменными
+function.	квеста God Item.
+Check current variable values	Проверить текущие значения переменных
+Change variable values	Изменить значения переменных
+Which variable would you	Какую переменную вы хотите
+like to change?	изменить?
+$God1	$God1
+$God2	$God2
+$God3	$God3
+$God4	$God4
+Please enter a value	Пожалуйста, введите значение
+between 0-100.	от 0 до 100.
+Current variable values are:	Текущие значения переменных:
+Sorry. You don't have	Извините. У вас нет
+authorization to use this	разрешения пользоваться этим
+npc.	NPC.
+You must wait until all the seals are released again! Hahahaha!	Ты должен ждать, пока все печати снова не снимут! Ха-ха-ха-ха!
+Now! Choose an item that you wish to have! You have only ^FF000010 minutes to complete the weapon creation process^000000!	А теперь! Выбери предмет, который хочешь иметь! У тебя всего ^FF000010 минут, чтобы завершить создание оружия^000000!
+I am busy of course, also ^0000FFall the seals will be sealed up again shortly^000000!	Я, конечно, занят, к тому же ^0000FFвсе печати скоро снова запечатают^000000!
+^FF0000Don't be too slow^000000, otherwise ^FF0000I will give the chance to another human^000000 right away!	^FF0000Не медли^000000, а то ^FF0000я сразу дам шанс другому человеку^000000!
+Brisingamen!	Brisingamen!
+I must say, this necklace will possess no meaning unless it is worn by the goddess Freya!	Должен сказать, это ожерелье не будет иметь никакого смысла, если его не носит богиня Freya!
+20 Gold and	20 Gold и
+I didn't imagine that I would use my skills for a human being...give me a moment!	Не думал, что применю своё мастерство для человека...дай мне минутку!
+Look at this dazzling necklace, isn't it beautiful!	Посмотри на это ослепительное ожерелье, разве не прекрасно!
+Ah~ surely there is no existance that can compete this item in this world.	А-ах~ наверняка в этом мире нет ничего, что могло бы с ним сравниться.
+Me.. Megingjard!	Ме.. Megingjard!
+This belt used to be worn by the greatest warrior Thor long time ago!	Этот пояс когда-то носил величайший воин Thor!
+and 1 Belt^000000...	и 1 Belt^000000...
+Muhahahahaha! I didn't imagine... give me a moment!	Му-ха-ха-ха-ха-ха! Я и не думал... дай мне минутку!
+Ah~ look at this majestic appearance...! I am overwhelmed already...	А-ах~ посмотри на этот величественный вид...! Я уже потрясён...
+....the eight legged stallion, Sleipnir?!	....восьминогий жеребец Sleipnir?!
+Unfortunately I can only produce an object...not a life.	К сожалению, я могу создать лишь предмет...а не жизнь.
+However, I can craft a pair of shoes that possess the power of Sleipnir.	Однако я могу сделать сапоги, обладающие силой Sleipnir.
+Of course, even the shoes are too valuable to be given out to a human.	Конечно, даже сапоги слишком ценны, чтобы отдавать их человеку.
+and 1 Slotted Boots^000000...	и 1 Slotted Boots^000000...
+This pair of shoes are so light, you will never feel like wearing anything on your feet with this shoes!	Эти сапоги такие лёгкие, что с ними ты вообще не будешь чувствовать, что у тебя что-то на ногах!
+Mjo!...Mjo....Mjolnir!	Мьё!...Мьё....Mjolnir!
+I haven't assured if you are qualified to possess this yet.	Я ещё не убедился, что ты достоин им владеть.
+Are you confident that you would not disgrace Thor, the greatest warrior?	Ты уверен, что не опозоришь Thor, величайшего воина?
+....sigh...	....эх...
+Somehow humans are too greedy to listen to my concern.	Люди почему-то слишком жадны, чтобы слушать мои предостережения.
+I will create it for you though. However you will realise how limitted you are to handle this item...	Впрочем, я его тебе создам. Однако ты поймёшь, насколько ограничен, чтобы справиться с этим предметом...
+40 Gold and	40 Gold и
+Although it may appear too small to be such a powerful hammer, there is no weapon that can compete to Mjolnir!	Хоть он может показаться слишком маленьким для такого могучего молота, никакое оружие не сравнится с Mjolnir!
+You...! You have	Ты...! У тебя есть
+create Gleipnir!	создать Gleipnir!
+I'm the only human on earth blessed with the ability to create Gleipnir. Aside from Dwarves, I'm the only person that can make this item!	Я единственный человек на земле, одарённый умением создавать Gleipnir. Кроме гномов, только я могу сделать этот предмет!
+Gleipnir is said to be so strong that not even the Fenrir Wolf could break it! I'm so proud that I could make this item!	Говорят, Gleipnir настолько прочен, что его не смог разорвать даже волк Fenrir! Я так горжусь, что смог сделать этот предмет!
+We are Crusaders that have been training in preparation for the Holy War that is to come.	Мы Crusader, которые тренируются, готовясь к грядущей Священной войне.
+As we our forefathers have done a thousand years ago, we shall vanquish the hordes of Demons when the day comes.	Как и наши предки тысячу лет назад, мы одолеем орды демонов, когда настанет день.
+If you have any questions about Crusaders, feel free to ask me. I may be too old and weak for fighting, but I will spread our message as much as I can.	Если у вас есть вопросы о Crusader, смело спрашивайте. Может, я слишком стар и слаб для боя, но буду нести наше послание, сколько смогу.
+feel free to ask me.	смело спрашивайте.
+Holy Cross is the first manifestation of a Crusader's faith. By making the sign of the cross, Crusader's can inflict a holy attack on their enemies.	Holy Cross — первое проявление веры Crusader. Совершая крестное знамение, Crusader могут нанести врагам святую атаку.
+Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is next; for holy judgment.	Монстров, уязвимых к святости, особенно нежить, ослепляет свет Holy Cross. Всё, что они могут, — ждать святого суда.
+Based on our latest research, the Holy Cross can inflict 4.5 times more damage than a normal attack once it is mastered.	По нашим последним исследованиям, освоенный Holy Cross может нанести в 4.5 раза больше урона, чем обычная атака.
+The righteous fury of God is given form in this destructive skill.	Праведный гнев Бога воплощён в этом разрушительном умении.
+God grants us his power so that we may punish the forces of evil, and one's rage is embodied in a giant crucifix of power.	Бог даёт нам свою силу, чтобы мы карали силы зла, и гнев воплощается в гигантском могучем распятии.
+The power of the crucifix of light can damage the enemy three times. Each strike will have five times the strength of your normal attacks.	Сила распятия из света может трижды поразить врага. Каждый удар будет впятеро сильнее обычной атаки.
+However, when Crusaders use Grand Cross, they must exercise extreme caution. The human body is too weak to fully embrace the will of God.	Однако, применяя Grand Cross, Crusader должны быть крайне осторожны. Человеческое тело слишком слабо, чтобы полностью принять волю Бога.
+Therefore, using this skill, will cause the Crusader to suffer from damage. However, this damage can be reduced to half with Faith.	Поэтому это умение наносит урон и самому Crusader. Однако Faith может уменьшить этот урон вдвое.
+In practicing what we preach, Crusaders choose to protect others by bearing the suffering of others.	Воплощая то, что проповедуем, Crusader решают защищать других, принимая на себя чужие страдания.
+The Sacrifice skill allows Crusaders to keep their comrades safe from harm by receiving the damage that was intended for them.	Умение Sacrifice позволяет Crusader уберечь товарищей от вреда, принимая урон, предназначенный им.
+It is the greatest demonstration of faith, as well as of love for your fellow man. Such an attitude is essential for a servant of God!	Это высшее проявление веры и любви к ближнему. Такое отношение необходимо для слуги Божьего!
+However, if the people you want to protect become stray away from you, you cannot use the Sacrifice skill for them unless they are close to you again.	Однако если те, кого вы хотите защитить, отдалятся от вас, вы не сможете применить к ним Sacrifice, пока они снова не окажутся рядом.
+As you visualize the suffering of those you want to protect, you'll never hesitate to sacrifice yourself.	Представляя страдания тех, кого хотите защитить, вы никогда не будете колебаться пожертвовать собой.
+Thank you, God, for granting me with a power to protect my people.	Спасибо, Боже, что дал мне силу защищать мой народ.
+Gleipnir is the essence of Megingjard which I have been researching.	Gleipnir — суть Megingjard, которую я исследую.
+It's the only binding strong enough that will allow a human to wear Megingjard around his waist.	Это единственное крепление, достаточно прочное, чтобы человек мог носить Megingjard на поясе.
+Although I can no longer fight, I've been studying how to create Gleipnir for years. I will be more than willing to create it for you if you can bring me...	Хоть я больше не могу сражаться, я годами изучаю, как создать Gleipnir. Я с радостью создам его для вас, если принесёте мне...
+^0000FF4 Cat Tread^000000,	^0000FF4 Cat Tread^000000,
+^0000FF5 Woman's Moustache^000000,	^0000FF5 Woman's Moustache^000000,
+^0000FF4 Root of Stone^000000,	^0000FF4 Root of Stone^000000,
+^0000FF3 Sputum of Bird^000000 and	^0000FF3 Sputum of Bird^000000 and
+^0000FF3 Sinew of Bear^000000,	^0000FF3 Sinew of Bear^000000,
+Why are you wandering around this sacred place? Do you not understand that we must prepare for the Holy War?	Почему вы бродите по этому святому месту? Разве вы не понимаете, что мы должны готовиться к Священной войне?
+No matter how much I explain, the ignorant never fully understand the importance of our task. The balance of power will shift when we least expect it!	Сколько ни объясняй, невежды никогда до конца не понимают важности нашей задачи. Равновесие сил изменится тогда, когда мы меньше всего будем этого ждать!
+I wish I could go back to those times when I would train Crusaders, rather than preach to the ignorant.	Хотел бы я вернуться в те времена, когда тренировал Crusader, а не проповедовал невеждам.
+I miss my Crusaders who were enthusiastic to listen to what I had to say, and carried out their orders with loyalty.	Я скучаю по своим Crusader, которые охотно меня слушали и верно исполняли приказы.
+I am wonder	Интересно,
+where they have	куда они все
+all gone now...	теперь подевались...
+Adventurer, if you the time to listen to me speak to myself, why don't you perform a task for me?	Искатель приключений, если у вас есть время слушать, как я говорю сам с собой, почему бы вам не выполнить для меня задание?
+If may be an enriching experience for you. It's possible that you'll even have a greater appreciation for Crusaders.	Это может быть для вас полезным опытом. Возможно, вы даже начнёте больше ценить Crusader.
+I want you to find the members of the 3rd squad in the 1st platoon of the 3rd company. If you happen to encounter them in your travels, please ask them how they are doing.	Я хочу, чтобы вы нашли членов the 3rd squad из the 1st platoon of the 3rd company. Если случайно встретите их в странствиях, пожалуйста, спросите, как они.
+It shouldn't be that difficult to do, and won't be a waste of your time if you are already planning to explore the world.	Это не должно быть трудно, и вы не потратите время зря, если и так собираетесь путешествовать по миру.
+All I want you to do is find my old comrades, and inform me of how they are doing.	Я хочу лишь, чтобы вы нашли моих старых товарищей и рассказали мне, как они.
+There is one problem.	Есть одна проблема.
+I don't know where they are.	Я не знаю, где они.
+You could try to find a record of residency changes by citizens of the Rune-Midgarts Kingdom in the Prontera Library...	Можете попробовать найти записи о переездах граждан королевства Rune-Midgarts в Prontera Library...
+However, the records of Crusader personnel is considered confidential, so I am not sure of whether or not you can view them.	Однако записи о личном составе Crusader считаются секретными, так что не знаю, сможете ли вы их просмотреть.
+Thank you in advance anyways.	Всё равно заранее спасибо.
+You must understand, my position requires me to remain in this area 24 hours, 7 days a week. I cannot leave without the consent of the upper hierarchy.	Понимаете, моя должность требует, чтобы я находился здесь круглосуточно, каждый день. Я не могу уйти без согласия высшего руководства.
+However, I know you have the freedom and the time to go wherever you please. I'd appreciate if you would do this for me.	Но я знаю, что у вас есть свобода и время идти куда вздумается. Я был бы благодарен, если бы вы сделали это для меня.
+My old comrades in arms. You have no idea how much I miss them...	Мои старые боевые товарищи. Вы и представить не можете, как я по ним скучаю...
+Please understand that I would not be asking this of you if it were not for the restraints of my position.	Поймите, я не просил бы вас об этом, если бы не ограничения моей должности.
+I have an obligation to this Kingdom to keep my post and inform adventurers about the Crusader class. Because of this awesome responsibility, I must remain here, ever vigilant.	Я обязан перед королевством нести службу и рассказывать искателям приключений о классе Crusader. Из-за этой огромной ответственности я должен оставаться здесь, всегда бдительным.
+If you can't understand, then you must be taking your freedom for granted...	Если вы не понимаете, то, наверное, воспринимаете свою свободу как должное...
+As far as I remember, this is the first time I have asked you to do me a favor.	Насколько помню, это впервые я прошу вас об услуге.
+Unlike you, I know the meaning of responsibility. I remain here, helping inquisitive adventurers for the sake of King and country.	В отличие от вас, я знаю, что такое ответственность. Я остаюсь здесь, помогая любознательным искателям приключений ради короля и страны.
+Know this.	Знайте вот что.
+Although the results may not be immediate, you will always be rewarded when you help others.	Хоть результат может быть не сразу, помогая другим, вы всегда получите награду.
+Please reconsider when you get the chance.	Пожалуйста, передумайте, когда будет возможность.
+You might be able to find the information from	Возможно, вы найдёте сведения в
+^0000FFThe 3rd company personnel in&out record crews^000000 in the library?	^0000FFThe 3rd company personnel in&out record crews^000000 в библиотеке?
+The last mission...? That gave the reason to disband the 1st squad of the 3rd platoon...	The last mission...? Из-за неё и расформировали 1-й отряд 3-го взвода...
+I cannot think of this seprately from the memory...bah..	Я не могу думать об этом отдельно от воспоминаний...ба..
+You know, hmm.	Знаете, хм.
+We crusaders have heirarchy...basically we have to listen to higher officers.	У нас, crusader, есть иерархия...по сути, мы должны слушаться старших офицеров.
+...If......there wasn't him at the time...	...Если бы......не он тогда...
+- After a while, he spoke to me as if he was mad. -	- Чуть позже он заговорил со мной, будто рассерженный. -
+Let's not talk about it. Just remember it as the reason to disband my squad.	Не будем об этом. Просто помните, что из-за этого расформировали мой отряд.
+Now, will you please go find ^0000FFThe 3rd company personnel in&out record crews^000000 in the library for me?	А теперь, пожалуйста, найдите для меня ^0000FFThe 3rd company personnel in&out record crews^000000 в библиотеке.
+You might be able to find the information from the library.	Возможно, вы найдёте сведения в библиотеке.
+Huh? Librarian didn't let you read the record?	А? Библиотекарь не дал вам прочитать запись?
+Umm...I guess if you try your best to convince him, he might change his mind.	Хм...Думаю, если изо всех сил постараетесь его убедить, он может передумать.
+Even if things are tough nowadays, he's just a man with a heart...	Хоть сейчас и трудные времена, он всё же человек с сердцем...
+Please I beg you, please find how my members are doing...	Умоляю, пожалуйста, узнайте, как мои бойцы...
+So did you meet them?	Так вы с ними встретились?
+Are they all okay?	Они все в порядке?
+- You told him they are all okay other than lost their meomory and having migraines.-	- Вы сказали ему, что все в порядке, разве что потеряли память и страдают мигренями.-
+- You told him what you have read from the record -	- Вы рассказали ему, что прочитали в записи: -
+- that where they are and how they are. -	- где они и как они. -
+Oh! Have you read the record? I am glad to hear that!	О! Вы прочитали запись? Рад это слышать!
+By the way...I don't trust what was wrote on paper since it's out of date...	Кстати...я не доверяю написанному на бумаге, потому что оно устарело...
+If it's possible, I hope you could go meet my members to find the latest news about them...	Если возможно, надеюсь, вы встретитесь с моими бойцами, чтобы узнать о них свежие новости...
+I mean with your ^0000FFown eyes^000000!	То есть своими ^0000FFглазами^000000!
+Please I beg you...please go find them.	Умоляю...пожалуйста, найдите их.
+I beg you...please go find them.	Умоляю...пожалуйста, найдите их.
+I cannot trust the old record...I am just being a poor old man who misses his friends.	Я не могу доверять старой записи...я лишь бедный старик, который скучает по друзьям.
+Oh~ welcome back.	О~ с возвращением.
+So did you see them all? It's been a while since I saw you last time.	Так вы всех их увидели? Давно я вас не видел.
+Umm? What? Why are you looking at me strange?	Хм? Что? Чего вы на меня так странно смотрите?
+- You tried to organize your thoughts about all those suspicions you have had -	- Вы попытались упорядочить мысли обо всех своих подозрениях: -
+- such as all the members are not on the normal condition, -	- что все бойцы не в нормальном состоянии, -
+- they lost their memory partially -	- что они частично потеряли память -
+- and about Royal Myst's comment...-	- и о словах Royal Myst...-
+- Or who is Egnigem that all members talked about? -	- Или кто такой Egnigem, о котором говорили все бойцы? -
+- All these thoughts clogged your brain so you were just talking aboutissues regarding the members that were not that important.-	- Все эти мысли заполонили вашу голову, так что вы говорили лишь о несущественных вещах насчёт бойцов.-
+?!...I cannot understand what you're talking about...you're all over the place.	?!...Не могу понять, о чём вы...вы путаетесь.
+Stop looking at me like that, talk to me something!	Не смотрите на меня так, скажите что-нибудь!
+If you are done with talking, let me excuse myself. I need to think of something.	Если вы закончили говорить, позвольте мне уйти. Мне нужно кое-что обдумать.
+- You pretended as nothing happened -	- Вы сделали вид, будто ничего не случилось, -
+- and told him about the members of the 1st squad in the 3rd platoon.-	- и рассказали ему о членах 1-го отряда 3-го взвода.-
+- Of course, you didn't tell him the whole truth but the stuffs you have read from the record plus some real news. -	- Конечно, вы не сказали ему всей правды, лишь то, что прочитали в записи, плюс немного настоящих новостей. -
+Hmm~ I see. I am so relieved to hear they are doing okay! Hahaha...	Хм~ Понятно. Мне так полегчало, что у них всё в порядке! Ха-ха-ха...
+- You felt the way of him looking at you have been slightly changed. It seemed he started guarding against you?-	- Вы почувствовали, что он стал смотреть на вас немного иначе. Казалось, он начал вас остерегаться?-
+- You felt detestableness from his smile.-	- Вы почувствовали от его улыбки отвращение.-
+- While you were talking about the result of your travel, you mentioned of Egnigem.-	- Рассказывая о результатах путешествия, вы упомянули Egnigem.-
+- He didn't seem to be agitated as though he knew something more than I did.-	- Он не казался взволнованным, будто знал что-то больше, чем вы.-
+It is too late to talk about the issue...	Говорить об этом уже поздно...
+even if I felt sorry for you to know that...?	даже если мне жаль, что вы об этом узнали...?
+However...there is nothing left that you can prove.	Однако...ничего не осталось, что вы могли бы доказать.
+Giggle giggle giggle....	Хи-хи-хи....
+Do you hate me? Do you really hate me?	Вы меня ненавидите? Правда ненавидите?
+Let me tell you what you can do.	Скажу вам, что вы можете сделать.
+Take a look at my back. You will see a judge who is in charge of all the military crimes.	Посмотрите мне за спину. Там судья, который отвечает за все военные преступления.
+It seems he will hold a trial if at least 100 people report a same crime...	Похоже, он проведёт суд, если хотя бы 100 человек сообщат об одном и том же преступлении...
+So, you can do it if you really want to reveal the issue to the public!	Так что можете это сделать, если правда хотите предать это дело огласке!
+Bah...I didn't know you would actually did it.	Ба...не думал, что вы правда это сделаете.
+Hey...you will be sorry later...	Эй...потом пожалеете...
+After all, the elite as me rules the world.	В конце концов, миром правят такие элиты, как я.
+You are not even at a level to speak to me.	Вы даже не на том уровне, чтобы говорить со мной.
+Even if you are an adventurer, you are supposed to have some experience and knowledge to have a conversation with me.	Даже как искатель приключений вы должны иметь определённый опыт и знания, чтобы со мной разговаривать.
+don't you agree?	разве нет?
+We are crusaders who prepare a holy war under the will of Odin.	Мы crusader, которые готовятся к священной войне по воле Odin.
+As we did a thousand years ago, we are waiting for the day to eliminate demons from the world.	Как и тысячу лет назад, мы ждём дня, чтобы изгнать демонов из мира.
+Welcome, friend!	Добро пожаловать, друг!
+Here in the Prontera Castle, we Crusaders are busily preparing for the Holy War that is to come.	Здесь, в замке Prontera, мы, Crusader, усердно готовимся к грядущей Священной войне.
+Let me introduce myself. My name is Max Von Shedough, the military judge! Do you have any business with me?	Позвольте представиться. Я Max Von Shedough, военный судья! У вас ко мне дело?
+^3355FFYou handed Max Von Shedough the petition against Rebarev Doug based on your investigation with Egnigem.^000000	^3355FFВы передали Max Von Shedough жалобу на Rebarev Doug, составленную по итогам вашего расследования с Egnigem.^000000
+Hm? This is serious.	Хм? Это серьёзно.
+Alright, I will investigate your claim to the best of my ability.	Ладно, я изо всех сил расследую ваше заявление.
+However, as of now, the petition you've just given me is considered classified information. Please keep this a military secret.	Однако пока жалоба, которую вы мне дали, считается секретной. Пожалуйста, храните это как военную тайну.
+Unfortunately, I'm not sure if it's possible to hold a trial against Rebarev Doug.	К сожалению, не уверен, можно ли провести суд над Rebarev Doug.
+Regrettably, it seems that he still has too much influence. Still, let me assure you that I will be trying my best I am not sure if we will hold a trial with the document you have submitted or not...	К сожалению, похоже, у него всё ещё слишком большое влияние. Однако уверяю, я стараюсь изо всех сил, хоть не уверен, состоится ли суд по поданному вами документу...
+But count on me, I am trying my best to get him indicted.	Но положитесь на меня, я изо всех сил стараюсь добиться его обвинения.
+I'm sorry sir,	Извините, господин,
+I'm sorry ma'am,	Извините, госпожа,
+but special authorization is required to browse that section. Otherwise, it's off limits.	но для просмотра этого раздела нужно особое разрешение. Иначе доступ запрещён.
+Ah, please do not touch the files at this section.	А, пожалуйста, не трогайте файлы в этом разделе.
+Some of the information there is classified, and it is therefore prohibited by the Prontera Military to browse through them.	Часть сведений здесь секретна, так что военные Prontera запрещают их просматривать.
+I'm currently in the process of searching for the classified files in that section, so that I can separate it from the information that is public domain, so I'd appreciate it if you didn't interfere with my work.	Я сейчас ищу секретные файлы в этом разделе, чтобы отделить их от общедоступных сведений, так что буду благодарен, если вы не будете мешать.
+Darn it! I can't read anything when the light is this dim! It's bad enough my eyes have gone bad...	Чёрт! Я ничего не могу прочитать при таком тусклом свете! И так зрение испортилось...
+If you're looking for a book, you ought to go search through another section.	Если ищете книгу, поищите в другом разделе.
+They should get me ^0000FFa new light^000000, otherwise I will be gone blind sooner or later...	Пусть бы они дали мне ^0000FFновую лампу^000000, а то рано или поздно я ослепну...
+?! Oh~ you have very useful stuff with you!	?! О~ у вас очень полезная вещь!
+Do you mind if I use the stuff for a while? It will be very helpful for me to find the files!	Вы не против, если я ей немного попользуюсь? Это очень поможет мне найти файлы!
+...bah. Never mind then.	...ба. Тогда неважно.
+What a kind person you are!	Какой вы добрый человек!
+Now I can believe that you really meant to help me!	Теперь я верю, что вы правда хотели мне помочь!
+Thank you, thank you so much. Now I can find the file with less worry.	Спасибо, огромное спасибо. Теперь я смогу искать файл спокойнее.
+...if it's possible, I wish you could help me to find the file...can you?	...если возможно, хотел бы, чтобы вы помогли мне найти файл...поможете?
+Thank you. It will be a good help to find the file.	Спасибо. Это очень поможет найти файл.
+Read some documents? Well, you've come here to the Library. That's a good start.	Прочитать какие-то документы? Что ж, вы пришли в библиотеку. Это хорошее начало.
+Well, as long as you know what kind of document you're looking for, you might be able to find it.	Что ж, если знаете, какой документ ищете, возможно, найдёте его.
+Just keep in mind that this particular section is off limits for now. Why don't you check the files at the front?	Только помните, что этот раздел пока закрыт. Почему бы вам не просмотреть файлы спереди?
+I've got to find that classified file as soon as I can!	Мне нужно как можно скорее найти тот секретный файл!
+Hmm...? Hey, haven't I told you already?	Хм...? Эй, разве я вам уже не говорил?
+The public is prohibited from browsing the files in this section! How many times do I need to repeat myself?	Публике запрещено просматривать файлы в этом разделе! Сколько раз мне повторять?
+Hmm. Well, I'd gladly accept your help if it weren't for the fact that I cannot allow classified information to be released to the public.	Хм. Что ж, я бы охотно принял вашу помощь, если бы не то, что я не могу допустить разглашения секретных сведений.
+I have no idea how something so important was shuffled into the files here in Prontera Library, but we can't allow the public to access it.	Понятия не имею, как что-то настолько важное попало в файлы здесь, в Prontera Library, но мы не можем позволить публике доступ к нему.
+Still, that file doesn't seem to be that important, but I still have to waste my time on finding it...	Впрочем, тот файл не кажется таким уж важным, но мне всё равно приходится тратить время на его поиски...
+Damn, my eyes are sore. Working as a government official is easy except for the times when the bureaucrats make you do stuff like this.	Чёрт, глаза болят. Быть государственным служащим легко, разве что когда бюрократы заставляют делать такое.
+I think I'm going to go insane looking for this file...!	Кажется, я сойду с ума, ища этот файл...!
+Huh...? Did you just say that you wanted to help me? Sure, I'd appreciate it.	А...? Вы только что сказали, что хотите мне помочь? Конечно, буду благодарен.
+Um, you're not even supposed to know what kind of file I'm looking for. Even if you did, I'm not allowed to show you what's inside!	Э-э, вы даже не должны знать, какой файл я ищу. А даже если бы знали, мне нельзя показывать вам, что внутри!
+Hmm. I'm not really allowed to disclose any information related to that file. I'm sorry about that.	Хм. Мне нельзя разглашать никаких сведений о том файле. Извините.
+But isn't the file about...	Но разве файл не о...
+Hmm...? How did you know about that?	Хм...? Откуда вы об этом знаете?
+Errmmm... I don't think so....?	Э-э-хм... Не думаю....
+Ah, please do not touch files in this section. Usually, it's public domain but it seems that a classified file managed to get misplaced there.	А, пожалуйста, не трогайте файлы в этом разделе. Обычно они общедоступны, но, похоже, туда случайно попал секретный файл.
+For now, I cannot let anyone without special authorization to look through that section. I must find that file and send it to the Prontera military as soon as I can.	Пока что я не могу пустить в этот раздел никого без особого разрешения. Мне нужно как можно скорее найти тот файл и отправить его военным Prontera.
+Ergh! This light isn't bright enough for my eyes. They're starting to get sore again...	Ох! Этот свет для моих глаз слишком слабый. Они снова начинают болеть...
+So what brings you here? If you're looking for something in particular, you should try another section.	Так что вас привело? Если ищете что-то конкретное, попробуйте другой раздел.
+Grrrrrrr~ I told you already!	Гр-р-р-р~ Я же уже говорил!
+Files at this section are not for public exhibition, okay?	Файлы в этом разделе не для публичного просмотра, ясно?
+Why do you make me repeat the same thing over and over again?	Зачем вы заставляете меня повторять одно и то же снова и снова?
+They should get me a new light, otherwise I will be gone blind sooner or later...	Пусть бы они дали мне новую лампу, а то рано или поздно я ослепну...
+Um? How do you know what file I am looking for?	Э? Откуда вы знаете, какой файл я ищу?
+You don't even know what is written inside?	Вы даже не знаете, что там написано?
+Stop interrupting me, leave!	Хватит мне мешать, уходите!
+Hmm. I am not supposed to reveal anything related to the file.	Хм. Мне нельзя разглашать ничего об этом файле.
+Isn't the file about...	Разве файл не о...
+Maybe... Maybe not~	Возможно... А возможно, и нет~
+Hmm? So did you find it? I've been searching for that file for a long time, but I haven't been able to find it.	Хм? Так вы его нашли? Я давно ищу этот файл, но никак не могу найти.
+I'll go ahead and search the right side, so do you think you could search the left?	Я поищу справа, так что вы могли бы поискать слева?
+Did you find it yet? All this time, and I still haven't been able to dig up that file.	Вы уже нашли? Столько времени, а я всё ещё не могу откопать этот файл.
+I'll go ahead and check the left side, so would you look for it in the middle or the right side?	Я проверю левую сторону, так что вы посмотрите посередине или справа?
+Ah! There it is!	А! Вот он!
+Thank you so much! I'm glad to see that there are still kind and thoughtful people like you in the world.	Огромное спасибо! Рад видеть, что в мире ещё есть такие добрые и внимательные люди, как вы.
+I really want to give you something to show you my gratitude, but I've got to send this back to the Prontera Military right away.	Я очень хочу что-то вам дать в знак благодарности, но должен немедленно отправить это военным Prontera.
+I want to read the document.	Я хочу прочитать документ.
+Oh, right, you mentioned that, didn't you? It doesn't seem seem so important, but I'm not really quite sure...	О, точно, вы же об этом говорили? Он не кажется таким уж важным, но я не совсем уверен...
+Well, it couldn't hurt if I made a copy of this first for you to read, but first I'll need some materials.	Что ж, не повредит, если я сначала сделаю для вас копию, но сначала мне понадобятся материалы.
+I'll even cast the search magic on it, so that it'll be just like the original. All right, I need the following things to make a copy...	Я даже наложу на неё поисковую магию, чтобы она была как оригинал. Ладно, чтобы сделать копию, мне нужно...
+Please get those as soon as possible, and I'll be here making the other preparations to make a copy.	Пожалуйста, достаньте это как можно скорее, а я здесь подготовлю остальное для копирования.
+Also, I'll keep this copy in the Library for you to read, and to prevent it from being leaked to the public. So you'll have to come visit each time you wish to read it.	А ещё я буду хранить эту копию в библиотеке, чтобы вы могли её читать и чтобы она не попала к публике. Так что придётся приходить сюда каждый раз, когда захотите её прочитать.
+Okay, now... Come back here as soon as you can.	Ладно, а теперь... Возвращайтесь как можно скорее.
+Oh, you came back. I didn't expect you to return here so quickly. Whatever's inside must be really important for you to know.	О, вы вернулись. Не думал, что вы вернётесь так быстро. Наверное, вам очень важно знать, что внутри.
+Anyway, please give me a moment while I make that copy for you.	Как бы там ни было, дайте мне минутку, пока я сделаю для вас копию.
+Alright then... I'll see you in a bit.	Что ж... Увидимся чуть позже.
+Have you forgotten what you need to make a copy? Alright, let me tell you again...	Вы забыли, что нужно для копии? Ладно, скажу ещё раз...
+Please come back with those items as soon as you can.	Пожалуйста, возвращайтесь с этими предметами как можно скорее.
+There you go. As I thought, the document didn't seem to contain any crucially important data.	Вот, пожалуйста. Как я и думал, документ, похоже, не содержал никаких сверхважных данных.
+Just remember, this copy needs to stay in the Prontera Library. That means you have to come back if you need to read the document again.	Только помните: эта копия должна оставаться в Prontera Library. То есть, чтобы снова прочитать документ, придётся возвращаться.
+Welcome, my friend! So, what do you need today?	Добро пожаловать, друг! Что вам сегодня нужно?
+- Search Magic Initiated -	- Поисковая магия запущена -
+- Please enter a keyword. -	- Пожалуйста, введите ключевое слово. -
+- search with the keyword : Crusader -	- поиск по ключевому слову: Crusader -
+Crusader : Warriors that prepare themselves for a holy war. They are selected from well-experienced and religious swordsmen.	Crusader: воины, готовящиеся к священной войне. Их выбирают из опытных и набожных мечников.
+Any data regarding the military power is confidential, cannot be searched.	Любые данные о военной силе секретны, их нельзя искать.
+This document is specified with the personnel in&out record of the 3rd company.	В этом документе указаны записи о прибытии и убытии личного состава the 3rd company.
+The 3rd company : Crusaders.	The 3rd company: Crusader.
+The 3rd comany is known as organized with the best members of crusaders,	Известно, что the 3rd company состоит из лучших crusader,
+there have been no report regarding the personnel in&out record of this company. However,	и никаких сообщений о прибытии и убытии личного состава этой роты не было. Однако
+The 3rd squad in the 1st platoon of the 3rd comany was an exception of that case,	The 3rd squad в the 1st platoon of the 3rd company был исключением,
+the members of the 1st squad were all retired or transfered to other forces.	все члены 1-го отряда ушли в отставку или перевелись в другие части.
+Specific information can be searched within the article about the 1st platoon.	Конкретные сведения можно найти в статье о the 1st platoon.
+Each company consists of 4 platoons, and this is only one record regarding the 3rd squad of the 1st platoon.	Каждая рота состоит из 4 взводов, и это лишь одна запись о the 3rd squad of the 1st platoon.
+Specific information can be searched within the article about the 3rd squad.	Конкретные сведения можно найти в статье о the 3rd squad.
+Member list who participated in ^0000FFthe last mission^000000.	Список членов, участвовавших в ^0000FFthe last mission^000000.
+The upper part decided to disband the 3rd squad which was the best search party of the crusader force after the following mission.	После этой миссии руководство решило расформировать the 3rd squad, лучший поисковый отряд сил crusader.
+The 3rd squad was secretly assigned to track down ^0000FFthe signs of God^000000 under a command from the royal court.	The 3rd squad тайно получил задание выследить ^0000FFзнаки Бога^000000 по приказу королевского двора.
+During the mission, an unexpected incident happened.	Во время миссии произошёл непредвиденный инцидент.
+A member started second guessing the squad leader's leadership and ^0000FFacting on his own authority^000000.	Один член начал сомневаться в руководстве командира отряда и ^0000FFдействовать на своё усмотрение^000000.
+It resulted in a factional dispute. In order to solve the problem, the leader held a meeting with the others.	Это привело к расколу. Чтобы решить проблему, командир провёл совещание с остальными.
+Based on other's opinions, the squad leader concluded the member's behaviour as ^0000FFinsubordination^000000,	На основе мнения остальных командир отряда признал поведение этого члена ^0000FFнеповиновением^000000,
+and he and other members did a physical punishment onto the member. The member was reported to be injured and dropped from the squad during the mission.	и он вместе с остальными членами физически наказал его. По сообщениям, этот член был ранен и выбыл из отряда во время миссии.
+Due to this disgraceful incident, the 3rd squad could not complete the mission.	Из-за этого позорного инцидента the 3rd squad не смог завершить миссию.
+And because of the unsatisfying mission result, the 3rd squad leader was pressed hard by the 1st platoon leader and the 3rd company commendant.	А из-за неудовлетворительного результата миссии на командира the 3rd squad сильно давили командир the 1st platoon и комендант the 3rd company.
+The 3rd company commandant proposed disband of the 3rd squad to upper hierarchy and his proposal was accepted.	Комендант the 3rd company предложил высшему руководству расформировать the 3rd squad, и его предложение приняли.
+After the 3rd squad was disbanded, the members including the squad leader were sent to diciplinary retraining for 3 moths. After that retraining, all of them were transfered to the other squad.	После расформирования the 3rd squad его членов вместе с командиром отправили на 3 месяца на дисциплинарную переподготовку. После неё всех перевели в другие отряды.
+Currently Rebarev Doug who was the 3rd squad leader at the time have been researching the signs of God based on the mission result.	Сейчас Rebarev Doug, тогдашний командир the 3rd squad, исследует знаки Бога на основе результатов миссии.
+And the research was ordered by the King of Rune-Midgarts Kingdom.	А исследование приказал провести король королевства Rune-Midgarts.
+Each company consists of 4 platoons and this is the first of the four.	Каждая рота состоит из 4 взводов, и это первый из четырёх.
+The 1st platoon of the 1st company, Crusader force.	The 1st platoon of the 1st company, силы Crusader.
+Suggested to search 'Company' a higher rank keyword.	Советуем искать более высокое ключевое слово 'Company'.
+Each platoon consists of 4 squads and this is the third of the four.	Каждый взвод состоит из 4 отрядов, и это третий из четырёх.
+Suggested to search 'Platoon' a higher rank keyword.	Советуем искать более высокое ключевое слово 'Platoon'.
+Generally a squad has 8 members within.	Обычно в отряде 8 членов.
+- No result has been found.- Suggested to enter a specific name of the force for a better research.-	- Ничего не найдено.- Для лучшего поиска советуем ввести конкретное название части.-
+The 3rd company : Crusaders. Known as organized with the best members...	The 3rd company: Crusader. Известно, что состоит из лучших членов...
+- No result has been found.- Suggested to enter a more specific keyword.-	- Ничего не найдено.- Советуем ввести более конкретное ключевое слово.-
+- No result has been found. -	- Ничего не найдено. -
+The former leader of the 3rd squad in the 1st platoon of the 3rd company.	Бывший командир the 3rd squad в the 1st platoon of the 3rd company.
+Has been in service as an instructor... Also he's in charge of a research...	Служит инструктором... А ещё отвечает за исследование...
+^FF0000This word is prohibited to research.^000000	^FF0000Это слово запрещено для поиска.^000000
+The former member... Has been in service as a weapon quartermaster in Geffen.	Бывший член... Служит интендантом оружия в Geffen.
+Current location : Blacksmith guild, Geffen.	Текущее местонахождение: гильдия Blacksmith, Geffen.
+The former member... Retired and went back to his home town, Morroc.	Бывший член... Ушёл в отставку и вернулся в родной город, Morroc.
+Has been in service as a recruiting officer in Alberta... Current location : Near Alberta port.	Служит вербовщиком в Alberta... Текущее местонахождение: у порта Alberta.
+Retired and went to Al De Baran... Reported to submit a resume to the Kafra corporation.	Ушёл в отставку и уехал в Al De Baran... По сообщениям, подал резюме в корпорацию Kafra.
+Has been in service in Comodo... Current duty is unknown. Location : A casino in Comodo.	Служит в Comodo... Текущая должность неизвестна. Местонахождение: казино в Comodo.
+Security officer of Jawaii... Location : A tavern in Jawaii.	Офицер безопасности Jawaii... Местонахождение: таверна в Jawaii.
+- No result has been found.-	- Ничего не найдено.-
+- Search magic is being shut down.-	- Поисковая магия выключается.-
