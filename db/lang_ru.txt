@@ -75071,3 +75071,603 @@ Isn't that better for you	Разве это не лучше для тебя,
 than hurting me?	чем обижать меня?
 Ok, tell me the story.	Ладно, расскажи историю.
 Certainly, trust me.	Конечно, доверяй мне.
+The problem is...	Проблема в том...
+if you give me a hand.	если поможешь мне.
+Heeeeek,	Хи-и-и-ик,
+'Hmm... what should I do...'	«Хм... что же мне делать...»
+You think more...	Подумай ещё...
+What do you want from me...	Чего ты от меня хочешь...
+You just need to help little,	Тебе нужно лишь немного помочь,
+really little...	правда чуть-чуть...
+Well, did you change your mind?	Так что, ты передумал?
+Ok, let's try.	Ладно, попробуем.
+Let me think more...	Дай ещё подумаю...
+Let me see...where the season spell...	Дай-ка гляну...где же то сезонное заклятие...
+rummaging..	роется..
+Ah, here it is... I found it!	А, вот оно... Нашла!
+Hoook~ Hoook~	Ху-ук~ Ху-ук~
+-What a dusty old book!-	-Какая пыльная старая книга!-
+Well, open your ears.	Что ж, слушай внимательно.
+It is so rare around here that	Это такое редкое в этих краях, что
+it is not easy for you to remember at once.	тебе нелегко будет запомнить всё сразу.
+Above all,	Прежде всего
+I need 20 Grasshopper's Legs...	мне нужны 20 Grasshopper's Leg...
+Cough, cough,	Кхе, кхе,
+Kaaak, Kaaaaak	Ка-а-ак, Ка-а-а-ак
+Sniff, sniff.	Шмыг, шмыг.
+5 Spawn...	5 Spawn...
+eh... and...	э-э... и...
+20 Wings Of Red Bat...	20 Wing Of Red Bat...
+a glue, no, to cast a spell	клей, нет, чтобы наложить заклятие
+10 Sticky Mucus...	10 Sticky Mucus...
+...Are you sure?	...Ты уверена?
+A glue? You want me to kill you?!	Клей? Хочешь, чтобы я тебя убил?!
+Yes, yes, I am certain. Why don't you trust me...	Да, да, я уверена. Почему ты мне не веришь...
+I am coughing now, so do not disturb me,	Я сейчас кашляю, так что не мешай мне,
+you write them down.	а ты записывай.
+No, It just...	Нет, просто...
+Ehhh, terrible.	Э-э-эх, ужас.
+Hey, relax your hand and	Эй, расслабь руку и
+keep writing.	пиши дальше.
+Forget the Sticky Mucus...	Забудь про Sticky Mucus...
+Where were we...	На чём мы остановились...
+Cough, cough, cough!	Кхе, кхе, кхе!
+Ah, yes. Next elements are	А, да. Следующие составляющие
+essential.	обязательны.
+10 Witched Starsand	10 Witched Starsand
+10 Fine Grits...	10 Fine Grit...
+Hooook, hooook~	Ху-у-ук, ху-у-ук~
+Ekkkk, what a dusty book!	Э-э-экх, какая пыльная книга!
+Next is for	Дальше нужно
+something hot.	что-то горячее.
+1 Detonator	1 Detonator
+5 Red Blood,	5 Red Blood,
+and 10 Burning Hearts.	и 10 Burning Heart.
+Ah, and I need	А, и мне нужен
+a 1, 2, or 3 carat	на 1, 2 или 3 карата
+^ff0000Diamond^000000.	^ff0000Diamond^000000.
+Ok, I am repeating the items.	Ладно, повторяю предметы.
+Eh, they are...	Э-э, это...
+^ff000020 Grasshopper's Legs,	^ff000020 Grasshopper's Leg,
+5 Spawn,	5 Spawn,
+20 Wing Of Red Bat,	20 Wing Of Red Bat,
+10 Sticky Mucus,	10 Sticky Mucus,
+10 Witched Starsand^000000...	10 Witched Starsand^000000...
+^ff000010 Fine Grit,	^ff000010 Fine Grit,
+1 Detonator,	1 Detonator,
+10 Burning Heart^000000 and,	10 Burning Heart^000000 и
+^ff00001 Diamond^000000.	^ff00001 Diamond^000000.
+I am preparing to make it,	Я готовлюсь это сделать,
+you should get me them quickly. Cough, cough!	а ты поскорее мне их достань. Кхе, кхе!
+Ehhh... You came back early.	Э-э-эх... Ты рано вернулся.
+I'm almost prepared..	Я почти готова..
+Did you get	Ты добыл
+all of the items?	все предметы?
+Right, you got them all.	Да, ты добыл всё.
+With this amount.. For some time...	С таким количеством.. На какое-то время...
+No, to make the Secret Medicine,	Нет, чтобы сделать Тайное Снадобье,
+These are enough, cough.	этого достаточно, кхе.
+Let me see, we have all	Посмотрим, у нас есть всё,
+that we need...	что нужно...
+Huk!	Хук!
+Eh... I mean...	Э-э... то есть...
+Have you heard the story of	Ты слышал историю о
+a dragon sleeping for a long time?	драконе, который долго спит?
+Next thing that I need is	Следующее, что мне нужно, —
+something from that dragon, kkkk.	кое-что от того дракона, к-к-к-к.
+You can find a funny-shaped bottle	В логове дракона ты найдёшь
+in the dragon's lair.	бутылку забавной формы.
+It's a gourd bottle that can	Это бутылка-тыква, которая может
+contain people's speech.	вмещать человеческую речь.
+I must have this.	Она мне непременно нужна.
+I don't know how strong you are,	Не знаю, насколько ты силён,
+but I would like to recommend that	но советую тебе
+you avoid fighting that dragon, Kaaaaak~	не сражаться с тем драконом, Ка-а-а-ак~
+Then, release me.	Тогда отпусти меня.
+I want to do something,	Я хочу кое-что сделать,
+...but, my life is the priority. Yes, it is... Cough, cough!	...но моя жизнь превыше всего. Да-да... Кхе, кхе!
+I think	Думаю,
+I need more, cough, cough!	мне нужно больше, кхе, кхе!
+I am not able to do	Я не могу ничего
+anything without them.	сделать без них.
+I am repeating the items in the list,	Повторяю предметы из списка,
+you should get them all, kaaaaak!	ты должен добыть их все, ка-а-а-ак!
+20 Wings Of Red Bat	20 Wing Of Red Bat
+10 Witch Starsand^000000...	10 Witch Starsand^000000...
+5 Red Blood	5 Red Blood
+10 Burning Hearts^000000 and	10 Burning Heart^000000 и
+Cough, cough.	Кхе, кхе.
+Hu, I talked so much	Ху, я так много говорила,
+that it hurts me, Kaaaak~	что аж болит, Ка-а-а-ак~
+Ehhh... You came back earlier.	Э-э-эх... Ты вернулся раньше.
+I almost prepared	Я почти приготовила
+all of them?	их все?
+With this amount.. For some time......	С таким количеством.. На какое-то время......
+No, to make the Secret Medicine.	Нет, чтобы сделать Тайное Снадобье.
+Ehhh...	Э-э-эх...
+20 Wings Of Red Bat,	20 Wing Of Red Bat,
+It is very, very hard to return alive	Очень-очень трудно вернуться живым
+from a lair of a dragon	из логова дракона
+without strength and courage.	без силы и мужества.
+Unless you want to be killed,	Если не хочешь погибнуть,
+you'd better forget	лучше забудь
+the magic gourd bottle, cough!	про волшебную бутылку-тыкву, кхе!
+Akkkk?	А-а-акх?
+Did you really bring it	Ты правда принёс её
+from the lair of the dragon...?	из логова дракона...?
+You are superbly great.	Ты просто непревзойдённый.
+I don't know whether	Не знаю, ты
+you killed the dragon or	убил дракона
+you just stole it from the dragon,	или просто её украл,
+either way I don't care.	мне всё равно.
+It is great that	Отлично, что
+you've returned alive	ты вернулся живым
+from the lair of the dragon, cough!	из логова дракона, кхе!
+Here, I told you before that	Вот, я ведь говорила тебе, что
+this gourd bottle can	эта бутылка-тыква может
+contain people's speech	вмещать человеческую речь
+The next thing that we have to do	Следующее, что нам нужно сделать, —
+is to receive sincere speeches from	собрать этой бутылкой искренние слова
+people with this bottle.	людей.
+The important thing is that	Важно то, что
+you cannot force them to speak.	их нельзя заставлять говорить.
+For example, you cannot tell them	Например, нельзя говорить им,
+to say 'I don't want winter to come.'	чтобы они сказали «Я не хочу, чтобы пришла зима».
+You should have them	Нужно, чтобы они
+speak naturally.	сказали это естественно.
+Ah, one more thing that	А, и ещё одно, что
+you have to take care to remember.	нужно хорошо запомнить.
+You need to have the	Тебе нужны
+voices of three people.	голоса трёх людей.
+From a child, a young person and a	Ребёнка, молодого человека и
+middle aged person.	человека среднего возраста.
+The magic is not just witchcraft	Эта магия — не просто колдовство
+This type of magic is effective	Такая магия действует
+only by embodying the desires of people.	лишь воплощая желания людей.
+Take care of yourself, cough, cough.	Береги себя, кхе, кхе.
+Unless you want to be killed	Если не хочешь погибнуть
+To make the magic,	Чтобы создать магию,
+I need you to contain	мне нужно, чтобы ты собрал
+the wish phrase 'I don't want winter to come.'	желание «Я не хочу, чтобы пришла зима».
+from the three people, kkk.	от трёх людей, к-к-к.
+But, one thing that you need to remember	Но одно нужно помнить:
+is, do not force them to say it!	не заставляй их это говорить!
+Next,	Дальше,
+you should contain the word from	ты должен собрать слова
+a child, a young man and a middle aged man.	ребёнка, юноши и мужчины среднего возраста.
+Well, take care of yourself.	Что ж, береги себя.
+My place has been revealed, cough, cough.	Моё убежище раскрыли, кхе, кхе.
+because of you!	из-за тебя!
+What did you do outside?	Что ты там натворил?
+The soldiers of the Csar are	Солдаты Царя
+surrounding here so that	окружили это место, так что
+I cannot go out.	я не могу выйти.
+Did you do	Ты сделал
+what I told	то, что я тебе
+you to do?	говорила?
+Anyway, give me the bottle and	Как бы то ни было, дай мне бутылку и
+think about	подумай,
+what to do, cough!	что делать, кхе!
+Where is the Gourd Bottle?	Где Бутылка-тыква?
+I can't do anything without it.	Без неё я ничего не могу.
+This bottle will be	Эта бутылка понадобится
+used later and now,	позже, а теперь
+the last step remains	остался последний шаг,
+to complete the work.	чтобы завершить работу.
+Pass me the book.	Подай мне книгу.
+My abilities are deteriorating	Мои способности слабеют,
+and magic should only be	а магию должен творить
+done by a single person.	один человек.
+So, you must compound the materials yourself,	Так что ты должен смешать материалы сам,
+kaaaaak!	ка-а-а-ак!
+I know it is hard to do,	Знаю, это трудно,
+but it is the magic that	но это магия, которая
+embodies and reveals	воплощает и раскрывает
+people's desires.	желания людей.
+It is useless unless you put your	Она бесполезна, если ты не приложишь
+full effort into it, cough!	всех усилий, кхе!
+Ok, you see that book??	Ладно, видишь ту книгу??
+The letters on the book 	Буквы в книге
+are illegible,	неразборчивы,
+But you'll be able to read it 'cuz	Но ты сможешь её прочитать, потому что
+I added comments under the lines for you.	я добавила для тебя пометки под строками.
+Read carefully and just follow what	Читай внимательно и просто делай то,
+it tells you.	что там написано.
+The magic is complete.	Магия завершена.
+Do your best,	Старайся изо всех сил,
+Cough!	Кхе!
+Magic does not come from	Магия не берётся
+something mysterious.	из чего-то таинственного.
+It is your effort	Именно твои усилия
+that makes magic.	творят магию.
+There is a saying,	Есть поговорка:
+if you really want it,	если правда чего-то хочешь,
+it will happen, cough!	то оно случится, кхе!
+Here, according to the book	Вот, согласно книге,
+put the materials in the pot and	положи материалы в котёл и
+boil them for some time.	повари их какое-то время.
+Ehmmm...	Э-э-эм...
+Don't you think that	Тебе не кажется, что
+something is wrong?	что-то не так?
+Well, try it again.	Что ж, попробуй ещё раз.
+We still have enough materials.	У нас ещё достаточно материалов.
+Let me see, hmm!	Посмотрим, хм!
+Hmm, this might be your first time, but	Хм, может, это твой первый раз, но
+this is good.	это хорошо.
+You may be talented, kkkk.	Может, ты талантлив, к-к-к-к.
+Now then, we are in the final step.	Теперь мы на последнем шаге.
+I'll put the medicine in the bottle,	Я налью снадобье в бутылку,
+you break it by dropping it	а ты разбей её, бросив
+in the center of the town.	посреди города.
+If you do this, what the villagers want	Если так сделаешь, то, чего хотят сельчане,
+will be happening,	сбудется
+forever.	навсегда.
+You just drop the bottle	Просто брось бутылку
+in the middle of the village	посреди деревни,
+to break it.	чтобы она разбилась.
+And then,	А потом,
+It doesn't matter to me	мне всё равно,
+if you tell the whole town or	расскажешь ли ты всему городу, или
+report to the Csar to be praised.	доложишь Царю, чтобы тебя похвалили.
+But, don't come back to me, cough, cough.	Но не возвращайся ко мне, кхе, кхе.
+Hey,	Эй,
+I told you	я ведь говорила тебе
+to never come back, cough.	никогда не возвращаться, кхе.
+Stop disturbing me.	Хватит меня беспокоить.
+-Beside the pot,	-Рядом с котлом
+There is an unusually large book.	лежит необычайно большая книга.
+The letters are in disarray and	Буквы в беспорядке,
+some of them, I can't understand.	и некоторые из них я не понимаю.
+The comments by Baba Yaga	Пометки Бабы-Яги
+help me read some of them.-	помогают мне прочитать некоторые из них.-
+-Ok, time to read it.-	-Ладно, пора читать.-
+...Therefore, this spell is	...Поэтому это заклятие
+particularly good among our mighty ones.	особенно хорошо среди наших могущественных.
+Usually, the magic is considered	Обычно магию считают
+as a contract with evil.	сделкой со злом.
+But, the following is not the power	Но дальше речь идёт не о силе
+of Hell but of Nature and the spirit of humans.	Ада, а о силе Природы и человеческого духа.
+I already told you that this spell	Я уже говорила тебе, что это заклятие
+has 2 features as follows.	имеет 2 такие особенности.
+First, it changes natural phenomenon.	Во-первых, оно меняет природные явления.
+Unlike the idea from foolish scholars,	Вопреки мнению глупых учёных,
+this world is composed of invisible and precise orders.	этот мир состоит из невидимых и точных порядков.
+The things that people call	То, что люди называют
+miracles are made by stimulating	чудесами, творится, когда эти порядки стимулируют
+them or simply altering their arrangement.	или просто меняют их расположение.
+Most of the spells for weather	Большинство заклятий для изменения
+changing are included in them and	погоды относятся к ним, и
+they require a high level of comprehension.	они требуют высокого уровня понимания.
+The orders of this world are not simply aligned.	Порядки этого мира не просто выстроены.
+It is almost impossible to observe	Почти невозможно наблюдать
+the smallest and detailed part of	мельчайшую и детальнейшую их часть
+them and completely understand their structure	и полностью понять их строение
+However, it is not that difficult	Однако не так уж трудно
+to repeat the spells that are already made.	повторять уже созданные заклятия.
+This thick spell book is for that purpose.	Эта толстая книга заклятий именно для этого.
+That? That's just the preface?!	Это? Это лишь предисловие?!
+...The second feature is	...Вторая особенность в том, что
+This spell book represents the desire of mankind.	эта книга заклятий отражает желания человечества.
+Their spirit is so great,	Их дух так велик,
+sometimes flames in their hearts	что иногда пламя в их сердцах
+are embodied and become reality.	воплощается и становится реальностью.
+Now, practice one of the spells for weather.	А теперь попробуй одно из заклятий погоды.
+You have to go to a damp and deserted place,	Нужно пойти в сырое и безлюдное место
+and have a pot of melting materials	и иметь котёл с расплавленными материалами
+along with the spirit of the caster.	вместе с духом заклинателя.
+The next spells should be conducted	Следующие заклятия нужно выполнять
+through the exact process.	точно по процессу.
+If you realize that something is	Если заметишь, что что-то
+wrong, you'd MUST stop immediately.	не так, ты ОБЯЗАН немедленно остановиться.
+To prevent the ordinary from	Чтобы обычные люди не
+abusing the magic,	злоупотребляли магией,
+the narratives of the materials are metaphors,	описания материалов — это метафоры,
+but, whoever understands this can	но кто это понимает, тот сможет
+read everything in it.	прочитать в ней всё.
+It just accounts for the spell.	Здесь лишь объясняется заклятие.
+What a long preface.	Какое длинное предисловие.
+I'll mark this spot.	Отмечу это место,
+so I can easily find the mixing	чтобы в следующий раз легко найти
+process next time...	процесс смешивания...
+^0000ffSeasonal Magic^000000:^ff0000Eternal Summer^000000	^0000ffСезонная магия^000000:^ff0000Вечное лето^000000
+First of all, you need to put and	Прежде всего нужно положить и
+mix the first 3 things in a pre-heated pot.	смешать первые 3 вещи в разогретом котле.
+The extended arms of those who stalk at night,	Распростёртые руки тех, кто охотится ночью,
+The rotten mixture of plants and animals,	Гнилая смесь растений и животных,
+and the limbs of one going forward,	и конечности того, кто идёт вперёд,
+who wants to run backward.	но хочет бежать назад.
+This first stage should be complete.	Этот первый этап должен быть завершён.
+Just after this stage, the mixture	Сразу после этого этапа смесь
+will barely show any alteration.	едва изменится.
+After this, you must add the liquid	После этого нужно добавить жидкость,
+that aids all life and stir 20 times.	которая питает всё живое, и размешать 20 раз.
+At this point you will certainly	На этом этапе ты непременно
+see its color and smell changing.	увидишь, как меняются её цвет и запах.
+Remember that if you realize that	Помни: если заметишь, что
+something is wrong, you must stop and start over.	что-то не так, нужно остановиться и начать сначала.
+Following these precise steps are	Соблюдать эти точные шаги —
+most important when working on magic.	самое важное в работе с магией.
+Next, 2 things must be put in the pot.	Дальше в котёл нужно положить 2 вещи.
+First, objects that are seen when	Во-первых, то, что видно, когда
+looking at the night sky.	смотришь на ночное небо.
+Second the pretty mass of earth,	Во-вторых, красивый комок земли,
+slipping through even when watered.	который просачивается даже смоченный.
+You should check if it's smell has changed.	Нужно проверить, изменился ли её запах.
+Then stir it well 15 times.	Потом хорошо размешай 15 раз.
+It's color will change.	Её цвет изменится.
+The final ingredients will be those	Последними ингредиентами будут те,
+that contain heat.	которые содержат жар.
+You must follow the order.	Нужно соблюдать порядок.
+Stones that have the attribute of sun,	Камни, обладающие свойством солнца,
+brains of a marine sphere,	мозг морской сферы,
+the organ of passion,	орган страсти
+and a stone that cannot be cut.	и камень, который нельзя разрезать.
+Once the final ingredient is placed in the pot,	Как только последний ингредиент окажется в котле,
+It will be over.	всё будет готово.
+The solution must be sprinkled at	Раствор нужно разбрызгать в
+the place where you want to affect,	том месте, где хочешь повлиять
+the changing of the seasons.	на смену времён года.
+I'll mark this page so that I	Отмечу эту страницу, чтобы
+know where to read next time.	знать, откуда читать в следующий раз.
+Read from the preface.	Читать с предисловия.
+Read from the marked page.	Читать с отмеченной страницы.
+-This book is the magic book that	-Эта книга — книга магии, которая
+helped me make the medicine, but,	помогла мне сделать снадобье, но
+I never want to read it again.-	я больше никогда не хочу её читать.-
+-It's an unusually large book laid down, open.-	-Здесь лежит раскрытая необычайно большая книга.-
+-It is a very dirty pot.	-Это очень грязный котёл.
+Something is boiling	Что-то кипит.
+Baba Yaga might have done something	Баба-Яга, наверное, что-то
+with it.	с ним делала.
+Well, let's get it started.-	Что ж, начнём.-
+-Something is still being boiled in the pot.	-В котле всё ещё что-то кипит.
+What am I going to do?-	Что же мне делать?-
+Put the materials in it.	Положить в него материалы.
+Pour water in it.	Налить в него воды.
+Stir it up.	Размешать.
+It is over!	Готово!
+Powder Of Wing Of Bat	Порошок из крыльев летучей мыши
+Liquid Of Spawn	Жидкость из Spawn
+Starsand Of Witch	Звёздный песок ведьмы
+-I put the Powder Of Wing Of Bat in the pot.	-Я кладу Порошок из крыльев летучей мыши в котёл.
+Its smell slightly changes.-	Его запах немного меняется.-
+It's color slightly changes.-	Его цвет немного меняется.-
+-I put the Liquid Of Spawn in the pot.	-Я кладу Жидкость из Spawn в котёл.
+-I put the Grasshopper's Leg in the pot.	-Я кладу Grasshopper's Leg в котёл.
+-I put the Starsand Of Witch in the pot.	-Я кладу Звёздный песок ведьмы в котёл.
+-I put the Fine Grit in the pot.	-Я кладу Fine Grit в котёл.
+-I pour water in the pot a little.	-Я немного наливаю воды в котёл.
+The liquid has become thin.	Жидкость стала жидкой.
+No other remarkable changes	Других заметных изменений
+have happened.-	не произошло.-
+-I stir it up	-Я несколько раз размешиваю её
+with a stick several times.	палочкой.
+I will tell Baba Yaga that	Я скажу Бабе-Яге, что
+the work has been done.	работа сделана.
+-The liquid has been changed	-Жидкость изменилась
+and is now bubbling.	и теперь булькает.
+It seems to have shrunk,	Кажется, её стало меньше,
+but not by much.-	но ненамного.-
+-Anyway, the first step is done	-Как бы то ни было, первый шаг сделан,
+let's go on the next stage.-	переходим к следующему этапу.-
+-Well, What am I going to do?-	-Что ж, что мне делать?-
+-I put the Powder Of Wing Of Bat in it.	-Я кладу в него Порошок из крыльев летучей мыши.
+It's smell drastically changes.-	Его запах резко меняется.-
+Its color slightly changes.-	Его цвет немного меняется.-
+The boiling sounds stronger as if	Кипение звучит сильнее, будто
+something in the cloudy liquid	что-то в мутной жидкости
+has changed.-	изменилось.-
+-I pour water in the pot and, the liquid gets thin.-	-Я наливаю воды в котёл, и жидкость становится жидкой.-
+Ok, I will stir it up this time.	Ладно, в этот раз размешаю.
+How many times should I..?	Сколько раз мне...?
+-It must be 20 times.-	-Должно быть 20 раз.-
+-Stirring up makes it	-От размешивания она становится
+brighter and	светлее, а
+its smell gets	запах
+more bearable.	становится терпимее.
+-I won't stir it up.-	-Я не буду размешивать.-
+-It won't be able	-Не получится размешать
+to stir so many times.	столько раз.
+Let me think again.-	Подумаю ещё.-
+-I stir it up really hard.	-Я очень сильно размешиваю.
+It is boiled.-	Она закипела.-
+-Bubble, bubble-	-Бульк, бульк-
+Something changed?	Что-то изменилось?
+it has been done.	всё сделано.
+-I am sure that the book told me	-Я уверен, что в книге было сказано
+to wait for some time.-	подождать какое-то время.-
+-The smell of the liquid boiling in	-Запах жидкости, кипящей в
+the pot has changed enough.	котле, достаточно изменился.
+Let's go on to the next stage.-	Переходим к следующему этапу.-
+I put the Fine Grit in the pot.	Я кладу Fine Grit в котёл.
+-I put the Detonator in the pot.	-Я кладу Detonator в котёл.
+The smell has been changed a little.-	Запах немного изменился.-
+The smell gets worse.-	Запах ухудшается.-
+-I put the Red Blood in the pot.-	-Я кладу Red Blood в котёл.-
+-I put the Red Blood in the pot.	-Я кладу Red Blood в котёл.
+-I put the Burning Heart in the pot.	-Я кладу Burning Heart в котёл.
+Piece Of Diamond	Кусок Diamond
+The smell gets better.-	Запах улучшается.-
+-I put a Piece Of Diamond in the pot.	-Я кладу Кусок Diamond в котёл.
+The solution alters in color.-	Раствор меняет цвет.-
+How many times should I...?	Сколько раз мне...?
+-It must be 15 times.-	-Должно быть 15 раз.-
+brighter.-	светлее.-
+-It won't be to	-Не получится
+stir so many times.	размешать столько раз.
+-It seems that the work is over.	-Кажется, работа завершена.
+I need to show this to Baba Yaga.-	Мне нужно показать это Бабе-Яге.-
+This place must be	Это, наверное,
+the center of town...	центр города...
+Ok, let's do it!	Ладно, сделаем это!
+-I drop the magic bottle	-Я бросаю волшебную бутылку
+containing Baba Yaga's	с Тайным Снадобьем
+Secret Medicine.-	Бабы-Яги.-
+-You feel like your	-Ты чувствуешь, как твоё
+body is heating up.	тело нагревается.
+It's much hotter	Гораздо жарче,
+than before.-	чем раньше.-
+I'm sure that the season has changed	Я уверен, что время года сменилось
+But how can I confirm this?	Но как мне это подтвердить?
+First I'm going to see the Csar.	Сначала пойду к Царю.
+He would like to hear about this.	Ему будет интересно об этом услышать.
+Ah, where did I place	А, куда же я положил
+the magic bottle that Baba Yaga gave to me...	волшебную бутылку, которую дала мне Баба-Яга...
+[Yosefina]	[Иосифина]
+Baba Yaga, the Horrible Cannibal	Баба-Яга, Ужасная Людоедка,
+is living outside the town.	живёт за городом.
+My mom told me.	Мама мне сказала.
+that she is real.	что она настоящая.
+Do you like the warm weather, little girl?	Тебе нравится тёплая погода, девочка?
+Yes, I like it very much~	Да, очень нравится~
+I never want it to leave. I don't want winter to come.	Я никогда не хочу, чтобы она уходила. Я не хочу, чтобы пришла зима.
+But, as soon as the sun sets I must go back home.	Но как только солнце садится, мне нужно возвращаться домой.
+Baba Yaga kidnaps	Я слышала, что Баба-Яга
+bad kids wandering	похищает непослушных детей,
+in the night, I heard.	которые бродят ночью.
+[Fedor]	[Фёдор]
+Finally, winter is over.	Наконец зима закончилась.
+Spring is coming	Весна приходит
+to my mind...	и в мою душу...
+You don't like winter, do you?	Ты не любишь зиму, правда?
+No, I don't like the cold winter.	Нет, я не люблю холодную зиму.
+And I get angry when	И я злюсь, когда
+seeing couples.	вижу парочки.
+Huuuu, I wish I could have a girlfriend	Ху-у-у, хотел бы я иметь девушку
+I would be able to enjoy the warm sunlight better...	Я мог бы лучше наслаждаться тёплым солнцем...
+Don't make matters worse!	Не делай хуже!
+[Viktor]	[Виктор]
+Our people are very, very	Наш народ очень-очень
+proud of their strength and	гордится своей силой и
+invincible spirits.	непобедимым духом.
+It doesn't matter to us	Нам всё равно,
+how cold the winter is!	насколько холодна зима!
+Whoever likes the winter?	Кто же любит зиму?
+Tell me about it!	И не говори!
+Everyone will be sad	Всем будет грустно,
+when it comes again.	когда она снова придёт.
+I don't want winter to come.	Я не хочу, чтобы пришла зима.
+Hmm, do you think so...	Хм, ты так думаешь...
+I am too familiar with both	Я слишком привык и к
+summer and winter to care much for	лету, и к зиме, чтобы отдавать предпочтение
+one over the other.	одному из них.
+[Vasili]	[Василий]
+Wow, he is	Ого, он
+an adventurer, an adventurer!!	искатель приключений, искатель приключений!!
+Tell me your exciting story.	Расскажи свою увлекательную историю.
+Have you fought a dragon?	Ты сражался с драконом?
+Where is your gold-shining sword and shield?	Где твои золотые меч и щит?
+Where?	Где?
+Don't you have any colleague?	У тебя нет товарищей?
+I heard that the heroes in epics were tall,	Я слышал, что герои в былинах были высокими,
+but, why are you so small?	но почему ты такой маленький?
+Where is your gold-shining sword?	Где твой золотой меч?
+I heard that the armor glittered white,	Я слышал, что доспехи сияли белым,
+but, why don't you have on the armor?	но почему на тебе нет доспехов?
+Won't you go for another adventure?	Ты не пойдёшь в новое приключение?
+How can you do it in the cold and snowy winter?	Как можно это делать холодной и снежной зимой?
+I will go if it gets warm.	Пойду, когда потеплеет.
+Will you? I will also	Правда? Я тоже
+go out for adventures	отправлюсь в приключения
+with shining armor and	в сияющих доспехах
+a long and heavy sword	с длинным и тяжёлым мечом
+some day.	когда-нибудь.
+If winter is gone,	Если зимы не будет,
+it is much easier to go on adventures.	в приключения гораздо легче отправляться.
+Ah, when are you leaving?	А, когда ты отправляешься?
+Where are you going this time?	Куда ты идёшь в этот раз?
+Will you go to slay the dragon,	Ты пойдёшь убить дракона,
+that breathes fire and can	который дышит огнём и может
+exterminates 10 men by flapping	уничтожить 10 человек одним взмахом
+its wings once?	крыльев?
+[Katya]	[Катя]
+The spring has come~	Весна пришла~
+A million sunflowers are blooming~	Миллион подсолнухов цветёт~
+You look good today.	Ты сегодня хорошо выглядишь.
+Yes, I feel good.	Да, мне хорошо.
+When it gets warm, sunflowers bloom.	Когда теплеет, цветут подсолнухи.
+The sunflower is the symbol	Подсолнух — символ
+of this province.	этого края.
+I wish that winter never comes back and	Хотела бы я, чтобы зима никогда не возвращалась и
+I could see sunflowers everyday.	я могла видеть подсолнухи каждый день.
+[Roza]	[Роза]
+Naughty children get too	Непослушные дети слишком
+excited in the warm days.	возбуждаются в тёплые дни.
+Where is the sun?	Где солнце?
+Where is it hiding?	Где оно прячется?
+The weather is getting warmer.	Погода теплеет.
+Yes, kids like it and	Да, детям нравится, и
+flowers are blooming.	цветы цветут.
+Whoever likes the cold and dark winter?	Кто же любит холодную и тёмную зиму?
+I hope this weather last forever.	Надеюсь, эта погода продлится вечно.
+In the warm days,	В тёплые дни
+I'm in trouble.	мне трудно.
+It's too hard to control	Слишком трудно справиться
+the children.	с детьми.
+I need winter again.	Мне снова нужна зима.
+[Feliks]	[Феликс]
+This is the story	Это история
+about a terrible dragon.	об ужасном драконе.
+It is sleeping	Он спит
+in its lair,	в своём логове,
+but, it destroys everything	но уничтожает всё
+around it when it awakes.	вокруг, когда просыпается.
+This came from my grandma's	Это дошло от бабушки моей
+grandma's grandma's	бабушки бабушки
+grandma's grandma.	бабушки бабушки.
+Do you like mysterious stories?	Ты любишь таинственные истории?
+Yes, I love them.	Да, обожаю.
+But, in winter,	Но зимой
+nobody comes out of their homes.	никто не выходит из дома.
+So it's not very fun.	Так что не очень весело.
+If winter never comes	Если зима никогда не придёт,
+I can have	мне будет
+fun all the time...	весело всё время...
+Yes, my Grandma told me	Да, бабушка рассказывала мне
+fairy-tales.	сказки.
+The winter is cold, but	Зима холодная, но
+it is fun to hear them.	слушать их интересно.
+[Ilyav]	[Ильяв]
+I am going to adventure	Я собираюсь путешествовать,
+to experience new worlds	чтобы познать новые миры,
+as you do.	как ты.
+When do you feel good?	Когда тебе хорошо?
+When the weather is as good as recently	Когда погода хорошая, как в последнее время,
+I feel an impulse to adventure	меня несколько раз в день тянет
+many times a day.	на приключения.
+But, I don't want to in the cold winter.	Но холодной зимой не хочется.
+Hu, if the weather everday was as good as lately,	Ху, если бы погода каждый день была такой хорошей, как в последнее время,
+I would like to go out a lot more.	я бы выходил гораздо чаще.
+I hate winter...	Ненавижу зиму...
+I don't know.	Не знаю.
+I just am sometimes.	Просто иногда бывает.
+[Orek]	[Орек]
+The present Csar is a bit strict and	Нынешний Царь немного строгий и
+terrible, but	грозный, но
+he actually loves	на самом деле любит
+his people.	свой народ.
+What do you usually do in winter?	Что вы обычно делаете зимой?
+It is too cold in winter so I don't go outside.	Зимой слишком холодно, так что я не выхожу на улицу.
+There's so much snow that it makes it hard to go	Снега так много, что трудно
+around here and there.	ходить туда и сюда.
+In winter, fishing is more difficult,	Зимой рыбачить труднее,
+anyway, it is bad for us.	как бы то ни было, для нас это плохо.
+I think it would be ok if we never had winter again.	Думаю, было бы неплохо, если бы зимы больше никогда не было.
+It snows a lot in winter and	Зимой много снега, и
+gets too cold.	становится слишком холодно.
+So, we don't go outside	Так что мы не выходим на улицу
+without a particular reason.	без особой причины.
+My family just sits beside the pechka and talks,	Моя семья просто сидит у печки и разговаривает,
+hoping that winter passes by soon.	надеясь, что зима скоро пройдёт.
+[Kyra]	[Кира]
+I've seen many people	В последнее время я видела много людей
+from other provinces recently.	из других краёв.
+This used to not	Раньше это не был
+be a tourist town.	туристический город.
+What happened...?	Что случилось...?
+Here it is warm and good.	Здесь тепло и хорошо.
+Hohoho, that may be true now.	Хо-хо-хо, сейчас это, может, и так.
+But, you don't even know how cold it gets here in winter.	Но вы даже не знаете, как здесь холодно зимой.
+You wouldn't even want to go outside.	Вам даже не захотелось бы выходить на улицу.
+It is good to stay with my family, but	Хорошо быть с семьёй, но
+nobody likes the cold winter.	никто не любит холодной зимы.

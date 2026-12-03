@@ -75071,3 +75071,603 @@ Isn't that better for you	Хіба це не краще для тебе,
 than hurting me?	ніж кривдити мене?
 Ok, tell me the story.	Гаразд, розкажи історію.
 Certainly, trust me.	Звісно, довіряй мені.
+The problem is...	Проблема в тому...
+if you give me a hand.	якщо допоможеш мені.
+Heeeeek,	Хі-і-і-ік,
+'Hmm... what should I do...'	«Гм... що ж мені робити...»
+You think more...	Подумай ще...
+What do you want from me...	Чого ти від мене хочеш...
+You just need to help little,	Тобі треба лише трохи допомогти,
+really little...	справді трошки...
+Well, did you change your mind?	То що, ти передумав?
+Ok, let's try.	Гаразд, спробуймо.
+Let me think more...	Дай ще подумаю...
+Let me see...where the season spell...	Дай-но гляну...де ж те сезонне закляття...
+rummaging..	порпається..
+Ah, here it is... I found it!	А, ось воно... Знайшла!
+Hoook~ Hoook~	Ху-ук~ Ху-ук~
+-What a dusty old book!-	-Яка запилена стара книжка!-
+Well, open your ears.	Що ж, слухай уважно.
+It is so rare around here that	Це таке рідкісне в цих краях, що
+it is not easy for you to remember at once.	тобі нелегко буде запам'ятати все одразу.
+Above all,	Насамперед
+I need 20 Grasshopper's Legs...	мені потрібні 20 Grasshopper's Leg...
+Cough, cough,	Кхе, кхе,
+Kaaak, Kaaaaak	Ка-а-ак, Ка-а-а-ак
+Sniff, sniff.	Шмиг, шмиг.
+5 Spawn...	5 Spawn...
+eh... and...	е-е... і...
+20 Wings Of Red Bat...	20 Wing Of Red Bat...
+a glue, no, to cast a spell	клей, ні, щоб наслати закляття
+10 Sticky Mucus...	10 Sticky Mucus...
+...Are you sure?	...Ти певна?
+A glue? You want me to kill you?!	Клей? Хочеш, щоб я тебе вбив?!
+Yes, yes, I am certain. Why don't you trust me...	Так, так, я певна. Чому ти мені не віриш...
+I am coughing now, so do not disturb me,	Я зараз кашляю, тож не заважай мені,
+you write them down.	а ти записуй.
+No, It just...	Ні, просто...
+Ehhh, terrible.	Е-е-ех, жах.
+Hey, relax your hand and	Гей, розслаб руку й
+keep writing.	пиши далі.
+Forget the Sticky Mucus...	Забудь про Sticky Mucus...
+Where were we...	На чому ми зупинилися...
+Cough, cough, cough!	Кхе, кхе, кхе!
+Ah, yes. Next elements are	А, так. Наступні складники
+essential.	обов'язкові.
+10 Witched Starsand	10 Witched Starsand
+10 Fine Grits...	10 Fine Grit...
+Hooook, hooook~	Ху-у-ук, ху-у-ук~
+Ekkkk, what a dusty book!	Е-е-екх, яка запилена книжка!
+Next is for	Далі потрібне
+something hot.	щось гаряче.
+1 Detonator	1 Detonator
+5 Red Blood,	5 Red Blood,
+and 10 Burning Hearts.	і 10 Burning Heart.
+Ah, and I need	А, і мені потрібен
+a 1, 2, or 3 carat	на 1, 2 чи 3 карати
+^ff0000Diamond^000000.	^ff0000Diamond^000000.
+Ok, I am repeating the items.	Гаразд, повторюю предмети.
+Eh, they are...	Е-е, це...
+^ff000020 Grasshopper's Legs,	^ff000020 Grasshopper's Leg,
+5 Spawn,	5 Spawn,
+20 Wing Of Red Bat,	20 Wing Of Red Bat,
+10 Sticky Mucus,	10 Sticky Mucus,
+10 Witched Starsand^000000...	10 Witched Starsand^000000...
+^ff000010 Fine Grit,	^ff000010 Fine Grit,
+1 Detonator,	1 Detonator,
+10 Burning Heart^000000 and,	10 Burning Heart^000000 і
+^ff00001 Diamond^000000.	^ff00001 Diamond^000000.
+I am preparing to make it,	Я готуюся це зробити,
+you should get me them quickly. Cough, cough!	а ти мерщій мені їх дістань. Кхе, кхе!
+Ehhh... You came back early.	Е-е-ех... Ти рано повернувся.
+I'm almost prepared..	Я майже готова..
+Did you get	Ти дістав
+all of the items?	усі предмети?
+Right, you got them all.	Так, ти дістав усе.
+With this amount.. For some time...	З такою кількістю.. На якийсь час...
+No, to make the Secret Medicine,	Ні, щоб зробити Таємні Ліки,
+These are enough, cough.	цього досить, кхе.
+Let me see, we have all	Подивимося, у нас є все,
+that we need...	що треба...
+Huk!	Хук!
+Eh... I mean...	Е-е... тобто...
+Have you heard the story of	Ти чув історію про
+a dragon sleeping for a long time?	дракона, що довго спить?
+Next thing that I need is	Наступне, що мені потрібно, —
+something from that dragon, kkkk.	дещо від того дракона, к-к-к-к.
+You can find a funny-shaped bottle	У лігві дракона ти знайдеш
+in the dragon's lair.	пляшку кумедної форми.
+It's a gourd bottle that can	Це пляшка-гарбуз, що може
+contain people's speech.	вміщати людську мову.
+I must have this.	Вона мені конче потрібна.
+I don't know how strong you are,	Не знаю, наскільки ти сильний,
+but I would like to recommend that	але раджу тобі
+you avoid fighting that dragon, Kaaaaak~	не битися з тим драконом, Ка-а-а-ак~
+Then, release me.	Тоді відпусти мене.
+I want to do something,	Я хочу дещо зробити,
+...but, my life is the priority. Yes, it is... Cough, cough!	...але моє життя понад усе. Так-так... Кхе, кхе!
+I think	Думаю,
+I need more, cough, cough!	мені треба більше, кхе, кхе!
+I am not able to do	Я не можу нічого
+anything without them.	зробити без них.
+I am repeating the items in the list,	Повторюю предмети зі списку,
+you should get them all, kaaaaak!	ти маєш дістати їх усі, ка-а-а-ак!
+20 Wings Of Red Bat	20 Wing Of Red Bat
+10 Witch Starsand^000000...	10 Witch Starsand^000000...
+5 Red Blood	5 Red Blood
+10 Burning Hearts^000000 and	10 Burning Heart^000000 і
+Cough, cough.	Кхе, кхе.
+Hu, I talked so much	Ху, я так багато говорила,
+that it hurts me, Kaaaak~	що аж болить, Ка-а-а-ак~
+Ehhh... You came back earlier.	Е-е-ех... Ти повернувся раніше.
+I almost prepared	Я майже приготувала
+all of them?	їх усі?
+With this amount.. For some time......	З такою кількістю.. На якийсь час......
+No, to make the Secret Medicine.	Ні, щоб зробити Таємні Ліки.
+Ehhh...	Е-е-ех...
+20 Wings Of Red Bat,	20 Wing Of Red Bat,
+It is very, very hard to return alive	Дуже-дуже важко повернутися живим
+from a lair of a dragon	з лігва дракона
+without strength and courage.	без сили й мужності.
+Unless you want to be killed,	Якщо не хочеш загинути,
+you'd better forget	краще забудь
+the magic gourd bottle, cough!	про чарівну пляшку-гарбуз, кхе!
+Akkkk?	А-а-акх?
+Did you really bring it	Ти справді приніс її
+from the lair of the dragon...?	з лігва дракона...?
+You are superbly great.	Ти просто неперевершений.
+I don't know whether	Не знаю, чи ти
+you killed the dragon or	вбив дракона,
+you just stole it from the dragon,	чи просто її вкрав,
+either way I don't care.	мені однаково.
+It is great that	Чудово, що
+you've returned alive	ти повернувся живим
+from the lair of the dragon, cough!	з лігва дракона, кхе!
+Here, I told you before that	Ось, я ж казала тобі, що
+this gourd bottle can	ця пляшка-гарбуз може
+contain people's speech	вміщати людську мову
+The next thing that we have to do	Наступне, що нам треба зробити, —
+is to receive sincere speeches from	зібрати цією пляшкою щирі слова
+people with this bottle.	людей.
+The important thing is that	Важливо те, що
+you cannot force them to speak.	їх не можна змушувати говорити.
+For example, you cannot tell them	Наприклад, не можна казати їм,
+to say 'I don't want winter to come.'	щоб вони сказали «Я не хочу, щоб настала зима».
+You should have them	Треба, щоб вони
+speak naturally.	сказали це природно.
+Ah, one more thing that	А, і ще одне, що
+you have to take care to remember.	треба добре запам'ятати.
+You need to have the	Тобі потрібні
+voices of three people.	голоси трьох людей.
+From a child, a young person and a	Дитини, молодої людини й
+middle aged person.	людини середнього віку.
+The magic is not just witchcraft	Ця магія — не просто відьомство
+This type of magic is effective	Така магія діє
+only by embodying the desires of people.	лише втілюючи бажання людей.
+Take care of yourself, cough, cough.	Бережи себе, кхе, кхе.
+Unless you want to be killed	Якщо не хочеш загинути
+To make the magic,	Щоб створити магію,
+I need you to contain	мені треба, щоб ти зібрав
+the wish phrase 'I don't want winter to come.'	бажання «Я не хочу, щоб настала зима».
+from the three people, kkk.	від трьох людей, к-к-к.
+But, one thing that you need to remember	Але одне треба пам'ятати:
+is, do not force them to say it!	не змушуй їх це казати!
+Next,	Далі,
+you should contain the word from	ти маєш зібрати слова
+a child, a young man and a middle aged man.	дитини, юнака й чоловіка середнього віку.
+Well, take care of yourself.	Що ж, бережи себе.
+My place has been revealed, cough, cough.	Моє сховище викрили, кхе, кхе.
+because of you!	через тебе!
+What did you do outside?	Що ти там накоїв?
+The soldiers of the Csar are	Солдати Царя
+surrounding here so that	оточили це місце, тож
+I cannot go out.	я не можу вийти.
+Did you do	Ти зробив
+what I told	те, що я тобі
+you to do?	казала?
+Anyway, give me the bottle and	Хай там як, дай мені пляшку й
+think about	подумай,
+what to do, cough!	що робити, кхе!
+Where is the Gourd Bottle?	Де Пляшка-гарбуз?
+I can't do anything without it.	Без неї я нічого не можу.
+This bottle will be	Ця пляшка знадобиться
+used later and now,	пізніше, а тепер
+the last step remains	лишився останній крок,
+to complete the work.	щоб завершити роботу.
+Pass me the book.	Подай мені книжку.
+My abilities are deteriorating	Мої здібності слабшають,
+and magic should only be	а магію має творити
+done by a single person.	одна людина.
+So, you must compound the materials yourself,	Тож ти маєш змішати матеріали сам,
+kaaaaak!	ка-а-а-ак!
+I know it is hard to do,	Знаю, це важко,
+but it is the magic that	але це магія, що
+embodies and reveals	втілює й виявляє
+people's desires.	бажання людей.
+It is useless unless you put your	Вона марна, якщо ти не докладеш
+full effort into it, cough!	усіх зусиль, кхе!
+Ok, you see that book??	Гаразд, бачиш ту книжку??
+The letters on the book 	Літери в книжці
+are illegible,	нерозбірливі,
+But you'll be able to read it 'cuz	Але ти зможеш її прочитати, бо
+I added comments under the lines for you.	я додала для тебе примітки під рядками.
+Read carefully and just follow what	Читай уважно й просто роби те,
+it tells you.	що там написано.
+The magic is complete.	Магію завершено.
+Do your best,	Старайся щосили,
+Cough!	Кхе!
+Magic does not come from	Магія не береться
+something mysterious.	з чогось таємничого.
+It is your effort	Саме твої зусилля
+that makes magic.	творять магію.
+There is a saying,	Є приказка:
+if you really want it,	якщо справді чогось хочеш,
+it will happen, cough!	то воно станеться, кхе!
+Here, according to the book	Ось, згідно з книжкою,
+put the materials in the pot and	поклади матеріали в казан і
+boil them for some time.	повари їх якийсь час.
+Ehmmm...	Е-е-ем...
+Don't you think that	Тобі не здається, що
+something is wrong?	щось не так?
+Well, try it again.	Що ж, спробуй ще раз.
+We still have enough materials.	У нас ще досить матеріалів.
+Let me see, hmm!	Подивимося, гм!
+Hmm, this might be your first time, but	Гм, може, це твій перший раз, але
+this is good.	це добре.
+You may be talented, kkkk.	Може, ти талановитий, к-к-к-к.
+Now then, we are in the final step.	Тепер ми на останньому кроці.
+I'll put the medicine in the bottle,	Я наллю ліки в пляшку,
+you break it by dropping it	а ти розбий її, кинувши
+in the center of the town.	посеред міста.
+If you do this, what the villagers want	Якщо так зробиш, те, чого хочуть селяни,
+will be happening,	здійсниться
+forever.	назавжди.
+You just drop the bottle	Просто кинь пляшку
+in the middle of the village	посеред селища,
+to break it.	щоб вона розбилася.
+And then,	А потім,
+It doesn't matter to me	мені байдуже,
+if you tell the whole town or	чи ти розкажеш усьому місту, чи
+report to the Csar to be praised.	доповіси Цареві, щоб тебе похвалили.
+But, don't come back to me, cough, cough.	Але не повертайся до мене, кхе, кхе.
+Hey,	Гей,
+I told you	я ж казала тобі
+to never come back, cough.	ніколи не повертатися, кхе.
+Stop disturbing me.	Годі мене турбувати.
+-Beside the pot,	-Поруч із казаном
+There is an unusually large book.	лежить надзвичайно велика книжка.
+The letters are in disarray and	Літери в безладі,
+some of them, I can't understand.	і деякі з них я не розумію.
+The comments by Baba Yaga	Примітки Баби-Яги
+help me read some of them.-	допомагають мені прочитати деякі з них.-
+-Ok, time to read it.-	-Гаразд, час читати.-
+...Therefore, this spell is	...Тому це закляття
+particularly good among our mighty ones.	особливо добре серед наших могутніх.
+Usually, the magic is considered	Зазвичай магію вважають
+as a contract with evil.	угодою зі злом.
+But, the following is not the power	Але далі йдеться не про силу
+of Hell but of Nature and the spirit of humans.	Пекла, а про силу Природи й людського духу.
+I already told you that this spell	Я вже казала тобі, що це закляття
+has 2 features as follows.	має 2 такі особливості.
+First, it changes natural phenomenon.	По-перше, воно змінює природні явища.
+Unlike the idea from foolish scholars,	Всупереч думці дурних учених,
+this world is composed of invisible and precise orders.	цей світ складається з невидимих і точних порядків.
+The things that people call	Те, що люди називають
+miracles are made by stimulating	дивами, твориться, коли ці порядки стимулюють
+them or simply altering their arrangement.	чи просто змінюють їхнє розташування.
+Most of the spells for weather	Більшість заклять для зміни
+changing are included in them and	погоди належать до них, і
+they require a high level of comprehension.	вони вимагають високого рівня розуміння.
+The orders of this world are not simply aligned.	Порядки цього світу не просто вишикувані.
+It is almost impossible to observe	Майже неможливо спостерегти
+the smallest and detailed part of	найдрібнішу й найдетальнішу їхню частину
+them and completely understand their structure	й повністю зрозуміти їхню будову
+However, it is not that difficult	Однак не так уже й важко
+to repeat the spells that are already made.	повторювати вже створені закляття.
+This thick spell book is for that purpose.	Ця товста книга заклять саме для цього.
+That? That's just the preface?!	Це? Це лише передмова?!
+...The second feature is	...Друга особливість у тому, що
+This spell book represents the desire of mankind.	ця книга заклять відображає бажання людства.
+Their spirit is so great,	Їхній дух такий великий,
+sometimes flames in their hearts	що іноді полум'я в їхніх серцях
+are embodied and become reality.	втілюється й стає реальністю.
+Now, practice one of the spells for weather.	А тепер спробуй одне із заклять погоди.
+You have to go to a damp and deserted place,	Треба піти у вологе й безлюдне місце
+and have a pot of melting materials	й мати казан із розплавленими матеріалами
+along with the spirit of the caster.	разом із духом заклинача.
+The next spells should be conducted	Наступні закляття треба виконувати
+through the exact process.	точно за процесом.
+If you realize that something is	Якщо помітиш, що щось
+wrong, you'd MUST stop immediately.	не так, ти МУСИШ негайно зупинитися.
+To prevent the ordinary from	Щоб звичайні люди не
+abusing the magic,	зловживали магією,
+the narratives of the materials are metaphors,	описи матеріалів — це метафори,
+but, whoever understands this can	але хто це розуміє, той зможе
+read everything in it.	прочитати в ній усе.
+It just accounts for the spell.	Тут лише пояснюється закляття.
+What a long preface.	Яка довга передмова.
+I'll mark this spot.	Позначу це місце,
+so I can easily find the mixing	щоб наступного разу легко знайти
+process next time...	процес змішування...
+^0000ffSeasonal Magic^000000:^ff0000Eternal Summer^000000	^0000ffСезонна магія^000000:^ff0000Вічне літо^000000
+First of all, you need to put and	Насамперед треба покласти й
+mix the first 3 things in a pre-heated pot.	змішати перші 3 речі в розігрітому казані.
+The extended arms of those who stalk at night,	Розпростерті руки тих, хто полює вночі,
+The rotten mixture of plants and animals,	Гнила суміш рослин і тварин,
+and the limbs of one going forward,	і кінцівки того, хто йде вперед,
+who wants to run backward.	але хоче бігти назад.
+This first stage should be complete.	Цей перший етап має бути завершено.
+Just after this stage, the mixture	Одразу після цього етапу суміш
+will barely show any alteration.	ледве зміниться.
+After this, you must add the liquid	Після цього треба додати рідину,
+that aids all life and stir 20 times.	що живить усе живе, і розмішати 20 разів.
+At this point you will certainly	На цьому етапі ти неодмінно
+see its color and smell changing.	побачиш, як змінюються її колір і запах.
+Remember that if you realize that	Пам'ятай: якщо помітиш, що
+something is wrong, you must stop and start over.	щось не так, треба зупинитися й почати спочатку.
+Following these precise steps are	Дотримуватися цих точних кроків —
+most important when working on magic.	найважливіше в роботі з магією.
+Next, 2 things must be put in the pot.	Далі в казан треба покласти 2 речі.
+First, objects that are seen when	По-перше, те, що видно, коли
+looking at the night sky.	дивишся на нічне небо.
+Second the pretty mass of earth,	По-друге, гарну грудку землі,
+slipping through even when watered.	що просочується навіть змочена.
+You should check if it's smell has changed.	Треба перевірити, чи змінився її запах.
+Then stir it well 15 times.	Потім добре розмішай 15 разів.
+It's color will change.	Її колір зміниться.
+The final ingredients will be those	Останніми інгредієнтами будуть ті,
+that contain heat.	що містять жар.
+You must follow the order.	Треба дотримуватися порядку.
+Stones that have the attribute of sun,	Камені, що мають властивість сонця,
+brains of a marine sphere,	мозок морської сфери,
+the organ of passion,	орган пристрасті
+and a stone that cannot be cut.	і камінь, який не можна розрізати.
+Once the final ingredient is placed in the pot,	Щойно останній інгредієнт опиниться в казані,
+It will be over.	усе буде готово.
+The solution must be sprinkled at	Розчин треба розбризкати в
+the place where you want to affect,	тому місці, де хочеш вплинути
+the changing of the seasons.	на зміну пір року.
+I'll mark this page so that I	Позначу цю сторінку, щоб
+know where to read next time.	знати, звідки читати наступного разу.
+Read from the preface.	Читати з передмови.
+Read from the marked page.	Читати з позначеної сторінки.
+-This book is the magic book that	-Ця книжка — книга магії, що
+helped me make the medicine, but,	допомогла мені зробити ліки, але
+I never want to read it again.-	я більше ніколи не хочу її читати.-
+-It's an unusually large book laid down, open.-	-Тут лежить розгорнута надзвичайно велика книжка.-
+-It is a very dirty pot.	-Це дуже брудний казан.
+Something is boiling	Щось кипить.
+Baba Yaga might have done something	Баба-Яга, мабуть, щось
+with it.	з ним робила.
+Well, let's get it started.-	Що ж, почнімо.-
+-Something is still being boiled in the pot.	-У казані досі щось кипить.
+What am I going to do?-	Що ж мені робити?-
+Put the materials in it.	Покласти в нього матеріали.
+Pour water in it.	Налити в нього води.
+Stir it up.	Розмішати.
+It is over!	Готово!
+Powder Of Wing Of Bat	Порошок із крил кажана
+Liquid Of Spawn	Рідина зі Spawn
+Starsand Of Witch	Зоряний пісок відьми
+-I put the Powder Of Wing Of Bat in the pot.	-Я кладу Порошок із крил кажана в казан.
+Its smell slightly changes.-	Його запах трохи змінюється.-
+It's color slightly changes.-	Його колір трохи змінюється.-
+-I put the Liquid Of Spawn in the pot.	-Я кладу Рідину зі Spawn у казан.
+-I put the Grasshopper's Leg in the pot.	-Я кладу Grasshopper's Leg у казан.
+-I put the Starsand Of Witch in the pot.	-Я кладу Зоряний пісок відьми в казан.
+-I put the Fine Grit in the pot.	-Я кладу Fine Grit у казан.
+-I pour water in the pot a little.	-Я трохи наливаю води в казан.
+The liquid has become thin.	Рідина стала рідкою.
+No other remarkable changes	Інших помітних змін
+have happened.-	не сталося.-
+-I stir it up	-Я кілька разів розмішую її
+with a stick several times.	паличкою.
+I will tell Baba Yaga that	Я скажу Бабі-Язі, що
+the work has been done.	роботу зроблено.
+-The liquid has been changed	-Рідина змінилася
+and is now bubbling.	й тепер булькає.
+It seems to have shrunk,	Здається, її поменшало,
+but not by much.-	але ненабагато.-
+-Anyway, the first step is done	-Хай там як, перший крок зроблено,
+let's go on the next stage.-	переходьмо до наступного етапу.-
+-Well, What am I going to do?-	-Що ж, що мені робити?-
+-I put the Powder Of Wing Of Bat in it.	-Я кладу в нього Порошок із крил кажана.
+It's smell drastically changes.-	Його запах різко змінюється.-
+Its color slightly changes.-	Його колір трохи змінюється.-
+The boiling sounds stronger as if	Кипіння лунає сильніше, наче
+something in the cloudy liquid	щось у каламутній рідині
+has changed.-	змінилося.-
+-I pour water in the pot and, the liquid gets thin.-	-Я наливаю води в казан, і рідина стає рідкою.-
+Ok, I will stir it up this time.	Гаразд, цього разу розмішаю.
+How many times should I..?	Скільки разів мені...?
+-It must be 20 times.-	-Має бути 20 разів.-
+-Stirring up makes it	-Від розмішування вона стає
+brighter and	світлішою, а
+its smell gets	запах
+more bearable.	стає стерпнішим.
+-I won't stir it up.-	-Я не розмішуватиму.-
+-It won't be able	-Не вийде розмішати
+to stir so many times.	стільки разів.
+Let me think again.-	Подумаю ще.-
+-I stir it up really hard.	-Я дуже сильно розмішую.
+It is boiled.-	Вона закипіла.-
+-Bubble, bubble-	-Буль, буль-
+Something changed?	Щось змінилося?
+it has been done.	усе зроблено.
+-I am sure that the book told me	-Я певен, що в книжці було сказано
+to wait for some time.-	почекати якийсь час.-
+-The smell of the liquid boiling in	-Запах рідини, що кипить у
+the pot has changed enough.	казані, досить змінився.
+Let's go on to the next stage.-	Переходьмо до наступного етапу.-
+I put the Fine Grit in the pot.	Я кладу Fine Grit у казан.
+-I put the Detonator in the pot.	-Я кладу Detonator у казан.
+The smell has been changed a little.-	Запах трохи змінився.-
+The smell gets worse.-	Запах погіршується.-
+-I put the Red Blood in the pot.-	-Я кладу Red Blood у казан.-
+-I put the Red Blood in the pot.	-Я кладу Red Blood у казан.
+-I put the Burning Heart in the pot.	-Я кладу Burning Heart у казан.
+Piece Of Diamond	Шматок Diamond
+The smell gets better.-	Запах покращується.-
+-I put a Piece Of Diamond in the pot.	-Я кладу Шматок Diamond у казан.
+The solution alters in color.-	Розчин змінює колір.-
+How many times should I...?	Скільки разів мені...?
+-It must be 15 times.-	-Має бути 15 разів.-
+brighter.-	світлішою.-
+-It won't be to	-Не вийде
+stir so many times.	розмішати стільки разів.
+-It seems that the work is over.	-Здається, роботу завершено.
+I need to show this to Baba Yaga.-	Мені треба показати це Бабі-Язі.-
+This place must be	Це, мабуть,
+the center of town...	центр міста...
+Ok, let's do it!	Гаразд, зробімо це!
+-I drop the magic bottle	-Я кидаю чарівну пляшку
+containing Baba Yaga's	з Таємними Ліками
+Secret Medicine.-	Баби-Яги.-
+-You feel like your	-Ти відчуваєш, як твоє
+body is heating up.	тіло нагрівається.
+It's much hotter	Набагато спекотніше,
+than before.-	ніж раніше.-
+I'm sure that the season has changed	Я певен, що пора року змінилася
+But how can I confirm this?	Але як мені це підтвердити?
+First I'm going to see the Csar.	Спершу піду до Царя.
+He would like to hear about this.	Йому буде цікаво про це почути.
+Ah, where did I place	А, куди ж я поклав
+the magic bottle that Baba Yaga gave to me...	чарівну пляшку, яку дала мені Баба-Яга...
+[Yosefina]	[Йосифіна]
+Baba Yaga, the Horrible Cannibal	Баба-Яга, Жахлива Людожерка,
+is living outside the town.	живе за містом.
+My mom told me.	Мама мені сказала.
+that she is real.	що вона справжня.
+Do you like the warm weather, little girl?	Тобі подобається тепла погода, дівчинко?
+Yes, I like it very much~	Так, дуже подобається~
+I never want it to leave. I don't want winter to come.	Я ніколи не хочу, щоб вона минала. Я не хочу, щоб настала зима.
+But, as soon as the sun sets I must go back home.	Але щойно сонце сідає, мені треба повертатися додому.
+Baba Yaga kidnaps	Я чула, що Баба-Яга
+bad kids wandering	викрадає неслухняних дітей,
+in the night, I heard.	що блукають уночі.
+[Fedor]	[Федір]
+Finally, winter is over.	Нарешті зима скінчилася.
+Spring is coming	Весна приходить
+to my mind...	і в мою душу...
+You don't like winter, do you?	Ти не любиш зиму, правда?
+No, I don't like the cold winter.	Ні, я не люблю холодну зиму.
+And I get angry when	І я злюся, коли
+seeing couples.	бачу парочки.
+Huuuu, I wish I could have a girlfriend	Ху-у-у, хотів би я мати дівчину
+I would be able to enjoy the warm sunlight better...	Я міг би краще насолоджуватися теплим сонцем...
+Don't make matters worse!	Не роби гірше!
+[Viktor]	[Віктор]
+Our people are very, very	Наш народ дуже-дуже
+proud of their strength and	пишається своєю силою й
+invincible spirits.	непереможним духом.
+It doesn't matter to us	Нам байдуже,
+how cold the winter is!	наскільки холодна зима!
+Whoever likes the winter?	Хто ж любить зиму?
+Tell me about it!	І не кажи!
+Everyone will be sad	Усім буде сумно,
+when it comes again.	коли вона знову настане.
+I don't want winter to come.	Я не хочу, щоб настала зима.
+Hmm, do you think so...	Гм, ти так думаєш...
+I am too familiar with both	Я надто звик і до
+summer and winter to care much for	літа, і до зими, щоб віддавати перевагу
+one over the other.	одному з них.
+[Vasili]	[Василь]
+Wow, he is	Ого, він
+an adventurer, an adventurer!!	шукач пригод, шукач пригод!!
+Tell me your exciting story.	Розкажи свою захопливу історію.
+Have you fought a dragon?	Ти бився з драконом?
+Where is your gold-shining sword and shield?	Де твої золоті меч і щит?
+Where?	Де?
+Don't you have any colleague?	У тебе немає товаришів?
+I heard that the heroes in epics were tall,	Я чув, що герої в билинах були високі,
+but, why are you so small?	але чому ти такий маленький?
+Where is your gold-shining sword?	Де твій золотий меч?
+I heard that the armor glittered white,	Я чув, що обладунки сяяли білим,
+but, why don't you have on the armor?	але чому на тобі немає обладунків?
+Won't you go for another adventure?	Ти не підеш на нову пригоду?
+How can you do it in the cold and snowy winter?	Як можна це робити холодної й сніжної зими?
+I will go if it gets warm.	Піду, коли потеплішає.
+Will you? I will also	Справді? Я теж
+go out for adventures	вирушу на пригоди
+with shining armor and	у сяйливих обладунках
+a long and heavy sword	з довгим і важким мечем
+some day.	колись.
+If winter is gone,	Якщо зими не буде,
+it is much easier to go on adventures.	на пригоди набагато легше вирушати.
+Ah, when are you leaving?	А, коли ти вирушаєш?
+Where are you going this time?	Куди ти йдеш цього разу?
+Will you go to slay the dragon,	Ти підеш убити дракона,
+that breathes fire and can	що дихає вогнем і може
+exterminates 10 men by flapping	знищити 10 людей одним помахом
+its wings once?	крил?
+[Katya]	[Катя]
+The spring has come~	Весна прийшла~
+A million sunflowers are blooming~	Мільйон соняшників цвіте~
+You look good today.	Ти сьогодні гарно виглядаєш.
+Yes, I feel good.	Так, мені добре.
+When it gets warm, sunflowers bloom.	Коли теплішає, цвітуть соняшники.
+The sunflower is the symbol	Соняшник — символ
+of this province.	цього краю.
+I wish that winter never comes back and	Хотіла б я, щоб зима ніколи не поверталася і
+I could see sunflowers everyday.	я могла бачити соняшники щодня.
+[Roza]	[Роза]
+Naughty children get too	Неслухняні діти надто
+excited in the warm days.	збуджуються в теплі дні.
+Where is the sun?	Де сонце?
+Where is it hiding?	Де воно ховається?
+The weather is getting warmer.	Погода теплішає.
+Yes, kids like it and	Так, дітям подобається, і
+flowers are blooming.	квіти цвітуть.
+Whoever likes the cold and dark winter?	Хто ж любить холодну й темну зиму?
+I hope this weather last forever.	Сподіваюся, ця погода триватиме вічно.
+In the warm days,	У теплі дні
+I'm in trouble.	мені важко.
+It's too hard to control	Надто важко впоратися
+the children.	з дітьми.
+I need winter again.	Мені знову потрібна зима.
+[Feliks]	[Фелікс]
+This is the story	Це історія
+about a terrible dragon.	про жахливого дракона.
+It is sleeping	Він спить
+in its lair,	у своєму лігві,
+but, it destroys everything	але знищує все
+around it when it awakes.	довкола, коли прокидається.
+This came from my grandma's	Це дійшло від бабусі моєї
+grandma's grandma's	бабусі бабусі
+grandma's grandma.	бабусі бабусі.
+Do you like mysterious stories?	Ти любиш таємничі історії?
+Yes, I love them.	Так, обожнюю.
+But, in winter,	Але взимку
+nobody comes out of their homes.	ніхто не виходить із дому.
+So it's not very fun.	Тож не дуже весело.
+If winter never comes	Якщо зима ніколи не настане,
+I can have	мені буде
+fun all the time...	весело весь час...
+Yes, my Grandma told me	Так, бабуся розповідала мені
+fairy-tales.	казки.
+The winter is cold, but	Зима холодна, але
+it is fun to hear them.	слухати їх цікаво.
+[Ilyav]	[Ільяв]
+I am going to adventure	Я збираюся мандрувати,
+to experience new worlds	щоб пізнати нові світи,
+as you do.	як ти.
+When do you feel good?	Коли тобі добре?
+When the weather is as good as recently	Коли погода гарна, як останнім часом,
+I feel an impulse to adventure	мене кілька разів на день тягне
+many times a day.	на пригоди.
+But, I don't want to in the cold winter.	Але холодної зими не хочеться.
+Hu, if the weather everday was as good as lately,	Ху, якби погода щодня була така гарна, як останнім часом,
+I would like to go out a lot more.	я б виходив набагато частіше.
+I hate winter...	Ненавиджу зиму...
+I don't know.	Не знаю.
+I just am sometimes.	Просто іноді буває.
+[Orek]	[Орек]
+The present Csar is a bit strict and	Нинішній Цар трохи суворий і
+terrible, but	грізний, але
+he actually loves	насправді любить
+his people.	свій народ.
+What do you usually do in winter?	Що ви зазвичай робите взимку?
+It is too cold in winter so I don't go outside.	Узимку надто холодно, тож я не виходжу надвір.
+There's so much snow that it makes it hard to go	Снігу так багато, що важко
+around here and there.	ходити туди й сюди.
+In winter, fishing is more difficult,	Узимку рибалити важче,
+anyway, it is bad for us.	хай там як, для нас це погано.
+I think it would be ok if we never had winter again.	Думаю, було б непогано, якби зими більше ніколи не було.
+It snows a lot in winter and	Узимку багато снігу, і
+gets too cold.	стає надто холодно.
+So, we don't go outside	Тож ми не виходимо надвір
+without a particular reason.	без особливої причини.
+My family just sits beside the pechka and talks,	Моя родина просто сидить біля печі й розмовляє,
+hoping that winter passes by soon.	сподіваючись, що зима швидко мине.
+[Kyra]	[Кіра]
+I've seen many people	Останнім часом я бачила багато людей
+from other provinces recently.	з інших країв.
+This used to not	Раніше це не було
+be a tourist town.	туристичне місто.
+What happened...?	Що сталося...?
+Here it is warm and good.	Тут тепло й гарно.
+Hohoho, that may be true now.	Хо-хо-хо, зараз це, може, й так.
+But, you don't even know how cold it gets here in winter.	Але ви навіть не знаєте, як тут холодно взимку.
+You wouldn't even want to go outside.	Вам навіть не схотілося б виходити надвір.
+It is good to stay with my family, but	Добре бути з родиною, але
+nobody likes the cold winter.	ніхто не любить холодної зими.
