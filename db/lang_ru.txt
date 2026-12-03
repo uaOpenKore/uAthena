@@ -123957,3 +123957,303 @@ Unlike us,	В отличие от нас,
 human do not change even their hearts have changed.	люди не меняются внешне, даже когда изменились их сердца.
 Therefore, we need to be more careful.	Поэтому нам нужно быть осторожнее.
 Because we can tell from the appearances,	Потому что мы можем распознать по внешности,
+how treacherous humans are....	насколько коварны люди....
+I don't care, just brought 8000 Jellopy.	Мне всё равно, просто принёс 8000 Jellopy.
+Really? Have you really gathered 10,000 Jellopy?	Правда? Ты правда собрал 10,000 Jellopy?
+Good, that's enough now.	Хорошо, теперь хватит.
+You've shown your sincerity.	Ты показал свою искренность.
+I will treat you honestly.	Я буду обращаться с тобой честно.
+It is enough for	Хватит
+the stories about our tribe.	рассказов о нашем племени.
+However, there are difference,	Однако есть разница
+from what you've heard and what you'll experience.	между тем, что ты услышал, и тем, что испытаешь сам.
+I advise that you gather more experience	Советую набраться опыта
+through the battle with us to understand our tribe.	в битвах с нами, чтобы понять наше племя.
+The most direct way,	Самый прямой путь
+is through combat.	— это бой.
+I shall stop here.	На этом остановлюсь.
+As the token of appreciation to your sincerity,	В знак благодарности за твою искренность —
+this is the axe that has accompanied me in my pass battles.	вот топор, что сопровождал меня в прошлых битвах.
+Take good care of it, thank you.	Береги его, спасибо.
+It must be hard for you after all these time.	Тебе, наверное, было тяжело всё это время.
+I don't care, just brought 9000 Jellopy.	Мне всё равно, просто принёс 9000 Jellopy.
+If must be hard for you after all these time.	Тебе, наверное, было тяжело всё это время.
+Uhoh, that is really great.	Ого, это правда здорово.
+After all these battles, I am not sure how much you understand.	После всех этих битв я не уверен, насколько ты понимаешь.
+However, the voucher of Orc warrior	Однако Voucher of Orc Warrior
+is given to a true Orc Warrior.	дают только настоящему Orc Warrior.
+We use 1000 thousand victories	Мы требуем 1000 побед,
+as a qualification to recognize one asa true Orc Warrior.	чтобы признать кого-то настоящим Orc Warrior.
+However, you are a human...	Однако ты человек...
+It is hard to cross the line between two different kinds.	Трудно переступить черту между двумя разными родами.
+Ok, come again after you've won 10 thousand victories.	Ладно, приходи снова, когда одержишь 10 тысяч побед.
+By that time, we will recognized you as the true warrior.	Тогда мы признаем тебя настоящим воином.
+you will have to walk a lonely path for such fame.	ради такой славы тебе придётся идти одиноким путём.
+The choise is up to you...	Выбор за тобой...
+All you get is just fame...	Ты получишь лишь славу...
+But for a human,	Но для человека
+you get a chance to proof and test your capability...	это возможность доказать и испытать свои силы...
+So what do you want to choose?	Так что ты выберешь?
+I think I don't need it.	Думаю, мне это не нужно.
+I want to take the 10,000 challenge.	Я хочу принять вызов 10,000.
+Alright, I won't force you to choose.	Ладно, я не буду заставлять тебя выбирать.
+Now, please return	А теперь, пожалуйста, не спеша возвращайся
+to your human city slowly.	в свой человеческий город.
+Your friends are waiting for you.	Тебя ждут друзья.
+You have chosen a hard path	Ты выбрал трудный путь
+A path of eternal battles is waiting ahead of you.	Впереди тебя ждёт путь вечных битв.
+You will have to face	Тебе придётся встретиться
+thousands,if not ten thousands of warriors.	с тысячами, если не десятками тысяч воинов.
+Then, before you reach your 10,000th victories,	Так что, прежде чем достигнешь 10,000-й победы,
+Bring me the voucher of orc warrior.	приноси мне Voucher of Orc Warrior.
+Once, ten times, or even hundreds	Раз, десять раз или даже сотни —
+please leave your record of victories.	пожалуйста, записывай свои победы.
+If I take the voucher of Orc Warrior,	За каждый Voucher of Orc Warrior
+I will record it a 100 victories.	я запишу 100 побед.
+Please make sure you defeat 10,000 orc warrior...	Пожалуйста, непременно победи 10,000 воинов-орков...
+Please continue your battle, don't stop.	Пожалуйста, продолжай сражаться, не останавливайся.
+The best way to understand Orcs,	Лучший способ понять орков —
+is through battle.	это битва.
+Thrugh collisions of strength and skills,	Через столкновение силы и мастерства
+improve your understanding between each other.	улучшайте понимание друг друга.
+So, go out there and fight.	Так что иди туда и сражайся.
+conversation with my is just an acceptance of concepts.	разговор со мной — лишь усвоение понятий.
+One day,	Однажды
+You shall be recognized as a true warrior.	тебя признают настоящим воином.
+I feel that you are not statisfied?	Кажется, ты не доволен?
+Do you have any doubts about us?	Есть какие-то сомнения насчёт нас?
+You are a human.	Ты человек.
+Your concern to other tribers,	Твоя забота о других племенах
+will not benefit you.	тебе не поможет.
+Stay alive before you grab the victory...	Останься в живых, прежде чем одержишь победу...
+Do you want to add the record of your current victory	Хочешь записать свои нынешние победы?
+Add the record	Записать
+Add it later	Записать позже
+And this, achieving more than 10,000 victories	И это — более 10,000 побед —
+is an extraordinary achievement to human...	необычайное достижение для человека...
+You have completed an unusual task.	Ты выполнил необычное задание.
+Through the current battle,	Через эти битвы
+You must have learned a lot about the Orcish Tribe.	ты, наверное, многое узнал о племени орков.
+Although you're a human, you have walked the path of a true warrior....	Хоть ты и человек, ты прошёл путём настоящего воина....
+We have recognized you.	Мы признали тебя.
+You are a true warrior!!	Ты настоящий воин!!
+You are... Orc Lady!!	Ты... Orc Lady!!
+This is your present.	Это тебе подарок.
+I wonder if it fits your head.	Интересно, подойдёт ли он тебе на голову.
+Wear it well.	Носи его с достоинством.
+If you do not want to wear it, take it along with you.	Если не хочешь носить, возьми с собой.
+And, you have been recognized as a warrior...	А ещё, тебя признали воином...
+This voucher is for you.	Этот Voucher для тебя.
+You will only be recognized as a Orc Warrior,	Тебя признают лишь как Orc Warrior,
+So, you may go back now...	Так что теперь можешь идти...
+If you ever think of us,	Если когда-нибудь вспомнишь о нас,
+come and look for us.	приходи и ищи нас.
+A true self of a person can only be shown through endless battles.	Истинное «я» человека проявляется лишь в бесконечных битвах.
+Return to the land now.	Возвращайся теперь на землю.
+You have worked hard.	Ты хорошо потрудился.
+I hope your futue better will shine with the light of victories.	Надеюсь, твоё будущее будет сиять светом побед.
+If you ever lost,	Если когда-нибудь проиграешь,
+I hope to see you stand up again.	надеюсь увидеть, как ты снова поднимешься.
+Although it is a though road ahead,	Хоть впереди трудный путь,
+I hope that you will pull yourself together and achieve the final victory.	надеюсь, ты соберёшься с силами и одержишь окончательную победу.
+Hmm, as you like it.	Хм, как пожелаешь.
+I will be dissapointed again,	Я снова разочаруюсь,
+If you give up in the middle.	если ты сдашься на полпути.
+Hmm? Don't tell me that you assume that	Хм? Только не говори, что думаешь,
+you won't be able to get back to the human villages	будто не сможешь вернуться в человеческие деревни,
+if you are recognized as a Orc Warrior. Hahahaha!	если тебя признают Orc Warrior. Ха-ха-ха-ха!
+You better leave then.	Тогда лучше уходи.
+That? Is that thirst...?	Что? Это жажда...?
+Although you're recognized as a warrior,	Хоть тебя и признали воином,
+that eyes of yours show you seek more powerful enemies...	твои глаза показывают, что ты ищешь более сильных врагов...
+Maybe you are not statisfied with the current situation.	Возможно, тебя не устраивает нынешнее положение.
+Alright, do you want to take another trial?	Ладно, хочешь пройти ещё одно испытание?
+Maybe all you accumulated belongings	Возможно, всё, что ты накопил,
+shall become but a dream...	станет лишь сном...
+This path,	Этого пути
+is a process feared,	боятся
+by even the most skullful warrior.	даже самые искусные воины.
+a recognized Orc Warrior, maybe you can defeat them...	признанный Orc Warrior, возможно, ты их победишь...
+What is your choise?	Что ты выберешь?
+I am statisfied with the current condition	Меня устраивает нынешнее положение
+...I will challenge the trial	...Я приму испытание
+Yes, it is useful	Да, полезно
+if you are statisfied with yourself sometimes.	иногда быть довольным собой.
+It takes greater courage,	Нужно больше мужества,
+to admit that you can't overcome a greater obstacle.	чтобы признать, что не можешь преодолеть большее препятствие.
+Good, I praise your honorable spirit.	Хорошо, я хвалю твой благородный дух.
+This is an opportunity	Это возможность
+for a warrior who've won 10,000 victories.	для воина, одержавшего 10,000 побед.
+You will face	Тебе придётся встретиться
+the greatest warrior of the Orcish tribe...!	с величайшими воинами племени орков...!
+Fight the best warrior of the Orc Warrior.	Сражайся с лучшими из Orc Warrior.
+Obtain 100 victories from the Orc Heroes,	Одержи 100 побед над Orc Hero
+and bring me the voucher.	и принеси мне Voucher.
+Although you're a great warrior, this is a ardous task	Хоть ты и великий воин, это трудная задача,
+espectially when you have to face it alone....!	особенно когда приходится сталкиваться с ней в одиночку....!
+Come, go now! Since you can beat 10,000 Orc warrior,	Ну же, иди! Раз ты смог победить 10,000 воинов-орков,
+there's some possibilities that	есть определённая вероятность,
+you can take down 100 Orc Heroes!	что ты одолеешь 100 Orc Hero!
+If that's so, we will recognize you as	Если так, мы признаем тебя
+the Orc Hero...!	Orc Hero...!
+Oh warrior, continue to shine in the victories of your battles.	О воин, сияй и дальше в победах своих битв.
+Stand up again even if you've lost.	Поднимайся снова, даже если проиграл.
+Show your unshaken spirit.	Покажи свой несгибаемый дух.
+You are the human that is reconized as an Orc Warrior!	Ты человек, которого признали Orc Warrior!
+Finally... You have achive the goal.	Наконец... Ты достиг цели.
+Those who've lost to you have admitted that	Те, кто тебе проиграл, признали,
+you have shown yourself as a Hero	что ты показал себя героем,
+by crossing the barrier of kinds as a human...	переступив черту родов, будучи человеком...
+I, on behalf of our tribe,	Я от имени нашего племени
+pay our greatest respect to you.	выражаю тебе глубочайшее уважение.
+Now I ask you to make you final selection,	А теперь прошу тебя сделать последний выбор:
+what will you do with the vouchers you've taken?	что ты будешь делать с добытыми Voucher?
+It means nothing to humands,	Для людей он ничего не значит,
+but to the orcs,	но для орков
+Heroic Emblem is a belonging	Heroic Emblem — это вещь
+of a true hero.	настоящего героя.
+You've obtained this through you hardship.	Ты добыл его тяжким трудом.
+You can take it with you,	Можешь забрать его с собой
+or give them back to the Orc Heroes.	или вернуть Orc Hero.
+The meaning of giving them back the voucher,	Вернуть им Voucher —
+is to battle them again...	значит снова с ними сражаться...
+[Orc Warrion]	[Воин-орк]
+So, heroic emblem,	Итак, Heroic Emblem,
+what will you do with it?	что ты будешь с ним делать?
+I will take it back as token of victories	Я заберу его как знак побед
+I'll give them back to Orc Heroes	Я верну их Orc Hero
+[Ork Warrior]	[Воин-орк]
+Well, that is a good choise.	Что ж, это хороший выбор.
+Nobody can change your right to make that decision.	Никто не может отнять у тебя права на такое решение.
+Please take good care of	Пожалуйста, береги
+these tokens of victory.	эти знаки победы.
+This is the true spirit of a warrior...!	Вот истинный дух воина...!
+Respecting your oppenent even after you've won,	Уважать противника даже после победы —
+such deeds	таким поступкам
+should be learned by we Orcs...!	стоит поучиться нам, оркам...!
+The one who have defeated 100 Orc Hero...	Тот, кто победил 100 Orc Hero...
+Altough you're a human	Хоть ты и человек,
+we know you as the best warrior of the Orcs.	мы знаем тебя как лучшего воина орков.
+You are now... Orc hero!	Теперь ты... Orc Hero!
+This is the sword given only to the Heroes.	Это меч, который дают только героям.
+Iam not sure wether you can use it.	Не знаю, сможешь ли ты им пользоваться.
+But as a Orc Hero,	Но как Orc Hero
+you should have it.	ты должен его иметь.
+And since you're a Orc Hero now...	А поскольку ты теперь Orc Hero...
+This is the Heroic Emblem for you.	Вот тебе Heroic Emblem.
+You will only be recognized as a Orc Hero,	Тебя признают лишь как Orc Hero,
+So, you can leave now...	Так что теперь можешь идти...
+A person from human tribe that can understand us,	Человек, способный нас понять,
+is the one who crosses the boundaries of tribe.	— это тот, кто переступает границы племён.
+Show the tough spirit of you,	Покажи свой несгибаемый дух
+and set for you new destiny....	и определи себе новую судьбу....
+Tired...? Orc Hero is	Устал...? Orc Hero —
+the best warrior among our warriors.	лучшие среди наших воинов.
+They are known for their capability.	Они славятся своими способностями.
+It might be to hard for	Возможно, человеку
+a human to pick on them.	слишком трудно с ними тягаться.
+However, this trial is the patch you've chosen.	Однако это испытание — путь, который ты выбрал.
+Maybe you want to know you true limit,	Возможно, ты хочешь познать свой истинный предел,
+so you keep your promise to walk this path...!	поэтому держишь обещание идти этим путём...!
+Don't rush for the answer,	Не спеши с ответом,
+it might lies beneath the records of your countless battles.	возможно, он кроется в записях твоих бесчисленных битв.
+Warrior of the Orc Warrior, the greatest Hero	Воин среди Orc Warrior, величайший герой,
+You are... Orc Hero!!	Ты... Orc Hero!!
+May the valiant warrior be blessed with light!!	Да благословит свет отважного воина!!
+Oh Hero, where have you put your voucher...?	О герой, куда ты дел свой Voucher...?
+Without the Heroic Emblem,	Без Heroic Emblem
+you shall not be knows as a Orc Hero.	тебя не признают Orc Hero.
+Please retrieve it and keep it with you.	Пожалуйста, верни его и держи при себе.
+What does the son of a human have to do here?	Что здесь делать сыну людей?
+What does the daughter of a human have to do here?	Что здесь делать дочери людей?
+Shouldn't you have nothing to do with us, the Orc Warriors?	Разве тебе есть дело до нас, Orc Warrior?
+Or are you tired of the endless war	Или ты устал от бесконечной войны
+and hope for a truce? That should be good!	и надеешься на перемирие? Это было бы хорошо!
+We, the Orc Warriors don't simple speak to men.	Мы, Orc Warrior, не разговариваем с людьми просто так.
+I praise your courage	Я хвалю твою смелость —
+to dare to come and try to talk to me.	осмелиться прийти и заговорить со мной.
+But we have no intention of hearing what you want to say.	Но мы не намерены слушать, что ты хочешь сказать.
+Sit there quietly and leave without making any noises.	Посиди тихо и уходи, не шумя.
+If you want to rest before you depart,	Если хочешь отдохнуть перед дорогой,
+watch your manners, at least to the host, me.	следи за манерами, хотя бы по отношению к хозяину — мне.
+I want a conversation with you.	Я хочу с тобой поговорить.
+Converstation...? Conversation you say?Hahahaha!! 	Поговорить...? Поговорить, говоришь? Ха-ха-ха-ха!!
+You are really an interesting human.	Ты правда интересный человек.
+Talk to a Orc Warrior? 	Говорить с Orc Warrior?
+This is the first time I see human talk without sword and shield...!	Впервые вижу, чтобы человек говорил без меча и щита...!
+However, I won't be kind to anyone.	Однако я ни к кому не буду добр.
+you'll need to show some respect! Do you understand that?	тебе придётся проявить уважение! Ты это понимаешь?
+Ok... this is my little suggestion.	Ладно... вот моё небольшое предложение.
+Show me the will of a human,	Покажи мне волю человека,
+who wants to talk to me.	который хочет со мной поговорить.
+To talk to me, gather^FF0000Jellopy x 1000 ^000000 	Чтобы поговорить со мной, собери^FF0000Jellopy x 1000 ^000000
+Bring it to me when you come to talk next time	Принеси мне, когда придёшь в следующий раз поговорить
+And, don't question me.	И не задавай мне вопросов.
+I won't give you the rights to question my opinion.	Я не дам тебе права ставить под сомнение моё мнение.
+And don't you dream that,	И даже не мечтай,
+I will give you anything.	что я тебе что-то дам.
+Do you still want to talk under these circumstances?	Ты всё ещё хочешь говорить при таких условиях?
+Decendent of human?	Потомок людей?
+Let's battle, Orc Warrior!!	Сражайся, Orc Warrior!!
+I will show you my faith	Я покажу тебе свою веру
+Yeahyeahyee, what a noisy fella!!	Е-е-е-и, какой шумный тип!!
+If you like to fight, go outside!	Хочешь драться — иди наружу!
+I really hate to see humans!!	Я ужасно не люблю видеть людей!!
+Ok, keep your promise!	Ладно, держи обещание!
+I want to see how you keep that.	Хочу посмотреть, как ты его сдержишь.
+You will quit eventually.	В конце концов ты сдашься.
+.....Go away, don't interrupt me!	.....Уходи, не мешай!
+If you want to fight me,	Если хочешь со мной сражаться,
+wait for me at the west forest.	жди меня в западном лесу.
+I am not in the mood to fight human now.	Я сейчас не в настроении драться с человеком.
+Hahaha, interesting, really interesting.	Ха-ха-ха, интересно, правда интересно.
+You are the most interesting human	Ты самый интересный человек
+that I have seen...	из всех, кого я видел...
+I like it, interesting...	Мне нравится, интересно...
+Hmm, a human that is knows as Hero?	Хм, человек, которого знают как Героя?
+DO you know the meaning of returning a Heroic Emblem?...	Ты знаешь, что значит вернуть Heroic Emblem?...
+.....HmmHmmm...? This iron helm...?	.....Хм-хм...? Этот железный шлем...?
+It belongs to Orc Warrior...?	Он принадлежит Orc Warrior...?
+Wait... You're still using this?	Погоди... Ты всё ещё им пользуешься?
+Uhoh....	Ого....
+Such an interesting human! Hahaha	Какой интересный человек! Ха-ха-ха
+Good, really good...	Хорошо, очень хорошо...
+You seem not to be aware of the story behind this viking helm.	Ты, похоже, не знаешь истории этого викингского шлема.
+In the battle between Orc Lord and the humands,	В битве между Orc Lord и людьми
+he lost it in his defeat...	он потерял его, потерпев поражение...
+The horn in the center was broken	Центральный рог сломался,
+and this helm is created...!	и так появился этот шлем...!
+Rumors said that if it is given to a human,	Говорят, если отдать его человеку,
+the human will be recognized as a Hero...	того человека признают Героем...
+Hahaha, interesting.	Ха-ха-ха, интересно.
+And there're still people who	И до сих пор есть те, кто
+continue to use it...!!	им пользуется...!!
+So that's the belonging of the Orc Lord!	Значит, это вещь Orc Lord!
+And you are not qualified to have it.	И ты не вправе им владеть.
+So if you don't mind,	Так что, если не возражаешь,
+can you return it to its origional owner?	не вернёшь ли его настоящему владельцу?
+Oh 'Human' Orc Warrior?	О 'человеческий' Orc Warrior?
+I refuse to do so	Я отказываюсь
+I agree	Я согласен
+Hmm, how stubborn.	Хм, какой упрямый.
+If you think it's important, wear it well.	Если думаешь, что это важно, носи его с достоинством.
+The history of the battle is still kept	История битвы до сих пор хранится
+on this headgear of a warrior.	на этом головном уборе воина.
+Good, that's more like it.	Хорошо, вот это уже лучше.
+This Viking Helm,	Этот Viking Helm
+I'll give it to him, hahahaha...	я отдам ему, ха-ха-ха...
+I never imagined to see this thing here.	Никогда не думал увидеть эту вещь здесь.
+I'll give you a useful item though!	Но я дам тебе полезный предмет!
+Although you're human,	Хоть ты и человек,
+you're recognizedas a Orc Hero before.	тебя уже признавали Orc Hero.
+You should at least have a suitable headgear...	Тебе нужно иметь хотя бы подходящий головной убор...
+Here you can have this.	Вот, бери.
+I have nade a special sign on it...	Я поставил на нём особый знак...
+So continue to use this in the future,	Так что пользуйся им и впредь,
+understand? 'Human' Orc Warrior?	понял? 'Человеческий' Orc Warrior?
+Do you know the meaning of returning a Heroic Emblem?...	Ты знаешь, что значит вернуть Heroic Emblem?...
+You don't look like one though.	Хотя ты не похож на такого.
+Is he really going to return the Heroic Emblem?	Он правда собирается вернуть Heroic Emblem?
+I can't believe it.	Не могу поверить.
+I won't recognize you as a Hero.	Я не признаю тебя Героем.
+He forgets even the most basic things.	Он забывает даже самые простые вещи.
