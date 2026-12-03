@@ -85257,3 +85257,299 @@ Just to let you know,	До відома:
 that dish is ^9932CD3,000 zeny^000000.	ця страва коштує ^9932CD3,000 zeny^000000.
 I'll be right back.	Зараз повернуся.
 ^3355FFThe waiter took your	^3355FFОфіціант узяв твоє
+order, and left to go to	замовлення й пішов до
+the kitchen. You decide to	кухні. Ти вирішуєш
+eavesdrop on the people	підслухати людей, що
+talking at the next table	розмовляють за сусіднім столом,
+while you're waiting.^000000	поки чекаєш.^000000
+I really saw it, the greatest	Я справді бачив найбільшу
+fish in the world! Last time	рибу у світі! Минулого разу,
+I went to Veins, I glimpsed	коли я був у Veins, я помітив
+the Veins Golden Stripe	золоту смугасту колючку
+Stickleback! It's true!	Veins! Це правда!
+So were you able to taste	То ти скуштував
+that Veins Golden Stripe	сік із тієї золотої смугастої
+Stickleback juice?	колючки Veins?
+Aw man, if I did, that	Ох, якби скуштував, це
+would've been a once	був би досвід раз у
+in a lifetime experience!	житті!
+Veins Golden Stripe	Золоту смугасту
+Sticklebacks are only	колючку Veins ловлять лише
+caught once a decade!	раз на десятиліття!
+Oh yeah, that juice is	О так, той сік
+incredible. My voice even	неймовірний. У мене навіть голос
+changed after I drank it!	змінився, коли я його випив!
+It was just... So profound.	Він був просто... такий глибокий.
+Oh! So that's why	О! Тож ось чому
+you sound different.	у тебе інший голос.
+How did you get to drink	Як тобі вдалося випити
+such rare juice? I mean,	такий рідкісний сік? Тобто
+there must be tons of people	мабуть, ціла черга людей
+in line with reservations,	із попередніми замовленнями
+just waiting to drink it!	тільки й чекає, щоб його випити!
+I got damn lucky: I went	Мені страшенно пощастило: я зайшов
+to this tavern in Veins, and	у таверну в Veins і
+overheard that ^DB7093a group of	випадково почув, що ^DB7093групу
+smugglers were arrested	контрабандистів заарештувала
+by the guards at the	варта на
+southeast beach^000000.	південно-східному пляжі^000000.
+Then I started thinking:	Тоді я подумав:
+maybe the smugglers were	може, контрабандисти
+fishing. So I checked the	рибалили. Тож я пішов на
+beach to see if I could	пляж подивитися, чи знайду
+find their fishing boat.	їхній рибальський човен.
+Man, you must be obsessed	Ох, ти, мабуть, одержимий
+with food. I mean, how else	їжею. Інакше як би ти так
+would you figure out that the	швидко збагнув, що
+smugglers were illegally	контрабандисти незаконно
+fishing so quickly?	рибалили?
+Ha, I guess you're right!	Ха, мабуть, твоя правда!
+Anyway, there was only one	Хай там як, там був лише один
+fishing boat, and the guards	рибальський човен, і варта
+were inspecting it. I was about	його оглядала. Я вже
+to turn back in disappointment	збирався розчаровано повертати,
+but then... I saw a fisherman!	але тут... я побачив рибалку!
+Out of the corner of my eye,	Краєм ока я
+I saw him bringing in his	побачив, як він несе
+catch for the day, Veins	денний улов — золоту
+Golden Strip Stickleback!	смугасту колючку Veins!
+I bought all of his fish	Я одразу ж скупив усю
+right then and there.	його рибу.
+[Gloomy Male Voice	[Похмурий чоловічий голос
+Boy, were you lucky.	Оце тобі пощастило.
+And you never hestitate	І ти ніколи не вагаєшся
+to splurge when it comes	розщедритися, коли йдеться
+to food, do you? Heh heh~	про їжу, га? Хе-хе~
+Oh, that wasn't even a	О, це навіть не було
+splurge. I'm sure you guys	марнотратством. Певен, ви
+would do the same thing	зробили б те саме,
+if you were in my situation.	якби були на моєму місці.
+I'm just grateful that I was	Я просто вдячний, що зміг
+able to taste such rare fish.	скуштувати таку рідкісну рибу.
+^3355FF...............................	^3355FF...............................
+Then, the men started	А тоді чоловіки почали
+to compliment each other.^000000	хвалити одне одного.^000000
+Ah, here's your Fried	А, ось ваша смажена
+Veins Stripe Stickleback.	смугаста колючка з Veins.
+Please enjoy your meal.	Смачного.
+^ff0000Veins^000000, huh? I might want	^ff0000Veins^000000, кажеш? Мабуть,
+to check that place one	варто колись туди
+of these days to see if	навідатися й пошукати
+I can find more of this fish.	ще такої риби.
+Whoa, this fish tastes...	Ого, ця риба на смак...
+I've never tasted anything	Я ніколи не куштував нічого
+like it! It's almost like	подібного! Майже як
+a dessert. God, it's good!	десерт. Боже, як смачно!
+Argh! Why must this	Ар-р! Чому це мало
+happen to me, especially	статися зі мною, та ще й
+just when I'm about to	саме перед пенсією!
+retire! A-ah! My ulcer...	А-а! Моя виразка...
+Just all of a sudden, it--!	Отак раптово вона--!
+Man, this is probably	Ох, це, мабуть, найбільша
+the biggest hassle of my	морока за всю мою
+career. Why does this have	кар'єру. Чому це мало
+to happen now? Retirement	статися саме зараз? Пенсія
+is so close, yet so far.	так близько й водночас так далеко.
+Are you in trouble?	У вас проблеми?
+Huh? You don't look like	Га? Ти не схожий на
+you're from around here.	місцевого.
+Listen, I appreciate your	Слухай, я ціную твою
+concern, but I'm really not	турботу, але мені справді
+comfortable talking to complete	не зручно говорити про свої
+strangers about my problems.	проблеми з геть
+Unless you've got special	незнайомими людьми.
+business here, you're not	Якщо в тебе немає особливої
+allowed to enter this place.	справи, сюди
+We're here to keep the public	не можна заходити.
+peace, and letting anyone	Ми тут охороняємо громадський
+in here will cause trouble.	спокій, а пускати сюди будь-кого —
+I thought I told you	це проблеми.
+that you weren't allowed	Я ж казав тобі,
+to come in here. Why do	що сюди не можна
+you keep coming back?	заходити. Чому ти
+I want to know about the smugglers.	постійно повертаєшся?
+It's fine. Just leave,	Я хочу знати про контрабандистів.
+and don't come back	Нічого. Просто йди
+unless you've got a	й не повертайся,
+really good reason.	якщо не матимеш
+Hey, how'd you find out	справді вагомої причини.
+about the smugglers? Did	Гей, звідки ти дізнався
+word spread around town?	про контрабандистів? Чутки
+Well, I'm sorry, but I can't	пішли містом?
+disclose any details about	Що ж, вибач, але я не можу
+an ongoing investigation.	розголошувати подробиці
+bring me a written order	більше, тобі доведеться
+asking anyone else, so behave.	А, і тобі заборонено
+I don't blame you for	розпитувати будь-кого іншого, тож поводься пристойно.
+being curious, but getting	Я не звинувачую тебе в
+involved when you're not	цікавості, але втручатися,
+supposed to will just cause	коли не слід, —
+trouble. Be careful, got it?	це лише проблеми. Обережно, зрозумів?
+Huh, that's weird. You're not	Гм, дивно. Ти навіть не
+even a citizen of Arunafeltz,	громадянин Arunafeltz,
+but somehow you know such	а якось знаєш такого
+a high ranking priest. Alright,	високопоставленого священника. Гаразд,
+I guess I can tell you more	мабуть, можу розповісти тобі більше
+about our investigation.	про наше розслідування.
+I should let you know that	Мушу попередити, що
+what I tell you might not be	те, що я розповім, може й не
+worth all that trouble. This	вартувати всіх цих клопотів. Ця
+information probably isn't	інформація, мабуть, не така
+as valuable as you think.	цінна, як ти думаєш.
+The smugglers we caught are	Контрабандисти, яких ми спіймали, —
+the worst kind of scoundrels:	найгірші покидьки:
+they deal in human trafficking, but we caught them this time when they	вони торгують людьми, але цього разу ми спіймали їх, коли вони
+were crossing the ocean. Their background info is pretty typical.	перетинали океан. Їхнє минуле досить типове.
+Let's see... They kidnapped	Подивимося... Вони викрали
+some man from Comodo.	якогось чоловіка з Comodo.
+That's a place in the southwest	Це місце в південно-західній
+part of Rune-Midgarts. Anyway,	частині Rune-Midgarts. Хай там як,
+the smugglers thought he'd be	контрабандисти думали, що він
+wealthy, so they set a trap.	багатий, тож улаштували пастку.
+They lured him away from his	Вони виманили його від
+guards by sending a woman,	охорони, підіславши жінку,
+but when they captured him,	але, схопивши його,
+they found that he was not only	виявили, що він не лише
+rich, he was also a high ranked	багатий, а й високопоставлений
+official of Rune-Midgarts.	урядовець Rune-Midgarts.
+That's when they got sloppy:	Тоді вони й схибили:
+they were so scared that the	так злякалися, що за ними
+kingdom's troops might pursue	погнаться королівські війська, що
+them that they crossed the	перетнули океан, який
+ocean that we patrol. That's	ми патрулюємо. Там ми
+where we caught them.	їх і спіймали.
+What I don't understand is	Не розумію одного:
+why they were so scared.	чому вони так злякалися.
+I mean, they mainly deal	Тобто вони ж переважно
+in human trafficking so...	торгують людьми, тож...
+Kidnapping an official isn't	Викрасти урядовця — не така
+that big a difference, is it?	вже й велика різниця, правда?
+We contacted the temple,	Ми зв'язалися з храмом
+and reported the smugglers,	і доповіли про контрабандистів,
+our investigation, and the	наше розслідування й
+high ranking man from the	високопоставленого чоловіка з
+Rune-Midgarts kingdom.	Королівства Rune-Midgarts.
+Then, some people from	А тоді якісь люди з
+the temple interrupted our	храму втрутилися в наше
+investigation, took away the	розслідування, забрали
+smugglers before we finished	контрабандистів до кінця
+our interrogations, and we	допитів, і відтоді ми
+haven't seen them since.	їх не бачили.
+I asked an acquaintance that	Я питав знайомого, що
+works at the temple, but he	працює в храмі, але він
+doesn't know what's going	теж не знає, що
+on either. The ^32CD32Rune-Midgarts	відбувається. ^32CD32Урядовець
+official^000000 has gone missing too.	Rune-Midgarts^000000 теж зник.
+It's all very frustrating.	Це все так прикро.
+That happens to be all	Це, власне, все,
+I know. Does this mean	що я знаю. Чи означає це,
+we have to capture the	що нам знову треба ловити
+smugglers again? I don't	контрабандистів? Я не
+know what's going on...	знаю, що відбувається...
+Even if I could make headway	Навіть якби я зміг просунутися
+into the investigation, I've	в розслідуванні, мені
+been ordered to stop by upper	наказали згори зупинитися.
+management. It looks like	Схоже, ця справа
+this case is more trouble	для них більше клопоту,
+than it's worth to them?	ніж вона варта?
+I don't want to be involved	Я не хочу більше в цьому
+in this anymore. I should be	брати участі. Я вже мав би
+retired already! If you want to	бути на пенсії! Якщо хочеш
+learn more, your only choice	дізнатися більше, тобі лишається
+would be to find out on your	тільки з'ясувати все
+own. Fat chance, right?	самому. Навряд чи вийде, так?
+I've suffered enough	Я вже досить
+already! Why can't this	натерпівся! Чому ця
+case just be done?!	справа не може просто скінчитися?!
+Huh. The magistrate	Гм. Магістрат
+still seems pretty upset	досі, здається, дуже засмучений
+over the case that happened	справою, що сталася
+at least a few months ago...	щонайменше кілька місяців тому...
+Hm? Oh, the magistrate	Гм? О, магістрат
+gave you the brush-off?	тебе спровадив?
+Well, he hasn't really been	Ну, він сам не свій,
+himself ever since we arrested	відтоді як ми заарештували
+those ^32CD32smugglers coming from	тих ^32CD32контрабандистів, що йшли з
+the south^000000 a few months ago.	півдня^000000 кілька місяців тому.
+Once we reported the arrest	Щойно ми доповіли про арешт
+to the temple, the pope's	до храму, солдати Папи
+soldiers came and took the	прийшли й забрали
+smugglers away. We have no	контрабандистів. Ми гадки не маємо,
+clue what happened to them	що з ними сталося
+or where they even are now.	і де вони зараз.
+It might not seem like	Тобі це може здаватися
+a big deal to you, but	дрібницею, але
+the magistrate is pretty	магістрат дуже
+meticulous, and he hates	скрупульозний і ненавидить,
+it when people interfere	коли люди втручаються
+with his job, you know?	в його роботу, розумієш?
+Who are the smugglers?	Хто ці контрабандисти?
+Well, I don't really know.	Ну, я насправді не знаю.
+Maybe the magistrate would	Може, магістрат би знав,
+know if he was able to finish	якби встиг закінчити
+interrogating the smugglers.	допит контрабандистів.
+I'm not sure if he did since the smugglers were taken away.	Не певен, чи встиг, бо контрабандистів забрали.
+The magistrate is about	Магістрат ось-ось
+to retire, so I hope he can	піде на пенсію, тож сподіваюся,
+finally quit work and just	він нарешті кине роботу й просто
+forget about this whole	забуде всю цю
+business. He does nothing	справу. Він лише те й робить,
+but stress out about it!	що через неї нервує!
+Nice day, isn't it?	Гарний день, правда?
+So you wanted to talk to me?	То ти хотів зі мною поговорити?
+I'm pretty tired right now, but	Я зараз досить утомлений, але
+I can spare a moment or two.	хвилинку-другу знайду.
+What would you like to ask?	Що ти хочеш спитати?
+Ask About Veins Smugglers	Спитати про контрабандистів Veins
+As About Zhed	Спитати про Зеда
+Veins smugglers...	Контрабандисти Veins...
+Would you explain	Чи не поясниш,
+exactly what you mean	що саме ти маєш на увазі
+by Veins smugglers?	під контрабандистами Veins?
+Oh, them. Yes, I know	А, вони. Так, я трохи
+a little bit about them.	про них знаю.
+I'm afraid that I can't really	Боюся, я не можу
+disclose certain information	розголошувати певну інформацію
+about them since they're	про них, бо це
+a classified case...	секретна справа...
+I'm afraid that I cannot give you information about them easily	Боюся, я не можу легко дати тобі інформацію про них,
+as they mean a lot to us.	бо вони багато для нас важать.
+Actually, I was curious	Насправді мені було цікаво,
+about who they kidnapped.	кого вони викрали.
+Oh, well, I suppose	О, що ж, гадаю,
+I can tell you more	я можу розповісти більше
+about their captive.	про їхнього бранця.
+But first, I'd like to	Але спершу я хотів би
+ask you for a favor.	попросити тебе про послугу.
+Do Not Refuse	Не відмовлятися
+When we realized the	Коли ми зрозуміли,
+kind of hostage the	якого заручника
+smugglers captured, we	схопили контрабандисти, ми
+didn't know what to do with	не знали, що з ним
+him. We've had too many	робити. У нас було забагато
+internal problems to handle...	внутрішніх проблем...
+Still, we felt that we	Однак ми відчули, що
+could use him in our plan,	могли б використати його у своєму плані,
+so we held him in a secret	тож тримали в таємному
+place whose location is only	місці, яке знали лише
+known to a few people. But	кілька людей. Але
+then... We lost all contact.	потім... ми втратили зв'язок.
+We sent investigators, but	Ми послали слідчих, але
+we still have no idea what	досі не знаємо, що
+happened. All they found was	сталося. Вони знайшли лише
+a message left by one survivor:	повідомлення, залишене одним уцілілим:
+''They're all demons.'' The	«Вони всі демони».
+hostage is probably dead.	Заручник, мабуть, мертвий.
+He may have been a high	Хоч він і був високопоставленим
+ranking official, but we	урядовцем, ми були
+were too preoccupied	надто заклопотані
+with other matters. In fact,	іншими справами. Насправді
+I haven't gotten the chance	в мене навіть не було нагоди
+to think of what do with him...	подумати, що з ним робити...
+I want to ask you to	Я хочу попросити тебе
+go to that place, and	піти в те місце й
+figure out what happened	з'ясувати, що там
+there, and if that high ranking	сталося, і чи живий ще той
+official from Rune-Midgarts is	високопоставлений урядовець
+still alive. I doubt it, but...	з Rune-Midgarts. Сумніваюся, але...
+The investigators we employ	Слідчі, яких ми наймаємо,
