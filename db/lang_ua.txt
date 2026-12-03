@@ -49936,18 +49936,18 @@ Rune Stones are produced	Рунні Камені виготовляють
 in the Einbroch Laboratory	у Лабораторії Einbroch
 for use in the Airships. So	для Повітряних кораблів. Тож
 you see what's going on?	бачите, що відбувається?
-Wait, what's the Varmunt Project?	Стривайте, що таке Проєкт Вармунта?
-The Varmunt Project is	Проєкт Вармунта — це
+Wait, what's the Varmunt Project?	Стривайте, що таке Проєкт Varmunt?
+The Varmunt Project is	Проєкт Varmunt — це
 a continuation of one of	продовження одного з
 the projects started by the	проєктів, розпочатих
-great Sage, Varmunt. Even as	великим Мудрецем Вармунтом. Ще
+great Sage, Varmunt. Even as	великим Мудрецем Varmunt. Ще
 a child, he was renown as an	дитиною він славився як
 incredible genius, a prodigy.	неймовірний геній, вундеркінд.
 However, no matter how	Проте хоч яких
 much academic success he	академічних успіхів він
 enjoyed--he even became a	досягав — він навіть став
 tenured professor at Juno	штатним професором Університету
-University--Varmunt was never able to finance his own research.	Juno, — Вармунт так і не зміг фінансувати власні дослідження.
+University--Varmunt was never able to finance his own research.	Juno, — Varmunt так і не зміг фінансувати власні дослідження.
 Eventually, he accepted an	Зрештою він прийняв
 offer from Rekenber Co. to	пропозицію Rekenber Co.
 develop an energy source in	розробити джерело енергії
@@ -49955,14 +49955,14 @@ exchange for funding. The	в обмін на фінансування.
 result of his work for them is the invention of the Rune Stone.	Результатом його роботи для них став винахід Рунного Каменя.
 However, the public isn't	Проте громадськість не
 supposed to know that Varmunt	має знати, що Рунні Камені
-invented the Rune Stones. Now,	винайшов Вармунт. А
-Varmunt disappeared before he	Вармунт зник, перш ніж
+invented the Rune Stones. Now,	винайшов Varmunt. А
+Varmunt disappeared before he	Varmunt зник, перш ніж
 could perfect the Rune Stone	встиг удосконалити процес
 creation process.	створення Рунного Каменя.
 Therefore, the Rune Stones	Тому Рунні Камені,
 we have now are unstable and	що є в нас зараз, нестабільні
 become useless after a while.	й з часом стають непридатними.
-The Varmunt Project aims to	Мета Проєкту Вармунта —
+The Varmunt Project aims to	Мета Проєкту Varmunt —
 correct these flaws and perfect	виправити ці вади й довести до
 the Ymir Heart replication...	досконалості відтворення Ymir's Heart...
 Er, anyway, that's why	Е, хай там як, саме тому
@@ -50248,9 +50248,9 @@ life ambition-- you know,	мого життя — знаєш,
 the kind of thing I want to	те, що я хочу
 contribute to the world. Of	дати світові.
 course, I doubt I can compare	Звісно, навряд чи я зрівняюся
-to the great Sage Varmunt.	з великим Мудрецем Вармунтом.
-Sage Varmunt?	Мудрецем Вармунтом?
-Yeah, Varmunt... He's like	Так, Вармунт... Він один
+to the great Sage Varmunt.	з великим Мудрецем Varmunt.
+Sage Varmunt?	Мудрецем Varmunt?
+Yeah, Varmunt... He's like	Так, Varmunt... Він один
 one of the greatest Sages in	із найвеличніших Мудреців в
 history. Well, nobody know too	історії. Ну, про нього мало
 much about him, but 300 years	що знають, але 300 років
@@ -50259,7 +50259,7 @@ Supposedly, he single handedly	Кажуть, він сам-один
 revolutionized science. Many of	зробив революцію в науці. Багато
 the machines that are convenient to life today are his inventions.	машин, що роблять життя зручним сьогодні, — його винаходи.
 Sadly, he disappeared from history and no one know how he vanished.	На жаль, він зник з історії, і ніхто не знає, як він зник.
-The great Sage Varmunt...	Великий Мудрець Вармунт...
+The great Sage Varmunt...	Великий Мудрець Varmunt...
 It's a pretty well known	Це досить відома
 legend in the Schwaltzvalt	легенда в Республіці
 Republic. Anyway, for my	Schwartzvald. Хай там як, для мого
@@ -50536,7 +50536,7 @@ revealing a series of	відкриваючи низку
 filed documents. Out	підшитих документів. Серед
 of all of them, one of the	них твою увагу привертає
 files grabs your attention.^000000	одна тека.^000000
-Varmunt Project No. 3	Проєкт Вармунта № 3
+Varmunt Project No. 3	Проєкт Varmunt № 3
 Security Level : Grade 1-C	Рівень секретності: Клас 1-C
 Caution: Only project members	Увага: лише учасники
 of the Ymir Heart Synthesization project are authorized to view	проєкту Синтезу Ymir Heart мають право переглядати
@@ -60539,22 +60539,22 @@ In other words, they lost their game by making a critical mistake.	Іншими словам
 Ever since their rebellion was failed,	Відколи їхнє повстання зазнало поразки,
 survivors of the rebellion have disappeared beyond history.	ті, хто вижив, зникли з історії.
 Not only that, they held a fight with guardians in	Мало того, вони билися з guardian у
-^FF0000the Sage Varmunt's birthplace^000000	^FF0000рідному домі Мудреця Вармунта^000000,
+^FF0000the Sage Varmunt's birthplace^000000	^FF0000рідному домі Мудреця Varmunt^000000,
 which was our proud national treasure!	що був нашим гордим національним скарбом!
 So the house was completely destroyed by the battle, and	Тож будинок повністю зруйнували в бою, і
-since then, no one knows where Sage Varmunt is.	відтоді ніхто не знає, де Мудрець Вармунт.
-Sage Varmunt.....!	Мудрець Вармунт.....!
+since then, no one knows where Sage Varmunt is.	відтоді ніхто не знає, де Мудрець Varmunt.
+Sage Varmunt.....!	Мудрець Varmunt.....!
 Oh...I must have been really upset about it.	О...мабуть, я справді через це засмутився.
 To be honest with you,	Чесно кажучи,
-Sage Varmunt is partially responsible on guardians.	Мудрець Вармунт частково відповідальний за guardian.
+Sage Varmunt is partially responsible on guardians.	Мудрець Varmunt частково відповідальний за guardian.
 You know that he was the one	Знаєш, це він
 who created their motive power.	створив їхню рушійну силу.
 It is riduculous that the mercenary soldiers were trying to	Смішно, що наймані солдати намагалися
-make their revenge on Sage Varmunt	помститися Мудрецеві Вармунту
+make their revenge on Sage Varmunt	помститися Мудрецеві Varmunt
 for inventing guardians, you know.	за винахід guardian, знаєш.
 But, it is understandable because they lost their jobs to guardians.	Але це зрозуміло, бо вони втратили роботу через guardian.
 I heard about the Mercenary Rebellion after everything was ended,	Я почув про Повстання Найманців, коли все вже скінчилося,
-so there was nothing that I could do about Sage Varmunt.	тож нічого не міг зробити для Мудреця Вармунта.
+so there was nothing that I could do about Sage Varmunt.	тож нічого не міг зробити для Мудреця Varmunt.
 He disappeared, and I couldn't figure out more	Він зник, і я не зміг дізнатися більше,
 than what I found from his birth place...so...	ніж те, що знайшов у його рідному домі...тож...
 I came to Hugel and settled down here.	Я приїхав у Hugel і оселився тут.
@@ -60574,8 +60574,8 @@ who remembers about the rebellion.	що пам'ятає про повстання.
 Please go to Lighthalzen and find a news reporter	Будь ласка, іди в Lighthalzen і знайди репортера,
 who still remembers about the rebellion.	що досі пам'ятає про повстання.
 If you find him, please ask him if he knows whereabouts of the rebellion survivors,	Якщо знайдеш його, спитай, чи знає він, де ті, хто вижив після повстання,
-so that you can find out what happened to Sage Varmunt and his research documents.	щоб ти зміг з'ясувати, що сталося з Мудрецем Вармунтом і його дослідницькими документами.
-Did you find Sage Varmunt's research documents?	Ти знайшов дослідницькі документи Мудреця Вармунта?
+so that you can find out what happened to Sage Varmunt and his research documents.	щоб ти зміг з'ясувати, що сталося з Мудрецем Varmunt і його дослідницькими документами.
+Did you find Sage Varmunt's research documents?	Ти знайшов дослідницькі документи Мудреця Varmunt?
 Well, about the documents...	Що ж, щодо документів...
 I ate them.	Я їх з'їв.
 Rekenber has taken them into their possession.	Rekenber забрала їх собі.
@@ -60593,11 +60593,11 @@ What do you have in mind?	Що ви задумали?
 First, I think that I should inform you about my true identity.	Спершу, думаю, мені слід розкрити тобі, хто я насправді.
 I may now be an old man whose days are numbered,	Може, тепер я старий, чиї дні полічені,
 but I used to work at ^3131FFthe Ymir's Heart imitation research department	але колись я працював у ^3131FFвідділі досліджень імітації Ymir's Heart
- in Regenschirm laboratory^000000 under Sage Varmunt's supervision.	 у лабораторії Regenschirm^000000 під керівництвом Мудреця Вармунта.
+ in Regenschirm laboratory^000000 under Sage Varmunt's supervision.	 у лабораторії Regenschirm^000000 під керівництвом Мудреця Varmunt.
 You look very surprised.	Ти здаєшся дуже здивованим.
 Does it mean that you are the one	Отже, це ви
 who created the Ymir's Heart imitation?	створили імітацію Ymir's Heart?
-Well, I was a mere assistant of Sage Varmunt,	Що ж, я був лише помічником Мудреця Вармунта,
+Well, I was a mere assistant of Sage Varmunt,	Що ж, я був лише помічником Мудреця Varmunt,
 so I can't say that I created it.	тож не можу сказати, що створив її.
 Rekenber has been secretly gathering ^FF0000Ymir's Heart Pieces^000000.	Rekenber таємно збирає ^FF0000Ymir's Heart Piece^000000.
 They are very obsessed with Ymir's Heart Pieces,	Вони дуже одержимі Ymir's Heart Piece,
@@ -60608,26 +60608,26 @@ Thus, it is not fiseable to manipulate the power	Тож використовувати цю силу
 as energy sources.	як джерело енергії неможливо.
 That is why ^3131FFthe imitations of Ymir's Heart	Тому й створили ^3131FFімітації Ymir's Heart
 Pieces^000000 have been created.	Piece^000000.
-We, researchers including Sage Varmunt, endeavoured	Ми, дослідники разом із Мудрецем Вармунтом, доклали
+We, researchers including Sage Varmunt, endeavoured	Ми, дослідники разом із Мудрецем Varmunt, доклали
 our effort in studying and analyzing the revolutionary energy source	всіх зусиль, вивчаючи й аналізуючи це революційне джерело енергії
 And our effort has gained a fruitful result; the Imitations of Ymir's Heart Piece.	І наші зусилля дали плідний результат — Імітації Ymir's Heart Piece.
 With the invention, we could create guardians.	Завдяки цьому винаходу ми змогли створити guardian.
 We were so happy for the fact that we	Ми були такі щасливі, що
 finally made our dream come true.	нарешті здійснили свою мрію.
-But, Sage Varmunt was against the idea of using guardians	Але Мудрець Вармунт був проти використання guardian
+But, Sage Varmunt was against the idea of using guardians	Але Мудрець Varmunt був проти використання guardian
 for militant purposes, and I heard that he also participated	у військових цілях, і я чув, що він також брав участь
 in the Mercenary Rebellion.	у Повстанні Найманців.
 - You told him what you knew about the Mercenary Rebellion. -	- Ти розповів йому, що знаєш про Повстання Найманців. -
 Hmm...now I see.	Гм...тепер зрозуміло.
 After we succeeded in creating the imitations of Ymir's Heart Piece,	Після того як нам вдалося створити імітації Ymir's Heart Piece,
-Sage Varmunt looked pretty depressed for some reason.	Мудрець Вармунт чомусь здавався досить пригніченим.
+Sage Varmunt looked pretty depressed for some reason.	Мудрець Varmunt чомусь здавався досить пригніченим.
 After all, he left the laboratory and said that ^3131FFby him	Зрештою він покинув лабораторію й сказав, що ^3131FFякщо він
 staying with Regenschirm laboratory	залишиться в лабораторії Regenschirm,
 will make everyone miserable^000000.	усі будуть нещасні^000000.
 I still don't figure out why he said that.	Я досі не розумію, чому він так сказав.
 He was a really great scholar.	Він був справді великим ученим.
 He always tried to use his knowledge in science for humankind.	Він завжди намагався використовувати свої наукові знання на благо людства.
-As expected, after Sage Varmunt left Regenschirm,	Як і слід було чекати, після того як Мудрець Вармунт покинув Regenschirm,
+As expected, after Sage Varmunt left Regenschirm,	Як і слід було чекати, після того як Мудрець Varmunt покинув Regenschirm,
 almost every research process started stagnating.	майже всі дослідження почали буксувати.
 Even many projects were canceled or postponed.	Багато проєктів навіть скасували чи відклали.
 The upper management were threatened by the phenomenon,	Керівництво налякало це явище,
@@ -60639,7 +60639,7 @@ That gave me a reason to leave Regenschirm.	Це дало мені причину покинути Regens
 Rekenber will do anything to achieve their goals.	Rekenber піде на все, щоб досягти своїх цілей.
 They have become too powerful to just be considered a big corporation.	Вони стали надто могутніми, щоб вважатися просто великою корпорацією.
 That was why they founded the "Bio Lab"	Тому вони й заснували «Bio Lab»,
-in order to continue with their research without Sage Varmunt.	щоб продовжувати дослідження без Мудреця Вармунта.
+in order to continue with their research without Sage Varmunt.	щоб продовжувати дослідження без Мудреця Varmunt.
 What? "Bio Lab"? I didn't image that they could	Що? «Bio Lab»? Я й уявити не міг, що вони
 even think of that! I can't express enough of my resentment toward them!	навіть таке задумають! Не можу висловити всього свого обурення!
 Science is to benefit humankinds,	Наука має приносити користь людству,
@@ -60764,13 +60764,13 @@ That research data will aid a great help to Mr. President.	Ці дослідницькі дані 
 Please deliver it to him as soon as you can.	Будь ласка, віднеси їх йому якнайшвидше.
 Hey, welcome back.	Гей, з поверненням.
 I brought Handcuffs	Я приніс Handcuffs
-Regarding Sage Varmunt's documents	Щодо документів Мудреця Вармунта
+Regarding Sage Varmunt's documents	Щодо документів Мудреця Varmunt
 I am willing to exchange 1 of level 4 food with 100 Handcuffs.	Я готовий обміняти 1 їжу 4-го рівня на 100 Handcuffs.
 Exchange.	Обміняти.
 There you go, thank you for your trouble.	Ось, дякую за клопіт.
 I don't think that you have brought me 100 Handcuffs.	Не думаю, що ти приніс мені 100 Handcuffs.
 When I checked the research data that you have brought to me,	Коли я переглянув дослідницькі дані, які ти мені приніс,
-it seemed that Sage Varmunt wrote his documents in cipher,	виявилося, що Мудрець Вармунт писав свої документи шифром,
+it seemed that Sage Varmunt wrote his documents in cipher,	виявилося, що Мудрець Varmunt писав свої документи шифром,
 so they could not decode them.	тож вони не змогли їх розшифрувати.
 That explains why they have been obsessed	Це пояснює, чому вони так одержимі
 with bionic researches to figure out on their own.	біонічними дослідженнями, щоб розібратися самотужки.
@@ -61011,7 +61011,7 @@ But we were too weak to compete with their invincible guardians. We were literal
 They were quicker than we expected in taking action, and lines and lines of guardians were coming after us.	Вони діяли швидше, ніж ми чекали, і за нами йшли ряди й ряди guardian.
 There was nothing that we could do. We met with a disastrous defeat in the battle with guardians.	Ми нічого не могли вдіяти. Ми зазнали нищівної поразки в бою з guardian.
 Everybody is still in shock, but we can't give up now.	Усі досі в шоці, але ми не можемо зараз здатися.
-I think that we are going to visit a house of a sage called "Varmunt" early in the morning.	Здається, вранці ми підемо до дому мудреця на ім'я «Вармунт».
+I think that we are going to visit a house of a sage called "Varmunt" early in the morning.	Здається, вранці ми підемо до дому мудреця на ім'я «Varmunt».
 I don't know why, but it seems that the sage is against the use of guardians.	Не знаю чому, але, схоже, мудрець проти використання guardian.
 People say that his mansion is rather like a fortress.	Кажуть, його маєток радше схожий на фортецю.
 I also don't know why someone would want to build his house	Я теж не знаю, навіщо комусь будувати свій дім
@@ -61022,7 +61022,7 @@ I am scared if I would die helplessly. I am scared and depressed.	Мені страшно, 
 Why must this happen to us, and what have we done to deserve such a horrible treatment?	Чому це сталося з нами й чим ми заслужили таке жахливе ставлення?
 - You started reading the 8th page. -	- Ти почав читати 8-му сторінку. -
 Our leader became desperate, so he sent a request to Schwaltzvalt Republic for ^3131FFa cease-fire agreement^000000.	Наш ватажок впав у відчай, тож надіслав Республіці Schwartzvald прохання про ^3131FFугоду про припинення вогню^000000.
-I guess that he was frightened by guardians around the Varmunt mansion.	Мабуть, його налякали guardian навколо маєтку Вармунта.
+I guess that he was frightened by guardians around the Varmunt mansion.	Мабуть, його налякали guardian навколо маєтку Varmunt.
 Sadly, Schwaltzvalt Republic declined our request without hesitation.	На жаль, Республіка Schwartzvald без вагань відхилила наше прохання.
 They stated through their reponse that ^FF0000they would not tolerate this kind of unacceptable rebellion by any means,	У відповіді вони заявили, що ^FF0000нізащо не терпітимуть такого неприпустимого заколоту,
 and thus, they would take strong action against the rebellion this time.^000000.	а тому цього разу вживуть жорстких заходів проти повстання.^000000.
@@ -61034,8 +61034,8 @@ Since we were declined for a cease-fire agreement, we are planning to hold the l
 It has been a while since I wrote a journal last time.	Давно я не вів щоденника.
 I am in Hugel, a small town at the border of Schwaltzvalt Republic.	Я в Hugel, маленькому містечку на кордоні Республіки Schwartzvald.
 Because of the locational penalty, people of this town seldom see outsiders, and if they see one, they treate them warmheartedly.	Через віддаленість люди цього містечка рідко бачать чужинців, а якщо й бачать, то приймають їх тепло.
-Although I didn't have a time to write a journal that time, the last fight in the Varmunt mansion turned out to be our miserable defeat...as I was worried.	Хоча тоді в мене не було часу вести щоденник, останній бій у маєтку Вармунта закінчився нашою жалюгідною поразкою...як я й боявся.
-I was told that Sage Varmunt disappeared after the fight, and all of his documents were taken by Rekenber.	Мені сказали, що Мудрець Вармунт після бою зник, а всі його документи забрала Rekenber.
+Although I didn't have a time to write a journal that time, the last fight in the Varmunt mansion turned out to be our miserable defeat...as I was worried.	Хоча тоді в мене не було часу вести щоденник, останній бій у маєтку Varmunt закінчився нашою жалюгідною поразкою...як я й боявся.
+I was told that Sage Varmunt disappeared after the fight, and all of his documents were taken by Rekenber.	Мені сказали, що Мудрець Varmunt після бою зник, а всі його документи забрала Rekenber.
 I am afraid that they might create a more powerful version of the existing guardian by using his documents.	Боюся, вони можуть створити за його документами потужнішу версію нинішнього guardian.
 I lost one arm during the last fight, and I barely escaped to Hugel.	В останньому бою я втратив руку й ледве втік до Hugel.
 I feel so lucky to be in Hugel, because when I arrived, I was a total mess with only one arm,	Мені так пощастило опинитися в Hugel, бо коли я прибув, то був у жахливому стані з однією рукою,
@@ -66363,10 +66363,10 @@ Ssstop! I have chil--	Ст-тійте! У мене ді--
 MY LEEEEGS!! OH MY GOD	МОЇ НО-О-О-ОГИ!! БОЖЕ МІЙ,
 WHAT HAVE YOU DONE TO	ЩО ВИ ЗРОБИЛИ З
 MY LEGS?! HELP ME, OH MY G--	МОЇМИ НОГАМИ?! ДОПОМОЖІТЬ, О БО--
-Doctor Varmunt,	Докторе Вармунте,
+Doctor Varmunt,	Докторе Varmunt,
 you've finally agreed	ви нарешті погодилися
 to join us. Welcome!	приєднатися до нас. Ласкаво просимо!
-[Varmunt]	[Вармунт]
+[Varmunt]	[Varmunt]
 Well, I don't know if I agree	Що ж, не знаю, чи згоден я
 with this company's policies,	з політикою цієї компанії,
 but the project you're offering	але проєкт, який ви пропонуєте,
@@ -66395,7 +66395,7 @@ if this imitation isn't as powerful as the real Ymir's Heart.	якщо ця імітація н
 Come, we must celebrate!	Ходімо, треба відсвяткувати!
 Let's go outside and have	Вийдемо надвір і
 a toast in your honor! Ha ha~	піднімемо тост на вашу честь! Ха-ха~
-But why, Doctor Varmunt?	Але чому, докторе Вармунте?
+But why, Doctor Varmunt?	Але чому, докторе Varmunt?
 If you're unhappy with the	Якщо ви незадоволені
 Rekenber Corporation for	Корпорацією Rekenber
 any reason whatsoever...	з будь-якої причини...
@@ -66403,7 +66403,7 @@ have a reason to remain	маю причини залишатися
 now that we've accomplished	тепер, коли ми зробили
 what I've agreed to do. It's time for me to return and work on	те, на що я погодився. Час мені повернутися й працювати над
 my personal research.	власними дослідженнями.
-Please, Doctor Varmunt,	Будь ласка, докторе Вармунте,
+Please, Doctor Varmunt,	Будь ласка, докторе Varmunt,
 reconsider! You may have	передумайте! Ви можете
 full use of our facilities to	повністю користуватися нашими приміщеннями,
 conduct your research. I'm	щоб вести дослідження. Я
@@ -66414,7 +66414,7 @@ here, I'm afraid I might	тут, боюся, я можу
 make a lot of people	зробити багатьох людей
 unhappy. But, thank	нещасними. Але дякую
 you for everything.	вам за все.
-Doctor Varmunt.	Докторе Вармунте.
+Doctor Varmunt.	Докторе Varmunt.
 You forgot your cane.	Ви забули свою тростину.
 Since when have you	Відколи ви
 seen me use a cane?	бачили мене з тростиною?
@@ -66904,7 +66904,7 @@ Laboratory to continue this	Regenschirm, щоб продовжити
 company's original goal of	первісну мету компанії —
 scientific research.	наукові дослідження.
 In the year 700 A.W.,	У 700 р. п. В.
-^FF0000Doctor Varmunt^000000 joined	^FF0000Доктор Вармунт^000000 приєднався до
+^FF0000Doctor Varmunt^000000 joined	^FF0000Доктор Varmunt^000000 приєднався до
 Regenschirm. It was his work	Regenschirm. Саме його наукова
 in science that enabled the	праця дозволила
 Rekenber Corporation to grow into the nation's biggest company.	Корпорації Rekenber вирости в найбільшу компанію країни.
@@ -94257,3 +94257,303 @@ One last thing:	Ще одне:
 try not to let the	постарайся, щоб
 other priests catch you	інші жерці не спіймали тебе
 doing anything forbidden.	на чомусь забороненому.
+It'd be a little embarassing	Мені було б трохи ніяково,
+for me, you understand.	розумієш.
+Still, you were secretly	Утім, тебе таємно
+invited here, so I'm sure	запросили сюди, тож певен,
+that only a very few of them	що лише дуже небагато з них
+would be able to recognize	змогли б упізнати
+you. In the end, you'll do	тебе. Зрештою, ти зробиш
+what you will, right?	по-своєму, правда?
+...I think I know what	...Здається, я знаю, що
+I'm sure that you have much	Певен, у тебе багато
+to ask, but now isn't the time	питань, але зараз не час
+to seek for answers. Please,	шукати відповіді. Будь ласка,
+you must be patient.	мусиш бути терплячим.
+Until the right time	Доки не настане
+comes, I want you not	слушний час, я хочу, щоб ти
+to tell anyone else what	нікому не розповідав, що
+Well then, adventurer,	Що ж, шукачу пригод,
+thank you for coming by.	дякую, що зайшов.
+I need to go lay down now,	Мені треба лягти,
+so if you'll let me rest...	тож дозволь мені відпочити...
+Ah, it's been a while,	А, давно не бачилися,
+hasn't it? You look well,	правда? Ти добре виглядаєш,
+and I'm doing fine as you	а я, як бачиш, у порядку.
+can see. What can I do	Чим можу
+I just wanted to say hi.	Я просто хотів привітатися.
+Ask About Veins Incident	Спитати про інцидент у Veins
+As you well know, I'm only	Як ти добре знаєш, я лише
+a High Priest in title, and	верховний жрець за титулом і
+lost much of my influence	втратив чималий вплив
+amongst many of the other	серед багатьох інших
+priests for my views.	жерців через свої погляди.
+Still, I have faith that	Утім, я вірю, що
+justice and good will	справедливість і добро
+prevail over the corruption	переможуть корупцію,
+that plagues our priests,	що вражає наших жерців,
+so long as good people	доки добрі люди
+are willing to act.	готові діяти.
+Veins incident?	Інцидент у Veins?
+I haven't heard of	Я нічого такого
+anything... Well, perhaps	не чув... Що ж, можливо,
+if you'd elaborate, then	якщо розповіси докладніше,
+I'd understand a bit more.	я зрозумію трохи більше.
+^3355FFYou told High Priest	^3355FFТи розповів верховному жерцю
+Zhed about the group of	Зеду про групу
+smugglers arrested in Veins.^000000	контрабандистів, заарештованих у Veins.^000000
+Oh, I think I did hear	О, здається, я справді щось
+something about that earlier.	про це чув раніше.
+Let's see now... Ah, right.	Зараз... А, точно.
+Niren mentioned something	Нірен згадувала щось
+strange about them...	дивне про них...
+The smugglers were with	Контрабандисти були з
+a high ranking official from	високопоставленим урядовцем із
+which is why Niren was so	тож Нірен деякий час
+hesitant to take any action	вагалася вживати якихось заходів
+against them for a while.	проти них.
+I was too preoccupied with	Я був надто заклопотаний
+other matters, and I didn't	іншими справами й не
+think much of it at the time.	надав цьому значення тоді.
+Why don't you speak to Niren?	Чому б тобі не поговорити з Нірен?
+I'm sure that she can tell you	Певен, вона зможе розповісти
+more about what happened.	більше про те, що сталося.
+If you do decide to	Якщо вирішиш
+visit Niren, please	навідатися до Нірен, будь ласка,
+send her my regards.	передай їй мої вітання.
+Ah, it does my heart to	А, моє серце радіє
+good to see you again.	знову тебе бачити.
+Adventurers willing to work	Шукачі пригод, готові так
+so hard for the sake of world	старанно працювати заради миру
+peace like yourself are fairly	у світі, як ти, трапляються
+uncommon. I hope you know that.	нечасто. Сподіваюся, ти це знаєш.
+Please don't flatter	Будь ласка, не лестіть
+me like that! Saying	мені так! Казати
+it like that is kind of	таке — це трохи
+overdoing it, isn't it?	перебір, хіба ні?
+Not at all. In fact, I'm	Аж ніяк. Насправді я
+sure that a place in	певен, що місце у
+Valhalla has already	Валгаллі вже
+been secured for you	забезпечили для тебе
+by the Valkyries. Now, how	валькірії. Тож чим
+may I help you, my friend?	можу допомогти, друже мій?
+Mysterious Building in the Volcano	Таємнича будівля у вулкані
+Actually, I was wondering	Насправді мені цікаво,
+if you knew of anything about	чи знаєте ви щось про
+this facility inside Thor	цю споруду всередині Вулкана
+Volcano near Veins. There	Тора біля Veins. Там
+might be something big	може відбуватися
+going on over there.	щось велике.
+^3131FFYou told High Priest	^3131FFТи розповів верховному жерцю
+Zhed about the shackled	Зеду про закуту в кайдани
+child in Thor Volcano, and	дитину у Вулкані Тора й
+how you found the building	про те, як ти знайшов будівлю,
+hidden there. High Priest Zhed	сховану там. Верховного жерця Зеда
+seemed disturbed by your words.^000000	твої слова, здається, стривожили.^000000
+I see. I have my suspicions	Ясно. У мене є підозри
+about what is happening. Now,	щодо того, що відбувається. Отже,
+you're aware that Arunafeltz	ти знаєш, що Arunafeltz
+is governed by our church,	керує наша церква,
+and that our entire nation	і що вся наша країна
+The priests that lead this	Жерці, що керують цією
+nation are split into two main	країною, поділяються на дві основні
+factions: I am considered part	фракції: я належу до
+of the moderate faction, which	поміркованої фракції, яка
+usually butts heads with the	зазвичай сперечається з
+jingoistic hard-liner faction.	войовничою фракцією радикалів.
+These hard-liner priests	Ці жерці-радикали
+are more than willing to use	охоче вдаються до
+violent methods if they believe	насильницьких методів, якщо вірять,
+it to be the will of Freya, and	що на те воля Фреї, і
+are the ones that established	саме вони заснували
+the military camp  at Thor Volcano.	військовий табір у Вулкані Тора.
+Of course, it's also	Звісно, він також
+considered a geology camp	вважається геологічним табором,
+since they're always monitoring	бо там постійно стежать
+that place for volcanic activity,	за вулканічною активністю,
+but for all intents and purposes,	але, по суті,
+they are training men to fight.	там готують людей до бою.
+It scares me to think	Мені страшно навіть
+about it, but I'm sure that	думати про це, але певен, що
+they have many military supplies	в них багато військового спорядження
+and machines of mass destruction	й машин масового знищення,
+hidden over there in the camp.	схованих там, у таборі.
+Wait, what exactly do	Стривайте, чого саме
+they hope to accomplish	вони хочуть досягти
+by fighting? How do they	війною? Як вони
+intend to help the goddess	збираються допомогти богині
+Freya by using violence?	Фреї насильством?
+All the priests agree that	Усі жерці згодні, що
+reassembling Ymir's Heart will	відновлення Серця Іміра
+revive Freya. As you know, the	воскресить Фрею. Як ти знаєш,
+pieces are scattered all over	його частини розкидані по всьому
+the world. Some are possessed	світу. Деякими володіє
+by the Rune-Midgarts Kingdom.	Королівство Rune-Midgarts.
+In the interest of avoiding	Щоб уникнути
+conflict, the moderate faction	конфлікту, помірковані
+of priests decided to hire	жерці вирішили найняти
+scientists to reproduce Ymir's	науковців, щоб відтворити Серце
+Heart, resulting in an	Іміра, і так з'явилася
+imitation of that artifact.	імітація того артефакту.
+Heart? I think I know of	Серця? Здається, я знаю
+a famous scientist from the	відомого науковця з
+Schwartzvalt Republic that	Республіки Schwartzvalt, який
+was working on that! Let's	над цим працював! Зараз,
+see, his name was...	його звали...
+Isn't the scientist's name...	Хіба науковця звали не...
+Oh, you've heard of him?	О, ти про нього чув?
+Yes, his name was Varmunt.	Так, його звали Varmunt.
+Unfortunately, he deliberately	На жаль, він навмисно
+destroyed the Imitation of	розбив Імітацію
+Ymir's Heart into pieces,	Серця Іміра на шматки,
+and then disappeared.	а потім зник.
+No, that wasn't him.	Ні, це був не він.
+The man that created the	Чоловіка, що створив
+imitation of Ymir's Heart	імітацію Серця Іміра,
+was named Varmunt.	звали Varmunt.
+He was truly a genius.	Він був справжнім генієм.
+I'm not sure what happened	Не знаю, що сталося
+to Varmunt. All I know was that	з Varmunt. Знаю лише, що
+something serious happened	сталося щось серйозне
+in the Schwaltzvalt Republic,	в Республіці Schwaltzvalt,
+and that he disappeared in	і він зник у
+the fiasco. It's strange...	тій катастрофі. Дивно...
+Although the working	Хоча робочу
+Ymir's Heart imitation that	імітацію Серця Іміра, яку
+Varmunt had created was broken	створив Varmunt, розбили
+into pieces, other scientists	на шматки, іншим науковцям
+managed to mostly reproduce	вдалося здебільшого відтворити
+his work with unstable Ymir Hearts.	його роботу з нестабільними Серцями Іміра.
+Since our moderate faction,	Оскільки наша поміркована фракція
+was only able to provide	змогла дати лише
+unstable Ymir Heart imitations,	нестабільні імітації Серця Іміра,
+the hard-liner faction quickly	фракція радикалів швидко
+gained more respectability than	здобула більше поваги, ніж
+us in the eyes of the people.	ми, в очах людей.
+Despite our advanced weaponry	Попри нашу передову зброю
+and armor, I'm afraid that our	й обладунки, боюся, наша
+country of Arunafeltz is not as	країна Arunafeltz не така
+civilized and peaceful as I'd	цивілізована й мирна, як мені
+like it to be, and the hard-liners	хотілося б, і тепер радикали
+control our government now.	контролюють наш уряд.
+Although the hard-liners	Хоча радикали
+allowed us to continue	дозволили нам продовжувати
+our research in faithfully	наші дослідження з точного
+reproducing Ymir's Heart,	відтворення Серця Іміра,
+they've been developing their	вони безперешкодно нарощують
+military might unopposed.	свою військову міць.
+So basically, the moderates	Отже, по суті, помірковані
+are trying to recreate Ymir's	намагаються відтворити Серце
+Heart at research centers	Іміра в дослідницьких центрах
+in the Holy Ground and the	на Святій землі та
+The hard-liners are	Радикали
+training soldiers and	готують солдатів і
+storing up military supplies	запасають військове спорядження
+and weapons in their camp	й зброю у своєму таборі
+in Thor Volcano. However,	у Вулкані Тора. Однак
+I don't know any more details.	більше подробиць я не знаю.
+This doesn't look good.	Це погано виглядає.
+I mean, if they're gearing	Тобто якщо вони готуються
+up to take the Ymir Heart	силою забрати частини Серця
+Pieces by force, it'll be war	Іміра, це буде війна
+against the Schwalzvalt Republic	проти Республіки Schwalzvalt
+and the Rune-Midgarts Kingdom!	і Королівства Rune-Midgarts!
+Seeing as I'm part of the	Оскільки я належу до
+moderate faction, as well as	поміркованої фракції та ще й
+recently demoted, I just don't	нещодавно понижений, я просто не
+have access to much information	маю доступу до великої кількості інформації
+about the hard-liners. However,	про радикалів. Однак
+there may still be hope yet...	надія ще може бути...
+War would be bad for all	Війна була б погана для всіх
+parties involved. That is	сторін. Саме тому
+why I'd like to ask you to	я хочу попросити тебе
+sneak into the camp at	пробратися в табір у
+Thor Volcano for the sake of	Вулкані Тора заради
+protecting international peace.	захисту міжнародного миру.
+more about what they're	більше про те, що вони
+planning to do, but that	замишляють, але те
+place is heavily guarded!	місце суворо охороняється!
+How am I going to sneak in?	Як мені туди пробратися?
+We'll have to think	Нам треба буде вигадати
+of a really good way	дуже добрий спосіб,
+for you to infiltrate	як тобі проникнути
+that place. Hmmmm...	туди. Гм-м-м...
+How to Sneak into the Camp 	Як пробратися в табір 
+The Moderates	Помірковані
+The Hard-Liners	Радикали
+I still don't have any	У мене досі немає
+ideas for sneaking into	ідей, як пробратися до
+Give me a little more time,	Дай мені ще трохи часу,
+and hopefully we can figure	і, сподіваюся, ми щось
+something out together.	вигадаємо разом.
+We priests of the moderate	Ми, жерці поміркованої
+faction are opposed to war,	фракції, проти війни,
+so we've been trying to	тож давно намагаємося
+develop imitations of Ymir's	створити імітації Серця
+Heart for a long time. We've	Іміра. На жаль, нам
+yet to succeed, unfortunately.	це ще не вдалося.
+The hard-liners actually	Радикали насправді
+opposed our efforts, but	були проти наших зусиль, але
+they've let us continue since	дозволили нам продовжувати, бо
+they think they can eventually	думають, що зрештою зможуть
+use imitation Ymir Hearts for	використати імітації Серця Іміра
+military purposes.	у військових цілях.
+The Ymir Heart reproduction	Проєкт відтворення Серця Іміра
+project has been frustrating	ставить у глухий кут
+the best minds in the world,	найкращі уми світу,
+and some scientists have even	і деякі науковці навіть
+resorted to using forbidden	вдалися до заборонених
+methods. It's a shame, really.	методів. Справді прикро.
+Varmunt actually succeeded	Varmunt справді зумів
+in recreating Ymir's Heart,	відтворити Серце Іміра,
+but then he destroyed it and	але потім знищив його
+he disappeared. He did it to	й зник. Він зробив це, щоб
+prevent war, but we could	запобігти війні, але нам
+really use his help now.	дуже знадобилася б його допомога зараз.
+The hard-liners are especially	Радикали особливо
+fanatical in their devotion to	фанатично віддані
+Freya, and will use any means	Фреї й використають будь-які засоби,
+to further what they interpret	щоб утілити те, що вони вважають
+as her will. They're willing to	її волею. Вони готові
+go to war for their beliefs.	піти на війну за свої переконання.
+The fact that they've even	Те, що вони навіть
+built a military camp in Thor	збудували військовий табір у Вулкані
+Volcano disturbs me greatly.	Тора, дуже мене тривожить.
+It's almost certain that they	Майже напевно вони
+intend to wage war against any	мають намір воювати з кожною
+nation with a Ymir's Heart piece.	країною, що має частину Серця Іміра.
+Who is in charge of that	Хто керує тим
+camp at Thor's Volcano?	табором у Вулкані Тора?
+High Priest Vildt.	Верховний жрець Вільдт.
+He's in charge of all	Він відповідає за всі
+important buildings in	важливі будівлі в
+Arunafeltz. His room is at	Arunafeltz. Його кімната
+the other side of the building,	в іншому кінці будівлі,
+but it's always heavily guarded.	але її завжди суворо охороняють.
+Vildt is one of the	Вільдт — один із
+highest ranking members	найвищих за рангом членів
+of the hard-liner priest	фракції жерців-радикалів.
+faction. He rarely makes it	Він рідко вважає за потрібне
+his business to see anybody	зустрічатися з кимось,
+that he sees as beneath him.	кого вважає нижчим за себе.
+take a look at this	поглянете на цю
+file, High Priest Zhed?	теку, верховний жрець Зед?
+Let's see, what's	Подивимося, що
+in this File Folder?	в цій File Folder?
+This is a geological	Це геологічний
+report about Thor Volcano?	звіт про Вулкан Тора?
+Ah, I see. They must have	А, ясно. Вони, мабуть,
+someone regularly check	регулярно посилають когось
+to see if it will erupt.	перевіряти, чи не почнеться виверження.
+Although it's fairly dangerous	Хоча будувати там військовий
+to build a military camp there,	табір досить небезпечно,
+some weapon materials can	деякі матеріали для зброї можна
+only be forged from the heat	викувати лише жаром,
+coming from Thor's Volcano.	що йде з Вулкана Тора.
+Yes, I think it's also	Так, думаю, також
+likely that there are special	імовірно, що там є особливі
+weapon crafting metals and	метали й матеріали для
+materials that can only be	кування зброї, які можна
+found on the volcano. That	знайти лише на вулкані. Це
+makes perfect sense.	цілком логічно.
+Although the volcano is	Хоча вулкан
