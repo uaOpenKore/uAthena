@@ -117057,3 +117057,303 @@ The leaves are always fresh here. And, the stress about languages just disappear
 You're here because Pauchon sent you?	Ты здесь, потому что тебя прислал Pauchon?
 It must've been hard for you to get here. I'm impressed.	Тебе, наверное, было трудно сюда добраться. Я впечатлён.
 The Maze of the Hazy Forest~ It fuels my adventurous spirit!	Maze of the Hazy Forest~ Он разжигает мой дух приключений!
+If you reach Splendide before me, please tell Pauchon	Если доберёшься до Splendide раньше меня, пожалуйста, передай Pauchon,
+that I'm going through the Maze of the Hazy Forest.	что я иду через Maze of the Hazy Forest.
+I heard that a crevice crept in between Jotunheim and Midgard, so I wanted to check it out. But I got stuck here.	Я слышал, что между Jotunheim и Midgard образовался разлом, так что хотел проверить. Но застрял здесь.
+I was looking forward to seeing a new place.	Я так ждал увидеть новое место.
+Are you from Midgard?	Ты из Midgard?
+What is it like there?	Как там?
+I've always wanted to see a creature called Poring.	Я всегда хотел увидеть создание по имени Poring.
+Oh.... Darn.......	Ох.... Чёрт.......
+I can't go down, and I can't go back. My credibility that I've worked so hard on is just crumbling into dust.	Я не могу ни спуститься, ни вернуться. Моя репутация, над которой я так усердно работал, рассыпается в прах.
+Ah, are you the traveler who came through the Maze of the Hazy Forest from Splendide?	А, ты тот путник, что пришёл из Splendide через Maze of the Hazy Forest?
+If you plan to go back, can you please deliver this to the Splendide army?	Если собираешься обратно, можешь, пожалуйста, доставить это армии Splendide?
+A person high up requested it, but I can't cross Bifrost.	Об этом просил кто-то высокопоставленный, но я не могу пересечь Bifrost.
+Deliveries to other places have all stopped also. Ah, my credibility is suffering....	Доставки в другие места тоже остановились. Ах, моя репутация страдает....
+I'm a bit embarrassed to ask this of a stranger...... Ha ha!	Немного неловко просить о таком незнакомца...... Ха-ха!
+You have too many kinds of items. Please lighten your load and come back.	У тебя слишком много видов предметов. Пожалуйста, облегчи ношу и возвращайся.
+You are carrying too much weight. Please lighten your load and come back.	У тебя слишком большой вес. Пожалуйста, облегчи ношу и возвращайся.
+Thanks to you, the job is well done.	Благодаря тебе работа хорошо выполнена.
+DRHSfhsdfGSDH FGkkmvoifk DFG DFHshfeksmn fgg FDbbd fjnnvk n skncki dfgd F FHdfkdfjkmv	DRHSfhsdfGSDH FGkkmvoifk DFG DFHshfeksmn fgg FDbbd fjnnvk n skncki dfgd F FHdfkdfjkmv
+This was urgently needed so thank you for bringing it here, I hope I haven't caused you too much trouble..	Это было срочно нужно, так что спасибо, что принёс, надеюсь, я не доставил тебе слишком много хлопот..
+This is probably too small to be a reward, but please accept this as a sign of my gratitude.	Это, наверное, слишком маленькая награда, но, пожалуйста, прими это в знак моей благодарности.
+So you lost the item on the way.	Значит, ты потерял вещь по дороге.
+I knew that it was probably a stretch......	Я знал, что это, наверное, слишком......
+Perhaps I've been unrealistic.	Может, я был нереалистичен.
+But I thank you for your trouble anyway. Please accept this as a sign of my gratitude.	Но всё равно спасибо за хлопоты. Пожалуйста, прими это в знак моей благодарности.
+For me, a drop of water to make a flower blossom is more important than a sword for war.	Для меня капля воды, чтобы расцвёл цветок, важнее меча для войны.
+Set0	Set0
+Set33	Set33
+Set2_0	Set2_0
+Oh, wait!	О, погоди!
+There's another thing I'd like you to do.	Есть ещё кое-что, что я хотел бы, чтобы ты сделал.
+There's not enough time to go into details...	Нет времени на подробности...
+- Cheshire glanced at the guard standing close to you, and leaned close and whispered into your ear.-	- Cheshire взглянул на стражника рядом с тобой, наклонился и прошептал тебе на ухо.-
+You'll find cat caravans in the middle of ^4d4dffKamidal Tunnel^000000.	Посреди ^4d4dffKamidal Tunnel^000000 найдёшь кошачьи караваны.
+There is ^4d4dffa marked box among the caravans' goods to the west of the entrance to the Scaraba Hole^000000.	Среди товаров караванов ^4d4dffк западу от входа в Scaraba Hole есть помеченный ящик^000000.
+I'd like you to bring it to me.	Я хочу, чтобы ты принёс его мне.
+You'll see where you should bring it by looking at the box.	Куда нести, увидишь на ящике.
+This is an important matter.	Это важное дело.
+I have something to get done in advance...	Мне нужно кое-что сделать заранее...
+The marked box Cheshire was talking about doesn't seem to be here yet.	Помеченного ящика, о котором говорил Cheshire, здесь, похоже, ещё нет.
+You've found the box of goods Cheshire was talking about.	Ты нашёл ящик с товаром, о котором говорил Cheshire.
+Move the box.	Перенести ящик.
+You promised to take the box of Bradium to Cheshire, who will be waiting for you near the Crevice of Bifrost.	Ты пообещал отнести ящик с Bradium к Cheshire, который будет ждать у Разлома Bifrost.
+You decided to give up delivering the box.	Ты решил отказаться от доставки ящика.
+You left the box as it is.	Ты оставил ящик как есть.
+The piece of paper is marked with some mysterious symbol, and below it is written ^4d4dffTo: The Crevice of Bifrost^000000 in small letters.	На бумажке какой-то таинственный символ, а под ним мелкими буквами написано ^4d4dffКому: Разлом Bifrost^000000.
+This must the box Cheshire was talking about.	Это, наверное, тот ящик, о котором говорил Cheshire.
+You decide to take it to the location shown on the piece of paper.	Ты решаешь отнести его туда, куда указано на бумажке.
+You've already obtained the box Cheshire was talking about.	У тебя уже есть ящик, о котором говорил Cheshire.
+Now you only have to take it to the Crevice of Bifrost.	Теперь нужно лишь отнести его к Разлому Bifrost.
+Bring me 20 pieces of refined Bradium.	Принеси мне 20 кусков очищенного Bradium.
+In exchange for the box, which you carelessly and irresponsibly sold to somebody.	Взамен ящика, который ты небрежно и безответственно кому-то продал.
+Have I made myself clear?!	Я ясно выразился?!
+So you've brought it?	Значит, принёс?
+The amount is less than it was, but I guess I can't help it.	Количество меньше, чем было, но, видимо, ничего не поделаешь.
+Next time, you must bring the box to me intact.	В следующий раз непременно принеси ящик целым.
+- Cheshire threw the Bradium into the Crevice. -	- Cheshire бросил Bradium в Разлом. -
+You made a mistake of losing the box, you have to be content with this.	Ты ошибся, потеряв ящик, так что довольствуйся этим.
+And starting tomorrow, get the box here intact.	А с завтрашнего дня приноси ящик сюда целым.
+Every day.	Каждый день.
+You've come at just the right time.	Ты как раз вовремя.
+And I see the box is intact!	И вижу, ящик цел!
+Well, I'll be counting on you, tomorrow as well.	Что ж, рассчитываю на тебя и завтра.
+Get it?	Понял?
+...Hmm? Huh?	...Хм? А?
+Huh? Cheshire?	А? Cheshire?
+What makes you so surprised?	Чего ты так удивился?
+Does it surprise you to see me here?	Тебя удивляет, что я здесь?
+Nothing, it's just the hood...	Ничего, просто капюшон...
+Oh... This. Because it's bothersome.	А... Это. Потому что он мешает.
+And here, I don't have to mind others.	А здесь мне не нужно оглядываться на других.
+Oh, and well met!	О, и удачная встреча!
+I was going to put you to work when you came to Diel.	Я собирался дать тебе работу, когда придёшь в Diel.
+.......What? Why are you staring at me like that?	.......Что? Чего ты так на меня смотришь?
+his is all for Ahat's good.	Это всё ради блага Ahat.
+I have a lot of things to do!	У меня куча дел!
+(He will be suspicious if I refuse to do it... I guess I should play along for now.)	(Он заподозрит, если я откажусь... Наверное, пока что стоит подыграть.)
+I'll do anything for Ahat's pleasure.	Я сделаю всё ради удовольствия Ahat.
+So, what do you need me for?	Так для чего я тебе нужен?
+Things to do?	Дела?
+This is one of the things you must do.	Это одно из дел, которые ты должен сделать.
+Don't forget you're are loyal to Ahat.	Не забывай, что ты верен Ahat.
+Great! Now I will tell you what to do.	Отлично! Теперь скажу, что делать.
+You know there is an entrance to Scaraba Hole in the middle of Kamidal Tunnel?	Знаешь, что посреди Kamidal Tunnel есть вход в Scaraba Hole?
+You will find cat caravans around there who sell supplies and some simple tools.	Там поблизости найдёшь кошачьи караваны, продающие припасы и простые инструменты.
+There is a marked box among the goods stacked there.	Среди сложенных там товаров есть помеченный ящик.
+I'd like you to bring the box to me.	Я хочу, чтобы ты принёс мне тот ящик.
+It's a simple job of picking up and delivering a box.	Простая работа — забрать и доставить ящик.
+Do it ^4d4dff quickly and quietly, without being noticed^000000.	Сделай это ^4d4dff быстро и тихо, незаметно^000000.
+Now, move!	А теперь двигай!
+Bring the box from Kamidal Tunnel.	Принеси ящик из Kamidal Tunnel.
+Quickly and quietly!	Быстро и тихо!
+No, get a move on!	Нет, шевелись!
+........That box!	........Тот ящик!
+Oh, yes. It's the right one!	О, да. Это то, что нужно!
+You've done a good job.	Ты хорошо справился.
+This is very important.	Это очень важно.
+Ahat will be pleased.	Ahat будет доволен.
+The boxes will be at the same place every day.	Ящики каждый день будут на том же месте.
+I'll leave the job to you.	Поручаю эту работу тебе.
+Why don't you do it yourself?	Почему бы тебе не сделать это самому?
+........ Hmm...	........ Хм...
+It's only you humans that have free access to any place.	Только вы, люди, имеете свободный доступ куда угодно.
+Plus, this place is Laphine territory.	К тому же это территория Laphine.
+I don't attract their attention much, looking like this,	С таким видом я не особо привлекаю их внимание,
+but what would Saphas think?	но что подумают Sapha?
+To see Ahat's man in a Laphine territory?	Увидев человека Ahat на территории Laphine?
+They will grow suspicious.	Они станут подозрительными.
+But you humans are free from such troubles, so that's why you're the right one for the job.	А у вас, людей, таких проблем нет, так что именно ты подходишь для этой работы.
+(... I don't buy his story, but he believes I'm on his side, so I guess I should play along.)	(... Я не верю его истории, но он думает, что я на его стороне, так что, наверное, стоит подыграть.)
+What happens to this Bradium, then?	А что тогда будет с этим Bradium?
+That thing?	С этим?
+Hand it to me.	Дай мне.
+- Cheshire opened the box, checked the Bradium in it, threw them into the Crevice,	- Cheshire открыл ящик, проверил Bradium в нём, бросил его в Разлом
+and looked back, dusting his hands off, and with a triumphant look on his face. -	и оглянулся, отряхивая руки, с торжествующим видом. -
+This is what happens.	Вот что с ним будет.
+*laugh* Beyond the Crevice lies a path unknown to you.	*смеётся* За Разломом лежит путь, тебе неизвестный.
+Well, I'll leave the matter to you.	Что ж, поручаю это тебе.
+Try to bring the box to me every day.	Старайся приносить мне ящик каждый день.
+In compensation for your efforts, I'll give you an Exploit Certification of Sapha and a little cash.	За твои старания я буду давать тебе Exploit Certification of Sapha и немного денег.
+Huh? What's up?	А? Что такое?
+You haven't brought the box today?	Ты сегодня не принёс ящик?
+Hmm, this is unexpected...	Хм, неожиданно...
+Well, I have no choice then.	Что ж, выбора нет.
+I'll have another guy do it today.	Сегодня поручу это другому.
+But you must do it starting tomorrow, okay?	Но с завтрашнего дня ты должен это делать, ладно?
+... Huh? I think I've seen you somewhere...	... А? Кажется, я тебя где-то видел...
+..........Oh!	..........О!
+You say you've forgotten what to do?	Говоришь, забыл, что делать?
+You're supposed to be at the crevice to the south of Dicastes.	Ты должен быть у разлома к югу от Dicastes.
+Whoa.	Ого.
+What was Ahat thinking when he sent such an idiot to me?	О чём думал Ahat, посылая мне такого болвана?
+Now, get a move on and do your job.	А теперь шевелись и делай свою работу.
+...Why isn't this fellow showing up?	...Почему этот тип не появляется?
+Should be here by now...	Должен бы уже быть здесь...
+Lost the way back perhaps...?	Может, заблудился на обратном пути...?
+....? Eh? Who, who are you? How long have you been standing here?	....? Э? К-кто ты? Как долго ты здесь стоишь?
+A cat?!	Кот?!
+Who... who's a cat?!	Кто... кто здесь кот?!
+Oh, have you been there?	О, ты был там?
+What happened to the box?	Что с ящиком?
+Why are you empty-handed?	Почему у тебя пустые руки?
+I'll look for it again!	Я поищу его ещё раз!
+I lost it...	Я его потерял...
+Make sure you do a good job!	Смотри у меня, сделай всё как следует!
+And keep looking for it.	И ищи дальше.
+You must not lose it.	Не смей его терять.
+Which merchant did you sell it to?	Какому торговцу ты его продал?
+Can't you distinguish between what to sell and what not to sell?	Ты не отличаешь, что можно продавать, а что нет?
+Were you asleep when you made the deal?	Ты спал, когда заключал сделку?
+This is utterly ridiculous.	Это совершенно нелепо.
+Make up for what you lost!	Возмести потерянное!
+^4d4dff20 pieces of refined Bradium^000000!!!	^4d4dff20 кусков очищенного Bradium^000000!!!
+Each day, one of these boxes is sent to Kamidal Tunnel.	Каждый день один такой ящик отправляют в Kamidal Tunnel.
+It's smuggled in among other items.	Его провозят контрабандой среди других вещей.
+Sneak into the place on time, and bring the box to me. The boxes will be at the same place every day.	Прокрадись туда вовремя и принеси мне ящик. Ящики каждый день будут на том же месте.
+You'll be doing it every day.	Ты будешь делать это каждый день.
+Now go get the box.	А теперь иди за ящиком.
+It should be lying near the entrance to Scaraba Hole in the Kamidal Tunnel.	Он должен лежать у входа в Scaraba Hole в Kamidal Tunnel.
+You've done this before, so you must be familiar with it?	Ты уже это делал, так что должен знать?
+You sense someone moving around.	Ты чувствуешь, что кто-то движется.
+There must be someone down there.	Там внизу, наверное, кто-то есть.
+...Eh?	...Э?
+What a surprise. What are you doing here?	Какая неожиданность. Что ты здесь делаешь?
+And what are YOU doing here?	А ТЫ что здесь делаешь?
+Those ears...?	Эти уши...?
+Out for a walk?	Вышел прогуляться?
+I came out with Ahat, but he went back in to take care of an urgent matter.	Я вышел с Ahat, но он вернулся внутрь из-за срочного дела.
+Wha... What a pretty tree.	К... Какое красивое дерево.
+This tree... it's white, transparent, and shiny.	Это дерево... белое, прозрачное и блестящее.
+It's a Sapha's body.	Это тело Sapha.
+You know Saphas slowly turn to stone throughout their lives.	Знаешь, Sapha за жизнь постепенно каменеют.
+So when they die, they turn to stony trees.	Так что когда умирают, превращаются в каменные деревья.
+This forest is... their cemetery, so to speak.	Этот лес... так сказать, их кладбище.
+....... Look closely, and you can make out his arms and legs.	....... Присмотрись — и разглядишь его руки и ноги.
+Interesting, isn't it?	Интересно, правда?
+Oh, this is so annoying.	Ох, как это раздражает.
+I'm off!	Я пошёл!
+- Cheshire stormed off... -	- Cheshire сердито ушёл... -
+What? The ears?	Что? Уши?
+Well, it's no wonder because I'm a beastman.	Ну, ничего странного, я же зверолюд.
+... Why... Why are you staring me like that?	... Чего... Чего ты так на меня смотришь?
+Are you responsible for the report?!	Это ты отвечаешь за отчёт?!
+I don't know such a thing!	Я ничего такого не знаю!
+- Cheshire ran away... -	- Cheshire убежал... -
+A boy dressed in unusual clothing is standing, with a fierce look in his eyes.	Здесь стоит мальчик в необычной одежде со свирепым взглядом.
+You guess you'd better leave him alone.	Наверное, лучше его не трогать.
+You are very delicate.	Ты очень хрупкий.
+It's true that I need help,	Правда, мне нужна помощь,
+but I don't think you can help.	но не думаю, что ты можешь помочь.
+I hear you passed through the Hazy Forest.	Я слышала, ты прошёл Hazy Forest.
+Did you happen to see	Ты, случайно, не видел
+Lope, my fiance, there?	там Lope, моего жениха?
+No, I didn't.	Нет, не видел.
+Are you sure? Where did you see him?	Ты уверен? Где ты его видел?
+Take me there, quick!	Веди меня туда, быстрее!
+You're kidding...?	Ты шутишь...?
+How could you?	Как ты мог?
+Please find my Lope.	Пожалуйста, найди моего Lope.
+I came here to the Village of Mora	Я пришла сюда, в деревню Mora,
+after asking all around,	расспросив всех вокруг,
+but there is nothing more I can do.	но больше ничего не могу поделать.
+My heart aches at the thought of Lope...	Сердце болит от мысли о Lope...
+He will be desperately looking for me...	Он, наверное, отчаянно меня ищет...
+Sorry, I'm busy!	Извини, я занят!
+I'll help you!	Я помогу!
+How heartless!	Какой бессердечный!
+I heard that he had gone into the Hazy Forest,	Я слышала, что он ушёл в Hazy Forest,
+while guiding tourists around the village.	показывая туристам деревню.
+One of the tourists who went with Lope	Один из туристов, которые ходили с Lope,
+must still be at the inn.	наверное, до сих пор на постоялом дворе.
+He wouldn't see me and locked himself in the room.	Он не захотел меня видеть и заперся в комнате.
+But he might be willing to see you, because you've been to the Hazy Forest.	Но тебя, может, захочет увидеть, потому что ты бывал в Hazy Forest.
+The tourist is at the inn,	Турист на постоялом дворе,
+not in front of me!	а не передо мной!
+So you've seen Pitt!	Значит, ты виделся с Pitt!
+I knew he would be willing to see you.	Я знала, что тебя он захочет увидеть.
+...No way....!	...Не может быть....!
+That is utter nonsense.	Это полная чепуха.
+To blame Lope for it!	Обвинять в этом Lope!
+I found this piece of paper	Я нашла эту бумажку
+near the Hazy Forest.	у Hazy Forest.
+I'm sure it's Lope's.	Уверена, она принадлежит Lope.
+If you find the rest of ^0000FFLope's Clues^000000,	Если найдёшь остальные ^0000FFLope's Clue^000000,
+you'll be able to find out	то сможешь выяснить,
+where he is.	где он.
+If you come across a ^0000FFLope's Clue^000000, please show it to Pitt.	Если наткнёшься на ^0000FFLope's Clue^000000, пожалуйста, покажи его Pitt.
+I hope he will tell the truth soon.	Надеюсь, он скоро скажет правду.
+I don't understand it.	Я этого не понимаю.
+I'm now suspicious of his motives.	Теперь я подозреваю его мотивы.
+Why is he trying so hard to accuse Lope?	Почему он так старается обвинить Lope?
+Wait... those clues...	Погоди... эти улики...
+Those seem to be more than simple notes.	Кажется, это больше, чем простые записки.
+Can I have a look at them?	Можно мне на них взглянуть?
+These fit together like a puzzle.	Они складываются, как пазл.
+... Oh!... This is...	... О!... Это же...
+...We've been wandering around the Forest for days.	...Мы уже несколько дней блуждаем по Лесу.
+...So we're not protecting the tourists,	...Так что мы не защищаем туристов,
+I got sick from deadly poison, and became a burden to everyone.	Меня отравил смертельный яд, и я стал обузой для всех.
+How pathetic...	Как жалко...
+No wonder I was kicked out of	Неудивительно, что меня выгнали
+the Splendide Expedition.	из Splendide Expedition.
+...But I managed to protect at least one tourist.	...Но я сумел защитить хотя бы одного туриста.
+He will deliver this letter and the ring to you.	Он передаст тебе это письмо и кольцо.
+...I wanted to propose to you	...Я хотел сделать тебе предложение
+as a proud member of the Expedition.	как гордый член Экспедиции.
+I'm sorry, Euridi.	Прости, Euridi.
+See you soon.	До скорой встречи.
+Having read the letter,	Прочитав письмо,
+Euridi is standing staring blankly like someone who wasn't all there.	Euridi стоит и безучастно смотрит, будто сама не своя.
+Let's go show the letter to Pitt.	Покажем письмо Pitt.
+No, Lope must be safe.	Нет, Lope должен быть жив.
+He will come back no matter what...	Он вернётся, что бы ни случилось...
+You hear a song coming from the girl who is hanging her head low.	Ты слышишь песню девушки, низко опустившей голову.
+Her friend seems to have something to say.	Её подруга, похоже, хочет что-то сказать.
+You can't make the words out.	Ты не можешь разобрать слов.
+Have you found Lope?	Ты нашёл Lope?
+Is he safe?	Он жив?
+Tell her you can't possibly find him.	Сказать ей, что найти его невозможно.
+Tell her he is dead.	Сказать ей, что он мёртв.
+I'll go look for him myself.	Я сама пойду его искать.
+Hopefully... it's not too late, yet.	Надеюсь... ещё не поздно.
+Let me go, there's no time to lose!	Пусти меня, нельзя терять времени!
+I don't believe it.	Я не верю.
+He told me he would come back soon...	Он говорил, что скоро вернётся...
+He told me to hang on.	Говорил мне держаться.
+It can't be... It just can't be...	Не может быть... Просто не может быть...
+You hand her Lope's Ring, which Pitt gave you.	Ты отдаёшь ей Lope's Ring, которое тебе дал Pitt.
+With the ring in her hand, Euridi bursts into tears.	С кольцом в руке Euridi разражается слезами.
+She starts to sing in a strained voice, still crying.	Она начинает петь надтреснутым голосом, всё ещё плача.
+You stand frozen.	Ты замираешь.
+Please stop Euridi.	Пожалуйста, останови Euridi.
+She is desperate to find her missing fiance.	Она отчаянно ищет пропавшего жениха.
+Pitt is definitely suspicious.	Pitt точно подозрителен.
+I think he is avoiding Euridi...	Кажется, он избегает Euridi...
+He must be hiding something.	Он, наверное, что-то скрывает.
+To tell the truth, I don't think	По правде говоря, не думаю,
+I'm just worried about Euridi.	Я просто волнуюсь за Euridi.
+Aaarrrggghhh!!!!!!!!	А-а-а-р-р-р-г-г-г!!!!!!!!
+To tell the truth, I really believe	По правде говоря, я правда верю,
+How's Pitt doing?	Как там Pitt?
+I think I should go visit him	Наверное, мне стоит его навестить
+and make him feel worse!	и сделать ему ещё хуже!
+He's so disgusting!	Он такой отвратительный!
+Go to Pitt, quick.	Быстрее иди к Pitt.
+Euridi is singing a song of healing	Euridi поёт песню исцеления,
+to protect her weakened body and mind.	чтобы защитить своё ослабленное тело и разум.
+At this rate, something's going to happen to her too.	Такими темпами с ней тоже что-то случится.
+Oh, I remember a traveler telling me	О, я помню, путник говорил мне,
+that he had seen a suspicious man	что видел подозрительного мужчину
+I hear that a suspicious man was seen	Я слышу, что видели подозрительного мужчину
+Your face is dark.	У тебя мрачное лицо.
+Bad news?	Плохие новости?
+There is a Laphine saying that	Есть поговорка Laphine, что
+desperation invites disaster.	отчаяние зовёт беду.
+Maybe we're responsible	Может, мы виноваты
+for what happened.	в том, что случилось.
+Can you throw out some of them?	Можешь выбросить часть из них?
+Lope will be able to rest in peace now.	Теперь Lope сможет покоиться с миром.
+Thank you. I won't forget what you've done for me.	Спасибо. Я не забуду, что ты для меня сделал.
+Thank you. I won't forget your help.	Спасибо. Я не забуду твоей помощи.
