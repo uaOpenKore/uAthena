@@ -107157,3 +107157,303 @@ Who's the high-level Laphine?	Кто тот Laphine высокого уровня?
 A high-level laphine? Hmm? I'm not sure who that was.	Laphine высокого уровня? Хм? Не уверен, кто это был.
 I never saw him before. And that was also the last time I saw him.	Я никогда раньше его не видел. И больше тоже не видел.
 Why don't you go see my wife? She was with me.	Почему бы тебе не пойти к моей жене? Она была со мной.
+My wife is much sharper than me with these kind of things, so she'll probably be more helpful.	Моя жена в таких вещах гораздо сообразительнее меня, так что, наверное, поможет больше.
+I really saw it!!	Я правда это видел!!
+Ouch! Whoa! Who is this? Is it a ghost?	Ой! Ого! Кто это? Привидение?
+I was sent by Goatie...	Меня прислал Goatie...
+Goatie sent you? What's the problem?	Тебя прислал Goatie? Что случилось?
+Is it because of what they gave me last time? Tell them they have to wait a bit longer.	Это из-за того, что они дали мне в прошлый раз? Скажи им, что придётся ещё немного подождать.
+That's not it. I was just curious about the Laphine you saw in the field.	Нет, не то. Мне просто интересно про Laphine, которого ты видел в поле.
+Oy! That Laphine?	Ох! Тот Laphine?
+Whoa! Don't even start with me!	Ого! Даже не начинай!
+I was doing my business in the field in the middle of a night, but there suddenly appeared two dark shadows!	Я занимался своими делами в поле посреди ночи, как вдруг появились две тёмные тени!
+At first, a ^0000cdhigh-level Laphine^000000 disappeared into distance so fast, and it was such a beautiful sight that I looked on for a while.	Сначала ^0000cdLaphine высокого уровня^000000 так быстро исчез вдали, и это было такое красивое зрелище, что я какое-то время смотрел.
+^0000cdThe wings were really big and pretty.^000000	^0000cdКрылья были очень большие и красивые.^000000
+And then! Not too long after, suddenly!	А потом! Вскоре, вдруг!
+So suddenly!!!	Так внезапно!!!
+^0000cdA huge Laphine^000000 was chasing after that high-level Laphine!	^0000cdОгромный Laphine^000000 погнался за тем Laphine высокого уровня!
+I'm not sure if it was because it was so dark at the time, but ^0000cdhis body was so dark^000000 that I couldn't tell who it was.	Не знаю, из-за того ли, что тогда было так темно, но ^0000cdего тело было таким тёмным^000000, что я не мог разглядеть, кто это.
+I didn't think much into it and returned home. But some time later a scream, so loud that could shake the entire field, ripped through the air.	Я не придал этому значения и вернулся домой. Но вскоре воздух разорвал крик, такой громкий, что мог встряхнуть всё поле.
+It was such a scary scream.	Это был такой страшный крик.
+And I was too afraid to go out for a while after that.	И после этого я какое-то время боялся выходить.
+And a few days ago, when I went out to the field, I saw in the corner ^0000cda big corpse^000000!	А несколько дней назад, когда я вышел в поле, увидел в углу ^0000cdбольшое тело^000000!
+I also saw many ^0000cdsuspicious tree branches^000000 scattered in the area.	А ещё я видел много ^0000cdподозрительных веточек^000000, разбросанных вокруг.
+It was so disquieting that I didn't get near it...	Было так жутко, что я не подходил...
+A corpse?	Тело?
+Yeah! I don't know what kind of terrible thing happened, but ^0000cda big wing was ripped, and the more I think about it, it looks like the corpse of the Laphine that I saw^000000.	Да! Не знаю, какой ужас случился, но ^0000cdбольшое крыло было разорвано, и чем больше думаю, тем больше оно похоже на тело того Laphine, которого я видел^000000.
+Oh dear~~ I don't know why this kind of thing happened so suddenly.	Ой батюшки~~ Не знаю, почему такое вдруг случилось.
+A high-level Laphine should have great magic powers, but to see him dead so easily, the other huge Laphine must be something else.	У Laphine высокого уровня должна быть большая магическая сила, а увидеть его так легко убитым — тот огромный Laphine, наверное, что-то необычайное.
+That's why I'm afraid to go out to the field.	Поэтому я и боюсь выходить в поле.
+What if that huge Laphine attacks me when I'm out and about in the field?	А что, если тот огромный Laphine нападёт на меня, когда я буду в поле?
+My kids are too young, and I need to take care of them! I need to stay safe, you see!	Мои дети ещё маленькие, и мне нужно о них заботиться! Понимаешь, я должен беречься!
+You should stay away, too, if you can.	И тебе, если можешь, лучше держаться подальше.
+I wonder where he went. It should be around here...	Интересно, куда он подевался. Должен быть где-то здесь...
+Excuse me, if it's not too much trouble, could I talk to you for a second?	Простите, если не трудно, можно с тобой на минутку поговорить?
+You really seem like you have an impressive aura.	У тебя правда впечатляющая аура.
+Do you know the way?	Ты знаешь путь?
+I'm sorry? Do I know the way...?	Простите? Знаю ли я путь...?
+No, no, I'm not someone like that.	Нет-нет, я не из таких.
+I noticed from earlier that you are looking for something. Am I right?	Я ещё раньше заметил, что ты что-то ищешь. Правда же?
+I'd like to make a ^0000cdsuggestion^000000.	Хочу предложить ^0000cdкое-что^000000.
+Would you like to hear it?	Выслушаешь?
+Sure, I'll hear you out.	Конечно, выслушаю.
+It won't be a waste of your time. To be honest, I'm actually ^0000cdlooking for someone^000000 here too.	Это не будет пустой тратой времени. Честно говоря, я здесь тоже ^0000cdкого-то ищу^000000.
+My father hasn't returned home for some time now, and when I visited his work, they said that he hasn't shown up there for a while either.	Мой отец давно не возвращался домой, а когда я наведался к нему на работу, сказали, что он и там давно не появлялся.
+He's not one to vanish like that, so I asked around.	Он не из тех, кто вот так исчезает, так что я расспрашивал.
+I heard that people saw him around here, but I can't find a trace of him anywhere.	Я слышал, что его видели где-то здесь, но нигде не могу найти его следа.
+Did you try asking the authorities?	Ты пробовал обратиться к властям?
+I already did. In fact, they were already searching for him.	Уже обращался. На самом деле они уже его искали.
+I'm guessing they didn't make much progress.	Думаю, они не слишком продвинулись.
+I'm worried something might have happened to him, so I came out searching for him myself.	Я волнуюсь, что с ним могло что-то случиться, так что сам вышел его искать.
+So, my suggestion is why don't we help each other find what each other needs throughout this search?	Так что моё предложение: почему бы нам не помогать друг другу найти то, что каждому нужно?
+What do you think? I'm sure doing this together would be better than doing it alone.	Что скажешь? Уверен, вместе будет лучше, чем поодиночке.
+What's he look like?	Как он выглядит?
+Oh great, that means you'll take my suggestion, right?	О, отлично, значит, ты принимаешь моё предложение, да?
+My father is similar to me. ^0000cdHe has particularly large wings and has a generally red aura around him.^000000	Мой отец похож на меня. ^0000cdУ него особенно большие крылья и в целом красная аура.^000000
+His name is ^0000cdMwadirica^000000.	Его зовут ^0000cdMwadirica^000000.
+I'm looking for him too!	Я тоже его ищу!
+Oh, really? Why are you looking for my father?	О, правда? Почему ты ищешь моего отца?
+Actually, let's talk about this later and search for my father now.	Хотя поговорим об этом позже, а сейчас поищем отца.
+If we find something, let's meet back here.	Если что-то найдём, встретимся здесь.
+Oh... I see you haven't yet...	О... Вижу, ты ещё не нашёл...
+What... Did you say you found something?	Что... Ты сказал, что что-то нашёл?
+Hmm? Where did it go? Did I drop it on the way?	Хм? Куда оно делось? Неужели я уронил по дороге?
+- You describe the corpse that you found in the field and show the piece of wing -	- Ты описываешь тело, найденное в поле, и показываешь кусок крыла -
+Oh, oh....! This is.... Definitely my father's...	О, о....! Это.... Точно отцовское...
+Sob... NOoo!	Всхлип... Не-е-ет!
+How could this be...?	Как такое могло случиться...?
+He's in the eastern part of the field among the tall grasses. Should I accompany you?	Он в восточной части поля среди высокой травы. Проводить тебя?
+No, no. I'll go alone.	Нет, нет. Я пойду один.
+Before that, I would like to hear about why you were looking for my father.	Но сначала хочу услышать, почему ты искал моего отца.
+- You share Wuhuru's research story -	- Ты рассказываешь историю об исследовании Wuhuru -
+My father? He was certainly working on something very hard recently...	Мой отец? В последнее время он правда над чем-то очень усердно работал...
+Ah, who in the world... did such a thing...	Ах, кто же... мог такое сделать...
+A kind person like him...	Такого доброго человека...
+In any case, thanks a lot. You found my father...	Как бы там ни было, большое спасибо. Ты нашёл моего отца...
+This couldn't possibly be enough compensation, but please take it.	Это вряд ли достаточное вознаграждение, но, пожалуйста, возьми.
+And please tell Wuhuru about my father.	И, пожалуйста, расскажи Wuhuru о моём отце.
+They worked together, so he should hear about my father.	Они работали вместе, так что он должен услышать об отце.
+Father... Sob sob...	Отец... Всхлип-всхлип...
+Did you need something from me?	Тебе что-то от меня нужно?
+I need a piece of your father's wing.	Мне нужен кусок крыла твоего отца.
+Isn't that what you already have in your hand right now?	Разве он уже не у тебя в руке?
+What! When did it get here?!	Что! Когда он здесь оказался?!
+Why would you need a piece of my father's wing...?	Зачем тебе кусок крыла моего отца...?
+- You briefly share Wuhuru's story -	- Ты коротко рассказываешь историю Wuhuru -
+I see... It resulted from their research together...	Понятно... Это следствие их совместного исследования...
+Ok, sure. I will give it to you. I'm sure that's what my father would have liked you to have it.	Ладно, конечно. Я тебе его дам. Уверен, отец хотел бы, чтобы он был у тебя.
+Please tell him I wish him the best.	Пожалуйста, передай ему мои наилучшие пожелания.
+I went to go see my father.	Я ходил к отцу.
+I would like to reminisce a bit more about my father here.	Я хотел бы ещё немного вспомнить здесь отца.
+Where did he go...?	Куда же он подевался...?
+- An unidentifiable figure that looks like a huge flower bud -	- Неопознаваемая фигура, похожая на огромный бутон цветка -
+This looks like the Laphine corpse that Pompe talked about.	Похоже на тело Laphine, о котором говорил Pompe.
+Looking at the shape of the wing, ^0000cdit is Mwaridica's high-level Laphine wing as described by Wuhuru and Giranni^000000.	Судя по форме крыла, ^0000cdэто крыло Laphine высокого уровня Mwaridica, как описывали Wuhuru и Giranni^000000.
+Seeing various scars on the body, he seems to have been ^0000cdmurdered^000000 after a fight.	Судя по многочисленным ранам на теле, его, похоже, ^0000cdубили^000000 после боя.
+If he were to be overpowered, it must have been ^0000cda creature of large physique^000000 that surpasses a high-level Laphine.	Если его одолели, то это, наверное, было ^0000cdсущество крупного телосложения^000000, сильнее Laphine высокого уровня.
+Let's pick up these scattered wing pieces and go tell Giranni about this.	Соберём эти разбросанные куски крыла и пойдём расскажем об этом Giranni.
+The scattered wing pieces are collected. 	Разбросанные куски крыла собраны.
+- Around the corpse are some hair strands of a Sapha that look like tree branches -	- У тела несколько прядей волос Sapha, похожих на веточки -
+- Since this is a research ingredient, let's take some -	- Это ингредиент для исследования, так что возьмём немного -
+- A high-level Laphine corpse -	- Тело Laphine высокого уровня -
+Take a look at me! How's this? Am I not so fabulous?	Посмотри на меня! Ну как? Разве я не невероятная?
+A Laphine can freely change in between different clothes, but not any Laphine looks this great!	Laphine может свободно менять одежду, но не каждый Laphine выглядит так замечательно!
+What nonsensical nonsense are you saying? No matter who looks at it, this region's best looker is me!	Что за бессмысленную чепуху ты говоришь? Кто бы ни посмотрел, самая красивая в этих краях — я!
+My fashion sense today is excellent as usual. Heh-	Моё чувство стиля сегодня, как всегда, безупречно. Хе-
+Hello~ My beautiful body~	Привет~ Моё прекрасное тело~
+Every strand of hair is so beautiful!	Каждый волосок такой красивый!
+Yes, it's definitely your garbage fashion sense that wreaks of trash as usual.	Да, это точно твоё мусорное чувство стиля, которое, как всегда, воняет помойкой.
+I recently moved out of my parent's place!	Я недавно переехала от родителей!
+I am so glad I finally have my own Yai!	Я так рада, что наконец у меня свой Yai!
+I'm going to make it the most decorative, beautiful Yai in Eclage!	Я сделаю его самым украшенным, самым красивым Yai в Eclage!
+Yay, woohoo!!!	Ура-а-а!!!
+You are not from around here?	Ты не здешний?
+Of course, as long as you don't disrupt Eclage.	Конечно, если не будешь нарушать покой Eclage.
+I also want to visit foreign lands.	Я тоже хочу побывать в чужих краях.
+But would foreigners leave me be when I am this adorable?	Но разве чужаки дадут мне покой, когда я такая очаровательная?
+Man, wherever I go, my cuteness just complicates everything...	Эх, куда бы я ни пошла, моя милота всё усложняет...
+Do you like things that twinkle?	Тебе нравятся вещи, которые мерцают?
+I love them so much!	Я их так люблю!
+Mmhahah~ Hahaha~ Hehehe~	М-ха-ха~ Ха-ха-ха~ Хе-хе-хе~
+Heh heh heh~ Huhuhe~ Hoho~	Хе-хе-хе~ Ху-ху-хе~ Хо-хо~
+Kehehe~ Halala~ Fufu~	Ке-хе-хе~ Ха-ла-ла~ Фу-фу~
+But there's nothing twinkling here...	Но здесь ничего не мерцает...
+Ah~ I'm so hungry. What should I eat today?	Ах~ Я такая голодная. Что бы сегодня съесть?
+Come to think of it, I wonder how this foreigner will taste?	Если подумать, интересно, какой на вкус этот чужак?
+Hey hey, you know I'm kidding, right?	Эй-эй, ты же знаешь, что я шучу, да?
+Why am I kneeling like this?	Почему я стою на коленях вот так?
+At first, it was because it was comfortable. Now it's because I can't stretch my legs out anymore.	Сначала — потому что было удобно. А теперь — потому что уже не могу выпрямить ноги.
+I try to stretch them out, and my legs are all asleep!!	Пробую выпрямить, а ноги совсем затекли!!
+Does that mean I have to fly around with my legs flexed like this?	Неужели мне теперь летать с вот так согнутыми ногами?
+Wahahaha! How do you do!	Ва-ха-ха-ха! Как поживаете!
+It's perfect weather for a picnic, no?	Идеальная погода для пикника, правда?
+You say it's hard to pack for a picnic?	Говорите, трудно собрать пикник?
+Don't you worry!	Не волнуйтесь!
+This is a specialty combining acorns with 7 different kinds and 7 different levels of flavor collected by squirrels of Eclage!	Это фирменное блюдо из желудей 7 разных видов и 7 разных уровней вкуса, которые собрали белки Eclage!
+This specialty to-go box is only 2,999 coins!!!	Этот фирменный ланч-бокс всего за 2,999 монет!!!
+Such a remarkable price!	Какая невероятная цена!
+If you order now, we also give you a disposable fork that feels like new even with a hundred uses!	Если закажете сейчас, добавим одноразовую вилку, которая даже после сотни использований как новая!
+Do you see this balcony up top?	Видишь тот балкон наверху?
+Mayor Jun appears there everytime there is an important occasion!	Мэр Jun появляется там каждый раз, когда событие важное!
+He's so handome!! Ahhh~	Он такой красивый!! А-а-ах~
+We are Eclage's Tree Wing Choir~	Мы — хор Древесных Крыльев Eclage~
+We bring you heavenly harmonies~	Мы дарим вам небесные гармонии~
+Hello foreigner, we'll give you a taste of our harmony~	Привет, чужак, мы дадим тебе попробовать нашей гармонии~
+Aaa~~~~~~	А-а-а~~~~~~
+Uhhurukukuruhuuhhurukukuruhuuh	Ууху-рукуку-руху-ууху-рукуку-руху
+Try to feel this~ The melody that flows~	Попробуй почувствовать~ Мелодию, что льётся~
+How is it!! Our harmony!!	Ну как!! Наша гармония!!
+[Choir member]	[Хорист]
+Shuffle... Shuffle...	Шурх... Шурх...
+Tap... Tap... Creak... Creak...	Стук... Стук... Скрип... Скрип...
+Thud thud thud...	Бух-бух-бух...
+Thud Thud!!! Creak~ Thud!	Бух-бух!!! Скрип~ Бух!
+What are these sounds?	Что это за звуки?
+Ignore them and move on.	Не обращать внимания и идти дальше.
+There are weird sounds of some kind...	Слышны какие-то странные звуки...
+I should go in and check it out.	Нужно зайти и проверить.
+- Something hits you	- Что-то очень сильно бьёт тебя
+over the head really hard.	по голове.
+Your body loses its strength and your vision goes blurry -	Тело теряет силу, а в глазах темнеет -
+- Oh, I can't lose my consciousness like this -	- Ох, нельзя вот так потерять сознание -
+It's probably nothing.	Наверное, ничего страшного.
+I should just go on my way~	Пойду своей дорогой~
+There's no way the house is	Не может быть, чтобы в доме
+in this much disarray without	был такой беспорядок, если бы
+a thief breaking and entering...	не вломился вор...
+Just earlier, my necklace	Только что мой кулон
+was stolen!	украли!
+Bow wow! Bow wow!	Гав-гав! Гав-гав!
+Grrrrr Bow Wow!	Гррррр гав!
+This darn dog always	Этот проклятый пёс всегда
+bites random strangers	кусает случайных незнакомцев,
+that other Laphines hate it!	так что другие Laphine его ненавидят!
+How many times did I say	Сколько раз я говорил,
+that we should kick	что нужно навсегда
+this dog out for good?	выгнать этого пса?
+Poppy~ Be nice~	Poppy~ Будь вежливым~
+This person is not	Этого человека не
+someone to be afraid of,	нужно бояться,
+Shh~ Shh~~	Тс~ Тс~~
+And how many times 	И сколько раз
+did I tell you to lock the doors	я говорила тебе как следует запирать
+properly, my dear!!	дверь, дорогой!!
+This is all because of you	Это всё потому, что ты
+not caring for our house enough!	не заботишься о нашем доме!
+Hey, hey, you keep	Эй, эй, ты слишком
+blaming me too much!	меня обвиняешь!
+Aren't we lucky enough 	Разве нам не достаточно повезло,
+that we are not	что мы нигде не
+hurt anywhere?	поранились?
+My goodness!	Боже мой!
+I think that person's awake!	Кажется, этот человек пришёл в себя!
+Hey, are you okay?	Эй, с тобой всё в порядке?
+My head hurts so much...	Голова так болит...
+If the human's awake, get rid of it!	Если человек проснулся, избавься от него!
+Our house just got robbed	Наш дом только что ограбили,
+and we don't have the 	и мы не можем позволить себе
+luxury of taking care of someone!	ещё за кем-то ухаживать!
+Still, you shouldn't say that to someone who's been knocked out...	Но ведь нельзя так говорить тому, кого вырубили...
+How do you feel?	Как себя чувствуешь?
+You were in front of our house, unconscious so we brought you inside.	Ты лежал без сознания перед нашим домом, так что мы занесли тебя внутрь.
+What happened to you?	Что с тобой случилось?
+Someone came out... and...	Кто-то вышел... и...
+Wow... I can't believe something like that happened.	Ого... Не могу поверить, что такое случилось.
+I think the person who knocked	Думаю, тот, кто тебя
+you unconscious is the one 	вырубил, — тот самый,
+who robbed our house.	кто ограбил наш дом.
+No, how could you say such things?	Нет, как ты можешь такое говорить?
+In common sense, why would the robber be lying down in front of the house?	Здравый смысл: зачем вору лежать перед домом?
+I think what this person is	Думаю, этот человек,
+saying is probably true...	наверное, говорит правду...
+In any case. What do you plan to do?	Как бы там ни было. Что ты собираешься делать?
+Because our house just got robbed,	Наш дом только что ограбили,
+we don't have the means to take care of you.	так что у нас нет возможности о тебе заботиться.
+I'm not the type to be bullied around.	Я не из тех, кого можно обижать.
+I'll help you catch the thief.	Я помогу вам поймать вора.
+Hmm... The way you look	Хм... Судя по виду,
+seems like you would have 	тебя, наверное, обижали
+been bullied around in the past..	в прошлом..
+Hmm, I guess	Хм, видимо,
+we'll need	нам понадобится
+your help	твоя помощь
+with this.	в этом.
+Hmm, since you say that,	Хм, раз ты так говоришь,
+I can't trust you 100%, but	на 100% я тебе не доверяю, но
+I'll trust you as best as I can.	доверюсь, насколько смогу.
+Yes. I'll definitely	Да. Я непременно
+find the jerk who hit	найду того негодяя, который ударил
+me over my head.	меня по голове.
+Before anything, I'll first listen to your	Прежде всего выслушаю ваши
+observations on what may have happened.	наблюдения о том, что могло случиться.
+Sure, you got it.	Конечно, договорились.
+I don't know about this...	Насчёт этого не знаю...
+Alright, let's go for it.	Ладно, берёмся.
+Hmm... The stories you told me...	Хм... Истории, которые вы рассказали...
+Now I've processed through them..	Теперь я их обдумал..
+There are some points of interest	Есть несколько интересных моментов,
+that I am considering right now...	которые я сейчас рассматриваю...
+First of all..	Прежде всего..
+The likely suspect is...	Вероятный подозреваемый...
+A person with short, red hair.	Человек с короткими рыжими волосами.
+We aren't sure whether the	Мы не уверены, мужчина это
+person is male or female, but	или женщина, но
+has a familiar face...	лицо знакомое...
+I thought the daughter discovered	Я думал, что меня первой нашла
+me first but Rosa was already	дочь, но Rosa тогда уже
+in the house by then.	была в доме.
+In other words... the person who	Иначе говоря... первой меня
+discovered me first was Rosa	нашла Rosa,
+and I was lying in front of	а я лежал перед
+The house was in much disarray	В доме был страшный беспорядок
+The daughter told me that 	Дочь сказала мне,
+she saw Balumin passing	что видела, как Balumin проходил
+by the house...	мимо дома...
+He seemed to be preoccupied	Похоже, он был чем-то
+with something...	озабочен...
+But why was I just passed	Но почему меня просто обошли,
+by when I was unconcious?	когда я был без сознания?
+Something's not right.	Что-то тут не так.
+Dames came back from meeting with a friend..	Dames вернулся со встречи с другом..
+The friend is nice.	Друг хороший.
+He's a bit immature, but doesn't	Немного незрелый, но, похоже,
+seem to be of a particular problem.	особых проблем с ним нет.
+However, Dames actually	Однако Dames на самом деле
+suspects Rosa the most.	больше всех подозревает Rosa.
+Their marriage has been becoming	Их брак становится всё
+more difficult. She's been asking him for	сложнее. Она просит у него
+more things. Their relationship doesn't seem healthy.	всё больше. Их отношения не кажутся здоровыми.
+what the husband bought for his wife..	то, что муж купил жене..
+Recently, the wife asked him to 	Недавно жена попросила
+buy her a necklace, but he refused.	купить ей кулон, но он отказал.
+That's why he suspects her.	Поэтому он её и подозревает.
+Rosa was coming back from shopping.	Rosa возвращалась с покупок.
+Since I was lying unconscious	Поскольку я лежал без сознания,
+and the house was a mess,	а в доме был беспорядок,
+she was afraid of me and left me 	она меня испугалась, оставила меня
+there and stayed inside the house.	там и осталась в доме.
+She said she doesn't suspect anyone.	Она говорит, что никого не подозревает.
+She trusts her family entirely.	Она полностью доверяет своей семье.
+something that she	что-то, что для неё
+really cared for.	очень много значило.
+There are no particularly expensive	В доме нет особо дорогих
+items in the house and neither was the necklace.	вещей, и кулон тоже не был дорогим.
+It was just a meaningful item.	Это была просто памятная вещь.
+It is weird that it was stolen	Странно, что его украли,
+when it didn't seem very expensive.	когда он не казался слишком дорогим.
+The analysis is enough for now and	Пока что анализа достаточно, а
+the second thing I have to do is...	второе, что мне нужно сделать...
+Field examination!	Осмотр места!
+The robber must have left	Вор, наверное, оставил
+some evidence!	какие-то улики!
+Shall I start?	Начнём?
+- Let's examine the messy	- Сначала осмотрим разбросанные
+bookshelves first -	книжные полки -
+- Let's examine the damaged	- Сначала осмотрим повреждённую
+book first -	книгу -
+container first -	шкатулку -
+messed up table first -	разгромленный стол -
+What should I do...	Что же мне делать...
+Oh... What happened here?	О... Что здесь случилось?
+I can't believe that the house was robbed...	Не могу поверить, что дом ограбили...
+I hope the robber	Надеюсь, вор

@@ -107157,3 +107157,303 @@ Who's the high-level Laphine?	Хто той Laphine високого рівня?
 A high-level laphine? Hmm? I'm not sure who that was.	Laphine високого рівня? Хм? Не певен, хто то був.
 I never saw him before. And that was also the last time I saw him.	Я ніколи раніше його не бачив. І більше теж не бачив.
 Why don't you go see my wife? She was with me.	Чому б тобі не піти до моєї дружини? Вона була зі мною.
+My wife is much sharper than me with these kind of things, so she'll probably be more helpful.	Моя дружина в таких речах набагато кмітливіша за мене, тож, мабуть, допоможе більше.
+I really saw it!!	Я справді це бачив!!
+Ouch! Whoa! Who is this? Is it a ghost?	Ой! Ого! Хто це? Привид?
+I was sent by Goatie...	Мене прислав Goatie...
+Goatie sent you? What's the problem?	Тебе прислав Goatie? Що сталося?
+Is it because of what they gave me last time? Tell them they have to wait a bit longer.	Це через те, що вони дали мені минулого разу? Скажи їм, що доведеться ще трохи почекати.
+That's not it. I was just curious about the Laphine you saw in the field.	Ні, не те. Мені просто цікаво про Laphine, якого ти бачив у полі.
+Oy! That Laphine?	Ох! Той Laphine?
+Whoa! Don't even start with me!	Ого! Навіть не починай!
+I was doing my business in the field in the middle of a night, but there suddenly appeared two dark shadows!	Я займався своїми справами в полі посеред ночі, аж раптом з'явилися дві темні тіні!
+At first, a ^0000cdhigh-level Laphine^000000 disappeared into distance so fast, and it was such a beautiful sight that I looked on for a while.	Спершу ^0000cdLaphine високого рівня^000000 так швидко зник удалині, і це було таке гарне видовище, що я якийсь час дивився.
+^0000cdThe wings were really big and pretty.^000000	^0000cdКрила були дуже великі й гарні.^000000
+And then! Not too long after, suddenly!	А потім! Невдовзі, раптом!
+So suddenly!!!	Так раптово!!!
+^0000cdA huge Laphine^000000 was chasing after that high-level Laphine!	^0000cdВеличезний Laphine^000000 погнався за тим Laphine високого рівня!
+I'm not sure if it was because it was so dark at the time, but ^0000cdhis body was so dark^000000 that I couldn't tell who it was.	Не знаю, чи через те, що тоді було так темно, але ^0000cdйого тіло було таке темне^000000, що я не міг розгледіти, хто це.
+I didn't think much into it and returned home. But some time later a scream, so loud that could shake the entire field, ripped through the air.	Я не надав цьому значення й повернувся додому. Але згодом повітря розірвав крик, такий гучний, що міг струсонути все поле.
+It was such a scary scream.	Це був такий страшний крик.
+And I was too afraid to go out for a while after that.	І після цього я якийсь час боявся виходити.
+And a few days ago, when I went out to the field, I saw in the corner ^0000cda big corpse^000000!	А кілька днів тому, коли я вийшов у поле, побачив у кутку ^0000cdвелике тіло^000000!
+I also saw many ^0000cdsuspicious tree branches^000000 scattered in the area.	А ще я бачив багато ^0000cdпідозрілих гілочок^000000, розкиданих довкола.
+It was so disquieting that I didn't get near it...	Було так моторошно, що я не підходив...
+A corpse?	Тіло?
+Yeah! I don't know what kind of terrible thing happened, but ^0000cda big wing was ripped, and the more I think about it, it looks like the corpse of the Laphine that I saw^000000.	Так! Не знаю, яке жахіття сталося, але ^0000cdвелике крило було розірване, і що більше думаю, то більше воно схоже на тіло того Laphine, якого я бачив^000000.
+Oh dear~~ I don't know why this kind of thing happened so suddenly.	Ой лишенько~~ Не знаю, чому таке раптом сталося.
+A high-level Laphine should have great magic powers, but to see him dead so easily, the other huge Laphine must be something else.	Laphine високого рівня мав би мати велику магічну силу, а побачити його так легко вбитим — той величезний Laphine, мабуть, щось надзвичайне.
+That's why I'm afraid to go out to the field.	Тому я й боюся виходити в поле.
+What if that huge Laphine attacks me when I'm out and about in the field?	А що, як той величезний Laphine нападе на мене, коли я буду в полі?
+My kids are too young, and I need to take care of them! I need to stay safe, you see!	Мої діти ще малі, і мені треба про них дбати! Розумієш, я мушу берегтися!
+You should stay away, too, if you can.	І тобі, якщо можеш, краще триматися подалі.
+I wonder where he went. It should be around here...	Цікаво, куди він подівся. Має бути десь тут...
+Excuse me, if it's not too much trouble, could I talk to you for a second?	Перепрошую, якщо не важко, можна з тобою на хвилинку поговорити?
+You really seem like you have an impressive aura.	Ти справді маєш вражаючу ауру.
+Do you know the way?	Ти знаєш шлях?
+I'm sorry? Do I know the way...?	Перепрошую? Чи знаю я шлях...?
+No, no, I'm not someone like that.	Ні-ні, я не з таких.
+I noticed from earlier that you are looking for something. Am I right?	Я ще раніше помітив, що ти щось шукаєш. Правда ж?
+I'd like to make a ^0000cdsuggestion^000000.	Хочу запропонувати ^0000cdдещо^000000.
+Would you like to hear it?	Вислухаєш?
+Sure, I'll hear you out.	Звісно, вислухаю.
+It won't be a waste of your time. To be honest, I'm actually ^0000cdlooking for someone^000000 here too.	Це не буде марною тратою часу. Чесно кажучи, я тут теж ^0000cdкогось шукаю^000000.
+My father hasn't returned home for some time now, and when I visited his work, they said that he hasn't shown up there for a while either.	Мій батько давно не повертався додому, а коли я навідався до нього на роботу, сказали, що він і там давно не з'являвся.
+He's not one to vanish like that, so I asked around.	Він не з тих, хто отак зникає, тож я розпитував.
+I heard that people saw him around here, but I can't find a trace of him anywhere.	Я чув, що його бачили десь тут, але ніде не можу знайти його сліду.
+Did you try asking the authorities?	Ти пробував звернутися до влади?
+I already did. In fact, they were already searching for him.	Уже звертався. Насправді вони вже його шукали.
+I'm guessing they didn't make much progress.	Гадаю, вони не надто просунулися.
+I'm worried something might have happened to him, so I came out searching for him myself.	Я хвилююся, що з ним могло щось статися, тож сам вийшов його шукати.
+So, my suggestion is why don't we help each other find what each other needs throughout this search?	Тож моя пропозиція: чому б нам не допомагати одне одному знайти те, що кожному треба?
+What do you think? I'm sure doing this together would be better than doing it alone.	Що скажеш? Певен, разом буде краще, ніж поодинці.
+What's he look like?	Який він на вигляд?
+Oh great, that means you'll take my suggestion, right?	О, чудово, отже, ти приймаєш мою пропозицію, так?
+My father is similar to me. ^0000cdHe has particularly large wings and has a generally red aura around him.^000000	Мій батько схожий на мене. ^0000cdУ нього особливо великі крила й загалом червона аура.^000000
+His name is ^0000cdMwadirica^000000.	Його звати ^0000cdMwadirica^000000.
+I'm looking for him too!	Я теж його шукаю!
+Oh, really? Why are you looking for my father?	О, справді? Чому ти шукаєш мого батька?
+Actually, let's talk about this later and search for my father now.	Хоча поговорімо про це пізніше, а зараз пошукаймо батька.
+If we find something, let's meet back here.	Якщо щось знайдемо, зустрінемося тут.
+Oh... I see you haven't yet...	О... Бачу, ти ще не знайшов...
+What... Did you say you found something?	Що... Ти сказав, що щось знайшов?
+Hmm? Where did it go? Did I drop it on the way?	Хм? Куди воно поділося? Невже я впустив дорогою?
+- You describe the corpse that you found in the field and show the piece of wing -	- Ти описуєш тіло, знайдене в полі, і показуєш шматок крила -
+Oh, oh....! This is.... Definitely my father's...	О, о....! Це.... Точно батькове...
+Sob... NOoo!	Хлип... Ні-і-і!
+How could this be...?	Як таке могло статися...?
+He's in the eastern part of the field among the tall grasses. Should I accompany you?	Він у східній частині поля серед високої трави. Провести тебе?
+No, no. I'll go alone.	Ні, ні. Я піду сам.
+Before that, I would like to hear about why you were looking for my father.	Але спершу хочу почути, чому ти шукав мого батька.
+- You share Wuhuru's research story -	- Ти розповідаєш історію про дослідження Wuhuru -
+My father? He was certainly working on something very hard recently...	Мій батько? Останнім часом він справді над чимось дуже старанно працював...
+Ah, who in the world... did such a thing...	Ах, хто ж... міг таке зробити...
+A kind person like him...	Таку добру людину...
+In any case, thanks a lot. You found my father...	Хай там як, щиро дякую. Ти знайшов мого батька...
+This couldn't possibly be enough compensation, but please take it.	Це навряд чи достатня винагорода, але, будь ласка, візьми.
+And please tell Wuhuru about my father.	І, будь ласка, розкажи Wuhuru про мого батька.
+They worked together, so he should hear about my father.	Вони працювали разом, тож він має почути про батька.
+Father... Sob sob...	Батьку... Хлип-хлип...
+Did you need something from me?	Тобі щось від мене треба?
+I need a piece of your father's wing.	Мені потрібен шматок крила твого батька.
+Isn't that what you already have in your hand right now?	Хіба він уже не в тебе в руці?
+What! When did it get here?!	Що! Коли він тут опинився?!
+Why would you need a piece of my father's wing...?	Навіщо тобі шматок крила мого батька...?
+- You briefly share Wuhuru's story -	- Ти коротко розповідаєш історію Wuhuru -
+I see... It resulted from their research together...	Зрозуміло... Це наслідок їхнього спільного дослідження...
+Ok, sure. I will give it to you. I'm sure that's what my father would have liked you to have it.	Гаразд, звісно. Я тобі його дам. Певен, батько хотів би, щоб він був у тебе.
+Please tell him I wish him the best.	Будь ласка, передай йому мої найкращі побажання.
+I went to go see my father.	Я ходив до батька.
+I would like to reminisce a bit more about my father here.	Я хотів би ще трохи згадати тут батька.
+Where did he go...?	Куди ж він подівся...?
+- An unidentifiable figure that looks like a huge flower bud -	- Невпізнанна постать, схожа на величезний бутон квітки -
+This looks like the Laphine corpse that Pompe talked about.	Схоже на тіло Laphine, про яке казав Pompe.
+Looking at the shape of the wing, ^0000cdit is Mwaridica's high-level Laphine wing as described by Wuhuru and Giranni^000000.	Судячи з форми крила, ^0000cdце крило Laphine високого рівня Mwaridica, як описували Wuhuru й Giranni^000000.
+Seeing various scars on the body, he seems to have been ^0000cdmurdered^000000 after a fight.	Судячи з численних ран на тілі, його, схоже, ^0000cdвбили^000000 після бою.
+If he were to be overpowered, it must have been ^0000cda creature of large physique^000000 that surpasses a high-level Laphine.	Якщо його здолали, то це, мабуть, була ^0000cdістота великої статури^000000, сильніша за Laphine високого рівня.
+Let's pick up these scattered wing pieces and go tell Giranni about this.	Зберімо ці розкидані шматки крила й підемо розповімо про це Giranni.
+The scattered wing pieces are collected. 	Розкидані шматки крила зібрано. 
+- Around the corpse are some hair strands of a Sapha that look like tree branches -	- Біля тіла кілька пасом волосся Sapha, схожих на гілочки -
+- Since this is a research ingredient, let's take some -	- Це інгредієнт для дослідження, тож візьмімо трохи -
+- A high-level Laphine corpse -	- Тіло Laphine високого рівня -
+Take a look at me! How's this? Am I not so fabulous?	Поглянь на мене! Ну як? Хіба я не неймовірна?
+A Laphine can freely change in between different clothes, but not any Laphine looks this great!	Laphine може вільно міняти одяг, але не кожен Laphine виглядає так чудово!
+What nonsensical nonsense are you saying? No matter who looks at it, this region's best looker is me!	Що за безглузді дурниці ти кажеш? Хоч хто подивиться, найгарніша в цих краях — я!
+My fashion sense today is excellent as usual. Heh-	Моє почуття стилю сьогодні, як завжди, бездоганне. Хе-
+Hello~ My beautiful body~	Привіт~ Моє прекрасне тіло~
+Every strand of hair is so beautiful!	Кожна волосинка така гарна!
+Yes, it's definitely your garbage fashion sense that wreaks of trash as usual.	Так, це точно твоє сміттєве почуття стилю, що, як завжди, тхне смітником.
+I recently moved out of my parent's place!	Я нещодавно переїхала від батьків!
+I am so glad I finally have my own Yai!	Я така рада, що нарешті маю власний Yai!
+I'm going to make it the most decorative, beautiful Yai in Eclage!	Я зроблю його найприкрашенішим, найгарнішим Yai в Eclage!
+Yay, woohoo!!!	Ура-а-а!!!
+You are not from around here?	Ти не тутешній?
+Of course, as long as you don't disrupt Eclage.	Звісно, якщо не порушуватимеш спокою Eclage.
+I also want to visit foreign lands.	Я теж хочу побувати в чужих краях.
+But would foreigners leave me be when I am this adorable?	Але хіба чужинці дадуть мені спокій, коли я така чарівна?
+Man, wherever I go, my cuteness just complicates everything...	Ех, куди б я не пішла, моя милота все ускладнює...
+Do you like things that twinkle?	Тобі подобаються речі, що мерехтять?
+I love them so much!	Я їх так люблю!
+Mmhahah~ Hahaha~ Hehehe~	М-ха-ха~ Ха-ха-ха~ Хе-хе-хе~
+Heh heh heh~ Huhuhe~ Hoho~	Хе-хе-хе~ Ху-ху-хе~ Хо-хо~
+Kehehe~ Halala~ Fufu~	Ке-хе-хе~ Ха-ла-ла~ Фу-фу~
+But there's nothing twinkling here...	Але тут нічого не мерехтить...
+Ah~ I'm so hungry. What should I eat today?	Ах~ Я така голодна. Що б сьогодні з'їсти?
+Come to think of it, I wonder how this foreigner will taste?	Якщо подумати, цікаво, який на смак цей чужинець?
+Hey hey, you know I'm kidding, right?	Агов-агов, ти ж знаєш, що я жартую, так?
+Why am I kneeling like this?	Чому я стою на колінах отак?
+At first, it was because it was comfortable. Now it's because I can't stretch my legs out anymore.	Спершу — бо було зручно. А тепер — бо вже не можу випрямити ноги.
+I try to stretch them out, and my legs are all asleep!!	Пробую випрямити, а ноги геть затерпли!!
+Does that mean I have to fly around with my legs flexed like this?	Невже мені тепер літати з отак зігнутими ногами?
+Wahahaha! How do you do!	Ва-ха-ха-ха! Як ся маєте!
+It's perfect weather for a picnic, no?	Ідеальна погода для пікніка, правда?
+You say it's hard to pack for a picnic?	Кажете, важко зібрати пікнік?
+Don't you worry!	Не хвилюйтеся!
+This is a specialty combining acorns with 7 different kinds and 7 different levels of flavor collected by squirrels of Eclage!	Це фірмова страва з жолудів 7 різних видів і 7 різних рівнів смаку, які зібрали білки Eclage!
+This specialty to-go box is only 2,999 coins!!!	Цей фірмовий ланч-бокс лише за 2,999 монет!!!
+Such a remarkable price!	Яка неймовірна ціна!
+If you order now, we also give you a disposable fork that feels like new even with a hundred uses!	Якщо замовите зараз, додамо одноразову виделку, що навіть після сотні використань як нова!
+Do you see this balcony up top?	Бачиш той балкон угорі?
+Mayor Jun appears there everytime there is an important occasion!	Мер Jun з'являється там щоразу, коли подія важлива!
+He's so handome!! Ahhh~	Він такий вродливий!! А-а-ах~
+We are Eclage's Tree Wing Choir~	Ми — хор Деревних Крил Eclage~
+We bring you heavenly harmonies~	Ми даруємо вам небесні гармонії~
+Hello foreigner, we'll give you a taste of our harmony~	Привіт, чужинцю, ми дамо тобі скуштувати нашої гармонії~
+Aaa~~~~~~	А-а-а~~~~~~
+Uhhurukukuruhuuhhurukukuruhuuh	Ууху-рукуку-руху-ууху-рукуку-руху
+Try to feel this~ The melody that flows~	Спробуй відчути~ Мелодію, що ллється~
+How is it!! Our harmony!!	Ну як!! Наша гармонія!!
+[Choir member]	[Хорист]
+Shuffle... Shuffle...	Шурх... Шурх...
+Tap... Tap... Creak... Creak...	Стук... Стук... Рип... Рип...
+Thud thud thud...	Гуп-гуп-гуп...
+Thud Thud!!! Creak~ Thud!	Гуп-гуп!!! Рип~ Гуп!
+What are these sounds?	Що це за звуки?
+Ignore them and move on.	Не зважати й іти далі.
+There are weird sounds of some kind...	Чути якісь дивні звуки...
+I should go in and check it out.	Треба зайти й перевірити.
+- Something hits you	- Щось дуже сильно б'є тебе
+over the head really hard.	по голові.
+Your body loses its strength and your vision goes blurry -	Тіло втрачає силу, а в очах темніє -
+- Oh, I can't lose my consciousness like this -	- Ох, не можна отак знепритомніти -
+It's probably nothing.	Мабуть, нічого страшного.
+I should just go on my way~	Піду своєю дорогою~
+There's no way the house is	Не може бути, щоб у домі
+in this much disarray without	був такий безлад, якби
+a thief breaking and entering...	не вдерся злодій...
+Just earlier, my necklace	Щойно мій кулон
+was stolen!	вкрали!
+Bow wow! Bow wow!	Гав-гав! Гав-гав!
+Grrrrr Bow Wow!	Гррррр гав!
+This darn dog always	Цей клятий пес завжди
+bites random strangers	кусає випадкових незнайомців,
+that other Laphines hate it!	тож інші Laphine його ненавидять!
+How many times did I say	Скільки разів я казав,
+that we should kick	що треба назавжди
+this dog out for good?	вигнати цього пса?
+Poppy~ Be nice~	Poppy~ Будь чемним~
+This person is not	Цієї людини не
+someone to be afraid of,	треба боятися,
+Shh~ Shh~~	Тс~ Тс~~
+And how many times 	І скільки разів 
+did I tell you to lock the doors	я казала тобі як слід замикати
+properly, my dear!!	двері, любий!!
+This is all because of you	Це все тому, що ти
+not caring for our house enough!	не дбаєш про наш дім!
+Hey, hey, you keep	Агов, агов, ти надто
+blaming me too much!	мене звинувачуєш!
+Aren't we lucky enough 	Хіба нам не досить пощастило, 
+that we are not	що ми ніде не
+hurt anywhere?	поранилися?
+My goodness!	Боже мій!
+I think that person's awake!	Здається, ця людина прийшла до тями!
+Hey, are you okay?	Агов, з тобою все гаразд?
+My head hurts so much...	Голова так болить...
+If the human's awake, get rid of it!	Якщо людина прокинулася, позбудься її!
+Our house just got robbed	Наш дім щойно пограбували,
+and we don't have the 	і ми не можемо дозволити собі 
+luxury of taking care of someone!	ще когось доглядати!
+Still, you shouldn't say that to someone who's been knocked out...	Але ж не можна так казати тому, кого вирубили...
+How do you feel?	Як почуваєшся?
+You were in front of our house, unconscious so we brought you inside.	Ти лежав непритомний перед нашим домом, тож ми занесли тебе всередину.
+What happened to you?	Що з тобою сталося?
+Someone came out... and...	Хтось вийшов... і...
+Wow... I can't believe something like that happened.	Ого... Не можу повірити, що таке сталося.
+I think the person who knocked	Гадаю, той, хто тебе
+you unconscious is the one 	вирубив, — той самий,
+who robbed our house.	хто пограбував наш дім.
+No, how could you say such things?	Ні, як ти можеш таке казати?
+In common sense, why would the robber be lying down in front of the house?	Здоровий глузд: навіщо злодієві лежати перед будинком?
+I think what this person is	Гадаю, ця людина,
+saying is probably true...	мабуть, каже правду...
+In any case. What do you plan to do?	Хай там як. Що ти збираєшся робити?
+Because our house just got robbed,	Наш дім щойно пограбували,
+we don't have the means to take care of you.	тож у нас немає змоги про тебе дбати.
+I'm not the type to be bullied around.	Я не з тих, кого можна кривдити.
+I'll help you catch the thief.	Я допоможу вам спіймати злодія.
+Hmm... The way you look	Хм... Судячи з вигляду,
+seems like you would have 	тебе, мабуть, кривдили
+been bullied around in the past..	в минулому..
+Hmm, I guess	Хм, мабуть,
+we'll need	нам знадобиться
+your help	твоя допомога
+with this.	в цьому.
+Hmm, since you say that,	Хм, раз ти так кажеш,
+I can't trust you 100%, but	на 100% я тобі не довіряю, але
+I'll trust you as best as I can.	довірюся, наскільки зможу.
+Yes. I'll definitely	Так. Я неодмінно
+find the jerk who hit	знайду того негідника, що вдарив
+me over my head.	мене по голові.
+Before anything, I'll first listen to your	Перш за все вислухаю ваші
+observations on what may have happened.	спостереження про те, що могло статися.
+Sure, you got it.	Звісно, домовилися.
+I don't know about this...	Щодо цього не знаю...
+Alright, let's go for it.	Гаразд, беремося.
+Hmm... The stories you told me...	Хм... Історії, які ви розповіли...
+Now I've processed through them..	Тепер я їх обміркував..
+There are some points of interest	Є кілька цікавих моментів,
+that I am considering right now...	які я зараз розглядаю...
+First of all..	Перш за все..
+The likely suspect is...	Імовірний підозрюваний...
+A person with short, red hair.	Особа з коротким рудим волоссям.
+We aren't sure whether the	Ми не певні, чоловік це
+person is male or female, but	чи жінка, але
+has a familiar face...	обличчя знайоме...
+I thought the daughter discovered	Я думав, що мене першою знайшла
+me first but Rosa was already	донька, але Rosa тоді вже
+in the house by then.	була в домі.
+In other words... the person who	Інакше кажучи... першою мене
+discovered me first was Rosa	знайшла Rosa,
+and I was lying in front of	а я лежав перед
+The house was in much disarray	У домі був страшенний безлад
+The daughter told me that 	Донька сказала мені, 
+she saw Balumin passing	що бачила, як Balumin проходив
+by the house...	повз дім...
+He seemed to be preoccupied	Схоже, він був чимось
+with something...	заклопотаний...
+But why was I just passed	Але чому мене просто обминули,
+by when I was unconcious?	коли я був непритомний?
+Something's not right.	Щось тут не так.
+Dames came back from meeting with a friend..	Dames повернувся із зустрічі з другом..
+The friend is nice.	Друг добрий.
+He's a bit immature, but doesn't	Трохи незрілий, але, схоже,
+seem to be of a particular problem.	особливих проблем із ним немає.
+However, Dames actually	Однак Dames насправді
+suspects Rosa the most.	найбільше підозрює Rosa.
+Their marriage has been becoming	Їхній шлюб стає дедалі
+more difficult. She's been asking him for	складнішим. Вона просить у нього
+more things. Their relationship doesn't seem healthy.	дедалі більше. Їхні стосунки не здаються здоровими.
+what the husband bought for his wife..	те, що чоловік купив дружині..
+Recently, the wife asked him to 	Нещодавно дружина попросила
+buy her a necklace, but he refused.	купити їй кулон, але він відмовив.
+That's why he suspects her.	Тому він її й підозрює.
+Rosa was coming back from shopping.	Rosa поверталася з покупок.
+Since I was lying unconscious	Оскільки я лежав непритомний,
+and the house was a mess,	а в домі був безлад,
+she was afraid of me and left me 	вона мене злякалася, лишила мене
+there and stayed inside the house.	там і зосталася в домі.
+She said she doesn't suspect anyone.	Вона каже, що нікого не підозрює.
+She trusts her family entirely.	Вона цілком довіряє своїй родині.
+something that she	щось, що для неї
+really cared for.	дуже багато важило.
+There are no particularly expensive	У домі немає особливо дорогих
+items in the house and neither was the necklace.	речей, і кулон теж не був дорогим.
+It was just a meaningful item.	Це була просто пам'ятна річ.
+It is weird that it was stolen	Дивно, що його вкрали,
+when it didn't seem very expensive.	коли він не здавався надто дорогим.
+The analysis is enough for now and	Поки що аналізу досить, а
+the second thing I have to do is...	друге, що мені треба зробити...
+Field examination!	Огляд місця!
+The robber must have left	Злодій, мабуть, залишив
+some evidence!	якісь докази!
+Shall I start?	Почнімо?
+- Let's examine the messy	- Спершу оглянемо розкидані
+bookshelves first -	книжкові полиці -
+- Let's examine the damaged	- Спершу оглянемо пошкоджену
+book first -	книгу -
+container first -	скриньку -
+messed up table first -	розгромлений стіл -
+What should I do...	Що ж мені робити...
+Oh... What happened here?	О... Що тут сталося?
+I can't believe that the house was robbed...	Не можу повірити, що дім пограбували...
+I hope the robber	Сподіваюся, злодій
