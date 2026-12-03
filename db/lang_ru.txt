@@ -88857,3 +88857,303 @@ Cursed Jewels, and have been	Проклятые драгоценности, и я
 researching them. You came	их исследую. Ты пришёл
 to just the right person if you	как раз к тому, кто тебе нужен, если
 wanted to learn more about	хотел узнать больше о
+the emerald that you found.	изумруд, который ты нашёл.
+Ask About Cursed Jewel	Спросить о Проклятой драгоценности
+about a Cursed Jewel.	о Проклятой драгоценности.
+Let's see... Ah, did	Посмотрим... А, ты
+you come to ask about	пришёл спросить о
+the Diamond of Destruction?	Diamond of Destruction?
+No, it's the Unlucky Emerald.	Нет, об Unlucky Emerald.
+Ah, the Unlucky Emerald?	А, Unlucky Emerald?
+Yes, that was the most recent	Да, это последняя найденная
+Cursed Jewel to be discovered.	Проклятая драгоценность.
+Let's see, where did I put all	Посмотрим, куда же я положил все
+of my notes about that?	свои заметки о ней?
+Would you mind coming	Не мог бы ты прийти
+back later? I'm not sure	позже? Не уверен,
+where I misplaced my notes...	куда я дел свои заметки...
+Ah, let's see now.	А, посмотрим.
+There's a record here	Здесь есть запись
+entitled, ''The Story of the	под названием «История
+Cursed Jewel.'' According	Проклятой драгоценности». Согласно
+to this, no one knows where	ей, никто не знает, где
+these jewels were first found.	эти драгоценности впервые нашли.
+The first incident involving	Первый случай, связанный
+the jewel involved a Comodo	с драгоценностью, касался жителя
+resident that used the jewel	Comodo, который расплатился ею
+to pay a gambling debt. He	за карточный долг. Он
+committed suicide after he	покончил с собой, выплатив
+paid his debt, which is a pity.	долг, и это прискорбно.
+He didn't tell anyone	Он никому не сказал,
+where he found the jewel	где нашёл драгоценность,
+before he died, so we have	прежде чем умер, так что у нас
+no way of determining the	нет способа выяснить
+jewel's true origins.	истинное происхождение драгоценности.
+After it was sold, the	После продажи
+jewel came into a rich man's	драгоценность попала к богачу.
+possession. However, he lost	Однако он потерял
+his fortune and was completely	состояние и полностью
+ruined after obtaining it. Hence ^FFFFFF ^000000 the moniker, ''Unlucky Emerald.''	разорился, получив её. Отсюда ^FFFFFF ^000000 и прозвище «Unlucky Emerald».
+Then the emerald came into	Потом изумруд попал
+the hands of a noble lady	в руки знатной дамы,
+who mysteriously died at	которая загадочно умерла
+a young age. The emerald's	молодой. У изумруда
+had thousands of owners	были тысячи владельцев,
+who just... Died.	которые просто... умирали.
+What's disturbing is that	Тревожит то, что
+the emerald's curse seems	проклятие изумруда, похоже,
+to grow stronger with each	становится сильнее с каждой
+life it takes away. Um, and	отнятой жизнью. Э-э, а
+your jewel perfectly matches	твоя драгоценность идеально соответствует
+the descriptions, so, uh...	описаниям, так что, э-э...
+You are the new owner	Ты — новый владелец
+of the Unlucky Emerald.	Unlucky Emerald.
+No one will buy that from	Никто не купит его у
+you while it's still cursed.	тебя, пока он проклят.
+For the sake of your life,	Ради своей жизни
+you must break that curse.	ты должен снять это проклятие.
+Now, holy spells won't work	Святые заклинания на такое
+on this kind of curse. You'll	проклятие не действуют. Тебе
+need to talk to a shaman.	нужно поговорить с шаманом.
+I think he lives in... Alberta?	Кажется, он живёт в... Alberta?
+He can summon the dead	Он может вызывать мёртвых
+and act as a medium for you.	и быть для тебя медиумом.
+The idea is for you to talk	Идея в том, чтобы ты поговорил
+to the spirits killed by this	через того шамана с духами,
+emerald through that shaman.	которых убил этот изумруд.
+And I'm sure he'll be pretty	И уверен, он очень
+excited to see that you have	обрадуется, увидев, что у тебя
+the Unlucky Emerald with you.	есть Unlucky Emerald.
+Please find that shaman	Пожалуйста, найди того шамана
+in Alberta, and ask if he can	в Alberta и спроси, может ли он
+help you break the curse	помочь тебе снять проклятие
+on that Unlucky Emerald.	с того Unlucky Emerald.
+Wait, you're telling me	Постой, ты говоришь,
+that the emerald was cursed	что изумруд проклял
+by the vindictive spirit of	мстительный дух
+some warrior? Interesting...	какого-то воина? Интересно...
+I should record this in my	Нужно записать это в мои
+research notes. Thank you!	исследовательские заметки. Спасибо!
+Some jewels are said to	Говорят, некоторыми драгоценностями
+be possessed by ghosts	владеют призраки
+or evil spirits that will bring	или злые духи, что приносят
+misfortune to their owners,	несчастья владельцам,
+drive them to death or	доводят их до смерти или
+insanity, that sort of thing.	безумия, что-то такое.
+The spiritual realm is	Мир духов —
+the source of my sorcery.	источник моего колдовства.
+Do not understimate the	Не недооценивай
+power of the spirits!	силу духов!
+Oh? Heh heh!	О? Хе-хе!
+You're carrying	Ты несёшь
+something very	что-то очень
+valuable, aren't you?	ценное, да?
+You! Yes... I can sense	Ты! Да... Я чувствую
+them... The angry spirits of	их... Разгневанные духи
+your ancestors! You haven't	твоих предков! Ты не
+made any offerings to them,	приносил им никаких подношений,
+have you? You must appease	да? Ты должен их задобрить,
+them before they torment you!	пока они тебя не замучили!
+Quickly, now! It is	Быстрее! Крайне
+imperative that you give me	необходимо, чтобы ты немедленно дал мне
+500,000 zeny immediately	500,000 zeny,
+so that I can comfort their	чтобы я успокоил их
+souls before they wreck	души, прежде чем они разрушат
+havoc on your life!	твою жизнь!
+Actually, I have a Cursed Jewel.	На самом деле у меня Проклятая драгоценность.
+Jewel...? Oh, a Cursed	Драгоценность...? О, Проклятая
+Jewel! Hahaha! So that's	драгоценность! Ха-ха-ха! Так вот
+what that evil aura was!	что это была за злая аура!
+My mistake! Say, do you	Моя ошибка! Слушай, ты
+mind if I take a look at it?	не против, если я на неё взгляну?
+So this bauble's the	Так эта безделушка —
+Unlucky Emerald? Yes,	Unlucky Emerald? Да,
+it's definitely cursed.	он точно проклят.
+If you don't break the	Если скоро не снять
+curse soon, it'll consume	проклятие, оно поглотит
+your soul. Not a good thing.	твою душу. Не очень хорошо.
+I need to perform	Мне нужно провести
+a ritual to break the	ритуал, чтобы снять
+curse. I'll charge you	проклятие. Я возьму с тебя
+200,000 zeny for the service.	200,000 zeny за услугу.
+It's expensive, but I'm saving	Дорого, но я спасаю
+your life and risking mine.	твою жизнь и рискую своей.
+Hm? Did you forget to	Хм? Ты забыл
+bring the jewel? Hurry,	принести драгоценность? Быстрее,
+You need to break that	Нужно снять это
+curse before the jewel	проклятие, прежде чем драгоценность
+can devour your soul!	пожрёт твою душу!
+Did you bring the money?	Ты принёс деньги?
+We must appease the spirits	Мы должны задобрить духов,
+possessing the soul, and to	что владеют душой, а для
+do that, I will need to perform	этого мне нужно провести
+a ritual that will be taxing	ритуал, который истощит
+on my body and spirit.	моё тело и дух.
+Good, good. I see that	Хорошо, хорошо. Вижу,
+you've brought the money.	ты принёс деньги.
+I can now begin the ritual.	Теперь я могу начать ритуал.
+If all goes well, you'll be	Если всё пойдёт хорошо, ты
+free of your curse, and I can	избавишься от проклятия, а я смогу
+buy some Prontera real estate.	купить немного недвижимости в Prontera.
+Please come back soon	Пожалуйста, приходи вскоре,
+after I've completed the	как только я закончу
+preparations for the ritual.	подготовку к ритуалу.
+You... You don't have	У тебя... У тебя нет
+200,000 zeny? I'm sorry,	200,000 zeny? Извини,
+but I cannot perform the	но я не могу провести
+ritual for free, even if	ритуал бесплатно, даже если
+your soul is at stake.	на кону твоя душа.
+Hmm... You know the	Хм... Знаешь те
+money you gave me?	деньги, что ты мне дал?
+Apparently, it wasn't	Похоже, их
+enough. One of the spirits	не хватило. Один из духов
+was about to enter me, but...	уже собирался войти в меня, но...
+It left in disgust after	Он ушёл с отвращением,
+it learned that I was trying	узнав, что я пытаюсь
+to break the curse for only	снять проклятие всего за
+200,000 zeny. I think...	200,000 zeny. Думаю...
+I think I need 100,000 zeny	Думаю, мне нужно ещё 100,000 zeny,
+more for this to be effective.	чтобы это подействовало.
+Good, you've returned!	Хорошо, ты вернулся!
+Did you bring the 100,000	Ты принёс 100,000
+zeny like I asked? It's a small	zeny, как я просил? Это малая
+price considering that I'm	цена, ведь я
+saving your very soul.	спасаю саму твою душу.
+Ah, perfect!	А, отлично!
+Hopefully, the	Надеюсь,
+spirits will be more	на этот раз духи будут
+cooperative this time.	сговорчивее.
+Yes, the vindictive	Да, мстительный
+spirit in this jewel	дух в этой драгоценности
+will be most impressed	будет крайне впечатлён
+by your sincere efforts.	твоими искренними усилиями.
+You didn't? Do you know	Нет? Знаешь,
+what it's like to have	каково это, когда
+your soul consumed? Let	твою душу поглощают? Скажу
+me tell you, it's a lot	тебе, это куда
+more painful than parting	мучительнее, чем расстаться
+with a paltry 100,000 zeny!	с какими-то жалкими 100,000 zeny!
+At long last, the	Наконец
+spirits and I are one.	мы с духами едины.
+The ritual may now begin.	Теперь можно начинать ритуал.
+Ohhhhhhhhhhhmmmmm... 	О-о-о-о-о-м-м-м-м-м...
+Hhhkkk... Arrrgh...!	Х-х-х... А-а-ар-р...!
+Th-this emerald!	Э-этот изумруд!
+So many lives! Money	Столько жизней! Одними лишь
+alone won't break this	деньгами это проклятие
+curse! It's time to get	не снять! Пора взяться
+serious and suppress	всерьёз и подавить
+this jewel's power!	силу этой драгоценности!
+Remember the items	Запомни предметы,
+I tell you to bring, and	которые я скажу принести, и
+come back with them	возвращайся с ними
+as quickly as you can!	как можно скорее!
+Both of our lives are in	Пока ты этого не сделаешь,
+danger until you do!	наши жизни в опасности!
+^FF00001 Wind of Verdure^000000.	^FF00001 Wind of Verdure^000000.
+Hurry! Although the spirits	Быстрее! Хоть духи
+are eternal, they don't like	и вечны, они не любят
+to be kept waiting! Don't	ждать! Не
+question this great irony,	сомневайся в этой великой иронии,
+and get those items now!	а неси эти предметы немедленно!
+You brought the items?!	Ты принёс предметы?!
+Quickly! Place them in	Быстрее! Положи их
+my hands! We can't afford	мне в руки! Мы не можем
+to waste any more time!	терять ни минуты!
+Thank goodness.	Слава Богу.
+Now... Let me begin...	Теперь... Дай начать...
+Uhhkk... Argh! Wait!	У-у-х... Ар-р! Постой!
+I... I see someone...	Я... Я вижу кого-то...
+Covered in blood? Yes...	Весь в крови? Да...
+He's staring at something.	Он на что-то смотрит.
+There's a sword behind it.	Позади меч.
+He's... He's just been in	Он... Он только что
+a fight? I can smell...	дрался? Я чувствую...
+His bloodlust. I can't tell	Его жажду крови. Не могу сказать,
+if he cursed the jewel of	проклял ли он драгоценность,
+if he's another victim...	или он ещё одна жертва...
+Damn it! It's not clear	Чёрт! Мне это
+to me! We need to figure	не ясно! Нужно выяснить,
+out if what I'm seeing is	является ли то, что я вижу,
+the root of the curse...	корнем проклятия...
+What can we do to--Right!	Что можно сделать, чтобы--Точно!
+I'm not sure how helpful	Не уверен, насколько он
+he'll be, but there is an	поможет, но есть
+archaeologist in Juno that	археолог в Juno, который
+might know more about this	может знать больше об этой
+specific jewel. Hopefully,	конкретной драгоценности. Надеюсь,
+he will have the answer.	у него будет ответ.
+For now, the jewel's	Пока что проклятие
+curse is beyond my power.	драгоценности мне не под силу.
+However, if you can determine	Однако если ты выяснишь
+the source of the curse, then	источник проклятия, тогда
+I will be able to help you.	я смогу тебе помочь.
+You... Forgot?!	Ты... Забыл?!
+Your body and soul are in	Твоё тело и душа в
+jeopardy and you forgot?!	опасности, а ты забыл?!
+^FF00001 Wind of Verdure^000000!	^FF00001 Wind of Verdure^000000!
+That antique appraiser...	Тот оценщик антиквариата...
+He wouldn't know anything	Больше ничего он
+more about the jewel, but	о драгоценности не знает, но
+that archaeologist in Juno	тот археолог в Juno,
+will hopefully have some	надеюсь, будет иметь
+new information we can use.	новую полезную информацию.
+So did you learn	Так ты узнал
+anything new about	что-нибудь новое о
+Well, he said that there	Ну, он сказал, что
+is no curse on the jewel.	на драгоценности нет проклятия.
+What? How dare he refute	Что? Как он смеет опровергать
+what I just told you?!	то, что я тебе только что сказал?!
+Is he calling me a liar?	Он что, называет меня лжецом?
+There was a vindictive	В том самом изумруде
+warrior's soul inside	была душа мстительного
+that very emerald!	воина!
+Then again, there's no	Впрочем, нет
+point fighting someone	смысла спорить с тем,
+that doesn't believe in	кто не верит в
+the spirit realm. However,	мир духов. Однако
+I wasn't lying. My honor	я не лгал. На кону моя
+as a shaman is at stake!	честь шамана!
+In fact, I'll prove it to you	На самом деле я докажу тебе это,
+by reading the message	прочитав послание
+inside this emerald. Bring	в этом изумруде. Принеси
+me the jewel, and I'll summon	мне драгоценность, и я вызову
+the warrior spirit inside it.	дух воина, что в ней.
+Just let me rest a bit first.	Только дай сначала немного отдохнуть.
+Alright. By my pride	Ладно. Ради своей гордости
+as a shaman, I'll provide	шамана я окажу
+this service to you free	тебе эту услугу бесплатно!
+of charge! Can't have	Нельзя, чтобы
+anyone thinking I'm	кто-то думал, что я
+some kind of quack...	какой-то шарлатан...
+Huh. Well, what do you	Хм. Ну, кто бы
+know? There is no curse.	мог подумать? Проклятия нет.
+However, it's not true that	Однако неправда, что
+only Comodo's prodigal son	из-за этой драгоценности погиб лишь
+was killed over this jewel.	блудный сын из Comodo.
+There are many more...	Их гораздо больше...
+Hmpf! That arrogant	Пф! Этот высокомерный
+archaeologist! He doesn't	археолог! Он сам не
+know what he's talking about!	знает, о чём говорит!
+emerald with you?	изумруд с собой?
+I hope you didn't	Надеюсь, ты его
+lose it somewhere.	нигде не потерял.
+Don't forget to bring	Не забудь принести
+that emerald with you!	тот изумруд с собой!
+What did I tell you?	Что я тебе говорил?
+That jewel brings very	Эта драгоценность приносит очень
+bad fortune. Though, I'm	большое несчастье. Хотя я
+not sure why the warrior	не уверен, почему дух воина
+spirit inside wouldn't talk	в ней не захотел говорить
+to me. What's with that?	со мной. Что с ним такое?
+since I've done these	с тех пор как я проводил такие
+rituals. I feel thoroughly	ритуалы. Я чувствую, что совсем
+drained of my spiritual energy.	истощил свою духовную энергию.
+There's so much to do!	Столько работы!
+How am I going to handle	Как я справлюсь со
+all of this research? Don't	всеми этими исследованиями? Не
+panic, don't panic, just	паникуй, не паникуй, просто
+one thing at a time!	по очереди!
+Oh, I've heard about you	О, я слышал о тебе
+from that antique appraiser	от того оценщика антиквариата
+in Comodo... You're the one	в Comodo... Это ты
