@@ -84957,3 +84957,303 @@ and learning new things.	и познавая новое.
 -^ff0000 anything 500 weight or more into^000000-	-^ff0000 ничего весом 500 и больше,^000000-
 -^ff0000 your invenory and^000000-	-^ff0000 и возвращайся^000000-
 -^ff0000 return to me.^000000-	-^ff0000 ко мне.^000000-
+I'll teach you all I know for:	Я научу тебя всему, что знаю, за:
+Work hard, because world	Работай усердно, потому что мир
+is not to be underestimated.	нельзя недооценивать.
+Trying and pushing to your	Пробовать и испытывать свои
+limits is never a bad thing.	пределы — никогда не плохо.
+Back when I was your age,	Когда я был в твоём возрасте,
+I dived and threw myself	я бросался и кидался
+in face of danger.	навстречу опасности.
+Then use it well.	Тогда пользуйся на здоровье.
+[Soarer]	[Парящий]
+^5533FF 3 Glass Beads,	^5533FF 3 Glass Beads,
+ 1 One Carat Diamond,	 1 One Carat Diamond,
+ 5 Shells,^000000	 5 Shells,^000000
+ and ^5533FF1 Solid shell^000000.	 and ^5533FF1 Solid shell^000000.
+~ several hours later ~	~ несколько часов спустя ~
+- ^3355FF7 Pearls,	- ^3355FF7 Pearls,
+- 1 Banana juice,	- 1 Banana juice,
+- 50 Mushroom spores^000000.	- 50 Mushroom spores^000000.
+[Charlon]	[Шарлон]
+^3355FF50 Trunks,	^3355FF50 Trunks,
+20 Animal Skin,	20 Animal Skin,
+10 Iron^000000.	10 Iron^000000.
+Things you must do,	То, что должен делать,
+things you are responsible of,	то, за что отвечаешь,
+consider them carefully!	обдумай тщательно!
+Fighting is not everything,	Битва — это ещё не всё,
+Hoorawr!!!!!	Ур-р-ра!!!!
+Done! Now your body	Готово! Теперь твоё тело
+will automatically use it.	автоматически будет этим пользоваться.
+Since your body remembers it,	Поскольку твоё тело это помнит,
+you can't teach it to	ты не можешь научить этому
+anyone... but it's important	никого... но важно,
+that you yourself can, I guess.	что можешь ты сам, наверное.
+Then farewell. SHould you	Тогда прощай. Если
+find a way to convince that idiot	найдёшь способ убедить того дурака,
+while travelling, feel free to	пока странствуешь, не стесняйся
+return and tell me.	вернуться и рассказать мне.
+Ridding the path of annoying,	Очищение пути от надоедливых,
+horrific plants can be seen	ужасных растений можно считать
+to prove that you are sacrificing	доказательством того, что ты жертвуешь
+yourself to make other	собой, чтобы другим
+travelers' path smooth and even.	путникам было ровно и гладко.
+Well, I guess that's it!	Что ж, полагаю, это всё!
+In other words, I want you	Иными словами, я хочу, чтобы ты
+to bring ^FF0000twenty 20 Stems^000000 and	принёс мне ^FF0000двадцать 20 Stem^000000 и
+^FF0000three 3 Shoots^000000 to me	^FF0000три 3 Shoot^000000,
+and you're good.	и всё будет хорошо.
+^5555FF200 Empty Bottles^000000,	^5555FF200 Empty Bottles^000000,
+^5555FF1 Padded Armour^000000,	^5555FF1 Padded Armour^000000,
+and ^5555FF1 Moth Wings^000000.	and ^5555FF1 Moth Wings^000000.
+In order to learn this skill you will need to bring me the following items:	Чтобы выучить этот навык, тебе нужно принести такие предметы:
+^5555FF35 Powder of Butterfly,	^5555FF35 Powder of Butterfly,
+10 Horrendous Mouth,	10 Horrendous Mouth,
+10 Decayed Nail^000000,	10 Decayed Nail^000000,
+and ^5555FF10 Honeys^000000!	and ^5555FF10 Honeys^000000!
+You can find the Leather Bag of Infinity by talking to a merchant by the name of ^5533FFRuRumuni^000000.	Leather Bag of Infinity можно найти, поговорив с торговцем по имени ^5533FFРуРумуни^000000.
+He can be found in the ^009500West end of Payon^000000.	Его можно найти в ^009500западном конце Payon^000000.
+The more experienced and better skilled members of our guild are quite handy.	Более опытные и умелые члены нашей гильдии очень сноровисты.
+They can turn something as common as a rock on the ground into a very effective weapon.	Они могут превратить даже обычный камень с земли в очень действенное оружие.
+They can throw it so powerfully that sometimes an enemy will become stunned by it.	Они бросают его так сильно, что враг иногда оглушается.
+But you don't seem to	Но, похоже, у тебя
+have enough zeny. Oh well,	не хватает zeny. Ну что ж,
+just come back again later~	просто приходи позже~
+Please come back later...	Пожалуйста, приходите позже...
+Very well. Please come	Очень хорошо. Пожалуйста,
+and visit us again here	навестите нас снова здесь,
+in Thanatos Tower.	в Башне Thanatos.
+how may I help you today?	чем могу помочь сегодня?
+here in Thanatos Tower.	здесь, в Башне Thanatos.
+Maybe next time	Может, в следующий раз
+Don't Sign	Не подписывать
+more information about	больше информации о
+Ah, hello~	А, привет~
+Enter the 3rd Floor	Войти на 3-й этаж
+Gate Information	Информация о воротах
+^3355FFYou decide to leave	^3355FFТы решаешь не трогать
+the machine alone.^000000	машину.^000000
+Correct number	Правильное число
+^3355FFYou are inexplicably drawn	^3355FFТебя непостижимо тянет
+to this mechanical device.	к этому механическому устройству.
+Aside from the green screen	Кроме зелёного экрана
+in the middle, there are no	посередине, на нём нет
+buttons and switches.^000000	ни кнопок, ни переключателей.^000000
+but nothing happened.	но ничего не произошло.
+What is this card?	Что это за карта?
+Hmmm, I think it is the Poring Card!	Хм, думаю, это Poring Card!
+Hmmm, I think it is the Angeling Card!	Хм, думаю, это Angeling Card!
+Hmmm, I think it is the Ghostring Card!	Хм, думаю, это Ghostring Card!
+You are better than I thought.	Ты лучше, чем я думал.
+I was not thinking correctly! Let's do it again!	Я ошибся! Сыграем ещё раз!
+Huhu, ok. Let's do it again?	Ху-ху, ладно. Сыграем ещё раз?
+Ah, it was fun. It has been a long time since I've been able to play a game like that.	А, было весело. Давно я так не играл.
+As promised, I will be quiet now. Thank you for playing with me.	Как и обещал, теперь я буду сидеть тихо. Спасибо, что поиграл со мной.
+Oh and by the way, I have a present for you!	О, кстати, у меня для тебя подарок!
+You said you like milk. Here, take this.	Ты говорил, что любишь молоко. Вот, возьми.
+You said you like milk. Here, take.. Eh?	Ты говорил, что любишь молоко. Вот, возь.. Э?
+W, where is this? Wait here. I will bring it soon!!	Г-где же оно? Жди здесь. Я сейчас принесу!!
+Ah, wow!! Can I have this?	А, ого!! Можно мне это?
+A broom from Payon is best!	Метла из Payon — лучшая!
+I want to buy a broom.	Я хочу купить метлу.
+Oh, you are a guest. Yes, you need a broom?	О, гость. Да, тебе нужна метла?
+But, I have no broom. Ghosts stole all my newly made brooms. I was pleased because they were nice even for ghosts. But...	Но у меня нет мётел. Призраки украли все мои новые мётлы. Я радовалась, потому что они понравились даже призракам. Но...
+There are ghosts inside the dungeon of Payon. There is a tree there where the ghosts is hiding.	В подземелье Payon есть призраки. Там есть дерево, где прячутся призраки.
+Ah, you have taken them back. You are a great adventurer.	А, ты их вернул. Ты отличный искатель приключений.
+You can have that broom. I believe it is its destiny.	Можешь взять ту метлу. Верю, что это её судьба.
+Errr, a human? What are you doing here? Do you want to play with me?	Э-э, человек? Что ты здесь делаешь? Хочешь поиграть со мной?
+Return the broom.	Верни метлу.
+Kuhuhuhu, if you want it, you must give me the correct answers to my questions!	Ку-ху-ху-ху, если хочешь её, должен правильно ответить на мои вопросы!
+Ok, ask me!	Ладно, спрашивай!
+No, just give it to me!	Нет, просто отдай!
+What!? You are rude to ask for what you want by doing nothing!	Что!? Невежливо просить, чего хочешь, ничего не делая!
+Get away! You must be punished!	Прочь! Тебя нужно наказать!
+Kuhuhu, you a cool kid?!	Ку-ху-ху, ты крутой малый?!
+I like a person confident as talented. Let's begin the test!	Мне нравятся уверенные люди, как и талантливые. Начнём испытание!
+Eh.. Let's see. This will be a good start! Let's get started if you are ready!	Э.. Посмотрим. Это будет хорошее начало! Начнём, если готов!
+First question. Listen to me carefully and answer the question!	Первый вопрос. Внимательно слушай и отвечай!
+Kafra sisters had a race. Listen to what they say and guess their ranking in the race. Understand?	Сёстры Kafra устроили забег. Послушай, что они говорят, и угадай, кто на каком месте. Понял?
+Ok, then, listen to them.	Ладно, тогда слушай их.
+I am not good at running but Jasmine won over me and I won over Blossom.	Я плохо бегаю, но Jasmine меня обогнала, а я обогнала Blossom.
+I think that the smaller you are, the less the air disturbs you. Curly Sue was so fast that I couldn't follow her.	Думаю, чем меньше ты, тем меньше мешает воздух. Curly Sue была такой быстрой, что я не успевала за ней.
+I won over Pavianne, but not Curly Sue. Huhu.	Я обогнала Pavianne, но не Curly Sue. Ху-ху.
+Wohuhu, it was difficult to race with the fast runners. Anyway, I am pleased to win over Roxie!	Во-ху-ху, трудно было бежать с такими быстрыми. Как бы то ни было, я рада, что обогнала Roxie!
+...I wasn't the last one even though Roxie won over me...	...Я не была последней, хоть Roxie меня и обогнала...
+Ok then, who was the first?!	Ладно, кто был первым?! (введи имя по-английски)
+Who was the second?	Кто был вторым?
+Who was the third?	Кто был третьим?
+And then who was the forth?	А кто тогда был четвёртым?
+And who was the last?!	А кто был последним?!
+Ho, you are good!	О, а ты молодец!
+Ah, you are wrong, wrong!	А, неправильно, неправильно!
+Do you really think that you can take the brooms back?	Ты правда думаешь, что сможешь вернуть мётлы?
+I was not thinking correctly! I will try it again!	Я ошибся! Попробую ещё раз!
+Kuhuhu, ok. Let's do it again. Try your best.	Ку-ху-ху, ладно. Попробуем ещё раз. Постарайся.
+Ok, let's see if you are good next time.	Ладно, посмотрим, справишься ли в следующий раз.
+Gear yourself up!	Соберись с духом!
+The second question. Listen carefully and answer!	Второй вопрос. Внимательно слушай и отвечай!
+Eh? I didn't...	Э? Я не...
+Shut up! Listen to me!	Замолчи! Слушай меня!
+While Aragam, Antonio, Hermanthorn, and Holgren, 4 blacksmiths, upgraded the 'Hat of the Sun God' in turn, it was broken!	Пока Aragam, Antonio, Hermanthorn и Holgren, 4 кузнеца, по очереди улучшали «Hat of the Sun God», он сломался!
+The stauts of 'Hat of the Sun God' was +7. Here, you guess who broke it!	«Hat of the Sun God» был +7. А теперь угадай, кто его сломал!
+[Aragam]	[Aragam]
+I heard that Holgren upraded it up to +7. It was overpace.	Я слышал, что Holgren улучшил его до +7. Это было слишком.
+[Antonio]	[Antonio]
+...We upgraded it twice for each...	...Мы улучшали его по два раза каждый...
+[Hermanthorn]	[Hermanthorn]
+Hogren worked after me.	Holgren работал после меня.
+[Holgren]	[Holgren]
+I did it after Aragam!	Я работал после Aragam!
+Have you heard all of them? Who broke the 'Hat of the Sun God'?!	Ты всех выслушал? Кто сломал «Hat of the Sun God»?! (введи имя по-английски)
+You are wrong, wrong!	Неправильно, неправильно!
+Look at this. In this way, it will take you a million years to take them back!	Глянь. Так ты будешь возвращать их миллион лет!
+I was not thinking correctly!!!	Я ошибся!!!
+Again, again!	Ещё, ещё!
+Kuhuhu, Ok then. You should do better next time!	Ку-ху-ху, ладно. В следующий раз постарайся лучше!
+Good! Well done. The last one is to cast a dice with me! If you win over me, I will give you what you want!	Хорошо! Молодец. Последнее — бросить со мной кубик! Если победишь, я дам тебе, чего хочешь!
+Gear yourself up and come to me again!	Соберись с духом и приходи снова!
+Kuhuhu, you did good until now. If you win over me, I will give the brooms as promisied.	Ку-ху-ху, до сих пор ты хорошо справлялся. Если победишь меня, отдам мётлы, как обещал.
+The game is simple. Your number must be more than mine.	Игра простая. Твоё число должно быть больше моего.
+Cast 3 times if you win once, I will give you what you want.	Бросаем 3 раза: если выиграешь хоть раз, дам тебе, чего хочешь.
+Ok! I will do it!	Ладно! Сделаю это!
+I cast first.	Я бросаю первым.
+- Ghost Tree casts a dice. The dice falls down, rotates and stops there-	- Дерево-призрак бросает кубик. Кубик падает, крутится и останавливается-
+I've got ^0000ffNumber 1^000000.	Мне выпало ^0000ffчисло 1^000000.
+I've got ^0000ffNumber 2^000000.	Мне выпало ^0000ffчисло 2^000000.
+I've got ^0000ffNumber 3^000000.	Мне выпало ^0000ffчисло 3^000000.
+I've got ^0000ffNumber 4^000000.	Мне выпало ^0000ffчисло 4^000000.
+I've got ^0000ffNumber 5^000000.	Мне выпало ^0000ffчисло 5^000000.
+I've got ^0000ffNumber 6^000000.	Мне выпало ^0000ffчисло 6^000000.
+Ok, it is my turn?	Ладно, моя очередь?
+-You cast a dice. The dice falls down, rotates and stops there-	-Ты бросаешь кубик. Кубик падает, крутится и останавливается-
+Let's see... Wow, I got it! I've got ^0000ffNumber 1^000000!	Посмотрим... Ого, получилось! Мне выпало ^0000ffчисло 1^000000!
+Let's see................... It is ^0000ff 1 ^000000...	Посмотрим................... Это ^0000ff 1 ^000000...
+Let's see... Wow, I got it! I've got ^0000ffNumber 2^000000!	Посмотрим... Ого, получилось! Мне выпало ^0000ffчисло 2^000000!
+Let's see................... It is ^0000ff 2 ^000000...	Посмотрим................... Это ^0000ff 2 ^000000...
+Let's see... Wow, I got it! I've got ^0000ffNumber 3^000000!	Посмотрим... Ого, получилось! Мне выпало ^0000ffчисло 3^000000!
+Let's see................... It is ^0000ff 3 ^000000...	Посмотрим................... Это ^0000ff 3 ^000000...
+Let's see... Wow, I got it! I've got ^0000ffNumber 4^000000!	Посмотрим... Ого, получилось! Мне выпало ^0000ffчисло 4^000000!
+Let's see................... It is ^0000ff 4 ^000000...	Посмотрим................... Это ^0000ff 4 ^000000...
+Let's see... Wow, I got it! I've got ^0000ffNumber 5^000000!	Посмотрим... Ого, получилось! Мне выпало ^0000ffчисло 5^000000!
+Let's see................... It is ^0000ff 5 ^000000...	Посмотрим................... Это ^0000ff 5 ^000000...
+Let's see... Wow, I got it! I've got ^0000ffNumber 6^000000!	Посмотрим... Ого, получилось! Мне выпало ^0000ffчисло 6^000000!
+Let's see................... It is ^0000ff 6 ^000000...	Посмотрим................... Это ^0000ff 6 ^000000...
+You seem lucky...	Кажется, тебе везёт...
+Ah. I lost, but it was fun.	А. Я проиграл, но было весело.
+For the fun play, I will give the broom to you as promised.	За весёлую игру я отдам тебе метлу, как обещал.
+I can say that you are fun. If possible, play with me again. And take them.	Могу сказать, что с тобой весело. Если можно, поиграй со мной ещё. И бери их.
+- ^0000ff You receive the best broom from Payon !!^000000 - 	- ^0000ff Ты получаешь лучшую метлу из Payon !!^000000 -
+Kuhuhu, nobody is worse than you. Remember that you have to win over me to get what you want	Ку-ху-ху, хуже тебя нет. Помни, что должен победить меня, чтобы получить, чего хочешь
+I was not what I am! Let's do it again!	Я был не в себе! Сыграем ещё раз!
+Ok, let's play again. If prepared, try again?	Ладно, сыграем снова. Если готов, попробуешь ещё раз?
+Kuhuhu, I can say that you are fun. If possible, play with me again.	Ку-ху-ху, могу сказать, что с тобой весело. Если можно, поиграй со мной ещё.
+^6B8E23Priest Bamph^000000 is expecting	^6B8E23Священник Бамф^000000 ждёт
+your arrival at ^6B8E23Prontera	тебя в ^6B8E23церкви
+Church^000000. Please visit him	Prontera^000000. Пожалуйста, навести его
+Damn it, I lost again!	Чёрт, опять проиграл!
+This game is rigged!	Эта игра подстроена!
+No matter what I try,	Что бы я ни пробовал,
+I can never seem to win!	никак не могу выиграть!
+But Comodo Hold 'Em	Но Comodo Hold 'Em
+is so... It's so addicting!	такая... Она так затягивает!
+Argh, I lost at this game	Ар-р, я проиграл в этой игре
+completely lost track!	совсем сбился со счёта!
+I've got to win sometime...	Когда-нибудь же я должен выиграть...
+Oh! Uh... Hmm...	О! Э... Хм...
+^6B8E23Priest Bamph^000000 sent me.	Меня послал ^6B8E23священник Бамф^000000.
+Oh, I see. I apologize	О, понятно. Извини,
+if my screaming and yelling	если мои крики и шум
+made you a bit uncomfortable.	тебя немного смутили.
+I'm just here to kill some	Я здесь просто убиваю
+time... I now see firsthand	время... Теперь я своими глазами вижу,
+that gambling is truly evil!	что азартные игры — настоящее зло!
+Er, would you come	Э, не подойдёшь ли
+over this way? I don't	сюда? Не хочу,
+want anyone else to	чтобы кто-то ещё
+overhear us talking.	нас подслушал.
+What?! I lost again?	Что?! Опять проиграл?
+How does... How does	Как... Как вообще
+this game even work?!	работает эта игра?!
+This isn't good at all.	Это совсем плохо.
+Good, no one should be	Хорошо, отсюда нас никто
+able to hear us from here.	не должен услышать.
+After I sent a message to	После того как я отправил сообщение в
+the place, I found some	то место, я нашёл
+new information that should	новую информацию, которая должна
+really help my investigation.	очень помочь моему расследованию.
+I learned that two details	Я узнал две подробности
+about the night when that	о той ночи, когда исчез тот
+high ranking man vanished.	высокопоставленный мужчина.
+Firstly, he left the guards for	Во-первых, он на минуту оставил стражу,
+a bit to meet a woman. It's	чтобы встретиться с женщиной. Всегда
+always a woman, isn't it?	женщина, разве нет?
+Secondly, after he left to	Во-вторых, после того как он ушёл
+meet that woman, some other	к той женщине, пришли какие-то
+people came in, and then they	другие люди, а потом они
+carried some really large	вынесли какой-то очень большой
+baggage with them when	груз, когда
+they left to the west.	ушли на запад.
+Those bags were so big,	Те мешки были такие большие,
+it's suspicious. It seems	что это подозрительно. Похоже,
+like some organization has	какая-то организация
+kidnapped him, and wants to	его похитила и хочет
+bring him west for some reason.	зачем-то увезти на запад.
+Why to the west?	Почему на запад?
+This is just a guess, but	Это лишь догадка, но
+I think whoever kidnapped	думаю, те, кто его похитил,
+him are from ^2F4F2FArunafeltz^000000.	из ^2F4F2FArunafeltz^000000.
+I'm prohibited from entering	Мне запрещён въезд в
+Arunafeltz so I wasn't able	Arunafeltz, так что я не смог
+to investigate any further.	расследовать дальше.
+I gambled away	Я проиграл
+this much money?	столько денег?
+How am I gonna pay	Как я теперь верну
+off all of this debt?!	весь этот долг?!
+Rachel's Palate, one	«Вкус Rachel», один
+of Rachel's finest and	из лучших и
+most exquisite restraunts.	изысканнейших ресторанов Rachel.
+to order? Or... If I'm	заказать? Или... Если я
+not mistaken, you're	не ошибаюсь, ты
+here for something else?	здесь по другой причине?
+I'd like to order.	Я хотел бы заказать.
+Yes, I've come for another reason.	Да, я пришёл по другой причине.
+Did you come alone?	Ты пришёл один?
+Right this way.	Сюда, пожалуйста.
+Hm, okay. Well, whatever	Хм, ладно. Что ж, как бы то ни было,
+it is, I hope you enjoy your	надеюсь, тебе понравится
+stay at Rachel's Palate.	во «Вкусе Rachel».
+The food in this	Еда в этом
+restaurant is the	ресторане —
+best in Rachel--no,	лучшая в Rachel — нет,
+it is the best in all	лучшая во всём
+of Arunafeltz!	Arunafeltz!
+[Normal-Looking Man]	[Обычный на вид мужчина]
+Mmm-Mmm!	М-м-м!
+I love the food in	Я обожаю еду в
+this restaurant!	этом ресторане!
+They don't serve	Нигде больше не подают
+anything this this	ничего такого
+good anywhere else!	вкусного!
+[Common-Looking Man]	[Самый обычный мужчина]
+The food here isn't bad,	Еда здесь неплохая,
+but my favorite restaurants	но мои любимые рестораны
+are over in Hugel. The food	в Hugel. Там еда
+over there is definitely best.	точно лучшая.
+Each dish has its own	У каждого блюда свой
+unique taste that you must	неповторимый вкус, которым нужно
+learn to relish. Of course,	научиться наслаждаться. Конечно,
+unhealthy junk food is the	вредный фастфуд —
+exception to this rule.	исключение из этого правила.
+What would you like to order?	Что желаете заказать?
+Our special today is Fried	Наше сегодняшнее блюдо — жареная
+Veins Stripe Stickleback	полосатая колюшка из Veins,
+since we received some	потому что мы получили
+high quality fish from Veins	высококачественную рыбу из Veins
+just this morning.	как раз сегодня утром.
+...Yes, that sounds good.	...Да, звучит хорошо.
+Excellent choice.	Отличный выбор.
+Just to let you know,	К сведению:
+that dish is ^9932CD3,000 zeny^000000.	это блюдо стоит ^9932CD3,000 zeny^000000.
+I'll be right back.	Сейчас вернусь.
+^3355FFThe waiter took your	^3355FFОфициант взял твой
