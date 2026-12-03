@@ -48071,3 +48071,1203 @@ I can't imagine what happened here, but I don't see Terra's marks anymore...	Не 
 and this cave looks unsafe... I'd better go back to Arc for now.	а ця печера здається небезпечною... Краще поки повернутися до Арка.
 Could it be... Terra was fighting this Giant?	Невже... Терра билася з цим Велетнем?
 Anyways... How do I get out of here?	Хай там як... Як мені звідси вибратися?
+That hole I came in is too slippery to climb back out...	Діра, крізь яку я ввійшов, надто слизька, щоб вилізти назад...
+Light is coming in from the ceiling above... Maybe I should just climb a stem around here...	Згори зі стелі падає світло... Може, просто вилізти по якомусь стеблу тут...
+I'm done with this place.	З мене досить цього місця.
+I should go back to Arc...	Треба повертатися до Арка...
+Let's find an exit.	Пошукаймо вихід.
+I came back here, but there's no trace of Terra...	Я повернувся сюди, але сліду Терри немає...
+There's only one thing different from the last time..Small particles of an ore are sprinkled around the Sapha's dead body.	Відмінність від минулого разу лише одна... Навколо мертвого тіла Сафа розсипані дрібні частинки руди.
+So...Terra was here.....	Отже...Терра була тут.....
+Powdered Bradium...	Порошок Bradium...
+What was she trying to do with this Sapha?	Що вона намагалася зробити з цим Сафа?
+I can't just go back to Arc without anything... he'd be so disappointed...	Не можу ж я повернутися до Арка ні з чим... він так засмутиться...
+Hmm, Should I go to the Sapha's village?	Гм, може, піти до села Сафа?
+I can't find any traces of Terra anymore.	Слідів Терри більше не знайти.
+One thing that bugs me is...These particles of an ore.	Мене турбує одне...Ці частинки руди.
+I should go back to Arc and ask about it, or go to Sapha's Village and investigate some more.	Треба повернутися до Арка й спитати про це або піти до села Сафа й ще порозвідувати.
+A giant from the race called Sapha is petrified here.	Тут скам'янів велетень із раси Сафа.
+It looks like it's dead...	Схоже, він мертвий...
+I need to bring back some evidence of this giant in the cave.	Треба принести якийсь доказ про цього велетня з печери.
+What should I bring with me?	Що взяти із собою?
+Hair	Волосся
+Pants	Штани
+Fragment of Bradium	Уламок Bradium
+It won't come off. It's as if it is a tree rooted on a rock.	Не відривається. Наче дерево, що вкорінилося в скелю.
+You carefully strip a worn muffler off of the Sapha's neck.	Ти обережно знімаєш зношений шарф із шиї Сафа.
+We will see if this muffler belongs to Ogen or not.	Побачимо, чи цей шарф належить Оґену.
+And...what else should I take?	І...що ще взяти?
+... I don't want to take off a dead MAN's pants...	... Не хочу знімати штани з мертвого ЧОЛОВІКА...
+You pick up a fragment of Bradium scattered on the ground.	Ти підбираєш уламок Bradium, що валяється на землі.
+This should be enough.	Цього має вистачити.
+This will prove Terra's effort...	Це доведе зусилля Терри...
+And what else?	А що ще?
+We will see if this muffler belongs to Ogen or not...	Побачимо, чи цей шарф належить Оґену...
+Petrified Sapha.	Скам'янілий Сафа.
+Now I have the muffler, let's go back to Luik and Snorren.	Тепер, коли шарф у мене, повернімося до Луїка й Сноррена.
+[Snorren]	[Сноррен]
+Ogen!!!!!!	Оґене!!!!!!
+...Ogen... Ogen...	...Оґене... Оґене...
+....Ogeeen......	....Оґе-е-ене......
+You don't mean..?	Невже..?
+This.. is.. worse than I could have imagined.....	Це.. гірше.. ніж я міг уявити.....
+Ogen... this doesn't look like it can be reversed...	Оґене... схоже, цього вже не виправити...
+No matter how much bradium fluid we inject... Ogen can't come back alive...	Хоч скільки рідини bradium ми впорснемо... Оґен не оживе...
+Ogen... really was adament... about protecting that Laphine... to protect Terra.....	Оґен... справді твердо вирішив... захистити ту Лафінку... захистити Терру.....
+He did his best 'til the last...	Він стояв до останнього...
+His petrifyied body...	Його скам'яніле тіло...
+protected Terra...like this.	захистило Терру...ось так.
+Ogen... made himself an unbreakable shield...	Оґен... зробив себе незламним щитом...
+Ogen... you can now go back to the bosom of the Motherland...	Оґене... тепер ти можеш повернутися в лоно Матері-Землі...
+This statue will be a monument to your courage...	Ця статуя стане пам'ятником твоїй мужності...
+- - I can't begin to describe the sorrow of losing a close friend... -	- - Не можу й описати горе від утрати близького друга... -
+- All I could do was to keep tapping his shoulder... as he quietly sobbed... -	- Я міг лише плескати його по плечу... поки він тихо схлипував... -
+Let's.. go back...	Ходімо.. назад...
+Ogen wouldn't want you to be so sad and depressed.	Оґен не хотів би, щоб ти так сумував і впадав у відчай.
+I guess you are right...	Мабуть, ти маєш рацію...
+There's... sunlight shining here...	Тут... світить сонце...
+This... must be a comfort resting place for Ogen.	Це... мабуть, затишне місце спочинку для Оґена.
+I should go and tell Luik and the townspeople about this...	Треба піти й розповісти про це Луїку й мешканцям...
+I will go on ahead.	Я піду вперед.
+- Snorren stood up with a bitter smile...	- Сноррен підвівся з гіркою усмішкою...
+...I should go back too... I'm worried about Terra. -	...Мені теж треба повертатися... Я хвилююся за Терру. -
+Whoa, I almost forgot the ring.	Ой, ледь не забув перстень.
+Ogen... was petrified as he covered Terra...	Оґен... скам'янів, затуляючи собою Терру...
+What was going on between them that they would see past their racial differences...?	Що було між ними, що вони переступили через расові відмінності...?
+Before you is a statue made of stone and wood. It's so life-like it's eerie.	Перед тобою статуя з каменю й дерева. Така жива, що аж моторошно.
+The trunk of a Tree moderately stretched upward.	Стовбур Дерева помірно тягнеться вгору.
+There are big thorns here that should be enough to use as footholds to climb up.	Тут великі колючки, на які можна ставати, щоб вилізти.
+It's the trunk of a Tree stretched out toward a hole in the ceiling.	Це стовбур Дерева, що тягнеться до отвору в стелі.
+Big thorns can be used as footholds.	На великі колючки можна ставати.
+Climb up.	Вилізти.
+I'll come back later.	Повернуся пізніше.
+[Villager Lawine]	[Мешканка Лавіна]
+By the way, how did that Fairy come this far?	До речі, як та Фея забралася аж так далеко?
+Is she captured?	Її впіймали?
+[Villager Rivier]	[Мешканець Рів'єр]
+No, She's not.	Ні, не впіймали.
+That Fairy came here by her own accord.	Та Фея прийшла сюди з власної волі.
+How impudent. She was horribly wounded when she got here.	Яке нахабство. Коли вона прийшла, вона була страшенно поранена.
+(Hmm? a Fairy? Wounded?	(Гм? Фея? Поранена?
+Are they talking about Terra..?!)	Вони про Терру..?!)
+Break into their conversation.	Втрутитися в розмову.
+Keep quiet and listen.	Мовчати й слухати.
+Excuse me for interrupting your conversation.	Вибачте, що перебиваю вашу розмову.
+You were talking about a Fairy, would you be kind to tell me the details?	Ви говорили про Фею, чи не розкажете подробиці?
+Outsider!!	Чужинець!!
+Why is he here?	Чого він тут?
+We weren't saying anything.	Ми нічого не казали.
+There's nothing to tell you.	Нема чого тобі розповідати.
+Lawine, Come with me to the Refinery later.	Лавіно, ходімо згодом зі мною на Очисну фабрику.
+- The Sapha people are not willing to tell you anything. But the	- Сафа не хочуть нічого тобі розповідати. Але
+captured Fairy may be Terra. -	схоплена Фея може бути Террою. -
+I heard a fairy was crying and begging, she was badly hurt.	Я чула, що фея плакала й благала, вона була тяжко поранена.
+No one understand the words of fairy...	Ніхто не розуміє мови фей...
+In the end we had no idea what to do.	Зрештою ми не знали, що робити.
+Anyway, that fairy is now in prison.	Хай там як, та фея тепер у в'язниці.
+By the way, pull within feather	До речі, не забудь про пір'я
+Today we have to go to the refinery,	Сьогодні нам треба йти на очисну фабрику,
+do not forget.	не забудь.
+You know, right?	Ти ж знаєш, так?
+Ahh! A foreign visitor!	А-а! Чужоземний відвідувач!
+Nevermind him, he can not understand our words.	Не зважай на нього, він не розуміє нашої мови.
+- Fortunately, Sapha had thought I could not understand them,	- На щастя, Сафа думали, що я їх не розумію,
+but they must be talking about Terra... -	але вони, мабуть, говорять про Терру... -
+- The Sapha are having a conversation and not paying attention to my movements. -	- Сафа розмовляють і не звертають уваги на мої рухи. -
+- They are talking mostly about common town matters, not much useful information. -	- Говорять здебільшого про звичайні міські справи, корисного мало. -
+- I'd better move away from them before they get suspicious of my presence. -	- Краще відійти від них, поки вони не почали щось підозрювати. -
+...Outsider?	...Чужинець?
+Do you have a permission to come into our village?	У тебе є дозвіл заходити до нашого села?
+That's right..Do you even understand me?	Ага..Ти мене взагалі розумієш?
+Das?	Das?
+idh sd!	idh sd!
+...Outsider, huh...	...Чужинець, отже...
+Since when did we allow outsiders to come and visit?	Відколи це ми дозволяємо чужинцям приходити в гості?
+...I guess it doesn't matter....	...Хоча, мабуть, байдуже....
+Ah, Do we even understand each other?	А, ми хоч розуміємо одне одного?
+Fsd a idh as?	Fsd a idh as?
+Nsf iu ai sd a sd!	Nsf iu ai sd a sd!
+Asd fo sdj fso df.	Asd fo sdj fso df.
+He seems anxious as he wanders back and forth..	Він тривожно ходить туди-сюди..
+Is he the guard of this prison?	Це вартовий цієї в'язниці?
+.. Argh.. Why not?!	.. Аргх.. Чому ні?!
+What a blockhead...	Який бовдур...
+How could an outsider be here...?	Як чужинець міг тут опинитися...?
+About the Captured Fairy.	Про схоплену Фею.
+How does an outsider like you know that?	Звідки такий чужинець, як ти, про це знає?
+And..? What? How can you understand what I'm saying?	І..? Що? Як ти розумієш, що я кажу?
+Helloo...?	Агов...?
+Can you understand the words coming out of my mouth?	Ти розумієш слова, що виходять із моїх вуст?
+- I show the ring to Snorren. -	- Я показую перстень Сноррену. -
+Aha! Now I understand...	Ага! Тепер зрозуміло...
+That's amazing. a ring capable of interpreting between different languages... and you were able to come all the way here.	Дивовижно. Перстень, що перекладає між різними мовами... і ти зміг прийти аж сюди.
+I heard there are outsiders helping our people.	Я чув, що чужинці допомагають нашим людям.
+You must be one of them!	Ти, мабуть, один із них!
+But where did you hear about that Fairy?	Але звідки ти чув про ту Фею?
+Frankly, I want to have a word with that Fairy.	Чесно кажучи, я хочу поговорити з тією Феєю.
+But I don't understand their language.	Але я не розумію їхньої мови.
+Why do you want to talk to her?	Навіщо тобі з нею говорити?
+Do you need an interpreter?	Тобі потрібен перекладач?
+An interpreter? Certainly!	Перекладач? Звісно!
+But I can't just do it arbitrarily...	Але я не можу просто так, самовільно...
+The reason why I want to have a word with that fairy, I mean Laphine...	Чому я хочу поговорити з тією феєю, тобто Лафінкою...
+I... want to find out if she's got anything to do with my friend...	Я... хочу з'ясувати, чи вона якось пов'язана з моїм другом...
+Your friend?	Твоїм другом?
+Yeah. Ogen is missing.	Так. Оґен зник.
+He said he was curious about the area you are living in and went to check it out. How foolish of him.	Він сказав, що йому цікаво, де ви живете, і пішов подивитися. Який нерозумний.
+And he never came back.	І так і не повернувся.
+After quite a while, that fairy came.	Через досить довгий час прийшла та фея.
+I don't know what guts she had to just fly into our territory.	Не знаю, звідки в неї взялася сміливість просто залетіти на нашу територію.
+That fairy just kept on yelling 'a bradium!' 'a bradium!'	Та фея лише кричала «bradium!», «bradium!»
+Our village's vigilantes are saying that fairy is affected by the power of bradium and went crazy.	Наші сільські дружинники кажуть, що на ту фею вплинула сила bradium, і вона збожеволіла.
+That's what Laphine are all like!	Такі вони всі, ці Лафіни!
+They just try to make accesories out of the ore which is our source of life.	Вони лише й намагаються робити прикраси з руди, яка для нас — джерело життя.
+They collect anything that possesses magical power.	Збирають усе, що має магічну силу.
+You should calm down a bit... Tell me about that captured Laphine.	Тобі б трохи заспокоїтися... Розкажи мені про ту схоплену Лафінку.
+Right, I'm sorry.	Так, вибач.
+Anyways, shortly after Ogen went missing the fairy appears... this is too suspicious...	Хай там як, невдовзі після того, як Оґен зник, з'являється фея... це надто підозріло...
+and that fairy was severely wounded too.	і та фея теж була тяжко поранена.
+That fairy attacked Ogen as he was trying to peek on your camp.	Та фея напала на Оґена, коли він намагався підгледіти за вашим табором.
+And she was drawn by Ogen's bradium and came all the way here to find more bradium!	А тоді її привабив bradium Оґена, і вона прийшла аж сюди шукати ще bradium!
+That could be right...	Може, й так...
+I don't see it that way...	Я так не думаю...
+But does that Ore called bradium really possess an overwhelming magical power?	Але чи справді та руда, bradium, має таку непереборну магічну силу?
+It didn't seem like that...	Не скидалося на те...
+Really? But, we Sapha can't live without bradium.	Справді? Але ми, Сафа, не можемо жити без bradium.
+This war with the Laphine... is to protect the bradium from them...	Ця війна з Лафінами... щоб захистити від них bradium...
+Your people and their people are fighting over the bradium...	Твої люди й вони б'ються через bradium...
+Is... Is that so?	Он... Он як?
+Then how do you see this situation?	То як ти бачиш цю ситуацію?
+It just occurred to me...	Мені щойно спало на думку...
+It's like some kind of forbidden area...	Це як якась заборонена зона...
+Anyhow, You are going to ask that fairy about Ogen, right?	Хай там як, ти ж збираєшся спитати ту фею про Оґена, так?
+If that's the case, I could interpret between you two...	Якщо так, я міг би перекладати між вами...
+Yeah?!	Так?!
+Then just wait here for a sec!	Тоді почекай тут хвилинку!
+I will go and ask Luik about this!	Я піду спитаю про це Луїка!
+Uh, Ah~!	Е, А~!
+This is a prison.	Це в'язниця.
+You need to obey the rules to keep a peaceful group life.	Щоб жити спільно в мирі, треба дотримуватися правил.
+This is where people who break the rules are kept overnight.	Тут на ніч тримають тих, хто порушує правила.
+Oh. I'm not one of them.	О. Я не з них.
+I just have some business here.	У мене тут просто справа.
+Snorren is a good Sapha.	Сноррен — добрий Сафа.
+Umm.. Hold on a sec...	Е-е.. Стривай хвилинку...
+Luik. It's me. Snorren.	Луїку. Це я. Сноррен.
+[Voice through the door]	[Голос із-за дверей]
+Ah, I told you it's not possible Snorren!	А, я ж казав, що не можна, Сноррене!
+I can only put you in a cell for one night!	Я можу посадити тебе в камеру лише на одну ніч!
+Yikes-! Luik, It's not that!	Ой-ой-! Луїку, я не про те!
+I brought someone who would interpret that fairy's words!	Я привів того, хто перекладатиме слова тієї феї!
+till, Can't I come in?	Все одно, не можна ввійти?
+[Luik's Voice]	[Голос Луїка]
+Shut up! Anyway, we have more things to worry about. This Laphine, we need to treat her wounds...	Замовкни! Хай там як, у нас є важливіші турботи. Цю Лафінку треба полікувати...
+Her body is completely different from ours. What should we do?	Її тіло зовсім не таке, як наше. Що нам робити?
+Hey, Snorren! Bring me anything. Anything like herbs!	Гей, Сноррене! Принеси мені що-небудь. Щось на кшталт трав!
+Herbs? Is her condition that bad?	Трави? Невже її стан такий поганий?
+Can't we fix her with bradium?	Хіба не можна вилікувати її bradium?
+Oh right, She's not Sapha, ey?	А, точно, вона ж не Сафа, еге ж?
+Nothing gets past you...	Від тебе нічого не сховаєш...
+Do you have anything on your mind?	Маєш якусь думку?
+She's a Laphine, right? Then we should ask a Laphine about it...	Вона ж Лафінка, так? Тоді треба спитати про це Лафіна...
+Like what we need to treat her...	Наприклад, що потрібно, щоб її вилікувати...
+I can take care of it.	Я про це подбаю.
+Then hurry up and bring something back...	Тоді швидше принеси щось...
+We will wait.	Ми почекаємо.
+(I think I have no choice but to go back and ask Arc....)	(Схоже, у мене немає вибору, крім як повернутися й спитати Арка....)
+Hurry up and go find a way to cure this Laphine...	Швидше йди шукати спосіб вилікувати цю Лафінку...
+Then Luik might let us in.	Тоді Луїк, може, нас впустить.
+Did you find a cure?	Ти знайшов ліки?
+This.. is one strange looking fruit.	Це.. один дивний на вигляд плід.
+I saw this fruit from time to time, but never thought this would be a cure..?	Я іноді бачив цей плід, але не думав, що це ліки..?
+I will take everything you've brought with you!	Я візьму все, що ти приніс!
+Now, Let's go inside!	А тепер ходімо всередину!
+Hmm...this won't be enough....	Гм...цього не вистачить....
+I would need at least 6~7 of these...	Мені знадобиться щонайменше 6~7 таких...
+Huh? Ah, I think we would need more than what I've brought here... I'll be back.	Га? А, здається, нам потрібно більше, ніж я приніс... Я повернуся.
+I already told Luik everything about you...	Я вже розповів Луїку все про тебе...
+Let's go inside.	Ходімо всередину.
+I've been waiting for you...	Я на тебе чекав...
+Let's make haste.	Поспішімо.
+I'm really confused now...Should I believe your story or not.	Я зараз геть розгублений...Вірити твоїй історії чи ні.
+If it is true that cave really exists and Ogen is hurt...	Якщо та печера справді існує і Оґен поранений...
+The approximate location is...	Приблизне місце...
+Huge Roots of a tree. Got it.	Величезне коріння дерева. Зрозумів.
+You go ahead first. I will stop by at a refinery and be right after you.	Іди вперед. Я заскочу на очисну фабрику й одразу за тобою.
+Since that place is Laphine's territory, I will go quitely so they won't notice me.	Оскільки те місце — територія Лафінів, я піду тихо, щоб вони не помітили.
+You just go on ahead, I will be right behind you.	Ти просто йди вперед, я буду одразу за тобою.
+You are back. .. Luik wanted me to tell you this...	Ти повернувся. .. Луїк хотів, щоб я тобі це передав...
+Terra, that Laphine, is free now.	Терра, та Лафінка, тепер вільна.
+We are tired of fighting. We didn't even want to start...	Ми втомилися воювати. Ми й не хотіли починати...
+And we saw her true intention before everything else.	І ми побачили її справжні наміри раніше за все інше.
+Go and check if Terra went back to her home safely...	Іди перевір, чи Терра безпечно повернулася додому...
+Ogen... He went back to Mother Nature.	Оґен... Він повернувся до Матері-Природи.
+I really don't think what Ogen did was the right thing to do...	Я справді не думаю, що Оґен учинив правильно...
+But that was... Ogen...	Але це був... Оґен...
+Forgive me, I'm a bit depressed...	Вибач, мені трохи сумно...
+I'd rather just rest here.	Я краще просто відпочину тут.
+I really appreciate what you've done.	Я дуже ціную те, що ти зробив.
+Come back anytime...	Приходь будь-коли...
+Ok?	Добре?
+What do you think of this muffler?	Як тобі цей шарф?
+This belonged to Ogen...	Він належав Оґену...
+Does it look good on me?	Мені личить?
+Outsiders shouldn't be here without permission.	Чужинцям не можна тут бути без дозволу.
+Please get out of here.	Будь ласка, іди звідси.
+Ids ad?	Ids ad?
+Ns ai dha si asd!	Ns ai dha si asd!
+Ms dfaa sd a.	Ms dfaa sd a.
+The doors are locked... I can't get in.	Двері замкнені... Не можу ввійти.
+She's unconscious.	Вона непритомна.
+I can see a bandage to stop the bleeding...	Бачу пов'язку, щоб зупинити кровотечу...
+Looks like Luik did it.	Схоже, це зробив Луїк.
+Luik and Snorren did everything to extract juice out of a Yggdrasilberry	Луїк і Сноррен зробили все, щоб вичавити сік із Yggdrasilberry,
+chopped and stuffed it into a mouth and paste them on the body...	порізати й покласти в рот і прикласти до тіла...
+[Wounded Laphine]	[Поранена Лафінка]
+[Luik]	[Луїк]
+Finally she's coming to.	Нарешті вона приходить до тями.
+And you better not fake any of the words she's saying.	І краще не перекручуй жодного її слова.
+- I nod to Luik and began talking to the Laphine. -	- Я киваю Луїку й починаю говорити з Лафінкою. -
+- After the Laphine gained her full consciousness, she gazed around and spoke in shaky voice. -	- Прийшовши до тями, Лафінка роззирнулася й заговорила тремтячим голосом. -
+Where... am I?	Де... я?
+Oh My! That's right! I need Bradium!	Ой леле! Точно! Мені потрібен Bradium!
+Get me out of here!	Випустіть мене звідси!
+If I don't go back to him quickly, he... he is going to die!!	Якщо я швидко не повернуся до нього, він... він помре!!
+Who is HE?	Хто ВІН?
+Is your name Terra?	Тебе звуть Терра?
+A giant... a giant in a cave...	Велетень... велетень у печері...
+He...He got hurt trying to protect me...	Він...Він поранився, захищаючи мене...
+He wouldn't move!	Він не рухався!
+His body was getting cold.	Його тіло холонуло.
+We were each other's enemy......	Ми були ворогами......
+but he saved me...	але він мене врятував...
+I heard they need a bradium to live!	Я чула, що їм для життя потрібен bradium!
+Give me some bradium. Hurry!	Дайте мені bradium. Швидше!
+I can't be late!	Я не можу запізнитися!
+You are Terra. Right?	Ти ж Терра. Так?
+[Terra]	[Терра]
+How...How do you know my name?	Звідки...Звідки ти знаєш моє ім'я?
+Arc asked me to find you. So I came here.	Арк попросив мене тебе знайти. Тож я прийшов сюди.
+By the way.. You were saying about a giant, do you mean a Sapha?	До речі.. Ти казала про велетня, ти маєш на увазі Сафа?
+The Sapha in the cave...	Сафа в печері...
+His body was already petrified when I got there.	Коли я прийшов, його тіло вже скам'яніло.
+Giants.. It is said that the Sapha people are cursed to be petrified.	Велетні.. Кажуть, народ Сафа проклятий скам'яніти.
+And that the Bradium is what prevents them from becoming petrified.	А Bradium — це те, що не дає їм скам'яніти.
+So I tried to bring a bradium to him... ...	Тож я спробувала принести йому bradium... ...
+But he... Sob...	Але він... Схлип...
+- Terra couldn't continue to talk as she was agonizing in the pain from her wounds. -	- Терра не змогла продовжити: її мучив біль від ран. -
+Why did she break down like that? What did she say?	Чому вона так розплакалася? Що вона сказала?
+Tell me what she said!!!	Скажи, що вона сказала!!!
+I came looking for you on behalf of Arc.	Я прийшов шукати тебе від імені Арка.
+Just how did you end up here?	Як ти взагалі тут опинилася?
+To find a... Bra.. dium.	Щоб знайти... Бра.. дій.
+That's right. Bradium! Give me a bradium!!	Точно. Bradium! Дайте мені bradium!!
+Let that Fairy rest for a while, now tell me what you were talking about.	Хай та Фея трохи відпочине, а тепер розкажи, про що ви говорили.
+She's just too exhausted and fell asleep...	Вона просто надто виснажена й заснула...
+Leave her alone.	Залиш її в спокої.
+She can leave any time she likes.	Вона може піти будь-коли.
+It feels so dry in here.	Тут так сухо.
+Oh well, that's normal.	Ну, це нормально.
+Ier er ee ras d?	Ier er ee ras d?
+Ye ada sd?	Ye ada sd?
+Nffd..?	Nffd..?
+...Riveh...AshIman Or mah...	...Riveh...AshIman Or mah...
+..ah..Thor..ThorOsa Yee Lu..ung...	..ah..Thor..ThorOsa Yee Lu..ung...
+Here, Luik. He said this is a cure for Laphine.	Ось, Луїку. Він сказав, що це ліки для Лафінів.
+Should we just let her eat it as it is?	Може, просто дати їй з'їсти як є?
+Uh.. and your name was..?	Е-е.. а як тебе звати..?
+Yeah, Right.	Так, точно.
+Let's hear her story.	Послухаймо її історію.
+Please help me translater.	Будь ласка, допоможи мені перекладати.
+We'll be watching as you speak to her.	Ми стежитимемо, поки ти з нею говориш.
+Right, Luik?	Так, Луїку?
+Maybe.	Можливо.
+Let's ask her what happened, before it is too late.	Спитаймо, що сталося, поки не пізно.
+Let's listen to her story.	Послухаймо її історію.
+Why don't we start from... Why does she want a bradium?	Почнімо з того... Навіщо їй bradium?
+This part must be told to Luik in exact detail.	Цю частину треба розповісти Луїку в усіх подробицях.
+What should I do if the Sapha in the Cave is really Ogen...?	Що мені робити, якщо Сафа в Печері — справді Оґен...?
+Ogen... What should I do if anything happened to him...?	Оґене... Що робити, якщо з ним щось сталося...?
+...This Bradium has not been refined properly...	...Цей Bradium не очищено як слід...
+This would be no help...	Від нього не буде користі...
+and, this muffler...	і цей шарф...
+This is Ogen's! Ogen's muffler!	Це Оґенів! Оґенів шарф!
+Luik! Ogen! This is Ogen!	Луїку! Оґен! Це Оґен!
+Unrefined Bradium!	Неочищений Bradium!
+Lu.. Luik. Ogen.. Ogen...?!	Лу.. Луїку. Оґен.. Оґен...?!
+I'm going to Ogen!	Я йду до Оґена!
+Where is that cave?! Where!	Де та печера?! Де!
+Calm down!	Заспокойся!
+Yeah. Listen to him, calm down. Snorren.	Так. Послухай його, заспокойся. Сноррене.
+If it is Ogen... We could be able to save him if we make haste.	Якщо це Оґен... Ми, може, встигнемо його врятувати, якщо поспішимо.
+Snorren. Go to Refinery and get the finest bradium...	Сноррене. Іди на Очисну фабрику й візьми найкращий bradium...
+Save him.	Врятуй його.
+Please look after Snorren...and Ogen.	Будь ласка, подбай про Сноррена...і Оґена.
+This Laphine, I mean Terra...	Ця Лафінка, тобто Терра...
+She truly wanted to save Ogen...	Вона справді хотіла врятувати Оґена...
+I will talk to my superiors to try and settle this matter...	Я поговорю з начальством, щоб спробувати владнати цю справу...
+Please save Ogen.	Будь ласка, врятуй Оґена.
+You should bring something that can prove it?	Тобі треба принести щось, що це доведе?
+... We have been fighting them for so long, it is hard for us to believe you.	... Ми так довго з ними воюємо, що нам важко тобі повірити.
+...Yes... regardless of anything, just to prove what you say is true.	...Так... хай там що, просто доведи, що кажеш правду.
+Hurry up and take the lead!	Швидше веди нас!
+Which way should we go now?	Куди нам тепер іти?
+How did you get in here?!	Як ти сюди потрапив?!
+We rs...	We rs...
+F as d dd 	F as d dd 
+Tb ds dfw we!	Tb ds dfw we!
+Nd fs asd as...!	Nd fs asd as...!
+...I really look forward to drawing something useful out of her.	...Я дуже сподіваюся витягти з неї щось корисне.
+Your interpretion is trustworthy, right?	Твоєму перекладу можна довіряти, так?
+First of all, Why did that Laphine come here?	Насамперед: чому ця Лафінка прийшла сюди?
+Why does she need a bradium?	Навіщо їй bradium?
+To give it to a Sapha in a cave...	Щоб віддати його Сафа в печері...
+Sapha in a cave? What cave?	Сафа в печері? Якій печері?
+Nevermind.... Snorren. You must know something about that cave, right?	Байдуже.... Сноррене. Ти ж мусиш щось знати про ту печеру, так?
+Why would a Laphine give a bradium to our ally?	Навіщо Лафінці віддавати bradium нашому побратимові?
+They fought in the cave and your friend got hurt and began to petrify.	Вони билися в печері, твій друг поранився й почав кам'яніти.
+So she came here to get a bradium to try to save his life...	Тож вона прийшла сюди по bradium, щоб спробувати врятувати йому життя...
+They fought?	Вони билися?
+Snorren! What's that look on your face?	Сноррене! Що в тебе з обличчям?
+Spit if out if you have anything to say.	Викладай, якщо маєш що сказати.
+Frankly, Luik. I... told you... Ogen's missing.	Чесно кажучи, Луїку. Я... казав тобі... що Оґен зник.
+Ogen's disappearance and that Laphine's arrival coincide...	Зникнення Оґена й поява цієї Лафінки збігаються...
+Maybe the Sapha that Laphine is talking about is Ogen.	Може, Сафа, про якого каже ця Лафінка, — це Оґен.
+Or do we have any other comrades who go to strange caves?	Чи в нас є інші побратими, що ходять у дивні печери?
+We don't, because there are no caves like that here.	Немає, бо тут таких печер немає.
+First, we should find out about the cave they are talking about.	Спершу треба з'ясувати про печеру, про яку вони кажуть.
+You outsiders are in contact with the Laphine right?	Ви, чужинці, контактуєте з Лафінами, так?
+What if this is an evil plot by them?	А що як це їхня підступна змова?
+That's not true!	Це неправда!
+And how would you prove it?	І як ти це доведеш?
+We've been fighting them for a long time.	Ми з ними давно воюємо.
+We don't have any reason to trust what you or they are saying.	У нас немає причин вірити тому, що кажеш ти чи вони.
+And talking about some cave that doesn't even exist.	І ще й балачки про якусь печеру, якої навіть не існує.
+That cave really exists, I swear!	Та печера справді існує, присягаюся!
+I.. yeah. I saw a petrified Sapha in that cave.	Я.. так. Я бачив у тій печері скам'янілого Сафа.
+I will bring back something that will make you believe.	Я принесу щось, що змусить вас повірити.
+I'm not sure if that Sapha is this Ogen you are looking for...	Не певен, чи той Сафа — це Оґен, якого ви шукаєте...
+But I'll come back...	Але я повернуся...
+Don't you dare...try to do any harm to Terra.	Не смійте... шкодити Террі.
+...Anything will do. Try and make me believe you -Outsider- and that Laphine.	...Будь-що. Спробуй змусити мене повірити тобі, -Чужинцю-, і тій Лафінці.
+We Sapha are not stupid people.	Ми, Сафа, не дурні.
+I promise you that we will continue to treat that Laphine as we did so far and will not do any harm to her.	Обіцяю, що й далі поводитимемося з тією Лафінкою так, як досі, і не завдамо їй шкоди.
+Hence, you just focus on finding a way to make us believe you.	Отже, просто зосередься на тому, як змусити нас тобі повірити.
+Please... Help Ogen.	Будь ласка... Допоможи Оґену.
+You shouldn't be here.	Тобі тут не місце.
+Na w ewe w	Na w ewe w
+Aewrf sd fsd iyu. 	Aewrf sd fsd iyu. 
+Ou uur?	Ou uur?
+Looks like Luik is giving me a look of scorn.	Схоже, Луїк дивиться на мене зневажливо.
+There's nothing else.	Більше нічого немає.
+Only traces of the cage with something confined.	Лише сліди клітки, де щось тримали.
+I see. That's what happened.	Зрозуміло. Ось що сталося.
+But... That Sapha...What has he become to you in that short period of time?	Але... Той Сафа...Ким він став для тебе за такий короткий час?
+Arc?	Арку?
+Ah, finally. I've been speaking with Terra while we waited for you.	А, нарешті. Поки ми на тебе чекали, я говорив із Террою.
+Terra. This is who saved you...	Терро. Це той, хто тебе врятував...
+You should thank her.	Подякуй їй.
+You should thank him.	Подякуй йому.
+I'm sorry Arc... Sorry...	Вибач, Арку... Вибач...
+So, this is the story.	Отже, ось історія.
+Terra was wandering around your Camp and found a Sapha who was also wandering around your Camp at the time.	Терра блукала біля вашого Табору й знайшла Сафа, який теж тоді блукав біля вашого Табору.
+They were both being cautious not to be seen by you humans but they caught sight of each other and started to fight.	Обидва остерігалися, щоб їх не побачили ви, люди, але помітили одне одного й почали битися.
+And then they eventually fell into that hole in the swamp and ended up in that cave.	А потім зрештою впали в ту діру на болоті й опинилися в тій печері.
+Yeah... We were both unconscious for some time..	Так... Ми обоє якийсь час були непритомні..
+And by the time we were able to wake up and see... We were surrounded.	А коли змогли прокинутися й роззирнутися... Нас оточили.
+Our main concern was getting out of there...	Найбільше ми переймалися тим, як звідти вибратися...
+Even though we couldn't understand each other's language... We made a temporary truce.	Хоч ми й не розуміли мови одне одного... Ми уклали тимчасове перемир'я.
+And then.....	А потім.....
+So that's what happened.	Ось що сталося.
+You were outnumbered and at the last moment Ogen sacrificed himself to protect you.	Їх було більше, і в останню мить Оґен пожертвував собою, щоб захистити тебе.
+So... I wanted to help him...	Тож... Я хотіла йому допомогти...
+I was just trying to repay him...	Я просто намагалася віддячити...
+Was I wrong...?	Я помилялася...?
+Was I thinking wrong?	Я думала неправильно?
+Repaying one's dept is a good thing.	Віддавати борг — добра справа.
+Especially for a proud Laphine, It sure is.	Особливо для гордої Лафінки, безперечно.
+But Terra...	Але Терро...
+You've made two big mistakes.	Ти припустилася двох великих помилок.
+First is, You went away without permission...	Перша: ти пішла без дозволу...
+And secondly...	А друга...
+You didn't ask for help.	Ти не попросила допомоги.
+If something like that happened... of course I would help...	Якби таке сталося... звісно, я б допоміг...
+I'm sorry Arc... I'm sorry...	Вибач, Арку... Вибач...
+I won't act foolish ever again.	Я більше ніколи не поводитимуся так нерозумно.
+Get some rest.	Відпочинь.
+I will put in a good word to the superiors...	Я замовлю слівце перед начальством...
+Here, I will give you these to show my appreciation.	Ось, дам тобі це на знак вдячності.
+It's not much, but you will be able to buy things in Splendide with these.	Це небагато, але на це можна купувати речі в Splendide.
+I'm sorry this is all I can give you for now.	Вибач, поки що це все, що я можу дати.
+Arc... I will get some rest...	Арку... Я відпочину...
+I'm sorry... And. You...	Вибач... І. Ти...
+Originally.. we Laphine were extremely reluctant to have others in our area...	Взагалі.. ми, Лафіни, дуже неохоче пускаємо інших на свою територію...
+but you are ok...	але тобі можна...
+You are always welcome to visit us...	Ти завжди бажаний гість у нас...
+My body is not fully recovered yet...	Моє тіло ще не зовсім одужало...
+I'm sorry... I'm so sleepy...	Вибач... Мені так хочеться спати...
+...I want to sleep...	...Я хочу спати...
+ModBurDana...? Mu AnduWehFus Yee OsaLoLars...	ModBurDana...? Mu AnduWehFus Yee OsaLoLars...
+eoFusser....	eoFusser....
+maurNohser Ur...... ThorNuffLars So 	maurNohser Ur...... ThorNuffLars So 
+Terra. Get some rest...	Терро. Відпочинь...
+Rest easy...	Спи спокійно...
+.Originally.. we Laphine were extremely reluctant to have others in our area.	.Взагалі.. ми, Лафіни, дуже неохоче пускаємо інших на свою територію.
+That's what Terra wants too.	Терра теж цього хоче.
+It might be cramped, but you are always welcome to visit us.	Може, тісно, але ти завжди бажаний гість у нас.
+How are you adapting to Splendide?	Як тобі в Splendide?
+Terra's still not fully recovered yet, so keep that in mind.	Терра ще не зовсім одужала, тож пам'ятай про це.
+The back of the right ... 	Задня частина правої ...
+HirWosWeh. Yee DiebVilFar U manTalVil.	HirWosWeh. Yee DiebVilFar U manTalVil.
+LarsNeiser...??	LarsNeiser...??
+VeldTiTal Ko SharDurYur Di ?	VeldTiTal Ko SharDurYur Di ?
+It's locked.	Замкнено.
+There's some kind of fruit lying on the ground.	На землі лежить якийсь плід.
+I see a small berry inside of a big outer shell...	Бачу маленьку ягоду всередині великої шкаралупи...
+It is a Yggdrasil!	Це Yggdrasil!
+I've already pulled out a Yggdradsil... but is there anyting else..?	Я вже зірвав Yggdrasil... але чи є ще щось..?
+I've been bitten by an unknown insect.	Мене вкусила невідома комаха.
+It hurts!	Болить!
+I found an apple.	Я знайшов яблуко.
+There's only an empty shell left.	Лишилася тільки порожня шкаралупа.
+A huge fruit is here.	Тут величезний плід.
+I don't know what kind of fruit it is.	Не знаю, що це за плід.
+Arc gave me three Yggdrasilberries and...	Арк дав мені три Yggdrasilberry, і...
+I've found... three. Six of them should be enough.	Я знайшов... три. Шести має вистачити.
+Let's go back to Snorren.	Повернімося до Сноррена.
+[Strom]	[Штром]
+You're a human right?	Ти ж людина, так?
+My name is Strom.	Мене звуть Штром.
+But, you guys seem so weak.	Але ви здаєтеся такими слабкими.
+You don't have solid skin nor enough power.	Ні твердої шкіри, ні достатньої сили.
+How did you guys get here?	Як ви сюди потрапили?
+Your language seems gentle, but it seems like you are here to create more tension.	Ваша мова здається лагідною, але, схоже, ви тут, щоб посилити напругу.
+Keep the peace.	Бережіть мир.
+Yes, we humans are smaller than you... but...	Так, ми, люди, менші за вас... але...
+we have been training ourselves to be strong.	ми тренувалися, щоб стати сильними.
+Now let me show you that	Тож дозволь показати,
+we can match your strength!	що ми можемо зрівнятися з вами в силі!
+Some bad things happened to my one of my colleagues in that cave you found recently.	З одним із моїх колег у тій печері, яку ви нещодавно знайшли, сталося лихо.
+There're monsters called ^4d4dffRata^000000 and ^4d4dffDueyrr^000000.	Там є монстри ^4d4dffRata^000000 і ^4d4dffDueyrr^000000.
+If you terminate them, I would regard you as a decent and strong person.	Якщо знищиш їх, я вважатиму тебе гідною й сильною людиною.
+...is that it?	...і все?
+Let me think.	Дай подумати.
+Since you have so much confidence in their abilities...	Раз ти так упевнений у їхніх здібностях...
+I will find you a worthy challenge to prove it.	Я знайду тобі гідне випробування, щоб це довести.
+Yes, but human beings can be stronger when they all work together.	Так, але люди можуть бути сильнішими, коли діють разом.
+Sure enough... I, the Sapha Galtun, Strom, apologize to you. I should not have been so quick to despise you.	І справді... Я, Сафа Ґалтун, Штром, прошу в тебе вибачення. Не слід було мені так поспішно тебе зневажати.
+I admit that you are a brave soldier, please feel free to visit Manuk.	Визнаю, ти хоробрий воїн, будь ласка, приходь до Manuk коли завгодно.
+Although I don't have much to offer, please accept these coins.	Хоча я небагато можу запропонувати, будь ласка, прийми ці монети.
+If you need to buy something, you can use them.	Якщо треба щось купити, можеш ними скористатися.
+If you want to show you're so strong...	Якщо хочеш показати, що ти такий сильний...
+Please find and defeat the Rata and Duneyrr in the cave.	Будь ласка, знайди й здолай Rata й Duneyrr у печері.
+Here icy climate is not suitable for biological survival, but we do not feel cold,	Тутешній крижаний клімат не годиться для життя, але ми не відчуваємо холоду,
+so we're not very concerned about it.	тож нас це не дуже турбує.
+But... you're different.	Але... ти інший.
+In such cold weather, you are best to don Hillslions fur...	У такий холод тобі краще вдягнути хутро Hillslion...
+Arpe? Yu osp sad?	Arpe? Yu osp sad?
+EW pisdn psa?	EW pisdn psa?
+We psis?	We psis?
+[Manuk Engineer]	[Інженер Manuk]
+Thank you for collecting the Enriched Bradium for me, it was very helpful.	Дякую, що зібрав для мене Enriched Bradium, це дуже допомогло.
+We've got more than enough for now though.	Але поки що в нас більш ніж досить.
+I hope you can help me again.	Сподіваюся, ти ще мені допоможеш.
+Oh, that will do very well.	О, це дуже згодиться.
+On behalf of the Sapha, I extend our thanks to you.	Від імені Сафа дякую тобі.
+I hope you can help us again.	Сподіваюся, ти ще нам допоможеш.
+You're not prepared yet.	Ти ще не готовий.
+This is where we refine stones.	Тут ми очищаємо камені.
+About collecting stones.	Про збір каменів.
+About the usage of stones.	Про використання каменів.
+To prevent our bodies from becoming numb, we need Bradium.	Щоб наші тіла не дерев'яніли, нам потрібен Bradium.
+From the Bradium we can extract a special element that we need to survive.	З Bradium ми видобуваємо особливу речовину, потрібну нам для виживання.
+The mining industry is primary here since our lives depend on it.	Видобуток руди тут головне, бо від нього залежить наше життя.
+But the mine has become clogged.	Але копальню завалило.
+I've already heard that you guys are good soldiers.	Я вже чув, що ви добрі воїни.
+Would you mind terminating the Bradium Golem, and bringing back some Bradium for me?	Не проти знищити Bradium Golem і принести мені трохи Bradium?
+Sure, I don't mind.	Звісно, не проти.
+Nope, I can't.	Ні, не можу.
+Then take this mission.	Тоді візьмися за це завдання.
+Please hunt Bradium Golem and bring me 20 blended Bradium.	Будь ласка, вполюй Bradium Golem і принеси мені 20 змішаного Bradium.
+Oh, this is our fate.	Ох, така наша доля.
+How could I be so naive to depend on others?	Як я міг бути таким наївним, щоб покладатися на інших?
+We refine Bradium and extract special things from it.	Ми очищаємо Bradium і видобуваємо з нього особливі речовини.
+Then form that into an injection.	А потім робимо з них ін'єкцію.
+When it is refined it is used to maintain our body cycles.	Очищений, він підтримує цикли нашого тіла.
+That's why we are quite advanced in this industry.	Тому ми досить просунуті в цій галузі.
+Other industries are also well developed... but...	Інші галузі теж добре розвинені... але...
+This is our top priority because it is crucial for our survival.	Ця для нас найважливіша, бо від неї залежить наше виживання.
+Aweo wpe?	Aweo wpe?
+Sdd psiem!	Sdd psiem!
+Awq ouwn ksudh bud ds.	Awq ouwn ksudh bud ds.
+[Laphine craftsman]	[Лафінський майстер]
+Thank you for collecting those items for me.	Дякую, що зібрав для мене ці речі.
+That should be sufficient for the time being.	Поки що цього має вистачити.
+Hopefully you can help us again.	Сподіваюся, ти ще нам допоможеш.
+Oh, fantastic.	О, чудово.
+These are enough materials for today.	Матеріалів на сьогодні досить.
+I'll let you know if I need more.	Я скажу, якщо знадобиться ще.
+What can I help you with?	Чим можу допомогти?
+Not yet done with my request?	Ще не виконав моє прохання?
+What's up??	Що таке??
+I need to make more decorations for the Yai.	Мені треба зробити ще прикрас для Yai.
+What's a Yai?	Що таке Yai?
+You want to help?	Хочеш допомогти?
+This place is being used for battle but it is also our home.	Це місце використовують для боїв, але це й наш дім.
+We prefer to be alone so we must each have our own Yai.	Ми любимо самоту, тож у кожного має бути свій Yai.
+Though we are in a military base we should take care of each Yai.	Хоч ми й на військовій базі, кожен Yai треба доглядати.
+I am not a soldier but we hope all of us to be as confident as they are.	Я не воїн, але хочемо, щоб усі ми були такими ж упевненими, як вони.
+I would like to support all Laphine with my skills.	Я хочу підтримати всіх Лафінів своїми вміннями.
+So I want to help make decorations for everyone's Yai.	Тож хочу допомагати робити прикраси для Yai кожного.
+I need more materials to make them.	Мені потрібно більше матеріалів для них.
+I heard that a water ghost has been appearing in the cave.	Я чув, що в печері з'являється водяний привид.
+Can you bring me 15 Crystallized Teardrop and 15 Fluorescent Liquid?	Можеш принести мені 15 Crystallized Teardrop і 15 Fluorescent Liquid?
+Please take my request.	Будь ласка, візьми моє доручення.
+Yes, I'm sure that you have your own business to attend to.	Так, певен, у тебе свої справи.
+I feel embarrassed asking a favor from you, as a Laphine.	Мені, Лафіну, ніяково просити тебе про послугу.
+But, why are you trying to be involved in our business yet you won't take up our request?	Але чому ти лізеш у наші справи, а за наше прохання не берешся?
+Yai...	Yai...
+All grown Laphine have one.	Він є в кожного дорослого Лафіна.
+They're essential for all Laphine to live in since we are very private people.	Він необхідний кожному Лафіну, бо ми дуже потаємний народ.
+It's a house...?	Це дім...?
+That's it. We sometimes invite our friends or guests to our Yai.	Саме так. Іноді ми запрошуємо до свого Yai друзів чи гостей.
+And decorations for Yai are quite important to us...	І прикраси для Yai для нас досить важливі...
+We Laphine care about ourselves and our Yai as well.	Ми, Лафіни, дбаємо і про себе, і про свій Yai.
+We are far away from our hometown now...	Ми тепер далеко від рідних місць...
+If we don't have this kind of hobby, there's nothing to enjoy here.	Якби не таке захоплення, тут нічим було б тішитися.
+Hm? Oh, can't you see I'm busy?	Гм? О, хіба не бачиш, що я зайнятий?
+I'm making ornaments though, if you must know.	Якщо тобі так цікаво, я роблю прикраси.
+[Pinedel]	[Пінедель]
+Why isn't it working, Taab?	Чому не виходить, Табе?
+That should be working.	Мало б вийти.
+That's very dangerous. Do you want to die..?!	Це дуже небезпечно. Ти хочеш померти..?!
+Are you ignoring cute pets??	Ти ігноруєш милих улюбленців??
+We've been able to get Pickys and even Zealotus!	Ми ж змогли приручити Picky і навіть Zealotus!
+No way, even if you ask me...	Ні, навіть якщо попросиш...
+Hillslion is very adorable...	Hillslion дуже милий...
+But you can't.	Але не можна.
+Then let me know why you object to this.	Тоді скажи, чому ти проти.
+It's too dangerous. I've trained monsters before.	Це надто небезпечно. Я вже дресирував монстрів.
+Hillslions look cute and adorable, but it's not very realistic.	Hillslion виглядають мило й чарівно, але це не надто реалістично.
+Can't you see that?	Хіба ти не бачиш?
+I've tried to train them... but I couldn't.	Я пробував їх дресирувати... але не вийшло.
+How can we can train them as a cute pet...?	Як нам приручити їх як милих улюбленців...?
+It would definitely try to escape from us...	Він неодмінно спробує від нас утекти...
+Then he would become very awful.	І тоді стане дуже лютим.
+I don't agree with this.	Я з цим не згоден.
+Can't we control them with magical power?	Хіба не можна керувати ними магічною силою?
+We've done it before......	Ми ж уже так робили......
+- They just continue to argue -	- Вони все сперечаються -
+Ah, Taab isn't flexible at all.	Ах, Таб зовсім негнучкий.
+Hey there! What's up??	Гей! Як справи??
+Notice for criminal report	Оголошення про розшук
+Cute pet investigation.	Розслідування милих улюбленців.
+Have you hunted the Runaway Dandelion?	Ти вполював Втікача з «Кульбаби»?
+Ok, I accept you.	Гаразд, приймаю.
+Here's something Rin was storing here.	Ось дещо, що Рін тут зберігала.
+This is Rin's cherished treasure box...	Це заповітна скринька зі скарбами Рін...
+This is enough payment, right?	Це достатня плата, так?
+I know you haven't terminated the Runaway Dandelion yet.	Я знаю, що ти ще не знищив Втікача з «Кульбаби».
+Don't take me for a fool.	Не роби з мене дурня.
+I will forward everything to Rin.	Я все передам Рін.
+She'll love it.	Їй сподобається.
+I can remember that I've heard about you from Rin.	Пам'ятаю, я чув про тебе від Рін.
+But Rin likes you, so that must mean that you're nice.	Але Рін ти подобаєшся, отже, ти, мабуть, хороший.
+Seaching for a criminal?	Розшук злочинця?
+I'm not sure that you're involved in it.	Не певен, що ти до цього причетний.
+Oh! Nice!	О! Чудово!
+I can go through this study deeper with your assistance.	З твоєю допомогою я зможу глибше заглибитися в це дослідження.
+I will try to make these Dragon eggs into cute pets.	Спробую зробити з цих драконячих яєць милих улюбленців.
+Don't expect much!	Не чекай багато!
+Come back after a day to check on the progress.	Повертайся за день, щоб перевірити, як справи.
+Draco was being kept in the nest just before hatching. Please collect 10 Dragon eggs for me.	Draco тримали в гнізді просто перед вилупленням. Будь ласка, збери для мене 10 драконячих яєць.
+You know, those are hard to hatch in captivity.	Знаєш, у неволі їх важко вивести.
+Those eggs are about to hatch now.	Ці яйця от-от вилупляться.
+I will investigate those back home.	Я досліджу їх у себе.
+For now I still need more time.	Поки що мені потрібно більше часу.
+Can you come back here tomorrow?	Можеш повернутися сюди завтра?
+Do you want to help me gather more Dragon eggs today?	Хочеш сьогодні допомогти мені зібрати ще драконячих яєць?
+I want to try many things with those eggs.	Хочу багато чого спробувати з цими яйцями.
+Please collect 10 Draco Eggs.	Будь ласка, збери 10 Draco Egg.
+Ok. You have your own business here.	Гаразд. У тебе тут свої справи.
+I am investigating cute pets.	Я досліджую милих улюбленців.
+Ash-vacuum has several monsters that I think could become cute pets.	В Ash Vacuum є кілька монстрів, які, на мою думку, можуть стати милими улюбленцями.
+The objective is one Dragon egg!	Мета — одне драконяче яйце!
+Can you bring me a Dragon Egg?	Можеш принести мені драконяче яйце?
+There would be Dragon nest in the cave you found out.	У печері, яку ти знайшов, має бути драконяче гніздо.
+There should be nice Dragon Eggs.	Там мають бути гарні драконячі яйця.
+Let's work together to make them as pets.	Попрацюймо разом, щоб зробити з них улюбленців.
+I know it's not the easiest task.	Знаю, це не найлегше завдання.
+But I refuse to give up.	Але я не здамся.
+I will make it into a cute pet someday.	Колись я зроблю з нього милого улюбленця.
+Would you just give up making exogamous beings into cute pets...	Може, ти просто облишиш спроби зробити з чужинських істот милих улюбленців...
+Taab doesn't have any guts!	У Таба кишка тонка!
+[Wanted]	[Розшук]
+Wanted: Dandelion	Розшукується: «Кульбаба»
+Requester: Rin	Замовниця: Рін
+Reward : treasure box.	Нагорода: скринька зі скарбами.
+Notice : We thought that all of the Dandelion gang were terminated.	Примітка: Ми думали, що всю банду «Кульбаби» знищено.
+But they weren't.	Але ні.
+I've heard that there was a Dandelion's black clothing found in Ash-Vacuum.	Я чула, що в Ash Vacuum знайшли чорний одяг «Кульбаби».
+There were some problems...	Виникли деякі проблеми...
+I need someone to find the Dandelion and terminate them.	Мені потрібен хтось, хто знайде «Кульбабу» й знищить їх.
+I can provide a treasure box that I cherish.	Можу дати скриньку зі скарбами, якою я дорожу.
+I've heard a rumor that he's in a cave somewhere..!	Ходять чутки, що він десь у печері..!
+PS> They have a bad reputation...	P.S.> У них погана слава...
+So you may not want to go alone...	Тож краще не йди сам...
+PSS> I can't reward you directly...	P.P.S.> Я не можу нагородити тебе особисто...
+'Pinedel' will reward you once the deed is done..!	Коли справу буде зроблено, тебе нагородить «Пінедель»..!
+Do you accept Rin's request?	Приймаєш доручення Рін?
+I accept that request.	Я приймаю доручення.
+No, I can't.	Ні, не можу.
+I accepted Rin's request.	Я прийняв доручення Рін.
+No, I won't get involved in it.	Ні, я не встряватиму.
+I've already decided to take the request.	Я вже вирішив узятися за доручення.
+There must be someone who remove the wanted notice paper.	Хтось, мабуть, зірвав оголошення про розшук.
+- You're carrying too many items. -	- У тебе забагато речей. -
+We just got fresh eggs from the dragon nest.	Ми щойно отримали свіжі яйця з драконячого гнізда.
+[Mechanic Engineer Dorance]	[Інженер-механік Доранс]
+Do you know about the Ring of the Ancient Wise King? If you wear that Ring, you can talk to animals.	Знаєш про Перстень Стародавнього Мудрого Короля? Якщо вдягнеш цей Перстень, зможеш говорити з тваринами.
+I don't know if it is a legend based on truth or not... but something like that would come in pretty handy.	Не знаю, чи ця легенда заснована на правді... але така річ дуже б знадобилася.
+Outside of the Expedition Camp, There's a race of animals which uses a mysterious language not used in Rune Midgard.	За межами Табору Експедиції живе раса тварин, що користується загадковою мовою, якої немає в Rune Midgard.
+We don't know if they are friend or foe, but it will be much easier for our research here if we could find out.	Ми не знаємо, друзі вони чи вороги, але якби ми це з'ясували, наші дослідження тут стали б набагато легшими.
+So, the Triple Alliance Research Group is working together to find out. I would like to know how far the ^0000ff Arunafeltz Linguist^000000's decoding process is. Would you go and find out for me?	Тож Дослідницька група Потрійного Альянсу працює над цим разом. Я хотів би знати, наскільки просунулося розшифрування в ^0000ff Лінгвіста з Arunafeltz^000000. Сходиш дізнатися для мене?
+The ^0000ff Arunafeltz Linguist^000000 should be on the second floor of the Alliance Headquarters.	^0000ff Лінгвіст з Arunafeltz^000000 має бути на другому поверсі Штабу Альянсу.
+Outside of the Expedition Camp, There's a race who uses a mysterious language which is not used in Rune Midgard	За межами Табору Експедиції живе раса, що користується загадковою мовою, якої немає в Rune Midgard
+We don't know if they are friend or foe, one thing for sure is it will be more easier for our research here.	Ми не знаємо, друзі вони чи вороги, певне одне: нашим дослідженням тут стане набагато легше.
+Go to a big building in center of the Expedition Camp and inside that building, meet ^0000ff Arunafeltz Linguist^000000 and ask him how far his progress is.	Іди до великої будівлі в центрі Табору Експедиції, всередині знайди ^0000ff Лінгвіста з Arunafeltz^000000 і спитай, як просуваються його справи.
+- He's making a grim face at a flooding pile of research documents. -	- Він похмуро дивиться на гору дослідницьких документів, що аж переливається. -
+Ah, You are here.	А, ти тут.
+t seems like you've done much for us. I thank you for that.	Схоже, ти багато для нас зробив. Дякую тобі за це.
+But...Sigh...	Але...Ех...
+Can you see this? The amount of these research documents?	Бачиш це? Скільки цих дослідницьких документів?
+It is a good thing that we finally decoded the other world's language... it's just too much.	Добре, що ми нарешті розшифрували мову іншого світу... просто її забагато.
+We can't always accompany a Linguist for an interpretion... We need to communicate with those other world races in order to explore this world...	Ми не можемо завжди брати з собою Лінгвіста для перекладу... Щоб досліджувати цей світ, нам треба спілкуватися з расами іншого світу...
+To store this amount of information will need a super computer the size of this headquarter building and its processing speed will be very very slow.	Щоб зберегти стільки інформації, потрібен суперкомп'ютер завбільшки з цю будівлю штабу, і працюватиме він дуже-дуже повільно.
+Sigh... Anyways, If there's any way to store an enormous amount of data, I should be able to make a very-small portable translator.	Ех... Хай там як, якби був спосіб зберегти величезний обсяг даних, я зміг би зробити дуже маленький портативний перекладач.
+I heard that by using a Magical Spell of Rune-Midgart, you can transpose data to a magical power and lock it into a gem... I'd like some suggestions from the Rune-Midgarts Magician.	Я чув, що за допомогою Магічного Заклинання Rune-Midgarts можна перетворити дані на магічну силу й замкнути їх у самоцвіті... Я хотів би почути поради від Мага з Rune-Midgarts.
+Would you be kind to ask them for help?	Будь ласкавий, попроси їх про допомогу.
+While you are gone, I be here organizing these documents.	Поки тебе не буде, я тут упорядковуватиму ці документи.
+To store this amount of information will need a super computer with a size of this headquarter building. and its processing speed will be very very slow...	Щоб зберегти стільки інформації, потрібен суперкомп'ютер завбільшки з цю будівлю штабу, і працюватиме він дуже-дуже повільно...
+Sigh... Anyways, If there's any way to store an enormous amount of data, I could be able to make a very-small portable translator.	Ех... Хай там як, якби був спосіб зберегти величезний обсяг даних, я зміг би зробити дуже маленький портативний перекладач.
+I heard that by using the Magical Spell of Rune Midgarts, you could transpose a data to a magical power and lock it into a gem....I'd like to get some suggestion from the Magician of Rune Midgarts.	Я чув, що за допомогою Магічного Заклинання Rune Midgarts можна перетворити дані на магічну силу й замкнути їх у самоцвіті....Я хотів би почути поради від Мага з Rune Midgarts.
+How'd it go?	Як усе пройшло?
+Give him the Gem.	Віддати йому Самоцвіт.
+Ah, Looks like you've succeeded.	А, схоже, тобі вдалося.
+Inputting data into a gem with a magical power... It's something you can't do with a technology... It's a bit resentful to admit, but it's magnificent.	Вкласти дані в самоцвіт магічною силою... Технологією так не зробиш... Трохи прикро визнавати, але це чудово.
+Well then, I should be working on making a machine to read the magical data in this Gem so we could use them right away.	Що ж, тепер мені треба зробити машину, яка зчитуватиме магічні дані з цього Самоцвіту, щоб ми могли одразу ними користуватися.
+Fortunately, It won't be as hard as we thought.	На щастя, це буде не так складно, як ми думали.
+If we transform a magical power wave to an eletric signal and connect it to a human body, then transmit a data to a brain directly. That will allow us to receive and understand a data without any loading process.	Якщо перетворити хвилю магічної сили на електричний сигнал, під'єднати його до людського тіла й передавати дані прямо в мозок, ми зможемо отримувати й розуміти дані без жодного завантаження.
+I don't have time to explain everything. I have to start the work right away.	Немає часу все пояснювати. Мушу негайно братися до роботи.
+With all preperation done, allow me about one hour to finish this thing.	Коли все буде готово, дай мені близько години, щоб закінчити цю штуку.
+Sigh, What should I do now?!	Ех, що ж мені тепер робити?!
+- Dorance is walking here and there -	- Доранс ходить туди-сюди -
+- in a dither. -	- у сум'ятті. -
+Is something wrong?!	Щось сталося?!
+What should I do?! Ain't I REALLY a genius?!	Що ж мені робити?! Хіба я не СПРАВЖНІЙ геній?!
+I've made it!!!	Я це зробив!!!
+Convenient portable size!	Зручний портативний розмір!
+Fashionable and practical design!	Модний і практичний дизайн!
+Features the Other World's Words / Idiom / Grammer / Phrases!!	Містить Слова / Ідіоми / Граматику / Фрази Іншого Світу!!
+Have you experienced the loading speed?	Ти вже відчув швидкість завантаження?
+Don't you even mention it if you haven't.	Якщо ні, то й не згадуй про неї.
+That's not all!	І це ще не все!
+For the Well-Being life, it will buff your strength and intelligence!!!!	Для здорового життя він підсилить твою силу й інтелект!!!!
+With all these marvelous features, it's just 39,900 zeny....!!!	З усіма цими чудовими можливостями — лише 39,900 zeny....!!!
+...Just what are you trying to imitate...	...Кого ти взагалі намагаєшся копіювати...
+Important thing is, I've made it!!	Головне — я це зробив!!
+Well, Seeing is believing.	Що ж, краще раз побачити.
+Take a look.	Поглянь.
+- He handed over the small ring. -	- Він простягнув маленький перстень. -
+The name is 'the Ring of Wise King'. I designed it after the Ring used by ancient king to communicate with animals.	Назва — «Перстень Мудрого Короля». Я сконструював його за зразком Персня, яким стародавній король спілкувався з тваринами.
+Do not just look at it like any other rings. You see this small gem here? This socket which holds a gem and a ring part are precisely crafted, it will transform a magical power wave to electric signal and trasmit it directly to our brain.	Не дивись на нього, як на будь-який інший перстень. Бачиш цей маленький самоцвіт? Гніздо, що тримає самоцвіт, і обідок точно виготовлені: вони перетворюють хвилю магічної сили на електричний сигнал і передають його прямо в наш мозок.
+Since this electric signal is same as the signal used by our body's nerve system, it will enable us to understand and use the language fluently.	Оскільки цей електричний сигнал такий самий, як сигнал нервової системи нашого тіла, він дає змогу вільно розуміти мову й користуватися нею.
+Once this translator gets popularized, it'd be just a matter of time for us to advance into the other world. Well, the problem is...we don't have enough quantity yet...	Щойно цей перекладач пошириться, наш вихід в інший світ стане лише справою часу. Ну, проблема в тому...що їх у нас ще замало...
+Anyways, now we've got the idea, I will give you this first piece of work.	Хай там як, ідея в нас тепер є, тож я дам тобі цей перший виріб.
+Thank you for helping us out.	Дякую, що допоміг нам.
+I hope this ring would be a big help for your journey through the other world.	Сподіваюся, цей перстень дуже допоможе тобі в мандрах іншим світом.
+- He has scattered mechanical parts -	- Він розкидав механічні деталі -
+- all over the room and so wrapped up -	- по всій кімнаті й так поринув -
+- in his work -	- у свою роботу -
+- I might get bitten if I bother him -	- що може й покусати, якщо його потурбувати -
+- Let's leave him alone -	- Залишмо його в спокої -
+Thank you for your help.	Дякую за допомогу.
+Do you know about the Ring of Ancient Wise King? If you wear that Ring, you could talk to an animal.	Знаєш про Перстень Стародавнього Мудрого Короля? Якщо вдягнеш цей Перстень, зможеш говорити з твариною.
+I don't know if it is a legend based on a truth or not... something like that will come in handy.	Не знаю, чи ця легенда заснована на правді... така річ дуже б знадобилася.
+By the way, Who are you? This building is under Commander's control. This place is not to be entered freely... Are you acquainted with our Commander?	До речі, хто ти? Ця будівля під контролем Командира. Сюди не можна заходити вільно... Ти знайомий з нашим Командиром?
+Are you looking for something to do? Perhaps I could use some help... Well, I don't know if you are trustworthy just yet.	Шукаєш, чим зайнятися? Може, мені знадобиться допомога... Хоча я ще не знаю, чи можна тобі довіряти.
+If you are good enough to solve some problems within the expedition camp, and carry out a mission given by Commander... then I think I could trust you.	Якщо ти достатньо вправний, щоб розв'язати кілька проблем у таборі експедиції й виконати місію від Командира... тоді, думаю, я зможу тобі довіряти.
+[Linguist Dictionary]	[Лінгвіст Словник]
+Language distinguishes humans from animals. Every single intellectual life form has their own language.	Мова відрізняє людей від тварин. Кожна розумна форма життя має свою мову.
+Language is a method / system which delievers one's feeling or thinking by voice or letters. Anyway, its purpose is to communicate.	Мова — це спосіб / система передавання почуттів чи думок голосом або письмом. Хай там як, її мета — спілкування.
+Difference between a language and a sound is that language is a socially implied promise by making common system of communication to make it possible to understand eachother.	Різниця між мовою й звуком у тому, що мова — це суспільна неявна домовленість, спільна система спілкування, що дає змогу розуміти одне одного.
+That Socially implied promise, if we could grasp the meaning of a system and structure, we will be able to understand other intellectual life form's language...	Якщо ми збагнемо зміст системи й структури цієї суспільної домовленості, то зможемо зрозуміти мову інших розумних форм життя...
+...................................And just who might you be?	...................................А ти хто такий?
+This is a restricted place under control of our Commander. No one could enter here without proper approval... Are you acquainted with our Commander?	Це закрите місце під контролем нашого Командира. Без належного дозволу сюди ніхто не може ввійти... Ти знайомий з нашим Командиром?
+Language is a distinctive feature of human race compared to animals. Every single intellectual life form has their own language.	Мова — відмітна риса людської раси порівняно з тваринами. Кожна розумна форма життя має свою мову.
+I am Me!	Я — це Я!
+I don't have a name to tell you!	У мене немає імені, щоб тобі назвати!
+What the heck?	Що за чортівня?
+If you are so bored, why don't you go fishing?	Якщо тобі так нудно, чому б не піти порибалити?
+Ah~ I've heard from our Commander about you. You've done much for the Midgard Alliance Camp. Anyways, what brings you here?	А~ Я чув про тебе від нашого Командира. Ти багато зробив для Табору Альянсу Midgard. Хай там як, що тебе сюди привело?
+I though I've confused you a bit...	Я думав, що трохи тебе збентежив...
+What were you doing?	Що ти робив?
+Confusion is a feeling that comes from distraction of one's mind when something that couldn't be predicted happens. I'm not a person who easily gets confused.	Збентеження — це почуття, що виникає, коли розум розсіюється через щось непередбачене. Я не з тих, кого легко збентежити.
+I'm a linguist from Arunafeltz. I'm a scholor who studies a system and a structure of every kinds of language in the world.	Я лінгвіст з Arunafeltz. Я вчений, що вивчає систему й структуру всіх мов світу.
+And...don't you think the reason man like me is here is that there's a predictable cause?	І...хіба тобі не здається, що така людина, як я, тут з передбачуваної причини?
+From what I heard, you've done much for the Midgarts Alliance Research Group.	Я чув, що ти багато зробив для Дослідницької групи Альянсу Midgarts.
+And while you were helping us, I believe you've seen and visited many places here in the other world.	І, допомагаючи нам, ти, певно, бачив і відвідав багато місць тут, в іншому світі.
+Have you met the other world's people by any chance?	Ти випадково не зустрічав мешканців іншого світу?
+Looks like you haven't encountered them yet.	Схоже, ти їх ще не зустрічав.
+Rumor here says that there's a fairy-looking and a giant wood people living out in the fields next to our camp here.	Тут ходять чутки, що в полях біля нашого табору живуть схожий на фей народ і народ дерев'яних велетнів.
+Apparently these people are speaking in a strange languages that we humans can't understand...but no one seems to be able to remember how their languages sound like.	Кажуть, ці народи говорять дивними мовами, яких ми, люди, не розуміємо...але ніхто, здається, не може згадати, як ці мови звучать.
+A NEW language!! This is an exciting discovery for a linguist like myself, but as you know, there's dangerous monsters outside... It's not possible for a mere scholor to go out wandering around.	НОВА мова!! Для лінгвіста, як я, це захопливе відкриття, але, як ти знаєш, надворі небезпечні монстри... Простому вченому не можна блукати там.
+I've said this much, I think you'd be able to guess what I'm going to ask you to do.	Я стільки сказав, що, гадаю, ти здогадуєшся, про що я тебе попрошу.
+The Alliance Research Group has great interest in other intelligent life. Each country's secret agents are making every effort to communicate with those two races, there's just not enough information.	Дослідницька група Альянсу дуже цікавиться іншим розумним життям. Таємні агенти кожної країни щосили намагаються спілкуватися з цими двома расами, але відомостей просто замало.
+Do me a favor and go outside of the camp, find the fairies and wooden giants, and remember everything that they are saying, word for word so that I can hear what their language sounds like.	Зроби мені послугу: вийди за межі табору, знайди фей і дерев'яних велетнів і запам'ятай усе, що вони кажуть, слово в слово, щоб я почув, як звучить їхня мова.
+From the look on your face, I think you have something crossed in your mind.	З виразу твого обличчя, здається, у тебе щось на думці.
+You are back!	Ти повернувся!
+So, What were they saying?	То що вони казали?
+Of course you remember them exactly as what they've said, right?	Ти ж, звісно, запам'ятав їх точно так, як вони казали, так?
+Now, let's start with the Fairies! What is the fairy's language like? Please write them down here sentence by sentence!	Тепер почнімо з Фей! Яка мова фей? Будь ласка, запиши її тут речення за реченням!
+Mmm... Hmm...?	М-м... Гм...?
+I see...?	Зрозуміло...?
+So...If we put'em together,	Отже...Якщо скласти їх докупи,
+It'd be like this.	вийде ось так.
+You sure this is exactly what they've said?	Ти певен, що вони казали саме це?
+I can't understand anything from this...	Я нічого з цього не розумію...
+Would you please go back again and check if it is exactly what they were saying?	Будь ласка, повернися ще раз і перевір, чи вони казали саме це.
+Good. then next is the Wooden Giants! What's their language like? Write them down sentence by sentence just as you did with the Fairy's.	Добре. Тепер Дерев'яні Велетні! Яка їхня мова? Запиши її речення за реченням, як і мову Фей.
+This is it?	Це все?
+So, If we put'em together,	Отже, якщо скласти їх докупи,
+It will be like this.	вийде ось так.
+Hmm...I don't get the idea...	Гм...Не розумію суті...
+.Hmm....Hm..I see...	.Гм....Гм..Зрозуміло...
+....Ummmm...	....М-м-м...
+- Dictionary stared at the paper intently. -	- Словник пильно дивився на папір. -
+According to the Expedition Camp's investigation, there is a different ethnic race that is similar to fairy's, along with a different ethnic race that is similar to giants.	За даними розвідки Табору Експедиції, існують окремі народи: один схожий на фей, інший — на велетнів.
+It is said that they are using a language that cannot be understood by people from Midgart... ...Although we all say this, nobody is able to remember their conversation / words.	Кажуть, вони говорять мовою, якої люди з Midgart не розуміють... ...Хоча всі це кажуть, ніхто не може згадати їхніх розмов / слів.
+A New language!!! As a linguist, I cannot sit here. But outside, there are many different monsters, as a scholar, it is too dangerous to go outside.	Нова мова!!! Як лінгвіст, я не можу тут сидіти. Але надворі багато різних монстрів, ученому виходити туди надто небезпечно.
+and as our conversation has reached this point, you should have an idea of my request, right?	і раз наша розмова дійшла до цього, ти вже маєш уявляти, про що я прошу, так?
+The Tripple Alliance Research Group is very interested in other intelligent life. In order to try and talk to them, national officials have carried out secret effort in every possible way. However, because of lacking information, they are facing difficulties.	Дослідницька група Потрійного Альянсу дуже цікавиться іншим розумним життям. Щоб спробувати з ними поговорити, державні посадовці таємно докладали всіх можливих зусиль. Але через брак відомостей стикаються з труднощами.
+If you've encountered those races around the Expedition Camp, you must memorize their conversation! Then report back to me!	Якщо зустрінеш ці раси біля Табору Експедиції, обов'язково запам'ятай їхню розмову! А потім доповідай мені!
+He looks serious, Let's leave him alone	Він виглядає серйозним, залишмо його в спокої
+Talk to him	Заговорити з ним
+Ahhhhhhh!!!!!!!!	А-а-а-а-а!!!!!!!!
+Have you figured something out?	Ти щось з'ясував?
+I....CAN'T! UNDERSTAND IT!!!	Я....НЕ! РОЗУМІЮ ЦЬОГО!!!
+Whaaaat~~iiis~~ thiiis~~~ Just how do you read thisssssss~~~ I can't understand a single rule in this~~~~ Huh?	Щоо~~це~~ таакеее~~~ Як це взагалі читааати~~~ Не розумію в цьому жодного правила~~~~ Га?
+Hmph!	Хм!
+He looks serious. Let's leave him alone.	Він виглядає серйозним. Залишмо його в спокої.
+Ask him what's going on.	Спитати, що відбувається.
+...................Hmph...	...................Хм...
+Ah! Well, It's not as easy as I thought. These languages can't be heard anywhere on the Midgard Continent. No known phonetic rules seem to apply here.	А! Що ж, це не так легко, як я думав. Цих мов ніде не почуєш на Континенті Midgard. Жодні відомі фонетичні правила тут, здається, не діють.
+It's hard to grasp their rule or system, and before everything else, I don't even know if this pronounciation is right. I've never heard of this kind of pronounciation.	Важко збагнути їхні правила чи систему, а насамперед я навіть не знаю, чи правильна ця вимова. Я ніколи не чув такої вимови.
+Ah, right, I heard that a ^0000ffRune-Midgarts Magician^000000 knows a way to conduct research based on a sample of language, would you go and ask him to help me?	А, точно, я чув, що ^0000ffМаг з Rune-Midgarts^000000 знає спосіб проводити дослідження за зразком мови, сходиш попросити його мені допомогти?
+The ^0000ffRune-Midgarts Magician^000000 is wandering inside of the Expedition Camp.	^0000ffМаг з Rune-Midgarts^000000 блукає Табором Експедиції.
+It's difficult to continue on a research without some more samples of language. Please do my favor.	Важко продовжувати дослідження без нових зразків мови. Будь ласка, зроби мені послугу.
+I heard that ^0000ffRune Midgarts Magician^000000 knows a way to conduct a research from a sample of language, would you go see him and ask him to help me?	Я чув, що ^0000ffМаг з Rune Midgarts^000000 знає спосіб проводити дослідження за зразком мови, сходиш до нього й попросиш мені допомогти?
+The ^0000ff Rune Midgarts Magician^000000 is wandering inside of the Expedition Camp.	^0000ff Маг з Rune Midgarts^000000 блукає Табором Експедиції.
+It's difficult to continue this research without some more samples of language. Please do my favor.	Важко продовжувати це дослідження без нових зразків мови. Будь ласка, зроби мені послугу.
+- The Linguist is writing on a paper as if he's obsessed by something -	- Лінгвіст пише на папері, наче чимось одержимий -
+...Oh, Hello there.	...О, привіт.
+I heard that you brought us a Gem with the other world's language recorded within it. Thanks to your help, decoding process is going well.	Я чув, що ти приніс нам Самоцвіт із записаною мовою іншого світу. Завдяки твоїй допомозі розшифрування йде добре.
+Actually, it's going TOO well...	Насправді воно йде НАДТО добре...
+It's a wonder that at the moment when I heard that language first-hand I could decode it flawlessly in spite of myself. It must be the blessing of Goddess Freya.	Диво, що щойно я почув цю мову на власні вуха, як мимоволі бездоганно її розшифрував. Мабуть, це благословення Богині Фреї.
+But the problem is...	Але проблема в тому...
+How are we going to put together this tremendous data and make it into a portable translator... I just can't figure out how.	Як нам звести ці величезні дані докупи й зробити з них портативний перекладач... Просто не можу збагнути.
+I wonder what the Mechanic Engineer from the Schwaltzvalt Republic would think... Would you be kind to go ask him?	Цікаво, що думає Інженер-механік з Республіки Schwartzvald... Будь ласкавий, сходи спитай його.
+Just how are we going to put together these tremendous data and make it into a portable translator...I just can't figure out how.	Як нам звести ці величезні дані докупи й зробити з них портативний перекладач...Просто не можу збагнути.
+I wonder what the Mechanic Engineer from the Republic of Schwartzwalt would think...Would you be kind to go ask him?	Цікаво, що думає Інженер-механік з Республіки Schwartzvald...Будь ласкавий, сходи спитай його.
+So, Finally we were able to make a translator!	Отже, нарешті ми змогли зробити перекладач!
+How is it working? Isn't there any problem with it?	Як він працює? З ним немає проблем?
+I hope this translator would help you with your journey.	Сподіваюся, цей перекладач допоможе тобі в мандрах.
+However, Although using a translator is important, the basics of language and communication is that you should try to understand others.	Проте, хоча перекладач і важливий, основа мови й спілкування — намагатися розуміти інших.
+You should not just rely everything on a mere machine...don't forget to be understanding. Enjoy your journey in the otherworld with that translator.	Не покладайся в усьому на просту машину...не забувай бути чуйним. Насолоджуйся мандрами іншим світом із цим перекладачем.
+[Magician Whisper]	[Маг Віспер]
+To store a tremendous amount of information, well, it's impossible with existing technology.	Зберегти величезний обсяг інформації, ну, з наявними технологіями неможливо.
+Ancient Rune Midgarts Kingdom used a some kind of magic onto a magical gem to store large information...Using a gem as a storage...	Стародавнє Королівство Rune Midgarts використовувало якусь магію на магічному самоцвіті, щоб зберігати велику інформацію...Самоцвіт як сховище...
+Oh, pardon me, you have such a comfortable atmosphere and I involuntarily spoke to you. Who might you be?	О, вибач, у тебе така приємна аура, що я мимоволі заговорив із тобою. Хто ти?
+The Ancient Rune-Midgarts Kingdom used some kind of magic on a magical gem to store large amounts of information... Using a gem as storage...	Стародавнє Королівство Rune-Midgarts використовувало якусь магію на магічному самоцвіті, щоб зберігати великі обсяги інформації... Самоцвіт як сховище...
+Uh, Mr. Dictionary sent...	Е, мене прислав пан Словник...
+Oh? You mean that Linguist from the Arunafeltz. And that means we need a Recorded Language Sample.	О? Ти про того Лінгвіста з Arunafeltz. Отже, нам потрібен Записаний Зразок Мови.
+Hmmm... Actually, I've buried magical gems which records sound waves with its magical power, near their territory...to gather information about their language.	Гм... Взагалі-то я закопав біля їхньої території магічні самоцвіти, що записують звукові хвилі своєю магічною силою...щоб зібрати відомості про їхню мову.
+But, Assassins who were in charge of burying those gems... They are working on some other mission, so they can't go and retrieve those gems.	Але Вбивці, що відповідали за закопування тих самоцвітів... Вони виконують іншу місію, тож не можуть піти й забрати ті самоцвіти.
+Without someone do us a favor and retrieve those gems, there's no way I could give you the sample.	Якщо ніхто не зробить нам послугу й не забере ті самоцвіти, я ніяк не зможу дати тобі зразок.
+Then should I come back later?	То мені прийти пізніше?
+What if I go and retrieve them?	А якщо я піду й заберу їх?
+.............Sure, you could wait for 100 years...	.............Звісно, можеш почекати років зі 100...
+Ah, No, No, It's nothing.	А, ні, ні, нічого.
+If you could do that, it will save us whole lot of time and that'd be good for us! Wouldn't it? Don't you think so?	Якщо зможеш це зробити, це заощадить нам купу часу, і нам це буде на руку! Хіба ні? Як гадаєш?
+I belive you've met those two alien races out there?	Гадаю, ти зустрічав ті дві чужинські раси надворі?
+Assassins buried Magical Gems near their villages without them noticing.	Вбивці непомітно для них закопали Магічні Самоцвіти біля їхніх сіл.
+First Gem is buried under the Mushroom-like structure near Fairy's village.	Перший Самоцвіт закопано під схожою на гриб спорудою біля села Фей.
+And the Second Gem is buried under the tree near Giant's village.	А Другий Самоцвіт закопано під деревом біля села Велетнів.
+Bring back those two gems and that would help me greatly.	Принеси ці два самоцвіти, і це мені дуже допоможе.
+Well, I can't force you to do it if you are too busy with other matters...	Що ж, не можу тебе змушувати, якщо ти надто зайнятий іншими справами...
+There's an old saying, The one who's thirsty will dig for a well...	Є стара приказка: хто хоче пити, той і копає криницю...
+I almost forgot! You should be careful when you dig for the Gem.	Ледь не забув! Будь обережний, коли копатимеш Самоцвіт.
+Assassins installed a trap to protect Gems as they bury them.	Вбивці, закопуючи Самоцвіти, встановили пастку, щоб їх захистити.
+Wow, You are back already!	Ого, ти вже повернувся!
+Well then, let me see them!	Що ж, дай-но їх подивитися!
+- As you handed over the Gem, -	- Коли ти передав Самоцвіт, -
+- he examined it throughly-	- він ретельно його оглянув-
+There's lots of noises caught in, but I think I could extract a voice in no time.	Туди потрапило багато шуму, але, думаю, я швидко виділю голос.
+I will extract a voice recorded in this gem and send them to the Linguist from Arunafeltz.	Я виділю голос, записаний у цьому самоцвіті, і надішлю його Лінгвісту з Arunafeltz.
+It looks like there's many kind of convenient machines. Voices I've extracted can be sent directly to the Linguist from Arunafeltz by using this recording machine.	Схоже, тут багато зручних машин. Виділені голоси можна надіслати прямо Лінгвісту з Arunafeltz цією записувальною машиною.
+So I will be ok by on my own. Thank you for your trouble.	Тож я впораюся сам. Дякую за клопіт.
+Ah, that was quick.	А, швидко ти.
+Please give meh the gem. I will extract the voice record inside the gem, then give it to the Linguist from Arunafeltz.	Будь ласка, дай мені самоцвіт. Я виділю голосовий запис із самоцвіту й передам його Лінгвісту з Arunafeltz.
+...... But.... where's the gem?	...... Але.... де самоцвіт?
+Well, if you are not busy at the time, please go check how's the Linguist from Arunafeltz's research is coming up.	Що ж, якщо ти зараз не зайнятий, будь ласка, сходи перевір, як просувається дослідження Лінгвіста з Arunafeltz.
+I should be working on extracting voice data and send them to the Linguist from Arunafeltz.	Мені треба виділяти голосові дані й надсилати їх Лінгвісту з Arunafeltz.
+Hmm...There's more data than we thought...	Гм...Даних більше, ніж ми думали...
+Of course it is a piece of cake to turn data into magical power and put'em into a gem...Most important thing is, I don't know if there's a jewl that has enough storage space to store that much of data...	Звісно, перетворити дані на магічну силу й вкласти в самоцвіт — дрібниця...Головне, я не знаю, чи є коштовний камінь, у якому вистачить місця для стількох даних...
+I heard that cold side of a field outside of the Expedition Camp, ^0000ff Mysterious Ore that can't be found in the Midgart.	Я чув, що в холодній частині поля за межами Табору Експедиції є ^0000ff Загадкова Руда, якої не знайти в Midgart.
+Only if we could find that ore, it would make this work much easier... What do you think about that? Do you think you could go and find one for me?	Якби тільки знайти ту руду, ця робота стала б набагато легшою... Що скажеш? Гадаєш, зможеш піти й знайти її для мене?
+While you are gone, I will organize the data to put into the Gem.	Поки тебе не буде, я впорядкую дані, щоб вкласти їх у Самоцвіт.
+Oh! Is this that ore?	О! Це та руда?
+This sure is interesting. It has not been refined yet, but I can sense mysterious power from this ore.	Справді цікаво. Її ще не очищено, але я відчуваю в цій руді загадкову силу.
+It's something like... the special wave with a life force.	Щось на зразок... особливої хвилі з життєвою силою.
+Let's test and see see how much magical power it could store.	Перевірмо, скільки магічної сили вона може вмістити.
+- He closed his eyes and chanted a spell -	- Він заплющив очі й промовив заклинання -
+- with the ore on his hand. -	- тримаючи руду в руці. -
+Lumos Nox Densaugeo Dissendium Diffindo Engorgio Mobiliarbus Expecto patronum!!!!	Lumos Nox Densaugeo Dissendium Diffindo Engorgio Mobiliarbus Expecto patronum!!!!
+Wow!!! Th, This is unbelievable!	Ого!!! Н, неймовірно!
+An ore with this much storage space, only a size of fingernail could store both of two languages!	Руда з таким обсягом пам'яті: шматочок завбільшки з ніготь вміщує обидві мови!
+Could you wait for a minute?	Можеш хвилинку почекати?
+Take some rest while I craft this ore into a gem and put the magical data into it. You look exhausted...	Відпочинь, поки я перетворю цю руду на самоцвіт і вкладу в нього магічні дані. Ти виглядаєш виснаженим...
+I heard that the cold side of the field outside of the Expedition Camp has a Unidentified Mineral that can't be found in Rune Midgard.	Я чув, що в холодній частині поля за межами Табору Експедиції є Невідомий Мінерал, якого не знайти в Rune Midgard.
+- His face turned a bit pale, -	- Його обличчя трохи зблідло, -
+- He looked pleased as he saw you -	- Він зрадів, побачивши тебе -
+Ah! Just in time!	А! Саме вчасно!
+I've just finished infusing the magical power.	Я щойно закінчив вкладати магічну силу.
+From now on, it's up to the Mechanic Engineer from Schwartzwalt to combined this gem with a machine to make it work as a real-time translator.	Відтепер справа за Інженером-механіком із Schwartzwalt: поєднати цей самоцвіт із машиною, щоб він працював як перекладач у реальному часі.
+I will ask you one last favor.	Попрошу тебе про останню послугу.
+Please deliver this crafted gem to the Mechanic Engineer from Schwartzwalt.	Будь ласка, віднеси цей оброблений самоцвіт Інженеру-механіку з Schwartzwalt.
+I'm really sorry to ask you so many favors..., Ah...I've used up too much magical power...I should rest for a while.	Мені справді шкода, що прошу тебе про стільки послуг..., Ах...Я витратив забагато магічної сили...Мені треба трохи відпочити.
+- ^0000ff Received the Crafted Gem ^000000 -	- ^0000ff Отримано Оброблений Самоцвіт ^000000 -
+- ^0000ff from Whisper !!^000000 -	- ^0000ff від Віспера !!^000000 -
+- He looks so sleepy and said -	- Він дуже сонний і каже, -
+- as he rubbing his closing eyes. -	- протираючи очі, що злипаються. -
+How's the translator making process going?	Як просувається виготовлення перекладача?
+I've just received a message that the translator is finished!	Я щойно отримав повідомлення, що перекладач готовий!
+We are short on the amount just yet, still it will make our advance to the other world easier!	Їх у нас ще замало, та все ж це полегшить наш вихід в інший світ!
+- Under a round pile of earth, -	- Під круглою купкою землі -
+- there's a Red Gem -	- лежить Червоний Самоцвіт, -
+- half-buried. -	- напівзакопаний. -
+Dig out the Gem	Викопати Самоцвіт
+- You overspread some earth over the Gem -	- Ти присипав Самоцвіт землею -
+- and left the Gem as it was. -	- і залишив Самоцвіт як був. -
+...What the heck am I doing now...	...Що я, в біса, зараз роблю...
+- You dug up a pile of earth -	- Ти розкопав купку землі -
+- and pulled out the Red Gem -	- і витяг Червоний Самоцвіт -
+- As you dug up a pile of earth, -	- Коли ти розкопав купку землі, -
+- a Thief Bug attacks you! -	- на тебе напав Thief Bug! -
+What the heck is this?!?!?!	Що це, в біса, таке?!?!?!
+- Small pile of earth -	- Маленька купка землі, -
+- which you dug up the Red Gem -	- з якої ти викопав Червоний Самоцвіт -
+- there's a Blue Gem -	- лежить Синій Самоцвіт -
+- and pulled out the Blue Gem -	- і витяг Синій Самоцвіт -
+- which you dug up the Blue Gem -	- з якої ти викопав Синій Самоцвіт -
+[Plot13 Translator Quest Preparation]	[Підготовка до квесту Перекладача Plot13]
+Input password.	Введіть пароль.
+[EP 13 Translator Quest Preparation]	[Підготовка до квесту Перекладача EP 13]
+Cancelled	Скасовано
+What you want?	Що бажаєте?
+Finish quest	Завершити квест
+Accept fairy / giant meetup quest	Прийняти квест зустрічі з феями / велетнями
+Acquired the report's quest completion item	Отримано предмет завершення квесту звіту
+Start Quest?	Почати квест?
+Accept the fairy / giant meetup quest	Прийняти квест зустрічі з феями / велетнями
+Please try again	Будь ласка, спробуйте ще раз
+[Dr. Lifeguard]	[Доктор Лайфгард]
+Recently, it seems like my skin is becoming really dry.	Останнім часом моя шкіра, здається, дуже сохне.
+I don't know if it's caused by the cold weather or our chronic disease getting worse.	Не знаю, чи це через холодну погоду, чи наша хронічна хвороба загострюється.
+It hasn't been too long since we administered the Bradium, so why.	Минуло не так багато часу відтоді, як ми ввели Bradium, то чому ж.
+Huu... You see, we are afraid of such things... What a hard life.	Ху... Розумієш, ми такого боїмося... Яке тяжке життя.
+A chronic disease?	Хронічна хвороба?
+Bradium?	Bradium?
+We Sapha, who are descendants of Hwergelmir, survived and rebuilt the Giant tribe in the flood of the blood of Ymir.	Ми, Сафа, нащадки Hwergelmir, вижили й відродили плем'я Велетнів у потопі крові Ymir.
+For no apparent reason, we developed a chronic disease that makes our bodies dry and harden over time just like an old tree.	Без видимої причини в нас розвинулася хронічна хвороба, через яку наші тіла з часом сохнуть і твердіють, наче старе дерево.
+I think that this is the curse of Ymir who bled by the gods?	Гадаю, це прокляття Ymir, якого скривавили боги?
+But we couldn't just wait for death to slowly creep up on us and exterminate our entire race.	Але ми не могли просто чекати, поки смерть повільно підкрадеться й винищить усю нашу расу.
+To heal this rare disease the smartest Sapha studied and studied.	Щоб вилікувати цю рідкісну хворобу, найрозумніші Сафа вчилися й вчилися.
+What they found was that by injecting a refined Bradium, which is buried around Jotunheim, it can postpone the progression of the disease.	Вони з'ясували, що ін'єкція очищеного Bradium, який залягає довкола Jotunheim, може відстрочити розвиток хвороби.
+So all of the giants of Sapha established their towns around mines to get Bradium easier.	Тож усі велетні Сафа заснували свої міста довкола копалень, щоб легше добувати Bradium.
+It seems the amount of buried Bradium is enough.	Схоже, покладів Bradium досить.
+But for the eternal prosperity of our tribe, and to make the vaccine for this incurable disease, we have to study more and more.	Але заради вічного процвітання нашого племені й щоб створити вакцину від цієї невиліковної хвороби, ми мусимо вчитися ще й ще.
+Bradium is the stem of our life.	Bradium — стрижень нашого життя.
+But the buried Bradium will be exhausted someday, so we Scientists have to find an alternative for our descendants.	Але поклади Bradium колись вичерпаються, тож ми, Науковці, мусимо знайти заміну для наших нащадків.
+Recently, we've learned that there are various minerals in the human world Midgard.	Нещодавно ми дізналися, що у світі людей, Midgard, є різні мінерали.
+Now the world called Midgard is	Тепер світ під назвою Midgard
+like a holy place for us,	для нас наче святе місце,
+which can bring the wind of	що може принести нам вітер
+revolution for us.	перемін.
+Contact with Midgard	Контакт із Midgard
+must be the lead of Hwergelmir	мабуть, є провидінням Hwergelmir
+for us, the Sapha which has such	для нас, Сафа, з нашим таким
+a closed-off society.	замкненим суспільством.
+I'll draw a result that can	Я досягну результату, що
+satisfy his lead!	виправдає його провидіння!
+The future of the Sapha is up to you.	Майбутнє Сафа залежить від тебе.
+I do not have any need of your help right now.	Зараз мені не потрібна твоя допомога.
+Recently, someone who came from Schwaltzvalt gave me a small mineral as a gift from his home town when he saw our study of Bradium.	Нещодавно хтось із Schwartzvald, побачивши наше дослідження Bradium, подарував мені маленький мінерал зі своїх рідних місць.
+I can't say for sure until now,	Поки що не можу сказати напевно,
+but this mineral seems to have	але цей мінерал, схоже, має
+many interesting features.	багато цікавих властивостей.
+As I examine this mineral	Що більше я досліджую
+more and more, it's really	цей мінерал, то ясніше бачу, що він
+different from the one in Jotunheim.	зовсім не такий, як у Jotunheim.
+This mineral must be helpful	Цей мінерал, мабуть, допоможе
+to make a new vaccine!	створити нову вакцину!
+But the amount of the mineral	Але мінералу
+is too little to make a	надто мало, щоб зробити
+preparation for the	препарат для
+examination.	дослідження.
+You said you're from Rune Midgard, right? Do you think you can bring me a little bit more of that mineral..	Ти ж казав, що ти з Rune Midgard, так? Гадаєш, зможеш принести мені ще трохи цього мінералу..
+He said it's from	Він сказав, що це з
+^FF0000Mt. Mjolnir^000000.	^FF0000Mt. Mjolnir^000000.
+I think ^FF000010^000000 would be enough.	Думаю, ^FF000010^000000 вистачить.
+I'll give you this portable toolbox.	Дам тобі цей портативний набір інструментів.
+Things like a detector and a little hammer for mining minerals are included in this toolbox.	У цьому наборі є, наприклад, детектор і маленький молоток для видобутку мінералів.
+Take it, it shold be	Візьми, він має
+helpful in collecting	допомогти зібрати
+the minerals I need.	потрібні мені мінерали.
+^FF0000Abyss Lake^000000.	^FF0000Abyss Lake^000000.
+I think ^FF00005^000000 would be enough.	Думаю, ^FF00005^000000 вистачить.
+^FF0000Thor Volcano^000000.	^FF0000Thor Volcano^000000.
+Oh! Yes, that's it!	О! Так, це воно!
+This much will be enough!	Цього вистачить!
+These are coins of the Manuk.	Це монети Manuk.
+This may not be much, but if you collect more, they can be used to buy some items from our merchants.	Це небагато, але якщо збереш більше, на них можна купити речі в наших торговців.
+If you want to help my study for the sake of the Sapha, come to me at any time.	Якщо хочеш допомогти моєму дослідженню заради Сафа, приходь до мене будь-коли.
+I will be very happy for any help you can give.	Я буду дуже радий будь-якій допомозі.
+Pdh doud pjfdd	Pdh doud pjfdd
+fo pdi Wrdpp doff	fo pdi Wrdpp doff
+- Just arrived at Mt. Mjolnir. I think I can find the mineral by using the Mineral Detector in the Portable Toolbox. -	- Щойно прибув на Mt. Mjolnir. Думаю, я зможу знайти мінерал за допомогою Детектора Мінералів із Портативного Набору Інструментів. -
+Check current location.	Перевірити поточне місце.
+- You pressed the button of the detector. -	- Ти натиснув кнопку детектора. -
+[Mineral Detector]	[Детектор Мінералів]
+Bee beep -	Пі-пі -
+- You decide to do nothing. -	- Ти вирішуєш нічого не робити. -
+- I can see some different colored minerals where the detector pointed to. This must be the mineral that Mr. Lifeguard told me about. -	- Там, куди вказав детектор, видно мінерали іншого кольору. Мабуть, це той мінерал, про який казав пан Лайфгард. -
+Mine minerals.	Видобути мінерали.
+Clang! Clang! Clang! Clang!	Дзень! Дзень! Дзень! Дзень!
+- You failed to mine minerals. -	- Тобі не вдалося видобути мінерали. -
+- You succeeded to mine minerals. -	- Тобі вдалося видобути мінерали. -
+- I think I have enough minerals. -	- Думаю, мінералів у мене досить. -
+- Nothing's found. -	- Нічого не знайдено. -
+- Just arrived at Abyss Lake. I think I can find the mineral by using the Mineral Detector in the Portable Toolbox. -	- Щойно прибув на Abyss Lake. Думаю, я зможу знайти мінерал за допомогою Детектора Мінералів із Портативного Набору Інструментів. -
+- Just arrived at Thor Volcano. I think I can find the mineral by using the Mineral Detector in the Portable Toolbox. -	- Щойно прибув на Thor Volcano. Думаю, я зможу знайти мінерал за допомогою Детектора Мінералів із Портативного Набору Інструментів. -
+[Grenouille]	[Ґренуй]
+I've heard that some strangers from Rune Midgard are around here, it must be you.	Я чув, що десь тут є чужинці з Rune Midgard, мабуть, це ти.
+I'm Grenouille, a scientist.	Я Ґренуй, науковець.
+It's been a long time since	Минуло багато часу відтоді,
+the Laphine built the Splendide camp here	як Лафіни збудували тут табір Splendide
+and confronted each other.	і почалося протистояння.
+A number of soldiers who	Чимало воїнів, що
+left their hometown Alfheim are	покинули рідний Alfheim,
+restraining them with fighting against	стримують їх, борючись із
+the harsh cold of Jotunheim	суворим холодом Jotunheim,
+for the holy duty and the faith to	заради святого обов'язку й віри,
+stop the evil attempts to	щоб зупинити лихі спроби
+sickening Yggdrasil.	занапастити Yggdrasil.
+They're well trained soldiers,	Вони добре навчені воїни,
+and their captains hold them in high esteem,	і їхні командири дуже їх шанують,
+so they're enjoying a	тож живеться їм там
+comfortable life there.	досить зручно.
+But there's a saying that	Але, як кажуть,
+constant dripping water	крапля камінь
+wears away the stone.	точить.
+Continuous small battles without big progression	Безперервні дрібні бої без великих зрушень
+makes the soldiers in Splendide exhausted.	виснажують воїнів у Splendide.
+One day, someone began to sing	Одного дня хтось заспівав
+a song of Alfheim, that spread rapidly...	пісню Alfheim, і вона швидко поширилася...
+Now they strongly	Тепер вони дуже
+miss their hometown.	сумують за домом.
+I was so worried about them and	Я дуже за них хвилювався, і
+I finally found a way to	нарешті знайшов спосіб
+save them from the deep sadness.	врятувати їх від глибокого смутку.
+I hope you to help me to do that.	Сподіваюся, ти допоможеш мені в цьому.
+There's a Laphine General	Є Лафінська генералка,
+who is called Flowery,	на ім'я Флаурі,
+in Splendide.	у Splendide.
+She is a collecting maniac,	Вона манячка колекціонування,
+so her house is always	тож у її домі завжди
+in a mess with miscellaneous	безлад від усяких
+things. Flowery must have	дрібниць. У Флаурі мають бути
+seeds from the flowers	насінини квітів
+of Alfheim.	з Alfheim.
+I'll make the flower of	Я змушу квітку
+Alfheim open with the seed.	Alfheim розпуститися з насінини.
+The flower of their hometown.	Квітку їхньої батьківщини.
+There are some devices that purify	Є пристрої, що очищують
+the environment and have a function	довкілля й мають функцію,
+that can hasten the growth of plants.	що прискорює ріст рослин.
+Please bring me the flower of Alfheim that bloomed by the device.	Будь ласка, принеси мені квітку Alfheim, що розпустилася завдяки пристрою.
+The flower of Alfheim is not	Квітка Alfheim не настільки
+strong enough to keep it's life by	витривала, щоб жити,
+depending on the Splendide device,	покладаючись на пристрій Splendide,
+but ^FF0000the way^000000 can fill	але ^FF0000так^000000 вона зможе наповнити
+Splendide by it's scent like it never falls!	Splendide своїм ароматом, наче ніколи не зів'яне!
+Get a seed from Flowery,	Візьми насінину у Флаурі,
+and then use a Purifier	а потім скористайся Очищувачем,
+to make the seed blossom.	щоб насінина розквітла.
+Hoo, this is one of the	Ху, це одна з
+most common kinds of flowers.	найпоширеніших квітів.
+Haha, Don't worry.	Ха-ха, не хвилюйся.
+Common flowers like this can bring the familiarity of home back to the soldiers.	Такі звичайні квіти можуть повернути воїнам відчуття дому.
+For now, I'll extract a liquid that	Поки що я виділю дистилятором рідину,
+includes the scent of this flower by using a distiller.	що містить аромат цієї квітки.
+Making a ^3131FFPerfume^000000.	Роблю ^3131FFПарфуми^000000.
+Would you please wait a while?	Будь ласка, трохи почекай?
+Where is the flower?	Де квітка?
+- clitter-clatter -	- брязь-дзень -
+- Spraying something -	- Щось розпорошує -
+Not finished yet.	Ще не готово.
+Please wait a second.	Будь ласка, секундочку.
+Wow, finished!	Ого, готово!
+I think I'll call this perfume	Думаю, назву ці парфуми
+The ^3131FFSoul of Alfheim^000000!	^3131FFДуша Alfheim^000000!
+This perfume can relieve their minds by using	Ці парфуми можуть заспокоїти їх
+the scent of their hometown Alfheim.	ароматом рідного Alfheim.
+Though it's not a permanent solution, I think it will help them feel comfortable for now.	Хоч це й не остаточне рішення, думаю, поки що вони допоможуть їм почуватися затишніше.
+Here, I'll give you this perfume,	Ось, даю тобі ці парфуми,
+help the exhausted soldiers and	допоможи виснаженим воїнам і
+let me know the result, please!	розкажи мені про результат, будь ласка!
+Oh! How's the reaction of the soldiers?	О! Як відреагували воїни?
+Yes, they seemed to be happy.	Так, здається, вони були щасливі.
+But, it still made someone cry because he probably misses Alfheim.	Але хтось усе ж заплакав, мабуть, сумуючи за Alfheim.
+Oh! That means it works!	О! Отже, діє!
+This is my reward for you.	Це моя нагорода тобі.
+I hope this will be helpful to you.	Сподіваюся, вона тобі знадобиться.
+If you have something to talk to me about, come to me whenever. Nice to meet you, human from Rune Midgard.	Якщо захочеш про щось поговорити, приходь будь-коли. Радий знайомству, людино з Rune Midgard.
+Go and spray this perfume for the exhausted soldiers in Splendide!	Іди й розпорош ці парфуми для виснажених воїнів у Splendide!
+I hope this long battle will end soon.	Сподіваюся, ця довга битва скоро скінчиться.
+[High Laphine]	[Вищий Лафін]
+BurYurDath Ee NeKoIyaz er ModRuAlah Yee VeldDuDur Yee SeYurOsa U ReNudNud Ra 	BurYurDath Ee NeKoIyaz er ModRuAlah Yee VeldDuDur Yee SeYurOsa U ReNudNud Ra 
+DiebVrumDana er TingNothDim No RasVilHir Yu YurAdorShar Yu DanaVeldDur Ha VilModMe O SharThus	DiebVrumDana er TingNothDim No RasVilHir Yu YurAdorShar Yu DanaVeldDur Ha VilModMe O SharThus
+[Flowery]	[Флаурі]
+Huh? Seed of the flower of Alfheim?	Га? Насінина квітки Alfheim?
+Do I have that one? Hmm~	Чи є вона в мене? Гм~
+As you see, there're so many stuffs	Як бачиш, у моїй кімнаті
+in my room, so I don't know	стільки всього, що я не знаю
+exactly what I have	точно, що в мене є,
+or not in my room.	а чого немає.
+But I'll try to find cuz you came	Але я спробую знайти, бо ти прийшов
+here to help Grenouille	сюди допомогти Ґреную
+He's always pretend to tenacious,	Він завжди вдає з себе впертюха,
+but sometimes he help others well! Huhu!	але іноді добре допомагає іншим! Хі-хі!
+- rummaging -	- нишпорить -
+Wow! Come here!	Ого! Ходи сюди!
+I found a seed!	Я знайшла насінину!
+Hmm... But this one is	Гм... Але це одна з
+one of the most common and trifle	найпоширеніших і найпростіших
+kind in Alfheim, so you can find	видів у Alfheim, тож цю дику квітку
+this wild flower at anywhere...	можна знайти будь-де...
+This one would be ok?	Ця підійде?
+Umm.. But I don't have	Е-е.. Але в мене немає
+any other seed of flower..	інших насінин квітів..
+So, just bring this, here you are~	Тож просто візьми цю, ось~
+I gave you the seed, so it's up to you that what would you do with the seed.	Насінину я тобі дала, тож що з нею робити — вирішувати тобі.
+I feel dizzy when I look at my room.	У мене паморочиться в голові, коли дивлюся на свою кімнату.
+Yuuuum~	Ням-ням~
+Can you believe that right in front of us is a battle field? Though it's very silent and peaceful at the moment. So do I~	Віриш, що прямо перед нами поле бою? Хоча зараз тут дуже тихо й мирно. І мені теж~
+NeiKoFulo An DielOdesMush Or KoDanaOsa Ir FarBurnes Ir 	NeiKoFulo An DielOdesMush Or KoDanaOsa Ir FarBurnes Ir 
+NeOsaVa Mu BurVeTi Ra OsaDeh	NeOsaVa Mu BurVeTi Ra OsaDeh
+- You put the seed in the	- Ти поклав насінину в
+device and watched it	пристрій і спостерігав,
+as Grenouille told you. -	як казав Ґренуй. -
+- Booowoong -	- Бууу-уум -
+- When the lights gone,	- Коли світло згасло,
+a big flower of Alfheim was lied	у твоїй руці замість насінини
+in your hand, instead of the seed. -	лежала велика квітка Alfheim. -
+Where are the seeds?	Де насіння?
+[Exhausted Soldier]	[Виснажений воїн]
+Oh my hometown...	Ох, моя батьківщино...
+Use perfume.	Використати парфуми.
+Don't use perfume.	Не використовувати парфуми.
+(Spray-)	(Пшик-)
+Umm... This is...	Гм... Це...
+I can feel the scent of Alfheim.	Я відчуваю аромат Alfheim.
+My hometown Alfheim!	Мій рідний Alfheim!
+Ahh! Feeling much better!	Ах! Набагато краще!
+CyaResehr	CyaResehr
+Want to take a rest...	Хочу відпочити...
+What happen?	Що сталося?
+Feel better suddenly! I'm so happy now!	Раптом полегшало! Я така щаслива!
+Let's go to work!	До роботи!
+My hometown Alfheim...	Мій рідний Alfheim...
+Let's beat Sapha and go back home!	Здолаймо Сафа й повернімося додому!
+Huu...	Ху...
+Ahh! Feels like at home!!	Ах! Наче вдома!!
+Yes, Splendide also a part of Alfheim!	Так, Splendide теж частина Alfheim!
+Go Laphines!	Уперед, Лафіни!
+ - Hold on!! -	 - Стривай!! -
+ - You are carrying too many different items - 	 - У тебе забагато різних речей -
+ - You cannot receive the reward - 	 - Ти не можеш отримати нагороду -
+ - Please use the Kafra service - 	 - Будь ласка, скористайся послугами Kafra -
+ - And try again. - 	 - І спробуй ще раз. -
+[Industrious Man]	[Працьовитий чоловік]
+Hu~~	Ху~~
+That's pretty interesting...	Це досить цікаво...
+I will take note of it in my research papers.	Занотую це у своїх дослідницьких записах.
+write..write...	пишу..пишу...
+crunch..crunch...	хрум..хрум...
+ - He doesn't seem to recognize that I am standing next to him as he continues writing something. -	 - Він, схоже, не помічає, що я стою поруч, і далі щось пише. -
+Auch!!!	Ай!!!
+Who...who are you?!	Х...хто ти?!
+How long have you been standing there?	Скільки ти тут стоїш?
+Uh, I'm just passing by.	Е, я просто проходив повз.
+You look like you're busy with something.	Бачу, ти чимось зайнятий.
+See you~!!	Бувай~!!
+Uh!! Wait!!	А!! Стривай!!
+Your finger... Is that..?!	Твій палець... Це..?!
+ - He grabs your hand with a surprised look -	 - Він здивовано хапає тебе за руку -
+This is the ^0000FFRing of the Ancient Wise King^000000!!!!!	Це ж ^0000FFПерстень Стародавнього Мудрого Короля^000000!!!!!
+This has to be fate that I've met you!	Наша зустріч — це, мабуть, доля!
+My research is not going so well. The god of fate must have sent you to me. I'm sure of it!!	Моє дослідження йде не надто добре. Тебе, мабуть, прислав до мене бог долі. Я певен!!
+......What?!	......Що?!
+Would you like to help me with my search?	Допоможеш мені з моїми пошуками?
+What kind of search?	Які пошуки?
+Borrrring.	Нудно-о-о.
+To put it simply, I'm searching for fairies and giants that live around here.	Простіше кажучи, я шукаю фей і велетнів, що живуть десь тут.
+Though I believe they all live in the same place, they are sure to have different cultures.	Хоча я вважаю, що всі вони живуть в одному місці, культури в них, певно, різні.
+...first and foremost is proof of their existence.	...насамперед — доказ їхнього існування.
+Haha... I just know that I'm right!	Ха-ха... Я просто знаю, що маю рацію!
+So let's work together from this point on. Let me introduce myself.	Тож відтепер працюймо разом. Дозволь представитися.
+As you can see from my name tag, my name is ^0000FFBazett Teablack^000000.	Як бачиш з мого бейджа, мене звуть ^0000FFБазетт Тіблек^000000.
+OK, so what can I do for you?	Гаразд, то чим я можу допомогти?
+[Bazett]	[Базетт]
+Search Manuk and Splendide fields everyday for signs of the fairies or giants.	Щодня обшукуй поля Manuk і Splendide в пошуках слідів фей чи велетнів.
+It's not difficult.	Це не складно.
+So please share any information that you can gather as you travel through those areas.	Тож, будь ласка, ділися всіма відомостями, які зможеш зібрати, мандруючи тими місцями.
+Hopefully I can find what I am looking for with the information you can find.	Сподіваюся, з твоїми відомостями я знайду те, що шукаю.
+...........Why!!!!!	...........Чому!!!!!
+Well if you decide to change your mind, come back to me.	Що ж, якщо передумаєш, повертайся до мене.
+Gthgh sdsWryi	Gthgh sdsWryi
+Apeu hjsu opuer 	Apeu hjsu opuer 
+What'd you say?	Що ти сказав?
+Oh! Sorry, I think I said it wrong...	О! Вибач, здається, я сказав не те...
+I was just infatuated with my research...	Я просто захопився своїм дослідженням...
+You should find a way to understand this strange language that I've discovered here in the Ash Vacuum.	Тобі треба знайти спосіб розуміти цю дивну мову, яку я виявив тут, в Ash Vacuum.
+Without the ability to communicate it would be really difficult to get around here, don't you think?	Без змоги спілкуватися тут було б дуже важко, хіба ні?
+TalDathMush Di nahDeh	TalDathMush Di nahDeh
+ReAnduDu So sehr	ReAnduDu So sehr
+Oh! I must've said it wrong...	О! Я, мабуть, сказав не те...
+My research hasn't been going too well lately.	Останнім часом моє дослідження йде не надто добре.
+There should be a way for you to understand this strange language here.	Має бути спосіб, щоб ти розумів цю дивну тутешню мову.
+Ah! You've returned!	А! Ти повернувся!
+Now are you interested in my research?	То тебе цікаве моє дослідження?
+Um... for today can you search for giants in the Manuk Field?	Е-е... сьогодні можеш пошукати велетнів у Полі Manuk?
+That place is pretty cold so, you might need a coat.	Там досить холодно, тож тобі, може, знадобиться пальто.
+I used this note so it should still be useful. Take it...	Я користувався цим записником, але він ще має знадобитися. Бери...
+Ah... and don't worry about the title of the note.	А... і не зважай на назву записника.
+After you've finished searching bring that note back to me.	Закінчивши пошуки, принеси мені той записник.
+Got it? Ok take care and see you soon.	Зрозумів? Гаразд, бережи себе й до зустрічі.
+How's the search going?	Як просуваються пошуки?
+You lost the notes!!?	Ти загубив записник!!?
+Sigh...	Ех...
+What's done has been done.	Що зроблено, те зроблено.
+I'll give you a new one.	Я дам тобі новий.
