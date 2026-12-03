@@ -112857,3 +112857,303 @@ I'll get the rest what I need.	Решту, що мені потрібно, я дістану сам.
 I'll fix their taste that is crazy for canned food.	Я виправлю їхній смак, що шаленіє від консервів.
 He approached like a calm sea that has horrible thunder storm	Він наблизився, мов спокійне море, що таїть жахливу грозу
 I'll give a pain like a god of sea's anger! Kmeow~~!!	Я завдам болю, мов гнів морського бога! Кня-а-ав~~!!
+A look of chef is quite serious.	Кухар має досить серйозний вигляд.
+Let me tell Cleanyang about the result first.	Спершу розповім Cleanyang про результат.
+Chef is still trying to soothe his anger.	Кухар досі намагається вгамувати гнів.
+Maybe need more time.	Мабуть, потрібно більше часу.
+Finally here. Wow, this land is pretty different.	Нарешті тут. Ого, ця земля зовсім інша.
+That is enough to process.	Цього досить для обробки.
+If you are ok, I want to get these food everyday.	Якщо ти не проти, я хотів би отримувати ці продукти щодня.
+If you don't mind, just come back tomorrow.	Якщо не заперечуєш, просто приходь завтра.
+Replace salt with seawater...	Замінити сіль морською водою...
+There you are.	Ось і ти.
+It's not mealtime... Why are you here?	Ще не час їсти... Чого ти тут?
+What's today's work?	Яка сьогодні робота?
+Food Delivery	Доставка продуктів
+Just bored...	Просто нудно...
+Now, cat's ship biscuit is being baked in this oven.	Зараз у цій печі печуться котячі корабельні сухарі.
+It's all for your delivery food.	Усе це для твоєї доставки.
+Quiet wave with a little salty and savory smell.	Тиха хвиля з трохи солоним і пряним запахом.
+The food of sea is coming to make sailor's heart flutter.	Наближається морська їжа, від якої тріпоче серце моряка.
+I've got enough ingredients of cat's ship biscuit today.	Сьогодні в мене досить інгредієнтів для котячих корабельних сухарів.
+Let me order next time.	Замовлю наступного разу.
+Um? You are dull.	Е? Ти тугодум.
+You already took my order list?	Ти вже взяв мій список замовлення?
+Just take care of them.	Просто подбай про них.
+I need ingredients for cat's ship biscuit now. Fortunately, you are here at the right moment.	Мені зараз потрібні інгредієнти для котячих корабельних сухарів. На щастя, ти прийшов саме вчасно.
+Could you bring some ingrediednts for cat's ship biscuit from land?	Можеш принести з суходолу інгредієнти для котячих корабельних сухарів?
+If you say so, I have one more thing to request...	Раз так, у мене є ще одне прохання...
+I'm busy today.	Сьогодні я зайнятий.
+Sure, what are you need?	Звісно, що тобі потрібно?
+That is sad news.	Сумна звістка.
+However, it's ok. Cat's ship biscuit is originally prepared food.	Однак нічого. Котячий корабельний сухар і так заздалегідь приготована їжа.
+Anyway, today's biscuit wll be provided when the second moon is full.	Хай там як, сьогоднішній сухар роздадуть, коли зійде повний другий місяць.
+So teeth grinder?	Тож зуболамач?
+Worm castle...	Замок черв'яків...
+Do not throw away?	Не викидати?
+What do you want to hear from me?!	Що ти хочеш від мене почути?!
+Kmeow!!	Кня-а-ав!!
+The hardness of cat's ship biscuit is like a noble endurance in the sea!	Твердість котячого корабельного сухаря — наче шляхетна витривалість у морі!
+Do not ignore this!!	Не зневажай цього!!
+Only idiot who does not take care of preserving says like that.	Так кажуть лише дурні, що не дбають про зберігання.
+Dry enough and seal it in cool dry place. Tut-tut.	Добре просуши й закупор у прохолодному сухому місці. Тц-тц.
+Anyway Is that all about protein?	Хай там як, це все про білок?
+Why don't you eat at night if it's on your mind!	Якщо тебе це турбує, їж уночі!
+Never throw food!	Ніколи не кидайся їжею!
+When you are hit by cat's ship biscuit, you will get bruise or bleeding but	Якщо в тебе влучить котячий корабельний сухар, будуть синці чи кров, але
+It is not that reason!!!	справа не в цьому!!!
+Do not play with food!	Не грайся з їжею!
+The ingredients of cat's ship biscuit are 10 Grain and 1 Plain Sauce as usual.	Інгредієнти котячого корабельного сухаря, як завжди, — 10 Grain і 1 Plain Sauce.
+And I'd like to study food of human, so bring one of them.	А ще я хочу вивчити людську їжу, тож принеси одну страву.
+My curious food is...	Мене цікавить така їжа...
+Just one dish is enough, so please do it together.	Досить і однієї страви, тож, будь ласка, принеси разом.
+You have to bring the dish that made from fresh ingredients.	Треба принести страву зі свіжих продуктів.
+^ff0000I will refuse the instant food.^000000	^ff0000Їжу швидкого приготування я не прийму.^000000
+Hey my friend, you have a bad memory.	Агов, друже, в тебе погана пам'ять.
+Did you already take my order list?	Ти вже взяв мій список замовлення?
+Do you remember what I ask to bring?	Пам'ятаєш, що я просив принести?
+What did I say to bring?	Що я казав принести?
+I don't remember?	Не пам'ятаєш?
+Did you get something wrong to come here?	Ти щось переплутав, що прийшов сюди?
+Is that ingredients of cat's ship biscuit and the food of human?	Це інгредієнти котячого корабельного сухаря й людська їжа?
+Let me check what you brought...	Подивімося, що ти приніс...
+This is that food!	Це та сама їжа!
+It will be good reference. Well done.	Буде гарний зразок. Молодець.
+Alright, could you come tomorrow?	Гаразд, прийдеш завтра?
+When the time to you coming, I'm very excited.	Коли настає час твого приходу, я такий схвильований.
+Nyahuh Nyahuh	Ня-ху Ня-ху
+Yummm...	Смакота-а...
+Did I overestimate your ability?	Невже я переоцінив твої здібності?
+Double check what is short and bring them properly.	Перевір ще раз, чого бракує, і принеси як слід.
+There is not different from undiscerning young cat.	Нічим не відрізняєшся від нерозважливого кошеняти.
+You are quite bold like a killer whale.	Ти досить зухвалий, мов косатка.
+If you don't have any business, don't touch vegetable and go away.	Якщо в тебе немає справ, не чіпай овочі й іди геть.
+Seems like a visitor.	Схоже, гість.
+How does this island look?	Як тобі цей острів?
+It is hard to believe, but this ground is very soft, so we named this island Malangdo.	Важко повірити, але земля тут дуже м'яка, тож ми назвали острів Malangdo.
+If you were a more professional adventurer, I'd ask you one thing...	Якби ти був досвідченішим шукачем пригод, я попросив би тебе про одне...
+Well, I won't do it.	Ну, не буду.
+I am Rato, do you have a moment?	Я Rato, маєш хвилинку?
+Yeah, sure I do.	Так, звісно.
+I'm sorry, but I'm busy right now.	Вибач, але я зараз зайнятий.
+Well, nothing special, but could you do me a favor?	Ну, нічого особливого, але зробиш мені послугу?
+Did you see the kids gathered on your way here?	Ти бачив дорогою сюди зібраних малюків?
+Kids?	Малюків?
+Yes yes, baby kids.	Так-так, маленьких малюків.
+They are the youngest kids among the merchants and crews.	Це наймолодші діти серед торговців і команди.
+They feel anxious that they might not be able to go back home.	Вони тривожаться, що можуть не повернутися додому.
+And they are getting bored of living on this small island.	І їм набридло жити на цьому маленькому острові.
+They already tasted sea and adventure...	Вони вже скуштували моря й пригод...
+They used to play with making things, but seem tired of that also...	Вони колись бавилися, майструючи щось, але, схоже, і це їм набридло...
+If it's okay, would you play with them for a while?	Якщо можеш, погрався б ти з ними трохи?
+Uh, sure...	Е, звісно...
+I don't have enough time for that.	У мене на це немає часу.
+Then, where are they?	Тоді де вони?
+Maybe near Beginning Compass...?	Мабуть, біля Beginning Compass...?
+They are so active that I am not sure where they are now.	Вони такі непосидючі, що я не певен, де вони зараз.
+It's okay even though you cannot do this right now.	Нічого, якщо не можеш зараз.
+If you meet them, please spend time with them.	Якщо зустрінеш їх, будь ласка, побудь із ними.
+Please take care of them.	Будь ласка, подбай про них.
+I am sorry for disturbing you.	Вибач, що потурбував.
+We can look forward to the moment we can go back home if these children grow up nicely.	Якщо ці діти добре виростуть, можна чекати миті, коли ми повернемося додому.
+For that reason, please take care of them.	Тому, будь ласка, подбай про них.
+Do kids disturb you too much?	Діти тобі дуже докучають?
+What... adventurer group? Did you play with toys from the adventurer group?	Що... команда шукачів пригод? Ти грався з іграшками команди шукачів пригод?
+I really worried about them the first time we were shipwrecked to this island...	Коли нас уперше викинуло на цей острів, я дуже хвилювався за них...
+They thought the first voyage was huge adventure...	Вони думали, що перше плавання — величезна пригода...
+They look excited, like they got a fever.	Вони такі схвильовані, наче в гарячці.
+It seems like yesterday that I made toys for them and soothed them...	Здається, ніби вчора я майстрував їм іграшки й заспокоював їх...
+Rato seems to be in brown study.	Rato, схоже, поринув у задуму.
+You didn't bring the pieces of the painting.	Ти не приніс шматки картини.
+Please take it with you.	Будь ласка, візьми їх із собою.
+It should be very hard to take care of the kids even though I asked you, isn't it?	Мабуть, дуже важко доглядати дітей, хоч я й попросив, правда?
+I am sorry, I should take care of them...	Вибач, мені самому треба про них дбати...
+You hand Rato a piece of painting.	Ти даєш Rato шматок картини.
+Oh, this is a piece of painting?	О, це шматок картини?
+Has this painting been torn up already?	Цю картину вже порвали?
+Did they say this is a gift for me?	Вони сказали, що це подарунок для мене?
+Huhhuh, a piece of painting?	Ха-ха, шматок картини?
+HAHAHAHAHA!	ХА-ХА-ХА-ХА-ХА!
+Okay, I will patch up this painting by myself.	Гаразд, я сам склею цю картину.
+They are still the same.	Вони все ті самі.
+I think I should worry about myself first...	Мабуть, спершу варто подбати про себе...
+It's very kind of you to play with the kids.	Дуже мило з твого боку, що ти погрався з дітьми.
+This is for you.	Це тобі.
+I owe you a big favor!	Я твій великий боржник!
+Let's drink today!	Сьогодні вип'ємо!
+Miaow~	Няв~
+Hey, how's it going? If you have time please look at it.	Агов, як справи? Якщо маєш час, поглянь на це.
+Look at a picture.	Подивитися на картину.
+Don't look at a picture.	Не дивитися на картину.
+Yes, they drew this picture full of happiness.	Так, вони намалювали цю картину, сповнену щастя.
+Appreciate the picture in the frame.	Помилуватися картиною в рамці.
+Why don't you look at such a nice picture?	Чому б не поглянути на таку гарну картину?
+I'm disapointed.	Я розчарований.
+They look like the kids that Rato told me about.	Схоже, це ті діти, про яких розповідав Rato.
+Just watch them without a word.	Мовчки поспостерігати за ними.
+Busy right now.	Зараз зайнятий.
+You try to listen to the conversation without disturbing them.	Ти намагаєшся послухати розмову, не заважаючи їм.
+When will it be fixed? When it will be done?	Коли полагодять? Коли буде готово?
+Isn't this the last one?	Хіба це не остання?
+Um... you don't even get tried of it?	Е-е... тобі це навіть не набридло?
+Anyway, we are in trouble.	Хай там як, у нас біда.
+The glass bead is broken.	Скляна намистина розбилася.
+Don't we have an extra glass bead?	Хіба в нас немає запасної скляної намистини?
+No, we don't have any.	Ні, немає.
+We can't fix this without it, right?	Без неї це не полагодити, так?
+The cats look your way at the same time.	Коти водночас дивляться на тебе.
+I have a spare Glass Bead!	У мене є запасна Glass Bead!
+Why are you guys staring at me?	Чого ви на мене витріщилися?
+There is no glass bead.	Немає скляної намистини.
+Don't lie to us.	Не бреши нам.
+Really? Oh, really?	Справді? О, справді?
+It's a bead! And a shining glass bead as well!	Намистина! Та ще й блискуча скляна намистина!
+Hmm. This is enough to replace it.	Хм. Цього досить, щоб замінити.
+Like this...	Ось так...
+And then here, this?	А тоді сюди, це?
+Done.	Готово.
+Exciting!!!	Як захопливо!!!
+Okay, adventurer! We'll give you the right to use this machine!	Гаразд, шукачу пригод! Даємо тобі право користуватися цією машиною!
+Try this whenever you want to!!	Пробуй будь-коли!!
+Advanturer! This is a delicious can.	Шукачу пригод! Це смачні консерви.
+You can get whatever you want with cans in this island. It is tradable.	На цьому острові за консерви можна отримати що завгодно. Ними можна торгувати.
+Rosy, Roku and I collected them.	Ми з Rosy й Roku їх зібрали.
+And adventurer!	І ще, шукачу пригод!
+If you were a real adventurer,	Якби ти був справжнім шукачем пригод,
+you would clear all Nyadventures	то пройшов би всі Нявпригоди,
+made by the Meow Bravery Team!	створені Котячою командою сміливців!
+Challenge it whenever you want to!	Бери виклик будь-коли!
+We are just looking at you as you stand there.	Ми просто дивимося, як ти там стоїш.
+I'll come again later.	Я прийду пізніше.
+We fixed the Duruduru compass, we only need a visitor now...	Ми полагодили Duruduru Compass, тепер потрібен лише гість...
+Hey, do you want to be a visitor?	Агов, хочеш бути гостем?
+A visitor?	Гостем?
+This is an adventure course made by the Meow adventure team.	Це пригодницька траса, створена Котячою командою пригод.
+Especially we have added studying course this time.	Цього разу ми особливо додали навчальну частину.
+It's simple to solve, you only need to find compass in this island according to order.	Розв'язати просто: треба лише знайти компаси на цьому острові в потрібному порядку.
+I'll give it a try.	Спробую.
+This is the Duruduru Compass which we fixed with the glass bead you gave us.	Це Duruduru Compass, який ми полагодили скляною намистиною, що ти нам дав.
+And this is the Beginning Compass.	А це Beginning Compass.
+The game will start if you put the Adventure Card in here!	Гра почнеться, якщо вставити сюди Adventure Card!
+This machine is for testing essential ingredients of adventure.	Ця машина перевіряє найважливіші складники пригоди.
+Don't forget the destination for successful adventure.	Не забувай про пункт призначення, щоб пригода вдалася.
+And you should find a way to get to your destination as fast as possible.	І треба знайти шлях, щоб якнайшвидше дістатися мети.
+You will be good, as you are a good person for giving us the glass bead.	У тебе вийде, адже ти добрий — дав нам скляну намистину.
+Got Adventure Card from the yellow cat Charo.	Отримано Adventure Card від жовтого кота Charo.
+It seems to work if I put this card in the slot in the Beginning Compass.	Здається, вона спрацює, якщо вставити цю картку в гніздо Beginning Compass.
+Ah... you are not going to do it...	А... ти не будеш...
+Hey, adventurer. Don't make kids cry!	Агов, шукачу пригод. Не доводь дітей до сліз!
+Oh? Isn't this failed stamp from Bubi?	О? Хіба це не печатка невдачі від Bubi?
+I'm really disappointed.	Я дуже розчарований.
+Try again~ you can make it!	Спробуй ще~ у тебе вийде!
+Where is your Adventure Card?	Де твоя Adventure Card?
+You should bring it with you.	Треба мати її з собою.
+You can't be serious that you threw it away with your other trash!!	Ти ж не викинув її разом з іншим сміттям!!
+I heard it!	Я почув!
+I heard sound of Meowbell!	Я почув звук Нявдзвоника!
+You are great!	Ти чудовий!
+The next will be a big case!	Далі буде велика справа!
+The next?	Далі?
+You are member of the Meow Bravery Team while you have the card with you.	Поки в тебе є картка, ти член Котячої команди сміливців.
+We need an adventurer like you anyways, since this is a big case.	Хай там як, нам потрібен такий шукач пригод, як ти, бо це велика справа.
+It's for the cuff.	Це заради наручників.
+It seems a bomb is planted in this island.	Схоже, на цьому острові закладено бомбу.
+The detective has went for this case already.	Детектив уже взявся за цю справу.
+You should go there too!	Тобі теж треба туди!
+Why do I have to go there?	Чому я маю туди йти?
+What an adventure! I'll take it!	Яка пригода! Беруся!
+This is a big case!	Це велика справа!
+And this island could explode!	І цей острів може вибухнути!
+Oh, you might shut your eyes to the fact.	О, ти, може, заплющиш на це очі.
+Give the Adventure Card back!	Віддай Adventure Card!
+Do you feel a disposition to help the detective and his friend?	Чи маєш ти бажання допомогти детективові та його другові?
+Don't you?	Чи ні?
+Yes I do.	Так, маю.
+No I don't.	Ні, не маю.
+The great detective and his friend will be acound ship Navi.	Великий детектив і його друг будуть біля корабля Navi.
+Oh my god, the great detective and the ship Navi...	Боже мій, великий детектив і корабель Navi...
+I have been waiting for you...~	Я на тебе чекав...~
+Oh, I am short of breath from coming here in a hurry.	Ох, я задихаюся, так поспішав сюди.
+Hmph... Meow...	Хмф... Няв...
+Don't you have anything to show me?	Тобі нема чого мені показати?
+Let me see it quickly!	Покажи мерщій!
+Take it out!	Діставай!
+What? You don't have it?	Що? У тебе немає?
+It can't be true.	Не може бути.
+Surely you took this with you...	Ти ж точно взяв це з собою...
+How come it happened?	Як таке сталося?
+This painting is very important for us.	Ця картина дуже важлива для нас.
+Please give it back to us.	Будь ласка, поверни її нам.
+Yes, this is it!	Так, це вона!
+This is our...	Це наша...
+But, how do we put the broken pieces together?	Але як скласти розбиті шматки докупи?
+We need a board and glue as well to put it together.	Щоб скласти, потрібні дошка й клей.
+That's too troublesome to just give it away!	Надто клопітно, щоб просто віддати!
+Rato, looks like he is happy.	Rato, схоже, щасливий.
+He will understand.	Він зрозуміє.
+There is no Meow team and us without Rato.	Без Rato не було б ні Котячої команди, ні нас.
+I feel a little bad to give only pieces of painting but...	Трохи ніяково віддавати лише шматки картини, але...
+We have no other way!	Іншого виходу немає!
+Rato treated this by himself!	Rato сам це полагодив!
+No, it's better to ask Rato to put this back together.	Ні, краще попросити Rato скласти це докупи.
+That's really a good idea.	Це справді гарна ідея.
+I was getting tired of it.	Мені це вже набридло.
+You are a member of the Meow Bravery Team.	Ти член Котячої команди сміливців.
+Please give these pieces of painting to Rato.	Будь ласка, віддай ці шматки картини Rato.
+And tell him to treat it preciously as our treasure...	І скажи йому берегти її як наш скарб...
+We couldn't make the Bravery Team without Rato.	Без Rato ми не створили б Команду сміливців.
+Tell him we didn't forget our home island.	Скажи йому, що ми не забули свій рідний острів.
+Please give this pating to Rato.	Будь ласка, віддай цю картину Rato.
+We drawed this painting to show Rato.	Ми намалювали цю картину, щоб показати Rato.
+Here you are! Our emeritus member of the new Bravery Team!	Ось і ти! Наш почесний член нової Команди сміливців!
+Where did you go for adventure today?	Де ти сьогодні шукав пригод?
+Are these adventure stories?!	Це пригодницькі історії?!
+If not, then...	Якщо ні, то...
+You might have come here for the compass race like huge tuna from our Meow Bravery Team!!	Ти, мабуть, прийшов на перегони компасів, як величезний тунець нашої Котячої команди сміливців!!
+Well, Homnya and Nyangson are too difficult for me.	Ну, Homnya й Nyangson для мене надто складні.
+I meant the book is difficult for me.	Тобто книга для мене надто складна.
+Do you know how much Rato loves the painting which you have found?	Знаєш, як Rato любить картину, яку ти знайшов?
+He put framed the painting on the wall!	Він повісив її в рамці на стіну!
+I miss my hometown.	Я сумую за рідним містом.
+But Malangdo is also my hometown as well.	Але Malangdo — теж мій рідний край.
+I am okay with us all together in here~	Мені добре, коли ми всі тут разом~
+A young cat with white fur tries so hard with the weird machine.	Молоде біле кошеня щосили порається з дивною машиною.
+The machine might be broken.	Машина, мабуть, зламана.
+Um? The adventurer who brought us the glass bead?	Е? Шукач пригод, що приніс нам скляну намистину?
+I really thank you for that.	Я тобі справді вдячний.
+We could fix the compass with that glass bead.	Ми змогли полагодити компас тією скляною намистиною.
+Adventure Card? Will you do the Duruduru race?	Adventure Card? Візьмеш участь у перегонах Duruduru?
+It's hard to say it's fun even though we made it.	Важко сказати, що це весело, хоч ми самі це зробили.
+Oh, it's fun! Perfectly fun!	О, це весело! Цілковито весело!
+I have remodeled it this time!!	Цього разу я все переробив!!
+It will be really fun!!	Буде справді весело!!
+Yes. It's fun, as Charo said.	Так. Весело, як і казав Charo.
+It is.	Так і є.
+I feel sleepy today.	Сьогодні мене хилить на сон.
+I've had sore throat these day because I talked too much...	Останнім часом у мене болить горло, бо забагато говорив...
+Don't you agree with me, friend?	Хіба ти не згоден, друже?
+Oh, I didn't even realize...	О, я навіть не помітив...
+Forget about it!	Забудь!
+Doesn't this machine ever break?	Ця машина взагалі колись ламається?
+A young black cat helps the busy white cat.	Молоде чорне кошеня допомагає заклопотаному білому.
+Maybe the machine is broken.	Мабуть, машина зламана.
+Oh? You are the one who gave us the glass bead.	О? Ти той, хто дав нам скляну намистину.
+I am happy, too, because Charo looks happy.	Я теж щасливий, бо Charo щасливий.
+Charo likes it.	Charo це подобається.
+It will be fun.	Буде весело.
+Charo has been waiting for so long.	Charo так довго чекав.
+To Charo...	Для Charo...
+Do you have something to tell me?	Ти хочеш мені щось сказати?
+Report results of the race.	Доповісти результати перегонів.
+Challenge the race.	Узяти участь у перегонах.
+Bubi, no confirmation stamps and card.	Bubi, немає печаток підтвердження й картки.
+You will be in trouble if you are like this.	Якщо ти такий, будуть проблеми.
+You are very smart.	Ти дуже розумний.
+Please come tomorrow again.	Будь ласка, приходь завтра знову.
+Charo likes you so much.	Charo тебе дуже любить.
+He will be happy if you come.	Він зрадіє, якщо ти прийдеш.
+...is it too difficult for you?	...тобі надто складно?
+But the race is available only once a day.	Але перегони доступні лише раз на день.
+Give me one more chance!	Дай мені ще один шанс!
+Okay.I will try tomorrow.	Гаразд. Спробую завтра.
+Um... Um... Well...	Е-е... Е-е... Ну...
