@@ -87015,7 +87015,7 @@ drop it, whatever, before	выброси, неважно, прежде чем
 you come talk to me, okay?	говорить со мной, ладно?
 Four Cursed Jewels?	Четыре Проклятых драгоценности?
 I hear that one of them,	Я слышал, что одна из них,
-the Diamond of Destruction,	Алмаз Разрушения,
+the Diamond of Destruction,	Diamond of Destruction,
 just appeared recently.	недавно появилась.
 What I'd do to find it...	Чего бы я только не отдал, чтобы его найти...
 Don't be too suprised.	Не удивляйся так.
@@ -87027,7 +87027,7 @@ the Four Cursed Jewels.	Четырёх Проклятых драгоценностях.
 All the merchants in the	Все торговцы в
 area are talking about them.	округе о них говорят.
 Anyway, I was able to obtain	Как бы то ни было, мне удалось достать
-the Diamond of Destruction!	Алмаз Разрушения!
+the Diamond of Destruction!	Diamond of Destruction!
 (^666666Hmm... He might	(^666666Хм... Он, наверное,
 be talking about that	говорит о той
 jewel Muff gave to Belder	драгоценности, которую Мафф отдал Белдеру
@@ -87057,3 +87057,303 @@ Their merchants know the	Их торговцы знают
 most about those jewels.	об этих драгоценностях больше всех.
 The thief will also have	Вору также придётся
 to sell the jewel to a jeweler	продать драгоценность ювелиру
+that can afford astronomical	который может позволить себе астрономические
+prices. There are three big	цены. Есть три больших
+locations you should check.	места, которые стоит проверить.
+Well, I'll be right	Что ж, я буду
+here. I hope you come	здесь. Надеюсь, ты вернёшься
+back with some good news.	с хорошими новостями.
+Really? I went through	Правда? Я столько
+a lot of trouble to find	намучился, чтобы найти
+you, but... I understand.	тебя, но... Понимаю.
+If you have a change of	Если передумаешь,
+heart, I'll be willing to	я охотно найму тебя
+hire you for your expertise.	как специалиста.
+So it's true...	Значит, это правда...
+People say you're	Говорят, что ты
+just a Novice, but	всего лишь Novice, но
+you still help them	всё равно помогаешь людям
+out with their problems.	с их проблемами.
+I've got a few buddies	У меня есть несколько приятелей
+in the Swordman Association.	в Ассоциации мечников.
+They dropped your name when	Они назвали твоё имя, когда
+I mentioned I was looking	я сказал, что ищу
+for someone smart and strong.	кого-то умного и сильного.
+Heh, so you really	Хе, так ты правда
+are one of those holy	один из тех святых
+knights. I'm glad to	рыцарей. Рад
+have met you for myself.	лично с тобой познакомиться.
+I didn't think a member	Не думал, что служитель
+of the clergy would be so	церкви может быть таким
+strong, but you know, your	сильным, но, знаешь, твоя
+reputation precedes you.	слава идёт впереди тебя.
+Hey, if I didn't know	Эй, если бы я не знал
+your name, how could I call	твоего имени, как бы я мог называться
+myself a Merchant? You set	Merchant? Ты пример
+an example for us all~	для всех нас~
+We have a mutual friend,	Знаешь, у нас есть
+you know that? Aragham	общий друг. Арагам
+really spoke highly of you.	очень хорошо о тебе отзывался.
+I know a guy who knows	Я знаю типа, который знает
+a guy in the Alchemist Guild.	типа из Гильдии алхимиков.
+Around their parts, it sounds	В их кругах, похоже,
+like you're pretty hot stuff.	ты важная шишка.
+Magic is totally beyond	Магия для меня
+my understanding, but	совершенно непостижима, но
+if it gets the job done,	если она справляется с делом,
+it can't be all bad.	не так уж она и плоха.
+I hear you're really	Я слышал, ты в этом
+good at that stuff.	правда хорошо разбираешься.
+Heh, it sounds like almost	Хе, похоже, чуть ли не
+anyone who's anyone in	каждый, кто что-то значит в
+Morroc knows who you are.	Morroc, знает, кто ты.
+Pleasure to make your	Приятно с тобой
+acquaintance~	познакомиться~
+Anyone who's used	Каждый, кто держал
+a bow seems to drop	лук, упоминает
+your name when it comes	твоё имя, когда речь идёт
+to accuracy and heroism.	о меткости и героизме.
+Hard to believe that I'm	Трудно поверить, что я
+actually talking to you~	правда говорю с тобой~
+I hear you sing	Я слышал, ты поёшь,
+like an angel...	как ангел...
+I hear you dance	Я слышал, ты танцуешь,
+like the devil...	как дьявол...
+Me and your old master,	Мы с твоим старым учителем
+Phoenix, we go way back.	Фениксом давно знакомы.
+He had nothing but pride	Он говорил о тебе
+when he talked about you~	только с гордостью~
+I heard your name from	Я услышал твоё имя в
+this spiritual message	духовном послании,
+I got from a dream. That	которое получил во сне. Это ведь
+doesn't sound crazy to	не звучит для тебя
+you, does it?	безумно, правда?
+Aren't you the least	Тебе хоть немного
+bit curious how I know	не интересно, откуда я
+about you? Wait, come back!	о тебе знаю? Постой, вернись!
+I'm not really that suspicious!	Я не такой уж и подозрительный!
+Are you still investigating	Ты ещё расследуешь,
+the diamond's whereabouts?	куда делся алмаз?
+Well, I hope you can bring	Что ж, надеюсь, ты скоро
+me back good news soon.	принесёшь мне хорошие новости.
+Made any headway in	Продвинулся ли ты
+your investigation of the	в своём расследовании
+Explain What You Learned	Объяснить, что узнал
+What?! The Z Gang stole	Что?! Мой алмаз украла
+my diamond? No wonder!	банда Z? Неудивительно!
+I bet they wanted to use its	Готов поспорить, они хотели использовать его
+curse for something evil.	проклятие для чего-то злого.
+How about the jewel?	А как насчёт драгоценности?
+Did you retrieve it?	Ты её вернул?
+Give Diamond of Destruction	Отдать Diamond of Destruction
+Oh! Great! So it was	О! Отлично! Так он был
+in the Z Gang's hideout?	в укрытии банды Z?
+Wow, even after hearing so	Ого, хоть я столько о тебе
+much about you, you still	слышал, ты всё равно
+exceeded my expectations!	превзошёл мои ожидания!
+Thank God, I finally	Слава Богу, наконец он
+have this back! Ah, and	снова у меня! А, и
+as for your payment...	насчёт твоей платы...
+it's enough for what you	этого достаточно за то, что ты
+did, but I hope you like it.	сделал, но надеюсь, тебе понравится.
+Now that I have the	Теперь, когда у меня снова
+Diamond of Destruction	Diamond of Destruction,
+again, I can research	я могу дальше исследовать
+more about its strange	его странные
+properties. I'll contact you	свойства. Я свяжусь с тобой
+again if I need your help.	снова, если понадобится твоя помощь.
+Ah, I hear from a friend	А, я слышал от друга
+in Morroc that you happened	в Morroc, что тебе удалось
+to obtain the Unlucky Emerald.	добыть Unlucky Emerald.
+I'm sure it's one of the Four	Уверен, это одна из Четырёх
+Cursed Jewels. You wouldn't	Проклятых драгоценностей. Ты ведь
+mind if I look at it, do you?	не против, если я на него взгляну?
+No? Well, I'm sure you	Нет? Что ж, уверен, у тебя
+have your reasons. Still,	есть свои причины. Однако,
+maybe I can learn something	возможно, я узнаю что-то,
+that would benefit both of	что будет полезно нам обоим,
+us if I examined it.	если его осмотрю.
+Ah, I appreciate it!	А, я благодарен!
+Now, let's see here...	Итак, посмотрим...
+Yes, judging from its	Да, судя по его
+characteristic shape, this	характерной форме, это
+is the cursed emerald.	проклятый изумруд.
+Like me, you now possess	Как и я, ты теперь владеешь
+one of the Four Cursed Jewels.	одной из Четырёх Проклятых драгоценностей.
+Hm? Did you happen to	Хм? Ты, случаем, не
+misplace your emerald?	потерял свой изумруд?
+I mean, it's not with you...	То есть его у тебя нет...
+Tell me, what were	Скажи, что ты
+you planning to do with	собирался делать с
+I'm going to sell it.	Я собираюсь его продать.
+I'm going to study it.	Я собираюсь его изучить.
+Oh, you weren't going	О, ты не собирался
+to keep it? I wish I could	его оставлять? Жаль, что я не могу
+afford to buy it from you...	позволить себе его купить...
+But I've had enough trouble	Но мне и так хватило хлопот
+buying the Diamond of	с покупкой Diamond of
+Destruction.	Destruction.
+You already met several	Ты уже встретил нескольких
+renown jewelers while	известных ювелиров, пока
+you were looking for the	искал
+dimaond. Why don't you ask	алмаз. Почему бы не спросить,
+them if they'll buy that	не купят ли они у тебя
+Unlucky Emerald from you?	тот Unlucky Emerald?
+Ah, I applaud your	А, я одобряю твою
+thirst for knowledge,	жажду знаний,
+your quest to seek truth.	твой поиск истины.
+If you really want an expert	Если правда хочешь, чтобы специалист
+to look at the emerald, talk	осмотрел изумруд, поговори
+to this scholar in Comodo.	с одним учёным в Comodo.
+This man is an antique	Он оценщик
+appraiser, an specialist in	антиквариата, специалист по
+ancient artifacts and treasure.	древним артефактам и сокровищам.
+I highly recommend consulting	Очень советую посоветоваться
+him since he's been invaluable	с ним, ведь он был бесценен
+in my own jewel research.	в моих собственных исследованиях драгоценностей.
+I heard that you obtained	Я слышал, что ты получил
+the Unlucky Emerald from	Unlucky Emerald от
+a friend in Morroc. Let me	друга в Morroc. Позволь
+warn you that you might not	предупредить: возможно, ты
+be strong enough to handle	недостаточно силён, чтобы справиться
+its power. Be careful.	с его силой. Будь осторожен.
+If you're not wary,	Если не будешь начеку,
+its curse might destroy	его проклятие может уничтожить
+you. Understand?	тебя. Понял?
+Thank you for all	Спасибо за всё, что
+you've done for me. I'll	ты для меня сделал. Я
+continue my research in the	продолжу исследовать силу
+cursed jewel's powers, and	проклятых драгоценностей и
+I'll contact you if I need your	свяжусь с тобой, если снова понадобится
+help again. Take care~	твоя помощь. Береги себя~
+I don't have the funds	У меня нет средств,
+to buy your emerald at	чтобы купить твой изумруд по
+a fair price, but why don't	справедливой цене, но почему бы
+you ask the other jewelers?	тебе не спросить других ювелиров?
+They might be interested	Возможно, они захотят
+in buying your jewel.	купить твою драгоценность.
+Ah, you're back~	А, ты вернулся~
+So were you able to	Так тебе удалось
+sell the Unlucky Emerald?	продать Unlucky Emerald?
+Everyone seems scared!	Кажется, все напуганы!
+Ah, I see now. They	А, теперь понятно. Они,
+must be too afraid of	наверное, слишком боятся
+that particular jewel's	проклятия именно этой
+curse. Huh. Weird.	драгоценности. Хм. Странно.
+I guess the Diamond of	Наверное, Diamond of
+Destruction is considered	Destruction считают
+pretty safe since it's been	довольно безопасным, ведь он
+around for a while without	давно существует без
+any strange incidents.	каких-либо странных происшествий.
+You just dug up the	Ты только что выкопал
+emerald? I suppose it	изумруд? Наверное,
+might be too soon to sell it.	продавать его ещё рано.
+Not too many people will	Немногие захотят
+test their luck with that gem,	испытывать судьбу с этим камнем,
+now that I think about it.	теперь, если подумать.
+Ah, here's an idea.	А, вот идея.
+Why don't you ask my	Почему бы не попросить моего
+scholar friend in Comodo	друга-учёного в Comodo
+to examine it? Maybe you	осмотреть его? Возможно, ты
+can learn more about the	узнаешь больше о
+emerald's so-called curse.	так называемом проклятии изумруда.
+I'll go ahead and send	Я заранее отправлю
+him a message ahead of	ему сообщение,
+time so that he'll know to	чтобы он знал,
+expect your arrival, okay?	что тебя ждать, хорошо?
+Why don't you visit my	Почему бы тебе не наведаться к моему
+scholar friend in Comodo,	другу-учёному в Comodo
+and ask him to examine your	и не попросить осмотреть твой
+Unlucky Emerald? The more	Unlucky Emerald? Чем больше
+you learn about that so-called	узнаешь об этом так называемом
+curse, the better. Good luck!	проклятии, тем лучше. Удачи!
+Oh, so what have you	О, так что ты уже
+learned about the Unlucky	узнал об Unlucky
+Emerald so far? Hmmm. Yes,	Emerald? Хм-м. Да,
+very intriguing. Good luck	очень интригует. Успехов
+with your research efforts~	в твоих исследованиях~
+Have you heard of	Ты слышал о
+the Four Cursed Jewels?	Четырёх Проклятых драгоценностях?
+I wish to retrieve my	Я хочу вернуть свой
+Diamond of Destruction,	Diamond of Destruction,
+but whoever has it has	но тот, у кого он,
+kept it well hidden...	хорошо его спрятал...
+Psst, adventurer!	Пс-с, искатель приключений!
+I'd like to discuss	Я хотел бы поговорить
+with you in private!	с тобой наедине!
+Oh, it's always nice	О, всегда приятно
+to see a new face~	видеть новое лицо~
+So were you interested	Так тебя интересует
+in selling or buying	продажа или покупка
+a jewel? We only carry	драгоценности? У нас только
+the best. Hahahaha!	лучшее. Ха-ха-ха-ха!
+What's the most popular jewel?	Какая драгоценность самая популярная?
+Do you know Diamond of Destruction?	Ты знаешь о Diamond of Destruction?
+Ah, take a look at this	А, взгляни на этот
+lustrous ruby. Isn't it	блестящий рубин. Разве он не
+just breathtaking? It can	захватывает дух? Он может
+be yours for the specially	стать твоим по специальной
+discounted price of just	сниженной цене всего
+1,000,000 zeny!	1,000,000 zeny!
+Wait, where are you--?	Постой, куда ты--?
+Damn, I shouldn't have	Чёрт, не надо было
+marked it up so much.	так задирать цену.
+Rookie mistake, rookie	Ошибка новичка, ошибка
+mistake! I'm a professional!	новичка! Я же профессионал!
+Heh heh! A rookie like you	Хе-хе! Новичок вроде тебя
+wouldn't appreciate its true	не оценит его истинной
+value. I wanted it so badly,	ценности. Я так его хотел,
+but that Ibrahim was much	но этому Ибрагиму повезло
+luckier that I was...	гораздо больше, чем мне...
+It makes me so upset to	Меня так расстраивает, когда
+think about how I lost to	думаю, как я ему проиграл.
+him. All the big jewelers	Все крупные ювелиры
+are trying to snatch up	пытаются заполучить
+the Four Cursed Jewels...	Четыре Проклятых драгоценности...
+But only one showed up so far.	Но пока что появилась лишь одна.
+Hey. You look familiar.	Эй. Ты мне знаком.
+You're not one of my	Ты ведь не один из моих
+regulars, are you?	постоянных клиентов?
+No, couldn't be.	Нет, не может быть.
+You're not dressed	Ты одет недостаточно
+richly enough. No offense.	богато. Без обид.
+So you here to sell	Так ты пришёл продать
+any Garlets, or did you	Garlet или
+come to spend your life	пришёл потратить сбережения
+savings on my jewels?	всей жизни на мои драгоценности?
+Show me some jewels...	Покажите мне драгоценности...
+I have a rare emerald to sell...	У меня есть редкий изумруд на продажу...
+It couldn't hurt to	Показать тебе товар
+show you my wares, but...	не помешает, но...
+I doubt you can afford them.	Сомневаюсь, что ты можешь их себе позволить.
+Jewels aren't cheap, you know?	Драгоценности недёшевы, знаешь?
+Oh, I get it now. You want	О, теперь ясно. Ты хочешь
+to give one as a present to	подарить одну
+some woman. Isn't that typical?	какой-то женщине. Разве не типично?
+Can't you come up with a more	Не можешь придумать более
+creative way to buy some	творческий способ купить
+woman's love? Huh?	любовь женщины? А?
+Sorry, sweetheart, but	Извини, дорогуша, но
+I have a strict ''no window	у меня строгое правило «только
+shopping'' policy. 	посмотреть — нельзя».
+Rare emerald, eh?	Редкий изумруд, говоришь?
+It better not be something	Лучше бы это не было что-то
+like a Garlet or a Zargon!	вроде Garlet или Zargon!
+Sometimes you guys make	Иногда вы, ребята, совершаете
+that kind of mistake.	такую ошибку.
+...........................Um.	...........................Хм.
+It's an incredibly nice	Это невероятно красивый
+emerald, but I can't take	изумруд, но я не могу
+this off your hands. Er,	его у тебя взять. Э,
+would you be on your way?	не пошёл бы ты своей дорогой?
+Huh? But why?	А? Но почему?
+J-just get out of my	В-вон из моей
+shop! Go... Go to Payon	лавки! Иди... Иди в Payon
+and talk to Kimeunbang!	и поговори с Кимын Баном!
+Y-yeah, and don't come back!	Д-да, и не возвращайся!
+What'd I tell you, huh?	Что я тебе говорил, а?
+I don't want you here	Я не хочу видеть тебя
+in my shop anymore!	в моей лавке!
+Look, I'll level with you.	Слушай, буду с тобой откровенен.
+Rumors spread fast amongst	Слухи среди нас, ювелиров,
+us jewelers. Nobody will get	расходятся быстро. Никто не
