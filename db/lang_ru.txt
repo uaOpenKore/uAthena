@@ -102057,3 +102057,303 @@ What would you like to exchange for?	Что хочешь получить в обмен?
 I can give you 1 Battle Manual X3 for 1 Costume Corsair.	Могу дать тебе 1 Battle Manual X3 за 1 Costume Corsair.
 You don't have a Costume Corsair hat to make that trade.	У тебя нет шляпы Costume Corsair для этого обмена.
 Yes, give it to me!	Да, давай!
+You place the required items into the machine...	Ты кладёшь нужные предметы в машину...
+The Machine has given you an item in return!	Машина выдала тебе предмет взамен!
+I can give you up to 60.	Могу дать тебе до 60.
+Type 0 to cancel.	Введи 0, чтобы отменить.
+Cancelled.	Отменено.
+I said only 60 max.	Я же сказал: максимум 60.
+Is this correct?	Всё правильно?
+Yes, give them to me!	Да, давай!
+Hello there!  I'm Merry Badger and I was hired to exchange the ^00CC00Eden Merit Badges^000000!	Привет! Я Merry Badger, меня наняли обменивать ^00CC00Eden Merit Badge^000000!
+I can take your Merit Badges and give you some useful stuff, or I can take some of your stuff and give you some Eden Merit Badges.	Я могу взять твои Merit Badge и дать полезные вещи или взять твои вещи и дать Eden Merit Badge.
+As I get more authorization I can offer more things to trade with you, so definitely keep me in mind when visiting the Eden Group.	Чем больше полномочий я получаю, тем больше могу предложить для обмена, так что непременно вспоминай обо мне, когда наведываешься в Eden Group.
+Redeem Badges	Обменять значки
+Trade in FOR badges	Обменять на значки
+Exchange Rates	Курс обмена
+15 Job Manuals - 1 JM Box	15 Job Manual - 1 JM Box
+Weekly Special	Предложение недели
+Sure thing, I have several options currently for your Badges!	Конечно, у меня сейчас есть несколько вариантов для твоих значков!
+VIP Services offers those to any user with VIP!!	Служба VIP предлагает это каждому пользователю с VIP!!
+You already got your Token today!	Ты уже получил свой жетон сегодня!
+I have a limited selection as of right now, but here is what I can offer to get 1 Eden Merit Badge!	Пока выбор ограничен, но вот что я могу предложить за 1 Eden Merit Badge!
+Etc Items	Прочие предметы
+Equipments	Снаряжение
+5x Old Purple Box	5x Old Purple Box
+Ok, I can give you ^CC00001 Eden Merit Badge^000000 for ^0000CC5 of your Old Purple Boxes^000000. Do you want to?	Хорошо, я могу дать тебе ^CC00001 Eden Merit Badge^000000 за ^0000CC5 твоих Old Purple Box^000000. Хочешь?
+There you go!  What else would you like?	Вот, пожалуйста! Что ещё хочешь?
+I will take the top item in your inventory! MAKE SURE YOU DONT HAVE ANY OF THESE ITEMS THAT YOU DONT WANT TO EXCHANGE.	Я возьму первый такой предмет в инвентаре! УБЕДИСЬ, ЧТО У ТЕБЯ НЕТ ТЕХ ИЗ ЭТИХ ПРЕДМЕТОВ, КОТОРЫЕ ТЫ НЕ ХОЧЕШЬ ОБМЕНИВАТЬ.
+Giant Faceworm Snake Skin	Giant Faceworm Snake Skin
+Giant Faceworm Snake Skin [1]	Giant Faceworm Snake Skin [1]
+There you go! What else do you like?	Вот, пожалуйста! Что ещё хочешь?
+This is what I'll give you for your ^00CC00Eden Merit Badges^000000!	Вот что я дам тебе за твои ^00CC00Eden Merit Badge^000000!
+Ok, I have a special for 3 Merit Badge. This week I'll give you ^00CC0040 Light Granule^000000, ^00CC0040 Gun Powder^000000, ^0000CC3 Izidor^000000, ^00CC0010 Prickly Fruit^000000, ^0000CC1 Mandragora Flowerpot^000000, and ^00CC003 Elder Branch^000000.	Хорошо, у меня спецпредложение за 3 Merit Badge. На этой неделе я дам тебе ^00CC0040 Light Granule^000000, ^00CC0040 Gun Powder^000000, ^0000CC3 Izidor^000000, ^00CC0010 Prickly Fruit^000000, ^0000CC1 Mandragora Flowerpot^000000 и ^00CC003 Elder Branch^000000.
+^00CC002 Eden Merit Badges^000000 = ^0000CC10x KVM Badge^000000	^00CC002 Eden Merit Badges^000000 = ^0000CC10x KVM Badge^000000
+^00CC002 Eden Merit Badges^000000 = ^0000CC10x Bravery Medals^000000	^00CC002 Eden Merit Badges^000000 = ^0000CC10x Bravery Medals^000000
+^00CC002 Eden Merit Badges^000000 = ^0000CC10x Valor Medals^000000	^00CC002 Eden Merit Badges^000000 = ^0000CC10x Valor Medals^000000
+^00CC005 Eden Merit Badges^000000 = ^0000CC5x Medium Life Potion^000000	^00CC005 Eden Merit Badges^000000 = ^0000CC5x Medium Life Potion^000000
+^00CC005 Eden Merit Badges^000000 = ^0000CC5x Life Insurance^000000	^00CC005 Eden Merit Badges^000000 = ^0000CC5x Life Insurance^000000
+^00CC005 Eden Merit Badges^000000 = ^0000CC5x Token Of Siegfried^000000	^00CC005 Eden Merit Badges^000000 = ^0000CC5x Token Of Siegfried^000000
+^00CC007 Eden Merit Badges^000000 = ^0000CC1x Job Battle Manual^000000	^00CC007 Eden Merit Badges^000000 = ^0000CC1x Job Battle Manual^000000
+^00CC008 Eden Merit Badges^000000 = ^0000CC1x Reset Stone^000000	^00CC008 Eden Merit Badges^000000 = ^0000CC1x Reset Stone^000000
+This is what you can give me to get ^00CC001 Eden Merit Badge^000000!	Вот что ты можешь дать мне, чтобы получить ^00CC001 Eden Merit Badge^000000!
+^0000CC5x Old Purple Box^000000	^0000CC5x Old Purple Box^000000
+I was strong armed into giving this, but you are worth it!	Меня заставили это отдать, но ты того стоишь!
+Do you want to exchange 15 Job Manuals to get 1 Tradable box of 10 Job Manuals?	Хочешь обменять 15 Job Manual на 1 Tradable box с 10 Job Manual?
+I know 15 does not equal 10, but boxes are expensive you know.	Знаю, 15 не равно 10, но коробки ведь дорогие, знаешь.
+You don't have 15 or more Job Manuals to get 1 Box!	У тебя нет 15 или больше Job Manual, чтобы получить 1 коробку!
+Wonderful, what else do you want?	Отлично, что ещё хочешь?
+I don't really understand why but I have this stack of coupons to sell.	Не очень понимаю зачем, но у меня есть стопка купонов на продажу.
+Do you want to exchange 25 Eden Merit Badges for 1 dungeon ticket? If you are VIP your ticket will last much longer!	Хочешь обменять 25 Eden Merit Badge на 1 билет в подземелье? Если ты VIP, твой билет будет действовать гораздо дольше!
+You don't have enough badges!	У тебя не хватает значков!
+The Weekly special is ....	Предложение недели — это ....
+Ok, I have a special for 3 Merit Badge or 1,000,000 zeny.  This week I'll give you ^00CC0040 Light Granule^000000, 40 Gun Powder^000000, ^0000CC3 Izidor^000000	Хорошо, у меня спецпредложение за 3 Merit Badge или 1,000,000 zeny.  На этой неделе я дам тебе ^00CC0040 Light Granule^000000, 40 Gun Powder^000000, ^0000CC3 Izidor^000000
+^00CC0010 Prickly Fruit^000000, ^0000CC1 Mandragora Flowerpot^000000, and ^00CC003 Elder Branch^000000.	^00CC0010 Prickly Fruit^000000, ^0000CC1 Mandragora Flowerpot^000000 и ^00CC003 Elder Branch^000000.
+Badges	Значки
+Zeny	Zeny
+You don't have enough ^00CC00Eden Merit Badges^000000. Lets start over!	У тебя не хватает ^00CC00Eden Merit Badge^000000. Начнём сначала!
+You don't have enough ^00CC00Zeny^000000. Lets start over!	У тебя не хватает ^00CC00Zeny^000000. Начнём сначала!
+- too much weight in items. -	- предметы слишком тяжёлые. -
+- after you put some into Kafra storage. -	- когда положишь часть на склад Kafra. -
+I can take your non-stacking Kafra Consumables	Я могу взять твои расходуемые предметы Kafra, которые не складываются в стопку,
+and make them fit neatly into stacks!	и аккуратно сложить их в стопки!
+Please understand that I can	Пожалуйста, пойми, что я могу
+only stack 10 groups at a time	складывать только 10 групп за раз,
+so keep talking to me until	так что говори со мной, пока
+you have 1 stack of each!	не будет по 1 стопке каждого!
+Do it!	Давай!
+Ten stack down!	Десять стопок готово!
+Want to do another?	Ещё раз?
+Ok then, laterz.	Ладно, тогда пока.
+^0000ffHold it right there!	^0000ffСтой!
+You're carrying too many items and don't have enough inventory space to receive any rewards. Please make more inventory space available and come back to take this challenge.^000000	Ты несёшь слишком много предметов, и в инвентаре нет места для наград. Пожалуйста, освободи место в инвентаре и возвращайся к испытанию.^000000
+I've been expecting you.	Я тебя ждал.
+I am a distributor of all the	Я выдаю все
+items that adventurers like	предметы, которые такие искатели
+yourself purchase on websites	приключений, как ты, покупают на сайтах
+or receive as promotions.	или получают как промо.
+^0000FFIf the list is empty,	^0000FFЕсли список пуст,
+that means that you have	это значит, что ты
+not purchased, or inputted	ничего не купил или не ввёл
+your serial code from the purchasing website.^000000	серийный код с сайта покупки.^000000
+When you get to being my	Когда доживёшь до моего
+age, you become bitter.	возраста, станешь озлобленным.
+Too long I've done nothing about the monsters that roam around	Слишком долго я ничего не делал с монстрами, которые бродят
+Midgard.	по Midgard.
+That's why I'm asking you wippersnappers to help	Поэтому я и прошу вас, сопляков, помочь
+me hunt some monsters.	мне добыть нескольких монстров.
+Will you help me, young adventurer?	Поможешь мне, юный искатель приключений?
+Eheeheeheehee! The spotlight is on Glast Heim this week, so I'm ferrying people there for a mere 1,000z!	Хи-хи-хи-хи! На этой неделе в центре внимания Glast Heim, так что я доставляю туда людей всего за 1,000z!
+How about it? Want to take a ride on a beautiful Bathory's broom?	Ну как? Хочешь полететь на метле прекрасной Bathory?
+Prepare for Takeoff!	Готовься ко взлёту!
+Come on dearie...	Ну же, дорогуша...
+You don't even have 1,000 zeny?	У тебя нет даже 1,000 zeny?
+Alright, hold on tight!	Ладно, держись крепче!
+No thanks, maybe later.	Нет, спасибо, может, позже.
+Would you like to go to the Kafra Mail Annex Station?	Хочешь отправиться на Kafra Mail Annex Station?
+Yes, send me now!	Да, отправь меня сейчас!
+Sending you to the Mail Annex Room.	Отправляю тебя в Mail Annex Room.
+Ok then!	Ну ладно!
+Welcome to the Kafra's Mail Annex Station. This is now the only place to send and retrieve mail.	Добро пожаловать на Kafra Mail Annex Station. Теперь только здесь можно отправлять и получать почту.
+Access Mail	Почта
+Storage	Склад
+I am sorry, but you do not have enough money.	Извините, но у вас не хватает денег.
+To use the mailbox service,	Чтобы воспользоваться почтовым ящиком,
+you are required to pay 130 zeny.	нужно заплатить 130 zeny.
+Hello~ I am giving away extra stats to those who have a Fallen Angel Wing item.	Привет~ Я даю дополнительные характеристики тем, у кого есть предмет Fallen Angel Wing.
+Please ^0000ffwear your Fallen Angel Wing item first^000000, and then I will give you extra stats.	Пожалуйста, сначала ^0000ffнадень свой Fallen Angel Wing^000000, и тогда я дам тебе дополнительные характеристики.
+Enchant Fallen Angel Wing	Зачаровать Fallen Angel Wing
+Reset Fallen Angel Wing Stats	Сбросить характеристики Fallen Angel Wing
+Only 1 socket can get an extra stat when refine level is between 1~6.	Если уровень заточки 1~6, дополнительную характеристику может получить только 1 слот.
+If refine level is 7~8, it can receive stats for 2 sockets.	Если уровень заточки 7~8, характеристики могут получить 2 слота.
++9 can receive stats to all 3 sockets.	+9 может получить характеристики во все 3 слота.
+This item's refine level is lower than 7. Only ^ff0000socket slot 4^000000 can receive extra stats.	Уровень заточки этого предмета ниже 7. Дополнительные характеристики может получить только ^ff0000слот 4^000000.
+This item's refine level is between 7~8. ^ff0000Socket slot 3 and 4^000000 can receive extra stats.	Уровень заточки этого предмета 7~8. Дополнительные характеристики могут получить ^ff0000слоты 3 и 4^000000.
+This item's refine level is more than 9. All 3 of ^ff0000Socket slot 2, 3 and 4^000000 can receive extra stats.	Уровень заточки этого предмета 9 и выше. Дополнительные характеристики могут получить все 3 ^ff0000слота 2, 3 и 4^000000.
+What kind of extra stats do you want?	Какие дополнительные характеристики хочешь?
+Let me get my gear on	Дай-ка надену снаряжение
+1.Fighting spirit	1.Боевой дух
+2.Magic Attack	2.Магическая атака
+3.Archery	3.Стрельба из лука
+4.Critical	4.Крит
+5.MaxHP	5.MaxHP
+6.MaxSP	6.MaxSP
+7.Atk speed	7.Скорость атаки
+8.STR	8.STR
+9.AGI	9.AGI
+10.VIT	10.VIT
+11.INT	11.INT
+12.DEX	12.DEX
+13.LUK	13.LUK
+Please come back after equipping your item.	Пожалуйста, возвращайся, когда наденешь предмет.
+1.Quit	1.Выйти
+2.Yes, I want to try this.	2.Да, хочу попробовать.
+It seems this item is already has max enchanting. Please bring another one for extra stats.	Похоже, этот предмет уже имеет максимум зачарований. Принеси другой для дополнительных характеристик.
+Stat reset of the Fallen Angel Wing will cost you 1,000,000 zeny?	Сброс характеристик Fallen Angel Wing обойдётся тебе в 1,000,000 zeny?
+No thanks!	Нет, спасибо!
+You liar you don't have enough zeny!	Лжец, у тебя не хватает zeny!
+Reseting item stats.	Сбрасываю характеристики предмета.
+You are not in my group are you?	Ты ведь не из моей группы?
+I don't have anything to say to outsiders.	Мне нечего сказать посторонним.
+If you want something register with my group.	Если тебе что-то нужно, зарегистрируйся в моей группе.
+To register with the Eden Group ask Laime Evenor next to me.	Чтобы зарегистрироваться в Eden Group, обратись к Laime Evenor рядом со мной.
+If you have any normal missions use the bulletin board.	Если у тебя обычные задания, воспользуйся доской объявлений.
+What is your responsibility?	За что ты отвечаешь?
+Don't you have equipment?	У тебя нет снаряжения?
+I give training missions to members.	Я даю членам тренировочные задания.
+That's why they participate in it.	Поэтому они в них и участвуют.
+If they don't want to get in trouble, it's essential.	Если не хотят попасть в беду, это необходимо.
+Through battle training they can improve their real experience.	Через боевые тренировки они могут набраться настоящего опыта.
+The members that prove themselves will even get a reward.	Те, кто себя проявит, даже получат награду.
+We gave them special equipmant that we have made.	Мы дали им особое снаряжение, которое сами сделали.
+These gifts are for people who are really doing their best.	Эти подарки — для тех, кто правда выкладывается по полной.
+If you are curious, you can join.	Если интересно, можешь присоединиться.
+The training battle course is not very difficult.	Боевой тренировочный курс не слишком сложный.
+There's nothing to worry about.	Не о чем волноваться.
+If you want to join, don't hesitate.	Если хочешь присоединиться, не колеблись.
+It's all your decision.	Это полностью твоё решение.
+It's not my business but you should probably reconsider.	Не моё дело, но тебе, наверное, стоит передумать.
+You are so honest!	Ты такой честный!
+Gosh. You wanted to know something about equipment?	Ох. Ты хотел узнать что-то о снаряжении?
+I have a uniform set which is free for our group members.	У меня есть комплект униформы, бесплатный для членов нашей группы.
+But, I can't give it for free.	Но даром я его дать не могу.
+We give it to great participants who do their best in the training.	Мы даём его лучшим участникам, которые выкладываются на тренировках.
+-Boya eyes you from top to bottom.	-Boya оглядывает тебя с головы до ног.
+Hmm... he seems to think something is wrong.-	Хм... кажется, он думает, что что-то не так.-
+Due to emotion.	Из-за эмоций.
+So, will you join the training or not?	Так ты будешь участвовать в тренировке или нет?
+I look a little bit funny, actually I am really busy I was called shining Rune Knight.	Я выгляжу немного забавно, но на самом деле я очень занят, меня называли сияющим Rune Knight.
+Make a decision, hurry.	Решай, быстрее.
+Refuse!!	Отказаться!!
+You are so rude!	Ты такой грубый!
+-Beats quickly and this shining Rune Knight turns invisible.	-Быстрый удар — и этот сияющий Rune Knight становится невидимым.
+It hurts too much-	Очень больно-
+Don't bother me.	Не мешай мне.
+Hey, I already talked all about the training areas.	Эй, я уже всё рассказал о тренировочных зонах.
+I will explain again please concentrate.	Объясню ещё раз, пожалуйста, сосредоточься.
+An oasis souteast of Morocc.	Оазис к юго-востоку от Morocc.
+There is a big dog in the center.	В центре — большой пёс.
+The detailed story is written in the log, see?	Подробная история записана в журнале, видишь?
+Oh you've come back.	О, ты вернулся.
+We will give you a uniform and some equipment.	Мы дадим тебе униформу и кое-какое снаряжение.
+The training name was 'Conquer the Culvert!.	Тренировка называлась 'Покори водостоки!'.
+Did you explore the culvert fully?	Ты полностью исследовал водостоки?
+Come back when you've completed all the courses from the local trainer.	Возвращайся, когда пройдёшь все курсы у местного тренера.
+My team will give you a uniform and some equipment.	Моя команда даст тебе униформу и кое-какое снаряжение.
+Get the equipment from the storage manager.	Забери снаряжение у заведующего складом.
+Our uniform is pretty awesome haha.	Наша униформа довольно классная, ха-ха.
+Um, did you like the supplies?	Э-э, тебе понравилось снаряжение?
+I like the red hat.	Мне нравится красная шляпа.
+The red ribbon is really cute.	Красная ленточка такая милая.
+And you seem to.	И тебе, похоже, тоже.
+Able to take upper class, now.	Теперь можешь перейти в высший класс.
+What about it, do you want?	Ну как, хочешь?
+No, way.	Ни за что.
+Absolutely, I will.	Конечно, хочу.
+Actually I don't care but the uniform will be changed as upper class.	На самом деле мне всё равно, но униформа сменится на униформу высшего класса.
+The battle training is organized into steps.	Боевая тренировка разделена на этапы.
+When you able to join next step come back again after leveling more.	Когда сможешь перейти к следующему этапу, возвращайся, подняв уровень.
+The next training step is available for those over Level 26.	Следующий этап тренировки доступен с уровня 26.
+When you reach that level, come by again. get it?	Когда достигнешь этого уровня, заходи снова. Понял?
+The training area is at the north cave of Payon.	Тренировочная зона — в северной пещере Payon.
+A staff member is already dispatched there.	Туда уже отправлен наш сотрудник.
+Find him and follow his directions.	Найди его и выполняй его указания.
+Choose an equipment that fits your particular set of skills.	Выбери снаряжение, которое подходит к твоим умениям.
+The training area is southwest of Morocc.	Тренировочная зона — к юго-западу от Morocc.
+Enter the Saint Darmain Fortress to reach it directly.	Войди в крепость Saint Darmain, чтобы попасть туда напрямую.
+There's someone there named... Uh... he is waiting for you to follow his direction.	Там кто-то по имени... Э-э... он ждёт, чтобы ты выполнял его указания.
+Hey long time no see.	Эй, давно не виделись.
+So what's up?	Ну как дела?
+I want to join training.	Хочу поучаствовать в тренировке.
+Hmm... really?	Хм... правда?
+Let me see... which step is good for you...	Посмотрим... какой этап тебе подойдёт...
+Sooo sorry but to join this training You need to be at least level 40.	Очень жаль, но для этой тренировки нужен как минимум уровень 40.
+Concentrate to become higher level then come back.	Сосредоточься на повышении уровня, потом возвращайся.
+Did you come to see me?	Ты пришёл ко мне?
+Just that? Without anything?	Просто так? Ничего не принеся?
+At could have least brought some chocolate...	Мог бы принести хоть шоколадку...
+Banana roll or stripe straw... anything.	Банановый рулет или полосатую соломку... хоть что-нибудь.
+Oh, I don't eat snacks with cinnamon...	О, я не ем сладости с корицей...
+Umm. Orc village has a Kafra Employee there so you can use the Kafra services.	Э-э. В Orc village есть сотрудница Kafra, так что там можно пользоваться услугами Kafra.
+Umm. Orc village has a Kafra Employee there so you can use the Kafra services there.	Э-э. В Orc village есть сотрудница Kafra, так что там можно воспользоваться услугами Kafra.
+First take a ship toward to Bayalan from Izlude!	Сначала садись на корабль до Bayalan из Izlude!
+If you finish all of the steps go and get your supplies.	Когда пройдёшь все этапы, иди забери припасы.
+We offer equipment to those who complete the training.	Тем, кто завершит тренировку, мы выдаём снаряжение.
+We might serve you other things.	Можем предложить и другое.
+If you have any questions, ask the person in charge of the arsenal.	Если есть вопросы, спроси ответственного за арсенал.
+The arsenal is past the blue gate and at the end of the right side of the passage.	Арсенал — за синими воротами, в конце правой стороны прохода.
+My boss created all the courses for the training.	Все курсы для тренировки создал мой босс.
+After he manufactured the uniform and supplies he changed his mind and said that he can't give them for free.	Изготовив униформу и припасы, он передумал и сказал, что даром их дать не может.
+People who show their effort for my team and the world can get some supplies.	Те, кто прилагает усилия для моей команды и мира, могут получить припасы.
+That's why these courses were made.	Поэтому и создали эти курсы.
+Basically we are supposed to offer these supplies for beginners	Вообще мы должны выдавать эти припасы новичкам,
+but if experts want to participate this training, we accept them.	но если в тренировке хотят поучаствовать опытные, мы их принимаем.
+Although the uniform and equipment might be useless.	Хотя униформа и снаряжение им могут быть ни к чему.
+participating in this training means they want to become a member of our group.	участие в этой тренировке означает, что они хотят стать членами нашей группы.
+Yes that's all.	Да, это всё.
+That's why when we decided a hat design it was really difficult.	Поэтому, когда мы выбирали дизайн шляпы, это было очень сложно.
+Remember this when you use the equipment.	Помни об этом, когда будешь пользоваться снаряжением.
+But if you decide to sell or trade them off, it is none of our concern.	Но если решишь продать или обменять его — это уже не наше дело.
+I doubt that you need more training.	Сомневаюсь, что тебе нужны ещё тренировки.
+There is nothing more I can teach a battle master such as yourself.	Мне нечему больше научить такого мастера боя, как ты.
+Really? You already seem ready.	Правда? Ты, кажется, уже готов.
+We have a total of 3 steps for the training.	Всего в тренировке 3 этапа.
+Umm. You should raise your level more!	Э-э. Тебе нужно поднять уровень!
+You need to be at least level 12!	Нужен как минимум уровень 12!
+I'm sorry but those are the rules.	Извини, но таковы правила.
+The first step is course A.	Первый этап — курс A.
+Course A is called 'Conquer the Desert!'.	Курс A называется 'Покори пустыню!'.
+^4d4dffThere is a desert town called Morocc.	^4d4dffЕсть пустынный город Morocc.
+From there go south and then east. There is small oasis in the center of that field.^000000	Оттуда иди на юг, а потом на восток. Посреди того поля есть маленький оазис.^000000
+If you go there, you will find a dog around the oasis.	Если пойдёшь туда, найдёшь у оазиса пса.
+Tell the dog ^4d4dffBoya is really great.^000000	Скажи псу: ^4d4dffBoya правда замечательный.^000000
+If you have any questions ask that dog.	Если есть вопросы, спроси того пса.
+I had to come up with a password right?	Мне же нужно было придумать пароль, так?
+What's wrong with that password?	Что не так с этим паролем?
+Anyway, that place is not far from here so, it is a reasonable place for a beginner like you.	Как бы там ни было, это недалеко отсюда, так что подходящее место для такого новичка, как ты.
+I'll send you to the first step of course B.	Я отправлю тебя на первый этап курса B.
+Course B is called 'Conquer the Culvert!'.	Курс B называется 'Покори водостоки!'.
+You need to register to explore the culvert in Prontera at the Knight Guild.	Чтобы исследовать водостоки Prontera, нужно зарегистрироваться в Гильдии рыцарей.
+After registering there go to the western gate of Prontera. The manager of the culvert is near the entrance.	Зарегистрировавшись, иди к западным воротам Prontera. Смотритель водостоков — у входа.
+Once you enter the culvert you can find a dispatched cat. Don't be surprised if he talks to you.	Войдя в водостоки, найдёшь отправленного туда кота. Не удивляйся, если он с тобой заговорит.
+Tell the cat ^4d4dffBoya's help is like a giant and beautiful tuna^000000.	Скажи коту: ^4d4dffпомощь Boya — как огромный и красивый тунец^000000.
+He will give you a battle target when you tell him that.	Когда скажешь ему это, он даст тебе боевую цель.
+If you have any questions ask the cat.	Если есть вопросы, спроси кота.
+Why are you staring at me like that?	Почему ты так на меня смотришь?
+It's just a password that I made up.	Это просто пароль, который я придумал.
+That place is nor far from here so, it is a reasonable place for a beginner like you.	Это недалеко отсюда, так что подходящее место для такого новичка, как ты.
+I'll send you to the second step of course A.	Я отправлю тебя на второй этап курса A.
+This course is called 'Conquer the Ghost Cave!'.	Этот курс называется 'Покори Пещеру привидений!'.
+There is a small archer village north of Payon.	К северу от Payon есть маленькая деревня лучников.
+There is a cave on the western hill of the archer village.	На западном холме деревни лучников есть пещера.
+We have dispatched someone in front of the cave.	Мы отправили кого-то ко входу в пещеру.
+His name is... um...	Его зовут... э-э...
+Anyway he is one of us so he will know me.	Как бы там ни было, он один из наших, так что меня знает.
+If you have questions ask him.	Если есть вопросы, спроси его.
+I'll send you to the 2nd step of course B.	Я отправлю тебя на 2-й этап курса B.
+This course is called 'Conquer Anthell!'.	Этот курс называется 'Покори Anthell!'.
+Travel just southwest of Morocc City.	Отправляйся чуть к юго-западу от города Morocc.
+There you will find a hole in the ground to a cave called Anthell.	Там найдёшь в земле нору в пещеру Anthell.
+There are lots of ants in there. kk?	Там много муравьёв. Понял?
+It is also covered in sand so be careful in there ok.	Ещё и всё засыпано песком, так что осторожно там.
+That's why it's called ant hell.	Поэтому она и называется муравьиным адом.
+One of our members will be waiting there.	Там будет ждать один из наших членов.
+His name is... K? M? Hmm? Anyway I can't remember.	Его зовут... K? M? Хм? Как бы там ни было, не помню.
+He is one of us so he will know me.	Он один из наших, так что меня знает.
+If you have any questions ask him.	Если есть вопросы, спроси его.
+Ok, blessing you~!!	Ладно, благословляю тебя~!!
+You are on the third step of course A.	Ты на третьем этапе курса A.
+This course is called 'Conquer Orc village!'.	Этот курс называется 'Покори Orc village!'.
+You are on the third step of course B.	Ты на третьем этапе курса B.
+This course is called 'Conquer Orc dungeon!'.	Этот курс называется 'Покори Orc dungeon!'.
+You are on the last step.	Ты на последнем этапе.
+This course is called 'Conquer the Ocean City!'.	Этот курс называется 'Покори Подводный город!'.
+I don't know if it is the proper course or not, but anyway it's the last course of our training.	Не знаю, правильный ли это курс, но как бы там ни было, это последний курс нашей тренировки.
+First take a ship to Byalan Island from Izlude!	Сначала садись на корабль до острова Byalan из Izlude!
+Although it's underwater, you can breath so don't worry.	Хоть это и под водой, дышать можно, так что не волнуйся.
+Tell him that I sent you and follow his directions.	Скажи ему, что тебя прислал я, и выполняй его указания.
+kkkkuuuuahhh.	кккккууууаааах.
+rrrrrruuuuhh.	рррррррууууух.
+bowwow..	гав-гав..
+You are!	Ты!
+A member of the Eden Group.	Член Eden Group.

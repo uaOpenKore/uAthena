@@ -102057,3 +102057,303 @@ What would you like to exchange for?	Що хочеш отримати в обмін?
 I can give you 1 Battle Manual X3 for 1 Costume Corsair.	Можу дати тобі 1 Battle Manual X3 за 1 Costume Corsair.
 You don't have a Costume Corsair hat to make that trade.	У тебе немає капелюха Costume Corsair для цього обміну.
 Yes, give it to me!	Так, давай!
+You place the required items into the machine...	Ти кладеш потрібні предмети в машину...
+The Machine has given you an item in return!	Машина видала тобі предмет натомість!
+I can give you up to 60.	Можу дати тобі до 60.
+Type 0 to cancel.	Введи 0, щоб скасувати.
+Cancelled.	Скасовано.
+I said only 60 max.	Я ж сказав: максимум 60.
+Is this correct?	Усе правильно?
+Yes, give them to me!	Так, давай!
+Hello there!  I'm Merry Badger and I was hired to exchange the ^00CC00Eden Merit Badges^000000!	Вітаю! Я Merry Badger, мене найняли обмінювати ^00CC00Eden Merit Badge^000000!
+I can take your Merit Badges and give you some useful stuff, or I can take some of your stuff and give you some Eden Merit Badges.	Я можу взяти твої Merit Badge і дати корисні речі або взяти твої речі й дати Eden Merit Badge.
+As I get more authorization I can offer more things to trade with you, so definitely keep me in mind when visiting the Eden Group.	Що більше повноважень я отримую, то більше можу запропонувати для обміну, тож неодмінно згадуй про мене, коли навідуєшся в Eden Group.
+Redeem Badges	Обміняти значки
+Trade in FOR badges	Обміняти на значки
+Exchange Rates	Курс обміну
+15 Job Manuals - 1 JM Box	15 Job Manual - 1 JM Box
+Weekly Special	Пропозиція тижня
+Sure thing, I have several options currently for your Badges!	Звісно, у мене зараз є кілька варіантів для твоїх значків!
+VIP Services offers those to any user with VIP!!	Служба VIP пропонує це кожному користувачеві з VIP!!
+You already got your Token today!	Ти вже отримав свій жетон сьогодні!
+I have a limited selection as of right now, but here is what I can offer to get 1 Eden Merit Badge!	Поки вибір обмежений, але ось що я можу запропонувати за 1 Eden Merit Badge!
+Etc Items	Інші предмети
+Equipments	Спорядження
+5x Old Purple Box	5x Old Purple Box
+Ok, I can give you ^CC00001 Eden Merit Badge^000000 for ^0000CC5 of your Old Purple Boxes^000000. Do you want to?	Гаразд, я можу дати тобі ^CC00001 Eden Merit Badge^000000 за ^0000CC5 твоїх Old Purple Box^000000. Хочеш?
+There you go!  What else would you like?	Ось, будь ласка! Що ще хочеш?
+I will take the top item in your inventory! MAKE SURE YOU DONT HAVE ANY OF THESE ITEMS THAT YOU DONT WANT TO EXCHANGE.	Я візьму перший такий предмет в інвентарі! ПЕРЕКОНАЙСЯ, ЩО В ТЕБЕ НЕМАЄ ТИХ ІЗ ЦИХ ПРЕДМЕТІВ, ЯКІ ТИ НЕ ХОЧЕШ ОБМІНЮВАТИ.
+Giant Faceworm Snake Skin	Giant Faceworm Snake Skin
+Giant Faceworm Snake Skin [1]	Giant Faceworm Snake Skin [1]
+There you go! What else do you like?	Ось, будь ласка! Що ще хочеш?
+This is what I'll give you for your ^00CC00Eden Merit Badges^000000!	Ось що я дам тобі за твої ^00CC00Eden Merit Badge^000000!
+Ok, I have a special for 3 Merit Badge. This week I'll give you ^00CC0040 Light Granule^000000, ^00CC0040 Gun Powder^000000, ^0000CC3 Izidor^000000, ^00CC0010 Prickly Fruit^000000, ^0000CC1 Mandragora Flowerpot^000000, and ^00CC003 Elder Branch^000000.	Гаразд, у мене спецпропозиція за 3 Merit Badge. Цього тижня я дам тобі ^00CC0040 Light Granule^000000, ^00CC0040 Gun Powder^000000, ^0000CC3 Izidor^000000, ^00CC0010 Prickly Fruit^000000, ^0000CC1 Mandragora Flowerpot^000000 і ^00CC003 Elder Branch^000000.
+^00CC002 Eden Merit Badges^000000 = ^0000CC10x KVM Badge^000000	^00CC002 Eden Merit Badges^000000 = ^0000CC10x KVM Badge^000000
+^00CC002 Eden Merit Badges^000000 = ^0000CC10x Bravery Medals^000000	^00CC002 Eden Merit Badges^000000 = ^0000CC10x Bravery Medals^000000
+^00CC002 Eden Merit Badges^000000 = ^0000CC10x Valor Medals^000000	^00CC002 Eden Merit Badges^000000 = ^0000CC10x Valor Medals^000000
+^00CC005 Eden Merit Badges^000000 = ^0000CC5x Medium Life Potion^000000	^00CC005 Eden Merit Badges^000000 = ^0000CC5x Medium Life Potion^000000
+^00CC005 Eden Merit Badges^000000 = ^0000CC5x Life Insurance^000000	^00CC005 Eden Merit Badges^000000 = ^0000CC5x Life Insurance^000000
+^00CC005 Eden Merit Badges^000000 = ^0000CC5x Token Of Siegfried^000000	^00CC005 Eden Merit Badges^000000 = ^0000CC5x Token Of Siegfried^000000
+^00CC007 Eden Merit Badges^000000 = ^0000CC1x Job Battle Manual^000000	^00CC007 Eden Merit Badges^000000 = ^0000CC1x Job Battle Manual^000000
+^00CC008 Eden Merit Badges^000000 = ^0000CC1x Reset Stone^000000	^00CC008 Eden Merit Badges^000000 = ^0000CC1x Reset Stone^000000
+This is what you can give me to get ^00CC001 Eden Merit Badge^000000!	Ось що ти можеш дати мені, щоб отримати ^00CC001 Eden Merit Badge^000000!
+^0000CC5x Old Purple Box^000000	^0000CC5x Old Purple Box^000000
+I was strong armed into giving this, but you are worth it!	Мене змусили це віддати, але ти того вартий!
+Do you want to exchange 15 Job Manuals to get 1 Tradable box of 10 Job Manuals?	Хочеш обміняти 15 Job Manual на 1 Tradable box із 10 Job Manual?
+I know 15 does not equal 10, but boxes are expensive you know.	Знаю, 15 не дорівнює 10, але коробки ж дорогі, знаєш.
+You don't have 15 or more Job Manuals to get 1 Box!	У тебе немає 15 чи більше Job Manual, щоб отримати 1 коробку!
+Wonderful, what else do you want?	Чудово, що ще хочеш?
+I don't really understand why but I have this stack of coupons to sell.	Не дуже розумію навіщо, але в мене є стос купонів на продаж.
+Do you want to exchange 25 Eden Merit Badges for 1 dungeon ticket? If you are VIP your ticket will last much longer!	Хочеш обміняти 25 Eden Merit Badge на 1 квиток у підземелля? Якщо ти VIP, твій квиток діятиме набагато довше!
+You don't have enough badges!	У тебе не вистачає значків!
+The Weekly special is ....	Пропозиція тижня — це ....
+Ok, I have a special for 3 Merit Badge or 1,000,000 zeny.  This week I'll give you ^00CC0040 Light Granule^000000, 40 Gun Powder^000000, ^0000CC3 Izidor^000000	Гаразд, у мене спецпропозиція за 3 Merit Badge або 1,000,000 zeny.  Цього тижня я дам тобі ^00CC0040 Light Granule^000000, 40 Gun Powder^000000, ^0000CC3 Izidor^000000
+^00CC0010 Prickly Fruit^000000, ^0000CC1 Mandragora Flowerpot^000000, and ^00CC003 Elder Branch^000000.	^00CC0010 Prickly Fruit^000000, ^0000CC1 Mandragora Flowerpot^000000 і ^00CC003 Elder Branch^000000.
+Badges	Значки
+Zeny	Zeny
+You don't have enough ^00CC00Eden Merit Badges^000000. Lets start over!	У тебе не вистачає ^00CC00Eden Merit Badge^000000. Почнімо спочатку!
+You don't have enough ^00CC00Zeny^000000. Lets start over!	У тебе не вистачає ^00CC00Zeny^000000. Почнімо спочатку!
+- too much weight in items. -	- предмети надто важкі. -
+- after you put some into Kafra storage. -	- коли покладеш частину на склад Kafra. -
+I can take your non-stacking Kafra Consumables	Я можу взяти твої витратні предмети Kafra, що не складаються в стос,
+and make them fit neatly into stacks!	і акуратно скласти їх у стоси!
+Please understand that I can	Будь ласка, зрозумій, що я можу
+only stack 10 groups at a time	складати лише 10 груп за раз,
+so keep talking to me until	тож говори зі мною, доки
+you have 1 stack of each!	не матимеш по 1 стосу кожного!
+Do it!	Давай!
+Ten stack down!	Десять стосів готово!
+Want to do another?	Ще раз?
+Ok then, laterz.	Гаразд, тоді бувай.
+^0000ffHold it right there!	^0000ffСтій!
+You're carrying too many items and don't have enough inventory space to receive any rewards. Please make more inventory space available and come back to take this challenge.^000000	Ти несеш забагато предметів, і в інвентарі немає місця для нагород. Будь ласка, звільни місце в інвентарі й повертайся до випробування.^000000
+I've been expecting you.	Я на тебе чекав.
+I am a distributor of all the	Я видаю всі
+items that adventurers like	предмети, які такі шукачі
+yourself purchase on websites	пригод, як ти, купують на сайтах
+or receive as promotions.	чи отримують як промо.
+^0000FFIf the list is empty,	^0000FFЯкщо список порожній,
+that means that you have	це означає, що ти
+not purchased, or inputted	нічого не купив або не ввів
+your serial code from the purchasing website.^000000	серійний код із сайту покупки.^000000
+When you get to being my	Коли доживеш до мого
+age, you become bitter.	віку, станеш озлобленим.
+Too long I've done nothing about the monsters that roam around	Надто довго я нічого не робив із монстрами, що блукають
+Midgard.	Midgard.
+That's why I'm asking you wippersnappers to help	Тому я й прошу вас, шмаркачів, допомогти
+me hunt some monsters.	мені вполювати кількох монстрів.
+Will you help me, young adventurer?	Допоможеш мені, юний шукачу пригод?
+Eheeheeheehee! The spotlight is on Glast Heim this week, so I'm ferrying people there for a mere 1,000z!	Хі-хі-хі-хі! Цього тижня в центрі уваги Glast Heim, тож я доправляю туди людей лише за 1,000z!
+How about it? Want to take a ride on a beautiful Bathory's broom?	Ну як? Хочеш полетіти на мітлі прекрасної Bathory?
+Prepare for Takeoff!	Готуйся до зльоту!
+Come on dearie...	Ну ж бо, любий...
+You don't even have 1,000 zeny?	У тебе немає навіть 1,000 zeny?
+Alright, hold on tight!	Гаразд, тримайся міцно!
+No thanks, maybe later.	Ні, дякую, може, пізніше.
+Would you like to go to the Kafra Mail Annex Station?	Хочеш вирушити до Kafra Mail Annex Station?
+Yes, send me now!	Так, відправ мене зараз!
+Sending you to the Mail Annex Room.	Відправляю тебе в Mail Annex Room.
+Ok then!	Ну гаразд!
+Welcome to the Kafra's Mail Annex Station. This is now the only place to send and retrieve mail.	Ласкаво просимо на Kafra Mail Annex Station. Тепер лише тут можна надсилати й отримувати пошту.
+Access Mail	Пошта
+Storage	Склад
+I am sorry, but you do not have enough money.	Вибачте, але у вас не вистачає грошей.
+To use the mailbox service,	Щоб скористатися поштовою скринькою,
+you are required to pay 130 zeny.	треба заплатити 130 zeny.
+Hello~ I am giving away extra stats to those who have a Fallen Angel Wing item.	Вітаю~ Я даю додаткові характеристики тим, у кого є предмет Fallen Angel Wing.
+Please ^0000ffwear your Fallen Angel Wing item first^000000, and then I will give you extra stats.	Будь ласка, спершу ^0000ffнадягни свій Fallen Angel Wing^000000, і тоді я дам тобі додаткові характеристики.
+Enchant Fallen Angel Wing	Зачарувати Fallen Angel Wing
+Reset Fallen Angel Wing Stats	Скинути характеристики Fallen Angel Wing
+Only 1 socket can get an extra stat when refine level is between 1~6.	Якщо рівень заточування 1~6, додаткову характеристику може отримати лише 1 слот.
+If refine level is 7~8, it can receive stats for 2 sockets.	Якщо рівень заточування 7~8, характеристики можуть отримати 2 слоти.
++9 can receive stats to all 3 sockets.	+9 може отримати характеристики в усі 3 слоти.
+This item's refine level is lower than 7. Only ^ff0000socket slot 4^000000 can receive extra stats.	Рівень заточування цього предмета нижчий за 7. Додаткові характеристики може отримати лише ^ff0000слот 4^000000.
+This item's refine level is between 7~8. ^ff0000Socket slot 3 and 4^000000 can receive extra stats.	Рівень заточування цього предмета 7~8. Додаткові характеристики можуть отримати ^ff0000слоти 3 і 4^000000.
+This item's refine level is more than 9. All 3 of ^ff0000Socket slot 2, 3 and 4^000000 can receive extra stats.	Рівень заточування цього предмета 9 і вище. Додаткові характеристики можуть отримати всі 3 ^ff0000слоти 2, 3 і 4^000000.
+What kind of extra stats do you want?	Які додаткові характеристики хочеш?
+Let me get my gear on	Дай-но надягну спорядження
+1.Fighting spirit	1.Бойовий дух
+2.Magic Attack	2.Магічна атака
+3.Archery	3.Стрільба з лука
+4.Critical	4.Крит
+5.MaxHP	5.MaxHP
+6.MaxSP	6.MaxSP
+7.Atk speed	7.Швидкість атаки
+8.STR	8.STR
+9.AGI	9.AGI
+10.VIT	10.VIT
+11.INT	11.INT
+12.DEX	12.DEX
+13.LUK	13.LUK
+Please come back after equipping your item.	Будь ласка, повертайся, коли надягнеш предмет.
+1.Quit	1.Вийти
+2.Yes, I want to try this.	2.Так, хочу спробувати.
+It seems this item is already has max enchanting. Please bring another one for extra stats.	Схоже, цей предмет уже має максимум зачарувань. Принеси інший для додаткових характеристик.
+Stat reset of the Fallen Angel Wing will cost you 1,000,000 zeny?	Скидання характеристик Fallen Angel Wing коштуватиме тобі 1,000,000 zeny?
+No thanks!	Ні, дякую!
+You liar you don't have enough zeny!	Брехун, у тебе не вистачає zeny!
+Reseting item stats.	Скидаю характеристики предмета.
+You are not in my group are you?	Ти ж не з моєї групи?
+I don't have anything to say to outsiders.	Мені нема чого сказати стороннім.
+If you want something register with my group.	Якщо тобі щось треба, зареєструйся в моїй групі.
+To register with the Eden Group ask Laime Evenor next to me.	Щоб зареєструватися в Eden Group, звернися до Laime Evenor поруч зі мною.
+If you have any normal missions use the bulletin board.	Якщо маєш звичайні завдання, скористайся дошкою оголошень.
+What is your responsibility?	За що ти відповідаєш?
+Don't you have equipment?	У тебе немає спорядження?
+I give training missions to members.	Я даю членам тренувальні завдання.
+That's why they participate in it.	Тому вони в них і беруть участь.
+If they don't want to get in trouble, it's essential.	Якщо не хочуть потрапити в халепу, це необхідно.
+Through battle training they can improve their real experience.	Через бойові тренування вони можуть набратися справжнього досвіду.
+The members that prove themselves will even get a reward.	Ті, хто себе проявить, навіть отримають нагороду.
+We gave them special equipmant that we have made.	Ми дали їм особливе спорядження, яке самі зробили.
+These gifts are for people who are really doing their best.	Ці дарунки — для тих, хто справді викладається на повну.
+If you are curious, you can join.	Якщо цікаво, можеш долучитися.
+The training battle course is not very difficult.	Бойовий тренувальний курс не надто складний.
+There's nothing to worry about.	Нема про що хвилюватися.
+If you want to join, don't hesitate.	Якщо хочеш долучитися, не вагайся.
+It's all your decision.	Це повністю твоє рішення.
+It's not my business but you should probably reconsider.	Не моя справа, але тобі, мабуть, варто передумати.
+You are so honest!	Ти такий чесний!
+Gosh. You wanted to know something about equipment?	Ох. Ти хотів дізнатися щось про спорядження?
+I have a uniform set which is free for our group members.	У мене є комплект уніформи, безкоштовний для членів нашої групи.
+But, I can't give it for free.	Але задарма я його дати не можу.
+We give it to great participants who do their best in the training.	Ми даємо його найкращим учасникам, які викладаються на тренуваннях.
+-Boya eyes you from top to bottom.	-Boya оглядає тебе з голови до ніг.
+Hmm... he seems to think something is wrong.-	Хм... здається, він думає, що щось не так.-
+Due to emotion.	Через емоції.
+So, will you join the training or not?	То ти візьмеш участь у тренуванні чи ні?
+I look a little bit funny, actually I am really busy I was called shining Rune Knight.	Я виглядаю трохи кумедно, але насправді я дуже зайнятий, мене називали сяючим Rune Knight.
+Make a decision, hurry.	Вирішуй, швидше.
+Refuse!!	Відмовитися!!
+You are so rude!	Ти такий грубий!
+-Beats quickly and this shining Rune Knight turns invisible.	-Швидкий удар — і цей сяючий Rune Knight стає невидимим.
+It hurts too much-	Дуже боляче-
+Don't bother me.	Не заважай мені.
+Hey, I already talked all about the training areas.	Гей, я вже все розповів про тренувальні зони.
+I will explain again please concentrate.	Поясню ще раз, будь ласка, зосередься.
+An oasis souteast of Morocc.	Оаза на південному сході від Morocc.
+There is a big dog in the center.	У центрі — великий пес.
+The detailed story is written in the log, see?	Докладна історія записана в журналі, бачиш?
+Oh you've come back.	О, ти повернувся.
+We will give you a uniform and some equipment.	Ми дамо тобі уніформу й деяке спорядження.
+The training name was 'Conquer the Culvert!.	Тренування називалося 'Підкори водостоки!'.
+Did you explore the culvert fully?	Ти повністю дослідив водостоки?
+Come back when you've completed all the courses from the local trainer.	Повертайся, коли пройдеш усі курси в місцевого тренера.
+My team will give you a uniform and some equipment.	Моя команда дасть тобі уніформу й деяке спорядження.
+Get the equipment from the storage manager.	Забери спорядження в завідувача складу.
+Our uniform is pretty awesome haha.	Наша уніформа доволі класна, ха-ха.
+Um, did you like the supplies?	Е-е, тобі сподобалося спорядження?
+I like the red hat.	Мені подобається червоний капелюх.
+The red ribbon is really cute.	Червона стрічка така мила.
+And you seem to.	І тобі, схоже, теж.
+Able to take upper class, now.	Тепер можеш перейти на вищий клас.
+What about it, do you want?	Ну як, хочеш?
+No, way.	Ні за що.
+Absolutely, I will.	Звісно, хочу.
+Actually I don't care but the uniform will be changed as upper class.	Насправді мені байдуже, але уніформа зміниться на уніформу вищого класу.
+The battle training is organized into steps.	Бойове тренування поділено на етапи.
+When you able to join next step come back again after leveling more.	Коли зможеш перейти до наступного етапу, повертайся, піднявши рівень.
+The next training step is available for those over Level 26.	Наступний етап тренування доступний з рівня 26.
+When you reach that level, come by again. get it?	Коли досягнеш цього рівня, заходь знову. Зрозумів?
+The training area is at the north cave of Payon.	Тренувальна зона — у північній печері Payon.
+A staff member is already dispatched there.	Туди вже відправлено нашого співробітника.
+Find him and follow his directions.	Знайди його й виконуй його вказівки.
+Choose an equipment that fits your particular set of skills.	Вибери спорядження, що пасує до твоїх умінь.
+The training area is southwest of Morocc.	Тренувальна зона — на південному заході від Morocc.
+Enter the Saint Darmain Fortress to reach it directly.	Увійди у фортецю Saint Darmain, щоб потрапити туди напряму.
+There's someone there named... Uh... he is waiting for you to follow his direction.	Там хтось на ім'я... Е-е... він чекає, щоб ти виконував його вказівки.
+Hey long time no see.	Гей, давно не бачились.
+So what's up?	То як справи?
+I want to join training.	Хочу взяти участь у тренуванні.
+Hmm... really?	Хм... справді?
+Let me see... which step is good for you...	Подивімося... який етап тобі підійде...
+Sooo sorry but to join this training You need to be at least level 40.	Дуже шкода, але для цього тренування потрібен щонайменше рівень 40.
+Concentrate to become higher level then come back.	Зосередься на підвищенні рівня, тоді повертайся.
+Did you come to see me?	Ти прийшов до мене?
+Just that? Without anything?	Просто так? Нічого не принісши?
+At could have least brought some chocolate...	Міг би принести хоч шоколадку...
+Banana roll or stripe straw... anything.	Банановий рулет чи смугасту соломку... хоч щось.
+Oh, I don't eat snacks with cinnamon...	О, я не їм солодощі з корицею...
+Umm. Orc village has a Kafra Employee there so you can use the Kafra services.	Е-е. В Orc village є працівниця Kafra, тож там можна користуватися послугами Kafra.
+Umm. Orc village has a Kafra Employee there so you can use the Kafra services there.	Е-е. В Orc village є працівниця Kafra, тож там можна скористатися послугами Kafra.
+First take a ship toward to Bayalan from Izlude!	Спершу сядь на корабель до Bayalan з Izlude!
+If you finish all of the steps go and get your supplies.	Коли пройдеш усі етапи, іди забери припаси.
+We offer equipment to those who complete the training.	Тим, хто завершить тренування, ми видаємо спорядження.
+We might serve you other things.	Можемо запропонувати й інше.
+If you have any questions, ask the person in charge of the arsenal.	Якщо маєш питання, спитай відповідального за арсенал.
+The arsenal is past the blue gate and at the end of the right side of the passage.	Арсенал — за синьою брамою, наприкінці правого боку проходу.
+My boss created all the courses for the training.	Усі курси для тренування створив мій бос.
+After he manufactured the uniform and supplies he changed his mind and said that he can't give them for free.	Виготовивши уніформу й припаси, він передумав і сказав, що задарма їх дати не може.
+People who show their effort for my team and the world can get some supplies.	Ті, хто докладає зусиль для моєї команди й світу, можуть отримати припаси.
+That's why these courses were made.	Тому й створили ці курси.
+Basically we are supposed to offer these supplies for beginners	Загалом ми маємо видавати ці припаси новачкам,
+but if experts want to participate this training, we accept them.	але якщо в тренуванні хочуть узяти участь досвідчені, ми їх приймаємо.
+Although the uniform and equipment might be useless.	Хоча уніформа й спорядження їм можуть бути ні до чого.
+participating in this training means they want to become a member of our group.	участь у цьому тренуванні означає, що вони хочуть стати членами нашої групи.
+Yes that's all.	Так, це все.
+That's why when we decided a hat design it was really difficult.	Тому, коли ми обирали дизайн капелюха, це було дуже складно.
+Remember this when you use the equipment.	Пам'ятай про це, коли користуватимешся спорядженням.
+But if you decide to sell or trade them off, it is none of our concern.	Але якщо вирішиш продати чи обміняти його — це вже не наша справа.
+I doubt that you need more training.	Сумніваюся, що тобі потрібні ще тренування.
+There is nothing more I can teach a battle master such as yourself.	Мені нема чого більше навчити такого майстра бою, як ти.
+Really? You already seem ready.	Справді? Ти, здається, вже готовий.
+We have a total of 3 steps for the training.	Загалом у тренуванні 3 етапи.
+Umm. You should raise your level more!	Е-е. Тобі треба підняти рівень!
+You need to be at least level 12!	Потрібен щонайменше рівень 12!
+I'm sorry but those are the rules.	Вибач, але такі правила.
+The first step is course A.	Перший етап — курс A.
+Course A is called 'Conquer the Desert!'.	Курс A називається 'Підкори пустелю!'.
+^4d4dffThere is a desert town called Morocc.	^4d4dffЄ пустельне місто Morocc.
+From there go south and then east. There is small oasis in the center of that field.^000000	Звідти йди на південь, а потім на схід. Посеред того поля є маленька оаза.^000000
+If you go there, you will find a dog around the oasis.	Якщо підеш туди, знайдеш біля оази пса.
+Tell the dog ^4d4dffBoya is really great.^000000	Скажи псові: ^4d4dffBoya справді чудовий.^000000
+If you have any questions ask that dog.	Якщо маєш питання, спитай того пса.
+I had to come up with a password right?	Мені ж треба було вигадати пароль, так?
+What's wrong with that password?	Що не так із цим паролем?
+Anyway, that place is not far from here so, it is a reasonable place for a beginner like you.	Хай там як, це недалеко звідси, тож підходяще місце для такого новачка, як ти.
+I'll send you to the first step of course B.	Я відправлю тебе на перший етап курсу B.
+Course B is called 'Conquer the Culvert!'.	Курс B називається 'Підкори водостоки!'.
+You need to register to explore the culvert in Prontera at the Knight Guild.	Щоб досліджувати водостоки Prontera, треба зареєструватися в Гільдії лицарів.
+After registering there go to the western gate of Prontera. The manager of the culvert is near the entrance.	Зареєструвавшись, іди до західної брами Prontera. Наглядач водостоків — біля входу.
+Once you enter the culvert you can find a dispatched cat. Don't be surprised if he talks to you.	Увійшовши у водостоки, знайдеш відправленого туди кота. Не дивуйся, якщо він з тобою заговорить.
+Tell the cat ^4d4dffBoya's help is like a giant and beautiful tuna^000000.	Скажи котові: ^4d4dffдопомога Boya — як величезний і гарний тунець^000000.
+He will give you a battle target when you tell him that.	Коли скажеш йому це, він дасть тобі бойову ціль.
+If you have any questions ask the cat.	Якщо маєш питання, спитай кота.
+Why are you staring at me like that?	Чого ти так на мене дивишся?
+It's just a password that I made up.	Це просто пароль, який я вигадав.
+That place is nor far from here so, it is a reasonable place for a beginner like you.	Це недалеко звідси, тож підходяще місце для такого новачка, як ти.
+I'll send you to the second step of course A.	Я відправлю тебе на другий етап курсу A.
+This course is called 'Conquer the Ghost Cave!'.	Цей курс називається 'Підкори Печеру привидів!'.
+There is a small archer village north of Payon.	На північ від Payon є маленьке селище лучників.
+There is a cave on the western hill of the archer village.	На західному пагорбі селища лучників є печера.
+We have dispatched someone in front of the cave.	Ми відправили когось до входу в печеру.
+His name is... um...	Його звати... е-е...
+Anyway he is one of us so he will know me.	Хай там як, він один із наших, тож мене знає.
+If you have questions ask him.	Якщо маєш питання, спитай його.
+I'll send you to the 2nd step of course B.	Я відправлю тебе на 2-й етап курсу B.
+This course is called 'Conquer Anthell!'.	Цей курс називається 'Підкори Anthell!'.
+Travel just southwest of Morocc City.	Вирушай трохи на південний захід від міста Morocc.
+There you will find a hole in the ground to a cave called Anthell.	Там знайдеш у землі нору до печери Anthell.
+There are lots of ants in there. kk?	Там багато мурах. Зрозумів?
+It is also covered in sand so be careful in there ok.	Ще й усе засипано піском, тож обережно там.
+That's why it's called ant hell.	Тому вона й зветься мурашиним пеклом.
+One of our members will be waiting there.	Там чекатиме один із наших членів.
+His name is... K? M? Hmm? Anyway I can't remember.	Його звати... K? M? Хм? Хай там як, не пам'ятаю.
+He is one of us so he will know me.	Він один із наших, тож мене знає.
+If you have any questions ask him.	Якщо маєш питання, спитай його.
+Ok, blessing you~!!	Гаразд, благословляю тебе~!!
+You are on the third step of course A.	Ти на третьому етапі курсу A.
+This course is called 'Conquer Orc village!'.	Цей курс називається 'Підкори Orc village!'.
+You are on the third step of course B.	Ти на третьому етапі курсу B.
+This course is called 'Conquer Orc dungeon!'.	Цей курс називається 'Підкори Orc dungeon!'.
+You are on the last step.	Ти на останньому етапі.
+This course is called 'Conquer the Ocean City!'.	Цей курс називається 'Підкори Підводне місто!'.
+I don't know if it is the proper course or not, but anyway it's the last course of our training.	Не знаю, чи це правильний курс, але хай там як, це останній курс нашого тренування.
+First take a ship to Byalan Island from Izlude!	Спершу сядь на корабель до острова Byalan з Izlude!
+Although it's underwater, you can breath so don't worry.	Хоч це й під водою, дихати можна, тож не хвилюйся.
+Tell him that I sent you and follow his directions.	Скажи йому, що тебе прислав я, і виконуй його вказівки.
+kkkkuuuuahhh.	кккккууууаааах.
+rrrrrruuuuhh.	рррррррууууух.
+bowwow..	гав-гав..
+You are!	Ти!
+A member of the Eden Group.	Член Eden Group.
