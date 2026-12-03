@@ -93957,3 +93957,303 @@ the gate, and a slot where	механизм и щель, куда,
 it looks you you can insert	похоже, можно вставить
 a card or permit. The lights	карточку или пропуск. Огоньки
 are on, so it must be working.^000000	горят, так что он, наверное, работает.^000000
+^3355FFYou angrily kick the gate...	^3355FFТы сердито пинаешь ворота...
+But no matter how much rage	Но сколько бы ярости
+you put into your kick, the	ты ни вкладывал в удар,
+gate refuses to open for you.	ворота не открываются.
+Oh, and your foot hurts too.^000000.	О, и нога теперь болит.^000000.
+^3355FFWait! That's not	^3355FFПостой! Это не
+a good idea. You can't	лучшая идея. Нельзя
+smash down the gate to	разбивать ворота
+a holy place: heroes don't	святого места: герои не
+specialize in desecration.^000000	занимаются святотатством.^000000
+For some reason, you look	Почему-то ты кажешься
+familiar to me. Are you supposed	мне знакомым. Ты должен
+to be here? Otherwise, you should	здесь быть? Иначе тебе следует
+leave this place if you don't have	покинуть это место, если у тебя нет
+the proper authorization.	надлежащего разрешения.
+I'm here on Vincent's behalf	Я здесь от имени Винсента
+Vincent sent you? I see.	Тебя прислал Винсент? Ясно.
+You must have been looking	Ты, наверное, искал
+for me. I am High Priest Zhed,	меня. Я верховный жрец Зед,
+and I understand that you	и, насколько понимаю, у тебя
+have a package for me.	есть для меня посылка.
+Usually, Vincent doesn't	Обычно Винсент не
+trust strangers to deliver	доверяет чужим доставлять
+these packages, but perhaps	эти посылки, но, возможно,
+this was necessitated by some	этого потребовали какие-то
+strange circumstance. Anyway,	странные обстоятельства. Как бы то ни было,
+let's see what he sent me...	посмотрим, что он мне прислал...
+Hm? What's this?	Хм? Что это?
+Vincent sent a note?	Винсент прислал записку?
+I suppose this must be	Наверное, это что-то
+important. Give me just a	важное. Дай мне
+moment to read this, please...	минутку прочитать, пожалуйста...
+...Hrrrmm. Vincent. Now	...Хм-м-м. Винсент. Теперь
+I understand. So he was being	я понимаю. Значит, он
+intentionally cold towards Jenny	нарочно был холоден к Дженни
+and Phoebe so other people	и Фобу, чтобы другие люди
+wouldn't get suspicious...	ничего не заподозрили...
+Still, I don't think he	Однако не думаю, что ему
+had to do that--it might	нужно было так делать — может,
+have been a little too	это было немного
+much. Well, I really	чересчур. Что ж, я очень
+appreciate your help	ценю твою помощь
+in this matter, adventurer.	в этом деле, искатель приключений.
+But tell me, did you only	Но скажи, ты помог
+help Vincent and risk your	Винсенту и рисковал
+life because you were being	жизнью лишь потому, что тебе
+paid? Were you only being	платили? Тобой двигали
+motivated by the money?	лишь деньги?
+Actually... I was just curious.	На самом деле... Мне просто было интересно.
+You were doing this just to	Ты делал это лишь чтобы
+satisfy your curiosity? Heh	удовлетворить любопытство? Хе-
+heh, that's very interesting.	хе, это очень интересно.
+That's also the best attitude	Это также лучшее отношение
+for a brave adventurer. I like	для храброго искателя приключений. Мне
+that. May I have your name?	это нравится. Можно твоё имя?
+Tell him your name.	Назвать ему своё имя.
+Yes, that's a fine name.	Да, хорошее имя.
+It suits you well. I'll be sure	Оно тебе подходит. Я обязательно
+to remember that. Again, let	его запомню. Ещё раз
+me thank you for risking your	спасибо, что рисковал
+life to retrive my belongings.	жизнью, чтобы вернуть мои вещи.
+I shall be praying for	Я буду молиться, чтобы
+Freya to guide and protect	Фрейя вела и защищала
+you in your travels. Peace	тебя в странствиях. Мир
+managed to retrieve my	сумел вернуть мои
+belongings for me. You are	вещи. Ты
+a truly talented adventurer.	правда талантливый искатель приключений.
+May Freya protect you...	Да хранит тебя Фрейя...
+Ah, good, I was hoping you'd	А, хорошо, я надеялся, что ты
+show up here sooner or later.	рано или поздно сюда придёшь.
+I have a favor to ask of you	У меня есть к тебе просьба,
+since I'm too busy to do it	потому что я слишком занят, чтобы выполнить её
+myself, and I trust you more	сам, а тебе я доверяю больше,
+than any other adventurer.	чем любому другому искателю приключений.
+However, before I give you	Однако, прежде чем я расскажу
+the details, you must know	подробности, ты должен знать,
+that this favor must be kept	что эту просьбу следует держать
+secret. In other words, once	в тайне. Иначе говоря, как только
+I explain the task, you must	я объясню задание, ты должен
+accept my request.	принять мою просьбу.
+I understand, but if you	Понимаю, но если ты
+come back and let me know.	вернись и скажи мне.
+It's very hard for me to find	Мне очень трудно найти
+someone that I can really	кого-то, на кого правда можно
+rely on to do this for me...	положиться в этом...
+Ah, I'm relieved to see	А, мне полегчало, что
+that you accept. Don't worry,	ты соглашаешься. Не волнуйся,
+this task isn't complicated,	это задание не сложное
+nor will it require much	и не потребует больших
+in the way of sacrifice.	жертв.
+our country of Arunafeltz	наша страна Arunafeltz
+There's almost no separation	Здесь почти нет разделения
+between politics, society,	между политикой, обществом
+and our religion, really.	и нашей религией.
+Now, the leader of our	Итак, глава нашей
+national religion, our pope,	государственной религии, наша Папа, —
+is a direct servant of Freya	прямая служительница Фрейи,
+and delivers her messages	которая передаёт нам её послания.
+to us. As such, she must live	Поэтому она должна жить
+by very strict guidelines.	по очень строгим правилам.
+Our pope is curious about	Наша Папа интересуется
+the outside world and wishes	внешним миром и хочет
+to learn more about what lies	узнать больше о том, что
+beyond Arunafeltz, but she	лежит за пределами Arunafeltz, но
+cannot come easily by this	она не может легко
+sort of knowledge.	получить такие знания.
+Firstly, she cannot leave	Во-первых, она не может покинуть
+Rachel, the place where the	Rachel, место, где
+spirit of goddess Freya dwells.	пребывает дух богини Фрейи.
+Secondly, all citizens and priests are forbidden to leave the city in	Во-вторых, всем гражданам и жрецам запрещено покидать город,
+order to preserve our sanctity.	чтобы сохранить нашу святость.
+These are implicit rules that	Это негласные правила, которые
+normally aren't discussed openly,	обычно не обсуждают открыто,
+but everyone follows them to	но все им следуют, чтобы
+prevent from being stigmatized.	избежать осуждения.
+Frankly, I think it's somewhat shameful, but we're working on it.	Откровенно говоря, я считаю это несколько постыдным, но мы над этим работаем.
+Furthermore, our pope must	К тому же наша Папа должна
+maintain her image of aloof	сохранять образ отстранённого
+piety, so it'd be inappropriate of her to openly question outside	благочестия, так что ей не подобает открыто расспрашивать о делах
+world affairs. Although, such	внешнего мира. Хотя такие
+knowledge would benefit her...	знания были бы ей полезны...
+That is why the high priests	Поэтому верховные жрецы
+decided to enlist a trustworthy	решили привлечь надёжного
+adventurer to inform our pope	искателя приключений, чтобы рассказывать нашей Папе
+about the outside world. Now	о внешнем мире. Теперь
+you understand why I've asked	ты понимаешь, почему я попросил
+you to keep all of this secret.	тебя сохранить всё это в тайне.
+You won't need to divulge	Тебе не придётся раскрывать
+outrageous secrets or anything	ошеломляющие тайны или что-то
+like that. I presume mundane	такое. Полагаю, обыденных
+details would be enough to	подробностей хватит, чтобы
+please her. Just let her be	её порадовать. Просто дай ей
+able to envision your homeland.	возможность представить твою родину.
+Personally, I think it would	Лично я считаю, что нашей Папе
+be refreshing for our pope to	будет приятно
+hear a few of your stories as	услышать несколько твоих историй, ведь
+she is always worshipping	она всегда поклоняется
+our goddess on the behalf of	нашей богине от имени
+everyone in our glorious city.	всех в нашем славном городе.
+Unfortunately, I cannot escort	К сожалению, я не могу проводить
+you to the priestess, but I will	тебя к жрице, но я
+relate the means to which you	расскажу, как
+can gain an audience with her.	получить у неё аудиенцию.
+First, you will need a ^FF0000High	Сначала тебе понадобится ^FF0000High
+Priest's Recommendation^000000.	Priest's Recommendation^000000.
+I will write that for you, so	Я напишу её для тебя, так что
+there's no need to concern	об этом не
+yourself with that. Next, you	беспокойся. Дальше тебе
+will need to gather ^FF000040 Glacial	нужно собрать ^FF000040 Glacial
+Hearts^000000 as symbolic proof of	Heart^000000 как символическое доказательство
+your strength and purity.	твоей силы и чистоты.
+While I finish writing this	Пока я дописываю эту
+recommendation, let me tell	рекомендацию, позволь рассказать,
+you how to get to the pope's	как добраться до кабинета
+office where you must go once	Папы, куда ты должен пойти, как только
+you gather 40 Glacial Hearts.	соберёшь 40 Glacial Heart.
+Head west from the chapel	Иди на запад от часовни
+in the center of the temple,	в центре храма,
+and then enter a door guarded	а потом войди в дверь, которую охраняют
+by two soldiers. Show them your	двое солдат. Покажи им свою
+recommendation and Glacial Hearts, and they should grant you passage.	рекомендацию и Glacial Heart, и они должны тебя пропустить.
+I've finished writing	Я закончил писать
+your recommendation.	твою рекомендацию.
+Well then, I guess I'll	Что ж, полагаю, увидимся,
+see you after you've	когда ты
+completed this task.	выполнишь это задание.
+^3355FFYou received a High	^3355FFТы получил рекомендацию
+Priest's recommendation.^000000	верховного жреца.^000000
+Once you gather	Как только соберёшь
+^FF000040 Glacial Hearts^000000,	^FF000040 Glacial Heart^000000,
+you can show them, along	можешь показать их вместе
+with the recommendation I've	с рекомендацией, которую я
+written for you, to the soldiers	написал, солдатам,
+guarding the pope's office.	охраняющим кабинет Папы.
+When you're ready to go	Когда будешь готов идти
+to the pope's office, just	в кабинет Папы, просто
+head west from the chapel	иди на запад от часовни
+to the center of the temple:	в центре храма:
+this is where the entrance is.	там вход.
+Ah, thank you so much	А, огромное спасибо,
+for spending some time	что провёл немного времени
+with the pope for me.	с Папой вместо меня.
+I can tell that she really	Я вижу, ей правда
+enjoyed speaking to you.	понравилось с тобой говорить.
+I am curious, though...	Хотя мне интересно...
+Our pope is unaccustomed	Наша Папа не привыкла
+to speaking with outsiders,	говорить с чужаками,
+so I assume that you have	так что, полагаю, у тебя
+your own questions after	есть собственные вопросы после
+your conversation with her...	вашего разговора...
+Well, she did mention some Holy Ground...	Ну, она упомянула какую-то Святую землю...
+She mentioned	Она упомянула
+the Holy Ground...?!	Святую землю...?!
+The Holy Ground is a place	Святая земля — это место,
+where all humans, including	куда всем людям, даже
+the pope, have been forbidden.	Папе, запрещено ходить.
+We used to allow people to	Когда-то мы позволяли людям
+visit in the past, but... 	туда приходить, но...
+Only the gods can access	Теперь туда имеют доступ лишь
+that place now. Listen, if	боги. Слушай, если
+the other priests ask about	другие жрецы будут спрашивать о
+your conversation with the	твоём разговоре с
+pope, please do not make any	Папой, пожалуйста, ничего
+mention of the Holy Ground.	не говори о Святой земле.
+Please don't ask me	Пожалуйста, не спрашивай меня
+why, but believe me that	почему, но поверь, что
+it's very important that	очень важно, чтобы ты
+you feign ignorance of the	делал вид, что ничего не знаешь о
+Holy Ground's existence!	существовании Святой земли!
+Excuse me, Zhed?	Простите, Зед?
+May I speak with you	Можно поговорить с вами
+for a moment? I need	минутку? Мне нужно
+to talk to you about	обсудить с вами
+a private matter...	личное дело...
+Er, yes, of course!	Э, да, конечно!
+Excuse me for a moment...	Прошу прощения, я на минутку...
+While you're waiting for me,	Пока ждёшь меня,
+why don't you relax in the	почему бы не отдохнуть в
+next room? Don't forget:	соседней комнате? Не забывай:
+there is no Holy Ground.	никакой Святой земли нет.
+I'm sorry, but we're not	Извини, но мы ещё не
+quite finished with our	совсем закончили
+discussion. Why don't you	разговор. Почему бы тебе не
+wait and relax in the next room	подождать и отдохнуть в соседней комнате
+over there in the meantime?	тем временем?
+I apologize for making	Прошу прощения, что заставил
+you wait for so long: I had	тебя так долго ждать: мне нужно было
+some crucial matters to	обсудить кое-какие
+discuss. Now, that look	важные дела. Теперь, это выражение
+on your face tells me that	на твоём лице говорит,
+you have a pressing question.	что у тебя есть срочный вопрос.
+Ask about Bekento	Спросить о Бекенто
+Bekento? Ah, you must	Бекенто? А, ты, наверное,
+have been speaking to	говорил с
+High Priestess Niren.	верховной жрицей Нирен.
+She's the only one that	Только она меня так
+calls me that. You see, my	называет. Понимаешь, моё
+full name is Zhed Bekento.	полное имя — Зед Бекенто.
+Did Niren ask you anything	Нирен тебя о чём-то спрашивала
+or tell you something that	или говорила что-то
+was out of the ordinary?	необычное?
+^3355FFAfter a little hesitation,	^3355FFНемного поколебавшись,
+you tell High Priest Zhed	ты рассказываешь верховному жрецу Зеду
+about your conversation	о своём разговоре
+with High Priestess Niren.^000000	с верховной жрицей Нирен.^000000
+Yes. That sounds	Да. Это похоже
+like something she'd do.	на неё.
+I'll explain it all later, but	Я всё объясню позже, но
+right now, I need to rest.	сейчас мне нужно отдохнуть.
+I'm getting old, you know.	Я старею, знаешь.
+Ah, but before you go, let	А, но прежде чем уйдёшь, позволь
+me warn you not to ^FF0000go near	предупредить тебя ^FF0000не подходить
+the Holy Ground^000000. I repeat,	к Святой земле^000000. Повторяю:
+stay away from the Holy Ground.	держись подальше от Святой земли.
+^3355FFThe Holy Ground...	^3355FFСвятая земля...
+Why is High Priest Zhed	Почему верховный жрец Зед
+so adamant about protecting	так упорно оберегает
+the Holy Ground? Regardless...	Святую землю? Как бы то ни было...
+If you want to go there, then	Если хочешь туда пойти, то
+just go there. Who'll stop you?^000000	просто иди. Кто тебя остановит?^000000
+Whatever you do, whatever	Что бы ты ни делал, в какие бы
+journeys you take, please	странствия ни отправлялся, пожалуйста,
+make sure that you stay	держись
+away from the Holy Ground!	подальше от Святой земли!
+^3355FFNow, more than ever,	^3355FFТеперь, как никогда,
+you feel compelled to	тебя тянет
+enter the Holy Ground.^000000	войти на Святую землю.^000000
+Oh, it's you.	О, это ты.
+After everything I said,	После всего, что я сказал,
+you still went ahead and	ты всё же пошёл и
+visited the Holy Ground,	посетил Святую землю,
+didn't you? Oh, well...	да? Ну что ж...
+Well, honestly, I've been	Честно говоря, меня
+temporarily suspended from	временно отстранили от
+work, but no need to worry.	работы, но не волнуйся.
+It's not your fault. I've been	Это не твоя вина. Я уже
+in conflict with the other High	давно в конфликте с другими верховными
+Priests for a while, anyway.	жрецами.
+Please don't worry about it.	Пожалуйста, не переживай из-за этого.
+If not this, they would have	Если бы не это, они бы
+found some other way to attack	нашли другой способ атаковать
+me. It would only be a matter	меня. Это был лишь вопрос
+of time. They're exaggerating	времени. Они раздувают
+your intrusion for their benefit.	твоё вторжение себе на пользу.
+All I want is for	Я лишь хочу, чтобы
+Arunafeltz to be safe	Arunafeltz был в безопасности
+and at peace. I hope this	и мире. Надеюсь, эту
+land is not twisted by the	землю не исказят
+greedy humans. I hope all will	жадные люди. Надеюсь, всё
+work according to Freya's will.	будет согласно воле Фрейи.
+Ah, and please do not	А, и, пожалуйста, не
+blame Niren. She must have	вини Нирен. У неё, наверное,
+her own reasons for her own	есть свои причины для
+actions. She has changed	таких поступков. Она очень изменилась,
+much but in the end, I think	но в конечном счёте, думаю,
+that we are still friends.	мы всё ещё друзья.
+One last thing:	Ещё одно:
+try not to let the	постарайся, чтобы
+other priests catch you	другие жрецы не поймали тебя
+doing anything forbidden.	на чём-то запрещённом.
