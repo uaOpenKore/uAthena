@@ -89457,3 +89457,303 @@ and cool. No wonder so	й прохолодно. Не дивно, що тут
 many people live over here!	живе стільки людей!
 You're an adventurer, and	Ти шукач пригод і
 you haven't heard the crazy	не чув божевільної
+rumors spreading all over	чутки, що ширяться по всьому
+the Rune-Midgarts kingdom?	Королівству Rune-Midgarts?
+I thought you guys traveled	Я думав, ви, шукачі пригод, мандруєте
+around and heard things.	й чуєте всяке.
+What crazy rumors?	Які божевільні чутки?
+Uh... Rogue agents!	Е... Агенти розбійників!
+They're all over the place!	Вони всюди!
+Why don't you talk to some	Чому б тобі не поговорити з кимось
+of the Rogue agents dispatched	з агентів розбійників, посланих
+in the other towns? Then you'll	в інші міста? Тоді ти
+know what I'm talking about!	зрозумієш, про що я!
+looking for a Rogue	шукаєш агента
+agent to talk to?	розбійників для розмови?
+I mean, maybe you	Тобто, може, ти
+can pitch in and	зможеш підсобити й
+help them out.	допомогти їм.
+So the Z Gang was what	Отже, ті божевільні
+those crazy rumors were	чутки стосувалися
+all about. Good to hear	банди Z. Добре чути,
+that they're all in jail.	що вони всі за ґратами.
+I'm just trying to	Я просто намагаюся
+relax on my vacation.	відпочити у відпустці.
+much stuff on you.	багато речей при собі.
+Take a load off, put	Скинь вантаж, поклади
+your extra stuff in	зайве до
+Kafra Storage: that's	Kafra Storage: для того
+what's it's for~	воно й є~
+Man, it feels much safer	Ох, у провулку значно
+hanging out in an alley	безпечніше, ніж
+than some crowded joint.	у якійсь людній забігайлівці.
+Us Rogues... I guess you	Ми, розбійники... Мабуть, можна
+can say we got a bit of	сказати, що в нас трохи
+agoraphobia, naturally.	агорафобії, природно.
+you're supposed to be	ти маєш тут
+here. You better get	бути. Краще йди
+going on your way.	своєю дорогою.
+It's not a threat, just	Це не погроза, лише
+a friendly word of advice.	дружня порада.
+I can help you out.	Я можу тобі допомогти.
+You're pretty much	Звідси ти, по суті,
+on your own from here.	сам по собі.
+Huh. I hate clean-up	Гм. Ненавиджу прибирати.
+duty. It's always better	Завжди краще
+to make messes than to	наробити безладу, ніж
+hang around afterwards.	лишатися після нього.
+Yeah, we're investigating	Так, ми розслідуємо
+the strange crimes that are	дивні злочини, що
+going on around the kingdom.	коїться по королівству.
+How'd you know about that?	Як ти про це дізнався?
+I was just...	Я просто...
+Just what...?	Просто що...?
+Speak up, pal.	Говори голосніше, друже.
+So you wanted to help	То ти хотів нам
+us out? Heck, we could	допомогти? Чорт, нам, мабуть,
+use the help, I guess.	не завадить допомога.
+I need you to go on a bit	Мені треба, щоб ти трохи
+of a trip for me, so get	помандрував для мене, тож
+some provisions ready, yeah?	приготуй провізію, ага?
+You all ready and	Ти все підготував і
+everything? Good.	таке інше? Добре.
+Now, I need you to	Тепер мені треба, щоб ти
+deliver some intel to	доставив дані
+the other Rogues for me.	іншим розбійникам.
+Think you can do that?	Думаєш, упораєшся?
+First, I want you to	Спершу я хочу, щоб ти
+go to Al De Baran.	пішов до Al De Baran.
+Find our guy, and help	Знайди нашого хлопця й допоможи
+him out any way you can.	йому чим зможеш.
+Us Rogues are hard to	Нас, розбійників, важко
+find, but you'll figure it out.	знайти, але ти впораєшся.
+I know that's probably	Знаю, вказівок, мабуть,
+not enough instruction,	недостатньо,
+but that's just the first	але це лише перший
+step, anyway. Good luck.	крок. Щасти.
+Hey, you gotta get	Гей, тобі треба
+goin' to Al De Baran,	йти до Al De Baran
+and find one of us Rogues	й знайти одного з нас, розбійників,
+working on the investigation.	що працює над розслідуванням.
+I thought you wanted to help?	Я думав, ти хотів допомогти?
+Here's a bit of a tip~	Ось тобі підказка~
+Us Rogue agents usually	Ми, агенти розбійників, зазвичай
+try to hide out in the	намагаємося ховатися в
+south side of towns.	південній частині міст.
+Bit of a tradition.	Така собі традиція.
+from Al De Baran? 'Kay,	з Al De Baran? Гаразд,
+let me give it a read...	дай-но прочитаю...
+Huh, okay. Looks like	Гм, гаразд. Схоже,
+your next stop is gonna	твоя наступна зупинка
+be in Geffen. Look for our	буде в Geffen. Шукай нашого
+Geffen agent somewhere in	агента в Geffen десь
+the South Geffen area, okay?	у південній частині Geffen, гаразд?
+Ah, and take this note too.	А, і візьми ще цю записку.
+^3355FFYou received	^3355FFТи отримав
+another folded note.^000000	ще одну складену записку.^000000
+Hey, why haven't you	Гей, чому ти ще не
+left for Geffen? Our	пішов до Geffen? Наш
+agent oughta be in the	агент має бути в
+south side of town.	південній частині міста.
+It's not far, so don't	Це недалеко, тож не
+throw a hissy fit.	влаштовуй істерик.
+Finally, the Z Gang	Нарешті справу банди Z
+case is closed. Those	закрито. Ці
+guys really gave us some	типи завдали нам чимало
+trouble. Why the hell did	клопоту. Якого біса вони
+they stir up so much ruckus	здійняли стільки галасу
+in the kingdom, anyhow?	в королівстві?
+Hey, you were really	Гей, ти нам тоді
+a big help earlier.	дуже допоміг.
+Can we count on you	Можна буде розраховувати на тебе
+again sometime? The	ще колись?
+Rogues can always use	Розбійникам завжди не завадить
+another friend, you know?	ще один друг, знаєш?
+I don't know who you're	Не знаю, кого ти
+lookin' for, but you	шукаєш, але ти
+got the wrong guy.	звернувся не до того.
+Listen, I got work	Слухай, у мене
+to do, so...	робота, тож...
+Listen, I'm working on	Слухай, я виконую
+an important assignment	важливе завдання
+for the Rogue Guild.	для Гільдії розбійників.
+Would let lemme alone	Даси мені спокій,
+so I can do what I gotta?	щоб я робив свою справу?
+I'm pretty sure the Z Gang's	Я цілком певен, що банда Z
+spreading rumors around here.	ширить тут чутки.
+They've been telling	Вони кажуть
+people there's gonna be	людям, що буде
+a war comin', but... It	війна, але...
+seems like a load of huey.	схоже, це повна нісенітниця.
+The Z Gang's captured so	Банду Z схопили, тож
+the rumor'll just die out...	чутки просто вщухнуть...
+There's this rumor goin'	Ходять чутки,
+around that war's comin'	що буде війна,
+but... I don't see any real	але... Я не бачу справжніх
+signs of it. Trains, teleports,	її ознак. Потяги, телепорти,
+airships, they still keep	дирижаблі — усе
+on doin' what they do.	працює, як і працювало.
+I'm not sure who, but	Не знаю хто, але
+someone's probably just	хтось, мабуть, просто
+spreading this rumor to	ширить ці чутки, щоб
+get people to panick.	посіяти паніку.
+It's kinda workin', though...	І це, щоправда, трохи діє...
+Rogue agent in Geffen?	агентові розбійників у Geffen?
+You'd better hurry since	Краще поквапся, бо
+we gotta work quick.	нам треба працювати швидко.
+Rogue Guild? They	Гільдії розбійників? Їм
+need to read it A.S.A.P.	треба прочитати це якнайшвидше.
+You know, pronto.	Знаєш, негайно.
+from the Payon agent?	від агента в Payon?
+Um, listen, I don't think	Е-е, слухай, не думаю, що
+this is for me. You might	це для мене. Може,
+wanna try one of the other	спробуй когось з інших
+Rogue agents around, okay?	агентів розбійників, гаразд?
+Hey, thanks for	Гей, дякую, що
+helping out. I sure	допоміг. Дуже
+hope the kingdom can	сподіваюся, що королівство
+enjoy a little peace	трохи поживе в мирі
+with the Z Gang out	тепер, коли банди Z
+of the picture.	немає.
+Well, we've tracked	Що ж, ми вистежили
+down the Z Gang. All we	банду Z. Тепер лише
+gotta do now is get them!	треба їх схопити!
+I still got some	У мене ще є
+things to do around	справи тут.
+here. Them's the breaks.	Така вже доля.
+Are you the one that's	Це ти
+been helping to take	допомагаєш ловити
+down the Z Gang? Nice!	банду Z? Клас!
+If you got nothing	Якщо в тебе немає до мене
+to do with me, then...	справ, то...
+I got nothing to do	І в мене немає справ
+with you. Later!	до тебе. Бувай!
+This is from the	Це від
+Al De Baran agent?	агента з Al De Baran?
+Thanks! It musta been	Дякую! Мабуть, тобі було
+kinda hard to find me, eh?	важкувато мене знайти, га?
+This report is from the	Цей звіт від
+Rogue agent in Al De Baran?	агента розбійників в Al De Baran?
+Hey, this says that this is	Гей, тут сказано, що це
+for the Rogue Guild. You	для Гільдії розбійників. Краще
+better take this over there.	віднеси це туди.
+Hey, you done hunting	Гей, ти вже закінчив полювати
+down the monsters in	на монстрів у
+Geffen Tower yet?	Вежі Geffen?
+I hope you brought	Сподіваюся, ти приніс
+the stuff...	те, що треба...
+Would you deliver	Доправиш
+my report over to	мій звіт
+the Rogue agent	агентові розбійників
+in Payon? Thanks.	в Payon? Дякую.
+Hey, the guild sent	Гей, тебе прислала
+you over to see me?	до мене гільдія?
+Oh, hey, you brought	О, гей, ти приніс
+me a message. Let's	мені послання. Ану
+take a look-see~	глянемо~
+So... The Z Gang's	Отже... Банда Z
+responsible for those	відповідальна за ті
+rumors about the ghosts	чутки про привидів,
+running loose in Geffen.	що розгулюють у Geffen.
+Huh. Those rascally guys.	Гм. Ох уже ці шибеники.
+Okay, this is what we do.	Гаразд, ось що ми зробимо.
+Hey, while you were	Гей, поки тебе
+gone, I heard the Z Gang	не було, я чув, що банду Z
+was finally captured.	нарешті схопили.
+Big relief to hear it.	Як гора з пліч.
+But I still want to	Але я все ж хочу
+reassure the people in	запевнити людей у
+Geffen that the monsters	Geffen, що монстри
+in Geffen Tower are safely	у Вежі Geffen надійно
+locked up inside. You	замкнені всередині. Ти
+bring the stuff?	приніс те, що треба?
+me items that prove that	мені предмети, що доводять,
+the monsters in Geffen	що монстри у Вежі
+Tower are safely locked	Geffen надійно замкнені
+up in there. You do that yet?	там. Ти вже це зробив?
+Looks like there'll	Схоже, тепер буде
+be some peace and quiet	трохи миру й тиші,
+with the Z Gang all locked up.	коли банда Z за ґратами.
+Those guys were a double	Ті типи були подвійною
+heaping of trouble if	порцією клопоту, як на
+you ask me. Huh.	мене. Гм.
+Keep up the good work!	Так тримати!
+With guys like you on	З такими, як ти, на
+our side, the Z Gang'll	нашому боці банду Z
+caught sooner than later.	спіймають рано чи пізно.
+So busy!	Стільки роботи!
+What? You want somethin'?	Що? Тобі щось треба?
+Heh. Thought so.	Хе. Так я й думав.
+What's up? I got	Що таке? У мене
+my hands full, so	руки зайняті, тож
+make it quick.	швидше.
+Nothin', huh?	Нічого, га?
+Guess you should	Мабуть, тобі слід
+be talking a Rogue	поговорити з агентом
+agent in one of the	розбійників в одному з
+other towns.	інших міст.
+Hey. What are you	Гей. Що ти
+doin', just loitering	робиш, тиняючись
+around here? You lookin'	тут? Ти когось
+for somebody? Huh?	шукаєш? Га?
+I'm here to help a Rogue Agent!	Я прийшов допомогти агентові розбійників!
+Oh, yeah?	О, так?
+Heya guy. Always good	Здоров, друже. Завжди радий
+to see a fellow Rogue.	бачити побратима-розбійника.
+You know I'm just messin'	Ти ж знаєш, що я просто
+around with you, right?	з тебе жартую, так?
+I heard o' you guys,	Я чув про вас,
+Rogues workin' undercover.	розбійників під прикриттям.
+Don't try to fool me: under	Не намагайся мене обдурити: під
+those clothes, you are one	цим одягом ти на всі сто
+hundred percent Rogue. Heh!	відсотків розбійник. Хе!
+^3355FFYou deliver the	^3355FFТи передаєш йому
+folded note to him.^000000	складену записку.^000000
+I keep telling that	Я постійно кажу тому
+guy to just send me	типові просто надсилати мені
+pictures! I've told him	малюнки! Я ж казав йому,
+got trouble reading!	що мені важко читати!
+That guy's a moron!	Той тип — дурень!
+You mind reading	Ти не проти прочитати
+this note to me?	мені цю записку?
+Hey, I asked you	Гей, я просив тебе
+to read the note,	прочитати записку,
+not run away! Now...	а не тікати! Отже...
+What's it say?	Що там написано?
+We got a pretty big	У нас доволі велика
+job to take care of.	справа.
+Lives are at stake,	На кону життя,
+all that jazz. Ready?	усе таке. Готовий?
+The Z Gang poisoned	Банда Z отруїла
+one of the water wells	одну з криниць
+here in Payon. All the	тут, у Payon. Уся
+water's black now. We gotta	вода тепер чорна. Нам треба
+use Red Herbs to counter	скористатися Red Herb, щоб нейтралізувати
+that poison, okay?	ту отруту, гаразд?
+So remember to	Тож не забудь
+collect some ^FF0000Red Herbs^000000.	зібрати ^FF0000Red Herb^000000.
+Don't forget: ^FF0000Red herbs^000000.	Не забудь: ^FF0000Red Herb^000000.
+Wait, that doesn't	Стривай, щось
+sound right. Did I say	не те. Я сказав
+Red Herbs? I'm sorry,	Red Herb? Вибач,
+I meant to say ^0000FFGreen	я мав на увазі ^0000FFGreen
+Herbs^000000. Bring me ^0000FF1 Green	Herb^000000. Принеси мені ^0000FF1 Green
+Herb^000000, okay? *Phew~*	Herb^000000, гаразд? *Фух~*
+Someone's poisoned	Хтось отруїв
+Payon's well water...	воду в криниці Payon...
+It's all black and	Вона тепер уся чорна й
+deadly now. I want you	смертельна. Я хочу, щоб ти
+to bring me a ^FF0000Red Herb^000000	приніс мені ^FF0000Red Herb^000000,
+so that we can fix this!	щоб ми це виправили!
+Ah, a Green Herb!	А, Green Herb!
+Is that what I told	Хіба це я тобі казав
+you to bring? 'Cause	принести? Бо
+I'm sure this is the	я певен, що це
+right one. Absolutely~	правильна. Абсолютно~
+doin' with the Red Herb?	робиш із Red Herb?
+You said a Red Herb...	Ви сказали Red Herb...
+Oh, what?! Huh...	О, що?! Гм...
+I guess I did. Eh, no	Мабуть, сказав. Е,
+biggie. Hey, bring me	дрібниця. Гей, принеси мені
+a Green Herb, will you?	Green Herb, а?
+That's the one I wanted.	Саме його я й хотів.
