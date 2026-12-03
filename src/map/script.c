@@ -3896,7 +3896,12 @@ static bool script_lang_shows(struct map_session_data* sd, int l)
 /// The player's language as chosen: #lang, else the legacy #gl_lang / #gl_ru, else English.
 static int script_lang_chosen(struct map_session_data* sd)
 {
-	int l = pc_readaccountreg(sd, "#lang");
+	int l;
+	// System chat is sent from login on, before the char-server has sent the account registry: reading it
+	// then only logs "read reg value before it's been loaded" (and re-requests it), so English till it arrives.
+	if( sd->save_reg.account_num == -1 )
+		return LANG_EN;
+	l = pc_readaccountreg(sd, "#lang");
 	if( l >= LANG_EN && l < LANG_COUNT )
 		return l;
 	if( pc_readaccountreg(sd, "#gl_lang") == 1 )
