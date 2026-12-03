@@ -1280,6 +1280,17 @@ static void clif_setdisguise(struct map_session_data *sd, unsigned char *buf,int
 // [npcsprite] Send an NPC look packet to the players around bl, with the class field (offset `at`, `wide` = 4
 // bytes) set to the look-alike classic sprite for a client without the renewal NPC sprites (the original
 // uaRO.exe knows ids 46-125 / 700-957 only; an unknown one must never reach it).
+/// The look an old client (no renewal sprites) gets for unit bl of class class_: a look-alike classic NPC sprite
+/// for an NPC, the db/mob_oldclient.txt look for a monster [moblook], else the class itself.
+static int clif_class_for_oldclient(struct block_list* bl, int class_)
+{
+	if (bl->type == BL_NPC)
+		return npc_sprite_for_oldclient(class_);
+	if (bl->type == BL_MOB)
+		return mob_sprite_for_oldclient(class_);
+	return class_;
+}
+
 static int clif_npclook_sub(struct block_list* bl, va_list ap)
 {
 	struct map_session_data* sd = (struct map_session_data*)bl;
@@ -1288,6 +1299,7 @@ static int clif_npclook_sub(struct block_list* bl, va_list ap)
 	int at = va_arg(ap, int);
 	int wide = va_arg(ap, int);
 	int real = va_arg(ap, int);
+	int old = va_arg(ap, int); // what a client without the renewal sprites gets
 	int hide = va_arg(ap, int); // [rnpc] a Renewal NPC: nothing at all for a client without the renewal NPCs
 	struct npc_data* cnd = va_arg(ap, struct npc_data*); // [cloak] hidden from some players
 	int fd = sd->fd;
@@ -1299,8 +1311,8 @@ static int clif_npclook_sub(struct block_list* bl, va_list ap)
 		return 0;
 	WFIFOHEAD(fd, len);
 	memcpy(WFIFOP(fd,0), buf, len);
-	if (wide) WFIFOL(fd,at) = sd->state.renewal_npc ? real : npc_sprite_for_oldclient(real);
-	else      WFIFOW(fd,at) = sd->state.renewal_npc ? real : npc_sprite_for_oldclient(real);
+	if (wide) WFIFOL(fd,at) = sd->state.renewal_npc ? real : old;
+	else      WFIFOW(fd,at) = sd->state.renewal_npc ? real : old;
 	WFIFOSET(fd, len);
 	return 1;
 }
@@ -1308,8 +1320,9 @@ static int clif_npclook_sub(struct block_list* bl, va_list ap)
 /// True when bl is an NPC whose class an old client must not get; then the look goes out per viewer.
 static bool clif_npclook_split(struct block_list* bl, int class_)
 {
-	return bl->type == BL_NPC && (npc_sprite_for_oldclient(class_) != class_ || ((TBL_NPC*)bl)->renewal ||
-		((TBL_NPC*)bl)->cloakuse); // [cloak]
+	return (bl->type == BL_NPC && (npc_sprite_for_oldclient(class_) != class_ || ((TBL_NPC*)bl)->renewal ||
+		((TBL_NPC*)bl)->cloakuse)) // [cloak]
+		|| (bl->type == BL_MOB && mob_sprite_for_oldclient(class_) != class_); // [moblook]
 }
 
 /// [rnpc] An NPC loaded from npc/backport (Renewal): an old client (uaRO.exe) is not shown it at all (S. 2026-11-25:
@@ -1332,7 +1345,7 @@ int clif_class_change(struct block_list *bl,int class_,int type)
 		WBUFL(buf,7)=class_;
 		if (clif_npclook_split(bl, class_)) // [npcsprite]
 			map_foreachinarea(clif_npclook_sub, bl->m, bl->x-AREA_SIZE, bl->y-AREA_SIZE, bl->x+AREA_SIZE, bl->y+AREA_SIZE,
-				BL_PC, buf, packet_len(0x1b0), 7, 1, class_, clif_npc_hidden(bl), bl->type == BL_NPC ? (TBL_NPC*)bl : NULL);
+				BL_PC, buf, packet_len(0x1b0), 7, 1, class_, clif_class_for_oldclient(bl, class_), clif_npc_hidden(bl), bl->type == BL_NPC ? (TBL_NPC*)bl : NULL);
 		else
 			clif_send(buf,packet_len(0x1b0),bl,AREA);
 	}
@@ -1502,7 +1515,7 @@ int clif_spawn(struct block_list *bl)
 		//40B: ???
 		if (clif_npclook_split(bl, vd->class_)) // [npcsprite]
 			map_foreachinarea(clif_npclook_sub, bl->m, bl->x-AREA_SIZE, bl->y-AREA_SIZE, bl->x+AREA_SIZE, bl->y+AREA_SIZE,
-				BL_PC, buf, packet_len(0x7c), 20, 0, vd->class_, clif_npc_hidden(bl), bl->type == BL_NPC ? (TBL_NPC*)bl : NULL);
+				BL_PC, buf, packet_len(0x7c), 20, 0, vd->class_, clif_class_for_oldclient(bl, vd->class_), clif_npc_hidden(bl), bl->type == BL_NPC ? (TBL_NPC*)bl : NULL);
 		else
 		clif_send(buf,packet_len(0x7c),bl,AREA_WOS);
 		if (disguised(bl)) {
@@ -4123,7 +4136,7 @@ void clif_getareachar_unit(struct map_session_data* sd,struct block_list *bl)
 	// view data is shared by every NPC of that class, so its class is swapped only while this packet is built
 	if (!sd->state.renewal_npc && clif_npclook_split(bl, vd->class_)) {
 		int real = vd->class_;
-		vd->class_ = npc_sprite_for_oldclient(real);
+		vd->class_ = clif_class_for_oldclient(bl, real);
 		sd->state.renewal_npc = 1; // the recursion below must not swap again
 		clif_getareachar_unit(sd, bl);
 		sd->state.renewal_npc = 0;

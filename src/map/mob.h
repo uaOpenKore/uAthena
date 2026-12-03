@@ -196,5 +196,6 @@ int mob_clone_spawn(struct map_session_data *sd, int m, int x, int y, const char
 int mob_clone_delete(int class_);
 
 void mob_reload(void);
+int mob_sprite_for_oldclient(int class_);
 
 #endif /* _MOB_H_ */

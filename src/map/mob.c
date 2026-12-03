@@ -3692,6 +3692,39 @@ static int mob_read_sqldb(void)
 /*==========================================
  * MOB display graphic change data reading
  *------------------------------------------*/
+/// [moblook] db/mob_oldclient.txt "mob_id,look_id": the look a client without the renewal sprites (uaRO.exe) gets
+/// for a monster it cannot draw (S. 2026-12-03: the WoE SE treasure chests 1938-1946 showed as monsters).
+static unsigned short mob_oldclient_look[MAX_MOB_DB];
+
+int mob_sprite_for_oldclient(int class_)
+{
+	if (class_ > 0 && class_ < MAX_MOB_DB && mob_oldclient_look[class_])
+		return mob_oldclient_look[class_];
+	return class_;
+}
+
+static void mob_readdb_oldclient(void)
+{
+	char line[256];
+	FILE* fp;
+	int n = 0;
+	memset(mob_oldclient_look, 0, sizeof(mob_oldclient_look));
+	sprintf(line, "%s/mob_oldclient.txt", db_path);
+	if ((fp = fopen(line, "r")) == NULL)
+		return;
+	while (fgets(line, sizeof(line), fp)) {
+		int id, look;
+		if (line[0] == '/' && line[1] == '/')
+			continue;
+		if (sscanf(line, "%d,%d", &id, &look) != 2 || id <= 0 || id >= MAX_MOB_DB || look <= 0 || look >= 0x10000)
+			continue;
+		mob_oldclient_look[id] = (unsigned short)look;
+		n++;
+	}
+	fclose(fp);
+	ShowStatus("Done reading '"CL_WHITE"%d"CL_RESET"' entries in '"CL_WHITE"%s"CL_RESET"'.\n", n, "mob_oldclient.txt");
+}
+
 static int mob_readdb_mobavail(void)
 {
 	FILE *fp;
@@ -4176,6 +4209,7 @@ void mob_reload(void)
 		mob_readdb();
 
 	mob_readdb_mobavail();
+	mob_readdb_oldclient();
 	mob_read_randommonster();
 
 	for (i = 0; i < MAX_MOB_DB; i++)
@@ -4202,6 +4236,7 @@ int do_init_mob(void)
 		mob_readdb();
 
 	mob_readdb_mobavail();
+	mob_readdb_oldclient();
 	mob_read_randommonster();
 	mob_readskilldb();
 	mob_readdb_race();
