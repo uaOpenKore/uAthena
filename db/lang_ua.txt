@@ -90357,3 +90357,303 @@ When you wear this over your mouth and start to breathe, it filters junk out bef
 Kakakakakaka!	Ка-ка-ка-ка-ка!
 to use this	щоб користуватися цим
 Huhuhuhuhu...	Ху-ху-ху-ху...
+What if I can't get rid of all these Thief Bugs? I might even grow to love them... *Huk*	А якщо я не позбудуся всіх цих Thief Bug? Я ж можу навіть полюбити їх... *Гик*
+Wahhhhhh! I, I...	У-а-а-а! Я, я...
+I can't take it any more!	Я більше не можу!
+You little stinky filthy bastards!	Ах ви ж смердючі брудні покидьки!
+It all started when my parents passed away when I was a little kid. Early on I had to work for a living, and had a really hard time.	Усе почалося, коли мої батьки померли, а я був ще малим. Мені рано довелося заробляти на життя, і було дуже важко.
+I've worked for 10 years in hopes of buying my dream house where I could find some sense of peace and comfort again. Eventually I thought I had enough zeny to afford my very own sweet home.	Я 10 років працював, сподіваючись купити будинок мрії, де знову знайду спокій і затишок. Зрештою я подумав, що в мене достатньо zeny на власний милий дім.
+Unfortunately I didn't have enough money to buy the nice house that I had my eye on. But then, I found this house, which was bigger and cheaper than the first. I bought it without thinking...	На жаль, на гарний будинок, який я вподобав, грошей не вистачило. Але тут я знайшов цей будинок, більший і дешевший за перший. Я купив його не роздумуючи...
+Sweet Jesus! Turns out, it's a Heaven for Thief Bugs!!!	Боже милий! Виявилося, це рай для Thief Bug!!!
+I tried to do everything I could do. I coaxed them, killed them, but it only brought peace for a moment! I even tried to burn this house down...!	Я робив усе, що міг. Умовляв їх, убивав, але це давало спокій лише на мить! Я навіть пробував спалити цей будинок...!
+*Gasp* I mean, really, do I need ^3355FF Ora Ora^000000 to get rid of them? People say it is very rarely seen in distant countries.	*Ах* Тобто, невже мені справді потрібен ^3355FF Ora Ora^000000, щоб їх позбутися? Кажуть, його дуже рідко можна побачити в далеких країнах.
+If I could afford 5 of them, I won't have to be frustrated with these disgusting bugs any more...	Якби я міг дозволити собі 5 штук, мені б більше не довелося мучитися з цими огидними жуками...
+This never ending fight with the bugs has really exhausted me. I give up. Do as you wish you scumbags!	Ця нескінченна боротьба з жуками геть мене виснажила. Я здаюся. Робіть що хочете, покидьки!
+Can you make me a special item?	Можете зробити мені особливий предмет?
+Huh? So you already know what I specialize in, eh? I suppose there's no need for the usual secrecy. Tell me what you want.	Га? То ти вже знаєш, на чому я спеціалізуюся, так? Тоді, мабуть, звичної таємничості не треба. Кажи, чого хочеш.
+Helm of Angel.	Helm of Angel.
+Deviruchi cap.	Deviruchi Cap.
+1 Helm (with slot).	1 Helm (зі слотом).
+1 Angel Wing.	1 Angel Wing.
+5 Fang of Garm.	5 Fang of Garm.
+.....Hm.	.....Гм.
+Fine, here's your Helm of Angel. Take it.	Гаразд, ось твій Helm of Angel. Бери.
+...The number of items is not right. You better double check.	...Кількість предметів не та. Краще перевір ще раз.
+600 Little Evil Horn.	600 Little Evil Horn.
+40 Talon of Griffon.	40 Talon of Griffon.
+.....Hm. Here's your Deviruchi Hat. Please take it.	.....Гм. Ось твій Deviruchi Hat. Будь ласка, бери.
+...The number of items isn't right. You better double check.	...Кількість предметів не та. Краще перевір ще раз.
+Hm. Alright.	Гм. Гаразд.
+Then we shall meet again.	Тоді ще зустрінемося.
+Hm.	Гм.
+I know those eyes.	Я знаю ці очі.
+Full of compassion	Сповнені співчуття
+...and courage.	...і мужності.
+Of course you're a volunteer for campaign to reclaim the Prontera Culvert. Would you let me warp you there?	Звісно, ти доброволець кампанії з повернення Каналізації Prontera. Дозволиш перенести тебе туди?
+Warp to Culvert Entrance.	Перенестися до входу в Каналізацію.
+Ah, let me inform you that the Capital Defense Headquarter of the Rune-Midgarts Kingdom has now decided to recruit a punitive force due to the Prontera Culvert's situation.	А, дозволь повідомити, що Штаб оборони столиці Королівства Rune-Midgarts вирішив набрати каральний загін через становище в Каналізації Prontera.
+Situation...?	Становище...?
+Are you ready, hero?	Ти готовий, герою?
+to the Culvert.	до Каналізації.
+Haven't you heard...?	Хіба ти не чув...?
+The Prontera Culvert is infested with all kinds of filthy vermin!	Каналізація Prontera кишить усілякою мерзенною наволоччю!
+Due to the serious risk of water contamination, and the safety of Rune-Midgardians, the Culvert has been quarantined by royal decree.	Через серйозну загрозу забруднення води та задля безпеки жителів Rune-Midgard Каналізацію закрито на карантин королівським указом.
+Needless to say, this has caused shortages in the water supply in our kingdom. Indeed, such a crisis in these dark times...	Звісно, це спричинило нестачу води в нашому королівстві. Справді, яка криза в ці темні часи...
+Our people	Наш народ
+thirst for water...	спраглий води...
+But they thirst	Але ще більше
+even more...	він спраглий...
+For a hero!	Героя!
+Will you stand idly as the children of Rune-Midgarts suffer from parched throats and shed tears of dryness?! Would you bury our children?!	Невже ти стоятимеш склавши руки, поки діти Rune-Midgarts страждають від спраги й ллють сльози сухості?! Невже ти поховаєш наших дітей?!
+Warriors! Rune-Midgarts is calling you! Cleanse this land's pestilence and cast out the vermin in the Culvert! Only you... Can make a difference.	Воїни! Rune-Midgarts кличе вас! Очистьте цю землю від мору й виженіть наволоч із Каналізації! Лише ви... можете щось змінити.
+to the Prontera Culvert.	до Каналізації Prontera.
+Hmpf. Well. The next time you take a drink of water, just remember that an average of nine and a half children just died... ^990000Of thirst^000000.	Пф. Ну. Наступного разу, коли питимеш воду, просто згадай, що в середньому дев'ятеро з половиною дітей щойно померли... ^990000Від спраги^000000.
+Your registration...	Твою реєстрацію...
+is now complete.	завершено.
+I would like to thank you for volunteering to do your part for our great kingdom. Here, take these provisions for your battles against the forces of darkness.	Дякую, що зголосився зробити свій внесок для нашого великого королівства. Ось, візьми цю провізію для битв із силами темряви.
+3 Red Potions, 1 Milk,	3 Red Potion, 1 Milk
+and 1 Orange Potion	і 1 Orange Potion
+...to give you hope.	...щоб дати тобі надію.
+Ah, you're one of our volunteers. This is the entrance of the Prontera Culvert.	А, ти один із наших добровольців. Це вхід до Каналізації Prontera.
+go inside?	увійти?
+I'm sorry, but we can only allow volunteers for the Culvert Campaign to enter.	Вибач, але ми пускаємо лише добровольців кампанії в Каналізації.
+If you'd like to volunteer, please visit the ^000077Culvert Registrar^000000 located in the 11 O'clock direction of Prontera.	Якщо хочеш стати добровольцем, зайди до ^000077реєстратора Каналізації^000000 на 11 годину від центру Prontera.
+Those Flowers in your hand are...	Квіти у твоїх руках — це...
+Show Flowers	Показати квіти
+Present Flowers	Подарувати квіти
+Those are definitely the 4 kinds of Flowers I was looking for! Would you give them to me?	Це точно ті 4 види квітів, які я шукала! Віддаси їх мені?
+If you would...	Якщо віддаси...
+I'll give you my precious item.	Я дам тобі свою дорогоцінну річ.
+I really really appreciate you what you've done for me. I'm truly grateful. I will give my precious item to you as promised.	Я дуже-дуже ціную те, що ти для мене зробив. Я щиро вдячна. Я віддам тобі свою дорогоцінну річ, як обіцяла.
+This is the Hat I've worn on my Graduation from my University. It reminds me of my happy school days. Please take this...	Це шапка, яку я носила на випуску з університету. Вона нагадує мені щасливі шкільні роки. Будь ласка, візьми...
+... Oh, I'm Sorry.	... О, вибач.
+But that's not what I'm looking for. Maybe you need to study flowers a little bit?	Але це не те, що я шукаю. Може, тобі варто трохи повивчати квіти?
+Flowers are pretty?	Квіти гарні?
+When I was young,	Коли я була юною,
+I had no friends and	у мене не було друзів, і я
+studied all the time.	весь час навчалася.
+Sometimes I regret what I did when I was younger, but it's not a big deal now. Through hard study, I finished entire educational courses earlier than all the other students.	Іноді я шкодую про те, що робила замолоду, але тепер це не має значення. Завдяки старанному навчанню я закінчила всі освітні курси раніше за всіх інших учнів.
+I was sad and sometimes lonely. Whenever the studying got too hard, I needed someone who would listen to me. Finally, one day, I met my best friend.	Мені було сумно й іноді самотньо. Щоразу, коли навчання ставало надто важким, мені був потрібен хтось, хто вислухає. І ось одного дня я зустріла свою найкращу подругу.
+When I saw a Pretty Flower blooming in the abandoned Garden, I realized It was my friend which shared my fate.	Коли я побачила гарну квітку, що цвіла в покинутому саду, я зрозуміла, що це моя подруга, яка поділяла мою долю.
+Although it is a Common and Normal Flower to others, she gave me the reason to study again. I could achieve my goals because of her.	Хоч для інших вона звичайна квітка, вона дала мені причину знову вчитися. Я змогла досягти своїх цілей завдяки їй.
+So recently...	Тож нещодавно...
+I am trying to pay her back. Now I am studying Flowers, and plan to over the whole world with them.	Я намагаюся їй віддячити. Тепер я вивчаю квіти й планую вкрити ними весь світ.
+To accomplish my work...	Щоб завершити свою роботу...
+I need bunches of flowers. But for someone who rarely goes outside, it is really hard to find all the flowers I need.	Мені потрібні оберемки квітів. Але для того, хто рідко виходить надвір, дуже важко знайти всі потрібні квіти.
+I need 1 ^3355FFIllusion Flower^000000 ,1 ^3355FFHinalle^000000,1 ^3355FFAloe^000000 and 1 ^3355FFMent^000000. If you can bring them to me, I'd give you my treasure...	Мені потрібні 1 ^3355FFIllusion Flower^000000, 1 ^3355FFHinalle^000000, 1 ^3355FFAloe^000000 і 1 ^3355FFMent^000000. Якщо принесеш їх мені, я дам тобі свій скарб...
+One of these days I will cover this whole world with Flowers.	Колись я вкрию весь цей світ квітами.
+Speak with him	Поговорити з ним
+Say, what seems	Слухай, що
+to be the problem?	сталося?
+Ack! You're that clumsy	Ох! Ти той незграбний
+dude who made me drop	тип, через якого я впустив
+Ack! You're that ditzy	Ох! Ти та роззява,
+chick who made me drop	через яку я впустив
+all of those books earlier!	усі ті книжки раніше!
+Wait, you ditched me before,	Стривай, ти тоді мене кинув,
+so why act all concerned now?	то чого тепер удаєш, що переймаєшся?
+about floating in	про те, щоб ширяти в
+the sky. You're like,	небі. Ти ж такий
+so stable. Don't think...	стабільний. Не думай...
+Just... Just board that ship...	Просто... Просто сідай на той корабель...
+Well, I, um...	Ну, я, е-е...
+Yeah... A real	Ага... Справжній
+man wouldn't have	чоловік не
+ditched back then	кинув би мене тоді,
+without helping me.	не допомігши.
+You're a real creepo,	Ти справжній гидник,
+you know that?	знаєш?
+Yeah... If you were	Ага... Якби ти була
+a graceful and considerate	витонченою й уважною
+lady, you woulda helped me	дамою, то допомогла б мені
+out before. I'm right, huh?	тоді. Я ж правий, га?
+^3355FFYou instinctively	^3355FFТи інстинктивно
+kick over one of the	перекидаєш одну зі
+piles of books next	стосів книжок
+to the young boy.	біля хлопця.
+You couldn't help it:	Ти не втримався:
+it was a natural reflex!^000000	це був природний рефлекс!^000000
+Ack! Those books...!	Ох! Ці книжки...!
+It took me so long to	Я так довго
+stack all of those!	їх складав!
+Oh no, what a mess!	О ні, який безлад!
+Here, let me help you	Ось, дай я допоможу тобі
+arrange these nicely	гарненько їх скласти
+out of the bottom of	від щирого
+my freakin' heart.	мого клятого серця.
+Oh, hello again.	О, знову привіт.
+Sorry, but I'm trying to	Вибач, але я намагаюся
+concentrate here. Gonna...	зосередитися. Треба...
+Summon all my courage...	Зібрати всю мужність...
+and b-board that Airship!	і с-сісти на той дирижабль!
+Argh! No, I can't do it!	Ар-р! Ні, не можу!
+That guy's been waiting	Той чоловік давно чекає,
+for me to deliver his books	поки я доставлю йому книжки...
+for quite a while now...	Уже досить довго...
+these books,  need to... I need to make some preparations!	ці книжки, мені треба... Мені треба підготуватися!
+these books, I need to... I need to make some preparations!	ці книжки, мені треба... Мені треба підготуватися!
+Hey, look out!	Гей, обережно!
+Can't you be more	Не можна бути
+careful?! Geeeeez!	уважнішим?! Ох!
+Oops, I'm so sorry.	Ой, мені так шкода.
+Yeah, no thanks to you!	Ага, тобі дякувати!
+Oh... Don't worry, I'm fine.	О... Не хвилюйся, я в порядку.
+^3355FFYou notice that the boy	^3355FFТи помічаєш, що хлопець
+dropped many hardcover	упустив багато книжок у твердій
+books that are probably about	обкладинці, мабуть, про
+ruins and their legends, based	руїни та їхні легенди, судячи
+on their titles. The boy dusted	з назв. Хлопець обтрусився
+himself off and began to	й почав
+carefully pile the books.^000000	обережно складати книжки.^000000
+Help him pile the books	Допомогти йому скласти книжки
+Next time, look	Наступного разу дивись,
+where you're going,	куди йдеш,
+alright? I mean, you	гаразд? Тобто ти
+might really break	справді можеш щось
+something if you're	зламати, якщо
+always that careless!	завжди такий необережний!
+much I dread those Airships.	дуже я боюся тих дирижаблів.
+Now, would you please deliver	А тепер, будь ласка, віднеси
+these books to ^FF0000Mr. Karlomoff^000000	ці книжки ^FF0000панові Карломоффу^000000
+near the Juno Library?	біля Бібліотеки Juno.
+I know these books are	Знаю, ці книжки
+pretty heavy, but be really	досить важкі, але будь дуже
+careful with them! Anyway,	обережний з ними! Хай там як,
+thanks for doing this for me.	дякую, що робиш це для мене.
+I was really at my wit's end...	Я справді був у відчаї...
+Juno's mysterious past	Загадкове минуле Juno
+holds some great secret.	приховує якусь велику таємницю.
+I'm sure of it! It excites me	Я певен цього! Мене захоплює
+to know that my research	те, що мої дослідження
+brings me that much closer	наближають мене до того,
+to finally unveiling it!	щоб нарешті її розкрити!
+But I'll admit that even I don't know how much digging I'll	Але визнаю, що навіть я не знаю, скільки доведеться
+have to do to learn what I want. It's our duty as historians to	копати, щоб дізнатися те, що хочу. Наш обов'язок як істориків —
+find out the truth of the past, but it definitely won't be easy.	шукати правду про минуле, але це точно буде нелегко.
+To understand, to see the	Зрозуміти, побачити
+truth of the past with my	правду минулого на
+own eyes... I'd even sell	власні очі... Я б навіть продав
+my soul for the opportunity.	душу за таку нагоду.
+^3355FFAs you approached, this	^3355FFКоли ти підійшов, цей
+historian suddenly closed	історик раптом закрив
+the book that he was reading,	книжку, яку читав,
+looked to the heavens and	подивився в небо й
+let out a deep breath in a vain	глибоко видихнув, марно
+attempt to relieve his tension.^000000	намагаючись зняти напругу.^000000
+GRRRRRRRRR!	Р-Р-Р-Р-Р-Р-Р!
+Where are my books?!	Де мої книжки?!
+Er? Oh. I'm sorry you	Е? О. Вибач, що тобі
+had to see that. I'm just	довелося це бачити. Я просто
+extremely upset. You see,	страшенно засмучений. Розумієш,
+I'm expecting a delivery of	я чекаю на доставку
+research books from Prontera,	дослідницьких книжок із Prontera,
+but they haven't arrived yet.	а їх досі немає.
+In fact, the delivery boy is	Насправді посильний
+very late. This will delay my	дуже запізнюється. Це значно
+research considerably since	затримає мої дослідження,
+I cannot proceed without more	бо я не можу продовжувати без
+new material to study.	нових матеріалів.
+Excuse me, but what's your name?	Перепрошую, як вас звати?
+Hm? I'm Karlomoff, the	Гм? Я Карломофф,
+1st scholar of the Rekenber	1-й науковець Історичної
+Historical Research Group.	дослідницької групи Rekenber.
+Did you need something, or	Тобі щось потрібно, чи
+were you looking around here	ти тут шукаєш
+for somebody in particular?	когось конкретного?
+Oh, I'm delivering the books for him.	О, я доставляю книжки замість нього.
+Ah, really?	А, справді?
+Great, you're here!	Чудово, ти тут!
+So, where are the books?	То де книжки?
+I don't have	Їх зараз
+them right now.	у мене немає.
+Don't tell me that	Тільки не кажи, що
+you lost them! Those	ти їх загубив! Ті
+books were priceless!	книжки безцінні!
+Did you come all this	Ти пройшов увесь цей
+way just to tell me that?	шлях лише щоб це сказати?
+Well, I suppose you'll	Що ж, мабуть, тобі
+have to report the loss of	доведеться повідомити про втрату
+the books and get some new	книжок і дістати нові
+copies of those books that	примірники тих книжок, які
+you were supposed to deliver.	ти мав доставити.
+Now hurry, I need to research!	А тепер поквапся, мені треба досліджувати!
+Right, I brought your books.	Так, я приніс ваші книжки.
+What? But you're not the	Що? Але ж ти не
+delivery boy. Well, let me see	посильний. Ну, покажи-но
+the books you've brought. Hm...	книжки, які ти приніс. Гм...
+Just as I thought: the Rune-	Так я й думав: Королівство Rune-
+Midgarts Kingdom has a great	Midgarts має величезне
+wealth of ancient information.	багатство давніх знань.
+Ah, thank you so much for	А, щиро дякую, що
+bringing these. However, by	приніс їх. Однак,
+your mode of dress, I can tell	судячи з твого вбрання, я бачу,
+that you are an adventurer.	що ти шукач пригод.
+What happened to the delivery boy that was supposed to bring these?	Що сталося з посильним, який мав їх принести?
+Afraid to ride the Airship?	Боїться летіти дирижаблем?
+Motion sickness? Well, that's	Морська хвороба? Що ж, це
+quite understandable. The poor	цілком зрозуміло. Бідолашний
+boy should have contacted me	хлопець мав би сповістити мене
+about that beforehand.	про це заздалегідь.
+Goodness, it's been 	Боже, давно в мене 
+a while since I've had	не було
+a visitor. Would you like	гостей. Не хочеш
+to stay and chat for a bit?	залишитися й трохи поговорити?
+Just give me a minute to get	Дай мені лише хвилинку випити
+a cool drink of water first~	склянку холодної води~
+Ah, that glass of	А, ця склянка
+water was just what	води — саме те,
+I needed to refresh	що мені треба, щоб
+myself. Let me tell you	освіжитися. Дозволь розповісти
+a little bit about my work.	трохи про мою роботу.
+I might have it mentioned before, but my name is Karlomoff and	Можливо, я вже казав, але мене звуть Карломофф, і
+I work in the Rekenber Historical Research as its 1st scholar. We	я працюю в Історичній дослідницькій групі Rekenber її 1-м науковцем. Ми
+recently finished our project on the Schwaltzvalt Republic.	нещодавно завершили проєкт про Республіку Schwaltzvalt.
+Now, we're trying to learn	Тепер ми намагаємося дізнатися
+more about the Rune-Midgarts	більше про історію Королівства
+Kingdom's history. We believe	Rune-Midgarts. Ми вважаємо,
+it's linked to our Schwaltzvalt	що вона пов'язана з нашою Республікою
+Republic because they share the	Schwaltzvalt, бо вони ділять
+continent. Makes sense, right?	один континент. Логічно, правда?
+Ultimately, we hope that	Зрештою ми сподіваємося, що
+new information from our	нова інформація з наших
+research of Rune-Midgarts will	досліджень Rune-Midgarts
+shed some new light on our	проллє нове світло на наше
+current understanding of the	нинішнє розуміння
+Schwaltzvalt Republic's past.	минулого Республіки Schwaltzvalt.
+Including myself, there are	Разом зі мною є
+^3131FF3 members of the Rekenber	^3131FF3 члени Історичної
+Historical Research Group^000000	дослідницької групи Rekenber^000000,
+that are studying the Rune-	що вивчають історію
+Midgarts Kingdom's history.	Королівства Rune-Midgarts.
+Rekenber Historical Research Group?	Історична дослідницька група Rekenber?
+You adventurers from Rune-	Ви, шукачі пригод із Rune-
+Midgarts may not know it, but	Midgarts, можете й не знати, але
+the Rekenber Corporation has	Корпорація Rekenber неофіційно
+unofficial control over our	контролює нашу
+Schwaltzvalt Republic. Some	Республіку Schwaltzvalt. Дехто
+hate it, others don't care.	це ненавидить, іншим байдуже.
+Anyway, Rekenber has its own	Хай там як, Rekenber має власну
+Historical Research Group since	Історичну дослідницьку групу, бо
+rediscovering ancient technologies has been key to its success, well,	повторне відкриття давніх технологій було ключем до її успіху, ну,
+so far as I can tell. Personally, I enjoy the pursuit of knowledge.	наскільки я можу судити. Особисто мені подобається пошук знань.
+Oh, here's an interesting	О, ось цікавий
+fact! Did you know that the	факт! Ти знав, що
+title of ruler of Rune-Midgarts	титул правителя Rune-Midgarts
+isn't always passed down	не завжди передається
+through the same family?	в межах однієї родини?
+Actually, there are several	Насправді є кілька
+royal families that hold a	королівських родин, які проводять
+special competition to decide	особливе змагання, щоб вирішити,
+which prince becomes the	який принц стане
+next king. Fascinating...	наступним королем. Захопливо...
+Several royal families?	Кілька королівських родин?
+Yes, I'll try to explain it	Так, спробую пояснити
+briefly. There are a total	коротко. Загалом є
+of 7 royal families. Each	7 королівських родин. Кожна
+family is descended from one	родина походить від одного
+of the 7 warriors that founded	з 7 воїнів, що заснували
+According to the records,	Згідно з записами,
+Jormungand, the snake of the	Йормунганд, змій
+earth, appeared and brought	землі, з'явився й приніс
+chaos to the entire continent.	хаос на весь континент.
+7 warriors appeared and drove the serpent away, saving the world.	З'явилися 7 воїнів і прогнали змія, урятувавши світ.

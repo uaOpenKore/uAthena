@@ -90357,3 +90357,303 @@ When you wear this over your mouth and start to breathe, it filters junk out bef
 Kakakakakaka!	Ка-ка-ка-ка-ка!
 to use this	чтобы пользоваться этим
 Huhuhuhuhu...	Ху-ху-ху-ху...
+What if I can't get rid of all these Thief Bugs? I might even grow to love them... *Huk*	А если я не избавлюсь от всех этих Thief Bug? Я ведь могу даже полюбить их... *Ик*
+Wahhhhhh! I, I...	У-а-а-а! Я, я...
+I can't take it any more!	Я больше не могу!
+You little stinky filthy bastards!	Ах вы вонючие грязные мерзавцы!
+It all started when my parents passed away when I was a little kid. Early on I had to work for a living, and had a really hard time.	Всё началось, когда мои родители умерли, а я был ещё маленьким. Мне рано пришлось зарабатывать на жизнь, и было очень тяжело.
+I've worked for 10 years in hopes of buying my dream house where I could find some sense of peace and comfort again. Eventually I thought I had enough zeny to afford my very own sweet home.	Я 10 лет работал в надежде купить дом мечты, где снова найду покой и уют. В конце концов я решил, что у меня достаточно zeny на собственный милый дом.
+Unfortunately I didn't have enough money to buy the nice house that I had my eye on. But then, I found this house, which was bigger and cheaper than the first. I bought it without thinking...	К сожалению, на красивый дом, который я присмотрел, денег не хватило. Но тут я нашёл этот дом, больше и дешевле первого. Я купил его не раздумывая...
+Sweet Jesus! Turns out, it's a Heaven for Thief Bugs!!!	Боже милостивый! Оказалось, это рай для Thief Bug!!!
+I tried to do everything I could do. I coaxed them, killed them, but it only brought peace for a moment! I even tried to burn this house down...!	Я делал всё, что мог. Уговаривал их, убивал, но это давало покой лишь на мгновение! Я даже пытался сжечь этот дом...!
+*Gasp* I mean, really, do I need ^3355FF Ora Ora^000000 to get rid of them? People say it is very rarely seen in distant countries.	*Ах* То есть, неужели мне правда нужен ^3355FF Ora Ora^000000, чтобы от них избавиться? Говорят, его очень редко можно увидеть в далёких странах.
+If I could afford 5 of them, I won't have to be frustrated with these disgusting bugs any more...	Если бы я мог позволить себе 5 штук, мне бы больше не пришлось мучиться с этими мерзкими жуками...
+This never ending fight with the bugs has really exhausted me. I give up. Do as you wish you scumbags!	Эта бесконечная борьба с жуками совсем меня измотала. Я сдаюсь. Делайте что хотите, мерзавцы!
+Can you make me a special item?	Можете сделать мне особый предмет?
+Huh? So you already know what I specialize in, eh? I suppose there's no need for the usual secrecy. Tell me what you want.	А? Так ты уже знаешь, на чём я специализируюсь, да? Тогда, пожалуй, обычная секретность не нужна. Говори, чего хочешь.
+Helm of Angel.	Helm of Angel.
+Deviruchi cap.	Deviruchi Cap.
+1 Helm (with slot).	1 Helm (со слотом).
+1 Angel Wing.	1 Angel Wing.
+5 Fang of Garm.	5 Fang of Garm.
+.....Hm.	.....Хм.
+Fine, here's your Helm of Angel. Take it.	Ладно, вот твой Helm of Angel. Бери.
+...The number of items is not right. You better double check.	...Количество предметов не то. Лучше перепроверь.
+600 Little Evil Horn.	600 Little Evil Horn.
+40 Talon of Griffon.	40 Talon of Griffon.
+.....Hm. Here's your Deviruchi Hat. Please take it.	.....Хм. Вот твой Deviruchi Hat. Пожалуйста, бери.
+...The number of items isn't right. You better double check.	...Количество предметов не то. Лучше перепроверь.
+Hm. Alright.	Хм. Ладно.
+Then we shall meet again.	Тогда ещё встретимся.
+Hm.	Хм.
+I know those eyes.	Я знаю эти глаза.
+Full of compassion	Полные сочувствия
+...and courage.	...и мужества.
+Of course you're a volunteer for campaign to reclaim the Prontera Culvert. Would you let me warp you there?	Конечно, ты доброволец кампании по возвращению Канализации Prontera. Позволишь перенести тебя туда?
+Warp to Culvert Entrance.	Переместиться ко входу в Канализацию.
+Ah, let me inform you that the Capital Defense Headquarter of the Rune-Midgarts Kingdom has now decided to recruit a punitive force due to the Prontera Culvert's situation.	А, позволь сообщить, что Штаб обороны столицы Королевства Rune-Midgarts решил набрать карательный отряд из-за положения в Канализации Prontera.
+Situation...?	Положение...?
+Are you ready, hero?	Ты готов, герой?
+to the Culvert.	в Канализацию.
+Haven't you heard...?	Разве ты не слышал...?
+The Prontera Culvert is infested with all kinds of filthy vermin!	Канализация Prontera кишит всякой мерзкой нечистью!
+Due to the serious risk of water contamination, and the safety of Rune-Midgardians, the Culvert has been quarantined by royal decree.	Из-за серьёзной угрозы загрязнения воды и ради безопасности жителей Rune-Midgard Канализацию закрыли на карантин королевским указом.
+Needless to say, this has caused shortages in the water supply in our kingdom. Indeed, such a crisis in these dark times...	Разумеется, это вызвало нехватку воды в нашем королевстве. Воистину, какой кризис в эти тёмные времена...
+Our people	Наш народ
+thirst for water...	жаждет воды...
+But they thirst	Но ещё больше
+even more...	он жаждет...
+For a hero!	Героя!
+Will you stand idly as the children of Rune-Midgarts suffer from parched throats and shed tears of dryness?! Would you bury our children?!	Неужели ты будешь стоять сложа руки, пока дети Rune-Midgarts страдают от жажды и льют слёзы сухости?! Неужели ты похоронишь наших детей?!
+Warriors! Rune-Midgarts is calling you! Cleanse this land's pestilence and cast out the vermin in the Culvert! Only you... Can make a difference.	Воины! Rune-Midgarts зовёт вас! Очистите эту землю от мора и изгоните нечисть из Канализации! Только вы... можете что-то изменить.
+to the Prontera Culvert.	в Канализацию Prontera.
+Hmpf. Well. The next time you take a drink of water, just remember that an average of nine and a half children just died... ^990000Of thirst^000000.	Пф. Ну. В следующий раз, когда будешь пить воду, просто вспомни, что в среднем девять с половиной детей только что умерли... ^990000От жажды^000000.
+Your registration...	Твоя регистрация...
+is now complete.	завершена.
+I would like to thank you for volunteering to do your part for our great kingdom. Here, take these provisions for your battles against the forces of darkness.	Спасибо, что вызвался внести свой вклад ради нашего великого королевства. Вот, возьми эту провизию для битв с силами тьмы.
+3 Red Potions, 1 Milk,	3 Red Potion, 1 Milk
+and 1 Orange Potion	и 1 Orange Potion
+...to give you hope.	...чтобы дать тебе надежду.
+Ah, you're one of our volunteers. This is the entrance of the Prontera Culvert.	А, ты один из наших добровольцев. Это вход в Канализацию Prontera.
+go inside?	войти?
+I'm sorry, but we can only allow volunteers for the Culvert Campaign to enter.	Извини, но мы пускаем только добровольцев кампании в Канализации.
+If you'd like to volunteer, please visit the ^000077Culvert Registrar^000000 located in the 11 O'clock direction of Prontera.	Если хочешь стать добровольцем, зайди к ^000077регистратору Канализации^000000 на 11 часов от центра Prontera.
+Those Flowers in your hand are...	Цветы в твоих руках — это...
+Show Flowers	Показать цветы
+Present Flowers	Подарить цветы
+Those are definitely the 4 kinds of Flowers I was looking for! Would you give them to me?	Это точно те 4 вида цветов, которые я искала! Отдашь их мне?
+If you would...	Если отдашь...
+I'll give you my precious item.	Я дам тебе свою драгоценную вещь.
+I really really appreciate you what you've done for me. I'm truly grateful. I will give my precious item to you as promised.	Я очень-очень ценю то, что ты для меня сделал. Я искренне благодарна. Я отдам тебе свою драгоценную вещь, как обещала.
+This is the Hat I've worn on my Graduation from my University. It reminds me of my happy school days. Please take this...	Это шапка, которую я носила на выпуске из университета. Она напоминает мне счастливые школьные годы. Пожалуйста, возьми...
+... Oh, I'm Sorry.	... О, извини.
+But that's not what I'm looking for. Maybe you need to study flowers a little bit?	Но это не то, что я ищу. Может, тебе стоит немного поизучать цветы?
+Flowers are pretty?	Цветы красивые?
+When I was young,	Когда я была юной,
+I had no friends and	у меня не было друзей, и я
+studied all the time.	всё время училась.
+Sometimes I regret what I did when I was younger, but it's not a big deal now. Through hard study, I finished entire educational courses earlier than all the other students.	Иногда я жалею о том, что делала в молодости, но теперь это неважно. Благодаря усердной учёбе я закончила все учебные курсы раньше всех остальных учеников.
+I was sad and sometimes lonely. Whenever the studying got too hard, I needed someone who would listen to me. Finally, one day, I met my best friend.	Мне было грустно и иногда одиноко. Каждый раз, когда учёба становилась слишком трудной, мне нужен был кто-то, кто выслушает. И вот однажды я встретила свою лучшую подругу.
+When I saw a Pretty Flower blooming in the abandoned Garden, I realized It was my friend which shared my fate.	Когда я увидела красивый цветок, цветущий в заброшенном саду, я поняла, что это моя подруга, разделявшая мою судьбу.
+Although it is a Common and Normal Flower to others, she gave me the reason to study again. I could achieve my goals because of her.	Хоть для других она обычный цветок, она дала мне причину снова учиться. Я смогла достичь своих целей благодаря ей.
+So recently...	Так что недавно...
+I am trying to pay her back. Now I am studying Flowers, and plan to over the whole world with them.	Я пытаюсь её отблагодарить. Теперь я изучаю цветы и планирую покрыть ими весь мир.
+To accomplish my work...	Чтобы завершить свою работу...
+I need bunches of flowers. But for someone who rarely goes outside, it is really hard to find all the flowers I need.	Мне нужны охапки цветов. Но тому, кто редко выходит на улицу, очень трудно найти все нужные цветы.
+I need 1 ^3355FFIllusion Flower^000000 ,1 ^3355FFHinalle^000000,1 ^3355FFAloe^000000 and 1 ^3355FFMent^000000. If you can bring them to me, I'd give you my treasure...	Мне нужны 1 ^3355FFIllusion Flower^000000, 1 ^3355FFHinalle^000000, 1 ^3355FFAloe^000000 и 1 ^3355FFMent^000000. Если принесёшь их мне, я дам тебе своё сокровище...
+One of these days I will cover this whole world with Flowers.	Когда-нибудь я покрою весь этот мир цветами.
+Speak with him	Поговорить с ним
+Say, what seems	Слушай, что
+to be the problem?	случилось?
+Ack! You're that clumsy	Ох! Ты тот неуклюжий
+dude who made me drop	тип, из-за которого я уронил
+Ack! You're that ditzy	Ох! Ты та растяпа,
+chick who made me drop	из-за которой я уронил
+all of those books earlier!	все те книги раньше!
+Wait, you ditched me before,	Постой, ты тогда меня бросил,
+so why act all concerned now?	так чего теперь делаешь вид, что переживаешь?
+about floating in	о том, чтобы парить в
+the sky. You're like,	небе. Ты же такой
+so stable. Don't think...	устойчивый. Не думай...
+Just... Just board that ship...	Просто... Просто садись на тот корабль...
+Well, I, um...	Ну, я, э-э...
+Yeah... A real	Ага... Настоящий
+man wouldn't have	мужчина не
+ditched back then	бросил бы меня тогда,
+without helping me.	не помогши.
+You're a real creepo,	Ты настоящий мерзавец,
+you know that?	знаешь?
+Yeah... If you were	Ага... Если бы ты была
+a graceful and considerate	изящной и внимательной
+lady, you woulda helped me	дамой, то помогла бы мне
+out before. I'm right, huh?	тогда. Я ведь прав, а?
+^3355FFYou instinctively	^3355FFТы инстинктивно
+kick over one of the	опрокидываешь одну из
+piles of books next	стопок книг
+to the young boy.	рядом с мальчиком.
+You couldn't help it:	Ты не удержался:
+it was a natural reflex!^000000	это был естественный рефлекс!^000000
+Ack! Those books...!	Ох! Эти книги...!
+It took me so long to	Я так долго
+stack all of those!	их складывал!
+Oh no, what a mess!	О нет, какой беспорядок!
+Here, let me help you	Вот, дай я помогу тебе
+arrange these nicely	красиво их сложить
+out of the bottom of	от чистого
+my freakin' heart.	моего проклятого сердца.
+Oh, hello again.	О, снова привет.
+Sorry, but I'm trying to	Извини, но я пытаюсь
+concentrate here. Gonna...	сосредоточиться. Надо...
+Summon all my courage...	Собрать всё мужество...
+and b-board that Airship!	и с-сесть на тот дирижабль!
+Argh! No, I can't do it!	Ар-р! Нет, не могу!
+That guy's been waiting	Тот человек давно ждёт,
+for me to deliver his books	пока я доставлю ему книги...
+for quite a while now...	Уже довольно долго...
+these books,  need to... I need to make some preparations!	эти книги, мне нужно... Мне нужно подготовиться!
+these books, I need to... I need to make some preparations!	эти книги, мне нужно... Мне нужно подготовиться!
+Hey, look out!	Эй, осторожно!
+Can't you be more	Нельзя быть
+careful?! Geeeeez!	внимательнее?! Ох!
+Oops, I'm so sorry.	Ой, мне так жаль.
+Yeah, no thanks to you!	Ага, тебе спасибо!
+Oh... Don't worry, I'm fine.	О... Не волнуйся, я в порядке.
+^3355FFYou notice that the boy	^3355FFТы замечаешь, что мальчик
+dropped many hardcover	уронил много книг в твёрдом
+books that are probably about	переплёте, наверное, о
+ruins and their legends, based	руинах и их легендах, судя
+on their titles. The boy dusted	по названиям. Мальчик отряхнулся
+himself off and began to	и начал
+carefully pile the books.^000000	аккуратно складывать книги.^000000
+Help him pile the books	Помочь ему сложить книги
+Next time, look	В следующий раз смотри,
+where you're going,	куда идёшь,
+alright? I mean, you	ладно? То есть ты
+might really break	правда можешь что-то
+something if you're	сломать, если
+always that careless!	всегда такой неосторожный!
+much I dread those Airships.	сильно я боюсь этих дирижаблей.
+Now, would you please deliver	А теперь, пожалуйста, отнеси
+these books to ^FF0000Mr. Karlomoff^000000	эти книги ^FF0000господину Карломоффу^000000
+near the Juno Library?	у Библиотеки Juno.
+I know these books are	Знаю, эти книги
+pretty heavy, but be really	довольно тяжёлые, но будь очень
+careful with them! Anyway,	осторожен с ними! Как бы то ни было,
+thanks for doing this for me.	спасибо, что делаешь это для меня.
+I was really at my wit's end...	Я правда был в отчаянии...
+Juno's mysterious past	Загадочное прошлое Juno
+holds some great secret.	скрывает какую-то великую тайну.
+I'm sure of it! It excites me	Я уверен в этом! Меня захватывает
+to know that my research	то, что мои исследования
+brings me that much closer	приближают меня к тому,
+to finally unveiling it!	чтобы наконец её раскрыть!
+But I'll admit that even I don't know how much digging I'll	Но признаю, что даже я не знаю, сколько придётся
+have to do to learn what I want. It's our duty as historians to	копать, чтобы узнать то, что хочу. Наш долг как историков —
+find out the truth of the past, but it definitely won't be easy.	искать правду о прошлом, но это точно будет нелегко.
+To understand, to see the	Понять, увидеть
+truth of the past with my	правду прошлого своими
+own eyes... I'd even sell	глазами... Я бы даже продал
+my soul for the opportunity.	душу за такую возможность.
+^3355FFAs you approached, this	^3355FFКогда ты подошёл, этот
+historian suddenly closed	историк вдруг закрыл
+the book that he was reading,	книгу, которую читал,
+looked to the heavens and	посмотрел в небо и
+let out a deep breath in a vain	глубоко выдохнул, тщетно
+attempt to relieve his tension.^000000	пытаясь снять напряжение.^000000
+GRRRRRRRRR!	Р-Р-Р-Р-Р-Р-Р!
+Where are my books?!	Где мои книги?!
+Er? Oh. I'm sorry you	Э? О. Извини, что тебе
+had to see that. I'm just	пришлось это видеть. Я просто
+extremely upset. You see,	ужасно расстроен. Понимаешь,
+I'm expecting a delivery of	я жду доставку
+research books from Prontera,	исследовательских книг из Prontera,
+but they haven't arrived yet.	а их до сих пор нет.
+In fact, the delivery boy is	На самом деле посыльный
+very late. This will delay my	очень опаздывает. Это значительно
+research considerably since	задержит мои исследования,
+I cannot proceed without more	потому что я не могу продолжать без
+new material to study.	новых материалов.
+Excuse me, but what's your name?	Простите, как вас зовут?
+Hm? I'm Karlomoff, the	Хм? Я Карломофф,
+1st scholar of the Rekenber	1-й учёный Исторической
+Historical Research Group.	исследовательской группы Rekenber.
+Did you need something, or	Тебе что-то нужно, или
+were you looking around here	ты здесь ищешь
+for somebody in particular?	кого-то конкретного?
+Oh, I'm delivering the books for him.	О, я доставляю книги вместо него.
+Ah, really?	А, правда?
+Great, you're here!	Отлично, ты здесь!
+So, where are the books?	Так где книги?
+I don't have	Их сейчас
+them right now.	у меня нет.
+Don't tell me that	Только не говори, что
+you lost them! Those	ты их потерял! Те
+books were priceless!	книги бесценны!
+Did you come all this	Ты проделал весь этот
+way just to tell me that?	путь лишь чтобы это сказать?
+Well, I suppose you'll	Что ж, наверное, тебе
+have to report the loss of	придётся сообщить о потере
+the books and get some new	книг и достать новые
+copies of those books that	экземпляры тех книг, которые
+you were supposed to deliver.	ты должен был доставить.
+Now hurry, I need to research!	А теперь поторопись, мне нужно исследовать!
+Right, I brought your books.	Да, я принёс ваши книги.
+What? But you're not the	Что? Но ты ведь не
+delivery boy. Well, let me see	посыльный. Ну, покажи-ка
+the books you've brought. Hm...	книги, которые ты принёс. Хм...
+Just as I thought: the Rune-	Так я и думал: Королевство Rune-
+Midgarts Kingdom has a great	Midgarts обладает огромным
+wealth of ancient information.	богатством древних знаний.
+Ah, thank you so much for	А, огромное спасибо, что
+bringing these. However, by	принёс их. Однако,
+your mode of dress, I can tell	судя по твоей одежде, я вижу,
+that you are an adventurer.	что ты искатель приключений.
+What happened to the delivery boy that was supposed to bring these?	Что случилось с посыльным, который должен был их принести?
+Afraid to ride the Airship?	Боится лететь на дирижабле?
+Motion sickness? Well, that's	Морская болезнь? Что ж, это
+quite understandable. The poor	вполне понятно. Бедный
+boy should have contacted me	мальчик должен был сообщить мне
+about that beforehand.	об этом заранее.
+Goodness, it's been 	Боже, давненько у меня
+a while since I've had	не было
+a visitor. Would you like	гостей. Не хочешь
+to stay and chat for a bit?	остаться и немного поговорить?
+Just give me a minute to get	Дай мне только минутку выпить
+a cool drink of water first~	стакан холодной воды~
+Ah, that glass of	А, этот стакан
+water was just what	воды — именно то,
+I needed to refresh	что мне нужно, чтобы
+myself. Let me tell you	освежиться. Позволь рассказать
+a little bit about my work.	немного о моей работе.
+I might have it mentioned before, but my name is Karlomoff and	Возможно, я уже говорил, но меня зовут Карломофф, и
+I work in the Rekenber Historical Research as its 1st scholar. We	я работаю в Исторической исследовательской группе Rekenber её 1-м учёным. Мы
+recently finished our project on the Schwaltzvalt Republic.	недавно завершили проект о Республике Schwaltzvalt.
+Now, we're trying to learn	Теперь мы пытаемся узнать
+more about the Rune-Midgarts	больше об истории Королевства
+Kingdom's history. We believe	Rune-Midgarts. Мы считаем,
+it's linked to our Schwaltzvalt	что она связана с нашей Республикой
+Republic because they share the	Schwaltzvalt, потому что они делят
+continent. Makes sense, right?	один континент. Логично, правда?
+Ultimately, we hope that	В конечном счёте мы надеемся, что
+new information from our	новая информация из наших
+research of Rune-Midgarts will	исследований Rune-Midgarts
+shed some new light on our	прольёт новый свет на наше
+current understanding of the	нынешнее понимание
+Schwaltzvalt Republic's past.	прошлого Республики Schwaltzvalt.
+Including myself, there are	Вместе со мной есть
+^3131FF3 members of the Rekenber	^3131FF3 члена Исторической
+Historical Research Group^000000	исследовательской группы Rekenber^000000,
+that are studying the Rune-	которые изучают историю
+Midgarts Kingdom's history.	Королевства Rune-Midgarts.
+Rekenber Historical Research Group?	Историческая исследовательская группа Rekenber?
+You adventurers from Rune-	Вы, искатели приключений из Rune-
+Midgarts may not know it, but	Midgarts, можете и не знать, но
+the Rekenber Corporation has	Корпорация Rekenber неофициально
+unofficial control over our	контролирует нашу
+Schwaltzvalt Republic. Some	Республику Schwaltzvalt. Кто-то
+hate it, others don't care.	это ненавидит, другим всё равно.
+Anyway, Rekenber has its own	Как бы то ни было, у Rekenber есть собственная
+Historical Research Group since	Историческая исследовательская группа, потому что
+rediscovering ancient technologies has been key to its success, well,	повторное открытие древних технологий было ключом к её успеху, ну,
+so far as I can tell. Personally, I enjoy the pursuit of knowledge.	насколько я могу судить. Лично мне нравится поиск знаний.
+Oh, here's an interesting	О, вот интересный
+fact! Did you know that the	факт! Ты знал, что
+title of ruler of Rune-Midgarts	титул правителя Rune-Midgarts
+isn't always passed down	не всегда передаётся
+through the same family?	в пределах одной семьи?
+Actually, there are several	На самом деле есть несколько
+royal families that hold a	королевских семей, которые проводят
+special competition to decide	особое состязание, чтобы решить,
+which prince becomes the	какой принц станет
+next king. Fascinating...	следующим королём. Увлекательно...
+Several royal families?	Несколько королевских семей?
+Yes, I'll try to explain it	Да, попробую объяснить
+briefly. There are a total	кратко. Всего есть
+of 7 royal families. Each	7 королевских семей. Каждая
+family is descended from one	семья происходит от одного
+of the 7 warriors that founded	из 7 воинов, основавших
+According to the records,	Согласно записям,
+Jormungand, the snake of the	Ёрмунганд, змей
+earth, appeared and brought	земли, появился и принёс
+chaos to the entire continent.	хаос на весь континент.
+7 warriors appeared and drove the serpent away, saving the world.	Появились 7 воинов и прогнали змея, спасши мир.
