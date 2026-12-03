@@ -113757,3 +113757,303 @@ I don't remember anyone from 'Dog n Waltz' that much.	Я не особо помню кого-то и
 The person isn't important.	Кто это — не важно.
 Just answer a few questions for me, ok?	Просто ответь на несколько вопросов, ладно?
 Be yourself and you'll do just fine.	Будь собой — и всё получится.
+Ok, first question: How much do you practice a day?	Ладно, первый вопрос: сколько ты тренируешься в день?
+Usually for about 8 hours, but I have to tell you that I'm not on the team anymore...	Обычно около 8 часов, но должен сказать, что я больше не в команде...
+Wait, what?	Погоди, что?
+You are not with the team now? How come...?	Ты теперь не в команде? Как так...?
+The Director Cat was too scary...	Кот-директор был слишком страшный...
+I was very sick and had to take a day off...	Я сильно заболел и должен был взять выходной...
+Just one freaking day...	Всего один проклятый день...
+And...?	И...?
+And then the Director Cat was raging at me!	А потом Кот-директор на меня разъярился!
+Hmm, sounds pretty rough.	Хм, звучит довольно жёстко.
+'Cat Gamers' has lost another great player.	«Коты-игроки» потеряли ещё одного отличного игрока.
+I'm sorry to hear that you're not on the team anymore.	Жаль слышать, что ты больше не в команде.
+I guess this is the end of the interview.	Наверное, на этом интервью окончено.
+Because this is for current players only.	Потому что оно только для нынешних игроков.
+Sorry to make you waste your time.	Извини, что потратил твоё время.
+Oh, don't worry.	О, не волнуйся.
+I should say sorry for taking up your precious time.	Это мне стоит извиниться, что отнял твоё драгоценное время.
+You found out the reason why Eryu left the team.	Ты выяснил, почему Eryu покинул команду.
+Time to go find the other cats.	Пора пойти найти других котов.
+Yes, I am Eryu! What do you want, huh, meow~	Да, я Eryu! Чего тебе, а, мяу~
+Aren't you the magazine writer?	Разве ты не автор журнала?
+What brings you here again...?	Что тебя снова сюда привело...?
+Sorry, I was trying to interview another cat...	Извини, я пытался взять интервью у другого кота...
+And came back to you by mistake.	И по ошибке вернулся к тебе.
+Ah... I see. Take care of yourself.	А... Понятно. Береги себя.
+Ah... aren't you the writer?	А... разве ты не автор?
+Eryu seems to recognize you.	Eryu, похоже, тебя узнал.
+I think you are the writer...	Кажется, ты тот автор...
+Hey~ Stop there~	Эй~ Стой~
+You've been found. Let's get away.	Тебя раскрыли. Убегаем.
+I won't go back ever... Who are you?	Я никогда не вернусь... Ты кто?
+Aren't you the writer?	Разве ты не автор?
+Eryu seems to recognize you. Let's get away.	Eryu, похоже, тебя узнал. Убегаем.
+You found Stew the cat, and start talking.	Ты нашёл кота Stew и начинаешь разговор.
+Meow...? Who are you, meow?	Мяу...? Ты кто, мяу?
+The 'Cat Gamers' Manager sent me.	Меня прислал менеджер «Котов-игроков».
+Meow~ Grrr~	Мяу~ Гр-р-р~
+I'm with the 'Boom Can' Company.	Я из компании 'Boom Can'.
+Stew is not interested meow.	Stew не интересно, мяу.
+Don't come back again meow~	Больше не приходи, мяу~
+Stew doesn't have time for crazy people.	У Stew нет времени на сумасшедших.
+'Boom Can' Company, meow?	Компания 'Boom Can', мяу?
+You don't know 'Boom Can' food?	Ты не знаешь еды 'Boom Can'?
+You don't eat canned food at all?	Ты совсем не ешь консервы?
+Then, I came to the wrong cat.	Тогда я пришёл не к тому коту.
+Yes meow~ Stew likes canned food very much meow~	Да, мяу~ Stew очень любит консервы, мяу~
+Ah! Ok then.	А! Тогда ладно.
+We, the 'Boom Can' Company, have been servicing for over 10 years, so we are doing a survey for better food production.	Мы, компания 'Boom Can', работаем уже больше 10 лет, так что проводим опрос, чтобы производить лучшую еду.
+Let me ask a few questions.	Позволь задать несколько вопросов.
+It is very easy.	Это очень просто.
+Ok meow~ Go ahead meow~	Ладно, мяу~ Спрашивай, мяу~
+Thank you! We were right about out cat customers with big hearts.	Спасибо! Мы не ошиблись насчёт наших кошачьих клиентов с большим сердцем.
+I met dog customers last week and they didn't answer me at all...	На прошлой неделе я встретил собачьих клиентов, и они мне совсем ничего не ответили...
+And they were so rude~ You know.	И были такие грубые~ Знаешь.
+Dogs are natually like that~	Собаки по природе такие~
+You humans know animals~	Вы, люди, разбираетесь в животных~
+Thank you! I'm flattered.~	Спасибо! Мне льстит.~
+Ok, let me ask you a few things.	Ладно, позволь несколько вопросов.
+What is your job?	Какая у тебя работа?
+Job meow? Stew was a pro gamer meow~	Работа, мяу? Stew был профессиональным игроком, мяу~
+But, Stew quit now meow~	Но теперь Stew ушёл, мяу~
+Well, how did that happen?	Ну, как так вышло?
+You seem to have good skills.	Похоже, у тебя хорошие умения.
+Fast and big hearted, its a pity that you quit already.	Быстрый и с большим сердцем — жаль, что ты уже ушёл.
+Meow~ Meow~ Meow~ Yes, Stew was something meow.	Мяу~ Мяу~ Мяу~ Да, Stew был ого-го, мяу.
+If it was not for that Cat Gamers Director scaring me, Stew would still be playing meow~	Если бы не тот Директор котов-игроков, который меня пугал, Stew до сих пор играл бы, мяу~
+What a bad Director.	Какой плохой Директор.
+Not that bad actually meow~	На самом деле не такой уж и плохой, мяу~
+Sometimes.. Stew gets very tired meow.	Иногда.. Stew очень устаёт, мяу.
+So, Stew takes it easy while practicing meow.	Так что Stew на тренировке не напрягается, мяу.
+Then the Cat Gamers Director started to get angry and scary meow.	Тогда Директор котов-игроков начал сердиться и пугать, мяу.
+So I quit meow.	Так что я ушёл, мяу.
+Ah! I see.	А! Понятно.
+Ok, the survey is over now.	Ладно, опрос окончен.
+Thank you for your opinion on our survey for the 'Boom Can' company.	Спасибо за твоё мнение в опросе компании 'Boom Can'.
+Meow? Did you aks anything meow?	Мяу? Ты что-то спрашивал, мяу?
+I already asked you everything...	Я уже всё у тебя спросил...
+Don't you remember?	Не помнишь?
+There were 10 questions!	Там было 10 вопросов!
+Really meow? Strange meow.	Правда, мяу? Странно, мяу.
+Sorry meow? Don't remember meow.	Извини, мяу? Не помню, мяу.
+It didn't felt like an interview meow.	Это не было похоже на интервью, мяу.
+Well you did way better than those dogs.	Ну, ты справился гораздо лучше тех собак.
+I don't even want to think about them~ Phew~..	Даже думать о них не хочу~ Фух~..
+I should get going now.	Мне пора идти.
+Have a great day.	Хорошего дня.
+Really meow? Dogs are always like that meow.	Правда, мяу? Собаки всегда такие, мяу.
+Cats are winners meow~	Коты — победители, мяу~
+Ok meow~ Good bye meow~	Ладно, мяу~ Пока, мяу~
+You found out the reason why Stew left the team.	Ты выяснил, почему Stew покинул команду.
+Let's find the other cats.	Поищем других котов.
+Aren't you from the 'Boom Can' Company?	Разве ты не из компании 'Boom Can'?
+Another survey meow?	Ещё один опрос, мяу?
+Oops! I should be meeting other cats.	Ой! Мне нужно встретиться с другими котами.
+I am very sorry...	Мне очень жаль...
+It's ok meow~ Good bye meow~	Ничего, мяу~ Пока, мяу~
+And... Aren't you from the 'Boom Can' Company, meow?	А... Разве ты не из компании 'Boom Can', мяу?
+Stew seems to recognize you.	Stew, похоже, тебя узнал.
+I think you are from the 'Boom Can' Company, meow... Who are you, meow~	Кажется, ты из компании 'Boom Can', мяу... Ты кто, мяу~
+Meow Meow~ Good bye to 'Cat Gamer's meow~ Who are you meow?	Мяу-мяу~ Прощайте, «Коты-игроки», мяу~ Ты кто, мяу?
+The 'Boom Can' Company!!	Компания 'Boom Can'!!
+You found Ketchup the cat, and start talking.	Ты нашёл кота Ketchup и начинаешь разговор.
+Meow...? Who are you?	Мяу...? Ты кто?
+Grrr~ Bow wow~	Гр-р-р~ Гав-гав~
+The Game Director cat sent me.	Меня прислал кот — Директор игр.
+I'm from 'Cans for Kittens'.	Я из «Консервов для котят».
+What the dog? Hiss~	Что за собачатина? Ш-ш-ш~
+Get away from me, human, before I get really angry~	Уйди от меня, человек, пока я по-настоящему не разозлился~
+Oh yeah? 'Cans for Kittens'?	Вот как? «Консервы для котят»?
+I want to share some of our philosophy with you.	Я хочу поделиться с тобой нашей философией.
+Do you believe in giving to others?	Ты веришь в то, что нужно отдавать другим?
+Umm I guess so...	Э-э, наверное...
+'Cans for Kittens' is a religion that embraces all felines.	«Консервы для котят» — религия, объемлющая всех кошачьих.
+Bow before the Lord of Cans!	Поклонись Повелителю Консервов!
+What's the Lord of Cans?	Кто такой Повелитель Консервов?
+Your name is Ketchup, right? Don't you know about the Lord of Cans?	Тебя зовут Ketchup, да? Разве ты не знаешь о Повелителе Консервов?
+He knows everything.	Он знает всё.
+Do not try to fool him and bow!	Не пытайся его обмануть и поклонись!
+Meow?! How can you know my name? Wow...	Мяу?! Откуда ты знаешь моё имя? Ого...
+I am sorry. Really sorry.	Простите. Правда простите.
+Please forgive me Lord of Cans.	Пожалуйста, прости меня, Повелитель Консервов.
+That Director Cat was so scary~!	Тот Кот-директор был такой страшный~!
+I said so many bad things when I left the Cat Gamers...	Я наговорил столько плохого, когда уходил из «Котов-игроков»...
+Please forgive.	Пожалуйста, прости.
+The Lord of Cans forgives Ketchup's sins.	Повелитель Консервов прощает грехи Ketchup.
+Our Lord also wants you to stop swearing and live an honest life!	А ещё наш Повелитель хочет, чтобы ты перестал ругаться и жил честной жизнью!
+Thank you Lord of Cans.	Спасибо, Повелитель Консервов.
+I will live a kind cat life from this point on.	Отныне я буду жить жизнью доброго кота.
+You found out why did Ketchup left the Cat gamers.	Ты выяснил, почему Ketchup покинул «Котов-игроков».
+Let's look for the other cats.	Поищем других котов.
+Ketchup gives you an apologetic look and runs away.	Ketchup бросает на тебя виноватый взгляд и убегает.
+He probably did something bad already.	Наверное, он уже что-то натворил.
+What is this? What do you mean by 'Come back'...?	Что это? Что значит «Вернись»...?
+You've delivered the message.	Ты передал сообщение.
+It seems you need to find Ketchup one more time.	Похоже, нужно ещё раз найти Ketchup.
+Ketchup ran away once again.	Ketchup снова сбежал.
+I will never come back, for sure... Who are you?	Я точно никогда не вернусь... Ты кто?
+Ketchup ran away.	Ketchup сбежал.
+You found Eff the cat, and start talking.	Ты нашёл кота Eff и начинаешь разговор.
+I have some good investment news...	У меня хорошие новости об инвестициях...
+A... Cat?	К... Кот?
+The 'Cat Gamers' Director sent me...	Меня прислал Директор «Котов-игроков»...
+Investment info? Meow~?	Сведения об инвестициях? Мяу~?
+What is that? Meow~?	Что это? Мяу~?
+Interested, huh?	Интересно, а?
+This is classified information.	Это секретные сведения.
+You won't get it from any other human.	Ни от одного другого человека ты их не получишь.
+Haha! You are lucky today.	Ха-ха! Тебе сегодня везёт.
+You heard that land can be a good investment, right?	Ты же слышал, что земля может быть хорошей инвестицией, да?
+Oh oh~ I think so. Meow~	О-о~ Думаю, да. Мяу~
+You do know about our capital Prontera, don't you?	Ты же знаешь о нашей столице Prontera?
+Prontera meow? Yes, I know about it. Meow~	Prontera, мяу? Да, знаю. Мяу~
+There are some locations where	Есть несколько участков, которые
+Prontera kingdom is secretly selling...	королевство Prontera тайно продаёт...
+And... And...?? Meow~	И... И...?? Мяу~
+Hmm, this is top secret.	Хм, это строго секретно.
+Something that must not be revealed at all...	То, что никак нельзя разглашать...
+Can you really keep this secret...?	Ты правда сохранишь эту тайну...?
+Well... I've always been known for being a good keeper of secrets meow.	Ну... Меня всегда знали как того, кто умеет хранить тайны, мяу.
+Meow~ Don't worry at all. Meow~	Мяу~ Совсем не волнуйся. Мяу~
+Ok, I believe you, Eff...	Ладно, я тебе верю, Eff...
+Please keep this a secret.	Пожалуйста, сохрани это в тайне.
+I got it. Meow~	Понял. Мяу~
+Well, I heard that there is a location in Juno where underground big shots will be investing about 10,000,000,000 zeny.	Ну, я слышал, что в Juno есть участок, куда теневые дельцы вложат около 10,000,000,000 zeny.
+And it is now available for pre-investment.	И сейчас он доступен для предварительного инвестирования.
+If you invest in 1 Can food here, the outcome will be enormous.	Если вложить сюда 1 банку консервов, отдача будет огромная.
+Enor... mous... meow...?	Огро... мная... мяу...?
+100 Cans!!	100 банок!!
+You will get 100 cans for investing just 1 can food!	Ты получишь 100 банок, вложив всего 1 банку консервов!
+The profit will be X100! X100!!	Прибыль будет X100! X100!!
+Woot!! 100 Cans~ Meow~	Ух!! 100 банок~ Мяу~
+So, how many cans do you want to invest?	Так сколько банок хочешь вложить?
+You'll be a part owner so make sure to invest the max that you can afford.	Ты будешь совладельцем, так что вложи как можно больше.
+I want to invest.	Я хочу вложить.
+But, I don't have cans with me. Meow~	Но у меня нет с собой банок. Мяу~
+You can always get a loan!!	Всегда можно взять заём!!
+This a like 100 times result for sure!!	Здесь точно будет результат в 100 раз!!
+How can you loose a chance like this?	Как можно упустить такой шанс?
+You should do whatever it takes!	Нужно делать всё, что требуется!
+You know what..? They say some careers like pro gamers can get solid loans.	Знаешь что..? Говорят, некоторые профессии, например профессиональные игроки, могут получить солидные займы.
+Like about 1,000 can loan at once.	Где-то заём на 1,000 банок сразу.
+Without a high interest rate!	Без высоких процентов!
+Meow!! 1... 1,000...	Мяу!! 1... 1,000...
+Moew~ I am a Pro Gamer.	Мяу~ Я профессиональный игрок.
+Meow~ But, I quit~ Meow~	Мяу~ Но я ушёл~ Мяу~
+What!! Why would you quit such good a gig!! Are you crazy?	Что!! Почему ты бросил такую хорошую работу!! Ты с ума сошёл?
+Let's say we invest 1,000 cans after getting that loan.	Скажем, мы вложим 1,000 банок, взяв тот заём.
+One, Ten, Hundred, Tousand. Woot!	Единицы, десятки, сотни, тысячи. Ух!
+The result will be 100,000 cans, 100,000!!	Результат будет 100,000 банок, 100,000!!
+1... 100,000 cans... Meow~	1... 100,000 банок... Мяу~
+So tell me... Why did you quit such a great job?	Так скажи... Почему ты бросил такую отличную работу?
+I was afraid of the Director Cat there...	Я боялся тамошнего Кота-директора...
+Meow~ This one time, I had to take a sick day.	Мяу~ Однажды мне пришлось взять больничный.
+Meow~ And I haven't seen such scary cat my entire life...	Мяу~ И такого страшного кота я за всю жизнь не видел...
+So you quit because Cat Gamers Director was so scary. Hmm, sorry but I can't let you in on this investment...	Значит, ты ушёл, потому что Директор котов-игроков был такой страшный. Хм, извини, но я не могу взять тебя в эту инвестицию...
+I guess... What a waste of time!	Наверное... Какая пустая трата времени!
+Good bye!	Пока!
+Oh and don't tell anyone what I just told you!	А, и никому не говори, что я тебе только что рассказал!
+You found out why Eff has left the team.	Ты выяснил, почему Eff покинул команду.
+Now, let's find the other cats.	Теперь поищем других котов.
+Yes. I am a cat.	Да. Я кот.
+Meow~ Do you think I am a dog?	Мяу~ Думаешь, я собака?
+Meow~ You are a strange human. Meow~	Мяу~ Ты странный человек. Мяу~
+Seeing as this is like the first time I met you.	Поскольку мы будто впервые видимся,
+I'll forgive you today. Meow.	сегодня я тебя прощу. Мяу.
+Meow~ Don't even think about bringing up that name to me again...	Мяу~ Даже не думай снова упоминать при мне это имя...
+Not without the cans you can't!!	Без банок — никак!!
+You didn't tell anyone about this deal, right?	Ты же никому не рассказывал об этой сделке, да?
+I didn't. Meow~	Не рассказывал. Мяу~
+Ok, good cat! Never!!	Ладно, хороший кот! Никогда!!
+Tell this to other cats!~	Передай это другим котам!~
+Bye Bye~	Пока~
+Who are you, meow?	Ты кто, мяу?
+Meow...? Meow! You! Investor meow?	Мяу...? Мяу! Ты! Инвестор, мяу?
+Eff seems to recognize you.	Eff, похоже, тебя узнал.
+Meow Meow~ 'Cat Gamers' can say good bye to me, meow.	Мяу-мяу~ «Коты-игроки» могут со мной попрощаться, мяу.
+Meow... Who are you meow?	Мяу... Ты кто, мяу?
+Ah!! When you are done, please get checked by the Cat Gamers Director over there.	А!! Когда закончишь, пожалуйста, отметься у Директора котов-игроков вон там.
+You seem like a first timer! Where did you get the certificate? Someone lost it, I guess.	Ты, похоже, здесь впервые! Где ты взял сертификат? Наверное, кто-то потерял.
+Rock Paper Scissors is a serious game. When will our practicing partner come?	Камень-ножницы-бумага — серьёзная игра. Когда придёт наш спарринг-партнёр?
+Where is your Cat Gamers Certificate? It seems like nothing, but you can't play this game without it!	Где твой Cat Gamers Certificate? Кажется пустяком, но без него в эту игру не поиграешь!
+Please go get the certificate.	Пожалуйста, пойди возьми сертификат.
+Is it tomorrow already? I don't think so! Can't you read the time?	Разве уже завтра? Не думаю! Ты что, не умеешь смотреть на время?
+Oh! Ok, hi? But, why now?	О! Ладно, привет? Но почему сейчас?
+Ah... You are bored? Why don't you play a game with me?	А... Тебе скучно? Почему бы не поиграть со мной?
+Hey, you! Don't neglect the Rock Paper Scissors game!!	Эй, ты! Не пренебрегай игрой в камень-ножницы-бумагу!!
+I've seen many people getting their butts kicked in this game!!	Я видел, как многим в этой игре надавали по заднице!!
+You better mark my words, if you don't want to end up like them!~	Лучше запомни мои слова, если не хочешь кончить, как они!~
+You don't even know how to play this game?	Ты даже не знаешь, как в это играть?
+Let me kindly teach you.	Позволь любезно тебя научить.
+Scissors beats Paper,	Ножницы бьют бумагу,
+Paper beats Rock,	бумага бьёт камень,
+And Rock beats Scissors.	а камень бьёт ножницы.
+Ok? Got it now?	Ладно? Теперь понял?
+You must play 5 matches with me.	Ты должен сыграть со мной 5 партий.
+We go again if the game is even!!	При ничьей играем снова!!
+I will give you a present if you beat me 3 times. Ok?	Если победишь меня 3 раза, дам тебе подарок. Ладно?
+Ok, then. Go away.	Ладно, тогда. Уходи.
+Result is even, so we play again.	Ничья, так что играем снова.
+Try your best!	Выложись по полной!
+All 5 matches are over!!	Все 5 партий сыграны!!
+Hmm... Let me see...	Хм... Посмотрим...
+Ser became polite all of a sudden.	Ser вдруг стал вежливым.
+Great game it was. I admire your enthusiasm for the game. So, I want to give you my precious Can as a present.	Отличная была игра. Я восхищаюсь твоим азартом к игре. Так что хочу дать тебе в подарок свою драгоценную банку.
+Just take it!! Do as I say~	Просто бери!! Делай, как я говорю~
+You are polite. But, sadly this is all I can give you.	Ты вежливый. Но, к сожалению, это всё, что я могу тебе дать.
+Good bye~ Come back tomorrow for more practice~	Пока~ Приходи завтра на новую тренировку~
+Oh! You won all 5 matches. Here are some more extra Cans.	О! Ты выиграл все 5 партий. Вот ещё несколько дополнительных банок.
+Ser became very arrogant.	Ser стал очень заносчивым.
+You want to play with me? Ser? With that skill of yours? Meow?	Хочешь играть со мной? С Ser? С такими умениями? Мяу?
+What? Present? How can you ask for such a thing when you lose? Go practice more!! Work!! Yes, I should make you do this!!	Что? Подарок? Как можно о таком просить, когда проиграл? Иди тренируйся больше!! Работай!! Да, я заставлю тебя это сделать!!
+Hmm. Do you know a fish named Phen? Do you? Isn't it a delicious looking fish?	Хм. Знаешь рыбу по имени Phen? Знаешь? Разве она не вкусная на вид?
+Ser wipes the drool from his mouth.	Ser вытирает слюну изо рта.
+Go catch 30 Phens. And also get me 10 Fish Tails. Get them to our Director cat, and he will make a delicious dish with them.	Иди поймай 30 Phen. А ещё достань мне 10 Fish Tail. Отнеси их нашему Коту-директору, и он приготовит из них вкусное блюдо.
+Lately, I've felt powerless and that there's too much weight on me. I should take care of my health.	В последнее время я чувствую себя бессильным, будто на мне слишком много веса. Нужно позаботиться о здоровье.
+Now it's time for some healthy food.	Теперь время для здоровой еды.
+Get 50 Marse and 25 Milk to our Cat Gamers Director. He has excellent knowledge on healthy foods.	Отнеси 50 Marse и 25 Milk нашему Директору котов-игроков. Он отлично разбирается в здоровой еде.
+Well... we do have a rival, you know. They are 'Dog n Waltz', and everything goes wrong when they come around.	Ну... у нас есть соперник, знаешь. Это 'Dog n Waltz', и когда они рядом, всё идёт наперекосяк.
+I would ask you to bully them, but I suppose that's illegal... So, please at least harass similar looking monsters. What would be a good target?	Я попросил бы тебя подосаждать им, но, наверное, это незаконно... Так что, пожалуйста, хотя бы подосаждай похожим на вид монстрам. Какая цель подойдёт?
+Oh, that archer among Kobolds!! I hate those the most. Go harass 30 Kobold Archers, and report to our Cat Gamers Director.	О, тот лучник среди Kobold!! Их я ненавижу больше всего. Пойди подосаждай 30 Kobold Archer и доложи нашему Директору котов-игроков.
+What is most important for winning the game? It is quickness. What should we do to get faster?	Что важнее всего для победы в игре? Скорость. Что нам делать, чтобы стать быстрее?
+I've been thinking... The best way for us cats is obviously catching rats.	Я тут подумал... Лучший способ для нас, котов, — конечно, ловить крыс.
+You know Cramp, right? That blue chubby creature... Please go catch 10 of them, and report to our Cat Gamers Director.	Ты же знаешь Cramp, да? Того синего пухленького... Пожалуйста, поймай 10 из них и доложи нашему Директору котов-игроков.
+Ah... I want some bird cuisine. Which one would be most delicious?	А... Хочется птичьего блюда. Какое будет самым вкусным?
+Picky? Ah! It's too small. How about Condor? I am not sure... Peco Peco?	Picky? А! Слишком маленький. Может, Condor? Не уверен... Peco Peco?
+Alright! Please catch 50 Peco Pecos and get them to our Cat Gamers Director. We shall have a party with bird cuisine tonight.	Ладно! Пожалуйста, поймай 50 Peco Peco и отнеси их нашему Директору котов-игроков. Сегодня вечером устроим вечеринку с птичьими блюдами.
+I get too nervous before the game. And I don't play well when I'm nervous. I need something to calm down before the game starts.	Я слишком нервничаю перед игрой. А когда нервничаю, играю плохо. Мне нужно что-то, чтобы успокоиться перед началом игры.
+Oh! That's right! Yarn! I used to play with Yarn when I was young. Wasn't able to have that kind of relaxation after joining the 'Cat Gamers'.	О! Точно! Пряжа! В детстве я играл с пряжей. С тех пор как вступил в «Котов-игроков», такого расслабления у меня не было.
+Please get 20 Yarns for me. Why 20? There are many other cats with the same issue. Our Director should take care of this for you.	Пожалуйста, достань мне 20 Yarn. Почему 20? Многие другие коты имеют ту же проблему. Наш Директор должен об этом позаботиться ради тебя.
+Recently, our Director seems to have been trying to cut some expenses. Or is the manager taking advantage?	В последнее время наш Директор, похоже, пытается урезать расходы. Или это менеджер наживается?
+Regular snacks for our players have been reduced. You should go get 30 Rat Tails, and give them to our Cat Gamers Director.	Обычных лакомств для наших игроков стало меньше. Сходи достань 30 Rat Tail и отдай их нашему Директору котов-игроков.
+Then, we shall find out if our manager is being greedy or not.	Тогда мы выясним, жадный наш менеджер или нет.
+I am having a slump these days. I can't give my 100% to the game.	У меня сейчас спад. Я не могу выложиться в игре на 100%.
+It is the lemon we need in times like this.	В такие времена нам нужен лимон.
+Please get 5 lemons for me. Don't forget, I need 5 Lemons... Our Cat Gamers Director should know what to do with them.	Пожалуйста, достань мне 5 лимонов. Не забудь, мне нужно 5 Lemon... Наш Директор котов-игроков будет знать, что с ними делать.
+Malangdo is a good place for a cat to live. But, it gets very hot when we play games.	Malangdo — хорошее место для кошачьей жизни. Но когда мы играем, становится очень жарко.
+When we are playing a lot, it gets really crazy hot, hard for us to bear. You know how hysterical we cats can be, right?	Когда мы много играем, становится безумно жарко, трудно вынести. Знаешь ведь, какими мы, коты, бываем истеричными?
+Please get us either 10 Ice Pieces or 10 Ice Creams. Our Cat Gamers Director should know what to do with them.	Пожалуйста, достань нам 10 Ice Piece или 10 Ice Cream. Наш Директор котов-игроков будет знать, что с ними делать.
+But, it is no fun to just walk around the village. Hmm... Right!! Why don't you go ahead and meet a cat named Eryu?	Но просто гулять по деревне неинтересно. Хм... Точно!! Почему бы тебе не пойти и не встретиться с котом по имени Eryu?
+But, it is no fun to just walk around the village. Hmm... Right!! Why don't you go ahead and meet a cat named Stew?	Но просто гулять по деревне неинтересно. Хм... Точно!! Почему бы тебе не пойти и не встретиться с котом по имени Stew?
+But, it is no fun to just walk around the village. Hmm... Right!! Why don't you go ahead and meet a cat named Ketchup?	Но просто гулять по деревне неинтересно. Хм... Точно!! Почему бы тебе не пойти и не встретиться с котом по имени Ketchup?
+But, it is no fun to just walk around the village. Hmm... Right!! Why don't you go ahead and meet a cat named Eff?	Но просто гулять по деревне неинтересно. Хм... Точно!! Почему бы тебе не пойти и не встретиться с котом по имени Eff?
+You haven't done what we asked you for meow. A promise is a promise, you know meow.	Ты не сделал того, о чём мы просили, мяу. Обещание есть обещание, знаешь, мяу.
+When you are done meow, please get checked by the Cat Gamers Director over there meow.	Когда закончишь, мяу, пожалуйста, отметься у Директора котов-игроков вон там, мяу.
+You seem like a first timer meow! Where did you get the certificate meow? Someone lost it, I guess meow.	Ты, похоже, здесь впервые, мяу! Где ты взял сертификат, мяу? Наверное, кто-то потерял, мяу.
+When is our practicing partner coming meow? I am bored meow.	Когда придёт наш спарринг-партнёр, мяу? Мне скучно, мяу.
+Where is your Cat Gamers Certificate meow? It seems like nothing, but you can't play this game without it meow!	Где твой Cat Gamers Certificate, мяу? Кажется пустяком, но без него в эту игру не поиграешь, мяу!
+Go get the certificate meow.	Пойди возьми сертификат, мяу.
+We can only play the game once a day meow. Come tomorrow meow.	В игру можно играть только раз в день, мяу. Приходи завтра, мяу.
+Good idea meow.	Хорошая идея, мяу.
+Hello meow~ Nice to see you meow~	Привет, мяу~ Рад тебя видеть, мяу~
+Other games have one cat player. But, we have two for Rock Paper Scissors. You want to know why meow?	В других играх по одному коту-игроку. А в камень-ножницы-бумагу у нас двое. Хочешь знать почему, мяу?
+Paa is kind meow. So, I'll tell you story meow.	Paa добрый, мяу. Так что я расскажу тебе историю, мяу.
+Ser cat is my twin brother. I was born first, but he always says he is the elder meow. But, I don't fight with Ser meow. I am a good brother meow.	Кот Ser — мой брат-близнец. Я родился первым, но он всегда говорит, что он старший, мяу. Но я не ссорюсь с Ser, мяу. Я хороший брат, мяу.
+Anyways, me and Ser are well known as the pro gamer cat brothers meow. Everyone knows us meow.	Как бы там ни было, нас с Ser хорошо знают как братьев-котов, профессиональных игроков, мяу. Все нас знают, мяу.
+You are free to admire me, meow. I give you permission meow.	Можешь мной восхищаться, мяу. Я разрешаю, мяу.
+You want to know how to play this game meow? I'll teach you because I am a kind cat meow~	Хочешь знать, как играть в эту игру, мяу? Я научу, потому что я добрый кот, мяу~
+You don't seem that stupid meow. So, let's skip the part about what beats what meow.	Ты не кажешься таким уж глупым, мяу. Так что пропустим часть о том, что что бьёт, мяу.
+You must play 5 matches with me meow. We go again if the game is even meow.	Ты должен сыграть со мной 5 партий, мяу. При ничьей играем снова, мяу.
+If you win 3 times, I'll give you a present meow~ Cat Gamers Director said so meow.	Если выиграешь 3 раза, дам тебе подарок, мяу~ Так сказал Директор котов-игроков, мяу.
