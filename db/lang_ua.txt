@@ -126957,3 +126957,303 @@ Anyway, now my brothers have been revived. For that, I give you my thanks. Somed
 Now, I need to go back to my business. You'll need a silver ornament for the necklace, so I'll continue to mine silver.	А тепер мені треба повертатися до справ. Для намиста тобі знадобиться срібна прикраса, тож я далі добуватиму срібло.
 I shall be working hard to make the most beautiful ornament in the world.	Я старанно працюватиму, щоб зробити найкрасивішу прикрасу у світі.
 Okay, you may go back now! Farewell.	Гаразд, тепер можеш іти! Прощавай.
+Heh heh... Why are you still here? Your job is done. Now, go back to where you came from!	Хе-хе... Чого ти досі тут? Твою роботу виконано. А тепер повертайся, звідки прийшов!
+Who the hell are you?!	Хто ти в біса такий?!
+Welcome to the God Item Quest	Ласкаво просимо до функції
+Global Variable Management	керування глобальними змінними
+function.	квесту God Item.
+Check current variable values	Перевірити поточні значення змінних
+Change variable values	Змінити значення змінних
+Which variable would you	Яку змінну ви хочете
+like to change?	змінити?
+$God1	$God1
+$God2	$God2
+$God3	$God3
+$God4	$God4
+Please enter a value	Будь ласка, введіть значення
+between 0-100.	від 0 до 100.
+Current variable values are:	Поточні значення змінних:
+Sorry. You don't have	Вибачте. У вас немає
+authorization to use this	дозволу користуватися цим
+npc.	NPC.
+You must wait until all the seals are released again! Hahahaha!	Ти маєш чекати, доки всі печаті знову не знімуть! Ха-ха-ха-ха!
+Now! Choose an item that you wish to have! You have only ^FF000010 minutes to complete the weapon creation process^000000!	А тепер! Вибери предмет, який хочеш мати! У тебе лише ^FF000010 хвилин, щоб завершити створення зброї^000000!
+I am busy of course, also ^0000FFall the seals will be sealed up again shortly^000000!	Я, звісно, зайнятий, до того ж ^0000FFусі печаті незабаром знову запечатають^000000!
+^FF0000Don't be too slow^000000, otherwise ^FF0000I will give the chance to another human^000000 right away!	^FF0000Не барися^000000, бо інакше ^FF0000я одразу дам шанс іншій людині^000000!
+Brisingamen!	Brisingamen!
+I must say, this necklace will possess no meaning unless it is worn by the goddess Freya!	Мушу сказати, це намисто не матиме жодного сенсу, якщо його не носить богиня Freya!
+20 Gold and	20 Gold і
+I didn't imagine that I would use my skills for a human being...give me a moment!	Не думав, що застосую свою майстерність для людини...дай мені хвилинку!
+Look at this dazzling necklace, isn't it beautiful!	Поглянь на це сліпуче намисто, хіба не прекрасне!
+Ah~ surely there is no existance that can compete this item in this world.	А-ах~ напевно, у цьому світі немає нічого, що могло б із ним зрівнятися.
+Me.. Megingjard!	Ме.. Megingjard!
+This belt used to be worn by the greatest warrior Thor long time ago!	Цей пояс колись носив найвеличніший воїн Thor!
+and 1 Belt^000000...	і 1 Belt^000000...
+Muhahahahaha! I didn't imagine... give me a moment!	Му-ха-ха-ха-ха-ха! Я й не думав... дай мені хвилинку!
+Ah~ look at this majestic appearance...! I am overwhelmed already...	А-ах~ поглянь на цей величний вигляд...! Я вже приголомшений...
+....the eight legged stallion, Sleipnir?!	....восьминогий жеребець Sleipnir?!
+Unfortunately I can only produce an object...not a life.	На жаль, я можу створити лише предмет...а не життя.
+However, I can craft a pair of shoes that possess the power of Sleipnir.	Проте я можу зробити черевики, що мають силу Sleipnir.
+Of course, even the shoes are too valuable to be given out to a human.	Звісно, навіть черевики надто цінні, щоб віддавати їх людині.
+and 1 Slotted Boots^000000...	і 1 Slotted Boots^000000...
+This pair of shoes are so light, you will never feel like wearing anything on your feet with this shoes!	Ці черевики такі легкі, що з ними ти взагалі не відчуватимеш, що щось маєш на ногах!
+Mjo!...Mjo....Mjolnir!	Мйо!...Мйо....Mjolnir!
+I haven't assured if you are qualified to possess this yet.	Я ще не переконався, що ти гідний ним володіти.
+Are you confident that you would not disgrace Thor, the greatest warrior?	Ти певен, що не зганьбиш Thor, найвеличнішого воїна?
+....sigh...	....ох...
+Somehow humans are too greedy to listen to my concern.	Люди чомусь надто жадібні, щоб слухати мої застереження.
+I will create it for you though. However you will realise how limitted you are to handle this item...	Утім, я його тобі створю. Проте ти зрозумієш, наскільки обмежений, щоб упоратися з цим предметом...
+40 Gold and	40 Gold і
+Although it may appear too small to be such a powerful hammer, there is no weapon that can compete to Mjolnir!	Хоч він може здатися замалим для такого могутнього молота, жодна зброя не зрівняється з Mjolnir!
+You...! You have	Ти...! Ти маєш
+create Gleipnir!	створити Gleipnir!
+I'm the only human on earth blessed with the ability to create Gleipnir. Aside from Dwarves, I'm the only person that can make this item!	Я єдина людина на землі, обдарована вмінням створювати Gleipnir. Окрім гномів, лише я можу зробити цей предмет!
+Gleipnir is said to be so strong that not even the Fenrir Wolf could break it! I'm so proud that I could make this item!	Кажуть, Gleipnir такий міцний, що його не зміг розірвати навіть вовк Fenrir! Я так пишаюся, що зміг зробити цей предмет!
+We are Crusaders that have been training in preparation for the Holy War that is to come.	Ми Crusader, що тренуються, готуючись до прийдешньої Святої війни.
+As we our forefathers have done a thousand years ago, we shall vanquish the hordes of Demons when the day comes.	Як і наші предки тисячу років тому, ми здолаємо орди демонів, коли настане день.
+If you have any questions about Crusaders, feel free to ask me. I may be too old and weak for fighting, but I will spread our message as much as I can.	Якщо маєте питання про Crusader, сміливо питайте. Може, я застарий і заслабкий для бою, але нестиму наше послання, скільки зможу.
+feel free to ask me.	сміливо питайте.
+Holy Cross is the first manifestation of a Crusader's faith. By making the sign of the cross, Crusader's can inflict a holy attack on their enemies.	Holy Cross — перший прояв віри Crusader. Чинячи знак хреста, Crusader можуть завдати ворогам святої атаки.
+Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is next; for holy judgment.	Монстрів, вразливих до святості, особливо нежить, засліплює світло Holy Cross. Усе, що вони можуть, — чекати святого суду.
+Based on our latest research, the Holy Cross can inflict 4.5 times more damage than a normal attack once it is mastered.	За нашими останніми дослідженнями, опанований Holy Cross може завдати в 4.5 раза більше шкоди, ніж звичайна атака.
+The righteous fury of God is given form in this destructive skill.	Праведний гнів Бога втілено в цьому руйнівному вмінні.
+God grants us his power so that we may punish the forces of evil, and one's rage is embodied in a giant crucifix of power.	Бог дає нам свою силу, щоб ми карали сили зла, і гнів утілюється у велетенському могутньому розп'ятті.
+The power of the crucifix of light can damage the enemy three times. Each strike will have five times the strength of your normal attacks.	Сила розп'яття зі світла може тричі вразити ворога. Кожен удар матиме вп'ятеро більшу силу, ніж звичайна атака.
+However, when Crusaders use Grand Cross, they must exercise extreme caution. The human body is too weak to fully embrace the will of God.	Проте, застосовуючи Grand Cross, Crusader мають бути вкрай обережними. Людське тіло надто слабке, щоб цілком прийняти волю Бога.
+Therefore, using this skill, will cause the Crusader to suffer from damage. However, this damage can be reduced to half with Faith.	Тому це вміння завдає шкоди й самому Crusader. Проте Faith може зменшити цю шкоду вдвічі.
+In practicing what we preach, Crusaders choose to protect others by bearing the suffering of others.	Втілюючи те, що проповідуємо, Crusader вирішують захищати інших, беручи на себе чужі страждання.
+The Sacrifice skill allows Crusaders to keep their comrades safe from harm by receiving the damage that was intended for them.	Уміння Sacrifice дає Crusader змогу вберегти товаришів від шкоди, приймаючи шкоду, призначену їм.
+It is the greatest demonstration of faith, as well as of love for your fellow man. Such an attitude is essential for a servant of God!	Це найвищий прояв віри й любові до ближнього. Таке ставлення необхідне для слуги Божого!
+However, if the people you want to protect become stray away from you, you cannot use the Sacrifice skill for them unless they are close to you again.	Проте якщо ті, кого ви хочете захистити, віддаляться від вас, ви не зможете застосувати до них Sacrifice, доки вони знову не будуть поруч.
+As you visualize the suffering of those you want to protect, you'll never hesitate to sacrifice yourself.	Уявляючи страждання тих, кого хочете захистити, ви ніколи не вагатиметеся пожертвувати собою.
+Thank you, God, for granting me with a power to protect my people.	Дякую, Боже, що дав мені силу захищати мій народ.
+Gleipnir is the essence of Megingjard which I have been researching.	Gleipnir — суть Megingjard, яку я досліджую.
+It's the only binding strong enough that will allow a human to wear Megingjard around his waist.	Це єдине кріплення, достатньо міцне, щоб людина могла носити Megingjard на поясі.
+Although I can no longer fight, I've been studying how to create Gleipnir for years. I will be more than willing to create it for you if you can bring me...	Хоч я більше не можу битися, я роками вивчаю, як створити Gleipnir. Я з радістю створю його для вас, якщо принесете мені...
+^0000FF4 Cat Tread^000000,	^0000FF4 Cat Tread^000000,
+^0000FF5 Woman's Moustache^000000,	^0000FF5 Woman's Moustache^000000,
+^0000FF4 Root of Stone^000000,	^0000FF4 Root of Stone^000000,
+^0000FF3 Sputum of Bird^000000 and	^0000FF3 Sputum of Bird^000000 and
+^0000FF3 Sinew of Bear^000000,	^0000FF3 Sinew of Bear^000000,
+Why are you wandering around this sacred place? Do you not understand that we must prepare for the Holy War?	Чому ви блукаєте цим святим місцем? Хіба ви не розумієте, що ми маємо готуватися до Святої війни?
+No matter how much I explain, the ignorant never fully understand the importance of our task. The balance of power will shift when we least expect it!	Хоч скільки пояснюй, неуки ніколи до кінця не розуміють важливості нашого завдання. Рівновага сил зміниться тоді, коли ми найменше цього чекатимемо!
+I wish I could go back to those times when I would train Crusaders, rather than preach to the ignorant.	Хотів би я повернутися в ті часи, коли тренував Crusader, а не проповідував неукам.
+I miss my Crusaders who were enthusiastic to listen to what I had to say, and carried out their orders with loyalty.	Я сумую за своїми Crusader, що охоче мене слухали й вірно виконували накази.
+I am wonder	Цікаво,
+where they have	куди вони всі
+all gone now...	тепер поділися...
+Adventurer, if you the time to listen to me speak to myself, why don't you perform a task for me?	Шукачу пригод, якщо маєте час слухати, як я говорю сам із собою, чому б вам не виконати для мене завдання?
+If may be an enriching experience for you. It's possible that you'll even have a greater appreciation for Crusaders.	Це може бути для вас корисним досвідом. Можливо, ви навіть почнете більше цінувати Crusader.
+I want you to find the members of the 3rd squad in the 1st platoon of the 3rd company. If you happen to encounter them in your travels, please ask them how they are doing.	Я хочу, щоб ви знайшли членів the 3rd squad із the 1st platoon of the 3rd company. Якщо випадково зустрінете їх у мандрах, будь ласка, спитайте, як вони.
+It shouldn't be that difficult to do, and won't be a waste of your time if you are already planning to explore the world.	Це не повинно бути важко, і ви не змарнуєте часу, якщо й так збираєтеся мандрувати світом.
+All I want you to do is find my old comrades, and inform me of how they are doing.	Я хочу лише, щоб ви знайшли моїх давніх товаришів і розповіли мені, як вони.
+There is one problem.	Є одна проблема.
+I don't know where they are.	Я не знаю, де вони.
+You could try to find a record of residency changes by citizens of the Rune-Midgarts Kingdom in the Prontera Library...	Можете спробувати знайти записи про переїзди громадян королівства Rune-Midgarts у Prontera Library...
+However, the records of Crusader personnel is considered confidential, so I am not sure of whether or not you can view them.	Проте записи про особовий склад Crusader вважаються таємними, тож не знаю, чи зможете ви їх переглянути.
+Thank you in advance anyways.	Однаково наперед дякую.
+You must understand, my position requires me to remain in this area 24 hours, 7 days a week. I cannot leave without the consent of the upper hierarchy.	Розумієте, моя посада вимагає, щоб я перебував тут цілодобово, щодня. Я не можу піти без згоди вищого керівництва.
+However, I know you have the freedom and the time to go wherever you please. I'd appreciate if you would do this for me.	Але я знаю, що у вас є свобода й час іти куди заманеться. Я був би вдячний, якби ви зробили це для мене.
+My old comrades in arms. You have no idea how much I miss them...	Мої давні бойові товариші. Ви й гадки не маєте, як я за ними сумую...
+Please understand that I would not be asking this of you if it were not for the restraints of my position.	Зрозумійте, я не просив би вас про це, якби не обмеження моєї посади.
+I have an obligation to this Kingdom to keep my post and inform adventurers about the Crusader class. Because of this awesome responsibility, I must remain here, ever vigilant.	Я зобов'язаний перед королівством нести службу й розповідати шукачам пригод про клас Crusader. Через цю величезну відповідальність я мушу лишатися тут, завжди пильним.
+If you can't understand, then you must be taking your freedom for granted...	Якщо ви не розумієте, то, мабуть, сприймаєте свою свободу як належне...
+As far as I remember, this is the first time I have asked you to do me a favor.	Наскільки пам'ятаю, це вперше я прошу вас про послугу.
+Unlike you, I know the meaning of responsibility. I remain here, helping inquisitive adventurers for the sake of King and country.	На відміну від вас, я знаю, що таке відповідальність. Я лишаюся тут, допомагаючи допитливим шукачам пригод заради короля й країни.
+Know this.	Знайте ось що.
+Although the results may not be immediate, you will always be rewarded when you help others.	Хоч результат може бути не одразу, допомагаючи іншим, ви завжди отримаєте винагороду.
+Please reconsider when you get the chance.	Будь ласка, передумайте, коли матимете нагоду.
+You might be able to find the information from	Можливо, ви знайдете відомості в
+^0000FFThe 3rd company personnel in&out record crews^000000 in the library?	^0000FFThe 3rd company personnel in&out record crews^000000 у бібліотеці?
+The last mission...? That gave the reason to disband the 1st squad of the 3rd platoon...	The last mission...? Через неї й розформували 1-й загін 3-го взводу...
+I cannot think of this seprately from the memory...bah..	Я не можу думати про це окремо від спогадів...ба..
+You know, hmm.	Знаєте, хм.
+We crusaders have heirarchy...basically we have to listen to higher officers.	У нас, crusader, є ієрархія...по суті, ми мусимо слухатися вищих офіцерів.
+...If......there wasn't him at the time...	...Якби......не він тоді...
+- After a while, he spoke to me as if he was mad. -	- Трохи згодом він заговорив до мене, ніби розгніваний. -
+Let's not talk about it. Just remember it as the reason to disband my squad.	Не будемо про це. Просто пам'ятайте, що через це розформували мій загін.
+Now, will you please go find ^0000FFThe 3rd company personnel in&out record crews^000000 in the library for me?	А тепер, будь ласка, знайдіть для мене ^0000FFThe 3rd company personnel in&out record crews^000000 у бібліотеці.
+You might be able to find the information from the library.	Можливо, ви знайдете відомості в бібліотеці.
+Huh? Librarian didn't let you read the record?	Га? Бібліотекар не дав вам прочитати запис?
+Umm...I guess if you try your best to convince him, he might change his mind.	Хм...Гадаю, якщо щосили постараєтеся його переконати, він може передумати.
+Even if things are tough nowadays, he's just a man with a heart...	Хоч нині й скрутні часи, він усе ж людина з серцем...
+Please I beg you, please find how my members are doing...	Благаю, будь ласка, дізнайтеся, як мої бійці...
+So did you meet them?	То ви з ними зустрілися?
+Are they all okay?	Вони всі в порядку?
+- You told him they are all okay other than lost their meomory and having migraines.-	- Ви сказали йому, що всі в порядку, хіба що втратили пам'ять і мають мігрені.-
+- You told him what you have read from the record -	- Ви розповіли йому, що прочитали в записі: -
+- that where they are and how they are. -	- де вони й як вони. -
+Oh! Have you read the record? I am glad to hear that!	О! Ви прочитали запис? Радий це чути!
+By the way...I don't trust what was wrote on paper since it's out of date...	До речі...я не довіряю написаному на папері, бо воно застаріло...
+If it's possible, I hope you could go meet my members to find the latest news about them...	Якщо можливо, сподіваюся, ви зустрінетеся з моїми бійцями, щоб дізнатися про них свіжі новини...
+I mean with your ^0000FFown eyes^000000!	Тобто на ^0000FFвласні очі^000000!
+Please I beg you...please go find them.	Благаю...будь ласка, знайдіть їх.
+I beg you...please go find them.	Благаю...будь ласка, знайдіть їх.
+I cannot trust the old record...I am just being a poor old man who misses his friends.	Я не можу довіряти старому запису...я лише бідний старий, що сумує за друзями.
+Oh~ welcome back.	О~ з поверненням.
+So did you see them all? It's been a while since I saw you last time.	То ви всіх їх побачили? Давно я вас не бачив.
+Umm? What? Why are you looking at me strange?	Хм? Що? Чого ви на мене так дивно дивитеся?
+- You tried to organize your thoughts about all those suspicions you have had -	- Ви спробували впорядкувати думки про всі свої підозри: -
+- such as all the members are not on the normal condition, -	- що всі бійці не в нормальному стані, -
+- they lost their memory partially -	- що вони частково втратили пам'ять -
+- and about Royal Myst's comment...-	- і про слова Royal Myst...-
+- Or who is Egnigem that all members talked about? -	- Чи хто такий Egnigem, про якого говорили всі бійці? -
+- All these thoughts clogged your brain so you were just talking aboutissues regarding the members that were not that important.-	- Усі ці думки заполонили вашу голову, тож ви говорили лише про несуттєві речі щодо бійців.-
+?!...I cannot understand what you're talking about...you're all over the place.	?!...Не можу зрозуміти, про що ви...ви плутаєтеся.
+Stop looking at me like that, talk to me something!	Не дивіться на мене так, скажіть щось!
+If you are done with talking, let me excuse myself. I need to think of something.	Якщо ви закінчили говорити, дозвольте мені піти. Мені треба дещо обміркувати.
+- You pretended as nothing happened -	- Ви вдали, ніби нічого не сталося, -
+- and told him about the members of the 1st squad in the 3rd platoon.-	- і розповіли йому про членів 1-го загону 3-го взводу.-
+- Of course, you didn't tell him the whole truth but the stuffs you have read from the record plus some real news. -	- Звісно, ви не сказали йому всієї правди, лише те, що прочитали в записі, плюс трохи справжніх новин. -
+Hmm~ I see. I am so relieved to hear they are doing okay! Hahaha...	Хм~ Зрозуміло. Мені так полегшало, що в них усе гаразд! Ха-ха-ха...
+- You felt the way of him looking at you have been slightly changed. It seemed he started guarding against you?-	- Ви відчули, що він став дивитися на вас трохи інакше. Здавалося, він почав вас остерігатися?-
+- You felt detestableness from his smile.-	- Ви відчули від його усмішки огиду.-
+- While you were talking about the result of your travel, you mentioned of Egnigem.-	- Розповідаючи про результати подорожі, ви згадали Egnigem.-
+- He didn't seem to be agitated as though he knew something more than I did.-	- Він не здавався схвильованим, ніби знав щось більше, ніж ви.-
+It is too late to talk about the issue...	Говорити про це вже пізно...
+even if I felt sorry for you to know that...?	навіть якщо мені шкода, що ви про це дізналися...?
+However...there is nothing left that you can prove.	Проте...нічого не лишилося, що ви могли б довести.
+Giggle giggle giggle....	Хі-хі-хі....
+Do you hate me? Do you really hate me?	Ви мене ненавидите? Справді ненавидите?
+Let me tell you what you can do.	Скажу вам, що ви можете зробити.
+Take a look at my back. You will see a judge who is in charge of all the military crimes.	Погляньте мені за спину. Там суддя, що відповідає за всі військові злочини.
+It seems he will hold a trial if at least 100 people report a same crime...	Схоже, він проведе суд, якщо щонайменше 100 людей повідомлять про один і той самий злочин...
+So, you can do it if you really want to reveal the issue to the public!	Тож можете це зробити, якщо справді хочете оприлюднити цю справу!
+Bah...I didn't know you would actually did it.	Ба...не думав, що ви справді це зробите.
+Hey...you will be sorry later...	Гей...потім пошкодуєте...
+After all, the elite as me rules the world.	Зрештою, світом правлять такі еліти, як я.
+You are not even at a level to speak to me.	Ви навіть не на тому рівні, щоб говорити зі мною.
+Even if you are an adventurer, you are supposed to have some experience and knowledge to have a conversation with me.	Навіть як шукач пригод ви маєте мати певний досвід і знання, щоб зі мною розмовляти.
+don't you agree?	хіба ні?
+We are crusaders who prepare a holy war under the will of Odin.	Ми crusader, що готуються до святої війни з волі Odin.
+As we did a thousand years ago, we are waiting for the day to eliminate demons from the world.	Як і тисячу років тому, ми чекаємо дня, щоб вигнати демонів зі світу.
+Welcome, friend!	Ласкаво просимо, друже!
+Here in the Prontera Castle, we Crusaders are busily preparing for the Holy War that is to come.	Тут, у замку Prontera, ми, Crusader, старанно готуємося до прийдешньої Святої війни.
+Let me introduce myself. My name is Max Von Shedough, the military judge! Do you have any business with me?	Дозвольте відрекомендуватися. Я Max Von Shedough, військовий суддя! У вас до мене справа?
+^3355FFYou handed Max Von Shedough the petition against Rebarev Doug based on your investigation with Egnigem.^000000	^3355FFВи передали Max Von Shedough скаргу на Rebarev Doug, складену за результатами вашого розслідування з Egnigem.^000000
+Hm? This is serious.	Хм? Це серйозно.
+Alright, I will investigate your claim to the best of my ability.	Гаразд, я щосили розслідую вашу заяву.
+However, as of now, the petition you've just given me is considered classified information. Please keep this a military secret.	Проте наразі скарга, яку ви мені дали, вважається таємною. Будь ласка, зберігайте це як військову таємницю.
+Unfortunately, I'm not sure if it's possible to hold a trial against Rebarev Doug.	На жаль, не певен, чи можна провести суд над Rebarev Doug.
+Regrettably, it seems that he still has too much influence. Still, let me assure you that I will be trying my best I am not sure if we will hold a trial with the document you have submitted or not...	На жаль, схоже, він досі має надто великий вплив. Проте запевняю, я стараюся щосили, хоч не певен, чи відбудеться суд за поданим вами документом...
+But count on me, I am trying my best to get him indicted.	Але покладайтеся на мене, я щосили намагаюся домогтися його обвинувачення.
+I'm sorry sir,	Вибачте, пане,
+I'm sorry ma'am,	Вибачте, пані,
+but special authorization is required to browse that section. Otherwise, it's off limits.	але для перегляду цього розділу потрібен особливий дозвіл. Інакше доступ заборонено.
+Ah, please do not touch the files at this section.	А, будь ласка, не чіпайте файли в цьому розділі.
+Some of the information there is classified, and it is therefore prohibited by the Prontera Military to browse through them.	Частина відомостей тут таємна, тож військові Prontera забороняють їх переглядати.
+I'm currently in the process of searching for the classified files in that section, so that I can separate it from the information that is public domain, so I'd appreciate it if you didn't interfere with my work.	Я зараз шукаю таємні файли в цьому розділі, щоб відокремити їх від загальнодоступних відомостей, тож буду вдячний, якщо ви не заважатимете.
+Darn it! I can't read anything when the light is this dim! It's bad enough my eyes have gone bad...	Трясця! Я нічого не можу прочитати при такому тьмяному світлі! І так зір зіпсувався...
+If you're looking for a book, you ought to go search through another section.	Якщо шукаєте книгу, пошукайте в іншому розділі.
+They should get me ^0000FFa new light^000000, otherwise I will be gone blind sooner or later...	Хай би вони дали мені ^0000FFнову лампу^000000, бо рано чи пізно я осліпну...
+?! Oh~ you have very useful stuff with you!	?! О~ у вас дуже корисна річ!
+Do you mind if I use the stuff for a while? It will be very helpful for me to find the files!	Ви не проти, якщо я нею трохи покористуюся? Це дуже допоможе мені знайти файли!
+...bah. Never mind then.	...ба. Тоді байдуже.
+What a kind person you are!	Яка ви добра людина!
+Now I can believe that you really meant to help me!	Тепер я вірю, що ви справді хотіли мені допомогти!
+Thank you, thank you so much. Now I can find the file with less worry.	Дякую, щиро дякую. Тепер я зможу шукати файл спокійніше.
+...if it's possible, I wish you could help me to find the file...can you?	...якщо можливо, хотів би, щоб ви допомогли мені знайти файл...допоможете?
+Thank you. It will be a good help to find the file.	Дякую. Це дуже допоможе знайти файл.
+Read some documents? Well, you've come here to the Library. That's a good start.	Прочитати якісь документи? Що ж, ви прийшли до бібліотеки. Це добрий початок.
+Well, as long as you know what kind of document you're looking for, you might be able to find it.	Що ж, якщо знаєте, який документ шукаєте, можливо, знайдете його.
+Just keep in mind that this particular section is off limits for now. Why don't you check the files at the front?	Тільки пам'ятайте, що цей розділ поки закритий. Чому б вам не переглянути файли спереду?
+I've got to find that classified file as soon as I can!	Мені треба якнайшвидше знайти той таємний файл!
+Hmm...? Hey, haven't I told you already?	Хм...? Гей, хіба я вам уже не казав?
+The public is prohibited from browsing the files in this section! How many times do I need to repeat myself?	Публіці заборонено переглядати файли в цьому розділі! Скільки разів мені повторювати?
+Hmm. Well, I'd gladly accept your help if it weren't for the fact that I cannot allow classified information to be released to the public.	Хм. Що ж, я б охоче прийняв вашу допомогу, якби не те, що я не можу допустити розголошення таємних відомостей.
+I have no idea how something so important was shuffled into the files here in Prontera Library, but we can't allow the public to access it.	Гадки не маю, як щось таке важливе потрапило до файлів тут, у Prontera Library, але ми не можемо дозволити публіці доступ до нього.
+Still, that file doesn't seem to be that important, but I still have to waste my time on finding it...	Утім, той файл не здається таким уже важливим, але мені однаково доводиться гаяти час на його пошуки...
+Damn, my eyes are sore. Working as a government official is easy except for the times when the bureaucrats make you do stuff like this.	Трясця, очі болять. Бути державним службовцем легко, хіба що коли бюрократи змушують робити таке.
+I think I'm going to go insane looking for this file...!	Здається, я збожеволію, шукаючи цей файл...!
+Huh...? Did you just say that you wanted to help me? Sure, I'd appreciate it.	Га...? Ви щойно сказали, що хочете мені допомогти? Звісно, буду вдячний.
+Um, you're not even supposed to know what kind of file I'm looking for. Even if you did, I'm not allowed to show you what's inside!	Е-е, ви навіть не повинні знати, який файл я шукаю. А навіть якби знали, мені не можна показувати вам, що всередині!
+Hmm. I'm not really allowed to disclose any information related to that file. I'm sorry about that.	Хм. Мені не можна розголошувати жодних відомостей про той файл. Вибачте.
+But isn't the file about...	Але хіба файл не про...
+Hmm...? How did you know about that?	Хм...? Звідки ви про це знаєте?
+Errmmm... I don't think so....?	Е-е-хм... Не думаю....
+Ah, please do not touch files in this section. Usually, it's public domain but it seems that a classified file managed to get misplaced there.	А, будь ласка, не чіпайте файли в цьому розділі. Зазвичай вони загальнодоступні, але, схоже, туди випадково потрапив таємний файл.
+For now, I cannot let anyone without special authorization to look through that section. I must find that file and send it to the Prontera military as soon as I can.	Поки що я не можу пустити до цього розділу нікого без особливого дозволу. Мені треба якнайшвидше знайти той файл і відправити його військовим Prontera.
+Ergh! This light isn't bright enough for my eyes. They're starting to get sore again...	Ох! Це світло для моїх очей заслабке. Вони знову починають боліти...
+So what brings you here? If you're looking for something in particular, you should try another section.	То що вас привело? Якщо шукаєте щось конкретне, спробуйте інший розділ.
+Grrrrrrr~ I told you already!	Гр-р-р-р~ Я ж уже казав!
+Files at this section are not for public exhibition, okay?	Файли в цьому розділі не для публічного перегляду, ясно?
+Why do you make me repeat the same thing over and over again?	Навіщо ви змушуєте мене повторювати те саме знову й знову?
+They should get me a new light, otherwise I will be gone blind sooner or later...	Хай би вони дали мені нову лампу, бо рано чи пізно я осліпну...
+Um? How do you know what file I am looking for?	Е? Звідки ви знаєте, який файл я шукаю?
+You don't even know what is written inside?	Ви навіть не знаєте, що там написано?
+Stop interrupting me, leave!	Годі мені заважати, ідіть!
+Hmm. I am not supposed to reveal anything related to the file.	Хм. Мені не можна розголошувати нічого про цей файл.
+Isn't the file about...	Хіба файл не про...
+Maybe... Maybe not~	Можливо... А можливо, й ні~
+Hmm? So did you find it? I've been searching for that file for a long time, but I haven't been able to find it.	Хм? То ви його знайшли? Я давно шукаю цей файл, але ніяк не можу знайти.
+I'll go ahead and search the right side, so do you think you could search the left?	Я пошукаю праворуч, тож ви могли б пошукати ліворуч?
+Did you find it yet? All this time, and I still haven't been able to dig up that file.	Ви вже знайшли? Стільки часу, а я досі не можу відкопати цей файл.
+I'll go ahead and check the left side, so would you look for it in the middle or the right side?	Я перевірю ліву сторону, тож ви подивитеся посередині чи праворуч?
+Ah! There it is!	А! Ось він!
+Thank you so much! I'm glad to see that there are still kind and thoughtful people like you in the world.	Щиро дякую! Радий бачити, що у світі ще є такі добрі й уважні люди, як ви.
+I really want to give you something to show you my gratitude, but I've got to send this back to the Prontera Military right away.	Я дуже хочу щось вам дати на знак вдячності, але мушу негайно відправити це військовим Prontera.
+I want to read the document.	Я хочу прочитати документ.
+Oh, right, you mentioned that, didn't you? It doesn't seem seem so important, but I'm not really quite sure...	О, точно, ви ж про це казали? Він не здається таким уже важливим, але я не зовсім певен...
+Well, it couldn't hurt if I made a copy of this first for you to read, but first I'll need some materials.	Що ж, не зашкодить, якщо я спершу зроблю для вас копію, але спершу мені знадобляться матеріали.
+I'll even cast the search magic on it, so that it'll be just like the original. All right, I need the following things to make a copy...	Я навіть накладу на неї пошукову магію, щоб вона була як оригінал. Гаразд, щоб зробити копію, мені потрібно...
+Please get those as soon as possible, and I'll be here making the other preparations to make a copy.	Будь ласка, дістаньте це якнайшвидше, а я тут підготую решту для копіювання.
+Also, I'll keep this copy in the Library for you to read, and to prevent it from being leaked to the public. So you'll have to come visit each time you wish to read it.	А ще я зберігатиму цю копію в бібліотеці, щоб ви могли її читати й щоб вона не потрапила до публіки. Тож доведеться приходити сюди щоразу, коли захочете її прочитати.
+Okay, now... Come back here as soon as you can.	Гаразд, а тепер... Повертайтеся якнайшвидше.
+Oh, you came back. I didn't expect you to return here so quickly. Whatever's inside must be really important for you to know.	О, ви повернулися. Не думав, що ви повернетеся так швидко. Мабуть, вам дуже важливо знати, що всередині.
+Anyway, please give me a moment while I make that copy for you.	Хай там як, дайте мені хвилинку, поки я зроблю для вас копію.
+Alright then... I'll see you in a bit.	Що ж... Побачимося трохи згодом.
+Have you forgotten what you need to make a copy? Alright, let me tell you again...	Ви забули, що потрібно для копії? Гаразд, скажу ще раз...
+Please come back with those items as soon as you can.	Будь ласка, повертайтеся з цими предметами якнайшвидше.
+There you go. As I thought, the document didn't seem to contain any crucially important data.	Ось, будь ласка. Як я й думав, документ, схоже, не містив жодних надважливих даних.
+Just remember, this copy needs to stay in the Prontera Library. That means you have to come back if you need to read the document again.	Тільки пам'ятайте: ця копія має лишатися в Prontera Library. Тобто, щоб знову прочитати документ, доведеться повертатися.
+Welcome, my friend! So, what do you need today?	Ласкаво просимо, друже! Що вам сьогодні потрібно?
+- Search Magic Initiated -	- Пошукову магію запущено -
+- Please enter a keyword. -	- Будь ласка, введіть ключове слово. -
+- search with the keyword : Crusader -	- пошук за ключовим словом: Crusader -
+Crusader : Warriors that prepare themselves for a holy war. They are selected from well-experienced and religious swordsmen.	Crusader: воїни, що готуються до святої війни. Їх обирають із досвідчених і побожних мечників.
+Any data regarding the military power is confidential, cannot be searched.	Будь-які дані про військову силу таємні, їх не можна шукати.
+This document is specified with the personnel in&out record of the 3rd company.	У цьому документі вказано записи про прибуття й вибуття особового складу the 3rd company.
+The 3rd company : Crusaders.	The 3rd company: Crusader.
+The 3rd comany is known as organized with the best members of crusaders,	Відомо, що the 3rd company складається з найкращих crusader,
+there have been no report regarding the personnel in&out record of this company. However,	і жодних повідомлень про прибуття й вибуття особового складу цієї роти не було. Проте
+The 3rd squad in the 1st platoon of the 3rd comany was an exception of that case,	The 3rd squad у the 1st platoon of the 3rd company був винятком,
+the members of the 1st squad were all retired or transfered to other forces.	усі члени 1-го загону пішли у відставку чи перевелися до інших частин.
+Specific information can be searched within the article about the 1st platoon.	Конкретні відомості можна знайти в статті про the 1st platoon.
+Each company consists of 4 platoons, and this is only one record regarding the 3rd squad of the 1st platoon.	Кожна рота складається з 4 взводів, і це лише один запис про the 3rd squad of the 1st platoon.
+Specific information can be searched within the article about the 3rd squad.	Конкретні відомості можна знайти в статті про the 3rd squad.
+Member list who participated in ^0000FFthe last mission^000000.	Список членів, що брали участь у ^0000FFthe last mission^000000.
+The upper part decided to disband the 3rd squad which was the best search party of the crusader force after the following mission.	Після цієї місії керівництво вирішило розформувати the 3rd squad, найкращий пошуковий загін сил crusader.
+The 3rd squad was secretly assigned to track down ^0000FFthe signs of God^000000 under a command from the royal court.	The 3rd squad таємно отримав завдання вистежити ^0000FFзнаки Бога^000000 за наказом королівського двору.
+During the mission, an unexpected incident happened.	Під час місії стався непередбачений інцидент.
+A member started second guessing the squad leader's leadership and ^0000FFacting on his own authority^000000.	Один член почав сумніватися в керівництві командира загону й ^0000FFдіяти на власний розсуд^000000.
+It resulted in a factional dispute. In order to solve the problem, the leader held a meeting with the others.	Це призвело до розколу. Щоб розв'язати проблему, командир провів нараду з іншими.
+Based on other's opinions, the squad leader concluded the member's behaviour as ^0000FFinsubordination^000000,	На основі думки інших командир загону визнав поведінку цього члена ^0000FFнепокорою^000000,
+and he and other members did a physical punishment onto the member. The member was reported to be injured and dropped from the squad during the mission.	і він разом з іншими членами фізично покарав його. За повідомленнями, цей член був поранений і вибув із загону під час місії.
+Due to this disgraceful incident, the 3rd squad could not complete the mission.	Через цей ганебний інцидент the 3rd squad не зміг завершити місію.
+And because of the unsatisfying mission result, the 3rd squad leader was pressed hard by the 1st platoon leader and the 3rd company commendant.	А через незадовільний результат місії на командира the 3rd squad сильно тиснули командир the 1st platoon і комендант the 3rd company.
+The 3rd company commandant proposed disband of the 3rd squad to upper hierarchy and his proposal was accepted.	Комендант the 3rd company запропонував вищому керівництву розформувати the 3rd squad, і його пропозицію прийняли.
+After the 3rd squad was disbanded, the members including the squad leader were sent to diciplinary retraining for 3 moths. After that retraining, all of them were transfered to the other squad.	Після розформування the 3rd squad його членів разом із командиром відправили на 3 місяці на дисциплінарну перепідготовку. Після неї всіх перевели до інших загонів.
+Currently Rebarev Doug who was the 3rd squad leader at the time have been researching the signs of God based on the mission result.	Нині Rebarev Doug, тодішній командир the 3rd squad, досліджує знаки Бога на основі результатів місії.
+And the research was ordered by the King of Rune-Midgarts Kingdom.	А дослідження наказав провести король королівства Rune-Midgarts.
+Each company consists of 4 platoons and this is the first of the four.	Кожна рота складається з 4 взводів, і це перший із чотирьох.
+The 1st platoon of the 1st company, Crusader force.	The 1st platoon of the 1st company, сили Crusader.
+Suggested to search 'Company' a higher rank keyword.	Радимо шукати вище ключове слово 'Company'.
+Each platoon consists of 4 squads and this is the third of the four.	Кожен взвод складається з 4 загонів, і це третій із чотирьох.
+Suggested to search 'Platoon' a higher rank keyword.	Радимо шукати вище ключове слово 'Platoon'.
+Generally a squad has 8 members within.	Зазвичай у загоні 8 членів.
+- No result has been found.- Suggested to enter a specific name of the force for a better research.-	- Нічого не знайдено.- Для кращого пошуку радимо ввести конкретну назву частини.-
+The 3rd company : Crusaders. Known as organized with the best members...	The 3rd company: Crusader. Відомо, що складається з найкращих членів...
+- No result has been found.- Suggested to enter a more specific keyword.-	- Нічого не знайдено.- Радимо ввести конкретніше ключове слово.-
+- No result has been found. -	- Нічого не знайдено. -
+The former leader of the 3rd squad in the 1st platoon of the 3rd company.	Колишній командир the 3rd squad у the 1st platoon of the 3rd company.
+Has been in service as an instructor... Also he's in charge of a research...	Служить інструктором... А ще відповідає за дослідження...
+^FF0000This word is prohibited to research.^000000	^FF0000Це слово заборонено для пошуку.^000000
+The former member... Has been in service as a weapon quartermaster in Geffen.	Колишній член... Служить інтендантом зброї в Geffen.
+Current location : Blacksmith guild, Geffen.	Поточне місцезнаходження: гільдія Blacksmith, Geffen.
+The former member... Retired and went back to his home town, Morroc.	Колишній член... Пішов у відставку й повернувся до рідного міста, Morroc.
+Has been in service as a recruiting officer in Alberta... Current location : Near Alberta port.	Служить вербувальником в Alberta... Поточне місцезнаходження: біля порту Alberta.
+Retired and went to Al De Baran... Reported to submit a resume to the Kafra corporation.	Пішов у відставку й поїхав до Al De Baran... За повідомленнями, подав резюме до корпорації Kafra.
+Has been in service in Comodo... Current duty is unknown. Location : A casino in Comodo.	Служить у Comodo... Поточна посада невідома. Місцезнаходження: казино в Comodo.
+Security officer of Jawaii... Location : A tavern in Jawaii.	Офіцер безпеки Jawaii... Місцезнаходження: таверна в Jawaii.
+- No result has been found.-	- Нічого не знайдено.-
+- Search magic is being shut down.-	- Пошукова магія вимикається.-
