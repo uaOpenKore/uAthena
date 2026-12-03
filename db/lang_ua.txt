@@ -49271,3 +49271,902 @@ You lost the notes!!?	Ти загубив записник!!?
 Sigh...	Ех...
 What's done has been done.	Що зроблено, те зроблено.
 I'll give you a new one.	Я дам тобі новий.
+Take it easy...	Бережи себе...
+Oh! You're done with the investigation?	О! Ти закінчив розвідку?
+You must be tired, go take a rest.	Ти, мабуть, утомився, іди відпочинь.
+I'll go prepare new notes.	Я піду підготую новий записник.
+You can just go investigate again for me.	Можеш просто знову піти на розвідку для мене.
+May I take a look at the notes first?	Можна спершу глянути на записи?
+ - Bazett is reading the detailed contents - 	 - Базетт читає докладний вміст -
+ - He seems to be captivated. - 	 - Здається, він захопився. -
+ - It's better if I leave him alone. - 	 - Краще залишити його в спокої, -
+ - So he can finish. - 	 - щоб він дочитав. -
+Mm...there are actually such things?!	М-м...справді є такі речі?!
+Mm...I see, I see.	М-м...зрозуміло, зрозуміло.
+Even though the content is simple, it's well organized and interesting.	Хоч вміст і простий, він добре впорядкований і цікавий.
+You've done well.	Ти добре попрацював.
+You must be exhausted. Go take a rest. We'll continue tomorrow.	Ти, мабуть, виснажений. Іди відпочинь. Продовжимо завтра.
+Ah... this isn't much, but it's a coin that the giants use.	А... це небагато, але це монета, якою користуються велетні.
+Maybe you can buy something from them with this.	Може, купиш у них щось за неї.
+You must be exhausted. Go take a rest, we'll continue tomorrow.	Ти, мабуть, виснажений. Іди відпочинь, продовжимо завтра.
+Oops, it's dangerous, almost broken.	Ой, небезпечно, майже зламалося.
+I should hurry to change it...otherwise.	Треба швидше замінити...інакше.
+Ah....here.....um...	А....ось.....е-е...
+Nothing!!	Нічого!!
+You are an outsider.	Ти чужинець.
+I was suprised by your voice.	Твій голос мене налякав.
+Yes, sorry to startle you.	Так, вибач, що налякав.
+Haha, it's ok.	Ха-ха, нічого.
+Recently I heard about people like you but it's the first time I've actually met one.	Нещодавно я чув про таких, як ти, але бачу вперше.
+You speak our language pretty good.	Ти досить добре говориш нашою мовою.
+Ah...anyway..you look like you're having some trouble. What happened?	А...хай там як..схоже, у тебе якась біда. Що сталося?
+Are you sure? Fate has to have brought us together for a reason.	Ти певен? Доля, мабуть, звела нас не просто так.
+Tell me~	Розкажи~
+Frankly...	Чесно кажучи...
+The screw is too old to use to fix the tent, so I should change it before it breaks.	Гвинт, що тримає намет, надто старий, треба замінити, поки не зламався.
+I can't leave so I'm just waiting for my friend to pass by to help me.	Я не можу піти, тож просто чекаю, поки повз пройде друг і допоможе.
+No~that's alright. We just met so I can't ask you for a favor.	Ні~не треба. Ми щойно познайомилися, я не можу просити тебе про послугу.
+That's ok! We can help each other!	Нічого! Ми можемо допомагати одне одному!
+- Suddenly there is a screeching sound as the screw breaks -	- Раптом чути скрегіт: гвинт ламається -
+Ugh!!!	Ох!!!
+**Sigh**	**Зітхає**
+Well that's that!	Ну от і все!
+Anyway my name is ^0000FFGill^000000.	Хай там як, мене звуть ^0000FFҐілл^000000.
+[Gill]	[Ґілл]
+I need something to fix the tent with, if you can get^0000FF 30 Horn of Hillslion^000000, I can make them into sturdy enough screws.	Мені треба чимось полагодити намет. Якщо дістанеш^0000FF 30 Horn of Hillslion^000000, я зроблю з них досить міцні гвинти.
+Sorry, again for making you do this but I will be waiting here for you.	Ще раз вибач, що змушую тебе це робити, але я чекатиму тут на тебе.
+You helped me collect all of the Horns of Hillslion?	Ти допоміг зібрати всі Horn of Hillslion?
+It's all because of you, we are able to prevent anything disastrous.	Лише завдяки тобі ми змогли запобігти лиху.
+Sorry, again for making you do this but I will be waiting here for you to bring back the^0000FF 30 Horn of Hillslions.^000000.	Ще раз вибач, що змушую тебе це робити, але я чекатиму тут, поки ти принесеш^0000FF 30 Horn of Hillslion.^000000.
+This is too dangerous, it's become too loose...	Це надто небезпечно, він надто розхитався...
+It must be replaced soon...	Його треба скоро замінити...
+Ah... see here...	А... ось...
+Nevermind. Nothing.	Байдуже. Нічого.
+You don't have to be like this.	Не треба так.
+You are one of the strange race, aren't you?	Ти з тієї дивної раси, так?
+To suddenly hear you speak our language gave me a bit of a shock.	Раптом почути, як ти говориш нашою мовою, було для мене трохи шоком.
+Since I'm travelling here, so I thought I'd need it...	Я тут мандрую, тож подумав, що мені це знадобиться...
+Haha, is that so?	Ха-ха, он як?
+I've heard of the rumour that your race exists, but I've never seen one before.	Я чув чутки, що ваша раса існує, але ніколи не бачив.
+And to think you can speak our language. Interesting.	І подумати лишень, ти говориш нашою мовою. Цікаво.
+Ah...but just a moment ago, you were having a hard time with something. Is something wrong?	А...але щойно ти з чимось мучився. Щось не так?
+Ah~ It must be fate that we met~	А~ Це, мабуть, доля, що ми зустрілися~
+You can just tell me.	Можеш просто мені розповісти.
+The screw that is used to keep our tent in place is rusting away... we must get a new one.	Гвинт, що тримає наш намет, іржавіє... треба новий.
+But I can't leave this place, so I was waiting for someone to pass by.	Але я не можу піти звідси, тож чекав, поки хтось пройде повз.
+And you just happened to talk to me. I thought you were someone from our tribe.	А тут якраз ти до мене заговорив. Я думав, ти з нашого племені.
+No, it's alright. We just met, so I don't want to trouble you.	Ні, не треба. Ми щойно познайомилися, не хочу тебе турбувати.
+Don't worry about it! Life is all about helping eachother, don't you think so?	Не переймайся! Життя — це взаємодопомога, хіба ні?
+ - While the disagreement is taking place, - 	 - Поки триває суперечка, -
+ - The screw that has held its ground til now - 	 - Гвинт, що досі тримався, -
+ - Finally gives in and breaks in half. - 	 - Нарешті піддається й ламається навпіл. -
+Ah!!!	А!!!
+I can't just care about pride now.	Зараз не до гордості.
+Let me introduce myself, I am ^0000FFGill^000000.	Дозволь представитися, я ^0000FFҐілл^000000.
+I need a screw to stablize our tent, and it can be found from the ^0000FFHillslion^000000 monster.	Мені потрібен гвинт, щоб закріпити наш намет, а його можна дістати з монстра ^0000FFHillslion^000000.
+Please help me collect ^0000FF30 Horns of Hillslion^000000, and that should be enough for now.	Будь ласка, допоможи зібрати ^0000FF30 Horn of Hillslion^000000, поки що цього вистачить.
+I'm really sorry, so please hurry.	Мені справді шкода, тож, будь ласка, поспіши.
+Making you do something like this, I feel ashamed.	Мені соромно, що змушую тебе таке робити.
+You're here again?	Ти знову тут?
+Talking with someone occasionally is quite relaxing.	Іноді поговорити з кимось досить приємно.
+Ehahdie O Ehai	Ehahdie O Ehai
+Ohek Hekdh I dkek	Ohek Hekdh I dkek
+Ohehp Qe Tehdhah	Ohehp Qe Tehdhah
+Ehaodke Thdieqak Khehdi	Ehaodke Thdieqak Khehdi
+PHhdkel	PHhdkel
+Thhdqdcczk U dheagelokd dok	Thhdqdcczk U dheagelokd dok
+- You can't understand what he's saying. - 	- Ти не розумієш, що він каже. -
+There's something strange here.	Тут щось дивне.
+Maybe that device can be controlled from here.	Може, тим пристроєм можна керувати звідси.
+Try to control.	Спробувати керувати.
+Don't try to control it.	Не пробувати керувати.
+You press the device buttons and it suddenly becomes dark.	Ти натискаєш кнопки пристрою, і раптом стає темно.
+You decide to leave it alone.	Ти вирішуєш не чіпати його.
+The device has already been activated.	Пристрій уже активовано.
+You must wait for the controls to reset.	Треба зачекати, поки керування скинеться.
+There's a controllable device here.	Тут є пристрій, яким можна керувати.
+You might be able to control that device from here.	Можливо, звідси можна керувати тим пристроєм.
+Control.	Керувати.
+Seems to have been started.	Схоже, запустився.
+The device is now on.	Пристрій увімкнено.
+Panels have appeared across the ledge.	Через виступ з'явилися панелі.
+You decide not to control the device.	Ти вирішуєш не керувати пристроєм.
+Enter password.	Введіть пароль.
+Reset Puzzle?	Скинути головоломку?
+Puzzle reset	Головоломку скинуто
+Invalid.	Недійсно.
+[Kain Himere]	[Каїн Хімере]
+Here it is!	Ось воно!
+A few days ago, a customer from Einbroch left this on the Airship. He contacted us later to let us know that he can't come back to the Airship to get it.	Кілька днів тому клієнт з Einbroch залишив це на Повітряному кораблі. Згодом він зв'язався з нами й повідомив, що не може повернутися на Повітряний корабель забрати це.
+His name is Defru Ark. Currently, he's staying at the Einbroch Hotel. Would you be willing to deliver this for me?	Його звуть Дефру Арк. Зараз він живе в Готелі Einbroch. Чи не доставиш ти це для мене?
+It's a strange favor to ask, but I'll pay you back as soon as you return.	Дивне прохання, але я віддячу, щойно ти повернешся.
+^3355FFKain Himere has given you a small box.^000000	^3355FFКаїн Хімере дав тобі маленьку коробку.^000000
+Welcome to the Airship. If you have any questions or need any assistnace, please don't hesisitate to let me or one of the other crewman know.	Ласкаво просимо на Повітряний корабель. Якщо маєте запитання чи потребуєте допомоги, не соромтеся звернутися до мене чи до когось іще з екіпажу.
+About the Airship...	Про Повітряний корабель...
+Leave a Comment	Залишити відгук
+Is this your first time flying? Hahaha, I understand how nervous you might be since I used to feel the same way.	Ви вперше летите? Ха-ха-ха, розумію, як ви хвилюєтеся, я й сам колись так почувався.
+Our country has made rapid progress in the field of science. Scientific advances have obviously affected our way of life, sort of like how magic improved life in Rune-Migarts.	Наша країна стрімко просунулася в науці. Наукові досягнення, звісно, вплинули на наш спосіб життя, приблизно як магія поліпшила життя в Rune-Midgarts.
+In the Schwaltzwald Republic, we have many scholars who've invented a ship that can fly between towns.	У Республіці Schwartzwald багато вчених, які винайшли корабель, що літає між містами.
+It's powered through just a little piece from the Heart of Ymir. This flying ship is a source of pride and joy for our nation.	Він працює на крихітному шматочку Heart of Ymir. Цей літаючий корабель — гордість і радість нашого народу.
+Is there any other transportation?	Чи є інший транспорт?
+Weeeell, there's a train that runs between Einbech and Einbroch. But other than that, I guess you'd have to walk. Hahahaha~	Ну-у-у, між Einbech і Einbroch ходить потяг. А крім нього, мабуть, доведеться йти пішки. Ха-ха-ха~
+You wish to leave	Бажаєте залишити
+a comment about our	відгук про наше
+service? Tell me your	обслуговування? Скажіть
+message and I'll report	повідомлення, і я передам
+it to the higher ups.	його керівництву.
+To cancel, press '0'.	Щоб скасувати, натисніть «0».
+Ah, well, if you	А, що ж, якщо у вас
+have any helpful criticism about our service, feel free to leave me with your comments at any time.	є корисні зауваження щодо нашого обслуговування, залишайте мені свої відгуки будь-коли.
+I see. Well, I'll	Зрозуміло. Що ж, я
+send your message	надішлю ваше повідомлення
+to my superiors as	моєму керівництву
+soon as possible.	якнайшвидше.
+Make a remark	Залишити зауваження
+You want to hear more	Хочете почути більше
+about the Airship? Hmm, I don't know too many stories that I could tell you.	про Повітряний корабель? Гм, я знаю не так багато історій, які міг би розповісти.
+Well, it's rumored that this really huge corporation runs this Airship. Supposedly, they've got their hands in all sorts of enterprises.	Що ж, кажуть, цим Повітряним кораблем керує дуже велика корпорація. Мабуть, у неї руки в усіляких справах.
+Since the Airships are our form of national transportation, I guess that corporation makes a lot of money. Good news for them, huh?	Оскільки Повітряні кораблі — наш національний транспорт, мабуть, та корпорація заробляє купу грошей. Добре для неї, еге ж?
+You must really want to know all about the Airship, don't you? I'm sorry, but I don't know much more than what I've already told you.	Ви, мабуть, дуже хочете знати все про Повітряний корабель, так? Вибачте, але я знаю не більше, ніж уже розповів.
+I guess if you'd want to know more, you should study to become a Sage in Juno and do your own Airship research...	Мабуть, якщо хочете знати більше, вам варто вивчитися на Мудреця в Juno й самому дослідити Повітряний корабель...
+E-excuse me...	П-перепрошую...
+What the hell...?	Що за чортівня...?
+Oh, no there's no	О, ні, не треба
+need to apologize. I've kept you long enough as it is. I hope you travel safely, adventurer.	вибачатися. Я й так вас затримав. Щасливої дороги, шукачу пригод.
+I'm sorry, it's	Вибачте, це
+a long story.	довга історія.
+But... if you understand me, thanks a lot to listen my story.	Але... якщо ви мене розумієте, дуже дякую, що вислухали мою історію.
+Oh alright.	О, гаразд.
+I might as well	Можу вже й
+get this off my chest.	вилити душу.
+I guess my story begins	Мабуть, моя історія почалася,
+when I was a very young man...	коли я був зовсім молодим...
+I used to be a miner in Einbech, a small mining town beside of Einbroch. I was hot-blooded and short-tempered.	Я був шахтарем в Einbech, маленькому шахтарському містечку біля Einbroch. Я був гарячий і запальний.
+But working with my friends and staking our lives on our mining picks brought me peace of mind. It was good, hard work.	Але робота з друзями, коли ми ставили життя на свої кайла, дарувала мені душевний спокій. Це була добра, важка праця.
+The lode of Einvech is so huge, it even connects to Mount Mjolnir in Rune-Midgard. It's full of ores and that lode used to be everything to our little town...	Рудна жила Einbech така величезна, що тягнеться аж до Mount Mjolnir у Rune-Midgard. Вона повна руди, і ця жила була всім для нашого містечка...
+Then the factories started popping up. All the ores were mined were moved to those factories, and the smokestacks never stopped churning.	А потім почали з'являтися фабрики. Усю видобуту руду везли на ті фабрики, і димарі ніколи не переставали диміти.
+More miners moved to the factories and the work got a little lonelier. But I kept at it-- I loved working on the land that much.	Дедалі більше шахтарів переходило на фабрики, і робота ставала самотнішою. Але я тримався — так сильно я любив працювати на землі.
+But then, the accident happened and I couldn't use my right arm the way I used to. So I had to quit my job as a miner...	Але потім сталася аварія, і я вже не міг користуватися правою рукою, як раніше. Тож мусив покинути шахтарську роботу...
+I felt horrible when it happened. That was the worst time in my life...	Мені було жахливо, коли це сталося. Це був найгірший час у моєму житті...
+Right after I quit mining, I was deeply depressed. I couldn't think of life without mining and suffered from depression.	Щойно я покинув шахту, я глибоко занепав духом. Я не уявляв життя без шахти й страждав від депресії.
+I pretty much lost my enthusiasm for life. I started turning to drink and away from my family. It was such a stupid thing to do.	Я майже втратив смак до життя. Почав пити й віддалятися від сім'ї. Яка ж це була дурість.
+My wife was so supportive. Even though I spent my days drinking, so took on a job and tried her best to sooth my sorrow.	Моя дружина мене так підтримувала. Хоч я цілими днями пив, вона влаштувалася на роботу й щосили намагалася втамувати мій смуток.
+^666666*Sob*^000000	^666666*Схлип*^000000
+I only realized how much I made her suffer after she died.	Я зрозумів, як змусив її страждати, лише коли вона померла.
+Then it was me and just my daughter. I had to leave her behind with a neighbor while I tried to find work and inner peace.	Тоді залишилися тільки я й донька. Мені довелося залишити її в сусідів, поки я шукав роботу й душевний спокій.
+I wandered from town to town and lived a pretty wild life before I could pick myself back up again.	Я блукав від міста до міста й жив досить безладно, поки не зміг знову стати на ноги.
+Finally, I became a crewman on this Airship. It's been twenty years... I can't even remember my daughter's name.	Зрештою я став членом екіпажу цього Повітряного корабля. Минуло двадцять років... Я навіть не пам'ятаю імені своєї доньки.
+Where is she by now?	Де вона тепер?
+I went to the house where my neighbor lived, but they're not there anymore. But it's not like I deserve to see her again...	Я ходив до будинку, де жили сусіди, але їх там уже немає. Та й не заслуговую я знову її побачити...
+^666666*Sob*^000000 I've lived such a terrible life! But thank you for listening to me.	^666666*Схлип*^000000 Я прожив таке жахливе життя! Але дякую, що вислухали.
+I'm sorry that you had to hear all of that. Now tell me, where are you headed?	Вибачте, що вам довелося все це слухати. А тепер скажіть, куди ви прямуєте?
+By the way, where are you heading to?	До речі, куди ви прямуєте?
+Einbroch	Einbroch
+Juno	Juno
+I'm heading	Я прямую
+to Einbroch.	до Einbroch.
+Perfect...!	Чудово...!
+Now, let me find	Зараз знайду
+that thing. Hold on...	ту річ. Хвилинку...
+to Juno.	до Juno.
+Ah, I see...	А, зрозуміло...
+There was something	Була річ, яку
+I needed sent to Einbroch. Anyway, I hope you have a good trip. Oh, and thanks for listening.	мені треба було передати в Einbroch. Хай там як, щасливої подорожі. О, і дякую, що вислухали.
+Oh, how are you?	О, як справи?
+Right, there's a favor I have to ask of you. Where are you heading?	Точно, у мене до вас прохання. Куди ви прямуєте?
+I am heading to Juno.	Я прямую до Juno.
+I needed sent to Einbroch. If you're not going there, then don't worry about it.	мені треба було передати в Einbroch. Якщо ви туди не летите, не зважайте.
+Oh hello!	О, привіт!
+Things are a little busy right now, but did you delive-- Oh! Wait, mister!	Зараз трохи метушня, але ви достав... О! Стривайте, пане!
+^3355FFKain seems too busy to speak to you right now...^000000	^3355FFКаїн, схоже, зараз надто зайнятий, щоб із тобою говорити...^000000
+Welcome back to the Airship. So did you deliver that little box safely?	З поверненням на Повітряний корабель. То ви безпечно доставили ту маленьку коробку?
+No, unfortunately. He was away when I got there. Let me give this box back to you.	Ні, на жаль. Коли я прийшов, його не було. Повертаю вам коробку.
+What should I do now? Oh well, sorry for putting you through so much trouble.	Що ж мені тепер робити? Ну що ж, вибачте, що завдав вам стільки клопоту.
+Do you know 'Miner's Song?'	Ви знаєте «Пісню шахтаря»?
+Do you remember 'Tarsha?'	Ви пам'ятаєте «Таршу»?
+'Miner's Song...'	«Пісня шахтаря...»
+I miss that singing that at the mines. It was my very favorite when I was young.	Сумую за тим співом у шахтах. Це була моя найулюбленіша пісня замолоду.
+I think that when I used to sing it, my daughter would run to me and sing along. Yeah...	Здається, коли я її співав, донька підбігала до мене й підспівувала. Так...
+T-Tarsha?	Т-Тарша?
+Why is that name	Чому це ім'я
+so familiar...?	таке знайоме...?
+I met a little girl in Einbroch who was singing 'Miner's Song.' Apparently, her mother, Tarsha, taught it to her.	Я зустрів в Einbroch дівчинку, яка співала «Пісню шахтаря». Схоже, її навчила мама, Тарша.
+But usually only	Але зазвичай цю пісню
+miners know that	знають лише
+song. What does this	шахтарі. До чого тут
+have to do with me?	я?
+Well, Tarsha remembers her father singing her song, so it's possible that ^000066he^000000 was a miner. And since her father disappeared years ago...	Ну, Тарша пам'ятає, як батько співав їй цю пісню, тож, можливо, ^000066він^000000 був шахтарем. А оскільки її батько багато років тому зник...
+Poor girl...!	Бідолашна...!
+Her father	Батько
+just left her?	просто її покинув?
+Why, she's just like...	Та вона ж зовсім як...
+Sweet Christ...	Боже милий...
+The miner who taught Tarsha that song might have been ^0000FFme^000000.	Шахтарем, що навчив Таршу тієї пісні, міг бути ^0000FFя^000000.
+I guess we can't be too sure for now. Do you have anything that might prove you're Tarsha's father?	Мабуть, поки що не можна бути певними. У вас є щось, що доведе, що ви батько Тарші?
+Ehhmmm...	Е-е-м...
+Before I left town, I buried some of my stuff ^3131FFunderneath a tree in Einbech^000000. I can't remember where, but I did bury my wife's journal with my things.	Перш ніж покинути місто, я закопав деякі свої речі ^3131FFпід деревом в Einbech^000000. Не пам'ятаю де, але з речами я закопав щоденник дружини.
+Since she kept track of everything, I think there'd be something about our daughter in there. I'm sorry, but I can't leave the Airship.	Вона все записувала, тож, думаю, там має бути щось про нашу доньку. Вибачте, але я не можу покинути Повітряний корабель.
+Would be so kind as to help me by finding that journal and seeing if Tarsha is my daughter?	Чи не будете такі ласкаві допомогти мені знайти той щоденник і з'ясувати, чи Тарша — моя донька?
+My wife's journal is buried ^3131FFunderneath a tree in Einbech^000000. Please find it and see if Tarsha is my daughter.	Щоденник дружини закопано ^3131FFпід деревом в Einbech^000000. Будь ласка, знайдіть його й з'ясуйте, чи Тарша — моя донька.
+^3355FFYou better fulfill Kain's request to find his wife's journal in Einbech before you speak to him again.^000000	^3355FFКраще виконай прохання Каїна знайти щоденник його дружини в Einbech, перш ніж знову з ним говорити.^000000
+^3355FFYou gave Kain his wife's journal and told him that Tarsha really is is daughter, and currently has a job in Einbech.^000000	^3355FFТи віддав Каїну щоденник його дружини й сказав, що Тарша справді його донька і зараз працює в Einbech.^000000
+^3355FFKain's eyes welled with tears as he trembled with joy.^000000	^3355FFОчі Каїна наповнилися сльозами, він тремтів від радості.^000000
+She must have	Їй, мабуть,
+had a hard time...	було важко...
+But she doesn't	Але вона мене
+hate me at all.	зовсім не ненавидить.
+Rashelle?	Рашель?
+Can you see me?	Ти мене бачиш?
+Can I be this happy?	Невже я можу бути таким щасливим?
+I'm so sorry, my love...	Мені так шкода, кохана...
+Thank you for all of your help, youngster. And please take this as a token of my gratitude.	Дякую за всю твою допомогу, юначе. І, будь ласка, прийми це на знак моєї вдячності.
+I know this isn't much, but please understand that it's all I can give you. God bless you for your all your help!	Знаю, це небагато, але, будь ласка, зрозумій, це все, що я можу тобі дати. Хай Бог благословить тебе за всю твою допомогу!
+^3355FFHmmm...	^3355FFГм...
+It would be better if you approached Kain and bring the Doodled Letter that you received.^000000	Краще підійти до Каїна й принести Розмальований Лист, який ти отримав.^000000
+Oh, how are you	О, як ти
+lately, my friend?	останнім часом, друже?
+I've been doing great,	У мене все чудово,
+especially since you've	особливо відколи ти
+helped me find my daughter.	допоміг мені знайти доньку.
+Enjoy your travels~	Насолоджуйся мандрами~
+^3355FFNo one's here!^000000	^3355FFТут нікого немає!^000000
+This must be the room...	Мабуть, це та кімната...
+But where the hell is he?	Але де ж він, у біса?
+I can't just leave this stuff here if he won't come back.	Не можу ж я просто залишити тут ці речі, якщо він не повернеться.
+I guess I can	Мабуть, я можу
+just give this	просто повернути це
+back to Kain.	Каїну.
+[Elle Cherno]	[Елль Черно]
+Let's get to work	До роботи,
+fear-less comraaades~!	безстрашні товари-и-иші~!
+Do our best! Nothing	Зробимо все можливе! Ніщо
+can stop us, lads~!	нас не зупинить, хлопці~!
+What are you singing?	Що ти співаєш?
+I like this song lots!	Я дуже люблю цю пісню!
+Especially when I yell	Особливо коли кричу
+out 'comrades!'	«товариші!»
+This...?	Цю...?
+It's the Miner's Song!	Це «Пісня шахтаря»!
+Daddy doesn't like it too much, but mommy likes it a lot and she sings it too!	Татові вона не дуже подобається, а мамі дуже, і вона теж її співає!
+I think my mommy remembers something about this song. I think it's something sad.	Здається, мама щось пам'ятає про цю пісню. Здається, щось сумне.
+Jus' today she heard it and she looked like she was going to cry. ^333333*Gasp!*^000000 Do you think she's sick?!	Тільки сьогодні вона її почула й мало не заплакала. ^333333*Ах!*^000000 Думаєш, вона захворіла?!
+Oh no! Hey, you're a grownup! Can see if my mommy is sick for me? Please?	Ой ні! Слухай, ти ж дорослий! Можеш подивитися, чи моя мама не хвора? Будь ласка?
+Our house is behind the Hotel. So can see my mommy and tell me if she's not feeling good?	Наш дім за Готелем. Можеш провідати маму й сказати мені, чи їй недобре?
+Our house is	Наш дім
+right behind	прямо за
+the Hotel. Will	Готелем. Ти
+you go and see	сходиш провідати
+my mommy for me?	мою маму?
+You saw my grandpa?	Ти бачив мого дідуся?
+You're his friend,	Ти ж його друг,
+right? A-are you	так? Т-ти
+gonna see him later?	потім із ним побачишся?
+I made something for him. I don't know how to write, but I made this letter as best I can. Will you promise to give this to him for me? Please?	Я дещо для нього зробила. Я не вмію писати, але зробила цей лист, як змогла. Обіцяєш передати його від мене? Будь ласка?
+^3355FFElle put a big	^3355FFЕлль поклала тобі в
+doodled message	руку великий
+in your hand.^000000	розмальований лист.^000000
+Hey! I have something to give you, but you have too much stuff already. Will you come back later?	Гей! Я маю тобі дещо дати, але в тебе вже забагато речей. Прийдеш пізніше?
+[Theo Cherno]	[Тео Черно]
+You are very kind.	Ти дуже добрий.
+that you can find	що ти можеш знайти
+her father? Oh...!	її батька? О...!
+You're a godsend!	Тебе нам послали небеса!
+I'm so happy	Я так радий
+for my wife.	за свою дружину.
+how to thank you.	як тобі дякувати.
+Shall we talk	Поговоримо
+later? I'm pretty	пізніше? Я зараз досить
+busy trying to fix	зайнятий: намагаюся полагодити
+this thing at the moment.	цю штуку.
+[Tarsha Cherno]	[Тарша Черно]
+Although these contraptions aren't worth showing off, we've put a lot of work into inventing these machines.	Хоча цими пристроями нема чим хвалитися, ми вклали багато праці в ці машини.
+Ma'am, you have a scar on your shoulder. Is that from an accident?	Пані, у вас шрам на плечі. Це від аварії?
+Oh this...?	О, це...?
+It's from years ago.	Це давня історія.
+I guess I was quite	Мабуть, я була тією ще
+the trouble maker to	шибайголовою для
+the people who raised me.	людей, що мене виховали.
+You see, I lose my parents when I was very young. It was only later that I realized that I was raised by foster parents.	Бачите, я втратила батьків зовсім малою. Лише згодом я зрозуміла, що мене виховали прийомні батьки.
+My foster-mother told me that my real mother died long ago, but no one's sure if my real father is still alive.	Прийомна мати казала, що моя справжня мати давно померла, але ніхто не знає, чи живий мій справжній батько.
+I tried my best to make my foster-mother happy, but sadly, I was too hot headed and rebellious.	Я щосили намагалася робити прийомну матір щасливою, але, на жаль, була надто запальною й непокірною.
+In the end, I left home and studied mechanics. That's how I met my husband. Meeting him is the greating thing that's ever happened to me!	Зрештою я пішла з дому й вивчала механіку. Так я й зустріла чоловіка. Зустріч із ним — найкраще, що зі мною траплялося!
+By the way,	До речі,
+I heard your	я чув, як ваша
+daughter singing	донька співала
+some sort of Miner's Song.	якусь «Пісню шахтаря».
+why that she likes	чому їй подобається
+such a robust song	така груба чоловіча
+for men! Haha, this	пісня! Ха-ха, це
+is all your fault, Tarsha.	все твоя провина, Тарша.
+Hoho.	Хо-хо.
+I was too young to remember it clearly, but I'm sure my real father loved that song.	Я була надто мала, щоб добре це пам'ятати, але певна, що мій справжній батько любив ту пісню.
+I barely recall that he used to sing it while cleaning our old house. Yes, I don't remember what he looked like, but he must have been a miner.	Ледь пригадую, що він співав її, прибираючи наш старий дім. Так, я не пам'ятаю, який він був на вигляд, але, мабуть, він був шахтарем.
+A miner...?	Шахтарем...?
+(Wait, that crewman, Kain Himere! He's a miner who lost his daughter!)	(Стривай, той член екіпажу, Каїн Хімере! Він шахтар, що втратив доньку!)
+Tarsha...	Тарше...
+Your father	Ваш батько,
+may still be	можливо, ще
+alive!	живий!
+I've got to go check something now, but hopefully I'll be back soon with good news!	Мені треба дещо перевірити, але, сподіваюся, я скоро повернуся з добрими новинами!
+I know someone who might be your father! Just wait for me, hopefully I'll bering good news soon!	Я знаю когось, хто може бути вашим батьком! Просто зачекайте, сподіваюся, скоро принесу добрі новини!
+good news...?	добрі новини...?
+Yes, speaking of which, allow me to... Check something.	Так, до речі, дозвольте мені... Дещо перевірити.
+Check her neck.	Оглянути її шию.
+Check her hands.	Оглянути її руки.
+Check her legs.	Оглянути її ноги.
+Check her forehead.	Оглянути її чоло.
+Nothing's there!^000000	Там нічого немає!^000000
+H-how rude!	Я-як нечемно!
+Touching another	Чіпати чужу
+man's wife...?!	дружину...?!
+a burn mark on	слід опіку на
+her hand.^000000	її руці.^000000
+That's it! Tarsha, your father's name is Kain. He's working for the Airship as a crewman.	Ось воно! Тарше, вашого батька звуть Каїн. Він працює на Повітряному кораблі членом екіпажу.
+He misses you	Він дуже за вами
+a lot and hopes	сумує й сподівається,
+that you can forgive	що ви колись
+him... Someday.	пробачите його...
+My father's alive!	Мій батько живий!
+Oh thank god! Thank	О, слава богу! Щиро
+you so much!	вам дякую!
+That means, my	Отже, моє
+real name would be	справжнє ім'я —
+^3131FFTarsha Himere^000000.	^3131FFТарша Хімере^000000.
+Oh, you're a godsend! I'll never forgot what you've done for me! I must repay you, but all I know is mechanical engineering!	О, вас послали небеса! Я ніколи не забуду, що ви для мене зробили! Мушу вам віддячити, але я знаюся лише на механіці!
+Oh, if you have ^3131FFany broken equipment^000000, I can fix it with this ^FF0000<Expert Repairman>^000000. It's one of our best inventions!	О, якщо у вас є ^3131FFзламане спорядження^000000, я можу полагодити його цим ^FF0000<Майстром-ремонтником>^000000. Це один із наших найкращих винаходів!
+Oh, I must go see my real father soon! I've missed him for years! Thank you for all your help!	О, мені треба скоріше побачити справжнього батька! Я сумувала за ним стільки років! Дякую вам за всю допомогу!
+Elle wants to see you again. Would you be so kind as to see her before you go?	Елль хоче вас знову побачити. Чи не будете ласкаві зайти до неї, перш ніж піти?
+I've been feeling	Я почуваюся
+great after all you've	чудово після всього, що ви
+done for us. Once again,	для нас зробили. Ще раз
+I'd like to thank you,	хочу вам подякувати,
+we're pretty busy.	ми досить зайняті.
+Please excuse us~	Будь ласка, вибачте нас~
+^33355F*Bang*^000000	^33355F*Бах*^000000
+^33355F*Crash!*^000000	^33355F*Тррах!*^000000
+I think there's	Думаю, тут
+a critical structural	серйозна конструктивна
+problem with the joint.	проблема зі з'єднанням.
+I think they're	Думаю, вони
+not connected right...	неправильно з'єднані...
+Well, let's call	Що ж, на сьогодні
+it a day and finish	досить, закінчимо
+this tomorrow.	це завтра.
+Elle is playing outside.	Елль грається надворі.
+Oh, I didn't know we had	О, я не знав, що в нас
+a guest? Hello, how are you?	гість? Привіт, як справи?
+Your daughter asked me to visit you.	Ваша донька попросила мене вас провідати.
+As you see, my wife and I are pretty	Як бачите, ми з дружиною досить
+busy to study a research.	зайняті дослідженнями.
+If you do not have any urgent business,	Якщо у вас немає нагальних справ,
+will you please leave us alone?	будь ласка, залиште нас?
+What did she say?	Що вона сказала?
+Well, uh...	Ну, е-е...
+She wanted to me	Вона хотіла, щоб я
+to check if her mom	перевірив, чи її мама
+was sick or sad	не хвора чи не сумна
+...Or something?	...Абощо?
+Oh my god...!	Боже мій...!
+What is she	Що в неї
+thinking...?	на думці...?
+wait, darling.	стривай, любий.
+I agree that sometimes you look sad and lonely, gazing out that window with those wistful eyes.	Згоден, іноді ти здаєшся сумною й самотньою, коли дивишся у вікно тим тужливим поглядом.
+Oh, I must be making my family very anxious. But don't you worry, love. I'm very happy with you and Elle.	Ох, мабуть, я дуже турбую свою сім'ю. Але не хвилюйся, любий. Я дуже щаслива з тобою й Елль.
+Kind adventurer,	Добрий шукачу пригод,
+May I ask your name?	Можна дізнатися ваше ім'я?
+I am called,	Мене звуть
+I appreciate your concerns~ Would you please stay for a cup of tea?	Дякую за вашу турботу~ Чи не залишитеся на чашку чаю?
+My husband and I have been studying mechanical engineering. You see, there are many Einbech miners risking their lives everyday.	Ми з чоловіком вивчаємо механіку. Розумієте, багато шахтарів Einbech щодня ризикують життям.
+If we could create a machine that could reduce the risk of mining ores, we could really help them. But we're pretty far from reaching that goal.	Якби ми створили машину, що зменшує ризик під час видобутку руди, ми б дуже їм допомогли. Але до цієї мети нам ще далеко.
+So that's why	Ось чому
+there's so many	у вашому домі
+interesting things	стільки цікавих
+in your house...	речей...
+^3355FFYou begin to	^3355FFТи починаєш
+take a look around	роздивлятися
+the Cherno household.^000000	дім Черно.^000000
+^3355FFIt's...	^3355FFЦе...
+It's a really	Це справді
+strange looking	дивна на вигляд
+machine. Does it	машина. Вона
+even do anything?^000000	взагалі щось робить?^000000
+^3355FFIt's a mirror.	^3355FFЦе дзеркало.
+So, of course the	Тож, звісно, першим
+first thing you'll	ти бачиш
+see is yourself.	себе.
+I didn't know	Не знав, що
+I was so good looking!	я такий гарний!
+^3355FFAfter enjoying that little epiphany, you see a reflection of Tarsha's neck as you set the mirror back down.^000000	^3355FFНатішившись цим маленьким прозрінням, ти ставиш дзеркало на місце й бачиш у ньому відображення шиї Тарші.^000000
+^3355FFAs you take a closer look, you find that there's a strange mark around her neck...^000000	^3355FFПридивившись, ти помічаєш на її шиї дивну позначку...^000000
+^3355FFYou crouch down	^3355FFТи присідаєш
+under the tree and	під деревом і
+begin digging into	починаєш копати
+the ground.^000000	землю.^000000
+^3355ffUnfortunately,	^3355ffНа жаль,
+you weren't able	тобі не вдалося
+to find anything.^000000	нічого знайти.^000000
+^3355ffYou have found a ^3131FFJournal^3355ff among some other articles buried for safekeeping.^000000	^3355ffСеред інших речей, закопаних на зберігання, ти знайшов ^3131FFЩоденник^3355ff.^000000
+^3355FFYou open	^3355FFТи відкриваєш
+the journal	щоденник
+and begin to read...^000000	і починаєш читати...^000000
+<Date : OX OX>	<Дата : OX OX>
+^333333I'm sooo happy	^333333Я та-а-ак щаслива
+to be with Kain.	бути з Каїном.
+He's such an honest,	Він такий чесний,
+sincere man, even if	щирий чоловік, хоч
+he is quiet sometimes.	іноді й мовчазний.
+^333333Although he's a good husband, I'm not so good at being a housewife. But I'll do my best.^000000	^333333Хоч він добрий чоловік, господиня з мене не дуже. Але я старатимуся.^000000
+^333333I fell asleep while fixing dinner and burned all food. Awww, why am I so careless? But Kain ate every bite, even if he had to pretend that he liked it.^000000	^333333Я заснула, готуючи вечерю, і спалила всю їжу. Ох, чому я така неуважна? Але Каїн з'їв усе до крихти, хоч і мусив удавати, що йому смакує.^000000
+^333333Kain and I will be having a child soon! I'm so happy, but I'm also a little worried sometimes. Kain is all smiles though and he gives me relief.^000000	^333333У нас із Каїном скоро буде дитина! Я така щаслива, але іноді трохи хвилююся. Та Каїн увесь сяє, і мені від цього легше.^000000
+^333333More people have been leaving the mines to work for the new factory. It seems Kain's pride has been really wounded lately. How can I help him...?^000000	^333333Дедалі більше людей іде з шахт працювати на нову фабрику. Схоже, гордість Каїна останнім часом дуже зачеплена. Як мені йому допомогти...?^000000
+^333333Kain and I are now the proud parents of a beautiful baby girl. We named her ^3131FFTarsha^000000 and she has her father's eyes. I'm going to be the best mother I can for her.^000000	^333333Ми з Каїном тепер щасливі батьки чудової донечки. Ми назвали її ^3131FFТарша^000000, і в неї батькові очі. Я буду для неї найкращою мамою, якою зможу.^000000
+^333333Tarsha called me 'mom' for the first time! It's a miracle! I want nothing else in the world but for her to be happy and healthy.^000000	^333333Тарша вперше назвала мене «мамою»! Це диво! Я нічого в світі не хочу, крім того, щоб вона була щаслива й здорова.^000000
+^333333Kain got into an accident. While the miners were digging ores, toxic gas was released. It wasn't lethal, but Kain's arm has been partly paralyzed and the doctor says it might affect his memories later.^000000	^333333Каїн потрапив в аварію. Коли шахтарі видобували руду, вивільнився отруйний газ. Він не був смертельним, але руку Каїна частково паралізувало, і лікар каже, що згодом це може вплинути на його пам'ять.^000000
+^333333He's so depressed. I tried to make him feel better by making his favorite soup. He smiled and thanked me, but I could tell he was feeling more desperate.^000000	^333333Він такий пригнічений. Я намагалася підбадьорити його, зваривши його улюблений суп. Він усміхнувся й подякував, але я бачила, що він дедалі більше впадає у відчай.^000000
+^333333I hope he feels better soon. His despair is as great as his passion for his job.^000000	^333333Сподіваюся, йому скоро полегшає. Його відчай такий же великий, як і його пристрасть до роботи.^000000
+^333333Lately, Kain has been drunk too often and he always screams and yells when he comes home. There's too much anger in him!^000000	^333333Останнім часом Каїн надто часто п'яний і завжди кричить і лається, коли приходить додому. У ньому стільки гніву!^000000
+^333333He's not the same anymore. What ever happened to the kind man that I married?^000000	^333333Він уже не той. Що сталося з тим добрим чоловіком, за якого я вийшла заміж?^000000
+^333333Tarsha got her hand scalded from boiling water while playing in the kitchen. Although she was treated, there'll always be a ^3131FFburn mark^333333 on her hand.^000000	^333333Тарша, граючись на кухні, ошпарила руку окропом. Хоча її полікували, на руці назавжди залишиться ^3131FFслід опіку^333333.^000000
+^333333After we got home, Tarsha laughed and played with her doll as if nothing happened. But I couldn't stop crying for some reason.^000000	^333333Коли ми повернулися додому, Тарша сміялася й гралася з лялькою, наче нічого не сталося. А я чомусь не могла перестати плакати.^000000
+^333333Kain comes home less nowadays. I've had to start working in the store after we spent all of Kain's savings.^000000	^333333Каїн тепер рідше приходить додому. Мені довелося піти працювати в крамницю, коли ми витратили всі заощадження Каїна.^000000
+^333333It's tough working and taking care of the family at the same time, but Tarsha's beautiful smile makes everything worth it. Still, I can't help but worry about Kain...^000000	^333333Важко водночас працювати й дбати про сім'ю, але чудова усмішка Тарші того варта. І все ж я не можу не хвилюватися за Каїна...^000000
+^333333Everyday, I get weaker and weaker. I wanted to finally tell Kain today, but he was definitely not in the mood to talk.^000000	^333333З кожним днем я слабшаю. Сьогодні я хотіла нарешті сказати Каїну, але він явно не був налаштований говорити.^000000
+^333333Lately Tarsha cries a lot. My poor baby loves her father so much, but he's always so cold. Sometimes I see him smile at Tarsha.^000000	^333333Останнім часом Тарша багато плаче. Моя бідна дитина так любить батька, а він завжди такий холодний. Іноді я бачу, як він усміхається Тарші.^000000
+^333333But those moments grow fewer the more he drinks. When will he finally overcome his pain?^000000	^333333Але таких миттєвостей тим менше, чим більше він п'є. Коли ж він нарешті подолає свій біль?^000000
+^3355FFThat was the last page of the journal. You picked it up so that you can bring it over to ^3131FFTarsha.^000000	^3355FFЦе була остання сторінка щоденника. Ти забрав його, щоб віднести ^3131FFТарші.^000000
+This is the	Це і є
+^FF0000Expert Repairman^000000?!	^FF0000Майстер-ремонтник^000000?!
+It looks like it	Схоже, його самого
+needs repairs itself...	треба ремонтувати...
+[Expert Repairman]	[Майстер-ремонтник]
+*Beep-*	*Пі-*
+Please check	Будь ласка, перевірте
+your items again.	свої речі ще раз.
+Continue?	Продовжити?
+Task is	Завдання
+complete.	виконано.
+You decided to quit it.	Ти вирішив припинити.
+^3355FFIt's some sort of strange machine. What ever could it do?^000000	^3355FFЦе якась дивна машина. Що ж вона може робити?^000000
+[Tarlock]	[Тарлок]
+I am Tarlock,	Я Тарлок,
+captain of this	капітан цього
+Airship. Go and	Повітряного корабля. Іди
+fight with the	бийся з
+Gremlins!	Gremlin!
+Airship. Did you	Повітряного корабля. У тебе
+have a question?	було запитання?
+Hm? Oh, that	Гм? О, це
+We reindeer are a proud	Ми, північні олені, — горда
+race who like to travel the	раса, що любить мандрувати
+world. But that should be	світом. Але це має бути
+obvious if you think of the	очевидно, якщо згадати
+reindeer working for Claus.	оленів, що працюють на Клауса.
+Well, reindeer or	Що ж, олень чи
+not, I've earned the	ні, я заслужив
+captaincy of this ship	посаду капітана цього корабля
+and the loyalty of my crew.	й відданість свого екіпажу.
+We'll do everything we can to	Ми зробимо все можливе,
+make sure your flight is safe.	щоб ваш політ був безпечним.
+Didn't you ask me that	Хіба ти мене про це вже
+before? Well, in any case	не питав? Що ж, хай там як,
+I apologize, but I'm still not	вибач, але мені досі не
+allowed to tell you that secret.	дозволено розкривати цю таємницю.
+before? Are you just curious	раніше? Тобі просто цікаво,
+or did you really want to know?	чи ти справді хочеш знати?
+No, not really...	Ні, не дуже...
+Yes, I really want to know!	Так, я справді хочу знати!
+Maybe someday you'll	Може, колись ти
+figure out how this Airship	сам з'ясуєш, як цей Повітряний
+is able to stay aloft and	корабль тримається в повітрі
+fly through the skies.	й летить небом.
+In all honestly, the	Чесно кажучи,
+secret to this Airship's	таємницю польоту цього
+flight is something that	Повітряного корабля дозволено
+only captains are authorized	знати лише капітанам. Тож
+to know. So I shouldn't really	мені не слід тобі нічого
+tell you anything about it.	про це розповідати.
+But I've never been able	Але я ніколи не міг
+to trust upper management	довіряти вищому керівництву,
+so I don't have any loyalty to	тож не почуваюся йому
+them. I wouldn't mind telling	відданим. Я не проти розкрити
+you that classified info if you	тобі ці секретні відомості, якщо ти
+do a little favor for me first.	спершу зробиш мені невелику послугу.
+Alright. But don't	Гаразд. Але не
+worry, I'm not going	хвилюйся, я не
+to ask you to do anything	проситиму нічого,
+that you can't handle. Come	що тобі не під силу. Повертайся,
+back after you decide, alright?	коли вирішиш, гаразд?
+Ha-hah! I like you	Ха-ха! Ти мені вже
+already! Alright, here's	подобаєшся! Гаразд, ось
+the deal. I have a younger	справа. У мене є молодший
+brother who I rarely see since	брат, якого я рідко бачу, бо
+he's also an Airship Captain	він теж капітан Повітряного корабля,
+that's always traveling.	що весь час у мандрах.
+Would you bring this	Чи не віднесеш цього
+letter to my brother,	листа моєму братові,
+Ferlock? Also, please	Ферлоку? І, будь ласка,
+make sure that you come	неодмінно повернися
+back with his reply, alright?	з його відповіддю, гаразд?
+Thank you, adventurer.	Дякую, шукачу пригод.
+Oh, and once you meet	О, і коли зустрінеш
+my brother, please help	мого брата, будь ласка, допоможи
+him out. He'll explain it	йому. Він усе пояснить,
+once you see him.	коли ти його побачиш.
+^3131FFYou have received	^3131FFТи отримав
+Captain Tarlock's letter	лист капітана Тарлока
+to deliver to his younger	для його молодшого
+brother, Captain Ferlock.	брата, капітана Ферлока.
+And he answer you? Really?!	І він тобі відповів? Справді?!
+In fact, I wasn't	Чесно кажучи, я на це
+expecting that too much...	не надто й розраховував...
+Please wait a little,	Зачекай трохи,
+I'll read his letter.	я прочитаю його листа.
+Um... Ha ha ha~!	Гм... Ха-ха-ха~!
+This guy, he is a real lover!	Цей хлопець — справжній романтик!
+But his true inner man	Але його справжню натуру
+is limited by his duty.	обмежує обов'язок.
+Hoh hoh hoh.	Хо-хо-хо.
+^3131ffHe continue reading	^3131ffВін продовжує читати
+the letter.^000000	лист.^000000
+Yes, I finished.	Так, я дочитав.
+Even if I understand him	Хоч я його й розумію,
+I've a totally different	у мене зовсім інший
+point of view. But both	погляд. Але ми обидва
+of us are fearless.	безстрашні.
+Oh, I almost forgot,	О, ледь не забув,
+I'll teach you what you	я розповім тобі те, що ти
+wanted to know.	хотів знати.
+The Airship's secret to float is...	Таємниця того, як Повітряний корабель тримається в повітрі...
+The large boiler is setted on fire,	У великому котлі розпалюють вогонь,
+That moves the pistons, gears	і пара, що утворюється,
+and turbines with the steam	коли вода проходить котлом,
+that is generated when the water	рухає поршні, шестерні
+passes within the boiler.	й турбіни.
+That turns the propeller.	Вони обертають пропелер.
+That's all. Did you understand?	От і все. Зрозумів?
+Um? Only that? There's no more?	Гм? Тільки це? Більше нічого?
+I explained it roughtly to	Я пояснив це спрощено,
+make it easier to understand	щоб тобі було легше
+by you. Still, you aren't	зрозуміти. І все одно ти
+pleased? I said it in plain	не задоволений? Я сказав це простою
+english that everyone could	мовою, яку будь-хто
+understand.	зрозуміє.
+Obviously, only with a steam	Звісно, лише за допомогою пари
+is impossible to make this fly.	неможливо змусити його летіти.
+Therefore, it uses an amplifier	Тому використовують підсилювач
+called ^ff0000Rune Mechanism^000000.	під назвою ^ff0000Рунний Механізм^000000.
+Uh? What's a Rune Mechanism?	Е? Що таке Рунний Механізм?
+It's a device that uses a	Це пристрій, що використовує
+magic stone as power source.	магічний камінь як джерело енергії.
+However, I don't know how	Проте я не знаю, як
+this work...	він працює...
+I forgot the details probably	Подробиці я забув, мабуть,
+because I didn't paid much attention.	бо не надто уважно слухав.
+The only I remember is	Пам'ятаю лише,
+that the energy is amplified	що енергія підсилюється,
+while it passes through the	проходячи крізь
+Rune that is attached to a	Руну, прикріплену до
+steam engine.	парової машини.
+In fact, all this airship	Насправді весь цей повітряний корабель
+floats thanks to the power	тримається в повітрі завдяки силі
+given by the stone, no	цього каменю, без
+exaggeration.	перебільшення.
+It has really a strong power.	Він має справді велику силу.
+Did you understand?	Зрозумів?
+I'll rest a little.	Я трохи відпочину.
+I'm tired for reading	Я втомився читати
+and writing those long	й писати ці довгі
+letters.	листи.
+Didn't I teach you before?	Хіба я тобі вже не розповідав?
+I won't explain such a long	Я не пояснюватиму таку довгу
+tale again!	історію знову!
+Hahahah! Don't worry, I'll	Ха-ха-ха! Не хвилюйся, я
+tell you know this Airship	розповім тобі, як літає цей Повітряний
+flies once you deliver that	корабель, щойно ти віднесеш
+letter to my brother, Ferlock,	листа моєму братові, Ферлоку,
+and bring back his reply.	і принесеш його відповідь.
+Hahaha! How this	Ха-ха-ха! Як цей
+Airship flies? Yes, it's	Повітряний корабель літає? Так, це
+quite wonderful, isn't it?	досить дивовижно, правда?
+Although that's a secret,	Хоча це таємниця,
+let me assure you that it's	запевняю тебе, що тут
+nothing weird or dangerous.	немає нічого дивного чи небезпечного.
+Thanks for flying	Дякуємо, що летите
+with us, and I hope	з нами, і сподіваюся,
+you enjoy your travels.	вам сподобається подорож.
+[Ferlock]	[Ферлок]
+Welcome to the airship. I am Ferlock, captain of this airship. What do you want from me? 	Ласкаво просимо на повітряний корабель. Я Ферлок, капітан цього повітряного корабля. Чого ви від мене хочете?
+Ask him about Thierry	Спитати його про Тьєррі
+Hmm, this is the first time I hear of this name. I'm sure he's not the employee of this place.	Гм, уперше чую це ім'я. Певен, він не працює тут.
+Request for the passenger list. 	Попросити список пасажирів.
+The passenger list is not opened to public unfortunately. Sorry I couldn't help you. 	На жаль, список пасажирів не розголошують. Вибачте, що не можу допомогти.
+Follow Kaci's request and tell him the story.	Виконати прохання Кейсі й розповісти йому історію.
+^3355FFWhen you tell him why you need to find Thierry, the captain listens to you quietly and nods his head.^000000	^3355FFКоли ти пояснюєш, навіщо тобі знайти Тьєррі, капітан мовчки слухає й киває.^000000
+Hmm... I understand what you mean. However, the rules says that the passenger list cannot be showed to public.	Гм... Я розумію, про що ви. Проте за правилами список пасажирів не можна показувати стороннім.
+......However, rules can be broken which brings greater value than its existence. Ok, I will help you. Please wait for a while.	......Проте правила можна порушити, якщо це дає більше користі, ніж їх дотримання. Гаразд, я допоможу. Будь ласка, зачекайте трохи.
+^3355FFThe captain takes out a book and writes the name of 'Thierry' on the first page where nothing is written. The entry slowly disappears and the pages of the book start to flip magically^000000	^3355FFКапітан дістає книгу й пише ім'я «Тьєррі» на першій, порожній сторінці. Запис повільно зникає, і сторінки книги починають чарівним чином гортатися^000000
+^3355FFThe book continues to flip and finally stops at one page. You see the record of Thierry boarding the airship on that page^000000	^3355FFКнига гортається далі й нарешті зупиняється на одній сторінці. На ній ти бачиш запис про те, як Тьєррі сів на повітряний корабель^000000
+Haha, does it frighten you? This is a magically enchanted book. Once you've written the name in it, you will be able to find the answer you want in an instant.	Ха-ха, налякало? Це зачарована книга. Щойно напишете в ній ім'я, миттю знайдете потрібну відповідь.
+It must have surprised you to find that the people of Schwaltzvalt make use of magical items too.	Вас, мабуть, здивувало, що люди Schwartzvald теж користуються магічними речами.
+This is something I acquired from an old friend.... Hmm, but that has nothing to do with this.	Я дістав її від старого друга.... Гм, але це тут ні до чого.
+Thierry... Let's see. He boarded the airship a month ago and headed for Hugel. Looks like he took the ship to Hugel the first day this flight was implemented.	Тьєррі... Погляньмо. Він сів на повітряний корабель місяць тому й полетів до Hugel. Схоже, він полетів до Hugel у перший же день, коли відкрили цей рейс.
+....Oh, didn't you say that this friend of yours is involved with a research job? I remember now. It's that young man.	....О, ви ж казали, що цей ваш друг займається дослідженнями? Тепер пригадую. Це той юнак.
+The flight to Hugel which had just been added to the schedule faced a great danger the first day since the airship had not prepared any counter-measures for sudden attacks by the dragons.	Рейс до Hugel, щойно доданий до розкладу, у перший же день опинився у великій небезпеці, бо повітряний корабель не підготувався до раптових нападів драконів.
+To think about it, I have to admit that I made a mistake by not taking the fact that the dragons make approaching Hugel dangerous into consideration.	Якщо подумати, мушу визнати, що помилився, не врахувавши, що через драконів наближатися до Hugel небезпечно.
+Anyway, the ship was in critical condition due to an unexpected mechanical failure. Fortunately, a young skillful man managed to solve the problem. Now I remember his name; Thierry.	Хай там як, через несподівану механічну поломку корабель опинився в критичному стані. На щастя, вправний юнак зумів розв'язати проблему. Тепер пригадую його ім'я: Тьєррі.
+Now I can tell why he was so quiet and had such a sad face. You know where he was heading now. So, please bring the news to his fiance.	Тепер зрозуміло, чому він був такий мовчазний і сумний. Ви знаєте, куди він тепер прямував. Тож, будь ласка, передайте цю новину його нареченій.
+And if you ever meet him, please send him my gratitude and regards.	А якщо колись його зустрінете, будь ласка, передайте йому мою вдячність і вітання.
+You better get going and send the news to the fiance.	Краще поспішіть і передайте новину нареченій.
+Ah, thank you for coming.	А, дякую, що прийшли.
+Now, I wanted to ask you	Отже, я хотів спитати,
+why you were investigating	чому ви досліджували
+Ymir's Heart Piece. Are you	Ymir's Heart Piece. Вам
+merely curious, or did you	просто цікаво, чи у вас
+have some special reason?	є особлива причина?
+Just curious...	Просто цікаво...
+Well, there's someone I need to help...	Ну, мені треба дечому допомогти...
+I don't know if satisfying	Не знаю, чи варте задоволення
+your curiosity is worth the	вашої цікавості тих
+risks that you have already	ризиків, на які ви вже
+taken. You should be more 	пішли. Надалі будьте
+careful in the future...	обережніші...
+Well, I shouldn't be	Що ж, мені не слід
+trusting you this much,	так вам довіряти,
+but since you've helped	але оскільки ви допомогли
+me and my brother, I feel	мені й братові, я відчуваю,
+that you must be one of those altruistic adventurers. Very well.	що ви з тих безкорисливих шукачів пригод. Дуже добре.
+If you promise that you'll	Якщо пообіцяєте, що
+never tell what I reveal to	нікому не розкажете те, що я вам
+you, then I suppose I can	відкрию, тоді, гадаю, я можу
+tell you know about the Rune	розповісти вам про Рунний
+Stone and Ymir's Heart Piece.	Камінь і Ymir's Heart Piece.
+I promise...	Обіцяю...
+Alright, then. I expect you	Гаразд. Сподіваюся, ви
+to keep your word. Now, you	дотримаєте слова. Отже, ви
+already know that the Airships	вже знаєте, що Повітряні кораблі
+are powered by Rune Stones, imitations of Ymir's Heart pieces.	працюють на Рунних Каменях — імітаціях Ymir's Heart Piece.
+Although Rune Stones are	Хоча Рунні Камені
+inferior to true Ymir Heart	поступаються справжнім
+pieces, we can make as many	Ymir's Heart Piece, ми можемо робити
+as want. As for true Ymir Heart	їх скільки завгодно. А справжні
+Pieces, they're difficult to find or effectively reproduce.	Ymir's Heart Piece важко знайти чи успішно відтворити.
+You may have already	Ви, мабуть, уже
+figured this out, but all	здогадалися, але всі
+Rune Stones are produced	Рунні Камені виготовляють
+in the Einbroch Laboratory	у Лабораторії Einbroch
+for use in the Airships. So	для Повітряних кораблів. Тож
+you see what's going on?	бачите, що відбувається?
+Wait, what's the Varmunt Project?	Стривайте, що таке Проєкт Вармунта?
+The Varmunt Project is	Проєкт Вармунта — це
+a continuation of one of	продовження одного з
+the projects started by the	проєктів, розпочатих
+great Sage, Varmunt. Even as	великим Мудрецем Вармунтом. Ще
+a child, he was renown as an	дитиною він славився як
+incredible genius, a prodigy.	неймовірний геній, вундеркінд.
+However, no matter how	Проте хоч яких
+much academic success he	академічних успіхів він
+enjoyed--he even became a	досягав — він навіть став
+tenured professor at Juno	штатним професором Університету
+University--Varmunt was never able to finance his own research.	Juno, — Вармунт так і не зміг фінансувати власні дослідження.
+Eventually, he accepted an	Зрештою він прийняв
+offer from Rekenber Co. to	пропозицію Rekenber Co.
+develop an energy source in	розробити джерело енергії
+exchange for funding. The	в обмін на фінансування.
+result of his work for them is the invention of the Rune Stone.	Результатом його роботи для них став винахід Рунного Каменя.
+However, the public isn't	Проте громадськість не
+supposed to know that Varmunt	має знати, що Рунні Камені
+invented the Rune Stones. Now,	винайшов Вармунт. А
+Varmunt disappeared before he	Вармунт зник, перш ніж
+could perfect the Rune Stone	встиг удосконалити процес
+creation process.	створення Рунного Каменя.
+Therefore, the Rune Stones	Тому Рунні Камені,
+we have now are unstable and	що є в нас зараз, нестабільні
+become useless after a while.	й з часом стають непридатними.
+The Varmunt Project aims to	Мета Проєкту Вармунта —
+correct these flaws and perfect	виправити ці вади й довести до
+the Ymir Heart replication...	досконалості відтворення Ymir's Heart...
+Er, anyway, that's why	Е, хай там як, саме тому
+I was at the Einbroch	я сьогодні був у Лабораторії
+Laboratory today. My Rune	Einbroch. Мій Рунний
+Stone was close to empty,	Камінь майже спорожнів,
+so I went there to pick up	тож я поїхав туди забрати
+a fully charged one.	повністю заряджений.
+a moment to catch	хвилинку перевести
+my breath before	дух, перш ніж
+I continue? Yes,	продовжу? Так,
+there's a little more...	є ще дещо...
+you must be wondering	вам, мабуть, цікаво,
+why I'm telling you all	чому я все це вам
+this. I believe that some	розповідаю. Я вважаю, що хтось
+party wishes to steal the	хоче вкрасти
+Rune Stones from the Airships.	Рунні Камені з Повітряних кораблів.
+Have you noticed the	Ви помітили
+Gremlins and Beholders	Gremlin і Beholder,
+that attack my brother's	що нападають на корабель
+ship? Believe it or not,	мого брата? Хочете вірте, хочете ні,
+Gremlins are usually just	але зазвичай Gremlin — просто
+harmless and mischievous.	нешкідливі пустуни.
+Gremlin wings also aren't	До того ж крила Gremlin
+naturally powerful enough to	від природи недостатньо сильні,
+enable them to fly. However,	щоб вони могли літати. Проте
+if someone implants Wills of	якщо хтось вживить у них Will
+the Darkness into them, their	of the Darkness, їхня
+powers increase exponentially.	сила зростає в рази.
+Although Gremlins tend	Хоча Gremlin зазвичай
+not to attack humans unless	не нападають на людей без
+provoked, and that they tend	причини й навіть
+to shy away from people, they	уникають їх, ними
+are being controlled to steal	керують, щоб красти
+our Airships' Rune Stones.	Рунні Камені наших Повітряних кораблів.
+Whoever is controlling the	Той, хто керує
+Gremlins also sends those	Gremlin, також посилає
+Beholder monsters in order	монстрів Beholder, щоб
+to monitor their progress	стежити за їхніми успіхами
+and observe our resistance.	й спостерігати за нашим опором.
+My brother and I have been	Ми з братом
+investigating this matter, but	розслідуємо цю справу, але
+so far, we haven't learned very	поки що дізналися не так
+much. Now, my Airship only	багато. Мій Повітряний корабель
+provides domestic flights	виконує лише внутрішні рейси
+and hasn't been attacked.	й на нього не нападали.
+Now, my brother's Airship	А Повітряний корабель брата
+specializes in international	спеціалізується на міжнародних
+flights and suffers from the	рейсах і потерпає від
+Gremlin invasions, so we are	навал Gremlin, тож ми
+guessing the attackers are from outside the Schwaltzvalt Republic.	припускаємо, що нападники не з Республіки Schwartzvald.
+In any case, that is all	Хай там як, це все,
+I really know. Please keep	що я справді знаю. Будь ласка,
+this information to yourself	тримайте ці відомості при собі
+and let me know if you learn anything new about this situation.	й повідомте мені, якщо дізнаєтеся щось нове про цю ситуацію.
+If I manage to uncover	Якщо мені вдасться розкрити
+anything about the ones	щось про тих,
+that are using the Wills	хто за допомогою Will
+of Darkness to control the	of Darkness керує
+Gremlins and steal our Rune	Gremlin і краде наші Рунні
+Stones, I'll let you know.	Камені, я вам повідомлю.
+Who is sending these	Хто посилає цих
+monsters to invade our	монстрів нападати на наші
+Airships, and for what	Повітряні кораблі, і навіщо
+purpose do they want the	їм Рунні
+Rune Stones? Hmm. Well, this	Камені? Гм. Що ж, на цьому
+is goodbye for now, adventurer.	поки що прощавайте, шукачу пригод.
+I'll be quite busy with my	Я буду досить зайнятий
+captaining duties and my	капітанськими обов'язками й
+private investigation of the	власним розслідуванням
+attempted Rune Stone robberies.	спроб викрадення Рунних Каменів.
+Hopefully, we'll be able to meet again later. For now, take care.	Сподіваюся, ми ще зустрінемося. А поки бережіть себе.
+Hey there, welcome	Привіт, ласкаво
+aboard the Airship. I'm	просимо на Повітряний корабель. Я
+Ferlock, your captain	Ферлок, ваш капітан
+on this flight. How can	у цьому рейсі. Чим я
+I be of service to you?	можу вам служити?
+give you that kind of	дати вам такі
+classified information.	секретні відомості.
+It's too important to the	Розумієте, вони надто важливі для
+security and safety of	безпеки й захисту
+this Airship, you see.	цього Повітряного корабля.
+^3131FFYou give Captain Ferlock	^3131FFТи віддаєш капітану Ферлоку
+the letter that his brother	лист, який написав йому
+Tarlock has written for him.^000000	його брат Тарлок.^000000
+Oh, this is from my	О, це від мого
+brother? Hey, thanks so	брата? Гей, щиро дякую,
+much for bringing this to	що приніс його мені
+me for him. Ah, give me	від нього. А, дай мені
+a minute to read all of	хвилинку все це прочитати,
+this, would you now?	гаразд?
+So that's what he's been	То ось чим він
+up to. Huh. Hahaha! Oh, that's	займається. Ха. Ха-ха-ха! О, це
+funny. Ah, it's always good to	смішно. Ах, завжди приємно
+hear from Tarlock. Anyway,	отримати звістку від Тарлока. Хай там як,
+I'm sorry to make you wait.	вибач, що змусив чекати.
+Anyway, my brother wrote	Хай там як, брат пише
+about the usual stuff, but	про звичайні речі, але
+he mentioned that he was	згадує, що сподівався
+hoping to finally return a few	нарешті повернути кілька
+things he borrowed from me.	речей, які в мене позичив.
+However, he lost them...	Проте він їх загубив...
+It turns that those nasty	Виявляється, ті капосні
+gremlins that sometimes	Gremlin, що іноді
+attack his ship stole my	нападають на його корабель, вкрали мої
+things, so was he actually	речі, тож він насправді
+hoping that you would	сподівався, що ти
+help me get them back.	допоможеш мені їх повернути.
+Yeah, yeah. He specifically	Так, так. Він окремо
+mentioned that I shouldn't	наголосив, що мені не слід
+give you my reply until you	давати тобі відповідь, поки ти не
+hunt those monsters and get	вполюєш тих монстрів і не повернеш
+my stuff back. I'm sorry, but	мої речі. Вибач, але,
+I guess you owe big bro, huh?	мабуть, ти винен старшому братові, га?
+Well, if you're willing to	Що ж, якщо ти готовий
+help me, would you get my	мені допомогти, чи не принесеш
+^ff00002 Will of the Darkness^000000 and	мої ^ff00002 Will of the Darkness^000000 і
+^ff00002 Prickly Fruit^000000 back for me?	^ff00002 Prickly Fruit^000000?
+The monsters that attack	Монстри, що нападають на
+Tarlock's Airship should	Повітряний корабель Тарлока, мають
+have them. I'd appreciate	мати їх. Буду вдячний,
+it if you'd help me out on	якщо допоможеш мені з
+this, adventurer. Thanks	цим, шукачу пригод. Дякую
+in advance and good luck~	наперед і щасти~
+You brought the items!	Ти приніс речі!
+Here, take this letter	Ось, віднеси цей лист
+to my brother and give it	моєму братові й віддай його
+^3131ffYou received a letter from the Captain.^000000	^3131ffТи отримав лист від Капітана.^000000
+Please give the best regards	Будь ласка, передай найкращі вітання
+to my big brother.	моєму старшому братові.
+Well then, good bye.	Що ж, бувай.
+Oh, I'm sorry, but it looks	О, вибач, але схоже,
+like you're missing something.	тобі чогось бракує.
+Would you please go and find	Будь ласка, піди й знайди
+^ff00002 Prickly Fruit^000000? Thanks,	^ff00002 Prickly Fruit^000000? Дякую,
+brave adventurer~	хоробрий шукачу пригод~
+you enjoy your time	вам сподобається час
+here on the Airship	тут, на Повітряному кораблі,
+and that you have a	і ваша подорож буде
+very pleasant journey.	дуже приємною.
+[Hallen]	[Галлен]
+Sha Sha~ 	Ша-ша~
+Just let me handle this! Hehe. 	Просто дай я цим займуся! Хе-хе.
+Ask whether he knows Thierry	Спитати, чи знає він Тьєррі
+Hmm?! Thierry?! I'm not sure. Why don't you ask the crew of the airship.	Гм?! Тьєррі?! Не певен. Чому б не спитати екіпаж повітряного корабля.
+Kaci might know this person.	Кейсі може знати цю людину.
+If you need me to	Якщо тобі щось
+do anything, just	треба, просто
+give me a holler.	гукни мене.
+Bweh heh... hollah~	Бве-хе-хе... гукни~
+Howdy, howdy~	Здоров, здоров~
+Welcome to the Airship.	Ласкаво просимо на Повітряний корабель.
+I'm not a passenger.	Я не пасажир.
+Hey kid, what are you doing?	Гей, малий, що ти робиш?
+Does that mean you're	То ти, виходить,
+one of the crewmen, then?	з екіпажу?
+I don't think we've met before,	Здається, ми раніше не зустрічалися,
+and I should be familiar with	а я вже маю знати
+everyone working here by now...	всіх, хто тут працює...
+If you're on duty,	Якщо ти на чергуванні,
+shouldn't you be in	хіба ти не маєш бути
+uniform? I guess you	у формі? Мабуть, ти
+don't work here after all!	таки тут не працюєш!
+Heh, figured it out myself~	Хе, сам здогадався~
+Eh, I need to finish	Е, мені треба домести
+sweeping this deck. Then,	цю палубу. А потім,
+on my break, I can play a	на перерві, можна зіграти
+little game for Apples with	на Apple з
+Kaci. That's how I roll, yo.	Кейсі. Отакий я, йо.
+Ummm... Isn't it obvious?	Е-е... Хіба не очевидно?
+I'm sweeping the deck. I'm	Я мету палубу. Я
+the youngest crewman, so	наймолодший у екіпажі, тож
+I get stuck with the lamest	мені дістається найнудніша
+jobs. But once I'm done, it's	робота. Але щойно закінчу —
+Dice time with Kaci. Oh yeah~	час Кісток із Кейсі. О так~
+Kaci?	Кейсі?
+Kaci... You know, the	Кейсі... Ну, знаєш,
+You should try it out: just	Спробуй: просто
+roll some dice for a chance	кинь кості й маєш шанс
+to win some Apples. Hey,	виграти Apple. Гей,
+you could get really lucky!	тобі може дуже пощастити!
+Heh, there's one guy that	Хе, один хлопець
+won so many Apples from Kaci	виграв у Кейсі стільки Apple,
+that he was able to become	що зміг стати
+an Apple Merchant. Can you	Торговцем Яблуками. Можеш
+believe that? Yeah... Kaci	повірити? Так... Кейсі
+doesn't like him so much...	його не дуже любить...
+Oh hey, it's you~	О, привіт, це ти~
+We talked earlier,	Ми ж раніше говорили,
+didn't we? Yeah...	так? Так...
+I'm still here sweeping	Я досі тут мету
+this floor. It's gonna	цю підлогу. Це
+take quite a while.	займе чимало часу.
+I'm gonna finish this	Я цього не закінчу
+anytime soon. Hey, do	найближчим часом. Слухай,
+you think you could do	може, зробиш
+me a favor since I can't	мені послугу, бо я не можу
+really leave this joint?	звідси піти?
+Sorry, but I'm busy...	Вибач, але я зайнятий...
+Eh, alright. I guess	Е, гаразд. Мабуть,
+I can understand. But	я розумію. Але
+still, I coulda made it	і все ж я міг би
+worth your while, if you	тобі віддячити, якщо
+know what I mean~	розумієш, про що я~
+Don't worry, it's not much	Не хвилюйся, роботи
+work. I'm supposed to deliver	небагато. Я маю доставити
+letters from Juno Airport to	листи з Аеропорту Juno до
