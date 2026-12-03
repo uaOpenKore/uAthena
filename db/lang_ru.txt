@@ -103557,3 +103557,303 @@ Maroll, KVM	Maroll, KVM
 [] can do either 10vs10 and you have to attack the crystals of the opposing team while protecting yours.	В [] можно играть 10 на 10, атакуя кристаллы команды противника и защищая свои.
 When you complete a battle, you may get a reward! From a KVM battle, you get [].	Завершив бой, можно получить награду! За бой в KVM получаешь [].
 For [], it's 10vs10. You also need to attack the enemies supply depot while protecting your own.	В [] игра 10 на 10. Также нужно атаковать склад снабжения врага и защищать свой.
+In order to get into the battlegrounds, which one is not the recruiter you need to find?	Чтобы попасть на поля сражений, кого из вербовщиков НЕ нужно искать?
+Maroll Mercenary Recruiter	Вербовщик наёмников Maroll
+KVM Mercenary Recruiter	Вербовщик наёмников KVM
+Tierra Mercenary Recruiter	Вербовщик наёмников Tierra
+Flavius Mercenary Recruiter	Вербовщик наёмников Flavius
+You can get [] from participating in the Battlegrounds of Tierra.	За участие в Поле сражения Tierra можно получить [].
+In every major city, you can find [] to enter the Battlegrounds.	В каждом крупном городе можно найти [], чтобы попасть на Поля сражений.
+Maroll Battleground Recruiter	Вербовщик Поля сражения Maroll
+Tierra Battleground Recruiter	Вербовщик Поля сражения Tierra
+Flavius Battleground Recruiter	Вербовщик Поля сражения Flavius
+KVM Battleground Recruiter	Вербовщик Поля сражения KVM
+For [], you go in 5vs5 with the intention of trying to reduce the number of enemies on the opposite side.	В [] сражаются 5 на 5, пытаясь уменьшить количество врагов на противоположной стороне.
+When you complete a battle, you get a prize. The prize from Flavius is called [].	Завершив бой, получаешь приз. Приз из Flavius называется [].
+You got all 3 correct! I think you got a pretty good head on your shoulders. You know a thing or two about ^006400Battleground^000000s.	Все 3 правильные! Думаю, голова у тебя на плечах хорошая. Ты кое-что смыслишь в ^006400Полях сражений^000000.
+If you ever want to go over anything about ^006400Battleground^000000s, feel free to come talk to me!	Если когда-нибудь захочешь что-то повторить о ^006400Полях сражений^000000, приходи поговорить!
+Go on and find and talk to the 0000FFMemorial Dungeon Expert^000000!	Иди найди и поговори со 0000FFЗнатоком подземелий-воспоминаний^000000!
+But if you want to take it on again, you should.	Но если хочешь попробовать ещё раз — стоит.
+Don't disappoint me by giving up. If you change your mind, come find me again.	Не разочаровывай меня, сдаваясь. Если передумаешь, найди меня снова.
+You're a coward if you give up even before starting. If you change your mind, come find me again.	Сдаться ещё до начала — трусость. Если передумаешь, найди меня снова.
+If you want to learn something from me, go get acknowledged by the ^006400Party Recruiting Expert^000000 first.	Если хочешь чему-то у меня научиться, сначала заслужи признание ^006400Знатока поиска групп^000000.
+To explain ^006400Battleground^000000 easily...	Если объяснить ^006400Поле сражения^000000 просто...
+You pick either Camp ^006400Guillaume^000000 or Camp ^006400Croix^000000 then you fight each other.	Выбираешь Лагерь ^006400Guillaume^000000 или Лагерь ^006400Croix^000000, и вы сражаетесь друг с другом.
+There are 3 types of ^006400Battleground^000000s.	Есть 3 типа ^006400Полей сражений^000000.
+First is ^006400KVM^000000. It is a 5vs5 battle with the goal of reducing the number of people on either side.	Первый — ^006400KVM^000000. Это бой 5 на 5, цель которого — уменьшить количество людей на другой стороне.
+The second one is 10vs10. You attack the supply depots of your opponents and in turn, you protect your supply depots. This is called ^006400Tierra^000000.	Второй — 10 на 10. Атакуешь склады снабжения противников и защищаешь свои. Это называется ^006400Tierra^000000.
+The third and final one is called ^006400Flavius^000000. This one is also 10vs10. For this one, you attack the crystals of your opponents while trying to protect your own.	Третий и последний называется ^006400Flavius^000000. Тоже 10 на 10. Здесь атакуешь кристаллы противников, защищая свои.
+To get to ^006400Battleground^000000s, find ^006400Maroll, the Recruiter^000000 who can be found in all major towns.	Чтобы попасть на ^006400Поля сражений^000000, найди ^006400Maroll, вербовщика^000000, которого можно найти во всех крупных городах.
+After you enter, pick if you want to side with Guillaume or Croix, then on their side, pick either...	Войдя, выбери, на чью сторону встать — Guillaume или Croix, а потом на их стороне выбери...
+^006400KVM Mercenary Recruiter^000000,	^006400Вербовщика наёмников KVM^000000,
+^006400Tierra Mercenary Recruiter^000000, or	^006400Вербовщика наёмников Tierra^000000 или
+^006400Flavius Mercenary Recruiter^000000,	^006400Вербовщика наёмников Flavius^000000,
+then you can join the ^006400Battleground^000000s.	и тогда сможешь присоединиться к ^006400Полям сражений^000000.
+Depending on the outcome of the ^006400Battleground^000000 you can get a prize too.	В зависимости от результата ^006400Поля сражения^000000 можно получить и приз.
+You get KVM Badges from ^006400KVM^000000,	В ^006400KVM^000000 получаешь KVM Badge,
+from ^006400Tierra^000000 you obtain Bravery Badges and	в ^006400Tierra^000000 — Bravery Badge, а
+you receive Valor Badges ^006400Flavius^000000.	в ^006400Flavius^000000 — Valor Badge.
+With the rewards from ^006400Battleground^000000s, you can get items that you can't normally get elsewhere.	За награды с ^006400Полей сражений^000000 можно получить предметы, которых обычно больше нигде не достать.
+Each ^006400Battleground^000000 reward you can obtain is different so you'll have to check on it.	Награды каждого ^006400Поля сражения^000000 разные, так что придётся проверить.
+Since you've come here, it seems you want to learn about the ^006400Memorial Dungeon^000000.	Раз ты пришёл сюда, похоже, хочешь узнать о ^006400Подземельях-воспоминаниях^000000.
+ If you want to hear about it again, come find me.	 Если захочешь послушать снова, найди меня.
+I am the ^006400Memorial Dungeon^000000 Expert! I studied the ^006400Memorial Dungeon^000000 for 16 years!	Я Знаток ^006400Подземелий-воспоминаний^000000! Я 16 лет изучал ^006400Подземелья-воспоминания^000000!
+Since you've sought me out, I assume that you've passed the ^006400Battleground Expert^000000's quiz.	Раз ты меня нашёл, думаю, ты сдал викторину ^006400Знатока полей сражений^000000.
+As the 4th Expert, I will explain everything to you about ^006400Memorial Dungeon^000000.	Как 4-й знаток, я объясню тебе всё о ^006400Подземельях-воспоминаниях^000000.
+Want to hear about ^006400Memorial Dungeon^000000?	Хочешь послушать о ^006400Подземельях-воспоминаниях^000000?
+Okay, now I'm gonna give you a quiz. You have to get all the questions right to pass. Ready?	Ладно, теперь я дам тебе викторину. Чтобы пройти, нужно правильно ответить на все вопросы. Готов?
+^006400Memorial Dungeon^000000 isn't a dungeon that is open to all users. It's only available to you and your [].	^006400Подземелье-воспоминание^000000 открыто не для всех пользователей. Оно доступно только тебе и твоим [].
+If you go to [] and find [], he will give you information about Endless Tower- which is a huge and tall dungeon.	Если пойдёшь в [] и найдёшь [], он расскажет тебе об Endless Tower — огромном и высоком подземелье.
+Prontera, Seiyablem	Prontera, Seiyablem
+Alberta, Leyablem	Alberta, Leyablem
+Alberta, Captain Jansen	Alberta, капитан Jansen
+Prontera, Captin Jansen	Prontera, капитан Jansen
+In order to enter Memorial Dungeon the [] must apply and then be on stand-by to enter. You will enter in the order the application was put in.	Чтобы войти в Подземелье-воспоминание, [] должен подать заявку и ждать входа. Входят в порядке подачи заявок.
+Guild Member	Член гильдии
+If you go to the Orc Map where all the orcs live, you will be able to find []. He will probably be able to give you information about the Orc's Memory dungeon.	Если пойдёшь на карту орков, где живут все орки, найдёшь []. Он, наверное, расскажет тебе о подземелье Orc's Memory.
+Insane Scientist	Безумный учёный
+Crazy Scientist	Сумасшедший учёный
+Insane Alchemist	Безумный алхимик
+Crazy Alchemist	Сумасшедший алхимик
+In order to enter Memorial Dungeon, the [] must apply- then you'll be able to enter in order of when your application was turned in.	Чтобы войти в Подземелье-воспоминание, [] должен подать заявку — тогда ты сможешь войти в порядке подачи заявки.
+You have to be on stand-by for this.	Для этого нужно ждать в очереди.
+Guildmate	Член гильдии
+If you go to the place where you can become a monk, the Capitolina Monastery, you can meet []. He will tell you about the dungeon with the Sealed Baphomet.	Если пойдёшь туда, где можно стать Monk, в Capitolina Monastery, встретишь []. Он расскажет о подземелье с Sealed Baphomet.
+Agent Patrick	Агент Patrick
+Patrolman Patrick	Патрульный Patrick
+Drunken Patrick	Пьяный Patrick
+Detective Patrick	Детектив Patrick
+^006400Memorial Dungeon^000000 is not just open to all users. It is open available for you and your [].	^006400Подземелье-воспоминание^000000 открыто не для всех пользователей. Оно доступно тебе и твоим [].
+You're pretty bright~ seeing that you got all 3 correct. Now do you understand about ^006400Memorial Dungeon^000000?	Ты довольно сообразительный~ раз ответил на все 3 правильно. Теперь понимаешь, что такое ^006400Подземелье-воспоминание^000000?
+If you ever want to go over things about ^006400Memorial Dungeon^000000, come talk to me any time.	Если когда-нибудь захочешь повторить что-то о ^006400Подземельях-воспоминаниях^000000, приходи в любое время.
+Now, off you go to the ^0000FFMap Expert^000000!	А теперь отправляйся к ^0000FFЗнатоку карт^000000!
+The quiz wasn't that hard...	Викторина была не такая уж и сложная...
+You look like you have potential... you should try again.	Похоже, у тебя есть потенциал... попробуй ещё раз.
+It's easy to understand since it's coming from an expert like me. Now it's quiz time. You have to get all the answers correct to pass. Are you ready?	Легко понять, когда объясняет такой знаток, как я. А теперь викторина. Чтобы пройти, нужно правильно ответить на все вопросы. Готов?
+Giving up is lame. If you change your mind, come talk to me.	Сдаваться — отстой. Если передумаешь, поговори со мной.
+Giving up without even trying is lame. If you change your mind, come talk to me.	Сдаваться, даже не попробовав, — отстой. Если передумаешь, поговори со мной.
+If you want to learn anything from me, talk to the ^006400Battleground Master^000000 first and get acknowledged by him.	Если хочешь чему-то у меня научиться, сначала поговори с ^006400Battleground Master^000000 и заслужи его признание.
+The ^006400Memorial Dungeon^000000is not a dungeon that is open to everyone. It only opens to ^0000FFYou and your Party Members^000000.	^006400Подземелье-воспоминание^000000 — подземелье, открытое не для всех. Оно открывается только ^0000FFтебе и членам твоей группы^000000.
+Therefore, in order to enter ^006400Memorial Dungeon^000000, the Party Leader must apply to enter. Since you enter in the order you apply, you must be on stand-by to enter.	Поэтому, чтобы войти в ^006400Подземелье-воспоминание^000000, лидер группы должен подать заявку на вход. Входят в порядке заявок, так что нужно ждать в очереди.
+Also, after you explore Memorial Dungeon, you cannot re-enter the same ^006400Memorial Dungeon^000000 for a certain period of time.	А ещё, исследовав Подземелье-воспоминание, определённое время нельзя снова войти в то же ^006400Подземелье-воспоминание^000000.
+Many ^006400Memorial Dungeon^000000s exist, but we will give you hints to help you find Memorial Dungeon in the world of Midgard.	^006400Подземелий-воспоминаний^000000 много, но мы дадим подсказки, как найти Подземелья-воспоминания в мире Midgard.
+First, go to ^8B4513Alberta^000000 and find ^006400Captain Jansen^000000.	Во-первых, иди в ^8B4513Alberta^000000 и найди ^006400капитана Jansen^000000.
+He will give you information about the really huge and tall dungeon known as ^006400Endless Tower^000000.	Он расскажет тебе об очень огромном и высоком подземелье, известном как ^006400Endless Tower^000000.
+Second, go to the ^8B4513Orc Map^000000 where all the orcs live and find the ^006400Insane Scientist^000000.	Во-вторых, иди на ^8B4513карту орков^000000, где живут все орки, и найди ^006400Безумного учёного^000000.
+You might be able to get some information about a dungeon that has to do with ^006400Orc's Memory^000000.	Возможно, узнаешь что-то о подземелье, связанном с ^006400Orc's Memory^000000.
+Third and last, seek out the place where you can become a monk, which is the ^8B4513Capitolina Monastery^000000 and seek out ^006400Detective Patrick^000000.	В-третьих и последних, найди место, где можно стать Monk, то есть ^8B4513Capitolina Monastery^000000, и найди ^006400детектива Patrick^000000.
+He will be able to give you information about the dungeon with the ^006400Sealed Baphomet^000000+.	Он сможет рассказать о подземелье с ^006400Sealed Baphomet^000000+.
+Of course there are other locations for Memorial Dungeon but it's best to start where you can find it easily.	Конечно, есть и другие места с Подземельями-воспоминаниями, но лучше начать с тех, которые легко найти.
+As you continue to go on your adventures you will be able to find them more easily.	Чем дальше ты будешь путешествовать, тем легче будешь их находить.
+Seeing that you came to me, I assume you have some questions about ^006400MAP^000000s?	Раз ты пришёл ко мне, думаю, у тебя есть вопросы о ^006400MAP^000000?
+List about the Map.	Список по карте.
+If you end up in those areas while you're adventuring, be sure to tell me all about it!	Если во время приключений окажешься в тех местах, обязательно расскажи мне о них!
+And now, since you've passed all the Expert's quizzes, go on and talk to ^006400Tutorial Goal^000000.	А теперь, раз ты сдал викторины всех знатоков, иди поговори с ^006400Tutorial Goal^000000.
+If you have any more questions, come find me.	Если есть ещё вопросы, найди меня.
+I have been researching and studying ^006400MAP^000000s for 16 years and so now I am the ^006400MAP^000000 Expert!	Я 16 лет исследую и изучаю ^006400MAP^000000, так что теперь я Знаток ^006400MAP^000000!
+Since you've sought me out, it seems you've passed ^006400Memorial Dungeon Expert^000000's quiz.	Раз ты меня нашёл, похоже, ты сдал викторину ^006400Знатока подземелий-воспоминаний^000000.
+As the last Expert, I will try to explain everything about ^006400MAP^000000s to make it easy on you. Ready to start?	Как последний знаток, я попробую объяснить всё о ^006400MAP^000000 как можно проще. Готов начать?
+Listen about Maps.	Послушать о картах.
+How was my explanation? Now I am gonna give you a quick quiz! You have to get all the answers correct in order to pass. Ready?	Как тебе моё объяснение? Теперь я дам тебе короткую викторину! Чтобы пройти, нужно правильно ответить на все вопросы. Готов?
+When looking at the map, each area offers the [] and [] information about the monsters. That will take all the guess work out of where you should hunt.	На карте каждая местность показывает [] и [] монстров. Это избавит тебя от догадок, где охотиться.
+Name, Age	Имя, Возраст
+Attributes, Level	Свойства, Уровень
+Attributes, Tribe	Свойства, Племя
+Name, Level	Имя, Уровень
+If you want to stop looking at the map, simple press the shortcut key of [] or ESC and it will close the map for you.	Чтобы перестать смотреть на карту, просто нажми клавиши [] или ESC, и карта закроется.
+ALT + F4	ALT + F4
+CTRL + %	CTRL + %
+CTRL + M	CTRL + M
+ALT + ESC	ALT + ESC
+After you open your map and you	Открыв карту и
+hover your mouse over specific areas	наведя мышь на определённую местность,
+you can see the [] and [] of the region.	можно увидеть [] и [] региона.
+Name, Area Details	Название, Подробности местности
+Name, Monster Attributes	Название, Свойства монстров
+Specialties, Area Details	Особенности, Подробности местности
+Specialties, Name	Особенности, Название
+If you look to the bottom right of the map, you will see a drawing of []. Click on that or press the TAB shortcut key and you can find out various information.	Взгляни в нижний правый угол карты — увидишь рисунок []. Щёлкни его или нажми TAB, и узнаешь разную информацию.
+If you want to stop looking at the map, all you need to do is press the [] to go back to your normal screen.	Чтобы перестать смотреть на карту, нужно лишь нажать [], чтобы вернуться к обычному экрану.
+X	X
+EXIT	EXIT
+ALT	ALT
+Bingo! You got all 3 answers correct! Now, do you feel like you understand stuff about ^006400MAP^000000s more?	В яблочко! Все 3 ответа правильные! Теперь лучше понимаешь, что к чему с ^006400MAP^000000?
+If you ever feel like you want to learn more about ^006400MAP^000000s, come talk to me anytime.	Если когда-нибудь захочешь больше узнать о ^006400MAP^000000, приходи поговорить в любое время.
+Congrats on passing all the Experts' quizzes! Now, go find and talk to the ^006400Tutorial Goal^000000!	Поздравляю со сдачей викторин всех знатоков! А теперь найди и поговори с ^006400Tutorial Goal^000000!
+The 3 questions shouldn't have been that hard...	3 вопроса не должны были быть такими сложными...
+Well, you seem to be pretty smart so why not try the quiz again?	Что ж, ты, похоже, довольно умный, так почему бы не пройти викторину ещё раз?
+How is this Expert's explanations? Now I am gonna give you a quick quiz. You have to get all the answers correct to pass. Want to try it?	Как тебе объяснения этого знатока? Теперь я дам тебе короткую викторину. Чтобы пройти, нужно правильно ответить на все вопросы. Попробуешь?
+I'm the last Expert! Dont' give up! Come find me again when you're ready!	Я последний знаток! Не сдавайся! Приходи снова, когда будешь готов!
+You're gonna give up without even trying? But I'm the last Expert! Dont' give up! Come find me again when you're ready!	Сдаёшься, даже не попробовав? Но ведь я последний знаток! Не сдавайся! Приходи снова, когда будешь готов!
+If you want to learn from me, go get acknowledged by the ^006400Memorial Dungeon^000000 first.	Если хочешь у меня учиться, сначала заслужи признание ^006400Подземелья-воспоминания^000000.
+A ^006400MAP^000000 shows you things that is much needed for travelling around the world; such as the lay of the land, major towns and fields and such. It's a very important tool!	^006400MAP^000000 показывает то, что очень нужно для путешествий по миру: рельеф, главные города, поля и так далее. Это очень важный инструмент!
+Because of this, it's more important than everything else that you know about ^006400MAP^000000s.	Поэтому знать о ^006400MAP^000000 важнее всего остального.
+The map can be accessed by clicking on the button that says ^006400MAP^000000 on the upper left side of your screen.	Карту можно открыть, нажав кнопку ^006400MAP^000000 в верхней левой части экрана.
+When you click on the ^006400MAP^000000 button, a full sized map of Midgard will take up your screen.	Когда нажмёшь кнопку ^006400MAP^000000, на весь экран появится полная карта Midgard.
+When you ^0000FFHover your mouse over specific areas^000000, you can find out more things such as ^006400NAME^000000 and Area Details.	Когда ^0000FFнаведёшь мышь на определённую местность^000000, узнаешь больше, например ^006400NAME^000000 и подробности местности.
+If you look to the lower right side of your map, there is a ^006400Poring drawing^000000.	Если взглянешь в нижнюю правую часть карты, там есть ^006400рисунок Poring^000000.
+If you click on it or press the ^006400TAB^000000 shortcut key, you will be able to various information.	Если щёлкнешь его или нажмёшь клавишу ^006400TAB^000000, сможешь узнать разную информацию.
+Firstly, you can find out the ^006400NAME^000000 and ^006400LEVEL^000000 of the monsters in each area. That will take a lot of the guess work out of where you want to go hunt.	Во-первых, можно узнать ^006400NAME^000000 и ^006400LEVEL^000000 монстров в каждой местности. Это избавит от многих догадок, куда идти охотиться.
+Secondly, You can locate various ^006400DUNGEON^000000s and their	Во-вторых, можно найти разные ^006400DUNGEON^000000 и их
+^006400Entrance Location^000000. Plus, it'll also tell you monsters that reside in that area	^006400расположение входа^000000. А ещё там показаны монстры, живущие в той местности,
+along with their ^006400LEVEL^000000. It's displayed in red so it's easy to find.	вместе с их ^006400LEVEL^000000. Это показано красным, так что легко найти.
+If you want to stop looking at the map, there are 2 ways to do this.	Перестать смотреть на карту можно 2 способами.
+You can press the shortcut keys which are ^006400CTRL + %^000000 or ^006400ESC^000000	Можно нажать клавиши ^006400CTRL + %^000000 или ^006400ESC^000000
+Or at the top right of the map, there is a ^006400X^000000 button. Click that and you will return to your normal game screen.	Или вверху справа на карте есть кнопка ^006400X^000000. Щёлкни её, и вернёшься к обычному игровому экрану.
+Currently, we cannot see places that are beyond Midgard but it has been said that there are a lot of unknown worlds that exist in the beyond.	Пока что мы не видим мест за пределами Midgard, но говорят, что там существует много неизвестных миров.
+- You hear a faint conversation going on inside. -	- Ты слышишь тихий разговор внутри. -
+Once again, I have failed to	Мне снова не удалось
+make the ^8B4513Jaty Crown^000000...	сделать ^8B4513Jaty Crown^000000...
+I was sure that I could do it this time.	Я был уверен, что в этот раз получится.
+Why won't it work?	Почему не получается?
+The ^006400Jaty Crown^000000 has been known to have miraculous power since the time of the ancients.	Известно, что ^006400Jaty Crown^000000 обладает чудодейственной силой ещё с древних времён.
+But it's been said only those who've earned a tribal honor	Но говорят, только те, кто заслужил честь племени,
+would be able to use it.	могут ею пользоваться.
+^0000FFKasyapa^000000!!	^0000FFKasyapa^000000!!
+Are you saying that even though I am the leader of our tribe, I have not yet received that honor?	Ты хочешь сказать, что хоть я и вождь нашего племени, я ещё не заслужил этой чести?
+Calm down ^0000FFChief Paiko^000000...	Успокойся, ^0000FFвождь Paiko^000000...
+As the Great and Powerful Chief, you should be more than enough to qualify.	Как Великий и Могучий Вождь, ты должен быть более чем достоин.
+In my younger years I could have easily solved the problem but this old man's mind cannot figure out what's missing.	В молодости я легко решил бы эту проблему, но разум этого старика не может понять, чего не хватает.
+The conversation trails off and you don't hear any more.	Разговор стихает, и больше ты ничего не слышишь.
+Kasyapa and Chief Paiko begin talking as you are about to leave...	Когда ты уже собираешься уходить, Kasyapa и вождь Paiko начинают разговор...
+I am unsure of what is missing but that traveler could be big help in creating the ^006400Jaty Crown^000000.	Не знаю, чего не хватает, но тот путешественник может очень помочь в создании ^006400Jaty Crown^000000.
+Of this I am certain.	В этом я уверен.
+The reason is...	Причина...
+What is the reason?	Какая причина?
+This ^8B4513Cendrawasih Feather^000000 was owned by our first tribe leader when the crown was originally created.	Это ^8B4513Cendrawasih Feather^000000 принадлежало нашему первому вождю, когда корону создали впервые.
+It was stored as a treasured heirloom of our tribe.	Его хранили как драгоценную реликвию нашего племени.
+But when the traveler came near, this feather started to shine, and I kept thinking that this is not just a coincidence.	Но когда приблизился путешественник, это перо засияло, и я не могу отделаться от мысли, что это не просто совпадение.
+This person will be the key to assisting us to make the crown.	Этот человек станет ключом, который поможет нам сделать корону.
+Could it happen for sure?	Неужели это точно случится?
+If so, I will give everything	Если так, я отдам всё,
+to support them...	чтобы поддержать этого человека...
+Ah, a stranger to our land.	А, чужак в нашей земле.
+Are you lost?	Ты заблудился?
+I hope you did not encounter much danger on your journey here.	Надеюсь, по дороге сюда ты не подвергся большой опасности.
+Your earnest expression tells me	Твоё искреннее выражение лица говорит мне,
+that you have something to say	что тебе есть что сказать,
+you might as well tell me what it is.	так что можешь и рассказать.
+I overheard talk about a crown?	Я случайно услышал разговор о короне?
+Just looking for the gift shop.	Просто ищу сувенирную лавку.
+It looked as if your eyes	Казалось, твои глаза
+wanted to say something.	хотели что-то сказать.
+Oh, you heard about the crown, eh?	О, ты слышал о короне, а?
+Ah, this old man's got loose lips	Ох, у старика язык без костей,
+we should have used a little more discretion...	надо было быть осмотрительнее...
+Anything I can do to help?	Могу ли я чем-то помочь?
+I can see in your eyes	Я вижу по твоим глазам,
+that you are a trustworthy sort... but...	что ты человек надёжный... но...
+There is a brief twinkling of light ^0000FFKasyapa^000000 all of sudden seems to be taken aback.	Вспыхивает короткое мерцание света, и ^0000FFKasyapa^000000 вдруг словно оцепенел.
+Ah, the feather......!	А, перо......!
+Instead of talking to me, why don't you talk to our tribe's leader, ^0000FFPaiko^000000.	Вместо того чтобы говорить со мной, почему бы тебе не поговорить с вождём нашего племени, ^0000FFPaiko^000000.
+Instead of talking to me, why don't you talk to our tribe's leader, ^0000FFChief Paiko^000000.	Вместо того чтобы говорить со мной, почему бы тебе не поговорить с вождём нашего племени, ^0000FFвождём Paiko^000000.
+If that's what Chief ^0000FFPaiko^000000 wants	Если этого хочет вождь ^0000FFPaiko^000000,
+I don't have any more to say.	мне больше нечего сказать.
+but...... this....	но...... это....
+Never mind, please have a good trip.	Ничего, пожалуйста, хорошего тебе пути.
+I've been waiting for you traveler.	Я ждал тебя, путешественник.
+Our tribe's leader has a favor	У вождя нашего племени есть просьба
+Please talk to Chief ^0000FFPaiko^000000.	Пожалуйста, поговори с вождём ^0000FFPaiko^000000.
+I heard you could help making a crown	Я слышал, ты можешь помочь сделать корону
+for our tribe leader.	для вождя нашего племени.
+You will certainly be	Ты непременно станешь
+a big help to us...	нам большой помощью...
+I trust my own eyes!	Я доверяю своим глазам!
+And also the sparkling light...	А ещё мерцающему свету...
+The symbol of Dayak Tribe	Символ племени Dayak
+and a famous mystical creature.	и известное мистическое существо.
+Find 15 of ^006400Cendrawasih Feather^000000	Найди 15 ^006400Cendrawasih Feather^000000
+and bring them to Chief ^0000FFPaiko^000000.	и принеси их вождю ^0000FFPaiko^000000.
+With the feathers that you have brought creating a ^006400Jaty Crown^000000 is going much more smoothly.	С перьями, которые ты принёс, создание ^006400Jaty Crown^000000 идёт гораздо легче.
+Go see Chief ^0000FFPaiko^000000.	Иди к вождю ^0000FFPaiko^000000.
+There is something	Есть кое-что,
+I wish to give to you	что я хочу дать тебе
+as a reward for your help.	в награду за помощь.
+Please, it would honor us if you would take it.	Пожалуйста, для нас будет честью, если ты это возьмёшь.
+You are carrying too much weight over the limit.	Ты несёшь больше лимита веса.
+I cannot get you your reward unless you reduce the amount of weighty items you are carrying.	Я не могу дать тебе награду, пока не уменьшишь количество тяжёлых предметов.
+I will give you the reward once you unburden yourself and return.	Я дам тебе награду, как только облегчишь ношу и вернёшься.
+The reason I asked you to embark on this important mission is because of this feather.	Я попросил тебя взяться за эту важную миссию из-за этого пера.
+Handed down from generation to generation the legendary origin of the crown is this feather...	Передаваемое из поколения в поколение, это перо — легендарное начало короны...
+I saw this feather begin to shine when you came here.	Я видел, как это перо засияло, когда ты пришёл сюда.
+I knew you were a person who	Я знал, что ты человек,
+would endeavour to help us.	который приложит усилия, чтобы нам помочь.
+On behalf of my people	От имени моего народа
+I give my thanks.	благодарю тебя.
+I am the leader of this tribe	Я вождь этого племени,
+^0000FFPaiko^000000	^0000FFPaiko^000000
+I can see you are a traveler,	Вижу, ты путешественник
+from another land.	из другой земли.
+I overheard the story by accident	Я случайно услышал разговор
+I have nothing to say.	Мне нечего сказать.
+You are wasting your time here.	Ты тратишь здесь время.
+You heard the story about a crown?	Ты слышал историю о короне?
+You must have heard incorrectly.	Ты, наверное, не так услышал.
+I have nothing to say to you	Мне нечего тебе сказать
+regarding such things.	о таких вещах.
+Kasyapa was talking about a crown...	Kasyapa говорил о короне...
+It seems that ^0000FFKasyapa^000000 has told you a tall tale and I appreciate your concern about our affairs.	Похоже, ^0000FFKasyapa^000000 рассказал тебе небылицу, и я ценю твою заботу о наших делах.
+It's not something that a stranger like you could understand so make like a tree, and get out of here.	Чужаку, как ты, этого не понять, так что иди-ка отсюда.
+If it's about the crown I want you to stop asking about it.	Если это о короне, прошу больше о ней не спрашивать.
+I've been waiting for you, traveler	Я ждал тебя, путешественник,
+according to sage ^0000FFKasyapa^000000	по словам мудреца ^0000FFKasyapa^000000,
+You are willing to help us make a crown for our tribe.	ты готов помочь нам сделать корону для нашего племени.
+Crown-a-whatsis?	Корона-как-её-там?
+The Tribe leader has the duty of making and protecting the ^006400Jaty Crown^000000 to uphold the tribe's pride and honor.	Вождь племени обязан создавать и беречь ^006400Jaty Crown^000000, чтобы поддерживать гордость и честь племени.
+But, ever since I became the tribe leader there have been difficulties making it.	Но с тех пор как я стал вождём, с её созданием возникли трудности.
+According to Sage ^0000FFKasyapa^000000, you can help us create a ^006400Jaty Crown^000000.	По словам мудреца ^0000FFKasyapa^000000, ты можешь помочь нам создать ^006400Jaty Crown^000000.
+Do you think you can help?	Как думаешь, поможешь?
+Your efforts will not go unrewarded.	Твои усилия не останутся без награды.
+Ok, I will help	Ладно, помогу
+I am sorry, I cannot help now.	Извини, сейчас не могу помочь.
+That's really sad.	Как жаль.
+If you ever change	Если когда-нибудь
+your mind, please	передумаешь, пожалуйста,
+I will be waiting.	я буду ждать.
+Many thanks to you, stranger	Большое спасибо тебе, чужак
+If Kasyapa trusts you then I know that you can help us make a	Если тебе доверяет Kasyapa, я знаю, что ты можешь помочь нам сделать
+^006400Jaty Crown^000000	^006400Jaty Crown^000000
+What you can do to	То, чем ты можешь
+help us is very simple.	нам помочь, очень просто.
+The symbol of the Jaty Tribe is also a famous mystical creature.	Символ племени Jaty — тоже известное мистическое существо.
+Our faith is in you, stranger.	Мы возлагаем веру на тебя, чужак.
+It seems that you have yet to find the materials to make the ^006400Jaty Crown^000000.	Похоже, ты ещё не нашёл материалов для ^006400Jaty Crown^000000.
+The symbol of the Dayak Tribe is also a famous mystical creature.	Символ племени Dayak — тоже известное мистическое существо.
+Oh! You've found all of them. Look! The feathers you have found are sparkling. Aren't they?	О! Ты нашёл все. Посмотри! Перья, которые ты нашёл, сияют. Правда?
+Alright, let me begin crafting the ^006400Jaty Crown^000000 I feel that I am ready.	Ладно, начну изготовление ^006400Jaty Crown^000000, я чувствую, что готов.
+Suddenly, a large noise begins to boom as you and ^0000FFPaiko^000000 are surrounded by warm and bright sparkling energy like a thousand tinkling fireflies.	Вдруг раздаётся громкий грохот, и тебя с ^0000FFPaiko^000000 окружает тёплая и яркая мерцающая энергия, словно тысяча светлячков.
+With your help the ^006400Jaty Crown^000000 is coming along nicely.	С твоей помощью ^006400Jaty Crown^000000 получается отлично.
+It will take some time until the task is finished so please wait a little.	Чтобы закончить, нужно время, так что, пожалуйста, немного подожди.
+After the ^006400Jaty Crown^000000 is complete, there is a gift that I want to give to you.	Когда ^006400Jaty Crown^000000 будет готова, я хочу сделать тебе подарок.
+Ah, also you should go see Sage ^0000FFKasyapa^000000 who really wants to reward you with something.	А, ещё тебе стоит зайти к мудрецу ^0000FFKasyapa^000000, который очень хочет тебя чем-то наградить.
+Ah, you should talk to Sage ^0000FFKasyapa^000000 who really wants to reward you with something.	А, тебе стоит поговорить с мудрецом ^0000FFKasyapa^000000, который очень хочет тебя чем-то наградить.
+With your support I am not worrying about creating the ^006400Jaty Crown^000000.	С твоей поддержкой я не волнуюсь за создание ^006400Jaty Crown^000000.
+A delightful day like today should be celebrated. Don't you think?	Такой чудесный день нужно отпраздновать. Разве нет?
+So I prepared to sample the special food of our tribe, called ^006400Satay^000000	Так что я приготовил отведать особое блюдо нашего племени — ^006400Satay^000000
+But, this ^006400Satay^000000 is too tasty for just the two of us to share so we would like to share it with people out in the village.	Но этот ^006400Satay^000000 слишком вкусный, чтобы делить его только на двоих, так что мы хотим поделиться им с людьми в деревне.
+In order to share news that	Чтобы поделиться новостью, что
+the ^006400Jaty Crown^000000 is being successfully crafted and to share the delicious ^006400Satay^000000 with our friends, I need your help.	^006400Jaty Crown^000000 успешно изготавливается, и угостить друзей вкусным ^006400Satay^000000, мне нужна твоя помощь.
+Are you up for a short delivery job?	Возьмёшься за небольшую доставку?
+Of course, I can help	Конечно, помогу
+Sorry, I am too busy to help.	Извини, я слишком занят, чтобы помочь.
+I believed you would definitely help me...	Я верил, что ты непременно мне поможешь...
+It's a little disappointing.	Немного обидно.
+If you ever change your mind	Если когда-нибудь передумаешь,
+come speak with me again.	приходи поговорить снова.
+Oh!, I knew you'd help.	О!, я знал, что ты поможешь.
+Our tribe's warriors come to my mind before we share with anyone else.	Прежде чем делиться с кем-то другим, я вспоминаю воинов нашего племени.
+Please share Satay with the warriors in the village.	Пожалуйста, поделись Satay с воинами в деревне.
+For the moment I will give you 2 ^006400Satay^000000.	Пока что я дам тебе 2 ^006400Satay^000000.
+You may be tempted by the aroma of our ^006400Satay^000000 and you may eat one but, if you eat more than that you won't be able to share the ^006400Satay^000000	Тебя может соблазнить аромат нашего ^006400Satay^000000, и можешь съесть один, но если съешь больше, не сможешь поделиться ^006400Satay^000000
+with our village friends.	с нашими друзьями в деревне.
+Our tribe warriors come to my mind to deliver the food to share Satay with warriors in the village.	Прежде чем делиться, я вспоминаю воинов нашего племени, так что поделись Satay с воинами в деревне.
+Ah, the next person whom I want the ^006400Satay^000000 delivered to is someone who stays across from the river, the ^0000FFTribe Manager^000000.	А, следующий, кому я хочу доставить ^006400Satay^000000, живёт за рекой — это ^0000FFУправитель племени^000000.
+To this end, I will give you 2 more servings of ^006400Satay^000000.	Для этого я дам тебе ещё 2 порции ^006400Satay^000000.
+If you are attracted by the aroma of the ^006400Satay^000000, you may eat one but, if you eat more you won't be able to share ^006400Satay^000000 with our friends.	Если тебя соблазнит аромат ^006400Satay^000000, можешь съесть одну, но если съешь больше, не сможешь поделиться ^006400Satay^000000 с нашими друзьями.
+Second person to be delivered ^006400Satay^000000 is someone who stays across the river.	Второй, кому нужно доставить ^006400Satay^000000, живёт за рекой.
+That is the ^0000FFTribe Manager^000000.	Это ^0000FFУправитель племени^000000.
+Please deliver it to them before it cools down.	Пожалуйста, доставь ему, пока не остыло.
+Oh, you have delivered it already?	О, ты уже доставил?
+I'll give you 2 more servings of ^006400Satay^000000 for this delivery.	За эту доставку я дам тебе ещё 2 порции ^006400Satay^000000.
+Oh, You have delivered it	О, ты доставил
+Last person to deliver ^006400Satay^000000 to is the ^0000FFBorobudur Temple Manager^000000 who is on ^8B4513Dewata Island^000000.	Последний, кому нужно доставить ^006400Satay^000000, — ^0000FFУправитель храма Borobudur^000000 на ^8B4513Dewata Island^000000.
