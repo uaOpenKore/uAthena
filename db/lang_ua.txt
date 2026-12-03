@@ -73871,3 +73871,603 @@ Good. Firstly, we should	Добре. Спершу треба
 keep heading east this way.	триматися цього курсу на схід.
 When I give the order,	Коли я дам команду,
 please adjust the rudder again.	будь ласка, знову поверніть стерно.
+I said that we should go East!	Я ж сказав, що нам треба на Схід!
+You should sail in the right	Вам слід плисти в правильному
+direction! To the east!	напрямку! На схід!
+You don't have to adjust the rudder for now.	Поки що не треба повертати стерно.
+Wait for my direction.	Чекайте моєї команди.
+Do not yet adjust the rudder.	Ще не повертайте стерно.
+Only when I order you to,	Повертайте стерно лише тоді,
+you adjust the rudder.	коли я накажу.
+I said that we should go North!	Я ж сказав, що нам треба на Північ!
+direction! To the north!	напрямку! На північ!
+Oh no! Monsters have appeared!	Ох, ні! З'явилися монстри!
+Let's get ready to fight! Hurry!	Готуймося до бою! Швидше!
+Keep heading north this way.	Тримайте курс на північ.
+We should make sure to kill any	Нам треба неодмінно вбити всіх
+monsters onboard.	монстрів на борту.
+Keep heading east this way.	Тримайте курс на схід.
+Wait! Something has appeared in front of us...	Стривайте! Щось з'явилося попереду...
+Monsters!!!	Монстри!!!
+These monsters are like none I have	Таких монстрів я ще ніколи
+ever encountered! Be careful! We	не зустрічав! Обережно! Нам
+must repulse these monsters!	треба відбити цих монстрів!
+I said that we should go West!	Я ж сказав, що нам треба на Захід!
+direction! To the west!	напрямку! На захід!
+Keep heading west this way.	Тримайте курс на захід.
+I said that we should go South!	Я ж сказав, що нам треба на Південь!
+direction! To the south!	напрямку! На південь!
+Keep heading south this way.	Тримайте курс на південь.
+You can adjust the rudder,	Ви можете повертати стерно
+under my direction.	за моєю командою.
+Hey! Listen to what I am saying.	Гей! Слухайте, що я кажу.
+How come you go there without my	Як ви туди пішли без мого
+permission...	дозволу...
+[Aged Stranger]	[Літній незнайомець]
+You're carrying too many items.	У вас забагато предметів.
+Please come after using kafra service.	Будь ласка, приходьте після того, як скористаєтеся Kafra Service.
+Oh, your awake.	О, ти прокинувся.
+How do you feel? Are you ok??	Як почуваєшся? Усе гаразд??
+Hm... where..is...	Гм... де..я...
+Eck! What happened...?	Ек! Що сталося...?
+Well... You were a bit	Що ж... Ти був трохи
+of a surprise! I haven't	несподіванкою! Я давно
+talked for a long time...	не говорив...
+with a person who lives on dry	з людиною, що живе на
+land.	суходолі.
+Who are you old man?	Хто ви, діду?
+This is... well...	Це... ну...
+What can I say...	Як би сказати...
+This is called a moving island, by	Більшість людей називає це
+most people.	мандрівним островом.
+This is a small island that only I inhabit.	Це маленький острів, де живу лише я.
+Whale Island.	Китовий Острів.
+This place is very famously known	Це місце дуже відоме
+as The Moving Island! But... This	як Мандрівний Острів! Але... Цей
+island is... Maybe...	острів... Можливо...
+Now do you get it? Hahaha!	Тепер розумієш? Ха-ха-ха!
+Right. We are standing on	Так. Ми стоїмо на
+the back of a gigantic whale!	спині велетенського кита!
+That's why I call it Whale Island!	Тому я й називаю його Китовим Островом!
+How...? How is it possible	Як...? Як можливо,
+that the water flows in streams	що тут течуть струмки?
+here? And trees grow! On the	І ростуть дерева! На
+whale's back!?!	спині кита!?!
+Heheheh. This is an island	Хе-хе-хе. Це острів
+of legend. Right now you are	з легенди. Зараз ти
+experiencing greatness! Hahahaha!	переживаєш велич! Ха-ха-ха-ха!
+Are you a real person?	Ви справжня людина?
+Heheh, as you can see,	Хе-хе, як бачиш,
+I am just an aged man.	я просто старий.
+I've simply spent my lifetime here	Я просто прожив тут усе життя
+leisurely, by breaking off	неквапливо, розірвавши
+relations with any unworldly life.	зв'язки з мирським життям.
+Okay, now you get yourself	Гаразд, тепер оговтайся.
+together. I will send you back to	Я відправлю тебе назад на
+dry land. If you don't go back	суходіл. Якщо швидко не повернешся,
+soon, some people may worry.	дехто може хвилюватися.
+-The island starts to move slowly	-Острів починає повільно рухатися,
+when the old man plays an	коли старий грає на
+unfamiliar instrument...-	незнайомому інструменті...-
+In a few minutes, you will go back	За кілька хвилин ти повернешся
+to the land from whence you came.	на землю, звідки прийшов.
+You can relax.	Можеш розслабитися.
+-The old man starts to play	-Старий починає грати
+his instrument, with eyes closed.	на інструменті, заплющивши очі.
+He is unresponsive...	Він не реагує...
+like having fallen into a world	наче поринув у світ,
+only his own.-	що належить лише йому.-
+Hm... Almost there...	Гм... Майже прибули...
+Young man, you will arrive back on	Юначе, за кілька хвилин ти повернешся на
+the mainland in a few minutes. Go carefully.	материк. Іди обережно.
+Old man, if I want to come back	Діду, якщо я захочу повернутися
+here again, how can I do it?	сюди знову, як мені це зробити?
+Hehe... Do you want to come here	Хе-хе... Ти хочеш прийти сюди
+again? Here? Where I live alone? In	знову? Сюди? Де я живу сам? На
+this small island? You are	цей маленький острів? Ти
+funny...	кумедний...
+If we are preordained to meet,	Якщо нам судилося зустрітися,
+we will meet here again,	ми зустрінемося тут знову,
+won't we? Heheheh...	правда ж? Хе-хе-хе...
+It's time to... well,	Час... що ж,
+go back safely. Someday, if you	повертатися безпечно. Якщо колись
+want to come again to meet me, you	захочеш знову прийти до мене, ти
+can endure the same seas as last	можеш витримати ті самі моря, що й минулого
+time. I won't stop you. Hehehe.	разу. Я тебе не зупинятиму. Хе-хе-хе.
+Hahaha... I didn't know that I	Ха-ха-ха... Не думав, що
+would meet you again! How did you	знову тебе зустріну! Як ти
+return?	повернувся?
+Hm... just like that?	Гм... просто так?
+Whoever hasn't come here directly	Хто сюди безпосередньо не приходив,
+would expect you to return like	той і чекав би, що ти повернешся
+that. Well.	саме так. Що ж.
+I just wanted to spend the rest of	Я просто хотів провести решту
+my life here, leisurely... I'm	життя тут, неквапливо... Мені
+interested in the world... but I'm	цікавий світ... але я йому
+no match for it...	не рівня...
+Do not look sorry for me.	Не дивись на мене з жалем.
+When you went back I didn't ask you	Коли ти повертався, я не просив тебе
+not to say anything about this	нікому не розповідати про цей
+island to others.	острів.
+If I had decided to hide where	Якби я вирішив сховатися там, де
+nobody can find... Well, you	мене ніхто не знайде... Що ж, тобі
+needn't worry too much about that	не варто надто про це хвилюватися
+now.	зараз.
+Anyway, are you troubled?	Хай там як, тебе щось турбує?
+What are you going to do?	Що ти збираєшся робити?
+Think more.	Подумай ще.
+Don't you have a way?	Хіба в тебе немає способу?
+Do that. Think carefully, the	Так і зроби. Подумай добре,
+answer is to be found...	відповідь знайдеться...
+Hoohoohoo!	Ху-ху-ху!
+To bring the Csar here and show him	Привести сюди Царя й показати йому
+everything?!? It's difficult...	все?!? Це важко...
+An evidence of whale island...	Доказ китового острова...
+That's all you need if only it	Тобі лише це й потрібно, якби воно
+existed in this island...	існувало на цьому острові...
+-The aged man closes his eyes and	-Старий заплющує очі й
+starts to play his instrument, as	починає грати на інструменті,
+he falls in thought.-	поринаючи в думки.-
+Old man, could you make one of	Діду, чи не могли б ви зробити один із
+those instruments for me? That is a	таких інструментів для мене? Це
+marvelous thing that I've seen only	дивовижна річ, яку я бачив лише
+here.	тут.
+Oh... That's a good idea.	О... Це гарна ідея.
+There isn't an instrument like this	Такого інструмента немає
+in all Moscovia! Absolutely...	в усій Moscovia! Безперечно...
+Hm... If you grant my request, I	Гм... Якщо виконаєш моє прохання, я
+will make this instrument for you.	зроблю для тебе цей інструмент.
+What is your request?	Яке ваше прохання?
+Just in time. I have always used	Якраз вчасно. Я завжди грав
+this instrument which is already	на цьому інструменті, якому вже
+over 50 years old. The body is so	понад 50 років. Корпус такий
+worn. It's not surprising that it's	зношений. Не дивно, що він
+falling apart...	розвалюється...
+It is made with strings that only	Він зроблений зі струн, що є
+exist in this place, but you can	лише в цьому місці, але інші
+get the other materials for it in	матеріали для нього можна дістати на
+the mainland.	материку.
+If you bring the materials, I can	Якщо принесеш матеріали, я
+make a new one.	зроблю новий.
+The materials are ^0000FFLog 30, Tough Vines 20, Antelope Horn 20, Sea-otter Fur 10^000000.	Матеріали: ^0000FFLog 30, Tough Vines 20, Antelope Horn 20, Sea-otter Fur 10^000000.
+I won't move the island, so you can	Я не рухатиму острів, тож ти
+find it when you come back with the	знайдеш його, коли повернешся з
+materials.	матеріалами.
+Tell me whenever you're ready, and	Скажи мені, коли будеш готовий, і
+I'll send you back to the	я відправлю тебе назад на
+mainland.	материк.
+Okay, are you ready to go back to the mainland?	Гаразд, ти готовий повернутися на материк?
+What are the materials?	Які матеріали?
+I am ready.	Я готовий.
+You should bring these materials:	Тобі треба принести такі матеріали:
+^0000FFLog 30, Tough Vines 20, Antelope Horn 20, Sea-otter Fur 10^000000.	^0000FFLog 30, Tough Vines 20, Antelope Horn 20, Sea-otter Fur 10^000000.
+I see. If so, let's go.	Зрозуміло. Якщо так, ходімо.
+Oh... Did you get all the	О... Ти дістав усі
+materials?	матеріали?
+You found the right materials.	Ти знайшов правильні матеріали.
+Okay, I will start to make the	Гаразд, я почну робити
+instrument.	інструмент.
+Wait for a moment until I make the	Зачекай хвилинку, поки я
+instrument successfully.	успішно зроблю інструмент.
+Ugh... We need more materials...	Ох... Нам потрібно більше матеріалів...
+We need ^0000FFLog 30, Tough Vines 20, Antelope Horn 20, Sea-otter Fur 10^000000.	Нам потрібні ^0000FFLog 30, Tough Vines 20, Antelope Horn 20, Sea-otter Fur 10^000000.
+What will you do? Will you go back	Що ти робитимеш? Повернешся
+to the mainland to find the	на материк шукати
+I have succeeded in making the	Мені вдалося зробити
+instrument! Here you are. It's yours.	інструмент! Ось, тримай. Він твій.
+This instrument is called a Gusli.	Цей інструмент називається Gusli.
+This is a traditional instrument	Це традиційний інструмент,
+which comes from a faraway land of	що походить із далекої землі
+the ancestors of Moscovia.	предків Moscovia.
+I am the last person who has	Я остання людина, що
+learned it in this land.	навчився грати на ньому в цьому краї.
+So, indeed... This is a very	Тож справді... Це дуже
+special item here, that only we	особлива річ, яка є лише
+have.	в нас.
+If you show this to the good Csar,	Якщо покажеш це доброму Цареві,
+he can believe your story about the	він повірить твоїй історії про
+island. Everything is going to be	острів. Усе буде
+well.	гаразд.
+So, what will you do now?	То що ти тепер робитимеш?
+How would I get back here?	Як мені повернутися сюди?
+I want to learn the Gusli.	Я хочу навчитися грати на Gusli.
+Go back to the mainland.	Повернутися на материк.
+You are my friend now,	Тепер ти мій друг,
+and you have this instrument.	і в тебе є цей інструмент.
+Whenever you want to come back	Щоразу, коли захочеш повернутися
+here again, just play the Gusli	сюди знову, просто заграй на Gusli
+at the docks of Moscovia.	на пристані Moscovia.
+Even if it's difficult to play it	Навіть якщо грати на ньому важко,
+well, because you may not yet know	бо ти, можливо, ще не знаєш,
+how to play it, it's not a problem.	як на ньому грати, це не проблема.
+Just make a sound.	Просто видобудь звук.
+This island... this whale... can	Цей острів... цей кит... може
+perceive the sound of a Gusli from	відчути звук Gusli з
+an endless distance away.	безмежної відстані.
+If you play this instrument,	Якщо заграєш на цьому інструменті,
+wherever you are, I'll go to you	хоч би де ти був, я прийду до тебе
+with this island. Only if you are a	з цим островом. Тільки якщо ти
+friend... heheh.	друг... хе-хе.
+You really want to...	Ти справді хочеш...
+learn this instrument...	навчитися грати на цьому інструменті...
+Well... it's hard to learn	Що ж... важко навчитися
+in such a short time...	за такий короткий час...
+It's okay if you can't play this	Нічого, якщо ти не зможеш грати на цьому
+instrument. I already made it for you.	інструменті. Я вже зробив його для тебе.
+But I can teach you how	Але я все одно можу навчити тебе,
+to play it anyway.	як на ньому грати.
+I can't be too sure, though	Хоча я не надто певен,
+because I have never taught others.	бо ніколи не навчав інших.
+Okay. If you are ready to play the	Гаразд. Коли будеш готовий грати на
+Gusli, let me know.	Gusli, дай мені знати.
+I see. Okay, let's go.	Зрозуміло. Гаразд, ходімо.
+Whenever you want to come back here	Щоразу, коли захочеш повернутися сюди
+again, play the Gusli at the docks	знову, заграй на Gusli на пристані
+of Moscovia.	Moscovia.
+It's not completed yet. Please wait a little longer.	Він ще не готовий. Будь ласка, зачекай ще трохи.
+Are you ready to learn the Gusli?	Ти готовий вчитися грати на Gusli?
+Please equip the Gusli.	Будь ласка, вдягни Gusli.
+Hm... Very well.	Гм... Дуже добре.
+At first, look at me how I play,	Спершу подивися, як граю я,
+then you play it slowly.	а потім грай повільно.
+Do not hurry,	Не поспішай,
+keep your composure,	зберігай спокій,
+just look carefully,	просто уважно дивися
+and follow me slowly.	й повільно повторюй за мною.
+Oh! Ooh... Your hands are really good. You are surely talented with a music instrument.	О! О-ох... У тебе справді гарні руки. У тебе безперечно талант до музичних інструментів.
+I heard that there are some adventurers in the mainland... that like playing instruments and singing songs! You must be one of them...	Я чув, що на материку є шукачі пригод... які люблять грати на інструментах і співати пісні! Ти, мабуть, один із них...
+This may go faster than I expected.	Може, це піде швидше, ніж я думав.
+Okay, it's time for your turn. Play it. Play the song that I played.	Гаразд, тепер твоя черга. Грай. Зіграй мелодію, яку зіграв я.
+Oh! You are good at playing the	О! Ти добре граєш на
+Gusli! In such a short time... you	Gusli! За такий короткий час... ти
+are great!	чудовий!
+You've done well. I don't need to	Ти добре впорався. Мені більше не треба
+teach you anymore. Your ability	тебе навчати. Твоя майстерність
+will be improved with more practice.	зростатиме з практикою.
+Now go back to the mainland and	А тепер повертайся на материк і
+play the Gusli for our dear Csar.	заграй на Gusli для нашого любого Царя.
+With your ability to play, surely	З твоїм умінням грати ти неодмінно
+you can win the admiration of all.	зможеш викликати загальне захоплення.
+Um, a little bit greenhorn...	Е-е, трохи незграбно...
+Do not play that way.	Не грай так.
+Take more time to concentrate while	Більше зосереджуйся,
+you play.	коли граєш.
+Practice more on your own.	Потренуйся ще сам.
+I will check on you again.	Я ще перевірю тебе.
+If you practice, you will be good	Якщо тренуватимешся, швидко навчишся
+at it in no time.	добре грати.
+Okay, it's time for your turn. Play	Гаразд, тепер твоя черга. Грай.
+it. Play the song that I played.	Зіграй мелодію, яку зіграв я.
+Um... Your preparations are not	Е-е... Ти погано підготувався.
+good. You're not holding the	Ти неправильно тримаєш
+instrument correctly. Equip it	інструмент. Вдягни його
+properly, and then you can learn.	як слід, і тоді зможеш вчитися.
+Tell me again when you are prepared	Скажи мені знову, коли будеш готовий
+to play the Gusli correctly.	правильно грати на Gusli.
+Um... You did well.	Е-е... Ти добре впорався.
+with your ability, you can	з твоїм умінням ти неодмінно
+absolutely play it wonderfully.	зможеш чудово грати.
+Cheer up.	Не сумуй.
+Good. Let's play again. Play the	Добре. Зіграймо ще раз. Зіграй
+song that I played.	мелодію, яку зіграв я.
+This is the Whale Island.	Це Китовий Острів.
+I don't know how you came here.	Не знаю, як ти сюди потрапив.
+If you want, I can send you back	Якщо хочеш, я можу відправити тебе назад
+to the mainland. What'll it be?	на материк. Що скажеш?
+Venture into the unknown.	Вирушити в невідоме.
+Well, well... Do as you please.	Ну-ну... Роби як знаєш.
+If so, I will take a rest.	Якщо так, я відпочину.
+Oh, if you want, I can	О, якщо хочеш, я можу
+guide you to a good place for you.	провести тебе до гарного для тебе місця.
+There are some lands...	Є землі...
+untouched and mysterious...	незаймані й таємничі...
+around Moscovia...	довкола Moscovia...
+If you want, I'll send you there. What do you think of that?	Якщо хочеш, я відправлю тебе туди. Що скажеш?
+Consider it.	Подумаю.
+Ok, please send me there.	Гаразд, будь ласка, відправте мене туди.
+Long time, no see!	Давно не бачилися!
+You probably like the island, don't you?	Тобі, мабуть, подобається острів, так?
+Please stay and take a rest.	Будь ласка, залишайся й відпочинь.
+Or if you want, I can send you back	А якщо хочеш, я можу відправити тебе назад
+Good. I will go to the place	Добре. Я піду до того місця
+right way.	одразу.
+A old man started to play a instrument	Старий почав грати на інструменті,
+closing his eyes.	заплющивши очі.
+And then he didn't any answer so, looks like	А потім не відповідав, наче
+falling down to only his world.	поринув у світ, що належить лише йому.
+[Csar Alexsay III]	[Цар Олексій III]
+So many people saw you	Стільки людей бачили, як ти
+meet with Baba Yaga!	зустрічався з Бабою-Ягою!
+The guilt which must be felt, when	Яка провина, коли
+meeting secretly with a witch...	таємно зустрічаєшся з відьмою...
+For that, we indict capital	За це ми присуджуємо смертну
+punishment without any just trial!	кару без жодного справедливого суду!
+But you are a stranger to these	Але ти чужинець у цих
+lands... So I will hold you in special trial.	краях... Тож я влаштую тобі особливий суд.
+If you have anything to say...	Якщо маєш що сказати...
+spare me no detail.	не шкодуй подробиць.
+Explain the circumstances.	Пояснити обставини.
+-Talk about what happened with Baba	-Розповісти про те, що сталося з Бабою
+Yaga, and move forward with the plan.-	-Ягою, і продовжити план.-
+Hm-hm, that's an embarrassing story...	Гм-гм, яка ніякова історія...
+But if you are telling the	Але якщо ти кажеш
+truth, my people will be pleased.	правду, мій народ буде задоволений.
+Okay, Bring to me	Гаразд, принеси мені
+any evidence, to believe	доказ, щоб я повірив
+what you are saying.	у те, що ти кажеш.
+You killed the Baba Yaga!!	Ти вбив Бабу-Ягу!!
+If this is true, bring	Якщо це правда, принеси
+me Yaga's Pestles.	мені Yaga's Pestle.
+If you do, I will make	Якщо принесеш, я подбаю,
+sure no one ever doubts you.	щоб ніхто ніколи в тобі не сумнівався.
+Show the Yaga's Pestles.	Показати Yaga's Pestle.
+Do nothing.	Нічого не робити.
+Yes, Here you are.	Так, ось вони.
+-Offered the Yaga's Pestles.-	-Ти подаєш Yaga's Pestle.-
+Hm.. You do have them.	Гм.. Вони таки в тебе є.
+For the time being, I will admit	Поки що я визнаю,
+that you are coming and going to	що ти ходиш туди й назад, щоб
+hunt Baba Yaga.	полювати на Бабу-Ягу.
+But do not engage in doubtable	Але не роби нічого підозрілого,
+behavior that would instigate my	що спонукало б мій
+people to act in a strange way!	народ поводитися дивно!
+If you do that, I will arrest you immediately!	Якщо зробиш, я негайно тебе заарештую!
+So take care of yourself.	Тож бережи себе.
+And, when you succeed in	І коли тобі вдасться
+banishing winter with magic,	вигнати зиму магією,
+announce that to me immediately.	негайно повідом мені.
+I said to bring me	Я ж сказав принести мені
+40 Yaga's Pestles	40 Yaga's Pestle
+from the Baba Yaga.	від Баби-Яги.
+Did you bring some evidence to	Ти приніс докази, щоб
+resolve your issue of doubt, traveler?	розвіяти сумніви щодо себе, мандрівнику?
+I am confused.	Я розгублений.
+Good,	Добре,
+I won't doubt you anymore.	я більше в тобі не сумніватимуся.
+Because you've proven yourself,	Оскільки ти довів себе,
+you can remain a free traveler.	можеш лишатися вільним мандрівником.
+Surely, I hate cooperating with Baba Yaga.	Звісно, я ненавиджу співпрацювати з Бабою-Ягою.
+But if my people are happy	Але якщо мій народ буде щасливий
+after the work you do,	після твоєї роботи,
+I am also pleased.	я теж задоволений.
+Your items do not match the	Твоїх предметів не збігається з
+count of 40 Yaga's Pestles.	кількістю 40 Yaga's Pestle.
+Did you forget the amount,	Ти забув кількість,
+or did you wish to lie to me...	чи хотів мені збрехати...
+I will treat that as a joke!	Я сприйму це як жарт!
+A kind of sarcasm!	Як різновид сарказму!
+You go away now and bring some	А тепер іди й принеси
+evidence to certify your innocence.	доказ своєї невинуватості.
+Are you here to tease me?	Ти прийшов мене дражнити?
+It'd be great if I stayed put, for	Було б чудово, якби я лишався на місці,
+the good of both me and my people.	заради блага і мого, і мого народу.
+I don't want to see the Baba Yaga	Я не хочу бачитися з Бабою-Ягою
+personally.	особисто.
+So, I want you to 	Тож я хочу, щоб ти
+take my place for that.	зайняв для цього моє місце.
+Please help Baba Yaga	Будь ласка, допоможи Бабі-Язі
+to seize the summer.	захопити літо.
+Are you here for...	Ти прийшов по...
+I already heard about the	Я вже чув про
+weather from the minister.	погоду від міністра.
+Actually, I was a little	Власне, я був трохи
+dissatisfied with the doing	незадоволений тим, що
+of witchcraft at the center	відьомство творилося посеред
+of the square...	площі...
+But... I can admit it was good work.	Але... Я можу визнати, що це була гарна робота.
+Everyone hates the cold winter.	Усі ненавидять холодну зиму.
+Now, the winter will not	Тепер зима більше не
+come anymore! So, I'm very pleased.	настане! Тож я дуже задоволений.
+I want to give you something	Я хочу дати тобі дещо
+in the name of the people.	від імені народу.
+Here, take it.	Ось, візьми.
+I give it as an atonement	Я даю це як спокуту,
+to make my people happy.	щоб мій народ був щасливий.
+Stay here as long as you want, and	Залишайся скільки хочеш і
+enjoy yourself to the fullest this summer.	насолоджуйся цим літом сповна.
+Welcome to Moscovia!	Ласкаво просимо до Moscovia!
+I am the ruler, Csar Aleksay III, of Moscovia.	Я правитель Moscovia, Цар Олексій III.
+Go back to your hometown and talk about the beauty of Moscovia! Talk about my great government to all the people of the lands!	Повертайся до рідного міста й розповідай про красу Moscovia! Розповідай усім людям у всіх краях про моє велике правління!
+A foreign traveler...?	Чужоземний мандрівник...?
+ Do you have something to tell me?	 Ти хочеш мені щось сказати?
+If it is not important,	Якщо це неважливо,
+have an audience with the Prime Minister first.	спершу отримай аудієнцію в Прем'єр-міністра.
+Oh, are you the traveler who told me about an interesting adventure story...	О, ти той мандрівник, що розповів мені цікаву історію про пригоди...
+Not only are you not from Moscovia, but also... you have found the moving island, which only existed in legends! I want to hear details...	Ти не лише не з Moscovia, а ще й... знайшов мандрівний острів, що існував лише в легендах! Я хочу почути подробиці...
+Let's hear it...	Послухаймо...
+Tell me quickly.	Розповідай швидше.
+I'm anxious to know the truth about the island...	Мені не терпиться дізнатися правду про острів...
+Tell the story all the while.	Розповідати історію весь цей час.
+Surely, an interesting story... But it sounds so unbelievable! What do you think, Prime Minister?	Звісно, цікава історія... Але звучить так неймовірно! Що скажете, Прем'єр-міністре?
+[Prime Minister Dmitree]	[Прем'єр-міністр Дмитрій]
+It doesn't sound like a lie,	Не схоже на брехню,
+but it's difficult to believe	але важко повірити
+completely. I mean, I've known	повністю. Тобто я знав,
+a whale to be huge, but...	що кит величезний, але...
+a person living there...	людина, що там живе...
+water streaming...	вода, що тече...
+and a tree growing on it...!!!	і дерево, що на ньому росте...!!!
+I agree. I have heard many kinds of mysterious adventure stories, but this sounds like an absurd story!	Згоден. Я чув багато таємничих історій про пригоди, але ця звучить як безглузда казка!
+Not to mention that it's happened near my nation. Unbelievable!	Не кажучи вже про те, що це сталося поблизу моєї держави. Неймовірно!
+But Csar... In my memory,	Але, Царю... Наскільки я пам'ятаю,
+I heard that exactly, the	я чув саме таке, коли востаннє
+last time a story was told	розповідали історію
+about the mysterious moving island. But there was a musical instrument...which an old man played.	про таємничий мандрівний острів. Але там був музичний інструмент...на якому грав старий.
+Really? Tell me the details.	Справді? Розкажи подробиці.
+Surely, I have heard the same	Звісно, я чув ту саму
+story, as told in the legends	історію, як розповідають легенди
+of our ancestors; about an old man who lived there.	наших предків; про старого, що там жив.
+Hm. There are many doubtful points. Ordinarily, I would give you a big prize, but in this case, it is difficult to believe.	Гм. Тут багато сумнівного. Зазвичай я дав би тобі велику нагороду, але в цьому разі важко повірити.
+Bring me something to prove	Принеси мені щось, що доведе
+the existence of the whale.	існування кита.
+If you do, I will give you a big prize.	Якщо принесеш, я дам тобі велику нагороду.
+But if you don't,	Але якщо ні,
+I will punish you for your lies! Bring this instrument that supposedly an old man has.	я покараю тебе за брехню! Принеси той інструмент, що нібито є в старого.
+Csar... This is a foreigner...	Царю... Це чужоземець...
+No disrespect was meant to you.	Він не хотів вам неповаги.
+Perhaps a little more generosity is in order?.	Може, варто бути трохи великодушнішим?.
+No way! If the story is not true, many other foreign travelers who pass by this land will disrespect me like this... What would you have me do?	Нізащо! Якщо історія неправдива, багато інших чужоземних мандрівників, що проходять цією землею, так само мене зневажатимуть... Що ж мені робити?
+You got it, traveler?	Зрозумів, мандрівнику?
+You have a heavy responsibility.	На тобі важка відповідальність.
+Bring evidence of this whale island to me, to provide me with some relief. Now go.	Принеси мені доказ цього китового острова, щоб мені полегшало. А тепер іди.
+I'm tired... I want to take a rest, so... leave.	Я втомився... Хочу відпочити, тож... іди.
+Just think about finding the whale island...	Думай лише про те, як знайти китовий острів...
+Oh. You've come back...	О. Ти повернувся...
+Hm. Did you find something to bring	Гм. Ти знайшов щось, що можна принести
+to me from the whale island?	мені з китового острова?
+Did you bring the instrument?	Ти приніс інструмент?
+A Gooselri? Which only exists	Gooselri? Що існує лише
+in the whale island? Let's see.	на китовому острові? Подивимося.
+Oh... Is this instrument... a Gooselri?	О... Невже цей інструмент... Gooselri?
+Actually, Csar, I believe it is	Власне, Царю, гадаю, він
+called a Gusli.	називається Gusli.
+Oh. Prime Minister, is this the	О. Прем'єр-міністре, це той
+correct instrument from the	самий інструмент із
+legends, then?	легенд?
+I can't be sure, but this is	Не можу бути певен, але це
+definitely an instrument never seen	безперечно інструмент, якого ніколи не бачили
+in our lands before.	на наших землях.
+Hm. This is also my first time	Гм. Я теж уперше
+seeing this kind of musical	бачу такий музичний
+instrument. So mysterious... Hey!	інструмент. Такий таємничий... Гей!
+Can you play it?	Ти вмієш на ньому грати?
+I can play.	Я вмію грати.
+I can't play it.	Я не вмію на ньому грати.
+You can play it!	Ти вмієш грати!
+Good, play it right away!	Добре, грай негайно!
+Um... What is this? Do you mock me?	Е-е... Що це? Ти з мене глузуєш?
+You are so impudent... You...!	Ти такий зухвалий... Ти...!
+Csar... Calm down, please.	Царю... Заспокойтеся, будь ласка.
+If you are quick to anger by such a	Якщо ви так швидко гніваєтеся через таку
+lowly person, it will become a	нікчемну людину, це стане
+problem of prestige for you.	проблемою для вашого престижу.
+Agh... I agree with you.	Агх... Згоден.
+You. Give a proper prize to the	Ти. Дай гідну нагороду
+adventurer and send them on their way.	шукачеві пригод і відпусти його.
+How can I re...reward...?	Як мені на...нагородити...?
+I ordered you instead Prime	Я наказав тобі, Прем'єр-
+Minister, to make this poor player	міністре, щоб цей жалюгідний музика
+disappear from in front of my eyes,	зник з моїх очей,
+You should be grateful for the	Ти маєш бути вдячний за
+Csar's mercy... impudent	милість Царя... зухвалий
+traveler...	мандрівнику...
+Even though I regard as your effort for the time so, award you. Take it and go out.	Хоч я й зважаю на твої зусилля, нагороджую тебе. Бери й іди.
+Um... That's too bad.	Е-е... Дуже шкода.
+I see... Will I ever believe...	Зрозуміло... Чи повірю я колись...
+Thanks for your efforts.	Дякую за твої зусилля.
+Hey, Prime Minister,	Гей, Прем'єр-міністре,
+reward this traveler.	нагородь цього мандрівника.
+How can I reward the traveler?	Як мені нагородити мандрівника?
+I leave the matter in your hands;	Залишаю це на твій розсуд;
+it's up to you. I will take a	вирішуй сам. Я
+rest.	відпочину.
+The Csar didn't take pleasure in	Як я й очікував, Цареві не сподобалася
+your story, as I expected.	твоя історія.
+Even though I regard as your effort for the time so, award you. Take it.	Хоч я й зважаю на твої зусилля, нагороджую тебе. Бери.
+What are you doing? Can you play it	Що ти робиш? Ти можеш грати,
+without even holding the musical instrument???	навіть не тримаючи музичного інструмента???
+Don't be impudent with me! Do it right!	Не зухвалься зі мною! Роби як слід!
+Oh you come...hum did you find	О, ти прийшов...гм, ти знайшов
+something to satisfy me	щось, що мене вдовольнить,
+at the whale island?	на китовому острові?
+Actually, Csar, I believe it is called a Gusli.	Власне, Царю, гадаю, він називається Gusli.
+Yes. I learned how to play it at Whale Island.	Так. Я навчився грати на ньому на Китовому Острові.
+Oh! Oh!... You can play it!	О! О!... Ти вмієш на ньому грати!
+Play it right away. I wonder about its sound.	Грай негайно. Мені цікаво, як він звучить.
+-When the music of the Gusli is	-Коли лунає музика
+played, all the people in the	Gusli, усі люди в
+Csar's Palace fall in with the tune.-	Царському Палаці підхоплюють мелодію.-
+Oh! I can't hear without tears.	О! Я не можу слухати без сліз.
+That's a sad tune.	Яка сумна мелодія.
+That's right, Csar.	Саме так, Царю.
+I have never heard a sad tune such as this.	Я ніколи не чув такої сумної мелодії.
+Kh-huk. Sniff.	Кх-хук. Шмиг.
+Huk... You. Give a big prize to	Хук... Ти. Дай велику нагороду
+this traveler!	цьому мандрівникові!
+Hukhuk... Sniff. How can I reward this?	Хук-хук... Шмиг. Як мені нагородити?
+I leave this matter in your hands.	Залишаю це на твій розсуд.
+Give a proper prize to whom has	Дай гідну нагороду тому, хто
+Shown me a great story and	показав мені чудову історію й
+beautiful music.	прекрасну музику.
+I express thanks to you on behalf	Висловлюю тобі подяку від імені
+of our dear Csar and all the people	нашого любого Царя й усіх людей
+in his palace. I will reward your	у його палаці. Я винагороджу твої
+efforts, in the name of the Csar.	зусилля від імені Царя.
+But you... Where do you keep the	Але ти... Де ти тримаєш
+instrument which you are to show me?	інструмент, який маєш мені показати?
+Don't you need to be holding the instrument, in order to play it???	Хіба тобі не треба тримати інструмент, щоб на ньому грати???
+I'm sorry. I will be ready now, and try again to play it.	Вибачте. Я зараз підготуюся й спробую зіграти ще раз.
+What happen... If you have special things go out.	Що сталося... Якщо в тебе немає особливих справ, іди.
+Um... You are a traveler as I saw.	Е-е... Ти мандрівник, як я бачу.
+If you have special things, don't interfere my rest.	Якщо в тебе немає особливих справ, не заважай мені відпочивати.
+Oh... You. ~	О... Ти. ~
+Nice to see you again.	Радий знову тебе бачити.
+I want for you to sometimes stop by here and play some music for me. ~	Я хочу, щоб ти іноді заходив сюди й грав для мене музику. ~
+Welcome to Moscovia,	Ласкаво просимо до Moscovia,
+I am Csar Alexsay the Third.	я Цар Олексій Третій.
+Go back to your hometown and tell everyone about the beauty of Moscovia,	Повертайся до рідного міста й розповідай усім про красу Moscovia
+and my great government.	та моє велике правління.
+You are in trouble if	У тебе будуть неприємності, якщо
+you conspire against the Csar,	змовишся проти Царя,
+so, make your actions carefully,	тож будь обережний у своїх діях,
+and if you want to clean yourself	а якщо хочеш очиститися
+from suspicion... do everything you	від підозри... роби все, що
+can to prove your innocence.	можеш, щоб довести свою невинуватість.
+You have just cleared your name,	Ти щойно очистив своє ім'я,
+but... we don't trust you wholly yet.	але... ми ще не довіряємо тобі повністю.
+I can't trust you, but...	Я не можу тобі довіряти, але...
+if you succeed in taking hold of	якщо тобі вдасться захопити
+the summer... I might be able to.	літо... можливо, зможу.
+We know that you mean well.	Ми знаємо, що ти маєш добрі наміри.
+But we can't fully trust you,	Але ми не можемо повністю тобі довіряти,
+so we kept an eye on your movements.	тож стежили за твоїми рухами.
+I heard that you performed	Я чув, що ти творив
+witchcraft at the palace square...	чаклунство на палацовій площі...
+so, I ordered scholars to	тож я наказав ученим
+investigate the weather.	дослідити погоду.
+The results from taking observation	Спостереження за погодою
+of the weather, are the reducing	показали меншу
+change of temperature, and that the	зміну температури, а
+highest temperature is now stabilized.	найвища температура тепер стабілізувалася.
+I don't know what this may mean, by	Не знаю, що це може означати
+way of principle, but I've decided	з погляду принципу, але я вирішив
+to admit the facts.	визнати факти.
+Already, our dear Csar knows.	Наш любий Цар уже знає.
+I finished the report.	Я закінчив доповідь.
+Go and announce it to him.	Іди й повідом йому.
+You are a foreign traveler. This is the Moscovia Palace, home of Csar Aleksay the Third. Extending your every courtesy here... is not bad manners.	Ти чужоземний мандрівник. Це Палац Moscovia, дім Царя Олексія Третього. Виявляти тут усіляку чемність... не є поганими манерами.
+Traveler, why have you come to the Csar's Palace?	Мандрівнику, чому ти прийшов до Царського Палацу?
+Just to look around.	Просто роззирнутися.
+To see the dear Csar.	Побачити любого Царя.
+If so... look around with caution. Do not bother the Csar.	Якщо так... роззирайся обережно. Не турбуй Царя.
+Moscovia welcomes all travelers such as yourself!	Moscovia вітає всіх мандрівників, як ти!
+Marvelously, our dear Csar likes it very much when interesting stories are often told to him.	На диво, наш любий Цар дуже любить, коли йому часто розповідають цікаві історії.
+Did you come to see our dear Csar? If so, tell me your business with him in advance.	Ти прийшов побачити нашого любого Царя? Якщо так, заздалегідь скажи мені свою справу до нього.
+I'd like to say hello.	Я хотів би привітатися.
+I have an adventure story for him.	У мене для нього історія про пригоди.
+I will tell him directly about your business. You don't need to worry yourself with the Csar.	Я сам безпосередньо скажу йому про твою справу. Тобі не треба турбуватися через Царя.
+I wonder what sort of things have happened to you... The Csar will be very pleased to hear your stories.	Цікаво, що з тобою траплялося... Цар буде дуже радий почути твої історії.
+I will admit you. If our dear Csar is satisfied with your story, he will give you a big prize.	Я тебе пропущу. Якщо нашого любого Царя вдовольнить твоя історія, він дасть тобі велику нагороду.
+I already announced you,	Я вже оголосив про тебе,
+so go see him and speak to him directly.	тож іди до нього й говори з ним безпосередньо.
+Now, our dear Csar needs a rest.	Зараз наш любий Цар потребує відпочинку.
+You should do your duty and go find the whale island.	Тобі слід виконати свій обов'язок і знайти китовий острів.
+Ah! You've come back.	А! Ти повернувся.
+I will request for you to see him immediately.	Я негайно попрошу, щоб тебе прийняли.
+I don't want to hear your terrible 	Я не хочу більше слухати твого жахливого
+performance anymore so, go out away.	виконання, тож іди геть.
+What's up? Dear Chare is taking a rest.	Що таке? Любий Цар відпочиває.
+If you have nothing special, go out.	Якщо в тебе немає нічого особливого, іди.
+Your Gusli performance was so touching.	Твоє виконання на Gusli було таким зворушливим.
+Unforgettable! Whenever you are here, please allow us to hear that tune again.	Незабутнім! Щоразу, коли будеш тут, будь ласка, дай нам знову почути ту мелодію.
+You are a foreign traveler. This is a palace	Ти чужоземний мандрівник. Це палац,
+which lives Alexei the Third.	де живе Олексій Третій.
+Extend you every courtesy don't not bad manner.	Виявляй усіляку чемність і не поводься погано.
+-Watching the sea from the docks,	-Дивлячись на море з пристані,
+it suddenly dawns upon you that you	ти раптом пригадуєш
+have memories from Whale Island.-	спогади з Китового Острова.-
+Stop by the whale island?	Завітати на китовий острів?
+Go to Whale Island.	Вирушити на Китовий Острів.
+Stay put.	Лишитися на місці.
+-Slowly, your hands are on the	-Твої руки повільно лягають на
+Gusli, and the playing starts...	Gusli, і починається гра...
