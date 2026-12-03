@@ -43019,3 +43019,57 @@ Oridecon, in that order, in the	Oridecon саме в такому порядку.
 center. Then you must arrange	Потім розкладіть
 the enchanted Gemstones to	зачаровані самоцвіти, щоб
 rebuild the Guardian Stone.^000000	відбудувати Камінь-охоронець.^000000
+[Enchanter]	[Зачарувальник]
+I can put a hidden enchantment into your equipment.	Я можу вкласти у твоє спорядження приховані чари.
+Refine and cards stay. A failed try costs only the zeny, never the item.	Заточка й карти лишаються. Невдала спроба коштує лише зені, а не річ.
+Enchant an item	Зачарувати річ
+Re-roll an enchantment	Перекинути чари
+How does it work?	Як це працює?
+An enchantment goes into a hidden cell of the item: the card cells above its own slots.	Чари лягають у приховану комірку речі — у комірки карт понад її власні слоти.
+An item without slots has 4 such cells, with 1 slot - 3, with 2 slots - 2, with 3 slots - 1.	У речі без слотів таких комірок 4, з 1 слотом — 3, з 2 слотами — 2, з 3 слотами — 1.
+The Apprentice Craftsman's stone counts as the first cell.	Камінь Учня майстра вважається першою коміркою.
+Cell 1: 100,000 zeny, it always works.	Комірка 1: 100,000 зені, завжди вдається.
+Cell 2: 300,000 zeny, success chance 70%.	Комірка 2: 300,000 зені, шанс успіху 70%.
+Cells 3 and 4: 500,000 zeny each, success chance 40%.	Комірки 3 і 4: по 500,000 зені, шанс успіху 40%.
+The further the cell, the stronger the enchantment.	Що далі комірка, то сильніші чари.
+The bonus is random and depends on the kind of item. The same bonus never comes twice on one item.	Бонус випадковий і залежить від типу речі. Однаковий бонус двічі на одну річ не випадає.
+A re-roll puts a new random enchantment into a cell you choose, at that cell's price. It always works.	Перекидання кладе нові випадкові чари в обрану комірку за ціною цієї комірки. Завжди вдається.
+I don't enchant forged, named, rented or MVP items.	Я не зачаровую ковані, іменні, орендовані й MVP-речі.
+You have nothing I have enchanted.	У тебе немає речей, які я зачаровував.
+You have no item I can enchant, or every hidden cell of it is taken.	У тебе немає речі, яку я можу зачарувати, або всі її приховані комірки зайняті.
+It has no enchantment yet.	На ній ще немає чарів.
+Which enchantment shall I replace?	Які чари замінити?
+Cells 3 and 4: 500,000 zeny each, it always works for a re-roll.	Комірки 3 і 4: по 500,000 зені, перекидання завжди вдається.
+Go ahead	Давай
+There is no enchantment left that this item doesn't have already.	Не лишилося чарів, яких ця річ ще не має.
+It didn't take this time. Your item is unharmed.	Цього разу не вийшло. Твоя річ ціла.
+Something went wrong, I can't enchant this item. Here is your zeny back.	Щось пішло не так, я не можу зачарувати цю річ. Ось твої зені назад.
+Done! The new enchantment:	Готово! Нові чари:
+[Apprentice Craftsman]	[Учень майстра]
+I am in charge of Enchanting Armors. Simply put, I've been studying ways to power-up armor.	Я відповідаю за зачарування броні. Простіше кажучи, я вивчаю, як посилити броню.
+If by any chance, you would want to enchant your armor, bring me 400,000 zeny and the armor you want to enchant and you are all set to go.	Якщо раптом захочеш зачарувати броню, принеси 400,000 зені й броню, яку хочеш зачарувати, — і все готово.
+I've been studying ways to enhance an armor to maximize its capability.	Я вивчаю, як посилити броню, щоб розкрити всі її можливості.
+Enchanting is an awesome skill that infuses a mysterious status powers into the armor's hidden socket.	Зачарування — чудове вміння, що вкладає таємничу силу характеристик у приховане гніздо броні.
+However, you have to keep in mind that if there are two armors of the same kind in your possession, the Enchantment will be applied in the order they are placed in your inventory.	Але пам'ятай: якщо в тебе дві однакові броні, зачарування піде на ту, що стоїть першою в інвентарі.
+In that case, the Enchantment may be applied to an item which you didn't mean to Enchant. So just bring ^5555ffONE Armor^000000 you want enchanted to be safe...	Тоді чари можуть лягти не на ту річ. Тож для певності принось ^5555ffОДНУ броню^000000, яку хочеш зачарувати...
+I'm not responsible for what would happen if you have more than one of the same kind in your inventory.	Я не відповідаю за наслідки, якщо в інвентарі кілька однакових речей.
+Non Slotted Armor.	Броня без слотів.
+Slotted Armor.	Броня зі слотом.
+High Grade Armor.	Броня високого ґатунку.
+Please come back when you have any interest in enchanting your armor.	Приходь, коли захочеш зачарувати броню.
+Hmm? There's nothing to be enchanted!	Гм? Тут нічого зачаровувати!
+Please come back with just ONE equipment to be enchanted.	Приходь лише з ОДНІЄЮ річчю для зачарування.
+This armor is only rented. I can't put a socket into somebody else's property.	Ця броня лише орендована. Я не можу робити гніздо в чужій речі.
+Please take the armor off first.	Спершу зніми броню.
+Socket enchant will cost you 400,000 zeny. And there will be a random option enchanted. Of course, there is a chance that the enchant fails.	Зачарування коштуватиме 400,000 зені, бонус буде випадковий. Звісно, воно може й не вдатися.
+Don't worry, the Refine Level and the Cards of your armor stay as they are.	Не хвилюйся, заточка й карти броні лишаться як є.
+^ff5555If the enchant fails, the zeny is gone.^000000	^ff5555Якщо зачарування не вдасться, зені пропадуть.^000000
+An enchant the armor already has will be replaced.	Чари, що вже є на броні, буде замінено.
+Do you still want to try an Enchant?	Усе ще хочеш спробувати?
+Hmm... Let me think it over.	Гм... Дай подумати.
+Go ahead.	Давай.
+Well, I can't blame you. Safety first, eh?	Що ж, не дорікатиму. Безпека понад усе, так?
+Now you have a nice day.	Гарного дня.
+Quite of an adventurer huh? Well, shall we?	Справжній шукач пригод, га? Ну що, почнімо?
+Well that's too bad.	Ох, шкода.
+The requested equipment has failed to enchant.	Зачарувати цю річ не вдалося.
