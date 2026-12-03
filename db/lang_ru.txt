@@ -124257,3 +124257,303 @@ Is he really going to return the Heroic Emblem?	Он правда собирается вернуть Her
 I can't believe it.	Не могу поверить.
 I won't recognize you as a Hero.	Я не признаю тебя Героем.
 He forgets even the most basic things.	Он забывает даже самые простые вещи.
+How can he be called warrior... Humans!!	Как его можно звать воином... Люди!!
+Go to the west forest now.	Иди сейчас в западный лес.
+I want you to pass the trial again...!	Я хочу, чтобы ты снова прошёл испытание...!
+Milk, Cheese,	Milk, Cheese,
+Old Frying Pans,	Old Frying Pan,
+Pieces of Cake...	Piece of Cake...
+Th-that's everything	Э-это всё, что мне
+I need to make lunch for	нужно, чтобы сделать обед
+my friends in the Factory!	моим друзьям на Заводе!
+Well, I did promise to help you.	Что ж, я обещал помочь.
+I must have confused	Я, наверное, перепутал
+you with someone else.	вас с кем-то другим.
+You see, I've been asking	Понимаете, я прошу
+adventurers that have been	искателей приключений, которые
+passing through to provide	проходят мимо, дать
+me with food supplies so that	мне продукты, чтобы
+I can make lunch for my friends	я мог сделать обед своим друзьям,
+that are working in Einbroch.	которые работают в Einbroch.
+To... Bother you.	Чтобы... Вас побеспокоить.
+^3355FFAs if entranced,	^3355FFСловно заворожённый,
+Kasis continues to	Kasis не сводит
+stare at the Milk, Cheese	глаз с Milk, Cheese,
+Old Frying Pans and Pieces	Old Frying Pan и Piece
+of Cake that you are carrying.^000000	of Cake, что вы несёте.^000000
+You can have these if you want.	Можете взять это, если хотите.
+Um, why are you staring?	Э-э, чего вы так смотрите?
+Really? Is it alright	Правда? Вы не против,
+with you for me to have	чтобы я взял
+all of this Milk, Cheese,	весь этот Milk, Cheese,
+Pieces of Cake and these	Piece of Cake и эти
+Old Frying Pans? Oh, bless	Old Frying Pan? О, да благословит
+your kind heart, adventurer~	ваше доброе сердце, искатель приключений~
+Oh, let me apologize	О, позвольте ещё раз
+again. But I can't help	извиниться. Но я не могу
+but admire the quality of	не восхищаться качеством
+your goods. Er, you know,	вашего товара. Э-э, то есть
+the food you're carrying. I'm	еды, которую вы несёте. Я ведь
+a chef by trade, after all.	повар по профессии.
+I'm sorry, but we're closed	Извините, но сейчас мы
+right now. Unfortunately, we	закрыты. К сожалению,
+don't have any more bread	хлеба больше нет.
+in stock. ^333333*Siiiiiiiiigh...*^000000	^333333*Вздыха-а-а-ает...*^000000
+Well, my current contract	Дело в том, что мой контракт
+with the company that's been	с компанией, которая
+providing me with ingredients	поставляла мне продукты,
+has expired. Of course, it's	закончился. Конечно, и так
+bad enough that I don't have	плохо, что у меня нет
+the food to run this business.	продуктов для работы.
+But I also feel like I'm	Но я ещё и чувствую, что
+letting my friends down.	подвожу своих друзей.
+You see, I've been sending	Понимаете, я каждый день отправляю
+them lunch every day since	им обед, с тех пор как
+they've been working in the	они работают на
+Factory over in Einbroch.	Заводе в Einbroch.
+I'm unable to make	Сейчас я не могу
+lunch for them at the	сделать им
+moment, but I really want to	обед, но очень хочу
+help my buddies, especially	помочь друзьям, особенно
+since their financial situation	потому что с деньгами у них сейчас,
+seems pretty bad right now.	похоже, очень туго.
+I'm so sorry to hear that.	Мне очень жаль это слышать.
+Sure, I'm willing to accept	Конечно, я охотно приму
+help from wherever I can find	помощь откуда угодно.
+it. If you would, I'd like you to bring me some food supplies	Если можно, принесите мне продукты,
+that I can use to make lunches	из которых я сделаю обеды
+for my friends at the Factory.	для своих друзей на Заводе.
+please get me	пожалуйста, принесите мне
+^4D4DFF50 Milk^000000,	^4D4DFF50 Milk^000000,
+^4D4DFF50 Cheese^000000,	^4D4DFF50 Cheese^000000,
+^4D4DFF50 Pieces of Cake^000000 and	^4D4DFF50 Piece of Cake^000000 и
+^4D4DFF50 Old Frying Pans^000000?	^4D4DFF50 Old Frying Pan^000000?
+I'd really appreciate	Я был бы очень благодарен
+your help. My friends seem	за помощь. Мои друзья кажутся
+so depressed to be working	такими подавленными из-за работы
+in the Factory and I want to	на Заводе, и я хочу
+do all I can to cheer them up.	сделать всё, чтобы их подбодрить.
+Thanks for your kind offer~	Спасибо за ваше доброе предложение~
+I'm trying to renew	Я пытаюсь продлить
+my contract with the	контракт с
+company that's been	компанией, которая
+providing me with food	поставляла мне продукты,
+supplies, but it hasn't	но пока ничего
+been working out so far...	не выходит...
+happening, but hopefully	так случается, но, надеюсь,
+I can find a new supplier	скоро найду нового поставщика.
+soon. There are my friends	Нужно думать о друзьях,
+to worry about, as well as	а также
+the sake of my business.	о своём деле.
+Anyway, please come	Как бы там ни было, пожалуйста, приходите
+again. Hopefully, we'll	ещё. Надеюсь, в следующий раз
+have some good bread	у нас будет
+in stock next time, okay?	хороший хлеб, ладно?
+Wait! Don't say	Погодите! Ничего не
+anything! You must be	говорите! Вы, наверное,
+an adventurer from the	искатель приключений из
+So... I'm right, aren't I?	Итак... Я прав, не так ли?
+Allow me to	Позвольте
+introduce myself.	представиться.
+My name is Morris Poe,	Меня зовут Morris Poe,
+detective of great acclaim	я знаменитый детектив
+and world wide fame.	с мировой славой.
+You're kidding me.	Вы шутите.
+Morris Poe?	Morris Poe?
+Renown detective?	Прославленный детектив?
+Advocate for justice in	Защитник справедливости в
+the Schwarzwald Republic?	Schwarzwald Republic?
+Surely you recognize one	Вы, наверное, узнаёте хоть один
+of my esteemed titles.	из моих почётных титулов.
+Nope, I don't know you.	Нет, я вас не знаю.
+You're Morris Poe?!	Вы Morris Poe?!
+You don't...?	Не знаете...?
+But I'm a famous hero.	Но ведь я знаменитый герой.
+Children look up to me	Дети равняются на меня
+and wish they'd grow	и мечтают вырасти
+up to be as smart as me.	такими же умными, как я.
+I'm famouser than	Я знаменитее
+that. A household name	этого. Моё имя у всех
+even. I've got a sterling	на устах. У меня безупречная
+public image, how could	репутация, как вы могли
+you never have heard of me...?	никогда обо мне не слышать...?
+Kidding? Ha ha!	Шучу? Ха-ха!
+Look at these keen,	Посмотрите в эти острые,
+deductive and deeply	проницательные и глубоко
+analytical eyes and	аналитические глаза
+tell me I'm joking.	и скажите, что я шучу.
+Whoa, those ARE keen eyes.	Ого, глаза правда острые.
+Okay. You're joking.	Ладно. Вы шутите.
+Yes, this sharp,	Да, этот острый,
+penetrating, yet	пронзительный и вместе с тем
+highly intelligent gaze	необычайно умный взгляд
+belongs to the world	принадлежит мировому
+detective and crime	детективу и борцу с
+fighter, Morris Poe!	преступностью, Morris Poe!
+Golly, Morris Poe?!	Ну и ну, Morris Poe?!
+Never heard of...?	Никогда не слышал...?
+Impossible! If there are	Невозможно! Если есть
+two things I hate more	две вещи, которые я ненавижу больше
+than crime, they would be	преступлений, то это
+dishonesty... And rejection	нечестность... И отказы
+from beautiful women.	от красивых женщин.
+When you get over your	Когда преодолеете свою
+sense of pride and gain	гордыню и немного
+a little maturity, then we	повзрослеете, тогда мы,
+might share an actual	может, правда
+conversation. Until then,	поговорим. А до тех пор
+you'll just have to grow up.	вам придётся повзрослеть.
+Hahahahahaah--Huh.	Ха-ха-ха-ха-ха--Хм.
+If there are two things	Если есть две вещи,
+I hate more than criminals,	которые я ненавижу больше преступников,
+they would be sarcasm...	то это сарказм...
+And receiving fake phone	И фальшивые номера телефонов
+numbers from really cute girls.	от правда милых девушек.
+Yeah, you're no Don Juan.	Да, вы не Дон Жуан.
+Did you just--?!	Вы только что--?!
+Ugh, you're the worst	Тьфу, вы худший тип
+type of person, you know that?	людей, знаете?
+I think it's too late to	Думаю, извиняться
+apologize. Why would you	уже поздно. Почему вы
+treat someone of my stature	относитесь к человеку моего уровня
+with such caustic sarcasm?!	с таким едким сарказмом?!
+What excuse could possibly	Что может оправдать
+exonerate your behavior?!	ваше поведение?!
+I... I was intimidated...	Я... Я растерялся...
+It's how I treat all losers.	Я так отношусь ко всем неудачникам.
+Of course: intense feelings	Конечно: сильное чувство
+of awe and fear of my vast	благоговения и страха перед моим
+intellect would result in that	огромным умом привело к такому
+kind of deviant behavior. I'll	отклоняющемуся поведению. Придётся,
+have to forgive you, I suppose.	наверное, вас простить.
+Morris Poe, a loser?	Morris Poe — неудачник?
+Such defamatory remarks	Такие клеветнические слова
+cannot be forgiven, no	нельзя простить, какими бы
+matter how unfounded	беспочвенными
+and groundless they are!	и необоснованными они ни были!
+Hahaha, oh, that's	Ха-ха-ха, о, это
+funny. Wait. You're...	смешно. Погодите. Вы...
+You're really leaving.	Вы правда уходите.
+N-no, come baaaack!	Н-нет, верни-и-и-итесь!
+How did I know?	Как я узнал?
+Elementary, my friend.	Элементарно, мой друг.
+There was an abundance	Подсказок было
+of clues for me to make	вдоволь, чтобы сделать
+that sort of simple deduction.	такой простой вывод.
+Hello...?	Ау...?
+Oh, this is embarassing.	Ох, как неловко.
+I can't believe I'm getting	Не верится, что меня
+the silent treatment...	игнорируют...
+Yes, I know it's	Да, знаю, трудно
+difficult to believe that	поверить, что вам
+you would be fortunate	так посчастливилось стоять
+enough to stand in the	здесь,
+presence of genius. Now,	перед гением. А теперь
+you must be wondering...	вам, наверное, интересно...
+Um, wondering what?	Э-э, что интересно?
+You're wondering,	Вам интересно:
+"How in the world	"Как же мне стать
+can I be as brilliant	таким блестящим,
+as Morris Poe, the	как гениальный детектив
+genius detective?"	Morris Poe?"
+First, I think it's fair	Сначала, думаю, честно будет
+to let you know that it's	вам сказать, что это
+an impossible dream. Men like	несбыточная мечта. Такие, как
+myself only arise in this world	я, рождаются в мире
+perhaps once every generation.	разве что раз в поколение.
+I'm sorry, but don't give up!	Извините, но не сдавайтесь!
+Now, you can try to reach	Вы можете попытаться достичь
+a level of intelligence that	уровня интеллекта,
+is comparable to my own by	сравнимого с моим,
+joining the Young Detective's	вступив в Клуб юных
+Club. To become a member, you just need one essential article.	детективов. Чтобы стать членом, нужна лишь одна обязательная вещь.
+Yes, you will need the	Да, вам понадобится
+^0000FFRenown Detective's Cap^000000!	^0000FFRenown Detective's Cap^000000!
+Luckily, I'm giving them	К счастью, я раздаю их
+away for a relatively small	за относительно небольшую
+material cost, but you must	плату материалами, но поторопитесь,
+hurry while supplies last.	пока не закончились.
+Simply bring me	Просто принесите мне
+But first, let me warn you	Но сначала предупреждаю:
+not to bring a ^FF0000slotted Bucket	не приносите ^FF0000Bucket
+Hat with a card compounded to	Hat со слотом и вставленной
+it, or any upgraded Bucket Hats. I'm not responsible for any	картой или заточенные Bucket Hat. Я не отвечаю за
+loss resulting from that.	потери из-за этого.
+those items! There are	эти предметы! Осталось
+only 20,000,000 Renown	всего 20,000,000 Renown
+Detective Caps left!	Detective Cap!
+Once they're gone,	Как только они закончатся,
+they'll be extinct!	они исчезнут навсегда!
+So, did you want to	Так вы хотели
+buy, er, receive this	купить, э-э, получить это
+and become an honored	и стать почётным
+member of the Young	членом Клуба юных
+Detective's Club?	детективов?
+Now, if you have only	Итак, если у вас только
+1 Bucket Hat, we can begin.	1 Bucket Hat, можем начинать.
+Young Detective's Club... Salute! 	Клуб юных детективов... Салют!
+Salute.	Салют.
+Whatever...	Да всё равно...
+Great, done like a pro!	Отлично, как настоящий профи!
+Now, I need to check your	А теперь мне нужно проверить ваш
+fee--I mean qualifications.	взнос — то есть квалификацию.
+Let's see now, I need to	Посмотрим, мне нужно
+look through your Inventory...	просмотреть ваш инвентарь...
+Wait. You don't have	Погодите. У вас
+enough Magnifiers. You	недостаточно Magnifier. Вы же
+do want to join this club,	хотите вступить в клуб,
+don't you? Did you need to	правда? Вам нужно
+hear the requirements again?	ещё раз услышать требования?
+^333333*Sigh*^000000 You need	^333333*Вздыхает*^000000 Вам нужно
+Now, remember everything	А теперь запомните всё,
+that you need this time, okay?	что нужно в этот раз, ладно?
+I'll be waiting to welcome	Я буду ждать, чтобы поприветствовать
+you into the elite ranks of 	вас в элитных рядах
+the Young Detective's Club.	Клуба юных детективов.
+Great, that's everything!	Отлично, это всё!
+Welcome to the club! Here's	Добро пожаловать в клуб! Вот
+your Renown Detective's Cap,	ваш Renown Detective's Cap,
+so wear it with pride as you	носите его с гордостью,
+take an active part in our club's	принимая активное участие в деятельности
+activities and promotion!	и продвижении нашего клуба!
+Wait, promotion?	Погодите, продвижении?
+Of course, isn't it obvious?	Конечно, разве не очевидно?
+As a member, one of your duties	Как член клуба, вы должны
+will be to sing accolades of this club so that more members	восхвалять этот клуб, чтобы больше людей
+will join and earn their own	вступали и получали собственные
+Renown Detective's Caps.	Renown Detective's Cap.
+Huh. You just failed	Хм. Вы только что провалили
+the "Test of Respect."	"Экзамен на уважение."
+You don't deserve the	Вы не заслуживаете
+honor of wearing the	чести носить
+Renowned Detective's Cap!	Renowned Detective's Cap!
+Have you come to me	Вы пришли ко мне,
+in order to obtain another	чтобы получить ещё один
+Renown Detective's Cap?	Renown Detective's Cap?
+I realize that such a stylish	Понимаю, такой стильный
+headgear is in high demand.	головной убор очень востребован.
+As a proud member of	Как гордый член
+the Young Detective's Club,	Клуба юных детективов,
+did you bring everything	вы принесли всё,
+you need in order to earn	что нужно, чтобы получить
+a Renown Detective's Cap?	Renown Detective's Cap?
+I'm not sure~	Не уверен~
+What...?! Every good	Что...?! Каждый хороший
+detective must have a	детектив должен иметь
+photographic memory	фотографическую память
+and be able to recall	и помнить
+minute details in order	мельчайшие детали, чтобы
+to crack the case.	раскрыть дело.
+Now let me just	А теперь дайте я
+check to see if you	проверю, всё ли вы
+brought everything...	принесли...
+Great! You've just qualified	Отлично! Вы только что получили право
+to own yet another Renowned	владеть ещё одним Renowned
+Detective's Cap. Congratulations! Now, let me collect all of these	Detective's Cap. Поздравляю! А теперь дайте я заберу все эти
+goods and zeny from you...	товары и zeny...
+Hahaha! It's what	Ха-ха-ха! Именно этого
+I expect from one of	я и жду от
+our Junior Gold Members!	наших Junior Gold Members!
+How does it feel like to be	Каково это — быть
+the cream of the cream of	сливками сливок
+the crop? Great, isn't it?	элиты? Отлично, правда?
