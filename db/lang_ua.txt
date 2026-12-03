@@ -109857,3 +109857,303 @@ Oh yeah, it is me!	О так, це я!
 But how did I become like this?	Але як я став таким?
 I am remembering something vaguely...	Щось смутно пригадую...
 The weather, the landscape at the time...	Погода, краєвид того часу...
+I... yeah, it was a land with many blooming flowers where I was collecting something... That's right!	Я... так, це був край, повний квітучих квітів, де я щось збирав... Точно!
+I was collecting some ^FF0000Star Shape Mushrooms^000000!	Я збирав ^FF0000Star Shape Mushrooms^000000!
+Why was I doing that....	Навіщо ж я це робив....
+Hey monster, if you go to the land of many blooming flowers and bring me some ^FF0000Star Shape Mushrooms^000000,	Агов, монстре, якщо підеш у край квітучих квітів і принесеш мені ^FF0000Star Shape Mushrooms^000000,
+I might remember everything you see!	я, може, згадаю все, що ти бачиш!
+Please just try to remember things now.	Будь ласка, спробуй просто згадати зараз.
+I'll bring them back for you.	Я їх принесу.
+Well, I even forgot my name and I can't remember anything right now!	Ну, я навіть ім'я забув і зараз нічого не пам'ятаю!
+From the land of blooming flowers bring me 20 ^FF0000Star Shape Mushrooms^000000.	Принеси мені з краю квітучих квітів 20 ^FF0000Star Shape Mushrooms^000000.
+I think monster 'Petal' would usually roam with them in their mouths.	Здається, монстри 'Petal' зазвичай бродять із ними в роті.
+You couldn't expect me to remember things with just a few mushrooms!	Не чекай, що я все згадаю через кілька грибів!
+There's not enough ^FF0000Star Shape Mushrooms^000000 !	Бракує ^FF0000Star Shape Mushrooms^000000 !
+I was trying to do something at the time with 20 mushrooms. If you don't bring me enough,	Тоді я намагався щось зробити з 20 грибами. Якщо принесеш замало,
+I may not be able to remember enough either!	я теж можу згадати замало!
+^FF0000Star Shape Mushrooms^000000 should be easily found through finding Petals roaming the land of blooming flowers.	^FF0000Star Shape Mushrooms^000000 легко здобути, знайшовши Petal, що бродять у краю квітучих квітів.
+You brought me 20 ^FF0000Star Shape Mushrooms^000000.	Ти приніс мені 20 ^FF0000Star Shape Mushrooms^000000.
+Yes, yes, it feels like my memory is about to burst back!	Так, так, здається, пам'ять ось-ось прорветься назад!
+I was using these as ingredients for... some potions!	Я використовував їх як інгредієнти для... якогось зілля!
+It wasn't for anything good though...	Хоча нічого доброго воно не робило...
+I had other ingredients too...	У мене були й інші інгредієнти...
+Before I forget, I should make note of these things on the wall. Wait...	Поки не забув, треба записати це на стіні. Стривай...
+Who doodled so much on this wall?!	Хто стільки нашкрябав на цій стіні?!
+The writing is just like mine!	Почерк точно як у мене!
+... I must have done it!	... Мабуть, це я!
+Every wall is filled with Professor Worm's notes.	Усі стіни вкриті записами Професора Черв'яка.
+If I study the walls carefully I might be able to gain some information on the tower or Bifrost.	Якщо уважно вивчити стіни, можна дізнатися щось про вежу чи Bifrost.
+Every wall has so much doodling.	На кожній стіні стільки каракулів.
+It looks like my writing. I must have done it.	Схоже на мій почерк. Мабуть, це я.
+Please take a look at five different walls, analyze what I doodled, and let me know what you find.	Будь ласка, оглянь п'ять різних стін, розбери, що я там нашкрябав, і розкажи мені, що знайдеш.
+I'm so curious, so curious that all my memories might float away.	Мені так цікаво, так цікаво, що всі спогади можуть вилетіти.
+You studied all of the doodles?	Ти вивчив усі каракулі?
+The contents of the doodles were analyzed and reported to the professor.	Зміст каракулів розібрано й доповідено професорові.
+I see. I was producing medicines to put Bifrost to sleep. For that, I was punished and transformed into a worm and my memories deteriorated so rapidly.	Зрозуміло. Я виготовляв ліки, щоб приспати Bifrost. За це мене покарали й перетворили на черв'яка, а пам'ять так швидко погіршилася.
+Let me think about this for a bit.	Дай мені трохи подумати.
+Hey monster, thanks to you I think my memory is returning bit by bit.	Агов, монстре, завдяки тобі пам'ять, здається, потроху повертається.
+But why did I get stuck in this tower?	Але чому я застряг у цій вежі?
+And for what reason did I put Bifrost to sleep?	І навіщо я приспав Bifrost?
+Don't ask me that!	Мене не питай!
+Think harder!	Думай краще!
+How dare a monster irritate its creator!	Як сміє монстр дратувати свого творця!
+Ahhhh, my head feels like it's about to explode.	А-а-а, голова ось-ось вибухне.
+I should make more notes on the wall.	Треба ще щось записати на стіні.
+Wait, there are no more spaces on the wall!	Стривай, на стіні більше немає місця!
+Who doodled so much on the walls?	Хто стільки нашкрябав на стінах?
+Is it you, monster?	Це ти, монстре?
+I guess I would have to write a diary then...	Мабуть, доведеться вести щоденник...
+Oh that's right, I used to keep a diary!	О, точно, я ж вів щоденник!
+What did you do with a diary again?	А що ти зробив зі щоденником?
+Show it to me.	Покажи мені його.
+I must have written things that I should have never forgotten!	Мабуть, я записував те, чого ніколи не слід було забувати!
+Why are you so sarcastic, anyways?	І взагалі, чого ти такий уїдливий?
+Well.. It's not an ordinary notebook... I used a ^0000FFDiary Frog^000000 which is a frog that can record things.	Ну.. Це не звичайний зошит... Я використовував ^0000FFDiary Frog^000000 — жабу, що вміє записувати.
+Everytime I was really mad, I threw it all over the place, so they all scattered.	Щоразу, коли я дуже сердився, жбурляв їх куди попало, тож вони порозліталися.
+What a temper you have!	Ну й норов у тебе!
+Should I find the Diary Frog?	Знайти Diary Frog?
+Why don't you try living imprisoned yourself?	А ти спробуй сам пожити ув'язненим!
+If you were in my place you wouldn't just throw some frogs, but the entire household!	На моєму місці ти б жбурляв не лише жаб, а й увесь дім!
+I threw them all over the place.	Я пожбурляв їх куди попало.
+If they didn't scatter too much I'm sure they're still around somewhere.	Якщо вони не дуже розлетілися, певен, вони досі десь тут.
+Let me see, maybe I can remember a few...	Дай подумати, може, кілька згадаю...
+That's right, I threw one Diary Frog to the floor right below.	Точно, одну Diary Frog я пожбурив на поверх просто піді мною.
+While you go look for that one,	Поки ти шукатимеш її,
+I'll try to remember where I threw the others.	я спробую згадати, куди пожбурив інших.
+I threw one Diary Frog to the floor right below.	Одну Diary Frog я пожбурив на поверх просто піді мною.
+While you go look for that one I'll try to remember where I threw the others.	Поки ти шукатимеш її, я спробую згадати, куди пожбурив інших.
+I just remembered! I threw one Diary Frog to the first floor of the tower.	Згадав! Одну Diary Frog я пожбурив на перший поверх вежі.
+It sure rolled around and about.	Вона, певно, котилася й котилася.
+I just remembered! I threw one Diary Frog so recklessly, and it just kept on rolling and disappeared out of the tower.	Згадав! Одну Diary Frog я пожбурив так необачно, що вона котилася й котилася та зникла за межами вежі.
+It must still be around the tower somewhere.	Вона, мабуть, досі десь біля вежі.
+Did you find all Diary Frogs?	Ти знайшов усіх Diary Frog?
+You only found three?	Знайшов лише три?
+Did all the rest just get destroyed?	Невже решту знищено?
+I should have thrown them a little more gently... 	Треба було жбурляти трохи обережніше... 
+Thanks a lot. Thanks to you, I found my portrait and got back some of my memories.	Щиро дякую. Завдяки тобі я знайшов свій портрет і повернув частину спогадів.
+I'll try to figure out other ways to get back my memory. And when I do please help me again.	Я спробую знайти інші способи повернути пам'ять. А коли знайду, будь ласка, допоможи мені знову.
+Thanks a lot for helping me remember.	Щиро дякую, що допоміг пригадати.
+I'll try to figure out other ways to get back my memory. And when I do, please help me again.	Я спробую знайти інші способи повернути пам'ять. А коли знайду, будь ласка, допоможи мені знову.
+It seems like it's somewhere here.	Здається, це десь тут.
+Let's look closer.	Придивімося уважніше.
+Every book is bookmarked with some memos and pictures. It might just be somewhere around here.	У кожній книзі закладки з нотатками й малюнками. Може, це десь тут.
+...or not. It's just a doodle.	...а може, й ні. Просто каракулі.
+Let's look around here a little more.	Пошукаймо тут ще трохи.
+Just a ton of random things.	Просто купа всякої всячини.
+Let's look through anything and everything.	Переглянемо все підряд.
+Found the portrait!	Портрет знайдено!
+He looked totally different.	Він виглядав зовсім інакше.
+With so much flamboyance he seems he used to be a magician full of vanity.	З такою пишністю він, схоже, був марнославним чарівником.
+Unfortunately, the paper is too worn out that the name has been erased.	На жаль, папір такий зношений, що ім'я стерлося.
+Let's show this to Professor Worm.	Покажімо це Професорові Черв'яку.
+Professor Worm's portrait has been found.	Портрет Професора Черв'яка знайдено.
+Since Professor Worm's portrait is found there is no need to search through the books anymore.	Портрет Професора Черв'яка знайдено, тож переглядати книги більше не треба.
+Let's go show it to Professor Worm.	Ходімо покажемо його Професорові Черв'яку.
+Don't read it!	Не читати!
+It doesn't seem very interesting at all!	Зовсім не здається цікавим!
+Read through the notes.	Прочитати нотатки.
+Read it again.	Прочитати ще раз.
+It's not like it needs to be memorized so I'll just stop reading.	Запам'ятовувати це не треба, тож перестану читати.
+I succeeded in putting Bifrost to sleep.	Мені вдалося приспати Bifrost.
+I am just so amazing!	Я просто неймовірний!
+But why do I have to remain in a place like this, too?	Але чому я теж мушу лишатися в такому місці?
+It hasn't been too long since I was imprisoned in the tower, but my memories are leaving me so rapidly.	Мене ув'язнили у вежі не так давно, а спогади так швидко покидають мене.
+It may be Bifrost's strong will to stay awake that is affecting me this way.	Може, це сильна воля Bifrost не спати так на мене впливає.
+[Wall Note 2]	[Запис на стіні 2]
+I wonder if I'll forget even my name... How it worries me...	Цікаво, чи забуду я навіть своє ім'я... Як це мене непокоїть...
+My appearance is changing!	Мій вигляд змінюється!
+My hands, my skin...	Мої руки, моя шкіра...
+This is without a doubt the form of a worm!	Це безсумнівно подоба черв'яка!
+I can't believe I'm changing into a worm..	Не можу повірити, що перетворююся на черв'яка..
+[Wall Note 3]	[Запис на стіні 3]
+Is this also because of Bifrost?	Невже це теж через Bifrost?
+Is it Bifrost's curse against me for putting her to sleep?	Це прокляття Bifrost за те, що я її приспав?
+Is it doing this to me while it's asleep?	Вона робить це зі мною, поки спить?
+I can't believe it... My goodness!	Не можу повірити... Боже мій!
+Bifrost's head is still growing continuously. I can't believe this... She's keep stretching beyond the tower!	Голова Bifrost досі безупинно росте. Не можу повірити... Вона все тягнеться за межі вежі!
+Could it be her strong will, is still awake and is trying to send a message?	Невже її сильна воля досі не спить і намагається передати послання?
+The person who will be under attack after Bifrost is none other than me!	Той, на кого нападуть після Bifrost, — не хто інший, як я!
+I feel an eerie gaze directed at me!	Відчуваю на собі моторошний погляд!
+I can't just sit here and take it.	Я не можу просто сидіти й терпіти.
+[Wall Note 5]	[Запис на стіні 5]
+Monsters, I have to create more monsters to protect me. As many as I could possibly create!	Монстри, треба створити ще монстрів, щоб мене захищали. Стільки, скільки я тільки зможу створити!
+The wall is filled with 	Стіна вкрита
+Professor Worm's notes. 	записами Професора Черв'яка. 
+A talking frog?	Жаба, що говорить?
+I want to listen to Professor Worm's diary.	Я хочу послухати щоденник Професора Черв'яка.
+I am a frog made of wood that can be used for recording.	Я дерев'яна жаба, якою можна записувати.
+I'm a masterpiece by Professor Worm.	Я шедевр Професора Черв'яка.
+Sheer loneliness can lead to inventions such as this, isn't it amazing?	Сама лише самотність може привести до таких винаходів, хіба не дивовижно?
+Another Diary Frog probably got thrown onto the first floor of the tower.	Ще одну Diary Frog, мабуть, пожбурили на перший поверх вежі.
+Are you interested in the diary recording?	Тобі цікавий запис щоденника?
+I don't have much else to do so would you like to hear it again?	У мене не так багато інших справ, тож хочеш послухати ще раз?
+Is there any more?	Є ще?
+I used to have more, but unfortunately, the fuel I need to live is the recordings themselves, so part of it got digested away.	Колись було більше, але, на жаль, паливо, яке мені потрібне для життя, — це самі записи, тож частину перетравлено.
+It's the way I work so I can't do much about it.	Так я влаштована, тож нічого не вдієш.
+[Diary Frog No.6]	[Diary Frog №6]
+Professor Worm dared to throw me out here!	Професор Черв'як посмів пожбурити мене сюди!
+To a place where there are so many monsters!	У місце, де стільки монстрів!
+Professor Worm was looking for me?	Професор Черв'як мене шукав?
+I thought he threw me out because he didn't need me!	Я думала, він пожбурив мене, бо я йому не потрібна!
+He threw me realy hard, he did!	Він пожбурив мене дуже сильно, отак!
+You would only understand if you were abandoned like I am!	Ти зрозумієш, лише якщо тебе покинуть, як мене!
+Why are you interested in other people's diaries?	Чому тебе цікавлять чужі щоденники?
+If you do me a favor, I'll let you hear it.	Якщо зробиш мені послугу, дам послухати.
+Among the many monsters Professor Worm let loose, ^FF0000Lichtern(blue)^000000 keep trying to bite me.	Серед безлічі монстрів, яких випустив Професор Черв'як, ^FF0000Lichtern(blue)^000000 постійно намагаються мене вкусити.
+I am always living in anxiety.. Who would've thought that the life of a Diary Frog would be so hard?	Я завжди живу в тривозі.. Хто б подумав, що життя Diary Frog таке важке?
+That's a tough favor!	Важка послуга!
+I'll get rid of them.	Я їх позбудуся.
+Well, then I won't say a word about the diary!	Що ж, тоді я ані слова не скажу про щоденник!
+Ok, be on your way now.	Гаразд, іди вже.
+You know, right? The recordings I have serve as the fuel I need to live.	Ти ж знаєш, так? Мої записи — паливо, яке мені потрібне для життя.
+You should be haste before all of it gets digested away.	Поквапся, поки все не перетравилося.
+You got rid of 15 ^FF0000Lichtern(blue)^000000.	Ти позбувся 15 ^FF0000Lichtern(blue)^000000.
+Now I can relax a little bit.	Тепер я можу трохи розслабитися.
+As I promised, I'll let you hear the diary.	Як і обіцяла, дам тобі послухати щоденник.
+And that's when I was thrown out all the way here.	І саме тоді мене пожбурили аж сюди.
+Do you want to listen to the diary again?	Хочеш послухати щоденник ще раз?
+I'll let you hear it as much as you want!	Дам послухати скільки захочеш!
+I'll let you hear it loud and clear!	Дам послухати гучно й чітко!
+Onetwothreefourfivesixseveneightninetenonetwothreefourfivesixseven	Раздватричотирип'ятьшістьсімвісімдев'ятьдесятьраздватричотирип'ятьшістьсім
+And that's when I was-	І саме тоді мене-
+They were either eaten up by monsters or severely broken after being thrown out.	Їх або з'їли монстри, або вони сильно поламалися, коли їх пожбурили.
+I doubt there are other remaining frogs.	Сумніваюся, що лишилися інші жаби.
+Come over here please. Let me break one of your legs.	Підійди сюди, будь ласка. Дай зламаю тобі одну ногу.
+I got hurt when I was thrown out that I don't have the energy to playback the diary recording.	Я поранилася, коли мене пожбурили, тож не маю сил відтворити запис щоденника.
+To help me repair myself, please bring me 10 ^FF0000Star Shape Mushrooms^000000 from the land of blooming flowers.	Щоб я змогла себе полагодити, принеси мені, будь ласка, 10 ^FF0000Star Shape Mushrooms^000000 з краю квітучих квітів.
+Just walk it off.	Розходиться само.
+I'll bring them for you.	Я їх принесу.
+Then, all I can let you hear are my moans and groans.	Тоді все, що я можу дати тобі послухати, — це мої стогони й зойки.
+ARGGGGGG!!!	А-А-А-А-А-А!!!
+^FF0000Star Shape Mushrooms^000000 can be obtained from Petals that roam the land of blooming flowers.	^FF0000Star Shape Mushrooms^000000 можна здобути з Petal, що бродять у краю квітучих квітів.
+Do you know this?	Ти знаєш це?
+My recordings give me the fuel I need to live.	Мої записи дають мені паливо для життя.
+If you come back to late, all you'll hear are my moans and groans.	Якщо повернешся надто пізно, почуєш лише мої стогони й зойки.
+I need 10 ^FF0000Star Shape Mushrooms^000000.	Мені потрібно 10 ^FF0000Star Shape Mushrooms^000000.
+They can be obtained from Petals that roam the land of blooming flowers.	Їх можна здобути з Petal, що бродять у краю квітучих квітів.
+Please hurry.	Будь ласка, поквапся.
+Before I lose all of the diary recordings!	Поки я не втратила всі записи щоденника!
+You brought all 10 ^FF0000Star Shape Mushrooms^000000 for me.	Ти приніс мені всі 10 ^FF0000Star Shape Mushrooms^000000.
+I have to first treat my wounds, so please wait.	Спершу мені треба полікувати рани, тож зачекай.
+Nibble nibble	Хрум-хрум
+Glug glug	Буль-буль
+I feel all better.	Мені вже набагато краще.
+I've gone through Hazy Forest Maze and come all the way here just to see Eclage and I really don't want to go through that maze ever again.	Я пройшов Hazy Forest Maze й дістався аж сюди лише щоб побачити Eclage, і більше ніколи не хочу проходити той лабіринт.
+It horrifies me just thinking about returning to the camp after visiting Eclage.	Мені аж моторошно від самої думки про повернення до табору після Eclage.
+Eclage?	Eclage?
+Easy way to return to the camp	Легкий шлях назад до табору
+pat pat...	плес-плес...
+Huh? You didn't know it yet?	Га? Ти ще не знав?
+Eclage is the capital of the Laphine.	Eclage — столиця Laphine.
+Many Laphine and travellers come to Mora Village from Eclage for various reasons such as transporting goods and so on...	Багато Laphine і мандрівників приходять з Eclage до села Mora з різних причин, наприклад, щоб перевозити товари...
+Since you're here, you should go there, too.	Раз ти тут, тобі теж варто туди сходити.
+I mean, like...for sightseeing!!	Ну, тобто... подивитися визначні місця!!
+Head north from Bifrost and you'll see it.	Іди на північ від Bifrost — і побачиш його.
+Hmm? I mean, you could fly there using the mysterious seeds that you collected in the maze.	Хм? Тобто ти можеш полетіти туди за допомогою таємничого насіння, яке зібрав у лабіринті.
+You mean, I have to jump off the huge flower?	Тобто мені доведеться стрибати з величезної квітки?
+So, it's hard to get in, but not as hard to get out.	Отже, увійти важко, а вийти не так уже й важко.
+I didn't know there would be such a way.	Не знав, що є такий спосіб.
+Haha. Thanks.	Ха-ха. Дякую.
+Are you consoling me?	Ти мене втішаєш?
+It's so nice of you...	Як це мило з твого боку...
+Excuse me for a moment.	Перепрошую на хвилинку.
+Is there anyone from Splendide here?	Тут є хтось зі Splendide?
+I am, but why?	Я, а що?
+Ah, you are?	А, ти?
+There's someone who wants to see you. Do you have time right now?	Тут є хтось, хто хоче тебе побачити. У тебе є зараз час?
+You don't have to worry. It's nothing suspicious or bad.	Не хвилюйся. Нічого підозрілого чи поганого.
+We just wanted to ask you about Splendide, so please spare your time for us.	Ми лише хотіли розпитати тебе про Splendide, тож, будь ласка, приділи нам час.
+I'll guide you if it's okay.	Якщо ти не проти, я проведу тебе.
+Oh, is that right?	О, он як?
+That's too bad. 	Шкода. 
+But if you have some time later, please pay us a visit.	Але якщо згодом матимеш час, будь ласка, завітай до нас.
+I'll be at the east side of the place near the gate.	Я буду на східному боці, біля воріт.
+Please, find me there.	Будь ласка, знайди мене там.
+I'll be looking forward to seeing you.	Чекатиму на тебе.
+Mm? You're a traveler, too?	М-м? Ти теж мандрівник?
+You mean, you're going to travel through Eclage with that little skill you have?	Тобто ти збираєшся мандрувати Eclage з такими мізерними вміннями?
+The fact that you made it here actually seems just short of a miracle...	Те, що ти сюди дістався, — це, здається, майже диво...
+Oh my, did I talk too much?	Ой, я забагато наговорила?
+But you're really lucky.	Але тобі справді пощастило.
+If you tell them that you're here to congratulate on the birth of new Mayor Jun, you'll surely meet the great Kardui.	Якщо скажеш, що прийшов привітати з народженням нового Мера Jun, неодмінно зустрінеш великого Kardui.
+Ah...how beautiful.	А... який вродливий.
+I heard some bad rumors but I don't believe in them at all~	Я чула погані чутки, але зовсім у них не вірю~
+Ha, I almost went too far again.	Ха, я знову ледь не зайшла задалеко.
+Did you talk to Litrip and York?	Ти говорив із Litrip і York?
+When it comes to Bifrost Tower, which is the most popular tourist attraction, Litrip knows the best!	Щодо Вежі Bifrost, найпопулярнішої туристичної пам'ятки, Litrip знає найкраще!
+Come here and have a talk with us.	Підходь і поговори з нами.
+My name is Fome and I'm from the central region of Alpheim.	Мене звати Fome, я з центральної частини Alpheim.
+Wait, let me guess!	Стривай, дай вгадаю!
+You're a member of the famous Midgard expedition, right?!	Ти член славетної експедиції з Midgard, так?!
+How did he know?	Як він здогадався?
+Well, it's simple.	Ну, це просто.
+There's no one who looks like you or dresses like you around Eclage.	В Eclage ніхто не має такого вигляду й не вдягається, як ти.
+I heard the ways to Bifrost are blocked by a strange rift and soon, travelers who came here through the Hazy Forest started to appear.	Я чула, що шляхи до Bifrost перекрив дивний розлам, і невдовзі почали з'являтися мандрівники, що прийшли через Hazy Forest.
+They are humans who came from Midgard passing through Jotunheim!	Це люди, що прийшли з Midgard через Jotunheim!
+Seriously...I'm glad I came to Eclage.	Серйозно... Як добре, що я приїхала в Eclage.
+I didn't expect to meet a person from Midgard!	Не чекала зустріти людину з Midgard!
+Eclage is crowded with travelers, and until recently, most of them were from Alpheim.	Eclage повен мандрівників, і донедавна більшість із них були з Alpheim.
+It's nice to see you. I was about to talk to you just now. 	Рада тебе бачити. Я якраз збиралася з тобою заговорити. 
+Why is Eclage popular among travelers?	Чому Eclage популярний серед мандрівників?
+What is the main attraction of Eclage?	Яка головна пам'ятка Eclage?
+Why does this place have so many travelers...?	Чому тут стільки мандрівників...?
+First of all, I think it's due to the fact that you're able to communicate freely here since Eclage is with Bifrost.	По-перше, гадаю, тому що тут можна вільно спілкуватися, адже Eclage поруч із Bifrost.
+Thanks to Bifrost's will, everyone is able to communicate with no problem here just like you and I right now.	Завдяки волі Bifrost тут усі можуть без проблем спілкуватися, як ми з тобою зараз.
+Second, it's because Eclage is the end and the gateway of Alpheim.	По-друге, тому що Eclage — це край і брама Alpheim.
+It's the only way to get to Jotunheim.	Це єдиний шлях до Jotunheim.
+A great number of travelers who admire the unknown world come to Eclage.	Безліч мандрівників, які захоплюються невідомим світом, приходять в Eclage.
+Also, they want to see Bifrost, which connects Jotunheim and Alpheim, with their own eyes.	А ще вони хочуть на власні очі побачити Bifrost, що з'єднує Jotunheim і Alpheim.
+Moreover, the biggest reason why Eclage is so crowded recently is...!!!	До того ж найбільша причина, чому останнім часом в Eclage так людно, — це...!!!
+It is...?!	Це...?!
+A new Mayor Jun was born!	Народився новий Мер Jun!
+Whosa whatsits?	Хто-хто що-що?
+No, no, Mayor Jun. It's a Laphine name.	Ні, ні, Мер Jun. Це ім'я Laphine.
+It's a...right, it means a 'king.'	Це... точно, це означає «король».
+The King is born!	Народився Король!
+Although he is pretty old, he became a king.	Хоч він і досить старий, він став королем.
+As the king of Laphines, he is so beautiful.	Як король Laphine, він такий вродливий.
+When was that?	Коли це було?
+Mm? Maybe 10 years ago?	М-м? Може, 10 років тому?
+5 years ago? Or 15? Anyway, it's less than 100 years.	5 років тому? Чи 15? Хай там як, менше ніж 100 років.
+This traveler named Fome is going on forever about the king of Laphines.	Мандрівниця на ім'я Fome без кінця торочить про короля Laphine.
+It seems as if she doesn't care about others and is sinking into her own world, so it's hard to understand what she's talking about.	Схоже, їй байдуже до інших і вона поринає у свій світ, тож важко зрозуміти, про що вона.
+Let's talk to other travelers.	Поговорімо з іншими мандрівниками.
+The main attraction of Eclage?	Головна пам'ятка Eclage?
+It's Bifrost Tower, of course!	Звісно ж, Вежа Bifrost!
+Although It's not inside Eclage, technically! Ahhahahahaha	Хоча формально вона не в Eclage! А-ха-ха-ха-ха
+I've come here just recently, so I didn't have a chance to go outside Eclage.	Я приїхав нещодавно, тож не мав нагоди вийти за межі Eclage.
+Whew, it's kind of scary.	Фух, трохи страшно.
+Bifrost Tower is...oh, right.	Вежа Bifrost — це... о, точно.
+Litrip has been there, right? Ask Litrip about it!	Litrip же там був, так? Спитай у Litrip!
+A traveler named Litrip seems to know about Bifrost Tower.	Мандрівник на ім'я Litrip, схоже, знає про Вежу Bifrost.
+Let's go talk to him.	Ходімо поговоримо з ним.
+An Eclage Guard was looking for you just a minute ago, right?	Тебе щойно шукав вартовий Eclage, так?
+I think he said he'll be waiting for you at the east gate. Don't you have to go?	Здається, він сказав, що чекатиме на тебе біля східних воріт. Хіба тобі не треба йти?
+Since he was very polite and all, I'm sure it's something good.	Він був такий чемний, тож певна, це щось добре.
+Sure. The Laphines in Eclage are very generous to travelers.	Звісно. Laphine в Eclage дуже щедрі до мандрівників.
+You seem very busy.	Ти, схоже, дуже зайнятий.
+I heard so much about you from here and there.	Я стільки чула про тебе звідусіль.
+I see that you're friends with Laphines already. 	Бачу, ти вже товаришуєш із Laphine. 
+You've been working for the king of Laphines all along?!	Ти весь цей час працював на короля Laphine?!
+How could you not say a word about it to me?	Як ти міг ані слова мені про це не сказати?
+I want to be able to meet the king often, too.	Я теж хочу часто бачитися з королем.
+I've seen him only once when I was congratulating him, and I only said few words...	Я бачила його лише раз, коли вітала, і сказала лише кілька слів...
+Seriously~ I remember how beautiful he was.	Серйозно~ Пам'ятаю, який він був вродливий.
+But it seems like Laphines aren't all that delighted to see their king.	Але, схоже, Laphine не надто радіють своєму королю.
+Why is that? Do you know anything about it?	Чому так? Ти щось про це знаєш?
+I couldn't ask them straightforward questions related to that since I was afraid that it might hurt their pride.	Я не наважилася спитати їх про це прямо, бо боялася зачепити їхню гордість.
+As far as you know, the perception of Kardui among Laphines is somewhat favorable on the outside.	Наскільки тобі відомо, ставлення Laphine до Kardui зовні доволі прихильне.
+What Fome said is interesting.	Те, що сказала Fome, цікаво.
+A distrusted king...should I listen to what other Laphines say about it?	Король, якому не довіряють... може, послухати, що кажуть про це інші Laphine?
+I'm sure there is something.	Певна, тут щось є.
+It seemed from my observation that they were anxious while celebrating the birth of the king. 	Як я помітила, вони були стривожені, святкуючи народження короля. 
+I should start planning on moving to the next region. 	Треба починати планувати переїзд у наступний край. 
+I'm debating whether I should just go back or go to Mora Village...	Я вагаюся, чи просто повернутися, чи піти до села Mora...
+A group of travelers of Alpheim are having a conversation.	Група мандрівників з Alpheim розмовляє.
+Avoid them.	Оминути їх.
+Join the group.	Приєднатися до групи.
+They don't seem to care that much.	Здається, їм не надто цікаво.
+When you approach, they stop talking for a second and make a seat for you.	Коли ти підходиш, вони на мить замовкають і звільняють тобі місце.
+Start a conversation.	Почати розмову.
+Hey, young man.	Агов, юначе.
+It's very impressive that you're able to come this far...	Дуже вражає, що ти зміг дістатися так далеко...
