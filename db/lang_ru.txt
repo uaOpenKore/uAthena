@@ -98457,3 +98457,303 @@ he'll think of me as	он будет считать меня
 a geological researcher	исследователем-геологом,
 instead of as a soldier.^000000)	а не солдатом.^000000)
 We must be ever	Мы должны всегда
+vigilant in our training.	бдительны в тренировках.
+You can never know when	Никогда не знаешь, когда
+Freya will call on us to fight!	Freya призовёт нас в бой!
+^3355FFThere's a stream of	^3355FFПоток
+magma running down	магмы стекает
+through a path under	по жёлобу под
+the barbed wires.^000000	колючей проволокой.^000000
+^3355FFYou can hear the faint	^3355FFСлышен слабый
+sound of hammering, as if	стук молотов, будто
+iron was being manufactured	глубоко под землёй
+from deep underground.^000000	куют железо.^000000
+^3355FFPeople are carrying	^3355FFЛюди носят
+many heavy wooden boxes	много тяжёлых деревянных ящиков
+imprinted with the stamp	с оттиском печати
+These must contain military	Наверное, в них военные
+supplies for the camp.^000000	припасы для лагеря.^000000
+I should go back	Надо возвращаться
+to Sahedi now.	к Sahedi.
+Freya, I'm so exhausted!	Freya, я так вымотался!
+I'm starving to death too!	И я умираю с голоду!
+When will we get more rations?	Когда уже будет паёк?
+I hear we'll be eating	Говорят, сегодня на ужин
+chicken salad, fried chicken,	салат с курицей, жареная курица
+and Kunlun style chicken for	и курица по-кунлуньски!
+dinner tonight! I wonder who	Интересно, кто такой
+was rich enough to donate	богатый, что пожертвовал
+so much chicken to us?	нам столько курятины?
+Heheh...	Хе-хе...
+I can't wait for dinner!	Не могу дождаться ужина!
+^3355FFThis control panel	^3355FFЭтот пульт управления
+controls the main power	управляет главными энерго-
+resources for the Thor	ресурсами лагеря в вулкане
+Volcano camp, helping it	Thor, помогая ему
+run its operations smoothly	слаженно работать
+under the ground.	под землёй.
+All these pipes with molten	Все эти трубы, по которым течёт
+rock flowing through them...	расплавленная порода...
+I guess their heat is what	Похоже, их тепло и
+powers this camp. That's	питает этот лагерь. Это
+actually a smart idea~	на самом деле умная идея~
+^3355FFThe control panel emits	^3355FFПульт управления издаёт
+faint mechanical noises	тихие механические звуки
+and seems to be running	и, похоже, работает
+pretty smoothly. Everything	вполне исправно. Всё
+looks to be in working order.	выглядит рабочим.
+No problems here.	Здесь проблем нет.
+I guess I can go	Пожалуй, можно
+back to that colonel.	возвращаться к тому полковнику.
+^3355FFIt's a training dummy	^3355FFЭто тренировочное чучело,
+that looks like it can	которое, похоже, выдержит
+take a beating. Its chest	побои. На его груди
+is marked with the emblem	эмблема
+of the Rune-Midgarts Kingdom.^000000	Королевства Rune-Midgarts.^000000
+They really hate the	Они действительно ненавидят
+Rune-Midgarts Kingdom...	Королевство Rune-Midgarts...
+(^333333Technically, I shouldn't	(^333333Вообще-то мне не следует
+be doing this. Isn't this	этого делать. Разве это
+considered treason?^000000)	не считается изменой?^000000)
+I can't hear you,	Не слышу тебя,
+soldier! Make your	солдат! Громче
+voice loud and clear!	и чётче!
+Now... Execute attack!	А теперь... Атакуй!
+Two!	Два!
+Three!!	Три!!
+Four!	Четыре!
+Five!!	Пять!!
+Six!!	Шесть!!
+Seven!!	Семь!!
+Eight!!	Восемь!!
+Nine!	Девять!
+Ten!	Десять!
+^3355FF*THUD*^000000	^3355FF*БУХ*^000000
+Soldier...	Солдат...
+How many times	Сколько раз
+did I order you to	я приказал тебе
+10 times, sir!	10 раз, сэр!
+And how many times	А сколько раз
+did you actually	ты на самом деле
+11 times, sir!	11 раз, сэр!
+Unacceptable!	Недопустимо!
+Listen to your orders	В этот раз слушай
+this time, and do it	приказы и сделай
+again properly!	всё заново как следует!
+Oh Freya...	О Freya...
+Bless this Old Blue Box	Благослови эту Old Blue Box,
+so that I don't get anything	чтобы мне снова не попался
+lame again. I am so tired	хлам. Я так устал
+of getting arrows from these...	получать из них стрелы...
+Ah, time to	А, пора
+go to work.	на работу.
+What th-?!	Что за...?!
+Something smells	Что-то воняет,
+like sweaty socks that	как потные носки, которые
+haven't been washed!	никогда не стирали!
+Yo-ho! Yo-ho!	Йо-хо! Йо-хо!
+I guess I need to go	Похоже, мне пора
+on Guardian polishing	полировать стражей.
+duty. Those things are	Эти штуки такие
+so huge, and I gotta	огромные, а мне надо
+clean up about twenty...	почистить штук двадцать...
+^3355FFThere are many guardians	^3355FFЗдесь много стражей
+here in different stages	на разных стадиях
+of disassembly. It looks	разборки. Похоже,
+like they're all in the	их всех как раз
+middle of being repaired.^000000	ремонтируют.^000000
+Aren't you the one from	Разве ты не из
+the geological research	геологического исследовательского
+center? There's nothing	центра? Тебе тут нечего
+for you here, we're just	делать, мы просто
+performing maintenance	обслуживаем
+on these guardians.	этих стражей.
+Why am I always	Почему меня всегда
+stationed here?!	ставят сюда?!
+No one ever comes	Сюда никто никогда
+here! Nobody!	не приходит! Никто!
+^3355FFThere is an old man	^3355FFПеред тобой
+in high priest robes	старик в облачении
+in front of you.^000000	первосвященника.^000000
+What now?	Что теперь?
+Let me go out.	Выпусти меня.
+Hurry up, and get out!	Быстрее, убирайся вон!
+If you're sorry,	Если тебе жаль,
+stop bugging me!	то перестань меня донимать!
+[House Owner]	[Хозяин дома]
+Wh-who the hell	К-кто ты, чёрт возьми,
+are you? Honey!	такой? Дорогой!
+There's this...	Тут какая-то...
+person in our home!	личность в нашем доме!
+^3355FFHubbie never came.	^3355FFМуж так и не пришёл.
+Nobody messes with	Никто не связывается с
+Welcome to our tavern.	Добро пожаловать в нашу таверну.
+Please, have a seat.	Прошу, присаживайтесь.
+Let me bring you a	Сначала принесу вам
+glass of ice water first.	стакан воды со льдом.
+Bartender, aren't any of	Бармен, разве среди твоих
+your regulars nice young	завсегдатаев нет милых
+men? You know, I've been	молодых мужчин? Знаешь, мне
+pretty lonely lately...	последнее время так одиноко...
+How about... me?	А как насчёт... меня?
+Oh, come on!	Ой, да ладно!
+I was kidding~	Я пошутила~
+What about this nice	А как насчёт этого милого
+young adventurer here?	молодого искателя приключений?
+Meee?	Меня-а?
+Not my style.	Не мой типаж.
+How can that ugly old	Как за этим уродливым
+man have girls hanging	стариком девушки бегают
+off his arms when I just	толпой, когда меня только что
+got dumped by my girlfriend	бросила девушка
+and ditched by all my friends?!	а все друзья отвернулись?!
+Oh, alcohol...	Ох, алкоголь...
+Right now, you're	Сейчас ты
+my only friend in	мой единственный друг
+all the world...	во всём мире...
+A toast... To drinking!	Тост... За выпивку!
+In the Lab today, in the Lab tomorrow! Everyday is filled with research! Even if it takes my entire life, I will not give up until I have made a new Juno...	Сегодня в лаборатории, завтра в лаборатории! Каждый день одни исследования! Даже если на это уйдёт вся моя жизнь, я не сдамся, пока не создам новый Juno...
+A new Juno in which all will bask in the light of my genius! If I can just harness the power of flight... I know I can do it!	Новый Juno, где все греются в сиянии моего гения! Если бы только обуздать силу полёта... Я знаю, что смогу!
+^FF0000Wagan^000000 said that my idea was crazy and impossible. But I am no fool, I won't be swayed by his words of mockery!	^FF0000Wagan^000000 сказал, что моя идея безумна и неосуществима. Но я не дурак, меня не поколеблют его насмешки!
+I'm going to ask my colleague ^FF0000Stangckle^000000 to help me. I am sure he will be more than willing to help out an old friend.	Попрошу помощи у моего коллеги ^FF0000Stangckle^000000. Уверен, он с радостью поможет старому другу.
+If I had that fellow's help, this would be much easier. Pray! Pray to whatever God you believe that we will succeed!	С помощью этого парня всё было бы намного проще. Молитесь! Молитесь любому богу, в которого верите, чтобы у нас получилось!
+What? That punk Stangckle said he doesn't want to help me?! This is not good. This will slow my research considerably.	Что? Этот сопляк Stangckle сказал, что не хочет мне помогать?! Это плохо. Это сильно замедлит мои исследования.
+What will	Что же мне
+I do now?!	теперь делать?!
+Luckily, I have a back up plan. I am positive that my friend and colleague ^FF0000Kato^000000 will lend his aid.	К счастью, у меня есть запасной план. Я уверен, что мой друг и коллега ^FF0000Kato^000000 мне поможет.
+If I can only study his super robot, Great Z, I can continue my research...	Если бы я только мог изучить его суперробота Great Z, я бы продолжил свои исследования...
+I guess if Stangckle doesn't want to help me, he can have it his way. I must continue my research, whether or not he helps me.	Что ж, если Stangckle не хочет мне помогать — его дело. Я должен продолжать исследования, поможет он или нет.
+Expect great things, young friend. Muahahahha.	Жди великих свершений, юный друг. Муа-ха-ха-ха.
+What? You mean to tell me that the very thing I need to continue my research, the mighty Great Z, has been destroyed?!!	Что? Ты хочешь сказать, что именно то, что мне нужно для исследований, могучий Great Z, уничтожен?!!
+Nooooo~!! Why? Why would they do that? Are the Gods cursing me?!	Не-е-ет~!! Почему? Зачем они это сделали? Неужели боги меня проклинают?!
+Wait, I need...	Постой, мне надо...
+To calm down...	Успокоиться...
+If I can just get the help of professor ^FF0000CiCi^000000 with his Riding Engine theory, I might be able to finish my research...	Если бы мне только помог профессор ^FF0000CiCi^000000 со своей теорией Riding Engine, я, возможно, смог бы завершить исследования...
+I still	У меня ещё
+have hope!	есть надежда!
+Ha! Ha! Ha!	Ха! Ха! Ха!
+How can this happen 3 times in a row? Its true, the Gods have forsaken me! I'm ruined... RUINED!!!	Как такое может случиться 3 раза подряд? Это правда, боги меня покинули! Я пропал... ПРОПАЛ!!!
+What can I do now...? Has the time really come for me to forfeit all my years of research?	Что же мне теперь делать...? Неужели правда пришло время отказаться от всех лет исследований?
+I know I've disappointed you, but please, forget all about me.	Знаю, что я тебя разочаровал, но, пожалуйста, забудь обо мне.
+Who would do this to me? What kind of malicious person would shatter a man's dreams??	Кто мог так со мной поступить? Какой злобный человек мог разбить мечты человека??
+I'm tired of this. I think that the time has come for me to give up. It's all over. Please don't be too disappointed...	Я устал от этого. Думаю, пришло время сдаться. Всё кончено. Пожалуйста, не разочаровывайся слишком...
+Maybe I should look into a job change. I hear it is a popular decision these days.	Может, мне стоит сменить профессию. Говорят, нынче это популярное решение.
+I wonder what I should look into? All I know for sure is that I don't want to be scientist anymore. I'm done with research...	Интересно, чем бы заняться? Одно я знаю точно: я больше не хочу быть учёным. С исследованиями покончено...
+I better get going to check this new thing out. What are you still doing here? I'll be leaving in a bit.	Пойду-ка я посмотрю на это новое дело. А ты чего ещё здесь? Я скоро ухожу.
+I need to get ready! You go ahead and take off, I'll be going out soon.	Мне надо собраться! Иди себе, я тоже скоро выйду.
+I'm sure that you know our city has been living off our research for many years.	Наверное, ты знаешь, что наш город много лет живёт за счёт наших исследований.
+We owe this quality of life to those who have dedicated their lives to research and study.	Таким качеством жизни мы обязаны тем, кто посвятил жизнь исследованиям и науке.
+So we help each other and study together. It is nice to have such solid support around when we are conducting research.	Так что мы помогаем друг другу и учимся вместе. Приятно иметь такую надёжную поддержку, когда ведёшь исследования.
+But there are those few bad apples that just drive me crazy...	Но есть несколько паршивых овец, которые просто сводят меня с ума...
+It's good to try hard, but there are those selfish and crazy mad scientists that make things harder for the rest of us.	Стараться — это хорошо, но есть эти эгоистичные безумные учёные, которые усложняют жизнь остальным.
+Out of all those, ^FF0000Metto^000000 must be the worst by far. He's into crazy things...	Из всех них ^FF0000Metto^000000 — безусловно худший. Он увлекается безумными вещами...
+For science, he's destroyed public facilities, has been the cause of noise and air pollution and generally disturbing the peace...	Ради науки он разрушал общественные сооружения, был причиной шума и загрязнения воздуха и вообще нарушал покой...
+And he's justifying his behavior under the excuse of research! He's a crazy fellow who's taken it too far!	И он оправдывает своё поведение исследованиями! Он безумец, зашедший слишком далеко!
+I wish there was a way that we could stop him from wrecking it for the rest of us. Some brave, daring soul should be able to do something...	Хотелось бы, чтобы был способ не дать ему испортить всё для остальных. Какая-нибудь смелая, отважная душа должна бы что-то сделать...
+Leave it to me.	Оставьте это мне.
+I wish your village luck in doing so.	Желаю вашему селению в этом удачи.
+Thanks for the offer, but I don't think this is something that you could do...	Спасибо за предложение, но, думаю, это не то, что тебе под силу...
+I think we need someone a bit harsher to help us out. I think it would be a little too much for a Novice.	Думаю, нам нужен кто-то посуровее. Для Novice это, пожалуй, слишком.
+offended by this.	обиделись на это.
+Oh, are you going to take care of this for us? We would be very grateful.	О, ты возьмёшься за это для нас? Мы были бы очень благодарны.
+But how do you plan to go about doing this? I'm guessing it's harder than it sounds...	Но как ты собираешься это сделать? Думаю, это сложнее, чем кажется...
+Of course I have a plan.	Конечно, у меня есть план.
+I guess I need a plan.	Пожалуй, мне нужен план.
+I have faith in you. You should know that he believes in fate. Use that to your advantage.	Я верю в тебя. Знай, что он верит в судьбу. Используй это себе на пользу.
+I feel much better knowing you will take care of this little problem...	Мне гораздо спокойнее, зная, что ты уладишь эту маленькую проблему...
+Hmmm... I admire your zeal, but how do you expect to accomplish anything without a plan?	Хм... Восхищаюсь твоим рвением, но как ты собираешься чего-то добиться без плана?
+You need a ruse to trick him into quitting. Something subtle, like... Hmm...	Нужна хитрость, чтобы заставить его бросить. Что-то тонкое, вроде... Хм...
+...Sabotaging his experiments and making it look like it was his destiny to fail!	...Сорвать его эксперименты и выставить всё так, будто ему суждено было потерпеть неудачу!
+He's talkative, so if you approach him, he'll tell you all you need to know.	Он болтлив, так что если подойдёшь к нему, он расскажет всё, что тебе нужно знать.
+I've been thinking of this plan for a while...	Я уже давно обдумываю этот план...
+We will have to pray for fate to help us. Now to think of it, Metto is a strong believer in fate.	Придётся молиться, чтобы судьба нам помогла. Если подумать, Metto твёрдо верит в судьбу.
+If only we could use that to our advantage...	Если бы мы могли использовать это себе на пользу...
+Thank you for your help. Because of your work in ridding us of Metto, we have one less worry.	Спасибо за помощь. Благодаря тому, что ты избавил нас от Metto, у нас на одну заботу меньше.
+I'm sure the people of Juno are very thankful. Here is a little token of our appreciation...	Уверен, жители Juno очень благодарны. Вот небольшой знак нашей признательности...
+Oh no, it seems that you are carrying too much stuff! Would you make some room?	Ой, похоже, ты несёшь слишком много вещей! Освободишь немного места?
+Oh no, it seems that you are carrying too much! Would you make some room?	Ой, похоже, ты несёшь слишком много! Освободишь немного места?
+Things around here seem much more peaceful without that Metto around. Thanks for your help.	Без этого Metto здесь стало гораздо спокойнее. Спасибо за помощь.
+How goes your work with Metto? Hopefully the plan is going well. I'm sorry to bother you with such a task.	Как продвигается дело с Metto? Надеюсь, план идёт хорошо. Извини, что побеспокоил тебя таким заданием.
+What can I do for you? My colleague Metto is coming here soon, so I don't have much time. So what did you say you needed?	Чем могу помочь? Мой коллега Metto скоро придёт, так что времени у меня мало. Так что тебе было нужно?
+I'm here to stop your research.	Я здесь, чтобы остановить ваши исследования.
+I don't need anything.	Мне ничего не нужно.
+Is that true?? Metto doesn't think of me as a colleague, but still wants me to help him?!	Это правда?? Metto не считает меня коллегой, но всё равно хочет, чтобы я ему помог?!
+He only sees me as an assistant and is going to steal all the credit for our discoveries?!	Он видит во мне только ассистента и собирается присвоить всю славу наших открытий?!
+This guy can't be trusted! The rumors were true: he really is mad!	Этому типу нельзя доверять! Слухи были правдивы: он действительно безумен!
+And to think, I really respected that traitor! I can't even stand to see that guy's face anymore.	Подумать только, я так уважал этого предателя! Я больше не могу даже смотреть на его лицо.
+I'm glad that an honest, trustworthy person such as yourself had the guts to tell me. Thank you.	Я рад, что честный, надёжный человек, как ты, решился мне сказать. Спасибо.
+Now if you'll excuse me, I have work to do.	А теперь, извини, у меня работа.
+What are you doing then? Stop wasting my time.	Тогда что ты делаешь? Не трать моё время.
+So Metto has become one of those mad scientists. I guess that is the choice he has ultimately made for his life.	Значит, Metto стал одним из тех безумных учёных. Видимо, такой выбор он в итоге сделал для своей жизни.
+I am a scientist researching all sorts of things.	Я учёный, который исследует всё на свете.
+Of course, my research is private and confidential. But is there anything I can do for you?	Конечно, мои исследования частные и конфиденциальные. Но могу ли я чем-то тебе помочь?
+I want to stop you from making a mistake.	Я хочу уберечь вас от ошибки.
+Just saying hello.	Просто здороваюсь.
+What? Metto said, my Great Z is inferior to Stangckles research?!	Что? Metto сказал, что мой Great Z хуже исследований Stangckle?!
+H-he said I should rename my invention to 'Lame Z?' *Sniff* I... I don't believe it... *Sob*	О-он сказал, что мне следует переименовать изобретение в 'Lame Z?' *Шмыг* Я... Я не верю... *Всхлип*
+I-If my invention is no good, then I guess I should destroy my Great Z... *sigh*	Е-если моё изобретение никуда не годится, то, наверное, мне следует уничтожить свой Great Z... *вздыхает*
+Thank you for letting me know. I know it wasn't easy to tell me.	Спасибо, что сказал мне. Знаю, это было нелегко.
+Um... Hey.	Э-э... Привет.
+I am interested in researching artificial intelligence. You know, like robots.	Меня интересует исследование искусственного интеллекта. Ну, знаешь, как у роботов.
+I know it a very difficult feat to accomplish, but where there's a will, there's a way.	Знаю, это очень трудная задача, но где есть воля, там есть и путь.
+If you ever see something really amazing like this, you'll know its my handiwork.	Если когда-нибудь увидишь что-то действительно удивительное вроде этого — знай, что это моя работа.
+I am a scientist of Artificial Intelligence and Robotics.	Я учёный в области искусственного интеллекта и робототехники.
+I don't have a specific project right now, but my latest creation, the 'Great Z,' is truly a product of sheer and utter genius.	Сейчас у меня нет конкретного проекта, но моё последнее творение, 'Great Z', — настоящее произведение чистого гения.
+There are many great scientists in this city, but being in the top three is a true honor. Don't you agree?	В этом городе много великих учёных, но быть в первой тройке — настоящая честь. Разве нет?
+Well, I think I've bragged a little too much now, what can I do for you?	Что ж, кажется, я немного расхвастался, чем могу помочь?
+I want to warn you.	Я хочу вас предупредить.
+Nothing, just saying Hi.	Ничего, просто здороваюсь.
+Hm? Metto said that he doesn't need my Riding Engine theory?! Hmpf, what an ingrate!	А? Metto сказал, что ему не нужна моя теория Riding Engine?! Хм, какая неблагодарность!
+I have half a mind to teach him a little something about true science and intelligent research.	Мне так и хочется научить его кое-чему о настоящей науке и разумных исследованиях.
+He thinks that I owe him an apology?! For what? Why should I apologize...?!	Он думает, что я должен перед ним извиниться?! За что? Почему я должен извиняться...?!
+Whatever, I really didn't have the necessary parts to help him anyway. I guess, either way, he would not have had a chance.	Да всё равно, у меня всё равно не было нужных деталей, чтобы ему помочь. Наверное, так или иначе у него не было бы шанса.
+Let him know I really don't want to be a part of what he is doing. He isn't even doing the type of research that we would be able to publicize.	Передай ему, что я правда не хочу иметь ничего общего с тем, что он делает. Он даже не занимается исследованиями, которые мы могли бы обнародовать.
+What? That's it? I was bored before you came, but you've managed to bore me even more.	Что? Это всё? Мне было скучно до твоего прихода, а тебе удалось нагнать ещё больше скуки.
+There are many great scientists here, but being in the top three is a true honor, wouldn't you agree?	Здесь много великих учёных, но быть в первой тройке — настоящая честь, разве нет?
+I want to improve the Riding Engine in a new way, but I lack the parts I need...	Я хочу по-новому усовершенствовать Riding Engine, но мне не хватает нужных деталей...
+What a headache~ And Metto has never offered me any help at all. This will not be easy.	Какая головная боль~ А Metto никогда не предлагал мне никакой помощи. Будет нелегко.
+Oh ho ho... These are the parts that I needed. Thank you so much.	О-хо-хо... Именно эти детали мне и были нужны. Большое спасибо.
+Okay, let's try this out! Hold on for just a second!	Ладно, попробуем! Подожди секунду!
+^3355FF*Vrrrmmmmm*^000000	^3355FF*Врррммммм*^000000
+Really? Such benevolence is rare	Правда? Такая доброта редкость
+in this day and age. We would be	в наше время. Мы будем
+grateful for your assistance.	благодарны за вашу помощь.
+minor expenses involved in undertaking this endeavor.	на мелкие расходы, связанные с этим делом.
+I wish I could be	Хотел бы я быть
+a strong adventurer	таким сильным искателем приключений,
+like you.	как ты.
+Oh ho ho... These are the parts	О-хо-хо... Именно эти детали
+that I needed. Thank you so much.	мне и были нужны. Большое спасибо.
+Okay, let's try this out!	Ладно, попробуем!
+Hold on for just a second!	Подожди секунду!
+^3355FF*Vrrrmrmrmrmrmrmrmrmrmrmmmmm*^000000	^3355FF*Вррррмрмрмрмрмрмрмрмрмрмммммм*^000000
+Oh, you are too kind.	О, вы слишком любезны.
+We would be grateful for your assistance.	Мы будем благодарны за вашу помощь.
+minor expenses in undertaking this endeavor.	на мелкие расходы этого дела.
+When you go north from Al De Baran, you will arrive at 'Elmeth Plateau,' a place covered with molten rock.	Если идти на север от Al De Baran, придёшь к 'Elmeth Plateau', месту, покрытому расплавленной породой.
+On the top of a mountain connected to the plateau, you can find a bridge which leads you to this place!, ^3355FFJuno,^000000 the city of Sages.	На вершине горы, связанной с плато, есть мост, ведущий сюда!, в ^3355FFJuno,^000000 город Мудрецов.
+what is that shining object you're carrying with you? Isn't that...?	что это за блестящий предмет у тебя с собой? Разве это не...?
+The ^3355FFStamp of Muriniel^000000? What a surprise!	^3355FFStamp of Muriniel^000000? Вот так неожиданность!
+When you go East from the entrance of Juno, you will find the Street of Book Stores. If you have some time, please visit ^3355FFSir Yklah^000000 who is one of 3 well-known sages in Juno.	Если от входа в Juno пойти на восток, найдёшь Улицу книжных лавок. Если есть время, пожалуйста, навести ^3355FFSir Yklah^000000, одного из 3 известных мудрецов Juno.
+I believe he may take some special interest in the Stamp you are carrying.	Думаю, его может особо заинтересовать Печать, которую ты несёшь.
+In Juno, you can visit places such as the 'Juphero Plaza,' 'Juno Conference Hall,' 'Schweicherbil Magic Academy', or the 'Monster Museum.' These places are famous around the world!	В Juno можно посетить такие места, как 'Juphero Plaza', 'Juno Conference Hall', 'Schweicherbil Magic Academy' или 'Monster Museum'. Эти места известны на весь мир!
+You may also wish to drop by the 'Sage Castle,' where people can change their jobs into 'Sage,' one of the more unique classes.	Можешь также заглянуть в 'Sage Castle', где можно сменить профессию на 'Sage', один из самых уникальных классов.
+If you're interested in the Sage class, why don't you go look around the castle?	Если тебя интересует класс Sage, почему бы не осмотреть замок?
+That item...	Этот предмет...
+That shining item you're carrying, isn't that...? ^3355FFStamp of Muriniel^000000?! Oh! What a surprise!	Этот блестящий предмет у тебя, разве это не...? ^3355FFStamp of Muriniel^000000?! О! Вот так неожиданность!
+I've heard that it's from a hot and dry land, but I never dreamed I'd be able to see it with my own eyes!	Я слышал, что она из жаркой и сухой земли, но и не мечтал увидеть её своими глазами!
+Who are you...? Who are you carrying this legendary item for?	Кто ты...? Для кого ты несёшь этот легендарный предмет?
+(Show him the slate)	(Показать ему плиту)
+I'm a genius!	Я гений!
+I'm a GM!	Я GM!
+...I can't believe my eyes! Only a chosen few can possess the Stamp of Muriniel...	...Не могу поверить глазам! Лишь немногим избранным дано владеть Stamp of Muriniel...
+Oh yes. That's right, that's right. As far as I can tell, you don't seem to understand how to use this item...	О да. Именно так, именно так. Насколько я вижу, ты не понимаешь, как пользоваться этим предметом...
+There is one old song in Juno, about ^3355FF'The Doomed Sword'^000000 that you may have been looking for.	В Juno есть одна старая песня о ^3355FF'Обречённом мече'^000000, который ты, возможно, ищешь.
+'Even if you're running toward a light on the other side of the mist, you can't reach it.'	'Даже если бежишь к свету по ту сторону тумана, тебе его не достичь.'
+'The chime of the bell from across the valley cannot be held in your hand.'	'Звон колокола из-за долины не удержишь в руке.'
+Yes, it's sort of a difficult song to understand, but it's supposed to express how Sages in ancient times feel about obtaining the doomed swords.	Да, эту песню трудно понять, но она должна выражать, что чувствовали древние Мудрецы насчёт обретения обречённых мечей.
+If you're still set on the idea of obtaining the doomed sword, come and talk to me sometime.	Если ты всё ещё настроен добыть обречённый меч, приходи как-нибудь поговорить.
+As you already possess the Stamp of Muriniel, I am more than willing to help you.	Раз у тебя уже есть Stamp of Muriniel, я охотно тебе помогу.
+A genius you say? How can you say that in a city full of wise men? That's nothing special.	Гений, говоришь? Как можно такое говорить в городе, полном мудрецов? Ничего особенного.
+Plus, if you're a colleague, I think I would remember you. I don't tend to forget people that I've met at least once.	К тому же, будь ты коллегой, я бы тебя запомнил. Я не забываю людей, с которыми виделся хоть раз.
+GM?	GM?
