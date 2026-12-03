@@ -78657,3 +78657,603 @@ Hmm.. You brought plenty of materials, but you're short on zeny.	Хм.. Материалов
 [Stangckle]	[Стангкл]
 [CiCi]	[СиСи]
 That's why we're dispatching Map Examiners to various places to subdue monsters.	Поэтому мы и рассылаем Исследователей карт в разные места, чтобы усмирять монстров.
+In principle, subjugation quests are limited to once a day.	Как правило, квесты на истребление можно брать только раз в день.
+Today, rest for a while, next time...	Сегодня отдохни немного, а в следующий раз...
+[Tired looking dead]	[Уставший на вид мертвец]
+Please confirm it to us after you complete the mission, then we will give you proper rewards.	Пожалуйста, подтверди нам, когда выполнишь миссию, и мы дадим тебе положенную награду.
+Take the request	Взять задание
+[Izaac]	[Айзек]
+[Dark Luhir]	[Тёмный Лухир]
+[Meeru]	[Миру]
+You have too many kinds of items. Let's try again after you reduce the number of items.	У тебя слишком много видов предметов. Попробуем ещё раз, когда уменьшишь их количество.
+Cannot proceed because the weight of your items is too heavy. Let's try again after you get rid of some weight.	Невозможно продолжить, потому что твои предметы слишком тяжёлые. Попробуем ещё раз, когда избавишься от части веса.
+I don't feel confident in talking since you wouldn't understand anything.	Я не уверен, что стоит говорить, ведь ты ничего не поймёшь.
+[Jahbong]	[Джабон]
+[Suspicious man]	[Подозрительный мужчина]
+I must have gotten something wrong.	Наверное, я что-то не так понял.
+[Samuel]	[Самуэль]
+Your inventory is too heavy to proceed. Come back after lightening your load.	Твой инвентарь слишком тяжёлый, чтобы продолжить. Возвращайся, когда облегчишь груз.
+Your inventory is too full to proceed. Come back after reducing your load.	Твой инвентарь переполнен, чтобы продолжить. Возвращайся, когда уменьшишь груз.
+[Rosy]	[Рози]
+[Exotic Merchant]	[Экзотический торговец]
+Ignore it.	Не обращать внимания.
+[Echoing Voice]	[Эхом звучащий голос]
+[Nine Tail]	[Девятихвостая]
+[Boy]	[Мальчик]
+^333333*Sigh...*^000000	^333333*Вздыхает...*^000000
+[Variable Management]	[Variable Management]
+[Knight]	[Рыцарь]
+[Knight De Thomas]	[Рыцарь Де Томас]
+[Catfoii]	[Катфой]
+[Jenny]	[Дженни]
+[Mohadian]	[Мохадиан]
+The Juno Monster Society is literally a conference that researches and studies monsters with Juno as a base.	Общество монстров Juno — это буквально общество, которое исследует и изучает монстров, имея базу в Juno.
+These days, some local monsters have become overly ferocious or have a large number.	В последнее время некоторые местные монстры стали слишком свирепыми или их расплодилось слишком много.
+Yes, I can take you to the inspector's place	Да, я могу отвести тебя к инспектору
+[Margaret]	[Маргарет]
+[Mine]	[Шахта]
+Sapha keeps a distance from you even when you try to talk. Looks like he called on Guard Galten. Time to go.	Сафа держится от тебя на расстоянии, даже когда ты пытаешься заговорить. Похоже, он позвал стражника Галтена. Пора уходить.
+Heh~	Хе~
+- He seems cautious of you. -	- Он, кажется, опасается тебя. -
+[Jones]	[Джонс]
+Once you bring me these items I will make this Taming item with the uttmost pride!	Как только принесёшь мне эти предметы, я с огромной гордостью сделаю этот предмет для приручения!
+Alright, just a minute while I prepare the tame......	Ладно, минутку, пока я готовлю предмет для приручения......
+[Pretty Lindsay]	[Красотка Линдси]
+[Mater]	[Матер]
+[Rybio]	[Рибио]
+I'm sorry.	Мне жаль.
+Earth	Земля
+[Acolyte Klift]	[Аколит Клифт]
+[Necko]	[Неко]
+[Liei]	[Лиэй]
+[Log Entry]	[Запись в журнале]
+[Sippie]	[Сиппи]
+[Belder]	[Белдер]
+[Gooho Ahn] 	[Гухо Ан]
+[Odd Slab]	[Странная плита]
+[Manson]	[Мэнсон]
+[Umpokoriohtan]	[Умпокориохтан]
+[Rooney]	[Руни]
+[Nosdan]	[Носдан]
+[ Sanyul ]	[ Саньюль ]
+[Trader Machine]	[Торговый автомат]
+[Galten]	[Галтен]
+[Patrol Leader]	[Командир патруля]
+- You have too many items so you can't continue the quest. -	- У тебя слишком много предметов, так что ты не можешь продолжить квест. -
+- Cannot proceed with the quest. You are carrying too many items. -	- Невозможно продолжить квест. У тебя слишком много предметов. -
+[Talah]	[Тала]
+[Village Woman]	[Жительница деревни]
+[General Goods Dealer]	[Торговец разным товаром]
+[Commodities Dealer]	[Торговец товарами]
+[ Ringing Voice ]	[ Звонкий голос ]
+[Ghatu]	[Гату]
+[Zhenbolt]	[Женбольт]
+[Netpia]	[Нетпия]
+Magnifiers. Check.	Лупы. Есть.
+we gave	мы дали
+[Egnigem]	[Эгнигем]
+[Roskva]	[Росква]
+What do you think?	Что скажешь?
+Wind	Ветер
+[BLIZZARDRISS]	[БЛИЗЗАРДРИС]
+[Nurse Aid]	[Помощница медсестры]
+^3355FFNothing happened.^000000	^3355FFНичего не произошло.^000000
+[Z Gang Informer]	[Информатор банды Z]
+[Absent-Minded Boy]	[Рассеянный мальчик]
+[Marjana]	[Марджана]
+[Krieg]	[Криг]
+[Ghez]	[Гез]
+[Kato]	[Като]
+[Salty]	[Солёный]
+The nearest place here is ^0033FFRachel^000000,	Ближайшее место отсюда — ^0033FFRachel^000000,
+Ah... Then what can I do?	А... Тогда что я могу сделать?
+[Old scholar]	[Старый учёный]
+[Neede]	[Ниде]
+[Eve Natalia]	[Ева Наталия]
+[Borobudur Temple Manager]	[Смотритель храма Боробудур]
+[Capital City Guard]	[Стражник столицы]
+[Aello]	[Аэлло]
+[Cat Paw Agent]	[Агент Кошачьей Лапы]
+[Dominic]	[Доминик]
+[Ford]	[Форд]
+[Diary Frog No. 6]	[Лягушка-дневник № 6]
+[Diary Frog No. 30]	[Лягушка-дневник № 30]
+ - Notice !! -	 - Внимание !! -
+ - you cannot get the item. - 	 - ты не можешь получить предмет. -
+ - Let your body lighten - 	 - Облегчи свой груз -
+ - and try this again. - 	 - и попробуй ещё раз. -
+[Young Fortune Teller]	[Юная гадалка]
+[Scrap Metal Collector]	[Сборщик металлолома]
+What's going on?	Что происходит?
+Of course!	Конечно!
+on your Mini-Map.	на твоей мини-карте.
+Ok.	Ладно.
+Yeah.	Ага.
+[Little Morrison]	[Малыш Моррисон]
+[Housewife Marianne]	[Домохозяйка Марианна]
+Yes, I am.	Да, я.
+Nope.	Нет.
+No way.	Ни за что.
+Good.	Хорошо.
+[Margaret Mary]	[Маргарет Мэри]
+Of course.	Конечно.
+^0000FF4 Freya's Jewel	^0000FF4 Freya's Jewel
+4 Silver Ornament	4 Silver Ornament
+3 Snow Crystal	3 Snow Crystal
+3 Ripple	3 Ripple
+3 Drifting Air	3 Drifting Air
+2 Sapphire	2 Sapphire
+3 Pearl	3 Pearl
+10 Opal	10 Opal
+5 Cursed Ruby	5 Cursed Ruby
+1 Necklace^000000...	1 Necklace^000000...
+^0000FF1 Gleipnir	^0000FF1 Gleipnir
+10 Sapphire	10 Sapphire
+10 Oridecon	10 Oridecon
+^0000FF3 Wheel of the Unknown	^0000FF3 Wheel of the Unknown
+5 Feather of Angel Wing	5 Feather of Angel Wing
+3 Spirit of Fish	3 Spirit of Fish
+4 Emblem of the Sun God	4 Emblem of the Sun God
+3 Breath of Spirit	3 Breath of Spirit
+10 Elunium	10 Elunium
+^0000FF2 Thor's Gauntlets	^0000FF2 Thor's Gauntlets
+4 Iron Maiden	4 Iron Maiden
+5 Wrath of Valkyrie	5 Wrath of Valkyrie
+5 Omen of Tempest	5 Omen of Tempest
+5 Billow	5 Billow
+20 Oridecon	20 Oridecon
+5 Elunium	5 Elunium
+1 Stunner^000000...	1 Stunner^000000...
+You found a shelf filled with many files.	Ты нашёл полку, заставленную множеством папок.
+You started searching files one by one.	Ты начал перебирать папки одну за другой.
+Eh...?	Э...?
+[Noyee]	[Нои]
+^3355FFThe door is locked. You slide your temporary pass on the security device on the right side of the door, and the door unlocks.^000000	^3355FFДверь заперта. Ты проводишь своим временным пропуском по устройству безопасности справа от двери, и дверь отпирается.^000000
+You don't have enough items.	Тебе не хватает предметов.
+Come back when you have all	Возвращайся, когда будут все
+Enter	Войти
+Investigate	Осмотреть
+^3355FFThis area is protected by	^3355FFЭту местность защищает
+some mysterious power.	какая-то таинственная сила.
+You try to touch the seal,	Ты пытаешься коснуться печати,
+but then it buzzes loudly	но она громко гудит
+[Waiter]	[Официант]
+[Sappie]	[Сеппи]
+[Martha]	[Марта]
+and bring it back to me.	и принеси мне.
+Fire	Огонь
+[Shalima]	[Шалима]
+[Muriniel's Recording]	[Запись Мюриниэль]
+It's mutually beneficial, so why do you refuse...	Это выгодно обоим, так почему ты отказываешься...
+Ha~ It's popular these days, but I can't go buy it.	Ха~ Сейчас это популярно, но я не могу пойти купить.
+[Jubilee]	[Джубили]
+[86-90 Mission Board]	[Доска миссий 86-90]
+Which monster will you hunt or have you finished hunting?	На какого монстра будешь охотиться или уже поохотился?
+[Clearchus]	[Клеарх]
+[Tribe Manager]	[Руководитель племени]
+[Sack Merchant]	[Торговец мешками]
+[Masione]	[Масионе]
+[Cute Laphine]	[Милая Лафина]
+And at that time...	И тогда...
+- Rummaging, fumbling. -	- Роется, шарит. -
+[Singing Man]	[Поющий мужчина]
+[Hotcha]	[Хотча]
+[Customer]	[Клиент]
+What the hell	Что за чёрт
+^0099FF1 Emperium^000000,	^0099FF1 Emperium^000000,
+*Rub Rub Rub Rub*	*Тру-тру-тру-тру*
+Are you serious?	Ты серьёзно?
+[Fuzzy Fuzz]	[Пушистик]
+If you want to talk to me,	Если хочешь поговорить со мной,
+Remember...	Помни...
+That's right.	Именно так.
+Do you want me to create this item for you?	Хочешь, чтобы я создал для тебя этот предмет?
+Hmm, very well.	Хм, очень хорошо.
+to those dazzling eyes	за те ослепительные глаза
+^333333*Sigh*^000000	^333333*Вздыхает*^000000
+What the...?	Что за...?
+[The voice of a female]	[Женский голос]
+[Max Von Shedough]	[Макс фон Шедо]
+Please do not enter that section.	Пожалуйста, не заходи в ту секцию.
+- You stepped back as he told you to -	- Ты отступаешь, как он велел -
+^3355FFThe door is locked. There is some sort of security device on the right side. It seems the device needs to detect some kind of pass before you can enter.^000000	^3355FFДверь заперта. Справа какое-то устройство безопасности. Похоже, устройство должно распознать какой-то пропуск, прежде чем можно будет войти.^000000
+Let me check your items.	Дай проверю твои предметы.
+the required items for me.	нужные мне предметы.
+[Mischna]	[Мишна]
+^3355FFYou insert the	^3355FFТы вставляешь
+^3355FFThe machine made some	^3355FFМашина издала какие-то
+violent, erratic sounds,	бешеные, беспорядочные звуки,
+and vibrated violently	сильно затряслась
+before coming to a sudden	и внезапно
+stop. That was the wrong	остановилась. Это был не тот
+switch. You'd better ask Dorian... ^FFFFFF ^000000	переключатель. Лучше спроси Дориана... ^FFFFFF ^000000
+====National Wanted Notice====	====Национальный розыск====
+^FFFFFF ^000000	^FFFFFF ^000000
+[Billik]	[Биллик]
+^FF0000*The great serpent*^000000	^FF0000*The great serpent*^000000
+^FF0000*swallowed the sea.*^000000	^FF0000*swallowed the sea.*^000000
+Why are you here?	Почему ты здесь?
+[Phobe]	[Фобе]
+Water	Вода
+[Mirhen]	[Мирхен]
+[Ruan]	[Руан]
+[Chada]	[Чада]
+[Guard Karlum]	[Стражник Карлум]
+Participate	Участвовать
+Do not participate	Не участвовать
+Would you like to participate in the monster subjugation event hosted by the Juno Monster Society?	Желаешь принять участие в мероприятии по истреблению монстров, которое проводит Общество монстров Juno?
+We will take you directly to your desired location!	Мы доставим тебя прямо в желаемое место!
+I'm here to promote the monster subjugation event to you.	Я здесь, чтобы рассказать тебе о мероприятии по истреблению монстров.
+Monster subjugation?	Истребление монстров?
+Juno Monster Society?	Общество монстров Juno?
+Guide to the Map Examiner's place.	Проводить к Исследователю карт.
+Listen to the work of the Juno Monster Association.	Выслушать о работе Общества монстров Juno.
+You look tired. Would you like a drink?	Ты выглядишь уставшим. Хочешь чего-нибудь выпить?
+Subjugation quest?	Квест на истребление?
+I'm standing... I'm sorry.	Я стою... Извини.
+Please kill 80 monsters around here.	Пожалуйста, убей здесь 80 монстров.
+...Yes? Mobility service?	...Да? Услуга перемещения?
+Ah, adventurer! I saw your performance well enough. Thank you for your hard work.	А, искатель приключений! Я хорошо видел твои подвиги. Спасибо за тяжёлый труд.
+I accept	Я принимаю
+I'm busy today	Сегодня я занят
+Yeah... Well, I won't die just because I can't sleep...	Да... Что ж, я не умру только из-за того, что не могу спать...
+Thank you for your kind heart.	Спасибо за твоё доброе сердце.
+Blessed be the mercy of the living!	Благословенно милосердие живых!
+I hope you show the hot taste to	Надеюсь, ты покажешь горячий вкус
+that haunt the collapsed Opera House.	тем, кто бродит по разрушенному Оперному театру.
+[91-99 Mission Board]	[Доска миссий 91-99]
+[Aperture]	[Апертура]
+[Hunting Dept. 1 Manager]	[Начальник 1-го отдела охоты]
+[Hunting Dept. 2 Manager]	[Начальник 2-го отдела охоты]
+[Transport Dept. 1 Manager]	[Начальник 1-го транспортного отдела]
+[Immigration Officer]	[Иммиграционный офицер]
+New Oz	New Oz
+[Portali]	[Портали]
+[Uneet]	[Юнит]
+[Gruffy Worker]	[Грубоватый рабочий]
+[Grumpy Worker]	[Ворчливый рабочий]
+[Cowardly Worker]	[Трусливый рабочий]
+Ho ho ho ho~~	Хо-хо-хо-хо~~
+[Warehouse Manager]	[Заведующий складом]
+[Lope]	[Лоуп]
+[Order of the Knights Boss]	[Босс Ордена рыцарей]
+[Aure Dupon]	[Ор Дюпон]
+[Middle-Aged Man]	[Мужчина средних лет]
+*Rub-Rub-Rub-Rub*	*Тру-тру-тру-тру*
+[NekoNeko]	[НекоНеко]
+[Ipore]	[Ипоре]
+Tassels... Check.	Кисточки... Есть.
+Huh.	Хм.
+to that beautiful hair	за те красивые волосы
+I wish you good luck.	Желаю тебе удачи.
+to the steps in	за шаги в
+to the tear drops dripping on the way	за слёзы, что капают в пути
+to the seducing red lips	за соблазнительные красные губы
+our hearts in	наши сердца в
+to the scent drifted in the wind	за аромат, что плывёт по ветру
+[Ms. Scary Inn Employee]	[Госпожа Страшная работница гостиницы]
+Excuse me, sir.	Прошу прощения, господин.
+Sudri successfully	Судри успешно
+............djswhgks wkdusdnlrnlfn	............djswhgks wkdusdnlrnlfn
+.......whsjs rhf tk dmqsjs rj ehddjfn	.......whsjs rhf tk dmqsjs rj ehddjfn
+wkrdjswhgks shfh wkrdjswhgks wkdus wkr...	wkrdjswhgks shfh wkrdjswhgks wkdus wkr...
+[Screen]	[Экран]
+[Husky Male Voice]	[Хриплый мужской голос]
+[Himus]	[Химус]
+[Zhed]	[Зед]
+[Thug]	[Бандит]
+[Morroc Traveler]	[Путешественник из Morroc]
+[Crayu]	[Краю]
+[Mystic Lady]	[Мистическая дама]
+^FF0000*The eagle of the rainbow*^000000	^FF0000*The eagle of the rainbow*^000000
+for me.	для меня.
+[Arunafeltz Follower]	[Последователь Arunafeltz]
+[Phrenetan]	[Френетан]
+[Camel]	[Верблюд]
+^3355FFThe camel grimaced	^3355FFВерблюд скривился,
+as if it were suffering	будто страдал
+from a stomachache...	от боли в животе...
+Ask about a subjugation quest.	Спросить о квесте на истребление.
+Come next.	В следующий раз.
+Do not move	Не двигаться
+Yes! See you tomorrow.	Да! До завтра.
+Can I take this? Thank you!	Можно мне это взять? Спасибо!
+Move to a nearby city	Переместиться в ближайший город
+Refuse	Отказаться
+When will I try again...	Когда же я попробую снова...
+[Garim Springfield]	[Гарим Спрингфилд]
+I'm already dead	Я уже мёртв
+[ Villager ]	[ Житель деревни ]
+[Daily Journal]	[Ежедневный журнал]
+It would be a good experience for you.	Это будет для тебя хорошим опытом.
+[^FF0000Gelkah^000000]	[^FF0000Гелька^000000]
+[Jaty Tribe Warrior]	[Воин племени Джати]
+Cannot communicate with him.	С ним невозможно объясниться.
+[Supply Dept. 1 Manager]	[Начальник 1-го отдела снабжения]
+Simple, isn't it?	Просто, правда?
+[Catering]	[Кейтеринг]
+[Choir]	[Хор]
+Aaa~	А-а-а~
+[Euncheong]	[Ынчхон]
+[Female Laphine]	[Лафина-женщина]
+[Visitor Laphine]	[Лафина-гостья]
+[Koon]	[Кун]
+[Star Candy]	[Звёздная конфета]
+[Libs]	[Либс]
+[Singing Woman]	[Поющая женщина]
+[Frightened Maiden]	[Испуганная девушка]
+[Gloomy Worker]	[Мрачный рабочий]
+[Daphrer]	[Дафрер]
+[Soul Guide]	[Проводник душ]
+Decline.	Отказаться.
+too many items with you.	слишком много предметов с собой.
+Fine.	Ладно.
+What are you	Что ты такое
+[Smile Assistant]	[Помощник Улыбка]
+Here it is.	Вот оно.
+[Merunte]	[Меронте]
+So, if you want to hear more,	Так что если хочешь услышать больше,
+prepare ^FF0000Jellopy x 1000 again^000000	снова приготовь ^FF0000Jellopy x 1000^000000
+Haven't I mentioned? Find ^FF0000Jellopy x1000^000000... 	Разве я не говорил? Найди ^FF0000Jellopy x1000^000000...
+show you will, humans.	покажете вы, люди.
+come and find me again.	приходи и найди меня снова.
+Oh, thank you so much!	О, огромное спасибо!
+Give him the items.	Дать ему предметы.
+Don't give him the items.	Не давать ему предметы.
+HACK DETECTED	HACK DETECTED
+Thank you in advance.	Спасибо заранее.
+What do you say?	Что скажешь?
+I'm sorry, but	Извини, но
+all of our hearts in	все наши сердца в
+[Inn Employee]	[Работник гостиницы]
+May I help you?	Чем могу помочь?
+What made you come to me?	Что привело тебя ко мне?
+Zzzz Zzzz...	Хрр Хрр...
+Do you understand?	Понимаешь?
+Oh, I see.	А, понятно.
+I see you have what you need,	Вижу, у тебя есть всё нужное,
+[RuRumuni]	[РуРумуни]
+Alright, then.	Ладно, тогда.
+Excuse me?	Простите?
+There's no time to waste!	Нельзя терять времени!
+Guess! Is it	Угадай! Это
+Hmmmm...	Хм-м-м...
+You slashed everything...	Ты всё порубил...
+^FF00001 Fabric^000000,	^FF00001 Fabric^000000,
+^FF00001 Golden Hair^000000,	^FF00001 Golden Hair^000000,
+^FF00001 Little Evil Horn^000000,	^FF00001 Little Evil Horn^000000,
+^FF00001 Horseshoe^000000, and	^FF00001 Horseshoe^000000, and
+^FF00001 Jack O' Pumpkin^000000.	^FF00001 Jack O' Pumpkin^000000.
+^FF0000*swallowed the serpent.*^000000	^FF0000*swallowed the serpent.*^000000
+Yes, I have.	Да, слышал.
+The great serpent	The great serpent
+swallowed the sea.	swallowed the sea.
+The eagle of the rainbow	The eagle of the rainbow
+swallowed the serpent.	swallowed the serpent.
+[Kaanu]	[Каану]
+Let me think about it.	Дай подумать.
+[Logan]	[Логан]
+No, not yet.	Нет, ещё нет.
+Mmm...	М-м-м...
+May Freya be with you.	Да пребудет с тобой Freya.
+[Pope's Office Guard]	[Страж канцелярии Папы]
+[Priest]	[Священник]
+[Wainatan]	[Вайнатан]
+[Chabimatan]	[Чабиматан]
+Hi there~	Привет~
+Are you enjoying	Тебе здесь
+yourself? I hope so!	нравится? Надеюсь!
+Huh?!	А?!
+Don't worry.	Не волнуйся.
+[Silk Sand Camel]	[Верблюд Шёлкового песка]
+[Ladies]	[Дамы]
+[Black Shadow]	[Чёрная тень]
+[Chanmo]	[Чанмо]
+Okay? Then I'll look around a bit and get back into the bag.	Ладно? Тогда я немного осмотрюсь и вернусь в сумку.
+Kick Knock Kick...	Бух Тук Бух...
+It's refreshing!	Как освежает!
+Hello. You came today!	Привет. Ты сегодня пришёл!
+I'm sending a monster subjugation investigation request to the adventurers who pass by here, how about it?	Я рассылаю искателям приключений, которые проходят мимо, запрос на расследование по истреблению монстров, как насчёт этого?
+Or, if you are nearby, we also support teleportation service.	Или, если ты поблизости, мы также предоставляем услугу телепортации.
+I think they've had enough today.	Думаю, на сегодня с них хватит.
+I hope you can help me tomorrow if you have time.	Надеюсь, завтра поможешь мне, если будет время.
+[Spike]	[Спайк]
+Why are you carrying so many items?	Зачем ты носишь столько предметов?
+Are you in a training course or something?	Ты на курсе тренировок или что?
+I can see that you have a gathering mission.	Вижу, у тебя миссия по сбору.
+Some adventurers tell me stories a little bit but they are not enough to make a song out of.	Некоторые искатели приключений рассказывают мне немного историй, но их мало, чтобы сложить песню.
+Have you heard any new stories? Please tell me stories if you have any from your journey.	Ты слышал какие-нибудь новые истории? Пожалуйста, расскажи, если есть что-то из твоих странствий.
+There you go! What else would you like?	Вот! Чего ещё желаешь?
+If you are in trouble just come back here to safety.	Если попадёшь в беду, просто возвращайся сюда в безопасность.
+So you didn't get	Так ты ещё не получил
+any requests yet.	ни одного задания.
+of requests and might give	заданий и может дать
+I completed the request.	Я выполнил задание.
+You are done with the request?	Ты выполнил задание?
+Let me check your records first.	Сначала проверю твои записи.
+[Supply Dept. 2 Manager]	[Начальник 2-го отдела снабжения]
+Please explain the request to me.	Пожалуйста, объясни мне задание.
+Please give me a request.	Пожалуйста, дай мне задание.
+[Maha]	[Маха]
+- Please lighten your load -	- Пожалуйста, облегчи груз -
+Thanks!	Спасибо!
+- Shuffle -	- Шурх -
+[Pambo]	[Пембо]
+[Expedition Member]	[Участник экспедиции]
+- You have too many items to proceed with the quest. -	- У тебя слишком много предметов, чтобы продолжить квест. -
+What's that look for?	Чего ты так смотришь?
+[Contact Officer]	[Офицер связи]
+[Male Laphine]	[Лафин-мужчина]
+[Working Laphine]	[Лафина-работница]
+What will you do?	Что будешь делать?
+[Storekeeper]	[Кладовщик]
+[Cleaning Staff]	[Уборщик]
+[Suspious Dealer]	[Подозрительный торговец]
+Meow~	Мяу~
+From the place where Dark shadow just passed and someone hided recently.	Из места, где только что прошла Тёмная тень и где недавно кто-то прятался.
+This is not possible. Please contact an administrator.	Это невозможно. Пожалуйста, обратитесь к администратору.
+[Summary of the folktale]	[Краткое содержание сказки]
+[Sentimental Worker]	[Сентиментальный рабочий]
+[Akuha]	[Акуха]
+Guardian has been installed, the guardian will protect our guild base against enemies.	Страж установлен, страж будет защищать нашу базу гильдии от врагов.
+^4D4DFF1 Yellow Potion^000000.	^4D4DFF1 Yellow Potion^000000.
+Finally, you're here! Never	Наконец ты здесь! Никогда
+forget: your ingredients must	не забывай: ингредиенты должны
+always be as fresh as possible.	всегда быть как можно свежее.
+If not, your cuisine will be much poorer in quality. Now, let me	Иначе твоё блюдо будет гораздо хуже по качеству. А теперь дай
+explain how to make this dish.	объяснить, как готовить это блюдо.
+There, you're done!	Вот, готово!
+The presentation can use	Подачу можно ещё
+a little work, but at least you	немного улучшить, но хотя бы ты
+know this recipe now. That's	теперь знаешь этот рецепт. На
+all for today, so please go	сегодня всё, так что, пожалуйста, иди
+and practice on your own now.	и тренируйся сам.
+Get out!	Вон!
+Why don't you have	Почему у тебя нет
+Oh! You'll need	О! Тебе понадобится
+[Merchant Louitz]	[Торговец Луиц]
+[Cetsu]	[Сецу]
+Hm? Did you need	Хм? Тебе нужен был
+Good day.	Добрый день.
+Hello there.	Привет.
+Great!	Отлично!
+^0000FF1 Green Lace^000000,	^0000FF1 Green Lace^000000,
+^0000FF1 Silk Ribbon^000000,	^0000FF1 Silk Ribbon^000000,
+^0000FF1 Scarlet Dyestuffs^000000,	^0000FF1 Scarlet Dyestuffs^000000,
+^0000FF1 Sunday Hat^000000 and	^0000FF1 Sunday Hat^000000 and
+- THUD THUD -	- ТУП ТУП -
+- Fumble Fumble Fumble -	- Шарит, шарит, шарит -
+Come back when you're sure you have everything.	Возвращайся, когда будешь уверен, что у тебя есть всё.
+Come again when you have these materials.	Приходи снова, когда будут эти материалы.
+Interesting.	Интересно.
+What do you	Что ты
+Hm?	Хм?
+Would you	Хочешь
+Who are you?!	Кто ты такой?!
+May God bless you.	Да благословит тебя Бог.
+You successfully hit	Ты успешно попал
+Sudri has failed to attack.	Судри не удалось атаковать.
+Hahahahaha.	Ха-ха-ха-ха-ха.
+wkdusgks ^ff00fftkaryf^000000dnl durjfflrhsjs wkrdjswhgks ......	wkdusgks ^ff00fftkaryf^000000dnl durjfflrhsjs wkrdjswhgks ......
+so I'll teach you my talent.	так что я научу тебя своему умению.
+I've already taught you	Я уже научил тебя
+everything I know...	всему, что знаю...
+[Nun Linus]	[Монахиня Линус]
+Huuu...	Ху-у-у...
+[Drunkard]	[Пьяница]
+*Pant Pant*	*Тяжело дышит*
+^3355FF*Gulp Gulp Gulp Gulp*^000000	^3355FF*Глык-глык-глык-глык*^000000
+^3355FF*Clang...!*^000000	^3355FF*Дзынь...!*^000000
+It looks like you	Похоже, ты
+^3355FF*Shake Shake*	^3355FF*Трясь-трясь*
+Odd or Even?^000000	Чёт или нечет?^000000
+^FF0000*Creak Creak*	^FF0000*Скрип-скрип*
+Something has gone	Что-то пошло
+terribly wrong, hasn't	ужасно не так, разве нет
+...What?	...Что?
+This is...	Это...
+Then snake scales grew on	Тогда на орле выросла змеиная чешуя,
+the eagle, and it slowly died.	и он медленно умер.
+[Assassin Guildsman]	[Член гильдии Ассасинов]
+Welcome back.	С возвращением.
+Come back when	Возвращайся, когда
+[Bertztan]	[Берцтан]
+^4D4DFF10 Milk^000000,	^4D4DFF10 Milk^000000,
+^4D4DFF100 Green Herbs^000000,	^4D4DFF100 Green Herbs^000000,
+^4D4DFF50 Jellopies^000000, and	^4D4DFF50 Jellopies^000000, and
+^4D4DFF5 Empty Bottles^000000.	^4D4DFF5 Empty Bottles^000000.
+^4D4DFF1 Unripe Apple^000000,	^4D4DFF1 Unripe Apple^000000,
+^4D4DFF5 Monster's Feed^000000,	^4D4DFF5 Monster's Feed^000000,
+^4D4DFF1 Empty Bottle^000000, and	^4D4DFF1 Empty Bottle^000000, and
+I managed to get the soap	Мне удалось достать мыло
+camel dung lumps. I should	комочки верблюжьего помёта. Мне следует
+head back to Mr. Saraman to	вернуться к господину Сараману и
+tell him where his camel is,	сказать, где его верблюд,
+and then go to Ms. Ivory.	а потом пойти к госпоже Айвори.
+^333333*Chew Chew~*^000000	^333333*Жуёт-жуёт~*^000000
+^333333*Smacks lips*^000000	^333333*Чавкает*^000000
+And... Out pops a Sweet	И... Выскакивает сладкая
+Potato. It's probably	картошка. Наверное,
+[Toby]	[Тоби]
+Wrong! Try again!	Неправильно! Попробуй ещё раз!
+^3355FFYou'd better not	^3355FFЛучше не делай
+do anything too	ничего слишком
+conspicuous in	заметного
+front of him.^000000	перед ним.^000000
+May God	Пусть Бог
+Let's see.	Посмотрим.
+:: from ^005DFFTaming Merchants^000000.	:: от ^005DFFТорговцев предметами приручения^000000.
+You just need to subdue 80 monsters of any type in this area.	Тебе просто нужно усмирить 80 любых монстров в этой местности.
+Kyaha~...	Кья-ха~...
+Subjugation Quest	Квест на истребление
+I think the right amount is really important for anything, right?	Думаю, правильная мера правда важна во всём, правда?
+You already own this document.	У тебя уже есть этот документ.
+Nothing in this document looks useful.	В этом документе нет ничего полезного.
+You haven't done the mission yet. Why did you come back here?	Ты ещё не выполнил миссию. Зачем вернулся?
+- There are several requests -	- Здесь несколько заданий -
+Wonderful!	Замечательно!
+I will certify that you completed the training.	Я засвидетельствую, что ты завершил обучение.
+It's the most proper mission for your level.	Это самая подходящая миссия для твоего уровня.
+you one. Try meeting him.	одно. Попробуй встретиться с ним.
+[Transport Dept. 2 Manager]	[Начальник 2-го транспортного отдела]
+- You can too many items to proceed with the quest. -	- У тебя слишком много предметов, чтобы продолжить квест. -
+Frede asked me to give you this.	Фреде попросил передать тебе это.
+[Tat]	[Тат]
+[Teleport Cat]	[Кот-телепортёр]
+Hmm.......	Хм.......
+Aaa~~	А-а-а~~
+- I must lighten the	- Нужно облегчить
+weight before talking again -	вес, прежде чем снова говорить -
+The robber is none other than	Грабитель — не кто иной, как
+^000099The reactor was activated, but the dimension does not seem to be related to Etran.^000000	^000099Реактор заработал, но измерение, кажется, не связано с Этраном.^000000
+[Dancing Laphine]	[Танцующий Лафин]
+[Rosi]	[Рози]
+Loots from local monsters	Добыча с местных монстров
+It seems like some of it can be read.	Похоже, часть можно прочитать.
+Professor Worm's notes on this wall have already been read.	Заметки профессора Червяка на этой стене уже прочитаны.
+[Golden-haired Scholar]	[Золотоволосый учёный]
+[Scottfold]	[Скотфолд]
+ - Since you have too many items - 	 - Поскольку у тебя слишком много предметов -
+ - Since your items are too heavy - 	 - Поскольку твои предметы слишком тяжёлые -
+Find a some chips of cat's ship biscuit.	Найди несколько кусочков кошачьего корабельного сухаря.
+We already collected buried cat's ship biscuit.	Мы уже собрали закопанный кошачий корабельный сухарь.
+Meow...	Мяу...
+Good job.	Молодец.
+[Deckhand Bubi]	[Юнга Буби]
+[Cat Detective]	[Кот-детектив]
+[Neat Crew]	[Опрятный член экипажа]
+What do you want to say?	Что ты хочешь сказать?
+[Seichi]	[Сейти]
+[Row]	[Ро]
+[YongYong]	[ЁнЁн]
+^4d4dffPrepare and give Blue Gemstone and Holy Water. ^000000	^4d4dffПодготовь и дай Blue Gemstone и Holy Water. ^000000
+Give Spiritual Protection.	Дать Духовную защиту.
+Bark bark!!	Гав-гав!!
+[Record left by a swordsman from a hundred years ago]	[Запись, оставленная мечником сто лет назад]
+will be waiting for you. He will be very helpful.	будет ждать тебя. Он очень поможет.
+[Missing Person's Father]	[Отец пропавшего]
+[Missing Person's Friend]	[Друг пропавшего]
+[Missing Person's Mother]	[Мать пропавшего]
+I should set up the trap	Мне следует поставить ловушку
+right about here.	где-то здесь.
+The trap is now set.	Ловушка поставлена.
+[Briquet Scheme]	[Схема Брике]
+*Snigger*	*Хихикает*
+[Bent Shaman]	[Сгорбленный шаман]
+- You can't understand the fairy's words. -	- Ты не понимаешь слов феи. -
+- You need something to help you interpret them. -	- Тебе нужно что-то, что поможет их истолковать. -
+[Lilitia]	[Лилития]
+[Humming]	[Напевание]
+I'm carrying too many types of items. I should lighten my bag first.	У меня слишком много видов предметов. Сначала следует облегчить сумку.
+[Cheerful Leaf]	[Весёлый листочек]
+[Mortimer]	[Мортимер]
+[Joe]	[Джо]
+Required Level 100, Ninja Type Only	Нужен уровень 100, только для Ниндзя
+Nyahahaha~	Ня-ха-ха-ха~
+the book that you said	книги, которую ты говорил,
+that you'd return to me?	что вернёшь мне?
+Find it first, and then I can	Сначала найди её, тогда я смогу
+lend another cookbook to you.	одолжить тебе другую кулинарную книгу.
+[Nain]	[Наин]
+Please understand that	Пожалуйста, пойми, что
+Please bring me	Пожалуйста, принеси мне

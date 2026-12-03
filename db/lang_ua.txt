@@ -78657,3 +78657,603 @@ Hmm.. You brought plenty of materials, but you're short on zeny.	Гм.. Матеріалів
 [Stangckle]	[Стангкл]
 [CiCi]	[СіСі]
 That's why we're dispatching Map Examiners to various places to subdue monsters.	Тому ми й розсилаємо Дослідників мап у різні місця, щоб приборкувати монстрів.
+In principle, subjugation quests are limited to once a day.	Як правило, квести на винищення можна брати лише раз на день.
+Today, rest for a while, next time...	Сьогодні відпочинь трохи, а наступного разу...
+[Tired looking dead]	[Втомлений на вигляд мрець]
+Please confirm it to us after you complete the mission, then we will give you proper rewards.	Будь ласка, підтверди нам, коли виконаєш місію, і ми дамо тобі належну нагороду.
+Take the request	Узяти завдання
+[Izaac]	[Айзек]
+[Dark Luhir]	[Темний Лухір]
+[Meeru]	[Міру]
+You have too many kinds of items. Let's try again after you reduce the number of items.	У тебе забагато видів предметів. Спробуймо ще раз, коли зменшиш їх кількість.
+Cannot proceed because the weight of your items is too heavy. Let's try again after you get rid of some weight.	Неможливо продовжити, бо твої предмети надто важкі. Спробуймо ще раз, коли позбудешся частини ваги.
+I don't feel confident in talking since you wouldn't understand anything.	Я не впевнений, що варто говорити, адже ти нічого не зрозумієш.
+[Jahbong]	[Джабон]
+[Suspicious man]	[Підозрілий чоловік]
+I must have gotten something wrong.	Мабуть, я щось не так зрозумів.
+[Samuel]	[Самуель]
+Your inventory is too heavy to proceed. Come back after lightening your load.	Твій інвентар надто важкий, щоб продовжити. Повертайся, коли полегшиш вантаж.
+Your inventory is too full to proceed. Come back after reducing your load.	Твій інвентар переповнений, щоб продовжити. Повертайся, коли зменшиш вантаж.
+[Rosy]	[Розі]
+[Exotic Merchant]	[Екзотичний торговець]
+Ignore it.	Не зважати.
+[Echoing Voice]	[Відлунний голос]
+[Nine Tail]	[Дев'ятихвоста]
+[Boy]	[Хлопчик]
+^333333*Sigh...*^000000	^333333*Зітхає...*^000000
+[Variable Management]	[Variable Management]
+[Knight]	[Лицар]
+[Knight De Thomas]	[Лицар Де Томас]
+[Catfoii]	[Катфой]
+[Jenny]	[Дженні]
+[Mohadian]	[Мохадіан]
+The Juno Monster Society is literally a conference that researches and studies monsters with Juno as a base.	Товариство монстрів Juno — це буквально товариство, що досліджує й вивчає монстрів, маючи базу в Juno.
+These days, some local monsters have become overly ferocious or have a large number.	Останнім часом деякі місцеві монстри стали надто лютими або їх розплодилося забагато.
+Yes, I can take you to the inspector's place	Так, я можу відвести тебе до інспектора
+[Margaret]	[Маргарет]
+[Mine]	[Шахта]
+Sapha keeps a distance from you even when you try to talk. Looks like he called on Guard Galten. Time to go.	Сафа тримається від тебе на відстані, навіть коли ти намагаєшся заговорити. Схоже, він покликав вартового Галтена. Час іти.
+Heh~	Хе~
+- He seems cautious of you. -	- Він, здається, остерігається тебе. -
+[Jones]	[Джонс]
+Once you bring me these items I will make this Taming item with the uttmost pride!	Щойно принесеш мені ці предмети, я з величезною гордістю зроблю цей предмет для приручення!
+Alright, just a minute while I prepare the tame......	Гаразд, хвилинку, поки я готую предмет для приручення......
+[Pretty Lindsay]	[Гарненька Ліндсі]
+[Mater]	[Матер]
+[Rybio]	[Рибіо]
+I'm sorry.	Мені шкода.
+Earth	Земля
+[Acolyte Klift]	[Аколіт Кліфт]
+[Necko]	[Неко]
+[Liei]	[Лієй]
+[Log Entry]	[Запис у журналі]
+[Sippie]	[Сіппі]
+[Belder]	[Белдер]
+[Gooho Ahn] 	[Гухо Ан] 
+[Odd Slab]	[Дивна плита]
+[Manson]	[Менсон]
+[Umpokoriohtan]	[Умпокоріохтан]
+[Rooney]	[Руні]
+[Nosdan]	[Носдан]
+[ Sanyul ]	[ Саньюль ]
+[Trader Machine]	[Торговий автомат]
+[Galten]	[Галтен]
+[Patrol Leader]	[Командир патруля]
+- You have too many items so you can't continue the quest. -	- У тебе забагато предметів, тож ти не можеш продовжити квест. -
+- Cannot proceed with the quest. You are carrying too many items. -	- Неможливо продовжити квест. У тебе забагато предметів. -
+[Talah]	[Тала]
+[Village Woman]	[Мешканка селища]
+[General Goods Dealer]	[Торговець різним крамом]
+[Commodities Dealer]	[Торговець товарами]
+[ Ringing Voice ]	[ Дзвінкий голос ]
+[Ghatu]	[Гату]
+[Zhenbolt]	[Женбольт]
+[Netpia]	[Нетпія]
+Magnifiers. Check.	Лупи. Є.
+we gave	ми дали
+[Egnigem]	[Егнігем]
+[Roskva]	[Росква]
+What do you think?	Що скажеш?
+Wind	Вітер
+[BLIZZARDRISS]	[БЛІЗАРДРІС]
+[Nurse Aid]	[Помічниця медсестри]
+^3355FFNothing happened.^000000	^3355FFНічого не сталося.^000000
+[Z Gang Informer]	[Інформатор банди Z]
+[Absent-Minded Boy]	[Неуважний хлопчик]
+[Marjana]	[Марджана]
+[Krieg]	[Кріг]
+[Ghez]	[Гез]
+[Kato]	[Като]
+[Salty]	[Солоний]
+The nearest place here is ^0033FFRachel^000000,	Найближче місце звідси — ^0033FFRachel^000000,
+Ah... Then what can I do?	А... Тоді що я можу зробити?
+[Old scholar]	[Старий учений]
+[Neede]	[Ніде]
+[Eve Natalia]	[Єва Наталія]
+[Borobudur Temple Manager]	[Наглядач храму Борободур]
+[Capital City Guard]	[Вартовий столиці]
+[Aello]	[Аелло]
+[Cat Paw Agent]	[Агент Котячої Лапи]
+[Dominic]	[Домінік]
+[Ford]	[Форд]
+[Diary Frog No. 6]	[Жаба-щоденник № 6]
+[Diary Frog No. 30]	[Жаба-щоденник № 30]
+ - Notice !! -	 - Увага !! -
+ - you cannot get the item. - 	 - ти не можеш отримати предмет. - 
+ - Let your body lighten - 	 - Полегш свій вантаж - 
+ - and try this again. - 	 - і спробуй ще раз. - 
+[Young Fortune Teller]	[Юна ворожка]
+[Scrap Metal Collector]	[Збирач металобрухту]
+What's going on?	Що відбувається?
+Of course!	Звісно!
+on your Mini-Map.	на твоїй мінімапі.
+Ok.	Гаразд.
+Yeah.	Ага.
+[Little Morrison]	[Малий Моррісон]
+[Housewife Marianne]	[Домогосподарка Маріанна]
+Yes, I am.	Так, я.
+Nope.	Ні.
+No way.	Нізащо.
+Good.	Добре.
+[Margaret Mary]	[Маргарет Мері]
+Of course.	Звісно.
+^0000FF4 Freya's Jewel	^0000FF4 Freya's Jewel
+4 Silver Ornament	4 Silver Ornament
+3 Snow Crystal	3 Snow Crystal
+3 Ripple	3 Ripple
+3 Drifting Air	3 Drifting Air
+2 Sapphire	2 Sapphire
+3 Pearl	3 Pearl
+10 Opal	10 Opal
+5 Cursed Ruby	5 Cursed Ruby
+1 Necklace^000000...	1 Necklace^000000...
+^0000FF1 Gleipnir	^0000FF1 Gleipnir
+10 Sapphire	10 Sapphire
+10 Oridecon	10 Oridecon
+^0000FF3 Wheel of the Unknown	^0000FF3 Wheel of the Unknown
+5 Feather of Angel Wing	5 Feather of Angel Wing
+3 Spirit of Fish	3 Spirit of Fish
+4 Emblem of the Sun God	4 Emblem of the Sun God
+3 Breath of Spirit	3 Breath of Spirit
+10 Elunium	10 Elunium
+^0000FF2 Thor's Gauntlets	^0000FF2 Thor's Gauntlets
+4 Iron Maiden	4 Iron Maiden
+5 Wrath of Valkyrie	5 Wrath of Valkyrie
+5 Omen of Tempest	5 Omen of Tempest
+5 Billow	5 Billow
+20 Oridecon	20 Oridecon
+5 Elunium	5 Elunium
+1 Stunner^000000...	1 Stunner^000000...
+You found a shelf filled with many files.	Ти знайшов полицю, заставлену багатьма теками.
+You started searching files one by one.	Ти почав перебирати теки одну за одною.
+Eh...?	Е...?
+[Noyee]	[Ної]
+^3355FFThe door is locked. You slide your temporary pass on the security device on the right side of the door, and the door unlocks.^000000	^3355FFДвері замкнено. Ти проводиш своєю тимчасовою перепусткою по пристрою безпеки праворуч від дверей, і двері відмикаються.^000000
+You don't have enough items.	Тобі бракує предметів.
+Come back when you have all	Повертайся, коли матимеш усі
+Enter	Увійти
+Investigate	Дослідити
+^3355FFThis area is protected by	^3355FFЦю місцевість захищає
+some mysterious power.	якась таємнича сила.
+You try to touch the seal,	Ти намагаєшся торкнутися печатки,
+but then it buzzes loudly	але вона гучно гуде
+[Waiter]	[Офіціант]
+[Sappie]	[Сеппі]
+[Martha]	[Марта]
+and bring it back to me.	і принеси мені.
+Fire	Вогонь
+[Shalima]	[Шаліма]
+[Muriniel's Recording]	[Запис Муріньєль]
+It's mutually beneficial, so why do you refuse...	Це вигідно обом, то чому ти відмовляєшся...
+Ha~ It's popular these days, but I can't go buy it.	Ха~ Зараз це популярне, але я не можу піти купити.
+[Jubilee]	[Джубілі]
+[86-90 Mission Board]	[Дошка місій 86-90]
+Which monster will you hunt or have you finished hunting?	На якого монстра полюватимеш або вже вполював?
+[Clearchus]	[Клеарх]
+[Tribe Manager]	[Керівник племені]
+[Sack Merchant]	[Торговець мішками]
+[Masione]	[Масіоне]
+[Cute Laphine]	[Мила Лафіна]
+And at that time...	І тоді...
+- Rummaging, fumbling. -	- Нишпорить, шарудить. -
+[Singing Man]	[Співак]
+[Hotcha]	[Хотча]
+[Customer]	[Клієнт]
+What the hell	Що за чорт
+^0099FF1 Emperium^000000,	^0099FF1 Emperium^000000,
+*Rub Rub Rub Rub*	*Тру-тру-тру-тру*
+Are you serious?	Ти серйозно?
+[Fuzzy Fuzz]	[Пухнастик]
+If you want to talk to me,	Якщо хочеш поговорити зі мною,
+Remember...	Пам'ятай...
+That's right.	Саме так.
+Do you want me to create this item for you?	Хочеш, щоб я створив для тебе цей предмет?
+Hmm, very well.	Гм, дуже добре.
+to those dazzling eyes	за ті сліпучі очі
+^333333*Sigh*^000000	^333333*Зітхає*^000000
+What the...?	Що за...?
+[The voice of a female]	[Жіночий голос]
+[Max Von Shedough]	[Макс фон Шедо]
+Please do not enter that section.	Будь ласка, не заходь до тієї секції.
+- You stepped back as he told you to -	- Ти відступаєш, як він велів -
+^3355FFThe door is locked. There is some sort of security device on the right side. It seems the device needs to detect some kind of pass before you can enter.^000000	^3355FFДвері замкнено. Праворуч якийсь пристрій безпеки. Схоже, пристрій має розпізнати якусь перепустку, перш ніж можна буде ввійти.^000000
+Let me check your items.	Дай перевірю твої предмети.
+the required items for me.	потрібні мені предмети.
+[Mischna]	[Мішна]
+^3355FFYou insert the	^3355FFТи вставляєш
+^3355FFThe machine made some	^3355FFМашина видала якісь
+violent, erratic sounds,	шалені, хаотичні звуки,
+and vibrated violently	сильно затряслася
+before coming to a sudden	й раптово
+stop. That was the wrong	зупинилася. Це був не той
+switch. You'd better ask Dorian... ^FFFFFF ^000000	перемикач. Краще спитай Доріана... ^FFFFFF ^000000
+====National Wanted Notice====	====Національний розшук====
+^FFFFFF ^000000	^FFFFFF ^000000
+[Billik]	[Біллік]
+^FF0000*The great serpent*^000000	^FF0000*The great serpent*^000000
+^FF0000*swallowed the sea.*^000000	^FF0000*swallowed the sea.*^000000
+Why are you here?	Чому ти тут?
+[Phobe]	[Фобе]
+Water	Вода
+[Mirhen]	[Мірхен]
+[Ruan]	[Руан]
+[Chada]	[Чада]
+[Guard Karlum]	[Вартовий Карлум]
+Participate	Узяти участь
+Do not participate	Не брати участі
+Would you like to participate in the monster subjugation event hosted by the Juno Monster Society?	Бажаєш узяти участь у заході з винищення монстрів, який проводить Товариство монстрів Juno?
+We will take you directly to your desired location!	Ми доставимо тебе просто в бажане місце!
+I'm here to promote the monster subjugation event to you.	Я тут, щоб розповісти тобі про захід із винищення монстрів.
+Monster subjugation?	Винищення монстрів?
+Juno Monster Society?	Товариство монстрів Juno?
+Guide to the Map Examiner's place.	Провести до Дослідника мап.
+Listen to the work of the Juno Monster Association.	Вислухати про роботу Товариства монстрів Juno.
+You look tired. Would you like a drink?	Ти виглядаєш утомленим. Хочеш чогось випити?
+Subjugation quest?	Квест на винищення?
+I'm standing... I'm sorry.	Я стою... Вибач.
+Please kill 80 monsters around here.	Будь ласка, убий тут 80 монстрів.
+...Yes? Mobility service?	...Так? Послуга переміщення?
+Ah, adventurer! I saw your performance well enough. Thank you for your hard work.	А, шукачу пригод! Я добре бачив твої подвиги. Дякую за важку працю.
+I accept	Я приймаю
+I'm busy today	Сьогодні я зайнятий
+Yeah... Well, I won't die just because I can't sleep...	Так... Що ж, я не помру лише через те, що не можу спати...
+Thank you for your kind heart.	Дякую за твоє добре серце.
+Blessed be the mercy of the living!	Благословенне милосердя живих!
+I hope you show the hot taste to	Сподіваюся, ти покажеш гарячий смак
+that haunt the collapsed Opera House.	тим, хто блукає зруйнованим Оперним театром.
+[91-99 Mission Board]	[Дошка місій 91-99]
+[Aperture]	[Апертура]
+[Hunting Dept. 1 Manager]	[Керівник 1-го відділу полювання]
+[Hunting Dept. 2 Manager]	[Керівник 2-го відділу полювання]
+[Transport Dept. 1 Manager]	[Керівник 1-го транспортного відділу]
+[Immigration Officer]	[Митний офіцер]
+New Oz	New Oz
+[Portali]	[Порталі]
+[Uneet]	[Юніт]
+[Gruffy Worker]	[Грубуватий робітник]
+[Grumpy Worker]	[Буркотливий робітник]
+[Cowardly Worker]	[Боягузливий робітник]
+Ho ho ho ho~~	Хо-хо-хо-хо~~
+[Warehouse Manager]	[Завідувач складу]
+[Lope]	[Лоуп]
+[Order of the Knights Boss]	[Бос Ордену лицарів]
+[Aure Dupon]	[Ор Дюпон]
+[Middle-Aged Man]	[Чоловік середніх років]
+*Rub-Rub-Rub-Rub*	*Тру-тру-тру-тру*
+[NekoNeko]	[НекоНеко]
+[Ipore]	[Іпоре]
+Tassels... Check.	Китиці... Є.
+Huh.	Гм.
+to that beautiful hair	за те гарне волосся
+I wish you good luck.	Бажаю тобі удачі.
+to the steps in	за кроки в
+to the tear drops dripping on the way	за сльози, що капають у дорозі
+to the seducing red lips	за спокусливі червоні губи
+our hearts in	наші серця в
+to the scent drifted in the wind	за аромат, що пливе вітром
+[Ms. Scary Inn Employee]	[Пані Страшна працівниця готелю]
+Excuse me, sir.	Перепрошую, пане.
+Sudri successfully	Судрі успішно
+............djswhgks wkdusdnlrnlfn	............djswhgks wkdusdnlrnlfn
+.......whsjs rhf tk dmqsjs rj ehddjfn	.......whsjs rhf tk dmqsjs rj ehddjfn
+wkrdjswhgks shfh wkrdjswhgks wkdus wkr...	wkrdjswhgks shfh wkrdjswhgks wkdus wkr...
+[Screen]	[Екран]
+[Husky Male Voice]	[Хрипкий чоловічий голос]
+[Himus]	[Хімус]
+[Zhed]	[Зед]
+[Thug]	[Бандит]
+[Morroc Traveler]	[Мандрівник із Morroc]
+[Crayu]	[Краю]
+[Mystic Lady]	[Містична пані]
+^FF0000*The eagle of the rainbow*^000000	^FF0000*The eagle of the rainbow*^000000
+for me.	для мене.
+[Arunafeltz Follower]	[Послідовник Arunafeltz]
+[Phrenetan]	[Френетан]
+[Camel]	[Верблюд]
+^3355FFThe camel grimaced	^3355FFВерблюд скривився,
+as if it were suffering	наче страждав
+from a stomachache...	від болю в животі...
+Ask about a subjugation quest.	Спитати про квест на винищення.
+Come next.	Наступного разу.
+Do not move	Не рухатися
+Yes! See you tomorrow.	Так! До завтра.
+Can I take this? Thank you!	Можна мені це взяти? Дякую!
+Move to a nearby city	Переміститися до найближчого міста
+Refuse	Відмовитися
+When will I try again...	Коли ж я спробую знову...
+[Garim Springfield]	[Гарім Спрингфілд]
+I'm already dead	Я вже мертвий
+[ Villager ]	[ Селянин ]
+[Daily Journal]	[Щоденний журнал]
+It would be a good experience for you.	Це буде для тебе добрим досвідом.
+[^FF0000Gelkah^000000]	[^FF0000Гелька^000000]
+[Jaty Tribe Warrior]	[Воїн племені Джаті]
+Cannot communicate with him.	З ним неможливо порозумітися.
+[Supply Dept. 1 Manager]	[Керівник 1-го відділу постачання]
+Simple, isn't it?	Просто, правда?
+[Catering]	[Кейтеринг]
+[Choir]	[Хор]
+Aaa~	А-а-а~
+[Euncheong]	[Унчхон]
+[Female Laphine]	[Лафіна-жінка]
+[Visitor Laphine]	[Лафіна-гостя]
+[Koon]	[Кун]
+[Star Candy]	[Зоряна цукерка]
+[Libs]	[Лібс]
+[Singing Woman]	[Співачка]
+[Frightened Maiden]	[Налякана дівчина]
+[Gloomy Worker]	[Похмурий робітник]
+[Daphrer]	[Дафрер]
+[Soul Guide]	[Провідник душ]
+Decline.	Відмовитися.
+too many items with you.	забагато предметів із собою.
+Fine.	Гаразд.
+What are you	Що ти таке
+[Smile Assistant]	[Помічник Усмішка]
+Here it is.	Ось воно.
+[Merunte]	[Меронте]
+So, if you want to hear more,	Тож якщо хочеш почути більше,
+prepare ^FF0000Jellopy x 1000 again^000000	знову приготуй ^FF0000Jellopy x 1000^000000
+Haven't I mentioned? Find ^FF0000Jellopy x1000^000000... 	Хіба я не казав? Знайди ^FF0000Jellopy x1000^000000...
+show you will, humans.	покажете ви, люди.
+come and find me again.	приходь і знайди мене знову.
+Oh, thank you so much!	О, щиро дякую!
+Give him the items.	Дати йому предмети.
+Don't give him the items.	Не давати йому предметів.
+HACK DETECTED	HACK DETECTED
+Thank you in advance.	Дякую заздалегідь.
+What do you say?	Що скажеш?
+I'm sorry, but	Вибач, але
+all of our hearts in	усі наші серця в
+[Inn Employee]	[Працівник готелю]
+May I help you?	Чим можу допомогти?
+What made you come to me?	Що привело тебе до мене?
+Zzzz Zzzz...	Хрр Хрр...
+Do you understand?	Розумієш?
+Oh, I see.	А, зрозуміло.
+I see you have what you need,	Бачу, у тебе є все потрібне,
+[RuRumuni]	[РуРумуні]
+Alright, then.	Гаразд, тоді.
+Excuse me?	Перепрошую?
+There's no time to waste!	Не можна гаяти часу!
+Guess! Is it	Вгадай! Це
+Hmmmm...	Гм-м-м...
+You slashed everything...	Ти все порубав...
+^FF00001 Fabric^000000,	^FF00001 Fabric^000000,
+^FF00001 Golden Hair^000000,	^FF00001 Golden Hair^000000,
+^FF00001 Little Evil Horn^000000,	^FF00001 Little Evil Horn^000000,
+^FF00001 Horseshoe^000000, and	^FF00001 Horseshoe^000000, and
+^FF00001 Jack O' Pumpkin^000000.	^FF00001 Jack O' Pumpkin^000000.
+^FF0000*swallowed the serpent.*^000000	^FF0000*swallowed the serpent.*^000000
+Yes, I have.	Так, чув.
+The great serpent	The great serpent
+swallowed the sea.	swallowed the sea.
+The eagle of the rainbow	The eagle of the rainbow
+swallowed the serpent.	swallowed the serpent.
+[Kaanu]	[Каану]
+Let me think about it.	Дай подумати.
+[Logan]	[Логан]
+No, not yet.	Ні, ще ні.
+Mmm...	М-м-м...
+May Freya be with you.	Хай буде з тобою Freya.
+[Pope's Office Guard]	[Вартовий канцелярії Папи]
+[Priest]	[Священник]
+[Wainatan]	[Вайнатан]
+[Chabimatan]	[Чабіматан]
+Hi there~	Привіт~
+Are you enjoying	Тобі тут
+yourself? I hope so!	подобається? Сподіваюся!
+Huh?!	Га?!
+Don't worry.	Не хвилюйся.
+[Silk Sand Camel]	[Верблюд Шовкового піску]
+[Ladies]	[Пані]
+[Black Shadow]	[Чорна тінь]
+[Chanmo]	[Чанмо]
+Okay? Then I'll look around a bit and get back into the bag.	Гаразд? Тоді я трохи роззирнуся й повернуся в сумку.
+Kick Knock Kick...	Бух Тук Бух...
+It's refreshing!	Як освіжає!
+Hello. You came today!	Привіт. Ти сьогодні прийшов!
+I'm sending a monster subjugation investigation request to the adventurers who pass by here, how about it?	Я надсилаю шукачам пригод, які проходять повз, запит на розслідування з винищення монстрів, як щодо цього?
+Or, if you are nearby, we also support teleportation service.	Або, якщо ти поблизу, ми також надаємо послугу телепортації.
+I think they've had enough today.	Гадаю, на сьогодні з них досить.
+I hope you can help me tomorrow if you have time.	Сподіваюся, завтра допоможеш мені, якщо матимеш час.
+[Spike]	[Спайк]
+Why are you carrying so many items?	Навіщо ти носиш стільки предметів?
+Are you in a training course or something?	Ти на курсі тренувань чи що?
+I can see that you have a gathering mission.	Бачу, у тебе місія зі збирання.
+Some adventurers tell me stories a little bit but they are not enough to make a song out of.	Деякі шукачі пригод розповідають мені трохи історій, але їх замало, щоб скласти пісню.
+Have you heard any new stories? Please tell me stories if you have any from your journey.	Ти чув якісь нові історії? Будь ласка, розкажи, якщо маєш щось зі своїх мандрів.
+There you go! What else would you like?	Ось! Чого ще бажаєш?
+If you are in trouble just come back here to safety.	Якщо потрапиш у біду, просто повертайся сюди в безпеку.
+So you didn't get	Тож ти ще не отримав
+any requests yet.	жодного завдання.
+of requests and might give	завдань і може дати
+I completed the request.	Я виконав завдання.
+You are done with the request?	Ти виконав завдання?
+Let me check your records first.	Спершу перевірю твої записи.
+[Supply Dept. 2 Manager]	[Керівник 2-го відділу постачання]
+Please explain the request to me.	Будь ласка, поясни мені завдання.
+Please give me a request.	Будь ласка, дай мені завдання.
+[Maha]	[Маха]
+- Please lighten your load -	- Будь ласка, полегш вантаж -
+Thanks!	Дякую!
+- Shuffle -	- Шурх -
+[Pambo]	[Пембо]
+[Expedition Member]	[Учасник експедиції]
+- You have too many items to proceed with the quest. -	- У тебе забагато предметів, щоб продовжити квест. -
+What's that look for?	Чого ти так дивишся?
+[Contact Officer]	[Офіцер зв'язку]
+[Male Laphine]	[Лафін-чоловік]
+[Working Laphine]	[Лафіна-робітниця]
+What will you do?	Що робитимеш?
+[Storekeeper]	[Комірник]
+[Cleaning Staff]	[Прибиральник]
+[Suspious Dealer]	[Підозрілий торговець]
+Meow~	Няв~
+From the place where Dark shadow just passed and someone hided recently.	Із місця, де щойно пройшла Темна тінь і де нещодавно хтось ховався.
+This is not possible. Please contact an administrator.	Це неможливо. Будь ласка, зверніться до адміністратора.
+[Summary of the folktale]	[Короткий зміст казки]
+[Sentimental Worker]	[Сентиментальний робітник]
+[Akuha]	[Акуха]
+Guardian has been installed, the guardian will protect our guild base against enemies.	Страж встановлено, страж захищатиме нашу базу гільдії від ворогів.
+^4D4DFF1 Yellow Potion^000000.	^4D4DFF1 Yellow Potion^000000.
+Finally, you're here! Never	Нарешті ти тут! Ніколи
+forget: your ingredients must	не забувай: інгредієнти мають
+always be as fresh as possible.	завжди бути якомога свіжішими.
+If not, your cuisine will be much poorer in quality. Now, let me	Інакше твоя страва буде набагато гіршої якості. А тепер дай
+explain how to make this dish.	пояснити, як готувати цю страву.
+There, you're done!	Ось, готово!
+The presentation can use	Подачу можна ще
+a little work, but at least you	трохи покращити, але принаймні ти
+know this recipe now. That's	тепер знаєш цей рецепт. На
+all for today, so please go	сьогодні все, тож, будь ласка, іди
+and practice on your own now.	й тренуйся сам.
+Get out!	Геть!
+Why don't you have	Чому в тебе немає
+Oh! You'll need	О! Тобі знадобиться
+[Merchant Louitz]	[Торговець Луїц]
+[Cetsu]	[Сецу]
+Hm? Did you need	Гм? Тобі потрібен був
+Good day.	Доброго дня.
+Hello there.	Привіт.
+Great!	Чудово!
+^0000FF1 Green Lace^000000,	^0000FF1 Green Lace^000000,
+^0000FF1 Silk Ribbon^000000,	^0000FF1 Silk Ribbon^000000,
+^0000FF1 Scarlet Dyestuffs^000000,	^0000FF1 Scarlet Dyestuffs^000000,
+^0000FF1 Sunday Hat^000000 and	^0000FF1 Sunday Hat^000000 and
+- THUD THUD -	- ТУП ТУП -
+- Fumble Fumble Fumble -	- Нишпорить, нишпорить, нишпорить -
+Come back when you're sure you have everything.	Повертайся, коли будеш певен, що маєш усе.
+Come again when you have these materials.	Приходь знову, коли матимеш ці матеріали.
+Interesting.	Цікаво.
+What do you	Що ти
+Hm?	Гм?
+Would you	Хочеш
+Who are you?!	Хто ти такий?!
+May God bless you.	Хай благословить тебе Бог.
+You successfully hit	Ти успішно влучив
+Sudri has failed to attack.	Судрі не вдалося атакувати.
+Hahahahaha.	Ха-ха-ха-ха-ха.
+wkdusgks ^ff00fftkaryf^000000dnl durjfflrhsjs wkrdjswhgks ......	wkdusgks ^ff00fftkaryf^000000dnl durjfflrhsjs wkrdjswhgks ......
+so I'll teach you my talent.	тож я навчу тебе свого вміння.
+I've already taught you	Я вже навчив тебе
+everything I know...	всього, що знаю...
+[Nun Linus]	[Черниця Лінус]
+Huuu...	Ху-у-у...
+[Drunkard]	[П'яниця]
+*Pant Pant*	*Важко дихає*
+^3355FF*Gulp Gulp Gulp Gulp*^000000	^3355FF*Ковть-ковть-ковть-ковть*^000000
+^3355FF*Clang...!*^000000	^3355FF*Дзень...!*^000000
+It looks like you	Схоже, ти
+^3355FF*Shake Shake*	^3355FF*Трусь-трусь*
+Odd or Even?^000000	Парне чи непарне?^000000
+^FF0000*Creak Creak*	^FF0000*Рип-рип*
+Something has gone	Щось пішло
+terribly wrong, hasn't	жахливо не так, хіба ні
+...What?	...Що?
+This is...	Це...
+Then snake scales grew on	Тоді на орлі виросла зміїна луска,
+the eagle, and it slowly died.	і він повільно помер.
+[Assassin Guildsman]	[Член гільдії Асасинів]
+Welcome back.	З поверненням.
+Come back when	Повертайся, коли
+[Bertztan]	[Берцтан]
+^4D4DFF10 Milk^000000,	^4D4DFF10 Milk^000000,
+^4D4DFF100 Green Herbs^000000,	^4D4DFF100 Green Herbs^000000,
+^4D4DFF50 Jellopies^000000, and	^4D4DFF50 Jellopies^000000, and
+^4D4DFF5 Empty Bottles^000000.	^4D4DFF5 Empty Bottles^000000.
+^4D4DFF1 Unripe Apple^000000,	^4D4DFF1 Unripe Apple^000000,
+^4D4DFF5 Monster's Feed^000000,	^4D4DFF5 Monster's Feed^000000,
+^4D4DFF1 Empty Bottle^000000, and	^4D4DFF1 Empty Bottle^000000, and
+I managed to get the soap	Мені вдалося дістати мило
+camel dung lumps. I should	грудочки верблюжого посліду. Мені слід
+head back to Mr. Saraman to	повернутися до пана Сарамана й
+tell him where his camel is,	сказати, де його верблюд,
+and then go to Ms. Ivory.	а потім піти до пані Айворі.
+^333333*Chew Chew~*^000000	^333333*Жує-жує~*^000000
+^333333*Smacks lips*^000000	^333333*Плямкає*^000000
+And... Out pops a Sweet	І... Вискакує солодка
+Potato. It's probably	картопля. Мабуть,
+[Toby]	[Тобі]
+Wrong! Try again!	Неправильно! Спробуй ще раз!
+^3355FFYou'd better not	^3355FFКраще не роби
+do anything too	нічого надто
+conspicuous in	помітного
+front of him.^000000	перед ним.^000000
+May God	Хай Бог
+Let's see.	Подивимося.
+:: from ^005DFFTaming Merchants^000000.	:: від ^005DFFТорговців предметами приручення^000000.
+You just need to subdue 80 monsters of any type in this area.	Тобі просто треба приборкати 80 будь-яких монстрів у цій місцевості.
+Kyaha~...	Кья-ха~...
+Subjugation Quest	Квест на винищення
+I think the right amount is really important for anything, right?	Гадаю, правильна міра справді важлива в усьому, правда?
+You already own this document.	У тебе вже є цей документ.
+Nothing in this document looks useful.	У цьому документі немає нічого корисного.
+You haven't done the mission yet. Why did you come back here?	Ти ще не виконав місію. Навіщо повернувся?
+- There are several requests -	- Тут кілька завдань -
+Wonderful!	Чудово!
+I will certify that you completed the training.	Я засвідчу, що ти завершив навчання.
+It's the most proper mission for your level.	Це найвідповідніша місія для твого рівня.
+you one. Try meeting him.	одне. Спробуй зустрітися з ним.
+[Transport Dept. 2 Manager]	[Керівник 2-го транспортного відділу]
+- You can too many items to proceed with the quest. -	- У тебе забагато предметів, щоб продовжити квест. -
+Frede asked me to give you this.	Фреде попросив передати тобі це.
+[Tat]	[Тат]
+[Teleport Cat]	[Кіт-телепортер]
+Hmm.......	Гм.......
+Aaa~~	А-а-а~~
+- I must lighten the	- Треба полегшити
+weight before talking again -	вагу, перш ніж знову говорити -
+The robber is none other than	Грабіжник — не хто інший, як
+^000099The reactor was activated, but the dimension does not seem to be related to Etran.^000000	^000099Реактор запрацював, але вимір, здається, не пов'язаний з Етраном.^000000
+[Dancing Laphine]	[Танцюючий Лафін]
+[Rosi]	[Розі]
+Loots from local monsters	Здобич із місцевих монстрів
+It seems like some of it can be read.	Схоже, частину можна прочитати.
+Professor Worm's notes on this wall have already been read.	Нотатки професора Черв'яка на цій стіні вже прочитано.
+[Golden-haired Scholar]	[Золотоволосий учений]
+[Scottfold]	[Скотфолд]
+ - Since you have too many items - 	 - Оскільки в тебе забагато предметів - 
+ - Since your items are too heavy - 	 - Оскільки твої предмети надто важкі - 
+Find a some chips of cat's ship biscuit.	Знайди кілька шматочків котячого корабельного сухаря.
+We already collected buried cat's ship biscuit.	Ми вже зібрали закопаний котячий корабельний сухар.
+Meow...	Няв...
+Good job.	Молодець.
+[Deckhand Bubi]	[Юнга Бубі]
+[Cat Detective]	[Кіт-детектив]
+[Neat Crew]	[Охайний член екіпажу]
+What do you want to say?	Що ти хочеш сказати?
+[Seichi]	[Сейті]
+[Row]	[Ро]
+[YongYong]	[ЙонЙон]
+^4d4dffPrepare and give Blue Gemstone and Holy Water. ^000000	^4d4dffПідготуй і дай Blue Gemstone та Holy Water. ^000000
+Give Spiritual Protection.	Дати Духовний захист.
+Bark bark!!	Гав-гав!!
+[Record left by a swordsman from a hundred years ago]	[Запис, залишений мечником сто років тому]
+will be waiting for you. He will be very helpful.	чекатиме на тебе. Він дуже допоможе.
+[Missing Person's Father]	[Батько зниклої людини]
+[Missing Person's Friend]	[Друг зниклої людини]
+[Missing Person's Mother]	[Мати зниклої людини]
+I should set up the trap	Мені слід поставити пастку
+right about here.	десь тут.
+The trap is now set.	Пастку поставлено.
+[Briquet Scheme]	[Схема Брике]
+*Snigger*	*Хихикає*
+[Bent Shaman]	[Згорблений шаман]
+- You can't understand the fairy's words. -	- Ти не розумієш слів феї. -
+- You need something to help you interpret them. -	- Тобі потрібно щось, що допоможе їх витлумачити. -
+[Lilitia]	[Лілітія]
+[Humming]	[Наспівування]
+I'm carrying too many types of items. I should lighten my bag first.	У мене забагато видів предметів. Спершу слід полегшити сумку.
+[Cheerful Leaf]	[Веселий листочок]
+[Mortimer]	[Мортімер]
+[Joe]	[Джо]
+Required Level 100, Ninja Type Only	Потрібен рівень 100, лише для Ніндзя
+Nyahahaha~	Ня-ха-ха-ха~
+the book that you said	книги, яку ти казав,
+that you'd return to me?	що повернеш мені?
+Find it first, and then I can	Спершу знайди її, тоді я зможу
+lend another cookbook to you.	позичити тобі іншу кулінарну книгу.
+[Nain]	[Наїн]
+Please understand that	Будь ласка, зрозумій, що
+Please bring me	Будь ласка, принеси мені
