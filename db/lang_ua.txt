@@ -102657,3 +102657,303 @@ Go back to the Eden Group headquarters and report.	Повертайся до штабу Eden Grou
 I would like to say more in detail but I'm getting so tired.	Хотів би розповісти докладніше, але я так утомився.
 Recently trainees have come here more and more so, I can't sleep at all.	Останнім часом учнів приходить дедалі більше, тож я зовсім не можу спати.
 I mean not due to you.	Тобто не через тебе.
+Anyway I will inform the group so go there and report.	Хай там як, я повідомлю групу, тож іди туди й доповідай.
+Don't you have to report back to the Eden Group headquarters?	Хіба тобі не треба доповісти в штаб Eden Group?
+I am so tired leave me alone.	Я так утомився, дай мені спокій.
+Uh? What Orc? Explore the dungeon?	Га? Який орк? Дослідити підземелля?
+You are having such a hard time.	Тобі так важко.
+This place is really good to take a rest because Orcs don't come here.	Тут дуже добре відпочивати, бо орки сюди не заходять.
+Ho hum...	Ох-ох...
+What? You aren't?	Що? Ні?
+I... see... I see...	Я... зрозумів... зрозумів...
+Ok... keep going.	Гаразд... продовжуй.
+Good to see you!	Радий тебе бачити!
+Alright, look down.	Гаразд, поглянь униз.
+Ancient buildings are sleeping under the water. They were actually built under the sea.	Під водою сплять давні будівлі. Насправді їх збудували під морем.
+As you know we don't have any trouble living here.	Як ти знаєш, нам тут жити не важко.
+But if you see over there... yes right there.	Але глянь он туди... так, саме туди.
+Can you see a humanoid fish with a very threatening spear?	Бачиш людиноподібну рибу з дуже загрозливим списом?
+He is called a Merman and is a really professional warrior.	Це Merman, справжній професійний воїн.
+Okay, go and hunt 15 Merman.	Гаразд, іди й вполюй 15 Merman.
+That will be your 1st training mission here.	Це буде твоя 1-ша тренувальна місія тут.
+Oh, you came back~!	О, ти повернувся~!
+What did you think of those threatening Mermans?	Що скажеш про тих загрозливих Merman?
+Actually, I thought that you would chicken out~	Чесно, я думав, що ти злякаєшся~
+Good your next opponent will be...~	Добре, твій наступний супротивник...~
+Yes, this one...	Так, ось цей...
+The monster that is holding a trident.	Монстр із тризубом.
+His main abilities are magical.	Його головні здібності — магічні.
+The monster is called Strouf!	Цей монстр зветься Strouf!
+Now, it's time to fight with a real magician!	А тепер час битися зі справжнім магом!
+Try avoiding the Mermans and hunt 10 Strouf, kill them.	Спробуй уникати Merman і вполюй 10 Strouf, убий їх.
+Mermans are not easy opponents.	Merman — нелегкі супротивники.
+I will help you recover so cheer up.	Я допоможу тобі відновитися, тож не сумуй.
+Did you kill all the Strouf already?	Ти вже вбив усіх Strouf?
+I wasn't counting that you'd make it.	Я й не розраховував, що ти впораєшся.
+I have eyes on the top of my head haha.	У мене очі на маківці, ха-ха.
+Of course I'm just kidding.	Звісно, я жартую.
+Don't look at me like that~ it was a joke~!	Не дивись на мене так~ це був жарт~!
+Now you're feeling more at ease about this.	Тепер тобі з цим спокійніше.
+Go back to the headquarters and report it.~	Повертайся до штабу й доповідай.~
+You will receive the last uniform from the Eden Group headquarters.	У штабі Eden Group отримаєш останню уніформу.
+This training mission is made for beginners.	Цю тренувальну місію створено для новачків.
+So it might be useless to you or not.	Тож тобі вона, може, й ні до чого.
+Anyway you did great job!	Хай там як, ти чудово впорався!
+Strouf are not easy opponents.	Strouf — нелегкі супротивники.
+I can help you recover so cheer up.	Я можу допомогти тобі відновитися, тож не сумуй.
+I won't give help to you anymore.	Більше я тобі не допомагатиму.
+Go back to our headquarters and report about this training mission.	Повертайся до нашого штабу й доповідай про цю тренувальну місію.
+To get supplies	Отримати припаси
+Where is here?	Що це за місце?
+Upgrade equipment	Покращити спорядження
+If you've completed step 1	Якщо ти пройшов етап 1,
+we can supply you with a Eden Group Hat, Uniform, Manteau and Boots.	ми можемо видати тобі Eden Group Hat, Uniform, Manteau і Boots.
+^4d4dffCheck your inventory first.^000000	^4d4dffСпершу перевір інвентар.^000000
+Let me check my inventory	Дай-но перевірю інвентар
+Make sure you have enough room for the supplies.	Переконайся, що маєш досить місця для припасів.
+Two of the supplies, the ^4d4dffHat and Manteau^000000,	Два з припасів, ^4d4dffHat і Manteau^000000,
+will only be given out once.	видаються лише один раз.
+So treat them with caution and care.	Тож поводься з ними обережно й дбайливо.
+As for the Boots and the Uniforms, you will receive better quality ones based on your course grades.	Що ж до Boots і Uniform, ти отримуватимеш якісніші залежно від оцінок за курси.
+One Eden Group Hat.	Один Eden Group Hat.
+One Eden Group Uniform I.	Одна Eden Group Uniform I.
+One pair of Eden Group Boots I.	Одна пара Eden Group Boots I.
+One Eden Group Manteau.	Один Eden Group Manteau.
+A total of 4 supplies, that's all.	Разом 4 припаси, ось і все.
+Is that correct?	Усе правильно?
+It is manufactured for beginners so they don't have the best effect but they're still cheaper than equipment in the shops.	Їх зроблено для новачків, тож ефект не найкращий, але вони все одно дешевші за спорядження з крамниць.
+We made them especially for the Eden Group.	Ми зробили їх спеціально для Eden Group.
+If you've completed step 2, we offer extra weapons including the basic equipment.	Якщо ти пройшов етап 2, ми пропонуємо додаткову зброю разом із базовим спорядженням.
+We have chosen the proper weapon for each class.	Ми підібрали відповідну зброю для кожного класу.
+But we can't support some classes that can't join us.	Але деяким класам, що не можуть до нас приєднатися, допомогти не можемо.
+We can't manufacture all of the weapons in the world, don't you agree?	Ми ж не можемо виготовити всю зброю світу, погодься?
+We will supply 1 Weapon, Shoes and Uniform so a total of three things.	Ми видамо 1 зброю, взуття й уніформу, тобто разом три речі.
+Also we supply extra things to consider some members who can't use some of the supplies.	Також ми видаємо додаткові речі з огляду на членів, які не можуть користуватися деякими припасами.
+^4d4dffPlease check your inventory to get those items.^000000	^4d4dffБудь ласка, перевір інвентар, щоб отримати ці предмети.^000000
+I will make more space.	Я звільню більше місця.
+I have got enough space.	У мене досить місця.
+Make enough space.	Звільни досить місця.
+the Eden Group Boots II and Uniform II.	Eden Group Boots II і Uniform II.
+A Weapon, Uniform and Boots all 3 supplies.	Зброя, уніформа й черевики — усі 3 припаси.
+You've completed the last training course.	Ти пройшов останній тренувальний курс.
+It's time for you to receive a new weapon.	Час отримати нову зброю.
+We have more upgraded weapons, uniforms and boots.	У нас є покращені зброя, уніформа й черевики.
+Ah, in case of the weapon that was made only for 1st jobs.	А, щодо зброї: її зроблено лише для перших професій.
+So, I can't offer them to higher jobs.	Тож вищим професіям я її запропонувати не можу.
+^4d4dffPlease check you inventory to get those supplies.^000000	^4d4dffБудь ласка, перевір інвентар, щоб отримати ці припаси.^000000
+I'll come back.	Я повернуся.
+Make sure you have enough room.	Переконайся, що маєш досить місця.
+the Eden Group Boots III and Uniform III.	Eden Group Boots III і Uniform III.
+A Uniform and Boots all 2 supplies.	Уніформа й черевики — усі 2 припаси.
+Wait...I will check the record...	Зачекай... перевірю записи...
+...hummmm.	...хм-м-м.
+Sorry, but I can't find any record that you can obtain supplies.	Вибач, але я не знаходжу запису, що ти можеш отримати припаси.
+We store weapons, armor and other goods which were created by the Eden Group here.	Тут ми зберігаємо зброю, броню й інші речі, створені Eden Group.
+We also have a lot of special stuff.	У нас також багато особливих речей.
+To prepare for emergencies, we hav enough equipment and supplies for an entire army.	На випадок надзвичайних ситуацій у нас досить спорядження й припасів для цілої армії.
+Frankly... we don't have a use for it now but in case soemthing happens like in Morocc.	Чесно... зараз воно нам ні до чого, але раптом станеться щось, як у Morocc.
+Just take a look around and don't touch anything.	Просто роззирнися й нічого не чіпай.
+If I make a mistake, Reke will punish me.	Якщо я помилюся, Reke мене покарає.
+You mean upgrading equipment, right?	Ти маєш на увазі покращення спорядження, так?
+We can only upgrade the Eden Group Hat.	Ми можемо покращити лише Eden Group Hat.
+What status bonus do you want to upgrade?	Який бонус до характеристик хочеш покращити?
+Upgrade STR	Покращити STR
+Upgrade AGI	Покращити AGI
+Upgrade VIT	Покращити VIT
+Upgrade INT	Покращити INT
+Upgrade DEX	Покращити DEX
+Upgrade LUK	Покращити LUK
+Why? It'll be beter than it is.	Чому? Буде краще, ніж є.
+Anyway, we can only offer you one Hat.	Хай там як, ми можемо запропонувати тобі лише один капелюх.
+What you do with it is up to you.	Що ти з ним робитимеш — твоя справа.
+First come with a Hat that you want me to upgrade.	Спершу принеси капелюх, який хочеш покращити.
+Make sure that it's in your inventory, got it?	Переконайся, що він в інвентарі, зрозумів?
+Umm, didn't you upgrade this already?	Е-е, хіба ти вже не покращував його?
+According to the records	За записами
+We can only offer 1 upgrade.	Ми можемо запропонувати лише 1 покращення.
+Sorry but I can't do it twice.	Вибач, але двічі я не можу.
+You haven't received all the supplies up to step 3.	Ти не отримав усіх припасів до етапу 3.
+Upgrading your Hat is a special service.	Покращення капелюха — особлива послуга.
+Sorry but I can't help you.	Вибач, але я не можу допомогти.
+Yes I am.	Так.
+No wait.	Ні, зачекай.
+I will start to upgrade.	Починаю покращення.
+Don't you want to upgrade?	Ти не хочеш покращувати?
+We only have 1 weapon for you.	У нас для тебе лише 1 зброя.
+What kind of weapon do you want?	Яку зброю хочеш?
+Here are the options.	Ось варіанти.
+They also can't be traded with other players or be refined.	Їх також не можна передавати іншим гравцям чи заточувати.
+Additionally you'll receive the Eden Group Boots II and Uniform II.	Додатково отримаєш Eden Group Boots II і Uniform II.
+Additionally you'll receive the Eden Group Boots III and Uniform III.	Додатково отримаєш Eden Group Boots III і Uniform III.
+I see you're not one of our agents?	Бачу, ти не з наших агентів?
+Are you interested in joining us?	Хочеш приєднатися до нас?
+There are no fees to join!	Вступ безкоштовний!
+We are brokers that send help where help is needed. More adventurers like you means more profit.	Ми посередники, що відправляють допомогу туди, де вона потрібна. Що більше таких шукачів пригод, як ти, то більше прибутку.
+If you're interested, talk to Raim.	Якщо цікаво, поговори з Raim.
+Raim's a good guy.	Raim — добрий хлопець.
+This is a general request in order to receive the next board's request.	Це загальне замовлення, щоб отримати замовлення наступної дошки.
+I guess I have no business with you then.	Схоже, тоді в мене до тебе справ немає.
+Well, I'm an instructor for Eden Group.	Що ж, я інструктор Eden Group.
+I'm here to give you missions based on your current base level.	Я тут, щоб давати тобі місії відповідно до твого базового рівня.
+These missions are not very difficult to do.	Ці місії не надто складні.
+I am the senior instructor here at Eden Group.	Я старший інструктор тут, в Eden Group.
+What do you say are you up for the challenge?	Що скажеш, готовий до виклику?
+Not today I'm not.	Сьогодні ні.
+Okay, I'll try.	Гаразд, спробую.
+That's so sad.	Як сумно.
+When you finish these missions I will even give you a pretty decent reward.	Коли виконаєш ці місії, я навіть дам тобі досить пристойну нагороду.
+Ok, let me check what mission you should get ok?	Гаразд, подивлюся, яку місію тобі дати, добре?
+Well... I know that you've got the heart but you're just a little too weak to help.	Що ж... я знаю, що серце в тебе є, але ти трохи заслабкий, щоб допомогти.
+Sorry, but your basic level should be at least 60 to help with these missions.	Вибач, але для цих місій твій базовий рівень має бути щонайменше 60.
+Ok, I guess you're the bare minimum level for these missions.	Гаразд, гадаю, твій рівень — мінімум для цих місій.
+Based on your level, I think that the Comodo area suits you.	З огляду на твій рівень, гадаю, тобі підходить місцевість Comodo.
+Do you know where Comodo is?	Знаєш, де Comodo?
+You can get there by going to Morocc and then through Pharos Lighthouse.	Туди можна дістатися через Morocc, а потім через маяк Pharos.
+Comodo is a small city on the coast with many caves.	Comodo — маленьке місто на узбережжі з багатьма печерами.
+Look for the cave located to the north. There's someone there named Romeo.	Шукай печеру на півночі. Там є хтось на ім'я Romeo.
+You know? As in Romeo, Romeo, wherefore art thou Romeo.	Знаєш? Як у «Romeo, о Romeo, чому ж ти Romeo».
+Go there are get the mission from him.	Іди туди й візьми в нього місію.
+Well, then come back here alive when you're done!	Що ж, тоді повертайся сюди живим, коли закінчиш!
+Your level would suggest that Comodo is just too easy for you.	Судячи з твого рівня, Comodo для тебе надто легке.
+Yeah, here we go.	Так, ось воно.
+If there was a tragic accident now, the capital of the Rune-Midgarts Kingdom could revert back to there.	Якби зараз сталася трагедія, столиця Королівства Rune-Midgarts могла б повернутися туди.
+Well, if it wasn't infested with undead monsters, it would become the new capitol of Rune-Midgarts.	Що ж, якби там не кишіла нежить, воно стало б новою столицею Rune-Midgarts.
+Please, come back alive.	Будь ласка, повертайся живим.
+Ah, ok so for you...	А, гаразд, то для тебе...
+Hmm where do I send you?	Хм, куди ж тебе відправити?
+There an industrial city called Einbroch.	Є промислове місто Einbroch.
+You know it? It's a city covered in smog.	Знаєш його? Місто, вкрите смогом.
+It's a pretty gloomy city come to think of it.	Якщо подумати, досить похмуре місто.
+Anyways, go to Einbroch and find the Dispatched Instructor there. He should be in the field south of the main city.	Хай там як, іди в Einbroch і знайди там Відрядженого інструктора. Він має бути в полі на південь від міста.
+Oh, there he is.	О, ось і він.
+Romeo seems to be back from his field report.	Схоже, Romeo повернувся з польового звіту.
+We have rewards for you.	У нас для тебе нагороди.
+I'm sure Romeo gave you some items, but we brought more useful things.	Певен, Romeo дав тобі якісь предмети, але ми принесли кориснішої.
+Do you know where the weapon storage is at?	Знаєш, де склад зброї?
+Go out through that large blue door and walk to the end of the hallway.	Вийди через ті великі сині двері й іди до кінця коридору.
+Ask the Blacksmith, and he will give you new equipment.	Спитай коваля, і він дасть тобі нове спорядження.
+And the 2nd stage training and missions start at level 70, so come back then.	А тренування й місії 2-го етапу починаються з рівня 70, тож тоді й повертайся.
+Don't forget, I'll be waiting for you.	Не забувай, я чекатиму.
+Hey, buddy~	Агов, друже~
+I want to start training.	Хочу почати тренування.
+Which location would suit you...?	Яке місце тобі підійде...?
+Ah, this place should be good!	А, це місце має підійти!
+If it wasn't for that terrible accident, Glast Heim would still be	Якби не та жахлива пригода, Glast Heim досі був би
+the capital of Rune-Midgarts, not Prontera.	столицею Rune-Midgarts, а не Prontera.
+Anyways, that ancient castle is now full of undead monsters .	Хай там як, цей давній замок тепер повний нежиті.
+It's especially bad around the Abbey in the south.	Особливо погано біля Абатства на півдні.
+All of those undead monsters come from the underground graveyard	Уся ця нежить приходить із підземного кладовища
+Well... I guess you don't have to go all the way into the graveyard...	Що ж... гадаю, тобі не обов'язково йти аж на кладовище...
+Once you get to the Abbey you'll see our unit member stationed in front of the entrance.	Коли дійдеш до Абатства, побачиш біля входу нашого бійця.
+Follow his instructions to help clear out that area.	Виконуй його вказівки, щоб допомогти очистити ту місцевість.
+Please come back alive.	Будь ласка, повертайся живим.
+2nd stage training missions start at level 70.	Тренувальні місії 2-го етапу починаються з рівня 70.
+Did you pick up the necessary equipment from the storage?	Ти забрав потрібне спорядження зі складу?
+Oh! You're here!	О! Ти тут!
+I just got a message from Johan.	Я щойно отримав повідомлення від Johan.
+I think he's not telling me something, but I can't figure out what that is.	Здається, він чогось мені не каже, але не можу збагнути чого.
+Anyways, good job. I'm glad you're not hurt	Хай там як, добра робота. Радий, що ти не поранений
+To what do I owe this pleasure?	Чим зобов'язаний такій приємності?
+I came for more training.	Я прийшов по нові тренування.
+3rd stage training starts at level 80.	Тренування 3-го етапу починаються з рівня 80.
+Ah, you've come.	А, ти прийшов.
+I just received a message from Kiren.	Я щойно отримав повідомлення від Kiren.
+How was he? He didn't throw a tantrum for waking him up?	Як він? Не влаштував істерику, що його розбудили?
+I wouldn't be surprised if he did	Я б не здивувався, якби влаштував
+Anyways, good job. I'm glad you're not hurt.	Хай там як, добра робота. Радий, що ти не поранений.
+It's nice to see you still strong!	Приємно бачити, що ти досі сильний!
+What brings you today?	Що тебе привело сьогодні?
+I want to continue training.	Хочу продовжити тренування.
+4th stage training starts at level 90.	Тренування 4-го етапу починаються з рівня 90.
+That took quite a bit of time huh?	Чимало часу на це пішло, га?
+How was the Expedition? From the looks of it, it must've been pretty tough.	Як Експедиція? Судячи з вигляду, було досить важко.
+Good job..	Добра робота..
+By the way, it looked like Michael had something to tell you as well	До речі, схоже, Michael теж хотів тобі щось сказати
+Go talk to him, he's at the weapon storage as well.	Поговори з ним, він теж на складі зброї.
+Also, sometimes Michael needs help, so if you have time try to help him out.	А ще Michael іноді потребує допомоги, тож якщо матимеш час, допоможи йому.
+I'm sure he'll reward you for your time.	Певен, він винагородить тебе за твій час.
+You have to travel very far to get to the ^4d4dffMidgard Expedition Camp^000000!	До ^4d4dffMidgard Expedition Camp^000000 треба їхати дуже далеко!
+If you want to stay there then earn your keep by doing missions. Got it?	Якщо хочеш там залишитися, заробляй на прожиття місіями. Зрозумів?
+I just realized... this was your first mission, wasn't it?	Я щойно збагнув... це ж була твоя перша місія, так?
+You must not have gotten the basic equipments yet, right?	Ти, мабуть, ще не отримав базового спорядження, так?
+Pick them up at the weapon storage.	Забери його на складі зброї.
+Ask the Blacksmith Michael and he'll give you the equipment.	Спитай коваля Michael, і він видасть тобі спорядження.
+Didn't I tell you to go there?	Хіба я не казав тобі піти туди?
+Go there first and then come back to me. Okay?	Спершу сходи туди, а потім повертайся до мене. Гаразд?
+Hmm.. Not bad ...	Хм.. Непогано...
+You must be getting a hang of this..	Ти, мабуть, набиваєш руку..
+Let's go with a simple mission this time	Цього разу візьмемо просту місію
+There is a industrial city called Einbroch.	Є промислове місто Einbroch.
+You've heard of it? It's a city clouded with pollution.	Чув про нього? Місто, оповите забрудненням.
+You'll appreciate the environment here so much more after visiting that city...	Відвідавши те місто, ти набагато більше цінуватимеш тутешнє довкілля...
+We should all be thankful.	Нам усім слід бути вдячними.
+Anyways, go out to the field south of Einbroch and you'll see the Dispatched Instructor.	Хай там як, вийди в поле на південь від Einbroch, і побачиш Відрядженого інструктора.
+I'm sure he'll recognize you first.	Певен, він упізнає тебе першим.
+Don't forget to bring the Eden Group badge.	Не забудь узяти значок Eden Group.
+The city's pollution is unbearable	Забруднення в місті нестерпне
+But the surrounding fields are relatively clean...	Але навколишні поля відносно чисті...
+This should be pretty easy for you.	Тобі це має бути досить легко.
+Uh-huh....	Ага....
+You seem like a cool-headed person. What do you think about the ice caves?	Ти, схоже, холоднокровна людина. Що скажеш про крижані печери?
+North of the city of Rachel is a cave filled with ice.	На північ від міста Rachel є печера, повна льоду.
+Find the Dispatched Instructor there.	Знайди там Відрядженого інструктора.
+Well, well...	Так-так...
+I don't even know where to send you now.	Я вже й не знаю, куди тебе відправити.
+I'm sure you are familiar with most places around here	Певен, ти знаєш більшість тутешніх місць
+Then, should I send you somewhere farther this time?	То, може, цього разу відправити тебе кудись далі?
+There is a Cat Paw Agent here.	Тут є Cat Paw Agent.
+Do you see him over there?	Бачиш його он там?
+Through him, you can get to Ash Vacuum pretty easily .	Через нього можна досить легко потрапити в Ash Vacuum.
+Since there is a Expedition Camp there...	Оскільки там є Табір експедиції...
+All you have to do is find the Eden Group agent there.	Тобі треба лише знайти там агента Eden Group.
+Tell him I sent you, and he'll give you instructions.	Скажи йому, що тебе прислав я, і він дасть тобі вказівки.
+You can explore the new world	Ти можеш дослідити новий світ
+It's like a vacation isn't it?	Наче відпустка, правда?
+.. Maybe I'll go instead of sending you.	.. Може, мені самому піти, а не відправляти тебе.
+Anyways, their names are Ma~ something... I don't know.	Хай там як, їх звуть Ма~ якось там... Не знаю.
+So, the mission, once again, is finding our agent at the Midgard Expedition Camp.	Отже, місія ще раз: знайти нашого агента в Midgard Expedition Camp.
+Isn't this the easiest mission you've ever had?	Хіба це не найлегша місія в тебе?
+Don't forget my present when you come back~!	Не забудь мій подарунок, коли повернешся~!
+Comodo has the best weather in the whole world.	У Comodo найкраща погода в усьому світі.
+Even during the winter, Comodo has great weather.	Навіть узимку в Comodo чудова погода.
+Comodo is surrounded by the ocean and caves.	Comodo оточене океаном і печерами.
+Seasonal changes don't make any difference in the temperature here.	Зміна пір року тут на температуру не впливає.
+Take it easy here.	Відпочивай тут.
+This area is a place for relaxation.	Ця місцевість — місце для відпочинку.
+You were sent here by Instructor Ur right?	Тебе прислав інструктор Ur, так?
+Did you come here for a quest?	Ти прийшов по завдання?
+I don't know if this will fit you well	Не знаю, чи тобі це підійде
+Why don't you just try it.	Але чому б не спробувати.
+The thing about this cave is that, many monsters are created from stones.	Річ у тім, що в цій печері багато монстрів, створених із каміння.
+If you stay cautious, they shouldn't be too threatning...	Якщо бути обережним, вони не надто загрозливі...
+But most of them have range attacks..	Але більшість атакує на відстані..
+And sometimes a really strong one roams around.	А іноді тут бродить дуже сильний.
+Well... this is the reason why you train right?	Що ж... саме для цього ти й тренуєшся, так?
+Let's try taking on one of the big monsters	Спробуймо здолати одного з великих монстрів
+'They are called 'Stalactic Golem'.	'Їх звуть 'Stalactic Golem'.
+Try defeating some of them.	Спробуй здолати кількох.
+Not too difficult, right?	Не надто складно, правда?
+So, how good of an explorer are you now?	То який із тебе тепер дослідник?
+You've fought these before, so clearing this cave should be possible.	Ти вже бився з ними, тож очистити цю печеру має бути під силу.
+As I said before, since Komodo is a city inside a cave..	Як я казав, Komodo — місто в печері..
+Access to the outside world is mostly done through the east entrance, but...	Із зовнішнім світом зв'язок здебільшого через східний вхід, але...
+Let's try going out through the north.	Спробуймо вийти через північний.
+There should be things you can hunt out there.	Там має бути на кого полювати.
+And instead of just walking out,	І замість того щоб просто вийти,
+Let's kill about 10 Stalactic Golems on the way out.	убиймо дорогою близько 10 Stalactic Golem.
+So that, travelers coming from the north can safely walk through.	Щоб мандрівники з півночі могли безпечно пройти.
+Remember, 10 Stalactic Golems. Then come to the other side of northern part of the cave	Пам'ятай: 10 Stalactic Golem. Потім виходь на той бік північної частини печери
+I'll be waiting outside.	Я чекатиму назовні.
+As a test of the difficulty of this cave	Щоб перевірити складність цієї печери,
+Go defeat 3 Stalactic Golems.	піди здолай 3 Stalactic Golem.
+Watch out for other monsters as well.	Стережися й інших монстрів.
+Let me help you recover if you are tired.	Дозволь допомогти тобі відновитися, якщо втомився.
+You must go through this cave to the outside.	Тобі треба пройти цю печеру назовні.
+Don't forget to defeat the Stalactic Golems you run into on the way.	Не забувай здолати Stalactic Golem, які трапляться дорогою.
+I always give the same test to the trainees that come here..	Я завжди даю те саме випробування учням, що сюди приходять..
+I've never seen anyone pass it so perfectly like you did.	Я ще не бачив, щоб хтось пройшов його так бездоганно, як ти.
+If you were sent from the Eden Group for training, wait for me at the town.	Якщо тебе прислали з Eden Group на тренування, чекай на мене в місті.
+No no.. Not here.	Ні-ні.. Не тут.
+Ah, I see you didn't get lost.	А, бачу, ти не заблукав.
+Your skills at defeating those Stalactic Golems were better than I expected.	Ти здолав тих Stalactic Golem краще, ніж я очікував.
+Just means you've improved that much.	Це лише означає, що ти настільки покращився.

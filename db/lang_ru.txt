@@ -102657,3 +102657,303 @@ Go back to the Eden Group headquarters and report.	Возвращайся в штаб Eden Group
 I would like to say more in detail but I'm getting so tired.	Хотел бы рассказать подробнее, но я так устал.
 Recently trainees have come here more and more so, I can't sleep at all.	В последнее время учеников приходит всё больше, так что я совсем не могу спать.
 I mean not due to you.	То есть не из-за тебя.
+Anyway I will inform the group so go there and report.	Как бы там ни было, я сообщу группе, так что иди туда и доложи.
+Don't you have to report back to the Eden Group headquarters?	Разве тебе не нужно доложить в штаб Eden Group?
+I am so tired leave me alone.	Я так устал, оставь меня в покое.
+Uh? What Orc? Explore the dungeon?	А? Какой орк? Исследовать подземелье?
+You are having such a hard time.	Тебе так тяжело.
+This place is really good to take a rest because Orcs don't come here.	Здесь очень хорошо отдыхать, потому что орки сюда не заходят.
+Ho hum...	Ох-ох...
+What? You aren't?	Что? Нет?
+I... see... I see...	Я... понял... понял...
+Ok... keep going.	Ладно... продолжай.
+Good to see you!	Рад тебя видеть!
+Alright, look down.	Ладно, посмотри вниз.
+Ancient buildings are sleeping under the water. They were actually built under the sea.	Под водой спят древние здания. На самом деле их построили под морем.
+As you know we don't have any trouble living here.	Как ты знаешь, нам здесь жить не трудно.
+But if you see over there... yes right there.	Но взгляни вон туда... да, именно туда.
+Can you see a humanoid fish with a very threatening spear?	Видишь человекоподобную рыбу с очень угрожающим копьём?
+He is called a Merman and is a really professional warrior.	Это Merman, настоящий профессиональный воин.
+Okay, go and hunt 15 Merman.	Ладно, иди и добудь 15 Merman.
+That will be your 1st training mission here.	Это будет твоя 1-я тренировочная миссия здесь.
+Oh, you came back~!	О, ты вернулся~!
+What did you think of those threatening Mermans?	Что скажешь о тех угрожающих Merman?
+Actually, I thought that you would chicken out~	Честно, я думал, что ты струсишь~
+Good your next opponent will be...~	Хорошо, твой следующий противник...~
+Yes, this one...	Да, вот этот...
+The monster that is holding a trident.	Монстр с трезубцем.
+His main abilities are magical.	Его главные способности — магические.
+The monster is called Strouf!	Этот монстр называется Strouf!
+Now, it's time to fight with a real magician!	А теперь пора сразиться с настоящим магом!
+Try avoiding the Mermans and hunt 10 Strouf, kill them.	Попробуй избегать Merman и добудь 10 Strouf, убей их.
+Mermans are not easy opponents.	Merman — нелёгкие противники.
+I will help you recover so cheer up.	Я помогу тебе восстановиться, так что не унывай.
+Did you kill all the Strouf already?	Ты уже убил всех Strouf?
+I wasn't counting that you'd make it.	Я и не рассчитывал, что ты справишься.
+I have eyes on the top of my head haha.	У меня глаза на макушке, ха-ха.
+Of course I'm just kidding.	Конечно, я шучу.
+Don't look at me like that~ it was a joke~!	Не смотри на меня так~ это была шутка~!
+Now you're feeling more at ease about this.	Теперь тебе с этим спокойнее.
+Go back to the headquarters and report it.~	Возвращайся в штаб и доложи.~
+You will receive the last uniform from the Eden Group headquarters.	В штабе Eden Group получишь последнюю униформу.
+This training mission is made for beginners.	Эта тренировочная миссия создана для новичков.
+So it might be useless to you or not.	Так что тебе она, может, и ни к чему.
+Anyway you did great job!	Как бы там ни было, ты отлично справился!
+Strouf are not easy opponents.	Strouf — нелёгкие противники.
+I can help you recover so cheer up.	Я могу помочь тебе восстановиться, так что не унывай.
+I won't give help to you anymore.	Больше я тебе помогать не буду.
+Go back to our headquarters and report about this training mission.	Возвращайся в наш штаб и доложи об этой тренировочной миссии.
+To get supplies	Получить припасы
+Where is here?	Что это за место?
+Upgrade equipment	Улучшить снаряжение
+If you've completed step 1	Если ты прошёл этап 1,
+we can supply you with a Eden Group Hat, Uniform, Manteau and Boots.	мы можем выдать тебе Eden Group Hat, Uniform, Manteau и Boots.
+^4d4dffCheck your inventory first.^000000	^4d4dffСначала проверь инвентарь.^000000
+Let me check my inventory	Дай-ка проверю инвентарь
+Make sure you have enough room for the supplies.	Убедись, что у тебя достаточно места для припасов.
+Two of the supplies, the ^4d4dffHat and Manteau^000000,	Два из припасов, ^4d4dffHat и Manteau^000000,
+will only be given out once.	выдаются только один раз.
+So treat them with caution and care.	Так что обращайся с ними осторожно и бережно.
+As for the Boots and the Uniforms, you will receive better quality ones based on your course grades.	Что до Boots и Uniform, ты будешь получать более качественные в зависимости от оценок за курсы.
+One Eden Group Hat.	Один Eden Group Hat.
+One Eden Group Uniform I.	Одна Eden Group Uniform I.
+One pair of Eden Group Boots I.	Одна пара Eden Group Boots I.
+One Eden Group Manteau.	Один Eden Group Manteau.
+A total of 4 supplies, that's all.	Всего 4 припаса, вот и всё.
+Is that correct?	Всё правильно?
+It is manufactured for beginners so they don't have the best effect but they're still cheaper than equipment in the shops.	Их сделали для новичков, так что эффект не лучший, но они всё равно дешевле снаряжения из магазинов.
+We made them especially for the Eden Group.	Мы сделали их специально для Eden Group.
+If you've completed step 2, we offer extra weapons including the basic equipment.	Если ты прошёл этап 2, мы предлагаем дополнительное оружие вместе с базовым снаряжением.
+We have chosen the proper weapon for each class.	Мы подобрали подходящее оружие для каждого класса.
+But we can't support some classes that can't join us.	Но некоторым классам, которые не могут к нам присоединиться, помочь не можем.
+We can't manufacture all of the weapons in the world, don't you agree?	Мы же не можем изготовить всё оружие мира, согласись?
+We will supply 1 Weapon, Shoes and Uniform so a total of three things.	Мы выдадим 1 оружие, обувь и униформу, то есть всего три вещи.
+Also we supply extra things to consider some members who can't use some of the supplies.	Также мы выдаём дополнительные вещи с учётом членов, которые не могут пользоваться некоторыми припасами.
+^4d4dffPlease check your inventory to get those items.^000000	^4d4dffПожалуйста, проверь инвентарь, чтобы получить эти предметы.^000000
+I will make more space.	Я освобожу больше места.
+I have got enough space.	У меня достаточно места.
+Make enough space.	Освободи достаточно места.
+the Eden Group Boots II and Uniform II.	Eden Group Boots II и Uniform II.
+A Weapon, Uniform and Boots all 3 supplies.	Оружие, униформа и ботинки — все 3 припаса.
+You've completed the last training course.	Ты прошёл последний тренировочный курс.
+It's time for you to receive a new weapon.	Пора получить новое оружие.
+We have more upgraded weapons, uniforms and boots.	У нас есть улучшенные оружие, униформа и ботинки.
+Ah, in case of the weapon that was made only for 1st jobs.	А, насчёт оружия: его сделали только для первых профессий.
+So, I can't offer them to higher jobs.	Так что высшим профессиям я его предложить не могу.
+^4d4dffPlease check you inventory to get those supplies.^000000	^4d4dffПожалуйста, проверь инвентарь, чтобы получить эти припасы.^000000
+I'll come back.	Я вернусь.
+Make sure you have enough room.	Убедись, что у тебя достаточно места.
+the Eden Group Boots III and Uniform III.	Eden Group Boots III и Uniform III.
+A Uniform and Boots all 2 supplies.	Униформа и ботинки — все 2 припаса.
+Wait...I will check the record...	Подожди... проверю записи...
+...hummmm.	...хм-м-м.
+Sorry, but I can't find any record that you can obtain supplies.	Извини, но я не нахожу записи, что ты можешь получить припасы.
+We store weapons, armor and other goods which were created by the Eden Group here.	Здесь мы храним оружие, броню и другие вещи, созданные Eden Group.
+We also have a lot of special stuff.	У нас также много особых вещей.
+To prepare for emergencies, we hav enough equipment and supplies for an entire army.	На случай чрезвычайных ситуаций у нас достаточно снаряжения и припасов для целой армии.
+Frankly... we don't have a use for it now but in case soemthing happens like in Morocc.	Честно... сейчас оно нам ни к чему, но вдруг случится что-то, как в Morocc.
+Just take a look around and don't touch anything.	Просто осмотрись и ничего не трогай.
+If I make a mistake, Reke will punish me.	Если я ошибусь, Reke меня накажет.
+You mean upgrading equipment, right?	Ты имеешь в виду улучшение снаряжения, да?
+We can only upgrade the Eden Group Hat.	Мы можем улучшить только Eden Group Hat.
+What status bonus do you want to upgrade?	Какой бонус к характеристикам хочешь улучшить?
+Upgrade STR	Улучшить STR
+Upgrade AGI	Улучшить AGI
+Upgrade VIT	Улучшить VIT
+Upgrade INT	Улучшить INT
+Upgrade DEX	Улучшить DEX
+Upgrade LUK	Улучшить LUK
+Why? It'll be beter than it is.	Почему? Будет лучше, чем есть.
+Anyway, we can only offer you one Hat.	Как бы там ни было, мы можем предложить тебе только одну шляпу.
+What you do with it is up to you.	Что ты с ней будешь делать — твоё дело.
+First come with a Hat that you want me to upgrade.	Сначала принеси шляпу, которую хочешь улучшить.
+Make sure that it's in your inventory, got it?	Убедись, что она в инвентаре, понял?
+Umm, didn't you upgrade this already?	Э-э, разве ты уже не улучшал её?
+According to the records	По записям
+We can only offer 1 upgrade.	Мы можем предложить только 1 улучшение.
+Sorry but I can't do it twice.	Извини, но дважды я не могу.
+You haven't received all the supplies up to step 3.	Ты не получил всех припасов до этапа 3.
+Upgrading your Hat is a special service.	Улучшение шляпы — особая услуга.
+Sorry but I can't help you.	Извини, но я не могу помочь.
+Yes I am.	Да.
+No wait.	Нет, подожди.
+I will start to upgrade.	Начинаю улучшение.
+Don't you want to upgrade?	Ты не хочешь улучшать?
+We only have 1 weapon for you.	У нас для тебя только 1 оружие.
+What kind of weapon do you want?	Какое оружие хочешь?
+Here are the options.	Вот варианты.
+They also can't be traded with other players or be refined.	Их также нельзя передавать другим игрокам или затачивать.
+Additionally you'll receive the Eden Group Boots II and Uniform II.	Дополнительно получишь Eden Group Boots II и Uniform II.
+Additionally you'll receive the Eden Group Boots III and Uniform III.	Дополнительно получишь Eden Group Boots III и Uniform III.
+I see you're not one of our agents?	Вижу, ты не из наших агентов?
+Are you interested in joining us?	Хочешь присоединиться к нам?
+There are no fees to join!	Вступление бесплатное!
+We are brokers that send help where help is needed. More adventurers like you means more profit.	Мы посредники, которые отправляют помощь туда, где она нужна. Чем больше таких искателей приключений, как ты, тем больше прибыли.
+If you're interested, talk to Raim.	Если интересно, поговори с Raim.
+Raim's a good guy.	Raim — хороший парень.
+This is a general request in order to receive the next board's request.	Это общий заказ, чтобы получить заказы следующей доски.
+I guess I have no business with you then.	Похоже, тогда у меня к тебе дел нет.
+Well, I'm an instructor for Eden Group.	Что ж, я инструктор Eden Group.
+I'm here to give you missions based on your current base level.	Я здесь, чтобы давать тебе миссии в соответствии с твоим базовым уровнем.
+These missions are not very difficult to do.	Эти миссии не слишком сложные.
+I am the senior instructor here at Eden Group.	Я старший инструктор здесь, в Eden Group.
+What do you say are you up for the challenge?	Что скажешь, готов к испытанию?
+Not today I'm not.	Сегодня нет.
+Okay, I'll try.	Ладно, попробую.
+That's so sad.	Как грустно.
+When you finish these missions I will even give you a pretty decent reward.	Когда выполнишь эти миссии, я даже дам тебе довольно приличную награду.
+Ok, let me check what mission you should get ok?	Ладно, посмотрю, какую миссию тебе дать, хорошо?
+Well... I know that you've got the heart but you're just a little too weak to help.	Что ж... я знаю, что сердце у тебя есть, но ты немного слабоват, чтобы помочь.
+Sorry, but your basic level should be at least 60 to help with these missions.	Извини, но для этих миссий твой базовый уровень должен быть как минимум 60.
+Ok, I guess you're the bare minimum level for these missions.	Ладно, думаю, твой уровень — минимум для этих миссий.
+Based on your level, I think that the Comodo area suits you.	Учитывая твой уровень, думаю, тебе подходит местность Comodo.
+Do you know where Comodo is?	Знаешь, где Comodo?
+You can get there by going to Morocc and then through Pharos Lighthouse.	Туда можно добраться через Morocc, а потом через маяк Pharos.
+Comodo is a small city on the coast with many caves.	Comodo — маленький город на побережье с многими пещерами.
+Look for the cave located to the north. There's someone there named Romeo.	Ищи пещеру на севере. Там есть кто-то по имени Romeo.
+You know? As in Romeo, Romeo, wherefore art thou Romeo.	Знаешь? Как в «Romeo, о Romeo, зачем же ты Romeo».
+Go there are get the mission from him.	Иди туда и возьми у него миссию.
+Well, then come back here alive when you're done!	Что ж, тогда возвращайся сюда живым, когда закончишь!
+Your level would suggest that Comodo is just too easy for you.	Судя по твоему уровню, Comodo для тебя слишком лёгкое.
+Yeah, here we go.	Да, вот оно.
+If there was a tragic accident now, the capital of the Rune-Midgarts Kingdom could revert back to there.	Если бы сейчас случилась трагедия, столица Королевства Rune-Midgarts могла бы вернуться туда.
+Well, if it wasn't infested with undead monsters, it would become the new capitol of Rune-Midgarts.	Что ж, если бы там не кишела нежить, оно стало бы новой столицей Rune-Midgarts.
+Please, come back alive.	Пожалуйста, возвращайся живым.
+Ah, ok so for you...	А, ладно, так для тебя...
+Hmm where do I send you?	Хм, куда же тебя отправить?
+There an industrial city called Einbroch.	Есть промышленный город Einbroch.
+You know it? It's a city covered in smog.	Знаешь его? Город, покрытый смогом.
+It's a pretty gloomy city come to think of it.	Если подумать, довольно мрачный город.
+Anyways, go to Einbroch and find the Dispatched Instructor there. He should be in the field south of the main city.	Как бы там ни было, иди в Einbroch и найди там Командированного инструктора. Он должен быть в поле к югу от города.
+Oh, there he is.	О, вот и он.
+Romeo seems to be back from his field report.	Похоже, Romeo вернулся с полевого отчёта.
+We have rewards for you.	У нас для тебя награды.
+I'm sure Romeo gave you some items, but we brought more useful things.	Уверен, Romeo дал тебе какие-то предметы, но мы принесли кое-что полезнее.
+Do you know where the weapon storage is at?	Знаешь, где склад оружия?
+Go out through that large blue door and walk to the end of the hallway.	Выйди через ту большую синюю дверь и иди до конца коридора.
+Ask the Blacksmith, and he will give you new equipment.	Спроси кузнеца, и он даст тебе новое снаряжение.
+And the 2nd stage training and missions start at level 70, so come back then.	А тренировки и миссии 2-го этапа начинаются с уровня 70, так что тогда и возвращайся.
+Don't forget, I'll be waiting for you.	Не забывай, я буду ждать.
+Hey, buddy~	Эй, дружище~
+I want to start training.	Хочу начать тренировку.
+Which location would suit you...?	Какое место тебе подойдёт...?
+Ah, this place should be good!	А, это место должно подойти!
+If it wasn't for that terrible accident, Glast Heim would still be	Если бы не тот ужасный случай, Glast Heim до сих пор был бы
+the capital of Rune-Midgarts, not Prontera.	столицей Rune-Midgarts, а не Prontera.
+Anyways, that ancient castle is now full of undead monsters .	Как бы там ни было, этот древний замок теперь полон нежити.
+It's especially bad around the Abbey in the south.	Особенно плохо у Аббатства на юге.
+All of those undead monsters come from the underground graveyard	Вся эта нежить приходит из подземного кладбища
+Well... I guess you don't have to go all the way into the graveyard...	Что ж... думаю, тебе не обязательно идти аж на кладбище...
+Once you get to the Abbey you'll see our unit member stationed in front of the entrance.	Когда дойдёшь до Аббатства, увидишь у входа нашего бойца.
+Follow his instructions to help clear out that area.	Выполняй его указания, чтобы помочь очистить ту местность.
+Please come back alive.	Пожалуйста, возвращайся живым.
+2nd stage training missions start at level 70.	Тренировочные миссии 2-го этапа начинаются с уровня 70.
+Did you pick up the necessary equipment from the storage?	Ты забрал нужное снаряжение со склада?
+Oh! You're here!	О! Ты здесь!
+I just got a message from Johan.	Я только что получил сообщение от Johan.
+I think he's not telling me something, but I can't figure out what that is.	Кажется, он чего-то мне не говорит, но не могу понять чего.
+Anyways, good job. I'm glad you're not hurt	Как бы там ни было, хорошая работа. Рад, что ты не ранен
+To what do I owe this pleasure?	Чем обязан такому удовольствию?
+I came for more training.	Я пришёл за новыми тренировками.
+3rd stage training starts at level 80.	Тренировки 3-го этапа начинаются с уровня 80.
+Ah, you've come.	А, ты пришёл.
+I just received a message from Kiren.	Я только что получил сообщение от Kiren.
+How was he? He didn't throw a tantrum for waking him up?	Как он? Не закатил истерику, что его разбудили?
+I wouldn't be surprised if he did	Я бы не удивился, если бы закатил
+Anyways, good job. I'm glad you're not hurt.	Как бы там ни было, хорошая работа. Рад, что ты не ранен.
+It's nice to see you still strong!	Приятно видеть, что ты всё ещё силён!
+What brings you today?	Что тебя привело сегодня?
+I want to continue training.	Хочу продолжить тренировки.
+4th stage training starts at level 90.	Тренировки 4-го этапа начинаются с уровня 90.
+That took quite a bit of time huh?	Немало времени на это ушло, а?
+How was the Expedition? From the looks of it, it must've been pretty tough.	Как Экспедиция? Судя по виду, было довольно тяжело.
+Good job..	Хорошая работа..
+By the way, it looked like Michael had something to tell you as well	Кстати, похоже, Michael тоже хотел тебе что-то сказать
+Go talk to him, he's at the weapon storage as well.	Поговори с ним, он тоже на складе оружия.
+Also, sometimes Michael needs help, so if you have time try to help him out.	А ещё Michael иногда нужна помощь, так что если будет время, помоги ему.
+I'm sure he'll reward you for your time.	Уверен, он вознаградит тебя за твоё время.
+You have to travel very far to get to the ^4d4dffMidgard Expedition Camp^000000!	До ^4d4dffMidgard Expedition Camp^000000 нужно ехать очень далеко!
+If you want to stay there then earn your keep by doing missions. Got it?	Если хочешь там остаться, зарабатывай на жизнь миссиями. Понял?
+I just realized... this was your first mission, wasn't it?	Я только что сообразил... это же была твоя первая миссия, да?
+You must not have gotten the basic equipments yet, right?	Ты, наверное, ещё не получил базовое снаряжение, да?
+Pick them up at the weapon storage.	Забери его на складе оружия.
+Ask the Blacksmith Michael and he'll give you the equipment.	Спроси кузнеца Michael, и он выдаст тебе снаряжение.
+Didn't I tell you to go there?	Разве я не говорил тебе пойти туда?
+Go there first and then come back to me. Okay?	Сначала сходи туда, а потом возвращайся ко мне. Ладно?
+Hmm.. Not bad ...	Хм.. Неплохо...
+You must be getting a hang of this..	Ты, наверное, набиваешь руку..
+Let's go with a simple mission this time	В этот раз возьмём простую миссию
+There is a industrial city called Einbroch.	Есть промышленный город Einbroch.
+You've heard of it? It's a city clouded with pollution.	Слышал о нём? Город, окутанный загрязнением.
+You'll appreciate the environment here so much more after visiting that city...	Посетив тот город, ты гораздо больше будешь ценить здешнюю природу...
+We should all be thankful.	Нам всем следует быть благодарными.
+Anyways, go out to the field south of Einbroch and you'll see the Dispatched Instructor.	Как бы там ни было, выйди в поле к югу от Einbroch, и увидишь Командированного инструктора.
+I'm sure he'll recognize you first.	Уверен, он узнает тебя первым.
+Don't forget to bring the Eden Group badge.	Не забудь взять значок Eden Group.
+The city's pollution is unbearable	Загрязнение в городе невыносимое
+But the surrounding fields are relatively clean...	Но окрестные поля относительно чистые...
+This should be pretty easy for you.	Тебе это должно быть довольно легко.
+Uh-huh....	Ага....
+You seem like a cool-headed person. What do you think about the ice caves?	Ты, похоже, хладнокровный человек. Что скажешь о ледяных пещерах?
+North of the city of Rachel is a cave filled with ice.	К северу от города Rachel есть пещера, полная льда.
+Find the Dispatched Instructor there.	Найди там Командированного инструктора.
+Well, well...	Так-так...
+I don't even know where to send you now.	Я уже и не знаю, куда тебя отправить.
+I'm sure you are familiar with most places around here	Уверен, ты знаешь большинство здешних мест
+Then, should I send you somewhere farther this time?	Так, может, в этот раз отправить тебя куда-нибудь подальше?
+There is a Cat Paw Agent here.	Здесь есть Cat Paw Agent.
+Do you see him over there?	Видишь его вон там?
+Through him, you can get to Ash Vacuum pretty easily .	Через него можно довольно легко попасть в Ash Vacuum.
+Since there is a Expedition Camp there...	Поскольку там есть Лагерь экспедиции...
+All you have to do is find the Eden Group agent there.	Тебе нужно лишь найти там агента Eden Group.
+Tell him I sent you, and he'll give you instructions.	Скажи ему, что тебя прислал я, и он даст тебе указания.
+You can explore the new world	Ты можешь исследовать новый мир
+It's like a vacation isn't it?	Будто отпуск, правда?
+.. Maybe I'll go instead of sending you.	.. Может, мне самому пойти, а не отправлять тебя.
+Anyways, their names are Ma~ something... I don't know.	Как бы там ни было, их зовут Ма~ как-то там... Не знаю.
+So, the mission, once again, is finding our agent at the Midgard Expedition Camp.	Итак, миссия ещё раз: найти нашего агента в Midgard Expedition Camp.
+Isn't this the easiest mission you've ever had?	Разве это не самая лёгкая миссия у тебя?
+Don't forget my present when you come back~!	Не забудь мой подарок, когда вернёшься~!
+Comodo has the best weather in the whole world.	В Comodo лучшая погода во всём мире.
+Even during the winter, Comodo has great weather.	Даже зимой в Comodo отличная погода.
+Comodo is surrounded by the ocean and caves.	Comodo окружено океаном и пещерами.
+Seasonal changes don't make any difference in the temperature here.	Смена времён года здесь на температуру не влияет.
+Take it easy here.	Отдыхай здесь.
+This area is a place for relaxation.	Эта местность — место для отдыха.
+You were sent here by Instructor Ur right?	Тебя прислал инструктор Ur, да?
+Did you come here for a quest?	Ты пришёл за заданием?
+I don't know if this will fit you well	Не знаю, подойдёт ли тебе это
+Why don't you just try it.	Но почему бы не попробовать.
+The thing about this cave is that, many monsters are created from stones.	Дело в том, что в этой пещере много монстров, созданных из камня.
+If you stay cautious, they shouldn't be too threatning...	Если быть осторожным, они не слишком опасны...
+But most of them have range attacks..	Но большинство атакует на расстоянии..
+And sometimes a really strong one roams around.	А иногда здесь бродит очень сильный.
+Well... this is the reason why you train right?	Что ж... именно для этого ты и тренируешься, да?
+Let's try taking on one of the big monsters	Попробуем одолеть одного из больших монстров
+'They are called 'Stalactic Golem'.	'Их зовут 'Stalactic Golem'.
+Try defeating some of them.	Попробуй одолеть нескольких.
+Not too difficult, right?	Не слишком сложно, правда?
+So, how good of an explorer are you now?	Так какой из тебя теперь исследователь?
+You've fought these before, so clearing this cave should be possible.	Ты уже сражался с ними, так что очистить эту пещеру должно быть по силам.
+As I said before, since Komodo is a city inside a cave..	Как я говорил, Komodo — город в пещере..
+Access to the outside world is mostly done through the east entrance, but...	С внешним миром связь в основном через восточный вход, но...
+Let's try going out through the north.	Попробуем выйти через северный.
+There should be things you can hunt out there.	Там должно быть на кого охотиться.
+And instead of just walking out,	И вместо того чтобы просто выйти,
+Let's kill about 10 Stalactic Golems on the way out.	убьём по пути около 10 Stalactic Golem.
+So that, travelers coming from the north can safely walk through.	Чтобы путешественники с севера могли безопасно пройти.
+Remember, 10 Stalactic Golems. Then come to the other side of northern part of the cave	Помни: 10 Stalactic Golem. Потом выходи на ту сторону северной части пещеры
+I'll be waiting outside.	Я буду ждать снаружи.
+As a test of the difficulty of this cave	Чтобы проверить сложность этой пещеры,
+Go defeat 3 Stalactic Golems.	сходи одолей 3 Stalactic Golem.
+Watch out for other monsters as well.	Остерегайся и других монстров.
+Let me help you recover if you are tired.	Позволь помочь тебе восстановиться, если устал.
+You must go through this cave to the outside.	Тебе нужно пройти эту пещеру наружу.
+Don't forget to defeat the Stalactic Golems you run into on the way.	Не забывай одолеть Stalactic Golem, которые встретятся по пути.
+I always give the same test to the trainees that come here..	Я всегда даю одно и то же испытание ученикам, которые сюда приходят..
+I've never seen anyone pass it so perfectly like you did.	Я ещё не видел, чтобы кто-то прошёл его так безупречно, как ты.
+If you were sent from the Eden Group for training, wait for me at the town.	Если тебя прислали из Eden Group на тренировку, жди меня в городе.
+No no.. Not here.	Нет-нет.. Не здесь.
+Ah, I see you didn't get lost.	А, вижу, ты не заблудился.
+Your skills at defeating those Stalactic Golems were better than I expected.	Ты одолел тех Stalactic Golem лучше, чем я ожидал.
+Just means you've improved that much.	Это лишь значит, что ты настолько улучшился.
