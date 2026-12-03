@@ -95157,3 +95157,303 @@ Well, even if I wanted	Ну, навіть якби я хотіла,
 to, I can't just go out	я не можу просто вийти
 and play. As pope... Well...	погратися. Як Папа... Ну...
 Everyone and everything	Усі й усе
+sort of needs my attention.	вимагають моєї уваги.
+[Follower]	[Послідовник]
+The pope said that she's	Папа сказала, що вона
+exhausted. Please come	виснажена. Будь ласка,
+back when she's feeling	приходьте, коли їй
+better, and she will have	покращає, і вона дасть
+an audience with you.	вам аудієнцію.
+^3355FFIt sounds like they're	^3355FFСхоже, вони
+still talking. It'd be	ще розмовляють. Найкраще
+best to patient and wait	потерпіти й зачекати
+just a little while longer.	ще трохи.
+Still... It's awfully boring.^000000	Хоча... Це страшенно нудно.^000000
+^3355FFA little eavesdropping	^3355FFТрохи підслухати
+never hurt anyone. Maybe	ще нікому не зашкодило. Можливо,
+you can hear them a little	ти почуєш їх трохи
+better if you listen from	краще, якщо слухатимеш біля
+the left side of the wall.^000000	лівого боку стіни.^000000
+^3355FFAt this distance you	^3355FFЗвідси ти
+can cleartly hear the	чітко чуєш
+voices from the other	голоси з іншого
+side of the wall...^000000	боку стіни...^000000
+...Was it really	...Невже справді
+necessary to involve	треба було втягувати
+an outsider in this	чужинця в цю
+situation? Answer me!	ситуацію? Відповідай!
+Is this about the	Це через
+accident? You know that	аварію? Ти ж знаєш, що
+I've disagreed with the	я не погоджувалася з
+actions that have led to	діями, які призвели до
+the mana leakage.	витоку мани.
+Even though I thought	Хоча я вважала,
+it was a reckless decision,	що це безрозсудне рішення,
+I've closed the shrine and	я закрила святилище й
+did my best to cover up this	зробила все, щоб приховати цю
+unfortunate accident.	прикру аварію.
+I'm not blaming you. In	Я тебе не звинувачую.
+fact, I'll admit it: that was	Насправді визнаю: це була
+our mistake. We caused	наша помилка. Ми спричинили
+the monster infestation by	навалу монстрів,
+letting the mana leak.	допустивши витік мани.
+But that's not related	Але це не стосується
+to what I'm asking you!	того, про що я питаю!
+Do you really think it's	Ти справді думаєш, що
+alright to allow an outsider	можна дозволяти чужинцю
+to speak to our pope during	говорити з нашою Папою в
+such a tumultuous time?!	такі буремні часи?!
+Why not? I thought it'd	А чому б ні? Я думав, це
+bring her great comfort.	її дуже втішить.
+She is very confused as to	Вона дуже спантеличена, чому
+why the Holy Ground has been	Святу землю
+closed, and she cannot know	закрили, і вона не може знати,
+what is happening there.	що там відбувається.
+Again... I strongly	Знову ж... Я категорично
+disagree with what is	не згодна з тим, що там
+secretly going on over	таємно
+there. I know that I can't	відбувається. Знаю, що не можу
+officially oppose this	офіційно виступити проти
+course of action, but...	такого курсу, але...
+There's nothing to worry	Нема про що
+about! It'll all be over before	хвилюватися! Усе скінчиться,
+you know it. Besides, it's	не встигнеш оком змигнути. До того ж
+too late to turn back now,	відступати вже пізно,
+so I warn you: don't you	тож попереджаю: не смій
+dare do anything foolish.	утнути якусь дурницю.
+^3355FFSomeone's coming!	^3355FFХтось іде!
+You'd better step away	Краще відійди
+from the wall and feign	від стіни й удавай,
+ignorance as best you can!^000000	що нічого не знаєш!^000000
+Oh! You must be the one	О! Ти, мабуть, той, про кого
+High Priest Be- er, Zhed,	верховний жрець Бе- е, Зед
+told me about. It's very nice	мені розповідав. Дуже приємно
+to meet you. High Priestess	познайомитися. Верховна жриця
+Niren, at your service.	Нірен до твоїх послуг.
+I hear that you had the	Я чула, що ти мав
+privilege of speaking with	честь говорити з
+our pope, and that she had	нашою Папою і що вона
+a wonderful time. What did	чудово провела час. Що
+you think of her, hm?	ти про неї думаєш, га?
+She's different than what I expected...	Вона не така, як я очікував...
+Ah, I know what you mean...	А, розумію, про що ти...
+Usually, most outsiders tell	Зазвичай більшість чужинців кажуть
+me that they expect our pope	мені, що чекали, що наша Папа
+to be a wizened old man.	буде зморщеним стариганем.
+But that's not the case	Але тут,
+here in Arunafeltz.	в Arunafeltz, усе інакше.
+Usually, our pope is chosen	Зазвичай нашу Папу обирають
+by her resemblance to our	за схожістю з нашою
+goddess Freya. She must	богинею Фреєю. Вона мусить
+have silvery blond hair, snowy	мати срібно-біляве волосся, білосніжну
+skin, and divinely colored	шкіру й божественного кольору
+eyes. You saw, didn't you?	очі. Ти ж бачив, правда?
+I'm curious: what kinds	Мені цікаво: про що
+of things did you and the	ви з Папою
+pope talk about? As you know,	говорили? Як ти знаєш,
+we priests are forbidden from	нам, жерцям, заборонено
+leaving Arunafeltz, so...	покидати Arunafeltz, тож...
+^3355FFYou relate the details of	^3355FFТи переказуєш подробиці
+your talk with the pope, but	розмови з Папою, але
+you make sure not to mention	пильнуєш, щоб не згадати
+anything about the Holy Ground	нічого про Святу землю,
+as High Priest Zhed had asked.^000000	як просив верховний жрець Зед.^000000
+Ah, that's fairly	А, досить
+interesting, your land.	цікава в тебе земля.
+Tell me, how did you come	Скажи, як ти
+to know Bekento, er, I mean,	познайомився з Бекенто, е, тобто
+High Priest Zhed?	з верховним жерцем Зедом?
+(^666666Bekento?^000000)	(^666666Бекенто?^000000)
+Explain how You Met High Priest Zhed	Пояснити, як ви познайомилися з верховним жерцем Зедом
+That's all? Hm? That's	І все? Гм? Це
+pretty funny. ^333333*Sigh*^000000 I believe	досить смішно. ^333333*Зітхання*^000000 Гадаю,
+he trusts people too much...	він надто довіряє людям...
+But that's only my opinion.	Але це лише моя думка.
+If you don't mind...	Якщо ти не проти...
+I want to give you a bit of	Хочу дати тобі трохи
+advice. Don't get too close	поради. Не зближуйся надто
+to High Priest Zhed. If you	з верховним жерцем Зедом. Якщо
+do, you might end up getting	зблизишся, можеш
+yourself in trouble.	накликати на себе біду.
+^3355FFHigh Priestess Niren left	^3355FFВерховна жриця Нірен пішла,
+as soon as she said those words.	щойно промовила ці слова.
+What could she possibly mean?	Що вона могла мати на увазі?
+For now, you may as well	Поки що можна
+talk to High Priest Zhed.^000000	поговорити з верховним жерцем Зедом.^000000
+^3355FFYou find a small	^3355FFТи знаходиш на підлозі
+shining object laid	маленький блискучий
+on the floor.^000000	предмет.^000000
+Pick It Up	Підняти
+^3355FFYou decided to ignore	^3355FFТи вирішуєш не зважати
+the small shining object,	на маленький блискучий предмет,
+no matter how important it	хоч би яким важливим він міг
+may be to you in the future.^000000	стати для тебе в майбутньому.^000000
+^3355FFUpon picking up the	^3355FFПіднявши
+object, you are able to	предмет, ти бачиш,
+identify it as a small key.	що це маленький ключ.
+Perhaps you can use it to	Можливо, ним можна
+open some kind of lock.	відімкнути якийсь замок.
+^3355FFThis must be the	^3355FFЦе, мабуть,
+entrance to the Holy	вхід на Святу
+Ground. However, the	землю. Однак
+door in your way is locked.^000000.	двері на твоєму шляху замкнені.^000000.
+Use Small Key	Використати маленький ключ
+^3355FFYou insert the Small	^3355FFТи вставляєш маленький
+Key that you found in	ключ, знайдений у
+High Priest Zhed's room,	кімнаті верховного жерця Зеда,
+and find that it is able	і бачиш, що він
+to unlock this door.^000000	відмикає ці двері.^000000
+^3355FFThis large area looks	^3355FFЦя велика місцевість виглядає
+like it was artificially build	так, ніби її штучно збудували
+for some reason-- it doesn't	з якоюсь метою — не схоже,
+seem like an area naturally	що це місце природно
+infested by monsters.^000000	кишить монстрами.^000000
+^3355FFPerhaps if you explore	^3355FFМожливо, якщо дослідиш
+this place, you'll be able	це місце, зможеш
+to find something interesting.^000000	знайти щось цікаве.^000000
+^3355FFThere's something here	^3355FFТут щось є
+beneath the water. This	під водою. Можливо,
+may warrant a closer look.^000000	варто придивитися ближче.^000000
+^3355FFNo wonder this object	^3355FFНе дивно, що цей предмет
+in the water seems so	у воді здається таким
+familiar: it's a Ymir's	знайомим: це Ymir's
+Heart Piece! In fact, there's	Heart Piece! Насправді їх
+dozens of them just lying here.^000000	тут лежать десятки.^000000
+^3355FFWhy would so many of these	^3355FFНавіщо стільки цих
+powerful artifacts be here	могутніх артефактів тут,
+in the Holy Ground? Perhaps	на Святій землі? Можливо,
+this is the secret that the	це та таємниця, яку
+priests are trying to keep.^000000	жерці намагаються зберегти.^000000
+How dare you intrude	Як ти смієш вдиратися
+the Holy Ground! Identify	на Святу землю! Назвися!
+yourself! I'll have you tried!	Тебе судитимуть!
+O-oh! It's you, the	О-ох! Це ти,
+adventurer recommended	шукач пригод, якого рекомендував
+by Bekento. Hm. I apologize	Бекенто. Гм. Перепрошую,
+for snapping at you like	що так на тебе
+that. Didn't you know that	накинулася. Хіба ти не знав, що
+no one's allowed here?	сюди нікому не можна?
+Hmm. Well, you Rune-Midgarts	Гм. Що ж, ви, шукачі пригод із Rune-Midgarts,
+adventurers are famous for your	славетні своїми
+skills and abilities, but this	вміннями й здібностями, але цього
+was not expected. I mean, we	ніхто не очікував. Тобто ми
+made sure this place was	подбали, щоб це місце було
+absolutely secure.	цілком захищене.
+What's done is done...	Що зроблено, те зроблено...
+I warned Bekento that he	Я попереджала Бекенто, що він
+might cause trouble for you,	може накликати на тебе біду,
+but it seems that you've	але, схоже, це ти
+caused trouble for him.	накликав біду на нього.
+Understand this:	Зрозумій ось що:
+most intruders are	більшість порушників
+severely punished, but	суворо карають, але
+because of my friendship	через мою дружбу
+with Bekento, I'm letting	з Бекенто я
+you off easy. Remember that.	відпускаю тебе легко. Запам'ятай це.
+^3355FFNiren began to chant	^3355FFНірен почала тихо
+in a low voice, and your	наспівувати, і твої
+eyelids grow heavier as you	повіки важчають, а тебе
+grow drowsier and sleepier...^000000	все більше хилить на сон...^000000
+^3355FFYou feel a slight headache	^3355FFОтямившись, ти відчуваєш легкий
+after you recollect your senses.	головний біль.
+Somehow, you're been brought	Якимось чином тебе перенесли
+back to Rachel Town. How long	назад до міста Rachel. Як довго
+have you been unconscious?^000000	ти був непритомний?^000000
+^3355FFIt would be best to	^3355FFНайкраще
+ask High Priest Zhed	спитати верховного жерця Зеда,
+about what had happened.^000000	що сталося.^000000
+on your journeys...	у твоїх мандрах...
+Huh huh, a Rune-Midgardian.	Ху-ху, житель Rune-Midgard.
+I guess this is your first	Гадаю, це твій перший
+visit to my village, isn't it?	візит до мого села, так?
+Everyone from Rune-Midgard	Усі з Rune-Midgard,
+that I've met had the same	кого я зустрічав, мали той самий
+same expression on their	самий вираз на
+face as you do right now	обличчі, що й у тебе зараз,
+when they first came here.	коли вперше приходили сюди.
+Maybe it's because they cannot	Можливо, тому, що вони не можуть
+communicate with us due to	спілкуватися з нами через
+the language barrier, so	мовний бар'єр, тож
+they have no idea what's going	вони гадки не мають, що
+on. Yeah, I understand...	відбувається. Так, я розумію...
+Anyway, welcome to my village.	Хай там як, ласкаво просимо до мого села.
+My name is Karkatan, and I	Мене звуть Каркатан, і я
+am the chief of the Utan tribe.	вождь племені Утан.
+You must be wondering how	Тобі, мабуть, цікаво, як
+I can speak your language.	я можу говорити твоєю мовою.
+It was taught to me long ago	Мене навчив її давно
+by an adventurer from your	шукач пригод із твоєї
+land. It's been a long time,	землі. Минуло багато часу,
+and I do not know what has	і я не знаю, що
+become of him...	з ним сталося...
+Anyhow, I learned many things	Хай там як, я дізнався багато
+about Rune-Midgardian culture	про культуру й мову
+and language.	Rune-Midgard.
+Sometimes, I teach the Utan	Іноді я навчаю мови
+language, but I do not give	Утан, але не
+everyone that privilege.	кожному даю таку честь.
+If unscrupulous outsiders	Якщо безчесні чужинці
+learn the Utan language, they	вивчать мову Утан, вони
+may bring harm to my tribe.	можуть зашкодити моєму племені.
+Before you can learn the Utan	Перш ніж вивчати мову
+language, first try to learn	Утан, спершу спробуй пізнати
+Utan culture by exploring our	культуру Утан, досліджуючи наше
+village.	село.
+Although you are not able to	Хоча ти поки не можеш
+communicate with my people	спілкуватися з моїм народом,
+right now, try to understand	спробуй зрозуміти
+our way of life through your	наш спосіб життя через свої
+observations.	спостереження.
+Pay attention to the dress,	Звертай увагу на одяг,
+appearance and life style of the	вигляд і спосіб життя
+local people. When you think	місцевих. Коли подумаєш,
+you understand enough about Utan	що достатньо розумієш культуру
+culture, come back to me and show me what you have learned.	Утан, повертайся до мене й покажи, чого навчився.
+Oh, it's you again. So...	О, знову ти. Отже...
+Have you learned about Utan	Ти пізнав культуру
+culture? I want to hear your	Утан? Я хочу почути твою
+opinion, as well as your impression.	думку й твоє враження.
+There are still some villagers	Ще є деякі селяни,
+who are very naive about Rune-Midgardians.	дуже наївні щодо жителів Rune-Midgard.
+Usually, they fear encounters	Зазвичай вони бояться зустрічей
+with your people and will	з вашим народом і
+hide themselves.	ховаються.
+May I help you with anything?	Чим можу допомогти?
+I assume you did not have much of	Гадаю, у тебе не було
+a problem looking around the	особливих проблем, коли ти оглядав
+village, but it seems you have something to ask of me.	село, але, схоже, ти хочеш щось у мене попросити.
+I want to learn Utan language.	Я хочу вивчити мову Утан.
+Umbabah Umbabah?	Umbabah Umbabah?
+Hmmm...That's an awesome mask	Гм-м... Яка чудова маска
+you're wearing. We Utans like	на тобі. Ми, Утан, любимо
+wearing masks to keep from	носити маски, щоб не
+showing our facial expressions.	показувати виразу обличчя.
+That's why we wear masks all the	Тому ми носимо маски весь
+time. We believe that interaction	час. Ми віримо, що спілкування
+and treatment of other people	й ставлення до інших людей
+should not depend on how we look.	не мають залежати від того, як ми виглядаємо.
+Alright. I am sure you are	Гаразд. Я певен, що ти
+qualified to learn the Utan	гідний вивчати мову
+language. I will teach you how	Утан. Відтепер я навчатиму тебе
+speak and to read in Utan from	говорити й читати мовою Утан
+now on.	віднині.
+However, I need you to get some	Однак мені треба, щоб ти приготував
+items ready so that we may proceed	деякі предмети, щоб ми могли продовжити
+with the lessons. First, we need	уроки. Спершу нам потрібні
+two different kinds of paper.	два різні види паперу.
+^3377FF10 Oil Paper^000000 and 	^3377FF10 Oil Paper^000000 і 
+^3377FF5 Slick Paper^000000.	^3377FF5 Slick Paper^000000.
+We'll also need something to	Також нам знадобиться чим
+write with. Let's use	писати. Скористаймося
+^3377FF1 Squid Ink^000000 and	^3377FF1 Squid Ink^000000 і
+Please bring me those, and I will	Будь ласка, принеси мені це, і я
+teach you when you're ready.	навчатиму тебе, коли будеш готовий.
+You don't seem to understand	Здається, ти ще не розумієш
+our culture yet. You cannot	нашої культури. Не можна
+learn another language if you	вивчити іншу мову, якщо
+do not understand the culture.	не розумієш культури.
+When you have that expression on	Коли в тебе такий вираз
+your face, Utans will be	обличчя, Утан
+intimidated... Since we do	лякаються... Оскільки ми
+not show our faces to others,	не показуємо обличчя іншим,
+we are actually very	ми насправді дуже
