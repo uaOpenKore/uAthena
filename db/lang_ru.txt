@@ -77457,3 +77457,603 @@ Not enough %s.	Не хватает %s.
 ^FF0000Exchange 10 random items with 10 %ss.^000000	^FF0000Обменять 10 случайных предметов на 10 %s.^000000
 ^FF0000The items exchanged above cannot be withdrawn, nor can it be exchanged to %s.^000000	^FF0000Обменянные выше предметы нельзя вернуть или обменять на %s.^000000
 You do not have enough %s.	Тебе не хватает %s.
+%s was opened 10 times!	%s открыт 10 раз!
+my ^FF0000%s Reset^000000 service?	мою услугу ^FF0000сброса %s^000000?
+with the %s Reset service.	услугой сброса %s.
+If you're here for my %s	Если ты пришёл за моим %s
+reset your %ss until the	сбросить свои %s, пока
+%s Reset service I provide.	услуга сброса %s, которую я предоставляю.
+my %s Redistribution	моё перераспределение %s
+for the %s Reset service	за услугу сброса %s
+offer %s Resets to the	предлагаю сброс %s для
+You don't have any %s...	У тебя нет %s...
+Remaining access: %s	Осталось доступов: %s
+Let me check %s's current arena points.	Проверю текущие очки арены %s.
+%s has total ^3131FF%s^000000 points.	У %s всего ^3131FF%s^000000 очков.
+Currently the top player of the arena lvl 50 stage is ^3131FF %s^000000, the top record is ^3131FF%s^000000 minutes ^3131FF%s^000000 seconds.	Сейчас лучший игрок этапа арены 50 уровня — ^3131FF %s^000000, лучший рекорд — ^3131FF%s^000000 мин ^3131FF%s^000000 с.
+Currenly the top player of the arena lvl 60 stage is ^3131FF%s^000000, the top record is ^3131FF%s^000000 minutes ^3131FF%s^000000 seconds.	Сейчас лучший игрок этапа арены 60 уровня — ^3131FF%s^000000, лучший рекорд — ^3131FF%s^000000 мин ^3131FF%s^000000 с.
+Currenly the top player of the arena lvl 70 stage is ^3131FF%s^000000, the top record is ^3131FF%s^000000 minutes ^3131FF%s^000000 seconds.	Сейчас лучший игрок этапа арены 70 уровня — ^3131FF%s^000000, лучший рекорд — ^3131FF%s^000000 мин ^3131FF%s^000000 с.
+Currenly the top player of the arena lvl 80 stage is ^3131FF%s^000000, the top record is ^3131FF%s^000000 minutes ^3131FF%s^000000 seconds.	Сейчас лучший игрок этапа арены 80 уровня — ^3131FF%s^000000, лучший рекорд — ^3131FF%s^000000 мин ^3131FF%s^000000 с.
+Currenly the top party is ^3131FF%s^000000, the top record is ^3131FF%s^000000 minutes ^3131FF%s^000000 seconds.	Сейчас лучшая группа — ^3131FF%s^000000, лучший рекорд — ^3131FF%s^000000 мин ^3131FF%s^000000 с.
+You have chosen to restart lvl %s arena stage.	Ты решил перезапустить этап арены %s уровня.
+Current lvl 50 ranker's play time has been rearranged to ^FF0000%s^000000 minutes and ^FF0000%s^000000 seconds.	Время игры текущего лидера 50 уровня изменено на ^FF0000%s^000000 мин и ^FF0000%s^000000 с.
+Current lvl 60 ranker's play time has been rearranged to ^FF0000%s^000000 minutes and ^FF0000%s^000000 seconds.	Время игры текущего лидера 60 уровня изменено на ^FF0000%s^000000 мин и ^FF0000%s^000000 с.
+Current lvl 70 ranker's play time has been rearranged to ^FF0000%s^000000 minutes and ^FF0000%s^000000 seconds.	Время игры текущего лидера 70 уровня изменено на ^FF0000%s^000000 мин и ^FF0000%s^000000 с.
+Current lvl 80 ranker's play time has been rearranged to ^FF0000%s^000000 minutes and ^FF0000%s^000000 seconds.	Время игры текущего лидера 80 уровня изменено на ^FF0000%s^000000 мин и ^FF0000%s^000000 с.
+Current party ranker's play time has been rearranged to ^FF0000%s^000000 minutes and ^FF0000%s^000000 seconds.	Время игры текущей группы-лидера изменено на ^FF0000%s^000000 мин и ^FF0000%s^000000 с.
+Would you like to take a picture with a %s?	Хочешь сфотографироваться с %s?
+Currently there are %s people in lvl 50s map.	Сейчас на карте 50-х уровней %s человек.
+Currently there are %s people in lvl 60s map.	Сейчас на карте 60-х уровней %s человек.
+Currently there are %s people in lvl 70s map.	Сейчас на карте 70-х уровней %s человек.
+Currently there are %s people in lvl 80s map.	Сейчас на карте 80-х уровней %s человек.
+Currently there are %s people in party map.	Сейчас на групповой карте %s человек.
+Currently there are %s people in the waiting room.	Сейчас в комнате ожидания %s человек.
+Would you like to exchange your arena points with %s?	Хочешь обменять свои очки арены на %s?
+You can exchange ^3131FF%s arena points with %s %s^000000.	Можно обменять ^3131FF%s очков арены на %s %s^000000.
+^FF00000%s^000000 more times if we continue	^FF00000%s^000000 раз больше, если продолжим
+%s Mercenary Guild.	%s Гильдия наёмников.
+%s Mercenary?	Наёмник %s?
+So you want to hire a %s	Значит, ты хочешь нанять %s
+Grade %s Mercenary?	Наёмник %s разряда?
+Base Level %s or higher, and	Базовый уровень %s или выше, и
+must pay the %s,000 zeny fee.	должен заплатить %s,000 zeny.
+with the %s Mercenary	с наёмником %s
+%s or more Loyalty with us.	%s или больше лояльности у нас.
+once you reach Base Level %s.	как только достигнешь базового уровня %s.
+The hiring fee is %s,000 zeny.	Плата за наём — %s,000 zeny.
+each cost %s zeny.	каждый стоит %s zeny.
+Here's your %s.	Вот твой %s.
+Your name is...^3131FF%s^000000, isn't it?	Тебя зовут...^3131FF%s^000000, да?
+^3131FF%s^000000, total time you spent to pass the battle..	^3131FF%s^000000, общее время, которое ты потратил на прохождение боя..
+is %sminutes %sseconds.	— %s мин %s с.
+The fastest player among people who cleared lvl 50s arena time force battle is ^3131FF%s^000000.	Самый быстрый игрок среди тех, кто прошёл бой на время арены 50-х уровней, — ^3131FF%s^000000.
+^3131FF%s^000000's running time was ^3131FF%s^000000minutes ^3131FF%s^000000seconds.	Время ^3131FF%s^000000 — ^3131FF%s^000000 мин ^3131FF%s^000000 с.
+You have been recorded as the fastest player among people who cleared ^FF0000Arena Time Force Battle lvl 50s^000000, ^3131FF%s^000000.	Ты записан как самый быстрый игрок среди тех, кто прошёл ^FF0000Бой на время арены 50-х уровней^000000, ^3131FF%s^000000.
+The fastest player among people who cleared lvl 60s arena time force battle is ^3131FF%s^000000.	Самый быстрый игрок среди тех, кто прошёл бой на время арены 60-х уровней, — ^3131FF%s^000000.
+You have been recorded as the fastest player among people who cleared ^FF0000Arena Time Force Battle lvl 60s^000000, ^3131FF%s^000000.	Ты записан как самый быстрый игрок среди тех, кто прошёл ^FF0000Бой на время арены 60-х уровней^000000, ^3131FF%s^000000.
+The fastest player among people who cleared lvl 70s arena time force battle is ^3131FF%s^000000.	Самый быстрый игрок среди тех, кто прошёл бой на время арены 70-х уровней, — ^3131FF%s^000000.
+You have been recorded as the fastest player among people who cleared ^FF0000Arena Time Force Battle lvl 70s^000000, ^3131FF%s^000000.	Ты записан как самый быстрый игрок среди тех, кто прошёл ^FF0000Бой на время арены 70-х уровней^000000, ^3131FF%s^000000.
+The fastest player among people who cleared lvl 80s arena time force battle is ^3131FF%s^000000.	Самый быстрый игрок среди тех, кто прошёл бой на время арены 80-х уровней, — ^3131FF%s^000000.
+You have been recorded as the fastest player among people who cleared ^FF0000Arena Time Force Battle lvl 80s^000000, ^3131FF%s^000000.	Ты записан как самый быстрый игрок среди тех, кто прошёл ^FF0000Бой на время арены 80-х уровней^000000, ^3131FF%s^000000.
+The fastest party among people who cleared party arena time force battle is ^3131FF%s^000000.	Самая быстрая группа среди тех, кто прошёл групповой бой на время арены, — ^3131FF%s^000000.
+You have entered ^3131FF%s^000000. Is it correct?	Ты ввёл ^3131FF%s^000000. Правильно?
+%s Arena Points	%s очков арены
+and %s Turbo Track Points.	и %s очков Turbo Track.
+into 5 Arena Points %s times.	в 5 очков арены %s раз.
+A total of %s Turbo Track Points were converted into	Всего %s очков Turbo Track преобразовано в
+%s Arena Points.	%s очков арены.
+^4682B4%s^000000 Arena Points	^4682B4%s^000000 очков арены
+and ^00688B%s^000000 Turbo Track Points.	и ^00688B%s^000000 очков Turbo Track.
+you've converted %s Track	ты преобразовал %s очков
+Points into %s Arena Point.	Track в %s очков арены.
+HP and SP for you, %s.	HP и SP для тебя, %s.
+^3131FF%s^000000, right?	^3131FF%s^000000, да?
+in %s min and %s seconds!	за %s мин и %s с!
+Currently, ^3131FF%s^000000	Сейчас ^3131FF%s^000000
+of ^3131FF%s^000000 minutes, ^3131FF%s^000000 seconds, of the Acolyte Class Time Force Battle.	с ^3131FF%s^000000 мин ^3131FF%s^000000 с в Бою на время класса Аколитов.
+record. ^3131FF%s^000000, your	рекорд. ^3131FF%s^000000, твой
+with a time of ^3131FF%s^000000 minutes	со временем ^3131FF%s^000000 мин
+and ^3131FF%s^000000 seconds. Thank you	и ^3131FF%s^000000 с. Спасибо
+with a time of ^3131FF%s minutes	со временем ^3131FF%s мин
+and ^3131FF%s seconds. Thank you	и ^3131FF%s с. Спасибо
+Sorry, but you base level has to be between LV %s and LV %s.	Извини, но твой базовый уровень должен быть от %s до %s.
+%s Here, your documents are processed.	%s Вот, твои документы оформлены.
+%s Well, you should get going to Eclage.	%s Что ж, тебе стоит отправляться в Eclage.
+Let's go!%s!	Пошли!%s!
+Um... %s I ask because you look so dependable.	Э... %s Я спрашиваю, потому что ты выглядишь таким надёжным.
+%s would you mind ^0000cdvisiting my big brother in my place^000000 to find out what's going on and let me know?	%s, не мог бы ты ^0000cdнавестить моего старшего брата вместо меня^000000, узнать, что происходит, и рассказать мне?
+%s - Hello, what brings you here?	%s - Привет, что привело тебя сюда?
+Um... %s It looks like what you have in your coat is my letter...?	Э... %s Похоже, в твоём плаще моё письмо...?
+Sure, I'll write you another one %s. Compared to the trouble you have to go through, this is not a problem at all.	Конечно, я напишу тебе ещё одно, %s. По сравнению с тем, через что тебе приходится проходить, это совсем не проблема.
+Oh, %s Have you met my brother yet? How is he doing?	О, %s Ты уже встретил моего брата? Как он?
+Yes. I know. That's why %s I asked you to help.	Да. Я знаю. Поэтому, %s, я и попросил тебя помочь.
+%s You have much experience and have the necessary skills.	%s У тебя большой опыт и нужные навыки.
+%s Are you going to help me?	%s Ты мне поможешь?
+All of the ^0000CDingredients^000000 in this research report are very difficult for me to gather myself. %s I would like to ask for your help.	Все ^0000CDингредиенты^000000 из этого исследовательского отчёта мне очень трудно собрать самому. %s Я хотел бы попросить тебя о помощи.
+All I can trust is you %s. Thank you.	Доверять я могу только тебе, %s. Спасибо.
+Um... Where did you say the items were %s?	Э... Где, ты говорил, были эти предметы, %s?
+I wish you best of luck in the coming future %s.	Желаю тебе удачи в будущем, %s.
+%s ^006400Concentration Potion^000000	%s ^006400Concentration Potion^000000
+Featuring%s!	В главной роли%s!
+You are here.%sI don't know what you did but Mr. Clever is quiet now.	Ты здесь.%sНе знаю, что ты сделал, но господин Клевер теперь молчит.
+No, no! What are you saying...%sYour prison visits are welcome at any time. I'll do it for you especially if it's for Mr. Clever!	Нет, нет! Что ты говоришь...%sТвои посещения тюрьмы всегда желанны. Я сделаю это для тебя, особенно если это ради господина Клевера!
+%sAre you already leaving? Ah... That's no good~ It just got quiet!!	%sТы уже уходишь? А... Это плохо~ Только стало тихо!!
+What! What are you talking about? %s Is the time for a visitation a problem for you? Here.. I will extend it for 3 hours!	Что! О чём ты? %s Время посещения для тебя проблема? Вот.. Я продлю его на 3 часа!
+It's not a song. %swhen you are not here, Mr. Clever keeps chanting some kind of spell and tortures me!	Это не песня. %sкогда тебя здесь нет, господин Клевер всё бормочет какое-то заклинание и мучает меня!
+Thank you so much. %s if it weren't for you, I wouldn't have been able to achieve my long-cherished wish.	Огромное спасибо. %s если бы не ты, я не смог бы осуществить свою давнюю мечту.
+%s referred me (%s) to you.	%s направил меня (%s) к тебе.
+You're back. %s While you were gone, I added various functionalities onto the spare rift reactor.	Ты вернулся. %s Пока тебя не было, я добавил разные функции к запасному реактору разлома.
+Well, there's really nothing else to improve. I'll let you, %s, especially to use this whenever you want.	Что ж, улучшать больше нечего. Позволю тебе, %s, особенно, пользоваться им когда угодно.
+^000099%s^000000? ... That means...	^000099%s^000000? ... Это значит...
+Hmm? You want to visit ^000099%s^000000? I don't see that visitation on the list. Are you sure you made a formal request?	Хм? Ты хочешь посетить ^000099%s^000000? Я не вижу такого посещения в списке. Ты точно подавал официальный запрос?
+Is this real. This isn't a dream, is it... %s.	Неужели это правда. Это ведь не сон... %s.
+Hey, are you there? I can't hear my own voice. Hey!! %s Can you hear me?	Эй, ты там? Я не слышу собственного голоса. Эй!! %s Ты меня слышишь?
+Present%sDog	Подарок%sПёс
+Come to think of it,%s, you disappeared after leaving me in front of home tree!	Если подумать,%s, ты исчез, оставив меня перед родным деревом!
+Current Status of Mushroom is -%sand	Текущее состояние Гриба -%sи
+Nine status is -%s	Состояние Девятки -%s
+Mushroom status is -%s	Состояние Гриба -%s
+[Wall Note %s]	[Записка на стене %s]
+%s is you doing whatever Shenime tells you to do and finding out the truth...?	%s — это ты делаешь всё, что говорит Шениме, и ищешь правду...?
+We have to take care of the Orb and Shenime, but the biggest problem right now is %s taking care -.	Нам нужно позаботиться о Сфере и Шениме, но самая большая проблема сейчас — %s заботится -.
+Then we return to the problem of %s- ....	Тогда возвращаемся к проблеме %s- ....
+Let Kar proceed with the official works and %s let - be in charge of finding Shenime.	Пусть Кар занимается официальными делами, а %s пусть - отвечает за поиски Шениме.
+- ,%swho recently became famous.	- ,%sкоторый недавно прославился.
+Where should the %s book be placed?	Куда следует поставить %s книгу?
+Book 1 was placed at the %s spot.	Книга 1 поставлена на место %s.
+%s! I have nothing more to say to this guy.	%s! Мне больше нечего сказать этому типу.
+%s you are~	%s ты~
+Total %s accounts, right?	Всего %s счетов, да?
+The number of cans you need is %s pieces.	Нужное количество банок — %s шт.
+%s accounts were invested in.	Вложено в %s счетов.
+%s's accounts increase to 20,000.	Счета %s растут до 20,000.
+Now, %s, you can't invest further	Теперь, %s, ты не можешь вкладывать больше
+%s accounts have been invested in.	Вложено в %s счетов.
+Number of accounts: %s	Количество счетов: %s
+%s, welcome~	%s, добро пожаловать~
+%s~ I felt something upon your arrival.	%s~ Я кое-что почувствовал, когда ты пришёл.
+Wow, thank you, %s~!	Ого, спасибо, %s~!
+%s~ with your help	%s~ с твоей помощью
+Dear %s ~	Дорогой %s ~
+Ah, ah! Thanks to you, %s!	А, а! Благодаря тебе, %s!
+It could've really been a disaster, if you, %s, didn't help us.	Это правда могло стать катастрофой, если бы ты, %s, нам не помог.
+- to be so %s. -	- быть таким %s. -
+- Poured water on the %s skin. -	- Полита водой %s кожа. -
+- the %s skin -	- %s кожа -
+- The %s skin turned -	- %s кожа стала -
+Then to %s~	Тогда к %s~
+^4d4dff %s ^000000 .	^4d4dff %s ^000000 .
+The order will be %s^000000.	Порядок будет такой: %s^000000.
+Delicate %s lights surround the %s.	Нежные %s огоньки окружают %s.
+^4d4dffYou have passed the %s! Run to the next destination!^000000	^4d4dffТы прошёл %s! Беги к следующему пункту!^000000
+Which color button do you want to press %s?	Кнопку какого цвета хочешь нажать, %s?
+My name is %s, Mr. Cat.	Меня зовут %s, господин Кот.
+Oh, ^0000FF%s^000000.	О, ^0000FF%s^000000.
+I like you, %s %s. Will you help us get out of this 10 game losing streak? Ehehe~	Ты мне нравишься, %s %s. Поможешь нам выйти из этой серии из 10 поражений? Э-хе-хе~
+Wow. I respect you, %s.	Ого. Уважаю тебя, %s.
+%s, will you help me out?	%s, поможешь мне?
+I appreciate your help, %s. heh~	Спасибо за помощь, %s. хе~
+Heh~ I would much appreciate your help, %s~.	Хе~ Я был бы очень благодарен за твою помощь, %s~.
+%s! Heh~	%s! Хе~
+Well, I kind of was eavesdropping when %s and Manager Cat were talking together. Heh~	Ну, я немного подслушивал, когда %s и Менеджер Кот разговаривали. Хе~
+Hey, %s. What did you say? Heh~	Эй, %s. Что ты сказал? Хе~
+I have a favor to ask you, %s...	У меня к тебе просьба, %s...
+Heh~ I feel strongly that you, %s, can be trusted for this. Heh~	Хе~ Я твёрдо чувствую, что тебе, %s, можно это доверить. Хе~
+I didn't expect a refusal from a person like you, %s.	Не ожидал отказа от такого человека, как ты, %s.
+We will always welcome you, %s, as a guest member of the Cat Gamers.	Мы всегда рады тебе, %s, как гостевому члену Cat Gamers.
+Heh~ Ok, %s. I will see you in an hour. Heh~	Хе~ Ладно, %s. Увидимся через час. Хе~
+Aren't you %s?	Разве ты не %s?
+But, let me tell you once again, %s.	Но позволь сказать тебе ещё раз, %s.
+%s will become our honorable member!!	%s станет нашим почётным членом!!
+Heh~ Hello, %s. How is it going practicing with the players?	Хе~ Привет, %s. Как тренировки с игроками?
+Heh~ Wow, %s! I'm so touched by your care for the players.	Хе~ Ого, %s! Меня так трогает твоя забота об игроках.
+Heh~ For 13 years of my life, I've never seen anyone like you, %s. Heh~	Хе~ За 13 лет своей жизни я никогда не видел такого, как ты, %s. Хе~
+Heh~ %s, which player's condition are you interested in?	Хе~ %s, состояние какого игрока тебя интересует?
+Heh~ Please keep up the good work, %s. Heh~	Хе~ Так держать, %s. Хе~
+Heh~ Hello there~ %s. You have such good manners~ Heh~	Хе~ Привет~ %s. У тебя такие хорошие манеры~ Хе~
+Heh~ There should be more people like you, %s. Heh~	Хе~ Должно быть больше таких людей, как ты, %s. Хе~
+Heh~ Please practice with our players more often~ Heh~ So they can learn some manners from you, %s. Heh~	Хе~ Пожалуйста, чаще тренируйся с нашими игроками~ Хе~ Чтобы они научились у тебя манерам, %s. Хе~
+Heh~ What happened to your face, %s? Guess you lost from the practice, right? Heh~	Хе~ Что с твоим лицом, %s? Наверное, проиграл на тренировке, да? Хе~
+Heh~ It's not like I didn't feed them right... Heh~ I hope it was not too much for you, %s.	Хе~ Не то чтобы я их плохо кормил... Хе~ Надеюсь, это было не слишком для тебя, %s.
+Heh?! There's no favor note for you, %s. Heh~ What do you want to report? Heh~	Хе?! Для тебя нет записки с просьбой, %s. Хе~ О чём хочешь доложить? Хе~
+Heh~ Thanks for coming by, %s. Heh~ Keep up the good work. Heh~	Хе~ Спасибо, что зашёл, %s. Хе~ Так держать. Хе~
+Meow~ Aren't you %s? I heard Cat Gamers Director ordered a special certificate, meow~	Мяу~ Разве ты не %s? Я слышал, Директор Cat Gamers заказал особый сертификат, мяу~
+What is this? What do you mean by '%s'...?	Что это? Что ты имеешь в виду под '%s'...?
+What is this? What do you mean by '%s'? Meow...	Что это? Что ты имеешь в виду под '%s'? Мяу...
+Hey, ^0000FF%s^000000. You haven't done what we asked you for. A promise is a promise, you know.	Эй, ^0000FF%s^000000. Ты не сделал того, что мы просили. Обещание есть обещание, знаешь.
+Oh, ^0000FF%s^000000? Want to play the Rock Paper Scissors game?	О, ^0000FF%s^000000? Сыграем в «Камень, ножницы, бумага»?
+%s match ~~	Матч %s ~~
+[Ser & %s]	[Сер и %s]
+[Ser] %s	[Сер] %s
+You were %s, I was %s~	Ты показал %s, я показал %s~
+I won %s times, and you, %s, won %s times, right?	Я выиграл %s раз, а ты, %s, выиграл %s раз, да?
+%s has won the game.	%s выиграл игру.
+%s has lost. Ha... Ha...	%s проиграл. Ха... Ха...
+Oh, ^0000FF%s^000000 meow? Want to play the Rock Paper Scissors game meow?	О, ^0000FF%s^000000, мяу? Сыграем в «Камень, ножницы, бумага», мяу?
+%s match ~~ meow.	Матч %s ~~ мяу.
+I won %s times meow, and you, %s, won %s times, right meow?	Я выиграл %s раз, мяу, а ты, %s, выиграл %s раз, да, мяу?
+Oh great member you, ^0000FF%s^000000~ Let's play ChamChamCham yo~	О, замечательный член, ^0000FF%s^000000~ Сыграем в ЧамЧамЧам, йо~
+^0000FF%s^000000 with ^DE2B21%s^000000 winning streak yo~	^0000FF%s^000000 с серией побед ^DE2B21%s^000000, йо~
+I expect that you, %s, can beat ^0000FF%s^000000 sometime yo~	Надеюсь, ты, %s, когда-нибудь победишь ^0000FF%s^000000, йо~
+[Kuka & %s]	[Кука и %s]
+%s has won %s times yo~ Next game starts yo~	%s выиграл %s раз, йо~ Следующая игра начинается, йо~
+After the practice, %s has won %s in a row yo~	После тренировки %s выиграл %s подряд, йо~
+Congrats yo~ You won ^DE2B21%s^000000 in a row yo~	Поздравляю, йо~ Ты выиграл ^DE2B21%s^000000 подряд, йо~
+You won ^DE2B21%s^000000 more than the recent ^DE2B21%s^000000 record yo~ Congrats yo~	Ты выиграл на ^DE2B21%s^000000 больше недавнего рекорда ^DE2B21%s^000000, йо~ Поздравляю, йо~
+And you have won ^DE2B21%s^000000 more than ^0000FF%s^000000's ^DE2B21%s^000000 winning streak yo~ New record yo~ Congrats yo~	И ты выиграл на ^DE2B21%s^000000 больше серии побед ^0000FF%s^000000 в ^DE2B21%s^000000, йо~ Новый рекорд, йо~ Поздравляю, йо~
+Congrats yo~ For winning %s times I'll give you %s cans yo~ Well done yo~ Come back tomorrow yo~	Поздравляю, йо~ За %s побед я дам тебе %s банок, йо~ Молодец, йо~ Приходи завтра, йо~
+%s didn't win at all yo~ You must work it out yo~	%s совсем не выиграл, йо~ Тебе нужно потренироваться, йо~
+Regular snacks for our players have been reduced yo~ %s should go get 30 Rat Tails, and report to our Cat Gamers Director yo~	Обычные перекусы для наших игроков урезали, йо~ %s должен принести 30 Rat Tail и доложить нашему Директору Cat Gamers, йо~
+KungKung (^FF0000%s^000000/100)	КунгКунг (^FF0000%s^000000/100)
+[KungKung & %s]	[КунгКунг и %s]
+Tip: ^F86A08%s^000000	Совет: ^F86A08%s^000000
+Game ^C1653E%s^000000 results...	Результаты игры ^C1653E%s^000000...
+~ Flag Game challenger %s ~	~ Участник игры с флажками %s ~
+^FF0000%s^000000 for game ^C1653E%s^000000.	^FF0000%s^000000 в игре ^C1653E%s^000000.
+%s Flag Point remaining.	Осталось %s очков флажка.
+^FF0000%s^000000 the flag for game ^C1653E%s^000000.	^FF0000%s^000000 флажок в игре ^C1653E%s^000000.
+%s Flag Point remaining for %s.	Осталось %s очков флажка для %s.
+Congrats %s. You have succeed on not waving your flag.	Поздравляю, %s. Тебе удалось не махнуть флажком.
+Game %s has ended properly. Point penalty will be given after %s more.	Игра %s завершена как следует. Штраф очков будет после ещё %s.
+After %s games, %s has %s Flag Point left.	После %s игр у %s осталось %s очков флажка.
+Congratulations. You have won the Flag-Waving Game. %s Canned Foods will be given as the present.	Поздравляю. Ты выиграл игру с маханием флажками. В подарок получишь %s консервов.
+Recently, there have been a few that gained recognition for their bravery among the villagers.%s, %s, %s... Isn't that amazing?	Недавно несколько человек заслужили признание жителей деревни за храбрость.%s, %s, %s... Разве не удивительно?
+Yesterday, I saw someone who was carried off to the hospital after rolling down the stairs at the park. That person went by the name of %s. I wonder if that person is alright.	Вчера я видел, как кого-то отвезли в больницу после того, как он скатился по лестнице в парке. Этого человека звали %s. Интересно, всё ли с ним в порядке.
+The one who contributed the most in the Jejeling hunt was %s.	Больше всех в охоте на Jejeling сделал %s.
+Recently among visitors, one became a close friend to me. Do you know %s? Oh, of course you are a good friend as well.	Недавно среди посетителей один стал мне близким другом. Знаешь %s? О, конечно, ты тоже хороший друг.
+There was a traveler who is as brave as you. The traveler went by the name of %s. Do you know that person?	Был путешественник, такой же храбрый, как ты. Его звали %s. Знаешь этого человека?
+There is a traveler recently that has been gaining popularity in the village. The traveler's name was %s. Outsiders seem to be very vigorous.	В последнее время в деревне набирает популярность один путешественник. Его звали %s. Чужаки, кажется, очень энергичные.
+I have never in my life living as a Mumbaki seen a soul as pure and as strong as that of %s's. Yes, even stronger and purer than yours.	За всю свою жизнь Мумбаки я не видел души такой чистой и сильной, как у %s. Да, даже сильнее и чище твоей.
+I witnessed a traveler who flipped backward after stepping on a fruit peel. %s. He cried out 'Ouch! Somebody please help~'. We all had a good laugh.	Я видел путешественника, который опрокинулся назад, наступив на кожуру фрукта. %s. Он закричал: «Ой! Кто-нибудь, помогите~». Мы все хорошо посмеялись.
+I don't know if you are aware of this, but %s even aided Baryo. I feel good to know that there is a one more good soul around.	Не знаю, в курсе ли ты, но %s даже помогал Baryo. Мне приятно знать, что рядом есть ещё одна добрая душа.
+Do you know Capre? I hear %s travelers are helping out Capre... Anyhow...	Ты знаешь Капре? Я слышал, путешественники %s помогают Капре... Как бы то ни было...
+There are plenty of Spiritual Protection these days. %s was keen at giving out Spiritual Protections. Is it a tradition where you come from?	В последнее время много Духовной защиты. %s охотно раздавал Духовную защиту. Это традиция там, откуда ты?
+I hear that, between merchants, %s? The name seems to pop up a lot. He seems to be talented in the business.	Слышал, среди торговцев — %s? Это имя часто всплывает. Кажется, он талантлив в торговле.
+Once, I saw a traveler who slipped on a piece of fruit. 'Someone help %s~' he shouted, which gave me a good laugh.	Однажды я видел путешественника, который поскользнулся на фрукте. «Кто-нибудь, помогите %s~» — закричал он, и я хорошо посмеялся.
+I hear that %s is famous in Baryo. Why don't you try for some fame?	Слышал, что %s известен в Baryo. Почему бы и тебе не попробовать прославиться?
+Ha ha, I had a dream last night, you see, and there was %s in the dream. Ha ha... Strange indeed...	Ха-ха, знаешь, мне ночью приснился сон, и в нём был %s. Ха-ха... Правда странно...
+Sometimes, my wife makes these sounds in her sleep. %s... %s... she says. Who is it? Do you know?! Is she possessed by a ghost?	Иногда моя жена издаёт во сне такие звуки. %s... %s... — говорит она. Кто это? Ты знаешь?! Неужели в неё вселился призрак?
+It's all thanks to %s for changing the atmosphere of the house. It seems like we were saved by the Holy Artifact and Spiritual Protection.	Это всё благодаря %s, что атмосфера в доме изменилась. Кажется, нас спасли Святой артефакт и Духовная защита.
+Without the slightest doubt, the most famous person in town is %s. Even famous in Baryo they say.	Без малейшего сомнения, самый известный человек в городе — %s. Говорят, даже в Baryo известен.
+Merchant Woeon says 'Our %s sir/ma'am' 'we %s sir/ma'am' during drinking. I wonder what happened between the two of them?	Торговец Воеон, выпивая, говорит «Наш %s господин/госпожа», «мы %s господин/госпожа». Интересно, что между ними произошло?
+You know. %s. You are my hero for becoming stronger. I look up to you!	Знаешь. %s. Ты мой герой, потому что стал сильнее. Я тебя уважаю!
+I've seen you, %s beating those Jejelings outside the town. The energy... I... I was so impressed!	Я видел, как ты, %s, бил тех Jejeling за городом. Та энергия... Я... я был так впечатлён!
+You, %s, lit up my soul. It sparkles, you know. No? You don't?	Ты, %s, зажёг мою душу. Она сияет, знаешь. Нет? Не знаешь?
+As far as I can see, recently, %s is the most diligent person around. He's like a god of hard work.	Насколько я вижу, в последнее время %s — самый старательный человек вокруг. Он как бог трудолюбия.
+%smade a huge discovery. A dragon, they say.	%sсделал огромное открытие. Дракона, говорят.
+What is this! You said you wanted to upgrade %s but why are you giving me this? You should be wearing %s.	Что это! Ты говорил, что хочешь улучшить %s, так зачем даёшь мне это? Ты должен быть одет в %s.
+Awesome! Then let's start refining %s.	Отлично! Тогда начнём затачивать %s.
+I am %s. You are Totoy, right? People say you've found a treasure. Is it true?	Я %s. Ты Тотой, да? Говорят, ты нашёл сокровище. Это правда?
+Oh by the way, when [%s], you were gone, I tried the door.	О, кстати, когда [%s], тебя не было, я попробовал дверь.
+Time Value: (%s/344)	Значение времени: (%s/344)
+Lesser Agimat Value: (%s/1,000)	Значение Lesser Agimat: (%s/1,000)
+Cross Value: (%s/1,000)	Значение креста: (%s/1,000)
+Dyestuffs Value: (%s/300)	Значение красителей: (%s/300)
+Recent Tattoo Creator: %s	Последний автор татуировки: %s
+Villagers say that an adventurer named %s got a tattoo at the festival.	Жители говорят, что искатель приключений по имени %s сделал татуировку на празднике.
+An adventurer named %s is famous in the village.	Искатель приключений по имени %s известен в деревне.
+Lesser Agimat %s, Silver Cross %s, Dyestuff %s so far.	Lesser Agimat %s, Silver Cross %s, краситель %s на данный момент.
+Thanks! %s %s!!	Спасибо! %s %s!!
+Wow! %s You've brought %s!	Ого! %s Ты принёс %s!
+Eh... oh? I already have all the %s I need. %s! But thank you for helping.	Э... о? У меня уже есть все нужные %s. %s! Но спасибо за помощь.
+Sigh~ %s! Where is the %s?	Ох~ %s! Где %s?
+Sigh~ You don't have any %s.	Ох~ У тебя нет %s.
+%s! How many %s can you give me from the %s you have?	%s! Сколько %s ты можешь дать мне из имеющихся %s?
+Sigh... I'm short of %s.	Ох... Мне не хватает %s.
+He he... Thanks. %s!	Хе-хе... Спасибо. %s!
+Whoa! We've collected all the %s we need. Happy~!	Ого! Мы собрали все нужные %s. Какое счастье~!
+I only need %s more %s.	Мне нужно ещё всего %s %s.
+Need 10 Ancient Grudges, 1 Piece of %s's Spirit, and 1 %s Doll to create a ^EE1D11%s Agimat Tattoo^000000.	Нужно 10 Ancient Grudge, 1 Piece of %s's Spirit и 1 %s Doll, чтобы создать ^EE1D11%s Agimat Tattoo^000000.
+And then %s stared intensely at the doll as if to remember every detail of it in his head.	А потом %s пристально уставился на куклу, будто запоминая каждую деталь.
+Received back 5 Ancient Grudges, %s Doll, and Piece of %s's Spirit.	Возвращено 5 Ancient Grudge, %s Doll и Piece of %s's Spirit.
+The %s Tattoo was completed almost instantly.	Татуировка %s завершена почти мгновенно.
+Looks like he is satisfied with the %s drawing.	Похоже, он доволен рисунком %s.
+The Tattooist's eyes started to shine after staring at the sky for awhile, then he broke the Piece of %s's Spirit with both his hands.	Глаза татуировщика засияли после того, как он некоторое время смотрел на небо, а потом он обеими руками разломал Piece of %s's Spirit.
+The Piece of %s's Spirit is shattered into powder. The Tattooist's hands are glowing.	Piece of %s's Spirit рассыпается в порошок. Руки татуировщика светятся.
+All Ancient Grudges started to burn and then the glowing light from the %s drawing faded away.	Все Ancient Grudge вспыхнули, а потом сияние от рисунка %s угасло.
+Light faded away and the %s drawing is no longer the simple one it was before.	Свет угас, и рисунок %s уже не такой простой, как раньше.
+The %s drawing looks as if it is... alive.	Рисунок %s выглядит так, будто... живой.
+The ^EE1D11%s Agimat Tattoo^000000 you've waited for is now completed.	^EE1D11%s Agimat Tattoo^000000, которую ты ждал, готова.
+Will you buy %s?	Купишь %s?
+It says ^0000FF%s^000000.	Здесь написано ^0000FF%s^000000.
+Unknown situation occurred. Case %s	Произошла неизвестная ситуация. Случай %s
+Umm..%s	Хм..%s
+You've found a document about ^990099%s^000000. Check for details in the ^800080Quest Window^000000.	Ты нашёл документ о ^990099%s^000000. Подробности смотри в ^800080Окне квестов^000000.
+You were able to find information on the %s.	Тебе удалось найти сведения о %s.
+%s......ah... I see your name on the list.	%s......а... Вижу твоё имя в списке.
+Ah, you are %s..	А, ты %s..
+Here is your %s.	Вот твой %s.
+%s is 2000 Zeny.	%s — 2000 Zeny.
+- You show the %s you collected from near the crack.-	- Ты показываешь %s, собранные у трещины.-
+Need more %s to report back to Doha at the expedition camp.	Нужно больше %s, чтобы доложить Доха в лагере экспедиции.
+No need to collect more %s.	Больше %s собирать не нужно.
+%s, the guys said they wanted to meet up together sometime.	%s, ребята говорили, что хотят как-нибудь собраться вместе.
+%s I'm forever in your debt!	%s Я навеки твой должник!
+I don't even want to imagine what could have happened if you, %s, weren't here to help.	Даже представлять не хочу, что могло бы случиться, если бы ты, %s, не помог.
+So you are %s.	Значит, ты %s.
+%s, you are invited.	%s, ты приглашён.
+It is %s.	Это %s.
+Yes.. %s...	Да.. %s...
+%s? Human names are strange to me.	%s? Человеческие имена мне странны.
+Bring me 160 %s from Midgard. You can buy them from merchants in big cities.	Принеси мне 160 %s из Midgard. Их можно купить у торговцев в больших городах.
+Bring me 50 %s from Midgard. You can buy them from merchants in big cities.	Принеси мне 50 %s из Midgard. Их можно купить у торговцев в больших городах.
+Bring me 60 %s from Midgard. You can buy them from merchants in big cities.	Принеси мне 60 %s из Midgard. Их можно купить у торговцев в больших городах.
+Bring me %s %s from Midgard. You can buy them from merchants in big cities.	Принеси мне %s %s из Midgard. Их можно купить у торговцев в больших городах.
+Today Spotty took a %s. Could you look for it? It may be easily replaceable, but I can't keep buying things every time Spotty takes something.	Сегодня Пятнышко утащил %s. Не поищешь? Его, может, и легко заменить, но я не могу каждый раз покупать вещи, когда Пятнышко что-то утаскивает.
+A %s-skinned fairy with %s hair and %s wings, dressed in %s clothing.......	Фея с %s кожей, %s волосами и %s крыльями, одетая в %s одежду.......
+It's %s!	Это %s!
+I'm counting on you, %s.	Я рассчитываю на тебя, %s.
+and look for the creature's %s.	и поищи %s существа.
+Haven't you found the unidentified creature's %s yet?	Ты ещё не нашёл %s неизвестного существа?
+dropped his %s somewhere.	где-то потерял свой %s.
+You've collected all the %s samples, finally.	Ты наконец собрал все образцы %s.
+This time, the %s... Yes.	В этот раз %s... Да.
+Please bring the %s samples.	Пожалуйста, принеси образцы %s.
+is you, %s!!!	это ты, %s!!!
+Long time no see, %s.	Давно не виделись, %s.
+*** Research Assistant - %s	*** Ассистент-исследователь - %s
+[%s's Attack]	[Атака %s]
+You attempt to attack with your recent expensive purchase ^FF0000[%s]^000000, but the unidentified creature rapidly dodged.	Ты пытаешься атаковать своей недавней дорогой покупкой ^FF0000[%s]^000000, но неизвестное существо ловко уклоняется.
+By mistake, you use ^FF0000[%s]^000000 that Holgren has thrown your way to attack the unidentified creature, but the creature foresaw the attack and dodged.	По ошибке ты атакуешь неизвестное существо ^FF0000[%s]^000000, который бросил тебе Холгрен, но существо предвидело атаку и уклонилось.
+You use your precious ^FF0000[+%s+]^000000 to attack the unidentified creature, but the creature pulled back and dodged your attack.	Ты атакуешь неизвестное существо своим драгоценным ^FF0000[+%s+]^000000, но существо отступает и уклоняется.
+%s ^FF0000[%s]^000000 damage inflicted.	%s нанесено ^FF0000[%s]^000000 урона.
+You use skill ^0000FF[%s]^000000 but you couldn't concentrate, and failed to use the skill properly.	Ты используешь навык ^0000FF[%s]^000000, но не можешь сосредоточиться, и навык не удаётся.
+You use skill ^0000FF[%s]^000000 with all your might, but the unidentified creature dodged lightly and mocked you.	Ты изо всех сил используешь навык ^0000FF[%s]^000000, но неизвестное существо легко уклоняется и насмехается над тобой.
+You use skill ^0000FF[%s]^000000 to attack the creature, but he got out of sight and you failed to use the skill.	Ты используешь навык ^0000FF[%s]^000000, чтобы атаковать существо, но оно исчезает из виду, и навык не удаётся.
+You use skill ^0000FF[%s]^000000 to attack the unidentified creature. %s ^FF0000[%s]^000000 damage inflicted.	Ты используешь навык ^0000FF[%s]^000000, чтобы атаковать неизвестное существо. %s нанесено ^FF0000[%s]^000000 урона.
+You use your well-groomed teeth to bite the unidentified creature hard until your teeth sink into its flesh. ^FF0000[%s]^000000 damage inflicted.	Ты изо всех сил кусаешь неизвестное существо своими ухоженными зубами, пока они не впиваются в плоть. Нанесено ^FF0000[%s]^000000 урона.
+[%s's Escape]	[Побег %s]
+You do ^0000FF%s^000000 to bully the unidentified creature.	Ты делаешь ^0000FF%s^000000, чтобы подразнить неизвестное существо.
+Unidentified Creature HP = %s	HP неизвестного существа = %s
+You stand still. The stream of water hits your face squarely. Your mind is clear in an instant. ^FF0000[%s]^000000 damage received.	Ты стоишь неподвижно. Струя воды бьёт тебе прямо в лицо. Мысли мгновенно проясняются. Получено ^FF0000[%s]^000000 урона.
+You stand still. The creature headbutts you squarely. Your mind is clear in an instant. ^FF0000[%s]^000000 damage received.	Ты стоишь неподвижно. Существо бьёт тебя головой прямо в лоб. Мысли мгновенно проясняются. Получено ^FF0000[%s]^000000 урона.
+You stand still. While you were standing stupidly, the creature comes near and bites you mercilessly. Your mind is clear in an instant. ^FF0000[%s]^000000 damage received.	Ты стоишь неподвижно. Пока ты глупо стоишь, существо подходит и безжалостно кусает тебя. Мысли мгновенно проясняются. Получено ^FF0000[%s]^000000 урона.
+The stream of water hits your %s squarely. ^FF0000[%s]^000000 damage received.	Струя воды бьёт тебе прямо в %s. Получено ^FF0000[%s]^000000 урона.
+The unidentified creature dashes at you and headbutts. %s ^FF0000[%s]^000000 damage received.	Неизвестное существо бросается на тебя и бьёт головой. %s Получено ^FF0000[%s]^000000 урона.
+The unidentified creature runs at you with its teeth bared, and bites your %s ^FF0000[%s]^000000 damage received.	Неизвестное существо бежит на тебя с оскаленными зубами и кусает тебя за %s Получено ^FF0000[%s]^000000 урона.
+[Defense of %s]	[Защита %s]
+%s ^FF0000[%s]^000000 damage received.	%s Получено ^FF0000[%s]^000000 урона.
+The unidentified creature runs at you with its teeth bared, %s ^FF0000[%s]^000000 damage received.	Неизвестное существо бежит на тебя с оскаленными зубами, %s Получено ^FF0000[%s]^000000 урона.
+You may be able to collect the unidentified creature's %s samples.	Возможно, тебе удастся собрать образцы %s неизвестного существа.
+Obtained a %s sample	Получен образец %s
+This appears to be the puddle to the %s	Похоже, это лужа на %s
+You have collected a sample from the puddle to the %s.	Ты собрал образец из лужи на %s.
+This is not the puddle to the %s.	Это не лужа на %s.
+You arrived at the puddle to the %s.	Ты дошёл до лужи на %s.
+No Family. %s No.	Нет семьи. %s Нет.
+%s? Oh... How...	%s? О... Как...
+You have received the task ^005500%s^000000. Open and see the quest window for the details.	Ты получил задание ^005500%s^000000. Подробности смотри в окне квестов.
+Hmm... %s.	Хм... %s.
+You have received the task ^880088%s^000000. Open and see the quest window for the details.	Ты получил задание ^880088%s^000000. Подробности смотри в окне квестов.
+^990099Information on missing person %s^000000 has been found. Check your Quest Window for further information.	^990099Найдены сведения о пропавшем человеке %s^000000. Подробности смотри в окне квестов.
+These must be [%s]'s Remains. So carefully gather his remains.	Наверное, это останки [%s]. Так что осторожно собери их.
+You picked up %s Mora Coins next to the remains.	Ты подобрал %s Mora Coin у останков.
+Good attitude, %s Soldier!	Хорошее отношение, солдат %s!
+I'm proud of you,%s Soldier!	Я горжусь тобой, солдат%s!
+%s, to what do I owe the pleasure?	%s, чем обязан такому удовольствию?
+I'm ashamed to ask you this, but can you bring ^0000FF%s pieces of oil palm nuts^000000 please?	Мне стыдно просить, но не принесёшь ли ^0000FF%s орехов масличной пальмы^000000, пожалуйста?
+Once you bring the %s pieces of oil palm nuts, Mr. Memo will exchange them with oil.	Как только принесёшь %s орехов масличной пальмы, господин Мемо обменяет их на масло.
+Exactly %s pieces of oil palm nuts. Let you exchange them with oil right now.	Ровно %s орехов масличной пальмы. Обменяю их тебе на масло прямо сейчас.
+Oh! %s, we meet again. What's going on?	О! %s, мы снова встретились. Что случилось?
+Please~ %s.	Пожалуйста~ %s.
+It's called %s. What's wrong?	Это называется %s. Что не так?
+Is that so... %s? %s... %s... %s...	Вот оно что... %s? %s... %s... %s...
+You're %s,	Ты %s,
+Your name is ^3131FFBo%sBa^000000...? Is that right?	Тебя зовут ^3131FFBo%sBa^000000...? Правильно?
+Ah~ ha. You are ^3131FF%s^000000.	А~ ха. Ты ^3131FF%s^000000.
+^3131FF%s^000000.. Is that your name?	^3131FF%s^000000.. Это твоё имя?
+^3131FF%s^000000, tell me what you want to register for.	^3131FF%s^000000, скажи, на что хочешь записаться.
+^3131FFMission Map: %s^000000	^3131FFКарта миссии: %s^000000
+^3131FFMission:%s^000000	^3131FFМиссия:%s^000000
+%s: Has already upgraded their Hat.	%s: уже улучшил свою шляпу.
+I will ^4d4dffUpgrade %s^000000.	Я ^4d4dffулучшу %s^000000.
+You'll receive the %s.	Ты получишь %s.
+You've chosen the %s.	Ты выбрал %s.
+A %s, Uniform and Boots all 3 supplies.	%s, униформа и сапоги — все 3 вещи.
+Ah, ever so improving %s?	А, %s, который всё время улучшается?
+So, have you been in ^4d4dff%s^000000 yet?	Так ты уже бывал в ^4d4dff%s^000000?
+Eden Group %s?	Eden Group %s?
+Hmm... Don't you have the %s?	Хм... Разве у тебя нет %s?
+Good. Your weapon will increase attacks to %s type monsters.	Хорошо. Твоё оружие будет наносить больше урона монстрам типа %s.
+Value of para_suv0%s has been changed to %s.	Value of para_suv0%s has been changed to %s.
+to %s is %s zeny.	до %s — %s zeny.
+I can still offer you a warp to %s though.	Впрочем, я ещё могу предложить телепорт в %s.
+to %s is 1,800 zeny.	до %s — 1,800 zeny.
+^ff0000You have enough for up to %s Carrots.^000000	^ff0000Тебе хватает максимум на %s морковок.^000000
+that %s that	тот %s, что
+Give me %s!	Дай мне %s!
+how much %s	сколько %s
+a total of %s %s...	всего %s %s...
+a total of %s Red Potion(s).	всего %s Red Potion.
+%s more useful	%s полезнее
+Check how many %s	Проверь, сколько %s
+I see you have %s %s.	Вижу, у тебя %s %s.
+So do you want to trade the 1st one in your inventory for ^00CC00%s Random Safe to 7 Certificates^000000?	Так хочешь обменять первый в твоём инвентаре на ^00CC00%s Random Safe to 7 Certificate^000000?
+Oh perfect, you get ^CC0000%s^000000 Safe to 7 Certificates!	О, отлично, ты получаешь ^CC0000%s^000000 Safe to 7 Certificate!
+How many %s do you want?	Сколько %s ты хочешь?
+That's a total of %s %s.	Итого %s %s.
+You don't have enough %s to make that trade.	Тебе не хватает %s для такого обмена.
+Ok, I can give you ^ff0000%s^000000 for ^0066CC5 of your Eden Merit Badge(s)^000000.	Ладно, я могу дать тебе ^ff0000%s^000000 за ^0066CC5 твоих Eden Merit Badge^000000.
+Ok, I can give you ^ff0000%s Eden Merit Badge^000000 for ^00ff00%s^000000. Do you want to?	Ладно, я могу дать тебе ^ff0000%s Eden Merit Badge^000000 за ^00ff00%s^000000. Хочешь?
+Welcome, %s!	Добро пожаловать, %s!
+%s ^ff0000Given stats cannot be turned back.^000000 Do you want to proceed?	%s ^ff0000Выданные характеристики нельзя вернуть.^000000 Продолжить?
+Giving ability to item's ^990000%s socket^000000.	Даю способность ^990000%s слоту^000000 предмета.
+ - Mission ^4d4dff%s^000000 - 	 - Миссия ^4d4dff%s^000000 -
+ - Mission '%s' - 	 - Миссия '%s' -
+You don't have enough %s.	Тебе не хватает %s.
+You need to bring %s %s.	Тебе нужно принести %s %s.
+You have completed the '%s' mission.	Ты выполнил миссию '%s'.
+Your level doesn't meet the requirements. You can't take the '%s' mission.	Твой уровень не соответствует требованиям. Ты не можешь взять миссию '%s'.
+Client : %s	Заказчик : %s
+Client Location : %s	Местонахождение заказчика : %s
+Requested Mission : %s	Запрошенная миссия : %s
+You have declined the %s mission.	Ты отказался от миссии %s.
+You have accepted the %s mission.	Ты принял миссию %s.
+'%s' completed. Do you want to turn it in and receive your reward?	'%s' выполнено. Хочешь сдать и получить награду?
+You have re-accepted the quest '%s'.	Ты повторно принял квест '%s'.
+You've received the quest '%s'. View your quest info for more details.	Ты получил квест '%s'. Подробности смотри в информации о квесте.
+:: ^0000FF%s Hunting^000000.	:: ^0000FFОхота на %s^000000.
+:: ^0000FF%s Hunting^000000	:: ^0000FFОхота на %s^000000
+Have you finished hunting all 30 %s yet?	Ты уже поохотился на всех 30 %s?
+You have re-accepted the %s Hunting mission.	Ты повторно принял миссию по охоте на %s.
+Hunt 30 %s monsters there and post your success on this board.	Поохоться там на 30 монстров %s и сообщи об успехе на этой доске.
+%s will make a request list for you so go talk to my Master now and show your respects.	%s составит для тебя список заданий, так что иди сейчас поговори с моим Мастером и прояви уважение.
+If there is something good %s I will try to give you a couple things. I am not sure if there will be enough to give because of so many adventurers.	Если будет что-то хорошее, %s, я постараюсь дать тебе пару вещей. Не уверен, хватит ли, потому что искателей приключений так много.
+I am busy but clearing a lot of requests %s I appreciate it. Lets see. I got some good food from an adventurer that he received during a request.	Я занят, но ты выполняешь много заданий, %s, и я это ценю. Посмотрим. У меня есть вкусная еда от искателя приключений, которую он получил за задание.
+Cheer up! %s I'm not sure if he thinks of you as his pupil. He is just out of control.	Не грусти! %s Не уверен, что он считает тебя своим учеником. Он просто неуправляемый.
+It is tough work but also fun to with master right %s?	Тяжёлая работа, но с мастером и весело, правда, %s?
+You reach into the bag and grab ^0000FF%s %s^000000.	Ты засовываешь руку в мешок и достаёшь ^0000FF%s %s^000000.
+%s! You did a good job! There are more requests but reserve them for the other adventurers.	%s! Хорошая работа! Есть и другие задания, но оставь их для других искателей приключений.
+^FF0000%s Hunting^000000.	^FF0000Охота на %s^000000.
+.......%s wait...	.......%s, погоди...
+No~ I'm %s remember?	Нет~ Я же %s, помнишь?
+Oh, %s its you... it is good you have ed, I was bored.	О, %s, это ты... хорошо, что ты пришёл, мне было скучно.
+Question %s! I was practising because new servant is coming soon.	Вопрос %s! Я тренировался, потому что скоро придёт новый слуга.
+Maybe %s I'll let you be my servant if you are interested in doing this Eden Group request for my research.	Может, %s, я позволю тебе быть моим слугой, если захочешь выполнить это задание Eden Group для моего исследования.
+Welcome! %s...	Добро пожаловать! %s...
+Hello %s.	Привет, %s.
+Contract is terminated. %s reward for completed research. ^FF0000I will delete incompleted research from your quest list.^000000	Контракт расторгнут. %s награда за выполненное исследование. ^FF0000Невыполненные исследования я удалю из твоего списка квестов.^000000
+Anyway %s thank you for helping me start my research.	Как бы то ни было, %s, спасибо, что помог мне начать исследование.
+You finished researching about %s. Thank you.	Ты завершил исследование о %s. Спасибо.
+I will delete %s research from request list.	Я удалю исследование %s из списка заданий.
+You finished researching about %s and %s. Thank you.	Ты завершил исследование о %s и %s. Спасибо.
+I will delete %s and %s research from request list.	Я удалю исследование %s и %s из списка заданий.
+%s is cleared. No need to have more requests.	%s выполнено. Больше заданий не нужно.
+%s is cleared. A deal is a deal. I need to get paid.	%s выполнено. Сделка есть сделка. Мне должны заплатить.
+Oh, you've been working on %s Adventure task. Let me clear your record, so you can work on better tasks.	О, ты работал над приключенческим заданием %s. Я очищу твою запись, чтобы ты мог браться за задания получше.
+Oh, you've already finished %s Adventure. Thank you for helping me out with this task!.	О, ты уже завершил приключение %s. Спасибо, что помог мне с этим заданием!.
+The rest of the story of %s is Okay, I will ask to someone else.	Остальная история о %s... Ладно, попрошу кого-нибудь другого.
+I will ask to other adventurers about the story of %s.	Я расспрошу других искателей приключений об истории %s.
+Did you hear the story of %s? Thanks you. I promise to make a good song.	Ты слышал историю о %s? Спасибо. Обещаю сочинить хорошую песню.
+You have used %s to create ^999900%s Essence^000000.	Ты использовал %s, чтобы создать ^999900Эссенцию %s^000000.
+^008800The %s Essence will last permanently, unless there's a problem.^000000	^008800Эссенция %s будет действовать постоянно, если не возникнет проблем.^000000
+^008888You have failed to refine the essence using %s.^000000	^008888Тебе не удалось очистить эссенцию с помощью %s.^000000
+You've already created %s Essence in this area.	Ты уже создал Эссенцию %s в этой местности.
+<font color = 2ECCFA>Clean</font> through your <font color = DF0101>cramped</font> stomach with a glass of <i>refreshing</i> <b>%s</b>!	<font color = 2ECCFA>Clean</font> through your <font color = DF0101>cramped</font> stomach with a glass of <i>refreshing</i> <b>%s</b>!
+I was tasked with assisting Map Examiners in promoting the Monster Society in the city and managing %s vending machines.	Мне поручили помогать Исследователям карт, рекламировать Общество монстров в городе и управлять торговыми автоматами %s.
+Yes, if you buy me a bottle of %s, I will warp it in a cool and refreshing way.	Да, если купишь мне бутылку %s, я телепортирую тебя прохладно и освежающе.
+You seem to have finished drinking the %s?	Похоже, ты уже допил %s?
+Jaja, you can purchase more %s by using this vending machine right next to me.	Ага, ещё %s можно купить в этом торговом автомате рядом со мной.
+You're not going? Heuk, I'll give you back the %s. You haven't drank it yet.	Не идёшь? Хек, я верну тебе %s. Ты ведь его ещё не выпил.
+Can I drink a bottle of %s?	Можно мне выпить бутылку %s?
+You don't have %s.	У тебя нет %s.
+I feel refreshed just by receiving %s.	Мне становится легче, едва я получаю %s.
+I can't help it. I'll return the %s here.	Ничего не поделаешь. Возвращаю тебе %s.
+Yes, give me a bottle of %s and I'll give you a warp service!	Да, дай мне бутылку %s, и я телепортирую тебя!
+Uh, you're not going now? Then you won't be serving %s. I'm sorry.	Э, ты сейчас не идёшь? Тогда %s мне не достанется. Жаль.
+%s is sold at this vending machine that looks cool and refreshing.	%s продаётся в этом торговом автомате, который выглядит прохладно и освежающе.
+You just need to buy some cool %s and give it to me.	Тебе просто нужно купить прохладный %s и дать мне.
+Wow! Thank you. A bottle of this %s will take away your fatigue.	Ого! Спасибо. Бутылка этого %s снимет с тебя усталость.
+Oh, you're not going now? Then I'll return the %s.	О, ты сейчас не идёшь? Тогда я верну %s.
+If you give me a bottle of %s, I will provide you with a warp!	Если дашь мне бутылку %s, я телепортирую тебя!
+You don't have %s in your bag!	У тебя в сумке нет %s!
+Ahaha, a bottle of %s, well received!	Ага-га, бутылку %s получил!
+Are you saying you won't go without giving me %s?	Хочешь сказать, что не пойдёшь, не дав мне %s?
+Okay, can you give me a bottle of %s? Then I'll warp you!	Ладно, дашь мне бутылку %s? Тогда я тебя телепортирую!
+You don't have %s in your bag.	У тебя в сумке нет %s.
+Ah! Fresh and cool %s!	А! Свежий и прохладный %s!
+Ugh... I'll return the %s...	Эх... Возвращаю %s...
+I am responsible for promoting the work of the Juno Monster Society, managing the %s vending machines, and guiding you to the places where the Map Examiners connect.	Я отвечаю за рекламу работы Общества монстров Juno, управляю торговыми автоматами %s и направляю тебя туда, где работают Исследователи карт.
+Okay, can you give me a glass of %s? I'll warp it right away.	Ладно, дашь мне стакан %s? Сразу телепортирую.
+I manage the %s vending machine.	Я управляю торговым автоматом %s.
+Aren't you going? Then, the %s... Here, I'll return it.	Не идёшь? Тогда %s... Вот, возвращаю.
+Okay!!! The price is a bottle of %s!!!	Ладно!!! Цена — бутылка %s!!!
+If you need %s, face this vending machine that I manage!!!	Если нужен %s, обращайся к этому торговому автомату, которым я управляю!!!
+Your %s, I gladly received it!!!	Твой %s я с радостью получил!!!
+Don't say two words with one mouth!!! ...I'll give you back the %s.	Не говори двух разных вещей одним ртом!!! ...Возвращаю тебе %s.
+Can you give me a bottle of %s? That will give me energy.	Дашь мне бутылку %s? Это придаст мне сил.
+If you do not have %s, you can purchase it.	Если у тебя нет %s, можешь его купить.
+Okay, %s will definitely give you energy.	Ладно, %s точно придаст тебе сил.
+Then I will return the %s.	Тогда я верну %s.
+Where is the %s? Hing- It's good. I thought I'd get about three.	Где %s? Хинь- Ну и ладно. Я думал, получу штуки три.
+Can I move it to Einbroch? Give me one %s and I can teleport you.	Перенести тебя в Einbroch? Дай мне один %s, и я телепортирую тебя.
+Give me 1 %s.	Дай мне 1 %s.
+You don't have %s, but why did the Juno Monster Society ask you to get this? It's just a drink.	У тебя нет %s, но зачем Общество монстров Juno просило тебя это достать? Это ведь просто напиток.
+You don't have %s. Only three drinks.	У тебя нет %s. Всего три напитка.
+Ah! Is this %s popular these days? I'll drink it well.	А! Этот %s сейчас популярен? С удовольствием выпью.
+Give me 1 %s and I can teleport you to Geffen.	Дай мне 1 %s, и я телепортирую тебя в Geffen.
+You don't have %s. It's just a drink.	У тебя нет %s. Это ведь просто напиток.
+If it's a nearby city, it's Lighthalzen. Give me one %s and I can teleport you.	Ближайший город — Lighthalzen. Дай мне один %s, и я телепортирую тебя.
+Eh? Where is the %s?	Э? Где %s?
+What? Where did my 3 %s go?	Что? Куда делись мои 3 %s?
+Malangdo? If you want to go, give me one %s. But isn't it better to walk from here?	Malangdo? Если хочешь туда, дай мне один %s. Но разве не лучше дойти отсюда пешком?
+One %s. But I recommend just walking.	Один %s. Но советую просто пройтись.
+Aren't you going to give me 3 %s?	Разве ты не дашь мне 3 %s?
+Are you going home? Hugel is the nearest city. I need 1 piece of %s.	Идёшь домой? Ближайший город — Hugel. Мне нужен 1 %s.
+Nearest cities require 1 %s.	В ближайшие города нужен 1 %s.
+You don't have %s. You'll have to give it three to get tired.	У тебя нет %s. Придётся дать три, чтобы устать.
+Oh! %s?! I heard that the person who made this made a lot of money, I'll drink it well.	О! %s?! Слышал, что тот, кто это сделал, заработал кучу денег, с удовольствием выпью.
+Give me one %s and I can teleport you to Alberta.	Дай мне один %s, и я телепортирую тебя в Alberta.
+If you give me %s, I will teleport you to Alberta.	Если дашь мне %s, я телепортирую тебя в Alberta.
+ - Requires 3 %s. - 	 - Нужно 3 %s. -
+If you give me one %s, I will send it right away!	Если дашь мне один %s, сразу отправлю!
+Hey, don't you have %s~	Эй, у тебя ведь нет %s~
+Teleporting requires 1 %s.	Для телепортации нужен 1 %s.
+I think I heard that they give you 3 %s, but I must have heard it wrong.	Кажется, я слышал, что дают 3 %s, но, наверное, ослышался.
+If you give me one %s, I can teleport you to the nearby city, Alberta.	Если дашь мне один %s, я телепортирую тебя в ближайший город, Alberta.
+Teleportation to a nearby city is receiving 1 %s, so I just want to send it to you, but it's the official price..	За телепорт в ближайший город берут 1 %s, так что я бы и так тебя отправил, но такая официальная цена..
+Haha.. How expensive is %s, I can't give you three of them.	Ха-ха.. Какой дорогой %s, не могу дать тебе целых три.
+Alberta Express 1 %s, left immediately.	Экспресс в Alberta за 1 %s, отправляешься немедленно.
+Sorry. If you don't give me one %s, I won't send it. Good work.	Извини. Если не дашь мне один %s, не отправлю. Хорошей работы.
+If you give me one %s, I'll send it right away!	Если дашь мне один %s, сразу отправлю!
+Huh? You don't have %s!!	А? У тебя нет %s!!
+You need 1 %s to teleport!	Для телепортации нужен 1 %s!
+If you give me one %s, I will help.	Если дашь мне один %s, я помогу.
+It seems you don't have %s.	Кажется, у тебя нет %s.
+You need 1 %s to teleport.	Для телепортации нужен 1 %s.
+Oh, this is my favorite %s!	О, это мой любимый %s!
+If you have %s, please give me one... and I'll teleport you.	Если есть %s, дай мне один... и я тебя телепортирую.
+You don't seem to have %s?	Кажется, у тебя нет %s?
+If you give me 1 %s, I will move it right away.	Если дашь мне 1 %s, я сразу тебя перенесу.
+I wish you could beat 15 %s	Хотел бы я, чтобы ты победил 15 %s
+and 15 of their mate %s, who haunted the banquet hall of the dead,	и 15 их товарищей %s, которые бродят по пиршественному залу мёртвых,
+It's called ^0000FF%s^000000.	Это называется ^0000FF%s^000000.
+I wish you could beat 10 %s	Хотел бы я, чтобы ты победил 10 %s
+and 10 of their mate %s, who haunted the banquet hall of the dead,	и 10 их товарищей %s, которые бродят по пиршественному залу мёртвых,
+I mean, there are kids called ^0000FF%s^000000. 	То есть есть дети, которых зовут ^0000FF%s^000000.
+^0000FF%s^000000, it can't be that loud when you get together with guys with broom hair.	^0000FF%s^000000, не может быть так громко, когда собираешься с ребятами с волосами, как метла.
+the 15 ^0000FF%s^000000 and the 15 ^0000FF%s^000000	15 ^0000FF%s^000000 и 15 ^0000FF%s^000000
+you'll see the ones with dolls. There's %s and %s^000000...	увидишь тех, что с куклами. Там есть %s и %s^000000...
+the 10 ^0000FF%s^000000 and the 10 ^0000FF%s^000000	10 ^0000FF%s^000000 и 10 ^0000FF%s^000000
+A while ago, %s and %s went home saying they wouldn't make a noise again.	Недавно %s и %s ушли домой, сказав, что больше не будут шуметь.
+%s times for a taming item.	%s раз за предмет для приручения.
+%s times. So please make sure	%s раз. Так что, пожалуйста, убедись
+exchange for an %s.	обменять на %s.
+You have chosen %s.	Ты выбрал %s.
+^FF0000%s^000000 monsters.	^FF0000%s^000000 монстров.
+for an %s.	на %s.
+I will teach the real basic interface to %s.	Я научу %s настоящему базовому интерфейсу.
+Your name is ^A62A2A'%s'^000000.	Тебя зовут ^A62A2A'%s'^000000.
+Finally, %s	Наконец, %s
+Mr/Ms. ^A62A2A'%s'^000000!	Господин/госпожа ^A62A2A'%s'^000000!
+test, Mr/Ms. ^A62A2A'%s'^000000!!	испытание, господин/госпожа ^A62A2A'%s'^000000!!
+%s is your choise.	%s — твой выбор.
+Good luck, ^A62A2A' %s '^000000,	Удачи, ^A62A2A' %s '^000000,
+What kind of name is %s? Anyway, give me a second.	Что это за имя такое, %s? Как бы то ни было, подожди секунду.
+%s? Um, where is it? Ah, here it is. Let's see...	%s? Э, где же оно? А, вот. Посмотрим...
+Huh, %s of them.	Ха, %s штук.
+Now I'll just check your Orange Gooey Mushrooms. That's %s you gathered.	Теперь просто проверю твои Orange Gooey Mushroom. Ты собрал %s.
+Hmmm. %s degrees, multiplied by the speed of light, divided by the integral of pi times height plus the absolute value of politics...	Хм-м. %s градусов, умножить на скорость света, разделить на интеграл от пи на высоту плюс модуль политики...
+Your name is %s? Ah, it's on the list. Alright, I'll let you into the Mushroom Farm , but I can't guarantee your safety...	Тебя зовут %s? А, ты есть в списке. Ладно, я пущу тебя на Грибную ферму, но не могу гарантировать твою безопасность...
+Are you...%s?	Ты...%s?
+ Grade S : %s ea, Grade: %s . 	 Сорт S : %s шт., оценка: %s .
+ Grade A : %s ea, Grade : %s . 	 Сорт A : %s шт., оценка : %s .
+ Grade B : %s ea, Grade : %s . 	 Сорт B : %s шт., оценка : %s .
+ Grade C : %s ea, Grade : %s . 	 Сорт C : %s шт., оценка : %s .
+Total Grades: ^FF0000%s^000000 / 40	Общая оценка: ^FF0000%s^000000 / 40
+Total Grades: ^0000FF%s^000000 / 40	Общая оценка: ^0000FF%s^000000 / 40
+Okay. Sign right there. Oh, you're very good at spelling. Alright. So your name is... %s.	Ладно. Подпиши вот здесь. О, ты отлично пишешь. Ладно. Итак, тебя зовут... %s.
+%s's test was...	Испытание %s было...
+Jellopy: %s ea.	Jellopy: %s шт.
+Fluff: %s ea.	Fluff: %s шт.
+Milk: %s ea.	Milk: %s шт.
+The Serial Number is #%s, correct?	Серийный номер #%s, правильно?
+Oh, yeah? Okay, lemme check. Your name is %s? Alright, your destination was...	О, да? Ладно, сейчас проверю. Тебя зовут %s? Ладно, твой пункт назначения был...
+Destination is Prontera. The Serial Number is %s. Are you positive?	Пункт назначения — Prontera. Серийный номер %s. Ты уверен?
+Destination is Geffen. Phew! That's really far! The Serial Number is %s. Are you positive?	Пункт назначения — Geffen. Фух! Это правда далеко! Серийный номер %s. Ты уверен?
+Destination is Morocc. That's pretty far away! The Serial Number is %s. Are you positive?	Пункт назначения — Morocc. Это довольно далеко! Серийный номер %s. Ты уверен?
+Lucky you! Your destination is Byalan Island. The Serial Number is %s. Are you positive?	Повезло тебе! Твой пункт назначения — остров Byalan. Серийный номер %s. Ты уверен?
+Good. I accept %s's will to become an Acolyte. You understand that you must do penance before you can become a servant of God, right?	Хорошо. Я принимаю желание %s стать Аколитом. Ты понимаешь, что должен покаяться, прежде чем стать слугой Божьим, правда?
+Now, your name was %s, right? Excellent, thank you for visiting me.	Итак, тебя зовут %s, да? Отлично, спасибо, что навестил меня.
+What is your name? %s? Let's see... Ah, you're on my list.	Как тебя зовут? %s? Посмотрим... А, ты есть в моём списке.
+I will send a message to the Sanctuary confirming that you, %s visited me and completed your penance.	Я отправлю в Святилище сообщение, что ты, %s, навестил меня и завершил покаяние.
+%s? Let's see...	%s? Посмотрим...
+%s, huh?	%s, а?
+Okay. I'll send a message to the Sanctuary that you, %s, came to visit me.	Ладно. Я отправлю в Святилище сообщение, что ты, %s, приходил ко мне.
+%s, huh? Why isn't your name on my list?	%s, а? Почему твоего имени нет в моём списке?
+This is the %s check point!Cheer up!	Это контрольный пункт %s! Не сдавайся!
+Applicant %s. Do you surrender??	Претендент %s. Сдаёшься??
+Let's see...your score is...%s points.	Посмотрим... твой результат... %s очков.
+^8E6B23%s %s^000000, and	^8E6B23%s %s^000000 и
+^8E6B23%s %s^000000, the kind	^8E6B23%s %s^000000, такие,
+Oh, you should make sure that you are not carrying ^FF0000more than one %s^000000, you should really only have an %s that you bought from an NPC shop in your inventory.	О, убедись, что у тебя ^FF0000не больше одного %s^000000, в твоём инвентаре должен быть только %s, купленный в NPC-магазине.
+%s points...	%s очков...
+Swordman %s.	Мечник %s.
+^236B8E%s %s^000000 and	^236B8E%s %s^000000 и
+Greetings. They call me... ^660000The Demon Hunter^000000. I am the one in charge of processing applications. Your name is ... %s, correct?	Приветствую. Меня называют... ^660000Охотником на демонов^000000. Я отвечаю за рассмотрение заявлений. Тебя зовут ... %s, верно?
+Hmm. ^660000%s %s^000000 to use for arrow tips. ^660000%s %s^000000 to use here and there. And ^660000%s %s^000000 please.	Хм. ^660000%s %s^000000 на наконечники стрел. ^660000%s %s^000000 на всякое. И ^660000%s %s^000000, пожалуйста.
+Your name is %s, right?	Тебя зовут %s, да?
+^660000%s %s^000000 and	^660000%s %s^000000 и
+It is good to see you again, Brother %s. Once again, God's grace has caused our paths to cross.	Рад снова тебя видеть, брат %s. Снова Божья благодать свела наши пути.
+It is good to see you once again, Sister %s. The grace of God has brought you once more before me.	Рад снова тебя видеть, сестра %s. Божья благодать снова привела тебя ко мне.
+Now I will explain the Three Trials of Priesthood. These tribulations will bring you much suffering, but I hope you can complete them, Brother %s.	Теперь я объясню Три испытания священства. Эти испытания принесут тебе много страданий, но надеюсь, ты их пройдёшь, брат %s.
