@@ -3964,13 +3964,13 @@ const char* script_lang_menu(struct map_session_data* sd, const char* menu, char
 		return menu;
 	for( ;; )
 	{
-		char part[2048];
+		char part[2048], tr[2048];
 		const char *e = strchr(p, ':'), *t;
 		size_t n = e ? (size_t)(e - p) : strlen(p), tl;
 		if( n >= sizeof(part) )
 			return menu;	// absurdly long option: leave the menu as it is
 		memcpy(part, p, n); part[n] = '\0';
-		t = script_lang_text(sd, part);
+		t = script_lang_chat(sd, part, tr, sizeof(tr));	// an entry, or a template for an option built from pieces
 		tl = strlen(t);
 		if( w + tl + 2 > outlen )
 			return menu;

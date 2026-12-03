@@ -2215,8 +2215,9 @@ int clif_scriptmes(struct map_session_data *sd, int npcid, const char *mes)
 {
 	int fd = sd->fd;
 	int slen;
+	char tr[4096];
 	if (!sd->lang_off_npc || sd->lang_off_npc != npcid)
-		mes = script_lang_text(sd, mes);	// [lang]
+		mes = script_lang_chat(sd, mes, tr, sizeof(tr));	// [lang] an entry, or a template ("...%s...") for lines built from pieces
 	slen = strlen(mes) + 9;
 	WFIFOHEAD(fd, slen);
 	WFIFOW(fd,0)=0xb4;
