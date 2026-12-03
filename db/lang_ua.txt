@@ -87015,7 +87015,7 @@ drop it, whatever, before	викинь, байдуже, перш ніж
 you come talk to me, okay?	говорити зі мною, гаразд?
 Four Cursed Jewels?	Чотири Прокляті коштовності?
 I hear that one of them,	Я чув, що одна з них,
-the Diamond of Destruction,	Діамант Руйнування,
+the Diamond of Destruction,	Diamond of Destruction,
 just appeared recently.	нещодавно з'явилася.
 What I'd do to find it...	Чого б я тільки не віддав, щоб його знайти...
 Don't be too suprised.	Не дивуйся так.
@@ -87027,7 +87027,7 @@ the Four Cursed Jewels.	Чотири Прокляті коштовності.
 All the merchants in the	Усі торговці в
 area are talking about them.	окрузі про них говорять.
 Anyway, I was able to obtain	Хай там як, мені вдалося дістати
-the Diamond of Destruction!	Діамант Руйнування!
+the Diamond of Destruction!	Diamond of Destruction!
 (^666666Hmm... He might	(^666666Гм... Він, мабуть,
 be talking about that	говорить про ту
 jewel Muff gave to Belder	коштовність, яку Мафф віддав Белдеру
@@ -87057,3 +87057,303 @@ Their merchants know the	Їхні торговці знають
 most about those jewels.	про ці коштовності найбільше.
 The thief will also have	Злодієві також доведеться
 to sell the jewel to a jeweler	продати коштовність ювелірові
+that can afford astronomical	який може дозволити собі астрономічні
+prices. There are three big	ціни. Є три великі
+locations you should check.	місця, які варто перевірити.
+Well, I'll be right	Що ж, я буду
+here. I hope you come	тут. Сподіваюся, ти повернешся
+back with some good news.	з добрими новинами.
+Really? I went through	Справді? Я стільки
+a lot of trouble to find	намучився, щоб знайти
+you, but... I understand.	тебе, але... Розумію.
+If you have a change of	Якщо передумаєш,
+heart, I'll be willing to	я охоче найму тебе
+hire you for your expertise.	як фахівця.
+So it's true...	Отже, це правда...
+People say you're	Кажуть, що ти
+just a Novice, but	лише Novice, але
+you still help them	все одно допомагаєш людям
+out with their problems.	з їхніми проблемами.
+I've got a few buddies	У мене є кілька приятелів
+in the Swordman Association.	в Асоціації мечників.
+They dropped your name when	Вони назвали твоє ім'я, коли
+I mentioned I was looking	я сказав, що шукаю
+for someone smart and strong.	когось розумного й сильного.
+Heh, so you really	Хе, то ти справді
+are one of those holy	один із тих святих
+knights. I'm glad to	лицарів. Радий
+have met you for myself.	особисто з тобою познайомитися.
+I didn't think a member	Не думав, що служитель
+of the clergy would be so	церкви може бути таким
+strong, but you know, your	сильним, але, знаєш, твоя
+reputation precedes you.	слава йде попереду тебе.
+Hey, if I didn't know	Гей, якби я не знав
+your name, how could I call	твого імені, як би я міг зватися
+myself a Merchant? You set	Merchant? Ти приклад
+an example for us all~	для всіх нас~
+We have a mutual friend,	Знаєш, у нас є
+you know that? Aragham	спільний друг. Араґам
+really spoke highly of you.	дуже добре про тебе відгукувався.
+I know a guy who knows	Я знаю типа, що знає
+a guy in the Alchemist Guild.	типа з Гільдії алхіміків.
+Around their parts, it sounds	У їхніх колах, схоже,
+like you're pretty hot stuff.	ти неабияка шишка.
+Magic is totally beyond	Магія для мене
+my understanding, but	геть незбагненна, але
+if it gets the job done,	якщо вона дає раду,
+it can't be all bad.	не така вже вона й погана.
+I hear you're really	Я чув, ти в цьому
+good at that stuff.	справді добре тямиш.
+Heh, it sounds like almost	Хе, схоже, мало не
+anyone who's anyone in	кожен, хто щось важить у
+Morroc knows who you are.	Morroc, знає, хто ти.
+Pleasure to make your	Приємно з тобою
+acquaintance~	познайомитися~
+Anyone who's used	Кожен, хто тримав
+a bow seems to drop	лук, згадує
+your name when it comes	твоє ім'я, коли йдеться
+to accuracy and heroism.	про влучність і героїзм.
+Hard to believe that I'm	Важко повірити, що я
+actually talking to you~	справді говорю з тобою~
+I hear you sing	Я чув, ти співаєш,
+like an angel...	як ангел...
+I hear you dance	Я чув, ти танцюєш,
+like the devil...	як диявол...
+Me and your old master,	Ми з твоїм старим учителем
+Phoenix, we go way back.	Феніксом давно знайомі.
+He had nothing but pride	Він говорив про тебе
+when he talked about you~	лише з гордістю~
+I heard your name from	Я почув твоє ім'я в
+this spiritual message	духовному посланні,
+I got from a dream. That	яке отримав уві сні. Це ж
+doesn't sound crazy to	не звучить для тебе
+you, does it?	божевільно, правда?
+Aren't you the least	Тобі хоч трохи
+bit curious how I know	не цікаво, звідки я
+about you? Wait, come back!	про тебе знаю? Стривай, повернися!
+I'm not really that suspicious!	Я не такий уже й підозрілий!
+Are you still investigating	Ти ще розслідуєш,
+the diamond's whereabouts?	де подівся діамант?
+Well, I hope you can bring	Що ж, сподіваюся, ти скоро
+me back good news soon.	принесеш мені добрі новини.
+Made any headway in	Чи просунувся ти
+your investigation of the	у своєму розслідуванні
+Explain What You Learned	Пояснити, що дізнався
+What?! The Z Gang stole	Що?! Мій діамант викрала
+my diamond? No wonder!	банда Z? Не дивно!
+I bet they wanted to use its	Б'юся об заклад, вони хотіли використати його
+curse for something evil.	прокляття для чогось лихого.
+How about the jewel?	А як щодо коштовності?
+Did you retrieve it?	Ти її повернув?
+Give Diamond of Destruction	Віддати Diamond of Destruction
+Oh! Great! So it was	О! Чудово! То він був
+in the Z Gang's hideout?	у схованці банди Z?
+Wow, even after hearing so	Ого, хоч я стільки про тебе
+much about you, you still	чув, ти все одно
+exceeded my expectations!	перевершив мої очікування!
+Thank God, I finally	Слава Богу, нарешті він
+have this back! Ah, and	знову в мене! А, і
+as for your payment...	щодо твоєї плати...
+it's enough for what you	цього достатньо за те, що ти
+did, but I hope you like it.	зробив, але сподіваюся, тобі сподобається.
+Now that I have the	Тепер, коли в мене знову
+Diamond of Destruction	Diamond of Destruction,
+again, I can research	я можу далі досліджувати
+more about its strange	його дивні
+properties. I'll contact you	властивості. Я зв'яжуся з тобою
+again if I need your help.	знову, якщо знадобиться твоя допомога.
+Ah, I hear from a friend	А, я чув від друга
+in Morroc that you happened	в Morroc, що тобі вдалося
+to obtain the Unlucky Emerald.	здобути Unlucky Emerald.
+I'm sure it's one of the Four	Певен, це одна з Чотирьох
+Cursed Jewels. You wouldn't	Проклятих коштовностей. Ти ж
+mind if I look at it, do you?	не проти, якщо я на нього гляну?
+No? Well, I'm sure you	Ні? Що ж, певен, у тебе
+have your reasons. Still,	є свої причини. Однак,
+maybe I can learn something	можливо, я дізнаюся щось,
+that would benefit both of	що буде корисно нам обом,
+us if I examined it.	якщо його огляну.
+Ah, I appreciate it!	А, я вдячний!
+Now, let's see here...	Отже, подивимося...
+Yes, judging from its	Так, судячи з його
+characteristic shape, this	характерної форми, це
+is the cursed emerald.	проклятий смарагд.
+Like me, you now possess	Як і я, ти тепер володієш
+one of the Four Cursed Jewels.	однією з Чотирьох Проклятих коштовностей.
+Hm? Did you happen to	Гм? Ти, часом, не
+misplace your emerald?	загубив свій смарагд?
+I mean, it's not with you...	Тобто його в тебе немає...
+Tell me, what were	Скажи, що ти
+you planning to do with	збирався робити з
+I'm going to sell it.	Я збираюся його продати.
+I'm going to study it.	Я збираюся його вивчити.
+Oh, you weren't going	О, ти не збирався
+to keep it? I wish I could	його залишати? Шкода, що я не можу
+afford to buy it from you...	дозволити собі його купити...
+But I've had enough trouble	Але мені й так вистачило клопоту
+buying the Diamond of	з купівлею Diamond of
+Destruction.	Destruction.
+You already met several	Ти вже зустрів кількох
+renown jewelers while	відомих ювелірів, поки
+you were looking for the	шукав
+dimaond. Why don't you ask	діамант. Чому б не спитати,
+them if they'll buy that	чи не куплять вони в тебе
+Unlucky Emerald from you?	той Unlucky Emerald?
+Ah, I applaud your	А, я схвалюю твою
+thirst for knowledge,	спрагу знань,
+your quest to seek truth.	твій пошук істини.
+If you really want an expert	Якщо справді хочеш, щоб фахівець
+to look at the emerald, talk	оглянув смарагд, поговори
+to this scholar in Comodo.	з одним ученим у Comodo.
+This man is an antique	Він оцінювач
+appraiser, an specialist in	антикваріату, фахівець із
+ancient artifacts and treasure.	давніх артефактів і скарбів.
+I highly recommend consulting	Дуже раджу порадитися
+him since he's been invaluable	з ним, бо він був безцінним
+in my own jewel research.	у моїх власних дослідженнях коштовностей.
+I heard that you obtained	Я чув, що ти отримав
+the Unlucky Emerald from	Unlucky Emerald від
+a friend in Morroc. Let me	друга в Morroc. Дозволь
+warn you that you might not	попередити: можливо, ти
+be strong enough to handle	недостатньо сильний, щоб упоратися
+its power. Be careful.	з його силою. Будь обережний.
+If you're not wary,	Якщо не стерегтимешся,
+its curse might destroy	його прокляття може знищити
+you. Understand?	тебе. Зрозумів?
+Thank you for all	Дякую за все, що
+you've done for me. I'll	ти для мене зробив. Я
+continue my research in the	продовжу досліджувати силу
+cursed jewel's powers, and	проклятих коштовностей і
+I'll contact you if I need your	зв'яжуся з тобою, якщо знову знадобиться
+help again. Take care~	твоя допомога. Бережи себе~
+I don't have the funds	У мене немає коштів,
+to buy your emerald at	щоб купити твій смарагд за
+a fair price, but why don't	справедливою ціною, але чому б
+you ask the other jewelers?	тобі не спитати інших ювелірів?
+They might be interested	Можливо, вони захочуть
+in buying your jewel.	купити твою коштовність.
+Ah, you're back~	А, ти повернувся~
+So were you able to	То тобі вдалося
+sell the Unlucky Emerald?	продати Unlucky Emerald?
+Everyone seems scared!	Здається, всі налякані!
+Ah, I see now. They	А, тепер зрозуміло. Вони,
+must be too afraid of	мабуть, надто бояться
+that particular jewel's	прокляття саме цієї
+curse. Huh. Weird.	коштовності. Гм. Дивно.
+I guess the Diamond of	Мабуть, Diamond of
+Destruction is considered	Destruction вважають
+pretty safe since it's been	досить безпечним, бо він
+around for a while without	давно існує без
+any strange incidents.	жодних дивних пригод.
+You just dug up the	Ти щойно викопав
+emerald? I suppose it	смарагд? Мабуть,
+might be too soon to sell it.	продавати його ще зарано.
+Not too many people will	Небагато людей схочуть
+test their luck with that gem,	випробовувати долю з цим каменем,
+now that I think about it.	тепер, як подумати.
+Ah, here's an idea.	А, ось ідея.
+Why don't you ask my	Чому б не попросити мого
+scholar friend in Comodo	друга-вченого в Comodo
+to examine it? Maybe you	оглянути його? Можливо, ти
+can learn more about the	дізнаєшся більше про
+emerald's so-called curse.	так зване прокляття смарагду.
+I'll go ahead and send	Я заздалегідь надішлю
+him a message ahead of	йому повідомлення,
+time so that he'll know to	щоб він знав,
+expect your arrival, okay?	що на тебе чекати, гаразд?
+Why don't you visit my	Чому б тобі не навідатися до мого
+scholar friend in Comodo,	друга-вченого в Comodo
+and ask him to examine your	й не попросити оглянути твій
+Unlucky Emerald? The more	Unlucky Emerald? Що більше
+you learn about that so-called	дізнаєшся про те так зване
+curse, the better. Good luck!	прокляття, то краще. Щасти!
+Oh, so what have you	О, то що ти вже
+learned about the Unlucky	дізнався про Unlucky
+Emerald so far? Hmmm. Yes,	Emerald? Гм-м. Так,
+very intriguing. Good luck	дуже інтригує. Успіхів
+with your research efforts~	у твоїх дослідженнях~
+Have you heard of	Ти чув про
+the Four Cursed Jewels?	Чотири Прокляті коштовності?
+I wish to retrieve my	Я хочу повернути свій
+Diamond of Destruction,	Diamond of Destruction,
+but whoever has it has	але той, у кого він,
+kept it well hidden...	добре його сховав...
+Psst, adventurer!	Пс-с, шукачу пригод!
+I'd like to discuss	Я хотів би поговорити
+with you in private!	з тобою наодинці!
+Oh, it's always nice	О, завжди приємно
+to see a new face~	бачити нове обличчя~
+So were you interested	То тебе цікавить
+in selling or buying	продаж чи купівля
+a jewel? We only carry	коштовності? У нас лише
+the best. Hahahaha!	найкраще. Ха-ха-ха-ха!
+What's the most popular jewel?	Яка коштовність найпопулярніша?
+Do you know Diamond of Destruction?	Ти знаєш про Diamond of Destruction?
+Ah, take a look at this	А, поглянь на цей
+lustrous ruby. Isn't it	блискучий рубін. Хіба він не
+just breathtaking? It can	захоплює подих? Він може
+be yours for the specially	стати твоїм за спеціальною
+discounted price of just	зниженою ціною всього
+1,000,000 zeny!	1,000,000 zeny!
+Wait, where are you--?	Стривай, куди ти--?
+Damn, I shouldn't have	Чорт, не треба було
+marked it up so much.	так задирати ціну.
+Rookie mistake, rookie	Помилка новачка, помилка
+mistake! I'm a professional!	новачка! Я ж професіонал!
+Heh heh! A rookie like you	Хе-хе! Новачок, як ти,
+wouldn't appreciate its true	не оцінить його справжньої
+value. I wanted it so badly,	вартості. Я так його хотів,
+but that Ibrahim was much	але тому Ібрагімові пощастило
+luckier that I was...	набагато більше, ніж мені...
+It makes me so upset to	Мене так засмучує, коли
+think about how I lost to	думаю, як я йому програв.
+him. All the big jewelers	Усі великі ювеліри
+are trying to snatch up	намагаються вхопити
+the Four Cursed Jewels...	Чотири Прокляті коштовності...
+But only one showed up so far.	Але поки що з'явилася лише одна.
+Hey. You look familiar.	Гей. Ти мені знайомий.
+You're not one of my	Ти ж не один із моїх
+regulars, are you?	постійних клієнтів?
+No, couldn't be.	Ні, не може бути.
+You're not dressed	Ти вбраний недостатньо
+richly enough. No offense.	багато. Без образ.
+So you here to sell	То ти прийшов продати
+any Garlets, or did you	Garlet чи
+come to spend your life	прийшов витратити заощадження
+savings on my jewels?	всього життя на мої коштовності?
+Show me some jewels...	Покажіть мені коштовності...
+I have a rare emerald to sell...	У мене є рідкісний смарагд на продаж...
+It couldn't hurt to	Показати тобі товар
+show you my wares, but...	не завадить, але...
+I doubt you can afford them.	Сумніваюся, що ти можеш їх собі дозволити.
+Jewels aren't cheap, you know?	Коштовності недешеві, знаєш?
+Oh, I get it now. You want	О, тепер ясно. Ти хочеш
+to give one as a present to	подарувати одну
+some woman. Isn't that typical?	якійсь жінці. Хіба не типово?
+Can't you come up with a more	Не можеш вигадати більш
+creative way to buy some	творчого способу купити
+woman's love? Huh?	любов жінки? Га?
+Sorry, sweetheart, but	Вибач, серденько, але
+I have a strict ''no window	в мене суворе правило «тільки
+shopping'' policy. 	подивитися — не можна». 
+Rare emerald, eh?	Рідкісний смарагд, кажеш?
+It better not be something	Краще б це не було щось
+like a Garlet or a Zargon!	на кшталт Garlet чи Zargon!
+Sometimes you guys make	Іноді ви, хлопці, робите
+that kind of mistake.	таку помилку.
+...........................Um.	...........................Гм.
+It's an incredibly nice	Це неймовірно гарний
+emerald, but I can't take	смарагд, але я не можу
+this off your hands. Er,	його в тебе взяти. Е,
+would you be on your way?	чи не пішов би ти своєю дорогою?
+Huh? But why?	Га? Але чому?
+J-just get out of my	Г-геть із моєї
+shop! Go... Go to Payon	крамниці! Іди... Іди до Payon
+and talk to Kimeunbang!	й поговори з Кимин Баном!
+Y-yeah, and don't come back!	Т-так, і не повертайся!
+What'd I tell you, huh?	Що я тобі казав, га?
+I don't want you here	Я не хочу бачити тебе
+in my shop anymore!	в моїй крамниці!
+Look, I'll level with you.	Слухай, буду з тобою відвертим.
+Rumors spread fast amongst	Чутки серед нас, ювелірів,
+us jewelers. Nobody will get	ширяться швидко. Ніхто не
