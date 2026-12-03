@@ -81957,3 +81957,303 @@ stamp this temperature	печатку на цьому звіті
 report for me?	про температуру?
 So, are we in any	То чи нам щось
 danger? Does it look	загрожує? Чи схоже
+like this volcano will	що цей вулкан
+erupt anytime soon?	скоро вибухне?
+[Aitra]	[Айтра]
+just standing around?!	просто стоїш?!
+Aren't you supposed to	Хіба ти не маєш
+be transporting cargo? 	перевозити вантаж? 
+Attention to orders!	Струнко!
+Are you talking to me?	Ви до мене?
+No, I'm from the Veins Geo--	Ні, я з Геологічного Veins--
+Look at you. You don't	Та ти глянь. У тебе
+even have your uniform	навіть уніформи ще
+yet. Still a rookie, eh?	немає. Ще новобранець, га?
+Looks like I'll have to	Схоже, мені доведеться
+personally train you as	особисто навчити тебе бути
+one of our holy knights!	одним із наших святих лицарів!
+But I'm not--	Але я не--
+You should be honored to	Ти маєш вважати за честь
+have the rare opportunity	рідкісну нагоду
+to be trained by me, the	вчитися в мене,
+great Colonel Vito. I'll mold	великого полковника Віто. Я зроблю
+you into a true warrior for	з тебе справжнього воїна
+Freya! Now follow me!	Freya! А тепер за мною!
+doing standing there?	робиш, стоячи там?
+Don't slack off! Come!	Не лінуйся! Ходи сюди!
+Odin	Odin
+Thor	Thor
+Rune-Midgarts Kingdom!^000000	Rune-Midgarts Kingdom!^000000
+Focus your energy in	Вклади всю енергію в
+your yell when you strike!	свій вигук, коли б'єш!
+Chop! 10 Times! Do it!	Рубай! 10 разів! Виконувати!
+chop the dummy?	порубати манекен?
+Haha, well,	Ха-ха, ну,
+I'm not so sure..	я не дуже певен..
+[Male Customer]	[Клієнт]
+I wish you luck in your future endeavors...	Бажаю тобі удачі в майбутніх справах...
+I am one of the scientists in this city. My name is Stangckle.	Я один із учених цього міста. Мене звуть Стангкл.
+You should remember my name, it may be useful to you in the future.	Запам'ятай моє ім'я, воно може стати тобі в пригоді.
+My name is CiCi. I am one of the three great scientists in this city.	Мене звуть СіСі. Я один із трьох великих учених цього міста.
+^3355FF*Pakakkakakakkakaakapakakkakak*^000000	^3355FF*Пакак-какак-какак-пакак-как*^000000
+^3355FF*Shakakakakkakakakakkakakakakka!*^000000	^3355FF*Шакак-какак-какак-какак!*^000000
+In case you	Якщо ти
+forgot, these are the	забув, ось
+required materials.	потрібні матеріали.
+Write it down if you need to.	Запиши, якщо треба.
+In addition to this, you 	Крім того, тобі 
+will need 2,000 zeny.	знадобиться 2,000 zeny.
+Good Luck...	Щасти...
+We are going to invent a doll that can can talk and communicate! Well, at least, I'm trying to.	Ми винайдемо ляльку, яка вміє говорити й спілкуватися! Ну, принаймні я намагаюся.
+I got the idea from a historical legend. I figure that if it's been done before, this project is definitely possible.	Ідею я взяв з історичної легенди. Гадаю, якщо таке вже робили, цей проєкт цілком можливий.
+But right now, I lack the supplies	Але зараз мені бракує припасів
+and parts that I need to attempt	і деталей, потрібних, щоб спробувати
+this feat. I don't know how	здійснити це. Не знаю, як
+they gathered all the necessary materials....	вони зібрали всі потрібні матеріали....
+Money can only buy some of what I	За гроші можна купити лише частину
+need. There are also those items	потрібного. Є ще предмети,
+that need to be taken from	які треба здобути з
+monsters that are much too	надто могутніх
+powerful. How will I continue my research?	монстрів. Як мені продовжити дослідження?
+I'll get them for you.	Я дістану їх для тебе.
+Here are the items that we will be	Ось предмети, які нам
+needing.	знадобляться.
+We will also need 2,000 Zeny.	Також знадобиться 2,000 Zeny.
+The money will help pay for the	Гроші підуть на оплату
+Godspeed.	З Богом.
+AHHH, it is a success!	А-А-А, успіх!
+I don't know if we can do anything else,	Не знаю, чи зможемо ми зробити ще щось,
+but this time we have created	але цього разу ми створили
+Now that we know that it works	Тепер, коли ми знаємо, що це працює,
+I don't have any need for this.	мені це вже не потрібно.
+Why don't you take it? Oh,	Чому б тобі не взяти? О,
+and if you find any more parts,	і якщо знайдеш ще деталі,
+bring them to me again. Heheheh.	принось їх мені знову. Хе-хе-хе.
+Thank you for helping me out.	Дякую, що допоміг мені.
+You have my eternal gratitude.	Я вічно тобі вдячний.
+I wish you luck in your journeys!	Бажаю тобі удачі в мандрах!
+From the stories that I've been told by great Sages, I've figured exactly which items you'll need to place into those grooves.	З історій, які мені розповідали великі Мудреці, я точно з'ясував, які предмети треба покласти в ті жолобки.
+You will need...	Тобі знадобиться...
+^3355FF3 Claw of Desert Wolf^000000	^3355FF3 Claw of Desert Wolf^000000
+^3355FF10 Tooth of Bat^000000	^3355FF10 Tooth of Bat^000000
+^3355FF1 Piece of Egg Shell^000000.	^3355FF1 Piece of Egg Shell^000000.
+Return once you have obtained those items, and we will speak of the doomed sword again.	Повертайся, коли здобудеш ці предмети, і ми знову поговоримо про приречений меч.
+For your information, you can obtain the claw of desert wolf from the Morroc desert, and the tooth of bat can be found in most caves around the world.	До відома: Claw of Desert Wolf можна здобути в пустелі Morroc, а Tooth of Bat — у більшості печер світу.
+Lastly, the piece of egg shell can be found from solid egg monsters in the Payon cave.	І наостанок, Piece of Egg Shell можна знайти в монстрів-яєць у печері Payon.
+^3355FF20 Red Herb^000000,	^3355FF20 Red Herb^000000,
+^3355FF5 Stone^000000 and	^3355FF5 Stone^000000 and
+^3355FF1 Stone Heart^000000.	^3355FF1 Stone Heart^000000.
+Bring me...	Принеси мені...
+^3355FF2 Iron Ore^000000,	^3355FF2 Iron Ore^000000,
+^3355FF5 Decayed Nail^000000.	^3355FF5 Decayed Nail^000000.
+^3355FF2 Brigan^000000 and	^3355FF2 Brigan^000000 and
+^3355FF- Mountain Mjornir -^000000	^3355FF- Гора Мйольнір -^000000
+^3355FF- mjolnir_02 . 170 193 -^000000	^3355FF- mjolnir_02 . 170 193 -^000000
+Go! Master!!	Уперед! Господарю!!
+If you press the town you want to go to, the navigation menu will appear. Press the ^0000cd<Guide to the target> button at the bottom^000000 and exit the map to get guidance.	Якщо натиснеш місто, куди хочеш піти, з'явиться меню навігації. Натисни кнопку ^0000cd<Guide to the target> внизу^000000 й закрий мапу, щоб отримати підказку.
+Done	Готово
+Click on <NAVI>[Prontera]<INFO>prontera,124,76,0,101,0</INFO></NAVI> to find it.	Натисни <NAVI>[Prontera]<INFO>prontera,124,76,0,101,0</INFO></NAVI>, щоб знайти.
+Click on <NAVI>[Geffen]<INFO>geffen,132,66,0,101,0</INFO></NAVI> to find it.	Натисни <NAVI>[Geffen]<INFO>geffen,132,66,0,101,0</INFO></NAVI>, щоб знайти.
+Click on <NAVI>[Payon]<INFO>payon,177,111,0,101,0</INFO></NAVI> to find it.	Натисни <NAVI>[Payon]<INFO>payon,177,111,0,101,0</INFO></NAVI>, щоб знайти.
+Click on <NAVI>[Morroc: Paradise Space Traveler]<INFO>morocc,161,97,0,101,0</INFO></NAVI> to find it.	Натисни <NAVI>[Morroc: Paradise Space Traveler]<INFO>morocc,161,97,0,101,0</INFO></NAVI>, щоб знайти.
+Morroc is where Paradise is, so wouldn't it be ok to walk around?	Paradise у Morroc, тож хіба не можна просто прогулятися?
+Go to <NAVI>[Morroc Paradise]<INFO>morocc,206,285,0,101,0</INFO></NAVI>.	Іди до <NAVI>[Morroc Paradise]<INFO>morocc,206,285,0,101,0</INFO></NAVI>.
+Click on <NAVI>[Alberta]<INFO>alberta,124,67,0,101,0</INFO></NAVI> to find it.	Натисни <NAVI>[Alberta]<INFO>alberta,124,67,0,101,0</INFO></NAVI>, щоб знайти.
+You can reset it at any time until master changes to a higher job.	Скинути можна будь-коли, поки господар не змінить професію на вищу.
+Go to <NAVI>[Izlude: The Hypnotist]<INFO>izlude,127,175,0,101,0</INFO></NAVI> for guidance.	Іди до <NAVI>[Izlude: The Hypnotist]<INFO>izlude,127,175,0,101,0</INFO></NAVI> по підказку.
+What are you curious about?	Що тебе цікавить?
+Command List	Список команд
+The continent is full of festivals all year round. How about participating in the festival when master is also free?	На континенті цілий рік свята. Як щодо того, щоб узяти участь у святі, коли господар теж вільний?
+I'll definitely take you with me, okay?	Я обов'язково візьму тебе з собою, гаразд?
+I'm not interested	Мене не цікавить
+Press the ^0000cdCtrl+` keys^000000 to open a map.	Натисни клавіші ^0000cdCtrl+`^000000, щоб відкрити мапу.
+:: Support Skills.	:: Навички підтримки.
+Hello!!	Привіт!!
+I am J-Girocker from the Illusion Investigation Corps.	Я Джей-Жирокер із Корпусу дослідження ілюзій.
+You haven't joined the investigation team yet.	Ти ще не вступив до команди дослідників.
+I like it!!	Мені подобається!!
+Hello, are you here today to help with the investigation?	Привіт, ти сьогодні прийшов допомогти з дослідженням?
+^4d4dff== This is a level 99 (job 70) or higher quest. ==^000000	^4d4dff== Це квест для 99 рівня (70 професії) і вище. ==^000000
+I'm Elysia from the Illusion Investigation Team~	Я Елізія з Команди дослідження ілюзій~
+It's really cold here...	Тут справді холодно...
+After entering, kill 100 monsters of any type.	Увійшовши, убий 100 будь-яких монстрів.
+Hello, Adventurer	Привіт, шукачу пригод
+I am Radimir from the Illusion Investigation.	Я Радимир із Дослідження ілюзій.
+I'm sent to such a dreary place, and honestly, I'm very afraid	Мене послали в таке похмуре місце, і, чесно кажучи, мені дуже страшно
+The weather is nice	Гарна погода
+I'm a Terrian from the Illusion Investigation Corps.	Я Терріан із Корпусу дослідження ілюзій.
+What do you think about the theory of reincarnation, adventurer?	Що ти думаєш про теорію переродження, шукачу пригод?
+It seems that a phenomenon very close to the theory of reincarnation I believe is appearing in illusions.	Схоже, в ілюзіях з'являється явище, дуже близьке до теорії переродження, у яку я вірю.
+To investigate it, I became a member of the Illusion Investigation Team.	Щоб дослідити його, я вступив до Команди дослідження ілюзій.
+In order to determine the individual recovery rate, we need to reduce the number of monsters as quickly as possible.	Щоб визначити індивідуальну швидкість відновлення, треба якомога швидше зменшити кількість монстрів.
+Please return after defeating 100 monsters of any type in the Twisted Labyrinth Forest Dungeon accessible through the entrance in front of here.	Будь ласка, повертайся, перемігши 100 будь-яких монстрів у підземеллі Звивистого лісового лабіринту, куди веде вхід переді мною.
+[Carbonated Water Vending Machine]	[Автомат газованої води]
+The Juno Monster Society is literally a monster research facility in Juno.	Товариство монстрів Juno — це буквально заклад досліджень монстрів у Juno.
+Now, where shall we take you?	Отже, куди тебе відвезти?
+It's for the world, don't you go?	Це ж для світу, не підеш?
+Aren't you going? It's for the public good!	Не підеш? Це ж для загального блага!
+What...? I'm not going to subjugate!!!	Що...? Я не піду винищувати!!!
+Oh, aren't you going?	О, не йдеш?
+Bye-bye~ See you next time.	Па-па~ До наступного разу.
+I'll see you next time. Have a nice trip..	До наступного разу. Гарної подорожі..
+I want to go too. Goodbye then.	Я теж хочу піти. Тоді до побачення.
+Alberta Express is departing. Good work~	Експрес до Alberta відправляється. Гарної роботи~
+Please kill 80 monsters that inhabit this field.	Будь ласка, убий 80 монстрів, що живуть на цьому полі.
+Listen to the situation	Вислухати про ситуацію
+Recently, the number of monsters is increasing in some areas, including around this area.	Останнім часом кількість монстрів зростає в деяких місцевостях, зокрема довкола цієї.
+It already means that you can't control the object naturally.	Це вже означає, що природним шляхом їх не стримати.
+To prevent further colonization from expanding, our Juno Monster Society has planned a massive subjugation.	Щоб колонії не розросталися далі, наше Товариство монстрів Juno запланувало масштабне винищення.
+No matter how many adventurers visit, it's a big deal if you come down to where people live...	Хоч скільки шукачів пригод приходить, буде велика біда, якщо вони спустяться туди, де живуть люди...
+So, can I ask you to subdue me?	То чи можу я попросити тебе їх приборкати?
+If you kill 80 monsters in this Veins Field, this field that I can see, our society will recognize your achievements and give you experience points.	Якщо вб'єш 80 монстрів на цьому полі Veins, яке я бачу, наше товариство визнає твої досягнення й дасть тобі очки досвіду.
+The nearest place here is ^0033FFVeins^000000,	Найближче місце звідси — ^0033FFVeins^000000,
+Hello, adventurer! I'm Kantu from the Juno Monster Society.	Привіт, шукачу пригод! Я Канту з Товариства монстрів Juno.
+I can't help it.	Нічого не вдієш.
+I'm sorry	Вибач
+What are you, a baby?	Ти що, немовля?
+I'm not here to babysit. Get lost!	Я тут не няньчитися. Забирайся!
+If you want to see him, you should prepare for a long journey.	Якщо хочеш його побачити, готуйся до довгої подорожі.
+What kind of Magic Book do you want?	Яку Чарівну книгу ти хочеш?
+You already have that Magic Book. You can't borrow a new book until you return the current one.	У тебе вже є ця Чарівна книга. Не можна позичити нову, поки не повернеш поточну.
+Don't you know how many others would want the book you already have? It's a bit selfish to want more than one, you know.	Хіба ти не знаєш, скільки інших хочуть книгу, яка вже в тебе? Трохи егоїстично хотіти більше однієї, знаєш.
+Thank you for your deposit. The book's return date is written on the lending card on the back cover of the book. Please try not to lose or damage the book and avoid paying compensation.	Дякую за заставу. Дату повернення книги вказано в читацькій картці на задній обкладинці. Будь ласка, намагайся не загубити й не пошкодити книгу, щоб не платити компенсацію.
+The Intermediate and Superior Magic Books must be returned upon borrowing the Ultimate Magic Book. Remember that you're just borrowing them, so make sure you take good care of those books.	Позичаючи Найвищу Чарівну книгу, треба повернути Середню й Вищу Чарівні книги. Пам'ятай, що ти їх лише позичаєш, тож добре дбай про ці книги.
+You know what to do, don't you? Find information about the artifact in the El Dicastes archive, using everything in your power.	Ти ж знаєш, що робити, так? Знайди відомості про артефакт в архіві El Dicastes, використавши все, що можеш.
+Afterwards, create and bring me the artifact. We'll talk about creating the Magic Book afterwards.	Потім створи й принеси мені артефакт. Про створення Чарівної книги поговоримо потім.
+You can't do this if you're busy...	Якщо ти зайнятий, нічого не вийде...
+Ah, after all, the living do not hear that sound. This is my agony only known to the dead...	А, зрештою, живі не чують цього звуку. Це моя мука, відома лише мертвим...
+Play the <NAVI>[piano]<INFO>nif_dun01,140,202,0,101,0</INFO></NAVI>	Зіграй на <NAVI>[піаніно]<INFO>nif_dun01,140,202,0,101,0</INFO></NAVI>
+of the banquet hall of the dead.	бенкетної зали мертвих.
+There is no such thing as a song request.	Замовлень на пісні не буває.
+Huh, huh, I can hear the bomb head dusting all the way up to here.	Ха, ха, я чую, як вибухоголові замітають аж сюди.
+Thanks to you, I will sleep well today.	Завдяки тобі сьогодні я добре спатиму.
+Thank you. See you again tomorrow.	Дякую. До завтра.
+Kyak-kyak-kyak-kyak-kyak-kyak-kyak, what did you really do?	Кьяк-кьяк-кьяк-кьяк-кьяк-кьяк-кьяк, що ти насправді зробив?
+Of course not. They will come again tomorrow.	Звісно, ні. Завтра вони знову прийдуть.
+Thank you. See you tomorrow.	Дякую. До завтра.
+A <NAVI>[ghost talking]<INFO>nif_dun02,37,221,0,101,0</INFO></NAVI>	<NAVI>[Привид, що говорить]<INFO>nif_dun02,37,221,0,101,0</INFO></NAVI>
+and <NAVI>[snoring]<INFO>nif_dun02,249,221,0,101,0</INFO></NAVI>	і <NAVI>[хропіння]<INFO>nif_dun02,249,221,0,101,0</INFO></NAVI>
+inside the banquet hall of the dead, twist your nose.	у бенкетній залі мертвих аж у носі крутить.
+You need to calm them down.	Треба їх заспокоїти.
+I hope the soldier will find her before she goes deep inside the ruined village.	Сподіваюся, солдат знайде її, перш ніж вона зайде глибоко в зруйноване селище.
+Please go to the cave and see if Muyeon and the soldier are outside already.	Будь ласка, піди до печери й подивися, чи Муйон і солдат уже вийшли.
+A young scholar followed the soldier, but she doesn't seem reliable at all.	За солдатом пішов молодий учений, але на нього зовсім не можна покластися.
+Talk to the scholar, maybe he could give you an information on the situation.	Поговори з ученим, може, він розкаже, що відбувається.
+I hope everything will be okay.	Сподіваюся, все буде гаразд.
+Go with him.	Піти з ним.
+Go separately.	Піти окремо.
+Why don't you go talk to her?	Чому б тобі не поговорити з нею?
+I'll talk to the Elders.	Я поговорю зі Старійшинами.
+If you're looking for the teacher, she's in the other room.	Якщо шукаєш учительку, вона в іншій кімнаті.
+Accept.	Прийняти.
+Adventurer, welcome back! I've been waiting for you for so long! Did you bring the things I asked? Come on, let me see them!	Шукачу пригод, з поверненням! Я так довго на тебе чекав! Ти приніс те, що я просив? Ну ж бо, покажи!
+Let me hear it.	Дай послухати.
+Not a problem. Just let me know when you are ready.	Без проблем. Просто скажи, коли будеш готовий.
+Oh, and it'll be great if you also can get rid of ^0000cd10 Sweet Nightmares^000000. I want to know how that'll affect dreams. Thank you!	О, і буде чудово, якщо ти також позбудешся ^0000cd10 Sweet Nightmare^000000. Хочу знати, як це вплине на сни. Дякую!
+Adventurer, I've been waiting for you! Did you get what I asked?	Шукачу пригод, я на тебе чекав! Ти дістав те, що я просив?
+Hunting Poison Spore	Полювання на Poison Spore
+Hunting Smokie	Полювання на Smokie
+Gather Bones	Зібрати кістки
+Anyway, I will be here waiting for you. Please come back when you finish the mission!	Хай там як, я чекатиму тут. Будь ласка, повертайся, коли виконаєш місію!
+Ah ha! I got it!	Ага! Зрозумів!
+It arrived much faster than I thought. I want to test it right away!	Прибуло набагато швидше, ніж я думав. Хочу одразу випробувати!
+Would you like to accept this mission?	Бажаєш прийняти цю місію?
+Do not accept the mission.	Не приймати місію.
+These missions are not fit for my level. I should look for other missions.	Ці місії не для мого рівня. Треба пошукати інші.
+I have successfully accepted the mission. I have to come back and confirm my work after I complete the mission.	Я успішно прийняв місію. Треба повернутися й підтвердити роботу, коли виконаю місію.
+This mission doesn't have time limits.	Ця місія не має обмежень у часі.
+You have an on-going mission. Would you like to check the details?	У тебе є поточна місія. Переглянути подробиці?
+Check the details.	Переглянути подробиці.
+I have done pretty well for the mission. Should I report it now?	Я непогано впорався з місією. Доповісти зараз?
+Report the mission.	Доповісти про місію.
+Do not report it yet.	Поки не доповідати.
+You have completed the mission. Get rewards.	Ти виконав місію. Отримай нагороду.
+- right level can read -	- може прочитати відповідний рівень -
+- Try to find a board -	- Спробуй знайти дошку, -
+- that suits your level. -	- що відповідає твоєму рівню. -
+Turn in quest.	Здати квест.
+You've received EXP for finishing the quest.	Ти отримав EXP за виконання квесту.
+-You need to have an-	-Тобі потрібен-
+-^4d4dff'Eden Group Mark'^000000-	-^4d4dff«Eden Group Mark»^000000,-
+-to receive these missions.-	-щоб отримати ці місії.-
+Just walk away.	Просто піти.
+^0000FFEden Group^000000 missions?	Місії ^0000FFEden Group^000000?
+How can I be a member of the ^0000FFEden Group^000000?	Як стати членом ^0000FFEden Group^000000?
+::The Eden Group Missions	::Місії Eden Group
+::are basically missions	::— це, по суті, місії,
+::requested by	::які замовляють
+::people from all around the kingdom.	::люди з усього королівства.
+::We just categorize them.	::Ми просто їх упорядковуємо.
+::In the Eden Group,	::В Eden Group
+::we sorted out the missions	::ми розподілили місії
+::according to the level of difficulty.	::за рівнем складності.
+::According to this level,	::Відповідно до рівня
+::you can find	::ти можеш знайти
+::missions that	::місії, які
+::suit you.	::тобі підходять.
+::When you are done,	::Виконавши,
+::you can come back	::можеш повернутися
+::to the mission board.	::до дошки місій.
+::Then you will be	::Тоді ти отримаєш
+::rewarded!!	::нагороду!!
+::Simple, isn't it!!	::Просто, правда!!
+::No commission required!!	::Без жодної комісії!!
+::You can become a member	::Стати членом
+::of the Eden Group	::Eden Group можна в
+::to ^0000FFLaime Evenor^000000,	::^0000FFЛайм Евенор^000000,
+::who is waiting on the 1st floor.	::яка чекає на 1-му поверсі.
+::If you become a member,	::Ставши членом,
+::you will get an	::ти отримаєш
+::"^006400Eden Group Mark^000000".	::"^006400Eden Group Mark^000000".
+::Then you will be able	::Тоді ти зможеш
+::to see the mission board.	::бачити дошку місій.
+:: You cannot proceed in	:: Ти не можеш продовжити
+:: The registration to the mission	:: Реєстрацію на місію
+:: is cancelled.	:: скасовано.
+:: You added information	:: Ти додав відомості
+:: about the mission	:: про місію
+:: on the mission board.	:: на дошку місій.
+:: You've got a	:: Ти отримав
+:: salutary experience.	:: корисний досвід.
+There are several requests on this board.	На цій дошці кілька завдань.
+^8B4513Turtle Island^000000	^8B4513Острів Черепахи^000000
+^8B4513Turtle Island^000000.	^8B4513Острів Черепахи^000000.
+^8B4513Expansion Cities^000000	^8B4513Міста розширення^000000
+You need to wait 3 hours before you can take this mission again.	Щоб знову взяти цю місію, треба зачекати 3 години.
+You have completed the hunting.	Ти завершив полювання.
+Please accept this reward as a compensation.	Будь ласка, прийми цю нагороду як винагороду.
+I'll hunt them.	Я вполюю їх.
+When you have completed the mission, post it on this board and collect your reward.	Виконавши місію, повідом про це на цій дошці й забери нагороду.
+Hunting Quests	Квести на полювання
+Please clear ^FF000022 Arclouse^000000.	Будь ласка, винищ ^FF000022 Arclouse^000000.
+You just finished a request. Adventure is important but taking a rest is important too. There will always be a request waiting for.	Ти щойно виконав завдання. Пригоди важливі, але й відпочинок важливий. Завдання завжди чекатиме.
+Please clear ^FF000030 Snowier^000000 on the second floor of Ice dungeon.	Будь ласка, винищ ^FF000030 Snowier^000000 на другому поверсі Крижаного підземелля.
+A client showed a wonderful dance to a lover. One day, they were attacked from a Deleter while they are dancing in the magma dungeon.	Клієнтка показала коханому чудовий танець. Одного дня, коли вони танцювали в підземеллі магми, на них напав Deleter.
+The attack ruined their dance and eventually their relationship because the guy blamed the girl for being attacked.	Напад зіпсував їхній танець, а зрештою й стосунки, бо хлопець звинуватив дівчину в нападі.
+Now she blames the Deleters so she has made this request. Please clear ^FF000030 Flying Deleter^000000.	Тепер вона звинувачує Deleter і подала це замовлення. Будь ласка, винищ ^FF000030 Flying Deleter^000000.
+I need information and document no matter what happens. Come back to me after dealing with ^FF000030 Raydric^000000's.	Мені потрібні відомості й документи хоч би що. Повертайся, розібравшись із ^FF000030 Raydric^000000.
+I need information and document no matter what happens. Come back to me after dealing with ^FF000030 Khalitzburg's^000000	Мені потрібні відомості й документи хоч би що. Повертайся, розібравшись із ^FF000030 Khalitzburg^000000
+How do you feel of dealing with tough monsters? Good documents and good experience to you as well.	Як тобі боротися з сильними монстрами? Добрі документи й добрий досвід і тобі.
+Please tell me the story after dealing with them one by one. They will be important documents...	Будь ласка, розкажи історію, розібравшись із ними по одному. Це будуть важливі документи...
+I'm only talking to base level ^FF0000121-130^000000 adventurers.	Я говорю лише з шукачами пригод базового рівня ^FF0000121-130^000000.
+I think I finished today's performance. I can not relax... What if monsters show up suddenly?	Здається, сьогоднішній виступ я закінчив. Не можу розслабитися... А раптом з'являться монстри?
+Do you know an angel that turned into a monster? I do not know if it was an angel or not. But its appearance was an angel.	Ти знаєш ангела, що перетворився на монстра? Не знаю, чи то був ангел. Але виглядав він як ангел.
+It will be more dangerous than you think. But the story must be conveyed.	Це буде небезпечніше, ніж ти думаєш. Але історію треба передати.
+You can find them near somewhere in the east at Scaraba Hall.	Їх можна знайти десь на сході в Залі Скараби.
+Are you done?	Ти закінчив?
+Let me see.	Дай подивлюся.
+[Old Adventurer]	[Старий шукач пригод]
+Come back when you need a warp.	Повертайся, коли знадобиться телепорт.
+enough zeny for the Teleport	досить zeny на послугу
+Service. The fee to teleport	телепортації. Плата за телепорт
+No, wait not yet.	Ні, стривай, ще ні.
+You don't have enough of that to get 1 Eden Merit Badge. Lets start over!	Цього не вистачить, щоб отримати 1 Eden Merit Badge. Почнімо спочатку!
+Well that is OK, if you want to see what I offer just ask!	Нічого, якщо захочеш подивитися, що я пропоную, просто спитай!
+[Gramps]	[Дідусь]
+Thank you for using the Kafra Service.	Дякуємо, що скористалися Службою Kafra.
+Later then...	Тоді пізніше...
+Participate in the training.	Узяти участь у навчанні.
+Now you are adapting.	Тепер ти пристосовуєшся.
+Completed step 1.	Етап 1 завершено.
+Can you see a large blue gate next to the board?	Бачиш велику синю браму біля дошки?
+Go inside then keep walking until the end of the right passage. There is an equipment storage there.	Увійди всередину й іди до кінця правого проходу. Там склад спорядження.
