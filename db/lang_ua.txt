@@ -101457,3 +101457,303 @@ Ancient Mummy research	Дослідження Ancient Mummy
 Geffenia survey	Огляд Geffenia
 Juperos survey	Огляд Juperos
 Fragment and Rusty Screw collecting.	Збір Fragment і Rusty Screw.
+Ancient Mummy's research is still ongoing.	Дослідження Ancient Mummy ще триває.
+If I finish researching, the first thing I'm going to do is eat a 10 year aged strawberry pudding...	Коли закінчу дослідження, найперше з'їм полуничний пудинг 10-річної витримки...
+To finish my research I need you to hunt some Ancient Mummy.	Щоб завершити дослідження, мені треба, щоб ти вполював кількох Ancient Mummy.
+Did a good job. Fantastic strawberry pudding is not easy to make. Trust me. I will let thee taste it someday soon.	Добра робота. Чудовий полуничний пудинг зробити нелегко. Повір мені. Незабаром я дам тобі його скуштувати.
+Things are supposed to go bad. Most of them but people want to keep and preserve food for a long time. 	Речі зазвичай псуються. Більшість, але люди хочуть довго зберігати їжу. 
+Have you even seen the bandage that Ancient Mummy are wound up in? They last even for centuries at a time.	Ти бачив бинти, якими обмотані Ancient Mummy? Вони зберігаються століттями.
+I guess it is rotten but we can make big money if this research goes well. Preservatives can make a strawberry pudding that does not go bad with time.	Мабуть, вони гнилі, але якщо дослідження вдасться, ми можемо добре заробити. Консерванти дозволять зробити полуничний пудинг, що не псується з часом.
+This research is necessary so that I can make my strawberry pudding.	Це дослідження потрібне, щоб я могла зробити свій полуничний пудинг.
+Geffenia's research has just started. It is beginning so go slowly. Lets research.	Дослідження Geffenia щойно почалося. Це лише початок, тож не поспішаймо. Досліджуймо.
+I do not expect a lot because it is very dangerous and not easy to access.	Я не чекаю багато, бо це дуже небезпечно й туди нелегко потрапити.
+This request is attempting to an adventurer who used to enjoy it. Simple! Fun! Worthy experience!	Це замовлення для шукача пригод, якому таке до вподоби. Просто! Весело! Цінний досвід!
+You are more talented than I thought. If you found a tact, I will request to you for next time as well. This research is up to you.	Ти талановитіший, ніж я думала. Якщо знайдеш підхід, я й наступного разу звернуся до тебе. Це дослідження залежить від тебе.
+This is pre-survey for precious research because Geffenia is easy to access.	Це попередня розвідка для цінного дослідження, бо в Geffenia легко потрапити.
+The request starts from how to find a way in. Please take a look what kind of monsters are in there. first of all, start by hunting ^FF000010^000000 Incubus, Succubus and Violy. Then lets research the details later.	Замовлення починається з того, як знайти вхід. Подивись, які там монстри. Спершу вполюй по ^FF000010^000000 Incubus, Succubus і Violy. А подробиці дослідимо згодом.
+Try to start from Geffen fountain, if you want more information.	Якщо хочеш більше відомостей, почни з фонтана Geffen.
+They all look the same for me.\tI should research harder.	Як на мене, вони всі однакові.
+There is one more reason why many adventurers are sent to Juperos and that is my real request.	Є ще одна причина, чому в Juperos посилають багато шукачів пригод, і це моє справжнє замовлення.
+If you go to Juperos? I wish you to take a request about ^FF0000Venatus^000000.	Якщо підеш у Juperos? Хотіла б, щоб ти взяв замовлення щодо ^FF0000Venatus^000000.
+You are not confused? I still do not know yet. What is the difference? Anyway good job.	Ти не заплутався? Я досі не знаю. Яка різниця? Хай там як, добра робота.
+The remains of ancient, Juperos is mysterious. There are lots of ^FF0000secrets^000000. But this is yet again a simple monster research survey.	Руїни давнини, Juperos — таємниче місце. Там багато ^FF0000таємниць^000000. Але це знову просте дослідження монстрів.
+The monster ^FF0000Venatu^000000 in juperos has 4 types of colors. Which means there are four types of monsters.	Монстр ^FF0000Venatu^000000 у Juperos має 4 кольори. Тобто це чотири види монстрів.
+I thought they are the same because they look the same. Is it only me? I can not distinguish. Hunt 30 of each Green, Orange and Blue ones just to be sure.	Я думала, вони однакові, бо однаково виглядають. Це лише я так? Я не можу розрізнити. Вполюй по 30 зелених, помаранчевих і синіх, щоб напевно.
+It wil not be easy to be alone. But looking for a fellow for adventure is what an adventurer does.	Самому буде нелегко. Але пошук товаришів для пригод — це те, що робить шукач пригод.
+I will make anything better than you imagine.	Я зроблю все краще, ніж ти уявляєш.
+Thank you. You will appreciate me if my research is completed.	Дякую. Ти ще оціниш мене, коли моє дослідження завершиться.
+You can find ^FF0000Fragment and Rusty Screw^000000 in juperos everywhere. Most of the monsters have it.	^FF0000Fragment і Rusty Screw^000000 у Juperos можна знайти всюди. Вони є в більшості монстрів.
+I know it is not easy but I wish thee to take this request. Please.	Знаю, це нелегко, але хотіла б, щоб ти взяв це замовлення. Будь ласка.
+Juperos is intense and mysterious. When he showed up, It seems like it is not Midgard.	Juperos — напружене й таємниче місце. Коли він з'явився, здавалося, що це не Midgard.
+It is core research. I need to know who he is. That will be amazing. Can you bring me 10 ^FF0000Fragment^000000 and 20 ^FF0000Rusty Screw^000000?	Це ключове дослідження. Мені треба знати, хто він. Це буде дивовижно. Можеш принести мені 10 ^FF0000Fragment^000000 і 20 ^FF0000Rusty Screw^000000?
+I do not know how many drops you can carry but I want as many as you can. May I ask you to bring 10 ^FF0000Fragment^000000 and 20 ^FF0000Rusty Screw^000000?	Не знаю, скільки здобичі ти можеш нести, але хочу якомога більше. Можна попросити тебе принести 10 ^FF0000Fragment^000000 і 20 ^FF0000Rusty Screw^000000?
+The request for researching monsters seem to easy for you.	Схоже, замовлення на дослідження монстрів для тебе надто прості.
+There is nothing I can do because these are the rules of the Eden Group.	Нічого не вдієш, такі правила Eden Group.
+There is someone who strongly wishes you to solve your request.	Є хтось, хто дуже хоче, щоб ти виконав його замовлення.
+It is a little bit inconvenient. I will read to you politely ^FF0000again^000000 in public.	Це трохи незручно. Я ^FF0000знову^000000 ввічливо прочитаю тобі все прилюдно.
+Do not worry, I will treat you like a slave if we meet outside of Eden Group or if you tell anyone I was nice to you.	Не хвилюйся, якщо ми зустрінемося поза Eden Group чи ти комусь скажеш, що я була з тобою мила, я поводитимуся з тобою як із рабом.
+Just because I'm being nice now doesn't mean we're automatically friends though.	Те, що я зараз мила, ще не робить нас друзями.
+Do you want to know something? I am busy researching.	Хочеш щось дізнатися? Я зайнята дослідженнями.
+It is fine day for researching. It is always fun to talk to someone of sufficient intelligence.	Чудовий день для досліджень. Завжди приємно поговорити з кимось достатньо розумним.
+^0000ffFriends^000000 story	Історія про ^0000ffдрузів^000000
+Something to research	Щось для дослідження
+Orange beard gluey mushroom...	Помаранчевий бородатий клейкий гриб...
+Finish conversation	Закінчити розмову
+I found a familiar face since I arrived to Eden Group with this request. ^ff0000Rohtert^000000 is the one.	Відколи я прибула в Eden Group із цим замовленням, побачила знайоме обличчя. Це ^ff0000Rohtert^000000.
+I used to join clubs that researched rare monsters. I heard it became a guild and anyway I met him there.	Колись я ходила в клуби, що досліджували рідкісних монстрів. Чула, що один став гільдією, і там я його й зустріла.
+I look younger but I am like his sister. There was so many things that happened in that club. However, I shouldn't go on and on about it. I might tell you later when we have time.	Я виглядаю молодшою, але я йому як сестра. У тому клубі багато всього було. Утім, не буду розводитися. Може, розповім згодом, коли буде час.
+I found a familiar face since I arrived to Eden Group with this request. Do you see the guy ^FF0000Rohtert^000000 with white hair near the entrance?	Відколи я прибула в Eden Group із цим замовленням, побачила знайоме обличчя. Бачиш хлопця ^FF0000Rohtert^000000 із білим волоссям біля входу?
+Now that he's grown up... well he used to follow me calling me his sister. By the way where is the blue hat guy who used to stick to him like glue. Did they have a fight?	Тепер він дорослий... а колись ходив за мною й називав сестрою. До речі, де той хлопець у синьому капелюсі, що прилип до нього як смола? Вони посварилися?
+That blue hat guy... He used to annoy me even at the club. If I see him again I just might smack him...	Той хлопець у синьому капелюсі... Він дратував мене ще в клубі. Якщо побачу його знову, можу й вліпити йому...
+I used to talk to Rohtert from time to time while researching. There was a lot of things to talk about ever since I left the guild.	Під час досліджень я час від часу розмовляла з Rohtert. Відколи я пішла з гільдії, нам було про що поговорити.
+I think the guild is still around since there were so many members even when I was there.	Гадаю, гільдія ще існує, бо навіть за мене там було стільки членів.
+I even heard that blue hat guy made himself a guild master. Imagine that fool being a master oh ho ho ho.	Я навіть чула, що той у синьому капелюсі став майстром гільдії. Уяви собі цього дурня майстром, о-хо-хо-хо.
+I research monsters. Especially their features, personality, spleens, locations and relationship with other monsters. Etc.	Я досліджую монстрів. Особливо їхні риси, характер, селезінки, місця проживання, стосунки з іншими монстрами тощо.
+Researching these magic items there is more to it than just having them in your possession.	У дослідженні цих магічних предметів важливо не лише ними володіти.
+My plan so far is like this. Extracted magic from the Mystic Horn is compressed by the Fragments and Screws. Then I will input the ancient information which was written in the Bloody Pages.	Поки мій план такий. Видобуту з Mystic Horn магію стискаємо за допомогою Fragment і Screw. Потім я внесу давні відомості, записані на Bloody Page.
+I'm hoping to create some type of small hand-held storage device.	Сподіваюся створити якийсь невеликий ручний пристрій для зберігання.
+I wil be rich if I complete this research! I am sure.	Якщо завершу це дослідження, я розбагатію! Я певна.
+Well do you remember my personal research I mentioned before? It is not easy even I tried to develop...	Пам'ятаєш моє особисте дослідження, про яке я казала? Навіть мені нелегко його розробити...
+I tried to make a magic device that you can hold in your hand.	Я намагалася зробити магічний пристрій, який можна тримати в руці.
+No. I can not give up for this. I will make it.	Ні. Я не можу від цього відмовитися. Я його зроблю.
+Orange mushroom? I do not know.	Помаранчевий гриб? Не знаю.
+Do not worry. Ok, maybe worry because mushrooms could be growing in your body. I will get rid of it if you help me to research. It will be dangerous if it takes longer time.	Не хвилюйся. Гаразд, може, й хвилюйся, бо в тобі можуть рости гриби. Я позбавлю тебе від них, якщо допоможеш із дослідженням. Якщо затягнути, буде небезпечно.
+... orange shiitake gluey mushroom?	... помаранчевий клейкий гриб шиітаке?
+Let me see. It might be dangerous.	Дай-но гляну. Це може бути небезпечно.
+You helped me to research so let me help you! I will get rid of your mushroom spore infection.	Ти допоміг мені з дослідженням, тож дозволь допомогти тобі! Я позбавлю тебе від зараження грибними спорами.
+...hee hee...	...хі-хі...
+Hmmph, You are so naive. Did you believe it? Sticky.. some kind of mushroom is growing in your body? Hahaha	Хм, який ти наївний. Ти повірив? Клейкий.. якийсь гриб росте у твоєму тілі? Ха-ха-ха
+It was just a joke. A little joke between friends.	Це був лише жарт. Невеличкий жарт між друзями.
+I am sorry if you are upset. You made it too easy...	Вибач, якщо ти засмутився. Ти зробив це надто легким...
+You are funnier than I thought. Do not worry. That mushroom does not exist.	Ти кумедніший, ніж я думала. Не хвилюйся. Такого гриба не існує.
+Please help me there are so many things to research.	Будь ласка, допоможи мені, стільки всього треба дослідити.
+I hope you have a good time	Сподіваюся, ти добре проведеш час
+Who the hell are you? Get out of here!	Хто ти в біса такий? Забирайся звідси!
+What? do not bother me. I am busy now.	Що? Не заважай мені. Я зараз зайнятий.
+You got a request from that little girl? The small, talktive and half-naked one over there?	Ти отримав замовлення від тієї дівчинки? Тієї маленької, балакучої й напівголої он там?
+Say yes.	Сказати «так».
+Avoid answering.	Ухилитися від відповіді.
+No. I do not care It will be fine if you stepped into this room not because you are lost. I need anyone except that kind of fool.	Ні. Мені байдуже. Добре, якщо ти зайшов у цю кімнату не тому, що заблукав. Мені потрібен будь-хто, окрім такого дурня.
+Please listen to me, I will offer you an attractive suggestion.	Вислухай мене, я запропоную тобі привабливу пропозицію.
+I am ^ff0000Melody - Jack!^000000 The best man with best dagger skills.	Я ^ff0000Melody - Jack!^000000 Найкращий майстер кинджала.
+Melody-Jack swipes a dagger in your direction.	Melody-Jack махає кинджалом у твій бік.
+I am qualified to take secret missions. And right now you're in luck.	Я маю право брати таємні місії. І зараз тобі пощастило.
+It seems that I have to lose one mission, deal and promise, I can not take it right now.	Схоже, мені доведеться відмовитися від однієї місії, угоди й обіцянки, я не можу взятися за неї зараз.
+Take my mission and solve the request of Aigu. I will compensate you.	Візьми мою місію й виконай замовлення Aigu. Я тобі заплачу.
+Our deal will be kept as a secret to Aigu. If you do not have 9 lives. Lets start.	Наша угода залишиться таємницею для Aigu. Якщо в тебе немає 9 життів. Почнімо.
+Show me the requests!	Покажи замовлення!
+Make small-talk.	Побалакати.
+What? Are you interested in me?	Що? Я тебе цікавлю?
+I am interested.	Цікавиш.
+About requests	Про замовлення
+About a deal	Про угоду
+What is a promise?	Що таке обіцянка?
+Well go away. I have no interest in you.	Ну то йди геть. Ти мене не цікавиш.
+I cannot stop it because of my bad credit. It drives me crazy.	Я не можу цього припинити через свою погану репутацію. Це зводить мене з розуму.
+I am lucky to make a double contract with an adventurer like you. They are not included in our contract.	Мені пощастило укласти подвійну угоду з таким шукачем пригод, як ти. Вони до нашої угоди не входять.
+To be honest I don't think there is anyone worthy of trust. Trust or promises are both silly.	Чесно кажучи, не думаю, що комусь можна довіряти. Довіра й обіцянки — дурниці.
+I trust only me and my deal. Trust or promises are empty if they ar broken but if a deal is broken there is compensation or revenge.	Я довіряю лише собі й своїй угоді. Довіра чи обіцянки — порожні, якщо їх порушено, а за порушену угоду є компенсація чи помста.
+Who're all of these kids?	Хто всі ці діти?
+I came out for nothing but I am supposed to fulfill my duty. I don't owe anyone a thing.	Я вийшов задарма, але мушу виконати свій обов'язок. Я нікому нічого не винен.
+Oh, I made a mistake. You are not the level of adventurer I am looking for. I'm looking for base level 99 (job 70) to 130 adventurers.	О, я помилився. Ти не того рівня шукач пригод, якого я шукаю. Я шукаю шукачів пригод базового рівня від 99 (професія 70) до 130.
+I do not like it but a deal is a deal. Please come back after clearing monsters in the places where Aigu asked to search.	Мені це не до вподоби, але угода є угода. Будь ласка, повертайся, коли знищиш монстрів там, де Aigu просила пошукати.
+Thanatos Tower related 	Щодо Thanatos Tower 
+Rachel Shrine related 	Щодо Rachel Shrine 
+Nameless Island related 	Щодо Nameless Island 
+Abyss Lake related 	Щодо Abyss Lake 
+Thanatos tower is the most annoying place. Do not worry about your compensation. I keep my word.	Thanatos Tower — найнеприємніше місце. Не хвилюйся за свою винагороду. Я тримаю слово.
+I think I finished today's performance. I cannot relax what if monsters show up suddenly.	Гадаю, на сьогодні мій виступ закінчено. Не можу розслабитися — раптом монстри з'являться.
+I do not like that creature not because Aigu doesn't like them... How dare you? Who is punishing whom?	Я не люблю цю істоту не тому, що її не любить Aigu... Як ти смієш? Хто кого карає?
+These are some of the most dangerous creatures in the world. These creatures deserve no justice.	Це одні з найнебезпечніших створінь у світі. Ці створіння не заслуговують на справедливість.
+Of course you can trust me. Because I believe in real deals. Lets sweep the creatures away.	Звісно, мені можна довіряти. Бо я вірю в справжні угоди. Змітімо цих створінь.
+Did you clear them? So that does not bother that little boy for a day. Good job.	Ти їх знищив? Отже, той хлопчик на день спокійний. Добра робота.
+As you know, Thanatos Tower is where Aigu cares the most. It is the most dangerous place in some ways.	Як ти знаєш, Thanatos Tower найбільше хвилює Aigu. У певному сенсі це найнебезпечніше місце.
+Please clear monsters to help Aigu. Amateurs will make things messy.	Будь ласка, знищ монстрів, щоб допомогти Aigu. Аматори лише наплутають.
+There must be a lot of them. Do not forget to keep this a secret. 	Їх, мабуть, багато. Не забудь тримати це в таємниці. 
+The building does not seem to be designed by human beings and a strange melody is always playing there.	Будівлю, схоже, проєктували не люди, і там завжди грає дивна мелодія.
+Do not fall into the mood of the melody because that can be your last song you hear.	Не піддавайся настрою мелодії, бо це може бути остання пісня, яку ти почуєш.
+Remember, there is strange music as sharp as knife to kill people in the world.	Пам'ятай, у світі є дивна музика, гостра як ніж, що вбиває людей.
+Have you ever heard the melody they are playing? You will have a chance if that little boy begins to play the performance again.	Ти колись чув мелодію, яку вони грають? У тебе буде нагода, якщо той хлопчик знову почне виступ.
+Beautiful melody. Maybe it sounds beautiful because creatures are playing.	Гарна мелодія. Може, вона звучить гарно, бо її грають створіння.
+However that is another obstacle. A deal is prior to personal interest anytime. So clear Lady Solace.	Утім, це ще одна перешкода. Угода завжди важливіша за особисті інтереси. Тож знищ Lady Solace.
+We are just keeping our end of the deal. Clear those creatures now.	Ми лише дотримуємося своєї частини угоди. Знищ цих створінь зараз.
+Do not panic due to beautiful appearances regardless if it is an angel or a creature. You should do your job.	Не панікуй через гарну зовнішність, хай то ангел чи створіння. Ти маєш робити свою справу.
+Everything has its time. Maybe you requested this because that time has come.	Усьому свій час. Можливо, ти попросив це, бо цей час настав.
+Good. Let me know if someone is looking for me. If so, I might need to change the details of the deal.	Добре. Скажи мені, якщо хтось мене шукатиме. Якщо так, можливо, доведеться змінити умови угоди.
+I don't care if it is a real angel or just a creature. Clear Mistress of Shelter.	Мені байдуже, справжній це ангел чи просто створіння. Знищ Mistress of Shelter.
+Dying flowers fall down by rain and wind. That is what you have to do.	Зів'ялі квіти опадають від дощу й вітру. Ось що ти маєш зробити.
+I finished my performance for today. I can not relax what if monsters show up suddenly.	На сьогодні я свій виступ закінчив. Не можу розслабитися — раптом монстри з'являться.
+You may have felt they are watching once you stepped into the upper area of Thanatos Tower.	Ти, мабуть, відчув, що за тобою стежать, щойно ступив у верхню частину Thanatos Tower.
+Dame of Sentinel is not easy to handle so be sure to be ready to fight.	З Dame of Sentinel нелегко впоратися, тож будь готовий до бою.
+It is a fine day to die. It will be you or them so do your best.	Гарний день, щоб померти. Або ти, або вони, тож старайся.
+You look fine. Maybe you are better than I thought? I did not check with my eyes though.	Ти виглядаєш нормально. Може, ти кращий, ніж я думав? Хоча я на власні очі не перевіряв.
+You will meet them if Aigu requests. The Dame of Sentinels.	Ти зустрінеш їх, якщо Aigu попросить. Dame of Sentinel.
+I wish they are cleared as well for her to request this adventure easily.	Хотів би я, щоб і їх знищили, щоб вона могла легко замовити цю пригоду.
+A request for a request... Whatever.	Замовлення на замовлення... Байдуже.
+Aigu's adventure leads to Rachel Shrine. Okay... It is not strange if ^FF0000that human^000000 Aigu looking for is found anywhere.	Пригода Aigu веде до Rachel Shrine. Гаразд... Не дивно, якщо ^FF0000ту людину^000000, яку шукає Aigu, знайдуть будь-де.
+Vanberk and Isilla	Vanberk і Isilla
+Agav and Echio	Agav і Echio
+You may take a rest for a day. You cleared enough but fanatic is increased.	Можеш на день відпочити. Ти знищив досить, але фанатиків побільшало.
+Someone who believes they are right are the most dangerous. This world is full of fools.	Ті, хто вірить, що має рацію, — найнебезпечніші. Цей світ повний дурнів.
+Finally force others to believe what they believe. Lets clear Vanberk and Isilla.	Зрештою змушують інших вірити в те, у що вірять самі. Знищмо Vanberk і Isilla.
+It is not my business. But this time is different. A little boy might be in a danger so lets hurry to clear these monsters.	Це не моя справа. Але цього разу все інакше. Хлопчик може бути в небезпеці, тож поспішімо знищити цих монстрів.
+Just a day. Will be fine.	Лише день. Усе буде гаразд.
+Sanctuary in Rachel is prohibited to normal people from entering. You gotta know that.	У Святилище в Rachel звичайним людям вхід заборонено. Ти маєш це знати.
+They think they can find a clue there but it is not a safe place. You should clear Vanberk and Isilla in advance.	Вони думають, що знайдуть там підказку, але це небезпечне місце. Спершу знищ Vanberk і Isilla.
+Clear all as quickly as you can.	Знищ усіх якомога швидше.
+Unknown mosters are dangerous so clear them first. I will inform you if something happens.	Невідомі монстри небезпечні, тож знищ їх першими. Я повідомлю, якщо щось станеться.
+Cold teeth might be approaching. Its teeth are faster than your hands.	Холодні зуби можуть наближатися. Їхні зуби швидші за твої руки.
+Rachel sanctuary will be approaching from everywhere. You should be careful of this one.	Святилище Rachel наступатиме звідусіль. Тут треба бути обережним.
+Just think of the job at hand. That will be enough.	Думай лише про справу. Цього досить.
+I am not that worried but are you safe? Not bitten?	Я не надто хвилююся, але ти цілий? Не покусаний?
+Fanatics are a problem. A more serious problem is that they show up suddenly.	Фанатики — проблема. А серйозніша проблема — що вони з'являються раптово.
+Get rid of ^FF0000Hodremlin^000000 without any hesitation. Because they are very dangerous.	Позбудься ^FF0000Hodremlin^000000 без жодних вагань. Бо вони дуже небезпечні.
+They need faster hands than a head. I do not worry but you should be careful.	Тут потрібні руки швидші за голову. Я не хвилююся, але ти будь обережний.
+If you can talk. There are no requests right now. Take a rest for the day.	Якщо можеш говорити. Зараз замовлень немає. Відпочинь сьогодні.
+Full of madness here. I just feel disgusting.	Тут повно божевілля. Мені аж гидко.
+It is my feeling but you might like it. I am sure ^FF0000Agav^000000 and ^FF0000Echio^000000 will not like you.	Це лише моє відчуття, але тобі, може, сподобається. Певен, ^FF0000Agav^000000 і ^FF0000Echio^000000 ти не сподобаєшся.
+They will run into you. Do not hesitate and keep focused on the job.	Вони на тебе натраплять. Не вагайся й зосередься на справі.
+Found anyone? I wouldn't worry. A promise ia a promise and a deal is a deal.	Когось знайшов? Я б не хвилювався. Обіцянка є обіцянка, а угода є угода.
+It is true that it is getting more dangerous inside of Rachel sanctuary, but Aigu will not care for things we are not sure.	Правда, усередині святилища Rachel дедалі небезпечніше, але Aigu не перейматиметься тим, у чому ми не певні.
+That was not that bad. But someone needs to help? Lets clear ^FF0000Agav^000000 and ^FF0000Echio^000000 inside of Rachel Shrine.	Не так уже й погано. Але комусь потрібна допомога? Знищмо ^FF0000Agav^000000 і ^FF0000Echio^000000 у Rachel Shrine.
+I cannot leave so farewell.	Я не можу піти, тож прощавай.
+Nameless Island is not known to usual adventurers. Aigu is also interested in there.	Звичайні шукачі пригод не знають про Nameless Island. Aigu теж цікавиться тим місцем.
+Ragged Zombie Hunting	Полювання на Ragged Zombie
+Zombie Slaughter Hunting	Полювання на Zombie Slaughter
+Banshee Hunting	Полювання на Banshee
+Ragged Zombie is reduced. It is a good time to proceed Aigu's request for a minute.	Ragged Zombie поменшало. Саме час на хвилинку зайнятися замовленням Aigu.
+It is easy to meet everything on Nameless Island. So boring.	На Nameless Island легко зустріти що завгодно. Так нудно.
+Get rid of it and help Aigu and the other adventurers.	Позбудься їх і допоможи Aigu та іншим шукачам пригод.
+Did you take a bath? It smells in here. But I am sure that you had a hard time with the smell.	Ти помився? Тут смердить. Але певен, тобі було важко з тим смородом.
+The dead come back at night. Comes back sounds strange. Lets cut the crap.	Мерці повертаються вночі. «Повертаються» звучить дивно. Годі теревенів.
+Wish to clear ^FF0000Ragged Zombie^000000. It is easy because they show up everywhere.	Хочу, щоб ти знищив ^FF0000Ragged Zombie^000000. Це легко, бо вони з'являються всюди.
+Take a ^FF0000bath^000000 and you won't smell anymore.	Помийся у ^FF0000ванні^000000, і від тебе більше не смердітиме.
+I know the request to Nameless Island is not easy but I will be happy if you join again.	Знаю, замовлення на Nameless Island нелегке, але буду радий, якщо ти знову приєднаєшся.
+It was not easy for me either to step into Nameless Island. I am not that patient.	Мені теж було нелегко ступити на Nameless Island. Я не надто терплячий.
+But adventurers should challenge once. ^FF0000Zombie Slaughter^000000 is worth clearing.	Але шукачам пригод варто хоч раз спробувати. ^FF0000Zombie Slaughter^000000 варто знищити.
+You are quite good! You cleared them. It will take time to return.	Ти непоганий! Ти їх знищив. На повернення піде час.
+They are dangerous unlike Ragged Zombie because they swing something sharp.	На відміну від Ragged Zombie, вони небезпечні, бо махають чимось гострим.
+Please clear ^FF0000Zombie Slaughter^000000. Be careful to avoid their blades.	Будь ласка, знищ ^FF0000Zombie Slaughter^000000. Обережно, ухиляйся від їхніх лез.
+You've got many things to take care of so I will hold my words. Clear them.	У тебе багато справ, тож я притримаю язика. Знищ їх.
+Banshee is cleared. Request is solved anyway but it is not the end. It will be required again sooner or later.	Banshee знищено. Замовлення так чи інакше виконано, але це не кінець. Рано чи пізно воно знадобиться знову.
+You will see there are unwelcoming things while adventuring sometimes regardless of monsters and companions.	У пригодах ти іноді бачитимеш неприємні речі, незалежно від монстрів і супутників.
+This request is like that for me. I just do not like creatures or the reason of giving this request.	Це замовлення для мене саме таке. Мені просто не подобаються ні створіння, ні причина цього замовлення.
+You must be tired. You went to that tough place beyond your capability. Do not be angry. I will reward you for that.	Ти, мабуть, утомився. Ти ходив у те важке місце, понад свої сили. Не сердься. Я тебе за це винагороджу.
+Please clear ^FF0000Banshee^000000 inside of Nameless Island. Do not say no. You know it is for Aigu as well.	Будь ласка, знищ ^FF0000Banshee^000000 на Nameless Island. Не кажи «ні». Ти ж знаєш, що це й для Aigu.
+Both Banshee and Aigu are annoying. I would not do this request but you will be different. Right?	І Banshee, і Aigu дратують. Я б не взявся за це замовлення, але ти — інша справа. Так?
+See? Someone needs this request. Clear ^FF0000Banshees^000000 at Nameless Island.	Бачиш? Комусь потрібне це замовлення. Знищ ^FF0000Banshee^000000 на Nameless Island.
+Abyss Lake has requests from a little girl. Very dilligent.	Abyss Lake має замовлення від маленької дівчинки. Дуже старанної.
+Ferus and Bewler are cleared.	Ferus і Bewler знищено.
+Gold and Blue Acidus are cleared.	Gold і Blue Acidus знищено.
+Green dragons and Red dragons remind me of watermelons.	Зелені й червоні дракони нагадують мені кавуни.
+Abyss Lake... Do you possibly know how to get in there? You are not an adventurer with that information?	Abyss Lake... Ти, часом, не знаєш, як туди потрапити? Ти не з тих шукачів пригод, що мають такі відомості?
+Just in case I will give you a clue that a key and an entrance are going to be found around there.	Про всяк випадок дам підказку: ключ і вхід знайдуться десь поблизу.
+Did you clear all of the dragons? Take a rest for a day.	Ти знищив усіх драконів? Відпочинь день.
+Abyss Lake is full of dragons in and out. Dragons are not that special but there are so many.	Abyss Lake усередині й зовні повне драконів. Дракони нічим не особливі, але їх так багато.
+Which one is more dangerous between Ferus and Bewler? I do not know. Clear both of them.	Хто небезпечніший — Ferus чи Bewler? Не знаю. Знищ обох.
+Neither green nor red are disturbing. But regardless, come back after clearing all.	Ні зелені, ні червоні не заважають. Але хай там як, повертайся, коли знищиш усіх.
+Take a rest. We should go and subdue Acidus dragons again.	Відпочинь. Нам знову треба буде йти приборкувати драконів Acidus.
+Abyss Lake is not close. But it is worth visiting.	Abyss Lake недалеко. Але туди варто навідатися.
+This is technically a training exercise but just pretend you are helping someone. There will be a reward.	Формально це тренування, але просто вдавай, що комусь допомагаєш. Буде нагорода.
+You are more of a talented adventurer than I thought. If you found a tactic, take care of it next time. This study is up to you.	Ти талановитіший шукач пригод, ніж я думав. Якщо знайдеш тактику, займися цим наступного разу. Це дослідження залежить від тебе.
+There is a cave where dragons are living inside of Abyss Lake. There are so many but flying things are annoying.	У Abyss Lake є печера, де живуть дракони. Їх дуже багато, а літаючі дратують.
+Subdue them as best as you can. Do not mind their colors because they are all to be cleared.	Приборкай їх, як зможеш. Не зважай на колір, бо знищити треба всіх.
+Subdue the Gold and Blue Acidus monsters at the last level of Abyss Lake.	Приборкай монстрів Gold і Blue Acidus на останньому рівні Abyss Lake.
+You finished helping Aigu or did you quit? Anyways I have no more business for you. 	Ти закінчив допомагати Aigu чи кинув? Хай там як, у мене до тебе більше справ немає. 
+I am not sure if you found what you are looking for... I cannot be involved anymore. Thanks.	Не певен, чи знайшов ти, що шукав... Я більше не можу в це втручатися. Дякую.
+Hey there! ... Wait.?	Агов! ... Стривай.?
+Oh, why aren't you a part of Eden Group?	О, чому ти не з Eden Group?
+Hi? A fine day like today. Can I ask for a favor? I heard that adventurers in Eden Group are nice.	Привіт? Такий чудовий день. Можна попросити про послугу? Я чула, що шукачі пригод з Eden Group добрі.
+I'm not the nice kind.	Я не з добрих.
+Sure, I'll help.	Звісно, допоможу.
+yek.. I hate.	Фу.. ненавиджу.
+Really? I will introduce myself! I am the head of the ^ff0000Dandelion band Aigu.^000000	Справді? Я відрекомендуюся! Я голова ^ff0000гурту Dandelion — Aigu.^000000
+I just came back from a local performance. There is someone I wanted to meet but is missing now so I came to Eden Group for a request.	Я щойно повернулася з місцевого виступу. Є хтось, з ким я хотіла зустрітися, але він зник, тож я прийшла в Eden Group із замовленням.
+I just decided to make a request by myself because no one is in charge and everyone is busy. Thanks for the help.	Я вирішила сама зробити замовлення, бо ніхто не відповідає і всі зайняті. Дякую за допомогу.
+It is nice to come back to Midgard! Very exciting as the first day.	Як приємно повернутися в Midgard! Так захопливо, як у перший день.
+Talk about something else.	Поговорити про інше.
+Dandelion band travels all around the world and conveys healing music to people	Гурт Dandelion мандрує світом і несе людям цілющу музику
+Actually our songs have no magic but I am sure it helps people because I am singing.	Насправді в наших піснях немає магії, але я певна, що вони допомагають людям, бо співаю я.
+I think it is difficult for you to get my request? For now, I think it will make more people lost. How about widening your sight by travelling?	Гадаю, тобі складно взяти моє замовлення? Поки що, гадаю, від цього лише більше людей заблукає. Може, розширити кругозір подорожами?
+I made a shelter for someone I am looking for and lost adventurers. I want to know which adventurer has been there.	Я зробила притулок для того, кого шукаю, і для заблукалих шукачів пригод. Хочу знати, хто з шукачів пригод там побував.
+Thanatos Tower search	Пошук у Thanatos Tower
+Rachel Sanctuary search	Пошук у Rachel Sanctuary
+Nameless Island search	Пошук на Nameless Island
+Abyss Lake search	Пошук в Abyss Lake
+I will ask to search again after for a while because there is hope since a trace of someone was found.	Я попрошу пошукати знову згодом, бо є надія — знайдено чийсь слід.
+You know someone went there but you do not know who that is? Thank you. But let me ask you to search again tomorrow since we do not know who it is.	Ти знаєш, що хтось туди ходив, але не знаєш хто? Дякую. Але дозволь попросити тебе пошукати знову завтра, бо ми не знаємо, хто це.
+You may find shelter on top of the tower. Even that shelter only has water and a bonfire.	Притулок, можливо, знайдеш на вершині вежі. Навіть у тому притулку є лише вода й багаття.
+Adventurers are easily lost because of dangerous monsters and the height of thanatos tower. But it isn't impossible for some adventurers so please check for me.	Шукачі пригод легко губляться через небезпечних монстрів і висоту Thanatos tower. Але для деяких шукачів пригод це можливо, тож, будь ласка, перевір для мене.
+Begin to search.	Почати пошук.
+Thanatos tower is north of the Schwarzwald Republic! It is not far from Juno or Hugel.	Thanatos tower — на північ від Республіки Schwarzwald! Недалеко від Juno чи Hugel.
+Searching Rachel was enough. I will ask you again after a while.	У Rachel пошукали досить. Я попрошу тебе знову згодом.
+How was your trip? No special news. But it is not done yet so I will ask you to search again.	Як подорож? Особливих новин немає. Але це ще не кінець, тож я попрошу тебе пошукати знову.
+Not able to enter the sanctuary in a usual way. It is not easy but we can find a clue at Rachel.	У святилище не можна потрапити звичайним шляхом. Це нелегко, але підказку можна знайти в Rachel.
+There is a sanctuary inside of Rachel Shrine. It is possible to get stuck there once you're inside.	Усередині Rachel Shrine є святилище. Потрапивши туди, можна застрягнути.
+Please take a look if there are any traces of lost adventurers at the southeast part of the 2nd floor in the middle zone.	Будь ласка, подивись, чи немає слідів заблукалих шукачів пригод у південно-східній частині 2-го поверху середньої зони.
+I wish you safety in your search.	Бажаю тобі безпеки в пошуках.
+Searching Nameless Island will continue at another time. How about taking a rest for a while?	Пошук на Nameless Island продовжимо іншим разом. Може, трохи відпочинеш?
+Thank you! There are wandering adventurers also helping! We should continue to search anyway. Please help me next time again.	Дякую! Мандрівні шукачі пригод теж допомагають! Хай там як, треба продовжувати пошуки. Будь ласка, допоможи мені й наступного разу.
+Maybe... hanging out and drinking with the dead. But please talk with me.	Може... тусується й п'є з мерцями. Але, будь ласка, поговори зі мною.
+Yes, Maybe they're not able to come because they've been captured by the dead! Nameless Island will be fine! Please search Nameless Island.	Так, може, вони не можуть прийти, бо їх схопили мерці! З Nameless Island усе буде гаразд! Будь ласка, обшукай Nameless Island.
+I wil ask you to search the 1st underground of the monastery on Nameless Island. I cannot make you take that risk unless you volunteer.	Я попрошу тебе обшукати 1-й підземний поверх монастиря на Nameless Island. Я не можу змусити тебе ризикувати, якщо ти не зголосишся сам.
+I will try to search Abyss Lake again after a while.	Я спробую обшукати Abyss Lake знову згодом.
+You came back safely but I guess there was no good result for your face. I will search more so do not disappoint! Thank you.	Ти повернувся неушкодженим, але, судячи з обличчя, доброго результату не було. Я шукатиму далі, тож не засмучуйся! Дякую.
+Maybe, disappointed and fallen down because a monster was not found on the ground of the lake.	Може, засмутилися й упали, бо на дні озера не знайшлося монстра.
+I suggest to search Abyss Lake precisely the cave at the middle of the lake.	Пропоную обшукати Abyss Lake — саме печеру посеред озера.
+Yes! The end of a good adventure needs a dragon! I've heard there is a monster on the ground of a lake.	Так! Наприкінці гарної пригоди потрібен дракон! Я чула, що на дні озера є монстр.
+Abyss Lake is the fastest way to get to Hugel. Please visit 3rd floor of underground cave.!	Abyss Lake — найшвидший шлях до Hugel. Будь ласка, відвідай 3-й поверх підземної печери!
+I can't give you any more search tasks right now! You need harder challenges suitable for your level.	Більше завдань на пошук я поки дати не можу! Тобі потрібні складніші виклики для твого рівня.
+I found traces of someone who was here but I cannot find a clue. Lets go back and report to Aigu.	Я знайшов сліди когось, хто тут був, але підказки знайти не можу. Повернімося й доповімо Aigu.
+There are traces of someone being here.	Тут є сліди чиєїсь присутності.
+I am just working at this dangerous place for 5000 zeny... Are you the adventurer who got a request from Eden Group?	Я працюю в цьому небезпечному місці лише за 5000 zeny... Ти шукач пригод, що отримав замовлення від Eden Group?
+I could see that is not you at first glance!	З першого погляду видно, що це не ти!
+The adventurers proceeding the request for Aigu are warped to the upper level on behalf of Aigu.	Шукачів пригод, що виконують замовлення Aigu, переносять на верхній рівень від імені Aigu.
+Go up.	Піднятися.
+Do not go up.	Не підніматися.
+It seems that you're currently not doing the Thanatos Tower adventure request. I'm sorry but I'm doing this for Aigu and not you.	Схоже, зараз ти не виконуєш замовлення на пригоду в Thanatos Tower. Вибач, але я роблю це для Aigu, а не для тебе.
+Be careful! You can not come down once you go up. For Aigu!	Обережно! Піднявшись, спуститися вже не зможеш. За Aigu!
+Or please pretend not to know me! I will be in a danger if you blow my cover!	Або, будь ласка, вдавай, що мене не знаєш! Я буду в небезпеці, якщо ти мене викриєш!
+Only adventurers from Eden Group are welcome here.	Тут раді лише шукачам пригод з Eden Group.
+I'm giving requests to base level ^FF0000130-140^000000 adventurers only.	Я даю замовлення лише шукачам пригод базового рівня ^FF0000130-140^000000.
+Hi. I'm the new member of the Dandelion band Ragi. I am making songs on behalf of Aigu. Are you interested in a story?	Привіт. Я Ragi, новий учасник гурту Dandelion. Я пишу пісні від імені Aigu. Тебе цікавлять історії?
+Haha. I am sorry to request to adventurers even though I am a new.	Ха-ха. Вибач, що звертаюся до шукачів пригод, хоч і новенький.
+Just take a look at the list. Can you help me if it is okay with you?	Просто поглянь на список. Допоможеш мені, якщо тобі зручно?
+I am collecting stories to make a song on behalf of Aigu.	Я збираю історії, щоб скласти пісню від імені Aigu.
+Request to collect stories	Замовлення на збір історій
+This is the request of Aigu but it is dangerous. You should grow up more.	Це замовлення Aigu, але воно небезпечне. Тобі ще треба підрости.
+This song and story is about monsters. ^FF0000Tell me the story about how you felt while you were fighting with them.^000000	Ця пісня й історія — про монстрів. ^FF0000Розкажи мені, що ти відчував, коли бився з ними.^000000
+The story of the lost	Історія про загублених
+Story of devil	Історія про диявола
+Story from far away distance	Історія з далеких країв
+Lighthalzen has many stories that I'm sure are sad and lost. Their stories should not be forgotten so please tell me what you can.	У Lighthalzen багато історій, певен, сумних і загублених. Їх не можна забувати, тож, будь ласка, розкажи мені, що можеш.
+Egnigem Cenia (Swordman Monster)	Egnigem Cenia (монстр-Swordman)
+Armeyer Dinze (Merchant Monster)	Armeyer Dinze (монстр-Merchant)
+Wickebine Tres (Thief Monster)	Wickebine Tres (монстр-Thief)
+Kavach Icarus (Archer Monster)	Kavach Icarus (монстр-Archer)
+Errende Ebecee (Acolyte Monster)	Errende Ebecee (монстр-Acolyte)
+Laurell Weinder (Mage Monster)	Laurell Weinder (монстр-Mage)
+She is a sad swordman in such a far away place. What brought here there do you think?	Вона — сумна мечниця в такому далекому місці. Як думаєш, що її сюди привело?
+These are very important stories to someone. I want to make a song with these stories. Please help me.	Це дуже важливі для когось історії. Я хочу скласти з них пісню. Будь ласка, допоможи мені.
+A sword woman who is stronger than any swordmen. Egnigem Cenia. That is her name. I am not sure if that is her or someone else.	Мечниця, сильніша за будь-яких мечників. Egnigem Cenia. Так її звати. Не певен, вона це чи хтось інший.
+I can not lose her story. I really wish you to stop by.	Я не можу втратити її історію. Дуже хочу, щоб ти зазирнув.
+It will be more dangerous than you think. But story must be conveyed for everyone.	Це буде небезпечніше, ніж ти думаєш. Але історію треба передати всім.
+How far could she have continued her journey? I guess she could not do it alone.	Як далеко вона могла продовжити свій шлях? Гадаю, сама вона б не впоралася.
+You do not wonder why that journey should have stopped?	Тобі не цікаво, чому цей шлях мав обірватися?
+I want to make a song with these stories. Please help me.	Я хочу скласти з цих історій пісню. Будь ласка, допоможи мені.
+A daughter of a merchant. Armeyer Dinze, she looks like a rich woman. But she looks insecure.	Донька торговця. Armeyer Dinze, на вигляд багачка. Але виглядає невпевненою.
+What made her disappear? Or for what? Please listen to her story.	Що змусило її зникнути? Чи заради чого? Будь ласка, вислухай її історію.
+What might have moved her mind? She only cared about money.	Що могло її зворушити? Її цікавили лише гроші.
+I wonder how far her heart has been reached? Please listen to her story. Please tell me.	Цікаво, як далеко сягнуло її серце? Будь ласка, вислухай її історію. Будь ласка, розкажи мені.
+Please make a song for us.	Будь ласка, склади для нас пісню.
+Nobody knows how it has started. Wickebine Tres is the name who could have found a true companion.	Ніхто не знає, як це почалося. Wickebine Tres — ім'я тієї, що могла б знайти справжнього товариша.
+She was the one who only cared for money. How far has her journey continued? Please listen to her story in Lighthalzen.	Вона була з тих, кого цікавили лише гроші. Як далеко зайшов її шлях? Будь ласка, вислухай її історію в Lighthalzen.
+Yes. It seems that I have heard the same name from Payon. I am not sure it means the same.	Так. Здається, я чув те саме ім'я в Payon. Не певен, чи це те саме.
+Please try to find him or a bow at Lighthalzen.	Будь ласка, спробуй знайти його чи лук у Lighthalzen.
+Please do not forget to tell me any story you hear.	Будь ласка, не забудь розповісти мені будь-яку почуту історію.
+Kavach Icarus is the name whose hands are faster than eyes and shoots arrows swiftly.	Kavach Icarus — ім'я того, чиї руки швидші за очі й хто стріляє стрілами блискавично.
+I heard his shadow and his arrow are wandering somewhere. Please go to Lighthalzen and tell me his story.	Я чув, що його тінь і стріла десь блукають. Будь ласка, піди в Lighthalzen і розкажи мені його історію.
+Please be careful of his arrows. You may have laid down on the cold floor before this story is finished.	Будь ласка, стережися його стріл. Ти можеш опинитися на холодній підлозі, перш ніж ця історія закінчиться.
+No matter if it was for friendship or a mission. If that journey was for someone, It would not be easy to stop the journey.	Неважливо, заради дружби чи місії. Якщо той шлях був заради когось, зупинитися було б нелегко.
+What made stopped their journey? What kind of story is in it?	Що зупинило їхній шлях? Яка в цьому історія?
+Please check that story in Lighthalzen.	Будь ласка, перевір цю історію в Lighthalzen.
