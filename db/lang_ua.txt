@@ -70871,3 +70871,603 @@ with an old friend...	зі старим другом...
 ^3355FFNagash Arses put his palm on your back, and you can feel his strength flowing into you.^000000	^3355FFНагаш Арсес кладе долоню тобі на спину, і ти відчуваєш, як його сила перетікає в тебе.^000000
 ^3355FFYou grow dizzy, but you also feel like you're becoming more powerful and gaining experience.^000000	^3355FFУ тебе паморочиться в голові, але водночас ти відчуваєш, що стаєш сильнішим і здобуваєш досвід.^000000
 ^3355FFThen...	^3355FFПотім...
+Everything blacks out...^000000	Усе темніє...^000000
+^3355FFHe looks tired	^3355FFВін чомусь
+for some reason,	виглядає втомленим,
+as if he's thinking	наче думає
+of Morroc, his hometown.^000000	про Morroc, своє рідне місто.^000000
+^3355FFYou reflect on when he gave you his remaining strength and remember that he told you that he used to be one of the greatest Assassins...^000000	^3355FFТи згадуєш, як він віддав тобі решту своєї сили, і пригадуєш, як він казав, що колись був одним із найвеличніших Assassin...^000000
+^3355FFBut after all that's happened,	^3355FFАле після всього, що сталося,
+he just looks like an old man who likes treating other people. It seems that he's finally at peace with himself.^000000	він виглядає просто старим, який любить лікувати інших людей. Схоже, він нарешті знайшов спокій.^000000
+My name, Nagash Arses,	Моє ім'я, Нагаш Арсес,
+is also the name of the poison king in the legend of Arcturus. I have good reason to be proud of my name!	— це й ім'я короля отрут із легенди Arcturus. У мене є всі підстави пишатися своїм ім'ям!
+You're carrying too many items with you right now. Please put some of your things into Kafra Storage and try again.^000000	Зараз у тебе забагато предметів. Будь ласка, поклади частину речей у Kafra Storage і спробуй знову.^000000
+[Song Zhi Du]	[Song Zhi Du]
+Let's see, there's that medicine, and then the medicine over here...	Так, подивимося, є ті ліки, а ще ліки ось тут...
+I feel like you're looking at me. Is there something that you want?	Відчуваю, що ви на мене дивитеся. Вам щось потрібно?
+Ask him about his master.	Спитати його про його вчителя.
+Ask about Poison Organization.	Спитати про Організацію отрут.
+Ask why he's working here.	Спитати, чому він тут працює.
+I guess there's nothing you really need from me. Well then, if you'll excuse me...	Мабуть, вам нічого від мене не треба. Що ж, тоді, з вашого дозволу...
+Oh, I'm sorry, but I'm kind of busy right now. You see, we're running out of medicine...	О, вибачте, але я зараз трохи зайнятий. Розумієте, у нас закінчуються ліки...
+My master, Hua Tuo,	Мій учитель, Хуа То,
+is also having difficulty treating all of his patients. I must get him the medicine that he needs...	теж ледве встигає лікувати всіх своїх пацієнтів. Я мушу дістати йому потрібні ліки...
+What did	Що ви
+you just say...?	щойно сказали...?
+I've never heard of that organization in my life. I'm sorry I can't help you. Now, if you'll excuse me...	Я ніколи в житті не чув про таку організацію. Вибачте, що не можу допомогти. А тепер, вибачте...
+Of course I'm working here to learn about medicine. I'm grateful for the chance to work under the most famous doctor in this area.	Звісно ж, я працюю тут, щоб вивчати медицину. Я вдячний за нагоду працювати під керівництвом найвідомішого лікаря в цьому краї.
+Doctor Hua Tuo is such a great person. I'm more than happy to assist him in saving the lives of others with his medical knowledge.	Лікар Хуа То — така чудова людина. Я радий допомагати йому рятувати життя інших його медичними знаннями.
+Even though I'm just in charge of the medicine storage, I'm working hard to become his disciple someday.	Хоча я лише відповідаю за склад ліків, я старанно працюю, щоб колись стати його учнем.
+And working with Doctor Hua Tuo is really worthwhile. Well, sometimes it's really hard to supply medicine when we have too many patients though.	І працювати з лікарем Хуа То справді варто. Хоча іноді дуже важко забезпечувати ліки, коли пацієнтів забагато.
+Why don't you gather medicinal herbs then?	Чому б вам тоді не збирати лікарські трави?
+My job is keeping this storage.	Моя робота — стерегти цей склад.
+I'm not supposed to leave my position. I need to organize the herbs, and make sure they're in good condition.	Мені не можна покидати свій пост. Я маю впорядковувати трави й стежити, щоб вони були в доброму стані.
+Well, well. Thank you for your trouble. I didn't expect you to gather all these herbs for us...	Ну-ну. Дякую за клопіт. Я не чекав, що ви зберете для нас усі ці трави...
+I suppose I underestimated you. By the way, do you know anything about poison?	Мабуть, я вас недооцінив. До речі, ви щось знаєте про отрути?
+Yes, I am kind of interested in it.	Так, мене це трохи цікавить.
+No, not at all.	Ні, зовсім нічого.
+Oh, I see. Well, if you have some time, why don't you go visit my old master in the slums?	О, зрозуміло. Що ж, якщо маєте час, чому б вам не відвідати мого старого вчителя в нетрях?
+If you two get along, I will tell you something important.	Якщо ви порозумієтеся, я скажу вам дещо важливе.
+Huh. I see. Well, thank you for your trouble once again. I hope you have a good time in Louyang.	Га. Зрозуміло. Що ж, ще раз дякую за клопіт. Сподіваюся, ви гарно проведете час у Louyang.
+So, did you talk	То ви поговорили
+to my old master?	з моїм старим учителем?
+It seems he really	Схоже, ви йому справді
+likes you.	сподобалися.
+As you know, my master has been accused of something he didn't do! And they crippled his use of the martial arts!	Як ви знаєте, мого вчителя звинуватили в тому, чого він не робив! І його позбавили змоги використовувати бойові мистецтва!
+I can't forgive what	Я не можу пробачити того, що
+they've have done to my master!	вони зробили з моїм учителем!
+I want to grind their bones	Я хочу стерти їхні кістки
+to powder! And that's before	на порох! І це ще до того,
+I kill them!	як я їх уб'ю!
+He's innocent and all he did	Він невинний, і все, що він робив,
+was research poison with all	— це щосили досліджував
+of his effort! And for that,	отрути! І за це
+they destroyed him!	його знищили!
+I was young	Я був малим,
+when it happened...	коли це сталося...
+Too young to know	Надто малим, щоб знати
+any martial arts.	хоч якісь бойові мистецтва.
+I couldn't protect him.	Я не зміг його захистити.
+All I could do was hide and	Я міг лише ховатися й
+watch other people get killed.	дивитися, як гинуть інші люди.
+I hate myself	Я ненавиджу себе
+for not being strong!	за те, що не був сильним!
+But, my body isn't suited	Але моє тіло не годиться
+for martial arts.	для бойових мистецтв.
+All I can do is maintain my weak body and make sure it's reasonably healthy. Even so, if it weren't for my master, I'd be dead	Усе, що я можу, — підтримувати своє слабке тіло й стежити, щоб воно було більш-менш здоровим. Навіть так, якби не мій учитель, я б помер
+in the streets...	на вулиці...
+It was my master who picked me up from the streets and cured me. So, I've decided to become a doctor and save as many lives as I can.	Саме мій учитель підібрав мене на вулиці й вилікував. Тож я вирішив стати лікарем і врятувати якомога більше життів.
+But before	Але перш ніж
+I do that,	я це зроблю,
+I want ^FF0000revenge^000000!	я хочу ^FF0000помсти^000000!
+As I told you, I am weak.	Як я вже казав, я слабкий.
+Too weak... I know that from	Надто слабкий... Я знаю це від
+the bottom of my heart.	щирого серця.
+I am knowledgable about medicine, especially the use of poison. I can tell you that I'm one of the best.	Я добре знаюся на медицині, особливо на використанні отрут. Можу сказати, що я один із найкращих.
+Poison can kill people but it can also be used to save lifes. The people who destroyed my master	Отрута може вбивати людей, але може й рятувати життя. Люди, що знищили мого вчителя,
+will pay the price.	заплатять за це.
+why I'm furious!?	чому я в люті!?
+But revenge isn't good.	Але помста — це погано.
+Yes, I fully understand.	Так, я цілком розумію.
+I suppose you couldn't	Мабуть, ви не можете
+understand the way I feel.	зрозуміти, що я відчуваю.
+After all, you didn't have	Зрештою, вам не довелося
+to go through the same	пройти через те саме,
+things I did.	що мені.
+I suppose I expected too much, since my master likes you. How could you know the rage and	Мабуть, я чекав забагато, бо ви сподобалися моєму вчителеві. Як ви можете знати лють і
+sadness that I feel!?	сум, що я відчуваю!?
+Go do whatever	Ідіть робіть те,
+you were going to do.	що збиралися.
+I'm just disappointed...	Я просто розчарований...
+Yes! Yes!	Так! Так!
+You do understand!	Ви розумієте!
+I volunteered for this medicine storage position so that I can secretly study poison! Now, the time for action has come!	Я зголосився на посаду на цьому складі ліків, щоб потай вивчати отрути! Тепер настав час діяти!
+Still, I'll need some materials to complete my research. Then, when	Утім, мені знадобляться деякі матеріали, щоб завершити дослідження. А потім, коли
+I succeed and create a poison pill, I'll need someone to carry my revenge out for me.	мені вдасться створити отруйну пігулку, мені знадобиться хтось, хто здійснить за мене помсту.
+Since my body is so frail, I can't bear the tension and rage of seeing my lifelong enemy face to face.	Оскільки моє тіло таке кволе, я не витримаю напруги й люті, побачивши свого заклятого ворога віч-на-віч.
+I'm so disappointed.	Я так розчарований.
+You've even seen the	Ви ж бачили на власні очі
+pitiable state of my	жалюгідний стан мого
+master for yourself!	учителя!
+How could you not	Як ви можете мене
+understand me?!	не розуміти?!
+I'm sorry for last time.	Вибачте за минулий раз.
+No matter what, revenge isn't good.	Хай там що, помста — це погано.
+If you really	Якщо вам справді
+feel sorry for me,	мене шкода,
+then you must help me	то ви мусите допомогти мені
+carry out my revenge!	здійснити помсту!
+I still need to complete the	Мені ще треба завершити
+poison potion I'm creating. I hope you can bring what I need to finish it. Go and get me...	отруйне зілля, яке я створюю. Сподіваюся, ви принесете те, що потрібно, щоб його закінчити. Ідіть і дістаньте мені...
+^0000FF4 Bee Sting,	^0000FF4 Bee Sting,
+10 Venom Canine,	10 Venom Canine,
+10 Empty Potion,	10 Empty Potion,
+30 Green Potion^000000.	30 Green Potion^000000.
+An apology is fine, but you must also show me that you are sorry and help me carry out my plan. Do you have any problem with this?	Вибачення — це добре, але ви маєте ще й показати, що шкодуєте, і допомогти мені здійснити мій план. Маєте щось проти?
+Oh, forget about it.	О, забудьте.
+I don't think I can ever	Не думаю, що я колись зможу
+make you understand how I feel.	пояснити вам, що відчуваю.
+So, did you	То ви
+gather everything	зібрали все,
+I asked of you?	про що я просив?
+What do you need again?	Що вам там потрібно?
+With these, I accept your apology. Thank you for all the trouble you went through to get this stuff.	З цим я приймаю ваші вибачення. Дякую за весь клопіт, якого ви завдали собі, щоб дістати ці речі.
+Now that you're this involved, you're in this with me all the way! I've been waiting for this	Тепер, коли ви так глибоко в цьому, ви зі мною до кінця! Я чекав на цей
+day for years...	день роками...
+All that's left is to create this poison, and then to get the	Лишилося тільки створити цю отруту, а потім змусити
+lord of Louyang to drink it...	владику Louyang випити її...
+Where are things	Де ті речі,
+I asked you to bring?	що я просив принести?
+Are you testing my	Ви випробовуєте моє
+patience or what?	терпіння чи що?
+You're still missing some of the items I need. I must have them all in order to finish making this poison!	Вам ще бракує деяких потрібних мені предметів. Вони потрібні мені всі, щоб закінчити цю отруту!
+Go and get me...	Ідіть і дістаньте мені...
+Ah, hello.	А, вітаю.
+Please give me a minute,	Будь ласка, дайте мені хвилинку,
+I've just received a message.	я щойно отримав повідомлення.
+It says here	Тут написано,
+that my delivery	що моя доставка
+has finally arrived!	нарешті прибула!
+Would you bring me the	Чи не принесете мені
+box from the firecracker	скриньку від продавчині
+lady at the entrance	феєрверків біля входу
+to Louyang? Thanks	до Louyang? Дякую
+Ah. Thank you,	А. Дякую,
+I needed this. Now,	мені це було потрібно. А тепер
+shall we begin?	почнімо?
+First, I shall mix a poison extracted from Venom Canine	Спершу я змішаю отруту, видобуту з Venom Canine,
+with a foreign liquid named Karvodailnirol.	з іноземною рідиною під назвою Карводайлнірол.
+Then, I add Green Herb extract, poison extracted from Bee Sting and a Large Jellopy into the liquid! Finally, I must heat them all!	Потім додаю екстракт Green Herb, отруту з Bee Sting і Large Jellopy в рідину! Нарешті мушу все це нагріти!
+Finally, I have to carefully heat the mixture and collect it all into a Potion Bottle.	Нарешті треба обережно нагріти суміш і зібрати її всю в Potion Bottle.
+Now, I've got to do this just right. This is a very delicate procedure...	Тепер треба зробити все як слід. Це дуже делікатна процедура...
+No!! I failed again! ^666666*Sigh...*^000000 And I spent a long time preparing all of those materials...	Ні!! Знову не вдалося! ^666666*Зітх...*^000000 А я стільки часу готував усі ці матеріали...
+Oh! You brought	О! Ви принесли
+me everything I need!	мені все потрібне!
+I'm very impressed!	Я дуже вражений!
+You're the only one	Ви єдиний,
+who actually understands how	хто справді розуміє, що
+I feel. Thank you for gathering all of these ^FF0000materials^000000.	я відчуваю. Дякую, що зібрали всі ці ^FF0000матеріали^000000.
+Alright, now	Гаразд, тепер
+to create the poison.	створимо отруту.
+This is going to be tough.	Це буде нелегко.
+Then, I add Green Herb extract,	Потім додаю екстракт Green Herb,
+a poison extracted from Bee Sting and a Large Jellopy!	отруту з Bee Sting і Large Jellopy!
+*Phew...*	*Фух...*
+Did...	Невже...
+Did I make it?	Невже вдалося?
+Success! 	Успіх!
+It works!	Працює!
+I finally created it!	Я нарешті її створив!
+Mwahahahahahah!	Муа-ха-ха-ха-ха-ха!
+Hahahahahahahahahahah!	Ха-ха-ха-ха-ха-ха-ха-ха-ха!
+I made it!	У мене вийшло!
+Now, revenge will be mine!	Тепер помста буде моєю!
+Hahaha! Now, please	Ха-ха-ха! А тепер, будь ласка,
+take this bottle. But be careful. Even if you smell it just a little, it can cause your body to decompose, leading to death.	візьміть цю пляшку. Але будьте обережні. Навіть якщо трохи її понюхати, тіло може почати розкладатися, що призведе до смерті.
+Then I add Green Herb extract, a poison extracted from Bee Sting and a Large Jellopy!	Потім додаю екстракт Green Herb, отруту з Bee Sting і Large Jellopy!
+Then I must carefully heat the mixture, and gather it all into a potion bottle.	Потім мушу обережно нагріти суміш і зібрати її всю в пляшку для зілля.
+NO! I... I've failed again! And I spent a long time getting everything ready...	НІ! Я... Мені знову не вдалося! А я стільки часу все готував...
+I'm not sure what went wrong.	Не знаю, що пішло не так.
+Hmm, would you please help me again? I've used all the materials from last time.	Гм, чи не допоможете мені ще раз? Я використав усі матеріали з минулого разу.
+^0000FF4 Bee Sting^000000,	^0000FF4 Bee Sting^000000,
+^0000FF10 Venom Canine^000000,	^0000FF10 Venom Canine^000000,
+^0000FF10 Empty Potion Bottle^000000,	^0000FF10 Empty Potion Bottle^000000,
+^0000FF30 Green Potion^000000 and	^0000FF30 Green Potion^000000 і
+^0000FF1 Large Jellopy^000000.	^0000FF1 Large Jellopy^000000.
+That's everything I'll need.	Це все, що мені знадобиться.
+I would apologize, but since you've shown that you'll help carry out my revenge, I know you'll understand.	Я б вибачився, але оскільки ви показали, що допоможете здійснити мою помсту, я знаю, що ви зрозумієте.
+Hahahaha...!	Ха-ха-ха-ха...!
+Now, time has come.	Тепер настав час.
+With this poison, Louyang's	З цією отрутою владику
+lord will be cast into hell!	Louyang буде кинуто в пекло!
+If they lied about my master,	Якщо вони збрехали про мого вчителя,
+then I'll simply make their lies into truth. Then, my master	то я просто перетворю їхню брехню на правду. Тоді мій учитель
+won't feel victimized!	не почуватиметься жертвою!
+Lord Bai Long!	Владико Бай Лун!
+You will die!	Ти помреш!
+Ha HA HA HA HA!	Ха-ХА-ХА-ХА-ХА!
+Hahaha...Haha..hahaha..haha...hahahahaha...mmmmuhahahahahahahaha!!	Ха-ха-ха...Ха-ха..ха-ха-ха..ха-ха...ха-ха-ха-ха-ха...м-м-м-муа-ха-ха-ха-ха-ха-ха-ха!!
+Ah, forgive me.	А, вибачте.
+I was overly excited.	Я надто розхвилювався.
+Yes, I must calm down...	Так, мені треба заспокоїтися...
+Now, I have one last favor to ask of you. Please sneak into the Castle of the Dragon.	А тепер у мене до вас останнє прохання. Будь ласка, прокрадіться до Замку Дракона.
+I want you to put this poison some place where Lord Bai Long might stay. But be careful, the castle has a lot of security.	Я хочу, щоб ви поклали цю отруту туди, де може бути Владика Бай Лун. Але обережно, у замку сильна охорона.
+Still, you're an adventurer from Rune-Midgard. You've probably had challenges like this before, so I'm sure you'll find a way.	Утім, ви шукач пригод із Rune-Midgard. Ви, мабуть, уже мали такі випробування, тож я певен, ви знайдете спосіб.
+Anyway, I'm sure my master	Хай там як, я певен, мій учитель
+will be happy to know that	буде радий дізнатися, що
+I finally created the ^0000FFpoison	я нарешті створив ^0000FFотруту,
+he wished to create^000000!	яку він мріяв створити^000000!
+Hahaha...!	Ха-ха-ха...!
+Master, I did it!	Учителю, я зробив це!
+Your disciple Song Zhi Du made the world's deadliest poison for you!	Ваш учень Song Zhi Du створив для вас найсмертоноснішу отруту у світі!
+The Castle of the Dragon	Замок Дракона
+is under heavy surveillance.	під пильною охороною.
+I guess Lord Bai Long is	Мабуть, Владика Бай Лун
+insecure. Heh heh.	почувається непевно. Хе-хе.
+Anyways, I hope you'll be	Хай там як, сподіваюся, ви будете
+really careful. When you go in, don't forget to use this poison somewhere the Lord Bai Long	дуже обережні. Коли зайдете, не забудьте покласти цю отруту туди, де Владика Бай Лун
+can ingest it.	зможе її проковтнути.
+Leave now,	Ідіть же,
+my friend!	мій друже!
+For my revenge!	Заради моєї помсти!
+Go and kill Lord Bai Long!	Ідіть і вбийте Владику Бай Луна!
+You came back!	Ви повернулися!
+Ah yes.	А, так.
+All I have to do now	Тепер мені лишається
+is wait and hear news	лише чекати новин
+of Lord Bai Long's death.	про смерть Владики Бай Луна.
+Thank you so much, my friend. You've satisfied my old grudge.	Щиро дякую, мій друже. Ви вдовольнили мою давню образу.
+Now, I am getting tired.	Тепер я втомлююся.
+Let me rest... Take care, my friend, and travel in safety.	Дайте мені відпочити... Бережіть себе, мій друже, і щасливої дороги.
+But before you go, let me give you some poison and a medicinal pill.	Але перш ніж ви підете, дозвольте дати вам трохи отрути й лікувальну пігулку.
+I made these with the leftover materials and medicine in the storage.	Я зробив їх із залишків матеріалів і ліків на складі.
+Please take the	Будь ласка, прийміть
+medicine pill	лікувальну пігулку
+right away.	негайно.
+^3355FFYou swallowed a strange pill	^3355FFТи проковтнув дивну пігулку,
+that shines with a gold color.	що сяє золотим кольором.
+It tastes bitter...^000000	Вона гірка...^000000
+^3355FFThe nasty taste lingers in your mouth, but then you feel a great warmth flowing throughout your body. Eventually, you pass out.^000000	^3355FFНеприємний присмак лишається в роті, але потім ти відчуваєш, як по всьому тілу розливається велике тепло. Зрештою ти непритомнієш.^000000
+^3355FFSong Zhi Du looks blankly at the ceiling. With his revenge, it seems he's lost his motivation in life. Was it a good idea to help him, after all?^000000	^3355FFSong Zhi Du порожньо дивиться в стелю. Здійснивши помсту, він, схоже, втратив мету в житті. Чи добре було йому допомагати, зрештою?^000000
+^3355FFBy hearsay, the poisoned drink didn't work so well, as a Thief from a foreign land actually stole the bottle.^000000	^3355FFЗа чутками, отруєний напій не надто подіяв, бо злодій з чужої землі просто вкрав пляшку.^000000
+Why isn't	Чому Владика Бай Лун
+Lord Bai Long dead yet?!	досі живий?!
+a different plot	іншого задуму,
+in mind, do you?	правда?
+My master told	Мій учитель розповів
+me everything.	мені все.
+Somehow, I feel relieved, but sorry at the same time. Still, now I can forget everything that's happened in the past.	Чомусь мені полегшало, але водночас мені шкода. І все ж тепер я можу забути все, що сталося в минулому.
+Now, I've decided to focus more on my medical studies so that I can really save as many lives as I can. I'm sorry I've been so rude to you before.	Тепер я вирішив більше зосередитися на медичних студіях, щоб справді врятувати якомога більше життів. Вибачте, що раніше був таким грубим із вами.
+Also, I hope you will	А ще я сподіваюся, що ви
+take these, since I don't	візьмете це, бо мені
+need them any longer.	це більше не потрібно.
+once again, friend.	ще раз, друже.
+I have many things to do...	У мене багато справ...
+^3355FFSong Zhi Du is busily engaged with organizing medicinal herbs. The faint look of sadness that used to be on his face now seems drained.^000000	^3355FFSong Zhi Du заклопотано впорядковує лікарські трави. Слабкий вираз смутку, що колись був на його обличчі, тепер, здається, зник.^000000
+^3355FFStill, from his movements and the pace at which he is working, you can tell that he loves what he is doing. It seems that Song Zhi Du has finally found his life's path.^000000	^3355FFІ все ж за його рухами й темпом роботи видно, що він любить те, що робить. Схоже, Song Zhi Du нарешті знайшов свій життєвий шлях.^000000
+Nagash Arses is also the name of poison king in a legend of Arcturus. There's good reason for my master to be proud of his name!	Нагаш Арсес — це й ім'я короля отрут із легенди Arcturus. У мого вчителя є всі підстави пишатися своїм ім'ям!
+Currently, you're carrying too many items. Please put some of your things into Kafra Storage and try again.^000000	Зараз у тебе забагато предметів. Будь ласка, поклади частину речей у Kafra Storage і спробуй знову.^000000
+You're at the	Ви біля
+entrance of Louyang.	входу до Louyang.
+your stay here~	вашого перебування тут~
+You're at the entrance of Louyang.	Ви біля входу до Louyang.
+Louyang is well known	Louyang славиться
+for its various firecrackers.	різноманітними феєрверками.
+Would you like to see one?	Хочете подивитися один?
+Alright, there you go!	Гаразд, ось вам!
+Hmpf...!	Хмпф...!
+like to see some	хочете подивитися на якісь
+firecrackers?	феєрверки?
+there you go!	ось вам!
+Hmm, if not firecrackers,	Гм, якщо не феєрверки,
+then you must want something	то вам, мабуть, потрібне щось
+else. Did someone send you?	інше. Вас хтось прислав?
+Who was it?	Хто це був?
+his name.	його ім'я.
+Let me give	Дайте я віддам
+you the package.	вам пакунок.
+Ah, wait! I forgot!	А, стривайте! Я забула!
+You must first pay the	Спершу треба заплатити
+delivery fee of 1,000 zeny.	за доставку 1,000 zeny.
+Now that the fee is paid,	Тепер, коли плату внесено,
+please bring this to	будь ласка, віднесіть це
+Song Zhi Du.	Song Zhi Du.
+You don't have enough zeny for the fee. I can't give you the package unless the delivery fee is paid!	У вас не вистачає zeny на оплату. Я не можу віддати вам пакунок, поки не оплачено доставку!
+I don't know who that is.	Я не знаю, хто це.
+So I definitely don't have	Тож у мене точно немає
+a package for whoever you're	пакунка для того, про кого ви
+talking about.	говорите.
+Coming on to me?	Ви до мене залицяєтеся?
+I hope you have a good time~	Бажаю вам гарно провести час~
+entrance of	входу до
+Louyang.	Louyang.
+Who goes there!	Хто там!
+^3355FFYou ran away as quickly as you could!^000000	^3355FFТи втік так швидко, як тільки міг!^000000
+^3355FFYou bolted away from the castle as fast as your legs could carry you.^000000	^3355FFТи помчав геть від замку щодуху.^000000
+Is somebody there?	Тут хтось є?
+^3355FFYou escaped from the soldier's suspicious gaze.^000000	^3355FFТи вислизнув від підозріливого погляду солдата.^000000
+Hold it right there, Rune-Midgardian!	Ані руш, мешканцю Rune-Midgard!
+^3355FFYou run as fast as you can before the soldiers can catch you.^000000	^3355FFТи біжиш щодуху, поки солдати тебе не спіймали.^000000
+I hear something!	Я щось чую!
+^3355FFYou escape before the soldier can find you.^000000	^3355FFТи втікаєш, перш ніж солдат тебе знайде.^000000
+A crack in the wall?	Тріщина в стіні?
+^3355FFYou jump to the stone wall and peep into the crack. It looks big enough for someone to squeeze through.^000000	^3355FFТи підстрибуєш до кам'яної стіни й зазираєш у тріщину. Вона досить широка, щоб хтось міг протиснутися.^000000
+^3355FFYou move through the crack as quickly as you can.^000000	^3355FFТи якнайшвидше пробираєшся крізь тріщину.^000000
+^3355FFYou found a drink bottle that's possibly owned by Bai Long, lord of Louyang.^00000	^3355FFТи знайшов пляшку з напоєм, яка, можливо, належить Бай Луну, владиці Louyang.^00000
+^3355FFYou put the deadly poison into the bottle.^000000	^3355FFТи вливаєш смертельну отруту в пляшку.^000000
+^3355FFIt would be smart to get out of this place as soon as you can.^000000	^3355FFРозумно було б якнайшвидше вибратися звідси.^000000
+^3355FFYou take the drink bottle and replace it with a bottle filled with Sticky Mucus. Hopefully Bai Long won't notice!^000000	^3355FFТи береш пляшку з напоєм і підміняєш її пляшкою зі Sticky Mucus. Сподіваюся, Бай Лун не помітить!^000000
+^3355FFIt seems that you need switch Bai Long's drinking bottle with something else. Just taking the drink bottle would arouse suspicion.^000000	^3355FFСхоже, треба підмінити пляшку Бай Луна чимось іншим. Якщо просто забрати пляшку, це викличе підозру.^000000
+^3355FFMaybe if you found some kind of empty bottle and filled it with something, like Sticky Mucus...^000000	^3355FFМожливо, якби знайти якусь порожню пляшку й наповнити її чимось, наприклад Sticky Mucus...^000000
+^3355FFYou found a drink bottle. It's fancy enough that the only possible owner could be Bai Long, lord of Louyang.^000000	^3355FFТи знайшов пляшку з напоєм. Вона така вишукана, що її власником може бути лише Бай Лун, владика Louyang.^000000
+^3355FFYou squeeze through the crack as quickly as you can.^000000	^3355FFТи якнайшвидше протискаєшся крізь тріщину.^000000
+Right now you're carrying too many items. Please put some of your things into Kafra Storage and try again.^000000	Зараз у тебе забагато предметів. Будь ласка, поклади частину речей у Kafra Storage і спробуй знову.^000000
+[Lord Bai Long]	[Владика Бай Лун]
+You're not doing	Ти ж не робиш
+anything suspicious	нічого підозрілого,
+are you?	правда?
+^3355FFYou run away	^3355FFТи тікаєш
+from Bai Long as	від Бай Луна
+fast as you can!^000000	щодуху!^000000
+Welcome to Louyang!	Ласкаво просимо до Louyang!
+Louyang is such a great city.	Louyang — таке чудове місто.
+We've protected this land for forty years from the invasions of evil creatures!	Ми сорок років захищали цю землю від навал злих створінь!
+your stay here,	вашого перебування тут,
+Rune-Midgardian!	мешканцю Rune-Midgard!
+^3355FFYou give Nagash Arses' Journal	^3355FFТи віддаєш щоденник Нагаша Арсеса
+to Bai Long. He reads it intently, slowly turning each page.^000000	Бай Луну. Він уважно читає його, повільно гортаючи кожну сторінку.^000000
+^3355FFHe's completely silent for about fifteen minutes, and focuses all	^3355FFЗ п'ятнадцять хвилин він мовчить і зосереджує всю
+of his attention of the journal.^000000	свою увагу на щоденнику.^000000
+^3355FFA single tear trickles	^3355FFЄдина сльоза котиться
+from his eye as he reads	з його ока, поки він читає
+the words of Nagash Arse...^000000	слова Нагаша Арсеса...^000000
+Thank you..	Дякую...
+Adventurer...	Шукачу пригод...
+You've helped me make	Ти допоміг мені помиритися
+up with an old friend!	зі старим другом!
+I, Bai Long, will work on giving	Я, Бай Лун, подбаю про
+fair treatment to all of martial arts organizations, regardless of their methods or philosophies!	справедливе ставлення до всіх шкіл бойових мистецтв, незалежно від їхніх методів чи філософії!
+I will also forgive Song Zhi Du, even if he tried to poison me.	Я також пробачу Song Zhi Du, хоч він і намагався мене отруїти.
+He is innocent...	Він невинний...
+As a matter of fact, it was reported to me that Nagash was deported to his homeland after	Власне, мені доповіли, що Нагаша вислали на батьківщину після
+that incident. I had no idea	того випадку. Я й гадки не мав,
+he was in jail!	що він у в'язниці!
+much for your help!	дякую за допомогу!
+Please, take this as a token of gratitute. And please deliver this letter to Nagash and Song Zhi Du for me.	Будь ласка, прийми це на знак вдячності. І, будь ласка, передай цього листа Нагашу й Song Zhi Du від мене.
+^3355FFYou obtained ^0000FFBai Long's letter^000000.	^3355FFТи отримав ^0000FFBai Long's letter^000000.
+How could I have lost my friend from our glory days? Hmm...?	Як я міг утратити друга часів нашої слави? Гм...?
+Oh, I didn't realize you were still there... Listening to me.	О, я не помітив, що ти ще тут... Слухаєш мене.
+I'm sorry, I was just talking to myself. I hope you have a good time while staying here in Louyang.	Вибач, я просто говорив сам із собою. Сподіваюся, ти гарно проведеш час тут, у Louyang.
+There's something	З тобою щось
+fishy about you...! 	нечисто...!
+^3355FFYou escaped from the castle, far away from the suspicious guard...^000000	^3355FFТи втік із замку, подалі від підозріливого вартового...^000000
+^666666*Yawn*^000000 It's so boring here nowadays. Although, I hear that	^666666*Позіх*^000000 Тут нині так нудно. Хоча, я чув, що
+a long time ago, things were	давно все було
+much different.	зовсім інакше.
+Supposedly, monsters used to intrude Louyang all the time! Heh, but that's just a rumor. Still, there are a bunch of rumors going around that I'm curious about...	Нібито колись монстри постійно вдиралися до Louyang! Хе, але це лише чутки. Утім, ходить купа чуток, які мене цікавлять...
+Is somebody there? 	Тут хтось є?
+^3355FFYou ran away	^3355FFТи втік
+as quickly	так швидко,
+as you could.^000000	як тільки міг.^000000
+.....z...Z....z...	.....х...Х....х...
+Hey, wake up!	Гей, прокинься!
+Yeeeesss...Sir!	Та-а-ак...пане!
+I was not dozing off~ seerious...ly...	Я не дрімав~ чес...но...
+^3355FFYou escape the soldier's	^3355FFТи якнайшвидше
+suspicious gaze as quickly	вислизаєш від підозріливого
+as you can.^000000	погляду солдата.^000000
+People have been	Люди кажуть,
+saying that there's	що біля
+a scammer at the	входу до міста
+entrance of town...	завівся шахрай...
+But I went there and I didn't	Але я ходив туди й нічого
+find anyone suspicious. I swear, everything seemed completely normal!	підозрілого не знайшов. Клянуся, усе здавалося цілком нормальним!
+Who goes there?!	Хто там?!
+Ah, don't bother	А, не зважайте
+to listen to this	на цього хлопця
+guy beside of me.	поруч зі мною.
+I hope you have a good time while you're staying here in Louyang!	Сподіваюся, ви гарно проведете час, поки будете тут, у Louyang!
+[Sun Mao]	[Сунь Мао]
+Where there's a will,	Де є бажання,
+there's a way. When we	там є й шлях. Коли ми
+work together, there's	працюємо разом, немає
+nothing we cannot do.	нічого, чого ми не змогли б.
+Will you lend us your power, and help us build a better future? Will you join our movement for social reform in Louyang?	Чи позичиш ти нам свою силу, щоб допомогти збудувати краще майбутнє? Чи приєднаєшся до нашого руху за соціальні реформи в Louyang?
+It doesn't matter if you're a local or a foreigner. So long as we share the same goal of creating a better Louyang, where everyone is treated as an equal.	Неважливо, місцевий ти чи чужинець. Головне, щоб ми мали спільну мету — створити кращий Louyang, де до всіх ставляться як до рівних.
+My name...	Моє ім'я...
+is Sun Mao.	Сунь Мао.
+This invitation may be sudden, but I am a man of action. I see in your face that you too despise injustice.	Це запрошення може бути раптовим, але я людина дії. Я бачу з твого обличчя, що ти теж зневажаєш несправедливість.
+What am I supposed to do?	Що я маю робити?
+I will join you!	Я приєднаюся до вас!
+Well, I'm just another tourist...	Ну, я просто ще один турист...
+For now, we must recruit as many members as we can. When we're ready, we'll start a movement that will change Louyang, and even the world!	Поки що ми мусимо набрати якомога більше членів. Коли будемо готові, почнемо рух, що змінить Louyang і навіть увесь світ!
+However, we currently do not have the manpower to carry out the plans we have laid out. We've been lucky the lord hasn't found us out yet.	Однак зараз нам бракує людей, щоб здійснити наші плани. Нам пощастило, що владика нас досі не викрив.
+I wish everyone would understand our intentions, but the people of this city are disunited. This is not the first time I have approached a foreigner for help...	Хотів би я, щоб усі зрозуміли наші наміри, але люди цього міста роз'єднані. Я не вперше звертаюся по допомогу до чужинця...
+I suppose you understand the urgency of our cause, and our need to gather others who see the merit of our goals!	Гадаю, ти розумієш, наскільки нагальна наша справа і як нам потрібно збирати інших, хто бачить цінність наших цілей!
+Oh, God must be on my side today and has sent you to me. Thank you for making the big decision...	О, мабуть, Бог сьогодні на моєму боці й послав мені тебе. Дякую, що ухвалив таке важливе рішення...
+I shall then engrave your name	Тоді я вирізьблю твоє ім'я
+on this bloody pledge board. But before I do so, I shall ask once more. Do you truly wish to join us, through pain and bloodshed?	на цій кривавій дошці присяги. Але перш ніж зробити це, спитаю ще раз. Чи справді ти хочеш приєднатися до нас, крізь біль і кровопролиття?
+No, wait!	Ні, стривайте!
+I am 100% sure.	Я певен на 100%.
+I understand if you need time to decide. If you do decide to join us, please return. Time is on our side, after all.	Я розумію, якщо тобі потрібен час на рішення. Якщо вирішиш приєднатися, повертайся. Зрештою, час на нашому боці.
+Your name is now engraved on this bloody pledge board. We will fight together to the death for Louyang's future!	Твоє ім'я тепер вирізьблене на цій кривавій дошці присяги. Ми битимемося разом до смерті за майбутнє Louyang!
+Now, the most important thing for our cause is to gather more recruits and increase our numbers. Please find others who will join us in our fight.	Тепер найважливіше для нашої справи — набрати більше новобранців і збільшити наші лави. Будь ласка, знайди інших, хто приєднається до нас у нашій боротьбі.
+However, as to not arouse suspicion, bring only one new recruit at a time. Also, we suggest not to bring a friend in a party with you.	Однак, щоб не викликати підозр, приводь лише одного новобранця за раз. Також радимо не приводити друга, який уже в групі з тобою.
+Now, I will wait for you here. Go forth and find others who wish for a better future for Louyang!	Тепер я чекатиму на тебе тут. Іди й знайди інших, хто бажає кращого майбутнього для Louyang!
+Please assist the people who fight behind you. As more are gathered, one of our comrades will inform you of further instructions.	Будь ласка, допомагай людям, що борються за твоєю спиною. Коли зберетеся більше, хтось із наших товаришів дасть тобі подальші вказівки.
+Are you...? I see, you may leave now. Do not reveal what you have seen or heard in this place.	Ти...? Зрозуміло, можеш іти. Не розповідай нікому, що ти бачив чи чув у цьому місці.
+If you're a real tourist, you do not want to get involved in our business, one way or another.	Якщо ти справжній турист, тобі не варто так чи інакше вплутуватися в наші справи.
+thank you for	дякую за
+your trouble.	клопіт.
+Go back safe.	Щасливої дороги.
+Oh, you brought a new comrade! Welcome. Please help your friend understand our intentions before joining us.	О, ти привів нового товариша! Ласкаво просимо. Будь ласка, допоможи своєму другові зрозуміти наші наміри, перш ніж він приєднається.
+Please bring another friend that both of you can trust. Remember, add one person at a time into your party.	Будь ласка, приведи ще одного друга, якому ви обидва можете довіряти. Пам'ятай, додавай до групи по одній людині.
+Otherwise, other people may learn of what we are doing, and that will lead to trouble.	Інакше інші люди можуть дізнатися, що ми робимо, і це призведе до біди.
+The three of you may all move together for our cause. Please try to find another recruit to be your fourth member, invite him to your party and bring him to this place.	Ви втрьох можете діяти разом заради нашої справи. Будь ласка, спробуйте знайти ще одного новобранця четвертим членом, запросіть його до групи й приведіть сюди.
+Ah, now there are four of you. However, we must continue to strengthen our ranks at a cautious pace. Please go and find one new recruit, and only one, to add to your party.	А, тепер вас четверо. Однак ми мусимо й далі обережно зміцнювати наші лави. Будь ласка, підіть і знайдіть одного нового новобранця, і лише одного, щоб додати до групи.
+Now, there are five of you. Needless to say, we still require more manpower. Please go out and seek another new member for our cause. Remember, only add one more person to your party and return to me.	Тепер вас п'ятеро. Зайве казати, що нам досі потрібно більше людей. Будь ласка, підіть і пошукайте ще одного нового члена для нашої справи. Пам'ятайте, додайте до групи лише ще одну людину й поверніться до мене.
+There are now six of you. So far, so good. Please go forth and find just one more person to add to your party and bring him to me so that we may recruit him.	Тепер вас шестеро. Поки що все йде добре. Будь ласка, підіть і знайдіть лише ще одну людину, додайте її до групи й приведіть до мене, щоб ми могли її прийняти.
+Now, there are seven of you, but we still lack the manpower we need. Please go forth and seek out one, and only one, more person to add to your party and then return to me.	Тепер вас семеро, але нам досі бракує потрібних людей. Будь ласка, підіть і знайдіть одну, і лише одну, людину, додайте її до групи й поверніться до мене.
+Great work, you've brought another new comrade! Welcome! Please explain our goals and the righteousness of our cause to our new friend so that he may fully join us.	Чудова робота, ви привели нового товариша! Ласкаво просимо! Будь ласка, поясніть нашому новому другові наші цілі й праведність нашої справи, щоб він міг повністю приєднатися до нас.
+It is almost time to take the action...	Майже настав час діяти...
+I recognize your pledge to fight for us, but I fear that you are not yet ready for the task I have available for you.	Я визнаю твою присягу боротися за нас, але боюся, що ти ще не готовий до завдання, яке я маю для тебе.
+However, we still have time. Go out and train with the party members you have gathered to gain more experience.	Однак у нас ще є час. Іди й тренуйся з членами групи, яких ти зібрав, щоб набратися досвіду.
+Together, all of you will be able to train faster than if you were to go train alone. Come back when you feel that you are ready for this task.	Разом ви тренуватиметеся швидше, ніж поодинці. Повертайтеся, коли відчуєте, що готові до цього завдання.
+At long last, there are eight of you. Now, I believe there is among manpower amongst you to carry out this mission. Please listen carefully.	Нарешті вас восьмеро. Тепер, гадаю, у вас досить сил, щоб виконати цю місію. Будь ласка, слухайте уважно.
+The martial arts organizations of Louyang, as you may well know, have been divided between those that fight for justice, and those that serve evil purposes.	Школи бойових мистецтв Louyang, як ви, мабуть, знаєте, поділилися на ті, що борються за справедливість, і ті, що служать злим цілям.
+Recently, some of the evil organizations have conspired with corrupt government officials in the interest to expand their power.	Нещодавно деякі злі школи змовилися з корумпованими урядовцями, щоб розширити свою владу.
+These corrupt government officials have been suspicious of our gunpowder research and arrested our comrade, ^3355FFHao Chenryu^000000, our gunpowder expert, under the pretext of investigation.	Ці корумповані урядовці запідозрили наші дослідження пороху й заарештували нашого товариша, ^3355FFХао Чєнрю^000000, нашого знавця пороху, під приводом розслідування.
+Without him, we cannot continue the gunpowder research, or produce the gunpowder we'll need for our movement. We must contact him so that he may make gunpowder for us.	Без нього ми не можемо продовжувати дослідження пороху чи виготовляти порох, потрібний для нашого руху. Ми мусимо зв'язатися з ним, щоб він зробив для нас порох.
+Unfortunately, many of us cannot contact him, as our identities are known to the officials. However, since you are new recruits, as well as Rune-Midgardians, they will not know how you are.	На жаль, багато хто з нас не може з ним зв'язатися, бо урядовці знають, хто ми. Однак оскільки ви нові новобранці, та ще й із Rune-Midgard, вони не знатимуть, хто ви.
+Your mission will be to deliver these chemicals to our comrade Hao Chenryu who is held captive by the government.	Ваша місія — доставити ці хімікати нашому товаришеві Хао Чєнрю, якого тримає в полоні уряд.
+Since flammable chemicals are not allowed inside government offices, you must keep them well hidden. If the chemicals are equally divided among the eight of you, we might succeed!	Оскільки до урядових установ не можна проносити легкозаймисті хімікати, ви мусите добре їх сховати. Якщо розділити хімікати порівну між вами вісьмома, у нас може вийти!
+There you go. Now, divide these materials equally among the eight of you. The eight of you must fully cooperate with each other, or our plan will fail. Understood?	Ось. Тепер розділіть ці матеріали порівну між вами вісьмома. Ви ввісьмох мусите повністю співпрацювати, інакше наш план провалиться. Зрозуміло?
+You made a party. Now, why don't you go recruit more followers? For now, just add one more person, lest we arouse the suspicion of our enemies.	Ти створив групу. Тепер чому б тобі не набрати більше послідовників? Поки що додай лише ще одну людину, щоб не викликати підозр у ворогів.
+Having trouble finding a third person to add to your party? It's important that you find someone that is trustworthy. Be careful and don't get caught!	Важко знайти третю людину для групи? Важливо знайти когось надійного. Будь обережний і не попадися!
+Having trouble finding a forth person to add to your party? I understand that it's important that you find someone you can trust. Be careful and don't get caught!	Важко знайти четверту людину для групи? Я розумію, що важливо знайти когось, кому можна довіряти. Будь обережний і не попадися!
+Having trouble finding a fifth person to add to your party? I understand that it's important that you find someone you can trust. Be careful and don't get caught!	Важко знайти п'яту людину для групи? Я розумію, що важливо знайти когось, кому можна довіряти. Будь обережний і не попадися!
+Having trouble finding a six person to add to your party? It's important that you find someone that is trustworthy. Be careful and don't get caught!	Важко знайти шосту людину для групи? Важливо знайти когось надійного. Будь обережний і не попадися!
+Having trouble finding a seventh person to add to your party? It's important that you find someone that is trustworthy. Be careful and don't get caught!	Важко знайти сьому людину для групи? Важливо знайти когось надійного. Будь обережний і не попадися!
+Having trouble finding an eighth person to add to your party? It's important that you find someone that is trustworthy. Be careful and don't get caught!	Важко знайти восьму людину для групи? Важливо знайти когось надійного. Будь обережний і не попадися!
+Oh no! You've brought more than one more person to join us! We can't do any recruiting now, it will bring unnecessary attention to our activities!	Ой ні! Ти привів більше ніж одну нову людину! Ми не можемо зараз нікого приймати, це приверне зайву увагу до нашої діяльності!
+Please make sure that there is a total of two members in your party so that we can recruit your friend. I believe that will look natural.	Будь ласка, подбай, щоб у групі було загалом двоє членів, тоді ми зможемо прийняти твого друга. Гадаю, так це виглядатиме природно.
+At this stage in our plan, we cannot afford any unnecessary attention to our activities! Please make sure that there is a total of three members in your party so that we can recruit your friend.	На цьому етапі нашого плану ми не можемо дозволити собі зайвої уваги до нашої діяльності! Будь ласка, подбай, щоб у групі було загалом троє членів, тоді ми зможемо прийняти твого друга.
+Please make sure that there is a total of four members in your party so that we can recruit your friend. I believe that will look natural.	Будь ласка, подбай, щоб у групі було загалом четверо членів, тоді ми зможемо прийняти твого друга. Гадаю, так це виглядатиме природно.
+Please make sure that there is a total of five members in your party so that we can recruit your friend. I believe that will look natural.	Будь ласка, подбай, щоб у групі було загалом п'ятеро членів, тоді ми зможемо прийняти твого друга. Гадаю, так це виглядатиме природно.
+By this time, you should know that you should only bring one more person at a time. You know that it is crucial that we do not attract any undue attention before we can take action!	Ти вже маєш знати, що треба приводити лише по одній людині за раз. Ти знаєш, як важливо не привертати зайвої уваги, перш ніж ми зможемо діяти!
+At this stage in our plan, we cannot afford any unnecessary attention to our activities! Please make sure that there is a total of eight members in your party so that we can recruit your friend.	На цьому етапі нашого плану ми не можемо дозволити собі зайвої уваги до нашої діяльності! Будь ласка, подбай, щоб у групі було загалом восьмеро членів, тоді ми зможемо прийняти твого друга.
+Welcome back! I see that the mission has been successfully accomplished! Great work, men!	З поверненням! Бачу, місію успішно виконано! Чудова робота, хлопці!
+Finally, we have a weapon to mete out severe retribution to our enemies, the corrupt government officials and the evil martial arts organizations! I appreciate your help, comrades.	Нарешті в нас є зброя, щоб суворо покарати наших ворогів — корумпованих урядовців і злі школи бойових мистецтв! Я ціную вашу допомогу, товариші.
+Please take these funds and share them with your party members. I hope that all of you will lend your power to our cause once again.	Будь ласка, візьміть ці кошти й поділіться ними з членами групи. Сподіваюся, ви всі ще позичите свою силу нашій справі.
+Once again, I thank you for your help. Now, go in safety.	Ще раз дякую за допомогу. А тепер ідіть із миром.
+Your mission is to take the materials I have given you and your party members, and to smuggle them to Hao Chenryu.	Ваша місія — взяти матеріали, які я дав тобі й членам твоєї групи, і таємно пронести їх до Хао Чєнрю.
+Hao Chenryu is currently held captive by corrupt members of the government. Remember to divide the materials equally among your party members so that the officials do find them.	Хао Чєнрю зараз тримають у полоні корумповані урядовці. Не забудьте розділити матеріали порівну між членами групи, щоб урядовці їх не знайшли.
+Huh, where are all your members? Come back to me with all of your recruits.	Га, а де всі твої члени? Повертайся до мене з усіма своїми новобранцями.
+Remember that you move together with your comrades. There isn't a traitor amongst you, is there?	Пам'ятай, що ти дієш разом зі своїми товаришами. Серед вас же немає зрадника, правда?
+You have	Ви
+returned!	повернулися!
+Ha ha ha ha!	Ха-ха-ха-ха!
+I would like to commend you and your comrades for your excellent performance in the last mission. Come back anytime if you wish to be assigned to another task for our cause.	Хочу похвалити тебе й твоїх товаришів за чудову роботу в останній місії. Повертайтеся будь-коли, якщо хочете отримати інше завдання для нашої справи.
+Remember that the authoritative center of the party is its leader. The party members must act as one in order to accomplish their goals.	Пам'ятай, що центр влади групи — її лідер. Члени групи мусять діяти як одне ціле, щоб досягти своїх цілей.
+[Hao Chenryu]	[Хао Чєнрю]
+Who...	Хто...
+I only trust my comrades in the cause for Louyang, so leave me alone. Death before oppression! Freedom for Louyang!	Я довіряю лише своїм товаришам у боротьбі за Louyang, тож дай мені спокій. Краще смерть, ніж гніт! Свободу Louyang!
+Mao told me that eight Rune-Midgardians	Мао казав, що прийдуть
+would be coming.	восьмеро мешканців Rune-Midgard.
+But what happened?	Але що сталося?
+Mao's plans are flawless,	Плани Мао бездоганні,
+so I'm sticking to the scenario he's drawn up. You're either improvising needlessly, or you're not really my comrade...	тож я дотримуюся сценарію, який він склав. Ви або без потреби імпровізуєте, або ви насправді не мої товариші...
+Ah, I see that Mao	А, бачу, що вас
+has sent you. I'm sorry	прислав Мао. Вибачте
+for the trouble you've	за клопіт, якого ви
+gone through to smuggle	зазнали, проносячи
+the chemicals to me, comrade.	хімікати до мене, товаришу.
+Please give me	Будь ласка, дайте мені
+a minute so that	хвилинку, щоб
+I may quickly make	я швидко зробив
+the gunpowder.	порох.
+Make Gunpowder.	Зробити порох.
+I don't want you to be caught if the soldiers inspect your goods. It will be better if one of you carry a Cart and hide the gunpowder in there.	Я не хочу, щоб вас спіймали, якщо солдати перевірять ваші речі. Краще, щоб хтось із вас мав Cart і сховав порох там.
+Is...	Щось...
+Something wrong?!	Щось не так?!
+I guess we must	Мабуть, нам треба
+be extra careful,	бути надзвичайно обережними,
+as there is much	бо тут
+surveillance in	пильне
+this place.	стеження.
+It seems like	Схоже,
+you're one of us.	ти один із нас.
+If you came for the	Якщо ти прийшов по
+gunpowder, you should	порох, тобі треба
+get some chemcials	взяти хімікати
+from your party leader.	в лідера групи.
+Be careful!	Обережно!
+It's easy for	Порох
+gunpowder to be	легко
+found during the	знайти під час
+inspection process!	огляду!
+Hide it well...!	Сховай його добре...!
+I hope you bring the gunpowder to Mao safely. The next time you see him, please give him my thanks.	Сподіваюся, ви безпечно донесете порох до Мао. Коли наступного разу його побачите, будь ласка, передайте йому мою подяку.
+Hold on there!	Стій!
+You're not allowed to bring any gunpowder out of here. Now go	Звідси не можна виносити порох. А тепер іди
+and put it back, Rune-Midgardian! Move!	й поклади його на місце, мешканцю Rune-Midgard! Швидко!
+It's strange to see outsiders in this kind of place. We don't have any business with you,	Дивно бачити чужинців у такому місці. У нас із вами немає жодних справ,
+so move along.	тож ідіть собі.
+I am sorry, but it is prohibited to enter with some of the products	Вибачте, але з деякими з ваших речей
+you are carrying. I cannot let you in.	заходити заборонено. Я не можу вас пустити.
+There is nothing much, but if you wish to look around this room, please be my guest.	Тут нічого особливого, але якщо бажаєте оглянути цю кімнату, прошу.
+[Titicupe]	[Тітікуп]
+I, Titicupe, esteemed manager of the Toy Factory and genius inventor, has done it again! I've just created the world's most sophisticated vending machine!	Я, Тітікуп, шановний керівник Фабрики іграшок і геніальний винахідник, знову це зробив! Я щойно створив найдосконаліший торговий автомат у світі!
+Talk to him about the Vending Machine	Поговорити з ним про Торговий автомат
+Items in the Vending Machine	Предмети в Торговому автоматі
+Can you see the little snowman to the left side of me? Can you? If you look at his mouth closely, you'll see that it's been built quite largely. You might say, a bit too large for normal purposes...	Бачите маленького сніговика ліворуч від мене? Бачите? Якщо придивитися до його рота, побачите, що він досить великий. Можна сказати, трохи завеликий для звичайних цілей...
+You see, that snowman is actually an amazing vending machine that I invented out of my blood, sweat, tears and snow.	Розумієте, той сніговик — насправді дивовижний торговий автомат, який я винайшов із крові, поту, сліз і снігу.
+You can put all sorts of things inside its mouth, and if you insert the right items, you'll get some hats in return...	Можна класти йому в рот усілякі речі, і якщо вкласти правильні предмети, отримаєте натомість капелюхи...
+Fashionable hats that you've always dreamed of wearing...! Bwahahahaha~!	Модні капелюхи, які ви завжди мріяли носити...! Бва-ха-ха-ха-ха~!
+Oh, this creation of mine is so magnificent!	О, яке ж величне це моє творіння!
+And the headgears--! I... I can't contain myself!	А головні убори--! Я... Я не можу стриматися!
+^3355FFToy factory manager Titicupe jumps and convulses with joy. Clearly he's insane, but it may be possible that he may be brilliant.^000000	^3355FFКерівник фабрики іграшок Тітікуп стрибає й корчиться від радості. Він явно божевільний, але, можливо, і геніальний.^000000
+Oh right! You need to know what kind of items to put into the Vending Machine to get what you want, yes? Go ahead... Ask me~	О, точно! Вам треба знати, які предмети класти в Торговий автомат, щоб отримати бажане, так? Питайте~
+Wonder Nutshell	Wonder Nutshell
+Ranbow Eggshell	Ranbow Eggshell
+Raccoon Hat?	Raccoon Hat?
+1 Kitty Band	1 Kitty Band
+20 Dragon Scale	20 Dragon Scale
+200 Tough Scalelike Stem	200 Tough Scalelike Stem
+300 Sea-otter Fur	300 Sea-otter Fur
+Spore Hat?	Spore Hat?
+850 Poison Spore	850 Poison Spore
+300 Burnt Tree	300 Burnt Tree
+1 Tongue	1 Tongue
+Wonder Nutshell?	Wonder Nutshell?
+1 Nut Shell	1 Nut Shell
+500 Wing of Dragonfly	500 Wing of Dragonfly
+Rainbow Eggshell?	Rainbow Eggshell?
+1 Egg Shell	1 Egg Shell
+1 Cobaltblue Dyestuffs	1 Cobaltblue Dyestuffs
+50 Claw of Desert Wolf	50 Claw of Desert Wolf
+Blush?!	Blush?!
+You know something...	Знаєте що...
+Heh heh~ Anyway	Хе-хе~ Хай там як
+100 Alice's Apron	100 Alice's Apron
+Chef Hat?	Chef Hat?
+120 Piece of Cake	120 Piece of Cake
+1 White Dyestuffs	1 White Dyestuffs
+330 Feather	330 Feather
+450 Dragon Scale	450 Dragon Scale
+Candle?	Candle?
+1 Bomb Wick	1 Bomb Wick
+50 Matchstick	50 Matchstick
+100 Royal Jelly	100 Royal Jelly
+Cake Hat?	Cake Hat?
+10 Candy	10 Candy
+5 Candy Cane	5 Candy Cane
+15 Well-baked Cookie	15 Well-baked Cookie
+20 Piece Of Cake	20 Piece Of Cake
+10 Steel	10 Steel
+Ask me anytime. Those kinds of questions are no problem for geniuses like me!	Питайте будь-коли. Такі питання — не проблема для геніїв, як я!
+So happy!!	Я такий щасливий!!
+I'm a genius~!	Я геній~!
+Ho ho ho	Хо-хо-хо
+Ho ho ho ho!	Хо-хо-хо-хо!
+Sometimes, I can't believe how magnificent this invention of mine is...!	Іноді я не можу повірити, який величний цей мій винахід...!
+I love you	Я люблю тебе,
+Mister Snowman	Пане Сніговику
+Vending Machine.	Торговий автомате.
+^3355FFToy factory manager Titicupe begins to jump around and emit screams of unbridled ecstacy. At this point, it's not difficult to doubt his sanity, as well as his genius.	^3355FFКерівник фабрики іграшок Тітікуп починає стрибати й вигукувати в нестримному захваті. Тепер уже неважко засумніватися в його здоровому глузді, як і в його генії.
+[Audi]	[Ауді]
+^555555Exciting item vending machine. Invented by great Titicupe. Select the desired item and place required items into snowmouth receptacle.^000000	^555555Захопливий торговий автомат предметів. Винахід великого Тітікупа. Оберіть бажаний предмет і покладіть потрібні предмети в сніговий рот-приймач.^000000
+^FF3355Notice (Must Read)^000000	^FF3355Оголошення (Обов'язково прочитайте)^000000
+Hi~ !	Привіт~ !
+I need to tell you one important thing. This vending machine is not equipped to differentiate between special items and ordinary items.	Мушу сказати вам одну важливу річ. Цей торговий автомат не вміє розрізняти особливі й звичайні предмети.
+So if you use an item that has been ^FF3355upgraded, or has a card compounded to it^000000, any cards or upgrades will be lost in creating the new item.	Тож якщо ви використаєте предмет, який було ^FF3355покращено або в який вставлено карту^000000, усі карти чи покращення буде втрачено під час створення нового предмета.
+So when you try to exchange and generate items, please put all the valuable items you won't be using into the Kafra Storage.	Тож коли обмінюєте й створюєте предмети, будь ласка, покладіть усі цінні предмети, які не використовуватимете, у Kafra Storage.
+Please keep this in mind because this Vending Machine does not provide any returns, refunds or exchanges.	Будь ласка, пам'ятайте про це, бо цей Торговий автомат не передбачає повернень, відшкодувань чи обмінів.
+Have a great time!	Гарно проведіть час!
+^3355FFYou gingerly place the items into the snowman's mouth.^000000	^3355FFТи обережно кладеш предмети в рот сніговика.^000000
+^3355FF*Vroooooom~~*	^3355FF*Вр-р-р-р-ум~~*
+*Bzzzzzt*	*Бзззззт*
+*choogachooga*	*чуга-чуга*
+*Kapang!*^000000	*Капанг!*^000000
+^555555Thank you for coming by.	^555555Дякуємо, що завітали.
+Oh, and tell a friend!^000000	О, і розкажіть другові!^000000
+*Kapang!*	*Капанг!*
+*Wek Wek*^000000	*Век Век*^000000
+*BeepBoopBeepBoop*	*БіпБупБіпБуп*
+*Beeeeeeoop*^000000	*Бі-і-і-і-уп*^000000
+*OoooEeeeeeee~*^000000	*У-у-у-І-і-і-і-і~*^000000
+^3355FFYou gingerly place all 100 Aprons into the snowman's mouth.^000000	^3355FFТи обережно кладеш усі 100 фартухів у рот сніговика.^000000
+*ChoopChoop*	*Чуп-Чуп*
+*Chaaawah!*^000000	*Ча-а-ава!*^000000
+You got Blush?! Huh. I guess you really like looking glamourous~! I bet you really appreciate my genius now, huh?	Ви отримали Blush?! Ха. Мабуть, ви справді любите виглядати гламурно~! Певен, тепер ви справді цінуєте мій геній, га?
+*Muuuuuuugeeee*^000000	*М-у-у-у-у-у-гі-і-і*^000000
+^555555Please...	^555555Будь ласка...
+Insert...	Вкладіть...
+Items.^000000	Предмети.^000000
+^555555Error Error!	^555555Помилка Помилка!
+Incorrect items!^000000	Неправильні предмети!^000000
+I guess a lot of people would do anything to get their hands on some Blush.	Мабуть, багато людей зробили б що завгодно, щоб дістати Blush.
+[William]	[Вільям]
+MacMillan's ^3355FFPost^000000 Workshop.	^3355FFМайстерня^000000 стовпів МакМіллана.
+My family, the MacMillan Clan, has been producing Professional Traffic Signal Posts for more than 250 years. Nowadays, we are booking Special Orders for our unique ornament, ^3355FFStop Post^000000.	Моя родина, клан МакМіллан, понад 250 років виготовляє Професійні стовпи дорожніх знаків. Нині ми приймаємо Спеціальні замовлення на наш унікальний декор, ^3355FFStop Post^000000.
+Could I order one ^3355FFStop Post^000000?	Чи можна замовити один ^3355FFStop Post^000000?
