@@ -89457,3 +89457,303 @@ and cool. No wonder so	и прохладно. Неудивительно, что здесь
 many people live over here!	живёт столько людей!
 You're an adventurer, and	Ты искатель приключений и
 you haven't heard the crazy	не слышал безумной
+rumors spreading all over	слухи, что расходятся по всему
+the Rune-Midgarts kingdom?	Королевству Rune-Midgarts?
+I thought you guys traveled	Я думал, вы, искатели приключений, странствуете
+around and heard things.	и слышите всякое.
+What crazy rumors?	Какие безумные слухи?
+Uh... Rogue agents!	Э... Агенты разбойников!
+They're all over the place!	Они повсюду!
+Why don't you talk to some	Почему бы тебе не поговорить с кем-то
+of the Rogue agents dispatched	из агентов разбойников, посланных
+in the other towns? Then you'll	в другие города? Тогда ты
+know what I'm talking about!	поймёшь, о чём я!
+looking for a Rogue	ищешь агента
+agent to talk to?	разбойников для разговора?
+I mean, maybe you	То есть, может, ты
+can pitch in and	сможешь подсобить и
+help them out.	помочь им.
+So the Z Gang was what	Значит, те безумные
+those crazy rumors were	слухи касались
+all about. Good to hear	банды Z. Хорошо слышать,
+that they're all in jail.	что они все за решёткой.
+I'm just trying to	Я просто пытаюсь
+relax on my vacation.	отдохнуть в отпуске.
+much stuff on you.	много вещей при себе.
+Take a load off, put	Сбрось груз, положи
+your extra stuff in	лишнее в
+Kafra Storage: that's	Kafra Storage: для того
+what's it's for~	оно и есть~
+Man, it feels much safer	Эх, в переулке гораздо
+hanging out in an alley	безопаснее, чем
+than some crowded joint.	в какой-нибудь людной забегаловке.
+Us Rogues... I guess you	Мы, разбойники... Наверное, можно
+can say we got a bit of	сказать, что у нас немного
+agoraphobia, naturally.	агорафобии, естественно.
+you're supposed to be	ты должен здесь
+here. You better get	быть. Лучше иди
+going on your way.	своей дорогой.
+It's not a threat, just	Это не угроза, лишь
+a friendly word of advice.	дружеский совет.
+I can help you out.	Я могу тебе помочь.
+You're pretty much	Отсюда ты, по сути,
+on your own from here.	сам по себе.
+Huh. I hate clean-up	Хм. Ненавижу убирать.
+duty. It's always better	Всегда лучше
+to make messes than to	наделать беспорядка, чем
+hang around afterwards.	оставаться после него.
+Yeah, we're investigating	Да, мы расследуем
+the strange crimes that are	странные преступления, что
+going on around the kingdom.	творятся по королевству.
+How'd you know about that?	Как ты об этом узнал?
+I was just...	Я просто...
+Just what...?	Просто что...?
+Speak up, pal.	Говори громче, друг.
+So you wanted to help	Так ты хотел нам
+us out? Heck, we could	помочь? Чёрт, нам, наверное,
+use the help, I guess.	не помешает помощь.
+I need you to go on a bit	Мне нужно, чтобы ты немного
+of a trip for me, so get	попутешествовал для меня, так что
+some provisions ready, yeah?	приготовь провизию, ага?
+You all ready and	Ты всё подготовил и
+everything? Good.	всё такое? Хорошо.
+Now, I need you to	Теперь мне нужно, чтобы ты
+deliver some intel to	доставил сведения
+the other Rogues for me.	другим разбойникам.
+Think you can do that?	Думаешь, справишься?
+First, I want you to	Сначала я хочу, чтобы ты
+go to Al De Baran.	пошёл в Al De Baran.
+Find our guy, and help	Найди нашего парня и помоги
+him out any way you can.	ему, чем сможешь.
+Us Rogues are hard to	Нас, разбойников, трудно
+find, but you'll figure it out.	найти, но ты справишься.
+I know that's probably	Знаю, указаний, наверное,
+not enough instruction,	недостаточно,
+but that's just the first	но это лишь первый
+step, anyway. Good luck.	шаг. Удачи.
+Hey, you gotta get	Эй, тебе нужно
+goin' to Al De Baran,	идти в Al De Baran
+and find one of us Rogues	и найти одного из нас, разбойников,
+working on the investigation.	что работает над расследованием.
+I thought you wanted to help?	Я думал, ты хотел помочь?
+Here's a bit of a tip~	Вот тебе подсказка~
+Us Rogue agents usually	Мы, агенты разбойников, обычно
+try to hide out in the	стараемся прятаться в
+south side of towns.	южной части городов.
+Bit of a tradition.	Такая вот традиция.
+from Al De Baran? 'Kay,	из Al De Baran? Ладно,
+let me give it a read...	дай-ка прочитаю...
+Huh, okay. Looks like	Хм, ладно. Похоже,
+your next stop is gonna	твоя следующая остановка
+be in Geffen. Look for our	будет в Geffen. Ищи нашего
+Geffen agent somewhere in	агента в Geffen где-то
+the South Geffen area, okay?	в южной части Geffen, хорошо?
+Ah, and take this note too.	А, и возьми ещё эту записку.
+^3355FFYou received	^3355FFТы получил
+another folded note.^000000	ещё одну сложенную записку.^000000
+Hey, why haven't you	Эй, почему ты ещё не
+left for Geffen? Our	ушёл в Geffen? Наш
+agent oughta be in the	агент должен быть в
+south side of town.	южной части города.
+It's not far, so don't	Это недалеко, так что не
+throw a hissy fit.	закатывай истерик.
+Finally, the Z Gang	Наконец дело банды Z
+case is closed. Those	закрыто. Эти
+guys really gave us some	типы доставили нам немало
+trouble. Why the hell did	хлопот. Какого чёрта они
+they stir up so much ruckus	подняли столько шума
+in the kingdom, anyhow?	в королевстве?
+Hey, you were really	Эй, ты нам тогда
+a big help earlier.	очень помог.
+Can we count on you	Можно будет рассчитывать на тебя
+again sometime? The	ещё когда-нибудь?
+Rogues can always use	Разбойникам всегда не помешает
+another friend, you know?	ещё один друг, знаешь?
+I don't know who you're	Не знаю, кого ты
+lookin' for, but you	ищешь, но ты
+got the wrong guy.	обратился не к тому.
+Listen, I got work	Слушай, у меня
+to do, so...	работа, так что...
+Listen, I'm working on	Слушай, я выполняю
+an important assignment	важное задание
+for the Rogue Guild.	для Гильдии разбойников.
+Would let lemme alone	Оставишь меня в покое,
+so I can do what I gotta?	чтобы я делал своё дело?
+I'm pretty sure the Z Gang's	Я вполне уверен, что банда Z
+spreading rumors around here.	распускает тут слухи.
+They've been telling	Они говорят
+people there's gonna be	людям, что будет
+a war comin', but... It	война, но...
+seems like a load of huey.	похоже, это полная чушь.
+The Z Gang's captured so	Банду Z схватили, так что
+the rumor'll just die out...	слухи просто утихнут...
+There's this rumor goin'	Ходят слухи,
+around that war's comin'	что будет война,
+but... I don't see any real	но... Я не вижу настоящих
+signs of it. Trains, teleports,	её признаков. Поезда, телепорты,
+airships, they still keep	дирижабли — всё
+on doin' what they do.	работает, как и работало.
+I'm not sure who, but	Не знаю кто, но
+someone's probably just	кто-то, наверное, просто
+spreading this rumor to	распускает эти слухи, чтобы
+get people to panick.	посеять панику.
+It's kinda workin', though...	И это, правда, немного работает...
+Rogue agent in Geffen?	агенту разбойников в Geffen?
+You'd better hurry since	Лучше поторопись, потому что
+we gotta work quick.	нам нужно работать быстро.
+Rogue Guild? They	Гильдии разбойников? Им
+need to read it A.S.A.P.	нужно прочитать это как можно скорее.
+You know, pronto.	Знаешь, немедленно.
+from the Payon agent?	от агента в Payon?
+Um, listen, I don't think	Э-э, слушай, не думаю, что
+this is for me. You might	это для меня. Может,
+wanna try one of the other	попробуй кого-то из других
+Rogue agents around, okay?	агентов разбойников, ладно?
+Hey, thanks for	Эй, спасибо, что
+helping out. I sure	помог. Очень
+hope the kingdom can	надеюсь, что королевство
+enjoy a little peace	немного поживёт в мире
+with the Z Gang out	теперь, когда банды Z
+of the picture.	нет.
+Well, we've tracked	Что ж, мы выследили
+down the Z Gang. All we	банду Z. Теперь только
+gotta do now is get them!	нужно их схватить!
+I still got some	У меня ещё есть
+things to do around	дела здесь.
+here. Them's the breaks.	Такова уж судьба.
+Are you the one that's	Это ты
+been helping to take	помогаешь ловить
+down the Z Gang? Nice!	банду Z? Класс!
+If you got nothing	Если у тебя нет ко мне
+to do with me, then...	дел, то...
+I got nothing to do	И у меня нет дел
+with you. Later!	к тебе. Пока!
+This is from the	Это от
+Al De Baran agent?	агента из Al De Baran?
+Thanks! It musta been	Спасибо! Наверное, тебе было
+kinda hard to find me, eh?	трудновато меня найти, а?
+This report is from the	Этот отчёт от
+Rogue agent in Al De Baran?	агента разбойников в Al De Baran?
+Hey, this says that this is	Эй, тут сказано, что это
+for the Rogue Guild. You	для Гильдии разбойников. Лучше
+better take this over there.	отнеси это туда.
+Hey, you done hunting	Эй, ты уже закончил охотиться
+down the monsters in	на монстров в
+Geffen Tower yet?	Башне Geffen?
+I hope you brought	Надеюсь, ты принёс
+the stuff...	то, что нужно...
+Would you deliver	Доставишь
+my report over to	мой отчёт
+the Rogue agent	агенту разбойников
+in Payon? Thanks.	в Payon? Спасибо.
+Hey, the guild sent	Эй, тебя прислала
+you over to see me?	ко мне гильдия?
+Oh, hey, you brought	О, эй, ты принёс
+me a message. Let's	мне послание. Ну-ка
+take a look-see~	глянем~
+So... The Z Gang's	Значит... Банда Z
+responsible for those	ответственна за те
+rumors about the ghosts	слухи о призраках,
+running loose in Geffen.	что разгуливают в Geffen.
+Huh. Those rascally guys.	Хм. Ох уж эти негодники.
+Okay, this is what we do.	Ладно, вот что мы сделаем.
+Hey, while you were	Эй, пока тебя
+gone, I heard the Z Gang	не было, я слышал, что банду Z
+was finally captured.	наконец схватили.
+Big relief to hear it.	Как гора с плеч.
+But I still want to	Но я всё же хочу
+reassure the people in	заверить людей в
+Geffen that the monsters	Geffen, что монстры
+in Geffen Tower are safely	в Башне Geffen надёжно
+locked up inside. You	заперты внутри. Ты
+bring the stuff?	принёс то, что нужно?
+me items that prove that	мне предметы, доказывающие,
+the monsters in Geffen	что монстры в Башне
+Tower are safely locked	Geffen надёжно заперты
+up in there. You do that yet?	там. Ты уже это сделал?
+Looks like there'll	Похоже, теперь будет
+be some peace and quiet	немного мира и тишины,
+with the Z Gang all locked up.	когда банда Z за решёткой.
+Those guys were a double	Эти типы были двойной
+heaping of trouble if	порцией хлопот, как по
+you ask me. Huh.	мне. Хм.
+Keep up the good work!	Так держать!
+With guys like you on	С такими, как ты, на
+our side, the Z Gang'll	нашей стороне банду Z
+caught sooner than later.	поймают рано или поздно.
+So busy!	Столько работы!
+What? You want somethin'?	Что? Тебе что-то нужно?
+Heh. Thought so.	Хе. Так я и думал.
+What's up? I got	Что такое? У меня
+my hands full, so	руки заняты, так что
+make it quick.	побыстрее.
+Nothin', huh?	Ничего, а?
+Guess you should	Наверное, тебе следует
+be talking a Rogue	поговорить с агентом
+agent in one of the	разбойников в одном из
+other towns.	других городов.
+Hey. What are you	Эй. Что ты
+doin', just loitering	делаешь, слоняясь
+around here? You lookin'	здесь? Ты кого-то
+for somebody? Huh?	ищешь? А?
+I'm here to help a Rogue Agent!	Я пришёл помочь агенту разбойников!
+Oh, yeah?	О, да?
+Heya guy. Always good	Здорово, друг. Всегда рад
+to see a fellow Rogue.	видеть собрата-разбойника.
+You know I'm just messin'	Ты ведь знаешь, что я просто
+around with you, right?	над тобой шучу, да?
+I heard o' you guys,	Я слышал о вас,
+Rogues workin' undercover.	разбойниках под прикрытием.
+Don't try to fool me: under	Не пытайся меня обмануть: под
+those clothes, you are one	этой одеждой ты на все сто
+hundred percent Rogue. Heh!	процентов разбойник. Хе!
+^3355FFYou deliver the	^3355FFТы передаёшь ему
+folded note to him.^000000	сложенную записку.^000000
+I keep telling that	Я постоянно говорю тому
+guy to just send me	типу просто присылать мне
+pictures! I've told him	рисунки! Я ведь говорил ему,
+got trouble reading!	что мне трудно читать!
+That guy's a moron!	Этот тип — болван!
+You mind reading	Ты не против прочитать
+this note to me?	мне эту записку?
+Hey, I asked you	Эй, я просил тебя
+to read the note,	прочитать записку,
+not run away! Now...	а не убегать! Итак...
+What's it say?	Что там написано?
+We got a pretty big	У нас довольно большая
+job to take care of.	работа.
+Lives are at stake,	На кону жизни,
+all that jazz. Ready?	всё такое. Готов?
+The Z Gang poisoned	Банда Z отравила
+one of the water wells	один из колодцев
+here in Payon. All the	здесь, в Payon. Вся
+water's black now. We gotta	вода теперь чёрная. Нам нужно
+use Red Herbs to counter	воспользоваться Red Herb, чтобы нейтрализовать
+that poison, okay?	этот яд, хорошо?
+So remember to	Так что не забудь
+collect some ^FF0000Red Herbs^000000.	собрать ^FF0000Red Herb^000000.
+Don't forget: ^FF0000Red herbs^000000.	Не забудь: ^FF0000Red Herb^000000.
+Wait, that doesn't	Погоди, что-то
+sound right. Did I say	не то. Я сказал
+Red Herbs? I'm sorry,	Red Herb? Извини,
+I meant to say ^0000FFGreen	я имел в виду ^0000FFGreen
+Herbs^000000. Bring me ^0000FF1 Green	Herb^000000. Принеси мне ^0000FF1 Green
+Herb^000000, okay? *Phew~*	Herb^000000, хорошо? *Фух~*
+Someone's poisoned	Кто-то отравил
+Payon's well water...	воду в колодце Payon...
+It's all black and	Она теперь вся чёрная и
+deadly now. I want you	смертельная. Я хочу, чтобы ты
+to bring me a ^FF0000Red Herb^000000	принёс мне ^FF0000Red Herb^000000,
+so that we can fix this!	чтобы мы это исправили!
+Ah, a Green Herb!	А, Green Herb!
+Is that what I told	Разве это я тебе говорил
+you to bring? 'Cause	принести? Потому что
+I'm sure this is the	я уверен, что это
+right one. Absolutely~	правильная. Абсолютно~
+doin' with the Red Herb?	делаешь с Red Herb?
+You said a Red Herb...	Вы сказали Red Herb...
+Oh, what?! Huh...	О, что?! Хм...
+I guess I did. Eh, no	Наверное, сказал. Э,
+biggie. Hey, bring me	мелочь. Эй, принеси мне
+a Green Herb, will you?	Green Herb, а?
+That's the one I wanted.	Именно её я и хотел.
