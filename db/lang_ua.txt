@@ -104457,3 +104457,303 @@ Hmm..here is what you need to do.	Хм.. ось що тобі треба зробити.
 There is a huge crack south from the city.	На південь від міста є величезна тріщина.
 There are many..	Там багато..
 accidents happening near the crack.	нещасних випадків поблизу тріщини.
+I need you to go and clear out any traces.	Мені треба, щоб ти пішов і прибрав усі сліди.
+You'll find ^4d4dffclotted bloodstains, remnants of spells, and pieces of skin^000000.	Знайдеш ^4d4dffзгустки крові, залишки заклять і шматки шкіри^000000.
+Clear them out without anyone knowing.	Прибери їх так, щоб ніхто не знав.
+And bring them here instead of throwing them away anywhere.	І принеси їх сюди, а не викидай будь-де.
+Bring back at least 10 of each.	Принеси щонайменше по 10 кожного.
+You mustn't be seen by anyone.	Тебе ніхто не має бачити.
+You mustn't tell the Saphas.	Не можна казати Sapha.
+Work in absolute secrecy!	Працюй у суворій таємниці!
+..... ..you	..... ..ти
+Are useful, aren't you?	корисний, правда ж?
+That will be all for today.	На сьогодні все.
+We will need to work little by little so we don't draw attention.	Працювати треба потроху, щоб не привертати уваги.
+Erase the various traces nearby the crack.	Зітри різні сліди поблизу тріщини.
+Your job is to collect and bring back clotted bloodstains, remnants of magic spells, and pieces of skin.	Твоя робота — збирати й приносити згустки крові, залишки магічних заклять і шматки шкіри.
+This cannot be done in a day so please bring back at least 10 of each.	За день цього не зробити, тож, будь ласка, принось щонайменше по 10 кожного.
+Your work is done with me.	Твоя робота зі мною закінчена.
+Do you have something for Ahat?	У тебе є щось для Ahat?
+Ok. Confirmed.	Гаразд. Підтверджено.
+You used an exploit certification to get here, didn't you?	Ти скористався сертифікатом заслуг, щоб сюди потрапити, так?
+I'll return it to you.	Я тобі його поверну.
+We will do this again tomorrow.	Завтра зробимо це знову.
+Ahat seems to trust you very much.	Схоже, Ahat тобі дуже довіряє.
+Let's do are best.	Постараймося.
+As always, go and collect traces nearby the crack north from here.	Як завжди, іди збери сліди біля тріщини на північ звідси.
+10 of each.	По 10 кожного.
+Not just yet.	Ще не зараз.
+We must plan the cleanup near the crack carefully.	Прибирання біля тріщини треба ретельно спланувати.
+Back to work today.	Сьогодні знову до роботи.
+Bring them back quietly.	Принось їх тихо.
+Collect 10 of each as always.	Збери, як завжди, по 10 кожного.
+You've received a request from Cheshire to clean up the crack area.	Ти отримав від Cheshire доручення прибрати місцевість біля тріщини.
+Ahat and Cheshire still have no clue.	Ahat і Cheshire досі нічого не підозрюють.
+This mustn't happen.Case4	Цього не має статися.Case4
+This mustn't happen.Case5	Цього не має статися.Case5
+[Minister Ahat]	[Міністр Ahat]
+I don't remember giving you permission to enter.	Не пам'ятаю, щоб дозволяв тобі заходити.
+As soon as you try to approach Ahat, someone	Щойно ти намагаєшся наблизитися до Ahat, хтось
+Surprised?	Здивований?
+Because I look like a human just like you?	Бо я виглядаю як людина, так само як ти?
+You aren't a Sapha?	Ти не Sapha?
+Human?!!!!!	Людина?!!!!!
+Pretty..!!	Яка гарна..!!
+So handsome..!	Який вродливий..!
+Hahaha... that's fine.	Ха-ха-ха... нічого.
+I understand you can't help being surprised at my appearance.	Я розумію, що ти не можеш не дивуватися моїй зовнішності.
+How do I look to you?	Яким я тобі здаюся?
+A perfect male?	Досконалим чоловіком?
+A perfect female?	Досконалою жінкою?
+Doesn't matter.	Неважливо.
+Who you see in front of you is not me.	Той, кого ти бачиш перед собою, — не я.
+Lie to a lie.	Брехня на брехню.
+A vision in a wavering reflection.	Видіння в тремтливому відображенні.
+Just an image from a memory in your fixed concept..	Лише образ зі спогаду в твоєму усталеному уявленні..
+Look deep into your depths.	Зазирни глибоко в себе.
+Ahat's voice rings pleasantly in your ears.	Голос Ahat приємно лунає у твоїх вухах.
+Each syllable he says takes effect on your body.	Кожен його склад діє на твоє тіло.
+You see someone smiling peaceful at you from afar...	Ти бачиш, як хтось здалеку мирно тобі всміхається...
+[Soft Voice]	[Лагідний голос]
+Who is the master?	Хто твій господар?
+- Ahat seems to be casting a powerful spell.	- Ahat, схоже, творить потужне закляття.
+This might be his real ability. -	Можливо, це його справжня здібність. -
+Stop that!	Припини!
+Demon go away!	Геть, демоне!
+.. useless resistance...	.. марний опір...
+But this is fun from time to time.	Але час від часу це весело.
+I can always cast a spell on you anytime.	Я можу будь-коли накласти на тебе закляття.
+Now.. hold up your head and look into my eyes..	А тепер.. підведи голову й подивися мені в очі..
+- Ahat tries to hypnotize you again.	- Ahat знову намагається тебе загіпнотизувати.
+He must have erased himself by doing this over and over again.-	Мабуть, повторюючи це знову й знову, він стер себе самого.-
+Overcome with willpower.	Перемогти силою волі.
+You close your eyes..	Ти заплющуєш очі..
+No, no.. you mustn't close them.	Ні, ні.. не можна їх заплющувати.
+Cheshire.	Cheshire.
+- As soon as the order was made	- Щойно пролунав наказ,
+Ahat's aide comes to make you stare at Ahat.-	помічник Ahat підходить і змушує тебе дивитися на Ahat.-
+Try to sing a song.	Спробувати заспівати пісню.
+Humans are funny.	Люди кумедні.
+But you need to listen to me so I will make you quiet for awhile.	Але ти маєш мене слухати, тож я ненадовго тебе вгамую.
+No use on resisting.	Опиратися марно.
+Just leave everything to me.	Просто доручи все мені.
+Try to twist your body.	Спробувати викрутитися.
+Stop that because you look pathetic.	Припини, бо виглядаєш жалюгідно.
+Just relax and let loose for my spell.	Просто розслабся й піддайся моєму закляттю.
+You are resisting.	Ти опираєшся.
+So you didn't just come here.	Отже, ти прийшов сюди не просто так.
+Let's see how much you can stand.	Подивімося, скільки ти витримаєш.
+Pretend to be under the spell.	Удати, що піддався закляттю.
+Well, you tell me	Ну, скажи-но мені
+- You start acting like you are hypnotized.	- Ти починаєш поводитися як загіпнотизований.
+Ahat looks satisfied. -	Ahat виглядає задоволеним. -
+I'm in love!	Я закоханий!
+I will die for you!	Я помру за тебе!
+- You start acting like you are hypnotized.-	- Ти починаєш поводитися як загіпнотизований.-
+........ ah, no.	........ а, ні.
+No need to kill yourself	Не треба себе вбивати
+Now you are under my spell.	Тепер ти під моїм закляттям.
+Who are you to me?	Хто ти для мене?
+A foot stool!	Підніжок!
+Loyal servant.	Вірний слуга.
+I don't need a foot stool.	Мені не потрібен підніжок.
+Let's talk after a minute.	Поговорімо за хвилину.
+You are my loyal servant.	Ти мій вірний слуга.
+My hands and feet.	Мої руки й ноги.
+My loyal evil servant.	Мій вірний злий слуга.
+Come closer.	Підійди ближче.
+Your wish is my command.	Твоє бажання — мій наказ.
+Aren't you stubborn.	Ну й упертий же ти.
+My spell doesn't work on you?	Моє закляття на тебе не діє?
+Or it was broken..	Чи його зламано..
+Or because you don't have your strength back.	Чи це тому, що до мене ще не повернулася сила.
+- Ahat casts another powerful spell.-	- Ahat творить ще одне потужне закляття.-
+My master is Ahat.	Мій господар — Ahat.
+Good. You are now allowed to come and go freely.	Добре. Тепер тобі дозволено вільно приходити й іти.
+You will work for me starting now.	Відтепер ти працюватимеш на мене.
+Here is your first mission.	Ось твоя перша місія.
+A crack of dimension occurred south from El Dicastes. Do you know about it?	На південь від El Dicastes виникла вимірна тріщина. Ти про неї знаєш?
+There are many traces around the crack.	Біля тріщини багато слідів.
+You're mission is to go find these tracks and erase them.	Твоя місія — знайти ці сліди й стерти їх.
+Cheshire, let him know the details of this mission.	Cheshire, розкажи йому подробиці цієї місії.
+^4d4dffI'm very tired from casting a spell because I'm not fully awaken.^000000	^4d4dffЯ дуже втомився від закляття, бо ще не повністю пробудився.^000000
+You will now talk about us meeting to the Naga people.	Тепер ти розповідатимеш народу Naga про нашу зустріч.
+Tell them that I look like a Sapha and always work alone in my office.	Скажи їм, що я виглядаю як Sapha й завжди працюю сам у своєму кабінеті.
+Never talk about Cheshire.	Ніколи не говори про Cheshire.
+Cheshire is never here.	Cheshire тут ніколи немає.
+Cheshire's orders are important for future plans.	Накази Cheshire важливі для майбутніх планів.
+Make no mistakes and never leave traces that may lead to me.	Не помиляйся й ніколи не залишай слідів, що можуть вивести на мене.
+This is your master's orders.	Це наказ твого господаря.
+Do you have something to say?	Тобі є що сказати?
+You've done well in the crack area.	Ти добре попрацював біля тріщини.
+What are those?	Що це?
+You don't need to know now.	Тобі поки не треба знати.
+Or probably never need to know.	А може, й ніколи не треба буде.
+Ho ho.	Хо-хо.
+Where will your sword point at..	Куди спрямується вістря твого меча..
+the day you get to know..	того дня, коли ти дізнаєшся..
+Now leave me since I'm tired.	А тепер залиш мене, я втомився.
+I'm still the Jarute of Dicastes and have piles of work to do.	Я досі Jarute Dicastes, і в мене купа роботи.
+Because it is difficult to satisfy everyone with only one loaf of bread.	Бо одним буханцем хліба всіх не нагодуєш.
+And this is something to reward you for your deeds.	А це нагорода тобі за твої справи.
+Nothing much but I hope you like it.	Нічого особливого, але сподіваюся, тобі сподобається.
+Follow Cheshire's orders for the time being and clear the area nearby the crack.	Поки що виконуй накази Cheshire й очищай місцевість біля тріщини.
+-Ahat still thinks you are under her spell.	-Ahat досі думає, що ти під її закляттям.
+Let's follow along with Cheshire's orders and act normal. -	Виконуймо накази Cheshire й поводьмося звично. -
+[Jarute HesLanta]	[Jarute HesLanta]
+Sapha's minister looks hopeless.	Міністр Sapha виглядає безнадійно.
+Gestures with an expression of abandonment.	Жестикулює з виразом відчаю.
+Is he asking me to leave?	Просить мене піти?
+Or doesn't have a clue on something?	Чи чогось не розуміє?
+I follow the gesture the minister did and then the minister sighs and nods her head.	Я повторюю жест міністра, і тоді міністр зітхає й киває.
+You are from the Midgard expedition.	Ти з експедиції Midgard.
+I heard many stories of you being active around here.	Я чула багато історій про твої подвиги тут.
+Ah, it is a bit far, isn't it?	А, трохи далеченько, правда?
+There is an invisible wall between this room and the corridor.	Між цією кімнатою й коридором невидима стіна.
+But of course I can move around freely.	Але я, звісно, можу вільно пересуватися.
+There is nothing threatening Diel but we've put this wall up just in case.	Diel ніщо не загрожує, але ми поставили цю стіну про всяк випадок.
+By the way this isn't magical but is made by a magnetic field.	До речі, вона не магічна, а створена магнітним полем.
+Oh no, I'm talking too much.	Ой, я забагато балакаю.
+Sorry. There aren't many people that come here. I got excited.	Вибач. Сюди приходить небагато людей. Я захопилася.
+You've come to help Ahat?	Ти прийшов допомагати Ahat?
+Haha.. good luck.	Ха-ха.. удачі.
+I'm sorry to bring you here suddenly.	Вибач, що так раптово привела тебе сюди.
+But I wanted to check someone.	Але я хотіла дещо перевірити.
+Jarute.. What did Ahat look like to you?	Jarute.. Яким тобі здався Ahat?
+I don't understand your question.	Не розумію твого питання.
+My master.	Мій господар.
+....huh....?	....га....?
+You do? I guess I made a mistake.	Он як? Мабуть, я помилилася.
+HesLanta is upset with my reply.	HesLanta засмучена моєю відповіддю.
+His expression is complex and dark.	Вираз її обличчя складний і похмурий.
+I'll rephrase my question.	Перефразую питання.
+Have you found anything strange about Ahat?	Ти помітив щось дивне в Ahat?
+Well, because I don't trust Ahat.	Бо я не довіряю Ahat.
+There are too many odd things about Ahat.	Із Ahat забагато дивного.
+Are you allowed to say that?	Тобі можна таке казати?
+You can't get out?	Ти не можеш вийти?
+It was designed that way.	Так задумано.
+I will send you out	Я тебе випущу
+I was joking before.	Я жартувала раніше.
+I want to know about Ahat too.	Я теж хочу знати про Ahat.
+I want to talk about him with you.	Хочу поговорити про нього з тобою.
+But aren't you too defenseless while I'm talking like this?	Але хіба ти не надто беззахисна, коли так говориш?
+Well. Are you Ahat's servant?	Що ж. Ти слуга Ahat?
+Then that is strange too.	Тоді це теж дивно.
+Why would Ahat use a non-Sapha as a servant?	Навіщо Ahat брати в слуги не-Sapha?
+Why are you serving Ahat?	Чому ти служиш Ahat?
+What if I hurt you?	А якщо я тобі зашкоджу?
+Try it if you can.	Спробуй, якщо зможеш.
+My office is special and you won't be able to leave here.	Мій кабінет особливий, і ти не зможеш звідси вийти.
+And nobody can come in to help you either.	І ніхто не зможе ввійти тобі на допомогу.
+But this room is open to anyone.	Але ця кімната відкрита для всіх.
+If you have any bad intentions in hurting me then brave Galtens will come	Якщо ти маєш злі наміри мені зашкодити, прийдуть хоробрі Galten
+and teach you a lesson.	і провчать тебе.
+Another thing. If things flow like that then you and Ahat won't stand a chance.	І ще одне. Якщо все так обернеться, то в тебе й Ahat не буде жодного шансу.
+I'm now risking my life	Зараз я ризикую життям,
+to unveil Ahat's identity.	щоб розкрити, хто такий Ahat.
+Sapha's don't fear death.	Sapha не бояться смерті.
+If I were to die at your hands	Якщо мені судилося загинути від твоїх рук,
+I will have no regrets as long as I reveal the truth.	я не шкодуватиму, якщо відкрию правду.
+Okay. Stop it.	Гаразд. Годі.
+Now you understand.	Тепер ти розумієш.
+I'll ask you again.	Спитаю ще раз.
+Have you found anything suspicious about Ahat?	Ти помітив щось підозріле в Ahat?
+Ahat almost never meets anyone else except for Ravail.	Ahat майже ні з ким не зустрічається, крім Ravail.
+But he allowed you to visit him means there is something going on.	Але те, що він дозволив тобі прийти, означає, що щось відбувається.
+He casted a spell on me.	Він наклав на мене закляття.
+Hypnotize? Why would he?	Гіпноз? Навіщо?
+Wait, that means you are under Ahat's spell...!!	Стривай, отже, ти під закляттям Ahat...!!
+That's not it!	Ні, не так!
+I'm not under the spell!	Я не під закляттям!
+I only pretend that I am. I'm also investigating Ahat!	Я лише вдаю. Я теж розслідую Ahat!
+Huh? What does that mean?	Га? Що це означає?
+Are you acting right now?	Ти зараз граєш роль?
+You take out the traces you've found near the crack.	Ти дістаєш сліди, знайдені біля тріщини.
+And start to explain what Ahat ordered you to do.	І починаєш пояснювати, що наказав тобі Ahat.
+... you went through that..	... ти через таке пройшов..
+He is strange.	Він дивний.
+I only thought he was a Sapha colleague that avoided the curse.	Я думала, що він лише колега-Sapha, якого оминуло прокляття.
+So everything started from the crack.	Отже, усе почалося з тріщини.
+He is human.	Він людина.
+El Dicastes only recently allowed humans to visit.	El Dicastes лише нещодавно дозволив людям приходити.
+Why would a human take the place of a Sapha Jarute?	Навіщо людині займати місце Jarute Sapha?
+Human?	Людина?
+He is a Sapha. And a very beautiful and noble one.	Він Sapha. І дуже гарний та шляхетний.
+When we first found him at the crack. We all thought the same thing.	Коли ми вперше знайшли його біля тріщини, ми всі подумали те саме.
+The only Sapha that avoided the curse.	Єдиний Sapha, якого оминуло прокляття.
+Because Ahat doesn't use Bradium.	Бо Ahat не користується Bradium.
+Our race will get stiff and die by this curse	Наш рід через це прокляття кам'яніє й гине,
+but he is delicate, elegant and beautiful.	а він тендітний, елегантний і гарний.
+There was a bright light when the earth split with a huge roaring sound north from here.	Коли з величезним гуркотом розкололася земля на півночі звідси, спалахнуло яскраве світло.
+And this beautiful Sapha was found next to the crack.	І біля тріщини знайшли цього гарного Sapha.
+He was not a Sapha from Dicastes.	Він не був Sapha з Dicastes.
+We took him to Ravail and wise Ravail concluded.	Ми відвели його до Ravail, і мудрий Ravail вирішив.
+When we came here to avoid the god's curse,	Коли ми прийшли сюди, тікаючи від прокляття богів,
+we have found a friend that was lucky enough to not be cursed.	ми знайшли друга, якому пощастило уникнути прокляття.
+Ahat climbed the ladder up to where he is now after gaining Ravail's trust.	Здобувши довіру Ravail, Ahat піднявся сходами туди, де він тепер.
+His working abilities is amazing.	Його працездатність дивовижна.
+He is the perfect Sapha.	Він досконалий Sapha.
+HesLanta starts to think deeply after saying this.	Сказавши це, HesLanta глибоко замислюється.
+I was thinking.	Я думала.
+Crack.. hypnotism.. and the evidence you showed me.	Тріщина.. гіпноз.. і докази, які ти мені показав.
+I don't know why you think Ahat is human but	Не знаю, чому ти вважаєш Ahat людиною, але
+that can also be part of his spell.	це теж може бути частиною його закляття.
+The reason he casted a spell..	Він наклав закляття для того,
+was to clean up the traces near the crack.	щоб прибрати сліди біля тріщини.
+and he chose a non-Sapha, you..	І вибрав не-Sapha — тебе..
+Because we Saphas mustn't know about the crack traces.	Бо ми, Sapha, не повинні знати про сліди біля тріщини.
+That means, Ahat is..	Отже, Ahat...
+^4d4dffcleaning up his traces that started from the crack^000000.	^4d4dffприбирає свої сліди, що починаються від тріщини^000000.
+Erasing his own traces from the crack!!	Стирає власні сліди від тріщини!!
+He is trying to cover up something related to the crack.	Він намагається приховати щось, пов'язане з тріщиною.
+But what is it?	Але що?
+When Ahat was first found near the crack, he had ^4d4dffno memory^000000.	Коли Ahat уперше знайшли біля тріщини, він ^4d4dffнічого не пам'ятав^000000.
+Isn't that strange?	Хіба не дивно?
+I only get suspicious more and more when I hear your story.	Що більше слухаю твою історію, то більше підозрюю.
+But why I can't agree with this story is...	Але я не можу з нею погодитися, бо...
+Ahat is pure.	Ahat чистий.
+He is truly working for Sapha and Dicastes.	Він справді працює для Sapha й Dicastes.
+Then why are you investigating Ahat?	Тоді чому ти розслідуєш Ahat?
+Ahat is loyal and is working wonders for the Sapha community but.	Ahat вірний і творить дива для спільноти Sapha, але.
+Ravail's trust and popularity from other Saphas is	Довіра Ravail і прихильність інших Sapha
+is concentrating Dicastes's power to one place.	зосереджують владу Dicastes в одному місці.
+The power is focused on Ahat.	Влада зосереджується на Ahat.
+When power should be spread out evenly throughout departments.	А влада мала б рівномірно розподілятися між відомствами.
+That is how everyone can monitor and check each other...	Так усі можуть наглядати одне за одним і перевіряти...
+and try their best and not stray to the wrong side of the road	і старатися, не збиваючись на хибний шлях —
+that is how we can live together.	так ми можемо жити разом.
+But if power is concentrated to one place and used wrongly?	Але що, як влада зосередиться в одному місці й нею зловживатимуть?
+All administrative are decided upon Ahat. Then what can he do with just a nod or shake of his head	Усі адміністративні рішення ухвалює Ahat. Що він може зробити самим кивком чи похитуванням голови
+I'm scared of that.	Мене це лякає.
+He is beautiful. But beauty comes with thorns.	Він гарний. Але в краси є шипи.
+Ahat has slowly become the center.	Ahat поступово став центром.
+If what he was holding in his was not bread but a sword..	Якби в його руці був не хліб, а меч..
+I've gone too emotional.	Я надто розхвилювалася.
+My mind is so complicated now after hearing your story.	Після твоєї історії в мене в голові все так заплуталося.
+Do you know about Cheshire?	Ти знаєш про Cheshire?
+You mean the aide?	Ти про помічника?
+Yes I do but most Sapha's don't.	Так, я знаю, але більшість Sapha — ні.
+Everyone near Ahat knows Cheshire.	Усі, хто поруч з Ahat, знають Cheshire.
+^4d4dffCheshire is a feline Ahat brought with him^000000.	^4d4dffCheshire — котячий, якого Ahat привів із собою^000000.
+Ahat took care of injured Cheshire and brought him with him.	Ahat доглянув пораненого Cheshire й привів із собою.
+We have cats around so we didn't think much of him.	У нас тут є коти, тож ми не надали йому значення.
+Because this land is their second homeland.	Бо ця земля — їхня друга батьківщина.
+There may be other felines living elsewhere.	Можливо, десь живуть інші котячі.
+But he always covers his face with a bandana because he looks different from Saphas.	Але він завжди закриває обличчя банданою, бо виглядає не так, як Sapha.
+But why are you asking?	Але чому ти питаєш?
+I was only curious personally.	Мені просто особисто було цікаво.
+I will continue to keep an eye on Ahat.	Я й далі стежитиму за Ahat.
+Until I know the truth that is.	Доки не дізнаюся правди.
+You try to summarize what you talked about with HesLanta while he thinks things through.	Поки HesLanta обмірковує, ти намагаєшся підсумувати, про що ви говорили.
+To summarize.	Підсумок.
+The report robber is Cheshire.	Викрадач звіту — Cheshire.
+Cheshire is Ahat's servant and they are related to the crack.	Cheshire — слуга Ahat, і вони пов'язані з тріщиною.
+They are trying to hide something or someone at the crack	Вони намагаються приховати щось чи когось біля тріщини,
+and the crack was created by the evil lord Morocc!	а тріщину створив злий володар Morocc!
+Ahat is the evil lord?	Ahat — злий володар?
+This is unbelievable.	Неймовірно.
+I must go back to the expedition camp to report to Doha!	Треба повертатися до табору експедиції й доповісти Doha!
+First the report culprit was..	Спершу, викрадачем звіту був..
+Cheshire	Cheshire
+BK	BK
