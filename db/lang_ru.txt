@@ -111657,3 +111657,303 @@ Open an account	Открыть счёт
 Ask about benefits	Спросить о преимуществах
 Hmm!	Хм!
 I'd love to give you account for	Я бы охотно открыл тебе счёт на
+free but as you know, this is for	бесплатно, но, как знаешь, это для
+advertising investers of the trader group, sorry.	рекламы инвесторов торговой группы, извини.
+Write down here~ and	Напиши здесь~ и
+print your palm there,	приложи ладонь вот тут,
+ah!~ what's your name?	ах!~ как тебя зовут?
+Number of accounts: 10	Количество счетов: 10
+OK! Registered!	Готово! Зарегистрировано!
+You have an account now.	Теперь у тебя есть счёт.
+Will get an investment of a certain nunber of cans next time.	В следующий раз получим инвестицию в определённом количестве банок.
+I wish to get lots of investments	Желаю получить много инвестиций,
+so you can have many services as well.	чтобы и у тебя было много услуг.
+And, I also hope that we, the Cat Paw Merchant Association, will make much money.	А ещё надеюсь, что мы, торговая ассоциация Кошачьей Лапы, заработаем много денег.
+See you next investment~	До следующей инвестиции~
+You want to know the benefits of investing?	Хочешь узнать о преимуществах инвестирования?
+Actually, we are a small group of cats and we don't think like humans.	На самом деле мы небольшая группа котов и мыслим не как люди.
+There are lots of benefits based on how much you've invested in our services.	В зависимости от того, сколько ты вложил, есть много преимуществ в наших услугах.
+These include more warps, extra storage locations and price reductions of goods and services.	Среди них больше телепортов, дополнительные места хранилища и скидки на товары и услуги.
+I promise that if our trade is growing you will benefit from it as well.	Обещаю: если наша торговля будет расти, ты тоже получишь от этого выгоду.
+Ahh~ You're just going to leave?	А-а~ Ты просто уйдёшь?
+T_T~ Please open an account.	T_T~ Пожалуйста, открой счёт.
+I can't remember everyone since I meet so many people...	Я не могу всех запомнить, потому что встречаю столько людей...
+But I want to check first... Hold on.	Но сначала хочу проверить... Погоди.
+Excuse me!	Простите!
+This is a familiar smell!!	Знакомый запах!!
+If it's so...!!	Если так...!!
+You are here to invest!!	Ты пришёл инвестировать!!
+Good!~~ Good to see you~	Хорошо!~~ Рад тебя видеть~
+From your smell~ you are below 10,000 accounts.	По запаху~ у тебя меньше 10,000 счетов.
+Until then, you can get an account by investing ten cans.	А до тех пор счёт можно получить, вложив десять банок.
+Such a stong smell!!	Какой сильный запах!!
+Then it must be!!	Тогда это должен быть!!
+A VIP invester!!!!!!	VIP-инвестор!!!!!!
+You're here to invest? Welcome!	Пришёл инвестировать? Добро пожаловать!
+A VIP invester with over 10,000 accounts	VIP-инвестор с более чем 10,000 счетов
+can get another account with 20 cans.	может получить ещё один счёт за 20 банок.
+A good investment!	Выгодная инвестиция!
+Invest	Инвестировать
+Check the number of accounts	Проверить количество счетов
+Ohh~ thank you for investing~	О-о~ спасибо за инвестицию~
+You can get a maximum of 10 accounts at one time.	За раз можно получить не больше 10 счетов.
+Isn't it lovely?	Разве не чудесно?
+How many will you invest in? Enter 0 to cancel.	Сколько вложишь? Введи 0, чтобы отменить.
+You can get a maximum of 10 accounts~	Можно получить не больше 10 счетов~
+Do you want to go through with this?	Хочешь довести это до конца?
+Oh? Is that wrong? Weird.	О? Что-то не так? Странно.
+Please check again~	Пожалуйста, проверь ещё раз~
+You don't have enough cans.	У тебя не хватает банок.
+I'm a busy cat, you know.	Я же занятой кот, знаешь.
+Once we get more investments of cans,	Как только мы получим больше инвестиций банками,
+our trader group will grow even more.	наша торговая группа ещё больше вырастет.
+And you can get services as well~	А ты сможешь получать услуги~
+A win-win strategy?	Взаимовыгодная стратегия?
+You can have 20,000 accounts max	По политике торговой группы
+according to the trader policy...	можно иметь не больше 20,000 счетов...
+Thank you so much for your investment~	Огромное спасибо за инвестицию~
+but you can still donate some of your cans to the trader group.	но ты всё равно можешь пожертвовать торговой группе часть банок.
+Thank you so much~	Огромное спасибо~
+With your big investment in cans,	Твоя большая инвестиция банками
+this will help us meet our goals earlier.	поможет нам быстрее достичь целей.
+Thank you again.	Ещё раз спасибо.
+You want to check the number of accounts? Hmm, let's see~	Хочешь проверить количество счетов? Хм, посмотрим~
+You've made many investments. Thank you.	Ты сделал много инвестиций. Спасибо.
+Want to donate?	Хочешь пожертвовать?
+Donate	Пожертвовать
+Hehe~ then have fun in here~	Хе-хе~ тогда развлекайся здесь~
+the cans will be distributed to cats	банки с честью раздадут котам
+in the Midgard area with honor~	в краях Midgard~
+Hmm? You don't have enough cans.	Хм? У тебя не хватает банок.
+Ohh! Thank you~	О-о! Спасибо~
+I have only Increase AGI	Я могу дать тебе лишь Increase AGI
+and Blessing to give you.	и Blessing.
+Hey, looks like you might be looking to unload some of your stuff from your pack.	Эй, похоже, ты хочешь выгрузить что-то из своей поклажи.
+Want to open storage? For free?	Открыть хранилище? Бесплатно?
+Hahaha~ Just kidding, of course it isn't free.	Ха-ха-ха~ Шучу, конечно, не бесплатно.
+What do you take me for?	За кого ты меня принимаешь?
+Pay with Can ----- 1 unit	Оплатить банкой ----- 1 шт.
+Pay with Zeny ------- 1,500z	Оплатить Zeny ------- 1,500z
+Pay with Can ----- 2units	Оплатить банками ----- 2 шт.
+Pay with Zeny ------- 3,000z	Оплатить Zeny ------- 3,000z
+Ah, hold on!!	А, погоди!!
+You need to have ^FF0000Basic Skill level 6^000000 to use the storage service!!	Чтобы пользоваться хранилищем, нужен ^FF0000Basic Skill 6 уровня^000000!!
+You don't have enough cans...	У тебя не хватает банок...
+You don't have enough zeny...	У тебя не хватает zeny...
+Ah, you mean the ad... well, you mean our village chief?	А, ты об адм... то есть о нашем старосте?
+You'd better not bother him, since he's always busy.	Лучше его не беспокоить, он всегда занят.
+^0000FFBut it'd be impossible to talk without bothering him anyway......^000000	^0000FFНо поговорить, не побеспокоив его, всё равно невозможно......^000000
+He is simply always busy.	Он просто всегда занят.
+Ad...?	Адм...?
+Village chief?	Староста?
+Ah, there was an admiral of this ship before settling in here~	А, до того как осесть здесь, он был адмиралом этого корабля~
+Shining golden eyes like the sun!!!	Сияющие золотые глаза, словно солнце!!!
+Silvery beard fluttering with a rough sea breeze!!!	Серебряная борода, развевающаяся на суровом морском ветру!!!
+Kha~ It was nice!!!!	Кха~ Это было чудесно!!!!
+I was fascinated by that attraction and took the ship, Navi!	Меня очаровала эта притягательность, и я сел на корабль Navi!
+This thing is called the romance of a guy. Hoo hoo~	Вот что зовётся мужской романтикой. Ху-ху~
+Well... His cuticle seems to have gone bad a bit with his village chief duty, since he settled in Malangdo. But his eyes are still the same.	Ну... С тех пор как он осел на Malangdo, из-за обязанностей старосты его шерсть немного испортилась. Но глаза всё те же.
+Umm, since it is Malangdo, will it be the Malangdo chief...?!	Э-э, раз это Malangdo, то он староста Malangdo...?!
+No, though it will be funny...	Нет, хоть это и было бы смешно...
+Malangdo village... umm... this... this is also not......	Деревня Malangdo... э-э... это... это тоже не......
+Well, this stuff is not that important.	Ну, это не так уж и важно.
+Although there are many differences between admiral and village chief for sure, it feels like it won't be without Admiral Tomas anyhow.	Хоть между адмиралом и старостой, конечно, много различий, кажется, без адмирала Tomas всё равно никуда.
+All would think the same, not just me.	Так думаю не только я, а все.
+He's having a hard time thanks to this.	Из-за этого ему нелегко.
+Ummm... Who are you?	Э-э... Ты кто?
+Don't you think it's too early to come here?	Тебе не кажется, что приходить сюда ещё рано?
+Are you coming to an end there?	Ты там заканчиваешь?
+Yes, Admiral!	Да, адмирал!
+Moved all 3 thousand boxes, including the one I just received, to the storage. The next boxes are expected to be delivered in 5 hours!	Все 3 тысячи ящиков, включая только что полученный, перенесены на склад. Следующие ящики доставят через 5 часов!
+How many times should I tell you to call me Village Chief, not Admiral!	Сколько раз тебе говорить звать меня старостой, а не адмиралом!
+Sorry! Village Chief!	Простите! Староста!
+I will correct myself!	Я исправлюсь!
+Hmm, hmm!	Гм, гм!
+Get them sorted out and arrange them over there. Before the next boxes are here you must finish the work there!	Рассортируй их и разложи вон там. Должен закончить там, прежде чем прибудут следующие ящики!
+Sea cucumbers, sea squirts, sea anemones to the right! Seaweed and kelp downstairs, and send anchovies and drums to the gathering place. Let the rest stack assortatively in the corner!	Трепанги, асцидии, актинии — направо! Водоросли и ламинарию — вниз, а анчоусов и горбылей — на место сбора. Остальное складывай по сортам в углу!
+Yes! Village Chief!	Да! Староста!
+Seaweed, Sea cucumbers, sea squirts, sea anemones to the right! Seaweed and glasses downstairs! Send anchovies and drums to the gathering place! Let the rest stack assortatively in the corner!	Водоросли, трепанги, асцидии, актинии — направо! Водоросли и очки — вниз! Анчоусов и горбылей — на место сбора! Остальное складывай по сортам в углу!
+It it not.	Не то.
+It doesn't seem to end.	Кажется, этому не будет конца.
+There are still piles of paperwork to do... I will be in trouble unless I finish them up before the next boxes arrive.	Ещё куча бумажной работы... Мне влетит, если не закончу до прибытия следующих ящиков.
+So, the amount of the next boxes is 1300....	Итак, следующих ящиков 1300....
+And the next, the 700 boxes downstairs to load up the ship...	А дальше 700 ящиков внизу, чтобы загрузить корабль...
+Try to talk to him.	Попробовать с ним заговорить.
+Stop since he seems busy.	Оставить, потому что он, похоже, занят.
+Hmm, who are you?	Хм, ты кто?
+You are not familiar. Sorry, but will you come again if it is not that urgent?	Ты мне незнаком. Извини, но не придёшь ли снова, если это не так срочно?
+It's my first time to Malangdo.	Я впервые на Malangdo.
+Another cat told me to come over here.	Другой кот сказал мне прийти сюда.
+I will come around again later.	Я зайду позже.
+...So I told you your face was not familiar.	...Вот я и говорил, что твоё лицо незнакомо.
+Hmm... Sorry, but as I told you before, would you talk to the other cats if it's not that urgent, since I have plenty of work left undone and no time to talk with you.	Хм... Извини, но, как я уже говорил, не поговоришь ли с другими котами, если это не так срочно? У меня куча недоделанных дел и нет времени на разговоры.
+...Anyway all are always good to leave me with the work.	...Как бы там ни было, все всегда охотно оставляют работу на меня.
+Pitiless ones...	Бессердечные...
+Umm... Having said that, would you talk to the other cats if it's not that urgent, since I got plenty of work to do left undone and no time to talk with you?	Э-э... Так вот, не поговоришь ли с другими котами, если это не так срочно? У меня куча недоделанных дел и нет времени на разговоры.
+Please come back to me again, though I don't know when I could be free.	Пожалуйста, приходи ко мне ещё, хоть я и не знаю, когда освобожусь.
+These days I feel I'm pressed with work, although it's good to trust and rely on me as a village chief...	В последнее время меня давят дела, хоть и хорошо, что мне как старосте доверяют и на меня полагаются...
+It is too much, since they send all visitors to me.	Но это уже слишком — они посылают ко мне всех посетителей.
+You're just in time. Go to the ^0000FFregular meeting^000000 being held now.	Ты как раз вовремя. Иди на ^0000FFрегулярное собрание^000000, которое сейчас идёт.
+The meeting place is ^0000FFat the end of the corridor^000000.	Место собрания — ^0000FFв конце коридора^000000.
+Please come back to me again though I don't know when I could be free.	Пожалуйста, приходи ко мне ещё, хоть я и не знаю, когда освобожусь.
+So, the next 1000 boxes to move to the upper side...	Итак, следующие 1000 ящиков перенести наверх...
+400 boxes to give out as supplies....	400 ящиков раздать как припасы....
+Admiral!	Адмирал!
+Sea bass, sea jelly, sea sponge are well arranged on the right!	Морской окунь, медузы, морские губки аккуратно разложены справа!
+Seaweed and kiwi downstairs! Anchovies and cod to the gathering place! Let the rest stack assortatively in the corner?	Водоросли и киви — вниз! Анчоусов и треску — на место сбора! Остальное складывать по сортам в углу?
+How many times did I tell you! Mew~	Сколько раз я тебе говорил! Мяу~
+Huh?! If you really want to put Sea bass to the right that much, let yourself stand there all day long! Mew~	А?! Если уж так хочешь положить окуня направо, сам стой там целый день! Мяу~
+I'm busy enough without you. You're getting on my nerves! Mew~	Я и без тебя занят. Ты действуешь мне на нервы! Мяу~
+What about getting on the ship over there? Mew!	А как насчёт того, чтобы сесть вон на тот корабль? Мяу!
+Ooops!!!	Ой-ой!!!
+How is the meeting going on?	Как идёт собрание?
+It's been a long time since I visited, since I'm busy... Tsk...	Давно я не заходил, потому что занят... Тц...
+Hoh!	Хо!
+There have been such issues!	Вот какие были вопросы!
+I felt uneasy since I couldn't take care of you, being so busy.	Мне было неловко, что из-за занятости я не мог о тебе позаботиться.
+You already got used to Malangdo well enough by yourself.	Ты уже и сам хорошо освоился на Malangdo.
+Then, as village chief and the admiral of the cat association, I'd like you to get along with me as well!	Тогда как староста и адмирал кошачьей ассоциации я хотел бы, чтобы ты ладил и со мной!
+Come to me if anything difficult happens.	Приходи ко мне, если случится что-то сложное.
+Please be silent, the regular meeting is getting started a moment later~	Пожалуйста, тише, регулярное собрание вот-вот начнётся~
+Wow~ wow~ Now we're having an incredible sale... well, no, but a meeting.	Ого~ ого~ Сейчас у нас невероятная распродажа... ну, нет, собрание.
+Please be silent.	Пожалуйста, тише.
+Today's main agenda is as always ^ff99ccStar Candy^000000.	Главный вопрос сегодня, как всегда, — ^ff99ccStar Candy^000000.
+Though I have traveled through numerous areas by now, it's my first time hearing ^0000FFsuch a difficult language to learn^000000.	Хоть я уже объездил множество краёв, ^0000FFтакой трудный для изучения язык^000000 слышу впервые.
+What she cannot communicate with at all is becoming a highly growing issue.	То, что с ней совсем невозможно объясниться, становится всё более острой проблемой.
+Please speak if there's any opinion on the next agenda.	Если есть мнения по следующему вопросу, пожалуйста, говорите.
+Umm... Yes. Then, please say first, ^6666ccScottfold^000000.	Э-э... Да. Тогда, пожалуйста, первым говорит ^6666ccScottfold^000000.
+Umm... Yes. Please speak first, ^6666ccScottfold^000000.	Э-э... Да. Пожалуйста, первым говорит ^6666ccScottfold^000000.
+Please speak, Koon.... next.	Говори, пожалуйста, Koon.... дальше.
+There will be a presentation by Dr. Devore on his study continuously.	Дальше доктор Devore продолжит доклад о своём исследовании.
+Please speak next, Dr. Mali.	Дальше, пожалуйста, доктор Mali.
+Brie!! I understand the situation, but please be calm and tell us, since it is a meeting after all.	Brie!! Я понимаю ситуацию, но, пожалуйста, успокойся и расскажи, ведь это всё-таки собрание.
+Well, let's have a break for a while now.	Что ж, теперь немного передохнём.
+Huew... It gets you so tired to conduct a meeting.	Фух... Вести собрание так утомительно.
+I used to be called a tireless merchant who ranked 1st in sales...	Когда-то меня звали неутомимым торговцем, первым по продажам...
+I feel really sick sometimes when the meeting is prolonged.	Когда собрание затягивается, мне иногда аж нехорошо.
+Attending the meeting is an important thing to do.	Быть на собрании — важное дело.
+It is absolutely right that all responsible cats should attend.	Совершенно правильно, что все ответственные коты должны присутствовать.
+The meeting is starting soon.	Собрание скоро начнётся.
+So, shh~~	Так что тс-с~~
+Yes, honorable president.	Да, уважаемый председатель.
+As for the communication with Star Candy, we have Biscuit, don't we?	Для общения со Star Candy у нас же есть Biscuit, разве нет?
+Of course, though she is always with ^0000FFBiscuit, who speaks the official language a bit^000000, it seems to be difficult to have a conversation in depth.	Конечно, хоть она всегда с ^0000FFBiscuit, который немного говорит на официальном языке^000000, углублённый разговор, похоже, затруднён.
+Besides, Star Candy is in a very important position that our Malangdo's existance depends upon. Many others think it's necessary to talk about our future direction directly.	К тому же Star Candy занимает очень важное положение, от которого зависит само существование нашего Malangdo. Многие считают, что о нашем дальнейшем пути нужно поговорить с ней напрямую.
+Then for the next... yes, Koon please speak now.	Тогда дальше... да, Koon, говори.
+Let's quietly listen to the other's presentation.	Тихо послушаем доклад других.
+...Though I say so, I also feel like saying something, somehow.	...Хоть я так говорю, мне тоже почему-то хочется что-то сказать.
+So, I always put my hand up first!	Так что я всегда первым поднимаю лапу!
+Though I'm busy, I always attend this meeting.	Хоть я и занят, всегда прихожу на это собрание.
+I'd like this to be held at times that don't disturb my work.	Я хотел бы, чтобы его проводили в такое время, когда оно не мешает моей работе.
+I expect what comes up today.	Интересно, что сегодня будет.
+Scottfold is the one who participates enthusiastically.	Scottfold — тот, кто активнее всех участвует в собрании.
+They say that he'll be the next president of this meeting.	Говорят, он станет следующим председателем этого собрания.
+Then, how's the study of Dr. Devore going?	Тогда как продвигается исследование доктора Devore?
+The language of Starfish is not undertandable even for the linguist, Dr. Devore...	Язык Starfish не понимает даже лингвист доктор Devore...
+President! As for that matter, I'd like to speak for myself about the study.	Председатель! Насчёт этого я хотел бы сам рассказать об исследовании.
+Yes. Carry on please.	Да. Продолжайте, пожалуйста.
+I hope the study of Dr. Devore comes out soon.	Надеюсь, исследование доктора Devore скоро даст результат.
+I am very interested in the language as well!	Меня тоже очень интересует язык!
+Most of our cats are especially talented in language.	Большинство наших котов особенно одарены к языкам.
+This has a great effect on the prosperity of our merchants.	Это очень способствует процветанию наших торговцев.
+Because... it means you can do business in more areas if you know more foreign languages.	Потому что... зная больше иностранных языков, можно торговать в большем количестве краёв.
+Hello everyone.	Всем привет.
+I am a linguist, Dr. Devore, in charge of the study on the Starfish language.	Я лингвист, доктор Devore, отвечаю за исследование языка Starfish.
+Let me say the definite conclusion first. Since ^0000FFthe study on the Starfish language^000000 started from the time we settled in Malangdo, there's been no remarkable outcome yet.	Сначала скажу окончательный вывод. С тех пор как мы поселились на Malangdo и начали ^0000FFисследование языка Starfish^000000, заметных результатов до сих пор нет.
+Of course it is possible to talk with ^6666ccBiscuit^000000 somehow, but this is not close to the result we expected to solve the situation.	Конечно, с ^6666ccBiscuit^000000 как-то можно поговорить, но это далеко от результата, на который мы надеялись, чтобы разрешить ситуацию.
+Then, how's the study on the book we found last time?	Тогда как продвигается изучение книги, которую мы нашли в прошлый раз?
+This book we assumed to be written in the Starfish language. But when I asked Biscuit, it turns out that it's a textbook to learn the Starfish language...	Мы предполагали, что эта книга написана на языке Starfish. Но когда я спросил Biscuit, оказалось, что это учебник для изучения языка Starfish...
+Isn't it very helpful for studying the Starfish language, then?	Разве это не очень помогает изучать язык Starfish?
+I surely thought that, but when I tried the conversation as it teaches, we ended up finding they couldn't understand it at all.	Я тоже так думал, но когда попробовал говорить, как там учат, выяснилось, что они совсем ничего не понимают.
+If you see the words on the first page of this book, there's a sentence seeming like short conversation.	Если взглянуть на слова на первой странице этой книги, там предложение, похожее на короткий разговор.
+Though I tried talking to Biscuit like this, there was no feedback.	Хоть я так и говорил с Biscuit, отклика не было.
+After that, as for this book, the existence of the book itself has been studied on the other side.	После этого само существование этой книги изучали с другой стороны.
+Ok, we listened well to what Dr. Devore said.	Ладно, мы внимательно выслушали доктора Devore.
+Then, let's wrap up the progress of the language study, and listen to Geologist, Dr. Mali.	Тогда подведём итог хода языкового исследования и послушаем геолога, доктора Mali.
+The Starfish language is the hardest matter in my studying life.	Язык Starfish — самая трудная загадка за всю мою научную жизнь.
+I should solve the puzzling Starfish language soon.	Должен скоро разгадать запутанный язык Starfish.
+I'm ashamed to see you all like this as a result.	Мне стыдно видеть вас всех вот так из-за такого результата.
+Right...	Да...
+This language world is so beautiful and mysterious.	Этот мир языков такой красивый и таинственный.
+There are mysteries like why the same beings use totally different languages, or why very far kinds use similar languages.	Есть загадки, например почему одинаковые существа говорят на совсем разных языках или почему очень далёкие виды имеют похожие языки.
+I joined this group because I thought that traveling all around the world was much more helpful to study, not just reading a book at a desk.	Я присоединился к этой группе, потому что думал, что путешествия по миру гораздо полезнее для исследований, чем просто читать книгу за столом.
+But this Starfish is just mysterious.	Но этот Starfish просто загадочный.
+I cannot understand it at all.	Я совсем его не понимаю.
+I am rather doubtful to say it's actual 'language'.	Я даже сомневаюсь, можно ли назвать это настоящим «языком».
+I have no clue, though I study it in various ways.	Я понятия не имею, хоть и изучаю это по-разному.
+Biscuit got used to our language, rather, and short talk is possible, but we cannot say it is conversation yet.	Это скорее Biscuit привык к нашему языку, и короткий разговор возможен, но беседой это пока не назовёшь.
+I feel frustrated and more to study like this, but it should be solved to deal with the other matters.	Меня это огорчает, и придётся учиться ещё больше, но это нужно решить, чтобы взяться за другие дела.
+Myself, who used to be called a master of language!	Меня, кого когда-то звали мастером языков!
+I've never expected to come across this untouchable stuff!	Никогда не думал, что наткнусь на что-то настолько неприступное!
+What?! What did you say?!	Что?! Что ты сказал?!
+Fluently said!	Говорил свободно!
+How come!	Как так!
+I can't believe it unless I see it with my own eyes.	Не поверю, пока не увижу своими глазами.
+It's not right if he spoke only to me like that, isn't it?	Нехорошо, если он так говорил только со мной, правда же?
+Let's go and hear it together!!	Пойдём послушаем вместе!!
+The study by this time was just making a totally wrong guess!	Исследование до сих пор было совершенно ошибочной догадкой!
+But before you're disappointed, I'd rather be happy enough to get the answer.	Но, прежде чем разочаровываться, я скорее буду радоваться, что мы получили ответ.
+Once we get the answer, it's only a matter of time before understanding the Starfish language.	Как только мы получим ответ, понять язык Starfish — лишь вопрос времени.
+Is it true?!	Это правда?!
+Did Biscuit say so?!	Biscuit так сказал?!
+I feel so grateful.	Я так благодарен.
+I have to meet Biscuit right now and say thank you.	Должен немедленно встретиться с Biscuit и поблагодарить.
+It'd be possible to express my grateful mind, though we cannot understand each other.	Выразить благодарность можно, даже если мы не понимаем друг друга.
+Ah, ah!!	А, а!!
+The study on Starfish is going well.	Исследования Starfish идут хорошо.
+Malangdo is named because the ground here is so soft, mew~	Malangdo так назвали, потому что земля здесь очень мягкая, мяу~
+It gets hard when you touch it, mew~	Она твердеет, когда к ней прикасаешься, мяу~
+Mali, mew~	Mali, мяу~
+As you all know, there are many places with cracks in the ground, mew~	Как все знаете, здесь много мест с трещинами в земле, мяу~
+It's not that serious or risky a problem yet, mew~	Это ещё не слишком серьёзная или опасная проблема, мяу~
+As we cannot predict when Star Candy will move, it's best to repair these first for now, mew~	Поскольку невозможно предсказать, когда Star Candy пошевелится, пока что лучше всего сначала починить их, мяу~
+But, as always, there is a shortage of labor, mew~	Но, как всегда, не хватает рабочих рук, мяу~
+We need many more participants, I think, mew~	Думаю, нам нужно гораздо больше участников, мяу~
+As everyone has their own work to do, I understand that we all must be busy. But I'd like to participate in this repairing, since it's related to our life.	У каждого своя работа, так что понимаю, что все должны быть заняты. Но я хотел бы поучаствовать в этом ремонте, потому что это касается нашей жизни.
+It's not something to be done only with instant repairs!	Это не то, что можно сделать лишь поспешной латкой!
+My father was seriously injured from the earthquake some time ago!	Мой отец тяжело пострадал во время землетрясения некоторое время назад!
+Mr. Brie!! I understand what your situation is, but please clam dowm, since we're having a meeting.	Господин Brie!! Я понимаю ваше положение, но, пожалуйста, успокойтесь, ведь у нас собрание.
+You attended to the meeting instead of your father today, Brie.	Сегодня ты пришёл на собрание вместо отца, Brie.
+He's quite unfriendly but devoted to his parents, mew~	Он довольно неприветлив, но предан родителям, мяу~
+Mr. Brie was not a member of our group at first, but he joined in after getting the news that his father, Rican, joined in with the new trade course development, mew~	Господин Brie сначала не был членом нашей группы, но присоединился, узнав, что его отец, Rican, присоединился к разработке нового торгового маршрута, мяу~
+But Brie seems to have been shocked when Rican was hurt last time, mew~	Но Brie, похоже, был потрясён, когда Rican в прошлый раз пострадал, мяу~
+I should study more to not let this kind of thing happen again, mew~	Нужно больше учиться, чтобы такое больше не повторилось, мяу~
+Malangdo is a really special island, mew~	Malangdo — правда особенный остров, мяу~
+Literally, it's soft.	Буквально — он мягкий.
+Although I visited so many places following the group, I've never seen ground as soft as Malangdo.	Хоть я с группой побывал в стольких местах, нигде не видел такой мягкой земли, как на Malangdo.
+If you press the ground by mistake...	Если ненароком нажать на землю...
+it has magic so that you end up continously doing it over and over.	у неё такая магия, что в итоге нажимаешь снова и снова.
+Oops!!	Ой!!
+I was about to be sunk into this softness, mew~!!!	Я чуть не утонул в этой мягкости, мяу~!!!
+Though it's got the risk of making you lose your mind, it helped the ship Navi not to break, mew~	Хоть есть риск потерять голову, это помогло кораблю Navi не разбиться, мяу~
+By the way, it doesn't have a special element in it, but is made up of common soil, mew~	Кстати, особого элемента в ней нет, она из обычной почвы, мяу~
+Moreover!!	К тому же!!
+How come it's been ^0000FFcracked with this softness^000000, mew~!	Как она могла ^0000FFпотрескаться при такой мягкости^000000, мяу~!
+If this ^0000FFcrack goes on, the underground support may collapse^000000, mew...	Если ^0000FFтрещины пойдут дальше, подземная опора может обрушиться^000000, мяу...
+There are many forces in for the repairing of the cracks, it feels like it's not enough, mew~	На ремонт трещин брошено много сил, но, кажется, этого мало, мяу~
+So we receive applications for voluntary service, mew~	Так что мы принимаем заявки на добровольную помощь, мяу~
+Though it's voluntary service, it's not free. So, please visit me at any time you want, mew~	Хоть это добровольная помощь, она не бесплатная. Так что приходи ко мне когда угодно, мяу~
+Help repairing.	Помочь с ремонтом.
+Finish the talk.	Закончить разговор.
+Woohoohoo.	У-у-ху-ху.
+I~will~be~waiting~for~you~~	Я~буду~тебя~ждать~~
+Is the repairing of the cracks going well, mew?	Ремонт трещин идёт хорошо, мяу?
+I made this, since the Starfish study was well finished and you didn't need to do such hard work like this!	Я сделал это, потому что исследование Starfish успешно завершено, и тебе не нужно было так тяжело работать!
+Sob sob!!!	Всхлип-всхлип!!!
+Ohhh! What are you talking about Dr. Devore, mew~!!!!	О-о-о! О чём вы, доктор Devore, мяу~!!!!
+I don't think that way at~~all, mew~!!!	Я так со-о-овсем не думаю, мяу~!!!
+Everyone knows how you, Dr. Devore, are studying hard, mew~!!!	Все знают, как усердно вы, доктор Devore, исследуете, мяу~!!!
+You do your best, so be more confident, mew~!	Вы делаете всё возможное, так что будьте увереннее, мяу~!
+Please listen to ^6666ccmy assistant, Bob^000000 in detail, mew~.	Пожалуйста, подробно выслушайте ^6666ccмоего помощника Bob^000000, мяу~.
+There is a lot more repairing left to do for today!	На сегодня ещё много ремонта!
+It doesn't seem to be an easy thing to solve, mew~	Кажется, это нелегко решить, мяу~
+I will help.	Я помогу.
+Then please take a rest, mew~	Тогда отдохни, пожалуйста, мяу~
+I will see you next chance then, mew~	Тогда до следующего раза, мяу~
+Ah ahhh!!!!!!!!!!!	А-а-а!!!!!!!!!!!
+Are you here for voluntary service?!	Ты пришёл на добровольную помощь?!
+You seem to have too much stuff, so get yourself lightened~	Кажется, у тебя слишком много вещей, так что облегчи ношу~
+You seem to have a lot of heavy stuff, so get yourself lightened~	Кажется, у тебя много тяжёлых вещей, так что облегчи ношу~
+Khhh...	Кх-х...
+I am impressed!!!	Я впечатлён!!!
+The impressive mind is dancing in my heart!!!	Восхищение танцует в моём сердце!!!

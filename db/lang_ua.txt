@@ -111657,3 +111657,303 @@ Open an account	Відкрити рахунок
 Ask about benefits	Спитати про переваги
 Hmm!	Хм!
 I'd love to give you account for	Я б охоче відкрив тобі рахунок на
+free but as you know, this is for	безкоштовно, але, як знаєш, це для
+advertising investers of the trader group, sorry.	реклами інвесторів торгової групи, вибач.
+Write down here~ and	Напиши тут~ і
+print your palm there,	приклади долоню отут,
+ah!~ what's your name?	ах!~ як тебе звати?
+Number of accounts: 10	Кількість рахунків: 10
+OK! Registered!	Гаразд! Зареєстровано!
+You have an account now.	Тепер у тебе є рахунок.
+Will get an investment of a certain nunber of cans next time.	Наступного разу отримаємо інвестицію в певній кількості банок.
+I wish to get lots of investments	Бажаю отримати багато інвестицій,
+so you can have many services as well.	щоб і в тебе було багато послуг.
+And, I also hope that we, the Cat Paw Merchant Association, will make much money.	А ще сподіваюся, що ми, торгова асоціація Котячої Лапи, заробимо багато грошей.
+See you next investment~	До наступної інвестиції~
+You want to know the benefits of investing?	Хочеш дізнатися про переваги інвестування?
+Actually, we are a small group of cats and we don't think like humans.	Насправді ми невелика група котів і мислимо не як люди.
+There are lots of benefits based on how much you've invested in our services.	Залежно від того, скільки ти вклав, є багато переваг у наших послугах.
+These include more warps, extra storage locations and price reductions of goods and services.	Серед них більше телепортів, додаткові місця сховища й знижки на товари та послуги.
+I promise that if our trade is growing you will benefit from it as well.	Обіцяю: якщо наша торгівля зростатиме, ти теж матимеш із цього вигоду.
+Ahh~ You're just going to leave?	А-а~ Ти просто підеш?
+T_T~ Please open an account.	T_T~ Будь ласка, відкрий рахунок.
+I can't remember everyone since I meet so many people...	Я не можу всіх запам'ятати, бо зустрічаю стільки людей...
+But I want to check first... Hold on.	Але спершу хочу перевірити... Стривай.
+Excuse me!	Перепрошую!
+This is a familiar smell!!	Знайомий запах!!
+If it's so...!!	Якщо так...!!
+You are here to invest!!	Ти прийшов інвестувати!!
+Good!~~ Good to see you~	Добре!~~ Радий тебе бачити~
+From your smell~ you are below 10,000 accounts.	За запахом~ у тебе менше 10,000 рахунків.
+Until then, you can get an account by investing ten cans.	А доти рахунок можна отримати, вклавши десять банок.
+Such a stong smell!!	Який сильний запах!!
+Then it must be!!	Тоді це мусить бути!!
+A VIP invester!!!!!!	VIP-інвестор!!!!!!
+You're here to invest? Welcome!	Прийшов інвестувати? Ласкаво просимо!
+A VIP invester with over 10,000 accounts	VIP-інвестор із понад 10,000 рахунків
+can get another account with 20 cans.	може отримати ще один рахунок за 20 банок.
+A good investment!	Вигідна інвестиція!
+Invest	Інвестувати
+Check the number of accounts	Перевірити кількість рахунків
+Ohh~ thank you for investing~	О-о~ дякую за інвестицію~
+You can get a maximum of 10 accounts at one time.	За раз можна отримати щонайбільше 10 рахунків.
+Isn't it lovely?	Хіба не чудово?
+How many will you invest in? Enter 0 to cancel.	Скільки вкладеш? Введи 0, щоб скасувати.
+You can get a maximum of 10 accounts~	Можна отримати щонайбільше 10 рахунків~
+Do you want to go through with this?	Хочеш довести це до кінця?
+Oh? Is that wrong? Weird.	О? Щось не так? Дивно.
+Please check again~	Будь ласка, перевір ще раз~
+You don't have enough cans.	У тебе не вистачає банок.
+I'm a busy cat, you know.	Я ж зайнятий кіт, знаєш.
+Once we get more investments of cans,	Щойно ми отримаємо більше інвестицій банками,
+our trader group will grow even more.	наша торгова група ще більше зросте.
+And you can get services as well~	А ти зможеш отримувати послуги~
+A win-win strategy?	Взаємовигідна стратегія?
+You can have 20,000 accounts max	За політикою торгової групи
+according to the trader policy...	можна мати щонайбільше 20,000 рахунків...
+Thank you so much for your investment~	Щиро дякую за інвестицію~
+but you can still donate some of your cans to the trader group.	але ти все одно можеш пожертвувати торговій групі частину банок.
+Thank you so much~	Щиро дякую~
+With your big investment in cans,	Твоя велика інвестиція банками
+this will help us meet our goals earlier.	допоможе нам швидше досягти цілей.
+Thank you again.	Ще раз дякую.
+You want to check the number of accounts? Hmm, let's see~	Хочеш перевірити кількість рахунків? Хм, подивімося~
+You've made many investments. Thank you.	Ти зробив багато інвестицій. Дякую.
+Want to donate?	Хочеш пожертвувати?
+Donate	Пожертвувати
+Hehe~ then have fun in here~	Хе-хе~ тоді розважайся тут~
+the cans will be distributed to cats	банки з честю роздадуть котам
+in the Midgard area with honor~	у краях Midgard~
+Hmm? You don't have enough cans.	Хм? У тебе не вистачає банок.
+Ohh! Thank you~	О-о! Дякую~
+I have only Increase AGI	Я можу дати тобі лише Increase AGI
+and Blessing to give you.	і Blessing.
+Hey, looks like you might be looking to unload some of your stuff from your pack.	Агов, схоже, ти хочеш вивантажити щось зі своєї поклажі.
+Want to open storage? For free?	Відкрити сховище? Безкоштовно?
+Hahaha~ Just kidding, of course it isn't free.	Ха-ха-ха~ Жартую, звісно, не безкоштовно.
+What do you take me for?	За кого ти мене маєш?
+Pay with Can ----- 1 unit	Оплатити банкою ----- 1 шт.
+Pay with Zeny ------- 1,500z	Оплатити Zeny ------- 1,500z
+Pay with Can ----- 2units	Оплатити банками ----- 2 шт.
+Pay with Zeny ------- 3,000z	Оплатити Zeny ------- 3,000z
+Ah, hold on!!	А, стривай!!
+You need to have ^FF0000Basic Skill level 6^000000 to use the storage service!!	Щоб користуватися сховищем, потрібен ^FF0000Basic Skill 6 рівня^000000!!
+You don't have enough cans...	У тебе не вистачає банок...
+You don't have enough zeny...	У тебе не вистачає zeny...
+Ah, you mean the ad... well, you mean our village chief?	А, ти про адм... тобто про нашого старосту?
+You'd better not bother him, since he's always busy.	Краще його не турбувати, він завжди зайнятий.
+^0000FFBut it'd be impossible to talk without bothering him anyway......^000000	^0000FFАле поговорити, не потурбувавши його, однаково неможливо......^000000
+He is simply always busy.	Він просто завжди зайнятий.
+Ad...?	Адм...?
+Village chief?	Староста?
+Ah, there was an admiral of this ship before settling in here~	А, до того як осісти тут, він був адміралом цього корабля~
+Shining golden eyes like the sun!!!	Сяйливі золоті очі, мов сонце!!!
+Silvery beard fluttering with a rough sea breeze!!!	Срібна борода, що майорить на суворому морському вітрі!!!
+Kha~ It was nice!!!!	Кха~ Це було чудово!!!!
+I was fascinated by that attraction and took the ship, Navi!	Мене зачарувала ця привабливість, і я сів на корабель Navi!
+This thing is called the romance of a guy. Hoo hoo~	Ось що зветься чоловічою романтикою. Ху-ху~
+Well... His cuticle seems to have gone bad a bit with his village chief duty, since he settled in Malangdo. But his eyes are still the same.	Ну... Відколи він осів на Malangdo, через обов'язки старости його шерсть трохи зіпсувалася. Але очі досі ті самі.
+Umm, since it is Malangdo, will it be the Malangdo chief...?!	Е-е, раз це Malangdo, то він староста Malangdo...?!
+No, though it will be funny...	Ні, хоч це й було б смішно...
+Malangdo village... umm... this... this is also not......	Село Malangdo... е-е... це... це теж не......
+Well, this stuff is not that important.	Ну, це не так уже й важливо.
+Although there are many differences between admiral and village chief for sure, it feels like it won't be without Admiral Tomas anyhow.	Хоч між адміралом і старостою, звісно, багато відмінностей, здається, без адмірала Tomas однаково нікуди.
+All would think the same, not just me.	Так думаю не лише я, а всі.
+He's having a hard time thanks to this.	Через це йому нелегко.
+Ummm... Who are you?	Е-е... Ти хто?
+Don't you think it's too early to come here?	Тобі не здається, що приходити сюди ще зарано?
+Are you coming to an end there?	Ти там закінчуєш?
+Yes, Admiral!	Так, адмірале!
+Moved all 3 thousand boxes, including the one I just received, to the storage. The next boxes are expected to be delivered in 5 hours!	Усі 3 тисячі ящиків, разом із щойно отриманим, перенесено на склад. Наступні ящики доставлять за 5 годин!
+How many times should I tell you to call me Village Chief, not Admiral!	Скільки разів тобі казати звати мене старостою, а не адміралом!
+Sorry! Village Chief!	Вибачте! Старосто!
+I will correct myself!	Я виправлюся!
+Hmm, hmm!	Гм, гм!
+Get them sorted out and arrange them over there. Before the next boxes are here you must finish the work there!	Розсортуй їх і розклади он там. Мусиш закінчити там, перш ніж прибудуть наступні ящики!
+Sea cucumbers, sea squirts, sea anemones to the right! Seaweed and kelp downstairs, and send anchovies and drums to the gathering place. Let the rest stack assortatively in the corner!	Трепанги, асцидії, актинії — праворуч! Водорості й ламінарію — вниз, а анчоуси й горбилів — на місце збору. Решту складай по сортах у кутку!
+Yes! Village Chief!	Так! Старосто!
+Seaweed, Sea cucumbers, sea squirts, sea anemones to the right! Seaweed and glasses downstairs! Send anchovies and drums to the gathering place! Let the rest stack assortatively in the corner!	Водорості, трепанги, асцидії, актинії — праворуч! Водорості й окуляри — вниз! Анчоуси й горбилів — на місце збору! Решту складай по сортах у кутку!
+It it not.	Не те.
+It doesn't seem to end.	Здається, цьому кінця не буде.
+There are still piles of paperwork to do... I will be in trouble unless I finish them up before the next boxes arrive.	Ще купа паперової роботи... Мені влетить, якщо не закінчу до прибуття наступних ящиків.
+So, the amount of the next boxes is 1300....	Отже, наступних ящиків 1300....
+And the next, the 700 boxes downstairs to load up the ship...	А далі 700 ящиків унизу, щоб завантажити корабель...
+Try to talk to him.	Спробувати з ним заговорити.
+Stop since he seems busy.	Облишити, бо він, схоже, зайнятий.
+Hmm, who are you?	Хм, ти хто?
+You are not familiar. Sorry, but will you come again if it is not that urgent?	Ти мені незнайомий. Вибач, але чи не прийдеш знову, якщо це не так терміново?
+It's my first time to Malangdo.	Я вперше на Malangdo.
+Another cat told me to come over here.	Інший кіт сказав мені прийти сюди.
+I will come around again later.	Я зайду пізніше.
+...So I told you your face was not familiar.	...Ось я й казав, що твоє обличчя незнайоме.
+Hmm... Sorry, but as I told you before, would you talk to the other cats if it's not that urgent, since I have plenty of work left undone and no time to talk with you.	Хм... Вибач, але, як я вже казав, чи не поговориш з іншими котами, якщо це не так терміново? У мене купа недороблених справ і немає часу на розмови.
+...Anyway all are always good to leave me with the work.	...Хай там як, усі завжди радо лишають роботу на мене.
+Pitiless ones...	Безсердечні...
+Umm... Having said that, would you talk to the other cats if it's not that urgent, since I got plenty of work to do left undone and no time to talk with you?	Е-е... Отож, чи не поговориш з іншими котами, якщо це не так терміново? У мене купа недороблених справ і немає часу на розмови.
+Please come back to me again, though I don't know when I could be free.	Будь ласка, приходь до мене ще, хоч я й не знаю, коли звільнюся.
+These days I feel I'm pressed with work, although it's good to trust and rely on me as a village chief...	Останнім часом мене тиснуть справи, хоч і добре, що мені як старості довіряють і на мене покладаються...
+It is too much, since they send all visitors to me.	Але це вже занадто — вони посилають до мене всіх відвідувачів.
+You're just in time. Go to the ^0000FFregular meeting^000000 being held now.	Ти саме вчасно. Іди на ^0000FFрегулярні збори^000000, що зараз ідуть.
+The meeting place is ^0000FFat the end of the corridor^000000.	Місце зборів — ^0000FFу кінці коридору^000000.
+Please come back to me again though I don't know when I could be free.	Будь ласка, приходь до мене ще, хоч я й не знаю, коли звільнюся.
+So, the next 1000 boxes to move to the upper side...	Отже, наступні 1000 ящиків перенести нагору...
+400 boxes to give out as supplies....	400 ящиків роздати як припаси....
+Admiral!	Адмірале!
+Sea bass, sea jelly, sea sponge are well arranged on the right!	Морський окунь, медузи, морські губки акуратно розкладені праворуч!
+Seaweed and kiwi downstairs! Anchovies and cod to the gathering place! Let the rest stack assortatively in the corner?	Водорості й ківі — вниз! Анчоуси й тріску — на місце збору! Решту складати по сортах у кутку?
+How many times did I tell you! Mew~	Скільки разів я тобі казав! Няв~
+Huh?! If you really want to put Sea bass to the right that much, let yourself stand there all day long! Mew~	Га?! Якщо вже так хочеш покласти окуня праворуч, сам стій там цілий день! Няв~
+I'm busy enough without you. You're getting on my nerves! Mew~	Я й без тебе зайнятий. Ти дієш мені на нерви! Няв~
+What about getting on the ship over there? Mew!	А як щодо того, щоб сісти он на той корабель? Няв!
+Ooops!!!	Ой-ой!!!
+How is the meeting going on?	Як ідуть збори?
+It's been a long time since I visited, since I'm busy... Tsk...	Давно я не заходив, бо зайнятий... Тц...
+Hoh!	Хо!
+There have been such issues!	Ось які були питання!
+I felt uneasy since I couldn't take care of you, being so busy.	Мені було ніяково, що через зайнятість я не міг про тебе подбати.
+You already got used to Malangdo well enough by yourself.	Ти вже й сам добре освоївся на Malangdo.
+Then, as village chief and the admiral of the cat association, I'd like you to get along with me as well!	Тоді як староста й адмірал котячої асоціації я хотів би, щоб ти ладнав і зі мною!
+Come to me if anything difficult happens.	Приходь до мене, якщо станеться щось складне.
+Please be silent, the regular meeting is getting started a moment later~	Будь ласка, тихіше, регулярні збори ось-ось почнуться~
+Wow~ wow~ Now we're having an incredible sale... well, no, but a meeting.	Ого~ ого~ Зараз у нас неймовірний розпродаж... ну, ні, збори.
+Please be silent.	Будь ласка, тихіше.
+Today's main agenda is as always ^ff99ccStar Candy^000000.	Головне питання сьогодні, як завжди, — ^ff99ccStar Candy^000000.
+Though I have traveled through numerous areas by now, it's my first time hearing ^0000FFsuch a difficult language to learn^000000.	Хоч я вже об'їздив безліч країв, ^0000FFтаку складну для вивчення мову^000000 чую вперше.
+What she cannot communicate with at all is becoming a highly growing issue.	Те, що з нею зовсім неможливо порозумітися, стає дедалі гострішою проблемою.
+Please speak if there's any opinion on the next agenda.	Якщо є думки щодо наступного питання, будь ласка, говоріть.
+Umm... Yes. Then, please say first, ^6666ccScottfold^000000.	Е-е... Так. Тоді, будь ласка, перший говорить ^6666ccScottfold^000000.
+Umm... Yes. Please speak first, ^6666ccScottfold^000000.	Е-е... Так. Будь ласка, перший говорить ^6666ccScottfold^000000.
+Please speak, Koon.... next.	Говори, будь ласка, Koon.... далі.
+There will be a presentation by Dr. Devore on his study continuously.	Далі доктор Devore продовжить доповідь про своє дослідження.
+Please speak next, Dr. Mali.	Далі, будь ласка, доктор Mali.
+Brie!! I understand the situation, but please be calm and tell us, since it is a meeting after all.	Brie!! Я розумію ситуацію, але, будь ласка, заспокойся й розкажи, адже це все-таки збори.
+Well, let's have a break for a while now.	Що ж, тепер трохи перепочиньмо.
+Huew... It gets you so tired to conduct a meeting.	Фух... Вести збори так виснажливо.
+I used to be called a tireless merchant who ranked 1st in sales...	Колись мене звали невтомним торговцем, першим за продажами...
+I feel really sick sometimes when the meeting is prolonged.	Коли збори затягуються, мені іноді аж недобре.
+Attending the meeting is an important thing to do.	Бути на зборах — важлива справа.
+It is absolutely right that all responsible cats should attend.	Цілком правильно, що всі відповідальні коти мають бути присутні.
+The meeting is starting soon.	Збори скоро почнуться.
+So, shh~~	Тож тс-с~~
+Yes, honorable president.	Так, шановний голово.
+As for the communication with Star Candy, we have Biscuit, don't we?	Для спілкування зі Star Candy в нас же є Biscuit, хіба ні?
+Of course, though she is always with ^0000FFBiscuit, who speaks the official language a bit^000000, it seems to be difficult to have a conversation in depth.	Звісно, хоч вона завжди з ^0000FFBiscuit, що трохи говорить офіційною мовою^000000, поглиблена розмова, схоже, важка.
+Besides, Star Candy is in a very important position that our Malangdo's existance depends upon. Many others think it's necessary to talk about our future direction directly.	До того ж Star Candy займає дуже важливе становище, від якого залежить саме існування нашого Malangdo. Багато хто вважає, що про наш подальший шлях треба поговорити з нею напряму.
+Then for the next... yes, Koon please speak now.	Тоді далі... так, Koon, говори.
+Let's quietly listen to the other's presentation.	Тихо послухаймо доповідь інших.
+...Though I say so, I also feel like saying something, somehow.	...Хоч я так кажу, мені теж чомусь хочеться щось сказати.
+So, I always put my hand up first!	Тож я завжди першим піднімаю лапу!
+Though I'm busy, I always attend this meeting.	Хоч я й зайнятий, завжди приходжу на ці збори.
+I'd like this to be held at times that don't disturb my work.	Я хотів би, щоб їх проводили в такий час, коли вони не заважають моїй роботі.
+I expect what comes up today.	Цікаво, що сьогодні буде.
+Scottfold is the one who participates enthusiastically.	Scottfold — той, хто бере в зборах найактивнішу участь.
+They say that he'll be the next president of this meeting.	Кажуть, він стане наступним головою цих зборів.
+Then, how's the study of Dr. Devore going?	Тоді як просувається дослідження доктора Devore?
+The language of Starfish is not undertandable even for the linguist, Dr. Devore...	Мову Starfish не розуміє навіть мовознавець доктор Devore...
+President! As for that matter, I'd like to speak for myself about the study.	Голово! Щодо цього я хотів би сам розповісти про дослідження.
+Yes. Carry on please.	Так. Продовжуйте, будь ласка.
+I hope the study of Dr. Devore comes out soon.	Сподіваюся, дослідження доктора Devore скоро дасть результат.
+I am very interested in the language as well!	Мене теж дуже цікавить мова!
+Most of our cats are especially talented in language.	Більшість наших котів особливо обдаровані до мов.
+This has a great effect on the prosperity of our merchants.	Це дуже сприяє процвітанню наших торговців.
+Because... it means you can do business in more areas if you know more foreign languages.	Бо... знаючи більше іноземних мов, можна торгувати в більшій кількості країв.
+Hello everyone.	Привіт усім.
+I am a linguist, Dr. Devore, in charge of the study on the Starfish language.	Я мовознавець, доктор Devore, відповідаю за дослідження мови Starfish.
+Let me say the definite conclusion first. Since ^0000FFthe study on the Starfish language^000000 started from the time we settled in Malangdo, there's been no remarkable outcome yet.	Спершу скажу остаточний висновок. Відколи ми оселилися на Malangdo й почали ^0000FFдослідження мови Starfish^000000, помітних результатів досі немає.
+Of course it is possible to talk with ^6666ccBiscuit^000000 somehow, but this is not close to the result we expected to solve the situation.	Звісно, з ^6666ccBiscuit^000000 якось можна поговорити, але це далеко від результату, на який ми сподівалися, щоб розв'язати ситуацію.
+Then, how's the study on the book we found last time?	Тоді як просувається вивчення книги, яку ми знайшли минулого разу?
+This book we assumed to be written in the Starfish language. But when I asked Biscuit, it turns out that it's a textbook to learn the Starfish language...	Ми припускали, що ця книга написана мовою Starfish. Але коли я спитав Biscuit, виявилося, що це підручник для вивчення мови Starfish...
+Isn't it very helpful for studying the Starfish language, then?	Хіба це не дуже допомагає вивчати мову Starfish?
+I surely thought that, but when I tried the conversation as it teaches, we ended up finding they couldn't understand it at all.	Я теж так думав, але коли спробував говорити, як там навчають, з'ясувалося, що вони зовсім нічого не розуміють.
+If you see the words on the first page of this book, there's a sentence seeming like short conversation.	Якщо глянути на слова на першій сторінці цієї книги, там речення, схоже на коротку розмову.
+Though I tried talking to Biscuit like this, there was no feedback.	Хоч я так і говорив із Biscuit, відгуку не було.
+After that, as for this book, the existence of the book itself has been studied on the other side.	Після цього саме існування цієї книги вивчали з іншого боку.
+Ok, we listened well to what Dr. Devore said.	Гаразд, ми уважно вислухали доктора Devore.
+Then, let's wrap up the progress of the language study, and listen to Geologist, Dr. Mali.	Тоді підсумуймо хід мовного дослідження й послухаймо геолога, доктора Mali.
+The Starfish language is the hardest matter in my studying life.	Мова Starfish — найважча загадка за все моє наукове життя.
+I should solve the puzzling Starfish language soon.	Мушу скоро розгадати заплутану мову Starfish.
+I'm ashamed to see you all like this as a result.	Мені соромно бачити вас усіх отак через такий результат.
+Right...	Так...
+This language world is so beautiful and mysterious.	Цей світ мов такий гарний і таємничий.
+There are mysteries like why the same beings use totally different languages, or why very far kinds use similar languages.	Є загадки, як-от чому однакові істоти говорять зовсім різними мовами чи чому дуже далекі види мають схожі мови.
+I joined this group because I thought that traveling all around the world was much more helpful to study, not just reading a book at a desk.	Я приєднався до цієї групи, бо думав, що подорожі світом набагато корисніші для досліджень, ніж просто читати книгу за столом.
+But this Starfish is just mysterious.	Але цей Starfish просто загадковий.
+I cannot understand it at all.	Я зовсім його не розумію.
+I am rather doubtful to say it's actual 'language'.	Я навіть сумніваюся, чи можна назвати це справжньою «мовою».
+I have no clue, though I study it in various ways.	Я гадки не маю, хоч і вивчаю це по-різному.
+Biscuit got used to our language, rather, and short talk is possible, but we cannot say it is conversation yet.	Це радше Biscuit призвичаївся до нашої мови, і коротка розмова можлива, але бесідою це поки не назвеш.
+I feel frustrated and more to study like this, but it should be solved to deal with the other matters.	Мене це засмучує, і доведеться вчитися ще більше, але це треба розв'язати, щоб узятися за інші справи.
+Myself, who used to be called a master of language!	Мене, кого колись звали майстром мов!
+I've never expected to come across this untouchable stuff!	Ніколи не думав, що натраплю на щось настільки неприступне!
+What?! What did you say?!	Що?! Що ти сказав?!
+Fluently said!	Говорив вільно!
+How come!	Як так!
+I can't believe it unless I see it with my own eyes.	Не повірю, доки не побачу на власні очі.
+It's not right if he spoke only to me like that, isn't it?	Негаразд, якщо він так говорив лише зі мною, правда ж?
+Let's go and hear it together!!	Ходімо послухаймо разом!!
+The study by this time was just making a totally wrong guess!	Дотеперішнє дослідження було цілковито хибним здогадом!
+But before you're disappointed, I'd rather be happy enough to get the answer.	Але, перш ніж розчаровуватися, я радше радітиму, що ми отримали відповідь.
+Once we get the answer, it's only a matter of time before understanding the Starfish language.	Щойно ми отримаємо відповідь, зрозуміти мову Starfish — лише питання часу.
+Is it true?!	Це правда?!
+Did Biscuit say so?!	Biscuit так сказав?!
+I feel so grateful.	Я такий вдячний.
+I have to meet Biscuit right now and say thank you.	Мушу негайно зустрітися з Biscuit і подякувати.
+It'd be possible to express my grateful mind, though we cannot understand each other.	Висловити вдячність можна, навіть якщо ми не розуміємо одне одного.
+Ah, ah!!	А, а!!
+The study on Starfish is going well.	Дослідження Starfish ідуть добре.
+Malangdo is named because the ground here is so soft, mew~	Malangdo так назвали, бо земля тут дуже м'яка, няв~
+It gets hard when you touch it, mew~	Вона твердне, коли до неї торкаєшся, няв~
+Mali, mew~	Mali, няв~
+As you all know, there are many places with cracks in the ground, mew~	Як усі знаєте, тут багато місць із тріщинами в землі, няв~
+It's not that serious or risky a problem yet, mew~	Це ще не надто серйозна чи небезпечна проблема, няв~
+As we cannot predict when Star Candy will move, it's best to repair these first for now, mew~	Оскільки неможливо передбачити, коли Star Candy поворухнеться, поки що найкраще спершу полагодити їх, няв~
+But, as always, there is a shortage of labor, mew~	Але, як завжди, бракує робочих рук, няв~
+We need many more participants, I think, mew~	Гадаю, нам потрібно набагато більше учасників, няв~
+As everyone has their own work to do, I understand that we all must be busy. But I'd like to participate in this repairing, since it's related to our life.	Кожен має свою роботу, тож розумію, що всі мусять бути зайняті. Але я хотів би взяти участь у цьому ремонті, бо це стосується нашого життя.
+It's not something to be done only with instant repairs!	Це не те, що можна зробити лише поспішним латанням!
+My father was seriously injured from the earthquake some time ago!	Мій батько тяжко постраждав під час землетрусу якийсь час тому!
+Mr. Brie!! I understand what your situation is, but please clam dowm, since we're having a meeting.	Пане Brie!! Я розумію ваше становище, але, будь ласка, заспокойтеся, адже в нас збори.
+You attended to the meeting instead of your father today, Brie.	Сьогодні ти прийшов на збори замість батька, Brie.
+He's quite unfriendly but devoted to his parents, mew~	Він доволі непривітний, але відданий батькам, няв~
+Mr. Brie was not a member of our group at first, but he joined in after getting the news that his father, Rican, joined in with the new trade course development, mew~	Пан Brie спершу не був членом нашої групи, але приєднався, дізнавшись, що його батько, Rican, долучився до розробки нового торгового маршруту, няв~
+But Brie seems to have been shocked when Rican was hurt last time, mew~	Але Brie, схоже, був приголомшений, коли Rican минулого разу постраждав, няв~
+I should study more to not let this kind of thing happen again, mew~	Треба більше вчитися, щоб таке більше не повторилося, няв~
+Malangdo is a really special island, mew~	Malangdo — справді особливий острів, няв~
+Literally, it's soft.	Буквально — він м'який.
+Although I visited so many places following the group, I've never seen ground as soft as Malangdo.	Хоч я з групою побував у стількох місцях, ніде не бачив такої м'якої землі, як на Malangdo.
+If you press the ground by mistake...	Якщо ненароком натиснути на землю...
+it has magic so that you end up continously doing it over and over.	вона має таку магію, що в підсумку тиснеш знову й знову.
+Oops!!	Ой!!
+I was about to be sunk into this softness, mew~!!!	Я ледь не потонув у цій м'якості, няв~!!!
+Though it's got the risk of making you lose your mind, it helped the ship Navi not to break, mew~	Хоч є ризик утратити голову, це допомогло кораблю Navi не розбитися, няв~
+By the way, it doesn't have a special element in it, but is made up of common soil, mew~	До речі, особливого елемента в ній немає, вона зі звичайного ґрунту, няв~
+Moreover!!	До того ж!!
+How come it's been ^0000FFcracked with this softness^000000, mew~!	Як вона могла ^0000FFпотріскатися за такої м'якості^000000, няв~!
+If this ^0000FFcrack goes on, the underground support may collapse^000000, mew...	Якщо ^0000FFтріщини підуть далі, підземна опора може обвалитися^000000, няв...
+There are many forces in for the repairing of the cracks, it feels like it's not enough, mew~	На ремонт тріщин кинуто багато сил, але, здається, цього мало, няв~
+So we receive applications for voluntary service, mew~	Тож ми приймаємо заявки на добровільну допомогу, няв~
+Though it's voluntary service, it's not free. So, please visit me at any time you want, mew~	Хоч це добровільна допомога, вона не безоплатна. Тож приходь до мене будь-коли, няв~
+Help repairing.	Допомогти з ремонтом.
+Finish the talk.	Закінчити розмову.
+Woohoohoo.	У-у-ху-ху.
+I~will~be~waiting~for~you~~	Я~чекатиму~на~тебе~~
+Is the repairing of the cracks going well, mew?	Ремонт тріщин іде добре, няв?
+I made this, since the Starfish study was well finished and you didn't need to do such hard work like this!	Я зробив це, бо дослідження Starfish успішно завершено, і тобі не треба було так тяжко працювати!
+Sob sob!!!	Хлип-хлип!!!
+Ohhh! What are you talking about Dr. Devore, mew~!!!!	О-о-о! Про що ви, докторе Devore, няв~!!!!
+I don't think that way at~~all, mew~!!!	Я так зо-о-овсім не думаю, няв~!!!
+Everyone knows how you, Dr. Devore, are studying hard, mew~!!!	Усі знають, як старанно ви, докторе Devore, досліджуєте, няв~!!!
+You do your best, so be more confident, mew~!	Ви робите все можливе, тож будьте впевненіші, няв~!
+Please listen to ^6666ccmy assistant, Bob^000000 in detail, mew~.	Будь ласка, докладно вислухайте ^6666ccмого помічника Bob^000000, няв~.
+There is a lot more repairing left to do for today!	На сьогодні ще багато ремонту!
+It doesn't seem to be an easy thing to solve, mew~	Здається, це нелегко розв'язати, няв~
+I will help.	Я допоможу.
+Then please take a rest, mew~	Тоді відпочинь, будь ласка, няв~
+I will see you next chance then, mew~	Тоді до наступної нагоди, няв~
+Ah ahhh!!!!!!!!!!!	А-а-а!!!!!!!!!!!
+Are you here for voluntary service?!	Ти прийшов на добровільну допомогу?!
+You seem to have too much stuff, so get yourself lightened~	Здається, у тебе забагато речей, тож полегши ношу~
+You seem to have a lot of heavy stuff, so get yourself lightened~	Здається, у тебе багато важких речей, тож полегши ношу~
+Khhh...	Кх-х...
+I am impressed!!!	Я вражений!!!
+The impressive mind is dancing in my heart!!!	Захват танцює в моєму серці!!!
