@@ -120957,3 +120957,303 @@ and your brothers have	а ваші брати
 started this pentagram.	почали цю пентаграму.
 You've come this far to	Ви пройшли такий шлях, щоб
 get one of those accursed	отримати один із тих проклятих
+blades? Mm, would you please	мечів? Мм, можна мені, будь ласка,
+let me see the pentagram? Oh,	глянути на пентаграму? О,
+my brothers did such good work!	мої брати так добре попрацювали!
+Ah, yes. Here.	А, так. Ось.
+I don't know if you can	Не знаю, чи ви можете
+appreciate it, but this	це оцінити, але ця
+pentagram has really good	пентаграма справді майстерно
+craftsmanship! Now, if my	зроблена! Що ж, якщо мої
+older brothers have already^FFFFFF ^000000 helped you, I shall do the same.	старші брати вже^FFFFFF ^000000 вам допомогли, я зроблю так само.
+My older brothers are even	Мої старші брати навіть
+better blacksmiths than me,	кращі ковалі, ніж я,
+so if you were able to convince	тож якщо ви змогли переконати
+them to aid you, I don't really	їх допомогти, я не маю
+have the right to refuse to help you. Besides, if I don't...	права відмовити вам у допомозі. До того ж якщо я не допоможу...
+...Then my brother's work	...То праця моїх братів
+would have been for nothing.	була б марною.
+And then... They might just	А тоді... Вони можуть
+come looking for me. Morf	прийти мене шукати. Особливо
+especially. Oh, right! Materials!^FFFFFF ^000000 I need these for the pentagram!	Morf. О, точно! Матеріали!^FFFFFF ^000000 Вони потрібні мені для пентаграми!
+While you gather the	Поки ви збираєте
+necessary items, I'll be	потрібні предмети, я
+finishing my preparations.	закінчу приготування.
+Oh, and bring me the ^FF0000exact	О, і принесіть ^FF0000точну
+amounts^000000--^FF0000no more^000000, ^FF0000no less^000000.	кількість^000000 — ^FF0000не більше^000000, ^FF0000не менше^000000.
+Okay now, I'll see you later~	Гаразд, до зустрічі~
+Oh, you're back. Did	О, ви повернулися. Ви
+you bring everything	принесли все, що
+I need for the pentagram	мені треба для пентаграми,
+in the exact amounts? Mmm...	у точній кількості? Мм...
+Ah! Yes, perfect! Nice work~	А! Так, ідеально! Чудова робота~
+Would you please wait	Зачекаєте, будь ласка,
+while I finish this pentagram?	поки я закінчу цю пентаграму?
+This is going to take some	Це займе трохи
+time, but trust me, we're	часу, але повірте, ми
+almost done. All your hard	майже закінчили. Уся ваша важка
+work will pay off soon~	праця скоро окупиться~
+In order to finish the	Щоб завершити
+pentagram, I'll need some	пентаграму, мені потрібні деякі
+items in the exact quantities--	предмети в точній кількості —
+no more, no less. If you have	не більше, не менше. Якщо у вас
+too many of a required item, why don't you put it in your Storage?	забагато якогось предмета, чому б не покласти його в сховище?
+Well, I'll be waiting~	Що ж, я чекатиму~
+Hey there, your timing's	Гей, ви саме
+perfect! I just completed	вчасно! Я щойно завершив
+the pentagram for unsealing	пентаграму для зняття печаті
+There's just one last step...	Лишився один останній крок...
+Would you put the Seal of Murinel to the pentagram? That will unlock	Прикладете Seal of Murinel до пентаграми? Це зніме
+the seal, causing the doomed sword best suited for you to manifest.	печать, і з'явиться проклятий меч, що найкраще вам пасує.
+Soon, Grimtooth, Mysteltainn,	Скоро Grimtooth, Mysteltainn
+or Executioner will be yours...	чи Executioner стане вашим...
+^3355FFYou carefully place the	^3355FFВи обережно прикладаєте
+Seal of Muriniel to the	Seal of Muriniel до
+pentagram. A few parts of	пентаграми. Кілька частин
+the pentagram immediately	пентаграми одразу
+begin to quitely pulse with	починають тихо пульсувати
+a soft and gentle glow.^000000	м'яким, лагідним сяйвом.^000000
+It's... It's starting! The	Це... Почалося!
+sections of the pentagram	Частини пентаграми
+are activating in the order	активуються в тому порядку,
+in which they were completed.	в якому їх завершили.
+The parts that are lit now	Ті, що світяться зараз,
+must be Walker's work...	мабуть, робота Walker...
+^3355FFSuddenly, another section	^3355FFРаптом активується ще
+of the pentagram activates,	одна частина пентаграми,
+and parts of the pentagram	і частини пентаграми
+flare unstably with an	нестійко спалахують
+intense, unsteady light.^000000	яскравим, мерехтливим світлом.^000000
+That must be...	Це, мабуть...
+Morf must have done	Цю частину, мабуть,
+that part. Okay, when	зробив Morf. Гаразд, коли
+the light stabilizes and	світло стабілізується й
+the entire pentagram is	уся пентаграма
+glowing, it'll be ready.	засяє, все буде готово.
+^3355FFThe unactivated portions	^3355FFНеактивовані частини
+of the pentagram ignite,	пентаграми спалахують,
+and the entire pentagram	і вся пентаграма
+emits a warm, effusive glow.^000000	випромінює тепле, щедре сяйво.^000000
+Okay, this is important!	Гаразд, це важливо!
+One of the doomed swords	Один із проклятих мечів
+is going to manifest very soon.	от-от з'явиться.
+When you can see the sword	Коли побачите меч
+within the light, grab it quickly! 	у світлі, мерщій хапайте його!
+Wait, can you--?	Стривайте, ви бачите--?
+There, I see it! Now	Ось, я бачу! А тепер
+quickly, take it! It's yours!	швидше, беріть! Він ваш!
+So how are you handling	То як вам ведеться
+that doomed sword? Whatever	з проклятим мечем? Хай що
+you do, don't abuse its power	робите, не зловживайте його силою,
+and you should be fine. I've	і все буде гаразд. Я
+got faith that you'll never	вірю, що ви ніколи не
+succumb to the blade's curse.	піддастеся прокляттю клинка.
+should thank you for	мав би подякувати вам за
+the opportunity to use	нагоду застосувати
+my skills. I mean, I didn't	свою майстерність. Тобто я не
+want what I had learned from	хотів, щоб те, чого я навчився в
+the Dwarves to go to waste.	гномів, пропало марно.
+You know, I've traveled	Знаєте, я бував
+to all sorts of places, but	у всіляких місцях, але
+the heat here in Morroc	спека тут, у Morroc,
+is the worst I've ever	найгірша з усіх, що я
+experienced! It's so humid	відчував! Тут так вогко
+and uncomfortable here...	й незатишно...
+^3355FFYou reach within the	^3355FFВи тягнетеся в
+blinding light and grasp	сліпуче світло й хапаєте
+the sword's handle. When	руків'я меча. Коли
+the light dissipates, you	світло розсіюється, ви
+can see that you have	бачите, що у вас
+You better store some things	Краще покладіть щось у сховище,
+to make more of your inventory	щоб звільнити більше місця
+space available. Then, we can finally claim your doomed sword.	в інвентарі. Тоді ми нарешті зможемо забрати ваш проклятий меч.
+Th-that's the Grimtooth!	Ц-це ж Grimtooth!
+Ever since I've been taught	Відколи ті гноми навчили мене
+the pentagram techniques by	технік пентаграми, я ніколи
+those Dwarves, I've never once	й уявити не міг,
+imagined that I'd see that sword. Please use that weapon wisely.	що побачу цей меч. Будь ласка, використовуйте цю зброю мудро.
+You... You've been found	Ви... Вас визнали
+worthy of the Mysteltainn?	гідним Mysteltainn?
+Be careful, and don't let	Будьте обережні й не дайте
+its power overwhelm you.	його силі вас здолати.
+Wield it only for just ends...	Застосовуйте його лише заради справедливих цілей...
+Th-that's...!	Ц-це ж...!
+The Executionier has	Executionier обрав
+chosen you to wield it?	вас своїм володарем?
+You must have an extremely	У вас, мабуть, надзвичайно
+strong will, or something...	сильна воля чи щось таке...
+Don't give in to the bloodlust.	Не піддавайтеся жазі крові.
+Well, it looks like my	Що ж, схоже, моя
+work here is done. I'm glad	робота тут закінчена. Я радий,
+I got the chance to use these	що мав нагоду застосувати ці
+ancient skills, and it's an honor to meet a worthy adventurer.	давні вміння, і для мене честь зустріти гідного шукача пригод.
+My brothers should be proud.	Мої брати мають пишатися.
+Speaking of which,	До речі,
+please give Morf and	будь ласка, передайте вітання Morf і
+Walker my regards if you	Walker, якщо
+happen to see them. Well	їх побачите. Що ж,
+then, take care of yourself, and be cautious in using that sword.	бережіть себе й будьте обережні з цим мечем.
+Hm? Oh, pardon me.	Хм? О, перепрошую.
+I didn't notice you. I was	Я вас не помітив. Я
+far too occupied thinking	надто поринув у
+deep important thoughts	глибокі важливі думки,
+that your puny little mind	яких ваш жалюгідний розум
+couldn't possible fathom.	не зміг би збагнути.
+So, were you able	Отже, ви змогли
+to deliver the tablet	доставити табличку
+and the Hellion's gem to	й камінь Hellion
+Chilias safely? Ah, and	до Chilias цілими? А, і
+how has my friend been?	як там мій друг?
+That...	Це...
+That eerie glow...	Це моторошне сяйво...
+You! Identify yourself	Ви! Назвіться
+and explain how you came	й поясніть, як ви
+about to get those tablet	здобули ці уламки
+pieces! Now answer me!	таблички! Ну ж бо, відповідайте!
+Ah, forgive me. You're	А, пробачте. Ви
+helping Chilias, are you?	допомагаєте Chilias, так?
+I see. So you must be here	Зрозуміло. Отже, ви прийшли
+to seek my help in finding	по мою допомогу в пошуках
+the final piece, am I correct?	останнього уламка, правильно?
+Shut up, I know you have it, so give it!	Замовкни, я знаю, що він у тебе, тож віддай!
+Yes, please help me.	Так, будь ласка, допоможіть мені.
+Ah, yes... I shall help	А, так... Я допоможу
+you get the final tablet	вам здобути останній уламок
+piece, but first you'll have	таблички, але спершу вам
+to do a favor for me.	доведеться зробити мені послугу.
+Such insolence!	Яке нахабство!
+Huh. I suppose Chilias	Хм. Гадаю, Chilias
+may have misjudged you	міг помилитися щодо вас,
+when he entrusted you with	доручаючи вам
+this important mission. Huh.	цю важливу місію. Хм.
+A reevaluation is in order...	Слід переоцінити...
+^111111*Ahem*^000000 Oh dear me...	^111111*Кхм*^000000 Ох, лишенько...
+I'm unfathombly thirsty...	Мене страшенно мучить спрага...
+There's no way I can do any	Я ніяк не можу
+serious thinking with such	серйозно думати з таким
+a dry, parched throat...	сухим, пересохлим горлом...
+Oh, a White Potion?	О, White Potion?
+Yes, may I please have	Так, можна мені
+one? Ahh, most refreshing~	одну? А-ах, як освіжає~
+You may not be such a bad	Може, ви все-таки не така
+person after all! Now	погана людина! А тепер
+Shall I help you find	Допомогти вам знайти
+that tablet piece?	той уламок таблички?
+Of course, in the	Звісно, в
+interest of mankind,	інтересах людства
+I shall help you. But first,	я вам допоможу. Але спершу
+report entitled, "^7151FFMonster Life	звіт під назвою «^7151FFMonster Life
+in the Geffen Area^000000",	in the Geffen Area^000000»
+from my student Enoz in	від мого учня Enoz у
+the Geffen Tower. Thank	Geffen Tower. Дякую,
+you, I appreciate your help.	я ціную вашу допомогу.
+Hm? What's that strange	Хм? Що це за дивний
+Prank? Oh please. Such	Розіграш? Та годі. Такі
+chicanery is beneath me...	витівки нижчі за мою гідність...
+But even if I did play a	Але навіть якби я пожартував,
+joke, believe me. It	повірте. Це
+builds character.	гартує характер.
+First and foremost,	Насамперед
+I want yo test you to see	я хочу випробувати вас, щоб побачити,
+if you are worthy of this	чи гідні ви цього
+tablet piece. I want to see	уламка таблички. Хочу
+for myself if you are a person	сам переконатися, чи ви людина
+of honor. Someone of character.	честі. Людина з характером.
+Oh yes, I accidentally	О, так, я випадково
+took this Master Science	взяв цей Master Science
+Reference Book from Enoz,	Reference Book в Enoz,
+so would you please return it	тож чи не повернете його
+to him for me? Oh, and please	йому від мене? О, і, будь ласка,
+bring back 1 Blue Gemstone.	принесіть 1 Blue Gemstone.
+^3151FFYou received the	^3151FFВи отримали
+incredibly heavy tome,	неймовірно важкий фоліант,
+the the Master Science	Master Science
+Reference Book.	Reference Book.
+Please deliver the Master	Будь ласка, доставте Master
+Science Reference Book to	Science Reference Book
+Enoz, and come back to me	Enoz і поверніться до мене
+with 1 Blue Gemstone.	з 1 Blue Gemstone.
+Thank you. You've	Дякую. Ви
+brought the book to Enoz	віднесли книгу Enoz
+and delivered a Gemstone	й принесли мені Gemstone,
+to me as I've asked. Now,	як я просив. А тепер
+there is one final test...	останнє випробування...
+Answer this question.	Дайте відповідь на питання.
+Where is the abode of the	Де оселя
+departed souls with a shining	померлих душ зі сяйливим
+silver roof that is mentioned	срібним дахом, що згадується
+in the third part of the ballad	в третій частині балади
+of Grimnir? Well, adventurer?	про Grimnir? Ну, шукачу пригод?
+Ah, well met, well met.	А, чудово, чудово.
+You are as well learned as	Ви так само вчені, як
+you are brave. As promised,	і хоробрі. Як і обіцяв,
+you may have this piece of	можете взяти цей уламок
+the tablet, which I've	таблички, який я
+already found. The clues	вже знайшов. Підказки
+were too simple...	були надто прості...
+Please send my regards	Будь ласка, передайте вітання
+to my dear friend, Chilias,	моєму дорогому другові Chilias,
+who has dedicated his life	який присвятив життя
+to sealing the evil within	тому, щоб запечатати зло в
+the Hellion's gem.	камені Hellion.
+Bwahahaah! Only	Бва-ха-ха-ха! Лише
+ a superior mind could	 вищий розум міг би
+know the answer to such	знати відповідь на таке
+a question! Go forth and	питання! Ідіть і
+learn the answer, else	дізнайтеся відповідь, інакше
+I cannot help you, adventurer~	я не можу вам допомогти, шукачу пригод~
+Ah, I've heard that	А, я чув, що
+Enoz received the Master	Enoz отримав від вас Master
+Science Reference Book	Science Reference Book.
+from you. But did you remember	Але чи не забули ви
+to bring me a Blue Gemstone?	принести мені Blue Gemstone?
+Hm. You should visit	Хм. Вам варто навідати
+Chilias and determine	Chilias і вирішити,
+your next course of action,	що робити далі,
+now that you have all four	тепер, коли у вас усі чотири
+of the pieces of the tablet.	уламки таблички.
+me to combine all four	щоб я поєднав усі чотири
+pieces of the tabled and	уламки таблички й
+make it whole again? Oh.	знову зробив її цілою? О.
+All this time I thought you	Весь цей час я думав, що ви
+knew how to do it. Alright.	знаєте, як це зробити. Гаразд.
+I was planning on using	Я планував використати
+the Blue Gemstone you gave	Blue Gemstone, який ви мені
+me to do this. But since you	дали, для цього. Але оскільки ви
+never really asked... In any	так і не попросили... Хай там
+case, let me concentrate.	як, дайте зосередитися.
+Shadows remembered by time.	Тіні, що їх пам'ятає час.
+Help me retrieve the forgotten	Допоможіть мені повернути забуті
+stories that have been	історії, що їх
+scattered in the wind.	розвіяв вітер.
+Right here. Right now.	Тут. Зараз.
+That was tough.	Це було важко.
+Here's the	Ось
+complete tablet.	ціла табличка.
+Please bring this	Будь ласка, віднесіть її
+safely back to Chilias.	неушкодженою до Chilias.
+Wait, take a look!	Стривайте, погляньте!
+There's a map on the back	На звороті таблички
+of the tablet. Although the gem	є мапа. Хоча камінь
+is already embedded within the	уже вбудований у
+tablet, who knows where this	табличку, хтозна, куди
+map may lead? Perhaps	може вести ця мапа? Може, до
+Hellion Revenant?	Hellion Revenant?
+I don't know if Chilias	Не знаю, чи казав вам Chilias,
+told you, but the name of	але ім'я
+the monster that guards and	монстра, що охороняє цей камінь
+follows this gem is Hellion	й ходить за ним, — Hellion
+Revenant. But why mark its	Revenant. Але навіщо позначати
+location on this tablet?	його місце на цій табличці?
+Well, it will be dangerous, but	Що ж, це буде небезпечно, але
+I'm sure that you're strong enough	я певен, що ви досить сильні,
+to confront this monster. I	щоб протистояти цьому монстру. Я
+believe it was the wish of this	вірю, що творець цієї
+tablet's creator for someone	таблички бажав, щоб хтось
+to defeat the Hellion Revenant.	здолав Hellion Revenant.
+Alright I'll do it!	Гаразд, я це зроблю!
+I better get this tablet to Chilias...	Мені краще віднести цю табличку до Chilias...
+Yes, that's true.	Так, це правда.
+Chilias has been waiting	Chilias чекав
+his whole life to seal this	усе життя, щоб запечатати цей
+gem. Plus, who knows what	камінь. До того ж хтозна, що
