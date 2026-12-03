@@ -106857,3 +106857,303 @@ It has a total of 3 volumes.	Всего 3 тома.
 Wow, how many are you carrying with you...	Ого, сколько же ты их носишь...
 Why are you bringing all of them around...	Зачем ты носишь их все с собой...
 Everybody calm down!!!	Все успокойтесь!!!
+This has to be some kind of a dream!	Это, наверное, какой-то сон!
+Why are you hitting me, calling it a dream and all!	Почему ты меня бьёшь, называя это сном!
+Ahhhh maybe it really isn't a dream after all!!!	А-а-а, может, это правда совсем не сон!!!
+...A...A...Aaaaahhhhhhhhh!!!!!	...А...А...А-а-а-а-а-а-а!!!!!
+Don't cry, Maggi~	Не плачь, Maggi~
+Why didn't I remember this...?	Почему я этого не вспомнил...?
+I... I should have.. I should have gotten his autograph!!!	Я... Надо было.. Надо было взять у него автограф!!!
+Ah... Is there anyone with more experience with this...	Ох... Есть ли здесь кто-нибудь поопытнее...
+I haven't seen your face before... You aren't from around here?	Я не видел тебя раньше... Ты не здешний?
+If you are a person who has enough courage and wisdom to go to a foreign land all alone, I'm sure you have a lot of experience as well.	Если ты человек, которому хватает мужества и мудрости одному отправиться в чужой край, то уверен, у тебя и опыта много.
+I would like to learn the name of a great adventurer like you, so that I can talk about you elsewhere.	Я хотел бы узнать имя такого великого искателя приключений, чтобы рассказывать о тебе повсюду.
+Wow! The name sure sounds like it has defeated many in the mountains, seas, and skies! It's amazing!	Ого! Такое имя, наверное, победило многих в горах, морях и небесах! Удивительно!
+It's not much.	Ничего особенного.
+I am not really all that great.	Я не такой уж и великий.
+Could I please ask you a favor?	Можно попросить тебя об услуге?
+I'm kind of busy right now...	Я сейчас немного занят...
+Really? Oh well...	Правда? Ну что ж...
+For me, I have a ^0000cd big brother^000000.	У меня есть ^0000cdстарший брат^000000.
+My brother is... not an extremely well-known scholar.	Мой брат... не слишком известный учёный.
+Although his fame lost a bit of flare these recent years because he was stuck at home getting too fond of housework. 	Хотя в последние годы его слава немного угасла, потому что он засиделся дома, слишком увлёкшись домашними делами.
+It's been long since the last time I saw his face because I was all over the place for a while. 	Я давно его не видел, потому что долго мотался по свету.
+I don't mean to brag, but I am also a distinguished intellectual myself, so I'm sought after by many, haha.	Не хочу хвастаться, но я и сам известный интеллектуал, так что многие меня ищут, ха-ха.
+Anyways, we wrote letters to each other regularly, but with a sudden drop in contact, I hurriedly came to see him to find out that ^0000cdhe was taken to jail^000000.	Как бы там ни было, мы регулярно переписывались, но связь вдруг оборвалась, так что я поспешно приехал к нему и узнал, что ^0000cdего бросили в тюрьму^000000.
+They said something about his research but I don't know the details myself. I would like to find out more, but I am not in a situation to make my way there. 	Говорили что-то о его исследованиях, но я сам подробностей не знаю. Хотел бы узнать больше, но не могу туда попасть.
+I would like to help you but...	Хотел бы помочь, но...
+I would really lke to help you, but...	Я бы очень хотел помочь, но...
+Yeah, I would like to help, but...	Да, я хотел бы помочь, но...
+I can't really express my desire to help any other way...	Я не могу иначе выразить своё желание помочь...
+But, I'm really sorry. I can't.	Но мне очень жаль. Не могу.
+Oh, no, no. I am sure you are really busy. I'm sorry to have asked such a favor.	Ой, нет-нет. Уверен, ты очень занят. Извини, что попросил о таком.
+Sure. It's not a big deal.	Конечно. Это пустяк.
+Really? Thank you so much.	Правда? Большое спасибо.
+It seems that a person with so much experience like you has a wonderful heart as well.	Похоже, у такого опытного человека, как ты, ещё и чудесное сердце.
+I thought you were busy...	Я думал, ты занят...
+I wanted to help you.	Я хотел тебе помочь.
+Just because.	Просто так.
+I was just wondering how things are coming along.	Мне просто интересно, как продвигаются дела.
+Nothing... Nothing really happened yet...	Ничего... Ничего ещё не случилось...
+I can't do anything in my own strength... Nothing at all...	Своими силами я ничего не могу сделать... Совсем ничего...
+I just couldn't pass by without doing something about it.	Я просто не мог пройти мимо, ничего не сделав.
+Does that mean you would meet up with my brother?	Значит, ты встретишься с моим братом?
+The prison is inside the palace, but to find it, it might be a bit difficult.	Тюрьма внутри дворца, но найти её может быть немного сложно.
+By the way, my brother ^0000cddoesn't talk very well to strangers.^000000	Кстати, мой брат ^0000cdнеохотно говорит с незнакомцами.^000000
+He's typically very shy and introverted.	Обычно он очень застенчивый и замкнутый.
+So you might have to be a bit patient with him. Please give this ^0000cdletter^000000 to him.	Так что, может, придётся быть с ним терпеливым. Пожалуйста, передай ему это ^0000cdписьмо^000000.
+Well, you must have a long way to go, so please be on your way.	Что ж, тебе, наверное, далеко идти, так что, пожалуйста, отправляйся.
+Have you met my brother yet?	Ты уже встретился с моим братом?
+I lost the letter.	Я потерял письмо.
+I know I'm the one asking a favor, but could you please hurry?	Знаю, это я прошу об услуге, но можешь поторопиться?
+I am really concerned about him.	Я очень за него волнуюсь.
+Your brother seems to be doing well.	С твоим братом, похоже, всё в порядке.
+Compared to how he was when I first met him, he surprisingly had... lots to say...	По сравнению с тем, каким он был, когда я впервые его встретил, ему на удивление было... много что сказать...
+Yeah... He's pretty talkative, isn't he?	Да... Он довольно болтливый, правда?
+- Wuhari is told about Wuhuru -	- Wuhari рассказывают о Wuhuru -
+Why did he do such a thing...	Зачем он такое сделал...
+Well, I guess he always had a negative self-image of his physical self.	Что ж, наверное, он всегда был плохого мнения о своей внешности.
+He thought that he would be able to do anything if he was big and beautiful.	Он думал, что сможет всё, если бы был большим и красивым.
+Do you have any complaints?	У тебя есть какие-то жалобы?
+No, I don't have any complaints at all.	Нет, никаких жалоб у меня нет.
+He always told me that since we are disadvantaged physically, we need to at least be smart and taught me very diligently.	Он всегда говорил, что раз мы физически в невыгодном положении, то должны быть хотя бы умными, и очень старательно меня учил.
+For that, I am now able to support myself well, and my relationship with him is really strong.	Благодаря этому я теперь хорошо себя обеспечиваю, и отношения с ним у меня очень крепкие.
+And since my physique is so small, many people adore me even when I age.	А поскольку я такой маленький, многие меня обожают, даже когда я старею.
+Thanks to that, many gave us lots of good things to eat, heh heh.	Благодаря этому нам дарили много вкусного, хе-хе.
+Your brother asked me to figure out a way for him to recover his body.	Твой брат попросил меня найти способ вернуть ему тело.
+Yes, that's not even a question. We need to not only recover his body but also rescue him from imprisonment.	Да, даже вопроса нет. Нужно не только вернуть ему тело, но и освободить из заключения.
+With regards to that, I actually have another ^0000cdfavor^000000 to ask.	Насчёт этого у меня есть ещё одна ^0000cdпросьба^000000.
+I would like to, but...	Я хотел бы, но...
+Yes, of course, you would be very busy. I am grateful for even letting me know about my brother.	Да, конечно, ты очень занят. Я благодарен уже за то, что ты рассказал мне о брате.
+Oh man, even the people we found are so apathetic... What could I possibly do now...?	Ох, даже те, кого мы нашли, такие равнодушные... Что же мне теперь делать...?
+Well, I can help you.	Что ж, я могу тебе помочь.
+Oh dear~ Is there anyone who can help~~ This world is so ruthless~	Ой батюшки~ Есть ли кто-нибудь, кто поможет~~ Этот мир такой безжалостный~
+Are you doing this because I look so sad?	Ты делаешь это, потому что я такой грустный с виду?
+Whatever it is, I thank you so much!	Как бы там ни было, большое спасибо!
+First, if we were to figure out how to recover his body, we have to know exactly what happened at that moment.	Сначала, чтобы выяснить, как вернуть ему тело, нужно точно знать, что случилось в тот момент.
+It would be helpful to know on what basis he carried out his research. But, I don't really know despite listening to his story.	Было бы полезно знать, на чём основывались его исследования. Но я так и не понял, хоть и выслушал его историю.
+It looks like we don't have ways to figure that out right now. To explore it on my own, it just seems too difficult...	Похоже, сейчас у нас нет способа это выяснить. Самому разбираться — слишком сложно...
+It is probably best to ask the ^0000cdpeople who may be familiar with what happened then^000000.	Наверное, лучше всего спросить ^0000cdтех, кто может знать, что тогда случилось^000000.
+Please, I ask you. In the meantime, I'll carefully think about what my brother has said.	Прошу тебя. А я тем временем тщательно обдумаю, что сказал брат.
+I'm still looking into things.	Я ещё выясняю.
+I see... I ask you, please take care of it.	Понятно... Прошу тебя, позаботься об этом.
+What happened? Did you find out anything?	Что случилось? Ты что-то узнал?
+They told me to give this to you.	Мне сказали передать это тебе.
+This is... ^0000cda research report^000000. My brother, he must have seen this and...	Это... ^0000cdисследовательский отчёт^000000. Мой брат, наверное, увидел его и...
+But hmm... this is... Were there any other reports?	Но хм... это... Были ещё какие-то отчёты?
+No, that was the only one I was given.	Нет, мне дали только этот.
+Oh... That's too bad...	О... Жаль...
+Well, I'll have to analyze this in more depth. I would need some ^0000cdtime^000000.	Что ж, придётся проанализировать это глубже. Мне нужно ^0000cdвремя^000000.
+Umm... What is it that you brought?	Э-э... Что это ты принёс?
+Huh! What the...!?	А! Что за...!?
+I must have dropped it on the way here.	Наверное, я уронил его по дороге сюда.
+I'll bring it to you.	Я принесу тебе.
+I'm still in the process of looking through the report. It's very complex, so I'll need more time.	Я ещё просматриваю отчёт. Он очень сложный, так что мне нужно больше времени.
+Great, you got here at the right time.	Отлично, ты пришёл как раз вовремя.
+I looked into this report, but I still don't really understand what it is telling.	Я изучил этот отчёт, но до сих пор не понимаю, о чём он.
+The ingredients are written here but they were difficult to gather and the application methods are a bit hard to understand...	Здесь записаны ингредиенты, но их было трудно собрать, а способы применения немного непонятны...
+Why would they use a piece of a high-level Laphine's wings and hair from a Sapha?	Зачем им кусок крыла Laphine высокого уровня и волосы Sapha?
+It's not only difficult to obtain them, but the ways you would have to obtain them are brutal...	Их не только трудно достать — способы, которыми их пришлось бы достать, жестокие...
+Your brother's physique was...	Телосложение твоего брата было...
+What do you mean exactly by that?	Что именно ты имеешь в виду?
+His body was bigger and glowing blue like a Sapha, and his wings were much bigger than that of a normal Laphine.	Его тело было больше и светилось голубым, как у Sapha, а крылья были гораздо больше, чем у обычного Laphine.
+I wonder if it's ^0000cda method to merge the unique characteristics of both races^000000...	Интересно, не ^0000cdспособ ли это соединить уникальные черты обеих рас^000000...
+But even for his own experiments, my brother would have needed someone's wing and someone's hair... Would he really...	Но даже для собственных опытов моему брату понадобились бы чьё-то крыло и чьи-то волосы... Неужели он правда...
+According to your brother, he received the ingredients from a high-level Laphine.	По словам твоего брата, ингредиенты он получил от Laphine высокого уровня.
+The more I look at it, the stranger it gets... To think of this in the first place...	Чем больше смотрю, тем страннее... Вообще до такого додуматься...
+Regardless, to figure out a way to recover my brother's body, I would have to study this.	Как бы там ни было, чтобы найти способ вернуть брату тело, мне нужно это изучить.
+I wish the instructions were more detailed.	Если бы инструкции были подробнее.
+Then should I go and ask your brother again?	Тогда, может, мне снова пойти спросить твоего брата?
+That's probably no use. My brother also must have used these instructions to experiment, but he must have become that way because he failed.	Наверное, бесполезно. Мой брат тоже, наверное, экспериментировал по этим инструкциям, но стал таким, потому что потерпел неудачу.
+To understand these instructions accurately, we have to ^0000cdfind the Laphine who provided this report^000000.	Чтобы точно понять эти инструкции, нужно ^0000cdнайти Laphine, который дал этот отчёт^000000.
+That's seems too uncertain.	Это кажется слишком ненадёжным.
+Shall I look for that Laphine?	Может, мне поискать того Laphine?
+But I guess it's still too much.	Но, наверное, это всё же слишком.
+It must be too much...	Наверное, это слишком...
+That's exactly my request!	Именно об этом я и прошу!
+Wow, your veteran sensibilities are truly amazing.	Ого, твоё чутьё ветерана правда удивительно.
+In any case, thanks so much!	Как бы там ни было, большое спасибо!
+It looks like I'll have to depend on you again! Thank you!	Похоже, снова придётся положиться на тебя! Спасибо!
+First, please go find that Laphine and ask how to return his body back. And also please ask why the report was given to my brother in the first place.	Сначала, пожалуйста, найди того Laphine и спроси, как вернуть ему тело. А ещё спроси, почему отчёт вообще дали моему брату.
+It's important to help others.	Важно помогать другим.
+No, I'm just passing by.	Нет, я просто прохожу мимо.
+Awesome! The world hasn't let me down just yet! I know it was too big of a favor..	Отлично! Мир меня ещё не подвёл! Я знаю, что просьба была слишком большой..
+Please go find that Laphine and ask how to return his body back. And also please ask why the report was given to my brother in the first place.	Пожалуйста, найди того Laphine и спроси, как вернуть ему тело. А ещё спроси, почему отчёт вообще дали моему брату.
+But I'm a little busy right now.	Но я сейчас немного занят.
+Well... That Laphine ^0000cdwas already dead.^000000	Что ж... Тот Laphine ^0000cdуже был мёртв.^000000
+What? He was dead?	Что? Он был мёртв?
+- It's probably better not to tell him Wuhuru's story -	- Наверное, лучше не рассказывать ему историю Wuhuru -
+You see, when I went to the field where he was last seen, he was already dead.	Понимаешь, когда я пошёл в поле, где его видели в последний раз, он уже был мёртв.
+Could it be that the palace noticed how a risky research was being done and sent a person to take care of things?	Неужели дворец заметил, что ведутся рискованные исследования, и послал кого-то разобраться?
+Possibly...	Возможно...
+But why of all people did they entrust my brother with that research?	Но почему из всех именно моему брату поручили эти исследования?
+It might be that they took advantage of his inferiority complex toward his physique and his superb intellect.	Возможно, они воспользовались его комплексом из-за телосложения и превосходным умом.
+If he succeeded, they might have involved lower-level Laphines into the matter for less than desirable purposes.	Если бы он добился успеха, они, возможно, втянули бы Laphine низкого уровня в это дело с недобрыми намерениями.
+Ahh, how terrible..	Ах, как ужасно..
+It could have been better off for your brother to have failed.	Возможно, для твоего брата лучше, что он потерпел неудачу.
+Even though it's unfortunate for him.	Хоть для него это и печально.
+Could it mean that my brother is...	Неужели это значит, что мой брат...
+No, I'm sure there is some way.	Нет, уверен, есть какой-то способ.
+I'll recover his body no matter what even if I were to do it by myself.	Я верну ему тело во что бы то ни стало, даже если придётся делать это самому.
+Is there anything I can do to help?	Могу ли я чем-то помочь?
+You already helped me so much... If so, I'll ask you for even another favor. It's probably going to be the last one.	Ты уже так мне помог... Если так, попрошу тебя ещё об одной услуге. Наверное, последней.
+Ingredients I need are ^0000CDone of each of the following: Laphine's Wing Fragment, Hair of Sapha, Karvodailnirol, Purified Bradium, Rune of Darkness, Rune of Blood^000000.	Мне нужны ингредиенты ^0000CDпо одному из следующих: Laphine's Wing Fragment, Hair of Sapha, Karvodailnirol, Purified Bradium, Rune of Darkness, Rune of Blood^000000.
+Did you bring all the ingredients?	Ты принёс все ингредиенты?
+I brought them all.	Я принёс всё.
+Ingredients I need are ^0000cdone of each of the following: Laphine's Wing Fragment, Hair of Sapha, Karvodailnirol, Purified Bradium, Rune of Darkness, Rune of Blood ^000000.	Мне нужны ингредиенты ^0000cdпо одному из следующих: Laphine's Wing Fragment, Hair of Sapha, Karvodailnirol, Purified Bradium, Rune of Darkness, Rune of Blood ^000000.
+I couldn't work without them.	Без них я не смог бы работать.
+It must have been really difficult! Thank you so much!	Наверное, это было очень трудно! Большое спасибо!
+I'll try to continue the research with these.	Попробую продолжить исследование с этим.
+Thank you for helping me through all of this.	Спасибо, что помог мне пройти через всё это.
+This is nothing, but it's just a token of my appreciation.	Это мелочь, но это знак моей благодарности.
+The research is still ongoing. If I had a thread of hope, I would hang on it, but I can't seem to find it just yet.	Исследование ещё продолжается. Если бы была хоть ниточка надежды, я бы за неё ухватился, но пока не могу её найти.
+Um... Excuse me.	Э-э... Прошу прощения.
+I'm looking for someone.	Я кое-кого ищу.
+EXCUSE ME!	ПРОШУ ПРОЩЕНИЯ!
+Who is this guy?	Кто это такой?
+Excuse me. You can hear me, right?	Прошу прощения. Ты же меня слышишь?
+I'm not a bad person. I'm just looking for someone in this prison.	Я не плохой человек. Я просто ищу кое-кого в этой тюрьме.
+Ahhh! How irritating!!!	А-а-а! Как раздражает!!!
+- The suspicious man doesn't seem to want to talk at all -	- Подозрительный мужчина, похоже, совсем не хочет разговаривать -
+Hey, if you are asked something, would you at least respond?!	Эй, если тебя что-то спрашивают, хоть отвечай?!
+All I am trying to do is just deliver this to him!	Я лишь хочу передать ему вот это!
+This right here! This thing!	Вот это! Вот эту штуку!
+Right? Can you see this? This thing!!!	Да? Видишь? Вот эту штуку!!!
+What did you say you have?	Что, говоришь, у тебя есть?
+- The letter was nowhere to be found -	- Письма нигде нет -
+A... letter...?	П... письмо...?
+Yes! A letter! I'm trying to deliver this to him!	Да! Письмо! Я хочу передать его ему!
+Would you know who Wuhuru is?	Ты, случайно, не знаешь, кто такой Wuhuru?
+Wu...huru...? That's...	Wu...huru...? Это...
+It looks like ^0000cdyou are Wuhuru^000000. Your little brother wanted me to deliver this ^0000cdletter^000000 to you.	Похоже, ^0000cdты и есть Wuhuru^000000. Твой младший брат попросил передать тебе это ^0000cdписьмо^000000.
+Although I didn't expect the delivery to be this way.	Хотя я не думал, что доставка будет такой.
+Thank...you.	Спа...сибо.
+- You leave Wuhuru alone to read through the letter -	- Ты оставляешь Wuhuru одного, чтобы он прочитал письмо -
+I, I can't believe I did this to my little bro... Is Wuhari alright?	Я... не могу поверить, что поступил так с младшим братом... Как там Wuhari?
+Ah.. What have I done...?	Ах.. Что я натворил...?
+If you have met Wuhari, as you can see, I didn't look like this originally. My brother and I had ^0000cdparticular small physiques.^000000 even among the lower-level Laphines.	Если ты встречался с Wuhari, то видишь, что изначально я так не выглядел. Мы с братом были ^0000cdособенно малого телосложения^000000 даже среди Laphine низкого уровня.
+So among Laphines, who value aesthetics so much, we couldn't help but always feel inferior.	Так что среди Laphine, которые так ценят красоту, мы всегда чувствовали себя неполноценными.
+Being physically disadvantaged relative to others, we always studied at home. Thanks to that, we were able to become much smarter than others.	Будучи физически слабее других, мы всегда учились дома. Благодаря этому стали гораздо умнее других.
+One day, a high-level Laphine named ^0000cdMwaridica^000000 came to visit me.	Однажды ко мне пришёл Laphine высокого уровня по имени ^0000cdMwaridica^000000.
+He said that he is a member of a research facility, and that he wanted my help in a secret research project they were working on.	Он сказал, что он член исследовательского учреждения и хочет, чтобы я помог в тайном проекте, над которым они работают.
+And that's when he gave me a research report that had some instructions and necessary ingredients.	И тогда он дал мне исследовательский отчёт с инструкциями и нужными ингредиентами.
+It was a research project to ^0000cdstrengthen one's physique to make the Laphines stronger and more beautiful^000000.	Это был исследовательский проект ^0000cdпо укреплению телосложения, чтобы сделать Laphine сильнее и красивее^000000.
+I immediately said yes. For me, it was clearly a way of being recognized. There was no reason for hesitation.	Я сразу согласился. Для меня это был явный способ получить признание. Не было причин колебаться.
+And also, if I were to find the means to make myself bigger...	А ещё если бы я нашёл способ стать больше...
+He requested that I wouldn't share any of this information. So I complied with all of his requests.	Он попросил никому об этом не рассказывать. Так что я выполнил все его просьбы.
+I didn't even share it with my brother who I trust so much.	Я не сказал даже брату, которому так доверяю.
+I don't know if that was good or bad...	Не знаю, хорошо это было или плохо...
+In any case, through much research, I finally had the results right before me.	Как бы там ни было, после долгих исследований результаты наконец были передо мной.
+But we had no experimental subjects at hand.	Но подопытных у нас не было.
+So I let myself become one.	Так что я сам стал подопытным.
+And as you can see, the consequence was...	И, как видишь, последствие было...
+As soon as the experiment failed, that Laphine just withdrew himself right away.	Как только эксперимент провалился, тот Laphine сразу же устранился.
+I tried to take care of things on my own, but I ultimately ended up here.	Я пытался разобраться сам, но в итоге оказался здесь.
+After obtaining this body, I realize that I'd rather have my small body back.	Получив это тело, я понял, что лучше бы мне вернули моё маленькое тело.
+As it is now, I am a monster.	Теперь я монстр.
+I didn't want this for myself... My greed was excessive.	Я не хотел этого для себя... Моя жадность была чрезмерной.
+Only if I had known earlier...	Если бы я знал раньше...
+I'm sorry, I talked too much.	Извини, я слишком много говорю.
+Regardless, I think it's over for me to get out of here.	Как бы там ни было, думаю, мне отсюда уже не выбраться.
+If you can make it out of here, could you please let my brother know to figure out a way for me to return to my original self.	Если ты сможешь выбраться отсюда, пожалуйста, скажи брату, чтобы нашёл способ вернуть мне прежний облик.
+My brother, he is smaller than I, but has always been the smarter one.	Мой брат меньше меня, но всегда был умнее.
+Have you met Wuhari? What a relief.	Ты встретился с Wuhari? Какое облегчение.
+I can finally relax a little bit even in this prison.	Теперь я могу хоть немного расслабиться даже в этой тюрьме.
+This jail cell feels particularly warm today.	Сегодня в камере как-то особенно тепло.
+Any good news?	Есть хорошие новости?
+I saw a dead corpse of a Laphine in the field.	Я видел в поле мёртвое тело Laphine.
+...A dead Laphine corpse?	...Мёртвое тело Laphine?
+^0000cdIt was a dead corpse of a high-level Laphine.^000000 The way he seemed was suggestive of the Laphine who requested the research from you.	^0000cdЭто было мёртвое тело Laphine высокого уровня.^000000 С виду он был похож на Laphine, который заказал тебе исследование.
+And I also met someone who witnessed another bigger Laphine chasing after that Laphine before you were imprisoned here.	А ещё я встретил свидетеля, который видел, как другой, более крупный Laphine гнался за тем Laphine перед тем, как тебя заключили.
+And then he was murdered.	А потом его убили.
+Are you telling me that I am a murderer?	Ты хочешь сказать, что я убийца?
+Did you murder him out of anger?	Ты убил его со злости?
+What does it matter even if I were to... Reveal that I am a murderer...?	Какое это имеет значение, даже если я... Признаю, что я убийца...?
+I am trapped in this body no matter what...	Я всё равно заперт в этом теле...
+He tricked me, you see!	Понимаешь, он меня обманул!
+He convinced me that the goal of the research was to beautify and strengthen the Laphines and even set me up as the experimental subject!	Он убедил меня, что цель исследования — сделать Laphine красивее и сильнее, и даже подставил меня как подопытного!
+And as soon as the experiment failed, he ran away!	А как только эксперимент провалился, он сбежал!
+He told me the truth only right before his death.	Правду он сказал лишь перед самой смертью.
+His true goal was to prove to his authorities that ^0000cdhis skills as a researcher was for real^000000.	Его настоящей целью было доказать начальству, что ^0000cdего умения исследователя настоящие^000000.
+He said that he didn't even examine the content of the experment or the ingredients themselves.	Он сказал, что даже не проверял содержание эксперимента или сами ингредиенты.
+And he also used dirty means to obtain the hair of a Sapha!	А ещё он грязными способами достал волосы Sapha!
+The palace then discovered the means of this research, chased us down, and captured me for participating in the project.	Потом дворец узнал о способах этого исследования, выследил нас и схватил меня за участие в проекте.
+What exactly did I do wrong?	Что же я сделал не так?
+I was only a pawn in his ambitious schemes.	Я был лишь пешкой в его амбициозных замыслах.
+It looks like his goals to engage in the study were similar to your own goals to participate.	Похоже, его цель в исследовании была похожа на твою цель участия в нём.
+While you are a victim of his schemes, it is hard to justify what you have done... But	Хоть ты и жертва его замыслов, трудно оправдать то, что ты сделал... Но
+the way you are imprisoned here seems like you are paying for your actions.	то, что ты заключён здесь, похоже на расплату за твои поступки.
+Please... don't share this story with Wuhari.	Пожалуйста... не рассказывай эту историю Wuhari.
+I implore you.	Умоляю тебя.
+Alright, I will act as though I have never made it here.	Хорошо, буду вести себя так, будто никогда сюда не приходил.
+Thank you... I am indebted to you...	Спасибо... Я твой должник...
+Whoa! Hey!	Ого! Эй!
+Would you please stop appearing out of nowhere?	Можешь перестать появляться из ниоткуда?
+I'm a fragile, sensitive being!	Я хрупкое, чувствительное существо!
+What's going on! You shocked me!	Что происходит! Ты меня напугал!
+What are you trying to do to me?	Что ты пытаешься со мной сделать?
+Um, about Wuhuru...	Э-э, о Wuhuru...
+Oh, I was shocked for no reason.	О, я испугалась зря.
+About Wuhuru... Well, I don't really know the messy details...	О Wuhuru... Что ж, я не знаю всех грязных подробностей...
+I don't know how a guy who lived so peacefully all his life became like that.	Не знаю, как парень, который всю жизнь прожил так мирно, стал таким.
+Come to think of it, on the day that it happened, I heard a ^0000cdreally loud scream^000000...	Если подумать, в тот день, когда это случилось, я слышала ^0000cdочень громкий крик^000000...
+Many in the village were too scared to go out for awhile after hearing that.	Услышав его, многие в деревне какое-то время боялись выходить на улицу.
+And not too long after, many people from the palace came over and took Wuhuru away.	А вскоре пришло много людей из дворца и забрали Wuhuru.
+For me, it was the first time I got out of the house in a while so all I saw was Wuhuru being captured.	Я тогда впервые за долгое время вышла из дома, так что видела лишь, как Wuhuru схватили.
+But Wuhuru's appearance at the time... his appearance...	Но вид Wuhuru тогда... его вид...
+Anyways, ^0000cdGoatie^000000 was also there with me, so ask him too.	Как бы там ни было, ^0000cdGoatie^000000 тоже был со мной, так что спроси и его.
+He's really sharp with these kind of things so he might remember more.	Он очень сообразительный в таких вещах, так что, может, помнит больше.
+I came after talking with Masione...	Я пришёл после разговора с Masione...
+Masione sent you? What's the problem?	Тебя прислала Masione? Что случилось?
+I wanted to ask you about Wuhuru.	Я хотел спросить тебя о Wuhuru.
+Oh, you came for Wuhuru. But I don't know much either...	О, ты пришёл из-за Wuhuru. Но я тоже немного знаю...
+Ah! I just remembered seeing Wuhuru right before that happened!	А! Я только что вспомнил, что видел Wuhuru прямо перед тем, как это случилось!
+He came by with some ^0000cdstranger^000000...	Он приходил с каким-то ^0000cdнезнакомцем^000000...
+At any rate, in all my days knowing Wuhuru, it's the first time I've seen him so happy.	Как бы там ни было, за все дни, что я знаю Wuhuru, я впервые видел его таким счастливым.
+When I asked him why he was so happy, he showed me some ^0000cdpieces of paper^000000 and told me that he was going to look great soon...	Когда я спросил, почему он такой счастливый, он показал мне какие-то ^0000cdбумажки^000000 и сказал, что скоро будет отлично выглядеть...
+And the guy next to him would hint at him to keep quiet...	А парень рядом намекал ему молчать...
+Well, I was a bit concerned, but seeing him so happy, I couldn't say anything.	Что ж, я немного волновался, но, видя его таким счастливым, ничего не мог сказать.
+And it was after that when the big accident occurred.	А после этого случилась большая беда.
+What was the piece of paper?	Что это была за бумажка?
+That thing? Hmm, I don't know. I was too far to tell...	Та? Хм, не знаю. Я был слишком далеко, чтобы разглядеть...
+That's right, why don't you go see my ^0000cdhusband^000000. He was pretty close to Wuhuru so he might know more.	Точно, почему бы тебе не пойти к моему ^0000cdмужу^000000. Он был довольно близок с Wuhuru, так что, может, знает больше.
+Did you want to know about something else?	Ты хотел узнать ещё что-то?
+I want to hear about the high-level Laphine who Wuhuru was working with.	Хочу услышать о Laphine высокого уровня, с которым работал Wuhuru.
+Oh the high-level Laphine...? Yes~ I remember!	О, Laphine высокого уровня...? Да~ помню!
+The stranger who came by with Wuhuru was a high-level Laphine. Are you talking about him?	Незнакомец, который приходил с Wuhuru, был Laphine высокого уровня. Ты о нём?
+If you are talking about him, he quietly left the place after staying with Wuhuru for a bit.	Если о нём, то он, немного побыв с Wuhuru, тихонько ушёл.
+After that, Wuhuru would just spend his days in his Yai.	После этого Wuhuru целыми днями сидел в своём Yai.
+But that Laphine, ^0000cdhe did have impressive, beautiful wings that made him seem very elegant, but his gaze and something about him made him very suspicious^000000.	Но тот Laphine, ^0000cdу него правда были впечатляющие красивые крылья, которые делали его очень элегантным, но взгляд и что-то в нём было очень подозрительным^000000.
+Do you remember anything else?	Помнишь ещё что-нибудь?
+Hmm, come to think of it, ^0000cdPompe told me one day that he saw a terrible thing happening to a high-level Laphine in the land of blooming flowers^000000.	Хм, если подумать, ^0000cdPompe как-то рассказывал, что видел, как с Laphine высокого уровня случилось что-то ужасное в краю цветущих цветов^000000.
+He did say that the Laphine that he saw at the time also had ^0000cdparticularly large and beautiful wings...^000000.	Он говорил, что у Laphine, которого он тогда видел, тоже были ^0000cdособенно большие и красивые крылья...^000000.
+Go see Pompe and check with him.	Иди к Pompe и проверь у него.
+Have you ever been to the palace?	Ты когда-нибудь бывал во дворце?
+They say that it is so much more beautiful than our Yai's could ever be.	Говорят, он гораздо красивее, чем когда-либо могли бы быть наши Yai.
+I guess people who have nothing can only dream.	Наверное, те, у кого ничего нет, могут лишь мечтать.
+Do you need something from me?	Тебе что-то от меня нужно?
+I was wondering about the paper that Wuhuru was holding.	Мне интересно про бумажку, которую держал Wuhuru.
+Yeah, that's right. My wife told me that he was holding something like that, but I have no idea what that was.	Да, точно. Жена говорила, что он держал что-то такое, но я понятия не имею, что это было.
+But who would you be to look for such a thing?	Но кто ты такой, чтобы такое искать?
+Wuhari asked me a favor.	Меня попросил Wuhari.
+Oh really? Come to think of it, I forgot to tell this to Wuhari.	Правда? Если подумать, я забыл сказать это Wuhari.
+Before Wuhuru was caputured away, Wuhuru's ^0000cdletter^000000 was placed on our window.	Прежде чем Wuhuru схватили, на нашем окне лежало ^0000cdписьмо^000000 Wuhuru.
+He must have written it in preparation for his fate.	Наверное, он написал его, готовясь к своей судьбе.
+He asked me to deliver a sealed ^0000cddocument^000000 to his brother.	Он попросил передать брату запечатанный ^0000cdдокумент^000000.
+However!	Однако!
+We were so busy that we couldn't meet up with Wuhari even when we heard that he came back around here.	Мы были так заняты, что не встретились с Wuhari, даже когда услышали, что он вернулся сюда.
+Hmm, I wonder if that sealed document is the paper that my wife was talking about?	Хм, интересно, не тот ли это запечатанный документ — бумажка, о которой говорила жена?
+Whatever is it, give this to Wuhari.	Как бы там ни было, отдай это Wuhari.
+Let me see... Where did I put it...	Дай-ка гляну... Куда же я его положил...
+I told myself that I'll keep it really safe, and that's why it's like this.	Я сказал себе, что буду беречь очень надёжно, вот поэтому так и вышло.
+It's a bit wrinkled and stained, but it should be just fine to read.	Немного помятый и в пятнах, но прочитать можно.
+Please help those poor kids.	Пожалуйста, помоги этим бедным детям.
+I don't know how nice kids like them became like that...	Не знаю, как такие хорошие дети стали такими...
+I know why you are here!	Я знаю, зачем ты здесь!
+You dropped this, didn't you?	Ты же это уронил, да?
+Tsk tsk. How could a young one like you be so forgetful.	Тц-тц. Как такой молодой может быть таким забывчивым.
+Do you need something else from me?	Тебе ещё что-то от меня нужно?
+Who's the high-level Laphine?	Кто тот Laphine высокого уровня?
+A high-level laphine? Hmm? I'm not sure who that was.	Laphine высокого уровня? Хм? Не уверен, кто это был.
+I never saw him before. And that was also the last time I saw him.	Я никогда раньше его не видел. И больше тоже не видел.
+Why don't you go see my wife? She was with me.	Почему бы тебе не пойти к моей жене? Она была со мной.
