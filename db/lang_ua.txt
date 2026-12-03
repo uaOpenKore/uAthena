@@ -55871,3 +55871,603 @@ Thank you, you	Дякую, ти
 can't imagine how	не уявляєш, який
 grateful I am! I never	я вдячний! Я ніколи
 believed that I'd meet	не вірив, що зустріну
+someone as kind as you.	когось такого доброго, як ти.
+Other adventurers have	Інші шукачі пригод
+also been helping me, so	теж мені допомагають, тож
+with all of your help, my wife	завдяки вашій допомозі моїй дружині
+has been getting better.	стає краще.
+I would like to give	Я хотів би дати
+you a small present	тобі невеликий подарунок
+If you would, please take this.	Будь ласка, візьми це.
+I've been keeping these	Я зберігав такі
+kinds of metals since I was	метали, бо був певен,
+sure they'd be more useful	що комусь іншому вони знадобляться
+to someone other than me.	більше, ніж мені.
+Hopefully, you'll find this ore	Сподіваюся, ця руда тобі
+useful in one way or another.	так чи інакше знадобиться.
+If I were still	Якби я досі
+working, I'd try my	працював, то щосили
+best to pay you back.	намагався б тобі віддячити.
+But my current situation	Але моє нинішнє становище
+doesn't really allow it...	цього не дуже дозволяє...
+Still, I'd be happy	І все ж я радо
+to trade you 1 Oridecon	обміняю тобі 1 Oridecon,
+if you can bring me some	якщо принесеш мені кілька
+items. How does that sound?	речей. Як тобі?
+Would you bring me	Чи не принесеш мені
+10 Zargon?	10 Zargon?
+Sure~!	Звісно~!
+Now I need to go	Тепер мені треба піти
+take care of my wife.	подбати про дружину.
+Come back when you	Повертайся, коли
+gather everything I've	збереш усе, про що я
+asked you to bring.	просив.
+Well, I understand	Що ж, я розумію,
+that adventurers don't	що шукачі пригод не
+stay in one place for	затримуються на одному місці
+very long. Once again,	надовго. Ще раз
+thank you for your help.	дякую за допомогу.
+But please take	Але, будь ласка, візьми
+this small gift	цей невеликий подарунок
+as a token of	на знак
+my gratitude.	моєї вдячності.
+I'm sorry that I've	Вибач, що я
+asked so much of you.	стільки в тебе просив.
+But please understand	Але, будь ласка, зрозумій,
+that I'm desperate...	що я у відчаї...
+You're heartless!	Ти безсердечний!
+^666666*Sob...*^000000	^666666*Схлип...*^000000
+poor and need help?!	бідний і потребує допомоги?!
+[Uwe]	[Уве]
+Oh hello hello~	О, привіт-привіт~
+time since we've talked,	давно ми не балакали,
+you cutie adventurer~	мій миленький шукачу пригод~
+So... You're a chef.	Отже... Ти кухар.
+Yes, I tried my best.	Так, я старався як міг.
+You're a chef.	Ти кухар.
+That's right, it's	Саме так, це
+what I do for business.	моя справа.
+Now, as for what I do for	А що я роблю для
+^EEA9B8pleasure^000000, well, please don't	^EEA9B8задоволення^000000, ну, не
+hesitate to ask, sugar honey~ 	соромся спитати, цукерочко~
+Only continuous effort will lead you to success. I guess that means you've learned your lesson, sugar honey~	Лише постійні зусилля приведуть до успіху. Мабуть, ти засвоїв урок, цукерочко~
+Oh, I was going to give	О, я хотів дати
+you a little something,	тобі дещо,
+but you've carrying too	але ти несеш забагато
+many things. Why don't	речей. Чому б тобі не
+you put some of it away	прибрати частину
+in your Kafra Storage?	у сховище Kafra?
+I had these lying	У мене тут валялися
+around, so why don't	ось ці, тож чому б
+you take them, sugar	тобі їх не взяти, цукерочко?
+honey? They're not very	Вони не надто
+pricey, but they're useful	дорогі, але корисні
+in doing some smithing.	у ковальстві.
+Alright then~	Що ж~
+Hope you enjoy	Сподіваюся, тобі сподобаються
+your Mini Furances	твої Mini Furnace
+...Ho ho~	...Хо-хо~
+...*Tee Hee~*	...*Хі-хі~*
+...Behbie~	...Бувай~
+So, sugar honey,	Отже, цукерочко,
+how is it going with	як там та
+the little favor I asked	маленька послуга, про яку я
+you about last time?	просив минулого разу?
+the 6 Large Jellopy?	6 Large Jellopy?
+Can I do it later?	Можна пізніше?
+Thank you ^EEA9B8so^000000 much!	Щиро ^EEA9B8щиро^000000 дякую!
+Here's the Coal I promised~	Ось Coal, яке я обіцяв~
+Oh, and take these Mini Furnaces. They were just lying around, so you know, I thought, well, why don't you take them? *Tee hee hee~*	О, і візьми ці Mini Furnace. Вони просто валялися, тож, ну, я подумав, чом би тобі їх не взяти? *Хі-хі-хі~*
+Personally, I think the	Особисто мені здається, що
+best part of smithing	найкраще в ковальстві —
+is standing over the flaming	стояти над палючим
+heat and getting all ^EEA9B8hot and	жаром і стати ^EEA9B8гарячим і
+sweaty^000000. Ooh, how exciting~!	спітнілим^000000. О-о, як збудливо~!
+Ooh, you're missing	О-о, тобі бракує
+some. I guess you can	кількох. Мабуть, ти все одно
+still give them to me, but	можеш мені їх віддати, але
+you'd get less of a reward	нагорода буде меншою
+...you ^EEA9B8naughty boy^000000.	...^EEA9B8неслухняний хлопчику^000000.
+...you ^EEA9B8naughty girl^000000.	...^EEA9B8неслухняна дівчинко^000000.
+Give him all.	Віддати йому все.
+Just kidding~	Жартую~
+Don't be so nervous, I don't really need those anymore. But since I know you're hard working, I'll throw in a little something extra...	Не хвилюйся так, вони мені вже не дуже потрібні. Але оскільки я знаю, що ти працьовитий, додам дещо зверху...
+I usually give you cutie MasterSmiths 10 Mini Furnaces, but you can have ^EEA9B811^000000. There's the little something extra I was talking about.	Зазвичай я даю вам, миленьким MasterSmith, 10 Mini Furnace, а тобі — ^EEA9B811^000000. Ось те маленьке зверху, про яке я казав.
+I usually give you cutie Blacksmiths 10 Mini Furnaces, but you can have ^EEA9B811^000000. There's the little something extra I was talking about.	Зазвичай я даю вам, миленьким Blacksmith, 10 Mini Furnace, а тобі — ^EEA9B811^000000. Ось те маленьке зверху, про яке я казав.
+I know it's not very extravagant, but these will come in handy next time you're smithing. So make the best use of them, 'kay?	Знаю, це не надто розкішно, але згодяться наступного разу, коли куватимеш. Тож використай їх якнайкраще, гаразд?
+Well... Then... Anyway,	Що ж... Тоді... Хай там як,
+Congratulation to became	Вітаю зі здобуттям
+a Master Smith!!	Master Smith!!
+a Black Smith!!	Black Smith!!
+This is my present for it.	Ось мій подарунок із цієї нагоди.
+^666666You didn't bring	^666666Ти не приніс
+any Large Jellopy...?^000000.	Large Jellopy...?^000000.
+It's fine! It's not like I feel ^EEA9B8betrayed^000000 or anything, but I don't need them anymore! Since we're both in the business of smithing, I just hope that you remember to follow through on your favors, 'kay? Buhbye~	Нічого! Не те щоб я почувався ^EEA9B8зрадженим^000000 чи щось таке, просто вони мені вже не потрібні! Оскільки ми обоє займаємося ковальством, сподіваюся, ти пам'ятатимеш виконувати свої обіцянки, гаразд? Бувай~
+Quit...?	Кинути...?
+Oh well, at least you're honest. But let me give you a little something, since we're both fellow smiths.	Ну що ж, принаймні ти чесний. Але дай я тобі дещо подарую, бо ми обоє ковалі.
+That doesn't change	Це не змінює
+the fact that you've	того, що ти
+been very, very bad.	був дуже-дуже поганим.
+...You ^EEA9B8naughty boy^000000.	...^EEA9B8Неслухняний хлопчику^000000.
+...You ^EEA9B8naughty girl^000000.	...^EEA9B8Неслухняна дівчинко^000000.
+Oooh, you came back later than I thought, so I don't need really need them anymore. Then again, just holding onto them doesn't sound right either...	О-о, ти повернувся пізніше, ніж я думав, тож вони мені вже не дуже потрібні. Хоча й просто тримати їх у себе якось неправильно...
+Here you go~	Ось~
+Give them all.	Віддати все.
+Anyway~!	Хай там як~!
+When you do get all	Коли збереш усі
+that Large Jellopy,	ті Large Jellopy,
+just come back to me.	просто повертайся до мене.
+This Portable Furnace is not expensive	Ця Portable Furnace недорога,
+but very important item for smiths, right?	але дуже важлива річ для ковалів, правда?
+Use it!	Користуйся!
+And visit me someday again. Huhuhu..	І колись знову навідайся до мене. Ху-ху-ху..
+This is my present for it. Huhuhu.	Ось мій подарунок із цієї нагоди. Ху-ху-ху.
+Cooking is such a joy~!	Готувати — така радість~!
+The scents, the flavors, the sensation of sheer ^EEA9B8satiation^000000...	Аромати, смаки, відчуття повного ^EEA9B8насичення^000000...
+Um, isn't this a forge?	Е-е, хіба це не кузня?
+Is this a forge?	Це кузня?
+Oh, sugar honey,	О, цукерочко,
+you haven't been here	ти тут ще не бував,
+before, haven't you?	правда?
+My name is Uwe Kleine	Мене звуть Уве Кляйне,
+and this is my forge~! I am	і це моя кузня~! Я
+the most elegant Blacksmith	найелегантніший Коваль
+and the best chef here in the	і найкращий кухар у
+Schwaltzvalt Republic~	Республіці Schwartzvald~
+Cooking is probably one	Готування — мабуть, одна
+of the greatest pleasures	з найбільших насолод,
+a craftsman can enjoy. Ooh,	доступних майстрові. О-о,
+what do you think is the most	як гадаєш, що найважливіше
+important factor in cooking,	в готуванні,
+you ^EEA9B8naughty little man^000000?	^EEA9B8неслухняний чоловічку^000000?
+you ^EEA9B8naughty, naughty girl^000000?	^EEA9B8неслухняна-неслухняна дівчинко^000000?
+Heart.	Серце.
+Ingredients.	Інгредієнти.
+Skills.	Майстерність.
+Tools.	Інструменти.
+......Heart?	......Серце?
+Na-na-na-na-noooo~	Ні-ні-ні-ні-ні-і-і~
+If a heart was all you	Якби для готування чи кування
+needed to cook or forge,	вистачало самого серця,
+then anyone can make and	то будь-хто міг би зробити й
+upgrade a Claymore, right?	заточити Claymore, так?
+What you really need	Насправді для
+when cooking and forging	готування й кування потрібне
+is ^EEA9B8desire^000000. The burning desire	^EEA9B8жадання^000000. Палке бажання
+and passion to make something	й пристрасть створити щось
+great! If that was what you meant, then you are absolutely right!	велике! Якщо ти це мав на увазі, то маєш абсолютну рацію!
+But any other meaning	Але будь-яке інше значення
+to that answer would have	цієї відповіді було б
+been absolutely wrooooong.	абсолютно непра-а-авильним.
+Oooh, I just received	О-о, я щойно отримав
+some Emvertarcons today,	кілька Emveretarcon,
+so please have one, 'kay?	тож візьми одну, гаразд?
+Welcome to Einbroch, cutie~	Ласкаво просимо до Einbroch, миленький~
+......Ingredients?	......Інгредієнти?
+People always blame their	Люди завжди звинувачують
+ingredients when something	інгредієнти, коли щось
+goes wrong! It's those people	йде не так! Саме такі люди
+who just embarrass themselves~ 	лише ганьблять себе~
+Now, if you have the pride to only use the very best ingredients you can find, then that's fine. But the quality of whatever you make can't depend on the ingredients alone.	Що ж, якщо маєш гордість використовувати лише найкращі інгредієнти, які можеш знайти, — це добре. Але якість того, що ти робиш, не може залежати лише від інгредієнтів.
+Speaking of ingredients,	До речі про інгредієнти,
+someone just gave me some	мені щойно дали трохи
+Steel. Why don't you have 2 of	Steel. Чому б тобі не взяти 2
+them as my little way of saying, ''Welcome to Einbroch, cutie~!''	на знак мого «Ласкаво просимо до Einbroch, миленький~!»
+......Skills?	......Майстерність?
+Well, skill alone isn't	Що ж, однієї майстерності
+enough to make something	не досить, щоб зробити
+great. You also need to put in	щось велике. Треба ще докласти
+the effort. You can't complain	зусиль. Не можна скаржитися
+about not having enough skill	на брак майстерності,
+when you slack off, right?	коли лінуєшся, так?
+You always need to invest	Завжди треба вкладати
+time and effort to make your	час і зусилля, щоб твої
+crafts stand out. Now, if you	вироби вирізнялися. Якщо
+meet someone whose skill	зустрінеш когось, чия майстерність
+makes yours seem pathetic, driving you to improve yourself...	робить твою жалюгідною й спонукає тебе вдосконалюватися...
+Then by all means,	То неодмінно
+feel free to follow	йди за цим
+your drive and improve	поривом і вдосконалюй
+your skills! Just don't	майстерність! Тільки не
+fall back on your lack	виправдовуйся браком
+of skills as any excuse.	майстерності.
+......Tools?	......Інструменти?
+Well, not just anyone can	Що ж, не кожен може
+bake delicious cakes, even	спекти смачний торт, навіть
+if they had the best oven in	якби мав найкращу піч у
+And a child with all the tools	А дитина з усіма інструментами
+couldn't put a sword together.	не зібрала б меча.
+Tools are helpful, but	Інструменти допомагають, але
+master craftsmen never blame	справжні майстри ніколи не звинувачують
+their tools for their mistakes.	інструменти у своїх помилках.
+Oh, and speaking of	О, і до речі про
+tools, I just received	інструменти, я щойно отримав
+some new hammers today.	кілька нових молотів.
+Why don't you have one as	Чому б тобі не взяти один
+my way of saying ''Welcome	на знак мого «Ласкаво просимо
+to Einbroch, sugar honey~''	до Einbroch, цукерочко~»
+come and see me	заходь до мене
+anytime, alright?	будь-коли, гаразд?
+So don't be shy	Тож не соромся
+Why don't you stay and chat?	Чому б тобі не залишитися поговорити?
+Oh, you adventurers are always	О, ви, шукачі пригод, завжди
+so busy with your things to do	такі зайняті своїми справами
+and people to see. Ah well~	й людьми, яких треба побачити. Ну що ж~
+Oh! Hello again,	О! Знову привіт,
+you cutie adventurer.	мій миленький шукачу пригод.
+So tell me, what brings	Тож скажи, що тебе
+Ask about Cooking.	Спитати про Готування.
+Ask about Einbroch.	Спитати про Einbroch.
+Ooh, cooking!	О-о, готування!
+So what did you	То що ти
+want to ask me...?	хотів у мене спитати...?
+Ingredients	Інгредієнти
+Skills	Майстерність
+Tools	Інструменти
+Now for beginners,	Для початківців
+learning to select	навчитися обирати
+and use ingredients	й використовувати інгредієнти —
+is one of the most	одна з
+important fundamentals.	найважливіших основ.
+Cooking is like forging	Готування схоже на кування,
+since specific ingredients	бо для особливих речей чи страв
+are needed to make specialty	потрібні певні
+items or dishes. You can't just	інгредієнти. Не можна просто
+skip them if you really need	їх пропустити, якщо вони справді
+them, right? Right!	потрібні, так? Так!
+Once you make up your	Щойно вирішиш
+mind to do something,	щось зробити,
+focus on finishing it, 'kay?	зосередься на тому, щоб завершити, гаразд?
+Never cut corners and always	Ніколи не халтур і завжди
+dedicate yourself to make the	віддавайся тому, щоб зробити
+very best finished product~	найкращий готовий виріб~
+a fun talk. Come	весела розмова. Приходь
+back and visit, 'kay?	ще в гості, гаразд?
+I'll miss you until	Я сумуватиму за тобою до
+the next time~	наступного разу~
+When you're beginning to learn	Коли починаєш учитися
+skills, you can't let yourself be discouraged! Practice makes	майстерності, не можна падати духом! Повторення — мати
+perfect, you know? But never	навчання, знаєш? Але ніколи не
+use your lack of skills as an	виправдовуйся браком майстерності,
+excuse if you happen to fail...	якщо раптом зазнаєш невдачі...
+Effort is also an essential	Зусилля теж необхідні
+in forging and cooking! Now,	в куванні й готуванні! А
+on the other hand, if you put	з іншого боку, якщо докладеш
+in all the effort but didn't learn any of the skills, you'll still get nowhere fast, right? Right!	усіх зусиль, але не навчишся жодної майстерності, то швидко нікуди не дійдеш, так? Так!
+The key is to always	Головне — завжди
+give 100% effort and work	викладатися на 100% і працювати
+on improving your skills.	над майстерністю.
+Before you know it, you'll	Не встигнеш озирнутися, як
+be a respected master!	станеш шанованим майстром!
+Hohohohoho.	Хо-хо-хо-хо-хо.
+Umhohohoho.*	Ум-хо-хо-хо-хо.*
+Umho.	Ум-хо.
+Cooking is a little	Готувати трохи
+easier if you have	легше, якщо маєш
+nicer tools to use,	кращі інструменти,
+but that's it. Tools by	але й усе. Самі
+themselves can't make	інструменти не можуть зробити
+just anybody a master.	будь-кого майстром.
+In the end, the best	Зрештою, найкращі
+tools are the ones you're	інструменти — ті, якими тобі
+most comfortable with using.	найзручніше користуватися.
+In fact, I still use the old knife I used back when I was just	Власне, я досі користуюся старим ножем, яким користувався ще
+a little novice chef~	маленьким кухарем-початківцем~
+Oh, while we're on	О, раз уже ми заговорили
+the subject of tools,	про інструменти,
+I just received some	я щойно отримав кілька
+new hammers today.	нових молотів.
+Would you like a couple?	Хочеш парочку?
+Mmmm...?	М-м-м...?
+You're holding too many	У тебе забагато
+things. I can't give you any	речей. Я не можу дати тобі
+hammers if you don't have	молоти, якщо в тебе немає
+room. Hurry, put your extra	місця. Швидше поклади зайві
+stuff in your Kafra Storage~	речі у сховище Kafra~
+Well, I hope	Що ж, сподіваюся,
+you like them~	вони тобі сподобаються~
+Well, feel	Що ж,
+free to visit	заходь до
+me whenever	мене, коли
+you want, 'kay?	захочеш, гаразд?
+Ah, heart. Just like forging,	А, серце. Як і в куванні,
+you need passion and desire	потрібні пристрасть і жадання,
+to create something special.	щоб створити щось особливе.
+Every smith and cook knows that	Кожен коваль і кухар знає, що
+you can do anything if you have	можна зробити все, якщо маєш
+the will and the commitment.	волю й відданість справі.
+I really have to	Мені справді треба
+say about that. But	це сказати. Але
+come back and chat	приходь поговорити
+whenever you please.	коли завгодно.
+'I couldn't do it cuz	«Я не зміг, бо
+I'm not skillful with it.'	я в цьому не вправний.»
+It's the most foolish words in the world.	Це найдурніші слова на світі.
+There's only way for cooking.	У готуванні є лише один шлях.
+Practice, practice and try!.	Практика, практика й спроби!.
+I know it's the easiest	Знаю, це найлегша
+lame excuse for a person	жалюгідна відмовка для того,
+who never try hard anything.	хто ніколи ні в чому не старається.
+It's very same for a smith job.	Із ковальством так само.
+If you don't try to	Якщо не намагатимешся
+upgrade your skill,	вдосконалити майстерність,
+your works will be poor	твої роботи будуть кепськими
+forever..	завжди..
+But there's different way	Але є й інший спосіб
+to blaim on your skill.	дорікати своїй майстерності.
+When you face the higher wall,	Коли стикаєшся з вищою стіною,
+you can feel that you're not enough yet.	то відчуваєш, що тобі ще бракує.
+Then you can reproch yourself and your skills.	Тоді можна дорікнути собі й своїй майстерності.
+It's natural.	Це природно.
+After that ordeal, if you try harder	Якщо після цього випробування ти старатимешся більше
+and make your goal higher,	й ставитимеш вищу мету,
+every people around you will	усі люди навколо
+look up to you.	дивитимуться на тебе з повагою.
+Einbroch was originally	Einbroch спершу
+built to support Einbech's	збудували, щоб підтримувати
+mining efforts. Because it's	видобуток в Einbech. Оскільки
+small and crowded with people,	там тісно й повно людей,
+there's no room to build the ore refining factories over there.	там немає місця для фабрик із переробки руди.
+Since Einbroch used to be	Оскільки на місці Einbroch колись був
+an empty lot, it was perfect	пустир, він ідеально підходив
+for building factories. That's	для фабрик. Так
+what my grandfather told me a	мені давно розповідав
+long time ago. Anyway, Einbroch quickly grew into a major city.	дідусь. Хай там як, Einbroch швидко виріс у велике місто.
+Now people think that this	Тепер люди думають, що це
+city was never planned to be	місто ніколи не задумували
+just an extension of Einbech.	просто як продовження Einbech.
+See that rampart over there?	Бачиш он той вал?
+It doesn't connect to Einbech at all! No protection for them...	Він зовсім не з'єднаний з Einbech! Жодного захисту для них...
+It's like the government	Наче уряд
+lost all interest in Einbech.	утратив будь-який інтерес до Einbech.
+Even the miners there have	Навіть тамтешні шахтарі
+been moving here to work in 	переїжджають сюди працювати на
+the factories. But more people hasn't made this city more lively.	фабриках. Але від більшої кількості людей місто жвавішим не стало.
+Einbroch may look modern	Einbroch зараз може здаватися сучасним
+and exciting now, but soon	і захопливим, але скоро
+you'll see that there's no sign	ти побачиш, що тут немає ані
+of warmth or life. So... Just don't live here in your old age.	тепла, ані життя. Тож... Просто не живи тут на старість.
+Then why are you here?	То чому ти тут?
+But I like the city life~	Але я люблю міське життя~
+Well, sugar honey,	Що ж, цукерочко,
+I've been waiting for	я чекаю на
+someone. But... It looks	одну людину. Але... Схоже,
+like that person won't be	та людина однаково
+coming back anyway.	не повернеться.
+Oooh, but let's not talk	О-о, але не будемо про
+about that. Next time you	це. Наступного разу, коли
+drop by, we'll talk about	зайдеш, поговоримо про
+something more fun, 'kay?	щось веселіше, гаразд?
+Big cities can be nice,	Великі міста бувають гарні,
+but you never get to enjoy	але там ніколи не відчуєш,
+the sensation of stepping	як це — ступати
+barefoot through the grass,	босоніж по траві,
+or the magnificent sight of	чи чудового видовища
+the shining stars at night.	сяйливих зірок уночі.
+And the people who live	А люди, що живуть
+in the cities can be so	у містах, бувають такі
+uptight! I've known more	напружені! Я знаю
+than a few who look down	чимало тих, хто дивиться зверхньо
+on people from smaller towns.	на людей із менших містечок.
+It's sad to see some	Сумно бачити, що деякі
+people will always be	люди завжди будуть
+that ignorant. I... I just	такими невігласами. Я... Я просто
+can't believe those people	не можу повірити, що ці люди
+can be sooo close minded!	бувають та-а-ак обмежені!
+I'm sorry, I guess	Вибач, здається,
+I went a little overboard.	я трохи захопився.
+^666666*Titter*^000000 Next time you drop	^666666*Хихикає*^000000 Наступного разу, коли зайдеш,
+by, we'll talk about something	поговоримо про щось
+more fun, 'kay? Buhbye~	веселіше, гаразд? Бувай~
+Oh, welcome back.	О, з поверненням.
+So how's the weapon	То як просувається
+forging coming along?	кування зброї?
+Talk about Cooking	Поговорити про Готування
+Talk about Einbroch	Поговорити про Einbroch
+Talk about Cooking Utensils	Поговорити про Кухонне начиння
+I've been waiting for someone. But... It looks like that person won't be coming back anyway.	Я чекаю на одну людину. Але... Схоже, та людина однаково не повернеться.
+Oooh, but let's not talk about that. Next time you drop by, we'll talk about something more fun, 'kay? Buhbye~	О-о, але не будемо про це. Наступного разу, коли зайдеш, поговоримо про щось веселіше, гаразд? Бувай~
+Well, big cities are nice, but you never get to enjoy the sensation of stepping barefoot through the grass, or the clear sight of the stars at night.	Що ж, великі міста гарні, але там ніколи не відчуєш, як це — ступати босоніж по траві, чи ясного видовища зірок уночі.
+And the people who live in cities can be so uptight! I've known more than a few who look down on people who live in smaller towns.	А люди, що живуть у містах, бувають такі напружені! Я знаю чимало тих, хто дивиться зверхньо на людей із менших містечок.
+It's sad to see some people will always be that ignorant. I... I just can't believe people can be sooo close minded!	Сумно бачити, що деякі люди завжди будуть такими невігласами. Я... Я просто не можу повірити, що люди бувають та-а-ак обмежені!
+I'm sorry, I guess I went a little overboard. ^666666*Titter*^000000 Next time you drop by, we'll talk about something more fun, 'kay? Buhbye~	Вибач, здається, я трохи захопився. ^666666*Хихикає*^000000 Наступного разу, коли зайдеш, поговоримо про щось веселіше, гаразд? Бувай~
+Cooking utensils?	Кухонне начиння?
+Well, they're usually	Що ж, зазвичай його
+made out of ^0000FFJubilee^000000,	роблять із ^0000FFJubilee^000000,
+a crystallization dropped	кристалізації, що випадає
+from mineral monsters.	з мінеральних монстрів.
+Jubilee is too soft	Jubilee надто м'який,
+to make weapons, but	щоб робити зброю, але
+it conducts heat very well	дуже добре проводить тепло,
+so it's perfect for making	тож ідеально підходить для
+cooking utensils! *Tee hee~*	кухонного начиння! *Хі-хі~*
+I need to make some new cooking utensils soon. Would you do me a favor and let me have some of your materials? Pretty pleeeeeease~	Мені скоро треба зробити нове кухонне начиння. Чи не поділишся зі мною матеріалами? Ну будь ла-а-аска~
+If you don't mind,	Якщо не проти,
+would you please give me	дай мені, будь ласка,
+30 ^0000FFJubilee^000000 and 4 ^0000FFLarge Jellopy^000000.	30 ^0000FFJubilee^000000 і 4 ^0000FFLarge Jellopy^000000.
+Then, I'll trade you 1 Coal for all of those. How does it sound?	А я обміняю тобі на все це 1 Coal. Як тобі?
+^EEA9B8soooo^000000 much!	^EEA9B8та-а-ак^000000 дякую!
+enough of them?	їх досить?
+Oh well, don't	Ну що ж, не
+worry. You can take	хвилюйся. Можеш не поспішати
+your time and bring	й принести
+that stuff whenever	це, коли
+ you can, 'kay?	 зможеш, гаразд?
+You might not have all	Може, зараз у тебе й немає
+that Jubilee and Large Jellopy	всього того Jubilee й Large Jellopy,
+I'm asking for at the moment,	що я прошу.
+anyway. But if you do get them, would visit me again, cutie?	Але якщо дістанеш, навідаєшся до мене ще, миленький?
+Oooh...!	О-о-о...!
+You finally became	Ти нарешті став
+a cutie MasterSmith!	миленьким MasterSmith!
+Mmmm...	М-м-м...
+I know!	Знаю!
+Let's celebrate!	Відсвяткуймо!
+Here sugar honey,	Ось, цукерочко,
+have some of these	скуштуй трохи
+cookies I just baked~	печива, яке я щойно спік~
+Okay, enjoy!	Гаразд, смакуй!
+a good time smithing!	гарно тобі кувати!
+I'm sorry, I was	Вибач, я
+just thinking about	саме про щось думав,
+something but now I just	а тепер просто
+lost my train of thought.	збився з думки.
+What was I going	Що ж я хотів
+to say? Hmm, I can't	сказати? Гм, не
+quite remember. Oh well,	можу пригадати. Ну що ж,
+I'll see you later, cutie~	до зустрічі, миленький~
+I never forget a face,	Я ніколи не забуваю облич,
+but somehow I feel like	але чомусь мені здається,
+we've met somewhere before...	що ми вже десь зустрічалися...
+I have it!	Згадав!
+Yes, now I remember you.	Так, тепер я тебе пам'ятаю.
+Decided to transcend, eh?	Вирішив переродитися, еге ж?
+What brings to	Що привело тебе до
+me, you ^EEA9B8naughty boy^000000?	мене, ^EEA9B8неслухняний хлопчику^000000?
+me, you ^EEA9B8naughty girl^000000?	мене, ^EEA9B8неслухняна дівчинко^000000?
+Ah, hello again,	А, знову привіт,
+cutie adventurer.	миленький шукачу пригод.
+I won't. Thanks for the advice.	Не буду. Дякую за пораду.
+Well, I have some	Що ж, у мене є
+precious memories of	дорогі спогади про
+this place. Once, there was	це місце. Колись тут жив
+a man who lived here who	чоловік, що був
+was just like a father to me.	для мене як батько.
+Oh, but I'm sure that	О, але певен, що
+you don't want to hear	ти не хочеш слухати
+Buhbye for now, cutie~	Поки що бувай, миленький~
+Oh, that is such	О, це таке
+a good decision,	мудре рішення,
+sugar honey! Oh, you	цукерочко! О, ви,
+cutie adventurers are	миленькі шукачі пригод,
+so precious, so lovable.	такі дорогі, такі милі.
+^333333*Tee hee hee~*^000000	^333333*Хі-хі-хі~*^000000
+Talk about Einbroch.	Поговорити про Einbroch.
+Ask him to forge a Weapon.	Попросити його викувати Зброю.
+Talk about Cooking.	Поговорити про Готування.
+I actually just	Насправді я
+do smithing work	займаюся ковальством лише
+to create my own	щоб робити власне
+cooking tools.	кухонне начиння.
+Oh, I understand	О, я розумію,
+that somebody needs	що комусь треба
+to fight the monsters,	битися з монстрами,
+but I'm the wrong person	але я не той, кого
+to ask for forging weapons.	варто просити кувати зброю.
+I... am a strict pacifist~	Я... переконаний пацифіст~
+Just go look	Просто пошукай
+around for a little	трохи навколо,
+bit, I'm sure you'll	певен, ти
+find a Blacksmith	знайдеш Коваля,
+who's willing to forge	що охоче викує
+you a good weapon~	тобі гарну зброю~
+sugar honey.	цукерочко.
+Take care~	Бережи себе~
+Hohohohoho~	Хо-хо-хо-хо-хо~
+Give him the Materials.	Віддати йому Матеріали.
+You brought	Ти взагалі нічого
+none at all...?	не приніс...?
+Large Jellopy...!	Large Jellopy...!
+Next time, be sure	Наступного разу неодмінно
+to bring 6 Large Jellopy,	принеси 6 Large Jellopy,
+okay? Don't forget, cutie~	гаразд? Не забудь, миленький~
+Now, I can't teach you everything about cooking, but I will give you some good advice for beginners.	Я не можу навчити тебе всього про готування, але дам кілька добрих порад для початківців.
+I hope you pay attention, sugar	Сподіваюся, ти уважно слухатимеш, цукерочко.
+honey. Now what would you like	Ну, про що хочеш
+to hear more about? Hmm...?	почути більше? Гм...?
+Materials	Матеріали
+Hello, cutie~	Привіт, миленький~
+Master, I want to learn cooking.	Майстре, я хочу навчитися готувати.
+Mm...?	М-м...?
+Did you just	Ти щойно
+say that you	сказав, що
+want to learn	хочеш навчитися
+the art of cooking?	мистецтва готування?
+I'm sorry, but I can't	Вибач, але я не можу
+really give culinary	давати уроки
+lessons. But I will	кулінарії. Але я
+give good advice for	дам добру пораду
+hopeful beginners.	початківцям, що мають надію.
+For your tuition	За навчання
+I'll need-- Gosh,	мені знадобиться-- Боже,
+there's just so many	там стільки
+things. Get some paper,	всього. Візьми папір
+and a pen for this list...	і ручку для цього списку...
+Just kidding!	Жартую!
+^333333*Titter~*^000000 I don't need	^333333*Хихикає~*^000000 Мені небагато
+much to make some	треба, щоб зробити
+cooking utensils. Bring	кухонне начиння. Принеси
+6 ^0000FFLarge Jellopy^000000. That's it!	6 ^0000FFLarge Jellopy^000000. І все!
+In return, I will give you	Навзамін я дам тобі
+1 Coal and some useful	1 Coal і кілька корисних
+cooking advice for novices.	кулінарних порад для новачків.
+I give this advice for free to	Хоча колегам-ковалям я
+my smithing colleages, though...	даю ці поради безкоштовно...
+Why ^EEA9B8don't^000000 you	Чому б тобі ^EEA9B8не^000000
+become a Blacksmith?	стати Ковалем?
+I'm much more confident	У цій галузі я набагато
+in that field. ^333333*Tee hee~*^000000	впевненіший. ^333333*Хі-хі~*^000000
+Well, I'll be	Що ж, я
+waiting right	чекатиму просто
+here until you	тут, поки ти
+cutie adventurer!	миленький шукачу пригод!
+Hohoho!	Хо-хо-хо!
+So, how can	То чим я
+I help you, you	можу допомогти тобі,
+adooooooooorable	чарі-і-і-івний
+hunk of a man?	красеню?
+womanly woman?	жіночна жінко?
+sugar honey~	цукерочко~
+Ho ho ho!	Хо-хо-хо!
+Cooking begins with	Готування починається з
+fire and ends with fire.	вогню й закінчується вогнем.
+There's a certain art to	Є певне мистецтво
+creating fine, delicious	створювати вишукані, смачні
+foods to delight the palate~	страви, що тішать смак~
+[Liotzburg]	[Ліоцбург]
+Factory Repair	Бюджет на ремонт
+budget? No way!	Фабрики? Аж ніяк!
+Why waste money?	Навіщо марнувати гроші?
+We haven't had any	У нас досі не було
+problems so far! Look,	жодних проблем! Дивись,
+everything's fine! Why	усе гаразд! Навіщо
+are you exaggerating	так перебільшувати
+such small details?	такі дрібниці?
+The field overseer,	Наглядач цеху,
+Zelmeto, just came by to	Зельмето, щойно заходив
+ask for a budget increase.	просити збільшити бюджет.
+Well, I think he's lying!	Що ж, думаю, він бреше!
+Everything's perfect!	Усе ідеально!
+I'm the plant	Я директор
+superintendant of this	цієї
+factory. Most of my employees	фабрики. Більшість моїх працівників
+are diligent workers. I can't say that of everyone, but overall we're doing an excellent job. Ha ha ha~!	— старанні трудівники. Не можу сказати так про всіх, але загалом ми працюємо чудово. Ха-ха-ха~!
+So long as this factory	Поки ця фабрика
+is well maintained, we won't	у доброму стані, нам не
+have to worry about this city's	доведеться хвилюватися за безпеку
+safety. The field overseer,	міста. Наглядач цеху,
+Zelmeto, is also very reliable.	Зельмето, теж дуже надійний.
+I can trust Zelmeto	Я можу довірити Зельмето
+to look after things,	стежити за всім,
+so there's no need for	тож мені немає потреби
+me to go inside the factory.	заходити на фабрику.
+Delegating work is great!	Делегувати роботу — чудово!
+Our factory will	Наша фабрика
+continue to develop	й далі розвиватиметься,
+and everyone will be	і всі пишатимуться
+proud of the progress	нашими успіхами.
+we're making. Yes, I can	Так, я можу
+assure you of that!	тебе в цьому запевнити!
+What's going on?!	Що відбувається?!
+Who's responsible?!	Хто відповідальний?!
+God, I can't believe	Боже, не можу повірити,
+this is happening!	що це відбувається!
+^333333*Cough Cough!*^000000	^333333*Кхе-кхе!*^000000
+I need to get out of here!	Мені треба звідси вибиратися!
+You! D-do something and	Ти! З-зроби щось і
+fix this! I gotta hide and find	виправ це! Мені треба сховатися й знайти
+someplace safe!	безпечне місце!
+[Zelmeto]	[Зельмето]
+We've got a big problem	У нас тут велика
+here! I appreciate that you've	проблема! Дякую, що ти
+been gathering the materials,	збирав матеріали,
