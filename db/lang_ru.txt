@@ -93657,3 +93657,303 @@ If the gate's locked, then	Если ворота заперты, то
 I've just got to find that	мне просто нужно найти тот
 secret entrance. Some kids	тайный вход. Говорят, им
 supposedly use it to enter	пользуются дети, чтобы попасть
+and play pranks in the temple,	и проказничать в храме,
+but I don't know who they are...	но я не знаю, кто они...
+Panno would know	Панно знала бы,
+what to do... I think.	что делать... Наверное.
+Ooh, Panno, help me!	О-о, Панно, помоги!
+The gate just opened and	Ворота только что открылись, и
+I was able to get inside	мне удалось попасть
+the temple! ^333333*Whew*^000000 I was	в храм! ^333333*Фух*^000000 Я уже
+getting really worried	не на шутку
+about it for awhile.	волновалась из-за этого.
+This is the first time that the	Это впервые ворота
+gate locked up since Panno	заклинило с тех пор, как Панно
+was assigned to her post in	назначили на её пост в
+the temple. I thought maybe	храме. Я подумала, может,
+something happened and	что-то случилось и
+she got in trouble, you know?	у неё проблемы, знаешь?
+I'm outside. What if	Я снаружи. А если
+the gate locks up again?	ворота снова заклинит?
+Oooh, what should I do?!	О-о, что же мне делать?!
+We reached our target!	Мы достигли цели!
+Isn't that great? We're no	Разве не здорово? Мы больше
+longer asking for donations,	не собираем пожертвования,
+but you can still redeem your	но ты ещё можешь обменять свои
+Lottery Tickets inside, okay?	Lottery Ticket внутри, хорошо?
+Mmm... I know what	М-м... Я знаю, что
+I can do! I can ask for	могу сделать! Могу попросить
+Firecrackers! Yes, that'll	Firecracker! Да, это будет
+be fun for the festival.	весело на празднике.
+Hey, do you know where	Эй, ты знаешь, где
+those things are sold?	продают эти штуки?
+I, uh, can't give you	Я, э-э, не могу дать тебе
+much... But if you would	много... Но если ты
+bring me some Firecrackers,	принесёшь мне Firecracker,
+then I'll pray for your good	я помолюсь за твою
+fortune. Sorry, but that's	удачу. Извини, но это
+all I can really offer.	всё, что я могу предложить.
+Hey, bring me	Эй, принеси мне
+a lot of Firecrackers,	много Firecracker,
+like, ^FF000020 of them^000000! Thank	так, ^FF000020 штук^000000! Спасибо
+you thank you thank you!	спасибо спасибо!
+Hey, did you bring me	Эй, ты принёс мне
+^FF000020 Firecrackers^000000? Mmm?	^FF000020 Firecracker^000000? М-м?
+Yay!	Ура!
+Firecrackers!	Firecracker!
+Oh, let me pray	О, дай я помолюсь
+for your good fortune!	за твою удачу!
+^3355FFPriestess Nemma prayed	^3355FFЖрица Немма горячо
+fervently for your good	молилась за твою
+fortune. It feels like	удачу. Кажется,
+it's actually working...^000000	это правда работает...^000000
+I'm done!	Я закончила!
+to play! Hm, maybe	поиграть! Хм, может,
+our pope would like	наша Папа тоже захочет
+to see these too?	на них посмотреть?
+Firecrackers. I mean,	Firecracker. То есть
+I know it's like a donation,	я знаю, что это как пожертвование,
+but still. How much fun are	но всё же. Какая радость от
+fireworks if there isn't a lot?	фейерверка, если его мало?
+have much to pay you	мне особо нечем тебе
+back with, anyway~	отплатить~
+I just want to make sure:	Хочу лишь убедиться:
+Ticket. Is that correct?	Ticket. Правильно?
+Tickets. Is that correct?	Ticket. Правильно?
+Oh, I see. Well, if you	О, ясно. Что ж, если
+don't have enough zeny with	у тебя недостаточно zeny,
+you, then you can just come	можешь просто прийти
+back and donate later. Our	и пожертвовать позже. Наша
+goddess Freya smiles on the	богиня Фрейя улыбается
+generous and rewards the patient!	щедрым и вознаграждает терпеливых!
+I can scarcely believe it...	Трудно поверить...
+You're carrying so much stuff,	Ты несёшь столько вещей,
+you don't even have enough	что у тебя нет даже
+room for a Lottery Ticket.	места для Lottery Ticket.
+You'd better put some of	Лучше положи часть
+your things in Storage, yes?	вещей в Storage, да?
+Don't worry, I'll still be	Не волнуйся, я ещё буду
+here after you make more	здесь, когда ты освободишь
+space available in your	место в
+Inventory. Hurry back, and	инвентаре. Поторопись и
+donate if you can, okay?	пожертвуй, если можешь, хорошо?
+There you are~	Вот, держи~
+Thanks so much for	Огромное спасибо за
+your donation! I'm sure	твоё пожертвование! Уверена,
+that Freya is smiling down	что Фрейя улыбается
+upon you, and will reward	тебе и вознаградит
+you for your generosity~	тебя за щедрость~
+Thank you so much! We'll be	Огромное спасибо! Мы
+continuing to accept donations	принимаем пожертвования,
+until we reach our target. Once	пока не достигнем цели. Как только
+in increments of 50,000 zeny,	кратно 50,000 zeny,
+our fundraiser will finish.	наш сбор средств завершится.
+If you're feeling so	Если будет
+inclined, come back later	желание, приходи позже
+and make another contribution.	и сделай ещё один вклад.
+Thanks again, and may Freya	Ещё раз спасибо, и пусть Фрейя
+always watch over you.	всегда хранит тебя.
+I'm sorry, but you have	Извини, но у тебя
+I know it's asking a lot,	Знаю, это немалые требования,
+but those are the rules that	но таких правил
+I've been told to follow, so...	мне велели придерживаться, так что...
+Well, maybe another time, yes?	Что ж, может, в другой раз, да?
+Hey! What's that	Эй! Чего ты так
+smile for? You're not	улыбаешься? Ты ведь не
+gonna come pat my head,	собираешься погладить меня по голове,
+are you? No! I hate that!	да? Нет! Я это ненавижу!
+Don't come here!	Не подходи!
+I don't want you to	Я не хочу, чтобы ты
+pat my head! Grrr...	гладил меня по голове! Р-р-р...
+I-I'm warning you!	Я-я предупреждаю!
+Hey, look at your	Эй, глянь на свою
+clothes! Where did	одежду! Откуда ты
+you come from, huh?	взялся, а?
+Are you from a	Ты из
+different country?	другой страны?
+Huh, huh?	А, а?
+What country	Из какой ты
+are you from?	страны?
+Eh, whatever.	Э, неважно.
+Oh hey, do	О, эй,
+you like candy?	ты любишь конфеты?
+Sure, I love the stuff~	Конечно, обожаю~
+Not much.	Не очень.
+Hmpf! Okay.	Пф! Ладно.
+Oh. It's 'cause you're	О. Это потому, что ты
+a grown-up. Why don't	взрослый. А почему ты
+you like candies, anyway?	не любишь конфеты?
+Why, huh?	Почему, а?
+Tell me, tell	Скажи, скажи,
+me, how come?	почему так?
+Oh yeah...?	О, да...?
+But you're a grown-up,	Но ты же взрослый,
+aren't you? Heh heh heh!	правда? Хе-хе-хе!
+Candy is only for	Конфеты только для
+kids! Hahahahaah!	детей! Ха-ха-ха-ха!
+I tricked you!	Я тебя обманул!
+You big big dummy!	Ты большой-большой дурачок!
+Oh, you do?	О, любишь?
+Does that mean	Значит ли это,
+that you have	что у тебя есть
+any candy, then?	конфеты?
+I want one!	Я хочу одну!
+Hurry, give me one!	Быстрее, дай мне одну!
+Gimmie gimmie~!	Дай-дай-дай~!
+If you give me	Если дашь мне
+some Candy, then I'll	Candy, то я
+tell you something	расскажу тебе что-то
+really cool, yeah?	очень классное, ладно?
+Yay~	Ура~
+Hah! Got you!	Ха! Попался!
+I didn't want any	Я и не хотел
+candy anyway! Nyeh!	конфет! Бе-е!
+But I like you, so	Но ты мне нравишься, так что
+I can tell you a secret!	я могу рассказать тебе тайну!
+fighting is supposed to be bad.	драться — это плохо.
+Awww, nuts!	О-о, чёрт!
+I just remembered!	Я только что вспомнил!
+If you have candy, it	Если у тебя есть конфеты, то
+must be from another	они, наверное, из другой
+country! I should have	страны! Надо было
+taken it from you. Dang it!	их у тебя забрать. Тьфу!
+Oooh, I hate you	О-о, теперь я тебя
+now! Leave me alone!	ненавижу! Оставь меня в покое!
+You don't wanna	Не хочешь
+share your candy?	делиться конфетами?
+Hmpf! I guess you	Пф! Наверное, ты
+must really love it.	их очень любишь.
+...You big greedy.	...Ты большой жадина.
+Wait, you don't have	Постой, у тебя нет
+any Candy, huh? How can	Candy, а? Как можно
+you tell me you like Candy	говорить, что любишь конфеты,
+when you don't carry any?	если не носишь их с собой?
+Look at this! My pockets	Глянь! Мои карманы
+are full of candy!	полны конфет!
+Look at all	Глянь, сколько
+this candy!	конфет!
+Yeah, you have to	Да, нужно иметь
+have at least this	как минимум столько
+much candy to say	конфет, чтобы говорить,
+that you like them.	что их любишь.
+Hee hee hee hee!	Хи-хи-хи-хи!
+have some candy?	есть конфеты?
+Haha! I tricked you!	Ха-ха! Я тебя обманул!
+I'm not gonna share	Я не буду делиться с тобой
+all this candy with you!	всеми этими конфетами!
+All of it is for me!	Они все мои!
+Um... Are you mad?	Э-э... Ты сердишься?
+You are mad	Ты сердишься
+at me, aren't you?	на меня, да?
+I'll tell you a really	Я расскажу тебе очень
+cool secret, so promise	классную тайну, так что пообещай,
+that you won't be mad anymore.	что больше не будешь сердиться.
+Please~	Пожалуйста~
+fighting is supposed to be bad...	драться — это плохо...
+Now, I hope you	Теперь, надеюсь, ты
+won't be mad at	больше не будешь сердиться
+me anymore...	на меня...
+If you're not,	А если будешь сердиться,
+then I'm gonna	то я буду
+be madder at you!	сердиться на тебя ещё больше!
+You're leaving?	Ты уходишь?
+Don't you want to	Разве не хочешь
+watch me play Rock,	посмотреть, как я играю в
+Paper, Scissors?	камень-ножницы-бумагу?
+Hey! I don't like	Эй! Мне не нравится,
+the way you're looking	как ты на меня
+at me. I don't like you	смотришь. Не люблю, когда ты
+watching me like that!	на меня так смотришь!
+Why don't you go away?	Может, уйдёшь?
+Gosh, I said, go away!	Ох, я же сказала, уходи!
+If you're that bored,	Если тебе так скучно,
+why don't you peep through	почему бы не подглядеть
+the windows in the temple,	в окна храма,
+huh? Gosh! Some people!	а? Ох! Ну и люди!
+^3355FFYou notice a slightly	^3355FFТы замечаешь немного
+open window that	приоткрытое окно, через которое
+you can easily enter.^000000	легко пролезть.^000000
+Enter Through Window	Залезть в окно
+^3355FFYou pull the window,	^3355FFТы тянешь окно,
+and it smoothly opens.	и оно легко открывается.
+This is probably what	Наверное, именно этим
+those mischevious hits	пользовались те проказники,
+have been using to enter	чтобы незаметно
+unnoticed into this temple.^000000	проникать в храм.^000000
+^3355FFYou decide that it's	^3355FFТы решаешь, что
+wrong to sneak into	пробираться куда-то —
+a place. But what if	плохо. Но что, если
+you don't get caught?^000000	тебя не поймают?^000000
+^3355FFWould you like to	^3355FFЖелаешь
+enter the temple	войти в храм
+through this window?^000000	через это окно?^000000
+^3355FFUsing this window is	^3355FFЭто окно, наверное,
+probably the only way	единственный способ
+that you can enter.^000000	войти.^000000
+^3355FFThis window it open^000000	^3355FFЭто окно открыто^000000
+Exit Through Window	Вылезти через окно
+^3355FFIt's strangely	^3355FFЗдесь странно
+dark in here.^000000	темно.^000000
+^3355FFYou hear some	^3355FFТы слышишь какой-то
+noise from the hallway	шум из коридора,
+towards the chapel. It	ведущего к часовне.
+sounds like there are	Похоже, здесь есть
+several other people here.^000000	ещё несколько человек.^000000
+^3355FFYou hear noises of some	^3355FFТы слышишь звуки какой-то
+commotion from the stairs.^000000	суматохи с лестницы.^000000
+^ff0000Crash!^000000	^ff0000Бах!^000000
+^3355FFYou hear something	^3355FFТы слышишь, как что-то
+fall from the stairs,	падает с лестницы,
+followed by noises that	а потом звуки,
+sound like a scuffle.^000000	похожие на драку.^000000
+^3355FFThere's a spot on the	^3355FFНа полу есть пятно,
+ground that's darker than	темнее остального
+the rest of the floor...^000000	пола...^000000
+^3355FFIt's too dark to	^3355FFСлишком темно, чтобы
+really see the spot^000000	хорошо разглядеть пятно^000000
+^3355FFIt smells a little bit	^3355FFПахнет немного
+like copper or iron. Blood	медью или железом. Здесь,
+has probably been spilled here.^000000	наверное, пролилась кровь.^000000
+^3355FFThis dark spot on the	^3355FFЭто тёмное пятно на
+ground is really creepy,	полу правда жуткое,
+no matter how many	сколько бы раз
+times you look at it.^000000.	на него ни смотрел.^000000.
+Investigate Again	Осмотреть ещё раз
+^3355FFThe blood on the ground	^3355FFКровь на полу
+hasn't dried up yet, but	ещё не высохла, но
+it's probably cold by now.^000000	уже, наверное, холодная.^000000
+^3355FFThe amount of blood	^3355FFКрови на полу
+on the ground is more	больше, чем может быть
+than can be contained in just	в одном
+one person. You'd better get	человеке. Лучше выбирайся
+out of here before it's too late.^000000	отсюда, пока не поздно.^000000
+^3355FFThis blood stain on the	^3355FFЭто пятно крови на
+ground is a pretty bad	полу — очень плохой
+sign. You might have to	знак. Возможно, придётся
+escape this place before	бежать отсюда, прежде чем
+whatever caused this much	то, что вызвало такую
+bleeding does the same to you.^000000	кровопотерю, сделает то же самое с тобой.^000000
+Only the goddess exists.	Существует лишь богиня.
+Everyone must be	Каждый должен быть
+ready for her coming.	готов к её пришествию.
+Izlude, my hometown,	Izlude, мой родной город,
+I have come to this	я пришла в это
+place to build.	место строить.
+Th-that's Priestess	Э-это же голос жрицы
+Panno's voice! But isn't	Панно! Но разве
+she just outside the door?	она не прямо за дверью?
+What exactly was she saying?	Что именно она говорила?
+^3355FFThe gate is closed.^000000	^3355FFВорота закрыты.^000000
+Push Gate	Толкнуть ворота
+Examine Gate	Осмотреть ворота
+Kick Gate	Выбить ворота ногой
+Smash Gate with Weapon	Разбить ворота оружием
+^3355FFYou push the gate	^3355FFТы изо всех сил толкаешь
+with all of your might...	ворота...
+But it won't even budge.^000000	Но они даже не сдвигаются.^000000
+^3355FFThere's some strange	^3355FFНа воротах установлен
+machinery installed on	какой-то странный
+the gate, and a slot where	механизм и щель, куда,
+it looks you you can insert	похоже, можно вставить
+a card or permit. The lights	карточку или пропуск. Огоньки
+are on, so it must be working.^000000	горят, так что он, наверное, работает.^000000

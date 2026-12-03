@@ -93657,3 +93657,303 @@ If the gate's locked, then	Якщо брама замкнена, то
 I've just got to find that	мені просто треба знайти той
 secret entrance. Some kids	таємний вхід. Кажуть, ним
 supposedly use it to enter	користуються діти, щоб потрапити
+and play pranks in the temple,	й пустувати в храмі,
+but I don't know who they are...	але я не знаю, хто вони...
+Panno would know	Панно знала б,
+what to do... I think.	що робити... Мабуть.
+Ooh, Panno, help me!	О-о, Панно, допоможи!
+The gate just opened and	Брама щойно відчинилася, і
+I was able to get inside	мені вдалося потрапити
+the temple! ^333333*Whew*^000000 I was	до храму! ^333333*Фух*^000000 Я вже
+getting really worried	неабияк
+about it for awhile.	хвилювалася через це.
+This is the first time that the	Це вперше брама
+gate locked up since Panno	заклинила відтоді, як Панно
+was assigned to her post in	призначили на її пост у
+the temple. I thought maybe	храмі. Я подумала, може,
+something happened and	щось сталося, і
+she got in trouble, you know?	в неї проблеми, знаєш?
+I'm outside. What if	Я надворі. А якщо
+the gate locks up again?	брама знову заклинить?
+Oooh, what should I do?!	О-о, що ж мені робити?!
+We reached our target!	Ми досягли мети!
+Isn't that great? We're no	Хіба не чудово? Ми більше
+longer asking for donations,	не збираємо пожертви,
+but you can still redeem your	але ти ще можеш обміняти свої
+Lottery Tickets inside, okay?	Lottery Ticket всередині, гаразд?
+Mmm... I know what	М-м... Я знаю, що
+I can do! I can ask for	можу зробити! Можу попросити
+Firecrackers! Yes, that'll	Firecracker! Так, це буде
+be fun for the festival.	весело на святі.
+Hey, do you know where	Гей, ти знаєш, де
+those things are sold?	продають ці штуки?
+I, uh, can't give you	Я, е-е, не можу дати тобі
+much... But if you would	багато... Але якщо ти
+bring me some Firecrackers,	принесеш мені Firecracker,
+then I'll pray for your good	я помолюся за твою
+fortune. Sorry, but that's	удачу. Вибач, але це
+all I can really offer.	все, що я можу запропонувати.
+Hey, bring me	Гей, принеси мені
+a lot of Firecrackers,	багато Firecracker,
+like, ^FF000020 of them^000000! Thank	так, ^FF000020 штук^000000! Дякую
+you thank you thank you!	дякую дякую!
+Hey, did you bring me	Гей, ти приніс мені
+^FF000020 Firecrackers^000000? Mmm?	^FF000020 Firecracker^000000? М-м?
+Yay!	Ура!
+Firecrackers!	Firecracker!
+Oh, let me pray	О, дай я помолюся
+for your good fortune!	за твою удачу!
+^3355FFPriestess Nemma prayed	^3355FFЖриця Немма палко
+fervently for your good	молилася за твою
+fortune. It feels like	удачу. Здається,
+it's actually working...^000000	це справді діє...^000000
+I'm done!	Я закінчила!
+to play! Hm, maybe	пограти! Гм, може,
+our pope would like	наша Папа теж захоче
+to see these too?	на них подивитися?
+Firecrackers. I mean,	Firecracker. Тобто
+I know it's like a donation,	я знаю, що це як пожертва,
+but still. How much fun are	але все ж. Яка радість від
+fireworks if there isn't a lot?	феєрверку, якщо його мало?
+have much to pay you	мені особливо нічим тобі
+back with, anyway~	віддячити~
+I just want to make sure:	Хочу лише переконатися:
+Ticket. Is that correct?	Ticket. Правильно?
+Tickets. Is that correct?	Ticket. Правильно?
+Oh, I see. Well, if you	О, ясно. Що ж, якщо
+don't have enough zeny with	в тебе недостатньо zeny,
+you, then you can just come	можеш просто прийти
+back and donate later. Our	й пожертвувати пізніше. Наша
+goddess Freya smiles on the	богиня Фрея всміхається
+generous and rewards the patient!	щедрим і винагороджує терплячих!
+I can scarcely believe it...	Важко повірити...
+You're carrying so much stuff,	Ти несеш стільки речей,
+you don't even have enough	що в тебе немає навіть
+room for a Lottery Ticket.	місця для Lottery Ticket.
+You'd better put some of	Краще поклади частину
+your things in Storage, yes?	речей до Storage, так?
+Don't worry, I'll still be	Не хвилюйся, я ще буду
+here after you make more	тут, коли ти звільниш
+space available in your	місце в
+Inventory. Hurry back, and	інвентарі. Поквапся й
+donate if you can, okay?	пожертвуй, якщо можеш, гаразд?
+There you are~	Ось, тримай~
+Thanks so much for	Щиро дякую за
+your donation! I'm sure	твою пожертву! Певна,
+that Freya is smiling down	що Фрея всміхається
+upon you, and will reward	тобі й винагородить
+you for your generosity~	тебе за щедрість~
+Thank you so much! We'll be	Щиро дякую! Ми
+continuing to accept donations	приймаємо пожертви
+until we reach our target. Once	доки не досягнемо мети. Щойно
+in increments of 50,000 zeny,	кратно 50,000 zeny,
+our fundraiser will finish.	наш збір коштів завершиться.
+If you're feeling so	Якщо матимеш
+inclined, come back later	бажання, приходь пізніше
+and make another contribution.	й зроби ще один внесок.
+Thanks again, and may Freya	Ще раз дякую, і хай Фрея
+always watch over you.	завжди пильнує тебе.
+I'm sorry, but you have	Вибач, але в тебе
+I know it's asking a lot,	Знаю, це чималі вимоги,
+but those are the rules that	але таких правил
+I've been told to follow, so...	мені наказали дотримуватися, тож...
+Well, maybe another time, yes?	Що ж, може, іншим разом, так?
+Hey! What's that	Гей! Чого ти так
+smile for? You're not	усміхаєшся? Ти ж не
+gonna come pat my head,	збираєшся погладити мене по голові,
+are you? No! I hate that!	так? Ні! Я це ненавиджу!
+Don't come here!	Не підходь!
+I don't want you to	Я не хочу, щоб ти
+pat my head! Grrr...	гладив мене по голові! Р-р-р...
+I-I'm warning you!	Я-я попереджаю!
+Hey, look at your	Гей, глянь на свій
+clothes! Where did	одяг! Звідки ти
+you come from, huh?	взявся, га?
+Are you from a	Ти з
+different country?	іншої країни?
+Huh, huh?	Га, га?
+What country	З якої ти
+are you from?	країни?
+Eh, whatever.	Е, байдуже.
+Oh hey, do	О, гей,
+you like candy?	ти любиш цукерки?
+Sure, I love the stuff~	Звісно, обожнюю~
+Not much.	Не дуже.
+Hmpf! Okay.	Пф! Гаразд.
+Oh. It's 'cause you're	О. Це тому, що ти
+a grown-up. Why don't	дорослий. А чому ти
+you like candies, anyway?	не любиш цукерки?
+Why, huh?	Чому, га?
+Tell me, tell	Скажи, скажи,
+me, how come?	чому так?
+Oh yeah...?	О, так...?
+But you're a grown-up,	Але ж ти дорослий,
+aren't you? Heh heh heh!	правда? Хе-хе-хе!
+Candy is only for	Цукерки лише для
+kids! Hahahahaah!	дітей! Ха-ха-ха-ха!
+I tricked you!	Я тебе обдурив!
+You big big dummy!	Ти великий-великий дурник!
+Oh, you do?	О, любиш?
+Does that mean	Чи означає це,
+that you have	що в тебе є
+any candy, then?	цукерки?
+I want one!	Я хочу одну!
+Hurry, give me one!	Швидше, дай мені одну!
+Gimmie gimmie~!	Дай-дай-дай~!
+If you give me	Якщо даси мені
+some Candy, then I'll	Candy, то я
+tell you something	розповім тобі щось
+really cool, yeah?	дуже круте, гаразд?
+Yay~	Ура~
+Hah! Got you!	Ха! Попався!
+I didn't want any	Я й не хотів
+candy anyway! Nyeh!	цукерок! Бе-е!
+But I like you, so	Але ти мені подобаєшся, тож
+I can tell you a secret!	я можу розповісти тобі таємницю!
+fighting is supposed to be bad.	битися — це погано.
+Awww, nuts!	О-о, чорт!
+I just remembered!	Я щойно згадав!
+If you have candy, it	Якщо в тебе є цукерки, то
+must be from another	вони, мабуть, з іншої
+country! I should have	країни! Треба було
+taken it from you. Dang it!	їх у тебе забрати. Тьху!
+Oooh, I hate you	О-о, тепер я тебе
+now! Leave me alone!	ненавиджу! Дай мені спокій!
+You don't wanna	Не хочеш
+share your candy?	ділитися цукерками?
+Hmpf! I guess you	Пф! Мабуть, ти
+must really love it.	їх дуже любиш.
+...You big greedy.	...Ти великий жадібко.
+Wait, you don't have	Стривай, у тебе немає
+any Candy, huh? How can	Candy, га? Як можна
+you tell me you like Candy	казати, що любиш цукерки,
+when you don't carry any?	якщо не носиш їх із собою?
+Look at this! My pockets	Глянь! Мої кишені
+are full of candy!	повні цукерок!
+Look at all	Глянь, скільки
+this candy!	цукерок!
+Yeah, you have to	Так, треба мати
+have at least this	щонайменше стільки
+much candy to say	цукерок, щоб казати,
+that you like them.	що їх любиш.
+Hee hee hee hee!	Хі-хі-хі-хі!
+have some candy?	є цукерки?
+Haha! I tricked you!	Ха-ха! Я тебе обдурив!
+I'm not gonna share	Я не ділитимуся з тобою
+all this candy with you!	всіма цими цукерками!
+All of it is for me!	Вони всі мої!
+Um... Are you mad?	Е-е... Ти сердишся?
+You are mad	Ти сердишся
+at me, aren't you?	на мене, так?
+I'll tell you a really	Я розповім тобі дуже
+cool secret, so promise	круту таємницю, тож пообіцяй,
+that you won't be mad anymore.	що більше не сердитимешся.
+Please~	Будь ласка~
+fighting is supposed to be bad...	битися — це погано...
+Now, I hope you	Тепер, сподіваюся, ти
+won't be mad at	більше не сердитимешся
+me anymore...	на мене...
+If you're not,	А якщо сердитимешся,
+then I'm gonna	то я буду
+be madder at you!	сердитися на тебе ще більше!
+You're leaving?	Ти йдеш?
+Don't you want to	Хіба не хочеш
+watch me play Rock,	подивитися, як я граю в
+Paper, Scissors?	камінь-ножиці-папір?
+Hey! I don't like	Гей! Мені не подобається,
+the way you're looking	як ти на мене
+at me. I don't like you	дивишся. Не люблю, коли ти
+watching me like that!	на мене так дивишся!
+Why don't you go away?	Може, підеш собі?
+Gosh, I said, go away!	Ох, я ж сказала, іди геть!
+If you're that bored,	Якщо тобі так нудно,
+why don't you peep through	чому б не підглянути
+the windows in the temple,	у вікна храму,
+huh? Gosh! Some people!	га? Ох! Ну й люди!
+^3355FFYou notice a slightly	^3355FFТи помічаєш трохи
+open window that	прочинене вікно, через яке
+you can easily enter.^000000	легко пролізти.^000000
+Enter Through Window	Залізти у вікно
+^3355FFYou pull the window,	^3355FFТи тягнеш вікно,
+and it smoothly opens.	і воно легко відчиняється.
+This is probably what	Мабуть, саме цим
+those mischevious hits	користувалися ті пустуни,
+have been using to enter	щоб непомітно
+unnoticed into this temple.^000000	проникати до храму.^000000
+^3355FFYou decide that it's	^3355FFТи вирішуєш, що
+wrong to sneak into	прокрадатися кудись —
+a place. But what if	погано. Але що, як
+you don't get caught?^000000	тебе не спіймають?^000000
+^3355FFWould you like to	^3355FFБажаєш
+enter the temple	увійти до храму
+through this window?^000000	через це вікно?^000000
+^3355FFUsing this window is	^3355FFЦе вікно, мабуть,
+probably the only way	єдиний спосіб
+that you can enter.^000000	увійти.^000000
+^3355FFThis window it open^000000	^3355FFЦе вікно відчинене^000000
+Exit Through Window	Вилізти через вікно
+^3355FFIt's strangely	^3355FFТут дивно
+dark in here.^000000	темно.^000000
+^3355FFYou hear some	^3355FFТи чуєш якийсь
+noise from the hallway	шум із коридору,
+towards the chapel. It	що веде до каплиці.
+sounds like there are	Схоже, тут є
+several other people here.^000000	ще кілька людей.^000000
+^3355FFYou hear noises of some	^3355FFТи чуєш звуки якоїсь
+commotion from the stairs.^000000	метушні зі сходів.^000000
+^ff0000Crash!^000000	^ff0000Гуп!^000000
+^3355FFYou hear something	^3355FFТи чуєш, як щось
+fall from the stairs,	падає зі сходів,
+followed by noises that	а потім звуки,
+sound like a scuffle.^000000	схожі на бійку.^000000
+^3355FFThere's a spot on the	^3355FFНа підлозі є пляма,
+ground that's darker than	темніша за решту
+the rest of the floor...^000000	підлоги...^000000
+^3355FFIt's too dark to	^3355FFНадто темно, щоб
+really see the spot^000000	добре роздивитися пляму^000000
+^3355FFIt smells a little bit	^3355FFПахне трохи
+like copper or iron. Blood	міддю чи залізом. Тут,
+has probably been spilled here.^000000	мабуть, пролилася кров.^000000
+^3355FFThis dark spot on the	^3355FFЦя темна пляма на
+ground is really creepy,	підлозі справді моторошна,
+no matter how many	хоч скільки разів
+times you look at it.^000000.	на неї дивишся.^000000.
+Investigate Again	Оглянути ще раз
+^3355FFThe blood on the ground	^3355FFКров на підлозі
+hasn't dried up yet, but	ще не висохла, але
+it's probably cold by now.^000000	вже, мабуть, холодна.^000000
+^3355FFThe amount of blood	^3355FFКрові на підлозі
+on the ground is more	більше, ніж може бути
+than can be contained in just	в одній
+one person. You'd better get	людині. Краще вибирайся
+out of here before it's too late.^000000	звідси, поки не пізно.^000000
+^3355FFThis blood stain on the	^3355FFЦя пляма крові на
+ground is a pretty bad	підлозі — дуже поганий
+sign. You might have to	знак. Можливо, доведеться
+escape this place before	тікати звідси, перш ніж
+whatever caused this much	те, що спричинило таку
+bleeding does the same to you.^000000	кровотечу, зробить те саме з тобою.^000000
+Only the goddess exists.	Існує лише богиня.
+Everyone must be	Кожен має бути
+ready for her coming.	готовий до її приходу.
+Izlude, my hometown,	Izlude, моє рідне місто,
+I have come to this	я прийшла в це
+place to build.	місце будувати.
+Th-that's Priestess	Ц-це ж голос жриці
+Panno's voice! But isn't	Панно! Але хіба
+she just outside the door?	вона не просто за дверима?
+What exactly was she saying?	Що саме вона казала?
+^3355FFThe gate is closed.^000000	^3355FFБрама зачинена.^000000
+Push Gate	Штовхнути браму
+Examine Gate	Оглянути браму
+Kick Gate	Вибити браму ногою
+Smash Gate with Weapon	Розбити браму зброєю
+^3355FFYou push the gate	^3355FFТи щосили штовхаєш
+with all of your might...	браму...
+But it won't even budge.^000000	Але вона навіть не зрушує.^000000
+^3355FFThere's some strange	^3355FFНа брамі встановлено
+machinery installed on	якийсь дивний
+the gate, and a slot where	механізм і щілину, куди,
+it looks you you can insert	схоже, можна вставити
+a card or permit. The lights	картку чи перепустку. Вогники
+are on, so it must be working.^000000	світяться, тож він, мабуть, працює.^000000
