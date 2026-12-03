@@ -130,6 +130,7 @@ OnClock0001:
 	// [treasure] the count is kept in $treasure_schg_cas05 (minus the opened ones), so a restart after 00:01 brings back the
 	// unopened chests (S. 2026-12-02: no chests after the 02:00 / 03:00 restarts)
 	set $treasure_schg_cas05,GetCastleData("schg_cas05",2)/5+4;
+	set $treasure_day_schg_cas05,gettime(7)*10000+gettime(6)*100+gettime(5);
 L_TreasSpawn:
 	set .@Treasure,$treasure_schg_cas05;
 	if (.@Treasure) {
@@ -189,7 +190,13 @@ OnTreasureDied:
 	end;
 
 OnAgitInit2:	// the castle data is loaded (OnInit is too early for GetCastleData)
-	if (!GetCastleData("schg_cas05",1) || $treasure_schg_cas05 <= 0) end;
+	if (!GetCastleData("schg_cas05",1)) end;
+	// 00:01 did not run today (the server was down then, or ran an older script): today's chests in full
+	if ($treasure_day_schg_cas05 != gettime(7)*10000+gettime(6)*100+gettime(5) && (gettime(3) || gettime(2) >= 1)) {
+		set $treasure_schg_cas05,GetCastleData("schg_cas05",2)/5+4;
+		set $treasure_day_schg_cas05,gettime(7)*10000+gettime(6)*100+gettime(5);
+	}
+	if ($treasure_schg_cas05 <= 0) end;
 	set .@n,$treasure_schg_cas05;
 	killmonster "schg_cas05","Manager#sch05_02::OnTreasureDied";	// no doubles if this runs again
 	set $treasure_schg_cas05,.@n;
