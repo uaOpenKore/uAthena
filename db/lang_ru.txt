@@ -116457,3 +116457,303 @@ That's a secret~	Это секрет~
 My mom will kill me if she knew I was here!	Мама меня убьёт, если узнает, что я здесь!
 About it's mom.	О её маме.
 About ???	О ???
+Let's check around.	Осмотримся.
+Hmmm... Let's look around the hospital.	Хм-м... Осмотрим больницу.
+Hey... ummm...	Эй... э-э...
+Could you give that old lady a visit?	Можешь наведаться к той старушке?
+Oh, me? I'll look be looking around here.	О, я? Я здесь осмотрюсь.
+As you know, my feet hurt...	Как знаешь, у меня болят ноги...
+Why!?	Почему!?
+Staying here won't solve anything.	Если стоять здесь, ничего не решишь.
+Did you meet the old lady?	Ты встретился со старушкой?
+It did open...	Открылась...
+But the way to the 2nd floor was blocked.	Но путь на 2-й этаж перекрыт.
+I thought the door opening was a break through, but turns out it wasn't.	Я думала, что открытая дверь — это прорыв, но оказалось, что нет.
+The hospital is infested with monsters, like the old lady said.	В больнице полно монстров, как и говорила старушка.
+How could she have gone back and forth to the 2nd floor with her feet like that....	Как она могла ходить на 2-й этаж и обратно с такими ногами....
+I want to be left alone.	Хочу, чтобы меня оставили в покое.
+After sticking on the talisman over the other one, the dark feeling lifted away, just like Las said.	Как только поверх другого прикрепили талисман, тёмное ощущение исчезло, как и говорила Las.
+Yes, yes!	Да, да!
+The annoying talismans are gone!	Надоедливых талисманов больше нет!
+Human's are so dumb. You show them a pretty little helpless look and they fall for it.	Люди такие глупые. Покажешь им милый беспомощный вид — и они попадаются.
+For your work, I shall take you to my room...	За твою работу я отведу тебя в свою комнату...
+Darn...	Чёрт...
+No no no!	Нет-нет-нет!
+You still have those annoying talismans!!!	У тебя всё ещё эти надоедливые талисманы!!!
+This is your lucky day!	Тебе сегодня везёт!
+Cannot feel anything evil about the talisman.	В талисмане не чувствуется ничего злого.
+Only the bitter taste of being fooled around Las remains...	Остался лишь горький привкус того, что Las тебя обманула...
+No power can be felt.	Никакой силы не чувствуется.
+The hospital door seems to be closed.	Дверь больницы, похоже, закрыта.
+The hospital?	Больница?
+It's been closed for a very long time.	Её закрыли очень давно.
+They don't talk about it around here.	Здесь о ней не говорят.
+I never had to go to the hospital.	Мне никогда не приходилось ходить в больницу.
+I've been there once when I had a stomach ache as a child. I remember the place being creepy.	Я был там раз, когда в детстве болел живот. Помню, место было жуткое.
+Children never like hospitals.	Дети никогда не любят больниц.
+Have a nice day~	Хорошего дня~
+Hmmm! Haven't seen you around?	Хм-м! Я тебя здесь не видел?
+What brings you to our town?	Что привело тебя в наш город?
+*Laughs*	*Смеётся*
+You mean that hospital?	Ты о той больнице?
+It was closed down because of an accident.	Её закрыли из-за несчастного случая.
+But I wouldn't trouble an outsider with the details......	Но не буду обременять чужака подробностями......
+There's not much I can tell you.	Немногое могу рассказать.
+Did you meet the nurse?!	Ты встретил медсестру?!
+She was standing in front of the hospital.	Она стояла перед больницей.
+She must have gone to contact HQ.	Она, наверное, пошла связаться со штабом.
+We requested 'the nurse', and she's already here! We're saved!	Мы просили «ту медсестру», и она уже здесь! Мы спасены!
+The nurse?	Медсестру?
+She was invited here to save our hospital.	Её пригласили сюда спасти нашу больницу.
+So~ You're the new nurse?	Так~ Ты новая медсестра?
+Nothing's more important for a nurse than their white uniform.	Для медсестры нет ничего важнее белого халата.
+Go get changed!	Иди переоденься!
+Oh! I'm sorry.	О! Извини.
+We're waiting for a new nurse.	Мы ждём новую медсестру.
+My bad.	Моя ошибка.
+Oh, dear. I guess there was a misunderstanding.	Ох. Видимо, вышло недоразумение.
+You see, I've been treating patients at the inn after what happened to the hospital.	Понимаешь, после того, что случилось с больницей, я лечу пациентов на постоялом дворе.
+Even so, I must apologize for making her stand there so long.	Впрочем, я должен извиниться, что заставил её так долго там стоять.
+The work... It never ends...	Работа... Ей нет конца...
+How am I supposed to handle all these patients on my own?	Как мне одному справиться со всеми этими пациентами?
+What? What's a doctor doing in an inn?	Что? Что врач делает на постоялом дворе?
+Well, why not?	Ну, а почему бы и нет?
+It's just a bush.	Это просто куст.
+A sweet scent of wood rises when shaken.	Если встряхнуть, поднимается сладкий запах дерева.
+About its mom.	О её маме.
+About ???.	О ???.
+Ask about the old lady.	Спросить о старушке.
+Ask about the hospital grounds.	Спросить о территории больницы.
+It's the lady who lives next door to us.	Это женщина, которая живёт по соседству с нами.
+I saw her a few days ago doing something around the hospital.	Несколько дней назад я видел, как она что-то делала у больницы.
+I dunno.	Не знаю.
+Nothing's different except for the sticks.	Ничего не изменилось, кроме палочек.
+The old lady comes back once in a while to check on the sticks.	Старушка время от времени возвращается проверить палочки.
+My heart races when that happens!	Когда такое случается, сердце аж колотится!
+Promise me you won't tell anyone that you saw me!!!	Пообещай, что никому не скажешь, что видел меня!!!
+Promise?!	Обещаешь?!
+There's a trace of a young child.	Здесь след маленького ребёнка.
+Think the child's gone home now.	Кажется, ребёнок уже ушёл домой.
+A strange stick is planted on the ground.	В землю воткнута странная палочка.
+A mysterious force can be felt.	Чувствуется таинственная сила.
+Pull it out.	Выдернуть её.
+Pulled out the deeply planted stick.	Глубоко воткнутая палочка выдернута.
+The hospital seems to have become more gloomy.	Больница, кажется, стала ещё мрачнее.
+Better show Las the talisman.	Лучше показать талисман Las.
+After pulling out the deeply planted stick, an uneasy feeling washes over.	После того как выдернули глубоко воткнутую палочку, накатывает тревожное ощущение.
+It looks ominous. Better leave it alone.	Выглядит зловеще. Лучше не трогать.
+There's a strange looking stick.	Здесь странная на вид палочка.
+I! Have! Something! To! Ask! You!	Я! Хочу! Кое-что! Спросить!
+Oh~Yes dear~	О~ Да, дорогая~
+I'll tell you everything I know, dear~	Я расскажу всё, что знаю, дорогая~
+Do you know anything about the hospital?	Вы что-нибудь знаете о больнице?
+Hospital?	Больницу?
+Hospital?!?!?!?	Больницу?!?!?!?
+That hospital is cursed!	Та больница проклята!
+Something wicked is living there!	Там живёт что-то злое!
+The thing took away my poor little girl.	Эта тварь забрала мою бедную девочку.
+Ask about her daughter.	Спросить о её дочери.
+Everybody was happy to hear about the hospital being built.	Все радовались, услышав, что строят больницу.
+We no longer had to go to other towns for medical care.	Нам больше не нужно было ездить в другие города лечиться.
+But the one they built didn't work out so well.	Но построенная больница не удалась.
+It couldn't cure people.	Она не могла лечить людей.
+I knew this would happen when they chopped down the old tree to build it.	Я знала, что так будет, когда срубили старое дерево, чтобы её построить.
+But the administrator wouldn't listen.	Но управляющий не слушал.
+Far from curing people, they started to die.	Вместо того чтобы выздоравливать, люди начали умирать.
+So did my daughter...	Как и моя дочь...
+She suffered from nothing life threatening.	У неё не было ничего смертельного.
+Just a cold......	Просто простуда......
+The wicked thing.... My daughter...	Злая тварь.... Моя дочь...
+There's something in that hospital.	В той больнице что-то есть.
+Show her the stick.	Показать ей палочку.
+Arghhhhhhhhhh!!!!!!!!!!!	А-а-а-а-а-а-а-а-а!!!!!!!!!!!
+What have you done!	Что ты натворил!
+That... That was a talisman to stop the wicked thing!	Это... Это был талисман, чтобы остановить злую тварь!
+If you pull them up, it will go after people again!	Если их выдернуть, она снова будет охотиться на людей!
+I saw it when they closed the hospital saying that everybody had died.	Я видела, как больницу закрыли, сказав, что все умерли.
+But they all knew.	Но все знали.
+The patients weren't all dead.	Не все пациенты умерли.
+Taken alive...	Их забрали живыми...
+By the thing that took my daughter...	Та самая тварь, что забрала мою дочь...
+Oh dear.	Ох.
+Yes? The talisman?	Да? Талисман?
+I asked the shaman up north of the village to make them,	Я попросила шаманку на севере деревни их сделать,
+Not famous, but a talented shaman.	Не знаменитая, но талантливая шаманка.
+Urgh Urgh Urghhhhhh	У-у-у У-у-у У-у-у-у
+Doesn't give even a glance...	Даже не смотрит...
+I feel, feel....	Я чувствую, чувствую....
+I feel something bad from you...	Я чувствую от тебя что-то плохое...
+No no...	Нет, нет...
+You need not say anything!	Тебе не нужно ничего говорить!
+You'll be needing this.	Тебе это понадобится.
+It's okay.	Ничего.
+No need for money.	Денег не нужно.
+It's the karma this village must face...	Это карма, с которой должна столкнуться эта деревня...
+Bingo!	Бинго!
+Hi, I'm the Pintados Festival Manager. Please select an item.	Привет, я распорядитель фестиваля Pintados. Пожалуйста, выбери пункт.
+Eastern Medicine Button ? Start & End	Кнопка «Восточная медицина» ? Старт и конец
+Detail Button ? Adjust Value	Кнопка «Подробности» ? Настроить значение
+Start Timer	Запустить таймер
+End Timer	Остановить таймер
+This is the Eastern Medicine Control Button.	Это кнопка управления «Восточная медицина».
+You can set the Start or End values for the festival.	Можно задать значения начала или конца фестиваля.
+Start Pintados Festival	Начать фестиваль Pintados
+End Pintados Festival	Закончить фестиваль Pintados
+NPC_ON	NPC_ON
+NPC_OFF	NPC_OFF
+Start the Pintados Festival.	Начать фестиваль Pintados.
+End the Pintados Festival.	Закончить фестиваль Pintados.
+Add an NPC.	Добавить NPC.
+Remove an NPC.	Убрать NPC.
+Adjust the global value. Please select the value to adjust.	Настроить глобальное значение. Пожалуйста, выбери значение для настройки.
+Completed global adjustment.	Глобальная настройка завершена.
+Adjust Time [0~344]	Настроить время [0~344]
+Global Increase by 1/30 min.	Глобальное увеличение на 1 за 30 мин.
+1 - 49 -> Day 1	1 - 49 -> День 1
+50 - 98 -> Day 2	50 - 98 -> День 2
+99 - 147 -> Day 3	99 - 147 -> День 3
+148 - 196 -> Day 4	148 - 196 -> День 4
+197 - 245 -> Day 5	197 - 245 -> День 5
+246 - 294 -> Day 6	246 - 294 -> День 6
+295 - 343 -> Day 7	295 - 343 -> День 7
+Global 1 = 1 hr.	Глобальное 1 = 1 ч.
+Adjust the accumulated value for the Lesser Agimat.	Настроить накопленное значение Lesser Agimat.
+Adjust the accumulated value of the Silver Cross.	Настроить накопленное значение Silver Cross.
+Adjust the accumulated value for the Dyestuff.	Настроить накопленное значение Dyestuff.
+Values can be adjusted between 0 to 300.	Значения можно задать от 0 до 300.
+This is the current value. Do you want to adjust it?	Это текущее значение. Хочешь его изменить?
+Many adventurers helped find festival items that I returned to the village.	Многие искатели приключений помогли найти вещи для фестиваля, которые я вернул в деревню.
+He he... Now we can hold the '^7A96E0Pintados Festival^000000'.	Хе-хе... Теперь мы можем провести '^7A96E0фестиваль Pintados^000000'.
+He he... The fun '^7A96E0Pintados Festival^000000' is in full swing.	Хе-хе... Весёлый '^7A96E0фестиваль Pintados^000000' в разгаре.
+Today's the first day of the '^7A96E0Pintados Festival^000000'. The festival is held for 7 days, so have fun.	Сегодня первый день '^7A96E0фестиваля Pintados^000000'. Фестиваль длится 7 дней, так что веселитесь.
+Oh! Did you know?	О! Ты знал?
+Village tattooists draw tattoos only during the '^7A96E0Pintados Festival^000000'.	Деревенские татуировщики делают татуировки только во время '^7A96E0фестиваля Pintados^000000'.
+Today's the third day of the '^7A96E0Pintados Festival^000000'.	Сегодня третий день '^7A96E0фестиваля Pintados^000000'.
+The Tattooist is scary and doesn't draw tattoos for just anyone so the adventurer must be special.	Татуировщик страшный и делает татуировки не кому попало, так что искатель приключений должен быть особенным.
+Have you every seen ^FF8440Bakonawa^000000, the monster known to swallow the moon? They say he is really ferocious.	Ты когда-нибудь видел ^FF8440Bakonawa^000000, монстра, что глотает луну? Говорят, он правда свирепый.
+I'm so sad. Many adventurers helped to hold the '^7A96E0Pintados Festival^000000' and now only one day is left.	Мне так грустно. Многие искатели приключений помогли провести '^7A96E0фестиваль Pintados^000000', а остался лишь один день.
+Oh gosh! It's already the last day of the '^7A96E0Pintados Festival^000000'. Can't believe there won't be more festivities.	Ой батюшки! Уже последний день '^7A96E0фестиваля Pintados^000000'. Не верится, что праздника больше не будет.
+Oh no. What will we do with the festival coming to an end.	Ой нет. Что же мы будем делать, когда фестиваль закончится.
+How many did you collect?	Сколько ты собрал?
+Brought back a lost belonging.	Принёс потерянную вещь.
+There is a traditional festival held since ancient times	В Baryo Mahiwaga с давних времён
+in Baryo Mahiwaga called the '^7A96E0Pintados Festival^000000'.	проводят традиционный праздник — '^7A96E0фестиваль Pintados^000000'.
+I don't think I'll make it to the festival this time.	Не думаю, что в этот раз успею на фестиваль.
+I was going back to the village delivering 1000 Lesser Agimats, 1000 Silver Crosses, and 300 Dyestuffs as an errand from Port Malaya.	Я возвращался в деревню, везя из Port Malaya по поручению 1000 Lesser Agimat, 1000 Silver Cross и 300 Dyestuff.
+But '^FF8440Bongisungisu^000000' appeared out of nowhere and took the items away from me.	Но ниоткуда появился '^FF8440Bongisungisu^000000' и отобрал у меня вещи.
+Fortunately not.	К счастью, нет.
+But I'm in deep trouble. The '^7A96E0Pintados Festival^000000' can't be held without those items. What should I do.	Но я в беде. Без этих вещей '^7A96E0фестиваль Pintados^000000' не провести. Что же делать.
+Many adventurers are helping out but only collected...	Многие искатели приключений помогают, но собрали лишь...
+Sigh... We are still short of materials to start the '^7A96E0Pintados Festival^000000'.	Эх... Нам до сих пор не хватает материалов, чтобы начать '^7A96E0фестиваль Pintados^000000'.
+Oh~ Really? Wow!	О~ Правда? Ого!
+He he. What did you bring?	Хе-хе. Что ты принёс?
+Wait. One... two...	Погоди. Раз... два...
+One?!	Один?!
+Enter quantity.	Введи количество.
+He he... You've brought back one.	Хе-хе... Ты принёс один.
+Sigh~ I'm lost! I can't count if the numbers are weird.	Эх~ Я запутался! Я не умею считать, когда числа странные.
+Enter Quantity	Введи количество
+All	Всё
+Sigh~ I told you I'm not good with numbers.	Эх~ Я же говорил, что не дружу с числами.
+Why do you want a Tattoo?	Зачем тебе татуировка?
+What is a Tattoo?	Что такое татуировка?
+I'm curious about the effect of Tattoos.	Мне интересно действие татуировок.
+I need a Tattoo.	Мне нужна татуировка.
+A Tattoo of a powerful monster is said to increase the ability of the holder.	Говорят, татуировка могущественного монстра усиливает способности владельца.
+Awesome. How can I get one?	Отлично. Как мне её получить?
+Drawing a Tattoo is a very holy task.	Наносить татуировку — очень святое дело.
+10 Ancient Grudges to protect me while I draw Tattoos.	10 Ancient Grudge, чтобы защищать меня, пока я рисую татуировку.
+1 Doll that looks like a powerful monster.	1 кукла, похожая на могущественного монстра.
+And last but not least, 1 Spirit Piece to imbue the energy of a powerful monster into the Tattoo.	И напоследок 1 частица духа, чтобы вложить в татуировку энергию могущественного монстра.
+What kind of Tattoo will you draw?	Какую татуировку ты нарисуешь?
+I can draw 3 kinds of Tattoos.	Я могу нарисовать 3 вида татуировок.
+Bangungot Agimat Tattoo for a powerful monster that comes from an old gigantic tree in Port Malaya.	Bangungot Agimat Tattoo — для могущественного монстра, происходящего из старого гигантского дерева в Port Malaya.
+Bakonawa Agimat Tattoo for a huge monster that can swallow the moon.	Bakonawa Agimat Tattoo — для огромного монстра, который может проглотить луну.
+Buwaya Agimat Tattoo for a giant alligator that kidnaps people.	Buwaya Agimat Tattoo — для гигантского крокодила, похищающего людей.
+Where can I get the Spirit Pieces and Doll?	Где достать частицы духа и куклу?
+You can get these powerful items from Buwaya, Bangungot, and Bakonawa themselves but it won't be an easy task.	Эти могущественные предметы можно добыть с самих Buwaya, Bangungot и Bakonawa, но это будет непросто.
+This holy task isn't done every day. Tattoos are drawn only during the '^7A96E0Pintados Festival^000000'.	Это святое дело делают не каждый день. Татуировки наносят только во время '^7A96E0фестиваля Pintados^000000'.
+Which Tattoo's effect are you curious about?	Действие какой татуировки тебя интересует?
+I have no questions.	У меня нет вопросов.
+Need 10 Ancient Grudges, 1 Piece of Bangungot's Spirit, and 1 Bangungot Doll to create	Чтобы создать, нужно 10 Ancient Grudge, 1 Piece of Bangungot's Spirit и 1 Bangungot Doll
+The Bangungot Agimat Tattoo holds the energy of an old gigantic tree in Port Malaya.	Bangungot Agimat Tattoo содержит энергию старого гигантского дерева в Port Malaya.
+Increases the effect of healing others by 4% and healing from others by 7%.	Усиливает лечение других на 4% и лечение от других на 7%.
+Need 10 Ancient Grudges, 1 Piece of Buwaya's Spirit, and 1 Buwaya Doll to create	Чтобы создать, нужно 10 Ancient Grudge, 1 Piece of Buwaya's Spirit и 1 Buwaya Doll
+The Buwaya Agimat Tattoo contains the energy from a giant alligator.	Buwaya Agimat Tattoo содержит энергию гигантского крокодила.
+Increases MATK by +7% and decreases Fixed Casting by 7%.	Увеличивает MATK на +7% и уменьшает фиксированное время каста на 7%.
+Need 10 Ancient Grudges, 1 Piece of Bakonawa's Spirit, and 1 Bakonawa Doll to create	Чтобы создать, нужно 10 Ancient Grudge, 1 Piece of Bakonawa's Spirit и 1 Bakonawa Doll
+The Bakonawa Agimat Tattoo holds the energy from a gigantic monster that can swallow the moon.	Bakonawa Agimat Tattoo содержит энергию гигантского монстра, который может проглотить луну.
+Increases ATK by +7% and ASPD by 10%.	Увеличивает ATK на +7% и ASPD на 10%.
+Looks like you've got all the answers. Hope you enjoy your journey.	Похоже, ты получил все ответы. Хорошего путешествия.
+Do you have any questions about other Tattoo effects?	У тебя есть вопросы о действии других татуировок?
+The holy task of drawing Tattoos is only done during the '^7A96E0Pintados Festival^000000'. Sorry but looks like the festival is not on.	Святое дело нанесения татуировок делают только во время '^7A96E0фестиваля Pintados^000000'. Извини, но, похоже, фестиваль сейчас не идёт.
+You've come right on time during the '^7A96E0Pintados Festival^000000'.	Ты пришёл как раз во время '^7A96E0фестиваля Pintados^000000'.
+There is no time like during the holy '^7A96E0Pintados Festival^000000' to draw Tattoos.	Нет лучшего времени для татуировок, чем святой '^7A96E0фестиваль Pintados^000000'.
+The festival doesn't last long so I should start drawing. What Tattoo do you need?	Фестиваль длится недолго, так что нужно начинать рисовать. Какая татуировка тебе нужна?
+I will think it over.	Я подумаю.
+I think you are short on materials.	Кажется, тебе не хватает материалов.
+The materials are full with holy energy. I'm sure we'll get a great Tattoo using these.	Материалы полны святой энергии. Уверен, с ними выйдет отличная татуировка.
+Please don't interrupt while I'm working on drawing a holy Tattoo if you want it to come out right.	Пожалуйста, не мешай, пока я рисую святую татуировку, если хочешь, чтобы она вышла как следует.
+The Tattooist placed the Ancient Grudges around the workplace.	Татуировщик разложил Ancient Grudge вокруг рабочего места.
+The Ancient Grudge lit up and tools starts to glow. He smiled satisfyingly at the glowing tools and materials.	Ancient Grudge засветились, и инструменты начали сиять. Он довольно улыбнулся, глядя на сияющие инструменты и материалы.
+Aren't you going to start?	Ты не начнёшь?
+Oh no, now you ruined it.	Ой нет, теперь ты всё испортил.
+I cannot draw a Tattoo for someone like you who doesn't understand art. You can take back the remaining materials.	Я не могу рисовать татуировку для того, кто не разбирается в искусстве. Можешь забрать остаток материалов.
+Think he will melt the doll with his eyes?	Кажется, он сейчас расплавит куклу взглядом?
+He closed and opened his eyes slowly as if to memorize the doll in his head and then held up a glowing tool to start drawing.	Он медленно закрыл и открыл глаза, будто запоминая куклу, а потом поднял сияющий инструмент и начал рисовать.
+But he kept on looking at each corner of the drawing as if he didn't like some of its details.	Но он всё разглядывал каждый уголок рисунка, будто какие-то детали ему не нравились.
+Looks good to me.	По-моему, хорошо.
+He looked at the drawing intensely for a long time and then nodded with a satisfied smile.	Он долго пристально смотрел на рисунок, а потом кивнул с довольной улыбкой.
+But now he is staring at the sky without doing anything else. What is he waiting for?	Но теперь он смотрит в небо и ничего не делает. Чего он ждёт?
+When will it be done?	Когда будет готово?
+Why did you break the pieces...	Зачем ты разбил частицы...
+The glowing light from his hands faded away. He starred at his hands for a while and then ripped up the drawing irritably.	Сияние из его рук угасло. Он какое-то время смотрел на свои руки, а потом раздражённо разорвал рисунок.
+I was this close to completing a wonderful piece but you ruined it. Not in a good mood. You can take the remaining materials.	Я был в шаге от прекрасного произведения, а ты всё испортил. Не в настроении. Можешь забрать остаток материалов.
+Received back 5 Ancient Grudges and the doll.	Возвращены 5 Ancient Grudge и кукла.
+He held up the powder in both hands and then blew it onto the drawing.	Он набрал порошок в обе ладони и сдул его на рисунок.
+Blinking light on top of the drawing.	Над рисунком мерцает свет.
+The Tattooist is finally satisfied and is all smiles.	Татуировщик наконец доволен и сияет улыбкой.
+Ha ha. It came out great.	Ха-ха. Вышло отлично.
+I'm sorry you had to wait for a long time. But it was worth it cause I haven't created a Tattoo of this quality in a long time.	Извини, что пришлось долго ждать. Но оно того стоит, потому что татуировку такого качества я давно не создавал.
+I came from afar and dropped everything to come and enjoy the 'Pintados Festival'.	Я приехал издалека и бросил всё, чтобы насладиться «фестивалем Pintados».
+I don't regret visiting but...	Я не жалею, что приехал, но...
+I don't like the Tattoo I got after all I've gone through to get it.	Мне не нравится татуировка, которую я получил после всего, что пережил.
+I've looked at it in the light but I think the Tattooist made a mistake.	Я рассмотрел её на свету, но, кажется, татуировщик ошибся.
+This ruined my whole visit.	Это испортило мне всю поездку.
+Tsk!	Тц!
+I heard of the 'Pintados Festival' and came all the way from Kunlun.	Я услышал о «фестивале Pintados» и приехал аж из Kunlun.
+Just in case you might think otherwise, this is a mask on my face and not a tattoo.	На всякий случай, чтобы ты не подумал иначе: это маска на моём лице, а не татуировка.
+Hey, hear me. This isn't the Tattoo I wanted.	Эй, послушай. Это не та татуировка, которую я хотел.
+I asked for a Bakonawa Tattoo but the more I look at it, this is Bangungot.	Я просил татуировку Bakonawa, а чем больше смотрю, тем больше это Bangungot.
+No... you said that you wanted that one. Don't be so difficult.	Нет... ты же сам сказал, что хочешь эту. Не капризничай.
+Don't you know that customer is king? Huh? Do you want a bad reputation?	Разве не знаешь, что клиент — король? А? Хочешь плохой репутации?
+Ugh... Can't believe this.	Ох... Не могу поверить.
+Ah... I can't work with customers like this.	А... Я не могу работать с такими клиентами.
+How many times do I have to tell you, you said you wanted a Bangungot.	Сколько раз тебе говорить, ты сказал, что хочешь Bangungot.
+Ouch, my throat... Shouting will get me nowhere.	Ой, моё горло... Криком ничего не добьёшься.
+They say the Pintados Festival will only be held for one week.	Говорят, фестиваль Pintados проводят только неделю.
+I came from Luoyang without knowing about the festival. Must be my lucky day.	Я приехал из Luoyang, не зная о фестивале. Наверное, мне сегодня везёт.
+The Pintados Festival wouldn't be a festival without a drummer.	Фестиваль Pintados — не фестиваль без барабанщика.
+Why don't you join?	Почему бы тебе не присоединиться?
+The Pintados from Pintados Festival means painted in our language.	Pintados в названии фестиваля Pintados на нашем языке значит «раскрашенные».
+So that is probably why we have people drawing special Tattoos during the festival.	Наверное, поэтому во время фестиваля люди и рисуют особые татуировки.
+I don't remember it accurately, but they say the Pintados Festival was to celebrate a rich harvest.	Точно не помню, но говорят, что фестиваль Pintados праздновали в честь богатого урожая.
+I always get energetic when I hear drums and sticks in a rhythmic beat.	Меня всегда переполняет энергия, когда слышу ритмичный стук барабанов и палочек.
+ba-dum-TSH- ba-dum-TSH- So much fun!	бум-ту-ДЗЫНЬ- бум-ту-ДЗЫНЬ- Так весело!
+I may be using sticks to catch the beat right now but you never know if I'll grow big enough to play the drums, right?	Может, сейчас я отбиваю ритм лишь палочками, но кто знает, вдруг я вырасту настолько, чтобы играть на барабанах, правда?
+Try talking to him.	Попробовать с ним заговорить.
+How noisy.	Как шумно.
+Oh, of course, I'm sorry.	О, конечно, извините.
+I'll keep it down.	Я потише.
+Sir... Are you okay?	Господин... С вами всё в порядке?
+You will lose all your hair like that.	Так вы все волосы потеряете.
+Calm down.	Успокойтесь.
+Sob.......	Всхлип.......
+Odin!!!	Odin!!!
+Freyja!!!!	Freyja!!!!
+Sazarim!!!	Sazarim!!!
+Thank you!!	Спасибо!!
+It's not all over!!	Ещё не всё кончено!!
+There's always hope! I, Theore, will persevere and go on!!	Всегда есть надежда! Я, Theore, не сдамся и пойду дальше!!
+Dear Adventurer!!!	Дорогой искатель приключений!!!
+No, no, dear Warrior!!!!	Нет, нет, дорогой Воин!!!!

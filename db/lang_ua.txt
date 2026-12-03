@@ -116457,3 +116457,303 @@ That's a secret~	Це таємниця~
 My mom will kill me if she knew I was here!	Мама мене вб'є, якщо дізнається, що я тут!
 About it's mom.	Про її маму.
 About ???	Про ???
+Let's check around.	Роззирнімося.
+Hmmm... Let's look around the hospital.	Хм-м... Огляньмо лікарню.
+Hey... ummm...	Агов... е-е...
+Could you give that old lady a visit?	Можеш навідатися до тієї старенької?
+Oh, me? I'll look be looking around here.	О, я? Я тут роззирнуся.
+As you know, my feet hurt...	Як знаєш, у мене болять ноги...
+Why!?	Чому!?
+Staying here won't solve anything.	Якщо стояти тут, нічого не розв'яжеш.
+Did you meet the old lady?	Ти зустрівся зі старенькою?
+It did open...	Відчинилися...
+But the way to the 2nd floor was blocked.	Але шлях на 2-й поверх перекрито.
+I thought the door opening was a break through, but turns out it wasn't.	Я думала, що відчинені двері — це прорив, але виявилося, що ні.
+The hospital is infested with monsters, like the old lady said.	У лікарні повно монстрів, як і казала старенька.
+How could she have gone back and forth to the 2nd floor with her feet like that....	Як вона могла ходити на 2-й поверх і назад із такими ногами....
+I want to be left alone.	Хочу, щоб мене лишили в спокої.
+After sticking on the talisman over the other one, the dark feeling lifted away, just like Las said.	Щойно поверх іншого причепили талісман, темне відчуття зникло, як і казала Las.
+Yes, yes!	Так, так!
+The annoying talismans are gone!	Набридливих талісманів більше немає!
+Human's are so dumb. You show them a pretty little helpless look and they fall for it.	Люди такі дурні. Покажеш їм милий безпорадний вигляд — і вони попадаються.
+For your work, I shall take you to my room...	За твою роботу я відведу тебе до своєї кімнати...
+Darn...	Трясця...
+No no no!	Ні-ні-ні!
+You still have those annoying talismans!!!	У тебе досі ці набридливі талісмани!!!
+This is your lucky day!	Тобі сьогодні щастить!
+Cannot feel anything evil about the talisman.	У талісмані не відчувається нічого лихого.
+Only the bitter taste of being fooled around Las remains...	Лишився лише гіркий присмак того, що Las тебе обдурила...
+No power can be felt.	Жодної сили не відчувається.
+The hospital door seems to be closed.	Двері лікарні, схоже, зачинені.
+The hospital?	Лікарня?
+It's been closed for a very long time.	Її закрили дуже давно.
+They don't talk about it around here.	Тут про неї не говорять.
+I never had to go to the hospital.	Мені ніколи не доводилося ходити до лікарні.
+I've been there once when I had a stomach ache as a child. I remember the place being creepy.	Я був там раз, коли змалку болів живіт. Пам'ятаю, місце було моторошне.
+Children never like hospitals.	Діти ніколи не люблять лікарень.
+Have a nice day~	Гарного дня~
+Hmmm! Haven't seen you around?	Хм-м! Я тебе тут не бачив?
+What brings you to our town?	Що привело тебе до нашого міста?
+*Laughs*	*Сміється*
+You mean that hospital?	Ти про ту лікарню?
+It was closed down because of an accident.	Її закрили через нещасний випадок.
+But I wouldn't trouble an outsider with the details......	Але не обтяжуватиму чужинця подробицями......
+There's not much I can tell you.	Небагато чого можу розповісти.
+Did you meet the nurse?!	Ти зустрів медсестру?!
+She was standing in front of the hospital.	Вона стояла перед лікарнею.
+She must have gone to contact HQ.	Вона, мабуть, пішла зв'язатися зі штабом.
+We requested 'the nurse', and she's already here! We're saved!	Ми просили «ту медсестру», і вона вже тут! Ми врятовані!
+The nurse?	Медсестру?
+She was invited here to save our hospital.	Її запросили сюди врятувати нашу лікарню.
+So~ You're the new nurse?	Тож~ Ти нова медсестра?
+Nothing's more important for a nurse than their white uniform.	Для медсестри немає нічого важливішого за білий халат.
+Go get changed!	Іди переодягнися!
+Oh! I'm sorry.	О! Вибач.
+We're waiting for a new nurse.	Ми чекаємо на нову медсестру.
+My bad.	Моя помилка.
+Oh, dear. I guess there was a misunderstanding.	Ох. Мабуть, сталося непорозуміння.
+You see, I've been treating patients at the inn after what happened to the hospital.	Розумієш, після того, що сталося з лікарнею, я лікую пацієнтів у заїжджому дворі.
+Even so, I must apologize for making her stand there so long.	Утім, я мушу перепросити, що змусив її так довго там стояти.
+The work... It never ends...	Робота... Їй немає кінця...
+How am I supposed to handle all these patients on my own?	Як мені самому впоратися з усіма цими пацієнтами?
+What? What's a doctor doing in an inn?	Що? Що лікар робить у заїжджому дворі?
+Well, why not?	Ну, а чом би й ні?
+It's just a bush.	Це просто кущ.
+A sweet scent of wood rises when shaken.	Якщо струсити, здіймається солодкий запах дерева.
+About its mom.	Про її маму.
+About ???.	Про ???.
+Ask about the old lady.	Спитати про стареньку.
+Ask about the hospital grounds.	Спитати про територію лікарні.
+It's the lady who lives next door to us.	Це жінка, що живе по сусідству з нами.
+I saw her a few days ago doing something around the hospital.	Кілька днів тому я бачив, як вона щось робила біля лікарні.
+I dunno.	Не знаю.
+Nothing's different except for the sticks.	Нічого не змінилося, крім паличок.
+The old lady comes back once in a while to check on the sticks.	Старенька час від часу повертається перевірити палички.
+My heart races when that happens!	Коли таке стається, серце аж калатає!
+Promise me you won't tell anyone that you saw me!!!	Пообіцяй, що нікому не скажеш, що бачив мене!!!
+Promise?!	Обіцяєш?!
+There's a trace of a young child.	Тут слід маленької дитини.
+Think the child's gone home now.	Здається, дитина вже пішла додому.
+A strange stick is planted on the ground.	У землю встромлено дивну паличку.
+A mysterious force can be felt.	Відчувається таємнича сила.
+Pull it out.	Висмикнути її.
+Pulled out the deeply planted stick.	Глибоко встромлену паличку висмикнуто.
+The hospital seems to have become more gloomy.	Лікарня, здається, стала ще похмурішою.
+Better show Las the talisman.	Краще показати талісман Las.
+After pulling out the deeply planted stick, an uneasy feeling washes over.	Після того як висмикнули глибоко встромлену паличку, накочує тривожне відчуття.
+It looks ominous. Better leave it alone.	Виглядає зловісно. Краще не чіпати.
+There's a strange looking stick.	Тут дивна на вигляд паличка.
+I! Have! Something! To! Ask! You!	Я! Маю! Що! Спитати!
+Oh~Yes dear~	О~ Так, люба~
+I'll tell you everything I know, dear~	Я розповім усе, що знаю, люба~
+Do you know anything about the hospital?	Ви щось знаєте про лікарню?
+Hospital?	Лікарню?
+Hospital?!?!?!?	Лікарню?!?!?!?
+That hospital is cursed!	Та лікарня проклята!
+Something wicked is living there!	Там живе щось лихе!
+The thing took away my poor little girl.	Ця тварюка забрала мою бідолашну дівчинку.
+Ask about her daughter.	Спитати про її доньку.
+Everybody was happy to hear about the hospital being built.	Усі раділи, почувши, що будують лікарню.
+We no longer had to go to other towns for medical care.	Нам більше не треба було їздити в інші міста лікуватися.
+But the one they built didn't work out so well.	Але збудована лікарня не вдалася.
+It couldn't cure people.	Вона не могла лікувати людей.
+I knew this would happen when they chopped down the old tree to build it.	Я знала, що так буде, коли зрубали старе дерево, щоб її збудувати.
+But the administrator wouldn't listen.	Але управитель не слухав.
+Far from curing people, they started to die.	Замість одужувати люди почали вмирати.
+So did my daughter...	Як і моя донька...
+She suffered from nothing life threatening.	У неї не було нічого смертельного.
+Just a cold......	Просто застуда......
+The wicked thing.... My daughter...	Лиха тварюка.... Моя донька...
+There's something in that hospital.	У тій лікарні щось є.
+Show her the stick.	Показати їй паличку.
+Arghhhhhhhhhh!!!!!!!!!!!	А-а-а-а-а-а-а-а-а!!!!!!!!!!!
+What have you done!	Що ти накоїв!
+That... That was a talisman to stop the wicked thing!	Це... Це був талісман, щоб зупинити лиху тварюку!
+If you pull them up, it will go after people again!	Якщо їх висмикнути, вона знову полюватиме на людей!
+I saw it when they closed the hospital saying that everybody had died.	Я бачила, як лікарню закрили, сказавши, що всі померли.
+But they all knew.	Але всі знали.
+The patients weren't all dead.	Не всі пацієнти померли.
+Taken alive...	Їх забрали живими...
+By the thing that took my daughter...	Та сама тварюка, що забрала мою доньку...
+Oh dear.	Ох.
+Yes? The talisman?	Так? Талісман?
+I asked the shaman up north of the village to make them,	Я попросила шаманку на півночі села їх зробити,
+Not famous, but a talented shaman.	Не знаменита, але талановита шаманка.
+Urgh Urgh Urghhhhhh	У-у-у У-у-у У-у-у-у
+Doesn't give even a glance...	Навіть не дивиться...
+I feel, feel....	Я відчуваю, відчуваю....
+I feel something bad from you...	Я відчуваю від тебе щось погане...
+No no...	Ні, ні...
+You need not say anything!	Тобі не треба нічого казати!
+You'll be needing this.	Тобі це знадобиться.
+It's okay.	Нічого.
+No need for money.	Грошей не треба.
+It's the karma this village must face...	Це карма, з якою мусить зіткнутися це село...
+Bingo!	Бінго!
+Hi, I'm the Pintados Festival Manager. Please select an item.	Привіт, я розпорядник фестивалю Pintados. Будь ласка, вибери пункт.
+Eastern Medicine Button ? Start & End	Кнопка «Східна медицина» ? Старт і кінець
+Detail Button ? Adjust Value	Кнопка «Подробиці» ? Налаштувати значення
+Start Timer	Запустити таймер
+End Timer	Зупинити таймер
+This is the Eastern Medicine Control Button.	Це кнопка керування «Східна медицина».
+You can set the Start or End values for the festival.	Можна задати значення початку чи кінця фестивалю.
+Start Pintados Festival	Почати фестиваль Pintados
+End Pintados Festival	Закінчити фестиваль Pintados
+NPC_ON	NPC_ON
+NPC_OFF	NPC_OFF
+Start the Pintados Festival.	Почати фестиваль Pintados.
+End the Pintados Festival.	Закінчити фестиваль Pintados.
+Add an NPC.	Додати NPC.
+Remove an NPC.	Прибрати NPC.
+Adjust the global value. Please select the value to adjust.	Налаштувати глобальне значення. Будь ласка, вибери значення для налаштування.
+Completed global adjustment.	Глобальне налаштування завершено.
+Adjust Time [0~344]	Налаштувати час [0~344]
+Global Increase by 1/30 min.	Глобальне збільшення на 1 за 30 хв.
+1 - 49 -> Day 1	1 - 49 -> День 1
+50 - 98 -> Day 2	50 - 98 -> День 2
+99 - 147 -> Day 3	99 - 147 -> День 3
+148 - 196 -> Day 4	148 - 196 -> День 4
+197 - 245 -> Day 5	197 - 245 -> День 5
+246 - 294 -> Day 6	246 - 294 -> День 6
+295 - 343 -> Day 7	295 - 343 -> День 7
+Global 1 = 1 hr.	Глобальне 1 = 1 год.
+Adjust the accumulated value for the Lesser Agimat.	Налаштувати накопичене значення Lesser Agimat.
+Adjust the accumulated value of the Silver Cross.	Налаштувати накопичене значення Silver Cross.
+Adjust the accumulated value for the Dyestuff.	Налаштувати накопичене значення Dyestuff.
+Values can be adjusted between 0 to 300.	Значення можна задати від 0 до 300.
+This is the current value. Do you want to adjust it?	Це поточне значення. Хочеш його змінити?
+Many adventurers helped find festival items that I returned to the village.	Багато шукачів пригод допомогли знайти речі для фестивалю, які я повернув до села.
+He he... Now we can hold the '^7A96E0Pintados Festival^000000'.	Хе-хе... Тепер ми можемо провести '^7A96E0фестиваль Pintados^000000'.
+He he... The fun '^7A96E0Pintados Festival^000000' is in full swing.	Хе-хе... Веселий '^7A96E0фестиваль Pintados^000000' у розпалі.
+Today's the first day of the '^7A96E0Pintados Festival^000000'. The festival is held for 7 days, so have fun.	Сьогодні перший день '^7A96E0фестивалю Pintados^000000'. Фестиваль триває 7 днів, тож веселіться.
+Oh! Did you know?	О! Ти знав?
+Village tattooists draw tattoos only during the '^7A96E0Pintados Festival^000000'.	Сільські татуювальники роблять татуювання лише під час '^7A96E0фестивалю Pintados^000000'.
+Today's the third day of the '^7A96E0Pintados Festival^000000'.	Сьогодні третій день '^7A96E0фестивалю Pintados^000000'.
+The Tattooist is scary and doesn't draw tattoos for just anyone so the adventurer must be special.	Татуювальник страшний і робить татуювання не будь-кому, тож шукач пригод має бути особливим.
+Have you every seen ^FF8440Bakonawa^000000, the monster known to swallow the moon? They say he is really ferocious.	Ти колись бачив ^FF8440Bakonawa^000000, монстра, що ковтає місяць? Кажуть, він справді лютий.
+I'm so sad. Many adventurers helped to hold the '^7A96E0Pintados Festival^000000' and now only one day is left.	Мені так сумно. Багато шукачів пригод допомогли провести '^7A96E0фестиваль Pintados^000000', а лишився лише один день.
+Oh gosh! It's already the last day of the '^7A96E0Pintados Festival^000000'. Can't believe there won't be more festivities.	Ой лишенько! Уже останній день '^7A96E0фестивалю Pintados^000000'. Не віриться, що свята більше не буде.
+Oh no. What will we do with the festival coming to an end.	Ой ні. Що ж ми робитимемо, коли фестиваль скінчиться.
+How many did you collect?	Скільки ти зібрав?
+Brought back a lost belonging.	Приніс загублену річ.
+There is a traditional festival held since ancient times	У Baryo Mahiwaga з давніх-давен
+in Baryo Mahiwaga called the '^7A96E0Pintados Festival^000000'.	проводять традиційне свято — '^7A96E0фестиваль Pintados^000000'.
+I don't think I'll make it to the festival this time.	Не думаю, що цього разу встигну на фестиваль.
+I was going back to the village delivering 1000 Lesser Agimats, 1000 Silver Crosses, and 300 Dyestuffs as an errand from Port Malaya.	Я повертався до села, везучи з Port Malaya на доручення 1000 Lesser Agimat, 1000 Silver Cross і 300 Dyestuff.
+But '^FF8440Bongisungisu^000000' appeared out of nowhere and took the items away from me.	Але нізвідки з'явився '^FF8440Bongisungisu^000000' і забрав у мене речі.
+Fortunately not.	На щастя, ні.
+But I'm in deep trouble. The '^7A96E0Pintados Festival^000000' can't be held without those items. What should I do.	Але я в біді. Без цих речей '^7A96E0фестиваль Pintados^000000' не провести. Що ж робити.
+Many adventurers are helping out but only collected...	Багато шукачів пригод допомагають, але зібрали лише...
+Sigh... We are still short of materials to start the '^7A96E0Pintados Festival^000000'.	Ех... Нам досі бракує матеріалів, щоб почати '^7A96E0фестиваль Pintados^000000'.
+Oh~ Really? Wow!	О~ Справді? Ого!
+He he. What did you bring?	Хе-хе. Що ти приніс?
+Wait. One... two...	Стривай. Раз... два...
+One?!	Один?!
+Enter quantity.	Введи кількість.
+He he... You've brought back one.	Хе-хе... Ти приніс один.
+Sigh~ I'm lost! I can't count if the numbers are weird.	Ех~ Я заплутався! Я не вмію рахувати, коли числа дивні.
+Enter Quantity	Введи кількість
+All	Усе
+Sigh~ I told you I'm not good with numbers.	Ех~ Я ж казав, що не дружу з числами.
+Why do you want a Tattoo?	Навіщо тобі татуювання?
+What is a Tattoo?	Що таке татуювання?
+I'm curious about the effect of Tattoos.	Мені цікава дія татуювань.
+I need a Tattoo.	Мені потрібне татуювання.
+A Tattoo of a powerful monster is said to increase the ability of the holder.	Кажуть, татуювання могутнього монстра посилює здібності власника.
+Awesome. How can I get one?	Чудово. Як мені його отримати?
+Drawing a Tattoo is a very holy task.	Наносити татуювання — дуже свята справа.
+10 Ancient Grudges to protect me while I draw Tattoos.	10 Ancient Grudge, щоб захищати мене, поки я малюю татуювання.
+1 Doll that looks like a powerful monster.	1 лялька, схожа на могутнього монстра.
+And last but not least, 1 Spirit Piece to imbue the energy of a powerful monster into the Tattoo.	І наостанок 1 частка духу, щоб вкласти в татуювання енергію могутнього монстра.
+What kind of Tattoo will you draw?	Яке татуювання ти намалюєш?
+I can draw 3 kinds of Tattoos.	Я можу намалювати 3 види татуювань.
+Bangungot Agimat Tattoo for a powerful monster that comes from an old gigantic tree in Port Malaya.	Bangungot Agimat Tattoo — для могутнього монстра, що походить зі старого велетенського дерева в Port Malaya.
+Bakonawa Agimat Tattoo for a huge monster that can swallow the moon.	Bakonawa Agimat Tattoo — для величезного монстра, що може ковтнути місяць.
+Buwaya Agimat Tattoo for a giant alligator that kidnaps people.	Buwaya Agimat Tattoo — для велетенського крокодила, що викрадає людей.
+Where can I get the Spirit Pieces and Doll?	Де дістати частки духу й ляльку?
+You can get these powerful items from Buwaya, Bangungot, and Bakonawa themselves but it won't be an easy task.	Ці могутні предмети можна здобути з самих Buwaya, Bangungot і Bakonawa, але це буде непросто.
+This holy task isn't done every day. Tattoos are drawn only during the '^7A96E0Pintados Festival^000000'.	Цю святу справу роблять не щодня. Татуювання наносять лише під час '^7A96E0фестивалю Pintados^000000'.
+Which Tattoo's effect are you curious about?	Дія якого татуювання тебе цікавить?
+I have no questions.	У мене немає питань.
+Need 10 Ancient Grudges, 1 Piece of Bangungot's Spirit, and 1 Bangungot Doll to create	Щоб створити, потрібно 10 Ancient Grudge, 1 Piece of Bangungot's Spirit і 1 Bangungot Doll
+The Bangungot Agimat Tattoo holds the energy of an old gigantic tree in Port Malaya.	Bangungot Agimat Tattoo містить енергію старого велетенського дерева в Port Malaya.
+Increases the effect of healing others by 4% and healing from others by 7%.	Посилює лікування інших на 4% і лікування від інших на 7%.
+Need 10 Ancient Grudges, 1 Piece of Buwaya's Spirit, and 1 Buwaya Doll to create	Щоб створити, потрібно 10 Ancient Grudge, 1 Piece of Buwaya's Spirit і 1 Buwaya Doll
+The Buwaya Agimat Tattoo contains the energy from a giant alligator.	Buwaya Agimat Tattoo містить енергію велетенського крокодила.
+Increases MATK by +7% and decreases Fixed Casting by 7%.	Збільшує MATK на +7% і зменшує фіксований час чарування на 7%.
+Need 10 Ancient Grudges, 1 Piece of Bakonawa's Spirit, and 1 Bakonawa Doll to create	Щоб створити, потрібно 10 Ancient Grudge, 1 Piece of Bakonawa's Spirit і 1 Bakonawa Doll
+The Bakonawa Agimat Tattoo holds the energy from a gigantic monster that can swallow the moon.	Bakonawa Agimat Tattoo містить енергію велетенського монстра, що може ковтнути місяць.
+Increases ATK by +7% and ASPD by 10%.	Збільшує ATK на +7% і ASPD на 10%.
+Looks like you've got all the answers. Hope you enjoy your journey.	Схоже, ти отримав усі відповіді. Гарної подорожі.
+Do you have any questions about other Tattoo effects?	У тебе є питання про дію інших татуювань?
+The holy task of drawing Tattoos is only done during the '^7A96E0Pintados Festival^000000'. Sorry but looks like the festival is not on.	Святу справу нанесення татуювань роблять лише під час '^7A96E0фестивалю Pintados^000000'. Вибач, але, схоже, фестиваль зараз не йде.
+You've come right on time during the '^7A96E0Pintados Festival^000000'.	Ти прийшов якраз під час '^7A96E0фестивалю Pintados^000000'.
+There is no time like during the holy '^7A96E0Pintados Festival^000000' to draw Tattoos.	Немає кращого часу для татуювань, ніж святий '^7A96E0фестиваль Pintados^000000'.
+The festival doesn't last long so I should start drawing. What Tattoo do you need?	Фестиваль триває недовго, тож треба починати малювати. Яке татуювання тобі потрібне?
+I will think it over.	Я подумаю.
+I think you are short on materials.	Здається, тобі бракує матеріалів.
+The materials are full with holy energy. I'm sure we'll get a great Tattoo using these.	Матеріали сповнені святої енергії. Певен, із ними вийде чудове татуювання.
+Please don't interrupt while I'm working on drawing a holy Tattoo if you want it to come out right.	Будь ласка, не заважай, поки я малюю святе татуювання, якщо хочеш, щоб воно вийшло як слід.
+The Tattooist placed the Ancient Grudges around the workplace.	Татуювальник розклав Ancient Grudge довкола робочого місця.
+The Ancient Grudge lit up and tools starts to glow. He smiled satisfyingly at the glowing tools and materials.	Ancient Grudge засвітилися, і інструменти почали сяяти. Він задоволено всміхнувся, дивлячись на сяйливі інструменти й матеріали.
+Aren't you going to start?	Ти не почнеш?
+Oh no, now you ruined it.	Ой ні, тепер ти все зіпсував.
+I cannot draw a Tattoo for someone like you who doesn't understand art. You can take back the remaining materials.	Я не можу малювати татуювання для того, хто не розуміється на мистецтві. Можеш забрати решту матеріалів.
+Think he will melt the doll with his eyes?	Здається, він зараз розплавить ляльку поглядом?
+He closed and opened his eyes slowly as if to memorize the doll in his head and then held up a glowing tool to start drawing.	Він повільно заплющив і розплющив очі, ніби запам'ятовуючи ляльку, а тоді підняв сяйливий інструмент і почав малювати.
+But he kept on looking at each corner of the drawing as if he didn't like some of its details.	Але він усе роздивлявся кожен куточок малюнка, ніби якісь деталі йому не подобалися.
+Looks good to me.	Як на мене, добре.
+He looked at the drawing intensely for a long time and then nodded with a satisfied smile.	Він довго пильно дивився на малюнок, а тоді кивнув із задоволеною усмішкою.
+But now he is staring at the sky without doing anything else. What is he waiting for?	Але тепер він дивиться в небо й нічого не робить. На що він чекає?
+When will it be done?	Коли буде готово?
+Why did you break the pieces...	Навіщо ти розбив частки...
+The glowing light from his hands faded away. He starred at his hands for a while and then ripped up the drawing irritably.	Сяйво з його рук згасло. Він якийсь час дивився на свої руки, а тоді роздратовано розірвав малюнок.
+I was this close to completing a wonderful piece but you ruined it. Not in a good mood. You can take the remaining materials.	Я був за крок від чудового твору, а ти все зіпсував. Не в настрої. Можеш забрати решту матеріалів.
+Received back 5 Ancient Grudges and the doll.	Повернуто 5 Ancient Grudge і ляльку.
+He held up the powder in both hands and then blew it onto the drawing.	Він набрав порошок в обидві долоні й здмухнув його на малюнок.
+Blinking light on top of the drawing.	Над малюнком мерехтить світло.
+The Tattooist is finally satisfied and is all smiles.	Татуювальник нарешті задоволений і сяє усмішкою.
+Ha ha. It came out great.	Ха-ха. Вийшло чудово.
+I'm sorry you had to wait for a long time. But it was worth it cause I haven't created a Tattoo of this quality in a long time.	Вибач, що довелося довго чекати. Але воно того варте, бо такої якості татуювання я давно не створював.
+I came from afar and dropped everything to come and enjoy the 'Pintados Festival'.	Я приїхав здалеку й покинув усе, щоб насолодитися «фестивалем Pintados».
+I don't regret visiting but...	Я не шкодую, що приїхав, але...
+I don't like the Tattoo I got after all I've gone through to get it.	Мені не подобається татуювання, яке я отримав після всього, що пережив.
+I've looked at it in the light but I think the Tattooist made a mistake.	Я роздивився його на світлі, але, здається, татуювальник помилився.
+This ruined my whole visit.	Це зіпсувало мені всю поїздку.
+Tsk!	Тц!
+I heard of the 'Pintados Festival' and came all the way from Kunlun.	Я почув про «фестиваль Pintados» і приїхав аж із Kunlun.
+Just in case you might think otherwise, this is a mask on my face and not a tattoo.	Про всяк випадок, щоб ти не подумав інакше: це маска на моєму обличчі, а не татуювання.
+Hey, hear me. This isn't the Tattoo I wanted.	Агов, послухай. Це не те татуювання, що я хотів.
+I asked for a Bakonawa Tattoo but the more I look at it, this is Bangungot.	Я просив татуювання Bakonawa, а що більше дивлюся, то більше це Bangungot.
+No... you said that you wanted that one. Don't be so difficult.	Ні... ти ж сам сказав, що хочеш це. Не вередуй.
+Don't you know that customer is king? Huh? Do you want a bad reputation?	Хіба не знаєш, що клієнт — король? Га? Хочеш поганої репутації?
+Ugh... Can't believe this.	Ох... Не можу повірити.
+Ah... I can't work with customers like this.	А... Я не можу працювати з такими клієнтами.
+How many times do I have to tell you, you said you wanted a Bangungot.	Скільки разів тобі казати, ти сказав, що хочеш Bangungot.
+Ouch, my throat... Shouting will get me nowhere.	Ой, моє горло... Криком нічого не доб'єшся.
+They say the Pintados Festival will only be held for one week.	Кажуть, фестиваль Pintados проводять лише тиждень.
+I came from Luoyang without knowing about the festival. Must be my lucky day.	Я приїхав із Luoyang, не знаючи про фестиваль. Мабуть, мені сьогодні щастить.
+The Pintados Festival wouldn't be a festival without a drummer.	Фестиваль Pintados — не фестиваль без барабанщика.
+Why don't you join?	Чому б тобі не приєднатися?
+The Pintados from Pintados Festival means painted in our language.	Pintados у назві фестивалю Pintados нашою мовою означає «розмальовані».
+So that is probably why we have people drawing special Tattoos during the festival.	Мабуть, тому під час фестивалю люди й малюють особливі татуювання.
+I don't remember it accurately, but they say the Pintados Festival was to celebrate a rich harvest.	Точно не пам'ятаю, але кажуть, що фестиваль Pintados святкували на честь багатого врожаю.
+I always get energetic when I hear drums and sticks in a rhythmic beat.	Мене завжди переповнює енергія, коли чую ритмічний стукіт барабанів і паличок.
+ba-dum-TSH- ba-dum-TSH- So much fun!	бум-ту-ДЗИНЬ- бум-ту-ДЗИНЬ- Так весело!
+I may be using sticks to catch the beat right now but you never know if I'll grow big enough to play the drums, right?	Може, зараз я відбиваю ритм лише паличками, але хтозна, раптом я виросту настільки, щоб грати на барабанах, правда?
+Try talking to him.	Спробувати з ним заговорити.
+How noisy.	Як галасливо.
+Oh, of course, I'm sorry.	О, звісно, вибачте.
+I'll keep it down.	Я тихіше.
+Sir... Are you okay?	Пане... З вами все гаразд?
+You will lose all your hair like that.	Так ви все волосся втратите.
+Calm down.	Заспокойтеся.
+Sob.......	Хлип.......
+Odin!!!	Odin!!!
+Freyja!!!!	Freyja!!!!
+Sazarim!!!	Sazarim!!!
+Thank you!!	Дякую!!
+It's not all over!!	Ще не все скінчено!!
+There's always hope! I, Theore, will persevere and go on!!	Завжди є надія! Я, Theore, не здамся й піду далі!!
+Dear Adventurer!!!	Любий шукачу пригод!!!
+No, no, dear Warrior!!!!	Ні, ні, любий Воїне!!!!
