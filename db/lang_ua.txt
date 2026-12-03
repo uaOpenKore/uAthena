@@ -112257,3 +112257,303 @@ You mean the Cleaning Brush!	Тобто Cleaning Brush!
 - To get water -	- Щоб набрати води, -
 - you need a ^0000FFBucket^000000. -	- потрібен ^0000FFBucket^000000. -
 - The water seems so pure. -	- Вода здається такою чистою. -
+Get water.	Набрати води.
+- The bucket gets remarkably -	- Відро помітно -
+- heavy as water fills it up. -	- важчає, наповнюючись водою. -
+- Didn't get water. -	- Води не набрано. -
+Rude! How come you talk to precious Star Candy!	Нахаба! Як ти смієш говорити з дорогоцінною Star Candy!
+You look different from the fellows that usually comes...	Ти не схожий на тих, хто зазвичай приходить...
+You also look strange, though.	Хоча ти теж якийсь дивний.
+You can talk!	Ти вмієш говорити!
+You've never seen me talking?	Ти ніколи не бачив, як я говорю?
+What's the matter with you?	Що з тобою?
+Since I can talk with you, you seem better than those other foolish ones.	Раз я можу з тобою говорити, ти, схоже, кращий за тих дурнів.
+Though I learned to speak in their language, they don't understand.	Хоч я й навчився говорити їхньою мовою, вони не розуміють.
+Our precious Star Candy humbly supports them, and they treat her like this.	Наша дорогоцінна Star Candy смиренно їх підтримує, а вони так із нею поводяться.
+They don't know how to express thanks!	Вони не вміють дякувати!
+Support?	Підтримує?
+Anyway!	Хай там як!
+It's no use to treat them well.	Марно до них добре ставитися.
+They don't know how hard Star Candy is trying.	Вони не знають, як старається Star Candy.
+This island used to be hers, but for the short time while she avoided storms and got here, those cats were suddenly dropped on the island.	Цей острів колись був її, але за той короткий час, поки вона ховалася від штормів і дісталася сюди, на острів раптом звалилися ці коти.
+Since the ground here is so soft, Star Candy was stuck in between, and the situation is now like this.	Земля тут така м'яка, що Star Candy застрягла посередині, і тепер ось така ситуація.
+Actually, she can get out regardless of those bad things, but she supports the ground worrying that someone will get hurt.	Насправді вона може вибратися попри всі ці негаразди, але підтримує землю, бо боїться, що хтось постраждає.
+What a beatiful mind...	Яка гарна душа...
+Once she moved a bit when she felt uncomfortable, and saw them in panic. She hasn't moved at all since then. I'm worried if she's not well.	Одного разу, коли їй стало незручно, вона трохи поворухнулася й побачила, як вони запанікували. Відтоді вона зовсім не рухається. Я хвилююся, чи не нездужає вона.
+An error has occurred.	Сталася помилка.
+- I feel sorry for the skin -	- Шкіру шкода -
+- You need -	- Потрібні -
+- a cleaning brush -	- щітка для чищення -
+- and a full bucket. -	- і повне відро. -
+- Poured water on -	- Полито водою -
+- and brushed it hard. -	- і старанно почищено щіткою. -
+- soft and moisturized. -	- м'яка й зволожена. -
+Hoo hoo hoot~	Ху-ху-ху~
+That tickles.	Лоскотно.
+You're a really good human being.	Ти справді добра людина.
+Since I couldn't move, it was the most difficult thing to stand.	Я не могла рухатися, і терпіти це було найважче.
+Ah~ Feels good~	А~ Як приємно~
+I felt itchy for so long.	Мені так довго свербіло.
+- All the water -	- Уся вода -
+- sank into the ground. -	- увібралася в землю. -
+I have no business for an immature fellow!	Мені нема діла до зелених новачків!
+You smell like cats even though you're a human being...	Ти пахнеш котами, хоч і людина...
+But... Would you like to go back to my hometown?	Але... Хочеш повернутися на мою батьківщину?
+I'll let you go to the land of Midgard with the new skill I found!	Я відправлю тебе в землі Midgard новим умінням, яке я відкрив!
+It's not free. I'll need canned food!	Не безкоштовно. Мені знадобляться консерви!
+Prices?	Ціни?
+Schwarzwald Republic	Schwarzwald Republic
+Arunafeltz Kingdom	Arunafeltz Kingdom
+Hugel	Hugel
+Rachel	Rachel
+Veins	Veins
+3 for Rune-Midgarts!	3 за Rune-Midgarts!
+6 for Schwarzwald, 5 for Arunafeltz.	6 за Schwarzwald, 5 за Arunafeltz.
+Schwarzwald is the nation of prohibited magic, and Arunafeltz seems to have a curse!	Schwarzwald — держава забороненої магії, а над Arunafeltz, схоже, прокляття!
+Wow, this is nice weather. Do you like this kind of weather, too? But I need to do my work now.	Ого, яка гарна погода. Тобі теж подобається така погода? Але мені зараз треба працювати.
+I would ask for your help, if you were a stronger advanturer...	Я попросила б тебе допомогти, якби ти був сильнішим шукачем пригод...
+^770099This cat is working on something, but she asks for help above level 60.^000000	^770099Ця кицька над чимось працює, але просить допомоги в тих, у кого рівень понад 60.^000000
+Would you come here and open your bag for me?	Підійдеш сюди й відкриєш для мене свою сумку?
+There are many beautiful fish around here. So I feel my heart beating standing here.	Тут довкола багато гарних риб. Тож у мене серце калатає, коли я тут стою.
+I think my heart is beating faster...	Здається, серце б'ється дедалі швидше...
+How come you only know about eating! My heart doesn't only beat for food.	Як так, що ти знаєш лише про їжу! Моє серце б'ється не тільки через їжу.
+I've studied at a human university before and I learned to speak there so don't treat me like some animal.	Я навчалася в людському університеті й там навчилася говорити, тож не стався до мене як до тварини.
+I am a scholar of fish research.	Я вчена, що досліджує рибу.
+It's important for cats to research fish.	Для котів досліджувати рибу важливо.
+How's your research going?	Як просувається дослідження?
+I was a good friend of admiral Thomas but our ship hasn't gone back to sea since we arrived here.	Я була добрим другом адмірала Thomas, але відтоді, як ми сюди прибули, наш корабель більше не виходив у море.
+The shipmates seem to be pretty lonely.	Моряки, схоже, досить самотні.
+A scholar from the university came here to research us and thought it was amazing to find a cat that speaks his language already.	Учений з університету приїхав сюди досліджувати нас і був вражений, що вже є кицька, яка говорить його мовою.
+So he's been helping me teach the others.	Тож він допомагає мені навчати інших.
+Is that why I understand all the cats?	Тому я й розумію всіх котів?
+Yes, exactly!	Так, саме так!
+I was one of the few cats who could talk to humans before that scholar arrived.	Я була однією з небагатьох котів, що вміли говорити з людьми ще до приїзду того вченого.
+Anyways, now I'm collecting specimens to study the monsters here. I hope you can help me.	Хай там як, зараз я збираю зразки, щоб вивчати тутешніх монстрів. Сподіваюся, ти мені допоможеш.
+I have to decline.	Мушу відмовитися.
+Oh, okay. If you change your mind, please come again.	О, гаразд. Якщо передумаєш, приходь ще.
+There is a monster called a Pouring who's eating all fish in the Octopus and Culvert dungeon.	У підземеллях Octopus і Culvert є монстр Pouring, що поїдає всю рибу.
+It suddenly appeared during the winter, so could you collect the specimens of Unidentified Fish after getting rid of it?	Він раптом з'явився взимку, тож чи не зібрав би ти зразки Unidentified Fish, позбувшись його?
+You can get Unidentified Fish from the Pouring monsters, so please collect 30 of them.	Unidentified Fish можна здобути з монстрів Pouring, тож збери, будь ласка, 30 штук.
+Oh, thank you! I will take these specimens.	О, дякую! Я візьму ці зразки.
+I want to give you something, but the last one is out of stock now so I will just write your name here.	Хочу тобі щось дати, але останнє вже скінчилося, тож просто запишу тут твоє ім'я.
+I can give you good news even from a distance, but it's only possible if I am really lucky...	Я можу передати тобі добрі новини навіть здалеку, але лише якщо мені дуже пощастить...
+I'm sorry, but please collect 30 Unidentified Fish specimens.	Вибач, але збери, будь ласка, 30 зразків Unidentified Fish.
+Oh, you met admiral Tomas... how was it?	О, ти зустрів адмірала Tomas... як він?
+He looks gentle	Він здається лагідним
+He looks terrible	Він здається жахливим
+Frankly speaking, I was a real fan of Admiral Tomas. Can you take responsibility for your word?	Чесно кажучи, я була справжньою прихильницею адмірала Tomas. Відповідаєш за свої слова?
+Oh yes, he was really terrible!	О так, він справді був жахливий!
+Okay, it really depends on personal taste...	Гаразд, це справді на смак кожного...
+I knew you would say so.	Я знала, що ти так скажеш.
+Admiral Tomas is a legendary figure who has led all of us in voyaging to this island. I think it was the happiest moment in my life.	Адмірал Tomas — легендарна постать, що привела нас усіх у плаванні на цей острів. Гадаю, це була найщасливіша мить мого життя.
+Please help him a lot. There are not many people to trust. This is my personal request.	Будь ласка, допомагай йому. Тих, кому можна довіряти, небагато. Це моє особисте прохання.
+And this is a small gift for looking after admiral Tomas.	А це невеличкий подарунок за турботу про адмірала Tomas.
+^0000ffReceived 200 E Class Coins.^000000	^0000ffОтримано 200 E Class Coins.^000000
+Are you here to help	Ти тут, щоб допомогти
+or to get help?	чи щоб отримати допомогу?
+You look so weak, haha...	Ти такий слабкий на вигляд, ха-ха...
+Go and hunt more Porings!	Іди полюй ще на Poring!
+Will you listen my sorrow?	Вислухаєш моє горе?
+Sure I will.	Звісно, вислухаю.
+No, I won't.	Ні, не вислухаю.
+This is a sad story.	Це сумна історія.
+As usual, I unpacked the bag	Як завжди, я розпакував сумку,
+to see strange cats	щоб показати її
+to show them.	дивним котам.
+There were lots of cans.	Там було багато консервів.
+I thougt it was new due to different shape	Я думав, що вони нові, бо інша форма,
+but it was bad cans!	але це були зіпсовані консерви!
+I ate too much and	Я об'ївся й
+got in bed right away	одразу зліг,
+so I can't do anything...	тож нічого не можу робити...
+And by the way, you have...	І до речі, в тебе...
+nice colthes.	гарний одяг.
+I can't let you go,	Я не можу тебе відпустити,
+that hurts me so badly!	мені так болить!
+You deserve the pain!	Тобі й треба помучитися!
+Need help?	Потрібна допомога?
+Yes you are!	Так, ти!
+You know what care is.	Ти знаєш, що таке турбота.
+Please find the bad provider	Будь ласка, знайди того поганого постачальника
+and revenge our enemy!	й помстися нашому ворогові!
+No, I don't want to!	Ні, не хочу!
+For the peace in Malangdo,	Заради миру на Malangdo
+just lay in bed forever.	просто лежи в ліжку вічно.
+I will!	Зроблю!
+I will have your peace first once I get well!	Щойно одужаю, спершу візьмуся за твій спокій!
+Okay, you can do it?	Гаразд, ти зможеш?
+Why are you here!	Чого ти тут!
+If I am usual, I will engrave something	Якби я був у формі, вирізьбив би щось
+with your tear...	твоїми сльозами...
+Let your bag be here instead!	Залиш тут натомість свою сумку!
+I am so tired due to	Я так утомився через
+lack of forbidden bad activity.	брак заборонених поганих справ.
+Was it from raccoon that made us pain in stomach?	Це від єнота в нас болять животи?
+Oh bad raccoon!	О, поганий єнот!
+I feel stomachache again from this anger!	Від цієї злості в мене знову болить живіт!
+All right, I will show my power once	Гаразд, я покажу свою силу, щойно
+I can get out of bed.	зможу встати з ліжка.
+I need time to concentrate on my stomachache.	Мені треба час, щоб зосередитися на болю в животі.
+You can go now!	Можеш іти!
+How do you know the source of bad can?	Звідки ти знаєш, звідки зіпсовані консерви?
+Do you have time to do slow at the moment?	У тебе зараз є час не поспішати?
+The Patrol Leader wants to go back to	Ватажок патруля хоче якнайшвидше
+bad world as soon as possible.	повернутися до поганого світу.
+I want you to go first to soothe him instead.	Я хочу, щоб ти спершу пішов і заспокоїв його замість мене.
+How about it?	Як тобі?
+It's troublsome, I quit.	Це клопітно, я пас.
+Sure I will!	Звісно, піду!
+Haha, you think it is a bad word.	Ха-ха, ти думаєш, що це погане слово.
+I want you to be one of our staffs.	Я хочу, щоб ти став одним із нашої команди.
+Sorry, but you should go now	Вибач, але тобі час іти,
+so that I can concentrate on my stomachache.	щоб я міг зосередитися на болю в животі.
+All right, then I will have time	Гаразд, тоді я матиму час
+to concentrate on my stomachache.	зосередитися на болю в животі.
+Go and have fun with the Patrol Leader!	Іди повеселися з ватажком патруля!
+Instead of us, you did bad behavior.	Замість нас ти зробив погану справу.
+Good to hear that?	Приємно це чути?
+This is what teacher see best pupil?	Ось як учитель дивиться на найкращого учня?
+I need to get some more rest,	Мені треба ще відпочити,
+so let's investigate tomorrow!	тож розслідуймо завтра!
+[Gobulee]	[Gobulee]
+What a time to show up!	Ото знайшов час з'явитися!
+You should come around when we're healthy.	Приходь, коли ми здорові.
+[Gobyungee]	[Gobyungee]
+I can't even look another cat in the eye since I'm too sick to be doin' crimes properly.	Я навіть іншому котові в очі глянути не можу, бо надто хворий, щоб як слід коїти злочини.
+I wish I had some peppy bistmuth pills...	Мені б бадьорих пігулок вісмуту...
+Meanwhile the Captain only thinks about catching the bad guys and getting revenge!	А тим часом Капітан думає лише про те, як спіймати поганців і помститися!
+How can we follow someone so single-minded!	Як можна йти за таким одержимим!
+[Gonanee]	[Gonanee]
+We are the only violent gang in Malangdo and we are very proud.	Ми єдина жорстока банда на Malangdo, і ми цим дуже пишаємося.
+I don't feel right just lying in bed.	Мені негоже просто лежати в ліжку.
+[Godoree]	[Godoree]
+I saw unfamiliar cats around	Я бачив незнайомих котів
+the dock recently.	біля пристані нещодавно.
+Are they tourists?	Це туристи?
+I should -inspect- their pockets	Треба -перевірити- їхні кишені,
+once I'm better...	щойно одужаю...
+He appears to be listening intently.	Схоже, він уважно прислухається.
+Upon hearing you approach, he pretends to be completely oblivious.	Почувши, що ти підходиш, він вдає, що нічого не помічає.
+Oh the pain, oh the pain of it all...	Ох, біль, ох, який біль...
+On listening to the story for	Якийсь час послухавши розмову,
+a while, he pretends to be indifferent once hearing someone's noise.	він удає байдужість, щойно почувши чийсь шум.
+Could it BE any smoggier today?	Чи може сьогодні бути ще більше смогу?
+[A Foolish Cat]	[Дурний кіт]
+If you stay here, you	Якщо стоятимеш тут,
+can hear all they're saying.	почуєш усе, що вони кажуть.
+Don't know exactly what, but	Не знаю, що саме, але
+you do hear everything.	чуєш усе.
+You hear a conversation between the Suspious Dealers.	Ти чуєш розмову Підозрілих торговців.
+Because unexpected robbery at that moment...	Через несподіване пограбування тієї миті
+our great work has delayed.	наша велика справа затрималася.
+Do not worry about the thing, I placed it near balloon bag where	Не хвилюйся про ту річ, я поклав її біля мішка-кулі,
+Ship Navi is in the north, and I hid it perfectly.	на півночі корабля Navi, і ідеально сховав.
+You need to check a place near north of balloon bag in ship Navi.	Треба перевірити місце на північ від мішка-кулі на кораблі Navi.
+But near the balloon bag is still	Але біля мішка-кулі все ж
+worrying so much!	так тривожно!
+Oh how cowardly you are!	Ох, який ти боягуз!
+I hid it in ship Navi perfectly.	Я ідеально сховав це на кораблі Navi.
+The rest of part is in staffs.	Решта — справа команди.
+We should believe.	Треба вірити.
+We need to investigate Navi first.	Спершу треба обшукати Navi.
+Let's see other guys in ship Navi.	Подивімося на інших типів на кораблі Navi.
+Star candy is still healthy,	Star Candy досі здорова,
+what happens?	що відбувається?
+No way...	Не може бути...
+We should get more bad cans.	Треба дістати більше зіпсованих консервів.
+There's a memo.	Тут записка.
+Here is not what we wanted, huh!	Тут не те, чого ми хотіли, га!
+...do listen the conversation of merchant.	...послухай розмову торговця.
+We quit selling them, find another merchant!	Ми більше їх не продаємо, шукай іншого торговця!
+Bad cans?	Зіпсовані консерви?
+Due to lots of work in here	Через купу роботи тут
+can't have a short time to talk?	навіть хвилинки поговорити немає?
+Look suspicious?	Здаюся підозрілим?
+I knew all things here!	Я тут усе знаю!
+I have a same boat with you!	Ми з тобою в одному човні!
+It looks wrong place~	Схоже, не те місце~
+Go and do other things~!	Іди займися чимось іншим~!
+You need to search lounge of ship Navi?	Тобі треба обшукати кают-компанію корабля Navi?
+A thought to search Gozangee around ship Navi	Думка шукати Gozangee біля корабля Navi —
+is like to ride a skill	це як кататися на ковзанах
+with frying pan, it is idiot things.	на сковорідці, повна дурниця.
+I do not recommend.	Не раджу.
+But still nothing in hand.	Але в руках досі нічого.
+I told you there's nothing.	Я ж казав, що нічого немає.
+...there must be something...	...щось мусить бути...
+Oh! That's ^0000FFa sack of bad cans^000000, isn't it?	О! Це ж ^0000FFмішок зіпсованих консервів^000000, так?
+Where did you get it? Amazing!	Де ти його взяв? Неймовірно!
+Do not pretend not to know!	Не вдавай, що не знаєш!
+Need to show them our general!	Треба показати їх нашому генералові!
+It just looks wonderful.	Виглядає просто чудово.
+There's nothing more to have?	Більше нічого немає?
+Let's have smile and fun with only ours.	Усміхаймося й веселімося лише між своїми.
+To be honest, I am a member of raccoon hurray team.	Чесно кажучи, я член команди «Єноти, ура».
+A homeless community of raccoons	Спільнота безпритульних єнотів
+became a black market group.	стала угрупованням чорного ринку.
+I will make headquater of raccoon hurray team here	Я влаштую тут штаб команди «Єноти, ура»,
+after kick out group of cats.	вигнавши звідси котячу банду.
+Are you the leader?	Ти ватажок?
+Let me clear the usage of bad can.	Дай я поясню, навіщо зіпсовані консерви.
+Can it be worked as you want?	Чи вийде все так, як ти хочеш?
+This is thankful misunderstanding,	Це приємне непорозуміння,
+I am just little staff.	я лише дрібний працівник.
+I don't know who the leader is.	Я не знаю, хто ватажок.
+That is...	Це...
+for food...	для їжі...
+Don't ask me more, please!	Не питай мене більше, будь ласка!
+You look down out raccoon hurray team?	Ти зневажаєш команду «Єноти, ура»?
+Look more! To my star candy who stands island	Дивись уважніше! Моїй Star Candy, що тримає острів,
+I will make them have stomachache	я влаштую біль у животі
+with lots of bad cans.	купою зіпсованих консервів.
+Aren't you expecting?	Хіба не чекаєш із нетерпінням?
+I can't make him eat with my hand,	Я не можу нагодувати її власноруч,
+to creature in shining coral area that is basic food of star candy	тож створінь у сяйливій кораловій зоні, основну їжу Star Candy,
+I am still feeding them with bad cans.	я досі годую зіпсованими консервами.
+You must see amazing reaction, just wait!	Побачиш дивовижну реакцію, лише зачекай!
+The situation is serious.	Ситуація серйозна.
+Once the cats figure out,	Щойно коти дізнаються,
+you might be confused.	ти можеш розгубитися.
+Let's withdraw the bad cans first,	Спершу заберімо зіпсовані консерви,
+located in the shining coral area.	що лежать у сяйливій кораловій зоні.
+Plese forget what I have told you.	Будь ласка, забудь, що я тобі сказав.
+After you got 30 pcs of bad cans	Узявши 30 шт. зіпсованих консервів
+in shining coral area	у сяйливій кораловій зоні,
+do not tell the cats	не кажи котам
+or report this fact!	й не повідомляй про це!
+So you reported all things?	Отже, ти про все доповів?
+Now it's time to live a new life	Тепер час жити новим життям
+of group for hair tufts...	у банді чубчиків...
+[Gozangee]	[Gozangee]
+I have too much pain in my stomach...	У мене так болить живіт...
+Should endure myself!	Треба терпіти!
+...do bad activity...	...коїти погане...
+I came to...	Я прийшов...
+know a thing that shouldn't be	дізнатися те, що не мало
+appeared to anyone.	нікому з'являтися.
+Just pretend that I didn't see this.	Просто вдай, що я цього не бачив.
+A sack that carrying bad cans.	Мішок із зіпсованими консервами.
+I saw a sack of bad cans.	Я бачив мішок зіпсованих консервів.
+located on the deck.	він на палубі.
+Be careful of distribution for	Остерігайтеся поширення
+bad cans recently in here	зіпсованих консервів тут останнім часом,
+so should be noticed.	на це треба звернути увагу.
+So you are going to do bad activity instead of	Тож ти коїтимеш погане замість
+group of hair tufts lying in bed?	банди чубчиків, що лежить у ліжку?
+It's gonna be exciting!	Буде цікаво!
+So excited...	Так хвилююче...
+Gobonge and his friends	Gobonge та його друзі
+liked to torment ^0000FFRed Eruma^000000 in shining	понад усе любили мучити ^0000FFRed Eruma^000000 у сяйливій
+coral area more than anything.	кораловій зоні.
+Report to me after tormenting 20 ^0000FFRed Eruma^000000	Доповіси мені, помучивши 20 ^0000FFRed Eruma^000000
+What Patrol Leader do like this?	Що це ватажок патруля таке любить?
+Cheer up!!	Не сумуй!!
+This is what my flavor to do this!	Ось що мені до смаку!
+I will expect various bad activities.	Чекатиму різних поганих справ.
+Wow, you did to ^0000FFRed Eruma^000000 so badly!	Ого, ти так погано обійшовся з ^0000FFRed Eruma^000000!
+I am impressed at your work.	Я вражений твоєю роботою.
+Captain, we have work again, right?	Капітане, у нас знову робота, так?
+Hide your tears and save your tears!	Сховай сльози й прибережи сльози!
+You should cry when having a clue for bad activity	Плакати треба, коли знайдеш зачіпку для поганої справи
+at crime spot!	на місці злочину!
+I will scold you once the investigation is over!	Я вичитаю тебе, щойно розслідування скінчиться!
