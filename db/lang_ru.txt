@@ -47471,3 +47471,603 @@ Mr. Kidd sent me.	Меня прислал господин Кидд.
 Just passing by.	Просто прохожу мимо.
 ...Ah.. Ahh, I see.	...А.. А-а, понятно.
 I haven't contacted him for a while, and so he's sent you to me...	Я давно с ним не связывалась, так что он прислал тебя ко мне...
+*Sigh*.. *Cough*.	*Вздыхает*.. *Кашляет*.
+As you see, I've been feeling under the weather. I'm in no condition to contact him.	Как видишь, мне нездоровится. Я не в состоянии с ним связаться.
+...Let me think. Where I should start..?	...Дай подумаю. С чего начать..?
+I don't know if you know this, but something catastrophic happened in this town before Satan Morocc resurrected himself.	Не знаю, знаешь ли ты, но в этом городе случилось что-то ужасное ещё до того, как Satan Morroc воскрес.
+R, otherwise known as 'Rayan,' performed a ritual to break Satan Morocc's seal.	R, он же «Раян», провёл ритуал, чтобы сломать печать Satan Morroc.
+We were able to gather a group of people and stop him from completing the ritual,	Нам удалось собрать людей и не дать ему завершить ритуал,
+and although the seal wasn't broken, he succeeded in weakening it.	и хотя печать не сломалась, ему удалось её ослабить.
+Soon after we captured him, an army of monsters attacked this town	Вскоре после того, как мы его схватили, на город напала армия монстров,
+as Satan Morocc's angry roars echoed in the air.	а в воздухе раздавался яростный рёв Satan Morroc.
+R, otherwise known as Rayan, is responsible for these series of events.	R, он же Раян, виновен в этой цепочке событий.
+He caused everything that's happening now.	Всё, что происходит сейчас, — из-за него.
+Our job is primarily investigating Satan Morocc's whereabouts	Наша задача — прежде всего выяснить, где Satan Morroc,
+as well as the relation between the space gap and Satan Morocc...	а также связь между пространственным разрывом и Satan Morroc...
+We, however, couldn't let Rayan get away with what he's done	Но мы не могли позволить Раяну избежать наказания за содеянное,
+I've been focusing on pursuing Rayan.	так что я сосредоточилась на преследовании Раяна.
+If we capture him, we might also find out some information about Satan Morocc:	Если мы его поймаем, то, может, узнаем что-то и о Satan Morroc:
+we might be able to learn where he tried to summon Satan Morocc, and where we should send Satan Morocc back to...	может, выясним, где он пытался вызвать Satan Morroc и куда следует отправить Satan Morroc обратно...
+I really want to know how the space gap is linked to Satan Morocc...	Я очень хочу знать, как пространственный разрыв связан с Satan Morroc...
+*Pant Pant*... ...	*Пыхтит*... ...
+And then what?	А дальше?
+Don't strain yourself.	Не перенапрягайся.
+I'm sorry, but I'm not yet fully recovered....5.....I need to speak slowly. Please bear with me.	Прости, я ещё не совсем поправилась....5.....мне нужно говорить медленно. Пожалуйста, потерпи.
+Thank you for your kindness.	Спасибо за доброту.
+...*Pant Pant*...	...*Пыхтит*...
+I received these injuries from Rayan and his gang. I finally located them after a long stakeout and pursuit...	Эти ранения мне нанесли Раян и его банда. Я наконец выследила их после долгой засады и преследования...
+Yes... I need to write this down...	Да... Нужно это записать...
+- Mumbling something, she took down notes in an old notebook as she spoke. -	- Что-то бормоча, она записывала в старую тетрадь, пока говорила. -
+The Dandelions.. They're Rayan's puppets.	«Одуванчик».. Это марионетки Раяна.
+I was ambushed by them in a mountain far from a village...	Они устроили мне засаду в горах далеко от деревни...
+When I woke up, I was here.	Когда я очнулась, я была здесь.
+Since then, my vision's been blurry. I guess that must have been caused by my injuries...	С тех пор у меня расплывается в глазах. Наверное, из-за ранений...
+How'd you like to conduct an investigation around that area? We might find something..	Как насчёт того, чтобы провести расследование в той местности? Может, что-то найдём..
+Like important clues or where they've headed...	Например, важные подсказки или куда они направились...
+^4d4dffIf you're interested in helping me, I'll continue talking.^000000	^4d4dffЕсли хочешь мне помочь, я расскажу дальше.^000000
+Did you just come by for no reason?	Ты просто так зашёл?
+...God, I can't believe just let you come here!	...Боже, не могу поверить, что тебя просто так сюда пустили!
+Grr.. I need to teach them a lesson. Why can't they let me rest for God's sake!	Гррр.. Нужно их проучить. Почему они не могут дать мне отдохнуть, ради Бога!
+I'm sorry, but I'm extremely tired and cranky.	Прости, но я ужасно устала и раздражительна.
+If you don't have anything important to tell me, then I'd like you to leave.	Если у тебя нет ничего важного, пожалуйста, уходи.
+So, are you interested in helping me?	Итак, хочешь мне помочь?
+I remember the location was... Southwest from a village called Hugel.	Помню, то место было... к юго-западу от деревни Hugel.
+Do you know where to find Abyss Lake, where the Dragons reside?.	Знаешь, где Abyss Lake, где живут драконы?
+^4d4dffWhen you pass Abyss Lake and head west,^000000 you'll arrive at stiff mountains.	^4d4dffМиновав Abyss Lake и идя на запад,^000000 дойдёшь до крутых гор.
+I was ambushed somewhere ^4d4dffsouth of the second hill from the top of the mountain^000000	На меня напали где-то ^4d4dffк югу от второго холма от вершины горы^000000
+They ganged up on me, but I put up a good fight...	Они набросились толпой, но я хорошо отбивалась...
+I'm sure I at least made them drop something..	Уверена, я по крайней мере заставила их что-нибудь уронить..
+Please try to find something there that might serve as a clue.	Пожалуйста, попробуй найти там что-нибудь, что могло бы стать подсказкой.
+While you're gone, I'll be preparing a document to send to Mr. Kidd.	Пока тебя не будет, я буду готовить документ для господина Кидда.
+Be safe, and look out for yourself, okay?	Береги себя и будь осторожен, ладно?
+I remember the location was...	Помню, то место было...
+somewhere south of the second hill of a mountain west from Abyss Lake.	где-то к югу от второго холма горы к западу от Abyss Lake.
+How do I remember the location so clearly?	Откуда я так чётко помню место?
+It's the last location where I searched for Rayan. How can I not remember?	Это последнее место, где я искала Раяна. Как мне не помнить?
+Don't underestimate me; I'm an elite member of my guild.	Не недооценивай меня; я элитный член своей гильдии.
+Anything new?	Что-то новое?
+- You told her you couldn't find anything regarding their whereabouts,	- Ты рассказал ей, что не нашёл ничего о том, где они,
+but you found the ''Bloody Crystal of Darkness'' in the bushes.	но в кустах нашёл «Bloody Crystal of Darkness».
+..This is...it.	..Это...он.
+You can feel the evil spirit just by looking at it.	Злой дух чувствуется, едва взглянешь на него.
+This...there's no doubt. It's the same kind of crystal as the ones found on Satan Morroc and his minions.	Это...без сомнения. Такой же кристалл, как те, что находили на Satan Morroc и его приспешниках.
+But...this crystal...left there..	Но...этот кристалл...оставленный там..
+..Was it them who dropped it?	..Это они его уронили?
+So it seems Rayan and Satan Morocc...there really is something going on between those two.	Значит, похоже, между Раяном и Satan Morroc... действительно что-то происходит.
+You've worked hard. Thank you.	Ты хорошо поработал. Спасибо.
+Ha...	Ха...
+Just lying here, not being able to do anything...it's so frustrating.	Просто лежать здесь и ничего не мочь сделать...это так досадно.
+Here, take this journal to Mr. Kidd.	Вот, отнеси этот журнал господину Кидду.
+It should've been done a while ago.	Это нужно было сделать ещё давно.
+Oh, bring this crystal to him as well.	О, и этот кристалл тоже отнеси ему.
+Ah..the journal..Yes, I should record this incident onto the journal.	А..журнал..Да, нужно записать этот случай в журнал.
+All done. Here you go.	Готово. Держи.
+Here's the journal and the crystal.	Вот журнал и кристалл.
+Take them to Mr. Kidd for me.	Отнеси их господину Кидду от меня.
+- You received the journal from Rin.	- Ты получил журнал от Рин.
+Instead of a journal, it's more like a bunch of documents being exchanged. -	Это не столько журнал, сколько куча документов, которыми обмениваются. -
+...The 'Bloody Crystal of Darkness'...	...«Bloody Crystal of Darkness»...
+Where is it?	Где он?
+I'll bring it right away.	Сейчас принесу.
+^4d4dffNow what did I do with it...?^000000	^4d4dffИ куда же я его дел...?^000000
+Hurry up; deliver the journal and crystal to Mr. Kidd.	Поторопись; доставь журнал и кристалл господину Кидду.
+That's your job, isn't it?	Это ведь твоя работа, разве нет?
+*Pant* I need to rest now..	*Пыхтит* Мне нужно отдохнуть..
+My eyes are blurry...	У меня расплывается в глазах...
+*Pant Pant*...	*Пыхтит*...
+... ... I am just a patient here, don't mind me~	... ... Я здесь просто пациентка, не обращай внимания~
+Hey, you've come back at just the right time.	Эй, ты вернулся как раз вовремя.
+Look at him; this is ridiculous.	Посмотри на него; это смехотворно.
+[Rayan]	[Раян]
+I know what I did is unforgivable, no matter how good my reason might be.	Я знаю, что содеянному нет прощения, какой бы хорошей ни была моя причина.
+..But... *Sigh*... It's too late to regret it now, isn't it?	..Но... *Вздыхает*... Жалеть уже поздно, правда?
+Who is this?	Кто это?
+Don't you know? He's Rayan Moore who dared to release Satan Morocc, deceive everyone, and bring havoc to this world.	Разве ты не знаешь? Это Раян Мур, который посмел выпустить Satan Morroc, обманул всех и посеял хаос в этом мире.
+And you know what?	И знаешь что?
+Not only that, he slaughtered his own comrades without mercy!	Мало того, он безжалостно перебил собственных товарищей!
+...Waaah!	...У-а-а-а!
+..I.. I.. I killed them with my own hands!	..Я.. Я.. Я убил их собственными руками!
+*Sob*..	*Всхлипывает*..
+I'm.. I'm sorry..	Мне.. Мне жаль..
+- Rayan is shivering in fear.	- Раян дрожит от страха.
+He still hasn't gotten over the fact that he killed all of his comrades.-	Он всё ещё не оправился от того, что убил всех своих товарищей.-
+What is going on?	Что происходит?
+He doesn't look like the Rayan I know.	Он не похож на того Раяна, которого я знаю.
+I don't know. This Rayan seems to be a completely different individual than the one we know.	Не знаю. Этот Раян, похоже, совсем другая личность, чем та, которую мы знаем.
+I guess this is what they call Multiple Personality Disorder.	Думаю, это то, что называют расстройством множественной личности.
+This Rayan isn't the Rayan Moore that plotted the conspiracy,	Этот Раян — не тот Раян Мур, который задумал заговор,
+but another personality hidden inside of him.	а другая личность, скрытая в нём.
+Hey, calm down. Why don't you speak slowly?	Эй, успокойся. Почему бы тебе не говорить медленно?
+..It was me.. I was only going to pretend to break the seal of Satan Morocc...	..Это был я.. Я лишь собирался сделать вид, что ломаю печать Satan Morroc...
+Don't you see? I meant for it to just be an act! I was going to throw the town in panic...	Разве не понимаешь? Я хотел, чтобы это было лишь представление! Я собирался посеять панику в городе...
+..That would be my chance to spread the teachings of Freya, our messiah.	..Это был бы мой шанс распространить учение Фреи, нашей спасительницы.
+Then something went wrong...	А потом что-то пошло не так...
+Man, how can you be so stupid?!	Мужик, как можно быть таким глупцом?!
+*Sigh* Continue.	*Вздыхает* Продолжай.
+I was studying some documents for my plan, and then I found something by accident.	Я изучал документы для своего плана и случайно кое-что нашёл.
+That was when I became a completely different person.. *Sob*	Тогда я и стал совсем другим человеком.. *Всхлипывает*
+..My plan.. It was like I wasn't myself anymore. I wanted to release Satan Morocc for real.	..Мой план.. Будто я уже не был собой. Я захотел выпустить Satan Morroc по-настоящему.
+I kidnapped children.. Threatened my comrades.	Я похищал детей.. Угрожал товарищам.
+..I held the true ritual to break the seal and release Satan Morocc...	..Я провёл настоящий ритуал, чтобы сломать печать и выпустить Satan Morroc...
+Wah.. My.. My head hurts.. This.. No, you can't.. Waaah!	У-а.. Моя.. Моя голова болит.. Это.. Нет, нельзя.. У-а-а-а!
+..Grr.. You.. You foolish weaklings..	..Гррр.. Вы.. Вы, глупые слабаки..
+..I shall kill you.. No... Nooo!	..Я вас убью.. Нет... Не-е-ет!
+- Suddenly Rayan started talking nonsense and then pulled his hair out in anguish.	- Вдруг Раян начал нести чепуху, а потом в муках рвать на себе волосы.
+It seems as if he is trying to resist the evil personality within him. -	Похоже, он пытается сопротивляться злой личности в себе. -
+Smack his head.	Ударить по голове.
+Punch his stomach.	Ударить в живот.
+Slap his face.	Дать пощёчину.
+- Wanting to stop Rayan from going berserk, you smacked the back of his head with the journal. Rayan staggered and then fell to the ground. Nice job! -	- Чтобы остановить разбушевавшегося Раяна, ты ударил его журналом по затылку. Раян пошатнулся и упал. Отлично! -
+- Wanting to stop Rayan from going berserk, you sucker punched him in the 'ole bread basket. Rayan staggered and then fell to the ground..! -	- Чтобы остановить разбушевавшегося Раяна, ты неожиданно ударил его прямо в живот. Раян пошатнулся и упал..! -
+- Wanting to stop Rayan from going berserk, you slapped his face with the journal. Rayan staggered and then fell onto the ground. Wah! -	- Чтобы остановить разбушевавшегося Раяна, ты дал ему пощёчину журналом. Раян пошатнулся и упал. Ва! -
+- By your sudden violent move, the Bloody Crystal of Darkness flew out of your jacket, and rolled on the ground toward Rayan. -	- От твоего резкого движения Bloody Crystal of Darkness выпал из твоей куртки и покатился к Раяну. -
+Ahh....	А-а-ах....
+....? Isn't.. Isn't this?!....	....? Разве.. Разве это не?!....
+Wah! What's going on?	Ва! Что происходит?
+Why is it suddenly..?!	Почему вдруг..?!
+Is this a time-space phenomenon?!	Это пространственно-временное явление?!
+Why..? There's no gap here..?	Почему..? Здесь же нет разрыва..?
+Haha.. Muhahaha!	Ха-ха.. Му-ха-ха-ха!
+Muhahahahaha!!	Му-ха-ха-ха-ха-ха!!
+He's come.. My master has arrived!!	Он пришёл.. Мой господин прибыл!!
+As you command, master. I'm here to serve you!	Как прикажете, господин. Я здесь, чтобы служить вам!
+[Voice from Rayan]	[Голос из Раяна]
+^FF0000You insignificant humans!	^FF0000Ничтожные люди!
+I'll be back at full strength,	Я вернусь в полной силе
+and I'll pay you back for locking me in the darkness for hundreds of years!^000000	и отплачу вам за то, что сотни лет держали меня во тьме!^000000
+What.. What just happened?	Что.. Что сейчас произошло?
+Are you Rayan? Or are you someone else now?!	Ты Раян? Или теперь кто-то другой?!
+You're too late. My master has already departed!	Вы опоздали. Мой господин уже отбыл!
+I'm his loyal servant.	Я его верный слуга.
+You're too foolish to understand his great will.	Вы слишком глупы, чтобы постичь его великую волю.
+He's calling me!	Он зовёт меня!
+He needs me now!	Я ему сейчас нужен!
+You're Rin, right?	Ты ведь Рин, да?
+This is the last time you'll ever see me.	Ты видишь меня в последний раз.
+Haha... Muhahahahaha!!	Ха-ха... Му-ха-ха-ха-ха-ха!!
+....Huh...?	....А...?
+..I don't know..	..Не знаю..
+..I think he's gone..?	..Кажется, он исчез..?
+What is it? I'm a little busy...	Что такое? Я немного занята...
+Oh, I seem to have forgot to bring the Journal...	О, похоже, я забыла принести Журнал...
+...Yeah. ...I'll be back with it soon.	...Да. ...Скоро вернусь с ним.
+What should we do now?	Что нам теперь делать?
+You know, that voice.. Do you think it was Satan Morocc...?	Знаешь, тот голос.. Думаешь, это был Satan Morroc...?
+..Maybe.	..Возможно.
+Based on what the more normal Rayan has told us,	Судя по тому, что рассказал нам более нормальный Раян,
+it seems that another personality within him was forcibly created by Satan Morocc.	похоже, другую личность в нём насильно создал Satan Morroc.
+Satan Morocc must have chosen Rayan to break his seal.	Satan Morroc, наверное, выбрал Раяна, чтобы тот сломал его печать.
+He's been controlling Rayan from deep inside his mind..	Он управлял Раяном из глубин его сознания..
+And.. That Mad Rayan seems to have a connection with your Bloody Crystal of Darkness.	И.. Тот Безумный Раян, похоже, связан с твоим Bloody Crystal of Darkness.
+I didn't see that side of Rayan until you came; he was very cooperative and feeble up until then.	Я не видела такого Раяна, пока ты не пришёл; до того он был очень покладистым и слабым.
+The original Rayan seemed to remember everything that happened while he was controlled by that mad personality..	Настоящий Раян, похоже, помнил всё, что случилось, когда им управляла та безумная личность..
+He was in shock after learning that he's killed all his comrades with his own hand.	Он был в шоке, узнав, что собственноручно убил всех своих товарищей.
+He started acting differently once you approached him. I must record all of this in the journal.	Он начал вести себя иначе, как только ты к нему подошёл. Должна всё это записать в журнал.
+Right. He completely changed once he touched the crystal, as if he himself became Satan Morocc.	Да. Он совсем изменился, как только коснулся кристалла, будто сам стал Satan Morroc.
+..Damn it.	..Чёрт.
+I've marked Rayan's body in case he ran away.	Я пометила тело Раяна на случай, если он сбежит.
+We can trace him down.	Мы можем его выследить.
+I'll give you the pattern number of his magic wavelength. Can you give the number to Echinacea?	Я дам тебе номер шаблона его магической волны. Передашь номер Эхинацее?
+She'll take care of the rest.	Остальное она сделает сама.
+The pattern number is...	Номер шаблона...
+^4d4dff[SDHF92F-SDF]^000000	^4d4dff[SDHF92F-SDF]^000000
+Don't leave out even one character. Okay?	Не пропусти ни одного символа. Ладно?
+^4d4dff[VWNM94GVWN90]^000000	^4d4dff[VWNM94GVWN90]^000000
+^4d4dff[CM3-TRDFGHE0]^000000	^4d4dff[CM3-TRDFGHE0]^000000
+Here, bring this journal with you.	Вот, возьми этот журнал.
+Please don't forget the pattern number. Alright? Make sure that Echinacea gets it.	Пожалуйста, не забудь номер шаблона. Ладно? Обязательно передай его Эхинацее.
+Report to Echinacea in the Ash Vacuum, and give her the pattern number.	Доложи Эхинацее в Ash Vacuum и передай ей номер шаблона.
+The pattern number is ^4d4dff[SDHF92F-SDF]^000000. Don't leave out even one character. Okay?	Номер шаблона — ^4d4dff[SDHF92F-SDF]^000000. Не пропусти ни одного символа. Ладно?
+The pattern number is ^4d4dff[VWNM94GVWN90]^000000. Don't leave out even one character. Okay?	Номер шаблона — ^4d4dff[VWNM94GVWN90]^000000. Не пропусти ни одного символа. Ладно?
+The pattern number is ^4d4dff[CM3-TRDFGHE0]^000000. Don't leave out even one character. Okay?	Номер шаблона — ^4d4dff[CM3-TRDFGHE0]^000000. Не пропусти ни одного символа. Ладно?
+Ouch, my head..	Ой, моя голова..
+Yes? Why are you back again?	Да? Зачем ты снова вернулся?
+What...you forgot the pattern number?	Что...ты забыл номер шаблона?
+Sigh...Oh well.	Эх...Ну что ж.
+Make sure you don't forget it again. The pattern number is..	В этот раз не забудь. Номер шаблона...
+^4d4dff[SDHF92F-SDF]^000000. Don't leave out even one character. Okay?	^4d4dff[SDHF92F-SDF]^000000. Не пропусти ни одного символа. Ладно?
+^4d4dff[VWNM94GVWN90]^000000. Don't leave out even one character. Okay?	^4d4dff[VWNM94GVWN90]^000000. Не пропусти ни одного символа. Ладно?
+^4d4dff[CM3-TRDFGHE0]^000000. Don't leave out even one character. Okay?	^4d4dff[CM3-TRDFGHE0]^000000. Не пропусти ни одного символа. Ладно?
+Got it?	Понял?
+Sigh. Get going, then..	Эх. Тогда отправляйся..
+I need to take a break..	Мне нужно передохнуть..
+Ahhh~ I'm a sick person. I need to rest!	А-а-ах~ Я больна. Мне нужно отдохнуть!
+I don't want to do anything else~	Не хочу больше ничего делать~
+Hurry up and go, don't bother me~	Скорее иди, не беспокой меня~
+- For some reason, Rayan is shivering in fear. -	- Раян почему-то дрожит от страха. -
+He's not being himself for some reason.	Он почему-то сам не свой.
+I'm just glad that he's sane enough to speak to me.	Я просто рада, что он в здравом уме настолько, чтобы говорить со мной.
+I don't know what's going on with him.	Не знаю, что с ним происходит.
+You have found a pile of dirt and deep tracks under thick bushes.	Под густыми кустами ты нашёл кучу земли и глубокие следы.
+There are deep footprints and spilled blood around the area.	Вокруг глубокие следы ног и пролитая кровь.
+Some desperate fighting definitely happened here.	Здесь, безусловно, шёл ожесточённый бой.
+There are some broken branches to the side of a set of footprints that look like they're skidding backwards...	Возле следа, который будто скользил назад, несколько сломанных веток...
+Somebody must have been fallen down on the ground, or...	Наверное, кто-то упал на землю, или...
+I've been having a strange feeling around this area...	В этой местности у меня странное ощущение...
+It feels like faint mana.. ?!... Yes, I can barely see an aura.	Будто слабая мана.. ?!... Да, еле видна аура.
+...What is this?	...Что это?
+Take a careful look.	Внимательно присмотреться.
+Hmm.. This place must be where Rin fought with Rayan's gang.	Хм.. Наверное, здесь Рин сражалась с бандой Раяна.
+I don't see anything that looks important.	Ничего важного не вижу.
+As you took a careful look,	Внимательно присмотревшись,
+you notice something shining in the ground.	ты замечаешь, как что-то блестит в земле.
+^4d4dffYou have found a 'Bloody Crystal of Darkness'.^000000	^4d4dffТы нашёл «Bloody Crystal of Darkness».^000000
+I don't think I'll find anything else here...	Не думаю, что найду здесь что-то ещё...
+I should go back now.	Нужно возвращаться.
+I hope Rin will understand.	Надеюсь, Рин поймёт.
+There are traces of a battle here, including spilled blood.	Здесь следы боя, в том числе пролитая кровь.
+There's also a pile of dirt that seems out of place.	А ещё куча земли, которая будто не на своём месте.
+There are traces of a battle here, and spilled blood.	Здесь следы боя и пролитая кровь.
+You find many footprints on the ground.	Ты находишь на земле много следов.
+Considering all the blood on the ground, a battle must have occurred here fairly recently.	Учитывая всю эту кровь, бой здесь был совсем недавно.
+The footprints continue over the hill.	Следы ведут за холм.
+You found some footprints.	Ты нашёл следы.
+Somebody left a mark under this small tree.	Кто-то оставил пометку под этим деревцем.
+The mark is weathered and faded,	Пометка выветрилась и выцвела,
+but it is an arrow pointing southwest.	но это стрелка, указывающая на юго-запад.
+There's some scribbling on the tree,	На дереве какие-то каракули,
+but you can't decipher what it means.	но ты не можешь разобрать, что они значат.
+An unknown force seems to block you.	Кажется, тебя блокирует неизвестная сила.
+As soon as you touched the crystal,	Как только ты коснулся кристалла,
+you feel your body being pulled into the space gap.	ты чувствуешь, как твоё тело затягивает в пространственный разрыв.
+You remember Kidd's confused voice, screaming your name.	Ты помнишь растерянный голос Кидда, выкрикивающий твоё имя.
+By the way, where am I?	Кстати, где я?
+Argh.. My head hurts...	Аргх.. Голова болит...
+.. ? Wh... What's going on?	.. ? Ч... Что происходит?
+I can't see things.. I'm getting dizzy...	Ничего не вижу.. Меня мутит...
+Huh? Are they fighting?	А? Они дерутся?
+I can hear a crowd of people coming...	Я слышу, как приближается толпа...
+Argh! It's too dark to see...!	Аргх! Слишком темно, чтобы видеть...!
+[Familiar Female Voice]	[Знакомый женский голос]
+Shut up! It's creepy that you all look alike. Bring it on! I'm not afraid of you!	Замолчите! Аж жутко, что вы все одинаковые. Ну давайте! Я вас не боюсь!
+I'm not going to let you run away again!	Я больше не дам тебе сбежать!
+Rin!!!!	Рин!!!!
+Why? Why is Rin here? Wait, where am I?	Почему? Почему здесь Рин? Погоди, где я?
+Argh.. I can't move at all...	Аргх.. Не могу пошевелиться...
+You're not alone. So what?	Ты не один. И что?
+You're still coming with me!	Ты всё равно пойдёшь со мной!
+Hah, how impressive! You run like a rabbit!	Ха, как впечатляет! Бежишь, как кролик!
+I should have you killed you when I had the chance.	Нужно было убить тебя, когда была возможность.
+I didn't expect you to be so persistent...	Не ожидал, что ты такая настойчивая...
+That's what I wanted to say!	Это я хотела сказать!
+You played me like a chess piece,	Ты играл мной, как шахматной фигурой,
+and now I want to tear you apart in five pieces. Why don't you just shut up and surrender before I kill you?	а теперь я хочу разорвать тебя на пять кусков. Почему бы тебе не замолчать и не сдаться, пока я тебя не убила?
+Hah.. You still have no idea, huh? You already lost this game, lady.	Ха.. Ты всё ещё ничего не понимаешь, да? Ты уже проиграла эту игру, дамочка.
+I'm sorry that I have to do this.	Жаль, что приходится это сделать.
+Kill her.	Убейте её.
+Rin-!!!	Рин-!!!
+You feel helpless: you can do nothing but watch her slowly get overpowered..	Ты чувствуешь себя беспомощным: можешь лишь смотреть, как её медленно одолевают..
+Then, the pressure on your body suddenly dissipates.	И вдруг давление на твоё тело исчезает.
+You have found a laceration on the dead body;	На мёртвом теле ты видишь рваную рану;
+he must have been killed by Rin.	его, наверное, убила Рин.
+Check his pockets.	Проверить карманы.
+Shake the corpse.	Встряхнуть труп.
+It's creepy to touch a corpse, but you have decided to check his pockets for any clues.	Трогать труп жутко, но ты решил проверить его карманы на какие-нибудь подсказки.
+It's creepy to touch a corpse, but you have decided to shake and turn the body	Трогать труп жутко, но ты решил встряхнуть и перевернуть тело,
+to find any possible clues	чтобы найти возможные подсказки
+A scroll flew out of the body's jacket pocket.	Из кармана куртки трупа выпал свиток.
+You're not sure what this scroll is for, but obviously it seems pretty important.	Не знаешь, для чего этот свиток, но он явно довольно важный.
+^4d4dffYou have obtained a Sealed Magic Scroll.	^4d4dffТы получил Sealed Magic Scroll.
+Let's bring this to Kidd.^000000	Отнесём его Кидду.^000000
+You have found a Dandelion Member who was killed by Rin.	Ты нашёл члена «Одуванчика», которого убила Рин.
+It's just a corpse, but there seems to be something unnatural about it.	Это всего лишь труп, но в нём будто что-то неестественное.
+Now's not the time to examine corpses.	Сейчас не время осматривать трупы.
+You better take care of your living enemies first!	Сначала лучше справься с живыми врагами!
+- You find a side door that leads to the basement.	- Ты находишь боковую дверь, ведущую в подвал.
+A faint light is shining through the hinges.	Сквозь петли пробивается слабый свет.
+There are people inside, talking loudly. -	Внутри громко разговаривают люди. -
+Hey Rayan, say something.	Эй, Раян, скажи что-нибудь.
+We did everything you asked,	Мы сделали всё, что ты просил,
+but...	но...
+..This is totally wrong.	..Это совсем неправильно.
+We did something that we shouldn't have.	Мы сделали то, чего не следовало делать.
+Come on, reconsider this.	Ну же, передумай.
+Rayan, Rayan!	Раян, Раян!
+All we wanted was just to shake up the town just a little bit,	Мы хотели лишь немного всколыхнуть город,
+not summon Satan Morocc! The ritual failed like we first planned, but..	а не вызывать Satan Morroc! Ритуал провалился, как мы сначала и планировали, но..
+[Voices]	[Голоса]
+That's right. It failed, but what happened? Satan Morocc resurrected himself.	Именно так. Он провалился, но что случилось? Satan Morroc воскрес.
+He'll bring the end of this world.	Он принесёт конец этому миру.
+What have we done?!	Что мы натворили?!
+We can't even go back to our country now!	Теперь мы даже не можем вернуться в свою страну!
+[Anxious Voice]	[Тревожный голос]
+..We all knew that we would be disposed after we stopped being useful.. Just like pawns in a chess match.	..Мы все знали, что от нас избавятся, как только мы станем не нужны.. Как от пешек в шахматной партии.
+But I'm curious.	Но мне интересно.
+Rayan..	Раян..
+Rayan, say something!	Раян, скажи что-нибудь!
+What the hell's wrong with you?	Что с тобой, чёрт возьми, такое?
+Why, can't you still forget the Assassin?	Что, всё ещё не можешь забыть ту Убийцу?
+..Hey, tell us. What should we do now?	..Эй, скажи нам. Что нам теперь делать?
+Let me ask you one question.	Позволь спросить тебя одно.
+..Did you.. Did you really summon Satan Morocc?	..Ты.. Ты правда вызвал Satan Morroc?
+Did you really ask us to help you resurrect Satan Morocc?!	Ты правда просил нас помочь тебе воскресить Satan Morroc?!
+If your silence means yes, I'm out!	Если твоё молчание означает «да», я выхожу!
+I didn't know then, but I know now. I'm leaving!	Тогда я не знал, но теперь знаю. Я ухожу!
+Incompetent weaklings.	Никчёмные слабаки.
+I don't need you anymore.	Вы мне больше не нужны.
+Thank you for following my lead so far.	Спасибо, что до сих пор шли за мной.
+But you're nothing but puppets of the goddess.. *Giggle Giggle*	Но вы всего лишь марионетки богини.. *Хи-хи*
+Hey, hey! What are you doing?!	Эй, эй! Что ты делаешь?!
+Why are you doing this?!	Зачем ты это делаешь?!
+- You hear loud thuds and thumping in the midst of their yelling and screaming.	- Среди криков и визга слышны громкие удары и грохот.
+It sounds like they're having a serious dispute.-	Похоже, у них серьёзный спор.-
+..Rayan? ..Morroc? ..Resurrect..?	..Раян? ..Morroc? ..Воскресить..?
+I have no idea what they're talking about. Why are they fighting?	Не представляю, о чём они. Почему они дерутся?
+You ignorant puppets..	Вы, невежественные марионетки..
+You're too stupid to understand my master's great will..	Вы слишком тупы, чтобы постичь великую волю моего господина..
+..Oh, right. I completely forgot about 'it.' It's time to take it back.	..А, точно. Я совсем забыл про «это». Пора забрать его назад.
+What do you say? *Giggle Giggle*	Что скажешь? *Хи-хи*
+What the?! Does he know I'm here?!	Что за?! Он знает, что я здесь?!
+I'd better run!	Лучше бежать!
+- You used a Butterfly Wing.-	- Ты использовал Butterfly Wing.-
+- The side to the basement is open.	- Боковая дверь в подвал открыта.
+You can enter if you want. -	Можешь войти, если хочешь. -
+Do not enter.	Не входить.
+You have decided to not enter the basement.	Ты решил не входить в подвал.
+- This door seems to lead to the basement,	- Эта дверь, похоже, ведёт в подвал,
+but it's locked pretty securely. -	но заперта очень надёжно. -
+A man covered in blood is standing at a corner with a mysterious grin.	В углу стоит окровавленный мужчина с загадочной ухмылкой.
+I guess it was the right timing.	Похоже, как раз вовремя.
+By the way, who is this guy?	Кстати, кто этот парень?
+He looks kind of.. He's insane, isn't he?	Он какой-то.. Он безумный, правда?
+Woah! Where did you come from?	Ого! Откуда ты взялся?
+..From somewhere.	..Откуда-то.
+Anyways..	Как бы то ни было..
+..Who am I..?	..Кто я..?
+..I think I forgot..	..Кажется, я забыл..
+They're all dead.. I've killed them.	Они все мертвы.. Я их убил.
+Hehehe, I just followed the will of my master.	Хе-хе-хе, я лишь исполнил волю моего господина.
+No.. No way!	Нет.. Не может быть!
+Rayan?!	Раян?!
+What? Is this really the Rayan we've been chasing?	Что? Это правда тот Раян, за которым мы гнались?
+Right, you said Rayan was having a dispute with his buddies..	Точно, ты говорил, что Раян спорил со своими дружками..
+..Ray.. Rayan? That's my name? That's right..	..Ра.. Раян? Это моё имя? Так..
+I'm Rayan. Rayan Moore.	Я Раян. Раян Мур.
+Who are you..?	Кто вы..?
+Where am I? What's all this blood?!	Где я? Что это за кровь?!
+..Huh? Where am I? What happened to my friends?	..А? Где я? Что случилось с моими друзьями?
+..I guess I was right. He really is Rayan Moore.	..Похоже, я был прав. Это правда Раян Мур.
+What's wrong with him?	Что с ним?
+He seems.. He seems really confused. Maybe even unstable.	Он.. Он, кажется, совсем растерян. Может, даже неуравновешен.
+Well, it's the perfect time to capture this guy before he can kill us.	Что ж, самое время схватить этого парня, пока он нас не убил.
+Rin will know if this is the real Rayan because I've never seen him without his mask..	Рин узнает, настоящий ли это Раян, потому что я никогда не видел его без маски..
+I'll bring this guy to Rin so she can interrogate him.	Я отведу этого парня к Рин, пусть она его допросит.
+I'll see you at the camp.	Увидимся в лагере.
+- You watched Mr. Kidd arrest the unconscious Rayan and take out a teleportation item. You decide to return to town. -	- Ты смотрел, как господин Кидд арестовал бессознательного Раяна и достал предмет телепортации. Ты решаешь вернуться в город. -
+I live to serve my master!	Я живу, чтобы служить своему господину!
+Are you his enemy?	Ты его враг?
+DIE!	УМРИ!
+You find a horribly dismembered dead body.	Ты находишь ужасно расчленённое мёртвое тело.
+It is disgusting to decribe the status of the Corpse!.	Состояние трупа противно даже описывать!.
+You find a horribly disfigured corpse.	Ты находишь ужасно обезображенный труп,
+that appears to have been crushed to death.	похоже, раздавленный насмерть.
+You find a terribly mutated corpse.	Ты находишь ужасно мутировавший труп.
+R.I.P.	Покойся с миром.
+You find a terribly mutilated corpse.	Ты находишь ужасно изуродованный труп.
+Rest in peace.	Покойся с миром.
+I guess you're a first-time customer, huh?	Ты, наверное, новый клиент, да?
+For more details about our contract, you need to talk to our staff first.	Подробнее о нашем контракте сначала поговори с нашими сотрудниками.
+Your storage will be opened shortly.	Твоё хранилище сейчас откроется.
+Alliance Forces Post -> 5500z	Alliance Forces Post -> 5500z
+Manuk Camp -> 7500z	Manuk Camp -> 7500z
+Please give me some Piece of Fish.	Пожалуйста, дай мне Piece of Fish.
+Splendide Camp -> 7500z	Splendide Camp -> 7500z
+Outsider?	Чужак?
+Outsiders have been coming more frequently.	Чужаки приходят всё чаще.
+It seems like our superiors have permitted your entrance, so I won't stop you either.	Похоже, наше начальство разрешило тебе войти, так что и я тебя не остановлю.
+[Arc]	[Арк]
+My name is Arc.	Меня зовут Арк.
+By the way, hmm... Can you understand what I'm saying?	Кстати, хм... Ты понимаешь, что я говорю?
+Shake my head	Покачать головой
+What? Did you just say 'Yes'?	Что? Ты только что сказал «да»?
+Can't believe we understand eachother!	Не верится, что мы понимаем друг друга!
+When did you learn our language?	Когда ты выучил наш язык?
+What is your race called?	Как называется твоя раса?
+- I show my ring to Arc and explain everything including how I ended up here... -	- Я показываю Арку своё кольцо и рассказываю всё, в том числе как я здесь оказался... -
+So...hmm, That's how it is...	Значит...хм, вот как оно...
+The source of that huge shock and mysterious explosion...	Источник того мощного толчка и загадочного взрыва...
+Quite an interesting story.	Довольно интересная история.
+That's why you humans were exploring here and there...	Вот почему вы, люди, исследовали всё тут и там...
+Now I clearly understand that you are not sent by the giants of Manuk.	Теперь я ясно понимаю, что вас не прислали великаны Manuk.
+Thank you for telling me these interesting stories.	Спасибо, что рассказал мне эти интересные истории.
+Oh? Is that so?	О? Вот как?
+We use different languages as expected...	Как и следовало ожидать, мы говорим на разных языках...
+That's a bit frustrating.	Это немного досадно.
+By the way, you...	Кстати, ты...
+No, never mind...	Нет, ничего...
+What is your name?	Как тебя зовут?
+That's a strange pronunciation.	Странное произношение.
+I might mispronunce it, so please understand...	Я могу произносить неправильно, так что прости...
+Anyways, I have a favor to ask you. Is it okay?	Как бы то ни было, у меня к тебе просьба. Можно?
+What favor?	Какая просьба?
+Not now.	Не сейчас.
+Um...Ah..It's...	Э-э...А..Это...
+A little...complicated...	Немного...сложно...
+- Arc looks around to check if someone else is around. Satisfied you're alone he continues with his story in a low tone. -	- Арк оглядывается, проверяя, нет ли кого рядом. Убедившись, что вы одни, он тихо продолжает. -
+Frankly, I'm worried about a friend of mine who left without permission saying that she's going to check on your camp. She hasn't come back since then.	Честно говоря, я волнуюсь за подругу, которая без разрешения ушла, сказав, что проверит ваш лагерь. С тех пор она не вернулась.
+But, I can't leave this post to look for her 'cause I have a duty to guard the research data stored here.	Но я не могу покинуть этот пост, чтобы её искать, потому что должен охранять исследовательские данные, которые здесь хранятся.
+Since she left without permission, I can't even report to my superiors... that will just end up as a bigger problem.	Поскольку она ушла без разрешения, я даже не могу доложить начальству... это лишь обернётся ещё большей проблемой.
+The thought of it just worries me...	От одной мысли мне тревожно...
+As a matter of fact, we are trying not to have any contact with the giants of Manuk so we stay away from each other's territory.	На самом деле мы стараемся не контактировать с великанами Manuk и не заходим на территорию друг друга.
+That camp of yours is located in the area that has been acting as the neutral zone between our two races...	Ваш лагерь расположен на земле, которая была нейтральной зоной между нашими двумя расами...
+If she has gotten close to their side then she might have gone over to the snow fields...	Если она приблизилась к их стороне, то могла уйти на снежные поля...
+That will make it even more difficult for us to look for her...	Тогда нам будет ещё труднее её искать...
+The Manuk giants might misunderstand this as provoking them...Couldn't they?	Великаны Manuk могут воспринять это как провокацию... Разве нет?
+So...the point is, you want me to look for your friend. Right?	Значит...суть в том, что ты хочешь, чтобы я искал твою подругу. Так?
+Because you can't do it yourself from all these complicated situations?	Потому что сам не можешь из-за всех этих сложностей?
+You're quite observant.	Ты довольно наблюдателен.
+Sure, I will do it.	Конечно, сделаю.
+Sorry, can't help you.	Прости, не могу помочь.
+But, I'm going to need more information if I'm going to look for her.	Но мне понадобится больше сведений, чтобы её искать.
+You don't have to worry about that...	Об этом не волнуйся...
+^4d4dffTerra^000000 has a habit of making a knot out of plants to mark her destination.	У ^4d4dffТерры^000000 привычка завязывать растения узлом, чтобы отметить свой путь.
+She does it so that she won't get lost.	Она делает это, чтобы не заблудиться.
+If you find a trail of knotted plants it should lead you to where she is.	Если найдёшь след из завязанных растений, он должен привести тебя к ней.
+It can be hard to look for them, but it's better than doing nothing...	Их может быть трудно искать, но это лучше, чем ничего не делать...
+Please, I beg of you.	Пожалуйста, умоляю тебя.
+Ah, and please keep this a secret from the other Laphines.	А, и, пожалуйста, держи это в тайне от других Лафинов.
+Please, find her.	Пожалуйста, найди её.
+It sure was an unreasonable favor...	Это была слишком неразумная просьба...
+You too were sent here to carry on a mission...	Тебя ведь тоже прислали сюда выполнять миссию...
+That was thoughtless of me...	Это было опрометчиво с моей стороны...
+Is that so? Of course.	Вот как? Конечно.
+You were sent here to carry on your own mission...	Тебя прислали сюда выполнять собственную миссию...
+Keep that in mind when searching for her. And don't tell any other Laphine's about her missing.	Помни об этом, ища её. И не говори другим Лафинам, что она пропала.
+Do me this favor please.	Сделай мне это одолжение, пожалуйста.
+Did you find anything?	Ты что-нибудь нашёл?
+Have you found any knotted plants?	Ты нашёл завязанные растения?
+Yeah, that's the mark	Да, это пометка,
+that Terra leaves.	которую оставляет Терра.
+Keep it up and find her	Продолжай и найди её
+Ah, Well met!	А, какая встреча!
+What do I do now?!	Что мне теперь делать?!
+What? What happened?	Что? Что случилось?
+- Arc looks like he was thrown into confusion about something. -	- Похоже, Арк из-за чего-то совсем растерялся. -
+Terra...	Терра...
+Terra came back!!!	Терра вернулась!!!
+but, she was covered all over with wounds...	но она вся в ранах...
+Covered with wounds?	Вся в ранах?
+She didn't even get treatment!	Она даже не полечилась!
+She just took the Bradium with that exhausted body!	Просто взяла Bradium с этим измученным телом!
+Didn't even tell me the reason!	Даже не сказала мне почему!
+I told her no, but she wouldn't listen to me!	Я говорил ей «нет», но она не слушала!
+It happened all of a sudden.	Всё случилось так внезапно.
+What shoud I do now?	Что мне теперь делать?
+What do I have to do?	Что я должен сделать?
+Terra left again and she was hurt...	Терра снова ушла, и она ранена...
+And I just stood here...doing nothing.	А я просто стоял здесь...ничего не делая.
+You have a strong sense of responsibility.	У тебя сильное чувство ответственности.
+......anyways.	......как бы то ни было.
+I couldn't either stop her, or follow her...	Я не смог ни остановить её, ни пойти за ней...
+What now...?	Что теперь...?
+Why did she take the Bradium...?	Зачем она взяла Bradium...?
+- You tell Arc about the Giant from the cave. -	- Ты рассказываешь Арку о Великане из пещеры. -
+What? Is that what happened?	Что? Вот как всё было?
+Bradium...is certainly a precious ore for Sapha.	Bradium...безусловно, ценная руда для Сафа.
+They use a refined Bradium ore...	Они используют очищенную руду Bradium...
+You said that a Sapha was hurt?	Ты говорил, что Сафа был ранен?
+And its body was already stiff?	И его тело уже окоченело?
+Terra!!	Терра!!
+- Arc suddenly began gathering up his gear. -	- Арк вдруг начал собирать своё снаряжение. -
+Where was that cave where you found that Sapha?	Где та пещера, где ты нашёл того Сафа?
+There was no such cave when we inspected our surrounding areas.	Когда мы осматривали окрестности, никакой пещеры не было.
+What are you trying to do?	Что ты собираешься делать?
+I'm going out to look for Terra. She took the Bradium with her, it has got to be something to do with that Sapha.	Я иду искать Терру. Она взяла с собой Bradium, это точно связано с тем Сафа.
+Is it okay for you to leave your post?	А тебе можно покидать пост?
+It's.. ...	Это.. ...
+...No....	...Нет....
+Shit, then what should I do!!	Чёрт, так что мне делать!!
+I will go. I'm the one who knows exactly where that cave is.	Я пойду. Я знаю, где именно та пещера.
+I will go and bring her back.	Я пойду и приведу её обратно.
+If Terra headed for that cave, I should be able to find her.	Если Терра пошла к той пещере, я должен её найти.
+Let's hear rest of the story from Terra.	Остальную историю услышим от Терры.
+It is important for you to guard this place, isn't it?	Тебе ведь важно охранять это место, да?
+If Terra really took the Bradium without any permission...	Если Терра правда взяла Bradium без разрешения...
+The higher ups won't just remain still...	Начальство не будет стоять в стороне...
+I'm sorry to ask you but...	Прости, что прошу, но...
+Please go and bring her back here...	Пожалуйста, сходи и приведи её сюда...
+I'm really sorry for getting you into this mess.....	Мне правда жаль, что я втянул тебя в эту историю.....
+...Please, find Terra.	...Пожалуйста, найди Терру.
+What? A wounded Laphine in the Sapha's village?	Что? Раненый Лафин в деревне Сафа?
+Was it Terra?! Was she captured by those Sapha bastards?!	Это была Терра?! Её схватили эти сафские мерзавцы?!
+Calm down. I couldn't check out exactly who the captured Laphine was.	Успокойся. Я не смог разглядеть, кто именно тот схваченный Лафин.
+And they seem to have no intention of harming the Laphine.	И, похоже, они не собираются вредить Лафину.
+Also, they were looking for something that can cure a wounded Laphine...	К тому же они искали что-то, чем можно вылечить раненого Лафина...
+If we bring some medicine to them, we might have a chance to see who the Laphine is.	Если принесём им лекарства, может, удастся увидеть, кто этот Лафин.
+I understand how anxious you feel.. but that is the only way I can think of finding out who it is.	Понимаю, как ты волнуешься.. но это единственный способ, который я могу придумать, чтобы узнать, кто это.
+I will take some things to treat the wounds with me and if it turns out that the captured Laphine is Terra, I will bring her back.	Я возьму с собой что-нибудь для лечения ран, и если схваченный Лафин окажется Террой, я приведу её обратно.
+OK, that seems like the best thing we can do for this situation...	Ладно, похоже, это лучшее, что мы можем сделать в этой ситуации...
+Do you by any chance know about the 'Yggdrasil'?	Ты случайно не знаешь про «Yggdrasil»?
+There's nothing better than the Yggdrasilberry to treat wounds...	Нет ничего лучше Yggdrasilberry для лечения ран...
+Especially for us Laphine...	Особенно для нас, Лафинов...
+If you have a Yggdrasilberry, you can use it to cure that Laphine...	Если есть Yggdrasilberry, можешь вылечить того Лафина...
+.Yggdrasil is the tree of life... its roots are in touch with everything in this world.	.Yggdrasil — дерево жизни... его корни касаются всего в этом мире.
+I have...	У меня...
+...only three Yggdrasilberries...	...всего три Yggdrasilberry...
+I will give you these but they won't be enough...	Я дам тебе их, но их не хватит...
+Outside... there is a huge tree... where the root of the Yggdrasil is exposed.... it should be there.	Снаружи... есть огромное дерево... где выходит на поверхность корень Yggdrasil.... там должно быть.
+Sometimes you can find Yggdrasilberries around there.	Иногда там можно найти Yggdrasilberry.
+Go find few more and bring them with you. Hurry!	Найди ещё несколько и возьми с собой. Быстрее!
+There's a huge root of the tree near a swamp at the outskirts of this area.	На окраине этой местности у болота есть огромный корень дерева.
+That's where the tree of life's root is exposed.	Там корень дерева жизни выходит на поверхность.
+You should be able to find some Yggdrasilberries there.	Ты должен найти там несколько Yggdrasilberry.
+You will need at least 6~7 of them...	Тебе понадобится как минимум 6~7...
+.... .. I hope she is safe..	.... .. Надеюсь, она в безопасности..
+As soon as you are done collecting the berries, bring them to the Sapha Village right away!!!	Как только соберёшь ягоды, сразу неси их в деревню Сафа!!!
+Terra... please be safe.	Терра... пожалуйста, будь в безопасности.
+...Oh where is Terra...?	...О, где же Терра...?
+Terra's back!!!	Терра вернулась!!!
+She is back in one piece!	Она вернулась целой!
+...She hasn't been saying a single word since her return, I told her to rest in Yai...	...С тех пор как вернулась, она не сказала ни слова, я сказал ей отдохнуть в Yai...
+Please come by if you don't mind...	Пожалуйста, зайди, если не против...
+Terra's Yai.	Yai Терры.
+Which is her Private Residence... It's located at the Southeast direction from here.	То есть её личное жилище... Оно к юго-востоку отсюда.
+I would like to hear a detailed account of what happened.	Я хотел бы услышать подробный рассказ о том, что случилось.
+What happened....while she was gone?	Что случилось....пока её не было?
+I would like to hear a detailed account fn what happened...	Я хотел бы услышать подробный рассказ о том, что случилось...
+Please go to Terra's Yai later.	Пожалуйста, зайди потом в Yai Терры.
+I really appreciate what you've done for us.	Я очень ценю то, что ты для нас сделал.
+But, I'm worried about Terra.	Но я волнуюсь за Терру.
+I hope she can be her old self...	Надеюсь, она снова станет такой, как раньше...
+Ah~Ah~Stop right there...	А~А~Стой там...
+This area is off-limits to unauthorized personnel.	Посторонним сюда вход запрещён.
+Yur,Dur AnoVa?	Yur,Dur AnoVa?
+Wha? Dieb OsaDur .. 	Wha? Dieb OsaDur .. 
+ah..RuffThus NeAsh. man nesAsh OdesAlah ?	ah..RuffThus NeAsh. man nesAsh OdesAlah ?
+- I can't understand what he's saying... Oh god how frustrating. -	- Не понимаю, что он говорит... Боже, как досадно. -
+NeiVil !	NeiVil !
+narNoth nesMush.	narNoth nesMush.
+AnuDur AmanDana Goth nar!	AnuDur AmanDana Goth nar!
+- We don't seem to understand eachother. -	- Похоже, мы друг друга не понимаем. -
+Halt.	Стой.
+This area is restricted unless you have been given permission.	Сюда нельзя без разрешения.
+Especially to outsiders like you.	Особенно чужакам, как ты.
+Tal-!	Tal-!
+Agoltas Me...	Agoltas Me...
+- Looks like we don't understand each other. This could be troublesome... -	- Похоже, мы друг друга не понимаем. Это может быть проблемой... -
+Weeds are easy to find around here...	Здесь легко найти сорняки...
+A closer look reveals that there's one knotted stem...	Присмотревшись, видишь один завязанный стебель...
+It looks like this is Terra's trace that Arc told me about.	Похоже, это след Терры, о котором говорил Арк.
+A knotted leaf is pointing toward the^4d4dff Southern^000000 direction.	Завязанный листок указывает на^4d4dff юг^000000.
+This is a marking Terra left to remember the way back home.	Это пометка, которую Терра оставила, чтобы запомнить дорогу домой.
+A knotted leaf is pointing^4d4ff South^000000.	Завязанный листок указывает на^4d4ff юг^000000.
+There's nothing too special about it.	Ничего особенного.
+A knotted leaf is pointing ^4d4dff East^000000.	Завязанный листок указывает на ^4d4dff восток^000000.
+A knotted leaf is pointing ^4d4dff North^000000.	Завязанный листок указывает на ^4d4dff север^000000.
+There are footprints here as well as signs that someone has fallen.	Здесь следы ног и признаки того, что кто-то упал.
+It looks like someone was fighting here?	Похоже, здесь кто-то дрался?
+But who?	Но кто?
+There are footprints heading ^4d4dffNorth^000000.	Следы ведут на ^4d4dffсевер^000000.
+Someone must have had a fight here.	Здесь, наверное, кто-то дрался.
+There are footprints here that seem to be leading towards something.	Здесь следы, которые будто куда-то ведут.
+There's evidence that there was a fight here too.	Здесь тоже признаки драки.
+These footsteps can't be a Laphine's...	Эти следы не могут быть лафинскими...
+There are footprints that lead to^4d4dff the Root of a huge tree^000000.	Следы ведут к^4d4dff корню огромного дерева^000000.
+There's a stem entangled inside an opening in the roots of a huge tree...	В проёме среди корней огромного дерева запутался стебель...
+It looks like something slipped here.	Похоже, здесь что-то соскользнуло.
+A cold breeze is blowing out from deep inside the tree.	Из глубины дерева веет холодный ветер.
+Follow the trace.	Идти по следу.
+Looks dangerous... head back.	Похоже на опасность... повернуть назад.
+You take a one step forward carefully through the muddy roots and slip.	Ты осторожно делаешь шаг вперёд по грязным корням и поскальзываешься.
+It's too dark to see anything inside...but it feels like there's a big hole at the bottom.	Внутри слишком темно, чтобы что-то увидеть...но кажется, внизу большая дыра.
+I'd better step back...It looks dangerous.	Лучше отступить...Похоже на опасность.
+Between huge roots, there is a hole leads to the underground cave.	Между огромными корнями — отверстие, ведущее в подземную пещеру.
+Go inside.	Войти.
+I'm not going in there.	Я туда не пойду.
+Again, you slip through the muddy roots.	Ты снова поскальзываешься на грязных корнях.
+You decide to come back later.	Ты решаешь вернуться позже.
+Strange looking stems are entangled inside an opening of huge roots.	В проёме огромных корней запутались странные стебли.
+Surface looks unstable...I should step away before I slip on it.	Поверхность кажется шаткой...Лучше отойти, пока не поскользнулся.
+This is the only spot where sunlight is shining down through a hole in the ceiling.	Это единственное место, куда через отверстие в потолке падает солнечный свет.
+Looking up I see the roots of the tree and stems digging up a mud-plastered wall, so the sunlight could shine through....2.j...There is a statue of Giant on the ground.	Взглянув вверх, вижу, как корни дерева и стебли разрыли обмазанную глиной стену, чтобы пробился солнечный свет....2.j...На земле статуя Великана.
+A statue in a place like this...	Статуя в таком месте...
+Hm, This resembles... that giant tribe in Manuk...	Хм, она похожа на... то племя великанов в Manuk...
+Huh? It's wearing a muffler...	А? На ней шарф...
+...It can't be!	...Не может быть!
+It has a lot of scars on it... as if it had been in a severe fight...	На ней много шрамов... будто после ожесточённого боя...
+And it appears like it's holding something in its arms...	И кажется, она что-то держит в руках...
+Just what happened here?	Что же здесь случилось?
+I can't imagine what happened here, but I don't see Terra's marks anymore...	Не представляю, что здесь случилось, но пометок Терры больше не вижу...
+and this cave looks unsafe... I'd better go back to Arc for now.	а эта пещера кажется опасной... Лучше пока вернуться к Арку.
+Could it be... Terra was fighting this Giant?	Неужели... Терра сражалась с этим Великаном?
+Anyways... How do I get out of here?	Как бы то ни было... Как мне отсюда выбраться?
