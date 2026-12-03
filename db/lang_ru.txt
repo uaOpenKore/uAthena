@@ -47267,7 +47267,7 @@ Want a snack?	Хочешь перекусить?
 Mr. Defaria has sent me.	Меня прислал господин Дефария.
 ..I guess he's finally made a fire, huh?	..Похоже, он наконец развёл огонь, так?
 Tell him thanks for these sweet potatoes.	Передай ему спасибо за эту сладкую картошку.
-Ask about Dandelion.	Спросить про «Одуванчик».
+Ask about Dandelion.	Спросить про Dandelion.
 Ask about Arunafeltz.	Спросить про Arunafeltz.
 I'm indebted to them, but they all died before I had a chance to pay them back.	Я в долгу перед ними, но они все погибли, прежде чем я успел отблагодарить.
 If you're asking about my political opinion, I'm not going to answer.	Если спрашиваешь о моём политическом мнении, я не буду отвечать.
@@ -47401,23 +47401,23 @@ you should bring me ^4d4dff20 Sweet Potatoes and 30 Logs^000000 in return.	то вз
 Excuse me, sir...	Простите, господин...
 What..?	Что..?
 Didn't you forget something?	Вы ничего не забыли?
-.. Dandelion? I wanted you to tell me what you knew.	.. «Одуванчик»? Я хотел, чтобы вы рассказали, что знаете.
-I was hoping you'd remember something about Dandelion.	Я надеялся, вы что-нибудь вспомните про «Одуванчик».
+.. Dandelion? I wanted you to tell me what you knew.	.. Dandelion? Я хотел, чтобы вы рассказали, что знаете.
+I was hoping you'd remember something about Dandelion.	Я надеялся, вы что-нибудь вспомните про Dandelion.
 ..So,	..Так,
 do you want me to confirm	ты хочешь, чтобы я подтвердил,
-if Dandelion is really supported by Arunafeltz?	действительно ли «Одуванчик» поддерживает Arunafeltz?
+if Dandelion is really supported by Arunafeltz?	действительно ли Dandelion поддерживает Arunafeltz?
 Umm.. I don't know what to say.. I don't feel comfortable talking about politics.	Э-э.. Не знаю, что сказать.. Мне неудобно говорить о политике.
 ..Do you mind delivering these to Mr. Kidd?	..Можешь доставить это господину Кидду?
 - Defaria has given you 2 Nice Sweet Potatoes. -	- Дефария дал тебе 2 Nice Sweet Potato. -
 Um, I just told you to deliver those sweet potatoes to Mr. Kidd.	Э-э, я ведь только что сказал доставить ту сладкую картошку господину Кидду.
 Say, did he like them?	Скажи, ему понравилось?
 Hahaha..	Ха-ха-ха..
-Dandelion was like a ghost.	«Одуванчик» был как призрак.
+Dandelion was like a ghost.	Dandelion был как призрак.
 There are many different types of people in this world.	В этом мире много разных людей.
 Some people want war while others are against it.	Одни хотят войны, другие — против неё.
-The Dandelions were the former case.	«Одуванчик» относился к первым.
+The Dandelions were the former case.	Dandelion относился к первым.
 Those right-ists believed in a distorted patriotism. They thought shedding blood was the only way to make peace.	Эти правые верили в искажённый патриотизм. Они думали, что пролитие крови — единственный путь к миру.
-They organized Dandelion,	Они создали «Одуванчик»
+They organized Dandelion,	Они создали Dandelion
 and they happened to ally themselves with the warmongers in the government.	и так случилось, что объединились с поджигателями войны в правительстве.
 That's how they grew so strong.	Вот как они так усилились.
 At first, their purpose was limited to gathering intel and spying on other countries.	Сначала их цель ограничивалась сбором разведданных и шпионажем за другими странами.
@@ -47498,7 +47498,7 @@ Thank you for your kindness.	Спасибо за доброту.
 I received these injuries from Rayan and his gang. I finally located them after a long stakeout and pursuit...	Эти ранения мне нанесли Раян и его банда. Я наконец выследила их после долгой засады и преследования...
 Yes... I need to write this down...	Да... Нужно это записать...
 - Mumbling something, she took down notes in an old notebook as she spoke. -	- Что-то бормоча, она записывала в старую тетрадь, пока говорила. -
-The Dandelions.. They're Rayan's puppets.	«Одуванчик».. Это марионетки Раяна.
+The Dandelions.. They're Rayan's puppets.	Dandelion.. Это марионетки Раяна.
 I was ambushed by them in a mountain far from a village...	Они устроили мне засаду в горах далеко от деревни...
 When I woke up, I was here.	Когда я очнулась, я была здесь.
 Since then, my vision's been blurry. I guess that must have been caused by my injuries...	С тех пор у меня расплывается в глазах. Наверное, из-за ранений...
@@ -47749,7 +47749,7 @@ A scroll flew out of the body's jacket pocket.	Из кармана куртки трупа выпал сви
 You're not sure what this scroll is for, but obviously it seems pretty important.	Не знаешь, для чего этот свиток, но он явно довольно важный.
 ^4d4dffYou have obtained a Sealed Magic Scroll.	^4d4dffТы получил Sealed Magic Scroll.
 Let's bring this to Kidd.^000000	Отнесём его Кидду.^000000
-You have found a Dandelion Member who was killed by Rin.	Ты нашёл члена «Одуванчика», которого убила Рин.
+You have found a Dandelion Member who was killed by Rin.	Ты нашёл члена Dandelion, которого убила Рин.
 It's just a corpse, but there seems to be something unnatural about it.	Это всего лишь труп, но в нём будто что-то неестественное.
 Now's not the time to examine corpses.	Сейчас не время осматривать трупы.
 You better take care of your living enemies first!	Сначала лучше справься с живыми врагами!
@@ -81537,7 +81537,7 @@ I don't deserve this!	Я этого не заслуживаю!
 Why do you keep hounding	Почему ты меня всё время
 me with these questions?	донимаешь этими вопросами?
 Did... Did something	Не... Не случилось ли
-happen when Bruspetti	чего, когда Бруспетти
+happen when Bruspetti	чего, когда Bruspetti
 confronted you at Freya's	встретила тебя у Freya's
 Spring? What did exactly	Spring? Что именно
 did she learn about	она узнала о
@@ -81564,7 +81564,7 @@ heard a word from her since!	с тех пор не слышал от неё ни слова!
 I don't know anything	Я ничего не знаю
 When you get to be my	Когда доживёшь до моего
 ^3355FFThis must be	^3355FFЭто, наверное,
-Bruspetti's diary!	дневник Бруспетти!
+Bruspetti's diary!	дневник Bruspetti!
 My master may not have	Мой мастер, может, и не обладает
 my sheer talent, but he	моим невероятным талантом, но он
 is very knowledgable in	очень сведущ

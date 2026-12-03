@@ -47267,7 +47267,7 @@ Want a snack?	Хочеш перекусити?
 Mr. Defaria has sent me.	Мене прислав пан Дефарія.
 ..I guess he's finally made a fire, huh?	..Схоже, він нарешті розпалив вогонь, так?
 Tell him thanks for these sweet potatoes.	Передай йому дякую за цю солодку картоплю.
-Ask about Dandelion.	Спитати про «Кульбабу».
+Ask about Dandelion.	Спитати про Dandelion.
 Ask about Arunafeltz.	Спитати про Arunafeltz.
 I'm indebted to them, but they all died before I had a chance to pay them back.	Я в боргу перед ними, але вони всі загинули, перш ніж я встиг віддячити.
 If you're asking about my political opinion, I'm not going to answer.	Якщо питаєш про мою політичну думку, я не відповідатиму.
@@ -47401,23 +47401,23 @@ you should bring me ^4d4dff20 Sweet Potatoes and 30 Logs^000000 in return.	то на
 Excuse me, sir...	Перепрошую, пане...
 What..?	Що..?
 Didn't you forget something?	Ви нічого не забули?
-.. Dandelion? I wanted you to tell me what you knew.	.. «Кульбаба»? Я хотів, щоб ви розповіли, що знаєте.
-I was hoping you'd remember something about Dandelion.	Я сподівався, ви щось пригадаєте про «Кульбабу».
+.. Dandelion? I wanted you to tell me what you knew.	.. Dandelion? Я хотів, щоб ви розповіли, що знаєте.
+I was hoping you'd remember something about Dandelion.	Я сподівався, ви щось пригадаєте про Dandelion.
 ..So,	..Тож,
 do you want me to confirm	ти хочеш, щоб я підтвердив,
-if Dandelion is really supported by Arunafeltz?	чи справді «Кульбабу» підтримує Arunafeltz?
+if Dandelion is really supported by Arunafeltz?	чи справді Dandelion підтримує Arunafeltz?
 Umm.. I don't know what to say.. I don't feel comfortable talking about politics.	Е-е.. Не знаю, що сказати.. Мені незручно говорити про політику.
 ..Do you mind delivering these to Mr. Kidd?	..Можеш доправити це панові Кідду?
 - Defaria has given you 2 Nice Sweet Potatoes. -	- Дефарія дав тобі 2 Nice Sweet Potato. -
 Um, I just told you to deliver those sweet potatoes to Mr. Kidd.	Е-е, я ж щойно сказав доправити ту солодку картоплю панові Кідду.
 Say, did he like them?	Скажи, йому сподобалося?
 Hahaha..	Ха-ха-ха..
-Dandelion was like a ghost.	«Кульбаба» була як привид.
+Dandelion was like a ghost.	Dandelion була як привид.
 There are many different types of people in this world.	У цьому світі багато різних людей.
 Some people want war while others are against it.	Одні хочуть війни, інші — проти неї.
-The Dandelions were the former case.	«Кульбаба» належала до перших.
+The Dandelions were the former case.	Dandelion належала до перших.
 Those right-ists believed in a distorted patriotism. They thought shedding blood was the only way to make peace.	Ці праві вірили у викривлений патріотизм. Вони думали, що пролиття крові — єдиний шлях до миру.
-They organized Dandelion,	Вони створили «Кульбабу»
+They organized Dandelion,	Вони створили Dandelion
 and they happened to ally themselves with the warmongers in the government.	і так сталося, що об'єдналися з паліями війни в уряді.
 That's how they grew so strong.	Ось як вони так посилилися.
 At first, their purpose was limited to gathering intel and spying on other countries.	Спершу їхня мета обмежувалася збиранням розвідданих і шпигунством за іншими країнами.
@@ -47498,7 +47498,7 @@ Thank you for your kindness.	Дякую за доброту.
 I received these injuries from Rayan and his gang. I finally located them after a long stakeout and pursuit...	Ці поранення мені завдали Раян і його банда. Я нарешті вистежила їх після довгої засідки й переслідування...
 Yes... I need to write this down...	Так... Треба це записати...
 - Mumbling something, she took down notes in an old notebook as she spoke. -	- Щось бурмочучи, вона записувала в старий зошит, поки говорила. -
-The Dandelions.. They're Rayan's puppets.	«Кульбаба».. Це маріонетки Раяна.
+The Dandelions.. They're Rayan's puppets.	Dandelion.. Це маріонетки Раяна.
 I was ambushed by them in a mountain far from a village...	Вони влаштували мені засідку в горах далеко від села...
 When I woke up, I was here.	Коли я прокинулася, я була тут.
 Since then, my vision's been blurry. I guess that must have been caused by my injuries...	Відтоді в мене розпливається в очах. Мабуть, через поранення...
@@ -47749,7 +47749,7 @@ A scroll flew out of the body's jacket pocket.	З кишені куртки трупа випав сувій
 You're not sure what this scroll is for, but obviously it seems pretty important.	Не знаєш, для чого цей сувій, але він явно досить важливий.
 ^4d4dffYou have obtained a Sealed Magic Scroll.	^4d4dffТи отримав Sealed Magic Scroll.
 Let's bring this to Kidd.^000000	Віднесімо його Кідду.^000000
-You have found a Dandelion Member who was killed by Rin.	Ти знайшов члена «Кульбаби», якого вбила Рін.
+You have found a Dandelion Member who was killed by Rin.	Ти знайшов члена Dandelion, якого вбила Рін.
 It's just a corpse, but there seems to be something unnatural about it.	Це лише труп, але в ньому наче щось неприродне.
 Now's not the time to examine corpses.	Зараз не час оглядати трупи.
 You better take care of your living enemies first!	Спершу краще впорайся з живими ворогами!
@@ -81537,7 +81537,7 @@ I don't deserve this!	Я цього не заслуговую!
 Why do you keep hounding	Чому ти мене весь час
 me with these questions?	дошкуляєш цими питаннями?
 Did... Did something	Чи... Чи щось
-happen when Bruspetti	сталося, коли Бруспетті
+happen when Bruspetti	сталося, коли Bruspetti
 confronted you at Freya's	зустріла тебе біля Freya's
 Spring? What did exactly	Spring? Що саме
 did she learn about	вона дізналася про
@@ -81564,7 +81564,7 @@ heard a word from her since!	відтоді не чув від неї ні слова!
 I don't know anything	Я нічого не знаю
 When you get to be my	Коли доживеш до мого
 ^3355FFThis must be	^3355FFЦе, мабуть,
-Bruspetti's diary!	щоденник Бруспетті!
+Bruspetti's diary!	щоденник Bruspetti!
 My master may not have	Мій майстер, може, й не має
 my sheer talent, but he	мого неймовірного таланту, але він
 is very knowledgable in	дуже обізнаний
