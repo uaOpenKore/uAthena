@@ -1,0 +1,257 @@
+//===== uAthena Script =======================================
+//= Enchanter - random enchants for zeny
+//===== Description: =========================================
+//= Forum tid=254 (Marky's idea, decisions of S./Marky 2026-12-02).
+//= A stone goes into a card cell ABOVE the item's own slots, where no
+//= card can go: enchant cell 1 = the 4th card cell, cell 2 = the 3rd,
+//= cells 3/4 = the 2nd/1st (so up to 4 on a slotless item, none on a
+//= 4-slot one). The Apprentice Craftsman's stone counts as cell 1.
+//= Cell 1: 100,000 zeny, always. Cell 2: 300,000, 70%. Cells 3/4:
+//= 500,000, 40%. A failure costs only the zeny; the item stays.
+//= Re-roll: a new random stone in a chosen cell, at that cell's price.
+//= The stone's strength follows the cell (low / mid / high), the bonus
+//= is random from the item kind's pool, never twice on one item.
+//= Stones 8000-8215 (db/item_db.txt, enchant/ench_pool.py): base id
+//= 8000 + bonus*3, +0/+1/+2 for the strength.
+//= enchant_set (script.c) writes the stone in place: refine, cards and
+//= the rest stay; rented, forged, named items are refused there too.
+//= Values sit on their own lines: a translated line must match the
+//= dictionary as a whole.
+//============================================================
+
+prt_in,62,58,4	script	Enchanter#prt	84,{
+	callfunc "F_Enchanter";
+	end;
+
+OnInit:
+	if (strnpcinfo(2) != "prt") end;
+	// the pools: the first stone (low strength) of every bonus the item kind can get
+	setarray $@ench_W[0],8000,8003,8006,8018,8021,8024,8027,8030,8033,8036,8039,8042,8051,8054,8057,8060,8063,8066,8069,8072,8075,8078,8081,8084,8087,8090,8093,8096,8099,8102,8105;
+	setarray $@ench_S[0],8009,8012,8015,8111,8114,8123,8126,8129,8132,8135,8138,8141,8144,8147,8150,8153,8156,8159,8162,8165,8168,8171,8174,8177,8180,8183,8186,8189,8192,8195,8207,8210;
+	setarray $@ench_H[0],8000,8003,8006,8027,8030,8033,8036,8039,8108,8123,8126,8186,8189,8192,8195,8204;
+	setarray $@ench_A[0],8009,8012,8015,8111,8114,8123,8126,8129,8132,8135,8138,8141,8144,8147,8150,8153,8156,8159,8162,8165,8168,8171,8174,8177,8180,8183,8198;
+	setarray $@ench_G[0],8009,8012,8015,8042,8123,8126,8129,8132,8135,8138,8141,8144,8147,8150,8153,8156,8159,8162,8165,8168,8171,8174,8177,8180,8183,8186,8189,8192,8195,8201;
+	setarray $@ench_F[0],8009,8012,8015,8027,8030,8045,8048,8108,8123,8126,8198,8201,8204,8207,8210,8213;
+	setarray $@ench_C[0],8000,8003,8006,8009,8012,8015,8018,8021,8024,8027,8030,8033,8036,8039,8042,8045,8048,8051,8054,8057,8060,8063,8066,8069,8072,8075,8078,8081,8084,8087,8090,8093,8096,8099,8102,8105,8108,8117,8120,8123,8126,8186,8189,8192,8195,8198,8201,8204,8213;
+	// never enchanted: MVP equipment = dropped only by MVPs (mob_db), by no other monster, sold by no shop (S. 2026-12-02)
+	setarray $@ench_ban[0],1124,1128,1175,1242,1371,1377,1387,1392,1393,1411,1447,1474,1476,1477,1484,1560,1565,1648,1724,1727,1815,1985,2000,2345,2346,2347,2348,2350,2357,2421,2423,2515,2519,2524,2554,2648,2649,2650,2651,2659,2660,2661,2662,2677,2678,2679,2700,2702,2729,5104,5123,5160,13046,13047,13062,13069,13070,13090,13460,13461,13462,16001,18103,28010;
+	end;
+}
+geffen_in,108,174,4	duplicate(Enchanter#prt)	Enchanter#gef	84
+morocc_in,71,36,4	duplicate(Enchanter#prt)	Enchanter#moc	84
+payon,142,172,4	duplicate(Enchanter#prt)	Enchanter#pay	84
+alberta_in,26,60,4	duplicate(Enchanter#prt)	Enchanter#alb	84
+yuno_in01,162,24,4	duplicate(Enchanter#prt)	Enchanter#yuno	84
+ein_in01,22,85,4	duplicate(Enchanter#prt)	Enchanter#ein	84
+lhz_in02,280,18,4	duplicate(Enchanter#prt)	Enchanter#lhz	84
+
+function	script	F_Enchanter	{
+	mes "[Enchanter]";
+	mes "I can put a hidden enchantment into your equipment.";
+	mes "Refine and cards stay. A failed try costs only the zeny, never the item.";
+	next;
+	switch(select("Enchant an item:Re-roll an enchantment:How does it work?:Cancel")) {
+	case 1: callsub S_Enchant, 0; break;
+	case 2: callsub S_Enchant, 1; break;
+	case 3: callsub S_Info; break;
+	}
+	close;
+
+S_Info:
+	mes "[Enchanter]";
+	mes "An enchantment goes into a hidden cell of the item: the card cells above its own slots.";
+	mes "An item without slots has 4 such cells, with 1 slot - 3, with 2 slots - 2, with 3 slots - 1.";
+	mes "The Apprentice Craftsman's stone counts as the first cell.";
+	next;
+	mes "[Enchanter]";
+	mes "Cell 1: 100,000 zeny, it always works.";
+	mes "Cell 2: 300,000 zeny, success chance 70%.";
+	mes "Cells 3 and 4: 500,000 zeny each, success chance 40%.";
+	mes "The further the cell, the stronger the enchantment.";
+	next;
+	mes "[Enchanter]";
+	mes "The bonus is random and depends on the kind of item. The same bonus never comes twice on one item.";
+	mes "A re-roll puts a new random enchantment into a cell you choose, at that cell's price. It always works.";
+	mes "I don't enchant forged, named, rented or MVP items.";
+	close;
+
+// ---- getarg(0): 0 = enchant (needs a free cell), 1 = re-roll (needs an enchantment) ----
+S_Enchant:
+	set .@mode, getarg(0);
+	getinventorylist;
+	set .@menu$, "";
+	set .@n, 0;
+	for (set .@j,0; .@j < @inventorylist_count; set .@j,.@j+1) {
+		set .@id, @inventorylist_id[.@j];
+		set .@k$, callsub(S_Kind, .@id, @inventorylist_identify[.@j], @inventorylist_expire[.@j], @inventorylist_card1[.@j]);
+		if (.@k$ == "") continue;
+		set .@slots, getiteminfo(.@id,10);
+		set .@cell, callsub(S_Cell, .@j, .@slots, .@mode);
+		if (.@cell == 0) continue;
+		set .@idx[.@n], @inventorylist_idx[.@j];
+		set .@iid[.@n], .@id;
+		set .@menu$, .@menu$ + (@inventorylist_equip[.@j] ? "(worn) " : "") + (@inventorylist_refine[.@j] ? "+" + @inventorylist_refine[.@j] + " " : "") + getitemname(.@id) + (.@slots ? " [" + .@slots + "]" : "") + ":";
+		set .@n, .@n + 1;
+	}
+	if (.@n == 0) {
+		mes "[Enchanter]";
+		if (.@mode) mes "You have nothing I have enchanted.";
+		else mes "You have no item I can enchant, or every hidden cell of it is taken.";
+		close;
+	}
+	set .@s, select(.@menu$ + "Cancel") - 1;
+	if (.@s >= .@n) close;
+	set .@idx, .@idx[.@s];
+	set .@id, .@iid[.@s];
+	set .@j, callsub(S_Find, .@idx, .@id);
+	if (.@j < 0) close;
+	set .@slots, getiteminfo(.@id,10);
+	set .@k$, callsub(S_Kind, .@id, @inventorylist_identify[.@j], @inventorylist_expire[.@j], @inventorylist_card1[.@j]);
+	mes "[Enchanter]";
+	mes getitemname(.@id);
+	set .@any, 0;
+	for (set .@c,1; .@c <= 4; set .@c,.@c+1) {
+		if (4 - .@c < .@slots) break;
+		set .@st, getd("@inventorylist_card" + (5 - .@c) + "[" + .@j + "]");
+		if (.@st) {
+			mes getitemname(.@st);
+			set .@any, 1;
+		}
+	}
+	if (!.@any) mes "It has no enchantment yet.";
+	next;
+	if (.@mode) {
+		// re-roll: pick the cell
+		set .@menu$, "";
+		set .@m, 0;
+		for (set .@c,1; .@c <= 4; set .@c,.@c+1) {
+			if (4 - .@c < .@slots) break;
+			set .@st, getd("@inventorylist_card" + (5 - .@c) + "[" + .@j + "]");
+			if (callsub(S_Key, .@st) < 0) continue;
+			set .@cells[.@m], .@c;
+			set .@menu$, .@menu$ + getitemname(.@st) + ":";
+			set .@m, .@m + 1;
+		}
+		mes "[Enchanter]";
+		mes "Which enchantment shall I replace?";
+		set .@s, select(.@menu$ + "Cancel") - 1;
+		if (.@s >= .@m) close;
+		set .@cell, .@cells[.@s];
+	} else
+		set .@cell, callsub(S_Cell, .@j, .@slots, 0);
+	mes "[Enchanter]";
+	if (.@cell == 1) mes "Cell 1: 100,000 zeny, it always works.";
+	else if (.@cell == 2) mes "Cell 2: 300,000 zeny, success chance 70%.";
+	else if (.@mode) mes "Cells 3 and 4: 500,000 zeny each, it always works for a re-roll.";
+	else mes "Cells 3 and 4: 500,000 zeny each, success chance 40%.";
+	set .@cost, 100000;
+	if (.@cell == 2) set .@cost, 300000;
+	if (.@cell >= 3) set .@cost, 500000;
+	set .@chance, 100;
+	if (!.@mode && .@cell == 2) set .@chance, 70;
+	if (!.@mode && .@cell >= 3) set .@chance, 40;
+	next;
+	if (select("Go ahead:Cancel") != 1) close;
+	if (Zeny < .@cost) {
+		mes "[Enchanter]";
+		mes "You don't have enough zeny.";
+		close;
+	}
+	// the inventory may have changed while the dialog was open: find the item again
+	set .@j, callsub(S_Find, .@idx, .@id);
+	if (.@j < 0) close;
+	// the bonuses already on the item (except the one a re-roll replaces) can't come again
+	set .@cc, 4 - .@cell;
+	copyarray .@pool[0], getd("$@ench_" + .@k$ + "[0]"), getarraysize(getd("$@ench_" + .@k$));
+	set .@np, getarraysize(.@pool);
+	set .@free, 0;
+	for (set .@p,0; .@p < .@np; set .@p,.@p+1) {
+		set .@key, (.@pool[.@p] - 8000) / 3;
+		set .@dup, 0;
+		for (set .@c,0; .@c < 4; set .@c,.@c+1) {
+			if (.@c == .@cc) continue;
+			if (callsub(S_Key, getd("@inventorylist_card" + (.@c + 1) + "[" + .@j + "]")) == .@key) set .@dup, 1;
+		}
+		if (!.@dup) {
+			set .@cand[.@free], .@pool[.@p];
+			set .@free, .@free + 1;
+		}
+	}
+	if (.@free == 0) {
+		mes "[Enchanter]";
+		mes "There is no enchantment left that this item doesn't have already.";
+		close;
+	}
+	set Zeny, Zeny - .@cost;
+	if (rand(100) >= .@chance) {
+		specialeffect2 EF_PHARMACY_FAIL;
+		mes "[Enchanter]";
+		mes "It didn't take this time. Your item is unharmed.";
+		close;
+	}
+	set .@tier, 0;
+	if (.@cell == 2) set .@tier, 1;
+	if (.@cell >= 3) set .@tier, 2;
+	set .@stone, .@cand[rand(.@free)] + .@tier;
+	if (!enchant_set(.@idx, .@cc, .@stone)) {
+		set Zeny, Zeny + .@cost;	// refused by the server (should not happen after the checks): give it back
+		mes "[Enchanter]";
+		mes "Something went wrong, I can't enchant this item. Here is your zeny back.";
+		close;
+	}
+	specialeffect2 EF_REFINEOK;
+	mes "[Enchanter]";
+	mes "Done! The new enchantment:";
+	mes getitemname(.@stone);
+	close;
+
+// ---- the pool letter of an item, "" when it can't be enchanted: (id, identified, expire, card1) ----
+S_Kind:
+	set .@t, getiteminfo(getarg(0),2);
+	if (.@t != 4 && .@t != 5) return "";
+	if (!getarg(1) || getarg(2)) return "";	// unidentified / rented
+	if (getarg(3) == 255 || getarg(3) == 254 || getarg(3) == -256) return "";	// forged / named / pet egg
+	for (set .@b,0; .@b < getarraysize($@ench_ban); set .@b,.@b+1) {
+		if ($@ench_ban[.@b] == getarg(0)) return "";
+	}
+	set .@l, getiteminfo(getarg(0),5);
+	if (.@l > 1023) return "";	// costumes and other special locations
+	if (.@t == 4) return "W";
+	if (.@l & 32) return "S";
+	if (.@l & 16) return "A";
+	if (.@l & 4) return "G";
+	if (.@l & 64) return "F";
+	if (.@l & 136) return "C";
+	if (.@l & 769) return "H";
+	return "";
+
+// ---- (inventory list row, own slots, mode): enchant -> the next free cell 1..4 (0 = none);
+// ---- re-roll -> 1 when some cell has one of our stones or an Apprentice stone (0 = none) ----
+S_Cell:
+	for (set .@c,1; .@c <= 4; set .@c,.@c+1) {
+		if (4 - .@c < getarg(1)) return 0;
+		set .@st, getd("@inventorylist_card" + (5 - .@c) + "[" + getarg(0) + "]");
+		if (getarg(2)) {
+			if (callsub(S_Key, .@st) >= 0) return 1;
+		} else if (.@st == 0) return .@c;
+	}
+	return 0;
+
+// ---- the bonus of a stone (index in the pool tables), -1 if it is not ours or the Apprentice's ----
+S_Key:
+	if (getarg(0) >= 8000 && getarg(0) <= 8215) return (getarg(0) - 8000) / 3;
+	if (getarg(0) >= 4700 && getarg(0) <= 4759) {
+		// Apprentice stones: STR, INT, DEX, AGI, VIT, LUK -> our STR 0, DEX 1, INT 2, VIT 3, AGI 4, LUK 5
+		setarray .@ap[0],0,2,1,4,3,5;
+		return .@ap[(getarg(0) - 4700) / 10];
+	}
+	return -1;
+
+// ---- the inventory list row of the item at inventory index getarg(0) with id getarg(1), -1 if gone ----
+S_Find:
+	getinventorylist;
+	for (set .@f,0; .@f < @inventorylist_count; set .@f,.@f+1) {
+		if (@inventorylist_idx[.@f] == getarg(0) && @inventorylist_id[.@f] == getarg(1)) return .@f;
+	}
+	return -1;
+}
