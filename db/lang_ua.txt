@@ -115257,3 +115257,303 @@ Of course not me. I mean Vantai.	Звісно, не я. Я про Vantai.
 This is your reward.	Ось твоя винагорода.
 It would be very nice if you could help us again tomorrow.	Було б дуже добре, якби ти допоміг нам і завтра.
 Vantai is not only a guard dog, but he's also a great detector and recon scout.	Vantai не лише сторожовий пес, а ще й чудовий шукач і розвідник.
+But for him to do so, he needs to eat Purified Spirit Bones.	Але для цього йому треба їсти Purified Spirit Bone.
+As you can see, I can't move from here,	Як бачиш, я не можу звідси відійти,
+so I was wondering if you can get the bones for Vantai...	тож я думав, чи не дістанеш ти кістки для Vantai...
+Vantai!	Vantai!
+No treat for you today..!!	Сьогодні тобі смаколиків не буде..!!
+- It seems like Vantai's eyes are more moist today. -	- Здається, очі Vantai сьогодні вологіші. -
+Bones can be acquired from animals or monsters around here.	Кістки можна здобути з тварин чи монстрів довкола.
+Take them to Kiko in Mumbaki for purification, which, in turn, can be given to Vantai to eat.	Віднеси їх Kiko in Mumbaki на очищення, а тоді їх можна дати з'їсти Vantai.
+Bring us 10 Purified Spirit Bones.	Принеси нам 10 Purified Spirit Bone.
+That reminds me. You'll need Holy Water for the purification ritual.	До речі. Для обряду очищення тобі знадобиться Holy Water.
+Look here. Vantai likes it too.	Поглянь. Vantai теж подобається.
+[Vantai]	[Vantai]
+(He is intimidated by you.)	(Він тебе лякається.)
+Umm... Hey...	Е-е... Агов...
+Oh, no, sorry. You don't look so strong or bold.	О, ні, вибач. Ти не здаєшся таким уже сильним чи сміливим.
+I'm sorry. I'm just not quite myself...	Вибач. Я просто сама не своя...
+An anxious looking woman is stands.	Тут стоїть стривожена жінка.
+Now that the children know that they can get back home with an Inside-out Shirt,	Тепер, коли діти знають, що можуть повернутися додому з Inside-out Shirt,
+they play out in the forest recklessly and timelessly.	вони граються в лісі безрозсудно й без ліку часу.
+The children will surely get lost again in these conditions.	За таких умов діти неодмінно знову заблукають.
+If it happens again, I'll seek your help again.	Якщо таке станеться знову, я знову попрошу тебе допомогти.
+I'm missing a child... again.	У мене знову зникла дитина... знову.
+Oh my goodness...	Боже мій...
+Thanks to you, the child has returned home safely.	Завдяки тобі дитина повернулася додому неушкодженою.
+Thank you for delivering those precious shirts to my children.	Дякую, що доставив ті дорогоцінні сорочки моїм дітям.
+I'm sure they're lost in the woods because of mischievous spirits.	Певна, вони заблукали в лісі через бешкетних духів.
+Please give the child the ^4d4dffInside-out Shirt^000000 when found.	Будь ласка, дай дитині ^4d4dffInside-out Shirt^000000, коли знайдеш.
+Hello... I'm looking for my child...	Привіт... Я шукаю свою дитину...
+My daughter did not return.	Моя донька не повернулася.
+Please help, I think she's lost in the forest.	Будь ласка, допоможи, здається, вона заблукала в лісі.
+I'm too busy right now.	Зараз я надто зайнятий.
+You have so many children.	У вас стільки дітей.
+I'm sure she's lost in the woods because of mischievous spirits.	Певна, вона заблукала в лісі через бешкетних духів.
+If she's cursed, it will be difficult to get her out of there.	Якщо на ній прокляття, вибратися звідти буде важко.
+She'll drift around in the maze so mesmerizing, even for you, in fact.	Вона блукатиме в лабіринті, такому заворожливому навіть для тебе.
+Acquire an ^4d4dffInside-out Shirt^000000 and give it to my daughter.	Дістань ^4d4dffInside-out Shirt^000000 і віддай моїй доньці.
+... Yes... I see.	... Так... Зрозуміло.
+I'll have to ask someone else.	Доведеться попросити когось іншого.
+...I ended up having triplets.	...У мене народилася трійня.
+Even I sometimes get confused. *Chuckle*	Навіть я іноді плутаюся. *Хихоче*
+They seem to be under a curse because one of them always get's lost in the woods..	Здається, на них прокляття, бо хтось один із них завжди блукає в лісі..
+He he, the forest is scary, but it's so much fun so I go there often to play~	Хе-хе, ліс страшний, але там так весело, тож я часто ходжу туди гратися~
+Strange, how we always get lost.	Дивно, що ми завжди блукаємо.
+But it's okay because I'm not the only one getting lost~	Але нічого, бо блукаю не лише я~
+We're triplets~ And we're missing the other two~ Giggle~	Ми трійнята~ А двох інших немає~ Хі-хі~
+Sigh. Are you lost too?	Ех. Ти теж заблукав?
+They are so naughty.	Вони такі неслухняні.
+An Inside-out Shirt is just what I need.	Inside-out Shirt — саме те, що мені потрібно.
+*Chuckle*...	*Хихоче*...
+Oh, darn them.	Ох, трясця їм.
+They must have tricked me into getting lost again!	Вони, мабуть, знову підступом змусили мене заблукати!
+Do you want to go home?	Хочеш додому?
+If I don't get back soon, my mom will be worried sick.	Якщо скоро не повернуся, мама страшенно хвилюватиметься.
+Sigh... I wish I had an Inside-out Shirt to go back.	Ех... Хотіла б я мати Inside-out Shirt, щоб повернутися.
+It really is the shirt!	Це справді та сорочка!
+This will take me straight home!	З нею я одразу потраплю додому!
+Did mom send you?	Тебе мама прислала?
+She must be worried..!	Вона, мабуть, хвилюється..!
+I'll go home now!	Я йду додому!
+Thanks' a lot!	Щиро дякую!
+I want to play some more.	Я хочу ще погратися.
+I can always go back with this shirt.	З цією сорочкою я завжди можу повернутися.
+Mom won't be concerned.	Мама не хвилюватиметься.
+Hmmm. Am I lost again?	Хм-м. Я знову заблукала?
+Where am I...	Де я...
+I'm sure I have to head in the direction of sunrise from the third tree to get home... Huh?	Я ж точно маю йти від третього дерева в бік сходу сонця, щоб дійти додому... Га?
+Why~ Do I always go in circles here?	Чому~ я тут завжди ходжу колами?
+What's with this road?	Що з цією дорогою?
+Is somebody trying to trick me?	Хтось намагається мене обдурити?
+I am such a nice Capre~ Hey!	Я такий славний Capre~ Гей!
+I am going to a fine cafe~YO!	Я йду в гарне кафе~ЙО!
+I am better than yesterday~Hey!	Я кращий, ніж учора~Гей!
+I'm a fine rhyming Capre~Oh?	Я римований славний Capre~О?
+Hey buddy, You here to hear Budidai singing?	Агов, друже, ти прийшов послухати, як співає Budidai?
+You like songs?	Тобі подобаються пісні?
+A profound study of one eyed monsters.	Глибоке дослідження одноокого монстра.
+Yup, Budidai loves singing.	Ага, Budidai любить співати.
+Cows, horses, goats, roosters, boars all love my songs.	Корови, коні, кози, півні, кабани — усі люблять мої пісні.
+They're all friends.	Вони всі друзі.
+Except for that one eyed Bongisungisu.	Крім того одноокого Bongisungisu.
+He picks on my friends.	Він чіпляється до моїх друзів.
+I am annoyed, but Budidai is weak.	Мене це дратує, але Budidai слабкий.
+I fear it's single gaze, but I fear more the club he flails.	Я боюся його єдиного погляду, але ще більше — дубини, якою він махає.
+I have to sing my friends some songs, but they don't come because of him.	Мені треба співати друзям пісні, але через нього вони не приходять.
+So Budidai, sings here.	Тож Budidai співає тут.
+Lots of travelers pass by.	Тут проходить багато мандрівників.
+Capre is a wanderer's buddy.	Capre — друг мандрівника.
+You're a buddy too.	Ти теж друг.
+You and me, wanderer.	Ти і я, мандрівнику.
+We'll never make it.	Нам ніколи не впоратися.
+Traveler, my friend!	Мандрівнику, друже мій!
+Bongisungisu ran far far away.	Bongisungisu втік далеко-далеко.
+Dogs, cows, horse, goat and rooster will come back to me, won't they?	Собаки, корови, коні, кози й півні повернуться до мене, правда?
+But Budidai is worried.	Але Budidai хвилюється.
+The one eyed bully will return eventually.	Одноокий задирака рано чи пізно повернеться.
+Will you help me out again?	Допоможеш мені знову?
+You, friend of Budidai	Ти, друг Budidai,
+You won't turn you're back on a good Capre?	не відвернешся від доброго Capre?
+Astonishing, wanderer!	Дивовижно, мандрівнику!
+I could hear the pitiful wails of Bongisungisu all the way from here!	Я аж звідси чув жалюгідні зойки Bongisungisu!
+Budidai can sing again for his friends, yes?	Budidai знову може співати друзям, так?
+Now, what can Budidai do for the kind wanderer, slayer of the one eyed monster?	А тепер що Budidai може зробити для доброго мандрівника, переможця одноокого монстра?
+Aha! Here's a talisman.	Ага! Ось талісман.
+It will be good for you travelers.	Він знадобиться вам, мандрівникам.
+Kind Capre is a friend of travelers.	Добрий Capre — друг мандрівників.
+I hope to see you again, wanderer.	Сподіваюся побачитися знову, мандрівнику.
+This is a blessing for friends. Hey hey hey~	Це благословення для друзів. Гей-гей-гей~
+Please slay the destructive libertine Bongisungisu.	Будь ласка, переможи руйнівного розпусника Bongisungisu.
+For me, a Capre to sing again for one's friends.	Заради мене, Capre, щоб я знову співав друзям.
+Hey, kind wanderer.	Агов, добрий мандрівнику.
+Bongisungisu, the one eyed debauchee is back!	Bongisungisu, одноокий розпусник, повернувся!
+What do I do? What should I do?	Що робити? Що ж мені робити?
+He gets angry when I sing.	Він сердиться, коли я співаю.
+But the horse, cow, goat, dog and boars love it.	А коням, коровам, козам, собакам і кабанам це подобається.
+It gives Budidai such a hard time.	Budidai так важко.
+Shall I take care of it?	Мені з цим розібратися?
+That does give the chills.	Аж мороз по шкірі.
+Don't remind me.	Не нагадуй.
+My friends can't come and listen to my songs because of that behemoth.	Мої друзі не можуть прийти послухати пісні через того велетня.
+It is so frustrating.	Як же це прикро.
+You'd teach Bongisungisu a lesson?!	Ти провчиш Bongisungisu?!
+Kind wanderer!!	Добрий мандрівнику!!
+Kick some libertine butt!!	Надавай тому розпусникові!!
+Leave me wanderer~	Залиш мене, мандрівнику~
+Capre Budidai will sing of wonders~	Capre Budidai оспіває дива~
+You best everyone else~	Ти кращий за всіх~
+You bring all them beasts~	Ти приводиш усіх тих звірів~
+Just go back to Kafra~	Просто повертайся до Kafra~
+Blessing of the Kind and Good Capre~	Благословення Доброго й Славного Capre~
+A wanderer's friend the gift of Capre~	Подарунок Capre — другові мандрівника~
+Oh! Demons are gaining more and more power in this world.	О! Демони в цьому світі дедалі сильнішають.
+We need to gather items to fight them off.	Нам треба зібрати предмети, щоб їм протистояти.
+You don't seem to be strong enough to fight off demons.	Ти не здаєшся досить сильним, щоб боротися з демонами.
+Will you create a Greater Agimat of Ancient Spirit with 3 Lesser Agimats and 1,000 Zeny?	Створити Greater Agimat of Ancient Spirit із 3 Lesser Agimat і 1,000 Zeny?
+Create.	Створити.
+Short on materials.	Бракує матеріалів.
+Can't make it now but there is an old way of making it handed down by generations.	Зараз зробити не можу, але є старовинний спосіб, що передається з покоління в покоління.
+You need to call upon the power of Ancient Spirits. But you'll need several important materials first.	Треба закликати силу Стародавніх Духів. Але спершу знадобиться кілька важливих матеріалів.
+What are they?	Які саме?
+3 Lesser Agimats to hold the power of Ancient Spirits here and another special material handed down for generations.	3 Lesser Agimat, щоб утримати тут силу Стародавніх Духів, і ще один особливий матеріал, що передається з покоління в покоління.
+But nobody can get this special item anymore.	Але цей особливий предмет уже ніхто не може дістати.
+Something money cannot buy?	Щось, чого не купиш за гроші?
+No, no... It's this round little thing, you see?	Ні, ні... Це така кругленька штучка, розумієш?
+Are you talking about Zeny?	Ти про Zeny?
+Looks similar to the special items handed down from generations.	Схоже на особливі предмети, що передаються з покоління в покоління.
+As long as we have enough of that, we could make the Greater Agimat of Ancient Spirit to fight against the demons.	Якщо їх у нас вистачить, ми зможемо зробити Greater Agimat of Ancient Spirit для боротьби з демонами.
+In case you are too weary to take on the demons...	Якщо ти надто втомився, щоб битися з демонами...
+Come by with 3 Lesser Agimats and 1,000 of those so-called Zeny.	Приходь із 3 Lesser Agimat і 1,000 тих так званих Zeny.
+I will make a Greater Agimat of Ancient Spirit that will increase your attacks against demons by 10% for 20 min.	Я зроблю Greater Agimat of Ancient Spirit, що на 20 хв посилить твої атаки по демонах на 10%.
+I spent 90% of my life studying Tikbalang.	Я витратив 90% життя на вивчення Tikbalang.
+But you look young?	Але ти ж молодо виглядаєш?
+What is Tikbalang?	Що таке Tikbalang?
+Teach me how to catch a Tikbalang.	Навчи мене ловити Tikbalang.
+What! I might be imagining things.	Що! Мені, мабуть, здається.
+I look younger than I am because of my baby face. Ha ha ha~	Я виглядаю молодшим, бо в мене дитяче обличчя. Ха-ха-ха~
+Trust!! They say faith will bring you luck.	Віра!! Кажуть, віра приносить удачу.
+Ha ha... You ask the right question.	Ха-ха... Ти ставиш правильне питання.
+I'm a specialist in that field. Ask me anything.	Я фахівець у цій галузі. Питай що завгодно.
+Why won't you answer me?	Чому ти мені не відповідаєш?
+Have you... ever been fooled by anyone around you? Why can't you believe someone's word for it? Really, ask me anything.	Тебе... колись обманював хтось із близьких? Чому ти не можеш повірити комусь на слово? Справді, питай що завгодно.
+I don't have any questions.	У мене немає питань.
+Characteristics?	Характеристики?
+Features?	Особливості?
+Rumors?	Чутки?
+Habitat?	Середовище проживання?
+I think this is enough explanation for now. You wouldn't understand other highly sophisticated topics with specific terminology and all anyway.	Гадаю, поки що пояснень досить. Інших, надто складних тем зі спеціальною термінологією ти однаково не зрозумієш.
+Oh! Do you have any other questions?	О! У тебе є ще питання?
+What do you think? Impressed at how much I know? Come by anytime when you have any more questions.	Ну як? Вражений, скільки я знаю? Заходь будь-коли, якщо матимеш ще питання.
+Tikbalangs have a way to confuse travelers when they meet them by making them turn in circles regardless of wherever and how far they travel.	Tikbalang уміють заплутувати мандрівників, яких зустрічають: ті ходять колами, хоч куди й хоч як далеко йдуть.
+They are mischievous creatures.	Це бешкетні створіння.
+But of course there is a way to stop their pranks. You know about the Inside-out Shirt? You can either wear your top inside-out.	Але, звісно, є спосіб припинити їхні витівки. Знаєш про Inside-out Shirt? Можна вдягнути верхній одяг навиворіт.
+Or go on your way quietly without disrupting the Tikbalangs.	Або тихо йти своєю дорогою, не турбуючи Tikbalang.
+Ha ha ha ha~ But everyone knows adventurers are never quiet while they travel, right?	Ха-ха-ха-ха~ Але ж усі знають, що шукачі пригод у дорозі ніколи не бувають тихими, правда?
+Never...	Ніколи...
+They say Tikbalangs have several distinctions.	Кажуть, у Tikbalang є кілька відмінних рис.
+First, they are very tall ^AAAAAA(tsk... wish I were tall)^000000 and have skinny, imbalanced legs and arms. Looks almost like a human but their knees are higher than their upper body when they sit down.	По-перше, вони дуже високі ^AAAAAA(тц... хотів би я бути високим)^000000 і мають худі, непропорційні ноги й руки. Схожі майже на людей, але коли сідають, коліна в них вищі за тулуб.
+Second, is the standard characteristics acknowledged by the association. They have heads and feet like a horse.	По-друге, це стандартна ознака, визнана асоціацією. У них голова й ноги, як у коня.
+So with all these appearance traits, Tikbalang is sometimes called the creature from hell.	Тож через усі ці риси зовнішності Tikbalang іноді звуть створінням із пекла.
+There are several fun rumors about Tikbalangs.	Про Tikbalang ходить кілька цікавих чуток.
+One of them is about Tikbalangs being the guardians of some kingdom that worships nature.	Одна з них — що Tikbalang є вартовими якогось королівства, що шанує природу.
+So the Tikbalangs will trick travelers who come with bad intentions to the kingdom by making them travel in circles.	Тож Tikbalang змушують мандрівників, що приходять до королівства з лихими намірами, ходити колами.
+Another rumor is that people around here say that 'if it rains on a clear day, then it must be Tikbalang's wedding day'.	Інша чутка — тутешні люди кажуть: «якщо дощ іде в ясний день, значить, у Tikbalang весілля».
+The association speculates that sayings like 'it rains on Bathory's wedding day' or 'it rains on Moonlight Flower's wedding day' might have derived from the Tikbalang's saying.	Асоціація припускає, що приказки на кшталт «дощ іде на весілля Bathory» чи «дощ іде на весілля Moonlight Flower» могли походити від приказки про Tikbalang.
+Lastly, ancient fairy tales say that Tikbalangs can transform into human form or even make themselves transparen't but nobody has verified this yet.	Нарешті, стародавні казки кажуть, що Tikbalang можуть набувати людської подоби чи навіть ставати прозорими, але цього ще ніхто не перевірив.
+Tikbalangs usually live in dark, busy places where there aren't many people around.	Tikbalang зазвичай живуть у темних, глухих місцях, де мало людей.
+Hmm... For example, they are known to live beneath bridges, in banana and bamboo forests and beneath large trees.	Хм... Наприклад, відомо, що вони живуть під мостами, у бананових і бамбукових гаях та під великими деревами.
+And this is just my opinion but wouldn't you agree that they are living in dark places because it is easier to play pranks on people?	І це лише моя думка, але хіба не погодишся, що вони живуть у темних місцях, бо так легше бешкетувати з людьми?
+Ha ha ha. Do you now know how great I am?	Ха-ха-ха. Тепер знаєш, який я великий?
+Oh! Isn't this material to make 'Tikbalang Belt' used to tame Tikbalangs?	О! Хіба це не матеріал для 'Tikbalang Belt', яким приборкують Tikbalang?
+The '^F80835Tikbalang Belt^000000' is used to capture Tikbalangs without the hassle. But that doesn't mean it's 100% successful. Interested? Do you want me to make one for you?	'^F80835Tikbalang Belt^000000' допомагає без клопоту ловити Tikbalang. Але це не означає 100% успіху. Цікаво? Зробити тобі такий?
+Yes, I'm interested.	Так, цікаво.
+No, I can capture one myself.	Ні, я сам упіймаю.
+Yiiiiiiiiiiii! Yap!	І-і-і-і-і-і-і-і! Хоп!
+The '^F80835Tikbalang Belt^000000' is already created.	'^F80835Tikbalang Belt^000000' уже створено.
+You? Ha... You can try if you want to.	Ти? Ха... Можеш спробувати, якщо хочеш.
+There is the easy way and the hard way to capture Tikbalangs. Which one do you prefer?	Є легкий і важкий спосіб упіймати Tikbalang. Який обираєш?
+Easy way.	Легкий спосіб.
+Hard way.	Важкий спосіб.
+Ha ha. I've come up with the easy way myself.	Ха-ха. Легкий спосіб я придумав сам.
+Bring me 3 Tikbalang's Thick Spines and 5 Lesser Agimats to make a '^F80835Tikbalang Belt^000000' to help you easily capture Tikbalangs.	Принеси мені 3 Tikbalang's Thick Spine і 5 Lesser Agimat, щоб зробити '^F80835Tikbalang Belt^000000', з яким легко ловити Tikbalang.
+I will say it again.	Повторю ще раз.
+It's 3 Tikbalang's Thick Spines and 5 Lesser Agimats. Understood?	3 Tikbalang's Thick Spine і 5 Lesser Agimat. Зрозумів?
+It's easy for me but I don't know about you.	Для мене це легко, а щодо тебе не знаю.
+Tikbalangs have a sharp, pointy mane behind their neck.	У Tikbalang на загривку гостра, колюча грива.
+Of course! There are several of them but you must get the three thickest ones.	Звісно! Їх кілька, але треба дістати три найтовстіші.
+These three manes are the weak point. You can tame a Tikbalang by pulling the manes out.	Ці три пасма — слабке місце. Висмикнувши їх, можна приборкати Tikbalang.
+Now let me explain how to pull these manes out.	Тепер поясню, як їх висмикнути.
+You must fly like a butterfly and land like a bee on the back of a Tikbalang.	Треба пурхати, як метелик, і сісти, як бджола, на спину Tikbalang.
+Of course! The Tikbalang will get mad and try to shake you off with all its might.	Звісно! Tikbalang розлютиться й щосили намагатиметься тебе скинути.
+All you have to do is hold on until the Tikbalang gets exhausted.	Тобі треба лише втриматися, доки Tikbalang не виснажиться.
+Then again, itll take 4 days and 3 nights for Tikbalangs to get tired since they are strong creatures. But let's not focus on too much details.	Щоправда, Tikbalang — сильні створіння, тож утомляться вони за 4 дні й 3 ночі. Але не будемо надто вдаватися в подробиці.
+Which means!! The Tikbalang is already tamed.	А отже!! Tikbalang уже приборкано.
+I will upgrade your armor if you bring one that holds enormous power.	Я вдосконалю твій обладунок, якщо принесеш такий, що має величезну силу.
+What kind of equipment do upgrade?	Яке спорядження ти вдосконалюєш?
+What are the required materials?	Які потрібні матеріали?
+What will it become after an upgrade?	Яким воно стане після вдосконалення?
+Please upgrade this.	Будь ласка, вдоскональ це.
+Your questions are too simple, but!	Твої питання надто прості, але!
+Are also important.	Теж важливі.
+^7B4772Bakonawa Scale Armor^000000 made from the scales of the Bakonawa monster known to swallow the moon.	^7B4772Bakonawa Scale Armor^000000 з луски монстра Bakonawa, що, кажуть, ковтає місяць.
+Light but sturdy ^7B4772Kalasag^000000 made from rattan that grows wild around Port Malaya.	Легкий, але міцний ^7B4772Kalasag^000000 з ротангу, що дико росте довкола Port Malaya.
+^7B4772Buwaya Sack Cloth^000000 made from the sack of the man-eating alligator Buwaya.	^7B4772Buwaya Sack Cloth^000000 зі шкури крокодила-людожера Buwaya.
+^7B4772Bangungot Boots of Nightmare^000000 imbued with the hatred and vengeance of the monster Bangungot.	^7B4772Bangungot Boots of Nightmare^000000, просякнуті ненавистю й помстою монстра Bangungot.
+As just mentioned.	Як щойно сказано.
+I will make powerful armor out of ONLY the strongest armor dropped from fearful monsters.	Я зроблю могутній обладунок лише з НАЙМІЦНІШИХ обладунків, що випадають зі страшних монстрів.
+Learned well.	Добре засвоїв.
+Seems you learned that there is no such thing as free in life.	Схоже, ти засвоїв, що в житті немає нічого безкоштовного.
+First thing to remember is that the object to upgrade must be strong itself. At least strong enough to endure ^FF0000+9 Refinement^000000.	Перше, що треба пам'ятати: предмет для вдосконалення сам має бути міцним. Щонайменше настільки, щоб витримати ^FF0000заточку +9^000000.
+Next is true strength that only comes out of power obtained naturally. I need ^FF000020 Ancient Grudges^000000 for protection from evil while Im refining.	Далі — справжня сила, що походить лише з природно здобутої потуги. Мені потрібно ^FF000020 Ancient Grudge^000000 для захисту від зла під час заточки.
+When a ^FF0000+9 Refined Strong armor^000000 is combined with ^FF000020 Ancient Grudges^000000 for protection!!	Коли ^FF0000заточений на +9 міцний обладунок^000000 поєднується з ^FF000020 Ancient Grudge^000000 для захисту!!
+You get a completely new and improved armor from old scraps.	Зі старого мотлоху виходить зовсім новий, покращений обладунок.
+Always look forward to this.	Завжди чекай на це.
+Listen, because this is a very important question.	Слухай, бо це дуже важливе питання.
+It won't matter if I say it more than a 100 times that upgraded armor is powerful.	Хоч сто разів кажи, що вдосконалений обладунок могутній, — це не матиме значення,
+Unless the one that holds it doesn't believe it is! Ask about what has changed and decide for yourself!	якщо його власник у це не вірить! Спитай, що змінилося, і вирішуй сам!
+There is no more.	Більше нічого.
+Looks like you ran out of questions.	Схоже, питання скінчилися.
+Don't forget. You'll have to give up something to gain something.	Не забувай. Щоб щось отримати, треба чимось пожертвувати.
+The Bakonawa Scale Armor adds +1 to all stats for all jobs which is overall great armor for everyone.	Bakonawa Scale Armor дає +1 до всіх характеристик для всіх професій — загалом чудовий обладунок для всіх.
+But I'm sure the inner you thinks this isn't enough.	Але певен, твоє внутрішнє «я» думає, що цього замало.
+That is why +2 can be added to all stats and an extra slot for a card to your socket if upgraded.	Тому після вдосконалення можна додати +2 до всіх характеристик і додатковий слот для картки.
+Kalasag is a good shield to reduce damage from boss monsters by 1% per 3 refinements.	Kalasag — гарний щит, що зменшує шкоду від босів на 1% за кожні 3 заточки.
+But not enough. Can't believe that a shield doesnt have a place to equip a card.	Але цього замало. Не віриться, що в щита немає місця для картки.
+That is why I can add an extra slot for a card to your socket if upgraded.	Тому після вдосконалення я можу додати слот для картки.
+The Buwaya Sack Cloth offers healing capacity and healing item effect increase by 1% per 3 refinements. Not to mention it reduces 10% damage from Water, Earth, Fire, and Wind elemental monsters.	Buwaya Sack Cloth збільшує лікування й дію лікувальних предметів на 1% за кожні 3 заточки. А ще зменшує на 10% шкоду від монстрів стихій Water, Earth, Fire і Wind.
+But not enough. Can't believe that these clothes don't come with a place to equip a card. Everyone knows that clothes should have Raydric on them!	Але цього замало. Не віриться, що в цього одягу немає місця для картки. Усі ж знають, що на одязі має бути Raydric!
+Don't worry! I can add an extra slot for a card to your socket if upgraded.	Не хвилюйся! Після вдосконалення я можу додати слот для картки.
+The Bangungot Boots of Nightmare increases +1 MDEF per 1 refinement and speed increases starting at 14 refinement and above.	Bangungot Boots of Nightmare дають +1 MDEF за кожну заточку, а швидкість зростає від заточки 14 і вище.
+The speed increase effect from shoes like Moonlight Flower Shoes and Sleipnir items are out of reach for ordinary people.	Ефект швидкості від взуття на кшталт Moonlight Flower Shoes і предметів Sleipnir звичайним людям недосяжний.
+But of course, +14 refinement isn't easy but there is an easy way to get it.	Звісно, заточка +14 — справа нелегка, але є легкий шлях.
+By upgrading your shoes, you can get speed increase starting from +12 refinement!	Вдосконаливши взуття, отримаєш приріст швидкості вже з +12!
+And it doesn't end there!!	І це ще не все!!
+I will also put in an extra slot in your socket to add a card.	Я ще й додам слот для картки.
+However, you'll have to give up something to gain something.	Однак щоб щось отримати, треба чимось пожертвувати.
+Think it through. Next question?	Добре подумай. Наступне питання?
+Ha ha ha ha ha ha ha! Good!	Ха-ха-ха-ха-ха-ха-ха! Добре!
+You've brought the materials, right?	Ти ж приніс матеріали, так?
+Oh... sorry...	О... вибач...
+Preparations are complete!!	Підготовку завершено!!
+Oh no!!	О ні!!
+I will need an light but sturdy armor with an refinement of +9 or greater and 20 Ancient Grudges!!	Мені знадобиться легкий, але міцний обладунок заточкою +9 чи вище й 20 Ancient Grudge!!
+You said all preparations are done and you give me this?! I need at least 20 Ancient Grudges to refine your item.	Ти сказав, що все готово, і даєш мені це?! Щоб заточити твій предмет, мені потрібно щонайменше 20 Ancient Grudge.
+So what armor will it be?	То який обладунок буде?
+You should wear the equipment to upgrade and not come without it on you.	Спорядження для вдосконалення треба вдягнути, а не приходити без нього.
+No, the sturdiness of this item has not been tested yet. It'll have to be at least +9 refined for me to say, 'Oh this is pretty sturdy armor.	Ні, міцність цього предмета ще не перевірено. Щоб я сказав «О, це досить міцний обладунок», треба щонайменше +9.
+Looks like you did your homework! Don't see a flaw! Then I have one question to ask before I start refinement.	Схоже, ти добре підготувався! Не бачу жодної вади! Тоді перед заточкою маю одне питання.
+^0000FFOnce your item is refined, the refinement level will be ^FF00000^0000FF and the item will be upgraded.^000000 You get this part?	^0000FFПісля заточки рівень заточки стане ^FF00000^0000FF, а предмет буде вдосконалено.^000000 Ти це розумієш?
+Good. Next question. Once refinement is done,	Добре. Наступне питання. Після заточки
+Do you understand this point?	Ти розумієш цей момент?
+Pow!! Wow!! Flip... flop!	Бах!! Ого!! Гоп... хлоп!
+BAM!!	БУМ!!
+Ha ha. Perfect.	Ха-ха. Ідеально.
+Congratulations. Your armor is better than ever.	Вітаю. Твій обладунок кращий, ніж будь-коли.
+- From the wary looks on the guard's face, it is obvious he is at alert at the sight of you. He won't intimidate you but seems he won't even deal with you either. -	- З насторожених виразів обличчя вартового видно, що він пильнує, побачивши тебе. Він не залякуватиме тебе, але, схоже, й мати з тобою справу не хоче. -
+- Would there be anyone to talk to in the village? -	- Чи є в селі хтось, із ким можна поговорити? -
+There is a small area called ^3131FFBaryo Mahiwaga^000000 outside of Port Malaya.	За межами Port Malaya є невеличке місце під назвою ^3131FFBaryo Mahiwaga^000000.
+The place is closer to mother nature than what we have here.	Воно ближче до природи, ніж тут.
+On the other hand, the area is full of fierce monsters. Take care of yourself while you're traveling there.	З іншого боку, там повно лютих монстрів. Бережи себе, коли туди подорожуватимеш.
+There are more people leaving the village secretly these days. Are you also heading for the woods to look for the mysterious treasure?	Останнім часом дедалі більше людей потай покидають село. Ти теж ідеш до лісу шукати таємничий скарб?
+I take that back. On second thought, I don't think a weakling like you would even dare to go there.	Беру свої слова назад. Якщо подумати, такий слабак, як ти, навіть не наважиться туди піти.
+You'd better hold tight to your mommy's hand if you want to go outside of Port Malaya or else the monsters will eat you alive. Ha ha.	Краще тримайся міцно за мамину руку, якщо хочеш вийти за межі Port Malaya, а то монстри з'їдять тебе живцем. Ха-ха.
+Is that why there are more outsiders here these days? Now don't be sneaky and a know-it-all. How would you know if I'd offered to take you around?	Тож ось чому тут останнім часом стільки чужинців? Не хитруй і не вдавай всезнайку. Звідки ти знаєш, може, я запропонував би тебе провести?
+Treasure?	Скарб?
+Are you ignoring me? Bah.	Ти мене ігноруєш? Тьху.
+Oh, so you aren't here to look for treasure?	О, то ти тут не по скарб?
+I hear people are talking about a mysterious treasure hidden deep in the woods.	Я чув, люди говорять про таємничий скарб, схований глибоко в лісі.
+Do you see that group of people over there? They always gather and talk about it every day.	Бачиш он ту групу людей? Вони щодня збираються й про це говорять.
+Try talking to them if you are interested, too.	Якщо цікаво, спробуй з ними поговорити.
+So the talk about treasure was just a rumor? I'm not asking because I want to be rich overnight. Ha ha.	Отже, розмови про скарб були лише чутками? Я питаю не тому, що хочу розбагатіти за ніч. Ха-ха.
+No, I heard they got lost in the woods.	Ні, я чув, що вони заблукали в лісі.
+Who would hide such a treasure from a small village like ours?	Хто б ховав такий скарб від маленького села, як наше?
+Could it been a monster? My grandma said there is a dragon with a huge head living deep inside the woods.	Може, монстр? Бабуся казала, що глибоко в лісі живе дракон із величезною головою.
+No. Listen to me.	Ні. Послухай мене.
+You all know ^3131FFTotoy^000000? The kid living at the ^3131FFInn^000000.	Ви всі знаєте ^3131FFTotoy^000000? Хлопця, що живе в ^3131FFзаїжджому дворі^000000.
+Well, did you know Totoy came back from the woods recently?	Так от, ви знали, що Totoy нещодавно повернувся з лісу?
+Really??? He came back alive?	Справді??? Він повернувся живим?
+Yeah. But the strange part is that the troublemaker ^3131FFTotoy^000000 now quietly stays home and never comes out.	Так. Але дивно те, що бешкетник ^3131FFTotoy^000000 тепер тихо сидить удома й ніколи не виходить.
+Don't you get it? Totoy must have found the treasure.	Хіба не розумієш? Totoy, мабуть, знайшов скарб.
+What!!!! Then ^3131FFTotoy^000000 is rich now?	Що!!!! Тоді ^3131FFTotoy^000000 тепер багатий?
+I don't think so.	Не думаю.
