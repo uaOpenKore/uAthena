@@ -9,6 +9,7 @@ import re, sys
 DB, EXE = sys.argv[1], sys.argv[2]  # usage: gen_mob_oldclient.py <server db dir> <uaRO.exe>
 OVR = {
     **{i: 1324 for i in range(1938, 1947)},   # WoE SE treasure chests -> the classic Treasure Chest
+    1978: 1365,                               # Hell Apocalips -> Apocalypse (schg_dun01)
 }
 b = open(EXE, "rb").read()
 exe = set(s.decode() for s in re.findall(rb"(?<=\x00)([A-Z][A-Z0-9_]{1,30})(?=\x00)", b))
@@ -29,6 +30,14 @@ def pick(m):
         c = [k for k in known.values() if all(k[x] == m[x] for x in keys)]
         if c: return min(c, key=lambda k: (abs(k["lv"] - m["lv"]), k["id"]))["id"]
     return 1002
+def part(m):
+    """A known monster whose whole name starts or ends this one (Cobalt Mineral -> Mineral, Banshee Master -> Banshee)."""
+    w = m["name"].lower().split()
+    best = None
+    for k in range(len(w) - 1, 0, -1):
+        for cand in (" ".join(w[-k:]), " ".join(w[:k])):
+            if cand in by_name and len(cand) >= 3 and (best is None or len(cand) > len(best)): best = cand
+    return by_name[best] if best else 0
 out = []
 for i in sorted(mobs):
     m = mobs[i]
@@ -37,6 +46,7 @@ for i in sorted(mobs):
     elif m["aegis"].startswith("G_") and m["aegis"][2:] in by_aegis: t, why = by_aegis[m["aegis"][2:]], "same monster"
     elif "treasure" in m["name"].lower(): t, why = 1324, "a treasure chest"
     elif m["name"].lower() in by_name: t, why = by_name[m["name"].lower()], "same name"
+    elif part(m): t, why = part(m), "name part"
     else: t, why = pick(m), "alike"
     out.append("%d,%d\t// %s -> %s (%s)" % (i, t, m["name"], mobs[t]["name"], why))
 hdr = """// [moblook] mob_id,look_id: the look a client without the renewal sprites (the original uaRO.exe, the HD client

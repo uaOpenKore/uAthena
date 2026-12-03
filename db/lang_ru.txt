@@ -82257,3 +82257,303 @@ Now you are adapting.	Теперь ты осваиваешься.
 Completed step 1.	Этап 1 завершён.
 Can you see a large blue gate next to the board?	Видишь большие синие ворота у доски?
 Go inside then keep walking until the end of the right passage. There is an equipment storage there.	Войди внутрь и иди до конца правого прохода. Там склад снаряжения.
+Inform the manager that I sent you. He will give you some stuff.	Скажи руководителю, что это я тебя прислал. Он даст тебе кое-что.
+Cool.	Круто.
+Let me choose a proper place for you.	Дай я выберу тебе подходящее место.
+You finished the second step of training.	Ты завершил второй этап обучения.
+Now do you understand how this world is organized?	Теперь понимаешь, как устроен этот мир?
+The person in charge of equipment storage will supply you with what you need.	Ответственный за склад снаряжения выдаст тебе всё нужное.
+There is an underground cave. Go in and get to the bottom floor where you will find a historic underwater city..	Там есть подземная пещера. Войди и доберись до нижнего этажа, где найдёшь древний подводный город..
+There is a dispatched trainee around the entrance of the Ocean City.	У входа в Океанский город есть командированный стажёр.
+He is really mysterious and he can speak so don't be suprised.	Он очень таинственный и умеет говорить, так что не удивляйся.
+He will give you a mission.	Он даст тебе миссию.
+We haven't met for a long time that's why I can't remember his name!	Мы давно не виделись, поэтому я не могу вспомнить его имя!
+That place is not far from here so, come back quickly.	Это место недалеко отсюда, так что возвращайся быстро.
+Go through the gate of Prontera and keep walking to the west. Orc Village is in that direction.	Выйди через ворота Prontera и иди на запад. Деревня орков в том направлении.
+Or you can go out through the western gate of Geffen and keep heading southeast..	Или можно выйти через западные ворота Geffen и идти на юго-восток..
+Umm. Orc village has a Kafra Employee dispatched there so you could use the Kafra services..	Хм. В деревне орков есть командированная Работница Kafra, так что можешь воспользоваться услугами Kafra..
+It's up to you.	Решать тебе.
+She will explain what needs to be done there.	Она объяснит, что там нужно сделать.
+If you have any questions ask her.	Если будут вопросы, спрашивай её.
+Take care and good luck.	Береги себя и удачи.
+Meow~!	Мяу~!
+I will help you a little.	Я немного тебе помогу.
+Here, I have recovered your strengh meow..	Вот, я восстановил тебе силы, мяу..
+Just in case I will recover all your energy.	На всякий случай восстановлю тебе всю энергию.
+It's the last step so be careful.	Это последний этап, так что осторожно.
+You look tired I will recover your health.	Ты выглядишь уставшим, я восстановлю тебе здоровье.
+Hunt 20 Orc Skeletons.	Поохоться на 20 Orc Skeleton.
+Can you stay longer?	Можешь остаться подольше?
+How did you get so deep in this ocean city?	Как ты забрался так глубоко в этот океанский город?
+Ah, that symbol is of our group.	А, это символ нашей группы.
+You're a trainee for sure.	Ты точно стажёр.
+Mysteriously although we're under the sea you can still breathe here.	Странно, но хоть мы и под морем, здесь можно дышать.
+Let's see due to the moisture my skin is so soft.	Посмотрим, от влаги моя кожа такая мягкая.
+My fingers and toes are not attached to each other amazing.	Пальцы на руках и ногах не срослись, удивительно.
+I was really shocked and scared when the Eden Group dispatched me here.	Я был правда шокирован и напуган, когда Eden Group командировала меня сюда.
+Now I love this environment so much.	Теперь я очень люблю эту обстановку.
+It's really calm...	Здесь правда спокойно...
+Oh are you tired?	О, ты устал?
+I have enough room.	У меня достаточно места.
+Let me see... you will receive..	Посмотрим... ты получишь..
+I don't know what weapon will suit you so, you'll get a Dagger.	Не знаю, какое оружие тебе подойдёт, так что получишь Dagger.
+Do you know where Glast Heim is?	Ты знаешь, где Glast Heim?
+Hmm... You have a good form!	Хм... У тебя хорошая форма!
+Let me see....	Посмотрим....
+What are you waiting for?	Чего ты ждёшь?
+Congratulations on completing all training stages!	Поздравляю с завершением всех этапов обучения!
+I'm waiting for a different trainee right now.	Сейчас я жду другого стажёра.
+5 Wootan Fighter's Shoulderguard	5 Wootan Fighter's Shoulderguard
+7 Dryad's Sharp Leaf	7 Dryad's Sharp Leaf
+I'll help you recover if you are tired.	Я помогу тебе восстановиться, если ты устал.
+Go back and report to Ur.	Возвращайся и доложи Уру.
+The monsters are at the northern fields of Einbroch.	Монстры на северных полях Einbroch.
+Well, whatever the Nepenthes and Pinguicula proof has been collected.	Ну, как бы то ни было, доказательства по Nepenthes и Pinguicula собраны.
+Your training is done so go back and talk to Instructor Ur.	Твоё обучение завершено, так что возвращайся и поговори с инструктором Уром.
+You think I'll lose!	Думаешь, я проиграю!
+All of them... Who're you?!	Все они... Кто ты?!
+Mine is a stooge?	Майн — подставной?
+He sent you to watch me!?	Он послал тебя следить за мной!?
+What? Isn't that it?	Что? Разве нет?
+Mine didn't send you did he?	Майн тебя не посылал, да?
+I'll just be here making sure other people hunt the Nepenthes. I might ask them to hunt more than 1 who knows.	Я просто буду здесь и следить, чтобы другие охотились на Nepenthes. Может, попрошу их поохотиться больше чем на одного, кто знает.
+Bring me some materials.	Принеси мне материалы.
+Now, even you are an ^006400Expert^000000!! Such a fitting nick name for you!	Теперь даже ты ^006400Знаток^000000!! Такое меткое прозвище для тебя!
+Listen about Siege.	Послушать об Осаде.
+Now that you've gone through all of this with an expert, isn't it easy to understand?	Теперь, когда ты прошёл всё это со знатоком, разве не легко понять?
+Now I'll give you 3 questions~ get those right and you've passed! Do you want a challenge?	Теперь я дам тебе 3 вопроса~ ответишь правильно — и ты прошёл! Принимаешь вызов?
+When you get a castle, you must raise [] in order to get better benefits.	Захватив замок, нужно развивать [], чтобы получать лучшие выгоды.
+Commerce Development	Развитие торговли
+Guild Development	Развитие гильдии
+Town Development	Развитие города
+What benefits does the guild get for winning the Siege?	Какие выгоды получает гильдия за победу в Осаде?
+30% off all items when purchasing	Скидка 30% на все предметы при покупке
+Increase experience gained by 20%	Увеличение получаемого опыта на 20%
+Listen about Party Recruiting.	Послушать о поиске группы.
+Now~ my explanations were smoother than a smooth criminal, right? Now I'm gonna give you a quiz with 3 questions. Get them all right and you've passed. Wanna take the challenge?	Ну~ мои объяснения были глаже самого гладкого преступника, да? Теперь я дам тебе викторину из 3 вопросов. Ответишь на все правильно — и ты прошёл. Принимаешь вызов?
+Party Recruiting is used to help	Поиск группы помогает
+users that are looking for []	игрокам, которые ищут []
+and those looking for a [].	и тем, кто ищет [].
+Club, Club Members	Клуб, члены клуба
+Party, Party Members	Группа, члены группы
+party	группа
+Party	Группа
+Learn about Battlegrounds.	Узнать о полях сражений.
+There's nothing better than hearing it straight from the expert! Now, do you wanna take my 3-question quiz? You have to answer all 3 correctly to pass!	Нет ничего лучше, чем услышать это прямо от знатока! Ну что, пройдёшь мою викторину из 3 вопросов? Чтобы пройти, нужно правильно ответить на все 3!
+Listen about Memorial Dungeon.	Послушать о мемориальных подземельях.
+Now that you've listend to an expert, it's easy to understand, right? If you want to hear about it again, come find me.	Теперь, когда ты выслушал знатока, легко понять, правда? Если захочешь услышать ещё раз, найди меня.
+As you already know, if you pass all the Experts' quiz you'll get a prize.	Как ты уже знаешь, если пройдёшь викторины всех Знатоков, получишь приз.
+Party Members	Члены группы
+Guildmates	Члены гильдии
+Friends	Друзья
+Guild Leader	Лидер гильдии
+Party Leader	Лидер группы
+Party Member	Член группы
+When you're done with the [], you cannot re-enter the same dungeon for a certain period of time.	Когда ты завершишь [], повторно войти в то же подземелье некоторое время нельзя.
+Buff	Бафф
+Ritual	Ритуал
+Exploration	Исследование
+Inspection	Инспекция
+You can view the map by clicking on the [] button that is located in the upper left hand side.	Карту можно посмотреть, нажав кнопку [] в верхнем левом углу.
+BOOKING	BOOKING
+While looking at the map, when you press the TAB shortcut key, you will be able to find and locate various dungeons and their Entrance Locations.	Глядя на карту, нажми клавишу TAB, и сможешь найти разные подземелья и их входы.
+You can also find the [] of the monsters in that area.	Также можно найти [] монстров в той местности.
+Name	Имя
+Level	Уровень
+Attribute	Атрибут
+Size	Размер
+Also, the feather you received isn't just valuable on its own, it also is an acknowledgment from our tribe.	Кроме того, перо, которое ты получил, ценно не только само по себе, но и как признание нашего племени.
+Like ^8B4513Krakatau^000000 Volcano, when you venture into dangerous areas like that, if you display this feather, you can get help from the tribe.	Когда отправляешься в опасные места вроде вулкана ^8B4513Krakatau^000000, покажи это перо, и племя тебе поможет.
+Anyway, I really thank you.	Как бы то ни было, огромное спасибо.
+There are many other attractions around our village.	Вокруг нашей деревни ещё много интересного.
+Find 15 ^006400Cendrawasih Feather^000000s and bring them to me.	Найди 15 ^006400Cendrawasih Feather^000000 и принеси мне.
+The third person to deliver the ^006400Satay^000000 to is the ^0000FFGatekeeper of Krakatau Volcano^000000.	Третий, кому нужно доставить ^006400Сатай^000000, — ^0000FFПривратник вулкана Krakatau^000000.
+And just like before, don't give into the smell and try not to eat the ^006400Satay^000000.	И так же, как раньше, не поддавайся запаху и не пытайся съесть ^006400Сатай^000000.
+Please deliver it before it cools down.	Пожалуйста, доставьте его, пока не остыл.
+You've done good work.	Ты хорошо поработал.
+a very dangerous area	очень опасная местность
+So, what did Lero say?	Так что сказал Леро?
+He might be troublesome, but please visit the Jaty village. Lero must complete the oil.	Он, может, и хлопотный, но, пожалуйста, сходи в деревню Джати. Леро должен закончить масло.
+If it is not, wait there and bring ^FF000030 bottles of oil^000000 to me.	Если нет, подожди там и принеси мне ^FF000030 бутылок масла^000000.
+Can you help Lero and bring back palm tree oil...?	Не поможешь ли Леро и не принесёшь ли пальмового масла...?
+You can ask Poby about the best method of gathering nuts where you met him in the forest. He should be able to teach you the technique.	Можешь спросить Поби о лучшем способе собирать орехи там, где ты встретил его в лесу. Он должен научить тебя.
+Although he is lazy and rather careless, he is the best worker.	Хоть он ленивый и довольно небрежный, он лучший работник.
+One, two, three, four, . . . .	Один, два, три, четыре, . . . .
+It takes some time, so go back to Mr. Memo and tell him the situation. Also tell him that I'm sorry for the delay.	Это займёт время, так что возвращайся к господину Мемо и расскажи ему о ситуации. И скажи, что мне жаль за задержку.
+You are carrying too much right now to continue.	Сейчас у тебя слишком много вещей, чтобы продолжить.
+It is heavier than you might think, so be careful when carrying it.	Оно тяжелее, чем ты думаешь, так что неси осторожно.
+Oh, tell Mr. Memo that I'm sorry for the late delivery, and explain that it wasn't my fault.	О, скажи господину Мемо, что мне жаль за позднюю доставку, и объясни, что это не моя вина.
+As I told you before, it is heavier than you might think, so be careful when carrying this.	Как я уже говорил, оно тяжелее, чем ты думаешь, так что неси осторожно.
+Ah~ backache...	Ах~ спина болит...
+Ah! Sorry. Tell Mr. Lero that I will go back if I can find a way to move.	А! Извини. Скажи господину Леро, что я вернусь, если найду, как сдвинуться с места.
+I can't move at all 'cuz of this backache...	Из-за этой боли в спине я совсем не могу двигаться...
+It might be dangerous, so always wear a ^0000FFSafety Helmet^000000.	Это может быть опасно, так что всегда надевай ^0000FFSafety Helmet^000000.
+an ^0000FFOil Palm Fruit^000000 falls out.	выпадает ^0000FFOil Palm Fruit^000000.
+Please reinforce the weapon.	Пожалуйста, усиль оружие.
+Whenever you want to reinforce the Caress, just bring me the Caress and 100,000 zeny.	Каждый раз, как захочешь усилить Caress, просто принеси мне Caress и 100,000 zeny.
+Do you need something from the cave?	Тебе что-то нужно из пещеры?
+Please step aside because it is dangerous.	Пожалуйста, отойди, потому что это опасно.
+- Cannot communicate with him. -	- С ним невозможно объясниться. -
+Access to the city is restricted from other races without permits.	Доступ в город для других рас без разрешения ограничен.
+Next time	В следующий раз
+Exchange now	Обменять сейчас
+Ok, have it your way. I'm here if you change your mind	Ладно, как знаешь. Я здесь, если передумаешь
+This is the highest minister's office.	Это кабинет высшего министра.
+Only those with permission are allowed in.	Входить могут только те, у кого есть разрешение.
+Please stop.	Пожалуйста, остановись.
+Are you here to meet Ahat?	Ты пришёл встретиться с Ахатом?
+You are on the list.	Ты есть в списке.
+Please go in.	Пожалуйста, заходи.
+pushes down your head to force you to bow.	пригибает тебе голову, заставляя поклониться.
+That is fine, Cheshire.	Ничего, Чешир.
+Are you here to see me?	Ты пришёл ко мне?
+Hold up your head and come closer.	Подними голову и подойди ближе.
+Conversations are meant to have with eye contact.	Разговаривать следует, глядя в глаза.
+You hold up your head at the sound of Ahat's voice	Услышав голос Ахата, ты поднимаешь голову
+But you see a human in high-ranking Sapha clothing in front of you.	И видишь перед собой человека в одежде высокопоставленного Сафа.
+Clotted Bloodstain, Piece of Frozen Skin, Strange Magic Stone..	Clotted Bloodstain, Piece of Frozen Skin, Strange Magic Stone..
+Request help from GM.	Попросить помощи у GM.
+Amusing.	Забавно.
+Don't you think, Cheshire?	Разве нет, Чешир?
+Hahaha. Playing hard to get.. this will be fun..	Ха-ха-ха. Набивает себе цену.. будет весело..
+Who is your master?	Кто твой хозяин?
+You must follow Cheshire's orders from now on.	Отныне ты должен выполнять приказы Чешира.
+- Ahat doesn't suspect a thing yet.	- Ахат ещё ничего не подозревает.
+He seems to believe that his spell was complete. -	Кажется, он верит, что его заклинание сработало. -
+[Quiet Voice]	[Тихий голос]
+Just a moment.	Минутку.
+Ah, sorry.	А, извини.
+What are you going to do now?	Что ты теперь будешь делать?
+Ahat	Ахат
+Let's rethink this.	Переосмыслим это.
+Let's think it over.	Обдумаем это.
+Ha ha, come back again after you are trained more. I have no request that fits you.	Ха-ха, возвращайся, когда больше натренируешься. Для тебя у меня нет задания.
+Please see me any time	Приходи ко мне когда угодно,
+once you are ready.	как только будешь готов.
+I might try to make a special cocktail. I am confident of doing it since I did make good poison.	Может, попробую сделать особый коктейль. Я уверен, что справлюсь, раз уж хороший яд сделал.
+Ha ha ha, many other adventurers are giving a helping hand. I'll see you next time.	Ха-ха-ха, многие другие искатели приключений помогают. До следующего раза.
+Please come back after checking	Пожалуйста, возвращайся, проверив
+Are you here for a request?	Ты пришёл за заданием?
+There is a request which is to find a material to be used for every quarter's building repair work.	Есть задание найти материал для ежеквартального ремонта зданий.
+How is the investigation going?	Как продвигается расследование?
+Tell me about yourself	Расскажи о себе
+About Sapha	О Сафа
+....Hmm..	....Хм..
+Hmm. Then should I tell you the story on how I settled here?	Хм. Тогда рассказать тебе, как я здесь поселился?
+The first to apply to expedite here	Первыми вызвались отправиться сюда
+where the Assassins.	Ассасины.
+I was one of them.	Я был одним из них.
+That is how I got to reach this place before anyone else did	Так я добрался сюда раньше всех
+And that is how the base of the expedition camp was built.	И так построили базу лагеря экспедиции.
+But you know.	Но знаешь.
+I thought I'd return to my hometown and retire.	Я думал вернуться в родной город и уйти на покой.
+But El Dicastes contacted me.	Но со мной связались из El Dicastes.
+They requested if I could open a place for us outsides to feel comfortable with.	Они попросили открыть место, где нам, чужакам, было бы уютно.
+They also were considerate enough to build it in Midgard style.	А ещё были так внимательны, что построили его в стиле Midgard.
+So the framework and style,	Так что каркас и стиль,
+architect was brought in..	привезли архитектора..
+and then I found myself managing the whole project?	и вдруг я управляю всем проектом?
+that is how I got here.	вот так я здесь оказался.
+I've been here ever since!	С тех пор я здесь!
+I don't remember what my original job was.	Я уже не помню, какая была моя изначальная работа.
+Little rusty on the Katar, I guess...	Наверное, немного заржавел с катаром...
+Shay suddenly has a lonely expression and sighs deeply about his situation.	У Шея вдруг одинокое выражение, и он глубоко вздыхает о своём положении.
+Looks very tired.	Выглядит очень уставшим.
+Sapha?	Сафа?
+You are surrounded by Saphas.	Ты окружён Сафа.
+What are you asking me?	О чём ты меня спрашиваешь?
+Just ask any Sapha passing by.	Просто спроси любого Сафа, который проходит мимо.
+Ask 'what are you'.	Спроси: «что ты такое».
+I'm not that busy but don't bother me too much.	Я не очень занят, но не надоедай мне.
+What is it now?	Что теперь?
+Any luck?	Повезло?
+What? No?	Что? Нет?
+Those cute cats..	Те милые котики..
+But Ahat is also loveable even for a Sapha.	Но и Ахат милый, хоть он и Сафа.
+....if my hair is like a dry winter tree..	....если мои волосы как сухое зимнее дерево..
+Ahat's hair is like new sprouts in early spring.....	То волосы Ахата как молодые ростки ранней весны.....
+About a human with cat ears..	О человеке с кошачьими ушами..
+HAHAHAHA!!!	ХА-ХА-ХА-ХА!!!
+but he must be hiding his power!	но он, наверное, скрывает свою силу!
+Everyone says Ahat is like a delicate spring sprout	Все говорят, что Ахат как нежный весенний росток,
+but I don't agree!	но я не согласен!
+I've never seen a stronger Sapha before.	Я никогда не видел более сильного Сафа.
+But I don't quite understand why he didn't become a Galten...	Но я не совсем понимаю, почему он не стал Галтеном...
+Ask me anything...but..	Спрашивай что угодно... но..
+Meow.. I'm not an easy cat you see.	Мяу.. Я не простой кот, знаешь.
+- BK says this and takes the exploit certification out of your hand.	- Сказав это, БК забирает у тебя из рук свидетельство о подвиге.
+I have nothing to say if you don't give me a certification.	Мне нечего сказать, если не дашь мне свидетельство.
+MEOW~	МЯУ~
+I thought you brought Shay's food here as a reward.	Я думал, ты принёс еду Шея как награду.
+(BK shivers at the thought)	(БК вздрагивает от этой мысли)
+Eeeew...	Фу-у-у...
+I can't even imagine it.	Даже представить не могу.
+...........Ha! Don't tell Shay this!	...........Ха! Не говори этого Шею!
+There are many piles of rock around because of the unstable crustal movements.	Из-за нестабильных движений земной коры вокруг много куч камней.
+There a several dirt piles nearby the crack.	У трещины несколько куч земли.
+You collect the clotted bloodstains.	Ты собираешь засохшие пятна крови.
+There is something stuck by the frost on the sharp, crack surface.	На острой поверхности трещины что-то вмёрзло.
+You find a clotted bloodstain beneath the dirt pile.	Под кучей земли ты находишь засохшее пятно крови.
+Zzz...Zzz...	Хрр...Хрр...
+Oh... what should I do......	Ох... что же мне делать......
+I would run there myself if only my legs would move normally.	Я бы сам туда побежал, если бы только ноги нормально двигались.
+Would you mind visiting the cave to see if my friends are alright?	Не сходишь ли в пещеру посмотреть, всё ли в порядке с моими друзьями?
+Will do.	Сделаю.
+No can't do.	Нет, не могу.
+but you will find a ^f57d7dcave nearby the village with repairmen work going on^000000.	но ты найдёшь ^f57d7dпещеру у деревни, где работают ремонтники^000000.
+I only hope they are all healthy and well.	Надеюсь только, что все они здоровы и в порядке.
+I guess I can't do anything about it.	Наверное, я ничего не могу с этим поделать.
+But drag myself there.	Разве что дотащиться туда.
+I knew they were working all along and forgot to return back to the village.	Я так и знал, что они всё время работали и забыли вернуться в деревню.
+They must have been short on Bradium.	Наверное, им не хватало Bradium.
+Hmmm..	Хм-м..
+I'm sorry to ask again but can you take some Bradium to my friends?	Извини, что снова прошу, но не отнесёшь ли немного Bradium моим друзьям?
+They may be safe now, but they might forget and fall ill suddenly.	Сейчас они, может, и в безопасности, но могут забыться и вдруг заболеть.
+I can't thank you enough.	Не знаю, как тебя отблагодарить.
+So they are out of Braidum.	Значит, у них закончился Bradium.
+You never know what kind of accident might happen if we don't do a thorough job.	Никогда не знаешь, какая авария может случиться, если не делать всё тщательно.
+Not only is creating things important, but regular maintenance is also very important.	Важно не только создавать, но и регулярно обслуживать.
+Oh... that reminds me, how many days passed since I came here...	О... кстати, сколько дней прошло, как я здесь...
+Do you happen to know what day it is today?	Ты случайно не знаешь, какой сегодня день?
+I'm out of Bradium already.	У меня уже закончился Bradium.
+Frede has been nagging me about this all the time but now I see why.	Фреде постоянно меня этим пилил, а теперь я понимаю почему.
+Please tell Frede that I will return to the village after I recover.	Пожалуйста, скажи Фреде, что я вернусь в деревню, когда оправлюсь.
+I still see things to fix after fixing all day!	Я целый день чиню, а всё равно вижу, что ещё чинить!
+It's logical to fix things that needs to be fixed!!	Логично чинить то, что нужно починить!!
+Labor is rewarding at the end!	Труд в итоге вознаграждает!
+Do you mind scratching my back?	Не почешешь мне спину?
+I have an itch probably from a bug bite.	Чешется, наверное, от укуса насекомого.
+But I doubt there is a bug big enough to bite me on the back.	Но сомневаюсь, что есть насекомое, достаточно большое, чтобы укусить меня в спину.
+Oh!! I was out of Bradium. How did you know!	О!! У меня закончился Bradium. Откуда ты знал!
+I always end up short even if I bring extra.	Мне всегда не хватает, даже если беру с запасом.
+I will have to go back to the village after I'm done with this to bring back more.	Закончу это — и придётся вернуться в деревню за ещё.
+-muffling-	-приглушённо-
+-tap tap-	-тук тук-
+-crunch-	-хрусть-
+-blob-	-бульк-
+-slide-	-скольз-
+-thud-	-бух-
+-whiz-	-вжух-
+-clink-	-дзынь-
+Thanks....	Спасибо....
+He he he!	Хе-хе-хе!
+I'm so awesome!	Я такой замечательный!
+This is a perfect fix!	Идеальный ремонт!
+I see no errors in my work!	Не вижу в своей работе ни одной ошибки!
+I'll return to the village soon.	Я скоро вернусь в деревню.
+We can meet up then~	Тогда и встретимся~
+You give Bradium to Rose.	Ты отдаёшь Bradium Розе.
+You take sturdy lumber and erect it to make a pillar.	Ты берёшь крепкое бревно и ставишь его как столб.
+To fix the erected lumber, you need to use wedges to keep it in place.	Чтобы закрепить поставленное бревно, нужно вбить клинья, которые будут держать его на месте.
+But I will be in trouble if I don't go back to the village for Bradium.	Но мне не поздоровится, если не вернусь в деревню за Bradium.
+Hope to see you again.	Надеюсь, ещё увидимся.
+I found a dark brown stain on my shoulder.	Я нашёл на плече тёмно-коричневое пятно.
+It doesn't come off. I'll have to go back to the village to get treatment.	Оно не сходит. Придётся вернуться в деревню лечиться.
+Ha ha ha!!	Ха-ха-ха!!
+Sigh......	Ох......
+I'm so tired...	Я так устал...
+But fatigue helps me to move forward.	Но усталость помогает мне двигаться вперёд.
+The sweat, heavy breathing, and continuous tiredness proves that I'm a true Sapha.	Пот, тяжёлое дыхание и непрерывная усталость доказывают, что я настоящий Сафа.
+And I actually enjoy it. Ha ha ha ha.	И мне это на самом деле нравится. Ха-ха-ха-ха.
+Wow!!!!	Ого!!!!
+You've saved me!	Ты меня спас!
