@@ -84657,3 +84657,303 @@ Just a curiosity? Hahaha!	Просто из любопытства? Ха-ха-ха!
 You have a lot of guts, don't you?	У тебя много смелости, да?
 Geeeet awwwway!	Убира-а-айся!
 The upper part decided to disband the 3rd squad...	Верхи решили распустить the 3rd squad...
+And...that night...I heard ^0000FFhe^000000 had an argue with the leader.	И...той ночью...я слышал, что ^0000FFон^000000 поссорился с командиром.
+Hey kid! Ever think about bein' a Crusader?	Эй, малой! Никогда не думал стать Крестоносцем?
+^3355FFEmma Searth clutches her head and winces as she suffers from another migraine.^000000	^3355FFEmma Searth хватается за голову и морщится от очередного приступа мигрени.^000000
+Hobbies? What, you comin' on to me?	Хобби? Что, ты ко мне клеишься?
+Wha...? You wanna talk? I'm busy!	Ч...что? Хочешь поговорить? Я занята!
+I'm the 'The Nineball, the security officer of Jawaii!	Я «The Nineball», офицер безопасности Jawaii!
+Okay, let's see...	Ладно, посмотрим...
+You should know that Dwarven	Знай, что кузнецы-гномы
+Blacksmiths are extremely	очень обижаются,
+offended if you do not speak	если к ним не обращаться
+to them with the utmost respect.	с величайшим уважением.
+So it's really	Так что правда
+important that you	важно говорить
+speak to the Dwarves	с гномами как можно
+as courteously as you can.	вежливее.
+The first Dwarf you must visit	Первый гном, к которому нужно пойти,
+If you happen to speak to them	Если случайно поговоришь с ними
+in the wrong order, please go	не в том порядке, пожалуйста, снова
+talk to my brother Tialfi again.	поговори с моим братом Тиальфи.
+Something is happening	Что-то происходит
+somewhere on this continent.	где-то на этом континенте.
+You might not believe me,	Можешь не верить,
+but keep getting visions of	но мне постоянно видится
+the Fenrir-Wolf.	волк Фенрир.
+What? I don't have anything to talk to you.	Что? Мне не о чем с тобой говорить.
+About Mjolnir.	О Mjolnir.
+...you didn't listen to me, did you?	...ты меня не слушал, да?
+Why did you make me waste my time? Leave!	Зачем ты заставил меня тратить время? Уходи!
+you here?	ты здесь?
+Why should I excuse you?	С чего бы мне тебя прощать?
+Fine, let's fight!	Ладно, дерись!
+Old school rules!	По старым правилам!
+Strike Head!	Удар в голову!
+Strike Chest!	Удар в грудь!
+Strike Legs!	Удар по ногам!
+Take a break.	Перерыв.
+Sudri easily dodges	Судри легко уклоняется
+your attack by twisting	от твоей атаки, изогнув
+his small, yet svelte, body.	своё маленькое, но стройное тело.
+Sudri blocks your	Судри блокирует твою
+attack by crossing	атаку, скрестив
+his stout arms.	крепкие руки.
+Sudri dodges your	Судри уклоняется от твоей
+attack with a graceful	атаки изящным
+leap to the heavens.	прыжком в небо.
+Sudri on the head!	Судри в голову!
+Sudri on the chest!	Судри в грудь!
+Sudri on the legs!	Судри по ногам!
+You were hit by	Тебя поразила
+Sudri's counter attack!	контратака Судри!
+Defeated...	Поражение...
+Sudri attacks...!	Судри атакует...!
+Dodge!	Уклониться!
+Block!	Блокировать!
+Jump!	Прыгнуть!
+Counter back!	Контратаковать!
+Sudri aims for the head!	Судри целится в голову!
+Sudri strikes the chest!	Судри бьёт в грудь!
+Sudri attacks the legs!	Судри атакует по ногам!
+Sudri's arms were too short to reach at you.	Руки Судри коротки, чтобы достать тебя.
+Sudri's attack.	Атака Судри.
+dodged Sudri's attack at ease.	легко уклонился от атаки Судри.
+You successfully countered back!	Ты успешно контратаковал!
+Sudri has lost 20 HP!	Судри теряет 20 HP!
+You were taken a great damage on your weak spot!	Ты получил сильный удар в уязвимое место!
+on the head!	в голову!
+on the chest!	в грудь!
+on the legs!	по ногам!
+during a moment of	в момент
+absent-mindedness!	рассеянности!
+Sudri won!	Судри победил!
+Why don't you log out	Почему бы тебе не выйти из игры
+and go out with your	и не погулять с
+friends instead?	друзьями?
+You didn't even answer me!	Ты даже не ответил мне!
+Fine, whatever.	Ладно, неважно.
+Great, great.	Отлично, отлично.
+always result in success.	всегда заканчивается успехом.
+What, this isn't upgradable!	Что, это не улучшается!
+What the hell do you want me	Что, чёрт возьми, ты хочешь, чтобы я
+to do with this?	с этим делал?
+You'd better identify this item	Лучше сначала опознай этот предмет.
+first. If we don't know what it	Если мы не знаем, что это,
+is, what's the point of upgrading it?	зачем его улучшать?
+Oh, this is excellent!	О, это отлично!
+This piece here has been	Этот предмет
+perfectly refined!	идеально заточен!
+But this isn't what I want.	Но это не то, что мне нужно.
+I can't do any work on this at all.	Я ничего не могу с этим сделать.
+This item isn't even a challenge	Улучшить этот предмет — даже не вызов.
+to upgrade. You can get humans	Такую работу для начинающих
+to do this kind of beginner's stuff.	могут сделать и люди.
+Come on...	Ну же...
+Bring me something that presents	Принеси мне что-то, что несёт
+an element of risk!	элемент риска!
+Don't insult me by expecting me	Не оскорбляй меня, ожидая, что я
+to work on anything less than	буду работать с чем-то слабее
+a Level 4 weapon.	оружия 4 уровня.
+Bring me a Level 4 weapon for	В следующий раз принеси мне оружие
+me to work on next time, got it?	4 уровня для работы, понял?
+Armor?!	Доспех?!
+Didn't I tell you that I only	Разве я не говорил, что работаю
+work on Level 4 weapons?	только с оружием 4 уровня?
+You can have a human Blacksmith	Такую работу тебе может сделать
+work on that kind of stuff! Now,	человек-кузнец! А вот
+a Dwarf like me needs something	гному вроде меня нужно что-то,
+that's more of a challenge!	что правда будет вызовом!
+Sure, let's do it!	Конечно, сделаем это!
+Hmm, I am not sure if there is things	Хм, не уверен, есть ли что-то,
+that I can help you with.	в чём я могу тебе помочь.
+As you see, I am a blacksmith.	Как видишь, я кузнец.
+I prefer upgrading weapns more than anything else!	Больше всего я люблю улучшать оружие!
+Especially I like to upgrade a weapon that has been	Особенно люблю улучшать оружие, которое уже
+forged many times already or a high level one.	много раз ковали, или высокого уровня.
+Because they're challengeable!	Потому что это вызов!
+Don't you like the idea of challenging to	Разве тебе не нравится мысль бросить вызов
+a limit? To me, upgrading items makes me feel like	пределу? Для меня улучшение предметов — будто
+climbing the top of a mountain that has never been touched by dwarves!	покорение вершины горы, которой ещё не касался ни один гном!
+Okay, I think we're meant to meet today.	Ладно, думаю, нам суждено было сегодня встретиться.
+For that, I am going to upgrade a weapon	Поэтому я улучшу оружие
+with a free of charge	бесплатно,
+if you bring me a weapon and a forging material.	если принесёшь мне оружие и материал для ковки.
+Isn't it a great offer?	Разве не отличное предложение?
+But here's a condition.	Но есть условие.
+You must bring me a level 4 weapon.	Ты должен принести мне оружие 4 уровня.
+Just like I said, I want something to challenge.	Как я и говорил, хочу чего-то, что будет вызовом.
+Oh, don't forget an oridecon, too!	О, и не забудь Oridecon!
+Clang! Clang! Clang!	Дзынь! Дзынь! Дзынь!
+What, I don't have any Eluniums	Что, у меня нет Elunium
+or Oridecons!	или Oridecon!
+La la la la~ La la la la~	Ля-ля-ля-ля~ Ля-ля-ля-ля~
+It is happy to be in the Mjolnir forest~	Как счастливо быть в лесу Mjolnir~
+I am surrounded by a peaceful and quiet air~ La la la~	Меня окружает мирный и тихий воздух~ Ля-ля-ля~
+I do not worry about anything~ La la la~	Я ни о чём не волнуюсь~ Ля-ля-ля~
+Aren't you supposed to be going back by now...? Heh,	Разве тебе уже не пора возвращаться...? Хе,
+Oh well, none of my business.	Ну, не моё дело.
+If you have some spare zeny, have some banana on the way...	Если есть лишние zeny, съешь банан по дороге...
+Isn't a pumpkin the best taste though?	Хотя разве тыква не самая вкусная?
+I want to sing a song really loud!	Хочу очень громко спеть песню!
+Heheh, thank you. Since you gave me	Хе-хе, спасибо. Раз ты дал мне
+in return. You will like it.	взамен. Тебе понравится.
+the....do you know what it truely was?	то....знаешь, чем оно было на самом деле?
+Thank you for listening to my long story.	Спасибо, что выслушал мою длинную историю.
+If you meet anyone dreaming something that cannot be true,	Если встретишь кого-то, кто мечтает о несбыточном,
+please share this story with him.	пожалуйста, расскажи ему эту историю.
+...umm? I don't think that it was...hmm.	...э-э? Не думаю, что это было...хм.
+Let me think about it more.	Дай ещё подумаю.
+Maybe I can remember it later....	Может, вспомню позже....
+shall we talk again with drinking a red potion?	поговорим снова за красным зельем?
+Woah, I am so thirsty. Didn't I ask you to give a red potion!?	Ох, как хочется пить. Разве я не просил дать мне красное зелье!?
+I am not gonna tell you unless you bring me one.	Не расскажу, пока не принесёшь.
+This is odd. Recently, there have been too many	Странно. В последнее время слишком много
+humans interested in dwarves.	людей интересуются гномами.
+Haha, of course, I am having a good time with them though.	Ха-ха, конечно, мне с ними весело.
+I am kind of thirsty.	Мне как-то хочется пить.
+Bring me a red potion, would you?	Принеси мне красное зелье, а?
+If you do, I am gonna tell you an important story.	Если принесёшь, я расскажу тебе важную историю.
+Heheheheh.	Хе-хе-хе-хе.
+What kind of business do you have with me?	Какое у тебя ко мне дело?
+Sky	Небо
+Did you know that there's a difference between the armor you can buy from NPC shops and the kinds you obtain from hunting monsters?	Ты знал, что есть разница между доспехами, которые можно купить в NPC-магазинах, и теми, что выбиваешь из монстров?
+The difference, my friend, is in the number of ^3355FFslots^000000 in your armor.	Разница, друг мой, в количестве ^3355FFслотов^000000 в доспехе.
+The same kind of Armor will have the same Defense. However, if an Armor has a slot, you can insert a Monster Card which will add an enhancement to that armor.	Одинаковый доспех будет иметь одинаковую защиту. Однако если в доспехе есть слот, можно вставить Карту монстра, которая его усилит.
+Both Monster Cards and Slotted Armors are rarely dropped by monsters, and are thus valuable commodies.	И Карты монстров, и доспехи со слотами монстры роняют редко, так что они ценный товар.
+I can't even remember the last	Я даже не помню, когда в последний раз
+time I went out with a guy! At this rate, I might retire before I can find a boyfriend. Noooo, I'm still in my prime~!	ходила на свидание! Так я, наверное, уйду на пенсию, прежде чем найду парня. Не-е-ет, я ведь ещё в расцвете~!
+What am I doing?	Что я делаю?
+Now that things have slowed down a little...	Теперь, когда дела немного утихли...
+I can finally go on a date! Hahahahahaha~!	Я наконец смогу пойти на свидание! Ха-ха-ха-ха-ха~!
+So how's Metto?	Так как там Метто?
+It's not easy, working on this alone. Having an extra pair of hands is always good.	Нелегко работать над этим одному. Лишняя пара рук никогда не помешает.
+Right now, I just need someone with whom I can share the workload. Still, different assistants might be better depending on the project.	Сейчас мне просто нужен кто-то, с кем можно разделить работу. Впрочем, в зависимости от проекта могут лучше подойти разные помощники.
+Basically, if an assistant is especially trained in the field related to my current research project, he'll probably be more useful than someone who's not.	По сути, если помощник особенно обучен в области, связанной с моим текущим исследованием, он, наверное, будет полезнее того, кто нет.
+Of course, there are people who are good at everything. But since those are rare, I try to choose just the right assistant for each of my projects.	Конечно, есть люди, которые умеют всё. Но поскольку такие редки, я стараюсь выбирать для каждого проекта именно того помощника.
+Ah, you're back. So have you memorized the story?	А, ты вернулся. Так ты запомнил историю?
+I know it'd be much easier if this tale was already written, but you must understand that many stories regarding the gods are only orally transmitted.	Знаю, было бы гораздо легче, если бы этот рассказ уже записали, но пойми: многие истории о богах передаются только устно.
+Alright, I'm listening. Please let me know what you've learned.	Ладно, я слушаю. Пожалуйста, расскажи, что ты узнал.
+Sometimes, different versions of the same myth or legend arise.	Иногда возникают разные версии одного и того же мифа или легенды.
+Although myths, as they change with time, may conflict with each other, the fundamental basis of these stories is what makes them timeless.	Хоть мифы, меняясь со временем, могут противоречить друг другу, именно фундаментальная основа этих историй делает их вневременными.
+Hmmm.... Funds and manpower are important for research to progress.	Хм-м.... Средства и люди важны для продвижения исследований.
+But no amount of financing or staffing can replace the value of enthusiasm and passion in conducting research.	Но никакое финансирование или кадры не заменят энтузиазма и страсти в исследованиях.
+Some financiers are so ignorant that they think that if they throw more money and people into a project, the secrets of science will be unlocked that much faster.	Некоторые спонсоры так невежественны, что думают: если вбросить в проект больше денег и людей, тайны науки откроются гораздо быстрее.
+But if the people doing your research are unmotivated and uninspired, you'll never get anywhere.	Но если те, кто проводит твоё исследование, лишены мотивации и вдохновения, ты никуда не придёшь.
+^333333*Cough cough*	^333333*Кхе-кхе*
+Whether or not we can actually detect or sense spirits isn't as important as first proving their existence.	Можем ли мы на самом деле обнаружить или почувствовать духов — не так важно, как сначала доказать, что они существуют.
+^3355FFUpon touching the slab's surface, you feel that it is surprisingly warm. Perhaps there is more to this slab than meets the eye.^000000	^3355FFКоснувшись поверхности плиты, ты чувствуешь, что она удивительно тёплая. Возможно, эта плита не так проста, как кажется.^000000
+^3355FFNothing happened. Perhaps that word is not on the slab.^000000	^3355FFНичего не произошло. Возможно, этого слова нет на плите.^000000
+....whgks dirdnlsjs wkrdjswhgks whdtnfn	....whgks dirdnlsjs wkrdjswhgks whdtnfn
+wkdusgks tkaryfdnl durjfflrhsjs wkrdjswhgks ......	wkdusgks tkaryfdnl durjfflrhsjs wkrdjswhgks ......
+ghswkagks .........fusjs tmld.........	ghswkagks .........fusjs tmld.........
+May I continue the story now?	Можно мне продолжить историю?
+^3355FFThe door is locked.	^3355FFДверь заперта.
+^5555FF1 Opal^000000,	^5555FF1 Opal^000000,
+^5555FF1 Crystal Blue^000000,	^5555FF1 Crystal Blue^000000,
+and ^5555FF1 Rosary^000000.	and ^5555FF1 Rosary^000000.
+4 Empty Potion Bottle,	4 Empty Potion Bottle,
+10 Powder of Butterfly.	10 Powder of Butterfly.
+I'm sure that until yesterday I was making	Я уверен, что ещё вчера я делал
+a medicine which would increase immunity to certain elements...	лекарство, которое повышает стойкость к определённым стихиям...
+Sigh...how would I continue the research with memory like this?	Эх...как продолжать исследование с такой памятью?
+AHH!	А-А-А!
+Are you hurt anywhere?	Ты где-то поранился?
+...Your glasses...	...Твои очки...
+They are broken in to pieces...	Они разбились вдребезги...
+ == The glasses he wore fell ==	 == Очки, которые он носил, упали ==
+ == and broke into pieces. ==	 == и разбились вдребезги. ==
+ == It was unbelievable that ==	 == Невероятно, но ==
+ == The face underneath that glass ==	 == лицо под теми очками ==
+ == was that of a grumpy alchemist... ==	 == оказалось лицом ворчливого алхимика... ==
+ == I could not believe. ==	 == Я не мог поверить ==
+ == the difference between the face ==	 == в разницу между лицом, ==
+ == which I was staring into, ==	 == в которое я смотрел, ==
+ == and the one I just saw minutes ago ==	 == и тем, что видел несколько минут назад ==
+....well.... errr...	....ну.... э-э...
+Are you sure you are okay?	Ты уверен, что с тобой всё в порядке?
+Sorry, I can't see well without glasses	Извини, я плохо вижу без очков,
+So I can't really do anything except for	так что ничего не могу сделать, кроме
+Checking that there is no blood.	как проверить, что нет крови.
+...Yeah I'm fine.	...Да, я в порядке.
+But..Your glasses...	Но..Твои очки...
+....What am I going to do.	....Что же мне делать.
+I don't have a spare one right now...	Запасных у меня сейчас нет...
+I'm sorry but could you go and	Извини, но не мог бы ты пойти
+get me a set of glasses just like the one	и достать мне очки точно такие, как те,
+I was wearing?	что были на мне?
+I can't move without my glasses	Я не могу двигаться без очков,
+So if you could get me a set	так что если достанешь их,
+I'd be really greatful...	я буду очень благодарен...
+....Truly.	....Правда.
+Please?.	Пожалуйста?.
+ == While looking at the test tube. ==	 == Глядя на пробирку. ==
+Well then could you read this	Что ж, тогда не прочитаешь ли
+Paper over for me?	эту статью?
+It was perfect in theory	Теоретически она идеальна,
+So I've already submitted my paper,	так что я уже подал статью,
+so this is just a copy	а это лишь копия
+ == He gave me a long lecture ==	 == Он прочитал мне длинную лекцию ==
+ == about dangers and side effects ==	 == об опасностях и побочных действиях ==
+ == of the medicine ==	 == лекарства ==
+...I think that	...Думаю,
+You can put this to a good use.	ты сможешь найти этому хорошее применение.
+You have probably given it a good thought	Наверное, ты хорошо всё обдумал,
+While collecting the items so	пока собирал предметы, так что
+You could understand it better than I do	поймёшь это лучше меня
+If you visit me again	Если снова меня навестишь,
+I'll probably have another favor for you.	у меня, наверное, будет ещё одна просьба.
+...Thanks for being here to talk to me.	...Спасибо, что ты здесь и говоришь со мной.
+Cough.. Cough	Кхе.. Кхе
+....Well too bad.	....Что ж, жаль.
+Then come back later.	Тогда приходи позже.
+ == He looked a lot waner ==	 == Он выглядел гораздо бледнее ==
+ == and a lot more tired ==	 == и гораздо более уставшим, ==
+ == than usual. ==	 == чем обычно. ==
+[Irahae]	[Ирахэ]
+[Degas]	[Дега]
+After all these discussions,	После всех этих обсуждений
+I won't teach anyone	я никого не буду учить
+the skills of homunculus.	навыкам гомункула.
+The decision is final	Решение окончательное,
+and that's it!	и точка!
+Hmm. Who decides what	Хм. Кто решает, что
+is right and wrong? What is	правильно, а что нет? Что
+meant to be known and what	должно быть известно, а какие
+secrets were never intended	тайны никогда не предназначались
+for mankind to understand?	для понимания человечества?
+Haven't I told you not to come back again?	Разве я не говорил тебе больше не приходить?
+Please leave now!	Пожалуйста, уходи сейчас!
+No matter what you do.	Что бы ты ни делал.
+I won't teach you anything about homunculus	Я ничему не буду учить тебя о гомункулах
+[Repairman]	[Ремонтник]
+[Skrajiad]	[Скраджиад]
+[Golin]	[Голин]
+You don't have everything I need.	У тебя нет всего, что мне нужно.
+Hum... you don't seem to be a musician	Хм... ты не похож на музыканта
+Come back when you've learned	Возвращайся, когда научишься
+It's been a long time~	Давно не виделись~
+1 Steel, 5 Coals	1 Steel, 5 Coal
+1 Iron Hammer, 500 zeny, 1 Detrimindexta	1 Iron Hammer, 500 zeny, 1 Detrimindexta
+are needed.	нужны.
+Don't forget~	Не забудь~
+I will say it again,	Скажу ещё раз,
+Good luck, have fun~!!!	Удачи, веселись~!!!
+Go, go~!!!	Вперёд, вперёд~!!!
+I will probably be stuck here	Наверное, я застряну здесь,
+until I get promoted	пока меня не переведут
+elsewhere, hehe~	куда-нибудь, хе-хе~
+Then, bon voyage and.	Так что счастливого пути и.
+bye bye~	пока~
+I wonder if you are using your skill	Интересно, правильно ли ты теперь
+properly now.	пользуешься своим навыком.
+Don't get too greedy as you live	Не будь слишком жадным, когда живёшь
+and travel around, looking	и странствуешь, разглядывая
+and learning new things.	и познавая новое.
+-^ff0000 Not mattering whether it is^000000-	-^ff0000 Неважно, будь то^000000-
+-^ff0000 Armour, Potion, Misc items, etc^000000-	-^ff0000 доспехи, зелья, разное и т.д.^000000-
+-^ff0000 Fill your inventory up^000000-	-^ff0000 Заполни инвентарь так,^000000-
+-^ff0000 so that you cannot put^000000-	-^ff0000 чтобы туда не помещалось^000000-
+-^ff0000 anything 500 weight or more into^000000-	-^ff0000 ничего весом 500 и больше,^000000-
+-^ff0000 your invenory and^000000-	-^ff0000 и возвращайся^000000-
+-^ff0000 return to me.^000000-	-^ff0000 ко мне.^000000-

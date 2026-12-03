@@ -84657,3 +84657,303 @@ Just a curiosity? Hahaha!	Просто з цікавості? Ха-ха-ха!
 You have a lot of guts, don't you?	У тебе багато сміливості, так?
 Geeeet awwwway!	Забира-а-айся!
 The upper part decided to disband the 3rd squad...	Верхи вирішили розпустити the 3rd squad...
+And...that night...I heard ^0000FFhe^000000 had an argue with the leader.	І...тієї ночі...я чув, що ^0000FFвін^000000 посварився з командиром.
+Hey kid! Ever think about bein' a Crusader?	Гей, малий! Ніколи не думав стати Хрестоносцем?
+^3355FFEmma Searth clutches her head and winces as she suffers from another migraine.^000000	^3355FFEmma Searth хапається за голову й кривиться від чергового нападу мігрені.^000000
+Hobbies? What, you comin' on to me?	Хобі? Що, ти до мене залицяєшся?
+Wha...? You wanna talk? I'm busy!	Ш...що? Хочеш поговорити? Я зайнята!
+I'm the 'The Nineball, the security officer of Jawaii!	Я «The Nineball», офіцер безпеки Jawaii!
+Okay, let's see...	Гаразд, подивимося...
+You should know that Dwarven	Знай, що ковалі-гноми
+Blacksmiths are extremely	дуже ображаються,
+offended if you do not speak	якщо до них не звертатися
+to them with the utmost respect.	з найбільшою повагою.
+So it's really	Тож справді
+important that you	важливо говорити
+speak to the Dwarves	з гномами якомога
+as courteously as you can.	чемніше.
+The first Dwarf you must visit	Перший гном, до якого треба піти,
+If you happen to speak to them	Якщо випадково поговориш із ними
+in the wrong order, please go	не в тому порядку, будь ласка, знову
+talk to my brother Tialfi again.	поговори з моїм братом Тіальфі.
+Something is happening	Щось відбувається
+somewhere on this continent.	десь на цьому континенті.
+You might not believe me,	Можеш не вірити,
+but keep getting visions of	але мені постійно ввижається
+the Fenrir-Wolf.	вовк Фенрір.
+What? I don't have anything to talk to you.	Що? Мені нема про що з тобою говорити.
+About Mjolnir.	Про Mjolnir.
+...you didn't listen to me, did you?	...ти мене не слухав, так?
+Why did you make me waste my time? Leave!	Навіщо ти змусив мене гаяти час? Іди!
+you here?	ти тут?
+Why should I excuse you?	З чого б мені тебе пробачати?
+Fine, let's fight!	Гаразд, бийся!
+Old school rules!	За старими правилами!
+Strike Head!	Удар у голову!
+Strike Chest!	Удар у груди!
+Strike Legs!	Удар по ногах!
+Take a break.	Перерва.
+Sudri easily dodges	Судрі легко ухиляється
+your attack by twisting	від твоєї атаки, вигнувши
+his small, yet svelte, body.	своє мале, але струнке тіло.
+Sudri blocks your	Судрі блокує твою
+attack by crossing	атаку, схрестивши
+his stout arms.	міцні руки.
+Sudri dodges your	Судрі ухиляється від твоєї
+attack with a graceful	атаки граційним
+leap to the heavens.	стрибком у небо.
+Sudri on the head!	Судрі в голову!
+Sudri on the chest!	Судрі в груди!
+Sudri on the legs!	Судрі по ногах!
+You were hit by	Тебе вразила
+Sudri's counter attack!	контратака Судрі!
+Defeated...	Поразка...
+Sudri attacks...!	Судрі атакує...!
+Dodge!	Ухилитися!
+Block!	Блокувати!
+Jump!	Стрибнути!
+Counter back!	Контратакувати!
+Sudri aims for the head!	Судрі цілиться в голову!
+Sudri strikes the chest!	Судрі б'є в груди!
+Sudri attacks the legs!	Судрі атакує по ногах!
+Sudri's arms were too short to reach at you.	Руки Судрі закороткі, щоб дістати тебе.
+Sudri's attack.	Атака Судрі.
+dodged Sudri's attack at ease.	легко ухилився від атаки Судрі.
+You successfully countered back!	Ти успішно контратакував!
+Sudri has lost 20 HP!	Судрі втрачає 20 HP!
+You were taken a great damage on your weak spot!	Ти дістав сильний удар у вразливе місце!
+on the head!	в голову!
+on the chest!	в груди!
+on the legs!	по ногах!
+during a moment of	у мить
+absent-mindedness!	неуважності!
+Sudri won!	Судрі переміг!
+Why don't you log out	Чому б тобі не вийти з гри
+and go out with your	й не погуляти з
+friends instead?	друзями?
+You didn't even answer me!	Ти навіть не відповів мені!
+Fine, whatever.	Гаразд, байдуже.
+Great, great.	Чудово, чудово.
+always result in success.	завжди закінчується успіхом.
+What, this isn't upgradable!	Що, це не покращується!
+What the hell do you want me	Що, в біса, ти хочеш, щоб я
+to do with this?	з цим робив?
+You'd better identify this item	Краще спершу ідентифікуй цей предмет.
+first. If we don't know what it	Якщо ми не знаємо, що це,
+is, what's the point of upgrading it?	навіщо його покращувати?
+Oh, this is excellent!	О, це чудово!
+This piece here has been	Цей предмет
+perfectly refined!	ідеально заточено!
+But this isn't what I want.	Але це не те, що мені треба.
+I can't do any work on this at all.	Я нічого не можу з цим зробити.
+This item isn't even a challenge	Покращити цей предмет — навіть не виклик.
+to upgrade. You can get humans	Таку роботу для початківців
+to do this kind of beginner's stuff.	можуть зробити й люди.
+Come on...	Ну ж бо...
+Bring me something that presents	Принеси мені щось, що несе
+an element of risk!	елемент ризику!
+Don't insult me by expecting me	Не ображай мене, чекаючи, що я
+to work on anything less than	працюватиму з чимось слабшим за
+a Level 4 weapon.	зброю 4 рівня.
+Bring me a Level 4 weapon for	Наступного разу принеси мені зброю
+me to work on next time, got it?	4 рівня для роботи, зрозумів?
+Armor?!	Обладунок?!
+Didn't I tell you that I only	Хіба я не казав, що працюю
+work on Level 4 weapons?	лише зі зброєю 4 рівня?
+You can have a human Blacksmith	Таку роботу тобі може зробити
+work on that kind of stuff! Now,	людина-коваль! А от
+a Dwarf like me needs something	гномові, як я, потрібно щось,
+that's more of a challenge!	що справді буде викликом!
+Sure, let's do it!	Звісно, зробімо це!
+Hmm, I am not sure if there is things	Гм, не певен, чи є щось,
+that I can help you with.	у чому я можу тобі допомогти.
+As you see, I am a blacksmith.	Як бачиш, я коваль.
+I prefer upgrading weapns more than anything else!	Найбільше я люблю покращувати зброю!
+Especially I like to upgrade a weapon that has been	Особливо люблю покращувати зброю, яку вже
+forged many times already or a high level one.	багато разів кували, або високого рівня.
+Because they're challengeable!	Бо це виклик!
+Don't you like the idea of challenging to	Хіба тобі не подобається думка кинути виклик
+a limit? To me, upgrading items makes me feel like	межі? Для мене покращення предметів — наче
+climbing the top of a mountain that has never been touched by dwarves!	підкорення вершини гори, якої ще не торкався жоден гном!
+Okay, I think we're meant to meet today.	Гаразд, думаю, нам судилося сьогодні зустрітися.
+For that, I am going to upgrade a weapon	Тому я покращу зброю
+with a free of charge	безкоштовно,
+if you bring me a weapon and a forging material.	якщо принесеш мені зброю й матеріал для кування.
+Isn't it a great offer?	Хіба не чудова пропозиція?
+But here's a condition.	Але є умова.
+You must bring me a level 4 weapon.	Ти маєш принести мені зброю 4 рівня.
+Just like I said, I want something to challenge.	Як я й казав, хочу чогось, що буде викликом.
+Oh, don't forget an oridecon, too!	О, і не забудь Oridecon!
+Clang! Clang! Clang!	Дзень! Дзень! Дзень!
+What, I don't have any Eluniums	Що, у мене немає Elunium
+or Oridecons!	чи Oridecon!
+La la la la~ La la la la~	Ля-ля-ля-ля~ Ля-ля-ля-ля~
+It is happy to be in the Mjolnir forest~	Як щасливо бути в лісі Mjolnir~
+I am surrounded by a peaceful and quiet air~ La la la~	Мене оточує мирне й тихе повітря~ Ля-ля-ля~
+I do not worry about anything~ La la la~	Я ні про що не хвилююся~ Ля-ля-ля~
+Aren't you supposed to be going back by now...? Heh,	Хіба тобі вже не час повертатися...? Хе,
+Oh well, none of my business.	Ну, не моя справа.
+If you have some spare zeny, have some banana on the way...	Якщо маєш зайві zeny, з'їж банан дорогою...
+Isn't a pumpkin the best taste though?	Хоча хіба гарбуз не найсмачніший?
+I want to sing a song really loud!	Хочу дуже голосно заспівати пісню!
+Heheh, thank you. Since you gave me	Хе-хе, дякую. Оскільки ти дав мені
+in return. You will like it.	натомість. Тобі сподобається.
+the....do you know what it truely was?	те....знаєш, чим воно було насправді?
+Thank you for listening to my long story.	Дякую, що вислухав мою довгу історію.
+If you meet anyone dreaming something that cannot be true,	Якщо зустрінеш когось, хто мріє про нездійсненне,
+please share this story with him.	будь ласка, розкажи йому цю історію.
+...umm? I don't think that it was...hmm.	...е-е? Не думаю, що це було...гм.
+Let me think about it more.	Дай ще подумаю.
+Maybe I can remember it later....	Може, згадаю пізніше....
+shall we talk again with drinking a red potion?	поговоримо знову за червоним зіллям?
+Woah, I am so thirsty. Didn't I ask you to give a red potion!?	Ох, як хочеться пити. Хіба я не просив дати мені червоне зілля!?
+I am not gonna tell you unless you bring me one.	Не розповім, поки не принесеш.
+This is odd. Recently, there have been too many	Дивно. Останнім часом надто багато
+humans interested in dwarves.	людей цікавляться гномами.
+Haha, of course, I am having a good time with them though.	Ха-ха, звісно, мені з ними весело.
+I am kind of thirsty.	Мені якось хочеться пити.
+Bring me a red potion, would you?	Принеси мені червоне зілля, га?
+If you do, I am gonna tell you an important story.	Якщо принесеш, я розповім тобі важливу історію.
+Heheheheh.	Хе-хе-хе-хе.
+What kind of business do you have with me?	Яка в тебе до мене справа?
+Sky	Небо
+Did you know that there's a difference between the armor you can buy from NPC shops and the kinds you obtain from hunting monsters?	Ти знав, що є різниця між обладунками, які можна купити в NPC-крамницях, і тими, що вибиваєш із монстрів?
+The difference, my friend, is in the number of ^3355FFslots^000000 in your armor.	Різниця, друже мій, у кількості ^3355FFслотів^000000 в обладунку.
+The same kind of Armor will have the same Defense. However, if an Armor has a slot, you can insert a Monster Card which will add an enhancement to that armor.	Однаковий обладунок матиме однаковий захист. Однак якщо в обладунку є слот, можна вставити Карту монстра, яка його посилить.
+Both Monster Cards and Slotted Armors are rarely dropped by monsters, and are thus valuable commodies.	І Карти монстрів, і обладунки зі слотами монстри скидають рідко, тож вони цінний товар.
+I can't even remember the last	Я навіть не пам'ятаю, коли востаннє
+time I went out with a guy! At this rate, I might retire before I can find a boyfriend. Noooo, I'm still in my prime~!	ходила на побачення! Так я, мабуть, піду на пенсію, перш ніж знайду хлопця. Ні-і-і, я ж іще в розквіті~!
+What am I doing?	Що я роблю?
+Now that things have slowed down a little...	Тепер, коли справи трохи вщухли...
+I can finally go on a date! Hahahahahaha~!	Я нарешті зможу піти на побачення! Ха-ха-ха-ха-ха~!
+So how's Metto?	То як там Метто?
+It's not easy, working on this alone. Having an extra pair of hands is always good.	Нелегко працювати над цим самому. Зайва пара рук завжди не завадить.
+Right now, I just need someone with whom I can share the workload. Still, different assistants might be better depending on the project.	Зараз мені просто потрібен хтось, із ким можна розділити роботу. Утім, залежно від проєкту можуть краще підійти різні помічники.
+Basically, if an assistant is especially trained in the field related to my current research project, he'll probably be more useful than someone who's not.	По суті, якщо помічник особливо навчений у галузі, пов'язаній із моїм поточним дослідженням, він, мабуть, буде кориснішим за того, хто ні.
+Of course, there are people who are good at everything. But since those are rare, I try to choose just the right assistant for each of my projects.	Звісно, є люди, які вміють усе. Але оскільки такі рідкісні, я намагаюся обирати для кожного проєкту саме того помічника.
+Ah, you're back. So have you memorized the story?	А, ти повернувся. То ти запам'ятав історію?
+I know it'd be much easier if this tale was already written, but you must understand that many stories regarding the gods are only orally transmitted.	Знаю, було б набагато легше, якби цю оповідь уже записали, але зрозумій: багато історій про богів передаються лише усно.
+Alright, I'm listening. Please let me know what you've learned.	Гаразд, я слухаю. Будь ласка, розкажи, що ти дізнався.
+Sometimes, different versions of the same myth or legend arise.	Іноді виникають різні версії того самого міфу чи легенди.
+Although myths, as they change with time, may conflict with each other, the fundamental basis of these stories is what makes them timeless.	Хоч міфи, змінюючись із часом, можуть суперечити одне одному, саме фундаментальна основа цих історій робить їх позачасовими.
+Hmmm.... Funds and manpower are important for research to progress.	Гм-м.... Кошти й люди важливі для поступу досліджень.
+But no amount of financing or staffing can replace the value of enthusiasm and passion in conducting research.	Але жодне фінансування чи кадри не замінять ентузіазму й пристрасті в дослідженнях.
+Some financiers are so ignorant that they think that if they throw more money and people into a project, the secrets of science will be unlocked that much faster.	Деякі спонсори такі неосвічені, що думають: якщо вкинути в проєкт більше грошей і людей, таємниці науки відкриються набагато швидше.
+But if the people doing your research are unmotivated and uninspired, you'll never get anywhere.	Але якщо ті, хто проводить твоє дослідження, позбавлені мотивації й натхнення, ти нікуди не дійдеш.
+^333333*Cough cough*	^333333*Кахи-кахи*
+Whether or not we can actually detect or sense spirits isn't as important as first proving their existence.	Чи можемо ми насправді виявити чи відчути духів — не так важливо, як спершу довести, що вони існують.
+^3355FFUpon touching the slab's surface, you feel that it is surprisingly warm. Perhaps there is more to this slab than meets the eye.^000000	^3355FFТоркнувшись поверхні плити, ти відчуваєш, що вона напрочуд тепла. Можливо, ця плита не така проста, як здається.^000000
+^3355FFNothing happened. Perhaps that word is not on the slab.^000000	^3355FFНічого не сталося. Можливо, цього слова немає на плиті.^000000
+....whgks dirdnlsjs wkrdjswhgks whdtnfn	....whgks dirdnlsjs wkrdjswhgks whdtnfn
+wkdusgks tkaryfdnl durjfflrhsjs wkrdjswhgks ......	wkdusgks tkaryfdnl durjfflrhsjs wkrdjswhgks ......
+ghswkagks .........fusjs tmld.........	ghswkagks .........fusjs tmld.........
+May I continue the story now?	Можна мені продовжити історію?
+^3355FFThe door is locked.	^3355FFДвері замкнено.
+^5555FF1 Opal^000000,	^5555FF1 Opal^000000,
+^5555FF1 Crystal Blue^000000,	^5555FF1 Crystal Blue^000000,
+and ^5555FF1 Rosary^000000.	and ^5555FF1 Rosary^000000.
+4 Empty Potion Bottle,	4 Empty Potion Bottle,
+10 Powder of Butterfly.	10 Powder of Butterfly.
+I'm sure that until yesterday I was making	Я певен, що ще вчора я робив
+a medicine which would increase immunity to certain elements...	ліки, що підвищують стійкість до певних стихій...
+Sigh...how would I continue the research with memory like this?	Ох...як продовжувати дослідження з такою пам'яттю?
+AHH!	А-А-А!
+Are you hurt anywhere?	Ти десь поранився?
+...Your glasses...	...Твої окуляри...
+They are broken in to pieces...	Вони розбилися на друзки...
+ == The glasses he wore fell ==	 == Окуляри, що він носив, упали == 
+ == and broke into pieces. ==	 == і розбилися на друзки. == 
+ == It was unbelievable that ==	 == Неймовірно, але == 
+ == The face underneath that glass ==	 == обличчя під тими окулярами == 
+ == was that of a grumpy alchemist... ==	 == виявилося обличчям буркотливого алхіміка... == 
+ == I could not believe. ==	 == Я не міг повірити == 
+ == the difference between the face ==	 == у різницю між обличчям, == 
+ == which I was staring into, ==	 == у яке я дивився, == 
+ == and the one I just saw minutes ago ==	 == і тим, що бачив кілька хвилин тому == 
+....well.... errr...	....ну.... е-е...
+Are you sure you are okay?	Ти певен, що з тобою все гаразд?
+Sorry, I can't see well without glasses	Вибач, я погано бачу без окулярів,
+So I can't really do anything except for	тож нічого не можу зробити, крім
+Checking that there is no blood.	як перевірити, що немає крові.
+...Yeah I'm fine.	...Так, я в порядку.
+But..Your glasses...	Але..Твої окуляри...
+....What am I going to do.	....Що ж мені робити.
+I don't have a spare one right now...	Запасних у мене зараз немає...
+I'm sorry but could you go and	Вибач, але чи не міг би ти піти
+get me a set of glasses just like the one	й дістати мені окуляри точно такі, як ті,
+I was wearing?	що були на мені?
+I can't move without my glasses	Я не можу рухатися без окулярів,
+So if you could get me a set	тож якщо дістанеш їх,
+I'd be really greatful...	я буду дуже вдячний...
+....Truly.	....Справді.
+Please?.	Будь ласка?.
+ == While looking at the test tube. ==	 == Дивлячись на пробірку. == 
+Well then could you read this	Що ж, тоді чи не прочитаєш
+Paper over for me?	цю статтю?
+It was perfect in theory	Теоретично вона ідеальна,
+So I've already submitted my paper,	тож я вже подав статтю,
+so this is just a copy	а це лише копія
+ == He gave me a long lecture ==	 == Він прочитав мені довгу лекцію == 
+ == about dangers and side effects ==	 == про небезпеки й побічні дії == 
+ == of the medicine ==	 == ліків == 
+...I think that	...Думаю,
+You can put this to a good use.	ти зможеш знайти цьому добре застосування.
+You have probably given it a good thought	Мабуть, ти добре все обміркував,
+While collecting the items so	поки збирав предмети, тож
+You could understand it better than I do	зрозумієш це краще за мене
+If you visit me again	Якщо знову мене відвідаєш,
+I'll probably have another favor for you.	у мене, мабуть, буде ще одне прохання.
+...Thanks for being here to talk to me.	...Дякую, що ти тут і говориш зі мною.
+Cough.. Cough	Кахи.. Кахи
+....Well too bad.	....Що ж, шкода.
+Then come back later.	Тоді приходь пізніше.
+ == He looked a lot waner ==	 == Він виглядав набагато блідішим == 
+ == and a lot more tired ==	 == і набагато втомленішим, == 
+ == than usual. ==	 == ніж зазвичай. == 
+[Irahae]	[Ірахе]
+[Degas]	[Дега]
+After all these discussions,	Після всіх цих обговорень
+I won't teach anyone	я нікого не навчатиму
+the skills of homunculus.	навичок гомункула.
+The decision is final	Рішення остаточне,
+and that's it!	і крапка!
+Hmm. Who decides what	Гм. Хто вирішує, що
+is right and wrong? What is	правильно, а що ні? Що
+meant to be known and what	має бути відомо, а які
+secrets were never intended	таємниці ніколи не призначалися
+for mankind to understand?	для розуміння людства?
+Haven't I told you not to come back again?	Хіба я не казав тобі більше не приходити?
+Please leave now!	Будь ласка, йди зараз!
+No matter what you do.	Хоч що ти робитимеш.
+I won't teach you anything about homunculus	Я нічого не навчатиму тебе про гомункулів
+[Repairman]	[Ремонтник]
+[Skrajiad]	[Скраджіад]
+[Golin]	[Голін]
+You don't have everything I need.	У тебе немає всього, що мені потрібно.
+Hum... you don't seem to be a musician	Гм... ти не схожий на музиканта
+Come back when you've learned	Повертайся, коли навчишся
+It's been a long time~	Давно не бачилися~
+1 Steel, 5 Coals	1 Steel, 5 Coal
+1 Iron Hammer, 500 zeny, 1 Detrimindexta	1 Iron Hammer, 500 zeny, 1 Detrimindexta
+are needed.	потрібні.
+Don't forget~	Не забудь~
+I will say it again,	Скажу ще раз,
+Good luck, have fun~!!!	Щасти, веселися~!!!
+Go, go~!!!	Уперед, уперед~!!!
+I will probably be stuck here	Мабуть, я застрягну тут,
+until I get promoted	поки мене не переведуть
+elsewhere, hehe~	кудись, хе-хе~
+Then, bon voyage and.	Тож щасливої дороги й.
+bye bye~	бувай~
+I wonder if you are using your skill	Цікаво, чи правильно ти тепер
+properly now.	користуєшся своєю навичкою.
+Don't get too greedy as you live	Не будь надто жадібним, коли живеш
+and travel around, looking	і мандруєш, роздивляючись
+and learning new things.	й пізнаючи нове.
+-^ff0000 Not mattering whether it is^000000-	-^ff0000 Байдуже, чи це^000000-
+-^ff0000 Armour, Potion, Misc items, etc^000000-	-^ff0000 обладунки, зілля, різне тощо^000000-
+-^ff0000 Fill your inventory up^000000-	-^ff0000 Заповни інвентар так,^000000-
+-^ff0000 so that you cannot put^000000-	-^ff0000 щоб туди не вміщалося^000000-
+-^ff0000 anything 500 weight or more into^000000-	-^ff0000 нічого вагою 500 і більше,^000000-
+-^ff0000 your invenory and^000000-	-^ff0000 і повертайся^000000-
+-^ff0000 return to me.^000000-	-^ff0000 до мене.^000000-
