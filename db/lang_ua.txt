@@ -118857,3 +118857,303 @@ I'd hate to go back home empty-handed again.	Не хотілося б знову повертатися дод
 Maybe I should deal with the Buffalo Bandits myself.	Може, мені самому розібратися з Buffalo Bandits.
 When can we start working again?	Коли ми знову зможемо працювати?
 How long do we have to wait around?	Скільки нам ще чекати?
+Ah, guys, please calm down.	Ах, хлопці, будь ласка, заспокойтеся.
+You calm down. We're losing money every hour just by sitting around.	Сам заспокойся. Ми щогодини втрачаємо гроші, просто сидячи без діла.
+We can't do anything until we get our supplies.	Ми нічого не можемо, доки не отримаємо припаси.
+And when would that be?	І коли це буде?
+There's nothing we could do. The Buffalo Bandits stole our last shipment, and it won't be the last time they do it.	Нічого не вдієш. Buffalo Bandits викрали нашу останню поставку, і це не востаннє.
+I don't care. If I can't work tomorrow, then I'll walk out of here!	Мені байдуже. Якщо завтра не зможу працювати, піду звідси!
+Does the sheriff even care about this situation?	Шерифові взагалі є діло до цього?
+He'd better.	Хай би було.
+Maybe I should join the Vigilantes.	Може, мені вступити до Vigilantes.
+Forget it. I tried, and got flat out rejected.	Забудь. Я пробував — мені навідріз відмовили.
+Sigh... How long do we have to wait?	Ох... Скільки нам ще чекати?
+Did you know most buildings on the first level of Rock Ridge have a gigantic signboard in front of them?	Ви знали, що перед більшістю будинків першого рівня Rock Ridge стоїть величезна вивіска?
+It's an interesting phenomenon. I think the signboards are supposed to make the buildings look like they have two stories, at least on the front.	Цікаве явище. Гадаю, вивіски мають створювати враження, що будинки двоповерхові, хоча б спереду.
+Actually, they used to be two stories before the basement was created. The owners must miss having two stories.	Власне, вони й були двоповерхові, доки не з'явився підвал. Власники, мабуть, сумують за другим поверхом.
+Hey, why can't you give me a loan?	Гей, чому ви не можете дати мені позику?
+We're sorry, but we do not offer services to individual customers.	Вибачте, але ми не обслуговуємо приватних клієнтів.
+Are you kidding me? I used your services yesterday. Look, don't you remember me?	Ви що, знущаєтеся? Я вчора користувався вашими послугами. Подивіться, хіба не пам'ятаєте мене?
+Let me see your ID. As you know, a lot of people here look alike.	Покажіть посвідчення. Самі знаєте, тут багато хто схожий.
+I'm responsible for all transaction errors caused by misidentification. Please, you have to understand me.	Я відповідаю за всі помилки в операціях через неправильне впізнання. Будь ласка, зрозумійте мене.
+Thank you for your understanding. Have a good day.	Дякую за розуміння. Гарного дня.
+Are you looking for a good weapon? You know guns are the main weapons of this area, right?	Шукаєте добру зброю? Ви ж знаєте, що рушниці — головна зброя в цих краях?
+Ah, the shop is closed. Sanders, the owner, went out to the desert, swinging a gun, to hunt the Buffalo Bandits himself. Then he fell and hurt his back.	А, крамниця зачинена. Власник, Sanders, сам подався в пустелю з рушницею полювати на Buffalo Bandits. А тоді впав і пошкодив спину.
+Don't worry. You can still buy a gun. Sanders Jr. has rented a corner of the tool shop, so he could sell a few guns there.	Не хвилюйтеся. Рушницю однаково можна купити. Sanders-молодший орендував куток у крамниці інструментів, щоб продавати там кілька рушниць.
+He doesn't carry as wide a selection of products as his father, but he has an assortment of well-chosen models.	Вибір у нього не такий широкий, як у батька, але є добірка вдалих моделей.
+Akuha! Nahari! Where have they gone?	Akuha! Nahari! Куди вони поділися?
+Have you seen a couple of Cactus children, a boy and a girl?	Ви не бачили двох дітей-Cactus, хлопчика й дівчинку?
+I've brought them here to show them around the strangers' village, and I lost them in a crowd.	Я привела їх сюди показати село чужинців і загубила в натовпі.
+What should I do? Akuha! Nahari!	Що ж мені робити? Akuha! Nahari!
+If you see them, please tell them their grandma is looking for them.	Якщо побачите їх, будь ласка, скажіть, що їх шукає бабуся.
+Did you hear that? The basement is haunted!	Ти чула? У підвалі водяться привиди!
+Word is that some worker couldn't get out in time before the basement was buried.	Кажуть, якийсь робітник не встиг вибратися, коли підвал засипали.
+This place has so many people coming in and out of it, it's hard to keep track of every one of them.	Тут стільки людей приходить і йде, що за кожним не встежиш.
+Some workers went down to the basement for repair work and heard strange rustling noises.	Кілька робітників спустилися в підвал на ремонт і почули дивний шурхіт.
+When they found the source of noise? kyaaaahhh!	Коли знайшли джерело звуку... ки-я-а-а-а!
+Lucas! Do you want me to kill you? Stop doing that!	Lucas! Хочеш, щоб я тебе вбила? Припини!
+Aww, I'm too scared to talk about this anymore.	Ох, мені надто страшно про це далі говорити.
+The basement is haunted. You don't really believe that, do you?	У підвалі привиди. Ви ж у це насправді не вірите?
+I think there are treasures down there.	Гадаю, там унизу скарби.
+And whoever spread that stupid rumor, he did it to keep others from finding out about the treasures.	А хто б не пустив ту дурну чутку, зробив це, щоб інші не дізналися про скарби.
+Hm, I meant that as a joke, but maybe she really is scared.	Хм, я це жартома, але, може, вона справді боїться.
+What do you say, Carola? How'd you like to go down there with me?	Що скажеш, Carola? Не хочеш спуститися туди зі мною?
+Ah, adventurer. Let's keep this just between you and me, okay?	А, шукачу пригод. Нехай це лишиться між нами, гаразд?
+What am I looking at? Ah, those buffaloes. There's a large sum of money offered for their heads.	На що я дивлюся? А, на тих буйволів. За їхні голови пропонують чималі гроші.
+The Vigilantes and the Sheriff have had enough with them, now that they started robbing the train.	Vigilantes і шерифові вони вже остогидли, відколи почали грабувати потяги.
+But thanks to them, I've got a lucrative job.	Але завдяки їм у мене прибуткова робота.
+I'm sorry, guys. I should've never taken you here...	Вибачте, хлопці. Не треба було мені вас сюди везти...
+I didn't know there was no grass here.	Я не знав, що тут немає трави.
+Just hang in there. I'm growing some grass for you out there. If it grows well, you wouldn't have to be hungry anymore.	Потерпіть. Я вирощую для вас траву он там. Якщо добре виросте, більше не голодуватимете.
+The houses closer to the beach have always been prone to sinking, long before the first level was buried.	Будинки ближче до пляжу завжди осідали, задовго до того, як засипали перший рівень.
+This house sank little by little, until the ground couldn't hold its weight anymore.	Цей будинок потроху осідав, доки ґрунт уже не міг утримати його вагу.
+What happened to its residents, you ask? You're an adventurer, why do you care?	Що сталося з мешканцями, питаєте? Ви ж шукач пригод, вам яке діло?
+I'm sorry, I didn't mean to get angry with you.	Вибачте, я не хотів на вас сердитися.
+It's just that... things haven't been good.	Просто... справи йдуть кепсько.
+But at least I have work to do and food to eat, thanks to some people.	Але принаймні в мене є робота й їжа, завдяки деяким людям.
+Where do I get work and food? Head up to the eastern gate. You'll see the along the way.	Де взяти роботу й їжу? Ідіть до східних воріт. Дорогою побачите.
+You're too weak	Ти надто слабкий,
+to enter the basement.	щоб увійти в підвал.
+Are you going to go in?	Збираєшся зайти?
+You'd better get out of there	Краще вибирайся звідти,
+as soon as you're done.	щойно закінчиш.
+^0000ff[Carrying Limit Helper]^000000	^0000ff[Помічник із вантажопідйомності]^000000
+^0000ffDo you want to delete all the equipment this character is wearing?^000000	^0000ffВидалити все спорядження, вдягнене на цього персонажа?^000000
+^0000ffPPL Removal version.^000000	^0000ffВерсія для видалення PPL.^000000
+Delete all.	Видалити все.
+Deletion aborted.	Видалення скасовано.
+Some of the items cannot be deleted.	Деякі предмети не можна видалити.
+The command has been cancelled.	Команду скасовано.
+Reset completed.	Скидання завершено.
+Hello~! I am a Cute Pet Manager	Привіт~! Я менеджер Cute Pet,
+who is in charge of public relations	що відповідає за зв'язки з громадськістю
+for the New Upgraded Cute Pet system.	нової оновленої системи Cute Pet.
+If you have any concerns regarding	Якщо маєте питання щодо
+the Cute Pet system I am here to guide you.	системи Cute Pet, я тут, щоб підказати.
+Let me know which taming	Скажіть, який предмет приручення
+item you want,	вам потрібен,
+then I will tell you the monster	і я скажу, якого монстра
+that you can tame with the item.	можна ним приручити.
+Also I will explain what materials	А ще поясню, які матеріали
+you need to bring in order to	треба принести, щоб
+get the taming item.	отримати предмет приручення.
+If you already brought materials	Якщо ви вже принесли матеріали
+to exchange for the taming item,	для обміну на предмет приручення,
+I can exchange it for taming items immediately.	я можу одразу обміняти їх.
+However, there is a limit	Проте обмін предметів приручення
+for exchanging taming items.	обмежений.
+You can only get taming items	Предмети приручення можна отримати
+how many times you have exchanged.	стільки разів, скільки ви обмінювали.
+So, which taming item do you want?	Тож який предмет приручення вам потрібен?
+Please choose one from the list.	Будь ласка, виберіть зі списку.
+Ah, you have gathered all items	А, ви зібрали всі предмети
+with your friends. You can now	разом із друзями. Тепер ви можете
+Do you want to exchange with me?	Бажаєте обміняти зі мною?
+Don't Exchange	Не обмінювати
+You don't? You will come back again.	Ні? Ви ще повернетеся.
+Wise choice.	Мудрий вибір.
+I hope you and your pet get along.	Сподіваюся, ви з вихованцем поладнаєте.
+You can use it for taming	Ним можна приручати
+then you can exchange them	тоді можна обміняти їх
+How would you define victory?	Як би ви визначили перемогу?
+To fell the enemy...	Здолати ворога...
+However, the most important thing is...	Проте найважливіше...
+Never to fall yourself!	Ніколи не впасти самому!
+For that, you must better protect yourself.	Для цього треба краще себе захищати.
+You cannot protect 'others' while you hinder your 'own' protection.	Не можна захистити «інших», нехтуючи «власним» захистом.
+Combine armor.	Створити броню.
+Prudence is also an important virtue in battle.	Розважливість — теж важлива чеснота в бою.
+Wolf Armguard[1]	Wolf Armguard[1]
+Crescent Armguard[1]	Crescent Armguard[1]
+Ninja Scale Armor[1]	Ninja Scale Armor[1]
+Tenebris Latitantes[1]	Tenebris Latitantes[1]
+Wolf Armguard... One beastly piece of armor.	Wolf Armguard... Звіряча броня.
+Do you feel the nature of the wolf?	Відчуваєте природу вовка?
+Both wild and charming...	І дика, і чарівна...
+Crescent Armguard... A thing of beauty and strength... With none the lesser.	Crescent Armguard... Річ краси й сили... Без поступок жодній.
+Such beauty...	Яка краса...
+As if the whole body is overflowing with magic.	Ніби все тіло переповнює магія.
+Ninja Scale Armor... It's said that a legendary Ninja once wore it.	Ninja Scale Armor... Кажуть, її колись носив легендарний ніндзя.
+This is truly a legendary armor...	Це справді легендарна броня...
+Even if I don't believe in legends...	Навіть якщо я не вірю в легенди...
+Shadow King's Armor... It was made to protect others.	Броня Короля Тіней... Її створили, щоб захищати інших.
+Does the armor not appear as if there are two?	Хіба не здається, що броні дві?
+You don't have enough ingredients.	У вас недостатньо інгредієнтів.
+Look again...	Перевірте ще раз...
+To make a ^ff0000Wolf Armguard, you need 1 Fox Armguard and 10 Blood of Wolf^000000.	Щоб зробити ^ff0000Wolf Armguard, потрібні 1 Fox Armguard і 10 Blood of Wolf^000000.
+Can you feel it? The throbbing of the wolf blood...	Відчуваєте? Пульсацію вовчої крові...
+To make a ^ff0000Crescent Armguard, you need 1 Fox Armguard and 100 Crystal Fragments^000000.	Щоб зробити ^ff0000Crescent Armguard, потрібні 1 Fox Armguard і 100 Crystal Fragment^000000.
+A crescent as beautiful and clear as a crystal will be engraved on it.	На ній буде вигравіюваний півмісяць, гарний і чистий, як кристал.
+To make a ^ff0000Ninja Scale Armor, you need 30 Fire Dragon Scales, 30 Ice Scales, and 30 Darkred Scale Pieces^000000.	Щоб зробити ^ff0000Ninja Scale Armor, потрібні 30 Fire Dragon Scale, 30 Ice Scale і 30 Darkred Scale Piece^000000.
+You can feel its legendary powers.	Відчувається її легендарна сила.
+To make a ^ff0000Shadow King's Armor, you'll need a Special Ninja Suit with a slot and 10 Dark Pieces^000000.	Щоб зробити ^ff0000Shadow King's Armor, потрібні Special Ninja Suit зі слотом і 10 Dark Piece^000000.
+With the darkness it erases existence itself...	Темрявою вона стирає саме існування...
+Chance to have 5 sec. of ATK+100, FLEE -50 upon melee attack.	Шанс отримати на 5 сек. ATK+100, FLEE -50 під час атаки ближнього бою.
+Shield Type, Defense 45, Slot 1	Тип: щит, захист 45, слотів 1
+Decreases post skill delay for 2% for every enhancement.	Зменшує затримку після вміння на 2% за кожне посилення.
+Shield Type, Defense 70, Slot 1	Тип: щит, захист 70, слотів 1
+MHP+15%, MSP-30%	MHP+15%, MSP-30%
+Armor Type, Defense 90, Slot 1	Тип: броня, захист 90, слотів 1
+Chance to activate Lvl. 1 Illusion - Shadow when attacked by melee attacks.	Шанс активувати Illusion - Shadow рів. 1 при отриманні атак ближнього бою.
+Armor Type, Defense 60, Slot 1	Тип: броня, захист 60, слотів 1
+No use crying over it later.	Потім плакати марно.
+To attack is the best means of defense.	Напад — найкращий захист.
+A powerful weapon ill make you truly complete.	Потужна зброя зробить вас по-справжньому завершеним.
+Of course, it would be better to have something special at hand.	Звісно, краще мати під рукою щось особливе.
+Combine weapon.	Створити зброю.
+Being too careful could sometimes be lethal.	Надмірна обережність часом буває смертельною.
+Raksasa Dagger[1]	Raksasa Dagger[1]
+Mikatsuki[1]	Mikatsuki[1]
+Huuma Swirling Petal[2]	Huuma Swirling Petal[2]
+Raksasa Dagger can only be used after plenty of training.	Raksasa Dagger можна використовувати лише після довгих тренувань.
+What a beautiful luster...	Який гарний полиск...
+Hmm... You do not have enough to make a Raksasa Dagger.	Хм... У вас недостатньо для Raksasa Dagger.
+Mikatsuki... A beautiful curve like the crescent moon...	Mikatsuki... Гарний вигин, як у півмісяця...
+There aren't many who can make them.	Мало хто вміє їх робити.
+Truly beautiful...	Справді гарний...
+I am so fortunate to be able to see such a magnificent dagger.	Мені так пощастило побачити такий чудовий кинджал.
+Hmm... You do not have enough to make a Mikatsuki.	Хм... У вас недостатньо для Mikatsuki.
+Huuma Swirling Petal... Have you ever seen petals swirl?	Huuma Swirling Petal... Ви колись бачили, як кружляють пелюстки?
+Flying... petals!!	Летять... пелюстки!!
+Hmm... You do not have enough to make a Huuma Swirling Petal.	Хм... У вас недостатньо для Huuma Swirling Petal.
+Why don't you check again?	Чому б вам не перевірити ще раз?
+Some just can't give up what they hold.	Дехто просто не може відмовитися від того, що має.
+For a ^ff0000Raksasa Dagger, you need 1 Murasame with 2 sockets and 1 Garnet^000000.	Для ^ff0000Raksasa Dagger потрібні 1 Murasame з 2 гніздами й 1 Garnet^000000.
+The garnet gives the Raksasa Dagger its unique color.	Гранат дає Raksasa Dagger її неповторний колір.
+For a ^ff0000Mikatsuki, you need a Hakujin with a Slot and an Opal^000000.	Для ^ff0000Mikatsuki потрібні Hakujin зі слотом і Opal^000000.
+The opal is what gives off the translucent glow.	Саме опал дає напівпрозоре сяйво.
+For a ^ff0000Huuma Swirling Petal, you need one Huuma Calm Mind Shuriken and 100 Broken Shurikens^000000.	Для ^ff0000Huuma Swirling Petal потрібні один Huuma Calm Mind Shuriken і 100 Broken Shuriken^000000.
+It may seem like too many shurikens are needed... But it is essential for the beautiful fluttering effect.	Може здатися, що сюрикенів потрібно забагато... Але це необхідно для гарного ефекту пурхання.
+INT+3 MATK+100.	INT+3 MATK+100.
+Dagger Type, ATK 120, Slot 1	Тип: кинджал, ATK 120, слотів 1
+MATK + 120, Flucuated Casting and SP use decreased by 5% upon skill use.	MATK + 120, змінний час чарування й витрата SP зменшуються на 5% під час використання вміння.
+Dagger Type, ATK 50, Weapon Lvl. 4 Slot 1	Тип: кинджал, ATK 50, рівень зброї 4, слотів 1
+MATK + 50, Huuma Swirling Petal skill damage increased by 20%.	MATK + 50, шкода вміння Huuma Swirling Petal збільшується на 20%.
+Shuriken Type, ATK 150	Тип: сюрикен, ATK 150
+Weapon Lvl. 3, Slot 2	Рівень зброї 3, слотів 2
+Once done, it cannot be undone.	Що зроблено, того не повернеш.
+You are carrying so much. Drop off some of your luggage and come back to me.	Ви несете забагато. Залиште частину багажу й повертайтеся до мене.
+So how's that Pilebuncker working out for you?	Ну як вам той Pilebuncker?
+I'm a retired Mechanic and I don't think I have any business with you.	Я Механік у відставці, і, гадаю, у мене з вами немає справ.
+So? What does it feel like to be on a Madogear?	Ну? Як воно — бути на Madogear?
+It's something that's not allowed for those who failed to seek out their own path.	Це не дозволено тим, хто не зумів знайти власний шлях.
+Me? I retired a long time ago. Because I got into an accident... got badly hurt and won't be able to ride again. I am upset about it.	Я? Я давно у відставці. Потрапив в аварію... тяжко поранився й більше не зможу їздити. Мені прикро.
+So I've decided to stay here forging gears for Madogear.	Тож я вирішив лишитися тут і кувати деталі для Madogear.
+Huh? I'm not saying I have any complaints about this work.	Га? Я не кажу, що маю якісь претензії до цієї роботи.
+Forced to do something you don't like, there is nothing more miserable than that.	Нема нічого жалюгіднішого, ніж робити те, що не подобається, під примусом.
+There are people who are happy just being props, you know, like being the wall for someone to lean on.	Є люди, яким досить бути опорою, ну, як стіна, на яку хтось може спертися.
+That makes me feel good and I am about to make a new gear. I want you to help me. What do you say?	Від цього мені добре, і я якраз збираюся зробити нову деталь. Хочу, щоб ви мені допомогли. Що скажете?
+I am not that interested.	Мені не дуже цікаво.
+What are you going to make?	Що ви збираєтеся зробити?
+Where do you get the materials?	Де взяти матеріали?
+I brought the materials.	Я приніс матеріали.
+Nothing I can do	Тоді нічого
+about it then.	не вдієш.
+Um, a huge metal stick that could smash an opponent in one hit!	Е-е, величезний металевий стрижень, що може розтрощити супротивника одним ударом!
+It doesn't look fancy, but I've designed a spring-loaded device to attack with great strength.	Виглядає не шикарно, але я сконструював пружинний механізм, щоб бити з величезною силою.
+It's concealed, so when you find a chance, one shot could put an opponent in critical condition!	Він прихований, тож, коли випаде нагода, один удар може довести супротивника до критичного стану!
+I can't wait to see it in action!	Не можу дочекатися побачити його в дії!
+If you were to imagine how good this kind of weapon could be, I will make it come true.	Якщо уявите, якою доброю може бути така зброя, я втілю це в життя.
+Bring me 200 Steel, 30 Flexible Tubes, and 1 Brocca. I could make what I just described with those materials.	Принесіть мені 200 Steel, 30 Flexible Tube і 1 Brocca. З цих матеріалів я зможу зробити те, що описав.
+You should be able get steel from many monsters like Kobolds.	Steel можна дістати з багатьох монстрів, як-от Kobold.
+Flexible Tubes are more rare, dropped by Metalings around Einbroch and Lighthalzen.	Flexible Tube рідші, їх випускають Metaling біля Einbroch і Lighthalzen.
+Lastly, finding a Brocca is very hard, but you should be able to do something about it. Haha, go get it!	І нарешті, знайти Brocca дуже важко, але ви, мабуть, щось придумаєте. Ха-ха, ідіть!
+You haven't brought all of the materials that I asked for.	Ви принесли не всі матеріали, які я просив.
+I have a habit of giving up what I've been making and trying to make new things when the inspiration comes up.	У мене звичка кидати те, що роблю, і братися за нове, коли приходить натхнення.
+You'd better hurry!	Краще покваптеся!
+Oh, I've been waiting. You didn't come on time, so I was wondering if you forgot about it. Please wait there a little bit.	О, я чекав. Ви не прийшли вчасно, тож я вже думав, чи не забули ви. Будь ласка, зачекайте трохи.
+It's done. What do you think? Not bad, eh? Although I made it myself, I have to say it's pretty decently done.	Готово. Що скажете? Непогано, еге ж? Хоч я зробив сам, мушу сказати, вийшло досить пристойно.
+Combination of weight, volume and look at its color and gloss. It catches my heart!	Поєднання ваги, об'єму, а погляньте на колір і блиск. Аж серце завмирає!
+Uh, with little improvement, it could be mass produced and delivered. I'm sure I can make more of these so I will give this one to you.	Е-е, трохи доробити — і можна буде випускати серійно й постачати. Я певен, що зможу зробити ще, тож цей віддам вам.
+Oh, and it turns out that I didn't need all that Steel after all. So here, take most of it back.	О, і виявилося, що стільки Steel мені не знадобилося. Тож ось, заберіть більшу частину.
+[Frolo]	[Frolo]
+[Leiber]	[Leiber]
+[Dundar]	[Dundar]
+[Thefton]	[Thefton]
+Hey! I'm a new usher of Novice Castles.	Гей! Я новий розпорядник Novice Castles.
+Warp me to Novice Castles	Перенести мене до Novice Castles
+I'm sorry, you can't enter the sacred Novice Castles place.	Вибачте, вам не можна входити до священних Novice Castles.
+Warp me to Prontera!	Перенести мене до Prontera!
+[Arl Fredo]	[Arl Fredo]
+[ Gnaucher ]	[ Gnaucher ]
+[ Esmark ]	[ Esmark ]
+[ Jyang ]	[ Jyang ]
+[ Kelbany ]	[ Kelbany ]
+[ Beeor ]	[ Beeor ]
+ ' Only brave warriors may lead the guild base.. '	 ' Лише хоробрі воїни можуть очолити гільдійську базу.. '
+(There is little switch over here....... Would you like to pull the switch?)	(Тут є маленький перемикач....... Смикнути його?)
+ ' ..... it seems that you are not brave enough...... ' 	 ' ..... схоже, ти недостатньо хоробрий...... '
+2. In order to take this guild base, you must defeat all the guardians that are protecting the guild base and eliminate the Emperium.	2. Щоб захопити цю гільдійську базу, треба здолати всіх вартових, що її захищають, і знищити Emperium.
+1. Honoring the ordinance of the	1. Шануючи указ
+Divine Rune Midgard Kingdom of 	Божественного королівства Rune Midgard,
+base is in the private possession	база перебуває у приватному володінні
+2. The guild master of the	2. Майстер гільдії
+If anyone objects to that, raise your sword to honor yourself.	Якщо хтось заперечує, підніміть меч, щоб захистити свою честь.
+Brave one... would you return to your honorable be?	Хоробрий... чи повернешся ти до свого почесного місця?
+[Kafra Service]	[Служба Kafra]
+I am waiting for my master.  Brave adventurer, follow your destiny!	Я чекаю на свого господаря. Хоробрий шукачу пригод, іди за своєю долею!
+Where are the guardians? Destroy these intruders!	Де вартові? Знищте цих загарбників!
+Kafra Service Employment / Dismissal	Найм / звільнення служби Kafra
+Enter Treasure Room	Увійти до скарбниці
+Guild Base Investment Information.	Відомості про інвестиції в гільдійську базу.
+That is about it.	Ось і все.
+^ff0000This Castle's commerce investment is already maxed at 100 points. You don't have to invest any further.^000000	^ff0000Торговельні інвестиції цього замку вже на максимумі — 100 очок. Інвестувати більше не потрібно.^000000
+If you improve your Commerce Investment, the guild's productive power increases to produce more goods.	Якщо збільшити торговельні інвестиції, виробнича потужність гільдії зросте й товарів вироблятиметься більше.
+So an investment will be required if you're considering future growth.	Тож якщо думаєте про майбутнє зростання, інвестиції знадобляться.
+Invest Commerce.	Інвестувати в торгівлю.
+Master, you do not have enough money to invest.  Investment has been cancelled.	Господарю, у вас недостатньо грошей для інвестиції. Інвестицію скасовано.
+^ff0000This Castle's Defence Investment is already maxed at 100 points. You don't have to invest any further.^000000	^ff0000Оборонні інвестиції цього замку вже на максимумі — 100 очок. Інвестувати більше не потрібно.^000000
+If you improve investment of defence, the durability of our Guardians and the Emperium will increase.	Якщо збільшити оборонні інвестиції, міцність наших вартових і Emperium зросте.
+So if you consider our future battles, an investment will be required.	Тож з огляду на майбутні битви інвестиції знадобляться.
+Invest Defence.	Інвестувати в оборону.
+Master, you do not have enough money to invest in Defence.  Defence investment has been cancelled.	Господарю, у вас недостатньо грошей для інвестиції в оборону. Оборонну інвестицію скасовано.
+I'm sorry Master but you cannot install any guardians right now.  Your guild must learn the Guild skill ^5533FFGuardian Research^000000 first.	Вибачте, господарю, але зараз ви не можете встановити вартових. Спершу ваша гільдія має вивчити гільдійське вміння ^5533FFGuardian Research^000000.
+Guardian Installation has been cancelled.	Встановлення вартового скасовано.
+Would you like to install a guardian? Guardians will protect the guild base from enemies.	Бажаєте встановити вартового? Вартові захищатимуть гільдійську базу від ворогів.
+Please choose a guardian.	Будь ласка, виберіть вартового.
+Would you really like to install a guardian? You need ^5533FF10,000 zeny^000000 to install one....	Справді бажаєте встановити вартового? Для цього потрібно ^5533FF10,000 zeny^000000....
+Install	Встановити
+I'm sorry Master, but you do not have enough zeny for a Guardian.	Вибачте, господарю, але у вас недостатньо zeny на вартового.
+Excuse me Master, but that guardian has already been installed.....	Перепрошую, господарю, але цього вартового вже встановлено.....
+Master.... don't you know that we can't install guardians during the War Of Emperium?!!	Господарю.... хіба ви не знаєте, що під час War Of Emperium не можна встановлювати вартових?!!
+Master, you don't have a contract with the Kafra Service Company.	Господарю, у вас немає контракту з компанією Kafra Service.
+In order to hire a Kafra, you must first learn the Guild skill ^5533FFContract With Kafra^000000.	Щоб найняти Kafra, спершу треба вивчити гільдійське вміння ^5533FFContract With Kafra^000000.
+Would you like to employ the services of a Kafra? You will need ^5533FF10,000 Zeny^000000 to do so... 	Бажаєте скористатися послугами Kafra? Для цього потрібно ^5533FF10,000 Zeny^000000...
+Employ Kafra.	Найняти Kafra.
+Master, you do not have enough money to employ a Kafra. Employment has been cancelled.	Господарю, у вас недостатньо грошей, щоб найняти Kafra. Найм скасовано.
+You have created a contract with the Kafra Service Company.	Ви уклали контракт із компанією Kafra Service.
+How do you do? I'm here to provide you with helpful service! I'll do the best I can to serve you.	Вітаю! Я тут, щоб надавати вам корисні послуги! Я робитиму все можливе, щоб служити вам.
+I think the Kafra Service will benefit our guild members.	Гадаю, служба Kafra буде корисна членам нашої гільдії.
+As you wish Master.  But I suggest we get a Kafra as soon as possible!	Як забажаєте, господарю. Але раджу якнайшвидше взяти Kafra!
+Would you like to dismiss the current Kafra?	Бажаєте звільнити нинішню Kafra?
+Dismissal	Звільнити
+Have I done anything wrong? If I did, will you please forgive me?	Я щось зробила не так? Якщо так, ви мені пробачите?
+It's unfortunate that I won't be able to serve your guild anymore....	Шкода, що я більше не зможу служити вашій гільдії....
+The Kafra has been dismissed.  But... we should really get a Kafra as soon as possible!	Kafra звільнено. Але... нам справді варто якнайшвидше взяти Kafra!
+Thank you master, I'll do my best! ^^.	Дякую, господарю, я старатимуся! ^^.
+Master, I think you should keep the current Kafra Service because she is already trying her best to serve us	Господарю, гадаю, варто залишити нинішню службу Kafra, бо вона вже з усіх сил старається нам служити
+Would you to go to our Treasure Room? Only you, the Guild Master, are allowed to enter this room.	Бажаєте пройти до нашої скарбниці? Входити туди дозволено лише вам, майстру гільдії.
+Enter Treasure room.	Увійти до скарбниці.
+Please follow me through the secret passage way.	Будь ласка, ідіть за мною таємним ходом.
+You must pull down on the secret switch in order to get out.	Щоб вийти, треба смикнути таємний перемикач.
+The goods are produced everyday.	Товари виробляються щодня.
+You should get them whenever you can because they might dissapear if you take them at the wrong time.	Забирайте їх, щойно зможете, бо вони можуть зникнути, якщо прийти не вчасно.
+As you wish, master.	Як забажаєте, господарю.
+There is little switch over here	Тут є маленький перемикач
+Would you like to pull the switch down?	Смикнути перемикач?
+[ Grunday ]	[ Grunday ]
+[ Cherrios ]	[ Cherrios ]
+[ Garriet ]	[ Garriet ]
+[ DJ ]	[ DJ ]
+[ Najarf ]	[ Najarf ]
+[ Abrai ]	[ Abrai ]
+[ Rhay ]	[ Rhay ]
+[ Stick ]	[ Stick ]
+[ Bandred ]	[ Bandred ]
+[ Reiner ]	[ Reiner ]
+of my humble kitchen,	моєї скромної кухні,
+Mademoiselle. But even	мадемуазель. Але навіть
+the splendor of the Prontera	пишнота замку
+Castle pales to the radiance	Prontera блякне перед сяйвом
+of your captivating beauty.	вашої чарівної вроди.
+Tell me, who is the	Скажіть, хто
