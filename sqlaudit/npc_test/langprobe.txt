@@ -1,0 +1,5 @@
+// langclient_e2e.py: a plain NPC whose line the throwaway dictionaries translate (the Sorceress is never translated)
+new_zone01.gat,61,113,4	script	LangProbe	719,{
+	mes "Hello!";
+	close;
+}

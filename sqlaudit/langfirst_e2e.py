@@ -2,12 +2,13 @@
 """langfirst_e2e.py <run dir>: a new character's first login asks for the NPC dialog language (S. 2026-12-02).
 BornRok sends its UI language in map-login byte 8 (capability bit 1 in the BRK byte); the server opens the
 Sorceress language choice on the first login of a level-1 Novice and marks the client's language in the menu.
- 1 BornRok in Ukrainian (index 2): the trilingual question, menu "Українська (мова клієнта)", choice 2 -> #gl_lang 1
+ The Sorceress talks English only (S. 2026-12-03: nolang, language names in English, no dictionary on her lines).
+ 1 BornRok in Ukrainian (index 2): the question in English, menu "Ukrainian (client language)", choice 2 -> #gl_lang 1
  2 the next login of the same character: no dialog
  3 BornRok in German (index 7): the intro names German (English until it is translated), no mark; Close keeps EN
  4 the original client (no BRK): the same question without marks; choice 3 -> #gl_ru 1
  5 a level 2 character is not asked
- 6 the Sorceress NPC itself (no argument) still offers the plain menu
+ 6 the Sorceress NPC itself (no argument) offers the plain menu, in English for a Russian player too
  7 uOK210 ("UOK" mark, Russian index 3): Russian marked, the map-server logs the client as uOK210 r1"""
 import os, struct, subprocess, sys, time
 SCR = "/tmp/claude-0/-root-uaroClient/f1b47459-6a36-42ec-9fb0-528e8a9c2531/scratchpad"
@@ -86,32 +87,37 @@ try:
         "VALUES (%d,0,'%s',0,1,1,40,40,10,10,'new_zone01',53,111,'new_zone01',53,111)" % (aid, N))
     srv("start"); time.sleep(10)
     t, m = login(2, pad8=2, pad13=BRK(3))
-    check("1 BornRok uk: the question in three languages, Ukrainian marked, choice 2 -> #gl_lang 1",
-          "Оберіть мову діалогів NPC." in t and "Выберите язык диалогов NPC." in t
-          and m[:1] == ["English:Українська (мова клієнта):Русский:Close"] and reg("#gl_lang") == "1"
+    check("1 BornRok uk: the question in English, Ukrainian marked, choice 2 -> #gl_lang 1",
+          "Choose the language of NPC dialogs." in t and all(x.isascii() for x in t)
+          and m[:1] == ["English:Ukrainian (client language):Russian:Close"] and reg("#gl_lang") == "1"
           and charreg("lang_asked") == "1", (t, m, reg("#gl_lang"), charreg("lang_asked")))
     t, m = login(4, pad8=2, pad13=BRK(3))
     check("2 the next login: no dialog", not m and not any("NPC" in x for x in t), (t, m))
     srv("stop"); reset_asked(); srv("start"); time.sleep(10)
     t, m = login(4, pad8=7, pad13=BRK(3))
     check("3 BornRok de: German named, no mark, Close keeps English",
-          any("German" in x for x in t) and m[:1] == ["English:Українська:Русский:Close"]
+          any("German" in x for x in t) and m[:1] == ["English:Ukrainian:Russian:Close"]
           and reg("#gl_lang") == "0" and reg("#gl_ru") == "0" and charreg("lang_asked") == "1", (t, m))
     srv("stop"); reset_asked(); srv("start"); time.sleep(10)
     t, m = login(3)
     check("4 the original client: no marks, choice 3 -> #gl_ru 1",
-          m[:1] == ["English:Українська:Русский:Close"] and not any("client" in x for x in t) and reg("#gl_ru") == "1", (t, m))
+          m[:1] == ["English:Ukrainian:Russian:Close"] and not any("client" in x for x in t) and reg("#gl_ru") == "1"
+          and t[-2:] == ["The language is Russian now.", "Goodbye!"], (t, m))
     srv("stop"); reset_asked(); sql("UPDATE `char` SET base_level=2 WHERE name='%s'" % N); srv("start"); time.sleep(10)
     t, m = login(4, pad8=2, pad13=BRK(3))
     check("5 a level 2 character is not asked", not m, (t, m))
+    srv("stop"); aid = sql("SELECT account_id FROM login WHERE userid='%s'" % U)
+    sql("REPLACE INTO global_reg_value (char_id,str,value,type,account_id) VALUES (0,'#lang','3',2,%s),(0,'#gl_ru','1',2,%s)" % (aid, aid))
+    srv("start"); time.sleep(10)
     t, m = talk_sorceress(4)
-    check("6 the Sorceress NPC: the plain menu, no first-login question",
-          m[:1] == ["English:Українська:Русский:Close"] and not any("NPC dialogs" in x for x in t), (t, m))
+    check("6 the Sorceress NPC, a Russian player: the plain menu in English, no first-login question",
+          m[:1] == ["English:Ukrainian:Russian:Close"] and t[:3] == ["[Sorceress]", "Hello!", "Choose the language the world will speak to you in."]
+          and not any("NPC dialogs" in x for x in t), (t, m))
     srv("stop"); reset_asked(); sql("UPDATE `char` SET base_level=1 WHERE name='%s'" % N); srv("start"); time.sleep(10)
     t, m = login(4, pad8=3, pad13=b"UOK\x02", pad2=1)
     out = open(os.path.join(run, "map.out"), "rb").read().decode("latin-1")
     check("7 uOK210 ru: Russian marked, logged as uOK210 r1",
-          m[:1] == ["English:Українська:Русский (язык клиента):Close"] and "Client: 'uOK210 r1'" in out, (t, m))
+          m[:1] == ["English:Ukrainian:Russian (client language):Close"] and "Client: 'uOK210 r1'" in out, (t, m))
 finally:
     srv("stop"); clean()
 print("ALL PASSED" if ok else "FAILED")

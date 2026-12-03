@@ -4,8 +4,11 @@ Cyrillic languages, Belarusian and others; the other languages only BornRok"). T
 every language of the fixed list; a cp1251 language (uk ru be bg mk sr) is for every client, the others (UTF-8) only
 for a BornRok that announces UTF-8 NPC text (BRK capability bit 2). The test writes two throwaway dictionaries:
 lang_be.txt (cp1251) and lang_de.txt (UTF-8), and removes them at the end.
+ The Sorceress herself talks English only (S. 2026-12-03, nolang); a plain test NPC (npc_test/langprobe.txt) shows the
+ translation.
  1 the original client: the Sorceress offers English, Ukrainian, Russian and Belarusian, not German
- 2 choosing Belarusian: #lang 32, the legacy #gl_lang / #gl_ru 0, and the next dialog is in Belarusian
+ 2 choosing Belarusian: #lang 32, the legacy #gl_lang / #gl_ru 0, and the next dialog is in Belarusian; the Sorceress
+   still says "Hello!"
  3 BornRok with UTF-8 (BRK bit 2): German is offered too; choosing it sets #lang 7 and the dialog is in German (UTF-8)
  4 the same account on the original client: German cannot be shown there, so the dialog stays English
  5 choosing Ukrainian: #lang 2 and the legacy #gl_lang 1 (the scripts' own Ukrainian branches)"""
@@ -33,8 +36,8 @@ def clean():
     sql("DELETE c FROM `char` c JOIN login l USING(account_id) WHERE l.userid='%s'" % U); sql("DELETE FROM login WHERE userid='%s'" % U)
 def reg(name):
     return sql("SELECT r.value FROM global_reg_value r JOIN login l ON r.account_id=l.account_id WHERE l.userid='%s' AND r.str='%s'" % (U, name)) or "0"
-def talk(choice, **kw):
-    """Login, click Sorceress#start, answer the menu with `choice`; returns (raw texts, menus)."""
+def talk(choice, npc=b"Sorceress", **kw):
+    """Login, click the NPC (Sorceress#start), answer the menu with `choice`; returns (raw texts, menus)."""
     s = rostub.Session(U, PW, log=lambda *a: None); s.login(); s.char_enter(); s.select_char(0)
     assert s.map_enter(**kw)[0] == "ok"
     st = Stream(s.map_sock, L)
@@ -42,7 +45,7 @@ def talk(choice, **kw):
     for i in ids: s.map_sock.sendall(struct.pack("<H5sI", 0x8c, bytes(5), i))
     nid = 0
     for pid, p in st.packets(2):
-        if pid == 0x95 and p[6:30].split(b"\0")[0].startswith(b"Sorceress"): nid = struct.unpack_from("<I", p, 2)[0]
+        if pid == 0x95 and p[6:30].split(b"\0")[0].startswith(npc): nid = struct.unpack_from("<I", p, 2)[0]
     s.map_sock.sendall(struct.pack("<HIB", 0x90, nid, 1))
     texts, menus = [], []
     try:
@@ -62,6 +65,10 @@ BRK_UTF8 = dict(pad8=7, pad13=b"BRK\x07")  # German UI, capabilities: renewal sp
 try:
     srv("stop"); clean()
     for p, b in DICTS.items(): open(p, "wb").write(b)
+    subprocess.run(["cp", os.path.join(SP, "npc_test", "langprobe.txt"), os.path.join(run, "e2e_npc", "langprobe.txt")])
+    MC = os.path.join(run, "conf", "import", "map_conf.txt")
+    if "langprobe.txt" not in open(MC).read():
+        open(MC, "a").write("npc: e2e_npc/langprobe.txt\n")
     sql("INSERT INTO login (userid, user_pass, sex, email) VALUES ('%s', '%s', 'M', 'a@a.com')" % (U, PW))
     aid = int(sql("SELECT account_id FROM login WHERE userid='%s'" % U))
     sql("INSERT INTO `char` (account_id,char_num,name,class,base_level,job_level,hp,max_hp,sp,max_sp,last_map,last_x,last_y,save_map,save_x,save_y) "
@@ -69,18 +76,20 @@ try:
     srv("start"); time.sleep(15)
     t, m = talk(4)
     check("1 original client: English/Ukrainian/Russian/Belarusian, no German",
-          m[:1] == ["English:Українська:Русский:Беларуская:Close"], (t, m))
+          m[:1] == ["English:Ukrainian:Russian:Belarusian:Close"], (t, m))
     check("2 Belarusian chosen: #lang 32, legacy regs 0", reg("#lang") == "32" and reg("#gl_lang") == "0" and reg("#gl_ru") == "0",
           (reg("#lang"), reg("#gl_lang"), reg("#gl_ru")))
-    t, m = talk(5)  # Close
+    t, m = talk(1, npc=b"LangProbe")
     check("2 the next dialog is in Belarusian", "Прывітанне!".encode("cp1251") in t, t)
+    t, m = talk(5)  # Close
+    check("2 the Sorceress still talks English", b"Hello!" in t and "Прывітанне!".encode("cp1251") not in t, t)
     t, m = talk(4, **BRK_UTF8)  # the menu is in list order: German (7) before Belarusian (32)
-    check("3 BornRok with UTF-8: German offered", m[:1] == ["English:Українська:Русский:German (client language):Беларуская:Close"], m)
+    check("3 BornRok with UTF-8: German offered", m[:1] == ["English:Ukrainian:Russian:German (client language):Belarusian:Close"], m)
     check("3 German chosen: #lang 7", reg("#lang") == "7", reg("#lang"))
-    t, m = talk(6, **BRK_UTF8)  # Close
+    t, m = talk(1, npc=b"LangProbe", **BRK_UTF8)
     check("3 the dialog is in German, UTF-8", "Hallo, Grüße!".encode("utf-8") in t, t)
-    t, m = talk(5)
-    check("4 the original client: German can't be shown, the dialog stays English", b"Hello!" in t and m[:1] == ["English:Українська:Русский:Беларуская:Close"], (t, m))
+    t, m = talk(1, npc=b"LangProbe")
+    check("4 the original client: German can't be shown, the dialog stays English", b"Hello!" in t, (t, m))
     t, m = talk(2)
     check("5 Ukrainian chosen: #lang 2, #gl_lang 1", reg("#lang") == "2" and reg("#gl_lang") == "1" and reg("#gl_ru") == "0",
           (reg("#lang"), reg("#gl_lang"), reg("#gl_ru")))
