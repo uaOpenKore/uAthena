@@ -97257,3 +97257,303 @@ the key to unlock these	ключ, щоб відімкнути ці
 awful shackles. Don't worry...	жахливі кайдани. Не хвилюйся...
 If I'm not here the	Якщо мене не буде тут
 next time you come,	наступного разу, як прийдеш,
+then just run away.	то просто тікай.
+Don't even tell my brother.	Навіть не кажи моєму братові.
+Get far away before they	Тікай якнайдалі, поки вони
+can catch you. I-I'm serious...	тебе не спіймали. Я-я серйозно...
+Even if I don't see you	Навіть якщо я більше тебе
+again... I just... I just	не побачу... Я просто... Я просто
+want to thank you for doing	хочу подякувати тобі за те, що ти
+your best to help me.	зробив усе, щоб мені допомогти.
+alright. I just have	усе гаразд. Мені просто
+to hurry a little bit.	треба трохи поквапитися.
+Alright, it's time to go.	Гаразд, час іти.
+^3355FFYou extract the soap	^3355FFТи виймаєш мило
+from the lock, and	із замка й
+carefully wrap it.	обережно його загортаєш.
+Now you need to take	Тепер треба віднести
+the mold back to town	зліпок назад до міста
+^3355FFYou have to hurry back	^3355FFТобі треба поспішити назад
+to town and bring the	до міста й віднести
+key mold to Mr. Lockenlock	зліпок ключа панові Локенлоку,
+to unlock Curdie's shackles.^000000	щоб відімкнути кайдани Курді.^000000
+Y-you...	Т-ти...
+Hang on, Curdie!	Тримайся, Курді!
+I hope this key works...	Сподіваюся, цей ключ підійде...
+^3355FFYou unlock the	^3355FFТи відмикаєш
+shackles with	кайдани ключем
+Mr. Lockenlock's key.^000000	пана Локенлока.^000000
+^333333*Crack*^000000	^333333*Клац*^000000
+M-my... My...!	М-мої... Мої...!
+^3355FFCurdie's legs are	^3355FFНоги Курді
+swollen from the	опухли від
+weight and pressure	ваги й тиску
+of wearing the shackles	кайданів, які вона носила
+for such a long time.^000000	так довго.^000000
+I can't move my legs!	Я не можу поворухнути ногами!
+Well, there's no other	Що ж, іншого
+choice. Curdie, I'm	виходу немає. Курді, я
+going to send you back to	відправлю тебе назад до
+town with a Butterfly Wing.	міста за допомогою Butterfly Wing.
+Try not to move, alright?	Намагайся не рухатися, гаразд?
+Oh! Thank you...	О! Дякую...
+I... I can go home...	Я... Я можу піти додому...
+Thank you s-so much...	Д-дякую тобі...
+^3355FFYou use the power	^3355FFТи використовуєш силу
+of a Butterfly Wing to	Butterfly Wing, щоб
+send Curdie back to	відправити Курді назад до
+town. Hopefully, she'll	міста. Сподіваюся, вона
+arrive safely and see	благополучно прибуде й знову побачить
+her brother Karyn again.^000000	свого брата Каріна.^000000
+What did she see behind	Що ж вона побачила за
+the steel door in this old	сталевими дверима в цьому старому
+volcano? It must have been	вулкані? Мабуть, щось
+dangerous... Something	небезпечне... Щось
+related to the Rachel Army...	пов'язане з армією Rachel...
+Huh? Arrrgh...	Га? А-а-ар-р...
+My head... What	Моя голова... Що
+Oh, I'd like	О, я хотів би
+to make a key.	зробити ключ.
+Keys? Yeah, yeah...	Ключі? Так, так...
+That's what I do.	Це моя робота.
+If you've got the lock,	Якщо в тебе є замок,
+it'll be a piece of cake.	це раз плюнути.
+Ugh, but I'm so thirsty	Ох, але мені так хочеться пити,
+and this headache is	і ця головна біль
+killing me. You mind	мене доконує. Ти не проти
+bringing me a Yellow	спершу принести мені Yellow
+Potion first?	Potion?
+Sure, I guess.	Звісно, мабуть.
+I can part with just	Можу віддати лише
+1 Yellow Potion.	1 Yellow Potion.
+Ah, that hit the spot!	А, саме те, що треба!
+Wait, wait... Now I feel	Стривай, стривай... Тепер у мене
+dizzy... What's going...	паморочиться в голові... Що ж це...
+I'm alright now.	Тепер я в порядку.
+So what'd you say you	То що ти казав, тобі
+needed? A key? Did you	потрібно? Ключ? Ти
+bring the lock with you?	приніс із собою замок?
+I'm an expert in crafting	Я майстер виготовлення
+keys and locks. Hell, my locks	ключів і замків. Чорт, мої замки
+are strong enough to hold down	досить міцні, щоб утримати
+a dragon, you know that? I'll	дракона, знаєш? Хай
+have you know that the Rachel	тобі буде відомо, що армія Rachel —
+Army's a regular customer~	мій постійний клієнт~
+(^333333This guy made locks for	(^333333Цей тип робив замки для
+the Rachel army?! It might	армії Rachel?! Мабуть,
+not be a good idea to let him	не варто казати йому,
+know that I'm trying to free	що я намагаюся звільнити
+one of their prisoners. Who	одного з їхніх в'язнів. Хто
+knows if he's loyal to them?^000000)	знає, чи він їм не відданий?^000000)
+So what happened was...	Отже, сталося ось що...
+I lost my key, but I can't	Я загубив ключ, але не можу
+bring the lock here with me.	принести замок сюди.
+I think I'd end up breaking	Здається, я його зламаю,
+it if I brought it with me.	якщо понесу з собою.
+Oh, yeah? No problem.	О, так? Без проблем.
+Just take me to the lock.	Просто відведи мене до замка.
+I'll charge you extra, though,	Хоча візьму з тебе більше,
+especially since my knees	надто ж тому, що мої коліна
+are going bad. So where	вже не ті. То куди
+are we going exactly?	саме ми йдемо?
+We can't do that!	Ми не можемо так зробити!
+You're not trying to	Ти ж не намагаєшся
+open up a bank safe	відкрити банківський сейф
+or something, are you?	чи щось таке?
+No, it's nothing like	Ні, нічого подібного!
+that! It's just that the lock	Просто замок
+is in a dangerous place.	у небезпечному місці.
+This is really important...	Це дуже важливо...
+Please, you have to help me!	Будь ласка, допоможіть мені!
+Huh. Well, bottom line,	Гм. Що ж, коротше кажучи,
+I can't make a key without	я не можу зробити ключ, не
+looking at the lock. Let me	побачивши замка. Дай мені
+think of a way I can help you.	подумати, як тобі допомогти.
+Give me a second, will you?	Дай мені секунду, гаразд?
+Well, I guess you can try	Що ж, гадаю, можеш спробувати
+to make a mold of the lock.	зробити зліпок замка.
+It'll have to be perfect, so	Він має бути ідеальним, тож
+this'll get pretty expensive.	це буде досить дорого.
+soap. You need to get a bottle	мило. Тобі треба дістати пляшку
+of Chamelepu Soap. You will	мила Хамелепу. Тобі треба
+This man must be the	Цей чоловік, мабуть, і є
+Mr. Lockenlock that you seek.	пан Локенлок, якого ти шукаєш.
+You'd better follow Toby's	Краще послухай пораду Тобі
+advice and bring this man	й спершу принеси цьому чоловікові
+a Yellow Potion first.^000000	Yellow Potion.^000000
+The scent of pure	Від нього тхне чистим
+alcohol wafts around him.	спиртом.
+There's a certain beauty	У його неохайній убогості є
+to his disheveled misery.^000000	своя краса.^000000
+soap, and get a bottle of	мило й дістань пляшку
+Chamelepu Soap. You will	мила Хамелепу. Тобі треба
+Oh, so you're finally	О, то ти нарешті
+back with the Chamelpu	повернувся з милом
+Soap. What took so long?	Хамелепу. Чому так довго?
+All you had to do was go	Тобі ж лише треба було піти
+to the market and buy it.	на ринок і купити його.
+Uh, anyway, did Ms. Ivory	Е-е, хай там як, пані Айворі
+tell you how to use the soap?	пояснила тобі, як користуватися милом?
+You just pour it into the	Просто заливаєш його в
+keyhole, and then pour the	замкову щілину, а потім зливаєш
+soap back into the bottle.	мило назад у пляшку.
+Do it carefully and quickly.	Роби це обережно й швидко.
+Make sure you close the	Неодмінно щільно закрий
+bottle tightly when you're	пляшку, коли
+done so no air gets into it.	закінчиш, щоб туди не потрапило повітря.
+If you take more than thirty	Якщо витратиш більше тридцяти
+seconds, the soap won't retain	секунд, мило погано збереже
+the lock's shape very well.	форму замка.
+Pour the liquid soap to the key hole in the lock,	Залий рідке мило в замкову щілину замка,
+pour the soap back to the bottle.	злий мило назад у пляшку
+and close the lid so tightly that the air wouldn't go inside the bottle.	й закрий кришку так щільно, щоб у пляшку не потрапило повітря.
+Remember, you can't take longer than 30 seconds to finish the procedures.	Пам'ятай, на все це в тебе не більше 30 секунд.
+Finally, bring the bottle	Нарешті принеси пляшку
+back here for me so that	сюди, щоб
+I can make the key. But when	я зробив ключ. Але коли
+you come back, I need to make	повернешся, мені треба
+sure that the key you're making	переконатися, що ключ, який ти робиш,
+isn't for anything illegal...	не для чогось незаконного...
+So did you manage	То тобі вдалося
+to make the key mold?	зробити зліпок ключа?
+Yes, I did. Would you	Так, вдалося. Чи не
+please hurry? This is an	могли б ви поквапитися? Це
+emergency, and it could	термінова справа, і все може
+get really bad if I don't	стати дуже погано, якщо
+get this key made soon...	ключ не буде зроблено скоро...
+Let me see... Well,	Дай-но гляну... Що ж,
+it's not really perfect, but	він не зовсім ідеальний, але
+I should be able to fashion	я маю змогти зробити
+a key for this lock. Ooh...	ключ до цього замка. О-о...
+But you know what? I don't	Але знаєш що? У мене
+have any materials on me.	немає з собою матеріалів.
+I've already made all	Я вже зробив усі
+the keys and locks for this	ключі й замки для цього
+town, so no one's really had	міста, тож останнім часом
+to send in any orders lately.	ніхто нічого не замовляв.
+That's why I didn't have any	Тому в мене не було
+materials onhand. Sorry.	матеріалів під рукою. Вибач.
+Here's the Steel that	Ось потрібний вам
+you need. Would you	Steel. Чи не
+please make the key now?	зробите ключ зараз?
+I've been studying	Я вивчав
+this key mold, and	цей зліпок ключа й
+I just realized something...	щойно дещо зрозумів...
+Tell me right now: what	Кажи негайно: для чого
+are you using this key for?	тобі цей ключ?
+I asked you first.	Я спитав першим.
+Tell me what you intend	Скажи, що ти збираєшся
+to do with this key! If you	робити з цим ключем! Якщо
+don't, I can't help you.	не скажеш, я не допоможу.
+Don't lie to me.	Не бреши мені.
+This mold... This is	Цей зліпок... Це
+the lock for the shackles	замок від кайданів,
+that I've made under the	які я зробив на
+orders of the Rachel Army.	замовлення армії Rachel.
+I have the master key for that.	У мене є від них майстер-ключ.
+These shackles are only	Ці кайдани мають
+supposed to be used for	використовувати лише для
+prisoners! If I release one	в'язнів! Якщо я звільню одного
+of them, they will hunt you	з них, тебе вистежать,
+down and hold me accountable.	а відповідати доведеться мені.
+The truth is... I really	Правда в тому... Я справді
+am trying to free somebody	намагаюся звільнити когось,
+the Rachel Army imprisoned...	кого ув'язнила армія Rachel...
+She's Curdie, a young girl	Це Курді, маленька дівчинка,
+that they locked up in	яку вони замкнули у
+Thor Volcano...	Вулкані Тора...
+Y-you're... No way.	Т-ти... Не може бути.
+You're not lying. This...	Ти не брешеш. Це...
+I'm sorry. You shouldn't	Вибач. Тобі не слід
+have gotten involved, but...	було в це втручатися, але...
+Oh God!	О Боже!
+They... They	Вони... Вони
+really imprisoned	справді ув'язнили
+an innocent child?!	невинну дитину?!
+My conscience won't allow	Моє сумління не дозволить
+them to do something like	їм таке робити. Урятуй
+this. Rescue that kid, and	ту дитину, а
+then throw the key away	потім викинь ключ
+somewhere when you're done.	кудись, коли закінчиш.
+That way, if the army	Тоді, якщо армія
+comes to interrogate me,	прийде мене допитувати,
+I'll just say that it was	я просто скажу, що його
+stolen from my shop by	вкрав із моєї крамниці
+some thief. I should get	якийсь злодій. Мені б і всі
+rid of all my keys too...	свої ключі позбутися...
+\t[Locksmith Lockenlock]	
+[Lockenlock]	[Локенлок]
+Zzzz... Argh!	Хр-р-р... Ар-р!
+...Zzz...	...Хр-р...
+^3355FFHe's drunk and	^3355FFВін п'яний і
+fast asleep.^000000	міцно спить.^000000
+closing shop right now	зараз закриваю крамницю,
+because I just ran out of	бо в мене скінчилися
+soap ingredients. If you	інгредієнти для мила. Якщо ти
+ordered something, then you	щось замовляв, можеш
+could just come back tomorrow.	прийти завтра.
+Um, this is an emergency!	Е-е, це термінова справа!
+Mr. Lockenlock told me to	Пан Локенлок сказав мені
+come here to get some kind	прийти сюди по якесь
+of special soap. I need it	особливе мило. Воно мені потрібне,
+to make a mold for him	щоб зробити для нього зліпок,
+to make a key for me...	щоб він зробив мені ключ...
+Oh? You locked yourself	О? Ти замкнув себе
+out? Ah, Mr. Lockenlock	зовні? А, пан Локенлок,
+must have been talking	мабуть, говорив
+about my organic Chamelepu	про моє органічне мило Хамелепу.
+soap. It's an artistic soap	Це мистецьке мило,
+that you can shape easily~	якому легко надати форму~
+Chamelepu Soap!	Мило Хамелепу!
+My Chamelepu Soap	Моє мило Хамелепу
+is pretty popular. It's	досить популярне. Це
+a liquid soap that you can	рідке мило, яке можна
+pour into anything, and it'll	залити в що завгодно, і воно
+harden into any shape that	затвердіє в будь-якій формі,
+you want. Neat, huh?	яку забажаєш. Класно, правда?
+Well, as I told you earlier,	Що ж, як я казала раніше,
+I ran out of every soap ingredient,	у мене скінчилися всі інгредієнти для мила,
+so I cannot make any more soap today.	тож сьогодні я більше мила не зроблю.
+You should come back tomorrow evening	Приходь завтра ввечері,
+if you want to buy the soap.	якщо хочеш купити мило.
+If you really need it	Якщо воно справді потрібне
+right away, I can still	негайно, я все ж можу
+make it for you if can	зробити його для тебе, якщо
+bring all the ingredients.	принесеш усі інгредієнти.
+They might be a bit hard	Хоча їх може бути трохи важко
+to obtain, though...	дістати...
+That's fine. The	Нічого.
+important thing for me	Для мене головне —
+is to get this soap as	отримати це мило
+soon as I possibly can!	якомога швидше!
+Oh, great! You brought	О, чудово! Ти приніс
+everything! Now... It's	усе! Тепер... Час
+time for you to do the,	тобі зробити,
+um, hard part.	е-е, найважчу частину.
+Please tell the	Будь ласка, скажи
+Silk Sand Camel farm	власникові ферми шовкових
+owner in town that I sent	піщаних верблюдів у місті, що тебе прислала
+you, and show him the	я, і покажи йому
+ingredients that you've	інгредієнти, які ти
+gathered for me so far.	вже для мене зібрав.
+Why would I want	Навіщо мені
+to see the guy that	до того, хто
+takes care of Silk Sand	доглядає шовкових піщаних
+Camels? What does he	верблюдів? Яке він
+have to do with soap?	має відношення до мила?
+Don't sweat it for now...	Поки не переймайся...
+Just go visit Mr. Saraman,	Просто відвідай пана Сарамана,
+the Camel Farm owner.	власника верблюжої ферми.
+I can't wait for you that long,	Я не можу так довго на тебе чекати,
+so please come back here	тож, будь ласка, повертайся сюди
+Mr. Saraman...?	Пан Сараман...?
+Okay, so I need to visit	Гаразд, отже, мені треба відвідати
+him if I really need you	його, якщо я справді хочу, щоб ти
+to make the soap...	зробила мило...
+I need to make more of	Мені треба зробити ще
+my soap, but I've run out	мила, але в мене скінчилися
+of ingredients. Well, there's	інгредієнти. Що ж, без них
+not much I can do without them,	мало що вдієш,
+so maybe it'd be better if	тож, мабуть, краще
+I just close up shop today...	сьогодні просто закрити крамницю...
+Hm, did Soony give you	Гм, Суні дала тобі

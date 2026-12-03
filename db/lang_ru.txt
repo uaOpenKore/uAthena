@@ -97257,3 +97257,303 @@ the key to unlock these	ключ, чтобы отпереть эти
 awful shackles. Don't worry...	ужасные оковы. Не волнуйся...
 If I'm not here the	Если меня не будет здесь
 next time you come,	в следующий раз, как придёшь,
+then just run away.	то просто убегай.
+Don't even tell my brother.	Даже не говори моему брату.
+Get far away before they	Убегай как можно дальше, пока они
+can catch you. I-I'm serious...	тебя не поймали. Я-я серьёзно...
+Even if I don't see you	Даже если я больше тебя
+again... I just... I just	не увижу... Я просто... Я просто
+want to thank you for doing	хочу поблагодарить тебя за то, что ты
+your best to help me.	сделал всё, чтобы мне помочь.
+alright. I just have	всё в порядке. Мне просто
+to hurry a little bit.	нужно немного поторопиться.
+Alright, it's time to go.	Ладно, пора идти.
+^3355FFYou extract the soap	^3355FFТы вынимаешь мыло
+from the lock, and	из замка и
+carefully wrap it.	осторожно его заворачиваешь.
+Now you need to take	Теперь нужно отнести
+the mold back to town	слепок обратно в город
+^3355FFYou have to hurry back	^3355FFТебе нужно поспешить обратно
+to town and bring the	в город и отнести
+key mold to Mr. Lockenlock	слепок ключа господину Локенлоку,
+to unlock Curdie's shackles.^000000	чтобы отпереть оковы Курди.^000000
+Y-you...	Т-ты...
+Hang on, Curdie!	Держись, Курди!
+I hope this key works...	Надеюсь, этот ключ подойдёт...
+^3355FFYou unlock the	^3355FFТы отпираешь
+shackles with	оковы ключом
+Mr. Lockenlock's key.^000000	господина Локенлока.^000000
+^333333*Crack*^000000	^333333*Щёлк*^000000
+M-my... My...!	М-мои... Мои...!
+^3355FFCurdie's legs are	^3355FFНоги Курди
+swollen from the	опухли от
+weight and pressure	веса и давления
+of wearing the shackles	оков, которые она носила
+for such a long time.^000000	так долго.^000000
+I can't move my legs!	Я не могу пошевелить ногами!
+Well, there's no other	Что ж, другого
+choice. Curdie, I'm	выхода нет. Курди, я
+going to send you back to	отправлю тебя обратно в
+town with a Butterfly Wing.	город с помощью Butterfly Wing.
+Try not to move, alright?	Старайся не двигаться, хорошо?
+Oh! Thank you...	О! Спасибо...
+I... I can go home...	Я... Я могу пойти домой...
+Thank you s-so much...	С-спасибо тебе...
+^3355FFYou use the power	^3355FFТы используешь силу
+of a Butterfly Wing to	Butterfly Wing, чтобы
+send Curdie back to	отправить Курди обратно в
+town. Hopefully, she'll	город. Надеюсь, она
+arrive safely and see	благополучно прибудет и снова увидит
+her brother Karyn again.^000000	своего брата Карина.^000000
+What did she see behind	Что же она увидела за
+the steel door in this old	стальной дверью в этом старом
+volcano? It must have been	вулкане? Наверное, что-то
+dangerous... Something	опасное... Что-то
+related to the Rachel Army...	связанное с армией Rachel...
+Huh? Arrrgh...	А? А-а-ар-р...
+My head... What	Моя голова... Что
+Oh, I'd like	О, я хотел бы
+to make a key.	сделать ключ.
+Keys? Yeah, yeah...	Ключи? Да, да...
+That's what I do.	Это моя работа.
+If you've got the lock,	Если у тебя есть замок,
+it'll be a piece of cake.	это раз плюнуть.
+Ugh, but I'm so thirsty	Эх, но мне так хочется пить,
+and this headache is	и эта головная боль
+killing me. You mind	меня доконает. Ты не против
+bringing me a Yellow	сначала принести мне Yellow
+Potion first?	Potion?
+Sure, I guess.	Конечно, пожалуй.
+I can part with just	Могу отдать лишь
+1 Yellow Potion.	1 Yellow Potion.
+Ah, that hit the spot!	А, то, что надо!
+Wait, wait... Now I feel	Постой, постой... Теперь у меня
+dizzy... What's going...	кружится голова... Что же это...
+I'm alright now.	Теперь я в порядке.
+So what'd you say you	Так что ты говорил, тебе
+needed? A key? Did you	нужно? Ключ? Ты
+bring the lock with you?	принёс с собой замок?
+I'm an expert in crafting	Я мастер изготовления
+keys and locks. Hell, my locks	ключей и замков. Чёрт, мои замки
+are strong enough to hold down	достаточно крепкие, чтобы удержать
+a dragon, you know that? I'll	дракона, знаешь? Да будет
+have you know that the Rachel	тебе известно, что армия Rachel —
+Army's a regular customer~	мой постоянный клиент~
+(^333333This guy made locks for	(^333333Этот тип делал замки для
+the Rachel army?! It might	армии Rachel?! Наверное,
+not be a good idea to let him	не стоит говорить ему,
+know that I'm trying to free	что я пытаюсь освободить
+one of their prisoners. Who	одного из их пленников. Кто
+knows if he's loyal to them?^000000)	знает, не предан ли он им?^000000)
+So what happened was...	Итак, случилось вот что...
+I lost my key, but I can't	Я потерял ключ, но не могу
+bring the lock here with me.	принести замок сюда.
+I think I'd end up breaking	Кажется, я его сломаю,
+it if I brought it with me.	если понесу с собой.
+Oh, yeah? No problem.	О, да? Без проблем.
+Just take me to the lock.	Просто отведи меня к замку.
+I'll charge you extra, though,	Хотя возьму с тебя больше,
+especially since my knees	особенно потому, что мои колени
+are going bad. So where	уже не те. Так куда
+are we going exactly?	именно мы идём?
+We can't do that!	Мы не можем так сделать!
+You're not trying to	Ты ведь не пытаешься
+open up a bank safe	открыть банковский сейф
+or something, are you?	или что-то такое?
+No, it's nothing like	Нет, ничего подобного!
+that! It's just that the lock	Просто замок
+is in a dangerous place.	в опасном месте.
+This is really important...	Это очень важно...
+Please, you have to help me!	Пожалуйста, помогите мне!
+Huh. Well, bottom line,	Хм. Что ж, короче говоря,
+I can't make a key without	я не могу сделать ключ, не
+looking at the lock. Let me	увидев замок. Дай мне
+think of a way I can help you.	подумать, как тебе помочь.
+Give me a second, will you?	Дай мне секунду, ладно?
+Well, I guess you can try	Что ж, полагаю, можешь попробовать
+to make a mold of the lock.	сделать слепок замка.
+It'll have to be perfect, so	Он должен быть идеальным, так что
+this'll get pretty expensive.	это будет довольно дорого.
+soap. You need to get a bottle	мыло. Тебе нужно достать бутылку
+of Chamelepu Soap. You will	мыла Хамелепу. Тебе нужно
+This man must be the	Этот мужчина, наверное, и есть
+Mr. Lockenlock that you seek.	господин Локенлок, которого ты ищешь.
+You'd better follow Toby's	Лучше послушай совет Тоби
+advice and bring this man	и сначала принеси этому мужчине
+a Yellow Potion first.^000000	Yellow Potion.^000000
+The scent of pure	От него несёт чистым
+alcohol wafts around him.	спиртом.
+There's a certain beauty	В его неряшливой убогости есть
+to his disheveled misery.^000000	своя красота.^000000
+soap, and get a bottle of	мыло и достань бутылку
+Chamelepu Soap. You will	мыла Хамелепу. Тебе нужно
+Oh, so you're finally	О, так ты наконец
+back with the Chamelpu	вернулся с мылом
+Soap. What took so long?	Хамелепу. Почему так долго?
+All you had to do was go	Тебе ведь нужно было лишь пойти
+to the market and buy it.	на рынок и купить его.
+Uh, anyway, did Ms. Ivory	Э-э, как бы то ни было, госпожа Айвори
+tell you how to use the soap?	объяснила тебе, как пользоваться мылом?
+You just pour it into the	Просто заливаешь его в
+keyhole, and then pour the	замочную скважину, а потом сливаешь
+soap back into the bottle.	мыло обратно в бутылку.
+Do it carefully and quickly.	Делай это осторожно и быстро.
+Make sure you close the	Обязательно плотно закрой
+bottle tightly when you're	бутылку, когда
+done so no air gets into it.	закончишь, чтобы туда не попал воздух.
+If you take more than thirty	Если потратишь больше тридцати
+seconds, the soap won't retain	секунд, мыло плохо сохранит
+the lock's shape very well.	форму замка.
+Pour the liquid soap to the key hole in the lock,	Залей жидкое мыло в замочную скважину замка,
+pour the soap back to the bottle.	слей мыло обратно в бутылку
+and close the lid so tightly that the air wouldn't go inside the bottle.	и закрой крышку так плотно, чтобы в бутылку не попал воздух.
+Remember, you can't take longer than 30 seconds to finish the procedures.	Помни, на всё это у тебя не больше 30 секунд.
+Finally, bring the bottle	Наконец принеси бутылку
+back here for me so that	сюда, чтобы
+I can make the key. But when	я сделал ключ. Но когда
+you come back, I need to make	вернёшься, мне нужно
+sure that the key you're making	убедиться, что ключ, который ты делаешь,
+isn't for anything illegal...	не для чего-то незаконного...
+So did you manage	Так тебе удалось
+to make the key mold?	сделать слепок ключа?
+Yes, I did. Would you	Да, удалось. Не
+please hurry? This is an	могли бы вы поторопиться? Это
+emergency, and it could	срочное дело, и всё может
+get really bad if I don't	стать очень плохо, если
+get this key made soon...	ключ не будет сделан скоро...
+Let me see... Well,	Дай-ка гляну... Что ж,
+it's not really perfect, but	он не совсем идеальный, но
+I should be able to fashion	я должен суметь сделать
+a key for this lock. Ooh...	ключ к этому замку. О-о...
+But you know what? I don't	Но знаешь что? У меня
+have any materials on me.	нет с собой материалов.
+I've already made all	Я уже сделал все
+the keys and locks for this	ключи и замки для этого
+town, so no one's really had	города, так что в последнее время
+to send in any orders lately.	никто ничего не заказывал.
+That's why I didn't have any	Поэтому у меня не было
+materials onhand. Sorry.	материалов под рукой. Извини.
+Here's the Steel that	Вот нужный вам
+you need. Would you	Steel. Не
+please make the key now?	сделаете ли ключ сейчас?
+I've been studying	Я изучал
+this key mold, and	этот слепок ключа и
+I just realized something...	только что кое-что понял...
+Tell me right now: what	Говори немедленно: для чего
+are you using this key for?	тебе этот ключ?
+I asked you first.	Я спросил первым.
+Tell me what you intend	Скажи, что ты собираешься
+to do with this key! If you	делать с этим ключом! Если
+don't, I can't help you.	не скажешь, я не помогу.
+Don't lie to me.	Не лги мне.
+This mold... This is	Этот слепок... Это
+the lock for the shackles	замок от оков,
+that I've made under the	которые я сделал по
+orders of the Rachel Army.	заказу армии Rachel.
+I have the master key for that.	У меня есть от них мастер-ключ.
+These shackles are only	Эти оковы должны
+supposed to be used for	использоваться только для
+prisoners! If I release one	пленников! Если я освобожу одного
+of them, they will hunt you	из них, тебя выследят,
+down and hold me accountable.	а отвечать придётся мне.
+The truth is... I really	Правда в том... Я правда
+am trying to free somebody	пытаюсь освободить кого-то,
+the Rachel Army imprisoned...	кого заточила армия Rachel...
+She's Curdie, a young girl	Это Курди, маленькая девочка,
+that they locked up in	которую они заперли в
+Thor Volcano...	Вулкане Тора...
+Y-you're... No way.	Т-ты... Не может быть.
+You're not lying. This...	Ты не лжёшь. Это...
+I'm sorry. You shouldn't	Извини. Тебе не следовало
+have gotten involved, but...	в это вмешиваться, но...
+Oh God!	О Боже!
+They... They	Они... Они
+really imprisoned	правда заточили
+an innocent child?!	невинного ребёнка?!
+My conscience won't allow	Моя совесть не позволит
+them to do something like	им такое делать. Спаси
+this. Rescue that kid, and	того ребёнка, а
+then throw the key away	потом выбрось ключ
+somewhere when you're done.	куда-нибудь, когда закончишь.
+That way, if the army	Тогда, если армия
+comes to interrogate me,	придёт меня допрашивать,
+I'll just say that it was	я просто скажу, что его
+stolen from my shop by	украл из моей лавки
+some thief. I should get	какой-то вор. Мне бы и все
+rid of all my keys too...	свои ключи выбросить...
+\t[Locksmith Lockenlock]	
+[Lockenlock]	[Локенлок]
+Zzzz... Argh!	Хр-р-р... Ар-р!
+...Zzz...	...Хр-р...
+^3355FFHe's drunk and	^3355FFОн пьян и
+fast asleep.^000000	крепко спит.^000000
+closing shop right now	сейчас закрываю лавку,
+because I just ran out of	потому что у меня кончились
+soap ingredients. If you	ингредиенты для мыла. Если ты
+ordered something, then you	что-то заказывал, можешь
+could just come back tomorrow.	прийти завтра.
+Um, this is an emergency!	Э-э, это срочное дело!
+Mr. Lockenlock told me to	Господин Локенлок сказал мне
+come here to get some kind	прийти сюда за каким-то
+of special soap. I need it	особым мылом. Оно мне нужно,
+to make a mold for him	чтобы сделать для него слепок,
+to make a key for me...	чтобы он сделал мне ключ...
+Oh? You locked yourself	О? Ты запер себя
+out? Ah, Mr. Lockenlock	снаружи? А, господин Локенлок,
+must have been talking	наверное, говорил
+about my organic Chamelepu	о моём органическом мыле Хамелепу.
+soap. It's an artistic soap	Это художественное мыло,
+that you can shape easily~	которому легко придать форму~
+Chamelepu Soap!	Мыло Хамелепу!
+My Chamelepu Soap	Моё мыло Хамелепу
+is pretty popular. It's	довольно популярно. Это
+a liquid soap that you can	жидкое мыло, которое можно
+pour into anything, and it'll	залить во что угодно, и оно
+harden into any shape that	затвердеет в любой форме,
+you want. Neat, huh?	какую пожелаешь. Классно, правда?
+Well, as I told you earlier,	Что ж, как я говорила раньше,
+I ran out of every soap ingredient,	у меня кончились все ингредиенты для мыла,
+so I cannot make any more soap today.	так что сегодня я больше мыла не сделаю.
+You should come back tomorrow evening	Приходи завтра вечером,
+if you want to buy the soap.	если хочешь купить мыло.
+If you really need it	Если оно правда нужно
+right away, I can still	немедленно, я всё же могу
+make it for you if can	сделать его для тебя, если
+bring all the ingredients.	принесёшь все ингредиенты.
+They might be a bit hard	Хотя их может быть немного трудно
+to obtain, though...	достать...
+That's fine. The	Ничего.
+important thing for me	Для меня главное —
+is to get this soap as	получить это мыло
+soon as I possibly can!	как можно скорее!
+Oh, great! You brought	О, отлично! Ты принёс
+everything! Now... It's	всё! Теперь... Время
+time for you to do the,	тебе сделать,
+um, hard part.	э-э, самую трудную часть.
+Please tell the	Пожалуйста, скажи
+Silk Sand Camel farm	владельцу фермы шёлковых
+owner in town that I sent	песчаных верблюдов в городе, что тебя прислала
+you, and show him the	я, и покажи ему
+ingredients that you've	ингредиенты, которые ты
+gathered for me so far.	уже для меня собрал.
+Why would I want	Зачем мне
+to see the guy that	к тому, кто
+takes care of Silk Sand	ухаживает за шёлковыми песчаными
+Camels? What does he	верблюдами? Какое он
+have to do with soap?	имеет отношение к мылу?
+Don't sweat it for now...	Пока не переживай...
+Just go visit Mr. Saraman,	Просто навести господина Сарамана,
+the Camel Farm owner.	владельца верблюжьей фермы.
+I can't wait for you that long,	Я не могу так долго тебя ждать,
+so please come back here	так что, пожалуйста, возвращайся сюда
+Mr. Saraman...?	Господин Сараман...?
+Okay, so I need to visit	Ладно, значит, мне нужно навестить
+him if I really need you	его, если я правда хочу, чтобы ты
+to make the soap...	сделала мыло...
+I need to make more of	Мне нужно сделать ещё
+my soap, but I've run out	мыла, но у меня кончились
+of ingredients. Well, there's	ингредиенты. Что ж, без них
+not much I can do without them,	мало что сделаешь,
+so maybe it'd be better if	так что, пожалуй, лучше
+I just close up shop today...	сегодня просто закрыть лавку...
+Hm, did Soony give you	Хм, Суни дала тебе
