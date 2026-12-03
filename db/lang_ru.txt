@@ -96057,3 +96057,303 @@ brought everthing.	принёс всё.
 I was just about to	Я уже собирался
 give up on you, so	махнуть на тебя рукой, так что
 consider yourself lucky!	считай, что тебе повезло!
+You won't have to	Тебе не придётся
+wait long to see	долго ждать, чтобы увидеть
+my great invention!	моё великое изобретение!
+^4D4DFF5 Steel^000000! Do you think	^4D4DFF5 Steel^000000! Думаешь,
+I'm doing this for fun?!	я делаю это ради развлечения?!
+Here you are...	Вот, держи...
+Well, I don't know	Что ж, не знаю,
+if you appreciate	ценишь ли ты
+inventions, but this	изобретения, но это
+is a Tactile Extendable	Тактильный раздвижной
+Clamp-Release Mechanism!	механизм захвата-отпускания!
+Tack... What...?	Такт... Что...?
+You can use this to pick	Этим можно поднимать
+things up. From a distance.	вещи. На расстоянии.
+Anyway, when you get back	Как бы то ни было, когда вернёшься
+to Zabaroo, let me him know	к Забару, скажи ему,
+that he doesn't owe me	что он мне больше ничего
+anything anymore. He'll...	не должен. Он...
+He'll know what I mean...	Он поймёт, о чём я...
+It's a ''Tactile Extendable	Это «Тактильный раздвижной
+Clamp-Release Mechanism.''	механизм захвата-отпускания».
+What's so hard to understand	Что тут непонятного?
+about that? Hmpf! I know!	Пф! Я знаю!
+It must be the educational	Это всё система
+system! They're to blame!	образования! Это она виновата!
+Hey, employees only beyond this point!	Эй, дальше только для персонала!
+Geez, don't we have a sigh that says that?	Эх, разве у нас нет таблички с этой надписью?
+Hey, employees only	Эй, дальше только
+beyond this point!	для персонала!
+Geez, don't we have	Эх, разве у нас нет
+a sign that says that?	таблички с этой надписью?
+I've brought these...	Я принёс вот это...
+You're sorry,	Тебе жаль,
+I get it. Ummm...	я понял. Э-э...
+Aren't you leaving?	Ты не уходишь?
+Huh? What's this name	А? Что это за
+tag? Zabaroo? Wait a sec...	бейдж? Забару? Постой...
+You're definitely not him!	Ты точно не он!
+I'm here on his behalf.	Я здесь от его имени.
+Ah, I get it. Zabaroo's	А, ясно. Спина
+back has really been	Забару в последнее время
+bothering him lately.	его очень беспокоит.
+Okay, we can bend the	Ладно, в такой ситуации можно
+rules a bit in this situation.	немного нарушить правила.
+Bring those rocks over	Отнеси те камни
+to Bahed over there.	Бахеду вон туда.
+He'll take care of them.	Он ими займётся.
+Hetarium ...	Хетариум ...
+What's so special about	Что в нём такого
+it? I mean, it looks just like	особенного? То есть он выглядит точь-в-точь как
+Iron Ore. Why the hell is	Iron Ore. Почему же это, чёрт возьми,
+it like classified info?	будто секретная информация?
+I wish I could return to	Хотел бы я вернуться в
+Rekenber Headquarters...	штаб Rekenber...
+I hate being stuck here	Ненавижу торчать здесь,
+gathering silly rocks in	собирая дурацкие камни
+the middle of nowhere.	посреди нигде.
+lately, I've been feeling so weak...	в последнее время я чувствую себя таким слабым...
+I heard the guy before me had to quit because he also started feeling weak.	Я слышал, что мой предшественник должен был уволиться, потому что тоже начал слабеть.
+It couldn't be...	Не может быть...
+It couldn't be because of this 'Hetarium'...	Неужели это из-за этого «Хетариума»...
+That's just plain crazy...	Это просто безумие...
+Oh, you got the rocks?	О, ты принёс камни?
+You brought them for Zabaroo?	Ты принёс их для Забару?
+Oh, how is he doing? I hear	О, как он? Я слышал,
+he threw out his back.	он сорвал спину.
+He still hurts.	Ему всё ещё больно.
+Oh no... I'm so sorry	О нет... Мне так жаль
+to hear that. I hope he	это слышать. Надеюсь, ему
+feels better soon. Anyway,	скоро станет лучше. Как бы то ни было,
+why don't you bring the	почему бы тебе не принести
+rocks over here?	камни сюда?
+Let me confirm Zabaroo's	Дай-ка подтвержу норму
+quota for today. Ah, and	Забару на сегодня. А, и
+don't worry, we pay him	не волнуйся, мы регулярно платим ему
+for his quotas regularly.	за выполненные нормы.
+I have a question...	У меня вопрос...
+Hm? What'd you want	Хм? Что ты хотел
+to know? I can't say that	узнать? Не могу сказать, что
+I know everything, but	знаю всё, но
+I'll try my best to tell you	постараюсь рассказать,
+what I know. I mean,	что знаю. То есть
+you helped Zabaroo, so...	ты ведь помог Забару, так что...
+What's this Hetarium??	Что это за Хетариум??
+Well, it hasn't been that	Ну, не так уж и
+long since these rocks	давно эти камни
+attracted attention outside	привлекли внимание за пределами
+of town. Before all this,	города. До этого
+the townspeople just	горожане просто
+made carvings out of them.	вырезали из них фигурки.
+Then, all of a sudden,	А потом вдруг
+these people from--I guess	эти люди из-- наверное,
+it was Schwaltzvalt--came	это был Schwaltzvalt-- пришли
+and bought a lot of these	и скупили много этих
+stones. Later, they even built	камней. Позже они даже построили
+this factory to process them!	эту фабрику для их обработки!
+Oh, they tried using machines	О, они пробовали добывать
+to harvest these stones, but	эти камни машинами, но
+they all broke down too soon.	все они слишком быстро ломались.
+That's why they hired people	Поэтому они наняли людей
+in Veins to collect them.	в Veins собирать их.
+I'm not sure many people	Не уверен, что многие
+know who owns this factory.	знают, кому принадлежит эта фабрика.
+Maybe it's Rekenber? Yes,	Может, Rekenber? Да,
+I saw one of their corporate	я видел, как один из их корпоративных
+airships come to town, so	дирижаблей прилетел в город, так что
+I think it might be them.	думаю, это могут быть они.
+How do they use Hetarium??	Как они используют Хетариум??
+I'm not really sure. I just	Не очень уверен. Я просто
+happened to overhear some	случайно подслушал, как кое-кто
+of the higher ups mention	из начальства упоминал
+something about hearts?	что-то о сердцах?
+Pieces of hearts? Doesn't	Куски сердец? Для меня
+make any sense to me.	это не имеет никакого смысла.
+All I gathered was that	Я понял лишь, что
+they were using the stones	они используют камни,
+to build a machine related	чтобы построить машину, связанную
+to those hearts. That's	с теми сердцами. Это
+all I know. Anyway, please	всё, что я знаю. Как бы то ни было, пожалуйста,
+leave the stones over there~	оставь камни вон там~
+Everyday I feel	Каждый день я чувствую себя
+weaker and weaker...	всё слабее и слабее...
+Could this be chronic	Неужели это синдром хронической
+fatigue syndrome? Ugh...	усталости? Эх...
+What the heck are these rocks?	Что это, чёрт возьми, за камни?
+They're ordinary stones, aren't they?	Это же обычные камни, да?
+They don't pay me enough here...	Мне здесь недостаточно платят...
+is it? I don't... Where...?	да? Я не... Где...?
+He's got to be around here	Он должен быть где-то
+somewhere, I think...	здесь, наверное...
+Oh, it's just...	О, это просто...
+Some guy sent me on a	Один тип поручил мне
+delivery errand, but I can't	доставку, но я не могу
+find the recipient. He said	найти получателя. Он сказал,
+that I can't miss him, but	что я его не пропущу, но
+I still can't figure it out.	я всё ещё не могу понять.
+I should have asked for	Надо было спросить
+the exact location. I mean,	точное место. То есть,
+if I don't find him, then I'll	если я его не найду, то
+never get paid for doing	мне никогда не заплатят за
+this delivery. ^333333*Sigh*^000000	эту доставку. ^333333*Вздох*^000000
+Sounds tough. Good luck!	Звучит тяжело. Удачи!
+Thanks. I think	Спасибо. Кажется,
+I just might need it.	мне это понадобится.
+Where could this guy	Где же может быть этот
+be? If he's expecting	тип? Если он ждёт
+a delivery, he should	доставку, должен бы
+make himself easy to find...	сделать так, чтобы его было легко найти...
+Yeah, sure, it'd be great	Да, конечно, было бы здорово,
+if you could help me. Let's	если бы ты мне помог.
+see, I need to deliver this	Итак, мне нужно доставить это
+letter to a bard named...	письмо барду по имени...
+It was... Ah, ^FF0000Lasda Midar^000000!	Это был... А, ^FF0000Ласда Мидар^000000!
+I've looked everywhere	Я искал по всему
+in town for someone that	городу кого-то, кто
+looks like a Bard, but I'm	похож на Bard, но
+not having any luck. If you	мне не везёт. Если
+find him, would you tell me?	найдёшь его, скажешь мне?
+I still haven't	Я всё ещё не
+found Lasda Midar.	нашёл Ласду Мидара.
+Would you let me know	Сообщишь мне,
+if you find him so that	если найдёшь его, чтобы
+I can deliver his letter?	я мог доставить ему письмо?
+Lasda Midar...	Ласда Мидар...
+could that guy be?	кто же это может быть?
+Wow, did you really	Ого, ты правда
+find Lasda Midar?	нашёл Ласду Мидара?
+Why couldn't I find him?	Почему я не смог его найти?
+Anyway, thank you so much	Как бы то ни было, огромное спасибо
+for your help. I thought I was	за помощь. Я думал, что
+going to fail my delivery!	провалю доставку!
+He asked me to give you this.	Он попросил передать тебе это.
+Hey, alright! Thanks	Эй, отлично! Спасибо
+for the cash! Heh heh~	за деньги! Хе-хе~
+Nice day out, isn't it?	Хороший день, правда?
+Hello there, isn't today	Привет, разве сегодня
+such a wonderful day?	не чудесный день?
+Nice weather always	Хорошая погода всегда
+inspires the poet in me,	вдохновляет поэта во мне,
+and I can't seem to stop	и я не могу перестать
+singing my heart out~	петь от всего сердца~
+Making my heart	От тебя моё сердце
+beat like... Like it's	бьётся... Будто
+going too fast. My heart's	слишком быстро. Моё сердце
+racing... And you're at the	мчится... А ты на
+finish line--Love Champion!	финише — Чемпион любви!
+Oh? Don't stare at me	О? Не смотри на меня
+like that, you're making	так, я краснею.
+me blush. Did you need to	Ты хотел со мной о чём-то
+talk to me or something?.	поговорить?.
+Are you ^ff0000Lasda Midar^000000?	Вы ^ff0000Ласда Мидар^000000?
+Oh, that's alright.	О, ничего.
+Girl, I'll laugh at all your	Девочка, я буду смеяться над всеми твоими
+jokes, and agree with yourv	шутками и соглашусь с твоей
+politics~ You're hot! But	политикой~ Ты горячая! Но
+baby, you're dumb as bricks~	детка, ты глупа как пробка~
+Oh? Oh, yes, that's me.	О? О, да, это я.
+I'm here to deliver this to you.	Я принёс вам вот это.
+Ah! He must have finally	А! Он наконец его
+sent it. Would you please	прислал. Не
+give me a second? Let's see...	дадите мне секунду? Посмотрим...
+^3355FFLasda opened the letter	^3355FFЛасда развернул письмо
+and started reading it.^000000	и начал читать.^000000
+Ah, I'm sorry for	А, простите, что
+making you wait.	заставил вас ждать.
+Here, please give	Вот, пожалуйста, передайте
+this money to that	эти деньги тому
+kid that was supposed	парню, который должен был
+to come find me here.	меня здесь найти.
+I'd like you to come	Я хотел бы, чтобы вы пришли
+talk to me again later	поговорить со мной ещё раз позже,
+if you have the time	если будет время
+See you around~	До встречи~
+^3355FFLasda seems to be	^3355FFЛасда, кажется,
+lost in deep thought.^000000	глубоко задумался.^000000
+Oh good, you came back!	О, хорошо, вы вернулись!
+Thanks for delivering that	Спасибо, что доставили то
+letter for me. Listen, you	письмо для меня. Слушайте, вы
+mind listening to me for	не против немного меня
+a bit? I want to ask you	выслушать? Я хочу попросить вас
+for your help with something.	помочь мне с одним делом.
+You see, the letter you	Понимаете, письмо, которое вы
+brought me was from my old	принесли, было от моего давнего
+best friend. I haven't heard	лучшего друга. Я давно
+from him for a while, so	не получал от него вестей, так что
+I was pretty worried...	очень волновался...
+Vitre said in his letter	Витре написал в своём письме,
+that he's in jail under	что он в тюрьме по
+false charges so he wants	ложным обвинениям и хочет,
+me to help him out. However,	чтобы я ему помог. Однако
+there isn't much I can do.	я мало что могу сделать.
+Do you think you can help him?	Как думаете, вы смогли бы ему помочь?
+I guess the best thing	Полагаю, лучшее, что
+to do for now is to find	можно сейчас сделать, — найти
+my friend in a prison in	моего друга в тюрьме в
+^FF0000Morroc^000000, and see what	^FF0000Morroc^000000 и посмотреть, что
+you can do to help him..	можно сделать, чтобы ему помочь..
+I... I guess...	Я... Полагаю...
+You must not be	Вы, наверное, тоже не
+able to help him too...	можете ему помочь...
+must already be busy	наверное, уже заняты
+doing something else.	чем-то другим.
+Well, I understand...	Что ж, понимаю...
+I still can't believe	Всё ещё не могу поверить,
+Vitre is being held	что Витре держат
+in prison in Morroc. I mean,	в тюрьме в Morroc. То есть
+what could have happened?	что могло случиться?
+I hope you can help him...	Надеюсь, вы сможете ему помочь...
+He was arrested because	Его арестовали, потому что
+he's suspected of espionage?	подозревают в шпионаже?
+That doesn't make any sense.	Это не имеет никакого смысла.
+^ff0000Krieg^000000 told me that.	Мне это сказал ^ff0000Криг^000000.
+Krieg? Do you mean Krieg	Криг? Вы имеете в виду Крига
+Laje Mandi? I know him quite	Лахе Манди? Я его довольно
+well, actually. Let me write	хорошо знаю. Позвольте написать
+you a letter or recommendation.	вам рекомендательное письмо.
+Hopefully, it'll be enough to	Надеюсь, этого хватит, чтобы
+let you enter the prison.	вас пустили в тюрьму.
+Hurry and go bring	Поторопитесь и отнесите
+my letter to Krieg.	моё письмо Кригу.
+I wonder what happened...	Интересно, что случилось...
+There must be some kind	Наверное, произошло какое-то
+of weird misunderstanding.	странное недоразумение.
+He really asked you	Он правда попросил вас
+to break him out of jail?	вызволить его из тюрьмы?
+Well, I know that's a morally	Что ж, знаю, это морально
+hazy area, but I hope that	сомнительно, но надеюсь, что
+you do your best to help Vitre.	вы сделаете всё, чтобы помочь Витре.
+Thanks for offering	Спасибо, что вызвались
+to help me out. I still	мне помочь. Я всё ещё
+can't believe Vitre had	не могу поверить, что Витре
+the gall to just break	осмелился просто сбежать
+out of prison, though...	из тюрьмы...
+I still can't do	Я всё ещё ничем не могу
+anything to help him,	ему помочь,
+so please do what you	так что, пожалуйста, сделайте, что
+can to take care of him	можете, чтобы позаботиться о нём
+for me. I really appreciate it.	вместо меня. Я очень вам благодарен.
+Ah, you're back. I'm sure	А, вы вернулись. Уверен,
+you have a lot to ask me	у вас сейчас много вопросов
+right now. You deserve to	ко мне. Вы заслуживаете
+know that everything I asked	знать, что всё, о чём я просил
+you to do was part of a plan	вас, было частью плана,
+to confirm Vitre's guilt.	чтобы подтвердить вину Витре.
+We arrested him once	Мы арестовали его, как только
+we learned that he was	узнали, что он
+an Arunafeltz spy, but we	шпион Arunafeltz, но мы
+couldn't punish him since	не могли его наказать, потому что
+we lacked concrete proof.	нам не хватало конкретных доказательств.
+That's why we allowed	Поэтому мы позволили
+him to escape: we planned	ему сбежать: мы планировали
+on following him to get the	следить за ним, чтобы получить
+proof that we needed. Our	нужные нам доказательства. Нашей
+sting was even able to round	операции даже удалось схватить
+up all of his compatriots!	всех его сообщников!
+I'm sorry for keeping	Простите, что держал
+you in the dark, but it was	вас в неведении, но это было
+essential to the plan. We	необходимо для плана. Мы
+couldn't have done it without	не справились бы без
+your help. Please take this	вашей помощи. Пожалуйста, возьмите это
