@@ -70271,3 +70271,603 @@ well recently. And what is wrong with this weather? I don't know what's going on
 Darn it!	Чорт!
 I hate this	Ненавиджу цю
 weather...!	погоду...!
+Um? Can I help	Гм? Чим можу
+you with anything?	вам допомогти?
+I'm here to get something for the doctor...	Я прийшов дещо взяти для лікаря...
+I agree, the weather really is bad.	Згоден, погода справді жахлива.
+An errand for the doctor?	Доручення від лікаря?
+She must have run out of	Мабуть, у неї знову закінчилися
+medicine again. Go ahead	ліки. Ідіть
+and check the storage.	й перевірте склад.
+You can find the storage on	Склад ви знайдете з
+the opposite side of this building. There, you'll see a guy named Jiang Xiayou. Go ahead and ask him for the stuff you need.	протилежного боку цієї будівлі. Там побачите хлопця на ім'я Цзян Сяю. Попросіть у нього те, що вам потрібно.
+Tell me about it. This weather keeps stressing me out. Damn,	І не кажіть. Ця погода мене постійно дратує. Чорт,
+I don't think I'll live very long if I keep getting aggravated like	не думаю, що проживу довго, якщо й далі так
+this by the weather...	злитимуся через погоду...
+I can't understand why outsiders continue to travel here to Louyang despite the weather. I'm also getting tired of keeping my business here. Sooner or later,	Не розумію, чому чужинці й далі приїжджають до Louyang попри погоду. Мені вже теж набридло вести тут справи. Рано чи пізно
+I may have to leave.	мені, мабуть, доведеться поїхати.
+What? He didn't give you the stuff you need? Huh, I guess you did something he didn't like. I can't help you if that's the case.	Що? Він не дав вам того, що потрібно? Га, мабуть, ви зробили щось, що йому не сподобалося. Тоді я нічим не можу допомогти.
+God, what is wrong with this weather?! I wish the Cloud God would bring the rainy season, but it doesn't seem possible.	Боже, що не так із цією погодою?! Хотів би я, щоб Бог Хмар приніс сезон дощів, але, схоже, це неможливо.
+^3355FF * Wait a moment!! *	^3355FF * Хвилинку!! *
+Currently you're over weight, so you cannot receive more items into your inventory. Please store some of your items into Kafra Storage and try again.^000000	Зараз у вас перевантаження, тож ви не можете отримати більше предметів в інвентар. Будь ласка, покладіть частину речей у Kafra Storage і спробуйте знову.^000000
+[Jiang Xiayou]	[Цзян Сяю]
+This is boring...	Нудно...
+So boring, it's ridiculous. I don't wanna waste any more time here, I've got important things to do...	Так нудно, що аж смішно. Не хочу марнувати тут більше часу, у мене важливі справи...
+What, what are you doing here?	Що, що ви тут робите?
+If you don't need anything, you better get a move on.	Якщо вам нічого не треба, краще йдіть собі.
+Sorry about that.	Вибачте.
+It's hot, isn't it?	Спекотно, правда?
+I'm on an errand for the doctor.	Я виконую доручення лікаря.
+You don't mess with a person in this hot weather! Now, go away. Can't you see I'm busy!	У таку спеку людей не чіпають! А тепер ідіть. Хіба не бачите, що я зайнятий!
+You don't have to	Не треба мене
+ask me that. I can feel	про це питати. Я й сам
+it for myself! Now, I got	це відчуваю! А тепер у мене
+a bunch of things to take	купа справ,
+care of, so quit bugging me.	тож годі мені набридати.
+Damn, it's hot!	Чорт, як спекотно!
+Well, why didn't you	Ну, чому ж ви
+say so? Let's see.	одразу не сказали? Подивимося.
+Actually, could you help me	Власне, чи не допомогли б ви мені
+out first? Don't worry, it's not so hard but it's pretty important for me. Once you help me out, I'll	спершу? Не хвилюйтеся, це не так уже й важко, але для мене досить важливо. Щойно допоможете, я
+get you what you need.	дам вам те, що треба.
+Um, what is it?	Е-е, а що саме?
+Sorry, I'm busy.	Вибачте, я зайнятий.
+Cool, thanks. I have to go get	Круто, дякую. Мені треба взяти
+some official documents from	кілька офіційних документів у
+City Hall, but I can't leave this storage area since no one can take over my shift.	Ратуші, але я не можу покинути склад, бо мене нікому замінити.
+So I want you to go get the documents from City Hall for me.	Тож я хочу, щоб ви взяли для мене документи в Ратуші.
+I don't think it'll take much of your time.	Не думаю, що це забере у вас багато часу.
+Just go East from here	Просто йдіть звідси на схід
+and look for the building that looks sort of like it was made in gauge form. That's City Hall.	і шукайте будівлю, схожу на ґратчасту конструкцію. Це Ратуша.
+I don't get why the government spent so much money making that building, but anyway, I hope you can do that for me.	Не розумію, навіщо уряд витратив стільки грошей на цю будівлю, але хай там як, сподіваюся, ви це для мене зробите.
+Oh, I almost forgot.	О, мало не забув.
+You have to ask for a specific type of document, so let me tell you right now.	Вам треба попросити певний тип документа, тож скажу вам зараз.
+This is important,	Це важливо,
+So don't forget this.	тож не забудьте.
+When the guy asks what you need, you tell him: '^ff0000Residence Transfer Application^000000.' Just like that.	Коли той хлопець спитає, що вам потрібно, скажіть йому: '^ff0000Residence Transfer Application^000000'. Саме так.
+When the guy asks what you need, you tell him: '^ff0000Summer SAT Class Application^000000.' Got it?	Коли той хлопець спитає, що вам потрібно, скажіть йому: '^ff0000Summer SAT Class Application^000000'. Зрозуміли?
+When the guy asks what you need, you tell him: '^ff0000Sandy Dust Phenomenon Report^000000.' Easy, right?	Коли той хлопець спитає, що вам потрібно, скажіть йому: '^ff0000Sandy Dust Phenomenon Report^000000'. Легко, правда?
+When the guy asks what you need, you tell him: '^ff0000Communication Proposal^000000.' Just like that?	Коли той хлопець спитає, що вам потрібно, скажіть йому: '^ff0000Communication Proposal^000000'. Саме так?
+If you don't specify the	Якщо не вкажете
+documents you need, they won't give you anything. So be careful and don't forget!	потрібних документів, вам нічого не дадуть. Тож будьте уважні й не забудьте!
+Bah~!	Тю~!
+Forget it, then!	Тоді забудьте!
+The medicines you're looking for might be around here, so look around. If it weren't for the doctor, I wouldn't even let you hang around, you know that?	Ліки, які ви шукаєте, можуть бути десь тут, тож пошукайте. Якби не лікар, я б вас тут навіть не терпів, знаєте?
+Hah...	Ха...
+Sorry pal, you'll have to find the medicines on your own. A man's life is at stake, so I guess you oughta get a move on.	Вибач, друже, доведеться тобі шукати ліки самому. На кону життя людини, тож краще поквапся.
+Haven't you gone	Ви ще не ходили
+to City Hall yet?	до Ратуші?
+Whaaaat a lazy ass.	Ну й ледацюга-а-а.
+Shouldn't you hurry to get that medicine to the doc? We're talking a man's life at stake, that mean anything to you?	Хіба вам не треба поспішити й віднести ліки лікарю? На кону життя людини, це вам щось говорить?
+I guess you're	Мабуть, ви з тих,
+the forgetful type...	хто все забуває...
+When the guy asks what	Коли той хлопець спитає, що
+you need, you tell him:	вам потрібно, скажіть йому:
+'^ff0000Residence Transfer Application^000000.'	'^ff0000Residence Transfer Application^000000'.
+'^ff0000Summer SAT Class Application^000000.'	'^ff0000Summer SAT Class Application^000000'.
+'^ff0000Sandy Dust Phenomenon Report^000000'.	'^ff0000Sandy Dust Phenomenon Report^000000'.
+^ff0000Communication Proposal^000000.'	^ff0000Communication Proposal^000000'.
+Just like that.	Саме так.
+Now, go to it, tiger.	А тепер уперед, тигре.
+You're lucky.	Вам пощастило.
+Alright, go ahead.	Гаразд, ідіть.
+Still, things have	Утім, усе
+become complicated...	ускладнилося...
+^666666*Yawn~*^000000 I really hope the	^666666*Позіх~*^000000 Дуже сподіваюся, що
+weather gets better. Man, now why did I have to think about the heat? Now I'm all depressed...	погода покращиться. Чоловіче, ну навіщо я подумав про спеку? Тепер мені геть сумно...
+Huh. I guess I should	Га. Мабуть, мені слід
+take care of these things	розібратися з цими справами
+as soon as I can...	якнайшвидше...
+Haven't you gone to City Hall yet? Whaaaaat a lazy ass.	Ви ще не ходили до Ратуші? Ну й ледацюга-а-а.
+If I were you, I'd hurry so I could get that medicine to the doc. A man's life is at stake here, that's gotta mean something to you!	Я б на вашому місці поспішав, щоб віднести ліки лікарю. На кону життя людини, це має щось для вас означати!
+'^ff0000Sandy Dust Phenomenon Report^000000.'	'^ff0000Sandy Dust Phenomenon Report^000000'.
+'^ff0000Communication Proposal^000000.'	'^ff0000Communication Proposal^000000'.
+You finally brought it! Haha,	Нарешті ви це принесли! Ха-ха,
+I just got everything you need, too. Let me see...	я якраз приготував усе, що вам потрібно. Подивимося...
+Yup, this is it!	Так, це воно!
+^3355FF*Rummage rummage*	^3355FF*Шурх шурх*
+Sorry about	Вибачте за
+that. Hahaha~	це. Ха-ха-ха~
+Ah! Here you go. Even if it was kind of annoying to do, I guess	А! Ось, тримайте. Хоч це й трохи дратувало, мабуть,
+we gotta help each other, right? Alright then, I'll see ya around.	треба допомагати одне одному, так? Гаразд тоді, ще побачимося.
+[Jin Chiyuan]	[Цзінь Чиюань]
+^666666*Yawn~*^000000	^666666*Позіх~*^000000
+Gosh, this hot weather is such	Боже, ця спека така
+a pain. Oh? You look like a tourist. Are you enjoying your stay?	морока. О? Ви схожі на туриста. Вам подобається тут?
+Although we've been having bad weather recently, there are many good places to visit in Louyang.	Хоча останнім часом погода кепська, у Louyang багато гарних місць, які варто відвідати.
+I hope you have a good time.	Сподіваюся, ви добре проведете час.
+Hm? A Rune-Midgardian?	Гм? Мешканець Rune-Midgard?
+Now, how may I help you?	Отже, чим можу допомогти?
+I need a document.	Мені потрібен документ.
+I just dropped by.	Я просто зайшов.
+Ah, you do?	А, справді?
+Unfortunately, there are many people waiting in line to procure government forms, so it will take	На жаль, багато людей стоїть у черзі по урядові бланки, тож обробка вашого запиту
+a while to handle your request.	займе певний час.
+^333333*Whispers*	^333333*Пошепки*
+Well, there is a way that you can, shall we say, expediate our processing of your request...^000000	Що ж, є спосіб, яким ви можете, скажімо так, пришвидшити обробку вашого запиту...^000000
+Huh? Come again?	Га? Повторіть?
+A little zeny to cut the red tape, eh?	Трохи zeny, щоб обійти бюрократію, га?
+^666666*Ahem!*^000000 Nothing.	^666666*Кхм!*^000000 Нічого.
+Nothing of importance. Now, I'm very busy, so if you would go fill the application over there...	Нічого важливого. А тепер я дуже зайнятий, тож якщо ви заповните заяву он там...
+Good lord,	Боже милий,
+what are you thinking?	що ви собі думаєте?
+What am I, a beggar?!	Я що, жебрак?!
+That's a poor excuse	Це жалюгідна подоба
+for a bribe!	хабара!
+I mean...	Тобто...
+How dare you bribe an officer of the law! I hope other outsiders are not like you! Please leave immediately!	Як ви смієте давати хабар посадовцю! Сподіваюся, інші чужинці не такі, як ви! Будь ласка, негайно йдіть!
+That's not what I meant,	Я мав на увазі не це,
+but if you insist on donating to our government...	але якщо ви наполягаєте на пожертві нашому уряду...
+^666666*Whispers*^000000	^666666*Пошепки*^000000
+^333333When you go up stairs, another officer will give you the document you want.^000000 ^666666*Ahem*^000000 Louyang thanks you!	^333333Коли підніметеся нагору, інший посадовець дасть вам потрібний документ.^000000 ^666666*Кхм*^000000 Louyang вам дякує!
+Good lord, what are you thinking? What am I, a beggar?! That's a poor excuse for a bribe!	Боже милий, що ви собі думаєте? Я що, жебрак?! Це жалюгідна подоба хабара!
+Let me tell you that this is not a good time for tourists. I hope you don't wander into places you're	Мушу сказати, що зараз не найкращий час для туристів. Сподіваюся, ви не забредете туди, куди вам
+not supposed to be.	не слід.
+Quite frankly,	Чесно кажучи,
+it's a dangerous climate for curiosity right now. Please,	зараз для цікавості небезпечні часи. Будь ласка,
+Haven't you met the officer I told you about? I've contacted him about the matter, so you may meet him upstairs.	Ви не зустрілися з посадовцем, про якого я казав? Я вже зв'язався з ним щодо цієї справи, тож можете зустрітися з ним нагорі.
+Take care,	Бережіть себе,
+Rune-Midgardian.	мешканцю Rune-Midgard.
+You met him,	Ви з ним зустрілися,
+didn't you?	так?
+Enjoy your stay	Приємного перебування
+in Louyang!	в Louyang!
+If you have nothing to ask of me, please leave. This place is not	Якщо вам нічого в мене питати, будь ласка, йдіть. Це місце не
+a playground for adventurers.	ігровий майданчик для шукачів пригод.
+[Huang Zhishu]	[Хуан Чжишу]
+^666666*Mumble mumble*^000000	^666666*Бурмоче бурмоче*^000000
+^3355FFHe appears to be	^3355FFСхоже, він
+rummaging around for	порпається в якихось
+some documents and takes	документах і не звертає
+no notice of you.^000000	на тебе уваги.^000000
+Pass him.	Пройти повз нього.
+^666666*Mumble mumble...*^000000	^666666*Бурмоче бурмоче...*^000000
+Books contain the spirit and	Книжки містять дух та
+ideas of their authors. Any work of art can be considered a window into the soul of its creator.	ідеї своїх авторів. Будь-який твір мистецтва можна вважати вікном у душу його творця.
+Ah, I see....	А, зрозуміло....
+A book is more than a mere collection of pages and words are more than simple arrangements of letters that mean nothing.	Книжка — це більше, ніж просто набір сторінок, а слова — більше, ніж прості поєднання літер, що нічого не означають.
+For humans seeking to enrich their lives, books are an important part of their education, as books can impart various kinds of knowledge.	Для людей, що прагнуть збагатити своє життя, книжки — важлива частина освіти, бо вони дають різноманітні знання.
+Read as many books as you can. Without books and the knowledge	Читайте якомога більше книжок. Без книжок і знань
+of others, you'll never grasp the essense of life.	інших ви ніколи не збагнете суті життя.
+^3355FF*Rummage rummage...*^000000	^3355FF*Шурх шурх...*^000000
+A book is more than a mere collection of pages and words are more than simple arrangements of letters.	Книжка — це більше, ніж просто набір сторінок, а слова — більше, ніж прості поєднання літер.
+For humans seeking to enrich their lives, books are an important part of their education, as they can impart various kinds of knowledge.	Для людей, що прагнуть збагатити своє життя, книжки — важлива частина освіти, бо вони дають різноманітні знання.
+Read as many books as you can. Without books and the knowledge of others, you'll never grasp the essense of life.	Читайте якомога більше книжок. Без книжок і знань інших ви ніколи не збагнете суті життя.
+Please don't disturb me,	Будь ласка, не заважайте,
+I'm trying to study.	я намагаюся вчитися.
+I came to pick up my documents.	Я прийшов по свої документи.
+Apology accepted.	Вибачення прийнято.
+Oh I see, I see...	О, зрозуміло, зрозуміло...
+^3355FF*Rummage rummage...*	^3355FF*Шурх шурх...*
+You're the one I'm waiting for.	Ви той, на кого я чекаю.
+So what kind of document	То який документ
+Let's see, now.	Подивимося.
+Here it is. A few days ago, someone asked me for the same document,	Ось він. Кілька днів тому хтось просив у мене той самий документ,
+so I was able to find it again pretty easily. I hope it's useful to you.	тож я знову легко його знайшов. Сподіваюся, він вам знадобиться.
+I'm sorry but I don't think we have that one. You might want to check the name of the document once	Вибачте, але, здається, у нас такого немає. Можливо, вам варто ще раз перевірити назву документа
+more, and then ask me again.	і тоді спитати мене знову.
+Do you think I need to go outside more often? Well, I guess for some reason, I don't feel well. I guess I really should get some fresh air. ^666666*Yawn...*^000000	Думаєте, мені треба частіше виходити надвір? Що ж, чомусь мені недобре. Мабуть, справді варто подихати свіжим повітрям. ^666666*Позіх...*^000000
+But you should get out more often yourself! It's not a good idea to always stay home. If you don't get some exercise when you're young,	Але вам самим варто частіше виходити! Недобре весь час сидіти вдома. Якщо замолоду не займатися фізичними вправами,
+it could affect your health later.	це може позначитися на здоров'ї згодом.
+^3355FF* Wait a minute! *	^3355FF* Хвилинку! *
+You're carrying too many items with you. Please put some of your items into your Kafra Storage and try again. ^000000	У вас забагато предметів. Будь ласка, покладіть частину речей у Kafra Storage і спробуйте знову. ^000000
+It seems there's something inside of this stack. It might be a good idea to rummage around to see if you can find something.^000000	Схоже, у цьому стосі щось є. Може, варто в ньому порпатися й пошукати.^000000
+*Rummage rummage*	*Шурх шурх*
+You found a medicine.^000000	Ти знайшов ліки.^000000
+You found it...?!	Ти знайшов...?!
+Bah, I can't believe it!	Тю, не можу повірити!
+You're just lucked out!	Тобі просто пощастило!
+^666666*Grumble grumble*^000000	^666666*Бурчить бурчить*^000000
+You didn't find anything.^000000	Ти нічого не знайшов.^000000
+I told you! It's not too late, why don't you do me the favor I asked? I'm only asking you once!	Я ж казав! Ще не пізно, чому б вам не зробити ту послугу, про яку я просив? Прошу лише раз!
+You didn't find anything. You decided to give up your search.^000000	Ти нічого не знайшов. Ти вирішив припинити пошуки.^000000
+^3355FFThere are many things piled up to the ceiling. Since there's too many things jumbled together, it doesn't look like it's possible that you'll find anything here.^000000	^3355FFТут до стелі навалено багато речей. Оскільки все так переплутано, схоже, тут нічого не знайти.^000000
+Hey, don't touch anything! If you mess anything up, you've gotta pile it up again, got it? If you don't want to clean up after yourself, don't make a mess!	Гей, нічого не чіпайте! Якщо щось розкидаєте, доведеться все знову складати, ясно? Якщо не хочете за собою прибирати, не робіть безладу!
+^3355FF* Wait a minute !! *	^3355FF* Хвилинку !! *
+You're carrying too many items with you. Please put some of your items into your Kafra Storage and try again.^000000	У вас забагато предметів. Будь ласка, покладіть частину речей у Kafra Storage і спробуйте знову.^000000
+It seems there's something inside of this stack. You decide to rummage around to see if you can find anything.^000000	Схоже, у цьому стосі щось є. Ти вирішуєш у ньому порпатися й пошукати.^000000
+I can't believe it!	Не можу повірити!
+You just lucked out.	Тобі просто пощастило.
+It's not too late for you	Ще не пізно
+to do the favor I asked.	зробити ту послугу, про яку я просив.
+I'm only asking you once!	Прошу лише раз!
+^3355FFThere are many things piled up to the ceiling. Since there is too much stuff jumbled together, it doesn't seem possible that you'll find anything in this stack.^000000	^3355FFТут до стелі навалено багато речей. Оскільки все так переплутано, схоже, у цьому стосі нічого не знайти.^000000
+I told you! Now stop bugging me and leave now! I don't wanna deal with someone who won't trust me.	Я ж казав! А тепер годі мені набридати й ідіть! Не хочу мати справи з тим, хто мені не довіряє.
+^3355FF * Wait a minute! *	^3355FF * Хвилинку! *
+Right now, you are carrying too many items with you. Please place some of your items into Kafra Storage and try again.^000000	Зараз у вас забагато предметів. Будь ласка, покладіть частину речей у Kafra Storage і спробуйте знову.^000000
+[Nagash Arses]	[Нагаш Арсес]
+It's been 40 years since I came here. Hahaha, but it doesn't feel like it's been that long.	Минуло 40 років, відколи я тут. Ха-ха-ха, а здається, що не так уже й давно.
+In the past, I was one of the	Колись я був одним із
+most renowned experts in the use	найвідоміших знавців використання
+of poison. I even created a martial art based on its use, and formed my own martial arts organization.	отрут. Я навіть створив бойове мистецтво на їхній основі й заснував власну школу бойових мистецтв.
+Now, those memories	Тепер ці спогади
+don't even seem real	навіть не здаються справжніми.
+anymore. This poem is	Цей вірш —
+all I can remember...	усе, що я пам'ятаю...
+As I lay in bed looking	Лежачи в ліжку, дивлюся
+up at the moonlight	на місячне світло,
+It looks like the	Воно схоже на
+frost on the ground.	іній на землі.
+I lift head up to look	Підводжу голову, щоб глянути
+at the bright moon,	на ясний місяць,
+I lower my head	Опускаю голову,
+feeling homesick.	сумуючи за домом.
+Ask about the poem.	Спитати про вірш.
+Ask about his hometown.	Спитати про його рідний край.
+Ask about use of Poison.	Спитати про використання отрути.
+Ask about his situation.	Спитати про його становище.
+Ah, have you	А, ти
+head of this poem?	чув цей вірш?
+As I grow older, my	Що старшим я стаю, то
+memory also grows worse,	гірша в мене пам'ять,
+but I really like this poem	але я дуже люблю цей вірш
+and don't want to forget it.	й не хочу його забути.
+I hope you don't	Сподіваюся, ти не
+mind helping me	проти допомогти мені
+memorize this poem...	запам'ятати цей вірш...
+'^3355FFAs I lay^000000 ^3355FFlooking up at the moonlight^000000.' In this first line, what word should be in [ ]?	«^3355FFЛежачи^000000 ^3355FF, дивлюся на місячне світло^000000». Яке слово має бути в [ ] у цьому першому рядку?
+on the ground	на землі
+with you	з тобою
+in bed	в ліжку
+in the stars	серед зірок
+'^3355FFIt looks like the^000000 ^3355FFon the ground^000000.' In the second line, which word should be in [ ]?	«^3355FFВоно схоже на^000000 ^3355FFна землі^000000». Яке слово має бути в [ ] у другому рядку?
+frost	іній
+dew	росу
+pebbles	камінці
+snow	сніг
+Now to see if you see really understand the poem. It's no use to just know the words. They must be a part of you as well.	Тепер перевіримо, чи ти справді розумієш вірш. Мало просто знати слова. Вони мають стати частиною тебе.
+How would you describe the overall mood and tone of the speaker of this poem?	Як би ти описав загальний настрій і тон оповідача цього вірша?
+Romantic	Романтичний
+Wistful	Тужливий
+Regretful	Сповнений жалю
+Passionate	Пристрасний
+What do you think is the	Яка, на твою думку,
+major theme of this poem?	головна тема цього вірша?
+Tragedy	Трагедія
+Separation	Розлука
+Love	Кохання
+Revenge	Помста
+Buddy Cop Film	Поліцейський бойовик
+Ha ha ha! You understand this poem well! Now, would you repeat the first line for me again?	Ха-ха-ха! Ти добре розумієш цей вірш! А тепер повтори мені ще раз перший рядок?
+When I lay in bed looking up at the moon light	Коли я лежав у ліжку, дивлячись на місячне сяйво
+When I lay in bed thinking of the moon light	Коли я лежав у ліжку, думаючи про місячне світло
+As I lay in bed looking up at the moonlight	Лежачи в ліжку, дивлюся на місячне світло
+As I lay in bed thinking of the moonlight	Лежачи в ліжку, думаю про місячне світло
+As I lay in bed thinking of the moon light	Лежачи в ліжку, думаю про місячне сяйво
+Thank you for your time,	Дякую за твій час,
+youngster. Oh, and this is	юначе. О, і це
+an old, famous poem written	старий славетний вірш, який написав
+by Li Tai Bai. You know that,	Лі Тай Бай. Ти ж це знаєш,
+'^3355FFI lower my head feeling^000000 [ ].' Which word should be in [ ]?	«^3355FFОпускаю голову,^000000 [ ]». Яке слово має бути в [ ]?
+homesick.	сумуючи за домом.
+drowsy	сонний
+loneliness.	самотність.
+heartbroken.	з розбитим серцем.
+Now to see if you see really understand the poem. It's no use to just know the words. To know this poem by heart is to truly take it to heart.	Тепер перевіримо, чи ти справді розумієш вірш. Мало просто знати слова. Знати цей вірш напам'ять — означає справді прийняти його в серце.
+According to the poem,	Згідно з віршем,
+where is the location	де перебуває
+of the speaker as he is	оповідач, коли він
+gazing at the moon?	дивиться на місяць?
+In his hometown.	У рідному краї.
+In jail.	У в'язниці.
+In the depths of the cosmos.	У глибинах космосу.
+In bed.	У ліжку.
+Although this poem is only four lines long, its structure can be easily classified. How would you describe this poem's structure?	Хоча цей вірш має лише чотири рядки, його будову легко класифікувати. Як би ти описав будову цього вірша?
+Why, it's a sonnet.	Та це ж сонет.
+It's prose with erratic caesuras.	Це проза з хаотичними цезурами.
+It's a quatrain, of course.	Це катрен, звісно.
+Iambic pentameter?	Ямбічний пентаметр?
+It looks like the frost on the ground	Воно схоже на іній на землі
+It looks like an icicle on the ground	Воно схоже на бурульку на землі
+It looks as though shining	Воно схоже на сяйво
+It looks like the frost in the sky	Воно схоже на іній у небі
+Now to see if you see really understand the poem. It's not enough to just know the words. You must know what they truly mean.	Тепер перевіримо, чи ти справді розумієш вірш. Мало просто знати слова. Ти маєш знати, що вони насправді означають.
+In the first two lines, what two images are being linked by the poet?	Які два образи поєднує поет у перших двох рядках?
+Bed and ground	Ліжко й земля
+Frost and hometown	Іній і рідний край
+Gloomy	Похмурий
+Smokey	Димний
+Moonlight and frost	Місячне світло й іній
+In this land, the image of the moon often appears in poems expressing separation, longing and homesickness. Why would gazing at the moon offer comfort?	У цьому краї образ місяця часто з'являється у віршах про розлуку, тугу й сум за домом. Чому споглядання місяця дає розраду?
+The rabbit on the moon grants wishes.	Кролик на місяці виконує бажання.
+Its sheer beauty eases any anxiety.	Сама його краса заспокоює будь-яку тривогу.
+Because it wanes and waxes.	Бо він убуває й зростає.
+All places and peoples share the same moon.	Усі краї й народи бачать один і той самий місяць.
+Ha ha ha! You understand this poem well! Now, would you repeat the third line for me again?	Ха-ха-ха! Ти добре розумієш цей вірш! А тепер повтори мені ще раз третій рядок?
+I look up at the bright moon	Я дивлюся на ясний місяць
+I lift my head to look at the bright moon	Підводжу голову, щоб глянути на ясний місяць
+I turn my head to look at the bright moon	Повертаю голову, щоб глянути на ясний місяць
+I face the bright moon	Я обертаюся до ясного місяця
+'^3355FFIt looks like the^000000 ^3355FFon the ground^000000.' In the second line,	«^3355FFВоно схоже на^000000 ^3355FFна землі^000000». У другому рядку
+which word should be in [ ]?	яке слово має бути в [ ]?
+'^3355FFI lift my^000000 ^3355FFto look at the bright moon^000000.' In the third line, which word should be in [ ]?	«^3355FFПідводжу^000000 ^3355FF, щоб глянути на ясний місяць^000000». Яке слово має бути в [ ] у третьому рядку?
+eyes	очі
+head	голову
+gaze	погляд
+sights	зір
+Now to see if you see really understand the poem. It's no	Тепер перевіримо, чи ти справді розумієш вірш. Мало
+use to just know the words. They must be a part of you as well.	просто знати слова. Вони мають стати частиною тебе.
+What do you think is the major theme of this poem?	Яка, на твою думку, головна тема цього вірша?
+Why might be one reason why the bright moonlight looks like frost on the ground to the poet?	Чому, можливо, ясне місячне світло здається поетові інеєм на землі?
+He's looking through a frosty window.	Він дивиться крізь замерзле вікно.
+A bright moon glimmers like icicles.	Ясний місяць виблискує, як бурульки.
+He's homesick, so the moonlight looks cold	Він сумує за домом, тож місячне світло здається холодним
+It's called 'poetic license.'	Це називається «поетична вольність».
+Ha ha ha! You understand this poem well! Now, would you repeat the last line for me again?	Ха-ха-ха! Ти добре розумієш цей вірш! А тепер повтори мені ще раз останній рядок?
+I cry for my home town.	Я плачу за рідним краєм.
+I lower my head feeling homesick.	Опускаю голову, сумуючи за домом.
+I miss my home town.	Я сумую за рідним краєм.
+I sob feeling homesick.	Я ридаю, сумуючи за домом.
+Are you asking me	Ти питаєш мене
+about my hometown...?	про мій рідний край...?
+As a Rune-Midgardian,	Як мешканець Rune-Midgard,
+I'm sure you've at least	ти, певен, принаймні
+heard of Morroc...	чув про Morroc...
+A city built in the middle of the desert, its founders had to combat the harsh and unforgiving forces of nature everyday.	Місто, збудоване посеред пустелі; його засновникам щодня доводилося боротися з суворими й безжальними силами природи.
+Yeah, the blazing sun never	Так, палюче сонце, здається, ніколи
+seems to leave, and it's a dry,	не зникає, і це суха
+desert area, but people still	пустельна місцевість, але люди все одно
+manage to live there.	примудряються там жити.
+Ah~ I miss Morroc, my hometown.	А-ах~ Я сумую за Morroc, моїм рідним містом.
+I used to be a member of the Assassin organization known as the 'Canine of Desert.' Long ago, I was their poison expert.	Колись я був членом організації Assassin, відомої як «Canine of Desert». Колись давно я був у них знавцем отрут.
+Tell him news of Morroc.	Розповісти йому новини з Morroc.
+Info about 'Canine of Desert'.	Інформація про «Canine of Desert».
+Just listen.	Просто слухати.
+Hm? Do you have recent news of Morroc?	Гм? У тебе є свіжі новини з Morroc?
+Yeah, I've got some news you might be interested in.	Так, у мене є новини, які вас можуть зацікавити.
+Ah, I see. Thank you for the news. Now, let me continue my story.	А, зрозуміло. Дякую за новини. А тепер дозволь мені продовжити розповідь.
+I see! You just said,	Зрозуміло! Ти щойно сказав,
+telling me the news.	розповідаючи мені новини.
+I just told you what 'Canine of Desert' is. Now you tell me what it is. If you were listening, you would be able to.	Я щойно розповів тобі, що таке «Canine of Desert». Тепер ти скажи мені, що це. Якщо ти слухав, то зможеш.
+Correct. You listened to me very well. They are Assassins. Assassins that were abandoned by society.	Правильно. Ти дуже добре мене слухав. Вони — Assassin. Assassin, яких відкинуло суспільство.
+'Canine of Desert' is the name of that Assassin organization. Don't forget that.	«Canine of Desert» — назва тієї організації Assassin. Не забувай цього.
+Bah! I forgot what I was just talking about! This bad memory of mine frustrates me so much!	Тю! Я забув, про що щойно говорив! Ця моя погана пам'ять так мене дратує!
+How could you not know what the 'Canine of Desert' is?! Just how long have you been an Assassin?!	Як ти можеш не знати, що таке «Canine of Desert»?! Скільки ж ти вже Assassin?!
+You're supposed to be aware of your origins and your colleagues! Oh, the shame...	Ти маєш знати своє походження й своїх колег! Ох, яка ганьба...
+Well, I suppose I can't blame you for not knowing or remembering. When you get the chance, find someone wearing a purple suit...	Що ж, мабуть, я не можу тебе винуватити за те, що ти не знаєш чи не пам'ятаєш. Коли буде нагода, знайди когось у фіолетовому костюмі...
+Any Assassin worth his salt should know what the 'Canine of Desert' is.	Кожен поважний Assassin має знати, що таке «Canine of Desert».
+Now how did I becoming interested in the use of poison...?	То як же я зацікавився використанням отрути...?
+I tried many things to develop my poison skills when I was young.	Замолоду я багато чого пробував, щоб розвинути свої навички з отрутами.
+I tried to extract poison from Muka's needles and from purple mushrooms. Eventually, I became	Я пробував добувати отруту з голок Muka й фіолетових грибів. Зрештою завдяки своїм зусиллям я став
+an expert of toxins from my efforts.	знавцем токсинів.
+One time I even injected	Якось я навіть увів
+a poison into my own body	отруту у власне тіло,
+to fully test it. Yeah...	щоб повністю її перевірити. Так...
+It almost killed me.	Мене це мало не вбило.
+I was recognized as the man who	Мене визнали людиною,
+was most highly skilled in the use of poison in the 'Canine of Desert,' and I was sent on the most crucial and dangerous missions.	яка найвправніше володіє отрутою в «Canine of Desert», і мене посилали на найважливіші й найнебезпечніші місії.
+One day, I was hired by the Alberta Merchant Guild to assassinate an enemy that had been threatening them. However, I never got to complete that mission.	Якось мене найняла Торгова гільдія Alberta, щоб убити ворога, який їм загрожував. Однак я так і не виконав ту місію.
+While I was on the ship to procceed with my mission, we encountered heavy wind and waves and the ship sank. I believe I was the only survivor of that accident.	Поки я плив кораблем на місію, ми потрапили в сильний вітер і хвилі, і корабель затонув. Гадаю, я був єдиним, хто вижив у тій катастрофі.
+I was floated helplessly on the ocean and somehow managed	Мене безпорадно носило океаном, і якось мені вдалося
+to arrive here, in Louyang. That was forty years ago.	дістатися сюди, до Louyang. Це було сорок років тому.
+It seemed that my arrival was rather timely. Louyang was intruded by huge mobs of dangerous monsters that were even able to infiltrate the Castle of the Dragon.	Схоже, я прибув дуже вчасно. На Louyang напали величезні орди небезпечних монстрів, які навіть змогли проникнути до Замку Дракона.
+Since I was one of the best Assassins of the 'Canine of Desert,' I did far more than my share of monster killing.	Оскільки я був одним із найкращих Assassin «Canine of Desert», я вбив набагато більше монстрів, ніж належало.
+It was on the battlefield that	Саме на полі бою
+I met Bai Long who is now lord of this town. But back then, he was known as the 'Street Knight.'	я зустрів Бай Луна, який тепер владика цього міста. Але тоді його знали як «Вуличного лицаря».
+I remember seeing him surrounded	Пам'ятаю, як бачив його в оточенні
+by enemies, and I dove into thick of battle to keep him from getting killed. We fought back to back and managed to stay alive back then.	ворогів, і я кинувся в гущу бою, щоб його не вбили. Ми билися спина до спини й тоді вижили.
+You have to understand that it's not easy to let someone back you	Ти маєш розуміти, що нелегко дозволити комусь прикривати тобі спину
+up in battle unless there's a solid trust. Those fights... were the greatest moments in my life.	в бою без міцної довіри. Ті бої... були найкращими моментами в моєму житті.
+Sadly, many of our comrades,	На жаль, багато наших товаришів,
+all of them respectable and highly skilled martial artists, fell in battle. The number of monsters we had to contend with was just overwhelming.	усі шановані й надзвичайно вправні майстри бойових мистецтв, полягли в бою. Кількість монстрів, з якими нам доводилося битися, була просто нездоланною.
+Still, I managed to continue my poison research, even during those tough times. I studied medicine in this town and was able use that knowledge to enhance my understanding of poisons.	І все ж я примудрявся продовжувати дослідження отрут навіть у ті важкі часи. Я вивчав медицину в цьому місті й зміг використати ці знання, щоб поглибити своє розуміння отрут.
+I created a new skill based on all of my knowledge, and learned how	Я створив нову навичку на основі всіх своїх знань і навчився
+to put poison on weapons.	наносити отруту на зброю.
+I even learned martial arts in Louyang, and combined that	Я навіть вивчив бойові мистецтва в Louyang і поєднав ці
+knowledge with my poison expertise to create my own unique fighting style.	знання зі своєю майстерністю з отрут, щоб створити власний унікальний стиль бою.
+Well, that's my story.	Що ж, така моя історія.
+But now, I just miss my	Але тепер я просто сумую
+home town. I miss the heat	за рідним містом. Сумую за спекою
+of the desert and the glare	пустелі й сяйвом
+of the blazing sun...	палючого сонця...
+Ah, Morroc.	А-ах, Morroc.
+That name brings	Ця назва навіює
+back memories of	спогади про те, як я
+being an Assassin	був Assassin
+in the 'Canine of Desert.'	у «Canine of Desert».
+I wish I could see	Хотів би я побачити
+Morroc just once before I die.	Morroc хоч раз перед смертю.
+Ask about 'Canine of Desert.'	Спитати про «Canine of Desert».
+you want to say?	ти хочеш сказати?
+I have news	У мене є новини
+of Morroc...	з Morroc...
+telling me that.	що розповів мені це.
+I see!	Зрозуміло!
+I just told you what 'Canine of Desert.' If you can't remember what I just told you, it's no use for me to explain further. You go ahead and tell me what it is.	Я щойно розповів тобі, що таке «Canine of Desert». Якщо ти не пам'ятаєш, що я щойно казав, немає сенсу пояснювати далі. Ану скажи мені сам, що це.
+Canine of Desert	«Canine of Desert»
+is the name of an	— це назва
+Assassin organization.	організації Assassin.
+Do not forget that.	Не забувай цього.
+Did you just say you	Ти щойно сказав, що
+want to learn about the	хочеш навчитися
+use of poison?	використанню отрути?
+Why do you want	Навіщо тобі
+to learn about it?	це вивчати?
+Even if I wanted to	Навіть якби я хотів
+teach, I'm too old to	навчати, я надто старий, щоб
+remember everything	все чітко
+clearly...	пам'ятати...
+Go find my last disciple,	Знайди мого останнього учня,
+^0000FFSong Zhi Du^000000, as he may tell you something useful. He's working at the doctor's office. If it weren't for him, I'd be starving now.	^0000FFSong Zhi Du^000000, він може розповісти тобі щось корисне. Він працює в лікарському кабінеті. Якби не він, я б зараз голодував.
+You're asking me how	Ти питаєш мене, як
+things came to be like	усе дійшло до
+this? Life used to be good.	такого? Колись життя було гарним.
+As I told you, I distinguished myself in the battles with monsters. I was rewarded with Louyang citizenship and given	Як я вже казав, я відзначився в битвах із монстрами. Мене нагородили громадянством Louyang і
+gifts of money.	грошовими дарунками.
+I was invited to join a martial arts organization that specialized in the use of poison. I joined them, excited about further broadening my knowledge.	Мене запросили до школи бойових мистецтв, що спеціалізувалася на використанні отрути. Я приєднався до них, у захваті від можливості розширити свої знання.
+I was stunned by the enormous body of knowledge about toxins that they provided. I tried to learn as much as I could so I could develop my own, unique poisoning skills.	Мене приголомшив величезний обсяг знань про токсини, які вони надали. Я намагався вивчити якомога більше, щоб розвинути власні унікальні навички з отрутами.
+As I studied with them, together we started to clear the town of the remaining monsters. Can you guess the results of our efforts to clean up the city?	Навчаючись із ними, ми разом почали очищати місто від решти монстрів. Чи вгадаєш ти, якими були результати наших зусиль?
+It must have been good.	Мабуть, добрими.
+I guess it was okay?	Мабуть, так собі?
+I don't know, but how did it go?	Не знаю, а як усе пройшло?
+Did you even listen to me? It's no use talking to you if you don't even care about what I have to say.	Ти взагалі мене слухав? Немає сенсу говорити з тобою, якщо тобі байдуже, що я кажу.
+I'm sorry for keeping you from what you wanted to do. Take care of yourself, youngster.	Вибач, що відволік тебе від твоїх справ. Бережи себе, юначе.
+You're right!	Твоя правда!
+We got rid of every	Ми позбулися всіх
+single monster in the city!	до одного монстрів у місті!
+Just okay...?	Так собі...?
+I don't think you realized how powerful we were back then! Eh...	Не думаю, що ти розумієш, які ми тоді були могутні! Е-е...
+Sorry for keeping you from what you wanted to do. Take care of yourself, youngster.	Вибач, що відволік тебе від твоїх справ. Бережи себе, юначе.
+We got rid of every single monster in the city!	Ми позбулися всіх до одного монстрів у місті!
+We managed to eliminate every monster that was wandering around Louyang. At the time, we were the only people brave enough to take on this sort of task.	Нам вдалося знищити всіх монстрів, що блукали Louyang. На той час лише ми були досить хоробрі, щоб узятися за таке.
+Unfortunately, other martial arts organizations grew envious of our success, insisting that we were dishonorable for using poison to attack our enemies.	На жаль, інші школи бойових мистецтв позаздрили нашому успіху й наполягали, що ми чинимо безчесно, атакуючи ворогів отрутою.
+Although we can accept criticism for our use of poison, we were finally blamed for something we never would have done.	Хоча ми можемо прийняти критику за використання отрути, зрештою нас звинуватили в тому, чого ми ніколи б не зробили.
+Someone put poison into a meal which was eaten by a son of the lord and then falsely accused us!	Хтось підсипав отруту в їжу, яку з'їв син владики, а потім неправдиво звинуватив нас!
+In the end, our organization was disbanded and I was put in jail.	Зрештою нашу школу розпустили, а мене кинули до в'язниці.
+I suffered through much to escape from prison...	Я чимало натерпівся, щоб утекти з в'язниці...
+However, because of all the injuries I've had to endure in jail and in my escape attempts,	Однак через усі каліцтва, яких я зазнав у в'язниці й під час спроб утечі,
+I can no longer use my	я більше не можу використовувати
+martial arts.	свої бойові мистецтва.
+Even to this day, the police are hounding after me. I really want to tell the lord of Louyang that I'm innocent, but it may be	Навіть досі поліція полює на мене. Я дуже хочу сказати владиці Louyang, що я невинний, але, мабуть,
+too late now...	вже надто пізно...
+I don't want	Я не хочу
+to talk about that.	про це говорити.
+Let's not talk about it.	Не будемо про це.
+Grin at him.	Усміхнутися йому.
+Lament for his grief.	Поспівчувати його горю.
+Reprove him.	Дорікнути йому.
+Listen to the poem again.	Послухати вірш ще раз.
+Show him a sad look.	Сумно на нього подивитися.
+Yeah, I don't blame you.	Так, я тебе не винуватитиму.
+I know I look stupid. Legally,	Я знаю, що виглядаю дурнем. Юридично
+I'm a criminal after all.	я все-таки злочинець.
+I don't any friends and	У мене немає друзів, і
+there's no one I can trust.	нема кому довіритися.
+How can you sympathize?	Як ти можеш співчувати?
+I doubt anyone has had	Сумніваюся, що хтось мав
+experiences that are	досвід, набагато
+much worse than mine...	гірший за мій...
+Wha--? I haven't wronged you in any way! Why must you be so mean to an old man? You don't even know half of what I've had to go through.	Що--? Я нічим тебе не скривдив! Чому ти мусиш бути таким злим до старого? Ти навіть половини не знаєш того, що мені довелося пережити.
+Do you miss your hometown	Ти сумуєш за рідним краєм
+as much as I do? I'm envious	так само, як я? Я заздрю
+of you, youngster. You have	тобі, юначе. Ти маєш
+the freedom to go	свободу йти
+wherever you want.	куди забажаєш.
+I'm a wanted criminal.	Я розшукуваний злочинець.
+Even if I were free to	Навіть якби я міг вільно
+travel, I may not have	подорожувати, мені, може, забракло б
+the strength to try.	сил спробувати.
+Let's not talk about this any longer. It's reminding me of	Не будемо більше про це. Це нагадує мені
+my worst memories.	мої найгірші спогади.
+Ah, you look just like I did when	А, ти схожий на мене, коли
+I was young. It seems you know	я був молодим. Схоже, ти знаєш
+a little something about poison.	дещо про отруту.
+It seems you haven't	Схоже, ти ще не
+perfected your knowledge yet,	вдосконалив свої знання.
+though. Oh well, I doubt I can	Ну що ж, навряд чи я зможу
+pinpoint what you need to master.	визначити, що тобі треба опанувати.
+I'm too old to remember anything. Ha ha ha. Maybe if I saw something related to poison, I might remember something...	Я надто старий, щоб щось пам'ятати. Ха-ха-ха. Може, якби я побачив щось пов'язане з отрутою, то щось би й пригадав...
+No, no...	Ні, ні...
+I think I'm too old	Думаю, я надто старий,
+to remember anything.	щоб щось пам'ятати.
+Anything at all.	Хоч щось.
+If you wish to talk about poison, you'd better go to the doctor's office. My last disciple is	Якщо хочеш поговорити про отруту, краще йди до лікарського кабінету. Мій останній учень
+working there.	працює там.
+Now, let me rest.	А тепер дай мені відпочити.
+I am very tired.	Я дуже втомився.
+I... I hope he doesn't	Я... Сподіваюся, він не
+have any bad intentions...	має лихих намірів...
+Aren't you the youngster	Хіба ти не той юнак,
+I talked to a while ago?	з яким я говорив нещодавно?
+Did you get a chance	Чи вдалося тобі
+to meet my disciple?	зустрітися з моїм учнем?
+How was he?	Як він?
+He was sick all the time when he was young, so he worried me a lot. But now I'm proud of him and he's doing as well just any other fine young man.	Замолоду він постійно хворів, тож я дуже за нього хвилювався. Але тепер я ним пишаюся, і він має такий самий успіх, як будь-який інший гарний юнак.
+I am living only for him,	Я живу лише заради нього
+and hope that he becomes a great healer someday. Recently, I've found that my sole comfort is in treating diseases for other people...	й сподіваюся, що колись він стане великим цілителем. Останнім часом я знайшов, що єдина моя втіха — лікувати хвороби інших людей...
+You look pale...	Ти блідий...
+I want to talk about your diciple.	Я хочу поговорити про вашого учня.
+I don't feel good.	Мені недобре.
+But take care	Але бережи
+of yourself.	себе.
+You better enjoy your physical strength when you're young. When you're my age, it's tough to regain your health once you lose it.	Тобі краще насолоджуватися фізичною силою, поки ти молодий. У моєму віці важко повернути здоров'я, коли його втратиш.
+Did something happen to him?	З ним щось сталося?
+I've been worried since he hasn't come to visit me since you last came to speak with me.	Я хвилююся, бо він не навідував мене відтоді, як ти востаннє приходив поговорити зі мною.
+Give him Poison Bottle.	Дати йому Poison Bottle.
+Cancel and go to 'Song Zhi Du.	Скасувати й піти до «Song Zhi Du».
+Huh!?	Га!?
+Isn't this...!?	Хіба це не...!?
+I've dreamed of creating	Я мріяв створити
+a poison of such potency!	отруту такої сили!
+W-where did you find this?	Д-де ти це знайшов?
+It's common nowadays.	Нині це звична річ.
+Explain to him what happened.	Пояснити йому, що сталося.
+Really...?	Справді...?
+Then someone	Тоді хтось
+finally figured it out.	нарешті це збагнув.
+I shared all of my knowledge with others, so I guess a doctor might have figured how to create this.	Я ділився всіма своїми знаннями з іншими, тож, мабуть, якийсь лікар міг додуматися, як це створити.
+Now I feel depressed	Тепер мені чомусь
+for some reason...	сумно...
+^3355FFYou tell Nagash Arses how	^3355FFТи розповідаєш Нагашу Арсесу, як
+Song Zhi Du created this Deadly Poison Bottle and his plan to get his revenge on the lord of Louyang.^000000	Song Zhi Du створив цю Deadly Poison Bottle і про його план помститися владиці Louyang.^000000
+Will you...	Чи...
+Will you excuse	Чи не залишиш
+me for a second...?	мене на секунду...?
+...Nothing much.	...Нічого особливого.
+I guess you don't know what is going on. I've heard some bad rumors about him, which is why I'm asking.	Мабуть, ти не знаєш, що відбувається. Я чув про нього погані чутки, тому й питаю.
+I hope he'll be fine.	Сподіваюся, з ним усе буде гаразд.
+After all, he's truly	Зрештою, у нього справді
+kind at heart.	добре серце.
+Oh, you don't?	О, тобі недобре?
+Well, that can happen	Що ж, таке буває
+sometimes when you're	іноді, коли ти
+in a foreign land for	надто довго на чужині.
+too long. I hope you	Сподіваюся, тобі
+feel better soon.	скоро покращає.
+Recently...	Останнім часом...
+I've been getting	У мене
+a bad feeling...	погане передчуття...
+I want to blame it	Я хочу списати це
+on my solitude, but...	на самотність, але...
+^3355FFNagash Arses. He is no longer a well-known Assassin or the martial arts organization of which he was once master has long since disbanded.^000000	^3355FFНагаш Арсес. Він уже не відомий Assassin, а школу бойових мистецтв, яку він колись очолював, давно розпустили.^000000
+^3355FFNow he is but a poor old man	^3355FFТепер він лише бідний старий,
+who is in anguish over his disciple. No matter what you say, he continues to talk about something totally unrelated, as if in a dream.^000000	що мучиться через свого учня. Хоч що ти кажеш, він говорить про щось зовсім стороннє, наче вві сні.^000000
+Youngster...	Юначе...
+I beg of you.	Благаю тебе.
+Please do not let him	Будь ласка, не дай йому
+bring any harm to the lord.	заподіяти зло владиці.
+If you cannot stop him,	Якщо не зможеш його зупинити,
+then please interrupt him	то, будь ласка, завадь йому
+from carrying out his plan.	здійснити свій план.
+I tried...	Я намагався...
+To convince myself	Переконати себе,
+that what I had heard	що те, що я чув, —
+were just ugly rumors.	лише гидкі чутки.
+I was wrong...	Я помилявся...
+I am pretty sure he's been asking you, as well as others, for aid. Even if you do not agree to carry out his plan, I'm sure he will find someone to poison Lord Bai Long.	Я майже певен, що він просив допомоги в тебе, як і в інших. Навіть якщо ти не погодишся виконати його план, певен, він знайде когось, хто отруїть Владику Бай Луна.
+There is only one way he can poison	Є лише один спосіб, яким він може отруїти
+the lord. He likes drinking, and has a favorite drink bottle he keeps with him all the time. You must get rid of his drink.	владику. Той любить випити й завжди тримає при собі улюблену пляшку з напоєм. Ти мусиш позбутися його напою.
+For my sake, as well	Заради мене, а також
+as that of my disciple,	заради мого учня,
+Louyang's leader must live...	владика Louyang мусить жити...
+I made it.	Я зробив це.
+You did?!	Справді?!
+Oh~ thank you,	О~ дякую тобі,
+Thank God I've	Слава Богу, що я
+lived this long.	дожив до цього.
+And... I just realized	І... Поки тебе не було, я дещо
+something while you away.	зрозумів.
+This is a journal that I have been writing for 15 years about my feelings of guilt, and what really happened in the past. I hope you can deliver this to the lord for me.	Це щоденник, який я пишу 15 років, про своє почуття провини й про те, що насправді сталося в минулому. Сподіваюся, ти передаси його владиці від мене.
+^3355FFYou obtained	^3355FFТи отримав
+^0000FFPoison King,	^0000FFPoison King,
+Nagash Arses' Jounal^000000.	Nagash Arses' Jounal^000000.
+can deliver this	можеш передати це
+to Lord Bai Long...	Владиці Бай Луну...
+^3355FFYou gave him the	^3355FFТи віддав йому
+^0000FFLetter from Bai Long^000000.	^0000FFLetter from Bai Long^000000.
+What's this...?	Що це...?
+Why, he's invited me	Та він запрошує мене
+to take the position of	обійняти посаду
+a government official!	урядовця!
+I'm truly grateful!	Я щиро вдячний!
+However, please let him	Однак, будь ласка, передай йому,
+know that I must respectfully decline his offer. I'm afraid that I may be a burden to him once again.	що я мушу шанобливо відмовитися від його пропозиції. Боюся, що можу знову стати йому тягарем.
+Please tell him that I wish to enjoy the rest of my life here. Also, there are people here	Будь ласка, скажи йому, що я хочу дожити решту життя тут. До того ж тут є люди,
+who still need me...	яким я досі потрібен...
+Thank you, youngster.	Дякую, юначе.
+You've stopped my disciple	Ти зупинив мого учня
+and helped me make up	й допоміг мені помиритися
+with an old friend...	зі старим другом...
+^3355FFNagash Arses put his palm on your back, and you can feel his strength flowing into you.^000000	^3355FFНагаш Арсес кладе долоню тобі на спину, і ти відчуваєш, як його сила перетікає в тебе.^000000
+^3355FFYou grow dizzy, but you also feel like you're becoming more powerful and gaining experience.^000000	^3355FFУ тебе паморочиться в голові, але водночас ти відчуваєш, що стаєш сильнішим і здобуваєш досвід.^000000
+^3355FFThen...	^3355FFПотім...

@@ -70271,3 +70271,603 @@ well recently. And what is wrong with this weather? I don't know what's going on
 Darn it!	Чёрт!
 I hate this	Ненавижу эту
 weather...!	погоду...!
+Um? Can I help	Хм? Чем могу
+you with anything?	вам помочь?
+I'm here to get something for the doctor...	Я пришёл кое-что взять для лекаря...
+I agree, the weather really is bad.	Согласен, погода правда ужасная.
+An errand for the doctor?	Поручение от лекаря?
+She must have run out of	Наверное, у неё снова закончились
+medicine again. Go ahead	лекарства. Идите
+and check the storage.	и проверьте склад.
+You can find the storage on	Склад вы найдёте с
+the opposite side of this building. There, you'll see a guy named Jiang Xiayou. Go ahead and ask him for the stuff you need.	противоположной стороны этого здания. Там увидите парня по имени Цзян Сяю. Попросите у него то, что вам нужно.
+Tell me about it. This weather keeps stressing me out. Damn,	И не говорите. Эта погода меня постоянно бесит. Чёрт,
+I don't think I'll live very long if I keep getting aggravated like	не думаю, что проживу долго, если и дальше буду так
+this by the weather...	злиться из-за погоды...
+I can't understand why outsiders continue to travel here to Louyang despite the weather. I'm also getting tired of keeping my business here. Sooner or later,	Не понимаю, почему чужаки всё ещё приезжают в Louyang, несмотря на погоду. Мне уже тоже надоело вести здесь дела. Рано или поздно
+I may have to leave.	мне, наверное, придётся уехать.
+What? He didn't give you the stuff you need? Huh, I guess you did something he didn't like. I can't help you if that's the case.	Что? Он не дал вам того, что нужно? Ха, наверное, вы сделали что-то, что ему не понравилось. Тогда я ничем не могу помочь.
+God, what is wrong with this weather?! I wish the Cloud God would bring the rainy season, but it doesn't seem possible.	Боже, что не так с этой погодой?! Хотел бы я, чтобы Бог Облаков принёс сезон дождей, но, похоже, это невозможно.
+^3355FF * Wait a moment!! *	^3355FF * Минутку!! *
+Currently you're over weight, so you cannot receive more items into your inventory. Please store some of your items into Kafra Storage and try again.^000000	Сейчас у вас перегруз, так что вы не можете получить больше предметов в инвентарь. Пожалуйста, положите часть вещей в Kafra Storage и попробуйте снова.^000000
+[Jiang Xiayou]	[Цзян Сяю]
+This is boring...	Скучно...
+So boring, it's ridiculous. I don't wanna waste any more time here, I've got important things to do...	Так скучно, что аж смешно. Не хочу тратить здесь больше времени, у меня важные дела...
+What, what are you doing here?	Что, что вы здесь делаете?
+If you don't need anything, you better get a move on.	Если вам ничего не нужно, лучше идите себе.
+Sorry about that.	Простите.
+It's hot, isn't it?	Жарко, правда?
+I'm on an errand for the doctor.	Я выполняю поручение лекаря.
+You don't mess with a person in this hot weather! Now, go away. Can't you see I'm busy!	В такую жару людей не трогают! А теперь уходите. Разве не видите, что я занят!
+You don't have to	Не нужно меня
+ask me that. I can feel	об этом спрашивать. Я и сам
+it for myself! Now, I got	это чувствую! А теперь у меня
+a bunch of things to take	куча дел,
+care of, so quit bugging me.	так что хватит мне надоедать.
+Damn, it's hot!	Чёрт, как жарко!
+Well, why didn't you	Ну, почему же вы
+say so? Let's see.	сразу не сказали? Посмотрим.
+Actually, could you help me	Вообще-то, не поможете ли вы мне
+out first? Don't worry, it's not so hard but it's pretty important for me. Once you help me out, I'll	сначала? Не волнуйтесь, это не так уж трудно, но для меня довольно важно. Как только поможете, я
+get you what you need.	дам вам то, что нужно.
+Um, what is it?	Э-э, а что именно?
+Sorry, I'm busy.	Простите, я занят.
+Cool, thanks. I have to go get	Круто, спасибо. Мне нужно взять
+some official documents from	несколько официальных документов в
+City Hall, but I can't leave this storage area since no one can take over my shift.	Ратуше, но я не могу покинуть склад, потому что меня некому заменить.
+So I want you to go get the documents from City Hall for me.	Так что я хочу, чтобы вы взяли для меня документы в Ратуше.
+I don't think it'll take much of your time.	Не думаю, что это займёт у вас много времени.
+Just go East from here	Просто идите отсюда на восток
+and look for the building that looks sort of like it was made in gauge form. That's City Hall.	и ищите здание, похожее на решётчатую конструкцию. Это Ратуша.
+I don't get why the government spent so much money making that building, but anyway, I hope you can do that for me.	Не понимаю, зачем правительство потратило столько денег на это здание, но как бы то ни было, надеюсь, вы это для меня сделаете.
+Oh, I almost forgot.	О, чуть не забыл.
+You have to ask for a specific type of document, so let me tell you right now.	Вам нужно попросить определённый тип документа, так что скажу вам сейчас.
+This is important,	Это важно,
+So don't forget this.	так что не забудьте.
+When the guy asks what you need, you tell him: '^ff0000Residence Transfer Application^000000.' Just like that.	Когда тот парень спросит, что вам нужно, скажите ему: '^ff0000Residence Transfer Application^000000'. Именно так.
+When the guy asks what you need, you tell him: '^ff0000Summer SAT Class Application^000000.' Got it?	Когда тот парень спросит, что вам нужно, скажите ему: '^ff0000Summer SAT Class Application^000000'. Поняли?
+When the guy asks what you need, you tell him: '^ff0000Sandy Dust Phenomenon Report^000000.' Easy, right?	Когда тот парень спросит, что вам нужно, скажите ему: '^ff0000Sandy Dust Phenomenon Report^000000'. Легко, правда?
+When the guy asks what you need, you tell him: '^ff0000Communication Proposal^000000.' Just like that?	Когда тот парень спросит, что вам нужно, скажите ему: '^ff0000Communication Proposal^000000'. Именно так?
+If you don't specify the	Если не укажете
+documents you need, they won't give you anything. So be careful and don't forget!	нужные документы, вам ничего не дадут. Так что будьте внимательны и не забудьте!
+Bah~!	Тьфу~!
+Forget it, then!	Тогда забудьте!
+The medicines you're looking for might be around here, so look around. If it weren't for the doctor, I wouldn't even let you hang around, you know that?	Лекарства, которые вы ищете, могут быть где-то здесь, так что поищите. Если бы не лекарь, я бы вас тут даже не терпел, знаете?
+Hah...	Ха...
+Sorry pal, you'll have to find the medicines on your own. A man's life is at stake, so I guess you oughta get a move on.	Прости, приятель, придётся тебе искать лекарства самому. На кону жизнь человека, так что лучше поторопись.
+Haven't you gone	Вы ещё не ходили
+to City Hall yet?	в Ратушу?
+Whaaaat a lazy ass.	Ну и лентя-а-ай.
+Shouldn't you hurry to get that medicine to the doc? We're talking a man's life at stake, that mean anything to you?	Разве вам не нужно поторопиться и отнести лекарства лекарю? На кону жизнь человека, это вам о чём-то говорит?
+I guess you're	Наверное, вы из тех,
+the forgetful type...	кто всё забывает...
+When the guy asks what	Когда тот парень спросит, что
+you need, you tell him:	вам нужно, скажите ему:
+'^ff0000Residence Transfer Application^000000.'	'^ff0000Residence Transfer Application^000000'.
+'^ff0000Summer SAT Class Application^000000.'	'^ff0000Summer SAT Class Application^000000'.
+'^ff0000Sandy Dust Phenomenon Report^000000'.	'^ff0000Sandy Dust Phenomenon Report^000000'.
+^ff0000Communication Proposal^000000.'	^ff0000Communication Proposal^000000'.
+Just like that.	Именно так.
+Now, go to it, tiger.	А теперь вперёд, тигр.
+You're lucky.	Вам повезло.
+Alright, go ahead.	Ладно, идите.
+Still, things have	Впрочем, всё
+become complicated...	усложнилось...
+^666666*Yawn~*^000000 I really hope the	^666666*Зевок~*^000000 Очень надеюсь, что
+weather gets better. Man, now why did I have to think about the heat? Now I'm all depressed...	погода улучшится. Блин, ну зачем я подумал о жаре? Теперь мне совсем грустно...
+Huh. I guess I should	Ха. Наверное, мне стоит
+take care of these things	разобраться с этими делами
+as soon as I can...	как можно скорее...
+Haven't you gone to City Hall yet? Whaaaaat a lazy ass.	Вы ещё не ходили в Ратушу? Ну и лентя-а-ай.
+If I were you, I'd hurry so I could get that medicine to the doc. A man's life is at stake here, that's gotta mean something to you!	Я бы на вашем месте поторопился, чтобы отнести лекарства лекарю. На кону жизнь человека, это должно что-то для вас значить!
+'^ff0000Sandy Dust Phenomenon Report^000000.'	'^ff0000Sandy Dust Phenomenon Report^000000'.
+'^ff0000Communication Proposal^000000.'	'^ff0000Communication Proposal^000000'.
+You finally brought it! Haha,	Наконец вы это принесли! Ха-ха,
+I just got everything you need, too. Let me see...	я как раз приготовил всё, что вам нужно. Посмотрим...
+Yup, this is it!	Да, это оно!
+^3355FF*Rummage rummage*	^3355FF*Шурх шурх*
+Sorry about	Простите за
+that. Hahaha~	это. Ха-ха-ха~
+Ah! Here you go. Even if it was kind of annoying to do, I guess	А! Вот, держите. Хоть это и немного раздражало, наверное,
+we gotta help each other, right? Alright then, I'll see ya around.	надо помогать друг другу, да? Ладно тогда, ещё увидимся.
+[Jin Chiyuan]	[Цзинь Чиюань]
+^666666*Yawn~*^000000	^666666*Зевок~*^000000
+Gosh, this hot weather is such	Боже, эта жара такая
+a pain. Oh? You look like a tourist. Are you enjoying your stay?	морока. О? Вы похожи на туриста. Вам здесь нравится?
+Although we've been having bad weather recently, there are many good places to visit in Louyang.	Хотя в последнее время погода плохая, в Louyang много хороших мест, которые стоит посетить.
+I hope you have a good time.	Надеюсь, вы хорошо проведёте время.
+Hm? A Rune-Midgardian?	Хм? Житель Rune-Midgard?
+Now, how may I help you?	Итак, чем могу помочь?
+I need a document.	Мне нужен документ.
+I just dropped by.	Я просто зашёл.
+Ah, you do?	А, правда?
+Unfortunately, there are many people waiting in line to procure government forms, so it will take	К сожалению, много людей стоит в очереди за правительственными бланками, так что обработка вашего запроса
+a while to handle your request.	займёт некоторое время.
+^333333*Whispers*	^333333*Шёпотом*
+Well, there is a way that you can, shall we say, expediate our processing of your request...^000000	Что ж, есть способ, которым вы можете, скажем так, ускорить обработку вашего запроса...^000000
+Huh? Come again?	А? Повторите?
+A little zeny to cut the red tape, eh?	Немного zeny, чтобы обойти бюрократию, а?
+^666666*Ahem!*^000000 Nothing.	^666666*Кхм!*^000000 Ничего.
+Nothing of importance. Now, I'm very busy, so if you would go fill the application over there...	Ничего важного. А теперь я очень занят, так что если вы заполните заявление вон там...
+Good lord,	Боже милостивый,
+what are you thinking?	что вы себе думаете?
+What am I, a beggar?!	Я что, нищий?!
+That's a poor excuse	Это жалкое подобие
+for a bribe!	взятки!
+I mean...	То есть...
+How dare you bribe an officer of the law! I hope other outsiders are not like you! Please leave immediately!	Как вы смеете давать взятку должностному лицу! Надеюсь, другие чужаки не такие, как вы! Пожалуйста, немедленно уходите!
+That's not what I meant,	Я имел в виду не это,
+but if you insist on donating to our government...	но если вы настаиваете на пожертвовании нашему правительству...
+^666666*Whispers*^000000	^666666*Шёпотом*^000000
+^333333When you go up stairs, another officer will give you the document you want.^000000 ^666666*Ahem*^000000 Louyang thanks you!	^333333Когда подниметесь наверх, другой чиновник даст вам нужный документ.^000000 ^666666*Кхм*^000000 Louyang вас благодарит!
+Good lord, what are you thinking? What am I, a beggar?! That's a poor excuse for a bribe!	Боже милостивый, что вы себе думаете? Я что, нищий?! Это жалкое подобие взятки!
+Let me tell you that this is not a good time for tourists. I hope you don't wander into places you're	Должен сказать, что сейчас не лучшее время для туристов. Надеюсь, вы не забредёте туда, куда вам
+not supposed to be.	не следует.
+Quite frankly,	Честно говоря,
+it's a dangerous climate for curiosity right now. Please,	сейчас для любопытства опасные времена. Пожалуйста,
+Haven't you met the officer I told you about? I've contacted him about the matter, so you may meet him upstairs.	Вы не встретились с чиновником, о котором я говорил? Я уже связался с ним по этому делу, так что можете встретиться с ним наверху.
+Take care,	Берегите себя,
+Rune-Midgardian.	житель Rune-Midgard.
+You met him,	Вы с ним встретились,
+didn't you?	да?
+Enjoy your stay	Приятного пребывания
+in Louyang!	в Louyang!
+If you have nothing to ask of me, please leave. This place is not	Если вам нечего у меня спросить, пожалуйста, уходите. Это место не
+a playground for adventurers.	игровая площадка для искателей приключений.
+[Huang Zhishu]	[Хуан Чжишу]
+^666666*Mumble mumble*^000000	^666666*Бормочет бормочет*^000000
+^3355FFHe appears to be	^3355FFПохоже, он
+rummaging around for	роется в каких-то
+some documents and takes	документах и не обращает
+no notice of you.^000000	на тебя внимания.^000000
+Pass him.	Пройти мимо него.
+^666666*Mumble mumble...*^000000	^666666*Бормочет бормочет...*^000000
+Books contain the spirit and	Книги содержат дух и
+ideas of their authors. Any work of art can be considered a window into the soul of its creator.	идеи своих авторов. Любое произведение искусства можно считать окном в душу его создателя.
+Ah, I see....	А, понятно....
+A book is more than a mere collection of pages and words are more than simple arrangements of letters that mean nothing.	Книга — это больше, чем просто набор страниц, а слова — больше, чем простые сочетания букв, которые ничего не значат.
+For humans seeking to enrich their lives, books are an important part of their education, as books can impart various kinds of knowledge.	Для людей, которые стремятся обогатить свою жизнь, книги — важная часть образования, потому что они дают разнообразные знания.
+Read as many books as you can. Without books and the knowledge	Читайте как можно больше книг. Без книг и знаний
+of others, you'll never grasp the essense of life.	других вы никогда не постигнете сути жизни.
+^3355FF*Rummage rummage...*^000000	^3355FF*Шурх шурх...*^000000
+A book is more than a mere collection of pages and words are more than simple arrangements of letters.	Книга — это больше, чем просто набор страниц, а слова — больше, чем простые сочетания букв.
+For humans seeking to enrich their lives, books are an important part of their education, as they can impart various kinds of knowledge.	Для людей, которые стремятся обогатить свою жизнь, книги — важная часть образования, потому что они дают разнообразные знания.
+Read as many books as you can. Without books and the knowledge of others, you'll never grasp the essense of life.	Читайте как можно больше книг. Без книг и знаний других вы никогда не постигнете сути жизни.
+Please don't disturb me,	Пожалуйста, не мешайте,
+I'm trying to study.	я пытаюсь учиться.
+I came to pick up my documents.	Я пришёл за своими документами.
+Apology accepted.	Извинения приняты.
+Oh I see, I see...	О, понятно, понятно...
+^3355FF*Rummage rummage...*	^3355FF*Шурх шурх...*
+You're the one I'm waiting for.	Вы тот, кого я жду.
+So what kind of document	Так какой документ
+Let's see, now.	Посмотрим.
+Here it is. A few days ago, someone asked me for the same document,	Вот он. Несколько дней назад кто-то просил у меня тот же документ,
+so I was able to find it again pretty easily. I hope it's useful to you.	так что я снова легко его нашёл. Надеюсь, он вам пригодится.
+I'm sorry but I don't think we have that one. You might want to check the name of the document once	Простите, но, кажется, у нас такого нет. Возможно, вам стоит ещё раз проверить название документа
+more, and then ask me again.	и тогда спросить меня снова.
+Do you think I need to go outside more often? Well, I guess for some reason, I don't feel well. I guess I really should get some fresh air. ^666666*Yawn...*^000000	Думаете, мне нужно чаще выходить на улицу? Что ж, почему-то мне нехорошо. Наверное, правда стоит подышать свежим воздухом. ^666666*Зевок...*^000000
+But you should get out more often yourself! It's not a good idea to always stay home. If you don't get some exercise when you're young,	Но вам самим стоит чаще выходить! Нехорошо всё время сидеть дома. Если в молодости не заниматься физическими упражнениями,
+it could affect your health later.	это может сказаться на здоровье потом.
+^3355FF* Wait a minute! *	^3355FF* Минутку! *
+You're carrying too many items with you. Please put some of your items into your Kafra Storage and try again. ^000000	У вас слишком много предметов. Пожалуйста, положите часть вещей в Kafra Storage и попробуйте снова. ^000000
+It seems there's something inside of this stack. It might be a good idea to rummage around to see if you can find something.^000000	Похоже, в этой куче что-то есть. Может, стоит в ней порыться и поискать.^000000
+*Rummage rummage*	*Шурх шурх*
+You found a medicine.^000000	Ты нашёл лекарство.^000000
+You found it...?!	Ты нашёл...?!
+Bah, I can't believe it!	Тьфу, не могу поверить!
+You're just lucked out!	Тебе просто повезло!
+^666666*Grumble grumble*^000000	^666666*Ворчит ворчит*^000000
+You didn't find anything.^000000	Ты ничего не нашёл.^000000
+I told you! It's not too late, why don't you do me the favor I asked? I'm only asking you once!	Я же говорил! Ещё не поздно, почему бы вам не оказать ту услугу, о которой я просил? Прошу только раз!
+You didn't find anything. You decided to give up your search.^000000	Ты ничего не нашёл. Ты решил прекратить поиски.^000000
+^3355FFThere are many things piled up to the ceiling. Since there's too many things jumbled together, it doesn't look like it's possible that you'll find anything here.^000000	^3355FFЗдесь до потолка навалено много вещей. Поскольку всё так перемешано, похоже, здесь ничего не найти.^000000
+Hey, don't touch anything! If you mess anything up, you've gotta pile it up again, got it? If you don't want to clean up after yourself, don't make a mess!	Эй, ничего не трогайте! Если что-то разбросаете, придётся всё снова складывать, ясно? Если не хотите за собой убирать, не устраивайте беспорядок!
+^3355FF* Wait a minute !! *	^3355FF* Минутку !! *
+You're carrying too many items with you. Please put some of your items into your Kafra Storage and try again.^000000	У вас слишком много предметов. Пожалуйста, положите часть вещей в Kafra Storage и попробуйте снова.^000000
+It seems there's something inside of this stack. You decide to rummage around to see if you can find anything.^000000	Похоже, в этой куче что-то есть. Ты решаешь в ней порыться и поискать.^000000
+I can't believe it!	Не могу поверить!
+You just lucked out.	Тебе просто повезло.
+It's not too late for you	Ещё не поздно
+to do the favor I asked.	оказать ту услугу, о которой я просил.
+I'm only asking you once!	Прошу только раз!
+^3355FFThere are many things piled up to the ceiling. Since there is too much stuff jumbled together, it doesn't seem possible that you'll find anything in this stack.^000000	^3355FFЗдесь до потолка навалено много вещей. Поскольку всё так перемешано, похоже, в этой куче ничего не найти.^000000
+I told you! Now stop bugging me and leave now! I don't wanna deal with someone who won't trust me.	Я же говорил! А теперь хватит мне надоедать и уходите! Не хочу иметь дела с тем, кто мне не доверяет.
+^3355FF * Wait a minute! *	^3355FF * Минутку! *
+Right now, you are carrying too many items with you. Please place some of your items into Kafra Storage and try again.^000000	Сейчас у вас слишком много предметов. Пожалуйста, положите часть вещей в Kafra Storage и попробуйте снова.^000000
+[Nagash Arses]	[Нагаш Арсес]
+It's been 40 years since I came here. Hahaha, but it doesn't feel like it's been that long.	Прошло 40 лет с тех пор, как я здесь. Ха-ха-ха, а кажется, что не так уж и давно.
+In the past, I was one of the	Когда-то я был одним из
+most renowned experts in the use	самых известных знатоков использования
+of poison. I even created a martial art based on its use, and formed my own martial arts organization.	ядов. Я даже создал боевое искусство на их основе и основал собственную школу боевых искусств.
+Now, those memories	Теперь эти воспоминания
+don't even seem real	даже не кажутся настоящими.
+anymore. This poem is	Это стихотворение —
+all I can remember...	всё, что я помню...
+As I lay in bed looking	Лёжа в постели, гляжу
+up at the moonlight	на лунный свет,
+It looks like the	Он похож на
+frost on the ground.	иней на земле.
+I lift head up to look	Поднимаю голову, чтобы взглянуть
+at the bright moon,	на ясную луну,
+I lower my head	Опускаю голову,
+feeling homesick.	тоскуя по дому.
+Ask about the poem.	Спросить о стихотворении.
+Ask about his hometown.	Спросить о его родном крае.
+Ask about use of Poison.	Спросить об использовании яда.
+Ask about his situation.	Спросить о его положении.
+Ah, have you	А, ты
+head of this poem?	слышал это стихотворение?
+As I grow older, my	Чем старше я становлюсь, тем
+memory also grows worse,	хуже у меня память,
+but I really like this poem	но я очень люблю это стихотворение
+and don't want to forget it.	и не хочу его забыть.
+I hope you don't	Надеюсь, ты не
+mind helping me	против помочь мне
+memorize this poem...	запомнить это стихотворение...
+'^3355FFAs I lay^000000 ^3355FFlooking up at the moonlight^000000.' In this first line, what word should be in [ ]?	«^3355FFЛёжа^000000 ^3355FF, гляжу на лунный свет^000000». Какое слово должно быть в [ ] в этой первой строке?
+on the ground	на земле
+with you	с тобой
+in bed	в постели
+in the stars	среди звёзд
+'^3355FFIt looks like the^000000 ^3355FFon the ground^000000.' In the second line, which word should be in [ ]?	«^3355FFОн похож на^000000 ^3355FFна земле^000000». Какое слово должно быть в [ ] во второй строке?
+frost	иней
+dew	росу
+pebbles	камешки
+snow	снег
+Now to see if you see really understand the poem. It's no use to just know the words. They must be a part of you as well.	Теперь проверим, правда ли ты понимаешь стихотворение. Мало просто знать слова. Они должны стать частью тебя.
+How would you describe the overall mood and tone of the speaker of this poem?	Как бы ты описал общее настроение и тон рассказчика этого стихотворения?
+Romantic	Романтичный
+Wistful	Тоскливый
+Regretful	Полный сожаления
+Passionate	Страстный
+What do you think is the	Какова, по-твоему,
+major theme of this poem?	главная тема этого стихотворения?
+Tragedy	Трагедия
+Separation	Разлука
+Love	Любовь
+Revenge	Месть
+Buddy Cop Film	Полицейский боевик
+Ha ha ha! You understand this poem well! Now, would you repeat the first line for me again?	Ха-ха-ха! Ты хорошо понимаешь это стихотворение! А теперь повтори мне ещё раз первую строку?
+When I lay in bed looking up at the moon light	Когда я лежал в постели, глядя на лунное сияние
+When I lay in bed thinking of the moon light	Когда я лежал в постели, думая о лунном свете
+As I lay in bed looking up at the moonlight	Лёжа в постели, гляжу на лунный свет
+As I lay in bed thinking of the moonlight	Лёжа в постели, думаю о лунном свете
+As I lay in bed thinking of the moon light	Лёжа в постели, думаю о лунном сиянии
+Thank you for your time,	Спасибо за твоё время,
+youngster. Oh, and this is	юноша. О, и это
+an old, famous poem written	старое знаменитое стихотворение, которое написал
+by Li Tai Bai. You know that,	Ли Тай Бай. Ты ведь это знаешь,
+'^3355FFI lower my head feeling^000000 [ ].' Which word should be in [ ]?	«^3355FFОпускаю голову,^000000 [ ]». Какое слово должно быть в [ ]?
+homesick.	тоскуя по дому.
+drowsy	сонный
+loneliness.	одиночество.
+heartbroken.	с разбитым сердцем.
+Now to see if you see really understand the poem. It's no use to just know the words. To know this poem by heart is to truly take it to heart.	Теперь проверим, правда ли ты понимаешь стихотворение. Мало просто знать слова. Знать это стихотворение наизусть — значит по-настоящему принять его в сердце.
+According to the poem,	Согласно стихотворению,
+where is the location	где находится
+of the speaker as he is	рассказчик, когда он
+gazing at the moon?	смотрит на луну?
+In his hometown.	В родном краю.
+In jail.	В тюрьме.
+In the depths of the cosmos.	В глубинах космоса.
+In bed.	В постели.
+Although this poem is only four lines long, its structure can be easily classified. How would you describe this poem's structure?	Хотя в этом стихотворении лишь четыре строки, его строение легко классифицировать. Как бы ты описал строение этого стихотворения?
+Why, it's a sonnet.	Да это же сонет.
+It's prose with erratic caesuras.	Это проза с хаотичными цезурами.
+It's a quatrain, of course.	Это катрен, конечно.
+Iambic pentameter?	Ямбический пентаметр?
+It looks like the frost on the ground	Он похож на иней на земле
+It looks like an icicle on the ground	Он похож на сосульку на земле
+It looks as though shining	Он похож на сияние
+It looks like the frost in the sky	Он похож на иней в небе
+Now to see if you see really understand the poem. It's not enough to just know the words. You must know what they truly mean.	Теперь проверим, правда ли ты понимаешь стихотворение. Мало просто знать слова. Ты должен знать, что они на самом деле значат.
+In the first two lines, what two images are being linked by the poet?	Какие два образа соединяет поэт в первых двух строках?
+Bed and ground	Постель и земля
+Frost and hometown	Иней и родной край
+Gloomy	Мрачный
+Smokey	Дымный
+Moonlight and frost	Лунный свет и иней
+In this land, the image of the moon often appears in poems expressing separation, longing and homesickness. Why would gazing at the moon offer comfort?	В этом краю образ луны часто появляется в стихах о разлуке, тоске и скучании по дому. Почему созерцание луны даёт утешение?
+The rabbit on the moon grants wishes.	Кролик на луне исполняет желания.
+Its sheer beauty eases any anxiety.	Сама её красота успокаивает любую тревогу.
+Because it wanes and waxes.	Потому что она убывает и растёт.
+All places and peoples share the same moon.	Все края и народы видят одну и ту же луну.
+Ha ha ha! You understand this poem well! Now, would you repeat the third line for me again?	Ха-ха-ха! Ты хорошо понимаешь это стихотворение! А теперь повтори мне ещё раз третью строку?
+I look up at the bright moon	Я смотрю на ясную луну
+I lift my head to look at the bright moon	Поднимаю голову, чтобы взглянуть на ясную луну
+I turn my head to look at the bright moon	Поворачиваю голову, чтобы взглянуть на ясную луну
+I face the bright moon	Я обращаюсь к ясной луне
+'^3355FFIt looks like the^000000 ^3355FFon the ground^000000.' In the second line,	«^3355FFОн похож на^000000 ^3355FFна земле^000000». Во второй строке
+which word should be in [ ]?	какое слово должно быть в [ ]?
+'^3355FFI lift my^000000 ^3355FFto look at the bright moon^000000.' In the third line, which word should be in [ ]?	«^3355FFПоднимаю^000000 ^3355FF, чтобы взглянуть на ясную луну^000000». Какое слово должно быть в [ ] в третьей строке?
+eyes	глаза
+head	голову
+gaze	взгляд
+sights	взор
+Now to see if you see really understand the poem. It's no	Теперь проверим, правда ли ты понимаешь стихотворение. Мало
+use to just know the words. They must be a part of you as well.	просто знать слова. Они должны стать частью тебя.
+What do you think is the major theme of this poem?	Какова, по-твоему, главная тема этого стихотворения?
+Why might be one reason why the bright moonlight looks like frost on the ground to the poet?	Почему, возможно, ясный лунный свет кажется поэту инеем на земле?
+He's looking through a frosty window.	Он смотрит сквозь замёрзшее окно.
+A bright moon glimmers like icicles.	Ясная луна блестит, как сосульки.
+He's homesick, so the moonlight looks cold	Он тоскует по дому, так что лунный свет кажется холодным
+It's called 'poetic license.'	Это называется «поэтическая вольность».
+Ha ha ha! You understand this poem well! Now, would you repeat the last line for me again?	Ха-ха-ха! Ты хорошо понимаешь это стихотворение! А теперь повтори мне ещё раз последнюю строку?
+I cry for my home town.	Я плачу по родному краю.
+I lower my head feeling homesick.	Опускаю голову, тоскуя по дому.
+I miss my home town.	Я скучаю по родному краю.
+I sob feeling homesick.	Я рыдаю, тоскуя по дому.
+Are you asking me	Ты спрашиваешь меня
+about my hometown...?	о моём родном крае...?
+As a Rune-Midgardian,	Как житель Rune-Midgard,
+I'm sure you've at least	ты, уверен, по крайней мере
+heard of Morroc...	слышал о Morroc...
+A city built in the middle of the desert, its founders had to combat the harsh and unforgiving forces of nature everyday.	Город, построенный посреди пустыни; его основателям каждый день приходилось бороться с суровыми и безжалостными силами природы.
+Yeah, the blazing sun never	Да, палящее солнце, кажется, никогда
+seems to leave, and it's a dry,	не уходит, и это сухой
+desert area, but people still	пустынный край, но люди всё равно
+manage to live there.	умудряются там жить.
+Ah~ I miss Morroc, my hometown.	А-ах~ Я скучаю по Morroc, моему родному городу.
+I used to be a member of the Assassin organization known as the 'Canine of Desert.' Long ago, I was their poison expert.	Когда-то я был членом организации Assassin, известной как «Canine of Desert». Давным-давно я был у них знатоком ядов.
+Tell him news of Morroc.	Рассказать ему новости из Morroc.
+Info about 'Canine of Desert'.	Информация о «Canine of Desert».
+Just listen.	Просто слушать.
+Hm? Do you have recent news of Morroc?	Хм? У тебя есть свежие новости из Morroc?
+Yeah, I've got some news you might be interested in.	Да, у меня есть новости, которые вас могут заинтересовать.
+Ah, I see. Thank you for the news. Now, let me continue my story.	А, понятно. Спасибо за новости. А теперь позволь мне продолжить рассказ.
+I see! You just said,	Понятно! Ты только что сказал,
+telling me the news.	рассказывая мне новости.
+I just told you what 'Canine of Desert' is. Now you tell me what it is. If you were listening, you would be able to.	Я только что рассказал тебе, что такое «Canine of Desert». Теперь ты скажи мне, что это. Если ты слушал, то сможешь.
+Correct. You listened to me very well. They are Assassins. Assassins that were abandoned by society.	Правильно. Ты очень хорошо меня слушал. Они — Assassin. Assassin, которых отвергло общество.
+'Canine of Desert' is the name of that Assassin organization. Don't forget that.	«Canine of Desert» — название той организации Assassin. Не забывай этого.
+Bah! I forgot what I was just talking about! This bad memory of mine frustrates me so much!	Тьфу! Я забыл, о чём только что говорил! Эта моя плохая память так меня раздражает!
+How could you not know what the 'Canine of Desert' is?! Just how long have you been an Assassin?!	Как ты можешь не знать, что такое «Canine of Desert»?! Сколько же ты уже Assassin?!
+You're supposed to be aware of your origins and your colleagues! Oh, the shame...	Ты должен знать своё происхождение и своих коллег! Ох, какой позор...
+Well, I suppose I can't blame you for not knowing or remembering. When you get the chance, find someone wearing a purple suit...	Что ж, наверное, я не могу тебя винить за то, что ты не знаешь или не помнишь. Когда будет случай, найди кого-нибудь в фиолетовом костюме...
+Any Assassin worth his salt should know what the 'Canine of Desert' is.	Каждый уважающий себя Assassin должен знать, что такое «Canine of Desert».
+Now how did I becoming interested in the use of poison...?	Так как же я заинтересовался использованием яда...?
+I tried many things to develop my poison skills when I was young.	В молодости я многое пробовал, чтобы развить свои навыки с ядами.
+I tried to extract poison from Muka's needles and from purple mushrooms. Eventually, I became	Я пробовал добывать яд из игл Muka и фиолетовых грибов. В итоге благодаря своим усилиям я стал
+an expert of toxins from my efforts.	знатоком токсинов.
+One time I even injected	Однажды я даже ввёл
+a poison into my own body	яд в собственное тело,
+to fully test it. Yeah...	чтобы полностью его проверить. Да...
+It almost killed me.	Меня это чуть не убило.
+I was recognized as the man who	Меня признали человеком,
+was most highly skilled in the use of poison in the 'Canine of Desert,' and I was sent on the most crucial and dangerous missions.	который искуснее всех владеет ядом в «Canine of Desert», и меня посылали на самые важные и опасные миссии.
+One day, I was hired by the Alberta Merchant Guild to assassinate an enemy that had been threatening them. However, I never got to complete that mission.	Однажды меня наняла Торговая гильдия Alberta, чтобы убить врага, который им угрожал. Однако я так и не выполнил ту миссию.
+While I was on the ship to procceed with my mission, we encountered heavy wind and waves and the ship sank. I believe I was the only survivor of that accident.	Пока я плыл на корабле на миссию, мы попали в сильный ветер и волны, и корабль затонул. Думаю, я был единственным, кто выжил в той катастрофе.
+I was floated helplessly on the ocean and somehow managed	Меня беспомощно носило по океану, и как-то мне удалось
+to arrive here, in Louyang. That was forty years ago.	добраться сюда, в Louyang. Это было сорок лет назад.
+It seemed that my arrival was rather timely. Louyang was intruded by huge mobs of dangerous monsters that were even able to infiltrate the Castle of the Dragon.	Похоже, я прибыл очень вовремя. На Louyang напали огромные орды опасных монстров, которые даже смогли проникнуть в Замок Дракона.
+Since I was one of the best Assassins of the 'Canine of Desert,' I did far more than my share of monster killing.	Поскольку я был одним из лучших Assassin «Canine of Desert», я убил гораздо больше монстров, чем полагалось.
+It was on the battlefield that	Именно на поле боя
+I met Bai Long who is now lord of this town. But back then, he was known as the 'Street Knight.'	я встретил Бай Луна, который теперь владыка этого города. Но тогда его знали как «Уличного рыцаря».
+I remember seeing him surrounded	Помню, как видел его в окружении
+by enemies, and I dove into thick of battle to keep him from getting killed. We fought back to back and managed to stay alive back then.	врагов, и я бросился в гущу боя, чтобы его не убили. Мы сражались спина к спине и тогда выжили.
+You have to understand that it's not easy to let someone back you	Ты должен понимать, что нелегко позволить кому-то прикрывать тебе спину
+up in battle unless there's a solid trust. Those fights... were the greatest moments in my life.	в бою без крепкого доверия. Те бои... были лучшими моментами в моей жизни.
+Sadly, many of our comrades,	К сожалению, многие наши товарищи,
+all of them respectable and highly skilled martial artists, fell in battle. The number of monsters we had to contend with was just overwhelming.	все уважаемые и очень искусные мастера боевых искусств, пали в бою. Количество монстров, с которыми нам приходилось сражаться, было просто непреодолимым.
+Still, I managed to continue my poison research, even during those tough times. I studied medicine in this town and was able use that knowledge to enhance my understanding of poisons.	И всё же я умудрялся продолжать исследования ядов даже в те тяжёлые времена. Я изучал медицину в этом городе и смог использовать эти знания, чтобы углубить своё понимание ядов.
+I created a new skill based on all of my knowledge, and learned how	Я создал новый навык на основе всех своих знаний и научился
+to put poison on weapons.	наносить яд на оружие.
+I even learned martial arts in Louyang, and combined that	Я даже изучил боевые искусства в Louyang и соединил эти
+knowledge with my poison expertise to create my own unique fighting style.	знания со своим мастерством с ядами, чтобы создать собственный уникальный стиль боя.
+Well, that's my story.	Что ж, такова моя история.
+But now, I just miss my	Но теперь я просто скучаю
+home town. I miss the heat	по родному городу. Скучаю по жаре
+of the desert and the glare	пустыни и сиянию
+of the blazing sun...	палящего солнца...
+Ah, Morroc.	А-ах, Morroc.
+That name brings	Это название навевает
+back memories of	воспоминания о том, как я
+being an Assassin	был Assassin
+in the 'Canine of Desert.'	в «Canine of Desert».
+I wish I could see	Хотел бы я увидеть
+Morroc just once before I die.	Morroc хоть раз перед смертью.
+Ask about 'Canine of Desert.'	Спросить о «Canine of Desert».
+you want to say?	ты хочешь сказать?
+I have news	У меня есть новости
+of Morroc...	из Morroc...
+telling me that.	что рассказал мне это.
+I see!	Понятно!
+I just told you what 'Canine of Desert.' If you can't remember what I just told you, it's no use for me to explain further. You go ahead and tell me what it is.	Я только что рассказал тебе, что такое «Canine of Desert». Если ты не помнишь, что я только что говорил, нет смысла объяснять дальше. Ну-ка скажи мне сам, что это.
+Canine of Desert	«Canine of Desert»
+is the name of an	— это название
+Assassin organization.	организации Assassin.
+Do not forget that.	Не забывай этого.
+Did you just say you	Ты только что сказал, что
+want to learn about the	хочешь научиться
+use of poison?	использованию яда?
+Why do you want	Зачем тебе
+to learn about it?	это изучать?
+Even if I wanted to	Даже если бы я хотел
+teach, I'm too old to	учить, я слишком стар, чтобы
+remember everything	всё чётко
+clearly...	помнить...
+Go find my last disciple,	Найди моего последнего ученика,
+^0000FFSong Zhi Du^000000, as he may tell you something useful. He's working at the doctor's office. If it weren't for him, I'd be starving now.	^0000FFSong Zhi Du^000000, он может рассказать тебе что-то полезное. Он работает во врачебном кабинете. Если бы не он, я бы сейчас голодал.
+You're asking me how	Ты спрашиваешь меня, как
+things came to be like	всё дошло до
+this? Life used to be good.	такого? Когда-то жизнь была хорошей.
+As I told you, I distinguished myself in the battles with monsters. I was rewarded with Louyang citizenship and given	Как я уже говорил, я отличился в битвах с монстрами. Меня наградили гражданством Louyang и
+gifts of money.	денежными подарками.
+I was invited to join a martial arts organization that specialized in the use of poison. I joined them, excited about further broadening my knowledge.	Меня пригласили в школу боевых искусств, которая специализировалась на использовании яда. Я присоединился к ним, в восторге от возможности расширить свои знания.
+I was stunned by the enormous body of knowledge about toxins that they provided. I tried to learn as much as I could so I could develop my own, unique poisoning skills.	Меня потряс огромный объём знаний о токсинах, которые они предоставили. Я пытался изучить как можно больше, чтобы развить собственные уникальные навыки с ядами.
+As I studied with them, together we started to clear the town of the remaining monsters. Can you guess the results of our efforts to clean up the city?	Обучаясь с ними, мы вместе начали очищать город от оставшихся монстров. Угадаешь ли ты, какими были результаты наших усилий?
+It must have been good.	Наверное, хорошими.
+I guess it was okay?	Наверное, так себе?
+I don't know, but how did it go?	Не знаю, а как всё прошло?
+Did you even listen to me? It's no use talking to you if you don't even care about what I have to say.	Ты вообще меня слушал? Нет смысла говорить с тобой, если тебе всё равно, что я говорю.
+I'm sorry for keeping you from what you wanted to do. Take care of yourself, youngster.	Прости, что отвлёк тебя от твоих дел. Береги себя, юноша.
+You're right!	Ты прав!
+We got rid of every	Мы избавились от всех
+single monster in the city!	до единого монстров в городе!
+Just okay...?	Так себе...?
+I don't think you realized how powerful we were back then! Eh...	Не думаю, что ты понимаешь, какими мы тогда были могущественными! Э-э...
+Sorry for keeping you from what you wanted to do. Take care of yourself, youngster.	Прости, что отвлёк тебя от твоих дел. Береги себя, юноша.
+We got rid of every single monster in the city!	Мы избавились от всех до единого монстров в городе!
+We managed to eliminate every monster that was wandering around Louyang. At the time, we were the only people brave enough to take on this sort of task.	Нам удалось уничтожить всех монстров, которые бродили по Louyang. В то время только мы были достаточно храбры, чтобы взяться за такое.
+Unfortunately, other martial arts organizations grew envious of our success, insisting that we were dishonorable for using poison to attack our enemies.	К сожалению, другие школы боевых искусств позавидовали нашему успеху и настаивали, что мы поступаем бесчестно, атакуя врагов ядом.
+Although we can accept criticism for our use of poison, we were finally blamed for something we never would have done.	Хотя мы можем принять критику за использование яда, в итоге нас обвинили в том, чего мы никогда бы не сделали.
+Someone put poison into a meal which was eaten by a son of the lord and then falsely accused us!	Кто-то подсыпал яд в еду, которую съел сын владыки, а потом ложно обвинил нас!
+In the end, our organization was disbanded and I was put in jail.	В итоге нашу школу распустили, а меня бросили в тюрьму.
+I suffered through much to escape from prison...	Я немало натерпелся, чтобы сбежать из тюрьмы...
+However, because of all the injuries I've had to endure in jail and in my escape attempts,	Однако из-за всех увечий, которые я получил в тюрьме и во время попыток побега,
+I can no longer use my	я больше не могу использовать
+martial arts.	свои боевые искусства.
+Even to this day, the police are hounding after me. I really want to tell the lord of Louyang that I'm innocent, but it may be	Даже до сих пор полиция охотится на меня. Я очень хочу сказать владыке Louyang, что я невиновен, но, наверное,
+too late now...	уже слишком поздно...
+I don't want	Я не хочу
+to talk about that.	об этом говорить.
+Let's not talk about it.	Не будем об этом.
+Grin at him.	Улыбнуться ему.
+Lament for his grief.	Посочувствовать его горю.
+Reprove him.	Упрекнуть его.
+Listen to the poem again.	Послушать стихотворение ещё раз.
+Show him a sad look.	Грустно на него посмотреть.
+Yeah, I don't blame you.	Да, я тебя не виню.
+I know I look stupid. Legally,	Я знаю, что выгляжу дураком. Юридически
+I'm a criminal after all.	я всё-таки преступник.
+I don't any friends and	У меня нет друзей, и
+there's no one I can trust.	некому довериться.
+How can you sympathize?	Как ты можешь сочувствовать?
+I doubt anyone has had	Сомневаюсь, что у кого-то был
+experiences that are	опыт, намного
+much worse than mine...	хуже моего...
+Wha--? I haven't wronged you in any way! Why must you be so mean to an old man? You don't even know half of what I've had to go through.	Что--? Я ничем тебя не обидел! Почему ты должен быть таким злым к старику? Ты даже половины не знаешь того, что мне пришлось пережить.
+Do you miss your hometown	Ты скучаешь по родному краю
+as much as I do? I'm envious	так же, как я? Я завидую
+of you, youngster. You have	тебе, юноша. У тебя есть
+the freedom to go	свобода идти
+wherever you want.	куда пожелаешь.
+I'm a wanted criminal.	Я разыскиваемый преступник.
+Even if I were free to	Даже если бы я мог свободно
+travel, I may not have	путешествовать, у меня, может, не хватило бы
+the strength to try.	сил попытаться.
+Let's not talk about this any longer. It's reminding me of	Не будем больше об этом. Это напоминает мне
+my worst memories.	мои худшие воспоминания.
+Ah, you look just like I did when	А, ты похож на меня, когда
+I was young. It seems you know	я был молод. Похоже, ты знаешь
+a little something about poison.	кое-что о яде.
+It seems you haven't	Похоже, ты ещё не
+perfected your knowledge yet,	усовершенствовал свои знания.
+though. Oh well, I doubt I can	Ну что ж, вряд ли я смогу
+pinpoint what you need to master.	определить, что тебе нужно освоить.
+I'm too old to remember anything. Ha ha ha. Maybe if I saw something related to poison, I might remember something...	Я слишком стар, чтобы что-то помнить. Ха-ха-ха. Может, если бы я увидел что-то связанное с ядом, то что-нибудь бы и вспомнил...
+No, no...	Нет, нет...
+I think I'm too old	Думаю, я слишком стар,
+to remember anything.	чтобы что-то помнить.
+Anything at all.	Хоть что-то.
+If you wish to talk about poison, you'd better go to the doctor's office. My last disciple is	Если хочешь поговорить о яде, лучше иди во врачебный кабинет. Мой последний ученик
+working there.	работает там.
+Now, let me rest.	А теперь дай мне отдохнуть.
+I am very tired.	Я очень устал.
+I... I hope he doesn't	Я... Надеюсь, у него нет
+have any bad intentions...	дурных намерений...
+Aren't you the youngster	Разве ты не тот юноша,
+I talked to a while ago?	с которым я говорил недавно?
+Did you get a chance	Удалось ли тебе
+to meet my disciple?	встретиться с моим учеником?
+How was he?	Как он?
+He was sick all the time when he was young, so he worried me a lot. But now I'm proud of him and he's doing as well just any other fine young man.	В молодости он постоянно болел, так что я очень за него волновался. Но теперь я им горжусь, и у него такой же успех, как у любого другого хорошего юноши.
+I am living only for him,	Я живу лишь ради него
+and hope that he becomes a great healer someday. Recently, I've found that my sole comfort is in treating diseases for other people...	и надеюсь, что когда-нибудь он станет великим целителем. В последнее время я обнаружил, что единственное моё утешение — лечить болезни других людей...
+You look pale...	Ты бледен...
+I want to talk about your diciple.	Я хочу поговорить о вашем ученике.
+I don't feel good.	Мне нехорошо.
+But take care	Но береги
+of yourself.	себя.
+You better enjoy your physical strength when you're young. When you're my age, it's tough to regain your health once you lose it.	Тебе лучше наслаждаться физической силой, пока ты молод. В моём возрасте трудно вернуть здоровье, когда его потеряешь.
+Did something happen to him?	С ним что-то случилось?
+I've been worried since he hasn't come to visit me since you last came to speak with me.	Я волнуюсь, потому что он не навещал меня с тех пор, как ты в последний раз приходил поговорить со мной.
+Give him Poison Bottle.	Дать ему Poison Bottle.
+Cancel and go to 'Song Zhi Du.	Отменить и пойти к «Song Zhi Du».
+Huh!?	А!?
+Isn't this...!?	Разве это не...!?
+I've dreamed of creating	Я мечтал создать
+a poison of such potency!	яд такой силы!
+W-where did you find this?	Г-где ты это нашёл?
+It's common nowadays.	Сейчас это обычная вещь.
+Explain to him what happened.	Объяснить ему, что случилось.
+Really...?	Правда...?
+Then someone	Тогда кто-то
+finally figured it out.	наконец это понял.
+I shared all of my knowledge with others, so I guess a doctor might have figured how to create this.	Я делился всеми своими знаниями с другими, так что, наверное, какой-то лекарь мог додуматься, как это создать.
+Now I feel depressed	Теперь мне почему-то
+for some reason...	грустно...
+^3355FFYou tell Nagash Arses how	^3355FFТы рассказываешь Нагашу Арсесу, как
+Song Zhi Du created this Deadly Poison Bottle and his plan to get his revenge on the lord of Louyang.^000000	Song Zhi Du создал эту Deadly Poison Bottle и о его плане отомстить владыке Louyang.^000000
+Will you...	Не...
+Will you excuse	Не оставишь ли
+me for a second...?	меня на секунду...?
+...Nothing much.	...Ничего особенного.
+I guess you don't know what is going on. I've heard some bad rumors about him, which is why I'm asking.	Наверное, ты не знаешь, что происходит. Я слышал о нём плохие слухи, поэтому и спрашиваю.
+I hope he'll be fine.	Надеюсь, с ним всё будет в порядке.
+After all, he's truly	В конце концов, у него правда
+kind at heart.	доброе сердце.
+Oh, you don't?	О, тебе нехорошо?
+Well, that can happen	Что ж, такое бывает
+sometimes when you're	иногда, когда ты
+in a foreign land for	слишком долго на чужбине.
+too long. I hope you	Надеюсь, тебе
+feel better soon.	скоро станет лучше.
+Recently...	В последнее время...
+I've been getting	У меня
+a bad feeling...	плохое предчувствие...
+I want to blame it	Я хочу списать это
+on my solitude, but...	на одиночество, но...
+^3355FFNagash Arses. He is no longer a well-known Assassin or the martial arts organization of which he was once master has long since disbanded.^000000	^3355FFНагаш Арсес. Он уже не известный Assassin, а школу боевых искусств, которую он когда-то возглавлял, давно распустили.^000000
+^3355FFNow he is but a poor old man	^3355FFТеперь он лишь бедный старик,
+who is in anguish over his disciple. No matter what you say, he continues to talk about something totally unrelated, as if in a dream.^000000	который мучается из-за своего ученика. Что бы ты ни говорил, он говорит о чём-то совсем постороннем, будто во сне.^000000
+Youngster...	Юноша...
+I beg of you.	Умоляю тебя.
+Please do not let him	Пожалуйста, не дай ему
+bring any harm to the lord.	причинить зло владыке.
+If you cannot stop him,	Если не сможешь его остановить,
+then please interrupt him	то, пожалуйста, помешай ему
+from carrying out his plan.	осуществить свой план.
+I tried...	Я пытался...
+To convince myself	Убедить себя,
+that what I had heard	что то, что я слышал, —
+were just ugly rumors.	лишь мерзкие слухи.
+I was wrong...	Я ошибался...
+I am pretty sure he's been asking you, as well as others, for aid. Even if you do not agree to carry out his plan, I'm sure he will find someone to poison Lord Bai Long.	Я почти уверен, что он просил помощи у тебя, как и у других. Даже если ты не согласишься выполнить его план, уверен, он найдёт кого-то, кто отравит Владыку Бай Луна.
+There is only one way he can poison	Есть лишь один способ, которым он может отравить
+the lord. He likes drinking, and has a favorite drink bottle he keeps with him all the time. You must get rid of his drink.	владыку. Тот любит выпить и всегда держит при себе любимую бутылку с напитком. Ты должен избавиться от его напитка.
+For my sake, as well	Ради меня, а также
+as that of my disciple,	ради моего ученика,
+Louyang's leader must live...	владыка Louyang должен жить...
+I made it.	Я сделал это.
+You did?!	Правда?!
+Oh~ thank you,	О~ спасибо тебе,
+Thank God I've	Слава Богу, что я
+lived this long.	дожил до этого.
+And... I just realized	И... Пока тебя не было, я кое-что
+something while you away.	понял.
+This is a journal that I have been writing for 15 years about my feelings of guilt, and what really happened in the past. I hope you can deliver this to the lord for me.	Это дневник, который я пишу 15 лет, о своём чувстве вины и о том, что на самом деле случилось в прошлом. Надеюсь, ты передашь его владыке от меня.
+^3355FFYou obtained	^3355FFТы получил
+^0000FFPoison King,	^0000FFPoison King,
+Nagash Arses' Jounal^000000.	Nagash Arses' Jounal^000000.
+can deliver this	можешь передать это
+to Lord Bai Long...	Владыке Бай Луну...
+^3355FFYou gave him the	^3355FFТы отдал ему
+^0000FFLetter from Bai Long^000000.	^0000FFLetter from Bai Long^000000.
+What's this...?	Что это...?
+Why, he's invited me	Да он приглашает меня
+to take the position of	занять должность
+a government official!	чиновника!
+I'm truly grateful!	Я искренне благодарен!
+However, please let him	Однако, пожалуйста, передай ему,
+know that I must respectfully decline his offer. I'm afraid that I may be a burden to him once again.	что я должен почтительно отказаться от его предложения. Боюсь, что могу снова стать ему обузой.
+Please tell him that I wish to enjoy the rest of my life here. Also, there are people here	Пожалуйста, скажи ему, что я хочу дожить остаток жизни здесь. К тому же здесь есть люди,
+who still need me...	которым я всё ещё нужен...
+Thank you, youngster.	Спасибо, юноша.
+You've stopped my disciple	Ты остановил моего ученика
+and helped me make up	и помог мне помириться
+with an old friend...	со старым другом...
+^3355FFNagash Arses put his palm on your back, and you can feel his strength flowing into you.^000000	^3355FFНагаш Арсес кладёт ладонь тебе на спину, и ты чувствуешь, как его сила перетекает в тебя.^000000
+^3355FFYou grow dizzy, but you also feel like you're becoming more powerful and gaining experience.^000000	^3355FFУ тебя кружится голова, но вместе с тем ты чувствуешь, что становишься сильнее и набираешься опыта.^000000
+^3355FFThen...	^3355FFПотом...
