@@ -57071,3 +57071,603 @@ Shinokas may have	Шинокас, возможно,
 gotten some money,	и получил деньги,
 but he spent the rest	но остаток жизни
 of his life in hiding,	провёл, скрываясь,
+being hunted down.	убегая от преследователей.
+Nothing's left.	Ничего не осталось.
+I've got nothing	Мне не на что
+to look foward to.	надеяться.
+I was living only to	Я жил лишь ради того, чтобы
+avenge my friends...	отомстить за друзей...
+Just go back to	Просто возвращайся
+wherever you came	туда, откуда
+from. Leave me alone...	пришёл. Оставь меня в покое...
+^333333Did Hikeman really want	^333333Правда ли Хайкман хотел
+revenge on Shinokas or did	отомстить Шинокасу, или
+he want to hear him out since	хотел выслушать его, ведь
+they used to be close friends?^000000	когда-то они были близкими друзьями?^000000
+^333333If I mention that	^333333Если я скажу, что
+what they found was	они нашли
+the Ymir Heart Piece,	Ymir Heart Piece,
+Hikeman might end up	на Хайкмана тоже могут
+getting hunted down, so	начать охоту, так что
+I better not say anything.^000000	лучше ничего не говорить.^000000
+^333333Why are those men	^333333Почему те люди
+so obsessed with that	так одержимы тем
+Ymir Heart Piece? Is it	Ymir Heart Piece? Неужели он
+really worth this kind of	правда стоит такой
+cruelty? Whoever they are,	жестокости? Кто бы они ни были,
+their intentions can't be good.	их намерения не могут быть добрыми.
+That' right.	Именно так.
+I wanted to clear up	Я хотел развеять
+this misunderstanding	это недоразумение,
+so you could calm down,	чтобы вы успокоились,
+even if it's just a little bit.	хотя бы немного.
+Well, you don't have	Что ж, тебе не нужно
+to worry so much about	так волноваться из-за
+my stress. I find that the	моего стресса. Мне кажется, что
+winds that pass through	ветры, которые дуют
+this town to be very relaxing.	через этот городок, очень успокаивают.
+Each time the wind	Каждый раз, когда дует
+blows by, my vision blurs,	ветер, у меня расплывается в глазах,
+my memories haze and all	воспоминания туманятся, и вся
+of my hatred just drifts away.	моя ненависть просто улетает.
+Without the wind, I'd only	Без ветра у меня осталась бы
+have my hatred towards ^FF0000him^000000.	только ненависть к ^FF0000нему^000000.
+Maybe it's my only reason for	Может, это моя единственная причина
+living and maybe I'm lonely,	жить, и, может, я одинок,
+but it's too late to feel	но уже поздно
+sorry for myself now.	жалеть себя.
+[Sick Old Man]	[Больной старик]
+Awwwk~	А-а-ах~
+It's killing me!	Это меня убивает!
+Arrrgh! Awwwrgh!	А-а-ах! У-у-ух!
+W-when will my son	К-когда же мой сын
+come back from	вернётся с
+the factory...?!	фабрики...?!
+^3355FFYou feel really awkward	^3355FFТебе очень неловко
+just staring at this old	просто смотреть, как этот старик
+man violently rolling	неистово катается
+around in his bed.^000000	в кровати.^000000
+Shi...	Ши...
+Shinokas?	Шинокас?
+Noooo! M-my name is	Не-е-ет! М-меня зовут
+Shinotarous. Y-you've	Шинотарос. В-вы
+got the wrong person!	ошиблись!
+^333333This has to be the	^333333Это, наверное, тот
+Shinokas that Hikeman	Шинокас, о котором Хайкман
+was talking about in Einbech.	рассказывал в Einbech.
+Hmmm, but how can I get	Хм, но как заставить
+him to admit it?^000000	его признаться?^000000
+^333333*Ahem!*^000000	^333333*Кхм!*^000000
+Have you ever heard of ^3131FFHikeman^000000 before?	Вы когда-нибудь слышали о ^3131FFХайкмане^000000?
+Weren't you living in ^3131FFEinbech^000000?	Разве вы не жили в ^3131FFEinbech^000000?
+Einbech...?	Einbech...?
+No! I've never	Нет! Я никогда
+lived there before!	там не жил!
+^3355FFIt doesn't seem	^3355FFНе похоже,
+like this old man	что этот старик
+is telling the truth...^000000	говорит правду...^000000
+Remember the mine tunnel collapse?	Помните обвал в шахте?
+Didn't you used to be a miner?	Разве вы не были шахтёром?
+Have you lived in Einbroch all your life?	Вы всю жизнь прожили в Einbroch?
+Noooo!	Не-е-ет!
+what the hell	Я не знаю, о чём
+you're talking	вы, чёрт возьми,
+about!	говорите!
+Nooo...!	Не-ет...!
+W-why would you	З-зачем вы вообще
+even ask me that	спрашиваете меня о
+kind of question?!	таком?!
+Y-yes!	Д-да!
+Born and raised	Родился и
+raised here in	вырос здесь, в
+Einbe--Einbroch!	Einbe--Einbroch!
+Are you sure	Вы уверены,
+that you don't	что ничего не
+know anything	знаете
+about ^3131FFHikeman^000000?	о ^3131FFХайкмане^000000?
+[Shinokas]	[Шинокас]
+I've never met	Я никогда не встречал
+Buender Hikeman	Буендера Хайкмана
+in my entire li--	за всю свою жи--
+I was right.	Я был прав.
+You're Shinokas!	Вы Шинокас!
+Curses!	Проклятье!
+I've blown	Я себя
+my cover!	выдал!
+W-wait! How much	П-погоди! Сколько
+do you know?!	ты знаешь?!
+Did ^3131FFthey^000000 send you?	Тебя прислали ^3131FFони^000000?
+^333333*Sigh*^000000 I think that this	^333333*Вздыхает*^000000 Наверное, это
+is it. I'll never be	конец. Я так и не смогу
+able to solve the	разгадать тайну,
+secret before I die.	прежде чем умру.
+Get on with it.	Делай своё дело.
+I'm ready now...	Я готов...
+Tell me everything	Расскажите всё,
+you know related to	что знаете о
+that incident where	том случае, когда
+the mine tunnel	тоннель шахты
+collapsed around	обрушился вокруг
+you and Hikeman.	вас и Хайкмана.
+Errr....	Э-э....
+here to kill me?	пришёл меня убить?
+I'm here to find	Я пришёл
+out the truth!	узнать правду!
+That means...	Значит...
+I still have some time.	у меня ещё есть немного времени.
+This must be destiny!	Это, наверное, судьба!
+Alright, I'll tell you what	Ладно, я расскажу, что
+happened. But it's a	случилось. Но это
+long story...	долгая история...
+How much do you know	Что ты знаешь
+about the accident? No,	об аварии? Нет,
+wait. Don't answer that.	погоди. Не отвечай.
+I don't want to hear it.	Я не хочу этого слышать.
+I admit it. Yes.	Я признаю. Да.
+I stabbed my friends	Я вонзил нож в спину
+in the back. It was an	своим друзьям. Это был
+unforgivable sin that will	непростительный грех, который
+haunt me until the day I die.	будет преследовать меня до смерти.
+I sold out my friends for	Я продал друзей за
+money. I destroyed that	деньги. Я разрушил тот
+tunnel and killed them. But	тоннель и убил их. Но,
+I suppose I was tricked as well. ^3131FFThey^000000 never intended to keep their end of our agreement.	наверное, меня тоже обманули. ^3131FFОни^000000 и не собирались выполнять свою часть сделки.
+After I destroyed the tunnel,	После того как я разрушил тоннель,
+they targeted me and I ended	они взялись за меня, и я
+spending the rest of my life being pursued and running from place to place. What the hell was that ^3131FFore^000000 and why was it so important?	провёл остаток жизни, убегая от преследований с места на место. Что, чёрт возьми, это была за ^3131FFруда^000000 и почему она так важна?
+I need to know more about	Мне нужно больше узнать об
+that ore if it's worth killing for. That's why I've risked sneaking into Einbroch. Supposedly, an ore similar to the one we found has	той руде, если из-за неё убивают. Поэтому я и рискнул пробраться в Einbroch. Говорят, руду, похожую на ту, что мы нашли,
+been transported here recently.	недавно привезли сюда.
+Did you find it?	Вы её нашли?
+I've been searching	Я каждую ночь ищу
+for that ore every night.	ту руду.
+During the day, this kind	Днём этот добрый
+blacksmith has managed	кузнец умудряется
+to hide me from those men.	прятать меня от тех людей.
+But I won't be safe	Но я не буду в безопасности
+for very long. Look, I'm	долго. Слушай, я
+no saint, but before I die,	не святой, но прежде чем умру,
+I wanna do this one last	хочу сделать одну последнюю
+thing and see what's so	вещь и увидеть, что такого
+great about this ore...	особенного в этой руде...
+Wait, who's trying to get you?	Погодите, кто за вами охотится?
+Who's trying to kill me?	Кто пытается меня убить?
+The people who hired me and	Те, кто нанял меня и
+my friends to dig up that ore in the first place. We thought they were ordinary businessmen,	моих друзей добывать ту руду. Мы думали, что это обычные дельцы,
+but... They're dangerous.	но... Они опасны.
+So I told you everything	Так что я рассказал тебе всё,
+and now you know that my	и теперь ты знаешь, что мои
+days might be numbered.	дни, может, сочтены.
+Please do an old man a favor	Пожалуйста, сделай старику одолжение
+and search Einbroch for that	и поищи в Einbroch ту
+strange, mysterious ore.	странную, загадочную руду.
+Now, the first thing I learned	Итак, первое, что я узнал
+in this town is that the richest family is the Kapellthaines. Only the rich and powerful can possibly be involved in something so big.	в этом городе, — самая богатая семья здесь — Капельтайны. Только богатые и могущественные могут быть причастны к чему-то настолько масштабному.
+Would you search	Не поищешь ли
+Kappellthaine Manor	в Поместье Капельтайнов
+for that ore? It's on the way	ту руду? Оно по пути
+to the Airport and it shouldn't be hard to miss. They're the richest people in Einbroch, after all.	в Аэропорт, так что его легко найти. В конце концов, это самые богатые люди в Einbroch.
+I'm too old and weak to leave	Я слишком стар и слаб, чтобы выходить
+this house, and there's the chance that those men will find me. If you can sympathize with my situation, please find out if the Kapellthaine family has any unique ores...	из этого дома, и те люди могут меня найти. Если сочувствуешь моему положению, пожалуйста, выясни, есть ли у семьи Капельтайнов какие-то уникальные руды...
+Find out if the Kapellthaines	Выясни, не хранят ли Капельтайны
+are keeping some kind of unique	какую-то уникальную
+ore. Their manor is on the road	руду. Их поместье на дороге,
+that leads to the Airport.	ведущей в Аэропорт.
+So, did you find	Ну что, ты нашёл
+anything from the	что-нибудь у
+Kapellthaines?	Капельтайнов?
+Well, Mr. Kapellthaine	Что ж, господин Капельтайн
+is kind of violent, but	довольно буйный, но
+I didn't find anything	я не нашёл ничего
+really suspicious.	действительно подозрительного.
+I must have	Наверное, я
+been wrong, then...	ошибся...
+Where else could it be?	Где же ещё она может быть?
+Oh, right! The huge	О, точно! Большая
+factory in Einbroch!	фабрика в Einbroch!
+What could be more	Что может быть
+suspicious? There's a ton	подозрительнее? Там куча
+of workers, but no one really	работников, но никто толком
+knows what they do there...	не знает, что они там делают...
+If they're so secretive,	Если они такие скрытные,
+it's possible that they're	то, возможно,
+keeping the ore over there.	хранят руду там.
+Please go and search the	Пожалуйста, пойди и поищи
+Factory for that ore as	ту руду на Фабрике
+So...?	Ну что...?
+Did you learn	Ты узнал
+anything new	что-то новое
+in the Factory?	на Фабрике?
+There's a lot of	На фабрике много
+suspicious business	подозрительных дел,
+in the factory, but I don't	но не думаю,
+think any of it is related	что хоть одно из них связано
+to that ore you mentioned.	с той рудой, о которой вы говорили.
+Damn it...	Чёрт побери...
+Then where did	Так где же
+they hide it? Where	они её спрятали? Где,
+do you think that	по-твоему, может быть
+ore might be?	та руда?
+Airship Repairshop	Мастерская Воздушных кораблей
+The Airport is always	В Аэропорту всегда
+crowded with people.	полно людей.
+It'd be a bad idea to hide	Прятать что-то такое важное
+something so important	в таком месте
+in that kind of place.	было бы плохо.
+Didn't you just	Разве ты только что не
+check the factory?	проверял фабрику?
+You couldn't find	Ты не нашёл там
+any clues to the	никаких следов
+ore over there...	руды...
+People are always going	На Вокзале люди постоянно
+in and out of the Train Station. It's not the best place to hide something as important as the ore.	приходят и уходят. Не лучшее место, чтобы прятать что-то такое важное, как руда.
+The Airship? Hm, it does	Воздушный корабль? Хм, он правда
+fly through some mysterious	летает благодаря какой-то загадочной
+power... But I already checked	силе... Но я уже сам проверил
+the Airship Repairshop myself.	Мастерскую Воздушных кораблей.
+I haven't found any trace of	Я не нашёл там
+the ore over there.	ни следа руды.
+Yes. Yes...!	Да. Да...!
+That could be it!	Это может быть там!
+Why didn't I think	Почему я не подумал
+about the Laboratory?	о Лаборатории?
+It makes so much sense!	Это так логично!
+I have a good feeling	У меня хорошее предчувствие
+about this. Please sneak	насчёт этого. Пожалуйста, проберись
+into that Laboratory and	в ту Лабораторию и
+see if you can find the ore!	посмотри, найдёшь ли руду!
+Not just anybody	Не каждого пускают
+can enter that kind	в такое место.
+of place. But I'm sure	Но уверен,
+you'll figure something out.	ты что-нибудь придумаешь.
+I'm really in no position	Я правда не в том положении,
+to ask and I'm not trying	чтобы просить, и не пытаюсь
+to give you a hard time on	нарочно тебе усложнять,
+purpose, but would you please	но не проверишь ли, пожалуйста,
+check for any traces of the ore	ещё раз, нет ли следов руды
+in the Factory once again?	на Фабрике?
+Shinokas,	Шинокас,
+I found something!	я кое-что нашёл!
+Came... back...	Вернулся...
+Even... if... it's	Хоть... уже...
+already... Too late.	слишком... поздно.
+^3355FFYou help Shinokas	^3355FFТы помогаешь Шинокасу
+sit up, but find that	сесть, но видишь,
+your hands have been	что твои руки
+stained with his blood.^000000	в его крови.^000000
+Blood...?!	Кровь...?!
+Shinokas!	Шинокас!
+Who did this to you?	Кто это с вами сделал?
+W-we need to call for help!	Н-нам нужно позвать на помощь!
+It's already	Для меня уже
+too late for me.	слишком поздно.
+I should have died	Мне следовало умереть
+a long time ago...	давно...
+I only regret that	Я жалею лишь о том, что
+I've never been able	так и не смог
+to apologize to my	попросить прощения
+friends... ^333333*Cough!*^000000	у друзей... ^333333*Кхе!*^000000
+But did you	Но ты
+find out? D-did	выяснил? Т-ты
+you find out what's	выяснил, что такого
+so special about	особенного в
+that ore? W-what	той руде? Ч-что
+is it... Really?	это... на самом деле?
+It was...	Это было...
+It was	Это было
+Y-Ymir...?	И-Ymir...?
+The h-heart of Ymir?	С-сердце Ymir?
+The power to control	Сила управлять
+the world... We really	миром... Мы правда
+did find something	нашли что-то
+great, didn't we?	великое, правда?
+I remember...	Помню...
+The first time	Когда мы впервые
+we saw it. We...	её увидели. Мы...
+We were so excited.	Мы были так взволнованы.
+So amazed and proud...	Так поражены и горды...
+But digging up...	Но выкопать...
+Something so great...	Что-то такое великое...
+Was only possible	Было возможно лишь
+with-- ^333333*Cough*^000000 --	с-- ^333333*Кхе*^000000 --
+M-my buddies...	М-моими друзьями...
+It's getting...	Становится...
+Darker... I...	Темнее... Мне...
+Don't have to	Больше не нужно
+run anymore.	убегать.
+I can't underst--	Я не понима--
+Tell me who	Скажите, кто
+did this to you!	это с вами сделал!
+Speak to me, please!	Говорите, умоляю!
+W-wha...?	Ч-что...?
+I told you.	Я же говорил.
+Th-they we--	О-они бы--
+Why, God?	Почему, Боже?
+^3355FFShinokas's	^3355FFТело Шинокаса
+body has grown	уже
+cold to the touch.^000000	остыло.^000000
+[Maid]	[Горничная]
+Did you ask me	Вы спрашиваете, видела ли я
+if I saw some kind	здесь какую-то
+of ore around here?	руду?
+That's strange...	Странно...
+Well, I've been with	Что ж, я уже
+this family for a long	давно служу этой
+time. Let me assure you	семье. Уверяю вас,
+that there's no secrets	что в этом доме
+from me in this household!	от меня нет секретов!
+think we have any ores,	не думаю, что у нас есть руда,
+special or otherwise, here	особая или какая-либо, здесь
+in the manor. What exactly	в поместье. Зачем она
+do you need them for?	вам вообще?
+There's no end	Этим тарелкам
+to all these plates	конца не видно,
+I have to clean...!	а мне их мыть...!
+^333333*Grumble grumble*^000000	^333333*Ворчит*^000000
+How did you	Как вы сюда
+get in here?	попали?
+Oh! Ah....	О! А....
+I'm the new...	Я новый...
+Guard. Nice	Охранник. Рад
+to meet you.	знакомству.
+Oh. Yeah.	О. Ага.
+Nice-meet-you.	Рад-знаком-ству.
+Catch you later.	Пока.
+What's wrong...?!	Что случилось...?!
+Oh, don't get me started!	Ох, лучше не спрашивай!
+I'm stuck here doing all the	Я здесь делаю всю
+work while the Lab Department Head goes out every freakin' day!	работу, а Заведующий Лабораторией каждый день куда-то уходит!
+While I'm slaving	Пока я здесь
+away here, he's in	вкалываю, он на
+that Airship, busy	том Воздушном корабле
+flirting with that	флиртует с той
+woman. God...!	женщиной. Боже...!
+I'm like, so teed off!	Я так зла!
+Later, man.	Пока, дружище.
+Man alive!	Вот это да!
+Would it kill the	Неужели Заведующего
+Department Head	убьёт, если он
+to come in here and do	хоть раз придёт сюда
+some work for a change?!	и поработает?!
+I mean, come on!	Ну правда!
+I shouldn't have to	Я не должен
+carry his workload!	тянуть его работу!
+attached to a huge	подсоединённый к огромной
+machine with many cords	машине с множеством шнуров
+and folds of barbed wire.^000000	и мотками колючей проволоки.^000000
+[Laboratory Soldier]	[Солдат Лаборатории]
+This area	Эта зона
+is off limits.	закрыта.
+Please leave	Пожалуйста, выйдите
+Yuck...!	Фу...!
+There's this	У меня во рту
+nasty dusty taste	противный пыльный привкус,
+right inside my mouth	и я никак
+that I can't get rid of!	не могу от него избавиться!
+I want to go home.	Хочу домой.
+Get some mouthwash.	Возьми ополаскиватель для рта.
+You know. Something.	Ну, что-нибудь.
+Okay okay...	Ладно, ладно...
+Daddy's gonna	Папочка в этот раз
+win some Apples	точно выиграет
+this time for sure!	Apple!
+^3131FFYmir's Heart^000000 is	^3131FFYmir's Heart^000000
+on my side! GO!	на моей стороне! ВПЕРЁД!
+What did he just say?	Что он сейчас сказал?
+It seemed important!	Кажется, что-то важное!
+^3355FF*Rolling and rumbling*^000000	^3355FF*Грохот и громыхание*^000000
+[Kaci]	[Кейси]
+I have a total of ^FF000011^000000	У меня всего ^FF000011^000000,
+and you have total ^FF00005^000000.	а у вас — ^FF00005^000000.
+You lose this game. I'm	Вы проиграли эту игру.
+sorry, but I hope we play	Жаль, но надеюсь, мы ещё
+again sometime.	сыграем.
+Waaaaaahhhhhhhhh!	А-а-а-а-а-а-а-а-а!
+Apples! My apples!	Apple! Мои apple!
+Apples, I need more...!	Apple, мне нужно ещё...!
+some of mine?	немного своих?
+I can't do anything	Я ничего не могу
+with so few Apples!	сделать с такой горсткой Apple!
+I'm a high roller and	Я крупный игрок, а
+this is a high stakes game!	это игра с высокими ставками!
+Wha--? Yes...	Что--? Да...
+Hell yes! Gimme	Да, чёрт побери! Давай
+some of your Apples!	свои Apple!
+Yeeeeeeeeeeehaw!	Ю-ху-у-у-у-у!
+I'm back, baby!	Я вернулся, детка!
+Now, to win!	Теперь — к победе!
+Daddy needs love...	Папочка хочет любви...
+Time to go from	Пора из грязи
+crappy to classy!	в князи!
+I got a total of ^FF00008^000000,	У меня всего ^FF00008^000000,
+and you have total ^FF000011^000000.	а у вас — ^FF000011^000000.
+Congratulations, you won!	Поздравляю, вы выиграли!
+Let me give you your winnings	Вот ваш выигрыш,
+and we'll play again some time~	и мы ещё когда-нибудь сыграем~
+I got a total of ^FF000010^000000,	У меня всего ^FF000010^000000,
+and you have a total of ^FF00007^000000.	а у вас — ^FF00007^000000.
+again. Better luck next time...	ещё раз. Повезёт в следующий раз...
+Waaaaahhhhhhhhhh!	А-а-а-а-а-а-а-а-а!
+Waaaaaaahhhhhhh!	А-а-а-а-а-а-а-а-а!
+Mwahhahahahaha!	Муа-ха-ха-ха-ха-ха!
+Whahahahahahahaha!	Ва-ха-ха-ха-ха-ха-ха!
+That's why they call me	Вот почему меня зовут
+the ''Resurrection Kid!''	«Воскресший Малыш»!
+I always come back!	Я всегда возвращаюсь!
+Oh yes, right!	О да, точно!
+You...! You lent	Ты...! Ты одолжил
+me those lucky	мне те счастливые
+Apples. ^333333*Hiccup*^000000	Apple. ^333333*Ик*^000000
+I'm Kurshenburg!	Я Куршенбург!
+Thanks to you, I'm	Благодаря тебе у меня
+on a winning streak!	полоса выигрышей!
+Hahaha! Th-thank you~	Ха-ха-ха! С-спасибо~
+^333333*Hic-hic-hiccup!*^000000	^333333*Ик-ик-ик!*^000000
+So what was that about Ymir's Heart?	Так что там было про Ymir's Heart?
+Hehe, you're welcome.	Хе-хе, не за что.
+about that? ^333333*Hiccup*^000000	о чём это? ^333333*Ик*^000000
+Y-you...!	Т-ты...!
+You were just yelling,	Вы только что кричали:
+''Ymir's Heart is on my	«Ymir's Heart на моей
+side,'' while you were	стороне», играя
+gambling with those Apples!	на эти Apple!
+Err...? Did I...?	Э-э...? Правда...?
+I'm not really	Мне вообще-то
+supposed to be talking	нельзя об этом
+about this. As head of	говорить. Как заведующий
+the Laboratory, I'm sworn	Лабораторией, я поклялся
+to secrecy about Ymir's Heart.	хранить тайну о Ymir's Heart.
+But what do I care?!	Но мне какое дело?!
+All they want are the	Им нужны лишь
+results of my research!	результаты моих исследований!
+They don't appreciate	Они совсем не ценят
+my work at all! My title	мою работу! Моя должность
+is completely worthless!	ничего не стоит!
+You don't know how long I've	Ты не знаешь, сколько я
+been imprisoned in the lab and	просидел взаперти в лаборатории, и
+that the work conditions just get worse and worse. Screw them! I'll keep getting paid as long as I show them some progress in our project!	что условия труда всё хуже. К чёрту их! Мне будут платить, пока я буду показывать какой-то прогресс в проекте!
+Project?	Проект?
+Yeah, we're researching	Да, мы исследуем
+Ymir's Heart. It was found	Ymir's Heart. Его нашли
+a long time ago in ^3131FFEinbech^000000	давно в ^3131FFEinbech^000000,
+and it's in our lab now.	и теперь он в нашей лаборатории.
+Everyone knows it's supposed	Все знают, что он якобы
+to hold some legendary power,	обладает легендарной силой,
+but even I was surprised to see	но даже я удивился, увидев,
+what it was capable of. It's both terrible and miraculous, scary	на что он способен. Это и ужасно, и чудесно, страшно
+and wondrous...	и восхитительно...
+I figure...	Думаю...
+It may even	У него, может, даже
+have the power to	есть сила
+win me Dice games!	выигрывать мне в Кости!
+Bwahaha--^333333*Hiccup!*^000000	Бва-ха-ха--^333333*Ик!*^000000
+^333333(That thing I saw	^333333(Та вещь, которую я видел
+hooked up to all those	подсоединённой ко всем тем
+wires in the Laboratory	проводам в Лаборатории,
+must have been a piece	наверное, и есть кусочек
+of ^3131FFYmir's Heart^333333. I better	^3131FFYmir's Heart^333333. Нужно
+tell Shinokas about this.)^000000	рассказать об этом Шинокасу.)^000000
+You're great!	Ты чудесный!
+And I feel great!	И я чувствую себя чудесно!
+Everything's great!	Всё чудесно!
+Bwahahahaahahah!	Бва-ха-ха-ха-ха-ха-ха!
+I feel great!	Я чувствую себя чудесно!
+I have a total of ^FF00003^000000	У меня всего ^FF00003^000000,
+and you have total ^FF00002^000000.	а у вас — ^FF00002^000000.
+^3355FFThe open window rattles	^3355FFОткрытое окно дребезжит,
+as you enter the room and	когда ты входишь в комнату, и тебя
+are welcomed by a sudden	встречает внезапный
+chill. A trail of red footprints	холод. У твоих ног
+lies near your feet.^000000	тянется след красных отпечатков.^000000
+^3355FFA grey sheet lies	^3355FFНа кровати лежит смятая
+rumpled on the bed,	серая простыня,
+but you can see dark red	но между складками видны
+stains in between the folds.^000000	тёмно-красные пятна.^000000
+Behind the pub,	За пабом
+you'll see this old man	ты увидишь старика,
+who's always mumbling	который вечно что-то
+something to himself.	бормочет себе под нос.
+Sometimes he seems really	Иногда он кажется очень
+angry, but other times he looks	злым, а иногда выглядит
+awfully depressed. He must have	ужасно подавленным. Он, наверное,
+lived through some really horrible experience. I can't help but feel really sorry for the old guy.	пережил что-то действительно ужасное. Мне его очень жаль.
+He says and does	Он говорит и делает
+a lot of strange things.	много странного.
+It's sad to see someone	Грустно видеть, как человек
+that old act that way, but	такого возраста так себя ведёт, но
+it makes me wonder what	мне интересно, что же
+could have happened to him.	с ним могло случиться.
+^8B0000*Beep Boop*^000000	^8B0000*Пи-пу*^000000
+Restricted Access Area.	Зона с ограниченным доступом.
+Please identify yourself	Пожалуйста, пройдите идентификацию
+through the system.	в системе.
+Identify.	Идентификация.
+password in 60 seconds.	пароль в течение 60 секунд.
+Failure to do so will result	Иначе будет
+in lockout. Please wait.	блокировка. Пожалуйста, подождите.
+^3CBCBCBy the power of p-po-poi-po-poi-poin-poing	^3CBCBCBy the power of p-po-poi-po-poi-poin-poing
+GOD-POING. I NEVER LOSE!^000000	GOD-POING. I NEVER LOSE!^000000
+Time over.	Время вышло.
+for you to enter the	для ввода
+password. Initiating	пароля. Запуск
+lockout. Access denied.	блокировки. Доступ запрещён.
+override. Access granted.	обход. Доступ предоставлен.
+You haved failed	Вы не прошли
+the identification	проверку
+check. Access denied.	идентификации. Доступ запрещён.
+You must use the	Чтобы попасть в
+security system in order	Лабораторию Einbroch, вы
+to gain access into the	должны воспользоваться
+Einbroch Laboratory.	системой безопасности.
+You will be given	Вам будет выдан
+a password that you	пароль, который вы
+must input correctly	должны правильно ввести
+within 60 seconds.	в течение 60 секунд.
+Otherwise, you will	Иначе вы
+fail the security check.	не пройдёте проверку безопасности.
+If you take longer	Если потратите больше
+than 3 minutes to	3 минут на
+enter the password,	ввод пароля,
+the security system	система безопасности
+will initiate lockout.	запустит блокировку.
+You have canceled	Вы отменили
+the ID security check.	проверку идентификации.
+You cannot enter.^000000	Вы не можете войти.^000000
+[Calla]	[Калла]
+Hello adventurer.	Здравствуй, искатель приключений.
+Our city must just be	Наш город для тебя,
+another place where	наверное, лишь ещё одно место,
+you'll stay no longer	где ты пробудешь не дольше
+than a few days.	нескольких дней.
+You must have so much	У тебя, наверное, столько
+freedom. I envy you. I can't	свободы. Я тебе завидую. Я не могу
+do what I want to do. I don't	делать то, что хочу. Мне даже
+even have the courage to tell	не хватает смелости сказать
+my family what I really want,	родным, чего я на самом деле хочу,
+much less change things here...	не говоря уже о том, чтобы что-то здесь изменить...
+How is it like?	Каково это?
+Going wherever you	Идти, куда
+please, following your	хочешь, следуя
+heart's true desire?	истинному желанию сердца?
+What I would give to	Чего бы я только не отдала, чтобы
+be able to do that...	так мочь...
+I'll try my best to convince	Я изо всех сил постараюсь убедить
+my parents to accept our	родителей принять наши
+relationship. It'll be hard,	отношения. Будет трудно,
+but it's a good first step~	но это хороший первый шаг~
+I hope that we can all	Надеюсь, мы все вместе
+work together to improve	сможем улучшить
+relations between Einbech	отношения между Einbech
+and Einbroch. The hatred	и Einbroch. Ненависти
+between our towns must end...	между нашими городами пора закончиться...
+what you've done for	то, что ты сделал для
+all of us. I'll be praying	всех нас. Я буду молиться
+for your safety, adventurer.	за твою безопасность, искатель приключений.
+I just heard from my mother	Я только что услышала от мамы,
+that she's planning to have	что она собирается выпить
+tea with Clitzer! I'm sure that	чаю с Клитцером! Уверена, что
+I have you to thank for this~	должна благодарить за это тебя~
+I never dreamed that	Я и мечтать не могла, что
+something as wonderful	случится что-то такое
+as this could happen.	чудесное.
+I'm so happy, I could cry...	Я так счастлива, что могла бы заплакать...
+I'll always be grateful	Я всегда буду благодарна
+for what you've done.	за то, что ты сделал.
+I feel like such a fool,	Чувствую себя такой глупой,
+thinking it was all hopeless.	что думала, будто всё безнадёжно.
+I'll be doing my best to have	Я изо всех сил постараюсь, чтобы
+my parents accept Clitzer and	родители приняли Клитцера, и
+someday we'll be married~	когда-нибудь мы поженимся~
+There isn't much that I can	Я немного могу
+give you, but I can show you	тебе дать, но могу показать
+one of my family's secrets.	один из секретов моей семьи.
+It's an invigorating massage	Это бодрящий массаж,
+technique that makes you a lot	который делает тебя намного
+healthier in only ten seconds.	здоровее всего за десять секунд.
+Well, please take	Что ж, пожалуйста, сними
+off your equipment	снаряжение
+and stand still while	и не двигайся, пока
+I give the massage. It	я делаю массаж. Сначала
+might hurt a bit at first...	может немного болеть...
+^3355FF*Rub Rub Rub*	^3355FF*Трёт-трёт-трёт*
+*Knead Knead Knead*	*Мнёт-мнёт-мнёт*

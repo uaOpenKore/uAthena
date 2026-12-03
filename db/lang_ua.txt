@@ -57071,3 +57071,603 @@ Shinokas may have	Шинокас, можливо,
 gotten some money,	і отримав гроші,
 but he spent the rest	але решту життя
 of his life in hiding,	провів у переховуванні,
+being hunted down.	тікаючи від переслідувачів.
+Nothing's left.	Нічого не лишилося.
+I've got nothing	Мені нема на що
+to look foward to.	сподіватися.
+I was living only to	Я жив лише заради того, щоб
+avenge my friends...	помститися за друзів...
+Just go back to	Просто повертайся
+wherever you came	туди, звідки
+from. Leave me alone...	прийшов. Дай мені спокій...
+^333333Did Hikeman really want	^333333Чи справді Гайкман хотів
+revenge on Shinokas or did	помститися Шинокасу, чи
+he want to hear him out since	хотів вислухати його, бо
+they used to be close friends?^000000	колись вони були близькими друзями?^000000
+^333333If I mention that	^333333Якщо я скажу, що
+what they found was	вони знайшли
+the Ymir Heart Piece,	Ymir Heart Piece,
+Hikeman might end up	на Гайкмана теж можуть
+getting hunted down, so	почати полювання, тож
+I better not say anything.^000000	краще нічого не казати.^000000
+^333333Why are those men	^333333Чому ті люди
+so obsessed with that	так одержимі тим
+Ymir Heart Piece? Is it	Ymir Heart Piece? Невже він
+really worth this kind of	справді вартий такої
+cruelty? Whoever they are,	жорстокості? Хто б вони не були,
+their intentions can't be good.	їхні наміри не можуть бути добрими.
+That' right.	Саме так.
+I wanted to clear up	Я хотів розвіяти
+this misunderstanding	це непорозуміння,
+so you could calm down,	щоб ви заспокоїлися,
+even if it's just a little bit.	хоча б трохи.
+Well, you don't have	Що ж, тобі не треба
+to worry so much about	так хвилюватися через
+my stress. I find that the	мій стрес. Мені здається, що
+winds that pass through	вітри, які віють
+this town to be very relaxing.	цим містечком, дуже заспокоюють.
+Each time the wind	Щоразу, як віє
+blows by, my vision blurs,	вітер, у мене розпливається в очах,
+my memories haze and all	спогади туманяться, і вся
+of my hatred just drifts away.	моя ненависть просто відлітає.
+Without the wind, I'd only	Без вітру в мене лишилася б
+have my hatred towards ^FF0000him^000000.	тільки ненависть до ^FF0000нього^000000.
+Maybe it's my only reason for	Може, це моя єдина причина
+living and maybe I'm lonely,	жити, і, може, я самотній,
+but it's too late to feel	але вже пізно
+sorry for myself now.	жаліти себе.
+[Sick Old Man]	[Хворий старий]
+Awwwk~	А-а-ах~
+It's killing me!	Це мене вбиває!
+Arrrgh! Awwwrgh!	А-а-ах! У-у-ух!
+W-when will my son	К-коли ж мій син
+come back from	повернеться з
+the factory...?!	фабрики...?!
+^3355FFYou feel really awkward	^3355FFТобі дуже ніяково
+just staring at this old	просто дивитися, як цей старий
+man violently rolling	несамовито качається
+around in his bed.^000000	в ліжку.^000000
+Shi...	Ши...
+Shinokas?	Шинокас?
+Noooo! M-my name is	Ні-і-і! М-мене звуть
+Shinotarous. Y-you've	Шинотарос. В-ви
+got the wrong person!	помилилися!
+^333333This has to be the	^333333Це, мабуть, той
+Shinokas that Hikeman	Шинокас, про якого Гайкман
+was talking about in Einbech.	розповідав в Einbech.
+Hmmm, but how can I get	Гм, але як змусити
+him to admit it?^000000	його зізнатися?^000000
+^333333*Ahem!*^000000	^333333*Кхм!*^000000
+Have you ever heard of ^3131FFHikeman^000000 before?	Ви колись чули про ^3131FFГайкмана^000000?
+Weren't you living in ^3131FFEinbech^000000?	Хіба ви не жили в ^3131FFEinbech^000000?
+Einbech...?	Einbech...?
+No! I've never	Ні! Я ніколи
+lived there before!	там не жив!
+^3355FFIt doesn't seem	^3355FFНе схоже,
+like this old man	що цей старий
+is telling the truth...^000000	каже правду...^000000
+Remember the mine tunnel collapse?	Пам'ятаєте обвал у шахті?
+Didn't you used to be a miner?	Хіба ви не були шахтарем?
+Have you lived in Einbroch all your life?	Ви все життя прожили в Einbroch?
+Noooo!	Ні-і-і!
+what the hell	Я не знаю, про що
+you're talking	ви, в біса,
+about!	говорите!
+Nooo...!	Ні-і...!
+W-why would you	Н-навіщо ви взагалі
+even ask me that	питаєте мене про
+kind of question?!	таке?!
+Y-yes!	Т-так!
+Born and raised	Народився й
+raised here in	виріс тут, в
+Einbe--Einbroch!	Einbe--Einbroch!
+Are you sure	Ви певні,
+that you don't	що нічого не
+know anything	знаєте
+about ^3131FFHikeman^000000?	про ^3131FFГайкмана^000000?
+[Shinokas]	[Шинокас]
+I've never met	Я ніколи не зустрічав
+Buender Hikeman	Буендера Гайкмана
+in my entire li--	за все своє жи--
+I was right.	Я мав рацію.
+You're Shinokas!	Ви Шинокас!
+Curses!	Прокляття!
+I've blown	Я себе
+my cover!	видав!
+W-wait! How much	С-стривай! Скільки
+do you know?!	ти знаєш?!
+Did ^3131FFthey^000000 send you?	Тебе прислали ^3131FFвони^000000?
+^333333*Sigh*^000000 I think that this	^333333*Зітхає*^000000 Мабуть, це
+is it. I'll never be	кінець. Я так і не зможу
+able to solve the	розгадати таємницю,
+secret before I die.	перш ніж помру.
+Get on with it.	Роби своє.
+I'm ready now...	Я готовий...
+Tell me everything	Розкажіть усе,
+you know related to	що знаєте про
+that incident where	той випадок, коли
+the mine tunnel	тунель шахти
+collapsed around	обвалився навколо
+you and Hikeman.	вас і Гайкмана.
+Errr....	Е-е....
+here to kill me?	прийшов мене вбити?
+I'm here to find	Я прийшов
+out the truth!	дізнатися правду!
+That means...	Отже...
+I still have some time.	у мене ще є трохи часу.
+This must be destiny!	Це, мабуть, доля!
+Alright, I'll tell you what	Гаразд, я розповім, що
+happened. But it's a	сталося. Але це
+long story...	довга історія...
+How much do you know	Що ти знаєш
+about the accident? No,	про аварію? Ні,
+wait. Don't answer that.	стривай. Не відповідай.
+I don't want to hear it.	Я не хочу цього чути.
+I admit it. Yes.	Я визнаю. Так.
+I stabbed my friends	Я встромив ніж у спину
+in the back. It was an	своїм друзям. Це був
+unforgivable sin that will	непрощенний гріх, що
+haunt me until the day I die.	переслідуватиме мене до смерті.
+I sold out my friends for	Я продав друзів за
+money. I destroyed that	гроші. Я зруйнував той
+tunnel and killed them. But	тунель і вбив їх. Але,
+I suppose I was tricked as well. ^3131FFThey^000000 never intended to keep their end of our agreement.	мабуть, мене теж обдурили. ^3131FFВони^000000 й не збиралися виконувати свою частину угоди.
+After I destroyed the tunnel,	Після того як я зруйнував тунель,
+they targeted me and I ended	вони взялися за мене, і я
+spending the rest of my life being pursued and running from place to place. What the hell was that ^3131FFore^000000 and why was it so important?	провів решту життя, тікаючи від переслідувань із місця на місце. Що, в біса, була за ^3131FFруда^000000 і чому вона така важлива?
+I need to know more about	Мені треба більше дізнатися про
+that ore if it's worth killing for. That's why I've risked sneaking into Einbroch. Supposedly, an ore similar to the one we found has	ту руду, якщо через неї вбивають. Тому я й ризикнув прокрастися в Einbroch. Кажуть, руду, схожу на ту, що ми знайшли,
+been transported here recently.	нещодавно привезли сюди.
+Did you find it?	Ви її знайшли?
+I've been searching	Я щоночі шукаю
+for that ore every night.	ту руду.
+During the day, this kind	Удень цей добрий
+blacksmith has managed	коваль примудряється
+to hide me from those men.	ховати мене від тих людей.
+But I won't be safe	Але я не буду в безпеці
+for very long. Look, I'm	довго. Слухай, я
+no saint, but before I die,	не святий, але перш ніж помру,
+I wanna do this one last	хочу зробити одну останню
+thing and see what's so	річ і побачити, що такого
+great about this ore...	особливого в цій руді...
+Wait, who's trying to get you?	Стривайте, хто за вами полює?
+Who's trying to kill me?	Хто намагається мене вбити?
+The people who hired me and	Ті, хто найняв мене й
+my friends to dig up that ore in the first place. We thought they were ordinary businessmen,	моїх друзів видобувати ту руду. Ми думали, що це звичайні ділки,
+but... They're dangerous.	але... Вони небезпечні.
+So I told you everything	Тож я розповів тобі все,
+and now you know that my	і тепер ти знаєш, що мої
+days might be numbered.	дні, може, полічені.
+Please do an old man a favor	Будь ласка, зроби старому послугу
+and search Einbroch for that	й пошукай в Einbroch ту
+strange, mysterious ore.	дивну, загадкову руду.
+Now, the first thing I learned	Отже, перше, що я дізнався
+in this town is that the richest family is the Kapellthaines. Only the rich and powerful can possibly be involved in something so big.	в цьому місті, — найбагатша родина тут — Капельтайни. Лише багаті й могутні можуть бути причетні до чогось такого масштабного.
+Would you search	Чи не пошукаєш
+Kappellthaine Manor	у Маєтку Капельтайнів
+for that ore? It's on the way	ту руду? Він на шляху
+to the Airport and it shouldn't be hard to miss. They're the richest people in Einbroch, after all.	до Аеропорту, тож його легко знайти. Зрештою, це найбагатші люди в Einbroch.
+I'm too old and weak to leave	Я надто старий і слабкий, щоб виходити
+this house, and there's the chance that those men will find me. If you can sympathize with my situation, please find out if the Kapellthaine family has any unique ores...	з цього дому, і ті люди можуть мене знайти. Якщо співчуваєш моєму становищу, будь ласка, з'ясуй, чи має родина Капельтайнів якісь унікальні руди...
+Find out if the Kapellthaines	З'ясуй, чи тримають Капельтайни
+are keeping some kind of unique	якусь унікальну
+ore. Their manor is on the road	руду. Їхній маєток на дорозі,
+that leads to the Airport.	що веде до Аеропорту.
+So, did you find	То що, ти знайшов
+anything from the	щось у
+Kapellthaines?	Капельтайнів?
+Well, Mr. Kapellthaine	Що ж, пан Капельтайн
+is kind of violent, but	досить буйний, але
+I didn't find anything	я не знайшов нічого
+really suspicious.	справді підозрілого.
+I must have	Мабуть, я
+been wrong, then...	помилився...
+Where else could it be?	Де ж ще вона може бути?
+Oh, right! The huge	О, точно! Велика
+factory in Einbroch!	фабрика в Einbroch!
+What could be more	Що може бути
+suspicious? There's a ton	підозріліше? Там купа
+of workers, but no one really	працівників, але ніхто толком
+knows what they do there...	не знає, що вони там роблять...
+If they're so secretive,	Якщо вони такі потаємні,
+it's possible that they're	то, можливо,
+keeping the ore over there.	тримають руду там.
+Please go and search the	Будь ласка, піди й пошукай
+Factory for that ore as	ту руду на Фабриці
+So...?	То що...?
+Did you learn	Ти дізнався
+anything new	щось нове
+in the Factory?	на Фабриці?
+There's a lot of	На фабриці багато
+suspicious business	підозрілих справ,
+in the factory, but I don't	але не думаю,
+think any of it is related	що хоч одна з них стосується
+to that ore you mentioned.	тієї руди, яку ви згадували.
+Damn it...	Чорт забирай...
+Then where did	То де ж
+they hide it? Where	вони її сховали? Де,
+do you think that	по-твоєму, може бути
+ore might be?	та руда?
+Airship Repairshop	Майстерня Повітряних кораблів
+The Airport is always	В Аеропорту завжди
+crowded with people.	повно людей.
+It'd be a bad idea to hide	Ховати щось таке важливе
+something so important	в такому місці
+in that kind of place.	було б погано.
+Didn't you just	Хіба ти щойно не
+check the factory?	перевіряв фабрику?
+You couldn't find	Ти не знайшов там
+any clues to the	жодних слідів
+ore over there...	руди...
+People are always going	На Вокзалі люди постійно
+in and out of the Train Station. It's not the best place to hide something as important as the ore.	приходять і йдуть. Не найкраще місце, щоб ховати щось таке важливе, як руда.
+The Airship? Hm, it does	Повітряний корабель? Гм, він справді
+fly through some mysterious	літає завдяки якійсь загадковій
+power... But I already checked	силі... Але я вже сам перевірив
+the Airship Repairshop myself.	Майстерню Повітряних кораблів.
+I haven't found any trace of	Я не знайшов там
+the ore over there.	жодного сліду руди.
+Yes. Yes...!	Так. Так...!
+That could be it!	Це може бути там!
+Why didn't I think	Чому я не подумав
+about the Laboratory?	про Лабораторію?
+It makes so much sense!	Це так логічно!
+I have a good feeling	У мене гарне передчуття
+about this. Please sneak	щодо цього. Будь ласка, прокрадися
+into that Laboratory and	в ту Лабораторію й
+see if you can find the ore!	подивися, чи знайдеш руду!
+Not just anybody	Не кожного пускають
+can enter that kind	у таке місце.
+of place. But I'm sure	Але певен,
+you'll figure something out.	ти щось придумаєш.
+I'm really in no position	Я справді не в тому становищі,
+to ask and I'm not trying	щоб просити, і не намагаюся
+to give you a hard time on	навмисно тобі ускладнювати,
+purpose, but would you please	але чи не перевіриш, будь ласка,
+check for any traces of the ore	ще раз, чи немає слідів руди
+in the Factory once again?	на Фабриці?
+Shinokas,	Шинокасе,
+I found something!	я дещо знайшов!
+Came... back...	Повернувся...
+Even... if... it's	Хоч... уже...
+already... Too late.	надто... пізно.
+^3355FFYou help Shinokas	^3355FFТи допомагаєш Шинокасу
+sit up, but find that	сісти, але бачиш,
+your hands have been	що твої руки
+stained with his blood.^000000	в його крові.^000000
+Blood...?!	Кров...?!
+Shinokas!	Шинокасе!
+Who did this to you?	Хто це з вами зробив?
+W-we need to call for help!	Н-нам треба покликати допомогу!
+It's already	Для мене вже
+too late for me.	надто пізно.
+I should have died	Мені слід було померти
+a long time ago...	давно...
+I only regret that	Я шкодую лише, що
+I've never been able	так і не зміг
+to apologize to my	попросити вибачення
+friends... ^333333*Cough!*^000000	в друзів... ^333333*Кхе!*^000000
+But did you	Але ти
+find out? D-did	з'ясував? Т-ти
+you find out what's	з'ясував, що такого
+so special about	особливого в
+that ore? W-what	тій руді? Щ-що
+is it... Really?	це... насправді?
+It was...	Це було...
+It was	Це було
+Y-Ymir...?	Й-Ymir...?
+The h-heart of Ymir?	С-серце Ymir?
+The power to control	Сила керувати
+the world... We really	світом... Ми справді
+did find something	знайшли щось
+great, didn't we?	велике, правда?
+I remember...	Пам'ятаю...
+The first time	Коли ми вперше
+we saw it. We...	її побачили. Ми...
+We were so excited.	Ми були такі схвильовані.
+So amazed and proud...	Такі вражені й горді...
+But digging up...	Але викопати...
+Something so great...	Щось таке велике...
+Was only possible	Було можливо лише
+with-- ^333333*Cough*^000000 --	з-- ^333333*Кхе*^000000 --
+M-my buddies...	М-моїми друзями...
+It's getting...	Стає...
+Darker... I...	Темніше... Мені...
+Don't have to	Більше не треба
+run anymore.	тікати.
+I can't underst--	Я не розумі--
+Tell me who	Скажіть, хто
+did this to you!	це з вами зробив!
+Speak to me, please!	Говоріть, благаю!
+W-wha...?	Щ-що...?
+I told you.	Я ж казав.
+Th-they we--	В-вони бу--
+Why, God?	Чому, Боже?
+^3355FFShinokas's	^3355FFТіло Шинокаса
+body has grown	вже
+cold to the touch.^000000	охололо.^000000
+[Maid]	[Покоївка]
+Did you ask me	Ви питаєте, чи бачила я
+if I saw some kind	тут якусь
+of ore around here?	руду?
+That's strange...	Дивно...
+Well, I've been with	Що ж, я вже
+this family for a long	давно служу цій
+time. Let me assure you	родині. Запевняю вас,
+that there's no secrets	що в цьому домі
+from me in this household!	від мене немає таємниць!
+think we have any ores,	не думаю, що в нас є руда,
+special or otherwise, here	особлива чи будь-яка, тут
+in the manor. What exactly	у маєтку. Навіщо вона
+do you need them for?	вам узагалі?
+There's no end	Цим тарілкам
+to all these plates	кінця не видно,
+I have to clean...!	а мені їх мити...!
+^333333*Grumble grumble*^000000	^333333*Бурчить*^000000
+How did you	Як ви сюди
+get in here?	потрапили?
+Oh! Ah....	О! А....
+I'm the new...	Я новий...
+Guard. Nice	Охоронець. Радий
+to meet you.	знайомству.
+Oh. Yeah.	О. Ага.
+Nice-meet-you.	Рад-знайом-ству.
+Catch you later.	Бувай.
+What's wrong...?!	Що сталося...?!
+Oh, don't get me started!	Ох, краще не питай!
+I'm stuck here doing all the	Я тут роблю всю
+work while the Lab Department Head goes out every freakin' day!	роботу, а Завідувач Лабораторії щодня кудись іде!
+While I'm slaving	Поки я тут
+away here, he's in	гарую, він на
+that Airship, busy	тому Повітряному кораблі
+flirting with that	фліртує з тією
+woman. God...!	жінкою. Боже...!
+I'm like, so teed off!	Я така зла!
+Later, man.	Бувай, друже.
+Man alive!	Оце так!
+Would it kill the	Хіба Завідувача
+Department Head	вб'є, якщо він
+to come in here and do	хоч раз прийде сюди
+some work for a change?!	й попрацює?!
+I mean, come on!	Ну справді!
+I shouldn't have to	Я не мушу
+carry his workload!	тягти його роботу!
+attached to a huge	під'єднаний до величезної
+machine with many cords	машини з багатьма шнурами
+and folds of barbed wire.^000000	й мотками колючого дроту.^000000
+[Laboratory Soldier]	[Солдат Лабораторії]
+This area	Ця зона
+is off limits.	закрита.
+Please leave	Будь ласка, вийдіть
+Yuck...!	Фу...!
+There's this	У мене в роті
+nasty dusty taste	гидкий пилюжний присмак,
+right inside my mouth	і я ніяк
+that I can't get rid of!	не можу його позбутися!
+I want to go home.	Хочу додому.
+Get some mouthwash.	Візьми ополіскувач для рота.
+You know. Something.	Ну, щось.
+Okay okay...	Гаразд, гаразд...
+Daddy's gonna	Татко цього разу
+win some Apples	точно виграє
+this time for sure!	Apple!
+^3131FFYmir's Heart^000000 is	^3131FFYmir's Heart^000000
+on my side! GO!	на моєму боці! УПЕРЕД!
+What did he just say?	Що він щойно сказав?
+It seemed important!	Здається, щось важливе!
+^3355FF*Rolling and rumbling*^000000	^3355FF*Гуркіт і торохтіння*^000000
+[Kaci]	[Кейсі]
+I have a total of ^FF000011^000000	У мене всього ^FF000011^000000,
+and you have total ^FF00005^000000.	а у вас — ^FF00005^000000.
+You lose this game. I'm	Ви програли цю гру.
+sorry, but I hope we play	Шкода, але сподіваюся, ми ще
+again sometime.	зіграємо.
+Waaaaaahhhhhhhhh!	А-а-а-а-а-а-а-а-а!
+Apples! My apples!	Apple! Мої apple!
+Apples, I need more...!	Apple, мені треба ще...!
+some of mine?	трохи своїх?
+I can't do anything	Я нічого не можу
+with so few Apples!	зробити з такою жменькою Apple!
+I'm a high roller and	Я великий гравець, а
+this is a high stakes game!	це гра з високими ставками!
+Wha--? Yes...	Що--? Так...
+Hell yes! Gimme	Так, чорт забирай! Давай
+some of your Apples!	свої Apple!
+Yeeeeeeeeeeehaw!	Ю-ху-у-у-у-у!
+I'm back, baby!	Я повернувся, крихітко!
+Now, to win!	Тепер — до перемоги!
+Daddy needs love...	Татко хоче любові...
+Time to go from	Час із брудного
+crappy to classy!	в князі!
+I got a total of ^FF00008^000000,	У мене всього ^FF00008^000000,
+and you have total ^FF000011^000000.	а у вас — ^FF000011^000000.
+Congratulations, you won!	Вітаю, ви виграли!
+Let me give you your winnings	Ось ваш виграш,
+and we'll play again some time~	і ми ще колись зіграємо~
+I got a total of ^FF000010^000000,	У мене всього ^FF000010^000000,
+and you have a total of ^FF00007^000000.	а у вас — ^FF00007^000000.
+again. Better luck next time...	ще раз. Пощастить наступного разу...
+Waaaaahhhhhhhhhh!	А-а-а-а-а-а-а-а-а!
+Waaaaaaahhhhhhh!	А-а-а-а-а-а-а-а-а!
+Mwahhahahahaha!	Муа-ха-ха-ха-ха-ха!
+Whahahahahahahaha!	Ва-ха-ха-ха-ха-ха-ха!
+That's why they call me	Ось чому мене звуть
+the ''Resurrection Kid!''	«Воскреслий Малий»!
+I always come back!	Я завжди повертаюся!
+Oh yes, right!	О так, точно!
+You...! You lent	Ти...! Ти позичив
+me those lucky	мені ті щасливі
+Apples. ^333333*Hiccup*^000000	Apple. ^333333*Гик*^000000
+I'm Kurshenburg!	Я Куршенбург!
+Thanks to you, I'm	Завдяки тобі в мене
+on a winning streak!	смуга виграшів!
+Hahaha! Th-thank you~	Ха-ха-ха! Д-дякую~
+^333333*Hic-hic-hiccup!*^000000	^333333*Гик-гик-гик!*^000000
+So what was that about Ymir's Heart?	То що там було про Ymir's Heart?
+Hehe, you're welcome.	Хе-хе, нема за що.
+about that? ^333333*Hiccup*^000000	про що це? ^333333*Гик*^000000
+Y-you...!	Т-ти...!
+You were just yelling,	Ви щойно кричали:
+''Ymir's Heart is on my	«Ymir's Heart на моєму
+side,'' while you were	боці», граючи
+gambling with those Apples!	на ці Apple!
+Err...? Did I...?	Е-е...? Справді...?
+I'm not really	Мені взагалі-то
+supposed to be talking	не можна про це
+about this. As head of	говорити. Як завідувач
+the Laboratory, I'm sworn	Лабораторії, я присягнув
+to secrecy about Ymir's Heart.	зберігати таємницю про Ymir's Heart.
+But what do I care?!	Але мені яке діло?!
+All they want are the	Їм потрібні лише
+results of my research!	результати моїх досліджень!
+They don't appreciate	Вони зовсім не цінують
+my work at all! My title	мою роботу! Моя посада
+is completely worthless!	нічого не варта!
+You don't know how long I've	Ти не знаєш, скільки я
+been imprisoned in the lab and	просидів ув'язненим у лабораторії, і
+that the work conditions just get worse and worse. Screw them! I'll keep getting paid as long as I show them some progress in our project!	що умови праці дедалі гіршають. До біса їх! Мені платитимуть, доки я показуватиму якийсь поступ у проєкті!
+Project?	Проєкт?
+Yeah, we're researching	Так, ми досліджуємо
+Ymir's Heart. It was found	Ymir's Heart. Його знайшли
+a long time ago in ^3131FFEinbech^000000	давно в ^3131FFEinbech^000000,
+and it's in our lab now.	і тепер він у нашій лабораторії.
+Everyone knows it's supposed	Усі знають, що він нібито
+to hold some legendary power,	має легендарну силу,
+but even I was surprised to see	але навіть я здивувався, побачивши,
+what it was capable of. It's both terrible and miraculous, scary	на що він здатен. Це й жахливо, й дивовижно, страшно
+and wondrous...	й чудово...
+I figure...	Гадаю...
+It may even	У нього, може, навіть
+have the power to	є сила
+win me Dice games!	вигравати мені в Кості!
+Bwahaha--^333333*Hiccup!*^000000	Бва-ха-ха--^333333*Гик!*^000000
+^333333(That thing I saw	^333333(Та річ, яку я бачив
+hooked up to all those	під'єднаною до всіх тих
+wires in the Laboratory	дротів у Лабораторії,
+must have been a piece	мабуть, і є шматочок
+of ^3131FFYmir's Heart^333333. I better	^3131FFYmir's Heart^333333. Треба
+tell Shinokas about this.)^000000	розповісти про це Шинокасу.)^000000
+You're great!	Ти чудовий!
+And I feel great!	І я почуваюся чудово!
+Everything's great!	Усе чудово!
+Bwahahahaahahah!	Бва-ха-ха-ха-ха-ха-ха!
+I feel great!	Я почуваюся чудово!
+I have a total of ^FF00003^000000	У мене всього ^FF00003^000000,
+and you have total ^FF00002^000000.	а у вас — ^FF00002^000000.
+^3355FFThe open window rattles	^3355FFВідчинене вікно деренчить,
+as you enter the room and	коли ти заходиш у кімнату, і тебе
+are welcomed by a sudden	зустрічає раптовий
+chill. A trail of red footprints	холод. Біля твоїх ніг
+lies near your feet.^000000	тягнеться слід червоних відбитків.^000000
+^3355FFA grey sheet lies	^3355FFНа ліжку лежить зім'яте
+rumpled on the bed,	сіре простирадло,
+but you can see dark red	але між складками видно
+stains in between the folds.^000000	темно-червоні плями.^000000
+Behind the pub,	За пабом
+you'll see this old man	ти побачиш старого,
+who's always mumbling	що вічно щось
+something to himself.	бурмоче собі під ніс.
+Sometimes he seems really	Іноді він здається дуже
+angry, but other times he looks	злим, а іноді виглядає
+awfully depressed. He must have	страшенно пригніченим. Він, мабуть,
+lived through some really horrible experience. I can't help but feel really sorry for the old guy.	пережив щось справді жахливе. Мені його дуже шкода.
+He says and does	Він каже й робить
+a lot of strange things.	багато дивного.
+It's sad to see someone	Сумно бачити, як людина
+that old act that way, but	такого віку так поводиться, але
+it makes me wonder what	мене цікавить, що ж
+could have happened to him.	з ним могло статися.
+^8B0000*Beep Boop*^000000	^8B0000*Пі-пу*^000000
+Restricted Access Area.	Зона з обмеженим доступом.
+Please identify yourself	Будь ласка, пройдіть ідентифікацію
+through the system.	в системі.
+Identify.	Ідентифікація.
+password in 60 seconds.	пароль протягом 60 секунд.
+Failure to do so will result	Інакше буде
+in lockout. Please wait.	блокування. Будь ласка, зачекайте.
+^3CBCBCBy the power of p-po-poi-po-poi-poin-poing	^3CBCBCBy the power of p-po-poi-po-poi-poin-poing
+GOD-POING. I NEVER LOSE!^000000	GOD-POING. I NEVER LOSE!^000000
+Time over.	Час вийшов.
+for you to enter the	для введення
+password. Initiating	пароля. Запуск
+lockout. Access denied.	блокування. Доступ заборонено.
+override. Access granted.	обхід. Доступ надано.
+You haved failed	Ви не пройшли
+the identification	перевірку
+check. Access denied.	ідентифікації. Доступ заборонено.
+You must use the	Щоб потрапити до
+security system in order	Лабораторії Einbroch, ви
+to gain access into the	мусите скористатися
+Einbroch Laboratory.	системою безпеки.
+You will be given	Вам буде видано
+a password that you	пароль, який ви
+must input correctly	мусите правильно ввести
+within 60 seconds.	протягом 60 секунд.
+Otherwise, you will	Інакше ви
+fail the security check.	не пройдете перевірку безпеки.
+If you take longer	Якщо витратите більше
+than 3 minutes to	3 хвилин на
+enter the password,	введення пароля,
+the security system	система безпеки
+will initiate lockout.	запустить блокування.
+You have canceled	Ви скасували
+the ID security check.	перевірку ідентифікації.
+You cannot enter.^000000	Ви не можете ввійти.^000000
+[Calla]	[Калла]
+Hello adventurer.	Привіт, шукачу пригод.
+Our city must just be	Наше місто для тебе,
+another place where	мабуть, лише ще одне місце,
+you'll stay no longer	де ти пробудеш не довше
+than a few days.	кількох днів.
+You must have so much	У тебе, мабуть, стільки
+freedom. I envy you. I can't	свободи. Я тобі заздрю. Я не можу
+do what I want to do. I don't	робити те, що хочу. Мені навіть
+even have the courage to tell	бракує сміливості сказати
+my family what I really want,	рідним, чого я насправді хочу,
+much less change things here...	не кажучи вже про те, щоб щось тут змінити...
+How is it like?	Як це?
+Going wherever you	Іти, куди
+please, following your	хочеш, слідуючи
+heart's true desire?	справжньому бажанню серця?
+What I would give to	Чого б я тільки не віддала, щоб
+be able to do that...	так могти...
+I'll try my best to convince	Я щосили намагатимуся переконати
+my parents to accept our	батьків прийняти наші
+relationship. It'll be hard,	стосунки. Буде важко,
+but it's a good first step~	але це добрий перший крок~
+I hope that we can all	Сподіваюся, ми всі разом
+work together to improve	зможемо покращити
+relations between Einbech	стосунки між Einbech
+and Einbroch. The hatred	та Einbroch. Ненависть
+between our towns must end...	між нашими містами має скінчитися...
+what you've done for	те, що ти зробив для
+all of us. I'll be praying	усіх нас. Я молитимуся
+for your safety, adventurer.	за твою безпеку, шукачу пригод.
+I just heard from my mother	Я щойно почула від мами,
+that she's planning to have	що вона збирається випити
+tea with Clitzer! I'm sure that	чаю з Кліцером! Певна, що
+I have you to thank for this~	маю дякувати за це тобі~
+I never dreamed that	Я й мріяти не могла, що
+something as wonderful	станеться щось таке
+as this could happen.	чудове.
+I'm so happy, I could cry...	Я така щаслива, що могла б заплакати...
+I'll always be grateful	Я завжди буду вдячна
+for what you've done.	за те, що ти зробив.
+I feel like such a fool,	Почуваюся такою дурною,
+thinking it was all hopeless.	що думала, ніби все безнадійно.
+I'll be doing my best to have	Я щосили намагатимуся, щоб
+my parents accept Clitzer and	батьки прийняли Кліцера, і
+someday we'll be married~	колись ми одружимося~
+There isn't much that I can	Я небагато можу
+give you, but I can show you	тобі дати, але можу показати
+one of my family's secrets.	одну з таємниць моєї родини.
+It's an invigorating massage	Це бадьорий масаж,
+technique that makes you a lot	що робить тебе набагато
+healthier in only ten seconds.	здоровішим лише за десять секунд.
+Well, please take	Що ж, будь ласка, зніми
+off your equipment	спорядження
+and stand still while	й не рухайся, поки
+I give the massage. It	я роблю масаж. Спершу
+might hurt a bit at first...	може трохи боліти...
+^3355FF*Rub Rub Rub*	^3355FF*Тре-тре-тре*
+*Knead Knead Knead*	*Мну-мну-мну*
