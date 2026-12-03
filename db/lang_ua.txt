@@ -88257,3 +88257,303 @@ So it was ^0000ffEven^000000...	Отже, було ^0000ffEven^000000...
 It's ^0000FFEven^000000, isn't it?	Це ^0000FFEven^000000, так?
 Ooh, this is exciting~	О-о, як захопливо~
 We each both won a round:	Ми обидва виграли по раунду:
+the next round will decide	наступний раунд вирішить,
+who wins and loses!	хто виграє, а хто програє!
+It's my turn to shake	Моя черга трусити
+the coins. Let's see	монети. Подивимося,
+how you fare this time...	як ти впораєшся цього разу...
+Well, it's ^0000FF+.@input+^000000.	Що ж, це ^0000FF+.@input+^000000.
+Looks like I won.	Схоже, я виграв.
+Oh... You won...	О... Ти виграв...
+Hm? You don't even	Гм? У тебе немає навіть
+have 500 zeny to play	500 zeny, щоб зіграти?
+a game? Well, whenever	Ну, коли захочеш
+you feel like playing Coin	зіграти в «Трясіння
+Shake, drop on by.	монет», заходь.
+I still remember that	Я досі пам'ятаю той
+last legendary match with	останній легендарний матч із
+Dalho Kwak. Now that man was	Далхо Кваком. Ото був
+a worthy opponent: he could	гідний суперник: він міг
+read others' hands three times	читати чужі руки втричі
+faster than the normal eye!	швидше за звичайне око!
+God, I miss those	Боже, як я сумую за тими
+days competing against	днями змагань із
+him. I wonder how he's	ним. Цікаво, як він
+been doing lately...	поживає тепер...
+Oh, hello	О, привіт
+Um, was there	Е-е, тобі
+something you wanted?	щось потрібно?
+Rogue Guild's Decoding Request	Запит Гільдії розбійників на розшифрування
+Ah, Marybell sent you?	А, тебе прислала Мерібел?
+I see. I've been struggling	Ясно. Я мучуся,
+trying to decrypt this letter.	намагаючись розшифрувати цей лист.
+Did you want to take a look?	Хочеш поглянути?
+This looks like a piece	Це схоже на чистий
+of blank paper, but if you	аркуш паперу, але якщо
+add just the right amount	додати саме стільки
+of heat and light, you can	тепла й світла, скільки треба, можна
+read its contents. This is	прочитати вміст. Це
+some powerful encryption!	дуже потужне шифрування!
+So far, I've only decrypted	Поки що я розшифрував
+just a portion of the letter's	лише частину
+content. Unfortunately, I ran	вмісту листа. На жаль, у мене
+out of the materials I need to	скінчилися матеріали, потрібні, щоб
+measure how much light and heat	виміряти, скільки світла й тепла
+I need to unlock this message.	треба, щоб відкрити це послання.
+I'm pretty swamped over	У мене тут
+here, but if you're working	повно роботи, але якщо ти працюєш
+for Marybell, I don't think	на Мерібел, думаю, ти
+you'd mind doing a favor	не відмовиш мені в
+for me. Would you gather	послузі. Збереш
+the materials I need?	потрібні мені матеріали?
+So did you bring the	То ти приніс
+things I need to measure	речі, потрібні, щоб виміряти,
+how much light and heat	скільки світла й тепла
+I need to reveal the rest	треба, щоб відкрити решту
+of this secret Z Gang letter?	цього таємного листа банди Z?
+Oh, good. Thanks a lot.	О, добре. Щиро дякую.
+Now I should do my part,	Тепер я маю зробити свою частину
+and decrypt the rest of	й розшифрувати решту
+this letter. Mm... Just	цього листа. М-м... Лише
+give me a second to	дай мені секунду
+make some adjustments...	дещо підлаштувати...
+Oh, what? This language...	О, що? Ця мова...
+It's ancient! Aegye hasn't	Вона давня! Егьє не
+been used in... centuries.	вживали... століттями.
+I've seen Aegye used in the	Я бачив Егьє в
+Book of Forbidden Mystery	Книзі Забороненої Таємниці,
+before it was stolen.	перш ніж її вкрали.
+There's a legend about	Є легенда про
+an ancient civilization that	давню цивілізацію, що
+set the foundation for our	заклала основу нашого
+modern society. The Aegye	сучасного суспільства. Мову
+language was considered	Егьє вважали
+a subcultural phenomenon.	субкультурним явищем.
+Aegye was popular among	Егьє був популярним серед
+children and rebellious	дітей і бунтівних
+teens, but was considered	підлітків, але вважався
+vulgar until it entered the	вульгарним, доки не ввійшов у
+mainstream. Then, somehow... 	мейнстрим. А тоді якось... 
+Aegye destroyed that	Егьє зруйнував мовну
+ancient people's lingual	систему й цивілізацію
+system and civilization	того давнього народу,
+once it was popularized.	щойно став популярним.
+That is why there is strong	Тому сьогодні Егьє
+Aegye censorship today.	суворо цензурують.
+In fact, the existence	Насправді саме існування
+of Aegye is supposed to	Егьє має бути
+be a huge secret. That	великою таємницею. Ця
+language is responsible	мова винна
+for one of the greatest	в одній із найбільших
+disasters of all time.	катастроф усіх часів.
+So what's the letter say?	То що в листі?
+Mm... Let me check...	М-м... Дай-но гляну...
+My knowledge in Aegye	Мої знання Егьє
+is very limited, so...	дуже обмежені, тож...
+That's the nature	Така вже природа
+of Aegye: it is chaotic,	Егьє: він хаотичний
+and barely legible!	і ледь читабельний!
+Regardless, this letter	Хай там як, цей лист
+is invaluable as research	безцінний як дослідницький
+material for my studies.	матеріал для моїх студій.
+It will be enough	Мерібел буде
+for Marybell if you	достатньо, якщо ти
+deliver the message to	передаси їй послання
+her verbatim. Listen	дослівно. Слухай
+to me carefully, and	мене уважно й,
+maybe write this down.	може, запиши це.
+I'm sure Marybell is	Певен, Мерібел
+waiting to learn the	чекає, щоб дізнатися,
+whereabouts of the Z Gang,	де ховається банда Z,
+and this letter might have	а в цьому листі може бути
+a clue. Oh, and remember...	зачіпка. О, і пам'ятай...
+Please tell Marybell	Будь ласка, перекажи Мерібел
+the contents of the	вміст
+Z Gang's letter so that	листа банди Z, щоб
+I can keep the original	я міг залишити оригінал
+document for research purposes.	документа для досліджень.
+Encryption is the art of	Шифрування — мистецтво
+hiding truth in layers of	ховати правду під шарами
+secrecy. My specialty is	таємниці. Мій фах —
+in unraveling the truth	розплутувати правду,
+by breaking encryption.	зламуючи шифри.
+This slab is speaking	Ця плита говорить
+to me! I... I think. Now	до мене! Я... мабуть. Де ж
+where have I heard	я чув таку мову
+talking like this before?	раніше?
+Oh, right! This is that	О, точно! Це та
+trashy language, Aegye,	нікчемна мова, Егьє,
+that Gooho Ahn told me	про яку казав Гухо Ан.
+about. It still sounds	Як на мене, вона досі
+like... A poor excuse	звучить як... жалюгідна
+for language to me.	подоба мови.
+I should talk to it. Um...	Треба з нею поговорити. Е-е...
+Etner n2d sspawrod.^000000	Etner n2d sspawrod.^000000
+Whoa! It's saying	Ого! Тепер вона
+something different now!	каже щось інше!
+I must be doing alright.	Мабуть, у мене виходить.
+Now what do I say?	Що ж тепер сказати?
+Etner r3d sspawrod.^000000	Etner r3d sspawrod.^000000
+Heh! I'm on the right	Хе! Я на правильному
+track. Now what do I say?	шляху. Що ж тепер сказати?
+Um... Now what...?	Е-е... А тепер що...?
+Waaaah! Waaah!	А-а-а! А-а-а!
+What th--?! What's	Що за--?! Що
+happening?! I'm being	відбувається?! Мене
+sucked away somewhere!	кудись затягує!
+Hm? Did I do something	Гм? Я щось зробив
+wrong? It just stopped	не так? Вона раптом
+working all of a sudden.	перестала працювати.
+^FF0000Rrsoy, rrsoy.	^FF0000Rrsoy, rrsoy.
+Ai cn'at elt yoo ni ofr nwo. Plzea ecmo ckba tela.^000000	Ai cn'at elt yoo ni ofr nwo. Plzea ecmo ckba tela.^000000
+I think I should	Мабуть, варто
+try this again.	спробувати ще раз.
+This slab looks pretty	Ця плита виглядає досить
+strange. Is it making	дивно. Вона що, видає
+noises? Hmm... Maybe this	звуки? Гм... Може, це
+is a clue to the Z Gang!	зачіпка щодо банди Z!
+I'll come back later	Повернуся пізніше,
+to investigate this~	щоб це дослідити~
+This used to be	Тут колись
+where the Z Gang	ховалася
+would hide out.	банда Z.
+Good riddance! 	Скатертю дорога! 
+This is a peculiar	Це дивна
+looking slab. It sounds	на вигляд плита. Вона звучить
+like... What are those	як... Що це за
+noises? Huh. Weird.	звуки? Гм. Дивно.
+It's like it's just	Наче вона просто
+talking gibberish.	меле нісенітниці.
+^FF0000*Creak Creak*^000000	^FF0000*Рип-рип*^000000
+Did I just...	Я щойно...
+Hear something	Щось почув
+it? Let me go baaaack~!	це? Відпустіть мене-е-е~!
+You cowardly Z Gang!	Ти, боягузлива бандо Z!
+Come out and surrender!	Виходьте й здавайтеся!
+I've defeated your monster	Я вже переміг ваших
+soldiers already!	солдатів-монстрів!
+This is our greatest	Це наша найбільша
+crisis ever! I don't	криза! Я не
+know what to do, meow!	знаю, що робити, няв!
+The Z Gang's not going	Банда Z ще не
+to surrender yet! Come	здається! Виходьте,
+forth, my loyal servants	мої вірні слуги
+of the darkness!	темряви!
+No-no-no-meow!	Ні-ні-ні-няв!
+Not that button!	Не ту кнопку!
+Huh? Why...?	Га? Чому...?
+You mess with the	Хто зв'яжеться з
+Z Gang, you--wait.	бандою Z, той--стривай.
+Let's just do this later.	Зробімо це пізніше.
+You know, when you're carrying	Ну, коли в тебе буде
+fewer items with you. Then,	менше речей. Тоді
+we can rumble in peace.	ми спокійно поб'ємося.
+too much stuff. You'd	надто багато речей. Краще
+better put some of your	спершу поклади частину
+items away first in Kafra	речей до Kafra
+Storage or something.	Storage чи кудись іще.
+Argh...! What'd 	Ар-р...! Що ти
+you do, Louis?	накоїв, Луї?
+many items: get rid of	багато речей: позбудься
+your extra stuff, put it in	зайвого, поклади його до
+Kafra Storage, sell it, or	Kafra Storage, продай
+whatever, before coming back.	чи ще щось, перш ніж повертатися.
+H-hello? Would you help me?	П-привіт? Допоможете мені?
+You'd be saving this poor man's	Ви врятуєте життя цьому бідоласі,
+life if you would just do me	якщо просто зробите мені
+this favor. Please...	цю послугу. Будь ласка...
+Okay, what can I do to help?	Гаразд, чим можу допомогти?
+It feels so good to talk to	Як же приємно поговорити з
+someone after being ignored	кимось після того, як мене весь цей час
+all this time! I might appear to	ігнорували! Я, може, схожий на
+be a beggar, but I'm actually a	жебрака, але насправді я
+treasure hunter from Prontera.	шукач скарбів із Prontera.
+Umm... So?	Е-е... І що?
+I was so sure I could find	Я був такий певен, що знайду
+the treasure here in Morroc	скарб тут, у Morroc,
+when I first started... I did	коли тільки почав... Я зробив
+all my research and prep work.	усі дослідження й підготовку.
+But after hiring teams of other	Але, найнявши загони інших
+hunters and researchers...	шукачів і дослідників...
+I've spent my entire fortune,	я витратив увесь свій статок,
+and I'm still not any closer	а до скарбу так і не
+to finding that treasure.	наблизився.
+I... I don't even have enough	Я... У мене навіть немає
+money to go back home!	грошей, щоб повернутися додому!
+Won't you spare some	Чи не дасте трохи
+money, so that I can finally	грошей, щоб я нарешті
+go back home to Prontera?	повернувся додому, до Prontera?
+Why don't you just walk?	Чому б просто не піти пішки?
+I can give you some money.	Можу дати трохи грошей.
+What? You don't think that	Що? Думаєте, якби
+if I could walk to Prontera,	я міг дійти до Prontera пішки,
+I'd have done it already?!	то ще не зробив би цього?!
+Why would I even bother to	Навіщо б я тоді
+beg for money? Fine, I don't	жебрав? Гаразд, мені не
+need your brand of sympathy.	потрібне ваше співчуття.
+You know, I had a hot tip	Знаєте, у мене була гаряча підказка,
+that I was going to let you	якою я збирався з вами
+in on, but if you don't want	поділитися, але якщо ви не хочете
+to share, then neither do I!	ділитися, то й я не буду!
+Anything you can spare,	Скільки зможете дати,
+I'll gladly appreciate!	я радо прийму!
+God bless you, bless you!	Благослови вас Бог, благослови!
+Umm... Oh, dear...	Е-е... О, леле...
+You're just as bad off	Вам так само скрутно,
+as I am. I appreciate it,	як і мені. Я вдячний,
+but I can't take your money.	але не можу взяти ваші гроші.
+It's a shame, really.	Шкода, справді.
+If you had given me 1,200	Якби ви дали мені 1,200
+zeny, I would have tipped	zeny, я б підказав
+you off to something big...	вам щось велике...
+Let's see... I just need	Подивимося... Мені потрібно лише
+1,200 zeny. That's enough	1,200 zeny. Цього досить
+Now, I can't let you just	Не можу ж я дозволити вам
+give me money and let you	дати мені гроші й піти
+leave empty handed, can I?	з порожніми руками, правда?
+the hands of someone like	руки когось на кшталт
+run into a pretty bad snag.	натрапив на серйозну перешкоду.
+Please! Please, wait!	Будь ласка! Будь ласка, зачекайте!
+You're an adventurer, aren't	Ви ж шукач пригод,
+you? I have some valuable	правда? У мене є цінна
+information to share if you'd	інформація, якщо ви
+just spare me some... Hey!	дасте мені трохи... Гей!
+Come back! No... I just...	Поверніться! Ні... Я лише...
+You must really want that	Тепер вам, мабуть, дуже хочеться
+treasure now, do you? Just	той скарб, так? Просто
+give me 1,200 zeny for me	дайте мені 1,200 zeny, щоб
+to go back home, and I'll	повернутися додому, і я
+tell you everything I know.	розповім усе, що знаю.
+Give Money	Дати гроші
+Don't Give Money	Не давати грошей
+Ah, good choice!	А, добрий вибір!
+And thank you so much.	І щиро дякую.
+It'll be great to finally be	Як чудово буде нарешті
+back home in Prontera.	повернутися додому, до Prontera.
+What th--?! This isn't	Що за--?! Цього
+enough money for me to go	не вистачить, щоб повернутися
+back home! Well, just come	додому! Що ж, приходьте
+back later once you scrounge	пізніше, коли назбираєте
+up the funds. I'll be waiting.	грошей. Я чекатиму.
+he hands of someone like	руки когось на кшталт
+run into a pretty big snag.	натрапив на велику перешкоду.
+Fine, have it your way.	Гаразд, як хочете.
+I admit that I'm a little	Визнаю, ви мене
+disappointed in you. Aren't	трохи розчарували. Хіба
+you adventurers supposed	шукачі пригод не мають бути
+to be heroes to the people?	героями для людей?
+Oh, you're back?	О, ви повернулися?
+Ah, you must be having	А, вам, мабуть, важко
+trouble finding that guy	знайти того типа,
+I was talking about. He's	про якого я казав. Він
+just in the northern part of^FFFFFF ^000000 this town. It can't be that hard.	просто в північній частині^FFFFFF ^000000 цього міста. Це не так уже й важко.
+You found the treasure?!	Ви знайшли скарб?!
+It... It really exists...	Він... Він справді існує...
+I'm sorry, it's just been	Вибачте, просто це була
+my dream to... I feel like	моя мрія... Мені хочеться
+crying... Oh, God... I don't	плакати... О Боже... Я не
+know what this feeling is...	знаю, що це за почуття...
+I mean... I feel so	Тобто... Я такий
+damned happy, but...	до біса щасливий, але...
+I spent my entire fortune...	Я витратив увесь свій статок...
+Ruined my whole life just	Зруйнував усе своє життя лише

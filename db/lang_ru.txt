@@ -88257,3 +88257,303 @@ So it was ^0000ffEven^000000...	Значит, было ^0000ffEven^000000...
 It's ^0000FFEven^000000, isn't it?	Это ^0000FFEven^000000, да?
 Ooh, this is exciting~	О-о, как увлекательно~
 We each both won a round:	Мы оба выиграли по раунду:
+the next round will decide	следующий раунд решит,
+who wins and loses!	кто выиграет, а кто проиграет!
+It's my turn to shake	Моя очередь трясти
+the coins. Let's see	монеты. Посмотрим,
+how you fare this time...	как ты справишься на этот раз...
+Well, it's ^0000FF+.@input+^000000.	Что ж, это ^0000FF+.@input+^000000.
+Looks like I won.	Похоже, я выиграл.
+Oh... You won...	О... Ты выиграл...
+Hm? You don't even	Хм? У тебя нет даже
+have 500 zeny to play	500 zeny, чтобы сыграть?
+a game? Well, whenever	Ну, когда захочешь
+you feel like playing Coin	сыграть в «Тряску
+Shake, drop on by.	монет», заходи.
+I still remember that	Я до сих пор помню тот
+last legendary match with	последний легендарный матч с
+Dalho Kwak. Now that man was	Далхо Кваком. Вот это был
+a worthy opponent: he could	достойный соперник: он мог
+read others' hands three times	читать чужие руки втрое
+faster than the normal eye!	быстрее обычного глаза!
+God, I miss those	Боже, как я скучаю по тем
+days competing against	дням состязаний с
+him. I wonder how he's	ним. Интересно, как он
+been doing lately...	поживает теперь...
+Oh, hello	О, привет
+Um, was there	Э-э, тебе
+something you wanted?	что-то нужно?
+Rogue Guild's Decoding Request	Запрос Гильдии разбойников на расшифровку
+Ah, Marybell sent you?	А, тебя прислала Мэрибел?
+I see. I've been struggling	Ясно. Я мучаюсь,
+trying to decrypt this letter.	пытаясь расшифровать это письмо.
+Did you want to take a look?	Хочешь взглянуть?
+This looks like a piece	Это похоже на чистый
+of blank paper, but if you	лист бумаги, но если
+add just the right amount	добавить ровно столько
+of heat and light, you can	тепла и света, сколько нужно, можно
+read its contents. This is	прочитать содержимое. Это
+some powerful encryption!	очень мощное шифрование!
+So far, I've only decrypted	Пока что я расшифровал
+just a portion of the letter's	лишь часть
+content. Unfortunately, I ran	содержимого письма. К сожалению, у меня
+out of the materials I need to	кончились материалы, нужные, чтобы
+measure how much light and heat	измерить, сколько света и тепла
+I need to unlock this message.	нужно, чтобы открыть это послание.
+I'm pretty swamped over	У меня тут
+here, but if you're working	полно работы, но если ты работаешь
+for Marybell, I don't think	на Мэрибел, думаю, ты
+you'd mind doing a favor	не откажешь мне в
+for me. Would you gather	услуге. Соберёшь
+the materials I need?	нужные мне материалы?
+So did you bring the	Так ты принёс
+things I need to measure	вещи, нужные, чтобы измерить,
+how much light and heat	сколько света и тепла
+I need to reveal the rest	нужно, чтобы открыть остаток
+of this secret Z Gang letter?	этого тайного письма банды Z?
+Oh, good. Thanks a lot.	О, хорошо. Большое спасибо.
+Now I should do my part,	Теперь я должен сделать свою часть
+and decrypt the rest of	и расшифровать остаток
+this letter. Mm... Just	этого письма. М-м... Только
+give me a second to	дай мне секунду
+make some adjustments...	кое-что подстроить...
+Oh, what? This language...	О, что? Этот язык...
+It's ancient! Aegye hasn't	Он древний! Эгье не
+been used in... centuries.	использовали... веками.
+I've seen Aegye used in the	Я видел Эгье в
+Book of Forbidden Mystery	Книге Запретной Тайны,
+before it was stolen.	прежде чем её украли.
+There's a legend about	Есть легенда о
+an ancient civilization that	древней цивилизации, которая
+set the foundation for our	заложила основу нашего
+modern society. The Aegye	современного общества. Язык
+language was considered	Эгье считали
+a subcultural phenomenon.	субкультурным явлением.
+Aegye was popular among	Эгье был популярен среди
+children and rebellious	детей и бунтующих
+teens, but was considered	подростков, но считался
+vulgar until it entered the	вульгарным, пока не вошёл в
+mainstream. Then, somehow... 	мейнстрим. А потом как-то...
+Aegye destroyed that	Эгье разрушил языковую
+ancient people's lingual	систему и цивилизацию
+system and civilization	того древнего народа,
+once it was popularized.	как только стал популярным.
+That is why there is strong	Поэтому сегодня Эгье
+Aegye censorship today.	строго цензурируют.
+In fact, the existence	На самом деле само существование
+of Aegye is supposed to	Эгье должно быть
+be a huge secret. That	большой тайной. Этот
+language is responsible	язык виновен
+for one of the greatest	в одной из величайших
+disasters of all time.	катастроф всех времён.
+So what's the letter say?	Так что в письме?
+Mm... Let me check...	М-м... Дай-ка гляну...
+My knowledge in Aegye	Мои знания Эгье
+is very limited, so...	очень ограничены, так что...
+That's the nature	Такова уж природа
+of Aegye: it is chaotic,	Эгье: он хаотичен
+and barely legible!	и едва читаем!
+Regardless, this letter	Как бы то ни было, это письмо
+is invaluable as research	бесценно как исследовательский
+material for my studies.	материал для моих изысканий.
+It will be enough	Мэрибел будет
+for Marybell if you	достаточно, если ты
+deliver the message to	передашь ей послание
+her verbatim. Listen	дословно. Слушай
+to me carefully, and	меня внимательно и,
+maybe write this down.	может, запиши это.
+I'm sure Marybell is	Уверен, Мэрибел
+waiting to learn the	ждёт, чтобы узнать,
+whereabouts of the Z Gang,	где прячется банда Z,
+and this letter might have	а в этом письме может быть
+a clue. Oh, and remember...	зацепка. О, и помни...
+Please tell Marybell	Пожалуйста, перескажи Мэрибел
+the contents of the	содержимое
+Z Gang's letter so that	письма банды Z, чтобы
+I can keep the original	я мог оставить оригинал
+document for research purposes.	документа для исследований.
+Encryption is the art of	Шифрование — искусство
+hiding truth in layers of	прятать правду под слоями
+secrecy. My specialty is	тайны. Моя специальность —
+in unraveling the truth	распутывать правду,
+by breaking encryption.	взламывая шифры.
+This slab is speaking	Эта плита говорит
+to me! I... I think. Now	со мной! Я... наверное. Где же
+where have I heard	я слышал такую речь
+talking like this before?	раньше?
+Oh, right! This is that	О, точно! Это тот
+trashy language, Aegye,	никчёмный язык, Эгье,
+that Gooho Ahn told me	о котором говорил Гухо Ан.
+about. It still sounds	По-моему, он всё ещё
+like... A poor excuse	звучит как... жалкая
+for language to me.	пародия на язык.
+I should talk to it. Um...	Нужно с ней поговорить. Э-э...
+Etner n2d sspawrod.^000000	Etner n2d sspawrod.^000000
+Whoa! It's saying	Ого! Теперь она
+something different now!	говорит что-то другое!
+I must be doing alright.	Видимо, у меня получается.
+Now what do I say?	Что же теперь сказать?
+Etner r3d sspawrod.^000000	Etner r3d sspawrod.^000000
+Heh! I'm on the right	Хе! Я на правильном
+track. Now what do I say?	пути. Что же теперь сказать?
+Um... Now what...?	Э-э... А теперь что...?
+Waaaah! Waaah!	А-а-а! А-а-а!
+What th--?! What's	Что за--?! Что
+happening?! I'm being	происходит?! Меня
+sucked away somewhere!	куда-то затягивает!
+Hm? Did I do something	Хм? Я что-то сделал
+wrong? It just stopped	не так? Она вдруг
+working all of a sudden.	перестала работать.
+^FF0000Rrsoy, rrsoy.	^FF0000Rrsoy, rrsoy.
+Ai cn'at elt yoo ni ofr nwo. Plzea ecmo ckba tela.^000000	Ai cn'at elt yoo ni ofr nwo. Plzea ecmo ckba tela.^000000
+I think I should	Наверное, стоит
+try this again.	попробовать ещё раз.
+This slab looks pretty	Эта плита выглядит довольно
+strange. Is it making	странно. Она что, издаёт
+noises? Hmm... Maybe this	звуки? Хм... Может, это
+is a clue to the Z Gang!	зацепка насчёт банды Z!
+I'll come back later	Вернусь позже,
+to investigate this~	чтобы это исследовать~
+This used to be	Здесь когда-то
+where the Z Gang	пряталась
+would hide out.	банда Z.
+Good riddance! 	Скатертью дорога!
+This is a peculiar	Это странная
+looking slab. It sounds	с виду плита. Она звучит
+like... What are those	как... Что это за
+noises? Huh. Weird.	звуки? Хм. Странно.
+It's like it's just	Будто она просто
+talking gibberish.	несёт тарабарщину.
+^FF0000*Creak Creak*^000000	^FF0000*Скрип-скрип*^000000
+Did I just...	Я только что...
+Hear something	Что-то услышал
+it? Let me go baaaack~!	это? Отпустите меня-а-а~!
+You cowardly Z Gang!	Ты, трусливая банда Z!
+Come out and surrender!	Выходите и сдавайтесь!
+I've defeated your monster	Я уже победил ваших
+soldiers already!	солдат-монстров!
+This is our greatest	Это наш величайший
+crisis ever! I don't	кризис! Я не
+know what to do, meow!	знаю, что делать, мяу!
+The Z Gang's not going	Банда Z ещё не
+to surrender yet! Come	сдаётся! Выходите,
+forth, my loyal servants	мои верные слуги
+of the darkness!	тьмы!
+No-no-no-meow!	Нет-нет-нет-мяу!
+Not that button!	Не ту кнопку!
+Huh? Why...?	А? Почему...?
+You mess with the	Кто свяжется с
+Z Gang, you--wait.	бандой Z, тот--погоди.
+Let's just do this later.	Сделаем это позже.
+You know, when you're carrying	Ну, когда у тебя будет
+fewer items with you. Then,	меньше вещей. Тогда
+we can rumble in peace.	мы спокойно подерёмся.
+too much stuff. You'd	слишком много вещей. Лучше
+better put some of your	сначала положи часть
+items away first in Kafra	вещей в Kafra
+Storage or something.	Storage или куда-то ещё.
+Argh...! What'd 	Ар-р...! Что ты
+you do, Louis?	натворил, Луи?
+many items: get rid of	много вещей: избавься
+your extra stuff, put it in	лишнего, положи его в
+Kafra Storage, sell it, or	Kafra Storage, продай
+whatever, before coming back.	или ещё что-нибудь, прежде чем возвращаться.
+H-hello? Would you help me?	З-здравствуйте? Поможете мне?
+You'd be saving this poor man's	Вы спасёте жизнь этому бедолаге,
+life if you would just do me	если просто окажете мне
+this favor. Please...	эту услугу. Пожалуйста...
+Okay, what can I do to help?	Ладно, чем могу помочь?
+It feels so good to talk to	Как же приятно поговорить с
+someone after being ignored	кем-то после того, как меня всё это время
+all this time! I might appear to	игнорировали! Я, может, похож на
+be a beggar, but I'm actually a	нищего, но на самом деле я
+treasure hunter from Prontera.	охотник за сокровищами из Prontera.
+Umm... So?	Э-э... И что?
+I was so sure I could find	Я был так уверен, что найду
+the treasure here in Morroc	сокровище здесь, в Morroc,
+when I first started... I did	когда только начинал... Я провёл
+all my research and prep work.	все исследования и подготовку.
+But after hiring teams of other	Но, наняв отряды других
+hunters and researchers...	охотников и исследователей...
+I've spent my entire fortune,	я потратил всё своё состояние,
+and I'm still not any closer	а к сокровищу так и не
+to finding that treasure.	приблизился.
+I... I don't even have enough	Я... У меня даже нет
+money to go back home!	денег, чтобы вернуться домой!
+Won't you spare some	Не дадите ли немного
+money, so that I can finally	денег, чтобы я наконец
+go back home to Prontera?	вернулся домой, в Prontera?
+Why don't you just walk?	Почему бы просто не пойти пешком?
+I can give you some money.	Могу дать немного денег.
+What? You don't think that	Что? Думаете, если бы
+if I could walk to Prontera,	я мог дойти до Prontera пешком,
+I'd have done it already?!	то ещё не сделал бы этого?!
+Why would I even bother to	Зачем бы я тогда
+beg for money? Fine, I don't	попрошайничал? Ладно, мне не
+need your brand of sympathy.	нужно ваше сочувствие.
+You know, I had a hot tip	Знаете, у меня была горячая подсказка,
+that I was going to let you	которой я собирался с вами
+in on, but if you don't want	поделиться, но если вы не хотите
+to share, then neither do I!	делиться, то и я не буду!
+Anything you can spare,	Сколько сможете дать,
+I'll gladly appreciate!	я с радостью приму!
+God bless you, bless you!	Благослови вас Бог, благослови!
+Umm... Oh, dear...	Э-э... О, боже...
+You're just as bad off	Вам так же туго,
+as I am. I appreciate it,	как и мне. Я благодарен,
+but I can't take your money.	но не могу взять ваши деньги.
+It's a shame, really.	Жаль, правда.
+If you had given me 1,200	Если бы вы дали мне 1,200
+zeny, I would have tipped	zeny, я бы подсказал
+you off to something big...	вам кое-что крупное...
+Let's see... I just need	Посмотрим... Мне нужно всего
+1,200 zeny. That's enough	1,200 zeny. Этого достаточно
+Now, I can't let you just	Не могу же я позволить вам
+give me money and let you	дать мне деньги и уйти
+leave empty handed, can I?	с пустыми руками, правда?
+the hands of someone like	руки кого-то вроде
+run into a pretty bad snag.	наткнулся на серьёзное препятствие.
+Please! Please, wait!	Пожалуйста! Пожалуйста, подождите!
+You're an adventurer, aren't	Вы ведь искатель приключений,
+you? I have some valuable	правда? У меня есть ценная
+information to share if you'd	информация, если вы
+just spare me some... Hey!	дадите мне немного... Эй!
+Come back! No... I just...	Вернитесь! Нет... Я только...
+You must really want that	Теперь вам, наверное, очень хочется
+treasure now, do you? Just	то сокровище, да? Просто
+give me 1,200 zeny for me	дайте мне 1,200 zeny, чтобы
+to go back home, and I'll	вернуться домой, и я
+tell you everything I know.	расскажу всё, что знаю.
+Give Money	Дать деньги
+Don't Give Money	Не давать денег
+Ah, good choice!	А, хороший выбор!
+And thank you so much.	И огромное спасибо.
+It'll be great to finally be	Как здорово будет наконец
+back home in Prontera.	вернуться домой, в Prontera.
+What th--?! This isn't	Что за--?! Этого
+enough money for me to go	не хватит, чтобы вернуться
+back home! Well, just come	домой! Что ж, приходите
+back later once you scrounge	позже, когда наскребёте
+up the funds. I'll be waiting.	денег. Я буду ждать.
+he hands of someone like	руки кого-то вроде
+run into a pretty big snag.	наткнулся на большое препятствие.
+Fine, have it your way.	Ладно, как хотите.
+I admit that I'm a little	Признаю, вы меня
+disappointed in you. Aren't	немного разочаровали. Разве
+you adventurers supposed	искатели приключений не должны быть
+to be heroes to the people?	героями для людей?
+Oh, you're back?	О, вы вернулись?
+Ah, you must be having	А, вам, наверное, трудно
+trouble finding that guy	найти того типа,
+I was talking about. He's	о котором я говорил. Он
+just in the northern part of^FFFFFF ^000000 this town. It can't be that hard.	прямо в северной части^FFFFFF ^000000 этого города. Это не так уж и трудно.
+You found the treasure?!	Вы нашли сокровище?!
+It... It really exists...	Оно... Оно правда существует...
+I'm sorry, it's just been	Простите, просто это была
+my dream to... I feel like	моя мечта... Мне хочется
+crying... Oh, God... I don't	плакать... О Боже... Я не
+know what this feeling is...	знаю, что это за чувство...
+I mean... I feel so	То есть... Я так
+damned happy, but...	чертовски счастлив, но...
+I spent my entire fortune...	Я потратил всё своё состояние...
+Ruined my whole life just	Разрушил всю свою жизнь лишь
