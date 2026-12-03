@@ -46,7 +46,7 @@ Here is your album. Use it wisely!	Ось твій альбом. Використовуй його з розумом!
 Fine. Many people want my albums anyway.	Гаразд. Мої альбоми й так багато кому потрібні.
 [Shady Dealer]	[Темний ділок]
 Psst... Hey, you! Come closer, don't draw any attention.	Пст... Агов, ти! Підійди ближче, не привертай уваги.
-Look, here's the deal... Some rich guy in Prontera was talking too much, and this chest accidentally... uh... changed owners.	Слухай, справа така... Один багатій у Пронтері забагато балакав, і ця скринька випадково... е-е... змінила власника.
+Look, here's the deal... Some rich guy in Prontera was talking too much, and this chest accidentally... uh... changed owners.	Слухай, справа така... Один багатій у Prontera забагато балакав, і ця скринька випадково... е-е... змінила власника.
 Anyway, it's too hot for me to keep. Take this ^FF0000Jewel Box^000000 for just ^0000FF1 Silver Coin^000000.	Загалом, тримати її в себе мені занадто гаряче. Бери цю ^FF0000Jewel Box^000000 всього за ^0000FF1 Silver Coin^000000.
 Deal, give me the box	Згода, давай скриньку
 No, I don't buy stolen goods	Ні, я не купую крадене
@@ -438,13 +438,13 @@ You can't use such big password.	Такий великий пароль використати не можна.
 Opening storage. Please wait.	Відкриваю сховище. Зачекайте.
 Welcome to Kafra Service!	Ласкаво просимо до служби Kafra!
 Would you like to go back to the world of the living?	Бажаєте повернутися у світ живих?
-Teleport to Prontera costs ^FF00002,000 Zeny^000000.	Телепорт до Пронтери коштує ^FF00002,000 Zeny^000000.
-Teleport to Prontera	Телепорт до Пронтери
+Teleport to Prontera costs ^FF00002,000 Zeny^000000.	Телепорт до Prontera коштує ^FF00002,000 Zeny^000000.
+Teleport to Prontera	Телепорт до Prontera
 Open Storage	Відкрити сховище
 I'm sorry, but you don't have enough Zeny.	Вибачте, але у вас недостатньо Zeny.
 Have a safe journey!	Безпечної дороги!
 Let me open your personal storage for you.	Зараз відкрию ваше особисте сховище.
-[Alberta Guide]	[Гід Альберти]
+[Alberta Guide]	[Гід Alberta]
 the Port City. Feel free	портового міста. Не соромтеся
 to ask me if you're having	звертатися до мене, якщо
 trouble finding anything in	не можете щось знайти в
@@ -42807,30 +42807,30 @@ Take care, boy~	Бережи себе, хлопче~
 Don't hold a grudge against me.	Не тримай на мене зла.
 You don't have enough money...	У тебе не вистачає грошей...
 Come back when you have at least 5,000 zeny.	Повертайся, коли матимеш щонайменше 5,000 зені.
-[Brasilis Guide]	[Гід Бразиліса]
-Welcome to everyone that has come to Brasilis, a wonderfull land with	Ласкаво просимо всіх, хто прибув до Бразиліса, чудової землі,
+[Brasilis Guide]	[Гід Brasilis]
+Welcome to everyone that has come to Brasilis, a wonderfull land with	Ласкаво просимо всіх, хто прибув до Brasilis, чудової землі,
 a warm sun shining down on us.	над якою сяє тепле сонце.
 If you have any question, just ask me.	Якщо маєте запитання, просто спитайте мене.
 Delete marks on the mini-map.	Прибрати позначки з мінікарти.
 Toucan Happy Inn	Готель «Щасливий тукан»
 Jungle Cable	Канатна дорога в джунглі
 Art Museum	Художній музей
-Brasilis Market	Ринок Бразиліса
+Brasilis Market	Ринок Brasilis
 The Toucan Happy Inn is near here, it's located here ^FF0000+^000000.	Готель «Щасливий тукан» поруч, він ось тут ^FF0000+^000000.
 Want to travel to the Jungle? You can	Хочете в джунглі? Можна
 go to the Jungle Cable located here ^0xCC6600+^000000.	скористатися канатною дорогою, вона ось тут ^0xCC6600+^000000.
-The Art Museum, is the pride of Brasilis, it is located here ^00FF00+^000000.	Художній музей — гордість Бразиліса, він ось тут ^00FF00+^000000.
+The Art Museum, is the pride of Brasilis, it is located here ^00FF00+^000000.	Художній музей — гордість Brasilis, він ось тут ^00FF00+^000000.
 You can buy many items in the Market located here ^00FF00+^000000.	Багато товарів можна купити на ринку, він ось тут ^00FF00+^000000.
 If you want to delete the location	Щоб прибрати позначку,
 choose 'Delete marks on the	оберіть «Прибрати позначки з
 Exploring things here on your own can also be fun.	Досліджувати все тут самому теж буває цікаво.
 Anyway, take care.	Хай там як, бережіть себе.
-[Moscovia Guide]	[Гід Московії]
+[Moscovia Guide]	[Гід Moscovia]
 Here is the paradise spreading on	Ось рай, що розкинувся
 the endless seas	серед безкраїх морів
 You'll be happy with the beautiful	Вас потішать чудові
 scenery and the sunlight!	краєвиди та сонячне світло!
-I was sent from Moscovia Palace	Мене прислали з палацу Московії,
+I was sent from Moscovia Palace	Мене прислали з палацу Moscovia,
 to guide tourists and to give them	щоб я супроводжував туристів і
 information on this town.	розповідав їм про це місто.
 If you have some questions, please ask me.	Якщо маєте запитання, будь ласка, питайте.
@@ -42841,13 +42841,13 @@ Armor Shop	Крамниця броні
 An Inn	Готель
 The Palace can be found ^ff0000+^000000 at the	Палац розташований ^ff0000+^000000 у
 end of the North sea from	кінці Північного моря від
-Rune-Midgarts.	Рун-Мідгарду.
+Rune-Midgarts.	Rune-Midgarts.
 There resides our Lord the Czar of	Там живуть наш володар — цар
-Moscovia and his retainers.	Московії — та його наближені.
+Moscovia and his retainers.	Moscovia — та його наближені.
 The Armor Shop is located at the	Крамниця броні розташована в
 southwest corner of town..	південно-західному куті міста..
 You can buy armor made by the best	Там можна купити броню, яку зробили
-craftsmen of Moscovia there.	найкращі майстри Московії.
+craftsmen of Moscovia there.	найкращі майстри Moscovia.
 The Tool Shop is located just south	Крамниця речей розташована трохи на південь
 from the center of town.	від центру міста.
 You can find all sorts of things	Там є все, що потрібно
@@ -42860,23 +42860,23 @@ I've deleted all marks on the mini-map.	Я прибрав усі позначки з мінікарти.
 Whenever you'd like to put marks	Якщо захочете знову поставити
 there, you can ask me.	позначки, звертайтеся до мене.
 It'd be great to walk about alone.	Чудово було б прогулятися самому.
-[Veins Guide]	[Гід Вейнса]
-Desert City Veins welcomes adventurers seeking shelter from harsh sandstorms.	Пустельне місто Вейнс вітає мандрівників, що шукають прихистку від лютих піщаних бур.
+[Veins Guide]	[Гід Veins]
+Desert City Veins welcomes adventurers seeking shelter from harsh sandstorms.	Пустельне місто Veins вітає мандрівників, що шукають прихистку від лютих піщаних бур.
 If this is the first time for you to use the guide services, why don't you check the ...	Якщо ви вперше користуєтеся послугами гіда, чому б не подивитися...
-I can tell you any building location as long as it is in Veins.	Я підкажу, де будь-яка будівля, якщо вона у Вейнсі.
+I can tell you any building location as long as it is in Veins.	Я підкажу, де будь-яка будівля, якщо вона у Veins.
 Temple	Храм
 Airship	Повітряний корабель
 Geological Research Institute	Геологічний дослідницький інститут
 Our temple is located north,	Наш храм на півночі,
 and always crowded with sincere followers of Goddess Freya.	і там завжди повно щирих прихильників богині Фреї.
 You can rest your fatigue of the journey in the Inn.	Втому з дороги можна зняти в готелі.
-The left building next to me is the Inn of Veins.	Будівля ліворуч від мене — готель Вейнса.
+The left building next to me is the Inn of Veins.	Будівля ліворуч від мене — готель Veins.
 Yes, you should protect yourself from danger on your own.	Так, від небезпек треба захищатися самому.
 Purchase high quality weapons at affordable prices.	Купуйте якісну зброю за доступними цінами.
-The Veins Weapon Shop is located to the West.	Крамниця зброї Вейнса — на заході.
+The Veins Weapon Shop is located to the West.	Крамниця зброї Veins — на заході.
 Have you packed enough necessities  for your adventure?	Ви запаслися всім потрібним для пригод?
-If not, I suggest you check what the Veins in the Center can offer you.	Якщо ні, раджу подивитися, що може запропонувати Вейнс у центрі.
-Please be aware that Veins only operates cargo airships.	Зауважте: у Вейнсі літають тільки вантажні повітряні кораблі.
+If not, I suggest you check what the Veins in the Center can offer you.	Якщо ні, раджу подивитися, що може запропонувати Veins у центрі.
+Please be aware that Veins only operates cargo airships.	Зауважте: у Veins літають тільки вантажні повітряні кораблі.
 If you'd like to make friends with	Якщо хочете подружитися
 the townspeople, I suggest you	з містянами, раджу
 go have a drink at the tavern to	випити в таверні
@@ -42886,7 +42886,7 @@ Then you'd better go check out the	Тоді вам варто зазирнути до
 Geological Research Institute on	Геологічного дослідницького інституту
 the 2nd floor of the weapon shop.	на 2-му поверсі крамниці зброї.
 just ask me again, and choose 'Remove Marks from Mini-Map' menu.	просто спитайте мене знову й оберіть пункт «Прибрати позначки з мінікарти».
-Enjoy your stay in Veins.	Приємного перебування у Вейнсі.
+Enjoy your stay in Veins.	Приємного перебування у Veins.
 [Brace]	[Брейс]
 Great job. Now, all you	Чудова робота. Тепер вам
 need to do is destroy this	лишилося знищити цей
@@ -43073,3 +43073,1101 @@ Now you have a nice day.	Гарного дня.
 Quite of an adventurer huh? Well, shall we?	Справжній шукач пригод, га? Ну що, почнімо?
 Well that's too bad.	Ох, шкода.
 The requested equipment has failed to enchant.	Зачарувати цю річ не вдалося.
+^3355FFElunium has been	^3355FFElunium покладено
+placed in the center.^000000	в центр.^000000
+^3355FFOridecon has been	^3355FFOridecon покладено
+^3355FFStones have been	^3355FFStone покладено
+^3355FFYou have lined the	^3355FFТи обклав
+outside of the center	центр ззовні
+with some Elunium.^000000	шаром Elunium.^000000
+with some Oridecon.^000000	шаром Oridecon.^000000
+with some Stones.^000000	шаром Stone.^000000
+^3355FFYou covered the	^3355FFТи накрив
+rest of the materials	решту матеріалів
+^3355FFNow you need to arrange	^3355FFТепер треба правильно
+the enchanted Gemstones	розкласти зачаровані
+accordingly. You can identify	самоцвіти. Їхні магічні
+their Magic properties by	властивості видно
+their casting effect.^000000	з ефекту при накладанні.^000000
+^3355FFThe Gemstones must	^3355FFСамоцвіти треба
+be arranged in the correct	розкласти в правильному
+order according to their	порядку відповідно до їхніх
+magic properties and power.^000000	магічних властивостей і сили.^000000
+^3355FFYou placed the Red Gemstone.	^3355FFТи поклав Red Gemstone.
+However, the Guardian Stone	Але Система ремонту
+Repair System failed because	Каменя-охоронця зламалася
+of a magic power conflict.^000000	через конфлікт магічних сил.^000000
+^3355FFYou placed the Yellow Gemstone.	^3355FFТи поклав Yellow Gemstone.
+^3355FFYou placed the Blue Gemstone.^000000	^3355FFТи поклав Blue Gemstone.^000000
+^3355FFYou placed the Red Gemstone.^000000	^3355FFТи поклав Red Gemstone.^000000
+^3355FFYou placed the Blue Gemstone.	^3355FFТи поклав Blue Gemstone.
+^3355FFYou placed the Yellow Gemstone.^000000	^3355FFТи поклав Yellow Gemstone.^000000
+^3355FFThe Guardian Stone	^3355FFСистема ремонту
+Repair System has	Каменя-охоронця
+already completed.^000000	вже завершила роботу.^000000
+^3355FFIt is impossible to	^3355FFНеможливо
+rebuild the Guardian	відбудувати Камінь-
+Stone because the	охоронець, бо тут
+Emperium is not present.^000000	немає Емперіума.^000000
+^3355FFThe Gemstones have been	^3355FFСамоцвіти розкладено,
+arranged, and the Guardian	і Камінь-охоронець
+Stone is successfully repaired.^000000	успішно відремонтовано.^000000
+^3355FFAfter all of that work...	^3355FFПісля всієї цієї роботи...
+It looks like you failed	Схоже, тобі не вдалося
+to fix the Guardian Stone,	полагодити Камінь-охоронець,
+and lost some materials.^000000	і частину матеріалів втрачено.^000000
+^3355FFYou don't have enough	^3355FFУ тебе бракує
+materials to repair	матеріалів для ремонту
+the Guardian Stone.^000000	Каменя-охоронця.^000000
+successfully completed.^000000	успішно завершено.^000000
+^3355FFDemolished Fortress	^3355FFЗруйновану Браму фортеці
+Gates can be repaired,	можна відремонтувати,
+but you will need to gather	але для цього треба зібрати
+the following materials.^000000	такі матеріали.^000000
+^4D4DFF10 Steel^000000,	^4D4DFF10 Steel^000000,
+^4D4DFF30 Trunks^000000,	^4D4DFF30 Trunk^000000,
+^4D4DFF5 Oridecon^000000, and	^4D4DFF5 Oridecon^000000 і
+^4D4DFF10 Emveretarcon^000000.	^4D4DFF10 Emveretarcon^000000.
+^3355FFYou will need Trunks to	^3355FFTrunk потрібні, щоб
+repair the support frame,	полагодити опорну раму,
+Oridecon to enhance the	Oridecon — щоб посилити
+gate's endurance, and	міцність брами, а
+Emveretarcon to basically	Emveretarcon — щоб усе це
+hold everything together.^000000	тримати купи.^000000
+^3355FFThe support frame	^3355FFОпорна рама
+is badly damaged:	сильно пошкоджена:
+fixing this part	полагодити її —
+is a top priority.^000000	найперше завдання.^000000
+^3355FFThe frame has been	^3355FFРаму
+reinforced with wood.^000000	укріплено деревом.^000000
+^3355FFYou tried using steel,	^3355FFТи спробував сталь,
+but it's not working very	але вона не дуже
+well. You'll have to try	допомагає. Доведеться
+something else.^000000	спробувати щось інше.^000000
+^3355FFYou tried using emveretarcon,	^3355FFТи спробував emveretarcon,
+but it's not working very well.^FFFFFF ^3355FF You'll have to try something else.	але він не дуже допомагає.^FFFFFF ^3355FF Доведеться спробувати щось інше.
+^3355FFYou tried using oridecon,	^3355FFТи спробував oridecon,
+^3355FFIt looks like the gate's	^3355FFСхоже, загальну міцність
+overall endurance needs to	брами треба чимось
+be reinforced with something.^000000	посилити.^000000
+^3355FFYou tried using wood	^3355FFТи спробував укріпити
+to reinforce the gate.^000000	браму деревом.^000000
+^3355FFYou tried using steel	^3355FFТи спробував укріпити
+to reinforce the gate, but	браму сталлю, але
+it's not working well at all.	це зовсім не допомагає.
+You'll have to start over.^000000	Доведеться почати спочатку.^000000
+^3355FFYou tried using emveretarcon	^3355FFТи спробував укріпити браму
+to reinforce the gate, but it's	emveretarcon, але це
+not working well at all.	зовсім не допомагає.
+^3355FFYou hammered the	^3355FFТи проковав
+oridecon: it looks	oridecon: схоже,
+like this will work.^000000	це спрацює.^000000
+^3355FFThe damage to the gate	^3355FFЧерез пошкодження брами
+has caused all these	пішли всі ці
+cracks. You'll have to	тріщини. Їх треба
+weld them solid somehow.^000000	якось заварити.^000000
+^3355FFYou tried using wood to fix	^3355FFТи спробував полагодити це
+this problem, but it seems	деревом, але, здається,
+to have made it worse.	стало тільки гірше.
+You'll have to start all over.^000000	Доведеться почати все спочатку.^000000
+^3355FFYou used steel to weld	^3355FFТи заварив сталлю
+all the cracks: the gate is	всі тріщини: брама
+is starting to look more solid.^000000	починає виглядати міцніше.^000000
+^3355FFNow you need to make	^3355FFТепер треба переконатися,
+sure that the gate is held	що брама
+together pretty solidly.^000000	тримається міцно.^000000
+^3355FFYou successfully used	^3355FFТи успішно використав
+the emveretarcon to repair	emveretarcon і полагодив
+much of the gate's damage.^000000	більшу частину брами.^000000
+^3355FFWell, it looks like	^3355FFЩо ж, схоже,
+you're just about done	ремонт брами майже
+with repairing the gate.^000000	завершено.^000000
+^3355FFUnfortunately, the Fortress	^3355FFНа жаль, Браму
+Gate can't be reconstructed:	фортеці не відбудувати:
+the Emperium is no longer here.^000000	Емперіума тут більше немає.^000000
+^3355FFThe Fortress Gate has	^3355FFБраму фортеці
+been successfully repaired!^000000	успішно відремонтовано!^000000
+^3355FFThe wall has been breached,	^3355FFСтіну проломлено,
+and the attempt to repair the	і спроба полагодити
+Fortress Gate has failed.	Браму фортеці провалилася.
+You lost some of your	Ти втратив частину
+repair resources...^000000	ремонтних матеріалів...^000000
+^3355FFYou can't attempt to repair	^3355FFНе можна ремонтувати
+the Fortress Gate if you don't	Браму фортеці, якщо в тебе
+have all the needed materials.^000000	немає всіх потрібних матеріалів.^000000
+^3355FFThis is the Stronghold	^3355FFЦе Служба телепортації
+Teleport Service. Please	фортеці. Будь ласка,
+choose a destination	оберіть місце
+within the stronghold.^000000	у фортеці.^000000
+First Gate House	Перший Брамний будинок
+Second Gate House	Другий Брамний будинок
+Defense Area 1-1	Зона оборони 1-1
+Defense Area 1-2	Зона оборони 1-2
+Defense Area 2-1	Зона оборони 2-1
+Defense Area 2-2	Зона оборони 2-2
+Defense Area 2-3	Зона оборони 2-3
+Defense Area 2-4	Зона оборони 2-4
+Defense Area 3-1	Зона оборони 3-1
+Defense Area 3-2	Зона оборони 3-2
+Defense Area 3-3	Зона оборони 3-3
+Defense Area 3-4	Зона оборони 3-4
+Gate House Fork	Розвилка Брамного будинку
+Area 1-1	Зона 1-1
+Area 2-1	Зона 2-1
+Area 3-1	Зона 3-1
+Area 1-2	Зона 1-2
+Area 2-2	Зона 2-2
+Area 3-3	Зона 3-3
+Teleport Service. Would	Служба телепортації. Бажаєте
+you like to teleport to the	телепортуватися до
+Convenience Facility for	Зручностей для
+guild members?^000000	членів гільдії?^000000
+Go to Convenience Facility	До Зручностей
+you like to teleport to	телепортуватися до
+the Emperium Center?^000000	центру Емперіума?^000000
+[ Steward ]	[ Управитель ]
+I await for the master	Я чекаю на господаря,
+whom destiny will choose	якого обере для мене
+for me. Do you think you	доля. Гадаєш, у тебе
+have to courage and strength	вистачить мужності й сили
+to conquer this stronghold?	підкорити цю фортецю?
+Hmpf. Your threats don't	Гм. Твої погрози мене не
+scare me! Guardians, drive	лякають! Охоронці, проженіть
+this infidel away from here!	цього невірного звідси!
+I will always be loyal to the	Я завжди буду вірний
+master of this stronghold,	господареві цієї фортеці,
+How shall I serve you today?	Чим можу служити сьогодні?
+Was there an aspect of this	Ви хотіли обговорити
+stronghold's maintenance	якесь питання утримання
+you wanted to discuss?	фортеці?
+Stronghold Briefing	Доповідь про фортецю
+Invest in Commercial Growth	Вкласти в торгівлю
+Invest in Defense growth	Вкласти в оборону
+Hire/Fire Storage Staff	Найняти/звільнити працівника сховища
+Go to Master's room	До кімнати господаря
+The Commercial Growth	Торговий розвиток
+Last time, you invested in	Минулого разу ви вклали в
+Our stronghold's	Наша фортеця
+Last time, you invested	Минулого разу ви вклали
+That is all, master.	Це все, господарю.
+Raising the stronghold's	Розвиток торгівлі
+commercial growth will	фортеці збільшить
+increase the quantity of	кількість товарів, які
+goods produced for the guild.	виробляє гільдія.
+Investing in commercial growth	Вкладення в торгівлю
+will help the guild's future.	допоможуть майбутньому гільдії.
+You can make one investment	Вкладати можна раз
+each day, but if you can make	на день, але можна вкласти
+two investments if you pay	двічі, якщо заплатити
+more zeny: this will speed	більше зені: це пришвидшить
+up commercial development,	торговий розвиток,
+but can be quite expensive.	але може дорого коштувати.
+However, our stronghold's	Проте торговий розвиток
+commerical growth level is	нашої фортеці вже
+at 100%. It's not possible to	на рівні 100%. Розвивати
+develop commercial growth	торгівлю далі
+any further than that.	неможливо.
+You've already made two	Сьогодні ви вже двічі
+investments today, so you'll	вкладали, тож доведеться
+have to wait until tomorrow	чекати до завтра, щоб
+to make another investment.	вкласти знову.
+to make an investment	щоб вкласти кошти
+Will you invest in this	Вкласти зараз у торговий
+stronghold's commerical	розвиток
+development now?	фортеці?
+more zeny to make a second	більше зені, щоб вкласти
+investment today. Will you	вдруге сьогодні. Вкласти
+invest one more time?	ще раз?
+I'm sorry, Master, but	Вибачте, господарю, але
+you do not have enough	у вас не вистачає
+zeny to make an investment	зені, щоб сьогодні вкласти
+for the guild today.	кошти в гільдію.
+A wise use of the guild's	Мудре використання коштів
+funds, Master. We can expect	гільдії, господарю. Результат
+to see the results of this	цього вкладення буде
+investment by tomorrow.	видно завтра.
+As you command, Master.	Як накажете, господарю.
+Investing in our stronghold's	Вкладення в оборону
+defense will enhance the	фортеці посилять
+durability of our Guardians	витривалість Охоронців
+and the Emperium. We'll need	та Емперіума. Нам знадобиться
+every advantage to protect	кожна перевага, щоб
+ourselves from our enemies.	захиститися від ворогів.
+You can invest in defense	Вкладати в оборону можна
+once per day, but if you pay	раз на день, але якщо заплатити
+more zeny, you can invest	більше зені, можна вкласти
+a maximum of two times daily.	щонайбільше двічі на день.
+The Defense Level of this	Рівень оборони цієї
+stronghold is 100%, and	фортеці — 100%, і
+cannot be increased further.	підвищити його вже не можна.
+Master, you've already	Господарю, ви вже
+invested in Defense twice	двічі вкладали в оборону
+today. You'll need to wait	сьогодні. Доведеться чекати
+until tomorrow if you really	до завтра, якщо справді
+want to increase our defenses.	хочете посилити оборону.
+zeny to invest in our	зені, щоб вкласти в
+stronghold's defenses.	оборону фортеці.
+Will you invest now?	Вкласти зараз?
+stronghold's defenses	в оборону фортеці
+a second time today.	вдруге сьогодні.
+Invest in Defense	Вкласти в оборону
+funds, Master. Increasing	коштів, господарю. Частіші
+the frequency of treasure	скарби, які отримуватиме
+procured by the guild will	гільдія, точно
+definitely help us all.	допоможуть усім нам.
+Do you wish to dismiss	Бажаєте звільнити
+the Kafra Employee that	працівницю Кафри, яку
+we've hired for the guild?	ми найняли для гільдії?
+[ Hired Kafra Employee ]	[ Найнята працівниця Кафри ]
+Master, please reconsider!	Господарю, прошу, передумайте!
+I've been working very hard	Я так старанно працювала
+for the success of the guild!	заради успіху гільдії!
+I'll try harder to serve the	Я ще краще служитиму
+guild members of this	членам гільдії цієї
+stronghold, I promise!	фортеці, обіцяю!
+Why?! What have I done	Чому?! Чим я це
+to deserve this? Waaah~!	заслужила? Уааа~!
+Thank you, Master!	Дякую, господарю!
+I'll obey your every	Я виконуватиму кожен ваш
+command as best I can!	наказ якнайкраще!
+You won't regret this!	Ви не пошкодуєте!
+She works very hard,	Вона дуже старанно працює,
+in my opinion. It was in	як на мене. Це було в
+all of our best interests to	наших найкращих інтересах —
+allow her to stay with us.	дозволити їй лишитися.
+That Kafra Employee	Працівницю Кафри
+has been dismissed.	звільнено.
+Were really dissatisfied	Ви справді були незадоволені
+by the quality of her service?	якістю її роботи?
+Will you hire a	Бажаєте найняти
+Kafra Employee to serve	працівницю Кафри для
+our stronghold? You must	нашої фортеці? Для цього
+pay ^FF000010,000 zeny^000000 to hire one.	треба заплатити ^FF000010,000 зені^000000.
+Hire	Найняти
+Master, we cannot hire a	Господарю, ми не можемо найняти
+Kafra Employee because	працівницю Кафри, бо
+you have not yet attained	у вас ще немає
+we do not have enough	у нас не вистачає
+funds to pay the contract fee.	коштів на плату за контракт.
+Very well. We have formed	Добре. Ми уклали
+a contract with the Kafra	контракт із Головним
+Head Office, and hired a	офісом Кафри й найняли
+Kafra Employee for our	працівницю Кафри для нашої
+stronghold. Here she is~	фортеці. Ось вона~
+How do you do? I've	Добрий день! Мене
+been dispatched by the	направив Головний
+Kafra Head Office to	офіс Кафри, щоб
+serve your guild's needs.	служити вашій гільдії.
+I'll do my best to follow	Я старанно виконуватиму
+your every command, Master.	кожен ваш наказ, господарю.
+Our contract will expire	Наш контракт закінчиться
+after one month, so we must	через місяць, тож треба
+pay additional fees to keep	буде доплатити, щоб
+this Kafra Employee in	працівниця Кафри лишилася
+the service of our guild.	на службі нашої гільдії.
+However, I suggest hiring	Проте я раджу найняти
+a Kafra Employee as soon	працівницю Кафри якомога
+as possible since our guild	швидше: зручні послуги
+would greatly benefit from	Кафри дуже допоможуть
+the convenient Kafra services.	нашій гільдії.
+Do you wish to enter the	Бажаєте увійти до
+Guild Treasure Room?	Скарбниці гільдії?
+Only you, the Guild Master,	Туди можна лише вам,
+are permitted to enter.	майстрові гільдії.
+Please remember to open	Не забувайте відкривати
+the Treasure Boxes at the	скрині зі скарбами
+proper time. Otherwise, the	вчасно. Інакше скарб
+treasure may disappear if	може зникнути, якщо
+something unexpected happens.	станеться щось несподіване.
+Go to Treasure Room	До Скарбниці
+Allow me to guide you	Дозвольте провести вас
+on the secret path to	таємним шляхом до
+the Treasure Room.	Скарбниці.
+Press the secret switch	Натисніть таємний перемикач,
+when you wish to return here.	коли захочете повернутися.
+Items in the Treasure Room	Речі в Скарбниці
+are produced once each day.	з'являються раз на день.
+Therefore, you must obtain	Тож забирайте
+the treasure items everyday.	скарби щодня.
+For the sake of the guild,	Заради гільдії
+prioritize treasure harvesting!	збирайте скарби насамперед!
+Welcome, proud member	Ласкаво просимо, гордий член
+The Kafra Corporation is ready	Корпорація Кафра готова
+to assist you wherever you go!	допомогти вам, хоч куди ви підете!
+Use Warp Service	Служба телепортації
+Rent Pushcart	Взяти візок напрокат
+I'm so sorry, but you must	Перепрошую, але для
+have at least Novice Skill	користування сховищем потрібен
+Lv.6 to use the Storage.	Novice Skill рівня 6.
+Please tell me your	Будь ласка, назвіть
+Warp destination.	місце призначення.
+Rachel -> 200 z	Rachel -> 200 z
+have enough zeny to pay	не вистачає зені, щоб заплатити
+the warp fee. Would you	за телепорт. Перевірте,
+please check your funds again?	будь ласка, свої кошти.
+I'm sorry, but the Pushcart	Перепрошую, але прокат
+rental service can only be	візків доступний лише
+used by Merchant, Blacksmith,	Merchant, Blacksmith
+and Alchemist class characters.	і Alchemist.
+Hm? You've already	Гм? Ви вже
+rented a Pushcart.	взяли візок напрокат.
+The Pushcart rental fee	Прокат візка коштує
+is 800 zeny. Would you	800 зені. Бажаєте
+like to rent a Pushcart?	взяти візок напрокат?
+have enough zeny to rent	не вистачає зені, щоб узяти
+one of our Pushcarts.	візок напрокат.
+Thank you for using the	Дякуємо, що скористалися
+Kafra Service. Wherever	Службою Кафри. Хоч куди
+you go, Kafra will be	ви підете, Кафра буде
+there to support you!	поруч, щоб допомогти!
+I'm sorry, but I've been	Перепрошую, але я
+exclusively contracted	працюю за контрактом лише
+to the members of the	для членів
+You'll have to ask another	Зверніться до іншої
+Kafra Employee to help you...	працівниці Кафри...
+^3355FFWill you pull	^3355FFПотягнути
+this small lever?^000000	цей маленький важіль?^000000
+Pull Lever	Потягнути важіль
+[ Arunafeltz Royal Edict ]	[ Королівський указ Arunafeltz ]
+The Holy Kingdom of	Святе Королівство
+Arunafeltz declares that	Arunafeltz оголошує, що
+one has yet to claim lordship	ніхто ще не заявив права
+over this stronghold. The one	на цю фортецю. Той,
+that breaks the Emperium will	хто розіб'є Емперіум, стане
+be recognized as its new owner.	визнаним новим власником.
+Courageous one,	Відважний,
+do you wish to return	бажаєш повернутися
+to your stronghold?	до своєї фортеці?
+Return to the Stronghold	Повернутися до фортеці
+Arunafeltz decrees that	Arunafeltz постановляє, що
+this stronghold is owned	ця фортеця належить
+Any that object must claim this	Хто заперечує, має
+stronghold through strength of	здобути цю фортецю силою
+steel and magic during the	сталі й магії у
+appointed Guild Siege times.	визначений час Облоги гільдій.
+[Yumenes]	[Юменес]
+I am Yumenes, guardian of	Я Юменес, охоронець
+Defense Area 1-3	Зона оборони 1-3
+Defense Area 1-4	Зона оборони 1-4
+Center 2nd Area	Центр, 2-га зона
+Center 3rd Area	Центр, 3-тя зона
+[Yehsus]	[Єхсус]
+I am Yehsus, guardian of	Я Єхсус, охоронець
+[Nios]	[Ніос]
+I am Nios, guardian of	Я Ніос, охоронець
+[Eeos]	[Еос]
+I am Eeos, guardian of	Я Еос, охоронець
+-It's an amazingly huge sunflower; as big as a human! ... You feel something mysterious emanating from the flower.-	-Неймовірно величезний соняшник, завбільшки з людину! ... Від квітки йде щось таємниче.-
+Hold the stem.	Взятися за стебло.
+It's too scary to touch unknown things.	Надто страшно торкатися невідомого.
+[Ef]	[Еф]
+I am Ef, guardian of	Я Еф, охоронець
+Center 1 Area	Центр, зона 1
+Center 2 Area	Центр, зона 2
+Area 2-3	Зона 2-3
+Area 3-2	Зона 3-2
+Juno -> 200 z	Juno -> 200 z
+[ Schwaltzvalt Royal Edict ]	[ Королівський указ Schwaltzvalt ]
+Schwaltzvalt declares that	Schwaltzvalt оголошує, що
+Schwaltzvalt decrees that	Schwaltzvalt постановляє, що
+[Endeef]	[Ендіф]
+I am Endeef, guardian of	Я Ендіф, охоронець
+Defense area 1-1	Зона оборони 1-1
+Defense area 1-2	Зона оборони 1-2
+Defense area 2-1	Зона оборони 2-1
+Defense area 2-2	Зона оборони 2-2
+Defense area 3-1	Зона оборони 3-1
+Defense area 3-2	Зона оборони 3-2
+[Elzee]	[Ельзі]
+I am Elzee, guardian of	Я Ельзі, охоронець
+Center 3 Area	Центр, зона 3
+[Alora]	[Алора]
+Hello, I can change your headgear's color if you bring me a Mysterious Dyestuff.	Привіт, я можу змінити колір твого головного убору, якщо принесеш Mysterious Dyestuff.
+Do you have a headgear that you would like to dye?	Маєш головний убір, який хочеш пофарбувати?
+Have a good journey adventurer!	Щасливої дороги, шукачу пригод!
+If you ever are curious to try a new color on your Kafra headgear or the ones you found on your adventures please come to me!	Якщо захочеш спробувати новий колір для убору Кафри чи для знайдених у пригодах — приходь до мене!
+Okay, what color do you want to change it to?	Гаразд, у який колір пофарбувати?
+Oh, okay no problem!	О, гаразд, без проблем!
+Oh I'm so excited aren't you?	Ох, я так хвилююся, а ти?
+Ok, thanks for the warning, I think I'll give you my	Гаразд, дякую за попередження, гадаю, я дам тобі свій
+It's best to be very sure, have a safe journey.	Краще бути впевненим. Щасливої дороги.
+Woah what happened?	Ой, що сталося?
+Oh my, you seem to be missing something.	Ой лишенько, здається, тобі чогось бракує.
+Looks great doesn't it?!	Гарно ж вийшло?!
+I hope you'll come back to dye more pretty headgears!	Сподіваюся, ти ще повернешся фарбувати гарні убори!
+[Inn Master]	[Господар готелю]
+most comfortable	найзручніший
+inn here in Veins~	готель тут, у Veins~
+Take a Rest -> 5000 zeny	Відпочити -> 5000 зені
+has been saved in Veins.	збережено у Veins.
+Enjoy your stay in town~	Гарного перебування в місті~
+I'm sorry, but I don't	Перепрошую, але, здається,
+think you have enough	у вас не вистачає
+money to check in. The	грошей на заселення.
+service charge is 5,000 zeny.	Плата — 5,000 зені.
+Enjoy your stay~	Гарного перебування~
+[Hotel Keeper]	[Готельєр]
+Welcome to the beautiful Brasilis Hotel.	Ласкаво просимо до чудового готелю Brasilis.
+Rest -5000 zeny	Відпочити -5000 зені
+Do you want to save here at the Brasilis Hotel?	Хочеш зберегтися тут, у готелі Brasilis?
+No thank you.	Ні, дякую.
+Absolutely.	Звісно.
+Ok then, enjoy your stay.	Гаразд, гарного перебування.
+Your respawn has been saved here at the hotel. I hope that you enjoy your stay here in Brasilis.	Твою точку відродження збережено тут, у готелі. Сподіваюся, тобі сподобається в Brasilis.
+I will show you a great room.	Я покажу тобі чудову кімнату.
+I'm sorry, but the service charge is 5,000 zeny per night.	Перепрошую, але ніч коштує 5,000 зені.
+[Merchant of Manuk]	[Торговець Manuk]
+It looks like you're carrying too many things.	Здається, ти несеш забагато речей.
+Why not put some of your items in storage and come back?	Чому б не покласти частину речей на склад і не повернутися?
+Hello.	Привіт.
+View item description	Подивитися опис предметів
+Here are the item descriptions.	Ось описи предметів.
+I can sell you 3 Manuk's Opportunity for^3131FF 1 coin^000000	Можу продати 3 Manuk's Opportunity за^3131FF 1 монету^000000
+Purchase	Купити
+Do not purchase.	Не купувати.
+Thank you for coming.	Дякую, що зайшов.
+You don't have enough coins.	У тебе не вистачає монет.
+Come again if you change your mind.	Приходь знову, якщо передумаєш.
+I can sell you 3 Manuk's Courage for^3131FF 1 coin^000000	Можу продати 3 Manuk's Courage за^3131FF 1 монету^000000
+I can sell you 3 Manuk's Faith for^3131FF 1 coin^000000	Можу продати 3 Manuk's Faith за^3131FF 1 монету^000000
+Rtt od d	Rtt od d
+Qwo hd is d irr	Qwo hd is d irr
+[Merchant of Splendide]	[Торговець Splendide]
+Buy Pinguicula's fruit Jam	Купити Pinguicula's fruit Jam
+Buy Luciola's Honey Jam	Купити Luciola's Honey Jam
+Buy Cornus' Tears	Купити Cornus' Tears
+Do nothing	Нічого
+Would you like to see the item description?	Подивитися опис предметів?
+I can sell you 3 Pinguicula's fruit Jam for^3131FF 1 coin^000000	Можу продати 3 Pinguicula's fruit Jam за^3131FF 1 монету^000000
+I can sell you 3 Luciola's Honey Jam for^3131FF 1 coin^000000	Можу продати 3 Luciola's Honey Jam за^3131FF 1 монету^000000
+I can sell you 3 Cornus' Tears for^3131FF 1 coin^000000	Можу продати 3 Cornus' Tears за^3131FF 1 монету^000000
+BurWehAla	BurWehAla
+tasnarAndu Ie Ru	tasnarAndu Ie Ru
+[Cuir]	[Куїр]
+Have you finished hunting the 50 Alligators?	Ти вже вполював 50 Alligator?
+I want to quit	Я хочу відмовитися
+Hmm, I don't think you've hunted 50 yet...	Гм, здається, ти ще не вполював 50...
+Remember, I need help hunting Alligators so go and hunt 50 of them.	Пам'ятай, мені треба допомогти з Alligator, тож іди й убий 50.
+Are you sure that you want to stop hunting?	Ти точно хочеш припинити полювання?
+Any progress that you've made will be erased	Увесь твій прогрес буде стерто
+Ok then, well come back here if you change your mind.	Гаразд, повертайся, якщо передумаєш.
+Please kill 50 Alligators.	Будь ласка, убий 50 Alligator.
+Amazing, you did that with speed.	Дивовижно, ти зробив це так швидко.
+Hmm, I don't think you've hunted 100 yet...	Гм, здається, ти ще не вполював 100...
+Remember, I need help hunting Alligators so go and hunt 100 of them.	Пам'ятай, мені треба допомогти з Alligator, тож іди й убий 100.
+Please kill 100 Alligators.	Будь ласка, убий 100 Alligator.
+Have you finished hunting the 150 Alligators?	Ти вже вполював 150 Alligator?
+Hmm, I don't think you've hunted 150 yet...	Гм, здається, ти ще не вполював 150...
+Remember, I need help hunting Alligators so go and hunt 150 of them.	Пам'ятай, мені треба допомогти з Alligator, тож іди й убий 150.
+Please kill 150 Alligators.	Будь ласка, убий 150 Alligator.
+You look like a sturdy adventurer!	Ти схожий на міцного шукача пригод!
+I was sent here to minimize the Alligator population but the task is proving to be quite difficult for just me to complete.	Мене прислали скоротити кількість Alligator, але самому впоратися з цим виявилося дуже важко.
+How'd you like to help me out?	Як щодо того, щоб мені допомогти?
+You can help me out by either hunting Alligators or by gathering items for me.	Можеш допомогти, полюючи на Alligator або збираючи для мене речі.
+Gather Items	Збирати речі
+Hunt Alligators	Полювати на Alligator
+If you can bring me ^00CC0020 Anolian Skins^000000. I'll help you get stronger.	Принеси мені ^00CC0020 Anolian Skin^000000, і я допоможу тобі стати сильнішим.
+I have the Anolian Skins	У мене є Anolian Skin
+Gators bite!	Алігатори кусаються!
+Hey, it looks like that the weight on	Гей, схоже, вантаж на
+your back will crush you. Come back	твоїй спині тебе розчавить. Повертайся,
+after you have lost some weight.	коли трохи полегшаєш.
+Thank you for the ^00CE0020 Anolian Skins^000000!	Дякую за ^00CE0020 Anolian Skin^000000!
+I hope you can continue to help me collect these skins.	Сподіваюся, ти й далі допомагатимеш збирати ці шкури.
+The armor creators around the world are clamoring for them.	Зброярі по всьому світу просто вимагають їх.
+I know a gator skin when I see it and I don't see ^00CE0020 Anolian Skins^000000.	Я впізнаю шкуру алігатора з першого погляду, і ^00CE0020 Anolian Skin^000000 тут не бачу.
+I need ^00CE0020 Anolian Skins^000000.	Мені потрібні ^00CE0020 Anolian Skin^000000.
+Ah, ok I think you can help me out by hunting some Alligators.	А, гаразд, думаю, ти можеш допомогти, полюючи на Alligator.
+How many would you like to hunt?	Скільки хочеш убити?
+50 Alligators	50 Alligator
+100 Alligators	100 Alligator
+150 Alligators	150 Alligator
+Come back when you've finished your task and I will give you a small reward.	Повертайся, коли виконаєш завдання, і я дам тобі невелику нагороду.
+If you change your mind, please come back.	Якщо передумаєш, повертайся.
+You are too powerful for this task, I need the skins in fair condition, not exploded!	Ти надто сильний для цього завдання, мені потрібні шкури в нормальному стані, а не розірвані!
+You certainly are brave, but bravery turns to foolishness if you continue going East.	Ти, безперечно, сміливий, але сміливість стає дурістю, якщо підеш далі на схід.
+Perhaps when you are stronger you and I can do business.	Може, коли станеш сильнішим, ми ще поведемо справи.
+[Yullo]	[Юлло]
+Have you finished hunting the 50 Caramels?	Ти вже вполював 50 Caramel?
+Remember, I need help hunting Caramels so go and hunt 50 of them.	Пам'ятай, мені треба допомогти з Caramel, тож іди й убий 50.
+Please kill 50 Caramels.	Будь ласка, убий 50 Caramel.
+the ^FF0000Contract with Kafra^000000	гільдійського вміння ^FF0000Contract with Kafra^000000
+guild skill.	— його треба вивчити.
+Remember, I need help hunting Caramels so go and hunt 100 of them.	Пам'ятай, мені треба допомогти з Caramel, тож іди й убий 100.
+Please kill 100 Caramels.	Будь ласка, убий 100 Caramel.
+Have you finished hunting the 150 Caramels?	Ти вже вполював 150 Caramel?
+Remember, I need help hunting Caramels so go and hunt 150 of them.	Пам'ятай, мені треба допомогти з Caramel, тож іди й убий 150.
+Please kill 150 Caramels.	Будь ласка, убий 150 Caramel.
+I can't, no more and I mean it.	Не можу, більше не можу, кажу серйозно.
+Look at me I am serious I can't kill any more of these things.	Подивися на мене, я серйозно: не можу більше вбивати цих тварюк.
+What things?	Яких тварюк?
+You know what, here is an idea.	Знаєш що, є ідея.
+You can gather them and I can give you a reward for your efforts!	Ти можеш їх збирати, а я дам тобі нагороду за старання!
+Hunt Caramels	Полювати на Caramel
+Ok, so I need 25 Porcupine	Отже, мені потрібно 25 Porcupine
+Quill's.	Quill.
+Please tell me you have some or can	Скажи, що в тебе вони є або що ти
+help me	можеш допомогти
+I have Porcupine Quills	У мене є Porcupine Quill
+Well I don't think I can help.	Що ж, думаю, тут я не допоможу.
+Great, you have enough!	Чудово, у тебе вистачає!
+Just like I promised a little reward.	Як і обіцяв, маленька нагорода.
+Where are the Porcupine Quills?	Де Porcupine Quill?
+You think I wouldn't notice?	Думаєш, я не помічу?
+I need ^00CE0025 Porcupine Quills^000000.	Мені потрібно ^00CE0025 Porcupine Quill^000000.
+Ah, ok I think you can help me out by hunting some Caramels.	А, гаразд, думаю, ти можеш допомогти, полюючи на Caramel.
+50 Caramels	50 Caramel
+100 Caramels	100 Caramel
+150 Caramels	150 Caramel
+Hello, my name is Yullo.	Привіт, мене звати Юлло.
+Now wait a minute, are you not a little too high of level for this?	Стривай-но, а чи не завеликий у тебе рівень для цього?
+Hmm, this maybe a little much of a request for you.	Гм, це, мабуть, завелике прохання для тебе.
+Come back when you are taller and stronger.	Повертайся, коли станеш вищим і сильнішим.
+[Nutters]	[Наттерс]
+Have you finished hunting the 50 Cocos?	Ти вже вполював 50 Coco?
+Remember, I need help hunting Cocos so go and hunt 50 of them.	Пам'ятай, мені треба допомогти з Coco, тож іди й убий 50.
+Please kill 50 Cocos.	Будь ласка, убий 50 Coco.
+Remember, I need help hunting Cocos so go and hunt 100 of them.	Пам'ятай, мені треба допомогти з Coco, тож іди й убий 100.
+Please kill 100 Cocos.	Будь ласка, убий 100 Coco.
+Have you finished hunting the 150 Cocos?	Ти вже вполював 150 Coco?
+Remember, I need help hunting Cocos so go and hunt 150 of them.	Пам'ятай, мені треба допомогти з Coco, тож іди й убий 150.
+Please kill 150 Cocos.	Будь ласка, убий 150 Coco.
+I..I just can't seem to find any.	Я... я ніяк не можу їх знайти.
+Pesky Coco's have hidden all the Acorns.	Кляті Coco сховали всі жолуді.
+Do you think you could help me?	Як гадаєш, ти зможеш мені допомогти?
+Oh, that's great! I knew I could count on you, just from looking at you!	О, чудово! Я знав, що на тебе можна покластися, щойно глянув!
+Hunt Cocos	Полювати на Coco
+Can you help me find ^00CE0025 Acorns^000000.	Допоможеш знайти ^00CE0025 Acorn^000000?
+I will reward you with much if you can.	Якщо допоможеш, щедро нагороджу.
+I have 25 Acorns	У мене є 25 Acorn
+Please come again?	Перепрошую, що?
+Oh great you found out where they were hiding them.	О, чудово, ти дізнався, де вони їх ховали.
+Gimme Gimme!!!	Давай, давай!!!
+Oh that's right, sorry I just love roasting Acorns. Mmm.	Ой, точно, вибач, я просто обожнюю смажені жолуді. Ммм.
+Here is what I promised you.	Ось що я обіцяв.
+Where are my ^00CE00Acorns^000000?	Де мої ^00CE00Acorn^000000?
+Hey, I'm not playing, you better not hold out on me.	Гей, я не жартую, краще не обманюй мене.
+I need ^00CE0025 Acorns^000000.	Мені потрібно ^00CE0025 Acorn^000000.
+Ah, ok I think you can help me out by hunting some Cocos.	А, гаразд, думаю, ти можеш допомогти, полюючи на Coco.
+50 Cocos	50 Coco
+100 Cocos	100 Coco
+150 Cocos	150 Coco
+You are much to strong to be fighting these things!	Ти надто сильний, щоб битися з цими створіннями!
+You are just too small to fight these things for me.	Ти ще замалий, щоб битися з ними замість мене.
+Can you get a little taller then return?	Підростеш трохи й повернешся?
+[Laertes]	[Лаерт]
+Have you finished hunting the 50 Creamys?	Ти вже вполював 50 Creamy?
+Remember, I need help hunting Creamys so go and hunt 50 of them.	Пам'ятай, мені треба допомогти з Creamy, тож іди й убий 50.
+Please kill 50 Creamys.	Будь ласка, убий 50 Creamy.
+Remember, I need help hunting Creamys so go and hunt 100 of them.	Пам'ятай, мені треба допомогти з Creamy, тож іди й убий 100.
+Please kill 100 Creamys.	Будь ласка, убий 100 Creamy.
+Have you finished hunting the 150 Creamys?	Ти вже вполював 150 Creamy?
+Remember, I need help hunting Creamys so go and hunt 150 of them.	Пам'ятай, мені треба допомогти з Creamy, тож іди й убий 150.
+Please kill 150 Creamys.	Будь ласка, убий 150 Creamy.
+Good Morning!	Доброго ранку!
+Perhaps you could help me?	Може, допоможеш мені?
+I work for an apothecary in Prontera.	Я працюю на аптекаря в Prontera.
+I come here to collect materials for medicine.	Я приходжу сюди збирати матеріали для ліків.
+Hunt Creamys	Полювати на Creamy
+I need to have a good supply of ^FF0000Powder of Butterfly^000000	Мені потрібен добрий запас ^FF0000Powder of Butterfly^000000
+I have Powder of Butterfly	У мене є Powder of Butterfly
+What did you need?	Що тобі було треба?
+Hey, thank you again.	Гей, ще раз дякую.
+Here you go, as promised.	Ось, як і обіцяв.
+It doesn't look like you have enough.	Схоже, у тебе не вистачає.
+If you bring me ^FF000025 Powder of Butterfly^000000,	Якщо принесеш ^FF000025 Powder of Butterfly^000000,
+I will give you some medical supplies.	я дам тобі трохи ліків.
+Ah, ok I think you can help me out by hunting some Creamys.	А, гаразд, думаю, ти можеш допомогти, полюючи на Creamy.
+50 Creamys	50 Creamy
+100 Creamys	100 Creamy
+150 Creamys	150 Creamy
+I work for an apothecary in Prontera	Я працюю на аптекаря в Prontera
+Your level is too low!	Твій рівень замалий!
+Go kill more Porings!	Іди вбий ще Poring!
+[Local Villager]	[Місцевий житель]
+Have you finished hunting the 50 Demon Pungus?	Ти вже вполював 50 Demon Pungus?
+Remember, I need help hunting Demon Pungus so go and hunt 50 of them.	Пам'ятай, мені треба допомогти з Demon Pungus, тож іди й убий 50.
+Please kill 50 Demon Pungus.	Будь ласка, убий 50 Demon Pungus.
+Remember, I need help hunting Demon Pungus so go and hunt 100 of them.	Пам'ятай, мені треба допомогти з Demon Pungus, тож іди й убий 100.
+Please kill 100 Demon Pungus.	Будь ласка, убий 100 Demon Pungus.
+Have you finished hunting the 150 Demon Pungus?	Ти вже вполював 150 Demon Pungus?
+Remember, I need help hunting Demon Pungus so go and hunt 150 of them.	Пам'ятай, мені треба допомогти з Demon Pungus, тож іди й убий 150.
+Please kill 150 Demon Pungus.	Будь ласка, убий 150 Demon Pungus.
+Hey, you there. Yeah you!	Гей, ти. Так, ти!
+Do you think you can help me with something?	Як гадаєш, зможеш мені дещо допомогти?
+I am trying to make my way through but I can't seem to get past these Demon Pungus.	Я намагаюся пройти, але ніяк не проберуся крізь цих Demon Pungus.
+Hunt Demon Pungus	Полювати на Demon Pungus
+Can you help by collecting ^FF0000Bacillus^000000?	Допоможеш, назбиравши ^FF0000Bacillus^000000?
+I will reward you for helping clear this out for me.	Я нагороджу тебе за те, що розчистиш мені шлях.
+I have Bacillus	У мене є Bacillus
+I had my doubts, but you have proven me wrong.	Я сумнівався, але ти довів, що я помилявся.
+I need to see that you have gathered ^FF000050 Bacillus^000000, and then I can reward you.	Мені треба побачити, що ти зібрав ^FF000050 Bacillus^000000, і тоді я тебе нагороджу.
+Ah, ok I think you can help me out by hunting some Demon Pungus.	А, гаразд, думаю, ти можеш допомогти, полюючи на Demon Pungus.
+50 Demon Pungus	50 Demon Pungus
+100 Demon Pungus	100 Demon Pungus
+150 Demon Pungus	150 Demon Pungus
+Um, um. I don't think..	Е-е... Не думаю...
+Yeah, sorry I can't talk right now.	Так, вибач, зараз не можу говорити.
+Its amazing, truly it is.	Це дивовижно, справді.
+I just wish I could get through this all.	Хотів би я просто все це пройти.
+[Li]	[Лі]
+Have you finished hunting the 50 Dokebis?	Ти вже вполював 50 Dokebi?
+Remember, I need help hunting Dokebis so go and hunt 50 of them.	Пам'ятай, мені треба допомогти з Dokebi, тож іди й убий 50.
+Please kill 50 Dokebis.	Будь ласка, убий 50 Dokebi.
+Remember, I need help hunting Dokebis so go and hunt 100 of them.	Пам'ятай, мені треба допомогти з Dokebi, тож іди й убий 100.
+Please kill 100 Dokebis.	Будь ласка, убий 100 Dokebi.
+Have you finished hunting the 150 Dokebis?	Ти вже вполював 150 Dokebi?
+Remember, I need help hunting Dokebis so go and hunt 150 of them.	Пам'ятай, мені треба допомогти з Dokebi, тож іди й убий 150.
+Please kill 150 Dokebis.	Будь ласка, убий 150 Dokebi.
+Hello. DO you think you could help me?	Привіт. Може, допоможеш мені?
+There are so many Dokebis here...I just don't feel safe.	Тут стільки Dokebi... мені просто страшно.
+Hunt Dokebis	Полювати на Dokebi
+My fortune teller business needs a good supply of ^FF0000Dokebi Horns^000000 to give my customers good luck.	Моєму ворожінню потрібен добрий запас ^FF0000Dokebi Horn^000000, щоб приносити клієнтам удачу.
+I have some Dokebi Horns	У мене є Dokebi Horn
+Oh, great!	О, чудово!
+Thank you for the horns.	Дякую за роги.
+I need ^FF000050 Dokebi Horns^000000 for my fortune telling.	Мені потрібно ^FF000050 Dokebi Horn^000000 для ворожіння.
+^FF000050 Dokebi Horns^000000, I can give you some good luck.	^FF000050 Dokebi Horn^000000 — і я дам тобі трохи удачі.
+Ah, ok I think you can help me out by hunting some Dokebis.	А, гаразд, думаю, ти можеш допомогти, полюючи на Dokebi.
+50 Dokebis	50 Dokebi
+100 Dokebis	100 Dokebi
+150 Dokebis	150 Dokebi
+Hello	Привіт
+I read fortunes in Payon.	Я ворожу в Payon.
+This place is dangerous!	Тут небезпечно!
+You should leave quickly!	Тобі краще швидше піти!
+[Lilla]	[Лілла]
+Have you finished hunting the 50 Dryads?	Ти вже вполював 50 Dryad?
+Remember, I need help hunting Dryads so go and hunt 50 of them.	Пам'ятай, мені треба допомогти з Dryad, тож іди й убий 50.
+Please kill 50 Dryads.	Будь ласка, убий 50 Dryad.
+Remember, I need help hunting Dryads so go and hunt 100 of them.	Пам'ятай, мені треба допомогти з Dryad, тож іди й убий 100.
+Please kill 100 Dryads.	Будь ласка, убий 100 Dryad.
+Have you finished hunting the 150 Dryads?	Ти вже вполював 150 Dryad?
+Remember, I need help hunting Dryads so go and hunt 150 of them.	Пам'ятай, мені треба допомогти з Dryad, тож іди й убий 150.
+Please kill 150 Dryads.	Будь ласка, убий 150 Dryad.
+Why hello!	Ой, привіт!
+You look like someone who is willing to help a lil thing like myself out.	Ти схожий на того, хто охоче допоможе такій малечі, як я.
+Really?!	Справді?!
+Hunt Dryads	Полювати на Dryad
+I really need to gather ^00CE0050 Sharp Leafs^000000 for my garden tea party.	Мені дуже треба зібрати ^00CE0050 Sharp Leaf^000000 для чаювання в саду.
+Do you have any?	У тебе є?
+I have some Sharp Leafs	У мене є Sharp Leaf
+Hey, your a sweet little thing.	Ой, який ти милий.
+Thanks so much for helping me!	Дуже дякую за допомогу!
+Oh, I almost forgot. I have something for you ^_^	Ой, мало не забула. У мене дещо є для тебе ^_^
+Thank you so much again for your help.	Ще раз дуже дякую за допомогу.
+Why, I may look cute and silly but please don't play games with me.	Може, я й виглядаю милою та смішною, але, будь ласка, не грайся зі мною.
+I need ^00CE0050 Sharp Leafs^000000.	Мені потрібно ^00CE0050 Sharp Leaf^000000.
+Ah, ok I think you can help me out by hunting some Dryads.	А, гаразд, думаю, ти можеш допомогти, полюючи на Dryad.
+50 Dryads	50 Dryad
+100 Dryads	100 Dryad
+150 Dryads	150 Dryad
+Sorry but you are a little too old and scary to talk to!	Вибач, але ти трохи застарий і страшний, щоб із тобою говорити!
+You are way too tiny to be helping me.	Ти ще надто маленький, щоб мені допомагати.
+Thank you for your offer though.	Але все одно дякую за пропозицію.
+[Langry]	[Ленґрі]
+Have you finished hunting the 50 Fabres?	Ти вже вполював 50 Fabre?
+Remember, I need help hunting Fabres so go and hunt 50 of them.	Пам'ятай, мені треба допомогти з Fabre, тож іди й убий 50.
+Please kill 50 Fabres.	Будь ласка, убий 50 Fabre.
+Remember, I need help hunting Fabres so go and hunt 100 of them.	Пам'ятай, мені треба допомогти з Fabre, тож іди й убий 100.
+Please kill 100 Fabres.	Будь ласка, убий 100 Fabre.
+Have you finished hunting the 150 Fabres?	Ти вже вполював 150 Fabre?
+Remember, I need help hunting Fabres so go and hunt 150 of them.	Пам'ятай, мені треба допомогти з Fabre, тож іди й убий 150.
+Please kill 150 Fabres.	Будь ласка, убий 150 Fabre.
+Please?	Будь ласка?
+Hunt Fabres	Полювати на Fabre
+I need to collect ^0000CE25 Fluff^000000 to	Мені треба зібрати ^0000CE25 Fluff^000000, щоб
+complete this community service project.	закінчити цю громадську роботу.
+You know what? I can even reward you a little for helping me.	Знаєш що? Я навіть трохи нагороджу тебе за допомогу.
+I have some Fluff	У мене є Fluff
+What was that again?	Що ти кажеш?
+Thank you for the Fluff. This helps me out greatly.	Дякую за Fluff. Це мені дуже допоможе.
+Oh and here you go, this should help you get stronger, faster!	О, і ось тримай — це допоможе тобі стати сильнішим, швидше!
+I see no Fluff, wait yea I do it's the lies coming from your mouth.	Не бачу жодного Fluff... ні, бачу — це брехня з твоїх вуст.
+I need ^00CE0025 Fluff^000000.	Мені потрібно ^00CE0025 Fluff^000000.
+Ah, ok I think you can help me out by hunting some Fabres.	А, гаразд, думаю, ти можеш допомогти, полюючи на Fabre.
+50 Fabres	50 Fabre
+100 Fabres	100 Fabre
+150 Fabres	150 Fabre
+Hello, my name is Langry.	Привіт, мене звати Ленґрі.
+I have to complete this community service, but I am just too lazy.	Мені треба відпрацювати громадську роботу, але я надто лінивий.
+You may just be the most unlikely person ever, recycle a few Fabres and come back.	Ти, мабуть, найменш схожий на помічника, ну та вже — перероби кількох Fabre і повертайся.
+[Lemly]	[Лемлі]
+Have you finished hunting the 50 Frilldora?	Ти вже вполював 50 Frilldora?
+Remember, I need help hunting Frilldora so go and hunt 50 of them.	Пам'ятай, мені треба допомогти з Frilldora, тож іди й убий 50.
+Please kill 50 Frilldora.	Будь ласка, убий 50 Frilldora.
+Remember, I need help hunting Frilldora so go and hunt 100 of them.	Пам'ятай, мені треба допомогти з Frilldora, тож іди й убий 100.
+Please kill 100 Frilldora.	Будь ласка, убий 100 Frilldora.
+Have you finished hunting the 150 Frilldora?	Ти вже вполював 150 Frilldora?
+Remember, I need help hunting Frilldora so go and hunt 150 of them.	Пам'ятай, мені треба допомогти з Frilldora, тож іди й убий 150.
+Please kill 150 Frilldora.	Будь ласка, убий 150 Frilldora.
+Hey there cutie!	Гей, красунчику!
+Think you could take some time to give me a hand?	Не знайдеш часу мені допомогти?
+I am looking for lizard ^FF0000Frills^000000.	Я шукаю ящірчині ^FF0000Frill^000000.
+The lizards around here have a natural stealth, a property that the Assassin's Guild wants to study.	Тутешні ящірки вміють природно ховатися, і Гільдія вбивць хоче це вивчити.
+Hunt Frilldora	Полювати на Frilldora
+I have some Frills	У мене є Frill
+Hey, thank you.	Гей, дякую.
+These are pretty icky though.	Хоча вони таки гидкі.
+Sigh,	Ех,
+Please, don't waste my time.	Будь ласка, не марнуй мій час.
+I need ^FF000025 Frills^000000 for the Assassin's Guild.	Мені потрібно ^FF000025 Frill^000000 для Гільдії вбивць.
+Ah, ok I think you can help me out by hunting some Frilldora.	А, гаразд, думаю, ти можеш допомогти, полюючи на Frilldora.
+50 Frilldora	50 Frilldora
+100 Frilldora	100 Frilldora
+150 Frilldora	150 Frilldora
+These lizards are gross.	Ці ящірки огидні.
+I can't believe I am stuck doing this.	Не віриться, що я застрягла на цій роботі.
+The desert will kill you here!	Тут тебе вб'є пустеля!
+[Vegetable Farmer]	[Городник]
+Have you finished hunting the 50 Goats?	Ти вже вполював 50 Goat?
+Hmm, I don't think you've hunted 50 yet.	Гм, здається, ти ще не вполював 50.
+Remember, I need help hunting Goats so go and hunt 50 of them.	Пам'ятай, мені треба допомогти з Goat, тож іди й убий 50.
+Please kill 50 Goats so I can farm my vegetables without any worries.	Будь ласка, убий 50 Goat, щоб я міг спокійно вирощувати овочі.
+Have you finished hunting the 100 Goats?	Ти вже вполював 100 Goat?
+Hmm, I don't think you've hunted 100 yet.	Гм, здається, ти ще не вполював 100.
+Remember, I need help hunting Goats so go and hunt 100 of them.	Пам'ятай, мені треба допомогти з Goat, тож іди й убий 100.
+Please kill 100 Goats so I can farm my vegetables without any worries.	Будь ласка, убий 100 Goat, щоб я міг спокійно вирощувати овочі.
+Have you finished hunting the 150 Goats?	Ти вже вполював 150 Goat?
+Hmm, I don't think you've hunted 150 yet.	Гм, здається, ти ще не вполював 150.
+Remember, I need help hunting Goats so go and hunt 150 of them.	Пам'ятай, мені треба допомогти з Goat, тож іди й убий 150.
+Please kill 150 Goats so I can farm my vegetables without any worries.	Будь ласка, убий 150 Goat, щоб я міг спокійно вирощувати овочі.
+Oh great!	О, чудово!
+You are here to help me right?	Ти ж прийшов мені допомогти, так?
+If not, then I am in a world of hurt.	Якщо ні, то мені кінець.
+These Goats keep eating my vegetables.	Ці Goat постійно їдять мої овочі.
+Can you do what you can to help me?	Допоможеш чим зможеш?
+Hunt Goats	Полювати на Goat
+I need ^FF0000Antelope Horns^000000 to show for your hard work, and I will reward you.	Принеси ^FF0000Antelope Horn^000000 як доказ своєї праці, і я тебе нагороджу.
+I have Antelope Horns	У мене є Antelope Horn
+I am truly grateful.	Я щиро вдячний.
+I need to see that you have gathered ^FF000050 Antelope Horns^000000, and then I can reward you.	Мені треба побачити, що ти зібрав ^FF000050 Antelope Horn^000000, і тоді я тебе нагороджу.
+How many Goats would you like to hunt?	Скількох Goat хочеш убити?
+50 Goats	50 Goat
+100 Goats	100 Goat
+150 Goats	150 Goat
+Kill 50 of those Goats and let me know when you're done. I will reward you for your efforts.	Убий 50 цих Goat і скажи мені, коли закінчиш. Я нагороджу тебе за старання.
+Kill 100 of those Goats and let me know when you're done. I will reward you for your efforts.	Убий 100 цих Goat і скажи мені, коли закінчиш. Я нагороджу тебе за старання.
+Kill 150 of those Goats and let me know when you're done. I will reward you for your efforts.	Убий 150 цих Goat і скажи мені, коли закінчиш. Я нагороджу тебе за старання.
+Oh boy, Oh boy!	Ох, ох!
+Sorry I can't talk right now I am in a world of hurt here, these darn Goats are going to kill me.	Вибач, зараз не можу говорити, мені кінець, ці кляті Goat мене доконають.
+My vegetables, where did they all go?	Мої овочі, куди вони всі поділися?
+Oh, no..no!!!	Ой, ні... ні!!!
+[Private Jeremy]	[Рядовий Джеремі]
+Have you finished hunting the 50 Golems?	Ти вже вполював 50 Golem?
+Remember, I need help hunting Golems so go and hunt 50 of them.	Пам'ятай, мені треба допомогти з Golem, тож іди й убий 50.
+Please kill 50 Golems.	Будь ласка, убий 50 Golem.
+Remember, I need help hunting Golems so go and hunt 100 of them.	Пам'ятай, мені треба допомогти з Golem, тож іди й убий 100.
+Please kill 100 Golems.	Будь ласка, убий 100 Golem.
+Have you finished hunting the 150 Golems?	Ти вже вполював 150 Golem?
+Remember, I need help hunting Golems so go and hunt 150 of them.	Пам'ятай, мені треба допомогти з Golem, тож іди й убий 150.
+Please kill 150 Golems.	Будь ласка, убий 150 Golem.
+Greetings citizen!	Вітаю, громадянине!
+Say, how would you like to help me?	Скажи-но, як щодо того, щоб мені допомогти?
+Thanks! I really appreciate it.	Дякую! Дуже вдячний.
+Hunt Golems	Полювати на Golem
+The Morroc Guard needs ^FF0000Stone Hearts^000000 for our training regimen.	Варті Morroc потрібні ^FF0000Stone Heart^000000 для тренувань.
+I have Stone Hearts	У мене є Stone Heart
+The Morroc Guard thanks you, citizen.	Варта Morroc дякує тобі, громадянине.
+The Morroc Guard needs ^FF000025 Stone Hearts^000000, for our training regimen.	Варті Morroc потрібно ^FF000025 Stone Heart^000000 для тренувань.
+Ah, ok I think you can help me out by hunting some Golems.	А, гаразд, думаю, ти можеш допомогти, полюючи на Golem.
+50 Golems	50 Golem
+100 Golems	100 Golem
+150 Golems	150 Golem
+Please do not interrupt my mission for the Morroc Guard.	Будь ласка, не заважай моїй місії для варти Morroc.
+It is dangerous here citizen.	Тут небезпечно, громадянине.
+[Shone]	[Шоун]
+Have you finished hunting the 50 Hodes?	Ти вже вполював 50 Hode?
+Remember, I need help hunting Hodes so go and hunt 50 of them.	Пам'ятай, мені треба допомогти з Hode, тож іди й убий 50.
+Please kill 50 Hodes.	Будь ласка, убий 50 Hode.
+Remember, I need help hunting Hodes so go and hunt 100 of them.	Пам'ятай, мені треба допомогти з Hode, тож іди й убий 100.
+Please kill 100 Hodes.	Будь ласка, убий 100 Hode.
+Have you finished hunting the 150 Hodes?	Ти вже вполював 150 Hode?
+Remember, I need help hunting Hodes so go and hunt 150 of them.	Пам'ятай, мені треба допомогти з Hode, тож іди й убий 150.
+Please kill 150 Hodes.	Будь ласка, убий 150 Hode.
+Wait! You can see me?	Стривай! Ти мене бачиш?
+Oh well, I haven't yet mastered my skills.	Ну що ж, я ще не опанував своїх умінь.
+Hey do you think you can help me?	Гей, як гадаєш, допоможеш мені?
+Thanks a lot, pal!	Дуже дякую, друже!
+Hunt Hodes	Полювати на Hode
+I am trying to collect ^00CE0025 Earthworm Peelings^000000.	Я намагаюся зібрати ^00CE0025 Earthworm Peeling^000000.
+I will reward you if you help.	Якщо допоможеш, нагороджу.
+I have 25 Earthworm Peelings	У мене є 25 Earthworm Peeling
+What was it again?	Що там було?
+Thank you for the 25 Earthworm	Дякую за 25 Earthworm
+Peelings!	Peeling!
+Here is that reward I promised you, I hope take this wisdom I have passed on to you and share it with others.	Ось обіцяна нагорода. Сподіваюся, ти приймеш цю мудрість і поділишся нею з іншими.
+I don't see any ^00CE00Earthworm Peerlings^000000.	Не бачу жодного ^00CE00Earthworm Peeling^000000.
+Are you trying to scam me?	Ти хочеш мене надурити?
+I need ^00CE0025 Earthworm Peelings^000000.	Мені потрібно ^00CE0025 Earthworm Peeling^000000.
+Ah, ok I think you can help me out by hunting some Hodes.	А, гаразд, думаю, ти можеш допомогти, полюючи на Hode.
+50 Hodes	50 Hode
+100 Hodes	100 Hode
+150 Hodes	150 Hode
+You are much too strong to be fighting these things!	Ти надто сильний, щоб битися з цими створіннями!
+You need some help, but I can't provide that for you.	Тобі потрібна допомога, але я не можу її дати.
+Come back when you are stronger and have earned much more wisdom.	Повертайся, коли станеш сильнішим і набудеш більше мудрості.
+[Lella]	[Лелла]
+Have you finished hunting the 50 Leaf Cats?	Ти вже вполював 50 Leaf Cat?
+Remember, I need help hunting Leaf Cats so go and hunt 50 of them.	Пам'ятай, мені треба допомогти з Leaf Cat, тож іди й убий 50.
+Please kill 50 Leaf Cats.	Будь ласка, убий 50 Leaf Cat.
+Remember, I need help hunting Leaf Cats so go and hunt 100 of them.	Пам'ятай, мені треба допомогти з Leaf Cat, тож іди й убий 100.
+Please kill 100 Leaf Cats.	Будь ласка, убий 100 Leaf Cat.
+Have you finished hunting the 150 Leaf Cats?	Ти вже вполював 150 Leaf Cat?
+Remember, I need help hunting Leaf Cats so go and hunt 150 of them.	Пам'ятай, мені треба допомогти з Leaf Cat, тож іди й убий 150.
+Please kill 150 Leaf Cats.	Будь ласка, убий 150 Leaf Cat.
+You look like someone who is willing to help someone who is slowly going mad.	Ти схожий на того, хто охоче допоможе тому, хто потроху божеволіє.
+Thanks! You're a life saver!	Дякую! Ти мене рятуєш!
+Hunt Leaf Cats	Полювати на Leaf Cat
+I really need to gather ^00CE0050 Huge Leafs^000000 for my sanity.	Мені дуже треба зібрати ^00CE0050 Huge Leaf^000000 заради свого здорового глузду.
+I have 50 Huge Leafs	У мене є 50 Huge Leaf
+What, sorry I was day dreaming	Що? Вибач, я замріялася
+Wonderful I can tell it is just a little bit quieter around here!	Чудово, тут уже трохи тихіше!
+The more leafs I collect the quieter it seems around here.	Що більше листя я збираю, то тихіше тут стає.
+Meow meow meow meow meow...	Мяу мяу мяу мяу мяу...
+NOOOOOOOOOOOO.	НІІІІІІІІІІІ.
+I need ^00CE0050 Huge Leafs^000000.	Мені потрібно ^00CE0050 Huge Leaf^000000.
+Ah, ok I think you can help me out by hunting some Leaf Cats.	А, гаразд, думаю, ти можеш допомогти, полюючи на Leaf Cat.
+50 Leaf Cats	50 Leaf Cat
+100 Leaf Cats	100 Leaf Cat
+150 Leaf Cats	150 Leaf Cat
+Not sure why you are here, but I can't offer you a bounty as there would be no effort in it for you!	Не знаю, чого ти тут, але нагороди я тобі не дам: тобі це не варте жодних зусиль!
+Quickly escape before they get their claws into your sanity!	Тікай швидше, поки вони не вчепилися кігтями у твій розум!
+[Gregor]	[Ґреґор]
+Have you finished hunting the 50 Peco Pecos?	Ти вже вполював 50 Peco Peco?
+Please hurry and kill 50 of those tasty err pesky Peco Pecos.	Будь ласка, швидше вбий 50 цих смачних... тобто набридливих Peco Peco.
+Oh thank you so much!	Ой, дуже дякую!
+I think that I can rest easily now.	Думаю, тепер я можу спати спокійно.
+Please hurry and kill 100 of those tasty err pesky Peco Pecos.	Будь ласка, швидше вбий 100 цих смачних... тобто набридливих Peco Peco.
+Have you finished hunting the 150 Peco Pecos?	Ти вже вполював 150 Peco Peco?
+Please hurry and kill 150 of those tasty err pesky Peco Pecos.	Будь ласка, швидше вбий 150 цих смачних... тобто набридливих Peco Peco.
+Peco Pecos are fascinating.	Peco Peco дивовижні.
+I am still doing my, uh, research...	Я досі веду свої, е-е, дослідження...
+But now it is of a different nature.	Але тепер вони іншого характеру.
+You see I've been uh, ''researching''	Розумієш, я, е-е, «досліджував»
+these animals by collecting their	цих тварин, збираючи їхні
+Bill of Birds but lately they seem	Bill of Birds, але останнім часом вони
+to have become hostile towards me.	стали до мене ворожими.
+Can you do me a favor please?	Зробиш мені послугу?
+What kind of favor?	Яку послугу?
+I am so afraid that these Peco Pecos will hurt me for my, uh, researching activities.	Я так боюся, що ці Peco Peco скривдять мене за мої, е-е, дослідження.
+Can you help protect me by killing them?	Захистиш мене, вбиваючи їх?
+I think I'll feel safer...	Думаю, так мені буде спокійніше...
+Hunt Peco Pecos	Полювати на Peco Peco
+I need some ^FF0000Bill of Birds^000000 for my, uh, research...	Мені потрібні ^FF0000Bill of Birds^000000 для моїх, е-е, досліджень...
+I have some Bill of Birds	У мене є Bill of Birds
+This is gonna be delicious!	Це буде смачно!
+Can you help me out and bring me ^FF000025 Bill of Birds^000000?	Допоможеш мені й принесеш ^FF000025 Bill of Birds^000000?
+Ah, ok I think you can help me out by hunting some Peco Pecos.	А, гаразд, думаю, ти можеш допомогти, полюючи на Peco Peco.
+50 Peco Pecos	50 Peco Peco
+100 Peco Pecos	100 Peco Peco
+150 Peco Pecos	150 Peco Peco
+Hmmm... you seem to be too strong to be fighting over here.	Гм... ти, здається, надто сильний, щоб битися тут.
+Hi there.	Привіт.
+Those picky's over there seem to be about your speed.	Ті Picky он там, здається, якраз для тебе.
+[Halgus]	[Галгус]
+Have you gotten rid of the Pupa?	Ти позбувся Pupa?
+Hmm, I don't think you've gotten rid of 50 Pupa yet...	Гм, здається, ти ще не позбувся 50 Pupa...
+Remember, get rid of 50 of those Pupa from the field.	Пам'ятай, прибери з поля 50 цих Pupa.
+Oh thank you so much.	Ой, дуже дякую.
+I know that I could've probably done this myself but it's not easy to be standing here all of the time.	Знаю, я, мабуть, міг би зробити це сам, але нелегко весь час тут стояти.
+Hmm, I don't think you've gotten rid of 100 Pupa yet...	Гм, здається, ти ще не позбувся 100 Pupa...
+Remember, get rid of 100 of those Pupa from the field.	Пам'ятай, прибери з поля 100 цих Pupa.
+Hmm, I don't think you've gotten rid of 150 Pupa yet...	Гм, здається, ти ще не позбувся 150 Pupa...
+Remember, get rid of 150 of those Pupa from the field.	Пам'ятай, прибери з поля 150 цих Pupa.
+New here are you?	Ти тут новенький?
+Well look, I like helping new faces around here.	Слухай, я люблю допомагати новим обличчям.
+And lets be honest, you are not the prettiest looking face I've seen.	І, по правді, ти не найвродливіше обличчя, яке я бачив.
+None-the-less my daughter thought it would be fun to gather pupa around this field and it's becoming unsightly.	Хай там як, моя донька вирішила, що буде весело збирати pupa на цьому полі, і тепер це неподобство.
+Do you mind helping me get rid of some Pupa to clear out this field?	Допоможеш мені позбутися частини Pupa й розчистити поле?
+Sure, I don't mind	Звісно, я не проти
+Really? What would you like to do to help?	Справді? Як ти хочеш допомогти?
+Get rid of Pupa	Позбутися Pupa
+Can you collect ^00CE0025 Chrysalis^000000 and return them to me, I promise to reward you well.	Збереш ^00CE0025 Chrysalis^000000 і принесеш мені? Обіцяю добре нагородити.
+I have Chrysalis	У мене є Chrysalis
+Amazing you found so many that fast.	Дивовижно, ти так швидко стільки знайшов.
+Like I promised, give me the Chrysalis and I will reward you with my wisdom.	Як і обіцяв: дай мені Chrysalis, і я нагороджу тебе своєю мудрістю.
+I need ^00CE0025 Chrysalis^000000 and no less please.	Мені потрібно ^00CE0025 Chrysalis^000000, не менше.
+I need ^00CE0025 Chrysalis^000000.	Мені потрібно ^00CE0025 Chrysalis^000000.
+How many would you like to get rid of?	Скількох хочеш позбутися?
+50 Pupa	50 Pupa
+100 Pupa	100 Pupa
+150 Pupa	150 Pupa
+If you can get rid of 50 of those Pupa from the field I will be grateful.	Буду вдячний, якщо прибереш із поля 50 цих Pupa.
+If you can get rid of 100 of those Pupa from the field I will be grateful.	Буду вдячний, якщо прибереш із поля 100 цих Pupa.
+If you can get rid of 150 of those Pupa from the field I will be grateful.	Буду вдячний, якщо прибереш із поля 150 цих Pupa.
+You could probably easily help me out, but I want to give charity to those who are not as strong as you.	Ти, мабуть, легко мені допоміг би, але я хочу допомагати тим, хто не такий сильний, як ти.
+Please return to me when you are a little stronger.	Повертайся, коли станеш трохи сильнішим.
+[Promotional Staff]	[Агітатор]
+We are looking for adventurers who are super curious and extremely brave.	Ми шукаємо надзвичайно допитливих і дуже відважних шукачів пригод.
+Join us for a wonderful adventure!	Приєднуйся до чудової пригоди!
+Hey, you're a knowledgeable person, right?	Гей, ти ж обізнана людина, так?
+Are you interested in my story?	Цікавить моя історія?
+You're a real adventurer.	Ти справжній шукач пригод.
+Good for you!	Молодець!
+You won't regret it.	Не пошкодуєш.
+I usually send adventurers to	Зазвичай я відправляю шукачів пригод
+newly found places for research.	до нововідкритих місць на дослідження.
+It's quite challenging, as nobody's	Це непросто, бо там ще
+ever been to these places.	ніхто ніколи не бував.
+The missions are quite dangerous,	Місії досить небезпечні,
+so only those who are courageous	тож лише відважні
+are qualified for the challenge	гідні випробування
+of this mission.	цієї місії.
+I'm not sure that you're strong	Не певен, що ти досить
+enough, but you seem brave. How	сильний, але ти здаєшся відважним. Як
+about going to the kingdom	щодо того, щоб піти до королівського
+receptionist? He should be in the	секретаря? Він має бути в
+first room of Prontera Castle.	першій залі замку Prontera.
+From what I've heard about this	Наскільки я чув про це
+new place... It's not a new continent.	нове місце... Це не новий континент.
+I don't know where it is.	Не знаю, де воно.
+Hmm... Inside of the sky?	Гм... Усередині неба?
+Could just be a rumor,	Може, це лише чутки,
+but I don't know exactly.	точно не знаю.
+It's not my business.	Це не моя справа.
+Anyway, I'm supposed to inform many	Хай там як, я маю розповісти про це
+adventurers about it.	багатьом шукачам пригод.
+Huh, I thought you were a real	Ха, я думав, ти справжній
+adventurer. You're missing a big	шукач пригод. Ти втрачаєш великий
+opportunity. You're definitely not	шанс. Ти точно не
+brave. Absolutely not!	відважний. Зовсім ні!
+[Alliance Manager]	[Управитель Альянсу]
+If we'd had the initiative over Schwartzvald, we could take advantage over them! But we lost the opportunity.	Якби ми перехопили ініціативу в Schwartzvald, ми б мали перевагу над ними! Але ми втратили цей шанс.
+Though we are allied with them, that's nothing more than a formality.	Хоч ми й союзники, це не більше ніж формальність.
+We will take advantage over them.	Ми ще візьмемо над ними гору.
+Do you know what we are here for? These are the things that help to have control over multiple countries and get to know their magic.	Знаєш, навіщо ми тут? Ці речі допомагають контролювати кілька країн і пізнати їхню магію.
+Whatever. Though the things are not useful to us, we'd better destroy them, to prevent them from being used by others.	Байдуже. Хоч ці речі нам і не корисні, краще їх знищити, щоб ними не скористалися інші.
+Anything except things which are not found on Rune-Midgarts... keep them hidden. Just let us know of whatever you are holding.	Усе, чого немає в Rune-Midgarts... тримай у таємниці. Просто повідом нам, що в тебе є.
+...Do you have any business with me?	...У тебе до мене справа?
+Hm... The boss had you come to me,	Гм... Бос прислав тебе до мене,
+to talk about the issues? Ok!	поговорити про справи? Гаразд!
+So, everything is going well?	Отже, усе йде добре?
+You're allied with Schwartzvald?	Ви в союзі зі Schwartzvald?
+They will join with you.	Вони приєднаються до вас.
+I know this.	Я це знаю.
+Hm....ok.	Гм.... гаразд.
+You are all going, forward through	Ви всі йдете вперед крізь
+the dimensional rift...	вимірний розлом...
+Good. It's started.	Добре. Почалося.
+We also need to be preparted to not	Нам також треба бути готовими не
+let ourselves be convinced to turn over.	дати себе переконати перейти на їхній бік.
+We are so-called 'allies',	Ми так звані «союзники»,
+so we can't take advantages over	тож не можемо відкрито
+each other in public, but we can do	використовувати одне одного, але можемо
+it secretly.	робити це таємно.
+The Schwartzvald... they are all	Schwartzvald... вони всі
+snobs. I know what they did.	зверхні. Я знаю, що вони зробили.
+They'll try to get what they can	Вони намагатимуться взяти, що зможуть,
+with little or no work. I know	майже без зусиль. Я знаю
+their dirty tricks.	їхні брудні трюки.
+We shouldn't loose anything to them,	Ми не повинні їм нічого програвати,
+no way! We are not as powerful as	ні за що! Ми не такі сильні,
+most of them.	як більшість із них.
+We only have a strange dimensional	У нас у запасі тільки дивний
+rift in our reserves, but nothing	вимірний розлом, і нічого
+else... Only we are about to trick	більше... Тільки ми збираємося обдурити
+them, to win over them!	їх, щоб перемогти!
+You are a member of our alliance.	Ти член нашого альянсу.
+Always be careful not to get lost.	Завжди будь обережний, щоб не загубитися.
+Thanks for reporting to us.	Дякую за доповідь.
+We are better prepared.	Тепер ми краще підготовлені.
+Good job. You can go now.	Добра робота. Можеш іти.
+Do you have any business here?	У тебе тут якась справа?
+[Member of Alliance]	[Член Альянсу]
+If we have absolute power, we wouldn't have to get along with Schwartzvald and Arunafeltz.	Якби в нас була абсолютна сила, нам не довелося б ладнати зі Schwartzvald і Arunafeltz.
+I don't know when Satan Morroc will attack us, and whether we're powerful enough to detect him.	Не знаю, коли нападе Satan Morroc і чи досить ми сильні, щоб його виявити.
+We couldn't avoid cooperating with them. We don't have many choices left.	Ми не могли уникнути співпраці з ними. Вибору в нас лишилося небагато.
+So we will take advantage over them in secret, in this dimensional rift.	Тож ми таємно візьмемо над ними гору в цьому вимірному розломі.
+If we'd have had more power,	Якби в нас було більше сили,
+we wouldn't be like this now.	ми не були б у такому становищі.
+Strength is most important.	Сила — найважливіше.
+Why have you come again?	Чого ти знову прийшов?
+You'd better go to Schwartzvald to register.	Краще йди до Schwartzvald реєструватися.
+What? You came to here to convey a story? Go ahead.	Що? Прийшов розповісти історію? Кажи.
+Move to the side. There's a Manager who is dealing with all of us, and is involved in international relations here on Rune Midgard.	Відійди вбік. Тут є Управитель, який займається всіма нами й міжнародними відносинами в Rune Midgard.
+Just talk to him.	Просто поговори з ним.
+Just go there.	Просто йди туди.
+You can get nothing from me.	Від мене ти нічого не отримаєш.
+Let's rush to	Поспішімо до
+^FF0000Lighthalzen^000000, which is the original place for the three kingdoms...	^FF0000Lighthalzen^000000, звідки все почалося для трьох королівств...
+I've heard of you.	Я чув про тебе.
+You've finished the tests from the Promotional Staff?	Ти пройшов випробування Агітатора?
+You are definitely brave enough to venture to this new land.	Ти, безперечно, досить відважний, щоб вирушити до цієї нової землі.
+I will now appoint you to detect and have adventures in Ash-Vacuum.	Тепер я призначаю тебе розвідувати Ash Vacuum і шукати там пригод.
+Ash-Vacuum?	Ash Vacuum?
+Hm. That's the code name of the place where you will have your adventure. Frankly, we don't know exactly what it is, but we call it 'Ash-Vacuum'.	Гм. Це кодова назва місця, де будуть твої пригоди. Чесно кажучи, ми не знаємо, що це, але називаємо його «Ash Vacuum».
+Believe it or not,	Хочеш вір, хочеш ні,
+it's definitely true.	але це чиста правда.
+So listen carefully.	Тож слухай уважно.
+Ash-Vacuum... is a living place... that's totally different from where we are living now.	Ash Vacuum... це живе місце... зовсім не схоже на те, де живемо ми.
+It's an unknown place.	Це невідоме місце.
+We don't know what's there,	Ми не знаємо, що там,
+or who is living there.	і хто там живе.
+It's beyond our guess.	Це понад наші здогади.
+Nobody knows.	Ніхто не знає.
+Only the brave, like you, deserve to go there. There will be many dangerous things around you, but you must explore it on behalf of Rune Midgard.	Лише відважні, як ти, гідні туди йти. Навколо буде багато небезпек, але ти мусиш дослідити це місце від імені Rune Midgard.
+Anyway, I am sure that there are many opportunities for fame and fortune there...	Хай там як, я певен, що там багато можливостей здобути славу й багатство...
+First, you should go to ^FF0000Lighthalzen^000000 to register for the United Midgard Alliance. I believe they are meeting at the Rekenber Corporation Headquarters...	Спершу йди до ^FF0000Lighthalzen^000000 і зареєструйся в Об'єднаному альянсі Мідгарду. Здається, вони збираються в штаб-квартирі корпорації Rekenber...
+You can get a detailed guide, better than me, there. Go there and find him...	Там тобі дадуть докладніші вказівки, ніж я. Іди туди й знайди його...
+I've done what I can. Go there, and get to it!	Я зробив, що міг. Іди туди й берися до справи!
+Remember, go to ^FF0000Lighthalzen^000000, then follow the directions of the guide there.	Пам'ятай: іди до ^FF0000Lighthalzen^000000 і виконуй вказівки тамтешнього гіда.
+Just go there!	Просто йди туди!
+And listen carefully	І уважно вислухай
+about your mission!	своє завдання!
+I'm done here...	Я тут закінчив...
+What're you doing here?	Що ти тут робиш?
+Just go to ^FF0000Aldebaran^000000, and find the ^FF0000Promotional Staff^000000. As I advised you, you'd better save time.	Просто йди до ^FF0000Aldebaran^000000 і знайди ^FF0000Агітатора^000000. Як я радив, краще не гай часу.
+Brave ones! Come to me!	Відважні! Сюди, до мене!
+Real brave people!	Справжні відважні люди!
+Would you mind trying a challenging mission?	Не хочеш спробувати складну місію?
+I am a recruiter looking for brave people in Prontera! My goal is to recruit the bravest adventurers for this mission.	Я вербувальник, шукаю відважних людей у Prontera! Моя мета — завербувати для цієї місії найхоробріших шукачів пригод.
+Would you like to join?	Хочеш приєднатися?
+This is always open to you.	Для тебе це завжди відкрито.
+I know, you're super curious.	Знаю, ти дуже допитливий.
+Just try whatever you want.	Просто спробуй, що хочеш.
+Yes, I am interested.	Так, мені цікаво.
+Oh! Yes! You're quite curious!	О! Так! Ти таки допитливий!
+A genuine desire for adventure.	Справжня жага пригод.
+Ok! Let me start by telling you the story of the mission!!	Гаразд! Почну з розповіді про місію!!
+All of this of course, the Promotional Staff can tell you, but they're not that reliable. So, let me explain to you. Just listen carefully.	Звісно, усе це може розповісти й Агітатор, але він не дуже надійний. Тож дозволь пояснити мені. Слухай уважно.
+Um... There's not that much to tell you...	Е-е... Розповідати не так уже й багато...
+The point is that we want someone who is curious and brave, to go to new places. And I choose you!!	Суть у тому, що нам потрібен допитливий і відважний, щоб іти в нові місця. І я обираю тебе!!
+This is a special place among unknown places. Quite special! I can't tell you much just now. Just believe me that it is truly uncommon!	Це особливе місце серед невідомих. Дуже особливе! Зараз не можу багато розповісти. Просто повір, що воно справді незвичайне!
+So, now, let me test you.	Тож тепер дозволь тебе перевірити.
+Once I get you qualified,	Щойно ти пройдеш перевірку,
+I will tell you everything.	я все тобі розповім.
+Just go to the ^FF0000Promotional Staff^000000 in Aldebaran and get permission. They can judge you more carefully than me. Go ahead.	Просто йди до ^FF0000Агітатора^000000 в Aldebaran і отримай дозвіл. Він оцінить тебе уважніше за мене. Іди.
+They will take care of everything, if you say that you've been sent by the Recruiter in Prontera.	Він усе влаштує, якщо скажеш, що тебе прислав Вербувальник із Prontera.
+Time is zeny, just go.	Час — це зені, йди.
+As soon as you visit the Promotional Staff, you will be allowed to travel to the unknown land.	Щойно відвідаєш Агітатора, тобі дозволять вирушити до невідомої землі.
+Are you seriously enjoying your adventures? You're not that curious.	Тобі справді подобаються твої пригоди? Ти не такий уже й допитливий.
+Just go about your business!	Займайся своїми справами!
+-Muttering and complaining...-	-Бурмоче й скаржиться...-
+Did you try out for the test, or are you already enjoying your adventures?	Ти пройшов випробування чи вже насолоджуєшся пригодами?
+Just visit the ^FF0000Promotional Staff in Geffen^000000. You have no business with me anymore. Bless you. I wish you a safe adventure.	Просто навідайся до ^FF0000Агітатора в Geffen^000000. Більше в тебе до мене справ немає. Благословляю. Бажаю безпечних пригод.
+Hey! Let me know once you collect all of them.	Гей! Скажи мені, коли збереш усе.
+Don't disturb me anymore. I'm a busy man... What a waste.	Не турбуй мене більше. Я зайнята людина... Яка марнота.
+Hm? Did you bring all of them?	Гм? Ти все приніс?
+No! It's quite an annoying job	Ні! Це досить набридлива робота
+I'm impressed that you managed to do such a menial thing to bring 300 Jellopy!	Вражає, що ти взявся за таку нудну справу й приніс 300 Jellopy!
+You have guts kid!	Ти сміливець, малий!
+You're a good-willed person!	Ти людина доброї волі!
+Ok, you win!	Гаразд, твоя взяла!
+You pass!!	Ти пройшов!!
+Adventurers like you	Таких шукачів пригод, як ти,
+are not common	небагато
+A hard-boiled soldier!	Загартований воїн!
+Stronger than me!	Сильніший за мене!
+Now can you go to the	Тепер підеш до
+Promotional Staff in Geffen?	Агітатора в Geffen?
+He will test you again.	Він знову тебе перевірить.
+You know this isn't an easy quest.	Знаєш, це непросте завдання.
+You resolved to carry it out, didn't you?	Ти ж наважився його виконати, так?
+Brace yourself for it.	Тримайся.
+Anyway you did the first step.	Хай там як, перший крок ти зробив.
+Bless you!	Благословляю!
+Don't forget to bring... ^FF0000300 Jellopy^000000.	Не забудь принести... ^FF0000300 Jellopy^000000.
+Got it? ^FF0000300 Jellopy^000000!	Зрозумів? ^FF0000300 Jellopy^000000!
+Let me know once you got them.	Скажи мені, коли збереш.
+We want the adventurers who are super curious and extremely brave. Join us for a wonderful adventure!	Нам потрібні надзвичайно допитливі й дуже відважні шукачі пригод. Приєднуйся до чудової пригоди!
