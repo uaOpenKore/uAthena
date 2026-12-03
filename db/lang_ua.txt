@@ -60671,3 +60671,603 @@ I have seen that through your eyes.	Я бачив це у твоїх очах.
 I don't know how much we can achieve with this mission,	Не знаю, чого ми зможемо досягти цією місією,
 but it is very meaningful for us to at least try.	але дуже важливо бодай спробувати.
 Let's discuss further what we should do.	Обговорімо далі, що нам робити.
+We must find out how we can stop them	Ми мусимо з'ясувати, як завадити їм
+from doing more evil things, at least for a while.	коїти ще більше зла, хоча б на якийсь час.
+Regenschirm is a historic laboratory, and thus	Regenschirm — історична лабораторія, тож
+an enormous amount of accumulated research data	у ній зберігається величезна кількість
+has been saved within the laboratory.	накопичених дослідницьких даних.
+Without the research data,	Без дослідницьких даних
+all the researching activity within Regenschirm	жодні дослідження в Regenschirm
+will not be progressed.	не просуватимуться.
+Regenschirm is located at the underground level	Regenschirm розташована на підземному рівні
+of Rekenber's Lighthalzen headquarters.	штаб-квартири Rekenber у Lighthalzen.
+It is where their filthy ambitions are reflected on.	Саме там віддзеркалюються їхні брудні амбіції.
+Please sneak into the laboratory	Будь ласка, прокрадися в лабораторію
+and bring ^FF0000their research data^000000 to me.	й принеси мені ^FF0000їхні дослідницькі дані^000000.
+of Rekenber's Laighthalzen headquarters.	штаб-квартири Rekenber у Lighthalzen.
+Can you sneak into the place and bring me their research data?	Чи зможеш прокрастися туди й принести мені їхні дослідницькі дані?
+Ah, you are back.	А, ти повернувся.
+I had a little bit of trouble because I was caught by a guard.	У мене були невеликі неприємності, бо мене впіймав вартовий.
+But I took care of it.	Але я з цим упорався.
+Thank you so much for your trouble.	Щиро дякую за клопіт.
+Haha, since they lost their research data,	Ха-ха, оскільки вони втратили дослідницькі дані,
+they wouldn't be able to continue with their research	то не зможуть продовжувати дослідження
+at least for a while, I hope.	хоча б якийсь час, сподіваюся.
+Now, let's get into the next step, shall we?	А тепер перейдімо до наступного кроку, гаразд?
+I know that you have gone through many difficulties so far,	Знаю, ти вже пройшов через багато труднощів,
+but this might be the most difficult thing that you've ever done.	але це, мабуть, буде найважче з усього, що ти робив.
+In my opinion, the bio lab is the most important facility in Regenschirm.	На мою думку, біолабораторія — найважливіший об'єкт у Regenschirm.
+We must not let that kind of inhumane place exist in this world any longer.	Ми не можемо дозволити такому нелюдському місцю існувати у світі довше.
+I am so horrified by the thought that they have been doing all sorts of evil things	Мене жахає думка, що вони коїли всіляке зло
+under an excuse of scientific research.	під приводом наукових досліджень.
+As I analyzed the research data which you have brought to me,	Проаналізувавши дослідницькі дані, які ти мені приніс,
+the bio lab is consisted of 3 levels,	я з'ясував, що біолабораторія має 3 рівні,
+and I suspect that the 2nd level is used to	і підозрюю, що 2-й рівень використовують,
+perform experimental research on living bodies.	щоб ставити досліди на живих істотах.
+I am pretty sure that we can find	Майже певен, що ми зможемо знайти
+a miner who knows how to make	шахтаря, який уміє робити
+Marine Sphere Bottles in ^3131FFEinbech^000000,	Marine Sphere Bottle, в ^3131FFEinbech^000000,
+since the Marine Sphere Bottles are needed to	бо Marine Sphere Bottle потрібні, щоб
+blast tunnels inside mines.	підривати тунелі в шахтах.
+Haha...you know what I am going to ask you now, don't you?	Ха-ха...ти ж знаєш, про що я тебе зараз попрошу, так?
+Please go meet with ^3131FFthe Marine Sphere Bottle manufacturer^000000,	Будь ласка, зустрінься з ^3131FFвиробником Marine Sphere Bottle^000000
+and purchase some Marine Sphere Bottles.	й купи кілька Marine Sphere Bottle.
+And explode ^3131FFthe bio experiment equipment^000000 in the 2nd level of bio lab!	І підірви ^3131FFобладнання для біодослідів^000000 на 2-му рівні біолабораторії!
+I know that this is a difficult task. But, please understand	Знаю, це важке завдання. Але, будь ласка, зрозумій,
+that you are the only hope that I have.	що ти моя єдина надія.
+Please stop them from performing experimental research on living bodies!	Будь ласка, зупини їхні досліди на живих істотах!
+And explode ^3131FFthe bio experiment equipment^000000 in the 2nd level of bio lab.	І підірви ^3131FFобладнання для біодослідів^000000 на 2-му рівні біолабораторії.
+You are the only hope that I have.	Ти моя єдина надія.
+Let's hope that it will work out well.	Сподіваймося, що все вийде.
+If you know anyone	Якщо знаєш когось,
+who can create Marine Sphere Bottles for you,	хто може зробити тобі Marine Sphere Bottle,
+you may use his instead.	можеш скористатися його послугами.
+The machine was blown up.	Машину підірвано.
+Excellent! Excellent!	Чудово! Чудово!
+Now, I am relieved that they won't be able to	Тепер мені полегшало, бо вони не зможуть
+proceed with their bio research at least for a while.	продовжувати біодослідження хоча б якийсь час.
+You did a great job, and I am so proud of you.	Ти чудово впорався, і я тобою пишаюся.
+I assume that there are	Гадаю, у лабораторії лишилися
+some failed experimental objects remaining within the laboratory.	невдалі піддослідні істоти.
+According to the research document,	Згідно з дослідницьким документом,
+those experimental objects are identified with ^3131FFHandcuffs^000000.	ці піддослідні істоти позначені ^3131FFHandcuffs^000000.
+From now on, I will reward you every time when you bring me	Відтепер я винагороджуватиму тебе щоразу, коли принесеш мені
+a certain amount of the Handcuffs.	певну кількість Handcuffs.
+And...even though we succeeded in stopping them for now,	І...хоча нам вдалося поки що їх зупинити,
+it will not last that long.	це триватиме недовго.
+We need someone who has a power to stop them permanently.	Нам потрібен хтось, хто має владу зупинити їх назавжди.
+Sadly, I am not the one.	На жаль, я не той.
+By any chance, do you know a man who can aid his power in stopping them?	Ти випадково не знаєш людини, що могла б допомогти своєю владою їх зупинити?
+I think that I know one...	Здається, я знаю такого...
+Okay, tell me who he is.	Гаразд, скажи, хто він.
+Mr. President.....!	Пан Президент.....!
+Mr. President must be the one who can help us.	Пан Президент — саме той, хто може нам допомогти.
+You mean Karl...something something?	Ти про Карла...як там його?
+I may well say that Rekenber owns this country.	Можна сказати, що ця країна належить Rekenber.
+I don't think that he has not been influenced by them.	Не думаю, що вони на нього не вплинули.
+No, Mr. President, who I know,	Ні, Пан Президент, якого я знаю,
+has been trying to free this country from Rekenber.	намагається звільнити цю країну від Rekenber.
+Even if he was frustrated by a ridiculous reason at the last time,	Хоча минулого разу його спіткала невдача через безглузду причину,
+I believe that he has not given up in his hope.	вірю, що він не втратив надії.
+Hmm...I see. Then I must count on your word.	Гм...зрозуміло. Тоді мушу покластися на твоє слово.
+I am giving the research data back to you,	Я повертаю тобі дослідницькі дані,
+so please bring it to Mr. President.	тож, будь ласка, віднеси їх Панові Президенту.
+Let's see how well he can handle it.	Подивимося, як він із цим упорається.
+I appreciate you for doing everything for me so far,	Я ціную все, що ти досі для мене зробив,
+Umm...no, I don't think that I know anyone.	Е-е...ні, здається, я нікого не знаю.
+Oh...okay. Hmm...we certainly need someone	О...зрозуміло. Гм...нам точно потрібен хтось
+with a power who can stop them permanently.	із владою, що може зупинити їх назавжди.
+Why don't you go to different cities and find the one	Чому б тобі не пошукати в інших містах того,
+who can help us? I am pretty sure that	хто зможе нам допомогти? Майже певен,
+you will find one.	що ти когось знайдеш.
+That research data will aid a great help to Mr. President.	Ці дослідницькі дані дуже допоможуть Панові Президенту.
+Please deliver it to him as soon as you can.	Будь ласка, віднеси їх йому якнайшвидше.
+Hey, welcome back.	Гей, з поверненням.
+I brought Handcuffs	Я приніс Handcuffs
+Regarding Sage Varmunt's documents	Щодо документів Мудреця Вармунта
+I am willing to exchange 1 of level 4 food with 100 Handcuffs.	Я готовий обміняти 1 їжу 4-го рівня на 100 Handcuffs.
+Exchange.	Обміняти.
+There you go, thank you for your trouble.	Ось, дякую за клопіт.
+I don't think that you have brought me 100 Handcuffs.	Не думаю, що ти приніс мені 100 Handcuffs.
+When I checked the research data that you have brought to me,	Коли я переглянув дослідницькі дані, які ти мені приніс,
+it seemed that Sage Varmunt wrote his documents in cipher,	виявилося, що Мудрець Вармунт писав свої документи шифром,
+so they could not decode them.	тож вони не змогли їх розшифрувати.
+That explains why they have been obsessed	Це пояснює, чому вони так одержимі
+with bionic researches to figure out on their own.	біонічними дослідженнями, щоб розібратися самотужки.
+[Enquro Carson]	[Енкуро Карсон]
+Hello, everyone. This is Enquro Carson	Вітаю всіх. З вами Енкуро Карсон
+from Light News.	з Light News.
+People want to hear prompt and accurate news.	Люди хочуть чути оперативні й точні новини.
+I feel proud of myself as a news reporter	Я пишаюся собою як репортером,
+especially when people are astonished by the news	особливо коли люди вражені новинами,
+which I am delivering to them.	які я їм доношу.
+News reporter job	Робота репортера
+Hmm...Mercenary Rebellion...?	Гм...Повстання Найманців...?
+It happened pretty long time ago.	Це сталося досить давно.
+Mercenary soldiers lost their jobs	Наймані солдати втратили роботу
+after guardians were invented.	після того, як винайшли guardian.
+And they insisted their social security	І вони вимагали соціальних гарантій
+through a violent method, so the government had to stop them with force.	насильницьким шляхом, тож уряду довелося зупинити їх силою.
+Do you know any survivor of Mercenary Rebellion?	Ви знаєте когось, хто вижив після Повстання Найманців?
+Welll...I was not assigned to the case,	Ну...мене не призначали на цю справу,
+and the news reporter who kept the coverage of the case	а репортер, що висвітлював цю справу,
+retired long time ago...	давно на пенсії...
+Oh, I think that I can check	О, думаю, я можу перевірити,
+if he has left any documents about the rebellion.	чи не залишив він якихось документів про повстання.
+Give me a moment.	Хвилинку.
+- *Rummage Rummage* -	- *Шурх Шурх* -
+Oh! I found it.	О! Знайшов.
+Mr. Balparan, yes, he is the news reporter,	Пан Балпаран, так, той репортер,
+must be greatly intrigued by the rebellion.	мабуть, дуже цікавився повстанням.
+According to this documents, he tried to	Згідно з цими документами, він намагався
+contact with the rebellion survivors	зв'язатися з тими, хто вижив після повстання,
+after the rebellion ended in failure.	після того як повстання зазнало поразки.
+Can you tell me the survivors' locations?	Чи можете сказати, де ті, хто вижив?
+Well, I am not supposed to release	Ну, мені не можна розголошувати
+any kind of personal information to outside.	жодної особистої інформації стороннім.
+Hmm...but it happened a long time ago, and	Гм...але це було давно, і
+I don't know if they are still alive or not...	я не знаю, чи вони ще живі...
+Wait, wait, I didn't say that I would release their information yet.	Стривайте, стривайте, я ще не сказав, що розголошу їхні дані.
+Actually my motto is that	Насправді мій девіз:
+"^3131FFEvery bit of information must be shared^000000".	«^3131FFКожною крихтою інформації треба ділитися^000000».
+I hope that you are willing to share any information	Сподіваюся, ви охоче поділитеся зі мною будь-якою інформацією,
+that you will find from the survivors with me.	яку дізнаєтеся від тих, хто вижив.
+Oh yes, do you know what? "Commutative contract".	О так, знаєте що? «Взаємовигідна угода».
+I heard of a private pub in Morroc,	Я чув про приватний паб у Morroc,
+a city of Rune-Midgarts Kingdom	місті Королівства Rune-Midgarts,
+that is not open to the public.	закритий для сторонніх.
+People keep talking about the pub's best drink,	Люди все говорять про найкращий напій того пабу,
+and I wonder how delicious the drink will be.	і мені цікаво, наскільки він смачний.
+Can you please get me the drink? Hahaha, thanks!	Чи не дістанете мені той напій? Ха-ха-ха, дякую!
+.......Hmmm...Hmmm...Hmmm.	.......Гм...Гм...Гм.
+- Enquro Carson looks you up and down with squinting his eyes. -	- Енкуро Карсон оглядає тебе з голови до ніг, мружачи очі. -
+You are not saying that you want to be a news reporter, are you?	Ви ж не хочете сказати, що хочете стати репортером?
+Wow, this is that famous drink!	Ого, це той самий славетний напій!
+Let's see...*Gulp*	Подивимося...*Ковть*
+Wow! This is awsome!	Ого! Це чудово!
+It is as delicious as I heard!	Він такий смачний, як і казали!
+Its taste is still lingering on my tongue,	Його смак досі лишається на язиці,
+and it is like Wow!	і це просто Ого!
+Anyways, according to Mr. Balparan's documents,	Хай там як, згідно з документами пана Балпарана,
+errr....yes, this must be the name of the last mercenary soldier.	е-е....так, це, мабуть, ім'я останнього найманого солдата.
+Mr. Balparan contacted with	Пан Балпаран востаннє зв'язувався з
+^3131FFWintzil Trony^000000,	^3131FFВінцілем Троні^000000,
+the last mercenary soldier for the last time in...	останнім найманим солдатом, у...
+^FF0000Hugel^000000. Wait, Hugel?	^FF0000Hugel^000000. Стривайте, Hugel?
+Isn't that the small country at the corner of Schwaltzvalt Republic?	Хіба це не маленька країна на краю Республіки Schwartzvald?
+What? Hugel?	Що? Hugel?
+Previously, it was very difficult to get to Hugel	Раніше дістатися до Hugel було дуже важко,
+because there was no safe route.	бо безпечного шляху не було.
+Basically, the village was like an island within the continent,	По суті, село було як острів посеред континенту,
+but ever since an airport was built there,	але відколи там збудували аеропорт,
+the village is now having its period of prosperity.	село переживає період процвітання.
+You are lucky, you know that?	Вам пощастило, знаєте?
+Mr. Balparan gave up on meeting with the mercenary soldier	Пан Балпаран облишив спроби зустрітися з найманим солдатом
+in Hugel because it was too tough to just get there.	в Hugel, бо туди було надто важко дістатися.
+But you, all you need to do is just getting on to the airship.	А вам лише треба сісти на повітряний корабель.
+Oh, by the way, I hope that you will keep	О, до речі, сподіваюся, ви збережете
+this secret between you and me.	це в таємниці між нами.
+I released the personal information at my discretion,	Я розголосив особисті дані на свій розсуд,
+and I know that I am not allowed to do that. Hehe.	і знаю, що мені не можна цього робити. Хе-хе.
+Just get on to the airship and go to Hugel.	Просто сідайте на повітряний корабель і летіть до Hugel.
+Hopefully you will meet with ^3131FFWintzil Trony^000000	Сподіваюся, ви зустрінете ^3131FFВінціля Троні^000000
+or his son...or something.	чи його сина...абощо.
+Oh, be careful not to provoke him though.	О, тільки обережно, не провокуйте його.
+He used to be a mercenary soldier, and they were famed for their violence.	Він був найманим солдатом, а вони славилися жорстокістю.
+This is very shameful for me to confess,	Мені дуже соромно зізнатися,
+but I tend to make lots and lots of spelling mistakes.	але я роблю купу орфографічних помилок.
+Yeah, I know, it is a shame.	Так, знаю, це ганьба.
+Bah, I am bored.	Ех, мені нудно.
+Hehe...are you from another city?	Хе-хе...ти з іншого міста?
+Heheh.	Хе-хе.
+Hey, little lady?	Гей, панянко?
+By any chance, do you know a man named "Wintzil Trony"?	Ти випадково не знаєш чоловіка на ім'я «Вінціль Троні»?
+There is no man named Wintzil Trony.	Немає жодного чоловіка на ім'я Вінціль Троні.
+I am the Wintzil Trony.	Вінціль Троні — це я.
+I am a girl, not a man.	Я дівчинка, а не чоловік.
+(^3131FFOh dear Odin, am I on a test?	(^3131FFО Одіне, невже це випробування?
+Or are you trying to make sure that I still have a good memory?	Чи ви хочете переконатися, що в мене ще добра пам'ять?
+How could...how could...how could this little child	Як...як...як ця маленька дитина
+is the last mercenary soldier?! This is absurd!)	може бути останнім найманим солдатом?! Це абсурд!)
+Well...lady,	Що ж...панянко,
+Are you sure that you are the last mer....no, no.	Ти певна, що ти останній найм....ні, ні.
+Then do you have any family member who shares the same name as yours?	Тоді в тебе є хтось із родини з таким самим ім'ям, як у тебе?
+Like your father, for instance.	Наприклад, твій тато.
+[Wintzil Trony]	[Вінціль Троні]
+I said, I am the only Wintzil Trony in my family.	Я ж казала, я єдина Вінціль Троні в родині.
+And I don't have a father.	І в мене немає тата.
+My mom is out of Hugel to sell Hugel's principal products.	Моя мама поїхала з Hugel продавати головні товари Hugel.
+Did...did your father pass away?	Твій...твій тато помер?
+I can't help it. He was too old.	Нічого не вдієш. Він був надто старий.
+Well...do you remember what your father	Що ж...ти пам'ятаєш, чим твій тато
+used to do when he was alive?	займався за життя?
+My father sowed seeds.	Мій тато сіяв насіння.
+(^3131FFGosh, she is not helping! This is not good!^000000)	(^3131FFОх, вона зовсім не допомагає! Це погано!^000000)
+Well, lady, I think that people usually	Що ж, панянко, думаю, люди зазвичай
+say "cultivate a field" instead of saying "sowing seeds".	кажуть «обробляти поле», а не «сіяти насіння».
+Did you know that?	Ти знала?
+^3131FFBut my father had only one arm,	^3131FFАле в мого тата була лише одна рука,
+so he couldn't do such a hard work like cultivating a field.^000000	тож він не міг виконувати таку важку роботу, як обробляти поле.^000000
+But, it was alright. I could help him because I am strong enough.	Але нічого. Я могла йому допомагати, бо я досить сильна.
+I cultivated fields with my mom and my father.	Я обробляла поля з мамою й татом.
+Do you want to know how strong I am? Look at this! Yap!	Хочеш знати, яка я сильна? Дивись! Хоп!
+Umm...lady, can you show me your father's picture	Е-е...панянко, можеш показати мені фото тата
+or something that used to belong to him?	чи щось, що йому належало?
+Beh~ You are just like the guy who came by a long time ago.	Бе~ Ти зовсім як той дядько, що приходив давно.
+He kept asking me things over and over again,	Він знову й знову мене розпитував,
+then he became upset and left.	а потім розсердився й пішов.
+(He might be the news reporter from the Light News.)	(Може, це був репортер із Light News.)
+My father was a farmer. That's all I can say.	Мій тато був фермером. Це все, що я можу сказати.
+Beeeeh~	Бе-е-е~
+I am living in a house that is pretty empty.	Я живу в досить порожньому будинку.
+All my father left to us is the shelf at the upstairs.	Усе, що тато нам залишив, — полиця нагорі.
+Do you mind if I take a look at your father's shelf?	Ти не проти, якщо я подивлюся на полицю твого тата?
+It is filled with books, and they don't look that interesting.	Там повно книжок, і вони не здаються цікавими.
+But, can you be careful to treat the shelf? It is a keepsake from my father.	Але чи можеш поводитися з полицею обережно? Це пам'ять про тата.
+I am bored and bored! When is my mom coming back?	Мені нудно й нудно! Коли вже мама повернеться?
+If you promise me that you will not break it,	Якщо пообіцяєш, що нічого не зламаєш,
+you can take a look at the shelf.	можеш подивитися на полицю.
+- You picked up a very thick book. -	- Ти взяв дуже товсту книжку. -
+- You opened the book and found out -	- Ти відкрив книжку й виявив, -
+- that there were a small book hidden behind.-	- що за нею схована маленька книжечка.-
+Read the small book.	Прочитати маленьку книжечку.
+Leave it alone.	Не чіпати.
+- You picked up the small book. -	- Ти взяв маленьку книжечку. -
+- The book owner must want to -	- Власник книжки, мабуть, хотів -
+- keep it secret. -	- зберегти її в таємниці. -
+Page 1	Сторінка 1
+Page 2	Сторінка 2
+Page 3	Сторінка 3
+Page 4	Сторінка 4
+Page 5	Сторінка 5
+Page 6	Сторінка 6
+Page 7	Сторінка 7
+Page 8	Сторінка 8
+Page 9	Сторінка 9
+Stop Reading.	Припинити читати.
+- You started reading the 1st page of the book. -	- Ти почав читати 1-шу сторінку книжки. -
+Date: **month **day	Дата: **місяць **день
+I was told that Rekenber succeeded	Мені сказали, що Rekenber вдалося
+in creating a type of machine called ^FF0000Guardian^000000.	створити машину під назвою ^FF0000Guardian^000000.
+I have a bad feeling about that, so I decided to write a journal	У мене погане передчуття, тож я вирішив вести щоденник
+starting from today and keep everything in record.	від сьогодні й усе записувати.
+"^FF0000Guardian^000000" is an android	«^FF0000Guardian^000000» — андроїд,
+that was created based on the idea of "^3131FFGiantes^000000",	створений на основі ідеї «^3131FFGiantes^000000»,
+the giant tribe that was said to live in an ancient age.	племені велетнів, що, кажуть, жило в давнину.
+It is memorized with various commands,	У нього закладено різні команди,
+so it is said to handle difficult things for humans as protecting	тож, кажуть, він може виконувати за людей складні справи, як-от охорона
+important facilities and such.	важливих об'єктів тощо.
+However, those things are our job, the mercenary soldiers' job.	Проте це наша робота, робота найманих солдатів.
+Mercenary soldier groups in many areas	Загони найманців у багатьох краях
+are already agitated by the news of the Guardian creation.	уже стривожені звісткою про створення Guardian.
+I am worried what is going to happen to us.	Я хвилююся, що з нами буде.
+- You started reading the 2nd page of the book. -	- Ти почав читати 2-гу сторінку книжки. -
+Everybody in this place seems to be very confused and upset as well as me.	Усі тут, як і я, здаються дуже розгубленими й засмученими.
+I made a stupid mistake to slip on one of the stairs	Я по-дурному послизнувся на сходах,
+while absent-mindedly walking down. I really need to straighten myself out.	неуважно спускаючись. Мені справді треба зібратися.
+- You started reading the 3rd page of the book. -	- Ти почав читати 3-тю сторінку книжки. -
+Today, we, "Republic Garrison",	Сьогодні нам, «Гарнізону Республіки»,
+were introduced to ^3131FF2 Guardians.	представили ^3131FF2 Guardian.
+Those machines joined us for their test operation^000000.	Ці машини приєдналися до нас для пробної експлуатації^000000.
+Everyone seemed to be intimidated by their big and heavy frames.	Усіх, здається, лякали їхні великі й важкі корпуси.
+I thought that these machines were supposed to aid humans in doing	Я думав, ці машини мали допомагати людям виконувати
+hard works. But it doesn't seem to be true.	важку роботу. Але, схоже, це не так.
+To me, they are nothing but "^FF0000weapons of mass destruction^000000".	Для мене вони — не що інше, як «^FF0000зброя масового знищення^000000».
+Perhaps, they might be intended to be that way from the beginning.	Може, їх такими й задумали від початку.
+What is going to be next after we finish testing the machines?	Що буде далі, коли ми закінчимо випробовувати машини?
+No matter how bad other people criticize us for being greedy toward money,	Хоч як інші люди лають нас за жадібність до грошей,
+we always take pride in what we are doing, and we always do our best.	ми завжди пишаємося тим, що робимо, і завжди викладаємося на повну.
+We must try our best to do our job, otherwise we will be dead right away.	Ми мусимо щосили виконувати свою роботу, інакше одразу загинемо.
+But, now, we are losing our place to the lifeless machines.	Але тепер ми втрачаємо своє місце через бездушні машини.
+Many people have quit this job after the machines were introduced.	Багато людей покинули цю роботу, відколи з'явилися машини.
+I must admit that I am also being shaken by the thought.	Мушу визнати, що й мене хитає ця думка.
+Bah, god damn you, Rekenber! You just have created the worst invention in history!	Ех, будь ти проклята, Rekenber! Ти створила найгірший винахід в історії!
+- You started reading the 4th page of the book. -	- Ти почав читати 4-ту сторінку книжки. -
+No one wouldn't know how boring it is to mount guard with a machine.	Ніхто не знає, як нудно стояти на варті разом із машиною.
+- You started reading the 5th page of the book. -	- Ти почав читати 5-ту сторінку книжки. -
+Damn it! Finally it happened today!	Чорт забирай! Сьогодні це нарешті сталося!
+Today, our troops was in total disorder.	Сьогодні в наших військах був повний безлад.
+One of the guardians caused an error and brought havoc.	Один із guardian дав збій і накоїв лиха.
+While we were terrified and didn't know what to do, that broken guardian	Поки ми з жахом не знали, що робити, той зламаний guardian
+crushed the commander of 'Blade Canine Mercenary' to death.	розчавив на смерть командира «Blade Canine Mercenary».
+I can't remember how we could regain control over the broken guardian.	Не пам'ятаю, як ми змогли знову взяти під контроль зламаного guardian.
+My mind is still baffled for the fact that that machine actually killed an innocent guy as I was kind of worried about.	Я досі приголомшений тим, що ця машина справді вбила невинного хлопця, як я й побоювався.
+Many people were dispatched from Rekenber to investigate this matter, so hopefully they will figure out	Rekenber прислала багато людей розслідувати цю справу, тож, сподіваюся, вони з'ясують,
+what the hell was wrong with that machine.	що, в біса, було не так із тією машиною.
+But, it is not going to change the fact that one of our comrade was taken his life by that merciless machine,	Але це не змінить того, що безжальна машина забрала життя одного з наших товаришів,
+and no once can replace his place for his family.	і ніхто не замінить його для родини.
+- You started reading the 6th page of the book. -	- Ти почав читати 6-ту сторінку книжки. -
+We received a message from upper management.	Ми отримали повідомлення від керівництва.
+"^3131FFKeep our mouth from spreading the story to outside.^000000", that's the content of message.	«^3131FFТримайте язик за зубами й не розносьте цю історію^000000» — ось зміст повідомлення.
+Rekenber must have bribed the upper management of our troops with money.	Rekenber, мабуть, підкупила керівництво наших військ грошима.
+Otherwise, why would they want us to keep our mouth sealed about a such shocking incident?	Інакше навіщо їм, щоб ми мовчали про такий жахливий випадок?
+We, angry mercenary soldiers burst into rage right after the morning session was over.	Ми, розлючені наймані солдати, вибухнули гнівом одразу після ранкового шикування.
+We went ahead and spread the story about the shocking incident to every mercenary troops.	Ми рознесли історію про жахливий випадок по всіх загонах найманців.
+And then we destroyed every guardian which we found in hangars.	А потім знищили всіх guardian, яких знайшли в ангарах.
+The sounds of hammering metal and sirens were echoing everywhere, everywhere you went.	Звуки ударів по металу й сирени лунали всюди, хоч куди йди.
+...We took refuge in a safe place out of our unit because of what happened.	...Через те, що сталося, ми сховалися в безпечному місці поза підрозділом.
+We are planning to assert our social security to the public and inform the public with	Ми плануємо вимагати соціальних гарантій і розповісти людям
+the danger of the guardians and the negligence of the government and Rekenber toward the incident.	про небезпеку guardian і про недбалість уряду та Rekenber щодо цього випадку.
+Our leader told us that he has sent out letters to every mercenary troop	Наш ватажок сказав, що розіслав листи всім загонам найманців,
+to encourage them to participate in what we are trying to do.	закликаючи їх приєднатися до нашої справи.
+I feel like...that I have just turn into a no-way-out.	Мені здається...що я щойно опинився в глухому куті.
+I am facing my future with a deep sense of gloom.	Я дивлюся в майбутнє з глибоким смутком.
+- You found a folded note between the pages that you were reading. -	- Ти знайшов між сторінками складену записку. -
+Check the note.	Переглянути записку.
+Read the next page.	Прочитати наступну сторінку.
+^3131FF.........................^000000	^3131FF.........................^000000
+^3131FF...I am so sorry for hearing such devastating news and for your loss.	^3131FF...Мені так шкода чути таку жахливу новину й вашу втрату.
+Every member of our troops are already aware of the shocking incident,	Усі в наших військах уже знають про жахливий випадок,
+and all of us are uncontrollably enraged.	і всі ми нестримно розлючені.
+The government has been bribed 	Уряд підкупили
+with Rekenber's filthy money and has become nothing but a puppet.	брудними грошима Rekenber, і він став лише маріонеткою.
+We must take control over our life once again. Our future depends on us.	Ми мусимо знову взяти своє життя у свої руки. Наше майбутнє залежить від нас.
+We will join you, 'Blade Canine Mercenary' to fight for our rights.^000000	Ми приєднаємося до вас, «Blade Canine Mercenary», щоб боротися за свої права.^000000
+- You started reading the 7th page.-	- Ти почав читати 7-му сторінку.-
+Our firm will was not enough.	Нашої твердої волі не вистачило.
+Our desperate effort was not enough!	Наших відчайдушних зусиль не вистачило!
+Many mercenary groups joined us to fight with the government and Rekenber.	Багато загонів найманців приєдналися до нас, щоб боротися з урядом і Rekenber.
+But we were too weak to compete with their invincible guardians. We were literally swept away.	Але ми були надто слабкі, щоб змагатися з їхніми непереможними guardian. Нас буквально змели.
+They were quicker than we expected in taking action, and lines and lines of guardians were coming after us.	Вони діяли швидше, ніж ми чекали, і за нами йшли ряди й ряди guardian.
+There was nothing that we could do. We met with a disastrous defeat in the battle with guardians.	Ми нічого не могли вдіяти. Ми зазнали нищівної поразки в бою з guardian.
+Everybody is still in shock, but we can't give up now.	Усі досі в шоці, але ми не можемо зараз здатися.
+I think that we are going to visit a house of a sage called "Varmunt" early in the morning.	Здається, вранці ми підемо до дому мудреця на ім'я «Вармунт».
+I don't know why, but it seems that the sage is against the use of guardians.	Не знаю чому, але, схоже, мудрець проти використання guardian.
+People say that his mansion is rather like a fortress.	Кажуть, його маєток радше схожий на фортецю.
+I also don't know why someone would want to build his house	Я теж не знаю, навіщо комусь будувати свій дім
+as strong as a fortress. Regardless, I am pretty sure that his support will be a great help for us.	міцним, як фортеця. Хай там як, я майже певен, що його підтримка дуже нам допоможе.
+It was a really tiring day today. It was also a very chaotic day.	Сьогодні був дуже виснажливий день. І дуже хаотичний.
+To be honest, I don't know what is going to happen now.	Чесно кажучи, не знаю, що тепер буде.
+I am scared if I would die helplessly. I am scared and depressed.	Мені страшно, що я загину безпорадно. Мені страшно й тяжко на душі.
+Why must this happen to us, and what have we done to deserve such a horrible treatment?	Чому це сталося з нами й чим ми заслужили таке жахливе ставлення?
+- You started reading the 8th page. -	- Ти почав читати 8-му сторінку. -
+Our leader became desperate, so he sent a request to Schwaltzvalt Republic for ^3131FFa cease-fire agreement^000000.	Наш ватажок впав у відчай, тож надіслав Республіці Schwartzvald прохання про ^3131FFугоду про припинення вогню^000000.
+I guess that he was frightened by guardians around the Varmunt mansion.	Мабуть, його налякали guardian навколо маєтку Вармунта.
+Sadly, Schwaltzvalt Republic declined our request without hesitation.	На жаль, Республіка Schwartzvald без вагань відхилила наше прохання.
+They stated through their reponse that ^FF0000they would not tolerate this kind of unacceptable rebellion by any means,	У відповіді вони заявили, що ^FF0000нізащо не терпітимуть такого неприпустимого заколоту,
+and thus, they would take strong action against the rebellion this time.^000000.	а тому цього разу вживуть жорстких заходів проти повстання.^000000.
+I guess that the government is determined to eliminate us, the mercenary soldiers through this event.	Мабуть, уряд вирішив через цю подію позбутися нас, найманих солдатів.
+People now started showing their resentment toward us, who brought disorder to their country.	Люди тепер почали обурюватися нами, бо ми внесли безлад у їхню країну.
+This is not right. Something has went wrong. We just wanted the government to secure our lives, that was all.	Це неправильно. Щось пішло не так. Ми лише хотіли, щоб уряд забезпечив нам життя, от і все.
+Since we were declined for a cease-fire agreement, we are planning to hold the last fight tomorrow in this place.	Оскільки нам відмовили в угоді про припинення вогню, ми плануємо завтра дати останній бій у цьому місці.
+- You started reading the 9th page. -	- Ти почав читати 9-ту сторінку. -
+It has been a while since I wrote a journal last time.	Давно я не вів щоденника.
+I am in Hugel, a small town at the border of Schwaltzvalt Republic.	Я в Hugel, маленькому містечку на кордоні Республіки Schwartzvald.
+Because of the locational penalty, people of this town seldom see outsiders, and if they see one, they treate them warmheartedly.	Через віддаленість люди цього містечка рідко бачать чужинців, а якщо й бачать, то приймають їх тепло.
+Although I didn't have a time to write a journal that time, the last fight in the Varmunt mansion turned out to be our miserable defeat...as I was worried.	Хоча тоді в мене не було часу вести щоденник, останній бій у маєтку Вармунта закінчився нашою жалюгідною поразкою...як я й боявся.
+I was told that Sage Varmunt disappeared after the fight, and all of his documents were taken by Rekenber.	Мені сказали, що Мудрець Вармунт після бою зник, а всі його документи забрала Rekenber.
+I am afraid that they might create a more powerful version of the existing guardian by using his documents.	Боюся, вони можуть створити за його документами потужнішу версію нинішнього guardian.
+I lost one arm during the last fight, and I barely escaped to Hugel.	В останньому бою я втратив руку й ледве втік до Hugel.
+I feel so lucky to be in Hugel, because when I arrived, I was a total mess with only one arm,	Мені так пощастило опинитися в Hugel, бо коли я прибув, то був у жахливому стані з однією рукою,
+but the people in this town did not ask me anything but welcomed me.	але люди цього містечка нічого в мене не питали, а просто прийняли.
+I have nowhere to go any longer. I am planning to live my life here as long as nothing happens soon.	Мені більше нікуди йти. Я планую прожити тут життя, якщо найближчим часом нічого не станеться.
+My arm is throbbing with pain again. The history of mercenary soldiers ended, and I need to rest.	Рука знову пульсує болем. Історія найманих солдатів скінчилася, і мені треба відпочити.
+I hope that this will be the last page of my journal.	Сподіваюся, це буде остання сторінка мого щоденника.
+- The journal was ended at the page. -	- На цій сторінці щоденник закінчився. -
+- You closed the book. -	- Ти закрив книжку. -
+[Boomer]	[Бумер]
+Hey, you look pretty heavy, huh?	Гей, ти, схоже, добряче навантажений, га?
+Hey, what's up?	Гей, як справи?
+I am a professional Marine Sphere Bottle maker.	Я професійний виробник Marine Sphere Bottle.
+You can call me Boomer.	Можеш звати мене Бумер.
+Buy Marine Sphere Bottle.	Купити Marine Sphere Bottle.
+Heh, you want my Marine Sphere Bottles, huh?	Хе, хочеш мої Marine Sphere Bottle, га?
+You know, my bomb never fail to blow things away.	Знаєш, моя бомба завжди все рознесе.
+Do you want to cut a tunnel?	Хочеш прорубати тунель?
+You've got the right choice for the bomb here!	Ти зробив правильний вибір бомби!
+One Marine Sphere Bottle is 3,000 zeny.	Одна Marine Sphere Bottle коштує 3,000 zeny.
+You must understand that I am providing the bomb at such a low price	Ти маєш розуміти, що я продаю бомбу за такою низькою ціною
+considering its amazing performance!	з огляду на її дивовижну ефективність!
+You will regret if you miss this chance. Hahaha!	Пошкодуєш, якщо проґавиш цей шанс. Ха-ха-ха!
+Buy.	Купити.
+Errr...You must have been so hurry to carry your wallet with you.	Е-е...Ти, мабуть, так поспішав, що забув гаманець.
+Just make sure that you are not going to	Тільки дивися не
+blow yourself away with this bomb, hahah!	підірви сам себе цією бомбою, ха-ха!
+I believe that you will end up coming back to me. Heheh.	Вірю, що ти таки повернешся до мене. Хе-хе.
+Boom! Don't you need a bomb? Boom!	Бум! Тобі не треба бомба? Бум!
+- You found mushrooms that are as big as your palm. -	- Ти знайшов гриби завбільшки з долоню. -
+Gather them.	Зібрати їх.
+Pass.	Пройти повз.
+- You decided to gather the mushrooms. -	- Ти вирішив зібрати гриби. -
+- *Snip Snip* -	- *Чик Чик* -
+- You were being clumsy and broke the mushrooms. You have failed in gathering the mushrooms. -	- Ти був незграбний і зламав гриби. Тобі не вдалося зібрати гриби. -
+- You have successfully gathered mushrooms. -	- Тобі вдалося зібрати гриби. -
+Collected Moks Mushroom Solution: 1ea 	Зібрано Moks Mushroom Solution: 1 шт.
+Collected Moks Mushroom Solution: 2ea 	Зібрано Moks Mushroom Solution: 2 шт.
+Collected Moks Mushroom Solution: 3ea 	Зібрано Moks Mushroom Solution: 3 шт.
+Collected Moks Mushroom Solution: 4ea 	Зібрано Moks Mushroom Solution: 4 шт.
+Collected Moks Mushroom Solution: 5ea 	Зібрано Moks Mushroom Solution: 5 шт.
+- You decided to pass by them. -	- Ти вирішив пройти повз. -
+I think that this will do.	Думаю, цього вистачить.
+- You found very fresh clams whose shells are shining under the sunlight. -	- Ти знайшов дуже свіжих молюсків, чиї мушлі сяють на сонці. -
+- You started opening clam shells to gather Clam Flesh.-	- Ти почав відкривати мушлі, щоб зібрати Clam Flesh.-
+- Clams are too strong to open. You have failed in gathering Clam Flesh. -	- Молюски надто міцні, щоб їх відкрити. Тобі не вдалося зібрати Clam Flesh. -
+- You have successfully gathered Clam Flesh. -	- Тобі вдалося зібрати Clam Flesh. -
+Collected Clam Flesh: 1ea 	Зібрано Clam Flesh: 1 шт.
+Collected Clam Flesh: 2ea 	Зібрано Clam Flesh: 2 шт.
+Collected Clam Flesh: 3ea 	Зібрано Clam Flesh: 3 шт.
+Collected Clam Flesh: 4ea 	Зібрано Clam Flesh: 4 шт.
+Collected Clam Flesh: 5ea 	Зібрано Clam Flesh: 5 шт.
+- You found big brown Moks Bugs in the bushes. -	- Ти знайшов у кущах великих коричневих Moks Bug. -
+Catch them.	Упіймати їх.
+- You nervously stretched your hands toward Moks Bugs.-	- Ти нервово простягнув руки до Moks Bug.-
+- *Whizz Whizz*-	- *Дзз Дзз*-
+- *Whizz Whizz Bzzzz* -	- *Дзз Дзз Бззззз* -
+- The bugs quickly ran away. You have failed to gather their shells. -	- Жуки швидко втекли. Тобі не вдалося зібрати їхні панцирі. -
+- You have successfully gathered Moks Bugs Shells. -	- Тобі вдалося зібрати Moks Bug Shell. -
+Collected Moks Bugs Shells: 1ea 	Зібрано Moks Bug Shell: 1 шт.
+Collected Moks Bugs Shells: 2ea 	Зібрано Moks Bug Shell: 2 шт.
+Collected Moks Bugs Shells: 3ea 	Зібрано Moks Bug Shell: 3 шт.
+Collected Moks Bugs Shells: 4ea 	Зібрано Moks Bug Shell: 4 шт.
+Collected Moks Bugs Shells: 5ea 	Зібрано Moks Bug Shell: 5 шт.
+Aww...I don't want to touch dirty things like bugs!	Фу...Не хочу торкатися такої гидоти, як жуки!
+Catch them	Упіймати їх
+- You found a pile of paper that was tied up with a thick ribbon.	- Ти знайшов стос паперів, перев'язаний товстою стрічкою.
+On the very top paper, a period and a title saying 'Report of the **th Research'	На самому верхньому аркуші період і заголовок «Звіт про **-те Дослідження»
+were written.	написано.
+Good, I must take this with me.	Добре, мушу забрати це з собою.
+This must be it...whoa, it looks very spooky.	Мабуть, це воно...ого, виглядає дуже моторошно.
+Today, I am going to destroy you	Сьогодні я знищу тебе
+for making innocent people's lives miserable!	за те, що ти зруйнувала життя невинних людей!
+- You threw a Marine Sphere Bottle toward the machine. -	- Ти кинув Marine Sphere Bottle в машину. -
+BOOM!	БУМ!
+- You were staggered for the fact that	- Ти остовпів, згадавши,
+you forgot to bring the Marine Sphere Bottle with you. -	що забув узяти із собою Marine Sphere Bottle. -
+I love sitting in front of a stove because it makes me warm~	Люблю сидіти перед пічкою, бо мені тепло~
+Ah...it is so warm and relaxing...and now I feel sleepy...Zzzzz Zzzz...	А...так тепло й затишно...і тепер мені хочеться спати...Хррр Хррр...
+[Pub Granny]	[Бабуся з пабу]
+Recently we have many tourists visiting our town.	Останнім часом до нашого містечка приїжджає багато туристів.
+They make me pretty busy, but I am so happy to see them enjoying my food. Hohoho!	Через них у мене багато роботи, але я така рада бачити, як вони смакують моєю їжею. Хо-хо-хо!
+^3355FFFor some reason, you	^3355FFЧомусь ти
+feel very warm, safe,	відчуваєш тепло, безпеку
+and secure near this	й захищеність біля цього
+tree. Just being near	дерева. Сама його близькість
+it brings you a sense	дарує тобі
+of overwhelming comfort.^000000	неймовірний спокій.^000000
+^3355FFWhat's this strange	^3355FFЩо це за дивне
+feeling of dread?	відчуття жаху?
+This peculiar chill...	Цей дивний холод...
+It's almost as if you	Наче ти
+were in Nifflheim...^000000	опинився в Nifflheim...^000000
+[Manainne]	[Манайнне]
+This tree means so much	Це дерево багато важить
+to everyone in this town,	для всіх у цьому містечку,
+and we all have special	і в кожного з нас є особливі
+memories of this place. But	спогади про це місце. Але
+that El Schatt fellow plans to	той Ель Шатт хоче
+chop it down for his shop...	зрубати його заради своєї крамниці...
+You see him? That's	Бачиш його? Це
+El Schatt right there.	Ель Шатт он там.
+I've never met anyone	Я ніколи не зустрічала
+so cruel and selfish!	такої жорстокої й егоїстичної людини!
+Right now he's surveying	Зараз він оглядає
+the land for construction...	ділянку під будівництво...
+You know, El Schatt and	Знаєш, ми з Ель Шаттом
+I used to get along when	колись ладнали, коли
+he dated my older sister,	він зустрічався з моєю старшою сестрою,
+Kanainne. In fact, they'd	Канайнне. Власне, вони
+always spend time together^FFFFFF ^000000 right under that tree. Weird, huh?	завжди проводили час разом^FFFFFF ^000000 саме під тим деревом. Дивно, правда?
+Then, well, Kanainne	А потім, ну, Канайнне
+got really sick, and we...	тяжко захворіла, і ми...
+We couldn't help her. She	Ми не змогли їй допомогти. Вона
+passed away, and then El Schatt	померла, а потім Ель Шатт
+just disappeared. It was only	просто зник. Він лише
+recently that he's come back.	нещодавно повернувся.
+Now El Schatt is just a	Тепер Ель Шатт — просто
+heartless, money grubbing...!	безсердечний, жадібний до грошей...!
+He's completely changed.	Він зовсім змінився.
+My sister would be rolling	Моя сестра перевернулася б
+in her grave, seeing him now...	у могилі, побачивши його тепер...
+What? That's...	Що? Це...
+That's an incredible	Це неймовірна
+story. You met my dead	історія. Ти зустрів мою покійну
+sister in Nifflheim?! You	сестру в Nifflheim?! Ти,
+must be lying to me!	мабуть, брешеш мені!
+Let's... Let's just	Давай... Давай просто
+stop talking about this,	закінчимо цю розмову,
+okay? I appreciate that you	гаразд? Я ціную, що ти
+want to stop El Schatt from	хочеш завадити Ель Шатту
+cutting down our tree, but	зрубати наше дерево, але
+this is almost too much.	це вже занадто.
+Gosh, all that talk	Ох, усі ці розмови
+about Nifflheim is...	про Nifflheim...
+It's giving me the chills!	Аж мороз поза шкірою!
+A-aren't you cold?	Т-тобі не холодно?
+Huh? You're...	Га? Ти...
+Still here...?	Досі тут...?
+Y-you know what's	З-знаєш, що
+weird? The weather's	дивно? Погода
+perfectly fine, but I...	чудова, але мені...
+I feel so cold all of a	Мені раптом так
+sudden. You don't feel	холодно. Ти зовсім
+it at all, don't you?	цього не відчуваєш, правда?
+I think I'm coming down	Здається, я захворюю.
+with something. My head	Голова якась
+feels so numb, and I c-can't	заніміла, і я н-не можу
+focus any of my thoughts.	зосередитися на жодній думці.
+This is freakin' me out...	Мене це лякає...
+...I'm here. I'm really	...Я тут. Я справді
+back! Oh, it's been so	повернулася! О, як
+long! Hello, adventurer,	давно! Привіт, шукачу пригод,
+remember me? I'm Kanainne,	пам'ятаєш мене? Я Канайнне,
+the spirit you saw down in	дух, якого ти бачив у
+Nifflheim. Let me explain...	Nifflheim. Дозволь пояснити...
+My spirit was able to follow	Мій дух зміг піти за тобою
+you here, and now that I'm	сюди, і тепер, коли я
+here, I only have so much time	тут, у мене обмаль часу,
+to possess my sister's body,	щоб заволодіти тілом сестри
+and then talk to El Schatt.	й поговорити з Ель Шаттом.
+El Schatt? El Schatt...?	Ель Шатте? Ель Шатте...?
+[El Schatt]	[Ель Шатт]
+Manainne...?	Манайнне...?
+Quit bugging me,	Не чіпляйся до мене,
+It's... It's me,	Це... Це я,
+El Schatt, it's Kanainne.	Ель Шатте, це Канайнне.
+Of course you remember	Ти ж, звісно, пам'ятаєш
+me, right? Listen, I need to--	мене, так? Слухай, мені треба--
+Manainne...?!	Манайнне...?!
+I'm shocked...	Я приголомшений...
+Don't you respect	Хіба ти не поважаєш
+your own sister?!	власну сестру?!
+I can't believe you'd...	Не можу повірити, що ти...
+Knock it off right now!	Негайно припини!
+Look, out of my respect	Слухай, з поваги
+for you and the relationship	до тебе й стосунків,
+that me and your sister had,	що були в нас із твоєю сестрою,
+I'm going to forget you said	я забуду, що ти це
+that. But don't you dare use	сказала. Але не смій більше
+her name that way again!	так використовувати її ім'я!
+Wait, El Schatt!	Стривай, Ель Шатте!
+It's really me, but	Це справді я, але
+I can only speak to you	я можу говорити з тобою
+through my sister for	через сестру лише
+a short time. L-listen...	недовго. П-послухай...
+Manainne...	Манайнне...
+You don't make jokes	Не жартують
+like that about the departed,	так про померлих,
+especially if it's Kannaine.	особливо якщо це Канайнне.
+You know better than that!	Ти ж це знаєш!
+Where the hell's your respect?!	Де, в біса, твоя повага?!
+''If you're the wind,	«Якщо ти — вітер,
+I'll be the sky, so that you	я буду небом, щоб ти
+can fly freely in my arms...''	вільно літав у моїх обіймах...»
+''My soul is just	«Моя душа лише
+for you, the shining	для тебе, сяйливого
+sun that brightens	сонця, що осяює
+up my whole world.''	весь мій світ.»
+How do you...	Звідки ти...
+those words...?	ці слова...?
+''In my dream, your	«У моєму сні твої
+eyes held the reflection	очі відбивали
+of the ocean's clear waters...^FFFFFF ^000000 Someday I'll show them to you.''	чисті води океану...^FFFFFF ^000000 Колись я покажу їх тобі.»
+''Your lovely face,	«Твоє миле обличчя,
+your enticing smile...	твоя чарівна усмішка...
+They're forever be in my	Вони назавжди в моєму
+heart, so I'll never be lonely.'' ^FFFFFF ^000000	серці, тож я ніколи не буду самотній.» ^FFFFFF ^000000
+know that song?	знаєш цю пісню?
+El Schatt...	Ель Шатте...
+It's me, Kanainne.	Це я, Канайнне.
+You wrote this song	Ти написав цю пісню
+just for me. But I died	лише для мене. Але я померла,
+before you could finish it.	перш ніж ти встиг її закінчити.
+That was your dream,	Це ж була твоя мрія,
+wasn't it? To play your	правда? Грати свою
+beautiful music to make	чудову музику, щоб тішити
+people happy? Did you ever	людей? Ти колись
+finish our song for me?	закінчив нашу пісню для мене?
+Hahahah, Manainne, alright.	Ха-ха-ха, Манайнне, гаразд.
+Your sister must have told	Твоя сестра, мабуть, розповіла
+you about that song. Ha ha...	тобі про ту пісню. Ха-ха...
+You're t-taking it too far...	Ти з-заходиш надто далеко...
+Please, just... Just stop.	Будь ласка, просто... Просто припини.
+Listen to me.	Послухай мене.
+Look at me. It's	Подивися на мене. Це
+really your Kanainne.	справді твоя Канайнне.
+Kanainne...?	Канайнне...?
+It's too much to	У це надто важко
+believe. I want to	повірити. Я так хочу
+believe it so badly...	в це вірити...
+Is it really you?	Це справді ти?
+^3355FFManainne is sobbing	^3355FFМанайнне нестримно
+uncontrollably, and there's	ридає, і ти нічим не
+nothing you can do to comfort	можеш втішити

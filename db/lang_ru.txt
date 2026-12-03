@@ -60671,3 +60671,603 @@ I have seen that through your eyes.	Я видел это в твоих глазах.
 I don't know how much we can achieve with this mission,	Не знаю, чего мы сможем достичь этой миссией,
 but it is very meaningful for us to at least try.	но очень важно хотя бы попытаться.
 Let's discuss further what we should do.	Обсудим дальше, что нам делать.
+We must find out how we can stop them	Мы должны выяснить, как помешать им
+from doing more evil things, at least for a while.	творить ещё больше зла, хотя бы на какое-то время.
+Regenschirm is a historic laboratory, and thus	Regenschirm — историческая лаборатория, так что
+an enormous amount of accumulated research data	в ней хранится огромное количество
+has been saved within the laboratory.	накопленных исследовательских данных.
+Without the research data,	Без исследовательских данных
+all the researching activity within Regenschirm	никакие исследования в Regenschirm
+will not be progressed.	не будут продвигаться.
+Regenschirm is located at the underground level	Regenschirm расположена на подземном уровне
+of Rekenber's Lighthalzen headquarters.	штаб-квартиры Rekenber в Lighthalzen.
+It is where their filthy ambitions are reflected on.	Именно там отражаются их грязные амбиции.
+Please sneak into the laboratory	Пожалуйста, проберись в лабораторию
+and bring ^FF0000their research data^000000 to me.	и принеси мне ^FF0000их исследовательские данные^000000.
+of Rekenber's Laighthalzen headquarters.	штаб-квартиры Rekenber в Lighthalzen.
+Can you sneak into the place and bring me their research data?	Сможешь ли пробраться туда и принести мне их исследовательские данные?
+Ah, you are back.	А, ты вернулся.
+I had a little bit of trouble because I was caught by a guard.	У меня были небольшие неприятности, потому что меня поймал охранник.
+But I took care of it.	Но я с этим справился.
+Thank you so much for your trouble.	Огромное спасибо за хлопоты.
+Haha, since they lost their research data,	Ха-ха, поскольку они потеряли исследовательские данные,
+they wouldn't be able to continue with their research	то не смогут продолжать исследования
+at least for a while, I hope.	хотя бы какое-то время, надеюсь.
+Now, let's get into the next step, shall we?	А теперь перейдём к следующему шагу, ладно?
+I know that you have gone through many difficulties so far,	Знаю, ты уже прошёл через много трудностей,
+but this might be the most difficult thing that you've ever done.	но это, наверное, будет самое трудное из всего, что ты делал.
+In my opinion, the bio lab is the most important facility in Regenschirm.	По моему мнению, биолаборатория — самый важный объект в Regenschirm.
+We must not let that kind of inhumane place exist in this world any longer.	Мы не можем позволить такому бесчеловечному месту существовать в мире дольше.
+I am so horrified by the thought that they have been doing all sorts of evil things	Меня ужасает мысль, что они творили всяческое зло
+under an excuse of scientific research.	под предлогом научных исследований.
+As I analyzed the research data which you have brought to me,	Проанализировав исследовательские данные, которые ты мне принёс,
+the bio lab is consisted of 3 levels,	я выяснил, что биолаборатория состоит из 3 уровней,
+and I suspect that the 2nd level is used to	и подозреваю, что 2-й уровень используют,
+perform experimental research on living bodies.	чтобы ставить опыты на живых существах.
+I am pretty sure that we can find	Почти уверен, что мы сможем найти
+a miner who knows how to make	шахтёра, который умеет делать
+Marine Sphere Bottles in ^3131FFEinbech^000000,	Marine Sphere Bottle, в ^3131FFEinbech^000000,
+since the Marine Sphere Bottles are needed to	потому что Marine Sphere Bottle нужны, чтобы
+blast tunnels inside mines.	взрывать тоннели в шахтах.
+Haha...you know what I am going to ask you now, don't you?	Ха-ха...ты же знаешь, о чём я тебя сейчас попрошу, да?
+Please go meet with ^3131FFthe Marine Sphere Bottle manufacturer^000000,	Пожалуйста, встреться с ^3131FFизготовителем Marine Sphere Bottle^000000
+and purchase some Marine Sphere Bottles.	и купи несколько Marine Sphere Bottle.
+And explode ^3131FFthe bio experiment equipment^000000 in the 2nd level of bio lab!	И взорви ^3131FFоборудование для биоопытов^000000 на 2-м уровне биолаборатории!
+I know that this is a difficult task. But, please understand	Знаю, это трудное задание. Но, пожалуйста, пойми,
+that you are the only hope that I have.	что ты моя единственная надежда.
+Please stop them from performing experimental research on living bodies!	Пожалуйста, останови их опыты на живых существах!
+And explode ^3131FFthe bio experiment equipment^000000 in the 2nd level of bio lab.	И взорви ^3131FFоборудование для биоопытов^000000 на 2-м уровне биолаборатории.
+You are the only hope that I have.	Ты моя единственная надежда.
+Let's hope that it will work out well.	Будем надеяться, что всё получится.
+If you know anyone	Если знаешь кого-то,
+who can create Marine Sphere Bottles for you,	кто может сделать тебе Marine Sphere Bottle,
+you may use his instead.	можешь воспользоваться его услугами.
+The machine was blown up.	Машина взорвана.
+Excellent! Excellent!	Отлично! Отлично!
+Now, I am relieved that they won't be able to	Теперь мне полегчало, потому что они не смогут
+proceed with their bio research at least for a while.	продолжать биоисследования хотя бы какое-то время.
+You did a great job, and I am so proud of you.	Ты отлично справился, и я тобой горжусь.
+I assume that there are	Думаю, в лаборатории остались
+some failed experimental objects remaining within the laboratory.	неудачные подопытные существа.
+According to the research document,	Согласно исследовательскому документу,
+those experimental objects are identified with ^3131FFHandcuffs^000000.	эти подопытные существа помечены ^3131FFHandcuffs^000000.
+From now on, I will reward you every time when you bring me	Отныне я буду награждать тебя каждый раз, когда принесёшь мне
+a certain amount of the Handcuffs.	определённое количество Handcuffs.
+And...even though we succeeded in stopping them for now,	И...хотя нам удалось пока что их остановить,
+it will not last that long.	это продлится недолго.
+We need someone who has a power to stop them permanently.	Нам нужен кто-то, у кого есть власть остановить их навсегда.
+Sadly, I am not the one.	К сожалению, я не тот.
+By any chance, do you know a man who can aid his power in stopping them?	Ты случайно не знаешь человека, который мог бы помочь своей властью их остановить?
+I think that I know one...	Кажется, я знаю такого...
+Okay, tell me who he is.	Ладно, скажи, кто он.
+Mr. President.....!	Господин Президент.....!
+Mr. President must be the one who can help us.	Господин Президент — именно тот, кто может нам помочь.
+You mean Karl...something something?	Ты о Карле...как там его?
+I may well say that Rekenber owns this country.	Можно сказать, что эта страна принадлежит Rekenber.
+I don't think that he has not been influenced by them.	Не думаю, что они на него не повлияли.
+No, Mr. President, who I know,	Нет, Господин Президент, которого я знаю,
+has been trying to free this country from Rekenber.	пытается освободить эту страну от Rekenber.
+Even if he was frustrated by a ridiculous reason at the last time,	Хотя в прошлый раз его постигла неудача из-за нелепой причины,
+I believe that he has not given up in his hope.	верю, что он не потерял надежды.
+Hmm...I see. Then I must count on your word.	Хм...понятно. Тогда должен положиться на твоё слово.
+I am giving the research data back to you,	Я возвращаю тебе исследовательские данные,
+so please bring it to Mr. President.	так что, пожалуйста, отнеси их Господину Президенту.
+Let's see how well he can handle it.	Посмотрим, как он с этим справится.
+I appreciate you for doing everything for me so far,	Я ценю всё, что ты до сих пор для меня сделал,
+Umm...no, I don't think that I know anyone.	Э-э...нет, кажется, я никого не знаю.
+Oh...okay. Hmm...we certainly need someone	О...понятно. Хм...нам точно нужен кто-то
+with a power who can stop them permanently.	с властью, кто может остановить их навсегда.
+Why don't you go to different cities and find the one	Почему бы тебе не поискать в других городах того,
+who can help us? I am pretty sure that	кто сможет нам помочь? Почти уверен,
+you will find one.	что ты кого-нибудь найдёшь.
+That research data will aid a great help to Mr. President.	Эти исследовательские данные очень помогут Господину Президенту.
+Please deliver it to him as soon as you can.	Пожалуйста, отнеси их ему как можно скорее.
+Hey, welcome back.	Эй, с возвращением.
+I brought Handcuffs	Я принёс Handcuffs
+Regarding Sage Varmunt's documents	Насчёт документов Мудреца Вармунта
+I am willing to exchange 1 of level 4 food with 100 Handcuffs.	Я готов обменять 1 еду 4-го уровня на 100 Handcuffs.
+Exchange.	Обменять.
+There you go, thank you for your trouble.	Вот, спасибо за хлопоты.
+I don't think that you have brought me 100 Handcuffs.	Не думаю, что ты принёс мне 100 Handcuffs.
+When I checked the research data that you have brought to me,	Когда я просмотрел исследовательские данные, которые ты мне принёс,
+it seemed that Sage Varmunt wrote his documents in cipher,	оказалось, что Мудрец Вармунт писал свои документы шифром,
+so they could not decode them.	так что они не смогли их расшифровать.
+That explains why they have been obsessed	Это объясняет, почему они так одержимы
+with bionic researches to figure out on their own.	бионическими исследованиями, чтобы разобраться самостоятельно.
+[Enquro Carson]	[Энкуро Карсон]
+Hello, everyone. This is Enquro Carson	Всем привет. С вами Энкуро Карсон
+from Light News.	из Light News.
+People want to hear prompt and accurate news.	Люди хотят слышать оперативные и точные новости.
+I feel proud of myself as a news reporter	Я горжусь собой как репортёром,
+especially when people are astonished by the news	особенно когда люди поражены новостями,
+which I am delivering to them.	которые я им доношу.
+News reporter job	Работа репортёра
+Hmm...Mercenary Rebellion...?	Хм...Восстание Наёмников...?
+It happened pretty long time ago.	Это случилось довольно давно.
+Mercenary soldiers lost their jobs	Наёмные солдаты потеряли работу
+after guardians were invented.	после того, как изобрели guardian.
+And they insisted their social security	И они требовали социальных гарантий
+through a violent method, so the government had to stop them with force.	насильственным путём, так что правительству пришлось остановить их силой.
+Do you know any survivor of Mercenary Rebellion?	Вы знаете кого-то, кто выжил после Восстания Наёмников?
+Welll...I was not assigned to the case,	Ну...меня не назначали на это дело,
+and the news reporter who kept the coverage of the case	а репортёр, который освещал это дело,
+retired long time ago...	давно на пенсии...
+Oh, I think that I can check	О, думаю, я могу проверить,
+if he has left any documents about the rebellion.	не оставил ли он каких-то документов о восстании.
+Give me a moment.	Минутку.
+- *Rummage Rummage* -	- *Шурх Шурх* -
+Oh! I found it.	О! Нашёл.
+Mr. Balparan, yes, he is the news reporter,	Господин Балпаран, да, тот репортёр,
+must be greatly intrigued by the rebellion.	наверное, очень интересовался восстанием.
+According to this documents, he tried to	Согласно этим документам, он пытался
+contact with the rebellion survivors	связаться с выжившими после восстания,
+after the rebellion ended in failure.	после того как восстание потерпело поражение.
+Can you tell me the survivors' locations?	Можете сказать, где выжившие?
+Well, I am not supposed to release	Ну, мне нельзя разглашать
+any kind of personal information to outside.	никакой личной информации посторонним.
+Hmm...but it happened a long time ago, and	Хм...но это было давно, и
+I don't know if they are still alive or not...	я не знаю, живы ли они ещё...
+Wait, wait, I didn't say that I would release their information yet.	Погодите, погодите, я ещё не сказал, что разглашу их данные.
+Actually my motto is that	На самом деле мой девиз:
+"^3131FFEvery bit of information must be shared^000000".	«^3131FFКаждой крупицей информации нужно делиться^000000».
+I hope that you are willing to share any information	Надеюсь, вы охотно поделитесь со мной любой информацией,
+that you will find from the survivors with me.	которую узнаете от выживших.
+Oh yes, do you know what? "Commutative contract".	О да, знаете что? «Взаимовыгодный договор».
+I heard of a private pub in Morroc,	Я слышал о частном пабе в Morroc,
+a city of Rune-Midgarts Kingdom	городе Королевства Rune-Midgarts,
+that is not open to the public.	закрытом для посторонних.
+People keep talking about the pub's best drink,	Люди всё говорят о лучшем напитке того паба,
+and I wonder how delicious the drink will be.	и мне интересно, насколько он вкусный.
+Can you please get me the drink? Hahaha, thanks!	Не достанете ли мне тот напиток? Ха-ха-ха, спасибо!
+.......Hmmm...Hmmm...Hmmm.	.......Хм...Хм...Хм.
+- Enquro Carson looks you up and down with squinting his eyes. -	- Энкуро Карсон оглядывает тебя с головы до ног, прищурив глаза. -
+You are not saying that you want to be a news reporter, are you?	Вы ведь не хотите сказать, что хотите стать репортёром?
+Wow, this is that famous drink!	Ого, это тот самый знаменитый напиток!
+Let's see...*Gulp*	Посмотрим...*Глоть*
+Wow! This is awsome!	Ого! Это потрясающе!
+It is as delicious as I heard!	Он такой вкусный, как и говорили!
+Its taste is still lingering on my tongue,	Его вкус всё ещё остаётся на языке,
+and it is like Wow!	и это просто Ого!
+Anyways, according to Mr. Balparan's documents,	Как бы то ни было, согласно документам господина Балпарана,
+errr....yes, this must be the name of the last mercenary soldier.	э-э....да, это, наверное, имя последнего наёмного солдата.
+Mr. Balparan contacted with	Господин Балпаран в последний раз связывался с
+^3131FFWintzil Trony^000000,	^3131FFВинцилем Трони^000000,
+the last mercenary soldier for the last time in...	последним наёмным солдатом, в...
+^FF0000Hugel^000000. Wait, Hugel?	^FF0000Hugel^000000. Погодите, Hugel?
+Isn't that the small country at the corner of Schwaltzvalt Republic?	Разве это не маленькая страна на краю Республики Schwartzvald?
+What? Hugel?	Что? Hugel?
+Previously, it was very difficult to get to Hugel	Раньше добраться до Hugel было очень трудно,
+because there was no safe route.	потому что безопасного пути не было.
+Basically, the village was like an island within the continent,	По сути, деревня была как остров посреди континента,
+but ever since an airport was built there,	но с тех пор как там построили аэропорт,
+the village is now having its period of prosperity.	деревня переживает период процветания.
+You are lucky, you know that?	Вам повезло, знаете?
+Mr. Balparan gave up on meeting with the mercenary soldier	Господин Балпаран бросил попытки встретиться с наёмным солдатом
+in Hugel because it was too tough to just get there.	в Hugel, потому что туда было слишком трудно добраться.
+But you, all you need to do is just getting on to the airship.	А вам нужно лишь сесть на воздушный корабль.
+Oh, by the way, I hope that you will keep	О, кстати, надеюсь, вы сохраните
+this secret between you and me.	это в тайне между нами.
+I released the personal information at my discretion,	Я разгласил личные данные на своё усмотрение,
+and I know that I am not allowed to do that. Hehe.	и знаю, что мне нельзя этого делать. Хе-хе.
+Just get on to the airship and go to Hugel.	Просто садитесь на воздушный корабль и летите в Hugel.
+Hopefully you will meet with ^3131FFWintzil Trony^000000	Надеюсь, вы встретите ^3131FFВинциля Трони^000000
+or his son...or something.	или его сына...или кого-то такого.
+Oh, be careful not to provoke him though.	О, только осторожно, не провоцируйте его.
+He used to be a mercenary soldier, and they were famed for their violence.	Он был наёмным солдатом, а они славились жестокостью.
+This is very shameful for me to confess,	Мне очень стыдно признаться,
+but I tend to make lots and lots of spelling mistakes.	но я делаю кучу орфографических ошибок.
+Yeah, I know, it is a shame.	Да, знаю, это позор.
+Bah, I am bored.	Эх, мне скучно.
+Hehe...are you from another city?	Хе-хе...ты из другого города?
+Heheh.	Хе-хе.
+Hey, little lady?	Эй, барышня?
+By any chance, do you know a man named "Wintzil Trony"?	Ты случайно не знаешь мужчину по имени «Винциль Трони»?
+There is no man named Wintzil Trony.	Нет никакого мужчины по имени Винциль Трони.
+I am the Wintzil Trony.	Винциль Трони — это я.
+I am a girl, not a man.	Я девочка, а не мужчина.
+(^3131FFOh dear Odin, am I on a test?	(^3131FFО Один, неужели это испытание?
+Or are you trying to make sure that I still have a good memory?	Или вы хотите убедиться, что у меня ещё хорошая память?
+How could...how could...how could this little child	Как...как...как этот маленький ребёнок
+is the last mercenary soldier?! This is absurd!)	может быть последним наёмным солдатом?! Это абсурд!)
+Well...lady,	Что ж...барышня,
+Are you sure that you are the last mer....no, no.	Ты уверена, что ты последний наём....нет, нет.
+Then do you have any family member who shares the same name as yours?	Тогда у тебя есть кто-то из семьи с таким же именем, как у тебя?
+Like your father, for instance.	Например, твой папа.
+[Wintzil Trony]	[Винциль Трони]
+I said, I am the only Wintzil Trony in my family.	Я же говорила, я единственная Винциль Трони в семье.
+And I don't have a father.	И у меня нет папы.
+My mom is out of Hugel to sell Hugel's principal products.	Моя мама уехала из Hugel продавать главные товары Hugel.
+Did...did your father pass away?	Твой...твой папа умер?
+I can't help it. He was too old.	Ничего не поделаешь. Он был слишком стар.
+Well...do you remember what your father	Что ж...ты помнишь, чем твой папа
+used to do when he was alive?	занимался при жизни?
+My father sowed seeds.	Мой папа сеял семена.
+(^3131FFGosh, she is not helping! This is not good!^000000)	(^3131FFОх, она совсем не помогает! Это плохо!^000000)
+Well, lady, I think that people usually	Что ж, барышня, думаю, люди обычно
+say "cultivate a field" instead of saying "sowing seeds".	говорят «возделывать поле», а не «сеять семена».
+Did you know that?	Ты знала?
+^3131FFBut my father had only one arm,	^3131FFНо у моего папы была только одна рука,
+so he couldn't do such a hard work like cultivating a field.^000000	так что он не мог выполнять такую тяжёлую работу, как возделывать поле.^000000
+But, it was alright. I could help him because I am strong enough.	Но ничего. Я могла ему помогать, потому что я достаточно сильная.
+I cultivated fields with my mom and my father.	Я возделывала поля с мамой и папой.
+Do you want to know how strong I am? Look at this! Yap!	Хочешь знать, какая я сильная? Смотри! Хоп!
+Umm...lady, can you show me your father's picture	Э-э...барышня, можешь показать мне фото папы
+or something that used to belong to him?	или что-то, что ему принадлежало?
+Beh~ You are just like the guy who came by a long time ago.	Бе~ Ты совсем как тот дядя, который приходил давно.
+He kept asking me things over and over again,	Он снова и снова меня расспрашивал,
+then he became upset and left.	а потом рассердился и ушёл.
+(He might be the news reporter from the Light News.)	(Может, это был репортёр из Light News.)
+My father was a farmer. That's all I can say.	Мой папа был фермером. Это всё, что я могу сказать.
+Beeeeh~	Бе-е-е~
+I am living in a house that is pretty empty.	Я живу в довольно пустом доме.
+All my father left to us is the shelf at the upstairs.	Всё, что папа нам оставил, — полка наверху.
+Do you mind if I take a look at your father's shelf?	Ты не против, если я посмотрю на полку твоего папы?
+It is filled with books, and they don't look that interesting.	Там полно книг, и они не кажутся интересными.
+But, can you be careful to treat the shelf? It is a keepsake from my father.	Но можешь ли обращаться с полкой осторожно? Это память о папе.
+I am bored and bored! When is my mom coming back?	Мне скучно и скучно! Когда уже мама вернётся?
+If you promise me that you will not break it,	Если пообещаешь, что ничего не сломаешь,
+you can take a look at the shelf.	можешь посмотреть на полку.
+- You picked up a very thick book. -	- Ты взял очень толстую книгу. -
+- You opened the book and found out -	- Ты открыл книгу и обнаружил, -
+- that there were a small book hidden behind.-	- что за ней спрятана маленькая книжечка.-
+Read the small book.	Прочитать маленькую книжечку.
+Leave it alone.	Не трогать.
+- You picked up the small book. -	- Ты взял маленькую книжечку. -
+- The book owner must want to -	- Владелец книги, наверное, хотел -
+- keep it secret. -	- сохранить её в тайне. -
+Page 1	Страница 1
+Page 2	Страница 2
+Page 3	Страница 3
+Page 4	Страница 4
+Page 5	Страница 5
+Page 6	Страница 6
+Page 7	Страница 7
+Page 8	Страница 8
+Page 9	Страница 9
+Stop Reading.	Прекратить читать.
+- You started reading the 1st page of the book. -	- Ты начал читать 1-ю страницу книги. -
+Date: **month **day	Дата: **месяц **день
+I was told that Rekenber succeeded	Мне сказали, что Rekenber удалось
+in creating a type of machine called ^FF0000Guardian^000000.	создать машину под названием ^FF0000Guardian^000000.
+I have a bad feeling about that, so I decided to write a journal	У меня плохое предчувствие, так что я решил вести дневник
+starting from today and keep everything in record.	с сегодняшнего дня и всё записывать.
+"^FF0000Guardian^000000" is an android	«^FF0000Guardian^000000» — андроид,
+that was created based on the idea of "^3131FFGiantes^000000",	созданный на основе идеи «^3131FFGiantes^000000»,
+the giant tribe that was said to live in an ancient age.	племени великанов, которое, говорят, жило в древности.
+It is memorized with various commands,	В него заложены различные команды,
+so it is said to handle difficult things for humans as protecting	так что, говорят, он может выполнять за людей сложные дела, вроде охраны
+important facilities and such.	важных объектов и тому подобного.
+However, those things are our job, the mercenary soldiers' job.	Однако это наша работа, работа наёмных солдат.
+Mercenary soldier groups in many areas	Отряды наёмников во многих краях
+are already agitated by the news of the Guardian creation.	уже встревожены известием о создании Guardian.
+I am worried what is going to happen to us.	Я волнуюсь, что с нами будет.
+- You started reading the 2nd page of the book. -	- Ты начал читать 2-ю страницу книги. -
+Everybody in this place seems to be very confused and upset as well as me.	Все здесь, как и я, кажутся очень растерянными и расстроенными.
+I made a stupid mistake to slip on one of the stairs	Я по-глупому поскользнулся на лестнице,
+while absent-mindedly walking down. I really need to straighten myself out.	рассеянно спускаясь. Мне правда нужно собраться.
+- You started reading the 3rd page of the book. -	- Ты начал читать 3-ю страницу книги. -
+Today, we, "Republic Garrison",	Сегодня нам, «Гарнизону Республики»,
+were introduced to ^3131FF2 Guardians.	представили ^3131FF2 Guardian.
+Those machines joined us for their test operation^000000.	Эти машины присоединились к нам для пробной эксплуатации^000000.
+Everyone seemed to be intimidated by their big and heavy frames.	Всех, кажется, пугали их большие и тяжёлые корпуса.
+I thought that these machines were supposed to aid humans in doing	Я думал, эти машины должны были помогать людям выполнять
+hard works. But it doesn't seem to be true.	тяжёлую работу. Но, похоже, это не так.
+To me, they are nothing but "^FF0000weapons of mass destruction^000000".	Для меня они — не что иное, как «^FF0000оружие массового уничтожения^000000».
+Perhaps, they might be intended to be that way from the beginning.	Может, их такими и задумали с самого начала.
+What is going to be next after we finish testing the machines?	Что будет дальше, когда мы закончим испытывать машины?
+No matter how bad other people criticize us for being greedy toward money,	Как бы другие люди ни ругали нас за жадность к деньгам,
+we always take pride in what we are doing, and we always do our best.	мы всегда гордимся тем, что делаем, и всегда выкладываемся полностью.
+We must try our best to do our job, otherwise we will be dead right away.	Мы должны изо всех сил выполнять свою работу, иначе сразу погибнем.
+But, now, we are losing our place to the lifeless machines.	Но теперь мы теряем своё место из-за бездушных машин.
+Many people have quit this job after the machines were introduced.	Многие люди бросили эту работу с тех пор, как появились машины.
+I must admit that I am also being shaken by the thought.	Должен признать, что и меня шатает эта мысль.
+Bah, god damn you, Rekenber! You just have created the worst invention in history!	Эх, будь ты проклята, Rekenber! Ты создала худшее изобретение в истории!
+- You started reading the 4th page of the book. -	- Ты начал читать 4-ю страницу книги. -
+No one wouldn't know how boring it is to mount guard with a machine.	Никто не знает, как скучно стоять в карауле вместе с машиной.
+- You started reading the 5th page of the book. -	- Ты начал читать 5-ю страницу книги. -
+Damn it! Finally it happened today!	Чёрт побери! Сегодня это наконец случилось!
+Today, our troops was in total disorder.	Сегодня в наших войсках был полный беспорядок.
+One of the guardians caused an error and brought havoc.	Один из guardian дал сбой и натворил бед.
+While we were terrified and didn't know what to do, that broken guardian	Пока мы в ужасе не знали, что делать, тот сломанный guardian
+crushed the commander of 'Blade Canine Mercenary' to death.	раздавил насмерть командира «Blade Canine Mercenary».
+I can't remember how we could regain control over the broken guardian.	Не помню, как мы смогли снова взять под контроль сломанного guardian.
+My mind is still baffled for the fact that that machine actually killed an innocent guy as I was kind of worried about.	Я до сих пор потрясён тем, что эта машина действительно убила невинного парня, как я и опасался.
+Many people were dispatched from Rekenber to investigate this matter, so hopefully they will figure out	Rekenber прислала много людей расследовать это дело, так что, надеюсь, они выяснят,
+what the hell was wrong with that machine.	что, чёрт возьми, было не так с той машиной.
+But, it is not going to change the fact that one of our comrade was taken his life by that merciless machine,	Но это не изменит того, что безжалостная машина забрала жизнь одного из наших товарищей,
+and no once can replace his place for his family.	и никто не заменит его для семьи.
+- You started reading the 6th page of the book. -	- Ты начал читать 6-ю страницу книги. -
+We received a message from upper management.	Мы получили сообщение от руководства.
+"^3131FFKeep our mouth from spreading the story to outside.^000000", that's the content of message.	«^3131FFДержите язык за зубами и не разносите эту историю^000000» — вот содержание сообщения.
+Rekenber must have bribed the upper management of our troops with money.	Rekenber, наверное, подкупила руководство наших войск деньгами.
+Otherwise, why would they want us to keep our mouth sealed about a such shocking incident?	Иначе зачем им, чтобы мы молчали о таком ужасном случае?
+We, angry mercenary soldiers burst into rage right after the morning session was over.	Мы, разъярённые наёмные солдаты, вспыхнули гневом сразу после утреннего построения.
+We went ahead and spread the story about the shocking incident to every mercenary troops.	Мы разнесли историю об ужасном случае по всем отрядам наёмников.
+And then we destroyed every guardian which we found in hangars.	А потом уничтожили всех guardian, которых нашли в ангарах.
+The sounds of hammering metal and sirens were echoing everywhere, everywhere you went.	Звуки ударов по металлу и сирены раздавались повсюду, куда ни пойди.
+...We took refuge in a safe place out of our unit because of what happened.	...Из-за того, что случилось, мы укрылись в безопасном месте вне подразделения.
+We are planning to assert our social security to the public and inform the public with	Мы планируем требовать социальных гарантий и рассказать людям
+the danger of the guardians and the negligence of the government and Rekenber toward the incident.	об опасности guardian и о халатности правительства и Rekenber в отношении этого случая.
+Our leader told us that he has sent out letters to every mercenary troop	Наш вожак сказал, что разослал письма всем отрядам наёмников,
+to encourage them to participate in what we are trying to do.	призывая их присоединиться к нашему делу.
+I feel like...that I have just turn into a no-way-out.	Мне кажется...что я только что оказался в тупике.
+I am facing my future with a deep sense of gloom.	Я смотрю в будущее с глубокой тоской.
+- You found a folded note between the pages that you were reading. -	- Ты нашёл между страницами сложенную записку. -
+Check the note.	Просмотреть записку.
+Read the next page.	Прочитать следующую страницу.
+^3131FF.........................^000000	^3131FF.........................^000000
+^3131FF...I am so sorry for hearing such devastating news and for your loss.	^3131FF...Мне так жаль слышать такую ужасную новость и вашу утрату.
+Every member of our troops are already aware of the shocking incident,	Все в наших войсках уже знают об ужасном случае,
+and all of us are uncontrollably enraged.	и все мы неудержимо разъярены.
+The government has been bribed 	Правительство подкупили
+with Rekenber's filthy money and has become nothing but a puppet.	грязными деньгами Rekenber, и оно стало лишь марионеткой.
+We must take control over our life once again. Our future depends on us.	Мы должны снова взять свою жизнь в свои руки. Наше будущее зависит от нас.
+We will join you, 'Blade Canine Mercenary' to fight for our rights.^000000	Мы присоединимся к вам, «Blade Canine Mercenary», чтобы бороться за свои права.^000000
+- You started reading the 7th page.-	- Ты начал читать 7-ю страницу.-
+Our firm will was not enough.	Нашей твёрдой воли не хватило.
+Our desperate effort was not enough!	Наших отчаянных усилий не хватило!
+Many mercenary groups joined us to fight with the government and Rekenber.	Многие отряды наёмников присоединились к нам, чтобы бороться с правительством и Rekenber.
+But we were too weak to compete with their invincible guardians. We were literally swept away.	Но мы были слишком слабы, чтобы тягаться с их непобедимыми guardian. Нас буквально смели.
+They were quicker than we expected in taking action, and lines and lines of guardians were coming after us.	Они действовали быстрее, чем мы ожидали, и за нами шли ряды и ряды guardian.
+There was nothing that we could do. We met with a disastrous defeat in the battle with guardians.	Мы ничего не могли поделать. Мы потерпели сокрушительное поражение в бою с guardian.
+Everybody is still in shock, but we can't give up now.	Все до сих пор в шоке, но мы не можем сейчас сдаться.
+I think that we are going to visit a house of a sage called "Varmunt" early in the morning.	Кажется, утром мы пойдём в дом мудреца по имени «Вармунт».
+I don't know why, but it seems that the sage is against the use of guardians.	Не знаю почему, но, похоже, мудрец против использования guardian.
+People say that his mansion is rather like a fortress.	Говорят, его поместье скорее похоже на крепость.
+I also don't know why someone would want to build his house	Я тоже не знаю, зачем кому-то строить свой дом
+as strong as a fortress. Regardless, I am pretty sure that his support will be a great help for us.	крепким, как крепость. Как бы то ни было, я почти уверен, что его поддержка очень нам поможет.
+It was a really tiring day today. It was also a very chaotic day.	Сегодня был очень изнурительный день. И очень хаотичный.
+To be honest, I don't know what is going to happen now.	Честно говоря, не знаю, что теперь будет.
+I am scared if I would die helplessly. I am scared and depressed.	Мне страшно, что я погибну беспомощно. Мне страшно и тяжело на душе.
+Why must this happen to us, and what have we done to deserve such a horrible treatment?	Почему это случилось с нами и чем мы заслужили такое ужасное обращение?
+- You started reading the 8th page. -	- Ты начал читать 8-ю страницу. -
+Our leader became desperate, so he sent a request to Schwaltzvalt Republic for ^3131FFa cease-fire agreement^000000.	Наш вожак впал в отчаяние, так что отправил Республике Schwartzvald просьбу о ^3131FFсоглашении о прекращении огня^000000.
+I guess that he was frightened by guardians around the Varmunt mansion.	Наверное, его напугали guardian вокруг поместья Вармунта.
+Sadly, Schwaltzvalt Republic declined our request without hesitation.	К сожалению, Республика Schwartzvald без колебаний отклонила нашу просьбу.
+They stated through their reponse that ^FF0000they would not tolerate this kind of unacceptable rebellion by any means,	В ответе они заявили, что ^FF0000ни за что не потерпят такого недопустимого мятежа,
+and thus, they would take strong action against the rebellion this time.^000000.	а потому в этот раз примут жёсткие меры против восстания.^000000.
+I guess that the government is determined to eliminate us, the mercenary soldiers through this event.	Наверное, правительство решило через это событие избавиться от нас, наёмных солдат.
+People now started showing their resentment toward us, who brought disorder to their country.	Люди теперь начали возмущаться нами, потому что мы внесли беспорядок в их страну.
+This is not right. Something has went wrong. We just wanted the government to secure our lives, that was all.	Это неправильно. Что-то пошло не так. Мы лишь хотели, чтобы правительство обеспечило нам жизнь, вот и всё.
+Since we were declined for a cease-fire agreement, we are planning to hold the last fight tomorrow in this place.	Поскольку нам отказали в соглашении о прекращении огня, мы планируем завтра дать последний бой в этом месте.
+- You started reading the 9th page. -	- Ты начал читать 9-ю страницу. -
+It has been a while since I wrote a journal last time.	Давно я не вёл дневник.
+I am in Hugel, a small town at the border of Schwaltzvalt Republic.	Я в Hugel, маленьком городке на границе Республики Schwartzvald.
+Because of the locational penalty, people of this town seldom see outsiders, and if they see one, they treate them warmheartedly.	Из-за отдалённости люди этого городка редко видят чужаков, а если и видят, то принимают их тепло.
+Although I didn't have a time to write a journal that time, the last fight in the Varmunt mansion turned out to be our miserable defeat...as I was worried.	Хотя тогда у меня не было времени вести дневник, последний бой в поместье Вармунта закончился нашим жалким поражением...как я и боялся.
+I was told that Sage Varmunt disappeared after the fight, and all of his documents were taken by Rekenber.	Мне сказали, что Мудрец Вармунт после боя исчез, а все его документы забрала Rekenber.
+I am afraid that they might create a more powerful version of the existing guardian by using his documents.	Боюсь, они могут создать по его документам более мощную версию нынешнего guardian.
+I lost one arm during the last fight, and I barely escaped to Hugel.	В последнем бою я потерял руку и еле сбежал в Hugel.
+I feel so lucky to be in Hugel, because when I arrived, I was a total mess with only one arm,	Мне так повезло оказаться в Hugel, потому что когда я прибыл, то был в ужасном состоянии с одной рукой,
+but the people in this town did not ask me anything but welcomed me.	но люди этого городка ничего у меня не спрашивали, а просто приняли.
+I have nowhere to go any longer. I am planning to live my life here as long as nothing happens soon.	Мне больше некуда идти. Я планирую прожить здесь жизнь, если в ближайшее время ничего не случится.
+My arm is throbbing with pain again. The history of mercenary soldiers ended, and I need to rest.	Рука снова пульсирует болью. История наёмных солдат закончилась, и мне нужно отдохнуть.
+I hope that this will be the last page of my journal.	Надеюсь, это будет последняя страница моего дневника.
+- The journal was ended at the page. -	- На этой странице дневник закончился. -
+- You closed the book. -	- Ты закрыл книгу. -
+[Boomer]	[Бумер]
+Hey, you look pretty heavy, huh?	Эй, ты, похоже, изрядно нагружен, а?
+Hey, what's up?	Эй, как дела?
+I am a professional Marine Sphere Bottle maker.	Я профессиональный изготовитель Marine Sphere Bottle.
+You can call me Boomer.	Можешь звать меня Бумер.
+Buy Marine Sphere Bottle.	Купить Marine Sphere Bottle.
+Heh, you want my Marine Sphere Bottles, huh?	Хе, хочешь мои Marine Sphere Bottle, а?
+You know, my bomb never fail to blow things away.	Знаешь, моя бомба всегда всё разнесёт.
+Do you want to cut a tunnel?	Хочешь прорубить тоннель?
+You've got the right choice for the bomb here!	Ты сделал правильный выбор бомбы!
+One Marine Sphere Bottle is 3,000 zeny.	Одна Marine Sphere Bottle стоит 3,000 zeny.
+You must understand that I am providing the bomb at such a low price	Ты должен понимать, что я продаю бомбу по такой низкой цене
+considering its amazing performance!	с учётом её удивительной эффективности!
+You will regret if you miss this chance. Hahaha!	Пожалеешь, если упустишь этот шанс. Ха-ха-ха!
+Buy.	Купить.
+Errr...You must have been so hurry to carry your wallet with you.	Э-э...Ты, наверное, так спешил, что забыл кошелёк.
+Just make sure that you are not going to	Только смотри не
+blow yourself away with this bomb, hahah!	взорви сам себя этой бомбой, ха-ха!
+I believe that you will end up coming back to me. Heheh.	Верю, что ты всё-таки вернёшься ко мне. Хе-хе.
+Boom! Don't you need a bomb? Boom!	Бум! Тебе не нужна бомба? Бум!
+- You found mushrooms that are as big as your palm. -	- Ты нашёл грибы размером с ладонь. -
+Gather them.	Собрать их.
+Pass.	Пройти мимо.
+- You decided to gather the mushrooms. -	- Ты решил собрать грибы. -
+- *Snip Snip* -	- *Чик Чик* -
+- You were being clumsy and broke the mushrooms. You have failed in gathering the mushrooms. -	- Ты был неуклюж и сломал грибы. Тебе не удалось собрать грибы. -
+- You have successfully gathered mushrooms. -	- Тебе удалось собрать грибы. -
+Collected Moks Mushroom Solution: 1ea 	Собрано Moks Mushroom Solution: 1 шт.
+Collected Moks Mushroom Solution: 2ea 	Собрано Moks Mushroom Solution: 2 шт.
+Collected Moks Mushroom Solution: 3ea 	Собрано Moks Mushroom Solution: 3 шт.
+Collected Moks Mushroom Solution: 4ea 	Собрано Moks Mushroom Solution: 4 шт.
+Collected Moks Mushroom Solution: 5ea 	Собрано Moks Mushroom Solution: 5 шт.
+- You decided to pass by them. -	- Ты решил пройти мимо. -
+I think that this will do.	Думаю, этого хватит.
+- You found very fresh clams whose shells are shining under the sunlight. -	- Ты нашёл очень свежих моллюсков, чьи раковины сияют на солнце. -
+- You started opening clam shells to gather Clam Flesh.-	- Ты начал открывать раковины, чтобы собрать Clam Flesh.-
+- Clams are too strong to open. You have failed in gathering Clam Flesh. -	- Моллюски слишком крепкие, чтобы их открыть. Тебе не удалось собрать Clam Flesh. -
+- You have successfully gathered Clam Flesh. -	- Тебе удалось собрать Clam Flesh. -
+Collected Clam Flesh: 1ea 	Собрано Clam Flesh: 1 шт.
+Collected Clam Flesh: 2ea 	Собрано Clam Flesh: 2 шт.
+Collected Clam Flesh: 3ea 	Собрано Clam Flesh: 3 шт.
+Collected Clam Flesh: 4ea 	Собрано Clam Flesh: 4 шт.
+Collected Clam Flesh: 5ea 	Собрано Clam Flesh: 5 шт.
+- You found big brown Moks Bugs in the bushes. -	- Ты нашёл в кустах больших коричневых Moks Bug. -
+Catch them.	Поймать их.
+- You nervously stretched your hands toward Moks Bugs.-	- Ты нервно протянул руки к Moks Bug.-
+- *Whizz Whizz*-	- *Дзз Дзз*-
+- *Whizz Whizz Bzzzz* -	- *Дзз Дзз Бззззз* -
+- The bugs quickly ran away. You have failed to gather their shells. -	- Жуки быстро убежали. Тебе не удалось собрать их панцири. -
+- You have successfully gathered Moks Bugs Shells. -	- Тебе удалось собрать Moks Bug Shell. -
+Collected Moks Bugs Shells: 1ea 	Собрано Moks Bug Shell: 1 шт.
+Collected Moks Bugs Shells: 2ea 	Собрано Moks Bug Shell: 2 шт.
+Collected Moks Bugs Shells: 3ea 	Собрано Moks Bug Shell: 3 шт.
+Collected Moks Bugs Shells: 4ea 	Собрано Moks Bug Shell: 4 шт.
+Collected Moks Bugs Shells: 5ea 	Собрано Moks Bug Shell: 5 шт.
+Aww...I don't want to touch dirty things like bugs!	Фу...Не хочу трогать такую гадость, как жуки!
+Catch them	Поймать их
+- You found a pile of paper that was tied up with a thick ribbon.	- Ты нашёл стопку бумаг, перевязанную толстой лентой.
+On the very top paper, a period and a title saying 'Report of the **th Research'	На самом верхнем листе период и заголовок «Отчёт о **-м Исследовании»
+were written.	написаны.
+Good, I must take this with me.	Хорошо, должен забрать это с собой.
+This must be it...whoa, it looks very spooky.	Наверное, это оно...ого, выглядит очень жутко.
+Today, I am going to destroy you	Сегодня я уничтожу тебя
+for making innocent people's lives miserable!	за то, что ты разрушила жизнь невинных людей!
+- You threw a Marine Sphere Bottle toward the machine. -	- Ты бросил Marine Sphere Bottle в машину. -
+BOOM!	БУМ!
+- You were staggered for the fact that	- Ты остолбенел, вспомнив,
+you forgot to bring the Marine Sphere Bottle with you. -	что забыл взять с собой Marine Sphere Bottle. -
+I love sitting in front of a stove because it makes me warm~	Люблю сидеть перед печкой, потому что мне тепло~
+Ah...it is so warm and relaxing...and now I feel sleepy...Zzzzz Zzzz...	А...так тепло и уютно...и теперь мне хочется спать...Хррр Хррр...
+[Pub Granny]	[Бабушка из паба]
+Recently we have many tourists visiting our town.	В последнее время в наш городок приезжает много туристов.
+They make me pretty busy, but I am so happy to see them enjoying my food. Hohoho!	Из-за них у меня много работы, но я так рада видеть, как они наслаждаются моей едой. Хо-хо-хо!
+^3355FFFor some reason, you	^3355FFПочему-то ты
+feel very warm, safe,	чувствуешь тепло, безопасность
+and secure near this	и защищённость возле этого
+tree. Just being near	дерева. Одна его близость
+it brings you a sense	дарит тебе
+of overwhelming comfort.^000000	невероятный покой.^000000
+^3355FFWhat's this strange	^3355FFЧто это за странное
+feeling of dread?	чувство ужаса?
+This peculiar chill...	Этот странный холод...
+It's almost as if you	Будто ты
+were in Nifflheim...^000000	оказался в Nifflheim...^000000
+[Manainne]	[Манаинне]
+This tree means so much	Это дерево много значит
+to everyone in this town,	для всех в этом городке,
+and we all have special	и у каждого из нас есть особые
+memories of this place. But	воспоминания об этом месте. Но
+that El Schatt fellow plans to	этот Эль Шатт хочет
+chop it down for his shop...	срубить его ради своей лавки...
+You see him? That's	Видишь его? Это
+El Schatt right there.	Эль Шатт вон там.
+I've never met anyone	Я никогда не встречала
+so cruel and selfish!	такого жестокого и эгоистичного человека!
+Right now he's surveying	Сейчас он осматривает
+the land for construction...	участок под строительство...
+You know, El Schatt and	Знаешь, мы с Эль Шаттом
+I used to get along when	когда-то ладили, когда
+he dated my older sister,	он встречался с моей старшей сестрой,
+Kanainne. In fact, they'd	Канаинне. Собственно, они
+always spend time together^FFFFFF ^000000 right under that tree. Weird, huh?	всегда проводили время вместе^FFFFFF ^000000 именно под тем деревом. Странно, правда?
+Then, well, Kanainne	А потом, ну, Канаинне
+got really sick, and we...	тяжело заболела, и мы...
+We couldn't help her. She	Мы не смогли ей помочь. Она
+passed away, and then El Schatt	умерла, а потом Эль Шатт
+just disappeared. It was only	просто исчез. Он только
+recently that he's come back.	недавно вернулся.
+Now El Schatt is just a	Теперь Эль Шатт — просто
+heartless, money grubbing...!	бессердечный, жадный до денег...!
+He's completely changed.	Он совсем изменился.
+My sister would be rolling	Моя сестра перевернулась бы
+in her grave, seeing him now...	в могиле, увидев его сейчас...
+What? That's...	Что? Это...
+That's an incredible	Это невероятная
+story. You met my dead	история. Ты встретил мою покойную
+sister in Nifflheim?! You	сестру в Nifflheim?! Ты,
+must be lying to me!	наверное, врёшь мне!
+Let's... Let's just	Давай... Давай просто
+stop talking about this,	закончим этот разговор,
+okay? I appreciate that you	ладно? Я ценю, что ты
+want to stop El Schatt from	хочешь помешать Эль Шатту
+cutting down our tree, but	срубить наше дерево, но
+this is almost too much.	это уже слишком.
+Gosh, all that talk	Ох, все эти разговоры
+about Nifflheim is...	о Nifflheim...
+It's giving me the chills!	Аж мороз по коже!
+A-aren't you cold?	Т-тебе не холодно?
+Huh? You're...	А? Ты...
+Still here...?	Всё ещё здесь...?
+Y-you know what's	З-знаешь, что
+weird? The weather's	странно? Погода
+perfectly fine, but I...	отличная, но мне...
+I feel so cold all of a	Мне вдруг так
+sudden. You don't feel	холодно. Ты совсем
+it at all, don't you?	этого не чувствуешь, правда?
+I think I'm coming down	Кажется, я заболеваю.
+with something. My head	Голова какая-то
+feels so numb, and I c-can't	онемевшая, и я н-не могу
+focus any of my thoughts.	сосредоточиться ни на одной мысли.
+This is freakin' me out...	Меня это пугает...
+...I'm here. I'm really	...Я здесь. Я правда
+back! Oh, it's been so	вернулась! О, как
+long! Hello, adventurer,	давно! Привет, искатель приключений,
+remember me? I'm Kanainne,	помнишь меня? Я Канаинне,
+the spirit you saw down in	дух, которого ты видел в
+Nifflheim. Let me explain...	Nifflheim. Позволь объяснить...
+My spirit was able to follow	Мой дух смог последовать за тобой
+you here, and now that I'm	сюда, и теперь, когда я
+here, I only have so much time	здесь, у меня мало времени,
+to possess my sister's body,	чтобы завладеть телом сестры
+and then talk to El Schatt.	и поговорить с Эль Шаттом.
+El Schatt? El Schatt...?	Эль Шатт? Эль Шатт...?
+[El Schatt]	[Эль Шатт]
+Manainne...?	Манаинне...?
+Quit bugging me,	Не приставай ко мне,
+It's... It's me,	Это... Это я,
+El Schatt, it's Kanainne.	Эль Шатт, это Канаинне.
+Of course you remember	Ты ведь, конечно, помнишь
+me, right? Listen, I need to--	меня, да? Слушай, мне нужно--
+Manainne...?!	Манаинне...?!
+I'm shocked...	Я потрясён...
+Don't you respect	Разве ты не уважаешь
+your own sister?!	собственную сестру?!
+I can't believe you'd...	Не могу поверить, что ты...
+Knock it off right now!	Немедленно прекрати!
+Look, out of my respect	Слушай, из уважения
+for you and the relationship	к тебе и отношений,
+that me and your sister had,	которые были у нас с твоей сестрой,
+I'm going to forget you said	я забуду, что ты это
+that. But don't you dare use	сказала. Но не смей больше
+her name that way again!	так использовать её имя!
+Wait, El Schatt!	Погоди, Эль Шатт!
+It's really me, but	Это правда я, но
+I can only speak to you	я могу говорить с тобой
+through my sister for	через сестру лишь
+a short time. L-listen...	недолго. П-послушай...
+Manainne...	Манаинне...
+You don't make jokes	Не шутят
+like that about the departed,	так об умерших,
+especially if it's Kannaine.	особенно если это Канаинне.
+You know better than that!	Ты же это знаешь!
+Where the hell's your respect?!	Где, чёрт возьми, твоё уважение?!
+''If you're the wind,	«Если ты — ветер,
+I'll be the sky, so that you	я буду небом, чтобы ты
+can fly freely in my arms...''	свободно летал в моих объятиях...»
+''My soul is just	«Моя душа только
+for you, the shining	для тебя, сияющего
+sun that brightens	солнца, что озаряет
+up my whole world.''	весь мой мир.»
+How do you...	Откуда ты...
+those words...?	эти слова...?
+''In my dream, your	«В моём сне твои
+eyes held the reflection	глаза отражали
+of the ocean's clear waters...^FFFFFF ^000000 Someday I'll show them to you.''	чистые воды океана...^FFFFFF ^000000 Когда-нибудь я покажу их тебе.»
+''Your lovely face,	«Твоё милое лицо,
+your enticing smile...	твоя чарующая улыбка...
+They're forever be in my	Они навсегда в моём
+heart, so I'll never be lonely.'' ^FFFFFF ^000000	сердце, так что я никогда не буду одинок.» ^FFFFFF ^000000
+know that song?	знаешь эту песню?
+El Schatt...	Эль Шатт...
+It's me, Kanainne.	Это я, Канаинне.
+You wrote this song	Ты написал эту песню
+just for me. But I died	только для меня. Но я умерла,
+before you could finish it.	прежде чем ты успел её закончить.
+That was your dream,	Это ведь была твоя мечта,
+wasn't it? To play your	правда? Играть свою
+beautiful music to make	чудесную музыку, чтобы радовать
+people happy? Did you ever	людей? Ты когда-нибудь
+finish our song for me?	закончил нашу песню для меня?
+Hahahah, Manainne, alright.	Ха-ха-ха, Манаинне, ладно.
+Your sister must have told	Твоя сестра, наверное, рассказала
+you about that song. Ha ha...	тебе о той песне. Ха-ха...
+You're t-taking it too far...	Ты з-заходишь слишком далеко...
+Please, just... Just stop.	Пожалуйста, просто... Просто прекрати.
+Listen to me.	Послушай меня.
+Look at me. It's	Посмотри на меня. Это
+really your Kanainne.	правда твоя Канаинне.
+Kanainne...?	Канаинне...?
+It's too much to	В это слишком трудно
+believe. I want to	поверить. Я так хочу
+believe it so badly...	в это верить...
+Is it really you?	Это правда ты?
+^3355FFManainne is sobbing	^3355FFМанаинне неудержимо
+uncontrollably, and there's	рыдает, и ты ничем не
+nothing you can do to comfort	можешь утешить
