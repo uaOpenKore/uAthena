@@ -99957,3 +99957,303 @@ The crazy villagers over there... they have a banquet every day.	Божевільні селя
 I'm in there every day, every day!!	Я там щодня, щодня!!
 Ha... I know, even if it's every day, there's a set time.	Ха... Знаю, хоч і щодня, але є певний час.
 By the way... If you were a drinker, who would have gone home on time, while you were alive, would you do that even in death?	До речі... Якби ти за життя був любителем випити, що вчасно повертався додому, ти б і після смерті так робив?
+I'm... dead, so I just want to sleep peacefully...	Я... мертва, тож хочу просто спокійно спати...
+I hope they return to their senses after the banquet is over.	Сподіваюся, вони отямляться, коли бенкет скінчиться.
+Banquet is...	Бенкет — це...
+Yeah... you look pretty strong and there's alcohol... they are dead, so it's magic.	Так... ти, схоже, досить сильний, а там випивка... вони мертві, тож це магія.
+If you can silence those who are drunk with magical powers all night long, I will reward you.	Якщо зможеш угамувати тих, хто всю ніч сп'янілий від магічної сили, я тебе винагороджу.
+Yes, of course every day.	Так, звісно, щодня.
+I am Milla. I am now a resident of Niflheim.	Я Milla. Тепер я мешканка Niflheim.
+Please help me sleep, my dear.	Допоможи мені заснути, любий.
+Yes, thank you for coming back.	Так, дякую, що повернувся.
+For me and my neighbors... for a good night's sleep.	Заради мене й моїх сусідів... заради спокійного сну.
+Listen to the request.	Вислухати прохання.
+Reject.	Відмовити.
+Beloved living, thank you for your mercy.	Любий живий, дякую за твоє милосердя.
+It's a luxurious facility with a banquet hall and an Opera House, but each one is a little different.	Це розкішна споруда з бенкетною залою та Оперним театром, але кожне трохи інше.
+I'll ask for that kind of skill based on your kindness...	Я попрошу про таку майстерність, покладаючись на твою доброту...
+He looks cute	Він на вигляд милий
+That's not an instrument	Це не інструмент
+Playing the piano	Гра на фортепіано
+Guys with messy hair	Хлопці з розпатланим волоссям
+The ones with dolls	Ті, що з ляльками
+Wake them up	Розбуди їх
+They look cute... but they're terribly noisy.	На вигляд вони милі... але жахливо галасливі.
+Kya, did you hear them scream all the way here?	Ох, ти чув, як вони верещать аж сюди?
+I have to make it through this commotion again tomorrow.	Завтра мені знову доведеться пережити цей гармидер.
+They have knives in their hands... 	У них у руках ножі... 
+It's too loud to knock anywhere!	Так гучно, що нікуди не достукаєшся!
+I'm already dead.	Я вже мертва.
+Kya, did you hear the sound of their cleavers and their helmets flying all the way up to here?	Ох, ти чув, як аж сюди долітає брязкіт їхніх тесаків і шоломів?
+If you go into the banquet hall of the dead there, there will be a piano.	Якщо зайти он там у бенкетну залу мерців, там буде фортепіано.
+It actually screams when a living person knocks on it.	Воно справді верещить, коли до нього стукає жива людина.
+Would it be fun?	Буде весело?
+Hahaha, did you hear that? It's like alcohol... No, it's like that if you drink magic and act like a hawk.	Ха-ха-ха, чув? Наче від випивки... Ні, наче так буває, якщо напитися магії й поводитися як яструб.
+They've got their hair as if a bomb hit, and they look so excited.	У них волосся, наче бомба влучила, і вони такі збуджені.
+If you look at the collapsed Opera House there,	Якщо поглянути на зруйнований Оперний театр он там,
+All the ones with dolls are so noisy.	усі ті, що з ляльками, такі галасливі.
+The smashed... no, don't say that.	Розбиті... ні, не кажи так.
+If you go to the collapsed Opera House, you will find ghosts in the frames.	Якщо піти до зруйнованого Оперного театру, знайдеш привидів у рамах.
+But they don't even have a body...	Але в них навіть тіла немає...
+Snoring, my dear.	Хропіння, любий.
+...I can't eat any more...	...Я більше не можу їсти...
+...hick.	...ік.
+Oh, have you been there? I fell asleep without realizing it.	О, ти там побував? Я й не помітила, як заснула.
+It's really annoying to hear that snoring all the way...	Справді дратує чути це хропіння аж сюди...
+It seems that the living do not hear well.	Схоже, живі погано чують.
+Anyway, thank you for today.	Хай там як, дякую тобі за сьогодні.
+Sleep is precious...	Сон — це дорогоцінно...
+Sleep enough while you're alive.	Висипайся, поки живий.
+Beyond this it is dangerous, so access is restricted except for adventurers above a certain level.	Далі небезпечно, тож доступ обмежено для всіх, окрім шукачів пригод певного рівня.
+ - This area can be accessed from level 99 (job 70) or higher -	 - Ця зона доступна з рівня 99 (професія 70) або вище -
+Would you like to go to the first floor of the Amicitia General Lab?	Хочеш вирушити на перший поверх Amicitia General Lab?
+Go	Вирушити
+Okay. Have a nice adventure then.	Гаразд. Тоді гарних пригод.
+Okay. I will transfer you to the Amicitia General Lab.	Гаразд. Я перенесу тебе в Amicitia General Lab.
+There is something on the floor. Shall we take a closer look?	На підлозі щось лежить. Придивимося?
+Research memo in neat handwriting. Werner's handwriting is exactly like this.	Дослідницька нотатка охайним почерком. Саме такий почерк у Werner.
+Let's take it and check it out.	Візьмімо й перевірмо.
+Something is off the floor.	Щось відпало від підлоги.
+It looks like it's just garbage.	Схоже, це просто сміття.
+Mm, I have a feeling something suspicious is about to happen.	Мм, у мене таке відчуття, що зараз станеться щось підозріле.
+I wish you were stronger. Then, I would've been able to tell you about it.	Якби ж ти був сильніший. Тоді я міг би тобі про це розповісти.
+^4D4DFFYou must be Level 99 (job 70) or above to perform this quest.^000000	^4D4DFFЩоб виконати це завдання, треба мати рівень 99 (професія 70) або вище.^000000
+This matter is out of our hands now.	Тепер ця справа нам непідвладна.
+We can't let it keep happening like this.	Ми не можемо дозволити, щоб так тривало й далі.
+Let's wait for ^0000FFMuyeon^000000 now.	Тепер почекаймо на ^0000FFMuyeon^000000.
+Her safety is more important than anything else.	Її безпека важливіша за все.
+Hm? You're an adventurer.	Хм? Ти шукач пригод.
+Did you happen to hear our conversation?	Ти, часом, не чув нашої розмови?
+Maybe it's faith that you overheard us.	Може, це доля, що ти нас підслухав.
+There's a cave near the Archer Village in the back of Payon.	За Payon, біля Селища лучників, є печера.
+It's a haunted cave, so we've been preforming rituals and exorcism there regularly.	Це печера з привидами, тож ми регулярно проводимо там обряди й екзорцизм.
+But the Nine-tailed foxes spirits are more enraged than we thought.	Але духи дев'ятихвостих лисів лютіші, ніж ми думали.
+Every time someone tries to preform a ritual to the fox beads, they get nightmares.	Щоразу, коли хтось намагається провести обряд над лисячими перлинами, йому сняться жахіття.
+And this time, she's completely lost her mind and entered the cave.	А цього разу вона зовсім утратила глузд і зайшла в печеру.
+That's why we're worried about her.	Тому ми за неї хвилюємося.
+Is it about Muyeon?	Це про Muyeon?
+Yes. She's the Soul Linker who performs the ritual regularly.	Так. Вона Soul Linker, що регулярно проводить обряд.
+We've asked a soldier to find her.	Ми попросили солдата знайти її.
+They must be near the cave by now.	Вони вже, мабуть, біля печери.
+Could you go check up ^0000FFMuyeon^000000 for us?	Можеш піти перевірити, як там ^0000FFMuyeon^000000?
+Sure, I will	Звісно, піду
+Sorry, I'm afraid of ghost.	Вибачте, я боюся привидів.
+Huh? We didn't say anything about ghost. Or did we?	Га? Ми нічого не казали про привидів. Чи казали?
+Huh? I was talking about the cave in the back.	Га? Я говорив про печеру позаду.
+I'm worried about what's happening there.	Я хвилююся, що там відбувається.
+Seeing that you're an adventurer, I assume you're familiar with the ^0000FFPayon Cave^000000.	Ти ж шукач пригод, тож, гадаю, знаєш ^0000FFпечеру Payon^000000.
+Be careful, something bad is happening inside.	Будь обережний, усередині відбувається щось погане.
+^0000FFYou must be Level 99 (job 70) or above to perform this quest.	^0000FFЩоб виконати це завдання, треба мати рівень 99 (професія 70) або вище.
+Please go to the cave's entrance in the Archer Village.	Будь ласка, йди до входу в печеру в Селищі лучників.
+Ask the young scholar there about Muyeon's whereabouts.	Спитай там молодого вченого, де Muyeon.
+Maybe it's time we leave things to the younger generations.	Може, час залишити справи молодшому поколінню.
+There is nothing we old folk could do.	Ми, старі, нічого не можемо вдіяти.
+Ah, today must be my lucky day!	О, сьогодні, мабуть, мій щасливий день!
+An adventurer showed up, just when I needed one!	Шукач пригод з'явився саме тоді, коли він мені потрібен!
+I've heard adventurers do many things for others. Is that true?	Я чув, шукачі пригод багато чого роблять для інших. Це правда?
+It is, but I'm pretty busy for now.	Правда, але я поки що зайнятий.
+...Oh, I see.	...О, зрозуміло.
+I'm sorry I bothered you.	Вибач, що потурбував.
+By the way, what brings you here?	До речі, що тебе сюди привело?
+Have you seen someone named Muyeon?	Ти бачив когось на ім'я Muyeon?
+Muyeon? Do you mean Muyeon the Soul Linker?	Muyeon? Ти про Muyeon, Soul Linker?
+Well, technically, she's still an apprentice, but that's not important.	Ну, формально вона ще учениця, але це не важливо.
+I'm waiting for her right now.	Я якраз на неї чекаю.
+She ran into the cave, as if she was possessed by something.	Вона вбігла в печеру, ніби щось нею заволоділо.
+Junghee? I mean, a soldier followed her in, but neither of them came out yet.	Junghee? Тобто за нею пішов солдат, але жоден із них ще не вийшов.
+I was debating if I should go after them.	Я вагався, чи йти за ними.
+I hope nothing bad happens to those two.	Сподіваюся, з ними нічого поганого не станеться.
+Chunghae, what are you doing out here?	Chunghae, що ти тут робиш?
+You were worried about me, but this is as far you were willing to follow me?	Ти хвилювався за мене, але йти за мною зважився лише досі?
+Forget it. No matter how miserable I am, I don't need your help!	Годі. Хоч як мені погано, твоя допомога мені не потрібна!
+Ah, I'm not going to do this anymore. Tell that to the old geezers!	А, я більше цим не займатимусь. Так і передай старим пердунам!
+That's....!	Це....!
+She left without telling us what happened.	Вона пішла, не сказавши, що сталося.
+Ah, Junghee!	А, Junghee!
+By the way adventurer, weren't you looking for Muyeon?	До речі, шукачу пригод, ти ж шукав Muyeon?
+I guess I have to leave now.	Мабуть, мені час іти.
+I'm going there do you want to come with me?	Я йду туди, хочеш зі мною?
+Then let's go to the ^0000CDDetached Payon Palace.^000000	Тоді ходімо до ^0000CDВідокремленого палацу Payon.^000000
+Legend says a nine-tailed fox gained enlightment and became a sacred creature, and that Moonlight Flowers have descended from her.  I think it's a story worth looking into.	Легенда каже, що дев'ятихвоста лисиця досягла просвітлення й стала священною істотою, і від неї походять Moonlight Flower.  Гадаю, цю історію варто дослідити.
+Let's go investigate the ruined village!	Ходімо дослідимо зруйноване селище!
+Would you like to come with me?	Хочеш піти зі мною?
+I'll call Junghee, and we'll follow you soon.	Я покличу Junghee, і ми скоро підемо за тобою.
+Okay, I'll tell you the story.	Гаразд, я розповім.
+The Payon Cave is used to be a part of a village that was buried under a landslide.	Печера Payon колись була частиною селища, яке поховав зсув.
+As you can guess many people were buried with it, and their spirits are hunting the cave.	Як можна здогадатися, разом із ним поховано багато людей, і їхні духи переслідують печеру.
+Some of them were the nine-tailed foxes. The foxes anger is beyond normal.	Серед них були й дев'ятихвості лиси. Лють лисів неймовірна.
+That's the reason we have been performing a ritual in regular basis.	Тому ми регулярно проводимо обряд.
+But now the problem is,	Але тепер проблема в тому,
+The foxes spirits are getting more resentful by time, and no one knows the reason why.	що духи лисів дедалі злостивіші, і ніхто не знає чому.
+Maybe the ritual is the reason they are angry, it's not working as we hoped it would.	Може, саме обряд їх і злить, він діє не так, як ми сподівалися.
+And, every time I performed the ritual, I had nightmares about the resentful spirits and wailing nine-tailed foxes.	І щоразу, коли я проводила обряд, мені снилися жахіття про злостивих духів і завиваючих дев'ятихвостих лисів.
+Soul Linkers communicates with the spirits for a living, Having nightmares is just occurs normally.	Soul Linker спілкуються з духами за фахом, тож жахіття для них — звичайна річ.
+So when my first nightmare occurred, I thought it was under the same boat as the others.	Тож коли мені вперше наснилося жахіття, я думала, що це те саме, що й в інших.
+But now I know the difference, It also has nothing to do with my health.	Але тепер я знаю різницю. І річ не в моєму здоров'ї.
+Whatever it is the reason that agitates the spirits of the nine-tailed foxes.	Хай би що там бентежило духів дев'ятихвостих лисів,
+It drove me from sanity and sent me going to the ruined village.	воно позбавило мене глузду й погнало до зруйнованого селища.
+And, I saw something.	І я дещо побачила.
+It's an image of another world, different from ours.	Образ іншого світу, не такого, як наш.
+We must shut that place down, so no one will be able to access it.	Треба закрити те місце, щоб ніхто не міг туди потрапити.
+I have an uneasy feeling that a dreadful is going to take place.	У мене тривожне передчуття, що станеться щось жахливе.
+Or maybe it's already taking place..	А може, вже стається..
+The vague image I saw is indistinguishable from hell.	Невиразний образ, що я бачила, не відрізнити від пекла.
+I saw it after the last ritual that I did.	Я побачила його після останнього обряду.
+I beg of you, don't ask me to return doing that again.	Благаю, не проси мене знову цим займатися.
+I'm not mentally strong enough to handle such nightmares.	Я недостатньо сильна духом, щоб витримати такі жахіття.
+Much less on what's taking place inside the cave.	Не кажучи вже про те, що відбувається в печері.
+If you want to go, you'll have to go alone and see it for yourself.	Якщо хочеш піти, доведеться йти самому й побачити все на власні очі.
+I still carry the fox bead that I tried to purify. Let me know when you are ready.	У мене досі лисяча перлина, яку я намагалася очистити. Скажи, коли будеш готовий.
+Okay, this fox bead is not completely purged yet.	Гаразд, ця лисяча перлина ще не до кінця очищена.
+Place it in your hand.	Візьми її в руку.
+Relax... and focus your mind on it ... open your mind to its energy.	Розслабся... зосередь на ній розум... відкрий розум її енергії.
+Now you know what I've been through.	Тепер ти знаєш, що я пережила.
+If you want to look further into this, you'll have to visit the ruined village.	Якщо хочеш розібратися в цьому глибше, доведеться відвідати зруйноване селище.
+If you decide to do it, it'll make you one of us, very ecstatic. Probably because he is a fool.	Якщо наважишся, станеш одним із нас, дуже захопленим. Мабуть, бо він дурень.
+So They've come true.	Тож вони здійснилися.
+You don't know why, do you?	Ти не знаєш чому, так?
+Maybe it's because the walls between reality and dreams have collapsed.	Може, тому, що стіни між реальністю й снами впали.
+Otherwise, how could you go in and out of someone else's dream?	Інакше як можна входити в чужий сон і виходити з нього?
+I know they're ^0000FFdreamt by the Moonlight Flowers.^000000	Я знаю, що їх ^0000FFбачать уві сні Moonlight Flower.^000000
+I don't know how they've become reality. I doubt anyone knows, really.	Не знаю, як вони стали реальністю. Сумніваюся, що хтось справді знає.
+As far as I remember, nothing like this has ever happened before. If we want to figure this out, we're on our own.	Наскільки пам'ятаю, нічого подібного ще не траплялося. Якщо хочемо в цьому розібратися, доведеться самим.
+Well, I'll let Chunghae figure it out.	Що ж, нехай Chunghae розбирається.
+Alright, then I'd better go get some rest.	Гаразд, тоді мені краще піти відпочити.
+Now that I know that those nightmares really originated from Moonlight Flowers, I feel better.	Тепер, коли я знаю, що ці жахіття справді походять від Moonlight Flower, мені легше.
+I can sleep at last.	Нарешті я зможу спати.
+We won't need more rituals once we deal with the nightmares.	Коли ми впораємося з жахіттями, обряди більше не знадобляться.
+Does this mean I'm free? Free at last!	Це означає, що я вільна? Нарешті вільна!
+I don't even know how to thank you.	Навіть не знаю, як тобі дякувати.
+I've found this strange stones while I was there. It's not much,	Я знайшла там ці дивні камені. Це небагато,
+but maybe you can find an use for those?	але, може, тобі вони знадобляться?
+Thank you so much adventurer.	Щиро дякую, шукачу пригод.
+Good luck investigating the phenomenon with Chunghae!	Удачі в дослідженні цього явища з Chunghae!
+Once the nightmares are gone, we won't need to perform the ritual anymore!	Коли жахіття зникнуть, обряд більше не доведеться проводити!
+How can I be sure, you ask?	Питаєш, звідки я знаю?
+I'm not sure. Heh heh.	Я не певна. Хе-хе.
+They might not go away completely.	Можливо, вони не зникнуть зовсім.
+Who knows?	Хто знає?
+We should grasp the situation first.	Спершу треба розібратися в ситуації.
+It'll be great if you can help us, Adventurer.	Буде чудово, якщо ти нам допоможеш, шукачу пригод.
+The Moonlight Flower are recreating the past in their nightmares.	Moonlight Flower відтворюють минуле у своїх жахіттях.
+In a way, they're also victims.	У певному сенсі вони теж жертви.
+I'll make sure no villagers gets close to the collapsed walls of reality and dreams.	Я подбаю, щоб жоден селянин не наближався до впалих стін між реальністю й снами.
+Please observe proper manners inside the palace.	Будь ласка, дотримуйся належних манер у палаці.
+Payon is home for sacred creatures since ancient times.	Payon з давніх-давен — дім священних істот.
+A town isolated from the world by the mountains, the people of Payon way of thinking is different from the outside.	Це місто, відрізане горами від світу, і жителі Payon мислять інакше, ніж люди ззовні.
+This is terrible.	Це жахливо.
+I can't belive Muyeon had to deal with it on her own.	Не можу повірити, що Muyeon довелося впоратися з цим самотужки.
+Those foxes must be angrier than I thought.	Ці лиси, мабуть, лютіші, ніж я думав.
+We need to look into this further. I'd better go to the ruined village.	Треба розібратися в цьому глибше. Піду-но я до зруйнованого селища.
+I'm going to stay in the ruined village and investigate this phenomenon.	Я залишуся в зруйнованому селищі й досліджуватиму це явище.
+But I'll need some form of protection. I'm going to take Junghee with me.	Але мені знадобиться якийсь захист. Візьму з собою Junghee.
+It'd be great if you join us again. See you at the ruined village.	Буде чудово, якщо ти знову до нас приєднаєшся. Побачимося в зруйнованому селищі.
+- The air is brimming with strange energy. -	- Повітря сповнене дивної енергії. -
+It's giving me an anxiety feeling.	Мені від цього тривожно.
+There's a shimmering portal in the air.	У повітрі мерехтить портал.
+I was alarmed when you suddenly disappeared.	Я злякався, коли ти раптом зник.
+Do you think this is one of the nightmares that Muyeon...	Думаєш, це одне з тих жахіть, що Muyeon...
+I'll have to figure that out.	Мені доведеться це з'ясувати.
+Then, do you mind if I tag along?	Тоді не заперечуєш, якщо я піду з тобою?
+You don't have to worry about me. Junghee can keep me safe.	За мене не хвилюйся. Junghee мене вбереже.
+Then... should I touch this?	Тоді... мені торкнутися цього?
+There is something on the other side of the shimmering portal.	По той бік мерехтливого порталу щось є.
+Enter the portal.	Увійти в портал.
+Quit investigating.	Припинити дослідження.
+I can go back to the ruined village.	Я можу повернутися до зруйнованого селища.
+Exit.	Вийти.
+Do not exit.	Не виходити.
+Look at this place!	Поглянь на це місце!
+It looks exactly like the ruined village we were in a moments ago, and yet... it's different!	Воно точнісінько як зруйноване селище, де ми щойно були, і все ж... воно інше!
+Also, there's something off about people and foxes here, and I saw a strange-looking mage among them.	А ще з людьми й лисами тут щось не так, і я бачив серед них дивного на вигляд мага.
+What if he's responsible for this incident.	А що, як це він винен у цьому інциденті.
+These foxes, villagers, and angry spirits...	Ці лиси, селяни й розлючені духи...
+They reminded me of the time when the village was buried under landslide.	Вони нагадали мені той час, коли селище поховав зсув.
+We need to look around for more clues.	Треба пошукати навколо більше підказок.
+You'll help, won't you?	Ти ж допоможеш, правда?
+Now I know this is not the ruined village.	Тепер я знаю, що це не зруйноване селище.
+Are we really inside a Moonlight Flower's nightmare?	Невже ми справді всередині жахіття Moonlight Flower?
+That's what Muyeon said.	Так казала Muyeon.
+Their nightmares are coming true.	Їхні жахіття здійснюються.
+This place is a worth of a serious study.	Це місце варте серйозного вивчення.
+Let's begin our investigation for the day, shall we?	Почнімо сьогоднішнє дослідження, гаразд?
+Maybe it's because this is a dream, but nothing about it has changed.	Може, це тому, що це сон, але тут нічого не змінилося.
+I've talked to the villagers,	Я поговорив із селянами,
+and many of them told me about some strange mage.	і багато хто з них розповів мені про якогось дивного мага.
+They said he casts powerful spells wherever he goes, and it was one of his spells that shook the ground and caused the fatal landslide. As a result, a lot of the villagers and foxes died.	Кажуть, він кидає потужні закляття, де б не з'явився, і саме одне з його заклять струсонуло землю й спричинило фатальний зсув. Через це загинуло багато селян і лисів.
+I'm convinced that the mage is responsible for these rampant nightmares.	Я переконаний, що саме цей маг винен у цих нестримних жахіттях.
+Maybe the nightmares would stop materializing if we get rid of their cause.	Може, жахіття перестануть утілюватися, якщо ми позбудемося їхньої причини.
+Of course, I could be wrong.	Звісно, я можу помилятися.
+He could just be another character in the nightmares.	Він може бути просто ще одним персонажем жахіть.
+I want to know more than anything what tore the walls between reality and dreams.	Найбільше я хочу знати, що зруйнувало стіни між реальністю й снами.
+Maybe this is even happening in other places too?	Може, таке відбувається й в інших місцях?
+Anyway, please take care of the ^0000FFWizard of the Truth^000000 in this place.	Хай там як, будь ласка, розберися з ^0000FFWizard of the Truth^000000 у цьому місці.
+It's time we deal with this quasi-reality.	Час розібратися з цією квазіреальністю.
+He is pretty formidable. I wouldn't recommend ^0000FFfight him alone.^000000	Він досить грізний. Я б не радив ^0000FFбитися з ним наодинці.^000000
+Err, then I'll have to investigate something else.	Е-е, тоді мені доведеться дослідити щось інше.
+But I won't resent you for this. I promise.	Але я не ображатимусь на тебе за це. Обіцяю.
+That wizard looks pretty strong.	Цей чарівник на вигляд досить сильний.
+That ^0000CDenlightened mage^000000 looks dangerous.	Цей ^0000CDпросвітлений маг^000000 на вигляд небезпечний.
+Please stop him.	Будь ласка, зупини його.
+You're as experienced as I've heard.	Ти такий досвідчений, як мені й казали.
+Now, let's see how this affects the situation.	А тепер подивімося, як це вплине на ситуацію.
+Remember what Muyeon said?	Пам'ятаєш, що казала Muyeon?
+About the foxes' nightmares coming true, I mean.	Про те, що жахіття лисів здійснюються.
+I was thinking while looking around.	Я думав про це, оглядаючись навколо.
+I think it's possible we're inside a Moonlight Flower's dream.	Гадаю, цілком можливо, що ми всередині сну Moonlight Flower.
+I don't know how it has been connected to reality,	Не знаю, як він поєднався з реальністю,
+but I'm certain of one thing:	але в одному я певен:
+The spirits of the Moonlight Flowers are still living in the past.	духи Moonlight Flower досі живуть у минулому.
+Back when their village was buried..	У тому часі, коли їхнє селище поховало..
+They died such a horrible death that they're unable to move on to the Netherworld.	Вони загинули такою жахливою смертю, що не можуть піти в Потойбіччя.
+And something has ignited their pent-up anger.	І щось розпалило їхню затаєну лють.
+Here, there are truths that we cannot find anywhere else.	Тут є істини, яких більше ніде не знайти.
+I guess I'll be staying here until I find them all.	Мабуть, я залишуся тут, доки не знайду їх усі.
+Please deliver the news to Muyeon in the Detached Payon Palace.	Будь ласка, передай новини Muyeon у Відокремлений палац Payon.
+Junghee and I will explore this place further.	Ми з Junghee дослідимо це місце далі.
+I hope we can find an answer to this phenomenon.	Сподіваюся, ми знайдемо відповідь на це явище.
+I knew coming in that I'd better stay close to Chunghae.	Заходячи, я знав, що мені краще триматися ближче до Chunghae.
+I'm sensing really bad vibes from these foxes and ghosts.	Від цих лисів і привидів у мене дуже погане передчуття.
+This is not good.	Це недобре.
+It doesn't matter if they're real or not. They're just as threatening.	Неважливо, справжні вони чи ні. Вони так само загрозливі.
+Good Job.	Молодець.
+Chunghae's almost done investigating this place. I'd better get ready to leave.	Chunghae майже закінчив досліджувати це місце. Піду-но я готуватися до виходу.
+It doesn't matter if they're real or not.	Неважливо, справжні вони чи ні.
+I can symphatize with the soldier.	Я співчуваю цьому солдатові.
+All he wanted to do was protect others, and he died without fulfilling that wish.	Він лише хотів захищати інших і загинув, так і не здійснивши цього бажання.
+Thank you for helping them rest.	Дякую, що допоміг їм упокоїтися.
+There's another portal that looks just like the one we came through.	Тут є ще один портал, точнісінько як той, через який ми прийшли.
+I touched it, and it sent me back to the original ruined village.	Я торкнувся його, і він повернув мене до справжнього зруйнованого селища.
+About the angry Nine Tails.	Про розлючених Nine Tail.
+About the angry Soldiers.	Про розлючених солдатів.
+Chunghae is having a problem investigating this place because of the angry foxes.	Chunghae важко досліджувати це місце через розлючених лисів.
+I'll appreciate if you can take care of them.	Буду вдячний, якщо ти з ними розберешся.
+Please hunt the ^0000FFAngry Nine Tails^000000 around this place.	Будь ласка, вполюй ^0000FFAngry Nine Tail^000000 навколо цього місця.
+That'll ensure Chunghae's safety during his investigation.	Так Chunghae буде в безпеці під час дослідження.
+Chunghae said we're inside a Moonlight Flower's nightmare.	Chunghae сказав, що ми всередині жахіття Moonlight Flower.
+They may not be real, but if they pose any threat to the living, then they must be taken care of.	Вони, можливо, несправжні, але якщо загрожують живим, з ними треба розібратися.
+And that has nothing to do with the symphathy I feel for them.	І це не має нічого спільного зі співчуттям, яке я до них відчуваю.
+Now if you'll excuse me, Chunghae and I'll go investigate other places.	А тепер, вибач, ми з Chunghae підемо досліджувати інші місця.
+Did you get some rest?	Ти відпочив?
+Everything's just the same as when you left it, but I want to clear this place,	Усе так само, як було, коли ти пішов, але я хочу очистити це місце,
+so Chunghae can investigate it.	щоб Chunghae міг його дослідити.
+Could you hunt some ^4d4dffAngry Nine Tails^000000?	Можеш вполювати кількох ^4d4dffAngry Nine Tail^000000?
+Then Chunghae won't be able to fully investigate this place.	Тоді Chunghae не зможе повністю дослідити це місце.
+I understand why those ^0000FFfoxes are angry^000000, but this has to be done.	Я розумію, чому ці ^0000FFлиси розлючені^000000, але це треба зробити.
+These soldiers tried to protect their villagers until the last moment,	Ці солдати до останнього намагалися захистити своїх селян
+and got buried with them. No wonder they're so angry.	і були поховані разом із ними. Не дивно, що вони такі розлючені.
+Please take care of the ^0000FFAngry Soldiers^000000 in this place.	Будь ласка, розберися з ^0000FFAngry Soldier^000000 у цьому місці.
+I mean... send them to Heaven.	Тобто... відправ їх на Небеса.
+If we're really inside Moonlight Flower's nightmare, like Chunghae thinks,	Якщо ми справді всередині жахіття Moonlight Flower, як думає Chunghae,
+then the angry soldier over there must have been the guard of this village.	то розлючений солдат он там, мабуть, був вартовим цього селища.
+It doesn't matter if this is real or not. Watching my ancestors suffer is difficult.	Неважливо, реальне це чи ні. Важко дивитися, як страждають мої предки.
+I may end up wasting our time, but I want to try to help them rest.	Можливо, я змарную наш час, але хочу спробувати допомогти їм упокоїтися.
+What can we do to get rid of these nightmares?	Що нам зробити, щоб позбутися цих жахіть?
+I told you it's difficult for me to look at those soldiers without feeling pain.	Я ж казав, мені боляче дивитися на цих солдатів.
+Would you be so kind as to put them to rest for me?	Будь ласкавий, упокой їх замість мене.
+I really don't want to deal with them myself,	Я справді не хочу сам із ними розбиратися,
+but I guess I'll have to.	але, мабуть, доведеться.
+I'll leave the ^0000FFAngry Soldiers^000000 to you.	Залишаю ^0000FFAngry Soldier^000000 тобі.
+Please send them to heaven.	Будь ласка, відправ їх на небеса.
+Adventurer?	Шукачу пригод?
+Are you with the subjugation party?	Ти із загону приборкання?

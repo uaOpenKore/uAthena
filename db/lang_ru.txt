@@ -99957,3 +99957,303 @@ The crazy villagers over there... they have a banquet every day.	Безумные селяне
 I'm in there every day, every day!!	Я там каждый день, каждый день!!
 Ha... I know, even if it's every day, there's a set time.	Ха... Знаю, хоть и каждый день, но есть определённое время.
 By the way... If you were a drinker, who would have gone home on time, while you were alive, would you do that even in death?	Кстати... Если бы ты при жизни был любителем выпить, который вовремя возвращался домой, ты бы и после смерти так делал?
+I'm... dead, so I just want to sleep peacefully...	Я... мертва, так что хочу просто спокойно спать...
+I hope they return to their senses after the banquet is over.	Надеюсь, они придут в себя, когда пир закончится.
+Banquet is...	Пир — это...
+Yeah... you look pretty strong and there's alcohol... they are dead, so it's magic.	Да... ты, похоже, довольно сильный, а там выпивка... они мертвы, так что это магия.
+If you can silence those who are drunk with magical powers all night long, I will reward you.	Если сможешь утихомирить тех, кто всю ночь пьян от магической силы, я тебя награжу.
+Yes, of course every day.	Да, конечно, каждый день.
+I am Milla. I am now a resident of Niflheim.	Я Milla. Теперь я жительница Niflheim.
+Please help me sleep, my dear.	Помоги мне уснуть, дорогой.
+Yes, thank you for coming back.	Да, спасибо, что вернулся.
+For me and my neighbors... for a good night's sleep.	Ради меня и моих соседей... ради спокойного сна.
+Listen to the request.	Выслушать просьбу.
+Reject.	Отказать.
+Beloved living, thank you for your mercy.	Дорогой живой, спасибо за твоё милосердие.
+It's a luxurious facility with a banquet hall and an Opera House, but each one is a little different.	Это роскошное сооружение с пиршественным залом и Оперным театром, но каждое немного другое.
+I'll ask for that kind of skill based on your kindness...	Я попрошу о таком мастерстве, полагаясь на твою доброту...
+He looks cute	Он с виду милый
+That's not an instrument	Это не инструмент
+Playing the piano	Игра на фортепиано
+Guys with messy hair	Парни с растрёпанными волосами
+The ones with dolls	Те, что с куклами
+Wake them up	Разбуди их
+They look cute... but they're terribly noisy.	С виду они милые... но ужасно шумные.
+Kya, did you hear them scream all the way here?	Ох, ты слышал, как они визжат аж сюда?
+I have to make it through this commotion again tomorrow.	Завтра мне снова придётся пережить этот кавардак.
+They have knives in their hands... 	У них в руках ножи...
+It's too loud to knock anywhere!	Так громко, что никуда не достучишься!
+I'm already dead.	Я уже мертва.
+Kya, did you hear the sound of their cleavers and their helmets flying all the way up to here?	Ох, ты слышал, как аж сюда долетает лязг их тесаков и шлемов?
+If you go into the banquet hall of the dead there, there will be a piano.	Если зайти вон там в пиршественный зал мертвецов, там будет фортепиано.
+It actually screams when a living person knocks on it.	Оно правда визжит, когда по нему стучит живой человек.
+Would it be fun?	Будет весело?
+Hahaha, did you hear that? It's like alcohol... No, it's like that if you drink magic and act like a hawk.	Ха-ха-ха, слышал? Как от выпивки... Нет, будто так бывает, если напиться магии и вести себя как ястреб.
+They've got their hair as if a bomb hit, and they look so excited.	У них волосы, будто бомба попала, и они такие возбуждённые.
+If you look at the collapsed Opera House there,	Если взглянуть на разрушенный Оперный театр вон там,
+All the ones with dolls are so noisy.	все те, что с куклами, такие шумные.
+The smashed... no, don't say that.	Разбитые... нет, не говори так.
+If you go to the collapsed Opera House, you will find ghosts in the frames.	Если пойти к разрушенному Оперному театру, найдёшь привидений в рамах.
+But they don't even have a body...	Но у них даже тела нет...
+Snoring, my dear.	Храп, дорогой.
+...I can't eat any more...	...Я больше не могу есть...
+...hick.	...ик.
+Oh, have you been there? I fell asleep without realizing it.	О, ты там побывал? Я и не заметила, как уснула.
+It's really annoying to hear that snoring all the way...	Правда раздражает слышать этот храп аж сюда...
+It seems that the living do not hear well.	Похоже, живые плохо слышат.
+Anyway, thank you for today.	Как бы там ни было, спасибо тебе за сегодня.
+Sleep is precious...	Сон — это драгоценно...
+Sleep enough while you're alive.	Высыпайся, пока жив.
+Beyond this it is dangerous, so access is restricted except for adventurers above a certain level.	Дальше опасно, так что доступ ограничен для всех, кроме искателей приключений определённого уровня.
+ - This area can be accessed from level 99 (job 70) or higher -	 - Эта зона доступна с уровня 99 (профессия 70) или выше -
+Would you like to go to the first floor of the Amicitia General Lab?	Хочешь отправиться на первый этаж Amicitia General Lab?
+Go	Отправиться
+Okay. Have a nice adventure then.	Хорошо. Тогда хороших приключений.
+Okay. I will transfer you to the Amicitia General Lab.	Хорошо. Я перенесу тебя в Amicitia General Lab.
+There is something on the floor. Shall we take a closer look?	На полу что-то лежит. Присмотримся?
+Research memo in neat handwriting. Werner's handwriting is exactly like this.	Исследовательская заметка аккуратным почерком. Именно такой почерк у Werner.
+Let's take it and check it out.	Возьмём и проверим.
+Something is off the floor.	Что-то отпало от пола.
+It looks like it's just garbage.	Похоже, это просто мусор.
+Mm, I have a feeling something suspicious is about to happen.	Мм, у меня такое чувство, что сейчас случится что-то подозрительное.
+I wish you were stronger. Then, I would've been able to tell you about it.	Если бы ты был сильнее. Тогда я мог бы тебе об этом рассказать.
+^4D4DFFYou must be Level 99 (job 70) or above to perform this quest.^000000	^4D4DFFЧтобы выполнить это задание, нужен уровень 99 (профессия 70) или выше.^000000
+This matter is out of our hands now.	Теперь это дело нам неподвластно.
+We can't let it keep happening like this.	Мы не можем позволить, чтобы так продолжалось и дальше.
+Let's wait for ^0000FFMuyeon^000000 now.	Теперь подождём ^0000FFMuyeon^000000.
+Her safety is more important than anything else.	Её безопасность важнее всего.
+Hm? You're an adventurer.	Хм? Ты искатель приключений.
+Did you happen to hear our conversation?	Ты, случайно, не слышал наш разговор?
+Maybe it's faith that you overheard us.	Может, это судьба, что ты нас подслушал.
+There's a cave near the Archer Village in the back of Payon.	За Payon, у Деревни лучников, есть пещера.
+It's a haunted cave, so we've been preforming rituals and exorcism there regularly.	Это пещера с привидениями, так что мы регулярно проводим там обряды и экзорцизм.
+But the Nine-tailed foxes spirits are more enraged than we thought.	Но духи девятихвостых лис злее, чем мы думали.
+Every time someone tries to preform a ritual to the fox beads, they get nightmares.	Каждый раз, когда кто-то пытается провести обряд над лисьими жемчужинами, ему снятся кошмары.
+And this time, she's completely lost her mind and entered the cave.	А в этот раз она совсем потеряла рассудок и вошла в пещеру.
+That's why we're worried about her.	Поэтому мы за неё волнуемся.
+Is it about Muyeon?	Это про Muyeon?
+Yes. She's the Soul Linker who performs the ritual regularly.	Да. Она Soul Linker, которая регулярно проводит обряд.
+We've asked a soldier to find her.	Мы попросили солдата найти её.
+They must be near the cave by now.	Они уже, наверное, у пещеры.
+Could you go check up ^0000FFMuyeon^000000 for us?	Можешь пойти проверить, как там ^0000FFMuyeon^000000?
+Sure, I will	Конечно, пойду
+Sorry, I'm afraid of ghost.	Простите, я боюсь привидений.
+Huh? We didn't say anything about ghost. Or did we?	А? Мы ничего не говорили о привидениях. Или говорили?
+Huh? I was talking about the cave in the back.	А? Я говорил о пещере позади.
+I'm worried about what's happening there.	Я волнуюсь, что там происходит.
+Seeing that you're an adventurer, I assume you're familiar with the ^0000FFPayon Cave^000000.	Ты же искатель приключений, так что, думаю, знаешь ^0000FFпещеру Payon^000000.
+Be careful, something bad is happening inside.	Будь осторожен, внутри происходит что-то плохое.
+^0000FFYou must be Level 99 (job 70) or above to perform this quest.	^0000FFЧтобы выполнить это задание, нужен уровень 99 (профессия 70) или выше.
+Please go to the cave's entrance in the Archer Village.	Пожалуйста, иди ко входу в пещеру в Деревне лучников.
+Ask the young scholar there about Muyeon's whereabouts.	Спроси там молодого учёного, где Muyeon.
+Maybe it's time we leave things to the younger generations.	Может, пора оставить дела младшему поколению.
+There is nothing we old folk could do.	Мы, старики, ничего не можем поделать.
+Ah, today must be my lucky day!	О, сегодня, наверное, мой счастливый день!
+An adventurer showed up, just when I needed one!	Искатель приключений появился именно тогда, когда он мне нужен!
+I've heard adventurers do many things for others. Is that true?	Я слышал, искатели приключений многое делают для других. Это правда?
+It is, but I'm pretty busy for now.	Правда, но я пока занят.
+...Oh, I see.	...О, понятно.
+I'm sorry I bothered you.	Извини, что побеспокоил.
+By the way, what brings you here?	Кстати, что тебя сюда привело?
+Have you seen someone named Muyeon?	Ты видел кого-то по имени Muyeon?
+Muyeon? Do you mean Muyeon the Soul Linker?	Muyeon? Ты о Muyeon, Soul Linker?
+Well, technically, she's still an apprentice, but that's not important.	Ну, формально она ещё ученица, но это не важно.
+I'm waiting for her right now.	Я как раз её жду.
+She ran into the cave, as if she was possessed by something.	Она вбежала в пещеру, будто чем-то одержимая.
+Junghee? I mean, a soldier followed her in, but neither of them came out yet.	Junghee? То есть за ней пошёл солдат, но ни один из них ещё не вышел.
+I was debating if I should go after them.	Я колебался, идти ли за ними.
+I hope nothing bad happens to those two.	Надеюсь, с ними ничего плохого не случится.
+Chunghae, what are you doing out here?	Chunghae, что ты здесь делаешь?
+You were worried about me, but this is as far you were willing to follow me?	Ты волновался за меня, но идти за мной решился только досюда?
+Forget it. No matter how miserable I am, I don't need your help!	Хватит. Как бы мне ни было плохо, твоя помощь мне не нужна!
+Ah, I'm not going to do this anymore. Tell that to the old geezers!	А, я больше этим заниматься не буду. Так и передай старым хрычам!
+That's....!	Это....!
+She left without telling us what happened.	Она ушла, не сказав, что случилось.
+Ah, Junghee!	А, Junghee!
+By the way adventurer, weren't you looking for Muyeon?	Кстати, искатель приключений, ты же искал Muyeon?
+I guess I have to leave now.	Пожалуй, мне пора идти.
+I'm going there do you want to come with me?	Я иду туда, хочешь со мной?
+Then let's go to the ^0000CDDetached Payon Palace.^000000	Тогда пойдём в ^0000CDОтдельный дворец Payon.^000000
+Legend says a nine-tailed fox gained enlightment and became a sacred creature, and that Moonlight Flowers have descended from her.  I think it's a story worth looking into.	Легенда гласит, что девятихвостая лиса достигла просветления и стала священным существом, и от неё происходят Moonlight Flower.  Думаю, эту историю стоит исследовать.
+Let's go investigate the ruined village!	Пойдём исследуем разрушенную деревню!
+Would you like to come with me?	Хочешь пойти со мной?
+I'll call Junghee, and we'll follow you soon.	Я позову Junghee, и мы скоро пойдём за тобой.
+Okay, I'll tell you the story.	Хорошо, я расскажу.
+The Payon Cave is used to be a part of a village that was buried under a landslide.	Пещера Payon когда-то была частью деревни, которую похоронил оползень.
+As you can guess many people were buried with it, and their spirits are hunting the cave.	Как можно догадаться, вместе с ней было похоронено много людей, и их духи преследуют пещеру.
+Some of them were the nine-tailed foxes. The foxes anger is beyond normal.	Среди них были и девятихвостые лисы. Ярость лис невероятна.
+That's the reason we have been performing a ritual in regular basis.	Поэтому мы регулярно проводим обряд.
+But now the problem is,	Но теперь проблема в том,
+The foxes spirits are getting more resentful by time, and no one knows the reason why.	что духи лис становятся всё злее, и никто не знает почему.
+Maybe the ritual is the reason they are angry, it's not working as we hoped it would.	Может, именно обряд их и злит, он действует не так, как мы надеялись.
+And, every time I performed the ritual, I had nightmares about the resentful spirits and wailing nine-tailed foxes.	И каждый раз, когда я проводила обряд, мне снились кошмары о злобных духах и воющих девятихвостых лисах.
+Soul Linkers communicates with the spirits for a living, Having nightmares is just occurs normally.	Soul Linker общаются с духами по профессии, так что кошмары для них — обычное дело.
+So when my first nightmare occurred, I thought it was under the same boat as the others.	Так что когда мне впервые приснился кошмар, я думала, что это то же самое, что и у других.
+But now I know the difference, It also has nothing to do with my health.	Но теперь я знаю разницу. И дело не в моём здоровье.
+Whatever it is the reason that agitates the spirits of the nine-tailed foxes.	Что бы там ни тревожило духов девятихвостых лис,
+It drove me from sanity and sent me going to the ruined village.	оно лишило меня рассудка и погнало в разрушенную деревню.
+And, I saw something.	И я кое-что увидела.
+It's an image of another world, different from ours.	Образ иного мира, не такого, как наш.
+We must shut that place down, so no one will be able to access it.	Нужно закрыть то место, чтобы никто не мог туда попасть.
+I have an uneasy feeling that a dreadful is going to take place.	У меня тревожное предчувствие, что случится что-то ужасное.
+Or maybe it's already taking place..	А может, уже случается..
+The vague image I saw is indistinguishable from hell.	Смутный образ, который я видела, не отличить от ада.
+I saw it after the last ritual that I did.	Я увидела его после последнего обряда.
+I beg of you, don't ask me to return doing that again.	Умоляю, не проси меня снова этим заниматься.
+I'm not mentally strong enough to handle such nightmares.	Я недостаточно сильна духом, чтобы выдержать такие кошмары.
+Much less on what's taking place inside the cave.	Не говоря уже о том, что происходит в пещере.
+If you want to go, you'll have to go alone and see it for yourself.	Если хочешь пойти, придётся идти одному и увидеть всё своими глазами.
+I still carry the fox bead that I tried to purify. Let me know when you are ready.	У меня до сих пор лисья жемчужина, которую я пыталась очистить. Скажи, когда будешь готов.
+Okay, this fox bead is not completely purged yet.	Хорошо, эта лисья жемчужина ещё не до конца очищена.
+Place it in your hand.	Возьми её в руку.
+Relax... and focus your mind on it ... open your mind to its energy.	Расслабься... сосредоточь на ней разум... открой разум её энергии.
+Now you know what I've been through.	Теперь ты знаешь, что я пережила.
+If you want to look further into this, you'll have to visit the ruined village.	Если хочешь разобраться в этом глубже, придётся посетить разрушенную деревню.
+If you decide to do it, it'll make you one of us, very ecstatic. Probably because he is a fool.	Если решишься, станешь одним из нас, очень восторженным. Наверное, потому что он дурак.
+So They've come true.	Значит, они сбылись.
+You don't know why, do you?	Ты не знаешь почему, да?
+Maybe it's because the walls between reality and dreams have collapsed.	Может, потому, что стены между реальностью и снами рухнули.
+Otherwise, how could you go in and out of someone else's dream?	Иначе как можно входить в чужой сон и выходить из него?
+I know they're ^0000FFdreamt by the Moonlight Flowers.^000000	Я знаю, что их ^0000FFвидят во сне Moonlight Flower.^000000
+I don't know how they've become reality. I doubt anyone knows, really.	Не знаю, как они стали реальностью. Сомневаюсь, что кто-то правда знает.
+As far as I remember, nothing like this has ever happened before. If we want to figure this out, we're on our own.	Насколько помню, ничего подобного ещё не случалось. Если хотим в этом разобраться, придётся самим.
+Well, I'll let Chunghae figure it out.	Что ж, пусть Chunghae разбирается.
+Alright, then I'd better go get some rest.	Ладно, тогда мне лучше пойти отдохнуть.
+Now that I know that those nightmares really originated from Moonlight Flowers, I feel better.	Теперь, когда я знаю, что эти кошмары правда исходят от Moonlight Flower, мне легче.
+I can sleep at last.	Наконец я смогу спать.
+We won't need more rituals once we deal with the nightmares.	Когда мы справимся с кошмарами, обряды больше не понадобятся.
+Does this mean I'm free? Free at last!	Это значит, что я свободна? Наконец свободна!
+I don't even know how to thank you.	Даже не знаю, как тебя благодарить.
+I've found this strange stones while I was there. It's not much,	Я нашла там эти странные камни. Это немного,
+but maybe you can find an use for those?	но, может, тебе они пригодятся?
+Thank you so much adventurer.	Большое спасибо, искатель приключений.
+Good luck investigating the phenomenon with Chunghae!	Удачи в исследовании этого явления с Chunghae!
+Once the nightmares are gone, we won't need to perform the ritual anymore!	Когда кошмары исчезнут, обряд больше не придётся проводить!
+How can I be sure, you ask?	Спрашиваешь, откуда я знаю?
+I'm not sure. Heh heh.	Я не уверена. Хе-хе.
+They might not go away completely.	Возможно, они не исчезнут совсем.
+Who knows?	Кто знает?
+We should grasp the situation first.	Сначала нужно разобраться в ситуации.
+It'll be great if you can help us, Adventurer.	Будет здорово, если ты нам поможешь, искатель приключений.
+The Moonlight Flower are recreating the past in their nightmares.	Moonlight Flower воссоздают прошлое в своих кошмарах.
+In a way, they're also victims.	В каком-то смысле они тоже жертвы.
+I'll make sure no villagers gets close to the collapsed walls of reality and dreams.	Я позабочусь, чтобы ни один селянин не приближался к рухнувшим стенам между реальностью и снами.
+Please observe proper manners inside the palace.	Пожалуйста, соблюдай должные манеры во дворце.
+Payon is home for sacred creatures since ancient times.	Payon с древних времён — дом священных существ.
+A town isolated from the world by the mountains, the people of Payon way of thinking is different from the outside.	Это город, отрезанный горами от мира, и жители Payon мыслят иначе, чем люди извне.
+This is terrible.	Это ужасно.
+I can't belive Muyeon had to deal with it on her own.	Не могу поверить, что Muyeon пришлось справляться с этим в одиночку.
+Those foxes must be angrier than I thought.	Эти лисы, наверное, злее, чем я думал.
+We need to look into this further. I'd better go to the ruined village.	Нужно разобраться в этом глубже. Пойду-ка я в разрушенную деревню.
+I'm going to stay in the ruined village and investigate this phenomenon.	Я останусь в разрушенной деревне и буду исследовать это явление.
+But I'll need some form of protection. I'm going to take Junghee with me.	Но мне понадобится какая-то защита. Возьму с собой Junghee.
+It'd be great if you join us again. See you at the ruined village.	Будет здорово, если ты снова к нам присоединишься. Увидимся в разрушенной деревне.
+- The air is brimming with strange energy. -	- Воздух наполнен странной энергией. -
+It's giving me an anxiety feeling.	Мне от этого тревожно.
+There's a shimmering portal in the air.	В воздухе мерцает портал.
+I was alarmed when you suddenly disappeared.	Я испугался, когда ты вдруг исчез.
+Do you think this is one of the nightmares that Muyeon...	Думаешь, это один из тех кошмаров, что Muyeon...
+I'll have to figure that out.	Мне придётся это выяснить.
+Then, do you mind if I tag along?	Тогда не возражаешь, если я пойду с тобой?
+You don't have to worry about me. Junghee can keep me safe.	За меня не волнуйся. Junghee меня убережёт.
+Then... should I touch this?	Тогда... мне коснуться этого?
+There is something on the other side of the shimmering portal.	По ту сторону мерцающего портала что-то есть.
+Enter the portal.	Войти в портал.
+Quit investigating.	Прекратить исследование.
+I can go back to the ruined village.	Я могу вернуться в разрушенную деревню.
+Exit.	Выйти.
+Do not exit.	Не выходить.
+Look at this place!	Посмотри на это место!
+It looks exactly like the ruined village we were in a moments ago, and yet... it's different!	Оно точь-в-точь как разрушенная деревня, где мы только что были, и всё же... оно другое!
+Also, there's something off about people and foxes here, and I saw a strange-looking mage among them.	А ещё с людьми и лисами здесь что-то не так, и я видел среди них странного с виду мага.
+What if he's responsible for this incident.	А что, если это он виноват в этом инциденте.
+These foxes, villagers, and angry spirits...	Эти лисы, селяне и разъярённые духи...
+They reminded me of the time when the village was buried under landslide.	Они напомнили мне то время, когда деревню похоронил оползень.
+We need to look around for more clues.	Нужно поискать вокруг больше подсказок.
+You'll help, won't you?	Ты же поможешь, правда?
+Now I know this is not the ruined village.	Теперь я знаю, что это не разрушенная деревня.
+Are we really inside a Moonlight Flower's nightmare?	Неужели мы правда внутри кошмара Moonlight Flower?
+That's what Muyeon said.	Так говорила Muyeon.
+Their nightmares are coming true.	Их кошмары сбываются.
+This place is a worth of a serious study.	Это место стоит серьёзного изучения.
+Let's begin our investigation for the day, shall we?	Начнём сегодняшнее исследование, хорошо?
+Maybe it's because this is a dream, but nothing about it has changed.	Может, это потому, что это сон, но здесь ничего не изменилось.
+I've talked to the villagers,	Я поговорил с селянами,
+and many of them told me about some strange mage.	и многие из них рассказали мне о каком-то странном маге.
+They said he casts powerful spells wherever he goes, and it was one of his spells that shook the ground and caused the fatal landslide. As a result, a lot of the villagers and foxes died.	Говорят, он бросает мощные заклинания, где бы ни появился, и именно одно из его заклинаний сотрясло землю и вызвало роковой оползень. Из-за этого погибло много селян и лис.
+I'm convinced that the mage is responsible for these rampant nightmares.	Я убеждён, что именно этот маг виноват в этих безудержных кошмарах.
+Maybe the nightmares would stop materializing if we get rid of their cause.	Может, кошмары перестанут воплощаться, если мы избавимся от их причины.
+Of course, I could be wrong.	Конечно, я могу ошибаться.
+He could just be another character in the nightmares.	Он может быть просто ещё одним персонажем кошмаров.
+I want to know more than anything what tore the walls between reality and dreams.	Больше всего я хочу знать, что разрушило стены между реальностью и снами.
+Maybe this is even happening in other places too?	Может, такое происходит и в других местах?
+Anyway, please take care of the ^0000FFWizard of the Truth^000000 in this place.	Как бы там ни было, пожалуйста, разберись с ^0000FFWizard of the Truth^000000 в этом месте.
+It's time we deal with this quasi-reality.	Пора разобраться с этой квазиреальностью.
+He is pretty formidable. I wouldn't recommend ^0000FFfight him alone.^000000	Он довольно грозный. Я бы не советовал ^0000FFсражаться с ним в одиночку.^000000
+Err, then I'll have to investigate something else.	Э-э, тогда мне придётся исследовать что-то другое.
+But I won't resent you for this. I promise.	Но я не буду на тебя обижаться за это. Обещаю.
+That wizard looks pretty strong.	Этот волшебник с виду довольно сильный.
+That ^0000CDenlightened mage^000000 looks dangerous.	Этот ^0000CDпросветлённый маг^000000 с виду опасен.
+Please stop him.	Пожалуйста, останови его.
+You're as experienced as I've heard.	Ты такой опытный, как мне и говорили.
+Now, let's see how this affects the situation.	А теперь посмотрим, как это повлияет на ситуацию.
+Remember what Muyeon said?	Помнишь, что говорила Muyeon?
+About the foxes' nightmares coming true, I mean.	О том, что кошмары лис сбываются.
+I was thinking while looking around.	Я думал об этом, осматриваясь вокруг.
+I think it's possible we're inside a Moonlight Flower's dream.	Думаю, вполне возможно, что мы внутри сна Moonlight Flower.
+I don't know how it has been connected to reality,	Не знаю, как он соединился с реальностью,
+but I'm certain of one thing:	но в одном я уверен:
+The spirits of the Moonlight Flowers are still living in the past.	духи Moonlight Flower до сих пор живут в прошлом.
+Back when their village was buried..	В том времени, когда их деревню похоронило..
+They died such a horrible death that they're unable to move on to the Netherworld.	Они погибли такой ужасной смертью, что не могут уйти в Загробный мир.
+And something has ignited their pent-up anger.	И что-то разожгло их затаённую ярость.
+Here, there are truths that we cannot find anywhere else.	Здесь есть истины, которых больше нигде не найти.
+I guess I'll be staying here until I find them all.	Пожалуй, я останусь здесь, пока не найду их все.
+Please deliver the news to Muyeon in the Detached Payon Palace.	Пожалуйста, передай новости Muyeon в Отдельный дворец Payon.
+Junghee and I will explore this place further.	Мы с Junghee исследуем это место дальше.
+I hope we can find an answer to this phenomenon.	Надеюсь, мы найдём ответ на это явление.
+I knew coming in that I'd better stay close to Chunghae.	Входя, я знал, что мне лучше держаться ближе к Chunghae.
+I'm sensing really bad vibes from these foxes and ghosts.	От этих лис и привидений у меня очень плохое предчувствие.
+This is not good.	Это нехорошо.
+It doesn't matter if they're real or not. They're just as threatening.	Неважно, настоящие они или нет. Они так же опасны.
+Good Job.	Молодец.
+Chunghae's almost done investigating this place. I'd better get ready to leave.	Chunghae почти закончил исследовать это место. Пойду-ка я готовиться к выходу.
+It doesn't matter if they're real or not.	Неважно, настоящие они или нет.
+I can symphatize with the soldier.	Я сочувствую этому солдату.
+All he wanted to do was protect others, and he died without fulfilling that wish.	Он лишь хотел защищать других и погиб, так и не исполнив этого желания.
+Thank you for helping them rest.	Спасибо, что помог им упокоиться.
+There's another portal that looks just like the one we came through.	Здесь есть ещё один портал, точь-в-точь как тот, через который мы пришли.
+I touched it, and it sent me back to the original ruined village.	Я коснулся его, и он вернул меня в настоящую разрушенную деревню.
+About the angry Nine Tails.	О разъярённых Nine Tail.
+About the angry Soldiers.	О разъярённых солдатах.
+Chunghae is having a problem investigating this place because of the angry foxes.	Chunghae тяжело исследовать это место из-за разъярённых лис.
+I'll appreciate if you can take care of them.	Буду благодарен, если ты с ними разберёшься.
+Please hunt the ^0000FFAngry Nine Tails^000000 around this place.	Пожалуйста, поохоться на ^0000FFAngry Nine Tail^000000 вокруг этого места.
+That'll ensure Chunghae's safety during his investigation.	Так Chunghae будет в безопасности во время исследования.
+Chunghae said we're inside a Moonlight Flower's nightmare.	Chunghae сказал, что мы внутри кошмара Moonlight Flower.
+They may not be real, but if they pose any threat to the living, then they must be taken care of.	Они, возможно, ненастоящие, но если угрожают живым, с ними нужно разобраться.
+And that has nothing to do with the symphathy I feel for them.	И это не имеет ничего общего с сочувствием, которое я к ним испытываю.
+Now if you'll excuse me, Chunghae and I'll go investigate other places.	А теперь, извини, мы с Chunghae пойдём исследовать другие места.
+Did you get some rest?	Ты отдохнул?
+Everything's just the same as when you left it, but I want to clear this place,	Всё так же, как было, когда ты ушёл, но я хочу очистить это место,
+so Chunghae can investigate it.	чтобы Chunghae мог его исследовать.
+Could you hunt some ^4d4dffAngry Nine Tails^000000?	Можешь поохотиться на нескольких ^4d4dffAngry Nine Tail^000000?
+Then Chunghae won't be able to fully investigate this place.	Тогда Chunghae не сможет полностью исследовать это место.
+I understand why those ^0000FFfoxes are angry^000000, but this has to be done.	Я понимаю, почему эти ^0000FFлисы разъярены^000000, но это нужно сделать.
+These soldiers tried to protect their villagers until the last moment,	Эти солдаты до последнего пытались защитить своих селян
+and got buried with them. No wonder they're so angry.	и были похоронены вместе с ними. Неудивительно, что они так разъярены.
+Please take care of the ^0000FFAngry Soldiers^000000 in this place.	Пожалуйста, разберись с ^0000FFAngry Soldier^000000 в этом месте.
+I mean... send them to Heaven.	То есть... отправь их на Небеса.
+If we're really inside Moonlight Flower's nightmare, like Chunghae thinks,	Если мы правда внутри кошмара Moonlight Flower, как думает Chunghae,
+then the angry soldier over there must have been the guard of this village.	то разъярённый солдат вон там, наверное, был стражем этой деревни.
+It doesn't matter if this is real or not. Watching my ancestors suffer is difficult.	Неважно, реально это или нет. Тяжело смотреть, как страдают мои предки.
+I may end up wasting our time, but I want to try to help them rest.	Возможно, я потрачу наше время впустую, но хочу попробовать помочь им упокоиться.
+What can we do to get rid of these nightmares?	Что нам сделать, чтобы избавиться от этих кошмаров?
+I told you it's difficult for me to look at those soldiers without feeling pain.	Я же говорил, мне больно смотреть на этих солдат.
+Would you be so kind as to put them to rest for me?	Будь добр, упокой их вместо меня.
+I really don't want to deal with them myself,	Я правда не хочу сам с ними разбираться,
+but I guess I'll have to.	но, видимо, придётся.
+I'll leave the ^0000FFAngry Soldiers^000000 to you.	Оставляю ^0000FFAngry Soldier^000000 тебе.
+Please send them to heaven.	Пожалуйста, отправь их на небеса.
+Adventurer?	Искатель приключений?
+Are you with the subjugation party?	Ты из отряда усмирения?
