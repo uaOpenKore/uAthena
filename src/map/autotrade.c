@@ -51,6 +51,7 @@ struct at_shop {
 	time_t opened;
 	int count;
 	struct at_item items[MAX_VENDING];
+	bool ident;            // the items' refine/attribute/cards are known (not an SQL table without those columns)
 	bool pending;          // loaded at start-up, not brought back yet
 	t_tick asked;          // when its character was asked from the char-server; 0 = not yet
 	bool loading;          // its character came and is logging in (the shop opens in autotrade_restore_loaded)
@@ -138,9 +139,13 @@ static int at_write_file_sub(DBKey key, void* data, va_list ap)
 	title[i < MESSAGE_SIZE ? i : MESSAGE_SIZE - 1] = '\0';
 	fprintf(fp, "S\t%d\t%d\t%d\t%s\t%d\t%d\t%d\t%ld\t%s\n", s->char_id, s->account_id, s->sex, s->map, s->x, s->y, s->dir,
 		(long)s->opened, title);
-	for (i = 0; i < s->count; i++)
-		fprintf(fp, "I\t%d\t%d\t%d\t%u\t%u\n", s->char_id, s->items[i].slot, s->items[i].nameid, s->items[i].amount,
-			s->items[i].price);
+	for (i = 0; i < s->count; i++) {
+		const struct at_item* it = &s->items[i];
+		fprintf(fp, "I\t%d\t%d\t%d\t%u\t%u", s->char_id, it->slot, it->nameid, it->amount, it->price);
+		if (s->ident) // what the item is, to find it again if its cart slot moved (an older file has no such fields)
+			fprintf(fp, "\t%u\t%d\t%d\t%d\t%d\t%d", it->refine, it->attribute, it->card[0], it->card[1], it->card[2], it->card[3]);
+		fprintf(fp, "\n");
+	}
 	return 0;
 }
 
@@ -218,6 +223,7 @@ static int at_load(void)
 		s->dir = atoi(row[6]);
 		safestrncpy(s->title, row[7] ? row[7] : "", sizeof(s->title));
 		s->opened = row[8] ? (time_t)strtoll(row[8], NULL, 10) : 0;
+		s->ident = at_itemcols;
 		s->pending = true;
 		n++;
 	}
@@ -248,8 +254,8 @@ static int at_load(void)
 	mysql_free_result(res);
 #else
 	char line[512], mapname[MAP_NAME_LENGTH_EXT], title[MESSAGE_SIZE];
-	int cid, aid, sex, x, y, dir, slot, nameid;
-	unsigned int amount, price;
+	int cid, aid, sex, x, y, dir, slot, nameid, attr, c0, c1, c2, c3, k;
+	unsigned int amount, price, refine;
 	long opened;
 	struct at_shop* s;
 	FILE* fp = fopen(autotrade_txt, "r");
@@ -262,14 +268,21 @@ static int at_load(void)
 			s->account_id = aid; s->sex = sex; safestrncpy(s->map, mapname, sizeof(s->map));
 			s->x = x; s->y = y; s->dir = dir; s->opened = (time_t)opened;
 			safestrncpy(s->title, title, sizeof(s->title));
+			s->ident = true; // until an item line of an older file says otherwise
 			s->pending = true;
 			n++;
-		} else if (sscanf(line, "I\t%d\t%d\t%d\t%u\t%u", &cid, &slot, &nameid, &amount, &price) == 5) {
+		} else if ((k = sscanf(line, "I\t%d\t%d\t%d\t%u\t%u\t%u\t%d\t%d\t%d\t%d\t%d", &cid, &slot, &nameid, &amount, &price,
+				&refine, &attr, &c0, &c1, &c2, &c3)) >= 5) {
+			struct at_item* it;
 			if ((s = at_get(cid)) == NULL || s->count >= MAX_VENDING)
 				continue;
-			s->items[s->count].slot = slot; s->items[s->count].nameid = nameid;
-			s->items[s->count].amount = (unsigned short)amount; s->items[s->count].price = price;
-			s->count++;
+			it = &s->items[s->count++];
+			it->slot = slot; it->nameid = nameid; it->amount = (unsigned short)amount; it->price = price;
+			if (k == 11) {
+				it->refine = (unsigned char)refine; it->attribute = (signed char)attr;
+				it->card[0] = c0; it->card[1] = c1; it->card[2] = c2; it->card[3] = c3;
+			} else
+				s->ident = false;
 		}
 	}
 	fclose(fp);
@@ -306,6 +319,7 @@ static void at_from_sd(struct at_shop* s, struct map_session_data* sd)
 		n++;
 	}
 	s->count = n;
+	s->ident = true;
 	s->pending = false;
 }
 
@@ -477,10 +491,50 @@ void autotrade_restore_ack(int fd)
 	}
 }
 
+// A cart item that can be sold as this shop item: the same item id, and when the shop knows it, the same refine,
+// attribute and cards.
+static bool at_cart_fits(struct map_session_data* sd, const struct at_shop* s, const struct at_item* it, struct item* c)
+{
+	int k;
+	if (c->nameid != it->nameid || c->amount < 1 || c->expire_time || !itemdb_cantrade(c, pc_isGM(sd), pc_isGM(sd)))
+		return false;
+	if (!s->ident)
+		return true;
+	if (c->refine != it->refine || c->attribute != it->attribute)
+		return false;
+	for (k = 0; k < MAX_SLOTS && k < 4; k++)
+		if (c->card[k] != it->card[k])
+			return false;
+	return true;
+}
+
+// The cart slot that holds this shop item now, or -1. The char-server loads the cart densely, so a slot emptied
+// by a sale (or any reordering) moves the later items at the next start, while the shop rows still point at the
+// old slots (prod 2026-12-03: goods dropped out of restored shops and stayed in the cart). The old slot is tried
+// first; then the item is looked for by what it is. Without its refine/cards (an SQL table without those
+// columns) it is taken only when exactly one free cart slot holds that item id -- never possibly a different one.
+static int at_find_slot(struct map_session_data* sd, const struct at_shop* s, const struct at_item* it, const bool* used)
+{
+	int j, found = -1, fits = 0;
+	if (it->slot >= 0 && it->slot < MAX_CART && !used[it->slot] && at_cart_fits(sd, s, it, &sd->status.cart[it->slot]))
+		return it->slot;
+	for (j = 0; j < MAX_CART; j++) {
+		if (used[j] || !at_cart_fits(sd, s, it, &sd->status.cart[j]))
+			continue;
+		if (s->ident)
+			return j;
+		if (found < 0)
+			found = j;
+		fits++;
+	}
+	return fits == 1 ? found : -1;
+}
+
 // pc_reg_received of a restored autotrader: on the map, and the shop opens again.
 void autotrade_restore_loaded(struct map_session_data* sd)
 {
 	struct at_shop* s = at_get(sd->status.char_id);
+	bool used[MAX_CART];
 	int i, n = 0;
 	sd->state.at_restoring = 0;
 	sd->state.connect_new = 1;
@@ -489,17 +543,18 @@ void autotrade_restore_loaded(struct map_session_data* sd)
 		map_quit(sd);
 		return;
 	}
+	memset(used, 0, sizeof(used));
 	for (i = 0; i < s->count; i++) {
 		struct at_item* it = &s->items[i];
-		struct item* c;
-		if (it->slot < 0 || it->slot >= MAX_CART)
-			continue;
-		c = &sd->status.cart[it->slot];
-		if (c->nameid != it->nameid || c->amount < 1 || c->expire_time ||
-			!itemdb_cantrade(c, pc_isGM(sd), pc_isGM(sd)))
+		int slot = at_find_slot(sd, s, it, used);
+		if (slot < 0)
 			continue; // the cart changed while the server was down: that item is not sold any more
-		sd->vending[n].index = it->slot;
-		sd->vending[n].amount = it->amount > c->amount ? c->amount : it->amount;
+		if (slot != it->slot)
+			ShowInfo("[AUTOTRADE] shop of '%s' (cid=%d): item %d moved from cart slot %d to %d\n", sd->status.name,
+				sd->status.char_id, it->nameid, it->slot, slot);
+		used[slot] = true;
+		sd->vending[n].index = slot;
+		sd->vending[n].amount = it->amount > sd->status.cart[slot].amount ? sd->status.cart[slot].amount : it->amount;
 		sd->vending[n].value = it->price;
 		n++;
 	}
