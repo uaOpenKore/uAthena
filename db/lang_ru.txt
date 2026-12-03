@@ -43019,3 +43019,57 @@ Oridecon, in that order, in the	Oridecon именно в таком порядке.
 center. Then you must arrange	Затем разложите
 the enchanted Gemstones to	зачарованные самоцветы, чтобы
 rebuild the Guardian Stone.^000000	восстановить Камень-хранитель.^000000
+[Enchanter]	[Зачарователь]
+I can put a hidden enchantment into your equipment.	Я могу вложить в твоё снаряжение скрытые чары.
+Refine and cards stay. A failed try costs only the zeny, never the item.	Заточка и карты остаются. Неудачная попытка стоит только зени, но не вещь.
+Enchant an item	Зачаровать вещь
+Re-roll an enchantment	Перебросить чары
+How does it work?	Как это работает?
+An enchantment goes into a hidden cell of the item: the card cells above its own slots.	Чары ложатся в скрытую ячейку вещи — в ячейки карт сверх её собственных слотов.
+An item without slots has 4 such cells, with 1 slot - 3, with 2 slots - 2, with 3 slots - 1.	У вещи без слотов таких ячеек 4, с 1 слотом — 3, с 2 слотами — 2, с 3 слотами — 1.
+The Apprentice Craftsman's stone counts as the first cell.	Камень Ученика мастера считается первой ячейкой.
+Cell 1: 100,000 zeny, it always works.	Ячейка 1: 100,000 зени, всегда удаётся.
+Cell 2: 300,000 zeny, success chance 70%.	Ячейка 2: 300,000 зени, шанс успеха 70%.
+Cells 3 and 4: 500,000 zeny each, success chance 40%.	Ячейки 3 и 4: по 500,000 зени, шанс успеха 40%.
+The further the cell, the stronger the enchantment.	Чем дальше ячейка, тем сильнее чары.
+The bonus is random and depends on the kind of item. The same bonus never comes twice on one item.	Бонус случайный и зависит от типа вещи. Одинаковый бонус дважды на одну вещь не выпадает.
+A re-roll puts a new random enchantment into a cell you choose, at that cell's price. It always works.	Переброс кладёт новые случайные чары в выбранную ячейку по цене этой ячейки. Всегда удаётся.
+I don't enchant forged, named, rented or MVP items.	Я не зачаровываю кованые, именные, арендованные и MVP-вещи.
+You have nothing I have enchanted.	У тебя нет вещей, которые я зачаровывал.
+You have no item I can enchant, or every hidden cell of it is taken.	У тебя нет вещи, которую я могу зачаровать, или все её скрытые ячейки заняты.
+It has no enchantment yet.	На ней ещё нет чар.
+Which enchantment shall I replace?	Какие чары заменить?
+Cells 3 and 4: 500,000 zeny each, it always works for a re-roll.	Ячейки 3 и 4: по 500,000 зени, переброс всегда удаётся.
+Go ahead	Давай
+There is no enchantment left that this item doesn't have already.	Не осталось чар, которых у этой вещи ещё нет.
+It didn't take this time. Your item is unharmed.	В этот раз не вышло. Твоя вещь цела.
+Something went wrong, I can't enchant this item. Here is your zeny back.	Что-то пошло не так, я не могу зачаровать эту вещь. Вот твои зени обратно.
+Done! The new enchantment:	Готово! Новые чары:
+[Apprentice Craftsman]	[Ученик мастера]
+I am in charge of Enchanting Armors. Simply put, I've been studying ways to power-up armor.	Я отвечаю за зачарование брони. Проще говоря, я изучаю, как усилить броню.
+If by any chance, you would want to enchant your armor, bring me 400,000 zeny and the armor you want to enchant and you are all set to go.	Если вдруг захочешь зачаровать броню, принеси 400,000 зени и броню, которую хочешь зачаровать, — и всё готово.
+I've been studying ways to enhance an armor to maximize its capability.	Я изучаю, как усилить броню, чтобы раскрыть все её возможности.
+Enchanting is an awesome skill that infuses a mysterious status powers into the armor's hidden socket.	Зачарование — чудесное умение, которое вкладывает таинственную силу характеристик в скрытое гнездо брони.
+However, you have to keep in mind that if there are two armors of the same kind in your possession, the Enchantment will be applied in the order they are placed in your inventory.	Но помни: если у тебя две одинаковые брони, зачарование пойдёт на ту, что стоит первой в инвентаре.
+In that case, the Enchantment may be applied to an item which you didn't mean to Enchant. So just bring ^5555ffONE Armor^000000 you want enchanted to be safe...	Тогда чары могут лечь не на ту вещь. Так что для надёжности приноси ^5555ffОДНУ броню^000000, которую хочешь зачаровать...
+I'm not responsible for what would happen if you have more than one of the same kind in your inventory.	Я не отвечаю за последствия, если в инвентаре несколько одинаковых вещей.
+Non Slotted Armor.	Броня без слотов.
+Slotted Armor.	Броня со слотом.
+High Grade Armor.	Броня высокого класса.
+Please come back when you have any interest in enchanting your armor.	Приходи, когда захочешь зачаровать броню.
+Hmm? There's nothing to be enchanted!	Хм? Тут нечего зачаровывать!
+Please come back with just ONE equipment to be enchanted.	Приходи только с ОДНОЙ вещью для зачарования.
+This armor is only rented. I can't put a socket into somebody else's property.	Эта броня только арендована. Я не могу делать гнездо в чужой вещи.
+Please take the armor off first.	Сначала сними броню.
+Socket enchant will cost you 400,000 zeny. And there will be a random option enchanted. Of course, there is a chance that the enchant fails.	Зачарование будет стоить 400,000 зени, бонус будет случайный. Конечно, оно может и не удаться.
+Don't worry, the Refine Level and the Cards of your armor stay as they are.	Не волнуйся, заточка и карты брони останутся как есть.
+^ff5555If the enchant fails, the zeny is gone.^000000	^ff5555Если зачарование не удастся, зени пропадут.^000000
+An enchant the armor already has will be replaced.	Чары, которые уже есть на броне, будут заменены.
+Do you still want to try an Enchant?	Всё ещё хочешь попробовать?
+Hmm... Let me think it over.	Хм... Дай подумать.
+Go ahead.	Давай.
+Well, I can't blame you. Safety first, eh?	Что ж, не стану упрекать. Безопасность прежде всего, да?
+Now you have a nice day.	Хорошего дня.
+Quite of an adventurer huh? Well, shall we?	Настоящий искатель приключений, а? Ну что, начнём?
+Well that's too bad.	Эх, жаль.
+The requested equipment has failed to enchant.	Зачаровать эту вещь не удалось.
