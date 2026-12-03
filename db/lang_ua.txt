@@ -81357,3 +81357,303 @@ I think I put him in his place.	Здається, я поставив його на місце.
 But I can never really tell	Але з цим хитрим типом
 with that sneaky guy...	ніколи не скажеш напевно...
 Will you please stop	Будь ласка, перестань
+singing that song?	співати цю пісню?
+^3355FFThe little boy quietly	^3355FFМаленький хлопчик мовчки
+stared at the woman for a	подивився на жінку,
+little bit, and then crouched	а потім присів
+down and began petting a	і почав гладити
+dog sitting next to him.^000000	собаку, що сиділа поруч.^000000
+What did you just sing?	Що ти щойно співав?
+Ignore them	Не зважати на них
+Woof-woof, have you	Гав-гав, ти
+heard this song? Mommy	чув цю пісню? Мама
+taught me to sing it, you	навчила мене її співати,
+know. She says it was sung	знаєш. Каже, її співали
+by people for a long time~	люди дуже давно~
+^3355FFThe boy continued speaking	^3355FFХлопчик і далі говорив
+to the dog like an old friend,	до собаки, як до старого друга,
+ignoring your presence and	не зважаючи на тебе й
+acting as if you didn't exist.^000000	поводячись так, ніби тебе нема.^000000
+Kaanu...	Каану...
+What did I tell	Що я тобі казала
+you about ignoring	про те, що не можна ігнорувати
+people's questions!	питання людей!
+Uh oh, Woof-woof.	Ой-ой, Гав-гав.
+Mommy seems upset	Мама, здається, засмутилася
+I'm sorry, my kid is...	Вибачте, моя дитина...
+Look, did you want to know	Слухайте, ви хотіли знати
+more about that song? Try	більше про ту пісню? Не
+not to worry about it: it's just an old children's tune.	переймайтеся: це просто стара дитяча пісенька.
+May I hear the song again?	Можна почути пісню ще раз?
+^3355FFThe woman's lip tightens	^3355FFЖінка соромливо
+with shame. It's obvious	стискає губи. Очевидно,
+that this topic makes her	що ця тема
+feel very uncomfortable.^000000	їй дуже неприємна.^000000
+Woof-woof, do you know	Гав-гав, ти знаєш,
+why Mommy is always	чому мама завжди
+so sad? I wish I knew	така сумна? Хотів би я знати,
+why Mommy never smiles...	чому мама ніколи не усміхається...
+Okay. I can do this	Гаразд. Я можу зробити для вас
+simple thing for you.	цю просту річ.
+Let me recite this song...	Я прочитаю цю пісню...
+^3355FFThe little boy still	^3355FFМаленький хлопчик досі
+secret ceremonial grounds	таємне обрядове місце
+^3355FFYou relate all of the	^3355FFТи переказуєш усі
+If poison was used, then	Якщо використали отруту, то
+the second and third princes	другого й третього принців
+were murdered! Unbelievable...	убили! Неймовірно...
+How can anyone kill children?	Як можна вбивати дітей?
+At the very least, we now	Принаймні тепер ми
+know that their deaths were	знаємо, що їхня смерть
+not Bonnie Imbullea's fault.	не провина Бонні Імбуллеа.
+Now I must discuss with Father	Тепер я маю обговорити з отцем
+Biscuss and decide how to tell	Біскусом і вирішити, як повідомити
+the royal family about this...	королівській родині про це...
+Once again, let me remind	Ще раз нагадаю,
+you that everything that has	що все, що тут
+transpired here must be kept	сталося, має лишитися
+secret. The public cannot know	таємницею. Народ не повинен дізнатися
+of Jormungand's curse! It would cause political turmoil and chaos!	про прокляття Jormungand! Це спричинить політичну смуту й хаос!
+Still, that does not mean	Утім, це не означає,
+that I cannot personally thank	що я не можу особисто подякувати
+you for all of your help. I'm very grateful for what you have done,	тобі за всю допомогу. Я дуже вдячний за те, що ти зробив,
+adventurer. May safety accompany you on all of your journeys.	шукачу пригод. Хай безпека супроводжує тебе в усіх мандрах.
+Gemstone^000000 and ^3131FF1 Green Potion^000000	Gemstone^000000 і ^3131FF1 Green Potion^000000
+Have you spoken to	Ти говорив із
+Land to the west?	Земля на заході?
+From what I can tell,	Наскільки я можу судити,
+Thank you for bring us such	Дякую, що принесли нам таку
+important information. With	важливу інформацію. Завдяки
+your help, we were able to	вашій допомозі ми змогли
+clear a few unsolved cases.	розкрити кілька нерозкритих справ.
+We expected something like	Ми чекали чогось такого,
+this, but not this soon.	але не так скоро.
+I fear that the Royal Court	Боюся, Королівський двір
+has been bickering over their	сварився через свої
+own selfish needs. I pray that	егоїстичні потреби. Молюся, щоб
+it does not grow worse, devolve	не стало гірше, щоб усе не скотилося
+into chaos. ^666666*Sigh*^000000 We'll see...	в хаос. ^666666*Зітхає*^000000 Побачимо...
+Are you ready to	Ти готовий
+Let's go upstairs where we	Ходімо нагору, де
+can continue this conversation.	зможемо продовжити розмову.
+Ah, you might want to ask	А, можеш попросити
+Father Biscuss to lead you.	отця Біскуса провести тебе.
+Poison	Отрута
+Ah, here you are.	А, ось ти де.
+Being a librarian can	Бути бібліотекарем
+be pretty rough. People	досить важко. Люди
+just leave the books all	просто лишають книжки
+scattered, but expect them	розкиданими, а чекають, що
+to be organized. Ooh, books	вони будуть упорядковані. Ох, книжки
+are always getting lost too...	ще й постійно губляться...
+to clean up their	прибирати за ними
+messes, you get to	безлад, то
+realize how sloppy	розумієш, якими неохайними
+people can really be.	бувають люди.
+The gem is very special...	Цей самоцвіт дуже особливий...
+Our pope commanded my	Наш Папа наказав моєму
+master to keep the jewel	майстрові берегти
+safely, as it has the power	самоцвіт, бо він має силу
+to save Arunafeltz and Rachel	врятувати Arunafeltz і Rachel,
+when the time comes.	коли настане час.
+The gem is really that	Самоцвіт справді такий
+important, huh? Well, you	важливий, га? Ну, ти
+almost had me killed, but	мене мало не вбив, але
+since I'm still alive, I guess	раз я ще живий, мабуть,
+I can overlook it, you know?	можу не зважати на це, розумієш?
+You won't get in trouble	Тобі нічого не буде,
+if I can find the jewel and	якщо я знайду самоцвіт і
+Phobe before Sir Zhed	Фобе до того, як сер Зед
+returns, so I'll try to find	повернеться, тож я спробую знайти
+them for you as soon as I can.	їх для тебе якомога швидше.
+You're willing to	Ти готовий
+do that for me? ^333333*Sob*^000000	зробити це для мене? ^333333*Схлип*^000000
+Even after what I've put	Навіть після того, що я тобі
+you through? ^333333*Sniff*^000000	заподіяв? ^333333*Шмиг*^000000
+Eh, I went through all	Е, я вже пройшов через
+this trouble already, so	усі ці клопоти, тож
+I might as well finish the	можу й завершити
+job. Besides, Phobe is	справу. До того ж Фобе
+just a kid, so he's probably	лише дитина, тож він, мабуть,
+what you've done for me.	те, що ти для мене зробив.
+jewel, would you please	самоцвіт, чи не скажеш, будь ласка,
+tell my wife Jenny that our	моїй дружині Дженні, що наш
+boy is okay? She's been	хлопчик у порядку? Вона
+very worried about him, so...	дуже за нього хвилювалася, тож...
+You want me to tell	Хочеш, щоб я розповів
+Jenny about Phobe?	Дженні про Фобе?
+Sure, sure, I'll do that.	Звісно, звісно, розповім.
+Thank you for everything	Дякую за все
+You know, if you want to	Знаєш, якщо хочеш
+know more about that kid,	більше дізнатися про того хлопця,
+you should talk to Jenny.	тобі варто поговорити з Дженні.
+She's working in the garden	Вона зараз працює в саду,
+now, and she'd appreciate	і буде вдячна
+your help in finding Phobe.	за допомогу в пошуках Фобе.
+Please find Phobe,	Будь ласка, знайди Фобе
+and bring him back	і поверни його
+safely as soon as you	цілим якомога
+can! I can't help but worry	швидше! Не можу не хвилюватися
+about that boy, you know?	за того хлопчика, знаєш?
+Oh! You're back!	О! Ти повернувся!
+some guy asked me to tell	якийсь тип попросив мене сказати
+anyone looking for this guy	кожному, хто шукає хлопця
+named Phobe to give you	на ім'я Фобе, передати тобі
+a message. Basically, he wants	повідомлення. Коротше, він хоче,
+you to come to the ''ice cave.''	щоб ти прийшов до «крижаної печери».
+Who asked you to tell	Хто попросив тебе сказати
+me that? How did he know	мені це? Звідки він знав,
+that I'd come over here?	що я прийду сюди?
+Does he know where Phobe	Він знає, де Фобе?
+is? I-Is Phobe alright?	З-з Фобе все гаразд?
+No clue. I told you all	Гадки не маю. Я сказав тобі все,
+I know. Let's see, his	що знаю. Так, його
+name was... Nogan?	звали... Ноган?
+Rogan? Something	Роган? Щось
+like that. That's	таке. Це все,
+all I know, honest.	що я знаю, чесно.
+So the kid's missing,	Отже, малий зник,
+huh? Good luck finding	га? Щасти тобі знайти
+him. Oh, and be careful	його. О, і обережно
+in that ice cave. That place	в тій крижаній печері. Там
+can be plenty dangerous.	буває дуже небезпечно.
+Are you the one that	Це ти той, що
+It looks like he set	Схоже, він нас підставив,
+us up, dude. That's...	чуваче. Це...
+That's really low. Sorry,	Це справді підло. Вибач,
+if I had known, I wouldn't	якби я знав, я б
+have done it. Why would	цього не зробив. Навіщо
+he manipulate us like that?	він так нами маніпулював?
+I'm going to talk	Я поговорю
+to Vincent and make	з Вінсентом і змушу
+him explain everything.	його все пояснити.
+Yeah?	Так?
+So what?	І що?
+you can force Phobe to	ти можеш змусити Фобе
+return home for now, so	поки що повернутися додому, тож
+you should bring this red	тобі слід віднести цей червоний
+jewel back to Vincent.^000000	самоцвіт назад Вінсентові.^000000
+I don't deserve this!	Я цього не заслуговую!
+Why do you keep hounding	Чому ти мене весь час
+me with these questions?	дошкуляєш цими питаннями?
+Did... Did something	Чи... Чи щось
+happen when Bruspetti	сталося, коли Бруспетті
+confronted you at Freya's	зустріла тебе біля Freya's
+Spring? What did exactly	Spring? Що саме
+did she learn about	вона дізналася про
+you in Lighthalzen?	тебе в Lighthalzen?
+I... I don't have	Я... Я не мушу
+to tell you anything!	тобі нічого казати!
+- Date: OOXX -	- Дата: OOXX -
+Ha ha ha...	Ха-ха-ха...
+Mr. Shendar's House	Дім пана Шендара
+Lighthalzen	Lighthalzen
+in Lighthalzen, you snuck	у Lighthalzen ти прокрався
+in Mr. Shendar's house and--	в дім пана Шендара й--
+Y-yes! Yes, that's right!	Т-так! Так, саме так!
+It's because I was so worried	Це тому, що я так хвилювався
+about her! I had no idea that	за неї! Я й гадки не мав, що
+she went all the way over to	вона поїхала аж до
+Lighthalzen! Ha ha! Ha ha!	Lighthalzen! Ха-ха! Ха-ха!
+When you're busy, you're	Коли ти зайнятий, ти
+distracted. But even if I'm	розсіяний. Але навіть якщо я
+my precious daughter has	моя дорогоцінна донька
+been going out with someone.	з кимось зустрічається.
+She went to some other town	Вона поїхала до якогось іншого міста
+heard a word from her since!	відтоді не чув від неї ні слова!
+I don't know anything	Я нічого не знаю
+When you get to be my	Коли доживеш до мого
+^3355FFThis must be	^3355FFЦе, мабуть,
+Bruspetti's diary!	щоденник Бруспетті!
+My master may not have	Мій майстер, може, й не має
+my sheer talent, but he	мого неймовірного таланту, але він
+is very knowledgable in	дуже обізнаний
+the ways of magic. Please...	у магії. Будь ласка...
+Ask him for help. He should	Попроси його про допомогу. Він має
+be reading near Freya's Spring.	читати біля Freya's Spring.
+something? If it's not too	щось? Якщо це не надто
+important, then I'd like to	важливо, я хотів би
+get back to reading my book.	повернутися до своєї книжки.
+^4D4DFF5 Rough Winds^000000,	^4D4DFF5 Rough Winds^000000,
+^4D4DFF1 Hammer^000000, and	^4D4DFF1 Hammer^000000, and
+^4D4DFF1 Blank Scroll^000000	^4D4DFF1 Blank Scroll^000000
+You can get Blank Scrolls	Blank Scroll можна дістати
+in the Sage Academy in Juno.	в Академії мудреців у Juno.
+Ah, and the Hammer is a weapon,	А, і Hammer — це зброя,
+not one of those smithing tools.	а не ковальський інструмент.
+I'd help you if I could, but...	Я б допоміг, якби міг, але...
+I'm just smart, not strong.	Я просто розумний, а не сильний.
+Let me check.	Дай перевірю.
+Just sight-seeing.	Просто оглядаю визначні місця.
+50,000z - 1 Lottery Ticket	50,000z - 1 лотерейний квиток
+100,000z - 2 Lottery Ticket	100,000z - 2 лотерейні квитки
+150,000z - 3 Lottery Ticket	150,000z - 3 лотерейні квитки
+I understand that it takes	Розумію, що треба подумати,
+some thought to part with an	перш ніж розлучитися з такою
+amount of money like 50,000	сумою, як 50,000
+zeny. Even so, Freya is always	zeny. Утім, Freya завжди
+protecting you, wherever you go~	оберігає тебе, куди б ти не пішов~
+Welcome to our temple!	Ласкаво просимо до нашого храму!
+This isn't enough	Цього недостатньо
+they always leave one	вони завжди лишають одне
+of the windows to the temple	з вікон храму
+unlocked? You spy on the	незачиненим? Ти підглядаєш за
+priests inside. They're always	священниками всередині. Вони постійно
+fighting! Isn't that bad?	сваряться! Хіба це не погано?
+Oh well, they're adults,	Ну, вони дорослі,
+so I dunno. Maybe they...	тож не знаю. Може, вони...
+Mm. Well, I remember that	М-м. Ну, я пам'ятаю, що
+See?	Бачиш?
+Okay, okay.	Гаразд, гаразд.
+^3355FFYou decide that your	^3355FFТи вирішуєш, що твій
+time would be better spent	час краще витратити на
+investigating something else.^000000	дослідження чогось іншого.^000000
+I appreciate that you've	Я ціную, що ти
+Yes, sure.	Так, звісно.
+worships the goddess Freya.	поклоняється богині Freya.
+Let me guess...	Дай угадаю...
+you saw in the Holy Ground.	ти бачив на Святій землі.
+An imitation of Ymir's	Імітація Імира
+the camp at Thor Volcano.	табір біля вулкана Thor.
+Welcome, adventurer.	Ласкаво просимо, шукачу пригод.
+Ah, I've been	А, я вже
+waiting for you.	на тебе чекаю.
+May Freya bless you	Хай благословить тебе Freya
+Ugh...!	Ох...!
+Redeem Lottery Tickets	Обміняти лотерейні квитки
+Temple Information	Відомості про храм
+Fine. You really	Гаразд. Ти справді
+want to exchange your	хочеш обміняти свої
+Lottery Tickets? It's my job	лотерейні квитки? Моя робота —
+to ask and make sure, you	спитати й переконатися,
+know, in case you were saving	знаєш, раптом ти беріг
+them for some weird reason.	їх із якоїсь дивної причини.
+You can redeem your	Обміняти лотерейні
+Lottery Tickets at any	квитки можна будь-коли,
+time, so please visit	тож заходь до мене,
+me at your leisure.	коли зручно.
+Go with Freya.	Іди з Freya.
+The Chapel is located	Каплиця розташована
+Our pope's office and chambers	Кабінет і покої нашого Папи
+are upstairs. You can only go	нагорі. Туди можна пройти,
+there if you have special	лише якщо маєш особливий
+authorization.	дозвіл.
+You come to a temple	До храму приходять
+to pray, not to look	молитися, а не
+around. Or chit-chat	роззиратися. Чи балакати
+with the priestesses	з жрицями, як-от зі
+like me. Don't forget it.	мною. Не забувай про це.
+The offices for the High	Кабінети Первосвящеників
+Priests are located on each	розташовані з обох
+side of the hallway. However,	боків коридору. Однак
+you can only enter if you've	увійти можна, лише якщо тобі
+been permitted beforehand.	заздалегідь дозволили.
+I'm sorry, but the pope	Вибач, але Папа
+is officiating a service	зараз проводить службу.
+now. Please come back	Будь ласка, приходь
+after the service is ended.	після закінчення служби.
+Thank you for asking.	Дякую, що спитав.
+I... I'm sorry.	Я... Вибач.
+High Priest Zhed	Первосвященик Зед
+would like to see	хотів би побачити
+May ask why?	Можна спитати чому?
