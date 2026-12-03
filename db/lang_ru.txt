@@ -60071,3 +60071,603 @@ I am just...I am just having a vision problem.	У меня просто...у меня просто про
 So...what happened to him?	Так...что с ним случилось?
 He's just not feeling	Ему просто не
 well, that's all. All he	очень хорошо, вот и всё. Всё, что
+told me was that he ran	он мне сказал, — что у него
+out of his medicine, and	кончилось лекарство и
+needs some more.	ему нужно ещё.
+Oh, thank God! Okay, well,	О, слава Богу! Ладно, что ж,
+I just ran out of the medicine.	у меня только что кончилось лекарство.
+Morriphen's friend, and get	другом Моррифена, и возьмите
+it from him. He's supposed to	его у него. Он должен
+be in Lighthalzen, somewhere...	быть где-то в Lighthalzen...
+Ugh, excuse me.	Ох, простите.
+Let me sit down for	Дайте мне присесть
+a moment. *Cough!*	на минутку. *Кхе!*
+^3355FFSiria's face grows	^3355FFЛицо Сирии
+pale, and she starts	бледнеет, и она обильно
+to sweat profusely.^000000	потеет.^000000
+Are you feeling	Вам
+alright? You're not	нехорошо? Вы ведь
+sick too, are you?	тоже не больны?
+Oh, no, no... I'm just	О, нет, нет... Я просто
+so worried about Morriphen.	так волнуюсь за Моррифена.
+*Sob* I can't live without him,	*Всхлип* Я не могу жить без него,
+he's everything in the world	он для меня всё
+to me. I owe him everything,	на свете. Я ему всем обязана,
+I have to go see Dono, I hav--	мне нужно к Доно, мне ну--
+You know what? You better	Знаете что? Лучше
+relax and rest here, and I'll	расслабьтесь и отдохните здесь, а я
+go visit this Dono person in	сам навещу этого Доно в
+Lighthalzen. You don't sound	Lighthalzen. Вы не похожи на
+well enough to be traveling.	того, кто может путешествовать.
+I'm... I'm sorry to	Я... Простите, что
+trouble you. But if	беспокою. Но если
+Morriphen can trust you	Моррифен доверил вам
+to come here, then I'll	прийти сюда, то и я
+trust you too. ^333333*Cough*^000000	вам доверюсь. ^333333*Кхе*^000000
+^333333*Sniff*^000000 Please	^333333*Шмыг*^000000 Пожалуйста,
+go to Lighthalzen and	идите в Lighthalzen и
+get ^333333*Cough*^000000 Morriphen's	возьмите ^333333*Кхе*^000000 лекарство Моррифена
+medicine from his friend,	у его друга,
+Dono, as soon as you can.	Доно, как можно скорее.
+Oh, have you met Dono?	О, вы встретились с Доно?
+I'm so grateful for all of	Я так благодарна за всю
+his help. He really is a	его помощь. Он правда
+good friend to Morriphen,	хороший друг Моррифена,
+no matter what he says.	что бы он ни говорил.
+*Cough* I-I'm fine,	*Кхе* Я-я в порядке,
+so please don't worry	так что, пожалуйста, не волнуйтесь
+about me. Just bring the	за меня. Просто отнесите
+medicine to Morriphen as	лекарство Моррифену
+fast as you can for me.	как можно скорее ради меня.
+^3355FFYou gently administered	^3355FFТы осторожно дал
+the medicine to Siria, who	лекарство Сирии, и она
+slow regained consciousness.^000000	медленно пришла в себя.^000000
+Hey, are you alright?	Эй, вы в порядке?
+How are you feeling?	Как себя чувствуете?
+Morriphen asked me to	Моррифен попросил меня
+come here and give you	прийти сюда и сразу дать
+this medicine right away.	вам это лекарство.
+...Ah... I can't...	...А... Я не могу...
+I don't know... I...	Я не знаю... Я...
+Where is...? Oh, it's	Где...? О, это
+you. I think... I think	вы. Кажется... кажется,
+you just saved my life.	вы только что спасли мне жизнь.
+I'm sorry for being a burden...	Простите, что я обуза...
+All I've been is a nuisance	Я лишь мешала
+to both Morriphen and Dono.	и Моррифену, и Доно.
+You don't understand how I've	Вы не понимаете, как я
+destroyed their lives. I just--	разрушила им жизнь. Я просто--
+I just... I just need to relax.	Я просто... Мне просто нужно расслабиться.
+Thank you for everything...	Спасибо за всё...
+Oh, please go back	О, пожалуйста, вернитесь
+to Morriphen and let	к Моррифену и скажите
+him know that I'm much	ему, что мне намного
+better. I don't want him	лучше. Не хочу, чтобы он
+to worry about me!	за меня волновался!
+Oh, welcome~	О, добро пожаловать~
+for helping me and	за то, что помогли мне и
+Morriphen. You've been	Моррифену. Вас правда
+a real godsend, you know?	нам небо послало, знаете?
+[Dono]	[Доно]
+Spit it out, I don't	Выкладывай, у меня
+have all day.	нет целого дня.
+I'm looking for a	Я ищу
+man named Dono.	мужчину по имени Доно.
+Yeah, that's me,	Да, это я,
+but who the heck	но кто ты, чёрт возьми,
+are you, anyway?	такой?
+Oh, I'm just here	О, я просто пришёл
+to get some medicine	взять лекарство
+for Morriphen. Um, his	для Моррифена. Э-э, его
+wife Siria said that	жена Сирия сказала, что
+you would have it?	оно у вас есть?
+Wife? Hurmph! Not likely.	Жена? Хм! Вряд ли.
+Alright, I see. He must've	Ладно, понятно. У него, наверное,
+run out of medicine. Jesus,	кончилось лекарство. Господи,
+they're both still alive? It's	они оба ещё живы? Это
+a miracle that they've both	чудо, что они оба
+lasted this long. Eh, oh well.	так долго продержались. Э, ну что ж.
+It's his own fault his body	Он сам виноват, что его тело
+got messed up. Now let's	испортилось. Теперь
+see how much medicine we	посмотрим, сколько у нас
+got here... Hmm... Dang. This	лекарства... Хм... Чёрт. Это
+isn't good. Hey, you said you	нехорошо. Эй, ты говорил, что
+work for Morriphen, that right?	работаешь на Моррифена, так?
+I have the medicine, but it's	Лекарство у меня есть, но его
+not enough for one person, much	не хватит и на одного, не говоря
+less the two of them. I need you^FFFFFF ^000000 to help me make some more.	уже о двоих. Мне нужно, чтобы ты^FFFFFF ^000000 помог мне сделать ещё.
+Now, listen carefully, these	Итак, слушай внимательно, вот
+are the ingredients I need...	ингредиенты, которые мне нужны...
+Wait, wait, I thought I was	Погодите, погодите, я думал, что
+only getting medicine for	беру лекарство только для
+Morriphen. Are you saying	Моррифена. Вы говорите,
+that his wife Siria needs	что его жене Сирии
+the medicine too?	тоже нужно лекарство?
+Why do you keep calling	Почему ты всё время называешь
+Siria his wife? Yeah, she's	Сирию его женой? Да, она
+sick too. If you met her, you'd	тоже больна. Если бы ты её встретил, то
+see for yourself, right? Well,	сам бы увидел, да? Что ж,
+I'm getting pretty worried about them, so you better hurry this up.	я за них довольно волнуюсь, так что лучше поторопись.
+Go get	Принеси
+^3355FF5 Coal^000000,	^3355FF5 Coal^000000,
+^3355FF5 Brigan^000000,	^3355FF5 Brigan^000000,
+^3355FF5 Cyfar^000000,	^3355FF5 Cyfar^000000,
+^3355FF1 Unripe Apple^000000,	^3355FF1 Unripe Apple^000000,
+^3355FF3 Detrimindexta^000000...	^3355FF3 Detrimindexta^000000...
+...^3355FF20 Shells^000000,	...^3355FF20 Shells^000000,
+^3355FF1 Red Herb^000000,	^3355FF1 Red Herb^000000,
+^3355FF1 Blue Herb^000000,	^3355FF1 Blue Herb^000000,
+^3355FF1 Green Herb^000000,	^3355FF1 Green Herb^000000,
+^3355FF1 White Herb^000000, and	^3355FF1 White Herb^000000, and
+^3355FF1 Yellow Herb^000000.	^3355FF1 Yellow Herb^000000.
+I know this is sudden,	Знаю, это внезапно,
+I know I'm pushing you	знаю, я тебя тороплю,
+hard, but I've got no choice.	но у меня нет выбора.
+If you don't hurry, then	Если не поторопишься, то
+those two will die, simple^FFFFFF ^000000 as that. I'll wait for you here.	эти двое умрут, вот так^FFFFFF ^000000 просто. Я буду ждать тебя здесь.
+Store's closed.	Лавка закрыта.
+Get outta here, and	Уходи отсюда, и
+come back later to	приходи позже
+buy something, got it?	что-нибудь купить, ясно?
+Good, good, you've brought	Хорошо, хорошо, ты принёс
+everything I've asked. Give	всё, что я просил. Дай
+me a moment to process these	мне минутку обработать эти
+materials and make the medicine. ^333333*Sigh*^000000 I used to have assistants	материалы и сделать лекарство. ^333333*Вздыхает*^000000 Когда-то у меня были помощники,
+do this kind of work for me...	которые делали за меня такую работу...
+Back when I used to work for	Когда я работал на
+the Rekenber Corporation, I was	Rekenber Corporation, я был
+a department head! Oh well, it	заведующим отделом! Ну что ж,
+can't be helped now. Ah, it's	ничего не поделаешь. А,
+done. Now, let me test this	готово. Теперь дай мне это
+out before I give it to you.	проверить, прежде чем отдать тебе.
+^3355FFDono reveals that he has	^3355FFДоно показывает, что
+grinded the materials into	перетёр материалы в
+a fine powder. He sprinkles	мелкий порошок. Он насыпает
+a small amount into a glass	немного в стакан
+of water, and the liquid turns	воды, и жидкость синеет,
+blue after he mixes it.^000000	когда он её размешивает.^000000
+Damn! I used the right	Чёрт! Я взял правильные
+proportions! Why isn't it	пропорции! Почему оно не
+working?! Morriphen, I hate	действует?! Моррифен, ненавижу
+you! Grrr...! Hey, kid, I need	тебя! Гррр...! Эй, малый, мне нужно,
+you to help me again!	чтобы ты снова помог!
+Go to the Lighthalzen	Иди к Макки в
+Makkie. Tell him I sent you	Lighthalzen. Скажи, что тебя прислал я
+to get some Red Plant Stem^FFFFFF ^000000 Powder for Morriphen's medicine.	за Red Plant Stem^FFFFFF ^000000 Powder для лекарства Моррифена.
+Look, I know it's a pain,	Слушай, знаю, это морока,
+but hurry and get it for me	но скорее достань его для меня,
+as fast as you can. I need	как можно быстрее. Мне нужна
+that stuff to correct some	эта штука, чтобы убрать некоторые
+chemical impurities in this	химические примеси в этом
+medicine. Go, go now!	лекарстве. Иди, иди уже!
+If you don't hurry and	Если не поторопишься и не
+gather the materials for	соберёшь материалы для
+the medicine, Morriphen	лекарства, у Моррифена
+and Siria are gonna be	и Сирии будут
+in big trouble. Listen	большие проблемы. Слушай
+up, this is what I need...	внимательно, вот что мне нужно...
+Hey, you should be able	Эй, ты должен
+to find Makkie inside the	найти Макки в
+pub across the street. Hurry	пабе через дорогу. Быстрее
+up and bring me some Red	принеси мне от него немного Red
+Plant Stem Power from him.^FFFFFF ^000000 Come on, Morriphen's in trouble!	Plant Stem Powder.^FFFFFF ^000000 Ну же, Моррифен в беде!
+Where is it?!	Где он?!
+Okay, good, you brought	Ладно, хорошо, ты принёс
+it. Huh. This isn't a lot of	его. Хм. Немного
+Red Plant Stem Powder,	Red Plant Stem Powder,
+but this should do. Alright,	но должно хватить. Ладно,
+let's see if it works now.	посмотрим, подействует ли теперь.
+^3355FFDono sprinkles the	^3355FFДоно насыпает
+red powder into the	красный порошок в
+glass of blue water.	стакан синей воды.
+The liquid immediately	Жидкость сразу
+becomes red.^000000	краснеет.^000000
+Great, the medicine is	Отлично, лекарство
+finally ready! By the way,	наконец готово! Кстати,
+how is Makkie doing? I know	как там Макки? Я знаю,
+he's got a big mouth, so did	он тот ещё болтун, так что
+he tell you anything stupid?	он не наговорил тебе глупостей?
+Er, he did mention that	Э-э, он упомянул, что
+both you and Morriphen used	вы с Моррифеном когда-то
+to work together for Rekenber.	вместе работали в Rekenber.
+He did, huh? Yeah, that's	Вот как, а? Да, это
+true. Morriphen and I used	правда. Мы с Моррифеном когда-то
+to be researchers... those	были исследователями... то
+were the best damn days	были лучшие, чёрт побери, дни
+of my life. Afterwards, it	моей жизни. Потом
+pretty much went downhill.	всё покатилось вниз.
+Oh, hell yeah. That dumb	О, ещё бы. Тот глупый
+romanticist Morriphen caused	романтик Моррифен наделал
+huge trouble for the company.	компании огромных проблем.
+It's pretty much his fault that	Из-за него, по сути,
+I got fired from Rekenber.	меня и выгнали из Rekenber.
+Grr! Let's not talk about it!	Гррр! Не будем об этом!
+Just thinking about what	Как только вспомню,
+happened makes me so angry!	что случилось, аж злость берёт!
+I swear, I'd kill him if he wasn't my best friend! Ah, speaking	Клянусь, я бы убил его, если бы он не был моим лучшим другом! А, кстати
+of which, you better get this	о нём, тебе лучше отнести это
+medicine to Morriphen now!	лекарство Моррифену сейчас!
+Right, and don't	Да, и не
+mention anything	говори ему ничего
+I said to him, willya?	из того, что я сказал, ладно?
+If he gets upset, and	Если он расстроится и
+stresses himself to death,	доведёт себя до смерти,
+my work will be for nothing.	моя работа будет напрасной.
+Whoa, what are you still	Ого, что ты всё ещё
+doing here?! Hurry and	здесь делаешь?! Быстрее
+get that medicine over to	неси это лекарство
+Morriphen, or he'll die soon!	Моррифену, а то он скоро умрёт!
+Oh, hey, do you know	О, эй, ты знаешь,
+how Morriphen's doing?	как там Моррифен?
+Tell that jerk to come	Скажи тому придурку заходить
+by more often. He's the	почаще. Он
+only guy that can offer me	единственный, кто может составить мне
+a decent challenge at chess...	достойную конкуренцию в шахматах...
+Hey, store's closed!	Эй, лавка закрыта!
+I'll open when I feel	Открою, когда захочу,
+like it, so until then,	так что до тех пор я
+I'm not selling you	ничего тебе не
+anything! Now, scram!	продаю! А теперь убирайся!
+[Makkie]	[Макки]
+Hi, I'm here to get	Привет, я пришёл за
+some Red Plant Stem	Red Plant Stem
+Powder for Dono. It's	Powder для Доно. Это
+pretty important, actually.	довольно важно, собственно.
+Ah, I see. He must need	А, понятно. Ему, наверное, нужно
+it to prepare medicine for	приготовить лекарство для
+Morriphen and Siria, am	Моррифена и Сирии,
+I right? Okay, just give me	я прав? Ладно, дай мне
+a moment. While you're waiting,^FFFFFF ^000000 go ahead and relax, look around...	минутку. Пока ждёшь,^FFFFFF ^000000 расслабься, осмотрись...
+^3355FFMakkie sifted the powder	^3355FFПока Макки пересыпал порошок
+into a bag for you, you see	в мешочек для тебя, ты видишь
+a picture of Makkie, Dono,	на столе фото Макки, Доно
+and Morriphen wearing white	и Моррифена в белых
+lab coats on the table.^000000	лабораторных халатах.^000000
+Oh, that? Yeah, that was	О, это? Да, это
+taken when Dono, Morriphen	снято, когда мы с Доно, Моррифеном
+and I worked for the	работали в
+Rekenber Corporation. I know	Rekenber Corporation. Знаю,
+they look eccentric, but they're really good guys, trust me.	они кажутся чудаками, но они правда хорошие ребята, поверь.
+Yeah, I used to work under	Да, я, собственно, работал под
+Dono, actually. He was head	руководством Доно. Он возглавлял
+of the Genetic Engineering	Отдел Генной
+Department, and Morriphen	Инженерии, а Моррифен
+was doing other research.	занимался другими исследованиями.
+Those were some good times.	То были хорошие времена.
+Suddenly, me, Dono, and	Как вдруг меня, Доно и
+everyone else working under	всех, кто работал под
+him was just fired! I was new	его руководством, просто уволили! Я был новеньким
+at the time, so I was only able	тогда, так что узнал
+to learn why we were fired much	причину увольнения намного
+later than everyone else.	позже всех.
+It turns out that there	Оказалось, что
+was a fire, possibly arson,	в генетических лабораториях Rekenber
+in the Rekenber genetic labs.	случился пожар, возможно, поджог.
+Dono assumed full responsibility, though everyone who worked for	Доно взял на себя полную ответственность, хотя все, кто работал под
+him just knows he didn't do it.	его руководством, знают, что это не он.
+So that's how we ended	Вот так мы и
+up at our current jobs.	оказались на нынешних работах.
+Strangely enough, Morriphen	Странно, но Моррифен
+disappeared at the same time.	исчез в то же самое время.
+I don't know what happened to^FFFFFF ^000000 him since our days at Rekenber...	Я не знаю, что с ним случилось^FFFFFF ^000000 с тех пор, как мы работали в Rekenber...
+Anyway, when Morriphen	Как бы то ни было, когда Моррифен
+showed up again, he ended up	снова появился, ему
+needing the medicine we're	понадобилось лекарство, которое мы
+making. I sure wish I had a	делаем. Хотел бы я иметь
+best friend like Dono or	такого лучшего друга, как Доно или
+Morriphen. Those two are close.	Моррифен. Эти двое очень близки.
+Yeah, Dono sure is a nice guy.	Да, Доно правда хороший парень.
+He even helped me get this job~	Он даже помог мне устроиться на эту работу~
+Anyway, if you see him, or if	Как бы то ни было, если его увидишь или
+you visit Morriphen, please	навестишь Моррифена, пожалуйста,
+give them my regards. Here you	передай им от меня привет. Вот,
+are: Red Plant Stem Powder.	держи: Red Plant Stem Powder.
+^3355FFYou receive a small bag	^3355FFТы получаешь маленький мешочек
+of Red Plant Stem Powder.^000000	Red Plant Stem Powder.^000000
+Oh! Thanks so much	О! Огромное спасибо
+for the powder. Now,	за порошок. Теперь
+I better hurry and give	мне нужно скорее отдать
+this to Dono. Goodbye~	его Доно. Пока~
+Gosh, I'm so bored~	Ох, как мне скучно~
+I wouldn't even mind	Я даже был бы не против
+having some work to do.	иметь какую-нибудь работу.
+Hm? Shouldn't you hurry	Хм? Разве тебе не стоит поторопиться
+and get that bag of Red	и отнести тот мешочек Red
+Plant Stem Powder to	Plant Stem Powder
+Dono as soon as you can?	Доно как можно скорее?
+Hey, have you seen	Эй, ты видел
+Morriphen and Dono	Моррифена и Доно
+lately? I hope they're	в последнее время? Надеюсь, у них
+doing alright. Maybe	всё в порядке. Может,
+I should go see them	мне стоит скоро к ним наведаться,
+soon, for old time's sake.	вспомнить старые времена.
+Hey, welcome to the	Эй, добро пожаловать в
+Lighthalzen Pub. Relax,	Паб Lighthalzen. Расслабься
+and make yourself at home~	и чувствуй себя как дома~
+[Shede]	[Шеде]
+Yay~ are you talking to me? Yay!	Ура~ ты ко мне? Ура!
+Hey, are you from a different city? Wow, nice to see you!	Эй, ты из другого города? Ого, рада тебя видеть!
+Ever since the airport was built, Hugel has been so busy to welcome tourists and adventurers.	С тех пор как построили аэропорт, Hugel так занят приёмом туристов и искателей приключений.
+I am kind of surprised to see Hugel being so crowded like this,	Меня немного удивляет, что в Hugel так людно,
+but I think that this is a good change for this town.	но, думаю, для этого городка это хорошая перемена.
+At the same time, I have so many customers to serve...	В то же время у меня столько клиентов...
+In fact, I don't even have a time to cht-chat, hohoho.	Собственно, мне даже некогда поболтать, хо-хо-хо.
+I will leave you alone	Не буду тебе мешать
+Oh~ how kind of you! Thank you so much~	О~ как мило с твоей стороны! Огромное спасибо~
+Then can I ask you a favor?	Тогда можно попросить тебя об услуге?
+Uncle Hollun's birthday is coming,	Скоро день рождения дяди Холлуна,
+so I want to make "^3131FFMushroom Flavor Cookies^000000" for him.	так что я хочу испечь для него «^3131FFПеченье с грибным вкусом^000000».
+Unfortunately, I am short of the most important ingredient, the Mushrooms.	К сожалению, мне не хватает самого важного ингредиента — Грибов.
+Ordinary mushrooms don't smell that good, but	Обычные грибы пахнут не очень, но
+"^3131FFMoks Mushrooms^000000" which only grow in Hugel have such appetizing scent.	«^3131FFMoks Mushroom^000000», которые растут только в Hugel, обладают таким аппетитным ароматом.
+So, when they are added to cookies, they enhance the taste of cookies so much better.	Так что если их добавить в печенье, оно становится намного вкуснее.
+Can you please go gather "^3131FF5 Moks Mushroom Solution^000000" from "^3131FFMoks Mushrooms^000000"?	Не соберёшь ли, пожалуйста, «^3131FF5 Moks Mushroom Solution^000000» с «^3131FFMoks Mushroom^000000»?
+You will find the mushrooms in fields near Hugel.	Грибы найдёшь в полях возле Hugel.
+I hope that you will bring their solution as quickly as you can!	Надеюсь, ты принесёшь их раствор как можно скорее!
+In fact, Agette and I am competing with each other for the Hugel's best cookie master position.	Собственно, мы с Ажетт соревнуемся за звание лучшего мастера печенья в Hugel.
+Becoming the best cookie mater is not an easy thing to achieve.	Стать лучшим мастером печенья нелегко.
+Everyone can have the best ingredients and the best cooking utensils,	Каждый может иметь лучшие ингредиенты и лучшую кухонную утварь,
+but that doesn't mean that they can become the best cookie masters.	но это не значит, что каждый станет лучшим мастером печенья.
+You need to know how to harmonize your skills and your senses	Нужно уметь сочетать своё мастерство и чутьё,
+to make the most delicious cookies.	чтобы печь самое вкусное печенье.
+I dare to say that my cookies are the best.	Смею сказать, что моё печенье лучшее.
+However, Agette is also a professional cookie baker.	Однако Ажетт тоже профессиональный пекарь.
+If I hear her name while baking,	Если я слышу её имя, пока пеку,
+it makes me shake my hands in anxiety	у меня от волнения трясутся руки,
+so that I make a mistake to measure the right amount of ingredients.	и я ошибаюсь, отмеряя нужное количество ингредиентов.
+That explains how good she is at baking cookies.	Вот насколько она искусно печёт печенье.
+Still, I am a proud cookie baker, and	И всё же я гордый пекарь, и
+I can hear a voice from deep inside of me saying	я слышу голос из глубины души, который говорит,
+that I cannot be beat by her!	что она меня не победит!
+Can you hear that?	Слышишь?
+Can you hear my inner fighting spirit as a cookie baker?	Слышишь мой внутренний боевой дух пекаря?
+I am going to compete with her	Скоро я буду соревноваться с ней
+for the Hugel's best cookie mater position after a while.	за звание лучшего мастера печенья в Hugel.
+So, I have been doing my best in practicing my skills to win her!	Так что я изо всех сил тренируюсь, чтобы её победить!
+There were many obstacles in my way to become the best cookie baker.	На моём пути к званию лучшего пекаря было много препятствий.
+But, see? I am still here, alive and kicking! I will never give up! In that sense..	Но видишь? Я всё ещё здесь, жива и бодра! Я никогда не сдамся! В этом смысле..
+I am going to challenge on baking ^FF0000Clam Cookies^000000 today!	Сегодня я попробую испечь ^FF0000Печенье с моллюсками^000000!
+I am going to make them taste tangy and unique. I am sure that they will be a great sucess!	Я сделаю его пикантным и необычным. Уверена, оно будет иметь большой успех!
+When you go to the beach, 	Когда пойдёшь на пляж,
+you will find clams near the ferry.	найдёшь моллюсков у пристани.
+Please gather ^3131FF5 Clam Flesh^000000 from the clams.	Пожалуйста, собери ^3131FF5 Clam Flesh^000000 с моллюсков.
+In fact, I gave my heart to a gentleman.	Собственно, я отдала сердце одному джентльмену.
+I think that the time has come to let him know	Думаю, пришло время дать ему знать,
+how I feel about him.	что я к нему чувствую.
+So, I decided to bake special cookies called...	Так что я решила испечь особое печенье под названием...
+...... ^3131FFDevil's Cookies^000000!	...... ^3131FFDevil's Cookies^000000!
+Devil's Cookies?	Devil's Cookies?
+Yes, Devil's Cookies.	Да, Devil's Cookies.
+When you go outside of Hugel, you will find "^3131FFMoks Bugs^000000"	Когда выйдешь за пределы Hugel, найдёшь «^3131FFMoks Bug^000000»,
+hiding in the bushes. They breed in this season, so they are plump with eggs.	которые прячутся в кустах. В это время года они размножаются, так что полны икры.
+When you stew their shells and use the broth to kneed flour,	Если сварить их панцири и замесить муку на этом отваре,
+you can make fresh and crunch cookies.	получится свежее и хрустящее печенье.
+Devil's Cookies are so delicious, so they are rumored to dazzle the eaters with	Devil's Cookies такие вкусные, что, говорят, ослепляют тех, кто их ест,
+the mysteriously crunch texture and the sweetness, and to allure them to hell without them knowing.	загадочной хрусткостью и сладостью и незаметно заманивают их в ад.
+Ah~ I hope that he will like them...	Ах~ Надеюсь, оно ему понравится...
+Would you please help me to bake the cookies? I need 5 Moks Bug Shells~	Не поможешь ли мне испечь печенье? Мне нужно 5 Moks Bug Shell~
+'......I am confused...Does she love him or hate him?'	«......Я озадачен...Она его любит или ненавидит?»
+No, it is fine. Somehow I needed a break, hohoh!	Нет, ничего. Мне как раз нужно было передохнуть, хо-хо!
+Please pick up "^3131FF5 Clams^000000" from a fish trap in the ferry.	Пожалуйста, возьми «^3131FF5 Clam^000000» из ловушки для рыбы на пристани.
+Please bring "^3131FF5 Moks Bug Shells^000000" from outside of Hugel.	Пожалуйста, принеси «^3131FF5 Moks Bug Shell^000000» из-за пределов Hugel.
+Oh! You came back earlier than I thought.	О! Ты вернулся раньше, чем я думала.
+Now, I can bake the Mushroom Flavor Cookies for uncle Hollun.	Теперь я могу испечь Печенье с грибным вкусом для дяди Холлуна.
+Now, I can bake the best cookies of mine and compete with Agette!	Теперь я могу испечь своё лучшее печенье и посоревноваться с Ажетт!
+Now, I can bake Devil's Cookies to confess my love to the gentleman.	Теперь я могу испечь Devil's Cookies, чтобы признаться джентльмену в любви.
+(If he knew what ingredients she used for the cookies,)	(Если бы он знал, из чего она испекла печенье,)
+(I am pretty sure that at least he will remember her face to avoid next time...)'	(я почти уверен, что он хотя бы запомнил бы её лицо, чтобы в следующий раз избегать...)»
+Have you seen Mr. Herico?	Ты видел господина Херико?
+He is a lonesome old man who is staying at Hugel Inn.	Это одинокий старик, который живёт в Гостинице Hugel.
+If you have some time, why don't you go spend some time with him?	Если будет время, почему бы тебе не провести с ним немного времени?
+I know that he will appreciate it.	Я знаю, он это оценит.
+So, how do you like Hugel?	Ну как тебе Hugel?
+It is a peaceful village, isn't it?	Мирная деревня, правда?
+Mr. Herico has an impediment in movement, so he usually stays in his room.	Господин Херико плохо ходит, так что обычно сидит в своей комнате.
+Please go spend some time with him. I know that he will appreciate it.	Пожалуйста, проведи с ним немного времени. Я знаю, он это оценит.
+[Herico]	[Херико]
+Why don't you go take some load off your shoulder first, and come back?	Почему бы тебе сначала не сбросить часть ноши, а потом вернуться?
+The weather is beautiful today. *Sigh* But my body aches too badly to go out...	Сегодня чудесная погода. *Вздыхает* Но тело так болит, что не могу выйти...
+Shede?	Шеде?
+Ah, hello. I heard that recently an airport was built in this town. So, are you from a different city?	А, здравствуй. Я слышал, что недавно в этом городе построили аэропорт. Так ты из другого города?
+I like to see new things...although I don't like this chilly wind.	Я люблю видеть новое...хотя этот холодный ветер мне не по душе.
+How do you like Hugel?	Как тебе Hugel?
+It is a peaceful and beautiful village, although I can tell that it is experiencing a change.	Это мирная и красивая деревня, хотя я вижу, что она меняется.
+Everyone looks happy, and they feel very different than people in the other areas.	Все кажутся счастливыми, и они очень отличаются от людей в других местах.
+So I feel like that I am in a different land.	Так что мне кажется, что я в другой стране.
+Everyone has worries and happyness at the same time.	У каждого одновременно есть и заботы, и счастье.
+You must have travelled many cities of this country,	Ты, наверное, путешествовал по многим городам этой страны
+and have figured out many things on your own.	и многое понял сам.
+I am not so sure.	Не уверен.
+I think that my senses are still working fine.	Думаю, моё чутьё ещё работает хорошо.
+People's eyes tell many things to me.	Глаза людей многое мне говорят.
+Your eyes are telling me your admiration and astonishment	Твои глаза рассказывают мне о твоём восхищении и изумлении
+toward what you have seen in Hugel,	тем, что ты увидел в Hugel,
+which is a totally different experience for you.	потому что это совсем новый для тебя опыт.
+People of Hugel don't question anyone.	Люди Hugel никого не расспрашивают.
+It is an unwritten law of this village.	Это неписаный закон этой деревни.
+That is why I could have been resting in this village without worries.	Поэтому я и мог спокойно отдыхать в этой деревне.
+However, as I see you, I suddenly have an urge to ruminate on my past	Однако, глядя на тебя, я вдруг чувствую желание поразмыслить о своём прошлом,
+that I have never spoken to anyone.	о котором я никому не рассказывал.
+May I have a moment of your time, if you don't mind?	Не уделишь ли мне минутку, если не против?
+Perhaps we will learn something from each other's story.	Возможно, мы чему-то научимся из историй друг друга.
+Then I guess that you have not been deeply impressed by this country.	Тогда, наверное, эта страна тебя не очень впечатлила.
+Haha, alright, that's fine.	Ха-ха, ладно, ничего.
+Oh, am I not?	О, разве нет?
+Haha, I am sorry for hazarding a conjecture.	Ха-ха, прости, что осмелился на догадку.
+Hmm...can you tell me your name once again?	Хм...скажешь своё имя ещё раз?
+However, before I tell you my stories, I would like to ask you something. Do you mind?	Однако прежде чем рассказать свои истории, я хотел бы кое-что у тебя спросить. Не против?
+As you see, ever since an airport was built in this Hugel, many strangers are coming in and going out this village.	Как видишь, с тех пор как в Hugel построили аэропорт, в эту деревню приезжает и уезжает много чужаков.
+It may be a good change for Hugel, so that more people will know about its existence.	Может, это хорошая перемена для Hugel, чтобы больше людей узнали о его существовании.
+However, I have this bad feeling about the airport and airships.	Однако у меня плохое предчувствие насчёт аэропорта и воздушных кораблей.
+I do not think that this country is not extending their airlines only for the transportation purposes.	Не думаю, что эта страна расширяет свои авиалинии только ради перевозок.
+Did you know that more and more people are using the ferry after the airport was built?	Ты знал, что с тех пор как построили аэропорт, всё больше людей пользуется паромом?
+Can't you see the reason of my doubt?	Разве не видишь причины моих сомнений?
+Please find out the secret about the airship and the island.	Пожалуйста, выясни тайну воздушного корабля и острова.
+Then I will tell you my stories.	Тогда я расскажу тебе свои истории.
+I hope that you will do your best to find out the secret.	Надеюсь, ты изо всех сил постараешься раскрыть тайну.
+Welcome back. I have been waiting for you with eager anticipation to hear about the secret.	С возвращением. Я с нетерпением ждал, чтобы услышать о тайне.
+Now, please tell me what you have found out.	А теперь, пожалуйста, расскажи, что ты выяснил.
+- You told him what you have seen and heard from the Odin Shirine, -	- Ты рассказал ему, что видел и слышал в Odin Shrine, -
+- such as Giantes, Ymir's Heart and Rekenber. -	- в том числе о Giantes, Ymir's Heart и Rekenber. -
+Rekenber...So, they have expanded	Rekenber...Значит, они распространили
+their power even to this small village, Hugel.	свою власть даже на эту маленькую деревню, Hugel.
+Do you know about them?	Вы о них знаете?
+Of course, I know them too well.	Конечно, я знаю их слишком хорошо.
+Thank you so much for your effort.	Огромное спасибо за твои усилия.
+I am afraid that your dangerous journey has not been ended.	Боюсь, твоё опасное путешествие ещё не окончено.
+Well, this is time for me to tell you my story.	Что ж, теперь мне пора рассказать свою историю.
+I hope that you will enjoy it.	Надеюсь, она тебе понравится.
+Hmm...I don't know where to start.	Хм...не знаю, с чего начать.
+As you know, we have bionic machines called	Как ты знаешь, у нас есть бионические машины под названием
+^FF0000Guardians^000000.	^FF0000Guardian^000000.
+We are using Guardians to protect important facilities	Мы используем Guardian, чтобы охранять важные объекты
+or to avoid meaningless murders.	или избегать бессмысленных убийств.
+Have you ever thought about how the people in old times	Ты когда-нибудь задумывался, как люди в давние времена
+would protect their important facilities without guardians?	охраняли важные объекты без guardian?
+Perhaps, they hired many men to do that?	Может, нанимали много людей?
+For the longest time, Schwaltzvalt Republic had had	Очень долго в Республике Schwartzvald были
+^3131FFMercenary Soldiers^000000 who exchanged their lives	^3131FFНаёмные Солдаты^000000, которые меняли свои жизни
+with the good money, and they used to take care of	на хорошие деньги и когда-то выполняли
+all the dirty jobs in the past.	всю грязную работу.
+They lost their jobs when Rekenber successfully invented and publicized guardians.	Они потеряли работу, когда Rekenber успешно изобрела и представила guardian.
+Guardians were made for humans, but sadly it was the worst thing that could happen to them.	Guardian создали для людей, но, к сожалению, для них это было худшее, что могло случиться.
+As they lost their jobs to guardians, they rose in rebellion called ^FF0000Mercenary Rebellion^000000.	Потеряв работу из-за guardian, они подняли восстание под названием ^FF0000Восстание Наёмников^000000.
+This Mercenary Rebellion was greatly responded to by the public.	Восстание Наёмников нашло большой отклик в обществе.
+However, they lost people's trust by choosing ^3131FFa violent method^000000	Однако они потеряли доверие людей, выбрав ^3131FFнасильственный путь^000000
+to fight, instead of appealing to the public in a convincible way.	борьбы, вместо того чтобы убедительно обратиться к обществу.
+In other words, they lost their game by making a critical mistake.	Другими словами, они проиграли, совершив критическую ошибку.
+Ever since their rebellion was failed,	С тех пор как их восстание потерпело поражение,
+survivors of the rebellion have disappeared beyond history.	выжившие исчезли из истории.
+Not only that, they held a fight with guardians in	Мало того, они сражались с guardian в
+^FF0000the Sage Varmunt's birthplace^000000	^FF0000родном доме Мудреца Вармунта^000000,
+which was our proud national treasure!	который был нашим гордым национальным достоянием!
+So the house was completely destroyed by the battle, and	Так что дом полностью разрушили в бою, и
+since then, no one knows where Sage Varmunt is.	с тех пор никто не знает, где Мудрец Вармунт.
+Sage Varmunt.....!	Мудрец Вармунт.....!
+Oh...I must have been really upset about it.	О...наверное, я правда из-за этого расстроился.
+To be honest with you,	Честно говоря,
+Sage Varmunt is partially responsible on guardians.	Мудрец Вармунт частично ответственен за guardian.
+You know that he was the one	Знаешь, это он
+who created their motive power.	создал их движущую силу.
+It is riduculous that the mercenary soldiers were trying to	Смешно, что наёмные солдаты пытались
+make their revenge on Sage Varmunt	отомстить Мудрецу Вармунту
+for inventing guardians, you know.	за изобретение guardian, знаешь.
+But, it is understandable because they lost their jobs to guardians.	Но это понятно, ведь они потеряли работу из-за guardian.
+I heard about the Mercenary Rebellion after everything was ended,	Я услышал о Восстании Наёмников, когда всё уже закончилось,
+so there was nothing that I could do about Sage Varmunt.	так что ничего не мог сделать для Мудреца Вармунта.
+He disappeared, and I couldn't figure out more	Он исчез, и я не смог узнать больше,
+than what I found from his birth place...so...	чем то, что нашёл в его родном доме...так что...
+I came to Hugel and settled down here.	Я приехал в Hugel и поселился здесь.
+I tried to find at least a little bit of his documents from his laboratory...	Я пытался найти хоть немного его документов в лаборатории...
+but everything was gone...huh?	но всё исчезло...а?
+Hold on, I just remember something very important!	Погоди, я только что вспомнил что-то очень важное!
+Where are all of his research documents?	Где все его исследовательские документы?
+No...did mercenary soldiers took them or...possibly dispose them?	Нет...неужели наёмные солдаты их забрали или...возможно, уничтожили?
+Damn it! I am so stupid! Grrr...	Чёрт побери! Какой я дурак! Гррр...
+How couldn't I think about this earlier?	Как я не подумал об этом раньше?
+I have to take a long time to remember everything	Мне понадобится много времени, чтобы вспомнить всё
+about the incident, but you must understand	о том случае, но ты должен понимать,
+that this is an extremely important matter.	что это чрезвычайно важное дело.
+Mercenary Rebellion was a huge issue back then.	Восстание Наёмников тогда было огромным событием.
+Hopefully, there will be at least one news reporter	Надеюсь, найдётся хоть один репортёр,
+who remembers about the rebellion.	который помнит о восстании.
+Please go to Lighthalzen and find a news reporter	Пожалуйста, иди в Lighthalzen и найди репортёра,
+who still remembers about the rebellion.	который до сих пор помнит о восстании.
+If you find him, please ask him if he knows whereabouts of the rebellion survivors,	Если найдёшь его, спроси, знает ли он, где выжившие после восстания,
+so that you can find out what happened to Sage Varmunt and his research documents.	чтобы ты смог выяснить, что случилось с Мудрецом Вармунтом и его исследовательскими документами.
+Did you find Sage Varmunt's research documents?	Ты нашёл исследовательские документы Мудреца Вармунта?
+Well, about the documents...	Что ж, насчёт документов...
+I ate them.	Я их съел.
+Rekenber has taken them into their possession.	Rekenber забрала их себе.
+Hahaha! That's funny!	Ха-ха-ха! Смешно!
+No, it is not funny.	Нет, не смешно.
+Then...SPIT THEM OUT!	Тогда...ВЫПЛЮНЬ ИХ!
+SPIT THEM OUT!	ВЫПЛЮНЬ ИХ!
+I SAID, SPIT THEM OUUUUUT!	Я СКАЗАЛ, ВЫПЛЮНЬ ИХ НАРУ-У-У-ЖУ!
+Err...I was just kidding...	Э-э...я просто шутил...
+Haha, the first part was funny,	Ха-ха, первая часть была смешной,
+but the second part was kind of scary, you know?	а вторая немного страшной, знаешь?
+So, tell me, where are all of his research documents?	Так скажи, где все его исследовательские документы?
+It was expected.	Этого следовало ожидать.
+What do you have in mind?	Что вы задумали?
+First, I think that I should inform you about my true identity.	Сначала, думаю, мне следует раскрыть тебе, кто я на самом деле.
+I may now be an old man whose days are numbered,	Может, теперь я старик, чьи дни сочтены,
+but I used to work at ^3131FFthe Ymir's Heart imitation research department	но когда-то я работал в ^3131FFотделе исследований имитации Ymir's Heart
+ in Regenschirm laboratory^000000 under Sage Varmunt's supervision.	 в лаборатории Regenschirm^000000 под руководством Мудреца Вармунта.
+You look very surprised.	Ты кажешься очень удивлённым.
+Does it mean that you are the one	Значит, это вы
+who created the Ymir's Heart imitation?	создали имитацию Ymir's Heart?
+Well, I was a mere assistant of Sage Varmunt,	Что ж, я был лишь помощником Мудреца Вармунта,
+so I can't say that I created it.	так что не могу сказать, что создал её.
+Rekenber has been secretly gathering ^FF0000Ymir's Heart Pieces^000000.	Rekenber тайно собирает ^FF0000Ymir's Heart Piece^000000.
+They are very obsessed with Ymir's Heart Pieces,	Они очень одержимы Ymir's Heart Piece,
+and I guess that it is because of the enormous power that the heart pieces possess within..	и, наверное, из-за огромной силы, которую эти осколки сердца содержат в себе..
+However, the power of the original heart pieces	Однако сила настоящих осколков сердца
+are too strong for humans to control.	слишком велика, чтобы люди могли её контролировать.
+Thus, it is not fiseable to manipulate the power	Так что использовать эту силу
+as energy sources.	как источник энергии невозможно.
+That is why ^3131FFthe imitations of Ymir's Heart	Поэтому и создали ^3131FFимитации Ymir's Heart
+Pieces^000000 have been created.	Piece^000000.
+We, researchers including Sage Varmunt, endeavoured	Мы, исследователи вместе с Мудрецом Вармунтом, приложили
+our effort in studying and analyzing the revolutionary energy source	все усилия, изучая и анализируя этот революционный источник энергии
+And our effort has gained a fruitful result; the Imitations of Ymir's Heart Piece.	И наши усилия дали плодотворный результат — Имитации Ymir's Heart Piece.
+With the invention, we could create guardians.	Благодаря этому изобретению мы смогли создать guardian.
+We were so happy for the fact that we	Мы были так счастливы, что
+finally made our dream come true.	наконец осуществили свою мечту.
+But, Sage Varmunt was against the idea of using guardians	Но Мудрец Вармунт был против использования guardian
+for militant purposes, and I heard that he also participated	в военных целях, и я слышал, что он также участвовал
+in the Mercenary Rebellion.	в Восстании Наёмников.
+- You told him what you knew about the Mercenary Rebellion. -	- Ты рассказал ему, что знаешь о Восстании Наёмников. -
+Hmm...now I see.	Хм...теперь понятно.
+After we succeeded in creating the imitations of Ymir's Heart Piece,	После того как нам удалось создать имитации Ymir's Heart Piece,
+Sage Varmunt looked pretty depressed for some reason.	Мудрец Вармунт почему-то казался довольно подавленным.
+After all, he left the laboratory and said that ^3131FFby him	В итоге он покинул лабораторию и сказал, что ^3131FFесли он
+staying with Regenschirm laboratory	останется в лаборатории Regenschirm,
+will make everyone miserable^000000.	все будут несчастны^000000.
+I still don't figure out why he said that.	Я до сих пор не понимаю, почему он так сказал.
+He was a really great scholar.	Он был правда великим учёным.
+He always tried to use his knowledge in science for humankind.	Он всегда старался использовать свои научные знания на благо человечества.
+As expected, after Sage Varmunt left Regenschirm,	Как и следовало ожидать, после того как Мудрец Вармунт покинул Regenschirm,
+almost every research process started stagnating.	почти все исследования начали буксовать.
+Even many projects were canceled or postponed.	Многие проекты даже отменили или отложили.
+The upper management were threatened by the phenomenon,	Руководство испугалось этого явления,
+so they yelled at people to ^FF0000continue	так что они кричали на людей, чтобы ^FF0000продолжали
+with their research by all means^000000.	исследования любой ценой^000000.
+They even allowed people to experiment	Они даже разрешили людям ставить опыты
+on anything that is alive.	на чём угодно живом.
+That gave me a reason to leave Regenschirm.	Это дало мне причину покинуть Regenschirm.
+Rekenber will do anything to achieve their goals.	Rekenber пойдёт на всё, чтобы достичь своих целей.
+They have become too powerful to just be considered a big corporation.	Они стали слишком могущественными, чтобы считаться просто крупной корпорацией.
+That was why they founded the "Bio Lab"	Поэтому они и основали «Bio Lab»,
+in order to continue with their research without Sage Varmunt.	чтобы продолжать исследования без Мудреца Вармунта.
+What? "Bio Lab"? I didn't image that they could	Что? «Bio Lab»? Я и представить не мог, что они
+even think of that! I can't express enough of my resentment toward them!	даже такое задумают! Не могу выразить всего своего возмущения!
+Science is to benefit humankinds,	Наука должна приносить пользу человечеству,
+not to harm them. I think that something must be done.	а не вред. Думаю, нужно что-то делать.
+Can you bring me a glass of water?	Можешь принести мне стакан воды?
+Can you guess what I am thinking right now?	Догадываешься, о чём я сейчас думаю?
+I am thinking about ^3131FFdestroying Regenschirm^000000.	Я думаю об ^3131FFуничтожении Regenschirm^000000.
+Rekenber has become as powerful as this Schwaltzvalt Republic.	Rekenber стала такой же могущественной, как эта Республика Schwartzvald.
+I don't think that I could destroy the entire corporation.	Не думаю, что я смог бы уничтожить всю корпорацию.
+But even if I could, it could also lead to the fall of my country,	А если бы и смог, это могло бы привести к падению моей страны,
+because that's who big Rekenber means to this country.	потому что вот что большая Rekenber значит для этой страны.
+So, instead, I am thinking to destroy "Regenschirm".	Так что вместо этого я думаю уничтожить «Regenschirm».
+Because the laboratory may not be as big as the corporation,	Потому что лаборатория, может, и не такая большая, как корпорация,
+but at the same time, it has a great meaning to them.	но в то же время имеет для них большое значение.
+I want to stop their inhumane and dangerous practice in research.	Я хочу остановить их бесчеловечные и опасные опыты.
+...*Sigh*...Unfortunately, I do not possess any power to	...*Вздыхает*...К сожалению, у меня нет силы,
+proceed with my plan. Thus, I need your help, desperately.	чтобы осуществить мой план. Так что мне крайне нужна твоя помощь.
+Let me hear your opinion.	Дай услышать твоё мнение.
+Will you join me in destroying Regenschirm?	Ты присоединишься ко мне, чтобы уничтожить Regenschirm?
+Sorry, I won't.	Простите, нет.
+Yes, I will.	Да, присоединюсь.
+I respect your decision since this is not something	Я уважаю твоё решение, потому что это не то,
+that is okay for you to make a quick judgement.	что можно решать в спешке.
+I appreciate everything that you have done for me so far.	Я ценю всё, что ты до сих пор для меня сделал.
+And if you change your mind, feel free to come back any time.	И если передумаешь, возвращайся когда угодно.
+I knew that you are too righteous to	Я знал, что ты слишком справедлив, чтобы
+neglect lies and injustice.	мириться с ложью и несправедливостью.
+I have seen that through your eyes.	Я видел это в твоих глазах.
+I don't know how much we can achieve with this mission,	Не знаю, чего мы сможем достичь этой миссией,
+but it is very meaningful for us to at least try.	но очень важно хотя бы попытаться.
+Let's discuss further what we should do.	Обсудим дальше, что нам делать.
