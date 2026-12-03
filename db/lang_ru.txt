@@ -51371,3 +51371,603 @@ Our weapon and armor budget is always gone after Takuyaka visits a buffet... Why
 [Nysurea]	[Нисурея]
 Hm? I'm surprised that someone around here is still alive.	Хм? Удивительно, что здесь кто-то ещё жив.
 I'm beginning to think all my comrades have been killed by the monsters here...	Я уже начинаю думать, что всех моих товарищей поубивали здешние монстры...
+Having a	Тебе
+tough time?	тяжело?
+Even though you're pretty strong, sooner or later you might need a reprieve. I can send you back to Alberta right now if you want.	Хоть ты и довольно сильный, рано или поздно тебе может понадобиться передышка. Если хочешь, я могу отправить тебя обратно в Alberta прямо сейчас.
+Yes, Help me.	Да, помоги мне.
+Okay then, let me activate this teleport thingee donated to us by Kafra Corporation...	Ладно, сейчас включу эту телепортирующую штуковину, которую нам подарила Kafra Corporation...
+Ah, that's the spirit! You should be careful though. And if you see any other of my comrades, let them know I'm here, would you?	А, вот это дух! Но будь осторожен. И если увидишь кого-то ещё из моих товарищей, скажи им, что я здесь, ладно?
+Well, good luck!	Что ж, удачи!
+You look lost! If you stick around here, well, the monsters will probably get the best of you sooner or later.	Ты кажешься потерявшимся! Если останешься здесь, ну, монстры рано или поздно тебя одолеют.
+[Nyusurea]	[Нисурея]
+You'll need it!	Она тебе понадобится!
+You look calm and collected. If all our soldiers were as strong as you, we probably would not have been scattered.	Ты кажешься спокойным и собранным. Если бы все наши солдаты были такими сильными, как ты, нас бы, наверное, не раскидало.
+I have dreams of becoming a great knight, but since our 'leader' is all plump and no brains, we're stuck in this predicament.	Я мечтаю стать великим рыцарем, но поскольку наш «командир» сплошной жир и никаких мозгов, мы застряли в этой передряге.
+Anyway, be careful in this third level of Turtle Island. A lot of our men were annihilated when they went to explore the East and North sides, so be careful!	Как бы то ни было, будь осторожен на этом третьем уровне Turtle Island. Много наших людей погибло, когда пошли исследовать Восточную и Северную стороны, так что осторожно!
+[Iromo]	[Иромо]
+But... this world is...	Но... этот мир...
+What a big world... Not just humans...	Какой большой мир... Не только люди...
+Other lifeforms just like us...	Другие формы жизни, такие как мы...
+Where could they be?...	Где же они могут быть?...
+...Their lives.. and...	...Их жизни.. и...
+Their kingdom... and land...	Их королевство... и земля...
+Where could they be...	Где же они могут быть...
+If they exist, that'd be great...	Если они существуют, было бы чудесно...
+No... they must exist...	Нет... они должны существовать...
+I wish one day... one day I can go there...	Хотел бы я когда-нибудь... когда-нибудь туда попасть...
+If it's too painful...	Если это слишком больно...
+It's better if I don't...	Лучше я не буду...
+-Silent pause-	-Молчаливая пауза-
+-And tells him of the journeys-	-И рассказываешь ему о странствиях-
+-Adventures, joy, sorrow, and loss-	-Приключения, радость, печаль и потери-
+-One by one to the boy-	-Одно за другим мальчику-
+-Fighting monsters, and winning-	-Сражения с монстрами и победы-
+-Coming across many people, and-	-Встречи со многими людьми и-
+-leaving them, and tells of many other things-	-расставания с ними, и рассказываешь многое другое-
+-As much as possible, to the boy.-	-Как можно больше, мальчику.-
+-Much has happened, and-	-Многое случилось, и-
+-There were many dangers, but in the end-	-Было много опасностей, но в итоге-
+-Happy things outweighs the bad,-	-Счастливого больше, чем плохого,-
+-What I have received is more than what I have lost.-	-Получил я больше, чем потерял.-
+-I try hard to convey this message to Iromo.-	-Я изо всех сил стараюсь донести это до Иромо.-
+...So in the end...	...Значит, в итоге...
+You just want me... to go outside...	Ты просто хочешь... чтобы я вышел наружу...
+Am I right...	Правда ведь...
+It's true, you'll get more than you pay.	Это правда, получишь больше, чем отдашь.
+...But now... I am not going outside.	...Но сейчас... я не выйду.
+I am still afraid...	Мне всё ещё страшно...
+Even if I don't go out right now,	Хоть я и не выйду прямо сейчас,
+I will still... make an effort to do so.	я всё же... постараюсь это сделать.
+One day, I will surely become...	Когда-нибудь я непременно стану...
+..An adventurer... and do many, many things.	..Искателем приключений... и сделаю много-много всего.
+The world is big, there are many things...	Мир большой, там много всего...
+I have not seen yet. Yes... I want to...	чего я ещё не видел. Да... Я хочу...
+...see them all.	...увидеть всё.
+To go on an adventure with my friends,	Отправиться в приключение с друзьями,
+I would still rather stay here.	Я всё же лучше останусь здесь.
+I would still rather stay here quietly and safely.	Я всё же лучше останусь здесь тихо и безопасно.
+Alright...go away. I know...	Ладно...уходи. Я знаю...
+I know what you want to say...what an annoyance...	Я знаю, что ты хочешь сказать...как надоедливо...
+-You don't give up, and continue to-	-Ты не сдаёшься и продолжаешь-
+-tell of the stories-	-рассказывать истории,-
+-shared with friends.-	-пережитые с друзьями.-
+-You tell of the truth.-	-Ты рассказываешь правду.-
+-Someone met long ago,-	-Кто-то, кого встретил давно,-
+-Suddenly leaves,-	-Вдруг уходит,-
+-and finally reunited, but-	-и наконец вы снова вместе, но-
+-because of the cruel fate-	-из-за жестокой судьбы-
+-he dies in this tragedy.-	-он погибает в этой трагедии.-
+-In the end, it's all a tragedy...-	-В итоге, это всё трагедия...-
+-But you emphasize -	-Но ты подчёркиваешь-
+-Even though the ending is tragic,-	-Хоть конец и трагичен,-
+-A beautiful friendship-	-Прекрасная дружба-
+-Will not disappear because of that.-	-Из-за этого не исчезнет.-
+...Thank you for telling me...	...Спасибо, что рассказал...
+They are great friends...	Они замечательные друзья...
+...And? ...What do you...	...И? ...Что ты...
+Want to say to me this time...	Хочешь мне сказать в этот раз...
+You've told me many stories...	Ты рассказал мне много историй...
+...How about one of your own?	...А как насчёт твоей собственной?
+Friendship cannot be forgotten.	Дружбу нельзя забыть.
+To have that kind of friends and that kind of friendship...	Иметь таких друзей и такую дружбу...
+You need to get out of your house and see the world.	Тебе нужно выйти из дома и увидеть мир.
+Though you changed a story... but...	Хоть ты и сменил историю... но...
+You're still talking about this...	Ты всё равно об этом...
+To be honest, the other kids miss you.	Честно говоря, другие дети по тебе скучают.
+...Him? ...Miss me? That's...	...Он? ...Скучает по мне? Это...
+Something from a long time ago...	Что-то давно прошедшее...
+There are many things you don't know yet.	Есть много того, чего ты ещё не знаешь.
+Don't you think it's a waste to stay home?	Разве не жаль сидеть дома?
+In order to find safety, you would give up fun adventures?	Ради безопасности ты откажешься от весёлых приключений?
+That's too bad. Change is a very fun thing.	Жаль. Перемены — это очень весело.
+...Change...	...Перемены...
+Is fun...?	Это весело...?
+Outside this city and this kingdom, there is a bigger world.	За пределами этого города и этого королевства есть больший мир.
+Since it's so big, there are many fun things.	Раз он такой большой, там много интересного.
+Really...? Other than Alberta, and Rune-Midgarts...?	Правда...? Кроме Alberta и Rune-Midgarts...?
+There are other places...?	Есть и другие места...?
+But... there will also be many troubles...	Но... там будет и много неприятностей...
+Isn't that true... I can't relax...	Разве нет... Я не смогу расслабиться...
+I... don't like those...	Я... такого не люблю...
+Alright... go away. I know...	Ладно... уходи. Я знаю...
+I know what you want to say... what an annoyance...	Я знаю, что ты хочешь сказать... как надоедливо...
+...You really are annoying...	...Ты правда надоедливый...
+What exactly do you want from me...?	Чего именно ты от меня хочешь...?
+A long time ago... I had a friend just like you.	Когда-то давно... у меня был друг, совсем как ты.
+I met him when I went out to play...	Я встретил его, когда вышел поиграть...
+He must've forgotten all about me...	Он, наверное, совсем обо мне забыл...
+Nevermind... it's not unexpected...	Неважно... это не удивительно...
+...What... Right now, I...	...Что... Сейчас я...
+I don't want to... hear anything...	Я не хочу... ничего слышать...
+Go away...	Уходи...
+...What is it... this time...?	...Что... в этот раз...?
+A story about a pair of siblings.	История о двух братьях.
+-Tell him about Kazien and Lyozien.-	-Расскажи ему о Казиене и Лиозиене.-
+-Because of ill fate,-	-Из-за злой судьбы-
+-They were born to do illegal tasks-	-Они родились, чтобы выполнять незаконные дела-
+-But the innocent Lyozien-	-Но невинный Лиозиен-
+-Trusted his brother...-	-Доверял своему брату...-
+-And even though Kazien has become-	-И хоть Казиен стал-
+-a criminal, but as an older brother-	-преступником, но как старший брат-
+-He hopes to take good care of his younger brother.-	-Он надеется хорошо заботиться о младшем брате.-
+-This is a story from far away,-	-Это история из далёких краёв,-
+-But because you have seen it with your own eyes,-	-Но поскольку ты видел её своими глазами,-
+-You can clearly express-	-Ты можешь ясно передать-
+-Your feelings.-	-Свои чувства.-
+-This story must be able to-	-Эта история непременно-
+-Stir up the interest of-	-Пробудит интерес-
+-Iromo, who has always wanted a brother.-	-Иромо, который всегда хотел иметь брата.-
+I see...They were great siblings...	Понятно...Они были замечательные братья...
+Tragic...but also beautiful.	Трагично...но и прекрасно.
+If only...I can be the protagonist...	Если бы...я мог быть героем...
+..in such a story...	..такой истории...
+...But...I'm an only child...	...Но...я единственный ребёнок...
+...So there's nothing I can do...	...Так что ничего не поделаешь...
+You don't need to be related by blood to be brothers.	Чтобы быть братьями, не обязательно быть родными по крови.
+You can find make of these brothers outside.	Таких братьев можно найти снаружи.
+...Outside?...	...Снаружи?...
+But if you stay at home, nothing will change.	Но если сидеть дома, ничего не изменится.
+...What... So it's all my fault...	...Что... Значит, это всё моя вина...
+What you want to say...	То, что ты хочешь сказать...
+...is always the same...	...всегда одинаковое...
+Get out... I'm not in the mood...	Уходи... Я не в настроении...
+...I'm not in a good mood, get out...	...Я не в духе, уходи...
+You never give up, don't you?	Ты никогда не сдаёшься, да?
+What are you trying to say?	Что ты пытаешься сказать?
+It is frustrating. But...	Это досадно. Но...
+Why do you care about me so much?	Почему ты так обо мне беспокоишься?
+Really, its not that bad...	Правда, не всё так плохо...
+I wish I could have a sister like you.	Хотел бы я иметь такую сестру, как ты.
+I wish I could have a brother like you.	Хотел бы я иметь такого брата, как ты.
+Do you have any stories about siblings?	У тебя есть истории о братьях и сёстрах?
+What? Anything to say?	Что? Есть что сказать?
+Seriously!	Серьёзно!
+Just leave me alone.	Просто оставь меня в покое.
+Thank you for caring...	Спасибо за заботу...
+But that is ok...No thanks...	Но не надо...Нет, спасибо...
+Oh, you made the furious cat	О, ты прогнал злого кота
+go away from the village?	из деревни?
+...Oh, you did..Thanks!	...О, прогнал..Спасибо!
+But, I am still scared of	Но я всё ещё боюсь
+being outside.	быть снаружи.
+I would rather stay at home.	Я лучше посижу дома.
+Thank you for being helpful.	Спасибо, что помогаешь.
+But, no thanks.	Но нет, спасибо.
+If I go out, I will see the scary cat.	Если я выйду, то увижу страшного кота.
+He will bite me..and	Он меня укусит..и
+scratch me again.	снова поцарапает.
+I should stay at home.	Мне лучше сидеть дома.
+...Huh? This smell...	...А? Этот запах...
+This is the one I like the most.	Это то, что я люблю больше всего.
+Ha Ha!	Ха-ха!
+But..my mom is beside me.	Но..мама рядом.
+(Wink, Wink)	(Подмиг, подмиг)
+...Thanks! I need to hide this.	...Спасибо! Мне нужно это спрятать.
+Anyway, thank you!	Как бы то ни было, спасибо!
+It smells so good.	Так вкусно пахнет.
+Huh?? If I go out,	А?? Если я выйду,
+then can I get these things?	то смогу получить эти вещи?
+But... I'm scared...	Но... Мне страшно...
+I am scared. If I go out...	Мне страшно. Если я выйду...
+No, I don't want to get hurt again.	Нет, я не хочу снова пострадать.
+Again?	Снова?
+...there is a weird cat that can walk on two feet.	...есть странный кот, который ходит на двух лапах.
+I like cats so I approached him.	Я люблю котов, так что подошёл к нему.
+Then suddenly he scratched and bit me.	А он вдруг поцарапал и укусил меня.
+I don't want to see the cat again.	Я не хочу снова видеть того кота.
+If I go out, I will see him. It is scary.	Если я выйду, то увижу его. Это страшно.
+... I don't like being outside of the village.	... Я не люблю бывать за пределами деревни.
+Being inside of the house is the best.	Лучше всего — сидеть дома.
+Mother told me that	Мама говорила, что
+I should go out and play	мне нужно выходить играть
+with friends. But I don't	с друзьями. Но я не
+want to go out with them.	хочу с ними гулять.
+It is little bit inconvenient that	Немного неудобно, что
+I can't get delicious food	я не могу достать вкусной еды,
+that grows outside of the village.	которая растёт за пределами деревни.
+I can stand it.	Я это вытерплю.
+But, I can have other food	Но я могу есть другую еду
+instead of the outside food.	вместо той, что снаружи.
+That way I don't have to go out.	Так мне не придётся выходить.
+I like my house and my room.	Я люблю свой дом и свою комнату.
+I don't want to go out.	Я не хочу выходить.
+[Mother]	[Мама]
+Thank you for helping my son.	Спасибо, что помогаете моему сыну.
+But I think we can't do anything	Но, думаю, мы уже ничего не можем
+about him anymore.	с ним поделать.
+Iromo was really active and	Иромо был очень активным и
+curious about the world.	любознательным к миру.
+He wanted to see all the	Он хотел увидеть все
+sights of the world.	чудеса мира.
+But look at him now.	А посмотрите на него теперь.
+He doesn't go out anymore.	Он больше не выходит.
+He is just stuck inside of his room.	Просто сидит в своей комнате.
+He became a timid person.	Он стал робким.
+If he has an argument with me,	Если мы поссоримся,
+he doesn't talk to me for a week.	он неделю со мной не разговаривает.
+You might have	Возможно, вы заставите
+Iromo to talk to you.	Иромо с вами поговорить.
+Oh, I remember	О, я припоминаю,
+what happened last time...	что случилось в прошлый раз...
+One day, Iromo came home	Однажды Иромо пришёл домой
+with tears in his eyes	со слезами на глазах
+And he seemed hurt.	И, казалось, был ранен.
+It was not a big injury.	Рана была несерьёзная.
+I was worried about him so much.	Я так за него волновалась.
+But, he never tells me what happened that day.	Но он так и не рассказал, что случилось в тот день.
+After that day, he hasn't talked to people much and doesn't go out at all.	После того дня он мало с кем говорит и совсем не выходит.
+I hope he tells me what happened that day.	Надеюсь, он расскажет, что случилось в тот день.
+Iromo was such a good boy...	Иромо был таким хорошим мальчиком...
+Hum.. Iromo's favorite?	Хм.. Что любит Иромо?
+Actually he likes all kinds of food.	Вообще он любит любую еду.
+He is not picky about food.	Он не привередлив в еде.
+When he went out with friends,	Когда он гулял с друзьями,
+he spent all his pocket money,	то тратил все карманные деньги,
+but I don't know what he has been eating.	но я не знаю, что он ел.
+Oh, why don't you ask Iromo's friend?	О, почему бы вам не спросить друга Иромо?
+I think he would know about his favorite food.	Думаю, он знает его любимую еду.
+This little boy is my son, Iromo.	Этот мальчик — мой сын, Иромо.
+He used to go out all the time.	Раньше он постоянно гулял.
+He loved playing outside with friends.	Он любил играть на улице с друзьями.
+But, somehow...	Но почему-то...
+he doesn't go out anymore.	он больше не выходит.
+I am so worried about him...	Я так за него волнуюсь...
+What happened to him..?	Что с ним случилось..?
+[Little Boy]	[Мальчик]
+Iromo? He used to like ^FF0000Monster's Feed^000000 and ^FF0000Red Potion^000000.	Иромо? Раньше он любил ^FF0000Monster's Feed^000000 и ^FF0000Red Potion^000000.
+Oh ya and one more thing~!	А, да, и ещё одно~!
+I like Bananas. Haha.	Я люблю Бананы. Ха-ха.
+Yummy! Banana is always delicious!	Вкуснотища! Банан всегда вкусный!
+Bananas are the best fruits ever!	Бананы — лучшие фрукты на свете!
+Thanks for the Banana...	Спасибо за Банан...
+Now I can think about	Теперь я могу подумать,
+what Iromo likes to eat.	что любит есть Иромо.
+He used to like junk food.	Он любил всякую вредную еду.
+You know, cheap and weird tasting snacks...	Ну, знаешь, дешёвые и странные на вкус закуски...
+So he had to hide when he had them.	Так что приходилось прятаться, когда он их ел.
+His mother wouldn't let him	Мама не разрешала ему
+have those kind of snacks...	есть такие закуски...
+So he hid them from her.	Так что он прятал их от неё.
+I don't know why he liked	Не знаю, почему он вообще любил
+those junk foods anyways.	ту вредную еду.
+He usually enjoyed having	Обычно он с удовольствием ел
+Monster's Feed.	Monster's Feed.
+He said it is good	Говорил, что она вкусная
+with Red Potion soup.	с супом из Red Potion.
+He always had a Red Potion and Monster's Feed for his lunch.	На обед у него всегда были Red Potion и Monster's Feed.
+He's got a weird appetite.	У него странные вкусы.
+I can't understand why he liked	Не понимаю, почему он любил
+those foods. He was odd...	ту еду. Он был чудаковатый...
+Anyway, I already told you	Как бы то ни было, я уже рассказал тебе,
+what I know about him.	что о нём знаю.
+So, I am done now.	Так что я всё.
+Let me know if you have more Bananas. Haha.	Скажи, если у тебя ещё будут Бананы. Ха-ха.
+I love Bananas~~!	Я обожаю Бананы~~!
+Huh? What a delicious smell!	А? Какой вкусный запах!
+You brought me Bananas!	Ты принёс мне Бананы!
+Oh, thanks so much!	О, огромное спасибо!
+Let me have them first.	Дай я сначала их съем.
+Chew, chew...	Хрум, хрум...
+Yum Yum...	Ням-ням...
+Wait. Wait...	Погоди. Погоди...
+***Gulp***	***Глоть***
+just a second...	секундочку...
+Wait.	Погоди.
+Banana~banana~	Банан~банан~
+I love bananas~	Я люблю бананы~
+They don't sell bananas in this village...	В этой деревне не продают бананы...
+I am eager to have bananas.	Я так хочу бананов.
+Oh~ you promised!	О~ ты обещал!
+Bring bananas for me~!! I will wait for you!	Принеси мне бананов~!! Я буду ждать!
+I am hugry. We don't have	Я голодный. В этой деревне
+much snack bar in this village.	мало закусочных.
+Huh? Iromo?	А? Иромо?
+Oh, I haven't seen him for a long time...	О, я давно его не видел...
+Hum.. Where is he?	Хм.. Где он?
+Did he move out?	Он переехал?
+Huh? His favorite food?.	А? Его любимая еда?.
+Hum.. What was it..?	Хм.. Что же это было..?
+If I can remember it can you buy me a banana?	Если я вспомню, купишь мне банан?
+Oh, you will buy me a banana?	О, ты купишь мне банан?
+I'll try to remember what Iromo's favorite food is for sure if you bring it to me.	Я непременно постараюсь вспомнить, какая любимая еда Иромо, если ты мне его принесёшь.
+I hope they sell bananas	Надеюсь, здесь продают бананы
+in this village.	в этой деревне.
+Like other nice villages.	Как в других хороших деревнях.
+This village is so boring...	Эта деревня такая скучная...
+What a small village.	Какая маленькая деревня.
+[Trader]	[Торговец]
+Who is this mysterious man?	Кто этот загадочный человек?
+I, the enigmatic and debonair 'Trader?'	Я, загадочный и элегантный «Торговец»?
+Traveling about the Rune-Midgard Continent, with all of his wonderful hats? Nobody knows...	Что путешествует по Континенту Rune-Midgard со всеми своими чудесными шляпами? Никто не знает...
+For what purpose do I collect and trade these hats from all around the world? Choose a hat, get closer to unraveling the mystery...	Зачем я собираю и обмениваю эти шляпы со всего мира? Выбери шляпу — и приблизишься к разгадке...
+ (1) ^3355FFDoctor Band^000000:	 (1) ^3355FFDoctor Band^000000:
+1 Red Bandana + 50 Irons + 1 Cracked Diamond + 3500 Zeny	1 Red Bandana + 50 Irons + 1 Cracked Diamond + 3500 Zeny
+ (2)^3355FFFeather Bonnet^000000:	 (2)^3355FFFeather Bonnet^000000:
+1 Romantic Gent + 300 Feather of Birds + 500 Zeny	1 Romantic Gent + 300 Feather of Birds + 500 Zeny
+ (3) ^3355FFPhantom of Opera^000000:	 (3) ^3355FFPhantom of Opera^000000:
+20 Iron + 1 Singing Plant + 5000 Zeny 	20 Iron + 1 Singing Plant + 5000 Zeny 
+ (4) ^3355FFSakkat^000000:	 (4) ^3355FFSakkat^000000:
+120 Trunks + 10000 Zeny 	120 Trunks + 10000 Zeny 
+ Doctor Band 	 Doctor Band 
+ Feather Bonnet 	 Feather Bonnet 
+ Phantom of Opera 	 Phantom of Opera 
+ Sakkat 	 Sakkat 
+Hm! You don't have a medical license, do you? It's alright, I've heard about a rogue, unlicensed physician who performed medical miracles! But... That might have been a comic book.	Хм! У тебя ведь нет медицинской лицензии? Ничего, я слышал об одном дерзком враче без лицензии, который творил медицинские чудеса! Но... Может, это было в комиксе.
+Oh whatever. Just don't get caught.	Да неважно. Только не попадись.
+You guy~	Ну ты даёшь~
+Check the requirements again.	Проверь требования ещё раз.
+You don't look like an idiot though. So c'mon man, get real.	Ты ведь не похож на дурака. Так что хватит, будь серьёзным.
+Ooh~! You have good fashion sense. I know you've had a hard time collecting this stuff, but this hat is worth it. Take it. All you need now is a fur coat and a cane!	О-о~! У тебя хороший вкус. Знаю, тебе было трудно всё это собрать, но эта шляпа того стоит. Бери. Теперь тебе не хватает только шубы и трости!
+Go check my requirements again. You don't look like an idiot though. C'mon man, get real.	Проверь мои требования ещё раз. Ты ведь не похож на дурака. Хватит, будь серьёзным.
+This one? It's a little bit scary, though it has some sort of romantic quality. What do you think? You like it? Alright, take it, it's yours!	Эта? Она немного жутковатая, хотя в ней есть что-то романтичное. Как думаешь? Нравится? Ладно, бери, она твоя!
+Buffoon. Go check the requirements again. ^3355FFPhantom of Opera^000000 isn't easy to come by. So c'mon man, get real.	Балбес. Проверь требования ещё раз. ^3355FFPhantom of Opera^000000 нелегко достать. Так что хватит, будь серьёзным.
+If you have a chance to visit the Uplander Village, Payon, please go and meet the Sakkat Craftsman.	Если выпадет случай побывать в Деревне Горцев, Payon, пожалуйста, зайди к Мастеру Sakkat.
+He's never sold Sakkat to Traders other than me, since only I can recognize its quality. Due to its rarity, Sakkat has become a very unique and exceptional product. Okay! Take it, it's yours!	Он никогда не продавал Sakkat другим Торговцам, кроме меня, потому что только я могу оценить его качество. Из-за редкости Sakkat стал очень уникальным и исключительным товаром. Ладно! Бери, он твой!
+MORON~ Check my requirements again. C'mon man, you don't look like an idiot, so get real~	БОЛВАН~ Проверь мои требования ещё раз. Хватит, ты ведь не похож на дурака, будь серьёзным~
+- Wait a moment!! -	- Минутку!! -
+- Currently you are carrying -	- Сейчас у тебя с собой -
+- Please store some items into your Kafra storage -	- Пожалуйста, положи часть вещей в хранилище Kafra -
+[Publisher]	[Издательница]
+Hello~!!	Здравствуйте~!!
+Our ^009CFFScroll Publishing Company^000000	Наше ^009CFFИздательство Свитков^000000
+is professionally publishing	профессионально издаёт
+tales.	сказки.
+We established	Мы учредили
+^3163FFMomotaro Field Trip^000000	^3163FFЭкскурсию Момотаро^000000,
+to celebrate ^009CFF<Momotaro Story>^000000 selling over a million copies.	чтобы отпраздновать миллионный тираж ^009CFF<Сказки о Момотаро>^000000.
+Become Momotaro and eliminate	Станьте Момотаро и уничтожайте
+Dokebis, just like in the story!	Dokebi, совсем как в сказке!
+There will also be rewards.	Будут и награды.
+What is Momotaro Story?	Что такое Сказка о Момотаро?
+I want to try!	Хочу попробовать!
+I'm busy right now...	Я сейчас занят...
+Eh~!? How can you not know about	Э~!? Как можно не знать
+Momotaro? Don't they have this	Момотаро? Разве в Rune-Midgard нет
+tale in Rune-Midgard?? Well...	этой сказки?? Что ж...
+Let me tell you the story.	Позвольте рассказать.
+Long ago, there lived an old married couple. They were happy, but didn't have any children.	Давным-давно жила-была пожилая супружеская пара. Они были счастливы, но детей у них не было.
+One day, while old lady was doing the laundy, she found a humongous	Однажды, когда бабушка стирала, она нашла огромный
+peach. She cut it in half and...	персик. Она разрезала его пополам и...
+'Poof!' There was a baby inside!	«Пуф!» Внутри был ребёнок!
+The old man and lady were shocked.	Дедушка и бабушка были потрясены.
+They decided to adopt that baby,	Они решили усыновить ребёнка
+and give him their love...	и дарить ему свою любовь...
+That baby grew so fast, like that beanstalk from 'Jack and Beanstalk,' and became a strong boy in only a few days.	Ребёнок рос так быстро, как тот боб из «Джека и бобового стебля», и за несколько дней стал сильным мальчиком.
+That boy's name was...	Того мальчика звали...
+<Momotaro>!!!	<Момотаро>!!!
+Momotaro traveled to eliminate	Момотаро отправился уничтожать
+dokebis that were harassing	Dokebi, которые обижали
+the towners.	горожан.
+He became friends with	Он подружился с
+^3163FFYoyo, Picky, and Desert Wolf^000000	^3163FFYoyo, Picky и Desert Wolf^000000
+and eliminated all of the Dokebis. Then he lived happily ever after with the old couple.	и уничтожил всех Dokebi. А потом долго и счастливо жил с дедушкой и бабушкой.
+How was it?	Ну как?
+Great, right?	Чудесно, правда?
+I mean, this story sold a million copies!	То есть эта сказка разошлась миллионным тиражом!
+Yay-! You look excited!	Ура-! Вы, вижу, в восторге!
+You'll be ready to go soon.	Скоро будете готовы отправляться.
+Please fill out this registration card.	Пожалуйста, заполните эту регистрационную карточку.
+......Mm.....Let's see.....	......М-м.....Посмотрим.....
+.............Good!	.............Хорошо!
+Let it begin~~~!!!!!!!!!	Да начнётся~~~!!!!!!!!!
+<Momotaro Field Trip>~!	<Экскурсия Момотаро>~!
+Hmm~	Хм~
+Why don't you train yourself more	Почему бы вам ещё не потренироваться
+and come back?	и не вернуться?
+...But there are sweet rewards waiting...	...А вас ждут сладкие награды...
+Ah~ What nice weather!	Ах~ Какая хорошая погода!
+This is the perfect weather to do some reading.	Идеальная погода, чтобы почитать.
+How was it? Did you have fun?	Ну как? Было весело?
+I hope you had a good time	Надеюсь, вы хорошо провели время
+during the field trip.	на экскурсии.
+This is your reward for you.	Вот ваша награда.
+Please continue to enjoy stories~	Пожалуйста, и дальше наслаждайтесь сказками~
+[Satoshi]	[Сатоши]
+Welcome to <Momotaro Field Trip>	Добро пожаловать на <Экскурсию Момотаро>
+I'm Satoshi who is in charge of the waiting room in <Momotaro Field Trip>.	Я Сатоши, отвечаю за комнату ожидания <Экскурсии Момотаро>.
+Originally, I was working for the publishing company, but we lacked workers for the Field Trip...	Вообще я работал в издательстве, но на Экскурсию не хватало работников...
+But working here is much better!	Но здесь работать намного лучше!
+Now I just watch people trying to accomplish the mission. Heh hehe~	Теперь я лишь смотрю, как люди пытаются выполнить миссию. Хе-хе-хе~
+Just kidding	Шучу
+*Wipes away sweat*	*Вытирает пот*
+Well, let me explain	Что ж, позвольте объяснить
+about the rules in the Field Trip.	правила Экскурсии.
+First of all...Did you hear	Прежде всего...Вы слышали
+about the story from the publisher?	сказку от издательницы?
+Hehe...Good.	Хе-хе...Хорошо.
+Momotaro Story is our	Сказка о Момотаро — наша
+pride. It's the best story EVER.	гордость. Лучшая сказка НА СВЕТЕ.
+Hahahah!!!	Ха-ха-ха!!!
+...Hmmhmm.	...Кхм-кхм.
+The Field Trip is simple.	Экскурсия простая.
+Go inside and eliminate	Заходите внутрь и храбро
+Dokebis bravely!!!	уничтожайте Dokebi!!!
+Just like Momotaro!!!	Совсем как Момотаро!!!
+Understand? Bravely!!!	Понятно? Храбро!!!
+In addition, there are three	Кроме того, есть три
+things you need to know.	вещи, которые вам нужно знать.
+First....	Первая....
+You can't come back once you clear the field trip. Keep that in mind.	Пройдя экскурсию, вернуться нельзя. Помните об этом.
+Secondly....	Вторая....
+Q-pet is prohibited	Q-pet запрещены
+inside of the field trip.	на экскурсии.
+If you are with a pet,	Если вы с питомцем,
+please change it to egg status.	пожалуйста, верните его в яйцо.
+And finally...	И наконец...
+One person can be on the	Один человек может быть на
+field trip for 6 minutes.	экскурсии 6 минут.
+Well then, please	Что ж, пожалуйста,
+wait your turn	дождитесь своей очереди
+in the waiting room.	в комнате ожидания.
+Good luck in fighting!!	Удачи в бою!!
+[Assistant]	[Помощник]
+Eh? You can't just	Э? Нельзя просто так
+skip the story	пропустить сказку,
+when you enter field trip!!	заходя на экскурсию!!
+I can't allow you to do that	Как фанат Момотаро,
+as Momotaro's fan!!!	я не могу этого позволить!!!
+Please listen to the story	Пожалуйста, послушайте сказку
+from the publisher.	от издательницы.
+Bye~~	Пока~~
+Oh my...Are you alright?	Ой-ой...Вы в порядке?
+I thought it was entertaining but maybe it was too hard for you?	Я думал, это весело, но, может, для вас было слишком тяжело?
+Now what are you going to do?	Что вы теперь будете делать?
+Do you want to go in again?	Хотите зайти ещё раз?
+No, I want to go back	Нет, я хочу вернуться
+The more effort you put into this, the sweeter victory will taste.	Чем больше усилий приложите, тем слаще будет победа.
+Good luck in fighting!	Удачи в бою!
+Well, I guess the reality of the situation is that you just can't fulfill the role of Momotaro...	Что ж, похоже, правда в том, что вы просто не тянете на роль Момотаро...
+Still, don't be depressed.	Но не грустите.
+I think you've gained enough experience from the field trip.	Думаю, вы получили на экскурсии достаточно опыта.
+If you hear a good story,	Если услышите хорошую сказку,
+Please, contact our	пожалуйста, обратитесь в наше
+publishing company.	издательство.
+Bye-	Пока-
+Woohoo~ Congratulations!!	Ух-ху~ Поздравляю!!
+You were so great!	Вы были великолепны!
+It is time to say good bye.	Пора прощаться.
+You were so great!!	Вы были великолепны!!
+Even though your finish was kind of weak...	Хоть финиш и был слабоват...
+[Hanako chan]	[Ханако-тян]
+.......Eeeeheeheehee	.......Э-хе-хе-хе
+..Eeeeheeheeheeheeheehee	..Э-хе-хе-хе-хе-хе-хе
+...Want red toilet paper....	...Хочешь красной туалетной бумаги....
+.....or bl-ue toilet paper.... 	.....или си-ней туалетной бумаги....
+Arrrk!!!	А-а-а!!!
+Honey!! Someone hacked my account and stole my equipment!! 	Дорогой!! Кто-то взломал мой аккаунт и украл моё снаряжение!!
+[Grandpa]	[Дедушка]
+Hmm. The Chief said Dokebi earned 20 million zeny by hacking others' accounts...	Хм. Староста говорил, что Dokebi заработал 20 миллионов zeny, взламывая чужие аккаунты...
+Dohhhhhhh!!!! 	Тьфу-у-у-у!!!!
+....Huh I've heard that somewhere.. ..... 	....А, я это где-то слышал.. .....
+Anyway, Momotaro...	Как бы то ни было, Момотаро...
+As you know, since we towners spend our time sitting and chatting,	Как ты знаешь, мы, горожане, проводим время, сидя и болтая,
+we can't kill Dokebis because we're low level, so...Please do it for us. 	и не можем убить Dokebi, потому что у нас низкий уровень, так что...Пожалуйста, сделай это за нас.
+Momotaro...	Момотаро...
+I really wanted to give you	Я очень хотела дать тебе
+a handmade ^3163FFYummiest Red Potion in the whole world^000000 ...but...	сделанный своими руками ^3163FFСамый вкусный в мире Red Potion^000000 ...но...
+.....I failed to make them ....	.....Мне не удалось его сделать ....
+...I'm sorry. I should have been leveling up before...*Sob*	...Прости. Надо было раньше качать уровень...*Всхлип*
+[Grandma & Grandpa]	[Бабушка и Дедушка]
+So...Do me this favor, kid~	Так что...Сделай нам это одолжение, малыш~
+[Coach]	[Тренер]
+Hoho~ Good.	Хо-хо~ Хорошо.
+I've been watching you in the VIP room. You were really something.	Я наблюдал за тобой из VIP-комнаты. Ты был что-то с чем-то.
+I was truly amazed.	Я правда поражён.
+I thought you were really	Я думал, ты настоящий
+Momotaro in the story!	Момотаро из сказки!
+Hohohoho...	Хо-хо-хо-хо...
+Well, well. It is nothing~	Да что там. Пустяки~
+It was boring.	Было скучно.
+...Hohoho..	...Хо-хо-хо..
+Don't be so proud of yourself.	Не будь таким гордым.
+When I was young like you,	Когда я был молод, как ты,
+I squashed Dokebi with	то давил Dokebi
+my little finger. Hohoho~	мизинцем. Хо-хо-хо~
+...Don't give me that look.	...Не смотри на меня так.
+I was just joking. Hmmhmm.	Я просто шучу. Кхм-кхм.
+Now, the Momotaro story is over.	Итак, сказка о Момотаро завершена.
+You can get your reward when you talk to the Publisher lady you saw first.	Награду можно получить, поговорив с издательницей, которую ты видел первой.
+Don't lose your high self-esteem	Не теряй высокой самооценки
+in the future. Farewell.	в будущем. Прощай.
+....Hohohoho..	....Хо-хо-хо-хо..
+You're pretty funny.	Ты довольно забавный.
+Alright, hot stuff.	Ладно, крутой.
+Do you want to listen to my proposal?	Хочешь выслушать моё предложение?
+At this point I'm supposed to send you back...BUT!	На этом этапе я должен тебя отправить обратно...НО!
+I really want to know	Я очень хочу узнать,
+what you are capable of. Hehe~	на что ты способен. Хе-хе~
+Hohoho~	Хо-хо-хо~
+So, I will give you a chance.	Так что дам тебе шанс.
+But if you fail,	Но если проиграешь,
+^3163FFyou can't take this challenge.^000000	^3163FFне сможешь взяться за это испытание.^000000
+Also, this mission will be pretty hard.	К тому же эта миссия будет довольно тяжёлой.
+Nah.. I'm good.	Нет.. С меня хватит.
+Bring it on, foo'!	Давай, дядя!
+Hoho~I understand...	Хо-хо~Понимаю...
+You must be exhausted from the previous battle. It would have been a grand battle, though...	Ты, наверное, измотан предыдущим боем. Хотя это был бы грандиозный бой...
+You can get your reward	Награду можно получить,
+when you talk to	поговорив с
+the Publisher lady you first spoke to.	издательницей, с которой ты говорил первой.
+Hohoho~ I like your attitude.	Хо-хо-хо~ Мне нравится твой настрой.
+Now, this is the last battle!	Итак, это последний бой!
+Show me what you got.	Покажи, на что способен.
+Boom bam Boooom!!!	Бум-бам-бу-у-ум!!!
+Tada~~~ !	Та-да~~~ !
+( Clap- Clap- Clap- )	( Хлоп- Хлоп- Хлоп- )
+Hohoho~ You are really something.	Хо-хо-хо~ Ты правда что-то с чем-то.
+You've got the moves, kiddo.	У тебя есть хватка, малыш.
+I'll give you that.	Этого у тебя не отнять.
+Well, time's up so...	Что ж, время вышло, так что...
+Let me show you the exit.	Позволь показать тебе выход.
+I had a great time...	Я отлично провёл время...
+Don't forget to get your reward~	Не забудь получить награду~
+[Magumagu]	[Магумагу]
+Hey. You look really heavy.	Эй. Ты выглядишь очень нагруженным.
+Don't you have trouble walking?	Тебе не тяжело ходить?
+I'm sorry, but there is no space	Прости, но в моей лавке нет места,
+to put down your stuff in my shop.	чтобы положить твои вещи.
+Put some of your stuff away somewhere.	Убери часть вещей куда-нибудь.
+Why are you carrying so much...?	Зачем ты столько носишь...?
+Training to slice raw fish	Ежедневная тренировка в нарезке сырой рыбы
+daily will make you a master sushi chef.	сделает тебя мастером суши.
+So don't waste your time in here, and learn what you are good at.	Так что не трать здесь время и учись тому, что умеешь хорошо.
+Oh! I really appreciate it.	О! Я очень благодарен.
+Right on time!	Как раз вовремя!
+I really need them to make a dessert.	Мне это очень нужно для десерта.
+Thanks. It's nothing, but	Спасибо. Это мелочь, но
+I will give you my shop's special cuisine, Fish Slice, in return.	взамен дам тебе фирменное блюдо своей лавки, Fish Slice.
+Here's 15 fish slices.	Вот 15 fish slice.
+Please enjoy this food with your friends.	Пожалуйста, полакомься этим с друзьями.
+And come back whenever you miss the flavor of Amatsu cuisine.	И возвращайся, когда соскучишься по вкусу кухни Amatsu.
+Oh man, you didn't prepare	Ох, ты не приготовил
+what I asked for...	того, что я просил...
+Do not forget what I asked.	Не забывай, что я просил.
+10 ^0000FFCandy^000000	10 ^0000FFCandy^000000
+You didn't forget it, right?	Ты ведь не забыл, правда?
+Bring me these supplies, please.	Пожалуйста, принеси мне эти продукты.
+I need them to make a sauce.	Мне они нужны для соуса.
+Thanks. It is nothing, but	Спасибо. Это мелочь, но
+I will give you two sets of Sushi in return.	взамен дам тебе два набора Суши.
+Share it with your friends	Поделись ими с друзьями
+and family members.	и близкими.
+10 ^0000FFCrab Shells^000000...	10 ^0000FFCrab Shells^000000...
+I was preparing appetizers...	Я готовил закуски...
+Thanks. It is nothing but	Спасибо. Это мелочь, но
+I will give you several sets of Sushi in return.	взамен дам тебе несколько наборов Суши.
+These are for three people,	Они на троих,
+so share them with your friends.	так что поделись с друзьями.
+Come back again if you feel like helping out some more.	Возвращайся, если захочешь ещё помочь.
+10 ^0000FFConches^000000	10 ^0000FFConches^000000
+I was decorating a platter.	Я украшал поднос.
+I will give you a large amount of food in return.	Взамен дам тебе много еды.
+You can feed your guild	Можешь накормить ею
+with this food.	свою гильдию.
+Come back with a friend.	Возвращайся с другом.
+10 ^0000FFFish Tails^000000	10 ^0000FFFish Tails^000000
+I didn't have a white platter.	У меня не было белого подноса.
+I need a white platter:	Мне нужен белый поднос:
+1 ^0000FFChina^000000	1 ^0000FFChina^000000
+Bring it to me, okay?	Принеси мне его, ладно?
+You are a really kind person.	Ты правда добрый человек.
+You have brought everything	Ты принёс всё,
+that I've asked you...	что я у тебя просил...
+You are not the first foreigner	Ты не первый чужеземец,
+I have encountered. Amatsu is getting more and more tourists.	которого я встречаю. В Amatsu приезжает всё больше туристов.
+I just wanted to test you.	Я просто хотел тебя испытать.
+Your job was just errands but	Твоя работа была просто поручениями, но
+I wanted to know...	я хотел узнать...
+how you devote yourself,	насколько ты отдаёшься делу,
+how serious you are about completing your job and not giving up.	насколько серьёзно относишься к выполнению работы и не сдаёшься ли.
+I was thinking,	Я думал:
+'If there is a person like that,	«Если найдётся такой человек,
+I would give that person everything about cooking that I have mastered	я передам ему всё кулинарное искусство, которым овладел».
+And.....	И.....
+You are the one.	Это ты.
+I'm old now. No one knows how long I can hold this knife. You have been chosen to inherit my culinary art...	Я уже стар. Никто не знает, сколько ещё я буду держать этот нож. Тебя избрали унаследовать моё кулинарное искусство...
+Here, take my knife.	Вот, возьми мой нож.
+From now on, make fine cuisine with that knife.	Отныне готовь этим ножом изысканные блюда.
+...Learn how to slice a fish.	...Учись нарезать рыбу.
+From now on, I will no longer ask you favors and give you fish slices in return....	Отныне я больше не буду просить тебя об услугах и не буду давать взамен fish slice....
+Practice your skill with that knife and teach mainlanders the pleasure of fine cuisine...	Оттачивай мастерство этим ножом и научи материковых жителей наслаждению изысканной кухней...
+Wow...these are real hearts of	Ого...это настоящие сердца
+mermaid. The legends saying	русалки. Легенды говорят
