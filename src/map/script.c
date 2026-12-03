@@ -3567,7 +3567,8 @@ int do_final_script()
  * UTF-8) only for a BornRok that announced UTF-8 NPC text, else that player reads English.
  *------------------------------------------*/
 // The fixed, append-only list, 1-based: BornRok net/Protocol.cpp kClientLangs, uOK210 Network/UOKMark.pm and
-// F_ClientLangName (npc/custom/plague/sorceress.txt) use the same order; be bg mk have no BornRok UI.
+// F_ClientLangName (npc/custom/plague/sorceress.txt) use the same order; be bg mk ms fil sw uz have no BornRok UI.
+// S. 2026-12-03: ms fil sw uz added, written in plain Latin so cp1251 (Filipino n for n-tilde, Uzbek o'/g').
 static const struct { const char* code; bool cp1251; } lang_info[] = {
 	{ NULL, false },
 	{ "en", true },  { "uk", true },  { "ru", true },  { "ar", false }, { "cs", false }, { "da", false },
@@ -3575,7 +3576,8 @@ static const struct { const char* code; bool cp1251; } lang_info[] = {
 	{ "hi", false }, { "hu", false }, { "id", true },  { "it", false }, { "ja", false }, { "ko", false },
 	{ "nb", false }, { "nl", false }, { "pl", false }, { "pt", false }, { "ro", false }, { "sk", false },
 	{ "sr", true },  { "sv", false }, { "th", false }, { "tr", false }, { "vi", false }, { "zh", false },
-	{ "zh_TW", false }, { "be", true }, { "bg", true }, { "mk", true },
+	{ "zh_TW", false }, { "be", true }, { "bg", true }, { "mk", true }, { "ms", true }, { "fil", true },
+	{ "sw", true },  { "uz", true },
 };
 #define LANG_COUNT ((int)(sizeof(lang_info) / sizeof(lang_info[0])))
 #define LANG_EN 1
